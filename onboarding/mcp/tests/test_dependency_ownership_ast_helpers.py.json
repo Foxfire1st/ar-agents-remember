@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "3cb4acefc75918dfb35141065f94992c7937eebd",
+        "blob": "628129e4327dd77c5f6a3b50bccbd6c97b61132b",
         "content": "sha256:684cb64a528a0e5f81c560ac1ab49bb611da8cbf8b448ba902a77443a52c1bf7",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,58 @@
     },
     {
       "anchor": {
-        "blob": "3cb4acefc75918dfb35141065f94992c7937eebd",
+        "blob": "628129e4327dd77c5f6a3b50bccbd6c97b61132b",
+        "content": "sha256:b3b13d9611bbd31a57eebc6330e7d58d12ef43f75f91e30bd4354d853397d1e5",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_every_declared_test_consumer_exists_and_is_tracked"
+        }
+      },
+      "facet": "Fails with the source/consumer pair when a declared test file is absent or untracked, so a reintroduced deleted-test declaration reddens.",
+      "id": "PRF-2V40XA",
+      "invariant": "INV-W6KWXS",
+      "origin": {
+        "handoffEntry": "DEP-R25@v1 item 2",
+        "leaf": "261125-DEP-L26"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "628129e4327dd77c5f6a3b50bccbd6c97b61132b",
+        "content": "sha256:0c82090672cdb2965c86f7b83736668a5d3fd0204da2fb0a27dacf6a83c71705",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_certification_profile_selector_resolves_every_observed_consumer"
+        }
+      },
+      "facet": "Resolves the certification profile through the real ownership graph on the candidate tree and fails with every unresolved reason when the declared consumers and the observed consumers disagree.",
+      "id": "PRF-39YC4Y",
+      "invariant": "INV-FRMTDQ",
+      "origin": {
+        "handoffEntry": "DEP-R25@v1 item 1/4",
+        "leaf": "261125-DEP-L26"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "628129e4327dd77c5f6a3b50bccbd6c97b61132b",
+        "content": "sha256:0c82090672cdb2965c86f7b83736668a5d3fd0204da2fb0a27dacf6a83c71705",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_certification_profile_selector_resolves_every_observed_consumer"
+        }
+      },
+      "facet": "Fails with the rendered unresolved reasons when the profile selector cannot resolve every observed consumer, so any declared/observed drift reddens.",
+      "id": "PRF-9TVEQ0",
+      "invariant": "INV-W6KWXS",
+      "origin": {
+        "handoffEntry": "DEP-R25@v1 item 2",
+        "leaf": "261125-DEP-L26"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "628129e4327dd77c5f6a3b50bccbd6c97b61132b",
         "content": "sha256:57b406ba201a99a6b4b375107efefe15f8601638942c42cfa6e7ec0ea9722014",
         "locator": {
           "kind": "symbol",
@@ -34,12 +85,65 @@
         "handoffEntry": "L42-restore-PRF-113HT2",
         "leaf": "260928-MIK-L42"
       }
+    },
+    {
+      "anchor": {
+        "blob": "628129e4327dd77c5f6a3b50bccbd6c97b61132b",
+        "content": "sha256:684cb64a528a0e5f81c560ac1ab49bb611da8cbf8b448ba902a77443a52c1bf7",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_repository_inputs_reach_their_supported_consumers"
+        }
+      },
+      "facet": "Accepts a repository declaration only when it matches independently observed consumers, and keeps an unknown input incomplete.",
+      "id": "PRF-SJ9SEE",
+      "invariant": "INV-FRMTDQ",
+      "origin": {
+        "handoffEntry": "DEP-R25@v1 item 1/4",
+        "leaf": "261125-DEP-L26"
+      }
     }
   ],
   "realizes": [
     {
       "anchor": {
-        "blob": "3cb4acefc75918dfb35141065f94992c7937eebd",
+        "blob": "628129e4327dd77c5f6a3b50bccbd6c97b61132b",
+        "content": "sha256:0c82090672cdb2965c86f7b83736668a5d3fd0204da2fb0a27dacf6a83c71705",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_certification_profile_selector_resolves_every_observed_consumer"
+        }
+      },
+      "id": "RLZ-7VE0Z4",
+      "invariant": "INV-W6KWXS",
+      "origin": {
+        "handoffEntry": "DEP-R25@v1 item 2",
+        "leaf": "261125-DEP-L26"
+      },
+      "rationale": "This guard runs the production ownership resolution for the certification profile and fails with every unresolved reason, so a declared/observed drift reddens as lifecycle-consumer-mismatch.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "628129e4327dd77c5f6a3b50bccbd6c97b61132b",
+        "content": "sha256:b3b13d9611bbd31a57eebc6330e7d58d12ef43f75f91e30bd4354d853397d1e5",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_every_declared_test_consumer_exists_and_is_tracked"
+        }
+      },
+      "id": "RLZ-PGYXFB",
+      "invariant": "INV-W6KWXS",
+      "origin": {
+        "handoffEntry": "DEP-R25@v1 item 2",
+        "leaf": "261125-DEP-L26"
+      },
+      "rationale": "This guard walks every repository declaration and fails with the source/consumer pair when a declared test file is absent or untracked, which is the reintroduction failure this repair removes.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "628129e4327dd77c5f6a3b50bccbd6c97b61132b",
         "content": "sha256:c0f0bd3c74e5301bb3958196c43e4518a58a350ddf492a29ccc6138a1c1a40ba",
         "locator": {
           "kind": "symbol",
@@ -62,12 +166,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3cb4acefc75918dfb35141065f94992c7937eebd",
+            "blob": "628129e4327dd77c5f6a3b50bccbd6c97b61132b",
             "content": "sha256:f1478000d770da2dee3e69937fb94fb64f821bac5971c1c8a7f53b24b3476787",
             "locator": {
-              "end": 101,
+              "end": 124,
               "kind": "line_range",
-              "start": 98
+              "start": 121
             }
           },
           "kind": "test"
@@ -97,12 +201,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3cb4acefc75918dfb35141065f94992c7937eebd",
+            "blob": "628129e4327dd77c5f6a3b50bccbd6c97b61132b",
             "content": "sha256:57b406ba201a99a6b4b375107efefe15f8601638942c42cfa6e7ec0ea9722014",
             "locator": {
-              "end": 75,
+              "end": 98,
               "kind": "line_range",
-              "start": 66
+              "start": 89
             }
           },
           "kind": "test"
@@ -114,12 +218,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3cb4acefc75918dfb35141065f94992c7937eebd",
+            "blob": "628129e4327dd77c5f6a3b50bccbd6c97b61132b",
             "content": "sha256:b3f47c9f58ffc9b10060ff4b2b970d2a0c6ff1a381e8c34b06fda3a77dfdf712",
             "locator": {
-              "end": 49,
+              "end": 51,
               "kind": "line_range",
-              "start": 35
+              "start": 37
             }
           },
           "kind": "test"
@@ -131,12 +235,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3cb4acefc75918dfb35141065f94992c7937eebd",
+            "blob": "628129e4327dd77c5f6a3b50bccbd6c97b61132b",
             "content": "sha256:1b076a2c580d312e7644952166e9989350e31fc335d9100c122b291144b3d098",
             "locator": {
-              "end": 63,
+              "end": 86,
               "kind": "line_range",
-              "start": 53
+              "start": 76
             }
           },
           "kind": "test"
@@ -148,12 +252,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3cb4acefc75918dfb35141065f94992c7937eebd",
+            "blob": "628129e4327dd77c5f6a3b50bccbd6c97b61132b",
             "content": "sha256:b3f47c9f58ffc9b10060ff4b2b970d2a0c6ff1a381e8c34b06fda3a77dfdf712",
             "locator": {
-              "end": 49,
+              "end": 51,
               "kind": "line_range",
-              "start": 35
+              "start": 37
             }
           },
           "kind": "test"
@@ -165,12 +269,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3cb4acefc75918dfb35141065f94992c7937eebd",
+            "blob": "628129e4327dd77c5f6a3b50bccbd6c97b61132b",
             "content": "sha256:3672aed0c66c9a13bdcaaf2d3042e26f7c8fc9bc2049a720a17f501987701a9d",
             "locator": {
-              "end": 95,
+              "end": 118,
               "kind": "line_range",
-              "start": 78
+              "start": 101
             }
           },
           "kind": "test"
@@ -182,12 +286,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3cb4acefc75918dfb35141065f94992c7937eebd",
+            "blob": "628129e4327dd77c5f6a3b50bccbd6c97b61132b",
             "content": "sha256:3672aed0c66c9a13bdcaaf2d3042e26f7c8fc9bc2049a720a17f501987701a9d",
             "locator": {
-              "end": 95,
+              "end": 118,
               "kind": "line_range",
-              "start": 78
+              "start": 101
             }
           },
           "kind": "test"

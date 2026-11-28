@@ -1,11 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "5b672fe16318aeb783cacdaaae6881cc8323bb5f",
-    "commit": "feac00881108452a5308f5ae3222cf47d92b4d7f",
+    "codeTree": "e520a5abcecda3b000dad1a53ca7a6c44fa62930",
+    "commit": "bf2f37723bec1ec87d3d8e8ee6446f2eeeb28fde",
     "role": "curator",
-    "statement": "Audited CONTRIBUTING.md at the re-synced candidate: BUG-R66 retired the dead Codex probe rail and refreshed the profile digest, which leaves its certification pointer, development setup and pull-request procedure accurate; the profile link was re-recorded at the new bytes.",
-    "task": "261125-DEP-L11",
-    "uncommitted": false
+    "statement": "Reviewed CONTRIBUTING.md at the merged candidate (code tree e520a5ab): its statement that dependency selection follows the certification profile and its documented certification commands remain accurate; the completed repository-input consumer declaration and the renewed profile digests contradict no claim in it.",
+    "task": "261125-DEP-L26",
+    "uncommitted": true
   },
   "document": "CONTRIBUTING.md",
   "id": "DPD-78737N",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 36,
+  "revision": 37,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -76,7 +76,7 @@
       "path": ".dagger/src/agents_remember_quality/main.py"
     },
     {
-      "blob": "be2f723338b8e84844d9e966c3d42f3df4b89148",
+      "blob": "742a1478e5190c6157f3c60c0dcaf71438c1b712",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -212,14 +212,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-28T20:20:22+01:00",
+    "at": "2026-11-28T21:28:01+01:00",
     "by": "agent",
     "effort": "unknown",
     "harness": "hermes",
-    "leaf": "261125-DEP-L11",
+    "leaf": "261125-DEP-L26",
     "model": "deepseek:deepseek-flash",
     "role": "curator",
-    "seat": "91a534d3-6811-4d17-bf67-de435db0e303",
+    "seat": "19056bdc-10f5-4572-9528-47215995493d",
     "task": "261125-DEP",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"

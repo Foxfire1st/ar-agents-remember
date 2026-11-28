@@ -56,12 +56,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f5ea4e136bb12030eceeb84d259e12378adc54a4",
+            "blob": "dd378fb0c44e8f1686fec69573abcf7d95783a14",
             "content": "sha256:20fad3c44b7d355b4ca354acac3801d7580599e9c82c345e9678a0fa1431ab94",
             "locator": {
-              "end": 498,
+              "end": 635,
               "kind": "line_range",
-              "start": 204
+              "start": 341
             },
             "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
           },

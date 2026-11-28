@@ -165,14 +165,15 @@
       ]
     },
     "11": {
-      "note": "The governed files equal the cataloged paths in both directions.\n\nAnchor: _assert_the_governed_inventory_is_closed",
+      "note": "The governed files equal the cataloged paths in both directions.",
       "targets": [
         {
           "anchor": {
-            "blob": "3cb4acefc75918dfb35141065f94992c7937eebd",
-            "content": "sha256:49d29c65424f8486e807bf442e174d952e6b0214c7e06dfa6e1d473620ade0c1",
+            "blob": "628129e4327dd77c5f6a3b50bccbd6c97b61132b",
+            "content": "sha256:3672aed0c66c9a13bdcaaf2d3042e26f7c8fc9bc2049a720a17f501987701a9d",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "_assert_the_governed_inventory_is_closed"
             },
             "path": "mcp/tests/test_dependency_ownership_ast_helpers.py"
           },

@@ -43,10 +43,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3cb4acefc75918dfb35141065f94992c7937eebd",
-            "content": "sha256:49d29c65424f8486e807bf442e174d952e6b0214c7e06dfa6e1d473620ade0c1",
+            "blob": "628129e4327dd77c5f6a3b50bccbd6c97b61132b",
+            "content": "sha256:7334177006d1b4df06560b157077e3be12e18ffd75b70b0b2d29a633a99685b3",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_the_catalog_is_closed_over_the_governed_inventory_and_keeps_its_identities"
             },
             "path": "mcp/tests/test_dependency_ownership_ast_helpers.py"
           },
@@ -6226,7 +6227,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3cb4acefc75918dfb35141065f94992c7937eebd",
+            "blob": "628129e4327dd77c5f6a3b50bccbd6c97b61132b",
             "content": "sha256:7334177006d1b4df06560b157077e3be12e18ffd75b70b0b2d29a633a99685b3",
             "locator": {
               "kind": "symbol",
@@ -6238,7 +6239,7 @@
         },
         {
           "anchor": {
-            "blob": "3cb4acefc75918dfb35141065f94992c7937eebd",
+            "blob": "628129e4327dd77c5f6a3b50bccbd6c97b61132b",
             "content": "sha256:3672aed0c66c9a13bdcaaf2d3042e26f7c8fc9bc2049a720a17f501987701a9d",
             "locator": {
               "kind": "symbol",
@@ -6250,7 +6251,7 @@
         },
         {
           "anchor": {
-            "blob": "3cb4acefc75918dfb35141065f94992c7937eebd",
+            "blob": "628129e4327dd77c5f6a3b50bccbd6c97b61132b",
             "content": "sha256:f1478000d770da2dee3e69937fb94fb64f821bac5971c1c8a7f53b24b3476787",
             "locator": {
               "kind": "symbol",
