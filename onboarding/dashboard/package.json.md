@@ -23,4 +23,5 @@ The dashboard’s npm manifest declares its dependency ranges, development tools
 - The manifest declares `@playwright/test` at `^1.65.0`. [1]
 
 - The manifest separates dashboard dependencies (without `@codemirror/lang-*` packs), development dependencies and executable scripts. [2]
+
 - Linting delegates to `oxlint .` (`^1.95.0`); typechecking and build run `tsc -b` on `typescript` (`^7.0.2`), while `typescript-compiler-api` aliases `npm:typescript@^6.0.3` under `.oxlintrc.json`'s three-file restriction. [3]

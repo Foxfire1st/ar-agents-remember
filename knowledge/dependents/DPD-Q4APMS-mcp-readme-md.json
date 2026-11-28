@@ -1,11 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "d35efbe2f746a2455624c834e9fc56d8b8229750",
-    "commit": "22bbb3620d00ff4c820d7b89ea1709c4fa2030bb",
+    "codeTree": "a663cc8cdbbe8b6a98a5d3b4830f48a968f92b73",
+    "commit": "4a281cf4e9af11397f044034f70fe4fcd2d6ff94",
     "role": "curator",
-    "statement": "Audited mcp/README.md against DEP-R05a@v1 candidate d35efbe2f746: the 44-tool roster and MCP package overview remain accurate.",
-    "task": "261125-DEP-L5",
-    "uncommitted": true
+    "statement": "Audited mcp/README.md at this leaf's candidate: it describes install, commands and the tool surface and names no dependency declaration or exact pin, so it remains accurate.",
+    "task": "261125-DEP-L11",
+    "uncommitted": false
   },
   "document": "mcp/README.md",
   "id": "DPD-Q4APMS",
@@ -17,11 +17,11 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 36,
+  "revision": 37,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "a78c5cbc4186f45b1736dc3dc2b431b1df996348",
+      "blob": "aee246cb0e15687b5baf01465a453b611543a85c",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     },
@@ -62,14 +62,17 @@
     }
   ],
   "writer": {
-    "at": "2026-11-28T13:45:45+01:00",
+    "at": "2026-11-28T19:03:30+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261125-DEP-L5",
-    "model": "gemini-4-neon-high",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L11",
+    "model": "deepseek:deepseek-flash",
     "role": "curator",
-    "seat": "1345d655-dba6-5cae-8bd2-12bc88257e85",
-    "task": "261125-DEP"
+    "seat": "91a534d3-6811-4d17-bf67-de435db0e303",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
   }
 }

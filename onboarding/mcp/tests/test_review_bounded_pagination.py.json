@@ -376,7 +376,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2ba94595adf8570c39dee58b23c9a0e44c78247a",
+            "blob": "6c4f036e7da4e5257653267aee29dfaa156c2fa7",
             "content": "sha256:45de34f6e93f9c500e2e9149238e0c03a54808020cc1df5c2bc656a809eca78f",
             "locator": {
               "end": 513,
@@ -389,103 +389,12 @@
         },
         {
           "anchor": {
-            "blob": "d3c1e4c1ee63e3cdb9b8b99eaf926c93246bbaf0",
-            "content": "sha256:66f537e142dc1e12668b4140fd40c746fe4aed23fade443a40607fba20b7a128",
+            "blob": "751bd3322e9e1ff712b248bdd0c48e0c428e48c9",
+            "content": "sha256:2ce63aa8a66aeb5b7bafb88763c4755e77ee3136f99ed5fed179a35273205fd2",
             "locator": {
-              "end": 683,
+              "end": 65,
               "kind": "line_range",
-              "start": 683
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "d3c1e4c1ee63e3cdb9b8b99eaf926c93246bbaf0",
-            "content": "sha256:66f537e142dc1e12668b4140fd40c746fe4aed23fade443a40607fba20b7a128",
-            "locator": {
-              "end": 1026,
-              "kind": "line_range",
-              "start": 1026
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "d3c1e4c1ee63e3cdb9b8b99eaf926c93246bbaf0",
-            "content": "sha256:66f537e142dc1e12668b4140fd40c746fe4aed23fade443a40607fba20b7a128",
-            "locator": {
-              "end": 1490,
-              "kind": "line_range",
-              "start": 1490
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "d3c1e4c1ee63e3cdb9b8b99eaf926c93246bbaf0",
-            "content": "sha256:66f537e142dc1e12668b4140fd40c746fe4aed23fade443a40607fba20b7a128",
-            "locator": {
-              "end": 3240,
-              "kind": "line_range",
-              "start": 3240
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "d3c1e4c1ee63e3cdb9b8b99eaf926c93246bbaf0",
-            "content": "sha256:66f537e142dc1e12668b4140fd40c746fe4aed23fade443a40607fba20b7a128",
-            "locator": {
-              "end": 3942,
-              "kind": "line_range",
-              "start": 3942
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "d3c1e4c1ee63e3cdb9b8b99eaf926c93246bbaf0",
-            "content": "sha256:66f537e142dc1e12668b4140fd40c746fe4aed23fade443a40607fba20b7a128",
-            "locator": {
-              "end": 3984,
-              "kind": "line_range",
-              "start": 3984
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "d3c1e4c1ee63e3cdb9b8b99eaf926c93246bbaf0",
-            "content": "sha256:66f537e142dc1e12668b4140fd40c746fe4aed23fade443a40607fba20b7a128",
-            "locator": {
-              "end": 4072,
-              "kind": "line_range",
-              "start": 4072
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "d3c1e4c1ee63e3cdb9b8b99eaf926c93246bbaf0",
-            "content": "sha256:66f537e142dc1e12668b4140fd40c746fe4aed23fade443a40607fba20b7a128",
-            "locator": {
-              "end": 4730,
-              "kind": "line_range",
-              "start": 4730
+              "start": 65
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },

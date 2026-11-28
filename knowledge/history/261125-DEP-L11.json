@@ -1,0 +1,1192 @@
+{
+  "closed": true,
+  "leaf": "261125-DEP-L11",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-11-28T19:59:20+01:00",
+      "by": "agent",
+      "effort": "unknown",
+      "harness": "hermes",
+      "leaf": "261125-DEP-L11",
+      "model": "deepseek:deepseek-flash",
+      "role": "curator",
+      "seat": "91a534d3-6811-4d17-bf67-de435db0e303",
+      "task": "261125-DEP",
+      "unknown": {
+        "effort": "the launch receipt does not hold the effort"
+      }
+    },
+    "reviewer": {
+      "at": "2026-11-28T19:59:20+01:00",
+      "by": "agent",
+      "effort": "unknown",
+      "harness": "hermes",
+      "leaf": "261125-DEP-L11",
+      "model": "deepseek:deepseek-flash",
+      "role": "reviewer",
+      "seat": "c68b882d-fa35-4a9a-9b2c-4bae6a3f57dd",
+      "task": "261125-DEP",
+      "unknown": {
+        "effort": "the launch receipt does not hold the effort"
+      }
+    },
+    "round": 2,
+    "tree": "bf1dd334a3d9868c99e80afb8a9976ee55413f7c",
+    "verdictRef": "notes/reports/reviewer/c68b882d-fa35-4a9a-9b2c-4bae6a3f57dd/memory-round-2/261125-DEP-L11-memory-round-2-verdict.md"
+  },
+  "rows": [
+    {
+      "disposition": "no_impact",
+      "id": "ROW-0V7BVB",
+      "items": [
+        "sha256:5e93f461e0ad77686eaabd65cbaa1437dd09355486ef2461d5821b3728f7cefb"
+      ],
+      "reason": "Reviewed mcp/overview.md against the relaxed declarations and the regenerated lock: it names no dependency version, no exact pin and no search or language rule the change touches.",
+      "sources": [
+        {
+          "blob": "aee246cb0e15687b5baf01465a453b611543a85c",
+          "path": "mcp/pyproject.toml"
+        },
+        {
+          "blob": "35f277a285b6c041cf337966e41f76d05a3166e8",
+          "path": "mcp/uv.lock"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-10KNPD",
+      "items": [
+        "sha256:b7f5544d36f6d6571001db8b5f54bcb8a30d743e832224d7adae4aee2a8bb6b8"
+      ],
+      "reason": "Named the two new test modules and their lanes and moved the lane population it states to 710 unit-regression, 25 architecture-fitness and 865 total.",
+      "sources": [
+        {
+          "blob": "751bd3322e9e1ff712b248bdd0c48e0c428e48c9",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        },
+        {
+          "blob": "6c4f036e7da4e5257653267aee29dfaa156c2fa7",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        },
+        {
+          "blob": "997b1c5c7a4adb63181abe87d9336a16631d241e",
+          "path": "mcp/tests/test_dependency_refresh_automation.py"
+        },
+        {
+          "blob": "3bbd32555033aaa72e7e0dab04422dd1dcc04762",
+          "path": "mcp/tests/test_tokens.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b29477da09b1f6de2dd305ddc158c39d11c47846",
+            "content": "sha256:9905e2e861b64bc5a2866e49bc32e0977be38a9eb5ecf25822bad8c5cb47ad53",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/llms.txt"
+          },
+          "before": {
+            "blob": "a1ea11a061d1871a9bc98ca23a6d8743d7006035",
+            "content": "sha256:fa51e92de221840cf442d04108c75d0dcdbb71397d501182efcb304db1492796",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/llms.txt"
+          },
+          "id": "RLZ-DDS22S"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-2E0J5D",
+      "items": [
+        "sha256:06fc4c993d97cf147d251720bec71fbb90f9745f18dce4384b5b3fcea701517d"
+      ],
+      "reason": "The docs successor added the dependency-policy link to docs/llms.txt; the seven-file documentation realization at that path was re-anchored at the candidate bytes without a meaning change.",
+      "revision": 1,
+      "subject": "INV-A3XH71"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-2THTJ0",
+      "items": [],
+      "reason": "Audited README.md at this leaf's candidate: the dependency declarations it does not restate changed only their ranges, and its product description, requirement badge and installation guidance remain accurate.",
+      "revision": 26,
+      "subject": "DPD-CZBR1Q"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-46EZ2S",
+      "items": [],
+      "reason": "Audited SECURITY.md at this leaf's candidate: relaxing declared ranges and adding the refresh automation changes no scope, disclosure or supported-release statement it makes, and it names no dependency pin.",
+      "revision": 24,
+      "subject": "DPD-8PE0G9"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "e90e983d9396089e2a80ecbeb0d0bb8df03fb606",
+            "content": "sha256:8c8101e283bb801d92fd1f138bd1afdd63fef5292686a091566540dba1e2cb76",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/README.md"
+          },
+          "before": {
+            "blob": "5ce939c5423b60d4f10d099b2d0c630f17b20f04",
+            "content": "sha256:c2e7ae740d57ce20a44243ac50c6f16631f34420497adffff793230007472c01",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/README.md"
+          },
+          "id": "RLZ-33J0TW"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-4C2W13",
+      "items": [
+        "sha256:fe6c3fd06fdb41be1f8deee08cfd328221d7057e9e601373b2bf055ba3f86851"
+      ],
+      "reason": "docs/README.md gained the dependency-policy link beside the Wave 2 roadmap link; its realization was re-anchored without a meaning change.",
+      "revision": 1,
+      "subject": "INV-PFK6DV"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-6MQ9NS",
+      "items": [],
+      "reason": "Audited mcp/README.md at this leaf's candidate: it describes install, commands and the tool surface and names no dependency declaration or exact pin, so it remains accurate.",
+      "revision": 37,
+      "subject": "DPD-Q4APMS"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-7FH4ZS",
+      "items": [],
+      "reason": "Audited docs/architecture.md at this leaf's candidate: it describes the package, programs and files and names no dependency declaration or exact pin, so its statements remain accurate.",
+      "revision": 33,
+      "subject": "DPD-86HJGF"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-7JEYT6",
+      "items": [
+        "sha256:b5b0df7c2595fdadea4342669495c86f44f12866eb0d25a5f4287799ec03fdd3"
+      ],
+      "reason": "Created the module's card and its five evidence references for the restored token-accounting guards.",
+      "sources": [
+        {
+          "blob": "3bbd32555033aaa72e7e0dab04422dd1dcc04762",
+          "path": "mcp/tests/test_tokens.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_tokens.py"
+    },
+    {
+      "considered": [
+        "FAM-Z69A94"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-93BHZH",
+      "items": [],
+      "reason": "The dependency-range and refresh obligation spans manifests, locks, the policy page and two automation files; FAM-Z69A94 guarantees one Python runtime line and does not state what a declaration may pin or how the locks refresh, so no joint guarantee absorbs this invariant.",
+      "revision": 1,
+      "subject": "membership:INV-41H1CS"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b4a36f2fe3c4bf8dcdcdbfe0ca6a15205162e267",
+            "content": "sha256:f4640b2ad85826882e262f6a159090412cb777768e468f5deab23b62fa1efa53",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/release-checklist.md"
+          },
+          "before": {
+            "blob": "7f55073105edc05eb33ac578c4cd3e424d384d1f",
+            "content": "sha256:54a2d8a301cb84759106054244f72257b6c6f494b10fd0487a958817b3cacd1a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/release-checklist.md"
+          },
+          "id": "RLZ-Q12QM2"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-B38KCF",
+      "items": [
+        "sha256:39a406d0be4ad60303d4a9bfa4be2ec7e575021ccf53635131c63aa008cfc8d0"
+      ],
+      "reason": "docs/release-checklist.md gained the Dependencies check block; its realization was re-anchored at the candidate bytes without a meaning change.",
+      "revision": 1,
+      "subject": "INV-J2CHWZ"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-B5BYDV",
+      "items": [
+        "sha256:b037e62d4a75ba33350adc80019815c62116948aaccdb5a8a94709273169a4f3"
+      ],
+      "reason": "Reworded the Ruff exact-pin sentence and the SQLite binding section to the ranges now declared, and re-authored the evidence rows that cited the changed declarations.",
+      "sources": [
+        {
+          "blob": "aee246cb0e15687b5baf01465a453b611543a85c",
+          "path": "mcp/pyproject.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/pyproject.toml"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "6c4f036e7da4e5257653267aee29dfaa156c2fa7",
+            "content": "sha256:f203d0145adcdee3b60c772c5abbecea6f9aa155674e000a17164f3e2db2782e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "1dae4f3b3a474a300ab7acdccc2332a43fcb49b9",
+            "content": "sha256:3be9a4614923e53c0b4975423b9f9e5e00509fc01ef22cc92d7b4cfbe92fa6e2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BJ41EY"
+        },
+        {
+          "after": {
+            "blob": "751bd3322e9e1ff712b248bdd0c48e0c428e48c9",
+            "content": "sha256:e2261d88cd10dfd574603c9518af31e32ffcb80f2b41cd6755a0ac5be8176d4f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "6c1c5738a22e83a22c207c5ddd783ab62ae96e8b",
+            "content": "sha256:c4064e0220bae5d40e940ec0082800d24c41b915023f338d5a7204fdc38ed6ec",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-H44S0N"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-CYQAPG",
+      "items": [
+        "sha256:727245914884349a5595c6194db36c9116ccbd0c39f33d081699d83c5cba3267"
+      ],
+      "reason": "Both evidence catalogs gained exact consumer rows for the two DEP-L11 test modules; the two realizations were re-anchored without a meaning change.",
+      "revision": 1,
+      "subject": "INV-T8672G"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-D631MG",
+      "items": [
+        "sha256:1c98434ff383f565a99bfe1b9f383dea9ef6faced791ec745a7c491d714c7a3b"
+      ],
+      "reason": "Audited docs/release-checklist.md at this leaf's candidate: its new Dependencies block names the declared-range rule, the two refresh paths and the four checks, and its earlier version, host and certification steps remain accurate.",
+      "revision": 15,
+      "subject": "DPD-0K35N0"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "6c4f036e7da4e5257653267aee29dfaa156c2fa7",
+            "content": "sha256:f203d0145adcdee3b60c772c5abbecea6f9aa155674e000a17164f3e2db2782e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "1dae4f3b3a474a300ab7acdccc2332a43fcb49b9",
+            "content": "sha256:3be9a4614923e53c0b4975423b9f9e5e00509fc01ef22cc92d7b4cfbe92fa6e2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-XQXYDT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-DR011D",
+      "items": [
+        "sha256:d201c30921e31af0bd60af06b4eae9b67d2e55c71818754cb6e1cceb801ba881"
+      ],
+      "reason": "The lane catalog gained the dependency-refresh module's architecture-fitness registration; its realization was re-anchored at the candidate bytes without a meaning change.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-EKMPZV",
+      "items": [
+        "sha256:24525506b5077231b959f58befd9a6c8e8199a2ce57c7e11076b7388e7149bb1"
+      ],
+      "reason": "Added the two consumer registrations for the DEP-L11 test modules and moved the shared consumer counts to the current 865.",
+      "sources": [
+        {
+          "blob": "751bd3322e9e1ff712b248bdd0c48e0c428e48c9",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/evidence-lifecycle.toml"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "6c4f036e7da4e5257653267aee29dfaa156c2fa7",
+            "content": "sha256:f203d0145adcdee3b60c772c5abbecea6f9aa155674e000a17164f3e2db2782e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "1dae4f3b3a474a300ab7acdccc2332a43fcb49b9",
+            "content": "sha256:3be9a4614923e53c0b4975423b9f9e5e00509fc01ef22cc92d7b4cfbe92fa6e2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BNMQ79"
+        },
+        {
+          "after": {
+            "blob": "751bd3322e9e1ff712b248bdd0c48e0c428e48c9",
+            "content": "sha256:e2261d88cd10dfd574603c9518af31e32ffcb80f2b41cd6755a0ac5be8176d4f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "6c1c5738a22e83a22c207c5ddd783ab62ae96e8b",
+            "content": "sha256:c4064e0220bae5d40e940ec0082800d24c41b915023f338d5a7204fdc38ed6ec",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-GEMVNE"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-FPKWDB",
+      "items": [
+        "sha256:e4704b69e74f3f9989b42b70361119110cc98c0d639178153c842b8430c9bb72"
+      ],
+      "reason": "The evidence catalogs gained the two DEP-L11 test-module consumer rows; the invariant's two catalog realizations were re-anchored at the candidate bytes without a meaning change.",
+      "revision": 10,
+      "subject": "INV-1ZKP4R"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "aee246cb0e15687b5baf01465a453b611543a85c",
+            "content": "sha256:c930824e77ee6cf5e003c223a1eef040e7ed9422c3d4255de1d4e214d8357484",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "a78c5cbc4186f45b1736dc3dc2b431b1df996348",
+            "content": "sha256:0e0a474707ff9bc748b88407ef7b498e54d413fc3dff4b72f717f5a5785c37da",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-1NCXPM"
+        },
+        {
+          "after": {
+            "blob": "aee246cb0e15687b5baf01465a453b611543a85c",
+            "content": "sha256:b6a5a41ee2069fb9a09ea3411ab44ddd4ef17e08275624610d5c0b91af0187fb",
+            "locator": {
+              "end": 29,
+              "kind": "line_range",
+              "start": 29
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "a78c5cbc4186f45b1736dc3dc2b431b1df996348",
+            "content": "sha256:b6a5a41ee2069fb9a09ea3411ab44ddd4ef17e08275624610d5c0b91af0187fb",
+            "locator": {
+              "end": 29,
+              "kind": "line_range",
+              "start": 29
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-WE8ASS"
+        },
+        {
+          "after": {
+            "blob": "35f277a285b6c041cf337966e41f76d05a3166e8",
+            "content": "sha256:c04eb426e0ff0f59248340533a136e0f7963f71b8b2a50899b9f82f3d104f3d0",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "d72c5cc38b72865655eefe45c72ea38c138e95e5",
+            "content": "sha256:b06e1b192818183185bd5a6ff61fdf1261ebcb137f240c134948d45595fd38c4",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-XQXATE"
+        },
+        {
+          "after": {
+            "blob": "35f277a285b6c041cf337966e41f76d05a3166e8",
+            "content": "sha256:c04eb426e0ff0f59248340533a136e0f7963f71b8b2a50899b9f82f3d104f3d0",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "d72c5cc38b72865655eefe45c72ea38c138e95e5",
+            "content": "sha256:b06e1b192818183185bd5a6ff61fdf1261ebcb137f240c134948d45595fd38c4",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-XXV97Y"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-G5WBQH",
+      "items": [
+        "sha256:7cb8e0a017ffe0d41583f753952197c7cf6e4934279c33136c50747ef32ef6bd"
+      ],
+      "reason": "mcp/pyproject.toml moved the neighbouring declarations and the lock regenerated its specifiers; the four realizations were re-anchored at the candidate bytes without a meaning change.",
+      "revision": 2,
+      "subject": "INV-DY0898"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-GNYS15",
+      "items": [
+        "sha256:4ee6cafa6c72552cdcb493d5df1f70101500fdeb89c839c34b744ba078cea064"
+      ],
+      "reason": "Reviewed the plugin overview: it describes the host hooks, activity and client seams, names no dependency range, and none of its statements was falsified by the caret ranges.",
+      "sources": [
+        {
+          "blob": "58b2160c620973e54ba8c5c1612367c9c25f00db",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/package.json"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "2c4280f4370815bb0ddb627d814fa96da3ab36a5",
+            "content": "sha256:444b474f6c04bed8e3e74108892d19758e2b1809b751f872a87f70b0894c32b2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "CONTRIBUTING.md"
+          },
+          "before": {
+            "blob": "4b86ad071981d024098f34d2130160eb29323359",
+            "content": "sha256:91cc93baa6a168d78f83ce439b2eec79ea05ed9fb12daa8109cabe93080f4df4",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "CONTRIBUTING.md"
+          },
+          "id": "RLZ-FS0ZY3"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-KRTXCG",
+      "items": [
+        "sha256:aecfdc838441c62c12e5812448aac016661e4477cdc9b75e117be74bca52d451"
+      ],
+      "reason": "CONTRIBUTING.md gained the Dependencies and lock refresh section; the contributor-text realization was re-anchored at the candidate bytes without a meaning change.",
+      "revision": 1,
+      "subject": "INV-7AAS8F"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-NVV8Z0",
+      "items": [],
+      "reason": "Audited docs/install/hermes.md at this leaf's candidate: its registration, provider and settings steps name no dependency declaration or exact pin and remain accurate.",
+      "revision": 20,
+      "subject": "DPD-GHEXS9"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-PWV9K2",
+      "items": [
+        "sha256:ca0df6d3275b06c22623de5a9e981e671168d15e119d20fcbdc32dd72f2b7638"
+      ],
+      "reason": "Created the module's card and its eight evidence references for the dependency-policy guard cases.",
+      "sources": [
+        {
+          "blob": "997b1c5c7a4adb63181abe87d9336a16631d241e",
+          "path": "mcp/tests/test_dependency_refresh_automation.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_dependency_refresh_automation.py"
+    },
+    {
+      "deferralIds": [
+        "DFR-6RW77Y"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-R3HZH5",
+      "items": [
+        "sha256:8c338a50609fcbceeea0766ba1960913e7bd5dc8268f8ab148a2f87aa343e3b9",
+        "sha256:d95e6267231fecde89cb463c3c313cc241d6d206ca4e934cc1dcdbd3edee6549"
+      ],
+      "reason": "Re-confirmed at the docs successor 8cb4e9d90: docs/llms.txt now links docs/dependency-policy.md and its other local links resolve, with the single unlinked design note a pre-existing gap outside this leaf; the document is accurate again and deferral DFR-6RW77Y is resolved.",
+      "revision": 23,
+      "subject": "DPD-633P3W"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-R3XK8M",
+      "items": [],
+      "reason": "Audited docs/reference/repository-certification-profile.md at this leaf's candidate: relaxing declared ranges changes no profile field, the Playwright image and digest carriers it describes still agree, and its format and run rules remain accurate.",
+      "revision": 13,
+      "subject": "DPD-FR0VZP"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-SZJZAA",
+      "items": [],
+      "reason": "Audited docs/design/python-pytest-bootstrap.md at this leaf's candidate: the two added test modules join existing lane and case populations, the page fixes no module total or lane list, and its admission and command rules remain accurate.",
+      "revision": 51,
+      "subject": "DPD-ZT8YY7"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-T3KC1W",
+      "items": [
+        "sha256:08678bfb097ae1800cc891c860b51852f6b1f6307a0ff2aaab75b5127163fe89"
+      ],
+      "reason": "Audited docs/README.md at this leaf's candidate: it adds the dependency-policy link under the contributor pages, and its other links and statements remain accurate against the ranges, the two refresh paths and the release-time checks the new page names.",
+      "revision": 19,
+      "subject": "DPD-06057Y"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "aee246cb0e15687b5baf01465a453b611543a85c",
+            "content": "sha256:64ba975f19263b7e6c20ac973ed9d05e25031a8d18514f9dc376ba9d9b506c14",
+            "locator": {
+              "end": 42,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "a78c5cbc4186f45b1736dc3dc2b431b1df996348",
+            "content": "sha256:87283b16481897aefe62c930a3c0cd406f70000c50756f669ffe4704c8eb8094",
+            "locator": {
+              "end": 42,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-K062EX"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-T7E0R1",
+      "items": [
+        "sha256:36b109aca321d5151d7e7283bbcde816cbd588f065d5a8676fc7e36a95e92d76"
+      ],
+      "reason": "The mcp dev extra's neighbouring ranges changed while Pyrefly's declaration stood; its realization was re-anchored at the candidate bytes without a meaning change.",
+      "revision": 1,
+      "subject": "INV-Y212FN"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-VJKQ1C",
+      "items": [],
+      "reason": "Audited docs/design/python-evidence-system.md at this leaf's candidate: the two added test modules are declared in the architecture-fitness and unit-regression lanes and on the existing consumer rows, and the page's lane, ownership and evidence rules remain accurate.",
+      "revision": 37,
+      "subject": "DPD-ZMQ523"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-W0Y8DS",
+      "items": [
+        "sha256:a18c8e1145ee38fa14e18ee430a97c8b3a2174ffa79ebb63ba2270e0aae28595"
+      ],
+      "reason": "The repository overview gained the paragraph that states the range-and-exact-lock rule, the documented exception page and the two refresh paths.",
+      "sources": [
+        {
+          "blob": "6324d401a069f4020efcf0ff07442724b52f47c2",
+          "path": ".dagger/.python-version"
+        },
+        {
+          "blob": "3aa6462a077d656f5430cbf89522d6e997508b86",
+          "path": ".dagger/pyproject.toml"
+        },
+        {
+          "blob": "6408626097b01be15723fb3e92bd22c21f665ed8",
+          "path": ".github/renovate.json5"
+        },
+        {
+          "blob": "1a612b68b41c66ab70acb3618aa0606ae99f10ef",
+          "path": ".github/workflows/dependency-refresh.yml"
+        },
+        {
+          "blob": "5e6e4fdec1252362218edcbfbef11b6dec0c3ef5",
+          "path": "dashboard/package.json"
+        },
+        {
+          "blob": "fa07833d0c6b25f6e4f3be0b108d2507dad8276f",
+          "path": "docs/dependency-policy.md"
+        }
+      ],
+      "subject": "onboarding:overview"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-X3PPC8",
+      "items": [],
+      "reason": "Audited docs/install/README.md at this leaf's candidate: its five install steps and platform list name no dependency declaration or exact pin and remain accurate.",
+      "revision": 18,
+      "subject": "DPD-XV7QBE"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-X6MNVE",
+      "items": [
+        "sha256:377cf2189c5bf6c49701857c569ea0d38d0cd711962b1524aba8816820a0878f"
+      ],
+      "reason": "Audited CONTRIBUTING.md at this leaf's candidate: its new Dependencies and lock refresh section states the rule, points to the dependency policy and names the lock regeneration commands, while its development, hook and pull-request procedures remain accurate.",
+      "revision": 35,
+      "subject": "DPD-78737N"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b29477da09b1f6de2dd305ddc158c39d11c47846",
+            "content": "sha256:9905e2e861b64bc5a2866e49bc32e0977be38a9eb5ecf25822bad8c5cb47ad53",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/llms.txt"
+          },
+          "before": {
+            "blob": "a1ea11a061d1871a9bc98ca23a6d8743d7006035",
+            "content": "sha256:fa51e92de221840cf442d04108c75d0dcdbb71397d501182efcb304db1492796",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/llms.txt"
+          },
+          "id": "RLZ-PYN607"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-YBKHX8",
+      "items": [
+        "sha256:7dcc751191611e04ee3b4752c09e17e7dec05152b6d39ffffd37fe8ecbfb5093"
+      ],
+      "reason": "The docs successor added the dependency-policy link to docs/llms.txt; the repository-documentation realization at that path was re-anchored at the candidate bytes without a meaning change, and the roles-page realization and its proof were untouched.",
+      "revision": 1,
+      "subject": "INV-3ZXAD9"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-1PBH5A",
+          "revision": 1
+        },
+        {
+          "id": "INV-3ZXAD9",
+          "revision": 1
+        },
+        {
+          "id": "INV-4R5HAZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-HD8CC1",
+          "revision": 1
+        },
+        {
+          "id": "INV-HE32N8",
+          "revision": 1
+        },
+        {
+          "id": "INV-HPD40B",
+          "revision": 1
+        },
+        {
+          "id": "INV-J4MDWS",
+          "revision": 1
+        },
+        {
+          "id": "INV-SAK9RR",
+          "revision": 1
+        },
+        {
+          "id": "INV-VETCYM",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-YXK400",
+      "items": [
+        "sha256:0559dc92a09175fcefe5c9bfdeb75d5ce166219564c04136ada6ce0899da132e"
+      ],
+      "reason": "Examined all nine members against the two-line docs/llms.txt successor: only INV-A3XH71's and INV-3ZXAD9's documentation realizations re-anchored, their obligations are unchanged, and the consolidation-pass guarantee this family states holds as written.",
+      "revision": 1,
+      "subject": "FAM-7ZPFMC"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-Z1RKG6",
+      "items": [
+        "sha256:8e46b8920913a7ea3cedcc64753a6f2a7a9a138f7860d9ebcb29460bd4818a5c"
+      ],
+      "reason": "Added the dependency-policy refresh registration section and moved the catalog's stated module populations to the current 710/25/865.",
+      "sources": [
+        {
+          "blob": "6c4f036e7da4e5257653267aee29dfaa156c2fa7",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test-evidence-lanes.toml"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-Z5S3A1",
+      "items": [],
+      "reason": "Audited docs/host.md at this leaf's candidate: its host, pin and provisioning statements describe the Paseo contract and the runtime lines, which this leaf leaves exact, and they remain accurate.",
+      "revision": 29,
+      "subject": "DPD-K2QMWQ"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-ZK6ZSH",
+      "items": [
+        "sha256:8b1dcd12dc38089397e5a05fea9dbb56aaf189d628a27758af32d35de7a47e78"
+      ],
+      "reason": "Reviewed the plugin manifest card: its statements about the exact host SDK pin and the file list stand, and it never named the react ranges that widened.",
+      "sources": [
+        {
+          "blob": "58b2160c620973e54ba8c5c1612367c9c25f00db",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/package.json"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/package.json"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "751bd3322e9e1ff712b248bdd0c48e0c428e48c9",
+            "content": "sha256:e2261d88cd10dfd574603c9518af31e32ffcb80f2b41cd6755a0ac5be8176d4f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "6c1c5738a22e83a22c207c5ddd783ab62ae96e8b",
+            "content": "sha256:c4064e0220bae5d40e940ec0082800d24c41b915023f338d5a7204fdc38ed6ec",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-8RHQED"
+        },
+        {
+          "after": {
+            "blob": "6c4f036e7da4e5257653267aee29dfaa156c2fa7",
+            "content": "sha256:f203d0145adcdee3b60c772c5abbecea6f9aa155674e000a17164f3e2db2782e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "1dae4f3b3a474a300ab7acdccc2332a43fcb49b9",
+            "content": "sha256:3be9a4614923e53c0b4975423b9f9e5e00509fc01ef22cc92d7b4cfbe92fa6e2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-MC12B0"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-ZR2W0W",
+      "items": [
+        "sha256:c17adacdeb35a516e45edf439b12d4ea4ec33a44b0b64dfbb5cfa501335525aa"
+      ],
+      "reason": "Both evidence catalogs gained exact consumer rows for the two DEP-L11 test modules; the two realizations were re-anchored without a meaning change.",
+      "revision": 3,
+      "subject": "INV-H1BCMX"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:451d0603ea0d8bd660617527d8687c44f2f94d55aca96dc5dfe274571f1a8744",
+      "record": "DEC-WH5VW3",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-28T19:03:30+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L11",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "91a534d3-6811-4d17-bf67-de435db0e303",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:747567537927349b59f6a712f8a20557c17331256e0fd9c7348acdc20f51cd8c",
+      "record": "DPD-06057Y",
+      "revision": 19,
+      "writer": {
+        "at": "2026-11-28T19:03:30+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L11",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "91a534d3-6811-4d17-bf67-de435db0e303",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:a4c843e739df99a7a13f161a9ea7aebedef46ffb8d76dde10aff5070fcd1a572",
+      "record": "DPD-0K35N0",
+      "revision": 15,
+      "writer": {
+        "at": "2026-11-28T19:03:30+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L11",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "91a534d3-6811-4d17-bf67-de435db0e303",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:7da90a82dc5fa23c06b41b92bdad48bc003c44dd2915518640af3eed91d9df52",
+      "record": "DPD-633P3W",
+      "revision": 23,
+      "writer": {
+        "at": "2026-11-28T19:44:54+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L11",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "91a534d3-6811-4d17-bf67-de435db0e303",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:5a95d6c8fc201ab61c74fb61826f2f0315b096b2f3381bee974567adb13280bb",
+      "record": "DPD-78737N",
+      "revision": 35,
+      "writer": {
+        "at": "2026-11-28T19:03:30+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L11",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "91a534d3-6811-4d17-bf67-de435db0e303",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:d479fcad86b3bfc8b53d6a6e31bd4a3f03bbb755600a70af843ccd74c096c533",
+      "record": "DPD-86HJGF",
+      "revision": 33,
+      "writer": {
+        "at": "2026-11-28T19:03:30+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L11",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "91a534d3-6811-4d17-bf67-de435db0e303",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:f51cfd144a7dae35b5dbfbf3cb3128675d63a4d62a25d9babb7dc00e2eadb46a",
+      "record": "DPD-8PE0G9",
+      "revision": 24,
+      "writer": {
+        "at": "2026-11-28T19:03:30+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L11",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "91a534d3-6811-4d17-bf67-de435db0e303",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:ef82e740ff35c1afcddb32d28b6bfb58554e66ba9237f6fab79aa99e10476c88",
+      "record": "DPD-CZBR1Q",
+      "revision": 26,
+      "writer": {
+        "at": "2026-11-28T19:03:30+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L11",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "91a534d3-6811-4d17-bf67-de435db0e303",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:0e8e12287ceaf8932632e1780fe32cf75522dfb060bf30af1a1c1815938d1aa3",
+      "record": "DPD-FR0VZP",
+      "revision": 13,
+      "writer": {
+        "at": "2026-11-28T19:03:30+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L11",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "91a534d3-6811-4d17-bf67-de435db0e303",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:5cabb1709eadfe734c77310fc5b6233e6c0d75121f9236eff83234ac7b6446c4",
+      "record": "DPD-GHEXS9",
+      "revision": 20,
+      "writer": {
+        "at": "2026-11-28T19:03:30+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L11",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "91a534d3-6811-4d17-bf67-de435db0e303",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:0a00fe3793adf8692c829b1bb0b89337f1d69ebbf9403f8efd142889ced9ed43",
+      "record": "DPD-K2QMWQ",
+      "revision": 29,
+      "writer": {
+        "at": "2026-11-28T19:03:30+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L11",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "91a534d3-6811-4d17-bf67-de435db0e303",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:d17797ca1bb790d0f7c1c69a3f26b207d9c07b17f571ce15e768101de6bbe37e",
+      "record": "DPD-Q4APMS",
+      "revision": 37,
+      "writer": {
+        "at": "2026-11-28T19:03:30+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L11",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "91a534d3-6811-4d17-bf67-de435db0e303",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:dd31b945a9ff7b89e61b829ec3f047923da0509ab9a7a7e2c5d42fe51bff3e98",
+      "record": "DPD-XV7QBE",
+      "revision": 18,
+      "writer": {
+        "at": "2026-11-28T19:03:30+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L11",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "91a534d3-6811-4d17-bf67-de435db0e303",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:ac7b46a158eedd76798af66b2afa6560445d89d366b74ce7b89ebe55bece6db2",
+      "record": "DPD-ZMQ523",
+      "revision": 37,
+      "writer": {
+        "at": "2026-11-28T19:03:30+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L11",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "91a534d3-6811-4d17-bf67-de435db0e303",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:bb582eb45f855e71470aeadfa3ba03e10f7a9ed6463d046032eb34fe51a72c1c",
+      "record": "DPD-ZT8YY7",
+      "revision": 51,
+      "writer": {
+        "at": "2026-11-28T19:03:30+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L11",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "91a534d3-6811-4d17-bf67-de435db0e303",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:8fbadfa0a1ffc5165c19440e1f5e69c9b7a81e6cc1bcf843040a90e7eaccb0cc",
+      "record": "INV-41H1CS",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-28T19:03:30+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L11",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "91a534d3-6811-4d17-bf67-de435db0e303",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    }
+  ]
+}

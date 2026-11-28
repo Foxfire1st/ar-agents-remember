@@ -1,11 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "0b0419690d12100ee208d0d34680df87b9edb6fb",
-    "commit": "995a84835c85c216acc71e6f2ff0802b326792d1",
+    "codeTree": "5b672fe16318aeb783cacdaaae6881cc8323bb5f",
+    "commit": "feac00881108452a5308f5ae3222cf47d92b4d7f",
     "role": "curator",
-    "statement": "Audited docs/reference/repository-certification-profile.md at post-sync code tree 0b0419690d12: touched stands_on files (mcp/certification-profile-v1.json, mcp/pyproject.toml, repository_profiles/canonical.py, planning.py, quality/gate.py) renamed the Gate-1 rail to python-typecheck and added behavior-preserving typing adjustments; profile schema specification remains tool-neutral and accurate.",
-    "task": "261125-DEP-L8",
-    "uncommitted": true
+    "statement": "Audited docs/reference/repository-certification-profile.md at the re-synced candidate: the page states the profile's format and run rules and names no rail inventory or publication count, so the retired Codex probe rail leaves it accurate; the profile link was re-recorded at the new bytes.",
+    "task": "261125-DEP-L11",
+    "uncommitted": false
   },
   "document": "docs/reference/repository-certification-profile.md",
   "id": "DPD-FR0VZP",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 12,
+  "revision": 14,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -96,7 +96,7 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "f73735bea917e96b9b5cc762dbf04109a6fd4715",
+      "blob": "be2f723338b8e84844d9e966c3d42f3df4b89148",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -128,20 +128,23 @@
       "path": ".dagger/src/agents_remember_quality/profile_execution.py"
     },
     {
-      "blob": "a78c5cbc4186f45b1736dc3dc2b431b1df996348",
+      "blob": "aee246cb0e15687b5baf01465a453b611543a85c",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     }
   ],
   "writer": {
-    "at": "2026-11-28T04:34:14+01:00",
+    "at": "2026-11-28T20:20:22+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261125-DEP-L8",
-    "model": "gemini-4-neon-high",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L11",
+    "model": "deepseek:deepseek-flash",
     "role": "curator",
-    "seat": "40e76d23-43e0-5148-8dbe-ec857dd4f623",
-    "task": "261125-DEP"
+    "seat": "91a534d3-6811-4d17-bf67-de435db0e303",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
   }
 }

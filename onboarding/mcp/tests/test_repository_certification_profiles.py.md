@@ -6,7 +6,7 @@
 
 ## Purpose
 
-Exercises portable repository-owned Gate 1–4 profiles using distinct fixture languages and adapters. It checks digest invalidation, preservation of earlier gate identities after a later edit, explicit not-applicable gates, confined selector/decoder outputs, refusal of unreasoned targeted expansion and invalid-graph rejection before compilation. The predecessor teardown-prerequisite case was removed with the old orchestration; it is not part of this module's retained test population.
+Exercises portable repository-owned Gate 1–4 profiles using distinct fixture languages and adapters. It checks digest invalidation, preservation of earlier gate identities after a later edit, explicit not-applicable gates, confined selector/decoder outputs, refusal of unreasoned targeted expansion and invalid-graph rejection before compilation. It also checks that the shipped profile's selector configuration digest equals its ownership authority's and that the targeted selection omits full-tree layering while the full selection keeps it. The predecessor teardown-prerequisite case was removed with the old orchestration; it is not part of this module's retained test population.
 
 > Retained earlier card wording; superseded by the current account above:
 > refusal of unreasoned targeted expansion, passing teardown prerequisites and invalid-graph rejection before compilation.
@@ -59,6 +59,9 @@ to removed methods are superseded by this current inventory.
 - Repository profile selector refuses an unadmitted absolute output [7]
 - Selector result refuses unreasoned output and targeted full expansion [8]
 - Invalid graphs refuse before plan compilation [10]
+
+- The shipped profile's selector configuration digest equals the ownership authority's computed digest. [11]
+- The targeted selection omits full-tree layering while the full selection keeps it in Gate 1. [12]
 
 
 ### Cross-Repo References

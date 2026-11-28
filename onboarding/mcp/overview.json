@@ -787,12 +787,10 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a78c5cbc4186f45b1736dc3dc2b431b1df996348",
-            "content": "sha256:896fdd7b511626d78b5cabb93db1be4c16a9e801b46276eef3d039c681d2cdbb",
+            "blob": "aee246cb0e15687b5baf01465a453b611543a85c",
+            "content": "sha256:c930824e77ee6cf5e003c223a1eef040e7ed9422c3d4255de1d4e214d8357484",
             "locator": {
-              "end": 27,
-              "kind": "line_range",
-              "start": 22
+              "kind": "file"
             },
             "path": "mcp/pyproject.toml"
           },
@@ -4259,12 +4257,10 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a78c5cbc4186f45b1736dc3dc2b431b1df996348",
-            "content": "sha256:a54495272c498240b0b62b979361f67333f5a98614710880ec29424282256341",
+            "blob": "aee246cb0e15687b5baf01465a453b611543a85c",
+            "content": "sha256:c930824e77ee6cf5e003c223a1eef040e7ed9422c3d4255de1d4e214d8357484",
             "locator": {
-              "end": 28,
-              "kind": "line_range",
-              "start": 22
+              "kind": "file"
             },
             "path": "mcp/pyproject.toml"
           },

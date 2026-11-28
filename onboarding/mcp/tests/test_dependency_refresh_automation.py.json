@@ -1,0 +1,273 @@
+{
+  "path": "mcp/tests/test_dependency_refresh_automation.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "997b1c5c7a4adb63181abe87d9336a16631d241e",
+        "content": "sha256:2005b2e1c6438a6ffd580cdf457d12b303e288507116be8a39ad0ed94891ce3e",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_policy_names_every_exact_carrier_it_keeps"
+        }
+      },
+      "facet": "The policy page names every exact carrier the repository keeps.",
+      "id": "PRF-1VFKBF",
+      "invariant": "INV-41H1CS",
+      "origin": {
+        "handoffEntry": "dep-l11-pinning-policy",
+        "leaf": "261125-DEP-L11"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "997b1c5c7a4adb63181abe87d9336a16631d241e",
+        "content": "sha256:cb8660df554ca9e9939a51d46613ccee6afbb298386454a4953376ae59a51555",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_playwright_regex_matches_the_module_and_the_profile"
+        }
+      },
+      "facet": "The Docker manager's regex matches the module's and the profile's Playwright image and digest, so neither carrier is left unrefreshed.",
+      "id": "PRF-40J571",
+      "invariant": "INV-41H1CS",
+      "origin": {
+        "handoffEntry": "dep-l11-pinning-policy",
+        "leaf": "261125-DEP-L11"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "997b1c5c7a4adb63181abe87d9336a16631d241e",
+        "content": "sha256:dc20a0539f5f0340657f546748616eaf1d62c23e262cbd1c72ee055968f4c786",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_every_label_the_fallback_uses_is_created_by_the_fallback"
+        }
+      },
+      "facet": "Every label the fallback workflow uses is created by that workflow before the pull request call.",
+      "id": "PRF-M6HZ1F",
+      "invariant": "INV-41H1CS",
+      "origin": {
+        "handoffEntry": "dep-l11-pinning-policy",
+        "leaf": "261125-DEP-L11"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "997b1c5c7a4adb63181abe87d9336a16631d241e",
+        "content": "sha256:4e1455155b54656c35bb0c5363a4e469152541d0469edf59767d557d21656a3b",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_host_contract_rule_allows_lockfile_maintenance_only"
+        }
+      },
+      "facet": "The host package rule disables only ordinary update types and global lockfile maintenance stays enabled.",
+      "id": "PRF-MGC3RF",
+      "invariant": "INV-41H1CS",
+      "origin": {
+        "handoffEntry": "dep-l11-pinning-policy",
+        "leaf": "261125-DEP-L11"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "997b1c5c7a4adb63181abe87d9336a16631d241e",
+        "content": "sha256:87289a81b5183d4b2f0bc66decb687918460a8df21386239f13497f36415bbc8",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_module_and_profile_playwright_carriers_agree"
+        }
+      },
+      "facet": "The module's own image constant equals the profile's reference, digests and node identities, so a one-carrier move fails.",
+      "id": "PRF-N5A7D8",
+      "invariant": "INV-41H1CS",
+      "origin": {
+        "handoffEntry": "dep-l11-pinning-policy",
+        "leaf": "261125-DEP-L11"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "997b1c5c7a4adb63181abe87d9336a16631d241e",
+        "content": "sha256:1f6678abda840f985d30a06e31d3bf0f9151234d63e9fe6ae8507ae637b6af04",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_profile_digest_and_runtime_identity_carriers_match_the_image_reference"
+        }
+      },
+      "facet": "The profile's image reference, every image digest and every node Playwright identity name one image.",
+      "id": "PRF-NV7JGG",
+      "invariant": "INV-41H1CS",
+      "origin": {
+        "handoffEntry": "dep-l11-pinning-policy",
+        "leaf": "261125-DEP-L11"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "997b1c5c7a4adb63181abe87d9336a16631d241e",
+        "content": "sha256:0f88c8d5af986e3faea552e0ab08775581e3a3d28b0c193d21bd5f468c4bd660",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_osv_action_is_pinned_by_a_commit_digest"
+        }
+      },
+      "facet": "The OSV reusable workflow is pinned by a 40-character commit digest naming its release.",
+      "id": "PRF-RD35BH",
+      "invariant": "INV-41H1CS",
+      "origin": {
+        "handoffEntry": "dep-l11-pinning-policy",
+        "leaf": "261125-DEP-L11"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "997b1c5c7a4adb63181abe87d9336a16631d241e",
+        "content": "sha256:16d9ea8220f89e4541b90984eb3d0f8d8d39735791f02f5455a8e8e1b2eb8ae1",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_declared_constraints_are_ranges_outside_the_documented_exact_pins"
+        }
+      },
+      "facet": "The Python, dashboard and plugin manifests declare ranges, with only the two documented exact pins left in their declarations.",
+      "id": "PRF-XCFM83",
+      "invariant": "INV-41H1CS",
+      "origin": {
+        "handoffEntry": "dep-l11-pinning-policy",
+        "leaf": "261125-DEP-L11"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "The Docker manager's regex matches both the module's and the profile's Playwright image and digest.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "997b1c5c7a4adb63181abe87d9336a16631d241e",
+            "content": "sha256:cb8660df554ca9e9939a51d46613ccee6afbb298386454a4953376ae59a51555",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_playwright_regex_matches_the_module_and_the_profile"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "The profile's image reference, digests and node Playwright identities agree with one image.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "997b1c5c7a4adb63181abe87d9336a16631d241e",
+            "content": "sha256:1f6678abda840f985d30a06e31d3bf0f9151234d63e9fe6ae8507ae637b6af04",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_profile_digest_and_runtime_identity_carriers_match_the_image_reference"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "The module's `PLAYWRIGHT_IMAGE` equals the profile's reference, digests and node identities, so a one-carrier move fails.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "997b1c5c7a4adb63181abe87d9336a16631d241e",
+            "content": "sha256:87289a81b5183d4b2f0bc66decb687918460a8df21386239f13497f36415bbc8",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_module_and_profile_playwright_carriers_agree"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "Every label the fallback uses is created by the fallback.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "997b1c5c7a4adb63181abe87d9336a16631d241e",
+            "content": "sha256:dc20a0539f5f0340657f546748616eaf1d62c23e262cbd1c72ee055968f4c786",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_every_label_the_fallback_uses_is_created_by_the_fallback"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "5": {
+      "note": "The host contract rule disables only ordinary update types and leaves lockfile maintenance enabled.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "997b1c5c7a4adb63181abe87d9336a16631d241e",
+            "content": "sha256:4e1455155b54656c35bb0c5363a4e469152541d0469edf59767d557d21656a3b",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_host_contract_rule_allows_lockfile_maintenance_only"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "6": {
+      "note": "The OSV reusable workflow is pinned by a 40-character commit digest naming v2.7.1.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "997b1c5c7a4adb63181abe87d9336a16631d241e",
+            "content": "sha256:0f88c8d5af986e3faea552e0ab08775581e3a3d28b0c193d21bd5f468c4bd660",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_osv_action_is_pinned_by_a_commit_digest"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "7": {
+      "note": "Declared Python and npm constraints are ranges outside the two documented exact pins.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "997b1c5c7a4adb63181abe87d9336a16631d241e",
+            "content": "sha256:16d9ea8220f89e4541b90984eb3d0f8d8d39735791f02f5455a8e8e1b2eb8ae1",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_declared_constraints_are_ranges_outside_the_documented_exact_pins"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "8": {
+      "note": "The policy names every exact carrier it keeps.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "997b1c5c7a4adb63181abe87d9336a16631d241e",
+            "content": "sha256:2005b2e1c6438a6ffd580cdf457d12b303e288507116be8a39ad0ed94891ce3e",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_policy_names_every_exact_carrier_it_keeps"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

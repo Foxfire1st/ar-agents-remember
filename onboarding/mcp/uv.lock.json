@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "d72c5cc38b72865655eefe45c72ea38c138e95e5",
+        "blob": "35f277a285b6c041cf337966e41f76d05a3166e8",
         "content": "sha256:a9e5a6f6494328d7ccae71bf060ee488d1557ff8578092f9dae9981487fb2942",
         "locator": {
           "end": 7,
@@ -22,8 +22,25 @@
     },
     {
       "anchor": {
-        "blob": "d72c5cc38b72865655eefe45c72ea38c138e95e5",
-        "content": "sha256:b06e1b192818183185bd5a6ff61fdf1261ebcb137f240c134948d45595fd38c4",
+        "blob": "35f277a285b6c041cf337966e41f76d05a3166e8",
+        "content": "sha256:c04eb426e0ff0f59248340533a136e0f7963f71b8b2a50899b9f82f3d104f3d0",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-D34EAS",
+      "invariant": "INV-41H1CS",
+      "origin": {
+        "handoffEntry": "dep-l11-pinning-policy",
+        "leaf": "261125-DEP-L11"
+      },
+      "rationale": "Records the exact resolved builds, including the single `apsw` and `ruff` resolutions the ranges admit.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "35f277a285b6c041cf337966e41f76d05a3166e8",
+        "content": "sha256:c04eb426e0ff0f59248340533a136e0f7963f71b8b2a50899b9f82f3d104f3d0",
         "locator": {
           "kind": "file"
         }
@@ -39,8 +56,8 @@
     },
     {
       "anchor": {
-        "blob": "d72c5cc38b72865655eefe45c72ea38c138e95e5",
-        "content": "sha256:b06e1b192818183185bd5a6ff61fdf1261ebcb137f240c134948d45595fd38c4",
+        "blob": "35f277a285b6c041cf337966e41f76d05a3166e8",
+        "content": "sha256:c04eb426e0ff0f59248340533a136e0f7963f71b8b2a50899b9f82f3d104f3d0",
         "locator": {
           "kind": "file"
         }
@@ -61,7 +78,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d72c5cc38b72865655eefe45c72ea38c138e95e5",
+            "blob": "35f277a285b6c041cf337966e41f76d05a3166e8",
             "content": "sha256:a5e9e10114a21243e4658daac6c41a27bb55f4298326e95724f037b42f8d3a6a",
             "locator": {
               "end": 20,
