@@ -1,9 +1,9 @@
 {
   "confirmed": {
-    "codeTree": "a663cc8cdbbe8b6a98a5d3b4830f48a968f92b73",
-    "commit": "4a281cf4e9af11397f044034f70fe4fcd2d6ff94",
+    "codeTree": "5b672fe16318aeb783cacdaaae6881cc8323bb5f",
+    "commit": "feac00881108452a5308f5ae3222cf47d92b4d7f",
     "role": "curator",
-    "statement": "Audited CONTRIBUTING.md at this leaf's candidate: its new Dependencies and lock refresh section states the rule, points to the dependency policy and names the lock regeneration commands, while its development, hook and pull-request procedures remain accurate.",
+    "statement": "Audited CONTRIBUTING.md at the re-synced candidate: BUG-R66 retired the dead Codex probe rail and refreshed the profile digest, which leaves its certification pointer, development setup and pull-request procedure accurate; the profile link was re-recorded at the new bytes.",
     "task": "261125-DEP-L11",
     "uncommitted": false
   },
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 35,
+  "revision": 36,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -76,7 +76,7 @@
       "path": ".dagger/src/agents_remember_quality/main.py"
     },
     {
-      "blob": "f73735bea917e96b9b5cc762dbf04109a6fd4715",
+      "blob": "be2f723338b8e84844d9e966c3d42f3df4b89148",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -212,7 +212,7 @@
     }
   ],
   "writer": {
-    "at": "2026-11-28T19:03:30+01:00",
+    "at": "2026-11-28T20:20:22+01:00",
     "by": "agent",
     "effort": "unknown",
     "harness": "hermes",
