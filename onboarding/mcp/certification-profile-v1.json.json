@@ -106,7 +106,7 @@
       ]
     },
     "4": {
-      "note": "44 report paths include 28 rail-evidence captures; the retired Codex probe rail, its artifact and the ambient and teardown publications are removed.",
+      "note": "44 report paths include 28 rail-evidence captures; the retired Codex probe rail and its rail-evidence capture are gone, its optional codex-probe.json path remains declared, and no ambient or teardown publication exists.",
       "targets": [
         {
           "anchor": {
