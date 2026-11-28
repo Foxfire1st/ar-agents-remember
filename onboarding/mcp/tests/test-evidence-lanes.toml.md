@@ -6,7 +6,7 @@
 
 ## Purpose
 
-The canonical evidence-lane catalog: which test modules belong to which lane, so a leaf's checks can name the population they ran. Membership declares the selected population, never that an invocation ran or passed. The current parsed catalog declares 709 unit-regression (including `test_wave1a_tool_inspections.py` alongside `test_multi_language_catalog_soundness.py`, `test_developer_messages_taskless.py`, `test_language_catalog_and_lazy_cache.py`, `test_language_set_and_tags_engine.py`, `test_code_quality_dashboard_lint_scope.py`, `test_family_row_writer_gate_alignment.py`, `test_crossing_merge_writer_stamp.py`, `test_dependent_deferrals.py`, `test_dependent_deferrals_gate_and_replay.py`, `test_held_reset_delivery.py`, `test_kno_r07_briefs_and_pairing.py`, `test_kno_r07_knowledge_queries.py`, `test_knowledge_state_conversion_verdict_ref.py`, `test_launch_identity_brief.py`, `test_launch_identity_confirmation.py`, `test_master_end_document_staleness.py`, `test_memory_verdict_ref.py`, `test_provider_limit_suppression.py`, `test_server_bindings.py`, `test_state_conversion_worklist.py`, and `test_unified_tree_sitter_highlights.py`), 3 public-contract, 126 integration (including `test_standalone_master_pr_finalize.py`), 24 architecture-fitness, and 1 stress-durability member (863 total); stress-durability selects the native stdio memory regression, and provider-conformance and migration are empty. No module sits in two lanes, no lane repeats a module, and every named module exists on this tree. The integration lane includes `test_closed_held_store.py` and `test_role_launch_terminal_publication.py`.
+The canonical evidence-lane catalog: which test modules belong to which lane, so a leaf's checks can name the population they ran. Membership declares the selected population, never that an invocation ran or passed. The current parsed catalog declares 710 unit-regression (including `test_wave1a_tool_inspections.py` alongside `test_multi_language_catalog_soundness.py`, `test_developer_messages_taskless.py`, `test_language_catalog_and_lazy_cache.py`, `test_language_set_and_tags_engine.py`, `test_code_quality_dashboard_lint_scope.py`, `test_family_row_writer_gate_alignment.py`, `test_crossing_merge_writer_stamp.py`, `test_dependent_deferrals.py`, `test_dependent_deferrals_gate_and_replay.py`, `test_held_reset_delivery.py`, `test_kno_r07_briefs_and_pairing.py`, `test_kno_r07_knowledge_queries.py`, `test_knowledge_state_conversion_verdict_ref.py`, `test_launch_identity_brief.py`, `test_launch_identity_confirmation.py`, `test_master_end_document_staleness.py`, `test_memory_verdict_ref.py`, `test_provider_limit_suppression.py`, `test_server_bindings.py`, `test_state_conversion_worklist.py`, `test_tokens.py`, and `test_unified_tree_sitter_highlights.py`), 3 public-contract, 126 integration (including `test_standalone_master_pr_finalize.py`), 25 architecture-fitness, and 1 stress-durability member (865 total); stress-durability selects the native stdio memory regression, and provider-conformance and migration are empty. No module sits in two lanes, no lane repeats a module, and every named module exists on this tree. The integration lane includes `test_closed_held_store.py` and `test_role_launch_terminal_publication.py`.
 
 The integration lane selects the crossing dependent writer test once. It checks that the mounted dry plan uses the settled code tree and that the branch name resolves to its commit.
 
@@ -117,6 +117,10 @@ Source declarations, mirrors and fixture assertions are not executed acceptance.
 
 The seven modules are each selected once in `unit-regression`, in the list's canonical order beside their neighbours: `test_curator_instruction_wording.py` after the curator-coherence modules, `test_memory_case_ranges.py` after `test_memory_branch_authority.py`, `test_reconsideration_recovery.py` and `test_reconsideration_repoint.py` after `test_reader_timeline_spill.py`, and `test_writer_case_proofs.py`, `test_writer_command_layouts.py` and `test_writer_command_raise.py` before `test_writer_correction_history.py`. Membership is the catalog's own selection, so it certifies no invocation, timing or pass.
 
+## Dependency-policy refresh registration
+
+`mcp/tests/test_dependency_refresh_automation.py` is selected once in `architecture-fitness`, beside the dependency ownership and evidence-lane modules. `mcp/tests/test_tokens.py` is selected once in `unit-regression`, in the list's canonical order beside `test_token_names.py`. Membership is the catalog's own selection, so it certifies no invocation, timing or pass.
+
 ## Publication-settings and merge-admission registration
 
 `test_landing_workflow_setting.py` and `test_publication_merge_admission.py` are each selected once in `unit-regression`, in the list's canonical order. The first covers the landing-workflow setting: the missing key that means `local`, the two implemented values, and the refusals for an explicit null, a non-string and an unknown name. The second covers the publication merge: ordered parents `(B, H)` with `H`'s tree, the shapes that are refused, and the unreadable authority, which grants nothing and does not raise. It does not cover the unreadable-tree refusal: the wrapper raises its own unreadable error when the merge's parents or tree cannot be read, and no case in this module proves that path. Membership is the catalog's own selection, so it certifies no invocation, timing or pass.
@@ -157,7 +161,7 @@ The existing unit-regression lane declares the four surviving L192 regression mo
 
 Membership selects evidence without proving invocation.
 
-`test_memory_quality_source_files.py` is declared in integration. The current catalog has 862 modules, including 126 integration modules; membership selects evidence and claims no execution result.
+`test_memory_quality_source_files.py` is declared in integration. The current catalog has 865 modules, including 126 integration modules; membership selects evidence and claims no execution result.
 
 `test_role_tool_scope.py` is declared once, in unit-regression, between `test_role_step_up.py` and `test_route_index_memory_scope.py`; membership selects evidence and certifies no invocation.
 
@@ -199,7 +203,7 @@ Membership selects evidence without proving invocation.
 
 - The seven lane identities remain declared; this is membership, not execution.
 
-- The lane catalog declares seven lanes and 862 distinct module paths: 708 unit-regression, 3 public-contract, 126 integration, 24 architecture-fitness and one stress-durability module. Stress-durability selects the native stdio memory regression. Provider-conformance and migration are empty. These source declarations establish no execution or passing result.
+- The lane catalog declares seven lanes and 865 distinct module paths: 710 unit-regression, 3 public-contract, 126 integration, 25 architecture-fitness and one stress-durability module. Stress-durability selects the native stdio memory regression. Provider-conformance and migration are empty. These source declarations establish no execution or passing result.
 - The current catalog selects `test_landing_workflow_setting.py` and `test_publication_merge_admission.py`, the existing explainer suites, and `test_dashboard_autostart_after_discovery.py`. The after-discovery suite’s source asserts scheduling after the discovery answer and a no-list first-call fallback through one latch. Membership names the selected population and supplies no invocation or passing result.
 
 - The catalog retains the after-discovery, explainer, publication and landing-workflow cases and the four surviving L192 regression modules; the five removed provider-specific L192 suites and the retired provider-current-state suite have no lane registration.
@@ -282,19 +286,19 @@ Membership selects evidence without proving invocation.
 - `mcp/tests/test_master_end_document_staleness.py` is declared once in `unit-regression` in canonical order; membership selects evidence and certifies no invocation. [912]
 
 
-- `mcp/tests/test_state_conversion_worklist.py` is registered once in `unit-regression` at line 611 (708 unit-regression, 862 total). [913]
+- `mcp/tests/test_state_conversion_worklist.py` is registered once in `unit-regression` at line 611 (710 unit-regression, 865 total). [913]
 
 - `mcp/tests/test_kno_r07_briefs_and_pairing.py` and `mcp/tests/test_kno_r07_knowledge_queries.py` are declared once each in `unit-regression` in canonical order; membership selects evidence and certifies no invocation. [934]
 
 
-- `mcp/tests/test_provider_limit_suppression.py` is registered once in `unit-regression` at line 472 (708 unit-regression, 862 total). [936]
+- `mcp/tests/test_provider_limit_suppression.py` is registered once in `unit-regression` at line 472 (710 unit-regression, 865 total). [936]
 
 - The current lane catalog retains host-module and other declared populations; lists select evidence and do not establish execution. [925]
 - The current lane catalog declares test populations; no invocation or pass is implied. [926]
 - The current lane catalog retains host-module and other declared populations; lists select evidence and do not establish execution. [927]
 - The seven lane identities remain declared; this is membership, not execution. [928]
-- The lane catalog declares 863 distinct modules across seven lanes: 709 unit-regression, 3 public-contract, 126 integration, 24 architecture-fitness and one stress-durability module. Provider-conformance and migration are empty. These source declarations establish no execution or passing result. [929]
-- The lane catalog declares 863 distinct modules across seven lanes: 709 unit-regression, 3 public-contract, 126 integration, 24 architecture-fitness and one stress-durability module. Provider-conformance and migration are empty. These source declarations establish no execution or passing result. [930]
-- The lane catalog declares 863 distinct modules across seven lanes: 709 unit-regression, 3 public-contract, 126 integration, 24 architecture-fitness and one stress-durability module. Provider-conformance and migration are empty. These source declarations establish no execution or passing result. The catalog retains the after-discovery, explainer, publication and landing-workflow cases and the four surviving L192 regression modules (the five removed provider-specific L192 suites are absent). The retired provider-current-state suite has no lane registration. [931]
-- The lane catalog declares 863 distinct modules across seven lanes: 709 unit-regression, 3 public-contract, 126 integration, 24 architecture-fitness and one stress-durability module. Provider-conformance and migration are empty. These source declarations establish no execution or passing result. [932]
+- The lane catalog declares 865 distinct modules across seven lanes: 710 unit-regression, 3 public-contract, 126 integration, 25 architecture-fitness and one stress-durability module. Provider-conformance and migration are empty. These source declarations establish no execution or passing result. [929]
+- The lane catalog declares 865 distinct modules across seven lanes: 710 unit-regression, 3 public-contract, 126 integration, 25 architecture-fitness and one stress-durability module. Provider-conformance and migration are empty. These source declarations establish no execution or passing result. [930]
+- The lane catalog declares 865 distinct modules across seven lanes: 710 unit-regression, 3 public-contract, 126 integration, 25 architecture-fitness and one stress-durability module. Provider-conformance and migration are empty. These source declarations establish no execution or passing result. The catalog retains the after-discovery, explainer, publication and landing-workflow cases and the four surviving L192 regression modules (the five removed provider-specific L192 suites are absent). The retired provider-current-state suite has no lane registration. [931]
+- The lane catalog declares 865 distinct modules across seven lanes: 710 unit-regression, 3 public-contract, 126 integration, 25 architecture-fitness and one stress-durability module. Provider-conformance and migration are empty. These source declarations establish no execution or passing result. [932]
 - The four DEP-R07 type-checker defect regression modules are declared once each in unit-regression in canonical order; membership selects evidence and certifies no invocation. [933]

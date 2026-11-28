@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "7f55073105edc05eb33ac578c4cd3e424d384d1f",
-        "content": "sha256:54a2d8a301cb84759106054244f72257b6c6f494b10fd0487a958817b3cacd1a",
+        "blob": "b4a36f2fe3c4bf8dcdcdbfe0ca6a15205162e267",
+        "content": "sha256:f4640b2ad85826882e262f6a159090412cb777768e468f5deab23b62fa1efa53",
         "locator": {
           "kind": "file"
         }
@@ -25,12 +25,29 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7f55073105edc05eb33ac578c4cd3e424d384d1f",
+            "blob": "b4a36f2fe3c4bf8dcdcdbfe0ca6a15205162e267",
             "content": "sha256:0ed24bb57f75dc067ab925266f104f19900891c0a35e63494b4257e5bc1b985a",
             "locator": {
               "end": 8,
               "kind": "line_range",
               "start": 3
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "The release checklist carries a dependency check block: no exact pin outside the exceptions, locks refreshed inside their ranges, the Renovate configuration or the fallback workflow named, and `uv lock --check`, `npm ci` and the host-contract check. [2]\n\nAnchor: `## Dependencies`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b4a36f2fe3c4bf8dcdcdbfe0ca6a15205162e267",
+            "content": "sha256:6da10566bd48045f1525f75d85495d97f73b8598a32ab50c2f50d231d29c4918",
+            "locator": {
+              "end": 63,
+              "kind": "line_range",
+              "start": 52
             }
           },
           "kind": "code"

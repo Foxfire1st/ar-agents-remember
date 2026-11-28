@@ -340,20 +340,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a78c5cbc4186f45b1736dc3dc2b431b1df996348",
-            "content": "sha256:f16cc275278c3f4677ca9a118bbabfe37ad015e3f13b3c369d6593761386e5f7",
-            "locator": {
-              "end": 57,
-              "kind": "line_range",
-              "start": 44
-            },
-            "path": "mcp/pyproject.toml"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "a78c5cbc4186f45b1736dc3dc2b431b1df996348",
+            "blob": "aee246cb0e15687b5baf01465a453b611543a85c",
             "content": "sha256:c3566bb76d04bb29fb5df72925d693a3e7a0aaa01f9c4f0c1603935ac690ea1c",
             "locator": {
               "end": 73,
@@ -387,6 +374,17 @@
               "start": 252
             },
             "path": ".dagger/src/agents_remember_quality/main.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "aee246cb0e15687b5baf01465a453b611543a85c",
+            "content": "sha256:c930824e77ee6cf5e003c223a1eef040e7ed9422c3d4255de1d4e214d8357484",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
           },
           "kind": "code"
         }

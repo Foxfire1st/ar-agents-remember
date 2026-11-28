@@ -1,9 +1,9 @@
 {
   "confirmed": {
-    "codeTree": "7b7f50ad275c13db542d9663789f61929b1508a2",
-    "commit": "b4997eced392844c20e1b2d3f55faddb5e3436ad",
+    "codeTree": "6ffe73243950099933c077a9811f91e7d470a8d2",
+    "commit": "bf2f37723bec1ec87d3d8e8ee6446f2eeeb28fde",
     "role": "curator",
-    "statement": "Reviewed docs/design/python-evidence-system.md against tree 7b7f50ad: its dependency-owned selection account — observed consumers, catalog consumers and the unresolved-ownership refusal — remains accurate; completing the certification-profile declaration changes no documented rule.",
+    "statement": "Reviewed docs/design/python-evidence-system.md at the merged candidate (code tree 6ffe7324): its dependency-owned selection account — observed consumers, catalog consumers and the unresolved-ownership refusal — remains accurate; completing the certification-profile declaration changes no documented rule.",
     "task": "261125-DEP-L26",
     "uncommitted": true
   },
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 37,
+  "revision": 38,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -66,12 +66,12 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "1dae4f3b3a474a300ab7acdccc2332a43fcb49b9",
+      "blob": "6c4f036e7da4e5257653267aee29dfaa156c2fa7",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
     {
-      "blob": "6c1c5738a22e83a22c207c5ddd783ab62ae96e8b",
+      "blob": "751bd3322e9e1ff712b248bdd0c48e0c428e48c9",
       "kind": "file",
       "path": "mcp/tests/evidence-lifecycle.toml"
     },

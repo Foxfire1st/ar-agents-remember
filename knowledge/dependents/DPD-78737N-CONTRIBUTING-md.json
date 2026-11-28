@@ -1,9 +1,9 @@
 {
   "confirmed": {
-    "codeTree": "7b7f50ad275c13db542d9663789f61929b1508a2",
-    "commit": "b4997eced392844c20e1b2d3f55faddb5e3436ad",
+    "codeTree": "6ffe73243950099933c077a9811f91e7d470a8d2",
+    "commit": "bf2f37723bec1ec87d3d8e8ee6446f2eeeb28fde",
     "role": "curator",
-    "statement": "Reviewed CONTRIBUTING.md against tree 7b7f50ad: its statement that dependency selection follows the certification profile and its documented certification commands remain accurate; the completed repository-input consumer declaration and the renewed profile digests contradict no claim in it.",
+    "statement": "Reviewed CONTRIBUTING.md at the merged candidate (code tree 6ffe7324): its statement that dependency selection follows the certification profile and its documented certification commands remain accurate; the completed repository-input consumer declaration and the renewed profile digests contradict no claim in it.",
     "task": "261125-DEP-L26",
     "uncommitted": true
   },
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 35,
+  "revision": 37,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -56,7 +56,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "1dae4f3b3a474a300ab7acdccc2332a43fcb49b9",
+      "blob": "6c4f036e7da4e5257653267aee29dfaa156c2fa7",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -116,7 +116,7 @@
       "path": "scripts/test-under-load.sh"
     },
     {
-      "blob": "19a9318dc06a4d006000ca1613a11d647966e0ff",
+      "blob": "5e6e4fdec1252362218edcbfbef11b6dec0c3ef5",
       "kind": "file",
       "path": "dashboard/package.json"
     },

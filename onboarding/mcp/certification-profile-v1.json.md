@@ -18,7 +18,7 @@ The profile declares no provider-runtime integration rail. `rails` declares each
 
 `closeout-full` and `closeout-targeted` declare all four code gates. `local-targeted` declares Gate 4 not applicable. Each rail binds identity, prerequisites, observed evidence, required-on-pass artifacts, runtime and execution policy. Selector configuration and executor runtime digests are recomputed from their actual owners; the outer profile digest binds the canonical profile.
 
-The publication inventory is finite: 44 declared paths, including 28 stable `rail-evidence/` capture paths. No ambient-role-chat or teardown-process-cleanliness rail or artifact is declared. Captures use `application/octet-stream` because an exact bounded byte tail may begin within a UTF-8 sequence. A rail's `requiredOnPass` artifact obligation remains distinct from an optional path's publication allowance. Exporting a result payload does not excuse absent evidence bytes.
+The publication inventory is finite: 44 declared paths, including 28 stable `rail-evidence/` capture paths. The retired Codex probe rail and its `rail-evidence/` capture are absent, while its optional `codex-probe.json` publication path (Gate 4, not required) remains declared with no rail or result decoder referencing it. No ambient-role-chat or teardown-process-cleanliness rail or artifact is declared. Captures use `application/octet-stream` because an exact bounded byte tail may begin within a UTF-8 sequence. A rail's `requiredOnPass` artifact obligation remains distinct from an optional path's publication allowance. Exporting a result payload does not excuse absent evidence bytes.
 
 Dashboard browser execution writes its configured Playwright JSON result with line and JSON reporters, and dashboard coverage keeps the stable `dashboard-coverage.json` export. No ambient summary, replication records, source-selection artifact or `teardown-proof.json` is declared.
 
@@ -60,12 +60,13 @@ The exact source declarations below establish the current behavior; this invento
 
 - Bounded dependency reconstruction environments [1]
 
-
 - Pinned Dagger execution adapter and actual runtime digest. [2]
+
 - The declaration carries its own canonical profile digest. [3]
-- 44 report paths include 28 rail-evidence captures; ambient and teardown publications are removed. [4]
+
 - Full/targeted/local selections and explicit applicability. [5]
 
+- 44 report paths include 28 rail-evidence captures; the retired Codex probe rail and its rail-evidence capture are gone, its optional codex-probe.json path remains declared, and no ambient or teardown publication exists. [4]
 - Current source-owned selector configuration digest [6]
 
 ### Cross-Repo References

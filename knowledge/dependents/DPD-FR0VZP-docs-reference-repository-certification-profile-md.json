@@ -1,9 +1,9 @@
 {
   "confirmed": {
-    "codeTree": "7b7f50ad275c13db542d9663789f61929b1508a2",
-    "commit": "b4997eced392844c20e1b2d3f55faddb5e3436ad",
+    "codeTree": "6ffe73243950099933c077a9811f91e7d470a8d2",
+    "commit": "bf2f37723bec1ec87d3d8e8ee6446f2eeeb28fde",
     "role": "curator",
-    "statement": "Reviewed the certification-profile reference against tree 7b7f50ad: its selector and profileDigest definitions and its description of configurationDigest as the selector's configuration identity remain accurate; the renewed values fit the documented fields without changing the format.",
+    "statement": "Reviewed the certification-profile reference at the merged candidate (code tree 6ffe7324): its selector and profileDigest definitions and its description of configurationDigest as the selector's configuration identity remain accurate; the renewed values fit the documented fields without changing the format.",
     "task": "261125-DEP-L26",
     "uncommitted": true
   },
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 13,
+  "revision": 15,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -128,7 +128,7 @@
       "path": ".dagger/src/agents_remember_quality/profile_execution.py"
     },
     {
-      "blob": "a78c5cbc4186f45b1736dc3dc2b431b1df996348",
+      "blob": "aee246cb0e15687b5baf01465a453b611543a85c",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     }
