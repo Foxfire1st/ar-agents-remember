@@ -3,7 +3,7 @@
     "codeTree": "e520a5abcecda3b000dad1a53ca7a6c44fa62930",
     "commit": "bf2f37723bec1ec87d3d8e8ee6446f2eeeb28fde",
     "role": "curator",
-    "statement": "Reviewed docs/design/python-evidence-system.md at the merged candidate (code tree 6ffe7324): its dependency-owned selection account — observed consumers, catalog consumers and the unresolved-ownership refusal — remains accurate; completing the certification-profile declaration changes no documented rule.",
+    "statement": "Reviewed docs/design/python-evidence-system.md at the merged candidate (code tree e520a5ab): its dependency-owned selection account — observed consumers, catalog consumers and the unresolved-ownership refusal — remains accurate; completing the certification-profile declaration changes no documented rule.",
     "task": "261125-DEP-L26",
     "uncommitted": true
   },
