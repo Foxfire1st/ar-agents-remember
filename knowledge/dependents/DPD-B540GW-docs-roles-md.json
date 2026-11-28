@@ -1,9 +1,9 @@
 {
   "confirmed": {
-    "codeTree": "b85ea68e4afbb7f330386c5f7c2c4d080f5614a2",
-    "commit": "bf2f37723bec1ec87d3d8e8ee6446f2eeeb28fde",
+    "codeTree": "f8e412b1dbc181af07626c6fef1622b7cefa54f7",
+    "commit": "1b5eaf90305a4d2722e8a69024656d9856759335",
     "role": "curator",
-    "statement": "Verified docs/roles.md against the L27 candidate: its role table and workflow text still stand on the Reviewer role, every recorded link resolves, and nothing contradicts the first-message token repair or the zero-headroom wire fact.",
+    "statement": "Verified docs/roles.md against the L27 rebound candidate: its role table and workflow text still stand on the Reviewer role, every recorded link resolves at the rebound code tree, and nothing contradicts the first-message token repair or the zero-headroom wire fact.",
     "task": "261125-DEP-L27",
     "uncommitted": true
   },
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 22,
+  "revision": 23,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -177,7 +177,7 @@
     }
   ],
   "writer": {
-    "at": "2026-11-28T22:04:43+01:00",
+    "at": "2026-11-28T23:00:16+01:00",
     "by": "agent",
     "effort": "unknown",
     "harness": "hermes",
