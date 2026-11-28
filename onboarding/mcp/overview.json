@@ -5005,18 +5005,6 @@
             "path": "mcp/src/agents_remember/mcp/thread_workers.py"
           },
           "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "4a84d755788bed1d06b34566dbba423de0f16243",
-            "content": "sha256:e024abc5f7f04cf1b9cae7510ca0ee1e4ebd097257ca723e62344612eed16064",
-            "locator": {
-              "kind": "symbol",
-              "name": "_run_sync_call"
-            },
-            "path": "mcp/src/agents_remember/mcp/tool_wrapper.py"
-          },
-          "kind": "code"
         }
       ]
     },
@@ -5232,7 +5220,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4a84d755788bed1d06b34566dbba423de0f16243",
+            "blob": "f1c2eb61e0318bb2a848df1b5f21920d8025e2a1",
             "content": "sha256:48c22a79603dc0f189ea2e04e1aa05ed09d6c892e9cc88c45ee316a3dc072ece",
             "locator": {
               "kind": "symbol",
@@ -5392,7 +5380,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ddf1bf7088639211a53bc33d73caa92d7c5d1964",
+            "blob": "ac27878f66809b38af1b0024e578929952f086fd",
             "content": "sha256:0e6725422a3eeea913b4bcd5b3deadefa0ea96e4ce447473d731c92ff3196b21",
             "locator": {
               "kind": "symbol",
@@ -5404,7 +5392,7 @@
         },
         {
           "anchor": {
-            "blob": "ddf1bf7088639211a53bc33d73caa92d7c5d1964",
+            "blob": "ac27878f66809b38af1b0024e578929952f086fd",
             "content": "sha256:6fdb4fe2cd91d73de74c322372caa7e23da088785e7ce2dab6f3265e5216b2e0",
             "locator": {
               "kind": "symbol",
@@ -5416,7 +5404,7 @@
         },
         {
           "anchor": {
-            "blob": "ddf1bf7088639211a53bc33d73caa92d7c5d1964",
+            "blob": "ac27878f66809b38af1b0024e578929952f086fd",
             "content": "sha256:e22854763582c42f1554890b37300e774a7d7a18074c9c9a3e70fa4eb2d39b69",
             "locator": {
               "kind": "symbol",
@@ -5776,7 +5764,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ddf1bf7088639211a53bc33d73caa92d7c5d1964",
+            "blob": "ac27878f66809b38af1b0024e578929952f086fd",
             "content": "sha256:c4ff886996d234e64584c43dbfa4043fa2f196ebb93f59432e0f2cf07736ed51",
             "locator": {
               "kind": "symbol",
@@ -5800,12 +5788,12 @@
       ]
     },
     "427": {
-      "note": "Eager-provider binding confirmation, single retry with fresh `agentId`, `skipToolServerWait` send, `open-held` re-confirmation, and receipt-apply helpers live in `role_launch_confirmation.py` and its launch callers. \\[427]",
+      "note": "Eager-provider binding confirmation, single retry with fresh `agentId`, `skipToolServerWait` send, `open-held` re-confirmation, and receipt-apply helpers live in `role_launch_confirmation.py` and its launch callers. \\",
       "targets": [
         {
           "anchor": {
-            "blob": "e02211b949e24615e4fb520eea4058620cc27c20",
-            "content": "sha256:abcd813c8795bc0f96a3b3e87ff1ae55ebc1c811dfb07117e7065425d47fc741",
+            "blob": "38b359054b75ab860bf8f3c1da8523ac71881983",
+            "content": "sha256:4c838aa8cb0607d6b1058d2a963477b2b7e0cd22b5b5a902ace1f6d69d5ce039",
             "locator": {
               "kind": "file"
             },
@@ -5905,7 +5893,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ddf1bf7088639211a53bc33d73caa92d7c5d1964",
+            "blob": "ac27878f66809b38af1b0024e578929952f086fd",
             "content": "sha256:4c924bbd4ae6635383a1026cf74562a28a9fbda7589dd61dd3ae0c6d3034fadb",
             "locator": {
               "kind": "symbol",

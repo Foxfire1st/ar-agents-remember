@@ -1,0 +1,3390 @@
+{
+  "closed": false,
+  "leaf": "261125-DEP-L10",
+  "rows": [
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-04MYF5",
+      "items": [
+        "sha256:5e855cce6c899a3ea0b0930264b9232e2832618c7ed019bb9c0457c6516a224a"
+      ],
+      "reason": "Import-only line that makes the phase helper available; it states no obligation.",
+      "subject": "hunk:sha256:5e855cce6c899a3ea0b0930264b9232e2832618c7ed019bb9c0457c6516a224a"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "d3c1e4c1ee63e3cdb9b8b99eaf926c93246bbaf0",
+            "content": "sha256:9daf7a8adae184093b7fe533d9cd87c06e2dba0168a3d820d1eeee4c3f8d414a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "6c1c5738a22e83a22c207c5ddd783ab62ae96e8b",
+            "content": "sha256:c4064e0220bae5d40e940ec0082800d24c41b915023f338d5a7204fdc38ed6ec",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-8RHQED"
+        },
+        {
+          "after": {
+            "blob": "2ba94595adf8570c39dee58b23c9a0e44c78247a",
+            "content": "sha256:887d4e1735b2c0a361a93f62245a7a8da9e794861165f5936fdb0ec87e35db9b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "1dae4f3b3a474a300ab7acdccc2332a43fcb49b9",
+            "content": "sha256:3be9a4614923e53c0b4975423b9f9e5e00509fc01ef22cc92d7b4cfbe92fa6e2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-MC12B0"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-0M00NM",
+      "items": [
+        "sha256:87c30965e2c6d7090507fec1d7edd9c4987f574a0cd5343d10f73a40877e3899"
+      ],
+      "reason": "The leaf's progress wiring moved the realized code; the invariant's statement is unchanged and its entries are re-anchored at the candidate.",
+      "revision": 3,
+      "subject": "INV-H1BCMX"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-0S2D1E",
+      "items": [
+        "sha256:b430d8d372093db8071611b840303ca353fd4e9e2f762fa204223a208fe00168"
+      ],
+      "reason": "The card or overview was brought current for the leaf's progress reporting and its new test.",
+      "sources": [
+        {
+          "blob": "72087932e46cf7db67e722e0b5ff42830b1529d1",
+          "path": "mcp/src/agents_remember/application/worktree_tools.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/worktree_tools.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-1MWMF8",
+      "items": [
+        "sha256:d2d53925cbfd2f0549827eb2f05e45315ad2bccff688688f66abf94314a358ff"
+      ],
+      "reason": "Delete-only hunk: two keyword arguments were removed from the refusal call; no obligation remains.",
+      "subject": "hunk:sha256:d2d53925cbfd2f0549827eb2f05e45315ad2bccff688688f66abf94314a358ff"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ac27878f66809b38af1b0024e578929952f086fd",
+            "content": "sha256:0090816db5e04739fce0ef7b9e0ca1d2d10bc8febe1fca35e3075c06c54390bc",
+            "locator": {
+              "kind": "symbol",
+              "name": "AgentsRememberMCP"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "before": {
+            "blob": "ddf1bf7088639211a53bc33d73caa92d7c5d1964",
+            "content": "sha256:879d73c2e5a215c5a99d17f269acd4e496e09608077d80e3d2b2cbfee70feaf0",
+            "locator": {
+              "kind": "symbol",
+              "name": "AgentsRememberMCP"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "id": "RLZ-7DM4BE"
+        },
+        {
+          "after": {
+            "blob": "ac27878f66809b38af1b0024e578929952f086fd",
+            "content": "sha256:e22854763582c42f1554890b37300e774a7d7a18074c9c9a3e70fa4eb2d39b69",
+            "locator": {
+              "kind": "symbol",
+              "name": "create_server"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "before": {
+            "blob": "ddf1bf7088639211a53bc33d73caa92d7c5d1964",
+            "content": "sha256:e22854763582c42f1554890b37300e774a7d7a18074c9c9a3e70fa4eb2d39b69",
+            "locator": {
+              "kind": "symbol",
+              "name": "create_server"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "id": "RLZ-8XSFMV"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-1Q2N4B",
+      "items": [
+        "sha256:07ad8007d905383b2f10b630f87ea3b5631d288c7c2e64e9225341352f0e9c54"
+      ],
+      "reason": "The leaf's progress wiring moved the realized code; the invariant's statement is unchanged and its entries are re-anchored at the candidate.",
+      "revision": 2,
+      "subject": "INV-H9Z24G"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "61278f1db00afedff11cb177bec49b8f57af5928",
+            "content": "sha256:6537d1d47a2603e0b70e4ab080806e99e633b98df6c82c89f2808e2927439858",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_trim_follows_success_refusal_and_error_after_call_scope_exits"
+            },
+            "path": "mcp/tests/test_mcp_dispatch_concurrency.py"
+          },
+          "before": {
+            "blob": "61278f1db00afedff11cb177bec49b8f57af5928",
+            "content": "sha256:6537d1d47a2603e0b70e4ab080806e99e633b98df6c82c89f2808e2927439858",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_trim_follows_success_refusal_and_error_after_call_scope_exits"
+            },
+            "path": "mcp/tests/test_mcp_dispatch_concurrency.py"
+          },
+          "id": "PRF-QBSTGE"
+        },
+        {
+          "after": {
+            "blob": "ac27878f66809b38af1b0024e578929952f086fd",
+            "content": "sha256:6fc4757d8136596a0efeb08bb9ce45db58fe71b8337d280c804e53af0670d040",
+            "locator": {
+              "kind": "symbol",
+              "name": "AgentsRememberMCP.call_tool"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "before": {
+            "blob": "ddf1bf7088639211a53bc33d73caa92d7c5d1964",
+            "content": "sha256:6450559436c42e2ff12c1fbb64a0c34374a0d285fc85bf155b1ef533b86a900f",
+            "locator": {
+              "kind": "symbol",
+              "name": "AgentsRememberMCP.call_tool"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "id": "RLZ-FKY2PR"
+        },
+        {
+          "after": {
+            "blob": "fcad47cc51567624074eb9ffa90db9717f34c744",
+            "content": "sha256:a3d4c2f75c25e19472b348f392d9ef4da5a92c2022e415ce858716bba4af90e4",
+            "locator": {
+              "kind": "symbol",
+              "name": "trim_malloc"
+            },
+            "path": "mcp/src/agents_remember/serving/heap_diag.py"
+          },
+          "before": {
+            "blob": "fcad47cc51567624074eb9ffa90db9717f34c744",
+            "content": "sha256:a3d4c2f75c25e19472b348f392d9ef4da5a92c2022e415ce858716bba4af90e4",
+            "locator": {
+              "kind": "symbol",
+              "name": "trim_malloc"
+            },
+            "path": "mcp/src/agents_remember/serving/heap_diag.py"
+          },
+          "id": "RLZ-G05YBC"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-1WH56W",
+      "items": [
+        "sha256:aeacf3bc5314d37f264f99f17654bf5cbdc65b8dbcd7cbea8d67e53aa43192d2"
+      ],
+      "reason": "The leaf's progress wiring moved the realized code; the invariant's statement is unchanged and its entries are re-anchored at the candidate.",
+      "revision": 1,
+      "subject": "INV-JB9D62"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-1XHM34",
+      "items": [
+        "sha256:b1044cbe6e0765a103b615a0cc05fa91a7921c6ead0bbb2409c5a31d192b6ae1"
+      ],
+      "reason": "Import-only line that makes the progress scope available; it states no obligation.",
+      "subject": "hunk:sha256:b1044cbe6e0765a103b615a0cc05fa91a7921c6ead0bbb2409c5a31d192b6ae1"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-2A83FC",
+      "items": [
+        "sha256:cd2a023686771d4ac1405f441477979de9c15fb68c77426d8d9f5dbb4e479d11"
+      ],
+      "reason": "The card or overview was brought current for the leaf's progress reporting and its new test.",
+      "sources": [
+        {
+          "blob": "4df4ddd7d1bd5ffdd44a72841f6820f4fd388bd4",
+          "path": "docs/design/mcp-wave-2-roadmap.md"
+        }
+      ],
+      "subject": "onboarding:overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "cd50c836b3a508d134fe508a83afa7f4f6e5e0a9",
+            "content": "sha256:c729deee2749886330bd24162195aabacf36e9be31f112d343e7ff63888c7370",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_paths_the_tool_cannot_name_are_answered_as_today"
+            },
+            "path": "mcp/tests/test_read_ar_files.py"
+          },
+          "before": {
+            "blob": "cd50c836b3a508d134fe508a83afa7f4f6e5e0a9",
+            "content": "sha256:c729deee2749886330bd24162195aabacf36e9be31f112d343e7ff63888c7370",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_paths_the_tool_cannot_name_are_answered_as_today"
+            },
+            "path": "mcp/tests/test_read_ar_files.py"
+          },
+          "id": "PRF-021R33"
+        },
+        {
+          "after": {
+            "blob": "cd50c836b3a508d134fe508a83afa7f4f6e5e0a9",
+            "content": "sha256:1b5a168eaaa10283615934f3286e9b99fb3a282a7457066e8ca980dbe597023d",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_cold_read_carries_rule_text_without_writing_memory"
+            },
+            "path": "mcp/tests/test_read_ar_files.py"
+          },
+          "before": {
+            "blob": "cd50c836b3a508d134fe508a83afa7f4f6e5e0a9",
+            "content": "sha256:1b5a168eaaa10283615934f3286e9b99fb3a282a7457066e8ca980dbe597023d",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_cold_read_carries_rule_text_without_writing_memory"
+            },
+            "path": "mcp/tests/test_read_ar_files.py"
+          },
+          "id": "PRF-3432HQ"
+        },
+        {
+          "after": {
+            "blob": "94c80d44f36ae48791f59f27f239090a4b6b0696",
+            "content": "sha256:23cc901f8222c4af78f669e494215fcbf5ef30096667c1a90fd0fb364ebdb42b",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_tool_descriptions_hold_bounds_and_name_where_the_rest_is"
+            },
+            "path": "mcp/tests/test_tool_descriptions.py"
+          },
+          "before": {
+            "blob": "94c80d44f36ae48791f59f27f239090a4b6b0696",
+            "content": "sha256:23cc901f8222c4af78f669e494215fcbf5ef30096667c1a90fd0fb364ebdb42b",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_tool_descriptions_hold_bounds_and_name_where_the_rest_is"
+            },
+            "path": "mcp/tests/test_tool_descriptions.py"
+          },
+          "id": "PRF-372GQP"
+        },
+        {
+          "after": {
+            "blob": "3a24fb4c43e5d9fdaa439cea418649eb1a51e624",
+            "content": "sha256:f6e29e3921b9b52d2d76294818ad9f569db24e241962984d6810f994ab2c85df",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_brief_and_short_answer_use_the_same_two_records_standing"
+            },
+            "path": "mcp/tests/test_file_briefs.py"
+          },
+          "before": {
+            "blob": "3a24fb4c43e5d9fdaa439cea418649eb1a51e624",
+            "content": "sha256:f6e29e3921b9b52d2d76294818ad9f569db24e241962984d6810f994ab2c85df",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_brief_and_short_answer_use_the_same_two_records_standing"
+            },
+            "path": "mcp/tests/test_file_briefs.py"
+          },
+          "id": "PRF-9B9DZ7"
+        },
+        {
+          "after": {
+            "blob": "cd50c836b3a508d134fe508a83afa7f4f6e5e0a9",
+            "content": "sha256:259504064191e92cdd99be6ac7181afe22bdce0d90fee8133e7144e0a7e0ba37",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_read_reports_the_disk_header_and_keeps_its_bytes"
+            },
+            "path": "mcp/tests/test_read_ar_files.py"
+          },
+          "before": {
+            "blob": "cd50c836b3a508d134fe508a83afa7f4f6e5e0a9",
+            "content": "sha256:259504064191e92cdd99be6ac7181afe22bdce0d90fee8133e7144e0a7e0ba37",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_read_reports_the_disk_header_and_keeps_its_bytes"
+            },
+            "path": "mcp/tests/test_read_ar_files.py"
+          },
+          "id": "PRF-9PAKGJ"
+        },
+        {
+          "after": {
+            "blob": "3a24fb4c43e5d9fdaa439cea418649eb1a51e624",
+            "content": "sha256:7c4a7aa7593b0037cfe230c6eaea2b42fbb4d4e358cea3e4d32f8e067dd2aa32",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_one_file_over_the_bound_keeps_its_moved_rule_in_front"
+            },
+            "path": "mcp/tests/test_file_briefs.py"
+          },
+          "before": {
+            "blob": "3a24fb4c43e5d9fdaa439cea418649eb1a51e624",
+            "content": "sha256:7c4a7aa7593b0037cfe230c6eaea2b42fbb4d4e358cea3e4d32f8e067dd2aa32",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_one_file_over_the_bound_keeps_its_moved_rule_in_front"
+            },
+            "path": "mcp/tests/test_file_briefs.py"
+          },
+          "id": "PRF-GQ83N0"
+        },
+        {
+          "after": {
+            "blob": "85eafcd7bc9ff928efc765a7e162a0e34fe00699",
+            "content": "sha256:55c468ba322e2a0094e88f07fecf0ebe1d879ce73f9ea5dc5e23248eb5a201e0",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_read_ar_files_largest_is_operation_produced"
+            },
+            "path": "mcp/tests/test_tool_answer_table.py"
+          },
+          "before": {
+            "blob": "85eafcd7bc9ff928efc765a7e162a0e34fe00699",
+            "content": "sha256:55c468ba322e2a0094e88f07fecf0ebe1d879ce73f9ea5dc5e23248eb5a201e0",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_read_ar_files_largest_is_operation_produced"
+            },
+            "path": "mcp/tests/test_tool_answer_table.py"
+          },
+          "id": "PRF-QVCKTJ"
+        },
+        {
+          "after": {
+            "blob": "6b4860c3eb0a410222229dc58be2937de903995f",
+            "content": "sha256:6675b03c49527d7ef70519f05e7df11010c7681f5384fc21c8cc1350015ccff7",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_handover_names_the_tool_server_the_two_tools_and_the_host"
+            },
+            "path": "mcp/tests/test_role_instruction_wording_handover.py"
+          },
+          "before": {
+            "blob": "6b4860c3eb0a410222229dc58be2937de903995f",
+            "content": "sha256:6675b03c49527d7ef70519f05e7df11010c7681f5384fc21c8cc1350015ccff7",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_handover_names_the_tool_server_the_two_tools_and_the_host"
+            },
+            "path": "mcp/tests/test_role_instruction_wording_handover.py"
+          },
+          "id": "PRF-WJQ7NC"
+        },
+        {
+          "after": {
+            "blob": "3a24fb4c43e5d9fdaa439cea418649eb1a51e624",
+            "content": "sha256:6da80e69bc05d98325d8a675e2c4845edf971d8a84262426fd4aab08de758337",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_overbound_card_rows_keep_every_requested_path_in_the_delivered_answer"
+            },
+            "path": "mcp/tests/test_file_briefs.py"
+          },
+          "before": {
+            "blob": "3a24fb4c43e5d9fdaa439cea418649eb1a51e624",
+            "content": "sha256:6da80e69bc05d98325d8a675e2c4845edf971d8a84262426fd4aab08de758337",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_overbound_card_rows_keep_every_requested_path_in_the_delivered_answer"
+            },
+            "path": "mcp/tests/test_file_briefs.py"
+          },
+          "id": "PRF-Y2H735"
+        },
+        {
+          "after": {
+            "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
+            "content": "sha256:e7bbcf50e1749fb9bcd4c8359275d441474aa9cb723bb3f2101c1584430fb062",
+            "locator": {
+              "kind": "symbol",
+              "name": "_AR_TOOL_SERVER_USAGE_TAIL"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+          },
+          "before": {
+            "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
+            "content": "sha256:e7bbcf50e1749fb9bcd4c8359275d441474aa9cb723bb3f2101c1584430fb062",
+            "locator": {
+              "kind": "symbol",
+              "name": "_AR_TOOL_SERVER_USAGE_TAIL"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+          },
+          "id": "RLZ-03BKZX"
+        },
+        {
+          "after": {
+            "blob": "d81a46135d0e1f1bd0486bc53c49f3302a8c714f",
+            "content": "sha256:300474691b7260131f6c019a5988045bc68fee8bc0552531fc64b0dfed20c2a2",
+            "locator": {
+              "end": 426,
+              "kind": "line_range",
+              "start": 423
+            },
+            "path": "docs/concepts.md"
+          },
+          "before": {
+            "blob": "d81a46135d0e1f1bd0486bc53c49f3302a8c714f",
+            "content": "sha256:300474691b7260131f6c019a5988045bc68fee8bc0552531fc64b0dfed20c2a2",
+            "locator": {
+              "end": 426,
+              "kind": "line_range",
+              "start": 423
+            },
+            "path": "docs/concepts.md"
+          },
+          "id": "RLZ-103Z8D"
+        },
+        {
+          "after": {
+            "blob": "b13dda1561b88fab6c30d63cf713c8b157539580",
+            "content": "sha256:c264e30e1f78b57b354d8bebd582f85fe39788a72700620eb407210f227616d1",
+            "locator": {
+              "end": 81,
+              "kind": "line_range",
+              "start": 81
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/core.py"
+          },
+          "before": {
+            "blob": "b13dda1561b88fab6c30d63cf713c8b157539580",
+            "content": "sha256:c264e30e1f78b57b354d8bebd582f85fe39788a72700620eb407210f227616d1",
+            "locator": {
+              "end": 81,
+              "kind": "line_range",
+              "start": 81
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/core.py"
+          },
+          "id": "RLZ-3Y3JWS"
+        },
+        {
+          "after": {
+            "blob": "27bf6c5fa9b27ac9eb9fdac78d13a4d107a2007f",
+            "content": "sha256:ed652ebde32603908aaa9eba701dc4d38e59ac01f64043be50fc3f491775e618",
+            "locator": {
+              "kind": "symbol",
+              "name": "BatchBriefs.fit_into"
+            },
+            "path": "mcp/src/agents_remember/application/read_files_briefs.py"
+          },
+          "before": {
+            "blob": "27bf6c5fa9b27ac9eb9fdac78d13a4d107a2007f",
+            "content": "sha256:ed652ebde32603908aaa9eba701dc4d38e59ac01f64043be50fc3f491775e618",
+            "locator": {
+              "kind": "symbol",
+              "name": "BatchBriefs.fit_into"
+            },
+            "path": "mcp/src/agents_remember/application/read_files_briefs.py"
+          },
+          "id": "RLZ-59AMWG"
+        },
+        {
+          "after": {
+            "blob": "9c8c12bfd4445251389ce007bbb770a3d4f948d7",
+            "content": "sha256:76cff30584bfa738d4420a7990db3973b6b6396afec98358cd09c4ad38ed1510",
+            "locator": {
+              "end": 84,
+              "kind": "line_range",
+              "start": 84
+            },
+            "path": "skills/l-01-agent-lifecycles/reference/knowledge/commands.md"
+          },
+          "before": {
+            "blob": "9c8c12bfd4445251389ce007bbb770a3d4f948d7",
+            "content": "sha256:76cff30584bfa738d4420a7990db3973b6b6396afec98358cd09c4ad38ed1510",
+            "locator": {
+              "end": 84,
+              "kind": "line_range",
+              "start": 84
+            },
+            "path": "skills/l-01-agent-lifecycles/reference/knowledge/commands.md"
+          },
+          "id": "RLZ-59FG0Y"
+        },
+        {
+          "after": {
+            "blob": "27bf6c5fa9b27ac9eb9fdac78d13a4d107a2007f",
+            "content": "sha256:0196b012658c1c2e0b67fc42d2554d7826fd27fc6e3ac4129f50dd25a053b8be",
+            "locator": {
+              "kind": "symbol",
+              "name": "BatchBriefs.prepare_reply"
+            },
+            "path": "mcp/src/agents_remember/application/read_files_briefs.py"
+          },
+          "before": {
+            "blob": "27bf6c5fa9b27ac9eb9fdac78d13a4d107a2007f",
+            "content": "sha256:0196b012658c1c2e0b67fc42d2554d7826fd27fc6e3ac4129f50dd25a053b8be",
+            "locator": {
+              "kind": "symbol",
+              "name": "BatchBriefs.prepare_reply"
+            },
+            "path": "mcp/src/agents_remember/application/read_files_briefs.py"
+          },
+          "id": "RLZ-728TGQ"
+        },
+        {
+          "after": {
+            "blob": "e505a5027f45cf753855a75f1e924f042c617489",
+            "content": "sha256:55c76c03bdc1ff9098f4b66cb4e40a26fb6b3a5fbce0e7c3a4484794dd2b062c",
+            "locator": {
+              "end": 10,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/worker.md"
+          },
+          "before": {
+            "blob": "e505a5027f45cf753855a75f1e924f042c617489",
+            "content": "sha256:55c76c03bdc1ff9098f4b66cb4e40a26fb6b3a5fbce0e7c3a4484794dd2b062c",
+            "locator": {
+              "end": 10,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/worker.md"
+          },
+          "id": "RLZ-82STF2"
+        },
+        {
+          "after": {
+            "blob": "27bf6c5fa9b27ac9eb9fdac78d13a4d107a2007f",
+            "content": "sha256:ba404bdc05c4090b9ed0ebba86623e80e0ed63df840444804d99e2914aa3f0b7",
+            "locator": {
+              "kind": "symbol",
+              "name": "BatchBriefs._compact"
+            },
+            "path": "mcp/src/agents_remember/application/read_files_briefs.py"
+          },
+          "before": {
+            "blob": "27bf6c5fa9b27ac9eb9fdac78d13a4d107a2007f",
+            "content": "sha256:ba404bdc05c4090b9ed0ebba86623e80e0ed63df840444804d99e2914aa3f0b7",
+            "locator": {
+              "kind": "symbol",
+              "name": "BatchBriefs._compact"
+            },
+            "path": "mcp/src/agents_remember/application/read_files_briefs.py"
+          },
+          "id": "RLZ-8MNBTB"
+        },
+        {
+          "after": {
+            "blob": "27bf6c5fa9b27ac9eb9fdac78d13a4d107a2007f",
+            "content": "sha256:21a1e399eda3f652f6b2694911dd6f32d6ddaac49ebd44b616b0a31451a18b50",
+            "locator": {
+              "kind": "symbol",
+              "name": "_brief_age"
+            },
+            "path": "mcp/src/agents_remember/application/read_files_briefs.py"
+          },
+          "before": {
+            "blob": "27bf6c5fa9b27ac9eb9fdac78d13a4d107a2007f",
+            "content": "sha256:21a1e399eda3f652f6b2694911dd6f32d6ddaac49ebd44b616b0a31451a18b50",
+            "locator": {
+              "kind": "symbol",
+              "name": "_brief_age"
+            },
+            "path": "mcp/src/agents_remember/application/read_files_briefs.py"
+          },
+          "id": "RLZ-933DZG"
+        },
+        {
+          "after": {
+            "blob": "0c50cc0f677dcd2c826c7a988d6a337afdb25e98",
+            "content": "sha256:c10bf61473d638dd294f8a66d8d2978f10ca75d029571245722ada219b09583b",
+            "locator": {
+              "end": 10,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "before": {
+            "blob": "0c50cc0f677dcd2c826c7a988d6a337afdb25e98",
+            "content": "sha256:c10bf61473d638dd294f8a66d8d2978f10ca75d029571245722ada219b09583b",
+            "locator": {
+              "end": 10,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "id": "RLZ-97786Q"
+        },
+        {
+          "after": {
+            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
+            "content": "sha256:488d3d1f4270de0a85276c91e961e58f954871ae4c60327624e79e3a2a4d65e3",
+            "locator": {
+              "end": 21,
+              "kind": "line_range",
+              "start": 21
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "before": {
+            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
+            "content": "sha256:488d3d1f4270de0a85276c91e961e58f954871ae4c60327624e79e3a2a4d65e3",
+            "locator": {
+              "end": 21,
+              "kind": "line_range",
+              "start": 21
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "id": "RLZ-9FYETT"
+        },
+        {
+          "after": {
+            "blob": "d510d9d58081286c07420229dbc887d205b07902",
+            "content": "sha256:025f512946ec6d2e14fbda9f6ca7eccf7df332eeba2a93c7b233aa2c5ea48260",
+            "locator": {
+              "kind": "symbol",
+              "name": "_named_files"
+            },
+            "path": "mcp/src/agents_remember/application/read_files.py"
+          },
+          "before": {
+            "blob": "d510d9d58081286c07420229dbc887d205b07902",
+            "content": "sha256:025f512946ec6d2e14fbda9f6ca7eccf7df332eeba2a93c7b233aa2c5ea48260",
+            "locator": {
+              "kind": "symbol",
+              "name": "_named_files"
+            },
+            "path": "mcp/src/agents_remember/application/read_files.py"
+          },
+          "id": "RLZ-9H26JQ"
+        },
+        {
+          "after": {
+            "blob": "d510d9d58081286c07420229dbc887d205b07902",
+            "content": "sha256:94109dec2ed3237f4828413be163ef7458b0076a5a15b34d23795495c3717bc0",
+            "locator": {
+              "kind": "symbol",
+              "name": "read_ar_files_reply"
+            },
+            "path": "mcp/src/agents_remember/application/read_files.py"
+          },
+          "before": {
+            "blob": "d510d9d58081286c07420229dbc887d205b07902",
+            "content": "sha256:94109dec2ed3237f4828413be163ef7458b0076a5a15b34d23795495c3717bc0",
+            "locator": {
+              "kind": "symbol",
+              "name": "read_ar_files_reply"
+            },
+            "path": "mcp/src/agents_remember/application/read_files.py"
+          },
+          "id": "RLZ-AX6VG6"
+        },
+        {
+          "after": {
+            "blob": "d699fc11329d580a1204fb8ce2d2cf90df2d6372",
+            "content": "sha256:88a52f174d98771c2604525159092892322c38ff7c315ef8eb3c1de2cedaf8d5",
+            "locator": {
+              "end": 12,
+              "kind": "line_range",
+              "start": 12
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/investigator.md"
+          },
+          "before": {
+            "blob": "d699fc11329d580a1204fb8ce2d2cf90df2d6372",
+            "content": "sha256:88a52f174d98771c2604525159092892322c38ff7c315ef8eb3c1de2cedaf8d5",
+            "locator": {
+              "end": 12,
+              "kind": "line_range",
+              "start": 12
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/investigator.md"
+          },
+          "id": "RLZ-FRP7FT"
+        },
+        {
+          "after": {
+            "blob": "7d88cffcf1a7db9f2bdb175ec644ef6785c7d436",
+            "content": "sha256:a56cd95724a9653f5f3408b27fe5ed5e2b068771d39873d496de3957451fcdfa",
+            "locator": {
+              "kind": "symbol",
+              "name": "select_knowledge_dataset"
+            },
+            "path": "mcp/src/agents_remember/application/published_intent.py"
+          },
+          "before": {
+            "blob": "7d88cffcf1a7db9f2bdb175ec644ef6785c7d436",
+            "content": "sha256:a56cd95724a9653f5f3408b27fe5ed5e2b068771d39873d496de3957451fcdfa",
+            "locator": {
+              "kind": "symbol",
+              "name": "select_knowledge_dataset"
+            },
+            "path": "mcp/src/agents_remember/application/published_intent.py"
+          },
+          "id": "RLZ-PVT20P"
+        },
+        {
+          "after": {
+            "blob": "8fe7764387ba89c594fb18a146c8cb2528bb00fb",
+            "content": "sha256:747e6cd713cf22be461bb47814c2cb294a4a55c41ff4208956ab657af4349192",
+            "locator": {
+              "kind": "symbol",
+              "name": "complete_tool_response"
+            },
+            "path": "mcp/src/agents_remember/application/tool_response.py"
+          },
+          "before": {
+            "blob": "44965514704f09508b78c29839ced880346b1479",
+            "content": "sha256:515def62c972eebeb82b85386b549e5f1b26c515c4623479caedfac532cad505",
+            "locator": {
+              "kind": "symbol",
+              "name": "complete_tool_response"
+            },
+            "path": "mcp/src/agents_remember/application/tool_response.py"
+          },
+          "id": "RLZ-PW1SD4"
+        },
+        {
+          "after": {
+            "blob": "d5a1d0937a7e21b6c28286535cf48625daaa195c",
+            "content": "sha256:7432ba316cc012d7d4a181d0d8bff62a803dafce7ce5245d824cb0c13833286a",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 7
+            },
+            "path": "skills/l-01-agent-lifecycles/reference/knowledge/use.md"
+          },
+          "before": {
+            "blob": "d5a1d0937a7e21b6c28286535cf48625daaa195c",
+            "content": "sha256:7432ba316cc012d7d4a181d0d8bff62a803dafce7ce5245d824cb0c13833286a",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 7
+            },
+            "path": "skills/l-01-agent-lifecycles/reference/knowledge/use.md"
+          },
+          "id": "RLZ-RHS0GR"
+        },
+        {
+          "after": {
+            "blob": "8240792dc2023c6f219fe628bfb39350b7279640",
+            "content": "sha256:0fde5d8cd47bb2f1a93883513895d6a7ab6904057288c608518251d63519c7c5",
+            "locator": {
+              "end": 216,
+              "kind": "line_range",
+              "start": 212
+            },
+            "path": "docs/features.md"
+          },
+          "before": {
+            "blob": "8240792dc2023c6f219fe628bfb39350b7279640",
+            "content": "sha256:0fde5d8cd47bb2f1a93883513895d6a7ab6904057288c608518251d63519c7c5",
+            "locator": {
+              "end": 216,
+              "kind": "line_range",
+              "start": 212
+            },
+            "path": "docs/features.md"
+          },
+          "id": "RLZ-SHWMZJ"
+        },
+        {
+          "after": {
+            "blob": "a1ea11a061d1871a9bc98ca23a6d8743d7006035",
+            "content": "sha256:5c2661f85968c32df81f35597e552b9c14d2c0e56106e97256ac74c8a44949e3",
+            "locator": {
+              "end": 57,
+              "kind": "line_range",
+              "start": 53
+            },
+            "path": "docs/llms.txt"
+          },
+          "before": {
+            "blob": "a1ea11a061d1871a9bc98ca23a6d8743d7006035",
+            "content": "sha256:5c2661f85968c32df81f35597e552b9c14d2c0e56106e97256ac74c8a44949e3",
+            "locator": {
+              "end": 57,
+              "kind": "line_range",
+              "start": 53
+            },
+            "path": "docs/llms.txt"
+          },
+          "id": "RLZ-TPGPXF"
+        },
+        {
+          "after": {
+            "blob": "199e11defd0b76b05c36376eba08000fef48412e",
+            "content": "sha256:3b47ad62623da9756613b04e68bf45b2d7ed8b3a67dd34e6e4341d2c59438040",
+            "locator": {
+              "kind": "symbol",
+              "name": "read_ar_files_payload"
+            },
+            "path": "mcp/src/agents_remember/mcp/tools/read_files.py"
+          },
+          "before": {
+            "blob": "199e11defd0b76b05c36376eba08000fef48412e",
+            "content": "sha256:3b47ad62623da9756613b04e68bf45b2d7ed8b3a67dd34e6e4341d2c59438040",
+            "locator": {
+              "kind": "symbol",
+              "name": "read_ar_files_payload"
+            },
+            "path": "mcp/src/agents_remember/mcp/tools/read_files.py"
+          },
+          "id": "RLZ-W4YZJQ"
+        },
+        {
+          "after": {
+            "blob": "ad78f82133ea337cb0c43ee46463b032db687706",
+            "content": "sha256:da9c14ba4d45dc6f94de1659096a2b3af6c32f5fd3fdeb96f8f1e9f5e3a5f5e8",
+            "locator": {
+              "kind": "symbol",
+              "name": "fit"
+            },
+            "path": "mcp/src/agents_remember/application/file_briefs/short_answer.py"
+          },
+          "before": {
+            "blob": "ad78f82133ea337cb0c43ee46463b032db687706",
+            "content": "sha256:da9c14ba4d45dc6f94de1659096a2b3af6c32f5fd3fdeb96f8f1e9f5e3a5f5e8",
+            "locator": {
+              "kind": "symbol",
+              "name": "fit"
+            },
+            "path": "mcp/src/agents_remember/application/file_briefs/short_answer.py"
+          },
+          "id": "RLZ-ZVY6EM"
+        },
+        {
+          "after": {
+            "blob": "e480b1c4326545ae4e39219cfcf56e93d7d96329",
+            "content": "sha256:59e8b174b18d57cc153ef83030d81a402067726189bdcb210a664f2f29bd615e",
+            "locator": {
+              "end": 41,
+              "kind": "line_range",
+              "start": 38
+            },
+            "path": "docs/FAQ.md"
+          },
+          "before": {
+            "blob": "e480b1c4326545ae4e39219cfcf56e93d7d96329",
+            "content": "sha256:59e8b174b18d57cc153ef83030d81a402067726189bdcb210a664f2f29bd615e",
+            "locator": {
+              "end": 41,
+              "kind": "line_range",
+              "start": 38
+            },
+            "path": "docs/FAQ.md"
+          },
+          "id": "RLZ-ZXSPSK"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-2P81D7",
+      "items": [
+        "sha256:21564ac539650fcbca4658c131070baf5528e2e63ab822d6a8d4262322ae3975"
+      ],
+      "reason": "The leaf's progress wiring moved the realized code; the invariant's statement is unchanged and its entries are re-anchored at the candidate.",
+      "revision": 1,
+      "subject": "INV-47NR7E"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-47NR7E",
+          "revision": 1
+        },
+        {
+          "id": "INV-8F4C0F",
+          "revision": 1
+        },
+        {
+          "id": "INV-9Z6T69",
+          "revision": 1
+        },
+        {
+          "id": "INV-M36NT5",
+          "revision": 1
+        },
+        {
+          "id": "INV-T50898",
+          "revision": 1
+        },
+        {
+          "id": "INV-XXG2W0",
+          "revision": 2
+        },
+        {
+          "id": "INV-ZYKN6P",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-2VZZCT",
+      "items": [
+        "sha256:e6763c4640c9e8257c7938aef9c1d9c8acddcdfc007b5a5f88523755ce57b0e3"
+      ],
+      "reason": "The leaf examined every member; the progress change does not alter this family's guarantee.",
+      "revision": 2,
+      "subject": "FAM-0TR1G5"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ac27878f66809b38af1b0024e578929952f086fd",
+            "content": "sha256:e76204e842ef58a2a4c5637bcd33380e0a6abc09045a4af8f080a3db14a73c60",
+            "locator": {
+              "kind": "symbol",
+              "name": "AgentsRememberMCP._execute_tool_call"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "before": {
+            "blob": "ddf1bf7088639211a53bc33d73caa92d7c5d1964",
+            "content": "sha256:cacaa21aa7a6bca41c790ff2933137d389c9101e1b339df9e88cdc5bf94a782f",
+            "locator": {
+              "kind": "symbol",
+              "name": "AgentsRememberMCP._execute_tool_call"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "id": "RLZ-FSMKXF"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-2XKYQ8",
+      "items": [
+        "sha256:add599e1a4081dae67bb8a499f4de24609621c46e4637fa80b34f99277d075dc"
+      ],
+      "reason": "The leaf's progress wiring moved the realized code; the invariant's statement is unchanged and its entries are re-anchored at the candidate.",
+      "revision": 1,
+      "subject": "INV-F1J9BH"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-4ZA9SH",
+          "revision": 1
+        },
+        {
+          "id": "INV-B06F1V",
+          "revision": 1
+        },
+        {
+          "id": "INV-DWNKBC",
+          "revision": 1
+        },
+        {
+          "id": "INV-KYKYPR",
+          "revision": 2
+        },
+        {
+          "id": "INV-SJKVE0",
+          "revision": 1
+        },
+        {
+          "id": "INV-TPVGJK",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-39XNFH",
+      "items": [
+        "sha256:570a2f9752b2e8351adb6b5d0b513c811d66a9b3e09f81edda2da44884e066c9"
+      ],
+      "reason": "The leaf examined every member; the progress change does not alter this family's guarantee.",
+      "revision": 1,
+      "subject": "FAM-0BVSZB"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "61278f1db00afedff11cb177bec49b8f57af5928",
+            "content": "sha256:1ab550a1c9d9db826ff8c2c6b301175eac78587205bbf9247bbea33528b2c90f",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_cancelled_role_start_drains_before_clearing_journal_and_trimming"
+            },
+            "path": "mcp/tests/test_mcp_dispatch_concurrency.py"
+          },
+          "before": {
+            "blob": "61278f1db00afedff11cb177bec49b8f57af5928",
+            "content": "sha256:1ab550a1c9d9db826ff8c2c6b301175eac78587205bbf9247bbea33528b2c90f",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_cancelled_role_start_drains_before_clearing_journal_and_trimming"
+            },
+            "path": "mcp/tests/test_mcp_dispatch_concurrency.py"
+          },
+          "id": "PRF-ZQN6QF"
+        },
+        {
+          "after": {
+            "blob": "ac27878f66809b38af1b0024e578929952f086fd",
+            "content": "sha256:6fc4757d8136596a0efeb08bb9ce45db58fe71b8337d280c804e53af0670d040",
+            "locator": {
+              "kind": "symbol",
+              "name": "AgentsRememberMCP.call_tool"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "before": {
+            "blob": "ddf1bf7088639211a53bc33d73caa92d7c5d1964",
+            "content": "sha256:6450559436c42e2ff12c1fbb64a0c34374a0d285fc85bf155b1ef533b86a900f",
+            "locator": {
+              "kind": "symbol",
+              "name": "AgentsRememberMCP.call_tool"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "id": "RLZ-60GHTP"
+        },
+        {
+          "after": {
+            "blob": "b42e25c48da441656cb7d174a2edc662afc61756",
+            "content": "sha256:72ab02c4a3ac3ce8f75f7ffe898c16367a8dc38376f7b900163e2a509eadbb8c",
+            "locator": {
+              "kind": "symbol",
+              "name": "register_role_agent_tools"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/role_agents.py"
+          },
+          "before": {
+            "blob": "b42e25c48da441656cb7d174a2edc662afc61756",
+            "content": "sha256:72ab02c4a3ac3ce8f75f7ffe898c16367a8dc38376f7b900163e2a509eadbb8c",
+            "locator": {
+              "kind": "symbol",
+              "name": "register_role_agent_tools"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/role_agents.py"
+          },
+          "id": "RLZ-6ND0CV"
+        },
+        {
+          "after": {
+            "blob": "2ee450da7ed591e6d87e27ecd9b4835dffd5f825",
+            "content": "sha256:b5db5630112f4a40dee5ef605a87c3210881efa621c460a89e72c461b567c3f3",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_in_request_thread"
+            },
+            "path": "mcp/src/agents_remember/mcp/thread_workers.py"
+          },
+          "before": {
+            "blob": "2ee450da7ed591e6d87e27ecd9b4835dffd5f825",
+            "content": "sha256:b5db5630112f4a40dee5ef605a87c3210881efa621c460a89e72c461b567c3f3",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_in_request_thread"
+            },
+            "path": "mcp/src/agents_remember/mcp/thread_workers.py"
+          },
+          "id": "RLZ-A35Y1N"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-48QY54",
+      "items": [
+        "sha256:0bcce2e904991ffa17d48f4fedc41746e288b9be3eae92b7b3bea27f81709a6e"
+      ],
+      "reason": "The leaf's progress wiring moved the realized code; the invariant's statement is unchanged and its entries are re-anchored at the candidate.",
+      "revision": 1,
+      "subject": "INV-V4WR2R"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-4BBVRS",
+      "items": [
+        "sha256:40f6e54b3cbabfe2fc506b8dff9a36a421a30e8d38f0d6c46bd34f90c9587f2b"
+      ],
+      "reason": "The card or overview was brought current for the leaf's progress reporting and its new test.",
+      "sources": [
+        {
+          "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
+          "path": "mcp/src/agents_remember/worktrees/sync_transaction.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/sync_transaction.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-4HPKG7",
+      "items": [
+        "sha256:f4b9f033af6f090f71af348c66fbad965839bbfcd263685f3909a1c1931a7839"
+      ],
+      "reason": "Import-only line that makes the phase helper available; it states no obligation.",
+      "subject": "hunk:sha256:f4b9f033af6f090f71af348c66fbad965839bbfcd263685f3909a1c1931a7839"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "2ba94595adf8570c39dee58b23c9a0e44c78247a",
+            "content": "sha256:887d4e1735b2c0a361a93f62245a7a8da9e794861165f5936fdb0ec87e35db9b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "1dae4f3b3a474a300ab7acdccc2332a43fcb49b9",
+            "content": "sha256:3be9a4614923e53c0b4975423b9f9e5e00509fc01ef22cc92d7b4cfbe92fa6e2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BJ41EY"
+        },
+        {
+          "after": {
+            "blob": "d3c1e4c1ee63e3cdb9b8b99eaf926c93246bbaf0",
+            "content": "sha256:9daf7a8adae184093b7fe533d9cd87c06e2dba0168a3d820d1eeee4c3f8d414a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "6c1c5738a22e83a22c207c5ddd783ab62ae96e8b",
+            "content": "sha256:c4064e0220bae5d40e940ec0082800d24c41b915023f338d5a7204fdc38ed6ec",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-H44S0N"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-4TGNPQ",
+      "items": [
+        "sha256:160f527e3903f3d32ef750a1a3f158cee63a6f465b1bee4d4fde1f735bac95c4"
+      ],
+      "reason": "The leaf's progress wiring moved the realized code; the invariant's statement is unchanged and its entries are re-anchored at the candidate.",
+      "revision": 1,
+      "subject": "INV-T8672G"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-4WQ572",
+      "items": [
+        "sha256:d93b2cedf4e88b52007e7ee4a2d7682815525e432a0841a696ab60cd958dfe9a"
+      ],
+      "reason": "The card or overview was brought current for the leaf's progress reporting and its new test.",
+      "sources": [
+        {
+          "blob": "e496667bc8c44cc62fe612d6ec8962b452bb0545",
+          "path": "mcp/src/agents_remember/application/tool_answer_log.py"
+        },
+        {
+          "blob": "998a11024e7943a83d3bc6828594576c5dfeb374",
+          "path": "mcp/src/agents_remember/application/tool_progress.py"
+        },
+        {
+          "blob": "8fe7764387ba89c594fb18a146c8cb2528bb00fb",
+          "path": "mcp/src/agents_remember/application/tool_response.py"
+        },
+        {
+          "blob": "72087932e46cf7db67e722e0b5ff42830b1529d1",
+          "path": "mcp/src/agents_remember/application/worktree_tools.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/overview"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-19ZN9E",
+          "revision": 1
+        },
+        {
+          "id": "INV-9SKGX1",
+          "revision": 1
+        },
+        {
+          "id": "INV-AN0K8G",
+          "revision": 1
+        },
+        {
+          "id": "INV-B6D2SA",
+          "revision": 1
+        },
+        {
+          "id": "INV-GJTCT9",
+          "revision": 1
+        },
+        {
+          "id": "INV-HCG93S",
+          "revision": 1
+        },
+        {
+          "id": "INV-PVW2XJ",
+          "revision": 2
+        },
+        {
+          "id": "INV-XX08QF",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-5C3E6Z",
+      "items": [
+        "sha256:183b13305b116bb6cb176fa1668c940767f3dfbeb2c91f6d56dbe60ccbf05f37"
+      ],
+      "reason": "The leaf examined every member; the progress change does not alter this family's guarantee.",
+      "revision": 2,
+      "subject": "FAM-7EBNVZ"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-7KBAF7",
+      "items": [
+        "sha256:327d93d389607f7932d77f6ce90df5ba699729d8b3a56c0b821b28450b0524e2"
+      ],
+      "reason": "The card or overview was brought current for the leaf's progress reporting and its new test.",
+      "sources": [
+        {
+          "blob": "f1c2eb61e0318bb2a848df1b5f21920d8025e2a1",
+          "path": "mcp/src/agents_remember/mcp/tool_wrapper.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/mcp/tool_wrapper.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4df4ddd7d1bd5ffdd44a72841f6820f4fd388bd4",
+            "content": "sha256:3ad6cf512bff0db51221da6f61d4bede4d42582cf048a42109832ffcb538407a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/design/mcp-wave-2-roadmap.md"
+          },
+          "before": {
+            "blob": "87f2c37f04302957eff218eb1046dece3264ddc6",
+            "content": "sha256:9ef3514d468fbf3b56e2236c600c1de3ca817d9d3096213e375fbf29a68d16fc",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/design/mcp-wave-2-roadmap.md"
+          },
+          "id": "RLZ-9EXZ63"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-7R03CC",
+      "items": [
+        "sha256:2f06ac160a1fea7c2d3891fad09b99e254816c4218ba767fd3d31492805868db"
+      ],
+      "reason": "The leaf's progress wiring moved the realized code; the invariant's statement is unchanged and its entries are re-anchored at the candidate.",
+      "revision": 1,
+      "subject": "INV-PFK6DV"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-7RXDJ3",
+      "items": [
+        "sha256:24525506b5077231b959f58befd9a6c8e8199a2ce57c7e11076b7388e7149bb1"
+      ],
+      "reason": "The card or overview was brought current for the leaf's progress reporting and its new test.",
+      "sources": [
+        {
+          "blob": "d3c1e4c1ee63e3cdb9b8b99eaf926c93246bbaf0",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/evidence-lifecycle.toml"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "2ba94595adf8570c39dee58b23c9a0e44c78247a",
+            "content": "sha256:887d4e1735b2c0a361a93f62245a7a8da9e794861165f5936fdb0ec87e35db9b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "1dae4f3b3a474a300ab7acdccc2332a43fcb49b9",
+            "content": "sha256:3be9a4614923e53c0b4975423b9f9e5e00509fc01ef22cc92d7b4cfbe92fa6e2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BNMQ79"
+        },
+        {
+          "after": {
+            "blob": "d3c1e4c1ee63e3cdb9b8b99eaf926c93246bbaf0",
+            "content": "sha256:9daf7a8adae184093b7fe533d9cd87c06e2dba0168a3d820d1eeee4c3f8d414a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "6c1c5738a22e83a22c207c5ddd783ab62ae96e8b",
+            "content": "sha256:c4064e0220bae5d40e940ec0082800d24c41b915023f338d5a7204fdc38ed6ec",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-GEMVNE"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-7WMW89",
+      "items": [
+        "sha256:cc5c300226e1e9706068d26eda3677fe3c2bcda815380aad7de8a2eaed734565"
+      ],
+      "reason": "The leaf's progress wiring moved the realized code; the invariant's statement is unchanged and its entries are re-anchored at the candidate.",
+      "revision": 10,
+      "subject": "INV-1ZKP4R"
+    },
+    {
+      "considered": [
+        "FAM-0BVSZB",
+        "FAM-7EBNVZ",
+        "FAM-AHHW29",
+        "FAM-0TR1G5"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-7YAA4A",
+      "items": [
+        "sha256:16ff9944b31d3e2b896fab3016f22da5ae382f3bb713c48b790fd0f13a7376b5"
+      ],
+      "reason": "Advisory tool progress is a new cross-cutting obligation; the examined families promise tool visibility, result shape, dispatch cancellation and file knowledge, not progress reporting.",
+      "revision": 1,
+      "subject": "membership:INV-Z1KBDN"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-5MFB9S",
+          "revision": 2
+        },
+        {
+          "id": "INV-BPDGMZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-D5BANQ",
+          "revision": 1
+        },
+        {
+          "id": "INV-JV7S6Y",
+          "revision": 2
+        },
+        {
+          "id": "INV-VD1BVN",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-84WCMS",
+      "items": [
+        "sha256:872f2aabb4af6a44aa4f6b8e649fff87c83c10e037d8e7debc762339fad3890b"
+      ],
+      "reason": "The leaf examined every member; the progress change does not alter this family's guarantee.",
+      "revision": 2,
+      "subject": "FAM-N6S3XT"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-85ABKH",
+      "items": [
+        "sha256:43939585200326abfdedd8f0da8adc368376194a3ce4f6506138f2523c33adc5"
+      ],
+      "reason": "The overview was brought current for the progress reporting and its new test; it retains the deferred held-seat reservation and create-on-first-message opening account (role_deferred_held.py, role_held_opening.py) with the live recipientAgentId and bindingConfirmation.",
+      "sources": [
+        {
+          "blob": "38b359054b75ab860bf8f3c1da8523ac71881983",
+          "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+        },
+        {
+          "blob": "a368bcffd6db37f07ab4d151c913d025b2b18f28",
+          "path": "mcp/src/agents_remember/cli/role_launch_progress.py"
+        },
+        {
+          "blob": "ac27878f66809b38af1b0024e578929952f086fd",
+          "path": "mcp/src/agents_remember/mcp/server.py"
+        },
+        {
+          "blob": "5d340e87b5841fef24c8f3006d53da58ce036555",
+          "path": "mcp/src/agents_remember/mcp/tool_progress.py"
+        },
+        {
+          "blob": "f1c2eb61e0318bb2a848df1b5f21920d8025e2a1",
+          "path": "mcp/src/agents_remember/mcp/tool_wrapper.py"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-8YW7NR",
+      "items": [
+        "sha256:037c0ce549668d49f8cc8bb7db88a9a5d456dbc182be2d26c272675e2de922e6"
+      ],
+      "reason": "The card or overview was brought current for the leaf's progress reporting and its new test.",
+      "sources": [
+        {
+          "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
+          "path": "mcp/src/agents_remember/worktrees/sync_transaction.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-99SNHA",
+      "items": [
+        "sha256:5019228e33a393b9b74e80d4a39635c1c2d53cd7276ecb98da1783683328fef0",
+        "sha256:c99bf22ac5f0e8817d8a0f8e1394f03941c885033a693951510140b0aae24ca2",
+        "sha256:d350c12319b648324614acf3e062fbbf91a81f559ae800bf97960fb7f3760fa1"
+      ],
+      "reason": "The card or overview was brought current for the leaf's progress reporting and its new test.",
+      "sources": [
+        {
+          "blob": "2b717e23df336f521477cfe6e2a022437210735c",
+          "path": "mcp/src/agents_remember/worktrees/modules/args.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/modules/args.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-AAAQSD",
+      "items": [
+        "sha256:9235ded0af33dce6b9f7aad378fdf52c6b63e9b81c354c30008637f246a9ec0b"
+      ],
+      "reason": "The card or overview was brought current for the leaf's progress reporting and its new test.",
+      "sources": [
+        {
+          "blob": "e496667bc8c44cc62fe612d6ec8962b452bb0545",
+          "path": "mcp/src/agents_remember/application/tool_answer_log.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/tool_answer_log.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "e387e20d2d112b8a2e55682a24f40865dfcbc25c",
+            "content": "sha256:f50ad02fd88bd782dbe2fd557c656f0cab529aee53d0b55dd1bf1a05069c0b07",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_request_memo_owners_share_only_their_call_and_clear_on_exit"
+            },
+            "path": "mcp/tests/test_read_anchor_memo.py"
+          },
+          "before": {
+            "blob": "e387e20d2d112b8a2e55682a24f40865dfcbc25c",
+            "content": "sha256:f50ad02fd88bd782dbe2fd557c656f0cab529aee53d0b55dd1bf1a05069c0b07",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_request_memo_owners_share_only_their_call_and_clear_on_exit"
+            },
+            "path": "mcp/tests/test_read_anchor_memo.py"
+          },
+          "id": "PRF-0NF2MG"
+        },
+        {
+          "after": {
+            "blob": "8ffd496cb082bcbefc2d089e5df42c3665852f0c",
+            "content": "sha256:81f7438b757f85f64bd79af4789057b1ea56fb388045a5bcd2d79ff488e4b6e2",
+            "locator": {
+              "kind": "symbol",
+              "name": "LifecycleOperationStore.read"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/lifecycle/lifecycle_operation_store.py"
+          },
+          "before": {
+            "blob": "8ffd496cb082bcbefc2d089e5df42c3665852f0c",
+            "content": "sha256:81f7438b757f85f64bd79af4789057b1ea56fb388045a5bcd2d79ff488e4b6e2",
+            "locator": {
+              "kind": "symbol",
+              "name": "LifecycleOperationStore.read"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/lifecycle/lifecycle_operation_store.py"
+          },
+          "id": "RLZ-3J2BYR"
+        },
+        {
+          "after": {
+            "blob": "35f67ab02fdb95aeaf6847cd8c476a18b1926b9b",
+            "content": "sha256:2295058bb573635dfc0f5726d02eec6eb83e2f8c4c5c59fd653fc5524e158a6b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_bodies_not_yet_consumed"
+            },
+            "path": "mcp/src/agents_remember/application/review_answer_preparation.py"
+          },
+          "before": {
+            "blob": "35f67ab02fdb95aeaf6847cd8c476a18b1926b9b",
+            "content": "sha256:2295058bb573635dfc0f5726d02eec6eb83e2f8c4c5c59fd653fc5524e158a6b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_bodies_not_yet_consumed"
+            },
+            "path": "mcp/src/agents_remember/application/review_answer_preparation.py"
+          },
+          "id": "RLZ-57QV65"
+        },
+        {
+          "after": {
+            "blob": "35f67ab02fdb95aeaf6847cd8c476a18b1926b9b",
+            "content": "sha256:cddd17a03fbd99207299dcc92bd3648c5d9a0af3a3b810bbfc94a0ebc3b0b63e",
+            "locator": {
+              "kind": "symbol",
+              "name": "_stored_closure_holds"
+            },
+            "path": "mcp/src/agents_remember/application/review_answer_preparation.py"
+          },
+          "before": {
+            "blob": "35f67ab02fdb95aeaf6847cd8c476a18b1926b9b",
+            "content": "sha256:cddd17a03fbd99207299dcc92bd3648c5d9a0af3a3b810bbfc94a0ebc3b0b63e",
+            "locator": {
+              "kind": "symbol",
+              "name": "_stored_closure_holds"
+            },
+            "path": "mcp/src/agents_remember/application/review_answer_preparation.py"
+          },
+          "id": "RLZ-8P5XM7"
+        },
+        {
+          "after": {
+            "blob": "4945196d4a4a48d9476359c926badc3677d386f3",
+            "content": "sha256:59cb28ddff1e2bd3c8e7e0afa65bed67aa75f31d8aec4ac300eb4dfff464a2fc",
+            "locator": {
+              "kind": "symbol",
+              "name": "_TypeScriptAnchorInputs"
+            },
+            "path": "mcp/src/agents_remember/memory_quality/style/citations/grammars.py"
+          },
+          "before": {
+            "blob": "4945196d4a4a48d9476359c926badc3677d386f3",
+            "content": "sha256:59cb28ddff1e2bd3c8e7e0afa65bed67aa75f31d8aec4ac300eb4dfff464a2fc",
+            "locator": {
+              "kind": "symbol",
+              "name": "_TypeScriptAnchorInputs"
+            },
+            "path": "mcp/src/agents_remember/memory_quality/style/citations/grammars.py"
+          },
+          "id": "RLZ-AVA9N4"
+        },
+        {
+          "after": {
+            "blob": "ac27878f66809b38af1b0024e578929952f086fd",
+            "content": "sha256:6fc4757d8136596a0efeb08bb9ce45db58fe71b8337d280c804e53af0670d040",
+            "locator": {
+              "kind": "symbol",
+              "name": "AgentsRememberMCP.call_tool"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "before": {
+            "blob": "ddf1bf7088639211a53bc33d73caa92d7c5d1964",
+            "content": "sha256:6450559436c42e2ff12c1fbb64a0c34374a0d285fc85bf155b1ef533b86a900f",
+            "locator": {
+              "kind": "symbol",
+              "name": "AgentsRememberMCP.call_tool"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "id": "RLZ-CG6DV5"
+        },
+        {
+          "after": {
+            "blob": "9c5b733b58bfb20cbe67b26797f4adff45a16eb8",
+            "content": "sha256:fb9bcad761874713043e9c6cf1f924cbfdceea5d9ab703c182c1a8cf71f4fe51",
+            "locator": {
+              "kind": "symbol",
+              "name": "request_memo_scope"
+            },
+            "path": "mcp/src/agents_remember/kernel/request_memo.py"
+          },
+          "before": {
+            "blob": "9c5b733b58bfb20cbe67b26797f4adff45a16eb8",
+            "content": "sha256:fb9bcad761874713043e9c6cf1f924cbfdceea5d9ab703c182c1a8cf71f4fe51",
+            "locator": {
+              "kind": "symbol",
+              "name": "request_memo_scope"
+            },
+            "path": "mcp/src/agents_remember/kernel/request_memo.py"
+          },
+          "id": "RLZ-N7C30V"
+        },
+        {
+          "after": {
+            "blob": "35f67ab02fdb95aeaf6847cd8c476a18b1926b9b",
+            "content": "sha256:3eb98c795829ee651be0b51b22df12267e72cc847c2305426390f761e406eefa",
+            "locator": {
+              "kind": "symbol",
+              "name": "_rewitnessed_closure"
+            },
+            "path": "mcp/src/agents_remember/application/review_answer_preparation.py"
+          },
+          "before": {
+            "blob": "35f67ab02fdb95aeaf6847cd8c476a18b1926b9b",
+            "content": "sha256:3eb98c795829ee651be0b51b22df12267e72cc847c2305426390f761e406eefa",
+            "locator": {
+              "kind": "symbol",
+              "name": "_rewitnessed_closure"
+            },
+            "path": "mcp/src/agents_remember/application/review_answer_preparation.py"
+          },
+          "id": "RLZ-T67V7H"
+        },
+        {
+          "after": {
+            "blob": "35f67ab02fdb95aeaf6847cd8c476a18b1926b9b",
+            "content": "sha256:7b782fb1dce99b93d77e8150bb926ab3b2c9b6b81730fab293cf78adcb6e9c00",
+            "locator": {
+              "kind": "symbol",
+              "name": "_held_closure_holds"
+            },
+            "path": "mcp/src/agents_remember/application/review_answer_preparation.py"
+          },
+          "before": {
+            "blob": "35f67ab02fdb95aeaf6847cd8c476a18b1926b9b",
+            "content": "sha256:7b782fb1dce99b93d77e8150bb926ab3b2c9b6b81730fab293cf78adcb6e9c00",
+            "locator": {
+              "kind": "symbol",
+              "name": "_held_closure_holds"
+            },
+            "path": "mcp/src/agents_remember/application/review_answer_preparation.py"
+          },
+          "id": "RLZ-VDW09S"
+        },
+        {
+          "after": {
+            "blob": "4945196d4a4a48d9476359c926badc3677d386f3",
+            "content": "sha256:ee668d2ba9641194751d22892d232bdf2f1104d2a3e22d8c02ba5747d2ec352b",
+            "locator": {
+              "kind": "symbol",
+              "name": "typescript_anchor_identifier"
+            },
+            "path": "mcp/src/agents_remember/memory_quality/style/citations/grammars.py"
+          },
+          "before": {
+            "blob": "4945196d4a4a48d9476359c926badc3677d386f3",
+            "content": "sha256:ee668d2ba9641194751d22892d232bdf2f1104d2a3e22d8c02ba5747d2ec352b",
+            "locator": {
+              "kind": "symbol",
+              "name": "typescript_anchor_identifier"
+            },
+            "path": "mcp/src/agents_remember/memory_quality/style/citations/grammars.py"
+          },
+          "id": "RLZ-XMSC5S"
+        },
+        {
+          "after": {
+            "blob": "35f67ab02fdb95aeaf6847cd8c476a18b1926b9b",
+            "content": "sha256:43c5c64e40eea047c8214d54dfd4a669da762d540f401d6f67c8b65d958cb821",
+            "locator": {
+              "kind": "symbol",
+              "name": "_prove_closure"
+            },
+            "path": "mcp/src/agents_remember/application/review_answer_preparation.py"
+          },
+          "before": {
+            "blob": "35f67ab02fdb95aeaf6847cd8c476a18b1926b9b",
+            "content": "sha256:43c5c64e40eea047c8214d54dfd4a669da762d540f401d6f67c8b65d958cb821",
+            "locator": {
+              "kind": "symbol",
+              "name": "_prove_closure"
+            },
+            "path": "mcp/src/agents_remember/application/review_answer_preparation.py"
+          },
+          "id": "RLZ-ZKYJ3Z"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-ADNF6F",
+      "items": [
+        "sha256:b327e8950e95f0ff7a82148e16bdbc765d1cf3e8aa4b6ea7517f28f8658b250d"
+      ],
+      "reason": "The leaf's progress wiring moved the realized code; the invariant's statement is unchanged and its entries are re-anchored at the candidate.",
+      "revision": 1,
+      "subject": "INV-HPHVCN"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-141H2J",
+          "revision": 1
+        },
+        {
+          "id": "INV-HPHVCN",
+          "revision": 1
+        },
+        {
+          "id": "INV-JB9D62",
+          "revision": 1
+        },
+        {
+          "id": "INV-V4WR2R",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-AKQX01",
+      "items": [
+        "sha256:a80bc15496cf07f252d29e3d28c68af4d04de4bb028fd86a266c2357b6307e5b"
+      ],
+      "reason": "The leaf examined every member; the progress change does not alter this family's guarantee.",
+      "revision": 1,
+      "subject": "FAM-AHHW29"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
+            "content": "sha256:01185a1eb8c8aded72479561c20b04eb07be7b232eae51532db6edc6844ec07b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/worktrees/sync_transaction.py"
+          },
+          "before": {
+            "blob": "9a7e852ea7920c8d6be14e0266a362655f91e3d2",
+            "content": "sha256:37ec7e995c08fb7271cd798b39892ec15f21b64877890688e341b6b58b068fb1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/worktrees/sync_transaction.py"
+          },
+          "id": "RLZ-YA5QN6"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-AN6YWW",
+      "items": [
+        "sha256:e471019fc6a9133621aae6dc70439d89f62e17bc8ea1f361f33e6b67a12f3a52"
+      ],
+      "reason": "The leaf's progress wiring moved the realized code; the invariant's statement is unchanged and its entries are re-anchored at the candidate.",
+      "revision": 1,
+      "subject": "INV-033XSD"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-C529BB",
+      "items": [
+        "sha256:1a5e6593a63a6e2ada7476c680b5e79ef132466c5ab810777b15f99dfed3b605"
+      ],
+      "reason": "The card or overview was brought current for the leaf's progress reporting and its new test.",
+      "sources": [
+        {
+          "blob": "38b359054b75ab860bf8f3c1da8523ac71881983",
+          "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_launch_confirmation.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-CT2W1P",
+      "items": [
+        "sha256:5a3d5c9a1fc7f4cfeb28307875cba8bcb787e7c8b257c5f6470038441a2403d2"
+      ],
+      "reason": "The card or overview was brought current for the leaf's progress reporting and its new test.",
+      "sources": [
+        {
+          "blob": "1a536ab7616f6a7aabcd78c48df736aadf43d23b",
+          "path": "mcp/src/agents_remember/worktrees/modules/sync.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/modules/sync.py"
+    },
+    {
+      "considered": [
+        "FAM-0BVSZB",
+        "FAM-7EBNVZ",
+        "FAM-AHHW29",
+        "FAM-0TR1G5"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-D0684E",
+      "items": [
+        "sha256:09cfcba24bf0f11dd61714a02038e53cdbeb000224e03d8552fd1ba7311571d8"
+      ],
+      "reason": "Log-carried phase durations are a new logging obligation; the examined families promise tool visibility, result shape, dispatch cancellation and file knowledge, not log phase rows.",
+      "revision": 1,
+      "subject": "membership:INV-MJD5ND"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
+            "content": "sha256:849c53df8d91f249fc9b491d8b17d75313302bd31c5244886b8edae6c8f54172",
+            "locator": {
+              "kind": "symbol",
+              "name": "_resume_active"
+            },
+            "path": "mcp/src/agents_remember/worktrees/sync_transaction.py"
+          },
+          "before": {
+            "blob": "9a7e852ea7920c8d6be14e0266a362655f91e3d2",
+            "content": "sha256:849c53df8d91f249fc9b491d8b17d75313302bd31c5244886b8edae6c8f54172",
+            "locator": {
+              "kind": "symbol",
+              "name": "_resume_active"
+            },
+            "path": "mcp/src/agents_remember/worktrees/sync_transaction.py"
+          },
+          "id": "RLZ-9VA5Q5"
+        },
+        {
+          "after": {
+            "blob": "72087932e46cf7db67e722e0b5ff42830b1529d1",
+            "content": "sha256:644c8e53db867fd69359c466c02ee22eb216312a0a5e4516ce85c7a68d199c01",
+            "locator": {
+              "kind": "symbol",
+              "name": "worktree_sync_tool"
+            },
+            "path": "mcp/src/agents_remember/application/worktree_tools.py"
+          },
+          "before": {
+            "blob": "04140c248f496d59ae76fdda5f7c8a7d5bec193b",
+            "content": "sha256:dbb1647026df85a91309b56ca3e076a14929ef298647d97757fc004d9b0ffae8",
+            "locator": {
+              "kind": "symbol",
+              "name": "worktree_sync_tool"
+            },
+            "path": "mcp/src/agents_remember/application/worktree_tools.py"
+          },
+          "id": "RLZ-N0H3XM"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-DKSJK9",
+      "items": [
+        "sha256:c3da8bde38709fd238376ed0aec63eeb2c27b96608ae555c723e09762cb0ed17"
+      ],
+      "reason": "The leaf's progress wiring moved the realized code; the invariant's statement is unchanged and its entries are re-anchored at the candidate.",
+      "revision": 1,
+      "subject": "INV-STH8F0"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "2ba94595adf8570c39dee58b23c9a0e44c78247a",
+            "content": "sha256:887d4e1735b2c0a361a93f62245a7a8da9e794861165f5936fdb0ec87e35db9b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "1dae4f3b3a474a300ab7acdccc2332a43fcb49b9",
+            "content": "sha256:3be9a4614923e53c0b4975423b9f9e5e00509fc01ef22cc92d7b4cfbe92fa6e2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-XQXYDT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-E54EM0",
+      "items": [
+        "sha256:98ddff0c30843ea484e87349f7883314b6e022003f7cc37db8a896de71de793e"
+      ],
+      "reason": "The leaf's progress wiring moved the realized code; the invariant's statement is unchanged and its entries are re-anchored at the candidate.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "cf6028afc4f07bbac05cccfa0e7ca3affd0407b2",
+            "content": "sha256:53f8e5c5a3ea1816d04ecf8c834d814950d6c4e54a080c9d6f0ef6da02b8a71d",
+            "locator": {
+              "kind": "symbol",
+              "name": "MCPBuildStalenessTests.test_each_publication_refuses_before_its_handler_and_dry_run_answers"
+            },
+            "path": "mcp/tests/test_mcp_build_staleness.py"
+          },
+          "before": {
+            "blob": "cf6028afc4f07bbac05cccfa0e7ca3affd0407b2",
+            "content": "sha256:53f8e5c5a3ea1816d04ecf8c834d814950d6c4e54a080c9d6f0ef6da02b8a71d",
+            "locator": {
+              "kind": "symbol",
+              "name": "MCPBuildStalenessTests.test_each_publication_refuses_before_its_handler_and_dry_run_answers"
+            },
+            "path": "mcp/tests/test_mcp_build_staleness.py"
+          },
+          "id": "PRF-SBA0VZ"
+        },
+        {
+          "after": {
+            "blob": "cf6028afc4f07bbac05cccfa0e7ca3affd0407b2",
+            "content": "sha256:6ecfe11406e7d09b2546af84258bd628c8f6be5f5a0e4ed83f8b595734aeb9a5",
+            "locator": {
+              "kind": "symbol",
+              "name": "MCPBuildStalenessTests.test_reads_messages_planning_and_unknown_tools_are_not_publication"
+            },
+            "path": "mcp/tests/test_mcp_build_staleness.py"
+          },
+          "before": {
+            "blob": "cf6028afc4f07bbac05cccfa0e7ca3affd0407b2",
+            "content": "sha256:6ecfe11406e7d09b2546af84258bd628c8f6be5f5a0e4ed83f8b595734aeb9a5",
+            "locator": {
+              "kind": "symbol",
+              "name": "MCPBuildStalenessTests.test_reads_messages_planning_and_unknown_tools_are_not_publication"
+            },
+            "path": "mcp/tests/test_mcp_build_staleness.py"
+          },
+          "id": "PRF-ZZ4VMP"
+        },
+        {
+          "after": {
+            "blob": "8fe7764387ba89c594fb18a146c8cb2528bb00fb",
+            "content": "sha256:d04084a5bcf1b121753a483b8921a788ca7e6f756975649856ea2ed0166483de",
+            "locator": {
+              "end": 138,
+              "kind": "line_range",
+              "start": 136
+            },
+            "path": "mcp/src/agents_remember/application/tool_response.py"
+          },
+          "before": {
+            "blob": "44965514704f09508b78c29839ced880346b1479",
+            "content": "sha256:d04084a5bcf1b121753a483b8921a788ca7e6f756975649856ea2ed0166483de",
+            "locator": {
+              "end": 138,
+              "kind": "line_range",
+              "start": 136
+            },
+            "path": "mcp/src/agents_remember/application/tool_response.py"
+          },
+          "id": "RLZ-7Q36YX"
+        },
+        {
+          "after": {
+            "blob": "adde5b12a26cb698ccc28c146c1e2bbca612f6fd",
+            "content": "sha256:358dd07b38962dc95adfc4fc78cd01fc547a12b1d6a3893d54e8281327b8fbc8",
+            "locator": {
+              "kind": "symbol",
+              "name": "is_stale_build_write"
+            },
+            "path": "mcp/src/agents_remember/mcp/build_staleness.py"
+          },
+          "before": {
+            "blob": "adde5b12a26cb698ccc28c146c1e2bbca612f6fd",
+            "content": "sha256:358dd07b38962dc95adfc4fc78cd01fc547a12b1d6a3893d54e8281327b8fbc8",
+            "locator": {
+              "kind": "symbol",
+              "name": "is_stale_build_write"
+            },
+            "path": "mcp/src/agents_remember/mcp/build_staleness.py"
+          },
+          "id": "RLZ-EXJRT5"
+        },
+        {
+          "after": {
+            "blob": "8fe7764387ba89c594fb18a146c8cb2528bb00fb",
+            "content": "sha256:b27ca4ab4089993845d5de935955fe5056d01d567d12c9622b45c828bb0655a2",
+            "locator": {
+              "end": 394,
+              "kind": "line_range",
+              "start": 393
+            },
+            "path": "mcp/src/agents_remember/application/tool_response.py"
+          },
+          "before": {
+            "blob": "44965514704f09508b78c29839ced880346b1479",
+            "content": "sha256:b27ca4ab4089993845d5de935955fe5056d01d567d12c9622b45c828bb0655a2",
+            "locator": {
+              "end": 394,
+              "kind": "line_range",
+              "start": 393
+            },
+            "path": "mcp/src/agents_remember/application/tool_response.py"
+          },
+          "id": "RLZ-H4QS36"
+        },
+        {
+          "after": {
+            "blob": "ac27878f66809b38af1b0024e578929952f086fd",
+            "content": "sha256:e76204e842ef58a2a4c5637bcd33380e0a6abc09045a4af8f080a3db14a73c60",
+            "locator": {
+              "kind": "symbol",
+              "name": "AgentsRememberMCP._execute_tool_call"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "before": {
+            "blob": "ddf1bf7088639211a53bc33d73caa92d7c5d1964",
+            "content": "sha256:cacaa21aa7a6bca41c790ff2933137d389c9101e1b339df9e88cdc5bf94a782f",
+            "locator": {
+              "kind": "symbol",
+              "name": "AgentsRememberMCP._execute_tool_call"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "id": "RLZ-VWKSMD"
+        },
+        {
+          "after": {
+            "blob": "adde5b12a26cb698ccc28c146c1e2bbca612f6fd",
+            "content": "sha256:8be226ecb0c5145c171a2bb83df9d9e3e3b9478277662b37a062534bdc6972c0",
+            "locator": {
+              "kind": "symbol",
+              "name": "stale_build_refusal"
+            },
+            "path": "mcp/src/agents_remember/mcp/build_staleness.py"
+          },
+          "before": {
+            "blob": "adde5b12a26cb698ccc28c146c1e2bbca612f6fd",
+            "content": "sha256:8be226ecb0c5145c171a2bb83df9d9e3e3b9478277662b37a062534bdc6972c0",
+            "locator": {
+              "kind": "symbol",
+              "name": "stale_build_refusal"
+            },
+            "path": "mcp/src/agents_remember/mcp/build_staleness.py"
+          },
+          "id": "RLZ-W7MPN4"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-FB8KHE",
+      "items": [
+        "sha256:b1ded69c821d9cd36f4a90c36fa9852abb40bbed12f49071e334002f18eefa00"
+      ],
+      "reason": "The leaf's progress wiring moved the realized code; the invariant's statement is unchanged and its entries are re-anchored at the candidate.",
+      "revision": 1,
+      "subject": "INV-9SKGX1"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-GQQA1G",
+      "items": [
+        "sha256:854d8ef5b4b829f226cae6021951a8740d5226cdcc854be8169f726b8351df1d"
+      ],
+      "reason": "The card or overview was brought current for the leaf's progress reporting and its new test.",
+      "sources": [
+        {
+          "blob": "8fe7764387ba89c594fb18a146c8cb2528bb00fb",
+          "path": "mcp/src/agents_remember/application/tool_response.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/tool_response.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-H9SQCJ",
+      "items": [
+        "sha256:e1d80e39dce416878478344d184f1d141b0b3ccca31e43437f669586fde1b4bf"
+      ],
+      "reason": "Import-only line that makes the call context's progress ledger available; it states no obligation.",
+      "subject": "hunk:sha256:e1d80e39dce416878478344d184f1d141b0b3ccca31e43437f669586fde1b4bf"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-1V9ARB",
+          "revision": 1
+        },
+        {
+          "id": "INV-701KQ9",
+          "revision": 1
+        },
+        {
+          "id": "INV-REPB8B",
+          "revision": 1
+        },
+        {
+          "id": "INV-VH0QZ1",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-HCNST6",
+      "items": [
+        "sha256:4bc273425b828cc63236f40424bc782afc508a68b44da70c3ffe969d29521a50"
+      ],
+      "reason": "The leaf examined every member; the progress change does not alter this family's guarantee.",
+      "revision": 2,
+      "subject": "FAM-ZVFPWJ"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "364d796cb0f78370d3505ff5eb13835028d2e2c3",
+            "content": "sha256:cffbd5ac4ed3c5f4587e873152f7f4a891cf08920bb486678e60416dd1854d3d",
+            "locator": {
+              "end": 110,
+              "kind": "line_range",
+              "start": 93
+            },
+            "path": "mcp/tests/test_memory_quality_coherence_takeover.py"
+          },
+          "before": {
+            "blob": "364d796cb0f78370d3505ff5eb13835028d2e2c3",
+            "content": "sha256:cffbd5ac4ed3c5f4587e873152f7f4a891cf08920bb486678e60416dd1854d3d",
+            "locator": {
+              "end": 110,
+              "kind": "line_range",
+              "start": 93
+            },
+            "path": "mcp/tests/test_memory_quality_coherence_takeover.py"
+          },
+          "id": "PRF-0NVTQQ"
+        },
+        {
+          "after": {
+            "blob": "2b3122965749e8701e4d03d4f8345c262d56e090",
+            "content": "sha256:4b31f829a9e66f99017480733838b5c33a01705b4151d94b4e20a9beb8c8fe34",
+            "locator": {
+              "end": 610,
+              "kind": "line_range",
+              "start": 514
+            },
+            "path": "mcp/tests/test_tool_answer_rows_quality.py"
+          },
+          "before": {
+            "blob": "2b3122965749e8701e4d03d4f8345c262d56e090",
+            "content": "sha256:4b31f829a9e66f99017480733838b5c33a01705b4151d94b4e20a9beb8c8fe34",
+            "locator": {
+              "end": 610,
+              "kind": "line_range",
+              "start": 514
+            },
+            "path": "mcp/tests/test_tool_answer_rows_quality.py"
+          },
+          "id": "PRF-A71QVH"
+        },
+        {
+          "after": {
+            "blob": "f79576b70d994ff24cf78b1e132e64325dc9b123",
+            "content": "sha256:56a34c4bd8fea3ee2cd835482a4b56ca7c620178ac1358dabcc0ad9c6394aed6",
+            "locator": {
+              "kind": "symbol",
+              "name": "_integrity_answer"
+            },
+            "path": "mcp/src/agents_remember/mcp/tools/knowledge.py"
+          },
+          "before": {
+            "blob": "f79576b70d994ff24cf78b1e132e64325dc9b123",
+            "content": "sha256:56a34c4bd8fea3ee2cd835482a4b56ca7c620178ac1358dabcc0ad9c6394aed6",
+            "locator": {
+              "kind": "symbol",
+              "name": "_integrity_answer"
+            },
+            "path": "mcp/src/agents_remember/mcp/tools/knowledge.py"
+          },
+          "id": "RLZ-C0EV68"
+        },
+        {
+          "after": {
+            "blob": "24bff159b2050395f07c6fdb1507b922bea79ad0",
+            "content": "sha256:1ca4465e07f05b7ebbe57a96a0ed9dede4dd9b53cbac7a64f9a7aac664fdf710",
+            "locator": {
+              "kind": "symbol",
+              "name": "_citation_fix_answer"
+            },
+            "path": "mcp/src/agents_remember/mcp/tools/memory.py"
+          },
+          "before": {
+            "blob": "24bff159b2050395f07c6fdb1507b922bea79ad0",
+            "content": "sha256:1ca4465e07f05b7ebbe57a96a0ed9dede4dd9b53cbac7a64f9a7aac664fdf710",
+            "locator": {
+              "kind": "symbol",
+              "name": "_citation_fix_answer"
+            },
+            "path": "mcp/src/agents_remember/mcp/tools/memory.py"
+          },
+          "id": "RLZ-G52W6N"
+        },
+        {
+          "after": {
+            "blob": "e19e9c32dd2b8baa9cd36a765da35da1951e217e",
+            "content": "sha256:9de9f4e5133226cbb72cb3625c3dda0fb110f0642c9b8eeed1a06438b8a81007",
+            "locator": {
+              "kind": "symbol",
+              "name": "_citation_fix_status"
+            },
+            "path": "mcp/src/agents_remember/application/memory_tools.py"
+          },
+          "before": {
+            "blob": "e19e9c32dd2b8baa9cd36a765da35da1951e217e",
+            "content": "sha256:9de9f4e5133226cbb72cb3625c3dda0fb110f0642c9b8eeed1a06438b8a81007",
+            "locator": {
+              "kind": "symbol",
+              "name": "_citation_fix_status"
+            },
+            "path": "mcp/src/agents_remember/application/memory_tools.py"
+          },
+          "id": "RLZ-GH6AH9"
+        },
+        {
+          "after": {
+            "blob": "24bff159b2050395f07c6fdb1507b922bea79ad0",
+            "content": "sha256:7c23001311b7fb2a709788e53a1db173f981881e96fa4bdc440b5a38387a003b",
+            "locator": {
+              "end": 496,
+              "kind": "line_range",
+              "start": 461
+            },
+            "path": "mcp/src/agents_remember/mcp/tools/memory.py"
+          },
+          "before": {
+            "blob": "24bff159b2050395f07c6fdb1507b922bea79ad0",
+            "content": "sha256:7c23001311b7fb2a709788e53a1db173f981881e96fa4bdc440b5a38387a003b",
+            "locator": {
+              "end": 496,
+              "kind": "line_range",
+              "start": 461
+            },
+            "path": "mcp/src/agents_remember/mcp/tools/memory.py"
+          },
+          "id": "RLZ-NKTNVE"
+        },
+        {
+          "after": {
+            "blob": "8fe7764387ba89c594fb18a146c8cb2528bb00fb",
+            "content": "sha256:747e6cd713cf22be461bb47814c2cb294a4a55c41ff4208956ab657af4349192",
+            "locator": {
+              "kind": "symbol",
+              "name": "complete_tool_response"
+            },
+            "path": "mcp/src/agents_remember/application/tool_response.py"
+          },
+          "before": {
+            "blob": "44965514704f09508b78c29839ced880346b1479",
+            "content": "sha256:515def62c972eebeb82b85386b549e5f1b26c515c4623479caedfac532cad505",
+            "locator": {
+              "kind": "symbol",
+              "name": "complete_tool_response"
+            },
+            "path": "mcp/src/agents_remember/application/tool_response.py"
+          },
+          "id": "RLZ-REZN43"
+        },
+        {
+          "after": {
+            "blob": "57080f56377b14cb2671c45880d7cdfc464011c4",
+            "content": "sha256:f256545575ae096da31a5d5480bacea7de25ac29c5793d2ec7b05c3b07bfa991",
+            "locator": {
+              "end": 290,
+              "kind": "line_range",
+              "start": 243
+            },
+            "path": "mcp/src/agents_remember/application/memory_quality/answer.py"
+          },
+          "before": {
+            "blob": "57080f56377b14cb2671c45880d7cdfc464011c4",
+            "content": "sha256:f256545575ae096da31a5d5480bacea7de25ac29c5793d2ec7b05c3b07bfa991",
+            "locator": {
+              "end": 290,
+              "kind": "line_range",
+              "start": 243
+            },
+            "path": "mcp/src/agents_remember/application/memory_quality/answer.py"
+          },
+          "id": "RLZ-T06K6F"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-J5FJD1",
+      "items": [
+        "sha256:b19f4ad57f8069611cce61761fe8b28eeb03f8483acf758c21b2b4faec95246c"
+      ],
+      "reason": "The leaf's progress wiring moved the realized code; the invariant's statement is unchanged and its entries are re-anchored at the candidate.",
+      "revision": 1,
+      "subject": "INV-1V9ARB"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-K0D91S",
+      "items": [
+        "sha256:5e978a7e11da13a5b8542bd30c52a119a7e7e6cdd00d77836d111e51b1ee2a28",
+        "sha256:8b8cffdffcdb108c1cc616891f5cc327348b30988d70ee1cb9909c9928a37cbb",
+        "sha256:8f6a278ed83416a1028fb5be9a094724fddcc819620694142df9e3e73837364c",
+        "sha256:c19e0bd5e881a138eabf0c07064a7eae56b4a8ffc0a2a9ade3f26758c355f4f5",
+        "sha256:d0049e9ff79f1d342460b1f16b969037d33e8f4ad81f64ee07c9ad83a24a8239"
+      ],
+      "reason": "The card or overview was brought current for the leaf's progress reporting and its new test.",
+      "sources": [
+        {
+          "blob": "a368bcffd6db37f07ab4d151c913d025b2b18f28",
+          "path": "mcp/src/agents_remember/cli/role_launch_progress.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_launch_progress.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-KVDPVX",
+      "items": [
+        "sha256:8e46b8920913a7ea3cedcc64753a6f2a7a9a138f7860d9ebcb29460bd4818a5c"
+      ],
+      "reason": "The card was brought current for the new test's lane selection, and every current count claim was reconciled to the landed catalog: 710 unit-regression, 3 public-contract, 126 integration, 24 architecture-fitness, 1 stress-durability, 864 total/distinct.",
+      "sources": [
+        {
+          "blob": "2ba94595adf8570c39dee58b23c9a0e44c78247a",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test-evidence-lanes.toml"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-M16S1B",
+      "items": [
+        "sha256:56c54f620d9365a994d9d697a3123608d5d31e83b6d8a1089b76ac4e6814eda7"
+      ],
+      "reason": "The card was brought current for the leaf's progress reporting and its new test, and every current count claim was reconciled to the landed catalog: 710 unit-regression, 126 integration, 864 total/distinct.",
+      "sources": [
+        {
+          "blob": "d3c1e4c1ee63e3cdb9b8b99eaf926c93246bbaf0",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        },
+        {
+          "blob": "2ba94595adf8570c39dee58b23c9a0e44c78247a",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        },
+        {
+          "blob": "2d40fbf6233426f2fe4cc0b1738ce69d25422f75",
+          "path": "mcp/tests/test_tool_progress.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-MF9RDN",
+      "items": [
+        "sha256:c77a624a2e4b222629ad1344a97e16e58c4f604658cd5a3173eb123df33ceea7"
+      ],
+      "reason": "The new card documents the per-call phase ledger and its advisory sender.",
+      "sources": [
+        {
+          "blob": "998a11024e7943a83d3bc6828594576c5dfeb374",
+          "path": "mcp/src/agents_remember/application/tool_progress.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/tool_progress.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ac27878f66809b38af1b0024e578929952f086fd",
+            "content": "sha256:bc5079ebff54878518d0de262728685e89d6d820723ee8478daa47377d0c274a",
+            "locator": {
+              "kind": "symbol",
+              "name": "_log_cancelled_wait"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "before": {
+            "blob": "ddf1bf7088639211a53bc33d73caa92d7c5d1964",
+            "content": "sha256:bc5079ebff54878518d0de262728685e89d6d820723ee8478daa47377d0c274a",
+            "locator": {
+              "kind": "symbol",
+              "name": "_log_cancelled_wait"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "id": "RLZ-2GMH2C"
+        },
+        {
+          "after": {
+            "blob": "f1c2eb61e0318bb2a848df1b5f21920d8025e2a1",
+            "content": "sha256:82614c26eb7900ef5f2eb6bcd23f95cf6e25a92fb73b481da4e2bb4d426b24c6",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_sync_call"
+            },
+            "path": "mcp/src/agents_remember/mcp/tool_wrapper.py"
+          },
+          "before": {
+            "blob": "4a84d755788bed1d06b34566dbba423de0f16243",
+            "content": "sha256:e024abc5f7f04cf1b9cae7510ca0ee1e4ebd097257ca723e62344612eed16064",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_sync_call"
+            },
+            "path": "mcp/src/agents_remember/mcp/tool_wrapper.py"
+          },
+          "id": "RLZ-EQ7EC0"
+        },
+        {
+          "after": {
+            "blob": "ac27878f66809b38af1b0024e578929952f086fd",
+            "content": "sha256:e76204e842ef58a2a4c5637bcd33380e0a6abc09045a4af8f080a3db14a73c60",
+            "locator": {
+              "kind": "symbol",
+              "name": "AgentsRememberMCP._execute_tool_call"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "before": {
+            "blob": "ddf1bf7088639211a53bc33d73caa92d7c5d1964",
+            "content": "sha256:cacaa21aa7a6bca41c790ff2933137d389c9101e1b339df9e88cdc5bf94a782f",
+            "locator": {
+              "kind": "symbol",
+              "name": "AgentsRememberMCP._execute_tool_call"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "id": "RLZ-RM2JDK"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-PD6QJG",
+      "items": [
+        "sha256:193132549760d2cad483b99c322e3da5679b63cab4c0d36a60d141ab83d858a8"
+      ],
+      "reason": "The leaf's progress wiring moved the realized code; the invariant's statement is unchanged and its entries are re-anchored at the candidate.",
+      "revision": 1,
+      "subject": "INV-8NDEQB"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-PH6SNC",
+      "items": [
+        "sha256:f639283905b4289e6b9272233f0bbf0849532cd4b2ca383db022bfa1734630f1"
+      ],
+      "reason": "The new card documents the progress test cases and their coverage.",
+      "sources": [
+        {
+          "blob": "2d40fbf6233426f2fe4cc0b1738ce69d25422f75",
+          "path": "mcp/tests/test_tool_progress.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_tool_progress.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-PKJX0E",
+      "items": [
+        "sha256:b5dcf8377c2500abce4c9af3924b4c95ecf3770f766214ef4ee88f8a45dd35a5"
+      ],
+      "reason": "Import-only line that makes CallProgress available; it states no obligation.",
+      "subject": "hunk:sha256:b5dcf8377c2500abce4c9af3924b4c95ecf3770f766214ef4ee88f8a45dd35a5"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-PVCT7H",
+      "items": [
+        "sha256:947b70aee85013f25ce3af9970d56d0867b1ae443a7ce5f57a5b0a49ca9b4632"
+      ],
+      "reason": "The new card documents the MCP progress adapter, heartbeat and drain.",
+      "sources": [
+        {
+          "blob": "5d340e87b5841fef24c8f3006d53da58ce036555",
+          "path": "mcp/src/agents_remember/mcp/tool_progress.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/mcp/tool_progress.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "e496667bc8c44cc62fe612d6ec8962b452bb0545",
+            "content": "sha256:420d1b987cc87d657cccf0d30479d068e1adaff25125091ccf5a11b686bbad72",
+            "locator": {
+              "kind": "symbol",
+              "name": "_call_line_dict"
+            },
+            "path": "mcp/src/agents_remember/application/tool_answer_log.py"
+          },
+          "before": {
+            "blob": "0f06668f2c9a22f3921a749b5d11880fdbdf3118",
+            "content": "sha256:3566dc8e51f79108a9fd22170b4563f62b97a5b32b361c5afe161dc2dd5a218d",
+            "locator": {
+              "kind": "symbol",
+              "name": "_call_line_dict"
+            },
+            "path": "mcp/src/agents_remember/application/tool_answer_log.py"
+          },
+          "id": "RLZ-X7FMPC"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-QNJ0KZ",
+      "items": [
+        "sha256:9d9c91267f6c90a4ec4619011d92599102721de8af1acd2720c29ed37bcd9c78"
+      ],
+      "reason": "The leaf's progress wiring moved the realized code; the invariant's statement is unchanged and its entries are re-anchored at the candidate.",
+      "revision": 1,
+      "subject": "INV-B1DZ6W"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-QW7N98",
+      "items": [
+        "sha256:f5dfccd10d8ae7c3049615b98505d9ffd13fdfc66a44d9d6a26137f5eb2670d5"
+      ],
+      "reason": "Import-only line that makes the launch progress module available; it states no obligation.",
+      "subject": "hunk:sha256:f5dfccd10d8ae7c3049615b98505d9ffd13fdfc66a44d9d6a26137f5eb2670d5"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-V42SWK",
+      "items": [
+        "sha256:e97e91752f4c2d8ce5ac943ff62f6d754212f47780ee9bf26061b608aeb9a68c"
+      ],
+      "reason": "The card or overview was brought current for the leaf's progress reporting and its new test.",
+      "sources": [
+        {
+          "blob": "2b717e23df336f521477cfe6e2a022437210735c",
+          "path": "mcp/src/agents_remember/worktrees/modules/args.py"
+        },
+        {
+          "blob": "1a536ab7616f6a7aabcd78c48df736aadf43d23b",
+          "path": "mcp/src/agents_remember/worktrees/modules/sync.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/modules/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ac27878f66809b38af1b0024e578929952f086fd",
+            "content": "sha256:72d85e00289e88237fe2a4195f5fcca9711a2ca7cc64a58389a9e3c586e34725",
+            "locator": {
+              "kind": "symbol",
+              "name": "AgentsRememberMCP._dispatch_tool"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "before": {
+            "blob": "ddf1bf7088639211a53bc33d73caa92d7c5d1964",
+            "content": "sha256:72d85e00289e88237fe2a4195f5fcca9711a2ca7cc64a58389a9e3c586e34725",
+            "locator": {
+              "kind": "symbol",
+              "name": "AgentsRememberMCP._dispatch_tool"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "id": "RLZ-CPPWJQ"
+        },
+        {
+          "after": {
+            "blob": "f1c2eb61e0318bb2a848df1b5f21920d8025e2a1",
+            "content": "sha256:82614c26eb7900ef5f2eb6bcd23f95cf6e25a92fb73b481da4e2bb4d426b24c6",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_sync_call"
+            },
+            "path": "mcp/src/agents_remember/mcp/tool_wrapper.py"
+          },
+          "before": {
+            "blob": "4a84d755788bed1d06b34566dbba423de0f16243",
+            "content": "sha256:e024abc5f7f04cf1b9cae7510ca0ee1e4ebd097257ca723e62344612eed16064",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_sync_call"
+            },
+            "path": "mcp/src/agents_remember/mcp/tool_wrapper.py"
+          },
+          "id": "RLZ-GA8TM7"
+        },
+        {
+          "after": {
+            "blob": "e496667bc8c44cc62fe612d6ec8962b452bb0545",
+            "content": "sha256:298df489896a0e1cf655522ee0eaa00cec9114cae3c2f46a1e1ec6eb7d589846",
+            "locator": {
+              "kind": "symbol",
+              "name": "_serialized_budget"
+            },
+            "path": "mcp/src/agents_remember/application/tool_answer_log.py"
+          },
+          "before": {
+            "blob": "0f06668f2c9a22f3921a749b5d11880fdbdf3118",
+            "content": "sha256:298df489896a0e1cf655522ee0eaa00cec9114cae3c2f46a1e1ec6eb7d589846",
+            "locator": {
+              "kind": "symbol",
+              "name": "_serialized_budget"
+            },
+            "path": "mcp/src/agents_remember/application/tool_answer_log.py"
+          },
+          "id": "RLZ-Q4301Q"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-VV0S1F",
+      "items": [
+        "sha256:d008d3cb0b2d6de5522183214e7071d3acce161a3af728a912ca6c1b74a5f487"
+      ],
+      "reason": "The leaf's progress wiring moved the realized code; the invariant's statement is unchanged and its entries are re-anchored at the candidate.",
+      "revision": 2,
+      "subject": "INV-T3CE64"
+    },
+    {
+      "disposition": "still_rejected",
+      "id": "ROW-VVE1N7",
+      "items": [
+        "sha256:cd8c87866aae9dd8928f260a4f175814e72563e6529222f6ca23bf858a39eeb4"
+      ],
+      "reason": "The progress-phase change does not exercise the harness-isolation alternative; binding confirmation behavior is unchanged, so the rejection and its trigger stand.",
+      "subject": "reconsider:DEC-VBM1RG#1"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b0386f77bd2039e16a96ce50f3948f5c71bb7fe0",
+            "content": "sha256:8de16b038258f0e120ce3411a4c3ad24dfa1e2337c3129761b3eb6fa9cd739cc",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_malformed_mixed_launch_prunes_the_explainers_tools_too"
+            },
+            "path": "mcp/tests/test_role_tool_scope.py"
+          },
+          "before": {
+            "blob": "b0386f77bd2039e16a96ce50f3948f5c71bb7fe0",
+            "content": "sha256:8de16b038258f0e120ce3411a4c3ad24dfa1e2337c3129761b3eb6fa9cd739cc",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_malformed_mixed_launch_prunes_the_explainers_tools_too"
+            },
+            "path": "mcp/tests/test_role_tool_scope.py"
+          },
+          "id": "PRF-RF7X33"
+        },
+        {
+          "after": {
+            "blob": "ac27878f66809b38af1b0024e578929952f086fd",
+            "content": "sha256:e76204e842ef58a2a4c5637bcd33380e0a6abc09045a4af8f080a3db14a73c60",
+            "locator": {
+              "kind": "symbol",
+              "name": "AgentsRememberMCP._execute_tool_call"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "before": {
+            "blob": "ddf1bf7088639211a53bc33d73caa92d7c5d1964",
+            "content": "sha256:cacaa21aa7a6bca41c790ff2933137d389c9101e1b339df9e88cdc5bf94a782f",
+            "locator": {
+              "kind": "symbol",
+              "name": "AgentsRememberMCP._execute_tool_call"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "id": "RLZ-V08DBJ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-VYCR96",
+      "items": [
+        "sha256:ce65e6ddcaad3027e72525a755acf41203ad7622e4b8d7340dbff16d5ea15a55"
+      ],
+      "reason": "The leaf's progress wiring moved the realized code; the invariant's statement is unchanged and its entries are re-anchored at the candidate.",
+      "revision": 1,
+      "subject": "INV-TPVGJK"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "33605be589232b19197288ab81737e968b83f78c",
+            "content": "sha256:db6c5f786f081df38c1c644faeb54a76f5a6678dc6b732f094ab03fce390b4f7",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_proc_absent_confirms_by_identity_only_and_records_skipped_ancestry"
+            },
+            "path": "mcp/tests/test_launch_identity_confirmation.py"
+          },
+          "before": {
+            "blob": "33605be589232b19197288ab81737e968b83f78c",
+            "content": "sha256:db6c5f786f081df38c1c644faeb54a76f5a6678dc6b732f094ab03fce390b4f7",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_proc_absent_confirms_by_identity_only_and_records_skipped_ancestry"
+            },
+            "path": "mcp/tests/test_launch_identity_confirmation.py"
+          },
+          "id": "PRF-95E6F6"
+        },
+        {
+          "after": {
+            "blob": "33605be589232b19197288ab81737e968b83f78c",
+            "content": "sha256:6f1a486fd9f3e6c7c2f5aa9278476b10a684880d1a1388a03222a8b458274f5e",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestHeldSeatReconfirmation.test_held_seat_open_skipped_confirmation_carries_record_and_live_agent"
+            },
+            "path": "mcp/tests/test_launch_identity_confirmation.py"
+          },
+          "before": {
+            "blob": "33605be589232b19197288ab81737e968b83f78c",
+            "content": "sha256:6f1a486fd9f3e6c7c2f5aa9278476b10a684880d1a1388a03222a8b458274f5e",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestHeldSeatReconfirmation.test_held_seat_open_skipped_confirmation_carries_record_and_live_agent"
+            },
+            "path": "mcp/tests/test_launch_identity_confirmation.py"
+          },
+          "id": "PRF-EE6ZM0"
+        },
+        {
+          "after": {
+            "blob": "33605be589232b19197288ab81737e968b83f78c",
+            "content": "sha256:a10f35afdc7f18c4e382c96c828b5de597b7467abcafcaa47602b84dfb04b7ca",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_foreign_binding_on_both_attempts_refuses_with_zero_live_seats"
+            },
+            "path": "mcp/tests/test_launch_identity_confirmation.py"
+          },
+          "before": {
+            "blob": "33605be589232b19197288ab81737e968b83f78c",
+            "content": "sha256:a10f35afdc7f18c4e382c96c828b5de597b7467abcafcaa47602b84dfb04b7ca",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_foreign_binding_on_both_attempts_refuses_with_zero_live_seats"
+            },
+            "path": "mcp/tests/test_launch_identity_confirmation.py"
+          },
+          "id": "PRF-KAJZ1H"
+        },
+        {
+          "after": {
+            "blob": "33605be589232b19197288ab81737e968b83f78c",
+            "content": "sha256:23e8c25c00f9b85edb6e5838f31fc350b3b5bde98e55e7354332f1145aae189d",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_two_bound_servers_under_one_harness_refuse_immediately"
+            },
+            "path": "mcp/tests/test_launch_identity_confirmation.py"
+          },
+          "before": {
+            "blob": "33605be589232b19197288ab81737e968b83f78c",
+            "content": "sha256:23e8c25c00f9b85edb6e5838f31fc350b3b5bde98e55e7354332f1145aae189d",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_two_bound_servers_under_one_harness_refuse_immediately"
+            },
+            "path": "mcp/tests/test_launch_identity_confirmation.py"
+          },
+          "id": "PRF-MZMFDN"
+        },
+        {
+          "after": {
+            "blob": "33605be589232b19197288ab81737e968b83f78c",
+            "content": "sha256:e7a543dbb75afd8738ed4ceff6f95eaab6e81e3ee17f4aa875dfa5f8657efcf2",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_foreign_binding_retries_once_and_succeeds_when_retry_confirms"
+            },
+            "path": "mcp/tests/test_launch_identity_confirmation.py"
+          },
+          "before": {
+            "blob": "33605be589232b19197288ab81737e968b83f78c",
+            "content": "sha256:e7a543dbb75afd8738ed4ceff6f95eaab6e81e3ee17f4aa875dfa5f8657efcf2",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_foreign_binding_retries_once_and_succeeds_when_retry_confirms"
+            },
+            "path": "mcp/tests/test_launch_identity_confirmation.py"
+          },
+          "id": "PRF-PGCR1F"
+        },
+        {
+          "after": {
+            "blob": "33605be589232b19197288ab81737e968b83f78c",
+            "content": "sha256:f52fc8f5bd72943b50ac8d3988782a7e21686af0c09de1f5a366b43311c3685e",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestHeldSeatReconfirmation.test_held_seat_open_retries_once_when_existing_server_is_gone"
+            },
+            "path": "mcp/tests/test_launch_identity_confirmation.py"
+          },
+          "before": {
+            "blob": "33605be589232b19197288ab81737e968b83f78c",
+            "content": "sha256:f52fc8f5bd72943b50ac8d3988782a7e21686af0c09de1f5a366b43311c3685e",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestHeldSeatReconfirmation.test_held_seat_open_retries_once_when_existing_server_is_gone"
+            },
+            "path": "mcp/tests/test_launch_identity_confirmation.py"
+          },
+          "id": "PRF-PXAFBD"
+        },
+        {
+          "after": {
+            "blob": "33605be589232b19197288ab81737e968b83f78c",
+            "content": "sha256:10e7d6727f90c3f3411f0591e2b06ff57d097f779b4efcef8d41b7bdbe5906b3",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_missing_registration_retries_once_and_refuses_with_zero_live_seats"
+            },
+            "path": "mcp/tests/test_launch_identity_confirmation.py"
+          },
+          "before": {
+            "blob": "33605be589232b19197288ab81737e968b83f78c",
+            "content": "sha256:10e7d6727f90c3f3411f0591e2b06ff57d097f779b4efcef8d41b7bdbe5906b3",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_missing_registration_retries_once_and_refuses_with_zero_live_seats"
+            },
+            "path": "mcp/tests/test_launch_identity_confirmation.py"
+          },
+          "id": "PRF-RT4EP7"
+        },
+        {
+          "after": {
+            "blob": "33605be589232b19197288ab81737e968b83f78c",
+            "content": "sha256:b3abc7cde873284822f4960af79c105794aea858f4768bcad460b4b29d58326d",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_bridge_skips_6s_wait_when_skip_tool_server_wait_is_true"
+            },
+            "path": "mcp/tests/test_launch_identity_confirmation.py"
+          },
+          "before": {
+            "blob": "33605be589232b19197288ab81737e968b83f78c",
+            "content": "sha256:b3abc7cde873284822f4960af79c105794aea858f4768bcad460b4b29d58326d",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_bridge_skips_6s_wait_when_skip_tool_server_wait_is_true"
+            },
+            "path": "mcp/tests/test_launch_identity_confirmation.py"
+          },
+          "id": "PRF-S35658"
+        },
+        {
+          "after": {
+            "blob": "33605be589232b19197288ab81737e968b83f78c",
+            "content": "sha256:e91bac5d08450e4c704672e394624586b86bc7d099ac29cb4bf5e924e9f6f6de",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestHeldSeatReconfirmation.test_held_seat_open_double_failure_archives_both_and_leaves_zero_live_seats"
+            },
+            "path": "mcp/tests/test_launch_identity_confirmation.py"
+          },
+          "before": {
+            "blob": "33605be589232b19197288ab81737e968b83f78c",
+            "content": "sha256:e91bac5d08450e4c704672e394624586b86bc7d099ac29cb4bf5e924e9f6f6de",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestHeldSeatReconfirmation.test_held_seat_open_double_failure_archives_both_and_leaves_zero_live_seats"
+            },
+            "path": "mcp/tests/test_launch_identity_confirmation.py"
+          },
+          "id": "PRF-WPRP8H"
+        },
+        {
+          "after": {
+            "blob": "33605be589232b19197288ab81737e968b83f78c",
+            "content": "sha256:1077ebec37653d8f6b1d8965f7953b67672a802f8e82ed9343eed8dbdd4e68c8",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_held_seat_confirmed_at_create_and_reconfirmed_at_open_with_skip_wait"
+            },
+            "path": "mcp/tests/test_launch_identity_confirmation.py"
+          },
+          "before": {
+            "blob": "33605be589232b19197288ab81737e968b83f78c",
+            "content": "sha256:1077ebec37653d8f6b1d8965f7953b67672a802f8e82ed9343eed8dbdd4e68c8",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_held_seat_confirmed_at_create_and_reconfirmed_at_open_with_skip_wait"
+            },
+            "path": "mcp/tests/test_launch_identity_confirmation.py"
+          },
+          "id": "PRF-XMXVZ0"
+        },
+        {
+          "after": {
+            "blob": "110905c498c836b76b43e94314dcb569d93e3749",
+            "content": "sha256:d170f7faed8a438bfc3895cff2b0b41ae9a716a66b62109c14cd6bfd4450230c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_prepared_launch"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
+          },
+          "before": {
+            "blob": "110905c498c836b76b43e94314dcb569d93e3749",
+            "content": "sha256:d170f7faed8a438bfc3895cff2b0b41ae9a716a66b62109c14cd6bfd4450230c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_prepared_launch"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
+          },
+          "id": "RLZ-33ZN04"
+        },
+        {
+          "after": {
+            "blob": "7df379799e9c31512f799d0233fa01e3e6dc6f78",
+            "content": "sha256:8c7353e82783a46ea7592ba015bdbeda6655f7a1091ee6377ddd87bce135d445",
+            "locator": {
+              "kind": "symbol",
+              "name": "preserve_held_closure"
+            },
+            "path": "mcp/src/agents_remember/cli/role_held_store.py"
+          },
+          "before": {
+            "blob": "7df379799e9c31512f799d0233fa01e3e6dc6f78",
+            "content": "sha256:8c7353e82783a46ea7592ba015bdbeda6655f7a1091ee6377ddd87bce135d445",
+            "locator": {
+              "kind": "symbol",
+              "name": "preserve_held_closure"
+            },
+            "path": "mcp/src/agents_remember/cli/role_held_store.py"
+          },
+          "id": "RLZ-40KPVW"
+        },
+        {
+          "after": {
+            "blob": "38b359054b75ab860bf8f3c1da8523ac71881983",
+            "content": "sha256:c4861bdc3dc550ae5886d1eef66344b52c411b735233dbb26e296c9ea8498e36",
+            "locator": {
+              "kind": "symbol",
+              "name": "held_seat_lost_settlement"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "before": {
+            "blob": "e02211b949e24615e4fb520eea4058620cc27c20",
+            "content": "sha256:c4861bdc3dc550ae5886d1eef66344b52c411b735233dbb26e296c9ea8498e36",
+            "locator": {
+              "kind": "symbol",
+              "name": "held_seat_lost_settlement"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "id": "RLZ-AJZ5Z2"
+        },
+        {
+          "after": {
+            "blob": "6c55580db402fcce2c6b445fba347f26a7f364b3",
+            "content": "sha256:95f6d4ef278f82da23620ffc6368f936961343d89df480c3dd71cc00db4cbfb5",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleMessageResponse"
+            },
+            "path": "mcp/src/agents_remember/models/role_agents.py"
+          },
+          "before": {
+            "blob": "6c55580db402fcce2c6b445fba347f26a7f364b3",
+            "content": "sha256:95f6d4ef278f82da23620ffc6368f936961343d89df480c3dd71cc00db4cbfb5",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleMessageResponse"
+            },
+            "path": "mcp/src/agents_remember/models/role_agents.py"
+          },
+          "id": "RLZ-B0HJPE"
+        },
+        {
+          "after": {
+            "blob": "38b359054b75ab860bf8f3c1da8523ac71881983",
+            "content": "sha256:dbc6ad22f3be79bc53ab8f6c82f07ab2f7d8b9d26aee31f3dab0fb02c16a5e99",
+            "locator": {
+              "kind": "symbol",
+              "name": "confirm_seat_binding"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "before": {
+            "blob": "e02211b949e24615e4fb520eea4058620cc27c20",
+            "content": "sha256:dbc6ad22f3be79bc53ab8f6c82f07ab2f7d8b9d26aee31f3dab0fb02c16a5e99",
+            "locator": {
+              "kind": "symbol",
+              "name": "confirm_seat_binding"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "id": "RLZ-BTD7P2"
+        },
+        {
+          "after": {
+            "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
+            "content": "sha256:8107b8e0c3d245051f7a36f9093ae6b6b6be7a4ef7826d023a7c9b7967845ecf",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_launch_call"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "before": {
+            "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
+            "content": "sha256:8107b8e0c3d245051f7a36f9093ae6b6b6be7a4ef7826d023a7c9b7967845ecf",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_launch_call"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "id": "RLZ-CQFP0V"
+        },
+        {
+          "after": {
+            "blob": "446a7390fb949b8ceb2c55aa03a886a15ba6601d",
+            "content": "sha256:f4fc3914f3499269c16ed60a20ca7089fce6476d3546064baf437b10f424eb89",
+            "locator": {
+              "kind": "symbol",
+              "name": "provider_starts_tool_server_at_create"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_seat_policy.py"
+          },
+          "before": {
+            "blob": "446a7390fb949b8ceb2c55aa03a886a15ba6601d",
+            "content": "sha256:f4fc3914f3499269c16ed60a20ca7089fce6476d3546064baf437b10f424eb89",
+            "locator": {
+              "kind": "symbol",
+              "name": "provider_starts_tool_server_at_create"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_seat_policy.py"
+          },
+          "id": "RLZ-EC38Q0"
+        },
+        {
+          "after": {
+            "blob": "7df379799e9c31512f799d0233fa01e3e6dc6f78",
+            "content": "sha256:0aba34b3a107bda87124468877e1188ceab55010aeec3b2f7db741dd8a79efc3",
+            "locator": {
+              "kind": "symbol",
+              "name": "_is_same_request_binding_retry"
+            },
+            "path": "mcp/src/agents_remember/cli/role_held_store.py"
+          },
+          "before": {
+            "blob": "7df379799e9c31512f799d0233fa01e3e6dc6f78",
+            "content": "sha256:0aba34b3a107bda87124468877e1188ceab55010aeec3b2f7db741dd8a79efc3",
+            "locator": {
+              "kind": "symbol",
+              "name": "_is_same_request_binding_retry"
+            },
+            "path": "mcp/src/agents_remember/cli/role_held_store.py"
+          },
+          "id": "RLZ-EDW5GW"
+        },
+        {
+          "after": {
+            "blob": "110905c498c836b76b43e94314dcb569d93e3749",
+            "content": "sha256:1600ec17021e147bf20fddc989bd7f8305aba43470f5810c182f7b6a6db24f75",
+            "locator": {
+              "kind": "symbol",
+              "name": "_execute_prepared_launch"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
+          },
+          "before": {
+            "blob": "110905c498c836b76b43e94314dcb569d93e3749",
+            "content": "sha256:1600ec17021e147bf20fddc989bd7f8305aba43470f5810c182f7b6a6db24f75",
+            "locator": {
+              "kind": "symbol",
+              "name": "_execute_prepared_launch"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
+          },
+          "id": "RLZ-FMBHQ1"
+        },
+        {
+          "after": {
+            "blob": "de2422d1961f1794c1c6af65291ff4ee6a472b60",
+            "content": "sha256:682aaa2a0fa16479988e2d552b134b4755e97217a24f3d83558cc447e00e7037",
+            "locator": {
+              "kind": "symbol",
+              "name": "opened_held_seat_answer"
+            },
+            "path": "mcp/src/agents_remember/cli/role_deferred_held.py"
+          },
+          "before": {
+            "blob": "de2422d1961f1794c1c6af65291ff4ee6a472b60",
+            "content": "sha256:682aaa2a0fa16479988e2d552b134b4755e97217a24f3d83558cc447e00e7037",
+            "locator": {
+              "kind": "symbol",
+              "name": "opened_held_seat_answer"
+            },
+            "path": "mcp/src/agents_remember/cli/role_deferred_held.py"
+          },
+          "id": "RLZ-H2S347"
+        },
+        {
+          "after": {
+            "blob": "fe2f215b9c6a5d603b281c6640c8840b3706516e",
+            "content": "sha256:e67e22c6ba2055cb4059061dcb2e51ff15f19926463f6df7f91e1ed3f812527f",
+            "locator": {
+              "end": 788,
+              "kind": "line_range",
+              "start": 751
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_bridge.mjs"
+          },
+          "before": {
+            "blob": "fe2f215b9c6a5d603b281c6640c8840b3706516e",
+            "content": "sha256:e67e22c6ba2055cb4059061dcb2e51ff15f19926463f6df7f91e1ed3f812527f",
+            "locator": {
+              "end": 788,
+              "kind": "line_range",
+              "start": 751
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_bridge.mjs"
+          },
+          "id": "RLZ-N01B6H"
+        },
+        {
+          "after": {
+            "blob": "d145d8cfb06deeacd49b8570c2988aab4293ade0",
+            "content": "sha256:aadcceff67b7b600b19f575d97b0632b6013e9e3d592a25cfc2556ef9245fc1a",
+            "locator": {
+              "kind": "symbol",
+              "name": "open_held_seat"
+            },
+            "path": "mcp/src/agents_remember/cli/role_held_opening.py"
+          },
+          "before": {
+            "blob": "d145d8cfb06deeacd49b8570c2988aab4293ade0",
+            "content": "sha256:aadcceff67b7b600b19f575d97b0632b6013e9e3d592a25cfc2556ef9245fc1a",
+            "locator": {
+              "kind": "symbol",
+              "name": "open_held_seat"
+            },
+            "path": "mcp/src/agents_remember/cli/role_held_opening.py"
+          },
+          "id": "RLZ-R6PF51"
+        },
+        {
+          "after": {
+            "blob": "b3017688eb1bbdc4729ef8af8ea0d5c5e397212f",
+            "content": "sha256:fa28967c902869afdcf43800c14b9dfb2d13fcd734d398975c4ca890953289c1",
+            "locator": {
+              "kind": "symbol",
+              "name": "_apply_confirmation_fields"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_outcome.py"
+          },
+          "before": {
+            "blob": "b3017688eb1bbdc4729ef8af8ea0d5c5e397212f",
+            "content": "sha256:fa28967c902869afdcf43800c14b9dfb2d13fcd734d398975c4ca890953289c1",
+            "locator": {
+              "kind": "symbol",
+              "name": "_apply_confirmation_fields"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_outcome.py"
+          },
+          "id": "RLZ-THG2CS"
+        },
+        {
+          "after": {
+            "blob": "b3017688eb1bbdc4729ef8af8ea0d5c5e397212f",
+            "content": "sha256:795193d696e1ee7c2831f44f48e509116b702b17c1217116f875fe6ec1b3afa7",
+            "locator": {
+              "kind": "symbol",
+              "name": "publish_launch_outcome"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_outcome.py"
+          },
+          "before": {
+            "blob": "b3017688eb1bbdc4729ef8af8ea0d5c5e397212f",
+            "content": "sha256:795193d696e1ee7c2831f44f48e509116b702b17c1217116f875fe6ec1b3afa7",
+            "locator": {
+              "kind": "symbol",
+              "name": "publish_launch_outcome"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_outcome.py"
+          },
+          "id": "RLZ-WS25Z3"
+        },
+        {
+          "after": {
+            "blob": "b3017688eb1bbdc4729ef8af8ea0d5c5e397212f",
+            "content": "sha256:810677752676f694684b07c7dc3df4836c4d62102c81aaf6a0411d11c1fe3669",
+            "locator": {
+              "kind": "symbol",
+              "name": "_refused_outcome"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_outcome.py"
+          },
+          "before": {
+            "blob": "b3017688eb1bbdc4729ef8af8ea0d5c5e397212f",
+            "content": "sha256:810677752676f694684b07c7dc3df4836c4d62102c81aaf6a0411d11c1fe3669",
+            "locator": {
+              "kind": "symbol",
+              "name": "_refused_outcome"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_outcome.py"
+          },
+          "id": "RLZ-Y0FBHF"
+        },
+        {
+          "after": {
+            "blob": "38b359054b75ab860bf8f3c1da8523ac71881983",
+            "content": "sha256:de166c750a636064568ee91bacad2c0ec2405e10f6077911656970faa2f19921",
+            "locator": {
+              "kind": "symbol",
+              "name": "execute_confirmed_launch"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "before": {
+            "blob": "e02211b949e24615e4fb520eea4058620cc27c20",
+            "content": "sha256:322029c3812ff412a14ee73ee254db39928fe0cfd1cf8fc8ece95b9c88dcd280",
+            "locator": {
+              "kind": "symbol",
+              "name": "execute_confirmed_launch"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "id": "RLZ-ZT7VE1"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-VZMHJ3",
+      "items": [
+        "sha256:d5697e742a8351f52982c89a49fbef95e0d1cfe9147cab6c5a7bce92b041f129"
+      ],
+      "reason": "The leaf's progress wiring moved the realized code; the invariant's statement is unchanged and its entries are re-anchored at the candidate.",
+      "revision": 2,
+      "subject": "INV-JV7S6Y"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-XMF5BP",
+      "items": [
+        "sha256:e15190e0fbdf1c0265d620072556aff3d12ba65aefe4fbb711903b4409f7e303"
+      ],
+      "reason": "The reconsideration link was re-anchored at the candidate; the decision's choice, rejected alternative and status are unchanged.",
+      "revision": 2,
+      "subject": "DEC-VBM1RG"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-YFT3GK",
+      "items": [
+        "sha256:eb0fc89816b215eb1df1658407bf3092b7b41d3bbb11bc513cb1bdc05430de78"
+      ],
+      "reason": "The card or overview was brought current for the leaf's progress reporting and its new test.",
+      "sources": [
+        {
+          "blob": "ac27878f66809b38af1b0024e578929952f086fd",
+          "path": "mcp/src/agents_remember/mcp/server.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/mcp/server.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-Z4DK2K",
+      "items": [
+        "sha256:8493d5eb44aa2220d258d5372b5bb25618f78ca6b1cb7b93158742fe10ff10ad"
+      ],
+      "reason": "Import-only lines that make the phase helpers available; they state no obligation.",
+      "subject": "hunk:sha256:8493d5eb44aa2220d258d5372b5bb25618f78ca6b1cb7b93158742fe10ff10ad"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:5d2a50f0ff7f62fc7ced7f0a1e5e2e919e226c930ef03c2469cc0f934d8de16f",
+      "record": "DEC-VBM1RG",
+      "revision": 2,
+      "writer": {
+        "at": "2026-11-28T19:25:55+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L10",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "0f531ec6-2e46-4ecf-8d7a-c0dbdd164d49",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:cca16bc2bf813c5f5727928b57bf03d780ae94937513d01df43a4b62906a0438",
+      "record": "INV-MJD5ND",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-28T19:25:55+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L10",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "0f531ec6-2e46-4ecf-8d7a-c0dbdd164d49",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:8204672db96e5554f1ab02b120ad9691549aaeaccfa37185653edec6e2108cb3",
+      "record": "INV-Z1KBDN",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-28T19:25:55+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L10",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "0f531ec6-2e46-4ecf-8d7a-c0dbdd164d49",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    }
+  ]
+}

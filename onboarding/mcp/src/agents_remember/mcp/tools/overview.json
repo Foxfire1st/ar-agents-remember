@@ -58,8 +58,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "44965514704f09508b78c29839ced880346b1479",
-            "content": "sha256:515def62c972eebeb82b85386b549e5f1b26c515c4623479caedfac532cad505",
+            "blob": "8fe7764387ba89c594fb18a146c8cb2528bb00fb",
+            "content": "sha256:747e6cd713cf22be461bb47814c2cb294a4a55c41ff4208956ab657af4349192",
             "locator": {
               "kind": "symbol",
               "name": "complete_tool_response"
@@ -632,12 +632,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "44965514704f09508b78c29839ced880346b1479",
-            "content": "sha256:515def62c972eebeb82b85386b549e5f1b26c515c4623479caedfac532cad505",
+            "blob": "8fe7764387ba89c594fb18a146c8cb2528bb00fb",
+            "content": "sha256:747e6cd713cf22be461bb47814c2cb294a4a55c41ff4208956ab657af4349192",
             "locator": {
-              "end": 538,
-              "kind": "line_range",
-              "start": 407
+              "kind": "symbol",
+              "name": "complete_tool_response"
             },
             "path": "mcp/src/agents_remember/application/tool_response.py"
           },
@@ -645,7 +644,7 @@
         },
         {
           "anchor": {
-            "blob": "44965514704f09508b78c29839ced880346b1479",
+            "blob": "8fe7764387ba89c594fb18a146c8cb2528bb00fb",
             "content": "sha256:61b303bef738eca5787e4a9c7a1d96c52932ac8df6e71d2a05169a5e2de720f5",
             "locator": {
               "end": 323,
@@ -663,7 +662,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "44965514704f09508b78c29839ced880346b1479",
+            "blob": "8fe7764387ba89c594fb18a146c8cb2528bb00fb",
             "content": "sha256:129afbc7db95453225dc24dc3d91b07668c255b319898fb911556658fe5c0777",
             "locator": {
               "kind": "symbol",
@@ -1128,7 +1127,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ddf1bf7088639211a53bc33d73caa92d7c5d1964",
+            "blob": "ac27878f66809b38af1b0024e578929952f086fd",
             "content": "sha256:e22854763582c42f1554890b37300e774a7d7a18074c9c9a3e70fa4eb2d39b69",
             "locator": {
               "kind": "symbol",

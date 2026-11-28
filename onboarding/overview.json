@@ -4247,6 +4247,18 @@
       "targets": [
         {
           "anchor": {
+            "blob": "8fe7764387ba89c594fb18a146c8cb2528bb00fb",
+            "content": "sha256:747e6cd713cf22be461bb47814c2cb294a4a55c41ff4208956ab657af4349192",
+            "locator": {
+              "kind": "symbol",
+              "name": "complete_tool_response"
+            },
+            "path": "mcp/src/agents_remember/application/tool_response.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
             "blob": "d0b0ddd9f150e32116b430ecc74907fcf68fee97",
             "content": "sha256:77300d3d8d990814a8c85c25a0c314254dde308fd394c4a03ff87c1fd34e2cb3",
             "locator": {
@@ -4268,19 +4280,6 @@
               "start": 203
             },
             "path": "mcp/src/agents_remember/application/memory_quality/answer.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "44965514704f09508b78c29839ced880346b1479",
-            "content": "sha256:0c12fa9c31ce381fe205de03f84185ff7e54e4e2cb2d9e7718d12f8c0a4b15d3",
-            "locator": {
-              "end": 531,
-              "kind": "line_range",
-              "start": 407
-            },
-            "path": "mcp/src/agents_remember/application/tool_response.py"
           },
           "kind": "code"
         }

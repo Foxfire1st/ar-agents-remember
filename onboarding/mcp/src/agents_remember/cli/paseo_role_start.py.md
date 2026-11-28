@@ -16,6 +16,8 @@ Owns role and leaf-set start policy behind the role-tool facade.
 
 On consolidation leaves (`consolidationList` present), `start_leaf_set` launches the two-seat Consolidator/Reviewer set (Consolidator opened immediately, Reviewer held) and `start_role` admits Consolidator while refusing Worker and Curator; ordinary leaves without `consolidationList` refuse Consolidator. `MAY_START` is now imported from `cli/role_message_delivery.py` and admits `consolidator` under Manager/Architect.
 
+Concurrent starts from one tool server share the launcher's transaction lock; `LOCK_WAIT_SECONDS` stays 60 seconds.
+
 ## Repo-Internal References
 
 

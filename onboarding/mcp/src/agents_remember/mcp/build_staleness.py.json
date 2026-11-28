@@ -60,7 +60,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "44965514704f09508b78c29839ced880346b1479",
+            "blob": "8fe7764387ba89c594fb18a146c8cb2528bb00fb",
             "content": "sha256:b27ca4ab4089993845d5de935955fe5056d01d567d12c9622b45c828bb0655a2",
             "locator": {
               "end": 394,
@@ -180,7 +180,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4a84d755788bed1d06b34566dbba423de0f16243",
+            "blob": "f1c2eb61e0318bb2a848df1b5f21920d8025e2a1",
             "content": "sha256:48c22a79603dc0f189ea2e04e1aa05ed09d6c892e9cc88c45ee316a3dc072ece",
             "locator": {
               "kind": "symbol",
@@ -192,8 +192,8 @@
         },
         {
           "anchor": {
-            "blob": "ddf1bf7088639211a53bc33d73caa92d7c5d1964",
-            "content": "sha256:cacaa21aa7a6bca41c790ff2933137d389c9101e1b339df9e88cdc5bf94a782f",
+            "blob": "ac27878f66809b38af1b0024e578929952f086fd",
+            "content": "sha256:e76204e842ef58a2a4c5637bcd33380e0a6abc09045a4af8f080a3db14a73c60",
             "locator": {
               "kind": "symbol",
               "name": "_execute_tool_call"

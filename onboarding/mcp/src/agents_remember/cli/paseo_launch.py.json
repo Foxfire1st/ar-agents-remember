@@ -576,7 +576,7 @@
       ]
     },
     "13": {
-      "note": "`LaunchOutcome` carries `binding_confirmation` and `effective_launch_call`, `LaunchExecutionPolicy` configures `create` vs `open-held` confirmation, and `run_launch_call` delegates post-`before_create` execution to `role_launch_confirmation.execute_confirmed_launch`. \\[13]",
+      "note": "`LaunchOutcome` carries `binding_confirmation` and `effective_launch_call`, `LaunchExecutionPolicy` configures `create` vs `open-held` confirmation, and `run_launch_call` delegates post-`before_create` execution to `role_launch_confirmation.execute_confirmed_launch`. \\",
       "targets": [
         {
           "anchor": {
@@ -590,8 +590,8 @@
         },
         {
           "anchor": {
-            "blob": "e02211b949e24615e4fb520eea4058620cc27c20",
-            "content": "sha256:abcd813c8795bc0f96a3b3e87ff1ae55ebc1c811dfb07117e7065425d47fc741",
+            "blob": "38b359054b75ab860bf8f3c1da8523ac71881983",
+            "content": "sha256:4c838aa8cb0607d6b1058d2a963477b2b7e0cd22b5b5a902ace1f6d69d5ce039",
             "locator": {
               "kind": "file"
             },

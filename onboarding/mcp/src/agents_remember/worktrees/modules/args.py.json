@@ -8,7 +8,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4dd235726b77709906f96a7bc0acb352398167b3",
+            "blob": "2b717e23df336f521477cfe6e2a022437210735c",
             "content": "sha256:19edd83cd339ae79dfda59760f928474d121cbe02b9ff9e75180dec801e67a6b",
             "locator": {
               "kind": "symbol",
@@ -24,7 +24,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4dd235726b77709906f96a7bc0acb352398167b3",
+            "blob": "2b717e23df336f521477cfe6e2a022437210735c",
             "content": "sha256:19edd83cd339ae79dfda59760f928474d121cbe02b9ff9e75180dec801e67a6b",
             "locator": {
               "kind": "symbol",
@@ -40,24 +40,23 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4dd235726b77709906f96a7bc0acb352398167b3",
-            "content": "sha256:09e7e97cdc9a53ffd53f0941e62111c19473c3dc044d1e966ea5f10bd1d861fa",
+            "blob": "2b717e23df336f521477cfe6e2a022437210735c",
+            "content": "sha256:05a8f5fcc597541718b8833bc858543888e4825e4f4a9a7c4a5292fadbba755a",
             "locator": {
-              "end": 92,
-              "kind": "line_range",
-              "start": 81
+              "kind": "symbol",
+              "name": "report_operation_progress"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "4dd235726b77709906f96a7bc0acb352398167b3",
-            "content": "sha256:623afd4c13857008299292e94aa8fc75ba2b86af3305b21a524dfcfac439d463",
+            "blob": "2b717e23df336f521477cfe6e2a022437210735c",
+            "content": "sha256:09e7e97cdc9a53ffd53f0941e62111c19473c3dc044d1e966ea5f10bd1d861fa",
             "locator": {
-              "end": 113,
+              "end": 93,
               "kind": "line_range",
-              "start": 110
+              "start": 82
             }
           },
           "kind": "code"
@@ -69,24 +68,23 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4dd235726b77709906f96a7bc0acb352398167b3",
-            "content": "sha256:09e7e97cdc9a53ffd53f0941e62111c19473c3dc044d1e966ea5f10bd1d861fa",
+            "blob": "2b717e23df336f521477cfe6e2a022437210735c",
+            "content": "sha256:05a8f5fcc597541718b8833bc858543888e4825e4f4a9a7c4a5292fadbba755a",
             "locator": {
-              "end": 92,
-              "kind": "line_range",
-              "start": 81
+              "kind": "symbol",
+              "name": "report_operation_progress"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "4dd235726b77709906f96a7bc0acb352398167b3",
-            "content": "sha256:623afd4c13857008299292e94aa8fc75ba2b86af3305b21a524dfcfac439d463",
+            "blob": "2b717e23df336f521477cfe6e2a022437210735c",
+            "content": "sha256:09e7e97cdc9a53ffd53f0941e62111c19473c3dc044d1e966ea5f10bd1d861fa",
             "locator": {
-              "end": 113,
+              "end": 93,
               "kind": "line_range",
-              "start": 110
+              "start": 82
             }
           },
           "kind": "code"
@@ -150,8 +148,8 @@
         },
         {
           "anchor": {
-            "blob": "4dd235726b77709906f96a7bc0acb352398167b3",
-            "content": "sha256:9a49ef90d163717e099937a6ac380040e0174718b5baefddec12be6cb5a24dd5",
+            "blob": "2b717e23df336f521477cfe6e2a022437210735c",
+            "content": "sha256:e32c67c58898daccc4599075f9a3249f859edc03955652527cc7495bcde78615",
             "locator": {
               "kind": "file"
             }
@@ -184,6 +182,22 @@
               "name": "DEFAULT_GATE_POLICY"
             },
             "path": "mcp/src/agents_remember/kernel/primitives/gate_policy.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "18": {
+      "note": "`report_operation_progress` transitions the current tool call's named phase as well as the plane-owned callback.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "2b717e23df336f521477cfe6e2a022437210735c",
+            "content": "sha256:05a8f5fcc597541718b8833bc858543888e4825e4f4a9a7c4a5292fadbba755a",
+            "locator": {
+              "kind": "symbol",
+              "name": "report_operation_progress"
+            }
           },
           "kind": "code"
         }

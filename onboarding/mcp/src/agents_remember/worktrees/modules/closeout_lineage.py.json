@@ -169,12 +169,12 @@
       ]
     },
     "7": {
-      "note": "The heal runs the ordinary public sync result for the owning contract.\n\nAnchor: `sync_result`",
+      "note": "The heal runs the ordinary public sync result for the owning contract.",
       "targets": [
         {
           "anchor": {
-            "blob": "01126833169e813a52a3c52c94933b2a1f23d4fc",
-            "content": "sha256:7c26c19337415ef2552cd125f5005fc7b840a0823b19704dabb8c12076247870",
+            "blob": "1a536ab7616f6a7aabcd78c48df736aadf43d23b",
+            "content": "sha256:3b9a4ed3a7aea754798ef7a2d1dc90fb29e70e385e5457889b7275468af9c027",
             "locator": {
               "kind": "file"
             },
