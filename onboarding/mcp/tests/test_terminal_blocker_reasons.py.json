@@ -506,8 +506,8 @@
         },
         {
           "anchor": {
-            "blob": "751bd3322e9e1ff712b248bdd0c48e0c428e48c9",
-            "content": "sha256:e2261d88cd10dfd574603c9518af31e32ffcb80f2b41cd6755a0ac5be8176d4f",
+            "blob": "860fb00c8deb3a6c1ab3ad652afd5fb90e2ac4b6",
+            "content": "sha256:ca63fe38ceeb458c3ad12e2c7474e0f63acbaca3555034f354282266bbf4567b",
             "locator": {
               "kind": "file"
             },
@@ -547,8 +547,8 @@
         },
         {
           "anchor": {
-            "blob": "751bd3322e9e1ff712b248bdd0c48e0c428e48c9",
-            "content": "sha256:e2261d88cd10dfd574603c9518af31e32ffcb80f2b41cd6755a0ac5be8176d4f",
+            "blob": "860fb00c8deb3a6c1ab3ad652afd5fb90e2ac4b6",
+            "content": "sha256:ca63fe38ceeb458c3ad12e2c7474e0f63acbaca3555034f354282266bbf4567b",
             "locator": {
               "kind": "file"
             },
