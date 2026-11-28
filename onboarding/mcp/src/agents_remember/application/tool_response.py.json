@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "44965514704f09508b78c29839ced880346b1479",
+        "blob": "8fe7764387ba89c594fb18a146c8cb2528bb00fb",
         "content": "sha256:d04084a5bcf1b121753a483b8921a788ca7e6f756975649856ea2ed0166483de",
         "locator": {
           "end": 138,
@@ -22,7 +22,7 @@
     },
     {
       "anchor": {
-        "blob": "44965514704f09508b78c29839ced880346b1479",
+        "blob": "8fe7764387ba89c594fb18a146c8cb2528bb00fb",
         "content": "sha256:61b303bef738eca5787e4a9c7a1d96c52932ac8df6e71d2a05169a5e2de720f5",
         "locator": {
           "kind": "symbol",
@@ -40,7 +40,7 @@
     },
     {
       "anchor": {
-        "blob": "44965514704f09508b78c29839ced880346b1479",
+        "blob": "8fe7764387ba89c594fb18a146c8cb2528bb00fb",
         "content": "sha256:13015208ecb71dd27ab5ae3b1ec7a31036113e83917f2a830dbfe9a4a9add148",
         "locator": {
           "kind": "symbol",
@@ -58,7 +58,7 @@
     },
     {
       "anchor": {
-        "blob": "44965514704f09508b78c29839ced880346b1479",
+        "blob": "8fe7764387ba89c594fb18a146c8cb2528bb00fb",
         "content": "sha256:b27ca4ab4089993845d5de935955fe5056d01d567d12c9622b45c828bb0655a2",
         "locator": {
           "end": 394,
@@ -77,8 +77,8 @@
     },
     {
       "anchor": {
-        "blob": "44965514704f09508b78c29839ced880346b1479",
-        "content": "sha256:515def62c972eebeb82b85386b549e5f1b26c515c4623479caedfac532cad505",
+        "blob": "8fe7764387ba89c594fb18a146c8cb2528bb00fb",
+        "content": "sha256:747e6cd713cf22be461bb47814c2cb294a4a55c41ff4208956ab657af4349192",
         "locator": {
           "kind": "symbol",
           "name": "complete_tool_response"
@@ -95,8 +95,8 @@
     },
     {
       "anchor": {
-        "blob": "44965514704f09508b78c29839ced880346b1479",
-        "content": "sha256:515def62c972eebeb82b85386b549e5f1b26c515c4623479caedfac532cad505",
+        "blob": "8fe7764387ba89c594fb18a146c8cb2528bb00fb",
+        "content": "sha256:747e6cd713cf22be461bb47814c2cb294a4a55c41ff4208956ab657af4349192",
         "locator": {
           "kind": "symbol",
           "name": "complete_tool_response"
@@ -113,7 +113,25 @@
     },
     {
       "anchor": {
-        "blob": "44965514704f09508b78c29839ced880346b1479",
+        "blob": "8fe7764387ba89c594fb18a146c8cb2528bb00fb",
+        "content": "sha256:747e6cd713cf22be461bb47814c2cb294a4a55c41ff4208956ab657af4349192",
+        "locator": {
+          "kind": "symbol",
+          "name": "complete_tool_response"
+        }
+      },
+      "id": "RLZ-RY3WB4",
+      "invariant": "INV-MJD5ND",
+      "origin": {
+        "handoffEntry": "DEP-R05b@v1 phase-timings-in-log",
+        "leaf": "261125-DEP-L10"
+      },
+      "rationale": "Hands the completed phase rows to the log record while keeping the inline answer free of them.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "8fe7764387ba89c594fb18a146c8cb2528bb00fb",
         "content": "sha256:61b303bef738eca5787e4a9c7a1d96c52932ac8df6e71d2a05169a5e2de720f5",
         "locator": {
           "kind": "symbol",
@@ -131,7 +149,7 @@
     },
     {
       "anchor": {
-        "blob": "44965514704f09508b78c29839ced880346b1479",
+        "blob": "8fe7764387ba89c594fb18a146c8cb2528bb00fb",
         "content": "sha256:61b303bef738eca5787e4a9c7a1d96c52932ac8df6e71d2a05169a5e2de720f5",
         "locator": {
           "kind": "symbol",
@@ -154,7 +172,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "44965514704f09508b78c29839ced880346b1479",
+            "blob": "8fe7764387ba89c594fb18a146c8cb2528bb00fb",
             "content": "sha256:ba2021ac2c29cdb858ab43ee14c6b04fad57ce10e9aab52c0510bcb7433f2b78",
             "locator": {
               "end": 497,
@@ -184,19 +202,19 @@
       "targets": [
         {
           "anchor": {
-            "blob": "44965514704f09508b78c29839ced880346b1479",
+            "blob": "8fe7764387ba89c594fb18a146c8cb2528bb00fb",
             "content": "sha256:fc142300b910989af5738487b5f4c8268c51cb44e768a4ede31d99e941312e7e",
             "locator": {
-              "end": 538,
+              "end": 539,
               "kind": "line_range",
-              "start": 519
+              "start": 520
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "44965514704f09508b78c29839ced880346b1479",
+            "blob": "8fe7764387ba89c594fb18a146c8cb2528bb00fb",
             "content": "sha256:da1376da0328021054c74fda423c4472e7950011c46a9e667e2d778dbf05d9ae",
             "locator": {
               "end": 323,
@@ -208,12 +226,28 @@
         }
       ]
     },
+    "12": {
+      "note": "Completion hands the call's collected phase rows to the log record; the inline answer gains no phase field.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8fe7764387ba89c594fb18a146c8cb2528bb00fb",
+            "content": "sha256:747e6cd713cf22be461bb47814c2cb294a4a55c41ff4208956ab657af4349192",
+            "locator": {
+              "kind": "symbol",
+              "name": "complete_tool_response"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
     "2": {
       "note": "Exact-contract enrichment preserves explicit recovery guidance, with guarded preview stops from the call argument.",
       "targets": [
         {
           "anchor": {
-            "blob": "44965514704f09508b78c29839ced880346b1479",
+            "blob": "8fe7764387ba89c594fb18a146c8cb2528bb00fb",
             "content": "sha256:60e27a120bfb8dc9f33714fb08d00eefa653f16db19cf2acb29230f633cf6a6c",
             "locator": {
               "kind": "symbol",
@@ -229,19 +263,18 @@
       "targets": [
         {
           "anchor": {
-            "blob": "44965514704f09508b78c29839ced880346b1479",
-            "content": "sha256:515def62c972eebeb82b85386b549e5f1b26c515c4623479caedfac532cad505",
+            "blob": "8fe7764387ba89c594fb18a146c8cb2528bb00fb",
+            "content": "sha256:747e6cd713cf22be461bb47814c2cb294a4a55c41ff4208956ab657af4349192",
             "locator": {
-              "end": 538,
-              "kind": "line_range",
-              "start": 407
+              "kind": "symbol",
+              "name": "complete_tool_response"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "44965514704f09508b78c29839ced880346b1479",
+            "blob": "8fe7764387ba89c594fb18a146c8cb2528bb00fb",
             "content": "sha256:61b303bef738eca5787e4a9c7a1d96c52932ac8df6e71d2a05169a5e2de720f5",
             "locator": {
               "end": 323,
@@ -253,7 +286,7 @@
         },
         {
           "anchor": {
-            "blob": "44965514704f09508b78c29839ced880346b1479",
+            "blob": "8fe7764387ba89c594fb18a146c8cb2528bb00fb",
             "content": "sha256:13015208ecb71dd27ab5ae3b1ec7a31036113e83917f2a830dbfe9a4a9add148",
             "locator": {
               "end": 229,
@@ -270,7 +303,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "44965514704f09508b78c29839ced880346b1479",
+            "blob": "8fe7764387ba89c594fb18a146c8cb2528bb00fb",
             "content": "sha256:13015208ecb71dd27ab5ae3b1ec7a31036113e83917f2a830dbfe9a4a9add148",
             "locator": {
               "kind": "symbol",
@@ -286,7 +319,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "44965514704f09508b78c29839ced880346b1479",
+            "blob": "8fe7764387ba89c594fb18a146c8cb2528bb00fb",
             "content": "sha256:31d7d911b48f84f5f7e06c94f42e1c39f9b55cf8565323fb4fac3725db07ec7e",
             "locator": {
               "end": 138,
@@ -303,7 +336,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "44965514704f09508b78c29839ced880346b1479",
+            "blob": "8fe7764387ba89c594fb18a146c8cb2528bb00fb",
             "content": "sha256:b27ca4ab4089993845d5de935955fe5056d01d567d12c9622b45c828bb0655a2",
             "locator": {
               "end": 394,
@@ -320,7 +353,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "44965514704f09508b78c29839ced880346b1479",
+            "blob": "8fe7764387ba89c594fb18a146c8cb2528bb00fb",
             "content": "sha256:b6bf555306986ca15cfaf79f83bf7f491296b04cfa634cd9ea5c41e75e192aaa",
             "locator": {
               "end": 460,

@@ -18,7 +18,10 @@ atomic-series selection plus synchronization to their focused transaction owners
 `sync_result(args)` loads the configured contract and applies the sync-worktree admission rule.
 Only leaf contracts require their ordinary code worktree to exist; a series transaction may create
 operation-owned temporary `.sync` worktrees instead. It rejects invalid resolution, memory-choice and sync-source
-inputs before any fetch, selector, ref, or journal mutation.
+inputs before any fetch, selector, ref, or journal mutation. Each facade step runs inside a named
+progress phase: `sync-validate` around contract loading and input refusal, `sync-fetch-source`
+around the upstream refresh or the preview's skipped-preview evidence, and `sync-transaction`
+around the delegated transaction.
 
 A dry run does not fetch, acquire integration/store locks, publish series selection, or create
 journal residue. It reports `skipped-preview` fetch evidence and asks the transaction driver for an
@@ -96,3 +99,5 @@ No meaningful cross-repo references found.
 ## 260815-DAG-L4 Integration-Authority Impact
 
 Task-derived integration refs are mechanically non-ordinary: repository defaults, sprint supers, and active atomic-series refs are censused across code and external memory. Mutation is admitted only through exact lifecycle authority, named-ref compare-and-swap, queue/repository serialization, or a terminal capability; stale topology, aliases, ambient checkouts, and torn recovery fail closed.
+
+- The facade runs contract loading and input refusal, the upstream refresh or preview evidence, and the delegated transaction inside named progress phases. [7]

@@ -478,12 +478,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ddf1bf7088639211a53bc33d73caa92d7c5d1964",
+            "blob": "ac27878f66809b38af1b0024e578929952f086fd",
             "content": "sha256:7b41eb20eb3971e048a0cbf3a6ddc94ed6ccc2a4ea3b24f0e85eaed1d9d83720",
             "locator": {
-              "end": 485,
+              "end": 496,
               "kind": "line_range",
-              "start": 474
+              "start": 485
             },
             "path": "mcp/src/agents_remember/mcp/server.py"
           },

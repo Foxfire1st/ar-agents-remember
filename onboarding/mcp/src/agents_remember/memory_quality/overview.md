@@ -243,6 +243,7 @@ Custody: the preceding sentence(s) retain their original target blob(s) `6782d18
 - The defaulted without-proof input, row shape and informational rendering. [47]
 - The checklist's defaulted worklist inputs. [49]
 - Checklist actionability has three terms; operational report and attestation receive separate atomic writes and exact bindings, and the returned whole result retains the three blocking populations. [84]
+
 - MCP dispatch enters one definition scope before tool validation and handler execution. [101]
 
 - Finite command handlers enter definition_scope; parser registration leaves the dashboard handler unwrapped. [102]

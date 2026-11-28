@@ -17,7 +17,7 @@ Wraps each tool callable registered through `AgentsRememberMCP.add_tool` in an a
 - `nonwriting_call(tool_name, annotations, arguments)` lets advertised read-only tools (`read_only_hint is True`) and explicitly non-writing modes (`context_packet` with `include_freshness` false, `memory_quality_check` in `start`/`poll`, `citation_fix` in `start`/`poll` or `dry_run=True`) bypass the per-server synchronous write lock.
 - `wrap_registered_tool(fn, policy)` preserves `fn`'s signature and metadata via `@functools.wraps(fn)` so `MCPServer` keeps the original input/output schemas. On invocation, after the SDK validates arguments:
   1. If `current_tool_build_currentness()` carries an installed stale reading and `is_stale_build_write(policy.tool_name, admitted)` is true, it builds `stale_build_refusal` in a detached request thread (`run_in_detached_request_thread`) and returns `build_early_refusal_result(refused)` without running `fn`.
-  2. Async callables run directly on the event loop; synchronous callables run through `_run_sync_call`, which offloads via `run_in_request_thread` and serializes potentially mutating sync calls under the server's write lock until their worker exits (logging `write-lock` cancellation via `on_write_lock_cancelled` if cancelled before lock acquisition).
+  2. Async callables run directly on the event loop; synchronous callables run through `_run_sync_call`, which offloads via `run_in_request_thread` and serializes potentially mutating sync calls under the server's write lock until their worker exits (logging `write-lock` cancellation via `on_write_lock_cancelled` if cancelled before lock acquisition). A sync call opens a `waiting for write lock` progress phase only when the lock is already held, ends it on acquisition or cancellation, and then announces the running tool.
   3. Normal results convert through `build_call_tool_result(policy.output_spec, raw)` into a compact `CallToolResult` (or pass `InputRequiredResult` / `CallToolResult` through unchanged).
 
 ## Relationships
@@ -33,3 +33,5 @@ Called exclusively from `mcp/server.py` (`AgentsRememberMCP.add_tool`), delegati
 - `_run_sync_call` offloads synchronous handlers via `run_in_request_thread` and holds the server write lock around potentially mutating calls while logging pre-acquisition cancellations. [5]
 
 - `AgentsRememberMCP.add_tool` merges `read_only_annotations`, disables `structured_output` for generic `dict[str, Any]`/`dict[str, object]` tools before computing `structured_output_spec`, wraps each tool with `wrap_registered_tool`, and registers it via public `MCPServer.add_tool`. [6]
+
+- A synchronous call opens a `waiting for write lock` phase only on a held lock, ends it on acquisition or cancellation, and then announces the running tool. [7]

@@ -25,6 +25,8 @@ Memory curation review requires a full `memory_quality_check` (blocking on Curat
 
 The Reviewer opens briefs (`read_ar_files`), calls `knowledge_read` (`impact`/`search`/`records`; memory-lane `dependent(staleOnly=true)`), carries the exact inline complete-diff rule (`inspect all changed/unattributed files`), checks card dates against commits, and preserves Curator producer fields.
 
+The first message emits no slash-adjacent action token that an automated extractor could read as an absolute path; the Reviewer/review wire prefix sits at 3,000 of 3,000 tokens, so later Reviewer prose must reclaim a token rather than raise the ceiling.
+
 ### Bound native review intake
 
 Review only the owner’s explicit assignment. Edit via `task_doc` and write reports under `notes/reports/` (AR tool server binding to `agents-remember-task` is declared once in `core/every-role.md`). Read only the documents required by the assigned seam and write only contained task-local report artifacts. Missing fields/capabilities are reported gaps, not permission to switch AR servers or retrieve unscoped material.
@@ -114,7 +116,9 @@ No relevant documentation was configured in the resolved source registry; task a
 Worker envelope, reviewer verdict template, manager exact-set dispatch, and governing route overview.
 
 
+
 - Every exact requirement attempt and candidate receives a separate independent accepted/rejected record. [1]
+
 
 
 
@@ -122,7 +126,9 @@ Worker envelope, reviewer verdict template, manager exact-set dispatch, and gove
 - The verdict template structurally repeats one adjudication block per stable ID. [2]
 
 
+
 - The reviewer emits its own curator hand-off list in the shared producer shape. [3]
+
 
 
 
@@ -163,7 +169,9 @@ The review budget is the settings number `orchestration.loops.defaults.maxRounds
 
 
 
+
 - The Reviewer stage ends at a recorded verdict covering the whole requirement, findings and coverage. Own-step completion waits for a passed recorded last round. Record-only repair reuses the last round only after every candidate finding closes and candidate bytes stay unchanged. A finding states the required property the candidate breaks and identifies the operation or honest step that reaches its starting state. The case supplies the proof. [7]
+
 
 
 
@@ -193,7 +201,9 @@ The review budget is the settings number `orchestration.loops.defaults.maxRounds
 
 
 
+
 - Reviewer inspects every changed and unattributed file of the candidate diff, reads the linked review-baseline detail, and requires a full memory_quality_check on curation (blocking on Curator-actionable findings). [12]
+
 
 
 
@@ -206,13 +216,17 @@ The review budget is the settings number `orchestration.loops.defaults.maxRounds
 
 
 
+
 - Each exact requirement revision is adjudicated accepted or rejected against its Worker attempt/candidate in a separate immutable reviewer record in the same leaf journal; Worker and earlier records stay unchanged. [14]
 
 
 
 
 
+
+
 - A baseline report includes every bound standing criterion. Fix verification reports the criteria used by the sealed findings. Review artifacts include the sealed findings, complete route coverage, the seam-shaped verdict written in the handover's local report folder (`role-reports/` on a leaf, `notes/reports/` on other seams) with its Catalog Binding section and memory `verdictRef` recorded as an existing absolute path, `role-reports/<rel>`, or `notes/reports/<rel>`, a producer-data handoff list and durable reports for material routes. [15]
+
 
 
 

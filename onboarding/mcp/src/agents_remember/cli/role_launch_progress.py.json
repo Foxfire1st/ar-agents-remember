@@ -1,14 +1,33 @@
 {
   "path": "mcp/src/agents_remember/cli/role_launch_progress.py",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "a368bcffd6db37f07ab4d151c913d025b2b18f28",
+        "content": "sha256:f39ec31350a151d5ce85a905713cca635d2465ded5f9bb69c3ebb6d80cdb8fc8",
+        "locator": {
+          "kind": "symbol",
+          "name": "begin"
+        }
+      },
+      "id": "RLZ-SAMG7Z",
+      "invariant": "INV-Z1KBDN",
+      "origin": {
+        "handoffEntry": "DEP-R05b@v1 progress-advisory",
+        "leaf": "261125-DEP-L10"
+      },
+      "rationale": "Advances the role-launch notice and its preparing phase on the same request.",
+      "role": "support"
+    }
+  ],
   "references": {
     "1": {
       "note": "The notice is claimed for one exact request and advanced only in place.",
       "targets": [
         {
           "anchor": {
-            "blob": "0d2571939f14031da97f79fffbe13d35feb3f481",
-            "content": "sha256:7d4abe4021900ce072d07ae782b753c5d8b94e58473b1989997084d3f2032b81",
+            "blob": "a368bcffd6db37f07ab4d151c913d025b2b18f28",
+            "content": "sha256:f39ec31350a151d5ce85a905713cca635d2465ded5f9bb69c3ebb6d80cdb8fc8",
             "locator": {
               "kind": "symbol",
               "name": "begin"
@@ -23,8 +42,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0d2571939f14031da97f79fffbe13d35feb3f481",
-            "content": "sha256:484c1b89a0a3b5c7a883391969f3ebf95cfe4cb0f382001f053abab31c0118ba",
+            "blob": "a368bcffd6db37f07ab4d151c913d025b2b18f28",
+            "content": "sha256:364a487fb0e7080022b10d99dddb3b73bc3f61ac2289b2873e4612343093f4ee",
             "locator": {
               "kind": "symbol",
               "name": "finish"
@@ -39,11 +58,27 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0d2571939f14031da97f79fffbe13d35feb3f481",
+            "blob": "a368bcffd6db37f07ab4d151c913d025b2b18f28",
             "content": "sha256:43066576a39580ce3c8236e28166d00fbe99f5e672dfddbb4efa4ce06c8ffc41",
             "locator": {
               "kind": "symbol",
               "name": "read"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "Beginning, starting and confirming a launch advance the notice and the call's named progress phase; finishing clears the notice and closes the phase.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "a368bcffd6db37f07ab4d151c913d025b2b18f28",
+            "content": "sha256:f39ec31350a151d5ce85a905713cca635d2465ded5f9bb69c3ebb6d80cdb8fc8",
+            "locator": {
+              "kind": "symbol",
+              "name": "begin"
             }
           },
           "kind": "code"

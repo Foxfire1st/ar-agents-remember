@@ -4,12 +4,30 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "01126833169e813a52a3c52c94933b2a1f23d4fc",
+        "blob": "1a536ab7616f6a7aabcd78c48df736aadf43d23b",
+        "content": "sha256:cdf79ec88d5fcf6e412bf346b493a5930e0212408c7fa100ab0432734d91e3f0",
+        "locator": {
+          "kind": "symbol",
+          "name": "sync_result"
+        }
+      },
+      "id": "RLZ-1ESW7X",
+      "invariant": "INV-Z1KBDN",
+      "origin": {
+        "handoffEntry": "DEP-R05b@v1 progress-advisory",
+        "leaf": "261125-DEP-L10"
+      },
+      "rationale": "Names the sync's validation, source fetch and transaction stages as phases of the calling tool.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "1a536ab7616f6a7aabcd78c48df736aadf43d23b",
         "content": "sha256:21bc356d0623960dd82b5203678e506b608bed36f7e7d074075ebbfa2e93f895",
         "locator": {
-          "end": 92,
+          "end": 98,
           "kind": "line_range",
-          "start": 92
+          "start": 98
         }
       },
       "id": "RLZ-MV8F7D",
@@ -20,6 +38,24 @@
       },
       "rationale": "The contract-changed retry repeats the caller's source.",
       "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "1a536ab7616f6a7aabcd78c48df736aadf43d23b",
+        "content": "sha256:9aeb32b36470ac6c73cc9b630d2a729a6a6c9203a38a859f2df70104818824ed",
+        "locator": {
+          "kind": "symbol",
+          "name": "_sync_live"
+        }
+      },
+      "id": "RLZ-S3ZVGN",
+      "invariant": "INV-Z1KBDN",
+      "origin": {
+        "handoffEntry": "DEP-R05b@v1 progress-advisory",
+        "leaf": "261125-DEP-L10"
+      },
+      "rationale": "Keeps the guarded transaction stage announced on the authority-reread path.",
+      "role": "support"
     }
   ],
   "references": {
@@ -28,8 +64,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "01126833169e813a52a3c52c94933b2a1f23d4fc",
-            "content": "sha256:d07ece5f235d0911c138ddec6012b0b52eeb7ab5a38c1484b72db55da23291b7",
+            "blob": "1a536ab7616f6a7aabcd78c48df736aadf43d23b",
+            "content": "sha256:cdf79ec88d5fcf6e412bf346b493a5930e0212408c7fa100ab0432734d91e3f0",
             "locator": {
               "kind": "symbol",
               "name": "sync_result"
@@ -39,8 +75,8 @@
         },
         {
           "anchor": {
-            "blob": "01126833169e813a52a3c52c94933b2a1f23d4fc",
-            "content": "sha256:ff6fb6546afb32665e9e8bbcf9a85f7c5be4a6d918e1ee85ac7211b953d62bbd",
+            "blob": "1a536ab7616f6a7aabcd78c48df736aadf43d23b",
+            "content": "sha256:9aeb32b36470ac6c73cc9b630d2a729a6a6c9203a38a859f2df70104818824ed",
             "locator": {
               "kind": "symbol",
               "name": "_sync_live"
@@ -50,8 +86,8 @@
         },
         {
           "anchor": {
-            "blob": "01126833169e813a52a3c52c94933b2a1f23d4fc",
-            "content": "sha256:7c26c19337415ef2552cd125f5005fc7b840a0823b19704dabb8c12076247870",
+            "blob": "1a536ab7616f6a7aabcd78c48df736aadf43d23b",
+            "content": "sha256:3b9a4ed3a7aea754798ef7a2d1dc90fb29e70e385e5457889b7275468af9c027",
             "locator": {
               "kind": "file"
             }
@@ -122,7 +158,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9a7e852ea7920c8d6be14e0266a362655f91e3d2",
+            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
             "content": "sha256:ce81740d2e4cb263c942716af0d464e2cbb0d81cb98bf15d04ba52d79ae18843",
             "locator": {
               "kind": "symbol",
@@ -307,6 +343,22 @@
             "path": "mcp/tests/test_worktree_sync.py"
           },
           "kind": "test"
+        }
+      ]
+    },
+    "7": {
+      "note": "The facade runs contract loading and input refusal, the upstream refresh or preview evidence, and the delegated transaction inside named progress phases.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "1a536ab7616f6a7aabcd78c48df736aadf43d23b",
+            "content": "sha256:cdf79ec88d5fcf6e412bf346b493a5930e0212408c7fa100ab0432734d91e3f0",
+            "locator": {
+              "kind": "symbol",
+              "name": "sync_result"
+            }
+          },
+          "kind": "code"
         }
       ]
     }

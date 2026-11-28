@@ -10,7 +10,7 @@ The current size record keeps authored capsule, detail and digest ceilings separ
 
 ## Code Commentary
 
-The generated curation entries record 411 words for the Curator and 724 for the Manager, the Reviewer capsules measure 621 (`orientation`), 465 (`review`), and 374 (`recovery`) words, and the Consolidator capsules measure 677 (`orientation`), 458 (`consolidation`), and 430 (`recovery`) words. The coherence-judgments detail measures 355 words and `reference/consolidation-pass.md` measures 740 words. These measurements sit below the authored ceilings.
+The generated curation entries record 411 words for the Curator and 724 for the Manager, the Reviewer capsules measure 622 (`orientation`), 466 (`review`), and 375 (`recovery`) words, and the Consolidator capsules measure 677 (`orientation`), 458 (`consolidation`), and 430 (`recovery`) words. The coherence-judgments detail measures 355 words and `reference/consolidation-pass.md` measures 740 words. These measurements sit below the authored ceilings.
 
 The generated measurement for the Curator handoff ingestion template is 6,889 words and carries the current source digest. The measurement leaves the authored ceilings unchanged.
 
@@ -26,7 +26,9 @@ not the active renewal or a new source measurement.
 
 ## Evidence
 
+
 - Generated measurements cover current capsules, declared details and the shared digest without individual item limits. [2]
+
 
 
 
@@ -47,4 +49,6 @@ not the active renewal or a new source measurement.
 - The decision block retains authority and frozen historical registry and predecessor identities. [1]
 
 
+
 - The generated size record holds the current curation capsule (411 Curator, 724 Manager) and judgment detail (355) measurements. [8]
+

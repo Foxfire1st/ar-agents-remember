@@ -375,7 +375,7 @@
       ]
     },
     "7": {
-      "note": "The Curator owner requires the complete curation operation; optional full-quality/test requests do not waive it.",
+      "note": "The Curator owner requires the complete curation operation; optional full-quality/test requests do not waive it.\n\nAnchor: \"Adjudicate (accepted/rejected) attempt\"",
       "targets": [
         {
           "anchor": {
@@ -392,8 +392,8 @@
         },
         {
           "anchor": {
-            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
-            "content": "sha256:488d3d1f4270de0a85276c91e961e58f954871ae4c60327624e79e3a2a4d65e3",
+            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
+            "content": "sha256:ae423ef5ce24589e728f42b66130667ec40ca5e7a77bf293c4b408ad49958594",
             "locator": {
               "end": 21,
               "kind": "line_range",

@@ -1,0 +1,74 @@
+{
+  "path": "mcp/src/agents_remember/mcp/tool_progress.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "5d340e87b5841fef24c8f3006d53da58ce036555",
+        "content": "sha256:550510e171b6b4349ad15cd47fe422a31e62765b26f0ea3537568aed9633213a",
+        "locator": {
+          "kind": "symbol",
+          "name": "tool_progress_scope"
+        }
+      },
+      "id": "RLZ-JK6Y4Z",
+      "invariant": "INV-Z1KBDN",
+      "origin": {
+        "handoffEntry": "DEP-R05b@v1 progress-advisory",
+        "leaf": "261125-DEP-L10"
+      },
+      "rationale": "Binds the caller's MCP progress channel only when a progress token exists, runs the heartbeat, and drains the reporter under a shield before the scope closes.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "One reporter owns the call's queue, ordered consumer, monotonic counter and ten-second heartbeat.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5d340e87b5841fef24c8f3006d53da58ce036555",
+            "content": "sha256:103710a31383df1474b7ecc6e8cf77189d9884660cda7e6493351ceb9c051a10",
+            "locator": {
+              "kind": "symbol",
+              "name": "_ToolProgressReporter"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Messages are sent through the public `Context.report_progress` route with an increasing counter, and delivery failures are contained.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5d340e87b5841fef24c8f3006d53da58ce036555",
+            "content": "sha256:de1981827a3ccc63cabcedd77bfb10aacec9e6b37ab6f80e1b5d5b2068ca26bc",
+            "locator": {
+              "kind": "symbol",
+              "name": "_consume"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "The scope binds the sender for the call's lifetime and drains the reporter under a shield in `finally`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5d340e87b5841fef24c8f3006d53da58ce036555",
+            "content": "sha256:550510e171b6b4349ad15cd47fe422a31e62765b26f0ea3537568aed9633213a",
+            "locator": {
+              "kind": "symbol",
+              "name": "tool_progress_scope"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}
