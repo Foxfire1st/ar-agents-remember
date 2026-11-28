@@ -19,7 +19,7 @@
   "origin": {
     "handoff": {
       "evidence": [
-        "Worker report role-reports/worker/eb4c841c-2805-4005-bcb6-9284296feade/role-launch/261125-DEP-L26-worker-eb4c841c-2805-4005-bcb6-9284296feade.md; selector probe on tree 7b7f50ad: declared 195 = observed 195, complete=True, unresolved=[] (scratch/worker/eb4c841c-2805-4005-bcb6-9284296feade/selector-probe-clean-freeze.log); reviewer verdict role-reports/reviewer/ef59a913-4de4-462f-bb77-815ff6df7354/261125-DEP-L26-code-review-verdict-r1.md"
+        "Worker report role-reports/worker/eb4c841c-2805-4005-bcb6-9284296feade/role-launch/261125-DEP-L26-worker-eb4c841c-2805-4005-bcb6-9284296feade.md; selector probe on tree 7b7f50ad: declared 196 = observed 196, complete=True, unresolved=[] (scratch/worker/eb4c841c-2805-4005-bcb6-9284296feade/selector-probe-clean-freeze.log); reviewer verdict role-reports/reviewer/ef59a913-4de4-462f-bb77-815ff6df7354/261125-DEP-L26-code-review-verdict-r1.md"
       ],
       "path": "261125-DEP-L26-curator-ingest"
     },
@@ -29,7 +29,7 @@
   },
   "revision": 1,
   "schema": "ar-invariant/v1",
-  "statement": "The certification profile's declared test consumers are exactly the tests the source observes reading it (195 after the repair), so the ownership graph resolves the declaration instead of refusing it as lifecycle-consumer-mismatch.",
+  "statement": "The certification profile's declared test consumers are exactly the tests the source observes reading it (196 after the repair), so the ownership graph resolves the declaration instead of refusing it as lifecycle-consumer-mismatch.",
   "supersedes": [],
   "title": "Certification-profile consumers equal the source-observed set",
   "writer": {
