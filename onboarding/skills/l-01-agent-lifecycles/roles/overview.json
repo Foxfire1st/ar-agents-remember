@@ -128,7 +128,7 @@
       ]
     },
     "13": {
-      "note": "Worker and reviewer roles define the two independent halves of per-ID acceptance.",
+      "note": "Worker and reviewer roles define the two independent halves of per-ID acceptance.\n\nAnchor: \"Adjudicate (accepted/rejected) attempt\"",
       "targets": [
         {
           "anchor": {
@@ -145,8 +145,8 @@
         },
         {
           "anchor": {
-            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
-            "content": "sha256:acdb9195371646928ec3949425743f2d64ff79893e5763b41a5f8e2a305ab558",
+            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
+            "content": "sha256:9f52ca3b36a1091631273e50c15afb031ec04cfca72243231111045aa897a3fe",
             "locator": {
               "end": 21,
               "kind": "line_range",
@@ -282,12 +282,12 @@
       ]
     },
     "2": {
-      "note": "The Reviewer checks declared `expectedKnowledgeEffects` during review.",
+      "note": "The Reviewer checks declared `expectedKnowledgeEffects` during review.\n\nAnchor: \"Adjudicate (accepted/rejected) attempt\"",
       "targets": [
         {
           "anchor": {
-            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
-            "content": "sha256:488d3d1f4270de0a85276c91e961e58f954871ae4c60327624e79e3a2a4d65e3",
+            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
+            "content": "sha256:ae423ef5ce24589e728f42b66130667ec40ca5e7a77bf293c4b408ad49958594",
             "locator": {
               "end": 21,
               "kind": "line_range",
@@ -393,12 +393,12 @@
       ]
     },
     "23": {
-      "note": "Independent exact assigned review and sealed findings.",
+      "note": "Independent exact assigned review and sealed findings.\n\nAnchor: \"Adjudicate (accepted/rejected) attempt\"",
       "targets": [
         {
           "anchor": {
-            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
-            "content": "sha256:e1c432b395d81b18d16633ac69e7459ddd3ab37c3ca2db6eaba181d626fbbb52",
+            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
+            "content": "sha256:30fefe588f6f632539322d7374e99c5e375866f9033d42419ab1b320638bee48",
             "locator": {
               "end": 21,
               "kind": "line_range",
@@ -796,12 +796,12 @@
       ]
     },
     "35": {
-      "note": "Reviewer independently checks exact attempts, knowledge-effect declarations and separately sealed memory evidence.",
+      "note": "Reviewer independently checks exact attempts, knowledge-effect declarations and separately sealed memory evidence.\n\nAnchor: \"Adjudicate (accepted/rejected) attempt\"",
       "targets": [
         {
           "anchor": {
-            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
-            "content": "sha256:488d3d1f4270de0a85276c91e961e58f954871ae4c60327624e79e3a2a4d65e3",
+            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
+            "content": "sha256:ae423ef5ce24589e728f42b66130667ec40ca5e7a77bf293c4b408ad49958594",
             "locator": {
               "end": 21,
               "kind": "line_range",
@@ -1372,7 +1372,7 @@
         },
         {
           "anchor": {
-            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
+            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
             "content": "sha256:ea0fe48290b138f15f34b2663888b5395e0436081f248382377e82120c685db6",
             "locator": {
               "end": 27,

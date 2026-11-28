@@ -288,12 +288,12 @@
   ],
   "references": {
     "1": {
-      "note": "Every exact requirement attempt and candidate receives a separate independent accepted/rejected record.",
+      "note": "Every exact requirement attempt and candidate receives a separate independent accepted/rejected record.\n\nAnchor: \"Adjudicate (accepted/rejected) attempt\"",
       "targets": [
         {
           "anchor": {
-            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
-            "content": "sha256:488d3d1f4270de0a85276c91e961e58f954871ae4c60327624e79e3a2a4d65e3",
+            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
+            "content": "sha256:ae423ef5ce24589e728f42b66130667ec40ca5e7a77bf293c4b408ad49958594",
             "locator": {
               "end": 21,
               "kind": "line_range",
@@ -309,7 +309,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
+            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
             "content": "sha256:e04c4a678d78b98573781230d6a31432868076b5814c78593c2aafda9fc89234",
             "locator": {
               "end": 8,
@@ -339,7 +339,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
+            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
             "content": "sha256:a3511d2a8b261c1f009e1cc70357461f1056d27f068ac5017af05f683bdf743d",
             "locator": {
               "end": 19,
@@ -365,12 +365,12 @@
       ]
     },
     "12": {
-      "note": "Reviewer inspects every changed and unattributed file of the candidate diff, reads the linked review-baseline detail, and requires a full memory_quality_check on curation (blocking on Curator-actionable findings).",
+      "note": "Reviewer inspects every changed and unattributed file of the candidate diff, reads the linked review-baseline detail, and requires a full memory_quality_check on curation (blocking on Curator-actionable findings).\n\nAnchor: \"Adjudicate (accepted/rejected) attempt\"",
       "targets": [
         {
           "anchor": {
-            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
-            "content": "sha256:d22a8f9a9c6cb22646f37b1ccb6523fe11b139d5b9f523e20a3d5dd4fa499223",
+            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
+            "content": "sha256:5e4ac8388e78e8ac4ccfd74f7320b5dda34cdf453f7087a23f49f3ddd9ded1b2",
             "locator": {
               "end": 21,
               "kind": "line_range",
@@ -381,7 +381,7 @@
         },
         {
           "anchor": {
-            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
+            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
             "content": "sha256:3e8818385f268753c9b20f68d4df069d91eef0021d6c4d15706f15b07f693dd4",
             "locator": {
               "end": 34,
@@ -398,7 +398,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
+            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
             "content": "sha256:0885b9b4f6b31329402f18aaa0e9c6d8f5ba2330639e791778d8394249ae5a94",
             "locator": {
               "end": 15,
@@ -410,7 +410,7 @@
         },
         {
           "anchor": {
-            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
+            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
             "content": "sha256:3e8818385f268753c9b20f68d4df069d91eef0021d6c4d15706f15b07f693dd4",
             "locator": {
               "end": 34,
@@ -449,12 +449,12 @@
       ]
     },
     "14": {
-      "note": "Each exact requirement revision is adjudicated accepted or rejected against its Worker attempt/candidate in a separate immutable reviewer record in the same leaf journal; Worker and earlier records stay unchanged.",
+      "note": "Each exact requirement revision is adjudicated accepted or rejected against its Worker attempt/candidate in a separate immutable reviewer record in the same leaf journal; Worker and earlier records stay unchanged.\n\nAnchor: \"Adjudicate (accepted/rejected) attempt\"",
       "targets": [
         {
           "anchor": {
-            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
-            "content": "sha256:488d3d1f4270de0a85276c91e961e58f954871ae4c60327624e79e3a2a4d65e3",
+            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
+            "content": "sha256:ae423ef5ce24589e728f42b66130667ec40ca5e7a77bf293c4b408ad49958594",
             "locator": {
               "end": 21,
               "kind": "line_range",
@@ -466,7 +466,7 @@
       ]
     },
     "15": {
-      "note": "A baseline report includes every bound standing criterion. Fix verification reports the criteria used by the sealed findings. Review artifacts include the sealed findings, complete route coverage, the seam-shaped verdict written in the handover's local report folder (`role-reports/` on a leaf, `notes/reports/` on other seams) with its Catalog Binding section and memory `verdictRef` recorded as an existing absolute path, `role-reports/<rel>`, or `notes/reports/<rel>`, a producer-data handoff list and durable reports for material routes.",
+      "note": "A baseline report includes every bound standing criterion. Fix verification reports the criteria used by the sealed findings. Review artifacts include the sealed findings, complete route coverage, the seam-shaped verdict written in the handover's local report folder (`role-reports/` on a leaf, `notes/reports/` on other seams) with its Catalog Binding section and memory `verdictRef` recorded as an existing absolute path, `role-reports/<rel>`, or `notes/reports/<rel>`, a producer-data handoff list and durable reports for material routes.\n\nAnchor: \"Adjudicate (accepted/rejected) attempt\"",
       "targets": [
         {
           "anchor": {
@@ -483,8 +483,8 @@
         },
         {
           "anchor": {
-            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
-            "content": "sha256:6bc152a480f4addfb28486cee001cb0839d19af84b53b1ccb02f8ac6c6c57d9e",
+            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
+            "content": "sha256:3e12c7d43375ba9757309ac36904327785ada260ce384ef203b97c0ea55366e1",
             "locator": {
               "end": 21,
               "kind": "line_range",
@@ -495,7 +495,7 @@
         },
         {
           "anchor": {
-            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
+            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
             "content": "sha256:3dbf395d87e12a9b9c3809a8f906e57a2309f72d2b155ef839453316d606f9f1",
             "locator": {
               "end": 35,
@@ -561,7 +561,7 @@
         },
         {
           "anchor": {
-            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
+            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
             "content": "sha256:0f217ae27d9b8ccfdfc73a4ba3dacd58114db2d76abb0efbe1d95edceaa2ee91",
             "locator": {
               "end": 33,
@@ -578,7 +578,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
+            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
             "content": "sha256:ea0fe48290b138f15f34b2663888b5395e0436081f248382377e82120c685db6",
             "locator": {
               "end": 27,
@@ -639,7 +639,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
+            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
             "content": "sha256:ea0fe48290b138f15f34b2663888b5395e0436081f248382377e82120c685db6",
             "locator": {
               "end": 27,
@@ -665,12 +665,12 @@
       ]
     },
     "3": {
-      "note": "The reviewer emits its own curator hand-off list in the shared producer shape.",
+      "note": "The reviewer emits its own curator hand-off list in the shared producer shape.\n\nAnchor: \"Adjudicate (accepted/rejected) attempt\"",
       "targets": [
         {
           "anchor": {
-            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
-            "content": "sha256:488d3d1f4270de0a85276c91e961e58f954871ae4c60327624e79e3a2a4d65e3",
+            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
+            "content": "sha256:ae423ef5ce24589e728f42b66130667ec40ca5e7a77bf293c4b408ad49958594",
             "locator": {
               "end": 21,
               "kind": "line_range",
@@ -681,7 +681,7 @@
         },
         {
           "anchor": {
-            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
+            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
             "content": "sha256:3dbf395d87e12a9b9c3809a8f906e57a2309f72d2b155ef839453316d606f9f1",
             "locator": {
               "end": 35,
@@ -711,7 +711,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
+            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
             "content": "sha256:cab8154b6376ed70f2c4c02b889e1efa1409e95536110831078b44ded6815b6e",
             "locator": {
               "end": 19,
@@ -723,7 +723,7 @@
         },
         {
           "anchor": {
-            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
+            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
             "content": "sha256:0f217ae27d9b8ccfdfc73a4ba3dacd58114db2d76abb0efbe1d95edceaa2ee91",
             "locator": {
               "end": 33,
@@ -780,12 +780,12 @@
       ]
     },
     "7": {
-      "note": "The Reviewer stage ends at a recorded verdict covering the whole requirement, findings and coverage. Own-step completion waits for a passed recorded last round. Record-only repair reuses the last round only after every candidate finding closes and candidate bytes stay unchanged. A finding states the required property the candidate breaks and identifies the operation or honest step that reaches its starting state. The case supplies the proof.",
+      "note": "The Reviewer stage ends at a recorded verdict covering the whole requirement, findings and coverage. Own-step completion waits for a passed recorded last round. Record-only repair reuses the last round only after every candidate finding closes and candidate bytes stay unchanged. A finding states the required property the candidate breaks and identifies the operation or honest step that reaches its starting state. The case supplies the proof.\n\nAnchor: \"Adjudicate (accepted/rejected) attempt\"",
       "targets": [
         {
           "anchor": {
-            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
-            "content": "sha256:488d3d1f4270de0a85276c91e961e58f954871ae4c60327624e79e3a2a4d65e3",
+            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
+            "content": "sha256:ae423ef5ce24589e728f42b66130667ec40ca5e7a77bf293c4b408ad49958594",
             "locator": {
               "end": 21,
               "kind": "line_range",
@@ -796,7 +796,7 @@
         },
         {
           "anchor": {
-            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
+            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
             "content": "sha256:ea0fe48290b138f15f34b2663888b5395e0436081f248382377e82120c685db6",
             "locator": {
               "end": 27,

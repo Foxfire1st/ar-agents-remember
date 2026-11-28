@@ -26,7 +26,9 @@ not the active renewal or a new source measurement.
 
 ## Evidence
 
+
 - Generated measurements cover current capsules, declared details and the shared digest without individual item limits. [2]
+
 
 
 
@@ -47,4 +49,6 @@ not the active renewal or a new source measurement.
 - The decision block retains authority and frozen historical registry and predecessor identities. [1]
 
 
+
 - The generated size record holds the current curation capsule (411 Curator, 724 Manager) and judgment detail (355) measurements. [8]
+

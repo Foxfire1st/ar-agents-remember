@@ -868,12 +868,12 @@
       ]
     },
     "264": {
-      "note": "Retained reference account (no fresh execution or acceptance inferred): The reviewer's declaration check, mirrored into the package copy.",
+      "note": "Retained reference account (no fresh execution or acceptance inferred): The reviewer's declaration check, mirrored into the package copy.\n\nAnchor: \"Adjudicate (accepted/rejected) attempt\"",
       "targets": [
         {
           "anchor": {
-            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
-            "content": "sha256:488d3d1f4270de0a85276c91e961e58f954871ae4c60327624e79e3a2a4d65e3",
+            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
+            "content": "sha256:ae423ef5ce24589e728f42b66130667ec40ca5e7a77bf293c4b408ad49958594",
             "locator": {
               "end": 21,
               "kind": "line_range",
@@ -2953,7 +2953,7 @@
         },
         {
           "anchor": {
-            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
+            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
             "content": "sha256:ea0fe48290b138f15f34b2663888b5395e0436081f248382377e82120c685db6",
             "locator": {
               "end": 27,
@@ -3067,7 +3067,7 @@
         },
         {
           "anchor": {
-            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
+            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
             "content": "sha256:ea0fe48290b138f15f34b2663888b5395e0436081f248382377e82120c685db6",
             "locator": {
               "end": 27,
@@ -3207,7 +3207,7 @@
         },
         {
           "anchor": {
-            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
+            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
             "content": "sha256:ea0fe48290b138f15f34b2663888b5395e0436081f248382377e82120c685db6",
             "locator": {
               "end": 27,
@@ -3303,7 +3303,7 @@
         },
         {
           "anchor": {
-            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
+            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
             "content": "sha256:ea0fe48290b138f15f34b2663888b5395e0436081f248382377e82120c685db6",
             "locator": {
               "end": 27,
@@ -3399,7 +3399,7 @@
         },
         {
           "anchor": {
-            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
+            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
             "content": "sha256:ea0fe48290b138f15f34b2663888b5395e0436081f248382377e82120c685db6",
             "locator": {
               "end": 27,
@@ -3495,7 +3495,7 @@
         },
         {
           "anchor": {
-            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
+            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
             "content": "sha256:ea0fe48290b138f15f34b2663888b5395e0436081f248382377e82120c685db6",
             "locator": {
               "end": 27,
@@ -3591,7 +3591,7 @@
         },
         {
           "anchor": {
-            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
+            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
             "content": "sha256:ea0fe48290b138f15f34b2663888b5395e0436081f248382377e82120c685db6",
             "locator": {
               "end": 27,
@@ -3757,7 +3757,7 @@
         },
         {
           "anchor": {
-            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
+            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
             "content": "sha256:ea0fe48290b138f15f34b2663888b5395e0436081f248382377e82120c685db6",
             "locator": {
               "end": 27,
@@ -3853,7 +3853,7 @@
         },
         {
           "anchor": {
-            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
+            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
             "content": "sha256:ea0fe48290b138f15f34b2663888b5395e0436081f248382377e82120c685db6",
             "locator": {
               "end": 27,
@@ -3965,7 +3965,7 @@
         },
         {
           "anchor": {
-            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
+            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
             "content": "sha256:ea0fe48290b138f15f34b2663888b5395e0436081f248382377e82120c685db6",
             "locator": {
               "end": 27,
@@ -4061,7 +4061,7 @@
         },
         {
           "anchor": {
-            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
+            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
             "content": "sha256:ea0fe48290b138f15f34b2663888b5395e0436081f248382377e82120c685db6",
             "locator": {
               "end": 27,
@@ -4918,7 +4918,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "085ee6788de2ba564a5ef8a3cc1616604b47ef5c",
+            "blob": "8179bd0968205f3b3765ad84de910d83905c2ef2",
             "content": "sha256:1556b38430b0b91643d0aca13936052e01cf50233bcb7f447833531577dd9011",
             "locator": {
               "end": 15,
@@ -4931,7 +4931,7 @@
         },
         {
           "anchor": {
-            "blob": "085ee6788de2ba564a5ef8a3cc1616604b47ef5c",
+            "blob": "8179bd0968205f3b3765ad84de910d83905c2ef2",
             "content": "sha256:c50f9e867d6d8ecfd6d01aba46170a274d11249ebb6817911173b74efc6ebea7",
             "locator": {
               "end": 5111,
@@ -4944,7 +4944,7 @@
         },
         {
           "anchor": {
-            "blob": "085ee6788de2ba564a5ef8a3cc1616604b47ef5c",
+            "blob": "8179bd0968205f3b3765ad84de910d83905c2ef2",
             "content": "sha256:64d7c18f32e28d717e83fb4725458739aa602cf372efabe5206861527a152c6e",
             "locator": {
               "end": 5398,
@@ -4957,7 +4957,7 @@
         },
         {
           "anchor": {
-            "blob": "085ee6788de2ba564a5ef8a3cc1616604b47ef5c",
+            "blob": "8179bd0968205f3b3765ad84de910d83905c2ef2",
             "content": "sha256:b2be9a0963c3d515736b3fa6c6d0f7787c9991de763d98e82c80b1f1cae1bf90",
             "locator": {
               "end": 6178,
@@ -4970,8 +4970,8 @@
         },
         {
           "anchor": {
-            "blob": "085ee6788de2ba564a5ef8a3cc1616604b47ef5c",
-            "content": "sha256:e72235aae3b77cc86ff885629486b8e2bb11f76360fa27845993b7345209ec5d",
+            "blob": "8179bd0968205f3b3765ad84de910d83905c2ef2",
+            "content": "sha256:fcf04998c88518f2d7e912460318a84b9527d7b4cc61c19eee86b3dab3296a76",
             "locator": {
               "end": 6286,
               "kind": "line_range",
