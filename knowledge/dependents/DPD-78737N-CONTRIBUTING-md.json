@@ -1,9 +1,9 @@
 {
   "confirmed": {
-    "codeTree": "7b7b5c415cf0e7b624f9862221d9071f8bc6db09",
-    "commit": "1b5eaf90305a4d2722e8a69024656d9856759335",
+    "codeTree": "7e12d6bf85a4776aa714bd7e1fcbcc7dceac34c5",
+    "commit": "5ef73268d3a08c1cc7cbaeb4a92f63dcee00b7e4",
     "role": "curator",
-    "statement": "Re-confirmed CONTRIBUTING.md whole at the merged candidate: its pyproject.toml settings summary, pytest commands, case budgets, hook checks and certification procedure remain accurate with the ctrace coverage core, the jsdom Storage restore and the renewed certification-profile digests; both moved links were re-resolved at the merged tree.",
+    "statement": "Re-confirmed CONTRIBUTING.md whole at the post-L10 merged candidate: its pyproject.toml settings summary, pytest commands, case budgets, hook checks and certification procedure remain accurate with the ctrace coverage core, the jsdom Storage restore and the renewed certification-profile digests; the evidence-lane file that L10 changed was re-resolved at the new tree.",
     "task": "261125-DEP-L28",
     "uncommitted": true
   },
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 37,
+  "revision": 38,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -56,7 +56,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "6c4f036e7da4e5257653267aee29dfaa156c2fa7",
+      "blob": "cbf5b16a90d8f4a1255b2137d72c9ace6ca87ad9",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -210,5 +210,19 @@
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/modules/quality/execution/sandbox.py"
     }
-  ]
+  ],
+  "writer": {
+    "at": "2026-11-28T23:35:43+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L28",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "877a97c6-63fb-4d05-a636-08222feaedf4",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
 }

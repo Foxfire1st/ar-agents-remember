@@ -3,13 +3,14 @@
   "leaf": "261125-DEP-L28",
   "rows": [
     {
-      "disposition": "no_impact",
+      "disposition": "changed",
+      "effect": "clarify",
       "id": "ROW-06A3FD",
       "items": [
         "sha256:e6dcc291c507c97bc3e99eb05fc573f3ec148f7aa20e807651aba69468fc717f"
       ],
-      "reason": "Re-confirmed CONTRIBUTING.md whole at the merged candidate (code tree 7b7b5c41, commit 1b5eaf903, uncommitted): its statements remain accurate with the ctrace coverage core, the jsdom Storage restore and the renewed certification-profile digests; the record's shared revision stays 37 while its confirmation and links were re-resolved at the merged tree.",
-      "revision": 37,
+      "reason": "Re-confirmed CONTRIBUTING.md whole at the post-L10 merged candidate: its statements remain accurate with the ctrace coverage core, the jsdom Storage restore and the renewed certification-profile digests; the evidence-lane link that L10 changed was re-resolved at the new tree.",
+      "revision": 38,
       "subject": "DPD-78737N"
     },
     {
@@ -405,6 +406,25 @@
       "revision": 37,
       "writer": {
         "at": "2026-11-28T22:22:58+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L28",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "877a97c6-63fb-4d05-a636-08222feaedf4",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:d6c9c3b47e8a9db1b605a6b9177e9594d3bc48d54084701f8f63bc9b6a22b9f4",
+      "record": "DPD-78737N",
+      "revision": 38,
+      "writer": {
+        "at": "2026-11-28T23:35:43+01:00",
         "by": "agent",
         "effort": "unknown",
         "harness": "hermes",
