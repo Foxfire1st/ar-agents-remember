@@ -35,9 +35,9 @@ adaptive behaviour, not for the daemon to run at all. The webstack is a **core**
 extra) so `agents-remember dashboard` works on a plain install. Development-only
 quality tools live under the `dev` optional dependency group: Coverage.py, httpx
 (the FastAPI `TestClient` backend), pytest, pytest-cov, pytest-xdist, Pyrefly (`>=1.5.0,<2`), Radon, and Ruff.
-Ruff is an exact 0.16.1 pin, so a worktree and a package-dev
-environment enforce the same stable rule set instead of interpreting the same configuration under
-different Ruff releases.
+Ruff declares the range `>=0.16.1,<0.17`, so a worktree and a package-dev
+environment resolve the same minor line from the lock and a patch release inside it needs no
+declaration change.
 The xdist range is deliberately bounded to major version 3 because root pytest `addopts` owns
 `-n=4`; the dependency supplies that executor while the root configuration governs raw and
 wrapped pytest uniformly.
@@ -104,25 +104,27 @@ Core dependencies pin only `tree-sitter==0.26.1`; no `tree-sitter-*` language gr
 
 ### The SQLite Binding Is A Binary Wheel With A Build-Time Capability
 
-`apsw==3.53.4.0` is the repository's binary-wheel SQLite binding for the derived knowledge index.
-Three facts justify the exact pin:
+`apsw` declares the range `>=3.53.4.0,<4`: the repository's binary-wheel SQLite binding for the
+derived knowledge index, admitted across the project's 3.x line while the lock resolves one release.
+Three facts justify that declaration:
 
 1. **Why APSW at all.** The index is built and queried through APSW (index build, query and projection
    modules); this surface does not use the standard library's `sqlite3` binding.
-2. **Why the pin is exact, not a range.** The index's schema relies on build-time SQLite
-   features (STRICT tables, deferrable foreign keys, `RAISE(ABORT)` triggers, recursive CTEs), so the capability belongs to the specific wheel rather than to the APSW project version line. An exact
-   pin names the wheel version whose required features must be checked on each supported platform,
-   rather than assuming that another resolution has them.
-3. **What was actually proven, and what was not.** The leaf's spike installed the pinned release from a prebuilt
+2. **Why the constraint stops at the 3.x boundary.** The index's schema relies on build-time SQLite
+   features (STRICT tables, deferrable foreign keys, `RAISE(ABORT)` triggers, recursive CTEs), so the capability belongs to each resolved wheel rather than to the APSW project version line. The range admits
+   later 3.x releases, every resolved wheel has to be proven on each supported platform, and a move
+   to the next major line stays a deliberate declaration change.
+3. **What was actually proven, and what was not.** The leaf's spike installed the resolved release from a prebuilt
    `cp313` manylinux x86_64 wheel (no compiler, no source build, no fallback) and exercised one-row
    changeset attach/diff/apply, an aborting conflict, a consistent WAL-inclusive backup and the leaf's DDL; the
-   lock now resolves the pin to `cp314` wheels after the Python 3.14 move. macOS
+   lock now resolves the range to `cp314` wheels after the Python 3.14 move. macOS
    wheels exist in the lock (x86_64 and arm64) but **no macOS host executed the spike**, so the macOS
    classifier's support claim remains an unresolved acceptance item for the owning seat — it is disclosed rather
    than narrowed silently.
 
-The pin is recorded in two places that must agree: `dependencies` here and the single
-`apsw` entry in `mcp/uv.lock`. The in-file comment above the entry is the durable record of the reason, so a
+The constraint is recorded in two places that must agree: the dependency line here and the editable
+distribution's `requires-dist` specifier in `mcp/uv.lock`; the lock's single resolved `apsw` package
+entry stays exact. The in-file comment above the entry is the durable record of the reason, so a
 later reader does not have to reconstruct it from a report.
 
 ### Invariants And Boundaries
@@ -166,10 +168,8 @@ later reader does not have to reconstruct it from a report.
 - Public response contracts depend on Pydantic and token accounting depends on tiktoken. [3]
 
 - The declared `mcp` dependency requires `>=2.3.0,<3` so installs carry `MCPServer.remove_tool` and the 2.x SEP-2133 `Extension` API while staying below `mcp` 3. [22]
-
-- The derived knowledge index uses an exact-pinned SQLite binding, with its schema-feature reason recorded inline above the entry. [4]
-
-- The locked resolution carries the pin as a direct requirement plus the platform wheel set the exact pin selects. [6]
+- The derived knowledge index declares its SQLite binding as a 3.x range, with its schema-feature reason recorded inline above the entry. [4]
+- The lock's editable distribution records the same range as a direct requirement and resolves one exact `apsw` release with its platform wheels. [6]
 
 - Production complexity scoring loads Radon and refuses when its development dependency is unavailable. [7]
 - The MCP console entry point resolves through `agents_remember.mcp.__main__`. [8]

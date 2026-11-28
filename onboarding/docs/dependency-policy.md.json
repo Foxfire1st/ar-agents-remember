@@ -1,0 +1,24 @@
+{
+  "path": "docs/dependency-policy.md",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "fa07833d0c6b25f6e4f3be0b108d2507dad8276f",
+        "content": "sha256:00fdc472d3f3923d22c3714520ad5d12e2c945d351b88ebacba5563cb0995d19",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-JB61KG",
+      "invariant": "INV-41H1CS",
+      "origin": {
+        "handoffEntry": "dep-l11-pinning-policy",
+        "leaf": "261125-DEP-L11"
+      },
+      "rationale": "States the range rule, the documented exact exceptions and the two refresh paths this invariant holds.",
+      "role": "presentation"
+    }
+  ],
+  "references": {},
+  "schema": "ar-onboarding-file/v1"
+}

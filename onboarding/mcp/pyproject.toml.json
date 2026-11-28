@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "a78c5cbc4186f45b1736dc3dc2b431b1df996348",
-        "content": "sha256:0e0a474707ff9bc748b88407ef7b498e54d413fc3dff4b72f717f5a5785c37da",
+        "blob": "aee246cb0e15687b5baf01465a453b611543a85c",
+        "content": "sha256:c930824e77ee6cf5e003c223a1eef040e7ed9422c3d4255de1d4e214d8357484",
         "locator": {
           "kind": "file"
         }
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "a78c5cbc4186f45b1736dc3dc2b431b1df996348",
+        "blob": "aee246cb0e15687b5baf01465a453b611543a85c",
         "content": "sha256:47ac738df8028f046cfa20dd8506922a485a057f296d766241fe385c865deae1",
         "locator": {
           "end": 7,
@@ -39,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "a78c5cbc4186f45b1736dc3dc2b431b1df996348",
-        "content": "sha256:87283b16481897aefe62c930a3c0cd406f70000c50756f669ffe4704c8eb8094",
+        "blob": "aee246cb0e15687b5baf01465a453b611543a85c",
+        "content": "sha256:64ba975f19263b7e6c20ac973ed9d05e25031a8d18514f9dc376ba9d9b506c14",
         "locator": {
           "end": 42,
           "kind": "line_range",
@@ -58,7 +58,24 @@
     },
     {
       "anchor": {
-        "blob": "a78c5cbc4186f45b1736dc3dc2b431b1df996348",
+        "blob": "aee246cb0e15687b5baf01465a453b611543a85c",
+        "content": "sha256:c930824e77ee6cf5e003c223a1eef040e7ed9422c3d4255de1d4e214d8357484",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-K7SH9W",
+      "invariant": "INV-41H1CS",
+      "origin": {
+        "handoffEntry": "dep-l11-pinning-policy",
+        "leaf": "261125-DEP-L11"
+      },
+      "rationale": "Declares the `apsw` and `ruff` ranges, the exact `mcp` floor and the inline reason for the SQLite binding's major-line boundary.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "aee246cb0e15687b5baf01465a453b611543a85c",
         "content": "sha256:8e2af88b1be99765f0ff3eb6846d3ba1f83c2ebf7c02d7def44d75948c5f3dc3",
         "locator": {
           "end": 42,
@@ -77,7 +94,7 @@
     },
     {
       "anchor": {
-        "blob": "a78c5cbc4186f45b1736dc3dc2b431b1df996348",
+        "blob": "aee246cb0e15687b5baf01465a453b611543a85c",
         "content": "sha256:b4a57e61211f82e5dd53a6361714bfe993f4ae5323150b88505ee4e67f49a9c4",
         "locator": {
           "end": 17,
@@ -96,7 +113,7 @@
     },
     {
       "anchor": {
-        "blob": "a78c5cbc4186f45b1736dc3dc2b431b1df996348",
+        "blob": "aee246cb0e15687b5baf01465a453b611543a85c",
         "content": "sha256:b6a5a41ee2069fb9a09ea3411ab44ddd4ef17e08275624610d5c0b91af0187fb",
         "locator": {
           "end": 29,
@@ -365,7 +382,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a78c5cbc4186f45b1736dc3dc2b431b1df996348",
+            "blob": "aee246cb0e15687b5baf01465a453b611543a85c",
             "content": "sha256:095335f60fd1743aab12bdcc60086559bee662894a61e2378b318fdcf6cf5409",
             "locator": {
               "end": 20,
@@ -382,7 +399,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a78c5cbc4186f45b1736dc3dc2b431b1df996348",
+            "blob": "aee246cb0e15687b5baf01465a453b611543a85c",
             "content": "sha256:56d5658353a8b7c8d238f402dd65aa85f57d171c9bbc54740712e71650b8f7ab",
             "locator": {
               "end": 92,
@@ -425,7 +442,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d72c5cc38b72865655eefe45c72ea38c138e95e5",
+            "blob": "35f277a285b6c041cf337966e41f76d05a3166e8",
             "content": "sha256:219b9779f4b42c41781ef725793b826df29f1d86e8eacc26863afc6142dcdc2c",
             "locator": {
               "end": 8,
@@ -487,7 +504,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a78c5cbc4186f45b1736dc3dc2b431b1df996348",
+            "blob": "aee246cb0e15687b5baf01465a453b611543a85c",
             "content": "sha256:47ac738df8028f046cfa20dd8506922a485a057f296d766241fe385c865deae1",
             "locator": {
               "end": 7,
@@ -518,16 +535,16 @@
       ]
     },
     "22": {
-      "note": "The declared `mcp` dependency requires `>=2.3.0,<3` so installs carry `MCPServer.remove_tool` and the 2.x SEP-2133 `Extension` API while staying below `mcp` 3.",
+      "note": "The declared `mcp` dependency requires `>=2.3.0,<3` so installs carry `MCPServer.remove_tool` and the 2.x SEP-2133 `Extension` API while staying below `mcp` 3.\n\nAnchor: `mcp`",
       "targets": [
         {
           "anchor": {
-            "blob": "a78c5cbc4186f45b1736dc3dc2b431b1df996348",
-            "content": "sha256:a948321f7f37c2a08a071eff2d30d486e49392e5d274a8e7f7335a37a3814214",
+            "blob": "aee246cb0e15687b5baf01465a453b611543a85c",
+            "content": "sha256:b6a5a41ee2069fb9a09ea3411ab44ddd4ef17e08275624610d5c0b91af0187fb",
             "locator": {
-              "end": 30,
+              "end": 29,
               "kind": "line_range",
-              "start": 28
+              "start": 29
             }
           },
           "kind": "code"
@@ -539,7 +556,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a78c5cbc4186f45b1736dc3dc2b431b1df996348",
+            "blob": "aee246cb0e15687b5baf01465a453b611543a85c",
             "content": "sha256:9c5ba653b34073b7260267abaceaece0ed46baa9e23deed1dff116c6916189c2",
             "locator": {
               "end": 31,
@@ -552,16 +569,16 @@
       ]
     },
     "4": {
-      "note": "The derived knowledge index uses an exact-pinned SQLite binding, with its schema-feature reason recorded inline above the entry.",
+      "note": "The derived knowledge index declares its SQLite binding as a 3.x range, with its schema-feature reason recorded inline above the entry.\n\nAnchor: `apsw`",
       "targets": [
         {
           "anchor": {
-            "blob": "a78c5cbc4186f45b1736dc3dc2b431b1df996348",
-            "content": "sha256:a54495272c498240b0b62b979361f67333f5a98614710880ec29424282256341",
+            "blob": "aee246cb0e15687b5baf01465a453b611543a85c",
+            "content": "sha256:b96b9d7c6c42b83c089307b0b12c07d5f01c9382b3ecafabf627800fd23ae555",
             "locator": {
-              "end": 28,
+              "end": 29,
               "kind": "line_range",
-              "start": 22
+              "start": 21
             }
           },
           "kind": "code"
@@ -569,12 +586,12 @@
       ]
     },
     "6": {
-      "note": "The locked resolution carries the pin as a direct requirement plus the platform wheel set the exact pin selects.\n\nAnchor: \"{ name = \\\"apsw\\\", specifier = \\\"==3.53.4.0\\\" }\"; `apsw`",
+      "note": "The lock's editable distribution records the same range as a direct requirement and resolves one exact `apsw` release with its platform wheels.\n\nAnchor: `apsw`",
       "targets": [
         {
           "anchor": {
-            "blob": "d72c5cc38b72865655eefe45c72ea38c138e95e5",
-            "content": "sha256:6dc0cecbeac8ccc41e1a05a96799d5652d7940b5d02dc7f4ca1f476d278107e1",
+            "blob": "35f277a285b6c041cf337966e41f76d05a3166e8",
+            "content": "sha256:43f844776cf6e57701b309311532887152646d4bfa3d82bd27b1daee66d01488",
             "locator": {
               "end": 39,
               "kind": "line_range",
@@ -586,7 +603,7 @@
         },
         {
           "anchor": {
-            "blob": "d72c5cc38b72865655eefe45c72ea38c138e95e5",
+            "blob": "35f277a285b6c041cf337966e41f76d05a3166e8",
             "content": "sha256:580b200c0d480ad867ae427f11fe588174b8408f3b0487eb5068933f04f651b0",
             "locator": {
               "end": 104,

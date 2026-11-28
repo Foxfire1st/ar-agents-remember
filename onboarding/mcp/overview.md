@@ -520,6 +520,7 @@ Custody: the preceding sentence is detached from live reference 103; its origina
 - **Retained historical source account — superseded by the current route account:** D13's repair, on the registered operation's own resolution path. [162]
 - **Retained historical source account — superseded by the current route account:** The declared legacy exclusion, and the enumeration case that keeps a fourth launch point from appearing silently. [163]
 - **Retained historical source account — superseded by the current route account:** The exact binary-wheel pin and the in-file reason tying it to the session build option. [168]
+- The derived knowledge index pins APSW exactly and names the build-time SQLite features its schema requires; knowledge remains text in Git. [356]
 - **Retained historical source account — superseded by the current route account:** The storage home and the one-way import direction, declared as charter wording only. [170]
 - **Retained historical source account — superseded by the current route account:** The storage package's own boundary statement. [171]
 - **Retained historical source account — superseded by the current route account:** The one canonical encoder, its policy and its duplicate-key-refusing decoder. [172]
@@ -638,7 +639,6 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:2
 
 - The structured-value case retains a direct helper key-order equality assertion; it does not exercise a changed served field through composition or round-trip both sides. [125]
 - The current capsule test source checks compiler-owned delivery for the same admitted seat and only capsule/refused modes; removed legacy reopen and production-launch enumeration cases are not current witnesses. [163]
-- The derived knowledge index pins APSW exactly and names the build-time SQLite features its schema requires; knowledge remains text in Git. [356]
 - The memory charter places text knowledge in Git and its derived SQLite cache under memory; lower-ranked consumers receive model values or prepared results and do not import memory/knowledge. [357]
 - The knowledge package owns the derived-index schema, row codecs and reads, with no canonical knowledge-row writer or approval/task/Git authority; its lower-layer import boundary remains. [358]
 - The one canonical encoder, its policy and its duplicate-key-refusing decoder. [172]

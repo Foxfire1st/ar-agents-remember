@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "0704eb9c287da1f9cbd98611dbfbfabf4b580117",
+        "blob": "58b2160c620973e54ba8c5c1612367c9c25f00db",
         "content": "sha256:c061a2f2d93a5a80e2a4c5789449140d5d684a437545097a4631fa4e6a82833d",
         "locator": {
           "end": 18,
@@ -22,7 +22,7 @@
     },
     {
       "anchor": {
-        "blob": "0704eb9c287da1f9cbd98611dbfbfabf4b580117",
+        "blob": "58b2160c620973e54ba8c5c1612367c9c25f00db",
         "content": "sha256:af2e3af0ccd2b08e4c04fe361347fcaccb50c7b864488ff3b29eaa6ba61e149b",
         "locator": {
           "end": 19,
@@ -38,6 +38,23 @@
       },
       "rationale": "Declares the exact development SDK version examined by package inspection.",
       "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "58b2160c620973e54ba8c5c1612367c9c25f00db",
+        "content": "sha256:6f90f777a119b33706a722b79e2dbe45494e9e3b0a5741af6d0792854a136cde",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-98MEQ1",
+      "invariant": "INV-41H1CS",
+      "origin": {
+        "handoffEntry": "dep-l11-pinning-policy",
+        "leaf": "261125-DEP-L11"
+      },
+      "rationale": "Declares the plugin's caret ranges for `react` and `react-native` while the host SDK stays a documented exact pin.",
+      "role": "primary-authority"
     }
   ],
   "references": {
@@ -46,7 +63,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0704eb9c287da1f9cbd98611dbfbfabf4b580117",
+            "blob": "58b2160c620973e54ba8c5c1612367c9c25f00db",
             "content": "sha256:af2e3af0ccd2b08e4c04fe361347fcaccb50c7b864488ff3b29eaa6ba61e149b",
             "locator": {
               "end": 19,
@@ -63,7 +80,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0704eb9c287da1f9cbd98611dbfbfabf4b580117",
+            "blob": "58b2160c620973e54ba8c5c1612367c9c25f00db",
             "content": "sha256:3e76fb0ec26c7120083452690d5918eddfc05f3fdcbce465e30f5aa6ff31e8bf",
             "locator": {
               "end": 16,

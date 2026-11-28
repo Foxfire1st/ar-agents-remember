@@ -1,11 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "2bda8ec3c06d604c18db161c324b22286234c200",
-    "commit": "23739701ea9306123cb256000907d4f424c53c1f",
+    "codeTree": "a663cc8cdbbe8b6a98a5d3b4830f48a968f92b73",
+    "commit": "4a281cf4e9af11397f044034f70fe4fcd2d6ff94",
     "role": "curator",
-    "statement": "Re-confirmed CONTRIBUTING.md against post-sync DEP-R05a@v1 candidate 2bda8ec3c06d604c18db161c324b22286234c200 (synced onto 23739701ea93 / 380aa75a25a6): server_info fail-closed binding and worktree_sync timeout documentation remain accurate; Wave 1a compact inline projections and schema cleanup contradict no statement here.",
-    "task": "261125-DEP-L5",
-    "uncommitted": true
+    "statement": "Audited CONTRIBUTING.md at this leaf's candidate: its new Dependencies and lock refresh section states the rule, points to the dependency policy and names the lock regeneration commands, while its development, hook and pull-request procedures remain accurate.",
+    "task": "261125-DEP-L11",
+    "uncommitted": false
   },
   "document": "CONTRIBUTING.md",
   "id": "DPD-78737N",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 34,
+  "revision": 35,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -56,7 +56,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "1dae4f3b3a474a300ab7acdccc2332a43fcb49b9",
+      "blob": "6c4f036e7da4e5257653267aee29dfaa156c2fa7",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -116,7 +116,7 @@
       "path": "scripts/test-under-load.sh"
     },
     {
-      "blob": "19a9318dc06a4d006000ca1613a11d647966e0ff",
+      "blob": "5e6e4fdec1252362218edcbfbef11b6dec0c3ef5",
       "kind": "file",
       "path": "dashboard/package.json"
     },
@@ -212,14 +212,17 @@
     }
   ],
   "writer": {
-    "at": "2026-11-28T15:19:02+01:00",
+    "at": "2026-11-28T19:03:30+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261125-DEP-L5",
-    "model": "gemini-4-neon-high",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L11",
+    "model": "deepseek:deepseek-flash",
     "role": "curator",
-    "seat": "1345d655-dba6-5cae-8bd2-12bc88257e85",
-    "task": "261125-DEP"
+    "seat": "91a534d3-6811-4d17-bf67-de435db0e303",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
   }
 }

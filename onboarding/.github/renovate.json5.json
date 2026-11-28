@@ -1,0 +1,24 @@
+{
+  "path": ".github/renovate.json5",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "6408626097b01be15723fb3e92bd22c21f665ed8",
+        "content": "sha256:cb4c1edf57ca96a11efd01d5c94df00adb36ad755ab1b07f5b829530a3f6f3c7",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-S4CARS",
+      "invariant": "INV-41H1CS",
+      "origin": {
+        "handoffEntry": "dep-l11-pinning-policy",
+        "leaf": "261125-DEP-L11"
+      },
+      "rationale": "Configures weekly grouped non-major updates, immediate vulnerability alerts, host maintenance-only coverage and the Playwright image manager.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {},
+  "schema": "ar-onboarding-file/v1"
+}

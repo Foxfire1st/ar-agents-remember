@@ -1,0 +1,103 @@
+{
+  "admission": {
+    "criteria": [
+      "real_alternatives",
+      "constrains_future_work"
+    ],
+    "justification": "Two refresh designs were weighed against each other before the leaf kept both, and the choice decides which dependency pull requests may open and what later dependency work must maintain."
+  },
+  "alternatives": [
+    {
+      "option": "Keep the Renovate configuration and the documented weekly fallback workflow together, with the fallback skipping while any dependency pull request is open.",
+      "reason": "The repository can adopt either path without a later declaration change, and the fallback's skip step keeps one dependency pull request open at a time.",
+      "status": "chosen"
+    },
+    {
+      "option": "Publish only the Renovate configuration.",
+      "reason": "A repository without the Renovate GitHub App would then have no automatic lock refresh.",
+      "reconsider_when": "The developer installs the Renovate GitHub App and accepts its grouped pull requests as the only refresh path.",
+      "status": "rejected"
+    },
+    {
+      "option": "Publish only the weekly fallback workflow.",
+      "reason": "It cannot open a security fix immediately and gives up Renovate's grouped non-major updates and dashboard approval of major updates.",
+      "reconsider_when": "The Renovate App is not installed, or the developer chooses the workflow alone as the single refresh path.",
+      "status": "rejected"
+    }
+  ],
+  "consequences": [
+    "Both refresh paths exist and refresh the same locks.",
+    "The fallback never touches the Paseo host contract.",
+    "The fallback skips while any dependency pull request (its own, a Renovate branch, or one carrying the dependency labels) is open.",
+    "The release checklist names the routes a release used."
+  ],
+  "context": "DEP-R10@v1 required the Renovate configuration and, when the developer does not install the GitHub App, a documented weekly fallback workflow; both paths refresh the same locks and could open competing dependency pull requests.",
+  "decider": "the DEP Manager's implementation note on DEP-R10@v1, accepted by the code review's third round",
+  "id": "DEC-WH5VW3",
+  "links": [
+    {
+      "relation": "constrains",
+      "target": "INV-41H1CS"
+    },
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "6408626097b01be15723fb3e92bd22c21f665ed8",
+        "content": "sha256:cb4c1edf57ca96a11efd01d5c94df00adb36ad755ab1b07f5b829530a3f6f3c7",
+        "locator": {
+          "kind": "file"
+        },
+        "path": ".github/renovate.json5"
+      }
+    },
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "1a612b68b41c66ab70acb3618aa0606ae99f10ef",
+        "content": "sha256:6e7aa556d7e51779344a17b9df12e2cfc0c6f385b0cec3c6b9ca58a2787873a4",
+        "locator": {
+          "kind": "file"
+        },
+        "path": ".github/workflows/dependency-refresh.yml"
+      }
+    },
+    {
+      "relation": "motivated_change_to",
+      "target": {
+        "id": "DEP-R10",
+        "packet": "requirements/DEP-R10-v1-11-pinning-policy-and-lock-refresh-automation.md",
+        "task": {
+          "path": "261125_dependencies-brought-current",
+          "repository": "agents-remember"
+        },
+        "version": "v1"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "path": "handoff.json"
+    },
+    "handoffEntry": "dep-l11-refresh-paths",
+    "leaf": "261125-DEP-L11",
+    "task": "261125-DEP"
+  },
+  "revision": 1,
+  "schema": "ar-decision/v1",
+  "status": "active",
+  "supersedes": [],
+  "writer": {
+    "at": "2026-11-28T19:03:30+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L11",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "91a534d3-6811-4d17-bf67-de435db0e303",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}
