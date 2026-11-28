@@ -1,0 +1,92 @@
+{
+  "admission": {
+    "criteria": [
+      "real_alternatives",
+      "constrains_future_work"
+    ],
+    "justification": "Keeping the authored ceiling was weighed against raising it or shortening unrelated prose; the choice governs every later Reviewer prose change, which must reclaim a token before growth."
+  },
+  "alternatives": [
+    {
+      "option": "Keep the authored 3,000-token Reviewer/review wire ceiling; later Reviewer prose must reclaim a token from existing text.",
+      "reason": "The ceiling is the developer-authored value in DEC-6Q28F8; the repair is behavioral and passes at that ceiling, so the zero headroom is a recorded constraint rather than a reason to grow the budget.",
+      "status": "chosen"
+    },
+    {
+      "option": "Raise the Reviewer/review wire ceiling above 3,000.",
+      "reason": "Any ceiling increase remains an explicit developer decision under DEC-6Q28F8; the repair does not need more budget, and raising it would weaken the authored bound.",
+      "reconsider_when": "A later developer ruling raises the ceiling after a measured need.",
+      "status": "rejected"
+    },
+    {
+      "option": "Shorten another Reviewer sentence in this change to restore headroom.",
+      "reason": "The repair already fits the authored ceiling; changing unrelated Reviewer prose would extend this requirement and add an unforced behavior change.",
+      "reconsider_when": "A later developer ruling widens this requirement to the Reviewer's other prose and accepts the behavior change.",
+      "status": "rejected"
+    }
+  ],
+  "consequences": [
+    "The Reviewer/review wire prefix stays at 3,000 of 3,000 tokens; later Reviewer prose growth must reclaim a token rather than raise the ceiling.",
+    "The zero headroom is a recorded constraint, not a defect; the first-message repair stands."
+  ],
+  "context": "The Reviewer first-message repair added one word to the Reviewer capsule and moved the reviewer/review wire prefix from 2,999 to 3,000 o200k_base tokens against the authored 3,000-token ceiling in DEC-6Q28F8. The prefix is now exactly at its ceiling: zero headroom. The Manager intake for L27 records the zero headroom as a card fact and a developer decision, not a defect.",
+  "decider": "Developer (L27 curation intake, 2026-11-28T20:40:08Z; the authored ceiling is DEC-6Q28F8)",
+  "id": "DEC-C804RJ",
+  "links": [
+    {
+      "relation": "constrains",
+      "target": "INV-ZVD184"
+    },
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
+        "content": "sha256:ae423ef5ce24589e728f42b66130667ec40ca5e7a77bf293c4b408ad49958594",
+        "locator": {
+          "end": 21,
+          "kind": "line_range",
+          "start": 21
+        },
+        "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+      }
+    },
+    {
+      "relation": "explains",
+      "target": {
+        "blob": "ec81bb3b77ea5d9a5b4c13ceeb88512fad0140d0",
+        "content": "sha256:141c295b8b060aeb7e3a4ab36abe0f8bfafeb5b9510d6a358f596cf3ee2a581e",
+        "locator": {
+          "kind": "symbol",
+          "name": "WIRE_TOKEN_CEILINGS"
+        },
+        "path": "mcp/src/agents_remember/application/role_capsules/wire_budget.py"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "path": "261125-DEP-L27-curation"
+    },
+    "handoffEntry": "l27-reviewer-wire-ceiling",
+    "leaf": "261125-DEP-L27",
+    "task": "261125-DEP"
+  },
+  "revision": 1,
+  "schema": "ar-decision/v1",
+  "status": "active",
+  "supersedes": [],
+  "writer": {
+    "at": "2026-11-28T22:04:43+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L27",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "dfea94e1-0110-41c0-8d01-549f67ed7e0b",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "58741cf122bf63ea3bb6dfc88afc8f302b0375f4",
-    "commit": "34a73ee6df2a8f06a97e3e3fa86bf31d6fd4b960",
+    "codeTree": "f8e412b1dbc181af07626c6fef1622b7cefa54f7",
+    "commit": "1b5eaf90305a4d2722e8a69024656d9856759335",
     "role": "curator",
-    "statement": "Verified docs/roles.md against frozen tree 58741cf1: full role guide remains accurate across all nine roles with zero contradictions against pre-base BUG-L58 or KNO-R14@v1 knowledge_read view cues.",
-    "task": "261112-KNO-L14",
+    "statement": "Verified docs/roles.md against the L27 rebound candidate: its role table and workflow text still stand on the Reviewer role, every recorded link resolves at the rebound code tree, and nothing contradicts the first-message token repair or the zero-headroom wire fact.",
+    "task": "261125-DEP-L27",
     "uncommitted": true
   },
   "document": "docs/roles.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 21,
+  "revision": 23,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -46,7 +46,7 @@
       "path": "mcp/src/agents_remember/cli/paseo_role_caller.py"
     },
     {
-      "blob": "2a29108757394bb6c66baa607c8f979b7815a77c",
+      "blob": "8a2e7bdd5741cfa0145d123c23599a5f9074ca14",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
     },
@@ -61,7 +61,7 @@
       "path": "mcp/src/agents_remember/cli/role_launch_workspace.py"
     },
     {
-      "blob": "127ed491cba3ce33cdf2d5562b9092bc842eff27",
+      "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
     },
@@ -76,12 +76,12 @@
       "path": "mcp/src/agents_remember/cli/role_handover_file.py"
     },
     {
-      "blob": "80020ef4b054224e20381c0518b5bbab0e8894c0",
+      "blob": "eec3603c25934205a0b50a0943b1bdb15a9b0571",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/worktree_contract.py"
     },
     {
-      "blob": "9ed8f658a4fac81065a481f1c77a01b7315b5e1f",
+      "blob": "62ddc6a89f3db5fa8fc8924d81489360224fbec6",
       "kind": "file",
       "path": "mcp/src/agents_remember/controlplane/held_store_layout.py"
     },
@@ -136,7 +136,7 @@
       "path": "skills/l-01-agent-lifecycles/roles/orchestrator.md"
     },
     {
-      "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
+      "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
       "kind": "file",
       "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
     },
@@ -171,20 +171,23 @@
       "path": "skills/l-01-agent-lifecycles/operations/implementation.md"
     },
     {
-      "blob": "7b476b181dd790dd9ad89cec3113dbc202c31add",
+      "blob": "31501ff29c4aa9f156fb2187c93ce7401f4fdb2a",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
     }
   ],
   "writer": {
-    "at": "2026-11-27T18:29:49+01:00",
+    "at": "2026-11-28T23:00:16+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261112-KNO-L14",
-    "model": "gemini-4-neon-high",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L27",
+    "model": "deepseek:deepseek-flash",
     "role": "curator",
-    "seat": "b3c99746-f800-5893-bdb3-233959f70423",
-    "task": "261112-KNO"
+    "seat": "dfea94e1-0110-41c0-8d01-549f67ed7e0b",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
   }
 }
