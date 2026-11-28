@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "0b4b1c3fb40899b61c92c9f49ae2aa0f719f97cf",
-        "content": "sha256:6cc33ab00859e2e907ba7a5f362bf3ee0b4b38495b055e90e4fc9ca1c24de212",
+        "blob": "085ee6788de2ba564a5ef8a3cc1616604b47ef5c",
+        "content": "sha256:ad54436876770bff65993e1d9dc738b2bac52f554d2a98f6312f4fe6c8572401",
         "locator": {
           "kind": "file"
         }
@@ -21,12 +21,12 @@
   ],
   "references": {
     "2": {
-      "note": "The packaged budget registry records approved word ceilings and the current renewal measurements for instruction capsules.",
+      "note": "The packaged budget registry records approved word ceilings and the current renewal measurements for instruction capsules.\n\nAnchor: `current_step_ceiling_words`",
       "targets": [
         {
           "anchor": {
-            "blob": "8efd23ab752b593a35369a0b3a6f9b60db5968a0",
-            "content": "sha256:2860df0973806a5d1bd0f2360d23638d38cc65f437e04c3adcc5a756dd8a3d24",
+            "blob": "085ee6788de2ba564a5ef8a3cc1616604b47ef5c",
+            "content": "sha256:0192a5e8f9fec1edfbdd0d3686bcea8c116e202d9e9a63035db244f62d3aae56",
             "locator": {
               "end": 6286,
               "kind": "line_range",

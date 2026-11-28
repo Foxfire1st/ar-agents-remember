@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "8efd23ab752b593a35369a0b3a6f9b60db5968a0",
-        "content": "sha256:9b4bd10acb21d3150d3ffdbf277c975c4d530cefe966e2a57b355427d776e3ad",
+        "blob": "085ee6788de2ba564a5ef8a3cc1616604b47ef5c",
+        "content": "sha256:ad54436876770bff65993e1d9dc738b2bac52f554d2a98f6312f4fe6c8572401",
         "locator": {
           "kind": "file"
         }
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "8efd23ab752b593a35369a0b3a6f9b60db5968a0",
+        "blob": "085ee6788de2ba564a5ef8a3cc1616604b47ef5c",
         "content": "sha256:a0abc4ead569d8a67d67a8e01a8d07edd5dc33813d24be486be77735cda4a99a",
         "locator": {
           "end": 6163,
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "8efd23ab752b593a35369a0b3a6f9b60db5968a0",
+        "blob": "085ee6788de2ba564a5ef8a3cc1616604b47ef5c",
         "content": "sha256:86ffd298030ed1ed89b21939e6217dcec9fce742e95fc56ab8222d99068d4014",
         "locator": {
           "end": 5103,
@@ -58,8 +58,8 @@
     },
     {
       "anchor": {
-        "blob": "8efd23ab752b593a35369a0b3a6f9b60db5968a0",
-        "content": "sha256:9b4bd10acb21d3150d3ffdbf277c975c4d530cefe966e2a57b355427d776e3ad",
+        "blob": "085ee6788de2ba564a5ef8a3cc1616604b47ef5c",
+        "content": "sha256:ad54436876770bff65993e1d9dc738b2bac52f554d2a98f6312f4fe6c8572401",
         "locator": {
           "kind": "file"
         }
@@ -80,7 +80,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8efd23ab752b593a35369a0b3a6f9b60db5968a0",
+            "blob": "085ee6788de2ba564a5ef8a3cc1616604b47ef5c",
             "content": "sha256:1556b38430b0b91643d0aca13936052e01cf50233bcb7f447833531577dd9011",
             "locator": {
               "end": 15,
@@ -92,7 +92,7 @@
         },
         {
           "anchor": {
-            "blob": "8efd23ab752b593a35369a0b3a6f9b60db5968a0",
+            "blob": "085ee6788de2ba564a5ef8a3cc1616604b47ef5c",
             "content": "sha256:e0384fd7a2fb1b964c2b6d2a3453d3456017a6a0751411176817ae3633b28718",
             "locator": {
               "end": 6163,
@@ -109,7 +109,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8efd23ab752b593a35369a0b3a6f9b60db5968a0",
+            "blob": "085ee6788de2ba564a5ef8a3cc1616604b47ef5c",
             "content": "sha256:23ad49cb57e0865d9303685542438541f8b8e3934ed67448a2ad38e8e4f30301",
             "locator": {
               "end": 6684,
@@ -126,7 +126,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8efd23ab752b593a35369a0b3a6f9b60db5968a0",
+            "blob": "085ee6788de2ba564a5ef8a3cc1616604b47ef5c",
             "content": "sha256:e72235aae3b77cc86ff885629486b8e2bb11f76360fa27845993b7345209ec5d",
             "locator": {
               "end": 6286,
@@ -143,7 +143,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8efd23ab752b593a35369a0b3a6f9b60db5968a0",
+            "blob": "085ee6788de2ba564a5ef8a3cc1616604b47ef5c",
             "content": "sha256:ba07118ef71ef4bb22c3aac786916a3ff0ca49f24986873567230ba3e0bbb66c",
             "locator": {
               "end": 6704,
@@ -156,12 +156,12 @@
       ]
     },
     "4": {
-      "note": "Authored role, detail and digest ceilings are separate from generated measurements.",
+      "note": "Authored role, detail and digest ceilings are separate from generated measurements.\n\nAnchor: `current_step_ceiling_words`",
       "targets": [
         {
           "anchor": {
-            "blob": "8efd23ab752b593a35369a0b3a6f9b60db5968a0",
-            "content": "sha256:f8f8b8c92cf7bbc546918ecbd81a64ce055160bc40252f448e919df93cc9d4ed",
+            "blob": "085ee6788de2ba564a5ef8a3cc1616604b47ef5c",
+            "content": "sha256:5c97589759a835246b0fc68a54782ba30cb81d1caa7f0e4d7e3549d59ee8a0a8",
             "locator": {
               "end": 6177,
               "kind": "line_range",
@@ -231,7 +231,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8efd23ab752b593a35369a0b3a6f9b60db5968a0",
+            "blob": "085ee6788de2ba564a5ef8a3cc1616604b47ef5c",
             "content": "sha256:35bec1b20f8ad93d347b2c6e6759e091fa987a44f3a33add1b4e1ed817d92ebb",
             "locator": {
               "end": 6244,
