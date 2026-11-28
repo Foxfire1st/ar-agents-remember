@@ -15,16 +15,16 @@
       "covers": [
         {
           "after": {
-            "blob": "d3c1e4c1ee63e3cdb9b8b99eaf926c93246bbaf0",
-            "content": "sha256:9daf7a8adae184093b7fe533d9cd87c06e2dba0168a3d820d1eeee4c3f8d414a",
+            "blob": "860fb00c8deb3a6c1ab3ad652afd5fb90e2ac4b6",
+            "content": "sha256:ca63fe38ceeb458c3ad12e2c7474e0f63acbaca3555034f354282266bbf4567b",
             "locator": {
               "kind": "file"
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
           "before": {
-            "blob": "6c1c5738a22e83a22c207c5ddd783ab62ae96e8b",
-            "content": "sha256:c4064e0220bae5d40e940ec0082800d24c41b915023f338d5a7204fdc38ed6ec",
+            "blob": "751bd3322e9e1ff712b248bdd0c48e0c428e48c9",
+            "content": "sha256:e2261d88cd10dfd574603c9518af31e32ffcb80f2b41cd6755a0ac5be8176d4f",
             "locator": {
               "kind": "file"
             },
@@ -34,16 +34,16 @@
         },
         {
           "after": {
-            "blob": "2ba94595adf8570c39dee58b23c9a0e44c78247a",
-            "content": "sha256:887d4e1735b2c0a361a93f62245a7a8da9e794861165f5936fdb0ec87e35db9b",
+            "blob": "cbf5b16a90d8f4a1255b2137d72c9ace6ca87ad9",
+            "content": "sha256:6c7a99ac72effdc3de99957b3660d9d4c987086311b81b8b64e0181f848049fa",
             "locator": {
               "kind": "file"
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
           "before": {
-            "blob": "1dae4f3b3a474a300ab7acdccc2332a43fcb49b9",
-            "content": "sha256:3be9a4614923e53c0b4975423b9f9e5e00509fc01ef22cc92d7b4cfbe92fa6e2",
+            "blob": "6c4f036e7da4e5257653267aee29dfaa156c2fa7",
+            "content": "sha256:f203d0145adcdee3b60c772c5abbecea6f9aa155674e000a17164f3e2db2782e",
             "locator": {
               "kind": "file"
             },
@@ -52,12 +52,12 @@
           "id": "RLZ-MC12B0"
         }
       ],
-      "disposition": "moved",
+      "disposition": "no_impact",
       "id": "ROW-0M00NM",
       "items": [
-        "sha256:87c30965e2c6d7090507fec1d7edd9c4987f574a0cd5343d10f73a40877e3899"
+        "sha256:91386a02e0738f8ed96c5dcc2af989f3fbe511b9385dba2db1918ddac4f58878"
       ],
-      "reason": "The leaf's progress wiring moved the realized code; the invariant's statement is unchanged and its entries are re-anchored at the candidate.",
+      "reason": "The leaf did not change this invariant or its evidence; the covered entries sit at their current anchors at the candidate.",
       "revision": 3,
       "subject": "INV-H1BCMX"
     },
@@ -769,8 +769,8 @@
             "path": "mcp/src/agents_remember/application/tool_response.py"
           },
           "before": {
-            "blob": "44965514704f09508b78c29839ced880346b1479",
-            "content": "sha256:515def62c972eebeb82b85386b549e5f1b26c515c4623479caedfac532cad505",
+            "blob": "8fe7764387ba89c594fb18a146c8cb2528bb00fb",
+            "content": "sha256:747e6cd713cf22be461bb47814c2cb294a4a55c41ff4208956ab657af4349192",
             "locator": {
               "kind": "symbol",
               "name": "complete_tool_response"
@@ -827,7 +827,7 @@
         },
         {
           "after": {
-            "blob": "a1ea11a061d1871a9bc98ca23a6d8743d7006035",
+            "blob": "b29477da09b1f6de2dd305ddc158c39d11c47846",
             "content": "sha256:5c2661f85968c32df81f35597e552b9c14d2c0e56106e97256ac74c8a44949e3",
             "locator": {
               "end": 57,
@@ -837,7 +837,7 @@
             "path": "docs/llms.txt"
           },
           "before": {
-            "blob": "a1ea11a061d1871a9bc98ca23a6d8743d7006035",
+            "blob": "b29477da09b1f6de2dd305ddc158c39d11c47846",
             "content": "sha256:5c2661f85968c32df81f35597e552b9c14d2c0e56106e97256ac74c8a44949e3",
             "locator": {
               "end": 57,
@@ -914,12 +914,12 @@
           "id": "RLZ-ZXSPSK"
         }
       ],
-      "disposition": "moved",
+      "disposition": "no_impact",
       "id": "ROW-2P81D7",
       "items": [
         "sha256:21564ac539650fcbca4658c131070baf5528e2e63ab822d6a8d4262322ae3975"
       ],
-      "reason": "The leaf's progress wiring moved the realized code; the invariant's statement is unchanged and its entries are re-anchored at the candidate.",
+      "reason": "The leaf did not change this invariant or its evidence; the covered entries sit at their current anchors at the candidate.",
       "revision": 1,
       "subject": "INV-47NR7E"
     },
@@ -1156,16 +1156,16 @@
       "covers": [
         {
           "after": {
-            "blob": "2ba94595adf8570c39dee58b23c9a0e44c78247a",
-            "content": "sha256:887d4e1735b2c0a361a93f62245a7a8da9e794861165f5936fdb0ec87e35db9b",
+            "blob": "cbf5b16a90d8f4a1255b2137d72c9ace6ca87ad9",
+            "content": "sha256:6c7a99ac72effdc3de99957b3660d9d4c987086311b81b8b64e0181f848049fa",
             "locator": {
               "kind": "file"
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
           "before": {
-            "blob": "1dae4f3b3a474a300ab7acdccc2332a43fcb49b9",
-            "content": "sha256:3be9a4614923e53c0b4975423b9f9e5e00509fc01ef22cc92d7b4cfbe92fa6e2",
+            "blob": "6c4f036e7da4e5257653267aee29dfaa156c2fa7",
+            "content": "sha256:f203d0145adcdee3b60c772c5abbecea6f9aa155674e000a17164f3e2db2782e",
             "locator": {
               "kind": "file"
             },
@@ -1175,16 +1175,16 @@
         },
         {
           "after": {
-            "blob": "d3c1e4c1ee63e3cdb9b8b99eaf926c93246bbaf0",
-            "content": "sha256:9daf7a8adae184093b7fe533d9cd87c06e2dba0168a3d820d1eeee4c3f8d414a",
+            "blob": "860fb00c8deb3a6c1ab3ad652afd5fb90e2ac4b6",
+            "content": "sha256:ca63fe38ceeb458c3ad12e2c7474e0f63acbaca3555034f354282266bbf4567b",
             "locator": {
               "kind": "file"
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
           "before": {
-            "blob": "6c1c5738a22e83a22c207c5ddd783ab62ae96e8b",
-            "content": "sha256:c4064e0220bae5d40e940ec0082800d24c41b915023f338d5a7204fdc38ed6ec",
+            "blob": "751bd3322e9e1ff712b248bdd0c48e0c428e48c9",
+            "content": "sha256:e2261d88cd10dfd574603c9518af31e32ffcb80f2b41cd6755a0ac5be8176d4f",
             "locator": {
               "kind": "file"
             },
@@ -1193,12 +1193,12 @@
           "id": "RLZ-H44S0N"
         }
       ],
-      "disposition": "moved",
+      "disposition": "no_impact",
       "id": "ROW-4TGNPQ",
       "items": [
-        "sha256:160f527e3903f3d32ef750a1a3f158cee63a6f465b1bee4d4fde1f735bac95c4"
+        "sha256:394de7a415e795ce5b598c448f9ee55572f8eb0433fec49835257ec47f2009c7"
       ],
-      "reason": "The leaf's progress wiring moved the realized code; the invariant's statement is unchanged and its entries are re-anchored at the candidate.",
+      "reason": "The leaf did not change this invariant or its evidence; the covered entries sit at their current anchors at the candidate.",
       "revision": 1,
       "subject": "INV-T8672G"
     },
@@ -1328,7 +1328,7 @@
       "reason": "The card or overview was brought current for the leaf's progress reporting and its new test.",
       "sources": [
         {
-          "blob": "d3c1e4c1ee63e3cdb9b8b99eaf926c93246bbaf0",
+          "blob": "860fb00c8deb3a6c1ab3ad652afd5fb90e2ac4b6",
           "path": "mcp/tests/evidence-lifecycle.toml"
         }
       ],
@@ -1338,16 +1338,16 @@
       "covers": [
         {
           "after": {
-            "blob": "2ba94595adf8570c39dee58b23c9a0e44c78247a",
-            "content": "sha256:887d4e1735b2c0a361a93f62245a7a8da9e794861165f5936fdb0ec87e35db9b",
+            "blob": "cbf5b16a90d8f4a1255b2137d72c9ace6ca87ad9",
+            "content": "sha256:6c7a99ac72effdc3de99957b3660d9d4c987086311b81b8b64e0181f848049fa",
             "locator": {
               "kind": "file"
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
           "before": {
-            "blob": "1dae4f3b3a474a300ab7acdccc2332a43fcb49b9",
-            "content": "sha256:3be9a4614923e53c0b4975423b9f9e5e00509fc01ef22cc92d7b4cfbe92fa6e2",
+            "blob": "6c4f036e7da4e5257653267aee29dfaa156c2fa7",
+            "content": "sha256:f203d0145adcdee3b60c772c5abbecea6f9aa155674e000a17164f3e2db2782e",
             "locator": {
               "kind": "file"
             },
@@ -1357,16 +1357,16 @@
         },
         {
           "after": {
-            "blob": "d3c1e4c1ee63e3cdb9b8b99eaf926c93246bbaf0",
-            "content": "sha256:9daf7a8adae184093b7fe533d9cd87c06e2dba0168a3d820d1eeee4c3f8d414a",
+            "blob": "860fb00c8deb3a6c1ab3ad652afd5fb90e2ac4b6",
+            "content": "sha256:ca63fe38ceeb458c3ad12e2c7474e0f63acbaca3555034f354282266bbf4567b",
             "locator": {
               "kind": "file"
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
           "before": {
-            "blob": "6c1c5738a22e83a22c207c5ddd783ab62ae96e8b",
-            "content": "sha256:c4064e0220bae5d40e940ec0082800d24c41b915023f338d5a7204fdc38ed6ec",
+            "blob": "751bd3322e9e1ff712b248bdd0c48e0c428e48c9",
+            "content": "sha256:e2261d88cd10dfd574603c9518af31e32ffcb80f2b41cd6755a0ac5be8176d4f",
             "locator": {
               "kind": "file"
             },
@@ -1375,12 +1375,12 @@
           "id": "RLZ-GEMVNE"
         }
       ],
-      "disposition": "moved",
+      "disposition": "no_impact",
       "id": "ROW-7WMW89",
       "items": [
-        "sha256:cc5c300226e1e9706068d26eda3677fe3c2bcda815380aad7de8a2eaed734565"
+        "sha256:f8584c52b5b8fff33e2fa7c3fde0fa07153e6232973c0821477c714196a8df5e"
       ],
-      "reason": "The leaf's progress wiring moved the realized code; the invariant's statement is unchanged and its entries are re-anchored at the candidate.",
+      "reason": "The leaf did not change this invariant or its evidence; the covered entries sit at their current anchors at the candidate.",
       "revision": 10,
       "subject": "INV-1ZKP4R"
     },
@@ -1916,16 +1916,16 @@
       "covers": [
         {
           "after": {
-            "blob": "2ba94595adf8570c39dee58b23c9a0e44c78247a",
-            "content": "sha256:887d4e1735b2c0a361a93f62245a7a8da9e794861165f5936fdb0ec87e35db9b",
+            "blob": "cbf5b16a90d8f4a1255b2137d72c9ace6ca87ad9",
+            "content": "sha256:6c7a99ac72effdc3de99957b3660d9d4c987086311b81b8b64e0181f848049fa",
             "locator": {
               "kind": "file"
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
           "before": {
-            "blob": "1dae4f3b3a474a300ab7acdccc2332a43fcb49b9",
-            "content": "sha256:3be9a4614923e53c0b4975423b9f9e5e00509fc01ef22cc92d7b4cfbe92fa6e2",
+            "blob": "6c4f036e7da4e5257653267aee29dfaa156c2fa7",
+            "content": "sha256:f203d0145adcdee3b60c772c5abbecea6f9aa155674e000a17164f3e2db2782e",
             "locator": {
               "kind": "file"
             },
@@ -1934,12 +1934,12 @@
           "id": "RLZ-XQXYDT"
         }
       ],
-      "disposition": "moved",
+      "disposition": "no_impact",
       "id": "ROW-E54EM0",
       "items": [
-        "sha256:98ddff0c30843ea484e87349f7883314b6e022003f7cc37db8a896de71de793e"
+        "sha256:3f7e355723af2392772e256986b17bc81bc93f13647f4379b4984015b98e2593"
       ],
-      "reason": "The leaf's progress wiring moved the realized code; the invariant's statement is unchanged and its entries are re-anchored at the candidate.",
+      "reason": "The leaf did not change this invariant or its evidence; the covered entries sit at their current anchors at the candidate.",
       "revision": 1,
       "subject": "INV-BXWQRD"
     },
@@ -2374,7 +2374,7 @@
       "reason": "The card was brought current for the new test's lane selection, and every current count claim was reconciled to the landed catalog: 710 unit-regression, 3 public-contract, 126 integration, 24 architecture-fitness, 1 stress-durability, 864 total/distinct.",
       "sources": [
         {
-          "blob": "2ba94595adf8570c39dee58b23c9a0e44c78247a",
+          "blob": "cbf5b16a90d8f4a1255b2137d72c9ace6ca87ad9",
           "path": "mcp/tests/test-evidence-lanes.toml"
         }
       ],
@@ -2389,11 +2389,11 @@
       "reason": "The card was brought current for the leaf's progress reporting and its new test, and every current count claim was reconciled to the landed catalog: 710 unit-regression, 126 integration, 864 total/distinct.",
       "sources": [
         {
-          "blob": "d3c1e4c1ee63e3cdb9b8b99eaf926c93246bbaf0",
+          "blob": "860fb00c8deb3a6c1ab3ad652afd5fb90e2ac4b6",
           "path": "mcp/tests/evidence-lifecycle.toml"
         },
         {
-          "blob": "2ba94595adf8570c39dee58b23c9a0e44c78247a",
+          "blob": "cbf5b16a90d8f4a1255b2137d72c9ace6ca87ad9",
           "path": "mcp/tests/test-evidence-lanes.toml"
         },
         {
