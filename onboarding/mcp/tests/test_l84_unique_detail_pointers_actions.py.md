@@ -12,6 +12,10 @@ Regression proofs ensuring relocated action pointers, Architect named action rea
 
 Checks `MOVED_INDEX_POINTERS` across the full role/operation matrix (`test_moved_piece_pointers_reach_each_required_compile_and_reject_removal`), verifies Architect leaf creation reaches `reference/tasks/document-authoring.md` and `core/acceptance.md#record-how-retained-evidence-will-be-maintained` (`test_leaf_creation_reaches_retained_evidence_lifecycle_and_rejects_removal`), verifies all nine `ARCHITECT_ACTION_READS` scenarios with single-removal and duplication mutation teeth, verifies Architect task-layout pointers to `requirement-design.md`, and checks canonical, digest, and delivered-detail retirement stop boundaries (`RETIREMENT_DETAIL_ROLES = frozenset({"manager"})`, with non-Manager roles reaching `refused-write.md` via the shared `skill://` link).
 
+## Authoring Intent
+
+The `r29-architect` pin carries the delivered `reference/knowledge/use.md` diagnose paragraph verbatim — `knowledge_read` impact/search/records alongside code reads — so a reworded delivery moves the clause and fails the pin.
+
 ## Relationships
 
 Pairs with `test_l84_unique_detail_pointers.py` (imports `_assert_moved_action_pointer`) and `test_l84_capsule_delivery_proofs.py` (imports `_compiled`, `_compiled_outcome`, `_assert_index_detail_pointer`, `_emitted_instruction_detail`, `_linked_instruction_source`, `_shipped_parsed`). Reads `core/digest-map.json` via `load_digest_map`.
