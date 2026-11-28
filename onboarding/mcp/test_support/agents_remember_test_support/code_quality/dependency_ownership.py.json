@@ -16,7 +16,7 @@
         "handoffEntry": "DEP-R25@v1 item 1/4",
         "leaf": "261125-DEP-L26"
       },
-      "rationale": "This table is the one place a repository-declared consumer set is stated, and its certification-profile value is now the source-observed set of 195 tests.",
+      "rationale": "This table is the one place a repository-declared consumer set is stated, and its certification-profile value is now the source-observed set of 196 tests.",
       "role": "primary-authority"
     },
     {
