@@ -66,8 +66,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4ea17b0c5fe3c43d9e9eb3049b44a1a91537e083",
-            "content": "sha256:6505cedaf3be1e674e17fa4524c4117dbf144d076a5c17da918a1dac61467deb",
+            "blob": "dd378fb0c44e8f1686fec69573abcf7d95783a14",
+            "content": "sha256:f0a172ef74f4abababf541900029aa0eb8744ef24d1d38195f25a65ff293238c",
             "locator": {
               "kind": "symbol",
               "name": "REPOSITORY_TEST_INPUT_CONSUMERS"

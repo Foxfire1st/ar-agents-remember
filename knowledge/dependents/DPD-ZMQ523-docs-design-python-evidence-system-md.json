@@ -1,6 +1,6 @@
 {
   "confirmed": {
-    "codeTree": "6ffe73243950099933c077a9811f91e7d470a8d2",
+    "codeTree": "e520a5abcecda3b000dad1a53ca7a6c44fa62930",
     "commit": "bf2f37723bec1ec87d3d8e8ee6446f2eeeb28fde",
     "role": "curator",
     "statement": "Reviewed docs/design/python-evidence-system.md at the merged candidate (code tree 6ffe7324): its dependency-owned selection account — observed consumers, catalog consumers and the unresolved-ownership refusal — remains accurate; completing the certification-profile declaration changes no documented rule.",
@@ -41,7 +41,7 @@
       "path": "mcp/test_support/agents_remember_test_support/testing/cadence_runner.py"
     },
     {
-      "blob": "4ea17b0c5fe3c43d9e9eb3049b44a1a91537e083",
+      "blob": "dd378fb0c44e8f1686fec69573abcf7d95783a14",
       "kind": "file",
       "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
     },

@@ -1,6 +1,6 @@
 {
   "confirmed": {
-    "codeTree": "6ffe73243950099933c077a9811f91e7d470a8d2",
+    "codeTree": "e520a5abcecda3b000dad1a53ca7a6c44fa62930",
     "commit": "bf2f37723bec1ec87d3d8e8ee6446f2eeeb28fde",
     "role": "curator",
     "statement": "Reviewed CONTRIBUTING.md at the merged candidate (code tree 6ffe7324): its statement that dependency selection follows the certification profile and its documented certification commands remain accurate; the completed repository-input consumer declaration and the renewed profile digests contradict no claim in it.",
@@ -76,7 +76,7 @@
       "path": ".dagger/src/agents_remember_quality/main.py"
     },
     {
-      "blob": "07167b85260774c75dbab44cb3ad7a727fa4d77b",
+      "blob": "742a1478e5190c6157f3c60c0dcaf71438c1b712",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },

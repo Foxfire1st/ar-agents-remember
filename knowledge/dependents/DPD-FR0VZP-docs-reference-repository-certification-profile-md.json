@@ -1,6 +1,6 @@
 {
   "confirmed": {
-    "codeTree": "6ffe73243950099933c077a9811f91e7d470a8d2",
+    "codeTree": "e520a5abcecda3b000dad1a53ca7a6c44fa62930",
     "commit": "bf2f37723bec1ec87d3d8e8ee6446f2eeeb28fde",
     "role": "curator",
     "statement": "Reviewed the certification-profile reference at the merged candidate (code tree 6ffe7324): its selector and profileDigest definitions and its description of configurationDigest as the selector's configuration identity remain accurate; the renewed values fit the documented fields without changing the format.",
@@ -96,7 +96,7 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "07167b85260774c75dbab44cb3ad7a727fa4d77b",
+      "blob": "742a1478e5190c6157f3c60c0dcaf71438c1b712",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
