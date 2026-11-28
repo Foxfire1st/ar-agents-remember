@@ -1,0 +1,49 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations"
+    ],
+    "justification": "The declaration lives in the test-support consumer table, and the profile's selector configuration digest is computed from it, so the exactness holds only when both files agree."
+  },
+  "applicability": "The certification-profile entry of the repository-input consumer declaration used by DependencyOwnershipGraph, and the selector pin and canonical digest that measure it.",
+  "conditions": [
+    "The declaration names exactly the tests the source observes reading mcp/certification-profile-v1.json.",
+    "The ownership graph resolves the declaration instead of refusing it as lifecycle-consumer-mismatch.",
+    "The selector configurationDigest equals ownership_configuration_digest(), and the canonical profileDigest is derived from the profile that carries it."
+  ],
+  "exclusions": [
+    "No change to the ownership oracle or its refusal path.",
+    "No declaration of production-package ownership."
+  ],
+  "id": "INV-FRMTDQ",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "Worker report role-reports/worker/eb4c841c-2805-4005-bcb6-9284296feade/role-launch/261125-DEP-L26-worker-eb4c841c-2805-4005-bcb6-9284296feade.md; selector probe on tree 7b7f50ad: declared 195 = observed 195, complete=True, unresolved=[] (scratch/worker/eb4c841c-2805-4005-bcb6-9284296feade/selector-probe-clean-freeze.log); reviewer verdict role-reports/reviewer/ef59a913-4de4-462f-bb77-815ff6df7354/261125-DEP-L26-code-review-verdict-r1.md; post-sync final pair: repaired tree e520a5abcecda3b000dad1a53ca7a6c44fa62930 declared 196 = observed 196, complete=True, unresolved=[], selector configurationDigest 1cce91c136af63912e47b6bc430770dc7659c8641dd214039d14ecacc47a4fc3 == ownership_configuration_digest(), canonical profileDigest 793b516ace0945525ad5c59c1392f53399774062d53cd119beb58f0afddca6c1 (worker report Final Checks; reviewer memory-delta verdict role-reports/reviewer/ef59a913-4de4-462f-bb77-815ff6df7354/261125-DEP-L26-memory-delta-verdict.md)."
+      ],
+      "path": "261125-DEP-L26-curator-ingest"
+    },
+    "handoffEntry": "DEP-R25@v1 item 1/4",
+    "leaf": "261125-DEP-L26",
+    "task": "261125-DEP"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The certification profile's declared test consumers are exactly the tests the source observes reading it (196 after the repair), so the ownership graph resolves the declaration instead of refusing it as lifecycle-consumer-mismatch.",
+  "supersedes": [],
+  "title": "Certification-profile consumers equal the source-observed set",
+  "writer": {
+    "at": "2026-11-28T21:23:28+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L26",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "19056bdc-10f5-4572-9528-47215995493d",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

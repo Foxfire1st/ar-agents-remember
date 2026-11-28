@@ -719,7 +719,9 @@ In the earlier 18-contract, 120-artifact snapshot, the dispatch and preview regr
 
 - The union merge attribute for this file. [9]
 - The real catalogs load through their loaders, which includes the canonical-form refusal. [10]
+
 - The governed files equal the cataloged paths in both directions. [11]
+
 - A line that the union brings back for a deleted file is refused and then removed by the command. [12]
 - The loader that validates the file and refuses a catalog that is not canonical. [13]
 
