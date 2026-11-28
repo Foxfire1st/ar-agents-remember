@@ -704,7 +704,9 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 - The collected cases are counted against the two budgets. [6]
 - The collection hook loads the lane manifest and marks each item with its lane. [7]
 - The real catalogs load through both loaders. [11]
+
 - The current source test asserts that the catalog stays closed over the governed inventory and declares no unreferenced contract. [12]
+
 - The union merge attribute for both catalogs. [13]
 - Which files of this route are governed test artifacts. [15]
 

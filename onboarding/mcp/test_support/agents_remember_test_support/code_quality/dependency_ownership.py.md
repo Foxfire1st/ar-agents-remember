@@ -22,7 +22,7 @@ declared empty set is distinct from an absent declaration: only observed-empty e
 `verified-repository-input-no-consumers`. Unknown inputs still retain unresolved ownership;
 empty declarations cannot hide an actual consumer.
 
-The `layers.toml` declaration names all four observed test consumers: `test_layering.py`, `test_structural_limits.py`, `test_provider_limit_layering.py` and `test_paseo_daemon_config_guard.py` under `mcp/tests/`. Adding the two provider-related consumers restores the exact declaration/observation match. The ownership oracle still refuses a mismatched set with `lifecycle-consumer-mismatch`; no refusal or test assertion is relaxed.
+The `layers.toml` declaration names all four observed test consumers: `test_layering.py`, `test_structural_limits.py`, `test_provider_limit_layering.py` and `test_paseo_daemon_config_guard.py` under `mcp/tests/`. The certification-profile declaration names exactly the tests the source observes reading `mcp/certification-profile-v1.json`; the absent `test_lifecycle_operations.py` is not declared, and no observed consumer is omitted. Two integration guards in `mcp/tests/test_dependency_ownership_ast_helpers.py` keep that exactness: every declared consumer must exist and be tracked, and `resolve([CERTIFICATION_PROFILE_PATH])` must complete with no unresolved input. The ownership oracle still refuses a mismatched set with `lifecycle-consumer-mismatch`; no refusal or test assertion is relaxed.
 
 The retired ambient-role scenario runner has no current repository-input declaration. Retained declarations are evaluated against independently observed consumers; catalog identity alone never supplies a missing selection edge.
 

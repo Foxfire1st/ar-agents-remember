@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "0b0419690d12100ee208d0d34680df87b9edb6fb",
-    "commit": "995a84835c85c216acc71e6f2ff0802b326792d1",
+    "codeTree": "7b7f50ad275c13db542d9663789f61929b1508a2",
+    "commit": "b4997eced392844c20e1b2d3f55faddb5e3436ad",
     "role": "curator",
-    "statement": "Audited docs/reference/repository-certification-profile.md at post-sync code tree 0b0419690d12: touched stands_on files (mcp/certification-profile-v1.json, mcp/pyproject.toml, repository_profiles/canonical.py, planning.py, quality/gate.py) renamed the Gate-1 rail to python-typecheck and added behavior-preserving typing adjustments; profile schema specification remains tool-neutral and accurate.",
-    "task": "261125-DEP-L8",
+    "statement": "Reviewed the certification-profile reference against tree 7b7f50ad: its selector and profileDigest definitions and its description of configurationDigest as the selector's configuration identity remain accurate; the renewed values fit the documented fields without changing the format.",
+    "task": "261125-DEP-L26",
     "uncommitted": true
   },
   "document": "docs/reference/repository-certification-profile.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 12,
+  "revision": 13,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -96,7 +96,7 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "f73735bea917e96b9b5cc762dbf04109a6fd4715",
+      "blob": "07167b85260774c75dbab44cb3ad7a727fa4d77b",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -134,14 +134,17 @@
     }
   ],
   "writer": {
-    "at": "2026-11-28T04:34:14+01:00",
+    "at": "2026-11-28T21:28:01+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261125-DEP-L8",
-    "model": "gemini-4-neon-high",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L26",
+    "model": "deepseek:deepseek-flash",
     "role": "curator",
-    "seat": "40e76d23-43e0-5148-8dbe-ec857dd4f623",
-    "task": "261125-DEP"
+    "seat": "19056bdc-10f5-4572-9528-47215995493d",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
   }
 }

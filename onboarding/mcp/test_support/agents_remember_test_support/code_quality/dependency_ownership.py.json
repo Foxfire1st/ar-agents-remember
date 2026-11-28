@@ -3,8 +3,26 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "f5ea4e136bb12030eceeb84d259e12378adc54a4",
-        "content": "sha256:83d4754bdd27c3db9adeb00fe0bd52039df020676021b2ab568d544c71d623de",
+        "blob": "4ea17b0c5fe3c43d9e9eb3049b44a1a91537e083",
+        "content": "sha256:6505cedaf3be1e674e17fa4524c4117dbf144d076a5c17da918a1dac61467deb",
+        "locator": {
+          "kind": "symbol",
+          "name": "REPOSITORY_TEST_INPUT_CONSUMERS"
+        }
+      },
+      "id": "RLZ-0D0535",
+      "invariant": "INV-FRMTDQ",
+      "origin": {
+        "handoffEntry": "DEP-R25@v1 item 1/4",
+        "leaf": "261125-DEP-L26"
+      },
+      "rationale": "This table is the one place a repository-declared consumer set is stated, and its certification-profile value is now the source-observed set of 195 tests.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "4ea17b0c5fe3c43d9e9eb3049b44a1a91537e083",
+        "content": "sha256:6505cedaf3be1e674e17fa4524c4117dbf144d076a5c17da918a1dac61467deb",
         "locator": {
           "kind": "symbol",
           "name": "REPOSITORY_TEST_INPUT_CONSUMERS"
@@ -26,7 +44,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f5ea4e136bb12030eceeb84d259e12378adc54a4",
+            "blob": "4ea17b0c5fe3c43d9e9eb3049b44a1a91537e083",
             "content": "sha256:09c4ee4362647b98e1faa647e0adb1f25f18f7cc5edde728b02cc856a3607716",
             "locator": {
               "kind": "symbol",
@@ -42,7 +60,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f5ea4e136bb12030eceeb84d259e12378adc54a4",
+            "blob": "4ea17b0c5fe3c43d9e9eb3049b44a1a91537e083",
             "content": "sha256:4980187d983779be294e87db53a9dd3d4f2ce6459a32b2d9b541b7b52912740e",
             "locator": {
               "kind": "symbol",
@@ -58,12 +76,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f5ea4e136bb12030eceeb84d259e12378adc54a4",
+            "blob": "4ea17b0c5fe3c43d9e9eb3049b44a1a91537e083",
             "content": "sha256:8e4896bb264f5ef916243664350414fcfbb7b1c1d6071458a78e49b7e45fc4d4",
             "locator": {
-              "end": 305,
+              "end": 441,
               "kind": "line_range",
-              "start": 302
+              "start": 438
             }
           },
           "kind": "code"
@@ -75,7 +93,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f5ea4e136bb12030eceeb84d259e12378adc54a4",
+            "blob": "4ea17b0c5fe3c43d9e9eb3049b44a1a91537e083",
             "content": "sha256:20fad3c44b7d355b4ca354acac3801d7580599e9c82c345e9678a0fa1431ab94",
             "locator": {
               "kind": "symbol",
@@ -87,12 +105,12 @@
       ]
     },
     "7": {
-      "note": "The layering declaration names all four consumers\n\nAnchor: `REPOSITORY_TEST_INPUT_CONSUMERS`, `Source`: `mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py` (symbol `REPOSITORY_TEST_INPUT_CONSUMERS`, lines 53-142).",
+      "note": "The layering declaration names all four consumers",
       "targets": [
         {
           "anchor": {
-            "blob": "f5ea4e136bb12030eceeb84d259e12378adc54a4",
-            "content": "sha256:83d4754bdd27c3db9adeb00fe0bd52039df020676021b2ab568d544c71d623de",
+            "blob": "4ea17b0c5fe3c43d9e9eb3049b44a1a91537e083",
+            "content": "sha256:6505cedaf3be1e674e17fa4524c4117dbf144d076a5c17da918a1dac61467deb",
             "locator": {
               "kind": "symbol",
               "name": "REPOSITORY_TEST_INPUT_CONSUMERS"
@@ -102,8 +120,8 @@
         },
         {
           "anchor": {
-            "blob": "f5ea4e136bb12030eceeb84d259e12378adc54a4",
-            "content": "sha256:fb79bb5e7bf1b75ea20d268eae73e85d4110d1e8b6c7c45c140ec15bf8ffb874",
+            "blob": "4ea17b0c5fe3c43d9e9eb3049b44a1a91537e083",
+            "content": "sha256:17ae9f417f4c1e040255759ce0514fed14cdd3c62f5002c55344446c6ffc3476",
             "locator": {
               "kind": "file"
             }

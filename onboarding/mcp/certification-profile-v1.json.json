@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "f73735bea917e96b9b5cc762dbf04109a6fd4715",
-        "content": "sha256:201776107b419205bdccae70cba28319b7e3eeaed354ae1009109c832b2c7be1",
+        "blob": "07167b85260774c75dbab44cb3ad7a727fa4d77b",
+        "content": "sha256:4604900b4f32d332f54b86f553947292394cc8edef97bff467097a14be8542b2",
         "locator": {
           "kind": "file"
         }
@@ -20,8 +20,46 @@
     },
     {
       "anchor": {
-        "blob": "f73735bea917e96b9b5cc762dbf04109a6fd4715",
-        "content": "sha256:201776107b419205bdccae70cba28319b7e3eeaed354ae1009109c832b2c7be1",
+        "blob": "07167b85260774c75dbab44cb3ad7a727fa4d77b",
+        "content": "sha256:66716b225df512b9e3d2ee9166983a733e3f28cc904bc6c8c054caae9a59013b",
+        "locator": {
+          "end": 112,
+          "kind": "line_range",
+          "start": 112
+        }
+      },
+      "id": "RLZ-DWBCCP",
+      "invariant": "INV-FRMTDQ",
+      "origin": {
+        "handoffEntry": "DEP-R25@v1 item 1/4",
+        "leaf": "261125-DEP-L26"
+      },
+      "rationale": "The canonical profile digest is derived from the profile including the selector pin, so it must be renewed in the same change that moves the pin.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "07167b85260774c75dbab44cb3ad7a727fa4d77b",
+        "content": "sha256:bcc9bfa772bd9592f76f6b416b0fb06373b09db42a3fd9e2c69aab35b69a604f",
+        "locator": {
+          "end": 3180,
+          "kind": "line_range",
+          "start": 3180
+        }
+      },
+      "id": "RLZ-NWT7HW",
+      "invariant": "INV-FRMTDQ",
+      "origin": {
+        "handoffEntry": "DEP-R25@v1 item 1/4",
+        "leaf": "261125-DEP-L26"
+      },
+      "rationale": "The selector's configuration digest is the versioned pin that a selector run compares with ownership_configuration_digest(); it now equals the value the completed declaration computes.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "07167b85260774c75dbab44cb3ad7a727fa4d77b",
+        "content": "sha256:4604900b4f32d332f54b86f553947292394cc8edef97bff467097a14be8542b2",
         "locator": {
           "kind": "file"
         }
@@ -37,8 +75,8 @@
     },
     {
       "anchor": {
-        "blob": "f73735bea917e96b9b5cc762dbf04109a6fd4715",
-        "content": "sha256:201776107b419205bdccae70cba28319b7e3eeaed354ae1009109c832b2c7be1",
+        "blob": "07167b85260774c75dbab44cb3ad7a727fa4d77b",
+        "content": "sha256:4604900b4f32d332f54b86f553947292394cc8edef97bff467097a14be8542b2",
         "locator": {
           "kind": "file"
         }
@@ -106,7 +144,7 @@
       ]
     },
     "4": {
-      "note": "45 report paths include 29 rail-evidence captures; ambient and teardown publications are removed.",
+      "note": "44 report paths include 28 rail-evidence captures; ambient and teardown publications are removed.",
       "targets": [
         {
           "anchor": {

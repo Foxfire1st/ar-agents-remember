@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "d35efbe2f746a2455624c834e9fc56d8b8229750",
-    "commit": "22bbb3620d00ff4c820d7b89ea1709c4fa2030bb",
+    "codeTree": "7b7f50ad275c13db542d9663789f61929b1508a2",
+    "commit": "b4997eced392844c20e1b2d3f55faddb5e3436ad",
     "role": "curator",
-    "statement": "Audited docs/design/python-evidence-system.md against DEP-R05a@v1 candidate d35efbe2f746: adding test_wave1a_tool_inspections.py to unit-regression and evidence-lifecycle.toml preserves all documented lane and catalog rules.",
-    "task": "261125-DEP-L5",
+    "statement": "Reviewed docs/design/python-evidence-system.md against tree 7b7f50ad: its dependency-owned selection account — observed consumers, catalog consumers and the unresolved-ownership refusal — remains accurate; completing the certification-profile declaration changes no documented rule.",
+    "task": "261125-DEP-L26",
     "uncommitted": true
   },
   "document": "docs/design/python-evidence-system.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 36,
+  "revision": 37,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -41,7 +41,7 @@
       "path": "mcp/test_support/agents_remember_test_support/testing/cadence_runner.py"
     },
     {
-      "blob": "f5ea4e136bb12030eceeb84d259e12378adc54a4",
+      "blob": "4ea17b0c5fe3c43d9e9eb3049b44a1a91537e083",
       "kind": "file",
       "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
     },
@@ -107,14 +107,17 @@
     }
   ],
   "writer": {
-    "at": "2026-11-28T13:45:45+01:00",
+    "at": "2026-11-28T21:28:01+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261125-DEP-L5",
-    "model": "gemini-4-neon-high",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L26",
+    "model": "deepseek:deepseek-flash",
     "role": "curator",
-    "seat": "1345d655-dba6-5cae-8bd2-12bc88257e85",
-    "task": "261125-DEP"
+    "seat": "19056bdc-10f5-4572-9528-47215995493d",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
   }
 }

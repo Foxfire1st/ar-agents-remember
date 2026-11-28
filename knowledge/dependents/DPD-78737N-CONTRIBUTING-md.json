@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "2bda8ec3c06d604c18db161c324b22286234c200",
-    "commit": "23739701ea9306123cb256000907d4f424c53c1f",
+    "codeTree": "7b7f50ad275c13db542d9663789f61929b1508a2",
+    "commit": "b4997eced392844c20e1b2d3f55faddb5e3436ad",
     "role": "curator",
-    "statement": "Re-confirmed CONTRIBUTING.md against post-sync DEP-R05a@v1 candidate 2bda8ec3c06d604c18db161c324b22286234c200 (synced onto 23739701ea93 / 380aa75a25a6): server_info fail-closed binding and worktree_sync timeout documentation remain accurate; Wave 1a compact inline projections and schema cleanup contradict no statement here.",
-    "task": "261125-DEP-L5",
+    "statement": "Reviewed CONTRIBUTING.md against tree 7b7f50ad: its statement that dependency selection follows the certification profile and its documented certification commands remain accurate; the completed repository-input consumer declaration and the renewed profile digests contradict no claim in it.",
+    "task": "261125-DEP-L26",
     "uncommitted": true
   },
   "document": "CONTRIBUTING.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 34,
+  "revision": 35,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -76,7 +76,7 @@
       "path": ".dagger/src/agents_remember_quality/main.py"
     },
     {
-      "blob": "f73735bea917e96b9b5cc762dbf04109a6fd4715",
+      "blob": "07167b85260774c75dbab44cb3ad7a727fa4d77b",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -212,14 +212,17 @@
     }
   ],
   "writer": {
-    "at": "2026-11-28T15:19:02+01:00",
+    "at": "2026-11-28T21:28:01+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261125-DEP-L5",
-    "model": "gemini-4-neon-high",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L26",
+    "model": "deepseek:deepseek-flash",
     "role": "curator",
-    "seat": "1345d655-dba6-5cae-8bd2-12bc88257e85",
-    "task": "261125-DEP"
+    "seat": "19056bdc-10f5-4572-9528-47215995493d",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
   }
 }

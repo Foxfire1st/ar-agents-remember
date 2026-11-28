@@ -1,0 +1,366 @@
+{
+  "closed": false,
+  "leaf": "261125-DEP-L26",
+  "rows": [
+    {
+      "disposition": "updated",
+      "id": "ROW-0R4RMB",
+      "items": [
+        "sha256:2273b0c0f1672771f68c2e0c043887fe74a1b8a6ca7a2180de0798c2c5d026f6"
+      ],
+      "reason": "The card now records that the selector configuration digest is the repository-input declaration's own ownership_configuration_digest() and corrects the publication inventory to the 44 declared paths with 28 rail-evidence captures the profile carries.",
+      "sources": [
+        {
+          "blob": "07167b85260774c75dbab44cb3ad7a727fa4d77b",
+          "path": "mcp/certification-profile-v1.json"
+        }
+      ],
+      "subject": "onboarding:mcp/certification-profile-v1.json"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "07167b85260774c75dbab44cb3ad7a727fa4d77b",
+            "content": "sha256:4604900b4f32d332f54b86f553947292394cc8edef97bff467097a14be8542b2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "f73735bea917e96b9b5cc762dbf04109a6fd4715",
+            "content": "sha256:201776107b419205bdccae70cba28319b7e3eeaed354ae1009109c832b2c7be1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-VY12CQ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-BGCWJ9",
+      "items": [
+        "sha256:6c90cc131b121b32f16362afa4ede70a07e24e60b6906633438395c6d63175a0"
+      ],
+      "reason": "The profile bytes that carry the rail declaration moved when the canonical profile digest was renewed; the Pyrefly rail declaration and its enforcement are unchanged, so the whole-file realization is re-anchored without a meaning change.",
+      "revision": 1,
+      "subject": "INV-8B9XTK"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4ea17b0c5fe3c43d9e9eb3049b44a1a91537e083",
+            "content": "sha256:6505cedaf3be1e674e17fa4524c4117dbf144d076a5c17da918a1dac61467deb",
+            "locator": {
+              "kind": "symbol",
+              "name": "REPOSITORY_TEST_INPUT_CONSUMERS"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
+          },
+          "before": {
+            "blob": "f5ea4e136bb12030eceeb84d259e12378adc54a4",
+            "content": "sha256:83d4754bdd27c3db9adeb00fe0bd52039df020676021b2ab568d544c71d623de",
+            "locator": {
+              "kind": "symbol",
+              "name": "REPOSITORY_TEST_INPUT_CONSUMERS"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
+          },
+          "id": "RLZ-JEMM0K"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-DTRHSR",
+      "items": [
+        "sha256:3e1e5425546c5579816b98df388f542fe1ddf0a95efaf6844e5a42faa9882727"
+      ],
+      "reason": "The repository-input consumer table grew to the completed certification-profile declaration, so its symbol bytes changed; the layers.toml entry still names the same four consumers and the proof entry stays current.",
+      "revision": 1,
+      "subject": "INV-YYFPVG"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-F86TES",
+      "items": [
+        "sha256:9a5d4163d186dc5f44312c8c34f03eec6e91890f4cec60a34fb56977ac2644ca"
+      ],
+      "reason": "The card now states that the certification-profile declaration names exactly the observed consumers and that two integration guards keep that exactness; the past account of the two provider consumers is removed.",
+      "sources": [
+        {
+          "blob": "4ea17b0c5fe3c43d9e9eb3049b44a1a91537e083",
+          "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
+        }
+      ],
+      "subject": "onboarding:mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "07167b85260774c75dbab44cb3ad7a727fa4d77b",
+            "content": "sha256:4604900b4f32d332f54b86f553947292394cc8edef97bff467097a14be8542b2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "f73735bea917e96b9b5cc762dbf04109a6fd4715",
+            "content": "sha256:201776107b419205bdccae70cba28319b7e3eeaed354ae1009109c832b2c7be1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-SM460F"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-HY4Q23",
+      "items": [
+        "sha256:8330c2486b2a32c360f899d5ddd36b988fd35c7de670fce2e7f4681b3e5b4bd7"
+      ],
+      "reason": "The profile bytes moved when the selector configuration digest and canonical profile digest were renewed from their owners; the surviving rail list and the measured-digest rule are unchanged.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-JPR7Y4",
+      "items": [
+        "sha256:208b516a2df9208f469eca25aa52cd44a5a0d0ccd6c226d0d5dbbc2ad016712b"
+      ],
+      "reason": "This hunk adds the import of the certification-profile path constant the selector guard resolves; an import line carries no invariant of its own.",
+      "subject": "hunk:sha256:208b516a2df9208f469eca25aa52cd44a5a0d0ccd6c226d0d5dbbc2ad016712b"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-KX3EJF",
+      "items": [
+        "sha256:a2a9ba1447445824dfdcb657ad471c6066b77ea567734e2583162cd6944060cd"
+      ],
+      "reason": "Reviewed against tree 7b7f50ad: its declaration/observation and unresolved-ownership statements remain current; only moved anchors were re-recorded.",
+      "sources": [
+        {
+          "blob": "4ea17b0c5fe3c43d9e9eb3049b44a1a91537e083",
+          "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
+        }
+      ],
+      "subject": "onboarding:mcp/test_support/agents_remember_test_support/code_quality/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-QN6RSB",
+      "items": [
+        "sha256:adace7d021c283b24ef862391af704744c60a5bf3ad0e040124112fb8b4173b8"
+      ],
+      "reason": "The card now names the two integration guards that keep declared consumers existent and tracked and the profile selector complete, and reads the layers.toml declaration as its four consumers.",
+      "sources": [
+        {
+          "blob": "628129e4327dd77c5f6a3b50bccbd6c97b61132b",
+          "path": "mcp/tests/test_dependency_ownership_ast_helpers.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_dependency_ownership_ast_helpers.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-ST5D91",
+      "items": [
+        "sha256:b785886aa88295a4cbfef6ef276604026136b328cee68476227813aea0e1cafb"
+      ],
+      "reason": "Reviewed against tree 7b7f50ad: the consumer declaration completion and digest renewal change no claim in this package overview.",
+      "sources": [
+        {
+          "blob": "07167b85260774c75dbab44cb3ad7a727fa4d77b",
+          "path": "mcp/certification-profile-v1.json"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "07167b85260774c75dbab44cb3ad7a727fa4d77b",
+            "content": "sha256:4604900b4f32d332f54b86f553947292394cc8edef97bff467097a14be8542b2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "f73735bea917e96b9b5cc762dbf04109a6fd4715",
+            "content": "sha256:201776107b419205bdccae70cba28319b7e3eeaed354ae1009109c832b2c7be1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-8ZDDHS"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-TK99Y4",
+      "items": [
+        "sha256:ea81bfd1d45e22d3a602a1e0fc9285735843630ba7a90a186726257bfb8e2096"
+      ],
+      "reason": "The profile bytes moved when its canonical digest was renewed; the rail that binds the runtime and checker proofs is unchanged, so the whole-file realization is re-anchored.",
+      "revision": 2,
+      "subject": "INV-Y2SXDZ"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-V4G7T5",
+      "items": [
+        "sha256:c5e02713e7ac97dd5bc0079fa8c81f817af6d9f8fef89aec4dd5705831241a4c"
+      ],
+      "reason": "The card body is unchanged; its reference 12 was re-authored from the changed test module's whole-file anchor to the closure test symbol, and the moved anchors were re-recorded.",
+      "sources": [
+        {
+          "blob": "628129e4327dd77c5f6a3b50bccbd6c97b61132b",
+          "path": "mcp/tests/test_dependency_ownership_ast_helpers.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-XXKBG5",
+      "items": [
+        "sha256:35bc9366d5ee1d333b9eb5838097a253a0e6d4c970a869879727eb819b73bb96"
+      ],
+      "reason": "This hunk adds the import of the repository-input declaration table the guards read; an import line carries no invariant of its own.",
+      "subject": "hunk:sha256:35bc9366d5ee1d333b9eb5838097a253a0e6d4c970a869879727eb819b73bb96"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7VGMWY",
+          "revision": 2
+        },
+        {
+          "id": "INV-XG226D",
+          "revision": 2
+        },
+        {
+          "id": "INV-XWNDYE",
+          "revision": 1
+        },
+        {
+          "id": "INV-Y2SXDZ",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-ZJCARA",
+      "items": [
+        "sha256:a49254079e560ebd680fcf353c703a8e389cc74f14f486cdd8dd45adbd994fcf"
+      ],
+      "reason": "Examined every member at its current revision: the profile edit renews digests that measure the declared runtime; the family guarantee and its '.' route are unchanged.",
+      "revision": 3,
+      "subject": "FAM-Z69A94"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:9e2a989959d5b2e9f0e65adab5b0da88e5092caff4ef4ff35091eaad4c1e526a",
+      "record": "DPD-78737N",
+      "revision": 35,
+      "writer": {
+        "at": "2026-11-28T21:28:01+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L26",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "19056bdc-10f5-4572-9528-47215995493d",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:a3cd841923992d24ef1f1f81dbcee123ddfde68dad11a1ca6d359a1aebb61c31",
+      "record": "DPD-FR0VZP",
+      "revision": 13,
+      "writer": {
+        "at": "2026-11-28T21:28:01+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L26",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "19056bdc-10f5-4572-9528-47215995493d",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:395d755f092b36eb7d03dbdb5e3d392ef7a7b9f96b09038d2b2c56d8432b9f8b",
+      "record": "DPD-ZMQ523",
+      "revision": 37,
+      "writer": {
+        "at": "2026-11-28T21:28:01+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L26",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "19056bdc-10f5-4572-9528-47215995493d",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:b9321a241dc6a596d7f36b3f87e4e5f85be3132d89359ff3d6f358b520ee0a2b",
+      "record": "INV-FRMTDQ",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-28T21:23:28+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L26",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "19056bdc-10f5-4572-9528-47215995493d",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:805bec20013c5bb301391b4682cb921f8aa88bc688f1324ef679adc0635cf3a0",
+      "record": "INV-W6KWXS",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-28T21:23:28+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L26",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "19056bdc-10f5-4572-9528-47215995493d",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    }
+  ]
+}
