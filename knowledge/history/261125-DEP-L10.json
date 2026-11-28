@@ -52,12 +52,12 @@
           "id": "RLZ-MC12B0"
         }
       ],
-      "disposition": "no_impact",
+      "disposition": "moved",
       "id": "ROW-0M00NM",
       "items": [
         "sha256:91386a02e0738f8ed96c5dcc2af989f3fbe511b9385dba2db1918ddac4f58878"
       ],
-      "reason": "The leaf did not change this invariant or its evidence; the covered entries sit at their current anchors at the candidate.",
+      "reason": "The leaf's progress wiring moved the realized code; the invariant's statement is unchanged and its entries are re-anchored at the candidate.",
       "revision": 3,
       "subject": "INV-H1BCMX"
     },
@@ -769,8 +769,8 @@
             "path": "mcp/src/agents_remember/application/tool_response.py"
           },
           "before": {
-            "blob": "8fe7764387ba89c594fb18a146c8cb2528bb00fb",
-            "content": "sha256:747e6cd713cf22be461bb47814c2cb294a4a55c41ff4208956ab657af4349192",
+            "blob": "44965514704f09508b78c29839ced880346b1479",
+            "content": "sha256:515def62c972eebeb82b85386b549e5f1b26c515c4623479caedfac532cad505",
             "locator": {
               "kind": "symbol",
               "name": "complete_tool_response"
@@ -914,12 +914,12 @@
           "id": "RLZ-ZXSPSK"
         }
       ],
-      "disposition": "no_impact",
+      "disposition": "moved",
       "id": "ROW-2P81D7",
       "items": [
         "sha256:21564ac539650fcbca4658c131070baf5528e2e63ab822d6a8d4262322ae3975"
       ],
-      "reason": "The leaf did not change this invariant or its evidence; the covered entries sit at their current anchors at the candidate.",
+      "reason": "The leaf's progress wiring moved the realized code; the invariant's statement is unchanged and its entries are re-anchored at the candidate.",
       "revision": 1,
       "subject": "INV-47NR7E"
     },
@@ -1193,12 +1193,12 @@
           "id": "RLZ-H44S0N"
         }
       ],
-      "disposition": "no_impact",
+      "disposition": "moved",
       "id": "ROW-4TGNPQ",
       "items": [
         "sha256:394de7a415e795ce5b598c448f9ee55572f8eb0433fec49835257ec47f2009c7"
       ],
-      "reason": "The leaf did not change this invariant or its evidence; the covered entries sit at their current anchors at the candidate.",
+      "reason": "The leaf's progress wiring moved the realized code; the invariant's statement is unchanged and its entries are re-anchored at the candidate.",
       "revision": 1,
       "subject": "INV-T8672G"
     },
@@ -1375,12 +1375,12 @@
           "id": "RLZ-GEMVNE"
         }
       ],
-      "disposition": "no_impact",
+      "disposition": "moved",
       "id": "ROW-7WMW89",
       "items": [
         "sha256:f8584c52b5b8fff33e2fa7c3fde0fa07153e6232973c0821477c714196a8df5e"
       ],
-      "reason": "The leaf did not change this invariant or its evidence; the covered entries sit at their current anchors at the candidate.",
+      "reason": "The leaf's progress wiring moved the realized code; the invariant's statement is unchanged and its entries are re-anchored at the candidate.",
       "revision": 10,
       "subject": "INV-1ZKP4R"
     },
@@ -1934,12 +1934,12 @@
           "id": "RLZ-XQXYDT"
         }
       ],
-      "disposition": "no_impact",
+      "disposition": "moved",
       "id": "ROW-E54EM0",
       "items": [
         "sha256:3f7e355723af2392772e256986b17bc81bc93f13647f4379b4984015b98e2593"
       ],
-      "reason": "The leaf did not change this invariant or its evidence; the covered entries sit at their current anchors at the candidate.",
+      "reason": "The leaf's progress wiring moved the realized code; the invariant's statement is unchanged and its entries are re-anchored at the candidate.",
       "revision": 1,
       "subject": "INV-BXWQRD"
     },
