@@ -481,12 +481,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f5ea4e136bb12030eceeb84d259e12378adc54a4",
-            "content": "sha256:83d4754bdd27c3db9adeb00fe0bd52039df020676021b2ab568d544c71d623de",
+            "blob": "dd378fb0c44e8f1686fec69573abcf7d95783a14",
+            "content": "sha256:f0a172ef74f4abababf541900029aa0eb8744ef24d1d38195f25a65ff293238c",
             "locator": {
-              "end": 142,
-              "kind": "line_range",
-              "start": 53
+              "kind": "symbol",
+              "name": "REPOSITORY_TEST_INPUT_CONSUMERS"
             },
             "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
           },
@@ -494,12 +493,12 @@
         },
         {
           "anchor": {
-            "blob": "f5ea4e136bb12030eceeb84d259e12378adc54a4",
+            "blob": "dd378fb0c44e8f1686fec69573abcf7d95783a14",
             "content": "sha256:9d09ab9899aa01dae2331e6de03728a08c81eb1ec8b7ff5b67f7e6d188480c27",
             "locator": {
-              "end": 555,
+              "end": 692,
               "kind": "line_range",
-              "start": 545
+              "start": 682
             },
             "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
           },
@@ -523,12 +522,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f5ea4e136bb12030eceeb84d259e12378adc54a4",
-            "content": "sha256:83d4754bdd27c3db9adeb00fe0bd52039df020676021b2ab568d544c71d623de",
+            "blob": "dd378fb0c44e8f1686fec69573abcf7d95783a14",
+            "content": "sha256:f0a172ef74f4abababf541900029aa0eb8744ef24d1d38195f25a65ff293238c",
             "locator": {
-              "end": 142,
-              "kind": "line_range",
-              "start": 53
+              "kind": "symbol",
+              "name": "REPOSITORY_TEST_INPUT_CONSUMERS"
             },
             "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
           },
@@ -536,12 +534,12 @@
         },
         {
           "anchor": {
-            "blob": "f5ea4e136bb12030eceeb84d259e12378adc54a4",
+            "blob": "dd378fb0c44e8f1686fec69573abcf7d95783a14",
             "content": "sha256:9d09ab9899aa01dae2331e6de03728a08c81eb1ec8b7ff5b67f7e6d188480c27",
             "locator": {
-              "end": 555,
+              "end": 692,
               "kind": "line_range",
-              "start": 545
+              "start": 682
             },
             "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
           },
