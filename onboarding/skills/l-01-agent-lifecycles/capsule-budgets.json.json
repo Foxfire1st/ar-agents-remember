@@ -129,7 +129,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9afa21f9a90536745291dd65898186efc8ee14b6",
+            "blob": "56c56e319f8c13a5ab4f72810645e3f27512169a",
             "content": "sha256:e1a70d115a8f6cdeca925b31ba5c8bd13d43f7817cacaf51f7a2e1894b8f589a",
             "locator": {
               "kind": "symbol",
@@ -141,7 +141,7 @@
         },
         {
           "anchor": {
-            "blob": "9afa21f9a90536745291dd65898186efc8ee14b6",
+            "blob": "56c56e319f8c13a5ab4f72810645e3f27512169a",
             "content": "sha256:2abf9d4546b7a4abcf852a0e364d0b92f53f6813b9a74eb39782482cba9e2292",
             "locator": {
               "kind": "symbol",
@@ -158,7 +158,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9afa21f9a90536745291dd65898186efc8ee14b6",
+            "blob": "56c56e319f8c13a5ab4f72810645e3f27512169a",
             "content": "sha256:2abf9d4546b7a4abcf852a0e364d0b92f53f6813b9a74eb39782482cba9e2292",
             "locator": {
               "kind": "symbol",
