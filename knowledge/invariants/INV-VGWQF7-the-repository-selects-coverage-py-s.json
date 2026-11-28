@@ -1,0 +1,48 @@
+{
+  "admission": {
+    "criteria": [
+      "prevents_costly_mistake"
+    ],
+    "justification": "Coverage 7.17.5 defaults to the sysmon core on CPython 3.14, which cannot switch dynamic contexts; pytest-cov switches context per test for --cov-context=test and the root filterwarnings = error turns every switch into a failed setup and a full warning traceback in pytest-events.jsonl, which grew the clean-room export to 188.9 MB against the unchanged 128 MiB bound."
+  },
+  "applicability": "Python test runs in this repository that measure coverage and write a pytest report log, including the clean-room certification runs.",
+  "conditions": [
+    "The run measures coverage through the root [tool.coverage.run] configuration with pytest-cov and --cov-context=test.",
+    "The interpreter is CPython 3.14 with a Coverage.py release whose default core cannot switch dynamic contexts."
+  ],
+  "exclusions": [
+    "The pytest-events.jsonl 128 MiB certification bound and its profile digest, which this selection leaves unchanged.",
+    "Coverage runs that use no dynamic per-test contexts."
+  ],
+  "id": "INV-VGWQF7",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "clean freeze copy b754c7fcd9c72882cc44bacc2113f7577848679e: pytest mcp/tests/test_knowledge_writer.py --cov-context=test --report-log -> 28 passed, 84 TestReport records, 0 longrepr, 0 no-sysmon-context, 79,581 bytes (scratch/worker/908b33ef-77bb-4456-8649-2c4d19ab091d/freeze-probe-events.jsonl); full-population host measurement and the 128 MiB bound audit in the L28 worker report"
+      ],
+      "path": "261125-DEP-L28-curator-knowledge-handoff"
+    },
+    "handoffEntry": "DEP-R27@v1 §1",
+    "leaf": "261125-DEP-L28",
+    "task": "261125-DEP"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The repository selects Coverage.py's ctrace core for Python test runs, so dynamic test contexts remain supported on CPython 3.14 and the pytest report log carries test evidence without per-test sysmon-context warning tracebacks.",
+  "supersedes": [],
+  "title": "Python test runs select Coverage's ctrace core",
+  "writer": {
+    "at": "2026-11-28T22:22:58+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L28",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "877a97c6-63fb-4d05-a636-08222feaedf4",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

@@ -1,11 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "a663cc8cdbbe8b6a98a5d3b4830f48a968f92b73",
-    "commit": "4a281cf4e9af11397f044034f70fe4fcd2d6ff94",
+    "codeTree": "b754c7fcd9c72882cc44bacc2113f7577848679e",
+    "commit": "bf2f37723bec1ec87d3d8e8ee6446f2eeeb28fde",
     "role": "curator",
-    "statement": "Audited docs/design/python-pytest-bootstrap.md at this leaf's candidate: the two added test modules join existing lane and case populations, the page fixes no module total or lane list, and its admission and command rules remain accurate.",
-    "task": "261125-DEP-L11",
-    "uncommitted": false
+    "statement": "Audited docs/design/python-pytest-bootstrap.md whole at this leaf's candidate: its budgets, commands, certification and isolation statements remain accurate because the page fixes no coverage core; its pyproject.toml whole-file link and [tool.coverage.run] anchor were re-recorded at the new bytes.",
+    "task": "261125-DEP-L28",
+    "uncommitted": true
   },
   "document": "docs/design/python-pytest-bootstrap.md",
   "id": "DPD-ZT8YY7",
@@ -17,11 +17,11 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 51,
+  "revision": 52,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "12df9eb6ff6f77f6562e679634a7e61591789d15",
+      "blob": "ee49199c1174c8d285d33cebbe6375b2c87aef6c",
       "kind": "file",
       "path": "pyproject.toml"
     },
@@ -116,7 +116,7 @@
     },
     {
       "anchor": {
-        "blob": "12df9eb6ff6f77f6562e679634a7e61591789d15",
+        "blob": "ee49199c1174c8d285d33cebbe6375b2c87aef6c",
         "content": "sha256:920f9c91a233b6fea2889eee929b0c3dcad1799a845c7874bd4a4cb04294cb0c",
         "locator": {
           "end": 109,
@@ -129,14 +129,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-28T19:03:30+01:00",
+    "at": "2026-11-28T22:22:58+01:00",
     "by": "agent",
     "effort": "unknown",
     "harness": "hermes",
-    "leaf": "261125-DEP-L11",
+    "leaf": "261125-DEP-L28",
     "model": "deepseek:deepseek-flash",
     "role": "curator",
-    "seat": "91a534d3-6811-4d17-bf67-de435db0e303",
+    "seat": "877a97c6-63fb-4d05-a636-08222feaedf4",
     "task": "261125-DEP",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"

@@ -141,12 +141,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b97ed5dd5e1b25ed82fa8116e41bffee923e3e8f",
+            "blob": "0c6c1918d8c4dc55fdf23dc274050d9090e6ee94",
             "content": "sha256:66c7fb03929afbc3109a4bbb8849510372641018233a2ef434e767ff5a69d39a",
             "locator": {
-              "end": 74,
+              "end": 91,
               "kind": "line_range",
-              "start": 74
+              "start": 91
             },
             "path": "dashboard/src/test/setup.ts"
           },

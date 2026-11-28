@@ -27,6 +27,7 @@ missing globals. Grown in slice 5f S1 from an empty placeholder to carry those s
   when one is absent — `useShouldAnimate`/`shouldAnimate` call `matchMedia("(prefers-reduced-motion …)")`,
   which jsdom does not implement.
 - Defines a no-op `ResizeObserver` class when absent — React Aria components reference it.
+- Reinstalls jsdom's own `localStorage` and `sessionStorage` on the test global before any test module imports. Node 25 and later define both names on `globalThis` as accessors that return `undefined` without `--localstorage-file`, so Vitest's jsdom environment never copies them onto the test global; the block is inert outside the jsdom environment and reuses jsdom's `Storage` objects.
 - Defines an inert `Element.prototype.scrollIntoView` when absent — the readers and the reviewer call it
   on the element they bring into view; tests assert selection state, never scroll geometry.
 - Defines a guarded `globalThis.CSS.escape` stand-in (`escapeCssIdent`) when `CSS` or `CSS.escape` is absent, following CSSOM identifier serialization rules (replacing NULL with `\uFFFD`, hex-plus-space escaping ASCII controls, leading digits, and hyphen-followed-by-digit, escaping a standalone hyphen as `\-`, preserving non-ASCII/hyphen/underscore/ASCII-alphanumeric characters, and backslash-escaping other punctuation) — jsdom 25 omits `CSS.escape`, and React Aria calls it for meta-tag and collection lookups. `dashboard/src/test/cssEscape.test.ts` pins these serialization cases and `querySelector` attribute selectors.
@@ -82,6 +83,8 @@ calls without relying on browser playback that jsdom does not implement.
 
 - Guarded `globalThis.CSS.escape` stand-in (`escapeCssIdent`) implements CSSOM identifier serialization omitted by jsdom 25 for React Aria lookups. [4]
 - Unit tests cover the `CSS.escape` stand-in's CSSOM rules and `querySelector` attribute-selector usage. [5]
+
+- The bootstrap restores jsdom's own `localStorage` and `sessionStorage` on the test global when Node's accessors shadow them, before any test module imports. [6]
 
 
 

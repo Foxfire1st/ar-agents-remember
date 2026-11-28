@@ -1,11 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "5b672fe16318aeb783cacdaaae6881cc8323bb5f",
-    "commit": "feac00881108452a5308f5ae3222cf47d92b4d7f",
+    "codeTree": "b754c7fcd9c72882cc44bacc2113f7577848679e",
+    "commit": "bf2f37723bec1ec87d3d8e8ee6446f2eeeb28fde",
     "role": "curator",
-    "statement": "Audited CONTRIBUTING.md at the re-synced candidate: BUG-R66 retired the dead Codex probe rail and refreshed the profile digest, which leaves its certification pointer, development setup and pull-request procedure accurate; the profile link was re-recorded at the new bytes.",
-    "task": "261125-DEP-L11",
-    "uncommitted": false
+    "statement": "Audited CONTRIBUTING.md whole at this leaf's candidate: its pyproject.toml settings summary, pytest commands, case budgets, hook checks and certification procedure remain accurate with the ctrace coverage core and the jsdom storage restore; its whole-file pyproject.toml link was re-recorded at the new bytes.",
+    "task": "261125-DEP-L28",
+    "uncommitted": true
   },
   "document": "CONTRIBUTING.md",
   "id": "DPD-78737N",
@@ -17,11 +17,11 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 36,
+  "revision": 37,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "12df9eb6ff6f77f6562e679634a7e61591789d15",
+      "blob": "ee49199c1174c8d285d33cebbe6375b2c87aef6c",
       "kind": "file",
       "path": "pyproject.toml"
     },
@@ -212,14 +212,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-28T20:20:22+01:00",
+    "at": "2026-11-28T22:22:58+01:00",
     "by": "agent",
     "effort": "unknown",
     "harness": "hermes",
-    "leaf": "261125-DEP-L11",
+    "leaf": "261125-DEP-L28",
     "model": "deepseek:deepseek-flash",
     "role": "curator",
-    "seat": "91a534d3-6811-4d17-bf67-de435db0e303",
+    "seat": "877a97c6-63fb-4d05-a636-08222feaedf4",
     "task": "261125-DEP",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"

@@ -3,12 +3,31 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "b97ed5dd5e1b25ed82fa8116e41bffee923e3e8f",
+        "blob": "0c6c1918d8c4dc55fdf23dc274050d9090e6ee94",
+        "content": "sha256:15f28152829d534e54897e96966dcc5b20215439c4cf8e47cb612fe92342c7b2",
+        "locator": {
+          "end": 23,
+          "kind": "line_range",
+          "start": 8
+        }
+      },
+      "id": "RLZ-6D9TPH",
+      "invariant": "INV-1R7N0A",
+      "origin": {
+        "handoffEntry": "DEP-R27@v1 §2",
+        "leaf": "261125-DEP-L28"
+      },
+      "rationale": "The Vitest setup runs before test modules import; this block is the one place that can restore the jsdom Storage objects shadowed by Node's accessors.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "0c6c1918d8c4dc55fdf23dc274050d9090e6ee94",
         "content": "sha256:e2aa8e45ba42a768fa88f4bfc95b960b4ce549553c3927bfb69fc1547c096beb",
         "locator": {
-          "end": 144,
+          "end": 161,
           "kind": "line_range",
-          "start": 100
+          "start": 117
         }
       },
       "id": "RLZ-EW242Z",
@@ -22,12 +41,12 @@
     },
     {
       "anchor": {
-        "blob": "b97ed5dd5e1b25ed82fa8116e41bffee923e3e8f",
+        "blob": "0c6c1918d8c4dc55fdf23dc274050d9090e6ee94",
         "content": "sha256:0b07744e37d697a262143bd871cea0c9ed00d1fa996a4398d06e344f613d193c",
         "locator": {
-          "end": 8,
+          "end": 25,
           "kind": "line_range",
-          "start": 8
+          "start": 25
         }
       },
       "id": "RLZ-SVAZ21",
@@ -100,7 +119,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b97ed5dd5e1b25ed82fa8116e41bffee923e3e8f",
+            "blob": "0c6c1918d8c4dc55fdf23dc274050d9090e6ee94",
             "content": "sha256:9c2d05a20f0a3ffb38281bfc064adff0becfc2815e106990cf37bb4b1bf689c4",
             "locator": {
               "kind": "symbol",
@@ -124,6 +143,23 @@
               "start": 3
             },
             "path": "dashboard/src/test/cssEscape.test.ts"
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "6": {
+      "note": "The bootstrap restores jsdom's own `localStorage` and `sessionStorage` on the test global when Node's accessors shadow them, before any test module imports.\n\nAnchor: `Object.defineProperty`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "0c6c1918d8c4dc55fdf23dc274050d9090e6ee94",
+            "content": "sha256:15f28152829d534e54897e96966dcc5b20215439c4cf8e47cb612fe92342c7b2",
+            "locator": {
+              "end": 23,
+              "kind": "line_range",
+              "start": 8
+            }
           },
           "kind": "test"
         }
