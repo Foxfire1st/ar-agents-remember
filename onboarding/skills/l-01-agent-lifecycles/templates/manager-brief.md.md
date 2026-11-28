@@ -102,9 +102,7 @@ Each leaf stage starts through `role_start`, which prepares its admitted task en
 The verified byte-equal package copy is derived output, not an independent role/task/permission authority.
 
 
-
 - The Curator owner requires the complete curation operation; optional full-quality/test requests do not waive it. [7]
-
 
 
 

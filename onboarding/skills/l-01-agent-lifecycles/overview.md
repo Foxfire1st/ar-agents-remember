@@ -329,9 +329,7 @@ Knowledge curation authors the obligation and its scoped judgment. The product s
 - The planned-row history form in the writer's input sections. [8]
 
 
-
 - The Reviewer's declaration check inspects `expectedKnowledgeEffects`. [9]
-
 
 
 

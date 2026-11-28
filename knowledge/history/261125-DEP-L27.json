@@ -1,0 +1,574 @@
+{
+  "closed": false,
+  "leaf": "261125-DEP-L27",
+  "rows": [
+    {
+      "disposition": "updated",
+      "id": "ROW-0V14R6",
+      "items": [
+        "sha256:58b8cd067204ebdb7d6d9bc2590d2663d8457e31b7c40318097650e8f2f17832"
+      ],
+      "reason": "Added the first-message token behavior and the 3,000-of-3,000 wire fact, naming the zero-headroom constraint.",
+      "sources": [
+        {
+          "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
+          "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/roles/reviewer.md"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-63Z0MN",
+          "revision": 4
+        },
+        {
+          "id": "INV-NNQR91",
+          "revision": 3
+        }
+      ],
+      "id": "ROW-2ZY3EP",
+      "items": [
+        "sha256:b4dfa7ecf96d730f9a2f2aa0cb139e4e33f371034d0dc889e118b27ffb8f54e9"
+      ],
+      "reason": "Reached by the stale INV-NNQR91 realizations; the family guarantee, member set and routes are unchanged, and both members keep their anchors.",
+      "revision": 8,
+      "subject": "FAM-GDXSJG"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
+            "content": "sha256:344d987d5663d294bfa57047ed5a4d7717c20762685cc30f65867ecf5d64236d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "before": {
+            "blob": "7893b835c74381f771be3538a2fe1aa5fceebad8",
+            "content": "sha256:748304b5926c3af0a979708ea0ba032d5a4de8621a72f28ebf75f927174154b1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "id": "RLZ-BKYWR9"
+        },
+        {
+          "after": {
+            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
+            "content": "sha256:5b4ab46746e88e55c7c1ec5b1303de212d3abfb87819e2aea4b394f6ef455d6e",
+            "locator": {
+              "end": 15,
+              "kind": "line_range",
+              "start": 8
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "before": {
+            "blob": "7893b835c74381f771be3538a2fe1aa5fceebad8",
+            "content": "sha256:3f52a4546303520f008bfeecfe63fd51d3a69684465130ee350b45f6d2460451",
+            "locator": {
+              "end": 15,
+              "kind": "line_range",
+              "start": 8
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "id": "RLZ-CG94JY"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-526ZP8",
+      "items": [
+        "sha256:7feaa4ad30d7b3209804dc53fe66d019525338ddfbb20e486fabfac5119114f9"
+      ],
+      "reason": "Both recorded Reviewer realizations were stale at the base; the packaged copy was re-anchored whole and the canonical assignment range at its current lines, with their meaning unchanged.",
+      "revision": 3,
+      "subject": "INV-NNQR91"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "8179bd0968205f3b3765ad84de910d83905c2ef2",
+            "content": "sha256:b8d4efe95c00084b3bb70250fe3248e15ef3a73f8e50b1ce08513f3b3c4628e3",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "before": {
+            "blob": "085ee6788de2ba564a5ef8a3cc1616604b47ef5c",
+            "content": "sha256:ad54436876770bff65993e1d9dc738b2bac52f554d2a98f6312f4fe6c8572401",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "id": "RLZ-9FX5WR"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-5H5HRK",
+      "items": [
+        "sha256:bf9c0586915e3133c8f2a46d935e54027f0362624811a5319d14b27d59806d03"
+      ],
+      "reason": "The current capsule budget record carries the renewed Reviewer capsule measurements; the rule's file realization was re-anchored at the candidate. It still tracks fresh measurements and token ceilings.",
+      "revision": 7,
+      "subject": "INV-Y6GVZ7"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-5NFM7M",
+      "items": [
+        "sha256:75b5117c615f9b43218d2694b98500e0afb6e260f4c8c2e4aacb13b617eda012"
+      ],
+      "reason": "Confirmed docs/roles.md on the L27 candidate: its role table and workflow text still stand on the Reviewer role, every recorded link resolves, and nothing contradicts the first-message token repair or the zero-headroom wire fact.",
+      "revision": 22,
+      "subject": "DPD-B540GW"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-722QYZ",
+      "items": [
+        "sha256:eaa84475644f8464896e95438ebbb086dc909d79ac5613d76ae4928804efc301"
+      ],
+      "reason": "Corrected the Reviewer capsule measurements from 621/465/374 to 622/466/375 words.",
+      "sources": [
+        {
+          "blob": "8179bd0968205f3b3765ad84de910d83905c2ef2",
+          "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-8361XJ",
+      "items": [
+        "sha256:728d86a658b28de3022ff069eb1c12cc1d5042aa96c17c8d81da3daf4c701641"
+      ],
+      "reason": "Reviewed against the renewed packaged copies: it names no sentence, version or measurement the change touches.",
+      "sources": [
+        {
+          "blob": "8179bd0968205f3b3765ad84de910d83905c2ef2",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+        },
+        {
+          "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/reviewer.md"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
+            "content": "sha256:ae423ef5ce24589e728f42b66130667ec40ca5e7a77bf293c4b408ad49958594",
+            "locator": {
+              "end": 21,
+              "kind": "line_range",
+              "start": 21
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "before": {
+            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
+            "content": "sha256:488d3d1f4270de0a85276c91e961e58f954871ae4c60327624e79e3a2a4d65e3",
+            "locator": {
+              "end": 21,
+              "kind": "line_range",
+              "start": 21
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "id": "RLZ-9FYETT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-8Q3MZS",
+      "items": [
+        "sha256:07bf3ec72cf9415b26cf1c8d628a378b23f7b7afee1315fd1d8c71fd62b68446"
+      ],
+      "reason": "The Reviewer capsule line 21 was reworded for the first-message token repair; the rule's realization at that line was re-anchored at the candidate without changing the rule.",
+      "revision": 1,
+      "subject": "INV-47NR7E"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-8THS8Q",
+      "items": [
+        "sha256:2b2efedfa672291acf3b2737816a28f74c2ccb40578f77176cc7d8278ee89845"
+      ],
+      "reason": "Only the reviewer reference anchor was refreshed mechanically; the overview prose still describes the review stage correctly.",
+      "sources": [
+        {
+          "blob": "8179bd0968205f3b3765ad84de910d83905c2ef2",
+          "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/overview"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-EZ8YNJ",
+      "items": [
+        "sha256:557ae7ebd58a150e646fc165dec8fbe4246389ea4e396776e520f42ded705695"
+      ],
+      "reason": "Reviewed against the repaired test: the overview names the test modules and lanes, not the pinned clause.",
+      "sources": [
+        {
+          "blob": "a456ec994dd25e75e0e3eae6bdb6568d454c800f",
+          "path": "mcp/tests/test_l84_unique_detail_pointers_actions.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "8179bd0968205f3b3765ad84de910d83905c2ef2",
+            "content": "sha256:b8d4efe95c00084b3bb70250fe3248e15ef3a73f8e50b1ce08513f3b3c4628e3",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "before": {
+            "blob": "085ee6788de2ba564a5ef8a3cc1616604b47ef5c",
+            "content": "sha256:ad54436876770bff65993e1d9dc738b2bac52f554d2a98f6312f4fe6c8572401",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "id": "RLZ-RHRQZQ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-HZT9NC",
+      "items": [
+        "sha256:4ac761e564c446023ae4d03bdb797989b0608694d6dbb2ba33d25ac26624912f"
+      ],
+      "reason": "The generated capsule budget registry was renewed for the Reviewer capsule word counts; the rule's file realization was re-anchored at the candidate. The measurements changed; the authored ceilings did not.",
+      "revision": 3,
+      "subject": "INV-4HZG3V"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "8179bd0968205f3b3765ad84de910d83905c2ef2",
+            "content": "sha256:b8d4efe95c00084b3bb70250fe3248e15ef3a73f8e50b1ce08513f3b3c4628e3",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "before": {
+            "blob": "085ee6788de2ba564a5ef8a3cc1616604b47ef5c",
+            "content": "sha256:ad54436876770bff65993e1d9dc738b2bac52f554d2a98f6312f4fe6c8572401",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "id": "RLZ-9J6CEC"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-NGVPW7",
+      "items": [
+        "sha256:954b081f950e79c315160369726d61e9b87f778ac76dd23134d89814b5cc2a6d"
+      ],
+      "reason": "The packaged capsule budget registry was renewed in step with its canonical source; the rule's file realization was re-anchored at the candidate. The one-entry-point obligation is unchanged.",
+      "revision": 1,
+      "subject": "INV-EHJV8E"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-Q8TAA8",
+      "items": [
+        "sha256:414343d592c3143960da0e270310ac2ee0e919a7b22ad8543dfb487d2fce5ab2",
+        "sha256:d2964c478542ce83e9cd74b25b082a4a4bc59991cdda82b44a061ebc39a0809a"
+      ],
+      "reason": "Recorded the r29 pin: the test carries the delivered reference/knowledge/use.md diagnose paragraph verbatim.",
+      "sources": [
+        {
+          "blob": "a456ec994dd25e75e0e3eae6bdb6568d454c800f",
+          "path": "mcp/tests/test_l84_unique_detail_pointers_actions.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_l84_unique_detail_pointers_actions.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
+            "content": "sha256:ae423ef5ce24589e728f42b66130667ec40ca5e7a77bf293c4b408ad49958594",
+            "locator": {
+              "end": 21,
+              "kind": "line_range",
+              "start": 21
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "before": {
+            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
+            "content": "sha256:488d3d1f4270de0a85276c91e961e58f954871ae4c60327624e79e3a2a4d65e3",
+            "locator": {
+              "end": 21,
+              "kind": "line_range",
+              "start": 21
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "id": "RLZ-J9YP1X"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-S62QVK",
+      "items": [
+        "sha256:33dae0340789395eda8e36493ac1a430f7a8db1beaf6ad5f5b4b93b64f6a5dd2"
+      ],
+      "reason": "The Reviewer capsule line 21 was reworded for the first-message token repair; the rule's realization at that line was re-anchored at the candidate without changing the rule.",
+      "revision": 1,
+      "subject": "INV-4BJMGY"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
+            "content": "sha256:ae423ef5ce24589e728f42b66130667ec40ca5e7a77bf293c4b408ad49958594",
+            "locator": {
+              "end": 21,
+              "kind": "line_range",
+              "start": 21
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "before": {
+            "blob": "7893b835c74381f771be3538a2fe1aa5fceebad8",
+            "content": "sha256:9e9a0cdabe68ffb2955f988e8eb7181b67aab60c03995816705e30a45a61fb66",
+            "locator": {
+              "end": 21,
+              "kind": "line_range",
+              "start": 21
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "id": "RLZ-SQ8RXD"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-TT5VJC",
+      "items": [
+        "sha256:3bb18f4de30c372b90186527058ce5d73e6420112b4acbd6f5efdc70e8d8f644"
+      ],
+      "reason": "The recorded Reviewer line was already stale at the base; the rule's realization was re-anchored at the candidate line that still carries the targeted-test limitation.",
+      "revision": 1,
+      "subject": "INV-5BPF6M"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-V2MAXG",
+      "items": [
+        "sha256:77445278cd0fccc5ff6473999f84492416be6c636369cf2002926a98e58742e5"
+      ],
+      "reason": "Only the reviewer references were refreshed mechanically; the role overview still describes the independent review correctly.",
+      "sources": [
+        {
+          "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
+          "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/roles/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
+            "content": "sha256:344d987d5663d294bfa57047ed5a4d7717c20762685cc30f65867ecf5d64236d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "before": {
+            "blob": "7893b835c74381f771be3538a2fe1aa5fceebad8",
+            "content": "sha256:748304b5926c3af0a979708ea0ba032d5a4de8621a72f28ebf75f927174154b1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "id": "RLZ-1MJ3JN"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-WPG7NB",
+      "items": [
+        "sha256:bf6fc10bb9f543ebac04a1afe1a38927131ad5f41bc6e88fe519d8c653a33e38"
+      ],
+      "reason": "The recorded whole-file realization was stale at the base; it was re-anchored at the candidate Reviewer capsule, which still carries the always-on action pointers.",
+      "revision": 1,
+      "subject": "INV-GWA6VR"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-5BPF6M",
+          "revision": 1
+        },
+        {
+          "id": "INV-8SBKWP",
+          "revision": 1
+        },
+        {
+          "id": "INV-KVQ91Z",
+          "revision": 1
+        },
+        {
+          "id": "INV-WEF33P",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-XJ9HHC",
+      "items": [
+        "sha256:c13b54ee7c700fdaaac1eb72af7532d8b1171043ff610428b71b854aa98ca456"
+      ],
+      "reason": "Reached by the stale INV-5BPF6M realization; the family guarantee, member set and routes are unchanged, and the other members keep their anchors.",
+      "revision": 1,
+      "subject": "FAM-CZZ8N4"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-47NR7E",
+          "revision": 1
+        },
+        {
+          "id": "INV-8F4C0F",
+          "revision": 1
+        },
+        {
+          "id": "INV-9Z6T69",
+          "revision": 1
+        },
+        {
+          "id": "INV-M36NT5",
+          "revision": 1
+        },
+        {
+          "id": "INV-T50898",
+          "revision": 1
+        },
+        {
+          "id": "INV-XXG2W0",
+          "revision": 2
+        },
+        {
+          "id": "INV-ZYKN6P",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-XQT87S",
+      "items": [
+        "sha256:e6763c4640c9e8257c7938aef9c1d9c8acddcdfc007b5a5f88523755ce57b0e3"
+      ],
+      "reason": "Reached by the moved INV-47NR7E realization; the family guarantee, member set and routes are unchanged, and every examined member keeps its anchor at the candidate.",
+      "revision": 2,
+      "subject": "FAM-0TR1G5"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
+            "content": "sha256:9f52ca3b36a1091631273e50c15afb031ec04cfca72243231111045aa897a3fe",
+            "locator": {
+              "end": 21,
+              "kind": "line_range",
+              "start": 15
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "before": {
+            "blob": "7893b835c74381f771be3538a2fe1aa5fceebad8",
+            "content": "sha256:222c8c6b50f664fa3ca0e661421f36c0b90387bc0f6638811b39ba7b4c2da639",
+            "locator": {
+              "end": 21,
+              "kind": "line_range",
+              "start": 15
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "id": "RLZ-PC6PG7"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-YFXQSJ",
+      "items": [
+        "sha256:97043e212a0036c87dd4b978f5418f030fddc7062358ca8fa498c78f74e868aa"
+      ],
+      "reason": "The recorded intake range was stale at the base; it was re-anchored at the candidate lines that still bind the task/requirement inputs and brief opening.",
+      "revision": 2,
+      "subject": "INV-K6Q2R4"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:6bd198429eb96f547521a97a70ec54176b310a79016a97c954299529d6cd54ef",
+      "record": "DEC-C804RJ",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-28T22:04:43+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L27",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "dfea94e1-0110-41c0-8d01-549f67ed7e0b",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:2d669ba7ba150e429e3cb59f9d745d15a1ee2981be954e673ae2b0c315fd3391",
+      "record": "DPD-B540GW",
+      "revision": 22,
+      "writer": {
+        "at": "2026-11-28T22:04:43+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L27",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "dfea94e1-0110-41c0-8d01-549f67ed7e0b",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    }
+  ]
+}
