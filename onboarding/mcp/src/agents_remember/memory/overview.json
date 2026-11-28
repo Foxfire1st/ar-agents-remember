@@ -1640,8 +1640,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3f98b8e6d698ba4d1ac8e4ba3a6850e6959016dc",
-            "content": "sha256:5e934e7c35e4b849bc5713c201ec85cee9227fc4aff9ce16b0331e69779ca539",
+            "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
+            "content": "sha256:fcc26d23b1b0352c27b45f779ad0e6991c3ef10bd741b126bad40097107df6be",
             "locator": {
               "kind": "symbol",
               "name": "KnowledgeIndexCache"
@@ -1657,7 +1657,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3f98b8e6d698ba4d1ac8e4ba3a6850e6959016dc",
+            "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
             "content": "sha256:574ff7370b00f611674304a60bd72a659b3f523ebe44b905022d72d4cd3b6b2e",
             "locator": {
               "kind": "symbol",
@@ -2651,7 +2651,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "17293208a581880a1492f64ecf8750ba44e9dde5",
+            "blob": "47a1a9e36de80a9b84f4ebffe208a2dfa355f0b0",
             "content": "sha256:5a39fd607817730e30faae344dce300b1a30944d19b87bb94c19998ed23d4f67",
             "locator": {
               "kind": "symbol",

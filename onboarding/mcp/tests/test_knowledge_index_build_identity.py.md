@@ -14,7 +14,7 @@ A second build rebuilds an index that an older reader left incomplete, while the
 
 Tree-only legacy files and build-qualified files cannot be reused as each other. An unknown build creates private files that support real knowledge reads, cannot be reused by another cache object, and participate in the common eviction.
 
-The concurrency cases check eight readers sharing one build with the real lock, a capability error or a timeout, and two processes sharing one result through the file lock. They cover shared failure and retry, ordinary lock errors, changed keys during capture, and eviction that prunes dead-builder files while active or ambiguous files stay.
+The concurrency cases check eight readers sharing one build with the real lock, a capability error or a timeout, and two processes sharing one result through the file lock. They cover shared failure and retry, ordinary lock errors, changed keys during capture, and eviction that prunes dead-builder files while active or ambiguous files stay. The per-destination cases overlap two cold destinations under their own `.build.lock` files, answer `misses_shared_index` without building, and keep only empty `.lock` files after a maximum-byte eviction.
 
 ## Relationships
 

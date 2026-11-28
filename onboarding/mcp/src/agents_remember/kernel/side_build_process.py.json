@@ -1,0 +1,108 @@
+{
+  "path": "mcp/src/agents_remember/kernel/side_build_process.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "de4266064c8cb17448af079e24a519c2b9da05af",
+        "content": "sha256:1d9eb7e8462ff03caf74c7703943cbf05c3e118ae20f10df3fa4efa107e89ed3",
+        "locator": {
+          "kind": "symbol",
+          "name": "stop_side_build_group"
+        }
+      },
+      "id": "RLZ-8VF0CT",
+      "invariant": "INV-8JNQJQ",
+      "origin": {
+        "handoffEntry": "E-coldpair",
+        "leaf": "261128-LRL-L1"
+      },
+      "rationale": "Ends the child's whole process group on cancellation, failure or the pair's answer, so no builder or Git child is left behind.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "de4266064c8cb17448af079e24a519c2b9da05af",
+        "content": "sha256:33cc9f4640c8ef44d62223781e36d84756e4447b817615e123489a6d0c385f24",
+        "locator": {
+          "kind": "symbol",
+          "name": "arm_side_build_child"
+        }
+      },
+      "id": "RLZ-8YQJEY",
+      "invariant": "INV-8JNQJQ",
+      "origin": {
+        "handoffEntry": "E-coldpair",
+        "leaf": "261128-LRL-L1"
+      },
+      "rationale": "Arms the child's parent-death and stop signals and gives it its own session and process group.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "The child's signal handlers end its whole process group.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "de4266064c8cb17448af079e24a519c2b9da05af",
+            "content": "sha256:aa4120474d78537ef5ed11ad225f5664bc3bf6a87f80a412653aa37330074ffe",
+            "locator": {
+              "kind": "symbol",
+              "name": "_end_group"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "The parent watcher ends the child when the dashboard dies where no parent-death signal exists.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "de4266064c8cb17448af079e24a519c2b9da05af",
+            "content": "sha256:a09cd3aaf88da086992e5e4e0d03b4ce0d35b253c9b3a4b93f8a67f92dc913a8",
+            "locator": {
+              "kind": "symbol",
+              "name": "_watch_parent"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "The child arms its process-group lifetime and refuses to outlive the dashboard.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "de4266064c8cb17448af079e24a519c2b9da05af",
+            "content": "sha256:33cc9f4640c8ef44d62223781e36d84756e4447b817615e123489a6d0c385f24",
+            "locator": {
+              "kind": "symbol",
+              "name": "arm_side_build_child"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "Stopping a child sends `SIGTERM`, waits a grace, then kills its group.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "de4266064c8cb17448af079e24a519c2b9da05af",
+            "content": "sha256:1d9eb7e8462ff03caf74c7703943cbf05c3e118ae20f10df3fa4efa107e89ed3",
+            "locator": {
+              "kind": "symbol",
+              "name": "stop_side_build_group"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

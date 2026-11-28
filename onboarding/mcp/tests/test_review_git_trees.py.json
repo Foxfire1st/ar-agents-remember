@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "1e4dbd157a0f001f0ab0521750b0dbeeaf8205a3",
+        "blob": "bc59d56291c845cc5c122fac9c2b06bde3b1b1a9",
         "content": "sha256:c46ac594a4329e1097044b65606fb3b3559556c5ae1bbc1f76db8091a621ed6a",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,24 @@
     },
     {
       "anchor": {
-        "blob": "1e4dbd157a0f001f0ab0521750b0dbeeaf8205a3",
+        "blob": "bc59d56291c845cc5c122fac9c2b06bde3b1b1a9",
+        "content": "sha256:100ada1b6d9e264504bbadbbead1e6ed8e77a6413d3a307ff615a2d785226946",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_cold_pair_is_built_in_two_children_and_answers_the_sequential_reply"
+        }
+      },
+      "facet": "A cold pair built by two children answers exactly the reply the sequential in-process open answered.",
+      "id": "PRF-G99764",
+      "invariant": "INV-8JNQJQ",
+      "origin": {
+        "handoffEntry": "E-coldpair",
+        "leaf": "261128-LRL-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "bc59d56291c845cc5c122fac9c2b06bde3b1b1a9",
         "content": "sha256:418793da544c952ec55ebe33f19550f57bc0372c318d60c00953d6fd1feb6274",
         "locator": {
           "kind": "symbol",
@@ -37,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "1e4dbd157a0f001f0ab0521750b0dbeeaf8205a3",
+        "blob": "bc59d56291c845cc5c122fac9c2b06bde3b1b1a9",
         "content": "sha256:8d0c3bf94324e95540acae43cf2fd358340c350ef3ecab6e551ef17bff2e4005",
         "locator": {
           "kind": "symbol",
@@ -54,7 +71,41 @@
     },
     {
       "anchor": {
-        "blob": "1e4dbd157a0f001f0ab0521750b0dbeeaf8205a3",
+        "blob": "bc59d56291c845cc5c122fac9c2b06bde3b1b1a9",
+        "content": "sha256:1050ca1e6849392012f00d239c87cbfc7ec129533a33a07eee433142218f4a86",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_an_unavailable_child_answer_is_that_sides_named_state"
+        }
+      },
+      "facet": "An index side the child cannot build reports its own unavailable-history while the other side's index still answers.",
+      "id": "PRF-J19SSJ",
+      "invariant": "INV-8JNQJQ",
+      "origin": {
+        "handoffEntry": "E-coldpair",
+        "leaf": "261128-LRL-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "bc59d56291c845cc5c122fac9c2b06bde3b1b1a9",
+        "content": "sha256:bd770fc80dae0352dc06a70f5e74264597a8c02c24da85a251cc4d7e0e53bcf3",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_two_side_open_re_raises_the_first_failure_in_side_order"
+        }
+      },
+      "facet": "Both failed sides raise the before side's failure first, in SIDES order, not the child completion order.",
+      "id": "PRF-T4WB3S",
+      "invariant": "INV-8JNQJQ",
+      "origin": {
+        "handoffEntry": "E-coldpair",
+        "leaf": "261128-LRL-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "bc59d56291c845cc5c122fac9c2b06bde3b1b1a9",
         "content": "sha256:79582a1947c85408de626e1c5eaa801a3e1a75433e409af9ee3f6185e5d25bdb",
         "locator": {
           "kind": "symbol",
@@ -71,7 +122,7 @@
     },
     {
       "anchor": {
-        "blob": "1e4dbd157a0f001f0ab0521750b0dbeeaf8205a3",
+        "blob": "bc59d56291c845cc5c122fac9c2b06bde3b1b1a9",
         "content": "sha256:79582a1947c85408de626e1c5eaa801a3e1a75433e409af9ee3f6185e5d25bdb",
         "locator": {
           "kind": "symbol",
@@ -94,12 +145,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1e4dbd157a0f001f0ab0521750b0dbeeaf8205a3",
+            "blob": "bc59d56291c845cc5c122fac9c2b06bde3b1b1a9",
             "content": "sha256:78a9c646105005cfb9892246faf5d806ec243646f67189737566ede35b1a5d69",
             "locator": {
-              "end": 249,
+              "end": 260,
               "kind": "line_range",
-              "start": 131
+              "start": 142
             }
           },
           "kind": "test"
@@ -111,12 +162,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1e4dbd157a0f001f0ab0521750b0dbeeaf8205a3",
+            "blob": "bc59d56291c845cc5c122fac9c2b06bde3b1b1a9",
             "content": "sha256:af115692d79aaa0dd6ae7c6837b5a5038b1eda88c399afaae03a83e82c2fb111",
             "locator": {
-              "end": 371,
+              "end": 382,
               "kind": "line_range",
-              "start": 255
+              "start": 266
             }
           },
           "kind": "test"
@@ -128,12 +179,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1e4dbd157a0f001f0ab0521750b0dbeeaf8205a3",
-            "content": "sha256:1913d002094341940720527bc853ed3273db46c79445d2a384eb132992afa8f1",
+            "blob": "bc59d56291c845cc5c122fac9c2b06bde3b1b1a9",
+            "content": "sha256:fb84d683353460a2ddccc836bab92da2361f100ccdc7fb8a05bce740ba57fd2e",
             "locator": {
-              "end": 506,
+              "end": 523,
               "kind": "line_range",
-              "start": 387
+              "start": 398
             }
           },
           "kind": "test"
@@ -145,12 +196,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1e4dbd157a0f001f0ab0521750b0dbeeaf8205a3",
+            "blob": "bc59d56291c845cc5c122fac9c2b06bde3b1b1a9",
             "content": "sha256:ec3af163e7fafd38cfa42b7b5a1d6b42f867ef5ccc3e19eb74aa36584035a3cf",
             "locator": {
-              "end": 708,
+              "end": 797,
               "kind": "line_range",
-              "start": 515
+              "start": 604
             }
           },
           "kind": "test"
@@ -162,12 +213,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1e4dbd157a0f001f0ab0521750b0dbeeaf8205a3",
+            "blob": "bc59d56291c845cc5c122fac9c2b06bde3b1b1a9",
             "content": "sha256:3b8dd08bc3b43392b39314adb98dc44320507c15923351edcafed23bcfa3562c",
             "locator": {
-              "end": 857,
+              "end": 946,
               "kind": "line_range",
-              "start": 714
+              "start": 803
             }
           },
           "kind": "test"
@@ -179,12 +230,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1e4dbd157a0f001f0ab0521750b0dbeeaf8205a3",
+            "blob": "bc59d56291c845cc5c122fac9c2b06bde3b1b1a9",
             "content": "sha256:b73d806ffb4522cb632238f4354a0d3e82a4c50c2ac1e716e5d08d7ebc3cc874",
             "locator": {
-              "end": 955,
+              "end": 1044,
               "kind": "line_range",
-              "start": 863
+              "start": 952
             }
           },
           "kind": "test"
@@ -196,12 +247,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1e4dbd157a0f001f0ab0521750b0dbeeaf8205a3",
+            "blob": "bc59d56291c845cc5c122fac9c2b06bde3b1b1a9",
             "content": "sha256:418793da544c952ec55ebe33f19550f57bc0372c318d60c00953d6fd1feb6274",
             "locator": {
-              "end": 1006,
+              "end": 1095,
               "kind": "line_range",
-              "start": 958
+              "start": 1047
             }
           },
           "kind": "test"
@@ -213,12 +264,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1e4dbd157a0f001f0ab0521750b0dbeeaf8205a3",
+            "blob": "bc59d56291c845cc5c122fac9c2b06bde3b1b1a9",
             "content": "sha256:e972df627731888ffd27dc3e702c6952279cff12db0935083277a343ad3f89fd",
             "locator": {
-              "end": 1075,
+              "end": 1164,
               "kind": "line_range",
-              "start": 1009
+              "start": 1098
             }
           },
           "kind": "test"
@@ -230,12 +281,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1e4dbd157a0f001f0ab0521750b0dbeeaf8205a3",
+            "blob": "bc59d56291c845cc5c122fac9c2b06bde3b1b1a9",
             "content": "sha256:41eb3170cf75016d1489bb4097fb4941e6351e00f83b7b2933818cfbea8a17d8",
             "locator": {
-              "end": 1193,
+              "end": 1282,
               "kind": "line_range",
-              "start": 1078
+              "start": 1167
             }
           },
           "kind": "test"

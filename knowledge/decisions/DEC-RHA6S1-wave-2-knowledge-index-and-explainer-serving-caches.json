@@ -55,8 +55,8 @@
       "alternative": 1,
       "relation": "reconsider_on",
       "target": {
-        "blob": "3f98b8e6d698ba4d1ac8e4ba3a6850e6959016dc",
-        "content": "sha256:5e934e7c35e4b849bc5713c201ec85cee9227fc4aff9ce16b0331e69779ca539",
+        "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
+        "content": "sha256:fcc26d23b1b0352c27b45f779ad0e6991c3ef10bd741b126bad40097107df6be",
         "locator": {
           "kind": "symbol",
           "name": "KnowledgeIndexCache"
@@ -73,19 +73,22 @@
     "leaf": "261125-DEP-L5",
     "task": "261125-DEP"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-decision/v1",
   "status": "active",
   "supersedes": [],
   "writer": {
-    "at": "2026-11-28T13:45:45+01:00",
+    "at": "2026-11-28T18:03:27+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261125-DEP-L5",
-    "model": "gemini-4-neon-high",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261128-LRL-L1",
+    "model": "deepseek:deepseek-flash",
     "role": "curator",
-    "seat": "1345d655-dba6-5cae-8bd2-12bc88257e85",
-    "task": "261125-DEP"
+    "seat": "51cd9b70-4b63-5580-9601-14b2ce17e331",
+    "task": "261128-LRL",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
   }
 }

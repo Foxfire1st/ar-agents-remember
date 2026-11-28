@@ -60,9 +60,13 @@ Both sides may share the existing index-cache owner, but cache construction rema
 
 ### Opening and reopening
 
-- `_open_side` opens a memory tree through `KnowledgeIndexCache.for_git_tree`. An index failure makes the
-  side `unavailable-history` with the reason; an available side carries the index state and its problems.
-  The before side is the converted base tree when the record has one.
+- `open_side_pair` (`application/review_side_open`) opens both memory sides. Each live side's outcome is
+  opened through `KnowledgeIndexCache.for_git_tree`; an index failure makes that side
+  `unavailable-history` with the reason, and an available side carries the index state and its problems.
+  A pair whose two shared indexes are both missing is built by two bounded child processes, one per live
+  side (`review_side_build`), and is assembled in `SIDES` order; a warm pair, a single missing side, a
+  predeclared unavailable side and a failed shared cache cost no child. The before side is the converted
+  base tree when the record has one.
 - `reopen_review_trees` picks the named or the latest record; a number the leaf did not record is refused.
   `reopened_trees` marks each memory tree that Git cannot produce as `unavailable-history`, derives
   a missing converted base again and compares its ID (`_before_state`), and reports both code trees as
