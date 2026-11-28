@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "9afa21f9a90536745291dd65898186efc8ee14b6",
+        "blob": "56c56e319f8c13a5ab4f72810645e3f27512169a",
         "content": "sha256:0e900cbac56698008fa166cc670908bf9ee525f0fed430c04221a15030cda7bf",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "9afa21f9a90536745291dd65898186efc8ee14b6",
+        "blob": "56c56e319f8c13a5ab4f72810645e3f27512169a",
         "content": "sha256:2abf9d4546b7a4abcf852a0e364d0b92f53f6813b9a74eb39782482cba9e2292",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "9afa21f9a90536745291dd65898186efc8ee14b6",
+        "blob": "56c56e319f8c13a5ab4f72810645e3f27512169a",
         "content": "sha256:2abf9d4546b7a4abcf852a0e364d0b92f53f6813b9a74eb39782482cba9e2292",
         "locator": {
           "kind": "symbol",
@@ -62,7 +62,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9afa21f9a90536745291dd65898186efc8ee14b6",
+            "blob": "56c56e319f8c13a5ab4f72810645e3f27512169a",
             "content": "sha256:0e900cbac56698008fa166cc670908bf9ee525f0fed430c04221a15030cda7bf",
             "locator": {
               "end": 346,
@@ -74,7 +74,7 @@
         },
         {
           "anchor": {
-            "blob": "9afa21f9a90536745291dd65898186efc8ee14b6",
+            "blob": "56c56e319f8c13a5ab4f72810645e3f27512169a",
             "content": "sha256:abd53b56df301564da99a6ecb80d1f03cfb18c686c1597147951310683291cd3",
             "locator": {
               "end": 85,
@@ -86,7 +86,7 @@
         },
         {
           "anchor": {
-            "blob": "9afa21f9a90536745291dd65898186efc8ee14b6",
+            "blob": "56c56e319f8c13a5ab4f72810645e3f27512169a",
             "content": "sha256:7dff536f0ef1b96ea21436fba17d9885cfa6a4abf8a2c94de1d3bad34de682c9",
             "locator": {
               "end": 183,
@@ -99,40 +99,37 @@
       ]
     },
     "2": {
-      "note": "The historical-registry guard rejects missing/orphan entries, a recorded size that differs from the measured one, any actual/stored/budget size over its supplied ceiling, a budget different from min(ceil(stored size_words*11/10), ceiling) unless a named approved limit applies, and actual size over budget. `capsule_ceiling` selects Architect 4631, Manager 4513, Curator 4100, Reviewer/Bootstrap 4000 and 3700 for other roles; its callers guard details at 2700 and the shared digest at 1474.",
+      "note": "The historical-registry guard rejects missing/orphan entries, a recorded size that differs from the measured one, any actual/stored/budget size over its supplied ceiling, a budget different from min(ceil(stored size_words*11/10), ceiling) unless a named approved limit applies, and actual size over budget. `capsule_ceiling` selects Architect 4631, Manager 4513, Curator 4100, Reviewer/Bootstrap 4000 and 3700 for other roles; `_assert_current_fixture_budgets` guards details at 2750 and the shared digest at 1474.",
       "targets": [
         {
           "anchor": {
-            "blob": "9afa21f9a90536745291dd65898186efc8ee14b6",
+            "blob": "56c56e319f8c13a5ab4f72810645e3f27512169a",
             "content": "sha256:369e341b62746b7c7072f8849d6ff40fb1b6155350b528851c6d7c483d620140",
             "locator": {
-              "end": 223,
-              "kind": "line_range",
-              "start": 191
+              "kind": "symbol",
+              "name": "_budget_findings"
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "9afa21f9a90536745291dd65898186efc8ee14b6",
+            "blob": "56c56e319f8c13a5ab4f72810645e3f27512169a",
             "content": "sha256:e94d57ebaaacf8349e480ede3a6abfa44e49dfa6a0805a3614af5b726123a8df",
             "locator": {
-              "end": 318,
-              "kind": "line_range",
-              "start": 305
+              "kind": "symbol",
+              "name": "capsule_ceiling"
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "9afa21f9a90536745291dd65898186efc8ee14b6",
-            "content": "sha256:9eab46a1fa3c09090a5036575cb9396dfb712e8f42fcba9d4b55396ea4850ea1",
+            "blob": "56c56e319f8c13a5ab4f72810645e3f27512169a",
+            "content": "sha256:4eb91a4c49ec6239f5b25fc92d320b820528fa242cd16660423d4383b6138b3f",
             "locator": {
-              "end": 498,
-              "kind": "line_range",
-              "start": 489
+              "kind": "symbol",
+              "name": "_assert_current_fixture_budgets"
             }
           },
           "kind": "test"
@@ -144,12 +141,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9afa21f9a90536745291dd65898186efc8ee14b6",
+            "blob": "56c56e319f8c13a5ab4f72810645e3f27512169a",
             "content": "sha256:2abf9d4546b7a4abcf852a0e364d0b92f53f6813b9a74eb39782482cba9e2292",
             "locator": {
-              "end": 486,
-              "kind": "line_range",
-              "start": 466
+              "kind": "symbol",
+              "name": "test_no_capsule_exceeds_its_recorded_budget"
             }
           },
           "kind": "test"
@@ -159,9 +155,8 @@
             "blob": "10ca20dcd2823cfe2b42bfb00ae948c88693ef13",
             "content": "sha256:8cd4193ea8d7a96e50b0e83efc204bdfa1ad03b084e670af07f4072d08f9c00a",
             "locator": {
-              "end": 154,
-              "kind": "line_range",
-              "start": 146
+              "kind": "symbol",
+              "name": "current_budget_findings"
             },
             "path": "mcp/test_support/agents_remember_test_support/testing/capsule_budget_d695.py"
           },
@@ -169,12 +164,11 @@
         },
         {
           "anchor": {
-            "blob": "9afa21f9a90536745291dd65898186efc8ee14b6",
-            "content": "sha256:308f92575be4c7d751ed5f92e80002bdfa072a13de7f664308ff5cdff0c29104",
+            "blob": "56c56e319f8c13a5ab4f72810645e3f27512169a",
+            "content": "sha256:b35b99b2caa1495058c47f65e0a8cb0b5d64d324529bbeec502643bf6727cb33",
             "locator": {
-              "end": 622,
-              "kind": "line_range",
-              "start": 502
+              "kind": "symbol",
+              "name": "test_budget_guard_rejects_growth_ceiling_and_unregistered_details"
             }
           },
           "kind": "test"
@@ -182,31 +176,30 @@
       ]
     },
     "4": {
-      "note": "While `capsule-budgets-current.json` retains historical word-ceiling fields (5500 Architect, 4600 Manager, 4537 Curator, 4200 Reviewer, 4000 Bootstrap, 3800 Orchestrator, 3742 other roles; 2500 step-detail; 2327 digest), `_current_area_findings` in `capsule_budget_d695.py` no longer enforces word ceilings and checks only registry completeness and exact renewed measurement freshness. These are source assertions/support behavior, not a fresh invocation, host result or AR acceptance.",
+      "note": "While `capsule-budgets-current.json` retains historical word-ceiling fields (5500 Architect, 4600 Manager, 4537 Curator, 4200 Reviewer, 4000 Bootstrap, 3800 Orchestrator, 3742 other roles; 2750 step-detail; 2327 digest), `_current_area_findings` in `capsule_budget_d695.py` no longer enforces word ceilings and checks only registry completeness and exact renewed measurement freshness. These are source assertions/support behavior, not a fresh invocation, host result or AR acceptance.\n\nAnchor: `current_step_ceiling_words`",
       "targets": [
-        {
-          "anchor": {
-            "blob": "8efd23ab752b593a35369a0b3a6f9b60db5968a0",
-            "content": "sha256:a498c38914da444ccf71ffa3fc2d0a4105c57881edcfec9ecd17bd9150c839ef",
-            "locator": {
-              "end": 6175,
-              "kind": "line_range",
-              "start": 6165
-            },
-            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
-          },
-          "kind": "code"
-        },
         {
           "anchor": {
             "blob": "10ca20dcd2823cfe2b42bfb00ae948c88693ef13",
             "content": "sha256:2d2dbc40b42e85784a1eca78117a32670bbc33b49aa4aba3f3ee8e3004322025",
             "locator": {
-              "end": 61,
-              "kind": "line_range",
-              "start": 45
+              "kind": "symbol",
+              "name": "_current_area_findings"
             },
             "path": "mcp/test_support/agents_remember_test_support/testing/capsule_budget_d695.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "085ee6788de2ba564a5ef8a3cc1616604b47ef5c",
+            "content": "sha256:5c97589759a835246b0fc68a54782ba30cb81d1caa7f0e4d7e3549d59ee8a0a8",
+            "locator": {
+              "end": 6177,
+              "kind": "line_range",
+              "start": 6165
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
           },
           "kind": "code"
         }
@@ -217,7 +210,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9afa21f9a90536745291dd65898186efc8ee14b6",
+            "blob": "56c56e319f8c13a5ab4f72810645e3f27512169a",
             "content": "sha256:e94d57ebaaacf8349e480ede3a6abfa44e49dfa6a0805a3614af5b726123a8df",
             "locator": {
               "kind": "symbol",
@@ -229,12 +222,12 @@
       ]
     },
     "6": {
-      "note": "The current record's capsule, step-detail and digest ceilings.",
+      "note": "The current record's capsule, step-detail and digest ceilings.\n\nAnchor: `current_step_ceiling_words`",
       "targets": [
         {
           "anchor": {
-            "blob": "8efd23ab752b593a35369a0b3a6f9b60db5968a0",
-            "content": "sha256:a498c38914da444ccf71ffa3fc2d0a4105c57881edcfec9ecd17bd9150c839ef",
+            "blob": "085ee6788de2ba564a5ef8a3cc1616604b47ef5c",
+            "content": "sha256:2ddf39d46989403ce3ff317178ce3f56524c6befd68f53472fe692609e177404",
             "locator": {
               "end": 6175,
               "kind": "line_range",
@@ -251,7 +244,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9afa21f9a90536745291dd65898186efc8ee14b6",
+            "blob": "56c56e319f8c13a5ab4f72810645e3f27512169a",
             "content": "sha256:f76fee3743fd30c4087e3a61ac627c50216ddb3f658dcf108751b310ed0e55a6",
             "locator": {
               "kind": "symbol",

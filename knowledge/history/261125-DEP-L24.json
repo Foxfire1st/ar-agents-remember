@@ -1,0 +1,266 @@
+{
+  "closed": true,
+  "leaf": "261125-DEP-L24",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-11-28T17:39:13+01:00",
+      "by": "agent",
+      "effort": "unknown",
+      "harness": "hermes",
+      "leaf": "261125-DEP-L24",
+      "model": "deepseek:deepseek-flash",
+      "role": "curator",
+      "seat": "a7ae6a09-4ddc-4fd5-9bee-b73319279765",
+      "task": "261125-DEP",
+      "unknown": {
+        "effort": "the launch receipt does not hold the effort"
+      }
+    },
+    "reviewer": {
+      "at": "2026-11-28T17:39:13+01:00",
+      "by": "agent",
+      "effort": "unknown",
+      "harness": "hermes",
+      "leaf": "261125-DEP-L24",
+      "model": "deepseek:deepseek-flash",
+      "role": "reviewer",
+      "seat": "241c0ea6-070d-49f6-867e-6cb1532c9def",
+      "task": "261125-DEP",
+      "unknown": {
+        "effort": "the launch receipt does not hold the effort"
+      }
+    },
+    "round": 2,
+    "tree": "2c6b0bdc3fd6072083ee4f5a6bbcaa0a78c4153f",
+    "verdictRef": "notes/reports/reviewer/241c0ea6-070d-49f6-867e-6cb1532c9def/memory-round-2/261125-DEP-L24-memory-round-2-verdict.md"
+  },
+  "rows": [
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "085ee6788de2ba564a5ef8a3cc1616604b47ef5c",
+            "content": "sha256:ad54436876770bff65993e1d9dc738b2bac52f554d2a98f6312f4fe6c8572401",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "before": {
+            "blob": "0b4b1c3fb40899b61c92c9f49ae2aa0f719f97cf",
+            "content": "sha256:6cc33ab00859e2e907ba7a5f362bf3ee0b4b38495b055e90e4fc9ca1c24de212",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "id": "RLZ-9J6CEC"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-1FDJTR",
+      "items": [
+        "sha256:1272c4a297b8e916721c12bb9898422327055925101768d682342e7fbdac0215"
+      ],
+      "reason": "The propagation-persistence realization RLZ-9J6CEC on the declared package copy was re-anchored at the candidate tree: the package copy stays byte-for-byte equal to the canonical record, whose current_step_ceiling_words is now 2750. The rule's meaning and its other entries are unchanged.",
+      "revision": 1,
+      "subject": "INV-EHJV8E"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-2BRSCG",
+      "items": [],
+      "reason": "The card was brought up to date with the candidate after the memory review: each claim now names its layer. The frozen predecessor record keeps its 2,700-word step ceiling and applies it to its 28 declared details and four linked templates; the live record's 2,750-word step field is authored and informational, and the live d695 layer applies no word ceiling. The earlier 2,500 cap and the 2,501-fails example described the wrong layer and are gone.",
+      "sources": [
+        {
+          "blob": "14830055d375ea1bd7f6a89c2aefd1f506e4d142",
+          "path": "mcp/tests/test_role_capsule_budgets_d694.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_role_capsule_budgets_d694.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-4BDTSB",
+      "items": [
+        "sha256:5cad2725f0a17a2e2ec84e01859de3ede2b8d471e03906127ceadd9f5bffc646"
+      ],
+      "reason": "The hunk changes only the ceiling argument of the stale-measurement assertion in test_changed_source_inside_budget_requires_a_fresh_measurement (2700 to 2750); the staleness finding and its expected command remain the same obligation already recorded for the current budget guard.",
+      "subject": "hunk:sha256:5cad2725f0a17a2e2ec84e01859de3ede2b8d471e03906127ceadd9f5bffc646"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-6S2PS7",
+      "items": [
+        "sha256:8eff394a412c35b5761203d91f01c5f1502792fd6fae6b0dc1631c36e65ddfce"
+      ],
+      "reason": "Reviewed against the candidate: the tests overview carries no step-detail ceiling value and makes no claim about the changed budget literals; its Markdown and sidecar references are unchanged.",
+      "sources": [
+        {
+          "blob": "56c56e319f8c13a5ab4f72810645e3f27512169a",
+          "path": "mcp/tests/test_role_capsule_budgets.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ANMC4Y",
+      "items": [
+        "sha256:80763916d404de5a4bf9e30eb5032660e20ecd3fa032cc7533b519bc9707b6c0"
+      ],
+      "reason": "The hunk changes only the ceiling literal in test_changed_source_inside_budget_requires_a_fresh_measurement (2700 to 2750) inside min(ceil(size * 11 / 10), ceiling); the synthetic budgets and the fresh-measurement obligation the test exercises are unchanged.",
+      "subject": "hunk:sha256:80763916d404de5a4bf9e30eb5032660e20ecd3fa032cc7533b519bc9707b6c0"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-B0K4PH",
+      "items": [
+        "sha256:41ca1f45b4543a9c3323d140ed2d2d4a9880d30087fb0ded29dea51e92e908ac"
+      ],
+      "reason": "Reviewed against the candidate: the mcp area account states no step-detail ceiling value and makes no claim this change affects; its Markdown and sidecar references are unchanged.",
+      "sources": [
+        {
+          "blob": "085ee6788de2ba564a5ef8a3cc1616604b47ef5c",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "085ee6788de2ba564a5ef8a3cc1616604b47ef5c",
+            "content": "sha256:ad54436876770bff65993e1d9dc738b2bac52f554d2a98f6312f4fe6c8572401",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "before": {
+            "blob": "8efd23ab752b593a35369a0b3a6f9b60db5968a0",
+            "content": "sha256:9b4bd10acb21d3150d3ffdbf277c975c4d530cefe966e2a57b355427d776e3ad",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "id": "RLZ-9FX5WR"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-DE8PPW",
+      "items": [
+        "sha256:6f2ebaec2509239b5e18978bb79e909cf465d1d2bf773ada1d7a26af7fdc1d9a"
+      ],
+      "reason": "The whole-file realization RLZ-9FX5WR on skills/l-01-agent-lifecycles/capsule-budgets-current.json was re-anchored at the candidate tree after the record's current_step_ceiling_words rose from 2500 to 2750 (DEP-R23@v1). The invariant's statement, conditions and exclusions are unchanged: word counts stay informational, and the current guard still checks freshness, population and the authored compiled-capsule token ceilings.",
+      "revision": 7,
+      "subject": "INV-Y6GVZ7"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-DHXAG5",
+      "items": [
+        "sha256:2b2efedfa672291acf3b2737816a28f74c2ccb40578f77176cc7d8278ee89845"
+      ],
+      "reason": "Reviewed against the candidate: the skills overview describes the record's authored-ceiling and renewal structure without naming the step-detail value; its Markdown and sidecar references are unchanged.",
+      "sources": [
+        {
+          "blob": "085ee6788de2ba564a5ef8a3cc1616604b47ef5c",
+          "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-DSGNKE",
+      "items": [
+        "sha256:720b89de3ff7fad043104ff6c86c68710f0c1b1577497a7ea63e5c47e0f6cb22"
+      ],
+      "reason": "The hunk changes only the ceiling argument of the first _budget_findings assertion in test_changed_source_inside_budget_requires_a_fresh_measurement (2700 to 2750), matching the rebuilt synthetic budgets; it carries no invariant of its own.",
+      "subject": "hunk:sha256:720b89de3ff7fad043104ff6c86c68710f0c1b1577497a7ea63e5c47e0f6cb22"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-EQR3C2",
+      "items": [
+        "sha256:eaa84475644f8464896e95438ebbb086dc909d79ac5613d76ae4928804efc301"
+      ],
+      "reason": "The card's authored-ceilings sentence now states the candidate record's 2750-word detail ceiling, and the stale reference anchor on the record's authored-ceiling block was re-authored at the candidate tree.",
+      "sources": [
+        {
+          "blob": "085ee6788de2ba564a5ef8a3cc1616604b47ef5c",
+          "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-EYQ7QZ",
+      "items": [
+        "sha256:a810c2f0a1573fc9db596a2185edcf5ed8ea8021df07928e4901aaeac652c6ab"
+      ],
+      "reason": "The hunk moves the synthetic over-ceiling control to 2751 words and 3027 budget words so it stays exactly one word above the 2750 ceiling and above the eleven-tenths formula's value; the control's meaning, the surrounding capsule and missing-detail controls, and the file's recorded realizations are unchanged.",
+      "subject": "hunk:sha256:a810c2f0a1573fc9db596a2185edcf5ed8ea8021df07928e4901aaeac652c6ab"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "085ee6788de2ba564a5ef8a3cc1616604b47ef5c",
+            "content": "sha256:ad54436876770bff65993e1d9dc738b2bac52f554d2a98f6312f4fe6c8572401",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "before": {
+            "blob": "8efd23ab752b593a35369a0b3a6f9b60db5968a0",
+            "content": "sha256:9b4bd10acb21d3150d3ffdbf277c975c4d530cefe966e2a57b355427d776e3ad",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "id": "RLZ-RHRQZQ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-P10Z6S",
+      "items": [
+        "sha256:6dad42546ed6c9e090a3ac855c32af15ea3f406ce58bc459b7f6c32957f962ff"
+      ],
+      "reason": "The whole-file primary-authority realization RLZ-RHRQZQ on skills/l-01-agent-lifecycles/capsule-budgets-current.json was re-anchored at the candidate tree after the record's step-detail ceiling value changed to 2750. The rule still holds: renewal regenerates measurements and source identities without changing authored ceilings, and this ceiling change is the requirement packet's authored decision, not a renewal side effect.",
+      "revision": 3,
+      "subject": "INV-4HZG3V"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-RZTFQZ",
+      "items": [
+        "sha256:00e5584867d4cd5b0f3e5df619dd80d3ae41678d4210cec0dbe5f6a10009658c"
+      ],
+      "reason": "The card's present-tense ceiling claims were renewed to the candidate's 2750-word step-detail ceiling: two prose sentences and the evidence notes for references 2 and 4 now state 2750, the 2700 historical-registry figure stays where it belongs, and the stale test-file and record reference anchors were re-authored at the candidate tree.",
+      "sources": [
+        {
+          "blob": "56c56e319f8c13a5ab4f72810645e3f27512169a",
+          "path": "mcp/tests/test_role_capsule_budgets.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_role_capsule_budgets.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-W6EMZK",
+      "items": [
+        "sha256:2a9389b29965bc472d640344d3389cdda9c3f4c5e77fc69f93d976846e966c33"
+      ],
+      "reason": "The hunk changes only the ceiling literal passed to _budget_findings for the live declared-detail measurement in _assert_current_fixture_budgets (2700 to 2750); the guard's rules, its frozen capsule-budgets.json values, the digest guard at 1474 and the handover projection checks are unchanged, so the edit adds no invariant and weakens none.",
+      "subject": "hunk:sha256:2a9389b29965bc472d640344d3389cdda9c3f4c5e77fc69f93d976846e966c33"
+    }
+  ],
+  "schema": "ar-history/v1"
+}
