@@ -1,6 +1,39 @@
 {
-  "closed": false,
+  "closed": true,
   "leaf": "261125-DEP-L26",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-11-28T22:26:45+01:00",
+      "by": "agent",
+      "effort": "unknown",
+      "harness": "hermes",
+      "leaf": "261125-DEP-L26",
+      "model": "deepseek:deepseek-flash",
+      "role": "curator",
+      "seat": "0a304934-ed1d-433f-86f9-8b7ba86a5e6b",
+      "task": "261125-DEP",
+      "unknown": {
+        "effort": "the launch receipt does not hold the effort"
+      }
+    },
+    "reviewer": {
+      "at": "2026-11-28T22:26:45+01:00",
+      "by": "agent",
+      "effort": "unknown",
+      "harness": "hermes",
+      "leaf": "261125-DEP-L26",
+      "model": "deepseek:deepseek-flash",
+      "role": "reviewer",
+      "seat": "ef59a913-4de4-462f-bb77-815ff6df7354",
+      "task": "261125-DEP",
+      "unknown": {
+        "effort": "the launch receipt does not hold the effort"
+      }
+    },
+    "round": 1,
+    "tree": "5d7867496f77c2c38dda380107a64ae04fe28fc6",
+    "verdictRef": "notes/reports/reviewer/ef59a913-4de4-462f-bb77-815ff6df7354/261125-DEP-L26-memory-delta-verdict.md"
+  },
   "rows": [
     {
       "disposition": "updated",
