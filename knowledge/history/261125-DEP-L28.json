@@ -3,11 +3,12 @@
   "leaf": "261125-DEP-L28",
   "rows": [
     {
-      "disposition": "changed",
-      "effect": "clarify",
+      "disposition": "no_impact",
       "id": "ROW-06A3FD",
-      "items": [],
-      "reason": "Audited CONTRIBUTING.md whole at this leaf's candidate: the pyproject.toml settings summary, pytest commands, budgets, hook checks and certification procedure remain accurate with the ctrace coverage core and the jsdom storage restore; the whole-file pyproject.toml link was re-recorded at the new bytes.",
+      "items": [
+        "sha256:e6dcc291c507c97bc3e99eb05fc573f3ec148f7aa20e807651aba69468fc717f"
+      ],
+      "reason": "Re-confirmed CONTRIBUTING.md whole at the merged candidate (code tree 7b7b5c41, commit 1b5eaf903, uncommitted): its statements remain accurate with the ctrace coverage core, the jsdom Storage restore and the renewed certification-profile digests; the record's shared revision stays 37 while its confirmation and links were re-resolved at the merged tree.",
       "revision": 37,
       "subject": "DPD-78737N"
     },
