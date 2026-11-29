@@ -7,21 +7,6 @@
     "task": "261128-LRL-L1",
     "uncommitted": true
   },
-  "deferrals": [
-    {
-      "condition": {
-        "file": "docs/reference/knowledge-system.md",
-        "note": "Update docs/reference/knowledge-system.md line 31 (clause_title ~80 chars) and lines 419-421, 513-519 (post-landing brief refresh and agents-remember memory-briefs CLI)."
-      },
-      "createdAt": "2026-11-28T17:03:29.369079Z",
-      "createdByLeaf": "261128-LRL-L1",
-      "fileBlob": "7111f2f06ee9737420e2f2ad4e2b5ca711e6e665",
-      "id": "DFR-ETHC08",
-      "owner": "261112-KNO",
-      "passage": "docs/reference/knowledge-system.md line 31 (first six words fallback) and lines 419-421, 513-519 (omitting post-landing brief refresh and agents-remember memory-briefs CLI)",
-      "reason": "Re-deferred onto the LRL-R01@v1 blob of docs/reference/knowledge-system.md: the leaf changed only the Derived index and reads paragraph, not the clause_title fallback or the memory-briefs CLI passages this deferral names."
-    }
-  ],
   "document": "docs/reference/knowledge-system.md",
   "id": "DPD-TXRND9",
   "origin": {
@@ -32,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 16,
+  "revision": 17,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -447,14 +432,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-28T18:03:27+01:00",
+    "at": "2026-11-29T01:24:53+01:00",
     "by": "agent",
     "effort": "unknown",
     "harness": "hermes",
     "leaf": "261128-LRL-L1",
     "model": "deepseek:deepseek-flash",
     "role": "curator",
-    "seat": "51cd9b70-4b63-5580-9601-14b2ce17e331",
+    "seat": "3632dc29-1ea3-40d8-9bb0-d1a789267105",
     "task": "261128-LRL",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"
