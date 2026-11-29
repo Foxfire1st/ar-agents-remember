@@ -278,12 +278,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1e4dbd157a0f001f0ab0521750b0dbeeaf8205a3",
+            "blob": "41911077c6f409a4cc5ab79aedb34afab5a94b47",
             "content": "sha256:da43045d0b1e72acc74de3ca0150969c73f024f32310b27a3b7e5053f638b369",
             "locator": {
-              "end": 1193,
+              "end": 1436,
               "kind": "line_range",
-              "start": 1128
+              "start": 1371
             },
             "path": "mcp/tests/test_review_git_trees.py"
           },

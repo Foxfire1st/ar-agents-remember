@@ -34,7 +34,7 @@
         }
       ]
     },
-    "11": {
+    "13": {
       "note": "The shipped profile's selector configuration digest equals the ownership authority's computed digest.\n\nAnchor: `test_shipped_profile_selector_digest_matches_its_ownership_authority`",
       "targets": [
         {
@@ -49,7 +49,7 @@
         }
       ]
     },
-    "12": {
+    "14": {
       "note": "The targeted selection omits full-tree layering while the full selection keeps it in Gate 1.\n\nAnchor: `test_targeted_selection_omits_full_tree_layering_but_full_keeps_it`",
       "targets": [
         {

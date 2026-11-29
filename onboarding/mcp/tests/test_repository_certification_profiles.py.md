@@ -60,8 +60,8 @@ to removed methods are superseded by this current inventory.
 - Selector result refuses unreasoned output and targeted full expansion [8]
 - Invalid graphs refuse before plan compilation [10]
 
-- The shipped profile's selector configuration digest equals the ownership authority's computed digest. [11]
-- The targeted selection omits full-tree layering while the full selection keeps it in Gate 1. [12]
+- The shipped profile's selector configuration digest equals the ownership authority's computed digest. [13]
+- The targeted selection omits full-tree layering while the full selection keeps it in Gate 1. [14]
 
 
 ### Cross-Repo References

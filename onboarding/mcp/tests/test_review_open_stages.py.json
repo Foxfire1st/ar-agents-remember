@@ -1,0 +1,483 @@
+{
+  "path": "mcp/tests/test_review_open_stages.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "7bf2be51aa4bf651c5320775c0142eeadb9324b6",
+        "content": "sha256:fd26624b17c76b2fc0251818df89d86cfd3cf3e328f02e58d47e752d28486e6e",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_read_still_running_keeps_its_later_rows_after_the_marked_last_read_ends"
+        }
+      },
+      "facet": "guarded_by_test",
+      "id": "PRF-253BKV",
+      "invariant": "INV-1VRJ6K",
+      "origin": {
+        "handoffEntry": "E-stages",
+        "leaf": "261128-LRL-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7bf2be51aa4bf651c5320775c0142eeadb9324b6",
+        "content": "sha256:55637ca5e2b6b998cb99f553d3aad1f2bc22dd5304889027de025f43444d712f",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_warm_side_reports_a_hit_and_no_build_span"
+        }
+      },
+      "facet": "guarded_by_test",
+      "id": "PRF-45RN8Y",
+      "invariant": "INV-1VRJ6K",
+      "origin": {
+        "handoffEntry": "E-stages",
+        "leaf": "261128-LRL-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7bf2be51aa4bf651c5320775c0142eeadb9324b6",
+        "content": "sha256:b857b75bd31483d91a32d68a5b6e832ca9a54723a06d8115885a01d9519586bc",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_read_of_another_surface_names_no_stage_table"
+        }
+      },
+      "facet": "A read of another surface records no table.",
+      "id": "PRF-4PNXQC",
+      "invariant": "INV-M257CN",
+      "origin": {
+        "handoffEntry": "E-lrlr03-7",
+        "leaf": "261128-LRL-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7bf2be51aa4bf651c5320775c0142eeadb9324b6",
+        "content": "sha256:859bddc0b303fd8e9c6ebbd72c382617bfdaaebf54ed3ec696a1da8b7dccf600",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_read_without_an_open_id_records_its_own_table"
+        }
+      },
+      "facet": "guarded_by_test",
+      "id": "PRF-5VVAPJ",
+      "invariant": "INV-1VRJ6K",
+      "origin": {
+        "handoffEntry": "E-stages",
+        "leaf": "261128-LRL-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7bf2be51aa4bf651c5320775c0142eeadb9324b6",
+        "content": "sha256:76deb67ebc1c17a84ef2f5e121d861d0fe25de341c193659c512aec935ef062c",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_one_tables_rows_are_bounded_and_the_excess_is_counted"
+        }
+      },
+      "facet": "guarded_by_test",
+      "id": "PRF-6Q1AVD",
+      "invariant": "INV-1VRJ6K",
+      "origin": {
+        "handoffEntry": "E-stages",
+        "leaf": "261128-LRL-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7bf2be51aa4bf651c5320775c0142eeadb9324b6",
+        "content": "sha256:caaa5d093340f605f8fae73628f022ba995e280b9ce4e4bfeb1a5dd48c79d3ab",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_stages_route_is_read_only_and_changes_nothing"
+        }
+      },
+      "facet": "guarded_by_test",
+      "id": "PRF-7MXNFY",
+      "invariant": "INV-1VRJ6K",
+      "origin": {
+        "handoffEntry": "E-stages",
+        "leaf": "261128-LRL-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7bf2be51aa4bf651c5320775c0142eeadb9324b6",
+        "content": "sha256:e5b12c827a8457195a71939dc0f0d9f96339323f50bddc5a0ca6e3d3a6b023cd",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_registry_keeps_the_last_opens_and_evicts_the_oldest"
+        }
+      },
+      "facet": "The registry evicts the oldest open beyond its bound and closes it.",
+      "id": "PRF-7SJ4XA",
+      "invariant": "INV-3S4ZSR",
+      "origin": {
+        "handoffEntry": "E-lrlr03-2",
+        "leaf": "261128-LRL-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7bf2be51aa4bf651c5320775c0142eeadb9324b6",
+        "content": "sha256:e5b12c827a8457195a71939dc0f0d9f96339323f50bddc5a0ca6e3d3a6b023cd",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_registry_keeps_the_last_opens_and_evicts_the_oldest"
+        }
+      },
+      "facet": "guarded_by_test",
+      "id": "PRF-CYRSJ4",
+      "invariant": "INV-1VRJ6K",
+      "origin": {
+        "handoffEntry": "E-stages",
+        "leaf": "261128-LRL-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7bf2be51aa4bf651c5320775c0142eeadb9324b6",
+        "content": "sha256:a4184f6a70efb645e543d0dbf9afb6b48546ec93cd302c482e304dac37d937ec",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_stages_route_lists_the_recent_opens_and_one_open"
+        }
+      },
+      "facet": "The route answers one open and the recent list.",
+      "id": "PRF-JX1DP9",
+      "invariant": "INV-1K90VW",
+      "origin": {
+        "handoffEntry": "E-lrlr03-3",
+        "leaf": "261128-LRL-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7bf2be51aa4bf651c5320775c0142eeadb9324b6",
+        "content": "sha256:76deb67ebc1c17a84ef2f5e121d861d0fe25de341c193659c512aec935ef062c",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_one_tables_rows_are_bounded_and_the_excess_is_counted"
+        }
+      },
+      "facet": "One table keeps its row bound and counts the excess.",
+      "id": "PRF-M48JSE",
+      "invariant": "INV-3S4ZSR",
+      "origin": {
+        "handoffEntry": "E-lrlr03-2",
+        "leaf": "261128-LRL-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7bf2be51aa4bf651c5320775c0142eeadb9324b6",
+        "content": "sha256:859bddc0b303fd8e9c6ebbd72c382617bfdaaebf54ed3ec696a1da8b7dccf600",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_read_without_an_open_id_records_its_own_table"
+        }
+      },
+      "facet": "A read without an open id records and closes its own table.",
+      "id": "PRF-NV7CTM",
+      "invariant": "INV-M257CN",
+      "origin": {
+        "handoffEntry": "E-lrlr03-7",
+        "leaf": "261128-LRL-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7bf2be51aa4bf651c5320775c0142eeadb9324b6",
+        "content": "sha256:55637ca5e2b6b998cb99f553d3aad1f2bc22dd5304889027de025f43444d712f",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_warm_side_reports_a_hit_and_no_build_span"
+        }
+      },
+      "facet": "A warm side reports a hit with no span.",
+      "id": "PRF-SF3DCA",
+      "invariant": "INV-Y3FDN6",
+      "origin": {
+        "handoffEntry": "E-lrlr03-6",
+        "leaf": "261128-LRL-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7bf2be51aa4bf651c5320775c0142eeadb9324b6",
+        "content": "sha256:caaa5d093340f605f8fae73628f022ba995e280b9ce4e4bfeb1a5dd48c79d3ab",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_stages_route_is_read_only_and_changes_nothing"
+        }
+      },
+      "facet": "A stages read changes no table.",
+      "id": "PRF-SFXCDR",
+      "invariant": "INV-1K90VW",
+      "origin": {
+        "handoffEntry": "E-lrlr03-3",
+        "leaf": "261128-LRL-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7bf2be51aa4bf651c5320775c0142eeadb9324b6",
+        "content": "sha256:fd26624b17c76b2fc0251818df89d86cfd3cf3e328f02e58d47e752d28486e6e",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_read_still_running_keeps_its_later_rows_after_the_marked_last_read_ends"
+        }
+      },
+      "facet": "One log line is written when the last active read finishes, after the marked-last read ended.",
+      "id": "PRF-TJCN7D",
+      "invariant": "INV-GESG7R",
+      "origin": {
+        "handoffEntry": "E-lrlr03-4",
+        "leaf": "261128-LRL-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7bf2be51aa4bf651c5320775c0142eeadb9324b6",
+        "content": "sha256:7630145383874190d92d8021cb7c44e49b96339b63d398ecf90b2e68fe8456a1",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_two_child_spans_report_their_offsets_and_overlap"
+        }
+      },
+      "facet": "Two side spans report their start offsets, seconds and overlap.",
+      "id": "PRF-VSBF25",
+      "invariant": "INV-EYDVZP",
+      "origin": {
+        "handoffEntry": "E-lrlr03-1",
+        "leaf": "261128-LRL-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7bf2be51aa4bf651c5320775c0142eeadb9324b6",
+        "content": "sha256:a4184f6a70efb645e543d0dbf9afb6b48546ec93cd302c482e304dac37d937ec",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_stages_route_lists_the_recent_opens_and_one_open"
+        }
+      },
+      "facet": "guarded_by_test",
+      "id": "PRF-XQ1WNA",
+      "invariant": "INV-1VRJ6K",
+      "origin": {
+        "handoffEntry": "E-stages",
+        "leaf": "261128-LRL-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7bf2be51aa4bf651c5320775c0142eeadb9324b6",
+        "content": "sha256:e4d1cdc3d8c39a0746948215d5151ac4483946e0e9f2bcc1452bbb6fdc43ff27",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_table_reports_each_stage_with_its_offset_and_its_total"
+        }
+      },
+      "facet": "The table reports each stage with its offset and duration and the total.",
+      "id": "PRF-XXR90G",
+      "invariant": "INV-EYDVZP",
+      "origin": {
+        "handoffEntry": "E-lrlr03-1",
+        "leaf": "261128-LRL-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7bf2be51aa4bf651c5320775c0142eeadb9324b6",
+        "content": "sha256:7630145383874190d92d8021cb7c44e49b96339b63d398ecf90b2e68fe8456a1",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_two_child_spans_report_their_offsets_and_overlap"
+        }
+      },
+      "facet": "guarded_by_test",
+      "id": "PRF-Z440ZK",
+      "invariant": "INV-1VRJ6K",
+      "origin": {
+        "handoffEntry": "E-stages",
+        "leaf": "261128-LRL-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7bf2be51aa4bf651c5320775c0142eeadb9324b6",
+        "content": "sha256:e4d1cdc3d8c39a0746948215d5151ac4483946e0e9f2bcc1452bbb6fdc43ff27",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_table_reports_each_stage_with_its_offset_and_its_total"
+        }
+      },
+      "facet": "guarded_by_test",
+      "id": "PRF-ZSXAA4",
+      "invariant": "INV-1VRJ6K",
+      "origin": {
+        "handoffEntry": "E-stages",
+        "leaf": "261128-LRL-L3"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "The registry keeps the declared bound, evicts the oldest and writes one close line; a table keeps its row bound with the excess counted.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7bf2be51aa4bf651c5320775c0142eeadb9324b6",
+            "content": "sha256:e5b12c827a8457195a71939dc0f0d9f96339323f50bddc5a0ca6e3d3a6b023cd",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_registry_keeps_the_last_opens_and_evicts_the_oldest"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "7bf2be51aa4bf651c5320775c0142eeadb9324b6",
+            "content": "sha256:76deb67ebc1c17a84ef2f5e121d861d0fe25de341c193659c512aec935ef062c",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_one_tables_rows_are_bounded_and_the_excess_is_counted"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "A table reports each stage's offset and duration, the tree ids and the total, and both child spans report their offsets and overlap.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7bf2be51aa4bf651c5320775c0142eeadb9324b6",
+            "content": "sha256:e4d1cdc3d8c39a0746948215d5151ac4483946e0e9f2bcc1452bbb6fdc43ff27",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_table_reports_each_stage_with_its_offset_and_its_total"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "7bf2be51aa4bf651c5320775c0142eeadb9324b6",
+            "content": "sha256:7630145383874190d92d8021cb7c44e49b96339b63d398ecf90b2e68fe8456a1",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_two_child_spans_report_their_offsets_and_overlap"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "A warm side reports a hit with no build span, and the first side observation is the summary value.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7bf2be51aa4bf651c5320775c0142eeadb9324b6",
+            "content": "sha256:55637ca5e2b6b998cb99f553d3aad1f2bc22dd5304889027de025f43444d712f",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_warm_side_reports_a_hit_and_no_build_span"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "7bf2be51aa4bf651c5320775c0142eeadb9324b6",
+            "content": "sha256:1190319442cb1247e2d50d63ba77c86fb843a88638a1f82e73ae54738d62af56",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_first_side_observation_is_the_one_the_summary_reports"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "A still-running read keeps its later rows and the table closes only after it finishes, with one log line.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7bf2be51aa4bf651c5320775c0142eeadb9324b6",
+            "content": "sha256:fd26624b17c76b2fc0251818df89d86cfd3cf3e328f02e58d47e752d28486e6e",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_read_still_running_keeps_its_later_rows_after_the_marked_last_read_ends"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "5": {
+      "note": "A read without an open id records its own closed table, and another surface records none.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7bf2be51aa4bf651c5320775c0142eeadb9324b6",
+            "content": "sha256:859bddc0b303fd8e9c6ebbd72c382617bfdaaebf54ed3ec696a1da8b7dccf600",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_read_without_an_open_id_records_its_own_table"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "7bf2be51aa4bf651c5320775c0142eeadb9324b6",
+            "content": "sha256:b857b75bd31483d91a32d68a5b6e832ca9a54723a06d8115885a01d9519586bc",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_read_of_another_surface_names_no_stage_table"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "6": {
+      "note": "The route answers one open, the recent list and a 404 for an unknown id, and a read leaves every table unchanged.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7bf2be51aa4bf651c5320775c0142eeadb9324b6",
+            "content": "sha256:a4184f6a70efb645e543d0dbf9afb6b48546ec93cd302c482e304dac37d937ec",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_stages_route_lists_the_recent_opens_and_one_open"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "7bf2be51aa4bf651c5320775c0142eeadb9324b6",
+            "content": "sha256:caaa5d093340f605f8fae73628f022ba995e280b9ce4e4bfeb1a5dd48c79d3ab",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_stages_route_is_read_only_and_changes_nothing"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

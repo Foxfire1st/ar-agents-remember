@@ -10,7 +10,7 @@ The residual contract cases the earlier review rounds left open: a filename is o
 
 ## Code Commentary
 
-Each case measures the defect it guards: the native-identifier mismatch is unreadable rather than falsely resolving a foreign revision, the corrupt manifest reads exactly one byte past its admitted cap before refusing, and the partial-index case builds a real bound Git tree with an omitted malformed record so the emitted packet carries a measured partial state and an absence-unknown limitation.
+Each case measures the defect it guards: the native-identifier mismatch is unreadable rather than falsely resolving a foreign revision, the corrupt manifest reads exactly one byte past its admitted cap before refusing, and the partial-index case builds a real bound Git tree with an omitted malformed record so the emitted packet carries a measured partial state and an absence-unknown limitation. The failed-cache-build case injects that failure at the pair boundary (`review_side_open.build_side_pair`) and asserts the parent never runs a cold build, so the owner's reason survives without a parent-side build.
 
 ## Evidence
 

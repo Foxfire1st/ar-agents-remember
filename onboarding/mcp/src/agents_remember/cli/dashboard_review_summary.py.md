@@ -16,6 +16,8 @@ The port asks one question by repository/master/leaf and optional comparison num
 
 `review_intent_summary_port` binds resolve_review_comparison to the exact number and invokes summarize_review under a request-scoped capture-baseline memo. The observer receives the dependencies of that resolved comparison before counting. Recreating the stored worklist or the numbered-record population can invalidate reuse.
 
+The composed summary production runs inside the open's `summary` stage span, so the table reports the summary boundary this composition owns; the span changes no selection, dependency or counted answer.
+
 ## Invariants And Boundaries
 
 This composition owns dependency wiring, not intent-count semantics, path authorization or an atomic whole-workspace snapshot. The serving port cannot replace a missing recorded comparison with a live candidate.
@@ -27,3 +29,5 @@ This composition owns dependency wiring, not intent-count semantics, path author
 - One numbered/default resolver is composed with native summary and capture observation.
 
 - Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard_review_summary.py:84-96 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit c861abfeff33c9ef8f1ca066604c8f971b613361. Retired means the anchor no longer stands, not that the cited subject was deleted.
+
+- The composed native summary runs inside the open's summary stage. [6]

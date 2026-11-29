@@ -32,6 +32,9 @@ Every typed answer of the port is a 200 with the result dumped by alias and with
 `trees`, `not-converted` and `refused` (with the owner's refusal in the body). A process composed without
 the port answers 503 with `status: unavailable`.
 
+Every typed answer is serialized inside the `response` stage span, so the open's stage table reports the
+send boundary this transport owns.
+
 ### Running the port
 
 - `register_review_trees_route(app, port)` creates one `ThreadPoolExecutor` of `REVIEW_READ_THREADS` (16)
@@ -79,3 +82,5 @@ the port answers 503 with `status: unavailable`.
 - The route serves the port and refuses when it is not wired. [18]
 
 - Retired at the fifth freeze d59c3493: mcp/src/agents_remember/serving/review_trees.py:1-14 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit 8a2d4b478971bf40cca0f24d5e5d24a0844bd563; mcp/src/agents_remember/serving/review_trees.py::ReviewTreesQuery - the bytes it recorded now occur 5 times in the file, so no single home can be named and it is not given to the likelier one; mcp/src/agents_remember/serving/review_trees.py::ReviewTreesSelection - the bytes it recorded now occur 4 times in the file, so no single home can be named and it is not given to the likelier one; mcp/src/agents_remember/serving/review_trees.py::_request_result - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit c702e1c2e111ec6e07c6b68a78a5d05add8aceab; mcp/src/agents_remember/serving/review_trees.py::register_review_trees_route - the bytes it recorded now occur 2 times in the file, so no single home can be named and it is not given to the likelier one. Retired means the anchor no longer stands, not that the cited subject was deleted.
+
+- Every typed tree answer is serialized inside the response stage span. [19]

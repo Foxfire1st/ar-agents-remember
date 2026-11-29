@@ -1,0 +1,67 @@
+{
+  "admission": {
+    "criteria": [
+      "real_alternatives"
+    ],
+    "justification": "The approved <=10s target needs a feedback signal; rejecting the target on a slow-but-correct build and judging it from probes were both considered and rejected on the measurement they would hide."
+  },
+  "alternatives": [
+    {
+      "option": "Report every open's stage breakdown and total, and let the developer relax the target when a measured build floor prevents it.",
+      "reason": "The developer accepted <=10s as realistic but requires real-time feedback when builders hit a wall, so the relaxation is decided on measured evidence.",
+      "status": "chosen"
+    },
+    {
+      "option": "Fail a correct build that exceeds the target.",
+      "reason": "The target is a measured goal; a timing gate would reject correct work for being slow, and the requirement forbids it.",
+      "reconsider_when": "Never by this target; a separate admitted performance gate would need its own requirement.",
+      "status": "rejected"
+    },
+    {
+      "option": "Judge the target from ad-hoc probes or a warm-cache measurement.",
+      "reason": "Only a real open's published table shows the cold wall; a warm cache flatters the number and no stage table exists for an unobserved open.",
+      "reconsider_when": "A recorded measurement of the same stage table shows the reference fixture's cold open without the probes.",
+      "status": "rejected"
+    }
+  ],
+  "consequences": [
+    "Later latency leaves judge the target from the stage table the open publishes, not from probes.",
+    "No check may fail a correct build on elapsed time; a measured build floor is reported and the developer records the relaxation.",
+    "The table is an observation: replies, records and authority do not change."
+  ],
+  "context": "The master's first-open target is <=10s on the reference fixture; a correct cold build may have a measured floor.",
+  "decider": "Developer directive 2026-11-28, carried by LRL-R03@v1 and the master's Shared Decisions.",
+  "id": "DEC-Z48KE5",
+  "links": [
+    {
+      "relation": "explains",
+      "target": "route:mcp/src/agents_remember/serving"
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "path": "L3-stages"
+    },
+    "handoffEntry": "L3-target-decision",
+    "leaf": "261128-LRL-L3",
+    "task": "261128-LRL"
+  },
+  "revision": 1,
+  "schema": "ar-decision/v1",
+  "status": "active",
+  "supersedes": [],
+  "writer": {
+    "at": "2026-11-29T03:29:42+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261128-LRL-L3",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "a9a7e954-fe08-5d7a-adb5-38f2cfa321a8",
+    "task": "261128-LRL",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

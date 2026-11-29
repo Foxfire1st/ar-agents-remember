@@ -1050,3 +1050,5 @@ Historical BUG-R03 observation: the BUG-R03 candidate catalog declared `test_spr
 
 - `mcp/tests/test_provider_limit_suppression.py` is declared as an exact consumer of `_user_settings_guard.py`, `fixtures/repository_profiles/node/package-lock.json`, and `paseo_runtime_test_support.py` (18 contracts, 124 artifacts). [587]
 - The catalog declares 26 recording artifacts with their consumer ownership. Issue 414 owns the general derivation limitation. [570]
+
+- The lifecycle catalog declares `mcp/tests/test_review_open_stages.py` as an exact consumer of `mcp/tests/_user_settings_guard.py` and the portable Node-profile `package-lock.json`. [588]

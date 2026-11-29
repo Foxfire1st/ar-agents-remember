@@ -210,12 +210,12 @@
         },
         {
           "anchor": {
-            "blob": "fa967a110b417a273179def211beadcbffa21efe",
+            "blob": "ed627c3b2f01afe7c974fd5b1bf7aa36c05ce495",
             "content": "sha256:7cc50d33cf2cb080510deaf9227fad12c9d02c1e97fc614422e1aad0eeada68f",
             "locator": {
-              "end": 101,
+              "end": 102,
               "kind": "line_range",
-              "start": 86
+              "start": 87
             },
             "path": "mcp/src/agents_remember/serving/intent_summary_cache.py"
           },

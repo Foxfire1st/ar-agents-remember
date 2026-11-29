@@ -90,12 +90,12 @@
         },
         {
           "anchor": {
-            "blob": "1d90d4f0e878dfd10c90e1cc30e2037832907004",
+            "blob": "ec3ef48fd3713415c625715ac3926e166f9793b1",
             "content": "sha256:56d8449441ba28672f50dff3a1acde386e7571a9713592c15c268f340e8da2eb",
             "locator": {
-              "end": 450,
+              "end": 469,
               "kind": "line_range",
-              "start": 437
+              "start": 456
             },
             "path": "mcp/src/agents_remember/application/review_candidate_resolution.py"
           },

@@ -1,13 +1,50 @@
 {
   "path": "dashboard/src/data/reviewOpen.ts",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "b7c0a426caf038cf8bf343bf89c17c9da7b0d04e",
+        "content": "sha256:4499567dead63724b9a43fe44f23c8bc73c0b01229a247f8ad859d81b920e045",
+        "locator": {
+          "kind": "symbol",
+          "name": "lastReviewOpen"
+        }
+      },
+      "id": "RLZ-2Y2NFJ",
+      "invariant": "INV-1K90VW",
+      "origin": {
+        "handoffEntry": "E-lrlr03-3",
+        "leaf": "261128-LRL-L3"
+      },
+      "rationale": "lastReviewOpen exposes the page's last open id for the stage line without minting another open or sending another opening read.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "b7c0a426caf038cf8bf343bf89c17c9da7b0d04e",
+        "content": "sha256:4499567dead63724b9a43fe44f23c8bc73c0b01229a247f8ad859d81b920e045",
+        "locator": {
+          "kind": "symbol",
+          "name": "lastReviewOpen"
+        }
+      },
+      "id": "RLZ-AQ943H",
+      "invariant": "INV-1VRJ6K",
+      "origin": {
+        "handoffEntry": "E-stages",
+        "leaf": "261128-LRL-L3"
+      },
+      "rationale": "Exposes the page's last open id and leaf without minting an open.",
+      "role": "support"
+    }
+  ],
   "references": {
     "1": {
       "note": "An opening read is attributed to the open it belongs to, so a page's cost is counted per open.",
       "targets": [
         {
           "anchor": {
-            "blob": "bbc4d8abbbce7cc7961e60ec24c1d5b15b8b755e",
+            "blob": "b7c0a426caf038cf8bf343bf89c17c9da7b0d04e",
             "content": "sha256:d13fd006dfa64ebb1ddc92b6677f95d7a4210c72ec9427894600b74142b5d80c",
             "locator": {
               "kind": "symbol",
@@ -23,11 +60,27 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bbc4d8abbbce7cc7961e60ec24c1d5b15b8b755e",
+            "blob": "b7c0a426caf038cf8bf343bf89c17c9da7b0d04e",
             "content": "sha256:100c666e7838d7ff085d7905d9d76233a7b7fcf2e55c2684190b80df099088ae",
             "locator": {
               "kind": "symbol",
               "name": "reviewPageId"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "The page exposes its last open id and leaf without minting an open or sending a read.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b7c0a426caf038cf8bf343bf89c17c9da7b0d04e",
+            "content": "sha256:4499567dead63724b9a43fe44f23c8bc73c0b01229a247f8ad859d81b920e045",
+            "locator": {
+              "kind": "symbol",
+              "name": "lastReviewOpen"
             }
           },
           "kind": "code"

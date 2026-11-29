@@ -616,3 +616,9 @@ adapter.
 - The payload keeps judgment, owner projections and declared limitations without restoring old record bundles. [71]
 - The exact sides, namespace, budget and continuation reach the existing comparison operation. [72]
 - The knowledge pane carries enriched revision_selection and renders unresolved selection without a winner. [73]
+
+## 261128-LRL-L3 The Catalogue And Outline Report Their Stages
+
+`_entries_of` times the subject catalogue read as the `catalogue` stage and the outline read as the `outline` stage of the open's table. Both spans observe work the function already did; neither starts a read, changes a selection or alters the answer.
+
+- The subject catalogue and outline reads are the open's catalogue and outline stages. [74]

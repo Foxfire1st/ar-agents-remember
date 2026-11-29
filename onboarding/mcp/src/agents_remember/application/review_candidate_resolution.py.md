@@ -241,3 +241,9 @@ request reads twice. The code side's recheck passes the resolved `observedCodeHe
 proof, so one native status supplies HEAD and the eligible untracked names.
 
 - Retired at the fifth freeze d59c3493: mcp/src/agents_remember/application/review_candidate_resolution.py::require_current_candidate_identity - the bytes it recorded now occur 2 times in the file, so no single home can be named and it is not given to the likelier one; mcp/src/agents_remember/application/review_candidate_resolution.py::_captured_candidate - the bytes it recorded now occur 2 times in the file, so no single home can be named and it is not given to the likelier one. Retired means the anchor no longer stands, not that the cited subject was deleted.
+
+## 261128-LRL-L3 The Resolution Is The Candidate Stage
+
+`resolve_review_candidate` times the whole resolution as the open's `candidate` stage and delegates the decision to `_resolve_review_candidate`. The comparison record, the side opens and the tree ids a live open reports therefore fall inside the candidate span; the wrapper changes no selector, refusal or captured tree.
+
+- The public resolution owns the candidate stage and delegates the decision unchanged. [43]

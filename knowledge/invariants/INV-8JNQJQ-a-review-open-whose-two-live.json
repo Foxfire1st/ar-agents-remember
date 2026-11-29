@@ -1,0 +1,51 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "The construct spans the application pair open, the child builder and the kernel process-lifetime rule; the pair, side-answer, first-failure and abandonment cases in test_review_side_build.py and test_review_git_trees.py exercise it."
+  },
+  "applicability": "A review comparison whose two live memory sides both miss the shared index in one coordination root.",
+  "conditions": [
+    "Each live side has one child, and the child builds only its own tree's destination.",
+    "The reply keeps SIDES order regardless of completion order; a built side is available, a typed side failure is that side's unavailable-history, and the first failed side in SIDES order is raised.",
+    "A side already declared unavailable, a shared cache construction fault, a single missing side, or a warm reuse opens in the request's process with no child."
+  ],
+  "exclusions": [
+    "A recorded comparison reopened from its tree IDs.",
+    "A side whose index is already reusable.",
+    "A tree Git cannot resolve."
+  ],
+  "id": "INV-8JNQJQ",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "LRL-R01@v1 Required Behavior items 1, 2 and 5 and the architect ruling recorded in the leaf Decision Log; the pair, side-answer, first-failure and abandonment cases in mcp/tests/test_review_side_build.py and mcp/tests/test_review_git_trees.py."
+      ],
+      "path": "261128-LRL-L1-curator-handoff"
+    },
+    "handoffEntry": "E-coldpair",
+    "leaf": "261128-LRL-L1",
+    "task": "261128-LRL"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "A review open whose two live memory indexes are both missing builds them in two bounded child processes, one per side, each child building exactly one destination under that destination's own lock; the pair is assembled in SIDES order, a side's typed failure is that side's unavailable-history, and the first failure in side order is the one raised.",
+  "supersedes": [],
+  "title": "A cold review pair is built in one child per side",
+  "writer": {
+    "at": "2026-11-28T18:03:27+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261128-LRL-L1",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "51cd9b70-4b63-5580-9601-14b2ce17e331",
+    "task": "261128-LRL",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

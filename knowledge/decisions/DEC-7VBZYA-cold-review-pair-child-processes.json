@@ -1,0 +1,85 @@
+{
+  "admission": {
+    "criteria": [
+      "real_alternatives"
+    ],
+    "justification": "The approved thread fan-out was measured against the sequential pair and rejected on that measurement; the process build replaced it."
+  },
+  "alternatives": [
+    {
+      "option": "Build each live side of a cold review pair in its own bounded child process, one child per side.",
+      "reason": "Two processes use two cores, so the pair finishes in about the longer build, while the request keeps its one interpreter for everything else.",
+      "status": "chosen"
+    },
+    {
+      "option": "Open both sides on a bounded thread executor in one interpreter.",
+      "reason": "The index build is CPU-bound Python; two threads overlap in wall time but measured 14.92/14.40 s against 12.13/12.28 s sequential on the reference fixture because the GIL serializes them.",
+      "reconsider_when": "The index build stops being CPU-bound in one interpreter (for example a free-threaded interpreter or a native parser), so two threads of one process can use two cores.",
+      "status": "rejected"
+    }
+  ],
+  "consequences": [
+    "The cold pair is built by application/review_side_build.py through application/review_side_open.py; the request's own process never builds a cold side.",
+    "Each child builds one destination under that destination's own cache lock; the directory guard orders publication and eviction only.",
+    "A child lives only while the read does: cancellation, the request's end and the dashboard's death end its process group, and builds have no deadline."
+  ],
+  "context": "A never-opened review leaf paid two sequential 9-10 s memory-index builds. The requirement packet planned a bounded thread fan-out of the two side opens.",
+  "decider": "Architect ruling 2026-11-28T15:25:35Z, recorded in the leaf Decision Log; requirement LRL-R01@v1.",
+  "id": "DEC-7VBZYA",
+  "links": [
+    {
+      "relation": "motivated_change_to",
+      "target": {
+        "id": "LRL-R01",
+        "packet": "requirements/LRL-R01-v1-the-two-side-index-builds-run-in-parallel.md",
+        "task": {
+          "path": "261128_intent-review-load-latency",
+          "repository": "agents-remember"
+        },
+        "version": "v1"
+      }
+    },
+    {
+      "relation": "constrains",
+      "target": "INV-8JNQJQ"
+    },
+    {
+      "relation": "constrains",
+      "target": "INV-5SX7YZ"
+    },
+    {
+      "alternative": 1,
+      "relation": "reconsider_on",
+      "target": "INV-8JNQJQ"
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "Architect ruling 2026-11-28T15:25:35Z recorded in the leaf Decision Log; LRL-R01@v1 Required Behavior and Rationale; measured thread fan-out 14.92/14.40 s against sequential 12.13/12.28 s on the cold pair."
+      ],
+      "path": "261128-LRL-L1-curator-handoff"
+    },
+    "handoffEntry": "E-decision",
+    "leaf": "261128-LRL-L1",
+    "task": "261128-LRL"
+  },
+  "revision": 1,
+  "schema": "ar-decision/v1",
+  "status": "active",
+  "supersedes": [],
+  "writer": {
+    "at": "2026-11-28T18:03:27+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261128-LRL-L1",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "51cd9b70-4b63-5580-9601-14b2ce17e331",
+    "task": "261128-LRL",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

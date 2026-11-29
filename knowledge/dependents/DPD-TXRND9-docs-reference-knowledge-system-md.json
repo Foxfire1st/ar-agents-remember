@@ -1,27 +1,12 @@
 {
   "confirmed": {
-    "codeTree": "e222729eff1bc2f2e9c731b34d63e99e891f19e8",
-    "commit": "17d808f3ce4cae0b192c731958c11539029ff627",
+    "codeTree": "c2bb5a2cf0be55b4e40a32e077b570cda93f5d52",
+    "commit": "a5db480cf32062e37514bd928f90bcc37342c1cd",
     "role": "curator",
-    "statement": "Verified docs/reference/knowledge-system.md against frozen L12 tree e222729eff1b: lines 101-112, 470-480, and 518-519 accurately document the 76-language catalog, qualifier policies, guaranteeTier, JS/TS-only test-case modifier boundary (.each/.for line-range vs .skip/.todo/.skipIf/.runIf/.fails refusal), and languages scan/warm CLI; pre-existing out-of-scope deferral DFR-DE843V is re-deferred onto the L12 blob.",
-    "task": "261112-KNO-L12",
+    "statement": "Re-read docs/reference/knowledge-system.md at LRL-R01@v1: its Derived index and reads section now names the per-destination build lock, the directory guard and both process-local exceptions, and the new anchors for those constructs are recorded; every other section remains accurate and the open clause_title and memory-briefs deferral stays deferred.",
+    "task": "261128-LRL-L1",
     "uncommitted": true
   },
-  "deferrals": [
-    {
-      "condition": {
-        "file": "docs/reference/knowledge-system.md",
-        "note": "Update docs/reference/knowledge-system.md line 31 (clause_title ~80 chars) and lines 419-421, 513-519 (post-landing brief refresh and agents-remember memory-briefs CLI)."
-      },
-      "createdAt": "2026-11-28T00:52:25.807902Z",
-      "createdByLeaf": "261112-KNO-L12",
-      "fileBlob": "b081cce19da9ddfb95da3d467f60e65d87da55d1",
-      "id": "DFR-F45H29",
-      "owner": "261112-KNO",
-      "passage": "docs/reference/knowledge-system.md line 31 (first six words fallback) and lines 419-421, 513-519 (omitting post-landing brief refresh and agents-remember memory-briefs CLI)",
-      "reason": "Re-deferred onto KNO-L12 frozen blob of docs/reference/knowledge-system.md: KNO-R12@v1 updated symbol-anchoring catalog, JS/TS test-case boundary, and languages CLI rows without touching the pre-existing out-of-scope clause_title fallback or memory-briefs CLI passages."
-    }
-  ],
   "document": "docs/reference/knowledge-system.md",
   "id": "DPD-TXRND9",
   "origin": {
@@ -32,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 15,
+  "revision": 17,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -106,7 +91,7 @@
     },
     {
       "anchor": {
-        "blob": "62a9874eea7180a43ff42b31d50d47fc23a761ec",
+        "blob": "73b5abe6bc826ea186befe492b6f6bddbf0e6fce",
         "content": "sha256:002d387a77b31a3831f13575e09f8b020a02838ac2ddb912059a7831ae61bf26",
         "locator": {
           "kind": "symbol",
@@ -143,7 +128,7 @@
     },
     {
       "anchor": {
-        "blob": "78eb270d8e7e6707e4dd348097984628eeab6fdc",
+        "blob": "f79576b70d994ff24cf78b1e132e64325dc9b123",
         "content": "sha256:2ec8f3f4402f70629ceaa69f1c75b3d6d19beac1cb187289d850ab77a39851e3",
         "locator": {
           "kind": "symbol",
@@ -283,8 +268,8 @@
     },
     {
       "anchor": {
-        "blob": "3f98b8e6d698ba4d1ac8e4ba3a6850e6959016dc",
-        "content": "sha256:5e934e7c35e4b849bc5713c201ec85cee9227fc4aff9ce16b0331e69779ca539",
+        "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
+        "content": "sha256:fcc26d23b1b0352c27b45f779ad0e6991c3ef10bd741b126bad40097107df6be",
         "locator": {
           "kind": "symbol",
           "name": "KnowledgeIndexCache"
@@ -353,7 +338,7 @@
     },
     {
       "anchor": {
-        "blob": "3f98b8e6d698ba4d1ac8e4ba3a6850e6959016dc",
+        "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
         "content": "sha256:7dcebc5be7932e9974e6e8a3ae261d8b3207c1233f7a82133a1527cb2ff0ab9a",
         "locator": {
           "kind": "symbol",
@@ -365,8 +350,8 @@
     },
     {
       "anchor": {
-        "blob": "3f98b8e6d698ba4d1ac8e4ba3a6850e6959016dc",
-        "content": "sha256:dc62fc59e55fa8633279c7d7d9fd2673e579221133fdf4fb58fbfe1967157349",
+        "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
+        "content": "sha256:a80c94307fdbabf3520c0be6b6e8246848b8131735c59551eeaeb174ac0cb5dd",
         "locator": {
           "kind": "symbol",
           "name": "KnowledgeIndexCache._build_cold"
@@ -377,7 +362,7 @@
     },
     {
       "anchor": {
-        "blob": "3f98b8e6d698ba4d1ac8e4ba3a6850e6959016dc",
+        "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
         "content": "sha256:58acd08123b6a50374b98c6e2791ad55d22c234aa4083439191c8f2d5445c600",
         "locator": {
           "kind": "symbol",
@@ -405,20 +390,59 @@
       "path": "mcp/src/agents_remember/application/knowledge_gate/document_staleness.py"
     },
     {
-      "blob": "685e20d9fe8b36517c7c5740e467b0580ab6188d",
+      "blob": "ce880c37f7f779c36a9be9aff41640f801e5e359",
       "kind": "file",
       "path": "mcp/src/agents_remember/package_data/citations/language_catalog.lock.json"
+    },
+    {
+      "anchor": {
+        "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
+        "content": "sha256:58663debc5b0de1b0669c2e27aa30178a03b975e0a68993aa72fb7739123150c",
+        "locator": {
+          "kind": "symbol",
+          "name": "_build_lock_path"
+        },
+        "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+      },
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
+        "content": "sha256:d077bcba0e2d0431f0c640e0334cbf104298030b8df188024e502b11960c4d69",
+        "locator": {
+          "kind": "symbol",
+          "name": "_directory_guard"
+        },
+        "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+      },
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
+        "content": "sha256:25d677bf46b1b178e3e86d1a87937a3e94dba6b79ba5cc85eb5d562111df5eb0",
+        "locator": {
+          "kind": "symbol",
+          "name": "_claim_build"
+        },
+        "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+      },
+      "kind": "anchor"
     }
   ],
   "writer": {
-    "at": "2026-11-28T01:52:22+01:00",
+    "at": "2026-11-29T01:24:53+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261112-KNO-L12",
-    "model": "gemini-4-neon-high",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261128-LRL-L1",
+    "model": "deepseek:deepseek-flash",
     "role": "curator",
-    "seat": "e4757655-3ff1-523d-8720-9b5776ea3a8b",
-    "task": "261112-KNO"
+    "seat": "3632dc29-1ea3-40d8-9bb0-d1a789267105",
+    "task": "261128-LRL",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
   }
 }

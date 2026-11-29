@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "The clause spans the named constructs across the serving, application and dashboard paths, and its named cases exercise it at the passed tree."
+  },
+  "applicability": "Every review reply for the same trees.",
+  "conditions": [
+    "The stage table is a separate read.",
+    "No entries, trees, intent or summary payload carries a stage field.",
+    "The reply bytes are identical with and without the table."
+  ],
+  "exclusions": [
+    "A field added to a review payload.",
+    "A reply whose trees differ."
+  ],
+  "id": "INV-P0XV33",
+  "origin": {
+    "handoff": {
+      "path": "L3-clauses"
+    },
+    "handoffEntry": "E-lrlr03-5",
+    "leaf": "261128-LRL-L3",
+    "task": "261128-LRL"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The review payloads are byte-identical for the same trees because the stage table is a separate read and never a field added to the entries, trees, intent or summary payloads.",
+  "supersedes": [],
+  "title": "The stage table leaves every review payload byte-identical",
+  "writer": {
+    "at": "2026-11-29T06:30:45+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261128-LRL-L3",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "a9a7e954-fe08-5d7a-adb5-38f2cfa321a8",
+    "task": "261128-LRL",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

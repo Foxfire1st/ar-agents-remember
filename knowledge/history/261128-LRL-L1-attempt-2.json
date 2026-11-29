@@ -1,0 +1,92 @@
+{
+  "attempt": 2,
+  "closed": true,
+  "leaf": "261128-LRL-L1",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-11-29T01:40:03+01:00",
+      "by": "agent",
+      "effort": "unknown",
+      "harness": "hermes",
+      "leaf": "261128-LRL-L1",
+      "model": "deepseek:deepseek-flash",
+      "role": "curator",
+      "seat": "3632dc29-1ea3-40d8-9bb0-d1a789267105",
+      "task": "261128-LRL",
+      "unknown": {
+        "effort": "the launch receipt does not hold the effort"
+      }
+    },
+    "reviewer": {
+      "at": "2026-11-29T01:40:03+01:00",
+      "by": "agent",
+      "effort": "unknown",
+      "harness": "hermes",
+      "leaf": "261128-LRL-L1",
+      "model": "deepseek:deepseek-flash",
+      "role": "reviewer",
+      "seat": "731d4c9c-29a4-4ea7-9de8-b625d9f51609",
+      "task": "261128-LRL",
+      "unknown": {
+        "effort": "the launch receipt does not hold the effort"
+      }
+    },
+    "round": 3,
+    "tree": "b0d3fe6efcbbaa875f4a1b7664138caf2eb3758d",
+    "verdictRef": "notes/reports/reviewer/731d4c9c-29a4-4ea7-9de8-b625d9f51609/role-launch/261128-LRL-L1-memory-verdict.md"
+  },
+  "rows": [
+    {
+      "deferralIds": [
+        "DFR-ETHC08"
+      ],
+      "disposition": "deferral_lifted",
+      "id": "ROW-1HDFDA",
+      "items": [],
+      "reason": "DFR-ETHC08 is lifted because the reopened attempt of this leaf cannot confirm an unedited deferred document and the owning 261112-KNO knowledge-tools line has no open leaf to receive it; the deferred passages remain and are carried as a new weakness record anchored at docs/reference/knowledge-system.md.",
+      "revision": 17,
+      "subject": "DPD-TXRND9"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:5097fc348b9a26ead794521fa8039012bad21a48fe1616caa0316ca0ca17cb02",
+      "record": "DPD-TXRND9",
+      "revision": 17,
+      "writer": {
+        "at": "2026-11-29T01:24:53+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L1",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "3632dc29-1ea3-40d8-9bb0-d1a789267105",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:adc32b9ed7b6ffd4c880fecec73a5a0e23e22c377261f5c9dcbe1c8cc2cdaf8e",
+      "record": "WKN-97CD8S",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-29T01:24:53+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L1",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "3632dc29-1ea3-40d8-9bb0-d1a789267105",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    }
+  ]
+}
