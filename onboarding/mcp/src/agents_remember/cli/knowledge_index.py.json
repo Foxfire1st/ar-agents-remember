@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "6f8a1b5f2e12e8aabdd86ebd9ce6cd08658bed0d",
-        "content": "sha256:84b2d04fbd8aa7173a1d0ba23d4cf985e1bea2fb5b4a52e366129b99665ce893",
+        "blob": "9301de04eb843a41b5cc012ba5f9d8771455cf0c",
+        "content": "sha256:c76a9b8817fbd0adfb151897be2116ac4ede2178663c12fb9717f125a5429ee8",
         "locator": {
           "kind": "symbol",
           "name": "run"
@@ -18,6 +18,24 @@
       },
       "rationale": "The index command is where 'complete' was answered for an unconverted tree; it now names the legacy format and exits 2 instead.",
       "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9301de04eb843a41b5cc012ba5f9d8771455cf0c",
+        "content": "sha256:c76a9b8817fbd0adfb151897be2116ac4ede2178663c12fb9717f125a5429ee8",
+        "locator": {
+          "kind": "symbol",
+          "name": "run"
+        }
+      },
+      "id": "RLZ-ZRFENE",
+      "invariant": "INV-AYMK61",
+      "origin": {
+        "handoffEntry": "LRL-R02@v1 §1",
+        "leaf": "261128-LRL-L2"
+      },
+      "rationale": "Reports the namespace and the loaded source digest beside the tree key, path, reuse state and build counts.",
+      "role": "presentation"
     }
   ],
   "references": {
@@ -26,10 +44,10 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6f8a1b5f2e12e8aabdd86ebd9ce6cd08658bed0d",
-            "content": "sha256:93dc888ffd7fe61f1fa2fb0176a9409d4237b3d4c3bf5d309294646ee4e8227a",
+            "blob": "9301de04eb843a41b5cc012ba5f9d8771455cf0c",
+            "content": "sha256:34e88403cc6401d66856f7f393ce5fb4481342ea8109a70edeb467e4f920f8f7",
             "locator": {
-              "end": 14,
+              "end": 20,
               "kind": "line_range",
               "start": 1
             }
@@ -43,8 +61,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6f8a1b5f2e12e8aabdd86ebd9ce6cd08658bed0d",
-            "content": "sha256:8fa8066f8dd699a35d0ec87335fe4b84391e0176bd5d71accbcd722b2b10701b",
+            "blob": "9301de04eb843a41b5cc012ba5f9d8771455cf0c",
+            "content": "sha256:54a67f7e1a51ffe9f22cd6cd832181cf797f523623f50cdf17f9fc409ddcefc5",
             "locator": {
               "kind": "file"
             }
@@ -58,10 +76,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6f8a1b5f2e12e8aabdd86ebd9ce6cd08658bed0d",
-            "content": "sha256:8fa8066f8dd699a35d0ec87335fe4b84391e0176bd5d71accbcd722b2b10701b",
+            "blob": "9301de04eb843a41b5cc012ba5f9d8771455cf0c",
+            "content": "sha256:c76a9b8817fbd0adfb151897be2116ac4ede2178663c12fb9717f125a5429ee8",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "run"
             }
           },
           "kind": "code"
@@ -91,8 +110,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "47a1a9e36de80a9b84f4ebffe208a2dfa355f0b0",
-            "content": "sha256:10fe873bfec2191113b61650c7095fb6c6ce515a7953b4c5f10346ee4db013e1",
+            "blob": "8868e891455a10b3b6cf8fff6b83f31a7f06ec9b",
+            "content": "sha256:925825031dfc5f23e0eb56f4f786ee6e6ebe3ec55482dda8d648b1c7113a293a",
             "locator": {
               "kind": "symbol",
               "name": "test_the_command_reports_the_index_and_exits_by_state"

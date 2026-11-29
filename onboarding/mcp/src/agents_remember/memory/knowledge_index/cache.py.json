@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
+        "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
         "content": "sha256:7dcebc5be7932e9974e6e8a3ae261d8b3207c1233f7a82133a1527cb2ff0ab9a",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
-        "content": "sha256:574ff7370b00f611674304a60bd72a659b3f523ebe44b905022d72d4cd3b6b2e",
+        "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
+        "content": "sha256:64fa384d22f9e7615b8ba450d935ee1f924842b3dbf96effc711a799a5e5409c",
         "locator": {
           "kind": "symbol",
           "name": "open_cached_index"
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
+        "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
         "content": "sha256:25d677bf46b1b178e3e86d1a87937a3e94dba6b79ba5cc85eb5d562111df5eb0",
         "locator": {
           "kind": "symbol",
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
+        "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
         "content": "sha256:58663debc5b0de1b0669c2e27aa30178a03b975e0a68993aa72fb7739123150c",
         "locator": {
           "kind": "symbol",
@@ -75,7 +75,25 @@
     },
     {
       "anchor": {
-        "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
+        "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
+        "content": "sha256:7dcebc5be7932e9974e6e8a3ae261d8b3207c1233f7a82133a1527cb2ff0ab9a",
+        "locator": {
+          "kind": "symbol",
+          "name": "KnowledgeIndexCache._lookup"
+        }
+      },
+      "id": "RLZ-2MCKAP",
+      "invariant": "INV-AYMK61",
+      "origin": {
+        "handoffEntry": "LRL-R02@v1 §1",
+        "leaf": "261128-LRL-L2"
+      },
+      "rationale": "A process without identity builds for itself and never joins or reuses the shared namespace.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
         "content": "sha256:fa906e69b15c635e47ee5f4aa113daeae32a0b6fd5116a844ea8243c4c071810",
         "locator": {
           "kind": "symbol",
@@ -93,8 +111,8 @@
     },
     {
       "anchor": {
-        "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
-        "content": "sha256:fcc26d23b1b0352c27b45f779ad0e6991c3ef10bd741b126bad40097107df6be",
+        "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
+        "content": "sha256:ebbefa18e4e6bb0a5d5bc0264b95dd1e55b6c07b1e677c598fbe5695578e92ee",
         "locator": {
           "kind": "symbol",
           "name": "KnowledgeIndexCache"
@@ -111,7 +129,25 @@
     },
     {
       "anchor": {
-        "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
+        "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
+        "content": "sha256:603d1849d41d3ed2cfe2ddbf4e0fbc157a127a5bdd65598651ba43627df5ed5f",
+        "locator": {
+          "kind": "symbol",
+          "name": "KnowledgeIndexCache._evict"
+        }
+      },
+      "id": "RLZ-AYWSW2",
+      "invariant": "INV-AYMK61",
+      "origin": {
+        "handoffEntry": "LRL-R02@v1 §1",
+        "leaf": "261128-LRL-L2"
+      },
+      "rationale": "Counts and evicts every SQLite file in the directory, whatever name a previous build gave it, so old names stay reclaimable under the one budget.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
         "content": "sha256:f3be5dac056d739c73302ddd938a77dffff212f9f87d9ac81b16076838b4094d",
         "locator": {
           "kind": "symbol",
@@ -129,7 +165,25 @@
     },
     {
       "anchor": {
-        "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
+        "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
+        "content": "sha256:6d539866d68cca12238e8a70dca4234c4d672a0a51f6a2d8340e2e3303b7ba48",
+        "locator": {
+          "kind": "symbol",
+          "name": "_cache_path"
+        }
+      },
+      "id": "RLZ-DWTGXJ",
+      "invariant": "INV-AYMK61",
+      "origin": {
+        "handoffEntry": "LRL-R02@v1 §1",
+        "leaf": "261128-LRL-L2"
+      },
+      "rationale": "Names the destination as the namespace followed by the tree key; the serving digest has no place in the file name.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
         "content": "sha256:541bac412668e7571ecbb1e37af636c1ae9ac1f14ec171790515c37f68ffbf00",
         "locator": {
           "kind": "symbol",
@@ -147,8 +201,26 @@
     },
     {
       "anchor": {
-        "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
-        "content": "sha256:026245b9621f6f9c5a67aee4ce42c32390401aa5ddcd821dc62bcf0a49e085d8",
+        "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
+        "content": "sha256:0804f00e67480bf41b27429df103d9b35f4d543898f6af9776368ff085041a73",
+        "locator": {
+          "kind": "symbol",
+          "name": "KnowledgeIndexCache._outcome"
+        }
+      },
+      "id": "RLZ-ERX4EG",
+      "invariant": "INV-AYMK61",
+      "origin": {
+        "handoffEntry": "LRL-R02@v1 §1",
+        "leaf": "261128-LRL-L2"
+      },
+      "rationale": "Carries the namespace and the loaded serving digest as the cache entry's metadata while the entry's key stays the tree key.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
+        "content": "sha256:516c8b42c7e0b61a6abb8c4b76eb284b254e041eaa96344fef6192aec42266af",
         "locator": {
           "kind": "symbol",
           "name": "KnowledgeIndexCache._build"
@@ -165,7 +237,43 @@
     },
     {
       "anchor": {
-        "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
+        "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
+        "content": "sha256:8788ac03fe701c4594de8286412aed3c183233d4efb021cf775eea4862afebe2",
+        "locator": {
+          "kind": "symbol",
+          "name": "KnowledgeIndexCache._reuse"
+        }
+      },
+      "id": "RLZ-FFSD4X",
+      "invariant": "INV-AYMK61",
+      "origin": {
+        "handoffEntry": "LRL-R02@v1 §1",
+        "leaf": "261128-LRL-L2"
+      },
+      "rationale": "Looks only at the current namespace's destination, so a file under an old tree-key or serving-digest name is never opened.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
+        "content": "sha256:10dc6e6147eab49cbd9afbd36435f49b07d9bd7fdd9592ecb9d2c8d2b267b156",
+        "locator": {
+          "kind": "symbol",
+          "name": "index_namespace"
+        }
+      },
+      "id": "RLZ-FZT54S",
+      "invariant": "INV-AYMK61",
+      "origin": {
+        "handoffEntry": "LRL-R02@v1 §1",
+        "leaf": "261128-LRL-L2"
+      },
+      "rationale": "Joins the index format and the record-model revision into the one namespace every loaded build of this format and model shares.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
         "content": "sha256:d077bcba0e2d0431f0c640e0334cbf104298030b8df188024e502b11960c4d69",
         "locator": {
           "kind": "symbol",
@@ -183,7 +291,7 @@
     },
     {
       "anchor": {
-        "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
+        "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
         "content": "sha256:a80c94307fdbabf3520c0be6b6e8246848b8131735c59551eeaeb174ac0cb5dd",
         "locator": {
           "kind": "symbol",
@@ -201,7 +309,25 @@
     },
     {
       "anchor": {
-        "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
+        "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
+        "content": "sha256:168dae19bf4bb8095dadf2884f34a5b61e228faa8ff224d4eaa669742908e465",
+        "locator": {
+          "kind": "symbol",
+          "name": "KnowledgeIndexCache.__init__"
+        }
+      },
+      "id": "RLZ-TTJSDW",
+      "invariant": "INV-AYMK61",
+      "origin": {
+        "handoffEntry": "LRL-R02@v1 §1",
+        "leaf": "261128-LRL-L2"
+      },
+      "rationale": "Chooses the shared namespace only when the process can name its build; otherwise it derives a fresh private namespace.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
         "content": "sha256:8332e8158cc6a3ca9388292f2499957b38bf6fee207fda06a82c48fd9b5e4c89",
         "locator": {
           "kind": "symbol",
@@ -219,7 +345,7 @@
     },
     {
       "anchor": {
-        "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
+        "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
         "content": "sha256:58acd08123b6a50374b98c6e2791ad55d22c234aa4083439191c8f2d5445c600",
         "locator": {
           "kind": "symbol",
@@ -237,7 +363,25 @@
     },
     {
       "anchor": {
-        "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
+        "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
+        "content": "sha256:64fa384d22f9e7615b8ba450d935ee1f924842b3dbf96effc711a799a5e5409c",
+        "locator": {
+          "kind": "symbol",
+          "name": "open_cached_index"
+        }
+      },
+      "id": "RLZ-Y5SAMR",
+      "invariant": "INV-AYMK61",
+      "origin": {
+        "handoffEntry": "LRL-R02@v1 §1",
+        "leaf": "261128-LRL-L2"
+      },
+      "rationale": "The read-only reuse seam answers nothing when the process has no loaded identity, so carryover planning reuses no shared file.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
         "content": "sha256:5b9fac4a0a50793b128040d9b72c0e267cc5a604c1e915138b0c70484c2d76df",
         "locator": {
           "kind": "symbol",
@@ -255,7 +399,7 @@
     },
     {
       "anchor": {
-        "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
+        "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
         "content": "sha256:5dfce888382b5f89e1930b890cd22e3c91c3225c2f9bcf41652bd47edbb33cb3",
         "locator": {
           "kind": "symbol",
@@ -278,7 +422,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
+            "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
             "content": "sha256:e1edb9c0000b5af1a403e9bf1a822a4bcd8ea7846b5af47dcd8ccf84e67aa97c",
             "locator": {
               "kind": "symbol",
@@ -289,7 +433,7 @@
         },
         {
           "anchor": {
-            "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
+            "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
             "content": "sha256:c2a8d161f346fb4f777e75b89cf8cc9fb971a3296a960a95bd67a2465031abb9",
             "locator": {
               "kind": "symbol",
@@ -300,7 +444,7 @@
         },
         {
           "anchor": {
-            "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
+            "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
             "content": "sha256:a86e9b04cf2b0c189f9121360acdb900a16e9c3fd5f929c81931e23eb7161584",
             "locator": {
               "kind": "symbol",
@@ -311,7 +455,7 @@
         },
         {
           "anchor": {
-            "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
+            "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
             "content": "sha256:2ed879b0f9b7814345cc200e0a0f193f95d3a71131cd5fdad1f9ecc9abc70951",
             "locator": {
               "kind": "symbol",
@@ -327,24 +471,24 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
+            "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
             "content": "sha256:facbb0e99ca4012ac0921e6ae1a47d1462da8b9cbaf514176b02a848a539c2ac",
             "locator": {
-              "end": 226,
+              "end": 249,
               "kind": "line_range",
-              "start": 223
+              "start": 246
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
+            "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
             "content": "sha256:8eca0898ac7d9bc66a535bb951c91a2fb6e1c0978d0a0e083f30ff6b5a0bc6f5",
             "locator": {
-              "end": 232,
+              "end": 255,
               "kind": "line_range",
-              "start": 228
+              "start": 251
             }
           },
           "kind": "code"
@@ -352,11 +496,11 @@
       ]
     },
     "6": {
-      "note": "Reuse selects the loaded build's matching tree key and index format; builds publish through a temporary file and rename.",
+      "note": "Reuse selects the current format and record-model namespace with the matching tree key, and a loaded build's digest is only metadata; builds publish through a temporary file and rename.",
       "targets": [
         {
           "anchor": {
-            "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
+            "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
             "content": "sha256:43fa1633ca0c74b6f5f06bce3bb07d37d2c457e65bc0037eb2c682693ab0cc62",
             "locator": {
               "kind": "symbol",
@@ -367,36 +511,33 @@
         },
         {
           "anchor": {
-            "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
-            "content": "sha256:7d0cb5e1b178150691f431feddd8e0914c28f6fdbba9904d4b3048cbae187d87",
+            "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
+            "content": "sha256:8788ac03fe701c4594de8286412aed3c183233d4efb021cf775eea4862afebe2",
             "locator": {
-              "end": 337,
-              "kind": "line_range",
-              "start": 328
+              "kind": "symbol",
+              "name": "KnowledgeIndexCache._reuse"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
-            "content": "sha256:026245b9621f6f9c5a67aee4ce42c32390401aa5ddcd821dc62bcf0a49e085d8",
+            "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
+            "content": "sha256:516c8b42c7e0b61a6abb8c4b76eb284b254e041eaa96344fef6192aec42266af",
             "locator": {
-              "end": 361,
-              "kind": "line_range",
-              "start": 339
+              "kind": "symbol",
+              "name": "KnowledgeIndexCache._build"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
-            "content": "sha256:9b0916ca1391163288fab37233b0388d44868ca78cb30cec27ba627356f00581",
+            "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
+            "content": "sha256:168dae19bf4bb8095dadf2884f34a5b61e228faa8ff224d4eaa669742908e465",
             "locator": {
-              "end": 221,
-              "kind": "line_range",
-              "start": 215
+              "kind": "symbol",
+              "name": "KnowledgeIndexCache.__init__"
             }
           },
           "kind": "code"
@@ -408,7 +549,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "47a1a9e36de80a9b84f4ebffe208a2dfa355f0b0",
+            "blob": "8868e891455a10b3b6cf8fff6b83f31a7f06ec9b",
             "content": "sha256:41e18c4a659fb9bccb23fca6ba23ed475431fd9ecab3e103528aa75a11ab5a16",
             "locator": {
               "kind": "symbol",
@@ -420,7 +561,7 @@
         },
         {
           "anchor": {
-            "blob": "47a1a9e36de80a9b84f4ebffe208a2dfa355f0b0",
+            "blob": "8868e891455a10b3b6cf8fff6b83f31a7f06ec9b",
             "content": "sha256:f6cc02aeae7ad68edf6715db1a5657f50ed03633b5677c517b4cf0d854a232a7",
             "locator": {
               "kind": "symbol",
@@ -432,7 +573,7 @@
         },
         {
           "anchor": {
-            "blob": "47a1a9e36de80a9b84f4ebffe208a2dfa355f0b0",
+            "blob": "8868e891455a10b3b6cf8fff6b83f31a7f06ec9b",
             "content": "sha256:ee9c19362228759d6042ca51a14b379e565fbca5bebb997309e8b0d947220a4a",
             "locator": {
               "kind": "symbol",
@@ -449,7 +590,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "47a1a9e36de80a9b84f4ebffe208a2dfa355f0b0",
+            "blob": "8868e891455a10b3b6cf8fff6b83f31a7f06ec9b",
             "content": "sha256:ba9a51bb05419c5c919c4516d9bfb58c2c822519aa7098289778528e6d48114f",
             "locator": {
               "kind": "symbol",

@@ -463,8 +463,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "41911077c6f409a4cc5ab79aedb34afab5a94b47",
-            "content": "sha256:24fe29e5e21f65c993db40bab740200a65ffb0e30842e60469e18b7fd4e04bc7",
+            "blob": "99e9e9f98e1c1846f7cef4f266a5fd774b0398a5",
+            "content": "sha256:ca2546bb0edf1eaba3537b1f9972c81c026c6080923605361884d5e97db0543c",
             "locator": {
               "kind": "symbol",
               "name": "test_a_live_review_is_four_trees_with_its_uncommitted_candidates_pinned_and_reused"
@@ -480,7 +480,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "41911077c6f409a4cc5ab79aedb34afab5a94b47",
+            "blob": "99e9e9f98e1c1846f7cef4f266a5fd774b0398a5",
             "content": "sha256:6d8bfb8d90830fb5c244b1f838a806cfda4712e16d44f0dac95ef0ff2c4a4ceb",
             "locator": {
               "kind": "symbol",
