@@ -1,9 +1,9 @@
 {
   "confirmed": {
-    "codeTree": "12d8e06fae9fce79ad5a571d7f507be12f72e754",
+    "codeTree": "7ca786ce8a75a4aa0302f2781cae41c128131bdd",
     "commit": "268b5e2861c845d008efe7ab314f1b6fe8a4d0ed",
     "role": "curator",
-    "statement": "Re-confirmed CONTRIBUTING.md at the post-sync candidate: its certification section still pins the Dagger engine and the host-declaration example at v0.21.12, and its statements about the worktrees, closeout, checking steps and the 197 declared test consumers hold with the profile's renewed selector and profile digests.",
+    "statement": "Re-confirmed CONTRIBUTING.md at the 5400 candidate (code tree 7ca786ce): its certification section still pins the Dagger engine and the host-declaration example at v0.21.12, its worktrees/closeout/checking statements hold, and all recorded links resolve at the new tree. The profile's python-suite timeoutSeconds moved 3600->5400 and its canonical profileDigest is now 4832930002deccc0192383f7ab4c4143ee7b2ebbe3ca581abae2be266390d7bc; the 197 declared test consumers are unchanged.",
     "task": "261125-DEP-L20",
     "uncommitted": true
   },
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 39,
+  "revision": 40,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -76,7 +76,7 @@
       "path": ".dagger/src/agents_remember_quality/main.py"
     },
     {
-      "blob": "642fa1c4b9a9080d346c177356a3d2c4e8656c22",
+      "blob": "bd3eaaf54a990f8cd4db07afd8160a76f7d9862f",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },

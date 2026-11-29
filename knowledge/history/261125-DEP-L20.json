@@ -145,8 +145,8 @@
         "sha256:30ce4a528aa3f215e6d7085623082d45027cab64e8b2d76abb6d23b4e9ecc01e",
         "sha256:d04967769a8f1f95fa838a489d0422b4ab1235498b838d1a2936aff6fc091daf"
       ],
-      "reason": "Re-confirmed CONTRIBUTING.md at the post-sync candidate tree: the document still pins the Dagger engine and host-declaration example at v0.21.12, its worktree, closeout and checking instructions stand, and all 38 recorded links resolve at the new candidate. Every write of a dependent is a confirmation at the task's tip.",
-      "revision": 39,
+      "reason": "Re-confirmed CONTRIBUTING.md at the 5400 candidate (code tree 7ca786ce): the certification section still pins the Dagger engine and host-declaration example at v0.21.12, its worktree/closeout/checking instructions stand, and all recorded links resolve at the new tree. The profile's python-suite timeoutSeconds moved 3600->5400, its canonical profileDigest is now 4832930002deccc0192383f7ab4c4143ee7b2ebbe3ca581abae2be266390d7bc, and the 197 declared test consumers are unchanged.",
+      "revision": 40,
       "subject": "DPD-78737N"
     },
     {
@@ -185,8 +185,8 @@
         },
         {
           "after": {
-            "blob": "642fa1c4b9a9080d346c177356a3d2c4e8656c22",
-            "content": "sha256:ffa04fc403ee29502dd6c293b5d46a23765e429a6c6a78bac64008ec949597c9",
+            "blob": "bd3eaaf54a990f8cd4db07afd8160a76f7d9862f",
+            "content": "sha256:524c297059c07ff396f8d6b0324d09a78dc785ea4a77c27137c0139a8dd35a77",
             "locator": {
               "end": 112,
               "kind": "line_range",
@@ -208,7 +208,7 @@
         },
         {
           "after": {
-            "blob": "642fa1c4b9a9080d346c177356a3d2c4e8656c22",
+            "blob": "bd3eaaf54a990f8cd4db07afd8160a76f7d9862f",
             "content": "sha256:d22e3355f747aa5f94eb193735d9cc713b9ec82dcaf3d7fc7159f97de74a0f8e",
             "locator": {
               "end": 3180,
@@ -237,7 +237,7 @@
         "sha256:b19912ac599a9c0460aac567fdd0643e4f3e3c318a66ddf88bad2a996010a638",
         "sha256:ff4bc8c318fee77caaa7c8899d252cd907a09009fa52f72db5cb4e2d38d2ed6f"
       ],
-      "reason": "The count clause said 196; at the post-maintenance base the profile declares and observes 197 because L10 added mcp/tests/test_tool_progress.py as a reader and the tip commit 9366a2c17 declared it, moving the coupled selector configurationDigest to 5a2652c4 and the canonical profileDigest to 87df2e68. The clause states 197 and the ownership graph resolves the declaration. At the post-sync candidate the two enforcement realizations on the profile were re-anchored at their own locators (line 112's canonical profileDigest is now 78624f47b457ac0171b9a4be0300948f7e73ac39735c854bde94698097d222d3; line 3180's selector configurationDigest 5a2652c4e326f806c463ec8233cfef021f523e2a1b57285f556cc04dafd56e8c still equals ownership_configuration_digest()), and the declaration realization RLZ-0D0535 on REPOSITORY_TEST_INPUT_CONSUMERS was re-anchored at the same symbol with the merged candidate's consumer table. The 197-entry declaration is unchanged.",
+      "reason": "The 5400 ruling edited the profile's python-suite timeoutSeconds from 3600 to 5400, moving the canonical profileDigest at line 112 to 4832930002deccc0192383f7ab4c4143ee7b2ebbe3ca581abae2be266390d7bc and the profile blob to bd3eaaf5; the selector configurationDigest at line 3180 remains 5a2652c4e326f806c463ec8233cfef021f523e2a1b57285f556cc04dafd56e8c and still equals ownership_configuration_digest(). RLZ-DWBCCP and RLZ-NWT7HW were re-anchored at their own lines, and RLZ-0D0535 on REPOSITORY_TEST_INPUT_CONSUMERS still carries the 197-entry declaration unchanged.",
       "revision": 2,
       "subject": "INV-FRMTDQ"
     },
@@ -322,10 +322,10 @@
       "items": [
         "sha256:2273b0c0f1672771f68c2e0c043887fe74a1b8a6ca7a2180de0798c2c5d026f6"
       ],
-      "reason": "The card and its references were brought to the post-sync candidate: reference 2 was re-authored to the candidate's line range, and the profile's pin, image and digest claims still agree with the file.",
+      "reason": "The profile card's references and its five realization anchors were re-measured at the 5400 candidate: the python-suite timeout row and the canonical profileDigest line moved, while the selector configurationDigest and the other rows are unchanged, so the card's statements still bind the current profile.",
       "sources": [
         {
-          "blob": "642fa1c4b9a9080d346c177356a3d2c4e8656c22",
+          "blob": "bd3eaaf54a990f8cd4db07afd8160a76f7d9862f",
           "path": "mcp/certification-profile-v1.json"
         }
       ],
@@ -478,8 +478,8 @@
         },
         {
           "after": {
-            "blob": "642fa1c4b9a9080d346c177356a3d2c4e8656c22",
-            "content": "sha256:e61fcf80357541c0460e134287063aea50911a587fd56707bfb008c9d4b86409",
+            "blob": "bd3eaaf54a990f8cd4db07afd8160a76f7d9862f",
+            "content": "sha256:386d221fa079eda458c70ea8669d340520dd5f501b00960d71482ad5aa4c5b78",
             "locator": {
               "kind": "file"
             },
@@ -502,7 +502,7 @@
         "sha256:d0665013166f9ed2fb55684251fe0336ef3930052fdfde267732bab01b9e35da",
         "sha256:d0b78e87bdcd92a692c581919577d5c87f25e7b7fa829b6a110388c3e69d48fd"
       ],
-      "reason": "The whole-file primary-authority realization RLZ-SM460F on mcp/certification-profile-v1.json was re-anchored at the candidate tree, and this leaf recorded the Gate-1 rail-set proof PRF-ER8AYM: its case compiles the plan from the shipped profile and asserts the executed Gate-1 rails are exactly the 22 declared rails with no provider-runtime rail. The rail list still declares each identity.railId with its gate and adapter and still omits provider-runtime-integration, and this leaf renewed the profile's measured and declared digests against their owners rather than leaving them stale, which is what the rule asks.",
+      "reason": "Re-anchored the whole-file primary-authority realization RLZ-SM460F on mcp/certification-profile-v1.json at the 5400 candidate. The rail list still declares each identity.railId and still omits provider-runtime-integration, and the Gate-1 rail-set proof PRF-ER8AYM still resolves at the new tree.",
       "revision": 1,
       "subject": "INV-BXWQRD"
     },
@@ -795,8 +795,8 @@
       "covers": [
         {
           "after": {
-            "blob": "642fa1c4b9a9080d346c177356a3d2c4e8656c22",
-            "content": "sha256:e61fcf80357541c0460e134287063aea50911a587fd56707bfb008c9d4b86409",
+            "blob": "bd3eaaf54a990f8cd4db07afd8160a76f7d9862f",
+            "content": "sha256:386d221fa079eda458c70ea8669d340520dd5f501b00960d71482ad5aa4c5b78",
             "locator": {
               "kind": "file"
             },
@@ -818,7 +818,7 @@
       "items": [
         "sha256:adb18866c87ed3dd799902436196b081b7c263bf0a6ba9df79c1f5f2afedc992"
       ],
-      "reason": "The whole-file enforcement realization RLZ-8ZDDHS on mcp/certification-profile-v1.json was re-anchored at the candidate tree. The hook and checker still verify the configured minor and the unresolved uv base without invoking uv, and the profile still requires the runtime and candidate venv proofs by artifact name with refreshed digests.",
+      "reason": "Re-anchored the whole-file enforcement realization RLZ-8ZDDHS on mcp/certification-profile-v1.json at the 5400 candidate. The hook and checker still verify the configured minor and the unresolved uv base without invoking uv, the Linux pidfd check and optional provenance stand, and only the profile's python-suite timeout and canonical digest moved.",
       "revision": 2,
       "subject": "INV-Y2SXDZ"
     },
@@ -846,10 +846,10 @@
       "items": [
         "sha256:f1c613c2e1202635f9257a4ded9d9f6390f2b0d6271ce2edf9788fe73a8a2dad"
       ],
-      "reason": "Reviewed the route overview against the candidate; its prose pins no Dagger, Playwright, Node or Codex version, so no statement needed to change.",
+      "reason": "The mcp overview's row still binds the three changed package-declaration sources at the 5400 candidate; the profile timeout edit changes no package-overview statement.",
       "sources": [
         {
-          "blob": "642fa1c4b9a9080d346c177356a3d2c4e8656c22",
+          "blob": "bd3eaaf54a990f8cd4db07afd8160a76f7d9862f",
           "path": "mcp/certification-profile-v1.json"
         },
         {
@@ -867,8 +867,8 @@
       "covers": [
         {
           "after": {
-            "blob": "642fa1c4b9a9080d346c177356a3d2c4e8656c22",
-            "content": "sha256:e61fcf80357541c0460e134287063aea50911a587fd56707bfb008c9d4b86409",
+            "blob": "bd3eaaf54a990f8cd4db07afd8160a76f7d9862f",
+            "content": "sha256:386d221fa079eda458c70ea8669d340520dd5f501b00960d71482ad5aa4c5b78",
             "locator": {
               "kind": "file"
             },
@@ -890,7 +890,7 @@
       "items": [
         "sha256:0968b0f9949acf23e9969f8890627ab79af581f525abb300ef3a86d22f93333c"
       ],
-      "reason": "The whole-file primary-authority realization RLZ-VY12CQ on mcp/certification-profile-v1.json was re-anchored at the candidate tree after the profile's adapter version, runtime digest, rail digests and profile digest were renewed. The rule is unchanged: the Gate-1 rail still runs the neutral python-typecheck adapter with Pyrefly.",
+      "reason": "Re-anchored the whole-file primary-authority realization RLZ-VY12CQ on mcp/certification-profile-v1.json at the 5400 candidate. The Gate-1 rail still runs the neutral python-typecheck adapter with Pyrefly, and only the profile's timeout and canonical digest moved.",
       "revision": 1,
       "subject": "INV-8B9XTK"
     },
@@ -972,6 +972,25 @@
         "model": "deepseek:deepseek-flash",
         "role": "curator",
         "seat": "1cd6cc6f-c4eb-43e4-8870-98d12d57fb61",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:13f324ab095d6610c0b68772bed8a0f9d74aae903849b717d1ff84803d30543d",
+      "record": "DPD-78737N",
+      "revision": 40,
+      "writer": {
+        "at": "2026-11-29T15:29:37+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L20",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "7c1e5a42-33d9-4f0e-9a51-2f8b6c4d1e07",
         "task": "261125-DEP",
         "unknown": {
           "effort": "the launch receipt does not hold the effort"
