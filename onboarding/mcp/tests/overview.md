@@ -13,6 +13,8 @@ Reference-anchor coverage is split among census classification and captured-inpu
 
 The integration lane selects the crossing dependent writer test once. It checks that the mounted dry plan uses the settled code tree and that the branch name resolves to its commit.
 
+The working-set budget's tests are split by owner: `test_knowledge_index_access_time.py` states the cache's own budget policy (the refused triple, the three eviction classes, the guarantee floor and reported shortfall, the shared tree counted once and the bounded sidecar, and the read-only report), `test_review_master_claim.py` states the repository-qualified claim and its re-derivation from a real task document, `test_review_side_build.py` states that a cold child receives the same claim as its parent, and `test_review_git_trees.py` and `test_review_delivered_comparison.py` read the built sides' `.masters` sidecars. These are declared assertions over fixture worlds; they certify no live host run.
+
 `mcp/tests/test_wave1a_tool_inspections.py` exercises compact inline answer projections (`server_info`, `knowledge_integrity_check`, `worktree_sync`, `knowledge_write`, compact early refusals), omitted generic `outputSchema`/`structuredContent`, merged `ToolAnnotations`, `stdio_probe` text-JSON parsing, the omitted-slug review target guard (exempting atomic-master `record_route_review`), `task_doc.create` slug/repo injection, and MCP-boundary typed refusal conversion; it is declared in `unit-regression` (710 unit-regression, 864 total) and on its four exact consumer rows in `evidence-lifecycle.toml` (source declarations, not execution). `STALE_BASE_RAISERS` in `workflow_chain_guidance_test_support.py` is now empty (`frozenset()`) because `worktree_closeout_preview` returns a structured source-lineage refusal.
 
 `mcp/tests/test_standalone_master_pr_finalize.py` exercises BUG-R59@v1 PR-landed standalone master finalization and record-landing abandoned-contract refusal, and is declared in `integration` (126 integration, 864 total) and as an exact consumer of `_user_settings_guard.py`, portable Node-profile `package-lock.json`, and `tool_answer_l111_test_support.py` (source declarations, not execution). `mcp/tests/test_provider_limit_suppression.py` exercises BUG-R60@v1 window-scoped provider-limit suppression (sidecar persistence/pruning, single- and multi-window projection, causal live-turn MCP hook, and `agents-remember provider-limits` CLI), and is declared in `unit-regression` (710 unit-regression, 864 total) and as an exact consumer of `_user_settings_guard.py`, portable Node-profile `package-lock.json`, and `paseo_runtime_test_support.py` (source declarations, not execution). `mcp/tests/test_held_reset_delivery.py` exercises durable held-reset scheduling, startup adoption of aged legacy waits, ordered post-reset delivery, generation fencing, and bounded multi-recipient pool overlap, and is declared in `unit-regression` (710 unit-regression, 864 total) and on five existing shared support/fixture consumer rows (source declarations, not execution).
@@ -682,7 +684,9 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 - The request head for 500 invariants is checked against actual two-read h11 parsing and foreground/daemon-child plus reload configuration. [1794]
 
+
 - The landed-leaf test opens the delivered code and memory commits, keeps the earlier numbered comparison and asserts each comparison's counts. A separate case refuses when Git cannot produce the delivered pair. [1796]
+
 
 - Cardless source-map cases inspect real writer rows while preserving the mixed-group qualification. [1797]
 
@@ -1114,7 +1118,9 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 - The definition-scope tests check native MCP, finite CLI, dashboard and detached quality boundaries. The journal cases distinguish request-local reuse from process ownership. [1838]
 
-- The build-identity tests cover loaded-build isolation, reuse after restart, private unknown-build reads, cold lookup contention, failure and retry, and temporary-file eviction. [1839]
+
+- The build-identity tests cover the format and record-model namespace, code-change reuse, record-model rebuild, old-name and serving-digest names, private unknown-build reads, cold lookup contention, failure and retry, and temporary-file eviction. [1839]
+
 
 - test_curator_coherence_measured_quality.py declares focused checks for unchanged quality after publication, measured-binding invalidation and historical record readability; this is source-described coverage, not a new test execution. [1840]
 
@@ -1227,17 +1233,44 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 - The registered admission refusal addresses only the addressed contract's own state. [1603]
 - Registered preview preserves startup/Git state while checking call records. [1706]
 - The real paired-enclosure fixture initializes and verifies its empty repository lock before measuring refusal. [1773]
+
 - `mcp/tests/test_family_row_writer_gate_alignment.py` exercises BUG-R57@v1 writer-gate family-row alignment (empty-family `examined` admission and departed-member base-revision fallback) and is registered in `unit-regression` and the lifecycle catalog's four consumer rows (710 unit-regression, 864 total). [1901]
+
+
 - The current lifecycle catalog declares test_knowledge_leaf_read.py as an exact consumer of mcp/tests/_user_settings_guard.py, mcp/tests/anchor_fixture_models.py, mcp/tests/fixtures/repository_profiles/node/package-lock.json, mcp/tests/knowledge_index_test_support.py, mcp/tests/knowledge_rows_test_support.py. These current declarations establish no test execution or acceptance. The `anchor_fixture_models.py` artifact row declares `test_knowledge_leaf_read.py` as an exact consumer. The `fixtures/repository_profiles/node/package-lock.json` artifact row declares `test_knowledge_leaf_read.py` as an exact consumer. The `knowledge_index_test_support.py` artifact row declares `test_knowledge_leaf_read.py` as an exact consumer. The `knowledge_rows_test_support.py` artifact row declares `test_knowledge_leaf_read.py` as an exact consumer. [1902]
+
+
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3 with 18 contracts and 124 artifacts. The lane catalog selects 864 distinct modules across seven lane identities. These source declarations establish no execution or passing result. [1903]
+
+
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3 with 18 contracts and 124 artifacts. The lane catalog selects 864 distinct modules across seven lane identities. These source declarations establish no execution or passing result. [1904]
+
+
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3 with 18 contracts and 124 artifacts. The lane catalog selects 864 distinct modules across seven lane identities. These source declarations establish no execution or passing result. [1905]
+
+
 - The evidence registry has twelve exact-consumer rows that name `mcp/tests/test_terminal_blocker_reasons.py`. [1906]
+
+
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3 with 18 contracts and 124 artifacts. The lane catalog selects 864 distinct modules across seven lane identities. These source declarations establish no execution or passing result. [1907]
+
+
 - The lifecycle catalog declares test_landing_report.py among the consumers of _user_settings_guard.py, curator_coherence_test_support.py and the Node package-lock fixture; this named subset is not its whole declared artifact population. These are declarations and source assertions, not a fresh run. The `curator_coherence_test_support.py` artifact row declares `test_landing_report.py` as an exact consumer. The `fixtures/repository_profiles/node/package-lock.json` artifact row declares `test_landing_report.py` as an exact consumer. ENVELOPE_LOSING_RAISERS is empty. The sweep compares its observed error-arm population with that pin. No executable STATE_DEPENDENT_RAISERS or ambient lifecycle-state matrix remains in the sweep support. None remains in the entry-point world. None remains in the sweep module. lifecycle_finalize_task has an ordinary contract-addressed dry-run request in the main benign table. [1908]
+
+
 - The current lifecycle catalog declares test_landing_report.py as an exact consumer of mcp/tests/_user_settings_guard.py, mcp/tests/curator_coherence_test_support.py, mcp/tests/fixtures/repository_profiles/node/package-lock.json, mcp/tests/landing_report_test_support.py. These are source declarations, not invocation, code delivery or acceptance evidence. The `curator_coherence_test_support.py` artifact row declares `test_landing_report.py` as an exact consumer. The `fixtures/repository_profiles/node/package-lock.json` artifact row declares `test_landing_report.py` as an exact consumer. The `landing_report_test_support.py` artifact row declares `test_landing_report.py` as an exact consumer. [1909]
+
+
 - The after-discovery test source uses two fresh autoStart=true processes to assert one joint outside-scratch sweep and dashboard-supervision start across the event-loop scheduling and no-list first-call paths. The launchers and reconciliation seam are recorders. The source catalogs declare 18 lifecycle contracts, 124 artifacts and 864 distinct selected test modules. These declarations establish no new invocation or passing result. [1910]
+
+
 - `mcp/tests/test_githooks_l29_repairs.py` and `mcp/tests/test_sync_commit_check.py` are selected in `unit-regression` and declared as exact consumers in the evidence lifecycle catalog. [1911]
+
+
 - `mcp/tests/test_master_end_document_staleness.py` exercises BUG-R56@v1 master-end document staleness across real repositories and is registered in `unit-regression` and the lifecycle catalog's settings-guard and Node-lockfile consumer rows. [1912]
+
+
 - The current unit-regression lane selects test_knowledge_leaf_read.py. The current lifecycle catalog declares test_knowledge_leaf_read.py as an exact consumer of mcp/tests/_user_settings_guard.py, mcp/tests/anchor_fixture_models.py, mcp/tests/fixtures/repository_profiles/node/package-lock.json, mcp/tests/knowledge_index_test_support.py, mcp/tests/knowledge_rows_test_support.py. These current declarations establish no test execution or acceptance. The `anchor_fixture_models.py` artifact row declares `test_knowledge_leaf_read.py` as an exact consumer. The `fixtures/repository_profiles/node/package-lock.json` artifact row declares `test_knowledge_leaf_read.py` as an exact consumer. The `knowledge_index_test_support.py` artifact row declares `test_knowledge_leaf_read.py` as an exact consumer. The `knowledge_rows_test_support.py` artifact row declares `test_knowledge_leaf_read.py` as an exact consumer. [1921]
+
+
 - `mcp/tests/test_provider_limit_suppression.py` exercises BUG-R60@v1 window-scoped provider-limit suppression and is registered in `unit-regression` and the lifecycle catalog's three consumer rows (710 unit-regression, 864 total). [1922]

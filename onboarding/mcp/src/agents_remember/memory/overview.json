@@ -54,10 +54,10 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4f1244576085e8ba13bc7c3aef0999d9b4190e28",
-            "content": "sha256:e2f6bebd7be6109ebea30c610ee8a66bfe9863304754d9e49708951ada31b784",
+            "blob": "4f3a9babdf7725d727b0cd95ecffc2419c701756",
+            "content": "sha256:3936711e34474730a49f554f63c4df87380be03dbbd33a39c230b757c0df7253",
             "locator": {
-              "end": 20,
+              "end": 21,
               "kind": "line_range",
               "start": 1
             },
@@ -202,10 +202,10 @@
         },
         {
           "anchor": {
-            "blob": "4f1244576085e8ba13bc7c3aef0999d9b4190e28",
-            "content": "sha256:e2f6bebd7be6109ebea30c610ee8a66bfe9863304754d9e49708951ada31b784",
+            "blob": "4f3a9babdf7725d727b0cd95ecffc2419c701756",
+            "content": "sha256:3936711e34474730a49f554f63c4df87380be03dbbd33a39c230b757c0df7253",
             "locator": {
-              "end": 20,
+              "end": 21,
               "kind": "line_range",
               "start": 1
             },
@@ -1636,12 +1636,12 @@
       ]
     },
     "175": {
-      "note": "KnowledgeIndexCache binds its namespace to the loaded build digest and uses a private namespace when that digest is unavailable; only known-build datasets are reused.",
+      "note": "KnowledgeIndexCache names its shared namespace by the index format and the record-model revision, and uses a private namespace when the loaded build identity is unknown; the loaded build digest is metadata and the known-build gate, never part of the name.",
       "targets": [
         {
           "anchor": {
-            "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
-            "content": "sha256:ebbefa18e4e6bb0a5d5bc0264b95dd1e55b6c07b1e677c598fbe5695578e92ee",
+            "blob": "12b67c697c437917bf2e6ccf722a505411243a15",
+            "content": "sha256:7de440467aa7b889eddd10d1cf3906be8c1d56f053023995df48ae9682b44f4a",
             "locator": {
               "kind": "symbol",
               "name": "KnowledgeIndexCache"
@@ -1657,7 +1657,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
+            "blob": "12b67c697c437917bf2e6ccf722a505411243a15",
             "content": "sha256:64fa384d22f9e7615b8ba450d935ee1f924842b3dbf96effc711a799a5e5409c",
             "locator": {
               "kind": "symbol",
@@ -2651,7 +2651,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8868e891455a10b3b6cf8fff6b83f31a7f06ec9b",
+            "blob": "968929a7cec11b5b8f9eaa45651e9fcbc6b6a864",
             "content": "sha256:5a39fd607817730e30faae344dce300b1a30944d19b87bb94c19998ed23d4f67",
             "locator": {
               "kind": "symbol",

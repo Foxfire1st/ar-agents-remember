@@ -12,9 +12,9 @@
 
 ### Logic
 
-- The package map names `tree`, `build`, `projection`, `query` and `cache`. `with_prose_companions` is public: nonexcluded onboarding Markdown and Markdown beside indexed record JSON ride as unparsed bytes for card/record comparison, never parsed JSON. The index remains derived-only and is never a write authority.
+- The package map names `tree`, `build`, `projection`, `query`, `cache`, `budget` and `attribution`. `with_prose_companions` is public: nonexcluded onboarding Markdown and Markdown beside indexed record JSON ride as unparsed bytes for card/record comparison, never parsed JSON. The index remains derived-only and is never a write authority.
 
-- The cache groups files by the index format, record-model revision and memory-tree key; `open_cached_index` exposes read-only reuse of an existing matching file.
+- The cache groups files by the index format, record-model revision and memory-tree key; `open_cached_index` exposes read-only reuse of an existing matching file. `budget.py` owns the working-set budget and its eviction order, and `attribution.py` owns the per-master claim recorded in a bounded sidecar and re-derived from the master's document.
 
 - `__all__` re-exports `RecordStanding`, `RecordWriter`, and the FTS5 search surface (`ALLOWED_SEARCH_KINDS`, `DEFAULT_SEARCH_KINDS`, `FtsHit`) from `.fts` alongside the public names of those modules, so callers (`application/published_intent.py`, `mcp/tools/knowledge.py`, `cli/knowledge_index.py`) import from the package.
 
@@ -57,8 +57,13 @@ No meaningful cross-repo references found: the index reads one memory tree, addr
 
 No cross-repo boundary is crossed by this file.
 
+
 - The package map and the rule that no writer writes the index and it is never merged. [1]
+
 - Public index surface includes prose companions without making prose an indexed model. [3]
 
+
 - The public lookup types include record standing and its writer projection. [5]
+
+
 - The re-exported public surface, including FTS5 search kinds and `FtsHit` from `.fts`. [2]

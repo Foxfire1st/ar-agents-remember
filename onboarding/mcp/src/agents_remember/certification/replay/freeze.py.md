@@ -56,7 +56,9 @@ No Domain Documentation source is configured for this memory root. The governing
 - Semantic text is nonblank and unpadded. [4]
 - Content digests follow the shared certification digest helper. [5]
 - Incomparability findings use the shared typed finding contract. [6]
+
 - Pair refusal raises the shared certification contract error. [7]
+
 - The population row vocabulary lives in the replay models module. [8]
 - The public subpackage facade re-exports every freeze owner. [9]
 

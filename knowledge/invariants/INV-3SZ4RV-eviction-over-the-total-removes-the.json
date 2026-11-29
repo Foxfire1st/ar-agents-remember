@@ -1,0 +1,53 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test"
+    ],
+    "justification": "Four cases exercise the three removal classes, the guarantee floor and the reported shortfall directly over the cache and its budget."
+  },
+  "applicability": "Every cache eviction pass over the byte budget.",
+  "conditions": [
+    "The pass removes the files only retired or completed masters hold first, least recently used first.",
+    "It then removes the least recently used files of active masters above their ceiling.",
+    "It then removes the least recently used files across active masters, never taking an active master below its guarantee.",
+    "A total that still exceeds the budget because the active guarantees do reports the shortfall and keeps the guarantees."
+  ],
+  "exclusions": [
+    "The age pass, which removes files unused longer than the maximum age before the budget order runs.",
+    "The file just built or opened, which no pass removes."
+  ],
+  "id": "INV-3SZ4RV",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_knowledge_index_access_time.py::test_a_retired_masters_file_is_evicted_before_an_active_masters",
+        "mcp/tests/test_knowledge_index_access_time.py::test_an_active_master_above_its_ceiling_loses_its_least_recently_used_files",
+        "mcp/tests/test_knowledge_index_access_time.py::test_an_active_master_is_never_evicted_below_its_guarantee",
+        "mcp/tests/test_knowledge_index_access_time.py::test_a_guarantee_shortfall_is_reported_and_no_master_is_evicted_below_its_floor"
+      ],
+      "path": "261128-LRL-L4-curator-handoff-a"
+    },
+    "handoffEntry": "LRL-R04/eviction-order",
+    "leaf": "261128-LRL-L4",
+    "task": "261128-LRL"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Eviction over the total removes the files only retired or completed masters hold first, then the least recently used files of active masters above their ceiling, then the least recently used files across active masters, never takes an active master below its guarantee, and reports the shortfall it cannot fit.",
+  "supersedes": [],
+  "title": "Eviction takes retired masters first and never breaks a guarantee",
+  "writer": {
+    "at": "2026-11-29T15:58:50+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261128-LRL-L4",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "0e3efc60-253b-555d-9ae5-4de3b4b4aadf",
+    "task": "261128-LRL",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

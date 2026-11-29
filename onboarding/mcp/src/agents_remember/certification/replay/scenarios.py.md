@@ -46,7 +46,9 @@ No Domain Documentation source is configured for this memory root. The governing
 - Scenarios consume the measured evidence envelope and rail placement vocabulary. [3]
 - Certification contract findings carry typed refusal details. [4]
 - Rail identity binds its declared rail id and version. [5]
+
 - Unknown scenario ids raise the shared certification contract error. [6]
+
 - The comparison builder evaluates all scenarios over measured evidence. [7]
 - The facade exports replay scenarios and their evaluators alongside shared replay contracts. [8]
 

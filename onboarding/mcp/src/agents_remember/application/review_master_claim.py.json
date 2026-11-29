@@ -1,0 +1,25 @@
+{
+  "path": "mcp/src/agents_remember/application/review_master_claim.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "03dae33ea3050c61bfe831d3c32844ac4360d14d",
+        "content": "sha256:5c265c33483434c2047208480bd4be81cb4febf9bf2e1fe1d96f7e4c01068229",
+        "locator": {
+          "kind": "symbol",
+          "name": "master_claim"
+        }
+      },
+      "id": "RLZ-PN37J3",
+      "invariant": "INV-TPVGD9",
+      "origin": {
+        "handoffEntry": "LRL-R04/review-claim",
+        "leaf": "261128-LRL-L4"
+      },
+      "rationale": "A review open derives its claim from its own task root: repository, master name and the master document path, with the state read now.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {},
+  "schema": "ar-onboarding-file/v1"
+}

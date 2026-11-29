@@ -4,7 +4,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "bc638f5e47c02721604a66086ebc28876ec93f4c",
+        "blob": "1c6b2aea36d81888824f513266b55fc0ebee9438",
         "content": "sha256:60ca04320f4b7404fedfe7f2805b5f467ec0456308bc98e463b8c51af6615f9c",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "bc638f5e47c02721604a66086ebc28876ec93f4c",
-        "content": "sha256:9bf4e1e3d753bd5a6fd2070b32e9c81f1ada34a122b0a1a82f7981ab2e12b42b",
+        "blob": "1c6b2aea36d81888824f513266b55fc0ebee9438",
+        "content": "sha256:55d106b443855eff4df1afa834d966b8d6145696816a45e934123b61cd5abccc",
         "locator": {
           "kind": "symbol",
           "name": "_bound_knowledge"
@@ -38,7 +38,7 @@
     },
     {
       "anchor": {
-        "blob": "bc638f5e47c02721604a66086ebc28876ec93f4c",
+        "blob": "1c6b2aea36d81888824f513266b55fc0ebee9438",
         "content": "sha256:f17f1fac35685d723b396fe3ab0f16850dad7d409ed3c9f8215e03adc5bbf52f",
         "locator": {
           "kind": "symbol",
@@ -55,7 +55,7 @@
     },
     {
       "anchor": {
-        "blob": "bc638f5e47c02721604a66086ebc28876ec93f4c",
+        "blob": "1c6b2aea36d81888824f513266b55fc0ebee9438",
         "content": "sha256:7ca3162b210e28ae0b41ff020882d0b9ec231cc4ff6de3e8094ac12962e5256b",
         "locator": {
           "kind": "symbol",
@@ -69,6 +69,25 @@
       },
       "rationale": "Answers whether the requested comparison's own knowledge links the path. It uses only the knowledge bound to that comparison (_bound_knowledge), requires the exact spelling to be anchor-shaped with no nearby match, reads each half for an anchor at exactly that path, and reports the linking sides; the result is undetermined when a half could not be read.",
       "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "1c6b2aea36d81888824f513266b55fc0ebee9438",
+        "content": "sha256:55d106b443855eff4df1afa834d966b8d6145696816a45e934123b61cd5abccc",
+        "locator": {
+          "end": 283,
+          "kind": "line_range",
+          "start": 206
+        }
+      },
+      "id": "RLZ-P1ACJ6",
+      "invariant": "INV-TPVGD9",
+      "origin": {
+        "handoffEntry": "LRL-R04/review-claim",
+        "leaf": "261128-LRL-L4"
+      },
+      "rationale": "The contract-bound source realization passes the claim when it has a contract, so the bound knowledge it reads belongs to the same working set.",
+      "role": "enforcement"
     }
   ],
   "references": {
@@ -77,7 +96,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bc638f5e47c02721604a66086ebc28876ec93f4c",
+            "blob": "1c6b2aea36d81888824f513266b55fc0ebee9438",
             "content": "sha256:642a33520a4855350b8cd15cd593137092121144199767d332de1194ca3c1ba7",
             "locator": {
               "end": 38,
@@ -354,7 +373,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bc638f5e47c02721604a66086ebc28876ec93f4c",
+            "blob": "1c6b2aea36d81888824f513266b55fc0ebee9438",
             "content": "sha256:fbfa27ba7f4e377a8146bc2be877018c20c7259092d18207098b623b97f3da57",
             "locator": {
               "kind": "symbol",
@@ -365,7 +384,7 @@
         },
         {
           "anchor": {
-            "blob": "bc638f5e47c02721604a66086ebc28876ec93f4c",
+            "blob": "1c6b2aea36d81888824f513266b55fc0ebee9438",
             "content": "sha256:a4250d94ee4e3060b3a62b111181d52da347dd0ac233571beddd00627027c5eb",
             "locator": {
               "kind": "symbol",
@@ -381,7 +400,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bc638f5e47c02721604a66086ebc28876ec93f4c",
+            "blob": "1c6b2aea36d81888824f513266b55fc0ebee9438",
             "content": "sha256:e38536d621ff2f1518f2d862f59e980f3b720a7be1752b531ee2256e6186b1e1",
             "locator": {
               "kind": "symbol",
@@ -397,17 +416,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bc638f5e47c02721604a66086ebc28876ec93f4c",
-            "content": "sha256:1d48a327261da8e5b431d2148745fd5f228e87171e9b8e12a8113c31c32ccb4d",
-            "locator": {
-              "kind": "file"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "bc638f5e47c02721604a66086ebc28876ec93f4c",
+            "blob": "1c6b2aea36d81888824f513266b55fc0ebee9438",
             "content": "sha256:7ca3162b210e28ae0b41ff020882d0b9ec231cc4ff6de3e8094ac12962e5256b",
             "locator": {
               "kind": "symbol",
@@ -418,11 +427,21 @@
         },
         {
           "anchor": {
-            "blob": "bc638f5e47c02721604a66086ebc28876ec93f4c",
+            "blob": "1c6b2aea36d81888824f513266b55fc0ebee9438",
             "content": "sha256:2b3c852b39c712c31e4f35eb1a8aca0218ed6d1061b3e1a1cbf0129c139c0c60",
             "locator": {
               "kind": "symbol",
               "name": "_link_of"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "1c6b2aea36d81888824f513266b55fc0ebee9438",
+            "content": "sha256:9b02c20225a6a379b78e7dff253c20659c8299f4e8e406952bfc48991cfe3a2e",
+            "locator": {
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -434,7 +453,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bc638f5e47c02721604a66086ebc28876ec93f4c",
+            "blob": "1c6b2aea36d81888824f513266b55fc0ebee9438",
             "content": "sha256:60ca04320f4b7404fedfe7f2805b5f467ec0456308bc98e463b8c51af6615f9c",
             "locator": {
               "kind": "symbol",
@@ -446,25 +465,25 @@
       ]
     },
     "6": {
-      "note": "**Comparison binding: current pair, recorded superseded pair, or nothing — never the leaf's current knowledge.**\n\nAnchor: `_bound_knowledge`",
+      "note": "**Comparison binding: current pair, recorded superseded pair, or nothing — never the leaf's current knowledge.**",
       "targets": [
         {
           "anchor": {
-            "blob": "bc638f5e47c02721604a66086ebc28876ec93f4c",
-            "content": "sha256:1d48a327261da8e5b431d2148745fd5f228e87171e9b8e12a8113c31c32ccb4d",
+            "blob": "1c6b2aea36d81888824f513266b55fc0ebee9438",
+            "content": "sha256:55d106b443855eff4df1afa834d966b8d6145696816a45e934123b61cd5abccc",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "_bound_knowledge"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "bc638f5e47c02721604a66086ebc28876ec93f4c",
-            "content": "sha256:9bf4e1e3d753bd5a6fd2070b32e9c81f1ada34a122b0a1a82f7981ab2e12b42b",
+            "blob": "1c6b2aea36d81888824f513266b55fc0ebee9438",
+            "content": "sha256:9b02c20225a6a379b78e7dff253c20659c8299f4e8e406952bfc48991cfe3a2e",
             "locator": {
-              "kind": "symbol",
-              "name": "_bound_knowledge"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -476,7 +495,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bc638f5e47c02721604a66086ebc28876ec93f4c",
+            "blob": "1c6b2aea36d81888824f513266b55fc0ebee9438",
             "content": "sha256:682dd73fa5485c414204727b4aa21e2d52846289615981d14d94295fa9f85a91",
             "locator": {
               "kind": "symbol",
@@ -492,7 +511,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bc638f5e47c02721604a66086ebc28876ec93f4c",
+            "blob": "1c6b2aea36d81888824f513266b55fc0ebee9438",
             "content": "sha256:f17f1fac35685d723b396fe3ab0f16850dad7d409ed3c9f8215e03adc5bbf52f",
             "locator": {
               "kind": "symbol",
@@ -503,7 +522,7 @@
         },
         {
           "anchor": {
-            "blob": "bc638f5e47c02721604a66086ebc28876ec93f4c",
+            "blob": "1c6b2aea36d81888824f513266b55fc0ebee9438",
             "content": "sha256:0a05886280855dfafbb50c12daab99692236f88f0b01cef637a2547fff09fb0c",
             "locator": {
               "kind": "symbol",
@@ -519,7 +538,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bc638f5e47c02721604a66086ebc28876ec93f4c",
+            "blob": "1c6b2aea36d81888824f513266b55fc0ebee9438",
             "content": "sha256:de197048b69592f6a2f5db36b73419ab0b4458216a6ba94de800dbcfe96168a4",
             "locator": {
               "kind": "symbol",
