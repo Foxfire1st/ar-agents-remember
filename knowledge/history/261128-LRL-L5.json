@@ -1,0 +1,1390 @@
+{
+  "closed": true,
+  "leaf": "261128-LRL-L5",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-11-29T22:41:29+01:00",
+      "by": "agent",
+      "effort": "unknown",
+      "harness": "hermes",
+      "leaf": "261128-LRL-L5",
+      "model": "deepseek:deepseek-flash",
+      "role": "curator",
+      "seat": "912e9c99-e045-5062-9cca-43c4e837cf08",
+      "task": "261128-LRL",
+      "unknown": {
+        "effort": "the launch receipt does not hold the effort"
+      }
+    },
+    "reviewer": {
+      "at": "2026-11-29T22:41:29+01:00",
+      "by": "agent",
+      "effort": "unknown",
+      "harness": "hermes",
+      "leaf": "261128-LRL-L5",
+      "model": "deepseek:deepseek-flash",
+      "role": "reviewer",
+      "seat": "51dc3d52-ae95-57fb-8921-ea1c15e52efa",
+      "task": "261128-LRL",
+      "unknown": {
+        "effort": "the launch receipt does not hold the effort"
+      }
+    },
+    "round": 2,
+    "tree": "abf5869efdd8894209419c8c58ebd9a034825898",
+    "verdictRef": "notes/reports/reviewer/51dc3d52-ae95-57fb-8921-ea1c15e52efa/verdict/261128-LRL-L5-memory-verdict.md"
+  },
+  "rows": [
+    {
+      "disposition": "updated",
+      "id": "ROW-05KV77",
+      "items": [
+        "sha256:ee697a4f5cd49f5c94f8fd4905b323bb2aed7f0c5861e5ff4e451dba492a8a01"
+      ],
+      "reason": "The cache paragraph now states that a landing may prewarm the master's next base through the same build path within the budget's free room.",
+      "sources": [
+        {
+          "blob": "96113c0cce7fc0c64f21b09ca0f54b2b32746359",
+          "path": "mcp/src/agents_remember/memory/knowledge_index/__init__.py"
+        },
+        {
+          "blob": "fde6f54816f48035b742a803d60c1c9ff942a901",
+          "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/memory/overview"
+    },
+    {
+      "considered": [],
+      "disposition": "no_family",
+      "id": "ROW-0AFEZ9",
+      "items": [],
+      "reason": "The prewarm rules stand alone: no family's guarantee covers a landing-time speculative build, and the cache rules the brief reviewed belong to no family.",
+      "revision": 1,
+      "subject": "membership:INV-HRCME4"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-5YPFVJ",
+          "revision": 4
+        },
+        {
+          "id": "INV-KE2ZHT",
+          "revision": 2
+        },
+        {
+          "id": "INV-KJN5GP",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-0D1DEH",
+      "items": [
+        "sha256:a17458178fa776633f5cfdd5c23d35e50721e6c04675a22cc927ff831237d185"
+      ],
+      "reason": "The family guarantee is unchanged; the register's new review_prewarm row is another reset owner outside this family's members, and every examined member remains current.",
+      "revision": 5,
+      "subject": "FAM-3FTGSA"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-0S6387",
+      "items": [
+        "sha256:bfe825925bbf546155d9e7093e371f7c9d4a4065657ac41d5ad1d1a9b8f20624"
+      ],
+      "reason": "The card's Conventions now state the private fake clock and the shared HANG_GUARD_SECONDS bound, so no case compares a real elapsed time with a bound.",
+      "sources": [
+        {
+          "blob": "0a752a8c6c556529ca27480be1b2a73d9e94cdf2",
+          "path": "mcp/tests/test_review_prewarm.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_review_prewarm.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-1KB5YJ",
+      "items": [
+        "sha256:6c9173152a6adcc252add928e06153623fae5a1bc68012ac493b8d820af2cfa3"
+      ],
+      "reason": "The three outcome constructors only format a PrewarmOutcome from the prewarm rules; the rules themselves are recorded on handoff:LRL-R05/skips-and-failures and handoff:LRL-R05/report-line.",
+      "subject": "hunk:sha256:6c9173152a6adcc252add928e06153623fae5a1bc68012ac493b8d820af2cfa3"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-2B3PCV",
+      "items": [
+        "sha256:64f40d463e9929b0eaba56f2d11d9ca5daa8fcb1f530139a4a256d188b8a5f55"
+      ],
+      "reason": "The added typing import only names the outcome's state type; no runtime behavior changed.",
+      "subject": "hunk:sha256:64f40d463e9929b0eaba56f2d11d9ca5daa8fcb1f530139a4a256d188b8a5f55"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "68d93ce2c9d614ee8de561c18def9f4a61b797b2",
+            "content": "sha256:8d9b7756752afe3b86a03c7da12f68b940095da81db8f72e616435ab54e06ebc",
+            "locator": {
+              "kind": "symbol",
+              "name": "worktree_integrate_tool"
+            },
+            "path": "mcp/src/agents_remember/application/worktree_tools.py"
+          },
+          "before": {
+            "blob": "04140c248f496d59ae76fdda5f7c8a7d5bec193b",
+            "content": "sha256:438b89c6e0cc2297422d8e105e2d76877828e4f5288bf43a2f07e995c7b3c960",
+            "locator": {
+              "kind": "symbol",
+              "name": "worktree_integrate_tool"
+            },
+            "path": "mcp/src/agents_remember/application/worktree_tools.py"
+          },
+          "id": "RLZ-ZXXWXZ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-2J4YZ0",
+      "items": [
+        "sha256:5b924fcf20f45a974b8386c32cfda3d258addfd7c4e0c0c588ebe6b74b2712ec"
+      ],
+      "reason": "The rule is unchanged; the integration realization moved when the tool gained the out-of-band prewarm request, which runs only after the call has returned its result.",
+      "revision": 1,
+      "subject": "INV-760TKM"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-35F8RS",
+      "items": [
+        "sha256:24525506b5077231b959f58befd9a6c8e8199a2ce57c7e11076b7388e7149bb1"
+      ],
+      "reason": "A Prewarm consumer registration section records test_review_prewarm.py on the five existing support/fixture rows; the 18 contract and 124 artifact populations are unchanged.",
+      "sources": [
+        {
+          "blob": "fa5aaff0d42b399fe1fd97c4280f5040a2abf761",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/evidence-lifecycle.toml"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-3KEF8R",
+      "items": [
+        "sha256:aef8911699a36f01262c8b44e900a38050f79be6d55f8c5f135b11327d9f10cc"
+      ],
+      "reason": "The test_review_prewarm paragraph now states that the no-answer case drives a fake clock and the short waits use HANG_GUARD_SECONDS; the other catalog counts and paragraphs are unchanged.",
+      "sources": [
+        {
+          "blob": "fa5aaff0d42b399fe1fd97c4280f5040a2abf761",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        },
+        {
+          "blob": "7a81036a8146f9f23dfceebf34149512dd8f9dfe",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        },
+        {
+          "blob": "0a752a8c6c556529ca27480be1b2a73d9e94cdf2",
+          "path": "mcp/tests/test_review_prewarm.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-3X2F4B",
+      "items": [
+        "sha256:b98b74fde96822d6e6425e6cf9673f7b054c604abdc1f53bc049e19851dc1b03"
+      ],
+      "reason": "The docstring addition describes the prewarm the entries record; a comment carries no separate rule.",
+      "subject": "hunk:sha256:b98b74fde96822d6e6425e6cf9673f7b054c604abdc1f53bc049e19851dc1b03"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-4MKHZN",
+      "items": [
+        "sha256:a4a7be8b45b4799598f7f6e6c6003e8115c0b621d0957d41f1a92481d11e0406"
+      ],
+      "reason": "The route overview's account of the testing supports remains current; the new register row is a concrete detail the file card carries, not a change to the route's meaning.",
+      "sources": [
+        {
+          "blob": "04cd7abc1b3856990bf09d7bf1b06dc8e7970582",
+          "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+        }
+      ],
+      "subject": "onboarding:mcp/test_support/agents_remember_test_support/testing/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-5CJPQ7",
+      "items": [
+        "sha256:57ae0d88b8334083f63516fe766ccd8c97e520ea1fc90b3906358861576dc2f0"
+      ],
+      "reason": "The import makes the prewarm request available to the integration tool; the request rule is recorded on handoff:LRL-R05/landing-request.",
+      "subject": "hunk:sha256:57ae0d88b8334083f63516fe766ccd8c97e520ea1fc90b3906358861576dc2f0"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "fde6f54816f48035b742a803d60c1c9ff942a901",
+            "content": "sha256:8e0297c4b5af2438b6cbd59b39cfc00808a52575247f79943477a9260699605e",
+            "locator": {
+              "kind": "symbol",
+              "name": "KnowledgeIndexCache"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+          },
+          "before": {
+            "blob": "12b67c697c437917bf2e6ccf722a505411243a15",
+            "content": "sha256:7de440467aa7b889eddd10d1cf3906be8c1d56f053023995df48ae9682b44f4a",
+            "locator": {
+              "kind": "symbol",
+              "name": "KnowledgeIndexCache"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+          },
+          "id": "RLZ-8GPEZZ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-71S6DA",
+      "items": [
+        "sha256:743f89f06005d5c096e605d04bf180f5d16fd6627f13e5145939836f1b60d9ce"
+      ],
+      "reason": "The rule is unchanged; the reuse realization moved with cache.py's new prewarm method, which selects the same format-and-revision namespace and keeps the loaded digest as metadata.",
+      "revision": 3,
+      "subject": "INV-AYMK61"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "7a81036a8146f9f23dfceebf34149512dd8f9dfe",
+            "content": "sha256:1fb132008130fdd25ad8c01c33c211cffedf52976e46ca551f02cc8109cc1f6d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "168bb2e4c81c736a0f97704dc27f770541481175",
+            "content": "sha256:4cae5f9e67745e34591e8fbdac01ffca689c559b1003df60b35be2cc8eef08c9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BJ41EY"
+        },
+        {
+          "after": {
+            "blob": "fa5aaff0d42b399fe1fd97c4280f5040a2abf761",
+            "content": "sha256:94091aff5f260c62b6aec2ddf2567cb63520d7360b2c18798a7fa7338c171868",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "17ef6c91cc2706ab0646139d6e6e5ed347f37818",
+            "content": "sha256:7f5f5f658a48d82475a51baf42efbc0d2645325e432fbd464b4fc247e0cd6c3b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-H44S0N"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-7CX7F8",
+      "items": [
+        "sha256:27896d958807ea9dc25548cb2ac75e62d77c4bf25236638e5e4e04a415fe5f5a"
+      ],
+      "reason": "The rule is unchanged; the scratch-root realization moved with worktree_tools.py, and the landing still names the contract's own enclosure scratch root.",
+      "revision": 1,
+      "subject": "INV-T8672G"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-7WMGRG",
+      "items": [
+        "sha256:c949a9e9d9f9fa1fd65999f228ba9ccd177163880b821529f2fb4df7e0dbd8c6"
+      ],
+      "reason": "The new card explains the landing prewarm's request, bounded child, free-room admission, skip and failure answers, one report line and its evidence.",
+      "sources": [
+        {
+          "blob": "66cccc10319dd7e6069eb64e12e0e4c16d848c39",
+          "path": "mcp/src/agents_remember/application/review_prewarm.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/review_prewarm.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "91709d7e41a8afa6dda622c08aaca89d966bb9e6",
+            "content": "sha256:e83eb95962220c2159664707474fc72527ae34af95da32f0a9c9dbfb230a53f2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/features.md"
+          },
+          "before": {
+            "blob": "bdf6971cfca04c1fee967c2969edeb8b22151d99",
+            "content": "sha256:4172c4f7da3c974049f38040d68bfc09568d08d09b53605bac39762fdc4bb169",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/features.md"
+          },
+          "id": "RLZ-ENHE2G"
+        },
+        {
+          "after": {
+            "blob": "bc96955b384042546e380f9fa5e29ed37268e5a8",
+            "content": "sha256:92f10aee1434f278e310dee1b24292ae6bbf7e370d19d246df2e2c6167e1dcb2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/concepts.md"
+          },
+          "before": {
+            "blob": "9de0f1389c319e955b39957b59d291af66205be9",
+            "content": "sha256:c9842eca3533406b4f4e0960edbd049fe5c0cf69ddcc56163f09a48859f2d3b3",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/concepts.md"
+          },
+          "id": "RLZ-MXG2PQ"
+        },
+        {
+          "after": {
+            "blob": "9bf378f362116af0312be0b7c3c003f763d8c993",
+            "content": "sha256:03e47d58a80496ff3b71e01e31f02526c81c5df98f25c0d881136cc5fde6af39",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/knowledge-system.md"
+          },
+          "before": {
+            "blob": "3b7c5f75e0efb68040f389722739b457ea9f4245",
+            "content": "sha256:82b731366f9af7c97366059335001b02e1194660593b3ae1a2df5d6e981fbb60",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/knowledge-system.md"
+          },
+          "id": "RLZ-QTWS6Q"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-8HAKMQ",
+      "items": [
+        "sha256:21b940a7cb192bb91e82d5ac7fbf701f8bb3ee7a1b8cfc42070b6b616c0a28d3"
+      ],
+      "reason": "The rule is unchanged; the three documentation realizations moved when the prewarm paragraphs shifted docs/concepts.md, docs/features.md and docs/reference/knowledge-system.md, and each still names the same knowledge_read views.",
+      "revision": 1,
+      "subject": "INV-A3XH71"
+    },
+    {
+      "deferralIds": [
+        "DFR-H63EZQ"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-9H9Z0F",
+      "items": [
+        "sha256:23b05243e40f9caac538323264f0d0203e7cdc19ac29c9e2f765ccf70a2e05e5"
+      ],
+      "reason": "The document gained the prewarm sentence and the record was confirmed at the new blob; the concepts it stands on are unchanged, and its deferral was re-deferred to the new blob.",
+      "revision": 40,
+      "subject": "DPD-71WYH4"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-9VQVMN",
+      "items": [
+        "sha256:8e46b8920913a7ea3cedcc64753a6f2a7a9a138f7860d9ebcb29460bd4818a5c"
+      ],
+      "reason": "The Purpose and registration paragraphs now select test_review_prewarm.py once in unit-regression and read 713 unit-regression and 867 total.",
+      "sources": [
+        {
+          "blob": "7a81036a8146f9f23dfceebf34149512dd8f9dfe",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test-evidence-lanes.toml"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-A5SEYH",
+      "items": [
+        "sha256:ef027b39d680ab9f912e0336b48146f13a3e08f8b43980b0f8aee7f50c637cd2"
+      ],
+      "reason": "The weakness still stands: the public reference gained the prewarm paragraphs and still does not name the memory-briefs command; only its whole-file anchor moved with the document.",
+      "revision": 4,
+      "subject": "WKN-97CD8S"
+    },
+    {
+      "considered": [],
+      "disposition": "no_family",
+      "id": "ROW-AAR2KA",
+      "items": [],
+      "reason": "The prewarm rules stand alone: no family's guarantee covers a landing-time speculative build, and the cache rules the brief reviewed belong to no family.",
+      "revision": 1,
+      "subject": "membership:INV-KEPHTW"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "04cd7abc1b3856990bf09d7bf1b06dc8e7970582",
+            "content": "sha256:b86e057259c6622121c9b14952cfacfcc78c8f8a157d84c28cd6f51337ff6153",
+            "locator": {
+              "kind": "symbol",
+              "name": "PROCESS_MUTABLE_STATES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "before": {
+            "blob": "b3f8eb5812526cca0a67ceaa7d0f7155294f13fb",
+            "content": "sha256:6911d6d4327adf2c79e4bf69304f9b0922e6fc4ef61de471438758ea5d7b5ec9",
+            "locator": {
+              "kind": "symbol",
+              "name": "PROCESS_MUTABLE_STATES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "id": "RLZ-C7MAGV"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-ASXZHZ",
+      "items": [
+        "sha256:1276cf580067d5407943963ee643351d46ef0cccb908c3e4d6b78099abad9e52"
+      ],
+      "reason": "The rule is unchanged; its realization on global_state.PROCESS_MUTABLE_STATES moved when the register gained the review_prewarm _PREWARM row, and the register still names the process-state classes the module reset reaches.",
+      "revision": 1,
+      "subject": "INV-7AAS8F"
+    },
+    {
+      "disposition": "still_rejected",
+      "id": "ROW-BWYYD7",
+      "items": [
+        "sha256:4219559d51c9ac887daaf7208f4ebc14909900a8d64e38bffc0a82064dcbb18b"
+      ],
+      "reason": "The shared-daemon alternative still fails on its own measurement: the index build is CPU-bound Python, two threads measured slower than sequential at L4, and this leaf adds one bounded child per landing rather than a shared service. The reconsider_when premise -- concurrent-seat cache rebuilds dominating latency with parallelism available to remove them -- is not shown.",
+      "subject": "reconsider:DEC-RHA6S1#1"
+    },
+    {
+      "considered": [],
+      "disposition": "no_family",
+      "id": "ROW-D2G3D4",
+      "items": [],
+      "reason": "The prewarm rules stand alone: no family's guarantee covers a landing-time speculative build, and the cache rules the brief reviewed belong to no family.",
+      "revision": 1,
+      "subject": "membership:INV-D0JY09"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "04cd7abc1b3856990bf09d7bf1b06dc8e7970582",
+            "content": "sha256:b86e057259c6622121c9b14952cfacfcc78c8f8a157d84c28cd6f51337ff6153",
+            "locator": {
+              "kind": "symbol",
+              "name": "PROCESS_MUTABLE_STATES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "before": {
+            "blob": "b3f8eb5812526cca0a67ceaa7d0f7155294f13fb",
+            "content": "sha256:6911d6d4327adf2c79e4bf69304f9b0922e6fc4ef61de471438758ea5d7b5ec9",
+            "locator": {
+              "kind": "symbol",
+              "name": "PROCESS_MUTABLE_STATES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "id": "RLZ-FXCVRG"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-DYNKBN",
+      "items": [
+        "sha256:0d4f3e196da468efdd91ad83890e929ed1e9a3f17b113f9b0b22ea88eb4d1dbd"
+      ],
+      "reason": "The rule is unchanged; its realization on global_state.PROCESS_MUTABLE_STATES moved when the register gained the review_prewarm _PREWARM row, and the language-catalog owners remain registered for module-boundary isolation.",
+      "revision": 1,
+      "subject": "INV-CSJ1ZD"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-EGD6AT",
+      "items": [
+        "sha256:52c8c9f77fda188cd14f62a96898b085001ddfc590c8d231f5ba68a8e30d30a4"
+      ],
+      "reason": "The document gained the prewarm paragraph and the record was confirmed at the new blob; its knowledge-system statements remain current.",
+      "revision": 20,
+      "subject": "DPD-TXRND9"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "04cd7abc1b3856990bf09d7bf1b06dc8e7970582",
+            "content": "sha256:b86e057259c6622121c9b14952cfacfcc78c8f8a157d84c28cd6f51337ff6153",
+            "locator": {
+              "kind": "symbol",
+              "name": "PROCESS_MUTABLE_STATES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "before": {
+            "blob": "b3f8eb5812526cca0a67ceaa7d0f7155294f13fb",
+            "content": "sha256:6911d6d4327adf2c79e4bf69304f9b0922e6fc4ef61de471438758ea5d7b5ec9",
+            "locator": {
+              "kind": "symbol",
+              "name": "PROCESS_MUTABLE_STATES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "id": "RLZ-1563PY"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-ER6H2T",
+      "items": [
+        "sha256:1be8142860de61694ed6d08a53c8615a0e4976ce50d5e9894e9c7b94e0207d99"
+      ],
+      "reason": "The rule is unchanged; its realization on global_state.PROCESS_MUTABLE_STATES moved when the register gained the review_prewarm _PREWARM row, and the register still lists each process state with its treatment, reason and owner.",
+      "revision": 2,
+      "subject": "INV-KE2ZHT"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-FKMZA0",
+      "items": [
+        "sha256:be28d7bd15544bcc3582b258b44744f78fccc8bc9dc61e680dd3aa682cf1681d"
+      ],
+      "reason": "The card now states that the register also forgets application.review_prewarm._PREWARM and that the module's own reset closes the worker; the rest of the card is unchanged.",
+      "sources": [
+        {
+          "blob": "04cd7abc1b3856990bf09d7bf1b06dc8e7970582",
+          "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+        }
+      ],
+      "subject": "onboarding:mcp/test_support/agents_remember_test_support/testing/global_state.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "fde6f54816f48035b742a803d60c1c9ff942a901",
+            "content": "sha256:c94169830c7fd16d91379ac0d33b0406486f690130094e07e834a9d60067e623",
+            "locator": {
+              "end": 460,
+              "kind": "line_range",
+              "start": 437
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+          },
+          "before": {
+            "blob": "12b67c697c437917bf2e6ccf722a505411243a15",
+            "content": "sha256:7afd2bd02245bc10bd144566505d6d1112d65bebd7168f42cc0f8aca4a842b81",
+            "locator": {
+              "end": 460,
+              "kind": "line_range",
+              "start": 437
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+          },
+          "id": "RLZ-GPBYZ9"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-GKRH9J",
+      "items": [
+        "sha256:5b5b40830956654236cc72309612a7fd21e44448dadd17b8ed024d13efa8bef1"
+      ],
+      "reason": "The rule is unchanged; the cache lock-and-marker realization moved with the added prewarm path, and the locks, directory guard, reuse key, private namespace and keep rule are unchanged.",
+      "revision": 1,
+      "subject": "INV-WQF7HK"
+    },
+    {
+      "deferralIds": [
+        "DFR-0VJYEC"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-H9Q162",
+      "items": [
+        "sha256:0cdb0f3bd357a1e33dca7f9286c9f1d1d7899c1c407a985c79d2bef90927a956"
+      ],
+      "reason": "The document gained the prewarm paragraph and the record was confirmed at the new blob; the features it stands on are unchanged, and its deferral was re-deferred.",
+      "revision": 43,
+      "subject": "DPD-EG5TYT"
+    },
+    {
+      "considered": [],
+      "disposition": "no_family",
+      "id": "ROW-KXSVF6",
+      "items": [],
+      "reason": "The prewarm rules stand alone: no family's guarantee covers a landing-time speculative build, and the cache rules the brief reviewed belong to no family.",
+      "revision": 1,
+      "subject": "membership:INV-J4W42Z"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "7a81036a8146f9f23dfceebf34149512dd8f9dfe",
+            "content": "sha256:1fb132008130fdd25ad8c01c33c211cffedf52976e46ca551f02cc8109cc1f6d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "168bb2e4c81c736a0f97704dc27f770541481175",
+            "content": "sha256:4cae5f9e67745e34591e8fbdac01ffca689c559b1003df60b35be2cc8eef08c9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BNMQ79"
+        },
+        {
+          "after": {
+            "blob": "fa5aaff0d42b399fe1fd97c4280f5040a2abf761",
+            "content": "sha256:94091aff5f260c62b6aec2ddf2567cb63520d7360b2c18798a7fa7338c171868",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "17ef6c91cc2706ab0646139d6e6e5ed347f37818",
+            "content": "sha256:7f5f5f658a48d82475a51baf42efbc0d2645325e432fbd464b4fc247e0cd6c3b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-GEMVNE"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-M1YPD8",
+      "items": [
+        "sha256:51f7b48c9482ee24528e5021360dec5ed412ed75f248f21b1e02ef8e50e072b8"
+      ],
+      "reason": "The rule is unchanged; its realizations moved when worktree_tools.py gained the post-landing prewarm request, and the notification and wake behavior at the new extents is the same.",
+      "revision": 10,
+      "subject": "INV-1ZKP4R"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-MJQWSS",
+      "items": [
+        "sha256:dded4dcd72a68a7f061dd8f0cefed4c74cfd06b1f34b9902198399f0063be6fc"
+      ],
+      "reason": "PrewarmOutcome is the value type the prewarm rules return; it carries no obligation beyond those rules.",
+      "subject": "hunk:sha256:dded4dcd72a68a7f061dd8f0cefed4c74cfd06b1f34b9902198399f0063be6fc"
+    },
+    {
+      "considered": [],
+      "disposition": "no_family",
+      "id": "ROW-MYG3XB",
+      "items": [],
+      "reason": "The prewarm rules stand alone: no family's guarantee covers a landing-time speculative build, and the cache rules the brief reviewed belong to no family.",
+      "revision": 1,
+      "subject": "membership:INV-K3DJQ2"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "04cd7abc1b3856990bf09d7bf1b06dc8e7970582",
+            "content": "sha256:b86e057259c6622121c9b14952cfacfcc78c8f8a157d84c28cd6f51337ff6153",
+            "locator": {
+              "kind": "symbol",
+              "name": "PROCESS_MUTABLE_STATES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "before": {
+            "blob": "b3f8eb5812526cca0a67ceaa7d0f7155294f13fb",
+            "content": "sha256:6911d6d4327adf2c79e4bf69304f9b0922e6fc4ef61de471438758ea5d7b5ec9",
+            "locator": {
+              "kind": "symbol",
+              "name": "PROCESS_MUTABLE_STATES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "id": "RLZ-CSYDPS"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-NEE9RA",
+      "items": [
+        "sha256:dffcd3db287602f90114eb1db90f57ebee7626a180e4a812300e06349265af63"
+      ],
+      "reason": "The rule is unchanged; its realization on global_state.PROCESS_MUTABLE_STATES moved when the register gained the review_prewarm _PREWARM row, and the language caches remain in the closed census.",
+      "revision": 1,
+      "subject": "INV-KQ8BKK"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-NF4E5T",
+      "items": [
+        "sha256:377af4d3a77bd94ff0ffc662078df26ad5fbd3aefee9e133a26d9f2cfde0dd07"
+      ],
+      "reason": "The Logic now states prewarm's cold-path build, free-room admission and no-servable-build skip, and the boundaries state that a speculative prewarm never evicts.",
+      "sources": [
+        {
+          "blob": "fde6f54816f48035b742a803d60c1c9ff942a901",
+          "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/memory/knowledge_index/cache.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-NX021A",
+      "items": [
+        "sha256:5eb2bd1b9b24363ea6e4a4030355649fd64e51d6371b74c78d1eb56399441098",
+        "sha256:7951434b5b2d68b131b41ce31180a32e6eac2d11051d9b1cc0beb34c2aa467ba",
+        "sha256:86f08238211cf0eabfc1ce76093c45bf56c1d8c3f6e849bf511d623126f6d76c"
+      ],
+      "reason": "The package-door card now names PrewarmOutcome among the re-exported cache names.",
+      "sources": [
+        {
+          "blob": "96113c0cce7fc0c64f21b09ca0f54b2b32746359",
+          "path": "mcp/src/agents_remember/memory/knowledge_index/__init__.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/memory/knowledge_index/__init__.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "7a81036a8146f9f23dfceebf34149512dd8f9dfe",
+            "content": "sha256:1fb132008130fdd25ad8c01c33c211cffedf52976e46ca551f02cc8109cc1f6d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "168bb2e4c81c736a0f97704dc27f770541481175",
+            "content": "sha256:4cae5f9e67745e34591e8fbdac01ffca689c559b1003df60b35be2cc8eef08c9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-XQXYDT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-P38871",
+      "items": [
+        "sha256:3c3292b8114b990a3c1b034624e94129018b30f489c5475b4d1503aa8e130a35"
+      ],
+      "reason": "The rule is unchanged; the lane-catalog realization moved when test_review_prewarm.py was added to unit-regression, and every listed module still exists on the tree.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "fde6f54816f48035b742a803d60c1c9ff942a901",
+            "content": "sha256:c94169830c7fd16d91379ac0d33b0406486f690130094e07e834a9d60067e623",
+            "locator": {
+              "end": 460,
+              "kind": "line_range",
+              "start": 437
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+          },
+          "before": {
+            "blob": "12b67c697c437917bf2e6ccf722a505411243a15",
+            "content": "sha256:7afd2bd02245bc10bd144566505d6d1112d65bebd7168f42cc0f8aca4a842b81",
+            "locator": {
+              "end": 460,
+              "kind": "line_range",
+              "start": 437
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+          },
+          "id": "RLZ-3QMPNJ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-QVTCWG",
+      "items": [
+        "sha256:b3b7aa385e1b58528feb79063b9b51534cd6fe2df528ae0c3b83550de2ef5446"
+      ],
+      "reason": "The rule is unchanged; the attribution realization moved with the prewarm path, and a prewarmed entry records the same repository-qualified master claim on publication.",
+      "revision": 1,
+      "subject": "INV-EE0CH3"
+    },
+    {
+      "considered": [],
+      "disposition": "no_family",
+      "id": "ROW-R72F73",
+      "items": [],
+      "reason": "The prewarm rules stand alone: no family's guarantee covers a landing-time speculative build, and the cache rules the brief reviewed belong to no family.",
+      "revision": 1,
+      "subject": "membership:INV-QP9MEZ"
+    },
+    {
+      "considered": [],
+      "disposition": "no_family",
+      "id": "ROW-RJDSTA",
+      "items": [],
+      "reason": "The prewarm rules stand alone: no family's guarantee covers a landing-time speculative build, and the cache rules the brief reviewed belong to no family.",
+      "revision": 1,
+      "subject": "membership:INV-Z3JA5H"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "fde6f54816f48035b742a803d60c1c9ff942a901",
+            "content": "sha256:92f0e6deffc976eebeca9d252b93b08c8c05d9074426ef6df4aadcbd18a80a3e",
+            "locator": {
+              "kind": "symbol",
+              "name": "KnowledgeIndexCache._build"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+          },
+          "before": {
+            "blob": "12b67c697c437917bf2e6ccf722a505411243a15",
+            "content": "sha256:7afd2bd02245bc10bd144566505d6d1112d65bebd7168f42cc0f8aca4a842b81",
+            "locator": {
+              "kind": "symbol",
+              "name": "KnowledgeIndexCache._build"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+          },
+          "id": "RLZ-FF34ST"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-RT60ET",
+      "items": [
+        "sha256:7c4f42fb1461044ab366e7f79da40464cf7ef97bb966999f1fe5ef3d6e2e005c"
+      ],
+      "reason": "The rule is unchanged; the pruning realization moved when cache.py split the temporary build from publication for the prewarm, and the code at the new extent still prunes only a dead builder's temporary file.",
+      "revision": 2,
+      "subject": "INV-2B865P"
+    },
+    {
+      "disposition": "realized_elsewhere",
+      "id": "ROW-V90RTW",
+      "items": [
+        "sha256:13c93fd1ffc6f3daa724164465726526208a5003074456daf5328902235d590c"
+      ],
+      "reason": "The declared effect is delivered by the new landing-request invariant, which records the landing's single out-of-band prewarm of the next base index.",
+      "ref": {
+        "invariant": "INV-Z3JA5H"
+      },
+      "subject": "planned:new:prewarmed-base-index#introduce"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-VRZZMG",
+      "items": [
+        "sha256:b430d8d372093db8071611b840303ca353fd4e9e2f762fa204223a208fe00168"
+      ],
+      "reason": "The current operative account now states the post-landing, out-of-band prewarm request; the superseded inventory is unchanged.",
+      "sources": [
+        {
+          "blob": "68d93ce2c9d614ee8de561c18def9f4a61b797b2",
+          "path": "mcp/src/agents_remember/application/worktree_tools.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/worktree_tools.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-W6CE0D",
+      "items": [],
+      "reason": "The still_rejected row re-anchored the decision's fired KnowledgeIndexCache reconsider_on link at the candidate's prewarm-aware cache; no alternative, status or guarantee changed.",
+      "revision": 5,
+      "subject": "DEC-RHA6S1"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "68d93ce2c9d614ee8de561c18def9f4a61b797b2",
+            "content": "sha256:8d9b7756752afe3b86a03c7da12f68b940095da81db8f72e616435ab54e06ebc",
+            "locator": {
+              "kind": "symbol",
+              "name": "worktree_integrate_tool"
+            },
+            "path": "mcp/src/agents_remember/application/worktree_tools.py"
+          },
+          "before": {
+            "blob": "04140c248f496d59ae76fdda5f7c8a7d5bec193b",
+            "content": "sha256:438b89c6e0cc2297422d8e105e2d76877828e4f5288bf43a2f07e995c7b3c960",
+            "locator": {
+              "kind": "symbol",
+              "name": "worktree_integrate_tool"
+            },
+            "path": "mcp/src/agents_remember/application/worktree_tools.py"
+          },
+          "id": "RLZ-F3YR21"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-WCPM0A",
+      "items": [
+        "sha256:8e8abf93e9f034910ccd091b065cd22216e1fb41cf55426b2acdf06e5ab4fc63"
+      ],
+      "reason": "The rule is unchanged; the integration-answer realization moved when the tool gained the post-landing request, and the returned answer stays grant-inert.",
+      "revision": 4,
+      "subject": "INV-F029P2"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "91709d7e41a8afa6dda622c08aaca89d966bb9e6",
+            "content": "sha256:e83eb95962220c2159664707474fc72527ae34af95da32f0a9c9dbfb230a53f2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/features.md"
+          },
+          "before": {
+            "blob": "bdf6971cfca04c1fee967c2969edeb8b22151d99",
+            "content": "sha256:4172c4f7da3c974049f38040d68bfc09568d08d09b53605bac39762fdc4bb169",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/features.md"
+          },
+          "id": "RLZ-Q94ZSY"
+        },
+        {
+          "after": {
+            "blob": "9bf378f362116af0312be0b7c3c003f763d8c993",
+            "content": "sha256:03e47d58a80496ff3b71e01e31f02526c81c5df98f25c0d881136cc5fde6af39",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/knowledge-system.md"
+          },
+          "before": {
+            "blob": "3b7c5f75e0efb68040f389722739b457ea9f4245",
+            "content": "sha256:82b731366f9af7c97366059335001b02e1194660593b3ae1a2df5d6e981fbb60",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/knowledge-system.md"
+          },
+          "id": "RLZ-TV09XR"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-WVKAAS",
+      "items": [
+        "sha256:cce982db41f3abe79b8fb2d5d26eed2c0e3901a70853c118f3968bb0d6ed63a0"
+      ],
+      "reason": "The rule is unchanged; its two documentation realizations moved when this leaf's prewarm paragraphs shifted docs/concepts.md and docs/reference/knowledge-system.md, and both were re-anchored at the same multi-language sentences.",
+      "revision": 1,
+      "subject": "INV-0H5MHX"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-XWWP4F",
+      "items": [
+        "sha256:602b9622c44cc7ac7a31ea4cf05ff03597004126960c465aebc58c04192f744f"
+      ],
+      "reason": "The Hot Path Summary now states that a successful non-dry-run integration asks the process's review-prewarm worker for the master's next base index and never waits on it.",
+      "sources": [
+        {
+          "blob": "66cccc10319dd7e6069eb64e12e0e4c16d848c39",
+          "path": "mcp/src/agents_remember/application/review_prewarm.py"
+        },
+        {
+          "blob": "68d93ce2c9d614ee8de561c18def9f4a61b797b2",
+          "path": "mcp/src/agents_remember/application/worktree_tools.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/overview"
+    },
+    {
+      "considered": [],
+      "disposition": "no_family",
+      "id": "ROW-YE8GMH",
+      "items": [],
+      "reason": "The prewarm rules stand alone: no family's guarantee covers a landing-time speculative build, and the cache rules the brief reviewed belong to no family.",
+      "revision": 1,
+      "subject": "membership:INV-17MDGK"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "fa5aaff0d42b399fe1fd97c4280f5040a2abf761",
+            "content": "sha256:94091aff5f260c62b6aec2ddf2567cb63520d7360b2c18798a7fa7338c171868",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "17ef6c91cc2706ab0646139d6e6e5ed347f37818",
+            "content": "sha256:7f5f5f658a48d82475a51baf42efbc0d2645325e432fbd464b4fc247e0cd6c3b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-8RHQED"
+        },
+        {
+          "after": {
+            "blob": "7a81036a8146f9f23dfceebf34149512dd8f9dfe",
+            "content": "sha256:1fb132008130fdd25ad8c01c33c211cffedf52976e46ca551f02cc8109cc1f6d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "168bb2e4c81c736a0f97704dc27f770541481175",
+            "content": "sha256:4cae5f9e67745e34591e8fbdac01ffca689c559b1003df60b35be2cc8eef08c9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-MC12B0"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-Z4X0V0",
+      "items": [
+        "sha256:88f635e2aad4530bde349dbf030f5559b91046be73315e83a581febfd6323986"
+      ],
+      "reason": "The rule is unchanged; both evidence-catalog realizations moved when the prewarm consumer rows and the new lane module were added, with no duplicate identity and no registration of a deleted module.",
+      "revision": 3,
+      "subject": "INV-H1BCMX"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-559QV5",
+          "revision": 1
+        },
+        {
+          "id": "INV-5FFC2H",
+          "revision": 1
+        },
+        {
+          "id": "INV-AVRNNJ",
+          "revision": 1
+        },
+        {
+          "id": "INV-EW1ST5",
+          "revision": 1
+        },
+        {
+          "id": "INV-KJDERT",
+          "revision": 1
+        },
+        {
+          "id": "INV-KQ8BKK",
+          "revision": 1
+        },
+        {
+          "id": "INV-MMN8G0",
+          "revision": 1
+        },
+        {
+          "id": "INV-TFPK5R",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZYP9YD",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-ZG78TZ",
+      "items": [
+        "sha256:787fa072651c0d31c720da8340e2ea008b969ee67b4bc2add786efd94ee7e14d"
+      ],
+      "reason": "The family guarantee is unchanged; the register's new review_prewarm row touches no language-catalog member, and every examined member remains current.",
+      "revision": 3,
+      "subject": "FAM-CSVQBJ"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:cccd5c68b06c9a0a31f8e14a65ed0c8829e3fe56e50aa76e343229b1584c0958",
+      "record": "DEC-RHA6S1",
+      "revision": 5,
+      "writer": {
+        "at": "2026-11-29T18:35:29+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L5",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "912e9c99-e045-5062-9cca-43c4e837cf08",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:7c0d9930f82f78f8137e72bc309864fb85960756e1752a48a7b7b1cef7279101",
+      "record": "DPD-71WYH4",
+      "revision": 40,
+      "writer": {
+        "at": "2026-11-29T18:35:29+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L5",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "912e9c99-e045-5062-9cca-43c4e837cf08",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:d7394e100f0bc93058b7e81d69d7505f5258a23dbdc4fc2d6fb3ef35e328fecf",
+      "record": "DPD-EG5TYT",
+      "revision": 43,
+      "writer": {
+        "at": "2026-11-29T18:35:29+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L5",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "912e9c99-e045-5062-9cca-43c4e837cf08",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:d2b128d6dd58612ac0cc4698f659d474d95a03f4f58bf0f1dfa62b6638281063",
+      "record": "DPD-TXRND9",
+      "revision": 20,
+      "writer": {
+        "at": "2026-11-29T18:35:29+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L5",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "912e9c99-e045-5062-9cca-43c4e837cf08",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:8ed363ed39560a8db26a93738f880a35e634eb0b45515fffef8b4b16e8a019ed",
+      "record": "INV-17MDGK",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-29T18:35:29+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L5",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "912e9c99-e045-5062-9cca-43c4e837cf08",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:5831c9be4fb78c1167dad42c8f8d2882ffd2a33670fdebf8c610401d9ac1e08e",
+      "record": "INV-D0JY09",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-29T18:35:29+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L5",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "912e9c99-e045-5062-9cca-43c4e837cf08",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:e6ac918ad58c17661dba78cd8493c395b7b3d4812bce8a1236995384418dcb64",
+      "record": "INV-HRCME4",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-29T18:35:29+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L5",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "912e9c99-e045-5062-9cca-43c4e837cf08",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:401260de557abff24a6d09d5c4f9dbbcfb555b8223b003f734813ff3507a11dc",
+      "record": "INV-J4W42Z",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-29T18:35:29+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L5",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "912e9c99-e045-5062-9cca-43c4e837cf08",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:01b2cb77e57fd51bc786c6388a442ade8312b913bdc60e2032690c00ede79fee",
+      "record": "INV-K3DJQ2",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-29T18:35:29+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L5",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "912e9c99-e045-5062-9cca-43c4e837cf08",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:0269fd1f7888cb11e3c55c5164b0a1e2d9d530f862e01a532b5112a76687212f",
+      "record": "INV-KEPHTW",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-29T18:35:29+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L5",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "912e9c99-e045-5062-9cca-43c4e837cf08",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:95ff9ae267b1026d7298abfdbd6a4c49e882980781b47d51d7431c39a3770651",
+      "record": "INV-QP9MEZ",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-29T18:35:29+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L5",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "912e9c99-e045-5062-9cca-43c4e837cf08",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:325feebf9151c904559336baaff52dc14a1ea4be29efba1d496b72472f8523a0",
+      "record": "INV-Z3JA5H",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-29T18:35:29+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L5",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "912e9c99-e045-5062-9cca-43c4e837cf08",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:3146fce21ffce39484720616d0a7f6e8b84c1c07bd9d9e83dcdabe592ae015d6",
+      "record": "WKN-97CD8S",
+      "revision": 4,
+      "writer": {
+        "at": "2026-11-29T18:35:29+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L5",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "912e9c99-e045-5062-9cca-43c4e837cf08",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    }
+  ]
+}

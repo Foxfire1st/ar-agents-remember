@@ -24,6 +24,7 @@
 - A cache object captures the loaded source digest at construction and selects the shared namespace from the index format and record-model revision. Without that digest, it uses a private UUID namespace and never reuses a file. Private files support dataset reopening and participate in the same eviction.
 - `open_cached_index` opens the shared namespace's existing index only when the process has a loaded build identity, and writes no usage bookkeeping.
 - `last_outcome` (`CacheOutcome`: key, reused, build report, namespace, serving digest) records how the last lookup was served.
+- `prewarm(repository, revision)` builds one Git tree's index ahead of its first read. It answers `PrewarmOutcome` (`ran` / `skipped` / `failed`, with reason, key, bytes, seconds and detail), never raises, and takes the cold read's own path: the destination's build lock, a temporary file renamed under the directory guard, the master attribution and the same eviction pass. Its one added rule is admission: the built file must fit the budget's free room, so a prewarm never evicts another entry, breaks an active master's guarantee or leaves the cache over its total. A process without a loaded build identity skips as `no-servable-build` before any build because its private namespace would make the entry unreadable.
 
 ### Conventions
 
@@ -35,6 +36,7 @@
 - **Attribution is a hint, never a read dependency**: a missing, foreign or torn `.masters` sidecar costs an eviction preference or a rebuild at most.
 - **An index is never placed where it could be staged or committed**: a cache directory inside any Git working tree is refused.
 - An edited working tree is never answered from the previous content: the key is recomputed on every lookup and the opened file is checked against it.
+- **A speculative prewarm never evicts**: its entry is admitted only within the budget's free room, and a refused attempt leaves the next open building on its own.
 - SQLite indexes can be rebuilt from their source trees. Keep the cache directory and its empty per-destination `.<destination stem>.build.lock` and `.evict.lock` files in place while any process can use the cache: removing a lock file would let two callers hold two different files for one resource.
 
 ### Todos

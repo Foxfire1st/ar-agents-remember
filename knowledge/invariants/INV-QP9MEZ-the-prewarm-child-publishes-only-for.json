@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test"
+    ],
+    "justification": "test_the_child_refuses_a_build_the_landing_does_not_share drives a child whose digest differs and shows the refusal."
+  },
+  "applicability": "The child process that builds a landed base.",
+  "conditions": [
+    "The child's package root, interpreter and source digest match the landing's boot identity.",
+    "A refusal keeps the child's own reason and detail with the attempt's measured duration."
+  ],
+  "exclusions": [
+    "A child that never answers, whose exit and last stderr line are reported instead."
+  ],
+  "id": "INV-QP9MEZ",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_review_prewarm.py::test_the_child_refuses_a_build_the_landing_does_not_share (the child answers build-mismatch and exit 75); ::test_the_parent_keeps_a_real_childs_build_refusal (the parent reports reason=build-mismatch, the child's detail and a positive duration); ::test_the_childs_own_refusal_is_surfaced_with_its_reason_and_detail; ::test_a_child_that_answered_nothing_reports_the_measured_elapsed."
+      ],
+      "path": "261128-LRL-L5-curator"
+    },
+    "handoffEntry": "LRL-R05/child-identity",
+    "leaf": "261128-LRL-L5",
+    "task": "261128-LRL"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The prewarm child publishes only for the build the landing booted with -- its package root, interpreter and source digest must match -- and the landing reports a refusal with the child's own reason and detail and the attempt's measured duration.",
+  "supersedes": [],
+  "title": "The prewarm child publishes only for the landing's own build",
+  "writer": {
+    "at": "2026-11-29T18:35:29+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261128-LRL-L5",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "912e9c99-e045-5062-9cca-43c4e837cf08",
+    "task": "261128-LRL",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

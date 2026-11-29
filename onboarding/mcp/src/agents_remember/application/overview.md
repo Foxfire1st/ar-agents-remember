@@ -17,7 +17,7 @@ Review opens state the master they serve: `application/review_master_claim.py::m
 
 ## Hot Path Summary
 
-Worktree closeout apply and integration execute synchronously through their worktree owners. Worktree status preserves saved closeout and integration rows and reports compact running state only for direct landing.
+Worktree closeout apply and integration execute synchronously through their worktree owners. Worktree status preserves saved closeout and integration rows and reports compact running state only for direct landing. After a successful non-dry-run integration the tool also asks the process's review-prewarm worker for the master's next base index and discards its answer, so the landing never waits for that speculative build.
 
 A live leaf memory worktree may precede its onboarding cards. Scope still requires the memory directory and Git marker and resolves its own onboarding child without an existence-based substitution. Quality delegates an absent collection to the route-index owner; missing caches, stale caches and actual build failures remain distinct.
 

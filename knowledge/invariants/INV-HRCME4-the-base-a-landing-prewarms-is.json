@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test"
+    ],
+    "justification": "test_the_request_names_the_landed_memory_tip_and_the_master shows that a tip one commit ahead of the landed commit becomes the request's base, which is the choice the rule states."
+  },
+  "applicability": "Naming the base tree a landing prewarms.",
+  "conditions": [
+    "The parent line's memory tip resolves for the landed contract.",
+    "An unreadable tip leaves the contract's landed memory commit as the base."
+  ],
+  "exclusions": [
+    "The cache's reuse decision and the build itself."
+  ],
+  "id": "INV-HRCME4",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_review_prewarm.py::test_the_request_names_the_landed_memory_tip_and_the_master (a branch tip one commit ahead of the landed commit is the request's base)."
+      ],
+      "path": "261128-LRL-L5-curator"
+    },
+    "handoffEntry": "LRL-R05/next-base",
+    "leaf": "261128-LRL-L5",
+    "task": "261128-LRL"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The base a landing prewarms is the parent line's memory tip, read with parent_memory_tip, and the landed memory commit is used only when that tip cannot be read.",
+  "supersedes": [],
+  "title": "The prewarmed base is the parent line's memory tip",
+  "writer": {
+    "at": "2026-11-29T18:35:29+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261128-LRL-L5",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "912e9c99-e045-5062-9cca-43c4e837cf08",
+    "task": "261128-LRL",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

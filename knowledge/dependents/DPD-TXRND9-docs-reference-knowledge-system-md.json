@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "afed5a3de5f367f8bc211fb6e00fc5dc67923e11",
-    "commit": "3d1a0cfd420b239d71477f971b2b87875bb9afde",
+    "codeTree": "c897247bb65172afdadb9f4cca5bbf267400f1e4",
+    "commit": "b54712bf7b9676572538bb2050e9ba8232976067",
     "role": "curator",
-    "statement": "Re-read docs/reference/knowledge-system.md at LRL-R04: its Derived index and reads section now states the working-set budget (16 GiB total, 2 GiB guarantee, 4 GiB ceiling per active master), that eviction takes the files of retired or completed masters first and never takes an active master below its guarantee, and the reported shortfall; it does not state the attribution sidecar, the state re-derivation or the ceiling and cross-master stages. Its briefs section still omits the `agents-remember memory-briefs` command, which WKN-97CD8S records.",
-    "task": "261128-LRL-L4",
+    "statement": "Re-read docs/reference/knowledge-system.md at LRL-R05: its derived-index section now states the landing prewarm, its bounded child, its free-room admission, the skip and failure answers and the one outcome line; the briefs section still omits the `agents-remember memory-briefs` command, which WKN-97CD8S records.",
+    "task": "261128-LRL-L5",
     "uncommitted": true
   },
   "document": "docs/reference/knowledge-system.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 19,
+  "revision": 20,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -268,8 +268,8 @@
     },
     {
       "anchor": {
-        "blob": "12b67c697c437917bf2e6ccf722a505411243a15",
-        "content": "sha256:7de440467aa7b889eddd10d1cf3906be8c1d56f053023995df48ae9682b44f4a",
+        "blob": "fde6f54816f48035b742a803d60c1c9ff942a901",
+        "content": "sha256:8e0297c4b5af2438b6cbd59b39cfc00808a52575247f79943477a9260699605e",
         "locator": {
           "kind": "symbol",
           "name": "KnowledgeIndexCache"
@@ -338,7 +338,7 @@
     },
     {
       "anchor": {
-        "blob": "12b67c697c437917bf2e6ccf722a505411243a15",
+        "blob": "fde6f54816f48035b742a803d60c1c9ff942a901",
         "content": "sha256:7dcebc5be7932e9974e6e8a3ae261d8b3207c1233f7a82133a1527cb2ff0ab9a",
         "locator": {
           "kind": "symbol",
@@ -350,7 +350,7 @@
     },
     {
       "anchor": {
-        "blob": "12b67c697c437917bf2e6ccf722a505411243a15",
+        "blob": "fde6f54816f48035b742a803d60c1c9ff942a901",
         "content": "sha256:a80c94307fdbabf3520c0be6b6e8246848b8131735c59551eeaeb174ac0cb5dd",
         "locator": {
           "kind": "symbol",
@@ -362,7 +362,7 @@
     },
     {
       "anchor": {
-        "blob": "12b67c697c437917bf2e6ccf722a505411243a15",
+        "blob": "fde6f54816f48035b742a803d60c1c9ff942a901",
         "content": "sha256:58acd08123b6a50374b98c6e2791ad55d22c234aa4083439191c8f2d5445c600",
         "locator": {
           "kind": "symbol",
@@ -396,7 +396,7 @@
     },
     {
       "anchor": {
-        "blob": "12b67c697c437917bf2e6ccf722a505411243a15",
+        "blob": "fde6f54816f48035b742a803d60c1c9ff942a901",
         "content": "sha256:58663debc5b0de1b0669c2e27aa30178a03b975e0a68993aa72fb7739123150c",
         "locator": {
           "kind": "symbol",
@@ -408,7 +408,7 @@
     },
     {
       "anchor": {
-        "blob": "12b67c697c437917bf2e6ccf722a505411243a15",
+        "blob": "fde6f54816f48035b742a803d60c1c9ff942a901",
         "content": "sha256:d077bcba0e2d0431f0c640e0334cbf104298030b8df188024e502b11960c4d69",
         "locator": {
           "kind": "symbol",
@@ -420,7 +420,7 @@
     },
     {
       "anchor": {
-        "blob": "12b67c697c437917bf2e6ccf722a505411243a15",
+        "blob": "fde6f54816f48035b742a803d60c1c9ff942a901",
         "content": "sha256:25d677bf46b1b178e3e86d1a87937a3e94dba6b79ba5cc85eb5d562111df5eb0",
         "locator": {
           "kind": "symbol",
@@ -432,14 +432,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-29T16:49:30+01:00",
+    "at": "2026-11-29T18:35:29+01:00",
     "by": "agent",
     "effort": "unknown",
     "harness": "hermes",
-    "leaf": "261128-LRL-L4",
+    "leaf": "261128-LRL-L5",
     "model": "deepseek:deepseek-flash",
     "role": "curator",
-    "seat": "0e3efc60-253b-555d-9ae5-4de3b4b4aadf",
+    "seat": "912e9c99-e045-5062-9cca-43c4e837cf08",
     "task": "261128-LRL",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"

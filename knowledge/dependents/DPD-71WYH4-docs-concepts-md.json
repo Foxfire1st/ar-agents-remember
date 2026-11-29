@@ -1,25 +1,25 @@
 {
   "confirmed": {
-    "codeTree": "afed5a3de5f367f8bc211fb6e00fc5dc67923e11",
-    "commit": "3d1a0cfd420b239d71477f971b2b87875bb9afde",
+    "codeTree": "c897247bb65172afdadb9f4cca5bbf267400f1e4",
+    "commit": "b54712bf7b9676572538bb2050e9ba8232976067",
     "role": "curator",
-    "statement": "Re-read docs/concepts.md at LRL-R04: the knowledge-index paragraph now states the working-set budget (16 GiB total, 2 GiB guarantee, 4 GiB ceiling per active master) and that eviction takes retired masters' files first and never takes an active master below its guarantee. It does not state the repository-qualified attribution, the ceiling and cross-master stages or the reported shortfall, which the feature document states. Its Concept-level statements remain current.",
-    "task": "261128-LRL-L4",
+    "statement": "Re-read docs/concepts.md at LRL-R05: its knowledge-index paragraph is unchanged and still states the working-set budget and the guarantee floor; the file gained only the landing-prewarm sentence that the next leaf's base is warmed out of band within the budget's free room, which the Concept-level statements do not contradict.",
+    "task": "261128-LRL-L5",
     "uncommitted": true
   },
   "deferrals": [
     {
       "condition": {
         "file": "docs/concepts.md",
-        "note": "Update Option C deferred-held-seat wording in ### Held (lines 674-680) when this standing doc is next edited for 261112-BUG."
+        "note": "Re-deferred until the Concepts-level held-seat wording or its carrier changes; the prewarm paragraph did not touch it."
       },
-      "createdAt": "2026-11-29T15:24:16.686811Z",
-      "createdByLeaf": "261128-LRL-L4",
-      "fileBlob": "9de0f1389c319e955b39957b59d291af66205be9",
-      "id": "DFR-ZHNGKC",
+      "createdAt": "2026-11-29T17:35:31.755135Z",
+      "createdByLeaf": "261128-LRL-L5",
+      "fileBlob": "bc96955b384042546e380f9fa5e29ed37268e5a8",
+      "id": "DFR-H63EZQ",
       "owner": "261112-BUG",
-      "passage": "docs/concepts.md ### Held (lines 674-680: 'exists in the host')",
-      "reason": "Re-deferred onto the L4 candidate blob of docs/concepts.md: LRL-R04@v1 edited only the knowledge-index paragraph, shifting ### Held from lines 671-674 to 674-680 without changing its pre-existing BUG-R58@v2 Option C wording."
+      "passage": "docs/concepts.md ### Held lines 677-683: the held Option C wording still says the role agent 'exists in the host'.",
+      "reason": "The Concepts-level wording that hides the index-detail split still stands; LRL-R05 added the prewarm sentence, which does not remove the deferred Option C wording gap."
     }
   ],
   "document": "docs/concepts.md",
@@ -32,7 +32,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 39,
+  "revision": 40,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -136,7 +136,7 @@
       "path": "mcp/src/agents_remember/memory_quality/curator_checklist.py"
     },
     {
-      "blob": "12b67c697c437917bf2e6ccf722a505411243a15",
+      "blob": "fde6f54816f48035b742a803d60c1c9ff942a901",
       "kind": "file",
       "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
     },
@@ -427,8 +427,8 @@
     },
     {
       "anchor": {
-        "blob": "12b67c697c437917bf2e6ccf722a505411243a15",
-        "content": "sha256:7de440467aa7b889eddd10d1cf3906be8c1d56f053023995df48ae9682b44f4a",
+        "blob": "fde6f54816f48035b742a803d60c1c9ff942a901",
+        "content": "sha256:8e0297c4b5af2438b6cbd59b39cfc00808a52575247f79943477a9260699605e",
         "locator": {
           "kind": "symbol",
           "name": "KnowledgeIndexCache"
@@ -483,14 +483,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-29T17:04:17+01:00",
+    "at": "2026-11-29T18:35:29+01:00",
     "by": "agent",
     "effort": "unknown",
     "harness": "hermes",
-    "leaf": "261128-LRL-L4",
+    "leaf": "261128-LRL-L5",
     "model": "deepseek:deepseek-flash",
     "role": "curator",
-    "seat": "0e3efc60-253b-555d-9ae5-4de3b4b4aadf",
+    "seat": "912e9c99-e045-5062-9cca-43c4e837cf08",
     "task": "261128-LRL",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"
