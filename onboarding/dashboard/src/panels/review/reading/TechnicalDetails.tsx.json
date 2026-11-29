@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "e7e188023aa8b8b2abaabc34f5e65182b20af69d",
+        "blob": "868914b8712c7d75b492184cb056237f8f61f7f4",
         "content": "sha256:bc832ef9f5246fc2cf471163519a695360d189977b310a15d628a2cc97329c62",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "e7e188023aa8b8b2abaabc34f5e65182b20af69d",
+        "blob": "868914b8712c7d75b492184cb056237f8f61f7f4",
         "content": "sha256:bc832ef9f5246fc2cf471163519a695360d189977b310a15d628a2cc97329c62",
         "locator": {
           "kind": "symbol",
@@ -38,7 +38,7 @@
     },
     {
       "anchor": {
-        "blob": "e7e188023aa8b8b2abaabc34f5e65182b20af69d",
+        "blob": "868914b8712c7d75b492184cb056237f8f61f7f4",
         "content": "sha256:cd5bb3288816b8f31b0002698ab7e56ff91a4d66dce9bbecb1ebf6ac998a8a45",
         "locator": {
           "kind": "symbol",
@@ -53,6 +53,24 @@
       },
       "rationale": "Lists all entries supplied by the page card read once, with each before/after blob and content digest, inside the single Technical details provenance fold.",
       "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "868914b8712c7d75b492184cb056237f8f61f7f4",
+        "content": "sha256:8e62123a0f357ee27a71a9e45b99d4c4fa92a4d11f12863e3d0f7fed2b10bc97",
+        "locator": {
+          "kind": "symbol",
+          "name": "DetailRecords"
+        }
+      },
+      "id": "RLZ-VG4CGB",
+      "invariant": "INV-1VRJ6K",
+      "origin": {
+        "handoffEntry": "E-stages",
+        "leaf": "261128-LRL-L3"
+      },
+      "rationale": "Mounts the Stages line inside the existing provenance disclosure.",
+      "role": "presentation"
     }
   ],
   "references": {
@@ -61,12 +79,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e7e188023aa8b8b2abaabc34f5e65182b20af69d",
+            "blob": "868914b8712c7d75b492184cb056237f8f61f7f4",
             "content": "sha256:ad06a357be2b07fbb938957495b22a5510eda9e0e594927435f6cbcaf9ec2696",
             "locator": {
-              "end": 127,
+              "end": 128,
               "kind": "line_range",
-              "start": 102
+              "start": 103
             }
           },
           "kind": "code"
@@ -78,12 +96,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e7e188023aa8b8b2abaabc34f5e65182b20af69d",
+            "blob": "868914b8712c7d75b492184cb056237f8f61f7f4",
             "content": "sha256:951b70d1ef813370253aba5743ff7bdc3cb3b6d9da032925054bdbca712955a9",
             "locator": {
-              "end": 135,
+              "end": 136,
               "kind": "line_range",
-              "start": 128
+              "start": 129
             }
           },
           "kind": "code"
@@ -95,12 +113,28 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e7e188023aa8b8b2abaabc34f5e65182b20af69d",
+            "blob": "868914b8712c7d75b492184cb056237f8f61f7f4",
             "content": "sha256:211dfae1967d70807d9c1bdeedab21e5c7970461d5d62cd3e6b6d6c2dbcf1708",
             "locator": {
-              "end": 163,
+              "end": 164,
               "kind": "line_range",
-              "start": 150
+              "start": 151
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "The one provenance disclosure mounts the Stages line beside the entry identifiers.\n\nAnchor: `StagesLine`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "868914b8712c7d75b492184cb056237f8f61f7f4",
+            "content": "sha256:8e62123a0f357ee27a71a9e45b99d4c4fa92a4d11f12863e3d0f7fed2b10bc97",
+            "locator": {
+              "kind": "symbol",
+              "name": "DetailRecords"
             }
           },
           "kind": "code"

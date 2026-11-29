@@ -1,0 +1,402 @@
+{
+  "path": "mcp/src/agents_remember/serving/review_open_stages.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "40311c819b8910ea55a5015fd8c62c80c4ced1af",
+        "content": "sha256:80ef326f8708a5bb3eed1d78196214fa4f37ffb6111f2093ce755e8273948272",
+        "locator": {
+          "kind": "symbol",
+          "name": "ReviewStageRegistry"
+        }
+      },
+      "id": "RLZ-5B3YKC",
+      "invariant": "INV-3S4ZSR",
+      "origin": {
+        "handoffEntry": "E-lrlr03-2",
+        "leaf": "261128-LRL-L3"
+      },
+      "rationale": "ReviewStageRegistry is the bounded holder: a fixed recent-op capacity with oldest-first eviction, one table per open id, and no file or database write anywhere in the type.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "40311c819b8910ea55a5015fd8c62c80c4ced1af",
+        "content": "sha256:97f609ace6e2a60a9cdd0fcef783e31e0be009639214fe2146965d8f75d35b63",
+        "locator": {
+          "kind": "symbol",
+          "name": "stage_read"
+        }
+      },
+      "id": "RLZ-5CXKVX",
+      "invariant": "INV-M257CN",
+      "origin": {
+        "handoffEntry": "E-lrlr03-7",
+        "leaf": "261128-LRL-L3"
+      },
+      "rationale": "stage_read is a context manager that only marks an already-bound table; with no bound open it does no work and opens no build, which is how an unbound read records its own table without inventing an observation.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "40311c819b8910ea55a5015fd8c62c80c4ced1af",
+        "content": "sha256:d00c7d82bf4d80fb1ba0196af7a6f1a8673ddee10f4024f1221eaa0673cd5ff9",
+        "locator": {
+          "kind": "symbol",
+          "name": "stages_recorded_for"
+        }
+      },
+      "id": "RLZ-FMQ8YD",
+      "invariant": "INV-1VRJ6K",
+      "origin": {
+        "handoffEntry": "E-stages",
+        "leaf": "261128-LRL-L3"
+      },
+      "rationale": "Admits only review paths and excludes the stages route itself, so the table never lists its own read.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "40311c819b8910ea55a5015fd8c62c80c4ced1af",
+        "content": "sha256:a1ce6e8fcc2c254beedf248b65e8cd1f276549fafd847f9f848519346e00d1b0",
+        "locator": {
+          "kind": "symbol",
+          "name": "OpenStages"
+        }
+      },
+      "id": "RLZ-G7P7T5",
+      "invariant": "INV-EYDVZP",
+      "origin": {
+        "handoffEntry": "E-lrlr03-1",
+        "leaf": "261128-LRL-L3"
+      },
+      "rationale": "OpenStages is the per-open table itself: it holds the stage rows with their monotonic offsets, the two side reports with their build start offsets, seconds and cache states, and the total, and serializes them for the endpoint and the log.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "40311c819b8910ea55a5015fd8c62c80c4ced1af",
+        "content": "sha256:0dac1720649bd9ec5d5de7df7cc333a81bc253a2ef9ae456cafc4722d0c051a7",
+        "locator": {
+          "kind": "symbol",
+          "name": "_overlap"
+        }
+      },
+      "id": "RLZ-GEVEXY",
+      "invariant": "INV-1VRJ6K",
+      "origin": {
+        "handoffEntry": "E-stages",
+        "leaf": "261128-LRL-L3"
+      },
+      "rationale": "Answers overlap only for two spans; one or none stays no comparison.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "40311c819b8910ea55a5015fd8c62c80c4ced1af",
+        "content": "sha256:a1ce6e8fcc2c254beedf248b65e8cd1f276549fafd847f9f848519346e00d1b0",
+        "locator": {
+          "kind": "symbol",
+          "name": "OpenStages"
+        }
+      },
+      "id": "RLZ-MCK43A",
+      "invariant": "INV-GESG7R",
+      "origin": {
+        "handoffEntry": "E-lrlr03-4",
+        "leaf": "261128-LRL-L3"
+      },
+      "rationale": "The table supplies the fields the one end line carries, so the line and the table cannot disagree.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "40311c819b8910ea55a5015fd8c62c80c4ced1af",
+        "content": "sha256:80ef326f8708a5bb3eed1d78196214fa4f37ffb6111f2093ce755e8273948272",
+        "locator": {
+          "kind": "symbol",
+          "name": "ReviewStageRegistry"
+        }
+      },
+      "id": "RLZ-MZNRDR",
+      "invariant": "INV-1VRJ6K",
+      "origin": {
+        "handoffEntry": "E-stages",
+        "leaf": "261128-LRL-L3"
+      },
+      "rationale": "Keeps the process's recent tables bounded, evicting and closing the oldest; a read without an open id gets its own table.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "40311c819b8910ea55a5015fd8c62c80c4ced1af",
+        "content": "sha256:a1ce6e8fcc2c254beedf248b65e8cd1f276549fafd847f9f848519346e00d1b0",
+        "locator": {
+          "kind": "symbol",
+          "name": "OpenStages"
+        }
+      },
+      "id": "RLZ-PCEE18",
+      "invariant": "INV-1VRJ6K",
+      "origin": {
+        "handoffEntry": "E-stages",
+        "leaf": "261128-LRL-L3"
+      },
+      "rationale": "Owns one open's rows, side states, tree ids, total and one close line; every mutation shares the table's lock.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "40311c819b8910ea55a5015fd8c62c80c4ced1af",
+        "content": "sha256:139a4cdb38b8bfd9c791ecb37afcf3fa6060d99b1acf542ee38bd607e8145ae3",
+        "locator": {
+          "kind": "symbol",
+          "name": "OpenStages.note_side"
+        }
+      },
+      "id": "RLZ-PKS5PR",
+      "invariant": "INV-1VRJ6K",
+      "origin": {
+        "handoffEntry": "E-stages",
+        "leaf": "261128-LRL-L3"
+      },
+      "rationale": "Records a side's cache state with the parent's spawn-to-answer readings and keeps the first observation per side.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "40311c819b8910ea55a5015fd8c62c80c4ced1af",
+        "content": "sha256:97f609ace6e2a60a9cdd0fcef783e31e0be009639214fe2146965d8f75d35b63",
+        "locator": {
+          "kind": "symbol",
+          "name": "stage_read"
+        }
+      },
+      "id": "RLZ-QMB57X",
+      "invariant": "INV-1VRJ6K",
+      "origin": {
+        "handoffEntry": "E-stages",
+        "leaf": "261128-LRL-L3"
+      },
+      "rationale": "Binds the table to the read's context, marks request and sent/ended, and closes a per-read table.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "40311c819b8910ea55a5015fd8c62c80c4ced1af",
+        "content": "sha256:dcd43f73ea8989fa0358aa8b99661d141ffbc27739d9fc5ffb7e22fe4b24a471",
+        "locator": {
+          "kind": "symbol",
+          "name": "close"
+        }
+      },
+      "id": "RLZ-SNCH3J",
+      "invariant": "INV-1VRJ6K",
+      "origin": {
+        "handoffEntry": "E-stages",
+        "leaf": "261128-LRL-L3"
+      },
+      "rationale": "Freezes the total at the last boundary and publishes the one structured log line, idempotently.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "The process keeps at most 16 tables, evicts the oldest and closes it, and one table keeps at most 256 rows with the excess counted.\n\nAnchor: `OpenStages._append`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "40311c819b8910ea55a5015fd8c62c80c4ced1af",
+            "content": "sha256:80ef326f8708a5bb3eed1d78196214fa4f37ffb6111f2093ce755e8273948272",
+            "locator": {
+              "kind": "symbol",
+              "name": "ReviewStageRegistry"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "40311c819b8910ea55a5015fd8c62c80c4ced1af",
+            "content": "sha256:abcfdf390392028399cffc03cdf883106a7ba86328f1597147b140029539f8c9",
+            "locator": {
+              "end": 289,
+              "kind": "line_range",
+              "start": 289
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "A stage row carries the stage, read path, start offset and duration, and the total is the last recorded boundary.\n\nAnchor: `OpenStages.mark`; `OpenStages.span`; `OpenStages.close`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "40311c819b8910ea55a5015fd8c62c80c4ced1af",
+            "content": "sha256:5c23794e38f0581f22639202de9a5d28fae2797c545628355c494396b0593631",
+            "locator": {
+              "end": 174,
+              "kind": "line_range",
+              "start": 174
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "40311c819b8910ea55a5015fd8c62c80c4ced1af",
+            "content": "sha256:e5512a3b9b62cd2b0def9585716dcfe01c8238c5c417bbf11bae8c4e4f92bff6",
+            "locator": {
+              "end": 187,
+              "kind": "line_range",
+              "start": 187
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "40311c819b8910ea55a5015fd8c62c80c4ced1af",
+            "content": "sha256:ff7775097b8d85b26862dae60acd2d1e949aa7c80d37697f6fff0fcbcdc7b527",
+            "locator": {
+              "end": 264,
+              "kind": "line_range",
+              "start": 264
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "A side reports its cache state and, when one ran, the child's build start offset and seconds; the first observation of a side is the summary value.\n\nAnchor: `OpenStages.note_side`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "40311c819b8910ea55a5015fd8c62c80c4ced1af",
+            "content": "sha256:e662c5cf1e2720783a119a52418d38824b2e694e87b375f161eed2aed5c2f0e1",
+            "locator": {
+              "kind": "symbol",
+              "name": "SideReport"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "40311c819b8910ea55a5015fd8c62c80c4ced1af",
+            "content": "sha256:18f94e268597036cd7fd9b9895fd236beff2695e1c2dcf5d728da7b3d2d8a2d4",
+            "locator": {
+              "end": 206,
+              "kind": "line_range",
+              "start": 206
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "Overlap is answered only for two build spans; one or none is no comparison rather than sequential.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "40311c819b8910ea55a5015fd8c62c80c4ced1af",
+            "content": "sha256:0dac1720649bd9ec5d5de7df7cc333a81bc253a2ef9ae456cafc4722d0c051a7",
+            "locator": {
+              "kind": "symbol",
+              "name": "_overlap"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "A review read binds the table to its context and a read without an open id records its own closed table; another surface records nothing.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "40311c819b8910ea55a5015fd8c62c80c4ced1af",
+            "content": "sha256:97f609ace6e2a60a9cdd0fcef783e31e0be009639214fe2146965d8f75d35b63",
+            "locator": {
+              "kind": "symbol",
+              "name": "stage_read"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "40311c819b8910ea55a5015fd8c62c80c4ced1af",
+            "content": "sha256:d00c7d82bf4d80fb1ba0196af7a6f1a8673ddee10f4024f1221eaa0673cd5ff9",
+            "locator": {
+              "kind": "symbol",
+              "name": "stages_recorded_for"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "6": {
+      "note": "The boundary helpers do nothing outside a review read, so a path without an open keeps its bytes and its failures.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "40311c819b8910ea55a5015fd8c62c80c4ced1af",
+            "content": "sha256:b8ddf7203f5b972e445dada6e61f4cd8a366eabcc8b1b745fb64fd57b145d2f8",
+            "locator": {
+              "kind": "symbol",
+              "name": "mark_stage"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "40311c819b8910ea55a5015fd8c62c80c4ced1af",
+            "content": "sha256:2765acd79c3f47a0aae3a026023fa9aff38cd3605eb0e0bd40d845c757bb0b53",
+            "locator": {
+              "kind": "symbol",
+              "name": "stage_span"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "7": {
+      "note": "The registry answers one kept table by its open id and lists the recent tables newest first for the stages route.\n\nAnchor: `ReviewStageRegistry.get`; `ReviewStageRegistry.recent`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "40311c819b8910ea55a5015fd8c62c80c4ced1af",
+            "content": "sha256:d30b59f2357804583d62d865ee72f13c12051afce34a6332d21e6d78c2a5b188",
+            "locator": {
+              "end": 376,
+              "kind": "line_range",
+              "start": 376
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "40311c819b8910ea55a5015fd8c62c80c4ced1af",
+            "content": "sha256:55cd21e04336f18d74c61c746feb5fcc83e8ab69221e3f1d2ef00d230113c4ef",
+            "locator": {
+              "end": 382,
+              "kind": "line_range",
+              "start": 382
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "The clause spans the named constructs across the serving, application and dashboard paths, and its named cases exercise it at the passed tree."
+  },
+  "applicability": "Every open of the Intent review page.",
+  "conditions": [
+    "One structured log line is written when the open's last active read finishes.",
+    "The line carries the same stage fields as the table."
+  ],
+  "exclusions": [
+    "A read without an open id, which has its own table and no end line.",
+    "A second line for the same open."
+  ],
+  "id": "INV-GESG7R",
+  "origin": {
+    "handoff": {
+      "path": "L3-clauses"
+    },
+    "handoffEntry": "E-lrlr03-4",
+    "leaf": "261128-LRL-L3",
+    "task": "261128-LRL"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "One structured server-log line per open carries the same stage fields at completion.",
+  "supersedes": [],
+  "title": "Each completed open writes one stage log line",
+  "writer": {
+    "at": "2026-11-29T06:30:45+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261128-LRL-L3",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "a9a7e954-fe08-5d7a-adb5-38f2cfa321a8",
+    "task": "261128-LRL",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

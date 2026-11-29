@@ -30,3 +30,9 @@ Concurrent index tests use the shared hang guard around worker joins, events and
 - Legacy and build-qualified filenames remain isolated. [4]
 
 - Unknown builds use private files for knowledge reads, and shared eviction removes their SQLite files while leaving the existing directory lock in place. [5]
+
+## 261128-LRL-L3 The Cache State The Build Recorded
+
+`test_the_stage_table_reports_the_cache_state_the_build_recorded` opens one cold side and one reused side under one table and requires the rows to report `miss` then `hit`, with a build span only on the cold side.
+
+- A cold side reports a miss and a span; the reused side reports a hit and no span. [6]

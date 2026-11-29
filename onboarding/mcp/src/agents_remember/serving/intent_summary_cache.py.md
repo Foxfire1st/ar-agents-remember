@@ -18,6 +18,8 @@ Each native production clears and reports resolved dependencies. Unavailable res
 
 The app-owned ChangesetCache response wrapper owns conditional HTTP handling. The adapter serializes the typed result; retained_inputs counts kept intent-summary keys rather than filesystem dependency records.
 
+The adapter serializes the typed result inside the `response` stage span, so the open's table reports the send boundary this transport owns.
+
 ## Invariants And Boundaries
 
 No count, path authority or atomic workspace snapshot is invented here. Age windows, complete dependency observations and the full numbered question all constrain reuse; a missing/unknown summary is not admitted as counted merely because its dependencies were cacheable.
@@ -27,3 +29,5 @@ No count, path authority or atomic workspace snapshot is invented here. Age wind
 - The port and key include optional recorded comparison identity. [4]
 - The clock independently controls age windows and the admission table stays bounded. [5]
 - Production and reuse preserve the exact question, additional dependencies and refusal-only unknown-status retention. [6]
+
+- The adapter's serialization is the response stage of the open's table. [7]

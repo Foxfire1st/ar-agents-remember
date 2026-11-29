@@ -1,0 +1,2668 @@
+{
+  "closed": true,
+  "leaf": "261128-LRL-L3",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-11-29T06:47:12+01:00",
+      "by": "agent",
+      "effort": "unknown",
+      "harness": "hermes",
+      "leaf": "261128-LRL-L3",
+      "model": "deepseek:deepseek-flash",
+      "role": "curator",
+      "seat": "a9a7e954-fe08-5d7a-adb5-38f2cfa321a8",
+      "task": "261128-LRL",
+      "unknown": {
+        "effort": "the launch receipt does not hold the effort"
+      }
+    },
+    "reviewer": {
+      "at": "2026-11-29T06:47:12+01:00",
+      "by": "agent",
+      "effort": "unknown",
+      "harness": "hermes",
+      "leaf": "261128-LRL-L3",
+      "model": "deepseek:deepseek-flash",
+      "role": "reviewer",
+      "seat": "9cbd6e2b-0795-5992-84d7-c1f3c698c199",
+      "task": "261128-LRL",
+      "unknown": {
+        "effort": "the launch receipt does not hold the effort"
+      }
+    },
+    "round": 1,
+    "tree": "16704f0588b6c3e968c5b62430e546eebabda94e",
+    "verdictRef": "notes/reports/reviewer/9cbd6e2b-0795-5992-84d7-c1f3c698c199/role-launch/261128-LRL-L3-memory-verdict-1.md"
+  },
+  "rows": [
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-02WWV2",
+      "items": [
+        "sha256:f64654f313c3f316caebd310c27e0c841a7f0facf32706ada88c6bd40128cfb3"
+      ],
+      "reason": "The import wires the shared stage-span helper into the resolution; the candidate-stage behavior is realized by the new invariant's resolve_review_candidate realization, so the import adds no obligation.",
+      "subject": "hunk:sha256:f64654f313c3f316caebd310c27e0c841a7f0facf32706ada88c6bd40128cfb3"
+    },
+    {
+      "considered": [
+        "FAM-4ZNEN9",
+        "FAM-XZ5BR65G"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-0BGDSW",
+      "items": [],
+      "reason": "The clause invariant records one requirement clause; it neither extends the reuse pair's guarantee nor the numbering/default-comparison family, so it joins no family.",
+      "revision": 1,
+      "subject": "membership:INV-P0XV33"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-0N9BPH",
+      "items": [
+        "sha256:899154b1246907f12e69d69cf4e7d7f1411c379fd0e23fcc4dcc18723be1adf3"
+      ],
+      "reason": "The tests overview was reviewed; its meaning is unchanged, and its sources are re-bound to the two test files' L3-4 blobs.",
+      "sources": [
+        {
+          "blob": "ec010535ecb0cc4f10694a1905a99062f2a9452f",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        },
+        {
+          "blob": "648f6602bcdc257fe64e101bceaa191a03cac2bb",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        },
+        {
+          "blob": "338ef9b0e4468aed55124615399bff4d70c41cc9",
+          "path": "mcp/tests/test_knowledge_index_build_identity.py"
+        },
+        {
+          "blob": "41911077c6f409a4cc5ab79aedb34afab5a94b47",
+          "path": "mcp/tests/test_review_git_trees.py"
+        },
+        {
+          "blob": "7bf2be51aa4bf651c5320775c0142eeadb9324b6",
+          "path": "mcp/tests/test_review_open_stages.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "considered": [
+        "FAM-4ZNEN9",
+        "FAM-XZ5BR65G"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-0YHB4D",
+      "items": [
+        "sha256:5f740f3e6411f439e335ccf6955b362711714f652fc2cba43df4fd6580566f9a"
+      ],
+      "reason": "The new invariant describes one open's stage observation; it neither extends the reuse pair's guarantee nor the numbering/default-comparison family, so it joins no family.",
+      "revision": 1,
+      "subject": "membership:INV-1VRJ6K"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-104QG7",
+      "items": [
+        "sha256:a9bdaa9ec76b7e6b0a79e9324f775c5139f315701a535de8910f26aec8fc77b9"
+      ],
+      "reason": "The card gains the per-side report of cache state and measured build span.",
+      "sources": [
+        {
+          "blob": "104d35d9a8cb440f9401845e31a5c0e26a16f799",
+          "path": "mcp/src/agents_remember/application/review_side_open.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/review_side_open.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-1T6WKN",
+      "items": [
+        "sha256:5cc8e0f70275af050f5c97553fa91ebf8cefe44efe1ac72d2bee57386e651870"
+      ],
+      "reason": "The module docstring states the stages route is a separate read; the route's behavior is realized by the new invariant, so the paragraph carries no separate obligation.",
+      "subject": "hunk:sha256:5cc8e0f70275af050f5c97553fa91ebf8cefe44efe1ac72d2bee57386e651870"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-1VWKBW",
+      "items": [
+        "sha256:5cb91ce0f376ee36c4584c16a0be575de6a9ab69c337f10bb59c907455e2144e"
+      ],
+      "reason": "The middleware reads the path and passes it on; the stage binding is realized by the new invariant.",
+      "subject": "hunk:sha256:5cb91ce0f376ee36c4584c16a0be575de6a9ab69c337f10bb59c907455e2144e"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-1WRCJR",
+      "items": [],
+      "reason": "Re-read docs/architecture.md's paired-review flow at LRL-R03@v1; the recorded comparison's stage timing and the four tree ids leave the described flow accurate. The document's text is unchanged; its confirmation and stands are re-recorded at the candidate so the record names current code.",
+      "revision": 33,
+      "subject": "DPD-86HJGF"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-26A504",
+      "items": [
+        "sha256:f8426ba4db077294e9460110cc3086ac633e268d9ae4e41e024ae7857fea6670"
+      ],
+      "reason": "The pair records each child's spawn time; the published span behavior is realized by the new invariant's build_side_pair realization, so this line adds no separate obligation.",
+      "subject": "hunk:sha256:f8426ba4db077294e9460110cc3086ac633e268d9ae4e41e024ae7857fea6670"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-2F2QDZ",
+      "items": [
+        "sha256:da29d8b881beeb9f9dbc6f409421abbccc1c678a8cfb64662a3f4d49b5e2a976"
+      ],
+      "reason": "The new helper exposes the page's last open id and leaf for a consumer that reads the open's table; it mints no open and sends no read, and the page's open accounting is unchanged.",
+      "subject": "hunk:sha256:da29d8b881beeb9f9dbc6f409421abbccc1c678a8cfb64662a3f4d49b5e2a976"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-2RSRXS",
+      "items": [
+        "sha256:ee21309188c6a906439c8fe10199276e21a276dba8e1fc65a4283c72313eafec"
+      ],
+      "reason": "The added half-cold, slow-build and byte-equality cases show one span with no overlap claim, a slow build that still succeeds and a reply unchanged with the table present.",
+      "subject": "hunk:sha256:ee21309188c6a906439c8fe10199276e21a276dba8e1fc65a4283c72313eafec"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-3HHZN4",
+      "items": [
+        "sha256:03fde5f93856c4b4dbfbde4c389292433feac9f3852d62f31212519aec86f043"
+      ],
+      "reason": "The module docstring adds the stage-table paragraph; the lifecycle is realized by the new invariant's observation realizations.",
+      "subject": "hunk:sha256:03fde5f93856c4b4dbfbde4c389292433feac9f3852d62f31212519aec86f043"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-3TKEVX",
+      "items": [
+        "sha256:9b223c1018b944b2dc272fe25df20f421cbd9ef5d8be6ff9788f10a45d549f31"
+      ],
+      "reason": "The imports bring time, the side-build module and the stage registry into the case module; the existing pair cases are unchanged.",
+      "subject": "hunk:sha256:9b223c1018b944b2dc272fe25df20f421cbd9ef5d8be6ff9788f10a45d549f31"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-4CMBTQ",
+      "items": [
+        "sha256:4ccd383e4fb3265c2f755f79e970109ee41078e1eaeb23453877e70a779d67cc"
+      ],
+      "reason": "The L3-4 freeze removes the fixed sleep and re-records the still-running case's anchor at the new blob; the card's account is unchanged.",
+      "sources": [
+        {
+          "blob": "7bf2be51aa4bf651c5320775c0142eeadb9324b6",
+          "path": "mcp/tests/test_review_open_stages.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_review_open_stages.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-4F92NX",
+      "items": [
+        "sha256:651bb906a82e401c47f97fa8244543c28a8b56e1ca3a30595e4d9c0ef8b97aad"
+      ],
+      "reason": "The entries handler serializes inside the response stage; the timing observation is realized by the new invariant's response-stage condition.",
+      "subject": "hunk:sha256:651bb906a82e401c47f97fa8244543c28a8b56e1ca3a30595e4d9c0ef8b97aad"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "41911077c6f409a4cc5ab79aedb34afab5a94b47",
+            "content": "sha256:100ada1b6d9e264504bbadbbead1e6ed8e77a6413d3a307ff615a2d785226946",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_cold_pair_is_built_in_two_children_and_answers_the_sequential_reply"
+            },
+            "path": "mcp/tests/test_review_git_trees.py"
+          },
+          "before": {
+            "blob": "bc59d56291c845cc5c122fac9c2b06bde3b1b1a9",
+            "content": "sha256:100ada1b6d9e264504bbadbbead1e6ed8e77a6413d3a307ff615a2d785226946",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_cold_pair_is_built_in_two_children_and_answers_the_sequential_reply"
+            },
+            "path": "mcp/tests/test_review_git_trees.py"
+          },
+          "id": "PRF-G99764"
+        },
+        {
+          "after": {
+            "blob": "41911077c6f409a4cc5ab79aedb34afab5a94b47",
+            "content": "sha256:1050ca1e6849392012f00d239c87cbfc7ec129533a33a07eee433142218f4a86",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_an_unavailable_child_answer_is_that_sides_named_state"
+            },
+            "path": "mcp/tests/test_review_git_trees.py"
+          },
+          "before": {
+            "blob": "bc59d56291c845cc5c122fac9c2b06bde3b1b1a9",
+            "content": "sha256:1050ca1e6849392012f00d239c87cbfc7ec129533a33a07eee433142218f4a86",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_an_unavailable_child_answer_is_that_sides_named_state"
+            },
+            "path": "mcp/tests/test_review_git_trees.py"
+          },
+          "id": "PRF-J19SSJ"
+        },
+        {
+          "after": {
+            "blob": "41911077c6f409a4cc5ab79aedb34afab5a94b47",
+            "content": "sha256:bd770fc80dae0352dc06a70f5e74264597a8c02c24da85a251cc4d7e0e53bcf3",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_two_side_open_re_raises_the_first_failure_in_side_order"
+            },
+            "path": "mcp/tests/test_review_git_trees.py"
+          },
+          "before": {
+            "blob": "bc59d56291c845cc5c122fac9c2b06bde3b1b1a9",
+            "content": "sha256:bd770fc80dae0352dc06a70f5e74264597a8c02c24da85a251cc4d7e0e53bcf3",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_two_side_open_re_raises_the_first_failure_in_side_order"
+            },
+            "path": "mcp/tests/test_review_git_trees.py"
+          },
+          "id": "PRF-T4WB3S"
+        },
+        {
+          "after": {
+            "blob": "bb377e669082a790df31606485119c2b67b7aded",
+            "content": "sha256:11846087b191d8269d989cfd5b3a99bd004342cf47698187da57920bba1ebb36",
+            "locator": {
+              "kind": "symbol",
+              "name": "_identity_mismatch"
+            },
+            "path": "mcp/src/agents_remember/application/review_side_build.py"
+          },
+          "before": {
+            "blob": "ec40f8d92f2277bab966e394fc50fcbbc075c972",
+            "content": "sha256:11846087b191d8269d989cfd5b3a99bd004342cf47698187da57920bba1ebb36",
+            "locator": {
+              "kind": "symbol",
+              "name": "_identity_mismatch"
+            },
+            "path": "mcp/src/agents_remember/application/review_side_build.py"
+          },
+          "id": "RLZ-5681MT"
+        },
+        {
+          "after": {
+            "blob": "104d35d9a8cb440f9401845e31a5c0e26a16f799",
+            "content": "sha256:784869652f5554443da8d42043640454cfd8396f96a523273a27dacbad57b636",
+            "locator": {
+              "kind": "symbol",
+              "name": "open_side_pair"
+            },
+            "path": "mcp/src/agents_remember/application/review_side_open.py"
+          },
+          "before": {
+            "blob": "1f61c47ad393e96ae3d52d274a6ddc3538560e1b",
+            "content": "sha256:784869652f5554443da8d42043640454cfd8396f96a523273a27dacbad57b636",
+            "locator": {
+              "kind": "symbol",
+              "name": "open_side_pair"
+            },
+            "path": "mcp/src/agents_remember/application/review_side_open.py"
+          },
+          "id": "RLZ-56NBN6"
+        },
+        {
+          "after": {
+            "blob": "104d35d9a8cb440f9401845e31a5c0e26a16f799",
+            "content": "sha256:c0b259dc6b0d4679ac1c345c387aefa6e80080570f0292a1aa43cd1677f23aa5",
+            "locator": {
+              "kind": "symbol",
+              "name": "_misses_shared_index"
+            },
+            "path": "mcp/src/agents_remember/application/review_side_open.py"
+          },
+          "before": {
+            "blob": "1f61c47ad393e96ae3d52d274a6ddc3538560e1b",
+            "content": "sha256:c0b259dc6b0d4679ac1c345c387aefa6e80080570f0292a1aa43cd1677f23aa5",
+            "locator": {
+              "kind": "symbol",
+              "name": "_misses_shared_index"
+            },
+            "path": "mcp/src/agents_remember/application/review_side_open.py"
+          },
+          "id": "RLZ-75DDT9"
+        },
+        {
+          "after": {
+            "blob": "bb377e669082a790df31606485119c2b67b7aded",
+            "content": "sha256:115a098481f1a769eca59f57c92a1ce869ca4ababd50ebc034744f5fd8036aef",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_side_pair"
+            },
+            "path": "mcp/src/agents_remember/application/review_side_build.py"
+          },
+          "before": {
+            "blob": "ec40f8d92f2277bab966e394fc50fcbbc075c972",
+            "content": "sha256:2a529f77f6cbd190e992f067d8934ae2edf7edf48b1543ff8c73411f514d5d75",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_side_pair"
+            },
+            "path": "mcp/src/agents_remember/application/review_side_build.py"
+          },
+          "id": "RLZ-BQTFZK"
+        },
+        {
+          "after": {
+            "blob": "104d35d9a8cb440f9401845e31a5c0e26a16f799",
+            "content": "sha256:90fbe3ea3cd7918246af21ea7f5f4a45e21efafcb4c3749c5af923e987091506",
+            "locator": {
+              "kind": "symbol",
+              "name": "open_side"
+            },
+            "path": "mcp/src/agents_remember/application/review_side_open.py"
+          },
+          "before": {
+            "blob": "1f61c47ad393e96ae3d52d274a6ddc3538560e1b",
+            "content": "sha256:8c2febbc5c5b59ec9dc8730d7ddfa3522ae07b635a94f530649d913c4154c229",
+            "locator": {
+              "kind": "symbol",
+              "name": "open_side"
+            },
+            "path": "mcp/src/agents_remember/application/review_side_open.py"
+          },
+          "id": "RLZ-GW680D"
+        },
+        {
+          "after": {
+            "blob": "104d35d9a8cb440f9401845e31a5c0e26a16f799",
+            "content": "sha256:99781a86c51dff6b0b194cccb3fa353afbaabf56677b3e49a9239219fb32ebc3",
+            "locator": {
+              "kind": "symbol",
+              "name": "_open_cold_pair"
+            },
+            "path": "mcp/src/agents_remember/application/review_side_open.py"
+          },
+          "before": {
+            "blob": "1f61c47ad393e96ae3d52d274a6ddc3538560e1b",
+            "content": "sha256:98300fc1671acfd5cea9bc4cf631bd66514f9da844bcad9f835eaf71d34ea2dd",
+            "locator": {
+              "kind": "symbol",
+              "name": "_open_cold_pair"
+            },
+            "path": "mcp/src/agents_remember/application/review_side_open.py"
+          },
+          "id": "RLZ-PZNVZB"
+        },
+        {
+          "after": {
+            "blob": "104d35d9a8cb440f9401845e31a5c0e26a16f799",
+            "content": "sha256:e91ccf86c7cdc683d94a9cab8344b1224ca6359bfe5d459b1a723ca1ef07cb2c",
+            "locator": {
+              "kind": "symbol",
+              "name": "SIDES"
+            },
+            "path": "mcp/src/agents_remember/application/review_side_open.py"
+          },
+          "before": {
+            "blob": "1f61c47ad393e96ae3d52d274a6ddc3538560e1b",
+            "content": "sha256:e91ccf86c7cdc683d94a9cab8344b1224ca6359bfe5d459b1a723ca1ef07cb2c",
+            "locator": {
+              "kind": "symbol",
+              "name": "SIDES"
+            },
+            "path": "mcp/src/agents_remember/application/review_side_open.py"
+          },
+          "id": "RLZ-V09AQA"
+        },
+        {
+          "after": {
+            "blob": "bb377e669082a790df31606485119c2b67b7aded",
+            "content": "sha256:bebaa836ac46c6dd09e718a167644fef23e6de8768a61c51160d08d7c2372021",
+            "locator": {
+              "kind": "symbol",
+              "name": "main"
+            },
+            "path": "mcp/src/agents_remember/application/review_side_build.py"
+          },
+          "before": {
+            "blob": "ec40f8d92f2277bab966e394fc50fcbbc075c972",
+            "content": "sha256:bebaa836ac46c6dd09e718a167644fef23e6de8768a61c51160d08d7c2372021",
+            "locator": {
+              "kind": "symbol",
+              "name": "main"
+            },
+            "path": "mcp/src/agents_remember/application/review_side_build.py"
+          },
+          "id": "RLZ-X3W1YQ"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-4P52X6",
+      "items": [
+        "sha256:adf269f2e0ad8275d4b529dec202a25922564f683341a08cf85b5e602caaac43"
+      ],
+      "reason": "The L3-4 freeze moved the blob of mcp/tests/test_review_git_trees.py; the rule, its conditions and every covered construct are unchanged, so all touched entries are re-recorded at the new tree.",
+      "revision": 1,
+      "subject": "INV-8JNQJQ"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-582AXD",
+      "items": [
+        "sha256:1a46b9dc02492d26abbc37ad9ac13a110d4546ac21f87e5009ec33c23c17400b"
+      ],
+      "reason": "The added import brings the Stages line into the panel; the line's own behavior is realized by the new invariant's StagesLine and DetailRecords realizations, so this import carries no separate obligation.",
+      "subject": "hunk:sha256:1a46b9dc02492d26abbc37ad9ac13a110d4546ac21f87e5009ec33c23c17400b"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "09e53d009129ef34a064f78b8b5b2b4953f19c53",
+            "content": "sha256:9c3a564dee05ad00013b6de0577c44e6592983fc09368a4b1777a086e1a1b1f4",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/serving/review_trees.py"
+          },
+          "before": {
+            "blob": "ffb62b059733fa92509b8a34342b5a834fb8bb54",
+            "content": "sha256:719dd0d2d4f8f602df6a97d1c6aa0c268620aa0cf74a28ef6597e91086241597",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/serving/review_trees.py"
+          },
+          "id": "RLZ-5FK94J"
+        },
+        {
+          "after": {
+            "blob": "03ea7fc010dbc327075cb9da7288807b4bb31673",
+            "content": "sha256:002f27ff2bf080bf0bf499836552060a3cbaaa450355edab7a565522c086e62a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/application/review_tree_comparison.py"
+          },
+          "before": {
+            "blob": "2a1928f301f69322a4292a1ef8424ac699fb5caa",
+            "content": "sha256:50bd5feb09bf2a0ae82050b42311a924666db0e00f80a49a28d9dfffc92de624",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/application/review_tree_comparison.py"
+          },
+          "id": "RLZ-A9Z2XZ"
+        },
+        {
+          "after": {
+            "blob": "ec3ef48fd3713415c625715ac3926e166f9793b1",
+            "content": "sha256:1048677485b9d7a25cc429abe9365cd2d264b278c7097db437b9bacaac0b70ea",
+            "locator": {
+              "kind": "symbol",
+              "name": "_live_resolution"
+            },
+            "path": "mcp/src/agents_remember/application/review_candidate_resolution.py"
+          },
+          "before": {
+            "blob": "1d90d4f0e878dfd10c90e1cc30e2037832907004",
+            "content": "sha256:1048677485b9d7a25cc429abe9365cd2d264b278c7097db437b9bacaac0b70ea",
+            "locator": {
+              "kind": "symbol",
+              "name": "_live_resolution"
+            },
+            "path": "mcp/src/agents_remember/application/review_candidate_resolution.py"
+          },
+          "id": "RLZ-KEYCH7"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-594XXJ",
+      "items": [
+        "sha256:7f595a07dfed2c2edb91a79dd0352fbcc39851383e2e506779225f55a20ad683"
+      ],
+      "reason": "review_tree_comparison._open_sides and serving/review_trees.py gain stage observation only; the source-only legacy-unavailable description and the named probe refusal are unchanged.",
+      "revision": 3,
+      "subject": "INV-YJZKYC"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-5CAKPJ",
+      "items": [],
+      "reason": "Re-read CONTRIBUTING.md's lane-rules section at LRL-R03@v1; adding test_review_open_stages.py to unit-regression and evidence-lifecycle.toml leaves the documented catalog rules accurate. The document's text is unchanged; its confirmation and stands are re-recorded at the candidate so the record names current code.",
+      "revision": 35,
+      "subject": "DPD-78737N"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ed627c3b2f01afe7c974fd5b1bf7aa36c05ce495",
+            "content": "sha256:a51e08fef6c1b9f5db42518e929d7fb431b5250b39a4c2c8b215cc18d1ceb73c",
+            "locator": {
+              "kind": "symbol",
+              "name": "IntentSummaryCache"
+            },
+            "path": "mcp/src/agents_remember/serving/intent_summary_cache.py"
+          },
+          "before": {
+            "blob": "fa967a110b417a273179def211beadcbffa21efe",
+            "content": "sha256:c3d0b9cbf7f44af94348e5cb0eca0ac0fc6bf054b3d1128b1f65e99eb5347194",
+            "locator": {
+              "kind": "symbol",
+              "name": "IntentSummaryCache"
+            },
+            "path": "mcp/src/agents_remember/serving/intent_summary_cache.py"
+          },
+          "id": "RLZ-T8RYYH"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-5Q8YSY",
+      "items": [
+        "sha256:679a45c5936f13f916c2bd3a060b698c5977505392db4d2e94f78f147d3b696b"
+      ],
+      "reason": "IntentSummaryCache._response now serializes inside the response stage span; the clock-derived age window, the bounded admission table and the complete question key are unchanged.",
+      "revision": 1,
+      "subject": "INV-WC3BS4"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-642XJS",
+      "items": [
+        "sha256:88b6c46fc151c3e0939b29197aafd4a6527bd7d698bb0eafd3f2d32cc964061e"
+      ],
+      "reason": "The open's last active read finishes its table; realized by the new invariant's close condition.",
+      "subject": "hunk:sha256:88b6c46fc151c3e0939b29197aafd4a6527bd7d698bb0eafd3f2d32cc964061e"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-6VKJ2J",
+      "items": [
+        "sha256:e0fc3b1f29d9ad43a38305efd701cb3f98c804019e0caf49339641c52e455cc6"
+      ],
+      "reason": "The card gains the summary stage around the unchanged composed summary.",
+      "sources": [
+        {
+          "blob": "39676f2c358e17e06a079cf21aaa2e322cee4cdd",
+          "path": "mcp/src/agents_remember/cli/dashboard_review_summary.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/dashboard_review_summary.py"
+    },
+    {
+      "disposition": "realized_elsewhere",
+      "id": "ROW-6XFWSJ",
+      "items": [
+        "sha256:9c40b5952cc363061c0d5313be42603fd27211d3444fa874f33fa45a648375f6"
+      ],
+      "reason": "The declaration's new invariant was created in this leaf as handoff entry E-stages (INV-1VRJ6K, revision 1); its origin label differs from the declared label, so the effect was delivered by that invariant rather than by a matching new: label.",
+      "ref": {
+        "invariant": "INV-1VRJ6K"
+      },
+      "subject": "planned:new:every-cold-open-records-its-stages#introduce"
+    },
+    {
+      "considered": [
+        "FAM-4ZNEN9",
+        "FAM-XZ5BR65G"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-6ZMX5F",
+      "items": [],
+      "reason": "The clause invariant records one requirement clause; it neither extends the reuse pair's guarantee nor the numbering/default-comparison family, so it joins no family.",
+      "revision": 1,
+      "subject": "membership:INV-EYDVZP"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-776C54",
+      "items": [
+        "sha256:98a2fe76e4d1c9cee9945700643c727fa76058f9366ffc023a31647386f087ac"
+      ],
+      "reason": "The imports wire the route to the observation's registry and the response-span helper; they add no separate behavior.",
+      "subject": "hunk:sha256:98a2fe76e4d1c9cee9945700643c727fa76058f9366ffc023a31647386f087ac"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-805EYX",
+      "items": [
+        "sha256:0bae58a4ddd16e94101021a12300fb35f65c2218ba1d820b666a6c29a2788a27"
+      ],
+      "reason": "The open gains its lazily made table; realized by the new invariant's stage-binding and OpenStages realizations.",
+      "subject": "hunk:sha256:0bae58a4ddd16e94101021a12300fb35f65c2218ba1d820b666a6c29a2788a27"
+    },
+    {
+      "considered": [
+        "FAM-4ZNEN9",
+        "FAM-XZ5BR65G"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-86KPZR",
+      "items": [],
+      "reason": "The clause invariant records one requirement clause; it neither extends the reuse pair's guarantee nor the numbering/default-comparison family, so it joins no family.",
+      "revision": 1,
+      "subject": "membership:INV-GESG7R"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-8BN4GB",
+      "items": [
+        "sha256:c642abe3285982d296ffed9f2ce3246e654a45a355d663a6df71c2bc627c35eb"
+      ],
+      "reason": "Reviewed; the serving overview still describes the review routes accurately; the stages route is one more read of the observation, not a different boundary.",
+      "sources": [
+        {
+          "blob": "ed627c3b2f01afe7c974fd5b1bf7aa36c05ce495",
+          "path": "mcp/src/agents_remember/serving/intent_summary_cache.py"
+        },
+        {
+          "blob": "ed8054d89b75d1c84c3a9cc3535e0c82a039dd40",
+          "path": "mcp/src/agents_remember/serving/review.py"
+        },
+        {
+          "blob": "4981bfd5fa09a5edb12cef1c666940384bf7550c",
+          "path": "mcp/src/agents_remember/serving/review_open_observation.py"
+        },
+        {
+          "blob": "40311c819b8910ea55a5015fd8c62c80c4ced1af",
+          "path": "mcp/src/agents_remember/serving/review_open_stages.py"
+        },
+        {
+          "blob": "09e53d009129ef34a064f78b8b5b2b4953f19c53",
+          "path": "mcp/src/agents_remember/serving/review_trees.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/serving/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-8QZ3CA",
+      "items": [
+        "sha256:79eb37e167cb8f4b0e84c02c37698ec639b500d64d08d7f6c40f947602dfbd35"
+      ],
+      "reason": "The observation keeps the bounded registry; realized by the new invariant's ReviewStageRegistry realization.",
+      "subject": "hunk:sha256:79eb37e167cb8f4b0e84c02c37698ec639b500d64d08d7f6c40f947602dfbd35"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-453ZPCZ5",
+          "revision": 2
+        },
+        {
+          "id": "INV-53MJW8V0",
+          "revision": 3
+        },
+        {
+          "id": "INV-8Q6DZTDB",
+          "revision": 4
+        },
+        {
+          "id": "INV-9NCBGQSY",
+          "revision": 6
+        },
+        {
+          "id": "INV-HAJ9SH",
+          "revision": 2
+        },
+        {
+          "id": "INV-NW4H6C",
+          "revision": 1
+        },
+        {
+          "id": "INV-S26EBC8P",
+          "revision": 3
+        },
+        {
+          "id": "INV-VXA7SZ0Z",
+          "revision": 3
+        }
+      ],
+      "id": "ROW-91P7S3",
+      "items": [
+        "sha256:98c19ae627ee4c8949ee5164c2ffac7ae43410d62f1f5e4bccbe791f844c10e2"
+      ],
+      "reason": "All 8 members were examined; the comparison's stage observation and the Stages line add no numbering, default-comparison or historical-read behavior. INV-HAJ9SH keeps its guarantee and its realizations are re-anchored only.",
+      "revision": 8,
+      "subject": "FAM-XZ5BR65G"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-9BKZWM",
+      "items": [
+        "sha256:36ce1c76de6e6a090db8c76b85921a3b5915858d32e659a87afd169f23fe426a"
+      ],
+      "reason": "The import wires the shared stage-span helper into the adapter; the response-stage behavior is realized by the new invariant's IntentSummaryCache._response realization.",
+      "subject": "hunk:sha256:36ce1c76de6e6a090db8c76b85921a3b5915858d32e659a87afd169f23fe426a"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-A2JCSS",
+      "items": [
+        "sha256:647a8de6cdea0cb551838d6eb565d15087dabc6f792e0416342ee3b849e049a7"
+      ],
+      "reason": "The card gains the catalogue and outline stage spans of the new table; the selected-subject behavior is unchanged.",
+      "sources": [
+        {
+          "blob": "3e2b3f743f29b2236074f01b33ecaecffd54038e",
+          "path": "mcp/src/agents_remember/application/knowledge_review.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_review.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-A9MB1H",
+      "items": [
+        "sha256:31a1e14b009303ad6cecea35282937574724837674ef5206459f2d1a9697949d"
+      ],
+      "reason": "The import supplies the monotonic clock for an in-process side's span; the span behavior is realized by the new invariant's open_side realization.",
+      "subject": "hunk:sha256:31a1e14b009303ad6cecea35282937574724837674ef5206459f2d1a9697949d"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-AF20C7",
+      "items": [
+        "sha256:8ae698256ecb053e598bd199c52a5c7ff383a85dd3c382ceac607c231501958d"
+      ],
+      "reason": "A predeclared side now reports unavailable with its own state before returning the same TreeKnowledge; the report is an observation with no reply change.",
+      "subject": "hunk:sha256:8ae698256ecb053e598bd199c52a5c7ff383a85dd3c382ceac607c231501958d"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-AKN7PC",
+      "items": [
+        "sha256:7e9528e1a16174d7230c9cc12cfcce9008e1120b6cd22246cc89274a36c89252"
+      ],
+      "reason": "Reviewed; the application overview still describes the routes accurately.",
+      "sources": [
+        {
+          "blob": "3e2b3f743f29b2236074f01b33ecaecffd54038e",
+          "path": "mcp/src/agents_remember/application/knowledge_review.py"
+        },
+        {
+          "blob": "ec3ef48fd3713415c625715ac3926e166f9793b1",
+          "path": "mcp/src/agents_remember/application/review_candidate_resolution.py"
+        },
+        {
+          "blob": "bb377e669082a790df31606485119c2b67b7aded",
+          "path": "mcp/src/agents_remember/application/review_side_build.py"
+        },
+        {
+          "blob": "104d35d9a8cb440f9401845e31a5c0e26a16f799",
+          "path": "mcp/src/agents_remember/application/review_side_open.py"
+        },
+        {
+          "blob": "03ea7fc010dbc327075cb9da7288807b4bb31673",
+          "path": "mcp/src/agents_remember/application/review_tree_comparison.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ATSYZ3",
+      "items": [
+        "sha256:67ee76119e6635b1aa3e2b088db7bc861ba7468429d4a2e10aaa7e9f8eaf3b36"
+      ],
+      "reason": "The whole-file addition is the Stages line; it reads the open's table on click and changes no review content or navigation.",
+      "subject": "hunk:sha256:67ee76119e6635b1aa3e2b088db7bc861ba7468429d4a2e10aaa7e9f8eaf3b36"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-B2SF8P",
+      "items": [
+        "sha256:4615e07dcb3ac5c060b0c80b3391fc7f9c1dd5d6e3e75275534a31e8dcd5190b"
+      ],
+      "reason": "The added import brings the stage registry and the read context into the build-identity cases; no behavior of its own.",
+      "subject": "hunk:sha256:4615e07dcb3ac5c060b0c80b3391fc7f9c1dd5d6e3e75275534a31e8dcd5190b"
+    },
+    {
+      "considered": [
+        "FAM-4ZNEN9",
+        "FAM-XZ5BR65G"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-B7RT5T",
+      "items": [],
+      "reason": "The clause invariant records one requirement clause; it neither extends the reuse pair's guarantee nor the numbering/default-comparison family, so it joins no family.",
+      "revision": 1,
+      "subject": "membership:INV-3S4ZSR"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-BDDNRA",
+      "items": [
+        "sha256:7698726c66bdb1fae26406b48f6cdc0ac7bd2272e2623e754ff3a432d071ff21"
+      ],
+      "reason": "The widened import supplies replace for stamping a child outcome with its readings; no separate behavior.",
+      "subject": "hunk:sha256:7698726c66bdb1fae26406b48f6cdc0ac7bd2272e2623e754ff3a432d071ff21"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-BJNQNS",
+      "items": [
+        "sha256:a32e5e0361eb78c0f4544b8cea6c4c16b1c47acf50b66cf079aea77a2c3c1810"
+      ],
+      "reason": "The card gains the stage-table lifecycle: binding, own-table reads and the close at the last active read.",
+      "sources": [
+        {
+          "blob": "4981bfd5fa09a5edb12cef1c666940384bf7550c",
+          "path": "mcp/src/agents_remember/serving/review_open_observation.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/serving/review_open_observation.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-BRR8G7",
+      "items": [
+        "sha256:a62ddd6b261de51369790298dc3e597667f8aaf1cfc5d42eab8a9f08c1e17365"
+      ],
+      "reason": "The card gains the comparison stage and the four tree ids reported to the open.",
+      "sources": [
+        {
+          "blob": "03ea7fc010dbc327075cb9da7288807b4bb31673",
+          "path": "mcp/src/agents_remember/application/review_tree_comparison.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/review_tree_comparison.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-BRZEHW",
+      "items": [
+        "sha256:2bde6a2d45b934f7b3bb6a07b02cf22597c4c1308dec3c7ac03f2538e144cc60"
+      ],
+      "reason": "The dataclass gains the parent's spawn and answer readings and their docstring; the span contract is realized by the new invariant's SideOutcome realization.",
+      "subject": "hunk:sha256:2bde6a2d45b934f7b3bb6a07b02cf22597c4c1308dec3c7ac03f2538e144cc60"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-BTKTJ0",
+      "items": [
+        "sha256:85e4bbaef4aba0c642c935882d06c3e403eecaa596f68783798f26b2d0c3c76d"
+      ],
+      "reason": "The added summary-stage wrapper times the composed summary in the port; the composition's selection, dependencies and counted answer are unchanged.",
+      "subject": "hunk:sha256:85e4bbaef4aba0c642c935882d06c3e403eecaa596f68783798f26b2d0c3c76d"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-CE06WV",
+      "items": [],
+      "reason": "Re-read docs/design/python-evidence-system.md at LRL-R03@v1; the new module's registration in unit-regression and its two consumer lines leave the documented lane and catalog rules accurate. The document's text is unchanged; its confirmation and stands are re-recorded at the candidate so the record names current code.",
+      "revision": 37,
+      "subject": "DPD-ZMQ523"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-CPHGJZ",
+      "items": [
+        "sha256:e013ab9ef56b19465e930febc6c1e91524e225e95ad923abed5bb01a214841ab"
+      ],
+      "reason": "The card gains the response stage around the existing serialization.",
+      "sources": [
+        {
+          "blob": "09e53d009129ef34a064f78b8b5b2b4953f19c53",
+          "path": "mcp/src/agents_remember/serving/review_trees.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/serving/review_trees.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "3e2b3f743f29b2236074f01b33ecaecffd54038e",
+            "content": "sha256:b2d7561bd739de40b5349cd327e2e89a1c1af93299d8323e7f66e45ba4fd3c0e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_review.py"
+          },
+          "before": {
+            "blob": "1c9f8394dfb38bee67a5da3b90ace66147bd5334",
+            "content": "sha256:bc9aed0908cabfef3b176f1734ea114458607fab1f9bf612787eace2cfa4d0c0",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_review.py"
+          },
+          "id": "RLZ-YRCPJ5"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-DSYNHV",
+      "items": [
+        "sha256:4c553981fe04fedc94f8770a3cc0d2a681ebe71002986d46f68578760c53f838"
+      ],
+      "reason": "knowledge_review.py gains two observation spans around reads it already did; the selected knowledge subject is still compared only through resolved paired code/memory endpoints.",
+      "revision": 1,
+      "subject": "INV-TM170C"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-DXBZJW",
+      "items": [
+        "sha256:5e626e3f2c32472f22f69f9a8d49a19eaca80e9633d1fff5f5f72249a243872d"
+      ],
+      "reason": "The constant names the separate stages route; its behavior is realized by the new invariant's knowledge-review route realization.",
+      "subject": "hunk:sha256:5e626e3f2c32472f22f69f9a8d49a19eaca80e9633d1fff5f5f72249a243872d"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-E9JAAR",
+      "items": [
+        "sha256:f3293cfa3c4bb480ef7b9288692daf70f622661f508025f9206f5cacb7508738"
+      ],
+      "reason": "The helpers word one side's cache state and child outcome in the table's four-word vocabulary; the side answers are unchanged.",
+      "subject": "hunk:sha256:f3293cfa3c4bb480ef7b9288692daf70f622661f508025f9206f5cacb7508738"
+    },
+    {
+      "considered": [
+        "FAM-4ZNEN9",
+        "FAM-XZ5BR65G"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-EJDHCX",
+      "items": [],
+      "reason": "The clause invariant records one requirement clause; it neither extends the reuse pair's guarantee nor the numbering/default-comparison family, so it joins no family.",
+      "revision": 1,
+      "subject": "membership:INV-1K90VW"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4e0203b1b289e2015cbec3215cae35ea52faeea7",
+            "content": "sha256:877eec42625c21af57bfc37301437aa1f202139f770eacb9b0286559dc3521e4",
+            "locator": {
+              "kind": "symbol",
+              "name": "a default frame with no recorded history opens the older delivered #7"
+            },
+            "path": "dashboard/src/panels/review/DeliveredDefault.test.tsx"
+          },
+          "before": {
+            "blob": "4e0203b1b289e2015cbec3215cae35ea52faeea7",
+            "content": "sha256:877eec42625c21af57bfc37301437aa1f202139f770eacb9b0286559dc3521e4",
+            "locator": {
+              "kind": "symbol",
+              "name": "a default frame with no recorded history opens the older delivered #7"
+            },
+            "path": "dashboard/src/panels/review/DeliveredDefault.test.tsx"
+          },
+          "id": "PRF-1B89T0"
+        },
+        {
+          "after": {
+            "blob": "43557a7153b2c4c2e541126f53df702a88b73cb9",
+            "content": "sha256:ec0be12ccf0888d6c9ea63c32b926229b911bab5d14b0cc74b8cd32f39326e87",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_an_older_comparison_number_serves_that_record_s_outline_and_summary"
+            },
+            "path": "mcp/tests/test_historical_committed_leaf_review.py"
+          },
+          "before": {
+            "blob": "43557a7153b2c4c2e541126f53df702a88b73cb9",
+            "content": "sha256:ec0be12ccf0888d6c9ea63c32b926229b911bab5d14b0cc74b8cd32f39326e87",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_an_older_comparison_number_serves_that_record_s_outline_and_summary"
+            },
+            "path": "mcp/tests/test_historical_committed_leaf_review.py"
+          },
+          "id": "PRF-1MBBHQ"
+        },
+        {
+          "after": {
+            "blob": "1d3f873c597686628bed4fa60e1249550cfedcbc",
+            "content": "sha256:d393b9a7bbe7c453d6b78cc4ded434675a2da38b188153fc616629a4a0f7eac6",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_an_exact_delivered_record_older_than_the_last_record_is_reused"
+            },
+            "path": "mcp/tests/test_review_delivered_comparison.py"
+          },
+          "before": {
+            "blob": "1d3f873c597686628bed4fa60e1249550cfedcbc",
+            "content": "sha256:d393b9a7bbe7c453d6b78cc4ded434675a2da38b188153fc616629a4a0f7eac6",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_an_exact_delivered_record_older_than_the_last_record_is_reused"
+            },
+            "path": "mcp/tests/test_review_delivered_comparison.py"
+          },
+          "id": "PRF-FNNKDT"
+        },
+        {
+          "after": {
+            "blob": "88bde14b46d513d6afca8f2c70463a7c9d2f4d9f",
+            "content": "sha256:dfc1542e58ce804a1a233d959e240230834baf1b34b54a660080424853997443",
+            "locator": {
+              "kind": "symbol",
+              "name": "shows an older number read-only, with that number on its reads, and reads no subject there"
+            },
+            "path": "dashboard/src/panels/review/reading/ReviewPage.topLine.test.tsx"
+          },
+          "before": {
+            "blob": "88bde14b46d513d6afca8f2c70463a7c9d2f4d9f",
+            "content": "sha256:dfc1542e58ce804a1a233d959e240230834baf1b34b54a660080424853997443",
+            "locator": {
+              "kind": "symbol",
+              "name": "shows an older number read-only, with that number on its reads, and reads no subject there"
+            },
+            "path": "dashboard/src/panels/review/reading/ReviewPage.topLine.test.tsx"
+          },
+          "id": "PRF-FZA3MM"
+        },
+        {
+          "after": {
+            "blob": "1d3f873c597686628bed4fa60e1249550cfedcbc",
+            "content": "sha256:b1e5e269d127d7a5c0de15864f5962463f7f873b455f5546b228e595c0ea11d6",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_matching_last_record_is_the_delivered_default_and_keeps_its_number"
+            },
+            "path": "mcp/tests/test_review_delivered_comparison.py"
+          },
+          "before": {
+            "blob": "1d3f873c597686628bed4fa60e1249550cfedcbc",
+            "content": "sha256:b1e5e269d127d7a5c0de15864f5962463f7f873b455f5546b228e595c0ea11d6",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_matching_last_record_is_the_delivered_default_and_keeps_its_number"
+            },
+            "path": "mcp/tests/test_review_delivered_comparison.py"
+          },
+          "id": "PRF-Q6HMDG"
+        },
+        {
+          "after": {
+            "blob": "4e0203b1b289e2015cbec3215cae35ea52faeea7",
+            "content": "sha256:0429b3716612581a5a4e0ae22dc675fede4331292f4686470026476696589c14",
+            "locator": {
+              "kind": "symbol",
+              "name": "the delivered link leaves the recorded frame the task entry opened"
+            },
+            "path": "dashboard/src/panels/review/DeliveredDefault.test.tsx"
+          },
+          "before": {
+            "blob": "4e0203b1b289e2015cbec3215cae35ea52faeea7",
+            "content": "sha256:0429b3716612581a5a4e0ae22dc675fede4331292f4686470026476696589c14",
+            "locator": {
+              "kind": "symbol",
+              "name": "the delivered link leaves the recorded frame the task entry opened"
+            },
+            "path": "dashboard/src/panels/review/DeliveredDefault.test.tsx"
+          },
+          "id": "PRF-QKRT60"
+        },
+        {
+          "after": {
+            "blob": "88bde14b46d513d6afca8f2c70463a7c9d2f4d9f",
+            "content": "sha256:80fd4593d6b4774cb6ced5cb68a2d61e0137883031fd3830d469f6da544a8f3f",
+            "locator": {
+              "kind": "symbol",
+              "name": "reads #k's own file list under an older comparison and labels the latest's records"
+            },
+            "path": "dashboard/src/panels/review/reading/ReviewPage.topLine.test.tsx"
+          },
+          "before": {
+            "blob": "88bde14b46d513d6afca8f2c70463a7c9d2f4d9f",
+            "content": "sha256:80fd4593d6b4774cb6ced5cb68a2d61e0137883031fd3830d469f6da544a8f3f",
+            "locator": {
+              "kind": "symbol",
+              "name": "reads #k's own file list under an older comparison and labels the latest's records"
+            },
+            "path": "dashboard/src/panels/review/reading/ReviewPage.topLine.test.tsx"
+          },
+          "id": "PRF-SF3GGM"
+        },
+        {
+          "after": {
+            "blob": "73fa1d355d2dc4410a2b30bb85fd00413dbd9452",
+            "content": "sha256:a06a0577c507ae8ea0c05c51868869bb79ddc0b5cae302aa4c9d68840ca2d62a",
+            "locator": {
+              "kind": "symbol",
+              "name": "ReviewCatalogueKey"
+            },
+            "path": "dashboard/src/data/useReviewCatalogue.ts"
+          },
+          "before": {
+            "blob": "73fa1d355d2dc4410a2b30bb85fd00413dbd9452",
+            "content": "sha256:a06a0577c507ae8ea0c05c51868869bb79ddc0b5cae302aa4c9d68840ca2d62a",
+            "locator": {
+              "kind": "symbol",
+              "name": "ReviewCatalogueKey"
+            },
+            "path": "dashboard/src/data/useReviewCatalogue.ts"
+          },
+          "id": "RLZ-1FTB4X"
+        },
+        {
+          "after": {
+            "blob": "ed8054d89b75d1c84c3a9cc3535e0c82a039dd40",
+            "content": "sha256:90063c8291f95506706a14c495d8eb7191febaac8e868bc666486c4588f7cd53",
+            "locator": {
+              "kind": "symbol",
+              "name": "_status_for"
+            },
+            "path": "mcp/src/agents_remember/serving/review.py"
+          },
+          "before": {
+            "blob": "050a7b3c21af1530d738d777cb78427adf3f57ca",
+            "content": "sha256:90063c8291f95506706a14c495d8eb7191febaac8e868bc666486c4588f7cd53",
+            "locator": {
+              "kind": "symbol",
+              "name": "_status_for"
+            },
+            "path": "mcp/src/agents_remember/serving/review.py"
+          },
+          "id": "RLZ-1NKG97"
+        },
+        {
+          "after": {
+            "blob": "c24ee38198136ad641b3a888f927d115e2f8fd46",
+            "content": "sha256:f7f4bcdc17098463012e356bf2e7183623d0f76a5dfa2e46ef90b5943ed0e02a",
+            "locator": {
+              "kind": "symbol",
+              "name": "ComparisonSelector"
+            },
+            "path": "dashboard/src/panels/review/top-line/ComparisonSelector.tsx"
+          },
+          "before": {
+            "blob": "c24ee38198136ad641b3a888f927d115e2f8fd46",
+            "content": "sha256:f7f4bcdc17098463012e356bf2e7183623d0f76a5dfa2e46ef90b5943ed0e02a",
+            "locator": {
+              "kind": "symbol",
+              "name": "ComparisonSelector"
+            },
+            "path": "dashboard/src/panels/review/top-line/ComparisonSelector.tsx"
+          },
+          "id": "RLZ-2W3B3Z"
+        },
+        {
+          "after": {
+            "blob": "ed627c3b2f01afe7c974fd5b1bf7aa36c05ce495",
+            "content": "sha256:64f2db09bbc5c883ad0c6556fae4be637cff7ec73a4d4f7d5f43c8a558939f0b",
+            "locator": {
+              "kind": "symbol",
+              "name": "ReviewIntentSummaryPort"
+            },
+            "path": "mcp/src/agents_remember/serving/intent_summary_cache.py"
+          },
+          "before": {
+            "blob": "fa967a110b417a273179def211beadcbffa21efe",
+            "content": "sha256:64f2db09bbc5c883ad0c6556fae4be637cff7ec73a4d4f7d5f43c8a558939f0b",
+            "locator": {
+              "kind": "symbol",
+              "name": "ReviewIntentSummaryPort"
+            },
+            "path": "mcp/src/agents_remember/serving/intent_summary_cache.py"
+          },
+          "id": "RLZ-3Z9TNH"
+        },
+        {
+          "after": {
+            "blob": "29cde7405eb5235371c31b2abbbea4acaf06ac22",
+            "content": "sha256:103a95ca4ad2d5620990805d3addadb6e303c0aa46c199d9a70fb25fee28c576",
+            "locator": {
+              "kind": "symbol",
+              "name": "useChangeSet"
+            },
+            "path": "dashboard/src/panels/review/reading/useChangeSet.ts"
+          },
+          "before": {
+            "blob": "29cde7405eb5235371c31b2abbbea4acaf06ac22",
+            "content": "sha256:103a95ca4ad2d5620990805d3addadb6e303c0aa46c199d9a70fb25fee28c576",
+            "locator": {
+              "kind": "symbol",
+              "name": "useChangeSet"
+            },
+            "path": "dashboard/src/panels/review/reading/useChangeSet.ts"
+          },
+          "id": "RLZ-51X57X"
+        },
+        {
+          "after": {
+            "blob": "7589f63f1bb655f537e84d56ad377746d725da2b",
+            "content": "sha256:d09036356fae7b2a04899e49a0febebfb3313b1b3cbdd72c51b1834551a94c95",
+            "locator": {
+              "kind": "symbol",
+              "name": "IntentReviewEntry"
+            },
+            "path": "dashboard/src/panels/detail-panel/intentReviewEntry.tsx"
+          },
+          "before": {
+            "blob": "7589f63f1bb655f537e84d56ad377746d725da2b",
+            "content": "sha256:d09036356fae7b2a04899e49a0febebfb3313b1b3cbdd72c51b1834551a94c95",
+            "locator": {
+              "kind": "symbol",
+              "name": "IntentReviewEntry"
+            },
+            "path": "dashboard/src/panels/detail-panel/intentReviewEntry.tsx"
+          },
+          "id": "RLZ-5A8ZP1"
+        },
+        {
+          "after": {
+            "blob": "c39e9055a99425a3cd8d683e96d279c87b35d720",
+            "content": "sha256:1a6aa93005f736924a0d4dbd662010f73819233113f34181862e6732d0a10986",
+            "locator": {
+              "kind": "symbol",
+              "name": "resolve_review_comparison"
+            },
+            "path": "mcp/src/agents_remember/application/review_committed_leaf.py"
+          },
+          "before": {
+            "blob": "c39e9055a99425a3cd8d683e96d279c87b35d720",
+            "content": "sha256:1a6aa93005f736924a0d4dbd662010f73819233113f34181862e6732d0a10986",
+            "locator": {
+              "kind": "symbol",
+              "name": "resolve_review_comparison"
+            },
+            "path": "mcp/src/agents_remember/application/review_committed_leaf.py"
+          },
+          "id": "RLZ-7JS6XC"
+        },
+        {
+          "after": {
+            "blob": "29cde7405eb5235371c31b2abbbea4acaf06ac22",
+            "content": "sha256:375f47ca086e7b86715c3489849ac7c9b57efd2f66f454cc992a9ab43beb474c",
+            "locator": {
+              "kind": "symbol",
+              "name": "useComparisonNumbers"
+            },
+            "path": "dashboard/src/panels/review/reading/useChangeSet.ts"
+          },
+          "before": {
+            "blob": "29cde7405eb5235371c31b2abbbea4acaf06ac22",
+            "content": "sha256:375f47ca086e7b86715c3489849ac7c9b57efd2f66f454cc992a9ab43beb474c",
+            "locator": {
+              "kind": "symbol",
+              "name": "useComparisonNumbers"
+            },
+            "path": "dashboard/src/panels/review/reading/useChangeSet.ts"
+          },
+          "id": "RLZ-8JH0EX"
+        },
+        {
+          "after": {
+            "blob": "c39e9055a99425a3cd8d683e96d279c87b35d720",
+            "content": "sha256:1a6aa93005f736924a0d4dbd662010f73819233113f34181862e6732d0a10986",
+            "locator": {
+              "kind": "symbol",
+              "name": "resolve_review_comparison"
+            },
+            "path": "mcp/src/agents_remember/application/review_committed_leaf.py"
+          },
+          "before": {
+            "blob": "c39e9055a99425a3cd8d683e96d279c87b35d720",
+            "content": "sha256:1a6aa93005f736924a0d4dbd662010f73819233113f34181862e6732d0a10986",
+            "locator": {
+              "kind": "symbol",
+              "name": "resolve_review_comparison"
+            },
+            "path": "mcp/src/agents_remember/application/review_committed_leaf.py"
+          },
+          "id": "RLZ-AV8VJT"
+        },
+        {
+          "after": {
+            "blob": "ed8054d89b75d1c84c3a9cc3535e0c82a039dd40",
+            "content": "sha256:1dd438320551aec9da95e100cc733bffce72af2368649df39c0ada5dcd9dd7cd",
+            "locator": {
+              "kind": "symbol",
+              "name": "register_review_routes"
+            },
+            "path": "mcp/src/agents_remember/serving/review.py"
+          },
+          "before": {
+            "blob": "050a7b3c21af1530d738d777cb78427adf3f57ca",
+            "content": "sha256:0fe8a0544b58649419cea2d3257779a3bf0f3bebf800d204ff5b1fc4e49aba7d",
+            "locator": {
+              "kind": "symbol",
+              "name": "register_review_routes"
+            },
+            "path": "mcp/src/agents_remember/serving/review.py"
+          },
+          "id": "RLZ-CKET10"
+        },
+        {
+          "after": {
+            "blob": "4758f75763c0c52a61f41df5ec508257a8961518",
+            "content": "sha256:c1c9516d139dfef6b33105f649863706136a9f1b577e003c8a028670b3e2f097",
+            "locator": {
+              "kind": "symbol",
+              "name": "readSubjectOf"
+            },
+            "path": "dashboard/src/panels/review/reading/useReviewSelection.ts"
+          },
+          "before": {
+            "blob": "4758f75763c0c52a61f41df5ec508257a8961518",
+            "content": "sha256:c1c9516d139dfef6b33105f649863706136a9f1b577e003c8a028670b3e2f097",
+            "locator": {
+              "kind": "symbol",
+              "name": "readSubjectOf"
+            },
+            "path": "dashboard/src/panels/review/reading/useReviewSelection.ts"
+          },
+          "id": "RLZ-GDJKVZ"
+        },
+        {
+          "after": {
+            "blob": "c24ee38198136ad641b3a888f927d115e2f8fd46",
+            "content": "sha256:0ba0ee6b7c3e95ed4a58dd6e0b6e4511b260085df47035b260b61752f7d7e86d",
+            "locator": {
+              "kind": "symbol",
+              "name": "DeliveredOption"
+            },
+            "path": "dashboard/src/panels/review/top-line/ComparisonSelector.tsx"
+          },
+          "before": {
+            "blob": "c24ee38198136ad641b3a888f927d115e2f8fd46",
+            "content": "sha256:0ba0ee6b7c3e95ed4a58dd6e0b6e4511b260085df47035b260b61752f7d7e86d",
+            "locator": {
+              "kind": "symbol",
+              "name": "DeliveredOption"
+            },
+            "path": "dashboard/src/panels/review/top-line/ComparisonSelector.tsx"
+          },
+          "id": "RLZ-H40RCV"
+        },
+        {
+          "after": {
+            "blob": "b7675b1ab0f4daa9a594640fa1a2d23de8c6da85",
+            "content": "sha256:674871b6d55c8ca9bca48c6646bfb18bc2d4803efe437858e39857762981bb31",
+            "locator": {
+              "kind": "symbol",
+              "name": "summarize_review"
+            },
+            "path": "mcp/src/agents_remember/application/review_intent_summary.py"
+          },
+          "before": {
+            "blob": "b7675b1ab0f4daa9a594640fa1a2d23de8c6da85",
+            "content": "sha256:674871b6d55c8ca9bca48c6646bfb18bc2d4803efe437858e39857762981bb31",
+            "locator": {
+              "kind": "symbol",
+              "name": "summarize_review"
+            },
+            "path": "mcp/src/agents_remember/application/review_intent_summary.py"
+          },
+          "id": "RLZ-KVP1FE"
+        },
+        {
+          "after": {
+            "blob": "85fa8f37c726cea7c10078d0efb4f6bd03e16478",
+            "content": "sha256:a85422ea9b6dca488ece6899ff5a2fb7db69a98885d4a98a52fd028ffe638daa",
+            "locator": {
+              "kind": "symbol",
+              "name": "ReviewEntryListResult"
+            },
+            "path": "dashboard/src/data/review.ts"
+          },
+          "before": {
+            "blob": "85fa8f37c726cea7c10078d0efb4f6bd03e16478",
+            "content": "sha256:a85422ea9b6dca488ece6899ff5a2fb7db69a98885d4a98a52fd028ffe638daa",
+            "locator": {
+              "kind": "symbol",
+              "name": "ReviewEntryListResult"
+            },
+            "path": "dashboard/src/data/review.ts"
+          },
+          "id": "RLZ-QPCBSA"
+        },
+        {
+          "after": {
+            "blob": "87252afa8609aa2eda711a8fc975b964a7f97733",
+            "content": "sha256:a782d5ed21d85104dbc7a98d285c8424484cd78de0e7ed98643a0b5687105a0c",
+            "locator": {
+              "kind": "symbol",
+              "name": "useReviewPage"
+            },
+            "path": "dashboard/src/panels/review/reading/useReviewPage.ts"
+          },
+          "before": {
+            "blob": "87252afa8609aa2eda711a8fc975b964a7f97733",
+            "content": "sha256:a782d5ed21d85104dbc7a98d285c8424484cd78de0e7ed98643a0b5687105a0c",
+            "locator": {
+              "kind": "symbol",
+              "name": "useReviewPage"
+            },
+            "path": "dashboard/src/panels/review/reading/useReviewPage.ts"
+          },
+          "id": "RLZ-RBKYAX"
+        },
+        {
+          "after": {
+            "blob": "9e054a89e8da052d7591b1b8c6c538c06275a787",
+            "content": "sha256:375c994d1b3e5166ad21b4baa5f98e8515797d5d27e31987072b9e7cc1ab0665",
+            "locator": {
+              "kind": "symbol",
+              "name": "useReviewHistory"
+            },
+            "path": "dashboard/src/panels/review/useReviewHistory.ts"
+          },
+          "before": {
+            "blob": "9e054a89e8da052d7591b1b8c6c538c06275a787",
+            "content": "sha256:375c994d1b3e5166ad21b4baa5f98e8515797d5d27e31987072b9e7cc1ab0665",
+            "locator": {
+              "kind": "symbol",
+              "name": "useReviewHistory"
+            },
+            "path": "dashboard/src/panels/review/useReviewHistory.ts"
+          },
+          "id": "RLZ-RJ06YV"
+        },
+        {
+          "after": {
+            "blob": "85fa8f37c726cea7c10078d0efb4f6bd03e16478",
+            "content": "sha256:606a71b6c0dc0b341ec7d1ab76a803f6917221e0638f24df998e626a65237757",
+            "locator": {
+              "end": 681,
+              "kind": "line_range",
+              "start": 664
+            },
+            "path": "dashboard/src/data/review.ts"
+          },
+          "before": {
+            "blob": "85fa8f37c726cea7c10078d0efb4f6bd03e16478",
+            "content": "sha256:606a71b6c0dc0b341ec7d1ab76a803f6917221e0638f24df998e626a65237757",
+            "locator": {
+              "end": 681,
+              "kind": "line_range",
+              "start": 664
+            },
+            "path": "dashboard/src/data/review.ts"
+          },
+          "id": "RLZ-S225FJ"
+        },
+        {
+          "after": {
+            "blob": "ed627c3b2f01afe7c974fd5b1bf7aa36c05ce495",
+            "content": "sha256:1e6522407d749ba68a435b4244db11cf909dbe959f5ed0727b210a8652c7870a",
+            "locator": {
+              "end": 26,
+              "kind": "line_range",
+              "start": 24
+            },
+            "path": "mcp/src/agents_remember/serving/intent_summary_cache.py"
+          },
+          "before": {
+            "blob": "fa967a110b417a273179def211beadcbffa21efe",
+            "content": "sha256:871f7f3a7d09f2445d28c504d508fcd471bd3da0f3a449489b1d748d9b4b7e3d",
+            "locator": {
+              "end": 26,
+              "kind": "line_range",
+              "start": 24
+            },
+            "path": "mcp/src/agents_remember/serving/intent_summary_cache.py"
+          },
+          "id": "RLZ-SSTYDB"
+        },
+        {
+          "after": {
+            "blob": "31014e2a2cd4f9774512f7ab5460f73f88377e4c",
+            "content": "sha256:7c34d1b852b629d61d6d6c8f5248c2af331217a08b91b79fee07a5432e5ab73e",
+            "locator": {
+              "kind": "symbol",
+              "name": "register_review_summary_route"
+            },
+            "path": "mcp/src/agents_remember/serving/review_summary.py"
+          },
+          "before": {
+            "blob": "31014e2a2cd4f9774512f7ab5460f73f88377e4c",
+            "content": "sha256:7c34d1b852b629d61d6d6c8f5248c2af331217a08b91b79fee07a5432e5ab73e",
+            "locator": {
+              "kind": "symbol",
+              "name": "register_review_summary_route"
+            },
+            "path": "mcp/src/agents_remember/serving/review_summary.py"
+          },
+          "id": "RLZ-ZC5XSH"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-F996XW",
+      "items": [
+        "sha256:bf914d7f723d856e252eeacf580d870b0c0195cd3f6a87085661d942628c18ab"
+      ],
+      "reason": "register_review_routes gains the read-only stages route and its handlers' response spans; the catalogue's optional number forwarding, the negative-number 400 and the delivered-pair default are unchanged.",
+      "revision": 2,
+      "subject": "INV-HAJ9SH"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-F9Y5TH",
+      "items": [
+        "sha256:8e46b8920913a7ea3cedcc64753a6f2a7a9a138f7860d9ebcb29460bd4818a5c"
+      ],
+      "reason": "The card records the new module's lane registration and corrects the current census to 711 unit-regression and 865 distinct modules.",
+      "sources": [
+        {
+          "blob": "648f6602bcdc257fe64e101bceaa191a03cac2bb",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test-evidence-lanes.toml"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-FA1QW3",
+      "items": [
+        "sha256:24525506b5077231b959f58befd9a6c8e8199a2ce57c7e11076b7388e7149bb1"
+      ],
+      "reason": "The card records the new module as an exact consumer of the two artifacts it uses; contracts and artifacts are unchanged.",
+      "sources": [
+        {
+          "blob": "ec010535ecb0cc4f10694a1905a99062f2a9452f",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/evidence-lifecycle.toml"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-FFCW7H",
+      "items": [
+        "sha256:344546268ee818014eeda304122ddb8195c971503f8ee5b4a18104d3f4c4e17c"
+      ],
+      "reason": "The widened imports bring the side-report value and the report call into the module; they add no behavior of their own.",
+      "subject": "hunk:sha256:344546268ee818014eeda304122ddb8195c971503f8ee5b4a18104d3f4c4e17c"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-FT5V6P",
+      "items": [],
+      "reason": "Re-read docs/design/python-pytest-bootstrap.md at LRL-R03@v1; the lane catalog still registers the bootstrap module and still declares provider-conformance empty, so the documented bootstrap rules remain accurate. The document's text is unchanged; its confirmation and stands are re-recorded at the candidate so the record names current code.",
+      "revision": 51,
+      "subject": "DPD-ZT8YY7"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-G1QX7B",
+      "items": [
+        "sha256:c7a85bdcf3a2ee02ce8d23b5de4ed9f69eef7e2dd65954ee6608e0368b67ffba"
+      ],
+      "reason": "The handler answers one open, the recent list or a 404 from the registry without deriving a table; realized by the new invariant's _stages_response and route realizations.",
+      "subject": "hunk:sha256:c7a85bdcf3a2ee02ce8d23b5de4ed9f69eef7e2dd65954ee6608e0368b67ffba"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-GPRWH3",
+      "items": [
+        "sha256:74c6bcf4eabdbf8523cfe8379ff6fcddc0fd4a8c56441190481e944ecaff7796"
+      ],
+      "reason": "The one-line JSX mount places the Stages line inside the existing provenance disclosure; the line's behavior and the disclosure's ownership are realized by the new invariant, so the mount adds no separate obligation.",
+      "subject": "hunk:sha256:74c6bcf4eabdbf8523cfe8379ff6fcddc0fd4a8c56441190481e944ecaff7796"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-H3KJAY",
+      "items": [
+        "sha256:cf0df28ddf45fdb0b7468064b1ea25a92189905b6210a5c5e156eea7f6f444f4"
+      ],
+      "reason": "The card gains the read-only stages route and the response spans of the entries and review handlers.",
+      "sources": [
+        {
+          "blob": "ed8054d89b75d1c84c3a9cc3535e0c82a039dd40",
+          "path": "mcp/src/agents_remember/serving/review.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/serving/review.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-HEWQZS",
+      "items": [
+        "sha256:5d0350173b484a3778e15728c197c53043056bc85e04e18226dc5cbc75b8db64"
+      ],
+      "reason": "Reviewed; the data-adapter overview still describes the module accurately.",
+      "sources": [
+        {
+          "blob": "b7c0a426caf038cf8bf343bf89c17c9da7b0d04e",
+          "path": "dashboard/src/data/reviewOpen.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/data/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-HV1Q9V",
+      "items": [
+        "sha256:4b0cea1214aceab86379c2cafdd6e5c0acbd6b4722420e013c830543ef565cb9"
+      ],
+      "reason": "Clearing also drops the stage tables; this is the backstop of the same invariant.",
+      "subject": "hunk:sha256:4b0cea1214aceab86379c2cafdd6e5c0acbd6b4722420e013c830543ef565cb9"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-J65EZF",
+      "items": [
+        "sha256:32ec1f25140f3ea1ab37c34cee752cc390ca3592b74268590fcee1d1184b90e7"
+      ],
+      "reason": "The card gains lastReviewOpen, the page's last open id and leaf without minting an open.",
+      "sources": [
+        {
+          "blob": "b7c0a426caf038cf8bf343bf89c17c9da7b0d04e",
+          "path": "dashboard/src/data/reviewOpen.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/data/reviewOpen.ts"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-JA4ANH",
+      "items": [
+        "sha256:6444c1f75dc023b306f9416eb8f10b98b19284db4934585050922ad35f31bc56"
+      ],
+      "reason": "Reviewed; the package overview still describes the mcp boundaries accurately.",
+      "sources": [
+        {
+          "blob": "39676f2c358e17e06a079cf21aaa2e322cee4cdd",
+          "path": "mcp/src/agents_remember/cli/dashboard_review_summary.py"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-JZNMN3",
+      "items": [
+        "sha256:2413f128e48e652f3224eb09640404007d07428d9bc18038c30ba7dd2f0a9722"
+      ],
+      "reason": "The added case opens one cold side and one reused side under one table and requires miss then hit, with a span only on the cold side.",
+      "subject": "hunk:sha256:2413f128e48e652f3224eb09640404007d07428d9bc18038c30ba7dd2f0a9722"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4981bfd5fa09a5edb12cef1c666940384bf7550c",
+            "content": "sha256:edbe0c55461931b3584773d0b13f4649a40919b4196ae06d97ab1ee749f1cfe5",
+            "locator": {
+              "kind": "symbol",
+              "name": "OpenObservations.clear"
+            },
+            "path": "mcp/src/agents_remember/serving/review_open_observation.py"
+          },
+          "before": {
+            "blob": "2dbe1f082a44b2664045a8667028f9da7ef4eb56",
+            "content": "sha256:c6ad017b555dab6bfe80db28d8cb0a057f030aeee535925bbcafb3d733f0bede",
+            "locator": {
+              "kind": "symbol",
+              "name": "OpenObservations.clear"
+            },
+            "path": "mcp/src/agents_remember/serving/review_open_observation.py"
+          },
+          "id": "RLZ-38SJ7W"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-K5YP5X",
+      "items": [
+        "sha256:e92794ca99a0c829378072ac88520141114c9176cd5a9fd0f5e52f7f86102648"
+      ],
+      "reason": "OpenObservations.clear now also drops the stage registry, beside the opened producer binding and held page reads; the test-support wait census and the rule's other anchors are unchanged. The timing-sensitive-test rule still holds.",
+      "revision": 1,
+      "subject": "INV-7AAS8F"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-KP0XY3",
+      "items": [
+        "sha256:aafa671a892c3cc9a33de3df96cfeb45cdf29597e6d7af8ae61d69a032c2d0c4"
+      ],
+      "reason": "The added cold and warm table cases show both spans and their overlap and a hit pair with no span; the pair's reply and ordering are unchanged.",
+      "subject": "hunk:sha256:aafa671a892c3cc9a33de3df96cfeb45cdf29597e6d7af8ae61d69a032c2d0c4"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "648f6602bcdc257fe64e101bceaa191a03cac2bb",
+            "content": "sha256:124c2f83589fad6950dc3f54926abca07013aa608bd8ea4d33214a6c7d6504da",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "0fb6d4e16bde5e31db62978c173cf355d2c2f19b",
+            "content": "sha256:3e3997c0bf11b52b64e26f66da03463c6c1d0e8748c8e1e5221607577499561e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BNMQ79"
+        },
+        {
+          "after": {
+            "blob": "ec010535ecb0cc4f10694a1905a99062f2a9452f",
+            "content": "sha256:c2fa0fd2c9473f1bef0a3b87f4f3a6b715b24f0d63532cb420ef360b63e2f20d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "f70adccd188d6475c9aa56819d59f4ebb186ee42",
+            "content": "sha256:516cbbab07003528c7f19da78b7769590c6ada9ea8c9824605beb60710f0cca9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-GEMVNE"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-KV7NV3",
+      "items": [
+        "sha256:a2a20b3c98bfd376e126c6d6d201020d2999de65e21a41ea9562427fd8f34f04"
+      ],
+      "reason": "The lifecycle and lane catalogs gain one exact consumer line for the new test module; test_provider_limit_hold.py, test_held_delivery_tick_cost.py and the rule's other registered consumers stay as recorded. The wake policy and its held delivery are unchanged.",
+      "revision": 10,
+      "subject": "INV-1ZKP4R"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-M551SR",
+      "items": [
+        "sha256:1ea7ed8cbf0034a0d8b25af7e4ccf6b0e51b12d5b8173c222282f185b7001273"
+      ],
+      "reason": "The card gains the candidate stage around the unchanged resolution.",
+      "sources": [
+        {
+          "blob": "ec3ef48fd3713415c625715ac3926e166f9793b1",
+          "path": "mcp/src/agents_remember/application/review_candidate_resolution.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/review_candidate_resolution.py"
+    },
+    {
+      "considered": [
+        "FAM-4ZNEN9",
+        "FAM-XZ5BR65G"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-MC4BG3",
+      "items": [],
+      "reason": "The clause invariant records one requirement clause; it neither extends the reuse pair's guarantee nor the numbering/default-comparison family, so it joins no family.",
+      "revision": 1,
+      "subject": "membership:INV-165RE6"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-MPJ5W6",
+      "items": [
+        "sha256:035426e84dbc0676e24342234efb58321bb05ac3112d68f624106eeec06668d0",
+        "sha256:221962e931571735106b0a99e356f97f410581bd35ee9409af2f678aa30d48f7",
+        "sha256:9b223c1018b944b2dc272fe25df20f421cbd9ef5d8be6ff9788f10a45d549f31",
+        "sha256:ad6831a63711801216fc6c68fbb3398fbaaa35a2bc0de8ccb23778e0a4503387",
+        "sha256:ba8bb9d50a33126d85ded5eaa4a6af5f4b49fcc380e458e70fa4ccd35f646ad0"
+      ],
+      "reason": "The L3-4 freeze re-anchors the card and its sidecar to the held-build case and the new test blob; the card's evidence now cites test_a_held_side_build_still_answers_and_reports_its_span.",
+      "sources": [
+        {
+          "blob": "41911077c6f409a4cc5ab79aedb34afab5a94b47",
+          "path": "mcp/tests/test_review_git_trees.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_review_git_trees.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-MYNS69",
+      "items": [
+        "sha256:21c01357a8a84160a8b4a88f84c29d56c5418cd2105795301704a88770c96afc"
+      ],
+      "reason": "Eviction closes the evicted open's table; the backstop is part of the new invariant's close condition.",
+      "subject": "hunk:sha256:21c01357a8a84160a8b4a88f84c29d56c5418cd2105795301704a88770c96afc"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-P1MC3E",
+      "items": [
+        "sha256:dc3ed55458aa68331f2f1f7b4d1f658e63c32401675dac807222485bc6815621"
+      ],
+      "reason": "The read records only on an admitted review path; realized by the new invariant's stages_recorded_for realization.",
+      "subject": "hunk:sha256:dc3ed55458aa68331f2f1f7b4d1f658e63c32401675dac807222485bc6815621"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "648f6602bcdc257fe64e101bceaa191a03cac2bb",
+            "content": "sha256:124c2f83589fad6950dc3f54926abca07013aa608bd8ea4d33214a6c7d6504da",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "0fb6d4e16bde5e31db62978c173cf355d2c2f19b",
+            "content": "sha256:3e3997c0bf11b52b64e26f66da03463c6c1d0e8748c8e1e5221607577499561e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BJ41EY"
+        },
+        {
+          "after": {
+            "blob": "ec010535ecb0cc4f10694a1905a99062f2a9452f",
+            "content": "sha256:c2fa0fd2c9473f1bef0a3b87f4f3a6b715b24f0d63532cb420ef360b63e2f20d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "f70adccd188d6475c9aa56819d59f4ebb186ee42",
+            "content": "sha256:516cbbab07003528c7f19da78b7769590c6ada9ea8c9824605beb60710f0cca9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-H44S0N"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-P66AN7",
+      "items": [
+        "sha256:1e5f5ba4629548ddce4aaab085e802a9eafa3d306b53b15595f9b810763afcaa"
+      ],
+      "reason": "Both evidence catalogs gain the new test module as a consumer; the enclosure scratch-root obligation, its generation derivation and its manifest/contract record are unchanged.",
+      "revision": 1,
+      "subject": "INV-T8672G"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-PP1PKE",
+      "items": [
+        "sha256:7bec3feba59dbb6c83c82ed1448588108a80179e1eef7ecbcc0ab504c5d422de"
+      ],
+      "reason": "The card gains the cache-state case beside the existing build-identity cases.",
+      "sources": [
+        {
+          "blob": "338ef9b0e4468aed55124615399bff4d70c41cc9",
+          "path": "mcp/tests/test_knowledge_index_build_identity.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_index_build_identity.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-QKS7TC",
+      "items": [
+        "sha256:b4201a4d8628b3ee8b30561a8ca1b9e7b00288a98995de05bb873fb3d967bdcd"
+      ],
+      "reason": "The read classifies its path once; only an admitted review path records a table.",
+      "subject": "hunk:sha256:b4201a4d8628b3ee8b30561a8ca1b9e7b00288a98995de05bb873fb3d967bdcd"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ec010535ecb0cc4f10694a1905a99062f2a9452f",
+            "content": "sha256:c2fa0fd2c9473f1bef0a3b87f4f3a6b715b24f0d63532cb420ef360b63e2f20d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "f70adccd188d6475c9aa56819d59f4ebb186ee42",
+            "content": "sha256:516cbbab07003528c7f19da78b7769590c6ada9ea8c9824605beb60710f0cca9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-8RHQED"
+        },
+        {
+          "after": {
+            "blob": "648f6602bcdc257fe64e101bceaa191a03cac2bb",
+            "content": "sha256:124c2f83589fad6950dc3f54926abca07013aa608bd8ea4d33214a6c7d6504da",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "0fb6d4e16bde5e31db62978c173cf355d2c2f19b",
+            "content": "sha256:3e3997c0bf11b52b64e26f66da03463c6c1d0e8748c8e1e5221607577499561e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-MC12B0"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-QMFRCA",
+      "items": [
+        "sha256:b0fcea54f059b100fbedaf510b2918fbe6bc706e00820871380c7e9cd05d9e59"
+      ],
+      "reason": "Both evidence catalogs gain the new module as an exact consumer of the artifacts it uses; no duplicate identity or deleted-module registration was added, and the archived candidate records keep their frozen union.",
+      "revision": 3,
+      "subject": "INV-H1BCMX"
+    },
+    {
+      "considered": [
+        "FAM-4ZNEN9",
+        "FAM-XZ5BR65G"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-QRYZBW",
+      "items": [],
+      "reason": "The clause invariant records one requirement clause; it neither extends the reuse pair's guarantee nor the numbering/default-comparison family, so it joins no family.",
+      "revision": 1,
+      "subject": "membership:INV-M257CN"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-R9EWYF",
+      "items": [
+        "sha256:f999406bfae1ae000785bcceb498d6bca6f920ff6d1904ca712fd6a12991ff1d"
+      ],
+      "reason": "A review read without an open id opens its own closed table instead of observing nothing.",
+      "subject": "hunk:sha256:f999406bfae1ae000785bcceb498d6bca6f920ff6d1904ca712fd6a12991ff1d"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-R9W68S",
+      "items": [
+        "sha256:d5f00a78d5d1d3ca75e1efb1d7ddf7692e9c5ce8526c510e17f4da1fc78085d4"
+      ],
+      "reason": "The whole-file addition is the Stages line's component cases; they protect the new line and change no existing panel.",
+      "subject": "hunk:sha256:d5f00a78d5d1d3ca75e1efb1d7ddf7692e9c5ce8526c510e17f4da1fc78085d4"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-RES9EK",
+      "items": [
+        "sha256:2dc0794d24afc2f8b2103f16aad067b2ed822877059deb47caab2af531a8930f"
+      ],
+      "reason": "The whole-file addition is the stage-table module; its bounded registry, rows, side states, close and one log line are realized by the new invariant's target set.",
+      "subject": "hunk:sha256:2dc0794d24afc2f8b2103f16aad067b2ed822877059deb47caab2af531a8930f"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-RQCD3K",
+      "items": [
+        "sha256:b1704e600a330328ff3b786fd2feeb2aa6203df4b326f0a696171a509f79d07d"
+      ],
+      "reason": "The import line brings the shared stage-span helper into the port; the timing is realized by the new invariant's review_intent_summary_port realization.",
+      "subject": "hunk:sha256:b1704e600a330328ff3b786fd2feeb2aa6203df4b326f0a696171a509f79d07d"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "648f6602bcdc257fe64e101bceaa191a03cac2bb",
+            "content": "sha256:124c2f83589fad6950dc3f54926abca07013aa608bd8ea4d33214a6c7d6504da",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "0fb6d4e16bde5e31db62978c173cf355d2c2f19b",
+            "content": "sha256:3e3997c0bf11b52b64e26f66da03463c6c1d0e8748c8e1e5221607577499561e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-XQXYDT"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-RXJ52C",
+      "items": [
+        "sha256:54c3e37a46d6f090a6b62cf45e8bf9e941b57ed7318c85052fd7e5ebbaba1537"
+      ],
+      "reason": "The lane catalog gains the new test module and still lists only modules that exist on this tree; the certification profile and rail list are untouched.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "considered": [
+        "FAM-4ZNEN9",
+        "FAM-XZ5BR65G"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-S31GC0",
+      "items": [],
+      "reason": "The clause invariant records one requirement clause; it neither extends the reuse pair's guarantee nor the numbering/default-comparison family, so it joins no family.",
+      "revision": 1,
+      "subject": "membership:INV-Y3FDN6"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-SE9VXM",
+      "items": [
+        "sha256:9d37480672adcda94d4248ed91b70ab21000a618a373fec6a1c9da363e448ecb"
+      ],
+      "reason": "The added import brings the side open into the build-identity cases; the cases' existing build behavior is unchanged.",
+      "subject": "hunk:sha256:9d37480672adcda94d4248ed91b70ab21000a618a373fec6a1c9da363e448ecb"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ec3ef48fd3713415c625715ac3926e166f9793b1",
+            "content": "sha256:282a3b8c40fff1d06988de1c78247ec4d9b7f44889909b26da6109d66bff94c4",
+            "locator": {
+              "kind": "symbol",
+              "name": "resolve_review_candidate"
+            },
+            "path": "mcp/src/agents_remember/application/review_candidate_resolution.py"
+          },
+          "before": {
+            "blob": "1d90d4f0e878dfd10c90e1cc30e2037832907004",
+            "content": "sha256:08e0849315ec773c9bb78b7819bfb8660701cc99de5aa6b2258c355a972dfa06",
+            "locator": {
+              "kind": "symbol",
+              "name": "resolve_review_candidate"
+            },
+            "path": "mcp/src/agents_remember/application/review_candidate_resolution.py"
+          },
+          "id": "RLZ-8NM20F"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-TVH77V",
+      "items": [
+        "sha256:ab17d23acde25997ebe705583c5c3ec63bb87599aa31c20124386938b7e701bc"
+      ],
+      "reason": "resolve_review_candidate now wraps its existing resolution in the candidate stage; it still captures the current worktrees for each new request and serves no kept composed review.",
+      "revision": 1,
+      "subject": "INV-W8WBTB"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-TXVS2T",
+      "items": [
+        "sha256:a429cbfb35c45fdecf6aa1924c3e2816ca1ddede54560f06ffda7c1c0977cd29"
+      ],
+      "reason": "The registrar accepts the registry argument that defaults to the observation's own; the registration behavior is realized by the new invariant.",
+      "subject": "hunk:sha256:a429cbfb35c45fdecf6aa1924c3e2816ca1ddede54560f06ffda7c1c0977cd29"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-V6ZCAE",
+      "items": [
+        "sha256:893222ff0d0b24e092241438b5ddd2a55c8c3b72e16efb44d7a3d773039f1388"
+      ],
+      "reason": "The card gains the Stages line mounted inside the existing provenance disclosure.",
+      "sources": [
+        {
+          "blob": "868914b8712c7d75b492184cb056237f8f61f7f4",
+          "path": "dashboard/src/panels/review/reading/TechnicalDetails.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/review/reading/TechnicalDetails.tsx"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-VBJ26D",
+      "items": [
+        "sha256:4432cdb98d7fca1ec21f457bf9ef0f157fb01efff536c09993e1e1b9bf4a6516"
+      ],
+      "reason": "The whole-file addition is the stage-table case module; its cases protect the new invariant and change no existing route.",
+      "subject": "hunk:sha256:4432cdb98d7fca1ec21f457bf9ef0f157fb01efff536c09993e1e1b9bf4a6516"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-VFG26Q",
+      "items": [
+        "sha256:02b1006275d77e6577afda742dfecbf7d6516a1a9c76ee305fc1a632707b29e4"
+      ],
+      "reason": "The open's end now finishes its table through _finish; the close point is realized by the new invariant.",
+      "subject": "hunk:sha256:02b1006275d77e6577afda742dfecbf7d6516a1a9c76ee305fc1a632707b29e4"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-VVBRYC",
+      "items": [
+        "sha256:30c4f46d5bbb3d0ada9e69ea0c20e3d8d8482df12e2d9016e984b972e510cf2d"
+      ],
+      "reason": "The card gains the child outcome's published span fields and the parent's spawn reading.",
+      "sources": [
+        {
+          "blob": "bb377e669082a790df31606485119c2b67b7aded",
+          "path": "mcp/src/agents_remember/application/review_side_build.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/review_side_build.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-WKAZ0A",
+      "items": [
+        "sha256:9451ab69feb14415c3d429908e713fca6c074b0b483fc4ed24208655d01028fb"
+      ],
+      "reason": "The comment states the close point; the close behavior is realized by the new invariant's _finish realization.",
+      "subject": "hunk:sha256:9451ab69feb14415c3d429908e713fca6c074b0b483fc4ed24208655d01028fb"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-WRG33N",
+      "items": [
+        "sha256:ca5146be72f1bc9c1f1025dde0175812414928050a733694093394949e57ba57"
+      ],
+      "reason": "The helper closes the table and then logs; realized by the new invariant's _finish realization.",
+      "subject": "hunk:sha256:ca5146be72f1bc9c1f1025dde0175812414928050a733694093394949e57ba57"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "03ea7fc010dbc327075cb9da7288807b4bb31673",
+            "content": "sha256:db1d6912a481c4b95b6decb756b0ac8a51ef95b95aa51d0a080ca462f1c8d7db",
+            "locator": {
+              "kind": "symbol",
+              "name": "live_review_trees"
+            },
+            "path": "mcp/src/agents_remember/application/review_tree_comparison.py"
+          },
+          "before": {
+            "blob": "2a1928f301f69322a4292a1ef8424ac699fb5caa",
+            "content": "sha256:69683569f6a2d1111d862d416de46799b179b34cc158f3f673395cfee7d04941",
+            "locator": {
+              "kind": "symbol",
+              "name": "live_review_trees"
+            },
+            "path": "mcp/src/agents_remember/application/review_tree_comparison.py"
+          },
+          "id": "RLZ-YE7411"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-X0K15B",
+      "items": [
+        "sha256:9384d09771e342d7f534d30ca5a27805e4e7cf51a088f01d86b2601cb1f2d5f9"
+      ],
+      "reason": "live_review_trees now times its record step as a comparison stage and reports the four tree ids before opening sides; it still compares the candidate memory against the tree of the recorded memory base.",
+      "revision": 1,
+      "subject": "INV-D0AHQA"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-XJV7KB",
+      "items": [
+        "sha256:b03edb31073fb3117e34ae62baf86141390b61d71ecd856a0dc6b328afd16e4d"
+      ],
+      "reason": "New card authored for the Stages line's component cases.",
+      "sources": [
+        {
+          "blob": "cd15fc6e1b3e4ee541e2db1d7b02fa66a6816ed5",
+          "path": "dashboard/src/panels/review/reading/StagesLine.test.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/review/reading/StagesLine.test.tsx"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-XN98YN",
+      "items": [
+        "sha256:ba8bb9d50a33126d85ded5eaa4a6af5f4b49fcc380e458e70fa4ccd35f646ad0"
+      ],
+      "reason": "The added helpers make a comparison record over two memory trees and one table under a read context; the case behavior is the new invariant's, not a change to the pair record.",
+      "subject": "hunk:sha256:ba8bb9d50a33126d85ded5eaa4a6af5f4b49fcc380e458e70fa4ccd35f646ad0"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-XY9YRG",
+      "items": [
+        "sha256:df628ce6153e5427c7340f855c8e5276a0e186689323268e2bb253e254e49c06"
+      ],
+      "reason": "Reviewed; the review-panels overview still describes the panel layout accurately.",
+      "sources": [
+        {
+          "blob": "cd15fc6e1b3e4ee541e2db1d7b02fa66a6816ed5",
+          "path": "dashboard/src/panels/review/reading/StagesLine.test.tsx"
+        },
+        {
+          "blob": "4979ebd37bd9e43135f22c3a1a92c62f609b92d2",
+          "path": "dashboard/src/panels/review/reading/StagesLine.tsx"
+        },
+        {
+          "blob": "868914b8712c7d75b492184cb056237f8f61f7f4",
+          "path": "dashboard/src/panels/review/reading/TechnicalDetails.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/review/overview"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-0HBKP9",
+          "revision": 1
+        },
+        {
+          "id": "INV-2172NS",
+          "revision": 1
+        },
+        {
+          "id": "INV-5M9WY3",
+          "revision": 5
+        },
+        {
+          "id": "INV-61Y147",
+          "revision": 1
+        },
+        {
+          "id": "INV-656CYW",
+          "revision": 2
+        },
+        {
+          "id": "INV-7MH0BR",
+          "revision": 2
+        },
+        {
+          "id": "INV-9MF6HZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-EKE1RV",
+          "revision": 1
+        },
+        {
+          "id": "INV-N3M9G4",
+          "revision": 3
+        },
+        {
+          "id": "INV-TY4BR7",
+          "revision": 1
+        },
+        {
+          "id": "INV-W8WBTB",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-YFAJJ0",
+      "items": [
+        "sha256:9e2d627f87560748c1389225a83c3bd8cf64f443022a4f67f8ccdc8704960966"
+      ],
+      "reason": "All 11 members were examined at their candidate revisions; the stage table observes the open beside the reuse paths and changes no resolution, capture, reuse or isolation guarantee. INV-W8WBTB keeps its statement and scope; its realization is re-anchored only.",
+      "revision": 2,
+      "subject": "FAM-4ZNEN9"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-YWA5TB",
+      "items": [
+        "sha256:b9f331eb430621ecd36e57801b64ee8c09a0139adb6b51fad9644548bd1c9fba"
+      ],
+      "reason": "The docstring states the stage binding; no separate behavior.",
+      "subject": "hunk:sha256:b9f331eb430621ecd36e57801b64ee8c09a0139adb6b51fad9644548bd1c9fba"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-YY52KE",
+      "items": [
+        "sha256:aca68eabc1881a19bd16040b94330ad770cab3cd1bc5399f1e58b60765cc34fb"
+      ],
+      "reason": "New card authored for the stage-table module this leaf adds.",
+      "sources": [
+        {
+          "blob": "40311c819b8910ea55a5015fd8c62c80c4ced1af",
+          "path": "mcp/src/agents_remember/serving/review_open_stages.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/serving/review_open_stages.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-Z9D2V5",
+      "items": [
+        "sha256:652c870d9dc4df9594e84f1ab83208a8d5c27c914dbc68b84c2fef4d345e3e8b"
+      ],
+      "reason": "New card authored for the Stages line this leaf adds.",
+      "sources": [
+        {
+          "blob": "4979ebd37bd9e43135f22c3a1a92c62f609b92d2",
+          "path": "dashboard/src/panels/review/reading/StagesLine.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/review/reading/StagesLine.tsx"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ZKAAYA",
+      "items": [
+        "sha256:226b67852d94c28ddcc4a0948aa29e14073c421672f15d8b171498fc4c136233"
+      ],
+      "reason": "The import supplies the monotonic clock the child span is read from; the span behavior is realized by the new invariant's SideOutcome and build_side_pair realizations.",
+      "subject": "hunk:sha256:226b67852d94c28ddcc4a0948aa29e14073c421672f15d8b171498fc4c136233"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ZMYEPA",
+      "items": [
+        "sha256:2954528d1e03c7e0690af8c91d840cb4d974aa1a6df9ea4d6e49e7dff35c77e8"
+      ],
+      "reason": "The reading context takes the request path so it can decide whether the read records; realized by the new invariant's binding.",
+      "subject": "hunk:sha256:2954528d1e03c7e0690af8c91d840cb4d974aa1a6df9ea4d6e49e7dff35c77e8"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ZT0KZ4",
+      "items": [
+        "sha256:0e6ea3bc34499107ebf38e39c8b42a626a905788b32ecb569f797c79e9c43970"
+      ],
+      "reason": "The imports bring the table, registry and stage-read binding into the middleware; they add no separate behavior.",
+      "subject": "hunk:sha256:0e6ea3bc34499107ebf38e39c8b42a626a905788b32ecb569f797c79e9c43970"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ZWZBPM",
+      "items": [
+        "sha256:3810290c3fe5c6efa199d0b854e82a6dc71311f77fa73e2be2acca8cdd1c37d1"
+      ],
+      "reason": "The card gains the response stage around the existing serialization.",
+      "sources": [
+        {
+          "blob": "ed627c3b2f01afe7c974fd5b1bf7aa36c05ce495",
+          "path": "mcp/src/agents_remember/serving/intent_summary_cache.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/serving/intent_summary_cache.py"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:336aa324fd36b544f51627d48f6021a39a486ee5144384016d7af41b7f49e129",
+      "record": "DEC-Z48KE5",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-29T03:29:42+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L3",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "a9a7e954-fe08-5d7a-adb5-38f2cfa321a8",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:fc38a5bdf95876bb31a583416542ef5a39c65e4c7b65d1272e61f769e0f96274",
+      "record": "DPD-78737N",
+      "revision": 35,
+      "writer": {
+        "at": "2026-11-29T03:29:42+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L3",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "a9a7e954-fe08-5d7a-adb5-38f2cfa321a8",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:59cab6dd3f014f256284b095686bb3487d7b7be39db5cf92d5f9c4c68a64a7e7",
+      "record": "DPD-86HJGF",
+      "revision": 33,
+      "writer": {
+        "at": "2026-11-29T03:29:42+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L3",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "a9a7e954-fe08-5d7a-adb5-38f2cfa321a8",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:666e4140581c7e02091c5c88bfb97f3933111fcdace88ee1c6a45b0f9498e60a",
+      "record": "DPD-ZMQ523",
+      "revision": 37,
+      "writer": {
+        "at": "2026-11-29T03:29:42+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L3",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "a9a7e954-fe08-5d7a-adb5-38f2cfa321a8",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:a465efca012bd996cb84aba6079634dfb04c307c80a1af6d1c5c9c1418054fd0",
+      "record": "DPD-ZT8YY7",
+      "revision": 51,
+      "writer": {
+        "at": "2026-11-29T03:29:42+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L3",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "a9a7e954-fe08-5d7a-adb5-38f2cfa321a8",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:8df75d8aa4f4558ab847d82d81bb5ed4599a8f023d3fa6ccfed35cfc666a895e",
+      "record": "INV-165RE6",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-29T06:30:45+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L3",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "a9a7e954-fe08-5d7a-adb5-38f2cfa321a8",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:c7e77f8ab4e8e1f7e19b9323bd360aa5a52f897886cb7bcd4a52baeec241fbc0",
+      "record": "INV-1K90VW",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-29T06:30:45+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L3",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "a9a7e954-fe08-5d7a-adb5-38f2cfa321a8",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:81840a7eeae276b4fdcf1b4e4acd7846021565b4fd218666ba1bd090c646fa07",
+      "record": "INV-1VRJ6K",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-29T03:29:42+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L3",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "a9a7e954-fe08-5d7a-adb5-38f2cfa321a8",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:05e87d6bd270e07ed26c066b933dae12c91773932a3d5f068f8b4e7e8d0ca044",
+      "record": "INV-3S4ZSR",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-29T06:30:45+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L3",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "a9a7e954-fe08-5d7a-adb5-38f2cfa321a8",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:16feb56e7aab457880d3ea28530dcb82a3052fa07e541814fadecd6c3a3507aa",
+      "record": "INV-EYDVZP",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-29T06:30:45+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L3",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "a9a7e954-fe08-5d7a-adb5-38f2cfa321a8",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:52be9bff4d0461e35c6bdab1e4e8040188c756e4e1b9cd99b1221d57a11103ca",
+      "record": "INV-GESG7R",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-29T06:30:45+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L3",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "a9a7e954-fe08-5d7a-adb5-38f2cfa321a8",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:c86b83e9dbcf436aa19bb1315f64ddee9574e4f9d5c81bbb1c6a446f0339e7e7",
+      "record": "INV-M257CN",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-29T06:30:45+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L3",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "a9a7e954-fe08-5d7a-adb5-38f2cfa321a8",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:30b9d53d6d970e9e9c0486305975c3752365674206812484f202a8e367ad56bc",
+      "record": "INV-P0XV33",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-29T06:30:45+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L3",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "a9a7e954-fe08-5d7a-adb5-38f2cfa321a8",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:e11175730ec38346ad18bae87e7899a1bc07599e29b984a61bab31da365aa829",
+      "record": "INV-Y3FDN6",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-29T06:30:45+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L3",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "a9a7e954-fe08-5d7a-adb5-38f2cfa321a8",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    }
+  ]
+}

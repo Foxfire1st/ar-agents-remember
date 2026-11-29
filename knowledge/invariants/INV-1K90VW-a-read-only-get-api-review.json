@@ -1,0 +1,48 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "The clause spans the named constructs across the serving, application and dashboard paths, and its named cases exercise it at the passed tree."
+  },
+  "applicability": "The dashboard's read of the stages route.",
+  "conditions": [
+    "GET /api/review/intent/stages?open=<id> answers one open.",
+    "Without an id it lists the recent opens, newest first.",
+    "An id the process no longer keeps is a 404 naming the input.",
+    "The Stages line reads it once for the page's last open."
+  ],
+  "exclusions": [
+    "A write, a build or a review read started by the route.",
+    "A stage field on any review payload."
+  ],
+  "id": "INV-1K90VW",
+  "origin": {
+    "handoff": {
+      "path": "L3-clauses"
+    },
+    "handoffEntry": "E-lrlr03-3",
+    "leaf": "261128-LRL-L3",
+    "task": "261128-LRL"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "A read-only GET /api/review/intent/stages returns the table, selecting one open by ?open or the recent opens without one, and the review page draws the current open's compact stage line from it without changing the review's content, navigation, records or authority.",
+  "supersedes": [],
+  "title": "The stages route reads one open or the recent list",
+  "writer": {
+    "at": "2026-11-29T06:30:45+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261128-LRL-L3",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "a9a7e954-fe08-5d7a-adb5-38f2cfa321a8",
+    "task": "261128-LRL",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

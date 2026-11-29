@@ -1,0 +1,59 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "The construct spans the stage module, the open observation, the route and the dashboard line; the stage-table, pair, cache-state, reply-equality and component cases exercise it."
+  },
+  "applicability": "Every open of the Intent review page served by the dashboard, including a pair whose two memory sides are built cold in child processes and a read that names no open id.",
+  "conditions": [
+    "A row carries the stage, the read path, its start offset from the table's start and its duration; the table also carries the open's task/leaf, the comparison's code and memory tree ids, each side's cache state and build span, the build overlap and the total.",
+    "The registry keeps at most 16 tables and one table at most 256 rows, counting the excess; nothing is written to disk.",
+    "A warm or reused side reports hit and no build span; a cold side reports its child's start offset and seconds; a partial index reports partial; a predeclared side or a typed failure reports unavailable with its state.",
+    "The table closes and its one log line is written when the open's last active read finishes, not when a request the page marked last ends; eviction and clear are the backstop.",
+    "The stages route is a GET: one open by id, the recent tables without an id, and a 404 for an id this process no longer keeps; it reads memory only.",
+    "The dashboard's closed Stages line under Technical details reads that route once for the page's last open and draws the stages, sides, spans and total.",
+    "Instrumentation starts no build, makes no cache decision and changes no reply byte."
+  ],
+  "exclusions": [
+    "No timing gate, persisted table or per-open history beyond the bounded in-memory registry.",
+    "No stage field on the entries, trees, intent or summary payloads.",
+    "A read outside /api/review/ and a read of the stages route itself record no table.",
+    "The dashboard line is not review content, navigation, a comparison record or an acceptance."
+  ],
+  "id": "INV-1VRJ6K",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "The stage table module, the observation binding and the separate route are the new code this leaf adds; the API stage cases and the component case exercise the table, the own-table read, the still-running close and the read-only route.",
+        "The cold, warm and half-cold pair cases and the build-identity case show both spans, the hits and the misses against the real side build.",
+        "The reply byte-equality, slow-build and route read-only cases show the table gates nothing and changes no reply.",
+        "The dashboard cases show the line reads once for this page's open and draws the route's values."
+      ],
+      "path": "L3-stages"
+    },
+    "handoffEntry": "E-stages",
+    "leaf": "261128-LRL-L3",
+    "task": "261128-LRL"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Every open of the Intent review page records one bounded in-memory stage table keyed by its open id — one row per stage with its offset and duration, both memory sides' cache state and child build spans with their overlap, the comparison's tree ids, and the total — publishes it from a separate read-only route and one structured log line when the open's last active read finishes, and leaves every review reply, comparison record and cache decision byte-identical.",
+  "supersedes": [],
+  "title": "Every cold review open records its stages and their side build spans",
+  "writer": {
+    "at": "2026-11-29T03:29:42+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261128-LRL-L3",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "a9a7e954-fe08-5d7a-adb5-38f2cfa321a8",
+    "task": "261128-LRL",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

@@ -139,12 +139,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1c9f8394dfb38bee67a5da3b90ace66147bd5334",
+            "blob": "3e2b3f743f29b2236074f01b33ecaecffd54038e",
             "content": "sha256:df335d4a125139d744fd24d04fcc90476e7739486a731c2c73afa5927cfabd48",
             "locator": {
-              "end": 504,
+              "end": 508,
               "kind": "line_range",
-              "start": 504
+              "start": 508
             },
             "path": "mcp/src/agents_remember/application/knowledge_review.py"
           },

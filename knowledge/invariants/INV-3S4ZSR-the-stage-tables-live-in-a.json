@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "The clause spans the named constructs across the serving, application and dashboard paths, and its named cases exercise it at the passed tree."
+  },
+  "applicability": "Every stage table the serving process keeps.",
+  "conditions": [
+    "The registry keeps at most 16 tables and evicts the oldest.",
+    "One table keeps at most 256 rows and counts the excess.",
+    "Nothing is written to disk."
+  ],
+  "exclusions": [
+    "A table older than the last 16 opens.",
+    "A persisted table or per-open history."
+  ],
+  "id": "INV-3S4ZSR",
+  "origin": {
+    "handoff": {
+      "path": "L3-clauses"
+    },
+    "handoffEntry": "E-lrlr03-2",
+    "leaf": "261128-LRL-L3",
+    "task": "261128-LRL"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The stage tables live in a bounded in-memory registry of the most recent opens, with each table's rows bounded, and are never persisted.",
+  "supersedes": [],
+  "title": "The stage tables live in a bounded registry",
+  "writer": {
+    "at": "2026-11-29T06:30:45+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261128-LRL-L3",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "a9a7e954-fe08-5d7a-adb5-38f2cfa321a8",
+    "task": "261128-LRL",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

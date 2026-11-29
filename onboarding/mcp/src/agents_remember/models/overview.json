@@ -1136,7 +1136,7 @@
         },
         {
           "anchor": {
-            "blob": "1c9f8394dfb38bee67a5da3b90ace66147bd5334",
+            "blob": "3e2b3f743f29b2236074f01b33ecaecffd54038e",
             "content": "sha256:35d06c81299a985db5d355d16662e0b34d9103af2e574e071fd294b03824e4fc",
             "locator": {
               "kind": "symbol",
@@ -2242,12 +2242,12 @@
         },
         {
           "anchor": {
-            "blob": "050a7b3c21af1530d738d777cb78427adf3f57ca",
+            "blob": "ed8054d89b75d1c84c3a9cc3535e0c82a039dd40",
             "content": "sha256:b58a180d96007d29c14c655d73d6cd78c2476d3d1c072095248dbe58a272c5cf",
             "locator": {
-              "end": 108,
+              "end": 121,
               "kind": "line_range",
-              "start": 108
+              "start": 121
             },
             "path": "mcp/src/agents_remember/serving/review.py"
           },
