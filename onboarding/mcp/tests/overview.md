@@ -187,7 +187,7 @@ Landing regression suites distinguish exact-pair refusal, authentic history owne
 
 ### Call-scoped parsing, build identity and measured coherence
 
-`test_definition_scope.py` covers scope reuse, fresh operations and source-content identity. `test_definition_scope_boundaries.py` covers MCP, finite CLI and background operation boundaries. `test_knowledge_index_build_identity.py` covers loaded-build cache isolation, private unknown-build reads, reuse after restart, cold lookup contention, shared failure and retry, and pruning of abandoned build files. `test_curator_coherence_measured_quality.py` covers unchanged quality after publication, measured-binding invalidation and historical record readability. These are source-described assertions and establish no new execution result.
+`test_definition_scope.py` covers scope reuse, fresh operations and source-content identity. `test_definition_scope_boundaries.py` covers MCP, finite CLI and background operation boundaries. `test_knowledge_index_build_identity.py` covers the format/record-model namespace, code-change reuse, old-name and foreign-model refusal, private unknown-build reads, cold lookup contention, per-destination lock overlap, the shared-cache-miss predicate's no-build answer, shared failure and retry, and pruning of abandoned build files. `test_curator_coherence_measured_quality.py` covers unchanged quality after publication, measured-binding invalidation and historical record readability. These are source-described assertions and establish no new execution result.
 
 ### Landing-report regression scope
 

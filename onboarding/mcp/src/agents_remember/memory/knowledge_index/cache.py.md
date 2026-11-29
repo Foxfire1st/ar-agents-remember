@@ -6,7 +6,7 @@
 
 ## Purpose
 
-**The index cache keeps one SQLite file per loaded build and memory-tree key, outside Git working trees.** Known builds keep `<loaded-source-digest>--<tree-key>.sqlite` files in one directory — by default `<coordination-root>/runtime/knowledge-index/` — reuses only its own build’s file that matches its key and format, builds anything else, evicts old files, and refuses any location inside a Git working tree.
+**The index cache keeps one SQLite file per index format, record-model revision and memory-tree key, outside Git working trees.** Loaded builds share the files named `<format>+<model-revision>--<tree-key>.sqlite` in one directory — by default `<coordination-root>/runtime/knowledge-index/` — and reuse a file that matches its tree key, index format and record model; a code change reuses the file, while a format or model change builds a new namespace. The cache evicts old files and refuses any location inside a Git working tree.
 
 ## Code Commentary
 
@@ -19,9 +19,9 @@
 - `_reuse(key)` opens `KnowledgeIndex(path, expected_key=key)`; a mismatch is treated as absent. Reuse refreshes a zero-byte `.sqlite.used` marker while preserving the index bytes and timestamps.
 - A cold known-build lookup elects one builder per resolved destination in the process. Other callers wait, then recheck reuse, or receive the builder’s error. A later lookup can try again. The builder takes the destination's own lock file (`.<destination stem>.build.lock`) and rechecks reuse under it, so two destinations build at once while callers for one destination take turns. Installing the finished temporary file and evicting take one directory guard (`.evict.lock`) that never covers a build. If a lock cannot exclude or acquisition takes 60 seconds, process-local coordination still applies. The builder atomically installs the finished temporary file, evicts, and opens the result with its key.
 - `evict(keep=…)` removes files unused longer than `max_age`, then the oldest until the directory fits `max_bytes`; the file just built is kept. Eviction removes a recognized temporary file only when its builder PID is known to be gone. Registered local files and files with live or indeterminate PIDs stay.
-- A cache object captures the immutable loaded source digest at construction. Without that digest, it uses a private UUID namespace and never reuses a file. Private files support dataset reopening and participate in the same eviction.
-- `open_cached_index` opens only an existing index for the loaded build and writes no usage bookkeeping.
-- `last_outcome` (`CacheOutcome`: key, reused, build report) records how the last lookup was served.
+- A cache object captures the loaded source digest at construction and selects the shared namespace from the index format and record-model revision. Without that digest, it uses a private UUID namespace and never reuses a file. Private files support dataset reopening and participate in the same eviction.
+- `open_cached_index` opens the shared namespace's existing index only when the process has a loaded build identity, and writes no usage bookkeeping.
+- `last_outcome` (`CacheOutcome`: key, reused, build report, namespace, serving digest) records how the last lookup was served.
 
 ### Conventions
 
@@ -56,7 +56,7 @@ The cache location, the reuse-or-build rule and eviction.
 
 
 - Eviction by age, then size, keeping the file just built.
-- Reuse selects the loaded build’s matching tree key and index format; builds publish through a temporary file and rename.
+- Reuse selects the current format and record-model namespace with the matching tree key; builds publish through a temporary file and rename.
 
 ### Cross-Repo References
 
@@ -72,7 +72,7 @@ No cross-repo boundary is crossed by this file.
 - Directory lookups derive the current key, and Git lookups resolve the requested tree before both enter the shared cache lookup. [4]
 
 
-- Reuse selects the loaded build's matching tree key and index format; builds publish through a temporary file and rename. [6]
+- Reuse selects the current format and record-model namespace with the matching tree key; builds publish through a temporary file and rename. [6]
 
 
 - The cache tests cover reuse, rebuilding after corruption or quiescent directory deletion, eviction, and refusal to create a cache inside a Git working tree. [7]

@@ -1,7 +1,7 @@
 {
   "anchor": {
-    "blob": "7111f2f06ee9737420e2f2ad4e2b5ca711e6e665",
-    "content": "sha256:1f48561d12d20dbdaccbea75eea9140e87a3f90799923c6b9df165f15bc50794",
+    "blob": "bc645c671eef2591e97c731501ea106c8744cd4f",
+    "content": "sha256:ffd42d174edaf6380588461c0b97f273f51b52f8b2c55d39b737d42b0c11a34f",
     "locator": {
       "kind": "file"
     },
@@ -17,7 +17,7 @@
     "leaf": "261128-LRL-L1",
     "task": "261128-LRL"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-weakness/v1",
   "seen": {
     "role": "curator",
@@ -26,14 +26,14 @@
   "state": "open",
   "statement": "The public reference `docs/reference/knowledge-system.md` does not state the maximum length of the first-six-words fallback rule title or name the `agents-remember memory-briefs` command, so a reader of its briefs section cannot learn either fact from the document.",
   "writer": {
-    "at": "2026-11-29T01:24:53+01:00",
+    "at": "2026-11-29T13:04:51+01:00",
     "by": "agent",
     "effort": "unknown",
     "harness": "hermes",
-    "leaf": "261128-LRL-L1",
+    "leaf": "261128-LRL-L2",
     "model": "deepseek:deepseek-flash",
     "role": "curator",
-    "seat": "3632dc29-1ea3-40d8-9bb0-d1a789267105",
+    "seat": "7d44fda4-1475-53b4-8529-f8d9e5e3ac2e",
     "task": "261128-LRL",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"

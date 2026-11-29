@@ -6,13 +6,13 @@
 
 ## Purpose
 
-Checks loaded-build index identity, cold lookup coordination and abandoned temporary-file cleanup.
+Checks index namespace identity, cold lookup coordination and abandoned temporary-file cleanup.
 
 ## Code Commentary
 
-A second build rebuilds an index that an older reader left incomplete, while the same build reuses its file, including after a process restart. Package source changes distinguish build identities; document changes outside the source do not. A running process retains its captured identity when disk source changes.
+A code change that leaves the index format and record-model revision unchanged reuses the same file; a record-model bump starts a new namespace and rebuilds while the old file stays evictable. The loaded build's source digest is recorded in the file and reported with the cache entry, never used to name the file, and a file at the destination whose record-model revision differs is refused and rebuilt.
 
-Tree-only legacy files and build-qualified files cannot be reused as each other. An unknown build creates private files that support real knowledge reads, cannot be reused by another cache object, and participate in the common eviction.
+Tree-key-only and serving-digest-named files cannot be reused or migrated. An unknown build creates private files that support real knowledge reads, cannot be reused by another cache object, and participate in the common eviction.
 
 The concurrency cases check eight readers sharing one build with the real lock, a capability error or a timeout, and two processes sharing one result through the file lock. They cover shared failure and retry, ordinary lock errors, changed keys during capture, and eviction that prunes dead-builder files while active or ambiguous files stay. The per-destination cases overlap two cold destinations under their own `.build.lock` files, answer `misses_shared_index` without building, and keep only empty `.lock` files after a maximum-byte eviction.
 
@@ -24,14 +24,14 @@ Concurrent index tests use the shared hang guard around worker joins, events and
 
 ## Evidence
 
-- A foreign partial index is rebuilt and a matching build is reused. [1]
+- A code change reuses the index; a record-model change rebuilds it in a new namespace. [1]
 - A matching build reuses its file after restart. [2]
-- Loaded source identity survives disk changes and excludes documents. [3]
-- Legacy and build-qualified filenames remain isolated. [4]
+- The serving digest is recorded in the file and reported with the cache entry, never in its name. [3]
+- Tree-key-only and serving-digest names are never read and are evictable. [4]
 
 - Unknown builds use private files for knowledge reads, and shared eviction removes their SQLite files while leaving the existing directory lock in place. [5]
 
-## 261128-LRL-L3 The Cache State The Build Recorded
+## The Cache State The Build Recorded
 
 `test_the_stage_table_reports_the_cache_state_the_build_recorded` opens one cold side and one reused side under one table and requires the rows to report `miss` then `hit`, with a build span only on the cold side.
 

@@ -369,7 +369,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1e4dbd157a0f001f0ab0521750b0dbeeaf8205a3",
+            "blob": "99e9e9f98e1c1846f7cef4f266a5fd774b0398a5",
             "content": "sha256:f45ad849bb31de426fc5c10f074f046ccf7a770878fdaafc90298ab08781bf2e",
             "locator": {
               "kind": "symbol",
@@ -386,12 +386,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1e4dbd157a0f001f0ab0521750b0dbeeaf8205a3",
+            "blob": "99e9e9f98e1c1846f7cef4f266a5fd774b0398a5",
             "content": "sha256:da43045d0b1e72acc74de3ca0150969c73f024f32310b27a3b7e5053f638b369",
             "locator": {
-              "end": 1193,
+              "end": 1436,
               "kind": "line_range",
-              "start": 1128
+              "start": 1371
             },
             "path": "mcp/tests/test_review_git_trees.py"
           },
@@ -521,7 +521,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1e4dbd157a0f001f0ab0521750b0dbeeaf8205a3",
+            "blob": "99e9e9f98e1c1846f7cef4f266a5fd774b0398a5",
             "content": "sha256:086e2e8453fd3ccfa57b63922e43e4732f3b400b556ff9e87233f659118ac2ec",
             "locator": {
               "kind": "symbol",
@@ -905,7 +905,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "17293208a581880a1492f64ecf8750ba44e9dde5",
+            "blob": "8868e891455a10b3b6cf8fff6b83f31a7f06ec9b",
             "content": "sha256:c8d0758a2993716516d8d13d17f86d4c5bcf9a31877b3cb01af414839345552c",
             "locator": {
               "kind": "symbol",
@@ -939,7 +939,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "17293208a581880a1492f64ecf8750ba44e9dde5",
+            "blob": "8868e891455a10b3b6cf8fff6b83f31a7f06ec9b",
             "content": "sha256:c8d0758a2993716516d8d13d17f86d4c5bcf9a31877b3cb01af414839345552c",
             "locator": {
               "kind": "symbol",
@@ -6652,7 +6652,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "17293208a581880a1492f64ecf8750ba44e9dde5",
+            "blob": "8868e891455a10b3b6cf8fff6b83f31a7f06ec9b",
             "content": "sha256:c8d0758a2993716516d8d13d17f86d4c5bcf9a31877b3cb01af414839345552c",
             "locator": {
               "kind": "symbol",
@@ -7434,7 +7434,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1e4dbd157a0f001f0ab0521750b0dbeeaf8205a3",
+            "blob": "99e9e9f98e1c1846f7cef4f266a5fd774b0398a5",
             "content": "sha256:8d0c3bf94324e95540acae43cf2fd358340c350ef3ecab6e551ef17bff2e4005",
             "locator": {
               "kind": "symbol",
@@ -7446,7 +7446,7 @@
         },
         {
           "anchor": {
-            "blob": "1e4dbd157a0f001f0ab0521750b0dbeeaf8205a3",
+            "blob": "99e9e9f98e1c1846f7cef4f266a5fd774b0398a5",
             "content": "sha256:418793da544c952ec55ebe33f19550f57bc0372c318d60c00953d6fd1feb6274",
             "locator": {
               "kind": "symbol",
@@ -9778,12 +9778,12 @@
       ]
     },
     "1839": {
-      "note": "The build-identity tests cover loaded-build isolation, reuse after restart, private unknown-build reads, cold lookup contention, failure and retry, and temporary-file eviction.",
+      "note": "The build-identity tests cover the format and record-model namespace, code-change reuse, record-model rebuild, old-name and serving-digest names, private unknown-build reads, cold lookup contention, failure and retry, and temporary-file eviction.",
       "targets": [
         {
           "anchor": {
-            "blob": "09e47d143974f1fded313e9101a73975660d04b7",
-            "content": "sha256:895520220e788ef643ef0a905c5da49d036d5bbb368bdc2d8d1a2e61e8c5971f",
+            "blob": "400df53d817cafa34e585d6de9406d58d07c9baf",
+            "content": "sha256:b460689588df100a7831ac368cb3ee3ed40b319b00dfd568a7fb8c6406f8485d",
             "locator": {
               "kind": "file"
             },
