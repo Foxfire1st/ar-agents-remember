@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "c2bb5a2cf0be55b4e40a32e077b570cda93f5d52",
-    "commit": "a5db480cf32062e37514bd928f90bcc37342c1cd",
+    "codeTree": "8efc8e125fc4755bcec1ff982e615aafd9ef13ec",
+    "commit": "a29075b20eede7fe985f6830727e8d62ad3153aa",
     "role": "curator",
-    "statement": "Re-read docs/reference/knowledge-system.md at LRL-R01@v1: its Derived index and reads section now names the per-destination build lock, the directory guard and both process-local exceptions, and the new anchors for those constructs are recorded; every other section remains accurate and the open clause_title and memory-briefs deferral stays deferred.",
-    "task": "261128-LRL-L1",
+    "statement": "Re-read docs/reference/knowledge-system.md at LRL-R02@v1: its Derived index and reads section now states the tree, format and record-model key, the digest as recorded metadata reported with the cache entry, and that old tree-key and serving-digest names are neither reused nor written; its other sections remain accurate and the earlier clause_title/memory-briefs deferral stays lifted.",
+    "task": "261128-LRL-L2",
     "uncommitted": true
   },
   "document": "docs/reference/knowledge-system.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 17,
+  "revision": 18,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -207,7 +207,7 @@
       "path": "mcp/src/agents_remember/memory_quality/style/citations/test_case_ranges.py"
     },
     {
-      "blob": "6f8a1b5f2e12e8aabdd86ebd9ce6cd08658bed0d",
+      "blob": "9301de04eb843a41b5cc012ba5f9d8771455cf0c",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/knowledge_index.py"
     },
@@ -268,8 +268,8 @@
     },
     {
       "anchor": {
-        "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
-        "content": "sha256:fcc26d23b1b0352c27b45f779ad0e6991c3ef10bd741b126bad40097107df6be",
+        "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
+        "content": "sha256:ebbefa18e4e6bb0a5d5bc0264b95dd1e55b6c07b1e677c598fbe5695578e92ee",
         "locator": {
           "kind": "symbol",
           "name": "KnowledgeIndexCache"
@@ -338,7 +338,7 @@
     },
     {
       "anchor": {
-        "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
+        "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
         "content": "sha256:7dcebc5be7932e9974e6e8a3ae261d8b3207c1233f7a82133a1527cb2ff0ab9a",
         "locator": {
           "kind": "symbol",
@@ -350,7 +350,7 @@
     },
     {
       "anchor": {
-        "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
+        "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
         "content": "sha256:a80c94307fdbabf3520c0be6b6e8246848b8131735c59551eeaeb174ac0cb5dd",
         "locator": {
           "kind": "symbol",
@@ -362,7 +362,7 @@
     },
     {
       "anchor": {
-        "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
+        "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
         "content": "sha256:58acd08123b6a50374b98c6e2791ad55d22c234aa4083439191c8f2d5445c600",
         "locator": {
           "kind": "symbol",
@@ -396,7 +396,7 @@
     },
     {
       "anchor": {
-        "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
+        "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
         "content": "sha256:58663debc5b0de1b0669c2e27aa30178a03b975e0a68993aa72fb7739123150c",
         "locator": {
           "kind": "symbol",
@@ -408,7 +408,7 @@
     },
     {
       "anchor": {
-        "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
+        "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
         "content": "sha256:d077bcba0e2d0431f0c640e0334cbf104298030b8df188024e502b11960c4d69",
         "locator": {
           "kind": "symbol",
@@ -420,7 +420,7 @@
     },
     {
       "anchor": {
-        "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
+        "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
         "content": "sha256:25d677bf46b1b178e3e86d1a87937a3e94dba6b79ba5cc85eb5d562111df5eb0",
         "locator": {
           "kind": "symbol",
@@ -432,14 +432,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-29T01:24:53+01:00",
+    "at": "2026-11-29T13:31:01+01:00",
     "by": "agent",
     "effort": "unknown",
     "harness": "hermes",
-    "leaf": "261128-LRL-L1",
+    "leaf": "261128-LRL-L2",
     "model": "deepseek:deepseek-flash",
     "role": "curator",
-    "seat": "3632dc29-1ea3-40d8-9bb0-d1a789267105",
+    "seat": "7d44fda4-1475-53b4-8529-f8d9e5e3ac2e",
     "task": "261128-LRL",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"

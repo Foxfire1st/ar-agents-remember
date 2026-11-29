@@ -16,7 +16,7 @@ Plans evidence-backed converted onboarding carryover after code lands, then impo
 
 `CarryoverRequest` owns the exact contract and comparison inputs. `CarryoverApplyOptions` contains only approval intent and explicit review selections. `_PlanFrame` binds official code, temporary/cached record indexes and memory merge-base files for one plan.
 
-Planning opens an existing index only through `open_cached_index`, which selects the loaded build's namespace without changing cache bookkeeping. When none is available, planning builds a disposable index and removes its temporary directory on exit.
+Planning opens an existing index only through `open_cached_index`, which selects the shared format/record-model namespace for a loaded build identity without changing cache bookkeeping. When none is available, planning builds a disposable index and removes its temporary directory on exit.
 
 Planning classifies file sidecars, route overviews, memory-only documents and entity catalogs. Changed-source automatic selection starts with every relevant source-path commit ancestral to official code, then stable per-path patch identity, then final-content equality. Pair differences, noncurrent anchors and record conflicts can require review; only explicit review keys select those candidates. Memory-only automatic selection additionally requires at least one anchor, every anchor current at official code and both target bytes unchanged since the memory merge base. An exact interrupted subset can resume when each existing member equals the fresh official-reanchored payload; a missing companion alone is not a divergent overwrite. Entity catalogs and route overviews remain whole-unit review when differing.
 

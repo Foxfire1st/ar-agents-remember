@@ -142,12 +142,12 @@
         },
         {
           "anchor": {
-            "blob": "d35acc4f3e60075ddd21d6fc91e05ee30a9739ee",
+            "blob": "a3c1c56abe4c12a6edaf9121fec2bf2d60702969",
             "content": "sha256:1dc1ee781774b33c39205f0cc309a6cf1e702204c1c17be18a63236c2179b7f4",
             "locator": {
-              "end": 328,
+              "end": 334,
               "kind": "line_range",
-              "start": 327
+              "start": 333
             },
             "path": "mcp/src/agents_remember/memory/knowledge_index/query.py"
           },

@@ -4331,8 +4331,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "138ba0a694646332bf4af6a9e7385dde088a7f0b",
-            "content": "sha256:86458aa87a94a4499035ec33715d7dfeafd9bb8bf0f2b4ff522f48b7840af52d",
+            "blob": "eee438f8e8183d5860b7620be2be14018f7a88f0",
+            "content": "sha256:8906ab0b7319050c3a03d7bf9bf6e3630a589302453274a9419c5f4bb3ad1269",
             "locator": {
               "kind": "file"
             },
@@ -6762,10 +6762,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6f8a1b5f2e12e8aabdd86ebd9ce6cd08658bed0d",
-            "content": "sha256:8fa8066f8dd699a35d0ec87335fe4b84391e0176bd5d71accbcd722b2b10701b",
+            "blob": "9301de04eb843a41b5cc012ba5f9d8771455cf0c",
+            "content": "sha256:c76a9b8817fbd0adfb151897be2116ac4ede2178663c12fb9717f125a5429ee8",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "run"
             },
             "path": "mcp/src/agents_remember/cli/knowledge_index.py"
           },

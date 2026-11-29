@@ -14,7 +14,7 @@
 
 - The package map names `tree`, `build`, `projection`, `query` and `cache`. `with_prose_companions` is public: nonexcluded onboarding Markdown and Markdown beside indexed record JSON ride as unparsed bytes for card/record comparison, never parsed JSON. The index remains derived-only and is never a write authority.
 
-- The cache groups files by loaded build and memory-tree key; `open_cached_index` exposes read-only reuse of an existing matching file.
+- The cache groups files by the index format, record-model revision and memory-tree key; `open_cached_index` exposes read-only reuse of an existing matching file.
 
 - `__all__` re-exports `RecordStanding`, `RecordWriter`, and the FTS5 search surface (`ALLOWED_SEARCH_KINDS`, `DEFAULT_SEARCH_KINDS`, `FtsHit`) from `.fts` alongside the public names of those modules, so callers (`application/published_intent.py`, `mcp/tools/knowledge.py`, `cli/knowledge_index.py`) import from the package.
 
