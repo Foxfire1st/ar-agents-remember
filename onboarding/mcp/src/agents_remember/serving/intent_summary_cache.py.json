@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "fa967a110b417a273179def211beadcbffa21efe",
+        "blob": "ed627c3b2f01afe7c974fd5b1bf7aa36c05ce495",
         "content": "sha256:64f2db09bbc5c883ad0c6556fae4be637cff7ec73a4d4f7d5f43c8a558939f0b",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,26 @@
     },
     {
       "anchor": {
-        "blob": "fa967a110b417a273179def211beadcbffa21efe",
-        "content": "sha256:871f7f3a7d09f2445d28c504d508fcd471bd3da0f3a449489b1d748d9b4b7e3d",
+        "blob": "ed627c3b2f01afe7c974fd5b1bf7aa36c05ce495",
+        "content": "sha256:17de72e1a710f37d5158097b103e199ef514c2ac6aff8bb351361bb1ee08acc3",
+        "locator": {
+          "kind": "symbol",
+          "name": "_response"
+        }
+      },
+      "id": "RLZ-PF0JX4",
+      "invariant": "INV-1VRJ6K",
+      "origin": {
+        "handoffEntry": "E-stages",
+        "leaf": "261128-LRL-L3"
+      },
+      "rationale": "Serializes the summary inside the response stage.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "ed627c3b2f01afe7c974fd5b1bf7aa36c05ce495",
+        "content": "sha256:1e6522407d749ba68a435b4244db11cf909dbe959f5ed0727b210a8652c7870a",
         "locator": {
           "end": 26,
           "kind": "line_range",
@@ -40,8 +58,8 @@
     },
     {
       "anchor": {
-        "blob": "fa967a110b417a273179def211beadcbffa21efe",
-        "content": "sha256:c3d0b9cbf7f44af94348e5cb0eca0ac0fc6bf054b3d1128b1f65e99eb5347194",
+        "blob": "ed627c3b2f01afe7c974fd5b1bf7aa36c05ce495",
+        "content": "sha256:a51e08fef6c1b9f5db42518e929d7fb431b5250b39a4c2c8b215cc18d1ceb73c",
         "locator": {
           "kind": "symbol",
           "name": "IntentSummaryCache"
@@ -63,12 +81,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fa967a110b417a273179def211beadcbffa21efe",
+            "blob": "ed627c3b2f01afe7c974fd5b1bf7aa36c05ce495",
             "content": "sha256:871f7f3a7d09f2445d28c504d508fcd471bd3da0f3a449489b1d748d9b4b7e3d",
             "locator": {
-              "end": 26,
+              "end": 27,
               "kind": "line_range",
-              "start": 24
+              "start": 25
             }
           },
           "kind": "code"
@@ -80,12 +98,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fa967a110b417a273179def211beadcbffa21efe",
-            "content": "sha256:c3d0b9cbf7f44af94348e5cb0eca0ac0fc6bf054b3d1128b1f65e99eb5347194",
+            "blob": "ed627c3b2f01afe7c974fd5b1bf7aa36c05ce495",
+            "content": "sha256:a51e08fef6c1b9f5db42518e929d7fb431b5250b39a4c2c8b215cc18d1ceb73c",
             "locator": {
-              "end": 107,
-              "kind": "line_range",
-              "start": 41
+              "kind": "symbol",
+              "name": "IntentSummaryCache"
             }
           },
           "kind": "code"
@@ -97,12 +114,29 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fa967a110b417a273179def211beadcbffa21efe",
+            "blob": "ed627c3b2f01afe7c974fd5b1bf7aa36c05ce495",
             "content": "sha256:9a1b8f9f6dab4c95df6be93fffae1c7104a265703c747be79386ac6b63c202a8",
             "locator": {
-              "end": 58,
+              "end": 59,
               "kind": "line_range",
-              "start": 55
+              "start": 56
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "7": {
+      "note": "The adapter's serialization is the response stage of the open's table.\n\nAnchor: `IntentSummaryCache._response`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ed627c3b2f01afe7c974fd5b1bf7aa36c05ce495",
+            "content": "sha256:471095893be7cb18c84e40017fb37f2b526b7dc91911b8b3545f486134047aed",
+            "locator": {
+              "end": 61,
+              "kind": "line_range",
+              "start": 61
             }
           },
           "kind": "code"

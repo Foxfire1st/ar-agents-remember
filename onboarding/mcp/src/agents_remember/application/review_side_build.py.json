@@ -3,7 +3,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "ec40f8d92f2277bab966e394fc50fcbbc075c972",
+        "blob": "bb377e669082a790df31606485119c2b67b7aded",
+        "content": "sha256:7514ad87356100c77aec272d4b441724f18ce270c89999bb2d143006de75c566",
+        "locator": {
+          "kind": "symbol",
+          "name": "SideOutcome"
+        }
+      },
+      "id": "RLZ-2N4J41",
+      "invariant": "INV-1VRJ6K",
+      "origin": {
+        "handoffEntry": "E-stages",
+        "leaf": "261128-LRL-L3"
+      },
+      "rationale": "Carries the parent's readings of a child's spawn and answer as the side build's span.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "bb377e669082a790df31606485119c2b67b7aded",
         "content": "sha256:11846087b191d8269d989cfd5b3a99bd004342cf47698187da57920bba1ebb36",
         "locator": {
           "kind": "symbol",
@@ -21,8 +39,26 @@
     },
     {
       "anchor": {
-        "blob": "ec40f8d92f2277bab966e394fc50fcbbc075c972",
-        "content": "sha256:2a529f77f6cbd190e992f067d8934ae2edf7edf48b1543ff8c73411f514d5d75",
+        "blob": "bb377e669082a790df31606485119c2b67b7aded",
+        "content": "sha256:115a098481f1a769eca59f57c92a1ce869ca4ababd50ebc034744f5fd8036aef",
+        "locator": {
+          "kind": "symbol",
+          "name": "build_side_pair"
+        }
+      },
+      "id": "RLZ-AY9336",
+      "invariant": "INV-Y3FDN6",
+      "origin": {
+        "handoffEntry": "E-lrlr03-6",
+        "leaf": "261128-LRL-L3"
+      },
+      "rationale": "build_side_pair hands the child build's published span (its start offset and seconds) to the open's table; a warm side never enters this path, so no hit is reported as a build.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "bb377e669082a790df31606485119c2b67b7aded",
+        "content": "sha256:115a098481f1a769eca59f57c92a1ce869ca4ababd50ebc034744f5fd8036aef",
         "locator": {
           "kind": "symbol",
           "name": "build_side_pair"
@@ -39,7 +75,43 @@
     },
     {
       "anchor": {
-        "blob": "ec40f8d92f2277bab966e394fc50fcbbc075c972",
+        "blob": "bb377e669082a790df31606485119c2b67b7aded",
+        "content": "sha256:115a098481f1a769eca59f57c92a1ce869ca4ababd50ebc034744f5fd8036aef",
+        "locator": {
+          "kind": "symbol",
+          "name": "build_side_pair"
+        }
+      },
+      "id": "RLZ-M96RRQ",
+      "invariant": "INV-165RE6",
+      "origin": {
+        "handoffEntry": "E-lrlr03-8",
+        "leaf": "261128-LRL-L3"
+      },
+      "rationale": "build_side_pair reports the child build's span but has no duration check: its outcome is the build's own success or failure, and a slow correct build still returns its index and its span.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "bb377e669082a790df31606485119c2b67b7aded",
+        "content": "sha256:115a098481f1a769eca59f57c92a1ce869ca4ababd50ebc034744f5fd8036aef",
+        "locator": {
+          "kind": "symbol",
+          "name": "build_side_pair"
+        }
+      },
+      "id": "RLZ-NAK3HK",
+      "invariant": "INV-1VRJ6K",
+      "origin": {
+        "handoffEntry": "E-stages",
+        "leaf": "261128-LRL-L3"
+      },
+      "rationale": "Stamps each child's outcome with its spawn and answer readings.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "bb377e669082a790df31606485119c2b67b7aded",
         "content": "sha256:bebaa836ac46c6dd09e718a167644fef23e6de8768a61c51160d08d7c2372021",
         "locator": {
           "kind": "symbol",
@@ -62,8 +134,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ec40f8d92f2277bab966e394fc50fcbbc075c972",
-            "content": "sha256:2a529f77f6cbd190e992f067d8934ae2edf7edf48b1543ff8c73411f514d5d75",
+            "blob": "bb377e669082a790df31606485119c2b67b7aded",
+            "content": "sha256:115a098481f1a769eca59f57c92a1ce869ca4ababd50ebc034744f5fd8036aef",
             "locator": {
               "kind": "symbol",
               "name": "build_side_pair"
@@ -78,7 +150,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ec40f8d92f2277bab966e394fc50fcbbc075c972",
+            "blob": "bb377e669082a790df31606485119c2b67b7aded",
             "content": "sha256:bebaa836ac46c6dd09e718a167644fef23e6de8768a61c51160d08d7c2372021",
             "locator": {
               "kind": "symbol",
@@ -94,7 +166,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ec40f8d92f2277bab966e394fc50fcbbc075c972",
+            "blob": "bb377e669082a790df31606485119c2b67b7aded",
             "content": "sha256:11846087b191d8269d989cfd5b3a99bd004342cf47698187da57920bba1ebb36",
             "locator": {
               "kind": "symbol",
@@ -110,7 +182,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ec40f8d92f2277bab966e394fc50fcbbc075c972",
+            "blob": "bb377e669082a790df31606485119c2b67b7aded",
             "content": "sha256:088fb5a3581104e60898ea501a844f92da3d8f016020d150b06f3c60ea0e56f9",
             "locator": {
               "kind": "symbol",
@@ -126,11 +198,38 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ec40f8d92f2277bab966e394fc50fcbbc075c972",
+            "blob": "bb377e669082a790df31606485119c2b67b7aded",
             "content": "sha256:f81e08ddd7f3b4378241d93f83c62201880134f11e5ccb15fbda9880eba3fb9f",
             "locator": {
               "kind": "symbol",
               "name": "_outcome"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "6": {
+      "note": "The child outcome carries the parent's spawn and answer readings as the side build's span.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "bb377e669082a790df31606485119c2b67b7aded",
+            "content": "sha256:7514ad87356100c77aec272d4b441724f18ce270c89999bb2d143006de75c566",
+            "locator": {
+              "kind": "symbol",
+              "name": "SideOutcome"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "bb377e669082a790df31606485119c2b67b7aded",
+            "content": "sha256:115a098481f1a769eca59f57c92a1ce869ca4ababd50ebc034744f5fd8036aef",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_side_pair"
             }
           },
           "kind": "code"

@@ -3,7 +3,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "1f61c47ad393e96ae3d52d274a6ddc3538560e1b",
+        "blob": "104d35d9a8cb440f9401845e31a5c0e26a16f799",
+        "content": "sha256:6425775c80b2ff34314233061d5c26637637d552bec1b2f7ca36dd996c185150",
+        "locator": {
+          "kind": "symbol",
+          "name": "_cache_state"
+        }
+      },
+      "id": "RLZ-06T94Z",
+      "invariant": "INV-Y3FDN6",
+      "origin": {
+        "handoffEntry": "E-lrlr03-6",
+        "leaf": "261128-LRL-L3"
+      },
+      "rationale": "_cache_state maps one side's index state and reuse fact to the table's own vocabulary (hit, miss, partial), so the reported state matches the cache decision that actually happened.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "104d35d9a8cb440f9401845e31a5c0e26a16f799",
         "content": "sha256:784869652f5554443da8d42043640454cfd8396f96a523273a27dacbad57b636",
         "locator": {
           "kind": "symbol",
@@ -21,7 +39,25 @@
     },
     {
       "anchor": {
-        "blob": "1f61c47ad393e96ae3d52d274a6ddc3538560e1b",
+        "blob": "104d35d9a8cb440f9401845e31a5c0e26a16f799",
+        "content": "sha256:99781a86c51dff6b0b194cccb3fa353afbaabf56677b3e49a9239219fb32ebc3",
+        "locator": {
+          "kind": "symbol",
+          "name": "_open_cold_pair"
+        }
+      },
+      "id": "RLZ-71TC49",
+      "invariant": "INV-1VRJ6K",
+      "origin": {
+        "handoffEntry": "E-stages",
+        "leaf": "261128-LRL-L3"
+      },
+      "rationale": "Reports each child-built side's cache outcome and the parent's spawn-to-answer span.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "104d35d9a8cb440f9401845e31a5c0e26a16f799",
         "content": "sha256:c0b259dc6b0d4679ac1c345c387aefa6e80080570f0292a1aa43cd1677f23aa5",
         "locator": {
           "kind": "symbol",
@@ -39,8 +75,44 @@
     },
     {
       "anchor": {
-        "blob": "1f61c47ad393e96ae3d52d274a6ddc3538560e1b",
-        "content": "sha256:8c2febbc5c5b59ec9dc8730d7ddfa3522ae07b635a94f530649d913c4154c229",
+        "blob": "104d35d9a8cb440f9401845e31a5c0e26a16f799",
+        "content": "sha256:90fbe3ea3cd7918246af21ea7f5f4a45e21efafcb4c3749c5af923e987091506",
+        "locator": {
+          "kind": "symbol",
+          "name": "open_side"
+        }
+      },
+      "id": "RLZ-AHWHCV",
+      "invariant": "INV-M257CN",
+      "origin": {
+        "handoffEntry": "E-lrlr03-7",
+        "leaf": "261128-LRL-L3"
+      },
+      "rationale": "open_side keeps the side's cache lookup and build decision exactly as before; the instrumentation is a note beside it, not a second lookup or a trigger.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "104d35d9a8cb440f9401845e31a5c0e26a16f799",
+        "content": "sha256:784869652f5554443da8d42043640454cfd8396f96a523273a27dacbad57b636",
+        "locator": {
+          "kind": "symbol",
+          "name": "open_side_pair"
+        }
+      },
+      "id": "RLZ-B9H523",
+      "invariant": "INV-165RE6",
+      "origin": {
+        "handoffEntry": "E-lrlr03-8",
+        "leaf": "261128-LRL-L3"
+      },
+      "rationale": "The pair open waits for both children without a deadline and reports their spans; no timing gate exists.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "104d35d9a8cb440f9401845e31a5c0e26a16f799",
+        "content": "sha256:90fbe3ea3cd7918246af21ea7f5f4a45e21efafcb4c3749c5af923e987091506",
         "locator": {
           "kind": "symbol",
           "name": "open_side"
@@ -57,8 +129,8 @@
     },
     {
       "anchor": {
-        "blob": "1f61c47ad393e96ae3d52d274a6ddc3538560e1b",
-        "content": "sha256:98300fc1671acfd5cea9bc4cf631bd66514f9da844bcad9f835eaf71d34ea2dd",
+        "blob": "104d35d9a8cb440f9401845e31a5c0e26a16f799",
+        "content": "sha256:99781a86c51dff6b0b194cccb3fa353afbaabf56677b3e49a9239219fb32ebc3",
         "locator": {
           "kind": "symbol",
           "name": "_open_cold_pair"
@@ -75,7 +147,25 @@
     },
     {
       "anchor": {
-        "blob": "1f61c47ad393e96ae3d52d274a6ddc3538560e1b",
+        "blob": "104d35d9a8cb440f9401845e31a5c0e26a16f799",
+        "content": "sha256:90fbe3ea3cd7918246af21ea7f5f4a45e21efafcb4c3749c5af923e987091506",
+        "locator": {
+          "kind": "symbol",
+          "name": "open_side"
+        }
+      },
+      "id": "RLZ-QTKCJR",
+      "invariant": "INV-1VRJ6K",
+      "origin": {
+        "handoffEntry": "E-stages",
+        "leaf": "261128-LRL-L3"
+      },
+      "rationale": "Reports each side's hit/miss/partial/unavailable state and its own measured span without changing the side's answer.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "104d35d9a8cb440f9401845e31a5c0e26a16f799",
         "content": "sha256:e91ccf86c7cdc683d94a9cab8344b1224ca6359bfe5d459b1a723ca1ef07cb2c",
         "locator": {
           "kind": "symbol",
@@ -90,6 +180,24 @@
       },
       "rationale": "Fixes the reply's side order so assembly and the first reported failure never depend on which build finishes first.",
       "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "104d35d9a8cb440f9401845e31a5c0e26a16f799",
+        "content": "sha256:784869652f5554443da8d42043640454cfd8396f96a523273a27dacbad57b636",
+        "locator": {
+          "kind": "symbol",
+          "name": "open_side_pair"
+        }
+      },
+      "id": "RLZ-XXCHDT",
+      "invariant": "INV-Y3FDN6",
+      "origin": {
+        "handoffEntry": "E-lrlr03-6",
+        "leaf": "261128-LRL-L3"
+      },
+      "rationale": "open_side_pair notes each side's report into the open's table without changing the side-open result, including the in-process and unavailable states that carry no child span.",
+      "role": "propagation-persistence"
     }
   ],
   "references": {
@@ -98,7 +206,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1f61c47ad393e96ae3d52d274a6ddc3538560e1b",
+            "blob": "104d35d9a8cb440f9401845e31a5c0e26a16f799",
             "content": "sha256:e91ccf86c7cdc683d94a9cab8344b1224ca6359bfe5d459b1a723ca1ef07cb2c",
             "locator": {
               "kind": "symbol",
@@ -114,8 +222,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1f61c47ad393e96ae3d52d274a6ddc3538560e1b",
-            "content": "sha256:8c2febbc5c5b59ec9dc8730d7ddfa3522ae07b635a94f530649d913c4154c229",
+            "blob": "104d35d9a8cb440f9401845e31a5c0e26a16f799",
+            "content": "sha256:90fbe3ea3cd7918246af21ea7f5f4a45e21efafcb4c3749c5af923e987091506",
             "locator": {
               "kind": "symbol",
               "name": "open_side"
@@ -130,7 +238,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1f61c47ad393e96ae3d52d274a6ddc3538560e1b",
+            "blob": "104d35d9a8cb440f9401845e31a5c0e26a16f799",
             "content": "sha256:784869652f5554443da8d42043640454cfd8396f96a523273a27dacbad57b636",
             "locator": {
               "kind": "symbol",
@@ -146,7 +254,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1f61c47ad393e96ae3d52d274a6ddc3538560e1b",
+            "blob": "104d35d9a8cb440f9401845e31a5c0e26a16f799",
             "content": "sha256:c0b259dc6b0d4679ac1c345c387aefa6e80080570f0292a1aa43cd1677f23aa5",
             "locator": {
               "kind": "symbol",
@@ -162,11 +270,76 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1f61c47ad393e96ae3d52d274a6ddc3538560e1b",
-            "content": "sha256:98300fc1671acfd5cea9bc4cf631bd66514f9da844bcad9f835eaf71d34ea2dd",
+            "blob": "104d35d9a8cb440f9401845e31a5c0e26a16f799",
+            "content": "sha256:99781a86c51dff6b0b194cccb3fa353afbaabf56677b3e49a9239219fb32ebc3",
             "locator": {
               "kind": "symbol",
               "name": "_open_cold_pair"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "6": {
+      "note": "A single side's open reports its hit, miss, partial or unavailable state and its own measured span.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "104d35d9a8cb440f9401845e31a5c0e26a16f799",
+            "content": "sha256:90fbe3ea3cd7918246af21ea7f5f4a45e21efafcb4c3749c5af923e987091506",
+            "locator": {
+              "kind": "symbol",
+              "name": "open_side"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "104d35d9a8cb440f9401845e31a5c0e26a16f799",
+            "content": "sha256:6425775c80b2ff34314233061d5c26637637d552bec1b2f7ca36dd996c185150",
+            "locator": {
+              "kind": "symbol",
+              "name": "_cache_state"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "7": {
+      "note": "A cold pair's sides report the child's cache outcome and the parent's spawn-to-answer span.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "104d35d9a8cb440f9401845e31a5c0e26a16f799",
+            "content": "sha256:99781a86c51dff6b0b194cccb3fa353afbaabf56677b3e49a9239219fb32ebc3",
+            "locator": {
+              "kind": "symbol",
+              "name": "_open_cold_pair"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "104d35d9a8cb440f9401845e31a5c0e26a16f799",
+            "content": "sha256:da87841a24c762562c867ce51443c556702628f5b113cf07cfe42cfb9e178499",
+            "locator": {
+              "kind": "symbol",
+              "name": "_child_cache"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "104d35d9a8cb440f9401845e31a5c0e26a16f799",
+            "content": "sha256:f6d67e59f77c9e9f1377de5bd042edbfdde3eb49aa3ea60ec74153a5ea7e62fc",
+            "locator": {
+              "kind": "symbol",
+              "name": "_child_state"
             }
           },
           "kind": "code"

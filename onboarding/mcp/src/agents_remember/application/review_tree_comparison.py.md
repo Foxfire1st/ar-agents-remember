@@ -126,3 +126,11 @@ not move while the comparison was composed became cheaper, not weaker.
 - Retired at the fifth freeze d59c3493: mcp/src/agents_remember/models/knowledge/review_trees.py::ReviewTrees - the bytes it recorded now occur 8 times in the file, so no single home can be named and it is not given to the likelier one; mcp/src/agents_remember/application/review_tree_comparison.py::live_review_trees - the bytes it recorded now occur 3 times in the file, so no single home can be named and it is not given to the likelier one; mcp/src/agents_remember/application/review_tree_comparison.py::_live_draft - the bytes it recorded now occur 2 times in the file, so no single home can be named and it is not given to the likelier one; mcp/src/agents_remember/application/review_tree_comparison.py::recheck_memory_candidate - the bytes it recorded now occur 2 times in the file, so no single home can be named and it is not given to the likelier one; mcp/src/agents_remember/application/review_tree_comparison.py::_recorded - the bytes it recorded now occur 2 times in the file, so no single home can be named and it is not given to the likelier one. Retired means the anchor no longer stands, not that the cited subject was deleted.
 
 - A live review is four trees with its uncommitted candidates pinned and reused. [42]
+
+## 261128-LRL-L3 The Comparison Stage And The Four Tree Ids
+
+`live_review_trees` times the recorded comparison as the `comparison` stage, and `reopen_review_trees` does the same for a numbered or latest reopen. `_open_sides` reports the comparison's four tree ids to the open's table before it opens either memory side, so the side spans name the trees they built. The observation changes no record, pin or side result.
+
+- The live comparison record is timed as its own stage. [47]
+- A reopen's record lookup is timed as the comparison stage too. [48]
+- The four comparison tree ids are reported to the open before either side opens. [49]

@@ -1,18 +1,37 @@
 {
   "path": "mcp/src/agents_remember/cli/dashboard_review_summary.py",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "39676f2c358e17e06a079cf21aaa2e322cee4cdd",
+        "content": "sha256:b1d0c0166b9e0ce704a626570bfb4ddbae42ab0de6263bcbfa5d80cd1b4476f9",
+        "locator": {
+          "kind": "symbol",
+          "name": "review_intent_summary_port"
+        }
+      },
+      "id": "RLZ-XNRPAX",
+      "invariant": "INV-1VRJ6K",
+      "origin": {
+        "handoffEntry": "E-stages",
+        "leaf": "261128-LRL-L3"
+      },
+      "rationale": "Times the composed summary as the summary stage.",
+      "role": "propagation-persistence"
+    }
+  ],
   "references": {
     "4": {
       "note": "Initial observations include record-directory selection for numbered reads and preserve absence.\n\nAnchor: \"def _repository(path: Path, *, working: bool = False) -> ReadInput:\"",
       "targets": [
         {
           "anchor": {
-            "blob": "9e3c624b01557f06cfbc0d0e2bd73c7eb1cee711",
+            "blob": "39676f2c358e17e06a079cf21aaa2e322cee4cdd",
             "content": "sha256:1ae5608fc21dfa22ed713ca9fef2bb732ccc8c4ceb994c15b26bfe013d2c62e8",
             "locator": {
-              "end": 71,
+              "end": 72,
               "kind": "line_range",
-              "start": 36
+              "start": 37
             }
           },
           "kind": "code"
@@ -24,12 +43,28 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9e3c624b01557f06cfbc0d0e2bd73c7eb1cee711",
+            "blob": "39676f2c358e17e06a079cf21aaa2e322cee4cdd",
             "content": "sha256:ca7d0154dae0eb55d9fe4af01af48b548cb76f8b81164a55ea6d9af5383a7b9c",
             "locator": {
-              "end": 88,
+              "end": 89,
               "kind": "line_range",
-              "start": 74
+              "start": 75
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "6": {
+      "note": "The composed native summary runs inside the open's summary stage.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "39676f2c358e17e06a079cf21aaa2e322cee4cdd",
+            "content": "sha256:b1d0c0166b9e0ce704a626570bfb4ddbae42ab0de6263bcbfa5d80cd1b4476f9",
+            "locator": {
+              "kind": "symbol",
+              "name": "review_intent_summary_port"
             }
           },
           "kind": "code"

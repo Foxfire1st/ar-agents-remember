@@ -1,0 +1,48 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "The clause spans the named constructs across the serving, application and dashboard paths, and its named cases exercise it at the passed tree."
+  },
+  "applicability": "Each memory side of a review open.",
+  "conditions": [
+    "A warm or reused side reports hit with no build span.",
+    "A partially cached side reports partial.",
+    "A cold side reports its child's start offset and seconds.",
+    "A side built in-process reports unavailable with its state and no child span."
+  ],
+  "exclusions": [
+    "A side whose index Git cannot resolve.",
+    "A recorded comparison reopened from its tree ids."
+  ],
+  "id": "INV-Y3FDN6",
+  "origin": {
+    "handoff": {
+      "path": "L3-clauses"
+    },
+    "handoffEntry": "E-lrlr03-6",
+    "leaf": "261128-LRL-L3",
+    "task": "261128-LRL"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "A warm or partly cached side reports its hit or partial state with no build span; a cold side reports its child build's start offset and seconds; a side built in-process reports that state with no child span.",
+  "supersedes": [],
+  "title": "Each side reports its cache state and build span",
+  "writer": {
+    "at": "2026-11-29T06:30:45+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261128-LRL-L3",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "a9a7e954-fe08-5d7a-adb5-38f2cfa321a8",
+    "task": "261128-LRL",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

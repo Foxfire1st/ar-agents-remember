@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "2bda8ec3c06d604c18db161c324b22286234c200",
-    "commit": "23739701ea9306123cb256000907d4f424c53c1f",
+    "codeTree": "7b1d33e1125524745c69d2507e2cb949237fac31",
+    "commit": "1ef1da4baddc229a2bb80dd02a86e19a4abe7059",
     "role": "curator",
-    "statement": "Re-confirmed CONTRIBUTING.md against post-sync DEP-R05a@v1 candidate 2bda8ec3c06d604c18db161c324b22286234c200 (synced onto 23739701ea93 / 380aa75a25a6): server_info fail-closed binding and worktree_sync timeout documentation remain accurate; Wave 1a compact inline projections and schema cleanup contradict no statement here.",
-    "task": "261125-DEP-L5",
+    "statement": "Re-read CONTRIBUTING.md's lane-rules section at LRL-R03@v1; adding test_review_open_stages.py to unit-regression and evidence-lifecycle.toml leaves the documented catalog rules accurate.",
+    "task": "261128_intent-review-load-latency",
     "uncommitted": true
   },
   "document": "CONTRIBUTING.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 34,
+  "revision": 35,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -56,7 +56,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "1dae4f3b3a474a300ab7acdccc2332a43fcb49b9",
+      "blob": "648f6602bcdc257fe64e101bceaa191a03cac2bb",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -76,7 +76,7 @@
       "path": ".dagger/src/agents_remember_quality/main.py"
     },
     {
-      "blob": "f73735bea917e96b9b5cc762dbf04109a6fd4715",
+      "blob": "be2f723338b8e84844d9e966c3d42f3df4b89148",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -212,14 +212,17 @@
     }
   ],
   "writer": {
-    "at": "2026-11-28T15:19:02+01:00",
+    "at": "2026-11-29T03:29:42+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261125-DEP-L5",
-    "model": "gemini-4-neon-high",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261128-LRL-L3",
+    "model": "deepseek:deepseek-flash",
     "role": "curator",
-    "seat": "1345d655-dba6-5cae-8bd2-12bc88257e85",
-    "task": "261125-DEP"
+    "seat": "a9a7e954-fe08-5d7a-adb5-38f2cfa321a8",
+    "task": "261128-LRL",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
   }
 }

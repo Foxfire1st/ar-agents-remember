@@ -60,12 +60,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2a1928f301f69322a4292a1ef8424ac699fb5caa",
-            "content": "sha256:6134394d2b2955b2921f34adeb5d787d5b93bd04c2eeeea756989527b1cd7cf8",
+            "blob": "03ea7fc010dbc327075cb9da7288807b4bb31673",
+            "content": "sha256:db1d6912a481c4b95b6decb756b0ac8a51ef95b95aa51d0a080ca462f1c8d7db",
             "locator": {
-              "end": 209,
-              "kind": "line_range",
-              "start": 180
+              "kind": "symbol",
+              "name": "live_review_trees"
             },
             "path": "mcp/src/agents_remember/application/review_tree_comparison.py"
           },
@@ -73,12 +72,12 @@
         },
         {
           "anchor": {
-            "blob": "2a1928f301f69322a4292a1ef8424ac699fb5caa",
+            "blob": "03ea7fc010dbc327075cb9da7288807b4bb31673",
             "content": "sha256:daf58324f7a30980db71d5828e07c6f745e84dc49ea4c1e51c1de114d6fd0269",
             "locator": {
-              "end": 325,
+              "end": 329,
               "kind": "line_range",
-              "start": 276
+              "start": 280
             },
             "path": "mcp/src/agents_remember/application/review_tree_comparison.py"
           },
@@ -86,12 +85,12 @@
         },
         {
           "anchor": {
-            "blob": "2a1928f301f69322a4292a1ef8424ac699fb5caa",
+            "blob": "03ea7fc010dbc327075cb9da7288807b4bb31673",
             "content": "sha256:696004246eaa8e2ef3fe460683ed1bbdf1473bc22597c5e08892739aa6be41fa",
             "locator": {
-              "end": 723,
+              "end": 727,
               "kind": "line_range",
-              "start": 639
+              "start": 643
             },
             "path": "mcp/src/agents_remember/application/review_tree_comparison.py"
           },

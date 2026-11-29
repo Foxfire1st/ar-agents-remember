@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "bc59d56291c845cc5c122fac9c2b06bde3b1b1a9",
+        "blob": "41911077c6f409a4cc5ab79aedb34afab5a94b47",
         "content": "sha256:c46ac594a4329e1097044b65606fb3b3559556c5ae1bbc1f76db8091a621ed6a",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,58 @@
     },
     {
       "anchor": {
-        "blob": "bc59d56291c845cc5c122fac9c2b06bde3b1b1a9",
+        "blob": "41911077c6f409a4cc5ab79aedb34afab5a94b47",
+        "content": "sha256:29e7b9c1072c09bdcf6086195143fea103769acd5f135f01246cab008bc33615",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_held_side_build_still_answers_and_reports_its_span"
+        }
+      },
+      "facet": "A held side build still answers and its span is reported.",
+      "id": "PRF-6SV41W",
+      "invariant": "INV-165RE6",
+      "origin": {
+        "handoffEntry": "E-lrlr03-8",
+        "leaf": "261128-LRL-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "41911077c6f409a4cc5ab79aedb34afab5a94b47",
+        "content": "sha256:b79155745f2700e50212da49f59b401406950191f22617ced09a7a4a490b4a2a",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_cold_pairs_stage_table_names_both_build_spans_and_their_overlap"
+        }
+      },
+      "facet": "A cold pair's real table names both child spans, their offsets and the four tree ids.",
+      "id": "PRF-9RE2E0",
+      "invariant": "INV-EYDVZP",
+      "origin": {
+        "handoffEntry": "E-lrlr03-1",
+        "leaf": "261128-LRL-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "41911077c6f409a4cc5ab79aedb34afab5a94b47",
+        "content": "sha256:8c188d000ba1ce3f15f7e8b1a940b35d3d80eeeb18be139806a6fb0d8b98f1b8",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_half_cold_pairs_stage_table_reports_one_hit_and_one_span"
+        }
+      },
+      "facet": "A half-cold pair reports one hit and one span, with no overlap.",
+      "id": "PRF-FEA3DY",
+      "invariant": "INV-Y3FDN6",
+      "origin": {
+        "handoffEntry": "E-lrlr03-6",
+        "leaf": "261128-LRL-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "41911077c6f409a4cc5ab79aedb34afab5a94b47",
         "content": "sha256:100ada1b6d9e264504bbadbbead1e6ed8e77a6413d3a307ff615a2d785226946",
         "locator": {
           "kind": "symbol",
@@ -37,7 +88,7 @@
     },
     {
       "anchor": {
-        "blob": "bc59d56291c845cc5c122fac9c2b06bde3b1b1a9",
+        "blob": "41911077c6f409a4cc5ab79aedb34afab5a94b47",
         "content": "sha256:418793da544c952ec55ebe33f19550f57bc0372c318d60c00953d6fd1feb6274",
         "locator": {
           "kind": "symbol",
@@ -54,7 +105,7 @@
     },
     {
       "anchor": {
-        "blob": "bc59d56291c845cc5c122fac9c2b06bde3b1b1a9",
+        "blob": "41911077c6f409a4cc5ab79aedb34afab5a94b47",
         "content": "sha256:8d0c3bf94324e95540acae43cf2fd358340c350ef3ecab6e551ef17bff2e4005",
         "locator": {
           "kind": "symbol",
@@ -71,7 +122,7 @@
     },
     {
       "anchor": {
-        "blob": "bc59d56291c845cc5c122fac9c2b06bde3b1b1a9",
+        "blob": "41911077c6f409a4cc5ab79aedb34afab5a94b47",
         "content": "sha256:1050ca1e6849392012f00d239c87cbfc7ec129533a33a07eee433142218f4a86",
         "locator": {
           "kind": "symbol",
@@ -88,7 +139,75 @@
     },
     {
       "anchor": {
-        "blob": "bc59d56291c845cc5c122fac9c2b06bde3b1b1a9",
+        "blob": "41911077c6f409a4cc5ab79aedb34afab5a94b47",
+        "content": "sha256:b79155745f2700e50212da49f59b401406950191f22617ced09a7a4a490b4a2a",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_cold_pairs_stage_table_names_both_build_spans_and_their_overlap"
+        }
+      },
+      "facet": "guarded_by_test",
+      "id": "PRF-JATY9G",
+      "invariant": "INV-1VRJ6K",
+      "origin": {
+        "handoffEntry": "E-stages",
+        "leaf": "261128-LRL-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "41911077c6f409a4cc5ab79aedb34afab5a94b47",
+        "content": "sha256:423d343ba212174f0f5bfa20c90484673cd4174eb5379b58310046a7b06858c2",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_stage_table_leaves_the_review_reply_byte_identical"
+        }
+      },
+      "facet": "The reply models serialize to the same bytes with the table present.",
+      "id": "PRF-PKX7HK",
+      "invariant": "INV-P0XV33",
+      "origin": {
+        "handoffEntry": "E-lrlr03-5",
+        "leaf": "261128-LRL-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "41911077c6f409a4cc5ab79aedb34afab5a94b47",
+        "content": "sha256:8c188d000ba1ce3f15f7e8b1a940b35d3d80eeeb18be139806a6fb0d8b98f1b8",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_half_cold_pairs_stage_table_reports_one_hit_and_one_span"
+        }
+      },
+      "facet": "guarded_by_test",
+      "id": "PRF-PZ8A9B",
+      "invariant": "INV-1VRJ6K",
+      "origin": {
+        "handoffEntry": "E-stages",
+        "leaf": "261128-LRL-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "41911077c6f409a4cc5ab79aedb34afab5a94b47",
+        "content": "sha256:423d343ba212174f0f5bfa20c90484673cd4174eb5379b58310046a7b06858c2",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_stage_table_leaves_the_review_reply_byte_identical"
+        }
+      },
+      "facet": "guarded_by_test",
+      "id": "PRF-QPW87F",
+      "invariant": "INV-1VRJ6K",
+      "origin": {
+        "handoffEntry": "E-stages",
+        "leaf": "261128-LRL-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "41911077c6f409a4cc5ab79aedb34afab5a94b47",
         "content": "sha256:bd770fc80dae0352dc06a70f5e74264597a8c02c24da85a251cc4d7e0e53bcf3",
         "locator": {
           "kind": "symbol",
@@ -105,7 +224,24 @@
     },
     {
       "anchor": {
-        "blob": "bc59d56291c845cc5c122fac9c2b06bde3b1b1a9",
+        "blob": "41911077c6f409a4cc5ab79aedb34afab5a94b47",
+        "content": "sha256:29e7b9c1072c09bdcf6086195143fea103769acd5f135f01246cab008bc33615",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_held_side_build_still_answers_and_reports_its_span"
+        }
+      },
+      "facet": "guarded_by_test",
+      "id": "PRF-WT7ZTH",
+      "invariant": "INV-1VRJ6K",
+      "origin": {
+        "handoffEntry": "E-stages",
+        "leaf": "261128-LRL-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "41911077c6f409a4cc5ab79aedb34afab5a94b47",
         "content": "sha256:79582a1947c85408de626e1c5eaa801a3e1a75433e409af9ee3f6185e5d25bdb",
         "locator": {
           "kind": "symbol",
@@ -122,7 +258,7 @@
     },
     {
       "anchor": {
-        "blob": "bc59d56291c845cc5c122fac9c2b06bde3b1b1a9",
+        "blob": "41911077c6f409a4cc5ab79aedb34afab5a94b47",
         "content": "sha256:79582a1947c85408de626e1c5eaa801a3e1a75433e409af9ee3f6185e5d25bdb",
         "locator": {
           "kind": "symbol",
@@ -138,19 +274,39 @@
       }
     }
   ],
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "41911077c6f409a4cc5ab79aedb34afab5a94b47",
+        "content": "sha256:2a2a2ea157bd95d4f5e8712739c284537d108a0fb97ac53bf9a7f94b5a95e8b0",
+        "locator": {
+          "end": 729,
+          "kind": "line_range",
+          "start": 729
+        }
+      },
+      "id": "RLZ-1YAH2T",
+      "invariant": "INV-P0XV33",
+      "origin": {
+        "handoffEntry": "E-lrlr03-5",
+        "leaf": "261128-LRL-L3"
+      },
+      "rationale": "The frozen pair's reply equality case compares the composed review reply bytes with the table enabled, which is where the no-field claim is actually proved.",
+      "role": "enforcement"
+    }
+  ],
   "references": {
     "38": {
       "note": "Four-tree records/pins, first-read effects and repeated no-write state remain declared.",
       "targets": [
         {
           "anchor": {
-            "blob": "bc59d56291c845cc5c122fac9c2b06bde3b1b1a9",
+            "blob": "41911077c6f409a4cc5ab79aedb34afab5a94b47",
             "content": "sha256:78a9c646105005cfb9892246faf5d806ec243646f67189737566ede35b1a5d69",
             "locator": {
-              "end": 260,
+              "end": 264,
               "kind": "line_range",
-              "start": 142
+              "start": 146
             }
           },
           "kind": "test"
@@ -162,12 +318,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bc59d56291c845cc5c122fac9c2b06bde3b1b1a9",
+            "blob": "41911077c6f409a4cc5ab79aedb34afab5a94b47",
             "content": "sha256:af115692d79aaa0dd6ae7c6837b5a5038b1eda88c399afaae03a83e82c2fb111",
             "locator": {
-              "end": 382,
+              "end": 386,
               "kind": "line_range",
-              "start": 266
+              "start": 270
             }
           },
           "kind": "test"
@@ -179,12 +335,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bc59d56291c845cc5c122fac9c2b06bde3b1b1a9",
+            "blob": "41911077c6f409a4cc5ab79aedb34afab5a94b47",
             "content": "sha256:fb84d683353460a2ddccc836bab92da2361f100ccdc7fb8a05bce740ba57fd2e",
             "locator": {
-              "end": 523,
+              "end": 527,
               "kind": "line_range",
-              "start": 398
+              "start": 402
             }
           },
           "kind": "test"
@@ -196,12 +352,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bc59d56291c845cc5c122fac9c2b06bde3b1b1a9",
+            "blob": "41911077c6f409a4cc5ab79aedb34afab5a94b47",
             "content": "sha256:ec3af163e7fafd38cfa42b7b5a1d6b42f867ef5ccc3e19eb74aa36584035a3cf",
             "locator": {
-              "end": 797,
+              "end": 951,
               "kind": "line_range",
-              "start": 604
+              "start": 758
             }
           },
           "kind": "test"
@@ -213,12 +369,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bc59d56291c845cc5c122fac9c2b06bde3b1b1a9",
+            "blob": "41911077c6f409a4cc5ab79aedb34afab5a94b47",
             "content": "sha256:3b8dd08bc3b43392b39314adb98dc44320507c15923351edcafed23bcfa3562c",
             "locator": {
-              "end": 946,
+              "end": 1100,
               "kind": "line_range",
-              "start": 803
+              "start": 957
             }
           },
           "kind": "test"
@@ -230,12 +386,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bc59d56291c845cc5c122fac9c2b06bde3b1b1a9",
+            "blob": "41911077c6f409a4cc5ab79aedb34afab5a94b47",
             "content": "sha256:b73d806ffb4522cb632238f4354a0d3e82a4c50c2ac1e716e5d08d7ebc3cc874",
             "locator": {
-              "end": 1044,
+              "end": 1198,
               "kind": "line_range",
-              "start": 952
+              "start": 1106
             }
           },
           "kind": "test"
@@ -247,12 +403,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bc59d56291c845cc5c122fac9c2b06bde3b1b1a9",
+            "blob": "41911077c6f409a4cc5ab79aedb34afab5a94b47",
             "content": "sha256:418793da544c952ec55ebe33f19550f57bc0372c318d60c00953d6fd1feb6274",
             "locator": {
-              "end": 1095,
+              "end": 1249,
               "kind": "line_range",
-              "start": 1047
+              "start": 1201
             }
           },
           "kind": "test"
@@ -264,12 +420,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bc59d56291c845cc5c122fac9c2b06bde3b1b1a9",
+            "blob": "41911077c6f409a4cc5ab79aedb34afab5a94b47",
             "content": "sha256:e972df627731888ffd27dc3e702c6952279cff12db0935083277a343ad3f89fd",
             "locator": {
-              "end": 1164,
+              "end": 1318,
               "kind": "line_range",
-              "start": 1098
+              "start": 1252
             }
           },
           "kind": "test"
@@ -281,12 +437,92 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bc59d56291c845cc5c122fac9c2b06bde3b1b1a9",
+            "blob": "41911077c6f409a4cc5ab79aedb34afab5a94b47",
             "content": "sha256:41eb3170cf75016d1489bb4097fb4941e6351e00f83b7b2933818cfbea8a17d8",
             "locator": {
-              "end": 1282,
+              "end": 1436,
               "kind": "line_range",
-              "start": 1167
+              "start": 1321
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "47": {
+      "note": "A cold pair's table names both child spans, their offsets and the four tree ids.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "41911077c6f409a4cc5ab79aedb34afab5a94b47",
+            "content": "sha256:b79155745f2700e50212da49f59b401406950191f22617ced09a7a4a490b4a2a",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_cold_pairs_stage_table_names_both_build_spans_and_their_overlap"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "48": {
+      "note": "A warm pair reports hits, no spans and no child.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "41911077c6f409a4cc5ab79aedb34afab5a94b47",
+            "content": "sha256:ecb4a7bef9e252d2deca8eb04896536afa114927c988e944dc142d3811835c14",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_warm_pairs_stage_table_reports_hits_and_no_build_span"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "49": {
+      "note": "A half-cold pair reports one hit and one span, with no overlap to claim.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "41911077c6f409a4cc5ab79aedb34afab5a94b47",
+            "content": "sha256:8c188d000ba1ce3f15f7e8b1a940b35d3d80eeeb18be139806a6fb0d8b98f1b8",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_half_cold_pairs_stage_table_reports_one_hit_and_one_span"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "51": {
+      "note": "The review reply stays byte-identical with the table present.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "41911077c6f409a4cc5ab79aedb34afab5a94b47",
+            "content": "sha256:423d343ba212174f0f5bfa20c90484673cd4174eb5379b58310046a7b06858c2",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_stage_table_leaves_the_review_reply_byte_identical"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "52": {
+      "note": "A held side build still answers and reports its span; the table reports and does not gate.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "41911077c6f409a4cc5ab79aedb34afab5a94b47",
+            "content": "sha256:29e7b9c1072c09bdcf6086195143fea103769acd5f135f01246cab008bc33615",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_held_side_build_still_answers_and_reports_its_span"
             }
           },
           "kind": "test"

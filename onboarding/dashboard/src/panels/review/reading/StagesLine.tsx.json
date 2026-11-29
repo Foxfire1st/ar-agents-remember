@@ -1,0 +1,166 @@
+{
+  "path": "dashboard/src/panels/review/reading/StagesLine.tsx",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "4979ebd37bd9e43135f22c3a1a92c62f609b92d2",
+        "content": "sha256:ee48261ff2064ee6809c811cedaef4c01b555dd526f64ed38642844cc70737dd",
+        "locator": {
+          "kind": "symbol",
+          "name": "StagesLine"
+        }
+      },
+      "id": "RLZ-1G7NAF",
+      "invariant": "INV-1K90VW",
+      "origin": {
+        "handoffEntry": "E-lrlr03-3",
+        "leaf": "261128-LRL-L3"
+      },
+      "rationale": "StagesLine draws the current open's compact table, both side build spans and the total from the endpoint; it is a reading panel and changes none of the review surface around it.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "4979ebd37bd9e43135f22c3a1a92c62f609b92d2",
+        "content": "sha256:ee48261ff2064ee6809c811cedaef4c01b555dd526f64ed38642844cc70737dd",
+        "locator": {
+          "kind": "symbol",
+          "name": "StagesLine"
+        }
+      },
+      "id": "RLZ-50A1A5",
+      "invariant": "INV-1VRJ6K",
+      "origin": {
+        "handoffEntry": "E-stages",
+        "leaf": "261128-LRL-L3"
+      },
+      "rationale": "Reads this page's open table once on click and draws it; sends no opening read.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "4979ebd37bd9e43135f22c3a1a92c62f609b92d2",
+        "content": "sha256:834f3c55345a71670d0a5c6597210239e12e46455e138199186a70b5e8e757f2",
+        "locator": {
+          "kind": "symbol",
+          "name": "overlapWords"
+        }
+      },
+      "id": "RLZ-MGDSPR",
+      "invariant": "INV-1VRJ6K",
+      "origin": {
+        "handoffEntry": "E-stages",
+        "leaf": "261128-LRL-L3"
+      },
+      "rationale": "Names no span, one span, overlap or no overlap honestly for the table.",
+      "role": "presentation"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "The line reads the stage route once for this page's last open and never sends an opening read.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "4979ebd37bd9e43135f22c3a1a92c62f609b92d2",
+            "content": "sha256:ee48261ff2064ee6809c811cedaef4c01b555dd526f64ed38642844cc70737dd",
+            "locator": {
+              "kind": "symbol",
+              "name": "StagesLine"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b7c0a426caf038cf8bf343bf89c17c9da7b0d04e",
+            "content": "sha256:4499567dead63724b9a43fe44f23c8bc73c0b01229a247f8ad859d81b920e045",
+            "locator": {
+              "kind": "symbol",
+              "name": "lastReviewOpen"
+            },
+            "path": "dashboard/src/data/reviewOpen.ts"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "The body draws the total, the closed state, the side cache states and build lines, and the stage rows.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "4979ebd37bd9e43135f22c3a1a92c62f609b92d2",
+            "content": "sha256:83dbdd9247c8aa05a83de44183761d82c19b208be6d0ed13e4eb5dc64555c228",
+            "locator": {
+              "kind": "symbol",
+              "name": "Body"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "4979ebd37bd9e43135f22c3a1a92c62f609b92d2",
+            "content": "sha256:4633aecfe9189fbbbc44f875ab4978c39f522598aa11f583bc34cada40e0361c",
+            "locator": {
+              "kind": "symbol",
+              "name": "Rows"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "No span, one span and two spans each get their own words, so a half-cached open is not called sequential.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "4979ebd37bd9e43135f22c3a1a92c62f609b92d2",
+            "content": "sha256:834f3c55345a71670d0a5c6597210239e12e46455e138199186a70b5e8e757f2",
+            "locator": {
+              "kind": "symbol",
+              "name": "overlapWords"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "The component's table type mirrors the route body, including the optional dropped-row count.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "4979ebd37bd9e43135f22c3a1a92c62f609b92d2",
+            "content": "sha256:d752e378c0604dff5b444af65a74af2fccfce83b87d5b03e716892c6e60f7f00",
+            "locator": {
+              "kind": "symbol",
+              "name": "StageTable"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "The page exposes its last open id and leaf for the line without minting an open.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b7c0a426caf038cf8bf343bf89c17c9da7b0d04e",
+            "content": "sha256:4499567dead63724b9a43fe44f23c8bc73c0b01229a247f8ad859d81b920e045",
+            "locator": {
+              "kind": "symbol",
+              "name": "lastReviewOpen"
+            },
+            "path": "dashboard/src/data/reviewOpen.ts"
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

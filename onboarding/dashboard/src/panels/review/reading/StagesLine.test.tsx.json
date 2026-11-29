@@ -1,0 +1,109 @@
+{
+  "path": "dashboard/src/panels/review/reading/StagesLine.test.tsx",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "cd15fc6e1b3e4ee541e2db1d7b02fa66a6816ed5",
+        "content": "sha256:8733ea8698a1fdb9ae633b1243a744b0d5413930b9a8140bab705e05a9d414e3",
+        "locator": {
+          "kind": "symbol",
+          "name": "reads the open's table once and draws its spans, cache states and stages"
+        }
+      },
+      "facet": "The dashboard line reads the route once for the page's open and draws it.",
+      "id": "PRF-51H62E",
+      "invariant": "INV-1K90VW",
+      "origin": {
+        "handoffEntry": "E-lrlr03-3",
+        "leaf": "261128-LRL-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "cd15fc6e1b3e4ee541e2db1d7b02fa66a6816ed5",
+        "content": "sha256:7bec37e2bfe6f2081cc36f8cba814ec6b52da3b3b03c70e18fb967140f2c8d18",
+        "locator": {
+          "kind": "symbol",
+          "name": "names a half-cached open as one side build and keeps the hit side spanless"
+        }
+      },
+      "facet": "guarded_by_test",
+      "id": "PRF-985BB8",
+      "invariant": "INV-1VRJ6K",
+      "origin": {
+        "handoffEntry": "E-stages",
+        "leaf": "261128-LRL-L3"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "cd15fc6e1b3e4ee541e2db1d7b02fa66a6816ed5",
+        "content": "sha256:8733ea8698a1fdb9ae633b1243a744b0d5413930b9a8140bab705e05a9d414e3",
+        "locator": {
+          "kind": "symbol",
+          "name": "reads the open's table once and draws its spans, cache states and stages"
+        }
+      },
+      "facet": "guarded_by_test",
+      "id": "PRF-Q6GVWA",
+      "invariant": "INV-1VRJ6K",
+      "origin": {
+        "handoffEntry": "E-stages",
+        "leaf": "261128-LRL-L3"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "The mounted cases cover the single read for the page's open, both side cache states and build spans, the absent page, and a named read failure.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "cd15fc6e1b3e4ee541e2db1d7b02fa66a6816ed5",
+            "content": "sha256:566c5d76c5772eb89b4ca39bc121cfde96c2c899ec6ae76345afbb94f3923f5f",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "The half-cached case names one side build and keeps the hit side spanless.\n\nAnchor: `half-cached`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "cd15fc6e1b3e4ee541e2db1d7b02fa66a6816ed5",
+            "content": "sha256:7bec37e2bfe6f2081cc36f8cba814ec6b52da3b3b03c70e18fb967140f2c8d18",
+            "locator": {
+              "end": 88,
+              "kind": "line_range",
+              "start": 61
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "The absent-page case requires no request at all.\n\nAnchor: `has not opened`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "cd15fc6e1b3e4ee541e2db1d7b02fa66a6816ed5",
+            "content": "sha256:4bc1f0b2fbc310b184dcbc8893fe4190b5e34fa5f5189cbc3600cd3db4a359d0",
+            "locator": {
+              "end": 97,
+              "kind": "line_range",
+              "start": 90
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

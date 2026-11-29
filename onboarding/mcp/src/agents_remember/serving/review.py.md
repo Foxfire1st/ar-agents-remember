@@ -24,6 +24,10 @@ _port_outcome is shared by review and source-content only: AuthorityError maps t
 
 _json serializes typed results once with model_dump(mode=json, exclude_none=True). None fields are omitted; empty tuples are not omitted by that setting. The transport computes no scope, ordering, measurement, semantic verdict or publication action. Current declarations rather than historical public-name counts own exports.
 
+### The stages route (LRL-R03)
+
+`KNOWLEDGE_REVIEW_STAGES_ROUTE` is `GET /api/review/intent/stages`, registered before the static mount beside the other review routes. `?open=<id>` answers that open's table from the observation's registry; no id lists the recent opens newest first; an id this process no longer keeps is a 404 naming the offending input and the log-line alternative. The read is the registry's, never a review reply: no entries, trees, intent or summary payload carries a stage field, and the route starts no review read or build. The entries and review handlers wrap their own serialization in a `response` stage span, so the table reports the send boundary the transport owns.
+
 ## Invariants And Boundaries
 
 Caller task identities, relative source addresses and retained comparison numbers are inputs to their application owners, not path authority. The page/digest transport admits shapes and never compares or repairs their meaning. Same admitted owner composition does not prove two temporally separate reads cannot drift. There is no assessment-publication route here and no fallback dataset selection.
@@ -37,3 +41,7 @@ Caller task identities, relative source addresses and retained comparison number
 - The catalogue forwards its optional number and refuses negatives after missing-port handling. [29]
 - The negative-number body and one model serializer keep explicit expected/action fields and omit only None. [30]
 - Source-content completeness and transport retain their own refusal rather than substituting a generation. [31]
+
+- The stages route is a read-only GET registered with the other review routes before the static mount, over the registry the open observation keeps. [32]
+- One open, the recent list and an unknown id have their own answers, and the miss names the offending input. [33]
+- The entries and review handlers time their own serialization as the response boundary. [34]

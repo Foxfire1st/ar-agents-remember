@@ -44,3 +44,14 @@ All assertions are declared source, not freshly executed counts, timings, native
 - Code absence versus unreadable and latest history attempts retain distinct owner facts. [45]
 
 - Excerpts/placement cache and proof-only unchanged-path admission retain their finite/read-only contracts. [46]
+
+## 261128-LRL-L3 The Stage Table Beside The Live Pair
+
+Five cases exercise the cold, warm and half-cold stage tables through `_open_sides`: both child spans with their start offsets and overlap; warm hits with no span and no child; one hit and one span; a held side build that still answers and reports its span; and reply byte-equality with the table present. They use the real side build and index cache, and the table adds no reply field.
+
+- A cold pair's table names both child spans, their offsets and the four tree ids. [47]
+- A warm pair reports hits, no spans and no child. [48]
+- A half-cold pair reports one hit and one span, with no overlap to claim. [49]
+- The review reply stays byte-identical with the table present. [51]
+
+- A held side build still answers and reports its span; the table reports and does not gate. [52]

@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "d35efbe2f746a2455624c834e9fc56d8b8229750",
-    "commit": "22bbb3620d00ff4c820d7b89ea1709c4fa2030bb",
+    "codeTree": "7b1d33e1125524745c69d2507e2cb949237fac31",
+    "commit": "1ef1da4baddc229a2bb80dd02a86e19a4abe7059",
     "role": "curator",
-    "statement": "Audited docs/design/python-evidence-system.md against DEP-R05a@v1 candidate d35efbe2f746: adding test_wave1a_tool_inspections.py to unit-regression and evidence-lifecycle.toml preserves all documented lane and catalog rules.",
-    "task": "261125-DEP-L5",
+    "statement": "Re-read docs/design/python-evidence-system.md at LRL-R03@v1; the new module's registration in unit-regression and its two consumer lines leave the documented lane and catalog rules accurate.",
+    "task": "261128_intent-review-load-latency",
     "uncommitted": true
   },
   "document": "docs/design/python-evidence-system.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 36,
+  "revision": 37,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -66,12 +66,12 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "1dae4f3b3a474a300ab7acdccc2332a43fcb49b9",
+      "blob": "648f6602bcdc257fe64e101bceaa191a03cac2bb",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
     {
-      "blob": "6c1c5738a22e83a22c207c5ddd783ab62ae96e8b",
+      "blob": "ec010535ecb0cc4f10694a1905a99062f2a9452f",
       "kind": "file",
       "path": "mcp/tests/evidence-lifecycle.toml"
     },
@@ -107,14 +107,17 @@
     }
   ],
   "writer": {
-    "at": "2026-11-28T13:45:45+01:00",
+    "at": "2026-11-29T03:29:42+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261125-DEP-L5",
-    "model": "gemini-4-neon-high",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261128-LRL-L3",
+    "model": "deepseek:deepseek-flash",
     "role": "curator",
-    "seat": "1345d655-dba6-5cae-8bd2-12bc88257e85",
-    "task": "261125-DEP"
+    "seat": "a9a7e954-fe08-5d7a-adb5-38f2cfa321a8",
+    "task": "261128-LRL",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
   }
 }

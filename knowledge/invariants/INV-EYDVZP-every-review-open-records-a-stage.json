@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "The clause spans the named constructs across the serving, application and dashboard paths, and its named cases exercise it at the passed tree."
+  },
+  "applicability": "Every open of the Intent review page served by the dashboard.",
+  "conditions": [
+    "A row carries the stage, the read path, its start offset from the table start and its duration.",
+    "The table carries the open's task and leaf, the code and memory tree ids, each side's cache state, the build spans and the total.",
+    "The open is keyed by the existing per-open id."
+  ],
+  "exclusions": [
+    "A read outside /api/review/ and a read of the stages route itself record no table.",
+    "Any persisted per-open history."
+  ],
+  "id": "INV-EYDVZP",
+  "origin": {
+    "handoff": {
+      "path": "L3-clauses"
+    },
+    "handoffEntry": "E-lrlr03-1",
+    "leaf": "261128-LRL-L3",
+    "task": "261128-LRL"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Every review open records a stage table keyed by its existing per-open id, carrying the task and leaf, the code and memory tree ids, each side's cache state, and monotonic durations from request acceptance through response sent, with each side build's start offset and seconds.",
+  "supersedes": [],
+  "title": "Every review open records one stage table",
+  "writer": {
+    "at": "2026-11-29T06:30:45+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261128-LRL-L3",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "a9a7e954-fe08-5d7a-adb5-38f2cfa321a8",
+    "task": "261128-LRL",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}
