@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "486a5d127ecdca76027e1a48037d94213fa843c2",
+        "blob": "c00918476e6a8d0e61b2d23020bba8fc3e5a94ca",
         "content": "sha256:3d3df7401ac9bcbcc160832efc4ea998a7ad9f11be7d821153a0c85791793a77",
         "locator": {
           "kind": "symbol",
@@ -20,8 +20,8 @@
     },
     {
       "anchor": {
-        "blob": "486a5d127ecdca76027e1a48037d94213fa843c2",
-        "content": "sha256:13e0a880b896a7a3dbee56c5a027b4ec2eaee3273824bb62c8553cd44c04131e",
+        "blob": "c00918476e6a8d0e61b2d23020bba8fc3e5a94ca",
+        "content": "sha256:35d9a5fba7c273a6ec3d32203fe5166cf66659a0d5f78d435e0db5fc369501d8",
         "locator": {
           "kind": "symbol",
           "name": "test_a_second_spawn_failure_stops_the_first_child"
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "486a5d127ecdca76027e1a48037d94213fa843c2",
+        "blob": "c00918476e6a8d0e61b2d23020bba8fc3e5a94ca",
         "content": "sha256:4d90bb60872633f506561c909c5c49a794f7b94c15503c04c88c9572e6341067",
         "locator": {
           "kind": "symbol",
@@ -54,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "486a5d127ecdca76027e1a48037d94213fa843c2",
+        "blob": "c00918476e6a8d0e61b2d23020bba8fc3e5a94ca",
         "content": "sha256:61f7edd5df29816d5d9d0210a3c7bf8f4ff2468f3425af47183c9a2bc3bb4d1e",
         "locator": {
           "kind": "symbol",
@@ -71,8 +71,25 @@
     },
     {
       "anchor": {
-        "blob": "486a5d127ecdca76027e1a48037d94213fa843c2",
-        "content": "sha256:cf8c847a31586a62f265154b0e731e04e24d27bc3db2da0e26c4340adfbb7a70",
+        "blob": "c00918476e6a8d0e61b2d23020bba8fc3e5a94ca",
+        "content": "sha256:af46780ca99c883a6fd6e6021e556c1401439f58200dd5bc7c5849e15c5c2eaa",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_child_is_told_the_masters_repository_and_document"
+        }
+      },
+      "facet": "The child command carries the claim's repository, name, document and state.",
+      "id": "PRF-CYZ0Y9",
+      "invariant": "INV-TPVGD9",
+      "origin": {
+        "handoffEntry": "LRL-R04/review-claim",
+        "leaf": "261128-LRL-L4"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c00918476e6a8d0e61b2d23020bba8fc3e5a94ca",
+        "content": "sha256:7999f3c586107b26d6414a02f09907bf6d2b406102f484e6962e6d72eb0780fb",
         "locator": {
           "kind": "symbol",
           "name": "test_the_child_refuses_a_build_this_dashboard_does_not_share"
@@ -88,8 +105,8 @@
     },
     {
       "anchor": {
-        "blob": "486a5d127ecdca76027e1a48037d94213fa843c2",
-        "content": "sha256:074b8cf1a2d5a606724d8651e8afaf4c00b0f74a3f4e68b106d3ea77b9585d3b",
+        "blob": "c00918476e6a8d0e61b2d23020bba8fc3e5a94ca",
+        "content": "sha256:93be7b70b39f34f472de6160c688f397698c7d6ae2184d88feda2ccd6ce0253a",
         "locator": {
           "kind": "symbol",
           "name": "test_an_abandoned_pair_stops_every_child"
@@ -111,7 +128,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "486a5d127ecdca76027e1a48037d94213fa843c2",
+            "blob": "c00918476e6a8d0e61b2d23020bba8fc3e5a94ca",
             "content": "sha256:4d90bb60872633f506561c909c5c49a794f7b94c15503c04c88c9572e6341067",
             "locator": {
               "kind": "symbol",
@@ -127,7 +144,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "486a5d127ecdca76027e1a48037d94213fa843c2",
+            "blob": "c00918476e6a8d0e61b2d23020bba8fc3e5a94ca",
             "content": "sha256:3d3df7401ac9bcbcc160832efc4ea998a7ad9f11be7d821153a0c85791793a77",
             "locator": {
               "kind": "symbol",
@@ -143,7 +160,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "486a5d127ecdca76027e1a48037d94213fa843c2",
+            "blob": "c00918476e6a8d0e61b2d23020bba8fc3e5a94ca",
             "content": "sha256:61f7edd5df29816d5d9d0210a3c7bf8f4ff2468f3425af47183c9a2bc3bb4d1e",
             "locator": {
               "kind": "symbol",
@@ -159,8 +176,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "486a5d127ecdca76027e1a48037d94213fa843c2",
-            "content": "sha256:074b8cf1a2d5a606724d8651e8afaf4c00b0f74a3f4e68b106d3ea77b9585d3b",
+            "blob": "c00918476e6a8d0e61b2d23020bba8fc3e5a94ca",
+            "content": "sha256:93be7b70b39f34f472de6160c688f397698c7d6ae2184d88feda2ccd6ce0253a",
             "locator": {
               "kind": "symbol",
               "name": "test_an_abandoned_pair_stops_every_child"
@@ -175,8 +192,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "486a5d127ecdca76027e1a48037d94213fa843c2",
-            "content": "sha256:13e0a880b896a7a3dbee56c5a027b4ec2eaee3273824bb62c8553cd44c04131e",
+            "blob": "c00918476e6a8d0e61b2d23020bba8fc3e5a94ca",
+            "content": "sha256:35d9a5fba7c273a6ec3d32203fe5166cf66659a0d5f78d435e0db5fc369501d8",
             "locator": {
               "kind": "symbol",
               "name": "test_a_second_spawn_failure_stops_the_first_child"
@@ -191,8 +208,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "486a5d127ecdca76027e1a48037d94213fa843c2",
-            "content": "sha256:cf8c847a31586a62f265154b0e731e04e24d27bc3db2da0e26c4340adfbb7a70",
+            "blob": "c00918476e6a8d0e61b2d23020bba8fc3e5a94ca",
+            "content": "sha256:7999f3c586107b26d6414a02f09907bf6d2b406102f484e6962e6d72eb0780fb",
             "locator": {
               "kind": "symbol",
               "name": "test_the_child_refuses_a_build_this_dashboard_does_not_share"

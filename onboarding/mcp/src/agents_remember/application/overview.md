@@ -13,6 +13,8 @@ The current account is the converted-text and native role route after MIK-R74 an
 
 Revision publication uses the shared task lock, physical usage meter and an optional inventory staging decision. The application ports include the comparison-bound inventory reader alongside the frame and evidence readers.
 
+Review opens state the master they serve: `application/review_master_claim.py::master_claim` derives the repository-qualified claim with the master's own document, and the live, drafted, recorded-reopen, delivered-comparison, legacy recorded-range and contract-bound source-realization routes pass it to every cache they construct. That is what makes a cold side build and a warm reuse carry the same `<repo>/<master>` attribution into the cache's working-set budget.
+
 ## Hot Path Summary
 
 Worktree closeout apply and integration execute synchronously through their worktree owners. Worktree status preserves saved closeout and integration rows and reports compact running state only for direct landing.
@@ -303,7 +305,9 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/application/review
 - The roster's member composition calling it once per claim. [2]
 - Per-target resolution and the ordered admission checks. [6]
 - The admission order and the three refusals; since MIK-L31 a proof link admits and the undetermined remedy names the cause. [10]
+
 - The comparison binding and the exact per-half link query. [11]
+
 - Historical canonical-dataset generation account; references and targets retained for custody. Current boundary: with no explicit `generation_id`, a closed leaf's read resolves the delivered default first (`review_committed_leaf.py:156-165`), and a leaf that records no delivery keeps the recorded default; a delivery the enclosure claims and the read cannot establish is answered by the delivered resolution's own refusal, never by that default. [17]
 - **The traversal's own statement of the union, the author-only pairing, the ruling and the unresolved-and-never-denied rule.** [18]
 - Historical successor-line traversal account; references and targets retained for custody. Current boundary: Movement pairs the same recorded relationship identity, without authored successor-line traversal. Unpaired baseline sides remain displayed with the candidate exact-citation search rather than losing the withdrawal half. Historical account: **The whole authored line is read, and the pairing rules: member-wise family pairing, the strict successor form, the withdrawal half.** [19]
@@ -740,7 +744,9 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/application/review
 - **Historical source-bound reference account, not an operative override:** The one recompute entry point L08's triggers call (since MIK-R09 a Git failure is named `git`; the gate recomputes over its exact candidate) and the port adapter. [278]
 - **Historical source-bound reference account, not an operative override:** The declaration read fail-closed. [301]
 - **Historical source-bound reference account, not an operative override:** The review-ref namespace is the task directory name. [321]
+
 - **Historical source-bound reference account, not an operative override:** Reopen from tree ids, naming every tree Git can no longer produce. [322]
+
 - **Historical source-bound reference account, not an operative override:** The live pair dispatches a converted leaf to trees. [325]
 - **Historical source-bound reference account, not an operative override:** The leaf route settles uncovered items and keeps needed rows. [330]
 
@@ -841,7 +847,9 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/application/review
 - The quality controller and worktree adapter bind an independent admitted landing base with bounded landing observations; scoped-reader roots separately derive from canonical leaf/enclosure admission. [498]
 - **Historical source-bound reference account, not an operative override:** **The pre-publication recheck (for a tree comparison, the memory candidate is recaptured first, MIK-R25) and the refusal that carries both identities, with the one recapture action.** [234]
 
+
 - **Historical source-bound reference account, not an operative override:** Capture, pin and record a live leaf's four trees; none for an unconverted leaf. [320]
+
 
 
 - Where an entry lands, and its bounded excerpt. [340]

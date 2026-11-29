@@ -1,0 +1,53 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "The claim's sidecar, the recording on a hit and a build, and the report's per-master counting sit in attribution.py and cache.py, and the shared-tree and bounded-sidecar cases exercise the accounting."
+  },
+  "applicability": "Each knowledge-index file a review open builds or reuses in the shared cache.",
+  "conditions": [
+    "A reuse records the serving master as it touches the usage marker, and a build records it after the rename.",
+    "A tree two masters read counts once in the total and once in each master's usage.",
+    "A master is identified by its repository and sprint name, so same-named masters of two repositories stay distinct.",
+    "The sidecar keeps at most sixteen claims, so a file shared by more masters forgets its stalest claims."
+  ],
+  "exclusions": [
+    "A cache opened for no task context: it records nothing, and its files are reported unattributed and reclaimed first.",
+    "The index content, its key and its reuse decision, which attribution never changes."
+  ],
+  "id": "INV-EE0CH3",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_knowledge_index_access_time.py::test_a_shared_tree_counts_once_in_the_total_and_for_both_masters",
+        "mcp/tests/test_knowledge_index_access_time.py::test_a_shared_files_attribution_stays_bounded",
+        "mcp/tests/test_review_git_trees.py::test_a_live_review_is_four_trees_with_its_uncommitted_candidates_pinned_and_reused"
+      ],
+      "path": "261128-LRL-L4-curator-handoff-a"
+    },
+    "handoffEntry": "LRL-R04/attribution",
+    "leaf": "261128-LRL-L4",
+    "task": "261128-LRL"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Every index a review open serves records the master that open serves, identified by repository and sprint name, in a bounded sidecar on both a reuse and a build, so a tree two masters read counts once in the total and once in each master's usage.",
+  "supersedes": [],
+  "title": "Each cached index records the masters it serves",
+  "writer": {
+    "at": "2026-11-29T15:58:50+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261128-LRL-L4",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "0e3efc60-253b-555d-9ae5-4de3b4b4aadf",
+    "task": "261128-LRL",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

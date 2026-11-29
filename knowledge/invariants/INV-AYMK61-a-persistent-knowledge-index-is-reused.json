@@ -11,7 +11,7 @@
     "A change to the index format or the record-model revision starts a new namespace and rebuilds; an incompatible or foreign file is never served.",
     "The loaded serving build's source digest is written in the index metadata when the process knows it and reported with the cache entry; a hit reports the reading build's digest while the file keeps the writing build's row.",
     "A process with no loaded build identity uses a fresh private namespace, reuses no other file and writes no digest row.",
-    "Eviction by age and size covers every SQLite file in the cache directory, including files under the old tree-key and serving-digest names."
+    "Eviction by age and budget covers every SQLite file in the cache directory, including files under the old tree-key and serving-digest names."
   ],
   "exclusions": [
     "Reusing or migrating an index file named by the memory-tree key alone or by a serving digest; the first open rebuilds once.",
@@ -31,20 +31,20 @@
     "leaf": "261112-BUG-L9",
     "task": "261112-BUG"
   },
-  "revision": 2,
+  "revision": 3,
   "schema": "ar-invariant/v1",
   "statement": "A persistent knowledge index is reused only for the same memory-tree key, index format and record-model revision; the loaded serving build's source digest is recorded in the index and reported as metadata, never part of the identity, and an unknown loaded identity keeps an unshared private file under one eviction.",
   "supersedes": [],
   "title": "Index reuse is keyed by the index format and record-model revision",
   "writer": {
-    "at": "2026-11-29T13:04:51+01:00",
+    "at": "2026-11-29T15:58:50+01:00",
     "by": "agent",
     "effort": "unknown",
     "harness": "hermes",
-    "leaf": "261128-LRL-L2",
+    "leaf": "261128-LRL-L4",
     "model": "deepseek:deepseek-flash",
     "role": "curator",
-    "seat": "7d44fda4-1475-53b4-8529-f8d9e5e3ac2e",
+    "seat": "0e3efc60-253b-555d-9ae5-4de3b4b4aadf",
     "task": "261128-LRL",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"

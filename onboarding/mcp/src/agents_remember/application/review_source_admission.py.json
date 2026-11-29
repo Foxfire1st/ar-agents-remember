@@ -278,12 +278,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "99e9e9f98e1c1846f7cef4f266a5fd774b0398a5",
+            "blob": "a7b005dc894cb049aaf1a77698de94f5b5175cdd",
             "content": "sha256:da43045d0b1e72acc74de3ca0150969c73f024f32310b27a3b7e5053f638b369",
             "locator": {
-              "end": 1436,
+              "end": 1449,
               "kind": "line_range",
-              "start": 1371
+              "start": 1384
             },
             "path": "mcp/tests/test_review_git_trees.py"
           },
@@ -473,18 +473,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bc638f5e47c02721604a66086ebc28876ec93f4c",
-            "content": "sha256:1d48a327261da8e5b431d2148745fd5f228e87171e9b8e12a8113c31c32ccb4d",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/application/review_source_realization_link.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "bc638f5e47c02721604a66086ebc28876ec93f4c",
+            "blob": "1c6b2aea36d81888824f513266b55fc0ebee9438",
             "content": "sha256:e38536d621ff2f1518f2d862f59e980f3b720a7be1752b531ee2256e6186b1e1",
             "locator": {
               "kind": "symbol",
@@ -496,11 +485,22 @@
         },
         {
           "anchor": {
-            "blob": "bc638f5e47c02721604a66086ebc28876ec93f4c",
+            "blob": "1c6b2aea36d81888824f513266b55fc0ebee9438",
             "content": "sha256:7ca3162b210e28ae0b41ff020882d0b9ec231cc4ff6de3e8094ac12962e5256b",
             "locator": {
               "kind": "symbol",
               "name": "recorded_realization_link"
+            },
+            "path": "mcp/src/agents_remember/application/review_source_realization_link.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "1c6b2aea36d81888824f513266b55fc0ebee9438",
+            "content": "sha256:9b02c20225a6a379b78e7dff253c20659c8299f4e8e406952bfc48991cfe3a2e",
+            "locator": {
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/application/review_source_realization_link.py"
           },
