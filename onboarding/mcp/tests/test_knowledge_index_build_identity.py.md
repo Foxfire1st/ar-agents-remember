@@ -18,7 +18,7 @@ The concurrency cases check eight readers sharing one build with the real lock, 
 
 ## Relationships
 
-These tests exercise `KnowledgeIndexCache`, the process serving-build identity and actual indexed read APIs. Usage-marker preservation and age/size policy have separate tests in `test_knowledge_index_access_time.py`.
+These tests exercise `KnowledgeIndexCache`, the process serving-build identity and actual indexed read APIs. Usage-marker preservation, the age pass and the budget policy have separate tests in `test_knowledge_index_access_time.py`.
 
 Concurrent index tests use the shared hang guard around worker joins, events and build results. The in-process thread success and failure cases check that the `_builds` dictionary and `_active_temps` set have no entries for the fixture cache directory after the threads finish.
 
@@ -29,7 +29,9 @@ Concurrent index tests use the shared hang guard around worker joins, events and
 - The serving digest is recorded in the file and reported with the cache entry, never in its name. [3]
 - Tree-key-only and serving-digest names are never read and are evictable. [4]
 
+
 - Unknown builds use private files for knowledge reads, and shared eviction removes their SQLite files while leaving the existing directory lock in place. [5]
+
 
 ## The Cache State The Build Recorded
 

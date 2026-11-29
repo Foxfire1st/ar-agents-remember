@@ -12,7 +12,7 @@
     "A live, reused or indeterminate PID leaves the file in place."
   ],
   "exclusions": [
-    "Ordinary age and size eviction of SQLite files.",
+    "Ordinary age and budget eviction of SQLite files.",
     "The builder’s own cleanup.",
     "Unrecognized temporary names."
   ],
@@ -28,27 +28,23 @@
     "leaf": "261112-BUG-L23",
     "task": "261112-BUG"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
   "statement": "Eviction prunes recognized build temporary files only when their owners are known to be gone.",
   "supersedes": [],
+  "title": "Build temporary files are pruned only when their builder is gone",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
+    "at": "2026-11-29T15:58:50+01:00",
+    "by": "agent",
     "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "261112-BUG-L23",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "261112-BUG",
+    "harness": "hermes",
+    "leaf": "261128-LRL-L4",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "0e3efc60-253b-555d-9ae5-4de3b4b4aadf",
+    "task": "261128-LRL",
     "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
+      "effort": "the launch receipt does not hold the effort"
     }
   }
 }

@@ -1,25 +1,25 @@
 {
   "confirmed": {
-    "codeTree": "8efc8e125fc4755bcec1ff982e615aafd9ef13ec",
-    "commit": "a29075b20eede7fe985f6830727e8d62ad3153aa",
+    "codeTree": "afed5a3de5f367f8bc211fb6e00fc5dc67923e11",
+    "commit": "3d1a0cfd420b239d71477f971b2b87875bb9afde",
     "role": "curator",
-    "statement": "Re-read docs/features.md at LRL-R02@v1: its knowledge-index paragraph now describes reuse across code changes, the format/model namespace, the digest as reported metadata and one eviction over every SQLite name.",
-    "task": "261128-LRL-L2",
+    "statement": "Re-read docs/features.md at LRL-R04: its knowledge-index paragraphs now state the working-set budget, the attribution condition (a review open records the repository-qualified master; an operator or reader open states none, is reported unattributed and is reclaimed first) and age and budget eviction; the rest of the document remains current.",
+    "task": "261128-LRL-L4",
     "uncommitted": true
   },
   "deferrals": [
     {
       "condition": {
         "file": "docs/features.md",
-        "note": "Update the 4,000-token knowledge_read exception ceiling wording at lines 410-411 when this standing doc is next edited for 261112-KNO."
+        "note": "Update the 4,000-token knowledge_read exception ceiling wording at lines 418-419 when this standing doc is next edited for 261112-KNO."
       },
-      "createdAt": "2026-11-29T12:31:09.533274Z",
-      "createdByLeaf": "261128-LRL-L2",
-      "fileBlob": "2e937634fec8435bd6caa71c7f0378b3f8cfe937",
-      "id": "DFR-9E59GQ",
+      "createdAt": "2026-11-29T15:24:16.704778Z",
+      "createdByLeaf": "261128-LRL-L4",
+      "fileBlob": "bdf6971cfca04c1fee967c2969edeb8b22151d99",
+      "id": "DFR-ECK909",
       "owner": "261112-KNO",
-      "passage": "docs/features.md lines 410-411 (4,000-token knowledge_read exception ceiling)",
-      "reason": "Re-deferred onto the L2 candidate blob of docs/features.md: LRL-R02@v1 edited only the knowledge-index paragraph, shifting the pre-existing out-of-scope 4,000-token ceiling passage from lines 409-410 to 410-411 without changing that ceiling claim."
+      "passage": "docs/features.md lines 418-419 (4,000-token knowledge_read exception ceiling)",
+      "reason": "Re-deferred onto the L4 candidate blob of docs/features.md: LRL-R04@v1 edited only the knowledge-index paragraph, shifting the pre-existing out-of-scope 4,000-token ceiling passage from lines 410-411 to 418-419 without changing that ceiling claim."
     }
   ],
   "document": "docs/features.md",
@@ -32,7 +32,7 @@
     "leaf": "260928-MIK-L188",
     "task": "260928-MIK"
   },
-  "revision": 41,
+  "revision": 42,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -198,7 +198,7 @@
       "path": "mcp/src/agents_remember/worktrees/integration/direct_landing/direct_landing_execution.py"
     },
     {
-      "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
+      "blob": "12b67c697c437917bf2e6ccf722a505411243a15",
       "kind": "file",
       "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
     },
@@ -293,8 +293,8 @@
     },
     {
       "anchor": {
-        "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
-        "content": "sha256:ebbefa18e4e6bb0a5d5bc0264b95dd1e55b6c07b1e677c598fbe5695578e92ee",
+        "blob": "12b67c697c437917bf2e6ccf722a505411243a15",
+        "content": "sha256:7de440467aa7b889eddd10d1cf3906be8c1d56f053023995df48ae9682b44f4a",
         "locator": {
           "kind": "symbol",
           "name": "KnowledgeIndexCache"
@@ -315,14 +315,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-29T13:31:01+01:00",
+    "at": "2026-11-29T16:24:14+01:00",
     "by": "agent",
     "effort": "unknown",
     "harness": "hermes",
-    "leaf": "261128-LRL-L2",
+    "leaf": "261128-LRL-L4",
     "model": "deepseek:deepseek-flash",
     "role": "curator",
-    "seat": "7d44fda4-1475-53b4-8529-f8d9e5e3ac2e",
+    "seat": "0e3efc60-253b-555d-9ae5-4de3b4b4aadf",
     "task": "261128-LRL",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"

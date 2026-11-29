@@ -1,0 +1,51 @@
+{
+  "admission": {
+    "criteria": [
+      "prevents_costly_mistake"
+    ],
+    "justification": "A budget that also serialized two destinations' builds or evicted the file a caller was about to open would break concurrent review opens and reads while appearing to satisfy the eviction order; the rule names the behaviors the budget must leave alone."
+  },
+  "applicability": "Every cache the budget change touches: build locks, the directory guard, reuse, the private namespace, the usage marker and the just-built file.",
+  "conditions": [
+    "Each destination keeps its own build lock, and the directory guard covers publication and eviction only.",
+    "Reuse stays keyed by the memory-tree key, index format and record-model revision, and a process without a build identity keeps its private namespace.",
+    "The zero-byte usage marker keeps its behavior, and an unavailable hint never fails a read.",
+    "The file just built or opened is never evicted."
+  ],
+  "exclusions": [
+    "The budget order, the attribution sidecar and the report, which the budget's own rules state."
+  ],
+  "id": "INV-WQF7HK",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_knowledge_index_build_identity.py::test_two_processes_share_one_cold_index",
+        "mcp/tests/test_knowledge_index_build_identity.py::test_eight_cold_callers_share_one_build",
+        "mcp/tests/test_knowledge_index.py::test_the_cache_is_never_placed_inside_a_git_working_tree"
+      ],
+      "path": "261128-LRL-L4-curator-handoff-a"
+    },
+    "handoffEntry": "LRL-R04/preserved-behavior",
+    "leaf": "261128-LRL-L4",
+    "task": "261128-LRL"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The per-destination build locks, the eviction directory guard, reuse by memory-tree key and the no-digest private namespace are unchanged, the zero-byte usage marker keeps its behavior, and the file just built or opened is never evicted.",
+  "supersedes": [],
+  "title": "The budget leaves the cache's locks, reuse and markers unchanged",
+  "writer": {
+    "at": "2026-11-29T15:58:50+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261128-LRL-L4",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "0e3efc60-253b-555d-9ae5-4de3b4b4aadf",
+    "task": "261128-LRL",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

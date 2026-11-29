@@ -117,7 +117,9 @@ No configured domain documentation could be checked.
 
 - Exact-string inventory match and the bounded offending input. [8]
 
+
 - **The link owner this module consumes.** [9]
+
 
 
 - The one caller: the content read hands its inventory here before reading any byte. [10]

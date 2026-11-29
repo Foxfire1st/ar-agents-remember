@@ -1,0 +1,52 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "The triple is held by the budget dataclass, taken by every cache construction and refused through the named error family, and the refusal case exercises each invalid combination."
+  },
+  "applicability": "Every knowledge-index cache the product constructs and the budget it applies to one cache directory.",
+  "conditions": [
+    "The three sizes are configured together as a total, a per-master guarantee and a per-master ceiling.",
+    "A negative size, a guarantee above the ceiling or a ceiling above the total is refused when the budget is built.",
+    "Every cache construction takes the one budget object, so the triple reaches every lookup, report and eviction pass."
+  ],
+  "exclusions": [
+    "The eviction order a valid budget drives, which the eviction rule states.",
+    "A caller that supplies no budget, which keeps the shipped 16/2/4 GiB defaults."
+  ],
+  "id": "INV-AG086Z",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_knowledge_index_access_time.py::test_the_budget_refuses_a_triple_that_cannot_hold_together",
+        "focused run on freeze tree afed5a3de5f367f8bc211fb6e00fc5dc67923e11: 177 passed, 1 inherited failure",
+        "role-reports/worker/fafe9d13-58b0-58e2-aa7f-04097b6f2e80/role-launch/261128-LRL-L4-worker-fafe9d13-58b0-58e2-aa7f-04097b6f2e80-attempt-2.md"
+      ],
+      "path": "261128-LRL-L4-curator-handoff-a"
+    },
+    "handoffEntry": "LRL-R04/configuration",
+    "leaf": "261128-LRL-L4",
+    "task": "261128-LRL"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The knowledge-index cache holds at most 16 GiB in total and gives every active master a 2 GiB guarantee and a 4 GiB ceiling, refusing a negative size, a guarantee above its ceiling and a ceiling above its total.",
+  "supersedes": [],
+  "title": "The cache states its total, guarantee and ceiling as one budget",
+  "writer": {
+    "at": "2026-11-29T15:58:50+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261128-LRL-L4",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "0e3efc60-253b-555d-9ae5-4de3b4b4aadf",
+    "task": "261128-LRL",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

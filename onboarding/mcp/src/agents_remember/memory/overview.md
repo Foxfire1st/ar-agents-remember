@@ -21,7 +21,7 @@ A selected Git tree is read through objects without checkout; working-directory 
 
 The builder parses recorded files, writes `ix_*` relationships and projects the surviving logical tables. Parsing/schema/location/duplicate-ID problems name the offending file and make the index partial; cross-document integrity belongs to the knowledge validator. A complete build is consequently not a substitute for validator acceptance. The query surface carries tree key, converted state, completeness and problems in `Answer` values for its substantive lookups. The UUID-to-text-ID helper returns a plain optional string rather than an `Answer`.
 
-The cache lives outside Git working trees, normally under `<coordination-root>/runtime/knowledge-index`. It recalculates a directory key for each lookup, rejects a cache inside a Git worktree before creating it, rebuilds files whose index format, record-model revision or key does not match, installs a completed temporary index by replacement, and evicts by age and size. A cold build takes that destination's own `.<destination stem>.build.lock` and rechecks reuse under it, so two destinations build at once; a separate `.evict.lock` directory guard orders the rename, the reopened index and pruning and never covers a build. Only a missing lock capability or a 60-second acquisition timeout lets a lookup coordinate process-locally. Defaults are fourteen days and one GiB; the retained current file is excluded from eviction. `INDEX_FORMAT` is `ar-knowledge-index/v8`, with history identity `(path, id)` and derived FTS5 virtual table `ix_fts`. The filename binds the index format, the record-model revision and the tree key; the loaded build's source digest is metadata on the file, never part of its name. A process without a loaded build identity uses a private cache-instance namespace and reuses no persistent dataset. `open_cached_index` reopens the shared namespace's existing index only for a loaded build identity, without touching usage bookkeeping; age and size eviction still cover every SQLite namespace.
+The cache lives outside Git working trees, normally under `<coordination-root>/runtime/knowledge-index`. It recalculates a directory key for each lookup, rejects a cache inside a Git worktree before creating it, rebuilds files whose index format, record-model revision or key does not match, installs a completed temporary index by replacement, and evicts by age and budget. The budget is a 16 GiB total with a 2 GiB guarantee and a 4 GiB ceiling for every active master, and each index records the `<repo>/<master>` claims it serves in a bounded `<index>.masters` sidecar on a hit and on a build; a pass re-derives each master's state from its own document, evicts files only retired or completed masters hold first, then the least recently used files of active masters above their ceiling, then cross-master least recently used, never below an active master's guarantee, and reports a shortfall it cannot fit. A cold build takes that destination's own `.<destination stem>.build.lock` and rechecks reuse under it, so two destinations build at once; a separate `.evict.lock` directory guard orders the rename, the reopened index and pruning and never covers a build. Only a missing lock capability or a 60-second acquisition timeout lets a lookup coordinate process-locally. Defaults are fourteen days and 16/2/4 GiB; the retained current file is excluded from eviction and a report states each master's usage, guarantee and ceiling. `INDEX_FORMAT` is `ar-knowledge-index/v8`, with history identity `(path, id)` and derived FTS5 virtual table `ix_fts`. The filename binds the index format, the record-model revision and the tree key; the loaded build's source digest is metadata on the file, never part of its name. A process without a loaded build identity uses a private cache-instance namespace and reuses no persistent dataset. `open_cached_index` reopens the shared namespace's existing index only for a loaded build identity, without touching usage bookkeeping; age and budget eviction still cover every SQLite namespace.
 
 Readers open existing index datasets through SQLite read-only handles. The store validates the one declared schema, reads identities/revisions, rechecks revision payload seals, and computes logical identity. Recorded-scope selection and paging remain separate operations. Application consumers supply exact selected datasets and source bindings; the index does not promote a record into an obligation or an approval.
 
@@ -378,13 +378,19 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/application/knowle
 - Converted carryover requires matching layouts and exact recovery-leaf authority, writes paired worktree units and leaves curator rows/publication to ordinary closeout. [174]
 
 
+
 - Retained reference account (no fresh execution or acceptance inferred): The package map. [101]
+
+
 - The conversion and index packages describe their module boundaries. [106]
+
 - Carryover admits matching converted roots; unconverted inputs retain central conversion refusal. Planning reads candidate evidence without writing memory. [116]
 - Carryover checks the central cutover refusal for an unconverted input; converted apply requires the exact configured open recovery leaf. [149]
 
 
-- KnowledgeIndexCache selects the format and record-model namespace and uses a private namespace when no loaded build identity is available; files are shared across serving builds and only current-namespace files are reused. [175]
+
+- KnowledgeIndexCache names its shared namespace by the index format and the record-model revision, and uses a private namespace when the loaded build identity is unknown; the loaded build digest is metadata and the known-build gate, never part of the name. [175]
+
 
 - open_cached_index opens the shared namespace only for a loaded build identity and performs no usage bookkeeping; an unknown identity yields no reusable index. [176]
 

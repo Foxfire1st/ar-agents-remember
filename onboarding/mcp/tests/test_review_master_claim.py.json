@@ -1,0 +1,42 @@
+{
+  "path": "mcp/tests/test_review_master_claim.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "fc13c0a9267b341e93e067581c9e725bbf8ec3dc",
+        "content": "sha256:00bbab4ef22cf002d7ab38490d3b5bfec7c52eafb75c39d70eaa507656dd62c2",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_current_re_derives_a_master_that_completed_since_the_claim_was_recorded"
+        }
+      },
+      "facet": "A completed document re-derives its claim to inactive.",
+      "id": "PRF-QAF33T",
+      "invariant": "INV-8YZEEZ",
+      "origin": {
+        "handoffEntry": "LRL-R04/state-current",
+        "leaf": "261128-LRL-L4"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "fc13c0a9267b341e93e067581c9e725bbf8ec3dc",
+        "content": "sha256:460fe698ba9fe3baf3995dd1c65959ba133066792e50137530144caafd40f1b5",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_claim_without_a_document_keeps_its_recorded_state"
+        }
+      },
+      "facet": "A claim without a document keeps the state its writer recorded.",
+      "id": "PRF-WRNG8G",
+      "invariant": "INV-8YZEEZ",
+      "origin": {
+        "handoffEntry": "LRL-R04/state-current",
+        "leaf": "261128-LRL-L4"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {},
+  "schema": "ar-onboarding-file/v1"
+}

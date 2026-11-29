@@ -1,0 +1,62 @@
+{
+  "path": "mcp/src/agents_remember/memory/knowledge_index/attribution.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "4e0c2d62588a6425d99cc97bda2caaf3b4e88813",
+        "content": "sha256:3a2c9d0a9b83d9de5b76ff39d45a72a479bfa581b383db6ffecce468eeee6714",
+        "locator": {
+          "kind": "symbol",
+          "name": "MasterClaim"
+        }
+      },
+      "id": "RLZ-4GSFBB",
+      "invariant": "INV-EE0CH3",
+      "origin": {
+        "handoffEntry": "LRL-R04/attribution",
+        "leaf": "261128-LRL-L4"
+      },
+      "rationale": "The claim is the unit of attribution: it names the master by repository and sprint name through its identity, and records the state its writer knew.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "4e0c2d62588a6425d99cc97bda2caaf3b4e88813",
+        "content": "sha256:d524265eb17f0212bc9988f928578b71623b44407f0340c2a3d051bf822a046d",
+        "locator": {
+          "end": 118,
+          "kind": "line_range",
+          "start": 109
+        }
+      },
+      "id": "RLZ-H1CGQZ",
+      "invariant": "INV-8YZEEZ",
+      "origin": {
+        "handoffEntry": "LRL-R04/state-current",
+        "leaf": "261128-LRL-L4"
+      },
+      "rationale": "The claim's state is re-read from the master document carried in the claim, and an unreadable or absent document returns the master active rather than retired.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "4e0c2d62588a6425d99cc97bda2caaf3b4e88813",
+        "content": "sha256:88e3a4806fa0be9f4815b77032b6a037c8a15a27e27054edcf3eb98e4b7f563a",
+        "locator": {
+          "kind": "symbol",
+          "name": "record"
+        }
+      },
+      "id": "RLZ-MDJ67D",
+      "invariant": "INV-EE0CH3",
+      "origin": {
+        "handoffEntry": "LRL-R04/attribution",
+        "leaf": "261128-LRL-L4"
+      },
+      "rationale": "One call adds the claim to the sidecar beside the index and rewrites it only when the claim changed, so the marker stays small on every hit.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {},
+  "schema": "ar-onboarding-file/v1"
+}

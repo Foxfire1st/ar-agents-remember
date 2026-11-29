@@ -22,7 +22,7 @@ A leaf's enclosure records a delivery: the commit its successful landing produce
 
 ### Opening and recording it
 
-`delivered_comparison` returns the leaf's record whose four trees are exactly this pair, whatever its number, or records the pair through the comparison owner's `_record`; `record=False` answers only what the leaf already holds and writes nothing for a reader. `_exact_record` reuses the oldest exact record, so a delivered pair recorded before the last review record keeps that record and its number. `_opened` reopens the record's trees from its ids.
+`delivered_comparison` returns the leaf's record whose four trees are exactly this pair, whatever its number, or records the pair through the comparison owner's `_record`; `record=False` answers only what the leaf already holds and writes nothing for a reader. `_exact_record` reuses the oldest exact record, so a delivered pair recorded before the last review record keeps that record and its number. `_opened` reopens the record's trees from its ids with the enclosing contract's master claim, so a delivered pair's built sides are attributed to the master that holds the record.
 
 `delivered_default` is the resolution a landed leaf's review opens: it returns `tree_resolution` for the recorded pair, or the source-only legacy review (`_unconverted_delivery`) when the delivered memory holds no converted knowledge, in which case no comparison record is created.
 

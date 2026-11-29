@@ -886,7 +886,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "03ea7fc010dbc327075cb9da7288807b4bb31673",
+            "blob": "877eeb8f0b5f1c59fe557ebbe6001c0eb8c602e4",
             "content": "sha256:1e1d4a8a1df739140262bcdae494d75c416f291d819d093fc188ceabf65bb8e0",
             "locator": {
               "kind": "symbol",
@@ -2360,7 +2360,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "94aeef70ebe94f4b3f4042c781b5461a3352a908",
+            "blob": "6df6e0cf48ee268de5c0430493cbc7140c3cb710",
             "content": "sha256:8d2cdc2c8974142bc9972b5768feccd855dacd33a33b7ed6cc31a21a9fdaf4bd",
             "locator": {
               "kind": "symbol",
@@ -6758,12 +6758,12 @@
       ]
     },
     "87": {
-      "note": "**Retained historical source account — superseded by the current route account:** The command's report and exit statuses.\n\nAnchor: `run`",
+      "note": "**Retained historical source account — superseded by the current route account:** The command's report and exit statuses.",
       "targets": [
         {
           "anchor": {
-            "blob": "9301de04eb843a41b5cc012ba5f9d8771455cf0c",
-            "content": "sha256:c76a9b8817fbd0adfb151897be2116ac4ede2178663c12fb9717f125a5429ee8",
+            "blob": "0b1b8df603c67c119e171343c1a99b158893e166",
+            "content": "sha256:bd36bba591fb309489798b0af230731f56943d3c117b0ada805ebac03fa20838",
             "locator": {
               "kind": "symbol",
               "name": "run"

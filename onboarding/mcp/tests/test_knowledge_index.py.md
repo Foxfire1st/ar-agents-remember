@@ -15,9 +15,9 @@
 - **Sources and key:** a working tree and its Git tree index to the same key and answers; a historical tree is read through objects without a checkout (HEAD and status unchanged); the key equals `HEAD^{tree}` when clean, `git stash create`'s tree when edited, is restored by reverting, is equal for an identical copy, and ignores an ignored `overview.index.json`; capturing writes nothing (index bytes, object set and status unchanged); a plain directory has no key. A path sparse checkout leaves out keeps its committed blob in the capture and is never captured as deleted (rule 5).
 - **Answers:** path lookups, the invariant answer (code, tests, families, links, history), family members and routes with routes answering their families, a family routed at the root route `.` governing both a root-level file and a deep file (MIK-R04, added by leaf 260928-MIK-L04 for review R3-1), incoming links, and history rows by subject and by leaf (the index query moved here from MIK-R07). Two closed files may hold one row ID, and a lookup names both (rule 4).
 - **Freshness and failure:** an edited working tree is never answered from the previous content; a file failing its schema marks the index `partial` and is named; an unconverted tree indexes empty and says so.
-- **Cache:** the tests cover reuse, rebuilding a corrupt file, and recreating the index, usage marker, per-destination `.<destination stem>.build.lock` and `.evict.lock` after deleting the quiescent cache directory. They also check age and size eviction, refusal before creating a cache inside a Git working tree, detection of edits under either Git index flag, and the recorded format, record-model revision and key.
+- **Cache:** the tests cover reuse, rebuilding a corrupt file, and recreating the index, usage marker, per-destination `.<destination stem>.build.lock` and `.evict.lock` after deleting the quiescent cache directory. They also check the age pass and the working-set budget's over-budget removal, refusal before creating a cache inside a Git working tree, detection of edits under either Git index flag, and the recorded format, record-model revision and key.
 - **Command and filter.** The tests expect JSON and exit 0 for a complete index and exit 1 for a
-  partial index, and the report names the namespace and the loaded build's serving digest as metadata. Directory and Git snapshots retain both files of the workflow card under a dot
+  partial index, and the report names the namespace and the loaded build's serving digest as metadata. The command also prints the cache's `budget` block: the 16 GiB total, the 2 GiB guarantee, the 4 GiB ceiling, a zero shortfall, and the file it built as the unattributed share because an operator command serves no task context. Directory and Git snapshots retain both files of the workflow card under a dot
   directory. The Git index resolves the sidecar realization. The index selector excludes route
   caches, census files and Markdown from ingestion.
 - **A rewrite in the second of the index write (L37, INV-656CYW):**
@@ -70,9 +70,13 @@ The cases.
 - A family routed at the root governs every path. [4]
 - Freshness, partial state and an unconverted tree. [5]
 
+
 - Cache, flags and format. [6]
 
+
+
 - The command checks index exit status. Directory and Git snapshots retain the workflow card and sidecar under a dot directory and the index finds its realization. The selector excludes the route cache, census and Markdown. [7]
+
 
 
 - A rewrite in the second of the index write is never answered from the old content. [9]

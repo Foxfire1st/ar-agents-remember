@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "39e7cdcfb065a43f2d6d4d8db287fc2b6227b05f",
+        "blob": "e2050f8f10fb01cb7299d22c5afd73fc40d2c77a",
         "content": "sha256:c131af125622d0bc9309a277c5d9ea628c4f624c09c625e67fb2d3811042e3eb",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "39e7cdcfb065a43f2d6d4d8db287fc2b6227b05f",
+        "blob": "e2050f8f10fb01cb7299d22c5afd73fc40d2c77a",
         "content": "sha256:5bc13191782e0d44b2e94a487c41a3cb4bc64b88ae92978a6ab564e2f8b2a15c",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "39e7cdcfb065a43f2d6d4d8db287fc2b6227b05f",
+        "blob": "e2050f8f10fb01cb7299d22c5afd73fc40d2c77a",
         "content": "sha256:5bc13191782e0d44b2e94a487c41a3cb4bc64b88ae92978a6ab564e2f8b2a15c",
         "locator": {
           "kind": "symbol",
@@ -57,8 +57,8 @@
     },
     {
       "anchor": {
-        "blob": "39e7cdcfb065a43f2d6d4d8db287fc2b6227b05f",
-        "content": "sha256:a98d5ccab576e5f9edd42b9c70ce49cadcd87cf80c4d8af179fad0570c76ad2a",
+        "blob": "e2050f8f10fb01cb7299d22c5afd73fc40d2c77a",
+        "content": "sha256:096b111236beddaa98d70f24abab35f4a644954d387bcf90fa3aaf0d848fc5b0",
         "locator": {
           "kind": "symbol",
           "name": "test_f16_failed_cache_build_keeps_the_owners_reason"
@@ -80,7 +80,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "39e7cdcfb065a43f2d6d4d8db287fc2b6227b05f",
+            "blob": "e2050f8f10fb01cb7299d22c5afd73fc40d2c77a",
             "content": "sha256:c131af125622d0bc9309a277c5d9ea628c4f624c09c625e67fb2d3811042e3eb",
             "locator": {
               "kind": "symbol",
@@ -96,7 +96,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "39e7cdcfb065a43f2d6d4d8db287fc2b6227b05f",
+            "blob": "e2050f8f10fb01cb7299d22c5afd73fc40d2c77a",
             "content": "sha256:5bc13191782e0d44b2e94a487c41a3cb4bc64b88ae92978a6ab564e2f8b2a15c",
             "locator": {
               "kind": "symbol",
