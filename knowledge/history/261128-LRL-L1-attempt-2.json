@@ -1,7 +1,40 @@
 {
   "attempt": 2,
-  "closed": false,
+  "closed": true,
   "leaf": "261128-LRL-L1",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-11-29T01:40:03+01:00",
+      "by": "agent",
+      "effort": "unknown",
+      "harness": "hermes",
+      "leaf": "261128-LRL-L1",
+      "model": "deepseek:deepseek-flash",
+      "role": "curator",
+      "seat": "3632dc29-1ea3-40d8-9bb0-d1a789267105",
+      "task": "261128-LRL",
+      "unknown": {
+        "effort": "the launch receipt does not hold the effort"
+      }
+    },
+    "reviewer": {
+      "at": "2026-11-29T01:40:03+01:00",
+      "by": "agent",
+      "effort": "unknown",
+      "harness": "hermes",
+      "leaf": "261128-LRL-L1",
+      "model": "deepseek:deepseek-flash",
+      "role": "reviewer",
+      "seat": "731d4c9c-29a4-4ea7-9de8-b625d9f51609",
+      "task": "261128-LRL",
+      "unknown": {
+        "effort": "the launch receipt does not hold the effort"
+      }
+    },
+    "round": 3,
+    "tree": "b0d3fe6efcbbaa875f4a1b7664138caf2eb3758d",
+    "verdictRef": "notes/reports/reviewer/731d4c9c-29a4-4ea7-9de8-b625d9f51609/role-launch/261128-LRL-L1-memory-verdict.md"
+  },
   "rows": [
     {
       "deferralIds": [
