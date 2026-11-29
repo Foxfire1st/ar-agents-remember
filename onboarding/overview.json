@@ -1123,7 +1123,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4ca27cb70382e40f54fc6f1f7f1c37d509d03071",
+            "blob": "f34e6bf50e2d68a128097847ed5398c61c38b814",
             "content": "sha256:38fcf23399a457059ce530487704ab54c6b75ad4e6a64f9292cab3b5d06044f0",
             "locator": {
               "end": 7,
@@ -1136,7 +1136,7 @@
         },
         {
           "anchor": {
-            "blob": "4ca27cb70382e40f54fc6f1f7f1c37d509d03071",
+            "blob": "f34e6bf50e2d68a128097847ed5398c61c38b814",
             "content": "sha256:7e0d4a7ce83abb92f09361ec3077843d5df7a5f1062cddcfa014626781e3d002",
             "locator": {
               "end": 55,
@@ -1149,7 +1149,7 @@
         },
         {
           "anchor": {
-            "blob": "4b1a3301286cb9514f0070cbef4894712ff74b91",
+            "blob": "556f57c2a12c218c8ff5cfde5edf3a74b60eed4d",
             "content": "sha256:3e7fc81bee54eda3eeb3f4544fbec64fb6147eca1c21dbba8569b281d6313755",
             "locator": {
               "end": 38,
@@ -1163,16 +1163,15 @@
       ]
     },
     "279": {
-      "note": "Retained reference account (no fresh execution or acceptance inferred): The staged-quality helper refuses non-linked checkouts and unresolved conflicts, resets and stages the whole task worktree, and checks a supplied candidate tree before and after staging and after any configured hook. Its gate invokes targeted Dagger quality and checks published evidence against that supplied candidate. Ordinary transaction-only closeout does not import this helper. Anchor: `prepare_staged_code`, `gate_staged_code`",
+      "note": "Retained reference account (no fresh execution or acceptance inferred): The staged-quality helper refuses non-linked checkouts and unresolved conflicts, resets and stages the whole task worktree, and checks a supplied candidate tree before and after staging and after any configured hook. Its gate invokes targeted Dagger quality and checks published evidence against that supplied candidate. Ordinary transaction-only closeout does not import this helper.",
       "targets": [
         {
           "anchor": {
             "blob": "18634fac33fb932b08876aab377c40c076e39b72",
-            "content": "sha256:cf80def882b4a325b9ca17fd0279ae678e03cb55633b7eb1854b91e87350d896",
+            "content": "sha256:9e444b5766680f6fd5f95f66dc6ba8553de7109a84a8a492a0497b7f6476e7f7",
             "locator": {
-              "end": 56,
-              "kind": "line_range",
-              "start": 25
+              "kind": "symbol",
+              "name": "prepare_staged_code"
             },
             "path": "mcp/src/agents_remember/worktrees/queue/closeout_staged_quality.py"
           },
@@ -1181,11 +1180,23 @@
         {
           "anchor": {
             "blob": "18634fac33fb932b08876aab377c40c076e39b72",
-            "content": "sha256:9a80ff633c459e0b81a886c8b9c7f8af16b117b9e84e218e869dff27474802e8",
+            "content": "sha256:69b6583851ff001f90bcade81bab11138e8a279543178865f287b4c0dc26ffd5",
             "locator": {
-              "end": 165,
+              "kind": "symbol",
+              "name": "gate_staged_code"
+            },
+            "path": "mcp/src/agents_remember/worktrees/queue/closeout_staged_quality.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "18634fac33fb932b08876aab377c40c076e39b72",
+            "content": "sha256:cf80def882b4a325b9ca17fd0279ae678e03cb55633b7eb1854b91e87350d896",
+            "locator": {
+              "end": 56,
               "kind": "line_range",
-              "start": 90
+              "start": 25
             },
             "path": "mcp/src/agents_remember/worktrees/queue/closeout_staged_quality.py"
           },
@@ -1206,7 +1217,7 @@
         },
         {
           "anchor": {
-            "blob": "8634c5737fc80f98a695df3620a2c6910fb459f0",
+            "blob": "23967965354dc31075f60ca4f1d3988a190345c2",
             "content": "sha256:2146dae0c90b37df615315d4974b592daf9b764c8ea498488ea0e2d706c0d559",
             "locator": {
               "end": 25,
@@ -1219,12 +1230,12 @@
         },
         {
           "anchor": {
-            "blob": "2c4280f4370815bb0ddb627d814fa96da3ab36a5",
-            "content": "sha256:7966d22bb88ffde688184c10411a22c4e29f4b914fce61537c99db17fcc3c28f",
+            "blob": "210ea8d33523bf77fa3effd7c0cef70e8b430423",
+            "content": "sha256:ce637e309f39d9b2f42d45e9eb8751592f1fc897100b47a09b863bc6c4c282c0",
             "locator": {
-              "end": 416,
+              "end": 408,
               "kind": "line_range",
-              "start": 403
+              "start": 395
             },
             "path": "CONTRIBUTING.md"
           },
@@ -1254,8 +1265,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2c4280f4370815bb0ddb627d814fa96da3ab36a5",
-            "content": "sha256:444b474f6c04bed8e3e74108892d19758e2b1809b751f872a87f70b0894c32b2",
+            "blob": "210ea8d33523bf77fa3effd7c0cef70e8b430423",
+            "content": "sha256:b814382ec32eab1a50464de7254331e3e620755d2c01228875baadd12bdbe18d",
             "locator": {
               "kind": "file"
             },
@@ -1422,7 +1433,7 @@
         },
         {
           "anchor": {
-            "blob": "2c4280f4370815bb0ddb627d814fa96da3ab36a5",
+            "blob": "210ea8d33523bf77fa3effd7c0cef70e8b430423",
             "content": "sha256:a987f35360e6c923130e35e738e51fe98cdeea1499aa0eab7ea4e391d72ba5ec",
             "locator": {
               "end": 410,
@@ -4788,7 +4799,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2c4280f4370815bb0ddb627d814fa96da3ab36a5",
+            "blob": "210ea8d33523bf77fa3effd7c0cef70e8b430423",
             "content": "sha256:fcb57e07c69242e57cf402b54e7177fa03764b47fb25050ddb65e4d460be6816",
             "locator": {
               "end": 168,
@@ -4806,7 +4817,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4ca27cb70382e40f54fc6f1f7f1c37d509d03071",
+            "blob": "f34e6bf50e2d68a128097847ed5398c61c38b814",
             "content": "sha256:38fcf23399a457059ce530487704ab54c6b75ad4e6a64f9292cab3b5d06044f0",
             "locator": {
               "end": 7,
@@ -4819,7 +4830,7 @@
         },
         {
           "anchor": {
-            "blob": "4ca27cb70382e40f54fc6f1f7f1c37d509d03071",
+            "blob": "f34e6bf50e2d68a128097847ed5398c61c38b814",
             "content": "sha256:7e0d4a7ce83abb92f09361ec3077843d5df7a5f1062cddcfa014626781e3d002",
             "locator": {
               "end": 55,
@@ -4832,7 +4843,7 @@
         },
         {
           "anchor": {
-            "blob": "4b1a3301286cb9514f0070cbef4894712ff74b91",
+            "blob": "556f57c2a12c218c8ff5cfde5edf3a74b60eed4d",
             "content": "sha256:3e7fc81bee54eda3eeb3f4544fbec64fb6147eca1c21dbba8569b281d6313755",
             "locator": {
               "end": 38,
@@ -5025,8 +5036,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2c4280f4370815bb0ddb627d814fa96da3ab36a5",
-            "content": "sha256:444b474f6c04bed8e3e74108892d19758e2b1809b751f872a87f70b0894c32b2",
+            "blob": "210ea8d33523bf77fa3effd7c0cef70e8b430423",
+            "content": "sha256:b814382ec32eab1a50464de7254331e3e620755d2c01228875baadd12bdbe18d",
             "locator": {
               "kind": "file"
             },

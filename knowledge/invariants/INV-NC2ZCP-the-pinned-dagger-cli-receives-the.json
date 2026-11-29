@@ -5,7 +5,7 @@
       "guarded_by_test",
       "prevents_costly_mistake"
     ],
-    "justification": "Realized across dagger_authority.py, dagger_runner.py, sandbox.py, clean_executor.py, diagnostic_executor.py, final_codex_executor.py, gate.py, and clean_room.py, guarded by authority and executor tests, and prevents the pinned Dagger v0.21.8 CLI from silently ignoring DAGGER_HOST and connecting to an unadmitted engine."
+    "justification": "Realized across dagger_authority.py, dagger_runner.py, sandbox.py, clean_executor.py, diagnostic_executor.py, final_codex_executor.py, gate.py, and clean_room.py, guarded by authority and executor tests, and prevents the pinned Dagger CLI from silently ignoring DAGGER_HOST and connecting to an unadmitted engine."
   },
   "applicability": "Every shared Dagger runtime admission, Docker engine inspection, and child Dagger launch across clean-room, diagnostic, and final-Codex quality execution.",
   "conditions": [

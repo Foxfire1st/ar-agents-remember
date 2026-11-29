@@ -7,7 +7,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d6b50c3eb025343e866324397dba843182e70b59",
+            "blob": "3086d30034b3832d085a98b0bd6531ef5def0001",
             "content": "sha256:04f6a612b53c4a93acba756a5abdd66def757e94565a84ec76634046069f7eba",
             "locator": {
               "kind": "symbol",
@@ -19,12 +19,12 @@
       ]
     },
     "2": {
-      "note": "Nested legacy directory symlink cannot delete external reports\n\nAnchor: `test_nested_legacy_directory_symlink_cannot_delete_external_reports`",
+      "note": "Nested legacy directory symlink cannot delete external reports",
       "targets": [
         {
           "anchor": {
-            "blob": "d6b50c3eb025343e866324397dba843182e70b59",
-            "content": "sha256:c759260f6160ef8e67249c0044b2a281848a757be2f47095d9038f79b26487c8",
+            "blob": "3086d30034b3832d085a98b0bd6531ef5def0001",
+            "content": "sha256:dc222e3c506f0fa16b2631bef88413f33a4d5303ac3022d8ba15cd4fb2759e88",
             "locator": {
               "kind": "file"
             }
@@ -38,11 +38,75 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d6b50c3eb025343e866324397dba843182e70b59",
+            "blob": "3086d30034b3832d085a98b0bd6531ef5def0001",
             "content": "sha256:f32ccfa89bb74f47da37912ebf41c81fb4bf385fa4871d1423f97d4e68be891e",
             "locator": {
               "kind": "symbol",
               "name": "test_generation_symlink_cannot_substitute_external_evidence"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "Coverage parallel worker siblings of a declared coverage.data artifact are housekeeping, not inventory.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3086d30034b3832d085a98b0bd6531ef5def0001",
+            "content": "sha256:97a0284ef131afb98eff616aa53c61ff875bbd2bb6db4b01d6a97deb64c7e6d8",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_coverage_parallel_siblings_are_housekeeping_not_inventory"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "5": {
+      "note": "The Coverage worker allowance is not a wildcard; a malformed sibling still refuses.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3086d30034b3832d085a98b0bd6531ef5def0001",
+            "content": "sha256:9e096c5ceef018c792ad19622157969e3ac86a29a2a9ab10931732715688016f",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_coverage_parallel_allowance_is_not_a_wildcard"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "6": {
+      "note": "A coverage.data artifact above its declared ceiling is still refused.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3086d30034b3832d085a98b0bd6531ef5def0001",
+            "content": "sha256:e6b5dc4af5d39a50750b5f5c5ff80213db589c14e7969ab1026fa997a9a0df54",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_coverage_data_above_its_declared_ceiling_is_still_refused"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "7": {
+      "note": "A timed-out pipeline is annotated in the causal report with its exit code and failed step.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3086d30034b3832d085a98b0bd6531ef5def0001",
+            "content": "sha256:ce3e7c07490458984a8afe28c41b0f92831d37fa167bc9a2b5eb3fdd3dd3dea8",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_timeout_is_annotated_in_the_causal_report"
             }
           },
           "kind": "test"

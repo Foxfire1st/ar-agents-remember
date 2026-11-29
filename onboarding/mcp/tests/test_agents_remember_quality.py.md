@@ -12,7 +12,7 @@ Focused Dagger graph reporting and admission contracts.
 
 ### Logic
 
-The retained cases keep a non-applicable Gate 4 from claiming real Codex execution, refuse absent or mismatched suite attestation, and force a Gate-1 causal failure while every independent Gate-1 sibling still terminalizes. Later gates remain unstarted and the result preserves runtime authority.
+The retained cases keep a non-applicable Gate 4 from claiming real Codex execution, refuse absent or mismatched suite attestation, force a Gate-1 causal failure while every independent Gate-1 sibling still terminalizes, and report a timed-out terminal result as a timeout with its timed-out steps. Later gates remain unstarted and the result preserves runtime authority.
 
 ### Conventions
 
@@ -41,6 +41,7 @@ The retained source anchors below support the fixture roles and assertion bounda
 
 
 - Gate four not applicable result does not claim real codex execution. [1]
+- A timed-out terminal result reports its timed-out steps and the timeout failure detail. [4]
 
 
 - Python suite refuses missing or mismatched dagger attestation. [2]

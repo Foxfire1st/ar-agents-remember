@@ -27,20 +27,20 @@
     "leaf": "261125-DEP-L26",
     "task": "261125-DEP"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "The certification profile's declared test consumers are exactly the tests the source observes reading it (196 after the repair), so the ownership graph resolves the declaration instead of refusing it as lifecycle-consumer-mismatch.",
+  "statement": "The certification profile's declared test consumers are exactly the tests the source observes reading it (197 after the repair, once L10 added `mcp/tests/test_tool_progress.py` and the tip maintenance commit `9366a2c17` declared it), so the ownership graph resolves the declaration instead of refusing it as lifecycle-consumer-mismatch.",
   "supersedes": [],
   "title": "Certification-profile consumers equal the source-observed set",
   "writer": {
-    "at": "2026-11-28T21:23:28+01:00",
+    "at": "2026-11-29T07:20:51+01:00",
     "by": "agent",
     "effort": "unknown",
     "harness": "hermes",
-    "leaf": "261125-DEP-L26",
+    "leaf": "261125-DEP-L20",
     "model": "deepseek:deepseek-flash",
     "role": "curator",
-    "seat": "19056bdc-10f5-4572-9528-47215995493d",
+    "seat": "1cd6cc6f-c4eb-43e4-8870-98d12d57fb61",
     "task": "261125-DEP",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"

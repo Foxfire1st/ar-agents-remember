@@ -42,7 +42,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f00422a28439082d2b7c652601a8e24931781fc8",
+            "blob": "c28ec6cc17b1c60a2aded513c48504f69f91e11e",
             "content": "sha256:bc03d81261d1b09a6c9ff4a245be14302817f6e7557ff4686c3075f1461863cf",
             "locator": {
               "kind": "symbol",
@@ -54,7 +54,7 @@
         },
         {
           "anchor": {
-            "blob": "f00422a28439082d2b7c652601a8e24931781fc8",
+            "blob": "c28ec6cc17b1c60a2aded513c48504f69f91e11e",
             "content": "sha256:fe3b19bd4da42f831fca1146b8d4e08a0154a695018ea34b65e6172f296d4803",
             "locator": {
               "end": 502,

@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "7e12d6bf85a4776aa714bd7e1fcbcc7dceac34c5",
-    "commit": "5ef73268d3a08c1cc7cbaeb4a92f63dcee00b7e4",
+    "codeTree": "12d8e06fae9fce79ad5a571d7f507be12f72e754",
+    "commit": "268b5e2861c845d008efe7ab314f1b6fe8a4d0ed",
     "role": "curator",
-    "statement": "Re-confirmed CONTRIBUTING.md whole at the post-L10 merged candidate: its pyproject.toml settings summary, pytest commands, case budgets, hook checks and certification procedure remain accurate with the ctrace coverage core, the jsdom Storage restore and the renewed certification-profile digests; the evidence-lane file that L10 changed was re-resolved at the new tree.",
-    "task": "261125-DEP-L28",
+    "statement": "Re-confirmed CONTRIBUTING.md at the post-sync candidate: its certification section still pins the Dagger engine and the host-declaration example at v0.21.12, and its statements about the worktrees, closeout, checking steps and the 197 declared test consumers hold with the profile's renewed selector and profile digests.",
+    "task": "261125-DEP-L20",
     "uncommitted": true
   },
   "document": "CONTRIBUTING.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 38,
+  "revision": 39,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -56,7 +56,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "cbf5b16a90d8f4a1255b2137d72c9ace6ca87ad9",
+      "blob": "532fb12fd634bac7552fdd7353e9865ce339a376",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -71,12 +71,12 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "72fab32729140db99b44b8a4ae10e5bac1dc2660",
+      "blob": "c68db00bda00b3cbc716e32df91612b77984989d",
       "kind": "file",
       "path": ".dagger/src/agents_remember_quality/main.py"
     },
     {
-      "blob": "742a1478e5190c6157f3c60c0dcaf71438c1b712",
+      "blob": "642fa1c4b9a9080d346c177356a3d2c4e8656c22",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -131,12 +131,12 @@
       "path": "mcp/src/agents_remember/kernel/primitives/checkout_coordination.py"
     },
     {
-      "blob": "0988ee6b13058fa73ce31467ccdca20cdecbf369",
+      "blob": "c55978d0c1f6ac3656af873596e343717d6127eb",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/modules/quality/dagger_authority.py"
     },
     {
-      "blob": "8634c5737fc80f98a695df3620a2c6910fb459f0",
+      "blob": "23967965354dc31075f60ca4f1d3988a190345c2",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/modules/quality/clean_executor.py"
     },
@@ -212,14 +212,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-28T23:35:43+01:00",
+    "at": "2026-11-29T13:21:46+01:00",
     "by": "agent",
     "effort": "unknown",
     "harness": "hermes",
-    "leaf": "261125-DEP-L28",
+    "leaf": "261125-DEP-L20",
     "model": "deepseek:deepseek-flash",
     "role": "curator",
-    "seat": "877a97c6-63fb-4d05-a636-08222feaedf4",
+    "seat": "7c1e5a42-33d9-4f0e-9a51-2f8b6c4d1e07",
     "task": "261125-DEP",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"

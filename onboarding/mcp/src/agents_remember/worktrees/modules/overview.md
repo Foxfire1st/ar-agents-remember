@@ -236,7 +236,9 @@ These superseded descriptions retain their historical wording; the current accou
 
 - Retained reference account (no fresh execution or acceptance inferred): All runnable sibling rails retain observed terminal facts. [35]
 
+
 - Retained reference account (no fresh execution or acceptance inferred): Executed outcomes distinguish unavailable streams and retain exact bytes/files. [36]
+
 
 - Retained reference account (no fresh execution or acceptance inferred): Bound artifact metadata names actual observed producer bytes. [37]
 

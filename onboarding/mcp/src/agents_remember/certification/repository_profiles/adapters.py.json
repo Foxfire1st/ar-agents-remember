@@ -138,7 +138,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8634c5737fc80f98a695df3620a2c6910fb459f0",
+            "blob": "23967965354dc31075f60ca4f1d3988a190345c2",
             "content": "sha256:efbd5ee7988303bb4656623f70949144bef2de11bb4d4249a0a7f831e3cb8bc3",
             "locator": {
               "kind": "symbol",
@@ -150,7 +150,7 @@
         },
         {
           "anchor": {
-            "blob": "8634c5737fc80f98a695df3620a2c6910fb459f0",
+            "blob": "23967965354dc31075f60ca4f1d3988a190345c2",
             "content": "sha256:6b6356c129d7162ba9d96104f1b079a1eec06042046cd0d4983fc705a87206e6",
             "locator": {
               "kind": "symbol",
@@ -163,16 +163,15 @@
       ]
     },
     "7": {
-      "note": "The clean executor publishes the exported execution outcome.\n\nAnchor: \"def _publish_executor_outcome\"",
+      "note": "The clean executor publishes the exported execution outcome.",
       "targets": [
         {
           "anchor": {
-            "blob": "8634c5737fc80f98a695df3620a2c6910fb459f0",
-            "content": "sha256:d15f164c80cb2a71d0b4ad0616606951eeb738573e05efc417f56bfa13c01f66",
+            "blob": "23967965354dc31075f60ca4f1d3988a190345c2",
+            "content": "sha256:2f5d2194c4615ff1b9d88065d5685ff19a9957b008f963ab15fc3baabd9d5a68",
             "locator": {
-              "end": 345,
-              "kind": "line_range",
-              "start": 295
+              "kind": "symbol",
+              "name": "_publish_executor_outcome"
             },
             "path": "mcp/src/agents_remember/worktrees/modules/quality/clean_executor.py"
           },
@@ -185,12 +184,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8634c5737fc80f98a695df3620a2c6910fb459f0",
+            "blob": "23967965354dc31075f60ca4f1d3988a190345c2",
             "content": "sha256:742c99c668ea3a708e1599e98313109b2ab7fb9763980923daad884cd0174ed1",
             "locator": {
-              "end": 416,
+              "end": 421,
               "kind": "line_range",
-              "start": 403
+              "start": 408
             },
             "path": "mcp/src/agents_remember/worktrees/modules/quality/clean_executor.py"
           },

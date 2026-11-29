@@ -1,0 +1,982 @@
+{
+  "closed": false,
+  "leaf": "261125-DEP-L20",
+  "rows": [
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1268afe99afbaf53d80c81aa434c3132f94db172",
+            "content": "sha256:e3e5c8a753917fae22268b050a0d8d7b33bb01a68168fd7f74ad70793f05ced9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "aee246cb0e15687b5baf01465a453b611543a85c",
+            "content": "sha256:c930824e77ee6cf5e003c223a1eef040e7ed9422c3d4255de1d4e214d8357484",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-1NCXPM"
+        },
+        {
+          "after": {
+            "blob": "8dfd309500914613785638d49cd6674c3dc7d4ed",
+            "content": "sha256:50911116a899e94a11889b77e01c258cdf682ede2fa11d09c726f73fba91e70b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "35f277a285b6c041cf337966e41f76d05a3166e8",
+            "content": "sha256:c04eb426e0ff0f59248340533a136e0f7963f71b8b2a50899b9f82f3d104f3d0",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-XQXATE"
+        },
+        {
+          "after": {
+            "blob": "8dfd309500914613785638d49cd6674c3dc7d4ed",
+            "content": "sha256:50911116a899e94a11889b77e01c258cdf682ede2fa11d09c726f73fba91e70b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "35f277a285b6c041cf337966e41f76d05a3166e8",
+            "content": "sha256:c04eb426e0ff0f59248340533a136e0f7963f71b8b2a50899b9f82f3d104f3d0",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-XXV97Y"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-13QFP7",
+      "items": [
+        "sha256:b249abf7851aef6a0fe253376fae913087787bfd18c68ea368c2f5eae9565feb"
+      ],
+      "reason": "The realizations on mcp/pyproject.toml and mcp/uv.lock were re-anchored at the candidate tree. The declared mcp floor stays >=2.3.0,<3 and the lock still resolves an admissible 2.x release; only the dev-extra dagger-io pin and its own lock rows moved to 0.21.12, which the rule does not govern.",
+      "revision": 2,
+      "subject": "INV-DY0898"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-2QM3TS",
+      "items": [
+        "sha256:45017d839004ef04398662220a5d51feb0b74e6c607c357ee5b87f0bb50f9784"
+      ],
+      "reason": "The new module card records the rail-observation rule and its explicit unavailable streams.",
+      "sources": [
+        {
+          "blob": "774b42850790714023934ebdc4dc0da57096a3f8",
+          "path": ".dagger/src/agents_remember_quality/rail_emission.py"
+        }
+      ],
+      "subject": "onboarding:.dagger/src/agents_remember_quality/rail_emission.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-2XH7C6",
+      "items": [
+        "sha256:2e6ef74c4748672a34c6c87ea2fbc8a5820f6a93cd3bd59e71c36043da806070",
+        "sha256:7816ea563f0a937af2d69dc5605fb8dd704e861fd3acc48eafc565363ddb8c80",
+        "sha256:f255ec2103e85d5c2305da55fde99b107b89383f9c1b31e72345d84bb5827702"
+      ],
+      "reason": "The card now states the Coverage parallel-worker housekeeping allowance, the malformed-sibling and ceiling refusals and the causal timeout annotation, with the new test symbols anchored.",
+      "sources": [
+        {
+          "blob": "3086d30034b3832d085a98b0bd6531ef5def0001",
+          "path": "mcp/tests/test_quality_report_publication_security.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_quality_report_publication_security.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-3AECXX",
+      "items": [
+        "sha256:e0af8d995089e14200416aad757ca27e9bd58c0f9dd096c0d8621f9de86018e7"
+      ],
+      "reason": "The added lines call `_annotate_causal_timeout` on exit 124 so the causal-failure report carries the exit code and failed step; the card states the behavior and no new invariant is needed.",
+      "subject": "hunk:sha256:e0af8d995089e14200416aad757ca27e9bd58c0f9dd096c0d8621f9de86018e7"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-3PBMM2",
+      "items": [
+        "sha256:aabcc7a7d1483316a9b487d38b1155ce7d172fb9c10773e3f6d3150959b059df"
+      ],
+      "reason": "The added lines write the `timeout` phase and its message when the adapter pipeline exits 124, distinguishing a timed-out run from an ordinary failure; the card states the behavior and no new invariant is needed.",
+      "subject": "hunk:sha256:aabcc7a7d1483316a9b487d38b1155ce7d172fb9c10773e3f6d3150959b059df"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-4A19XV",
+      "items": [
+        "sha256:77437d122b3b9dec5c8f9b81f7ff709d046b44bb8c7cb9f8fa3e8f13cc7a72c1",
+        "sha256:85d42b24af6b7f2484d8a16c74bff60b836075b36ddd9fa22935cfddbde4e0da"
+      ],
+      "reason": "The card now states the timed-out terminal-result case and its first reference was re-anchored to the candidate file.",
+      "sources": [
+        {
+          "blob": "54886710f76cde3bf9249f7eeb22899e084f49c7",
+          "path": "mcp/tests/test_agents_remember_quality.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_agents_remember_quality.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-51788M",
+      "items": [
+        "sha256:30ce4a528aa3f215e6d7085623082d45027cab64e8b2d76abb6d23b4e9ecc01e",
+        "sha256:d04967769a8f1f95fa838a489d0422b4ab1235498b838d1a2936aff6fc091daf"
+      ],
+      "reason": "Re-confirmed CONTRIBUTING.md at the post-sync candidate tree: the document still pins the Dagger engine and host-declaration example at v0.21.12, its worktree, closeout and checking instructions stand, and all 38 recorded links resolve at the new candidate. Every write of a dependent is a confirmation at the task's tip.",
+      "revision": 39,
+      "subject": "DPD-78737N"
+    },
+    {
+      "covers": [],
+      "disposition": "no_impact",
+      "id": "ROW-5P7W5H",
+      "items": [
+        "sha256:7df307bb1015da5e85a73c1f89ad357056ce2d0c57345850874aea7ef4ea653e"
+      ],
+      "reason": "The rule's statement, conditions, exclusions and all three realizations are unchanged and current at the candidate. This leaf repaired only the admission justification's now-stale version: the costly mistake it names is the pinned Dagger CLI silently ignoring DAGGER_HOST, which no longer needs a version number; admission is not meaning, so the revision stays 1.",
+      "revision": 1,
+      "subject": "INV-NC2ZCP"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "7e4d5f2ab56addb7d5706d7f0d7d51bd701358cf",
+            "content": "sha256:6d46ad15ac776593ed428840117fda401172672ec98fd1cc6dd4ed715bb68e7f",
+            "locator": {
+              "kind": "symbol",
+              "name": "REPOSITORY_TEST_INPUT_CONSUMERS"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
+          },
+          "before": {
+            "blob": "dd378fb0c44e8f1686fec69573abcf7d95783a14",
+            "content": "sha256:f0a172ef74f4abababf541900029aa0eb8744ef24d1d38195f25a65ff293238c",
+            "locator": {
+              "kind": "symbol",
+              "name": "REPOSITORY_TEST_INPUT_CONSUMERS"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
+          },
+          "id": "RLZ-0D0535"
+        },
+        {
+          "after": {
+            "blob": "642fa1c4b9a9080d346c177356a3d2c4e8656c22",
+            "content": "sha256:ffa04fc403ee29502dd6c293b5d46a23765e429a6c6a78bac64008ec949597c9",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "742a1478e5190c6157f3c60c0dcaf71438c1b712",
+            "content": "sha256:aa94dda9dfa956413d3e8df6bc296a97b96be76ab90dffe8e05d061986ec9b3f",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-DWBCCP"
+        },
+        {
+          "after": {
+            "blob": "642fa1c4b9a9080d346c177356a3d2c4e8656c22",
+            "content": "sha256:d22e3355f747aa5f94eb193735d9cc713b9ec82dcaf3d7fc7159f97de74a0f8e",
+            "locator": {
+              "end": 3180,
+              "kind": "line_range",
+              "start": 3180
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "742a1478e5190c6157f3c60c0dcaf71438c1b712",
+            "content": "sha256:8c5ee89eaae1db51d596f315b3b3502d6a83cd6663f790654ba79441ed6e788e",
+            "locator": {
+              "end": 3180,
+              "kind": "line_range",
+              "start": 3180
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-NWT7HW"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-5TW313",
+      "items": [
+        "sha256:b19912ac599a9c0460aac567fdd0643e4f3e3c318a66ddf88bad2a996010a638",
+        "sha256:ff4bc8c318fee77caaa7c8899d252cd907a09009fa52f72db5cb4e2d38d2ed6f"
+      ],
+      "reason": "The count clause said 196; at the post-maintenance base the profile declares and observes 197 because L10 added mcp/tests/test_tool_progress.py as a reader and the tip commit 9366a2c17 declared it, moving the coupled selector configurationDigest to 5a2652c4 and the canonical profileDigest to 87df2e68. The clause states 197 and the ownership graph resolves the declaration. At the post-sync candidate the two enforcement realizations on the profile were re-anchored at their own locators (line 112's canonical profileDigest is now 78624f47b457ac0171b9a4be0300948f7e73ac39735c854bde94698097d222d3; line 3180's selector configurationDigest 5a2652c4e326f806c463ec8233cfef021f523e2a1b57285f556cc04dafd56e8c still equals ownership_configuration_digest()), and the declaration realization RLZ-0D0535 on REPOSITORY_TEST_INPUT_CONSUMERS was re-anchored at the same symbol with the merged candidate's consumer table. The 197-entry declaration is unchanged.",
+      "revision": 2,
+      "subject": "INV-FRMTDQ"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-62P12M",
+      "items": [
+        "sha256:5383fd4c239a4f30210c95255737af460418e6da3774eb428470ce9560fafc33"
+      ],
+      "reason": "dagger.json's engineVersion moved from v0.21.8 to v0.21.12, matching the installed CLI and engine. The engine pin is a declared value the certification profile and the Dagger authority read; no invariant is realized at dagger.json and the change adds no behavior.",
+      "subject": "hunk:sha256:5383fd4c239a4f30210c95255737af460418e6da3774eb428470ce9560fafc33"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7VGMWY",
+          "revision": 2
+        },
+        {
+          "id": "INV-XG226D",
+          "revision": 2
+        },
+        {
+          "id": "INV-XWNDYE",
+          "revision": 1
+        },
+        {
+          "id": "INV-Y2SXDZ",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-745KH4",
+      "items": [
+        "sha256:a49254079e560ebd680fcf353c703a8e389cc74f14f486cdd8dd45adbd994fcf"
+      ],
+      "reason": "Re-examined all four members at the candidate. INV-7VGMWY, INV-XG226D, INV-XWNDYE and INV-Y2SXDZ keep their guarantees and revisions; this leaf re-anchored only realization entries on the two workflows and the certification profile, so the joint guarantee, the member set and the '.' route stand unchanged.",
+      "revision": 3,
+      "subject": "FAM-Z69A94"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-7JX642",
+      "items": [
+        "sha256:cac2ace453cd8bdc0e058ea6f38933085ca5f19e5bcab09468cd218f73bc8cca"
+      ],
+      "reason": "The anchored `_stream_dagger` is byte-identical at the candidate (sha256:c37dce9355696d9c74ad9afd52473c72f9a515292014df76732862d29ffadb61), so the open streaming-child-stdout-pipe weakness still stands where it stood; the clean-executor timeout and housekeeping changes do not touch it.",
+      "revision": 1,
+      "subject": "WKN-452VE7"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-85WM2T",
+      "items": [
+        "sha256:e798eed1942a05d864a6077f9306a17fc8681e58679cccbc825568d0ede58f8f"
+      ],
+      "reason": "The new module card records the profile environment preparation, the five-gate terminal-record rule and the exit-124 timeout fact.",
+      "sources": [
+        {
+          "blob": "c190919826a06fcbed1932bdad7607c3ce26dfc4",
+          "path": ".dagger/src/agents_remember_quality/profile_execution.py"
+        }
+      ],
+      "subject": "onboarding:.dagger/src/agents_remember_quality/profile_execution.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-8W2BAD",
+      "items": [],
+      "reason": "The card's Codex acceptance-pin sentence said 0.151.0 and is false at the candidate: CODEX_VERSION in .dagger/src/agents_remember_quality/main.py is 0.172.0 (DEP-R19@v1). The sentence now reads 0.172.0 and carries a new citation [9] to that constant; the rest of the card is unchanged.",
+      "sources": [
+        {
+          "blob": "e2073d9a22cadf9104eaef85931b2148531baae8",
+          "path": "scripts/e2e_harness/README.md"
+        }
+      ],
+      "subject": "onboarding:scripts/e2e_harness/README.md"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-930ZTA",
+      "items": [
+        "sha256:2273b0c0f1672771f68c2e0c043887fe74a1b8a6ca7a2180de0798c2c5d026f6"
+      ],
+      "reason": "The card and its references were brought to the post-sync candidate: reference 2 was re-authored to the candidate's line range, and the profile's pin, image and digest claims still agree with the file.",
+      "sources": [
+        {
+          "blob": "642fa1c4b9a9080d346c177356a3d2c4e8656c22",
+          "path": "mcp/certification-profile-v1.json"
+        }
+      ],
+      "subject": "onboarding:mcp/certification-profile-v1.json"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-9Z2EWN",
+      "items": [
+        "sha256:e8fdd8d952501cdf89e6453a94543eb0ed3664f0e836d806747b8a35815109b1"
+      ],
+      "reason": "The tests overview's evidence-lifecycle and lane references were re-anchored to the candidate's exact lines, and its account of the retained populations still holds.",
+      "sources": [
+        {
+          "blob": "e24db808dc1d2cae40a20d4f7b3f4c47592005da",
+          "path": "mcp/tests/repository_profile_test_support.py"
+        },
+        {
+          "blob": "54886710f76cde3bf9249f7eeb22899e084f49c7",
+          "path": "mcp/tests/test_agents_remember_quality.py"
+        },
+        {
+          "blob": "ca8c282d13c88861333890ab41a787b2482998d3",
+          "path": "mcp/tests/test_dependency_refresh_automation.py"
+        },
+        {
+          "blob": "3086d30034b3832d085a98b0bd6531ef5def0001",
+          "path": "mcp/tests/test_quality_report_publication_security.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ABQ6FN",
+      "items": [
+        "sha256:58fa9b29926404d4bc491ec75d57f43dddeecd0ca4073f7ced5178a3983094c3"
+      ],
+      "reason": "The fixture profile's adapter version moved to 0.21.12 so the test-support fixture agrees with the repository profile it mirrors. The fixtures are test-only; no product behavior or invariant changes.",
+      "subject": "hunk:sha256:58fa9b29926404d4bc491ec75d57f43dddeecd0ca4073f7ced5178a3983094c3"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-C4HVEG",
+      "items": [
+        "sha256:4514daed907fd952a2c8e95cc905b8243dc5f8f73516d651f9231bf0898da911",
+        "sha256:ea6c54029555ccc524470b6bccdddcfbd8ac29b3a41cc878c1b366a8b2a86ab2"
+      ],
+      "reason": "Reviewed the models card; its account of the published-artifact definition does not pin the `maxBytes` integer bound, so the raised ceiling needed no prose change.",
+      "sources": [
+        {
+          "blob": "c28ec6cc17b1c60a2aded513c48504f69f91e11e",
+          "path": "mcp/src/agents_remember/certification/repository_profiles/models.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/certification/repository_profiles/models.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-CH6QZH",
+      "items": [
+        "sha256:dd8703b3aec12ecb9696a324c356cf0640268ad3392f6868ec722a9411a92088"
+      ],
+      "reason": "The root overview's staged-quality account was updated in this leaf and its references were re-anchored to the candidate.",
+      "sources": [
+        {
+          "blob": "c68db00bda00b3cbc716e32df91612b77984989d",
+          "path": ".dagger/src/agents_remember_quality/main.py"
+        },
+        {
+          "blob": "c190919826a06fcbed1932bdad7607c3ce26dfc4",
+          "path": ".dagger/src/agents_remember_quality/profile_execution.py"
+        },
+        {
+          "blob": "90715d500a632bde4ce79f916e0becd39576e5da",
+          "path": ".dagger/src/agents_remember_quality/profile_results.py"
+        },
+        {
+          "blob": "774b42850790714023934ebdc4dc0da57096a3f8",
+          "path": ".dagger/src/agents_remember_quality/rail_emission.py"
+        },
+        {
+          "blob": "556f57c2a12c218c8ff5cfde5edf3a74b60eed4d",
+          "path": ".github/workflows/publish-mcp-to-pypi.yml"
+        },
+        {
+          "blob": "f34e6bf50e2d68a128097847ed5398c61c38b814",
+          "path": ".github/workflows/quality-checks.yml"
+        },
+        {
+          "blob": "3f02e16602b480b9e392402e0fd5700b66861cae",
+          "path": "dagger.json"
+        }
+      ],
+      "subject": "onboarding:overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-CTPGHA",
+      "items": [
+        "sha256:67ce43cf2bb7efd795884d5ffa83279fd346719d761ee9c4b47682d45351b5f4"
+      ],
+      "reason": "The module's CODEX_VERSION constant moved from 0.151.0 to 0.172.0; it is a declared toolchain value consumed by the Codex install step, and no invariant or card sentence states a Codex version here.",
+      "subject": "hunk:sha256:67ce43cf2bb7efd795884d5ffa83279fd346719d761ee9c4b47682d45351b5f4"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-DBGFYR",
+      "items": [
+        "sha256:5383fd4c239a4f30210c95255737af460418e6da3774eb428470ce9560fafc33"
+      ],
+      "reason": "Reviewed dagger.json at the candidate: it is the Dagger engine pin (engineVersion v0.21.12), no invariant is realized on it, and this leaf changed only that declared value. The file has no card and needs none; its one-line declaration is already accounted for by the certification profile card and the Dagger authority card.",
+      "sources": [
+        {
+          "blob": "3f02e16602b480b9e392402e0fd5700b66861cae",
+          "path": "dagger.json"
+        }
+      ],
+      "subject": "onboarding:dagger.json"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-E6NC9E",
+      "items": [
+        "sha256:b037e62d4a75ba33350adc80019815c62116948aaccdb5a8a94709273169a4f3"
+      ],
+      "reason": "Reviewed the card; dagger-io remains the exact dev-extra pin at 0.21.12 and the Python floor is unchanged, so its account still holds.",
+      "sources": [
+        {
+          "blob": "1268afe99afbaf53d80c81aa434c3132f94db172",
+          "path": "mcp/pyproject.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/pyproject.toml"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "54886710f76cde3bf9249f7eeb22899e084f49c7",
+            "content": "sha256:d3b6ea5b255f4032788b523e205b437151acdfcbd9625d6ac6093c3f31ca8fe1",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_dagger_quality_red_gate_one_still_terminalizes_every_gate_one_sibling"
+            },
+            "path": "mcp/tests/test_agents_remember_quality.py"
+          },
+          "before": "absent",
+          "id": "PRF-ER8AYM"
+        },
+        {
+          "after": {
+            "blob": "642fa1c4b9a9080d346c177356a3d2c4e8656c22",
+            "content": "sha256:e61fcf80357541c0460e134287063aea50911a587fd56707bfb008c9d4b86409",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "742a1478e5190c6157f3c60c0dcaf71438c1b712",
+            "content": "sha256:d2ebc450ab49fe5e37b924bf8873bc3aab90f1f92f9455089e26a93f33cb8f7d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-SM460F"
+        }
+      ],
+      "disposition": "extended",
+      "id": "ROW-EZVTD6",
+      "items": [
+        "sha256:d0665013166f9ed2fb55684251fe0336ef3930052fdfde267732bab01b9e35da",
+        "sha256:d0b78e87bdcd92a692c581919577d5c87f25e7b7fa829b6a110388c3e69d48fd"
+      ],
+      "reason": "The whole-file primary-authority realization RLZ-SM460F on mcp/certification-profile-v1.json was re-anchored at the candidate tree, and this leaf recorded the Gate-1 rail-set proof PRF-ER8AYM: its case compiles the plan from the shipped profile and asserts the executed Gate-1 rails are exactly the 22 declared rails with no provider-runtime rail. The rail list still declares each identity.railId with its gate and adapter and still omits provider-runtime-integration, and this leaf renewed the profile's measured and declared digests against their owners rather than leaving them stale, which is what the rule asks.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-G5H2JR",
+      "items": [
+        "sha256:0476af6d88240d2b0dc77a154153f8bef5974b3fab900e1bb54b55f395b461c0"
+      ],
+      "reason": "The new `_annotate_causal_timeout` function annotates the causal report for a timed-out pipeline; the card states the behavior and no new invariant is needed.",
+      "subject": "hunk:sha256:0476af6d88240d2b0dc77a154153f8bef5974b3fab900e1bb54b55f395b461c0"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "556f57c2a12c218c8ff5cfde5edf3a74b60eed4d",
+            "content": "sha256:d6ff550c6ca9deebe4107398248574af3b1fd78fb1f14f2de3b4875d6e9730da",
+            "locator": {
+              "kind": "file"
+            },
+            "path": ".github/workflows/publish-mcp-to-pypi.yml"
+          },
+          "before": {
+            "blob": "4b1a3301286cb9514f0070cbef4894712ff74b91",
+            "content": "sha256:53d370d2baadd9938fcebd61dc2793a1bc0999f5e1e5ffc3c889c7dbac1f7a32",
+            "locator": {
+              "kind": "file"
+            },
+            "path": ".github/workflows/publish-mcp-to-pypi.yml"
+          },
+          "id": "RLZ-1S1T4K"
+        },
+        {
+          "after": {
+            "blob": "f34e6bf50e2d68a128097847ed5398c61c38b814",
+            "content": "sha256:8b339701cac59f7f13cab3091d8b49885ee4a6a698745e968905c0d7cce74962",
+            "locator": {
+              "kind": "file"
+            },
+            "path": ".github/workflows/quality-checks.yml"
+          },
+          "before": {
+            "blob": "4ca27cb70382e40f54fc6f1f7f1c37d509d03071",
+            "content": "sha256:0cf56c728595d47e93ebb962fe8d0908570df17a6a34b6c636d64898541776c8",
+            "locator": {
+              "kind": "file"
+            },
+            "path": ".github/workflows/quality-checks.yml"
+          },
+          "id": "RLZ-3A3VV4"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-J496KC",
+      "items": [
+        "sha256:dd7b9ad9f9bf9a573fbdf5298e066384e05da5296ca6d03c406b890a41eed835"
+      ],
+      "reason": "The enforcement realizations on publish-mcp-to-pypi.yml and quality-checks.yml were re-anchored at the candidate tree. Both jobs still resolve the uv 0.13 minor line and record the resolved uv version; this leaf changed only their checkout, setup-node and artifact action versions and the Node line, not the Python runtime contract.",
+      "revision": 2,
+      "subject": "INV-XG226D"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ca8c282d13c88861333890ab41a787b2482998d3",
+            "content": "sha256:0af5e5904c2257473254c964d3ef6ca1143494ac89c4a32ccca3b06c5620ef1c",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_declared_constraints_are_ranges_outside_the_documented_exact_pins"
+            },
+            "path": "mcp/tests/test_dependency_refresh_automation.py"
+          },
+          "before": {
+            "blob": "997b1c5c7a4adb63181abe87d9336a16631d241e",
+            "content": "sha256:16d9ea8220f89e4541b90984eb3d0f8d8d39735791f02f5455a8e8e1b2eb8ae1",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_declared_constraints_are_ranges_outside_the_documented_exact_pins"
+            },
+            "path": "mcp/tests/test_dependency_refresh_automation.py"
+          },
+          "id": "PRF-XCFM83"
+        },
+        {
+          "after": {
+            "blob": "8dfd309500914613785638d49cd6674c3dc7d4ed",
+            "content": "sha256:50911116a899e94a11889b77e01c258cdf682ede2fa11d09c726f73fba91e70b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "35f277a285b6c041cf337966e41f76d05a3166e8",
+            "content": "sha256:c04eb426e0ff0f59248340533a136e0f7963f71b8b2a50899b9f82f3d104f3d0",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-D34EAS"
+        },
+        {
+          "after": {
+            "blob": "1268afe99afbaf53d80c81aa434c3132f94db172",
+            "content": "sha256:e3e5c8a753917fae22268b050a0d8d7b33bb01a68168fd7f74ad70793f05ced9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "aee246cb0e15687b5baf01465a453b611543a85c",
+            "content": "sha256:c930824e77ee6cf5e003c223a1eef040e7ed9422c3d4255de1d4e214d8357484",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-K7SH9W"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-K92NVR",
+      "items": [
+        "sha256:86587d94dab4e0c664aaa4ff9716038e14c2b987b53268cc76b8bd7eac821341"
+      ],
+      "reason": "The proof PRF-XCFM83 on the declared-constraint test was re-anchored at the candidate, and the two whole-file manifest realizations RLZ-K7SH9W (mcp/pyproject.toml) and RLZ-D34EAS (mcp/uv.lock) were re-anchored with the moved dagger-io pin. The case still asserts that the sole exact Python pin is dagger-io==0.21.12 and that the dashboard and plugin manifests declare ranges outside the two documented exact pins; the invariant's statement, conditions and exclusions are unchanged.",
+      "revision": 1,
+      "subject": "INV-41H1CS"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-KED6GE",
+      "items": [
+        "sha256:d24758bad60f4adb720619c46fcb5cfb54a0e1ecdf5b47400200967ca98fa2d0"
+      ],
+      "reason": "The card now states the timeout phase and causal annotation and the narrow Coverage parallel-worker housekeeping allowance, and its references were re-anchored to the candidate's symbols.",
+      "sources": [
+        {
+          "blob": "23967965354dc31075f60ca4f1d3988a190345c2",
+          "path": "mcp/src/agents_remember/worktrees/modules/quality/clean_executor.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/modules/quality/clean_executor.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-NTSJNM",
+      "items": [
+        "sha256:f19b8c2420b170bd092a7b73c41bcd886b887bc182974acd067eb0033004a259"
+      ],
+      "reason": "The overview's rail-emission reference was re-authored to the candidate's symbol ranges, and its account of the executed-outcome rails still holds.",
+      "sources": [
+        {
+          "blob": "23967965354dc31075f60ca4f1d3988a190345c2",
+          "path": "mcp/src/agents_remember/worktrees/modules/quality/clean_executor.py"
+        },
+        {
+          "blob": "c55978d0c1f6ac3656af873596e343717d6127eb",
+          "path": "mcp/src/agents_remember/worktrees/modules/quality/dagger_authority.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/modules/overview"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-P244J4",
+      "items": [
+        "sha256:be315cb26eb7bc4a4cb303e0b46b1d350b73139a55d8ef53af92e808bff482fa"
+      ],
+      "reason": "Reviewed the certification overview; the repository-profile model's size-ceiling change is a field bound, and the route overview states no route-visible fact that needed to change.",
+      "sources": [
+        {
+          "blob": "c28ec6cc17b1c60a2aded513c48504f69f91e11e",
+          "path": "mcp/src/agents_remember/certification/repository_profiles/models.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/certification/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-P44V5X",
+      "items": [
+        "sha256:58fa9b29926404d4bc491ec75d57f43dddeecd0ca4073f7ced5178a3983094c3",
+        "sha256:5e85199ffee24f3aa0dbdceabf7c93605af8919460ab93e904a4db41c885936c",
+        "sha256:843e2d64d6c0f0c8a0f0f93c251dd4c7caf5e370575f1ad176b2fe7e6d8dd7ba",
+        "sha256:d2867a1d6695c0250469a815165144b14fe125e4dee2236061e14b0d7ca09ee0"
+      ],
+      "reason": "The card's [4] finding was restored in place of a bare marker: 'Anchor: Fixture profile selectors/adapters/decoder vocabulary.' re-cites the fixture profile region after the node image, runtime identity and adapter version moved to the v1.65.1-noble family at 0.21.12. The purpose, commentary and evidence boundary remain accurate.",
+      "sources": [
+        {
+          "blob": "e24db808dc1d2cae40a20d4f7b3f4c47592005da",
+          "path": "mcp/tests/repository_profile_test_support.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/repository_profile_test_support.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-PQNK02",
+      "items": [
+        "sha256:6ed11be96096cefdce2c7435d53d174474feb2aa9001cbc77ece16da6afddf6d"
+      ],
+      "reason": "The card's rule text and rationale do not pin the engine version. The default engine constant it describes as a declared identity now reads v0.21.12, and its eight symbol references were re-recorded mechanically against the candidate blob.",
+      "sources": [
+        {
+          "blob": "c55978d0c1f6ac3656af873596e343717d6127eb",
+          "path": "mcp/src/agents_remember/worktrees/modules/quality/dagger_authority.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/modules/quality/dagger_authority.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-QRWTF1",
+      "items": [
+        "sha256:dd064a6a219984972e744c19132a9255e90f7b878dbe0d8b732a96185b8769e4"
+      ],
+      "reason": "The new module card records the progress facts and the terminal-result renderers.",
+      "sources": [
+        {
+          "blob": "90715d500a632bde4ce79f916e0becd39576e5da",
+          "path": ".dagger/src/agents_remember_quality/profile_results.py"
+        }
+      ],
+      "subject": "onboarding:.dagger/src/agents_remember_quality/profile_results.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "210ea8d33523bf77fa3effd7c0cef70e8b430423",
+            "content": "sha256:b814382ec32eab1a50464de7254331e3e620755d2c01228875baadd12bdbe18d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "CONTRIBUTING.md"
+          },
+          "before": {
+            "blob": "2c4280f4370815bb0ddb627d814fa96da3ab36a5",
+            "content": "sha256:444b474f6c04bed8e3e74108892d19758e2b1809b751f872a87f70b0894c32b2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "CONTRIBUTING.md"
+          },
+          "id": "RLZ-FS0ZY3"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-T7K3QM",
+      "items": [
+        "sha256:d0219128c6cbc9c01956cd62fe6afc4d1abc1fd80c66ad943a58a5b378a3f031"
+      ],
+      "reason": "The whole-file presentation realization RLZ-FS0ZY3 on CONTRIBUTING.md was re-anchored at the candidate tree, where the certification section's engine pin and host-declaration example read v0.21.12. The rule's statement, conditions and exclusions are unchanged: the contributor text still says how to wait for background work and a second reader.",
+      "revision": 1,
+      "subject": "INV-7AAS8F"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-V5M0NX",
+      "items": [
+        "sha256:843e2d64d6c0f0c8a0f0f93c251dd4c7caf5e370575f1ad176b2fe7e6d8dd7ba"
+      ],
+      "reason": "NODE_FIXTURE.runtime_identity moved to node-playwright-v1.65.1-noble, the same runtime-identity family the profile now declares. Fixture-only alignment; no product behavior or invariant changes.",
+      "subject": "hunk:sha256:843e2d64d6c0f0c8a0f0f93c251dd4c7caf5e370575f1ad176b2fe7e6d8dd7ba"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-WCEYKW",
+      "items": [
+        "sha256:33227133842e808d50c1d7d47ff3523cb0babbcf9261362d55f5481ecca43124"
+      ],
+      "reason": "The test-facing DEFAULT_ENGINE_VERSION default moved to v0.21.12. The production authority reads AR_DAGGER_RUNTIME_AUTHORITY and refuses without it, so this declared identity only feeds the synthetic declaration tests; the dagger_authority card's statements are unchanged.",
+      "subject": "hunk:sha256:33227133842e808d50c1d7d47ff3523cb0babbcf9261362d55f5481ecca43124"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-XK14HW",
+      "items": [
+        "sha256:4c1560185ca26811a16c5e5592965868f8b0676024ef870c808b4ddd7846d7a8"
+      ],
+      "reason": "The changed lines subtract Coverage parallel-worker siblings of a declared coverage.data artifact from the exported inventory before the unexpected-name refusal; the allowance is narrow and the declared size ceiling still applies, as the card states.",
+      "subject": "hunk:sha256:4c1560185ca26811a16c5e5592965868f8b0676024ef870c808b4ddd7846d7a8"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "642fa1c4b9a9080d346c177356a3d2c4e8656c22",
+            "content": "sha256:e61fcf80357541c0460e134287063aea50911a587fd56707bfb008c9d4b86409",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "742a1478e5190c6157f3c60c0dcaf71438c1b712",
+            "content": "sha256:d2ebc450ab49fe5e37b924bf8873bc3aab90f1f92f9455089e26a93f33cb8f7d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-8ZDDHS"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-XQBC0W",
+      "items": [
+        "sha256:adb18866c87ed3dd799902436196b081b7c263bf0a6ba9df79c1f5f2afedc992"
+      ],
+      "reason": "The whole-file enforcement realization RLZ-8ZDDHS on mcp/certification-profile-v1.json was re-anchored at the candidate tree. The hook and checker still verify the configured minor and the unresolved uv base without invoking uv, and the profile still requires the runtime and candidate venv proofs by artifact name with refreshed digests.",
+      "revision": 2,
+      "subject": "INV-Y2SXDZ"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-Y72DD7",
+      "items": [
+        "sha256:bc7b4542732ab1bec0cddc3f6a412196f9b1c3c25a581396e87b320da2c2ce11"
+      ],
+      "reason": "The delete-only hunk removes lines made redundant by the timeout status rewrite; the card describes the resulting behavior and no invariant rested on the removed expressions.",
+      "subject": "hunk:sha256:bc7b4542732ab1bec0cddc3f6a412196f9b1c3c25a581396e87b320da2c2ce11"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-YX1NZ1",
+      "items": [
+        "sha256:5e85199ffee24f3aa0dbdceabf7c93605af8919460ab93e904a4db41c885936c"
+      ],
+      "reason": "The fixture node image reference moved to the v1.65.1-noble digest so the fixture matches the repository profile's node rails. Fixture-only alignment; no product behavior or invariant changes.",
+      "subject": "hunk:sha256:5e85199ffee24f3aa0dbdceabf7c93605af8919460ab93e904a4db41c885936c"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-Z6BNX9",
+      "items": [
+        "sha256:f1c613c2e1202635f9257a4ded9d9f6390f2b0d6271ce2edf9788fe73a8a2dad"
+      ],
+      "reason": "Reviewed the route overview against the candidate; its prose pins no Dagger, Playwright, Node or Codex version, so no statement needed to change.",
+      "sources": [
+        {
+          "blob": "642fa1c4b9a9080d346c177356a3d2c4e8656c22",
+          "path": "mcp/certification-profile-v1.json"
+        },
+        {
+          "blob": "1268afe99afbaf53d80c81aa434c3132f94db172",
+          "path": "mcp/pyproject.toml"
+        },
+        {
+          "blob": "8dfd309500914613785638d49cd6674c3dc7d4ed",
+          "path": "mcp/uv.lock"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "642fa1c4b9a9080d346c177356a3d2c4e8656c22",
+            "content": "sha256:e61fcf80357541c0460e134287063aea50911a587fd56707bfb008c9d4b86409",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "742a1478e5190c6157f3c60c0dcaf71438c1b712",
+            "content": "sha256:d2ebc450ab49fe5e37b924bf8873bc3aab90f1f92f9455089e26a93f33cb8f7d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-VY12CQ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-Z8BG1W",
+      "items": [
+        "sha256:0968b0f9949acf23e9969f8890627ab79af581f525abb300ef3a86d22f93333c"
+      ],
+      "reason": "The whole-file primary-authority realization RLZ-VY12CQ on mcp/certification-profile-v1.json was re-anchored at the candidate tree after the profile's adapter version, runtime digest, rail digests and profile digest were renewed. The rule is unchanged: the Gate-1 rail still runs the neutral python-typecheck adapter with Pyrefly.",
+      "revision": 1,
+      "subject": "INV-8B9XTK"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ZBZXWE",
+      "items": [
+        "sha256:2b9799d2b59f5886b6115f27d2170422834d401f4d4b7667543b991a816d1ed6"
+      ],
+      "reason": "The card's exact Python pin is dagger-io==0.21.12 and its declared-constraint sentence reflects the candidate test at its new symbol anchor.",
+      "sources": [
+        {
+          "blob": "ca8c282d13c88861333890ab41a787b2482998d3",
+          "path": "mcp/tests/test_dependency_refresh_automation.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_dependency_refresh_automation.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ZP96C7",
+      "items": [
+        "sha256:dafd988a74c12bd082c020d3d5d591567ba9f1a5482ccb3201c7de5bf21bff99"
+      ],
+      "reason": "The module's PLAYWRIGHT_IMAGE reference moved to the v1.65.1-noble digest. The image is a declared runtime input whose digest the certification profile carries; the change alters no command, boundary or contract this file owns.",
+      "subject": "hunk:sha256:dafd988a74c12bd082c020d3d5d591567ba9f1a5482ccb3201c7de5bf21bff99"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:8d5609870ef0208a867b0a2eca47447f1d21726a89704b0bce5550a1e6f4ab88",
+      "record": "DPD-78737N",
+      "revision": 35,
+      "writer": {
+        "at": "2026-11-28T19:10:17+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L20",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "1cd6cc6f-c4eb-43e4-8870-98d12d57fb61",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:df770d98827b196dbd22dc2ee6aa5a035c73e2ef70cd6ca63234ec3a0e9f4ce7",
+      "record": "DPD-78737N",
+      "revision": 39,
+      "writer": {
+        "at": "2026-11-29T13:21:46+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L20",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "7c1e5a42-33d9-4f0e-9a51-2f8b6c4d1e07",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:bf08fa73f97c5a2e07e44fc42f37d87594a6a4b6402542fe5626a59c7bcabe43",
+      "record": "INV-FRMTDQ",
+      "revision": 2,
+      "writer": {
+        "at": "2026-11-29T07:20:51+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L20",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "1cd6cc6f-c4eb-43e4-8870-98d12d57fb61",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    }
+  ]
+}

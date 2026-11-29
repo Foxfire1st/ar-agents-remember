@@ -197,7 +197,9 @@ No cross-repository evidence is required for these file-local claims.
 
 - The enclosure-contract frontmatter helpers; canonical leaf documents and masters are parsed separately as JSON. [12]
 
+
 - The lane this module's contract suite is registered in, so the fail-closed manifest admits it. Source caption: "mcp/tests/test_record_integrity.py" [26]
+
 
 
 - The status sets select recognized comparison cases; they do not reject every unknown status. [4]

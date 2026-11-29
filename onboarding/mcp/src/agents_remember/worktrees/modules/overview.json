@@ -834,7 +834,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a1748d36eb104418d424c84a97a233c890f77a33",
+            "blob": "c190919826a06fcbed1932bdad7607c3ce26dfc4",
             "content": "sha256:66d9281ef991b3801ffcfcbfae2e8c284d2cecd88fc9bb7b40f0f74c97681e1e",
             "locator": {
               "kind": "symbol",
@@ -847,12 +847,12 @@
       ]
     },
     "36": {
-      "note": "Executed outcomes distinguish unavailable streams and retain exact bytes/files.",
+      "note": "Retained reference account (no fresh execution or acceptance inferred): Executed outcomes distinguish unavailable streams and retain exact bytes/files.",
       "targets": [
         {
           "anchor": {
-            "blob": "bfb585d3ae1af98961d68cd9c6582e794c2c3b3f",
-            "content": "sha256:b2371531209912d79c06c9c2fc3a20e83a2e3c4ad3077f860b37d5a624f098ce",
+            "blob": "774b42850790714023934ebdc4dc0da57096a3f8",
+            "content": "sha256:afd4f4c0b1b9bf67fb78778f8a182c18bceace00bad5e477e1998e499b1fa04d",
             "locator": {
               "kind": "symbol",
               "name": "terminal_rail_outcome"
@@ -863,7 +863,7 @@
         },
         {
           "anchor": {
-            "blob": "bfb585d3ae1af98961d68cd9c6582e794c2c3b3f",
+            "blob": "774b42850790714023934ebdc4dc0da57096a3f8",
             "content": "sha256:6f95a881607821071a8b5a9866497ec5e9e9688c4afd801ab7cab96cd3016487",
             "locator": {
               "kind": "symbol",
@@ -875,7 +875,7 @@
         },
         {
           "anchor": {
-            "blob": "bfb585d3ae1af98961d68cd9c6582e794c2c3b3f",
+            "blob": "774b42850790714023934ebdc4dc0da57096a3f8",
             "content": "sha256:de7dc0d57af7afd70c01cb53b05ed6095fb48507b9af984459c9baa19350198d",
             "locator": {
               "kind": "symbol",
@@ -1009,7 +1009,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8832962819beec0b2b58f339a889576e2888a49d",
+            "blob": "90715d500a632bde4ce79f916e0becd39576e5da",
             "content": "sha256:675909a5a6e12be79277969b957c9898acc9dd7228bd836ca330652a71e7c3d6",
             "locator": {
               "end": 30,
