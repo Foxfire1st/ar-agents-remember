@@ -145,8 +145,8 @@
         "sha256:30ce4a528aa3f215e6d7085623082d45027cab64e8b2d76abb6d23b4e9ecc01e",
         "sha256:d04967769a8f1f95fa838a489d0422b4ab1235498b838d1a2936aff6fc091daf"
       ],
-      "reason": "Re-confirmed CONTRIBUTING.md at the 5400 candidate (code tree 7ca786ce): the certification section still pins the Dagger engine and host-declaration example at v0.21.12, its worktree/closeout/checking instructions stand, and all recorded links resolve at the new tree. The profile's python-suite timeoutSeconds moved 3600->5400, its canonical profileDigest is now 4832930002deccc0192383f7ab4c4143ee7b2ebbe3ca581abae2be266390d7bc, and the 197 declared test consumers are unchanged.",
-      "revision": 40,
+      "reason": "Re-confirmed CONTRIBUTING.md at the frozen 69b2eea candidate on base ad6b2db2e: the certification section still pins the Dagger engine and host-declaration example at v0.21.12, its worktree/closeout/checking instructions stand, and every recorded link resolves at the frozen tree. The profile's python-suite timeoutSeconds is 5400, its canonical profileDigest is 4832930002deccc0192383f7ab4c4143ee7b2ebbe3ca581abae2be266390d7bc, and the 197 declared test consumers are unchanged.",
+      "revision": 41,
       "subject": "DPD-78737N"
     },
     {
@@ -237,7 +237,7 @@
         "sha256:b19912ac599a9c0460aac567fdd0643e4f3e3c318a66ddf88bad2a996010a638",
         "sha256:ff4bc8c318fee77caaa7c8899d252cd907a09009fa52f72db5cb4e2d38d2ed6f"
       ],
-      "reason": "The 5400 ruling edited the profile's python-suite timeoutSeconds from 3600 to 5400, moving the canonical profileDigest at line 112 to 4832930002deccc0192383f7ab4c4143ee7b2ebbe3ca581abae2be266390d7bc and the profile blob to bd3eaaf5; the selector configurationDigest at line 3180 remains 5a2652c4e326f806c463ec8233cfef021f523e2a1b57285f556cc04dafd56e8c and still equals ownership_configuration_digest(). RLZ-DWBCCP and RLZ-NWT7HW were re-anchored at their own lines, and RLZ-0D0535 on REPOSITORY_TEST_INPUT_CONSUMERS still carries the 197-entry declaration unchanged.",
+      "reason": "The profile's python-suite timeoutSeconds is 5400 and its canonical profileDigest at line 112 is 4832930002deccc0192383f7ab4c4143ee7b2ebbe3ca581abae2be266390d7bc; the selector configurationDigest at line 3180 remains 5a2652c4e326f806c463ec8233cfef021f523e2a1b57285f556cc04dafd56e8c and still equals ownership_configuration_digest(). At the frozen 69b2eea candidate the profile blob is bd3eaaf5 and both realization anchors are unchanged, as is RLZ-0D0535 on REPOSITORY_TEST_INPUT_CONSUMERS with the 197-entry declaration.",
       "revision": 2,
       "subject": "INV-FRMTDQ"
     },
@@ -322,7 +322,7 @@
       "items": [
         "sha256:2273b0c0f1672771f68c2e0c043887fe74a1b8a6ca7a2180de0798c2c5d026f6"
       ],
-      "reason": "The profile card's references and its five realization anchors were re-measured at the 5400 candidate: the python-suite timeout row and the canonical profileDigest line moved, while the selector configurationDigest and the other rows are unchanged, so the card's statements still bind the current profile.",
+      "reason": "The profile card's references and five realization anchors bind the frozen 69b2eea profile (blob bd3eaaf5): the python-suite timeout row and the canonical profileDigest line are 5400/48329300..., the selector configurationDigest is unchanged at 5a2652c4..., and the card's statements still describe the declaration.",
       "sources": [
         {
           "blob": "bd3eaaf54a990f8cd4db07afd8160a76f7d9862f",
@@ -846,7 +846,7 @@
       "items": [
         "sha256:f1c613c2e1202635f9257a4ded9d9f6390f2b0d6271ce2edf9788fe73a8a2dad"
       ],
-      "reason": "The mcp overview's row still binds the three changed package-declaration sources at the 5400 candidate; the profile timeout edit changes no package-overview statement.",
+      "reason": "The mcp overview's row binds the frozen 69b2eea package-declaration sources (profile bd3eaaf5, pyproject 1268afe9, uv.lock 8dfd3095); the profile timeout edit changes no package-overview statement.",
       "sources": [
         {
           "blob": "bd3eaaf54a990f8cd4db07afd8160a76f7d9862f",
@@ -984,6 +984,25 @@
       "revision": 40,
       "writer": {
         "at": "2026-11-29T15:29:37+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L20",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "7c1e5a42-33d9-4f0e-9a51-2f8b6c4d1e07",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:866b93f743c4549167f996a739b05e3fbacc3f9ba08fca489fbd33c62095e811",
+      "record": "DPD-78737N",
+      "revision": 41,
+      "writer": {
+        "at": "2026-11-29T17:51:13+01:00",
         "by": "agent",
         "effort": "unknown",
         "harness": "hermes",
