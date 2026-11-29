@@ -13,7 +13,7 @@
 ### Logic
 
 - `add_arguments` declares two required mutually exclusive groups: the source (`--memory-root` or `--repository`, with `--revision`) and the cache (`--cache-dir` or `--coordination-root`).
-- `run` refuses `--repository` without `--revision` (exit 2), opens a `KnowledgeIndexCache`, calls `for_directory` or `for_git_tree`, and prints one JSON object: `key`, `path`, `reused`, `state`, `converted`, `problems`, the build's `records`/`entries`/`historyRows` counts (`null` on reuse) and `seconds`.
+- `run` refuses `--repository` without `--revision` (exit 2), opens a `KnowledgeIndexCache`, calls `for_directory` or `for_git_tree`, and prints one JSON object: `key`, `path`, `namespace`, `servingDigest`, `reused`, `state`, `converted`, `problems`, the build's `records`/`entries`/`historyRows` counts (`null` on reuse) and `seconds`.
 - A `MemoryTreeError` or `OSError` — including a cache location inside a Git working tree — prints `{"error": …}` and exits 2.
 
 ### Conventions

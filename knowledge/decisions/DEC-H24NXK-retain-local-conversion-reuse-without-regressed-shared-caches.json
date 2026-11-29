@@ -64,8 +64,8 @@
       "alternative": 1,
       "relation": "reconsider_on",
       "target": {
-        "blob": "a6b93b3887fe901144df4e6389047cb8404a0085",
-        "content": "sha256:10bbb5d6da316ef381df3ab57dd9c0ac66eca5d1b9350c29750a93209a65d6ed",
+        "blob": "cb87a7fa7ca0acce616f3741e047de5b116a78da",
+        "content": "sha256:c19dbe20391954f76b8ced39a943bff10bb16726284d6ccd3171f2e454379618",
         "locator": {
           "kind": "file"
         },
@@ -123,19 +123,22 @@
     "leaf": "260928-MIK-L59",
     "task": "260928-MIK"
   },
-  "revision": 11,
+  "revision": 12,
   "schema": "ar-decision/v1",
   "status": "active",
   "supersedes": [],
   "writer": {
-    "at": "2026-11-27T21:03:08+01:00",
+    "at": "2026-11-29T13:04:51+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261112-KNO-L11",
-    "model": "gemini-4-neon-high",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261128-LRL-L2",
+    "model": "deepseek:deepseek-flash",
     "role": "curator",
-    "seat": "c9c2f2d2-1ee8-5762-8204-92ac38c65042",
-    "task": "261112-KNO"
+    "seat": "7d44fda4-1475-53b4-8529-f8d9e5e3ac2e",
+    "task": "261128-LRL",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
   }
 }

@@ -25,12 +25,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d35acc4f3e60075ddd21d6fc91e05ee30a9739ee",
+            "blob": "a3c1c56abe4c12a6edaf9121fec2bf2d60702969",
             "content": "sha256:180f6b20120e23836587447f5aca479a3d6eaad25b8250f9e364bdcb2086892e",
             "locator": {
-              "end": 353,
+              "end": 359,
               "kind": "line_range",
-              "start": 342
+              "start": 348
             },
             "path": "mcp/src/agents_remember/memory/knowledge_index/query.py"
           },
@@ -38,12 +38,12 @@
         },
         {
           "anchor": {
-            "blob": "d35acc4f3e60075ddd21d6fc91e05ee30a9739ee",
+            "blob": "a3c1c56abe4c12a6edaf9121fec2bf2d60702969",
             "content": "sha256:3221a86238001c33500bbad81bf286b5bab780327c041996360bcfce6afdbc36",
             "locator": {
-              "end": 367,
+              "end": 373,
               "kind": "line_range",
-              "start": 355
+              "start": 361
             },
             "path": "mcp/src/agents_remember/memory/knowledge_index/query.py"
           },
