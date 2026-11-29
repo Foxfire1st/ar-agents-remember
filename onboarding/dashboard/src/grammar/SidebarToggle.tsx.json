@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "2e696ca5b2ebe948a00eedcdfd5893b121074fad",
+        "blob": "b28e711c9da97d4a8bfeee3c5d43ea1c20e36510",
         "content": "sha256:8008b51e5e6bde95003b2dced8908986e23dbd13bb8e4ac561d4eab73d5fcfe7",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "2e696ca5b2ebe948a00eedcdfd5893b121074fad",
+        "blob": "b28e711c9da97d4a8bfeee3c5d43ea1c20e36510",
         "content": "sha256:809122a7e20f9531f7fcc8300a6c87d3cb25221e0e745acd52ed23ed48bd09eb",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,25 @@
     },
     {
       "anchor": {
-        "blob": "2e696ca5b2ebe948a00eedcdfd5893b121074fad",
+        "blob": "b28e711c9da97d4a8bfeee3c5d43ea1c20e36510",
+        "content": "sha256:a5d87fcbd2418edbc9fb60156a1e27e081fd15f0c131368e6979b4c0ef4ce091",
+        "locator": {
+          "kind": "symbol",
+          "name": "useSidebarPanelLayout"
+        }
+      },
+      "id": "RLZ-4RNM0E",
+      "invariant": "INV-G4CKZ7",
+      "origin": {
+        "handoffEntry": "L14-R1-F1",
+        "leaf": "261125-DEP-L14"
+      },
+      "rationale": "The shared hook owns the group ref and the layout callback: it takes a user-interaction collapse as setOpen(false), restores the layout from before the drag, collapses from that size and skips persistence, so every resizable sidebar page gets the same hide.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "b28e711c9da97d4a8bfeee3c5d43ea1c20e36510",
         "content": "sha256:5f28c53827723bfb872e35bb22501f7b5afcbde7ca58bf77d9dbcd19d440ba35",
         "locator": {
           "kind": "symbol",
@@ -57,11 +75,29 @@
     },
     {
       "anchor": {
-        "blob": "2e696ca5b2ebe948a00eedcdfd5893b121074fad",
-        "content": "sha256:2a996d4ae1a4fec70f96b26dd952717b2ed8896cf2ca3af5347ccde8c290721f",
+        "blob": "b28e711c9da97d4a8bfeee3c5d43ea1c20e36510",
+        "content": "sha256:809122a7e20f9531f7fcc8300a6c87d3cb25221e0e745acd52ed23ed48bd09eb",
         "locator": {
           "kind": "symbol",
-          "name": "sidebarPanelProps"
+          "name": "sidebarHandleProps"
+        }
+      },
+      "id": "RLZ-DDCD3V",
+      "invariant": "INV-8QBF57",
+      "origin": {
+        "handoffEntry": "DEP-R13@v1 §3",
+        "leaf": "261125-DEP-L14"
+      },
+      "rationale": "The handle props hide and disable the separator while the sidebar is hidden, which is the other half of the same contract: nothing of the hidden panel may stay draggable or tabbable.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "b28e711c9da97d4a8bfeee3c5d43ea1c20e36510",
+        "content": "sha256:ad7160e0c3e5c47b41d3bd466f5c8c4c4dca94e089f1f64ca87935bdf41fe5c8",
+        "locator": {
+          "kind": "symbol",
+          "name": "useSidebarPanelProps"
         }
       },
       "id": "RLZ-KWB85J",
@@ -70,12 +106,12 @@
         "handoffEntry": "RP16",
         "leaf": "260928-MIK-L89"
       },
-      "rationale": "Hides a resizable sidebar in place and removes it from interaction with display:none, aria-hidden and inert, leaving the main panel its flex share.",
+      "rationale": "Returns the collapse contract a resizable sidebar panel spreads: collapsible, a zero collapsed size, its own panel ref, and aria-hidden/inert while hidden, so the panel stays mounted and the main panel takes the released row.",
       "role": "enforcement"
     },
     {
       "anchor": {
-        "blob": "2e696ca5b2ebe948a00eedcdfd5893b121074fad",
+        "blob": "b28e711c9da97d4a8bfeee3c5d43ea1c20e36510",
         "content": "sha256:0dbb21f019aea950c7fda0e89a710b698f228c2e6c63ccf5eeac7fc8a2ef802b",
         "locator": {
           "kind": "symbol",
@@ -90,6 +126,24 @@
       },
       "rationale": "Names exactly one dashboard page-and-side storage key, cockpit.sidebar.<page>.<side>.",
       "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "b28e711c9da97d4a8bfeee3c5d43ea1c20e36510",
+        "content": "sha256:ad7160e0c3e5c47b41d3bd466f5c8c4c4dca94e089f1f64ca87935bdf41fe5c8",
+        "locator": {
+          "kind": "symbol",
+          "name": "useSidebarPanelProps"
+        }
+      },
+      "id": "RLZ-WBKGKN",
+      "invariant": "INV-8QBF57",
+      "origin": {
+        "handoffEntry": "DEP-R13@v1 §3",
+        "leaf": "261125-DEP-L14"
+      },
+      "rationale": "The hook returns the collapse contract every sidebar panel spreads: collapsible, the zero collapsed size, the panel ref, and the aria-hidden/inert state that keeps a hidden panel out of reach.",
+      "role": "primary-authority"
     }
   ],
   "references": {
@@ -98,12 +152,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2e696ca5b2ebe948a00eedcdfd5893b121074fad",
+            "blob": "b28e711c9da97d4a8bfeee3c5d43ea1c20e36510",
             "content": "sha256:8008b51e5e6bde95003b2dced8908986e23dbd13bb8e4ac561d4eab73d5fcfe7",
             "locator": {
-              "end": 68,
+              "end": 75,
               "kind": "line_range",
-              "start": 45
+              "start": 52
             }
           },
           "kind": "code"
@@ -111,16 +165,16 @@
       ]
     },
     "2": {
-      "note": "Hide in place and remove reachability\n\nAnchor: \"export function sidebarPanelProps(open: boolean) {\"",
+      "note": "Hide in place and remove reachability.",
       "targets": [
         {
           "anchor": {
-            "blob": "2e696ca5b2ebe948a00eedcdfd5893b121074fad",
-            "content": "sha256:0c9c708770e90301e95c8acc364a3972d8fcf6083b308d366ed2494babf68249",
+            "blob": "b28e711c9da97d4a8bfeee3c5d43ea1c20e36510",
+            "content": "sha256:ad7160e0c3e5c47b41d3bd466f5c8c4c4dca94e089f1f64ca87935bdf41fe5c8",
             "locator": {
-              "end": 80,
+              "end": 101,
               "kind": "line_range",
-              "start": 70
+              "start": 84
             }
           },
           "kind": "code"
@@ -132,12 +186,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2e696ca5b2ebe948a00eedcdfd5893b121074fad",
+            "blob": "b28e711c9da97d4a8bfeee3c5d43ea1c20e36510",
             "content": "sha256:5f28c53827723bfb872e35bb22501f7b5afcbde7ca58bf77d9dbcd19d440ba35",
             "locator": {
-              "end": 140,
+              "end": 211,
               "kind": "line_range",
-              "start": 115
+              "start": 186
             }
           },
           "kind": "code"

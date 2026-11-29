@@ -375,12 +375,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "648f6602bcdc257fe64e101bceaa191a03cac2bb",
+            "blob": "532fb12fd634bac7552fdd7353e9865ce339a376",
             "content": "sha256:06a67c632b602d07cfac5d4d9d68bc41b1ccc49755c8de3da23a46a236adaa70",
             "locator": {
-              "end": 835,
+              "end": 837,
               "kind": "line_range",
-              "start": 835
+              "start": 837
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -434,12 +434,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "648f6602bcdc257fe64e101bceaa191a03cac2bb",
+            "blob": "532fb12fd634bac7552fdd7353e9865ce339a376",
             "content": "sha256:06a67c632b602d07cfac5d4d9d68bc41b1ccc49755c8de3da23a46a236adaa70",
             "locator": {
-              "end": 835,
+              "end": 837,
               "kind": "line_range",
-              "start": 835
+              "start": 837
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -481,8 +481,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "dd378fb0c44e8f1686fec69573abcf7d95783a14",
-            "content": "sha256:f0a172ef74f4abababf541900029aa0eb8744ef24d1d38195f25a65ff293238c",
+            "blob": "7e4d5f2ab56addb7d5706d7f0d7d51bd701358cf",
+            "content": "sha256:6d46ad15ac776593ed428840117fda401172672ec98fd1cc6dd4ed715bb68e7f",
             "locator": {
               "kind": "symbol",
               "name": "REPOSITORY_TEST_INPUT_CONSUMERS"
@@ -493,12 +493,12 @@
         },
         {
           "anchor": {
-            "blob": "dd378fb0c44e8f1686fec69573abcf7d95783a14",
+            "blob": "7e4d5f2ab56addb7d5706d7f0d7d51bd701358cf",
             "content": "sha256:9d09ab9899aa01dae2331e6de03728a08c81eb1ec8b7ff5b67f7e6d188480c27",
             "locator": {
-              "end": 692,
+              "end": 693,
               "kind": "line_range",
-              "start": 682
+              "start": 683
             },
             "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
           },
@@ -506,8 +506,8 @@
         },
         {
           "anchor": {
-            "blob": "860fb00c8deb3a6c1ab3ad652afd5fb90e2ac4b6",
-            "content": "sha256:ca63fe38ceeb458c3ad12e2c7474e0f63acbaca3555034f354282266bbf4567b",
+            "blob": "ba68f27fe27321dc8d24204fda88dfa7306c90d3",
+            "content": "sha256:7e9077b94abd78a85e51b30b1915a25d15a798c6193d42a46b82fa6469066a8b",
             "locator": {
               "kind": "file"
             },
@@ -522,8 +522,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "dd378fb0c44e8f1686fec69573abcf7d95783a14",
-            "content": "sha256:f0a172ef74f4abababf541900029aa0eb8744ef24d1d38195f25a65ff293238c",
+            "blob": "7e4d5f2ab56addb7d5706d7f0d7d51bd701358cf",
+            "content": "sha256:6d46ad15ac776593ed428840117fda401172672ec98fd1cc6dd4ed715bb68e7f",
             "locator": {
               "kind": "symbol",
               "name": "REPOSITORY_TEST_INPUT_CONSUMERS"
@@ -534,12 +534,12 @@
         },
         {
           "anchor": {
-            "blob": "dd378fb0c44e8f1686fec69573abcf7d95783a14",
+            "blob": "7e4d5f2ab56addb7d5706d7f0d7d51bd701358cf",
             "content": "sha256:9d09ab9899aa01dae2331e6de03728a08c81eb1ec8b7ff5b67f7e6d188480c27",
             "locator": {
-              "end": 692,
+              "end": 693,
               "kind": "line_range",
-              "start": 682
+              "start": 683
             },
             "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
           },
@@ -547,8 +547,8 @@
         },
         {
           "anchor": {
-            "blob": "860fb00c8deb3a6c1ab3ad652afd5fb90e2ac4b6",
-            "content": "sha256:ca63fe38ceeb458c3ad12e2c7474e0f63acbaca3555034f354282266bbf4567b",
+            "blob": "ba68f27fe27321dc8d24204fda88dfa7306c90d3",
+            "content": "sha256:7e9077b94abd78a85e51b30b1915a25d15a798c6193d42a46b82fa6469066a8b",
             "locator": {
               "kind": "file"
             },

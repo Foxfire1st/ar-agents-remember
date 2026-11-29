@@ -73,7 +73,7 @@ path. The per-column `keyPrefix` keeps the code column and the sidecar column's 
 
 
 
-- The screen that mounts it for the file + partner columns. Anchor: `ChangeSetViewer` [9]
+- The screen that mounts it for the file + partner columns. [9]
 
 
 

@@ -1,0 +1,1457 @@
+{
+  "closed": false,
+  "leaf": "261125-DEP-L14",
+  "rows": [
+    {
+      "disposition": "no_impact",
+      "id": "ROW-0AE1Z5",
+      "items": [
+        "sha256:4e85f0582582785cfbdd11e8693c46601ac70a33078cdb60d6fa2094519bff01"
+      ],
+      "reason": "The change-set overview describes the comparison page's reads and columns, not the panel component names, so it stands as written.",
+      "sources": [
+        {
+          "blob": "df79ca5f2ffbd6591ccf8382d70532e547066d7f",
+          "path": "dashboard/src/panels/changeset/ChangeSetViewer.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/changeset/overview"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-1J37QC",
+      "items": [
+        "sha256:4d8543abe1e7d97fccd61c22359d5ba432b34576c76d33d85f6141a447ab9532",
+        "sha256:7a5424d1db9db823936ed6735807ca12745d8e63a9bc96438f5446c5b14a8933",
+        "sha256:dcd9b18895a5157b69add7051430959fabb19d34c5c40f7f51d4478a63bfe8f9"
+      ],
+      "reason": "The lock is generated, not hand-edited: its three hunks record the resolved react-resizable-panels 4.27.0 entry and its dependency edge, and the card's description of the resolution record stays true.",
+      "sources": [
+        {
+          "blob": "831f279ec3d787c2c82eb4e122caa371c29c31d0",
+          "path": "dashboard/package-lock.json"
+        }
+      ],
+      "subject": "onboarding:dashboard/package-lock.json"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-1SQ4G7",
+      "items": [
+        "sha256:d02602d0dc2c26dff792cba2067afa74d198cbf4cfa4d40e13d0e592a4bc17f8"
+      ],
+      "reason": "The hunk adds the shared panel and layout hooks to ReaderLayout; INV-8QBF57's realization at ReaderLayout records the hide it implements, and the two hook calls carry no separate rule.",
+      "subject": "hunk:sha256:d02602d0dc2c26dff792cba2067afa74d198cbf4cfa4d40e13d0e592a4bc17f8"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-1SHA9Y",
+          "revision": 1
+        },
+        {
+          "id": "INV-2K9NMR",
+          "revision": 2
+        },
+        {
+          "id": "INV-31006K",
+          "revision": 1
+        },
+        {
+          "id": "INV-4GFK5N",
+          "revision": 1
+        },
+        {
+          "id": "INV-58S9SG",
+          "revision": 1
+        },
+        {
+          "id": "INV-5RTVBT",
+          "revision": 1
+        },
+        {
+          "id": "INV-6S9JG5",
+          "revision": 1
+        },
+        {
+          "id": "INV-75Y48P",
+          "revision": 1
+        },
+        {
+          "id": "INV-79SPV4",
+          "revision": 3
+        },
+        {
+          "id": "INV-811GC5",
+          "revision": 1
+        },
+        {
+          "id": "INV-9HMJ13",
+          "revision": 1
+        },
+        {
+          "id": "INV-9VPYCZ",
+          "revision": 2
+        },
+        {
+          "id": "INV-A9V761",
+          "revision": 1
+        },
+        {
+          "id": "INV-CC4HSS",
+          "revision": 1
+        },
+        {
+          "id": "INV-DYDMDD",
+          "revision": 2
+        },
+        {
+          "id": "INV-EF52CQ",
+          "revision": 2
+        },
+        {
+          "id": "INV-HC2KB7",
+          "revision": 2
+        },
+        {
+          "id": "INV-J1DFZS",
+          "revision": 1
+        },
+        {
+          "id": "INV-K2NVKC",
+          "revision": 1
+        },
+        {
+          "id": "INV-KBXRZC",
+          "revision": 2
+        },
+        {
+          "id": "INV-NGZMXY",
+          "revision": 1
+        },
+        {
+          "id": "INV-P4Z520",
+          "revision": 2
+        },
+        {
+          "id": "INV-S545PW",
+          "revision": 3
+        },
+        {
+          "id": "INV-STW97J",
+          "revision": 1
+        },
+        {
+          "id": "INV-TEDBFZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-VFT6GP",
+          "revision": 1
+        },
+        {
+          "id": "INV-VPD8AJ",
+          "revision": 2
+        },
+        {
+          "id": "INV-VQFVF8",
+          "revision": 1
+        },
+        {
+          "id": "INV-YZZEZY",
+          "revision": 1
+        },
+        {
+          "id": "INV-Z938DS",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-2QCSR4",
+      "items": [
+        "sha256:bff3b18a10967b3a999c5499c1a10a3c759c5361088e683ecc28b98e6afea2ed"
+      ],
+      "reason": "Every member was examined at its current revision; the v4 panel upgrade changes no guarantee the family states and no route it names.",
+      "revision": 2,
+      "subject": "FAM-AWDGE2"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-4KS03K",
+      "items": [
+        "sha256:dc350c8452deccebeeaf6dfab70dd4adf0dace202c622231e5f0149016a1193e"
+      ],
+      "reason": "The pane's prose and conventions now name the v4 Group/Separator components, percentage sizes and useDefaultLayout for fileviewer.dualpane.",
+      "sources": [
+        {
+          "blob": "487b835ece2538dfb7cf2a5ba45816b7f82dd689",
+          "path": "dashboard/src/panels/file-viewer/DualPane.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/file-viewer/DualPane.tsx"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-65JEFV",
+      "items": [],
+      "reason": "The card's alias explanation now names the single v4 ESM build path node_modules/react-resizable-panels/dist/react-resizable-panels.js instead of a separate browser development build, and its evidence range is re-anchored at the candidate.",
+      "sources": [
+        {
+          "blob": "dcecc21533705201fe205b8257be883a82699824",
+          "path": "dashboard/vitest.config.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/vitest.config.ts"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-668Z33",
+      "items": [
+        "sha256:c3de2e9bd7f5e86fdac7b6a63884d945f4a3f4234beaf7b6cc164b461d2bc1ea"
+      ],
+      "reason": "The directory overview's SidebarToggle construction bullet now states the collapse-based hide and the drag-hide reconciliation instead of removing the panel from layout.",
+      "sources": [
+        {
+          "blob": "b28e711c9da97d4a8bfeee3c5d43ea1c20e36510",
+          "path": "dashboard/src/grammar/SidebarToggle.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/grammar/overview"
+    },
+    {
+      "considered": [
+        "FAM-98S8TF",
+        "FAM-AWDGE2",
+        "FAM-EASWS6",
+        "FAM-KYDGK6",
+        "FAM-R6R095RW"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-6B27WC",
+      "items": [
+        "sha256:26468a2bcf72da38c80f54073dbfbe535165337ae38825cf8883a5b31fe868b2"
+      ],
+      "reason": "The rule states a dashboard panel-local obligation; each family this change reached governs a different surface (test guards, the comparison page, the viewer, the knowledge document or the review workspace) and none lists it, so it joins no family.",
+      "revision": 1,
+      "subject": "membership:INV-7WZB6F"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "be92273878df8ba77be43d2864ffe934d9e5e04c",
+            "content": "sha256:0a2f6643a9cbe254f503218ea5d3ad0d3389af851abc6167397cedf4744889f6",
+            "locator": {
+              "kind": "symbol",
+              "name": "opens wide citations beside unchanged prose, and phone citations as a page with Browse navigation"
+            },
+            "path": "dashboard/src/panels/knowledge-reader/KnowledgeReader.test.tsx"
+          },
+          "before": {
+            "blob": "15e507a03300de2994d51d3c9ef5f0c0f92757e2",
+            "content": "sha256:6b6df921134cf9a495857cd2e79a5c282fae89e53ce6d87e898c4325ae79e819",
+            "locator": {
+              "kind": "symbol",
+              "name": "opens wide citations beside unchanged prose, and phone citations as a page with Browse navigation"
+            },
+            "path": "dashboard/src/panels/knowledge-reader/KnowledgeReader.test.tsx"
+          },
+          "id": "PRF-JAXE78"
+        },
+        {
+          "after": {
+            "blob": "8b6b47333c3cd9eee3d775cc310cd98e399bde6b",
+            "content": "sha256:ad6206798474e35d70c6df0a919249905403c45baffafe737fd9279b01241003",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/panels/file-viewer/FileViewer.tsx"
+          },
+          "before": {
+            "blob": "28cb6dd831efd6bab220c0265ac517df832899ae",
+            "content": "sha256:0295d01571e1af9b60e0fdfe508e3d5d0d2b158a2e03358576620714dcd3d44c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/panels/file-viewer/FileViewer.tsx"
+          },
+          "id": "RLZ-6XBP0S"
+        },
+        {
+          "after": {
+            "blob": "96cca80f6952e25677774d05e11c4271824ed470",
+            "content": "sha256:950f64894e0c809fdf6a0991805ca51340e60200acb7433fac7321622273d620",
+            "locator": {
+              "kind": "symbol",
+              "name": "ReaderDocument"
+            },
+            "path": "dashboard/src/panels/knowledge-reader/KnowledgeReader.tsx"
+          },
+          "before": {
+            "blob": "a4f07bffe14341a99eb320bdf2a28ac21454914a",
+            "content": "sha256:9f7d70a012886623f6f19abb1cbf39a131685cb17e63b54f0d93c41fb6974e8f",
+            "locator": {
+              "kind": "symbol",
+              "name": "ReaderDocument"
+            },
+            "path": "dashboard/src/panels/knowledge-reader/KnowledgeReader.tsx"
+          },
+          "id": "RLZ-787PSC"
+        },
+        {
+          "after": {
+            "blob": "96cca80f6952e25677774d05e11c4271824ed470",
+            "content": "sha256:06f00df488e412356186830ebd592ed7d953a5952a948f4c2ae6feab37ee7670",
+            "locator": {
+              "kind": "symbol",
+              "name": "ReaderTree"
+            },
+            "path": "dashboard/src/panels/knowledge-reader/KnowledgeReader.tsx"
+          },
+          "before": {
+            "blob": "a4f07bffe14341a99eb320bdf2a28ac21454914a",
+            "content": "sha256:3e9bb9bcb30ab2cd4dacad822ff1d85f5501fe8891cc0310ce83070eb2124bb8",
+            "locator": {
+              "kind": "symbol",
+              "name": "ReaderTree"
+            },
+            "path": "dashboard/src/panels/knowledge-reader/KnowledgeReader.tsx"
+          },
+          "id": "RLZ-DT31E4"
+        },
+        {
+          "after": {
+            "blob": "b28e711c9da97d4a8bfeee3c5d43ea1c20e36510",
+            "content": "sha256:ad7160e0c3e5c47b41d3bd466f5c8c4c4dca94e089f1f64ca87935bdf41fe5c8",
+            "locator": {
+              "kind": "symbol",
+              "name": "useSidebarPanelProps"
+            },
+            "path": "dashboard/src/grammar/SidebarToggle.tsx"
+          },
+          "before": {
+            "blob": "2e696ca5b2ebe948a00eedcdfd5893b121074fad",
+            "content": "sha256:2a996d4ae1a4fec70f96b26dd952717b2ed8896cf2ca3af5347ccde8c290721f",
+            "locator": {
+              "kind": "symbol",
+              "name": "sidebarPanelProps"
+            },
+            "path": "dashboard/src/grammar/SidebarToggle.tsx"
+          },
+          "id": "RLZ-KWB85J"
+        },
+        {
+          "after": {
+            "blob": "df79ca5f2ffbd6591ccf8382d70532e547066d7f",
+            "content": "sha256:c75d5217d2f14ff441530799fbddd859ee4689e7720a1dc4e83748995f3d51c2",
+            "locator": {
+              "kind": "symbol",
+              "name": "WorkspacePanels"
+            },
+            "path": "dashboard/src/panels/changeset/ChangeSetViewer.tsx"
+          },
+          "before": {
+            "blob": "ad07331f0d9d2333c73512e63f1a13cf82ede0ce",
+            "content": "sha256:7cc44086fe9dd65d01ba64a00d91b0f369fc27c606a1684c805cfa7042f0c965",
+            "locator": {
+              "kind": "symbol",
+              "name": "WorkspacePanels"
+            },
+            "path": "dashboard/src/panels/changeset/ChangeSetViewer.tsx"
+          },
+          "id": "RLZ-RSM517"
+        },
+        {
+          "after": {
+            "blob": "df79ca5f2ffbd6591ccf8382d70532e547066d7f",
+            "content": "sha256:e96b2d57e8eb700ef5d4c55cc7e456b03c8a47e49f400dbf81c896ed819a21d7",
+            "locator": {
+              "kind": "symbol",
+              "name": "ChangeSetViewer"
+            },
+            "path": "dashboard/src/panels/changeset/ChangeSetViewer.tsx"
+          },
+          "before": {
+            "blob": "ad07331f0d9d2333c73512e63f1a13cf82ede0ce",
+            "content": "sha256:9288132b13a09673ccfbc41319787f8f2fa29440da9e16ce13228c84cc4cdce9",
+            "locator": {
+              "kind": "symbol",
+              "name": "ChangeSetViewer"
+            },
+            "path": "dashboard/src/panels/changeset/ChangeSetViewer.tsx"
+          },
+          "id": "RLZ-SW77YD"
+        },
+        {
+          "after": {
+            "blob": "c65f0bdf48a35066b30989088a1e5496eca59546",
+            "content": "sha256:c1dea32b0d5c3db158ac0b1984590b9193abf476b970fedd3c0f162ee616e2b0",
+            "locator": {
+              "kind": "symbol",
+              "name": "ReaderLayout"
+            },
+            "path": "dashboard/src/panels/notes-reader/NotesReaderViewer.tsx"
+          },
+          "before": {
+            "blob": "c4083e5b45f31a554b90363161810fe855741d5c",
+            "content": "sha256:f54e8e08220ef270cbbb28d53a16bc560235fc237c33418cbc1d29c14a3c21c0",
+            "locator": {
+              "kind": "symbol",
+              "name": "ReaderLayout"
+            },
+            "path": "dashboard/src/panels/notes-reader/NotesReaderViewer.tsx"
+          },
+          "id": "RLZ-VCTC13"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-78H5EA",
+      "items": [
+        "sha256:98b2027b1538325736a03200da8c96c38844a26dfca3ee652ace10ad37ebb99f"
+      ],
+      "reason": "The v4 library hides a mounted panel by collapsing it to its zero collapsed size; the rule's Notes/Knowledge condition said the panel leaves the row. The obligation is unchanged (the main content takes the released width, the panel is unreachable, the handle is disabled) and the condition now states the collapse. The useSidebarPanelProps realization replaces the removed sidebarPanelProps with a collapse-based rationale; the other seven touched realizations and the proof are re-anchored at the candidate.",
+      "revision": 2,
+      "subject": "INV-7QYXJP"
+    },
+    {
+      "considered": [
+        "FAM-98S8TF",
+        "FAM-AWDGE2",
+        "FAM-EASWS6",
+        "FAM-KYDGK6",
+        "FAM-R6R095RW"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-7R30G2",
+      "items": [
+        "sha256:97577ce21b4a7ec35f23b99dfa527ad9da6c1f50a52ed9f873b86c0140dcd103"
+      ],
+      "reason": "The rule states a dashboard panel-local obligation; each family this change reached governs a different surface (test guards, the comparison page, the viewer, the knowledge document or the review workspace) and none lists it, so it joins no family.",
+      "revision": 1,
+      "subject": "membership:INV-G4CKZ7"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "df79ca5f2ffbd6591ccf8382d70532e547066d7f",
+            "content": "sha256:e96b2d57e8eb700ef5d4c55cc7e456b03c8a47e49f400dbf81c896ed819a21d7",
+            "locator": {
+              "kind": "symbol",
+              "name": "ChangeSetViewer"
+            },
+            "path": "dashboard/src/panels/changeset/ChangeSetViewer.tsx"
+          },
+          "before": {
+            "blob": "ad07331f0d9d2333c73512e63f1a13cf82ede0ce",
+            "content": "sha256:9288132b13a09673ccfbc41319787f8f2fa29440da9e16ce13228c84cc4cdce9",
+            "locator": {
+              "kind": "symbol",
+              "name": "ChangeSetViewer"
+            },
+            "path": "dashboard/src/panels/changeset/ChangeSetViewer.tsx"
+          },
+          "id": "RLZ-Y7Q86F"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-8G07EG",
+      "items": [
+        "sha256:953a5244f8c7716c6da9a77bd2f6cc3307e9d1cddde3da18bc58c8cbca267960"
+      ],
+      "reason": "The comparison page still routes through ChangeSetViewer and its lists and panes; the v4 sizes and layout hook changed the file's bytes, and the realization is re-anchored. The code around the realization changed; the rule's meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-J1DFZS"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "df79ca5f2ffbd6591ccf8382d70532e547066d7f",
+            "content": "sha256:632c0d854f93a42af4746596766ab55ddb572ca314c02e937eecd38198aaf0b4",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/panels/changeset/ChangeSetViewer.tsx"
+          },
+          "before": {
+            "blob": "ad07331f0d9d2333c73512e63f1a13cf82ede0ce",
+            "content": "sha256:06b7b6e7513905b407565a81b690be2276ac30ec31da6a3da2c123bee38e1948",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/panels/changeset/ChangeSetViewer.tsx"
+          },
+          "id": "RLZ-BP0YTK"
+        },
+        {
+          "after": {
+            "blob": "df79ca5f2ffbd6591ccf8382d70532e547066d7f",
+            "content": "sha256:632c0d854f93a42af4746596766ab55ddb572ca314c02e937eecd38198aaf0b4",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/panels/changeset/ChangeSetViewer.tsx"
+          },
+          "before": {
+            "blob": "ad07331f0d9d2333c73512e63f1a13cf82ede0ce",
+            "content": "sha256:06b7b6e7513905b407565a81b690be2276ac30ec31da6a3da2c123bee38e1948",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/panels/changeset/ChangeSetViewer.tsx"
+          },
+          "id": "RLZ-R2KEEE"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-9Y14CR",
+      "items": [
+        "sha256:9c40effc91055bdedbe7edc19509e661ba95b8417535b0107fd5ad8a3af90bc7"
+      ],
+      "reason": "The working poll and retained CodeMirror identity are untouched; the v4 group and percentage sizes changed the file, and both realizations are re-anchored. The code around the realization changed; the rule's meaning is unchanged.",
+      "revision": 2,
+      "subject": "INV-QK8XNM"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "96cca80f6952e25677774d05e11c4271824ed470",
+            "content": "sha256:21c1a2bfb0bc27dca58095aa92a11ab274e7b0c7cadd41fb99f5fb039af5e5cf",
+            "locator": {
+              "kind": "symbol",
+              "name": "KnowledgeReader"
+            },
+            "path": "dashboard/src/panels/knowledge-reader/KnowledgeReader.tsx"
+          },
+          "before": {
+            "blob": "a4f07bffe14341a99eb320bdf2a28ac21454914a",
+            "content": "sha256:3aa6db4cd6a2cc983b5cd349f24fe8057be5938d493ab217deb2323944d0842b",
+            "locator": {
+              "kind": "symbol",
+              "name": "KnowledgeReader"
+            },
+            "path": "dashboard/src/panels/knowledge-reader/KnowledgeReader.tsx"
+          },
+          "id": "RLZ-SQPNXD"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-BSHCEP",
+      "items": [
+        "sha256:7bb8aa59ef17fe19cf0d5044a9998390629f628df2256a2f2a62aef08fef9cd5"
+      ],
+      "reason": "The tree panel's hide now collapses it rather than removing a display rule; the 40rem Browse page and the return to the document are unchanged, and the realization is re-anchored. The code around the realization changed; the rule's meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-7XYFX3"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7TMGB0",
+          "revision": 2
+        },
+        {
+          "id": "INV-BRGWKX",
+          "revision": 1
+        },
+        {
+          "id": "INV-C1RTSG",
+          "revision": 3
+        },
+        {
+          "id": "INV-GDWJKR",
+          "revision": 1
+        },
+        {
+          "id": "INV-M46Y3E",
+          "revision": 1
+        },
+        {
+          "id": "INV-NPEQB1",
+          "revision": 1
+        },
+        {
+          "id": "INV-QK8XNM",
+          "revision": 2
+        },
+        {
+          "id": "INV-WNHAWD",
+          "revision": 2
+        },
+        {
+          "id": "INV-YTPBCF",
+          "revision": 2
+        },
+        {
+          "id": "INV-ZNXX7H",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-C7YA2D",
+      "items": [
+        "sha256:1a09f4c74002dccb482ce338d2343fa29d4f8522a6e4d8c8768c0c278a46bf74"
+      ],
+      "reason": "Every member was examined at its current revision; the v4 panel upgrade changes no guarantee the family states and no route it names.",
+      "revision": 5,
+      "subject": "FAM-EASWS6"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-CYMSZD",
+      "items": [
+        "sha256:8724cf082612b55b4464ead1adf30424bf07e664d1e9496162010d49353c7d3d"
+      ],
+      "reason": "The overview states the File Viewer's browsing and pairing behavior; its panel and sizing wording stays true under the v4 components.",
+      "sources": [
+        {
+          "blob": "487b835ece2538dfb7cf2a5ba45816b7f82dd689",
+          "path": "dashboard/src/panels/file-viewer/DualPane.tsx"
+        },
+        {
+          "blob": "8b6b47333c3cd9eee3d775cc310cd98e399bde6b",
+          "path": "dashboard/src/panels/file-viewer/FileViewer.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/file-viewer/overview"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-4A68A2",
+          "revision": 1
+        },
+        {
+          "id": "INV-544QCB",
+          "revision": 1
+        },
+        {
+          "id": "INV-KXT50F",
+          "revision": 2
+        },
+        {
+          "id": "INV-P362H1",
+          "revision": 1
+        },
+        {
+          "id": "INV-TWW2EJ",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-DDTZMZ",
+      "items": [
+        "sha256:02ef6cc2b9dd0760e375171e58a37287b27ce72610f1540fa5c9925001577c41"
+      ],
+      "reason": "Every member was examined at its current revision; the v4 panel upgrade changes no guarantee the family states and no route it names.",
+      "revision": 1,
+      "subject": "FAM-KYDGK6"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "dcecc21533705201fe205b8257be883a82699824",
+            "content": "sha256:2399dfd4e146e496e9d2fb3493c555ff7afb6fde62dda6623c0b81a31e9c91cd",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/vitest.config.ts"
+          },
+          "before": {
+            "blob": "3e11c5781a563030ed73ad70c65b5c1e87a440b6",
+            "content": "sha256:925d2cdc8b20a558e4c7a639c81864f255d5b817ee2ee2c31595afeb3454dce8",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/vitest.config.ts"
+          },
+          "id": "RLZ-CNW3W7"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-DKZN92",
+      "items": [
+        "sha256:26ac83197bd7055306198c0b7cc8539bcb85e7c54e5ee4ae7c62e8a49abfead5"
+      ],
+      "reason": "The Vitest configuration changed only its panels alias comment and target; the central test and hook guards are unchanged and the whole-file realization is re-anchored. The code around the realization changed; the rule's meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-48C3DS"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-DP0VE9",
+      "items": [
+        "sha256:80b539221e3e0f266d00024217ecc4c4ea4e74675e91bb4f21d501fa5afe154e"
+      ],
+      "reason": "The repository overview describes the product and its layout; the dashboard dependency line moves within its declared range and changes no statement the overview makes.",
+      "sources": [
+        {
+          "blob": "831f279ec3d787c2c82eb4e122caa371c29c31d0",
+          "path": "dashboard/package-lock.json"
+        },
+        {
+          "blob": "801675c72677611272786959627267508f62b0d2",
+          "path": "dashboard/package.json"
+        },
+        {
+          "blob": "dcecc21533705201fe205b8257be883a82699824",
+          "path": "dashboard/vitest.config.ts"
+        }
+      ],
+      "subject": "onboarding:overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-EJAW1W",
+      "items": [
+        "sha256:16fab1438d1d29e12fbc6be2bf9526a2cbad2aa24a00f6461021ab9e4278d35e",
+        "sha256:3545b9fe6715ec61b0e2d36afd4eeb1566725009f1a7b213aea4ae01193f8389",
+        "sha256:395f0bc88589047f6493ecd84134ce933f0d7d62e00fa147813d284826ad1790",
+        "sha256:54c1de81d0db0d55deab50ec7d94d48d5d37250633a0b0f6defe86e618047b65",
+        "sha256:5c83bd7acfbb3745d792f3a6a63cbad3c94728ec718605ff5ca939281c7655ad",
+        "sha256:6ffbf99e7ecc313efe827e69ed0681bc8124279343ab3beb5fef026404ac648e",
+        "sha256:7296d2dc0784662be8197fcdadb1db7827f1c820cac6202d1f44f18b6e3b19f0",
+        "sha256:793d5394c149d31e270b01f2a4baeed4928b4029b0946989b7fc9b2283b75b6f",
+        "sha256:80ae2a3f78eaf1993ddfe4001682c648460ab21a58476bf5700f185ca3e869df",
+        "sha256:b91595e2c83148e13e3c97c9872e01d266eb3fbab9c7c6246e663ed1b0bf0d53",
+        "sha256:cc5e9ff16856bc3746eb13c086f1e9a11361d9b5748a1823d2722abcac446b41",
+        "sha256:f079cc7785b77a33df6acb0882c1418de34b573448aa27c60c0df2fee37abe6e"
+      ],
+      "reason": "The card now names the two drag cases: a user layout that collapses the panel is taken as the toggle's hide (state, aria, restored split, no stored layout), and an ordinary separator split is still saved.",
+      "sources": [
+        {
+          "blob": "41374cc8afa870a303583e94ef85847a83409a7f",
+          "path": "dashboard/src/cockpit/sidebarToggle.pages.test.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/cockpit/sidebarToggle.pages.test.tsx"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ER94FC",
+      "items": [
+        "sha256:002b07ec4d788d878f6ea9eab7c200d1aa3e2b7d8a5e0749a5b6f309546216b0"
+      ],
+      "reason": "The reader's shell and conventions now name the v4 Group and useDefaultLayout layout ids in place of PanelGroup and autoSaveId.",
+      "sources": [
+        {
+          "blob": "96cca80f6952e25677774d05e11c4271824ed470",
+          "path": "dashboard/src/panels/knowledge-reader/KnowledgeReader.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/knowledge-reader/KnowledgeReader.tsx"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-F0DX6T",
+      "items": [],
+      "reason": "The card now states the react-resizable-panels ^4.27.0 range and the lock's resolved 4.27.0 in place of the v3 line, and its evidence anchor is renewed at the candidate.",
+      "sources": [
+        {
+          "blob": "801675c72677611272786959627267508f62b0d2",
+          "path": "dashboard/package.json"
+        }
+      ],
+      "subject": "onboarding:dashboard/package.json"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "96cca80f6952e25677774d05e11c4271824ed470",
+            "content": "sha256:950f64894e0c809fdf6a0991805ca51340e60200acb7433fac7321622273d620",
+            "locator": {
+              "kind": "symbol",
+              "name": "ReaderDocument"
+            },
+            "path": "dashboard/src/panels/knowledge-reader/KnowledgeReader.tsx"
+          },
+          "before": {
+            "blob": "a4f07bffe14341a99eb320bdf2a28ac21454914a",
+            "content": "sha256:9f7d70a012886623f6f19abb1cbf39a131685cb17e63b54f0d93c41fb6974e8f",
+            "locator": {
+              "kind": "symbol",
+              "name": "ReaderDocument"
+            },
+            "path": "dashboard/src/panels/knowledge-reader/KnowledgeReader.tsx"
+          },
+          "id": "RLZ-NT7NVY"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-F7JXJ7",
+      "items": [
+        "sha256:8fb814fed104f5c8fea5fa74c7f0aca9765bf28a23c118d52820063f4512f5ac"
+      ],
+      "reason": "ReaderDocument's group changed for the v4 API; the chapter and record listing, current-chapter mark and citation yield are unchanged, and the realization is re-anchored. The code around the realization changed; the rule's meaning is unchanged.",
+      "revision": 2,
+      "subject": "INV-KXT50F"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "be92273878df8ba77be43d2864ffe934d9e5e04c",
+            "content": "sha256:4488201e00a78303f1e17255e8ce16d9b4a7899919fad7e78177ef6c0989c2a1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/panels/knowledge-reader/KnowledgeReader.test.tsx"
+          },
+          "before": {
+            "blob": "15e507a03300de2994d51d3c9ef5f0c0f92757e2",
+            "content": "sha256:7e5f5382edf3b6093e6d6a282c15b2858a653702572ed29b7e8f38010b446185",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/panels/knowledge-reader/KnowledgeReader.test.tsx"
+          },
+          "id": "RLZ-C4J6EP"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-GQGMQ9",
+      "items": [
+        "sha256:74d3cfce53beb969d3fcbe0f2d243e23b03e99dacabde44aa441da1776b8d188"
+      ],
+      "reason": "The reader suite's negative-outcome opportunities are unchanged; only its aside assertions moved from a display rule to aria-hidden, and the realization is re-anchored. The code around the realization changed; the rule's meaning is unchanged.",
+      "revision": 2,
+      "subject": "INV-WZAMFR"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-H3A7GA",
+      "items": [
+        "sha256:1c8b9d04d31f2d41472fa7ce71439db6f228e7453f05756be0a65cd8a39cafc3"
+      ],
+      "reason": "The suite's card describes the citation, navigation and failure assertions; the changed aside assertions still prove the same hidden/shown contract through aria-hidden, so no statement needs an edit.",
+      "sources": [
+        {
+          "blob": "be92273878df8ba77be43d2864ffe934d9e5e04c",
+          "path": "dashboard/src/panels/knowledge-reader/KnowledgeReader.test.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/knowledge-reader/KnowledgeReader.test.tsx"
+    },
+    {
+      "considered": [
+        "FAM-98S8TF",
+        "FAM-AWDGE2",
+        "FAM-EASWS6",
+        "FAM-KYDGK6",
+        "FAM-R6R095RW"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-HGY3V1",
+      "items": [
+        "sha256:c6061bbd15db44833a95b5c13254a2b7b34453bf8cb23643201ec29f1a55e4fc"
+      ],
+      "reason": "The rule states a dashboard panel-local obligation; each family this change reached governs a different surface (test guards, the comparison page, the viewer, the knowledge document or the review workspace) and none lists it, so it joins no family.",
+      "revision": 1,
+      "subject": "membership:INV-8QBF57"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "df79ca5f2ffbd6591ccf8382d70532e547066d7f",
+            "content": "sha256:c75d5217d2f14ff441530799fbddd859ee4689e7720a1dc4e83748995f3d51c2",
+            "locator": {
+              "kind": "symbol",
+              "name": "WorkspacePanels"
+            },
+            "path": "dashboard/src/panels/changeset/ChangeSetViewer.tsx"
+          },
+          "before": {
+            "blob": "ad07331f0d9d2333c73512e63f1a13cf82ede0ce",
+            "content": "sha256:7cc44086fe9dd65d01ba64a00d91b0f369fc27c606a1684c805cfa7042f0c965",
+            "locator": {
+              "kind": "symbol",
+              "name": "WorkspacePanels"
+            },
+            "path": "dashboard/src/panels/changeset/ChangeSetViewer.tsx"
+          },
+          "id": "RLZ-AGW2DT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-JD7WPK",
+      "items": [
+        "sha256:dfb24c1d04c43c08e5160c7b97a6910e95dfbe284bcb3cc817f328c698dc5c4f"
+      ],
+      "reason": "WorkspacePanels now passes percentage sizes to the same narrow state; both panes still start inline at narrow widths, and the realization is re-anchored. The code around the realization changed; the rule's meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-9HMJ13"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-JR0D10",
+      "items": [
+        "sha256:b97a76d8b7caabf054ec0140a7ec90348472d9296d6df7463e224f9efa279495"
+      ],
+      "reason": "The page's persistence sentence names useDefaultLayout, and its explorer description now says the shared panel props collapse the explorer to zero width while the layout hook takes a separator drag as the same hide.",
+      "sources": [
+        {
+          "blob": "8b6b47333c3cd9eee3d775cc310cd98e399bde6b",
+          "path": "dashboard/src/panels/file-viewer/FileViewer.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/file-viewer/FileViewer.tsx"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-M2EF7A",
+      "items": [
+        "sha256:c86d5872d463353cbff2fd2e9d12f65a9f734d526be014698ad8b852d13a4fa5"
+      ],
+      "reason": "The dashboard source overview describes page composition, not the panel library's API; the v4 rename and percentage sizes change no statement it makes.",
+      "sources": [
+        {
+          "blob": "41374cc8afa870a303583e94ef85847a83409a7f",
+          "path": "dashboard/src/cockpit/sidebarToggle.pages.test.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "df79ca5f2ffbd6591ccf8382d70532e547066d7f",
+            "content": "sha256:7af81bcfef392117f3ab0b21a2f0c1347ec660e988f507781f51958985a4625b",
+            "locator": {
+              "end": 524,
+              "kind": "line_range",
+              "start": 449
+            },
+            "path": "dashboard/src/panels/changeset/ChangeSetViewer.tsx"
+          },
+          "before": {
+            "blob": "ad07331f0d9d2333c73512e63f1a13cf82ede0ce",
+            "content": "sha256:9cca10a54b66e99b8049a3ccbe51f46e44ee9e14c766ad2024a554ad4894381e",
+            "locator": {
+              "end": 524,
+              "kind": "line_range",
+              "start": 449
+            },
+            "path": "dashboard/src/panels/changeset/ChangeSetViewer.tsx"
+          },
+          "id": "RLZ-850PX0"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-MR8C2G",
+      "items": [
+        "sha256:e9bb07295b6bb5de831d80be1425a49c9e40b824753fafef5b2a02289f0c71d6"
+      ],
+      "reason": "The narrow stack and forty-percent list cap are unchanged; sizes are now percentages, and the realization is re-anchored. The code around the realization changed; the rule's meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-STW97J"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "801675c72677611272786959627267508f62b0d2",
+            "content": "sha256:61abaa114f0a7b10e6a35f785182e4c90c8c9a81330ba93fbc33d3b2f8296e32",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/package.json"
+          },
+          "before": {
+            "blob": "5e6e4fdec1252362218edcbfbef11b6dec0c3ef5",
+            "content": "sha256:929119afa5c649e9b8daf00f4f376752afe0679ddab78bd1674766002371f09a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/package.json"
+          },
+          "id": "RLZ-DQ09BN"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-N17QP2",
+      "items": [
+        "sha256:4130255ee98758efa89034b29fd336b1b8dbcf668d08e3d5bf1e45c014f75873"
+      ],
+      "reason": "The dashboard's declaration now names the panels v4 line as a caret range; the range obligation is unchanged and the whole-file realization is re-anchored at the candidate. The code around the realization changed; the rule's meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-41H1CS"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-P9FQXA",
+      "items": [
+        "sha256:29b2ebc088766ab9cceba0a9ac4de11487fa36313a071840ea7101edd78e9248"
+      ],
+      "reason": "The dashboard panels overview describes page composition and shared readers; the v4 panel API changes no statement it makes.",
+      "sources": [
+        {
+          "blob": "be92273878df8ba77be43d2864ffe934d9e5e04c",
+          "path": "dashboard/src/panels/knowledge-reader/KnowledgeReader.test.tsx"
+        },
+        {
+          "blob": "96cca80f6952e25677774d05e11c4271824ed470",
+          "path": "dashboard/src/panels/knowledge-reader/KnowledgeReader.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "96cca80f6952e25677774d05e11c4271824ed470",
+            "content": "sha256:21c1a2bfb0bc27dca58095aa92a11ab274e7b0c7cadd41fb99f5fb039af5e5cf",
+            "locator": {
+              "kind": "symbol",
+              "name": "KnowledgeReader"
+            },
+            "path": "dashboard/src/panels/knowledge-reader/KnowledgeReader.tsx"
+          },
+          "before": {
+            "blob": "a4f07bffe14341a99eb320bdf2a28ac21454914a",
+            "content": "sha256:3aa6db4cd6a2cc983b5cd349f24fe8057be5938d493ab217deb2323944d0842b",
+            "locator": {
+              "kind": "symbol",
+              "name": "KnowledgeReader"
+            },
+            "path": "dashboard/src/panels/knowledge-reader/KnowledgeReader.tsx"
+          },
+          "id": "RLZ-R31WN7"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-PCRJW5",
+      "items": [
+        "sha256:2cf70170446cd0d474259d3ad5e3e106ee37441af906d8a700b7dab1336485fa"
+      ],
+      "reason": "The records acquisition is untouched; the v4 group wiring changed the file's bytes, and the realization is re-anchored. The code around the realization changed; the rule's meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-QE6278"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-Q0ZBC8",
+      "items": [
+        "sha256:6cf59e36cd1529970d0046abff87bf3a87790e3336c4ec26ac887e01ab2abadd"
+      ],
+      "reason": "The card's hide mechanism is corrected: useSidebarPanelProps collapses the mounted panel to its zero collapsed size (not display:none) and useSidebarPanelLayout reconciles a user drag past the collapse threshold with the open state and the stored layout.",
+      "sources": [
+        {
+          "blob": "b28e711c9da97d4a8bfeee3c5d43ea1c20e36510",
+          "path": "dashboard/src/grammar/SidebarToggle.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/grammar/SidebarToggle.tsx"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-RWRYJM",
+      "items": [
+        "sha256:a9b97761ccf8c5f3522fd2da56b73148b2bfc8cf1263b5beb7f238f210594af3"
+      ],
+      "reason": "The viewer's component and convention sentences now name the v4 Group/Panel/Separator API, percentage sizes and useDefaultLayout under changeset.outer/changeset.narrow.",
+      "sources": [
+        {
+          "blob": "df79ca5f2ffbd6591ccf8382d70532e547066d7f",
+          "path": "dashboard/src/panels/changeset/ChangeSetViewer.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/changeset/ChangeSetViewer.tsx"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-RZZP8R",
+      "items": [
+        "sha256:f98305ad98be0cc2d1ad6e6db726db725f88376e25af4da1dfb480323e195b9a"
+      ],
+      "reason": "The notes reader card names react-resizable-panels generically and describes the rail's toggle, mount and reachability behavior, which the collapse-based hide keeps.",
+      "sources": [
+        {
+          "blob": "c65f0bdf48a35066b30989088a1e5496eca59546",
+          "path": "dashboard/src/panels/notes-reader/NotesReaderViewer.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/notes-reader/NotesReaderViewer.tsx"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "96cca80f6952e25677774d05e11c4271824ed470",
+            "content": "sha256:21c1a2bfb0bc27dca58095aa92a11ab274e7b0c7cadd41fb99f5fb039af5e5cf",
+            "locator": {
+              "kind": "symbol",
+              "name": "KnowledgeReader"
+            },
+            "path": "dashboard/src/panels/knowledge-reader/KnowledgeReader.tsx"
+          },
+          "before": {
+            "blob": "a4f07bffe14341a99eb320bdf2a28ac21454914a",
+            "content": "sha256:3aa6db4cd6a2cc983b5cd349f24fe8057be5938d493ab217deb2323944d0842b",
+            "locator": {
+              "kind": "symbol",
+              "name": "KnowledgeReader"
+            },
+            "path": "dashboard/src/panels/knowledge-reader/KnowledgeReader.tsx"
+          },
+          "id": "RLZ-VKH7CD"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-SFS46C",
+      "items": [
+        "sha256:31c8ce235fec9fff50f1ec8bc7365e09c16486dd7d4fe9b7ed5d15fbc97165f5"
+      ],
+      "reason": "The Knowledge reader's shell changed for the v4 panel API; the full-width, kept-mounted behavior and hash-held address are unchanged, and the whole-file realization is re-anchored. The code around the realization changed; the rule's meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-6QQ5FE"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-SZTSAY",
+      "items": [
+        "sha256:ad73864483a93cfdffe6f8a3dfc79f1262af54c638864cae9241b9fa26fcece1"
+      ],
+      "reason": "The hunk is the v4 Group/Separator rename and percentage default inside DualPane; INV-7WZB6F's realization at DualPane records that contract, and the mechanical rename carries no separate invariant.",
+      "subject": "hunk:sha256:ad73864483a93cfdffe6f8a3dfc79f1262af54c638864cae9241b9fa26fcece1"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c65f0bdf48a35066b30989088a1e5496eca59546",
+            "content": "sha256:c1dea32b0d5c3db158ac0b1984590b9193abf476b970fedd3c0f162ee616e2b0",
+            "locator": {
+              "kind": "symbol",
+              "name": "ReaderLayout"
+            },
+            "path": "dashboard/src/panels/notes-reader/NotesReaderViewer.tsx"
+          },
+          "before": {
+            "blob": "c4083e5b45f31a554b90363161810fe855741d5c",
+            "content": "sha256:f54e8e08220ef270cbbb28d53a16bc560235fc237c33418cbc1d29c14a3c21c0",
+            "locator": {
+              "kind": "symbol",
+              "name": "ReaderLayout"
+            },
+            "path": "dashboard/src/panels/notes-reader/NotesReaderViewer.tsx"
+          },
+          "id": "RLZ-7FD4W4"
+        },
+        {
+          "after": {
+            "blob": "df79ca5f2ffbd6591ccf8382d70532e547066d7f",
+            "content": "sha256:e96b2d57e8eb700ef5d4c55cc7e456b03c8a47e49f400dbf81c896ed819a21d7",
+            "locator": {
+              "kind": "symbol",
+              "name": "ChangeSetViewer"
+            },
+            "path": "dashboard/src/panels/changeset/ChangeSetViewer.tsx"
+          },
+          "before": {
+            "blob": "ad07331f0d9d2333c73512e63f1a13cf82ede0ce",
+            "content": "sha256:9288132b13a09673ccfbc41319787f8f2fa29440da9e16ce13228c84cc4cdce9",
+            "locator": {
+              "kind": "symbol",
+              "name": "ChangeSetViewer"
+            },
+            "path": "dashboard/src/panels/changeset/ChangeSetViewer.tsx"
+          },
+          "id": "RLZ-9AWGJ1"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-T2P04H",
+      "items": [
+        "sha256:6ea10d9754c18b0e355d816dfc6a755fdbf332dab08dae9c375746d4a2d38716"
+      ],
+      "reason": "The change-set and notes rails still read their own page/side visibility keys; the panel component changed, and both realizations are re-anchored. The code around the realization changed; the rule's meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-PHBM6X"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "96cca80f6952e25677774d05e11c4271824ed470",
+            "content": "sha256:120dbc0d292408f44dafd2953b378ca2928e3f6ae14762242974581ec5667e97",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/panels/knowledge-reader/KnowledgeReader.tsx"
+          },
+          "before": {
+            "blob": "a4f07bffe14341a99eb320bdf2a28ac21454914a",
+            "content": "sha256:9676193343370b4215759daea5747771b3c32453012630ba636c39c67938cf16",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/panels/knowledge-reader/KnowledgeReader.tsx"
+          },
+          "id": "RLZ-Z1NG7V"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-TZ7E53",
+      "items": [
+        "sha256:fca9a2f0c6e4c9c2e9cee39d3817b63df695a19340d0200bbe825b18ec6e026e"
+      ],
+      "reason": "The reader's code view is untouched; the v4 group wiring changed the file's bytes, and the whole-file realization is re-anchored. The code around the realization changed; the rule's meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-MQ34SM"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-48C3DS",
+          "revision": 1
+        },
+        {
+          "id": "INV-5VQQ6S",
+          "revision": 1
+        },
+        {
+          "id": "INV-WZAMFR",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-VJC33R",
+      "items": [
+        "sha256:659c37badaa6b7ab0e36ed379318f822807e0e0f80d61f044910231a2c72c1b9"
+      ],
+      "reason": "Every member was examined at its current revision; the v4 panel upgrade changes no guarantee the family states and no route it names.",
+      "revision": 2,
+      "subject": "FAM-98S8TF"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-WB67F9",
+      "items": [
+        "sha256:88ad34cf213ef55a2b107b2b2fdcec77254ce38eb48d80be342ba273e0a70637"
+      ],
+      "reason": "The notes overview describes navigation, retention and route confinement; no statement depends on the panel component names or the hide mechanism.",
+      "sources": [
+        {
+          "blob": "c65f0bdf48a35066b30989088a1e5496eca59546",
+          "path": "dashboard/src/panels/notes-reader/NotesReaderViewer.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/notes-reader/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-XP672M",
+      "items": [
+        "sha256:bcf77339b021498d8f6b5ab1b9cf43270b57bf40d8b781a56302924eb6f99915"
+      ],
+      "reason": "The hunk is the v4 Group, percentage sizes and layout props of the notes rail group; INV-7WZB6F's realization at ReaderLayout records that contract, and no separate invariant governs the rename.",
+      "subject": "hunk:sha256:bcf77339b021498d8f6b5ab1b9cf43270b57bf40d8b781a56302924eb6f99915"
+    },
+    {
+      "covers": [],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-YS73MH",
+      "items": [],
+      "reason": "Applicability narrowed: Operations hides its rails by removing CSS grid tracks, so it does not mount a panel inside a react-resizable-panels group; the Operations rails stay with INV-7QYXJP. Statement, conditions, admission and exclusions are unchanged.",
+      "revision": 1,
+      "subject": "INV-8QBF57"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ZD4YRW",
+      "items": [
+        "sha256:d4c8635a313cb0d973b9632c8ef574de6409ebda7c739bcf38cc46f87ccfff3e"
+      ],
+      "reason": "The hunk replaces the v3 sidebarPanelProps helper with the v4 collapse hook and its comment; INV-8QBF57's realization at useSidebarPanelProps records that behavior, and the comment and prop spread around it state no separate rule.",
+      "subject": "hunk:sha256:d4c8635a313cb0d973b9632c8ef574de6409ebda7c739bcf38cc46f87ccfff3e"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-21SDZECS",
+          "revision": 2
+        },
+        {
+          "id": "INV-2E8MG43K",
+          "revision": 2
+        },
+        {
+          "id": "INV-49H32B3F",
+          "revision": 2
+        },
+        {
+          "id": "INV-53F058MT",
+          "revision": 4
+        },
+        {
+          "id": "INV-555EHWM8",
+          "revision": 2
+        },
+        {
+          "id": "INV-8VQR13WX",
+          "revision": 1
+        },
+        {
+          "id": "INV-BR5MTSTY",
+          "revision": 2
+        },
+        {
+          "id": "INV-DYDMDD",
+          "revision": 2
+        },
+        {
+          "id": "INV-H8EM1VJR",
+          "revision": 3
+        },
+        {
+          "id": "INV-J1DFZS",
+          "revision": 1
+        },
+        {
+          "id": "INV-KKJYVB40",
+          "revision": 2
+        },
+        {
+          "id": "INV-MC654E0T",
+          "revision": 3
+        },
+        {
+          "id": "INV-MCVSM81V",
+          "revision": 4
+        },
+        {
+          "id": "INV-RT13RESK",
+          "revision": 3
+        },
+        {
+          "id": "INV-VPX81HXV",
+          "revision": 3
+        },
+        {
+          "id": "INV-W5CTZJGD",
+          "revision": 2
+        },
+        {
+          "id": "INV-WQZ2WFCN",
+          "revision": 2
+        },
+        {
+          "id": "INV-XX178P3W",
+          "revision": 2
+        },
+        {
+          "id": "INV-YVVW1XCN",
+          "revision": 2
+        },
+        {
+          "id": "INV-Z385RTQS",
+          "revision": 3
+        },
+        {
+          "id": "INV-ZS9ZS878",
+          "revision": 3
+        },
+        {
+          "id": "INV-ZY0YMXMQ",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-ZHPJTQ",
+      "items": [
+        "sha256:26868110a1c4446857bdbabc17ae88db6ee71c8dbe94575a2f1cbec63a79576e"
+      ],
+      "reason": "Every member was examined at its current revision; the v4 panel upgrade changes no guarantee the family states and no route it names.",
+      "revision": 8,
+      "subject": "FAM-R6R095RW"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:22d76ca12454addc3657f664f66efcf43aea93999229c6f416c4f4b8485fb05e",
+      "record": "INV-7QYXJP",
+      "revision": 2,
+      "writer": {
+        "at": "2026-11-29T14:18:31+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L14",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "364fa7f8-447b-587c-be17-0fe67556476b",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:42aef3dead8b83fd75c40e09c9413348b491f4be92b1bce89573120ebbc1b3a8",
+      "record": "INV-7WZB6F",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-29T14:18:31+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L14",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "364fa7f8-447b-587c-be17-0fe67556476b",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:de59c6626799a5b0606da94a6aadbe9f677ad6fb687e914563d3dac121b59ee9",
+      "record": "INV-8QBF57",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-29T15:01:13+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L14",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "364fa7f8-447b-587c-be17-0fe67556476b",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:efc2a93ad7d4bfe7d8219c191ec1187f1ffa5079c3074802bf727b7179ae4992",
+      "record": "INV-G4CKZ7",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-29T14:18:31+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L14",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "364fa7f8-447b-587c-be17-0fe67556476b",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    }
+  ]
+}

@@ -4,7 +4,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "28cb6dd831efd6bab220c0265ac517df832899ae",
+        "blob": "8b6b47333c3cd9eee3d775cc310cd98e399bde6b",
         "content": "sha256:c78c901b158cf2ad7882ecb9ef3d6f15a0e4da95293003956119487885285fca",
         "locator": {
           "kind": "symbol",
@@ -22,7 +22,7 @@
     },
     {
       "anchor": {
-        "blob": "28cb6dd831efd6bab220c0265ac517df832899ae",
+        "blob": "8b6b47333c3cd9eee3d775cc310cd98e399bde6b",
         "content": "sha256:4e4861252562f9008e36cae9cb8b8f68aa106a64218c46e5dee17b149e0c9704",
         "locator": {
           "kind": "symbol",
@@ -40,7 +40,7 @@
     },
     {
       "anchor": {
-        "blob": "28cb6dd831efd6bab220c0265ac517df832899ae",
+        "blob": "8b6b47333c3cd9eee3d775cc310cd98e399bde6b",
         "content": "sha256:b8348759e27172412b83706a4c4c503ccd2cd9f2834da91ce9ea70ddcf26890a",
         "locator": {
           "kind": "symbol",
@@ -58,7 +58,7 @@
     },
     {
       "anchor": {
-        "blob": "28cb6dd831efd6bab220c0265ac517df832899ae",
+        "blob": "8b6b47333c3cd9eee3d775cc310cd98e399bde6b",
         "content": "sha256:4d19014b3eab02425abae57ba9d596a7fe39e61efd831a92a171006a2dfa7f23",
         "locator": {
           "kind": "symbol",
@@ -76,8 +76,8 @@
     },
     {
       "anchor": {
-        "blob": "28cb6dd831efd6bab220c0265ac517df832899ae",
-        "content": "sha256:0295d01571e1af9b60e0fdfe508e3d5d0d2b158a2e03358576620714dcd3d44c",
+        "blob": "8b6b47333c3cd9eee3d775cc310cd98e399bde6b",
+        "content": "sha256:ad6206798474e35d70c6df0a919249905403c45baffafe737fd9279b01241003",
         "locator": {
           "kind": "file"
         }
@@ -93,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "28cb6dd831efd6bab220c0265ac517df832899ae",
+        "blob": "8b6b47333c3cd9eee3d775cc310cd98e399bde6b",
         "content": "sha256:8b2e718b031e07a7ff2a00f48a8aaf1a6be1e035f2c4af4d2e6e86386c0cc624",
         "locator": {
           "kind": "symbol",
@@ -111,7 +111,25 @@
     },
     {
       "anchor": {
-        "blob": "28cb6dd831efd6bab220c0265ac517df832899ae",
+        "blob": "8b6b47333c3cd9eee3d775cc310cd98e399bde6b",
+        "content": "sha256:48f8c75e544284295666e50fad89fbe980df0cdb3f2a36b17bacbf6814d15860",
+        "locator": {
+          "kind": "symbol",
+          "name": "ViewerBody"
+        }
+      },
+      "id": "RLZ-BW42GK",
+      "invariant": "INV-7WZB6F",
+      "origin": {
+        "handoffEntry": "DEP-R13@v1 §2",
+        "leaf": "261125-DEP-L14"
+      },
+      "rationale": "ViewerBody owns the outer files group: the explorer and main panels, the separator, and the persisted fileviewer.outer layout.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "8b6b47333c3cd9eee3d775cc310cd98e399bde6b",
         "content": "sha256:ef70b793abc648db90bd2a047b91ccd1f8cc4673076ede26e786d2fc8aaab0c1",
         "locator": {
           "kind": "symbol",
@@ -129,7 +147,25 @@
     },
     {
       "anchor": {
-        "blob": "28cb6dd831efd6bab220c0265ac517df832899ae",
+        "blob": "8b6b47333c3cd9eee3d775cc310cd98e399bde6b",
+        "content": "sha256:48f8c75e544284295666e50fad89fbe980df0cdb3f2a36b17bacbf6814d15860",
+        "locator": {
+          "kind": "symbol",
+          "name": "ViewerBody"
+        }
+      },
+      "id": "RLZ-V6BNPQ",
+      "invariant": "INV-G4CKZ7",
+      "origin": {
+        "handoffEntry": "L14-R1-F1",
+        "leaf": "261125-DEP-L14"
+      },
+      "rationale": "The File Viewer group passes its ref and the explorer sidebar's setter to the shared hook, so a drag on this separator is the same hide as its toggle.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "8b6b47333c3cd9eee3d775cc310cd98e399bde6b",
         "content": "sha256:59a18f0facd696b2c333d3f07538908e5ca0051f985c0818d3ec93a19a425655",
         "locator": {
           "kind": "symbol",
@@ -152,7 +188,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8387c40917b39a00694dd9f3db7cc3377f15cd40",
+            "blob": "487b835ece2538dfb7cf2a5ba45816b7f82dd689",
             "content": "sha256:791c8c3e29f6b010546e12bfc0932c791256b73eed84ce7b4085dae0294889fd",
             "locator": {
               "kind": "symbol",
@@ -165,28 +201,28 @@
       ]
     },
     "10": {
-      "note": "The Explorer remains mounted when hidden; its external toggle and code target stay in the page. Anchor: \"{/* MIK-R89 v2 rule 8: the explorer's shared toggle, first on the line above it. */}\"",
+      "note": "The Explorer remains mounted when hidden; its external toggle and code target stay in the page.",
       "targets": [
         {
           "anchor": {
-            "blob": "28cb6dd831efd6bab220c0265ac517df832899ae",
-            "content": "sha256:7f8d0f52528f321d813a55098ac47a483e1d05312380722968b47970067d7dd5",
+            "blob": "8b6b47333c3cd9eee3d775cc310cd98e399bde6b",
+            "content": "sha256:74cba68a655131e4281ba6dab2c993f59c0b3fa5de594fb65d0f8f4921e51eb3",
             "locator": {
-              "end": 535,
+              "end": 547,
               "kind": "line_range",
-              "start": 497
+              "start": 509
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "28cb6dd831efd6bab220c0265ac517df832899ae",
-            "content": "sha256:8b692e82e751ac7e5dd948cf27c26864c77fcc5aebd6a68b0f2e321493e92f2a",
+            "blob": "8b6b47333c3cd9eee3d775cc310cd98e399bde6b",
+            "content": "sha256:fc4ba50cd4e7afff6dfbeb86c6df2be5c764993072c1b11ca794aedbb4b8bd2c",
             "locator": {
-              "end": 589,
+              "end": 602,
               "kind": "line_range",
-              "start": 565
+              "start": 578
             }
           },
           "kind": "code"
@@ -399,12 +435,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "28cb6dd831efd6bab220c0265ac517df832899ae",
+            "blob": "8b6b47333c3cd9eee3d775cc310cd98e399bde6b",
             "content": "sha256:26fb2fc5c00e3a80ea08e7b8dccbfc3a75c28131995fec6257b3b4b5ced954ab",
             "locator": {
-              "end": 602,
+              "end": 616,
               "kind": "line_range",
-              "start": 593
+              "start": 607
             }
           },
           "kind": "code"

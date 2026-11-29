@@ -17,7 +17,7 @@ cited code. The page is one of the four product views and its state survives a t
 
 ### Logic
 
-- **The shell.** `KnowledgeReader` composes a single-line `Toolbar`, a `PanelGroup` with the tree
+- **The shell.** `KnowledgeReader` composes a single-line `Toolbar`, a `Group` with the tree
   pane (`KnowledgeTree`), the document pane (`ReaderDocument`) and the aside (`CitationPane` or
   `ReaderOutline`). The phone and mid-width layouts hide panes through `data-browsing` and
   `data-picker`; "Browse" and "Document" swap the tree and the document at 40rem and narrower, while
@@ -47,7 +47,7 @@ cited code. The page is one of the four product views and its state survives a t
 - Every document link is a navigation through `ReaderNavContext` that changes the address; a wide-screen
   citation opens in the local citation pane, a `#` fragment scrolls locally, and an external link opens
   separately.
-- Panda CSS owns the looks; the pane geometry is `react-resizable-panels` with `autoSaveId`s.
+- Panda CSS owns the looks; the pane geometry is `react-resizable-panels` with `useDefaultLayout` layout ids.
 
 ### Invariants And Boundaries
 

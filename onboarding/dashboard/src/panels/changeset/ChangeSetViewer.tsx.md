@@ -62,7 +62,7 @@ backend, product-suite, browser, performance or whole-MEMORY grade.
 > A second effect **polls the working view** with a 2.5-second timer scheduled after settlement (gated on `mode === "working"`, a leaf target and no comparison): it refreshes `data` (so a file edited *after* the viewer opened shows up in the list, and the counters track) AND re-fetches the currently-open file's diff (`active`) so an edit to the file you are LOOKING AT updates in place. DiffPane rebuilds when its declared content, language, mode, collapse, line-origin or applicable placement dependencies change. Committed and series views are snapshots; the working leaf view polls its working tree,
 > while the scope view reflects the selected task/base-worktree state and may change independently.
 >
-> The header is a back button (`changeset-back`) + a title (`committed · {leaf}` / `working · {leaf} · uncommitted` for a leaf, `series {master} · net since series start` for the series, else the scope) + a counters block (`changeset-counters`: `code +ins −del (files)` and the same for memory, from `useInspectionCounter` for a series or `data.counters` for other targets). Column 1 (`PanelGroup` left `Panel`) is two scrolling sections — **changed code** and **changed onboarding** — each row a button (status chip + ellipsised path + `Counts`); the active/hover row carries the File-Viewer-tree **amber wash** (`background: color-mix(in oklab, var(--amber) 20%, transparent)` active, `12%` hover). For a code row
+> The header is a back button (`changeset-back`) + a title (`committed · {leaf}` / `working · {leaf} · uncommitted` for a leaf, `series {master} · net since series start` for the series, else the scope) + a counters block (`changeset-counters`: `code +ins −del (files)` and the same for memory, from `useInspectionCounter` for a series or `data.counters` for other targets). Column 1 (`Group`'s left `Panel`) is two scrolling sections — **changed code** and **changed onboarding** — each row a button (status chip + ellipsised path + `Counts`); the active/hover row carries the File-Viewer-tree **amber wash** (`background: color-mix(in oklab, var(--amber) 20%, transparent)` active, `12%` hover). For a code row
 > with `hasSidecar` (or an onboarding row with a derivable partner) a small split affordance opens it
 > **with** its partner in column 3. `open(kind, file, withPartner?)` sets `active` and loads the diff via `loadDiff`, which delegates comparison → leaf → master → scope to `changeSetSelection.diffRequestFor` — so **every mode is per-file inspectable** (leaf committed/working, master net, and an enclosure scope all open a real diff); `withPartner` also loads the `partnerTargetFor(...)` result into `partner` (column 3). `partnerTargetFor` maps a code path to `onboarding/{path}.md` when `hasSidecar`, and a memory path back to its code partner via `partnerCodePath` (strip `onboarding/` + `.md`, rejecting `/overview`, `/entities` and `.index` suffixes; bare root `overview` can pass). Column 2 shows
 > the `diff`'s `ChangeSetPane` (`keyPrefix="changeset.main"`) or — until a file is picked — an
@@ -81,7 +81,7 @@ backend, product-suite, browser, performance or whole-MEMORY grade.
 >
 > ### Conventions
 >
-> Panda `css`; `react-resizable-panels` (`PanelGroup`/`Panel`/`PanelResizeHandle`, `autoSaveId="changeset.outer"`).
+> Panda `css`; `react-resizable-panels` (`Group`/`Panel`/`Separator`; sizes as percentages, layout persisted by `useDefaultLayout` under `changeset.outer` or `changeset.narrow`).
 > Reuses the L3 `data/changeset` client + `ReviewFailure` / `reviewProblemFromCause`, and the shared `EmptyStateBackdrop` for the no-file canvas. `data-testid`s: `changeset-viewer`, `changeset-back`, `changeset-counters`, `pane-placeholder` (the **loading or error** display — the no-file empty state is the `EmptyStateBackdrop`, whose own `empty-backdrop` testid appears only when motion is enabled), `changeset-open-sidecar`.
 >
 > `ChangeSetTarget.review` is a cockpit dispatch field. The cockpit's review branch mounts `ReviewSurface`, not this viewer, and the optional selector names a recorded subject rather than a path. That entry dispatch remains separate from the current reviewer's
@@ -199,7 +199,7 @@ declarations support the scoped account, not fresh execution acceptance.
 
 
 
-- The current workspace mounts the selected main pane and a second partner pane only when its supplied partner value exists. Anchor: `ChangeSetWorkspace` [6]
+- The current workspace mounts the selected main pane and a second partner pane only when its supplied partner value exists. [6]
 
 
 
@@ -254,7 +254,7 @@ declarations support the scoped account, not fresh execution acceptance.
 
 
 
-- The shared changed-file rail toggle controls mounted visibility. Anchor: "// The changed-file list's shared toggle hid it (MIK-R89 v2 rule 8): it stays mounted, out of" [25]
+- The shared changed-file rail toggle controls mounted visibility. [25]
 
 
 

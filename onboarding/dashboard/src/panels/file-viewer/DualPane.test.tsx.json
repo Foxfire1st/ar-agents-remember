@@ -58,16 +58,16 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "The component under test — the `empty` backdrop branch, the partnerless-overview branch, and `SidecarSide`. Anchor: `DualPane` `SidecarSide`",
+      "note": "The component under test — the `empty` backdrop branch, the partnerless-overview branch, and `SidecarSide`.",
       "targets": [
         {
           "anchor": {
-            "blob": "8387c40917b39a00694dd9f3db7cc3377f15cd40",
-            "content": "sha256:7ece716a8f1345394af6ff4869e7ad493f7c866be2519c38148f7aeab6d07cf5",
+            "blob": "487b835ece2538dfb7cf2a5ba45816b7f82dd689",
+            "content": "sha256:f84564669f418654c4c3323ef69cda9f443de462148e81e054d1d8d1e10edfdc",
             "locator": {
-              "end": 218,
+              "end": 217,
               "kind": "line_range",
-              "start": 164
+              "start": 163
             },
             "path": "dashboard/src/panels/file-viewer/DualPane.tsx"
           },
@@ -75,7 +75,7 @@
         },
         {
           "anchor": {
-            "blob": "8387c40917b39a00694dd9f3db7cc3377f15cd40",
+            "blob": "487b835ece2538dfb7cf2a5ba45816b7f82dd689",
             "content": "sha256:ec4ae8ba2b09702ed4e9df2a500834de95ec3d4aa96452c41e3a3456ba3f246b",
             "locator": {
               "end": 162,

@@ -300,16 +300,15 @@
       ]
     },
     "9": {
-      "note": "The screen that mounts it for the file + partner columns. Anchor: `ChangeSetViewer`",
+      "note": "The screen that mounts it for the file + partner columns.",
       "targets": [
         {
           "anchor": {
-            "blob": "ad07331f0d9d2333c73512e63f1a13cf82ede0ce",
-            "content": "sha256:981589a67d99ff5ad71a688fa37ed1b0de43e54b0808bd0776eb24c47f640530",
+            "blob": "df79ca5f2ffbd6591ccf8382d70532e547066d7f",
+            "content": "sha256:e96b2d57e8eb700ef5d4c55cc7e456b03c8a47e49f400dbf81c896ed819a21d7",
             "locator": {
-              "end": 521,
-              "kind": "line_range",
-              "start": 488
+              "kind": "symbol",
+              "name": "ChangeSetViewer"
             },
             "path": "dashboard/src/panels/changeset/ChangeSetViewer.tsx"
           },

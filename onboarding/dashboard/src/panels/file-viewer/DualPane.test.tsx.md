@@ -40,7 +40,7 @@ encodes the L5 branch order: an `empty` sidecar shows the effects-gated `EmptySt
 
 
 
-- The component under test — the `empty` backdrop branch, the partnerless-overview branch, and `SidecarSide`. Anchor: `DualPane` `SidecarSide` [1]
+- The component under test — the `empty` backdrop branch, the partnerless-overview branch, and `SidecarSide`. [1]
 
 
 - The effects-gated boomerang backdrop whose `video` `src`/`opacity` are asserted. [2]

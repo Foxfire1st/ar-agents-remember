@@ -187,7 +187,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ad07331f0d9d2333c73512e63f1a13cf82ede0ce",
+            "blob": "df79ca5f2ffbd6591ccf8382d70532e547066d7f",
             "content": "sha256:c72e857cf6667ef0a5c3071ad6f9af112dacc1483de352c1cf91ce4795a04b9e",
             "locator": {
               "end": 405,
@@ -200,7 +200,7 @@
         },
         {
           "anchor": {
-            "blob": "ad07331f0d9d2333c73512e63f1a13cf82ede0ce",
+            "blob": "df79ca5f2ffbd6591ccf8382d70532e547066d7f",
             "content": "sha256:cf43fee00e16b78d7ea5f392865ee87d6e0cd886d93c65ac825449aa77144cc2",
             "locator": {
               "end": 362,
@@ -413,7 +413,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ad07331f0d9d2333c73512e63f1a13cf82ede0ce",
+            "blob": "df79ca5f2ffbd6591ccf8382d70532e547066d7f",
             "content": "sha256:4dd191c90c2785ccc989cc67caa118b07fbfd8cd19a60a8240d2ac8be01116e1",
             "locator": {
               "end": 341,
@@ -426,7 +426,7 @@
         },
         {
           "anchor": {
-            "blob": "ad07331f0d9d2333c73512e63f1a13cf82ede0ce",
+            "blob": "df79ca5f2ffbd6591ccf8382d70532e547066d7f",
             "content": "sha256:0054650afde398a5ad4affd520ae8c41ba9a149acf06ff425dd02bdc9b4e9489",
             "locator": {
               "end": 340,
@@ -439,7 +439,7 @@
         },
         {
           "anchor": {
-            "blob": "ad07331f0d9d2333c73512e63f1a13cf82ede0ce",
+            "blob": "df79ca5f2ffbd6591ccf8382d70532e547066d7f",
             "content": "sha256:642c072d3472a0804a07589b349577d32f1f00d8bae7bac33c54972959b7f2e0",
             "locator": {
               "end": 445,
@@ -1160,16 +1160,16 @@
       ]
     },
     "86": {
-      "note": "A list problem and selected-file problem have distinct display owners rather than silently leaving a stale successful pane. Anchor: `ChangeSetWorkspace` `ChangeSetMainPane`",
+      "note": "A list problem and selected-file problem have distinct display owners rather than silently leaving a stale successful pane.",
       "targets": [
         {
           "anchor": {
-            "blob": "ad07331f0d9d2333c73512e63f1a13cf82ede0ce",
-            "content": "sha256:266a209f5bea82af7b2cf301895e4b269ce400cd5ee1bef6e8176ff83787db52",
+            "blob": "df79ca5f2ffbd6591ccf8382d70532e547066d7f",
+            "content": "sha256:ce09f75f0d68f543741c2637fea6030e9e6a73345b17abea37e1249ba92391b0",
             "locator": {
-              "end": 580,
+              "end": 586,
               "kind": "line_range",
-              "start": 526
+              "start": 532
             },
             "path": "dashboard/src/panels/changeset/ChangeSetViewer.tsx"
           },
@@ -1177,7 +1177,7 @@
         },
         {
           "anchor": {
-            "blob": "ad07331f0d9d2333c73512e63f1a13cf82ede0ce",
+            "blob": "df79ca5f2ffbd6591ccf8382d70532e547066d7f",
             "content": "sha256:c26fc04415522174e4b3489f17a76acb7409e49c4d482aaeb78d68123bea9953",
             "locator": {
               "end": 405,
@@ -1222,7 +1222,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ad07331f0d9d2333c73512e63f1a13cf82ede0ce",
+            "blob": "df79ca5f2ffbd6591ccf8382d70532e547066d7f",
             "content": "sha256:2f219116e804e8824fe2db735a2565dcafba8aa6bc45afdac7fd2ad31aba0ea3",
             "locator": {
               "kind": "symbol",
@@ -1234,7 +1234,7 @@
         },
         {
           "anchor": {
-            "blob": "ad07331f0d9d2333c73512e63f1a13cf82ede0ce",
+            "blob": "df79ca5f2ffbd6591ccf8382d70532e547066d7f",
             "content": "sha256:de97b09bf077e170d0fe5fb0d988cd854779fd3f5ae6cbf2e38f438628e859c6",
             "locator": {
               "kind": "symbol",
@@ -1251,8 +1251,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ad07331f0d9d2333c73512e63f1a13cf82ede0ce",
-            "content": "sha256:7cc44086fe9dd65d01ba64a00d91b0f369fc27c606a1684c805cfa7042f0c965",
+            "blob": "df79ca5f2ffbd6591ccf8382d70532e547066d7f",
+            "content": "sha256:d06cf30e9a8e9f9c4d766dfedbdef9af4a35c8f485f876846be841c9fb51dfdc",
             "locator": {
               "end": 524,
               "kind": "line_range",
@@ -1269,12 +1269,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ad07331f0d9d2333c73512e63f1a13cf82ede0ce",
-            "content": "sha256:3fcdb3ffaccd4bcca087e954154481398a087ecefff277393efa330bd90247b0",
+            "blob": "df79ca5f2ffbd6591ccf8382d70532e547066d7f",
+            "content": "sha256:dec09e713851d3246780f051126761e7c957033c72d98df10d7d1b7cbe5ce771",
             "locator": {
-              "end": 851,
+              "end": 870,
               "kind": "line_range",
-              "start": 835
+              "start": 853
             },
             "path": "dashboard/src/panels/changeset/ChangeSetViewer.tsx"
           },
@@ -1282,8 +1282,8 @@
         },
         {
           "anchor": {
-            "blob": "ad07331f0d9d2333c73512e63f1a13cf82ede0ce",
-            "content": "sha256:7cc44086fe9dd65d01ba64a00d91b0f369fc27c606a1684c805cfa7042f0c965",
+            "blob": "df79ca5f2ffbd6591ccf8382d70532e547066d7f",
+            "content": "sha256:d06cf30e9a8e9f9c4d766dfedbdef9af4a35c8f485f876846be841c9fb51dfdc",
             "locator": {
               "end": 524,
               "kind": "line_range",

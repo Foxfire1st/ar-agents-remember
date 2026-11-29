@@ -115,7 +115,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2e696ca5b2ebe948a00eedcdfd5893b121074fad",
+            "blob": "b28e711c9da97d4a8bfeee3c5d43ea1c20e36510",
             "content": "sha256:0dbb21f019aea950c7fda0e89a710b698f228c2e6c63ccf5eeac7fc8a2ef802b",
             "locator": {
               "kind": "symbol",
@@ -127,7 +127,7 @@
         },
         {
           "anchor": {
-            "blob": "2e696ca5b2ebe948a00eedcdfd5893b121074fad",
+            "blob": "b28e711c9da97d4a8bfeee3c5d43ea1c20e36510",
             "content": "sha256:8008b51e5e6bde95003b2dced8908986e23dbd13bb8e4ac561d4eab73d5fcfe7",
             "locator": {
               "kind": "symbol",
@@ -140,15 +140,15 @@
       ]
     },
     "14": {
-      "note": "Hidden panel and handle props preserve mounted state while leaving layout and reachability.",
+      "note": "Hidden panel and handle props keep the panel mounted, collapse it to zero width and remove it from reach; the handle is hidden and disabled.",
       "targets": [
         {
           "anchor": {
-            "blob": "2e696ca5b2ebe948a00eedcdfd5893b121074fad",
-            "content": "sha256:2a996d4ae1a4fec70f96b26dd952717b2ed8896cf2ca3af5347ccde8c290721f",
+            "blob": "b28e711c9da97d4a8bfeee3c5d43ea1c20e36510",
+            "content": "sha256:ad7160e0c3e5c47b41d3bd466f5c8c4c4dca94e089f1f64ca87935bdf41fe5c8",
             "locator": {
               "kind": "symbol",
-              "name": "sidebarPanelProps"
+              "name": "useSidebarPanelProps"
             },
             "path": "dashboard/src/grammar/SidebarToggle.tsx"
           },
@@ -156,7 +156,7 @@
         },
         {
           "anchor": {
-            "blob": "2e696ca5b2ebe948a00eedcdfd5893b121074fad",
+            "blob": "b28e711c9da97d4a8bfeee3c5d43ea1c20e36510",
             "content": "sha256:809122a7e20f9531f7fcc8300a6c87d3cb25221e0e745acd52ed23ed48bd09eb",
             "locator": {
               "kind": "symbol",
@@ -173,7 +173,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2e696ca5b2ebe948a00eedcdfd5893b121074fad",
+            "blob": "b28e711c9da97d4a8bfeee3c5d43ea1c20e36510",
             "content": "sha256:5f28c53827723bfb872e35bb22501f7b5afcbde7ca58bf77d9dbcd19d440ba35",
             "locator": {
               "kind": "symbol",

@@ -83,12 +83,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3e11c5781a563030ed73ad70c65b5c1e87a440b6",
+            "blob": "dcecc21533705201fe205b8257be883a82699824",
             "content": "sha256:df0eb71568932412be1fcd8f8ccf6c6ff433cce5a2fbffabf8eb7e04dad20b32",
             "locator": {
-              "end": 35,
+              "end": 33,
               "kind": "line_range",
-              "start": 35
+              "start": 33
             },
             "path": "dashboard/vitest.config.ts"
           },

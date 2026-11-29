@@ -221,12 +221,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "28cb6dd831efd6bab220c0265ac517df832899ae",
+            "blob": "8b6b47333c3cd9eee3d775cc310cd98e399bde6b",
             "content": "sha256:2c41764df8a1e15c5d002164115230f73688aba7cd1aa72b94e2ee686616fd7c",
             "locator": {
-              "end": 593,
+              "end": 607,
               "kind": "line_range",
-              "start": 593
+              "start": 607
             },
             "path": "dashboard/src/panels/file-viewer/FileViewer.tsx"
           },
@@ -234,12 +234,12 @@
         },
         {
           "anchor": {
-            "blob": "28cb6dd831efd6bab220c0265ac517df832899ae",
+            "blob": "8b6b47333c3cd9eee3d775cc310cd98e399bde6b",
             "content": "sha256:f5386a914e8e6757d9ebe3f9a9f4724a06ec87a82417a9a8451dff5725f62ff8",
             "locator": {
-              "end": 143,
+              "end": 149,
               "kind": "line_range",
-              "start": 143
+              "start": 149
             },
             "path": "dashboard/src/panels/file-viewer/FileViewer.tsx"
           },
@@ -285,7 +285,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8387c40917b39a00694dd9f3db7cc3377f15cd40",
+            "blob": "487b835ece2538dfb7cf2a5ba45816b7f82dd689",
             "content": "sha256:e743180e75a0cbcc4bbda584fbf1ad1401ee3bb70e3b35a5edc19f912e27db01",
             "locator": {
               "end": 139,

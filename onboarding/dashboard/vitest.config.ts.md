@@ -27,8 +27,9 @@ in CI and hooks).
 
 ### Conventions
 
-The `react-resizable-panels` alias forces the browser development build under
-Vitest so layout effects reach the panels.
+The `react-resizable-panels` alias points Vitest at v4's single ESM build
+(`node_modules/react-resizable-panels/dist/react-resizable-panels.js`), the same file the
+browser build imports.
 
 ### Invariants And Boundaries
 
