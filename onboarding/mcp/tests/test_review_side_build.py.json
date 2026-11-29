@@ -1,0 +1,207 @@
+{
+  "path": "mcp/tests/test_review_side_build.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "486a5d127ecdca76027e1a48037d94213fa843c2",
+        "content": "sha256:3d3df7401ac9bcbcc160832efc4ea998a7ad9f11be7d821153a0c85791793a77",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_tree_git_cannot_produce_is_that_sides_own_unavailable_answer"
+        }
+      },
+      "facet": "A tree Git cannot resolve becomes that side's unavailable-history, not the pair's failure.",
+      "id": "PRF-2FPE96",
+      "invariant": "INV-8JNQJQ",
+      "origin": {
+        "handoffEntry": "E-coldpair",
+        "leaf": "261128-LRL-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "486a5d127ecdca76027e1a48037d94213fa843c2",
+        "content": "sha256:13e0a880b896a7a3dbee56c5a027b4ec2eaee3273824bb62c8553cd44c04131e",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_second_spawn_failure_stops_the_first_child"
+        }
+      },
+      "facet": "A second spawn failure stops the first child instead of leaving it running.",
+      "id": "PRF-3G95FS",
+      "invariant": "INV-8JNQJQ",
+      "origin": {
+        "handoffEntry": "E-coldpair",
+        "leaf": "261128-LRL-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "486a5d127ecdca76027e1a48037d94213fa843c2",
+        "content": "sha256:4d90bb60872633f506561c909c5c49a794f7b94c15503c04c88c9572e6341067",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_pair_builds_both_sides_in_children_and_names_each_destination"
+        }
+      },
+      "facet": "One child per side builds its own destination, and the answer names each side's database.",
+      "id": "PRF-7M9A1S",
+      "invariant": "INV-8JNQJQ",
+      "origin": {
+        "handoffEntry": "E-coldpair",
+        "leaf": "261128-LRL-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "486a5d127ecdca76027e1a48037d94213fa843c2",
+        "content": "sha256:61f7edd5df29816d5d9d0210a3c7bf8f4ff2468f3425af47183c9a2bc3bb4d1e",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_read_that_left_before_the_pair_starts_spawns_no_child"
+        }
+      },
+      "facet": "A read abandoned before the pair starts spawns no child.",
+      "id": "PRF-BC3KM9",
+      "invariant": "INV-8JNQJQ",
+      "origin": {
+        "handoffEntry": "E-coldpair",
+        "leaf": "261128-LRL-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "486a5d127ecdca76027e1a48037d94213fa843c2",
+        "content": "sha256:cf8c847a31586a62f265154b0e731e04e24d27bc3db2da0e26c4340adfbb7a70",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_child_refuses_a_build_this_dashboard_does_not_share"
+        }
+      },
+      "facet": "The child refuses a package root, interpreter or source digest it does not share, so no index crosses builds.",
+      "id": "PRF-HA7Y8P",
+      "invariant": "INV-8JNQJQ",
+      "origin": {
+        "handoffEntry": "E-coldpair",
+        "leaf": "261128-LRL-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "486a5d127ecdca76027e1a48037d94213fa843c2",
+        "content": "sha256:074b8cf1a2d5a606724d8651e8afaf4c00b0f74a3f4e68b106d3ea77b9585d3b",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_an_abandoned_pair_stops_every_child"
+        }
+      },
+      "facet": "Cancellation stops every child of an outstanding pair.",
+      "id": "PRF-RD2DZX",
+      "invariant": "INV-8JNQJQ",
+      "origin": {
+        "handoffEntry": "E-coldpair",
+        "leaf": "261128-LRL-L1"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Both sides are built by children and each names its own destination.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "486a5d127ecdca76027e1a48037d94213fa843c2",
+            "content": "sha256:4d90bb60872633f506561c909c5c49a794f7b94c15503c04c88c9572e6341067",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_pair_builds_both_sides_in_children_and_names_each_destination"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "A tree Git cannot produce is that side's own unavailable answer.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "486a5d127ecdca76027e1a48037d94213fa843c2",
+            "content": "sha256:3d3df7401ac9bcbcc160832efc4ea998a7ad9f11be7d821153a0c85791793a77",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_tree_git_cannot_produce_is_that_sides_own_unavailable_answer"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "A read that left before the pair starts spawns no child.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "486a5d127ecdca76027e1a48037d94213fa843c2",
+            "content": "sha256:61f7edd5df29816d5d9d0210a3c7bf8f4ff2468f3425af47183c9a2bc3bb4d1e",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_read_that_left_before_the_pair_starts_spawns_no_child"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "An abandoned pair stops every child it started.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "486a5d127ecdca76027e1a48037d94213fa843c2",
+            "content": "sha256:074b8cf1a2d5a606724d8651e8afaf4c00b0f74a3f4e68b106d3ea77b9585d3b",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_an_abandoned_pair_stops_every_child"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "5": {
+      "note": "A second spawn failure stops the first child.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "486a5d127ecdca76027e1a48037d94213fa843c2",
+            "content": "sha256:13e0a880b896a7a3dbee56c5a027b4ec2eaee3273824bb62c8553cd44c04131e",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_second_spawn_failure_stops_the_first_child"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "6": {
+      "note": "The child refuses a build this dashboard does not share.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "486a5d127ecdca76027e1a48037d94213fa843c2",
+            "content": "sha256:cf8c847a31586a62f265154b0e731e04e24d27bc3db2da0e26c4340adfbb7a70",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_child_refuses_a_build_this_dashboard_does_not_share"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

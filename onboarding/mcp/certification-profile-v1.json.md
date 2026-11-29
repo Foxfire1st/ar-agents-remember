@@ -63,7 +63,7 @@ The exact source declarations below establish the current behavior; this invento
 
 - Pinned Dagger execution adapter and actual runtime digest. [2]
 - The declaration carries its own canonical profile digest. [3]
-- 45 report paths include 29 rail-evidence captures; ambient and teardown publications are removed. [4]
+- 44 report paths include 28 rail-evidence captures; ambient and teardown publications are removed. [4]
 - Full/targeted/local selections and explicit applicability. [5]
 
 - Current source-owned selector configuration digest [6]

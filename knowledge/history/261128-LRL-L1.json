@@ -1,0 +1,1222 @@
+{
+  "closed": true,
+  "leaf": "261128-LRL-L1",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-11-28T18:32:54+01:00",
+      "by": "agent",
+      "effort": "unknown",
+      "harness": "hermes",
+      "leaf": "261128-LRL-L1",
+      "model": "deepseek:deepseek-flash",
+      "role": "curator",
+      "seat": "51cd9b70-4b63-5580-9601-14b2ce17e331",
+      "task": "261128-LRL",
+      "unknown": {
+        "effort": "the launch receipt does not hold the effort"
+      }
+    },
+    "reviewer": {
+      "at": "2026-11-28T18:32:54+01:00",
+      "by": "agent",
+      "effort": "unknown",
+      "harness": "hermes",
+      "leaf": "261128-LRL-L1",
+      "model": "deepseek:deepseek-flash",
+      "role": "reviewer",
+      "seat": "e76e1f79-88ea-5e65-8362-13716ed81312",
+      "task": "261128-LRL",
+      "unknown": {
+        "effort": "the launch receipt does not hold the effort"
+      }
+    },
+    "round": 2,
+    "tree": "e6a05f0f042d21a392d8b90f95a5bf27203b802b",
+    "verdictRef": "notes/reports/reviewer/e76e1f79-88ea-5e65-8362-13716ed81312/role-launch/261128-LRL-L1-memory-verdict.md"
+  },
+  "rows": [
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-1D677J",
+      "items": [
+        "sha256:78e3ce680bbab4653c777a91b663745d4bbfa283640625798dde446b92a37e97"
+      ],
+      "reason": "The import of Iterator supports the directory guard's context manager; no obligation is stated here.",
+      "subject": "hunk:sha256:78e3ce680bbab4653c777a91b663745d4bbfa283640625798dde446b92a37e97"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "2b9a790a36ad03f107cf39541fa7060f2f86ba07",
+            "content": "sha256:7db07f1f28872c4ee5a0a78774b82641918f58f8faa164138c9a9b9d99073956",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_eight_cold_callers_share_one_build"
+            },
+            "path": "mcp/tests/test_knowledge_index_build_identity.py"
+          },
+          "before": {
+            "blob": "09e47d143974f1fded313e9101a73975660d04b7",
+            "content": "sha256:1965c7a3ff4be3c8a0a6fb110c9903166c26562a4d5935c2b90c4bb1380e30e9",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_eight_cold_callers_share_one_build"
+            },
+            "path": "mcp/tests/test_knowledge_index_build_identity.py"
+          },
+          "id": "PRF-PWG6NF"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-1ME21P",
+      "items": [
+        "sha256:e6fcc3b7123304938c60216b4fce30f99045573592b0f7e4374ce95912457bca"
+      ],
+      "reason": "The eight-caller proof gained the two-destination and shared-cache-miss cases; the one-in-process-build guarantee for a destination is unchanged, and the proof is re-anchored.",
+      "revision": 1,
+      "subject": "INV-8SMQAE"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "0fb6d4e16bde5e31db62978c173cf355d2c2f19b",
+            "content": "sha256:3e3997c0bf11b52b64e26f66da03463c6c1d0e8748c8e1e5221607577499561e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "1dae4f3b3a474a300ab7acdccc2332a43fcb49b9",
+            "content": "sha256:3be9a4614923e53c0b4975423b9f9e5e00509fc01ef22cc92d7b4cfbe92fa6e2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-XQXYDT"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-206P16",
+      "items": [
+        "sha256:e613cc3b411f4e2ae2e50e7727082dfb9aa78b5fd3f1a911c731507a5311f61c"
+      ],
+      "reason": "The lane catalog changed only by selecting test_review_side_build.py; the lane's own rule is unchanged, and its whole-file anchor is re-recorded.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-2SPGTJ",
+      "items": [
+        "sha256:035426e84dbc0676e24342234efb58321bb05ac3112d68f624106eeec06668d0",
+        "sha256:1807055229300be5cc05881dc755c0bde8a18b92079c03c223e72efee73d3db4",
+        "sha256:4575e9568152c30a2bf7526fe7d5f6161b976250c5c5175c52975d61548ada42",
+        "sha256:5a32f78916e6636a40a77422879bb4da48bd8725eb36ab1ca2f88b130169854c",
+        "sha256:85bdf4233603ab861cc31998941113f3badafbebef8e383ad10ac7043b77b635",
+        "sha256:b0273329eaa48683de9300c820e8dd412b9500a1e2f685be2c459a0af33d606a",
+        "sha256:be57b82338e3db89cb51349a058f58cac392b90446ce6f75c3b4c730e0989fd3"
+      ],
+      "reason": "Added the side-open ownership cases: unavailable child, first failure in SIDES order and a cold pair matching the sequential reply.",
+      "sources": [
+        {
+          "blob": "bc59d56291c845cc5c122fac9c2b06bde3b1b1a9",
+          "path": "mcp/tests/test_review_git_trees.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_review_git_trees.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-30DDQ3",
+      "items": [
+        "sha256:377af4d3a77bd94ff0ffc662078df26ad5fbd3aefee9e133a26d9f2cfde0dd07"
+      ],
+      "reason": "Documented misses_shared_index, the per-destination .<destination stem>.build.lock, the .evict.lock directory guard and the 60-second/capability fallback; refreshed the cache-rebuild invariant.",
+      "sources": [
+        {
+          "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
+          "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/memory/knowledge_index/cache.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "2a1928f301f69322a4292a1ef8424ac699fb5caa",
+            "content": "sha256:50bd5feb09bf2a0ae82050b42311a924666db0e00f80a49a28d9dfffc92de624",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/application/review_tree_comparison.py"
+          },
+          "before": {
+            "blob": "b0ded045994c0f33f08b592285a3ef8070d98581",
+            "content": "sha256:4b7aa4da58dacb23e83bd1f9ebef6cf3259209a685fcd0a5b1b837697e8c91bf",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/application/review_tree_comparison.py"
+          },
+          "id": "RLZ-A9Z2XZ"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-34RKHB",
+      "items": [
+        "sha256:3575a5da12f22b2d922468febce8756e77171d2ed9b0bfd86061227e069c3f37"
+      ],
+      "reason": "The comparison module's side open now delegates the cold pair; the comparison rule is unchanged, and its whole-file anchor is re-recorded.",
+      "revision": 3,
+      "subject": "INV-YJZKYC"
+    },
+    {
+      "disposition": "still_rejected",
+      "id": "ROW-3D6H14",
+      "items": [
+        "sha256:6675cad5620f8162d2f86a06c35b14c59d10cfd39e5d00ef278c32ed206e4106"
+      ],
+      "reason": "The alternative proposes a shared warm in-process knowledge index and explainer serving daemon across concurrent seats. This leaf measured two sequential cold index builds in one never-opened review and built them in two child processes of that one request; it introduces no cross-seat shared cache or daemon and no explainer rebuild measurement. The rejection's ground stands, and the fired KnowledgeIndexCache link is re-anchored at the candidate.",
+      "subject": "reconsider:DEC-RHA6S1#1"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-3H7GXF",
+      "items": [
+        "sha256:a62ddd6b261de51369790298dc3e597667f8aaf1cfc5d42eab8a9f08c1e17365"
+      ],
+      "reason": "Replaced the removed _open_side bullet with the open_side_pair delegation and its zero-child branches, and re-pointed the citation to review_side_open.open_side.",
+      "sources": [
+        {
+          "blob": "2a1928f301f69322a4292a1ef8424ac699fb5caa",
+          "path": "mcp/src/agents_remember/application/review_tree_comparison.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/review_tree_comparison.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-4T3S12",
+      "items": [
+        "sha256:24525506b5077231b959f58befd9a6c8e8199a2ce57c7e11076b7388e7149bb1"
+      ],
+      "reason": "Registered test_review_side_build.py on five existing lifecycle support/fixture consumer rows and recorded the section.",
+      "sources": [
+        {
+          "blob": "f70adccd188d6475c9aa56819d59f4ebb186ee42",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/evidence-lifecycle.toml"
+    },
+    {
+      "considered": [
+        "FAM-GPNRVQ",
+        "FAM-4ZNEN9"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-615QBH",
+      "items": [
+        "sha256:3f68d407f71c19d33ec3ee419f50f756e70fbd2b86b741f0a6de11487b7ab48e"
+      ],
+      "reason": "Considered FAM-GPNRVQ (comparison-bound evidence and durable frames) and FAM-4ZNEN9 (the knowledge-index cache family): this rule governs how one request builds a cold pair's two indexes, not the recorded evidence/frames guarantee and not the cache reuse or lock guarantees it cites. It joins no family.",
+      "revision": 1,
+      "subject": "membership:INV-8JNQJQ"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-71G48J",
+      "items": [
+        "sha256:be54850cb907065349eea476e54b647e78abc4f9e210d2fee7144e86007a63e2"
+      ],
+      "reason": "Added the kernel side_build_process paragraph: parent-death signal, process-group stop and no build deadline.",
+      "sources": [
+        {
+          "blob": "de4266064c8cb17448af079e24a519c2b9da05af",
+          "path": "mcp/src/agents_remember/kernel/side_build_process.py"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-76NRJ0",
+      "items": [
+        "sha256:9dfc7634727f64921d081c1a96ff76d9a3663597d5861b28473fc01bd51eb2b1"
+      ],
+      "reason": "New card for the child's process-group lifetime, parent-death signal and absence of a build deadline.",
+      "sources": [
+        {
+          "blob": "de4266064c8cb17448af079e24a519c2b9da05af",
+          "path": "mcp/src/agents_remember/kernel/side_build_process.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/kernel/side_build_process.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-8D69T4",
+      "items": [
+        "sha256:800306d62b17cc1992e7c13f1091fae162ed517ef827699d3cada5c324a24f48"
+      ],
+      "reason": "The hunk's new lock helpers realize INV-5SX7YZ through its new targets; _git_tree_id extracts the existing tree-id resolution from for_git_tree without changing it.",
+      "subject": "hunk:sha256:800306d62b17cc1992e7c13f1091fae162ed517ef827699d3cada5c324a24f48"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "7111f2f06ee9737420e2f2ad4e2b5ca711e6e665",
+            "content": "sha256:1f48561d12d20dbdaccbea75eea9140e87a3f90799923c6b9df165f15bc50794",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/knowledge-system.md"
+          },
+          "before": {
+            "blob": "b081cce19da9ddfb95da3d467f60e65d87da55d1",
+            "content": "sha256:359e6976e0470b49da8f1bd197a2401f5a8872cf502770395bccf809a606a737",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/knowledge-system.md"
+          },
+          "id": "RLZ-TV09XR"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-8W0F8F",
+      "items": [
+        "sha256:f3b0411ca52054685a1e4daf6771be2d3e83f455ce1662fa465516d21f28914d"
+      ],
+      "reason": "The documentation's Derived index and reads paragraph now names the per-destination build lock and the directory guard; the multi-language anchor, cache and override statements this rule records are unchanged, and its whole-file anchor is re-recorded.",
+      "revision": 1,
+      "subject": "INV-0H5MHX"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-9PEQXY",
+      "items": [
+        "sha256:8e46b8920913a7ea3cedcc64753a6f2a7a9a138f7860d9ebcb29460bd4818a5c"
+      ],
+      "reason": "Registered test_review_side_build.py in unit-regression and corrected the lane and distinct-module counts to 710/864.",
+      "sources": [
+        {
+          "blob": "0fb6d4e16bde5e31db62978c173cf355d2c2f19b",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test-evidence-lanes.toml"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-9XBBM7",
+      "items": [
+        "sha256:90db3121c75b16939cd48f54d6cfa5b356b239e4a653f4cb7387d14622c25289"
+      ],
+      "reason": "New card for the pair open: SIDES, open_side, open_side_pair and the cold-pair child decision.",
+      "sources": [
+        {
+          "blob": "1f61c47ad393e96ae3d52d274a6ddc3538560e1b",
+          "path": "mcp/src/agents_remember/application/review_side_open.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/review_side_open.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-A5VVAX",
+      "items": [
+        "sha256:95db902d53e33971fe2b39b193456c6458f894d9bf0fe158bc4f4f5d3372f784"
+      ],
+      "reason": "New card for the bounded child builder: one child per side, JSON answer, identity check, cancellation and process-group stop.",
+      "sources": [
+        {
+          "blob": "ec40f8d92f2277bab966e394fc50fcbbc075c972",
+          "path": "mcp/src/agents_remember/application/review_side_build.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/review_side_build.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "0fb6d4e16bde5e31db62978c173cf355d2c2f19b",
+            "content": "sha256:3e3997c0bf11b52b64e26f66da03463c6c1d0e8748c8e1e5221607577499561e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "1dae4f3b3a474a300ab7acdccc2332a43fcb49b9",
+            "content": "sha256:3be9a4614923e53c0b4975423b9f9e5e00509fc01ef22cc92d7b4cfbe92fa6e2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BNMQ79"
+        },
+        {
+          "after": {
+            "blob": "f70adccd188d6475c9aa56819d59f4ebb186ee42",
+            "content": "sha256:516cbbab07003528c7f19da78b7769590c6ada9ea8c9824605beb60710f0cca9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "6c1c5738a22e83a22c207c5ddd783ab62ae96e8b",
+            "content": "sha256:c4064e0220bae5d40e940ec0082800d24c41b915023f338d5a7204fdc38ed6ec",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-GEMVNE"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-AB1BT3",
+      "items": [
+        "sha256:4a275a6a0a19f4d735fce378a8128c8f00e6cac711c3439a500703fe4ded925e"
+      ],
+      "reason": "The evidence catalogs gained test_review_side_build.py as a selected module and exact consumer; the silent turn-end notification and wake-policy rule is unchanged, and the two whole-file anchors are re-recorded.",
+      "revision": 10,
+      "subject": "INV-1ZKP4R"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-C6BYD2",
+      "items": [
+        "sha256:89c9e8669dcbc8f477e87b554bc629f46839537776a923e244c20df385a84612"
+      ],
+      "reason": "The module docstring restates the per-destination lock and the directory guard; the rule is carried by INV-5SX7YZ's helper realizations.",
+      "subject": "hunk:sha256:89c9e8669dcbc8f477e87b554bc629f46839537776a923e244c20df385a84612"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "0fb6d4e16bde5e31db62978c173cf355d2c2f19b",
+            "content": "sha256:3e3997c0bf11b52b64e26f66da03463c6c1d0e8748c8e1e5221607577499561e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "1dae4f3b3a474a300ab7acdccc2332a43fcb49b9",
+            "content": "sha256:3be9a4614923e53c0b4975423b9f9e5e00509fc01ef22cc92d7b4cfbe92fa6e2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BJ41EY"
+        },
+        {
+          "after": {
+            "blob": "f70adccd188d6475c9aa56819d59f4ebb186ee42",
+            "content": "sha256:516cbbab07003528c7f19da78b7769590c6ada9ea8c9824605beb60710f0cca9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "6c1c5738a22e83a22c207c5ddd783ab62ae96e8b",
+            "content": "sha256:c4064e0220bae5d40e940ec0082800d24c41b915023f338d5a7204fdc38ed6ec",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-H44S0N"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-CQDX3Q",
+      "items": [
+        "sha256:b2d9971e5480cb0832dd7077e3719d2c7993cfd784ffc695863145368a60322d"
+      ],
+      "reason": "The lane and lifecycle catalogs changed only by the new module's registration; the catalog rule is unchanged, and both whole-file anchors are re-recorded.",
+      "revision": 1,
+      "subject": "INV-T8672G"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-E2NN62",
+      "items": [
+        "sha256:4eacbfe2f7879a21d0f489c33bb86d9723aef3c2d8879e5d0baf55e82d705060"
+      ],
+      "reason": "Registered test_review_side_build.py in the module inventory, added its cold-pair cases, extended the build-identity coverage sentence and corrected the live lane counts to 710 unit-regression / 864 distinct.",
+      "sources": [
+        {
+          "blob": "f70adccd188d6475c9aa56819d59f4ebb186ee42",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        },
+        {
+          "blob": "0fb6d4e16bde5e31db62978c173cf355d2c2f19b",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        },
+        {
+          "blob": "47a1a9e36de80a9b84f4ebffe208a2dfa355f0b0",
+          "path": "mcp/tests/test_knowledge_index.py"
+        },
+        {
+          "blob": "2b9a790a36ad03f107cf39541fa7060f2f86ba07",
+          "path": "mcp/tests/test_knowledge_index_build_identity.py"
+        },
+        {
+          "blob": "39e7cdcfb065a43f2d6d4d8db287fc2b6227b05f",
+          "path": "mcp/tests/test_review_evidence_residuals.py"
+        },
+        {
+          "blob": "bc59d56291c845cc5c122fac9c2b06bde3b1b1a9",
+          "path": "mcp/tests/test_review_git_trees.py"
+        },
+        {
+          "blob": "486a5d127ecdca76027e1a48037d94213fa843c2",
+          "path": "mcp/tests/test_review_side_build.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
+            "content": "sha256:026245b9621f6f9c5a67aee4ce42c32390401aa5ddcd821dc62bcf0a49e085d8",
+            "locator": {
+              "kind": "symbol",
+              "name": "KnowledgeIndexCache._build"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+          },
+          "before": {
+            "blob": "3f98b8e6d698ba4d1ac8e4ba3a6850e6959016dc",
+            "content": "sha256:26c42b50a81846d9ea27e077047b921fdcdc057a74548b66c93df562d8a1da19",
+            "locator": {
+              "kind": "symbol",
+              "name": "KnowledgeIndexCache._build"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+          },
+          "id": "RLZ-FF34ST"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-GQVG17",
+      "items": [
+        "sha256:fb9abcbc077aa460dd544f428990c3b1ee8c7038fa0c0a2ef0cf2ee50e8928b2"
+      ],
+      "reason": "The build body now publishes under the directory guard; the temporary-file registration-and-cleanup guarantee its realization records is unchanged, and the realization is re-anchored at the new body.",
+      "revision": 1,
+      "subject": "INV-2B865P"
+    },
+    {
+      "because": [
+        {
+          "id": "LRL-R01",
+          "packet": "requirements/LRL-R01-v1-the-two-side-index-builds-run-in-parallel.md",
+          "task": {
+            "path": "261128_intent-review-load-latency",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "2b9a790a36ad03f107cf39541fa7060f2f86ba07",
+            "content": "sha256:7db07f1f28872c4ee5a0a78774b82641918f58f8faa164138c9a9b9d99073956",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_eight_cold_callers_share_one_build"
+            },
+            "path": "mcp/tests/test_knowledge_index_build_identity.py"
+          },
+          "before": {
+            "blob": "09e47d143974f1fded313e9101a73975660d04b7",
+            "content": "sha256:1965c7a3ff4be3c8a0a6fb110c9903166c26562a4d5935c2b90c4bb1380e30e9",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_eight_cold_callers_share_one_build"
+            },
+            "path": "mcp/tests/test_knowledge_index_build_identity.py"
+          },
+          "id": "PRF-JB1C2C"
+        },
+        {
+          "after": {
+            "blob": "2b9a790a36ad03f107cf39541fa7060f2f86ba07",
+            "content": "sha256:e771f72b50675cf80216c408e5f718e21a62a5b78fd8e6291c7c804da957c9f3",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_two_destinations_build_at_once_under_their_own_locks"
+            },
+            "path": "mcp/tests/test_knowledge_index_build_identity.py"
+          },
+          "before": "absent",
+          "id": "PRF-P3FXVA"
+        },
+        {
+          "after": {
+            "blob": "2b9a790a36ad03f107cf39541fa7060f2f86ba07",
+            "content": "sha256:c973f6a97d44b66c91fbb798ebc8688720782431f48aa551ddc047b8007d8090",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_misses_shared_index_answers_without_building_anything"
+            },
+            "path": "mcp/tests/test_knowledge_index_build_identity.py"
+          },
+          "before": "absent",
+          "id": "PRF-YP38Q7"
+        },
+        {
+          "after": {
+            "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
+            "content": "sha256:25d677bf46b1b178e3e86d1a87937a3e94dba6b79ba5cc85eb5d562111df5eb0",
+            "locator": {
+              "kind": "symbol",
+              "name": "_claim_build"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+          },
+          "before": "absent",
+          "id": "RLZ-1KSKPP"
+        },
+        {
+          "after": {
+            "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
+            "content": "sha256:58663debc5b0de1b0669c2e27aa30178a03b975e0a68993aa72fb7739123150c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_build_lock_path"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+          },
+          "before": "absent",
+          "id": "RLZ-1QXX2R"
+        },
+        {
+          "after": {
+            "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
+            "content": "sha256:fa906e69b15c635e47ee5f4aa113daeae32a0b6fd5116a844ea8243c4c071810",
+            "locator": {
+              "kind": "symbol",
+              "name": "_EVICT_LOCK_RESOURCE"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+          },
+          "before": "absent",
+          "id": "RLZ-6F51QN"
+        },
+        {
+          "after": {
+            "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
+            "content": "sha256:f3be5dac056d739c73302ddd938a77dffff212f9f87d9ac81b16076838b4094d",
+            "locator": {
+              "kind": "symbol",
+              "name": "_BUILD_LOCK_SUFFIX"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+          },
+          "before": "absent",
+          "id": "RLZ-CGC658"
+        },
+        {
+          "after": {
+            "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
+            "content": "sha256:541bac412668e7571ecbb1e37af636c1ae9ac1f14ec171790515c37f68ffbf00",
+            "locator": {
+              "kind": "symbol",
+              "name": "_BUILD_LOCK_WAIT_SECONDS"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+          },
+          "before": "absent",
+          "id": "RLZ-DZHP8M"
+        },
+        {
+          "after": {
+            "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
+            "content": "sha256:d077bcba0e2d0431f0c640e0334cbf104298030b8df188024e502b11960c4d69",
+            "locator": {
+              "kind": "symbol",
+              "name": "_directory_guard"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+          },
+          "before": "absent",
+          "id": "RLZ-NY87R7"
+        },
+        {
+          "after": {
+            "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
+            "content": "sha256:a80c94307fdbabf3520c0be6b6e8246848b8131735c59551eeaeb174ac0cb5dd",
+            "locator": {
+              "kind": "symbol",
+              "name": "KnowledgeIndexCache._build_cold"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+          },
+          "before": {
+            "blob": "3f98b8e6d698ba4d1ac8e4ba3a6850e6959016dc",
+            "content": "sha256:dc62fc59e55fa8633279c7d7d9fd2673e579221133fdf4fb58fbfe1967157349",
+            "locator": {
+              "kind": "symbol",
+              "name": "KnowledgeIndexCache._build_cold"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+          },
+          "id": "RLZ-QKPCB1"
+        },
+        {
+          "after": {
+            "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
+            "content": "sha256:5dfce888382b5f89e1930b890cd22e3c91c3225c2f9bcf41652bd47edbb33cb3",
+            "locator": {
+              "kind": "symbol",
+              "name": "KnowledgeIndexCache.evict"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+          },
+          "before": "absent",
+          "id": "RLZ-ZK6ZHS"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "replace",
+      "id": "ROW-NX0SCT",
+      "items": [
+        "sha256:fbab383eae30574aeb50ddfd1cd8fbe0bb4cf9f771f337e6c1c4b7f6784f3302"
+      ],
+      "reason": "Replaced the one-cache-directory lock with one build lock per index destination and kept the directory guard around publication and eviction only. Two destinations now build at once; a destination's callers still take turns, and only an ineffective lock or the 60-second wait allows process-local coordination. The rule's new realizations are the lock-path, guard, claim and wait constructs; the existing cold path and two-destination proofs are re-anchored. Evidence (E-lock): LRL-R01@v1 Required Behavior item 3; measured two-destination overlap in test_two_destinations_build_at_once_under_their_own_locks and the 60-second/capability variants in test_eight_cold_callers_share_one_build.",
+      "revision": 2,
+      "subject": "INV-5SX7YZ"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-P4BQN5",
+      "items": [],
+      "reason": "The still_rejected row re-anchored the decision's KnowledgeIndexCache reconsider_on link at the candidate's per-destination lock; no alternative, status or guarantee changed.",
+      "revision": 2,
+      "subject": "DEC-RHA6S1"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "7111f2f06ee9737420e2f2ad4e2b5ca711e6e665",
+            "content": "sha256:1f48561d12d20dbdaccbea75eea9140e87a3f90799923c6b9df165f15bc50794",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/knowledge-system.md"
+          },
+          "before": {
+            "blob": "b081cce19da9ddfb95da3d467f60e65d87da55d1",
+            "content": "sha256:359e6976e0470b49da8f1bd197a2401f5a8872cf502770395bccf809a606a737",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/knowledge-system.md"
+          },
+          "id": "RLZ-QTWS6Q"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-PGAVN9",
+      "items": [
+        "sha256:487c3faad41d61e53b4551b8ea04f67f1d6805037ff60c085526b84c3309a625"
+      ],
+      "reason": "The public documentation's Derived index and reads paragraph now describes the per-destination lock; the eleven knowledge_read views and text-bearing reply rule this invariant records are unchanged, and its whole-file anchor is re-recorded.",
+      "revision": 1,
+      "subject": "INV-A3XH71"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-PMR8KS",
+      "items": [
+        "sha256:46c89a95af8fc89cfc0483a5ad1279838c3d1afe8e364ae454632390172c8a44"
+      ],
+      "reason": "New card for the pair, side-answer, cancellation, spawn-failure and identity cases.",
+      "sources": [
+        {
+          "blob": "486a5d127ecdca76027e1a48037d94213fa843c2",
+          "path": "mcp/tests/test_review_side_build.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_review_side_build.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "39e7cdcfb065a43f2d6d4d8db287fc2b6227b05f",
+            "content": "sha256:a98d5ccab576e5f9edd42b9c70ce49cadcd87cf80c4d8af179fad0570c76ad2a",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_f16_failed_cache_build_keeps_the_owners_reason"
+            },
+            "path": "mcp/tests/test_review_evidence_residuals.py"
+          },
+          "before": {
+            "blob": "43434ddd6e6d861c4a782aad3ed55414921ed130",
+            "content": "sha256:e65555fd0bf6cea59791e98221f4517cf38f4efa8dcdd3037db2a5b5f3a3ef5a",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_f16_failed_cache_build_keeps_the_owners_reason"
+            },
+            "path": "mcp/tests/test_review_evidence_residuals.py"
+          },
+          "id": "RLZ-R8D10R"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-PP3ZXR",
+      "items": [
+        "sha256:3d8863a76692b508d5f3162f582c703eefdbd15c91a81bddd729ef27aa7488ea"
+      ],
+      "reason": "The failed-cache case now injects the fault at the pair boundary; the residual-evidence rule is unchanged, and the realization is re-anchored at the new case body.",
+      "revision": 1,
+      "subject": "INV-VASQQX"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-PZDXVK",
+      "items": [
+        "sha256:d5b5d6358899677d442fb798b353a1732aa542005010d4f429ae8ebb5e3c47d0"
+      ],
+      "reason": "The removed helper existed only for the in-parent cold build this leaf deletes; a delete-only hunk carries no invariant.",
+      "subject": "hunk:sha256:d5b5d6358899677d442fb798b353a1732aa542005010d4f429ae8ebb5e3c47d0"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "f70adccd188d6475c9aa56819d59f4ebb186ee42",
+            "content": "sha256:516cbbab07003528c7f19da78b7769590c6ada9ea8c9824605beb60710f0cca9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "6c1c5738a22e83a22c207c5ddd783ab62ae96e8b",
+            "content": "sha256:c4064e0220bae5d40e940ec0082800d24c41b915023f338d5a7204fdc38ed6ec",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-8RHQED"
+        },
+        {
+          "after": {
+            "blob": "0fb6d4e16bde5e31db62978c173cf355d2c2f19b",
+            "content": "sha256:3e3997c0bf11b52b64e26f66da03463c6c1d0e8748c8e1e5221607577499561e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "1dae4f3b3a474a300ab7acdccc2332a43fcb49b9",
+            "content": "sha256:3be9a4614923e53c0b4975423b9f9e5e00509fc01ef22cc92d7b4cfbe92fa6e2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-MC12B0"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-Q706H8",
+      "items": [
+        "sha256:68d4197b35d650423779c71c9b8223d4c98e6358e6635ac71347a6ae2686df63"
+      ],
+      "reason": "The lifecycle catalog gained the new module as an exact consumer on five support rows; the catalog guarantee is unchanged, and both whole-file anchors are re-recorded.",
+      "revision": 3,
+      "subject": "INV-H1BCMX"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-R43RB6",
+      "items": [
+        "sha256:a85177b81c2e4d646da30d4f38062a83eb2183fa77ec0008a2be51dea22593c6"
+      ],
+      "reason": "Added the cold pair open paragraph: SIDES order, open_side/open_side_pair, one child per cold side, typed side failure, first-failure order and the in-process warm/single/unavailable/failed-cache paths.",
+      "sources": [
+        {
+          "blob": "ec40f8d92f2277bab966e394fc50fcbbc075c972",
+          "path": "mcp/src/agents_remember/application/review_side_build.py"
+        },
+        {
+          "blob": "1f61c47ad393e96ae3d52d274a6ddc3538560e1b",
+          "path": "mcp/src/agents_remember/application/review_side_open.py"
+        },
+        {
+          "blob": "2a1928f301f69322a4292a1ef8424ac699fb5caa",
+          "path": "mcp/src/agents_remember/application/review_tree_comparison.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "2b9a790a36ad03f107cf39541fa7060f2f86ba07",
+            "content": "sha256:5bcc48de29524fbb1d0ec26b14c2df673e1278d8ea71fff2949f4948a9c65507",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_unknown_build_private_files_support_real_reads_and_are_not_shared"
+            },
+            "path": "mcp/tests/test_knowledge_index_build_identity.py"
+          },
+          "before": {
+            "blob": "09e47d143974f1fded313e9101a73975660d04b7",
+            "content": "sha256:2f0b0ead154bae5aa85fd0f6c290cb22ad65acd09374623738cd41f00a3bb445",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_unknown_build_private_files_support_real_reads_and_are_not_shared"
+            },
+            "path": "mcp/tests/test_knowledge_index_build_identity.py"
+          },
+          "id": "PRF-MYD7PC"
+        },
+        {
+          "after": {
+            "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
+            "content": "sha256:fcc26d23b1b0352c27b45f779ad0e6991c3ef10bd741b126bad40097107df6be",
+            "locator": {
+              "kind": "symbol",
+              "name": "KnowledgeIndexCache"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+          },
+          "before": {
+            "blob": "3f98b8e6d698ba4d1ac8e4ba3a6850e6959016dc",
+            "content": "sha256:5e934e7c35e4b849bc5713c201ec85cee9227fc4aff9ce16b0331e69779ca539",
+            "locator": {
+              "kind": "symbol",
+              "name": "KnowledgeIndexCache"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+          },
+          "id": "RLZ-8GPEZZ"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-RDAB12",
+      "items": [
+        "sha256:4c780c97a4776c63cffe9897499ecda4569ffc5b00539f4f7cdaaf1495129a17"
+      ],
+      "reason": "The build-identity proof and the class anchor grew with the new private-namespace and misses_shared_index cases; the build-identity rule is unchanged, and both entries are re-anchored.",
+      "revision": 1,
+      "subject": "INV-AYMK61"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-03QFAC",
+          "revision": 1
+        },
+        {
+          "id": "INV-16DDNJ",
+          "revision": 1
+        },
+        {
+          "id": "INV-18QNN3",
+          "revision": 1
+        },
+        {
+          "id": "INV-5VVSTD",
+          "revision": 3
+        },
+        {
+          "id": "INV-6VNAR5",
+          "revision": 1
+        },
+        {
+          "id": "INV-8FY445",
+          "revision": 1
+        },
+        {
+          "id": "INV-D3JV0V",
+          "revision": 1
+        },
+        {
+          "id": "INV-FXEPWM",
+          "revision": 1
+        },
+        {
+          "id": "INV-GAVZC0",
+          "revision": 1
+        },
+        {
+          "id": "INV-GGF749",
+          "revision": 1
+        },
+        {
+          "id": "INV-K2YX74",
+          "revision": 1
+        },
+        {
+          "id": "INV-R298WE",
+          "revision": 2
+        },
+        {
+          "id": "INV-S75HA1",
+          "revision": 1
+        },
+        {
+          "id": "INV-T4EVM5",
+          "revision": 1
+        },
+        {
+          "id": "INV-TE5W2D",
+          "revision": 2
+        },
+        {
+          "id": "INV-VASQQX",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZAW3HJ",
+          "revision": 3
+        },
+        {
+          "id": "INV-ZPHKZB",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-SH01W2",
+      "items": [
+        "sha256:f354cb0c895bfd3f9c03601573836859bded243c5b3d9b0f936291cfad3b6ea0"
+      ],
+      "reason": "Examined all 18 members at their candidate revisions: the leaf changes how a cold comparison pair is built and re-anchors member realizations and proofs, but the family's joint guarantee of comparison-bound evidence with durable frames is unchanged.",
+      "revision": 4,
+      "subject": "FAM-GPNRVQ"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-SKDDRX",
+      "items": [
+        "sha256:c2d0786f5c8fd9fd7f125994d33cda350b3b10c7653fdc5ceadfc252563a6e03",
+        "sha256:f4340330121d3fd4a33bd84e2fd2c42c3191014787289136f0e96a197964f104"
+      ],
+      "reason": "The cache bullet now names the recreated per-destination .build.lock and .evict.lock; the test's other assertions are unchanged.",
+      "sources": [
+        {
+          "blob": "47a1a9e36de80a9b84f4ebffe208a2dfa355f0b0",
+          "path": "mcp/tests/test_knowledge_index.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_index.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-W8AFHX",
+      "items": [
+        "sha256:ce91c70f93626325f4fb9c370da3e68440b98c76771559e6351b7067e2481f0a"
+      ],
+      "reason": "The second new import is the build-side pair entry the case substitutes; no separate obligation is stated here.",
+      "subject": "hunk:sha256:ce91c70f93626325f4fb9c370da3e68440b98c76771559e6351b7067e2481f0a"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-W8GZBY",
+      "items": [
+        "sha256:54b0cf5b7ec532ae12f534be29ec7455f0d33f7f03e6da33e8256eac379db700"
+      ],
+      "reason": "The new import names the pair boundary the changed case injects at; the case's own assertion is carried by the test card and the invariants it proves.",
+      "subject": "hunk:sha256:54b0cf5b7ec532ae12f534be29ec7455f0d33f7f03e6da33e8256eac379db700"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-WE1PCF",
+      "items": [
+        "sha256:59fdbeb02be66925492725ab746f4cddb0e32f2110bd3a45c1e6dd2474537766"
+      ],
+      "reason": "The module docstring now states that the empty .<destination>.build.lock and .evict.lock files must remain in place; the retained-lock obligation is INV-5SX7YZ's and no separate rule is stated here.",
+      "subject": "hunk:sha256:59fdbeb02be66925492725ab746f4cddb0e32f2110bd3a45c1e6dd2474537766"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-WE2H6G",
+      "items": [
+        "sha256:e3759b65739ec9d10e1e34ed379d03d83baa2f90ce259b9f24625852bcdbb22f"
+      ],
+      "reason": "The failed-cache case now injects the fault at the pair boundary and asserts the parent never builds a cold side.",
+      "sources": [
+        {
+          "blob": "39e7cdcfb065a43f2d6d4d8db287fc2b6227b05f",
+          "path": "mcp/tests/test_review_evidence_residuals.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_review_evidence_residuals.py"
+    },
+    {
+      "deferralIds": [
+        "DFR-ETHC08"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-X1579R",
+      "items": [
+        "sha256:59021ffedb5a8ab51420c0f5662b4778abdb61c765d6ccba8b9eb77f1bbbe8bf"
+      ],
+      "reason": "Re-read docs/reference/knowledge-system.md at LRL-R01@v1: its Derived index and reads paragraph now documents the per-destination build lock and the directory guard; the record's stands_on links are re-resolved at the candidate, the new lock anchors are added, and its open clause_title/memory-briefs deferral is re-deferred onto the new blob.",
+      "revision": 16,
+      "subject": "DPD-TXRND9"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-YAMTC0",
+      "items": [
+        "sha256:32e613edc58a4e3d953d04e636d0ccefd1afd4793675c0ddaddbe24d0bc7d208",
+        "sha256:5ed346d24ceeb7d91d3e14056ac700f72ac5ed5d8b3a8687ea5c9ec22f4c95e2",
+        "sha256:7bec3feba59dbb6c83c82ed1448588108a80179e1eef7ecbcc0ab504c5d422de",
+        "sha256:ccecff93b302b7237682b67011161c685fd2ed4528539eb65786c20c2bfa1c4d"
+      ],
+      "reason": "Added the two-destination overlap and shared-cache-miss no-build cases and their coverage sentence.",
+      "sources": [
+        {
+          "blob": "2b9a790a36ad03f107cf39541fa7060f2f86ba07",
+          "path": "mcp/tests/test_knowledge_index_build_identity.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_index_build_identity.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-YSXE04",
+      "items": [
+        "sha256:1d8104cdfe8749eeb0cf1e87f8eb8de2609a17b69b50af989ad6b4a23e8d7dcd"
+      ],
+      "reason": "The cache paragraph now states the per-destination build lock, the separate directory guard and the process-local exceptions.",
+      "sources": [
+        {
+          "blob": "1ce29a3e674039e5866c12bcc1b16d8a4369dec6",
+          "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/memory/overview"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:1e6f46c32d72b336be729174f894a85371bbb1c896115c6a051c0783979f6fbd",
+      "record": "DEC-7VBZYA",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-28T18:03:27+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L1",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "51cd9b70-4b63-5580-9601-14b2ce17e331",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:aad9147338b982342dea8325fbca56711338cede49916cf0fe057208d1dcec59",
+      "record": "DEC-RHA6S1",
+      "revision": 2,
+      "writer": {
+        "at": "2026-11-28T18:03:27+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L1",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "51cd9b70-4b63-5580-9601-14b2ce17e331",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:35a9a4d308721eeccd9ab68ca1e34cef4cf3ead4955d4102077e597fc4bf1c9a",
+      "record": "DPD-TXRND9",
+      "revision": 16,
+      "writer": {
+        "at": "2026-11-28T18:03:27+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L1",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "51cd9b70-4b63-5580-9601-14b2ce17e331",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:244339b9a41eab85cdf31924daa8d59a1d49b259ef439e77d499e8e8d895537c",
+      "record": "INV-5SX7YZ",
+      "revision": 2,
+      "writer": {
+        "at": "2026-11-28T18:03:27+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L1",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "51cd9b70-4b63-5580-9601-14b2ce17e331",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:a38973b64d8f1748fa9fd14865e7455585fbf397ada0a33c227a2b4f55c474d0",
+      "record": "INV-8JNQJQ",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-28T18:03:27+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L1",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "51cd9b70-4b63-5580-9601-14b2ce17e331",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    }
+  ]
+}

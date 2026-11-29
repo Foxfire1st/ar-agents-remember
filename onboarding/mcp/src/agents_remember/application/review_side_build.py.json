@@ -1,0 +1,142 @@
+{
+  "path": "mcp/src/agents_remember/application/review_side_build.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "ec40f8d92f2277bab966e394fc50fcbbc075c972",
+        "content": "sha256:11846087b191d8269d989cfd5b3a99bd004342cf47698187da57920bba1ebb36",
+        "locator": {
+          "kind": "symbol",
+          "name": "_identity_mismatch"
+        }
+      },
+      "id": "RLZ-5681MT",
+      "invariant": "INV-8JNQJQ",
+      "origin": {
+        "handoffEntry": "E-coldpair",
+        "leaf": "261128-LRL-L1"
+      },
+      "rationale": "Refuses a child whose package root, interpreter or loaded source digest differs from the process that reports the index.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "ec40f8d92f2277bab966e394fc50fcbbc075c972",
+        "content": "sha256:2a529f77f6cbd190e992f067d8934ae2edf7edf48b1543ff8c73411f514d5d75",
+        "locator": {
+          "kind": "symbol",
+          "name": "build_side_pair"
+        }
+      },
+      "id": "RLZ-BQTFZK",
+      "invariant": "INV-8JNQJQ",
+      "origin": {
+        "handoffEntry": "E-coldpair",
+        "leaf": "261128-LRL-L1"
+      },
+      "rationale": "Spawns exactly one bounded child per side it is given and stops every child before it answers.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "ec40f8d92f2277bab966e394fc50fcbbc075c972",
+        "content": "sha256:bebaa836ac46c6dd09e718a167644fef23e6de8768a61c51160d08d7c2372021",
+        "locator": {
+          "kind": "symbol",
+          "name": "main"
+        }
+      },
+      "id": "RLZ-X3W1YQ",
+      "invariant": "INV-8JNQJQ",
+      "origin": {
+        "handoffEntry": "E-coldpair",
+        "leaf": "261128-LRL-L1"
+      },
+      "rationale": "Owns the child's answer: one JSON line naming the tree it built, the index state and path, or that side's typed failure.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "The pair builds one child per side, reads their answers and stops unfinished children in its `finally`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ec40f8d92f2277bab966e394fc50fcbbc075c972",
+            "content": "sha256:2a529f77f6cbd190e992f067d8934ae2edf7edf48b1543ff8c73411f514d5d75",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_side_pair"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "The child entry builds and answers its own tree on one JSON line.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ec40f8d92f2277bab966e394fc50fcbbc075c972",
+            "content": "sha256:bebaa836ac46c6dd09e718a167644fef23e6de8768a61c51160d08d7c2372021",
+            "locator": {
+              "kind": "symbol",
+              "name": "main"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "The child refuses a build it does not share.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ec40f8d92f2277bab966e394fc50fcbbc075c972",
+            "content": "sha256:11846087b191d8269d989cfd5b3a99bd004342cf47698187da57920bba1ebb36",
+            "locator": {
+              "kind": "symbol",
+              "name": "_identity_mismatch"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "The launcher gives each child its own session and process group.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ec40f8d92f2277bab966e394fc50fcbbc075c972",
+            "content": "sha256:088fb5a3581104e60898ea501a844f92da3d8f016020d150b06f3c60ea0e56f9",
+            "locator": {
+              "kind": "symbol",
+              "name": "_spawn"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "The pair reads each child's answer and names its own process failure otherwise.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ec40f8d92f2277bab966e394fc50fcbbc075c972",
+            "content": "sha256:f81e08ddd7f3b4378241d93f83c62201880134f11e5ccb15fbda9880eba3fb9f",
+            "locator": {
+              "kind": "symbol",
+              "name": "_outcome"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}
