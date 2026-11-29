@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "e273d1c908ab60b4ab2135327141a25ae28c40ea",
-    "commit": "5bfea7adf5b047ca42a4e6b468f94f1215966e2a",
+    "codeTree": "97dcb8f7853face7b118dbe157c935b149d41e2f",
+    "commit": "268b5e2861c845d008efe7ab314f1b6fe8a4d0ed",
     "role": "curator",
-    "statement": "Verified docs/install/codex.md against post-CAP-L5 synced tree e273d1c9 after CAP-L5 resolved its deferral: Codex startup grant for ROLE_TOOL_ALLOWLISTS[role], role settings, and skill-resource guidance remain accurate.",
-    "task": "261112-KNO-L5",
+    "statement": "Audited docs/install/codex.md at the 97dcb8f7 candidate: its Paseo 0.16.2 examined-release statements keep that attribution and remain true, and none claims the new pin.",
+    "task": "261125-DEP-L19",
     "uncommitted": true
   },
   "document": "docs/install/codex.md",
@@ -17,11 +17,11 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 11,
+  "revision": 12,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "960570fd8cca7ae2b03709ba08c2e8e74abc269a",
+      "blob": "e46f280c0ee70f5f2fdce299c6493e9280827c3a",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
     },
@@ -46,7 +46,7 @@
       "path": "mcp/src/agents_remember/serving/paseo/paseo_daemon.py"
     },
     {
-      "blob": "5598442d7754f520edb9f950f12afd0bd77e86c2",
+      "blob": "9b7ddb0eb7faaeab33c88812d585d8c4afe8a317",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/agent_binding.py"
     },
@@ -56,7 +56,7 @@
       "path": "mcp/src/agents_remember/cli/role_start_answer.py"
     },
     {
-      "blob": "71b2d1936689ce8f01f51d7ae1da4f1f958c276b",
+      "blob": "6c55580db402fcce2c6b445fba347f26a7f364b3",
       "kind": "file",
       "path": "mcp/src/agents_remember/models/role_agents.py"
     },
@@ -82,42 +82,42 @@
     },
     {
       "anchor": {
-        "blob": "b33b0956cce071df6dbbad017f2532bc112d48a9",
-        "content": "sha256:0a8fbaa5df76b8825763f4772bb89fb9f5c9309d9823b46e40ecf1be03e44a95",
+        "blob": "161489b35d1bb54f4231ec1e266779899f33d4f6",
+        "content": "sha256:da8eded37dc913d132eb1ca149db5e7bb3cd215f276d4114bb3083fee315ead7",
         "locator": {
           "end": 632,
           "kind": "line_range",
           "start": 625
         },
-        "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/codex-app-server-agent.js"
+        "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/codex-app-server-agent.js"
       },
       "heading": "Settings of this harness",
       "kind": "anchor"
     },
     {
       "anchor": {
-        "blob": "b33b0956cce071df6dbbad017f2532bc112d48a9",
-        "content": "sha256:c364b21249c31b21535a0833d38d20711fd35b379f3f6a2d41c58ffe48b58a13",
+        "blob": "161489b35d1bb54f4231ec1e266779899f33d4f6",
+        "content": "sha256:d37842785ff53ccfafba4376998ce5d3791614b6e46f405443403254fb782ccd",
         "locator": {
           "end": 647,
           "kind": "line_range",
           "start": 633
         },
-        "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/codex-app-server-agent.js"
+        "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/codex-app-server-agent.js"
       },
       "heading": "Settings of this harness",
       "kind": "anchor"
     },
     {
       "anchor": {
-        "blob": "b33b0956cce071df6dbbad017f2532bc112d48a9",
-        "content": "sha256:5323aa8c2e43bb94dca037c3bc8628ef84a5c628f5daff4486169802519adaa5",
+        "blob": "161489b35d1bb54f4231ec1e266779899f33d4f6",
+        "content": "sha256:d4201ad8638c87f976d983d59cd5df526cf89f3d9075c6d2e5b46d0675ebd857",
         "locator": {
           "end": 4537,
           "kind": "line_range",
           "start": 4532
         },
-        "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/codex-app-server-agent.js"
+        "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/codex-app-server-agent.js"
       },
       "heading": "Settings of this harness",
       "kind": "anchor"
@@ -150,14 +150,17 @@
     }
   ],
   "writer": {
-    "at": "2026-11-27T07:33:39+01:00",
+    "at": "2026-11-29T14:18:46+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261112-KNO-L5",
-    "model": "gemini-4-neon-high",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L19",
+    "model": "deepseek:deepseek-flash",
     "role": "curator",
-    "seat": "9912e621-bf86-5308-9af5-d32e5077e25a",
-    "task": "261112-KNO"
+    "seat": "93cb31b9-a78b-5573-a039-7bc33f30774a",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
   }
 }

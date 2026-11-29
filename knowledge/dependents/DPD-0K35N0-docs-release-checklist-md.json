@@ -1,11 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "a663cc8cdbbe8b6a98a5d3b4830f48a968f92b73",
-    "commit": "4a281cf4e9af11397f044034f70fe4fcd2d6ff94",
+    "codeTree": "97dcb8f7853face7b118dbe157c935b149d41e2f",
+    "commit": "268b5e2861c845d008efe7ab314f1b6fe8a4d0ed",
     "role": "curator",
-    "statement": "Audited docs/release-checklist.md at this leaf's candidate: its new Dependencies block names the declared-range rule, the two refresh paths and the four checks, and its earlier version, host and certification steps remain accurate.",
-    "task": "261125-DEP-L11",
-    "uncommitted": false
+    "statement": "Audited docs/release-checklist.md at the 97dcb8f7 candidate: its three-place pin check and lock-regeneration steps remain accurate with every carrier at 0.17.4.",
+    "task": "261125-DEP-L19",
+    "uncommitted": true
   },
   "document": "docs/release-checklist.md",
   "id": "DPD-0K35N0",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 15,
+  "revision": 16,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -51,22 +51,22 @@
       "path": "scripts/check-host-contract.py"
     },
     {
-      "blob": "d564766a2112b76c74a5277a83fdcec6409845b1",
+      "blob": "b5381c76651c0f3ddc0c832efe989322e58f02dc",
       "kind": "file",
       "path": "mcp/src/agents_remember/package_data/paseo_host/contract.json"
     },
     {
-      "blob": "83a6eb8464ac8bd4bfd7289c664547428826fc76",
+      "blob": "7a91953657a4fa3a4e2496b99a253018dcc4ae10",
       "kind": "file",
       "path": "mcp/src/agents_remember/package_data/paseo_host/package.json"
     },
     {
-      "blob": "58b2160c620973e54ba8c5c1612367c9c25f00db",
+      "blob": "af6e39517eef2df0d9a106ba3d763fa0338d755e",
       "kind": "file",
       "path": "mcp/src/agents_remember/package_data/paseo_plugin/package.json"
     },
     {
-      "blob": "a177f6756918a653e0e66dfba2167a2c620413fb",
+      "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
       "kind": "file",
       "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
     },
@@ -91,12 +91,12 @@
       "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/page.ts"
     },
     {
-      "blob": "15309ad6b049930305c951f5d1694b2e0c9bc5ba",
+      "blob": "d05d5e14a6e1065807310c6d069a86aac5e0eb8d",
       "kind": "file",
       "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/pick.ts"
     },
     {
-      "blob": "24e8d0fea6b826394b656b7aa5bce3993d5eabbe",
+      "blob": "39d02729309e8ab8ecbe092e9bb7b4497870aa63",
       "kind": "file",
       "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/selection.ts"
     },
@@ -142,14 +142,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-28T19:03:30+01:00",
+    "at": "2026-11-29T14:18:46+01:00",
     "by": "agent",
     "effort": "unknown",
     "harness": "hermes",
-    "leaf": "261125-DEP-L11",
+    "leaf": "261125-DEP-L19",
     "model": "deepseek:deepseek-flash",
     "role": "curator",
-    "seat": "91a534d3-6811-4d17-bf67-de435db0e303",
+    "seat": "93cb31b9-a78b-5573-a039-7bc33f30774a",
     "task": "261125-DEP",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"

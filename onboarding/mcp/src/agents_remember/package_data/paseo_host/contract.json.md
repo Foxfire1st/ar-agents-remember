@@ -14,7 +14,8 @@ The release-owned host contract specifies the exact host package version and the
 
 ## Evidence
 
-- The contract selects `@getpaseo/cli` 0.16.2 and Node 26.13.1 for linux-x64. [1]
+- The contract selects `@getpaseo/cli` 0.17.4 and Node 26.13.1 for linux-x64. [1]
+
 - Official Node v26.13.1 distribution checksums record SHA-256 `5c063e46bab0fbc1c17cc445d7ff129cbdcd0471be6ed83b6ab864f8143bc864` for `node-v26.13.1-linux-x64.tar.xz`, matching the pinned digest. [2]
 - The official Node release index lists 26.13.1 (2026-11-10, LTS Lithium) as the newest Node 26 release. [3]
 

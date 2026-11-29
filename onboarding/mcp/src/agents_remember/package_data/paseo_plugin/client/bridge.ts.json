@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "a177f6756918a653e0e66dfba2167a2c620413fb",
-        "content": "sha256:8fa5b718d16a2d4f463e5e214d0aa190ca84ddde8c7255c5bd073237f9da8967",
+        "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+        "content": "sha256:4f77140cc20b3dd4c9c21e4dcb238b882a64444cdc65554ef44ab8b5aaa9b519",
         "locator": {
           "kind": "symbol",
           "name": "installBridge"
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "a177f6756918a653e0e66dfba2167a2c620413fb",
-        "content": "sha256:8fa5b718d16a2d4f463e5e214d0aa190ca84ddde8c7255c5bd073237f9da8967",
+        "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+        "content": "sha256:4f77140cc20b3dd4c9c21e4dcb238b882a64444cdc65554ef44ab8b5aaa9b519",
         "locator": {
           "kind": "symbol",
           "name": "installBridge"
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "a177f6756918a653e0e66dfba2167a2c620413fb",
+        "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
         "content": "sha256:38a4834dc2dba60ca9b9146a51899241bc6de67efa6968a9f896939865129db7",
         "locator": {
           "kind": "symbol",
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "a177f6756918a653e0e66dfba2167a2c620413fb",
+        "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
         "content": "sha256:2588180a98991eaeb9596655ec9be3b3c1c20562d9abbee5a85c3ec8bbe2ea40",
         "locator": {
           "kind": "symbol",
@@ -75,8 +75,8 @@
     },
     {
       "anchor": {
-        "blob": "a177f6756918a653e0e66dfba2167a2c620413fb",
-        "content": "sha256:8fa5b718d16a2d4f463e5e214d0aa190ca84ddde8c7255c5bd073237f9da8967",
+        "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+        "content": "sha256:4f77140cc20b3dd4c9c21e4dcb238b882a64444cdc65554ef44ab8b5aaa9b519",
         "locator": {
           "kind": "symbol",
           "name": "installBridge"
@@ -93,8 +93,8 @@
     },
     {
       "anchor": {
-        "blob": "a177f6756918a653e0e66dfba2167a2c620413fb",
-        "content": "sha256:8fa5b718d16a2d4f463e5e214d0aa190ca84ddde8c7255c5bd073237f9da8967",
+        "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+        "content": "sha256:4f77140cc20b3dd4c9c21e4dcb238b882a64444cdc65554ef44ab8b5aaa9b519",
         "locator": {
           "kind": "symbol",
           "name": "installBridge"
@@ -111,8 +111,8 @@
     },
     {
       "anchor": {
-        "blob": "a177f6756918a653e0e66dfba2167a2c620413fb",
-        "content": "sha256:93d27d59c2f87e1faf5f8e543428707aef56921756993123de7cc3a7aa0be9dd",
+        "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+        "content": "sha256:d83f3332321b88f95bee5a4732ede4df54169ced41dea2b27108c0ff5919b54f",
         "locator": {
           "end": 312,
           "kind": "line_range",
@@ -130,8 +130,8 @@
     },
     {
       "anchor": {
-        "blob": "a177f6756918a653e0e66dfba2167a2c620413fb",
-        "content": "sha256:8fa5b718d16a2d4f463e5e214d0aa190ca84ddde8c7255c5bd073237f9da8967",
+        "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+        "content": "sha256:4f77140cc20b3dd4c9c21e4dcb238b882a64444cdc65554ef44ab8b5aaa9b519",
         "locator": {
           "end": 693,
           "kind": "line_range",
@@ -149,7 +149,7 @@
     },
     {
       "anchor": {
-        "blob": "a177f6756918a653e0e66dfba2167a2c620413fb",
+        "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
         "content": "sha256:08cd33668f4ccad39a12d4db29dc861c4c587a9fd356b4f28a153d0a0c3da485",
         "locator": {
           "kind": "symbol",
@@ -167,7 +167,7 @@
     },
     {
       "anchor": {
-        "blob": "a177f6756918a653e0e66dfba2167a2c620413fb",
+        "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
         "content": "sha256:dc2febbb6af49e5234bfc30e74df9fc6cb40241d185d0f37c39eab80914bbafa",
         "locator": {
           "kind": "symbol",
@@ -185,7 +185,7 @@
     },
     {
       "anchor": {
-        "blob": "a177f6756918a653e0e66dfba2167a2c620413fb",
+        "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
         "content": "sha256:3675faa5b02f7fffe24de8f89ffd0b72d0a388f953ce1288dd1c735677af2bb4",
         "locator": {
           "kind": "symbol",
@@ -203,8 +203,8 @@
     },
     {
       "anchor": {
-        "blob": "a177f6756918a653e0e66dfba2167a2c620413fb",
-        "content": "sha256:8fa5b718d16a2d4f463e5e214d0aa190ca84ddde8c7255c5bd073237f9da8967",
+        "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+        "content": "sha256:4f77140cc20b3dd4c9c21e4dcb238b882a64444cdc65554ef44ab8b5aaa9b519",
         "locator": {
           "kind": "symbol",
           "name": "installBridge"
@@ -221,8 +221,8 @@
     },
     {
       "anchor": {
-        "blob": "a177f6756918a653e0e66dfba2167a2c620413fb",
-        "content": "sha256:8fa5b718d16a2d4f463e5e214d0aa190ca84ddde8c7255c5bd073237f9da8967",
+        "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+        "content": "sha256:4f77140cc20b3dd4c9c21e4dcb238b882a64444cdc65554ef44ab8b5aaa9b519",
         "locator": {
           "kind": "symbol",
           "name": "installBridge"
@@ -239,8 +239,8 @@
     },
     {
       "anchor": {
-        "blob": "a177f6756918a653e0e66dfba2167a2c620413fb",
-        "content": "sha256:8fa5b718d16a2d4f463e5e214d0aa190ca84ddde8c7255c5bd073237f9da8967",
+        "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+        "content": "sha256:4f77140cc20b3dd4c9c21e4dcb238b882a64444cdc65554ef44ab8b5aaa9b519",
         "locator": {
           "kind": "symbol",
           "name": "installBridge"
@@ -257,7 +257,7 @@
     },
     {
       "anchor": {
-        "blob": "a177f6756918a653e0e66dfba2167a2c620413fb",
+        "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
         "content": "sha256:3f61656bb07a906a7620eb85454f8c4871076c905c10ab0f3ceceaf1a74fdb0a",
         "locator": {
           "kind": "symbol",
@@ -275,7 +275,7 @@
     },
     {
       "anchor": {
-        "blob": "a177f6756918a653e0e66dfba2167a2c620413fb",
+        "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
         "content": "sha256:03ad0b7d322a9517452725becde2a0ffd7b5d6be0f2311c32d9e8ac550c05890",
         "locator": {
           "kind": "symbol",
@@ -293,8 +293,8 @@
     },
     {
       "anchor": {
-        "blob": "a177f6756918a653e0e66dfba2167a2c620413fb",
-        "content": "sha256:d647522a32d03eef5938819c1d9204d14e34a0db71ddc5af28f0addebcdee494",
+        "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+        "content": "sha256:174fc7937690e3ad9cdbf986840338e16324e10bf476dcc9057504ae5be2a17b",
         "locator": {
           "end": 31,
           "kind": "line_range",
@@ -317,7 +317,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a177f6756918a653e0e66dfba2167a2c620413fb",
+            "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
             "content": "sha256:3675faa5b02f7fffe24de8f89ffd0b72d0a388f953ce1288dd1c735677af2bb4",
             "locator": {
               "end": 140,
@@ -330,12 +330,12 @@
       ]
     },
     "10": {
-      "note": "The pinned web build documents the exact route, agent intent, store key, focus and tab ID.\n\nAnchor: \"Pinned @getpaseo/server 0.16.2\"",
+      "note": "The 0.16.2 web build documents the exact route, agent intent, store key, focus and tab ID.",
       "targets": [
         {
           "anchor": {
-            "blob": "a177f6756918a653e0e66dfba2167a2c620413fb",
-            "content": "sha256:93d27d59c2f87e1faf5f8e543428707aef56921756993123de7cc3a7aa0be9dd",
+            "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+            "content": "sha256:d83f3332321b88f95bee5a4732ede4df54169ced41dea2b27108c0ff5919b54f",
             "locator": {
               "end": 312,
               "kind": "line_range",
@@ -351,7 +351,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a177f6756918a653e0e66dfba2167a2c620413fb",
+            "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
             "content": "sha256:3f61656bb07a906a7620eb85454f8c4871076c905c10ab0f3ceceaf1a74fdb0a",
             "locator": {
               "end": 149,
@@ -368,8 +368,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a177f6756918a653e0e66dfba2167a2c620413fb",
-            "content": "sha256:8fa5b718d16a2d4f463e5e214d0aa190ca84ddde8c7255c5bd073237f9da8967",
+            "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+            "content": "sha256:4f77140cc20b3dd4c9c21e4dcb238b882a64444cdc65554ef44ab8b5aaa9b519",
             "locator": {
               "kind": "symbol",
               "name": "installBridge"
@@ -384,7 +384,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a177f6756918a653e0e66dfba2167a2c620413fb",
+            "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
             "content": "sha256:2588180a98991eaeb9596655ec9be3b3c1c20562d9abbee5a85c3ec8bbe2ea40",
             "locator": {
               "end": 549,
@@ -437,8 +437,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a177f6756918a653e0e66dfba2167a2c620413fb",
-            "content": "sha256:8fa5b718d16a2d4f463e5e214d0aa190ca84ddde8c7255c5bd073237f9da8967",
+            "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+            "content": "sha256:4f77140cc20b3dd4c9c21e4dcb238b882a64444cdc65554ef44ab8b5aaa9b519",
             "locator": {
               "kind": "symbol",
               "name": "installBridge"
@@ -453,7 +453,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a177f6756918a653e0e66dfba2167a2c620413fb",
+            "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
             "content": "sha256:e5d6cc8e118f10b0d34fde8973aa85a7c25baaa598cc4acbd4ac3f21b0c62efb",
             "locator": {
               "end": 445,
@@ -470,7 +470,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a177f6756918a653e0e66dfba2167a2c620413fb",
+            "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
             "content": "sha256:8464eedf48c97b38b9e0bdccb1f461507055ead867f1cd2c707179aa52c1c587",
             "locator": {
               "end": 489,

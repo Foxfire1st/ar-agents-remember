@@ -1,0 +1,4484 @@
+{
+  "closed": false,
+  "leaf": "261125-DEP-L19",
+  "rows": [
+    {
+      "disposition": "updated",
+      "id": "ROW-02J71H",
+      "items": [
+        "sha256:2de567b4c0fdb960eb83d847a2b50b49598b36706a37e27e32d5c6c5fec15910"
+      ],
+      "reason": "De-pinned the 0.16.2 selection-adapter wording while keeping the version attribution, and refreshed its evidence.",
+      "sources": [
+        {
+          "blob": "39d02729309e8ab8ecbe092e9bb7b4497870aa63",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/selection.ts"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/client/selection.ts"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "54a788a16637a596ec8c014ed26785119c17306e",
+            "content": "sha256:1b2a77ac877c603a391748189753868f8a71da1a8826c6ef30044a03b6e29d49",
+            "locator": {
+              "kind": "symbol",
+              "name": "documentSidebar"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/sidebar.ts"
+          },
+          "before": {
+            "blob": "54a788a16637a596ec8c014ed26785119c17306e",
+            "content": "sha256:1b2a77ac877c603a391748189753868f8a71da1a8826c6ef30044a03b6e29d49",
+            "locator": {
+              "kind": "symbol",
+              "name": "documentSidebar"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/sidebar.ts"
+          },
+          "id": "RLZ-6M98MR"
+        },
+        {
+          "after": {
+            "blob": "54a788a16637a596ec8c014ed26785119c17306e",
+            "content": "sha256:49398c2b3570fe515dcbf89a6c9c782bab1241a36973425e7beede681c50ab8f",
+            "locator": {
+              "kind": "symbol",
+              "name": "preserveSidebarChoice"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/sidebar.ts"
+          },
+          "before": {
+            "blob": "54a788a16637a596ec8c014ed26785119c17306e",
+            "content": "sha256:49398c2b3570fe515dcbf89a6c9c782bab1241a36973425e7beede681c50ab8f",
+            "locator": {
+              "kind": "symbol",
+              "name": "preserveSidebarChoice"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/sidebar.ts"
+          },
+          "id": "RLZ-P0SXSZ"
+        },
+        {
+          "after": {
+            "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+            "content": "sha256:4f77140cc20b3dd4c9c21e4dcb238b882a64444cdc65554ef44ab8b5aaa9b519",
+            "locator": {
+              "kind": "symbol",
+              "name": "installBridge"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "before": {
+            "blob": "a177f6756918a653e0e66dfba2167a2c620413fb",
+            "content": "sha256:8fa5b718d16a2d4f463e5e214d0aa190ca84ddde8c7255c5bd073237f9da8967",
+            "locator": {
+              "kind": "symbol",
+              "name": "installBridge"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "id": "RLZ-TWYV9Y"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-05ZSHS",
+      "items": [
+        "sha256:f85e0999225e4a3b6b0003690996b8daa55fde68bbedb39ba929ddd16979d6a2"
+      ],
+      "reason": "Re-anchored the realization and proof entries this change reached at candidate 97dcb8f7; the comment-only version and fixture attributions moved and the invariant's statement, applicability and conditions still hold verbatim.",
+      "revision": 1,
+      "subject": "INV-4S93MX"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-0A7JED",
+      "items": [
+        "sha256:9715d94bd9039d7e1c4ebd3391dbf0f669451b2ef827985b75c7649a2f74d198"
+      ],
+      "reason": "Audited docs/host.md at the 97dcb8f7 candidate: its Paseo 0.16.2 statements name the release examined for those behaviors and do not claim the current pin; the same ACP adapter bytes now stand at the paseo-0-17 fixture, where its anchors are re-pointed.",
+      "revision": 30,
+      "subject": "DPD-K2QMWQ"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "cfbb83e3dc094b54bf3d722ce09d2e71be1313ea",
+            "content": "sha256:fecf2d36460f0d06cd70a9387f9e3cef3944f37bd03ea66d3aa37b3f968095ea",
+            "locator": {
+              "kind": "symbol",
+              "name": "AgentStateScriptTests.test_a_recorded_agent_a_listing_did_not_reach_is_unknown_to_the_tree_and_not_gone"
+            },
+            "path": "mcp/tests/test_paseo_status_bridge.py"
+          },
+          "before": {
+            "blob": "cfbb83e3dc094b54bf3d722ce09d2e71be1313ea",
+            "content": "sha256:fecf2d36460f0d06cd70a9387f9e3cef3944f37bd03ea66d3aa37b3f968095ea",
+            "locator": {
+              "kind": "symbol",
+              "name": "AgentStateScriptTests.test_a_recorded_agent_a_listing_did_not_reach_is_unknown_to_the_tree_and_not_gone"
+            },
+            "path": "mcp/tests/test_paseo_status_bridge.py"
+          },
+          "id": "PRF-ZF7HYP"
+        },
+        {
+          "after": {
+            "blob": "b160c3eb913163895e071cef3c99a8a2b98c2976",
+            "content": "sha256:e89d3319ab74711b1b8155ddd53fa965fdf5493f1c89dbda7eee32546ef6dcb0",
+            "locator": {
+              "kind": "symbol",
+              "name": "_live_agents"
+            },
+            "path": "mcp/src/agents_remember/cli/role_document_chat_tree.py"
+          },
+          "before": {
+            "blob": "b160c3eb913163895e071cef3c99a8a2b98c2976",
+            "content": "sha256:e89d3319ab74711b1b8155ddd53fa965fdf5493f1c89dbda7eee32546ef6dcb0",
+            "locator": {
+              "kind": "symbol",
+              "name": "_live_agents"
+            },
+            "path": "mcp/src/agents_remember/cli/role_document_chat_tree.py"
+          },
+          "id": "RLZ-DWEPYX"
+        },
+        {
+          "after": {
+            "blob": "82faa7f83cb35b8694e45182dea12a5c769be7ce",
+            "content": "sha256:a961e7f7f5512667ae5a3eb5690b1a39faa397f19a3601c1cb637b383371e335",
+            "locator": {
+              "kind": "symbol",
+              "name": "LiveAgents"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_status.py"
+          },
+          "before": {
+            "blob": "82faa7f83cb35b8694e45182dea12a5c769be7ce",
+            "content": "sha256:a961e7f7f5512667ae5a3eb5690b1a39faa397f19a3601c1cb637b383371e335",
+            "locator": {
+              "kind": "symbol",
+              "name": "LiveAgents"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_status.py"
+          },
+          "id": "RLZ-FHVRJZ"
+        },
+        {
+          "after": {
+            "blob": "058d680db04783c566220053aebad9d7c410d681",
+            "content": "sha256:3f2df89a11908b815355ba965ecf5659773e686d45d8600cbd038a57f79b9cb7",
+            "locator": {
+              "kind": "symbol",
+              "name": "listLiveAgents"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_live_agents.mjs"
+          },
+          "before": {
+            "blob": "e7b762eca7991dbf3206d85614ed9ff6bf3d8914",
+            "content": "sha256:0556d3d40d00fad80eba6385ee715063b96ff7a91d0900463ef554803507e1a8",
+            "locator": {
+              "kind": "symbol",
+              "name": "listLiveAgents"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_live_agents.mjs"
+          },
+          "id": "RLZ-ZX4HN0"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-0BQREQ",
+      "items": [
+        "sha256:3e6ce65f9a4735c36e17ac27cdfc02c4e225065296b17063fbeb48f7d5a40b62"
+      ],
+      "reason": "Re-anchored the realization and proof entries this change reached at candidate 97dcb8f7; the comment-only version and fixture attributions moved and the invariant's statement, applicability and conditions still hold verbatim.",
+      "revision": 1,
+      "subject": "INV-GD0F05"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-0HASQ1",
+      "items": [
+        "sha256:5c228fa1ac65d25ab79d25486d6ae04514925edc78898dbf71b58bc2ea1ca1c4"
+      ],
+      "reason": "Reviewed the card at candidate 97dcb8f7; the source change is a comment-only version or fixture attribution, and the documented contract stands unchanged.",
+      "sources": [
+        {
+          "blob": "a36ea8bd5b93d00dbca3c2ba06b48f5678c0c0a0",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/host_activity.ts"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/host_activity.ts"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-0VTAT5",
+      "items": [
+        "sha256:39addd334fa1f6ec8c67821951e4029ab5414f2b09998dc24dfab11a8c7b19b3"
+      ],
+      "reason": "The fixture file left the tree when the fixture directory moved to paseo-0-17; the deleted copy carries no invariant.",
+      "subject": "hunk:sha256:39addd334fa1f6ec8c67821951e4029ab5414f2b09998dc24dfab11a8c7b19b3"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ce8700ed5679c364ec295eebdfaeda84682c1c97",
+            "content": "sha256:77053a016f603ebce6181e2efc00072dfd737aced2cf4f490c7b2e929fc8c0c4",
+            "locator": {
+              "kind": "symbol",
+              "name": "the fixture is the recorded copy of the pinned distribution, not a hand-written stand-in"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/acp_providers.test.ts"
+          },
+          "before": {
+            "blob": "6975c6185be276d4ac2117cafe7a04fc8aa8f1cf",
+            "content": "sha256:77053a016f603ebce6181e2efc00072dfd737aced2cf4f490c7b2e929fc8c0c4",
+            "locator": {
+              "kind": "symbol",
+              "name": "the fixture is the recorded copy of the pinned distribution, not a hand-written stand-in"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/acp_providers.test.ts"
+          },
+          "id": "PRF-F06KDW"
+        },
+        {
+          "after": {
+            "blob": "11e80239eb5dfa9eb8327c113b70f2bb5b54b5d0",
+            "content": "sha256:d827a6d07c771c62788dcfa62ffe85e941cafb0860950198478118c22e53e737",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/fixture.json"
+          },
+          "before": "absent",
+          "id": "RLZ-801NRJ"
+        },
+        {
+          "after": "absent",
+          "before": {
+            "blob": "b5df4ba931c688fd3d1aa50ed0199bcc4d6013a2",
+            "content": "sha256:c14ad2300b365e3ddb441509527c306687c3341d73fe9138c4aa542266172f9d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/fixture.json"
+          },
+          "id": "RLZ-CMA6C9"
+        },
+        {
+          "after": {
+            "blob": "812009dd3edbb5b85a98582d22151a9e7cab4af5",
+            "content": "sha256:d96c27cec263dd94176b2e9a5ee821be8c80fddf0b91e0ed9b949f0be2c12e3d",
+            "locator": {
+              "end": 119,
+              "kind": "line_range",
+              "start": 69
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/renew-paseo-fixture.mjs"
+          },
+          "before": {
+            "blob": "d9e8a0d7007a23e15221a2ca59b9549f28c2c807",
+            "content": "sha256:d96c27cec263dd94176b2e9a5ee821be8c80fddf0b91e0ed9b949f0be2c12e3d",
+            "locator": {
+              "end": 119,
+              "kind": "line_range",
+              "start": 69
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/renew-paseo-fixture.mjs"
+          },
+          "id": "RLZ-HW9R6R"
+        }
+      ],
+      "disposition": "deleted",
+      "id": "ROW-0VWEN9",
+      "items": [
+        "sha256:1d7e4cc697614c4f0a503c581dbbe36008c2b7e90b39dfff1637cf9b27498253"
+      ],
+      "reason": "Removed the fixture provenance realization at the retired paseo-0-16 path, added the paseo-0-17 manifest realization and re-anchored the renewal-script and ACP-test entries; the fixture-copy guarantee is unchanged.",
+      "revision": 1,
+      "subject": "INV-5JH1KE"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-0XBW75",
+      "items": [
+        "sha256:692efb345aa97c82890176de6a124feecb82bffcd65f1b0eae6abb9b5064429f"
+      ],
+      "reason": "The hunk moves a comment's pinned host attribution to 0.17.4; it states no new behavior and carries no invariant.",
+      "subject": "hunk:sha256:692efb345aa97c82890176de6a124feecb82bffcd65f1b0eae6abb9b5064429f"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-123MTV",
+      "items": [
+        "sha256:3d8b6c04e4920591a9ad225c239f1f34fb7251decc75f014a710d66f56cebb48"
+      ],
+      "reason": "The fixture file left the tree when the fixture directory moved to paseo-0-17; the deleted copy carries no invariant.",
+      "subject": "hunk:sha256:3d8b6c04e4920591a9ad225c239f1f34fb7251decc75f014a710d66f56cebb48"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-1D1NMB",
+      "items": [
+        "sha256:a9a6e487ec9532a5befa9de3e6997e19912500438d813b92b14ce2a48b7f7b80"
+      ],
+      "reason": "The fixture file left the tree when the fixture directory moved to paseo-0-17; the deleted copy carries no invariant.",
+      "subject": "hunk:sha256:a9a6e487ec9532a5befa9de3e6997e19912500438d813b92b14ce2a48b7f7b80"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-1FM9PG",
+      "items": [
+        "sha256:d5271086d0cbdf3dda44227525ddc47004f2cee337b519881d34347de4b01bf0"
+      ],
+      "reason": "The fixture file is a verbatim copy added under the paseo-0-17 fixture directory; INV-5JH1KE's row governs the fixture manifest and the copied file carries no invariant.",
+      "subject": "hunk:sha256:d5271086d0cbdf3dda44227525ddc47004f2cee337b519881d34347de4b01bf0"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "72321376a0ee02aa4c24d7e582b5ff25e2ffe3b1",
+            "content": "sha256:2005b2e1c6438a6ffd580cdf457d12b303e288507116be8a39ad0ed94891ce3e",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_policy_names_every_exact_carrier_it_keeps"
+            },
+            "path": "mcp/tests/test_dependency_refresh_automation.py"
+          },
+          "before": {
+            "blob": "997b1c5c7a4adb63181abe87d9336a16631d241e",
+            "content": "sha256:2005b2e1c6438a6ffd580cdf457d12b303e288507116be8a39ad0ed94891ce3e",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_policy_names_every_exact_carrier_it_keeps"
+            },
+            "path": "mcp/tests/test_dependency_refresh_automation.py"
+          },
+          "id": "PRF-1VFKBF"
+        },
+        {
+          "after": {
+            "blob": "72321376a0ee02aa4c24d7e582b5ff25e2ffe3b1",
+            "content": "sha256:cb8660df554ca9e9939a51d46613ccee6afbb298386454a4953376ae59a51555",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_playwright_regex_matches_the_module_and_the_profile"
+            },
+            "path": "mcp/tests/test_dependency_refresh_automation.py"
+          },
+          "before": {
+            "blob": "997b1c5c7a4adb63181abe87d9336a16631d241e",
+            "content": "sha256:cb8660df554ca9e9939a51d46613ccee6afbb298386454a4953376ae59a51555",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_playwright_regex_matches_the_module_and_the_profile"
+            },
+            "path": "mcp/tests/test_dependency_refresh_automation.py"
+          },
+          "id": "PRF-40J571"
+        },
+        {
+          "after": {
+            "blob": "72321376a0ee02aa4c24d7e582b5ff25e2ffe3b1",
+            "content": "sha256:dc20a0539f5f0340657f546748616eaf1d62c23e262cbd1c72ee055968f4c786",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_every_label_the_fallback_uses_is_created_by_the_fallback"
+            },
+            "path": "mcp/tests/test_dependency_refresh_automation.py"
+          },
+          "before": {
+            "blob": "997b1c5c7a4adb63181abe87d9336a16631d241e",
+            "content": "sha256:dc20a0539f5f0340657f546748616eaf1d62c23e262cbd1c72ee055968f4c786",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_every_label_the_fallback_uses_is_created_by_the_fallback"
+            },
+            "path": "mcp/tests/test_dependency_refresh_automation.py"
+          },
+          "id": "PRF-M6HZ1F"
+        },
+        {
+          "after": {
+            "blob": "72321376a0ee02aa4c24d7e582b5ff25e2ffe3b1",
+            "content": "sha256:4e1455155b54656c35bb0c5363a4e469152541d0469edf59767d557d21656a3b",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_host_contract_rule_allows_lockfile_maintenance_only"
+            },
+            "path": "mcp/tests/test_dependency_refresh_automation.py"
+          },
+          "before": {
+            "blob": "997b1c5c7a4adb63181abe87d9336a16631d241e",
+            "content": "sha256:4e1455155b54656c35bb0c5363a4e469152541d0469edf59767d557d21656a3b",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_host_contract_rule_allows_lockfile_maintenance_only"
+            },
+            "path": "mcp/tests/test_dependency_refresh_automation.py"
+          },
+          "id": "PRF-MGC3RF"
+        },
+        {
+          "after": {
+            "blob": "72321376a0ee02aa4c24d7e582b5ff25e2ffe3b1",
+            "content": "sha256:87289a81b5183d4b2f0bc66decb687918460a8df21386239f13497f36415bbc8",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_module_and_profile_playwright_carriers_agree"
+            },
+            "path": "mcp/tests/test_dependency_refresh_automation.py"
+          },
+          "before": {
+            "blob": "997b1c5c7a4adb63181abe87d9336a16631d241e",
+            "content": "sha256:87289a81b5183d4b2f0bc66decb687918460a8df21386239f13497f36415bbc8",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_module_and_profile_playwright_carriers_agree"
+            },
+            "path": "mcp/tests/test_dependency_refresh_automation.py"
+          },
+          "id": "PRF-N5A7D8"
+        },
+        {
+          "after": {
+            "blob": "72321376a0ee02aa4c24d7e582b5ff25e2ffe3b1",
+            "content": "sha256:1f6678abda840f985d30a06e31d3bf0f9151234d63e9fe6ae8507ae637b6af04",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_profile_digest_and_runtime_identity_carriers_match_the_image_reference"
+            },
+            "path": "mcp/tests/test_dependency_refresh_automation.py"
+          },
+          "before": {
+            "blob": "997b1c5c7a4adb63181abe87d9336a16631d241e",
+            "content": "sha256:1f6678abda840f985d30a06e31d3bf0f9151234d63e9fe6ae8507ae637b6af04",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_profile_digest_and_runtime_identity_carriers_match_the_image_reference"
+            },
+            "path": "mcp/tests/test_dependency_refresh_automation.py"
+          },
+          "id": "PRF-NV7JGG"
+        },
+        {
+          "after": {
+            "blob": "72321376a0ee02aa4c24d7e582b5ff25e2ffe3b1",
+            "content": "sha256:0f88c8d5af986e3faea552e0ab08775581e3a3d28b0c193d21bd5f468c4bd660",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_osv_action_is_pinned_by_a_commit_digest"
+            },
+            "path": "mcp/tests/test_dependency_refresh_automation.py"
+          },
+          "before": {
+            "blob": "997b1c5c7a4adb63181abe87d9336a16631d241e",
+            "content": "sha256:0f88c8d5af986e3faea552e0ab08775581e3a3d28b0c193d21bd5f468c4bd660",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_osv_action_is_pinned_by_a_commit_digest"
+            },
+            "path": "mcp/tests/test_dependency_refresh_automation.py"
+          },
+          "id": "PRF-RD35BH"
+        },
+        {
+          "after": {
+            "blob": "72321376a0ee02aa4c24d7e582b5ff25e2ffe3b1",
+            "content": "sha256:aaa7e5e07e1510ca2b129a497faae155f020b0a5132cad2a9be05b12c2233bc1",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_declared_constraints_are_ranges_outside_the_documented_exact_pins"
+            },
+            "path": "mcp/tests/test_dependency_refresh_automation.py"
+          },
+          "before": {
+            "blob": "997b1c5c7a4adb63181abe87d9336a16631d241e",
+            "content": "sha256:16d9ea8220f89e4541b90984eb3d0f8d8d39735791f02f5455a8e8e1b2eb8ae1",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_declared_constraints_are_ranges_outside_the_documented_exact_pins"
+            },
+            "path": "mcp/tests/test_dependency_refresh_automation.py"
+          },
+          "id": "PRF-XCFM83"
+        },
+        {
+          "after": {
+            "blob": "af6e39517eef2df0d9a106ba3d763fa0338d755e",
+            "content": "sha256:481e3be9a70850b8d49a03be2354f39d4ff0238342446bde7b9046f17d491388",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/package.json"
+          },
+          "before": {
+            "blob": "58b2160c620973e54ba8c5c1612367c9c25f00db",
+            "content": "sha256:6f90f777a119b33706a722b79e2dbe45494e9e3b0a5741af6d0792854a136cde",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/package.json"
+          },
+          "id": "RLZ-98MEQ1"
+        },
+        {
+          "after": {
+            "blob": "f222f7c3b3eb81a9d66e5104f28cf1f322f5eb43",
+            "content": "sha256:079bd9f9ecb4d5bdc63d54b52aa178799e26fb91e4bd52f0e931ac2721337550",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/dependency-policy.md"
+          },
+          "before": {
+            "blob": "fa07833d0c6b25f6e4f3be0b108d2507dad8276f",
+            "content": "sha256:00fdc472d3f3923d22c3714520ad5d12e2c945d351b88ebacba5563cb0995d19",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/dependency-policy.md"
+          },
+          "id": "RLZ-JB61KG"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-20WTY3",
+      "items": [
+        "sha256:ae3c0e837a5e3d21e3ac392eb733a18282d18a542c7162b5287a0fdc31a30c5b"
+      ],
+      "reason": "Re-anchored the policy-page realization and the dependency-refresh proof and realizations at candidate 97dcb8f7 after the policy's exact-pin exception moved to the paseo-0-17 fixture; the range rule and refresh paths are unchanged.",
+      "revision": 1,
+      "subject": "INV-41H1CS"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1f4143995ef12b33e47da72a6ab14dc5efb7b09f",
+            "content": "sha256:7c133e7f0277d8f98f52ab25890b042bcfe43122b20e95f33e0f15cbc018178c",
+            "locator": {
+              "end": 635,
+              "kind": "line_range",
+              "start": 616
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_bridge.mjs"
+          },
+          "before": {
+            "blob": "fe2f215b9c6a5d603b281c6640c8840b3706516e",
+            "content": "sha256:07da0822e9c263b96c934e4d1057b59aada3bba410b1cb2c267752819263bb89",
+            "locator": {
+              "end": 635,
+              "kind": "line_range",
+              "start": 616
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_bridge.mjs"
+          },
+          "id": "RLZ-HFGK3E"
+        },
+        {
+          "after": {
+            "blob": "a36ea8bd5b93d00dbca3c2ba06b48f5678c0c0a0",
+            "content": "sha256:ec2fd8c320c79b00ff6d8283cbe9ac6d5a9d1e582584a60d35b8110a84866b00",
+            "locator": {
+              "end": 338,
+              "kind": "line_range",
+              "start": 300
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/host_activity.ts"
+          },
+          "before": {
+            "blob": "534586931977668702d528b74d51d09f2a58a834",
+            "content": "sha256:bc65fc2f41322b25b6eb49f373f4d0891c9f15bfbd2c6cef70704aeae2ba3887",
+            "locator": {
+              "end": 338,
+              "kind": "line_range",
+              "start": 300
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/host_activity.ts"
+          },
+          "id": "RLZ-HKM57V"
+        },
+        {
+          "after": {
+            "blob": "058d680db04783c566220053aebad9d7c410d681",
+            "content": "sha256:c0d300c1b43e48210b4e090c6aac6d1d071a2fbf4d01110c863f0368ed5ddc43",
+            "locator": {
+              "end": 29,
+              "kind": "line_range",
+              "start": 8
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_live_agents.mjs"
+          },
+          "before": {
+            "blob": "e7b762eca7991dbf3206d85614ed9ff6bf3d8914",
+            "content": "sha256:4244307a5f34ffe05d2bc79871cfef156b658ad4022105e6fe77aea0f845738f",
+            "locator": {
+              "end": 29,
+              "kind": "line_range",
+              "start": 8
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_live_agents.mjs"
+          },
+          "id": "RLZ-KQJGQM"
+        },
+        {
+          "after": {
+            "blob": "1420118cd9de70f669bd10d76b543873c2a854cc",
+            "content": "sha256:0f01590cc9cf555ce3f3f009f8338a06e47749c2064ae1afd0386f3977ceb6a8",
+            "locator": {
+              "end": 124,
+              "kind": "line_range",
+              "start": 81
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_events.ts"
+          },
+          "before": {
+            "blob": "099b1c7377936f9de6e000d4170f8127c4444258",
+            "content": "sha256:a2692d7d076ee9c56ebdd9313b5ea827f7ee2190451d845d4683776c4a1ad98a",
+            "locator": {
+              "end": 124,
+              "kind": "line_range",
+              "start": 81
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_events.ts"
+          },
+          "id": "RLZ-Q8M9EY"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-2534A1",
+      "items": [
+        "sha256:524fe1e706a50b655beb7b7fc410b0520bfd14707b31f898a20017f5a234be7b"
+      ],
+      "reason": "Re-anchored the realization and proof entries this change reached at candidate 97dcb8f7; the comment-only version and fixture attributions moved and the invariant's statement, applicability and conditions still hold verbatim.",
+      "revision": 1,
+      "subject": "INV-MRV9R9"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-2E12CD",
+      "items": [
+        "sha256:edd03d50091b30a6b56a8c534af2b16bcb2a9a7ed38f9254e9aac1d77c6ba4d4"
+      ],
+      "reason": "Reviewed the card at candidate 97dcb8f7; the source change is a comment-only version or fixture attribution, and the documented contract stands unchanged.",
+      "sources": [
+        {
+          "blob": "1f4143995ef12b33e47da72a6ab14dc5efb7b09f",
+          "path": "mcp/src/agents_remember/cli/paseo_bridge.mjs"
+        },
+        {
+          "blob": "058d680db04783c566220053aebad9d7c410d681",
+          "path": "mcp/src/agents_remember/cli/paseo_live_agents.mjs"
+        },
+        {
+          "blob": "c85b0171808ac4db7af820e1ebdc748950b3f893",
+          "path": "mcp/src/agents_remember/cli/paseo_send_attachments.mjs"
+        },
+        {
+          "blob": "b5381c76651c0f3ddc0c832efe989322e58f02dc",
+          "path": "mcp/src/agents_remember/package_data/paseo_host/contract.json"
+        },
+        {
+          "blob": "8de36ffc09afbdb02e4e434e63bf0d2e80d04775",
+          "path": "mcp/src/agents_remember/package_data/paseo_host/package-lock.json"
+        },
+        {
+          "blob": "7a91953657a4fa3a4e2496b99a253018dcc4ae10",
+          "path": "mcp/src/agents_remember/package_data/paseo_host/package.json"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-2JF1KV",
+      "items": [
+        "sha256:b0496c81d4555898d4e91f3ae9023c4f6a3e4e8696776e591ea4313b81888f83"
+      ],
+      "reason": "The fixture file is a verbatim copy added under the paseo-0-17 fixture directory; INV-5JH1KE's row governs the fixture manifest and the copied file carries no invariant.",
+      "subject": "hunk:sha256:b0496c81d4555898d4e91f3ae9023c4f6a3e4e8696776e591ea4313b81888f83"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-3A33SB",
+      "items": [
+        "sha256:88415f5adc08261a028020a3dd9e38854cee080a06e29da25bf21e9d0bdae751"
+      ],
+      "reason": "The fixture file left the tree when the fixture directory moved to paseo-0-17; the deleted copy carries no invariant.",
+      "subject": "hunk:sha256:88415f5adc08261a028020a3dd9e38854cee080a06e29da25bf21e9d0bdae751"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-3A7C17",
+      "items": [
+        "sha256:67a93bf2f820dffac08bd96fe86fe5fa839d66205c187a6dfc359357631abb15"
+      ],
+      "reason": "Reviewed the retired fixture file's deletion with the paseo-0-16 directory move; no onboarding card exists for this distribution file and the move carries no invariant.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/cursor-acp-agent.js"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/cursor-acp-agent.js"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a36ea8bd5b93d00dbca3c2ba06b48f5678c0c0a0",
+            "content": "sha256:5ce2d2caeb25113cc9fd41645639d1731dc49ea0db56d0ae7b099c7fc76bd951",
+            "locator": {
+              "kind": "symbol",
+              "name": "HostActivityPublisher"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/host_activity.ts"
+          },
+          "before": {
+            "blob": "534586931977668702d528b74d51d09f2a58a834",
+            "content": "sha256:10a92f0a201b4854214ea31c7c93d2959aa3617fb87e38a05d4a1e1fe08d45e9",
+            "locator": {
+              "kind": "symbol",
+              "name": "HostActivityPublisher"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/host_activity.ts"
+          },
+          "id": "RLZ-W7NPAD"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-3Z6HEN",
+      "items": [
+        "sha256:02d1bb9d528f5305c3e93dfa013cd6dabf16296f8b85dada3d0db3c1a2911a6f"
+      ],
+      "reason": "Re-anchored the realization and proof entries this change reached at candidate 97dcb8f7; the comment-only version and fixture attributions moved and the invariant's statement, applicability and conditions still hold verbatim.",
+      "revision": 1,
+      "subject": "INV-GJYZGB"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-MGGEBY",
+          "revision": 2
+        },
+        {
+          "id": "INV-VDWN33",
+          "revision": 4
+        },
+        {
+          "id": "INV-WQ8YGE",
+          "revision": 2
+        },
+        {
+          "id": "INV-X0KED3",
+          "revision": 3
+        },
+        {
+          "id": "INV-XZYGEB",
+          "revision": 3
+        },
+        {
+          "id": "INV-YK0D2W",
+          "revision": 1
+        },
+        {
+          "id": "INV-Z0BXKJ",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-4GVHAJ",
+      "items": [
+        "sha256:741f134f56043bf1ed1f8208111e3b239d9c724e9d2bcdbed968a908f5860fb9"
+      ],
+      "reason": "Examined every member at its candidate revision; the changed files carry comment-only version and fixture attributions, and the family's routes and guarantee are unchanged.",
+      "revision": 5,
+      "subject": "FAM-14NZRC"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-4SBYAJ",
+      "items": [
+        "sha256:5fc83718da5d6af231898ca310d86f7087b1342028f4086cb2fdc18849b6502e"
+      ],
+      "reason": "Reviewed the root overview at candidate 97dcb8f7; its dependency-policy statement names the rule and the exceptions page without a version, so the paseo-0-17 rename leaves it accurate.",
+      "sources": [
+        {
+          "blob": "f222f7c3b3eb81a9d66e5104f28cf1f322f5eb43",
+          "path": "docs/dependency-policy.md"
+        }
+      ],
+      "subject": "onboarding:overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-4SD4MJ",
+      "items": [
+        "sha256:109e58faf8abbf97f424e7c8e9c383244ebb33694ebc0869bc6a82b1faeefa3f"
+      ],
+      "reason": "The hunk moves the fixture-directory constant with the fixture rename; INV-5JH1KE's deleted-entry row governs the fixture copy and the hunk carries no new invariant.",
+      "subject": "hunk:sha256:109e58faf8abbf97f424e7c8e9c383244ebb33694ebc0869bc6a82b1faeefa3f"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "5bda2d7f40dcba7b16d3c89a272965b7e82dec75",
+            "content": "sha256:46902c6a77c26ab7e215a1dfa22ea6f0dda46f3b130a16a75cc72ec7465898a9",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_stage_has_priority_over_host_activity"
+            },
+            "path": "mcp/tests/test_task_entries.py"
+          },
+          "before": {
+            "blob": "5bda2d7f40dcba7b16d3c89a272965b7e82dec75",
+            "content": "sha256:46902c6a77c26ab7e215a1dfa22ea6f0dda46f3b130a16a75cc72ec7465898a9",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_stage_has_priority_over_host_activity"
+            },
+            "path": "mcp/tests/test_task_entries.py"
+          },
+          "id": "PRF-2MEC8T"
+        },
+        {
+          "after": {
+            "blob": "5bda2d7f40dcba7b16d3c89a272965b7e82dec75",
+            "content": "sha256:7ecf6390cfea81857ec4dfe1408b0ef03d1efb6c5e07d2c709f7e0a8a4c7ff79",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_work_and_permission_win_and_event_time_comes_from_a_contributor_in_every_order"
+            },
+            "path": "mcp/tests/test_task_entries.py"
+          },
+          "before": {
+            "blob": "5bda2d7f40dcba7b16d3c89a272965b7e82dec75",
+            "content": "sha256:7ecf6390cfea81857ec4dfe1408b0ef03d1efb6c5e07d2c709f7e0a8a4c7ff79",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_work_and_permission_win_and_event_time_comes_from_a_contributor_in_every_order"
+            },
+            "path": "mcp/tests/test_task_entries.py"
+          },
+          "id": "PRF-JNM2YQ"
+        },
+        {
+          "after": {
+            "blob": "30796084c46058cf14e00e4aff7de46e6e646552",
+            "content": "sha256:cc6a5d7ffca9abe085722699bdaf4383ee1e93d17341190a36cd7b8fb308f6aa",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/observer/host_activity.py"
+          },
+          "before": {
+            "blob": "30796084c46058cf14e00e4aff7de46e6e646552",
+            "content": "sha256:cc6a5d7ffca9abe085722699bdaf4383ee1e93d17341190a36cd7b8fb308f6aa",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/observer/host_activity.py"
+          },
+          "id": "RLZ-1TPG1E"
+        },
+        {
+          "after": {
+            "blob": "461651fb3faf19ad5d81f35ed38c99076bc36bba",
+            "content": "sha256:5a984d22b4292af5c06c2637207ecf4aa720ddb93e33d5bdb2746a82e1499228",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/observer/task_entries.py"
+          },
+          "before": {
+            "blob": "461651fb3faf19ad5d81f35ed38c99076bc36bba",
+            "content": "sha256:5a984d22b4292af5c06c2637207ecf4aa720ddb93e33d5bdb2746a82e1499228",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/observer/task_entries.py"
+          },
+          "id": "RLZ-4RDRMH"
+        },
+        {
+          "after": {
+            "blob": "6e18511522c13b788d0e816048572920e1b61bbe",
+            "content": "sha256:6f9debf8323aeec75a6945a00d84741e7f185424c71622eb7ebf376915fb71b1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/index.server.ts"
+          },
+          "before": {
+            "blob": "6e18511522c13b788d0e816048572920e1b61bbe",
+            "content": "sha256:6f9debf8323aeec75a6945a00d84741e7f185424c71622eb7ebf376915fb71b1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/index.server.ts"
+          },
+          "id": "RLZ-4RGXR2"
+        },
+        {
+          "after": {
+            "blob": "4f087ca2c4a81881c17a0a75921d8858c36f04de",
+            "content": "sha256:7376ad80894ecf5ecaf1ab8895b287b56bc1f3f3ab74d0b0e95fe70fdfc18efc",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/subagents.ts"
+          },
+          "before": {
+            "blob": "4f087ca2c4a81881c17a0a75921d8858c36f04de",
+            "content": "sha256:7376ad80894ecf5ecaf1ab8895b287b56bc1f3f3ab74d0b0e95fe70fdfc18efc",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/subagents.ts"
+          },
+          "id": "RLZ-6B0SS8"
+        },
+        {
+          "after": {
+            "blob": "6a051ab4fec976c826c085972c11fa0daa6a5dc6",
+            "content": "sha256:213806c146d83a275e739adda61ed058240cb2889ad227042769d06218ce8e75",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test_host_activity_projection.py"
+          },
+          "before": {
+            "blob": "6a051ab4fec976c826c085972c11fa0daa6a5dc6",
+            "content": "sha256:213806c146d83a275e739adda61ed058240cb2889ad227042769d06218ce8e75",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test_host_activity_projection.py"
+          },
+          "id": "RLZ-7FNE6M"
+        },
+        {
+          "after": {
+            "blob": "b3f8eb5812526cca0a67ceaa7d0f7155294f13fb",
+            "content": "sha256:1265ddd815d30bd9f670e25e3b816285ec9abd5c043d19fb3ffca9d78f546ed7",
+            "locator": {
+              "end": 414,
+              "kind": "line_range",
+              "start": 405
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "before": {
+            "blob": "b3f8eb5812526cca0a67ceaa7d0f7155294f13fb",
+            "content": "sha256:1265ddd815d30bd9f670e25e3b816285ec9abd5c043d19fb3ffca9d78f546ed7",
+            "locator": {
+              "end": 414,
+              "kind": "line_range",
+              "start": 405
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "id": "RLZ-7TS022"
+        },
+        {
+          "after": {
+            "blob": "461651fb3faf19ad5d81f35ed38c99076bc36bba",
+            "content": "sha256:17c03ea692ccc4e8b7b67c5631d314bcf168092e273dac608bf5f9e47ef4224d",
+            "locator": {
+              "kind": "symbol",
+              "name": "task_state"
+            },
+            "path": "mcp/src/agents_remember/observer/task_entries.py"
+          },
+          "before": {
+            "blob": "461651fb3faf19ad5d81f35ed38c99076bc36bba",
+            "content": "sha256:17c03ea692ccc4e8b7b67c5631d314bcf168092e273dac608bf5f9e47ef4224d",
+            "locator": {
+              "kind": "symbol",
+              "name": "task_state"
+            },
+            "path": "mcp/src/agents_remember/observer/task_entries.py"
+          },
+          "id": "RLZ-FJEEV2"
+        },
+        {
+          "after": {
+            "blob": "a36ea8bd5b93d00dbca3c2ba06b48f5678c0c0a0",
+            "content": "sha256:57402bb66f8c831581dc1b25bb978feddccc38446a9b137457a116518ac39b8f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/host_activity.ts"
+          },
+          "before": {
+            "blob": "534586931977668702d528b74d51d09f2a58a834",
+            "content": "sha256:6e74e0e7c715b6e79fa189d5fa114b75c8577df86f8420f481ae5bd13b7213a3",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/host_activity.ts"
+          },
+          "id": "RLZ-FZ0D1M"
+        },
+        {
+          "after": {
+            "blob": "7b4db747860e6c1a437c1648844c82abe83b1295",
+            "content": "sha256:4b77214a9d86d9b4d03a1eeb8320313cf5b61e932a1eed12dd58ac2eec600b99",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/shared/rpc.ts"
+          },
+          "before": {
+            "blob": "7b4db747860e6c1a437c1648844c82abe83b1295",
+            "content": "sha256:4b77214a9d86d9b4d03a1eeb8320313cf5b61e932a1eed12dd58ac2eec600b99",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/shared/rpc.ts"
+          },
+          "id": "RLZ-H8E3JC"
+        },
+        {
+          "after": {
+            "blob": "1a1c3df8af8b35eca696e9bd3674a7de21cbc757",
+            "content": "sha256:b5bb68dc1c466d1e2e1521a3773dcbfd799beee1e61598ca3e61d4bbc0786a35",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/serving/projections/host_activity.py"
+          },
+          "before": {
+            "blob": "1a1c3df8af8b35eca696e9bd3674a7de21cbc757",
+            "content": "sha256:b5bb68dc1c466d1e2e1521a3773dcbfd799beee1e61598ca3e61d4bbc0786a35",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/serving/projections/host_activity.py"
+          },
+          "id": "RLZ-MZV75N"
+        },
+        {
+          "after": {
+            "blob": "001c87448f054e5e0fc5d448ca9aca53a3a3e17a",
+            "content": "sha256:90684c120424f4ac343a07c28ae97ddb2bf6176b851add259b28f469c9d3cfbb",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/observer/projection.py"
+          },
+          "before": {
+            "blob": "001c87448f054e5e0fc5d448ca9aca53a3a3e17a",
+            "content": "sha256:90684c120424f4ac343a07c28ae97ddb2bf6176b851add259b28f469c9d3cfbb",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/observer/projection.py"
+          },
+          "id": "RLZ-SYM996"
+        },
+        {
+          "after": {
+            "blob": "1feaf9cddfb02ca39232096810cd92e54b5192f3",
+            "content": "sha256:20d60986ee955e126d25f54c38d7d69932dbcd2da79bc5bdfecbd204843cd70e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/index.server.test.ts"
+          },
+          "before": {
+            "blob": "1feaf9cddfb02ca39232096810cd92e54b5192f3",
+            "content": "sha256:20d60986ee955e126d25f54c38d7d69932dbcd2da79bc5bdfecbd204843cd70e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/index.server.test.ts"
+          },
+          "id": "RLZ-TEPAXC"
+        },
+        {
+          "after": {
+            "blob": "c2884a09e64f21ce962270251f5b04b2472711ea",
+            "content": "sha256:27202f737b84029326aa1db345300963ae6261d7012aec8be1b68a7a66a3fce7",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/subagents.test.ts"
+          },
+          "before": {
+            "blob": "c2884a09e64f21ce962270251f5b04b2472711ea",
+            "content": "sha256:27202f737b84029326aa1db345300963ae6261d7012aec8be1b68a7a66a3fce7",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/subagents.test.ts"
+          },
+          "id": "RLZ-TTD1YE"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-5WEE9Z",
+      "items": [
+        "sha256:2619b79fd657b83386d672a0925e85c228b8c3b4b873276d475538b6e0a2c978"
+      ],
+      "reason": "Re-anchored the realization and proof entries this change reached at candidate 97dcb8f7; the comment-only version and fixture attributions moved and the invariant's statement, applicability and conditions still hold verbatim.",
+      "revision": 4,
+      "subject": "INV-VDWN33"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "7e93c02b4fc730723470e74a0c19bb589c8a1074",
+            "content": "sha256:03896d5b90278375f0decef2cd20ee86caaff12f8cefec36aaccfe7627c9c0ac",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "ec010535ecb0cc4f10694a1905a99062f2a9452f",
+            "content": "sha256:c2fa0fd2c9473f1bef0a3b87f4f3a6b715b24f0d63532cb420ef360b63e2f20d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-H44S0N"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-5YYCXF",
+      "items": [
+        "sha256:4a1d8ac6fe3c3160ebec6523bc9bb778198fb199ab865d55cd3b547e06607750"
+      ],
+      "reason": "Re-anchored the evidence-catalog realization at candidate 97dcb8f7 after the fixture comment moved; the scratch-root guarantee is unchanged.",
+      "revision": 1,
+      "subject": "INV-T8672G"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-6EP5HR",
+      "items": [
+        "sha256:c8c02a47a505f8bb437b4c65ae9d8e92be003bafeaa2afe185a69f35350388d6"
+      ],
+      "reason": "The fixture file is a verbatim copy added under the paseo-0-17 fixture directory; INV-5JH1KE's row governs the fixture manifest and the copied file carries no invariant.",
+      "subject": "hunk:sha256:c8c02a47a505f8bb437b4c65ae9d8e92be003bafeaa2afe185a69f35350388d6"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-6MF6T9",
+      "items": [
+        "sha256:766af5faaacf0d373edf1c07981ff6a63a1ddb1a4bb0cd6a3f988c5b488c6f73"
+      ],
+      "reason": "The fixture file left the tree when the fixture directory moved to paseo-0-17; the deleted copy carries no invariant.",
+      "subject": "hunk:sha256:766af5faaacf0d373edf1c07981ff6a63a1ddb1a4bb0cd6a3f988c5b488c6f73"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a36ea8bd5b93d00dbca3c2ba06b48f5678c0c0a0",
+            "content": "sha256:57402bb66f8c831581dc1b25bb978feddccc38446a9b137457a116518ac39b8f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/host_activity.ts"
+          },
+          "before": {
+            "blob": "534586931977668702d528b74d51d09f2a58a834",
+            "content": "sha256:6e74e0e7c715b6e79fa189d5fa114b75c8577df86f8420f481ae5bd13b7213a3",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/host_activity.ts"
+          },
+          "id": "RLZ-4VTSTZ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-6PZEZJ",
+      "items": [
+        "sha256:e68a8e2bd9821b052293de7ecbe97028b6c5c6d615d05ba81dfe0f54f49bf90f"
+      ],
+      "reason": "Re-anchored the realization and proof entries this change reached at candidate 97dcb8f7; the comment-only version and fixture attributions moved and the invariant's statement, applicability and conditions still hold verbatim.",
+      "revision": 1,
+      "subject": "INV-XERGJ0"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-6SE1ZV",
+      "items": [
+        "sha256:eb321a2f231a32c9b7998f678746845142c617b0f3db4b48afe700714987aa0c"
+      ],
+      "reason": "The fixture file is a verbatim copy added under the paseo-0-17 fixture directory; INV-5JH1KE's row governs the fixture manifest and the copied file carries no invariant.",
+      "subject": "hunk:sha256:eb321a2f231a32c9b7998f678746845142c617b0f3db4b48afe700714987aa0c"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-743262",
+      "items": [
+        "sha256:84e47a3e582837bbaef332e2cc0c35dbb4d4aee1790b6a994a4793436a8255f2"
+      ],
+      "reason": "The fixture file left the tree when the fixture directory moved to paseo-0-17; the deleted copy carries no invariant.",
+      "subject": "hunk:sha256:84e47a3e582837bbaef332e2cc0c35dbb4d4aee1790b6a994a4793436a8255f2"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-4S93MX",
+          "revision": 1
+        },
+        {
+          "id": "INV-7D9QDG",
+          "revision": 2
+        },
+        {
+          "id": "INV-7QV5CQ",
+          "revision": 1
+        },
+        {
+          "id": "INV-A3AK6R",
+          "revision": 1
+        },
+        {
+          "id": "INV-QS9SRX",
+          "revision": 2
+        },
+        {
+          "id": "INV-STRQX4",
+          "revision": 1
+        },
+        {
+          "id": "INV-WEZ24E",
+          "revision": 1
+        },
+        {
+          "id": "INV-X60KEC",
+          "revision": 3
+        },
+        {
+          "id": "INV-XQMXT2",
+          "revision": 1
+        },
+        {
+          "id": "INV-YJ2H50",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-7BFFB2",
+      "items": [
+        "sha256:84ad9248c762191772e39f42c8cecbd1c44e909ffda4cd73e78816e0bdacea56"
+      ],
+      "reason": "Examined every member at its candidate revision; the changed files carry comment-only version and fixture attributions, and the family's routes and guarantee are unchanged.",
+      "revision": 4,
+      "subject": "FAM-8GST1A"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-7E855Z",
+      "items": [
+        "sha256:b098e846b58f1f58048e4f5f79bef49b8803e2f9fb3abe593d93f00606fc6e14"
+      ],
+      "reason": "The fixture file is a verbatim copy added under the paseo-0-17 fixture directory; INV-5JH1KE's row governs the fixture manifest and the copied file carries no invariant.",
+      "subject": "hunk:sha256:b098e846b58f1f58048e4f5f79bef49b8803e2f9fb3abe593d93f00606fc6e14"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-7M7NNF",
+      "items": [
+        "sha256:b18ee261883c4328fc36c6274015e89bf6a3e2cdbcb49dfabf1d3303a4b60748"
+      ],
+      "reason": "Updated the host-pin evidence line to 0.17.4 and re-anchored its contract range.",
+      "sources": [
+        {
+          "blob": "b5381c76651c0f3ddc0c832efe989322e58f02dc",
+          "path": "mcp/src/agents_remember/package_data/paseo_host/contract.json"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_host/contract.json"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-7N5CAD",
+      "items": [
+        "sha256:7fb565a1b49aae5caa3ae5e0709efe54225b5981ce777d84749a0e762d2dab35"
+      ],
+      "reason": "The fixture file is a verbatim copy added under the paseo-0-17 fixture directory; INV-5JH1KE's row governs the fixture manifest and the copied file carries no invariant.",
+      "subject": "hunk:sha256:7fb565a1b49aae5caa3ae5e0709efe54225b5981ce777d84749a0e762d2dab35"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-7YGW87",
+      "items": [
+        "sha256:b098e846b58f1f58048e4f5f79bef49b8803e2f9fb3abe593d93f00606fc6e14"
+      ],
+      "reason": "Reviewed the added fixture file as a verbatim copy under the paseo-0-17 directory; no onboarding card exists for this distribution file and the copy carries no invariant.",
+      "sources": [
+        {
+          "blob": "905074fc6e222aab3530595b2780978366a3a177",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/protocol/dist/provider-manifest.js"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/protocol/dist/provider-manifest.js"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "77c788e5189f8ff5004b1a7fdbc900cfb46c2ab2",
+            "content": "sha256:4dd9c9c7e8d2fc55ab6335dae55029e8b4872c28101cbd83137f611fb195ecfa",
+            "locator": {
+              "kind": "symbol",
+              "name": "F06: incomplete pagination never admits a seat wake; a complete listing does"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_events.test.ts"
+          },
+          "before": {
+            "blob": "ce0aab59bd27c6b8ade32bba83454c5ea2c8a6d4",
+            "content": "sha256:4dd9c9c7e8d2fc55ab6335dae55029e8b4872c28101cbd83137f611fb195ecfa",
+            "locator": {
+              "kind": "symbol",
+              "name": "F06: incomplete pagination never admits a seat wake; a complete listing does"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_events.test.ts"
+          },
+          "id": "PRF-6MFPDJ"
+        },
+        {
+          "after": {
+            "blob": "1420118cd9de70f669bd10d76b543873c2a854cc",
+            "content": "sha256:d5af98f8d88a032291d63d514857aa29a8c7f823c513b95da03c10d855d3ee95",
+            "locator": {
+              "kind": "symbol",
+              "name": "readHostState"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_events.ts"
+          },
+          "before": {
+            "blob": "099b1c7377936f9de6e000d4170f8127c4444258",
+            "content": "sha256:16c4fbca624f83d3a4d55e7ccb29f6d450957ba957e857cd24ae23b883e6ac5f",
+            "locator": {
+              "kind": "symbol",
+              "name": "readHostState"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_events.ts"
+          },
+          "id": "RLZ-09MB1T"
+        },
+        {
+          "after": {
+            "blob": "1420118cd9de70f669bd10d76b543873c2a854cc",
+            "content": "sha256:05a4d19b129290a19fa5447d3e70b29cba084690b816e892186a23d89427bc72",
+            "locator": {
+              "kind": "symbol",
+              "name": "registerParentWakeEvents"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_events.ts"
+          },
+          "before": {
+            "blob": "099b1c7377936f9de6e000d4170f8127c4444258",
+            "content": "sha256:05a4d19b129290a19fa5447d3e70b29cba084690b816e892186a23d89427bc72",
+            "locator": {
+              "kind": "symbol",
+              "name": "registerParentWakeEvents"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_events.ts"
+          },
+          "id": "RLZ-1HAN2T"
+        },
+        {
+          "after": {
+            "blob": "1420118cd9de70f669bd10d76b543873c2a854cc",
+            "content": "sha256:03fe8c6175045544f45b34cc7bc2ecabb767901fbc1d0af4220b0a851567cf5a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_events.ts"
+          },
+          "before": {
+            "blob": "099b1c7377936f9de6e000d4170f8127c4444258",
+            "content": "sha256:5d84bc8c98f333afbe2951168f2924a2d0614ce5e3b389313b2cc3f0e1729c2b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_events.ts"
+          },
+          "id": "RLZ-55H239"
+        },
+        {
+          "after": {
+            "blob": "1420118cd9de70f669bd10d76b543873c2a854cc",
+            "content": "sha256:3a81f54404a2eb7a0d1f1c86bdd394d1be61542af325e73076ffeaba09f38421",
+            "locator": {
+              "kind": "symbol",
+              "name": "PARENT_AGENT_ID_LABEL"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_events.ts"
+          },
+          "before": {
+            "blob": "099b1c7377936f9de6e000d4170f8127c4444258",
+            "content": "sha256:3a81f54404a2eb7a0d1f1c86bdd394d1be61542af325e73076ffeaba09f38421",
+            "locator": {
+              "kind": "symbol",
+              "name": "PARENT_AGENT_ID_LABEL"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_events.ts"
+          },
+          "id": "RLZ-5CTT1H"
+        },
+        {
+          "after": {
+            "blob": "7e93c02b4fc730723470e74a0c19bb589c8a1074",
+            "content": "sha256:03896d5b90278375f0decef2cd20ee86caaff12f8cefec36aaccfe7627c9c0ac",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "ec010535ecb0cc4f10694a1905a99062f2a9452f",
+            "content": "sha256:c2fa0fd2c9473f1bef0a3b87f4f3a6b715b24f0d63532cb420ef360b63e2f20d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-GEMVNE"
+        },
+        {
+          "after": {
+            "blob": "77c788e5189f8ff5004b1a7fdbc900cfb46c2ab2",
+            "content": "sha256:e54d22f4564a51a8f536393d1a148a0daa045dd8ecf095c625b3c88b8cfeded8",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_events.test.ts"
+          },
+          "before": {
+            "blob": "ce0aab59bd27c6b8ade32bba83454c5ea2c8a6d4",
+            "content": "sha256:b154635e80477267caa38faa447a14f72b2de440dffd25aa4a345a3ca8f3eb62",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_events.test.ts"
+          },
+          "id": "RLZ-H55V5C"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-81H6EY",
+      "items": [
+        "sha256:0b0fc6e5d6d9863e9a4b6e424c02c4d3f38a7fca40273e9cf8bae4ceb067f48b",
+        "sha256:98554fef6d6f3a49d8c749845daa5cabfd91d04838a08c27e3c14e8679c487e8"
+      ],
+      "reason": "Re-anchored the evidence-catalog and turn-events realizations and proofs at candidate 97dcb8f7 after comment-only version moves; the silent-end and wake guarantee is unchanged.",
+      "revision": 10,
+      "subject": "INV-1ZKP4R"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-86FSNC",
+      "items": [
+        "sha256:e6d0dfdc8a88de99c91312a5498e0f55f2b356405c7617e232e9764ed6177557"
+      ],
+      "reason": "De-pinned the 0.16.2 DOM-adapter wording and refreshed the adapter evidence anchors.",
+      "sources": [
+        {
+          "blob": "d05d5e14a6e1065807310c6d069a86aac5e0eb8d",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/pick.ts"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/client/pick.ts"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-8E3CN7",
+      "items": [
+        "sha256:7446d293b625b2b9d2baac8ece02d983eb6e28d63d2463f557849d5fe9a04d28"
+      ],
+      "reason": "The fixture file left the tree when the fixture directory moved to paseo-0-17; the deleted copy carries no invariant.",
+      "subject": "hunk:sha256:7446d293b625b2b9d2baac8ece02d983eb6e28d63d2463f557849d5fe9a04d28"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-8VR35Z",
+      "items": [
+        "sha256:198f97c4d8a3468218ab1f1ff8b38beffc3d1e53013f8c417b2c352a93fc0927"
+      ],
+      "reason": "Audited docs/install/openclaw.md at the 97dcb8f7 candidate: its host provisioning steps name no version and remain accurate at the 0.17.4 pin.",
+      "revision": 16,
+      "subject": "DPD-6528VF"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-4BT846",
+          "revision": 1
+        },
+        {
+          "id": "INV-5VK3JP",
+          "revision": 1
+        },
+        {
+          "id": "INV-GD0F05",
+          "revision": 1
+        },
+        {
+          "id": "INV-T3JTQ2",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZB0WFP",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-8Y7EQA",
+      "items": [
+        "sha256:0189cedad88b2c1bbc1cbc31f2fef9eff6c788844b90ad7203dd1182ec8f3a81"
+      ],
+      "reason": "Examined every member at its candidate revision; the changed files carry comment-only version and fixture attributions, and the family's routes and guarantee are unchanged.",
+      "revision": 1,
+      "subject": "FAM-M36XBW"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-8Z2QKV",
+      "items": [
+        "sha256:752d8ed04eef7e979aed480a7f36260861fddcfadca41f19e32fe0b90a39ded2"
+      ],
+      "reason": "Reviewed the added fixture file as a verbatim copy under the paseo-0-17 directory; no onboarding card exists for this distribution file and the copy carries no invariant.",
+      "sources": [
+        {
+          "blob": "8865b4864ff6e16fb941b07fb4350965f7a5a069",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/claude/agent.js"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/claude/agent.js"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-8ZMGQK",
+      "items": [
+        "sha256:7f850a55444049e0c98374279926bfc4b8e54bf9446fa48adb5d361129ccf81f"
+      ],
+      "reason": "Moved the lastSuccessful attribution to the measured 0.12.0-0.17.4 range.",
+      "sources": [
+        {
+          "blob": "1c7b85f6ba29bd9a36d5d1a80af4a761dad25914",
+          "path": "mcp/src/agents_remember/serving/paseo/provider_limits.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/serving/paseo/provider_limits.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-90V67M",
+      "items": [
+        "sha256:67a93bf2f820dffac08bd96fe86fe5fa839d66205c187a6dfc359357631abb15"
+      ],
+      "reason": "The fixture file left the tree when the fixture directory moved to paseo-0-17; the deleted copy carries no invariant.",
+      "subject": "hunk:sha256:67a93bf2f820dffac08bd96fe86fe5fa839d66205c187a6dfc359357631abb15"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-9JZFV3",
+      "items": [
+        "sha256:ba1765c01f21d04bc5fc023f20913b3d4aa842f46b1f932fd29ec10eca29887c"
+      ],
+      "reason": "The fixture file left the tree when the fixture directory moved to paseo-0-17; the deleted copy carries no invariant.",
+      "subject": "hunk:sha256:ba1765c01f21d04bc5fc023f20913b3d4aa842f46b1f932fd29ec10eca29887c"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-9VN3NJ",
+      "items": [
+        "sha256:d6f316d005c75895e94118e0def4c42e58cfafc214ee1bd48bc6ec6304ec16c7"
+      ],
+      "reason": "The fixture file left the tree when the fixture directory moved to paseo-0-17; the deleted copy carries no invariant.",
+      "subject": "hunk:sha256:d6f316d005c75895e94118e0def4c42e58cfafc214ee1bd48bc6ec6304ec16c7"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-C9SY1X",
+          "revision": 1
+        },
+        {
+          "id": "INV-EMEW6K",
+          "revision": 1
+        },
+        {
+          "id": "INV-GKNF5W",
+          "revision": 1
+        },
+        {
+          "id": "INV-HFREW1",
+          "revision": 1
+        },
+        {
+          "id": "INV-P8F6BT",
+          "revision": 1
+        },
+        {
+          "id": "INV-XJJ3NX",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZKEF8F",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZKV9B3",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-A54QXK",
+      "items": [
+        "sha256:46442828846eda2a2a3806d3f662f91f5dc5d0c8ed254eb3f02089b1dd59e033"
+      ],
+      "reason": "Examined every member at its candidate revision; the changed files carry comment-only version and fixture attributions, and the family's routes and guarantee are unchanged.",
+      "revision": 1,
+      "subject": "FAM-QDEPNF"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-AC0XCN",
+      "items": [
+        "sha256:bca434495c635a9f3ab5b0110e470ecb18e06241cf9dde38bdfe5c499dcd88b5"
+      ],
+      "reason": "Audited docs/release-checklist.md at the 97dcb8f7 candidate: its three-place pin check and lock-regeneration steps remain accurate with every carrier at 0.17.4.",
+      "revision": 16,
+      "subject": "DPD-0K35N0"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-AQVWN3",
+      "items": [
+        "sha256:f9cdb8b85d47da8ee452740faa30d6ebdc70621d33f4b2bc2ab87495daa5e293"
+      ],
+      "reason": "The hunk de-pins the unsupported DOM adapter's version wording; the adapter contract is unchanged and carries no new invariant.",
+      "subject": "hunk:sha256:f9cdb8b85d47da8ee452740faa30d6ebdc70621d33f4b2bc2ab87495daa5e293"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-B04FFT",
+      "items": [
+        "sha256:fdb8f09de30641e931dbcc8457e43d51ff6fcfda18762fa5f2875a8838ecb0d8"
+      ],
+      "reason": "The fixture file left the tree when the fixture directory moved to paseo-0-17; the deleted copy carries no invariant.",
+      "subject": "hunk:sha256:fdb8f09de30641e931dbcc8457e43d51ff6fcfda18762fa5f2875a8838ecb0d8"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-B0SBJJ",
+      "items": [
+        "sha256:aa64a36a041f81cfcfdff1b9baba2715d64d61f72a2e32c2197bcbc925ed2328"
+      ],
+      "reason": "Reviewed the card at candidate 97dcb8f7; the source change is a comment-only version or fixture attribution, and the documented contract stands unchanged.",
+      "sources": [
+        {
+          "blob": "56eb4863865f9b694682ab27871ae273a45b3423",
+          "path": "mcp/tests/test_paseo_usage_reports.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_paseo_usage_reports.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-B560XW",
+      "items": [
+        "sha256:43d515e400d97be88b5b6fbef7a9558a5ef9cafbc2247914030e30307f923146"
+      ],
+      "reason": "Moved the two 0.16.2 host statements to 0.17.4 after the exclusion routes were re-read in that distribution.",
+      "sources": [
+        {
+          "blob": "9b7ddb0eb7faaeab33c88812d585d8c4afe8a317",
+          "path": "mcp/src/agents_remember/application/agent_binding.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/agent_binding.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "9b7ddb0eb7faaeab33c88812d585d8c4afe8a317",
+            "content": "sha256:e5c762d5346dce2a32bc38a6c0254ed91cb8f4b8c57c4ae0eb54bfa8997ea41c",
+            "locator": {
+              "kind": "symbol",
+              "name": "launch_server_exclusion"
+            },
+            "path": "mcp/src/agents_remember/application/agent_binding.py"
+          },
+          "before": {
+            "blob": "5598442d7754f520edb9f950f12afd0bd77e86c2",
+            "content": "sha256:0b74b509c2dc1379a2665072be73152337d1106a3bc63c2f1cba57a2d4c580bd",
+            "locator": {
+              "kind": "symbol",
+              "name": "launch_server_exclusion"
+            },
+            "path": "mcp/src/agents_remember/application/agent_binding.py"
+          },
+          "id": "RLZ-7AWSDS"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-B65MDR",
+      "items": [
+        "sha256:fe2df240d25abff1c5925850875c1075cdff1a42b2847ae2630375c945026c24"
+      ],
+      "reason": "Re-anchored the realization and proof entries this change reached at candidate 97dcb8f7; the comment-only version and fixture attributions moved and the invariant's statement, applicability and conditions still hold verbatim.",
+      "revision": 1,
+      "subject": "INV-ZKEF8F"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "6a051ab4fec976c826c085972c11fa0daa6a5dc6",
+            "content": "sha256:2095eadc8d81129028081ff92b4ea384efa13f7e58c2a0b7bc420e05fdd8b50f",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_periodic_full_and_degraded_wakes_retain_host_without_reads"
+            },
+            "path": "mcp/tests/test_host_activity_projection.py"
+          },
+          "before": {
+            "blob": "6a051ab4fec976c826c085972c11fa0daa6a5dc6",
+            "content": "sha256:2095eadc8d81129028081ff92b4ea384efa13f7e58c2a0b7bc420e05fdd8b50f",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_periodic_full_and_degraded_wakes_retain_host_without_reads"
+            },
+            "path": "mcp/tests/test_host_activity_projection.py"
+          },
+          "id": "PRF-145T4R"
+        },
+        {
+          "after": {
+            "blob": "6a051ab4fec976c826c085972c11fa0daa6a5dc6",
+            "content": "sha256:119ef6476994b169a5ca6d240ee16c65bf20b2f4fd5900c344599af48207d8f0",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_new_host_boot_and_a_new_dashboard_each_require_the_whole_read"
+            },
+            "path": "mcp/tests/test_host_activity_projection.py"
+          },
+          "before": {
+            "blob": "6a051ab4fec976c826c085972c11fa0daa6a5dc6",
+            "content": "sha256:119ef6476994b169a5ca6d240ee16c65bf20b2f4fd5900c344599af48207d8f0",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_new_host_boot_and_a_new_dashboard_each_require_the_whole_read"
+            },
+            "path": "mcp/tests/test_host_activity_projection.py"
+          },
+          "id": "PRF-643PEQ"
+        },
+        {
+          "after": {
+            "blob": "6a051ab4fec976c826c085972c11fa0daa6a5dc6",
+            "content": "sha256:98abdf1dced38ae3bf7966eccbd1a9bd5b454e6c44b7680f6903f167e74cc6f4",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_idle_heartbeats_do_not_read_activity_or_launch_another_snapshot"
+            },
+            "path": "mcp/tests/test_host_activity_projection.py"
+          },
+          "before": {
+            "blob": "6a051ab4fec976c826c085972c11fa0daa6a5dc6",
+            "content": "sha256:98abdf1dced38ae3bf7966eccbd1a9bd5b454e6c44b7680f6903f167e74cc6f4",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_idle_heartbeats_do_not_read_activity_or_launch_another_snapshot"
+            },
+            "path": "mcp/tests/test_host_activity_projection.py"
+          },
+          "id": "PRF-NGD3WQ"
+        },
+        {
+          "after": {
+            "blob": "ed67a8139e3c2333b37f39992a46802e3aa0397a",
+            "content": "sha256:4df62a309c9297b418d3a432286648b3977d819b0b295b3f0f20bb8e6a6c4455",
+            "locator": {
+              "end": 73,
+              "kind": "line_range",
+              "start": 70
+            },
+            "path": "mcp/src/agents_remember/cli/role_activity.py"
+          },
+          "before": {
+            "blob": "ed67a8139e3c2333b37f39992a46802e3aa0397a",
+            "content": "sha256:4df62a309c9297b418d3a432286648b3977d819b0b295b3f0f20bb8e6a6c4455",
+            "locator": {
+              "end": 73,
+              "kind": "line_range",
+              "start": 70
+            },
+            "path": "mcp/src/agents_remember/cli/role_activity.py"
+          },
+          "id": "RLZ-9GVD09"
+        },
+        {
+          "after": {
+            "blob": "3da084c86a95d69ed7378d2fc831ebefe2b66cee",
+            "content": "sha256:fbe1cc81eef38665b89207617e8c19ad55fc8d233d4d4a9f9656a0c2c881a4ae",
+            "locator": {
+              "kind": "symbol",
+              "name": "_resume_for_drain"
+            },
+            "path": "mcp/src/agents_remember/cli/role_held_messages.py"
+          },
+          "before": {
+            "blob": "3da084c86a95d69ed7378d2fc831ebefe2b66cee",
+            "content": "sha256:fbe1cc81eef38665b89207617e8c19ad55fc8d233d4d4a9f9656a0c2c881a4ae",
+            "locator": {
+              "kind": "symbol",
+              "name": "_resume_for_drain"
+            },
+            "path": "mcp/src/agents_remember/cli/role_held_messages.py"
+          },
+          "id": "RLZ-A0MBR2"
+        },
+        {
+          "after": {
+            "blob": "fae50c110f9d016eaed38b6987bfd6d75f07626a",
+            "content": "sha256:160ca741dc49a31163ce5b8e33661f67ebee7c9a5daf190967c67ca476e9d018",
+            "locator": {
+              "end": 724,
+              "kind": "line_range",
+              "start": 702
+            },
+            "path": "mcp/src/agents_remember/serving/change_watcher.py"
+          },
+          "before": {
+            "blob": "fae50c110f9d016eaed38b6987bfd6d75f07626a",
+            "content": "sha256:160ca741dc49a31163ce5b8e33661f67ebee7c9a5daf190967c67ca476e9d018",
+            "locator": {
+              "end": 724,
+              "kind": "line_range",
+              "start": 702
+            },
+            "path": "mcp/src/agents_remember/serving/change_watcher.py"
+          },
+          "id": "RLZ-EPK3F6"
+        },
+        {
+          "after": {
+            "blob": "1a1c3df8af8b35eca696e9bd3674a7de21cbc757",
+            "content": "sha256:b89e535d05d3270d1d44c2c5e169d84c685f30b6849c2808453bd7d6303eec60",
+            "locator": {
+              "kind": "symbol",
+              "name": "HostActivityInput"
+            },
+            "path": "mcp/src/agents_remember/serving/projections/host_activity.py"
+          },
+          "before": {
+            "blob": "1a1c3df8af8b35eca696e9bd3674a7de21cbc757",
+            "content": "sha256:b89e535d05d3270d1d44c2c5e169d84c685f30b6849c2808453bd7d6303eec60",
+            "locator": {
+              "kind": "symbol",
+              "name": "HostActivityInput"
+            },
+            "path": "mcp/src/agents_remember/serving/projections/host_activity.py"
+          },
+          "id": "RLZ-FJCF4Y"
+        },
+        {
+          "after": {
+            "blob": "a36ea8bd5b93d00dbca3c2ba06b48f5678c0c0a0",
+            "content": "sha256:5ce2d2caeb25113cc9fd41645639d1731dc49ea0db56d0ae7b099c7fc76bd951",
+            "locator": {
+              "kind": "symbol",
+              "name": "HostActivityPublisher"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/host_activity.ts"
+          },
+          "before": {
+            "blob": "534586931977668702d528b74d51d09f2a58a834",
+            "content": "sha256:10a92f0a201b4854214ea31c7c93d2959aa3617fb87e38a05d4a1e1fe08d45e9",
+            "locator": {
+              "kind": "symbol",
+              "name": "HostActivityPublisher"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/host_activity.ts"
+          },
+          "id": "RLZ-FQ42W2"
+        },
+        {
+          "after": {
+            "blob": "fae50c110f9d016eaed38b6987bfd6d75f07626a",
+            "content": "sha256:1061adc59c5e02ea88fd0dc6589ab1b8f50eed13d0106bfb792e211b609df639",
+            "locator": {
+              "end": 809,
+              "kind": "line_range",
+              "start": 803
+            },
+            "path": "mcp/src/agents_remember/serving/change_watcher.py"
+          },
+          "before": {
+            "blob": "fae50c110f9d016eaed38b6987bfd6d75f07626a",
+            "content": "sha256:1061adc59c5e02ea88fd0dc6589ab1b8f50eed13d0106bfb792e211b609df639",
+            "locator": {
+              "end": 809,
+              "kind": "line_range",
+              "start": 803
+            },
+            "path": "mcp/src/agents_remember/serving/change_watcher.py"
+          },
+          "id": "RLZ-YVD1S4"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-BDSE74",
+      "items": [
+        "sha256:664222eb7a6a6459a3a07a620ce2c2184dac4b5049e861797b4f09e6db98d3a1"
+      ],
+      "reason": "Re-anchored the realization and proof entries this change reached at candidate 97dcb8f7; the comment-only version and fixture attributions moved and the invariant's statement, applicability and conditions still hold verbatim.",
+      "revision": 3,
+      "subject": "INV-X0KED3"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-BK258C",
+      "items": [
+        "sha256:ca54f4e376ebd4efd64a8dcd8b45978cdace3b205be9f8929e1f7e816f8a53ae"
+      ],
+      "reason": "Audited docs/install/codex.md at the 97dcb8f7 candidate: its Paseo 0.16.2 examined-release statements keep that attribution and remain true, and none claims the new pin.",
+      "revision": 12,
+      "subject": "DPD-GNFCSM"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-C6AFWM",
+      "items": [
+        "sha256:147669ecbe486e79e9a2941a29f02026430387f0234dd5a8b61aa8f7a8a32cf0"
+      ],
+      "reason": "Reviewed the retired fixture file's deletion with the paseo-0-16 directory move; no onboarding card exists for this distribution file and the move carries no invariant.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/kiro-acp-agent.js"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/kiro-acp-agent.js"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-C6CH2X",
+      "items": [
+        "sha256:88415f5adc08261a028020a3dd9e38854cee080a06e29da25bf21e9d0bdae751"
+      ],
+      "reason": "Reviewed the retired fixture file's deletion with the paseo-0-16 directory move; no onboarding card exists for this distribution file and the move carries no invariant.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/create-agent-mode.js"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/create-agent-mode.js"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-CEB1TF",
+      "items": [
+        "sha256:0f0d94654a0a441203b76cc773e03084a7c98fbd3b799d567e5b5b48248a7293"
+      ],
+      "reason": "Reviewed the added fixture file as a verbatim copy under the paseo-0-17 directory; no onboarding card exists for this distribution file and the copy carries no invariant.",
+      "sources": [
+        {
+          "blob": "14e9ca8323f056c7d38be99e2bf1772444490090",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/trae-acp-agent.js"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/trae-acp-agent.js"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-CWBFEM",
+      "items": [
+        "sha256:8c276a985ae08609548cbae0af9330b442bdb239eebaa41de07058a431fada76"
+      ],
+      "reason": "The fixture file is a verbatim copy added under the paseo-0-17 fixture directory; INV-5JH1KE's row governs the fixture manifest and the copied file carries no invariant.",
+      "subject": "hunk:sha256:8c276a985ae08609548cbae0af9330b442bdb239eebaa41de07058a431fada76"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+            "content": "sha256:4f77140cc20b3dd4c9c21e4dcb238b882a64444cdc65554ef44ab8b5aaa9b519",
+            "locator": {
+              "kind": "symbol",
+              "name": "installBridge"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "before": {
+            "blob": "a177f6756918a653e0e66dfba2167a2c620413fb",
+            "content": "sha256:8fa5b718d16a2d4f463e5e214d0aa190ca84ddde8c7255c5bd073237f9da8967",
+            "locator": {
+              "kind": "symbol",
+              "name": "installBridge"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "id": "RLZ-W98CK3"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-D2Z1CH",
+      "items": [
+        "sha256:4b16b8d11e7d7c97fc502caa17c03a2b9e71484f259f426d7227d0051f36456b"
+      ],
+      "reason": "Re-anchored the realization and proof entries this change reached at candidate 97dcb8f7; the comment-only version and fixture attributions moved and the invariant's statement, applicability and conditions still hold verbatim.",
+      "revision": 1,
+      "subject": "INV-0286SX"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-DJ7V1H",
+      "items": [
+        "sha256:b0496c81d4555898d4e91f3ae9023c4f6a3e4e8696776e591ea4313b81888f83"
+      ],
+      "reason": "Reviewed the added fixture file as a verbatim copy under the paseo-0-17 directory; no onboarding card exists for this distribution file and the copy carries no invariant.",
+      "sources": [
+        {
+          "blob": "dab215310a1f00cb4aa0b9bfbd95d901f2327232",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/plugins/plugin-process.js"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/plugins/plugin-process.js"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-DNZFYV",
+      "items": [
+        "sha256:24525506b5077231b959f58befd9a6c8e8199a2ce57c7e11076b7388e7149bb1"
+      ],
+      "reason": "Reviewed the card at candidate 97dcb8f7; the source change is a comment-only version or fixture attribution, and the documented contract stands unchanged.",
+      "sources": [
+        {
+          "blob": "7e93c02b4fc730723470e74a0c19bb589c8a1074",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/evidence-lifecycle.toml"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-DSJM94",
+      "items": [
+        "sha256:97b77692ada2cc999b367a23d3eae587cba5b797b77b1224311089c7f0caf59e"
+      ],
+      "reason": "Reviewed the retired fixture file's deletion with the paseo-0-16 directory move; no onboarding card exists for this distribution file and the move carries no invariant.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/plugins/plugin-process.js"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/plugins/plugin-process.js"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-E72PJJ",
+      "items": [
+        "sha256:986699831458276c828d02a52150812e63d0379b7cca5062f902ac450731193b"
+      ],
+      "reason": "The fixture file left the tree when the fixture directory moved to paseo-0-17; the deleted copy carries no invariant.",
+      "subject": "hunk:sha256:986699831458276c828d02a52150812e63d0379b7cca5062f902ac450731193b"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-ECZ0ED",
+      "items": [
+        "sha256:006254599f38da83fc09039963a531998a1429bbc7b6d621f6ae3d3e7d521b26"
+      ],
+      "reason": "Audited docs/install/hermes.md at the 97dcb8f7 candidate: its Paseo provisioning steps and paseoRuntime guidance name no host version and remain accurate after the bridge comment moved to the 0.17.4 pin.",
+      "revision": 21,
+      "subject": "DPD-GHEXS9"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-ED4DYT",
+      "items": [
+        "sha256:39addd334fa1f6ec8c67821951e4029ab5414f2b09998dc24dfab11a8c7b19b3"
+      ],
+      "reason": "Reviewed the retired fixture file's deletion with the paseo-0-16 directory move; no onboarding card exists for this distribution file and the move carries no invariant.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/trae-acp-agent.js"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/trae-acp-agent.js"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-EG9KBG",
+      "items": [
+        "sha256:766af5faaacf0d373edf1c07981ff6a63a1ddb1a4bb0cd6a3f988c5b488c6f73"
+      ],
+      "reason": "Reviewed the retired fixture file's deletion with the paseo-0-16 directory move; no onboarding card exists for this distribution file and the move carries no invariant.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/protocol/dist/provider-manifest.js"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/protocol/dist/provider-manifest.js"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-EQRZB2",
+      "items": [
+        "sha256:40a1f46949cb9030f15e47e6025fa88f4a800e3ca0ee196698f00c2cd1922b48",
+        "sha256:ed91dd87888902793ca92f70ffa1172b9528d224b429fdf10ef88063469a3def"
+      ],
+      "reason": "The fixture directory moved to paseo-0-17, which now carries its own card; the old card is retired with its source.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/package.json"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/package.json"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+            "content": "sha256:4f77140cc20b3dd4c9c21e4dcb238b882a64444cdc65554ef44ab8b5aaa9b519",
+            "locator": {
+              "kind": "symbol",
+              "name": "installBridge"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "before": {
+            "blob": "a177f6756918a653e0e66dfba2167a2c620413fb",
+            "content": "sha256:8fa5b718d16a2d4f463e5e214d0aa190ca84ddde8c7255c5bd073237f9da8967",
+            "locator": {
+              "kind": "symbol",
+              "name": "installBridge"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "id": "RLZ-8EBCSC"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-F0C4AR",
+      "items": [
+        "sha256:0dc9def847eed467e9e8906f6d2bbc08f80b7853e4ee665df361f94e44cbb56b"
+      ],
+      "reason": "Re-anchored the realization and proof entries this change reached at candidate 97dcb8f7; the comment-only version and fixture attributions moved and the invariant's statement, applicability and conditions still hold verbatim.",
+      "revision": 1,
+      "subject": "INV-CB2QY3"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-F9120C",
+      "items": [
+        "sha256:84e47a3e582837bbaef332e2cc0c35dbb4d4aee1790b6a994a4793436a8255f2"
+      ],
+      "reason": "Reviewed the retired fixture file's deletion with the paseo-0-16 directory move; no onboarding card exists for this distribution file and the move carries no invariant.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/copilot-acp-agent.js"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/copilot-acp-agent.js"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-FA3W08",
+      "items": [
+        "sha256:f23bc77a9ccd9da27302b88a119f17b1ac496cf36e669e4f3091a20f4e89f59a"
+      ],
+      "reason": "Reviewed the added fixture file as a verbatim copy under the paseo-0-17 directory; no onboarding card exists for this distribution file and the copy carries no invariant.",
+      "sources": [
+        {
+          "blob": "98ee8b3b1856bfa58b3e74bed9a1b193cfebe989",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/cursor-acp-agent.js"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/cursor-acp-agent.js"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "3137b45ad950970f60b2495a6323a868f24e55f1",
+            "content": "sha256:31dc319b8e6c5ea8d89ac4e0d56b049f1265c1df2ab90297505052d51a126e0b",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 3
+            },
+            "path": "mcp/src/agents_remember/serving/paseo/paseo_process_record.py"
+          },
+          "before": {
+            "blob": "8f9bc2c24d7b679f25deffb740ca2965df933c37",
+            "content": "sha256:1ffa06b9b739a6a2016e2e62ec131d509bdd90ba980dd58abca3b7965267770c",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 3
+            },
+            "path": "mcp/src/agents_remember/serving/paseo/paseo_process_record.py"
+          },
+          "id": "RLZ-0PMK4H"
+        },
+        {
+          "after": {
+            "blob": "af6e39517eef2df0d9a106ba3d763fa0338d755e",
+            "content": "sha256:3b33f45b194e28484dc6150eead6241cffbb11c6db8aa31bf10ab4137d7e617b",
+            "locator": {
+              "end": 19,
+              "kind": "line_range",
+              "start": 17
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/package.json"
+          },
+          "before": {
+            "blob": "58b2160c620973e54ba8c5c1612367c9c25f00db",
+            "content": "sha256:af2e3af0ccd2b08e4c04fe361347fcaccb50c7b864488ff3b29eaa6ba61e149b",
+            "locator": {
+              "end": 19,
+              "kind": "line_range",
+              "start": 17
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/package.json"
+          },
+          "id": "RLZ-3M3903"
+        },
+        {
+          "after": {
+            "blob": "39d02729309e8ab8ecbe092e9bb7b4497870aa63",
+            "content": "sha256:7a5a7a786c78a57c8d97556176ad8f20a027fe677db8b285b983d1a602f8c5e3",
+            "locator": {
+              "end": 3,
+              "kind": "line_range",
+              "start": 3
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/selection.ts"
+          },
+          "before": {
+            "blob": "24e8d0fea6b826394b656b7aa5bce3993d5eabbe",
+            "content": "sha256:ee3172a19a872159007e83134e61249b93612e4ead2ebfafae02cb9b5b7ecbe8",
+            "locator": {
+              "end": 3,
+              "kind": "line_range",
+              "start": 3
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/selection.ts"
+          },
+          "id": "RLZ-4K7D1K"
+        },
+        {
+          "after": {
+            "blob": "7e93c02b4fc730723470e74a0c19bb589c8a1074",
+            "content": "sha256:a18c6a1a74a44b25625fd44c1401fa7209110b39ab864ffe38cb2e4f71afbd27",
+            "locator": {
+              "end": 4536,
+              "kind": "line_range",
+              "start": 4536
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "ec010535ecb0cc4f10694a1905a99062f2a9452f",
+            "content": "sha256:0619c308bf7e3693bf4e089706e2a4e4e9afbb4bc5265d6af206f1913cb75c7f",
+            "locator": {
+              "end": 4536,
+              "kind": "line_range",
+              "start": 4536
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-A31DQW"
+        },
+        {
+          "after": {
+            "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+            "content": "sha256:d83f3332321b88f95bee5a4732ede4df54169ced41dea2b27108c0ff5919b54f",
+            "locator": {
+              "end": 312,
+              "kind": "line_range",
+              "start": 300
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "before": {
+            "blob": "a177f6756918a653e0e66dfba2167a2c620413fb",
+            "content": "sha256:93d27d59c2f87e1faf5f8e543428707aef56921756993123de7cc3a7aa0be9dd",
+            "locator": {
+              "end": 312,
+              "kind": "line_range",
+              "start": 300
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "id": "RLZ-B533QM"
+        },
+        {
+          "after": {
+            "blob": "21644a5a6092b4b6937a8a8152153623c77534a3",
+            "content": "sha256:527afdd2239a8a349194dc55cabbe2c18535f2e38da553e2d0fceb6d8dd8a1c7",
+            "locator": {
+              "end": 48,
+              "kind": "line_range",
+              "start": 48
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/index.client.tsx"
+          },
+          "before": {
+            "blob": "48c2c186fd05ba62fd0c2436e182fb873620af96",
+            "content": "sha256:3572a6c5dbbd277289e479b29507bcbca9cd86525a97ad543d5bfafe9c952317",
+            "locator": {
+              "end": 48,
+              "kind": "line_range",
+              "start": 48
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/index.client.tsx"
+          },
+          "id": "RLZ-KH1XR2"
+        },
+        {
+          "after": {
+            "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+            "content": "sha256:174fc7937690e3ad9cdbf986840338e16324e10bf476dcc9057504ae5be2a17b",
+            "locator": {
+              "end": 31,
+              "kind": "line_range",
+              "start": 31
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "before": {
+            "blob": "a177f6756918a653e0e66dfba2167a2c620413fb",
+            "content": "sha256:d647522a32d03eef5938819c1d9204d14e34a0db71ddc5af28f0addebcdee494",
+            "locator": {
+              "end": 31,
+              "kind": "line_range",
+              "start": 31
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "id": "RLZ-YP5PVQ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-FAR9R0",
+      "items": [
+        "sha256:c20e097b7c449790dc369a4b720c9052de4b320169938233867b5900da5962a4"
+      ],
+      "reason": "Re-anchored the realization and proof entries this change reached at candidate 97dcb8f7; the comment-only version and fixture attributions moved and the invariant's statement, applicability and conditions still hold verbatim.",
+      "revision": 3,
+      "subject": "INV-0TCWT9"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-FBQPYQ",
+      "items": [
+        "sha256:23fb5b1281ba3076ec18bcda79742992294cff080d5abf2df531d49262a014b4"
+      ],
+      "reason": "Reviewed the card at candidate 97dcb8f7; the source change is a comment-only version or fixture attribution, and the documented contract stands unchanged.",
+      "sources": [
+        {
+          "blob": "77c788e5189f8ff5004b1a7fdbc900cfb46c2ab2",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_events.test.ts"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/turn_events.test.ts"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-G7EZAM",
+      "items": [
+        "sha256:986699831458276c828d02a52150812e63d0379b7cca5062f902ac450731193b"
+      ],
+      "reason": "Reviewed the retired fixture file's deletion with the paseo-0-16 directory move; no onboarding card exists for this distribution file and the move carries no invariant.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/mock-load-test-agent.js"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/mock-load-test-agent.js"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "39d02729309e8ab8ecbe092e9bb7b4497870aa63",
+            "content": "sha256:e19a2d1ae40f78ba801b1d0f5341bf7edf1d2d3719f876847c4ea14d0216ded6",
+            "locator": {
+              "kind": "symbol",
+              "name": "watchSelectedChats"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/selection.ts"
+          },
+          "before": {
+            "blob": "24e8d0fea6b826394b656b7aa5bce3993d5eabbe",
+            "content": "sha256:e19a2d1ae40f78ba801b1d0f5341bf7edf1d2d3719f876847c4ea14d0216ded6",
+            "locator": {
+              "kind": "symbol",
+              "name": "watchSelectedChats"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/selection.ts"
+          },
+          "id": "RLZ-EZBH44"
+        },
+        {
+          "after": {
+            "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+            "content": "sha256:4f77140cc20b3dd4c9c21e4dcb238b882a64444cdc65554ef44ab8b5aaa9b519",
+            "locator": {
+              "kind": "symbol",
+              "name": "installBridge"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "before": {
+            "blob": "a177f6756918a653e0e66dfba2167a2c620413fb",
+            "content": "sha256:8fa5b718d16a2d4f463e5e214d0aa190ca84ddde8c7255c5bd073237f9da8967",
+            "locator": {
+              "kind": "symbol",
+              "name": "installBridge"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "id": "RLZ-PG0AHJ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-GBP854",
+      "items": [
+        "sha256:b1f927da3b03dc27fdb7387c07707df7f1b8f8b943b9bd9ee56e63e6fb0cb3e4"
+      ],
+      "reason": "Re-anchored the realization and proof entries this change reached at candidate 97dcb8f7; the comment-only version and fixture attributions moved and the invariant's statement, applicability and conditions still hold verbatim.",
+      "revision": 1,
+      "subject": "INV-C71CTF"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-GD1MTK",
+      "items": [
+        "sha256:84eccc330a6e391bf67ef36b0d0554db6207fb59edff87fc9b712ae318e6c76f"
+      ],
+      "reason": "Reviewed the card at candidate 97dcb8f7; the source change is a comment-only version or fixture attribution, and the documented contract stands unchanged.",
+      "sources": [
+        {
+          "blob": "7e93c02b4fc730723470e74a0c19bb589c8a1074",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        },
+        {
+          "blob": "72321376a0ee02aa4c24d7e582b5ff25e2ffe3b1",
+          "path": "mcp/tests/test_dependency_refresh_automation.py"
+        },
+        {
+          "blob": "56eb4863865f9b694682ab27871ae273a45b3423",
+          "path": "mcp/tests/test_paseo_usage_reports.py"
+        },
+        {
+          "blob": "e4c771be092b82a346cb212e279237f3532cc103",
+          "path": "mcp/tests/test_previous_host_removed.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-GSQQE0",
+      "items": [
+        "sha256:de44b677329e2a77cec598a3caf5afe23e92377a6960e705acdcb0f150b323f1"
+      ],
+      "reason": "Moved the stop-predicate attribution to 0.17.4 and re-anchored its evidence ranges.",
+      "sources": [
+        {
+          "blob": "3137b45ad950970f60b2495a6323a868f24e55f1",
+          "path": "mcp/src/agents_remember/serving/paseo/paseo_process_record.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/serving/paseo/paseo_process_record.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-GZA5WG",
+      "items": [
+        "sha256:556d35f5a04c0c16651bee1e7745df4822dc9de4be005f3eb407d2a861a8a3f0",
+        "sha256:692efb345aa97c82890176de6a124feecb82bffcd65f1b0eae6abb9b5064429f"
+      ],
+      "reason": "Reviewed the source at candidate 97dcb8f7; the hunk moves a comment's pinned host attribution to 0.17.4 and the card needs no change.",
+      "sources": [
+        {
+          "blob": "c85b0171808ac4db7af820e1ebdc748950b3f893",
+          "path": "mcp/src/agents_remember/cli/paseo_send_attachments.mjs"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/paseo_send_attachments.mjs"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-GZM00X",
+      "items": [
+        "sha256:5bd041efc6424822727b83297ca312f8a6ae30b1e0d5cfd768714a4845fdc4ee"
+      ],
+      "reason": "The fixture file is a verbatim copy added under the paseo-0-17 fixture directory; INV-5JH1KE's row governs the fixture manifest and the copied file carries no invariant.",
+      "subject": "hunk:sha256:5bd041efc6424822727b83297ca312f8a6ae30b1e0d5cfd768714a4845fdc4ee"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-H4YRXC",
+      "items": [
+        "sha256:af3262801d2a7461af004dff9073bcba890e643746569aba17c8cf325ebbc76c"
+      ],
+      "reason": "The fixture file left the tree when the fixture directory moved to paseo-0-17; the deleted copy carries no invariant.",
+      "subject": "hunk:sha256:af3262801d2a7461af004dff9073bcba890e643746569aba17c8cf325ebbc76c"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-HP10H3",
+      "items": [
+        "sha256:eb321a2f231a32c9b7998f678746845142c617b0f3db4b48afe700714987aa0c"
+      ],
+      "reason": "Reviewed the added fixture file as a verbatim copy under the paseo-0-17 directory; no onboarding card exists for this distribution file and the copy carries no invariant.",
+      "sources": [
+        {
+          "blob": "54178e7cecfd6ac659f6d4c325be83b331d29394",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/mock-load-test-agent.js"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/mock-load-test-agent.js"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-HP5D7Z",
+      "items": [
+        "sha256:0f0d94654a0a441203b76cc773e03084a7c98fbd3b799d567e5b5b48248a7293"
+      ],
+      "reason": "The fixture file is a verbatim copy added under the paseo-0-17 fixture directory; INV-5JH1KE's row governs the fixture manifest and the copied file carries no invariant.",
+      "subject": "hunk:sha256:0f0d94654a0a441203b76cc773e03084a7c98fbd3b799d567e5b5b48248a7293"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+            "content": "sha256:4f77140cc20b3dd4c9c21e4dcb238b882a64444cdc65554ef44ab8b5aaa9b519",
+            "locator": {
+              "kind": "symbol",
+              "name": "installBridge"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "before": {
+            "blob": "a177f6756918a653e0e66dfba2167a2c620413fb",
+            "content": "sha256:8fa5b718d16a2d4f463e5e214d0aa190ca84ddde8c7255c5bd073237f9da8967",
+            "locator": {
+              "kind": "symbol",
+              "name": "installBridge"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "id": "RLZ-20XGHX"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-HVH9TP",
+      "items": [
+        "sha256:2d0fd02fc13edeec92655e0307b416c2eb7da0fcc74711ba1876397463520169"
+      ],
+      "reason": "Re-anchored the realization and proof entries this change reached at candidate 97dcb8f7; the comment-only version and fixture attributions moved and the invariant's statement, applicability and conditions still hold verbatim.",
+      "revision": 1,
+      "subject": "INV-N3NNM1"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-HWN5AH",
+      "items": [
+        "sha256:05c2ae804b10abe8ac9790937efc73892bf13b965cdb09ef9f97ddc41c2a5890",
+        "sha256:77e58802d98d652d75e98d6477e97a4b3fb15a6ab9ef9b50db3062ec236480bb",
+        "sha256:c3c7094c0430951996ff5c655d1997c98a1d536451b02533dc0c89e134b28ded",
+        "sha256:da9b085a0dff1cc258c334939bc12ade2162a5f19165cce52c068a97f8850755",
+        "sha256:e413b97fa3e1d781cd8c9c46efd161b8bd1fe737ecc380dca10777cb8b66e271"
+      ],
+      "reason": "Updated the fixture path and installed-distribution version to 0.17.4 and re-anchored the fixture and classifier evidence.",
+      "sources": [
+        {
+          "blob": "ce8700ed5679c364ec295eebdfaeda84682c1c97",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/acp_providers.test.ts"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/acp_providers.test.ts"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-HYMDDE",
+      "items": [
+        "sha256:fbff36dba614218f7aeea493417233edde1092a919384b3ae8fffa33f714db90"
+      ],
+      "reason": "Reviewed the added fixture file as a verbatim copy under the paseo-0-17 directory; no onboarding card exists for this distribution file and the copy carries no invariant.",
+      "sources": [
+        {
+          "blob": "3d4a041a0bd3ecb2619d1abf659af9de7ff04b9a",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/provider-registry.js"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/provider-registry.js"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-J258MJ",
+      "items": [
+        "sha256:18756111e2a5c9547be46c0d128b5585f2d1faf8c1e66fa2be86fa522837e22d",
+        "sha256:6face0c524e75d2b521b8c871aa61aca7abee746338724916f73c42c4301888b",
+        "sha256:d6a9b51b9727595a9942aa72f0851ea7df120c749c1d892bdf31efe176019924",
+        "sha256:fb24b305c8bf236ad3e4d89b5a71e823e60dabbcd76bfe17cb66140dc6c28f3e"
+      ],
+      "reason": "Reviewed the card at candidate 97dcb8f7; the source change is a comment-only version or fixture attribution, and the documented contract stands unchanged.",
+      "sources": [
+        {
+          "blob": "e4c771be092b82a346cb212e279237f3532cc103",
+          "path": "mcp/tests/test_previous_host_removed.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_previous_host_removed.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-J3N2KG",
+      "items": [
+        "sha256:8c276a985ae08609548cbae0af9330b442bdb239eebaa41de07058a431fada76"
+      ],
+      "reason": "Reviewed the added fixture file as a verbatim copy under the paseo-0-17 directory; no onboarding card exists for this distribution file and the copy carries no invariant.",
+      "sources": [
+        {
+          "blob": "89fbb91b072c25b04331e67d1fed85725f12f908",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/pi/agent.js"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/pi/agent.js"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-JR5B5Y",
+      "items": [
+        "sha256:20341e1cd01b625a32643e567b98807da3ebcc6d7c1067e584d4d66b0b3796a1"
+      ],
+      "reason": "De-pinned the 0.16.2 web-build attribution (2b: the DOM behaviour was not re-read on 0.17.4) and refreshed the bridge evidence anchors.",
+      "sources": [
+        {
+          "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-JS4KQJ",
+      "items": [
+        "sha256:26acb11d75b3aed13f615dfb2792367dcda0ab678610321706e8daf03ded1443"
+      ],
+      "reason": "The fixture file left the tree when the fixture directory moved to paseo-0-17; the deleted copy carries no invariant.",
+      "subject": "hunk:sha256:26acb11d75b3aed13f615dfb2792367dcda0ab678610321706e8daf03ded1443"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-JTCKCE",
+      "items": [
+        "sha256:ba1765c01f21d04bc5fc023f20913b3d4aa842f46b1f932fd29ec10eca29887c"
+      ],
+      "reason": "Reviewed the retired fixture file's deletion with the paseo-0-16 directory move; no onboarding card exists for this distribution file and the move carries no invariant.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/codex-app-server-agent.js"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/codex-app-server-agent.js"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-JVBYZZ",
+      "items": [
+        "sha256:cf52b4921bd166ce36405d41627ac256fd175ffba5db6a404a232672117d1e54",
+        "sha256:e909c297d0696fe0f3337ac7ebe1a8659b37722d5388504d5d3e4b14458183ac"
+      ],
+      "reason": "Created the card for the copied 0.17.4 fixture distribution: its provenance rules, source list and recorded file inventory.",
+      "sources": [
+        {
+          "blob": "59c440bfaccb82ea107daddf16dec94f8e75c39f",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/README.md"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/README.md"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-JY94EK",
+      "items": [
+        "sha256:c461d0cf4c79d62d67d93608db962bd3810b9457ac30186727831103d38140d4"
+      ],
+      "reason": "Created the card for the 0.17.4 fixture manifest: its package pins, byte total and per-file digests.",
+      "sources": [
+        {
+          "blob": "11e80239eb5dfa9eb8327c113b70f2bb5b54b5d0",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/fixture.json"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/fixture.json"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-JZKP3F",
+      "items": [
+        "sha256:d3d61a846ffe85c10da59737265a3de18ac603ae810088edcb51c40866ec4748"
+      ],
+      "reason": "Reviewed the card at candidate 97dcb8f7; the source change is a comment-only version or fixture attribution, and the documented contract stands unchanged.",
+      "sources": [
+        {
+          "blob": "21644a5a6092b4b6937a8a8152153623c77534a3",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/index.client.tsx"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/index.client.tsx"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-K52P5T",
+      "items": [
+        "sha256:1500ec8cc7c675ce47e31dc91a5580c1a96793f6b4d92364729c0b2a67d59b10"
+      ],
+      "reason": "Audited docs/design/python-evidence-system.md at the 97dcb8f7 candidate: its evidence-catalog rules are unchanged by the lifecycle catalog's version-attribution comment.",
+      "revision": 39,
+      "subject": "DPD-ZMQ523"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-KEY9NT",
+      "items": [
+        "sha256:6d30974274cb276e5e53fd166d38053a4c9900f861a570a521a6817505d5d3c1"
+      ],
+      "reason": "The fixture directory moved to paseo-0-17, which now carries its own card; the old card is retired with its source.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/fixture.json"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/fixture.json"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-KP0PYJ",
+      "items": [
+        "sha256:8b1dcd12dc38089397e5a05fea9dbb56aaf189d628a27758af32d35de7a47e78"
+      ],
+      "reason": "Updated the plugin SDK pin evidence line and commentary to 0.17.4.",
+      "sources": [
+        {
+          "blob": "af6e39517eef2df0d9a106ba3d763fa0338d755e",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/package.json"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/package.json"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-KVQE60",
+      "items": [
+        "sha256:b10ef68d2383aed59c1032f17f46fa827886383f496d1235424312366a2a3d2c"
+      ],
+      "reason": "The hunk moves the module docstring's host attribution from 0.16.2 to 0.17.4; the identity-check contract is unchanged and carries no new invariant.",
+      "subject": "hunk:sha256:b10ef68d2383aed59c1032f17f46fa827886383f496d1235424312366a2a3d2c"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-M4MEN8",
+      "items": [
+        "sha256:26acb11d75b3aed13f615dfb2792367dcda0ab678610321706e8daf03ded1443"
+      ],
+      "reason": "Reviewed the retired fixture file's deletion with the paseo-0-16 directory move; no onboarding card exists for this distribution file and the move carries no invariant.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/acp-agent.js"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/acp-agent.js"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-MCZX1S",
+      "items": [
+        "sha256:97b77692ada2cc999b367a23d3eae587cba5b797b77b1224311089c7f0caf59e"
+      ],
+      "reason": "The fixture file left the tree when the fixture directory moved to paseo-0-17; the deleted copy carries no invariant.",
+      "subject": "hunk:sha256:97b77692ada2cc999b367a23d3eae587cba5b797b77b1224311089c7f0caf59e"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-MR8DE7",
+      "items": [
+        "sha256:a2fb4441a078bf795e391338cc1f9c9f061b41897d82125869ebcc47e2cceb33"
+      ],
+      "reason": "Moved the hook-name and event-history attribution to 0.17.4 in the hot-path summary.",
+      "sources": [
+        {
+          "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+        },
+        {
+          "blob": "d05d5e14a6e1065807310c6d069a86aac5e0eb8d",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/pick.ts"
+        },
+        {
+          "blob": "39d02729309e8ab8ecbe092e9bb7b4497870aa63",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/selection.ts"
+        },
+        {
+          "blob": "21644a5a6092b4b6937a8a8152153623c77534a3",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/index.client.tsx"
+        },
+        {
+          "blob": "af6e39517eef2df0d9a106ba3d763fa0338d755e",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/package.json"
+        },
+        {
+          "blob": "ce8700ed5679c364ec295eebdfaeda84682c1c97",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/acp_providers.test.ts"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/protocol/dist/provider-manifest.js"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/create-agent-mode.js"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/provider-registry.js"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/acp-agent.js"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/claude/agent.js"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/codex-app-server-agent.js"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/copilot-acp-agent.js"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/cursor-acp-agent.js"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/generic-acp-agent.js"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/kimi-acp-agent.js"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/kiro-acp-agent.js"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/mock-load-test-agent.js"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/mock-slow-provider.js"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/omp/agent.js"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/opencode/runtime-client.js"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/pi/agent.js"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/trae-acp-agent.js"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/plugins/plugin-process.js"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/package.json"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/README.md"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/fixture.json"
+        },
+        {
+          "blob": "905074fc6e222aab3530595b2780978366a3a177",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/protocol/dist/provider-manifest.js"
+        },
+        {
+          "blob": "32243414be299b396282545971cd766232c8b138",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/create-agent-mode.js"
+        },
+        {
+          "blob": "3d4a041a0bd3ecb2619d1abf659af9de7ff04b9a",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/provider-registry.js"
+        },
+        {
+          "blob": "9a8be2d7a128c8ec0502d5bbc7f1415844c4f258",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/acp-agent.js"
+        },
+        {
+          "blob": "8865b4864ff6e16fb941b07fb4350965f7a5a069",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/claude/agent.js"
+        },
+        {
+          "blob": "161489b35d1bb54f4231ec1e266779899f33d4f6",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/codex-app-server-agent.js"
+        },
+        {
+          "blob": "2a258a7e8e681b0d208b7974b7bbb05ebe628c0f",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/copilot-acp-agent.js"
+        },
+        {
+          "blob": "98ee8b3b1856bfa58b3e74bed9a1b193cfebe989",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/cursor-acp-agent.js"
+        },
+        {
+          "blob": "ec7c423c3dff204dd87c03e30b022537dafbcd01",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/generic-acp-agent.js"
+        },
+        {
+          "blob": "bdf8d4eeef787735372ed572e6d6f21f1b7ec7b8",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/kimi-acp-agent.js"
+        },
+        {
+          "blob": "febcde2bed963dd66b92dc628ebda3ad86043cdf",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/kiro-acp-agent.js"
+        },
+        {
+          "blob": "54178e7cecfd6ac659f6d4c325be83b331d29394",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/mock-load-test-agent.js"
+        },
+        {
+          "blob": "a701a4306e3884f826611b80c657bdad6dd0f1f8",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/mock-slow-provider.js"
+        },
+        {
+          "blob": "93da85479d6c277a1373d8bfaf1f0fe33e025eba",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/omp/agent.js"
+        },
+        {
+          "blob": "686f7f9bd3434c09070b47e7cbcd020338b3b6c9",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/opencode/runtime-client.js"
+        },
+        {
+          "blob": "89fbb91b072c25b04331e67d1fed85725f12f908",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/pi/agent.js"
+        },
+        {
+          "blob": "14e9ca8323f056c7d38be99e2bf1772444490090",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/trae-acp-agent.js"
+        },
+        {
+          "blob": "dab215310a1f00cb4aa0b9bfbd95d901f2327232",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/plugins/plugin-process.js"
+        },
+        {
+          "blob": "99b228d1a32fed3bc90f9127e098238431708fc3",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/package.json"
+        },
+        {
+          "blob": "59c440bfaccb82ea107daddf16dec94f8e75c39f",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/README.md"
+        },
+        {
+          "blob": "11e80239eb5dfa9eb8327c113b70f2bb5b54b5d0",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/fixture.json"
+        },
+        {
+          "blob": "812009dd3edbb5b85a98582d22151a9e7cab4af5",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/renew-paseo-fixture.mjs"
+        },
+        {
+          "blob": "a36ea8bd5b93d00dbca3c2ba06b48f5678c0c0a0",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/host_activity.ts"
+        },
+        {
+          "blob": "77c788e5189f8ff5004b1a7fdbc900cfb46c2ab2",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_events.test.ts"
+        },
+        {
+          "blob": "1420118cd9de70f669bd10d76b543873c2a854cc",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_events.ts"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/overview"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-MXVDG9",
+      "items": [
+        "sha256:76a66210a7826f15efec2e714d4fbe6b75f0ef7613714e13a0e1bae9b1ba3cc5"
+      ],
+      "reason": "Audited docs/install/cursor.md at the 97dcb8f7 candidate: its install steps read the host contract without naming a version and remain accurate at the 0.17.4 pin.",
+      "revision": 16,
+      "subject": "DPD-21GMJ5"
+    },
+    {
+      "covers": [],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-N61Z7Y",
+      "items": [],
+      "reason": "Moved the applicability and conditions from the 0.16.2 to the 0.17.4 pin after the hook type and runtime compatibility payload were re-read in that release; the statement is unchanged. Evidence (DEP-R18@v1 §3 — ended-turn timeline read on 0.17.4): 0.17.4 `dist/server/lifecycle.d.ts:111-122` types `agent.turn.after` without timeline history; `dist/server/server/plugins/runtime.js:1330-1332` adds `timeline: []`, applied at :442; the plugin suite on freeze tree 97dcb8f7853face7b118dbe157c935b149d41e2f passed the refetch cases.",
+      "revision": 3,
+      "subject": "INV-HERZ7X"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-NP4HY3",
+      "items": [
+        "sha256:0d621ab2d73e5cf9bf75521ee05bbc614ad71cd838feb4f5453c592da4c9094c"
+      ],
+      "reason": "The fixture file is a verbatim copy added under the paseo-0-17 fixture directory; INV-5JH1KE's row governs the fixture manifest and the copied file carries no invariant.",
+      "subject": "hunk:sha256:0d621ab2d73e5cf9bf75521ee05bbc614ad71cd838feb4f5453c592da4c9094c"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a06f44bc580f7e2fdc333a837ad2a0b484b0cad6",
+            "content": "sha256:a0b752f1eb7712371d7530a440179fbf636ed00b86a46f91830f49bf04e21801",
+            "locator": {
+              "end": 87,
+              "kind": "line_range",
+              "start": 71
+            },
+            "path": "mcp/tests/test_role_document_chats.py"
+          },
+          "before": {
+            "blob": "a06f44bc580f7e2fdc333a837ad2a0b484b0cad6",
+            "content": "sha256:a0b752f1eb7712371d7530a440179fbf636ed00b86a46f91830f49bf04e21801",
+            "locator": {
+              "end": 87,
+              "kind": "line_range",
+              "start": 71
+            },
+            "path": "mcp/tests/test_role_document_chats.py"
+          },
+          "id": "PRF-TEWFNK"
+        },
+        {
+          "after": {
+            "blob": "32d59b32e5031db42d9c344b50e6e9f92d437112",
+            "content": "sha256:4d9fd6a26ccb9c18387a0c27d1fdad4e1304cef9d4b457ac0850c602ba15297d",
+            "locator": {
+              "end": 355,
+              "kind": "line_range",
+              "start": 328
+            },
+            "path": "dashboard/src/cockpit/PaseoChatFrame.tsx"
+          },
+          "before": {
+            "blob": "32d59b32e5031db42d9c344b50e6e9f92d437112",
+            "content": "sha256:4d9fd6a26ccb9c18387a0c27d1fdad4e1304cef9d4b457ac0850c602ba15297d",
+            "locator": {
+              "end": 355,
+              "kind": "line_range",
+              "start": 328
+            },
+            "path": "dashboard/src/cockpit/PaseoChatFrame.tsx"
+          },
+          "id": "RLZ-6CV9KK"
+        },
+        {
+          "after": {
+            "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+            "content": "sha256:4f77140cc20b3dd4c9c21e4dcb238b882a64444cdc65554ef44ab8b5aaa9b519",
+            "locator": {
+              "end": 693,
+              "kind": "line_range",
+              "start": 156
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "before": {
+            "blob": "a177f6756918a653e0e66dfba2167a2c620413fb",
+            "content": "sha256:8fa5b718d16a2d4f463e5e214d0aa190ca84ddde8c7255c5bd073237f9da8967",
+            "locator": {
+              "end": 693,
+              "kind": "line_range",
+              "start": 156
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "id": "RLZ-C3ZC91"
+        },
+        {
+          "after": {
+            "blob": "549cf610137c56828d056d1a3b11a3818c82bbd1",
+            "content": "sha256:2e4fdf6cab2e30868a5e04b8c7ceaea35cdbc8d4291a07e6e56500d758783f52",
+            "locator": {
+              "end": 136,
+              "kind": "line_range",
+              "start": 66
+            },
+            "path": "dashboard/src/cockpit/document-chat/state.ts"
+          },
+          "before": {
+            "blob": "549cf610137c56828d056d1a3b11a3818c82bbd1",
+            "content": "sha256:2e4fdf6cab2e30868a5e04b8c7ceaea35cdbc8d4291a07e6e56500d758783f52",
+            "locator": {
+              "end": 136,
+              "kind": "line_range",
+              "start": 66
+            },
+            "path": "dashboard/src/cockpit/document-chat/state.ts"
+          },
+          "id": "RLZ-G8BE9E"
+        },
+        {
+          "after": {
+            "blob": "ea1b923bbbb4b420f986af77d41e35d3fdcd693f",
+            "content": "sha256:ab2288547637cff7c16f06c50ad98766ce6071dc8a2491bc8b9274266ed1644a",
+            "locator": {
+              "end": 116,
+              "kind": "line_range",
+              "start": 111
+            },
+            "path": "dashboard/src/cockpit/document-chat/model.ts"
+          },
+          "before": {
+            "blob": "ea1b923bbbb4b420f986af77d41e35d3fdcd693f",
+            "content": "sha256:ab2288547637cff7c16f06c50ad98766ce6071dc8a2491bc8b9274266ed1644a",
+            "locator": {
+              "end": 116,
+              "kind": "line_range",
+              "start": 111
+            },
+            "path": "dashboard/src/cockpit/document-chat/model.ts"
+          },
+          "id": "RLZ-S0YF0Z"
+        },
+        {
+          "after": {
+            "blob": "55ea11293361efe0b37290de4d45b1a3eec2f96c",
+            "content": "sha256:ae5e746af75b07db65505759576cc180729daaa43ac3488b206c28a09720ccf4",
+            "locator": {
+              "end": 648,
+              "kind": "line_range",
+              "start": 84
+            },
+            "path": "dashboard/src/cockpit/paseoFrameControl.ts"
+          },
+          "before": {
+            "blob": "55ea11293361efe0b37290de4d45b1a3eec2f96c",
+            "content": "sha256:ae5e746af75b07db65505759576cc180729daaa43ac3488b206c28a09720ccf4",
+            "locator": {
+              "end": 648,
+              "kind": "line_range",
+              "start": 84
+            },
+            "path": "dashboard/src/cockpit/paseoFrameControl.ts"
+          },
+          "id": "RLZ-SFPH0W"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-P3DP1A",
+      "items": [
+        "sha256:cad5974d7fa055d6bf6d48339c95f1a74b289daa19957d62e9d4f3aff342dd40"
+      ],
+      "reason": "Re-anchored the realization and proof entries this change reached at candidate 97dcb8f7; the comment-only version and fixture attributions moved and the invariant's statement, applicability and conditions still hold verbatim.",
+      "revision": 2,
+      "subject": "INV-7D9QDG"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-P8S3YE",
+      "items": [
+        "sha256:f84c5cf4d7e13ad9f4f145b353bb2cb078c0bb27757990a246a3be95efebeed6"
+      ],
+      "reason": "Reviewed the added fixture file as a verbatim copy under the paseo-0-17 directory; no onboarding card exists for this distribution file and the copy carries no invariant.",
+      "sources": [
+        {
+          "blob": "9a8be2d7a128c8ec0502d5bbc7f1415844c4f258",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/acp-agent.js"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/acp-agent.js"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-PEXZDY",
+      "items": [
+        "sha256:de1f7b0a8eeda097fca39c3340db3489e411c50b8b09a5f72c85a0790e83ec90"
+      ],
+      "reason": "Reviewed the retired fixture file's deletion with the paseo-0-16 directory move; no onboarding card exists for this distribution file and the move carries no invariant.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/pi/agent.js"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/pi/agent.js"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-PJK3GH",
+      "items": [
+        "sha256:717398d6f54236c713e66b8017bebbd3c87eec591b669c22fb30d1157d6779f0"
+      ],
+      "reason": "The fixture file is a verbatim copy added under the paseo-0-17 fixture directory; INV-5JH1KE's row governs the fixture manifest and the copied file carries no invariant.",
+      "subject": "hunk:sha256:717398d6f54236c713e66b8017bebbd3c87eec591b669c22fb30d1157d6779f0"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-PMMZT4",
+      "items": [
+        "sha256:787e9a3cb7165487e08458b24e8f2a65161518530297bffa143de2eecb5d87af"
+      ],
+      "reason": "The fixture file is a verbatim copy added under the paseo-0-17 fixture directory; INV-5JH1KE's row governs the fixture manifest and the copied file carries no invariant.",
+      "subject": "hunk:sha256:787e9a3cb7165487e08458b24e8f2a65161518530297bffa143de2eecb5d87af"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-Q0BFX4",
+      "items": [
+        "sha256:e909c297d0696fe0f3337ac7ebe1a8659b37722d5388504d5d3e4b14458183ac"
+      ],
+      "reason": "The fixture file is a verbatim copy added under the paseo-0-17 fixture directory; INV-5JH1KE's row governs the fixture manifest and the copied file carries no invariant.",
+      "subject": "hunk:sha256:e909c297d0696fe0f3337ac7ebe1a8659b37722d5388504d5d3e4b14458183ac"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-Q78844",
+      "items": [
+        "sha256:1f2d96934ae9448677ec945fac0ba2bbc888ec6a4f5f477aa5589227ac982c4a"
+      ],
+      "reason": "Audited docs/install/pi.md at the 97dcb8f7 candidate: its Pi seat guidance remains accurate; the pin move and the exclusion comment's 0.17.4 attribution change no documented Pi behavior.",
+      "revision": 13,
+      "subject": "DPD-2B7PTY"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-QFBY3V",
+      "items": [
+        "sha256:f23bc77a9ccd9da27302b88a119f17b1ac496cf36e669e4f3091a20f4e89f59a"
+      ],
+      "reason": "The fixture file is a verbatim copy added under the paseo-0-17 fixture directory; INV-5JH1KE's row governs the fixture manifest and the copied file carries no invariant.",
+      "subject": "hunk:sha256:f23bc77a9ccd9da27302b88a119f17b1ac496cf36e669e4f3091a20f4e89f59a"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-QGZHKR",
+      "items": [
+        "sha256:a9a6e487ec9532a5befa9de3e6997e19912500438d813b92b14ce2a48b7f7b80"
+      ],
+      "reason": "Reviewed the retired fixture file's deletion with the paseo-0-16 directory move; no onboarding card exists for this distribution file and the move carries no invariant.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/claude/agent.js"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/claude/agent.js"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-QKXEQY",
+      "items": [
+        "sha256:af3262801d2a7461af004dff9073bcba890e643746569aba17c8cf325ebbc76c"
+      ],
+      "reason": "Reviewed the retired fixture file's deletion with the paseo-0-16 directory move; no onboarding card exists for this distribution file and the move carries no invariant.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/omp/agent.js"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/omp/agent.js"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-QS7FHW",
+      "items": [
+        "sha256:05de5df1501ce97b712c0ef3c6771ec98dd1d17c98f344c37ce5229deaa59c56"
+      ],
+      "reason": "Audited SECURITY.md at the 97dcb8f7 candidate: its Paseo reporting and install statements name no version and remain accurate with the regenerated 0.17.4 lock.",
+      "revision": 25,
+      "subject": "DPD-8PE0G9"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "56eb4863865f9b694682ab27871ae273a45b3423",
+            "content": "sha256:5bde734d0afbf3bc2b78f18da2ae2a2f3b03ed8ab99fb66a40bd5bc276e99cdf",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test_paseo_usage_reports.py"
+          },
+          "before": {
+            "blob": "2183eb643d529969a2fe786cd22a8f3710afc2a9",
+            "content": "sha256:b86df8314c059bed55e7159474fe54467b812b7285e25a81026abf661ebfeedf",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test_paseo_usage_reports.py"
+          },
+          "id": "RLZ-Q4595S"
+        },
+        {
+          "after": {
+            "blob": "1c7b85f6ba29bd9a36d5d1a80af4a761dad25914",
+            "content": "sha256:c7508a2cbaf37eb0de08f5d5e63f476220d648e2fa2813809bd450ba9bd25ab7",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/serving/paseo/provider_limits.py"
+          },
+          "before": {
+            "blob": "cf74085736b5b1ae32e4ec29dfc5df74dcbd9719",
+            "content": "sha256:f338947b1469d95f45840c719e08ba7038526fb8cf78e609920c9d184730ba2d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/serving/paseo/provider_limits.py"
+          },
+          "id": "RLZ-XATWX1"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-RAY1SY",
+      "items": [
+        "sha256:c010b5e3cd73bedeb4f5adb2672e82fcc54a93905247f048381566ea5f8647b7"
+      ],
+      "reason": "Re-anchored the realization and proof entries this change reached at candidate 97dcb8f7; the comment-only version and fixture attributions moved and the invariant's statement, applicability and conditions still hold verbatim.",
+      "revision": 4,
+      "subject": "INV-4T6KSE"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-RP0ED2",
+      "items": [
+        "sha256:2b9799d2b59f5886b6115f27d2170422834d401f4d4b7667543b991a816d1ed6",
+        "sha256:3f40462ddccf3cb0a58ac8563b862f93c268aee17fcc6519598be2f33e7072a8"
+      ],
+      "reason": "Reviewed the card at candidate 97dcb8f7; the source change is a comment-only version or fixture attribution, and the documented contract stands unchanged.",
+      "sources": [
+        {
+          "blob": "72321376a0ee02aa4c24d7e582b5ff25e2ffe3b1",
+          "path": "mcp/tests/test_dependency_refresh_automation.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_dependency_refresh_automation.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-RQW48H",
+      "items": [
+        "sha256:3d8b6c04e4920591a9ad225c239f1f34fb7251decc75f014a710d66f56cebb48"
+      ],
+      "reason": "Reviewed the retired fixture file's deletion with the paseo-0-16 directory move; no onboarding card exists for this distribution file and the move carries no invariant.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/generic-acp-agent.js"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/generic-acp-agent.js"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-RS8E3Y",
+      "items": [
+        "sha256:fdb8f09de30641e931dbcc8457e43d51ff6fcfda18762fa5f2875a8838ecb0d8"
+      ],
+      "reason": "Reviewed the retired fixture file's deletion with the paseo-0-16 directory move; no onboarding card exists for this distribution file and the move carries no invariant.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/mock-slow-provider.js"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/mock-slow-provider.js"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-RXHK19",
+      "items": [
+        "sha256:23a87962e31d3367e433bed94a29ee8a1f52ca824ebe566e38ded33ddc1ad93c"
+      ],
+      "reason": "The hunk moves the docstring's pinned host attribution from 0.16.2 to 0.17.4; it states no new behavior and carries no invariant.",
+      "subject": "hunk:sha256:23a87962e31d3367e433bed94a29ee8a1f52ca824ebe566e38ded33ddc1ad93c"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-S4PVPA",
+      "items": [
+        "sha256:d5271086d0cbdf3dda44227525ddc47004f2cee337b519881d34347de4b01bf0"
+      ],
+      "reason": "Reviewed the added fixture file as a verbatim copy under the paseo-0-17 directory; no onboarding card exists for this distribution file and the copy carries no invariant.",
+      "sources": [
+        {
+          "blob": "ec7c423c3dff204dd87c03e30b022537dafbcd01",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/generic-acp-agent.js"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/generic-acp-agent.js"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-S5JFG1",
+      "items": [
+        "sha256:24b6a201dbb149ee6ee27447f99fcfafddd78cf54a9fcea1741fc1a920faeb2f"
+      ],
+      "reason": "The fixture file left the tree when the fixture directory moved to paseo-0-17; the deleted copy carries no invariant.",
+      "subject": "hunk:sha256:24b6a201dbb149ee6ee27447f99fcfafddd78cf54a9fcea1741fc1a920faeb2f"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-SGHEJB",
+      "items": [
+        "sha256:fffbed52a5f6eb6b292a8408fd885a950e93acd9339166fee41368729d8160e0"
+      ],
+      "reason": "Updated the host dependency evidence line to 0.17.4.",
+      "sources": [
+        {
+          "blob": "7a91953657a4fa3a4e2496b99a253018dcc4ae10",
+          "path": "mcp/src/agents_remember/package_data/paseo_host/package.json"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_host/package.json"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-SGPHQK",
+      "items": [
+        "sha256:b0ca6d6535c32cad7be12374a9b0738232e02f830921271744ecc7e0dfc433c9"
+      ],
+      "reason": "The fixture file is a verbatim copy added under the paseo-0-17 fixture directory; INV-5JH1KE's row governs the fixture manifest and the copied file carries no invariant.",
+      "subject": "hunk:sha256:b0ca6d6535c32cad7be12374a9b0738232e02f830921271744ecc7e0dfc433c9"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-SHRCWN",
+      "items": [
+        "sha256:0d621ab2d73e5cf9bf75521ee05bbc614ad71cd838feb4f5453c592da4c9094c"
+      ],
+      "reason": "Reviewed the added fixture file as a verbatim copy under the paseo-0-17 directory; no onboarding card exists for this distribution file and the copy carries no invariant.",
+      "sources": [
+        {
+          "blob": "a701a4306e3884f826611b80c657bdad6dd0f1f8",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/mock-slow-provider.js"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/mock-slow-provider.js"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-SKSNCB",
+      "items": [
+        "sha256:717398d6f54236c713e66b8017bebbd3c87eec591b669c22fb30d1157d6779f0",
+        "sha256:ae3518a352ecbdc925bbfee0896a92994f6c5ff3acd8ce70a5a80b94af3d9938"
+      ],
+      "reason": "Created the card for the recorded server package manifest inside the 0.17.4 fixture.",
+      "sources": [
+        {
+          "blob": "99b228d1a32fed3bc90f9127e098238431708fc3",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/package.json"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/package.json"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-SM8P85",
+      "items": [
+        "sha256:33b66e20c55e1ccfdadf7357eee5532cf0c30cbb4e03cda71a7e5a49f89aab3a"
+      ],
+      "reason": "The fixture file is a verbatim copy added under the paseo-0-17 fixture directory; INV-5JH1KE's row governs the fixture manifest and the copied file carries no invariant.",
+      "subject": "hunk:sha256:33b66e20c55e1ccfdadf7357eee5532cf0c30cbb4e03cda71a7e5a49f89aab3a"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-SYV2H8",
+      "items": [
+        "sha256:dabe9d392109e7a68b9db05993883139ef40ff1b6c7c72e195134aa19a58eae8"
+      ],
+      "reason": "The fixture file is a verbatim copy added under the paseo-0-17 fixture directory; INV-5JH1KE's row governs the fixture manifest and the copied file carries no invariant.",
+      "subject": "hunk:sha256:dabe9d392109e7a68b9db05993883139ef40ff1b6c7c72e195134aa19a58eae8"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-T0V5P2",
+      "items": [
+        "sha256:49c198a9428bb7d43a922bc7dcce571baaac8f2dc66f879e1d637f25715d0a8e",
+        "sha256:877791006527fe7ea81e292d85b4b7b7bb3395f616aaac5e0512d5417782857e"
+      ],
+      "reason": "The fixture directory moved to paseo-0-17, which now carries its own card; the old card is retired with its source.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/README.md"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/README.md"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-T7QA45",
+      "items": [
+        "sha256:47bb04e81625e5f9f12cdc15e26a8d2da52f930f13d713aedff037b6cd5c03c0"
+      ],
+      "reason": "Reviewed the card at candidate 97dcb8f7; the source change is a comment-only version or fixture attribution, and the documented contract stands unchanged.",
+      "sources": [
+        {
+          "blob": "3137b45ad950970f60b2495a6323a868f24e55f1",
+          "path": "mcp/src/agents_remember/serving/paseo/paseo_process_record.py"
+        },
+        {
+          "blob": "1c7b85f6ba29bd9a36d5d1a80af4a761dad25914",
+          "path": "mcp/src/agents_remember/serving/paseo/provider_limits.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/serving/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-T8A1X3",
+      "items": [
+        "sha256:f84c5cf4d7e13ad9f4f145b353bb2cb078c0bb27757990a246a3be95efebeed6"
+      ],
+      "reason": "The fixture file is a verbatim copy added under the paseo-0-17 fixture directory; INV-5JH1KE's row governs the fixture manifest and the copied file carries no invariant.",
+      "subject": "hunk:sha256:f84c5cf4d7e13ad9f4f145b353bb2cb078c0bb27757990a246a3be95efebeed6"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-TA9SA4",
+      "items": [
+        "sha256:c8c02a47a505f8bb437b4c65ae9d8e92be003bafeaa2afe185a69f35350388d6"
+      ],
+      "reason": "Reviewed the added fixture file as a verbatim copy under the paseo-0-17 directory; no onboarding card exists for this distribution file and the copy carries no invariant.",
+      "sources": [
+        {
+          "blob": "2a258a7e8e681b0d208b7974b7bbb05ebe628c0f",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/copilot-acp-agent.js"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/copilot-acp-agent.js"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-TAKWN2",
+      "items": [
+        "sha256:147669ecbe486e79e9a2941a29f02026430387f0234dd5a8b61aa8f7a8a32cf0"
+      ],
+      "reason": "The fixture file left the tree when the fixture directory moved to paseo-0-17; the deleted copy carries no invariant.",
+      "subject": "hunk:sha256:147669ecbe486e79e9a2941a29f02026430387f0234dd5a8b61aa8f7a8a32cf0"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-TG0ZW9",
+      "items": [
+        "sha256:b0ca6d6535c32cad7be12374a9b0738232e02f830921271744ecc7e0dfc433c9"
+      ],
+      "reason": "Reviewed the added fixture file as a verbatim copy under the paseo-0-17 directory; no onboarding card exists for this distribution file and the copy carries no invariant.",
+      "sources": [
+        {
+          "blob": "febcde2bed963dd66b92dc628ebda3ad86043cdf",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/kiro-acp-agent.js"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/kiro-acp-agent.js"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-TM84RZ",
+      "items": [
+        "sha256:dabe9d392109e7a68b9db05993883139ef40ff1b6c7c72e195134aa19a58eae8"
+      ],
+      "reason": "Reviewed the added fixture file as a verbatim copy under the paseo-0-17 directory; no onboarding card exists for this distribution file and the copy carries no invariant.",
+      "sources": [
+        {
+          "blob": "93da85479d6c277a1373d8bfaf1f0fe33e025eba",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/omp/agent.js"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/omp/agent.js"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a36ea8bd5b93d00dbca3c2ba06b48f5678c0c0a0",
+            "content": "sha256:57402bb66f8c831581dc1b25bb978feddccc38446a9b137457a116518ac39b8f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/host_activity.ts"
+          },
+          "before": {
+            "blob": "534586931977668702d528b74d51d09f2a58a834",
+            "content": "sha256:6e74e0e7c715b6e79fa189d5fa114b75c8577df86f8420f481ae5bd13b7213a3",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/host_activity.ts"
+          },
+          "id": "RLZ-CE6HQ3"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-TTXJ58",
+      "items": [
+        "sha256:ec158d3e21268a0394201816b34105617987ff385f8fd9f94b4c2ea397db362b"
+      ],
+      "reason": "Re-anchored the realization and proof entries this change reached at candidate 97dcb8f7; the comment-only version and fixture attributions moved and the invariant's statement, applicability and conditions still hold verbatim.",
+      "revision": 2,
+      "subject": "INV-2ANNY5"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "8de36ffc09afbdb02e4e434e63bf0d2e80d04775",
+            "content": "sha256:1d8f1612536f2c981def3db9a07d85df53be408180c40099d35b1d444a184554",
+            "locator": {
+              "end": 8,
+              "kind": "line_range",
+              "start": 8
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_host/package-lock.json"
+          },
+          "before": {
+            "blob": "35f29aba0e4b605f09b297b0774caa5bc705842e",
+            "content": "sha256:f8996e1694fbf75c575bba1c0448857adf460f6af25890fd4014d65126b2cd68",
+            "locator": {
+              "end": 8,
+              "kind": "line_range",
+              "start": 8
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_host/package-lock.json"
+          },
+          "id": "RLZ-1JV04N"
+        },
+        {
+          "after": {
+            "blob": "af6e39517eef2df0d9a106ba3d763fa0338d755e",
+            "content": "sha256:b1b3b965c8d2db76051645ed198551e0f50535fb16d52f800d8971506d58f5bb",
+            "locator": {
+              "end": 18,
+              "kind": "line_range",
+              "start": 18
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/package.json"
+          },
+          "before": {
+            "blob": "58b2160c620973e54ba8c5c1612367c9c25f00db",
+            "content": "sha256:c061a2f2d93a5a80e2a4c5789449140d5d684a437545097a4631fa4e6a82833d",
+            "locator": {
+              "end": 18,
+              "kind": "line_range",
+              "start": 18
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/package.json"
+          },
+          "id": "RLZ-2KGG45"
+        },
+        {
+          "after": {
+            "blob": "8de36ffc09afbdb02e4e434e63bf0d2e80d04775",
+            "content": "sha256:3af3cf64b16b1ec507e410611bbd38c3a26f0e07d4a9729ab097312f85d7f499",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_host/package-lock.json"
+          },
+          "before": {
+            "blob": "35f29aba0e4b605f09b297b0774caa5bc705842e",
+            "content": "sha256:23ca154978397fbb5888adcec45a43d0c47928478d2c09189b6e00203ef447f8",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_host/package-lock.json"
+          },
+          "id": "RLZ-32A7HZ"
+        },
+        {
+          "after": {
+            "blob": "b5381c76651c0f3ddc0c832efe989322e58f02dc",
+            "content": "sha256:755e9f32a5c10ad035e48ecdab3fa55eaa6cd78001cbd087119dbeb6b05dba99",
+            "locator": {
+              "end": 3,
+              "kind": "line_range",
+              "start": 3
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_host/contract.json"
+          },
+          "before": {
+            "blob": "d564766a2112b76c74a5277a83fdcec6409845b1",
+            "content": "sha256:57c6957246b97dbc1ab522e6c7781e9237576da37b50f264b2ae75700f632c08",
+            "locator": {
+              "end": 3,
+              "kind": "line_range",
+              "start": 3
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_host/contract.json"
+          },
+          "id": "RLZ-BJF204"
+        },
+        {
+          "after": {
+            "blob": "7a91953657a4fa3a4e2496b99a253018dcc4ae10",
+            "content": "sha256:9084de4e6a3ea515056f28e7a9e27b5f84e428c23b32f4d8c112efb0475edbda",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_host/package.json"
+          },
+          "before": {
+            "blob": "83a6eb8464ac8bd4bfd7289c664547428826fc76",
+            "content": "sha256:4c5bd379cc3bbe33fe92718038976a8b527bf4b8081838cc3f12d57ed0e0a8b3",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_host/package.json"
+          },
+          "id": "RLZ-RFH53Y"
+        },
+        {
+          "after": {
+            "blob": "b5381c76651c0f3ddc0c832efe989322e58f02dc",
+            "content": "sha256:7a6c847d409c346cf0322ab4df4a87650b8f94646f8bf5b579c9c0d44a5765fc",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_host/contract.json"
+          },
+          "before": {
+            "blob": "d564766a2112b76c74a5277a83fdcec6409845b1",
+            "content": "sha256:19f9e0eb406454cd2a2cd23b6a33c012b6ca0b9395305efeb2e0e5d4f1103304",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_host/contract.json"
+          },
+          "id": "RLZ-SW9NTN"
+        },
+        {
+          "after": {
+            "blob": "7a91953657a4fa3a4e2496b99a253018dcc4ae10",
+            "content": "sha256:38a93af2078cb6eaf8fa7d8faf6028370200d636d735eb150a16f72c75235ce3",
+            "locator": {
+              "end": 3,
+              "kind": "line_range",
+              "start": 3
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_host/package.json"
+          },
+          "before": {
+            "blob": "83a6eb8464ac8bd4bfd7289c664547428826fc76",
+            "content": "sha256:25497a31fb56c1024372b21786d1c8c22472da03f320046e67f89bb1ed7162a7",
+            "locator": {
+              "end": 3,
+              "kind": "line_range",
+              "start": 3
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_host/package.json"
+          },
+          "id": "RLZ-ZGMB8Z"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-V0RT47",
+      "items": [
+        "sha256:54db87e71a7a3004153fe6dad97b1c6a9c1a1d4aa32be9bb830a048bfd5d022d"
+      ],
+      "reason": "Revised the statement, applicability and conditions from the 0.16.2 pin to 0.17.4 while the host manifest, complete lock, plugin SDK pin and >=0.15.0 minimum stay unchanged; re-anchored the seven realizations at the candidate. Evidence (DEP-R18@v1 §1 — Paseo host pin 0.17.4): Freeze tree 97dcb8f7853face7b118dbe157c935b149d41e2f; `python3 scripts/check-host-contract.py` printed `host contract, plugin SDK and whole npm lock agree` (exit 0); `npm ci` on the regenerated lock resolved @getpaseo/cli 0.17.4; the plugin suite passed 306 tests (305 pass, 1 skip) on that tree.",
+      "revision": 5,
+      "subject": "INV-JS6GJ7"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "9b7ddb0eb7faaeab33c88812d585d8c4afe8a317",
+            "content": "sha256:e5c762d5346dce2a32bc38a6c0254ed91cb8f4b8c57c4ae0eb54bfa8997ea41c",
+            "locator": {
+              "kind": "symbol",
+              "name": "launch_server_exclusion"
+            },
+            "path": "mcp/src/agents_remember/application/agent_binding.py"
+          },
+          "before": {
+            "blob": "5598442d7754f520edb9f950f12afd0bd77e86c2",
+            "content": "sha256:0b74b509c2dc1379a2665072be73152337d1106a3bc63c2f1cba57a2d4c580bd",
+            "locator": {
+              "kind": "symbol",
+              "name": "launch_server_exclusion"
+            },
+            "path": "mcp/src/agents_remember/application/agent_binding.py"
+          },
+          "id": "RLZ-81H4FV"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-V4HGV2",
+      "items": [
+        "sha256:1c30e00b60e8bf75fefeae16b98c500479259be7c61e79e682d039fbf138da51"
+      ],
+      "reason": "Re-anchored the realization and proof entries this change reached at candidate 97dcb8f7; the comment-only version and fixture attributions moved and the invariant's statement, applicability and conditions still hold verbatim.",
+      "revision": 1,
+      "subject": "INV-EMEW6K"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-VK0B9Y",
+      "items": [
+        "sha256:33b66e20c55e1ccfdadf7357eee5532cf0c30cbb4e03cda71a7e5a49f89aab3a"
+      ],
+      "reason": "Reviewed the added fixture file as a verbatim copy under the paseo-0-17 directory; no onboarding card exists for this distribution file and the copy carries no invariant.",
+      "sources": [
+        {
+          "blob": "bdf8d4eeef787735372ed572e6d6f21f1b7ec7b8",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/kimi-acp-agent.js"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/kimi-acp-agent.js"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-VVHD8C",
+      "items": [
+        "sha256:c5a447fb498312bc1de9051da1da6469b494f5ab9d24a6648f2a1692ffd487a0"
+      ],
+      "reason": "Updated the lock evidence line to 0.17.4 and re-anchored its root and CLI ranges.",
+      "sources": [
+        {
+          "blob": "8de36ffc09afbdb02e4e434e63bf0d2e80d04775",
+          "path": "mcp/src/agents_remember/package_data/paseo_host/package-lock.json"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_host/package-lock.json"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-WFH6KV",
+      "items": [
+        "sha256:7446d293b625b2b9d2baac8ece02d983eb6e28d63d2463f557849d5fe9a04d28"
+      ],
+      "reason": "Reviewed the retired fixture file's deletion with the paseo-0-16 directory move; no onboarding card exists for this distribution file and the move carries no invariant.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/opencode/runtime-client.js"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/opencode/runtime-client.js"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "39d02729309e8ab8ecbe092e9bb7b4497870aa63",
+            "content": "sha256:e19a2d1ae40f78ba801b1d0f5341bf7edf1d2d3719f876847c4ea14d0216ded6",
+            "locator": {
+              "kind": "symbol",
+              "name": "watchSelectedChats"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/selection.ts"
+          },
+          "before": {
+            "blob": "24e8d0fea6b826394b656b7aa5bce3993d5eabbe",
+            "content": "sha256:e19a2d1ae40f78ba801b1d0f5341bf7edf1d2d3719f876847c4ea14d0216ded6",
+            "locator": {
+              "kind": "symbol",
+              "name": "watchSelectedChats"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/selection.ts"
+          },
+          "id": "RLZ-6G1VXD"
+        },
+        {
+          "after": {
+            "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+            "content": "sha256:4f77140cc20b3dd4c9c21e4dcb238b882a64444cdc65554ef44ab8b5aaa9b519",
+            "locator": {
+              "kind": "symbol",
+              "name": "installBridge"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "before": {
+            "blob": "a177f6756918a653e0e66dfba2167a2c620413fb",
+            "content": "sha256:8fa5b718d16a2d4f463e5e214d0aa190ca84ddde8c7255c5bd073237f9da8967",
+            "locator": {
+              "kind": "symbol",
+              "name": "installBridge"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "id": "RLZ-9G4ASB"
+        },
+        {
+          "after": {
+            "blob": "55ea11293361efe0b37290de4d45b1a3eec2f96c",
+            "content": "sha256:ee4c2bd20126b9f34b0a73bac442ef7394a40c1a138102a0579bf8def9ec28c8",
+            "locator": {
+              "kind": "symbol",
+              "name": "onMessage"
+            },
+            "path": "dashboard/src/cockpit/paseoFrameControl.ts"
+          },
+          "before": {
+            "blob": "55ea11293361efe0b37290de4d45b1a3eec2f96c",
+            "content": "sha256:ee4c2bd20126b9f34b0a73bac442ef7394a40c1a138102a0579bf8def9ec28c8",
+            "locator": {
+              "kind": "symbol",
+              "name": "onMessage"
+            },
+            "path": "dashboard/src/cockpit/paseoFrameControl.ts"
+          },
+          "id": "RLZ-N3QWTS"
+        },
+        {
+          "after": {
+            "blob": "488a64d6f312cfee515a31864870bf15f9877317",
+            "content": "sha256:1a6bdc960720b7b64950acc70396a5a8d02a604419bac4a428394c2091a5b673",
+            "locator": {
+              "kind": "symbol",
+              "name": "restoreStandaloneLook"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/look.ts"
+          },
+          "before": {
+            "blob": "488a64d6f312cfee515a31864870bf15f9877317",
+            "content": "sha256:1a6bdc960720b7b64950acc70396a5a8d02a604419bac4a428394c2091a5b673",
+            "locator": {
+              "kind": "symbol",
+              "name": "restoreStandaloneLook"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/look.ts"
+          },
+          "id": "RLZ-PVXBE8"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-WM3JZJ",
+      "items": [
+        "sha256:61efde2cde07d92d72d59a308b56ad7a4712fbe2cf7d924d3f9e83ae7b2dd15b"
+      ],
+      "reason": "Re-anchored the realization and proof entries this change reached at candidate 97dcb8f7; the comment-only version and fixture attributions moved and the invariant's statement, applicability and conditions still hold verbatim.",
+      "revision": 1,
+      "subject": "INV-STRQX4"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "7e93c02b4fc730723470e74a0c19bb589c8a1074",
+            "content": "sha256:03896d5b90278375f0decef2cd20ee86caaff12f8cefec36aaccfe7627c9c0ac",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "ec010535ecb0cc4f10694a1905a99062f2a9452f",
+            "content": "sha256:c2fa0fd2c9473f1bef0a3b87f4f3a6b715b24f0d63532cb420ef360b63e2f20d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-8RHQED"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-WXHQC6",
+      "items": [
+        "sha256:27ef1321fe9063c7e33ca87deb4fa78ebfa92c5283b2925901050dd2a77a3cbe"
+      ],
+      "reason": "Re-anchored the evidence-catalog realization at candidate 97dcb8f7 after the fixture comment moved; the catalog-identity guarantee is unchanged.",
+      "revision": 3,
+      "subject": "INV-H1BCMX"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-X39CFN",
+      "items": [
+        "sha256:5bd041efc6424822727b83297ca312f8a6ae30b1e0d5cfd768714a4845fdc4ee"
+      ],
+      "reason": "Reviewed the added fixture file as a verbatim copy under the paseo-0-17 directory; no onboarding card exists for this distribution file and the copy carries no invariant.",
+      "sources": [
+        {
+          "blob": "686f7f9bd3434c09070b47e7cbcd020338b3b6c9",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/opencode/runtime-client.js"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/opencode/runtime-client.js"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-X6PYJ8",
+      "items": [
+        "sha256:d6f316d005c75895e94118e0def4c42e58cfafc214ee1bd48bc6ec6304ec16c7"
+      ],
+      "reason": "Reviewed the retired fixture file's deletion with the paseo-0-16 directory move; no onboarding card exists for this distribution file and the move carries no invariant.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/provider-registry.js"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/provider-registry.js"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-XTS5PX",
+      "items": [
+        "sha256:556d35f5a04c0c16651bee1e7745df4822dc9de4be005f3eb407d2a861a8a3f0"
+      ],
+      "reason": "The hunk moves a comment's pinned host attribution to 0.17.4; it states no new behavior and carries no invariant.",
+      "subject": "hunk:sha256:556d35f5a04c0c16651bee1e7745df4822dc9de4be005f3eb407d2a861a8a3f0"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "46499b9433ac408599bfa1d7ca9bef6f2fcc6871",
+            "content": "sha256:4f77140cc20b3dd4c9c21e4dcb238b882a64444cdc65554ef44ab8b5aaa9b519",
+            "locator": {
+              "kind": "symbol",
+              "name": "installBridge"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "before": {
+            "blob": "a177f6756918a653e0e66dfba2167a2c620413fb",
+            "content": "sha256:8fa5b718d16a2d4f463e5e214d0aa190ca84ddde8c7255c5bd073237f9da8967",
+            "locator": {
+              "kind": "symbol",
+              "name": "installBridge"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/bridge.ts"
+          },
+          "id": "RLZ-1P5780"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-YAYRZ1",
+      "items": [
+        "sha256:f5258da40c95eb7a1932462ba7658a995ba9a84fc7f7b7f1274dec630610b8a8"
+      ],
+      "reason": "Re-anchored the realization and proof entries this change reached at candidate 97dcb8f7; the comment-only version and fixture attributions moved and the invariant's statement, applicability and conditions still hold verbatim.",
+      "revision": 1,
+      "subject": "INV-XENPC7"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-YG581K",
+      "items": [
+        "sha256:f12c3c33547ed92058f53affadcb6d307f21d0ad89de4f53768022cb8e6c2363"
+      ],
+      "reason": "The hunk moves the fixture-directory header comment with the fixture rename; INV-5JH1KE's deleted-entry row governs the fixture copy and the hunk carries no new invariant.",
+      "subject": "hunk:sha256:f12c3c33547ed92058f53affadcb6d307f21d0ad89de4f53768022cb8e6c2363"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-YJGYZC",
+      "items": [
+        "sha256:24b6a201dbb149ee6ee27447f99fcfafddd78cf54a9fcea1741fc1a920faeb2f"
+      ],
+      "reason": "Reviewed the retired fixture file's deletion with the paseo-0-16 directory move; no onboarding card exists for this distribution file and the move carries no invariant.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/kimi-acp-agent.js"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/kimi-acp-agent.js"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-YMTXWK",
+      "items": [
+        "sha256:33adcdd911094f4750830db2b9cf7da180407dba03368cf775d1817a34e3d9d6"
+      ],
+      "reason": "Audited docs/install/claude-code.md at the 97dcb8f7 candidate: its Claude seat guidance remains accurate; the exclusion record's 0.17.4 attribution changes no documented Claude behavior.",
+      "revision": 19,
+      "subject": "DPD-3E9E2R"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-YPS38W",
+      "items": [
+        "sha256:de1f7b0a8eeda097fca39c3340db3489e411c50b8b09a5f72c85a0790e83ec90"
+      ],
+      "reason": "The fixture file left the tree when the fixture directory moved to paseo-0-17; the deleted copy carries no invariant.",
+      "subject": "hunk:sha256:de1f7b0a8eeda097fca39c3340db3489e411c50b8b09a5f72c85a0790e83ec90"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-YTZ7BG",
+      "items": [
+        "sha256:fbff36dba614218f7aeea493417233edde1092a919384b3ae8fffa33f714db90"
+      ],
+      "reason": "The fixture file is a verbatim copy added under the paseo-0-17 fixture directory; INV-5JH1KE's row governs the fixture manifest and the copied file carries no invariant.",
+      "subject": "hunk:sha256:fbff36dba614218f7aeea493417233edde1092a919384b3ae8fffa33f714db90"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-Z6F4QK",
+      "items": [
+        "sha256:3a477f3dadbcf3565cd005872ea8ec73256799fca94c9a4eddb6ea5d4f7af08f"
+      ],
+      "reason": "Moved the hook and event-type attribution to 0.17.4, corrected the lifecycle/runtime citations to the 0.17.4 lines and re-anchored the host-state evidence.",
+      "sources": [
+        {
+          "blob": "1420118cd9de70f669bd10d76b543873c2a854cc",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_events.ts"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/turn_events.ts"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ZJPSN4",
+      "items": [
+        "sha256:752d8ed04eef7e979aed480a7f36260861fddcfadca41f19e32fe0b90a39ded2"
+      ],
+      "reason": "The fixture file is a verbatim copy added under the paseo-0-17 fixture directory; INV-5JH1KE's row governs the fixture manifest and the copied file carries no invariant.",
+      "subject": "hunk:sha256:752d8ed04eef7e979aed480a7f36260861fddcfadca41f19e32fe0b90a39ded2"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-ZP3N6V",
+      "items": [
+        "sha256:07922b1ec7481d3cb2bf0debca9d14eb6b0d224e737b1271dd035992e8e3c141"
+      ],
+      "reason": "Reviewed the card at candidate 97dcb8f7; the source change is a comment-only version or fixture attribution, and the documented contract stands unchanged.",
+      "sources": [
+        {
+          "blob": "9b7ddb0eb7faaeab33c88812d585d8c4afe8a317",
+          "path": "mcp/src/agents_remember/application/agent_binding.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/overview"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-ZPBN22",
+      "items": [
+        "sha256:787e9a3cb7165487e08458b24e8f2a65161518530297bffa143de2eecb5d87af"
+      ],
+      "reason": "Reviewed the added fixture file as a verbatim copy under the paseo-0-17 directory; no onboarding card exists for this distribution file and the copy carries no invariant.",
+      "sources": [
+        {
+          "blob": "161489b35d1bb54f4231ec1e266779899f33d4f6",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/codex-app-server-agent.js"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/codex-app-server-agent.js"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-ZV4B90",
+      "items": [
+        "sha256:7fb565a1b49aae5caa3ae5e0709efe54225b5981ce777d84749a0e762d2dab35"
+      ],
+      "reason": "Reviewed the added fixture file as a verbatim copy under the paseo-0-17 directory; no onboarding card exists for this distribution file and the copy carries no invariant.",
+      "sources": [
+        {
+          "blob": "32243414be299b396282545971cd766232c8b138",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/create-agent-mode.js"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/create-agent-mode.js"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:47319a4234c2ee58f360dd224d5bf4604e6bf80fc7f6dc2d44292201bad42d91",
+      "record": "DPD-0K35N0",
+      "revision": 16,
+      "writer": {
+        "at": "2026-11-29T14:18:46+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L19",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "93cb31b9-a78b-5573-a039-7bc33f30774a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:539767e623fae6b33b3aa57fe7d934bb62034c31fd8abbf4e15453cfb9edfd9e",
+      "record": "DPD-21GMJ5",
+      "revision": 16,
+      "writer": {
+        "at": "2026-11-29T14:18:46+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L19",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "93cb31b9-a78b-5573-a039-7bc33f30774a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:6ed9923d0cd95d2bb77b18d497dbb9cc72ddf5259f5d91ec591054c7543a4f37",
+      "record": "DPD-2B7PTY",
+      "revision": 13,
+      "writer": {
+        "at": "2026-11-29T14:18:46+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L19",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "93cb31b9-a78b-5573-a039-7bc33f30774a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:b7911d35ce2d60f22e258973b01c576634f3f9ce4380b69ea8e9b9fc7ccbdc3a",
+      "record": "DPD-3E9E2R",
+      "revision": 19,
+      "writer": {
+        "at": "2026-11-29T14:18:46+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L19",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "93cb31b9-a78b-5573-a039-7bc33f30774a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:a5231edb34d976118f88ee29b2674675d2c698a0343027c348a7ed1a1665233a",
+      "record": "DPD-6528VF",
+      "revision": 16,
+      "writer": {
+        "at": "2026-11-29T14:18:46+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L19",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "93cb31b9-a78b-5573-a039-7bc33f30774a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:9f25509ab31cf4f6e0383f0bc9c5060a0dc1707a55b2d4ea05e91a8184a2c67c",
+      "record": "DPD-8PE0G9",
+      "revision": 25,
+      "writer": {
+        "at": "2026-11-29T14:18:46+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L19",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "93cb31b9-a78b-5573-a039-7bc33f30774a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:cd2b7472321c208ad0ac1fc2123ff25a722cd4aa90152c4bda48e75a1ff5d212",
+      "record": "DPD-GHEXS9",
+      "revision": 21,
+      "writer": {
+        "at": "2026-11-29T14:18:46+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L19",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "93cb31b9-a78b-5573-a039-7bc33f30774a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:170cef1e6924a181f50092c3fc7949b1aaf15a54a7ea17229e7a37857ac572f2",
+      "record": "DPD-GNFCSM",
+      "revision": 12,
+      "writer": {
+        "at": "2026-11-29T14:18:46+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L19",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "93cb31b9-a78b-5573-a039-7bc33f30774a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:be40340ff5168436ef72556a8d2d00ff2a4921040c8400d632e0a0f4e3b3cb10",
+      "record": "DPD-K2QMWQ",
+      "revision": 30,
+      "writer": {
+        "at": "2026-11-29T14:18:46+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L19",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "93cb31b9-a78b-5573-a039-7bc33f30774a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:9e4d8b3318786c3aac0adb62decfc5869a03db5e125a720a732978257d011e77",
+      "record": "DPD-ZMQ523",
+      "revision": 39,
+      "writer": {
+        "at": "2026-11-29T14:18:46+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L19",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "93cb31b9-a78b-5573-a039-7bc33f30774a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:9e7b62b9ed1f1e50a5b23fe06d3778dc70439362bd44d7891fcf4d088171a16e",
+      "record": "INV-HERZ7X",
+      "revision": 3,
+      "writer": {
+        "at": "2026-11-29T14:18:46+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L19",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "93cb31b9-a78b-5573-a039-7bc33f30774a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:3d82d24fb88fafd23bd777a924bf9acebc53675cf9e16ca09ef02e5a2baf574e",
+      "record": "INV-JS6GJ7",
+      "revision": 5,
+      "writer": {
+        "at": "2026-11-29T14:18:46+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L19",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "93cb31b9-a78b-5573-a039-7bc33f30774a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    }
+  ]
+}

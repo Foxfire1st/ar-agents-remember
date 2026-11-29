@@ -5,9 +5,9 @@
     ],
     "justification": "Treating absent event history as an empty turn would lose hand-over evidence and could send a silent-turn wake for work that already handed over."
   },
-  "applicability": "Parent-wake handling for agent.turn.after on the product’s pinned Paseo 0.16.2 host.",
+  "applicability": "Parent-wake handling for agent.turn.after on the product’s pinned Paseo 0.17.4 host.",
   "conditions": [
-    "The 0.16.2 SDK event exposes agent identity, available turn identity and outcome. The server wire payload adds an empty timeline for compatibility.",
+    "The 0.17.4 SDK event exposes agent identity, available turn identity and outcome. The server wire payload adds an empty timeline for compatibility.",
     "The adapter requests the whole held timeline with direction tail and limit 0, restores each supplied row turn ID and passes null on a failed read."
   ],
   "exclusions": [
@@ -26,27 +26,23 @@
     "leaf": "260928-MIK-L60",
     "task": "260928-MIK"
   },
-  "revision": 2,
+  "revision": 3,
   "schema": "ar-invariant/v1",
   "statement": "The Paseo plugin reads the ended turn through context.paseo.agents.ref(id).timeline.refetch. The pinned SDK event exposes no turn history, and a refetched hand-over still counts for its own turn.",
   "supersedes": [],
+  "title": "The ended-turn timeline read survives the pinned host's empty event",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
+    "at": "2026-11-29T14:18:46+01:00",
+    "by": "agent",
     "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "261112-BUG-L10",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "261112-BUG",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L19",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "93cb31b9-a78b-5573-a039-7bc33f30774a",
+    "task": "261125-DEP",
     "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
+      "effort": "the launch receipt does not hold the effort"
     }
   }
 }
