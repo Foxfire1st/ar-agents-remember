@@ -14,7 +14,7 @@ world delegates to the shared builder: one task/enclosure, official code/memory 
 
 The leaf-wide tree answer asserts per-side code currentness, snake_case fields, a computed bound worklist with touched/reached items, history rows without currency labels and linked hunks. It has no knowledge_diff or leaf-wide entries. A separate malformed record names the affected partial index. The selected-subject read counts actual Git children at0/8 extra-file populations across recording/cold/warm reads, enforcing the same40-child ceiling and equal payloads. An unmoved-worktree memo hit must equal forced fresh derivation; a moved input must miss.
 
-Cache-construction failures keep both sides unavailable-history; known-unavailable sides never construct a cache; successful two-side reads share one constructor. The side-open cases separate the pair owner from the comparison owner: an unavailable child answer is that side's named state while the other side's index stands, both failed sides raise the first failure in `SIDES` order, and a real cold pair built by two children answers exactly the in-process open of the same two trees. The shared-cache case asserts both live sides ask the one constructed cache, in either order. Reopened recorded sides name lost code/memory objects without substitution. Converted-base reconstruction preserves its exact tree while treating conversion itself as no leaf change. Earlier unconverted recorded/live knowledge remains legacy-unavailable and source-only, with no canonical database or review pins. The connection recorder admits only derived-index paths.
+Cache-construction failures keep both sides unavailable-history; known-unavailable sides never construct a cache; successful two-side reads share one constructor. The live review's two built sides are also read back from their `.masters` sidecars: each names the review's master by repository and carries the master's own document, so a cold pair's children record the same claim a warm reuse would. The side-open cases separate the pair owner from the comparison owner: an unavailable child answer is that side's named state while the other side's index stands, both failed sides raise the first failure in `SIDES` order, and a real cold pair built by two children answers exactly the in-process open of the same two trees. The shared-cache case asserts both live sides ask the one constructed cache, in either order. Reopened recorded sides name lost code/memory objects without substitution. Converted-base reconstruction preserves its exact tree while treating conversion itself as no leaf change. Earlier unconverted recorded/live knowledge remains legacy-unavailable and source-only, with no canonical database or review pins. The connection recorder admits only derived-index paths.
 
 Pin names follow the task directory and the archive hook removes them. The actual tree route forwards a selected comparison/invariant list, retains computed work for a numbered current live record, refuses65-character/501-key inputs and returns503 when unwired. These are transport/fixture assertions, not a live network run.
 
@@ -32,9 +32,13 @@ All assertions are declared source, not freshly executed counts, timings, native
 
 ## Evidence
 
+
 - Four-tree records/pins, first-read effects and repeated no-write state remain declared. [38]
+
 - Leaf-wide currentness/worklist and selected-subject Git budgets retain their precise fixture populations. [39]
+
 - Capture memo equality and cache-constructor failure/sharing assertions remain explicit. [40]
+
 
 - Partial, reopen/conversion, derived-index-only and legacy source-only paths retain typed side facts. [41]
 
@@ -53,5 +57,6 @@ Five cases exercise the cold, warm and half-cold stage tables through `_open_sid
 - A warm pair reports hits, no spans and no child. [48]
 - A half-cold pair reports one hit and one span, with no overlap to claim. [49]
 - The review reply stays byte-identical with the table present. [51]
+
 
 - A held side build still answers and reports its span; the table reports and does not gate. [52]

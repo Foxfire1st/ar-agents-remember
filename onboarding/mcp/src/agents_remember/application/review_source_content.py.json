@@ -4,7 +4,7 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "**The module's own statement of the three properties it exists for — the generation is an input, every side states its own truth, and which paths are addressable is decided by the admission owner (inventory entries and recorded realization-or-proof context) — and of what it deliberately does not own (no diff, no re-measurement, no admission policy).**  Anchor: \"does not decide which paths are addressable\"\n\nAnchor: line range",
+      "note": "**The module's own statement of the three properties it exists for — the generation is an input, every side states its own truth, and which paths are addressable is decided by the admission owner (inventory entries and recorded realization-or-proof context) — and of what it deliberately does not own (no diff, no re-measurement, no admission policy).**  Anchor: \"does not decide which paths are addressable\"",
       "targets": [
         {
           "anchor": {
@@ -18,8 +18,8 @@
         },
         {
           "anchor": {
-            "blob": "bc638f5e47c02721604a66086ebc28876ec93f4c",
-            "content": "sha256:1d48a327261da8e5b431d2148745fd5f228e87171e9b8e12a8113c31c32ccb4d",
+            "blob": "1c6b2aea36d81888824f513266b55fc0ebee9438",
+            "content": "sha256:9b02c20225a6a379b78e7dff253c20659c8299f4e8e406952bfc48991cfe3a2e",
             "locator": {
               "kind": "file"
             },
@@ -56,8 +56,8 @@
         },
         {
           "anchor": {
-            "blob": "bc638f5e47c02721604a66086ebc28876ec93f4c",
-            "content": "sha256:1d48a327261da8e5b431d2148745fd5f228e87171e9b8e12a8113c31c32ccb4d",
+            "blob": "1c6b2aea36d81888824f513266b55fc0ebee9438",
+            "content": "sha256:9b02c20225a6a379b78e7dff253c20659c8299f4e8e406952bfc48991cfe3a2e",
             "locator": {
               "kind": "file"
             },

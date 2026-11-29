@@ -1,5 +1,160 @@
 {
   "path": "mcp/tests/test_knowledge_index_access_time.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "075badb336140858ed32f1b6d8b21ff4a2de4a0e",
+        "content": "sha256:c012b677ca02425b101495bb24eeaa09f13c0dbafac34f31832cbdaa7b4bc758",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_report_names_the_budget_each_master_and_the_last_decisions"
+        }
+      },
+      "facet": "The report names the budget, every master and the last decisions.",
+      "id": "PRF-0S7SZS",
+      "invariant": "INV-86H6NP",
+      "origin": {
+        "handoffEntry": "LRL-R04/report",
+        "leaf": "261128-LRL-L4"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "075badb336140858ed32f1b6d8b21ff4a2de4a0e",
+        "content": "sha256:86434dac0f443f7dd71c81ff5864d497a0843baaed007c85f84b290b0cdef5b5",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_guarantee_shortfall_is_reported_and_no_master_is_evicted_below_its_floor"
+        }
+      },
+      "facet": "A shortfall the guarantees cannot fit is reported and no active master is taken below its floor.",
+      "id": "PRF-55DBQ4",
+      "invariant": "INV-3SZ4RV",
+      "origin": {
+        "handoffEntry": "LRL-R04/eviction-order",
+        "leaf": "261128-LRL-L4"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "075badb336140858ed32f1b6d8b21ff4a2de4a0e",
+        "content": "sha256:e6984d16c61dbfb6da50a86fc1f22d438b7aa4a2ce44a61e53e6566f963e6813",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_shared_tree_counts_once_in_the_total_and_for_both_masters"
+        }
+      },
+      "facet": "A tree both masters read counts once in the total and once in each master's usage.",
+      "id": "PRF-55KPXG",
+      "invariant": "INV-EE0CH3",
+      "origin": {
+        "handoffEntry": "LRL-R04/attribution",
+        "leaf": "261128-LRL-L4"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "075badb336140858ed32f1b6d8b21ff4a2de4a0e",
+        "content": "sha256:ffb61ccf796ad2ec0c42c83ac86517f2982cb53f36e7fefad816cf9b9bccb67e",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_an_active_master_above_its_ceiling_loses_its_least_recently_used_files"
+        }
+      },
+      "facet": "An active master above its ceiling loses its least recently used files first.",
+      "id": "PRF-DMXK7B",
+      "invariant": "INV-3SZ4RV",
+      "origin": {
+        "handoffEntry": "LRL-R04/eviction-order",
+        "leaf": "261128-LRL-L4"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "075badb336140858ed32f1b6d8b21ff4a2de4a0e",
+        "content": "sha256:62c870461ecdd7528de723ec21bb3a58d12c3b10a01ef9bfe0753596611c4ba2",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_shared_files_attribution_stays_bounded"
+        }
+      },
+      "facet": "A file claimed by more masters than the bound keeps at most sixteen claims.",
+      "id": "PRF-H62HAD",
+      "invariant": "INV-EE0CH3",
+      "origin": {
+        "handoffEntry": "LRL-R04/attribution",
+        "leaf": "261128-LRL-L4"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "075badb336140858ed32f1b6d8b21ff4a2de4a0e",
+        "content": "sha256:569282651e9d8acf51fe5a0d5b90da1d9611889b26c87d97e86fd2c82bc47807",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_master_that_completes_after_its_files_are_cached_is_evicted_first"
+        }
+      },
+      "facet": "A master that completes after its files were cached is evicted first, against LRU.",
+      "id": "PRF-K9B4WB",
+      "invariant": "INV-8YZEEZ",
+      "origin": {
+        "handoffEntry": "LRL-R04/state-current",
+        "leaf": "261128-LRL-L4"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "075badb336140858ed32f1b6d8b21ff4a2de4a0e",
+        "content": "sha256:1a5e53af09bc40603026f23e333340691b1975e0d67d3fd1a00ba03f39f68244",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_retired_masters_file_is_evicted_before_an_active_masters"
+        }
+      },
+      "facet": "A retired master's file is removed before an active master's newer file.",
+      "id": "PRF-TTF7PD",
+      "invariant": "INV-3SZ4RV",
+      "origin": {
+        "handoffEntry": "LRL-R04/eviction-order",
+        "leaf": "261128-LRL-L4"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "075badb336140858ed32f1b6d8b21ff4a2de4a0e",
+        "content": "sha256:aece8e6977e2ff959458c930927f2599c35fa2f7c5329fc586a94cf7e4e0c6bd",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_budget_refuses_a_triple_that_cannot_hold_together"
+        }
+      },
+      "facet": "A negative size, a guarantee above its ceiling and a ceiling above the total are each refused at construction.",
+      "id": "PRF-W20XEG",
+      "invariant": "INV-AG086Z",
+      "origin": {
+        "handoffEntry": "LRL-R04/configuration",
+        "leaf": "261128-LRL-L4"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "075badb336140858ed32f1b6d8b21ff4a2de4a0e",
+        "content": "sha256:226fd61d257ff3932a6d57b892b48408d3de241c73a67a4bd9f732eaa5f5bc75",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_an_active_master_is_never_evicted_below_its_guarantee"
+        }
+      },
+      "facet": "An active master keeps its guarantee even when the total stays over budget.",
+      "id": "PRF-YK5JPN",
+      "invariant": "INV-3SZ4RV",
+      "origin": {
+        "handoffEntry": "LRL-R04/eviction-order",
+        "leaf": "261128-LRL-L4"
+      }
+    }
+  ],
   "realizes": [],
   "references": {
     "1": {
@@ -7,7 +162,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "66000ae3ca89b96b9adf69e23e49f59cb6c3b7d8",
+            "blob": "075badb336140858ed32f1b6d8b21ff4a2de4a0e",
             "content": "sha256:aa79f62b32f828272d9bf9640b1229555f7fd04721df1769ab59f9200d01c544",
             "locator": {
               "kind": "symbol",

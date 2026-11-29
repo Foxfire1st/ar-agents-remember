@@ -13,7 +13,7 @@
 ### Logic
 
 - `add_arguments` declares two required mutually exclusive groups: the source (`--memory-root` or `--repository`, with `--revision`) and the cache (`--cache-dir` or `--coordination-root`).
-- `run` refuses `--repository` without `--revision` (exit 2), opens a `KnowledgeIndexCache`, calls `for_directory` or `for_git_tree`, and prints one JSON object: `key`, `path`, `namespace`, `servingDigest`, `reused`, `state`, `converted`, `problems`, the build's `records`/`entries`/`historyRows` counts (`null` on reuse) and `seconds`.
+- `run` refuses `--repository` without `--revision` (exit 2), opens a `KnowledgeIndexCache`, calls `for_directory` or `for_git_tree`, and prints one JSON object: `key`, `path`, `namespace`, `servingDigest`, `reused`, `state`, `converted`, `problems`, the build's `records`/`entries`/`historyRows` counts (`null` on reuse), `seconds` and the cache's `budget` block (total and budget bytes, the guarantee and ceiling, the shortfall, and each master's repository-qualified usage with its state).
 - A `MemoryTreeError` or `OSError` — including a cache location inside a Git working tree — prints `{"error": …}` and exits 2.
 
 ### Conventions
@@ -46,13 +46,21 @@ No configured live documentation source was available for this pass.
 
 The adapter reuses the index package; it adds only argument handling and printing.
 
+
 - The command line and the exit statuses. [1]
+
+
 
 - Arguments. [2]
 
+
+
 - The build or reuse, the JSON report and the exit status by state. [3]
 
+
+
 - The command reports the index and exits by state. [5]
+
 
 ### Cross-Repo References
 

@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "9301de04eb843a41b5cc012ba5f9d8771455cf0c",
-        "content": "sha256:c76a9b8817fbd0adfb151897be2116ac4ede2178663c12fb9717f125a5429ee8",
+        "blob": "0b1b8df603c67c119e171343c1a99b158893e166",
+        "content": "sha256:bd36bba591fb309489798b0af230731f56943d3c117b0ada805ebac03fa20838",
         "locator": {
           "kind": "symbol",
           "name": "run"
@@ -21,8 +21,27 @@
     },
     {
       "anchor": {
-        "blob": "9301de04eb843a41b5cc012ba5f9d8771455cf0c",
-        "content": "sha256:c76a9b8817fbd0adfb151897be2116ac4ede2178663c12fb9717f125a5429ee8",
+        "blob": "0b1b8df603c67c119e171343c1a99b158893e166",
+        "content": "sha256:d976ee3c32f93bbe2317e399e3cc632b382f63d2b1e74f3edc2f3d7eec44af37",
+        "locator": {
+          "end": 159,
+          "kind": "line_range",
+          "start": 134
+        }
+      },
+      "id": "RLZ-Q487W3",
+      "invariant": "INV-86H6NP",
+      "origin": {
+        "handoffEntry": "LRL-R04/report",
+        "leaf": "261128-LRL-L4"
+      },
+      "rationale": "The operator command prints the same report as a JSON block, naming each master and repository.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "0b1b8df603c67c119e171343c1a99b158893e166",
+        "content": "sha256:bd36bba591fb309489798b0af230731f56943d3c117b0ada805ebac03fa20838",
         "locator": {
           "kind": "symbol",
           "name": "run"
@@ -44,10 +63,10 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9301de04eb843a41b5cc012ba5f9d8771455cf0c",
-            "content": "sha256:34e88403cc6401d66856f7f393ce5fb4481342ea8109a70edeb467e4f920f8f7",
+            "blob": "0b1b8df603c67c119e171343c1a99b158893e166",
+            "content": "sha256:50142e414b82e6b21ad996c30e1947d5c38b2a6d1d7677171ccf0aefe8349d20",
             "locator": {
-              "end": 20,
+              "end": 24,
               "kind": "line_range",
               "start": 1
             }
@@ -57,12 +76,12 @@
       ]
     },
     "2": {
-      "note": "Arguments.\n\nAnchor: `add_arguments`",
+      "note": "Arguments.",
       "targets": [
         {
           "anchor": {
-            "blob": "9301de04eb843a41b5cc012ba5f9d8771455cf0c",
-            "content": "sha256:54a67f7e1a51ffe9f22cd6cd832181cf797f523623f50cdf17f9fc409ddcefc5",
+            "blob": "0b1b8df603c67c119e171343c1a99b158893e166",
+            "content": "sha256:cf35feb90e2bb05206dd93e015ea54150c71ad3369fc89bfed35d8c4431efaa5",
             "locator": {
               "kind": "file"
             }
@@ -72,12 +91,12 @@
       ]
     },
     "3": {
-      "note": "The build or reuse, the JSON report and the exit status by state.\n\nAnchor: `run`",
+      "note": "The build or reuse, the JSON report and the exit status by state.",
       "targets": [
         {
           "anchor": {
-            "blob": "9301de04eb843a41b5cc012ba5f9d8771455cf0c",
-            "content": "sha256:c76a9b8817fbd0adfb151897be2116ac4ede2178663c12fb9717f125a5429ee8",
+            "blob": "0b1b8df603c67c119e171343c1a99b158893e166",
+            "content": "sha256:bd36bba591fb309489798b0af230731f56943d3c117b0ada805ebac03fa20838",
             "locator": {
               "kind": "symbol",
               "name": "run"
@@ -110,8 +129,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8868e891455a10b3b6cf8fff6b83f31a7f06ec9b",
-            "content": "sha256:925825031dfc5f23e0eb56f4f786ee6e6ebe3ec55482dda8d648b1c7113a293a",
+            "blob": "968929a7cec11b5b8f9eaa45651e9fcbc6b6a864",
+            "content": "sha256:73f49ef1456a0eda43eced4cf2b005b2427852bf7600c75551092a0573cd3a7e",
             "locator": {
               "kind": "symbol",
               "name": "test_the_command_reports_the_index_and_exits_by_state"

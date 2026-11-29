@@ -1,0 +1,2405 @@
+{
+  "closed": true,
+  "leaf": "261128-LRL-L4",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-11-29T17:12:50+01:00",
+      "by": "agent",
+      "effort": "unknown",
+      "harness": "hermes",
+      "leaf": "261128-LRL-L4",
+      "model": "deepseek:deepseek-flash",
+      "role": "curator",
+      "seat": "0e3efc60-253b-555d-9ae5-4de3b4b4aadf",
+      "task": "261128-LRL",
+      "unknown": {
+        "effort": "the launch receipt does not hold the effort"
+      }
+    },
+    "reviewer": {
+      "at": "2026-11-29T17:12:50+01:00",
+      "by": "agent",
+      "effort": "unknown",
+      "harness": "hermes",
+      "leaf": "261128-LRL-L4",
+      "model": "deepseek:deepseek-flash",
+      "role": "reviewer",
+      "seat": "90b5d8ce-0ee4-5e51-a83d-19f2f40a2741",
+      "task": "261128-LRL",
+      "unknown": {
+        "effort": "the launch receipt does not hold the effort"
+      }
+    },
+    "round": 3,
+    "tree": "70c12d768f8f330e9b04b207fab3263a39ed6294",
+    "verdictRef": "notes/reports/reviewer/90b5d8ce-0ee4-5e51-a83d-19f2f40a2741/verdict-memory/261128-LRL-L4-memory-verdict.md"
+  },
+  "rows": [
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-2TQGXFAX",
+          "revision": 2
+        },
+        {
+          "id": "INV-9ECAFVTQ",
+          "revision": 3
+        },
+        {
+          "id": "INV-M9AMAYWY",
+          "revision": 2
+        },
+        {
+          "id": "INV-RS0EVBHD",
+          "revision": 2
+        },
+        {
+          "id": "INV-T23G8ZJM",
+          "revision": 3
+        },
+        {
+          "id": "INV-XTXZESS6",
+          "revision": 3
+        },
+        {
+          "id": "INV-YBS0CVBK",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-0Q3X9K",
+      "items": [
+        "sha256:9920035efbcd22c416f383d9ecbf09af2bd1402e74a0c3fe9474bca2c5e1f298"
+      ],
+      "reason": "Examined every member: only INV-RS0EVBHD's realization moved, and the family's comparison-binding guarantee is unchanged.",
+      "revision": 4,
+      "subject": "FAM-2HBJREC2"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-12ZETN",
+      "items": [
+        "sha256:ee0778f5f425787d886d198f9bbc476f486486d629cf90520331861eac2580ad"
+      ],
+      "reason": "The module docstring states the budget, current-state and eviction narrative that the recorded rules own; it adds no separate construct.",
+      "subject": "hunk:sha256:ee0778f5f425787d886d198f9bbc476f486486d629cf90520331861eac2580ad"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-1CBMK2",
+      "items": [
+        "sha256:a403946008ffb9b1a208bfbcafbe1af33d95a7cadba478093adfb0511cc98536"
+      ],
+      "reason": "The local cache double accepts the master keyword the production constructor now takes; the assertion's subject belongs to the recorded review rules.",
+      "subject": "hunk:sha256:a403946008ffb9b1a208bfbcafbe1af33d95a7cadba478093adfb0511cc98536"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-1EKF84",
+      "items": [
+        "sha256:48a57cfcfcbf9ecddd90996d6c4211b9355a24baceac38a372a6a886e7a3eea6",
+        "sha256:7bec3feba59dbb6c83c82ed1448588108a80179e1eef7ecbcc0ab504c5d422de"
+      ],
+      "reason": "The card was brought current for the working-set budget (LRL-R04): its prose describes the 16/2/4 budget, the repository-qualified attribution, the three-class eviction order, the current-state re-derivation and the read-only report where this file takes part.",
+      "sources": [
+        {
+          "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
+          "path": "mcp/tests/test_knowledge_index_build_identity.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_index_build_identity.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-2RDBSB",
+      "items": [
+        "sha256:d67a59ee47b3d5e5f458e3ef5944ade342cfab4a3cdc6db89f84eed4b30e5489",
+        "sha256:dc5136e03bd39ae36ccd11b8703771f3212f4c207d81056916ff9e6b93574f16"
+      ],
+      "reason": "The card was brought current for the working-set budget (LRL-R04): its prose describes the 16/2/4 budget, the repository-qualified attribution, the three-class eviction order, the current-state re-derivation and the read-only report where this file takes part.",
+      "sources": [
+        {
+          "blob": "9db281b4428d1563048486c237a2a6390c0dffa2",
+          "path": "mcp/tests/test_review_delivered_comparison.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_review_delivered_comparison.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-41G4W1",
+      "items": [
+        "sha256:24525506b5077231b959f58befd9a6c8e8199a2ce57c7e11076b7388e7149bb1"
+      ],
+      "reason": "The card was brought current for the working-set budget (LRL-R04): its prose describes the 16/2/4 budget, the repository-qualified attribution, the three-class eviction order, the current-state re-derivation and the read-only report where this file takes part.",
+      "sources": [
+        {
+          "blob": "17ef6c91cc2706ab0646139d6e6e5ed347f37818",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/evidence-lifecycle.toml"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-4NS2VB",
+      "items": [
+        "sha256:4f9fd4ec2eabe56252911f32f2046de46fca65d7ca40a01840f9b324b65406c0"
+      ],
+      "reason": "The still_rejected row re-anchored the decision's fired KnowledgeIndexCache reconsider_on link at the candidate's working-set budget; no alternative, status or guarantee changed.",
+      "revision": 4,
+      "subject": "DEC-RHA6S1"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-4PHM5Y",
+      "items": [
+        "sha256:447abe34fc3bf4e28fbb64c8912b09f57264890dcde02964cafbbfaff179dfea"
+      ],
+      "reason": "The import of `MemoryTreeError` beside the new names carries no obligation of its own.",
+      "subject": "hunk:sha256:447abe34fc3bf4e28fbb64c8912b09f57264890dcde02964cafbbfaff179dfea"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-4TXCXC",
+      "items": [
+        "sha256:e3759b65739ec9d10e1e34ed379d03d83baa2f90ce259b9f24625852bcdbb22f"
+      ],
+      "reason": "The card was brought current for the working-set budget (LRL-R04): its prose describes the 16/2/4 budget, the repository-qualified attribution, the three-class eviction order, the current-state re-derivation and the read-only report where this file takes part.",
+      "sources": [
+        {
+          "blob": "e2050f8f10fb01cb7299d22c5afd73fc40d2c77a",
+          "path": "mcp/tests/test_review_evidence_residuals.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_review_evidence_residuals.py"
+    },
+    {
+      "considered": [
+        "FAM-4ZNEN9",
+        "FAM-26BYAY",
+        "FAM-61DY2V"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-4W0E8E",
+      "items": [],
+      "reason": "The clause states one working-set rule of the cache; it neither extends the exact-live-reviewer-reuse family's guarantee, the bounded-state family's nor the gated-publication family's.",
+      "revision": 1,
+      "subject": "membership:INV-EE0CH3"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-5GXMPN",
+      "items": [
+        "sha256:c7e181fa690dec042a4adba4fe23972eb91f1d56a9b8eac19e513c451eeca5db"
+      ],
+      "reason": "`_entry` and `_attribute` assemble one file's bytes, recency and claims for the pass; the rules they serve are recorded on the budget, attribution and current-state rules.",
+      "subject": "hunk:sha256:c7e181fa690dec042a4adba4fe23972eb91f1d56a9b8eac19e513c451eeca5db"
+    },
+    {
+      "considered": [
+        "FAM-4ZNEN9",
+        "FAM-26BYAY",
+        "FAM-61DY2V"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-6G9JR7",
+      "items": [],
+      "reason": "The clause states one working-set rule of the cache; it neither extends the exact-live-reviewer-reuse family's guarantee, the bounded-state family's nor the gated-publication family's.",
+      "revision": 1,
+      "subject": "membership:INV-TPVGD9"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-6M6DN2",
+      "items": [
+        "sha256:07c98faf63ad099029725d2d7ac130f0620a4689a0181575400054f4ba5ddf85",
+        "sha256:096aada9e14b6c15b49e29b50c2106e5f65485a85afa0a2b3ce16531b782f267",
+        "sha256:0d89e91423ced1e45432557dc5a4907d310eea8fc8f2844a07fa0a503f13ae3a",
+        "sha256:3da7ef6606533e97404df27980dcd0dcb8932750a4126624f58d4ed7342966ac",
+        "sha256:4a39fe8da43e489d1e814d7d889430a1218f45476294ade12b1cc1158491fdea",
+        "sha256:4dd403f926cec61d0c8b9f1dea1a5bc1449b284af565ed7f2b87f2a41845240d",
+        "sha256:5148130223edd5ac9265afd7209d4f8355b2340dffabcb4f5497a5beb8f0e7e1",
+        "sha256:67adfc2fd83cc4e088465d94d8476cecff3cd3d1f70a2eee1ece0814c72cdb8b",
+        "sha256:6b14c52679904553a718b10cafce0fdf89a6586b54e308fa31809e6fd2a9c7c6",
+        "sha256:7607d6c9c8f5e75efcbf13abe63aa63ccebc6a98da6a6bb2d26b1b5eef1f9017",
+        "sha256:84b311df76215bdd96775fdbbb68e3b26afe263643077b8fb0173c259657268d",
+        "sha256:c087d6ddd58226a7f0d7c49c9dafa48a8c856516e4975e0e410dce1f8f2b495f",
+        "sha256:e37d4b5d11d24c943f63fed27ade345aebdd1c391e796035c4f393b530ffa83a"
+      ],
+      "reason": "The card was brought current for the working-set budget (LRL-R04): its prose describes the 16/2/4 budget, the repository-qualified attribution, the three-class eviction order, the current-state re-derivation and the read-only report where this file takes part.",
+      "sources": [
+        {
+          "blob": "075badb336140858ed32f1b6d8b21ff4a2de4a0e",
+          "path": "mcp/tests/test_knowledge_index_access_time.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_index_access_time.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-6SQE4J",
+      "items": [
+        "sha256:28e9a0005aff01b65c113f07b347bdf4a97384727d051a635052f35800e42d9a",
+        "sha256:38e1bf6cf262221f4fcfe8e0792e88b73f1851aa5d527c4ae07477125c92a83b",
+        "sha256:e406360c8b2e8e4ac61a773cebe2e6d1f9104cb4dda31db349a756883982b7d0"
+      ],
+      "reason": "The card was brought current for the working-set budget (LRL-R04): its prose describes the 16/2/4 budget, the repository-qualified attribution, the three-class eviction order, the current-state re-derivation and the read-only report where this file takes part.",
+      "sources": [
+        {
+          "blob": "c00918476e6a8d0e61b2d23020bba8fc3e5a94ca",
+          "path": "mcp/tests/test_review_side_build.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_review_side_build.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-6XT80M",
+      "items": [
+        "sha256:07cdf67897b6655d14edd56b2128e0508fc6c11df3f73472fd38d88b7af86e5a",
+        "sha256:26db4caf4755bab54bf4c6f6119120d298112d0d33be869a4bd1a915536f6af1",
+        "sha256:54205802b4a8c36532419b5f4194f692100a20bf2be9442b39908b86d5f7cece",
+        "sha256:938d0f16fddfe796f56399ba88e5a223b40e086e9fd75f3bc3da711ca6ba0b10",
+        "sha256:c2d0786f5c8fd9fd7f125994d33cda350b3b10c7653fdc5ceadfc252563a6e03"
+      ],
+      "reason": "The card was brought current for the working-set budget (LRL-R04): its prose describes the 16/2/4 budget, the repository-qualified attribution, the three-class eviction order, the current-state re-derivation and the read-only report where this file takes part.",
+      "sources": [
+        {
+          "blob": "968929a7cec11b5b8f9eaa45651e9fcbc6b6a864",
+          "path": "mcp/tests/test_knowledge_index.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_index.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-7GJ8E1",
+      "items": [
+        "sha256:dd74b6138eee863b219c426202a164b8831bca5772173e38163f122167c97d36"
+      ],
+      "reason": "The call passes the claim into `_child_command`; the obligation is recorded on the review-claim rule at that command.",
+      "subject": "hunk:sha256:dd74b6138eee863b219c426202a164b8831bca5772173e38163f122167c97d36"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-7JEYF9",
+      "items": [
+        "sha256:1af0b92c024610a6523fbb2f02a13aaa3c13c120420d486d3ae52f2e5de0a812"
+      ],
+      "reason": "The two state words map the claim's boolean to the child's argument; the unfamiliar word is deliberately read as active, and the rule itself is recorded on the current-state rule.",
+      "subject": "hunk:sha256:1af0b92c024610a6523fbb2f02a13aaa3c13c120420d486d3ae52f2e5de0a812"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-7M7KY5",
+      "items": [
+        "sha256:b537d6582babab7d0d7cd07a3f2ba596ecf2a34da5f0fad1532494661f6f8a51"
+      ],
+      "reason": "The card was brought current for the working-set budget (LRL-R04): its prose describes the 16/2/4 budget, the repository-qualified attribution, the three-class eviction order, the current-state re-derivation and the read-only report where this file takes part.",
+      "sources": [
+        {
+          "blob": "a1a013a8a7db968be4906ef874dae5f0d3b0602a",
+          "path": "mcp/src/agents_remember/memory/knowledge_index/budget.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/memory/knowledge_index/budget.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-7PMGA5",
+      "items": [
+        "sha256:85100106c94f352de50d5ba85ff600b9b623fedf81e3b871dd68e6d2f829134d"
+      ],
+      "reason": "The card was brought current for the working-set budget (LRL-R04): its prose describes the 16/2/4 budget, the repository-qualified attribution, the three-class eviction order, the current-state re-derivation and the read-only report where this file takes part.",
+      "sources": [
+        {
+          "blob": "0b1b8df603c67c119e171343c1a99b158893e166",
+          "path": "mcp/src/agents_remember/cli/knowledge_index.py"
+        },
+        {
+          "blob": "6df6e0cf48ee268de5c0430493cbc7140c3cb710",
+          "path": "mcp/src/agents_remember/errors.py"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-7V10MZ",
+      "items": [
+        "sha256:29e376d8662ebb21ba829864ab06c0b6a98092a090a4e9e71ad73429aac2ae97"
+      ],
+      "reason": "The card was brought current for the working-set budget (LRL-R04): its prose describes the 16/2/4 budget, the repository-qualified attribution, the three-class eviction order, the current-state re-derivation and the read-only report where this file takes part.",
+      "sources": [
+        {
+          "blob": "4e0c2d62588a6425d99cc97bda2caaf3b4e88813",
+          "path": "mcp/src/agents_remember/memory/knowledge_index/attribution.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/memory/knowledge_index/attribution.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-8EX28F",
+      "items": [
+        "sha256:61ebcbd99131b416fdae9ea9dc5dd34e00b0935d11a0579af306e4fefecab285"
+      ],
+      "reason": "The card was brought current for the working-set budget (LRL-R04): its prose describes the 16/2/4 budget, the repository-qualified attribution, the three-class eviction order, the current-state re-derivation and the read-only report where this file takes part.",
+      "sources": [
+        {
+          "blob": "6df6e0cf48ee268de5c0430493cbc7140c3cb710",
+          "path": "mcp/src/agents_remember/errors.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/errors.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "bdf6971cfca04c1fee967c2969edeb8b22151d99",
+            "content": "sha256:4172c4f7da3c974049f38040d68bfc09568d08d09b53605bac39762fdc4bb169",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/features.md"
+          },
+          "before": {
+            "blob": "2e937634fec8435bd6caa71c7f0378b3f8cfe937",
+            "content": "sha256:670ea1d2443882b6adb81f7eb3097ea7f4409fb512da4d3a11296b60f5d1eb8b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/features.md"
+          },
+          "id": "RLZ-Q94ZSY"
+        },
+        {
+          "after": {
+            "blob": "3b7c5f75e0efb68040f389722739b457ea9f4245",
+            "content": "sha256:82b731366f9af7c97366059335001b02e1194660593b3ae1a2df5d6e981fbb60",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/knowledge-system.md"
+          },
+          "before": {
+            "blob": "bc645c671eef2591e97c731501ea106c8744cd4f",
+            "content": "sha256:ffd42d174edaf6380588461c0b97f273f51b52f8b2c55d39b737d42b0c11a34f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/knowledge-system.md"
+          },
+          "id": "RLZ-TV09XR"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-9D6F78",
+      "items": [
+        "sha256:04d86224c46014f7292b8c6a7e86bec79cb47e9fee4aada8f4a68d8c7f87cf1d"
+      ],
+      "reason": "Both public-document realizations were re-anchored on the L4 candidate tree; the multi-language anchor rule is unchanged.",
+      "revision": 1,
+      "subject": "INV-0H5MHX"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "168bb2e4c81c736a0f97704dc27f770541481175",
+            "content": "sha256:4cae5f9e67745e34591e8fbdac01ffca689c559b1003df60b35be2cc8eef08c9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "648f6602bcdc257fe64e101bceaa191a03cac2bb",
+            "content": "sha256:124c2f83589fad6950dc3f54926abca07013aa608bd8ea4d33214a6c7d6504da",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BNMQ79"
+        },
+        {
+          "after": {
+            "blob": "17ef6c91cc2706ab0646139d6e6e5ed347f37818",
+            "content": "sha256:7f5f5f658a48d82475a51baf42efbc0d2645325e432fbd464b4fc247e0cd6c3b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "ec010535ecb0cc4f10694a1905a99062f2a9452f",
+            "content": "sha256:c2fa0fd2c9473f1bef0a3b87f4f3a6b715b24f0d63532cb420ef360b63e2f20d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-GEMVNE"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-9DP2XK",
+      "items": [
+        "sha256:2168086676432ddc4486f1a2bce5bd6f38b18fd637411ce8e3ce4d8a6d770e5d"
+      ],
+      "reason": "Both evidence-catalog realizations were re-anchored on the L4 candidate catalogs; the turn-end rule is unchanged.",
+      "revision": 10,
+      "subject": "INV-1ZKP4R"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
+            "content": "sha256:1e38ae9071a45fc152f7f06210c2f365b28013ce0a02fdacd92c4161d89c9976",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_unknown_build_private_files_support_real_reads_and_are_not_shared"
+            },
+            "path": "mcp/tests/test_knowledge_index_build_identity.py"
+          },
+          "before": {
+            "blob": "400df53d817cafa34e585d6de9406d58d07c9baf",
+            "content": "sha256:5bcc48de29524fbb1d0ec26b14c2df673e1278d8ea71fff2949f4948a9c65507",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_unknown_build_private_files_support_real_reads_and_are_not_shared"
+            },
+            "path": "mcp/tests/test_knowledge_index_build_identity.py"
+          },
+          "id": "PRF-MYD7PC"
+        },
+        {
+          "after": {
+            "blob": "12b67c697c437917bf2e6ccf722a505411243a15",
+            "content": "sha256:7de440467aa7b889eddd10d1cf3906be8c1d56f053023995df48ae9682b44f4a",
+            "locator": {
+              "kind": "symbol",
+              "name": "KnowledgeIndexCache"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+          },
+          "before": {
+            "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
+            "content": "sha256:ebbefa18e4e6bb0a5d5bc0264b95dd1e55b6c07b1e677c598fbe5695578e92ee",
+            "locator": {
+              "kind": "symbol",
+              "name": "KnowledgeIndexCache"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+          },
+          "id": "RLZ-8GPEZZ"
+        },
+        {
+          "after": {
+            "blob": "12b67c697c437917bf2e6ccf722a505411243a15",
+            "content": "sha256:52f50fc3c6c0c162e30ca1ed324a352531bdbd7ed6e23b093ed43fc7b185c9f1",
+            "locator": {
+              "kind": "symbol",
+              "name": "KnowledgeIndexCache._evict"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+          },
+          "before": {
+            "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
+            "content": "sha256:603d1849d41d3ed2cfe2ddbf4e0fbc157a127a5bdd65598651ba43627df5ed5f",
+            "locator": {
+              "kind": "symbol",
+              "name": "KnowledgeIndexCache._evict"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+          },
+          "id": "RLZ-AYWSW2"
+        },
+        {
+          "after": {
+            "blob": "12b67c697c437917bf2e6ccf722a505411243a15",
+            "content": "sha256:865573851a5d3d0859ad383939fd9f3c74733e4777a9a0bce57d56a075fdb2d9",
+            "locator": {
+              "kind": "symbol",
+              "name": "KnowledgeIndexCache._reuse"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+          },
+          "before": {
+            "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
+            "content": "sha256:8788ac03fe701c4594de8286412aed3c183233d4efb021cf775eea4862afebe2",
+            "locator": {
+              "kind": "symbol",
+              "name": "KnowledgeIndexCache._reuse"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+          },
+          "id": "RLZ-FFSD4X"
+        },
+        {
+          "after": {
+            "blob": "12b67c697c437917bf2e6ccf722a505411243a15",
+            "content": "sha256:827847113b96f904e84539910a856bdd559af96af20d9ffc2d360b53cf520bfc",
+            "locator": {
+              "kind": "symbol",
+              "name": "KnowledgeIndexCache.__init__"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+          },
+          "before": {
+            "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
+            "content": "sha256:168dae19bf4bb8095dadf2884f34a5b61e228faa8ff224d4eaa669742908e465",
+            "locator": {
+              "kind": "symbol",
+              "name": "KnowledgeIndexCache.__init__"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+          },
+          "id": "RLZ-TTJSDW"
+        },
+        {
+          "after": {
+            "blob": "0b1b8df603c67c119e171343c1a99b158893e166",
+            "content": "sha256:bd36bba591fb309489798b0af230731f56943d3c117b0ada805ebac03fa20838",
+            "locator": {
+              "kind": "symbol",
+              "name": "run"
+            },
+            "path": "mcp/src/agents_remember/cli/knowledge_index.py"
+          },
+          "before": {
+            "blob": "9301de04eb843a41b5cc012ba5f9d8771455cf0c",
+            "content": "sha256:c76a9b8817fbd0adfb151897be2116ac4ede2178663c12fb9717f125a5429ee8",
+            "locator": {
+              "kind": "symbol",
+              "name": "run"
+            },
+            "path": "mcp/src/agents_remember/cli/knowledge_index.py"
+          },
+          "id": "RLZ-ZRFENE"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-A4E7RZ",
+      "items": [
+        "sha256:a8453f334061e4d2c36947365faaf4d71cb406f162d81ceb5489944f86551888"
+      ],
+      "reason": "Re-anchored the six touched entries on the L4 candidate tree and reworded condition 5 from \"age and size\" to \"age and budget\"; the coverage obligation is unchanged.",
+      "revision": 3,
+      "subject": "INV-AYMK61"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-A56P3W",
+      "items": [
+        "sha256:1c73015f745158b341b13d20bb252b57eb5481b2720de9d8d6549e99cbc3f06c",
+        "sha256:5e9692b97de55880a8ede9c84ededa68c6de44dd512a40d65aa9af21240d6ab4",
+        "sha256:7951434b5b2d68b131b41ce31180a32e6eac2d11051d9b1cc0beb34c2aa467ba",
+        "sha256:8057de25fcf0e8f9b31d733091235c5456c7ceb275a9d0756a535176c476c90f",
+        "sha256:c60236c2aa8a87c31d8358e99111eddf7dd066c48f23cbea953aa59030d09f1a",
+        "sha256:dfc0823d1b620c790bc80d6e1826a6882dd443fae3be9141f92fbfdb5538693e",
+        "sha256:e47669a1571facae363242436f82efa0217e227f46f1c79205197ed6dd4d6bd5"
+      ],
+      "reason": "The card was brought current for the working-set budget (LRL-R04): its prose describes the 16/2/4 budget, the repository-qualified attribution, the three-class eviction order, the current-state re-derivation and the read-only report where this file takes part.",
+      "sources": [
+        {
+          "blob": "4f3a9babdf7725d727b0cd95ecffc2419c701756",
+          "path": "mcp/src/agents_remember/memory/knowledge_index/__init__.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/memory/knowledge_index/__init__.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-A952T5",
+      "items": [
+        "sha256:a62ddd6b261de51369790298dc3e597667f8aaf1cfc5d42eab8a9f08c1e17365"
+      ],
+      "reason": "The card was brought current for the working-set budget (LRL-R04): its prose describes the 16/2/4 budget, the repository-qualified attribution, the three-class eviction order, the current-state re-derivation and the read-only report where this file takes part.",
+      "sources": [
+        {
+          "blob": "877eeb8f0b5f1c59fe557ebbe6001c0eb8c602e4",
+          "path": "mcp/src/agents_remember/application/review_tree_comparison.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/review_tree_comparison.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1c6b2aea36d81888824f513266b55fc0ebee9438",
+            "content": "sha256:55d106b443855eff4df1afa834d966b8d6145696816a45e934123b61cd5abccc",
+            "locator": {
+              "kind": "symbol",
+              "name": "_bound_knowledge"
+            },
+            "path": "mcp/src/agents_remember/application/review_source_realization_link.py"
+          },
+          "before": {
+            "blob": "bc638f5e47c02721604a66086ebc28876ec93f4c",
+            "content": "sha256:9bf4e1e3d753bd5a6fd2070b32e9c81f1ada34a122b0a1a82f7981ab2e12b42b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_bound_knowledge"
+            },
+            "path": "mcp/src/agents_remember/application/review_source_realization_link.py"
+          },
+          "id": "RLZ-7GKF4ASW"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-AE6RAP",
+      "items": [
+        "sha256:a6e53c6e7ec9fdae5fcce21887deb1753fb86fb9f5eef43fa6df9d2ee81e99f3"
+      ],
+      "reason": "The bound-knowledge realization was re-anchored on the L4 candidate tree; the comparison-binding rule is unchanged.",
+      "revision": 2,
+      "subject": "INV-RS0EVBHD"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-B3S4PA",
+      "items": [
+        "sha256:8e46b8920913a7ea3cedcc64753a6f2a7a9a138f7860d9ebcb29460bd4818a5c"
+      ],
+      "reason": "The card was brought current for the working-set budget (LRL-R04): its prose describes the 16/2/4 budget, the repository-qualified attribution, the three-class eviction order, the current-state re-derivation and the read-only report where this file takes part.",
+      "sources": [
+        {
+          "blob": "168bb2e4c81c736a0f97704dc27f770541481175",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test-evidence-lanes.toml"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-BXY3Q7",
+      "items": [
+        "sha256:7e85ae3bb38ab09d173638252ef06c2a1235472f6f9b9d3addf1c7af9a8f85e3",
+        "sha256:ef5a35f39c5dcb67d57aa35913f2f1d6a77adec825a672c2169e3f748bbe2e3f"
+      ],
+      "reason": "Re-read docs/concepts.md at LRL-R04: the knowledge-index paragraph now states the working-set budget (16 GiB total, 2 GiB guarantee, 4 GiB ceiling per active master) and that eviction takes retired masters' files first and never takes an active master below its guarantee. It does not state the repository-qualified attribution, the ceiling and cross-master stages or the reported shortfall, which the feature document states. Its Concept-level statements remain current.",
+      "revision": 39,
+      "subject": "DPD-71WYH4"
+    },
+    {
+      "disposition": "still_rejected",
+      "id": "ROW-C47WX2",
+      "items": [
+        "sha256:e0be64dc80d4fb7e32e5d5badcc546450dc6bf31b6c9b18669a15bc0a921b820"
+      ],
+      "reason": "The deferred alternative stands rejected on its own measurement: two threads of one interpreter measured 14.92/14.40 s against 12.13/12.28 s sequential because the index build is CPU-bound Python, and L4 makes the build no less CPU-bound. The fired item is the moved realization of INV-8JNQJQ in the pair's child build, whose rule is unchanged; the reconsider_when condition (a free-threaded interpreter or native parser) is not met.",
+      "subject": "reconsider:DEC-7VBZYA#1"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-D0NKHG",
+      "items": [
+        "sha256:3095f2acdef15f6de9040f727d369f4a3af325903ebbddec39b3898f5fa2d552"
+      ],
+      "reason": "The card was brought current for the working-set budget (LRL-R04): its prose describes the 16/2/4 budget, the repository-qualified attribution, the three-class eviction order, the current-state re-derivation and the read-only report where this file takes part.",
+      "sources": [
+        {
+          "blob": "03dae33ea3050c61bfe831d3c32844ac4360d14d",
+          "path": "mcp/src/agents_remember/application/review_master_claim.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/review_master_claim.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "9db281b4428d1563048486c237a2a6390c0dffa2",
+            "content": "sha256:2839f3aa47ba48e32baecc7736d0abaaf11b124f744ba6f6a2d1a49d5278c541",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_landed_leaf_opens_the_pair_it_delivered_and_keeps_its_earlier_record"
+            },
+            "path": "mcp/tests/test_review_delivered_comparison.py"
+          },
+          "before": {
+            "blob": "1d3f873c597686628bed4fa60e1249550cfedcbc",
+            "content": "sha256:20edf994d5649c7a7776d275fae1fca021ea259f40963c71cd0918ef9a6b86fe",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_landed_leaf_opens_the_pair_it_delivered_and_keeps_its_earlier_record"
+            },
+            "path": "mcp/tests/test_review_delivered_comparison.py"
+          },
+          "id": "PRF-ZC3ET9"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-D1MYGN",
+      "items": [
+        "sha256:94b832d3a43b6ff1d3ed22f2abd7a9e2b9af333e8023bb54ba782eb31989218d"
+      ],
+      "reason": "The delivered-pair proof was re-anchored on the L4 candidate tree; the delivered-sides rule is unchanged.",
+      "revision": 4,
+      "subject": "INV-8Q6DZTDB"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-E4KBWF",
+      "items": [
+        "sha256:41bd7054f59a6524c972a0b7bd15158b7d2214107b5913ee879d9e23091ffb8e"
+      ],
+      "reason": "The imports bring the budget and attribution owners into the cache; they carry no obligation of their own.",
+      "subject": "hunk:sha256:41bd7054f59a6524c972a0b7bd15158b7d2214107b5913ee879d9e23091ffb8e"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c00918476e6a8d0e61b2d23020bba8fc3e5a94ca",
+            "content": "sha256:35d9a5fba7c273a6ec3d32203fe5166cf66659a0d5f78d435e0db5fc369501d8",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_second_spawn_failure_stops_the_first_child"
+            },
+            "path": "mcp/tests/test_review_side_build.py"
+          },
+          "before": {
+            "blob": "486a5d127ecdca76027e1a48037d94213fa843c2",
+            "content": "sha256:13e0a880b896a7a3dbee56c5a027b4ec2eaee3273824bb62c8553cd44c04131e",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_second_spawn_failure_stops_the_first_child"
+            },
+            "path": "mcp/tests/test_review_side_build.py"
+          },
+          "id": "PRF-3G95FS"
+        },
+        {
+          "after": {
+            "blob": "c00918476e6a8d0e61b2d23020bba8fc3e5a94ca",
+            "content": "sha256:7999f3c586107b26d6414a02f09907bf6d2b406102f484e6962e6d72eb0780fb",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_child_refuses_a_build_this_dashboard_does_not_share"
+            },
+            "path": "mcp/tests/test_review_side_build.py"
+          },
+          "before": {
+            "blob": "486a5d127ecdca76027e1a48037d94213fa843c2",
+            "content": "sha256:cf8c847a31586a62f265154b0e731e04e24d27bc3db2da0e26c4340adfbb7a70",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_child_refuses_a_build_this_dashboard_does_not_share"
+            },
+            "path": "mcp/tests/test_review_side_build.py"
+          },
+          "id": "PRF-HA7Y8P"
+        },
+        {
+          "after": {
+            "blob": "a7b005dc894cb049aaf1a77698de94f5b5175cdd",
+            "content": "sha256:58996429783ff234217839044bcd009d31a80c5da3b2c0a37c60f76ec2ee9db5",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_an_unavailable_child_answer_is_that_sides_named_state"
+            },
+            "path": "mcp/tests/test_review_git_trees.py"
+          },
+          "before": {
+            "blob": "99e9e9f98e1c1846f7cef4f266a5fd774b0398a5",
+            "content": "sha256:1050ca1e6849392012f00d239c87cbfc7ec129533a33a07eee433142218f4a86",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_an_unavailable_child_answer_is_that_sides_named_state"
+            },
+            "path": "mcp/tests/test_review_git_trees.py"
+          },
+          "id": "PRF-J19SSJ"
+        },
+        {
+          "after": {
+            "blob": "c00918476e6a8d0e61b2d23020bba8fc3e5a94ca",
+            "content": "sha256:93be7b70b39f34f472de6160c688f397698c7d6ae2184d88feda2ccd6ce0253a",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_an_abandoned_pair_stops_every_child"
+            },
+            "path": "mcp/tests/test_review_side_build.py"
+          },
+          "before": {
+            "blob": "486a5d127ecdca76027e1a48037d94213fa843c2",
+            "content": "sha256:074b8cf1a2d5a606724d8651e8afaf4c00b0f74a3f4e68b106d3ea77b9585d3b",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_an_abandoned_pair_stops_every_child"
+            },
+            "path": "mcp/tests/test_review_side_build.py"
+          },
+          "id": "PRF-RD2DZX"
+        },
+        {
+          "after": {
+            "blob": "a7b005dc894cb049aaf1a77698de94f5b5175cdd",
+            "content": "sha256:e50661cee9811bb9a6e5ce1aff1334ed8afedf47323f5758988c15a57eb17d33",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_two_side_open_re_raises_the_first_failure_in_side_order"
+            },
+            "path": "mcp/tests/test_review_git_trees.py"
+          },
+          "before": {
+            "blob": "99e9e9f98e1c1846f7cef4f266a5fd774b0398a5",
+            "content": "sha256:bd770fc80dae0352dc06a70f5e74264597a8c02c24da85a251cc4d7e0e53bcf3",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_two_side_open_re_raises_the_first_failure_in_side_order"
+            },
+            "path": "mcp/tests/test_review_git_trees.py"
+          },
+          "id": "PRF-T4WB3S"
+        },
+        {
+          "after": {
+            "blob": "b00ecc7b1c91a389e626c1c325b40c64080c50a2",
+            "content": "sha256:2654b41c1cec7a704011cc13229e9d3bcbbd82ee2d23fa6e07199e51cc154e89",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_side_pair"
+            },
+            "path": "mcp/src/agents_remember/application/review_side_build.py"
+          },
+          "before": {
+            "blob": "bb377e669082a790df31606485119c2b67b7aded",
+            "content": "sha256:115a098481f1a769eca59f57c92a1ce869ca4ababd50ebc034744f5fd8036aef",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_side_pair"
+            },
+            "path": "mcp/src/agents_remember/application/review_side_build.py"
+          },
+          "id": "RLZ-BQTFZK"
+        },
+        {
+          "after": {
+            "blob": "550c9669221da796519737a7bf19d7335e062cc1",
+            "content": "sha256:8e72a6bbe71389a44560ad332797e1b49e95c68c685fd2134c4cea98a3005d17",
+            "locator": {
+              "kind": "symbol",
+              "name": "_open_cold_pair"
+            },
+            "path": "mcp/src/agents_remember/application/review_side_open.py"
+          },
+          "before": {
+            "blob": "104d35d9a8cb440f9401845e31a5c0e26a16f799",
+            "content": "sha256:99781a86c51dff6b0b194cccb3fa353afbaabf56677b3e49a9239219fb32ebc3",
+            "locator": {
+              "kind": "symbol",
+              "name": "_open_cold_pair"
+            },
+            "path": "mcp/src/agents_remember/application/review_side_open.py"
+          },
+          "id": "RLZ-PZNVZB"
+        },
+        {
+          "after": {
+            "blob": "b00ecc7b1c91a389e626c1c325b40c64080c50a2",
+            "content": "sha256:05ee374dc2a5b0ced7bc88f9445491921271127c13bb4daac2f21cdaf15567b3",
+            "locator": {
+              "kind": "symbol",
+              "name": "main"
+            },
+            "path": "mcp/src/agents_remember/application/review_side_build.py"
+          },
+          "before": {
+            "blob": "bb377e669082a790df31606485119c2b67b7aded",
+            "content": "sha256:bebaa836ac46c6dd09e718a167644fef23e6de8768a61c51160d08d7c2372021",
+            "locator": {
+              "kind": "symbol",
+              "name": "main"
+            },
+            "path": "mcp/src/agents_remember/application/review_side_build.py"
+          },
+          "id": "RLZ-X3W1YQ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-F6VANK",
+      "items": [
+        "sha256:e07fe11d78c9e69ca3977fb5cc98b0b1a345b9e556643094cfd7eefee7098e70"
+      ],
+      "reason": "The one-child-per-side realizations and proofs were re-anchored on the L4 candidate tree; the pair rule is unchanged.",
+      "revision": 1,
+      "subject": "INV-8JNQJQ"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-F73GE2",
+      "items": [
+        "sha256:2ad4742bb4f8f5d73f792b7bff3d3a02f859d79da973ae01c1d62fb5a440a69d",
+        "sha256:a35c6091fc0b99f187e0866821fc8445b6ec520d29083b23802ae40f98e0feff"
+      ],
+      "reason": "Re-read docs/reference/knowledge-system.md at LRL-R04: its Derived index and reads section now states the working-set budget (16 GiB total, 2 GiB guarantee, 4 GiB ceiling per active master), that eviction takes the files of retired or completed masters first and never takes an active master below its guarantee, and the reported shortfall; it does not state the attribution sidecar, the state re-derivation or the ceiling and cross-master stages. Its briefs section still omits the `agents-remember memory-briefs` command, which WKN-97CD8S records.",
+      "revision": 19,
+      "subject": "DPD-TXRND9"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-FBFKT3",
+      "items": [
+        "sha256:0da21df6d65881871c90953ac26366da8c41037d68027d433e29e0de5a0dacbb"
+      ],
+      "reason": "The import makes `master_claim` available to the contract-bound reopen; the obligation is recorded on the review-claim rule.",
+      "subject": "hunk:sha256:0da21df6d65881871c90953ac26366da8c41037d68027d433e29e0de5a0dacbb"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b00ecc7b1c91a389e626c1c325b40c64080c50a2",
+            "content": "sha256:2654b41c1cec7a704011cc13229e9d3bcbbd82ee2d23fa6e07199e51cc154e89",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_side_pair"
+            },
+            "path": "mcp/src/agents_remember/application/review_side_build.py"
+          },
+          "before": {
+            "blob": "bb377e669082a790df31606485119c2b67b7aded",
+            "content": "sha256:115a098481f1a769eca59f57c92a1ce869ca4ababd50ebc034744f5fd8036aef",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_side_pair"
+            },
+            "path": "mcp/src/agents_remember/application/review_side_build.py"
+          },
+          "id": "RLZ-AY9336"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-FC5XHA",
+      "items": [
+        "sha256:2a23ec6b378ee537bc73614cb62971125915a515ad1db30c40fa0a6a173e207e"
+      ],
+      "reason": "The side-build realization was re-anchored on the L4 candidate tree; the per-side cache-state rule is unchanged.",
+      "revision": 1,
+      "subject": "INV-Y3FDN6"
+    },
+    {
+      "considered": [
+        "FAM-4ZNEN9",
+        "FAM-26BYAY",
+        "FAM-61DY2V"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-FTSVZA",
+      "items": [],
+      "reason": "The clause states one working-set rule of the cache; it neither extends the exact-live-reviewer-reuse family's guarantee, the bounded-state family's nor the gated-publication family's.",
+      "revision": 1,
+      "subject": "membership:INV-8YZEEZ"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-G21X2X",
+      "items": [
+        "sha256:a9bdaa9ec76b7e6b0a79e9324f775c5139f315701a535de8910f26aec8fc77b9"
+      ],
+      "reason": "The card was brought current for the working-set budget (LRL-R04): its prose describes the 16/2/4 budget, the repository-qualified attribution, the three-class eviction order, the current-state re-derivation and the read-only report where this file takes part.",
+      "sources": [
+        {
+          "blob": "550c9669221da796519737a7bf19d7335e062cc1",
+          "path": "mcp/src/agents_remember/application/review_side_open.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/review_side_open.py"
+    },
+    {
+      "considered": [
+        "FAM-4ZNEN9",
+        "FAM-26BYAY",
+        "FAM-61DY2V"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-GZYZK9",
+      "items": [],
+      "reason": "The clause states one working-set rule of the cache; it neither extends the exact-live-reviewer-reuse family's guarantee, the bounded-state family's nor the gated-publication family's.",
+      "revision": 1,
+      "subject": "membership:INV-3SZ4RV"
+    },
+    {
+      "considered": [
+        "FAM-4ZNEN9",
+        "FAM-26BYAY",
+        "FAM-61DY2V"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-H7S142",
+      "items": [],
+      "reason": "The clause states one working-set rule of the cache; it neither extends the exact-live-reviewer-reuse family's guarantee, the bounded-state family's nor the gated-publication family's.",
+      "revision": 1,
+      "subject": "membership:INV-AG086Z"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-J49ENE",
+      "items": [
+        "sha256:24a65f4be375b85ed2017b5767bf8a08ed9fa42f77a72230af4a0a86a245b56e"
+      ],
+      "reason": "The `_SUFFIX` constant beside the report's own names carries no obligation of its own.",
+      "subject": "hunk:sha256:24a65f4be375b85ed2017b5767bf8a08ed9fa42f77a72230af4a0a86a245b56e"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-JQMQMF",
+      "items": [
+        "sha256:aab97835418fd31b1e438bc0299733e8dbc88eb80aa6d9f4c60d01e78691a303"
+      ],
+      "reason": "The card was brought current for the working-set budget (LRL-R04): its prose describes the 16/2/4 budget, the repository-qualified attribution, the three-class eviction order, the current-state re-derivation and the read-only report where this file takes part.",
+      "sources": [
+        {
+          "blob": "fc13c0a9267b341e93e067581c9e725bbf8ec3dc",
+          "path": "mcp/tests/test_review_master_claim.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_review_master_claim.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "877eeb8f0b5f1c59fe557ebbe6001c0eb8c602e4",
+            "content": "sha256:b897301f0242b5b0c2e9343ce5168174c0ebd6bcca3ff3b7bffbbdeb646e3cf3",
+            "locator": {
+              "kind": "symbol",
+              "name": "live_review_trees"
+            },
+            "path": "mcp/src/agents_remember/application/review_tree_comparison.py"
+          },
+          "before": {
+            "blob": "03ea7fc010dbc327075cb9da7288807b4bb31673",
+            "content": "sha256:db1d6912a481c4b95b6decb756b0ac8a51ef95b95aa51d0a080ca462f1c8d7db",
+            "locator": {
+              "kind": "symbol",
+              "name": "live_review_trees"
+            },
+            "path": "mcp/src/agents_remember/application/review_tree_comparison.py"
+          },
+          "id": "RLZ-YE7411"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-KCJGS9",
+      "items": [
+        "sha256:fb3ff6a201f56d68e97e9d3372cd8bdbbcdefe0132a3df0bcf9a95787cc3fff5"
+      ],
+      "reason": "The live-review realization was re-anchored on the L4 candidate tree; the recorded-base comparison rule is unchanged.",
+      "revision": 1,
+      "subject": "INV-D0AHQA"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-KE2EPS",
+      "items": [
+        "sha256:f7b83185db4aa9c85c64aa3844f9fefad2c1ef077b6a035fa4c040ea0dca1892"
+      ],
+      "reason": "The added import makes the contract's master claim available to `_opened`; the obligation is recorded on the review-claim rule, and the import itself carries none.",
+      "subject": "hunk:sha256:f7b83185db4aa9c85c64aa3844f9fefad2c1ef077b6a035fa4c040ea0dca1892"
+    },
+    {
+      "considered": [
+        "FAM-4ZNEN9",
+        "FAM-26BYAY",
+        "FAM-61DY2V"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-KJ468B",
+      "items": [],
+      "reason": "The clause states one working-set rule of the cache; it neither extends the exact-live-reviewer-reuse family's guarantee, the bounded-state family's nor the gated-publication family's.",
+      "revision": 1,
+      "subject": "membership:INV-WQF7HK"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-KN3KQC",
+      "items": [
+        "sha256:035426e84dbc0676e24342234efb58321bb05ac3112d68f624106eeec06668d0"
+      ],
+      "reason": "The card was brought current for the working-set budget (LRL-R04): its prose describes the 16/2/4 budget, the repository-qualified attribution, the three-class eviction order, the current-state re-derivation and the read-only report where this file takes part.",
+      "sources": [
+        {
+          "blob": "a7b005dc894cb049aaf1a77698de94f5b5175cdd",
+          "path": "mcp/tests/test_review_git_trees.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_review_git_trees.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-KXQV4K",
+      "items": [
+        "sha256:ab7e43b3577532cca23a3994c69ab1a2c155996ac69b61031a9455ef246e9e68"
+      ],
+      "reason": "The card was brought current for the working-set budget (LRL-R04): its prose describes the 16/2/4 budget, the repository-qualified attribution, the three-class eviction order, the current-state re-derivation and the read-only report where this file takes part.",
+      "sources": [
+        {
+          "blob": "74a8e664645567e110db8f24613ea94d1672e16e",
+          "path": "mcp/src/agents_remember/application/review_delivered_comparison.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/review_delivered_comparison.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "bdf6971cfca04c1fee967c2969edeb8b22151d99",
+            "content": "sha256:4172c4f7da3c974049f38040d68bfc09568d08d09b53605bac39762fdc4bb169",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/features.md"
+          },
+          "before": {
+            "blob": "2e937634fec8435bd6caa71c7f0378b3f8cfe937",
+            "content": "sha256:670ea1d2443882b6adb81f7eb3097ea7f4409fb512da4d3a11296b60f5d1eb8b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/features.md"
+          },
+          "id": "RLZ-ENHE2G"
+        },
+        {
+          "after": {
+            "blob": "9de0f1389c319e955b39957b59d291af66205be9",
+            "content": "sha256:c9842eca3533406b4f4e0960edbd049fe5c0cf69ddcc56163f09a48859f2d3b3",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/concepts.md"
+          },
+          "before": {
+            "blob": "8c12114688dc8e0089a2809a5cd444b986c39518",
+            "content": "sha256:926d493a9731ac3e7537ca26b0cb1e2e638b98bd0685209158baff1ddee79dd2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/concepts.md"
+          },
+          "id": "RLZ-MXG2PQ"
+        },
+        {
+          "after": {
+            "blob": "3b7c5f75e0efb68040f389722739b457ea9f4245",
+            "content": "sha256:82b731366f9af7c97366059335001b02e1194660593b3ae1a2df5d6e981fbb60",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/knowledge-system.md"
+          },
+          "before": {
+            "blob": "bc645c671eef2591e97c731501ea106c8744cd4f",
+            "content": "sha256:ffd42d174edaf6380588461c0b97f273f51b52f8b2c55d39b737d42b0c11a34f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/knowledge-system.md"
+          },
+          "id": "RLZ-QTWS6Q"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-KY1WS6",
+      "items": [
+        "sha256:0a4aa865c8cb94d4f1f04b611ec9d2dfa797cc779932dcfa8fedfd8cf09046ac"
+      ],
+      "reason": "The three public-document realizations were re-anchored on the L4 candidate tree; the eleven-view documentation rule is unchanged.",
+      "revision": 1,
+      "subject": "INV-A3XH71"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "0b1b8df603c67c119e171343c1a99b158893e166",
+            "content": "sha256:bd36bba591fb309489798b0af230731f56943d3c117b0ada805ebac03fa20838",
+            "locator": {
+              "kind": "symbol",
+              "name": "run"
+            },
+            "path": "mcp/src/agents_remember/cli/knowledge_index.py"
+          },
+          "before": {
+            "blob": "9301de04eb843a41b5cc012ba5f9d8771455cf0c",
+            "content": "sha256:c76a9b8817fbd0adfb151897be2116ac4ede2178663c12fb9717f125a5429ee8",
+            "locator": {
+              "kind": "symbol",
+              "name": "run"
+            },
+            "path": "mcp/src/agents_remember/cli/knowledge_index.py"
+          },
+          "id": "RLZ-6DB5TV"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-KYQ7YZ",
+      "items": [
+        "sha256:f115269b6211a7f90c4ef7fcdd4ea6291709991f31fc42405c693cdfd4402a56"
+      ],
+      "reason": "The knowledge-index command realization was re-anchored on the L4 candidate tree; the enumeration-completeness rule is unchanged.",
+      "revision": 1,
+      "subject": "INV-QQGSAN"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ME100J",
+      "items": [
+        "sha256:30c4f46d5bbb3d0ada9e69ea0c20e3d8d8482df12e2d9016e984b972e510cf2d"
+      ],
+      "reason": "The card was brought current for the working-set budget (LRL-R04): its prose describes the 16/2/4 budget, the repository-qualified attribution, the three-class eviction order, the current-state re-derivation and the read-only report where this file takes part.",
+      "sources": [
+        {
+          "blob": "b00ecc7b1c91a389e626c1c325b40c64080c50a2",
+          "path": "mcp/src/agents_remember/application/review_side_build.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/review_side_build.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-MHRFDJ",
+      "items": [
+        "sha256:adad69a9ea08735d62bf2f4f4d714e8af4a2c44fd962e0bf5787198d074faaef"
+      ],
+      "reason": "The import makes the claim type available to the child's command; it carries no obligation of its own.",
+      "subject": "hunk:sha256:adad69a9ea08735d62bf2f4f4d714e8af4a2c44fd962e0bf5787198d074faaef"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-MMDDJ6",
+      "items": [
+        "sha256:93167cbedabf121a07490c4a475d729647ec090087baf5034e85c08816235af4"
+      ],
+      "reason": "The module docstring names the claim the child now receives; the obligation is recorded on the review-claim rule and adds no second invariant here.",
+      "subject": "hunk:sha256:93167cbedabf121a07490c4a475d729647ec090087baf5034e85c08816235af4"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-NBB3CQ",
+      "items": [
+        "sha256:48d036f6b90e7792e568a4dfc713bda8c8a93f469d0f04f6add89e49be609df2"
+      ],
+      "reason": "Re-read docs/features.md at LRL-R04: its knowledge-index paragraphs now state the working-set budget, the attribution condition (a review open records the repository-qualified master; an operator or reader open states none, is reported unattributed and is reclaimed first) and age and budget eviction; the rest of the document remains current.",
+      "revision": 42,
+      "subject": "DPD-EG5TYT"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a7b005dc894cb049aaf1a77698de94f5b5175cdd",
+            "content": "sha256:41a8e462732c90bec86ec96109be873e048ea19466d06b2f74b4cb65db1a251c",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_held_side_build_still_answers_and_reports_its_span"
+            },
+            "path": "mcp/tests/test_review_git_trees.py"
+          },
+          "before": {
+            "blob": "99e9e9f98e1c1846f7cef4f266a5fd774b0398a5",
+            "content": "sha256:29e7b9c1072c09bdcf6086195143fea103769acd5f135f01246cab008bc33615",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_held_side_build_still_answers_and_reports_its_span"
+            },
+            "path": "mcp/tests/test_review_git_trees.py"
+          },
+          "id": "PRF-WT7ZTH"
+        },
+        {
+          "after": {
+            "blob": "550c9669221da796519737a7bf19d7335e062cc1",
+            "content": "sha256:8e72a6bbe71389a44560ad332797e1b49e95c68c685fd2134c4cea98a3005d17",
+            "locator": {
+              "kind": "symbol",
+              "name": "_open_cold_pair"
+            },
+            "path": "mcp/src/agents_remember/application/review_side_open.py"
+          },
+          "before": {
+            "blob": "104d35d9a8cb440f9401845e31a5c0e26a16f799",
+            "content": "sha256:99781a86c51dff6b0b194cccb3fa353afbaabf56677b3e49a9239219fb32ebc3",
+            "locator": {
+              "kind": "symbol",
+              "name": "_open_cold_pair"
+            },
+            "path": "mcp/src/agents_remember/application/review_side_open.py"
+          },
+          "id": "RLZ-71TC49"
+        },
+        {
+          "after": {
+            "blob": "877eeb8f0b5f1c59fe557ebbe6001c0eb8c602e4",
+            "content": "sha256:b897301f0242b5b0c2e9343ce5168174c0ebd6bcca3ff3b7bffbbdeb646e3cf3",
+            "locator": {
+              "kind": "symbol",
+              "name": "live_review_trees"
+            },
+            "path": "mcp/src/agents_remember/application/review_tree_comparison.py"
+          },
+          "before": {
+            "blob": "03ea7fc010dbc327075cb9da7288807b4bb31673",
+            "content": "sha256:db1d6912a481c4b95b6decb756b0ac8a51ef95b95aa51d0a080ca462f1c8d7db",
+            "locator": {
+              "kind": "symbol",
+              "name": "live_review_trees"
+            },
+            "path": "mcp/src/agents_remember/application/review_tree_comparison.py"
+          },
+          "id": "RLZ-EVQFJ9"
+        },
+        {
+          "after": {
+            "blob": "b00ecc7b1c91a389e626c1c325b40c64080c50a2",
+            "content": "sha256:2654b41c1cec7a704011cc13229e9d3bcbbd82ee2d23fa6e07199e51cc154e89",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_side_pair"
+            },
+            "path": "mcp/src/agents_remember/application/review_side_build.py"
+          },
+          "before": {
+            "blob": "bb377e669082a790df31606485119c2b67b7aded",
+            "content": "sha256:115a098481f1a769eca59f57c92a1ce869ca4ababd50ebc034744f5fd8036aef",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_side_pair"
+            },
+            "path": "mcp/src/agents_remember/application/review_side_build.py"
+          },
+          "id": "RLZ-NAK3HK"
+        },
+        {
+          "after": {
+            "blob": "877eeb8f0b5f1c59fe557ebbe6001c0eb8c602e4",
+            "content": "sha256:5d13823041fc698687274720d71dfa2320a67dc0a7767366d0456e03287ba0b9",
+            "locator": {
+              "kind": "symbol",
+              "name": "_open_sides"
+            },
+            "path": "mcp/src/agents_remember/application/review_tree_comparison.py"
+          },
+          "before": {
+            "blob": "03ea7fc010dbc327075cb9da7288807b4bb31673",
+            "content": "sha256:282deca79abca1806a46516dccf8153306372bc9559ce0f670545847c65da7b5",
+            "locator": {
+              "kind": "symbol",
+              "name": "_open_sides"
+            },
+            "path": "mcp/src/agents_remember/application/review_tree_comparison.py"
+          },
+          "id": "RLZ-SNNK7A"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-NF2RBT",
+      "items": [
+        "sha256:9139cad0c6d27e292955ee0c01573dba3321fa45e131701a1220cbf5babf2489"
+      ],
+      "reason": "The stage-table realizations and the held-build proof were re-anchored on the L4 candidate tree; the stage-table rule is unchanged.",
+      "revision": 1,
+      "subject": "INV-1VRJ6K"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-03QFAC",
+          "revision": 1
+        },
+        {
+          "id": "INV-16DDNJ",
+          "revision": 1
+        },
+        {
+          "id": "INV-18QNN3",
+          "revision": 1
+        },
+        {
+          "id": "INV-5VVSTD",
+          "revision": 3
+        },
+        {
+          "id": "INV-6VNAR5",
+          "revision": 1
+        },
+        {
+          "id": "INV-8FY445",
+          "revision": 1
+        },
+        {
+          "id": "INV-D3JV0V",
+          "revision": 1
+        },
+        {
+          "id": "INV-FXEPWM",
+          "revision": 1
+        },
+        {
+          "id": "INV-GAVZC0",
+          "revision": 1
+        },
+        {
+          "id": "INV-GGF749",
+          "revision": 1
+        },
+        {
+          "id": "INV-K2YX74",
+          "revision": 1
+        },
+        {
+          "id": "INV-R298WE",
+          "revision": 2
+        },
+        {
+          "id": "INV-S75HA1",
+          "revision": 1
+        },
+        {
+          "id": "INV-T4EVM5",
+          "revision": 1
+        },
+        {
+          "id": "INV-TE5W2D",
+          "revision": 2
+        },
+        {
+          "id": "INV-VASQQX",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZAW3HJ",
+          "revision": 3
+        },
+        {
+          "id": "INV-ZPHKZB",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-NGVDTM",
+      "items": [
+        "sha256:f354cb0c895bfd3f9c03601573836859bded243c5b3d9b0f936291cfad3b6ea0"
+      ],
+      "reason": "Examined every member: only INV-VASQQX's evidence realization moved, and the family's evidence/frame guarantee is unchanged.",
+      "revision": 4,
+      "subject": "FAM-GPNRVQ"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-NPVR67",
+      "items": [
+        "sha256:7170958e179cd655e248b593a46fcd13c21226c2afc68334062b15ff61568486"
+      ],
+      "reason": "The module docstring names the budget block the command now prints; the obligation is recorded on the report rule.",
+      "subject": "hunk:sha256:7170958e179cd655e248b593a46fcd13c21226c2afc68334062b15ff61568486"
+    },
+    {
+      "disposition": "still_rejected",
+      "id": "ROW-NQPY95",
+      "items": [
+        "sha256:6576ab241aebf653f68a3e9ea7cc40ae3efe1358f340c2a3fd38ca216d4562e5"
+      ],
+      "reason": "The deferred shared warm index daemon is still not justified: L4's measured working set fits the on-disk per-tree cache under the new 16/2/4 budget, and no tool-log or benchmark evidence shows cold opens dominating seat latency; the budget answers the pressure the decision named without adding a second long-lived service.",
+      "subject": "reconsider:DEC-RHA6S1#1"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-P3QX32",
+      "items": [
+        "sha256:c18bbc115e29f14dcc49ecadb2c8bf3ad026546a581520bf644799c89a951147"
+      ],
+      "reason": "`budget_block` is the command's JSON projection of the report the report rule owns; the projection adds no separate obligation.",
+      "subject": "hunk:sha256:c18bbc115e29f14dcc49ecadb2c8bf3ad026546a581520bf644799c89a951147"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-PTHWAX",
+      "items": [
+        "sha256:aa8bbc8b51d28237f09108423f23b6ce4a2b1d2ec473dafe9177b0b4fba43c4a"
+      ],
+      "reason": "The card was brought current for the working-set budget (LRL-R04): its prose describes the 16/2/4 budget, the repository-qualified attribution, the three-class eviction order, the current-state re-derivation and the read-only report where this file takes part.",
+      "sources": [
+        {
+          "blob": "17ef6c91cc2706ab0646139d6e6e5ed347f37818",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        },
+        {
+          "blob": "168bb2e4c81c736a0f97704dc27f770541481175",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        },
+        {
+          "blob": "968929a7cec11b5b8f9eaa45651e9fcbc6b6a864",
+          "path": "mcp/tests/test_knowledge_index.py"
+        },
+        {
+          "blob": "075badb336140858ed32f1b6d8b21ff4a2de4a0e",
+          "path": "mcp/tests/test_knowledge_index_access_time.py"
+        },
+        {
+          "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
+          "path": "mcp/tests/test_knowledge_index_build_identity.py"
+        },
+        {
+          "blob": "9db281b4428d1563048486c237a2a6390c0dffa2",
+          "path": "mcp/tests/test_review_delivered_comparison.py"
+        },
+        {
+          "blob": "e2050f8f10fb01cb7299d22c5afd73fc40d2c77a",
+          "path": "mcp/tests/test_review_evidence_residuals.py"
+        },
+        {
+          "blob": "a7b005dc894cb049aaf1a77698de94f5b5175cdd",
+          "path": "mcp/tests/test_review_git_trees.py"
+        },
+        {
+          "blob": "fc13c0a9267b341e93e067581c9e725bbf8ec3dc",
+          "path": "mcp/tests/test_review_master_claim.py"
+        },
+        {
+          "blob": "c00918476e6a8d0e61b2d23020bba8fc3e5a94ca",
+          "path": "mcp/tests/test_review_side_build.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a7b005dc894cb049aaf1a77698de94f5b5175cdd",
+            "content": "sha256:41a8e462732c90bec86ec96109be873e048ea19466d06b2f74b4cb65db1a251c",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_held_side_build_still_answers_and_reports_its_span"
+            },
+            "path": "mcp/tests/test_review_git_trees.py"
+          },
+          "before": {
+            "blob": "99e9e9f98e1c1846f7cef4f266a5fd774b0398a5",
+            "content": "sha256:29e7b9c1072c09bdcf6086195143fea103769acd5f135f01246cab008bc33615",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_held_side_build_still_answers_and_reports_its_span"
+            },
+            "path": "mcp/tests/test_review_git_trees.py"
+          },
+          "id": "PRF-6SV41W"
+        },
+        {
+          "after": {
+            "blob": "b00ecc7b1c91a389e626c1c325b40c64080c50a2",
+            "content": "sha256:2654b41c1cec7a704011cc13229e9d3bcbbd82ee2d23fa6e07199e51cc154e89",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_side_pair"
+            },
+            "path": "mcp/src/agents_remember/application/review_side_build.py"
+          },
+          "before": {
+            "blob": "bb377e669082a790df31606485119c2b67b7aded",
+            "content": "sha256:115a098481f1a769eca59f57c92a1ce869ca4ababd50ebc034744f5fd8036aef",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_side_pair"
+            },
+            "path": "mcp/src/agents_remember/application/review_side_build.py"
+          },
+          "id": "RLZ-M96RRQ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-Q4EXDG",
+      "items": [
+        "sha256:0be8174b9fd232e212e65083ecdc115447fad83f536475833abf160d6223dc6a"
+      ],
+      "reason": "The held-side-build proof and the pair-build realization were re-anchored on the L4 candidate tree; the no-timing-gate rule is unchanged.",
+      "revision": 1,
+      "subject": "INV-165RE6"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-QPGWER",
+      "items": [
+        "sha256:377af4d3a77bd94ff0ffc662078df26ad5fbd3aefee9e133a26d9f2cfde0dd07"
+      ],
+      "reason": "The card was brought current for the working-set budget (LRL-R04): its prose describes the 16/2/4 budget, the repository-qualified attribution, the three-class eviction order, the current-state re-derivation and the read-only report where this file takes part.",
+      "sources": [
+        {
+          "blob": "12b67c697c437917bf2e6ccf722a505411243a15",
+          "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/memory/knowledge_index/cache.py"
+    },
+    {
+      "disposition": "realized_elsewhere",
+      "id": "ROW-QQDDTK",
+      "items": [
+        "sha256:acd8aefe4a13dbb73c7391d2fdf85a4813ef45bbbe76db1fc1255a9304be59ea"
+      ],
+      "reason": "The declared effect is introduced as INV-3SZ4RV, the eviction-order rule, with the configuration (INV-AG086Z), attribution (INV-EE0CH3), current-state (INV-8YZEEZ), report (INV-86H6NP), preserved-behavior (INV-WQF7HK) and review-claim (INV-TPVGD9) clauses recorded as their own rules of the same budget.",
+      "ref": {
+        "invariant": "INV-3SZ4RV"
+      },
+      "subject": "planned:new:index-cache-budget-per-master#introduce"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "12b67c697c437917bf2e6ccf722a505411243a15",
+            "content": "sha256:7afd2bd02245bc10bd144566505d6d1112d65bebd7168f42cc0f8aca4a842b81",
+            "locator": {
+              "kind": "symbol",
+              "name": "KnowledgeIndexCache._build"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+          },
+          "before": {
+            "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
+            "content": "sha256:516c8b42c7e0b61a6abb8c4b76eb284b254e041eaa96344fef6192aec42266af",
+            "locator": {
+              "kind": "symbol",
+              "name": "KnowledgeIndexCache._build"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+          },
+          "id": "RLZ-FF34ST"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-QXQ41T",
+      "items": [
+        "sha256:ee89c4af2052358d8d1bfa2f0cd7e1f81c8fd77531b9fbabf51031c15b68bf41"
+      ],
+      "reason": "Re-anchored the touched build realization and reworded exclusion 1 from \"age and size\" to \"age and budget\"; the rule's own obligation is unchanged.",
+      "revision": 2,
+      "subject": "INV-2B865P"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-R8EX9Z",
+      "items": [
+        "sha256:a66087f645af4f009211fa3848b0650391ed341f1f0e5a4c391bb2785b42ab60"
+      ],
+      "reason": "The `DEFAULT_BUDGET` constant is the budget rule's default instance; it adds no obligation beyond the rule.",
+      "subject": "hunk:sha256:a66087f645af4f009211fa3848b0650391ed341f1f0e5a4c391bb2785b42ab60"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-RRS42F",
+      "items": [
+        "sha256:6f190fb343f4cc48f7302f9ad77fa559d5a7beb4090e334241a3d42b89792294"
+      ],
+      "reason": "The module docstring states the budget and current-state narrative that the recorded rules own; it adds no separate construct.",
+      "subject": "hunk:sha256:6f190fb343f4cc48f7302f9ad77fa559d5a7beb4090e334241a3d42b89792294"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-RS38K0",
+      "items": [
+        "sha256:9baa97c6c4c8c547bf441a8ab3ab67ca17e215dc6707b4b105b01cdd721dd9cb"
+      ],
+      "reason": "The import brings the report type into the command; it carries no obligation of its own.",
+      "subject": "hunk:sha256:9baa97c6c4c8c547bf441a8ab3ab67ca17e215dc6707b4b105b01cdd721dd9cb"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-S03AXE",
+      "items": [
+        "sha256:da314ef7522ee45586cd50e496c11f7cf2cda8135290d16fc2172530748efd2b"
+      ],
+      "reason": "The `_spawn` signature and call pass the claim through to `_child_command`; the obligation is recorded on the review-claim rule at that command.",
+      "subject": "hunk:sha256:da314ef7522ee45586cd50e496c11f7cf2cda8135290d16fc2172530748efd2b"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "e2050f8f10fb01cb7299d22c5afd73fc40d2c77a",
+            "content": "sha256:096b111236beddaa98d70f24abab35f4a644954d387bcf90fa3aaf0d848fc5b0",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_f16_failed_cache_build_keeps_the_owners_reason"
+            },
+            "path": "mcp/tests/test_review_evidence_residuals.py"
+          },
+          "before": {
+            "blob": "39e7cdcfb065a43f2d6d4d8db287fc2b6227b05f",
+            "content": "sha256:a98d5ccab576e5f9edd42b9c70ce49cadcd87cf80c4d8af179fad0570c76ad2a",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_f16_failed_cache_build_keeps_the_owners_reason"
+            },
+            "path": "mcp/tests/test_review_evidence_residuals.py"
+          },
+          "id": "RLZ-R8D10R"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-SMMQV4",
+      "items": [
+        "sha256:e1114952f831530a795c2d5620b3c312e366992f9fc5f9008caf3d0251b47b18"
+      ],
+      "reason": "The failed-cache-build evidence realization was re-anchored on the L4 candidate tree; the evidence rule is unchanged.",
+      "revision": 1,
+      "subject": "INV-VASQQX"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-SR9RFC",
+      "items": [
+        "sha256:385983a47aa86ca6ba26d04e90004daea4af94b52e68e1791e530776208b62e5"
+      ],
+      "reason": "The import makes `MasterClaim` and `attribution` available for the sidecar assertions; it carries no obligation of its own.",
+      "subject": "hunk:sha256:385983a47aa86ca6ba26d04e90004daea4af94b52e68e1791e530776208b62e5"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "17ef6c91cc2706ab0646139d6e6e5ed347f37818",
+            "content": "sha256:7f5f5f658a48d82475a51baf42efbc0d2645325e432fbd464b4fc247e0cd6c3b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "ec010535ecb0cc4f10694a1905a99062f2a9452f",
+            "content": "sha256:c2fa0fd2c9473f1bef0a3b87f4f3a6b715b24f0d63532cb420ef360b63e2f20d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-8RHQED"
+        },
+        {
+          "after": {
+            "blob": "168bb2e4c81c736a0f97704dc27f770541481175",
+            "content": "sha256:4cae5f9e67745e34591e8fbdac01ffca689c559b1003df60b35be2cc8eef08c9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "648f6602bcdc257fe64e101bceaa191a03cac2bb",
+            "content": "sha256:124c2f83589fad6950dc3f54926abca07013aa608bd8ea4d33214a6c7d6504da",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-MC12B0"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-T606MW",
+      "items": [
+        "sha256:51e9e32f1e834bc1ffea7e328f04113fa2fe02a3cecc05410ed5dd91a76e0dd8"
+      ],
+      "reason": "Both evidence-catalog realizations were re-anchored on the L4 candidate catalogs; the catalog rule is unchanged.",
+      "revision": 3,
+      "subject": "INV-H1BCMX"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-T8YFED",
+      "items": [
+        "sha256:122aa60cd947f1a6d03c4b7ec4828def74fffa94ffc242f3de533bd046edbdea"
+      ],
+      "reason": "`_remove_index` also forgets the attribution sidecar beside a removed index; the sidecar's own rule owns that hint, and the cleanup adds no obligation.",
+      "subject": "hunk:sha256:122aa60cd947f1a6d03c4b7ec4828def74fffa94ffc242f3de533bd046edbdea"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-TBA8NA",
+      "items": [
+        "sha256:456d890482332ceee019813d42b283106eada48031834ed55fe466e3f409277b",
+        "sha256:6eff538300eb3eb010b4d5465c95094ac82453a95d10cd994572718abad07777",
+        "sha256:f4298aadfba22de84eb3de9ea1637cd2e545087d28424daea53a95dfa2a9eb28"
+      ],
+      "reason": "The card was brought current for the working-set budget (LRL-R04): its prose describes the 16/2/4 budget, the repository-qualified attribution, the three-class eviction order, the current-state re-derivation and the read-only report where this file takes part.",
+      "sources": [
+        {
+          "blob": "33accf35fc99efae9ba19fd9d836167b189d9096",
+          "path": "mcp/src/agents_remember/application/review_legacy_comparison.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/review_legacy_comparison.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-TG9DCB",
+      "items": [
+        "sha256:a1b03ff5eadb1d2e936868d16492b8ec76fe001170fbf9e940750f031d8bd60a"
+      ],
+      "reason": "The card was brought current for the working-set budget (LRL-R04): its prose describes the 16/2/4 budget, the repository-qualified attribution, the three-class eviction order, the current-state re-derivation and the read-only report where this file takes part.",
+      "sources": [
+        {
+          "blob": "0b1b8df603c67c119e171343c1a99b158893e166",
+          "path": "mcp/src/agents_remember/cli/knowledge_index.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/knowledge_index.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-TN2QFQ",
+      "items": [
+        "sha256:c0829a88a0e575e96a34ebc00c698fe507dee21dc5f3873c61d31ff9ce40c185"
+      ],
+      "reason": "The logging import supports the pass line the report rule owns; it carries no obligation of its own.",
+      "subject": "hunk:sha256:c0829a88a0e575e96a34ebc00c698fe507dee21dc5f3873c61d31ff9ce40c185"
+    },
+    {
+      "considered": [
+        "FAM-4ZNEN9",
+        "FAM-26BYAY",
+        "FAM-61DY2V"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-V8B7WX",
+      "items": [],
+      "reason": "The clause states one working-set rule of the cache; it neither extends the exact-live-reviewer-reuse family's guarantee, the bounded-state family's nor the gated-publication family's.",
+      "revision": 1,
+      "subject": "membership:INV-86H6NP"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-WP27FA",
+      "items": [
+        "sha256:4b78fb1123c73374255b159e5aa005176744a1e62a987d4124d8d38893fe0c1a"
+      ],
+      "reason": "The card was brought current for the working-set budget (LRL-R04): its prose describes the 16/2/4 budget, the repository-qualified attribution, the three-class eviction order, the current-state re-derivation and the read-only report where this file takes part.",
+      "sources": [
+        {
+          "blob": "4f3a9babdf7725d727b0cd95ecffc2419c701756",
+          "path": "mcp/src/agents_remember/memory/knowledge_index/__init__.py"
+        },
+        {
+          "blob": "4e0c2d62588a6425d99cc97bda2caaf3b4e88813",
+          "path": "mcp/src/agents_remember/memory/knowledge_index/attribution.py"
+        },
+        {
+          "blob": "a1a013a8a7db968be4906ef874dae5f0d3b0602a",
+          "path": "mcp/src/agents_remember/memory/knowledge_index/budget.py"
+        },
+        {
+          "blob": "12b67c697c437917bf2e6ccf722a505411243a15",
+          "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/memory/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "168bb2e4c81c736a0f97704dc27f770541481175",
+            "content": "sha256:4cae5f9e67745e34591e8fbdac01ffca689c559b1003df60b35be2cc8eef08c9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "648f6602bcdc257fe64e101bceaa191a03cac2bb",
+            "content": "sha256:124c2f83589fad6950dc3f54926abca07013aa608bd8ea4d33214a6c7d6504da",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BJ41EY"
+        },
+        {
+          "after": {
+            "blob": "17ef6c91cc2706ab0646139d6e6e5ed347f37818",
+            "content": "sha256:7f5f5f658a48d82475a51baf42efbc0d2645325e432fbd464b4fc247e0cd6c3b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "ec010535ecb0cc4f10694a1905a99062f2a9452f",
+            "content": "sha256:c2fa0fd2c9473f1bef0a3b87f4f3a6b715b24f0d63532cb420ef360b63e2f20d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-H44S0N"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-WYA6N0",
+      "items": [
+        "sha256:4150e883148e7385085e8b8751c500ad280673101308aaa24781af726c2c2554"
+      ],
+      "reason": "Both evidence-catalog realizations were re-anchored on the L4 candidate catalogs; the outside-scratch-root rule is unchanged.",
+      "revision": 1,
+      "subject": "INV-T8672G"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "877eeb8f0b5f1c59fe557ebbe6001c0eb8c602e4",
+            "content": "sha256:3dac15a6abc802959b03db748640f96dd8d76c4035cfc7dabbeffb3827ee9e3e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/application/review_tree_comparison.py"
+          },
+          "before": {
+            "blob": "03ea7fc010dbc327075cb9da7288807b4bb31673",
+            "content": "sha256:002f27ff2bf080bf0bf499836552060a3cbaaa450355edab7a565522c086e62a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/application/review_tree_comparison.py"
+          },
+          "id": "RLZ-A9Z2XZ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-YK0DZK",
+      "items": [
+        "sha256:2921d700b84d4ec4e1871be9f4b76a42e2e378a2c8c6e7c1e2862151f2e5092a"
+      ],
+      "reason": "The whole-file realization in the comparison owner was re-anchored on the L4 candidate tree; the unconverted-review rule is unchanged.",
+      "revision": 3,
+      "subject": "INV-YJZKYC"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-Z4090K",
+      "items": [
+        "sha256:bb7513677b3eab79dfae61a7f59022788fe746069ea3e7ed334874c934795390"
+      ],
+      "reason": "The card was brought current for the working-set budget (LRL-R04): its prose describes the 16/2/4 budget, the repository-qualified attribution, the three-class eviction order, the current-state re-derivation and the read-only report where this file takes part.",
+      "sources": [
+        {
+          "blob": "74a8e664645567e110db8f24613ea94d1672e16e",
+          "path": "mcp/src/agents_remember/application/review_delivered_comparison.py"
+        },
+        {
+          "blob": "33accf35fc99efae9ba19fd9d836167b189d9096",
+          "path": "mcp/src/agents_remember/application/review_legacy_comparison.py"
+        },
+        {
+          "blob": "03dae33ea3050c61bfe831d3c32844ac4360d14d",
+          "path": "mcp/src/agents_remember/application/review_master_claim.py"
+        },
+        {
+          "blob": "b00ecc7b1c91a389e626c1c325b40c64080c50a2",
+          "path": "mcp/src/agents_remember/application/review_side_build.py"
+        },
+        {
+          "blob": "550c9669221da796519737a7bf19d7335e062cc1",
+          "path": "mcp/src/agents_remember/application/review_side_open.py"
+        },
+        {
+          "blob": "1c6b2aea36d81888824f513266b55fc0ebee9438",
+          "path": "mcp/src/agents_remember/application/review_source_realization_link.py"
+        },
+        {
+          "blob": "877eeb8f0b5f1c59fe557ebbe6001c0eb8c602e4",
+          "path": "mcp/src/agents_remember/application/review_tree_comparison.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-Z5NA8C",
+      "items": [
+        "sha256:9468bf69cefa27db76c3afc53db9894db9fbd5a805c3c1d1a46938622654eff1"
+      ],
+      "reason": "The card was brought current for the working-set budget (LRL-R04): its prose describes the 16/2/4 budget, the repository-qualified attribution, the three-class eviction order, the current-state re-derivation and the read-only report where this file takes part.",
+      "sources": [
+        {
+          "blob": "1c6b2aea36d81888824f513266b55fc0ebee9438",
+          "path": "mcp/src/agents_remember/application/review_source_realization_link.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/review_source_realization_link.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-453ZPCZ5",
+          "revision": 2
+        },
+        {
+          "id": "INV-53MJW8V0",
+          "revision": 3
+        },
+        {
+          "id": "INV-8Q6DZTDB",
+          "revision": 4
+        },
+        {
+          "id": "INV-9NCBGQSY",
+          "revision": 6
+        },
+        {
+          "id": "INV-HAJ9SH",
+          "revision": 2
+        },
+        {
+          "id": "INV-NW4H6C",
+          "revision": 1
+        },
+        {
+          "id": "INV-S26EBC8P",
+          "revision": 3
+        },
+        {
+          "id": "INV-VXA7SZ0Z",
+          "revision": 3
+        }
+      ],
+      "id": "ROW-ZADSMV",
+      "items": [
+        "sha256:98c19ae627ee4c8949ee5164c2ffac7ae43410d62f1f5e4bccbe791f844c10e2"
+      ],
+      "reason": "Examined every member: only INV-8Q6DZTDB's delivered-pair proof moved, and the family's reproducible-history guarantee is unchanged.",
+      "revision": 8,
+      "subject": "FAM-XZ5BR65G"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "168bb2e4c81c736a0f97704dc27f770541481175",
+            "content": "sha256:4cae5f9e67745e34591e8fbdac01ffca689c559b1003df60b35be2cc8eef08c9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "648f6602bcdc257fe64e101bceaa191a03cac2bb",
+            "content": "sha256:124c2f83589fad6950dc3f54926abca07013aa608bd8ea4d33214a6c7d6504da",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-XQXYDT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-ZBJVRG",
+      "items": [
+        "sha256:e7ab83eababafaf88b713a8572591758632958e8ef0b7f698c0ad3b2af7c97b1"
+      ],
+      "reason": "The lane-catalog realization was re-anchored on the L4 candidate catalog; the certification rule is unchanged.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-ZTS23N",
+      "items": [
+        "sha256:b789ce9eee24496a0704246b6bb2cda1a9509b1fcc9fbd03bbcd18d9288e8491"
+      ],
+      "reason": "The weakness now names only the true omission: docs/reference/knowledge-system.md does not name the `agents-remember memory-briefs` command in its briefs section, while the document does state the 80-character title cap and the first-six-words fallback. The false first clause is withdrawn; the whole-file anchor is unchanged.",
+      "revision": 3,
+      "subject": "WKN-97CD8S"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:b06c92942419637e12659aac7f804c07d73b4a8f94a0dac6a575fe80104915d8",
+      "record": "DEC-RHA6S1",
+      "revision": 4,
+      "writer": {
+        "at": "2026-11-29T15:58:50+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L4",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "0e3efc60-253b-555d-9ae5-4de3b4b4aadf",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:f64f45ec4235e01022db3e43cf893e6d9104f717e54782d0c4684ab7d43e3f21",
+      "record": "DPD-71WYH4",
+      "revision": 39,
+      "writer": {
+        "at": "2026-11-29T17:04:17+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L4",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "0e3efc60-253b-555d-9ae5-4de3b4b4aadf",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:a205479b6b3659fdce5151048cc8f3a232c99b7613c8529100ab0843313a9580",
+      "record": "DPD-EG5TYT",
+      "revision": 42,
+      "writer": {
+        "at": "2026-11-29T16:24:14+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L4",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "0e3efc60-253b-555d-9ae5-4de3b4b4aadf",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:8f0dffc6829d3be2e334bdfbebd21e5e5f369563265de5e9525142a72723e2c9",
+      "record": "DPD-TXRND9",
+      "revision": 19,
+      "writer": {
+        "at": "2026-11-29T16:49:30+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L4",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "0e3efc60-253b-555d-9ae5-4de3b4b4aadf",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:090279a0419ad288819c5e0635c25bbbe55699da0aff4cc55c17b0ab0bda960f",
+      "record": "INV-2B865P",
+      "revision": 2,
+      "writer": {
+        "at": "2026-11-29T15:58:50+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L4",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "0e3efc60-253b-555d-9ae5-4de3b4b4aadf",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:ab67da58ff8b40fc72e52a18bb55291d8c5a700463a9bf04b2f8b3782441666e",
+      "record": "INV-3SZ4RV",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-29T15:58:50+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L4",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "0e3efc60-253b-555d-9ae5-4de3b4b4aadf",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:cc47bd63d921f238f00ef654e5c996a24abeeb01e6659a7423931f7b1e01c2fa",
+      "record": "INV-86H6NP",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-29T15:58:50+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L4",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "0e3efc60-253b-555d-9ae5-4de3b4b4aadf",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:5041311f1511a6eaf52297f02aa2eeff3c3e878535873e6ee06bb3efd4cf9788",
+      "record": "INV-8YZEEZ",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-29T15:58:50+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L4",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "0e3efc60-253b-555d-9ae5-4de3b4b4aadf",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:fff4ccfa192cf10def5846fbf174f655548390ac94cc73c3b2e2f6b1d861126d",
+      "record": "INV-AG086Z",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-29T15:58:50+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L4",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "0e3efc60-253b-555d-9ae5-4de3b4b4aadf",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:a1ee0cd98fc0a5bfef6cecbccba101095f7c60c7b32623985fb5e52e68162b4b",
+      "record": "INV-AYMK61",
+      "revision": 3,
+      "writer": {
+        "at": "2026-11-29T15:58:50+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L4",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "0e3efc60-253b-555d-9ae5-4de3b4b4aadf",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:a68e46eb273afc7ac1e7ce6617c1612d3196fd91f84d50e837c22005fb28f813",
+      "record": "INV-EE0CH3",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-29T15:58:50+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L4",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "0e3efc60-253b-555d-9ae5-4de3b4b4aadf",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:d7cc3de9d1bbf8276954e62da40ace30cd2627092239b2cc00e18d8dc1311dcc",
+      "record": "INV-TPVGD9",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-29T15:58:50+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L4",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "0e3efc60-253b-555d-9ae5-4de3b4b4aadf",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:037cb7f89c362f17beca0f09b55df5bef8007a52b0166228b50dd2a3497047ce",
+      "record": "INV-WQF7HK",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-29T15:58:50+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L4",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "0e3efc60-253b-555d-9ae5-4de3b4b4aadf",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:4680572c37ae63e1607a21036dd7ff672946f27e44c774d5ef4bd209414a9cc6",
+      "record": "WKN-97CD8S",
+      "revision": 3,
+      "writer": {
+        "at": "2026-11-29T16:49:30+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L4",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "0e3efc60-253b-555d-9ae5-4de3b4b4aadf",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    }
+  ]
+}

@@ -48,7 +48,9 @@ No Domain Documentation source is configured for this memory root. The governing
 - The reducer consumes the R16 telemetry event vocabulary and catalog payloads. [2]
 - The reducer produces the measured vocabulary records defined in the replay models module. [3]
 - The span reduction is delegated to the deterministic span analyzer. [4]
+
 - Refusal raises the shared certification contract error. [5]
+
 - The public subpackage facade re-exports the reducer. [6]
 
 ### Cross-Repo References
