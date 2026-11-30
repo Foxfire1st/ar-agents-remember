@@ -2483,12 +2483,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b4d82be5a51b07c028d204dcf9b2512f77a40840",
+            "blob": "4ca03c0e8bc4ea930705a4633f4de06612a84cdf",
             "content": "sha256:ba185413338dc9750bbf453cc46a452c2dea896eb0f7043b7b1af5ed33bca1a8",
             "locator": {
-              "end": 526,
+              "end": 528,
               "kind": "line_range",
-              "start": 435
+              "start": 437
             },
             "path": "mcp/tests/test_capsule_serving_surface.py"
           },
@@ -2501,7 +2501,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b4d82be5a51b07c028d204dcf9b2512f77a40840",
+            "blob": "4ca03c0e8bc4ea930705a4633f4de06612a84cdf",
             "content": "sha256:5648d5b6e1c8200caad56717af8affec2584f1fd9a7a9ceee33399aeaa5805c6",
             "locator": {
               "kind": "symbol",
@@ -2518,12 +2518,10 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b4d82be5a51b07c028d204dcf9b2512f77a40840",
-            "content": "sha256:b1902e74eec10a57972abc8d0b6ebf43aa04df3183d0e7bf451bed44e747bee5",
+            "blob": "4ca03c0e8bc4ea930705a4633f4de06612a84cdf",
+            "content": "sha256:f39336876cc8340877d82a94c7cd64760185b5785990e31b65ab855ee8d0c0cd",
             "locator": {
-              "end": 417,
-              "kind": "line_range",
-              "start": 308
+              "kind": "file"
             },
             "path": "mcp/tests/test_capsule_serving_surface.py"
           },
@@ -2536,7 +2534,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b4d82be5a51b07c028d204dcf9b2512f77a40840",
+            "blob": "4ca03c0e8bc4ea930705a4633f4de06612a84cdf",
             "content": "sha256:0dddbfa450e25ce628e01f602c9101b9ade14e60b53ec0ea6299a655393276f7",
             "locator": {
               "kind": "symbol",
@@ -5538,8 +5536,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "125dbd7bb494997b684f79d63415482ecbdab0f3",
-            "content": "sha256:dbdb1c28a00b9672798dc11a72a053f5936e1c8918381fb76194ae8ad9e83921",
+            "blob": "2d2d9628c1a624c07a1e8db21e45e3f91dd9ae30",
+            "content": "sha256:303d7cd1f5c94e1a5e93866d981fd37169b57bfec774d116eb88504e0eaffdc6",
             "locator": {
               "kind": "file"
             },
@@ -6135,8 +6133,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "125dbd7bb494997b684f79d63415482ecbdab0f3",
-            "content": "sha256:dbdb1c28a00b9672798dc11a72a053f5936e1c8918381fb76194ae8ad9e83921",
+            "blob": "2d2d9628c1a624c07a1e8db21e45e3f91dd9ae30",
+            "content": "sha256:303d7cd1f5c94e1a5e93866d981fd37169b57bfec774d116eb88504e0eaffdc6",
             "locator": {
               "kind": "file"
             },
@@ -6523,12 +6521,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b4d82be5a51b07c028d204dcf9b2512f77a40840",
+            "blob": "4ca03c0e8bc4ea930705a4633f4de06612a84cdf",
             "content": "sha256:dc1997b9a719212e1e7531f7db241b331af3584d61baf081aed7b31c2b7bf5ec",
             "locator": {
-              "end": 526,
+              "end": 528,
               "kind": "line_range",
-              "start": 440
+              "start": 442
             },
             "path": "mcp/tests/test_capsule_serving_surface.py"
           },
@@ -6541,7 +6539,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b4d82be5a51b07c028d204dcf9b2512f77a40840",
+            "blob": "4ca03c0e8bc4ea930705a4633f4de06612a84cdf",
             "content": "sha256:7f8dabee218e05a3017e2d1037303ccb061d883f63e0039f70394874c98f559d",
             "locator": {
               "end": 153,
@@ -6554,7 +6552,7 @@
         },
         {
           "anchor": {
-            "blob": "b4d82be5a51b07c028d204dcf9b2512f77a40840",
+            "blob": "4ca03c0e8bc4ea930705a4633f4de06612a84cdf",
             "content": "sha256:5648d5b6e1c8200caad56717af8affec2584f1fd9a7a9ceee33399aeaa5805c6",
             "locator": {
               "end": 187,
@@ -6572,7 +6570,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b4d82be5a51b07c028d204dcf9b2512f77a40840",
+            "blob": "4ca03c0e8bc4ea930705a4633f4de06612a84cdf",
             "content": "sha256:0dddbfa450e25ce628e01f602c9101b9ade14e60b53ec0ea6299a655393276f7",
             "locator": {
               "kind": "symbol",
@@ -7756,12 +7754,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b4d82be5a51b07c028d204dcf9b2512f77a40840",
+            "blob": "4ca03c0e8bc4ea930705a4633f4de06612a84cdf",
             "content": "sha256:dc1997b9a719212e1e7531f7db241b331af3584d61baf081aed7b31c2b7bf5ec",
             "locator": {
-              "end": 526,
+              "end": 528,
               "kind": "line_range",
-              "start": 440
+              "start": 442
             },
             "path": "mcp/tests/test_capsule_serving_surface.py"
           },
@@ -7774,7 +7772,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b4d82be5a51b07c028d204dcf9b2512f77a40840",
+            "blob": "4ca03c0e8bc4ea930705a4633f4de06612a84cdf",
             "content": "sha256:7f8dabee218e05a3017e2d1037303ccb061d883f63e0039f70394874c98f559d",
             "locator": {
               "end": 153,
@@ -7787,7 +7785,7 @@
         },
         {
           "anchor": {
-            "blob": "b4d82be5a51b07c028d204dcf9b2512f77a40840",
+            "blob": "4ca03c0e8bc4ea930705a4633f4de06612a84cdf",
             "content": "sha256:5648d5b6e1c8200caad56717af8affec2584f1fd9a7a9ceee33399aeaa5805c6",
             "locator": {
               "end": 187,
@@ -7805,12 +7803,10 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b4d82be5a51b07c028d204dcf9b2512f77a40840",
-            "content": "sha256:b1902e74eec10a57972abc8d0b6ebf43aa04df3183d0e7bf451bed44e747bee5",
+            "blob": "4ca03c0e8bc4ea930705a4633f4de06612a84cdf",
+            "content": "sha256:f39336876cc8340877d82a94c7cd64760185b5785990e31b65ab855ee8d0c0cd",
             "locator": {
-              "end": 417,
-              "kind": "line_range",
-              "start": 308
+              "kind": "file"
             },
             "path": "mcp/tests/test_capsule_serving_surface.py"
           },
@@ -7823,7 +7819,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b4d82be5a51b07c028d204dcf9b2512f77a40840",
+            "blob": "4ca03c0e8bc4ea930705a4633f4de06612a84cdf",
             "content": "sha256:0dddbfa450e25ce628e01f602c9101b9ade14e60b53ec0ea6299a655393276f7",
             "locator": {
               "kind": "symbol",

@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "d448a52246923d4b9d73dd1f2077280860f61c4f",
-    "commit": "2f4ecc18bbfca1421ed6153c46c87b04dbab59b4",
+    "codeTree": "9be0627d0d308558ad57dd5a3ed88da8e014ff41",
+    "commit": "36aaf9900518e572e63d47a42cb2e659dba4d9e8",
     "role": "curator",
-    "statement": "Re-confirmed docs/reference/repository-certification-profile.md at the rebound candidate d448a522 on base 2f4ecc18b (DEP-R14@v1): its format, refusal-code, gate, decoder and artifact claims still match the moved certification modules, and its published-artifact and timeout paragraphs now match clean_executor.py's coverage-sibling exclusion and its exit-124 timeout state, with every recorded link resolving at the new tree.",
-    "task": "261125-DEP-L15",
+    "statement": "Re-confirmed docs/reference/repository-certification-profile.md at the L21 re-synced pair (code 9be0627d on 36aaf990): its format, refusal-code, gate, decoder, artifact, published-artifact and timeout claims still match the certification modules and clean_executor, and its two moved links (mcp/certification-profile-v1.json and mcp/pyproject.toml) now resolve at the L13/L21 merged profile and the Ruff 0.17.6 declaration.",
+    "task": "261125-DEP-L21",
     "uncommitted": true
   },
   "document": "docs/reference/repository-certification-profile.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 16,
+  "revision": 17,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -96,7 +96,7 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "cd7f6708ec970dbebddc32d7ec96643bd469bfaf",
+      "blob": "06bd44820ef13fcc3fb06126ea50aeae3836e7fd",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -128,20 +128,20 @@
       "path": ".dagger/src/agents_remember_quality/profile_execution.py"
     },
     {
-      "blob": "1268afe99afbaf53d80c81aa434c3132f94db172",
+      "blob": "3031d7375138a639cb806dee896556e7e8d12b14",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     }
   ],
   "writer": {
-    "at": "2026-11-30T13:51:08+01:00",
+    "at": "2026-11-30T17:12:05+01:00",
     "by": "agent",
     "effort": "unknown",
     "harness": "hermes",
-    "leaf": "261125-DEP-L15",
-    "model": "deepseek:deepseek-flash",
+    "leaf": "261125-DEP-L21",
+    "model": "opencode-go:deepseek-v4.1-flash",
     "role": "curator",
-    "seat": "ac8926a9-61dd-491b-9b6d-d2b1b55b84c2",
+    "seat": "a6354070-d6d6-406c-abed-1343ff01365a",
     "task": "261125-DEP",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"

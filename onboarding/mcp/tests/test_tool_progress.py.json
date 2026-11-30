@@ -3,8 +3,8 @@
   "proves": [
     {
       "anchor": {
-        "blob": "2d40fbf6233426f2fe4cc0b1738ce69d25422f75",
-        "content": "sha256:cb0c1d022d2a3cb3661316732cda6a208bca7677f9c3a236689e733960fe2929",
+        "blob": "1f48694064449b83596fe57f738577b57a1f48e4",
+        "content": "sha256:a2facb1a125c3592dfabc452caf3f5adf52015c743d2603cedef8ec892d4cfc5",
         "locator": {
           "kind": "symbol",
           "name": "test_cancelling_the_call_still_drains_the_reporter"
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "2d40fbf6233426f2fe4cc0b1738ce69d25422f75",
+        "blob": "1f48694064449b83596fe57f738577b57a1f48e4",
         "content": "sha256:16da3ae364ad826ee40a365cf52e884e95d0e1ed6714e813a381ed362e5bfc7a",
         "locator": {
           "kind": "symbol",
@@ -37,8 +37,8 @@
     },
     {
       "anchor": {
-        "blob": "2d40fbf6233426f2fe4cc0b1738ce69d25422f75",
-        "content": "sha256:e181994cee96ccb21e1b6b208d500910e0b7aa00e8ec8ca5b686fccbd9fb519c",
+        "blob": "1f48694064449b83596fe57f738577b57a1f48e4",
+        "content": "sha256:87452935c1f091bbebd52736241674b5788ad30d2bda32d8899941784c5ae47b",
         "locator": {
           "kind": "symbol",
           "name": "test_a_failing_server_progress_delivery_never_aborts_the_call"
@@ -54,8 +54,8 @@
     },
     {
       "anchor": {
-        "blob": "2d40fbf6233426f2fe4cc0b1738ce69d25422f75",
-        "content": "sha256:ea735bd95ac087682765c39c471c97c2cf934e9a84bca2b9824af85d9d6b885d",
+        "blob": "1f48694064449b83596fe57f738577b57a1f48e4",
+        "content": "sha256:a72ccd90c4e8598740027a5431e89fc3e67452b7ce078205346d98fa3b09c023",
         "locator": {
           "kind": "symbol",
           "name": "test_the_scope_heartbeats_the_current_phase_and_unbinds_on_exit"
@@ -71,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "2d40fbf6233426f2fe4cc0b1738ce69d25422f75",
+        "blob": "1f48694064449b83596fe57f738577b57a1f48e4",
         "content": "sha256:6361b6d1d2d239033e4725c693881e6e1420d31a041c866a7d4d0ae86c70f963",
         "locator": {
           "kind": "symbol",
@@ -88,7 +88,7 @@
     },
     {
       "anchor": {
-        "blob": "2d40fbf6233426f2fe4cc0b1738ce69d25422f75",
+        "blob": "1f48694064449b83596fe57f738577b57a1f48e4",
         "content": "sha256:034f010cd975888f1b781650a90932084232e7457e23facdb461a149c08b6677",
         "locator": {
           "kind": "symbol",
@@ -105,7 +105,7 @@
     },
     {
       "anchor": {
-        "blob": "2d40fbf6233426f2fe4cc0b1738ce69d25422f75",
+        "blob": "1f48694064449b83596fe57f738577b57a1f48e4",
         "content": "sha256:4db3ffdfdca08320b753339e768b0923cb2009074302d91d7e2468442b580ab4",
         "locator": {
           "kind": "symbol",
@@ -122,7 +122,7 @@
     },
     {
       "anchor": {
-        "blob": "2d40fbf6233426f2fe4cc0b1738ce69d25422f75",
+        "blob": "1f48694064449b83596fe57f738577b57a1f48e4",
         "content": "sha256:b14aadf798675b9af7d3188c35cadadd67ded29a2cc8a441d73be9ff9c4f871b",
         "locator": {
           "kind": "symbol",
@@ -139,7 +139,7 @@
     },
     {
       "anchor": {
-        "blob": "2d40fbf6233426f2fe4cc0b1738ce69d25422f75",
+        "blob": "1f48694064449b83596fe57f738577b57a1f48e4",
         "content": "sha256:8ab0b72372994f4b01e4a75c8f4fb53c082be27d64cf97de4858342a6ede8a91",
         "locator": {
           "kind": "symbol",
@@ -156,7 +156,7 @@
     },
     {
       "anchor": {
-        "blob": "2d40fbf6233426f2fe4cc0b1738ce69d25422f75",
+        "blob": "1f48694064449b83596fe57f738577b57a1f48e4",
         "content": "sha256:ddd643f1c9b1da756347711d86e8eb0fd7b2c74b78c549d49fe60641e1c7025c",
         "locator": {
           "kind": "symbol",
@@ -173,7 +173,7 @@
     },
     {
       "anchor": {
-        "blob": "2d40fbf6233426f2fe4cc0b1738ce69d25422f75",
+        "blob": "1f48694064449b83596fe57f738577b57a1f48e4",
         "content": "sha256:4ce04a2d1dff49efacd8959468b1c54ca1d3ad3ea8410ea7054a4913cd948d3f",
         "locator": {
           "kind": "symbol",
@@ -190,7 +190,7 @@
     },
     {
       "anchor": {
-        "blob": "2d40fbf6233426f2fe4cc0b1738ce69d25422f75",
+        "blob": "1f48694064449b83596fe57f738577b57a1f48e4",
         "content": "sha256:85cd0e3681b62153a4ab6fac6bc2576f862e0f8df87a5d685067a2e35576ab3f",
         "locator": {
           "kind": "symbol",
@@ -213,7 +213,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2d40fbf6233426f2fe4cc0b1738ce69d25422f75",
+            "blob": "1f48694064449b83596fe57f738577b57a1f48e4",
             "content": "sha256:8ab0b72372994f4b01e4a75c8f4fb53c082be27d64cf97de4858342a6ede8a91",
             "locator": {
               "kind": "symbol",
@@ -229,8 +229,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2d40fbf6233426f2fe4cc0b1738ce69d25422f75",
-            "content": "sha256:cb0c1d022d2a3cb3661316732cda6a208bca7677f9c3a236689e733960fe2929",
+            "blob": "1f48694064449b83596fe57f738577b57a1f48e4",
+            "content": "sha256:a2facb1a125c3592dfabc452caf3f5adf52015c743d2603cedef8ec892d4cfc5",
             "locator": {
               "kind": "symbol",
               "name": "test_cancelling_the_call_still_drains_the_reporter"
@@ -245,7 +245,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2d40fbf6233426f2fe4cc0b1738ce69d25422f75",
+            "blob": "1f48694064449b83596fe57f738577b57a1f48e4",
             "content": "sha256:4ce04a2d1dff49efacd8959468b1c54ca1d3ad3ea8410ea7054a4913cd948d3f",
             "locator": {
               "kind": "symbol",
@@ -261,8 +261,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2d40fbf6233426f2fe4cc0b1738ce69d25422f75",
-            "content": "sha256:ea735bd95ac087682765c39c471c97c2cf934e9a84bca2b9824af85d9d6b885d",
+            "blob": "1f48694064449b83596fe57f738577b57a1f48e4",
+            "content": "sha256:a72ccd90c4e8598740027a5431e89fc3e67452b7ce078205346d98fa3b09c023",
             "locator": {
               "kind": "symbol",
               "name": "test_the_scope_heartbeats_the_current_phase_and_unbinds_on_exit"

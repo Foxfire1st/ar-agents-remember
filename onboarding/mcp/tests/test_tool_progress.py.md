@@ -30,6 +30,7 @@ Exercises `application/tool_progress.py`, `mcp/tool_progress.py`, `application/t
 ## Evidence
 
 - A real stdio session emits progress frames only when the client supplied a progress token. [1]
-- Cancelling the call still drains the reporter before the call returns. [2]
 - A live sync reports its phases and writes their durations to the daily log, outside the inline answer. [3]
+
+- Cancelling the call still drains the reporter before the call returns. [2]
 - The scope heartbeats the current phase and unbinds the sender on exit. [4]

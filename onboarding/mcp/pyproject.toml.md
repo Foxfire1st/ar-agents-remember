@@ -35,7 +35,7 @@ adaptive behaviour, not for the daemon to run at all. The webstack is a **core**
 extra) so `agents-remember dashboard` works on a plain install. Development-only
 quality tools live under the `dev` optional dependency group: Coverage.py, httpx
 (the FastAPI `TestClient` backend), pytest, pytest-cov, pytest-xdist, Pyrefly (`>=1.5.0,<2`), Radon, and Ruff.
-Ruff declares the range `>=0.16.1,<0.17`, so a worktree and a package-dev
+Ruff declares the range `>=0.17.6,<0.18`, so a worktree and a package-dev
 environment resolve the same minor line from the lock and a patch release inside it needs no
 declaration change.
 The xdist range is deliberately bounded to major version 3 because root pytest `addopts` owns

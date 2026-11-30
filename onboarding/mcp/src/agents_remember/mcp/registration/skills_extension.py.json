@@ -137,7 +137,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b4d82be5a51b07c028d204dcf9b2512f77a40840",
+            "blob": "4ca03c0e8bc4ea930705a4633f4de06612a84cdf",
             "content": "sha256:07b2d018f61e7eee032ab39fac5eab11793315e6ce434103eabbc38475ee366b",
             "locator": {
               "end": 383,
@@ -155,12 +155,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b4d82be5a51b07c028d204dcf9b2512f77a40840",
+            "blob": "4ca03c0e8bc4ea930705a4633f4de06612a84cdf",
             "content": "sha256:c70f7aaf65c92f80460bbd260111275a4aa9c7905bc9e47986395cbd2f92591d",
             "locator": {
-              "end": 526,
+              "end": 528,
               "kind": "line_range",
-              "start": 510
+              "start": 512
             },
             "path": "mcp/tests/test_capsule_serving_surface.py"
           },
