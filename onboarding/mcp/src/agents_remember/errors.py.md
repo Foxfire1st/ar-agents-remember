@@ -14,6 +14,8 @@ Defines the common typed failure vocabulary used by certification, memory, lifec
 
 `LockCapabilityError` names a failed resource-filesystem exclusion capability. The shared kernel lock raises it without assigning a coordinator role or registry policy. Control-plane callers translate it to `UnsafeLockFilesystemError`; the Dagger registry translates it to `DaggerRuntimeAuthorityError` with finding `runtime-authority-registry-lock-unsafe`.
 
+`IndexBudgetError` names an invalid knowledge-index working-set budget: a negative size, a guarantee above its ceiling or a ceiling above the total is refused at construction with the repair (raise the total or lower the ceiling, and so on), so no cache is built on a triple that cannot hold together.
+
 `CertificationContractError` recursively freezes findings, including nested mappings and sequences. Profile admission, unavailable executor prerequisites, contradictory readiness, and invalid shared Dagger authority remain separate subclasses with stable statuses. `DaggerRuntimeAuthorityError` covers invalid declarations, connection-only inspection failures, authority conflicts and live-owner transition barriers before executor launch.
 
 Task-intent failures carry an explicit next action. Seat occupancy, dispatch evidence, dispatch locking and structural routing retain separate error types. Configured-contract authority errors expose the failing authority cell; reread errors retain a closed reason and bounded expected/observed facts rather than leaking backend exception input.
@@ -148,7 +150,9 @@ No cross-repository evidence is required for these file-local claims.
 - The consumer that turns this family into a value with an explanation instead of an escaping exception. [10]
 
 
+
 - **The tokenizer vocabulary and the grammar an install cannot supply: the counter's missing vendored vocabulary and a citation check's missing grammar, each raised rather than downloaded or approximated.** Current anchors: `TokenizerVocabularyError`, `GrammarUnavailableError`. The earlier `ConversationCompositionError`, `HarnessAdapterDisconnectedError` and `NativeHistoryLimitExceeded` names are historical, not classes in this source. [5]
+
 
 
 - **The retention owner's typed failure, whose status distinguishes a ref the record never held, a ref that has moved and a ref that could not be deleted.**  Anchor: `CodeObjectRetentionError` [18]

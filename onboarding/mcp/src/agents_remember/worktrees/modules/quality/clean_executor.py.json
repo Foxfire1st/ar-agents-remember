@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "8634c5737fc80f98a695df3620a2c6910fb459f0",
+        "blob": "23967965354dc31075f60ca4f1d3988a190345c2",
         "content": "sha256:efbd5ee7988303bb4656623f70949144bef2de11bb4d4249a0a7f831e3cb8bc3",
         "locator": {
           "kind": "symbol",
@@ -26,7 +26,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8634c5737fc80f98a695df3620a2c6910fb459f0",
+            "blob": "23967965354dc31075f60ca4f1d3988a190345c2",
             "content": "sha256:5c7497fcb8a8a3471c1b6f484588e8bf608e298741dad1ab50a89340f6f2c910",
             "locator": {
               "kind": "symbol",
@@ -37,7 +37,7 @@
         },
         {
           "anchor": {
-            "blob": "8634c5737fc80f98a695df3620a2c6910fb459f0",
+            "blob": "23967965354dc31075f60ca4f1d3988a190345c2",
             "content": "sha256:6b6356c129d7162ba9d96104f1b079a1eec06042046cd0d4983fc705a87206e6",
             "locator": {
               "kind": "symbol",
@@ -82,11 +82,65 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8634c5737fc80f98a695df3620a2c6910fb459f0",
+            "blob": "23967965354dc31075f60ca4f1d3988a190345c2",
             "content": "sha256:6b6356c129d7162ba9d96104f1b079a1eec06042046cd0d4983fc705a87206e6",
             "locator": {
               "kind": "symbol",
               "name": "_executor_command"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "12": {
+      "note": "A timed-out pipeline is written as the timeout phase and annotated in the causal report, without certifying evidence.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "23967965354dc31075f60ca4f1d3988a190345c2",
+            "content": "sha256:b9460a3a39dda08a1fc3b6cb97e0a56613b9b4ce9ff14e0cd9cb5e114ddd5761",
+            "locator": {
+              "kind": "symbol",
+              "name": "_annotate_causal_timeout"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "23967965354dc31075f60ca4f1d3988a190345c2",
+            "content": "sha256:2f5d2194c4615ff1b9d88065d5685ff19a9957b008f963ab15fc3baabd9d5a68",
+            "locator": {
+              "kind": "symbol",
+              "name": "_publish_executor_outcome"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "13": {
+      "note": "Coverage parallel-worker siblings of a declared coverage.data artifact are housekeeping, not exported inventory.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "23967965354dc31075f60ca4f1d3988a190345c2",
+            "content": "sha256:5dcc10fbe0dd9ef009beca4fb774e31354ceb89b676103409f65add84bd8c02c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_coverage_parallel_housekeeping"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "23967965354dc31075f60ca4f1d3988a190345c2",
+            "content": "sha256:b622161b78defea102f846dc011fe326b71fc32742ff09d6b64ace3771ca76ae",
+            "locator": {
+              "kind": "symbol",
+              "name": "_validated_export_inventory"
             }
           },
           "kind": "code"
@@ -98,7 +152,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8634c5737fc80f98a695df3620a2c6910fb459f0",
+            "blob": "23967965354dc31075f60ca4f1d3988a190345c2",
             "content": "sha256:4797ef19d89ea48d73e320143a528d48fd4b46a211395d1a65e85b4a9c7192fa",
             "locator": {
               "kind": "symbol",
@@ -114,7 +168,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8634c5737fc80f98a695df3620a2c6910fb459f0",
+            "blob": "23967965354dc31075f60ca4f1d3988a190345c2",
             "content": "sha256:efbd5ee7988303bb4656623f70949144bef2de11bb4d4249a0a7f831e3cb8bc3",
             "locator": {
               "kind": "symbol",
@@ -137,12 +191,12 @@
         },
         {
           "anchor": {
-            "blob": "8634c5737fc80f98a695df3620a2c6910fb459f0",
+            "blob": "23967965354dc31075f60ca4f1d3988a190345c2",
             "content": "sha256:b4bac8c8e1399315494e84507a5155c8c19d071010a3c373a3786a8ec2f789c5",
             "locator": {
-              "end": 398,
+              "end": 403,
               "kind": "line_range",
-              "start": 350
+              "start": 355
             }
           },
           "kind": "code"
@@ -167,8 +221,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8634c5737fc80f98a695df3620a2c6910fb459f0",
-            "content": "sha256:1c7473a036cffcde38ae8787ba75f20961518fee9bd19f7ade8d5e73a6157069",
+            "blob": "23967965354dc31075f60ca4f1d3988a190345c2",
+            "content": "sha256:2f5d2194c4615ff1b9d88065d5685ff19a9957b008f963ab15fc3baabd9d5a68",
             "locator": {
               "kind": "symbol",
               "name": "_publish_executor_outcome"
@@ -178,7 +232,7 @@
         },
         {
           "anchor": {
-            "blob": "8634c5737fc80f98a695df3620a2c6910fb459f0",
+            "blob": "23967965354dc31075f60ca4f1d3988a190345c2",
             "content": "sha256:da7ca1d6910652fff749faedfebf76f417e8f43cce522f2b3cc2ce537c2b7c1b",
             "locator": {
               "kind": "symbol",
@@ -190,16 +244,15 @@
       ]
     },
     "5": {
-      "note": "Publish one immutable evidence generation, then atomically point readers at it.\n\nAnchor: \"def _publish_reports\"",
+      "note": "Publish one immutable evidence generation, then atomically point readers at it.",
       "targets": [
         {
           "anchor": {
-            "blob": "8634c5737fc80f98a695df3620a2c6910fb459f0",
-            "content": "sha256:13451b32599b14c9f5d260e27c75591cf91f338c8b39a81190ebc27c94ac964f",
+            "blob": "23967965354dc31075f60ca4f1d3988a190345c2",
+            "content": "sha256:aa815241a7b05f2fb4fbfe1e18c9f9b7fd6481cb6c3e984cbcc2700eb52445a4",
             "locator": {
-              "end": 547,
-              "kind": "line_range",
-              "start": 452
+              "kind": "symbol",
+              "name": "_publish_reports"
             }
           },
           "kind": "code"
@@ -207,16 +260,15 @@
       ]
     },
     "6": {
-      "note": "Export inventory validation checks the declared report members before publication.\n\nAnchor: \"def _validated_export_inventory\"",
+      "note": "Export inventory validation checks the declared report members before publication.",
       "targets": [
         {
           "anchor": {
-            "blob": "8634c5737fc80f98a695df3620a2c6910fb459f0",
-            "content": "sha256:3e19f99333a2567574790e9b5553021be51f65544088fc6830addefa26a611e6",
+            "blob": "23967965354dc31075f60ca4f1d3988a190345c2",
+            "content": "sha256:b622161b78defea102f846dc011fe326b71fc32742ff09d6b64ace3771ca76ae",
             "locator": {
-              "end": 571,
-              "kind": "line_range",
-              "start": 550
+              "kind": "symbol",
+              "name": "_validated_export_inventory"
             }
           },
           "kind": "code"
@@ -228,12 +280,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8634c5737fc80f98a695df3620a2c6910fb459f0",
+            "blob": "23967965354dc31075f60ca4f1d3988a190345c2",
             "content": "sha256:27515117f2b28a68d16859c18fdf03d9c149f9d420ac8771a9579d4266217d08",
             "locator": {
-              "end": 626,
+              "end": 706,
               "kind": "line_range",
-              "start": 611
+              "start": 691
             }
           },
           "kind": "code"
@@ -245,12 +297,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8634c5737fc80f98a695df3620a2c6910fb459f0",
+            "blob": "23967965354dc31075f60ca4f1d3988a190345c2",
             "content": "sha256:744694ff9e42c39ea3c302344332c62f33f0422b898a4337a0247b7f9f11a9c8",
             "locator": {
-              "end": 779,
+              "end": 859,
               "kind": "line_range",
-              "start": 748
+              "start": 828
             }
           },
           "kind": "code"
@@ -262,12 +314,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8634c5737fc80f98a695df3620a2c6910fb459f0",
+            "blob": "23967965354dc31075f60ca4f1d3988a190345c2",
             "content": "sha256:35ff6ece7785682d26b913b53f250514fe80e510c5e3be2b1bb2fe8e97baad0d",
             "locator": {
-              "end": 794,
+              "end": 874,
               "kind": "line_range",
-              "start": 782
+              "start": 862
             }
           },
           "kind": "code"

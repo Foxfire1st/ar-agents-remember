@@ -528,7 +528,9 @@ Historical L111 predecessor account, not the composed R113 roster: - Historical 
 
 - Named validator route policies. [330]
 
+
 - Historical source-bound reference account. A converted review compares four Git trees. Live recording pins the uncommitted candidate trees and preserves their recorded memory-base binding. [102]
+
 
 - **Historical source-bound reference account, not an operative override:** Retained reference account (no fresh execution or acceptance inferred): Root manifest/journal location authority. [290]
 
@@ -767,7 +769,7 @@ Historical L111 predecessor account, not the composed R113 roster: - Historical 
 - Retained reference account (no fresh execution or acceptance inferred): The order declares `certification` between `models` and `controlplane`, and those package tables carry matching ranks 3 and 4. Anchor: `order = [` [273]
 - Retained reference account (no fresh execution or acceptance inferred): GitHub runs the deterministic non-test gate on pull requests only; tag publishing proves main reachability instead of regating. Anchor: `Refuse a tag whose commit has not landed on main` [278]
 
-- Retained reference account (no fresh execution or acceptance inferred): The staged-quality helper refuses non-linked checkouts and unresolved conflicts, resets and stages the whole task worktree, and checks a supplied candidate tree before and after staging and after any configured hook. Its gate invokes targeted Dagger quality and checks published evidence against that supplied candidate. Ordinary transaction-only closeout does not import this helper. Anchor: `prepare_staged_code`, `gate_staged_code` [279]
+- Retained reference account (no fresh execution or acceptance inferred): The staged-quality helper refuses non-linked checkouts and unresolved conflicts, resets and stages the whole task worktree, and checks a supplied candidate tree before and after staging and after any configured hook. Its gate invokes targeted Dagger quality and checks published evidence against that supplied candidate. Ordinary transaction-only closeout does not import this helper. [279]
 
 - Core Gate-5 certificate issuance requires the exact ordered green Gate 1–4 prefix and exact memory inputs. Non-retained predecessors must match the admitted candidate and current gate-local inputs; an explicitly retained initial prefix instead preserves the admitted repository and exact predecessor lineage. This core API establishes no removed-adapter binding, and ordinary closeout does not acquire a certificate automatically. Anchor: `compile_gate_certificate`, `_require_current_predecessors`, `_require_current_certificate`, `_require_retained_prefix` [287]
 

@@ -488,12 +488,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "532fb12fd634bac7552fdd7353e9865ce339a376",
-            "content": "sha256:eb4d628f2fe30321f1b2bc175214ea37be35554bf5c19442f1f9bcbb4dd525c7",
+            "blob": "e3730d489af882e5aa1328adcdae39d8293a179c",
+            "content": "sha256:b65518bdf29005d4a60a899b7f06c863e07d32278da290b325da02517868d152",
             "locator": {
-              "end": 882,
+              "end": 880,
               "kind": "line_range",
-              "start": 856
+              "start": 855
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },

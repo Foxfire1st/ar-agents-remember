@@ -787,8 +787,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "aee246cb0e15687b5baf01465a453b611543a85c",
-            "content": "sha256:c930824e77ee6cf5e003c223a1eef040e7ed9422c3d4255de1d4e214d8357484",
+            "blob": "1268afe99afbaf53d80c81aa434c3132f94db172",
+            "content": "sha256:e3e5c8a753917fae22268b050a0d8d7b33bb01a68168fd7f74ad70793f05ced9",
             "locator": {
               "kind": "file"
             },
@@ -884,7 +884,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "03ea7fc010dbc327075cb9da7288807b4bb31673",
+            "blob": "877eeb8f0b5f1c59fe557ebbe6001c0eb8c602e4",
             "content": "sha256:1e1d4a8a1df739140262bcdae494d75c416f291d819d093fc188ceabf65bb8e0",
             "locator": {
               "kind": "symbol",
@@ -2358,7 +2358,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "94aeef70ebe94f4b3f4042c781b5461a3352a908",
+            "blob": "6df6e0cf48ee268de5c0430493cbc7140c3cb710",
             "content": "sha256:8d2cdc2c8974142bc9972b5768feccd855dacd33a33b7ed6cc31a21a9fdaf4bd",
             "locator": {
               "kind": "symbol",
@@ -4257,8 +4257,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "aee246cb0e15687b5baf01465a453b611543a85c",
-            "content": "sha256:c930824e77ee6cf5e003c223a1eef040e7ed9422c3d4255de1d4e214d8357484",
+            "blob": "1268afe99afbaf53d80c81aa434c3132f94db172",
+            "content": "sha256:e3e5c8a753917fae22268b050a0d8d7b33bb01a68168fd7f74ad70793f05ced9",
             "locator": {
               "kind": "file"
             },
@@ -4327,8 +4327,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "138ba0a694646332bf4af6a9e7385dde088a7f0b",
-            "content": "sha256:86458aa87a94a4499035ec33715d7dfeafd9bb8bf0f2b4ff522f48b7840af52d",
+            "blob": "eee438f8e8183d5860b7620be2be14018f7a88f0",
+            "content": "sha256:8906ab0b7319050c3a03d7bf9bf6e3630a589302453274a9419c5f4bb3ad1269",
             "locator": {
               "kind": "file"
             },
@@ -6742,14 +6742,15 @@
       ]
     },
     "87": {
-      "note": "**Retained historical source account — superseded by the current route account:** The command's report and exit statuses.\n\nAnchor: `run`",
+      "note": "**Retained historical source account — superseded by the current route account:** The command's report and exit statuses.",
       "targets": [
         {
           "anchor": {
-            "blob": "6f8a1b5f2e12e8aabdd86ebd9ce6cd08658bed0d",
-            "content": "sha256:8fa8066f8dd699a35d0ec87335fe4b84391e0176bd5d71accbcd722b2b10701b",
+            "blob": "0b1b8df603c67c119e171343c1a99b158893e166",
+            "content": "sha256:bd36bba591fb309489798b0af230731f56943d3c117b0ada805ebac03fa20838",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "run"
             },
             "path": "mcp/src/agents_remember/cli/knowledge_index.py"
           },

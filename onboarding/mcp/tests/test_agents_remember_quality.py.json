@@ -1,5 +1,24 @@
 {
   "path": "mcp/tests/test_agents_remember_quality.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "54886710f76cde3bf9249f7eeb22899e084f49c7",
+        "content": "sha256:d3b6ea5b255f4032788b523e205b437151acdfcbd9625d6ac6093c3f31ca8fe1",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_dagger_quality_red_gate_one_still_terminalizes_every_gate_one_sibling"
+        }
+      },
+      "facet": "Proves the Gate-1 rail set compiled from the shipped certification profile equals the 22 declared rails, with no provider-runtime rail among them, and that the Dagger module executes that set under the admitted runtime-authority digest.",
+      "id": "PRF-ER8AYM",
+      "invariant": "INV-BXWQRD",
+      "origin": {
+        "handoffEntry": "cur-20-bxwqrd-proof",
+        "leaf": "261125-DEP-L20"
+      }
+    }
+  ],
   "realizes": [],
   "references": {
     "1": {
@@ -7,8 +26,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "92a94834f84cb59b5f479497987b4f69be1b99a5",
-            "content": "sha256:f179c01ac2b786d35c5c41c4813dcc0b60600e413c3df2d069d077e3d43348c5",
+            "blob": "f775af2503f9267308853e1359a7f26fe95dc780",
+            "content": "sha256:bfd0fd0ec20533a8ba327bab3d6861aadbc8ac5e852c71d90aa5e040bed91488",
             "locator": {
               "kind": "file"
             }
@@ -22,7 +41,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "92a94834f84cb59b5f479497987b4f69be1b99a5",
+            "blob": "f775af2503f9267308853e1359a7f26fe95dc780",
             "content": "sha256:92ca0b9e8a2a2db963af56358895358a7369c2353e159341f830774bdf30abf4",
             "locator": {
               "kind": "symbol",
@@ -38,11 +57,27 @@
       "targets": [
         {
           "anchor": {
-            "blob": "92a94834f84cb59b5f479497987b4f69be1b99a5",
+            "blob": "f775af2503f9267308853e1359a7f26fe95dc780",
             "content": "sha256:d3b6ea5b255f4032788b523e205b437151acdfcbd9625d6ac6093c3f31ca8fe1",
             "locator": {
               "kind": "symbol",
               "name": "test_dagger_quality_red_gate_one_still_terminalizes_every_gate_one_sibling"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "A timed-out terminal result reports its timed-out steps and the timeout failure detail.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f775af2503f9267308853e1359a7f26fe95dc780",
+            "content": "sha256:7853382bea458dac8616eb3c8dc7264795580ad727ce05eb43bc70ffbcaf750a",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_timeout_terminal_result_reports_timeout"
             }
           },
           "kind": "test"

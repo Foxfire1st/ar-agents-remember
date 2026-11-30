@@ -31,8 +31,9 @@ leaves:
   else `_recorded_trees` over the recorded memory range.
 - `_recorded_trees` builds a `ReviewTreeComparisonRecord` of four committed sides with `task_id` from
   `review_task_id` (the task directory name, ruling 2026-09-30T02:32:42 (a)) and a converted base when the memory
-  base is unconverted, and opens it through `reopened_trees`; any unresolved endpoint returns the legacy detail
-  instead.
+  base is unconverted, and opens it through `reopened_trees` with the contract's `master_claim(contract)`, so a
+  legacy pair's built sides are attributed to the master that holds the record; any unresolved endpoint returns the
+  legacy detail instead.
 - `_legacy` composes a `ReviewCandidateResolution` whose two databases name paths under
   `.review-knowledge-unavailable/` that are never created, whose code sides are the recorded trees, and whose
   `knowledge_unavailable` carries `(side, "legacy-unavailable", detail)` for both sides.
@@ -73,13 +74,19 @@ No configured live documentation source was available for this pass.
 
 - The state word and the detail a pre-conversion comparison reports. [1]
 
+
 - A closed leaf of a converted repository with no tree record: generation, recorded range, or refusal. [2]
 
+
 - The newest or named generation, read as a record. [3]
+
 - Converted recorded endpoints become a committed four-tree comparison named by the task directory. [4]
+
 - The code sides kept and both knowledge sides `legacy-unavailable`, naming no file. [5]
 
+
 - The refusal, declared facts and detail of a legacy or partly unavailable comparison. [6]
+
 
 
 

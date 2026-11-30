@@ -1,0 +1,52 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "The claim is built once and threaded through the live, drafted, reopen, delivered, legacy and source-realization owners plus the cold child arguments, and the live-review, delivered-pair and child-argument cases exercise it."
+  },
+  "applicability": "Every review open that builds or reuses a memory index: live, drafted, recorded reopen, delivered comparison, legacy recorded range and contract-bound source realization.",
+  "conditions": [
+    "The claim names the master's repository, sprint name and its own task document, with the state read when the claim is made.",
+    "A cold side build receives the same claim as its parent, so a built index is attributed exactly like a warm reuse.",
+    "A delivered or legacy pair is opened with the master that holds the record, and a source-realization read with a resolved contract passes that contract's master."
+  ],
+  "exclusions": [
+    "A reader or operator cache open with no task context, which records no master and is reported unattributed.",
+    "The claim's recorded state, which a pass re-derives from the document."
+  ],
+  "id": "INV-TPVGD9",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_review_git_trees.py::test_a_live_review_is_four_trees_with_its_uncommitted_candidates_pinned_and_reused (both cold sides' sidecars name the master and repository)",
+        "mcp/tests/test_review_delivered_comparison.py::test_a_landed_leaf_opens_the_pair_it_delivered_and_keeps_its_earlier_record (repairs F2)",
+        "mcp/tests/test_review_side_build.py::test_the_child_is_told_the_masters_repository_and_document (repairs F5)"
+      ],
+      "path": "261128-LRL-L4-curator-handoff-a"
+    },
+    "handoffEntry": "LRL-R04/review-claim",
+    "leaf": "261128-LRL-L4",
+    "task": "261128-LRL"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Every review open states the master it serves, on the live, drafted, recorded reopen, delivered comparison, legacy recorded range and contract-bound source realization routes, and a cold side build receives the same claim as its parent, so a built index is attributed exactly like a warm reuse.",
+  "supersedes": [],
+  "title": "Every review open states the master whose working set it builds",
+  "writer": {
+    "at": "2026-11-29T15:58:50+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261128-LRL-L4",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "0e3efc60-253b-555d-9ae5-4de3b4b4aadf",
+    "task": "261128-LRL",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "bb377e669082a790df31606485119c2b67b7aded",
+        "blob": "b00ecc7b1c91a389e626c1c325b40c64080c50a2",
         "content": "sha256:7514ad87356100c77aec272d4b441724f18ce270c89999bb2d143006de75c566",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "bb377e669082a790df31606485119c2b67b7aded",
+        "blob": "b00ecc7b1c91a389e626c1c325b40c64080c50a2",
         "content": "sha256:11846087b191d8269d989cfd5b3a99bd004342cf47698187da57920bba1ebb36",
         "locator": {
           "kind": "symbol",
@@ -39,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "bb377e669082a790df31606485119c2b67b7aded",
-        "content": "sha256:115a098481f1a769eca59f57c92a1ce869ca4ababd50ebc034744f5fd8036aef",
+        "blob": "b00ecc7b1c91a389e626c1c325b40c64080c50a2",
+        "content": "sha256:2654b41c1cec7a704011cc13229e9d3bcbbd82ee2d23fa6e07199e51cc154e89",
         "locator": {
           "kind": "symbol",
           "name": "build_side_pair"
@@ -57,8 +57,8 @@
     },
     {
       "anchor": {
-        "blob": "bb377e669082a790df31606485119c2b67b7aded",
-        "content": "sha256:115a098481f1a769eca59f57c92a1ce869ca4ababd50ebc034744f5fd8036aef",
+        "blob": "b00ecc7b1c91a389e626c1c325b40c64080c50a2",
+        "content": "sha256:2654b41c1cec7a704011cc13229e9d3bcbbd82ee2d23fa6e07199e51cc154e89",
         "locator": {
           "kind": "symbol",
           "name": "build_side_pair"
@@ -75,8 +75,27 @@
     },
     {
       "anchor": {
-        "blob": "bb377e669082a790df31606485119c2b67b7aded",
-        "content": "sha256:115a098481f1a769eca59f57c92a1ce869ca4ababd50ebc034744f5fd8036aef",
+        "blob": "b00ecc7b1c91a389e626c1c325b40c64080c50a2",
+        "content": "sha256:d5ac6209c930b51a05808dbe9f316666e7d2efc0cff8667475f498d32d9aa4f9",
+        "locator": {
+          "end": 283,
+          "kind": "line_range",
+          "start": 260
+        }
+      },
+      "id": "RLZ-K0A13A",
+      "invariant": "INV-TPVGD9",
+      "origin": {
+        "handoffEntry": "LRL-R04/review-claim",
+        "leaf": "261128-LRL-L4"
+      },
+      "rationale": "The child invocation carries the claim's repository, name, document and state, so a cold build attributes exactly as its parent would.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "b00ecc7b1c91a389e626c1c325b40c64080c50a2",
+        "content": "sha256:2654b41c1cec7a704011cc13229e9d3bcbbd82ee2d23fa6e07199e51cc154e89",
         "locator": {
           "kind": "symbol",
           "name": "build_side_pair"
@@ -93,8 +112,8 @@
     },
     {
       "anchor": {
-        "blob": "bb377e669082a790df31606485119c2b67b7aded",
-        "content": "sha256:115a098481f1a769eca59f57c92a1ce869ca4ababd50ebc034744f5fd8036aef",
+        "blob": "b00ecc7b1c91a389e626c1c325b40c64080c50a2",
+        "content": "sha256:2654b41c1cec7a704011cc13229e9d3bcbbd82ee2d23fa6e07199e51cc154e89",
         "locator": {
           "kind": "symbol",
           "name": "build_side_pair"
@@ -111,8 +130,8 @@
     },
     {
       "anchor": {
-        "blob": "bb377e669082a790df31606485119c2b67b7aded",
-        "content": "sha256:bebaa836ac46c6dd09e718a167644fef23e6de8768a61c51160d08d7c2372021",
+        "blob": "b00ecc7b1c91a389e626c1c325b40c64080c50a2",
+        "content": "sha256:05ee374dc2a5b0ced7bc88f9445491921271127c13bb4daac2f21cdaf15567b3",
         "locator": {
           "kind": "symbol",
           "name": "main"
@@ -134,8 +153,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bb377e669082a790df31606485119c2b67b7aded",
-            "content": "sha256:115a098481f1a769eca59f57c92a1ce869ca4ababd50ebc034744f5fd8036aef",
+            "blob": "b00ecc7b1c91a389e626c1c325b40c64080c50a2",
+            "content": "sha256:2654b41c1cec7a704011cc13229e9d3bcbbd82ee2d23fa6e07199e51cc154e89",
             "locator": {
               "kind": "symbol",
               "name": "build_side_pair"
@@ -150,8 +169,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bb377e669082a790df31606485119c2b67b7aded",
-            "content": "sha256:bebaa836ac46c6dd09e718a167644fef23e6de8768a61c51160d08d7c2372021",
+            "blob": "b00ecc7b1c91a389e626c1c325b40c64080c50a2",
+            "content": "sha256:05ee374dc2a5b0ced7bc88f9445491921271127c13bb4daac2f21cdaf15567b3",
             "locator": {
               "kind": "symbol",
               "name": "main"
@@ -166,7 +185,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bb377e669082a790df31606485119c2b67b7aded",
+            "blob": "b00ecc7b1c91a389e626c1c325b40c64080c50a2",
             "content": "sha256:11846087b191d8269d989cfd5b3a99bd004342cf47698187da57920bba1ebb36",
             "locator": {
               "kind": "symbol",
@@ -182,8 +201,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bb377e669082a790df31606485119c2b67b7aded",
-            "content": "sha256:088fb5a3581104e60898ea501a844f92da3d8f016020d150b06f3c60ea0e56f9",
+            "blob": "b00ecc7b1c91a389e626c1c325b40c64080c50a2",
+            "content": "sha256:4c782b90641ec4f5f5cca69fdf16c6729e5c292287f6ec4864344cd8b2a90ca6",
             "locator": {
               "kind": "symbol",
               "name": "_spawn"
@@ -198,7 +217,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bb377e669082a790df31606485119c2b67b7aded",
+            "blob": "b00ecc7b1c91a389e626c1c325b40c64080c50a2",
             "content": "sha256:f81e08ddd7f3b4378241d93f83c62201880134f11e5ccb15fbda9880eba3fb9f",
             "locator": {
               "kind": "symbol",
@@ -210,11 +229,11 @@
       ]
     },
     "6": {
-      "note": "The child outcome carries the parent's spawn and answer readings as the side build's span.",
+      "note": "The child outcome carries the parent's spawn and answer readings as the side build's span.\n\nAnchor: `SideOutcome` `build_side_pair`",
       "targets": [
         {
           "anchor": {
-            "blob": "bb377e669082a790df31606485119c2b67b7aded",
+            "blob": "b00ecc7b1c91a389e626c1c325b40c64080c50a2",
             "content": "sha256:7514ad87356100c77aec272d4b441724f18ce270c89999bb2d143006de75c566",
             "locator": {
               "kind": "symbol",
@@ -225,8 +244,8 @@
         },
         {
           "anchor": {
-            "blob": "bb377e669082a790df31606485119c2b67b7aded",
-            "content": "sha256:115a098481f1a769eca59f57c92a1ce869ca4ababd50ebc034744f5fd8036aef",
+            "blob": "b00ecc7b1c91a389e626c1c325b40c64080c50a2",
+            "content": "sha256:2654b41c1cec7a704011cc13229e9d3bcbbd82ee2d23fa6e07199e51cc154e89",
             "locator": {
               "kind": "symbol",
               "name": "build_side_pair"

@@ -1,0 +1,79 @@
+{
+  "path": "mcp/src/agents_remember/memory/knowledge_index/budget.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "a1a013a8a7db968be4906ef874dae5f0d3b0602a",
+        "content": "sha256:c707330bb3eaa584ed5209c0f3af4a6dc9b8201e8890a1976b8d1777bf02dd01",
+        "locator": {
+          "kind": "symbol",
+          "name": "WorkingSetBudget"
+        }
+      },
+      "id": "RLZ-0W9XZG",
+      "invariant": "INV-AG086Z",
+      "origin": {
+        "handoffEntry": "LRL-R04/configuration",
+        "leaf": "261128-LRL-L4"
+      },
+      "rationale": "The dataclass holds the total, the per-master guarantee and the per-master ceiling together and refuses, in its own constructor, a negative size, a guarantee above the ceiling and a ceiling above the total.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "a1a013a8a7db968be4906ef874dae5f0d3b0602a",
+        "content": "sha256:0a9a36a0ffd84d1db9f216e03613120f793077a4057f1a7aa14577eefba4dec1",
+        "locator": {
+          "kind": "symbol",
+          "name": "plan_eviction"
+        }
+      },
+      "id": "RLZ-7EMF7H",
+      "invariant": "INV-3SZ4RV",
+      "origin": {
+        "handoffEntry": "LRL-R04/eviction-order",
+        "leaf": "261128-LRL-L4"
+      },
+      "rationale": "The pass removes in the three stated classes, least recently used first within each, stops as soon as the total fits, and never crosses an active claimant's guarantee.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "a1a013a8a7db968be4906ef874dae5f0d3b0602a",
+        "content": "sha256:3aaf909feb2345316532d802dea8661772e7350eb1d1101a7a08480c405eacd1",
+        "locator": {
+          "kind": "symbol",
+          "name": "guarantee_shortfall"
+        }
+      },
+      "id": "RLZ-E86ZPR",
+      "invariant": "INV-3SZ4RV",
+      "origin": {
+        "handoffEntry": "LRL-R04/eviction-order",
+        "leaf": "261128-LRL-L4"
+      },
+      "rationale": "The shortfall is computed from the active masters' guarantees against the total, so a state that cannot fit is reported rather than hidden.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "a1a013a8a7db968be4906ef874dae5f0d3b0602a",
+        "content": "sha256:68ea37003d802d3d2e7f4aadaa6725394e8c04079860d996503998fe2f4ef398",
+        "locator": {
+          "kind": "symbol",
+          "name": "report"
+        }
+      },
+      "id": "RLZ-KPGB19",
+      "invariant": "INV-86H6NP",
+      "origin": {
+        "handoffEntry": "LRL-R04/report",
+        "leaf": "261128-LRL-L4"
+      },
+      "rationale": "The report sums the total, the budget, each identity's usage with guarantee and ceiling, the unattributed share and the last decisions.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {},
+  "schema": "ar-onboarding-file/v1"
+}

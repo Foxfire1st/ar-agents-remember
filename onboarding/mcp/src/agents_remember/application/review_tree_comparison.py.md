@@ -13,7 +13,7 @@ tree, and reopens a recorded comparison from its tree IDs. It copies no tree and
 
 ## Code Commentary
 
-Both sides may share the existing index-cache owner, but cache construction remains inside each side's unavailable/error policy. Already unavailable sides do not touch it; construction/read failures retain named unavailable-history results. Fresh live rechecks authenticate observed HEAD as well as files and private-index evidence.
+Both sides may share the existing index-cache owner, but cache construction remains inside each side's unavailable/error policy. Already unavailable sides do not touch it; construction/read failures retain named unavailable-history results. Fresh live rechecks authenticate observed HEAD as well as files and private-index evidence. The comparison's `master_claim(contract)` rides every cache the live, drafted and reopened routes construct, so every index a review open builds is attributed to the master that holds the review.
 
 
 ### The four sides of a live comparison
@@ -83,7 +83,9 @@ Both sides may share the existing index-cache owner, but cache construction rema
 
 - The comparison, each memory side's index, the live flag and the code sides. 
 
+
 - An available live memory worktree is compared when its layout marker or the readable recorded memory base marks converted memory. A failure to establish that base returns the named memory-base refusal before capture. [23]
+
 
 - The task segment of a review ref is the task directory's name. [24]
 - The ref name and the refused segments. [25]
@@ -101,7 +103,9 @@ Both sides may share the existing index-cache owner, but cache construction rema
 - Each candidate with a ref is pinned; a refusal removes only the pins this call created. [35]
 - One pin: same tree is success, another tree is refused, a held lock is retried. [36]
 - Each memory side is opened through its tree's index. [37]
+
 - Reopening marks every tree Git cannot produce. [38]
+
 - A missing converted base is derived again and its ID compared. [39]
 - A pin another reader made is kept and not rolled back; a ref naming another tree is refused; a held lock is waited out. [40]
 - Four concurrent first reads of a new comparison give four equal answers. [41]
@@ -120,17 +124,26 @@ not move while the comparison was composed became cheaper, not weaker.
 - The record is published by an exclusive create, so a lost race answers the winning record or refuses by name instead of replacing bytes a reader already holds. 
 
 
+
 - ReviewTrees and TreeKnowledge live in the shared model owner. Live capture records its exact comparison inputs, uses create-only pins, and opens unavailable tree sides with named reasons. [46]
+
 
 
 - Retired at the fifth freeze d59c3493: mcp/src/agents_remember/models/knowledge/review_trees.py::ReviewTrees - the bytes it recorded now occur 8 times in the file, so no single home can be named and it is not given to the likelier one; mcp/src/agents_remember/application/review_tree_comparison.py::live_review_trees - the bytes it recorded now occur 3 times in the file, so no single home can be named and it is not given to the likelier one; mcp/src/agents_remember/application/review_tree_comparison.py::_live_draft - the bytes it recorded now occur 2 times in the file, so no single home can be named and it is not given to the likelier one; mcp/src/agents_remember/application/review_tree_comparison.py::recheck_memory_candidate - the bytes it recorded now occur 2 times in the file, so no single home can be named and it is not given to the likelier one; mcp/src/agents_remember/application/review_tree_comparison.py::_recorded - the bytes it recorded now occur 2 times in the file, so no single home can be named and it is not given to the likelier one. Retired means the anchor no longer stands, not that the cited subject was deleted.
 
+
 - A live review is four trees with its uncommitted candidates pinned and reused. [42]
+
 
 ## 261128-LRL-L3 The Comparison Stage And The Four Tree Ids
 
 `live_review_trees` times the recorded comparison as the `comparison` stage, and `reopen_review_trees` does the same for a numbered or latest reopen. `_open_sides` reports the comparison's four tree ids to the open's table before it opens either memory side, so the side spans name the trees they built. The observation changes no record, pin or side result.
 
+
 - The live comparison record is timed as its own stage. [47]
+
+
 - A reopen's record lookup is timed as the comparison stage too. [48]
+
+
 - The four comparison tree ids are reported to the open before either side opens. [49]

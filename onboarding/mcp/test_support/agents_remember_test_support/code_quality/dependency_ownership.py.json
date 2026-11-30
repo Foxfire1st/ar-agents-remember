@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "dd378fb0c44e8f1686fec69573abcf7d95783a14",
-        "content": "sha256:f0a172ef74f4abababf541900029aa0eb8744ef24d1d38195f25a65ff293238c",
+        "blob": "7e4d5f2ab56addb7d5706d7f0d7d51bd701358cf",
+        "content": "sha256:6d46ad15ac776593ed428840117fda401172672ec98fd1cc6dd4ed715bb68e7f",
         "locator": {
           "kind": "symbol",
           "name": "REPOSITORY_TEST_INPUT_CONSUMERS"
@@ -114,16 +114,6 @@
             "locator": {
               "kind": "symbol",
               "name": "REPOSITORY_TEST_INPUT_CONSUMERS"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "7e4d5f2ab56addb7d5706d7f0d7d51bd701358cf",
-            "content": "sha256:b95ebf4021963ec4365627c8cf35dae249c3014c51e18362dabf30ebaa933226",
-            "locator": {
-              "kind": "file"
             }
           },
           "kind": "code"

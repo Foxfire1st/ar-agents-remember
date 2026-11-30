@@ -59,7 +59,9 @@ The source owners below establish these file-local behaviors; this read does not
 - Observed and declared ownership, exact-empty distinction and refusals [6]
 
 
+
 - The layering declaration names all four consumers [7]
+
 
 
 - Transitive importer closure [2]

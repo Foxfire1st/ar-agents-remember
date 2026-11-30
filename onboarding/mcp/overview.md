@@ -18,6 +18,8 @@ The present ordinary public roster has 44 names, including mounted `knowledge_wr
 
 The shared Paseo seat policy gives a newly created Codex role seat the ordered tool allowlist of its role on its own bound task server, the same list that server advertises; an explainer seat keeps the full public roster. The explainer adds exactly its four bound tools. An ordinary Claude seat gets `server_info` for the session, and a Claude explainer also gets the four bound tools. A Codex seat retains its startup grant across resume and reload. Tools introduced by a later build require a replacement seat. Shell commands and other MCP servers follow the seat's permission mode.
 
+The `knowledge-index` command prints the cache's `budget` block beside the index answer — the 16 GiB total, the 2 GiB guarantee and 4 GiB ceiling, the shortfall and each master's repository-qualified usage — and `errors.IndexBudgetError` is the typed refusal of a triple that cannot hold together. These are the operator and failure surfaces of the working-set budget owned by `memory/knowledge_index/`.
+
 MIK-R112 replaced CGC/GrepAI retrieval with harness-native onboarding and source search, and DEP-R02@v1 (`DEC-ZGGT0G`) removed the remaining provider implementation, `contextProviders` settings surface, and old-watcher stop; `removed-stores` inventories leftover `providers/`, `logs/providers/`, and `logs/observer/providers/` directories for explicit removal.
 
 ## Hot Path Summary
@@ -487,7 +489,9 @@ Custody: the preceding sentence is detached from live reference 103; its origina
 - **Retained historical source account — superseded by the current route account:** The writer refuses an unconverted memory tree. [82] [256]
 - **Retained historical source account — superseded by the current route account:** The command reads the families and prints them; it writes nothing. [84]
 - The seven route rules in the registry. [85]
+
 - **Retained historical source account — superseded by the current route account:** The command's report and exit statuses. [87]
+
 
 
 - **Retained historical source account — superseded by the current route account:** The one dataset resolution every knowledge read applies. Anchor: `select_knowledge_dataset` [88]

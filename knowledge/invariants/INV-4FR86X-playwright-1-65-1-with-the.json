@@ -7,7 +7,7 @@
   },
   "applicability": "The Playwright version the package fetches and the version a checkout's dashboard lock pins.",
   "conditions": [
-    "Ubuntu 26.04 x86_64, where 1.60.0 with chromium-headless-shell exits 1 and 1.65.0 with chromium exits 0."
+    "Ubuntu 26.04 x86_64, where 1.60.0 with chromium-headless-shell exits 1 and 1.65.1 with chromium exits 0."
   ],
   "exclusions": [
     "macOS and other systems, which this measurement does not cover."
@@ -24,12 +24,13 @@
     "leaf": "261112-BUG-L1",
     "task": "261112-BUG"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "Playwright 1.65.0 with the chromium browser is the pinned pair that installs on Ubuntu 26.04 x86_64; 1.60.0 with chromium-headless-shell fails there with exit 1.",
+  "statement": "Playwright 1.65.1 with the chromium browser is the pinned pair that installs on Ubuntu 26.04 x86_64; 1.65.0 was the previous pin and 1.60.0 with chromium-headless-shell fails there with exit 1.",
   "supersedes": [],
+  "title": "Playwright 1.65.1 with the chromium browser is the pinned pair",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
+    "at": "2026-11-30T03:33:48+01:00",
     "by": "conversion",
     "effort": "unknown",
     "harness": "unknown",
@@ -37,14 +38,13 @@
     "model": "unknown",
     "operation": "state-conversion",
     "role": "unknown",
-    "seat": "unknown",
+    "seat": "3f60b928-b069-485c-95e2-dac05c1128e6",
     "task": "261112-BUG",
     "unknown": {
       "effort": "not recorded before writers were stamped",
       "harness": "not recorded before writers were stamped",
       "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
+      "role": "not recorded before writers were stamped"
     }
   }
 }

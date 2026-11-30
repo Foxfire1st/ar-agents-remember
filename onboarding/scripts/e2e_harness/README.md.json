@@ -102,6 +102,23 @@
           "kind": "code"
         }
       ]
+    },
+    "9": {
+      "note": "Codex 0.172.0 is the acceptance pin, not a production starter pin.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c68db00bda00b3cbc716e32df91612b77984989d",
+            "content": "sha256:e222528397a0ac03569d00bc778d3521dae604a44058615366e53e2deb0fcade",
+            "locator": {
+              "kind": "symbol",
+              "name": "CODEX_VERSION"
+            },
+            "path": ".dagger/src/agents_remember_quality/main.py"
+          },
+          "kind": "code"
+        }
+      ]
     }
   },
   "schema": "ar-onboarding-file/v1"

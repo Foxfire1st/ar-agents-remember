@@ -1,14 +1,34 @@
 {
   "path": "mcp/src/agents_remember/application/review_legacy_comparison.py",
   "proves": [],
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "33accf35fc99efae9ba19fd9d836167b189d9096",
+        "content": "sha256:eb7884ee5304d0b8d1a0f240960ac3983742d3c1d50ad4a48a26c8348d35bb08",
+        "locator": {
+          "end": 200,
+          "kind": "line_range",
+          "start": 157
+        }
+      },
+      "id": "RLZ-HJFRRT",
+      "invariant": "INV-TPVGD9",
+      "origin": {
+        "handoffEntry": "LRL-R04/review-claim",
+        "leaf": "261128-LRL-L4"
+      },
+      "rationale": "The legacy recorded-range open builds both sides from commits and passes the same master claim as any other reopen.",
+      "role": "enforcement"
+    }
+  ],
   "references": {
     "1": {
       "note": "The state word and the detail a pre-conversion comparison reports.",
       "targets": [
         {
           "anchor": {
-            "blob": "53b08953a6a22265857ca1a84dc67b3157905859",
+            "blob": "33accf35fc99efae9ba19fd9d836167b189d9096",
             "content": "sha256:cb64997378594e496a8b02957bc42daef4c8270e8a1449d4e8d833c5b046f897",
             "locator": {
               "kind": "symbol",
@@ -19,7 +39,7 @@
         },
         {
           "anchor": {
-            "blob": "53b08953a6a22265857ca1a84dc67b3157905859",
+            "blob": "33accf35fc99efae9ba19fd9d836167b189d9096",
             "content": "sha256:294a8495315960e583a646991f99df5a7ff52024532e3656be924d2ad40463c8",
             "locator": {
               "kind": "symbol",
@@ -31,25 +51,25 @@
       ]
     },
     "2": {
-      "note": "A closed leaf of a converted repository with no tree record: generation, recorded range, or refusal.\n\nAnchor: `legacy_comparison_resolution`",
+      "note": "A closed leaf of a converted repository with no tree record: generation, recorded range, or refusal.",
       "targets": [
         {
           "anchor": {
-            "blob": "53b08953a6a22265857ca1a84dc67b3157905859",
-            "content": "sha256:c6c6763e5e17304dc520f8c2ae243126304e2c2034e2b554c18835725ab09c5c",
+            "blob": "33accf35fc99efae9ba19fd9d836167b189d9096",
+            "content": "sha256:1dace3da463addb2efc206336ec61ca6220e1e7a084fbe0cadd6000e7202cb67",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "legacy_comparison_resolution"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "53b08953a6a22265857ca1a84dc67b3157905859",
-            "content": "sha256:1dace3da463addb2efc206336ec61ca6220e1e7a084fbe0cadd6000e7202cb67",
+            "blob": "33accf35fc99efae9ba19fd9d836167b189d9096",
+            "content": "sha256:bef2c5f6561e9b8874cd44c39cc9691f13b27201b0ccdc96e1e86371ad2b10d2",
             "locator": {
-              "kind": "symbol",
-              "name": "legacy_comparison_resolution"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -61,7 +81,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "53b08953a6a22265857ca1a84dc67b3157905859",
+            "blob": "33accf35fc99efae9ba19fd9d836167b189d9096",
             "content": "sha256:3738bfc491a17adf6075b55b8b6a7504299642f58a897dc58341999e1ddf3b2d",
             "locator": {
               "kind": "symbol",
@@ -73,12 +93,12 @@
       ]
     },
     "4": {
-      "note": "Converted recorded endpoints become a committed four-tree comparison named by the task directory.\n\nAnchor: `review_task_id`",
+      "note": "Converted recorded endpoints become a committed four-tree comparison named by the task directory.",
       "targets": [
         {
           "anchor": {
-            "blob": "53b08953a6a22265857ca1a84dc67b3157905859",
-            "content": "sha256:150811fd5749bb760534f133187b28ebcf7eb121090520b8a4e4083662440083",
+            "blob": "33accf35fc99efae9ba19fd9d836167b189d9096",
+            "content": "sha256:eb7884ee5304d0b8d1a0f240960ac3983742d3c1d50ad4a48a26c8348d35bb08",
             "locator": {
               "kind": "symbol",
               "name": "_recorded_trees"
@@ -93,7 +113,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "53b08953a6a22265857ca1a84dc67b3157905859",
+            "blob": "33accf35fc99efae9ba19fd9d836167b189d9096",
             "content": "sha256:ab55e678eb8601534ddddf0b103149368fc525b5ea1b814c9b83112ff634c16f",
             "locator": {
               "kind": "symbol",
@@ -109,17 +129,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "53b08953a6a22265857ca1a84dc67b3157905859",
-            "content": "sha256:c6c6763e5e17304dc520f8c2ae243126304e2c2034e2b554c18835725ab09c5c",
-            "locator": {
-              "kind": "file"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "53b08953a6a22265857ca1a84dc67b3157905859",
+            "blob": "33accf35fc99efae9ba19fd9d836167b189d9096",
             "content": "sha256:ae77b60deefe9557ee7a808748d98716b211c9805f1ec1aae449f4fecfa1e019",
             "locator": {
               "kind": "symbol",
@@ -130,7 +140,7 @@
         },
         {
           "anchor": {
-            "blob": "53b08953a6a22265857ca1a84dc67b3157905859",
+            "blob": "33accf35fc99efae9ba19fd9d836167b189d9096",
             "content": "sha256:ff62a52993891de5cffe48004f21d7c4ebf0acc0e56046afc07b6078014c4593",
             "locator": {
               "kind": "symbol",
@@ -141,11 +151,21 @@
         },
         {
           "anchor": {
-            "blob": "53b08953a6a22265857ca1a84dc67b3157905859",
+            "blob": "33accf35fc99efae9ba19fd9d836167b189d9096",
             "content": "sha256:389302ece2de90fd476dbae067700719cf3db9cef76654e15fae3b91ab16cebc",
             "locator": {
               "kind": "symbol",
               "name": "knowledge_unavailable_detail"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "33accf35fc99efae9ba19fd9d836167b189d9096",
+            "content": "sha256:bef2c5f6561e9b8874cd44c39cc9691f13b27201b0ccdc96e1e86371ad2b10d2",
+            "locator": {
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -185,7 +205,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "41911077c6f409a4cc5ab79aedb34afab5a94b47",
+            "blob": "a7b005dc894cb049aaf1a77698de94f5b5175cdd",
             "content": "sha256:9b55eadf29a65ce646de736ae75334f73985ab66938875624c03b699950950a8",
             "locator": {
               "kind": "symbol",

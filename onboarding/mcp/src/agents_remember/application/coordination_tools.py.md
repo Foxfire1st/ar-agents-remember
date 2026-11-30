@@ -63,4 +63,5 @@ The context application entry point still resolves nested active task roots and 
 `parent_task` and `leaf_id` now travel inside the `TaskRef` through the same trusted config-bound
 resolver path, preserving task-name ergonomics.
 
+
 - `AuthorityError` is the authority-violation error type the guards raise. [4]
