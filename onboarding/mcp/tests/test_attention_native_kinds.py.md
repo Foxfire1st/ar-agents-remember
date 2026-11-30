@@ -15,7 +15,7 @@ The deadline cases pin no row at 899 seconds and one at 900 — whose id carries
 published under — no row for a working or unknown task, none for a planned, completed or aborted stage, and the
 identity `task-stalled:{key}:{interval start}` with its task reference.
 
-The last case pins that a declared wait is no stall: a task whose `activity` is `waiting` yields no row whatever its stall clock (:574-580). That the stall reader itself counts no silence while a seat's declared wait has its check to come is pinned in `mcp/tests/test_attention_native_wait_clock.py`.
+The last case pins that a declared wait is no stall: a task whose `activity` is `waiting` yields no row whatever its stall clock (:598-604). A task that waits only on other agents is the exception: a `waiting` task whose every waiting seat has no `checkDueAt` and names an awaited agent stalls like a paused one, and its row's detail names each seat and the agents it waits on (`test_a_task_that_waits_only_on_an_agent_stalls_and_names_it`). That the stall reader itself counts no silence while a seat's declared wait has its check to come is pinned in `mcp/tests/test_attention_native_wait_clock.py`.
 
 The stall-break cases are the ones that matter for the detail: the row's detail does not move while only the age
 grows, an old task event stamp never dates the interval, a paused master suppresses its started child, the same

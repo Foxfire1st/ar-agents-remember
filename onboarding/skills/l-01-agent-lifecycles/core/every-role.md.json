@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "f5b3f64633a651c44081098ef5bb89203e068538",
-        "content": "sha256:e3bd9cbd6d06b7c24baa2e253992c4153180725109a5b5ef4af0225f9985a03b",
+        "blob": "e13ab1a00da0af0d02209d057603659224b5c31b",
+        "content": "sha256:d544b6421411bf3d97cfd6f4858c0a3712c841051f1ecd3f2e184a0b4152a9bd",
         "locator": {
           "end": 15,
           "kind": "line_range",
@@ -22,7 +22,7 @@
     },
     {
       "anchor": {
-        "blob": "f5b3f64633a651c44081098ef5bb89203e068538",
+        "blob": "e13ab1a00da0af0d02209d057603659224b5c31b",
         "content": "sha256:c4d01fa00689d68b1bae27eba0d13320f23fa95f449b3f55ccf460bb2efa84c9",
         "locator": {
           "end": 11,
@@ -41,8 +41,8 @@
     },
     {
       "anchor": {
-        "blob": "f5b3f64633a651c44081098ef5bb89203e068538",
-        "content": "sha256:fda58cd22dac9080d0ff8dcb93b49a20985c84c54c780be64d5a1045790dfabd",
+        "blob": "e13ab1a00da0af0d02209d057603659224b5c31b",
+        "content": "sha256:3d50abf896d33c9b23a855fdc5e41d7db598bb06fc848cbd8698ae2568bb2ac6",
         "locator": {
           "kind": "file"
         }
@@ -58,7 +58,7 @@
     },
     {
       "anchor": {
-        "blob": "f5b3f64633a651c44081098ef5bb89203e068538",
+        "blob": "e13ab1a00da0af0d02209d057603659224b5c31b",
         "content": "sha256:4ea50aeedb53d5a9f4031ddc7756ffffc8502cbc1a200b496d3e05d2653b432b",
         "locator": {
           "end": 33,
@@ -77,8 +77,8 @@
     },
     {
       "anchor": {
-        "blob": "f5b3f64633a651c44081098ef5bb89203e068538",
-        "content": "sha256:e3bd9cbd6d06b7c24baa2e253992c4153180725109a5b5ef4af0225f9985a03b",
+        "blob": "e13ab1a00da0af0d02209d057603659224b5c31b",
+        "content": "sha256:d544b6421411bf3d97cfd6f4858c0a3712c841051f1ecd3f2e184a0b4152a9bd",
         "locator": {
           "end": 15,
           "kind": "line_range",
@@ -96,7 +96,7 @@
     },
     {
       "anchor": {
-        "blob": "f5b3f64633a651c44081098ef5bb89203e068538",
+        "blob": "e13ab1a00da0af0d02209d057603659224b5c31b",
         "content": "sha256:5613c1b38b81f6009d10643368305f35a5c91d0eafa4f62a7ce8d33c916ee6ba",
         "locator": {
           "end": 27,
@@ -115,8 +115,8 @@
     },
     {
       "anchor": {
-        "blob": "f5b3f64633a651c44081098ef5bb89203e068538",
-        "content": "sha256:fda58cd22dac9080d0ff8dcb93b49a20985c84c54c780be64d5a1045790dfabd",
+        "blob": "e13ab1a00da0af0d02209d057603659224b5c31b",
+        "content": "sha256:3d50abf896d33c9b23a855fdc5e41d7db598bb06fc848cbd8698ae2568bb2ac6",
         "locator": {
           "kind": "file"
         }
@@ -132,7 +132,7 @@
     },
     {
       "anchor": {
-        "blob": "f5b3f64633a651c44081098ef5bb89203e068538",
+        "blob": "e13ab1a00da0af0d02209d057603659224b5c31b",
         "content": "sha256:4ea50aeedb53d5a9f4031ddc7756ffffc8502cbc1a200b496d3e05d2653b432b",
         "locator": {
           "end": 33,
@@ -151,8 +151,42 @@
     },
     {
       "anchor": {
-        "blob": "f5b3f64633a651c44081098ef5bb89203e068538",
-        "content": "sha256:fda58cd22dac9080d0ff8dcb93b49a20985c84c54c780be64d5a1045790dfabd",
+        "blob": "e13ab1a00da0af0d02209d057603659224b5c31b",
+        "content": "sha256:3d50abf896d33c9b23a855fdc5e41d7db598bb06fc848cbd8698ae2568bb2ac6",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-PNRRGP",
+      "invariant": "INV-K48GZ2",
+      "origin": {
+        "handoffEntry": "BUG-R76@v1 §5 instructions",
+        "leaf": "261112-BUG-L76"
+      },
+      "rationale": "Carries the always-on wait line and the Manager's named-wait form into every capsule.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "e13ab1a00da0af0d02209d057603659224b5c31b",
+        "content": "sha256:3d50abf896d33c9b23a855fdc5e41d7db598bb06fc848cbd8698ae2568bb2ac6",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-RHGH22",
+      "invariant": "INV-K48GZ2",
+      "origin": {
+        "handoffEntry": "M1-F04 INV-K48GZ2 attribution",
+        "leaf": "261112-BUG-L76"
+      },
+      "rationale": "Carries the always-on line with the third declaration and the cap.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "e13ab1a00da0af0d02209d057603659224b5c31b",
+        "content": "sha256:3d50abf896d33c9b23a855fdc5e41d7db598bb06fc848cbd8698ae2568bb2ac6",
         "locator": {
           "kind": "file"
         }
@@ -173,8 +207,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f5b3f64633a651c44081098ef5bb89203e068538",
-            "content": "sha256:fda58cd22dac9080d0ff8dcb93b49a20985c84c54c780be64d5a1045790dfabd",
+            "blob": "e13ab1a00da0af0d02209d057603659224b5c31b",
+            "content": "sha256:3d50abf896d33c9b23a855fdc5e41d7db598bb06fc848cbd8698ae2568bb2ac6",
             "locator": {
               "end": 33,
               "kind": "line_range",
@@ -208,7 +242,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f5b3f64633a651c44081098ef5bb89203e068538",
+            "blob": "e13ab1a00da0af0d02209d057603659224b5c31b",
             "content": "sha256:3ad5f849255c2d15a5483f1aa6910c23f92aacdb9c5c4c734217599bcc91bd49",
             "locator": {
               "end": 9,
@@ -225,7 +259,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f5b3f64633a651c44081098ef5bb89203e068538",
+            "blob": "e13ab1a00da0af0d02209d057603659224b5c31b",
             "content": "sha256:9417a65ed5728a000ea6f08a443fad2bb4a7183e5da6965ac87be6ab41323aaa",
             "locator": {
               "end": 7,
@@ -237,7 +271,7 @@
         },
         {
           "anchor": {
-            "blob": "f5b3f64633a651c44081098ef5bb89203e068538",
+            "blob": "e13ab1a00da0af0d02209d057603659224b5c31b",
             "content": "sha256:8de75ce173c1e31d43dd49f62fb9d97217e0b2c4dc6cc12ce409ec2ce19a40a4",
             "locator": {
               "end": 25,
@@ -249,7 +283,7 @@
         },
         {
           "anchor": {
-            "blob": "f5b3f64633a651c44081098ef5bb89203e068538",
+            "blob": "e13ab1a00da0af0d02209d057603659224b5c31b",
             "content": "sha256:4ea50aeedb53d5a9f4031ddc7756ffffc8502cbc1a200b496d3e05d2653b432b",
             "locator": {
               "end": 33,
@@ -266,7 +300,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f5b3f64633a651c44081098ef5bb89203e068538",
+            "blob": "e13ab1a00da0af0d02209d057603659224b5c31b",
             "content": "sha256:c4d01fa00689d68b1bae27eba0d13320f23fa95f449b3f55ccf460bb2efa84c9",
             "locator": {
               "end": 11,

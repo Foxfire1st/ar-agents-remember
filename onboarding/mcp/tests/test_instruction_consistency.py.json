@@ -21,6 +21,23 @@
     {
       "anchor": {
         "blob": "e11849e74e6e0054bc9cf868807009c49904a6c2",
+        "content": "sha256:7ebc8f32780cbff9f1bc2c49b15a4a52b435d33acc025092ea328458ad3b4e9f",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_complete_instruction_documentation_and_registered_descriptions"
+        }
+      },
+      "facet": "It runs the full consistency check over the real instruction corpus and the registered descriptions and requires no finding, so every command, tool, task-document operation and cited path the corpus names is registered.",
+      "id": "PRF-5Z0EFX",
+      "invariant": "INV-SJ6T7P",
+      "origin": {
+        "handoffEntry": "BUG-R75@v1 amendment item 2",
+        "leaf": "261112-BUG-L75"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "e11849e74e6e0054bc9cf868807009c49904a6c2",
         "content": "sha256:299331760cdfffbf9185e10e10e347c9f144a882fe15580095c6edea0f4c1197",
         "locator": {
           "kind": "symbol",

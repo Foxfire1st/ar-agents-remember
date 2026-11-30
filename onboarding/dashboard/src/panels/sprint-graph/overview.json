@@ -201,12 +201,12 @@
         },
         {
           "anchor": {
-            "blob": "d9c674677c35b4cf4e4870f25a25a6d9b0c7c68f",
+            "blob": "294cebd2400db3b904f1717094a2b9ba6dcab8d5",
             "content": "sha256:177fca6a059e1ee8b373f832a2725a9b97761ec3b03fa9bf5f72b9a8929f8619",
             "locator": {
-              "end": 619,
+              "end": 626,
               "kind": "line_range",
-              "start": 585
+              "start": 592
             },
             "path": "dashboard/src/types/projection.ts"
           },
@@ -214,12 +214,12 @@
         },
         {
           "anchor": {
-            "blob": "d9c674677c35b4cf4e4870f25a25a6d9b0c7c68f",
+            "blob": "294cebd2400db3b904f1717094a2b9ba6dcab8d5",
             "content": "sha256:30130bf59300f0b9bd54a089663da88bb8ef3c1a3f323e9b87903068f1c39041",
             "locator": {
-              "end": 591,
+              "end": 598,
               "kind": "line_range",
-              "start": 557
+              "start": 564
             },
             "path": "dashboard/src/types/projection.ts"
           },

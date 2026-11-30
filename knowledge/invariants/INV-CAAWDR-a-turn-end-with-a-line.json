@@ -5,15 +5,13 @@
     ],
     "justification": "The declaration parser, the wait state, the turn-end hook and the tests are separate files, so one statement keeps a declared wait distinct from a silent end."
   },
-  "applicability": "A seat's turn that ends with a background-process wait.",
+  "applicability": "A seat's turn that ends with a background-process wait, or with a helper wait it re-declares.",
   "conditions": [
-    "The last assistant message has a line beginning WAITING FOR BACKGROUND:. The parser reads its text and optional check timing.",
-    "A closed or archived session cannot arm a check.",
-    "The work generation and exact declaration must remain current after the parent notification path returns. Scheduling also requires a pending-check slot."
+    "The last assistant message has a line beginning WAITING FOR BACKGROUND: or WAITING FOR SUBAGENTS:.",
+    "A check counts only when the turn it opened was one the plugin's own check sent, a limit-resumed check included.",
+    "A closed or archived session cannot arm a check, and the run is cleared at close, archive and reload."
   ],
-  "exclusions": [
-    "An undeclared turn end, which is a silent end."
-  ],
+  "exclusions": [],
   "id": "INV-CAAWDR",
   "origin": {
     "handoff": {
@@ -26,27 +24,27 @@
     "leaf": "260928-MIK-L60",
     "task": "260928-MIK"
   },
-  "revision": 2,
+  "revision": 3,
   "schema": "ar-invariant/v1",
-  "statement": "A turn end with a line starting `WAITING FOR BACKGROUND:` declares a process wait. The declaration instructions ask for each process, its PID or log, and its expected end. A declaration alone sends no parent line. A same-turn handoff keeps the ordinary parent rules. A still-current declaration may arm one check after the handoff path returns. The default is three minutes and a declared delay is clamped to 1–30 minutes. One check can ask about both an open helper and background declaration. A later end that omits the background declaration, close or archive ends that wait.",
+  "statement": "A turn end with a line starting `WAITING FOR BACKGROUND:` declares a process wait. The declaration instructions ask for each process, its PID or log, and its expected end. A declaration alone adds no silent-end count and sends no ordinary parent line; a capped end gives the parent one counted line. A same-turn handoff keeps the ordinary parent rules. A still-current declaration may arm one check after the handoff path returns. The default is three minutes and a declared delay is clamped to 1–30 minutes. One check can ask about both an open helper and background declaration. A later end that omits the background declaration, close or archive ends that wait.",
   "supersedes": [],
+  "title": "Declared helper and background wait checks and their cap",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
+    "at": "2026-11-30T22:44:21+01:00",
+    "by": "agent",
     "effort": "unknown",
     "harness": "unknown",
-    "leaf": "261112-BUG-L20",
+    "leaf": "261112-BUG-L76",
     "model": "unknown",
-    "operation": "state-conversion",
     "role": "unknown",
     "seat": "unknown",
     "task": "261112-BUG",
     "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
+      "effort": "no launch receipt of the caller was found",
+      "harness": "no launch receipt of the caller was found",
+      "model": "no launch receipt of the caller was found",
+      "role": "this tool server was not launched for an agent",
+      "seat": "this tool server was not launched for an agent"
     }
   }
 }

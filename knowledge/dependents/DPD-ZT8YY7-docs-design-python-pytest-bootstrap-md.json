@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 52,
+  "revision": 53,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -31,7 +31,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "6c4f036e7da4e5257653267aee29dfaa156c2fa7",
+      "blob": "b1d736f3341546b9a362329e20a3b85477d3b614",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -79,7 +79,7 @@
     },
     {
       "anchor": {
-        "blob": "8524e64d8b95da92d6b131af521a82b0dc8bac7d",
+        "blob": "4514d4be85737abb891bbfba1b98ec64179af51a",
         "content": "sha256:b339770887b57e6cd195a3caaead1d9462ce3c14570df67813856e00cfd640c0",
         "locator": {
           "kind": "symbol",
@@ -91,7 +91,7 @@
     },
     {
       "anchor": {
-        "blob": "8524e64d8b95da92d6b131af521a82b0dc8bac7d",
+        "blob": "4514d4be85737abb891bbfba1b98ec64179af51a",
         "content": "sha256:0db0090abe8ad1939fb3ec6d81139f02acdf6ae51cd0ab5e1810a44c02d36aed",
         "locator": {
           "kind": "symbol",
@@ -103,12 +103,12 @@
     },
     {
       "anchor": {
-        "blob": "6c4f036e7da4e5257653267aee29dfaa156c2fa7",
+        "blob": "b1d736f3341546b9a362329e20a3b85477d3b614",
         "content": "sha256:80e611aab5f5ee5aa6d18c9358f26ada92a21f18b22337658d332fa6d910df90",
         "locator": {
-          "end": 883,
+          "end": 889,
           "kind": "line_range",
-          "start": 881
+          "start": 887
         },
         "path": "mcp/tests/test-evidence-lanes.toml"
       },

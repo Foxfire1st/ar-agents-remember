@@ -149,12 +149,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d9c674677c35b4cf4e4870f25a25a6d9b0c7c68f",
+            "blob": "294cebd2400db3b904f1717094a2b9ba6dcab8d5",
             "content": "sha256:2676eab498252894c4dd259864476e85018ca8cc75e55f1504a3856583ff3abd",
             "locator": {
-              "end": 521,
+              "end": 528,
               "kind": "line_range",
-              "start": 502
+              "start": 509
             },
             "path": "dashboard/src/types/projection.ts"
           },
@@ -162,12 +162,12 @@
         },
         {
           "anchor": {
-            "blob": "d9c674677c35b4cf4e4870f25a25a6d9b0c7c68f",
+            "blob": "294cebd2400db3b904f1717094a2b9ba6dcab8d5",
             "content": "sha256:9933cc3a0efbe17d64661898348101d966da4db29c5e0f7f112db9ffb6a562b6",
             "locator": {
-              "end": 667,
+              "end": 674,
               "kind": "line_range",
-              "start": 628
+              "start": 635
             },
             "path": "dashboard/src/types/projection.ts"
           },

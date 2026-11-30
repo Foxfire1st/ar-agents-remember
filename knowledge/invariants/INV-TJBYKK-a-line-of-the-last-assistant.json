@@ -1,0 +1,54 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "The declaration parser, the awaited-agent judgment, the turn-end decision and their tests are separate files."
+  },
+  "applicability": "A seat's turn that ends with a line naming another agent it waits on.",
+  "conditions": [
+    "The line starts `WAITING FOR <agent>:` after the leading markers, and the name is a role, an agent id or developer.",
+    "SUBAGENTS and BACKGROUND are never read as an agent.",
+    "A combined helper or background wait keeps its own checks, capped, while the agent wait stays open."
+  ],
+  "exclusions": [
+    "The parent's unrequested line for a wait on `developer`, which the plugin cannot see; the declaration itself is still read and shown."
+  ],
+  "id": "INV-TJBYKK",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "server/agent_wait.test.ts; report role-reports/worker/b16be3be-9fa1-4f29-8f1b-65a05b071fda/role-launch/261112-BUG-L76-worker-b16be3be-9fa1-4f29-8f1b-65a05b071fda.md",
+        "the reviewer's M1 findings against tree 0d19dcb2"
+      ],
+      "path": "handoff.json"
+    },
+    "handoffEntry": "BUG-R76@v1 §3 agent wait",
+    "leaf": "261112-BUG-L76",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "A line of the last assistant message starting `WAITING FOR <agent>:` (a role, an agent UUID, or `developer`; SUBAGENTS and BACKGROUND excluded) declares a wait on that agent: the plugin arms no check, sends the seat nothing and adds no silent-end count; the wait stays open through turns and ends at the next undeclared end, so the seat wakes on the next message it receives; combined with a helper or background wait the checks run as before, capped, and the agent wait stays open.",
+  "supersedes": [],
+  "title": "A declared wait on another agent",
+  "writer": {
+    "at": "2026-11-30T22:44:21+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "unknown",
+    "leaf": "261112-BUG-L76",
+    "model": "unknown",
+    "role": "unknown",
+    "seat": "unknown",
+    "task": "261112-BUG",
+    "unknown": {
+      "effort": "no launch receipt of the caller was found",
+      "harness": "no launch receipt of the caller was found",
+      "model": "no launch receipt of the caller was found",
+      "role": "this tool server was not launched for an agent",
+      "seat": "this tool server was not launched for an agent"
+    }
+  }
+}

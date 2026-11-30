@@ -10,11 +10,11 @@ The current size record keeps authored capsule, detail and digest ceilings separ
 
 ## Code Commentary
 
-The generated curation entries record 411 words for the Curator and 724 for the Manager, the Reviewer capsules measure 622 (`orientation`), 466 (`review`), and 375 (`recovery`) words, and the Consolidator capsules measure 677 (`orientation`), 458 (`consolidation`), and 430 (`recovery`) words. The coherence-judgments detail measures 355 words and `reference/consolidation-pass.md` measures 740 words. These measurements sit below the authored ceilings.
+The generated curation entries record 411 words for the Curator and 722 for the Manager, the Reviewer capsules measure 627 (`orientation`), 466 (`review`), and 375 (`recovery`) words, and the Consolidator capsules measure 682 (`orientation`), 458 (`consolidation`), and 430 (`recovery`) words. The coherence-judgments detail measures 355 words and `reference/consolidation-pass.md` measures 740 words. These measurements sit below the authored ceilings.
 
 The generated measurement for the Curator handoff ingestion template is 6,889 words and carries the current source digest. The measurement leaves the authored ceilings unchanged.
 
-The record has schema `ar-role-capsule-budget-current/v1`. Its `derived.current_measurements` records 37 capsule sizes, 45 declared step-detail sizes, the every-role digest (342 words) and eight ordinary linked templates. Authored capsule word ceilings remain recorded in the file (Architect 5,500 words, Manager 4,600, Curator 4,537, Reviewer 4,200, Bootstrap 4,000, Orchestrator 3,800 and every other role 3,742; detail 2,750 and digest 2,327), while active enforcement moved to `COMPILED_CAPSULE_TOKEN_CEILINGS` and `WIRE_TOKEN_CEILINGS` in `wire_budget.py`. Current measurements are facts, not individual item limits.
+The record has schema `ar-role-capsule-budget-current/v1`. Its `derived.current_measurements` records 37 capsule sizes, 45 declared step-detail sizes, the every-role digest (352 words) and eight ordinary linked templates. Authored capsule word ceilings remain recorded in the file (Architect 5,500 words, Manager 4,600, Curator 4,537, Reviewer 4,200, Bootstrap 4,000, Orchestrator 3,800 and every other role 3,742; detail 2,750 and digest 2,327), while active enforcement moved to `COMPILED_CAPSULE_TOKEN_CEILINGS` and `WIRE_TOKEN_CEILINGS` in `wire_budget.py`. Current measurements are facts, not individual item limits.
 
 `derived.current_detail_population` matches the composed manifest's step-detail sources, and the linked-template population matches its ordinary template references. `derived.approved_source_sizes` records measured sizes and source hashes despite its historical key name; `derived.compiler_input_revisions` records current compiler inputs. These generated facts detect same-size source changes without granting approval. The `decision` block retains historical authorities and frozen predecessor hashes. Its active `measuredCurrentRenewalBug08` contains authority only; renewal computes current facts with `mcp/.venv/bin/python scripts/renew-instructions.py`.
 
@@ -49,6 +49,4 @@ not the active renewal or a new source measurement.
 - The decision block retains authority and frozen historical registry and predecessor identities. [1]
 
 
-
-- The generated size record holds the current curation capsule (411 Curator, 724 Manager) and judgment detail (355) measurements. [8]
-
+- The generated size record holds the current curation capsule (411 Curator, 722 Manager) and judgment detail (355) measurements. [8]

@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "f86213cc1d6c8e3788c2da261ad9cda25b0700f7",
-        "content": "sha256:b9fbad012bff36f1d17ca9859b4e9eb4716e1d476dd7966e424448b3557ba15d",
+        "blob": "504f5f13a38fbe520a872af80afba74b88cc782c",
+        "content": "sha256:d40ebc4027638a8000fbaa2abcd605ce9795add018fdeafdc44cb53afcc82f83",
         "locator": {
           "end": 7,
           "kind": "line_range",
@@ -17,7 +17,41 @@
         "handoffEntry": "MIK-R60@v8.6",
         "leaf": "260928-MIK-L60"
       },
-      "rationale": "Recovery detail: a declared helper or background wait remains a wait.",
+      "rationale": "Recovery detail: a declared helper, background or agent wait remains a wait.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "504f5f13a38fbe520a872af80afba74b88cc782c",
+        "content": "sha256:4569d354f1ac7de419a71cab35f6b0e22618ef429cba3b2b33ad3c3e69346361",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-3K3FME",
+      "invariant": "INV-K48GZ2",
+      "origin": {
+        "handoffEntry": "M1-F04 INV-K48GZ2 attribution",
+        "leaf": "261112-BUG-L76"
+      },
+      "rationale": "Counts the agent wait as a wait during recovery.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "504f5f13a38fbe520a872af80afba74b88cc782c",
+        "content": "sha256:4569d354f1ac7de419a71cab35f6b0e22618ef429cba3b2b33ad3c3e69346361",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-X8F9BY",
+      "invariant": "INV-K48GZ2",
+      "origin": {
+        "handoffEntry": "BUG-R76@v1 §5 instructions",
+        "leaf": "261112-BUG-L76"
+      },
+      "rationale": "Counts the agent wait as a wait during recovery.",
       "role": "support"
     }
   ],
@@ -27,8 +61,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f86213cc1d6c8e3788c2da261ad9cda25b0700f7",
-            "content": "sha256:a191c59852ea63fc606f7ae3cd124852ccdf03a6c3acb52941cbbf6ea3882b60",
+            "blob": "504f5f13a38fbe520a872af80afba74b88cc782c",
+            "content": "sha256:af4d8c4ee6fb11acf7b5525df091141ca2417d52105b2bbb1a4a8d9e18744fd4",
             "locator": {
               "end": 7,
               "kind": "line_range",
@@ -44,7 +78,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f86213cc1d6c8e3788c2da261ad9cda25b0700f7",
+            "blob": "504f5f13a38fbe520a872af80afba74b88cc782c",
             "content": "sha256:5a714d3ae2c8f4d988cdab0ecbc109af66e71f6dc944807f1ab815e4cd616694",
             "locator": {
               "end": 13,
@@ -61,7 +95,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f86213cc1d6c8e3788c2da261ad9cda25b0700f7",
+            "blob": "504f5f13a38fbe520a872af80afba74b88cc782c",
             "content": "sha256:05a38985b7913d86d69be8c8eb7576f54347d7d7d8e5e42809114047d807a7aa",
             "locator": {
               "end": 21,

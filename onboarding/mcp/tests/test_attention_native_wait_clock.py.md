@@ -14,9 +14,11 @@ One case builds a host snapshot with a single idle Worker seat whose `declaredWa
 
 One minute after the event the task's activity is `waiting` and the reader keeps no stall clock. Two minutes after the check is due, past the 60-second `WAIT_CHECK_GRACE`, the task's activity is `paused` and the stall clock for the task starts at that read instant.
 
+A second case serves a seat that waits on another agent only (`waitsFor: ["agent"]`, `awaits` naming `manager`, no `checkDueAt`). The task still reads `waiting`, and the reader keeps the stall clock at the read instant: an agent wait has no check, so a request nobody answers is caught by the ordinary stall rules.
+
 ## Relationships
 
-The task state and the stall watch both read `agent_waits` in `mcp/src/agents_remember/observer/task_entries.py`; `NativeAttentionInput._read_stall_clocks` in `mcp/src/agents_remember/serving/projections/native_attention.py` counts a seat that waits as busy. The case reuses the publication and task fixtures of `test_attention_native_inputs.py` and the runtime configuration of `test_paseo_role_agents.py`.
+The task state reads `agent_waits` in `mcp/src/agents_remember/observer/task_entries.py`; the stall watch reads `agent_check_pending` through `NativeAttentionInput._read_stall_clocks` in `mcp/src/agents_remember/serving/projections/native_attention.py`, so a seat waiting only on another agent shows waiting but is not busy for the stall clock. The case reuses the publication and task fixtures of `test_attention_native_inputs.py` and the runtime configuration of `test_paseo_role_agents.py`.
 
 ## Evidence
 

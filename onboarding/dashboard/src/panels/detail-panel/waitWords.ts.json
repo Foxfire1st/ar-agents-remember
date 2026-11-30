@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "ef873d0fce95d4c8be313f68c176497834eb29d2",
-        "content": "sha256:4064589400818a173ac473a762571e3a8b05ed09369c87dba09d877fba6bde1d",
+        "blob": "6f7ce2d9e29b03bb657052228791eb234004e6be",
+        "content": "sha256:d61040abf8155532d24da3dfd8e3aa89f6c28945cc4c299f88e5479306704cc5",
         "locator": {
           "kind": "symbol",
           "name": "waitLines"
@@ -18,6 +18,24 @@
       },
       "rationale": "Names what each seat waits for, since when and the check due (moved from pageParts.tsx in freeze 2; the detail page and the row hover share it).",
       "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "6f7ce2d9e29b03bb657052228791eb234004e6be",
+        "content": "sha256:d61040abf8155532d24da3dfd8e3aa89f6c28945cc4c299f88e5479306704cc5",
+        "locator": {
+          "kind": "symbol",
+          "name": "waitLines"
+        }
+      },
+      "id": "RLZ-P5077K",
+      "invariant": "INV-3WWG5K",
+      "origin": {
+        "handoffEntry": "BUG-R76@v1 §4 surfaces",
+        "leaf": "261112-BUG-L76"
+      },
+      "rationale": "Shows whom a seat waits on and for what.",
+      "role": "presentation"
     }
   ],
   "references": {
@@ -26,8 +44,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ef873d0fce95d4c8be313f68c176497834eb29d2",
-            "content": "sha256:ef1f83a38916b24264ebb7b5d1b3b3c4b4dc6ac534a2bfb8b7c2f5b6b3f87111",
+            "blob": "6f7ce2d9e29b03bb657052228791eb234004e6be",
+            "content": "sha256:edf38575406ecdb75ff20b40a2516b4ac55b9bab58d631ec385b8027302f9acf",
             "locator": {
               "kind": "symbol",
               "name": "WAIT_NAMES"
@@ -42,8 +60,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ef873d0fce95d4c8be313f68c176497834eb29d2",
-            "content": "sha256:829cb56b11978fe6f13d768b08b527b44fac939c5b99f6c80045a1739e41eb7a",
+            "blob": "6f7ce2d9e29b03bb657052228791eb234004e6be",
+            "content": "sha256:c1a5592b69f8108d10e09d717ab74eca92b4379c0931c45ffb265a6ab413af0c",
             "locator": {
               "kind": "symbol",
               "name": "waitWhat"
@@ -58,8 +76,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ef873d0fce95d4c8be313f68c176497834eb29d2",
-            "content": "sha256:4064589400818a173ac473a762571e3a8b05ed09369c87dba09d877fba6bde1d",
+            "blob": "6f7ce2d9e29b03bb657052228791eb234004e6be",
+            "content": "sha256:d61040abf8155532d24da3dfd8e3aa89f6c28945cc4c299f88e5479306704cc5",
             "locator": {
               "kind": "symbol",
               "name": "waitLines"

@@ -173,12 +173,10 @@
     },
     {
       "anchor": {
-        "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
-        "content": "sha256:5b4ab46746e88e55c7c1ec5b1303de212d3abfb87819e2aea4b394f6ef455d6e",
+        "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
+        "content": "sha256:92b2cc126f5fbc165925d52d6013918c48cb36ad480eebf2637de54ff61f8e45",
         "locator": {
-          "end": 15,
-          "kind": "line_range",
-          "start": 8
+          "kind": "file"
         }
       },
       "id": "RLZ-CG94JY",
@@ -309,7 +307,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
+            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
             "content": "sha256:e04c4a678d78b98573781230d6a31432868076b5814c78593c2aafda9fc89234",
             "locator": {
               "end": 8,
@@ -321,7 +319,7 @@
         },
         {
           "anchor": {
-            "blob": "07f37b69df9aa36c430b3833cc6a8e6e09ec986f",
+            "blob": "0f98c6cf57b9dfbe539d80eaa9a8a3ff4b92d9d5",
             "content": "sha256:9edfb6ab5326a906cfbdabedb6d47de0236659bf320c6c09d90d0a099429ebc8",
             "locator": {
               "end": 6,

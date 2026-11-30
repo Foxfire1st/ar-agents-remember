@@ -861,11 +861,11 @@
       ]
     },
     "14": {
-      "note": "`run_server` registers both the `\"mcp\"` running-server record and the per-PID binding/ancestry record (`bound`, `unbound`, or `unreadable`) via `_register_process_binding` before serving and runs both cleanups when serving ends.",
+      "note": "`run_server` registers both the `\"mcp\"` running-server record and the per-PID binding/ancestry record (`bound`, `unbound`, or `unreadable`) via `_register_process_binding` before serving, returns from the stdio run loop only after the in-flight call's handler completes, and runs both cleanups when serving ends.",
       "targets": [
         {
           "anchor": {
-            "blob": "ac27878f66809b38af1b0024e578929952f086fd",
+            "blob": "ddf1bf7088639211a53bc33d73caa92d7c5d1964",
             "content": "sha256:c4ff886996d234e64584c43dbfa4043fa2f196ebb93f59432e0f2cf07736ed51",
             "locator": {
               "kind": "symbol",
@@ -876,7 +876,7 @@
         },
         {
           "anchor": {
-            "blob": "ac27878f66809b38af1b0024e578929952f086fd",
+            "blob": "ddf1bf7088639211a53bc33d73caa92d7c5d1964",
             "content": "sha256:86b6acf9df3d227afcb92bc0b2c9e3a4c526dae9a8e3b9815927fc78ab9f4ac3",
             "locator": {
               "kind": "symbol",
@@ -1107,7 +1107,7 @@
         }
       ]
     },
-    "23": {
+    "24": {
       "note": "`call_tool` enters the progress scope inside the request memo scope and before dispatch, and the scope drains before the memo scope and allocator trim.",
       "targets": [
         {

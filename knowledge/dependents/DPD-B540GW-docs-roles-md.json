@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 23,
+  "revision": 24,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -86,12 +86,12 @@
       "path": "mcp/src/agents_remember/controlplane/held_store_layout.py"
     },
     {
-      "blob": "c2c9b4346f852ba071706f09c32a57bc41fb72e8",
+      "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
       "kind": "file",
       "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
     },
     {
-      "blob": "5af0810d48c7081071943b58140287ce1a2dc662",
+      "blob": "3a1b6d46dd7b24932261c9e3853e780acadb1f42",
       "kind": "file",
       "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/background_wait.ts"
     },
@@ -101,7 +101,7 @@
       "path": "mcp/src/agents_remember/observer/native_attention.py"
     },
     {
-      "blob": "e2db8b0a0ff10909e397778d10d756bf5eb9eb64",
+      "blob": "20b3cfddf57d84f521ce170d38bc5dc707e3c628",
       "kind": "file",
       "path": "mcp/src/agents_remember/observer/reducer_impl/_attention_native.py"
     },
@@ -126,7 +126,7 @@
       "path": "skills/l-01-agent-lifecycles/roles/investigator.md"
     },
     {
-      "blob": "e86960ed019133fb2c05cc281c991f1003d8aa3e",
+      "blob": "4f27ddde1f8b4c53a5a52cce476972ed27197bb6",
       "kind": "file",
       "path": "skills/l-01-agent-lifecycles/roles/manager.md"
     },
@@ -151,7 +151,7 @@
       "path": "skills/l-01-agent-lifecycles/core/launcher.md"
     },
     {
-      "blob": "f6902925631dc9f3ccc6fcc52d20c7b019f8831e",
+      "blob": "f70363567f07a71c94b751d9c61b9064ae21ddf3",
       "kind": "file",
       "path": "skills/l-01-agent-lifecycles/core/authority.md"
     },
@@ -175,19 +175,5 @@
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
     }
-  ],
-  "writer": {
-    "at": "2026-11-28T23:00:16+01:00",
-    "by": "agent",
-    "effort": "unknown",
-    "harness": "hermes",
-    "leaf": "261125-DEP-L27",
-    "model": "deepseek:deepseek-flash",
-    "role": "curator",
-    "seat": "dfea94e1-0110-41c0-8d01-549f67ed7e0b",
-    "task": "261125-DEP",
-    "unknown": {
-      "effort": "the launch receipt does not hold the effort"
-    }
-  }
+  ]
 }

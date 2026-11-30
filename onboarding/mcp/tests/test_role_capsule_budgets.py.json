@@ -192,7 +192,7 @@
         },
         {
           "anchor": {
-            "blob": "8179bd0968205f3b3765ad84de910d83905c2ef2",
+            "blob": "2f2a92867769cf80fb7cb2eadde35f00612ed7b7",
             "content": "sha256:5c97589759a835246b0fc68a54782ba30cb81d1caa7f0e4d7e3549d59ee8a0a8",
             "locator": {
               "end": 6177,
@@ -226,7 +226,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8179bd0968205f3b3765ad84de910d83905c2ef2",
+            "blob": "2f2a92867769cf80fb7cb2eadde35f00612ed7b7",
             "content": "sha256:2ddf39d46989403ce3ff317178ce3f56524c6befd68f53472fe692609e177404",
             "locator": {
               "end": 6175,

@@ -10,7 +10,7 @@ Name what a waiting task's seats wait for, in the words its task word and its ho
 
 ## Code Commentary
 
-`waitWhat(seats)` maps each served `waitsFor` value to its word through `WAIT_NAMES` (`subagent` → `subagents`, `background` → `background`), keeps each word once in first-seen order and joins them with ` and `; with no seats it returns the empty string. `waitLines(seats)` writes one line per served waiting seat: its role (`seat` when none is served), its agent id, `waits for <what> since <time>`, `check due <time>` when a check is served, and the seat's own `detail` when present, joined with ` · `. Times go through `formatLimitTime`. The module formats served `WaitingSeat` facts only; whether a task waits is the server's decision.
+`waitWhat(seats)` maps each served `waitsFor` value to its word through `WAIT_NAMES` (`subagent` → `subagents`, `background` → `background`), while `agent` expands through `seatWaitNames` to each awaited agent's name from the seat's `awaits` (`manager`, an agent id); it keeps each word once in first-seen order and joins them with ` and `; with no seats it returns the empty string. `waitLines(seats)` writes one line per served waiting seat: its role (`seat` when none is served), its agent id, `waits for <what> since <time>`, `check due <time>` when a check is served, the seat's own `detail` when present, and one `agent: detail` clause per awaited agent that names what it waits on that agent for, joined with ` · `. A wait on another agent carries no check, so no `check due` clause appears for it alone. Times go through `formatLimitTime`. The module formats served `WaitingSeat` facts only; whether a task waits is the server's decision.
 
 ## Relationships
 

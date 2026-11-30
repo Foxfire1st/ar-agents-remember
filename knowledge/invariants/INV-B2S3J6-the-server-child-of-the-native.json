@@ -1,0 +1,53 @@
+{
+  "admission": {
+    "criteria": [
+      "prevents_costly_mistake"
+    ],
+    "justification": "A test killed from outside would otherwise leave its server working for the rest of an in-flight call, holding the knowledge index and colliding with the next run."
+  },
+  "applicability": "Every run of the native stdio bounded-memory regression that starts a server child.",
+  "conditions": [
+    "The client transport stops the server when the session context exits, after closing stdin and bounded SIGTERM and SIGKILL waits.",
+    "run_selection's finally block kills the server's process group and fails the test when the recorded server is still alive with its original start ticks.",
+    "The child sets PR_SET_PDEATHSIG to SIGKILL before importing the server and exits when its parent is not the test process whose PID it received."
+  ],
+  "exclusions": [
+    "The product server's own exit delay after stdin EOF is a separate recorded observation, not a violation of this rule.",
+    "A zombie or a recycled PID is not killed by the teardown check."
+  ],
+  "id": "INV-B2S3J6",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "On tree 50e331467268d36949b18743b8b9fc8d8bd46b7b: forced-timeout run, server 401261 and its process group gone after the failure; outside 'timeout -k 10 120' run (exit 124), server 404281 gone 1 s later; SIGINT to the pytest process group, pytest exit 2 in 7 s, server 493551 and both groups gone; report section 'Exit-path proofs'."
+      ],
+      "path": "curator-handoff.json"
+    },
+    "handoffEntry": "BUG-R74@v1 §4 server ended",
+    "leaf": "261112-BUG-L74",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The server child of the native stdio memory test ends on every exit path of the test: the client transport stops it when the session ends, the test fails after killing its process group if it outlived that shutdown, and a kernel parent-death signal ends it when the test process is killed from outside.",
+  "supersedes": [],
+  "title": "The native test's server ends on every exit path, an outside kill included",
+  "writer": {
+    "at": "2026-11-30T19:08:54+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "unknown",
+    "leaf": "261112-BUG-L74",
+    "model": "unknown",
+    "role": "unknown",
+    "seat": "unknown",
+    "task": "261112-BUG",
+    "unknown": {
+      "effort": "no launch receipt of the caller was found",
+      "harness": "no launch receipt of the caller was found",
+      "model": "no launch receipt of the caller was found",
+      "role": "this tool server was not launched for an agent",
+      "seat": "this tool server was not launched for an agent"
+    }
+  }
+}

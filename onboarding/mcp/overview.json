@@ -3491,8 +3491,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "461651fb3faf19ad5d81f35ed38c99076bc36bba",
-            "content": "sha256:5a984d22b4292af5c06c2637207ecf4aa720ddb93e33d5bdb2746a82e1499228",
+            "blob": "404cb39598712d9d598318bb486bad17c7f604a4",
+            "content": "sha256:889ccd99de29f652d49fbff018de60c322ac9d438f2c077c4e2f8e28dcffdb08",
             "locator": {
               "kind": "file"
             },
@@ -3729,12 +3729,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "461651fb3faf19ad5d81f35ed38c99076bc36bba",
+            "blob": "404cb39598712d9d598318bb486bad17c7f604a4",
             "content": "sha256:3cf2b91b810b06fa1919857793ea531d4bdc3c96f5680ba50d66ff447e83ed0c",
             "locator": {
-              "end": 369,
+              "end": 384,
               "kind": "line_range",
-              "start": 294
+              "start": 309
             },
             "path": "mcp/src/agents_remember/observer/task_entries.py"
           },
@@ -3742,12 +3742,12 @@
         },
         {
           "anchor": {
-            "blob": "461651fb3faf19ad5d81f35ed38c99076bc36bba",
+            "blob": "404cb39598712d9d598318bb486bad17c7f604a4",
             "content": "sha256:ee9a7b94ba0aa56862d632811a4d0b128aa495307d53aec69f208cb1afadc314",
             "locator": {
-              "end": 491,
+              "end": 506,
               "kind": "line_range",
-              "start": 415
+              "start": 430
             },
             "path": "mcp/src/agents_remember/observer/task_entries.py"
           },
@@ -5815,8 +5815,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c2c9b4346f852ba071706f09c32a57bc41fb72e8",
-            "content": "sha256:37dcceb9a8aeb558e96be1f181e136d44f6ded047798acfec5a89a09ea5a34ce",
+            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+            "content": "sha256:26aa64613d7dbe6f92ad3f3f232a03335abf21895b01ea6259cab1d0032fbc46",
             "locator": {
               "end": 2721,
               "kind": "line_range",

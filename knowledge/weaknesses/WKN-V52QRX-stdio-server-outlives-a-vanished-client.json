@@ -1,0 +1,63 @@
+{
+  "anchor": {
+    "blob": "ddf1bf7088639211a53bc33d73caa92d7c5d1964",
+    "content": "sha256:86b6acf9df3d227afcb92bc0b2c9e3a4c526dae9a8e3b9815927fc78ab9f4ac3",
+    "locator": {
+      "kind": "symbol",
+      "name": "run_server"
+    },
+    "path": "mcp/src/agents_remember/mcp/server.py"
+  },
+  "id": "WKN-V52QRX",
+  "kind": "time",
+  "links": [
+    {
+      "relation": "burdens",
+      "target": "INV-B2S3J6"
+    }
+  ],
+  "measurement": {
+    "commit": "757ddbffc0020237d662492f47e4986585e8667f",
+    "date": "2026-11-30",
+    "how": "server life after pytest was SIGKILLed 37 s into a 117 s memory_quality_check; 37 s under SIGTERM until the quality call ended",
+    "number": 80,
+    "unit": "s"
+  },
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "Client pytest SIGKILLed 37 s into a 117 s memory_quality_check: the server lived 80 s more and then exited; under an outside timeout that sent SIGTERM, a server lived 37 s until its quality call ended; report section 'Root cause'."
+      ],
+      "path": "curator-handoff.json"
+    },
+    "handoffEntry": "BUG-L74 finding: server outlives a vanished client",
+    "leaf": "261112-BUG-L74",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-weakness/v1",
+  "seen": {
+    "role": "worker",
+    "task": "261112-BUG-L74"
+  },
+  "state": "open",
+  "statement": "A stdio tool server whose client closed stdin keeps working on the call in progress, so a client killed mid-call leaves the server alive for the rest of that call, holding its knowledge index.",
+  "writer": {
+    "at": "2026-11-30T19:08:54+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "unknown",
+    "leaf": "261112-BUG-L74",
+    "model": "unknown",
+    "role": "unknown",
+    "seat": "unknown",
+    "task": "261112-BUG",
+    "unknown": {
+      "effort": "no launch receipt of the caller was found",
+      "harness": "no launch receipt of the caller was found",
+      "model": "no launch receipt of the caller was found",
+      "role": "this tool server was not launched for an agent",
+      "seat": "this tool server was not launched for an agent"
+    }
+  }
+}

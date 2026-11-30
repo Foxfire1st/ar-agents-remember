@@ -316,6 +316,40 @@
           "name": "test_compiled_capsule_token_ceilings_all_34_matrix_keys"
         }
       },
+      "facet": "The compiled capsule ceilings cover every matrix key and the measured tokens sit below them.",
+      "id": "PRF-WWS820",
+      "invariant": "INV-8C1DX2",
+      "origin": {
+        "handoffEntry": "M1-F03 INV-8C1DX2 standing rule",
+        "leaf": "261112-BUG-L76"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "4b5ae391947d790d65e8b1db7f22768055d8a18d",
+        "content": "sha256:90863487bc35529aa7a3b0cf5e59ef14f2194d8e3d7be424a5b73316fe0488c3",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_compiled_capsule_token_ceilings_all_34_matrix_keys"
+        }
+      },
+      "facet": "The compiled capsule ceilings cover every matrix key and the measured tokens sit below them.",
+      "id": "PRF-XK2TC1",
+      "invariant": "INV-8C1DX2",
+      "origin": {
+        "handoffEntry": "D1112 D1113 D1114 ceilings",
+        "leaf": "261112-BUG-L76"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "4b5ae391947d790d65e8b1db7f22768055d8a18d",
+        "content": "sha256:90863487bc35529aa7a3b0cf5e59ef14f2194d8e3d7be424a5b73316fe0488c3",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_compiled_capsule_token_ceilings_all_34_matrix_keys"
+        }
+      },
       "facet": "Verifies all 37 compiled capsule matrix keys including consolidator/{orientation,consolidation,recovery} stay within token ceilings.",
       "id": "PRF-XQ2VF7",
       "invariant": "INV-SAK9RR",
