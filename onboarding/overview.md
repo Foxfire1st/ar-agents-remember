@@ -184,7 +184,7 @@ Canonical lifecycle guidance now supplies one shared STE-inspired writing profil
 
 Past-epoch budget account (retained wording, not current policy): Role capsules retain whole role inputs/results/boundaries and select common/matching-role operation sections. Step-local formats/commands/check detail are named references, not a new authority or permission. Capsule and step-file budgets are capped separately at 3,700 and 2,500 words. These are source declarations, not fresh compiled-size, host, synchronization or acceptance evidence.
 
-Authored word ceilings remain recorded in `skills/l-01-agent-lifecycles/capsule-budgets-current.json` (Architect 5,500 words; Manager 4,600; Curator 4,537; Reviewer 4,200; Bootstrap 4,000; Orchestrator 3,800; other roles 3,742), while live Turn-1 wire-token and compiled-capsule token ceilings live in `WIRE_TOKEN_CEILINGS` and `COMPILED_CAPSULE_TOKEN_CEILINGS` in `mcp/src/agents_remember/application/role_capsules/wire_budget.py`. `decision.measuredCurrentRenewalBug08` records D821’s removal of per-item budgets in favor of growth under the applicable ceiling and D822’s named role ceilings. Its preceding renewal account is `measuredCurrentRenewalBug07`. The current facts under `derived.current_measurements` cover 37 capsules and 45 declared step details; the separately delivered every-role digest measures 342 words, and `reference/coordination/shared/master-state.md` measures 451 words. The older `measuredCurrentRenewalWaitsAndCodingGuidelines.limitRule` describes the superseded per-item regime, not present growth policy. The live guard checks renewed measurements and `COMPILED_CAPSULE_TOKEN_CEILINGS` (with siloed word-ceiling enforcement retired), authenticates the frozen `capsule-budgets.json` history by hash, checks its retained handover token rows and prints its provisional measurements as historical diagnostics. These are stored declarations and source-defined checks, not a new compilation or test run.
+Authored word ceilings remain recorded in `skills/l-01-agent-lifecycles/capsule-budgets-current.json` (Architect 5,500 words; Manager 4,600; Curator 4,537; Reviewer 4,200; Bootstrap 4,000; Orchestrator 3,800; other roles 3,742), while live Turn-1 wire-token and compiled-capsule token ceilings live in `WIRE_TOKEN_CEILINGS` and `COMPILED_CAPSULE_TOKEN_CEILINGS` in `mcp/src/agents_remember/application/role_capsules/wire_budget.py`. `decision.measuredCurrentRenewalBug08` records D821’s removal of per-item budgets in favor of growth under the applicable ceiling and D822’s named role ceilings. Its preceding renewal account is `measuredCurrentRenewalBug07`. The current facts under `derived.current_measurements` cover 37 capsules and 45 declared step details; the separately delivered every-role digest measures 352 words, and `reference/coordination/shared/master-state.md` measures 451 words. The older `measuredCurrentRenewalWaitsAndCodingGuidelines.limitRule` describes the superseded per-item regime, not present growth policy. The live guard checks renewed measurements and `COMPILED_CAPSULE_TOKEN_CEILINGS` (with siloed word-ceiling enforcement retired), authenticates the frozen `capsule-budgets.json` history by hash, checks its retained handover token rows and prints its provisional measurements as historical diagnostics. These are stored declarations and source-defined checks, not a new compilation or test run.
 
 Own-step bookkeeping is narrow: Worker marks completed matching build/evidence steps, Curator its completed curation step and Reviewer its review step only after a recorded passed final round; no matching step means no write. Manager sets no other agent's step; native operations publish task stage, while Manager retains explicit correction, organizational-master completion, acceptance and landing, and receives Worker/Curator escalation after three unsuccessful own repairs of one check/finding. Memory review uses its own `reviewKind=memory` lane, sealed findings and pass count; it opens no code round and resets no passed code review, verdict or baseline. Recorded historical rollout account: “under-way reviews finish as begun and recorded lanes apply only after landing.”
 
@@ -279,56 +279,31 @@ Historical L111 predecessor account, not the composed R113 roster: - Historical 
 
 ### Repo-Internal References
 
-
 - The Curator marks only its completed curation step done through task_doc; incomplete work is not marked done, and this act changes neither task status nor acceptance or landing. The stage ends when task knowledge is written and checked and quality is clean. [68]
 
-
-
-
-
 - The launcher and role-start tool share one locked dispatch path for preparation, launch, receipts and same-request reconciliation. The role-start facade accepts an AR-bound caller or a genuinely unbound chat caller; malformed bindings, bound policy violations and other caller refusals return their named refusal rather than switching to the unbound route. The unbound caller has no parent and cannot replace a seat holder. Anchor: `Handle a developer-declared takeover` [86]
-
-
 
 - Retained reference account (no fresh execution or acceptance inferred): The cutover lock refuses an unconverted memory line and names the crossing sync. [74]
 
 - Retained reference account (no fresh execution or acceptance inferred): An external-memory start requires the memory repository and its source branch and creates the worktree. [93]
 
-
 - The Investigator examines one scoped concern and writes a report, distinguishes observed facts from hypotheses, and names the owning Worker or Curator for needed code or memory changes. It edits no code checkout, memory or task document and starts no role; a separate order grants no Worker or Curator authority. [146]
-
-
-
 
 - New files outside onboarding/, knowledge/ and system/ are listed with individual sizeBytes and summed bytes. [312]
 
 - Setup reports memory/baseline state and hands the user to Architect; actual foundation authorship requires its regular task, task document and enclosure under the Curator. [359]
 
-
-
 - A converted sidecar change counts only when its references move beyond mechanical anchor fields; `realizes`/`proves`-only changes and unreadable candidate sidecars do not count. [367]
-
 
 - Manager instructions assign task-stage publication and master-row mirroring to start, finalize and abandon; a separate status write does not follow those acts. task_doc set_status remains the route for an explicit correction and organizational-master completion. [337]
 
-
-
-
 - For ordinary delivery, the Manager coordinates one master and starts leaf stages individually: Worker first, Reviewer at freeze and Curator after code PASS. An approved prerequisite sync may require Curator-owned memory reconciliation before ordinary delivery curation. Review and memory passes keep settings-owned limits and recorded extra-round approval; whole-stage boundaries, working-child local waits and correct-input refusal stops remain explicit. These source declarations prove no execution, review result, curation result or acceptance. [347]
-
-
-
 
 - After a supported leaf sync with no path changed on both sides, focused tests run again and the Worker reports the code and memory pair to the Manager; mechanical checks derive again, and for a changed pair the Manager obtains the Curator's refreshed read before routine closeout without a new freeze or review round. A shared changed path or failing focused test is repaired and sent once to the same Reviewer. Memory conflict content goes to the Curator; the Manager stages the resolution and the Worker continues the supported sync. [352]
 
-
-
 - Closeout uses the bounded clean-sync predicate without weakening its other evidence checks. [353]
 
-
-
 - The runtime synchronizer declares two targets without docs — benchmarks and system; packaged docs and tool details are not a generator target. [328]
-
 
 - Finalization resolves a leaf’s immediate parent master and exact row, and refuses a missing leaf/master/row binding rather than treating the leaf as standalone. [1]
 
@@ -346,13 +321,9 @@ Historical L111 predecessor account, not the composed R113 roster: - Historical 
 
 - Retained reference account (no fresh execution or acceptance inferred): The hand-off ingestion template's family-routes subsection. [23]
 
-
 - Retained reference account (no fresh execution or acceptance inferred): A converted memory tree is selected as a tree, and the database file inside it is not read. Anchor: `converted_memory_tree` [25]
 
-
-
 - Retained reference account (no fresh execution or acceptance inferred): The order declares `certification` between `models` and `controlplane`. [31]
-
 
 - Retained reference account (no fresh execution or acceptance inferred): The layering checker loads that one contract, rejects undeclared package directories and reports an invalid dependency direction. [32]
 
@@ -360,9 +331,7 @@ Historical L111 predecessor account, not the composed R113 roster: - Historical 
 
 - Retained reference account (no fresh execution or acceptance inferred): The staged-quality owner prepares the staged candidate, runs the targeted quality gate and requires published evidence for exactly that tree. [39]
 
-
 - Retained reference account (no fresh execution or acceptance inferred): The MCP settings example: coordination root, workspace root, transcript root, repositories, timeout caps (toolSeconds), benchmarksEnabled, and the dashboard, retirement and toolLog settings (no providers or providerDegradation blocks). [42]
-
 
 - Core Gate-5 certificate issuance requires the exact ordered green Gate 1–4 prefix for the admitted candidate and exact memory inputs; no removed adapter is thereby bound and ordinary closeout does not acquire this certificate automatically. [48]
 
@@ -370,9 +339,7 @@ Historical L111 predecessor account, not the composed R113 roster: - Historical 
 
 - Retained reference account (no fresh execution or acceptance inferred): Integration proves exact memory source ancestry independently of cache rows. [52]
 
-
 - A fuller naming reply can carry governing locations, measured states and rule text. Compact rows can keep a pointer whose saved brief is missing. Source, card and overview bodies stay in their files. [61]
-
 
 - Git exempts generated dashboard chunks from trailing-whitespace checks and vendored Paseo server fixtures from whitespace checks. The tokenizer vocabulary is marked as non-text, and Git union-merges the two test catalogs. [69]
 
@@ -380,9 +347,7 @@ Historical L111 predecessor account, not the composed R113 roster: - Historical 
 
 - Retained reference account (no fresh execution or acceptance inferred): The command entry: validation of both catalogs on one source graph, or the rewrite. [71]
 
-
 - The internal knowledge-page threshold is 8,000 tokens. The mounted knowledge_read legacy tree-view pager uses a 4,000-token delivered bound (`TOOL_ANSWER_EXCEPTION_MAX_TOKENS`) and a 20-entry list cap, while `bound_for("knowledge_read")` stays at 5,000 tokens for verbatim batch `records`. [73]
-
 
 - Retained reference account (no fresh execution or acceptance inferred): The two declared case budgets. [76]
 
@@ -392,15 +357,11 @@ Historical L111 predecessor account, not the composed R113 roster: - Historical 
 
 - Retained reference account (no fresh execution or acceptance inferred): The judgement of a terminal master that the task routes and the closeout queue read. [79]
 
-
 - The runtime asset targets: benchmarks and system, each copied into its own package-data folder. [80]
-
 
 - Retained reference account (no fresh execution or acceptance inferred): The supported memory modes and the refusal of the removed one. [83]
 
-
 - Retained reference account (no fresh execution or acceptance inferred): The role-capsule router's selection rule and its unsupported-field refusal. [85]
-
 
 - Retained reference account (no fresh execution or acceptance inferred): The pause releases one master's activation selection and publishes nothing. [89]
 
@@ -434,7 +395,6 @@ Historical L111 predecessor account, not the composed R113 roster: - Historical 
 
 - Retained reference account (no fresh execution or acceptance inferred): Ruff's complexity rules and its registration-only `PLR0913` exemption. [130]
 
-
 - Retained reference account (no fresh execution or acceptance inferred): The vendored vocabulary is verified before tiktoken reads it. [132]
 
 - Retained reference account (no fresh execution or acceptance inferred): Requirement revisions and delivery attempts are separate. [134]
@@ -451,11 +411,7 @@ Historical L111 predecessor account, not the composed R113 roster: - Historical 
 
 - Retained reference account (no fresh execution or acceptance inferred): OM-4, mirrored into the package copy. [261]
 
-
 - Retained reference account (no fresh execution or acceptance inferred): The reviewer's declaration check, mirrored into the package copy. [264]
-
-
-
 
 - Retained reference account (no fresh execution or acceptance inferred): The history-file gate's rule. [267]
 
@@ -489,10 +445,7 @@ Historical L111 predecessor account, not the composed R113 roster: - Historical 
 
 - Retained reference account (no fresh execution or acceptance inferred): The canonical template's per-target rationale section. [298]
 
-
 - Retained reference account (no fresh execution or acceptance inferred): Worktree bootstrap consumes the calling root's lock and source, with explicit replacement and successful-backup removal. [309]
-
-
 
 - The invariant gate reuses a compatible observed verdict or recomputes from exact sides. Open items, incomplete inputs and refusing validator violations are repair findings. The local legacy applicability rule leaves cutover refusal to its own owner. [317]
 
@@ -502,33 +455,23 @@ Historical L111 predecessor account, not the composed R113 roster: - Historical 
 
 - Gate-less admission preserves existing approval; applied approval recovers only its bound operation. [321]
 
-
 - Report retention is write-time, five files/seven days; this writer alone does not establish whole-read-path enforcement. [324]
-
 
 - Core Gate-5 certificate issuance requires the exact ordered green Gate 1–4 prefix for the admitted candidate and exact memory inputs; no removed adapter is thereby bound and ordinary closeout does not acquire this certificate automatically. [326]
 
-
 - Source charters distinguish strict dependency order from future package construction and the named sequencing deviation. [327]
 
-
-
 - Retrieval uses `read_ar_files` for up to twenty paths. Fuller rows can carry rule text. Use native file tools for current saved briefs and named source files. [311]
-
 
 - Landing rows are report-only: no refusing findings/actionable count; unreadable memory-base input is named. [333]
 
 - For each quality-check card cut, the Curator cites source evidence proving the removed text untrue; text is never cut merely to clear a finding. Task-scoped readers derive roots only from a canonical admitted leaf; repository and enclosure bindings must agree. [315]
 
-
-
 - Canonical independent non-author statement/diff/omission duty. [329]
 
 - Named validator route policies. [330]
 
-
 - Historical source-bound reference account. A converted review compares four Git trees. Live recording pins the uncommitted candidate trees and preserves their recorded memory-base binding. [102]
-
 
 - **Historical source-bound reference account, not an operative override:** Retained reference account (no fresh execution or acceptance inferred): Root manifest/journal location authority. [290]
 
@@ -544,15 +487,9 @@ Historical L111 predecessor account, not the composed R113 roster: - Historical 
 
 - Host preparation reads and conditionally creates the MCP-file authority, distinct from developer user settings. [357]
 
-
-
 - The current 44-name roster carries the settings initializer and the mounted knowledge writer, and retains the native grant, retire_child and role_start_set boundaries; source declaration is not fresh live advertisement. [332]
 
-
-
-
 - Current source literal PUBLIC_TOOLS has 44 names; converted MQC status answers carry cut-card and added-file counts and bounded first rows. Complete lists are log data when retained, not a promise that an overflow kept the whole result. Static source census, no fresh live-advertisement or CODE execution. [313]
-
 
 - The measurement records spawn-to-initialize/tool-list arrival and environment/load context; no tool invocation or fresh result inferred. [360]
 
@@ -562,9 +499,7 @@ Historical L111 predecessor account, not the composed R113 roster: - Historical 
 
 - The curator role's pointer to preserving governing decisions. [258]
 
-
 - The curator role's pointer to preserving governing decisions. [304]
-
 
 - The ingestion template's no_invariant-row paragraph is mirrored into the byte-identical packaged runtime template. [302]
 
@@ -576,148 +511,53 @@ Historical L111 predecessor account, not the composed R113 roster: - Historical 
 
 - The decision section's reorder refusal. [306]
 
-
-
 - Retained reference account (no fresh execution or acceptance inferred): The interactive catalog names missing authority without eligibility. [47]
-
-
 
 - Retained reference account (no fresh execution or acceptance inferred): Interactive catalog names missing authority without eligibility. [286]
 
 - Development evaluation commands, concrete trial orchestration and attempt accounting have separate responsibilities. [364]
 
-
-
-
 - Retained reference account (no fresh execution or acceptance inferred): Development commands, budgets, diagnostic metrics and isolation. [44]
 
 - Retained reference account (no fresh execution or acceptance inferred): Certifying publication and accepting consumers. [45]
 
-
-
-
-
 - The runtime layout reference states that runtime_install leaves leftover providers/, logs/providers/ and logs/observer/providers/ folders unread and undeleted, reporting them as removed stores for agents-remember removed-stores. [282]
 
-
 - Retained reference account (no fresh execution or acceptance inferred): The hook gate's tiers. [122]
-
-
 
 - Retained reference account (no fresh execution or acceptance inferred): The source checkout distinguishes installed runtime work from sibling-repo work and keeps implementation approval separate from commit approval. [275]
 
 - Retained reference account (no fresh execution or acceptance inferred): Skill synchronization treats root `skills/` as canonical and exposes a check form. [277]
 
-
-
-
-
 - Role-stage selection, precise authoring, narrow own-step completion and independent recorded memory lane; source declarations, no execution acceptance. [339]
-
-
-
-
 
 - Retained reference account (no fresh execution or acceptance inferred): Repository instructions define certifying delivery, enforcing checks, and diagnostic-only coverage and production CRAP. [34]
 
-
-
 - Role-stage selection, precise authoring, narrow own-step completion and independent recorded memory lane; source declarations, no execution acceptance. [340]
-
-
-
-
 
 - The frozen historical registry `capsule-budgets.json` declares 38 role-operation capsules and 27 step-detail rows, separate handover budgets (at most 3,300 tokens), a shared digest budget and per-role ceilings of its epoch: Architect 4,631, Manager 4,513, Curator 4,100, Reviewer/Bootstrap 4,000 and other roles 3,700; step files 2,700 and shared digest 1,474. Only its handover budgets are still read by the live guard; current ceilings are in `capsule-budgets-current.json`. Declarations do not prove a fresh run or acceptance. [341]
 
-
-
-
 - Role-stage selection, precise authoring, narrow own-step completion and independent recorded memory lane; source declarations, no execution acceptance. [342]
-
-
-
-
-
-
 
 - Role-stage selection, precise authoring, narrow own-step completion and independent recorded memory lane; source declarations, no execution acceptance. [343]
 
-
-
-
-
-
-
 - Role-stage selection, precise authoring, narrow own-step completion and independent recorded memory lane; source declarations, no execution acceptance. [344]
-
-
-
-
-
-
 
 - Role-stage selection, precise authoring, narrow own-step completion and independent recorded memory lane; source declarations, no execution acceptance. [345]
 
-
-
-
-
-
-
 - Role-stage selection, precise authoring, narrow own-step completion and independent recorded memory lane; source declarations, no execution acceptance. [346]
-
-
-
-
-
-
 
 - Role-stage selection, precise authoring, narrow own-step completion and independent recorded memory lane; source declarations, no execution acceptance. [348]
 
-
-
-
-
-
-
 - Role-stage selection, precise authoring, narrow own-step completion and independent recorded memory lane; source declarations, no execution acceptance. [349]
-
-
-
-
-
-
 
 - Role-stage selection, precise authoring, narrow own-step completion and independent recorded memory lane; source declarations, no execution acceptance. [350]
 
-
-
-
-
-
-
 - Role-stage selection, precise authoring, narrow own-step completion and independent recorded memory lane; source declarations, no execution acceptance. [351]
-
-
-
-
-
-
 
 - AR's role launcher resolves hierarchy, canonical selection, workspace, capsule and report scope, chooses the agent identity and records launch/reconciliation. Paseo owns the actor, workspace identity and agent execution. Execution receipts do not update task, review, curation or Git truth. Manager-owned `role_start_set` prepares sibling leaf seats (Worker/Reviewer/Curator for ordinary leaves, or Consolidator/Reviewer for consolidation leaves): Worker or Consolidator opens immediately, while held seats open on their first addressed work, with optional immediate Reviewer work. The leaf resolver refuses multiple live occupants. AR persists held messages and a serving-lifetime loop attempts later delivery without a sender/model turn; permission-held messages retain the named-chat notice and are not resent by the parent. The capsule router launches architect, investigator, orchestrator, manager, worker, reviewer, curator, consolidator and bootstrap; other manifest entries are not automatically launchable. The instruction stream still contains the selected role and one operation. The admitted `core/every-role.md` digest still contributes its full-source revision to capsule semantic identity without injecting the larger core doctrine into rendered instructions, while `compile_admitted_capsule` filters the separately delivered `shared_block` to the target role's audience for `CapsuleRoleSeat` via `application/role_capsules/shared_block.py::filter_shared_block`. Missing or unsupported selection fields refuse rather than being inferred from nearby documents. [366]
 
-
-
-
-
-
-
-
 - Contributor guidance routes instruction renewal through one command and keeps authored ceilings separate from measured facts. [369]
-
-
-
 
 - **Historical source-bound reference account, not an operative override:** Retained reference account (no fresh execution or acceptance inferred): The launcher seam: AR resolves the role hierarchy, task capsule and report scope, Paseo owns the agent session, and the receipt retains the execution reference and does not update task, review, curation or Git state. [137]
 
@@ -727,27 +567,17 @@ Historical L111 predecessor account, not the composed R113 roster: - Historical 
 
 - Retained reference account (no fresh execution or acceptance inferred): Gate enforcement accepts human approval or a policy-valid delegated orchestration decision by a distinct lifecycle; unattributed or self-decided non-human approval fails, and without a matching gate the existing approval channel governs. [95]
 
-
 - Retained reference account (no fresh execution or acceptance inferred): Canonical role authority places Worker, Curator and every Reviewer on a hosting leaf; a Reviewer’s intake selects the candidate and seam, retaining the named master and sprint context. [97]
-
-
 
 - Retained reference account (no fresh execution or acceptance inferred): Route violations marked writer_reports are reported inside the writer and refused by commit routes. The route_unassigned rule separately uses migration_debt: standalone conversion reports it; at other routes only base-carried debt reports while migration is incomplete, and new debt or debt after migration completion refuses. [103]
 
 - Retained reference account (no fresh execution or acceptance inferred): The worklist kind for an invariant that was already stale at the base. [105]
 
-
 - A fuller naming reply can carry governing locations, measured states and rule text. Compact rows can keep a pointer whose saved brief is missing. Source, card and overview bodies stay in their files. [293]
-
-
 
 - **Historical source-bound reference account, not an operative override:** Git reads disable optional locks; supplied input is distinct from the default DEVNULL transport boundary. [323]
 
-
-
 - Candidate environment bootstrap is frozen, explicit replacement restores on failure, and successful replacement removes the backup. [325]
-
-
 
 - Canonical declaration data drives copy recognition; only exact regular candidate source/copy equality suppresses a copy obligation, while present nonregular declarations remain named refusals. This is not synchronization or delivery evidence. [334]
 
@@ -755,9 +585,7 @@ Historical L111 predecessor account, not the composed R113 roster: - Historical 
 
 - Retained reference account (no fresh execution or acceptance inferred): GitHub runs the deterministic non-test gate on pull requests only; tag publishing proves reachability from main. [37]
 
-
 - Context freshness is opt-in, and ContextPacketV2 composes repo, paths, memory, worktree, drift and freshness with no providers block. [322]
-
 
 - The source roster contains 44 public tools, including knowledge_write and user_settings_init. Converted memory quality replies show cut and added counts with bounded first rows. The whole result holds the complete lists, and the detail log exposes them when it was retained. [358]
 
@@ -773,28 +601,9 @@ Historical L111 predecessor account, not the composed R113 roster: - Historical 
 
 - Workers build each worktree's environment as `system/tools.md` says, run every candidate command there, report commands absent from the tool notes, and record the interpreter each run used. [310]
 
-
-
-
-
 - Knowledge authoring is in memory; evidence and working files are outside it, with report/task and scratch custody separated. Runtime install records leftover stores of removed parts under removedPartStores and deletes none of them. [314]
 
-
-
-
-
 - For a canonical orchestration sprint, an absent `executionGraph` selects atomic execution of its commanded masters and declares no dependencies or serialization between them; graph presence selects dependency-aware scheduling. Anchor: `resolve_scheduling_mode` [318]
-
-
-
-
-
-
-
-
-
-
-
 
 - Instruction renewal uses the declared skills copy owner, projects the certification profile and copies canonical tool details into packaged runtime docs. [370]
 
@@ -807,50 +616,29 @@ Historical L111 predecessor account, not the composed R113 roster: - Historical 
 
 - Retained reference account (no fresh execution or acceptance inferred): The closeout preview asks the mandatory gate and answers with the refusal when the gate refuses. [75]
 
-
-
-
 - The registrar mounts the knowledge read, diff, integrity and write operations; change and project are removed. [30]
-
-
-
 
 - Retained reference account (no fresh execution or acceptance inferred): The hand-off ingestion template's writer input section. Anchor: `## The writer's input sections` [21]
 
 - Canonical source-bound onboarding and separate row domains. [331]
-
 
 - The fast tier uses one 256 KiB xargs batch, one scope-batch invocation, concurrent rails and the warm caches. [371]
 - A continued sync commit is bounded, logged, conditionally stamped when a runnable hook exists, and refused with the staged merge intact. [372]
 - Retained reference account (no fresh execution or acceptance inferred): When staged isolation is needed and safe, the fast tier parks unstaged and untracked content and attempts restoration on exit; a failed restoration retains recovery instructions. [123]
 - Retained reference account (no fresh execution or acceptance inferred): The fast tier's checks, with the validator of the two test catalogs. [124]
 
-
-
-
 - Contributor guidance separates host feedback from Dagger-owned certifying evidence. [281]
 
-
-
-
-
-
-
-
-
 - Retained reference account (no fresh execution or acceptance inferred): Contributor guidance separates host feedback from Dagger-owned certifying evidence. [40]
-
-
-
 
 - Retained reference account (no fresh execution or acceptance inferred): Exact contract scope, the full check and the curator worklist publication. [46]
 - Retained reference account (no fresh execution or acceptance inferred): Exact contract scope, full check and curator worklist publication. [285]
 
-
 - Independent memory review inspects the quality result's removed-text and added-file reports: text removed without a named change, and a file added outside the knowledge without a place in the task's requirement, are findings. [316]
 
 
-- Authored word ceilings remain recorded in `skills/l-01-agent-lifecycles/capsule-budgets-current.json` (Architect 5,500 words; Manager 4,600; Curator 4,537; Reviewer 4,200; Bootstrap 4,000; Orchestrator 3,800; other roles 3,742), while live Turn-1 wire-token and compiled-capsule token ceilings live in `WIRE_TOKEN_CEILINGS` and `COMPILED_CAPSULE_TOKEN_CEILINGS` in `mcp/src/agents_remember/application/role_capsules/wire_budget.py`. `decision.measuredCurrentRenewalBug08` records D821’s removal of per-item budgets in favor of growth under the applicable ceiling and D822’s named role ceilings. Its preceding renewal account is `measuredCurrentRenewalBug07`. The current facts under `derived.current_measurements` cover 37 capsules and 45 declared step details; the separately delivered every-role digest measures 342 words, and `reference/coordination/shared/master-state.md` measures 451 words. The older `measuredCurrentRenewalWaitsAndCodingGuidelines.limitRule` describes the superseded per-item regime, not present growth policy. The live guard checks renewed measurements and `COMPILED_CAPSULE_TOKEN_CEILINGS` (with siloed word-ceiling enforcement retired), authenticates the frozen `capsule-budgets.json` history by hash, checks its retained handover token rows and prints its provisional measurements as historical diagnostics. These are stored declarations and source-defined checks, not a new compilation or test run. [374]
+- Authored word ceilings remain recorded in `skills/l-01-agent-lifecycles/capsule-budgets-current.json` (Architect 5,500 words; Manager 4,600; Curator 4,537; Reviewer 4,200; Bootstrap 4,000; Orchestrator 3,800; other roles 3,742), while live Turn-1 wire-token and compiled-capsule token ceilings live in `WIRE_TOKEN_CEILINGS` and `COMPILED_CAPSULE_TOKEN_CEILINGS` in `mcp/src/agents_remember/application/role_capsules/wire_budget.py`. `decision.measuredCurrentRenewalBug08` records D821’s removal of per-item budgets in favor of growth under the applicable ceiling and D822’s named role ceilings. Its preceding renewal account is `measuredCurrentRenewalBug07`. The current facts under `derived.current_measurements` cover 37 capsules and 45 declared step details; the separately delivered every-role digest measures 352 words, and `reference/coordination/shared/master-state.md` measures 451 words. The older `measuredCurrentRenewalWaitsAndCodingGuidelines.limitRule` describes the superseded per-item regime, not present growth policy. The live guard checks renewed measurements and `COMPILED_CAPSULE_TOKEN_CEILINGS` (with siloed word-ceiling enforcement retired), authenticates the frozen `capsule-budgets.json` history by hash, checks its retained handover token rows and prints its provisional measurements as historical diagnostics. These are stored declarations and source-defined checks, not a new compilation or test run. [374]
+
 
 - Retained reference account (no fresh execution or acceptance inferred): The docs index owns the start-here, install, operational and reference map. [35]
 - In task_doc construction, _build_doc refuses kind="light" with a TaskDocError directing the caller to a master or subTask; when kind is omitted, a leaf contract selects subTask and otherwise the default is master. [98]

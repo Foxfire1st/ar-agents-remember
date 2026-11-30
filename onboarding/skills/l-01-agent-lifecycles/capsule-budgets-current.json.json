@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "2f2a92867769cf80fb7cb2eadde35f00612ed7b7",
-        "content": "sha256:576aaabcac60db0e929e460d9d41d916a0bbc00f0e87b5702a16d005efd4db81",
+        "blob": "07387e6dbde75677732f2bfa8ac47d0a912a1d87",
+        "content": "sha256:32ffda2efa12b7a480c2613163d9baaefeb57209d58b5a8a3bdcc2294b592c46",
         "locator": {
           "kind": "file"
         }
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "2f2a92867769cf80fb7cb2eadde35f00612ed7b7",
+        "blob": "07387e6dbde75677732f2bfa8ac47d0a912a1d87",
         "content": "sha256:a0abc4ead569d8a67d67a8e01a8d07edd5dc33813d24be486be77735cda4a99a",
         "locator": {
           "end": 6163,
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "2f2a92867769cf80fb7cb2eadde35f00612ed7b7",
+        "blob": "07387e6dbde75677732f2bfa8ac47d0a912a1d87",
         "content": "sha256:86ffd298030ed1ed89b21939e6217dcec9fce742e95fc56ab8222d99068d4014",
         "locator": {
           "end": 5103,
@@ -58,8 +58,8 @@
     },
     {
       "anchor": {
-        "blob": "2f2a92867769cf80fb7cb2eadde35f00612ed7b7",
-        "content": "sha256:576aaabcac60db0e929e460d9d41d916a0bbc00f0e87b5702a16d005efd4db81",
+        "blob": "07387e6dbde75677732f2bfa8ac47d0a912a1d87",
+        "content": "sha256:32ffda2efa12b7a480c2613163d9baaefeb57209d58b5a8a3bdcc2294b592c46",
         "locator": {
           "kind": "file"
         }
@@ -80,7 +80,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2f2a92867769cf80fb7cb2eadde35f00612ed7b7",
+            "blob": "07387e6dbde75677732f2bfa8ac47d0a912a1d87",
             "content": "sha256:1556b38430b0b91643d0aca13936052e01cf50233bcb7f447833531577dd9011",
             "locator": {
               "end": 15,
@@ -92,7 +92,7 @@
         },
         {
           "anchor": {
-            "blob": "2f2a92867769cf80fb7cb2eadde35f00612ed7b7",
+            "blob": "07387e6dbde75677732f2bfa8ac47d0a912a1d87",
             "content": "sha256:e0384fd7a2fb1b964c2b6d2a3453d3456017a6a0751411176817ae3633b28718",
             "locator": {
               "end": 6163,
@@ -109,7 +109,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2f2a92867769cf80fb7cb2eadde35f00612ed7b7",
+            "blob": "07387e6dbde75677732f2bfa8ac47d0a912a1d87",
             "content": "sha256:23ad49cb57e0865d9303685542438541f8b8e3934ed67448a2ad38e8e4f30301",
             "locator": {
               "end": 6684,
@@ -126,8 +126,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2f2a92867769cf80fb7cb2eadde35f00612ed7b7",
-            "content": "sha256:e7a698adc04e3d63d7b777b4c24de5ed7e02ffa6904278e7e97f10dc85c3b452",
+            "blob": "07387e6dbde75677732f2bfa8ac47d0a912a1d87",
+            "content": "sha256:f8b18cd441e351f4e5bb12bb1d56c2cd84fa87cf79fc96ab05f6541604930dd9",
             "locator": {
               "end": 6286,
               "kind": "line_range",
@@ -143,7 +143,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2f2a92867769cf80fb7cb2eadde35f00612ed7b7",
+            "blob": "07387e6dbde75677732f2bfa8ac47d0a912a1d87",
             "content": "sha256:ba07118ef71ef4bb22c3aac786916a3ff0ca49f24986873567230ba3e0bbb66c",
             "locator": {
               "end": 6704,
@@ -160,7 +160,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2f2a92867769cf80fb7cb2eadde35f00612ed7b7",
+            "blob": "07387e6dbde75677732f2bfa8ac47d0a912a1d87",
             "content": "sha256:5c97589759a835246b0fc68a54782ba30cb81d1caa7f0e4d7e3549d59ee8a0a8",
             "locator": {
               "end": 6177,
@@ -227,16 +227,16 @@
       ]
     },
     "8": {
-      "note": "The generated size record holds the current curation capsule (411 Curator, 724 Manager) and judgment detail (355) measurements.",
+      "note": "The generated size record holds the current curation capsule (411 Curator, 722 Manager) and judgment detail (355) measurements.",
       "targets": [
         {
           "anchor": {
-            "blob": "2f2a92867769cf80fb7cb2eadde35f00612ed7b7",
-            "content": "sha256:e0903b76b9794a34646acd86f6f1fae4d8856c10bb542574f1d7a3908136f148",
+            "blob": "07387e6dbde75677732f2bfa8ac47d0a912a1d87",
+            "content": "sha256:0761b85d36accd880454d02efdaa46f5b635f57908209079826a479b4ea82b4f",
             "locator": {
               "end": 6244,
               "kind": "line_range",
-              "start": 6202
+              "start": 6200
             }
           },
           "kind": "code"

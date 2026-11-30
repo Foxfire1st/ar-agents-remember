@@ -191,7 +191,11 @@ synthesized guarantee**.
 - The production review read that asks for this roster and publishes its page. [32]
 
 
+
+
 - The cases that drive the roster read through the production review over a real enclosure. [33]
+
+
 
 
 | The page-local join resolves the revision IDs represented by content, claims or membership on the page against exact family membership. | `_members` | mcp/src/agents_remember/application/review_family_rosters.py:416-460 |

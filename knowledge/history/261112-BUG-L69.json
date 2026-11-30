@@ -1,0 +1,1845 @@
+{
+  "closed": true,
+  "leaf": "261112-BUG-L69",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-01T00:31:40+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "claude",
+      "leaf": "261112-BUG-L69",
+      "model": "claude-opus-5-5",
+      "role": "curator",
+      "seat": "5897bb45-9262-4404-a9e8-5a099f4cf721",
+      "task": "261112-BUG"
+    },
+    "reviewer": {
+      "at": "2026-12-01T00:31:40+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "claude",
+      "leaf": "261112-BUG-L69",
+      "model": "claude-opus-5-5",
+      "role": "reviewer",
+      "seat": "6074e318-c8eb-4b0d-b72c-c927eed22957",
+      "task": "261112-BUG"
+    },
+    "round": 3,
+    "tree": "e59fee52a42f80e7a6ebc28c506c445ec818728c",
+    "verdictRef": "notes/reports/reviewer/6074e318-c8eb-4b0d-b72c-c927eed22957/261112-BUG-L69-memory-verdict-r3.md"
+  },
+  "rows": [
+    {
+      "disposition": "no_impact",
+      "id": "ROW-0D84G2",
+      "items": [],
+      "reason": "Its test citation was re-authored at the changed test module. Memory review round 1 (L69-M2-F1): [12] now targets test_a_withdrawn_realization_stays_visible_with_its_deleted_file_and_its_identity and test_each_declared_route_is_one_relationship_and_an_unread_side_is_never_ungoverned; its third name, test_a_moved_realization_displays_both_recorded_paths_under_one_invariant_identity, no longer exists and was dropped.",
+      "sources": [
+        {
+          "blob": "052766edeb931fb7a3ab142ec97de73583b76cdf",
+          "path": "mcp/src/agents_remember/models/knowledge/review_relationships.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/models/knowledge/review_relationships.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-13WZ07",
+      "items": [
+        "sha256:99862ef51d82ac9b3a4840ac4f9ead1ec9dad9f1857433cfb1f5096a0c6b5e56",
+        "sha256:a25c0cdd5ed8ad2de96fac92b97ac6c024f86dffc8ecd60f740f086e4c48f01d",
+        "sha256:b2dee76c21effc0d2c3178c1aeffe771f0524f7802e4082f2193a57cec43cccf"
+      ],
+      "reason": "Only the folder source of the module-scoped fixture changed; the card does not describe it.",
+      "sources": [
+        {
+          "blob": "0055b9ff1fe5e3931a930764101f9a571e5a65f2",
+          "path": "mcp/tests/test_knowledge_review_relationship_movement.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_review_relationship_movement.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-1WN3QE",
+      "items": [
+        "sha256:21cb7313358dda52e0f1891520a7b0eb376a1410ecf4b7a6d736c44655ffc278",
+        "sha256:e9ab956f5c380f9ade0342da213bed37398b7d79748a426ddd34e90497081641"
+      ],
+      "reason": "The prose stays true; a side may also carry highlights. Memory review round 1 (L69-M1-F1): the eight inline cit line ranges of the tests after the changed case were re-anchored (+2 lines, and the changed case's own range widened by 2); the fixer refreshed the sidecar citations.",
+      "sources": [
+        {
+          "blob": "7e3b65e69f60c91aa2a33415f9557c35a21c134c",
+          "path": "mcp/tests/test_master_net_generation.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_master_net_generation.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-2B3TBC",
+      "items": [
+        "sha256:2664cbeae12f3542b494c57b2484646c49a6261f6861f09c21220e9bbcd12f92"
+      ],
+      "reason": "The card does not say where the 100,001-file tree is built; the bounded selection assertions are unchanged.",
+      "sources": [
+        {
+          "blob": "2e0e94016fd50cd94fb997da332739e1b704081e",
+          "path": "mcp/tests/test_generated_master_selection_cost.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_generated_master_selection_cost.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-2Z4MGG",
+      "items": [
+        "sha256:e31386796a79ffd16e40281b99a2b7987900ff3dcdb8d53ad61a52502b43f1ad",
+        "sha256:e8f609b32eb5ee141c00da850aea8f2c13fef08fdf3edaa3f67b14ac300972cf"
+      ],
+      "reason": "The card now names the shutdown test that cancels a running read and joins every worker.",
+      "sources": [
+        {
+          "blob": "4f8f15ed1b36b09295efb22635b406176b999f13",
+          "path": "mcp/tests/test_changeset_cancellation.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_changeset_cancellation.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
+            "content": "sha256:682e7f76e87c0d45e483c53b21ca74dbc2afdbdbf7246ab014ca776f48914820",
+            "locator": {
+              "end": 21,
+              "kind": "line_range",
+              "start": 21
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "before": {
+            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
+            "content": "sha256:488d3d1f4270de0a85276c91e961e58f954871ae4c60327624e79e3a2a4d65e3",
+            "locator": {
+              "end": 21,
+              "kind": "line_range",
+              "start": 21
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "id": "RLZ-9FYETT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-33YYAM",
+      "items": [
+        "sha256:c45d73acebfdbfc9a8f745cb46735baddc44a557d8e294ea1760008b724fb22b"
+      ],
+      "reason": "Line 21 of the canonical Reviewer role still directs the Reviewer to open briefs with read_ar_files and to call knowledge_read on changed files. Only the adjudication wording later on that line changed, from \"(accepted/rejected)/attempt\" to \"each attempt (accepted/rejected)\". Re-anchored in place.",
+      "revision": 1,
+      "subject": "INV-47NR7E"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b520c3a78cd4ab7c42e14e4dffdf122a1c563315",
+            "content": "sha256:3711458572df1e9658270d26db0cf50a1656b27b3a33e7e04698ba33401ecb81",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "pyproject.toml"
+          },
+          "before": {
+            "blob": "12df9eb6ff6f77f6562e679634a7e61591789d15",
+            "content": "sha256:f07a3ba9cee17b720f70bc5892678231981209f3fb15cc27dc7c73dcb244fd47",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "pyproject.toml"
+          },
+          "id": "RLZ-G47RTT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-3Z7GJC",
+      "items": [
+        "sha256:fc5402ad4cc3b603a9efacef4b015425ec48a6b1b8308b82241adfe82b83f824"
+      ],
+      "reason": "pyproject.toml adds only tmp_path_retention_policy under the pytest options; the file-size declaration it carries is unchanged. Re-anchored to the changed file.",
+      "revision": 1,
+      "subject": "INV-PDCN3H"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-3ZPNY9",
+      "items": [],
+      "reason": "create_app moved by this leaf's lifespan change; its citation was re-authored. Memory review round 1 (L69-M2-F1): the note trailer of [5], 'Anchor: create_app, register_requirements_routes', is restored.",
+      "sources": [
+        {
+          "blob": "b85a3a02973b34672c800d8f87ddcf93e990c245",
+          "path": "mcp/src/agents_remember/serving/requirements.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/serving/requirements.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-4GKFEA",
+      "items": [
+        "sha256:58b8cd067204ebdb7d6d9bc2590d2663d8457e31b7c40318097650e8f2f17832"
+      ],
+      "reason": "The card describes adjudication of each attempt as accepted or rejected; the new wording says the same and names no path.",
+      "sources": [
+        {
+          "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
+          "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/roles/reviewer.md"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-4KN75F",
+      "items": [],
+      "reason": "Memory review round 1 (L69-M3-F1): evidence [8] called pyproject.toml:315, a history comment about the 4000 to 5000 raise, the population ceiling the module's budget was measured against. It now cites the enforced unit_case_budget = 10000 (pyproject.toml:370) and says that the module's own '1496 of a 1500 ceiling' is the population at its writing.",
+      "sources": [
+        {
+          "blob": "639894cd0bcaddea4f47a96beec5067705a2371e",
+          "path": "mcp/tests/test_governing_overview_resolution.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_governing_overview_resolution.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-4PR4D5",
+      "items": [],
+      "reason": "create_app moved by this leaf's lifespan change; its citation was re-authored. Memory review round 1 (L69-M2-F1): the note trailer of [2], 'Anchor: create_app, register_files_routes, mount_static', is restored.",
+      "sources": [
+        {
+          "blob": "99263f280e8bb48348645c606f50c4e4a93ef206",
+          "path": "mcp/src/agents_remember/serving/files.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/serving/files.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-5CV0AG",
+      "items": [
+        "sha256:5f32d73250b37e21159c465fc371172eb0f45f537e9e9f44c7c9db36e9f01438",
+        "sha256:f774ef4fd5feab64e74122290d0b4dd46a5e1fab26ae793d122750125c77330d"
+      ],
+      "reason": "A side may now carry highlights beside its content; the card never says the side holds only content, and its claims about the recorded base and captured tree stay true.",
+      "sources": [
+        {
+          "blob": "bd7143ff18e59fb58b8115e362455a4e5dc66284",
+          "path": "mcp/tests/test_knowledge_review_source_endpoints.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_review_source_endpoints.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "7ba541e5fe2cce94d7fe7f45722aae6c0d3a0235",
+            "content": "sha256:0f5fc198b9ac48324950797aaeb825ff87e925f2bba524bba94fd9ed133067f9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/conftest.py"
+          },
+          "before": {
+            "blob": "34e17f298861636a07b44574213d6f2bdbd94246",
+            "content": "sha256:a0dd624fc6e57dbac7d615a97e121b7d1b6b50109c85d2577b8f24e1da89b736",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/conftest.py"
+          },
+          "id": "RLZ-KZ3BQD"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-5HAH77",
+      "items": [
+        "sha256:5c7b320f11d1399d7ae3b93f450785d941f5c792559c13e8064fe123ea4550b5"
+      ],
+      "reason": "conftest.py adds module_tmp_path and _user_data_home and gives _user_settings_home that data home; _discard_owned and the outside-scratch confinement checks are unchanged. Re-anchored to the changed file.",
+      "revision": 1,
+      "subject": "INV-TMKNRV"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-5VVKMP",
+      "items": [
+        "sha256:d6c758146a3ace2cef483e5bfc17472dfdaaa6afb45ace4a8549ca78eacef7a2"
+      ],
+      "reason": "The overview now says that a passing test's folder, every data home and every module-shared folder are removed; eleven citations were re-authored at the changed tests and pyproject.toml. After the L78 sync it keeps L78's count of 869 distinct lane modules, which matches the synced lane catalog.",
+      "sources": [
+        {
+          "blob": "7ba541e5fe2cce94d7fe7f45722aae6c0d3a0235",
+          "path": "mcp/tests/conftest.py"
+        },
+        {
+          "blob": "286a6494dee7744b5b24a35d60ca29984769f138",
+          "path": "mcp/tests/paseo_allowance_table.py"
+        },
+        {
+          "blob": "72dc3d5ff044774d328ad9fb07a2cd5f6b216106",
+          "path": "mcp/tests/test_capsule_replay_integrity.py"
+        },
+        {
+          "blob": "733d15a63fee8d43c13c37916590f5758345eaac",
+          "path": "mcp/tests/test_changeset_cache.py"
+        },
+        {
+          "blob": "4f8f15ed1b36b09295efb22635b406176b999f13",
+          "path": "mcp/tests/test_changeset_cancellation.py"
+        },
+        {
+          "blob": "2e0e94016fd50cd94fb997da332739e1b704081e",
+          "path": "mcp/tests/test_generated_master_selection_cost.py"
+        },
+        {
+          "blob": "014e498e91f9f4b99f786496f96a843a2594a264",
+          "path": "mcp/tests/test_knowledge_review_one_sided_statements.py"
+        },
+        {
+          "blob": "0055b9ff1fe5e3931a930764101f9a571e5a65f2",
+          "path": "mcp/tests/test_knowledge_review_relationship_movement.py"
+        },
+        {
+          "blob": "bd7143ff18e59fb58b8115e362455a4e5dc66284",
+          "path": "mcp/tests/test_knowledge_review_source_endpoints.py"
+        },
+        {
+          "blob": "09457d7c9f56df389c27f22b74a9a73c780e0ec9",
+          "path": "mcp/tests/test_knowledge_route_chain.py"
+        },
+        {
+          "blob": "fcaa1437e6457ca630b876b6ada43aba9b503e87",
+          "path": "mcp/tests/test_l84_capsule_delivery_proofs.py"
+        },
+        {
+          "blob": "ef0e50a50409b02daf224a953a64080bfce3870e",
+          "path": "mcp/tests/test_l84_unique_detail_pointers_actions.py"
+        },
+        {
+          "blob": "b307c3f9bd5feeaeebd82b03815aef2c1e9aa691",
+          "path": "mcp/tests/test_lean_symbol_anchors.py"
+        },
+        {
+          "blob": "7e3b65e69f60c91aa2a33415f9557c35a21c134c",
+          "path": "mcp/tests/test_master_net_generation.py"
+        },
+        {
+          "blob": "482a8ff12b1ac32cd0872dde2ebe63cbdf8aa707",
+          "path": "mcp/tests/test_missing_master_tool_answers.py"
+        },
+        {
+          "blob": "8459ddb99ce4e82a16eca37447c81bfecc037b69",
+          "path": "mcp/tests/test_refusal_references.py"
+        },
+        {
+          "blob": "94e7483da249387e79810c02e277dc7b1ce12662",
+          "path": "mcp/tests/test_review_answer_writes.py"
+        },
+        {
+          "blob": "1c2ceedf245951c0e197dddd9ad444bb886890ae",
+          "path": "mcp/tests/test_review_family_context.py"
+        },
+        {
+          "blob": "2624f6a91df5eda68266647ac063ce45c8b8bb6f",
+          "path": "mcp/tests/test_review_family_member_sources.py"
+        },
+        {
+          "blob": "0dc494cbef0f6b1c50144f4ea8e7eab6f66dfd70",
+          "path": "mcp/tests/test_review_git_trees.py"
+        },
+        {
+          "blob": "4d9695ec74147b253bbf3eee704c4cf9f3b55f99",
+          "path": "mcp/tests/test_role_handover_binding.py"
+        },
+        {
+          "blob": "978b2265fa71082a14121cdcfc1fd06089da4e73",
+          "path": "mcp/tests/test_task_document_copies.py"
+        },
+        {
+          "blob": "4ececfb71d7d53dd1cab2df1d135e93d89f0c4a3",
+          "path": "mcp/tests/test_worktree_candidate_capture.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-5ZWNDK",
+      "items": [
+        "sha256:ac179477e9e72c5e53f0be73fd7f774ed7d1e2949cdd53bf3117b64ba19f24f6"
+      ],
+      "reason": "The module-shared fixture folder now comes from module_tmp_path and is removed at module end (INV-QTME4Q); the fixture content and the assertions are unchanged.",
+      "subject": "hunk:sha256:ac179477e9e72c5e53f0be73fd7f774ed7d1e2949cdd53bf3117b64ba19f24f6"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "5e3e0caadedc417de43d417f915efe507afb411a",
+            "content": "sha256:9730438eb1cdce808422904386a2f67209a36f2ae27e69937691fb71fc1cf5ba",
+            "locator": {
+              "kind": "symbol",
+              "name": "_BoundedReads"
+            },
+            "path": "mcp/src/agents_remember/serving/changeset_scheduler.py"
+          },
+          "before": {
+            "blob": "0bb1170f54e90690a584bee1e7a994c9ecf74ca2",
+            "content": "sha256:efcf3ff7e48e2b87d117e44bf5d7c7ed6f3cb59886a33640093056b896ef64bc",
+            "locator": {
+              "kind": "symbol",
+              "name": "_BoundedReads"
+            },
+            "path": "mcp/src/agents_remember/serving/changeset_scheduler.py"
+          },
+          "id": "RLZ-EBTZPD"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-8750RH",
+      "items": [
+        "sha256:3f36ed6cee547983e20f273357f0523485c1271d735983ba257a5235de13424e"
+      ],
+      "reason": "The admission bound over running plus pending jobs, the explicit 503 and the reclamation of abandoned jobs are unchanged. Shutdown now also cancels queued and running work before it joins; that obligation is recorded by the new teardown rule in the same family. Re-anchored to the changed class.",
+      "revision": 1,
+      "subject": "INV-NPEQB1"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-875QBZ",
+      "items": [
+        "sha256:85bcf8b23bf3e434aa456d4b1993e50e0f366cb03388e92eddf527fbf941a0c9"
+      ],
+      "reason": "Two citations of the root overview were re-authored at the renewed Reviewer role copy and budget record; the prose stays true. Memory review round 1 (L69-M2-F1): the Anchor trailer of [374] (decision, measuredCurrentRenewalWaitsAndCodingGuidelines, limitRule, current_capsule_ceilings_words, current_measurements, test_no_capsule_exceeds_its_recorded_budget, current_budget_findings) is restored. After the L76 sync, [374] was re-authored at the renewed budget record with its trailer kept, and the every-role digest figure was corrected from 342 to 352 words in both places the overview states it.",
+      "sources": [
+        {
+          "blob": "b520c3a78cd4ab7c42e14e4dffdf122a1c563315",
+          "path": "pyproject.toml"
+        }
+      ],
+      "subject": "onboarding:overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-8BDCV2",
+      "items": [
+        "sha256:2a055aed865ee4c2d654a2bb5ef71bfee1de1948e4cfcfb2b2f2a4b582b394dd"
+      ],
+      "reason": "Only the folder source of the module-scoped fixture changed; the card does not describe it. Memory review round 1 (healed debt): evidence [25] said test-evidence-lanes.toml:280 and its citation anchored line 296; the module is listed at line 294, and both now say 294. After the L78 sync, which had carried the old ':280' note with an anchor on line 296 (the relationship_movement row), this leaf's correction stands: the note says :294 and its anchor is refreshed at line 294 of the synced lane catalog.",
+      "sources": [
+        {
+          "blob": "014e498e91f9f4b99f786496f96a843a2594a264",
+          "path": "mcp/tests/test_knowledge_review_one_sided_statements.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_review_one_sided_statements.py"
+    },
+    {
+      "considered": [
+        "FAM-3FTGSA"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-8CH2MV",
+      "items": [
+        "sha256:353571dd6a809d4ca3dcfa1964dc8d62c744d3e0e71f51d3493fdf0dd459621e"
+      ],
+      "reason": "FAM-3FTGSA (test processes isolate mutable owners and machine resources) is the nearest family, but the rule's primary realization is the root pyproject.toml; the family would need the root route \".\", which nests its two local routes and is refused at every commit route. The rule stands alone.",
+      "revision": 1,
+      "subject": "membership:INV-QTME4Q"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
+            "content": "sha256:25383de5856874f0bc7e95989899281214d9f000a249f7e8b56e1df7df71e02e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "before": {
+            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
+            "content": "sha256:92b2cc126f5fbc165925d52d6013918c48cb36ad480eebf2637de54ff61f8e45",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "id": "RLZ-BKYWR9"
+        },
+        {
+          "after": {
+            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
+            "content": "sha256:25383de5856874f0bc7e95989899281214d9f000a249f7e8b56e1df7df71e02e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "before": {
+            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
+            "content": "sha256:92b2cc126f5fbc165925d52d6013918c48cb36ad480eebf2637de54ff61f8e45",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "id": "RLZ-CG94JY"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-8EEBSW",
+      "items": [
+        "sha256:012c18c8068eb1a652c2dff05a89213d7b379c5cca6c582f89b3d3f0aacc1b93"
+      ],
+      "reason": "The recorded content predated the base. The package copy of the Reviewer role was renewed from skills/ and is byte-identical to it; lines 8 to 15 of the canonical file still carry the leaf review assignment, task_doc editing and intake rules. Both entries re-anchored.",
+      "revision": 3,
+      "subject": "INV-NNQR91"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-8MX7YS",
+      "items": [
+        "sha256:b9ed841d46d0e63ec263d413ada36d9b0961f8f7e14909a98f71111ea53b3d57"
+      ],
+      "reason": "Imports the types and decorator the lifespan wrapper needs (AsyncIterator, asynccontextmanager, Any, FastAPI); the obligation is INV-K7E4TT, realized in install_changeset_shutdown.",
+      "subject": "hunk:sha256:b9ed841d46d0e63ec263d413ada36d9b0961f8f7e14909a98f71111ea53b3d57"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-8N56EX",
+      "items": [
+        "sha256:34cc45fd96c5abb175c521cbed73c17d70f54268236187efa0fa8c0337f47484",
+        "sha256:8f3e2bdb8139e7d042c2aafb51831752e296e4a9676cae7e599c3984089ce93c",
+        "sha256:d9439600f490cb205d5c564a43d214f90461ef6a748a5592280fbcd7a362b113"
+      ],
+      "reason": "Only the folder source of the module-scoped fixture changed; the card does not describe it.",
+      "sources": [
+        {
+          "blob": "b307c3f9bd5feeaeebd82b03815aef2c1e9aa691",
+          "path": "mcp/tests/test_lean_symbol_anchors.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_lean_symbol_anchors.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-9DYB61",
+      "items": [
+        "sha256:2ec6219ab64e028ba4afbe28db7462098ff7044ed84f8312d87e21670195a386",
+        "sha256:4a6be0332dafe333680e8839975597c38124e190647223e273e97135eb006534",
+        "sha256:51a706f4fce977106f225536f93f54d371fda2c9c91c589a331a2720ace4f1fe",
+        "sha256:839e55884c45e2bd34000faa58aec7dc28bb7290b3db3841ede087253518f3c2",
+        "sha256:f5b2da2a1f11940f12d6fe36183aaf0ba230a54517e5cc74afbfd9129327f25e",
+        "sha256:f7e97f6f4d4e9e19c4abdd9571b2371262f0116fc49e70c7305cb5c4364d3b5d"
+      ],
+      "reason": "The card now explains that held writes are recorded with their writing thread and that each case counts only its own writer's writes, because the patched write is module-wide; its purpose line now names the module under test.",
+      "sources": [
+        {
+          "blob": "94e7483da249387e79810c02e277dc7b1ce12662",
+          "path": "mcp/tests/test_review_answer_writes.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_review_answer_writes.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "restore",
+      "id": "ROW-9ES6M0",
+      "items": [
+        "sha256:e6dcc291c507c97bc3e99eb05fc573f3ec148f7aa20e807651aba69468fc717f"
+      ],
+      "reason": "CONTRIBUTING.md was re-read against this leaf's pyproject.toml and conftest.py changes and still holds; its links are re-recorded at the candidate so the document is no longer stale.",
+      "revision": 38,
+      "subject": "DPD-78737N"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-9M9A4G",
+      "items": [
+        "sha256:0bd0c9c53fd4f17022e135b6a93362a2276a9e9d3c938c9ce1a048df7d322701",
+        "sha256:319809068d76035db6a5bfaf85b11dbf4b0b04af9ada90a8c7070dbc1b1476cf",
+        "sha256:cf358cd55a7d81c2c7fc829b812a6669bd80e2897edad0ecc39418715f592a49"
+      ],
+      "reason": "Only the folder source of the archived fixture changed; the card does not describe it. Memory review round 1 (L69-M2-F1): the note trailer of [3], 'Anchor: Current STOP-delta source carrier', is restored.",
+      "sources": [
+        {
+          "blob": "482a8ff12b1ac32cd0872dde2ebe63cbdf8aa707",
+          "path": "mcp/tests/test_missing_master_tool_answers.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_missing_master_tool_answers.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-9MRP7N",
+      "items": [
+        "sha256:035426e84dbc0676e24342234efb58321bb05ac3112d68f624106eeec06668d0"
+      ],
+      "reason": "The placement-cache claims still hold; the fake trees now name a real repository for the language set, which the card does not describe.",
+      "sources": [
+        {
+          "blob": "0dc494cbef0f6b1c50144f4ea8e7eab6f66dfd70",
+          "path": "mcp/tests/test_review_git_trees.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_review_git_trees.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "restore",
+      "id": "ROW-AVTQVA",
+      "items": [
+        "sha256:858f6a3066162b0c8c1b6ca636e0f0ab0999f509da3e1301fd941e933b7006cf"
+      ],
+      "reason": "The pytest bootstrap design note was re-read against this leaf's pyproject.toml and conftest.py changes and still holds; its links are re-recorded at the candidate.",
+      "revision": 55,
+      "subject": "DPD-ZT8YY7"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-B57MXQ",
+      "items": [
+        "sha256:f666f61a2521a9acf62d40766b608031903c50ceecbfb3b48f0d0b18f0227e56"
+      ],
+      "reason": "The module-shared fixture folder now comes from module_tmp_path and is removed at module end (INV-QTME4Q); the fixture content and the assertions are unchanged.",
+      "subject": "hunk:sha256:f666f61a2521a9acf62d40766b608031903c50ceecbfb3b48f0d0b18f0227e56"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-63Z0MN",
+          "revision": 4
+        },
+        {
+          "id": "INV-NNQR91",
+          "revision": 3
+        }
+      ],
+      "id": "ROW-BSRF5J",
+      "items": [
+        "sha256:b4dfa7ecf96d730f9a2f2aa0cb139e4e33f371034d0dc889e118b27ffb8f54e9"
+      ],
+      "reason": "Reached through INV-NNQR91; the Reviewer role was renewed from skills/ into the package copy through the declared route, so the propagation guarantee holds unchanged.",
+      "revision": 8,
+      "subject": "FAM-GDXSJG"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-C88715",
+      "items": [
+        "sha256:860c5fde3c1527e728d6793ec3a8b077bc148ffb42ced144a3044dae4531b783",
+        "sha256:bdb9f13f46a4212e6dfd6aba49c29ad1389b6a59024fffc2f1f7ffd6e3e4d7e7",
+        "sha256:e1e45a3dfbbd3fc04251abe5f40efa598afb6293fe1e64c67639cdd5808b1218",
+        "sha256:e586bd8ccc696bf7b94d5580113e55ece0ba341f8d9c10a5ef80e2102701c453"
+      ],
+      "reason": "The card now says that the taskless Architect cases stub the catalogue read and pass the catalogue to the resolver; two citations were re-authored. Memory review round 1 (L69-M2-F1): the note trailer of [4], 'Anchor: whole file', is restored.",
+      "sources": [
+        {
+          "blob": "4d9695ec74147b253bbf3eee704c4cf9f3b55f99",
+          "path": "mcp/tests/test_role_handover_binding.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_role_handover_binding.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c0bda114f95657268a5d8cbd7d7e890caa10bd2f",
+            "content": "sha256:32c30e39dff4208c8d5d6926923083f86f62d2b36fc8b88e005edcc2c0957939",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/serving/app.py"
+          },
+          "before": {
+            "blob": "f80913c6c0c03f887222d9ae1b8fb523f2d2844f",
+            "content": "sha256:d4d903cffcfc7a64944dd2d7e851eb956fd42a40cd648bd02c75ca7b5ad48164",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/serving/app.py"
+          },
+          "id": "RLZ-Y1MRCM"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-CPTNAQ",
+      "items": [
+        "sha256:9fab99ae061d34c662d4dc2a56572180853b090adcde68608762eff8a1f7c8b7"
+      ],
+      "reason": "app.py adds one import and the install_changeset_shutdown call in create_app. The host usage report path, the locked file pair and the suppression projection are unchanged. Re-anchored to the changed file.",
+      "revision": 3,
+      "subject": "INV-BCXFH9"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
+            "content": "sha256:c16e2abbb1426f0b4551a7620eaa572bf18479463d0e781e55bf6f8a57077ddb",
+            "locator": {
+              "end": 21,
+              "kind": "line_range",
+              "start": 15
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "before": {
+            "blob": "7893b835c74381f771be3538a2fe1aa5fceebad8",
+            "content": "sha256:222c8c6b50f664fa3ca0e661421f36c0b90387bc0f6638811b39ba7b4c2da639",
+            "locator": {
+              "end": 21,
+              "kind": "line_range",
+              "start": 15
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "id": "RLZ-PC6PG7"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-D2CPJB",
+      "items": [
+        "sha256:97043e212a0036c87dd4b978f5418f030fddc7062358ca8fa498c78f74e868aa"
+      ],
+      "reason": "The recorded content predated the base. Lines 15 to 21 still bind the exact task and requirement inputs before inspection and open briefs with read_ar_files. Re-anchored in place.",
+      "revision": 2,
+      "subject": "INV-K6Q2R4"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
+            "content": "sha256:25383de5856874f0bc7e95989899281214d9f000a249f7e8b56e1df7df71e02e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "before": {
+            "blob": "7893b835c74381f771be3538a2fe1aa5fceebad8",
+            "content": "sha256:748304b5926c3af0a979708ea0ba032d5a4de8621a72f28ebf75f927174154b1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "id": "RLZ-1MJ3JN"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-D7CJST",
+      "items": [
+        "sha256:bf6fc10bb9f543ebac04a1afe1a38927131ad5f41bc6e88fe519d8c653a33e38"
+      ],
+      "reason": "The recorded content predated the base. The Reviewer role text still names its tool at each tool-involving pointer (read_ar_files, knowledge_read, task_doc, memory_quality_check). Re-anchored to the current file.",
+      "revision": 1,
+      "subject": "INV-GWA6VR"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-DA2NP9",
+      "items": [
+        "sha256:c63b42199e2ac231b3ee491f1710b4c43cebc0081e8fdd5261b8e571ec7239e1"
+      ],
+      "reason": "Test setup: the placement fake names a real repository so that the repository's language set resolves; the placement-cache assertions are unchanged.",
+      "subject": "hunk:sha256:c63b42199e2ac231b3ee491f1710b4c43cebc0081e8fdd5261b8e571ec7239e1"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-DHANG2",
+      "items": [
+        "sha256:ae62d5fc1c695529862dd889c86301f1b923dabdf3991499deed0076d1a3784c",
+        "sha256:d2964c478542ce83e9cd74b25b082a4a4bc59991cdda82b44a061ebc39a0809a"
+      ],
+      "reason": "The card does not quote the Architect clause; the nine scenarios with their mutation checks remain. After the L76 sync, [2] was re-authored at the merged test (L76's version plus this leaf's hunk): ARCHITECT_ACTION_READS still holds nine scenarios, and both cited tests are still symbol targets.",
+      "sources": [
+        {
+          "blob": "ef0e50a50409b02daf224a953a64080bfce3870e",
+          "path": "mcp/tests/test_l84_unique_detail_pointers_actions.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_l84_unique_detail_pointers_actions.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "restore",
+      "id": "ROW-DMN3MG",
+      "items": [
+        "sha256:991c2cbc9f6bff2f9541c9358830d6ce9e6cd0af0efa31eec1186a6fa839e0e4"
+      ],
+      "reason": "docs/design/canvas-host.md was re-read against this leaf's app.py change and still holds; its links are re-recorded at the candidate.",
+      "revision": 13,
+      "subject": "DPD-7YCJ2B"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-5BPF6M",
+          "revision": 1
+        },
+        {
+          "id": "INV-8SBKWP",
+          "revision": 1
+        },
+        {
+          "id": "INV-KVQ91Z",
+          "revision": 1
+        },
+        {
+          "id": "INV-WEF33P",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-E9RGK3",
+      "items": [
+        "sha256:c13b54ee7c700fdaaac1eb72af7532d8b1171043ff610428b71b854aa98ca456"
+      ],
+      "reason": "Reached through INV-5BPF6M, which only re-anchors on line 21 of the Reviewer role; the guarantee is unchanged.",
+      "revision": 1,
+      "subject": "FAM-CZZ8N4"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-F44G8F",
+      "items": [],
+      "reason": "The package copy was renewed from skills/; its citation was re-authored. Memory review round 1 (L69-M2-F1): the note trailer of [2], 'Anchor: current_step_ceiling_words', is restored. After the L76 sync, [2] was re-authored at the renewed package copy with the trailer kept.",
+      "sources": [
+        {
+          "blob": "07387e6dbde75677732f2bfa8ac47d0a912a1d87",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
+            "content": "sha256:682e7f76e87c0d45e483c53b21ca74dbc2afdbdbf7246ab014ca776f48914820",
+            "locator": {
+              "end": 21,
+              "kind": "line_range",
+              "start": 21
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "before": {
+            "blob": "7893b835c74381f771be3538a2fe1aa5fceebad8",
+            "content": "sha256:9e9a0cdabe68ffb2955f988e8eb7181b67aab60c03995816705e30a45a61fb66",
+            "locator": {
+              "end": 21,
+              "kind": "line_range",
+              "start": 21
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "id": "RLZ-SQ8RXD"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-GQDJE2",
+      "items": [
+        "sha256:3bb18f4de30c372b90186527058ce5d73e6420112b4acbd6f5efdc70e8d8f644"
+      ],
+      "reason": "The recorded content predated the base. Line 21 still limits routine Reviewer checks to focused tests, with full suites and drift only when asked or under Final checks. Re-anchored in place.",
+      "revision": 1,
+      "subject": "INV-5BPF6M"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "2e0e94016fd50cd94fb997da332739e1b704081e",
+            "content": "sha256:57b583352d8b02a5807aa434d97f8b38d45e401e15bbfc46657015a035b7e05d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test_generated_master_selection_cost.py"
+          },
+          "before": {
+            "blob": "3535e8a729a618c0d9e8b0791a200ab5e7d29e1f",
+            "content": "sha256:60e3bb40d75aa187314e57e4da469bf0a74b1b0b0b16068f8b4b23172f8af4eb",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test_generated_master_selection_cost.py"
+          },
+          "id": "RLZ-J5XKNY"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-GWZ4AH",
+      "items": [
+        "sha256:adc9511413e597488e8e78f028b30ebfd1ec32b78b18edf20c9466d146fc5b7e"
+      ],
+      "reason": "The module now builds its 100,001-file tree in module_tmp_path, which is removed when the module ends. The bounded selection-change assertions and the pinned live replies are unchanged. Re-anchored to the changed file.",
+      "revision": 1,
+      "subject": "INV-657ZGC"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-GXHPF7",
+      "items": [
+        "sha256:0368b36e6366cd294aea6ffdd44f6ad9977c2e0021cb5341b8222e955590856c",
+        "sha256:0e59809dcf6f3ad1931360d314b2391aafb95b2c332c82321d74373f1310fd31",
+        "sha256:84a51e075d759a3cd8bfd9d961297545379317f5286f55f5570e2bad184af4d1",
+        "sha256:8aa8c04cfd79d783c9e549bdf910efcafe9b8295f930cc1ee1acc892b4e61c28"
+      ],
+      "reason": "The card now says that the held-store-full case drives the real per-recipient bound and names held_store_layout.py; one citation was re-authored.",
+      "sources": [
+        {
+          "blob": "8459ddb99ce4e82a16eca37447c81bfecc037b69",
+          "path": "mcp/tests/test_refusal_references.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_refusal_references.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-HB0C4W",
+      "items": [
+        "sha256:da3e6184f1dcf7989510432d0a32e353c1eac50de07fd317711ee11e0d9b3693",
+        "sha256:dbf1cf2befd6ba0fcab9862cc98b60d03f37336f3aaade4c6e2292c417c0ed6a"
+      ],
+      "reason": "Only the parent folder of the repository fixture changed; the card does not describe it. Memory review round 1 (L69-M2-F1): the Anchor trailer of [4] became a symbol target at test_a_copy_git_cannot_use_falls_back_to_the_full_capture_and_the_same_tree.",
+      "sources": [
+        {
+          "blob": "4ececfb71d7d53dd1cab2df1d135e93d89f0c4a3",
+          "path": "mcp/tests/test_worktree_candidate_capture.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_worktree_candidate_capture.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-HDCX8C",
+      "items": [],
+      "reason": "Its test citation was re-authored at the changed test module. Memory review round 1 (L69-M2-F1): the Anchor trailer of [33] became a symbol target at test_a_successor_family_revision_is_read_from_its_own_rows_not_inherited.",
+      "sources": [
+        {
+          "blob": "6a1961446fdee3783925cfabf4658644b9b87dc5",
+          "path": "mcp/src/agents_remember/application/review_family_rosters.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/review_family_rosters.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-HKZ81C",
+      "items": [
+        "sha256:77445278cd0fccc5ff6473999f84492416be6c636369cf2002926a98e58742e5"
+      ],
+      "reason": "The roles overview describes Reviewer adjudication in general terms that remain true.",
+      "sources": [
+        {
+          "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
+          "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/roles/overview"
+    },
+    {
+      "disposition": "changed",
+      "effect": "restore",
+      "id": "ROW-HSSD07",
+      "items": [
+        "sha256:89a9f003df3756c02a122e2278b613d22ca41f81afc6c82c36318f29f3d68658"
+      ],
+      "reason": "SECURITY.md was re-read against this leaf's app.py change (the change-set pool teardown) and still holds; its links are re-recorded at the candidate.",
+      "revision": 24,
+      "subject": "DPD-8PE0G9"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-HY88EF",
+      "items": [
+        "sha256:eace0e6dcbecf3bffe356d526534ddeb6473ed83a2ab54bc5abfee669cc99c4e"
+      ],
+      "reason": "Imports install_changeset_shutdown for the route registration; the obligation is INV-K7E4TT, realized in register_changeset_routes.",
+      "subject": "hunk:sha256:eace0e6dcbecf3bffe356d526534ddeb6473ed83a2ab54bc5abfee669cc99c4e"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-J9JTYC",
+      "items": [
+        "sha256:329ad517b70c39f50d69314fd13e465354af5ad79b9758d192c624f5ddeb0557"
+      ],
+      "reason": "The overview now says that the change-set read pool closes with its app; one citation was re-authored.",
+      "sources": [
+        {
+          "blob": "c0bda114f95657268a5d8cbd7d7e890caa10bd2f",
+          "path": "mcp/src/agents_remember/serving/app.py"
+        },
+        {
+          "blob": "3737e7bc424b19079e6ec5d8c569af08377beae8",
+          "path": "mcp/src/agents_remember/serving/changeset.py"
+        },
+        {
+          "blob": "5e3e0caadedc417de43d417f915efe507afb411a",
+          "path": "mcp/src/agents_remember/serving/changeset_scheduler.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/serving/overview"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-1Q4W04",
+          "revision": 1
+        },
+        {
+          "id": "INV-QZP9PM",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-JJMJZR",
+      "items": [
+        "sha256:f73fe831d168e5d5fb032f061ede1763c0976c73bed31e02fbc40bad0dfda51d"
+      ],
+      "reason": "Reached through INV-QZP9PM, whose test only stubs one more preparation lookup; the composition guarantee is unchanged.",
+      "revision": 2,
+      "subject": "FAM-XX4TGY"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "07387e6dbde75677732f2bfa8ac47d0a912a1d87",
+            "content": "sha256:32ffda2efa12b7a480c2613163d9baaefeb57209d58b5a8a3bdcc2294b592c46",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "before": {
+            "blob": "2f2a92867769cf80fb7cb2eadde35f00612ed7b7",
+            "content": "sha256:576aaabcac60db0e929e460d9d41d916a0bbc00f0e87b5702a16d005efd4db81",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "id": "RLZ-9J6CEC"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-KM06W6",
+      "items": [
+        "sha256:4d22ff8a6f71bfa8c9e45c8e3ece9a0e59f92a0cec380abdae3c302d919e644b"
+      ],
+      "reason": "The one renewal entry point wrote the package copy of the record; it is byte-identical to the canonical record, which carries the new Reviewer measurements and source hash. Re-anchored to the renewed copy.",
+      "revision": 1,
+      "subject": "INV-EHJV8E"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-MPVKE3",
+      "items": [
+        "sha256:80233ac8f40af823f451d946fb42be08c53fa11d49bf170a5677516983533e48",
+        "sha256:b68386c5e8282765937818bb9683e25bf350d82e7baa7e27a3bf5988d0f61687"
+      ],
+      "reason": "The one module-scoped fixture with two sides is unchanged apart from its folder source. Memory review round 1 (L69-M2-F1): the Anchor trailer of [24] became a symbol target at build_sources_fixture.",
+      "sources": [
+        {
+          "blob": "2624f6a91df5eda68266647ac063ce45c8b8bb6f",
+          "path": "mcp/tests/test_review_family_member_sources.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_review_family_member_sources.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "fcaa1437e6457ca630b876b6ada43aba9b503e87",
+            "content": "sha256:e606cd52db13f198826cb452c5c1b1b27794d81a995914266cd112d0b9bae4f1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test_l84_capsule_delivery_proofs.py"
+          },
+          "before": {
+            "blob": "dc76e961369bc016149f2f7e2d4fd9b871ca51e5",
+            "content": "sha256:0e6ea8ef9a20a71ff94f6630f494c9cacdd90901c9a1ecedcd68b528dc724f4f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test_l84_capsule_delivery_proofs.py"
+          },
+          "id": "RLZ-XPQV39"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-N2CWR0",
+      "items": [
+        "sha256:f64b00d17c6519876883ebf17d2eed4ddda2d2c3453126e29f1be4e0b463a5bb"
+      ],
+      "reason": "Only the knowledge-detail case changed: every view the knowledge-use reference names must be advertised and must answer, the three views every capsule read binds stay named, and the pinned clauses follow the current reference wording. Manifest consumers still read generated step and audience fields, and the independent obligations keep their assertions. Re-anchored to the changed file.",
+      "revision": 1,
+      "subject": "INV-AZTTPZ"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-47NR7E",
+          "revision": 1
+        },
+        {
+          "id": "INV-8F4C0F",
+          "revision": 1
+        },
+        {
+          "id": "INV-9Z6T69",
+          "revision": 1
+        },
+        {
+          "id": "INV-M36NT5",
+          "revision": 1
+        },
+        {
+          "id": "INV-T50898",
+          "revision": 1
+        },
+        {
+          "id": "INV-XXG2W0",
+          "revision": 2
+        },
+        {
+          "id": "INV-ZYKN6P",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-NPQT66",
+      "items": [
+        "sha256:e6763c4640c9e8257c7938aef9c1d9c8acddcdfc007b5a5f88523755ce57b0e3"
+      ],
+      "reason": "Reached through INV-47NR7E, which only re-anchors on line 21 of the Reviewer role; the family's brief and start-notice guarantee is unchanged.",
+      "revision": 2,
+      "subject": "FAM-0TR1G5"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-NQNM7D",
+      "items": [
+        "sha256:19e061ce77ce86de92437dc49ec033e0158afef8469bc8f34caeba2c4a084924",
+        "sha256:a2e8dbc204a2cd0842c202b462086d8b2c3c1e64c313d977c60c7c561b9c363f",
+        "sha256:a9aad6e7c8b1835de9965c99be04d26bf0ca52277b553346ba868fea17c32873",
+        "sha256:ee9dfdfb0caa37b5df72ef04ab08a1b1f88fbc46e81b9874f74471e85bb12057"
+      ],
+      "reason": "The card now says that the fixture stubs the catalogue read and that its selection stand-in checks it receives that catalogue; one citation was re-authored.",
+      "sources": [
+        {
+          "blob": "72dc3d5ff044774d328ad9fb07a2cd5f6b216106",
+          "path": "mcp/tests/test_capsule_replay_integrity.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_capsule_replay_integrity.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-P22ZXB",
+      "items": [
+        "sha256:fb070df9734f3d45ead6d8b5dda0b5eb5a8a8c627618cd4dea81bf2ac06e01a7"
+      ],
+      "reason": "The card now describes the active-job set, the shutdown that cancels queued and running reads and joins every worker, install_changeset_shutdown and the two new tests.",
+      "sources": [
+        {
+          "blob": "5e3e0caadedc417de43d417f915efe507afb411a",
+          "path": "mcp/src/agents_remember/serving/changeset_scheduler.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/serving/changeset_scheduler.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-PDD4G8",
+      "items": [
+        "sha256:25e6403f4f2de83354285e1631b12ff3780736037ce8c3c769a5ee208ffd828f"
+      ],
+      "reason": "The card now describes module_tmp_path, _user_data_home and the retention policy, and that each test still has its own settings and data home.",
+      "sources": [
+        {
+          "blob": "7ba541e5fe2cce94d7fe7f45722aae6c0d3a0235",
+          "path": "mcp/tests/conftest.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/conftest.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-PF6M1R",
+      "items": [],
+      "reason": "The card's claims about the action tests still hold on the merged actions test. After the L76 sync, [10] was re-authored and keeps its symbol target test_architect_named_action_reads_and_pointer_removal.",
+      "sources": [
+        {
+          "blob": "2d5527f7ac5c497eff36b064cb1af18b1e0550c4",
+          "path": "mcp/tests/test_l84_unique_detail_pointers.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_l84_unique_detail_pointers.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c0bda114f95657268a5d8cbd7d7e890caa10bd2f",
+            "content": "sha256:e0c3afa9e273d17b5b88f0217e8201984e997d578162063c5f6e2c62231a98c1",
+            "locator": {
+              "kind": "symbol",
+              "name": "create_app"
+            },
+            "path": "mcp/src/agents_remember/serving/app.py"
+          },
+          "before": {
+            "blob": "f80913c6c0c03f887222d9ae1b8fb523f2d2844f",
+            "content": "sha256:0112f53ac6a8c48dfee7be224f560ebba39aec58e64bc79e69a1c16a1037e8e5",
+            "locator": {
+              "kind": "symbol",
+              "name": "create_app"
+            },
+            "path": "mcp/src/agents_remember/serving/app.py"
+          },
+          "id": "RLZ-5YRHHQ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-PY8BX2",
+      "items": [
+        "sha256:34df13365f8b3897d5827748db0030739c5a14d230700a921202edfadf1066ba"
+      ],
+      "reason": "create_app adds only the change-set pool teardown after the serving lifespan; it still installs the cross-origin and foreign-host refusals that run before any route. Re-anchored to the changed symbol.",
+      "revision": 1,
+      "subject": "INV-HDXPMA"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "978b2265fa71082a14121cdcfc1fd06089da4e73",
+            "content": "sha256:97d19952bdafc03e0dab4f4300f536515308a829c7a88d8271a10f41460cce95",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test_task_document_copies.py"
+          },
+          "before": {
+            "blob": "f5ee97e81e5611a40b06495cb01ffc70adc5e109",
+            "content": "sha256:a7e6e7b91a5642fcb01b6e8db574d315a91b72a508c2c3681e48641eec5e8818",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test_task_document_copies.py"
+          },
+          "id": "RLZ-9RY83B"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-PZDGSW",
+      "items": [
+        "sha256:e0157d1ea4b7ad2fca53ec7dfa6da165a0d3357e0cc865455728e1f1089a5684"
+      ],
+      "reason": "The launch case also stubs the catalogue read that launch preparation now does before host selection; the controller still reads the canonical rendered files through harness file tools. Re-anchored to the changed file.",
+      "revision": 1,
+      "subject": "INV-QZP9PM"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-QF65W5",
+      "items": [
+        "sha256:623cb011ff210fcdc46be6dd7b3cac11ad5b98053a2e86f4ff0b6f93e8fd7dce",
+        "sha256:c9a21e2f29f247fc61a8f4b74bdf9a4169c614433a2603b4f319c928aaf83d86"
+      ],
+      "reason": "The card lists no single entries; deleting the stale paseo_catalog.py address entry keeps the rule that stale entries are removed. Memory review round 1 (L69-M2-F1): the note of evidence [1], 'Every allowance is a count and a written reason, per rule and per file, in the one table.', was emptied by re-authoring and is restored; the Evidence line, a bare [1] since base, now carries that sentence.",
+      "sources": [
+        {
+          "blob": "286a6494dee7744b5b24a35d60ca29984769f138",
+          "path": "mcp/tests/paseo_allowance_table.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/paseo_allowance_table.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-QMDX6G",
+      "items": [
+        "sha256:20c83ad54ba959a10a308ad8b08b41db830c686053079eaede2d8457447516e7",
+        "sha256:56e26e17c9678e0fa65b3cd40ae98a2ad3b566fd4d7d535ae2612dd036fdf9b3",
+        "sha256:93a215a522a684cbae658f9536da2662f2510245ffc314cea02f5c24db93b3b3"
+      ],
+      "reason": "The scenario fixture is still module-scoped; only its folder source changed. Memory review round 1 (L69-M2-F1): the Anchor trailers lost in re-authoring became symbol targets for [42], [43], [46], [49], [50], [52], [55], [61]-[64], [68], [71], [77], [79], [82], [85], [86]; [78] named _author_added_family, which no longer exists, so it stays whole-file with no name.",
+      "sources": [
+        {
+          "blob": "1c2ceedf245951c0e197dddd9ad444bb886890ae",
+          "path": "mcp/tests/test_review_family_context.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_review_family_context.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "restore",
+      "id": "ROW-QY9MQ5",
+      "items": [
+        "sha256:614d7a4e4c12b18bf25f8857f2cd1060aafc854321d3b9e2d8799c94c91c77c3"
+      ],
+      "reason": "docs/roles.md was re-read against this leaf's one-line change to skills/l-01-agent-lifecycles/roles/reviewer.md and still holds; after L76 re-confirmed the rest of the document, that link was the only stale one, and its links are re-recorded at the candidate.",
+      "revision": 23,
+      "subject": "DPD-B540GW"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-RJE666",
+      "items": [
+        "sha256:ccdc2d4c926c01f5068d253a49d302c1d3eafc7927b561a7b6c3ff28069c6b90"
+      ],
+      "reason": "The launch case also stubs the catalogue read; the card makes no claim about which preparation lookups are stubbed.",
+      "sources": [
+        {
+          "blob": "978b2265fa71082a14121cdcfc1fd06089da4e73",
+          "path": "mcp/tests/test_task_document_copies.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_task_document_copies.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-RKDQY4",
+      "items": [
+        "sha256:728d86a658b28de3022ff069eb1c12cc1d5042aa96c17c8d81da3daf4c701641"
+      ],
+      "reason": "The package copies of reviewer.md and the budget record were renewed from skills/; the overview makes no claim about their wording or measurements.",
+      "sources": [
+        {
+          "blob": "07387e6dbde75677732f2bfa8ac47d0a912a1d87",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+        },
+        {
+          "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/reviewer.md"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "disposition": "changed",
+      "effect": "strengthen",
+      "examined": [
+        {
+          "id": "INV-7TMGB0",
+          "revision": 2
+        },
+        {
+          "id": "INV-BRGWKX",
+          "revision": 1
+        },
+        {
+          "id": "INV-C1RTSG",
+          "revision": 3
+        },
+        {
+          "id": "INV-GDWJKR",
+          "revision": 1
+        },
+        {
+          "id": "INV-K7E4TT",
+          "revision": 1
+        },
+        {
+          "id": "INV-M46Y3E",
+          "revision": 1
+        },
+        {
+          "id": "INV-NPEQB1",
+          "revision": 1
+        },
+        {
+          "id": "INV-QK8XNM",
+          "revision": 2
+        },
+        {
+          "id": "INV-WNHAWD",
+          "revision": 2
+        },
+        {
+          "id": "INV-YTPBCF",
+          "revision": 2
+        },
+        {
+          "id": "INV-ZNXX7H",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-SY2GDH",
+      "items": [
+        "sha256:9c753010e6a7a7e2a457ef5d1012b641efa53dfde733914c87c432d7e68a87b4"
+      ],
+      "reason": "The new rule that the change-set read pool shuts down with its app joins the family, and the guarantee now says that the pool ends with the app that owns it. Every member was read against the candidate: NPEQB1 and GDWJKR keep their bounds and only re-anchor, BRGWKX keeps disconnect cancellation, and the other members are untouched. Routes are unchanged; the new rule is realized under mcp/src/agents_remember/serving.",
+      "revision": 6,
+      "subject": "FAM-EASWS6"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "07387e6dbde75677732f2bfa8ac47d0a912a1d87",
+            "content": "sha256:32ffda2efa12b7a480c2613163d9baaefeb57209d58b5a8a3bdcc2294b592c46",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "before": {
+            "blob": "2f2a92867769cf80fb7cb2eadde35f00612ed7b7",
+            "content": "sha256:576aaabcac60db0e929e460d9d41d916a0bbc00f0e87b5702a16d005efd4db81",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "id": "RLZ-RHRQZQ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-TRE7JC",
+      "items": [
+        "sha256:b7d026276d77374b9dfb115dacd7aa7abebe28899afdcc145d0e32011a32faec"
+      ],
+      "reason": "scripts/renew-instructions.py regenerated the Reviewer measurements and the reviewer.md source hash in the canonical record; no authored ceiling changed. Re-anchored to the renewed file.",
+      "revision": 3,
+      "subject": "INV-4HZG3V"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-V6E2TY",
+      "items": [
+        "sha256:1d0e393e2c130c14274ff41fcc40132524acb7f40ee096c90378dc9b51a01998"
+      ],
+      "reason": "The module-shared fixture folder now comes from module_tmp_path and is removed at module end (INV-QTME4Q); the fixture content and the assertions are unchanged.",
+      "subject": "hunk:sha256:1d0e393e2c130c14274ff41fcc40132524acb7f40ee096c90378dc9b51a01998"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "07387e6dbde75677732f2bfa8ac47d0a912a1d87",
+            "content": "sha256:32ffda2efa12b7a480c2613163d9baaefeb57209d58b5a8a3bdcc2294b592c46",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "before": {
+            "blob": "2f2a92867769cf80fb7cb2eadde35f00612ed7b7",
+            "content": "sha256:576aaabcac60db0e929e460d9d41d916a0bbc00f0e87b5702a16d005efd4db81",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "id": "RLZ-9FX5WR"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-V7BECV",
+      "items": [
+        "sha256:6d642029cfa23b4cccb7e46b4c0a01c61796d59983d5a8f7068ee11b1c45b2e8"
+      ],
+      "reason": "The current budget record tracks the fresh Reviewer measurements (628, 467, 376 words on the code synced with L76) and the new source hash; the token ceilings are unchanged. Re-anchored to the renewed file.",
+      "revision": 7,
+      "subject": "INV-Y6GVZ7"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-VA76W1",
+      "items": [
+        "sha256:2b2efedfa672291acf3b2737816a28f74c2ccb40578f77176cc7d8278ee89845"
+      ],
+      "reason": "The overview names no Reviewer measurement or the changed wording.",
+      "sources": [
+        {
+          "blob": "07387e6dbde75677732f2bfa8ac47d0a912a1d87",
+          "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-W0S85J",
+      "items": [
+        "sha256:1ac6cfb73e7934c0b0a2c604f5d8f70846b728abcb5c8ae42c0a4f9b157e3559"
+      ],
+      "reason": "The card now says that create_app installs the change-set pool teardown again after it replaces the lifespan with the serving lifespan; one citation was re-authored at the changed symbol.",
+      "sources": [
+        {
+          "blob": "c0bda114f95657268a5d8cbd7d7e890caa10bd2f",
+          "path": "mcp/src/agents_remember/serving/app.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/serving/app.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "5e3e0caadedc417de43d417f915efe507afb411a",
+            "content": "sha256:9730438eb1cdce808422904386a2f67209a36f2ae27e69937691fb71fc1cf5ba",
+            "locator": {
+              "kind": "symbol",
+              "name": "_BoundedReads"
+            },
+            "path": "mcp/src/agents_remember/serving/changeset_scheduler.py"
+          },
+          "before": {
+            "blob": "0bb1170f54e90690a584bee1e7a994c9ecf74ca2",
+            "content": "sha256:efcf3ff7e48e2b87d117e44bf5d7c7ed6f3cb59886a33640093056b896ef64bc",
+            "locator": {
+              "kind": "symbol",
+              "name": "_BoundedReads"
+            },
+            "path": "mcp/src/agents_remember/serving/changeset_scheduler.py"
+          },
+          "id": "RLZ-3EA1M2"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-W7TZ55",
+      "items": [
+        "sha256:9386cd4799d0b2f037e95963055958be70c7acc99667dd3535b2fb5af985137a"
+      ],
+      "reason": "_BoundedReads keeps its named bound of eight threads and eight pending jobs and withdraws abandoned queued jobs. It now also records active jobs and its worker threads so that shutdown can cancel them and join; that adds a cancellation path and retains no content. Re-anchored to the changed class.",
+      "revision": 1,
+      "subject": "INV-GDWJKR"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-WWAK9Y",
+      "items": [
+        "sha256:eaa84475644f8464896e95438ebbb086dc909d79ac5613d76ae4928804efc301"
+      ],
+      "reason": "The card now gives the measurements renewed on the code synced with L76: Manager curation 722, Reviewer 628, 467 and 376, Consolidator orientation 682 words. Four citations were re-authored, two of them after the sync.",
+      "sources": [
+        {
+          "blob": "07387e6dbde75677732f2bfa8ac47d0a912a1d87",
+          "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-WYM26S",
+      "items": [
+        "sha256:195193d2216e21d6b55fe091d53be5a9705f0634f0b8b5ad20d079ef17883f87",
+        "sha256:1a8851c315d240e3ec140e22198698f4935e7f83a72fa820f95d91d14f69f767",
+        "sha256:8792942806de9e1b437011068eb60a04d814c104acc2a5faeb51bdfcbba19e77"
+      ],
+      "reason": "Only the folder source of the module-scoped fixture changed; the card does not describe it.",
+      "sources": [
+        {
+          "blob": "09457d7c9f56df389c27f22b74a9a73c780e0ec9",
+          "path": "mcp/tests/test_knowledge_route_chain.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_route_chain.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-XH83W6",
+      "items": [
+        "sha256:4f3baafbbe33abb6f73d57fe7f55105bd62eecca6954d3fbd21f58fa07ea35e2"
+      ],
+      "reason": "Imports the types and decorator the lifespan wrapper needs (AsyncIterator, asynccontextmanager, Any, FastAPI); the obligation is INV-K7E4TT, realized in install_changeset_shutdown.",
+      "subject": "hunk:sha256:4f3baafbbe33abb6f73d57fe7f55105bd62eecca6954d3fbd21f58fa07ea35e2"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-XSECFJ",
+      "items": [
+        "sha256:2b4b64e0417b31da2b1e7eae01d2c4b9e0436dc48b6fd620912eadeb173f635f"
+      ],
+      "reason": "The card says the views and keywords of the knowledge-use detail are the registered tool's own, which the changed case still asserts. Memory review round 1 (L69-M3-F1): evidence [10] said 'the five consuming roles'; KNOWLEDGE_INDEX_POINTERS has six, so the card and note now say six and add Consolidator to the whole-detail use pointers.",
+      "sources": [
+        {
+          "blob": "fcaa1437e6457ca630b876b6ada43aba9b503e87",
+          "path": "mcp/tests/test_l84_capsule_delivery_proofs.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_l84_capsule_delivery_proofs.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-Y0G1M9",
+      "items": [
+        "sha256:8978f25f2405149f6b7ec22fe523e19a813520c7af85e24e75f0d38df7c229db"
+      ],
+      "reason": "The card now names the test that three app lifetimes end with zero read workers; seven citations were re-authored. Memory review round 1: (L69-M3-F1) the commentary no longer says attributes and object loss invalidate retained proofs: a commit-pair hit observes neither object loss, changed object bytes nor a worktree/info/XDG attribute change (the named gap) and only a cold app sees them; evidence [4] and [9] were corrected the same way. (L69-M2-F1) the Anchor trailers lost in re-authoring became symbol targets for [1], [2], [3], [5], [10]; [4] and [9] named tests that no longer exist (test_lost_recorded_commit_can_be_restored_after_repeated_refusals, test_landed_attributes_use_every_native_source) and now point at their successors test_lost_recorded_commit_is_not_observed_on_a_hit_and_a_cold_refusal_recovers and test_landed_attributes_are_not_observed_on_a_pair_hit.",
+      "sources": [
+        {
+          "blob": "733d15a63fee8d43c13c37916590f5758345eaac",
+          "path": "mcp/tests/test_changeset_cache.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_changeset_cache.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-Y0N38W",
+      "items": [],
+      "reason": "Its test citation was re-authored at the changed test module. Memory review round 1 (L69-M2-F1): the trailer of [41] named test_a_source_rename_is_displayed_as_a_labelled_git_inference, which no longer exists, so the name was dropped and the note keeps its claim.",
+      "sources": [
+        {
+          "blob": "cdf90e2dcf1740f5d915c212e7b629f58e366b8f",
+          "path": "mcp/src/agents_remember/application/review_rename_inference.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/review_rename_inference.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-Y9WMXF",
+      "items": [
+        "sha256:1424dd15eb8e42e855e53e535bfeb3bc3882a553bf4a79f81895f876f951fd85"
+      ],
+      "reason": "The card now says that the route registration stores the pool on app.state, installs the lifespan teardown and keeps the weak-reference finalizer only as the fallback; three citations were re-authored. Memory review round 1 (L69-M1-F1): the seven inline cit line ranges in the prose (the file-diff and master routes, task_changeset, _require_contract, file_diff, _leaf_state, _master_leaf_summaries) were re-anchored to the moved code.",
+      "sources": [
+        {
+          "blob": "3737e7bc424b19079e6ec5d8c569af08377beae8",
+          "path": "mcp/src/agents_remember/serving/changeset.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/serving/changeset.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
+            "content": "sha256:682e7f76e87c0d45e483c53b21ca74dbc2afdbdbf7246ab014ca776f48914820",
+            "locator": {
+              "end": 21,
+              "kind": "line_range",
+              "start": 21
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "before": {
+            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
+            "content": "sha256:488d3d1f4270de0a85276c91e961e58f954871ae4c60327624e79e3a2a4d65e3",
+            "locator": {
+              "end": 21,
+              "kind": "line_range",
+              "start": 21
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "id": "RLZ-J9YP1X"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-YMVSG5",
+      "items": [
+        "sha256:d8d00009c1f7ac7c06db83cc4e01682a594642804a34a30bd1a79833744372c6"
+      ],
+      "reason": "Line 21 still names knowledge_read with impact, search and records and dependent(staleOnly=true). The renewed Reviewer capsules measure 628, 467 and 376 words on the code synced with L76, and no compiled or wire ceiling changed. Re-anchored in place.",
+      "revision": 1,
+      "subject": "INV-4BJMGY"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-Z423NR",
+      "items": [
+        "sha256:4ebd4b68b4724cfab7037a019296766f5d88c7d945a3a8ffbc328dfbf333bdf7"
+      ],
+      "reason": "Test setup: the placement fake names a real repository so that the repository's language set resolves; the placement-cache assertions are unchanged.",
+      "subject": "hunk:sha256:4ebd4b68b4724cfab7037a019296766f5d88c7d945a3a8ffbc328dfbf333bdf7"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:dc7d916f3e7a5958e31a22a64433bbf653154da50cf660ac00597aa390ebee1a",
+      "record": "DPD-78737N",
+      "revision": 37,
+      "writer": {
+        "at": "2026-11-30T23:39:37+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L69",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "5897bb45-9262-4404-a9e8-5a099f4cf721",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:52cf15c1d0d44001a1aca4f5b4de71e18c23993084535f413a985680540f7961",
+      "record": "DPD-78737N",
+      "revision": 38,
+      "writer": {
+        "at": "2026-12-01T00:22:12+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L69",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "5897bb45-9262-4404-a9e8-5a099f4cf721",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:1c7645a05b6af947d92f98da6ce499867c58bd13ccad660e67050d7042ab80bb",
+      "record": "DPD-7YCJ2B",
+      "revision": 13,
+      "writer": {
+        "at": "2026-12-01T00:22:12+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L69",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "5897bb45-9262-4404-a9e8-5a099f4cf721",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:fefddaed92c5596ac6d7ecfaf7347cb7c0bf70924d8c0336bca75546f7a5f838",
+      "record": "DPD-8PE0G9",
+      "revision": 24,
+      "writer": {
+        "at": "2026-12-01T00:22:12+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L69",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "5897bb45-9262-4404-a9e8-5a099f4cf721",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:74dff1b1b6f06be27ba83aee7e5e262867829c5a165d9931d8285101555e6c8e",
+      "record": "DPD-B540GW",
+      "revision": 23,
+      "writer": {
+        "at": "2026-12-01T00:22:12+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L69",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "5897bb45-9262-4404-a9e8-5a099f4cf721",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:71ce078aca743618523d74dd0f319e6ed81e978bacfde2c16680fcda5f559ab1",
+      "record": "DPD-ZT8YY7",
+      "revision": 54,
+      "writer": {
+        "at": "2026-11-30T23:39:37+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L69",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "5897bb45-9262-4404-a9e8-5a099f4cf721",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:a7caf8f6c8a6303b07bbe7f0613c9e75c2e9b35f8c9ee7201408668184b0ac17",
+      "record": "DPD-ZT8YY7",
+      "revision": 55,
+      "writer": {
+        "at": "2026-12-01T00:22:12+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L69",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "5897bb45-9262-4404-a9e8-5a099f4cf721",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:302d8c118437c94e5937dd248f1fb3d4f8ef4c3fe1f563bef85be19e5c540eae",
+      "record": "FAM-EASWS6",
+      "revision": 6,
+      "writer": {
+        "at": "2026-11-30T22:30:39+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L69",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "5897bb45-9262-4404-a9e8-5a099f4cf721",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:bc027b54c08a6986de70b128a946b578d7b707a317314d04415bfdac98c02a72",
+      "record": "INV-K7E4TT",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-30T22:30:39+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L69",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "5897bb45-9262-4404-a9e8-5a099f4cf721",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:7834a5869b73be026cde3d4f933b8da66944749cd3f1858fa649568434750807",
+      "record": "INV-QTME4Q",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-30T22:30:39+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L69",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "5897bb45-9262-4404-a9e8-5a099f4cf721",
+        "task": "261112-BUG"
+      }
+    }
+  ]
+}

@@ -31,22 +31,11 @@
       ]
     },
     "10": {
-      "note": "Text route sets yield one association per route and unread declarations are never ungoverned.\n\nAnchor: `test_a_familys_declared_route_set_is_the_governing_association_read_from_text` `test_each_declared_route_is_one_relationship_and_an_unread_side_is_never_ungoverned`",
+      "note": "Text route sets yield one association per route and unread declarations are never ungoverned.",
       "targets": [
         {
           "anchor": {
-            "blob": "b2988f6b2880854b942ad85dea6de14ff88eb7c9",
-            "content": "sha256:d48782df1cc07dc9fa8556307192ab80fe5651cdc798afaab7fd5d94fd22b31e",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/tests/test_knowledge_review_relationship_movement.py"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "b2988f6b2880854b942ad85dea6de14ff88eb7c9",
+            "blob": "0055b9ff1fe5e3931a930764101f9a571e5a65f2",
             "content": "sha256:abdee66ffdb9bb1ec2aacbfb304a67bde6ff1f9f5d68085f48b2f0b97cd770ab",
             "locator": {
               "kind": "symbol",
@@ -58,11 +47,22 @@
         },
         {
           "anchor": {
-            "blob": "b2988f6b2880854b942ad85dea6de14ff88eb7c9",
+            "blob": "0055b9ff1fe5e3931a930764101f9a571e5a65f2",
             "content": "sha256:7a88a26130090bf4b55fadf1b248d6c1f651ab484508d73e2a715e9273df27d7",
             "locator": {
               "kind": "symbol",
               "name": "test_each_declared_route_is_one_relationship_and_an_unread_side_is_never_ungoverned"
+            },
+            "path": "mcp/tests/test_knowledge_review_relationship_movement.py"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "0055b9ff1fe5e3931a930764101f9a571e5a65f2",
+            "content": "sha256:cff950fd3c22be990b83a180fe89059340c8a9dde3e1312378b55418be0691c6",
+            "locator": {
+              "kind": "file"
             },
             "path": "mcp/tests/test_knowledge_review_relationship_movement.py"
           },

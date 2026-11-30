@@ -136,7 +136,6 @@ and the cases that measure the three states.
 
 - The cases that measure the movement inference: a source rename is never a recorded movement and carries no inference, the same rename with no authored edge is a retraction and an addition, and a side that did not resolve exactly keeps its own state and reason. [41]
 
-
 ### Cross-Repo References
 
 No cross-repository behavior is implemented in this file. It asks one repository's Git object store one

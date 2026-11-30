@@ -153,7 +153,9 @@ Agent-authored temporary files, experiments and working copies live only in the 
 
 
 
+
 - The Reviewer checks targeted tests, running full suites and drift reporting only on request or when listed under `## Final checks`. [13]
+
 
 
 
@@ -164,7 +166,9 @@ Agent-authored temporary files, experiments and working copies live only in the 
 
 
 
+
 - Full suites and drift reporting run only on request or under `## Final checks`, while curation always requires full `memory_quality_check` (blocking on Curator-actionable findings). [16]
+
 
 
 
@@ -206,7 +210,9 @@ No meaningful cross-repo references found.
 
 
 
+
 - The Reviewer writes local report-folder verdicts (template for verdictRef), edits via `task_doc`, reads briefs via `read_ar_files` and `knowledge_read`, checks focused tests (full/drift on request or Final checks) plus full `memory_quality_check` curation evidence, and makes no gate decisions. [22]
+
 
 
 
@@ -226,6 +232,7 @@ No meaningful cross-repo references found.
 
 
 
+
 - The Reviewer's permitted read and check surface and its prohibitions on implementing, recording task acceptance, starting roles, publishing Git, deciding gates and absorbing another seat's work. [28]
 
 
@@ -233,7 +240,9 @@ No meaningful cross-repo references found.
 
 
 
+
 - The Reviewer marks review `done` via `task_doc(set_step)` only after the last round passes. [32]
+
 
 
 

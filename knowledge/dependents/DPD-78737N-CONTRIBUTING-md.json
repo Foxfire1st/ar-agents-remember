@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "fec7d543368e851f88ac988bbc18de48032aa82d",
-    "commit": "b853e12db84bca08e474dadb3629a75b05c49624",
+    "codeTree": "a979bcb27f70afc1850bcca83e4b029b7dae6687",
+    "commit": "970acd0c27cf03760dac70ee1ed426acbea0d1e4",
     "role": "curator",
-    "statement": "Re-read CONTRIBUTING.md against the stash-ownership change: its catalog descriptions and its continued sync-commit and Commit-Check-Pass passages still match the code; the commit check's isolation recovery it does not describe now takes back only its own entry.",
-    "task": "261112-BUG-L78",
+    "statement": "Re-read CONTRIBUTING.md against BUG-L69 tree a979bcb2 (code 970acd0c, synced with L76 and L78; this leaf's diff is the one reviewed at 834a7f2a, and the document itself is unchanged by L76 and L78): its pytest settings list and its per-run environment (own home with configuration, data and cache folders, no user Git configuration, no inherited credentials) still hold after the retention policy in pyproject.toml and the per-test data-home and module-folder fixtures in conftest.py; nothing it states changed. L78's stash-ownership change, which this tree includes, leaves it true as L78 confirmed: its catalog descriptions and its sync-commit and Commit-Check-Pass passages still match, and the isolation recovery it does not describe takes back only its own entry.",
+    "task": "261112-BUG-L69",
     "uncommitted": true
   },
   "document": "CONTRIBUTING.md",
@@ -17,11 +17,11 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 37,
+  "revision": 38,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "12df9eb6ff6f77f6562e679634a7e61591789d15",
+      "blob": "b520c3a78cd4ab7c42e14e4dffdf122a1c563315",
       "kind": "file",
       "path": "pyproject.toml"
     },
@@ -51,7 +51,7 @@
       "path": ".githooks/_gate.sh"
     },
     {
-      "blob": "34e17f298861636a07b44574213d6f2bdbd94246",
+      "blob": "7ba541e5fe2cce94d7fe7f45722aae6c0d3a0235",
       "kind": "file",
       "path": "mcp/tests/conftest.py"
     },
@@ -212,14 +212,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-30T23:39:00+01:00",
+    "at": "2026-12-01T00:22:12+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "claude",
-    "leaf": "261112-BUG-L78",
+    "leaf": "261112-BUG-L69",
     "model": "claude-opus-5-5",
     "role": "curator",
-    "seat": "6a165187-1b29-4575-aa3e-2c0369343be8",
+    "seat": "5897bb45-9262-4404-a9e8-5a099f4cf721",
     "task": "261112-BUG"
   }
 }

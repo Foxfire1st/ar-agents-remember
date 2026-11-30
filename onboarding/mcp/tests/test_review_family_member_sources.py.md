@@ -99,7 +99,9 @@ No configured domain documentation could be checked.
 
 - **The legacy source fields whose values must not change.** [23]
 
+
 - **The fixture: seven before claims, an independently built matching after population and the re-recorded alpha claim over two real commits.** [24]
+
 
 - **One side's roster read through the production owners, indexed by claim.** [25]
 - Two members in one file, and the line-range and file-locator states. [26]
@@ -125,8 +127,6 @@ No meaningful cross-repo references found.
 
 - RowStore writes text-tree fixture rows without the retired production admission plane. [21]
 
-
 - The lifecycle catalog lists the module as an exact consumer of `mcp/tests/_user_settings_guard.py`, `mcp/tests/anchor_fixture_models.py`, `mcp/tests/fixtures/repository_profiles/node/package-lock.json`, `mcp/tests/knowledge_review_fact_test_support.py`, `mcp/tests/knowledge_rows_test_support.py`, `mcp/tests/read_scope_test_support.py`. [35]
-
 
 - The lifecycle catalog lists the module as an exact consumer of `mcp/tests/_user_settings_guard.py`, `mcp/tests/anchor_fixture_models.py`, `mcp/tests/fixtures/repository_profiles/node/package-lock.json`, `mcp/tests/knowledge_review_fact_test_support.py`, `mcp/tests/knowledge_rows_test_support.py`, `mcp/tests/read_scope_test_support.py`. [38]

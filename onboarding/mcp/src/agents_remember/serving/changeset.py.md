@@ -31,9 +31,9 @@ enclosure contract, so the viewer works with no live worktree.
   with `responses=CHANGESET_READ_RESPONSES`. There are three success shapes: a recorded `comparison`
   selects the comparison response; otherwise a `leaf` selects the committed/working leaf view,
   and the enclosure scope selects the task view. `comparison` combined with `mode` is refused.
-- `GET /api/changeset/file-diff` cit:(["/api/changeset/file-diff"], mcp/src/agents_remember/serving/changeset.py:880-880) declares `response_model=FileDiff` with
+- `GET /api/changeset/file-diff` cit:(["/api/changeset/file-diff"], mcp/src/agents_remember/serving/changeset.py:889-889) declares `response_model=FileDiff` with
   `responses=CHANGESET_READ_RESPONSES`.
-- `GET /api/changeset/master` cit:(["/api/changeset/master"], mcp/src/agents_remember/serving/changeset.py:915-915) declares `response_model=MasterChangeSet` with
+- `GET /api/changeset/master` cit:(["/api/changeset/master"], mcp/src/agents_remember/serving/changeset.py:924-924) declares `response_model=MasterChangeSet` with
   `responses=CHANGESET_READ_RESPONSES`. An *unknown* master (no series contract) still degrades to empty lists, but a master the contract names whose code endpoints are missing is refused by name (`MasterEndpointAbsent` → the shared 400/404 map) instead of being answered from a later branch tip. That absence is a fact about the generation-bound selection, not an omission.
 
 `CHANGESET_READ_RESPONSES` (from `serving/response_contract.py`) retains the shared 400/404 refusal map and declares conditional 304 responses for these change-set routes. It covers both refusal paths this module has: `run_scoped`'s error
@@ -45,8 +45,6 @@ Handlers build their explicit response bodies; the model declaration alone is no
 
 Note that the `Conventions` line below — "plain camelCase `dict[str, Any]` responses (no
 pydantic models)" — remains true of the *handlers*: they still build dicts. The response models declare the shape those dictionaries must have.
-
-
 
 ### Logic
 
@@ -73,15 +71,15 @@ through `_leaf_json` — it validates the selector (a `leaf` without `master`, o
 `mode`, is a `400`) and maps domain errors to the same `400`/`404` idiom. `file-diff`'s
 `master`-only branch keeps its own `JSONResponse` mapping; `master` (the list route) wraps its own.
 
-cit:([`task_changeset`], mcp/src/agents_remember/serving/changeset.py:106-125) is the per-**enclosure** change-set.
-cit:([`_require_contract`], mcp/src/agents_remember/serving/changeset.py:96-103) loads the leaf contract for the base commits and
+cit:([`task_changeset`], mcp/src/agents_remember/serving/changeset.py:114-133) is the per-**enclosure** change-set.
+cit:([`_require_contract`], mcp/src/agents_remember/serving/changeset.py:104-111) loads the leaf contract for the base commits and
 raises `FileNotFoundError` (→ `404 not-found`) for a mainline scope or an unreadable
 contract — mainline has no base, so it has no change-set. Code = `changed_files_with_counts(scope.code_root,
 contract.code_base_commit, None)` (base → the live worktree), each entry tagged with
 `hasSidecar` via `route_sidecar_status`; memory = the same over `contract.memory_worktree` +
 `contract.memory_base_commit` (skipped when there is no memory tree). The imported `change_counters` alias `_sum` from `serving/changeset_reads.py` produces the `{files, insertions, deletions}` counters (binary `None` counts → 0).
 
-cit:([`file_diff`], mcp/src/agents_remember/serving/changeset.py:128-153) emits BEFORE + AFTER content rather than unified-diff
+cit:([`file_diff`], mcp/src/agents_remember/serving/changeset.py:136-160) emits BEFORE + AFTER content rather than unified-diff
 text. `kind="memory"` diffs
 the memory worktree, anything else the code worktree; `before =
 committed_side(root, base, relp)` (the classified Git side reader — `None` for an
@@ -95,10 +93,10 @@ out of here): cit:([`master_task_root`], mcp/src/agents_remember/serving/master_
 confines `master` to a single path segment (no `/` `\` or leading `.`) so a wire value cannot
 escape the tasks tree, and `select_master_net` resolves the declared integrated result for a
 live request or the exact recorded endpoints a pinned request names — with deliberately **no**
-source-branch fallback for a missing tip. cit:([`_leaf_state`], mcp/src/agents_remember/serving/changeset.py:181-191)
+source-branch fallback for a missing tip. cit:([`_leaf_state`], mcp/src/agents_remember/serving/changeset.py:188-198)
 labels each breakdown row `working` (its code worktree is still live — counters move with the
 worktree) or `committed`, so an in-flight preview is never mixed into the net silently.
-cit:([`_master_leaf_summaries`], mcp/src/agents_remember/serving/changeset.py:194-220)
+cit:([`_master_leaf_summaries`], mcp/src/agents_remember/serving/changeset.py:201-227)
 keeps the per-leaf `{leafId, state, counters}` breakdown alongside (each leaf vs its own base, via
 `_leaf_counts` L156-L170). An unknown master (no series contract) degrades to an empty net
 (never a 500); a master the contract names but whose code endpoints are missing is refused by
@@ -181,12 +179,7 @@ sidecar pairing from `kernel/sidecar_pairing.route_sidecar_status`.
 
 ### Repo-Internal References
 
-
-
-
-
 - The shared scope resolution + error map (`FileScope`, `run_scoped`, `language_for`). [1]
-
 
 - Sidecar presence is derived from governing route indexes or a mirrored sidecar-file probe. [3]
 
@@ -194,9 +187,7 @@ sidecar pairing from `kernel/sidecar_pairing.route_sidecar_status`.
 
 - The persisted `WorktreeContract` model and `load_contract` loader support master/leaf accumulation; canonical leaf-ID normalization and worktree folder slugging have separate owners. `slugify` is now defined in `tasks/task_paths.py` and re-exported by `worktrees/task_resolver.py`. [5]
 
-
 - The app factory that calls `register_changeset_routes` before `mount_static`. [6]
-
 
 - The task change-set envelope carries code/memory changes and counters.
 - The leaf change-set extends the task shape with the selected committed/working mode and the `state`/`stateDetail` pair that keeps an unrecorded range apart from a measured-empty one.
@@ -218,12 +209,7 @@ picks committed or working, and `path` names the file inside it. Any one alone s
 which is why the selector travels as one value from the query string down to the diff. The route
 binds it with FastAPI `Depends()`, so the wire query parameters are unchanged.
 
-
-
-
 ## The Committed Range Binds The Recorded Commits, And Never HEAD
-
-
 
 `mode=committed` is now **exactly the range between the two commits the enclosure contract recorded** —
 `base_commit` and the landed commit its closeout or integration wrote — resolved by the new
@@ -247,20 +233,13 @@ says so. The two modes are never mixed.
 
 - **The caller resolves each side independently. An unselected repository returns an empty range before endpoint admission. Among entered endpoint errors, only not-recorded is caught: code carries a detail and memory carries none; other endpoint errors propagate.** [7]
 
-
 - The doc-reader entry point that publishes the `committed` view's `state`/`stateDetail` and states the live-worktree requirement for `working`. [9]
 
 - **The new collaborator: which exact Git objects a committed range binds, the three absence kinds, and the named absence an unrecorded endpoint reports.** [10]
 
-
-
 - **The cases that measure the change: the recorded range bound and unmoved by a later commit, the state answered instead of a `HEAD` read, the route's own `200`, and the one-half degradation.** Anchor: `test_a_committed_range_binds_the_recorded_commit_and_a_later_commit_does_not_move_it` `test_an_unrecorded_committed_endpoint_is_answered_with_its_own_state_rather_than_read_from_head` `test_the_route_answers_an_unrecorded_committed_view_without_a_status_error` `test_an_unrecorded_memory_half_empties_only_itself_and_keeps_the_code_half` [11]
 
-
-
 ## Generation-bound master net
-
-
 
 `serving/master_net_generation.py` is the new sibling that owns *which exact commits* the net
 binds: the declared integrated result for a live request, or the exact recorded endpoints a
@@ -277,11 +256,7 @@ complexity overflow (C901 11>10) was cleared by that extraction, with no suppres
 limit widening. `LeafSummary` rows carry the new `state` (`committed`/`working`, from
 `_leaf_state`).
 
-
-
 - **One side's net between two validated commits: empty pair degrades to `[]`, failed read refuses as `unresolvable`, missing repository refuses as `no-repository`.**
-
-
 
 - **The pinned AFTER side: live integrated result unpinned, exact recorded tip pinned; unresolvable pins refused, never re-resolved.** [14]
 
@@ -290,12 +265,9 @@ limit widening. `LeafSummary` rows carry the new `state` (`committed`/`working`,
 - **The new collaborator that owns the selection this entry delegates to.** [17]
 - **The F1 refusal case: a post-validation diff failure is refused, never an empty net.** [18]
 
-
-
-
 ## Current Behavior
 
-`register_changeset_routes` creates one `_BoundedReads(threads=8, pending=8)` for the app and finalizes it with the app. Its four local async handlers use `_read_off_the_loop`; the master listing first obtains prepared pins. It also composes `MasterPreparation` with `CounterSource.read` and delegates `/api/changeset/master/counters` registration to `CounterRoute.register`. That handler asks the preparation owner for the requested net or attributed generation inside `read_async`, then uses the app cache's conditional-response path. The local scheduler's cap is its admission bound: overload returns 503 with `Retry-After: 1`, while abandonment withdraws queued work or lets running work release its slot. The conditional cache and read scheduler retain their separate responsibilities.
+`register_changeset_routes` creates one `_BoundedReads(threads=8, pending=8)` for the app, stores it on `app.state.changeset_reads` and calls `install_changeset_shutdown`, so the pool is shut down when the app's lifespan ends; `weakref.finalize` stays as the fallback for an app that is never entered. Its four local async handlers use `_read_off_the_loop`; the master listing first obtains prepared pins. It also composes `MasterPreparation` with `CounterSource.read` and delegates `/api/changeset/master/counters` registration to `CounterRoute.register`. That handler asks the preparation owner for the requested net or attributed generation inside `read_async`, then uses the app cache's conditional-response path. The local scheduler's cap is its admission bound: overload returns 503 with `Retry-After: 1`, while abandonment withdraws queued work or lets running work release its slot. The conditional cache and read scheduler retain their separate responsibilities.
 
 ## An Unrecorded Committed Endpoint Is Answered, Not Refused
 
@@ -326,44 +298,23 @@ an empty `stateDetail`.
 - **The doc-reader entry point that publishes the absence as the body's `state`/`stateDetail`.** [20]
 - **The served vocabulary of the two states.** [21]
 
-
 - **The cases that measure this change: the state discriminator with the head absent from the detail, the route-level status, and the one-half degradation.** Anchor: `test_an_unrecorded_committed_endpoint_is_answered_with_its_own_state_rather_than_read_from_head` `test_the_route_answers_an_unrecorded_committed_view_without_a_status_error` `test_an_unrecorded_memory_half_empties_only_itself_and_keeps_the_code_half` [22]
-
-
-
-
 
 - **The client that carries the state and withholds the total it would misprint.** Anchor: `TaskChangeset` `ChangeSetButton` [23]
 
-
-
-
-
-
 - Only actual successful response bytes get the ETag/no-cache and matching bodyless 304 path.
-
 
 - The serving entry caches and reuses the worktree mutator's own NUL-delimited count/status read rather than implementing a second one. [30]
 
 - The persisted WorktreeContract model and load_contract loader support master/leaf accumulation. normalize_contract_leaf_id resolves legacy leaf IDs through the canonical task-document reference; worktree_folder_name separately applies "slug = slugify(worktree_name)" to folder names. `slugify` is defined in `tasks/task_paths.py` and re-exported by `worktrees/task_resolver.py`.
 
-
-
 - **The two bundled master selectors and their pin extractors, plus the one shared master 400/404 mapping.** [16]
 
-
-
 ## Additional source references
-
-
-
-
-
 
 - The committed branch of the file diff, now reading both sides from the recorded range's own repository. Anchor: `leaf_file_diff` [8]
 
 - **The thin delegating entry: pins in, selection resolved, endpoint-to-endpoint diffs per side, `generation` + `currentness` + `scope` published; unknown master degrades, missing code endpoints refuse.**  Anchor: `master_changeset` [12]
-
 
 - The JSON task, file-diff and master change-set routes share and return the app-owned conditional-read cache. The media file-bytes route reads its selected side through its separate bytes path. [28]
 

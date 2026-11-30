@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "2f8d86455f43ac00f2cf61ada9fdc3821cf380e6",
+        "blob": "8459ddb99ce4e82a16eca37447c81bfecc037b69",
         "content": "sha256:9aee7dc96a821a12fb5c225488952d576d085e8bbe86755246e1bad8e167ce08",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "2f8d86455f43ac00f2cf61ada9fdc3821cf380e6",
+        "blob": "8459ddb99ce4e82a16eca37447c81bfecc037b69",
         "content": "sha256:b1864ac49c0df7590ea0cd87ace65a3b3ecff3f1fe829d3366292cfea41bae88",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "2f8d86455f43ac00f2cf61ada9fdc3821cf380e6",
+        "blob": "8459ddb99ce4e82a16eca37447c81bfecc037b69",
         "content": "sha256:e63460b4fff2d53e778f81f4f9ab41b479bf86028c00ae58e7fc0c8cee8af243",
         "locator": {
           "kind": "symbol",
@@ -60,7 +60,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2f8d86455f43ac00f2cf61ada9fdc3821cf380e6",
+            "blob": "8459ddb99ce4e82a16eca37447c81bfecc037b69",
             "content": "sha256:e63460b4fff2d53e778f81f4f9ab41b479bf86028c00ae58e7fc0c8cee8af243",
             "locator": {
               "kind": "symbol",
@@ -76,7 +76,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2f8d86455f43ac00f2cf61ada9fdc3821cf380e6",
+            "blob": "8459ddb99ce4e82a16eca37447c81bfecc037b69",
             "content": "sha256:9aee7dc96a821a12fb5c225488952d576d085e8bbe86755246e1bad8e167ce08",
             "locator": {
               "kind": "symbol",
@@ -92,7 +92,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2f8d86455f43ac00f2cf61ada9fdc3821cf380e6",
+            "blob": "8459ddb99ce4e82a16eca37447c81bfecc037b69",
             "content": "sha256:b1864ac49c0df7590ea0cd87ace65a3b3ecff3f1fe829d3366292cfea41bae88",
             "locator": {
               "kind": "symbol",
@@ -108,8 +108,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2f8d86455f43ac00f2cf61ada9fdc3821cf380e6",
-            "content": "sha256:9905f0a1659016cdcd3e68aca887b86acb25e68909499854d8b9be6b5f40a709",
+            "blob": "8459ddb99ce4e82a16eca37447c81bfecc037b69",
+            "content": "sha256:bbb7e9f70637440baf7e2467e87eeb8c428bf74f967824dcf58208a8e64b27fd",
             "locator": {
               "kind": "symbol",
               "name": "RoleMessageRefusalPointerTests"
@@ -119,7 +119,7 @@
         },
         {
           "anchor": {
-            "blob": "2f8d86455f43ac00f2cf61ada9fdc3821cf380e6",
+            "blob": "8459ddb99ce4e82a16eca37447c81bfecc037b69",
             "content": "sha256:0db813a6937059ae3d8267750f1329ef1326d507470d00b969b529ffe6a5d585",
             "locator": {
               "kind": "symbol",

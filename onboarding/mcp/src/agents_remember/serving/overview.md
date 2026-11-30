@@ -176,7 +176,7 @@ refusal spellings for status mapping; that does not reinstate removed candidate 
 
 ## Current Behavior
 
-the change-set routes now run on a dedicated `_BoundedReads` scheduler: eight workers plus eight pending jobs, an explicit 503 over the cap, a queued job withdrawn on disconnect and a running job releasing its slot only at its physical end; the route returns 499 and the runner's one `_wait_process` kills the Git child and its group. Freshness is Git's own: id-keyed commit pairs are served with no observation, working views run `git status --porcelain=v2 -z` and have no cache where a plain read costs no more, and the object store is a `count-objects -v` census; the object/worktree walks are removed. The cache's result/repository/per-read maps are capacity-bounded, an abandoned read admits nothing, and the id-keyed accepted gap is named in the cache module. The intent-summary route keeps its 200/503/304 idiom and shares the same cache.
+the change-set routes now run on a dedicated `_BoundedReads` scheduler: eight workers plus eight pending jobs, an explicit 503 over the cap, a queued job withdrawn on disconnect and a running job releasing its slot only at its physical end; the route returns 499 and the runner's one `_wait_process` kills the Git child and its group. The pool closes with its app: when the app's lifespan ends, `shutdown` cancels queued and running reads and joins every worker, and `weakref.finalize` is only the fallback for an app that is never entered. Freshness is Git's own: id-keyed commit pairs are served with no observation, working views run `git status --porcelain=v2 -z` and have no cache where a plain read costs no more, and the object store is a `count-objects -v` census; the object/worktree walks are removed. The cache's result/repository/per-read maps are capacity-bounded, an abandoned read admits nothing, and the id-keyed accepted gap is named in the cache module. The intent-summary route keeps its 200/503/304 idiom and shares the same cache.
 
 The serving tick reads usage reports at a new stamped end or when a stored report is due for its five-minute recheck, writes `provider-limits.json` (`ar-provider-limits/v1`) and its sibling `provider-limit-suppressions.json` sidecar atomically as a rollback-protected pair (`_commit_pair_locked`) under `provider-limits.lock`, projects exhausted windows against active window-scoped suppressions (`project_reports_with_suppressions` in `provider_limit_suppressions.py`, recomputing `until` or dropping fully suppressed reports with `clearedSeats`), checks the provider limit before the ordinary recipient read and can confirm archive or absence once per ended stamp during the limit, and reaches the bridge through the port the composition root binds. `suppress_provider_limits_for_live_tool_call` enforces the causal `host-activity.json` turn-start guard (`in-turn`/`permission` with `eventAt > recordedAt`, fail-closed on missing/idle/legacy) for automatic MCP-triggered suppressions, and `provider_limits_status`/`suppress_provider_limit_windows`/`unsuppress_provider_limit_windows` serve operator CLI overrides. The usage batch runs before the tick's held-message delivery, so a clear recorded there reaches that same delivery pass.
 
@@ -292,8 +292,6 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/serving/review.py:
 
 - **The new owner: which exact commits a master net binds, the deterministic digest, same-call currentness, and the named refusal for a missing endpoint.** [59]
 
-
-
 - **The thin delegating entry and the pinned file view, with the shared master 400/404 mapping.** [60]
 
 - **The served vocabulary: the generation identity, the net's `generation` + `currentness` + `scope`, and the `committed`/`working` leaf-row state.** [61]
@@ -350,8 +348,6 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/serving/review.py:
 
 - It supplies that owner's shutdown to the app. [93]
 
-
-
 - An enabled live leaf-wide tree read may start without a comparison number; focused card-entry reads require one. Absence of a number does not imply a dataset review. [96]
 
 - A busy default executor cannot delay a tree read. [97]
@@ -369,7 +365,6 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/serving/review.py:
 - App registers three intent handlers plus separate summary, tree and reader ports before static delivery.  Anchor: create_app [110]
 
 - Startup ordering, native held-message sweep registration, review-tree/master-preparation shutdown, and awaited background teardown are explicit. [111]
-
 
 - Leaf-archive recovery is the one loop under the terminal-observation owner: it sleeps after each attempt returns, and no terminal-observation prime or poll remains. [112]
 
@@ -395,10 +390,7 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/serving/review.py:
 
 - Master validation in placement applies only to documented subTasks; other listed kinds retain list placement under existing identity/cycle guards, not a kind-rejection or own-master-validation rule. [137]
 
-
 - The injected canonical memory-root port is carried from collaborators into the shared serving runtime, not resolved from arbitrary client roots. [138]
-
-
 
 - The existing state stream opts into review-memory invalidations only through supplied review identity; no-selector streams retain their ordinary event path. [139]
 
@@ -412,8 +404,6 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/serving/review.py:
 
 - Serving composition refuses retired canvas authoring before registration, composes explicit explainer ports and comparison-bound routes, and owns moved-notice stream/watch lifetime. The ordinary roster has 44 names, and a valid explainer binding adds four tools to that roster. [146]
 
-
 - The HTTP Build handler forwards the history that selects planned composition for a blank request. [147]
-
 
 - `ServerBindingRecord` schema, `register_server_binding` atomic write and idempotent cleanup, `live_server_bindings` liveness/PID-reuse reclamation, and `harness_root_pids` procfs discovery live in `serving/server_bindings.py`. [148]
