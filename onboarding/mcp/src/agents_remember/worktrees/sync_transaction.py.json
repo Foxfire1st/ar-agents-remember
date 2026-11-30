@@ -328,7 +328,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a97e2f2ffff5af2f9a27813fb81ad88400e499fa",
+            "blob": "bea8faa2a933b6a4244cde10186802a507efd1ec",
             "content": "sha256:80d1610f228ba9d72ea9b088dc869c26928e10d1861d0aaefbddc7c59f45123d",
             "locator": {
               "kind": "symbol",
@@ -381,12 +381,12 @@
         },
         {
           "anchor": {
-            "blob": "13ca170bad52685e8caca7967a429b1f4acf71fc",
+            "blob": "c805060078f761250a7c97c276aabe32a5fcbf4b",
             "content": "sha256:5efa82de6d0d3e84e5c095af5e805234fe01270be2441dfc5bc0c0a9ebed87e8",
             "locator": {
-              "end": 107,
+              "end": 108,
               "kind": "line_range",
-              "start": 79
+              "start": 80
             },
             "path": "mcp/src/agents_remember/worktrees/sync_transaction_recovery.py"
           },
@@ -394,12 +394,12 @@
         },
         {
           "anchor": {
-            "blob": "13ca170bad52685e8caca7967a429b1f4acf71fc",
+            "blob": "c805060078f761250a7c97c276aabe32a5fcbf4b",
             "content": "sha256:d74213ca3a35f9ea8fedc15c9e4e70fa2bd9985de2a2135a5ef02a4a6501ce15",
             "locator": {
-              "end": 191,
+              "end": 192,
               "kind": "line_range",
-              "start": 142
+              "start": 143
             },
             "path": "mcp/src/agents_remember/worktrees/sync_transaction_recovery.py"
           },
@@ -407,12 +407,12 @@
         },
         {
           "anchor": {
-            "blob": "13ca170bad52685e8caca7967a429b1f4acf71fc",
+            "blob": "c805060078f761250a7c97c276aabe32a5fcbf4b",
             "content": "sha256:02d4c1b7b9aed8051fbe1d5465a8ab5a3e6f2322a9994c54e75c1f1c4dd937c2",
             "locator": {
-              "end": 474,
+              "end": 480,
               "kind": "line_range",
-              "start": 404
+              "start": 410
             },
             "path": "mcp/src/agents_remember/worktrees/sync_transaction_recovery.py"
           },

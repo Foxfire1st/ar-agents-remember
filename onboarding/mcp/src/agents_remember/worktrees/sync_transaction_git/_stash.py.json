@@ -1,17 +1,124 @@
 {
   "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/_stash.py",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "31b360012aac4b23caba9e3c097e6f5ae55c06ce",
+        "content": "sha256:724422cbaf17e7fad96b500245ad5d2e89e068d8ead055e489a121659e9747ff",
+        "locator": {
+          "kind": "symbol",
+          "name": "drop_parked_wip"
+        }
+      },
+      "id": "RLZ-2CCCJH",
+      "invariant": "INV-2FMHMB",
+      "origin": {
+        "handoffEntry": "L78 W-1",
+        "leaf": "261112-BUG-L78"
+      },
+      "rationale": "Terminal retirement of a restored sync's stash goes through the commit-named drop instead of a listed stash@{n}.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "31b360012aac4b23caba9e3c097e6f5ae55c06ce",
+        "content": "sha256:adc3f11abcf517172bc2810d9b5046a549be7f9fc07b24651fb55a2f003ab8d4",
+        "locator": {
+          "kind": "symbol",
+          "name": "park_worktree_wip"
+        }
+      },
+      "id": "RLZ-2K1BYM",
+      "invariant": "INV-83SQ72",
+      "origin": {
+        "handoffEntry": "BUG-R78@v1 item 2",
+        "leaf": "261112-BUG-L78"
+      },
+      "rationale": "Captures the head and the stack's commits before the push, so the proof has a pre-push baseline, and returns only the proven identity the admission journals.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "31b360012aac4b23caba9e3c097e6f5ae55c06ce",
+        "content": "sha256:cc6f8d293bf5007a1daa47b6f2f8e063e8295eb247411595d635cefd6a11a1d3",
+        "locator": {
+          "kind": "symbol",
+          "name": "require_own_parked_stash"
+        }
+      },
+      "id": "RLZ-9WGW08",
+      "invariant": "INV-AADV7Q",
+      "origin": {
+        "handoffEntry": "BUG-R78@v1 item 3",
+        "leaf": "261112-BUG-L78"
+      },
+      "rationale": "Decides whether the journaled stash is this sync's own and raises the refusal that names both entries; the restoration proof (INV-70577K) now stands on an identity proven here.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "31b360012aac4b23caba9e3c097e6f5ae55c06ce",
+        "content": "sha256:4fb68b7943ef1850292e1479f5bb6ddb22dd011982815812174c04d5b43cadb0",
+        "locator": {
+          "kind": "symbol",
+          "name": "_own_pushed_entry"
+        }
+      },
+      "id": "RLZ-PRDKBJ",
+      "invariant": "INV-83SQ72",
+      "origin": {
+        "handoffEntry": "BUG-R78@v1 item 2",
+        "leaf": "261112-BUG-L78"
+      },
+      "rationale": "Selects the parked entry from the stash list by the four ownership facts after the push; it replaced the read of refs/stash that let DEP-L16 record DEP-L17's entry.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "31b360012aac4b23caba9e3c097e6f5ae55c06ce",
+        "content": "sha256:96a439a82ccd625c13ab937bcbab660e2ca682ddfcd132fe55fd352fea459299",
+        "locator": {
+          "kind": "symbol",
+          "name": "_pop_own_stash"
+        }
+      },
+      "id": "RLZ-SY3JNV",
+      "invariant": "INV-2FMHMB",
+      "origin": {
+        "handoffEntry": "L78 W-1",
+        "leaf": "261112-BUG-L78"
+      },
+      "rationale": "The park's all-or-nothing giveback applies and drops the just-taken entry by its commit.",
+      "role": "propagation-persistence"
+    }
+  ],
   "references": {
     "1": {
       "note": "require_side_checkout: qualified source contract.",
       "targets": [
         {
           "anchor": {
-            "blob": "4b9d9aeaf2e52a5d764a430209a1f0ec793e5650",
+            "blob": "31b360012aac4b23caba9e3c097e6f5ae55c06ce",
             "content": "sha256:50793bd524b8366861a7d51098ec3b5e27accb5316b191a02fc027152176e2e4",
             "locator": {
               "kind": "symbol",
               "name": "require_side_checkout"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "10": {
+      "note": "The giveback applies and drops the just-taken entry by its commit after proving the pre-push state.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "31b360012aac4b23caba9e3c097e6f5ae55c06ce",
+            "content": "sha256:96a439a82ccd625c13ab937bcbab660e2ca682ddfcd132fe55fd352fea459299",
+            "locator": {
+              "kind": "symbol",
+              "name": "_pop_own_stash"
             }
           },
           "kind": "code"
@@ -23,7 +130,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4b9d9aeaf2e52a5d764a430209a1f0ec793e5650",
+            "blob": "31b360012aac4b23caba9e3c097e6f5ae55c06ce",
             "content": "sha256:c910ee62a0c17d97dda10775a7456a15345ab2d6ca1e432c447ec3a13b3d5719",
             "locator": {
               "kind": "symbol",
@@ -35,12 +142,12 @@
       ]
     },
     "3": {
-      "note": "park_worktree_wip: qualified source contract.",
+      "note": "park_worktree_wip records the head and the stack's commits before its push and returns only the proven entry.",
       "targets": [
         {
           "anchor": {
-            "blob": "4b9d9aeaf2e52a5d764a430209a1f0ec793e5650",
-            "content": "sha256:e4b8115cb8983ebabc12b3d8a869980a91955e45365bdcf3e95920ea26a2c6f9",
+            "blob": "31b360012aac4b23caba9e3c097e6f5ae55c06ce",
+            "content": "sha256:adc3f11abcf517172bc2810d9b5046a549be7f9fc07b24651fb55a2f003ab8d4",
             "locator": {
               "kind": "symbol",
               "name": "park_worktree_wip"
@@ -55,7 +162,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4b9d9aeaf2e52a5d764a430209a1f0ec793e5650",
+            "blob": "31b360012aac4b23caba9e3c097e6f5ae55c06ce",
             "content": "sha256:65b64237c4ae4e4e8d105904884db988ebba1a694004973367c6b84075b6ce73",
             "locator": {
               "kind": "symbol",
@@ -67,12 +174,12 @@
       ]
     },
     "5": {
-      "note": "drop_parked_wip: qualified source contract.",
+      "note": "drop_parked_wip drops exactly the recorded entry by its commit.",
       "targets": [
         {
           "anchor": {
-            "blob": "4b9d9aeaf2e52a5d764a430209a1f0ec793e5650",
-            "content": "sha256:9dd045aacc59e4cade7080d6e431a4a142e72655749697f27105874433d9bffb",
+            "blob": "31b360012aac4b23caba9e3c097e6f5ae55c06ce",
+            "content": "sha256:724422cbaf17e7fad96b500245ad5d2e89e068d8ead055e489a121659e9747ff",
             "locator": {
               "kind": "symbol",
               "name": "drop_parked_wip"
@@ -87,11 +194,59 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4b9d9aeaf2e52a5d764a430209a1f0ec793e5650",
+            "blob": "31b360012aac4b23caba9e3c097e6f5ae55c06ce",
             "content": "sha256:30ee024b857f44ec240971a085e7e49adb1e8a90419914b735dff485d65fe1a4",
             "locator": {
               "kind": "symbol",
               "name": "discard_memory_cache_changes"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "7": {
+      "note": "The parked entry is the one new entry carrying this park's message, head and index tree; the shared top is never read.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "31b360012aac4b23caba9e3c097e6f5ae55c06ce",
+            "content": "sha256:4fb68b7943ef1850292e1479f5bb6ddb22dd011982815812174c04d5b43cadb0",
+            "locator": {
+              "kind": "symbol",
+              "name": "_own_pushed_entry"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "8": {
+      "note": "A recorded stash that is not this side's park refuses, naming both entries, before anything re-applies it.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "31b360012aac4b23caba9e3c097e6f5ae55c06ce",
+            "content": "sha256:cc6f8d293bf5007a1daa47b6f2f8e063e8295eb247411595d635cefd6a11a1d3",
+            "locator": {
+              "kind": "symbol",
+              "name": "require_own_parked_stash"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "9": {
+      "note": "The park message names the operation, the side, the task and the exact contract path.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "31b360012aac4b23caba9e3c097e6f5ae55c06ce",
+            "content": "sha256:043008db9a4dde80f6bd4679538022c2112f4e0fa6df50958b669b32bc2b3310",
+            "locator": {
+              "kind": "symbol",
+              "name": "park_stash_message"
             }
           },
           "kind": "code"

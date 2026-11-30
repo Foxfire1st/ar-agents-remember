@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "0b0419690d12100ee208d0d34680df87b9edb6fb",
-    "commit": "995a84835c85c216acc71e6f2ff0802b326792d1",
+    "codeTree": "fec7d543368e851f88ac988bbc18de48032aa82d",
+    "commit": "b853e12db84bca08e474dadb3629a75b05c49624",
     "role": "curator",
-    "statement": "Audited docs/design/python-test-evidence.md at post-sync code tree 0b0419690d12: touched stands_on files (quality/gate.py, code_quality/quality_plan.py) switched the Gate-1 typecheck step to Pyrefly without altering enforcing-rail semantics or test-evidence authority; all claims remain accurate.",
-    "task": "261125-DEP-L8",
+    "statement": "Re-read docs/design/python-test-evidence.md after the commit check's stash recovery moved to its own module: nothing the document states about the landing commit check changed.",
+    "task": "261112-BUG-L78",
     "uncommitted": true
   },
   "document": "docs/design/python-test-evidence.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 5,
+  "revision": 6,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -46,7 +46,7 @@
       "path": "mcp/src/agents_remember/worktrees/route_review_scope.py"
     },
     {
-      "blob": "de0a8a0b0119a78dd5df51e3d24f2f84b65b0b0f",
+      "blob": "202d5fe8268d769d6f58a13779dfb9d736948bc2",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/modules/landing_commit_check.py"
     },
@@ -77,14 +77,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-28T04:34:14+01:00",
+    "at": "2026-11-30T23:39:00+01:00",
     "by": "agent",
     "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261125-DEP-L8",
-    "model": "gemini-4-neon-high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L78",
+    "model": "claude-opus-5-5",
     "role": "curator",
-    "seat": "40e76d23-43e0-5148-8dbe-ec857dd4f623",
-    "task": "261125-DEP"
+    "seat": "6a165187-1b29-4575-aa3e-2c0369343be8",
+    "task": "261112-BUG"
   }
 }

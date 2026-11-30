@@ -4,6 +4,23 @@
     {
       "anchor": {
         "blob": "ed95bd4e84b0374d2e902ef5538a971118ddb69d",
+        "content": "sha256:850475688bc69d94875faf67ef0143e507b8518a97e84e986b71a10c5badd3ff",
+        "locator": {
+          "kind": "symbol",
+          "name": "StashRecoveryTests.test_an_unrecoverable_isolation_stash_is_named_never_touched"
+        }
+      },
+      "facet": "A gate entry the hook pushed after changing bytes is not proven this run's: it is named as stash-left with its apply command and left on the stack.",
+      "id": "PRF-E8VCPT",
+      "invariant": "INV-ZZ9R1B",
+      "origin": {
+        "handoffEntry": "BUG-R78@v1 item 4",
+        "leaf": "261112-BUG-L78"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "ed95bd4e84b0374d2e902ef5538a971118ddb69d",
         "content": "sha256:0447061ea72a5d806d354a2833620fa1e25b4bea48e596620f60d7afed48cfe5",
         "locator": {
           "kind": "symbol",

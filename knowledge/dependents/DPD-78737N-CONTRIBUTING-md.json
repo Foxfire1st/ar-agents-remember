@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "a984937cc69ffe98b99e16153368d00cb55da34a",
-    "commit": "240837bff2cb0e7e55a2ff144963dfa7d316eba1",
+    "codeTree": "fec7d543368e851f88ac988bbc18de48032aa82d",
+    "commit": "b853e12db84bca08e474dadb3629a75b05c49624",
     "role": "curator",
-    "statement": "Re-read CONTRIBUTING.md's Lanes section at LRL-R07: the lane manifest still assigns every test file to exactly one of the seven lanes, the integration and stress-durability files still carry the marker and stay out of the default run, pyproject.toml still declares the 10,000 and 2,000 case budgets, and both catalogs are still validated by the documented command; the two files L6 added sit in unit-regression and no sentence of the section is false.",
-    "task": "261128-LRL-L7",
+    "statement": "Re-read CONTRIBUTING.md against the stash-ownership change: its catalog descriptions and its continued sync-commit and Commit-Check-Pass passages still match the code; the commit check's isolation recovery it does not describe now takes back only its own entry.",
+    "task": "261112-BUG-L78",
     "uncommitted": true
   },
   "document": "CONTRIBUTING.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 36,
+  "revision": 37,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -56,12 +56,12 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "74a0d5cada2818b5d0464dbd8856979e2809aeff",
+      "blob": "634e12133ddab010c1d81bec2cfe78ee82326179",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
     {
-      "blob": "de0a8a0b0119a78dd5df51e3d24f2f84b65b0b0f",
+      "blob": "202d5fe8268d769d6f58a13779dfb9d736948bc2",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/modules/landing_commit_check.py"
     },
@@ -212,17 +212,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-30T06:41:43+01:00",
+    "at": "2026-11-30T23:39:00+01:00",
     "by": "agent",
-    "effort": "unknown",
-    "harness": "hermes",
-    "leaf": "261128-LRL-L7",
-    "model": "deepseek:deepseek-flash",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L78",
+    "model": "claude-opus-5-5",
     "role": "curator",
-    "seat": "29cba5fa-0b5a-55b7-bbb5-a9394b841b61",
-    "task": "261128-LRL",
-    "unknown": {
-      "effort": "the launch receipt does not hold the effort"
-    }
+    "seat": "6a165187-1b29-4575-aa3e-2c0369343be8",
+    "task": "261112-BUG"
   }
 }

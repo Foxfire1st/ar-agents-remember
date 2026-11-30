@@ -3,9 +3,9 @@
     "criteria": [
       "joint_guarantee"
     ],
-    "justification": "Complete restoration, independent ownership assessment, saved-byte preservation, truthful progress and terminal stash retirement jointly prevent loss of original parked work or later owner bytes; no single member supplies that combined recovery guarantee."
+    "justification": "Own-park identity, complete restoration, independent ownership assessment, saved-byte preservation, truthful progress and terminal stash retirement jointly prevent loss of original parked work or later owner bytes; no single member supplies that combined recovery guarantee."
   },
-  "guarantee": "A managed sync proves complete parked restoration using the actual native reapply. At an admitted stop it returns the original paired heads and exact parked work with the original index partition, preserving later or unproved owner bytes in durably written saved artifacts before discard. It never adopts failed attribution as ownership, retains the recorded stash until terminal recovery, and reports actual paths, saved-file digests or a truthful retained save/discard stop. Foreign history and missing authority remain separate refusals. Fresh saves use durable atomic writes and record SHA-256 of the written payload; recovery of prior completed manifests reopens and verifies their named bytes. Fresh-save durability is not an independent reread of every artifact.",
+  "guarantee": "A managed sync parks, proves and restores only a stash entry proven to be its own park: the park takes the entry its own push created without reading the stack top every worktree shares, restore and cancel refuse a recorded entry another sync parked before anything moves, and its own entries are dropped by commit. It proves complete parked restoration using the actual native reapply. At an admitted stop it returns the original paired heads and exact parked work with the original index partition, preserving later or unproved owner bytes in durably written saved artifacts before discard. It never adopts failed attribution as ownership, retains the recorded stash until terminal recovery, and reports actual paths, saved-file digests or a truthful retained save/discard stop. Foreign history and missing authority remain separate refusals. Fresh saves use durable atomic writes and record SHA-256 of the written payload; recovery of prior completed manifests reopens and verifies their named bytes. Fresh-save durability is not an independent reread of every artifact.",
   "id": "FAM-1SEJYW",
   "members": [
     "INV-70577K",
@@ -13,7 +13,10 @@
     "INV-T46B5W",
     "INV-JZRBBJ",
     "INV-YVP7RQ",
-    "INV-MS6H65"
+    "INV-MS6H65",
+    "INV-83SQ72",
+    "INV-AADV7Q",
+    "INV-2FMHMB"
   ],
   "origin": {
     "handoff": {
@@ -23,29 +26,21 @@
     "leaf": "260928-MIK-L153",
     "task": "260928-MIK"
   },
-  "revision": 2,
+  "revision": 3,
   "routes": [
     "mcp/src/agents_remember/worktrees"
   ],
   "schema": "ar-family/v1",
   "title": "Parked work restoration and safe sync cancellation",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "260928-MIK-L61",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "260928-MIK",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-11-30T22:36:03+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L78",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "6a165187-1b29-4575-aa3e-2c0369343be8",
+    "task": "261112-BUG"
   }
 }

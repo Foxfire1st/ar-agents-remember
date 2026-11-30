@@ -397,12 +397,12 @@
       ]
     },
     "5": {
-      "note": "Production parked-content boundary and exact restore proof.\n\nAnchor: `park_worktree_wip`, `prove_parked_wip_restored`",
+      "note": "Production parked-content boundary and exact restore proof.\n\nAnchor: `park_worktree_wip` `prove_parked_wip_restored`",
       "targets": [
         {
           "anchor": {
-            "blob": "4b9d9aeaf2e52a5d764a430209a1f0ec793e5650",
-            "content": "sha256:e4b8115cb8983ebabc12b3d8a869980a91955e45365bdcf3e95920ea26a2c6f9",
+            "blob": "31b360012aac4b23caba9e3c097e6f5ae55c06ce",
+            "content": "sha256:adc3f11abcf517172bc2810d9b5046a549be7f9fc07b24651fb55a2f003ab8d4",
             "locator": {
               "kind": "symbol",
               "name": "park_worktree_wip"

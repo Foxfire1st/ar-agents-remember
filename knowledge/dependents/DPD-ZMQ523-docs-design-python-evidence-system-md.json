@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "a984937cc69ffe98b99e16153368d00cb55da34a",
-    "commit": "240837bff2cb0e7e55a2ff144963dfa7d316eba1",
+    "codeTree": "fec7d543368e851f88ac988bbc18de48032aa82d",
+    "commit": "b853e12db84bca08e474dadb3629a75b05c49624",
     "role": "curator",
-    "statement": "Re-read docs/design/python-evidence-system.md's lane paragraphs at LRL-R07: the manifest still assigns every test file to exactly one of the seven accepting lanes, diagnostic is still the non-accepting eighth value holding no test file, the per-class and per-node override still exists, and the document pins no catalog byte or count, so every statement it makes remains true.",
-    "task": "261128-LRL-L7",
+    "statement": "Re-read docs/design/python-evidence-system.md after one module was added to both catalogs: the lane and lifecycle catalog roles, validation and consumer selection it states still hold; it states no counts.",
+    "task": "261112-BUG-L78",
     "uncommitted": true
   },
   "document": "docs/design/python-evidence-system.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 38,
+  "revision": 39,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -66,12 +66,12 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "74a0d5cada2818b5d0464dbd8856979e2809aeff",
+      "blob": "634e12133ddab010c1d81bec2cfe78ee82326179",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
     {
-      "blob": "3d3437c37f30d948a692ebc9810e9c4f1695d716",
+      "blob": "eb29f7df942fe23b41907bed80f8bb866ac91711",
       "kind": "file",
       "path": "mcp/tests/evidence-lifecycle.toml"
     },
@@ -107,17 +107,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-30T06:41:43+01:00",
+    "at": "2026-11-30T23:39:00+01:00",
     "by": "agent",
-    "effort": "unknown",
-    "harness": "hermes",
-    "leaf": "261128-LRL-L7",
-    "model": "deepseek:deepseek-flash",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L78",
+    "model": "claude-opus-5-5",
     "role": "curator",
-    "seat": "29cba5fa-0b5a-55b7-bbb5-a9394b841b61",
-    "task": "261128-LRL",
-    "unknown": {
-      "effort": "the launch receipt does not hold the effort"
-    }
+    "seat": "6a165187-1b29-4575-aa3e-2c0369343be8",
+    "task": "261112-BUG"
   }
 }
