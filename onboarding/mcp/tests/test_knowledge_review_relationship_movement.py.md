@@ -24,7 +24,9 @@ selection omissions are not deletions. These assertions record test intent, not 
 ### Repo-Internal References
 
 
+
 - Historical target names the former moved-realization test. Current test_a_removed_claim_and_a_new_claim_display_as_a_retraction_and_an_addition asserts separate unpaired retraction/addition under the retained invariant identity, not one movement carrying both addresses. [12]
+
 
 
 - `test_the_same_rename_with_no_authored_edge_is_a_retraction_and_an_addition` owns the current boundary described above. [13]

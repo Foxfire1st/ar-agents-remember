@@ -5,7 +5,7 @@
     ],
     "justification": "The members together govern exact-input reuse, bounded retention and native computation across review, change sets and dashboard content. Recorded answers revalidate inputs and tree readability. Whole live review reuse requires a current comparison witness."
   },
-  "guarantee": "Native change-set computation remains authoritative while reusable results are retained only under complete stable input generations. Qualified body revisions and conditional ETags let bounded dashboard-owned content survive navigation without reparsing or retransmitting unchanged bodies; unchanged working viewer content retains its editor. Every introduced content/pending owner has named retention or cancellation limits. Missing, changing or unreadable generation evidence falls back to native reads without retention, with one admitted exception: a refusal may be retained on the named unknown-status stamp, never a successful result. An exact-id-keyed change-set result is served from its key with no observation; that accepted gap is named and is not a claim about unreadable generations. Current refusals stay visible, and counter latency/failure never gates the document. Cold reads, actual mutations, eviction, oversized content and changed editor content are outside unchanged-reuse promises.",
+  "guarantee": "Native change-set computation remains authoritative while reusable results are retained only under complete stable input generations. Qualified body revisions and conditional ETags let bounded dashboard-owned content survive navigation without reparsing or retransmitting unchanged bodies; unchanged working viewer content retains its editor. Every introduced content/pending owner has named retention or cancellation limits. The change-set read pool ends with the app that owns it: when the app's lifespan ends, its queued and running reads are cancelled and every worker is joined. Missing, changing or unreadable generation evidence falls back to native reads without retention, with one admitted exception: a refusal may be retained on the named unknown-status stamp, never a successful result. An exact-id-keyed change-set result is served from its key with no observation; that accepted gap is named and is not a claim about unreadable generations. Current refusals stay visible, and counter latency/failure never gates the document. Cold reads, actual mutations, eviction, oversized content and changed editor content are outside unchanged-reuse promises.",
   "id": "FAM-EASWS6",
   "members": [
     "INV-7TMGB0",
@@ -17,7 +17,8 @@
     "INV-M46Y3E",
     "INV-BRGWKX",
     "INV-NPEQB1",
-    "INV-YTPBCF"
+    "INV-YTPBCF",
+    "INV-K7E4TT"
   ],
   "origin": {
     "handoff": {
@@ -30,7 +31,7 @@
     "leaf": "260928-MIK-L168",
     "task": "260928-MIK"
   },
-  "revision": 5,
+  "revision": 6,
   "routes": [
     "dashboard/src/data",
     "dashboard/src/panels",
@@ -42,22 +43,14 @@
   "schema": "ar-family/v1",
   "title": "Bounded generation-qualified content reuse",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "261112-BUG-L18",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "261112-BUG",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-11-30T22:30:39+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L69",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "5897bb45-9262-4404-a9e8-5a099f4cf721",
+    "task": "261112-BUG"
   }
 }

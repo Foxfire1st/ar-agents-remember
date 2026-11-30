@@ -61,7 +61,11 @@ re-exports them, and the cases that measure the shape through the production com
 
 
 
+
+
 - The production movement cases retain withdrawn realizations and distinguish each declared route from an unread route side; a moved realization is displayed as a retraction and an addition, not one movement. [12]
+
+
 
 
 

@@ -3,8 +3,26 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "0bb1170f54e90690a584bee1e7a994c9ecf74ca2",
-        "content": "sha256:efcf3ff7e48e2b87d117e44bf5d7c7ed6f3cb59886a33640093056b896ef64bc",
+        "blob": "5e3e0caadedc417de43d417f915efe507afb411a",
+        "content": "sha256:561f45ba24edf9d9a7f33705ca1b6561338f1ce902b9cd48202f67fe18252a57",
+        "locator": {
+          "kind": "symbol",
+          "name": "install_changeset_shutdown"
+        }
+      },
+      "id": "RLZ-2G9WJD",
+      "invariant": "INV-K7E4TT",
+      "origin": {
+        "handoffEntry": "BUG-R72@v1 item 5 / _BoundedReads deterministic teardown",
+        "leaf": "261112-BUG-L69"
+      },
+      "rationale": "Wraps the app's current lifespan so the pool stored on app.state is shut down after the wrapped lifespan exits, forwarding whatever state that lifespan yields; an app without a pool is left unchanged.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "5e3e0caadedc417de43d417f915efe507afb411a",
+        "content": "sha256:9730438eb1cdce808422904386a2f67209a36f2ae27e69937691fb71fc1cf5ba",
         "locator": {
           "kind": "symbol",
           "name": "_BoundedReads"
@@ -21,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "0bb1170f54e90690a584bee1e7a994c9ecf74ca2",
+        "blob": "5e3e0caadedc417de43d417f915efe507afb411a",
         "content": "sha256:7c82637adf0dd4bee10673be7c5928a33b4ac327aef5def431716ba2f8bda692",
         "locator": {
           "kind": "symbol",
@@ -39,8 +57,8 @@
     },
     {
       "anchor": {
-        "blob": "0bb1170f54e90690a584bee1e7a994c9ecf74ca2",
-        "content": "sha256:efcf3ff7e48e2b87d117e44bf5d7c7ed6f3cb59886a33640093056b896ef64bc",
+        "blob": "5e3e0caadedc417de43d417f915efe507afb411a",
+        "content": "sha256:9730438eb1cdce808422904386a2f67209a36f2ae27e69937691fb71fc1cf5ba",
         "locator": {
           "kind": "symbol",
           "name": "_BoundedReads"
@@ -57,7 +75,25 @@
     },
     {
       "anchor": {
-        "blob": "0bb1170f54e90690a584bee1e7a994c9ecf74ca2",
+        "blob": "5e3e0caadedc417de43d417f915efe507afb411a",
+        "content": "sha256:6080daf2b9db52c221db96260e0a10d95b59cb4d73282b4aadca9e5ebbb148ad",
+        "locator": {
+          "kind": "symbol",
+          "name": "_BoundedReads.shutdown"
+        }
+      },
+      "id": "RLZ-HNWPV0",
+      "invariant": "INV-K7E4TT",
+      "origin": {
+        "handoffEntry": "BUG-R72@v1 item 5 / _BoundedReads deterministic teardown",
+        "leaf": "261112-BUG-L69"
+      },
+      "rationale": "The pool's own shutdown closes the queue once, cancels and releases every queued job, sets cancellation on every running job so a blocked Git read aborts, and joins each worker except the calling one; a repeated call only re-joins exited workers.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "5e3e0caadedc417de43d417f915efe507afb411a",
         "content": "sha256:ed3b7c1d673250901b2b2533c20e8fb9021374a19ade16a27da7e3ffe5d4def2",
         "locator": {
           "kind": "symbol",
@@ -72,6 +108,24 @@
       },
       "rationale": "A running job releases its admission slot in finally, after its producer ends, including after its client leaves.",
       "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "5e3e0caadedc417de43d417f915efe507afb411a",
+        "content": "sha256:a093deb05c663c5bd1926c3eebee29cd255fb5eb5e7c57eae20f0e46e16f540c",
+        "locator": {
+          "kind": "symbol",
+          "name": "_BoundedReads._run"
+        }
+      },
+      "id": "RLZ-WGHPJP",
+      "invariant": "INV-K7E4TT",
+      "origin": {
+        "handoffEntry": "BUG-R72@v1 item 5 / _BoundedReads deterministic teardown",
+        "leaf": "261112-BUG-L69"
+      },
+      "rationale": "A worker records the job it took as active before running it and removes it in finally, which is the set shutdown cancels before it joins.",
+      "role": "support"
     }
   ],
   "references": {},

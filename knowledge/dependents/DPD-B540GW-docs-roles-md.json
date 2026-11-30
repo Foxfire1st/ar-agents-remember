@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "0d19dcb23d68dc256b4498c7c10d3ff349e754db",
-    "commit": "80509423928c40f2605d5c142e397082d274201d",
+    "codeTree": "a979bcb27f70afc1850bcca83e4b029b7dae6687",
+    "commit": "970acd0c27cf03760dac70ee1ed426acbea0d1e4",
     "role": "curator",
-    "statement": "Verified docs/roles.md at the leaf 76 candidate: the role guide still states the wait rules, now including `WAITING FOR <agent>:` and the three-check cap, with no contradiction.",
-    "task": "261112-BUG-L76",
+    "statement": "Re-read docs/roles.md against BUG-L69 tree a979bcb2 (code 970acd0c, synced with L76 and L78; docs/roles.md is unchanged by L78): its one link this leaf moves, skills/l-01-agent-lifecycles/roles/reviewer.md, changes only line 21 from 'Adjudicate (accepted/rejected)/attempt' to 'Adjudicate each attempt (accepted/rejected)'. The document describes the Reviewer as reviewing one task's code and memory change and recording a verdict with findings; it states no adjudication wording, and the wait rules L76 confirmed are untouched by this leaf. Nothing it states changed.",
+    "task": "261112-BUG-L69",
     "uncommitted": true
   },
   "document": "docs/roles.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 22,
+  "revision": 23,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -136,7 +136,7 @@
       "path": "skills/l-01-agent-lifecycles/roles/orchestrator.md"
     },
     {
-      "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
+      "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
       "kind": "file",
       "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
     },
@@ -177,21 +177,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-30T21:54:08+01:00",
+    "at": "2026-12-01T00:22:12+01:00",
     "by": "agent",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "261112-BUG-L76",
-    "model": "unknown",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "261112-BUG",
-    "unknown": {
-      "effort": "no launch receipt of the caller was found",
-      "harness": "no launch receipt of the caller was found",
-      "model": "no launch receipt of the caller was found",
-      "role": "this tool server was not launched for an agent",
-      "seat": "this tool server was not launched for an agent"
-    }
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L69",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "5897bb45-9262-4404-a9e8-5a099f4cf721",
+    "task": "261112-BUG"
   }
 }
