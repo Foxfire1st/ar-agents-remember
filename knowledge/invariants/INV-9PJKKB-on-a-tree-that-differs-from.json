@@ -1,0 +1,49 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "The build seam, the report and the CLI carry the measurement, and the one-document-diff test proves the reuse and row equality."
+  },
+  "applicability": "A build from a cold index with a warm parse store on a tree that differs by one document.",
+  "conditions": [
+    "The measured build is faster than the base's build on the same tree.",
+    "The index rows for a tree are identical with and without the parse cache.",
+    "The build reports its parse hits, misses and the store's retained bytes."
+  ],
+  "exclusions": [
+    "A warm index build is not claimed cheaper."
+  ],
+  "id": "INV-9PJKKB",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "Five-trial measurement on memory-repos/ar-agents-remember at 9c6892 (one-document diff): base median 6.454 s, diff median 4.912 s, 6466 hits and 1 miss, every ix_ table row-identical in 5/5 trials (the Reviewer independently compared ix_fts and the FTS shadow tables too; only ix_meta differs, in builtAt and servingDigest); stage table base 1044 Git processes against candidate 100; evidence at /var/tmp/agents-remember/ar-f2287d164ddb/final/summary.json and final-stages/summary-*.json."
+      ],
+      "path": "261128-LRL-L6-curator-3a-entries"
+    },
+    "handoffEntry": "LRL-R06@v1 §Measurement — the index is unchanged and the cheaper build is reported",
+    "leaf": "261128-LRL-L6",
+    "task": "261128-LRL"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "On a tree that differs from a warm reference by one document the build is measurably faster than the base's build on the same tree (measured 6.454 s to 4.912 s median over five trials, 6466 parse hits and one miss), the index rows for a tree are identical with and without the parse cache, and the build reports its parse hit and miss counts and the store's retained bytes.",
+  "supersedes": [],
+  "title": "A one-document diff builds faster with the same index rows",
+  "writer": {
+    "at": "2026-11-30T02:29:40+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261128-LRL-L6",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "45e84767-ad21-4f0c-86d1-8248bf1084b8",
+    "task": "261128-LRL",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

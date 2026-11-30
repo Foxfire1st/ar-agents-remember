@@ -1,0 +1,56 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "The rule is realized in the parse store, the builder's reader seam, the batched proof reader, the request collector and the tolerant frame decoder; its tests cover reuse, invalidation, fallback, the store bound and proof-answer equality."
+  },
+  "applicability": "Every derived knowledge-index build served by the shared index cache, and every review-evidence read that resolves a record revision.",
+  "conditions": [
+    "A parse entry is reused only when the store's record-model revision, the document's Git blob id and path, the digest of its bytes and the set of fields its model supplied all match the stored entry.",
+    "A changed blob, a moved path or a record-model revision bump is a miss, and that document is parsed.",
+    "A corrupt, foreign or unreadable entry is ignored and the document is parsed; a store that cannot open, read or write is a miss for every document.",
+    "The store is bounded in retained document bytes and evicts its least recently used entries down to the bound on every write.",
+    "Reviewed-content proofs are read through one git cat-file --batch exchange per build; a missing object answers no proof exactly as the single-blob read did."
+  ],
+  "exclusions": [
+    "The store does not change the index format, schema, rows or a proof's meaning.",
+    "It does not make a warm index cheaper; the promised gain is a build from a cold index with a warm parse store on a one-document tree diff.",
+    "It does not store a document that failed to parse or a model class it cannot name."
+  ],
+  "id": "INV-1ZTJ8B",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "LRL-R06@v1: a one-document tree diff on the review fixture measured 5 trials with equal rows; the build reported 6,466 parse hits and 1 miss, and the proof stage ran 100 Git processes against 1,044 in the per-proof read.",
+        "mcp/tests/test_knowledge_index_parse_cache.py (10 cases) covers reuse, blob/path/model invalidation, corrupt and missing stores, the store bound, and the batched proof reader's equality with the single-blob reader.",
+        "Superseded by the four producer entries of LRL-R06@v1 that this leaf ingested verbatim."
+      ],
+      "path": "261128-LRL-L6-curator-45e84767"
+    },
+    "handoffEntry": "cheaper-index-build",
+    "leaf": "261128-LRL-L6",
+    "task": "261128-LRL"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "On a tree that differs by one document, the knowledge-index build reuses each unchanged document's parsed model from a bounded persistent store keyed by its Git blob, path and record-model revision, reads the reviewed-content proof blobs it may consult in one batch, and produces the same index rows and proof answers as a build without the store.",
+  "status": "retired",
+  "supersedes": [],
+  "title": "The index build reuses parsed documents and batches proof reads",
+  "writer": {
+    "at": "2026-11-30T02:29:40+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261128-LRL-L6",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "45e84767-ad21-4f0c-86d1-8248bf1084b8",
+    "task": "261128-LRL",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

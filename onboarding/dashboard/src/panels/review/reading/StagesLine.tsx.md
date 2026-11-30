@@ -22,6 +22,7 @@ A failed read keeps its reason in the line's absent state rather than drawing an
 - A page that has not opened a review of this leaf sends no request and says so.
 - The line draws the route's values; it derives no timing, cache state or overlap of its own.
 - It sits inside the existing Technical details disclosure, so the review's design and navigation are unchanged.
+- The disclosure declares `data-disclosure="identifiers"`, which is the navigation contract's declaration that the line presents identifiers rather than ordinary content.
 
 ## Evidence
 

@@ -169,8 +169,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "04cd7abc1b3856990bf09d7bf1b06dc8e7970582",
-            "content": "sha256:b86e057259c6622121c9b14952cfacfcc78c8f8a157d84c28cd6f51337ff6153",
+            "blob": "7493f28d33ce50d14808835aa679a7bc92f53748",
+            "content": "sha256:001cd7d69182254696cb3e8e76df5e5d3e62b13cab291082f3200eaf4f9394eb",
             "locator": {
               "kind": "symbol",
               "name": "PROCESS_MUTABLE_STATES"
@@ -368,7 +368,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "04cd7abc1b3856990bf09d7bf1b06dc8e7970582",
+            "blob": "7493f28d33ce50d14808835aa679a7bc92f53748",
             "content": "sha256:160292d7e4c42d854fe0ec5cfa5a617f4f20673493f839da4b8dabfa25fdec6c",
             "locator": {
               "end": 282,
@@ -386,12 +386,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "04cd7abc1b3856990bf09d7bf1b06dc8e7970582",
+            "blob": "7493f28d33ce50d14808835aa679a7bc92f53748",
             "content": "sha256:b22de22be79a13546d249e67b5de979ef176fc6d9cb061cbee98ef62c40ffdad",
             "locator": {
-              "end": 430,
+              "end": 435,
               "kind": "line_range",
-              "start": 426
+              "start": 431
             },
             "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
           },
@@ -399,12 +399,12 @@
         },
         {
           "anchor": {
-            "blob": "04cd7abc1b3856990bf09d7bf1b06dc8e7970582",
+            "blob": "7493f28d33ce50d14808835aa679a7bc92f53748",
             "content": "sha256:870b458e5b8c769edd514627c968c6a5289200ab58d444152ebb2f4cc9e0629f",
             "locator": {
-              "end": 466,
+              "end": 471,
               "kind": "line_range",
-              "start": 457
+              "start": 462
             },
             "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
           },
@@ -417,8 +417,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "04cd7abc1b3856990bf09d7bf1b06dc8e7970582",
-            "content": "sha256:b86e057259c6622121c9b14952cfacfcc78c8f8a157d84c28cd6f51337ff6153",
+            "blob": "7493f28d33ce50d14808835aa679a7bc92f53748",
+            "content": "sha256:001cd7d69182254696cb3e8e76df5e5d3e62b13cab291082f3200eaf4f9394eb",
             "locator": {
               "kind": "symbol",
               "name": "PROCESS_MUTABLE_STATES"
@@ -434,7 +434,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "04cd7abc1b3856990bf09d7bf1b06dc8e7970582",
+            "blob": "7493f28d33ce50d14808835aa679a7bc92f53748",
             "content": "sha256:19c6e6c7e29f33c8d15fab937469b8310dcf0edb768fd10fdefd8da3d56f5884",
             "locator": {
               "end": 233,
@@ -447,12 +447,12 @@
         },
         {
           "anchor": {
-            "blob": "04cd7abc1b3856990bf09d7bf1b06dc8e7970582",
+            "blob": "7493f28d33ce50d14808835aa679a7bc92f53748",
             "content": "sha256:a29c11eb2f4bbfd563f3f47e204c9476a2f69c46715c5414b189234884110a20",
             "locator": {
-              "end": 399,
+              "end": 404,
               "kind": "line_range",
-              "start": 395
+              "start": 400
             },
             "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
           },

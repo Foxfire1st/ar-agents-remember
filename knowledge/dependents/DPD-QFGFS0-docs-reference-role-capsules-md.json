@@ -3,7 +3,6 @@
     "codeTree": "e273d1c908ab60b4ab2135327141a25ae28c40ea",
     "commit": "5bfea7adf5b047ca42a4e6b468f94f1215966e2a",
     "role": "curator",
-    "statement": "Verified docs/reference/role-capsules.md against post-CAP-L5 synced tree e273d1c9 after CAP-L5 resolved its deferral: three-tier progressive disclosure, handover artifacts, and held/message semantics remain accurate.",
     "task": "261112-KNO-L5",
     "uncommitted": true
   },
@@ -32,7 +31,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 12,
+  "revision": 13,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -97,15 +96,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-27T11:49:22+01:00",
-    "by": "product",
-    "crossing": "261112_BUG-FIXES-AND-ISSUE-TRACKING-crossing-7",
+    "at": "2026-11-30T04:22:39+01:00",
+    "by": "agent",
     "effort": "none",
-    "harness": "product",
-    "model": "none",
-    "operation": "crossing-merge",
-    "role": "product",
-    "seat": "product",
-    "task": "261112_BUG-FIXES-AND-ISSUE-TRACKING"
+    "harness": "hermes",
+    "leaf": "261128-LRL-L6",
+    "model": "deepseek-flash",
+    "role": "curator",
+    "seat": "45e84767-ad21-4f0c-86d1-8248bf1084b8",
+    "task": "261128-LRL-L6"
   }
 }

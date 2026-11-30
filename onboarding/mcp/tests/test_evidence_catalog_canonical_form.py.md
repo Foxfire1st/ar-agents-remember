@@ -74,8 +74,10 @@ code and the printed text.
 - `test_a_test_run_prints_the_lane_refusal_once_with_the_command` (a test file without a lane line
   and a lane list out of order, each without workers and with `-n=4 --dist loadfile`): it starts a
   real pytest process on the synthetic repository under the test's temporary directory, with a
-  limit of 30 seconds, and expects exit code 4, the finding exactly once, the command, and neither
-  `INTERNALERROR` nor a traceback.
+  120-second bound that exists to end a hung run rather than to hold a performance claim (the
+  nested four-worker run measures about 10.8 seconds idle and can exceed 30 seconds while the
+  outer suite saturates the host), and expects exit code 4, the finding exactly once, the command,
+  and neither `INTERNALERROR` nor a traceback.
 - `test_the_validator_derives_the_source_graph_once_for_both_catalogs`: one validator run calls
   `RepositoryDependencyFacts.build` once, and a test file without a lane still fails the run.
 

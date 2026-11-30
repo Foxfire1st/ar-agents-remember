@@ -3,8 +3,26 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "0b1b8df603c67c119e171343c1a99b158893e166",
-        "content": "sha256:bd36bba591fb309489798b0af230731f56943d3c117b0ada805ebac03fa20838",
+        "blob": "024a5e9a79e479cf538c32ad1588938722d72d20",
+        "content": "sha256:5ce111dfb249b928117d5ca772d38bb2c1ff11b7304c33ea69e4ae3079f2d31a",
+        "locator": {
+          "kind": "symbol",
+          "name": "run"
+        }
+      },
+      "id": "RLZ-2SZBS3",
+      "invariant": "INV-1ZTJ8B",
+      "origin": {
+        "handoffEntry": "cheaper-index-build",
+        "leaf": "261128-LRL-L6"
+      },
+      "rationale": "Prints the build's parse hits, misses and retained bytes beside its other counts.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "024a5e9a79e479cf538c32ad1588938722d72d20",
+        "content": "sha256:5ce111dfb249b928117d5ca772d38bb2c1ff11b7304c33ea69e4ae3079f2d31a",
         "locator": {
           "kind": "symbol",
           "name": "run"
@@ -21,12 +39,31 @@
     },
     {
       "anchor": {
-        "blob": "0b1b8df603c67c119e171343c1a99b158893e166",
+        "blob": "024a5e9a79e479cf538c32ad1588938722d72d20",
+        "content": "sha256:a7158e25938eee037e62c40dcb2fd0408d6c06984a0eafb1717bfae66c7622f7",
+        "locator": {
+          "end": 127,
+          "kind": "line_range",
+          "start": 125
+        }
+      },
+      "id": "RLZ-MNSQGC",
+      "invariant": "INV-9PJKKB",
+      "origin": {
+        "handoffEntry": "LRL-R06@v1 §Measurement — the index is unchanged and the cheaper build is reported",
+        "leaf": "261128-LRL-L6"
+      },
+      "rationale": "The CLI's JSON report publishes parseHits, parseMisses and parseCacheBytes next to the existing record and entry counts, which is how the measurement and an operator read a build's cache effect.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "024a5e9a79e479cf538c32ad1588938722d72d20",
         "content": "sha256:d976ee3c32f93bbe2317e399e3cc632b382f63d2b1e74f3edc2f3d7eec44af37",
         "locator": {
-          "end": 159,
+          "end": 162,
           "kind": "line_range",
-          "start": 134
+          "start": 137
         }
       },
       "id": "RLZ-Q487W3",
@@ -40,8 +77,8 @@
     },
     {
       "anchor": {
-        "blob": "0b1b8df603c67c119e171343c1a99b158893e166",
-        "content": "sha256:bd36bba591fb309489798b0af230731f56943d3c117b0ada805ebac03fa20838",
+        "blob": "024a5e9a79e479cf538c32ad1588938722d72d20",
+        "content": "sha256:5ce111dfb249b928117d5ca772d38bb2c1ff11b7304c33ea69e4ae3079f2d31a",
         "locator": {
           "kind": "symbol",
           "name": "run"
@@ -63,7 +100,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0b1b8df603c67c119e171343c1a99b158893e166",
+            "blob": "024a5e9a79e479cf538c32ad1588938722d72d20",
             "content": "sha256:50142e414b82e6b21ad996c30e1947d5c38b2a6d1d7677171ccf0aefe8349d20",
             "locator": {
               "end": 24,
@@ -80,8 +117,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0b1b8df603c67c119e171343c1a99b158893e166",
-            "content": "sha256:cf35feb90e2bb05206dd93e015ea54150c71ad3369fc89bfed35d8c4431efaa5",
+            "blob": "024a5e9a79e479cf538c32ad1588938722d72d20",
+            "content": "sha256:aa10ec90a868fd0a4dfe693e77844acca826aaf7cbb1a4596f146a3abece2a4e",
             "locator": {
               "kind": "file"
             }
@@ -95,8 +132,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0b1b8df603c67c119e171343c1a99b158893e166",
-            "content": "sha256:bd36bba591fb309489798b0af230731f56943d3c117b0ada805ebac03fa20838",
+            "blob": "024a5e9a79e479cf538c32ad1588938722d72d20",
+            "content": "sha256:5ce111dfb249b928117d5ca772d38bb2c1ff11b7304c33ea69e4ae3079f2d31a",
             "locator": {
               "kind": "symbol",
               "name": "run"
@@ -129,7 +166,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "968929a7cec11b5b8f9eaa45651e9fcbc6b6a864",
+            "blob": "5e4588b8d624993c271d695b9b24063c29eeb30e",
             "content": "sha256:73f49ef1456a0eda43eced4cf2b005b2427852bf7600c75551092a0573cd3a7e",
             "locator": {
               "kind": "symbol",

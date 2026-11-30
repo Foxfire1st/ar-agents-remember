@@ -67,6 +67,10 @@ runner itself adds none of them: a caller that does not pass them gets Git's con
   (`_batch_blobs`). The IDs are de-duplicated, sorted and validated. Each batch header must name the
   requested ID with type `blob`; a missing object or another type raises `GitPreparationError`. The result
   maps every requested ID to its bytes.
+- `read_git_blobs_if_present(root, blob_ids)` reads many named blobs through one `git cat-file --batch`
+  for the review-proof path. A `missing` frame, or a frame of another type whose body is consumed to
+  keep the following frames aligned, maps that id to `None`, exactly as a failed single
+  `git cat-file blob` read answers no object; every other failure raises `GitPreparationError`.
 - `shared_blob_reads()` is a context manager. Inside the block a blob that was read from a repository is
   answered from the block's own dictionary and is not read from Git again; only the IDs the block does not
   hold go to `_batch_blobs`. The dictionary is keyed by repository path and blob ID, so an ID that one
