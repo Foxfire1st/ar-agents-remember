@@ -6,14 +6,15 @@
     ],
     "justification": "Guarded by dashboard/src/test/cssEscape.test.ts, preventing broken React Aria attribute selectors in jsdom tests when keys start with a digit, hyphen-digit, standalone hyphen, NULL, or ASCII control character."
   },
-  "applicability": "The globalThis.CSS.escape stand-in defined in dashboard/src/test/setup.ts for Vitest jsdom runs.",
+  "applicability": "The guarded globalThis.CSS.escape stand-in in dashboard/src/test/setup.ts for Vitest jsdom runs, and the pinned jsdom implementation that shadows it.",
   "conditions": [
     "Installed only when globalThis.CSS or globalThis.CSS.escape is absent.",
-    "Escapes leading ASCII digits, hyphen followed by a digit, standalone hyphen, NULL to U+FFFD, ASCII control characters, and punctuation per CSSOM identifier serialization."
+    "Escapes leading ASCII digits, hyphen followed by a digit, standalone hyphen, NULL to U+FFFD, ASCII control characters, and punctuation per CSSOM identifier serialization.",
+    "jsdom 31.0.1 provides CSS.escape, so the pinned environment installs nothing and the cssEscape cases exercise the native function."
   ],
   "exclusions": [
     "Native browser CSS.escape implementations when already defined on globalThis.CSS.",
-    "jsdom 25 nwsapi hex-escaped #id shorthand selectors; tests verify attribute selectors matching React Aria."
+    "Hex-escaped #id shorthand selectors; the cases verify attribute selectors matching React Aria."
   ],
   "id": "INV-K5MG2M",
   "origin": {
@@ -27,20 +28,23 @@
     "leaf": "261125-DEP-L6",
     "task": "261125-DEP"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "The jsdom CSS.escape stand-in in dashboard/src/test/setup.ts implements CSSOM identifier serialization including leading digits, hyphen followed by a digit, standalone hyphen, NULL, and ASCII control characters, covered by dashboard/src/test/cssEscape.test.ts.",
+  "statement": "The dashboard test bootstrap carries a guarded CSS.escape stand-in in dashboard/src/test/setup.ts that implements CSSOM identifier serialization including leading digits, hyphen followed by a digit, standalone hyphen, NULL, and ASCII control characters; jsdom 31 supplies CSS.escape natively, so the guard leaves the native function in place and dashboard/src/test/cssEscape.test.ts observes jsdom's implementation of the same contract.",
   "supersedes": [],
   "title": "Jsdom CSS.escape stand-in follows CSSOM identifier serialization",
   "writer": {
-    "at": "2026-11-26T00:38:22+01:00",
+    "at": "2026-11-30T14:39:00+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261125-DEP-L6",
-    "model": "gemini-4-neon-high",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L18",
+    "model": "opencode-go:deepseek-v4.1-flash",
     "role": "curator",
-    "seat": "b9fcdfbf-a6f2-4121-9f3e-fd22cce4c0be",
-    "task": "261125-DEP"
+    "seat": "685f60ff-2cb3-4185-a7a5-d8fcf777122a",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
   }
 }

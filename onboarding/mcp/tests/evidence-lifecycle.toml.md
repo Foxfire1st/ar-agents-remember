@@ -439,7 +439,7 @@ Current source: The catalog declares nine fixture artifacts under mcp/tests/fixt
 
 Current source: The Node package-lock fixture declares internal-hand-authored authority, independent-boundary fidelity, permanent lifetime, its replacement contract and exact consumer scope. Declaration is not invocation.
 
-- The Node lockfile artifact declares the two reviewer-worklist modules as consumers. Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml blob b9e272ef623574e517181e36b3dc949a3ac78e19 (available); recorded commits memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
+- The Node lockfile artifact declares the two reviewer-worklist modules as consumers. Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml; recorded commits memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
 
 Block-wide ranges become stale on any edit inside their block.
 
@@ -459,7 +459,7 @@ Current source: The Node package-lock fixture declares internal-hand-authored au
 
 - All nine retained Doc14 fixture artifact rows declare test_mik_r53_judgment_rows.py and test_mik_r53_report_only_rules.py as exact consumers; these catalog declarations do not establish invocation or acceptance.
 
-- The conversion-toolchain module is declared on the curator-coherence and read-scope artifact rows. Generation support currently declares test_knowledge_read_boundaries.py and test_knowledge_read_paths.py. Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml blob b9e272ef623574e517181e36b3dc949a3ac78e19 (available); mcp/tests/evidence-lifecycle.toml blob 0b04e782b9627695554aeeebd05967506794d78d (available); mcp/tests/evidence-lifecycle.toml blob 75c3628ea7fdf965c61cf6348418abf4e6e1143a (available); recorded commits memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
+- The conversion-toolchain module is declared on the curator-coherence and read-scope artifact rows. Generation support currently declares test_knowledge_read_boundaries.py and test_knowledge_read_paths.py. Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml; mcp/tests/evidence-lifecycle.toml; mcp/tests/evidence-lifecycle.toml; recorded commits memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
 
 Block-wide ranges become stale on any edit inside their block.
 
@@ -467,7 +467,7 @@ The current targets are the exact curator-coherence, generation and read-scope a
 
 Current source: The lifecycle catalog declares test_knowledge_conversion_toolchain.py on the curator_coherence_test_support.py and read_scope_test_support.py consumer lists. generation_test_support.py declares test_knowledge_read_boundaries.py and test_knowledge_read_paths.py among its consumers. These are declarations, not invocation or acceptance.
 
-- The current catalog declares the module on exact artifact consumer lists; these declarations establish no invocation. Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml blob b9e272ef623574e517181e36b3dc949a3ac78e19 (available); mcp/tests/evidence-lifecycle.toml blob 75c3628ea7fdf965c61cf6348418abf4e6e1143a (available); mcp/tests/evidence-lifecycle.toml blob 0b04e782b9627695554aeeebd05967506794d78d (available); recorded commits memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
+- The current catalog declares the module on exact artifact consumer lists; these declarations establish no invocation. Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml; mcp/tests/evidence-lifecycle.toml; mcp/tests/evidence-lifecycle.toml; recorded commits memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
 
 Current source: The current lifecycle catalog declares test_knowledge_proofs.py as an exact consumer of mcp/tests/_user_settings_guard.py, mcp/tests/anchor_fixture_models.py, mcp/tests/fixtures/repository_profiles/node/package-lock.json, mcp/tests/knowledge_index_test_support.py, mcp/tests/knowledge_rows_test_support.py, mcp/tests/knowledge_writer_test_support.py, mcp/tests/writer_worklist_test_support.py. These are source declarations, not invocation, code delivery or acceptance evidence.
 
@@ -475,7 +475,7 @@ Current source: The current lifecycle catalog declares test_knowledge_proofs.py 
 
 Current source: The Node package-lock fixture declares internal-hand-authored authority, independent-boundary fidelity, permanent lifetime, its replacement contract and exact consumer scope. Declaration is not invocation.
 
-- The current catalog declares the module on exact artifact consumer lists; membership establishes no execution. Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml blob b9e272ef623574e517181e36b3dc949a3ac78e19 (available); recorded commits memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
+- The current catalog declares the module on exact artifact consumer lists; membership establishes no execution. Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml; recorded commits memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
 
 Block-wide ranges become stale on any edit inside their block.
 
@@ -485,7 +485,7 @@ Current source: The current lifecycle catalog declares test_knowledge_worklist_l
 
 Current source: The Node package-lock fixture declares internal-hand-authored authority, independent-boundary fidelity, permanent lifetime, its replacement contract and exact consumer scope. Declaration is not invocation.
 
-- Re-reading that code tree and frozen A2 (0f88e54b) finds two: _user_settings_guard.py and the Node package-lock fixture. The merged A3 catalog retains those same two lists. The one-list count was incorrect; these memberships are declarations, not execution evidence. Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml blob b9e272ef623574e517181e36b3dc949a3ac78e19 (available); recorded commits memory adc69d4cd69a8dd86f41cdd876509425ae9939b8, code d59c3493ec682c2ab58fd9d1ed127d08038e90c4, memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
+- Re-reading that code tree and frozen A2 (0f88e54b) finds two: _user_settings_guard.py and the Node package-lock fixture. The merged A3 catalog retains those same two lists. The one-list count was incorrect; these memberships are declarations, not execution evidence. Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml; recorded commits memory adc69d4cd69a8dd86f41cdd876509425ae9939b8, code d59c3493ec682c2ab58fd9d1ed127d08038e90c4, memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
 
 Block-wide ranges become stale on any edit inside their block.
 
@@ -495,7 +495,7 @@ Current source: The current lifecycle catalog declares test_knowledge_currentnes
 
 Current source: The Node package-lock fixture declares internal-hand-authored authority, independent-boundary fidelity, permanent lifetime, its replacement contract and exact consumer scope. Declaration is not invocation.
 
-- The Node lockfile artifact declares mcp/tests/test_knowledge_paging.py as a consumer. Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml blob b9e272ef623574e517181e36b3dc949a3ac78e19 (available); recorded commits memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
+- The Node lockfile artifact declares mcp/tests/test_knowledge_paging.py as a consumer. Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml; recorded commits memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
 
 Block-wide ranges become stale on any edit inside their block.
 
@@ -505,7 +505,7 @@ Current source: The current mcp/tests/evidence-lifecycle.toml declares schema_ve
 
 Current source: The current mcp/tests/evidence-lifecycle.toml declares schema_version = "ar-test-evidence-lifecycle/v3", 18 contract records and 124 artifact records. These are source declarations, not test execution, code delivery or acceptance evidence.
 
-- The current catalog declares the module on exact artifact consumer lists; membership establishes no execution. Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml blob b9e272ef623574e517181e36b3dc949a3ac78e19 (available); mcp/tests/evidence-lifecycle.toml blob 75c3628ea7fdf965c61cf6348418abf4e6e1143a (available); recorded commits memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
+- The current catalog declares the module on exact artifact consumer lists; membership establishes no execution. Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml; mcp/tests/evidence-lifecycle.toml; recorded commits memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
 
 Current source: The current lifecycle catalog declares test_planned_knowledge_effects.py as an exact consumer of mcp/tests/_user_settings_guard.py, mcp/tests/fixtures/repository_profiles/node/package-lock.json, mcp/tests/reconsideration_test_support.py. These are source declarations, not invocation, code delivery or acceptance evidence.
 
@@ -513,7 +513,7 @@ Current source: The current lifecycle catalog declares test_planned_knowledge_ef
 
 Current source: The Node package-lock fixture declares internal-hand-authored authority, independent-boundary fidelity, permanent lifetime, its replacement contract and exact consumer scope. Declaration is not invocation.
 
-- The Node lockfile artifact declares mcp/tests/test_knowledge_leaf_read.py as a consumer. Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml blob b9e272ef623574e517181e36b3dc949a3ac78e19 (available); recorded commits memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
+- The Node lockfile artifact declares mcp/tests/test_knowledge_leaf_read.py as a consumer. Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml; recorded commits memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
 
 Block-wide ranges become stale on any edit inside their block.
 
@@ -525,7 +525,7 @@ Current source: The current mcp/tests/evidence-lifecycle.toml declares schema_ve
 
 Current source: The Node package-lock fixture declares internal-hand-authored authority, independent-boundary fidelity, permanent lifetime, its replacement contract and exact consumer scope. Declaration is not invocation.
 
-- The Node lockfile artifact declares mcp/tests/test_unexplained_change_disposition.py as a consumer. Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml blob b9e272ef623574e517181e36b3dc949a3ac78e19 (available); recorded commits memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
+- The Node lockfile artifact declares mcp/tests/test_unexplained_change_disposition.py as a consumer. Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml; recorded commits memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
 
 Block-wide ranges become stale on any edit inside their block.
 
@@ -537,7 +537,7 @@ Current source: The Node package-lock fixture declares internal-hand-authored au
 
 - The current catalog declares mcp/tests/test_knowledge_route_chain.py on ten exact artifact consumer lists.
 
-- The current catalog declares the module on exact artifact consumer lists; membership establishes no execution. Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml blob b9e272ef623574e517181e36b3dc949a3ac78e19 (available); mcp/tests/evidence-lifecycle.toml blob 75c3628ea7fdf965c61cf6348418abf4e6e1143a (available); recorded commits memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
+- The current catalog declares the module on exact artifact consumer lists; membership establishes no execution. Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml; mcp/tests/evidence-lifecycle.toml; recorded commits memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
 
 Current source: The current lifecycle catalog declares test_reconsideration_surfacing.py as an exact consumer of mcp/tests/_user_settings_guard.py, mcp/tests/fixtures/repository_profiles/node/package-lock.json, mcp/tests/reconsideration_test_support.py. These are source declarations, not invocation, code delivery or acceptance evidence.
 
@@ -573,7 +573,7 @@ Current source: The current mcp/tests/evidence-lifecycle.toml declares schema_ve
 
 Current source: The current mcp/tests/evidence-lifecycle.toml declares schema_version = "ar-test-evidence-lifecycle/v3", 18 contract records and 124 artifact records. These are source declarations, not test execution, code delivery or acceptance evidence.
 
-- The Node lockfile artifact declares test_worktree_own_environment.py as a consumer; this is dependency accounting, not evidence execution. Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml blob b9e272ef623574e517181e36b3dc949a3ac78e19 (available); recorded commits memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
+- The Node lockfile artifact declares test_worktree_own_environment.py as a consumer; this is dependency accounting, not evidence execution. Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml; recorded commits memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
 
 Block-wide ranges become stale on any edit inside their block.
 
@@ -607,7 +607,7 @@ The current catalog declares three exact consumers for `review_curator_fixture_s
 
 Current source: The current mcp/tests/evidence-lifecycle.toml declares schema_version = "ar-test-evidence-lifecycle/v3", 18 contract records and 124 artifact records. These are source declarations, not test execution, code delivery or acceptance evidence.
 
-- The held consumers of `mcp/tests/curator_coherence_test_support.py` include `mcp/tests/test_tool_answer_rows_l111.py`. The existing artifact identity and metadata remain declared; this is not a new addition or execution account. Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml blob b9e272ef623574e517181e36b3dc949a3ac78e19 (available); mcp/tests/evidence-lifecycle.toml blob 0b04e782b9627695554aeeebd05967506794d78d (available); recorded commits memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
+- The held consumers of `mcp/tests/curator_coherence_test_support.py` include `mcp/tests/test_tool_answer_rows_l111.py`. The existing artifact identity and metadata remain declared; this is not a new addition or execution account. Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml; mcp/tests/evidence-lifecycle.toml; recorded commits memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
 
 Current source: The catalog declares test_tool_answer_rows_l111.py among the exact consumers of mcp/tests/curator_coherence_test_support.py. These are current membership declarations, not a new addition, invocation or acceptance account.
 
@@ -623,13 +623,13 @@ Current source: The catalog declares test_landing_state_refusals.py, test_tool_a
 
 - The held consumers of `mcp/tests/read_scope_test_support.py` include `mcp/tests/test_landing_state_refusals.py`, `mcp/tests/test_tool_answer_rows_l111.py`. The existing artifact identity and metadata remain declared; this is not a new addition or execution account.
 
-- Existing Node package-lock artifact includes test_task_document_order.py as an exact consumer; no new artifact/contract or executed invocation is inferred. Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml blob b9e272ef623574e517181e36b3dc949a3ac78e19 (available); recorded commits memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
+- Existing Node package-lock artifact includes test_task_document_order.py as an exact consumer; no new artifact/contract or executed invocation is inferred. Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml; recorded commits memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
 
 Block-wide ranges become stale on any edit inside their block.
 
 Current source: The existing Node package-lock artifact declares test_task_document_order.py as an exact consumer; membership is not execution.
 
-- The existing canonical user-settings guard artifact declares test_task_document_order.py as an exact consumer; membership alone is not test execution. Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml blob b9e272ef623574e517181e36b3dc949a3ac78e19 (available); recorded commits memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
+- The existing canonical user-settings guard artifact declares test_task_document_order.py as an exact consumer; membership alone is not test execution. Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml; recorded commits memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
 
 Block-wide ranges become stale on any edit inside their block.
 
@@ -637,7 +637,7 @@ Current source: The canonical _user_settings_guard.py artifact declares test_tas
 
 - The reopened-workspace module is declared as a consumer on the existing settings guard, Node lockfile and Paseo-runtime support artifacts; membership does not prove execution.
 
-- The deletion-cancellation module joins the existing settings-guard and Node-lockfile consumer lists without new artifact or replacement contracts. Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml blob b9e272ef623574e517181e36b3dc949a3ac78e19 (available); recorded commits memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
+- The deletion-cancellation module joins the existing settings-guard and Node-lockfile consumer lists without new artifact or replacement contracts. Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml; recorded commits memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
 
 Block-wide ranges become stale on any edit inside their block.
 
@@ -655,11 +655,11 @@ Current source: The current exact consumer populations are eight for test_compar
 
 - The current catalog declares three exact consumers for `review_curator_fixture_support.py` and eight for `reviewer_leaf_view_support.py`. The latter includes `test_review_validation_reuse.py`.
 
-- The settings-guard artifact declares test_route_review_clean_sync_door.py as an exact consumer. Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml blob b9e272ef623574e517181e36b3dc949a3ac78e19 (available); recorded commits memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
+- The settings-guard artifact declares test_route_review_clean_sync_door.py as an exact consumer. Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml; recorded commits memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
 
 Current source: The settings-guard artifact declares test_route_review_clean_sync_door.py as an exact consumer. This declaration establishes no invocation.
 
-- The current Node package-lock artifact declares that module as an exact consumer; this is source reachability, not an Owner closure plan or execution evidence. Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml blob b9e272ef623574e517181e36b3dc949a3ac78e19 (available); recorded commits memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
+- The current Node package-lock artifact declares that module as an exact consumer; this is source reachability, not an Owner closure plan or execution evidence. Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml; recorded commits memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
 
 Block-wide ranges become stale on any edit inside their block.
 
@@ -667,7 +667,7 @@ Current source: The Node package-lock artifact declares test_route_review_clean_
 
 - The catalog includes the permanent local-composition tool_answer_l111_test_support artifact and tool-answer-l111-shaped-rows replacement contract. These declarations establish ownership/reachability, not observed execution or a fresh acceptance census.
 
-- The Node lockfile artifact declares test_worktree_own_environment.py as a consumer; this is dependency accounting, not evidence execution. Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml blob b9e272ef623574e517181e36b3dc949a3ac78e19 (available); recorded commits memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
+- The Node lockfile artifact declares test_worktree_own_environment.py as a consumer; this is dependency accounting, not evidence execution. Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml; recorded commits memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
 
 Block-wide ranges become stale on any edit inside their block.
 
@@ -675,21 +675,21 @@ Current source: The Node lockfile artifact declares test_worktree_own_environmen
 
 - The read_scope_test_support artifact registers test_comparison_changeset as an exact consumer of knowledge-read-scope-cases.
 
-- The review-evidence suites are declared consumers of the shared settings guard and the portable Node lockfile, and of no review-read artifact. Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml blob b9e272ef623574e517181e36b3dc949a3ac78e19 (available); recorded commits memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
+- The review-evidence suites are declared consumers of the shared settings guard and the portable Node lockfile, and of no review-read artifact. Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml; recorded commits memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
 
 Block-wide ranges become stale on any edit inside their block.
 
 Current source: The five test_review_evidence_ modules — bounded_collections, eof, intended, packet and residuals — are declared as exact consumers of _user_settings_guard.py and the portable Node package-lock fixture, and of no other artifact. Catalog membership is not execution.
 
-- The settings guard row retains its metadata and gains the developer-message consumer. Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml blob b9e272ef623574e517181e36b3dc949a3ac78e19 (available); recorded commits memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
+- The settings guard row retains its metadata and gains the developer-message consumer. Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml; recorded commits memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
 
 Current source: The settings-guard artifact declares test_developer_messages.py as an exact consumer.
 
-- Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml blob b9e272ef623574e517181e36b3dc949a3ac78e19 (available); recorded commits memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
+- Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml; recorded commits memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
 
 Current source: The portable Node package-lock artifact declares test_developer_messages.py as an exact consumer and has independent-boundary fidelity.
 
-- Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml blob b9e272ef623574e517181e36b3dc949a3ac78e19 (available); recorded commits memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
+- Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml; recorded commits memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
 
 Current source: The current parsed catalog declares 18 contracts and 124 artifacts. These are source declarations, not execution or acceptance evidence.
 
@@ -697,11 +697,11 @@ Current source: The current parsed catalog declares 18 contracts and 124 artifac
 
 Current source: The current lifecycle catalog declares test_curator_instruction_wording.py as an exact consumer of mcp/tests/_user_settings_guard.py, mcp/tests/curator_coherence_test_support.py, mcp/tests/fixtures/repository_profiles/node/package-lock.json, mcp/tests/knowledge_conversion_test_support.py, mcp/tests/lifecycle_enclosure_test_support.py, mcp/tests/paseo_launch_test_support.py, mcp/tests/paseo_role_tools_test_support.py, mcp/tests/paseo_runtime_test_support.py, mcp/tests/role_first_message_support.py and mcp/tests/writer_worklist_test_support.py. These are source declarations, not invocation, code delivery or acceptance evidence.
 
-- Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml blob b9e272ef623574e517181e36b3dc949a3ac78e19 (available); recorded commits memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
+- Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml; recorded commits memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
 
 Current source: The catalog declares 18 contracts and 124 artifacts, including extracted support owners; declarations and replacement nodes are not invocation evidence.
 
-- The current settings-guard and Node-lockfile artifact rows both declare test_task_document_order.py as a consumer. Contract/artifact identity and non-consumer metadata are distinct from membership; these declarations establish neither execution nor acceptance. Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml blob b9e272ef623574e517181e36b3dc949a3ac78e19 (available); recorded commits memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
+- The current settings-guard and Node-lockfile artifact rows both declare test_task_document_order.py as a consumer. Contract/artifact identity and non-consumer metadata are distinct from membership; these declarations establish neither execution nor acceptance. Recorded citation-source custody: mcp/tests/evidence-lifecycle.toml; recorded commits memory 3f3312878029055ef6bda7c2b1c118915f3a7aa5.
 
 Block-wide ranges become stale on any edit inside their block.
 

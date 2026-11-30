@@ -46,7 +46,7 @@ former path is probed with. `ALLOWED_IDENTIFIERS` admits `importDescriptorCache`
 The fixed allowance includes exactly two incidental matches in judge-claude-usage-real.json. The declared reason distinguishes the retained encoded carrier from its decoded accounting projection; this is source-owned allowance data, not a new decode, recording or execution result. These are source assertions/support behavior, not a fresh invocation, host result or AR acceptance.
 
 ## Evidence
-- The tracked tree names the previous host nowhere outside the allow-list, and the former block loads as absent. [Past-epoch source caption, detached from live reference 1. Recorded citation custody: mcp/tests/test_previous_host_removed.py blob 745a442a0f4ceddd82ffb810e6b077504eb9a55b (available); historical event commit not identified. No historical event or intent inferred.]
+- The tracked tree names the previous host nowhere outside the allow-list, and the former block loads as absent. [Past-epoch source caption, detached from live reference 1. Recorded citation custody: mcp/tests/test_previous_host_removed.py; historical event commit not identified. No historical event or intent inferred.]
 
 Current source: The test source asserts that tracked paths/content name the previous host only under its counted allow-list and that a settings file carrying the former block loads as if absent. Those are declared regression assertions, not a fresh tracked-tree scan or runtime result.
 

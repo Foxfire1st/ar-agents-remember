@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "9be0627d0d308558ad57dd5a3ed88da8e014ff41",
-    "commit": "36aaf9900518e572e63d47a42cb2e659dba4d9e8",
+    "codeTree": "7b1411e3554d88cf01309479fe008b0974070d9b",
+    "commit": "1b445c410be12ae3bb83d2d1d39e693b4c88102e",
     "role": "curator",
-    "statement": "Re-confirmed CONTRIBUTING.md at candidate 9be0627d on base 36aaf990 (DEP-R20@v1): its statement that mcp/certification-profile-v1.json names four certification gates in a fixed order still holds after the L13 landing and the L21 dependency refresh — the gate list is unchanged and only the profileDigest and lockDigest values moved (122e0898/d3bb3bf4) — and every recorded link resolves at the new tree.",
-    "task": "261125-DEP-L21",
+    "statement": "Re-confirmed CONTRIBUTING.md at the L18 re-synced pair (code 7b1411e3 on base 1b445c41): its worktree, closeout and checking instructions stand, its certification section still names the Dagger engine and the host-declaration example, and the regenerated profile digests change no wording the page carries; every recorded link resolves at this candidate.",
+    "task": "261125-DEP-L18",
     "uncommitted": true
   },
   "document": "CONTRIBUTING.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 45,
+  "revision": 46,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -76,7 +76,7 @@
       "path": ".dagger/src/agents_remember_quality/main.py"
     },
     {
-      "blob": "06bd44820ef13fcc3fb06126ea50aeae3836e7fd",
+      "blob": "b47b1b1d1e594f4e4a965079cf3c7d56229b80a6",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -116,7 +116,7 @@
       "path": "scripts/test-under-load.sh"
     },
     {
-      "blob": "be454599436321d05a9331eed25a6d7046dce399",
+      "blob": "cd8ea7c586c2171c5001232acbb298c2ad792ecc",
       "kind": "file",
       "path": "dashboard/package.json"
     },
@@ -212,14 +212,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-30T17:12:05+01:00",
+    "at": "2026-11-30T17:28:00+01:00",
     "by": "agent",
     "effort": "unknown",
     "harness": "hermes",
-    "leaf": "261125-DEP-L21",
+    "leaf": "261125-DEP-L18",
     "model": "opencode-go:deepseek-v4.1-flash",
     "role": "curator",
-    "seat": "a6354070-d6d6-406c-abed-1343ff01365a",
+    "seat": "685f60ff-2cb3-4185-a7a5-d8fcf777122a",
     "task": "261125-DEP",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"

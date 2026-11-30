@@ -1,0 +1,1058 @@
+{
+  "closed": true,
+  "leaf": "261125-DEP-L18",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-11-30T19:35:07+01:00",
+      "by": "agent",
+      "effort": "unknown",
+      "harness": "hermes",
+      "leaf": "261125-DEP-L18",
+      "model": "opencode-go:deepseek-v4.1-flash",
+      "role": "curator",
+      "seat": "685f60ff-2cb3-4185-a7a5-d8fcf777122a",
+      "task": "261125-DEP",
+      "unknown": {
+        "effort": "the launch receipt does not hold the effort"
+      }
+    },
+    "reviewer": {
+      "at": "2026-11-30T19:35:07+01:00",
+      "by": "agent",
+      "effort": "unknown",
+      "harness": "hermes",
+      "leaf": "261125-DEP-L18",
+      "model": "opencode-go:deepseek-v4.1-flash",
+      "role": "reviewer",
+      "seat": "6920add4-5122-4c15-aa18-d3373b69d026",
+      "task": "261125-DEP",
+      "unknown": {
+        "effort": "the launch receipt does not hold the effort"
+      }
+    },
+    "round": 1,
+    "tree": "12477ccfcce590d4cdbe8f104780f45d55389af6",
+    "verdictRef": "notes/reports/reviewer/6920add4-5122-4c15-aa18-d3373b69d026/261125-DEP-L18-memory-verdict-r1.md"
+  },
+  "rows": [
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b47b1b1d1e594f4e4a965079cf3c7d56229b80a6",
+            "content": "sha256:efb15bc09fe9f6d269de5d8c6504fc4c6f5163d13361a9d7afe4895e3ee07ca1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "06bd44820ef13fcc3fb06126ea50aeae3836e7fd",
+            "content": "sha256:c2058221e8d05c58d46048599a061cb97b4591aa1b11fad967485c78b4d42e04",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-8ZDDHS"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-0EW5WH",
+      "items": [
+        "sha256:c7b0e6ce0c442bec0712553683931249df22aebfe9582403280d234d8725dc35"
+      ],
+      "reason": "Re-recorded after the L21 re-sync re-anchored this entry at the re-synced code tree; the rule's meaning and the entry's kind are unchanged.",
+      "revision": 2,
+      "subject": "INV-Y2SXDZ"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-1J2NFB",
+      "items": [
+        "sha256:e62433c393c9a97221997a9023913cfafacf615a91287b12e7a16fa4025fc4ce"
+      ],
+      "reason": "The changes are serialized-style expectations in the same cases; the card's frame-continuity and width description remains accurate.",
+      "sources": [
+        {
+          "blob": "3811471a3389c5d34ea3dc148f8ea817195c0c02",
+          "path": "dashboard/src/cockpit/reviewChatColumn.test.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/cockpit/reviewChatColumn.test.tsx"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-8P06Y0",
+          "revision": 2
+        },
+        {
+          "id": "INV-GY49SV",
+          "revision": 4
+        },
+        {
+          "id": "INV-MN80QW",
+          "revision": 2
+        },
+        {
+          "id": "INV-VMREN3",
+          "revision": 2
+        },
+        {
+          "id": "INV-Y7WR54",
+          "revision": 2
+        },
+        {
+          "id": "INV-YFAHQM",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-24SVRD",
+      "items": [
+        "sha256:8cb125dfd4cf4bbcd368f340ac41691c7b76ae2e3c69d43ba02247e1e6290b4d"
+      ],
+      "reason": "Examined all six members; only INV-VMREN3 has a moved proof anchor and its retained-frame meaning is unchanged, so the joint guarantee stands.",
+      "revision": 4,
+      "subject": "FAM-0W20JV"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "3811471a3389c5d34ea3dc148f8ea817195c0c02",
+            "content": "sha256:7a80fbac5b58e8c9b3c6846d21002e8a45a1e92dfd87abf7fd39a4ddd4579cc0",
+            "locator": {
+              "kind": "symbol",
+              "name": "the review page keeps the one chat frame (rule 12, evidence 14) > walks Operations → task document → review → open column → Back on the same frame, loaded once"
+            },
+            "path": "dashboard/src/cockpit/reviewChatColumn.test.tsx"
+          },
+          "before": {
+            "blob": "8f4998204a34b80f70297edf507fb5b12d9aaada",
+            "content": "sha256:008f13fe6b1f4d04dd6e475474013af4cc48b080d6bf68b0af9118e7f642e19c",
+            "locator": {
+              "kind": "symbol",
+              "name": "the review page keeps the one chat frame (rule 12, evidence 14) > walks Operations → task document → review → open column → Back on the same frame, loaded once"
+            },
+            "path": "dashboard/src/cockpit/reviewChatColumn.test.tsx"
+          },
+          "id": "PRF-HTR2KV"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-48NMBR",
+      "items": [
+        "sha256:08b8c4cb1532bdabc93b96a45fb16918b40e6826cd6df605d5be3e0d70e570b8"
+      ],
+      "reason": "The review-column page-walk proof anchor moved with the expectation edits; the one-frame continuity behavior it demonstrates is unchanged.",
+      "revision": 2,
+      "subject": "INV-VMREN3"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-698JCW",
+      "items": [
+        "sha256:11cd17561d3113a94133e58c2d49e5114ee96b31943f3ca0a890723fdaa628d3"
+      ],
+      "reason": "The panels route describes panel composition; the jsdom dependency and test bootstrap do not alter it.",
+      "sources": [
+        {
+          "blob": "9f54b158001c5cd593317c5f7ef28abbf477af3c",
+          "path": "dashboard/src/panels/detail-panel/taskEntryPage.test.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "57beb379563436d5f4e8097507c912b3da6e7723",
+            "content": "sha256:644c8e53db867fd69359c466c02ee22eb216312a0a5e4516ce85c7a68d199c01",
+            "locator": {
+              "kind": "symbol",
+              "name": "worktree_sync_tool"
+            },
+            "path": "mcp/src/agents_remember/application/worktree_tools.py"
+          },
+          "before": {
+            "blob": "68d93ce2c9d614ee8de561c18def9f4a61b797b2",
+            "content": "sha256:dbb1647026df85a91309b56ca3e076a14929ef298647d97757fc004d9b0ffae8",
+            "locator": {
+              "kind": "symbol",
+              "name": "worktree_sync_tool"
+            },
+            "path": "mcp/src/agents_remember/application/worktree_tools.py"
+          },
+          "id": "RLZ-N0H3XM"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-69ZFZ9",
+      "items": [
+        "sha256:21ebbdb76e072c37f1feaa27bf2b80d18a17a606f2ecf2651eacef5ad4474725"
+      ],
+      "reason": "Re-recorded after the sync re-anchored realize RLZ-N0H3XM at the synced code tree; worktree_sync_tool still forwards the requested sync source to the worktree manager as sync_source, so the rule's meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-STH8F0"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7VGMWY",
+          "revision": 2
+        },
+        {
+          "id": "INV-XG226D",
+          "revision": 2
+        },
+        {
+          "id": "INV-XWNDYE",
+          "revision": 1
+        },
+        {
+          "id": "INV-Y2SXDZ",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-6EZMG6",
+      "items": [
+        "sha256:a49254079e560ebd680fcf353c703a8e389cc74f14f486cdd8dd45adbd994fcf"
+      ],
+      "reason": "Examined all four members; only INV-Y2SXDZ has a moved whole-file realization and its Python minor verification is unchanged, so the joint runtime guarantee stands.",
+      "revision": 3,
+      "subject": "FAM-Z69A94"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "3811471a3389c5d34ea3dc148f8ea817195c0c02",
+            "content": "sha256:7a80fbac5b58e8c9b3c6846d21002e8a45a1e92dfd87abf7fd39a4ddd4579cc0",
+            "locator": {
+              "kind": "symbol",
+              "name": "walks Operations → task document → review → open column → Back on the same frame, loaded once"
+            },
+            "path": "dashboard/src/cockpit/reviewChatColumn.test.tsx"
+          },
+          "before": {
+            "blob": "8f4998204a34b80f70297edf507fb5b12d9aaada",
+            "content": "sha256:008f13fe6b1f4d04dd6e475474013af4cc48b080d6bf68b0af9118e7f642e19c",
+            "locator": {
+              "kind": "symbol",
+              "name": "walks Operations → task document → review → open column → Back on the same frame, loaded once"
+            },
+            "path": "dashboard/src/cockpit/reviewChatColumn.test.tsx"
+          },
+          "id": "PRF-4PNB3K"
+        },
+        {
+          "after": {
+            "blob": "3811471a3389c5d34ea3dc148f8ea817195c0c02",
+            "content": "sha256:bfd35b9e9ead200ae23dce36a47a055e5524b5eedd350e01d7ab638b2aa15da8",
+            "locator": {
+              "kind": "symbol",
+              "name": "never makes the narrow page scroll sideways"
+            },
+            "path": "dashboard/src/cockpit/reviewChatColumn.test.tsx"
+          },
+          "before": {
+            "blob": "8f4998204a34b80f70297edf507fb5b12d9aaada",
+            "content": "sha256:afa2c6f6d1b9591fdda306d9da01550481905d54470ace4ccaea269a9de63ca4",
+            "locator": {
+              "kind": "symbol",
+              "name": "never makes the narrow page scroll sideways"
+            },
+            "path": "dashboard/src/cockpit/reviewChatColumn.test.tsx"
+          },
+          "id": "PRF-BHVDYV"
+        },
+        {
+          "after": {
+            "blob": "3811471a3389c5d34ea3dc148f8ea817195c0c02",
+            "content": "sha256:5ebcb718a7fba4a87300814552b0d939069a7c971ac0ef84ee349f1e11e8d045",
+            "locator": {
+              "kind": "symbol",
+              "name": "lies over the reading column below 1440 px as the same element, at its width class"
+            },
+            "path": "dashboard/src/cockpit/reviewChatColumn.test.tsx"
+          },
+          "before": {
+            "blob": "8f4998204a34b80f70297edf507fb5b12d9aaada",
+            "content": "sha256:ba6443b61220f566d40df83093cfb8df289aac8b8ba2dc98dd895237cfc781c9",
+            "locator": {
+              "kind": "symbol",
+              "name": "lies over the reading column below 1440 px as the same element, at its width class"
+            },
+            "path": "dashboard/src/cockpit/reviewChatColumn.test.tsx"
+          },
+          "id": "PRF-SJT56V"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-78EQEC",
+      "items": [
+        "sha256:2cdcc2d15b93ee5d88985cc3cbfc9120b92412ee3c769e83f24798ab03f1e444"
+      ],
+      "reason": "Three proof anchors in the review-column width cases moved with the same serialized-style expectations; the per-class width contract is unchanged.",
+      "revision": 1,
+      "subject": "INV-ZTZSDN"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-8RZ64P",
+      "items": [
+        "sha256:17185615c4869be0bc4ba0ef6e1a23af82a65b8758426f53e16013aa89bc9fed"
+      ],
+      "reason": "Re-confirmed CONTRIBUTING.md at the L18 re-synced pair (code 7b1411e3 on base 1b445c41) after the profile regeneration; the statement and every link were renewed at that candidate.",
+      "revision": 46,
+      "subject": "DPD-78737N"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-ACGH87",
+      "items": [
+        "sha256:5c22776225d42499b09968446777b70928bed30634abb009cdbaa206b87e310e",
+        "sha256:af1cc78e24df9eca72bc193c72d95d6efcc8aef2e3aa2e92bd2dea6616a89f38"
+      ],
+      "reason": "The accessible-name matcher now tolerates jsdom's inline-text concatenation; the card's addressless-row boundary description remains accurate.",
+      "sources": [
+        {
+          "blob": "9f54b158001c5cd593317c5f7ef28abbf477af3c",
+          "path": "dashboard/src/panels/detail-panel/taskEntryPage.test.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/detail-panel/taskEntryPage.test.tsx"
+    },
+    {
+      "considered": [],
+      "disposition": "no_family",
+      "id": "ROW-BFY96N",
+      "items": [
+        "sha256:1ad2788dc91c126ee15015e9f46ecfcd2a0e9de1b099da8b4dc3612c5314637e"
+      ],
+      "reason": "The object-URL stub invariant is bootstrap-local and no existing family's joint guarantee covers it.",
+      "revision": 1,
+      "subject": "membership:INV-Q3KBXN"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-BQW2EN",
+      "items": [
+        "sha256:2273b0c0f1672771f68c2e0c043887fe74a1b8a6ca7a2180de0798c2c5d026f6"
+      ],
+      "reason": "The re-sync regenerated the profile over L21 (profileDigest 6d12fb72, lockDigest 85d6cfcd); the card records the digest protocol rather than the values, and its reference anchors were re-derived to the new blob, so its declarations remain accurate.",
+      "sources": [
+        {
+          "blob": "b47b1b1d1e594f4e4a965079cf3c7d56229b80a6",
+          "path": "mcp/certification-profile-v1.json"
+        }
+      ],
+      "subject": "onboarding:mcp/certification-profile-v1.json"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-D5Y4MM",
+      "items": [
+        "sha256:057a15653fb777cb4beed3072cdc8cdd5f3f6cf99b2f93cb3ecf65af3d4b1670"
+      ],
+      "reason": "The only change is the serialized-style expectation minmax(0px, 1fr); the card's assertion inventory remains accurate.",
+      "sources": [
+        {
+          "blob": "ec971e7d7068bac45a5648b4b1d0c29157a1d9b1",
+          "path": "dashboard/src/cockpit/Cockpit.narrow.test.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/cockpit/Cockpit.narrow.test.tsx"
+    },
+    {
+      "covers": [],
+      "disposition": "no_impact",
+      "id": "ROW-EDDPSP",
+      "items": [],
+      "reason": "The Storage restore still holds on Node 26.13.1 (L28 probe: localStorage and sessionStorage readable and writable, 1/1); the new object-URL stub is a separate bootstrap fact and leaves this rule's meaning unchanged.",
+      "revision": 1,
+      "subject": "INV-1R7N0A"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-F1N15H",
+      "items": [
+        "sha256:5c22776225d42499b09968446777b70928bed30634abb009cdbaa206b87e310e"
+      ],
+      "reason": "The hunk widens an accessible-name matcher to tolerate jsdom 31's inline-text concatenation; the row, disabled state and no-navigation assertions it guards are unchanged, so no invariant changes.",
+      "subject": "hunk:sha256:5c22776225d42499b09968446777b70928bed30634abb009cdbaa206b87e310e"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b47b1b1d1e594f4e4a965079cf3c7d56229b80a6",
+            "content": "sha256:efb15bc09fe9f6d269de5d8c6504fc4c6f5163d13361a9d7afe4895e3ee07ca1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "06bd44820ef13fcc3fb06126ea50aeae3836e7fd",
+            "content": "sha256:c2058221e8d05c58d46048599a061cb97b4591aa1b11fad967485c78b4d42e04",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-VY12CQ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-FG091D",
+      "items": [
+        "sha256:b692a2e3465bf346a206b498d6f3f9aeddb8afc6c96179ccf0b30a244b11e68f"
+      ],
+      "reason": "Re-recorded after the L21 re-sync re-anchored this entry at the re-synced code tree; the rule's meaning and the entry's kind are unchanged.",
+      "revision": 1,
+      "subject": "INV-8B9XTK"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-H1GJJC",
+      "items": [
+        "sha256:545dae357f44e59e557b1f3c5df67121e0aee42f885d4c841ba4e0285194673f"
+      ],
+      "reason": "The review route describes the review page; the serialized-style test expectations and test bootstrap leave it unchanged.",
+      "sources": [
+        {
+          "blob": "583740f0dd312b342f41927384a27defe9aafe68",
+          "path": "dashboard/src/panels/review/reading/ReviewPage.topLine.test.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/review/overview"
+    },
+    {
+      "disposition": "deferred",
+      "id": "ROW-JDS9V3",
+      "items": [
+        "sha256:502df3055761560f788da403c79f6e466357e661760d0da1b577bffb27756758"
+      ],
+      "reason": "The page's Node floor is recorded as a deferral: Node 22.13+ and 24+ no longer meet jsdom 31.0.1's engine range, and the page update is outside this leaf's scope.",
+      "revision": 23,
+      "subject": "DPD-MQCJK4"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "cd8ea7c586c2171c5001232acbb298c2ad792ecc",
+            "content": "sha256:5796ff0bc2aa97fb2d53fd5249cad8096c6826c5a9a9822643e36527e1233f7b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/package.json"
+          },
+          "before": {
+            "blob": "be454599436321d05a9331eed25a6d7046dce399",
+            "content": "sha256:72b767edfbb02d22bb049be598437f4c70e64d15556b15a341a99c59b7045eb6",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/package.json"
+          },
+          "id": "RLZ-DQ09BN"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-KVZ487",
+      "items": [
+        "sha256:dc782a30900e3d1eb58b22e99ce3f78700ec4b9360cc1432f9551413813b9470"
+      ],
+      "reason": "Re-recorded after the L18 sync re-anchored this entry at the synced code tree; the rule's meaning and the entry's kind are unchanged.",
+      "revision": 1,
+      "subject": "INV-41H1CS"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b47b1b1d1e594f4e4a965079cf3c7d56229b80a6",
+            "content": "sha256:efb15bc09fe9f6d269de5d8c6504fc4c6f5163d13361a9d7afe4895e3ee07ca1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "06bd44820ef13fcc3fb06126ea50aeae3836e7fd",
+            "content": "sha256:c2058221e8d05c58d46048599a061cb97b4591aa1b11fad967485c78b4d42e04",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-SM460F"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-M66D0B",
+      "items": [
+        "sha256:a20258f099c09d2cb85e4c3aec048e57efbdda84f6d6b669486b1bfe8985e239"
+      ],
+      "reason": "Re-recorded after the L21 re-sync re-anchored this entry at the re-synced code tree, including RLZ-XQXYDT on mcp/tests/test-evidence-lanes.toml; the rule's meaning and the entry's kind are unchanged.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "cd8ea7c586c2171c5001232acbb298c2ad792ecc",
+            "content": "sha256:895e7796d0a99ceedc40dd4f76bad51ad2e32173ef85e3f13be249813a111845",
+            "locator": {
+              "end": 64,
+              "kind": "line_range",
+              "start": 44
+            },
+            "path": "dashboard/package.json"
+          },
+          "before": {
+            "blob": "be454599436321d05a9331eed25a6d7046dce399",
+            "content": "sha256:9776e64230e05877758025ba3c4dee8390e8735a7ed7160b14958055d3fe70e1",
+            "locator": {
+              "end": 64,
+              "kind": "line_range",
+              "start": 44
+            },
+            "path": "dashboard/package.json"
+          },
+          "id": "RLZ-HDYGR9"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-MB3ET2",
+      "items": [
+        "sha256:5139c6b31e44c9afe57fd3d12663f80944624e4ea22afd5f0cd770b30a6c0515"
+      ],
+      "reason": "Re-recorded after the L18 sync re-anchored this entry at the synced code tree; the rule's meaning and the entry's kind are unchanged.",
+      "revision": 1,
+      "subject": "INV-C9JJFK"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-MYVSE7",
+      "items": [
+        "sha256:28abc539caa14dd5b6de51c791eb51629367c2f4a47c33f9f7b1429d22c9a90c"
+      ],
+      "reason": "The hunk removes the fixture node after its assertions; it is cleanup around the same measured behavior, so no invariant changes.",
+      "subject": "hunk:sha256:28abc539caa14dd5b6de51c791eb51629367c2f4a47c33f9f7b1429d22c9a90c"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-NXYDBH",
+      "items": [
+        "sha256:0508351c63fec1c019e0850d29854df5caf88cbc8a59e44a91e2656eeaa67636",
+        "sha256:05b010062339102ee48443e8e308904c3a9c5b788f1a54771e910e8bd5e3ab7e",
+        "sha256:0724b81c2f515f7066a027458200a3eba55d3892d1ed503aec86ac6dd0cfd080",
+        "sha256:0a9a41928c5d719b56c9154ac17d0f87e8a3c28e976499b44330e280e115597f",
+        "sha256:10c67308cab688d7b4b11f059640987508297519b5c42615993e464b934e73e7",
+        "sha256:14577cf1c4dcb3844144374ef7dd6c2c6bab35dcd6c0d47db3f88a531dc452e7",
+        "sha256:1b979da3614e3669cf875430a04e2eaf03620ea8c21687135306b2112281b4e4",
+        "sha256:1e5afe5689c80bd3deb34eeaae7fbe6e26765aa56de23c543d8dd42d4b00b30c",
+        "sha256:239dd5e71bb83e3d8f18a58a10ffa1991a52b30c54fb287a11338a0fe2dda2ac",
+        "sha256:23c38fc61a0817fb94d937a31b5fbe817cf8d9f16d2dfe52fc09c6f6bd9a4fb8",
+        "sha256:2420b26a9aae57b0283d6f7fdf5fc8846fdd38300836b2d88b3977ab9961f799",
+        "sha256:263703851816b13750ecfb9bc8b1ac10b62b2aeb4d6a952af0912f02d0dd6255",
+        "sha256:2c42311b80c0ee68f18a4796a298b6ee9bd59789d3ed979148795887bed2e739",
+        "sha256:307a8f72808193741732e57a4df1a9a787ec54800ac0bcb5a15992c442fa9a8a",
+        "sha256:3112fccc5229478ff65bdcbb1cb116735dbf15170f3f717a6d4b70f5bc3c3d0b",
+        "sha256:36f8fe4d31c6d3df9ef33b49a660e903da325281f2b73d3a1b3df8b69b2c225d",
+        "sha256:42b94ca2360574529dde7865f1624ed69900cde01b481c5039c25ba375b5a64a",
+        "sha256:44c035a76dd5b7b9bcc009652dcb8b9c896e51dcf7b1a16e60706b25c15ad221",
+        "sha256:4546f797aec746670940db34231a364320b630183239912a73cb69a98e359ee8",
+        "sha256:47ee01be84d2bc112c16333376a98642f97fdebb9c0dddca13006b23ee6f1b54",
+        "sha256:50342e03d036bb99b19b9116c3a6b51c7f7c281e1bb6950b5606b966d6343a93",
+        "sha256:52d32d81e6b54d052ee0cbe1c38142c36dcf450c1827f732e0bab64d7b03f30a",
+        "sha256:533d2516e2d6084003cfae870099bf2ecb74cae0798328ff2774b9c78531011f",
+        "sha256:59fe644493a52307b3473fd8888cfdf345bfe8fe7c6b62093c159e366371355e",
+        "sha256:5ad9f62b852cf1f9a65ca716a20b97a1c6a848587ee290bcc4de00513fa8984f",
+        "sha256:5cfdb01e4844e13dce1298f0e74bc6ab442f1abc4c1855023fb127d193380fd3",
+        "sha256:68124d93d37eea2514060cd7f134000b87136ccb5d601637adfde097856f2871",
+        "sha256:6d777c832bee7e98fed34c117b713a3fc63f872df25aef0d07fe23b4a120bac2",
+        "sha256:6f355d2f81b67e096ef9f207ea0b11f7650566129da14740552e6f2334fcf958",
+        "sha256:70962469b14eb85e2835af298dc2acc1d61c6103278e53e9a3472cb054c2001e",
+        "sha256:71608c701e3a2e53f7e114dac4c1c9f78b6c15002cf5d551415051e408fb0644",
+        "sha256:7a6726df19fc696cae41e1ee8d00877fc359f57591b37369b61d8721d9b8cbc2",
+        "sha256:84ded3bc3e7235f0ee2f70a48eb5b0a20a4e0846a10ab1713b5e726bebf9e7b5",
+        "sha256:864d15446ef9bc110af6d33ea157f7ee5141e6a5b47b17f7c4b7b405e3642a99",
+        "sha256:88d77ad2cf21096fd21c9b7a8889b8aa3448eae5430146c8b43619995ed77556",
+        "sha256:8a305413ff4b036230e2aa2c0f66a4e7b4327326d68215b7b6e6f4edeab5b107",
+        "sha256:8dc622162d56d92a2f56cd6dc0fbf3699e01b6cb83614a0085ee272692ebdd90",
+        "sha256:941377c65896a99aa6c57006e4302bd3333d348c84a9fdd9ff7b5f4aaf9c6d29",
+        "sha256:99b207848230ea3dcce8699fac6946fc3a4349d2a9f2ca02232be4e66989b240",
+        "sha256:a54152f5f6ce86d3915dea61921182d5934a7c2fa0f0218cf67f2cedb389851b",
+        "sha256:a55e37729de6687c639ee5afe9fdb7c358a323a7b4cf52a7b524740fbb8cd718",
+        "sha256:a776ad74029b261f8fca7a453c2bae6798b1112081e2bd7417593032fd1fafed",
+        "sha256:b3740409a18b5c3f4584844578bb5f94e1400e0672de5e4793d116fd08cf02c2",
+        "sha256:c5f041594231abd6fa3a1ff1b8566f5907527f425682a15c1682eec940595102",
+        "sha256:c9475dbc55c93f99132c60fd012368c5ecd332105e801b4de0612bc176bce245",
+        "sha256:cfd83bc0ff2166571f59d73b928a269261dca1b87023963cdbde89456baaef3a",
+        "sha256:d16903fc199b3b893c70829b8c1856658ee0958f2d6a4db2f02a6154b8dda2cf",
+        "sha256:d3934e6c64e46a4afee2823083ba2cc50420e3387133cdf4f89f04c863d5c26a",
+        "sha256:d43d8697f455d5b7ca3aa49be202969b8c28f435922ecc827952892e24afab7b",
+        "sha256:d91598fdb878a6eba8c9141d4cac909cfb25194f894cebae739ce57c23c94154",
+        "sha256:dcf3d10a6e2c45afcecd0b6c4611dd88a7c884eba6852f47e554a3780decfc3b",
+        "sha256:e88f7b488c6f65a1efe0d6ad3d85df0da91c8bf5448f9cc3a52cfcca0381268a",
+        "sha256:e8b77bcc2c087fe7baab57b5808f3f7331825fd25e29855ebfab2292a54237f6",
+        "sha256:ea2d00735a8aa1c7393dc62e179d68e07ad159128d2f55591c9707fe40c77be4",
+        "sha256:ede32e647ea789f25dc8d9f580b94538d386bb6bc663e294fb310dee20d67aa7",
+        "sha256:f1b099051268da2f1413e9527fa76203d0a9340f30f7204c25eff5270777d222",
+        "sha256:f1fe01c14cff780a84678d6078bc294e7c82deff09c4f8c81deeaf265c2dc4dd",
+        "sha256:f21a338a521f989e15735c3da74d263e752d3455bcb87c21d86533a86fcf04c3",
+        "sha256:f28867f7980c08b7d5d9b19603007384eaf17f20507eeec83d9c4d3552ebaed6",
+        "sha256:f4b770665556417cfb67f4f8213d9d3bb118f0e3a11765387a43f654e77096ed",
+        "sha256:fbe243c3fa735cb9ef4f2c5b44f152d52dfb678c935363b1eda892160640c896",
+        "sha256:fc563a868cbd4f85c3beebbe7d7b94cdd580ed13b73581cf2f64de8197b69d9b"
+      ],
+      "reason": "The lock's jsdom subtree moved with the dependency update; the card's recorded claims (the Playwright 1.65.1 resolution and the generated-artifact status) remain true, so the card needs no change.",
+      "sources": [
+        {
+          "blob": "e503d08e3b9e182104893157559412729b219d4a",
+          "path": "dashboard/package-lock.json"
+        }
+      ],
+      "subject": "onboarding:dashboard/package-lock.json"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-QW6EMW",
+      "items": [
+        "sha256:b785886aa88295a4cbfef6ef276604026136b328cee68476227813aea0e1cafb"
+      ],
+      "reason": "The mcp overview's package-composition claims are unchanged by the regenerated profile digests; its row is rebound to the new source blob.",
+      "sources": [
+        {
+          "blob": "b47b1b1d1e594f4e4a965079cf3c7d56229b80a6",
+          "path": "mcp/certification-profile-v1.json"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-RCJFMK",
+      "items": [
+        "sha256:af07a3ef518c9604853606523ba12eec3dc349adcf952c15db135522e786def9"
+      ],
+      "reason": "Re-confirmed the certification-profile reference at the L18 re-synced pair (code 7b1411e3 on base 1b445c41) after the profile regeneration; the statement and every link were renewed at that candidate.",
+      "revision": 18,
+      "subject": "DPD-FR0VZP"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-RDA38A",
+      "items": [
+        "sha256:28abc539caa14dd5b6de51c791eb51629367c2f4a47c33f9f7b1429d22c9a90c",
+        "sha256:3acba7c498d63a77fd3f597ec60c0fb1b2494240d6140807446e7597c81f9888",
+        "sha256:72357e6627ceaec7cb3d2a1bbddd7014970236486b3aa1c5bbc10f9fbac55313"
+      ],
+      "reason": "The fixture node is connected before computed-style measurement; the card's status, comparison and width description remains accurate.",
+      "sources": [
+        {
+          "blob": "583740f0dd312b342f41927384a27defe9aafe68",
+          "path": "dashboard/src/panels/review/reading/ReviewPage.topLine.test.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/review/reading/ReviewPage.topLine.test.tsx"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-RYZ1J4",
+      "items": [
+        "sha256:3acba7c498d63a77fd3f597ec60c0fb1b2494240d6140807446e7597c81f9888"
+      ],
+      "reason": "The hunk connects the fixture node before reading its computed style because jsdom 31 resolves computed style only for a connected element; the content-width measurement is unchanged.",
+      "subject": "hunk:sha256:3acba7c498d63a77fd3f597ec60c0fb1b2494240d6140807446e7597c81f9888"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ec971e7d7068bac45a5648b4b1d0c29157a1d9b1",
+            "content": "sha256:a7fa824103c7978f73829388b90817152588af8856a9ba602954ebe01c197d0f",
+            "locator": {
+              "kind": "symbol",
+              "name": "stacks Operations at 40rem without gutters and restores the stored rail widths above it"
+            },
+            "path": "dashboard/src/cockpit/Cockpit.narrow.test.tsx"
+          },
+          "before": {
+            "blob": "c1c5d7aea51b5efe72dea5df3ae49b1639434a85",
+            "content": "sha256:c5c6b1581aab0a21dd8046f76c5f3cfc86463b3a1d6598dddf0e23d0489dc15c",
+            "locator": {
+              "kind": "symbol",
+              "name": "stacks Operations at 40rem without gutters and restores the stored rail widths above it"
+            },
+            "path": "dashboard/src/cockpit/Cockpit.narrow.test.tsx"
+          },
+          "id": "PRF-S2Y1YA"
+        },
+        {
+          "after": {
+            "blob": "3811471a3389c5d34ea3dc148f8ea817195c0c02",
+            "content": "sha256:5ebcb718a7fba4a87300814552b0d939069a7c971ac0ef84ee349f1e11e8d045",
+            "locator": {
+              "kind": "symbol",
+              "name": "lies over the reading column below 1440 px as the same element, at its width class"
+            },
+            "path": "dashboard/src/cockpit/reviewChatColumn.test.tsx"
+          },
+          "before": {
+            "blob": "8f4998204a34b80f70297edf507fb5b12d9aaada",
+            "content": "sha256:ba6443b61220f566d40df83093cfb8df289aac8b8ba2dc98dd895237cfc781c9",
+            "locator": {
+              "kind": "symbol",
+              "name": "lies over the reading column below 1440 px as the same element, at its width class"
+            },
+            "path": "dashboard/src/cockpit/reviewChatColumn.test.tsx"
+          },
+          "id": "PRF-S9C0DN"
+        },
+        {
+          "after": {
+            "blob": "3811471a3389c5d34ea3dc148f8ea817195c0c02",
+            "content": "sha256:bfd35b9e9ead200ae23dce36a47a055e5524b5eedd350e01d7ab638b2aa15da8",
+            "locator": {
+              "kind": "symbol",
+              "name": "never makes the narrow page scroll sideways"
+            },
+            "path": "dashboard/src/cockpit/reviewChatColumn.test.tsx"
+          },
+          "before": {
+            "blob": "8f4998204a34b80f70297edf507fb5b12d9aaada",
+            "content": "sha256:afa2c6f6d1b9591fdda306d9da01550481905d54470ace4ccaea269a9de63ca4",
+            "locator": {
+              "kind": "symbol",
+              "name": "never makes the narrow page scroll sideways"
+            },
+            "path": "dashboard/src/cockpit/reviewChatColumn.test.tsx"
+          },
+          "id": "PRF-WZN9ZT"
+        },
+        {
+          "after": {
+            "blob": "3811471a3389c5d34ea3dc148f8ea817195c0c02",
+            "content": "sha256:7a80fbac5b58e8c9b3c6846d21002e8a45a1e92dfd87abf7fd39a4ddd4579cc0",
+            "locator": {
+              "kind": "symbol",
+              "name": "walks Operations → task document → review → open column → Back on the same frame, loaded once"
+            },
+            "path": "dashboard/src/cockpit/reviewChatColumn.test.tsx"
+          },
+          "before": {
+            "blob": "8f4998204a34b80f70297edf507fb5b12d9aaada",
+            "content": "sha256:008f13fe6b1f4d04dd6e475474013af4cc48b080d6bf68b0af9118e7f642e19c",
+            "locator": {
+              "kind": "symbol",
+              "name": "walks Operations → task document → review → open column → Back on the same frame, loaded once"
+            },
+            "path": "dashboard/src/cockpit/reviewChatColumn.test.tsx"
+          },
+          "id": "PRF-Z2QN05"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-T9CDJD",
+      "items": [
+        "sha256:3493a95643bf2b11e37107c9f6f0b7aa09793391cd31bb09b19d6e1185a5b7af"
+      ],
+      "reason": "Four proof anchors in the cockpit narrow and review-column tests moved when jsdom 31's CSS serialization changed exact-string expectations; the test titles and the shared-toggle behavior are unchanged.",
+      "revision": 3,
+      "subject": "INV-7QYXJP"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "9e9ca68b1cc6b6036b04c4de53a36e959468f917",
+            "content": "sha256:e2aa8e45ba42a768fa88f4bfc95b960b4ce549553c3927bfb69fc1547c096beb",
+            "locator": {
+              "end": 167,
+              "kind": "line_range",
+              "start": 123
+            },
+            "path": "dashboard/src/test/setup.ts"
+          },
+          "before": {
+            "blob": "0c6c1918d8c4dc55fdf23dc274050d9090e6ee94",
+            "content": "sha256:e2aa8e45ba42a768fa88f4bfc95b960b4ce549553c3927bfb69fc1547c096beb",
+            "locator": {
+              "end": 161,
+              "kind": "line_range",
+              "start": 117
+            },
+            "path": "dashboard/src/test/setup.ts"
+          },
+          "id": "RLZ-EW242Z"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-V8PX4C",
+      "items": [],
+      "reason": "jsdom 31 supplies CSS.escape natively, so the guarded stand-in is not installed under the pin and the cssEscape cases exercise the native implementation; the record now names both carriers instead of claiming the tests exercise the fallback. Evidence (L18 §3 — CSS.escape under jsdom 31): jsdom 31.0.1 from the candidate's node_modules exposes CSS.escape; CSS.escape('1a') returned '\\\\31 a' and CSS.escape('-1a') returned '-\\\\31 a'. The guard at setup.ts:127 is false under that pin, so the stand-in is not installed, and cssEscape.test.ts passed 5/5 while observing the native function.",
+      "revision": 2,
+      "subject": "INV-K5MG2M"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-V9RN99",
+      "items": [
+        "sha256:324d7c51cca8434aa3e854aee8c63c0131646f32042376dd5c57829dcaa5f9f0"
+      ],
+      "reason": "The repository overview's claims are unchanged by the dashboard lock and manifest moves.",
+      "sources": [
+        {
+          "blob": "e503d08e3b9e182104893157559412729b219d4a",
+          "path": "dashboard/package-lock.json"
+        },
+        {
+          "blob": "cd8ea7c586c2171c5001232acbb298c2ad792ecc",
+          "path": "dashboard/package.json"
+        }
+      ],
+      "subject": "onboarding:overview"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-WE63ZP",
+      "items": [
+        "sha256:ce6b436ed3d6aa6a5c5e46a60ddd079d880c835f72f4d6bf75d84c7be47ef37b"
+      ],
+      "reason": "The upgrade changes no dashboard source composition or review behavior the route overview describes.",
+      "sources": [
+        {
+          "blob": "ec971e7d7068bac45a5648b4b1d0c29157a1d9b1",
+          "path": "dashboard/src/cockpit/Cockpit.narrow.test.tsx"
+        },
+        {
+          "blob": "3811471a3389c5d34ea3dc148f8ea817195c0c02",
+          "path": "dashboard/src/cockpit/reviewChatColumn.test.tsx"
+        },
+        {
+          "blob": "9e9ca68b1cc6b6036b04c4de53a36e959468f917",
+          "path": "dashboard/src/test/setup.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-XCDBV5",
+      "items": [
+        "sha256:f9716256020e485314d6996cc72bbd16702aab957c60dca39dcf567721d8b918"
+      ],
+      "reason": "The card now states that jsdom 31 supplies CSS.escape natively and leaves the guarded fallback uninstalled, records the inert object-URL stub Vitest 4 requires, and re-pins the SVG measurements at jsdom 31.0.1.",
+      "sources": [
+        {
+          "blob": "9e9ca68b1cc6b6036b04c4de53a36e959468f917",
+          "path": "dashboard/src/test/setup.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/test/setup.ts"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b47b1b1d1e594f4e4a965079cf3c7d56229b80a6",
+            "content": "sha256:3dde1883b8e07d68948524a53031bd38fae0e84a0005dd6f527e802821660278",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "06bd44820ef13fcc3fb06126ea50aeae3836e7fd",
+            "content": "sha256:ea43632dc4646999ef60b3c22c109b129e41855ac332a27545ec0977da9a06ae",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-DWBCCP"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-XHQQ45",
+      "items": [
+        "sha256:e8439e29b0fcab1ac129d2e0ad5ee6d7f07f28a069a58e4ed6b1b1a4d3402a10"
+      ],
+      "reason": "Re-recorded after the L21 re-sync re-anchored this entry at the re-synced code tree; the rule's meaning and the entry's kind are unchanged.",
+      "revision": 2,
+      "subject": "INV-FRMTDQ"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:46703368117c6bce3b6668d1d0bb9d74dd593a4981b417723ba5f1e6b0acabc6",
+      "record": "DPD-78737N",
+      "revision": 44,
+      "writer": {
+        "at": "2026-11-30T14:39:00+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L18",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "685f60ff-2cb3-4185-a7a5-d8fcf777122a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:63d76f65bd37596a1b0df77fe1e04a55ecb555300484fb082b69a849ce033560",
+      "record": "DPD-78737N",
+      "revision": 45,
+      "writer": {
+        "at": "2026-11-30T16:18:40+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L18",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "685f60ff-2cb3-4185-a7a5-d8fcf777122a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:bb82342d6b7f5fc40167d3fac8c0f5b2ef2394d2edc0ced3b8b68084562c30b7",
+      "record": "DPD-FR0VZP",
+      "revision": 16,
+      "writer": {
+        "at": "2026-11-30T14:39:00+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L18",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "685f60ff-2cb3-4185-a7a5-d8fcf777122a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:59cc182990bff84d1a187ca0239f769af22f62b0b542f637cdf03180b7bdba98",
+      "record": "DPD-FR0VZP",
+      "revision": 17,
+      "writer": {
+        "at": "2026-11-30T16:21:23+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L18",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "685f60ff-2cb3-4185-a7a5-d8fcf777122a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:801ae27240b55dcbd3a9596e170cae10a06c4b4713498e7f1ec900575a317445",
+      "record": "DPD-MQCJK4",
+      "revision": 23,
+      "writer": {
+        "at": "2026-11-30T14:39:00+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L18",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "685f60ff-2cb3-4185-a7a5-d8fcf777122a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:30b43b623cb80db836b9b6fd2b5861aee7d74cce91c62e117b3b8ffb608e4470",
+      "record": "INV-K5MG2M",
+      "revision": 2,
+      "writer": {
+        "at": "2026-11-30T14:39:00+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L18",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "685f60ff-2cb3-4185-a7a5-d8fcf777122a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:d5c1d3719fa0ef1961243ab2714974926b0cfe84410145b23474a0d58e2cac1e",
+      "record": "INV-Q3KBXN",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-30T14:39:00+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L18",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "685f60ff-2cb3-4185-a7a5-d8fcf777122a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:442eb37cee763ddefedd910d300b729de78f87f29d14eea3fffe7bbe29385673",
+      "record": "WKN-GPCZRH",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-30T14:39:00+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L18",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "685f60ff-2cb3-4185-a7a5-d8fcf777122a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    }
+  ]
+}

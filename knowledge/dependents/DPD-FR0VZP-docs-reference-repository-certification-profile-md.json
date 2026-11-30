@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "9be0627d0d308558ad57dd5a3ed88da8e014ff41",
-    "commit": "36aaf9900518e572e63d47a42cb2e659dba4d9e8",
+    "codeTree": "7b1411e3554d88cf01309479fe008b0974070d9b",
+    "commit": "1b445c410be12ae3bb83d2d1d39e693b4c88102e",
     "role": "curator",
-    "statement": "Re-confirmed docs/reference/repository-certification-profile.md at the L21 re-synced pair (code 9be0627d on 36aaf990): its format, refusal-code, gate, decoder, artifact, published-artifact and timeout claims still match the certification modules and clean_executor, and its two moved links (mcp/certification-profile-v1.json and mcp/pyproject.toml) now resolve at the L13/L21 merged profile and the Ruff 0.17.6 declaration.",
-    "task": "261125-DEP-L21",
+    "statement": "Re-confirmed the certification-profile reference at the L18 re-synced pair (code 7b1411e3 on base 1b445c41): its definitions of profileDigest, lockDigest and configurationDigest and its selector-identity description remain accurate after the regenerated digests; every recorded link resolves at this candidate.",
+    "task": "261125-DEP-L18",
     "uncommitted": true
   },
   "document": "docs/reference/repository-certification-profile.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 17,
+  "revision": 18,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -96,7 +96,7 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "06bd44820ef13fcc3fb06126ea50aeae3836e7fd",
+      "blob": "b47b1b1d1e594f4e4a965079cf3c7d56229b80a6",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -134,14 +134,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-30T17:12:05+01:00",
+    "at": "2026-11-30T17:28:00+01:00",
     "by": "agent",
     "effort": "unknown",
     "harness": "hermes",
-    "leaf": "261125-DEP-L21",
+    "leaf": "261125-DEP-L18",
     "model": "opencode-go:deepseek-v4.1-flash",
     "role": "curator",
-    "seat": "a6354070-d6d6-406c-abed-1343ff01365a",
+    "seat": "685f60ff-2cb3-4185-a7a5-d8fcf777122a",
     "task": "261125-DEP",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"

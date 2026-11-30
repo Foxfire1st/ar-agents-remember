@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "2384ba06d4248111eba2f798ddea95d75836ce01",
+        "blob": "9f54b158001c5cd593317c5f7ef28abbf477af3c",
         "content": "sha256:97bd482a37a903525295a3e8cbbb5094b8922daf9b19cea722c0ba1a3bfd1819",
         "locator": {
           "kind": "symbol",
@@ -22,12 +22,12 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Addressless and unauthored row/page boundaries\n\nAnchor: keeps an addressless planning row visible and counted, without navigation or a body request",
+      "note": "Addressless and unauthored row/page boundaries",
       "targets": [
         {
           "anchor": {
-            "blob": "2384ba06d4248111eba2f798ddea95d75836ce01",
-            "content": "sha256:34c5c6e05e8ec985aa5e4040325c9ec468216fc16e769250abd3cf5536fe0f95",
+            "blob": "9f54b158001c5cd593317c5f7ef28abbf477af3c",
+            "content": "sha256:54a7ff0b12c37288869b443bcf918ce476604457d0a0f33a7363ee3251d31e41",
             "locator": {
               "end": 111,
               "kind": "line_range",
@@ -43,7 +43,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2384ba06d4248111eba2f798ddea95d75836ce01",
+            "blob": "9f54b158001c5cd593317c5f7ef28abbf477af3c",
             "content": "sha256:8c9be8921490a19a299b3c038d7d64447e2b9612bdeef3a3f36f83e512ced18f",
             "locator": {
               "end": 155,
@@ -60,7 +60,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2384ba06d4248111eba2f798ddea95d75836ce01",
+            "blob": "9f54b158001c5cd593317c5f7ef28abbf477af3c",
             "content": "sha256:8ddb6035080313a8ac94971b4381fe009bae08dde8002971a4da2c4543b6a1e5",
             "locator": {
               "end": 202,

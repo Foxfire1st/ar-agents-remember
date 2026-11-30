@@ -3,8 +3,8 @@
   "proves": [
     {
       "anchor": {
-        "blob": "8f4998204a34b80f70297edf507fb5b12d9aaada",
-        "content": "sha256:008f13fe6b1f4d04dd6e475474013af4cc48b080d6bf68b0af9118e7f642e19c",
+        "blob": "3811471a3389c5d34ea3dc148f8ea817195c0c02",
+        "content": "sha256:7a80fbac5b58e8c9b3c6846d21002e8a45a1e92dfd87abf7fd39a4ddd4579cc0",
         "locator": {
           "kind": "symbol",
           "name": "walks Operations → task document → review → open column → Back on the same frame, loaded once"
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "8f4998204a34b80f70297edf507fb5b12d9aaada",
+        "blob": "3811471a3389c5d34ea3dc148f8ea817195c0c02",
         "content": "sha256:fae7aa19601cbbfb1b6e52e5e3a50116c5685670cf52e2304eb45ee55000945a",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "8f4998204a34b80f70297edf507fb5b12d9aaada",
+        "blob": "3811471a3389c5d34ea3dc148f8ea817195c0c02",
         "content": "sha256:dbfa737a6402bae6abe94541fd6bc179743b38bca14bfbe841f039120f6ddd4a",
         "locator": {
           "kind": "symbol",
@@ -54,8 +54,8 @@
     },
     {
       "anchor": {
-        "blob": "8f4998204a34b80f70297edf507fb5b12d9aaada",
-        "content": "sha256:afa2c6f6d1b9591fdda306d9da01550481905d54470ace4ccaea269a9de63ca4",
+        "blob": "3811471a3389c5d34ea3dc148f8ea817195c0c02",
+        "content": "sha256:bfd35b9e9ead200ae23dce36a47a055e5524b5eedd350e01d7ab638b2aa15da8",
         "locator": {
           "kind": "symbol",
           "name": "never makes the narrow page scroll sideways"
@@ -71,8 +71,8 @@
     },
     {
       "anchor": {
-        "blob": "8f4998204a34b80f70297edf507fb5b12d9aaada",
-        "content": "sha256:008f13fe6b1f4d04dd6e475474013af4cc48b080d6bf68b0af9118e7f642e19c",
+        "blob": "3811471a3389c5d34ea3dc148f8ea817195c0c02",
+        "content": "sha256:7a80fbac5b58e8c9b3c6846d21002e8a45a1e92dfd87abf7fd39a4ddd4579cc0",
         "locator": {
           "kind": "symbol",
           "name": "the review page keeps the one chat frame (rule 12, evidence 14) > walks Operations → task document → review → open column → Back on the same frame, loaded once"
@@ -88,7 +88,7 @@
     },
     {
       "anchor": {
-        "blob": "8f4998204a34b80f70297edf507fb5b12d9aaada",
+        "blob": "3811471a3389c5d34ea3dc148f8ea817195c0c02",
         "content": "sha256:80159276045aea96b67770cedc15ee405f577bc31f85e8cdc4f6ea22c8f89bb3",
         "locator": {
           "kind": "symbol",
@@ -105,8 +105,8 @@
     },
     {
       "anchor": {
-        "blob": "8f4998204a34b80f70297edf507fb5b12d9aaada",
-        "content": "sha256:ba6443b61220f566d40df83093cfb8df289aac8b8ba2dc98dd895237cfc781c9",
+        "blob": "3811471a3389c5d34ea3dc148f8ea817195c0c02",
+        "content": "sha256:5ebcb718a7fba4a87300814552b0d939069a7c971ac0ef84ee349f1e11e8d045",
         "locator": {
           "kind": "symbol",
           "name": "lies over the reading column below 1440 px as the same element, at its width class"
@@ -122,8 +122,8 @@
     },
     {
       "anchor": {
-        "blob": "8f4998204a34b80f70297edf507fb5b12d9aaada",
-        "content": "sha256:ba6443b61220f566d40df83093cfb8df289aac8b8ba2dc98dd895237cfc781c9",
+        "blob": "3811471a3389c5d34ea3dc148f8ea817195c0c02",
+        "content": "sha256:5ebcb718a7fba4a87300814552b0d939069a7c971ac0ef84ee349f1e11e8d045",
         "locator": {
           "kind": "symbol",
           "name": "lies over the reading column below 1440 px as the same element, at its width class"
@@ -139,8 +139,8 @@
     },
     {
       "anchor": {
-        "blob": "8f4998204a34b80f70297edf507fb5b12d9aaada",
-        "content": "sha256:afa2c6f6d1b9591fdda306d9da01550481905d54470ace4ccaea269a9de63ca4",
+        "blob": "3811471a3389c5d34ea3dc148f8ea817195c0c02",
+        "content": "sha256:bfd35b9e9ead200ae23dce36a47a055e5524b5eedd350e01d7ab638b2aa15da8",
         "locator": {
           "kind": "symbol",
           "name": "never makes the narrow page scroll sideways"
@@ -156,7 +156,7 @@
     },
     {
       "anchor": {
-        "blob": "8f4998204a34b80f70297edf507fb5b12d9aaada",
+        "blob": "3811471a3389c5d34ea3dc148f8ea817195c0c02",
         "content": "sha256:05edc2caf2e06078ad4d8852f4b52d66389de72c41b87187f551dfd09214fb78",
         "locator": {
           "kind": "symbol",
@@ -173,7 +173,7 @@
     },
     {
       "anchor": {
-        "blob": "8f4998204a34b80f70297edf507fb5b12d9aaada",
+        "blob": "3811471a3389c5d34ea3dc148f8ea817195c0c02",
         "content": "sha256:1197885ea6aa6d93c7fa1e80117d5a3e2f41dfd40716fe1c961f95fe9e99cd81",
         "locator": {
           "kind": "symbol",
@@ -190,7 +190,7 @@
     },
     {
       "anchor": {
-        "blob": "8f4998204a34b80f70297edf507fb5b12d9aaada",
+        "blob": "3811471a3389c5d34ea3dc148f8ea817195c0c02",
         "content": "sha256:2ad634d2aa00c808d69a68452ff83cb618d798d7be75847f81bd5f25362ef457",
         "locator": {
           "kind": "symbol",
@@ -207,8 +207,8 @@
     },
     {
       "anchor": {
-        "blob": "8f4998204a34b80f70297edf507fb5b12d9aaada",
-        "content": "sha256:008f13fe6b1f4d04dd6e475474013af4cc48b080d6bf68b0af9118e7f642e19c",
+        "blob": "3811471a3389c5d34ea3dc148f8ea817195c0c02",
+        "content": "sha256:7a80fbac5b58e8c9b3c6846d21002e8a45a1e92dfd87abf7fd39a4ddd4579cc0",
         "locator": {
           "kind": "symbol",
           "name": "walks Operations → task document → review → open column → Back on the same frame, loaded once"
@@ -226,12 +226,12 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Frame continuity and cold preload/task binding\n\nAnchor: \"it('walks Operations → task document → review → open column → Back on the same frame, loaded once', async () => {\"",
+      "note": "Frame continuity and cold preload/task binding",
       "targets": [
         {
           "anchor": {
-            "blob": "8f4998204a34b80f70297edf507fb5b12d9aaada",
-            "content": "sha256:b756ea3c4226fed718abc8623c56656023c2cf5ad39189761142a82d70c46b7d",
+            "blob": "3811471a3389c5d34ea3dc148f8ea817195c0c02",
+            "content": "sha256:8c27ac080595415bb2e5caaa4040fcb05d242e4b0f655d18ed54ce3a183f43b2",
             "locator": {
               "end": 303,
               "kind": "line_range",
@@ -243,12 +243,12 @@
       ]
     },
     "2": {
-      "note": "The retained shell cases cover pending and missing task identity without chat reads, a no-seat explainer placeholder without dispatch, unavailable host recovery and reload-closed behavior; they do not require a Worker default or a role launcher in the review column.\n\nAnchor: `holds a review opened before the task list arrives and never binds the architect`",
+      "note": "The retained shell cases cover pending and missing task identity without chat reads, a no-seat explainer placeholder without dispatch, unavailable host recovery and reload-closed behavior; they do not require a Worker default or a role launcher in the review column.",
       "targets": [
         {
           "anchor": {
-            "blob": "8f4998204a34b80f70297edf507fb5b12d9aaada",
-            "content": "sha256:e22fd79a17f45380a0022d023f6a6d774c22392a4566ae467dcf7b9560e0cf04",
+            "blob": "3811471a3389c5d34ea3dc148f8ea817195c0c02",
+            "content": "sha256:0b7c8b48156bc5e8d34ed1ef5cac608bd040ebb9476d51655cf96e687333dc0f",
             "locator": {
               "kind": "file"
             }
@@ -258,12 +258,12 @@
       ]
     },
     "3": {
-      "note": "Overlay/narrow placement and independent width persistence\n\nAnchor: \"function media(matching: string[]) {\"",
+      "note": "Overlay/narrow placement and independent width persistence",
       "targets": [
         {
           "anchor": {
-            "blob": "8f4998204a34b80f70297edf507fb5b12d9aaada",
-            "content": "sha256:952ea96908a7d0240ee6e629016adfc8866dd1cd2105843b6d6151422ef62703",
+            "blob": "3811471a3389c5d34ea3dc148f8ea817195c0c02",
+            "content": "sha256:c38928885d962ae3eea8a1771e9e60cfa09f1a171e9f9c1787b8bf298a22cd53",
             "locator": {
               "end": 461,
               "kind": "line_range",
@@ -275,12 +275,12 @@
       ]
     },
     "4": {
-      "note": "Cold review still preloads the same frame without a seat/chat/warmup/dispatch read. Opening now reads the exact leaf explainer state and steers that retained frame to a-exp, with no Worker document-chat lookup. Pending or missing task identity makes no explainer-state request. A known no-seat answer draws explainer-placeholder rather than a role launcher. The existing page walk now permits one native open to select the explainer while asserting the same frame node and generation.\n\nAnchor: file",
+      "note": "Cold review still preloads the same frame without a seat/chat/warmup/dispatch read. Opening now reads the exact leaf explainer state and steers that retained frame to a-exp, with no Worker document-chat lookup. Pending or missing task identity makes no explainer-state request. A known no-seat answer draws explainer-placeholder rather than a role launcher. The existing page walk now permits one native open to select the explainer while asserting the same frame node and generation.",
       "targets": [
         {
           "anchor": {
-            "blob": "8f4998204a34b80f70297edf507fb5b12d9aaada",
-            "content": "sha256:e22fd79a17f45380a0022d023f6a6d774c22392a4566ae467dcf7b9560e0cf04",
+            "blob": "3811471a3389c5d34ea3dc148f8ea817195c0c02",
+            "content": "sha256:0b7c8b48156bc5e8d34ed1ef5cac608bd040ebb9476d51655cf96e687333dc0f",
             "locator": {
               "kind": "file"
             }

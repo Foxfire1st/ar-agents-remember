@@ -1,0 +1,48 @@
+{
+  "admission": {
+    "criteria": [
+      "prevents_costly_mistake"
+    ],
+    "justification": "Without the replacement every test that creates a pasted-image thumbnail throws the shim's TypeError before its assertions run, and a maintainer could mistake the crash for a product defect or weaken the tray tests to hide it."
+  },
+  "applicability": "Dashboard Vitest runs under the jsdom environment where a test creates an image pick or other Blob URL, including the tray's pasted-image thumbnail.",
+  "conditions": [
+    "The stub returns a distinct stable blob:jsdom/<n> string for each call and revokes nothing.",
+    "Vitest 4.1.12's jsdom compatibility shim reads jsdom's private Blob buffer field, which jsdom 31 renamed."
+  ],
+  "exclusions": [
+    "Product code paths that create real object URLs; the replacement exists only in the test environment.",
+    "The Vitest major upgrade that can remove the workaround; the Vitest 5 leaf owns it."
+  ],
+  "id": "INV-Q3KBXN",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "On the L18 candidate (tree 6094392d): jsdom 31.0.1 installed from the candidate lock. Before the stub, the trap failed src/tray/TrayPanel.test.tsx with TypeError: Cannot read properties of undefined (reading '_buffer') from Vitest 4.1.12's jsdom compatibility shim. After the six-line stub the focused five-file selection passed 49/49 on Node 26.13.1, and the two trap probes still failed by design."
+      ],
+      "path": "261125-DEP-L18-curator-knowledge-handoff.json"
+    },
+    "handoffEntry": "DEP-R17@v1 §2 — jsdom 31 test bootstrap object URLs",
+    "leaf": "261125-DEP-L18",
+    "task": "261125-DEP"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The dashboard test bootstrap in dashboard/src/test/setup.ts replaces URL.createObjectURL and URL.revokeObjectURL with inert functions that return a counting blob:jsdom URL, because jsdom omits object URLs and Vitest 4's jsdom compatibility shim reads a private Blob field that jsdom 31 renamed.",
+  "supersedes": [],
+  "title": "Dashboard test bootstrap supplies inert object URLs for jsdom",
+  "writer": {
+    "at": "2026-11-30T14:39:00+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L18",
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "role": "curator",
+    "seat": "685f60ff-2cb3-4185-a7a5-d8fcf777122a",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "0c6c1918d8c4dc55fdf23dc274050d9090e6ee94",
+        "blob": "9e9ca68b1cc6b6036b04c4de53a36e959468f917",
         "content": "sha256:15f28152829d534e54897e96966dcc5b20215439c4cf8e47cb612fe92342c7b2",
         "locator": {
           "end": 23,
@@ -22,12 +22,31 @@
     },
     {
       "anchor": {
-        "blob": "0c6c1918d8c4dc55fdf23dc274050d9090e6ee94",
+        "blob": "9e9ca68b1cc6b6036b04c4de53a36e959468f917",
+        "content": "sha256:a13cda8f25dd8f9733bdc6b81a0bcaf35178e841e55411fd490f53aae733a767",
+        "locator": {
+          "end": 32,
+          "kind": "line_range",
+          "start": 27
+        }
+      },
+      "id": "RLZ-E6AZG3",
+      "invariant": "INV-Q3KBXN",
+      "origin": {
+        "handoffEntry": "DEP-R17@v1 §2 — jsdom 31 test bootstrap object URLs",
+        "leaf": "261125-DEP-L18"
+      },
+      "rationale": "The setup file runs before any test module and is the one place that can replace the shim's broken object-URL function before the tray chip calls it.",
+      "role": "unclassified"
+    },
+    {
+      "anchor": {
+        "blob": "9e9ca68b1cc6b6036b04c4de53a36e959468f917",
         "content": "sha256:e2aa8e45ba42a768fa88f4bfc95b960b4ce549553c3927bfb69fc1547c096beb",
         "locator": {
-          "end": 161,
+          "end": 167,
           "kind": "line_range",
-          "start": 117
+          "start": 123
         }
       },
       "id": "RLZ-EW242Z",
@@ -36,12 +55,12 @@
         "handoffEntry": "DEP-R06@v1 §5 (CSS.escape stand-in)",
         "leaf": "261125-DEP-L6"
       },
-      "rationale": "Implements W3C CSSOM identifier serialization rules for globalThis.CSS.escape in jsdom test setup.",
+      "rationale": "Carries the guarded CSSOM serialization fallback; under jsdom 31 the native CSS.escape is present, so the fallback stays uninstalled.",
       "role": "enforcement"
     },
     {
       "anchor": {
-        "blob": "0c6c1918d8c4dc55fdf23dc274050d9090e6ee94",
+        "blob": "9e9ca68b1cc6b6036b04c4de53a36e959468f917",
         "content": "sha256:0b07744e37d697a262143bd871cea0c9ed00d1fa996a4398d06e344f613d193c",
         "locator": {
           "end": 25,
@@ -119,7 +138,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0c6c1918d8c4dc55fdf23dc274050d9090e6ee94",
+            "blob": "9e9ca68b1cc6b6036b04c4de53a36e959468f917",
             "content": "sha256:9c2d05a20f0a3ffb38281bfc064adff0becfc2815e106990cf37bb4b1bf689c4",
             "locator": {
               "kind": "symbol",
@@ -153,7 +172,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0c6c1918d8c4dc55fdf23dc274050d9090e6ee94",
+            "blob": "9e9ca68b1cc6b6036b04c4de53a36e959468f917",
             "content": "sha256:15f28152829d534e54897e96966dcc5b20215439c4cf8e47cb612fe92342c7b2",
             "locator": {
               "end": 23,

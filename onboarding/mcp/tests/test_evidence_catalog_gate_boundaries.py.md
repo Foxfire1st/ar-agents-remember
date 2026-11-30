@@ -71,7 +71,7 @@ No configured domain documentation could be checked.
 
 > Retained earlier citation wording: - The catalog declares test_evidence_catalog_gate_boundaries.py as an exact consumer on the evidence-catalog fixture, settings-guard and Node-lockfile artifact rows. These three declarations do not establish invocation.
 
-- Historical caption wording named two exact-scope consumer registrations; the current catalog has the three declarations detailed below.  Anchor: `test_evidence_catalog_gate_boundaries` [Past-epoch source caption, detached from live reference 26. Recorded citation custody: mcp/tests/evidence-lifecycle.toml blob 0b04e782b9627695554aeeebd05967506794d78d (available); mcp/tests/evidence-lifecycle.toml blob b9e272ef623574e517181e36b3dc949a3ac78e19 (available); historical event commit not identified. No historical event or intent inferred.]
+- Historical caption wording named two exact-scope consumer registrations; the current catalog has the three declarations detailed below.  Anchor: `test_evidence_catalog_gate_boundaries` [Past-epoch source caption, detached from live reference 26. Recorded citation custody: mcp/tests/evidence-lifecycle.toml; mcp/tests/evidence-lifecycle.toml; historical event commit not identified. No historical event or intent inferred.]
 
 - Retired at the fifth freeze d59c3493: mcp/tests/evidence-lifecycle.toml:1-4036 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit f2b7c648f540efb9d64ceea22e11e651cb5cc914. Retired means the anchor no longer stands, not that the cited subject was deleted.
 

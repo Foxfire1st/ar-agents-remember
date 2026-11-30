@@ -216,31 +216,31 @@ Summary based on the account in memory base `81cfe4a8`, 147–168:
 
 Summary based on the account in memory base `81cfe4a8`, 191–191:
 
-> - `T34`'s surviving repaired tool stays repaired, and the envelope-losing raiser pin is empty because the four lifecycle preconditions were repaired. [Past-epoch source caption, detached from live reference 26. Recorded citation custody: mcp/tests/test_tool_entry_point_sweep.py blob 1fe4dc4416c2727815fcab3f9558e152bb422ee4 (available); historical event commit not identified. No historical event or intent inferred.]
+> - `T34`'s surviving repaired tool stays repaired, and the envelope-losing raiser pin is empty because the four lifecycle preconditions were repaired. [Past-epoch source caption, detached from live reference 26. Recorded citation custody: mcp/tests/test_tool_entry_point_sweep.py; historical event commit not identified. No historical event or intent inferred.]
 
 ### Earlier bare-answer-pin citation custody
 
 Summary based on the account in memory base `81cfe4a8`, 207–207:
 
-> - The bare-answer pin is empty since L110 repaired the `memory_quality_check` coherence refusal; T64's citation-preview repair remains. [Past-epoch source caption, detached from live reference 30. Recorded citation custody: mcp/tests/tool_entry_point_world.py blob fd07730a1a1bd23acfdd526b3ac57a628c498940 (available); historical event commit not identified. No historical event or intent inferred.]
+> - The bare-answer pin is empty since L110 repaired the `memory_quality_check` coherence refusal; T64's citation-preview repair remains. [Past-epoch source caption, detached from live reference 30. Recorded citation custody: mcp/tests/tool_entry_point_world.py; historical event commit not identified. No historical event or intent inferred.]
 
 ### Earlier fixture citation custody
 
 Summary based on the account in memory base `81cfe4a8`, 217–217:
 
-> - The world: one scratch coordination root, two repositories, one real leaf enclosure, then the opened lifecycle ended. [Past-epoch source caption, detached from live reference 31. Recorded citation custody: mcp/tests/tool_entry_point_world.py blob fd07730a1a1bd23acfdd526b3ac57a628c498940 (available); historical event commit not identified. No historical event or intent inferred.]
+> - The world: one scratch coordination root, two repositories, one real leaf enclosure, then the opened lifecycle ended. [Past-epoch source caption, detached from live reference 31. Recorded citation custody: mcp/tests/tool_entry_point_world.py; historical event commit not identified. No historical event or intent inferred.]
 
 ### Earlier repaired-family citation custody
 
 Summary based on the account in memory base `81cfe4a8`, 286–286:
 
-> - The lifecycle pin is exact in both directions; T34's original nine must remain repaired. [Past-epoch source caption, detached from live reference 49. Recorded citation custody: mcp/tests/test_tool_entry_point_sweep.py blob 1fe4dc4416c2727815fcab3f9558e152bb422ee4 (available); historical event commit not identified. No historical event or intent inferred.]
+> - The lifecycle pin is exact in both directions; T34's original nine must remain repaired. [Past-epoch source caption, detached from live reference 49. Recorded citation custody: mcp/tests/test_tool_entry_point_sweep.py; historical event commit not identified. No historical event or intent inferred.]
 
 ### Earlier L111 citation custody
 
 Summary based on the account in memory base `81cfe4a8`, 295–295:
 
-> - The four lifecycle raisers are pinned empty after L111 repaired them, and the equality is still asserted in both directions. [Past-epoch source caption, detached from live reference 50. Recorded citation custody: mcp/tests/test_tool_entry_point_sweep.py blob 1fe4dc4416c2727815fcab3f9558e152bb422ee4 (available); historical event commit not identified. No historical event or intent inferred.]
+> - The four lifecycle raisers are pinned empty after L111 repaired them, and the equality is still asserted in both directions. [Past-epoch source caption, detached from live reference 50. Recorded citation custody: mcp/tests/test_tool_entry_point_sweep.py; historical event commit not identified. No historical event or intent inferred.]
 
 ### L6 same-change repair account
 
@@ -278,7 +278,7 @@ Summary based on the account in memory base `81cfe4a8`, 332–332:
 
 Summary based on the account in memory base `81cfe4a8`, 360–360:
 
-> Retired at the fifth freeze d59c3493: mcp/tests/test-evidence-lanes.toml:364-365 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit 3104b78bb309a8e1a912503557adb08599b52ef0. Retired means the anchor no longer stands, not that the cited subject was deleted [Past-epoch source caption, detached from live reference 40. Recorded citation custody: mcp/tests/test-evidence-lanes.toml blob 9a4619c222e8fb25a05e0f7b7254ff2f9ce3d51c (available); mcp/tests/test_tool_entry_point_sweep.py blob 1fe4dc4416c2727815fcab3f9558e152bb422ee4 (available); recorded commits code d59c3493ec682c2ab58fd9d1ed127d08038e90c4, code 3104b78bb309a8e1a912503557adb08599b52ef0. No historical event or intent inferred.]
+> Retired at the fifth freeze d59c3493: mcp/tests/test-evidence-lanes.toml:364-365 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit 3104b78bb309a8e1a912503557adb08599b52ef0. Retired means the anchor no longer stands, not that the cited subject was deleted [Past-epoch source caption, detached from live reference 40. Recorded citation custody: mcp/tests/test-evidence-lanes.toml; mcp/tests/test_tool_entry_point_sweep.py; recorded commits code d59c3493ec682c2ab58fd9d1ed127d08038e90c4, code 3104b78bb309a8e1a912503557adb08599b52ef0. No historical event or intent inferred.]
 
 Current-source qualifications for the retained account: `EntryPointWorld.call` propagates `_ToolCallTimeout` and the current `sweep` does not catch it, so a timeout aborts that sweep. The probe separately asserts `unvalidatable` and `boundary-validation` empty; it does not assert the benign `argument-validation` population empty. Error and bare-not-ok pins use equality, while the selected repaired T34 population is checked for no error intersection and complete refusal axes. The current support performs no ambient-state arrangement and stores `none` in its two state fields. Earlier quoted descriptions of different machinery are retained as recorded accounts, not current implementation claims.
 
