@@ -1,0 +1,48 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations"
+    ],
+    "justification": "The declaration bound stands in dashboard/package.json and the resolved builds stand in dashboard/package-lock.json, so the rule is realized in both files."
+  },
+  "applicability": "The dashboard's six named Node dependencies and the lock the dashboard installs from.",
+  "conditions": [
+    "The six declarations remain caret ranges in dashboard/package.json.",
+    "The lock resolves vite 8.4.0, @codemirror/view 6.44.2, @tanstack/react-virtual 3.14.31, @types/node 26.6.11, knip 6.49.0 and tinykeys 4.0.1."
+  ],
+  "exclusions": [
+    "The excluded families of RULE 3 do not move with this refresh.",
+    "A major-line move is a separate declared change, not this in-range refresh."
+  ],
+  "id": "INV-GNEXD9",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "round-3-evidence.tar.gz: rule3-rebased.log — six targets at vite 8.4.0, @codemirror/view 6.44.2, @tanstack/react-virtual 3.14.31, @types/node 26.6.11, knip 6.49.0, tinykeys 4.0.1; 46 changed entries, 0 major moves; 49 excluded-family entries, 0 drifted. focused-tests.log and freeze-checks.log carry the runs."
+      ],
+      "path": "handoff-entries-r3b-2.json"
+    },
+    "handoffEntry": "DEP-R21@v1 §Scope — dashboard Node lock refresh inside declared ranges",
+    "leaf": "261125-DEP-L22",
+    "task": "261125-DEP"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The dashboard's six named Node dependencies resolve to their latest stable builds inside their declared caret ranges (vite 8.4.0, @codemirror/view 6.44.2, @tanstack/react-virtual 3.14.31, @types/node 26.6.11, knip 6.49.0, tinykeys 4.0.1) while every declaration in dashboard/package.json stays an unchanged caret range.",
+  "supersedes": [],
+  "title": "The dashboard lock resolves six Node dependencies inside unchanged ranges",
+  "writer": {
+    "at": "2026-11-30T16:01:19+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L22",
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "role": "curator",
+    "seat": "82e2effc-6d37-47ff-8c71-7825076594f8",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

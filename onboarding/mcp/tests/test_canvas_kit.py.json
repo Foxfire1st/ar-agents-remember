@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "e32e639236d1c2f829c00d1c4bfa1bbc356d16ea",
+        "blob": "029465c7b221c0230a84ab7c6be21fabdddfa134",
         "content": "sha256:a6b9b89ecf818e3a685d29dc7f7e62a534473d53426bf9d99f3c541ba66ddbee",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "e32e639236d1c2f829c00d1c4bfa1bbc356d16ea",
+        "blob": "029465c7b221c0230a84ab7c6be21fabdddfa134",
         "content": "sha256:a6b9b89ecf818e3a685d29dc7f7e62a534473d53426bf9d99f3c541ba66ddbee",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "e32e639236d1c2f829c00d1c4bfa1bbc356d16ea",
+        "blob": "029465c7b221c0230a84ab7c6be21fabdddfa134",
         "content": "sha256:a6b9b89ecf818e3a685d29dc7f7e62a534473d53426bf9d99f3c541ba66ddbee",
         "locator": {
           "kind": "symbol",
@@ -54,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "e32e639236d1c2f829c00d1c4bfa1bbc356d16ea",
+        "blob": "029465c7b221c0230a84ab7c6be21fabdddfa134",
         "content": "sha256:a6b9b89ecf818e3a685d29dc7f7e62a534473d53426bf9d99f3c541ba66ddbee",
         "locator": {
           "kind": "symbol",
@@ -68,6 +68,23 @@
         "handoffEntry": "MIK-R104-r13-kit-manifest",
         "leaf": "260928-MIK-L104"
       }
+    },
+    {
+      "anchor": {
+        "blob": "029465c7b221c0230a84ab7c6be21fabdddfa134",
+        "content": "sha256:a6b9b89ecf818e3a685d29dc7f7e62a534473d53426bf9d99f3c541ba66ddbee",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_every_shipped_byte_is_accounted_for_by_size_and_digest"
+        }
+      },
+      "facet": "Every shipped kit byte is accounted for by the manifest's size and digest, including the 4.6.0 bundle and its licence notices.",
+      "id": "PRF-Z7S1XC",
+      "invariant": "INV-J9TQRV",
+      "origin": {
+        "handoffEntry": "DEP-R21@v1 §Vendored kit — Shiki 4.6.0 rebuilt in place",
+        "leaf": "261125-DEP-L22"
+      }
     }
   ],
   "realizes": [],
@@ -77,7 +94,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e32e639236d1c2f829c00d1c4bfa1bbc356d16ea",
+            "blob": "029465c7b221c0230a84ab7c6be21fabdddfa134",
             "content": "sha256:06c56d3b5eec4db3af9166db9d6bc1165e03ac6962330db77c990ab54af934f2",
             "locator": {
               "kind": "symbol",
@@ -93,7 +110,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e32e639236d1c2f829c00d1c4bfa1bbc356d16ea",
+            "blob": "029465c7b221c0230a84ab7c6be21fabdddfa134",
             "content": "sha256:a6b9b89ecf818e3a685d29dc7f7e62a534473d53426bf9d99f3c541ba66ddbee",
             "locator": {
               "kind": "symbol",

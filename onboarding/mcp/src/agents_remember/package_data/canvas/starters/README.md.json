@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "e261f84091db2b660e352198c902cc488745fb85",
-        "content": "sha256:c64b821765f22f82f376d641f9731fbf64c44d2041979e95ac1f1ef5495b8ace",
+        "blob": "92bd8990287fad87e35f6ee107d6e14081d0de7f",
+        "content": "sha256:381d6c35c7f3b393fc8992b5346badd5869b4208ae3124e4356ff3bac14e6bed",
         "locator": {
           "kind": "file"
         }
@@ -17,6 +17,25 @@
       },
       "rationale": "Documents how explainer pages import pinned kit files by reference, explains that no reduced-motion or quiet-mode check applies to explainer pages and the dashboard's quiet switch does not apply to them, and guides adaptation of the four shipped starters without retired effects or reduced-motion wiring.",
       "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "92bd8990287fad87e35f6ee107d6e14081d0de7f",
+        "content": "sha256:5fa913e2d8bb1da411f2ffb65ed4743153b52fc19c9fd16b6a42475fa4fcade1",
+        "locator": {
+          "end": 26,
+          "kind": "line_range",
+          "start": 11
+        }
+      },
+      "id": "RLZ-TD9E96",
+      "invariant": "INV-7XXFM7",
+      "origin": {
+        "handoffEntry": "DEP-R21@v1 §Doctrine — policy and canvas-kit docs state the mechanism and measured bytes",
+        "leaf": "261125-DEP-L22"
+      },
+      "rationale": "Points the starter table at kit/shiki/4.6.0 paths and names Shiki 4.6.0 in the starter row.",
+      "role": "presentation"
     }
   ],
   "references": {
@@ -25,8 +44,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e261f84091db2b660e352198c902cc488745fb85",
-            "content": "sha256:bb14454720018f969b435e9d65c8bdfd5595f692291a0da412a15151d8a7c270",
+            "blob": "92bd8990287fad87e35f6ee107d6e14081d0de7f",
+            "content": "sha256:197ca487169efc972e6c7780de632ad8ad9b92072827372e5ac6e2dcc3211645",
             "locator": {
               "end": 39,
               "kind": "line_range",
@@ -42,7 +61,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e261f84091db2b660e352198c902cc488745fb85",
+            "blob": "92bd8990287fad87e35f6ee107d6e14081d0de7f",
             "content": "sha256:63ef5aa3549ff22868301e5c2fcc9fe8e8dc0746ac59812fcd255b0d44065e29",
             "locator": {
               "end": 20,

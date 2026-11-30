@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations"
+    ],
+    "justification": "The mechanism and measured bytes are stated across the dependency policy, the canvas-kit design page, the starters README and the canonical and runtime TECHNIQUES copies, so the rule is realized in several files."
+  },
+  "applicability": "The dependency policy, the canvas-kit design page, the starters README and both TECHNIQUES copies.",
+  "conditions": [
+    "The pages name the generated lock's single source and its enforcement.",
+    "The pages state the 4.6.0 kit version, bytes and totals the tree realizes."
+  ],
+  "exclusions": [
+    "Historical leaf reports and archive pages need not repeat the mechanism."
+  ],
+  "id": "INV-7XXFM7",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "round-3-evidence.tar.gz: freeze-checks.log — sync-projection-types, renew-instructions, sync-runtime and sync-playwright-version all current, plus the dashboard rails; identity.log records the moved-base per-path comparison."
+      ],
+      "path": "handoff-entries-r3b-2.json"
+    },
+    "handoffEntry": "DEP-R21@v1 §Doctrine — policy and canvas-kit docs state the mechanism and measured bytes",
+    "leaf": "261125-DEP-L22",
+    "task": "261125-DEP"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "docs/dependency-policy.md states the generated-lock mechanism, its single source and its enforcement, and docs/design/canvas-kit.md, the starters README and TECHNIQUES state the kit version, bytes and totals that the tree realizes.",
+  "supersedes": [],
+  "title": "The dependency doctrine states the derived lock and the shipped kit bytes",
+  "writer": {
+    "at": "2026-11-30T16:01:19+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L22",
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "role": "curator",
+    "seat": "82e2effc-6d37-47ff-8c71-7825076594f8",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

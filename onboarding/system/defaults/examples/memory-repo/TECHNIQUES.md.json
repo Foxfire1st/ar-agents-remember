@@ -1,13 +1,33 @@
 {
   "path": "system/defaults/examples/memory-repo/TECHNIQUES.md",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "ba492d61fec0b96a228e5f0f734f7d13ad8189fa",
+        "content": "sha256:57e34a90910aba681a056679fa18a45fe166277ed25ce514644b616f0b4f62cf",
+        "locator": {
+          "end": 48,
+          "kind": "line_range",
+          "start": 45
+        }
+      },
+      "id": "RLZ-7M116A",
+      "invariant": "INV-7XXFM7",
+      "origin": {
+        "handoffEntry": "DEP-R21@v1 §Doctrine — policy and canvas-kit docs state the mechanism and measured bytes",
+        "leaf": "261125-DEP-L22"
+      },
+      "rationale": "Names the kit path the memory-repo technique rows use, in the canonical example the runtime copy is generated from.",
+      "role": "presentation"
+    }
+  ],
   "references": {
     "1": {
       "note": "The example lists interactive techniques and still forms. It gives the Sandbox the default under D931 and treats inline evidence marks as part of the line rhythm.",
       "targets": [
         {
           "anchor": {
-            "blob": "d159b0d826963248b5cd432e0ad5b196eadcd053",
+            "blob": "ba492d61fec0b96a228e5f0f734f7d13ad8189fa",
             "content": "sha256:07ed41084a6f93159754a3bd1c973dad3a1166cfe7c1b26213aa45993bafb22a",
             "locator": {
               "end": 12,
@@ -19,8 +39,8 @@
         },
         {
           "anchor": {
-            "blob": "d159b0d826963248b5cd432e0ad5b196eadcd053",
-            "content": "sha256:a22278215e028d550bda7f9d7b51626197239ccceb5cab2386c081ee06705488",
+            "blob": "ba492d61fec0b96a228e5f0f734f7d13ad8189fa",
+            "content": "sha256:507c8ef37b82215ec903c6160649361cc90e4717076d45a14f01b19d43df01ba",
             "locator": {
               "end": 53,
               "kind": "line_range",

@@ -44,12 +44,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "659a38ec04220822e81341aef0f77c0357f31b6e",
+            "blob": "83630576dc31af97ed2ad92b73336ea24b484717",
             "content": "sha256:a516755da52b662b8e6a94d5b479c2d5681e2c5d578408b294a0014e46e9a608",
             "locator": {
-              "end": 369,
+              "end": 370,
               "kind": "line_range",
-              "start": 358
+              "start": 359
             },
             "path": ".githooks/_gate.sh"
           },

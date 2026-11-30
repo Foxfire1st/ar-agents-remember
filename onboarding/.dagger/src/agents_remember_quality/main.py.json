@@ -22,6 +22,25 @@
     {
       "anchor": {
         "blob": "c68db00bda00b3cbc716e32df91612b77984989d",
+        "content": "sha256:0daff6429f1b59c587279203fc8016506ae8c9c98db3c959f6cc3dacd2652600",
+        "locator": {
+          "end": 32,
+          "kind": "line_range",
+          "start": 30
+        }
+      },
+      "id": "RLZ-4G0FKQ",
+      "invariant": "INV-EKZD14",
+      "origin": {
+        "handoffEntry": "DEP-R21@v1 §Dagger carrier — image tag and profile digest follow the lock",
+        "leaf": "261125-DEP-L22"
+      },
+      "rationale": "Names the exact Playwright image tag and digest the quality module runs on; a guard test compares the tag to the dashboard lock.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "c68db00bda00b3cbc716e32df91612b77984989d",
         "content": "sha256:3a9140af9ab7f085d72b1350f3184254b24033c3c835b9624a8efbd77a7cdf9e",
         "locator": {
           "kind": "symbol",

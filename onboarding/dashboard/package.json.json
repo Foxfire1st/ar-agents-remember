@@ -74,6 +74,25 @@
       },
       "rationale": "Upgrades typescript to ^7.0.2 for tsc -b/typecheck/build and declares typescript-compiler-api aliased to npm:typescript@^6.0.3 (newest release line still shipping lib/typescript.js).",
       "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "bf589d8858f08c89a19fd6268a971dbc5e69cfcf",
+        "content": "sha256:36400903e48105bb57a67e49e3534a984fafa30402b3b2cd6a2718dcb2149c9a",
+        "locator": {
+          "end": 62,
+          "kind": "line_range",
+          "start": 26
+        }
+      },
+      "id": "RLZ-SKKZSS",
+      "invariant": "INV-GNEXD9",
+      "origin": {
+        "handoffEntry": "DEP-R21@v1 §Scope — dashboard Node lock refresh inside declared ranges",
+        "leaf": "261125-DEP-L22"
+      },
+      "rationale": "Holds the six declarations the refresh is bounded by; each range is textually unchanged from the base commit, so the lock move stays inside them.",
+      "role": "enforcement"
     }
   ],
   "references": {

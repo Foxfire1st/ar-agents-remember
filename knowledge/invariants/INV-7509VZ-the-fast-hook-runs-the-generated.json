@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations"
+    ],
+    "justification": "The check is invoked in the fast hook, regenerated in the fallback workflow and enforced by the carrier guard test, so the rule is realized in three files."
+  },
+  "applicability": "The repository's fast hook, the fallback dependency-refresh workflow and the Playwright carrier guard tests.",
+  "conditions": [
+    "Generated-copy checks run in the fast tier.",
+    "The fallback workflow regenerates the derived lock after the dashboard refresh."
+  ],
+  "exclusions": [
+    "The hook runs no test and the full suite remains a separate tier."
+  ],
+  "id": "INV-7509VZ",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "round-3-evidence.tar.gz: freeze-checks.log — generated checks incl. playwright-lock current, ruff/format/pyrefly 0, dashboard rails PASS; focused-tests.log — 65 passed, 94 subtests. The worktree fast tier on 1462bdf8 also passed; its log carries no tree stamp and is byte-identical to the earlier run."
+      ],
+      "path": "handoff-entries-r3b-2.json"
+    },
+    "handoffEntry": "DEP-R21@v1 §Checks — hook check and guard tests fail on a stale carrier",
+    "leaf": "261125-DEP-L22",
+    "task": "261125-DEP"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The fast hook runs the generated Playwright lock check, the fallback dependency refresh regenerates and commits that file, and the guard tests fail if a stale carrier or a returned version literal drifts from the lock.",
+  "supersedes": [],
+  "title": "The fast hook and guard tests fail on a stale Playwright carrier",
+  "writer": {
+    "at": "2026-11-30T16:01:19+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L22",
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "role": "curator",
+    "seat": "82e2effc-6d37-47ff-8c71-7825076594f8",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

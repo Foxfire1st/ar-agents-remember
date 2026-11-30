@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations"
+    ],
+    "justification": "The version lives in the kit manifest, the shipped bytes in the 4.6.0 bundle and the read-time enforcement in canvas/kit.py, so the rule is realized in three files."
+  },
+  "applicability": "The shiki entry of the pinned canvas kit and every byte the host serves from it.",
+  "conditions": [
+    "The manifest names shiki 4.6.0, its entry file and its licence files.",
+    "The bundle is the manifest recipe's rebuild: 686,436 bytes with digest 1ca9dca2…, and the licence and stylesheet bytes equal their sources."
+  ],
+  "exclusions": [
+    "The other kit entries (Motion Canvas, OpenGenerativeUI, ar-video) do not move."
+  ],
+  "id": "INV-J9TQRV",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "round-1-evidence.tar.gz (sha256 956dfcb0…): provenance.log — rebuild sha256 1ca9dca2… equals the vendored bundle, and the licence and stylesheet bytes equal their 4.6.0 sources. round-3-evidence.tar.gz: freeze-checks.log and focused-tests.log (test_every_shipped_byte_is_accounted_for_by_size_and_digest)."
+      ],
+      "path": "handoff-entries-r3b-2.json"
+    },
+    "handoffEntry": "DEP-R21@v1 §Vendored kit — Shiki 4.6.0 rebuilt in place",
+    "leaf": "261125-DEP-L22",
+    "task": "261125-DEP"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The vendored Shiki kit ships 4.6.0 built by the manifest's recorded esbuild recipe, with every byte, digest and licence re-recorded and no 4.5.0 asset left behind.",
+  "supersedes": [],
+  "title": "The vendored Shiki kit ships 4.6.0 with re-recorded bytes and licences",
+  "writer": {
+    "at": "2026-11-30T16:01:19+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L22",
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "role": "curator",
+    "seat": "82e2effc-6d37-47ff-8c71-7825076594f8",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

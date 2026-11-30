@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "97dcb8f7853face7b118dbe157c935b149d41e2f",
-    "commit": "268b5e2861c845d008efe7ab314f1b6fe8a4d0ed",
+    "codeTree": "2a1b269a0579910d128163b345224ccde5651d71",
+    "commit": "1b445c410be12ae3bb83d2d1d39e693b4c88102e",
     "role": "curator",
-    "statement": "Audited docs/release-checklist.md at the 97dcb8f7 candidate: its three-place pin check and lock-regeneration steps remain accurate with every carrier at 0.17.4.",
-    "task": "261125-DEP-L19",
+    "statement": "Re-confirmed at the synced, reviewed candidate 2a1b269a on base 1b445c41: the release checklist's hook, generated-copy and lock steps still match the gate and the dependency policy, which now also checks the explainer's generated Playwright lock.",
+    "task": "261125-DEP-L22",
     "uncommitted": true
   },
   "document": "docs/release-checklist.md",
@@ -17,26 +17,26 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 16,
+  "revision": 17,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "659a38ec04220822e81341aef0f77c0357f31b6e",
+      "blob": "83630576dc31af97ed2ad92b73336ea24b484717",
       "kind": "file",
       "path": ".githooks/_gate.sh"
     },
     {
-      "blob": "4ca27cb70382e40f54fc6f1f7f1c37d509d03071",
+      "blob": "f34e6bf50e2d68a128097847ed5398c61c38b814",
       "kind": "file",
       "path": ".github/workflows/quality-checks.yml"
     },
     {
-      "blob": "4b1a3301286cb9514f0070cbef4894712ff74b91",
+      "blob": "556f57c2a12c218c8ff5cfde5edf3a74b60eed4d",
       "kind": "file",
       "path": ".github/workflows/publish-mcp-to-pypi.yml"
     },
     {
-      "blob": "aee246cb0e15687b5baf01465a453b611543a85c",
+      "blob": "3031d7375138a639cb806dee896556e7e8d12b14",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     },
@@ -142,14 +142,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-29T14:18:46+01:00",
+    "at": "2026-11-30T19:23:09+01:00",
     "by": "agent",
     "effort": "unknown",
     "harness": "hermes",
-    "leaf": "261125-DEP-L19",
-    "model": "deepseek:deepseek-flash",
+    "leaf": "261125-DEP-L22",
+    "model": "opencode-go:deepseek-v4.1-flash",
     "role": "curator",
-    "seat": "93cb31b9-a78b-5573-a039-7bc33f30774a",
+    "seat": "82e2effc-6d37-47ff-8c71-7825076594f8",
     "task": "261125-DEP",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"

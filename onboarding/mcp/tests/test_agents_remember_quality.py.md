@@ -12,7 +12,7 @@ Focused Dagger graph reporting and admission contracts.
 
 ### Logic
 
-The retained cases keep a non-applicable Gate 4 from claiming real Codex execution, refuse absent or mismatched suite attestation, force a Gate-1 causal failure while every independent Gate-1 sibling still terminalizes, and report a timed-out terminal result as a timeout with its timed-out steps. Later gates remain unstarted and the result preserves runtime authority. A carrier guard added for the Playwright 1.65.1 alignment fails when the image, the dashboard manifest, its lock, the explainer pin and the eight node runtime identities disagree.
+The retained cases keep a non-applicable Gate 4 from claiming real Codex execution, refuse absent or mismatched suite attestation, force a Gate-1 causal failure while every independent Gate-1 sibling still terminalizes, and report a timed-out terminal result as a timeout with its timed-out steps. Later gates remain unstarted and the result preserves runtime authority. A carrier guard fails when the dashboard lock's Playwright build, the Dagger image tag and digest, the dashboard manifest, the generated explainer lock, the module (which must carry no version literal) and the eight node runtime identities disagree.
 
 ### Conventions
 

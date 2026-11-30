@@ -3,7 +3,24 @@
   "proves": [
     {
       "anchor": {
-        "blob": "f775af2503f9267308853e1359a7f26fe95dc780",
+        "blob": "c945c8986765eafcfc1bac4ad827601f038a2673",
+        "content": "sha256:f9f15d84b02029c4b9fd96eabfb9ed08d02d6a78c7c73da09a64b4f8c7ea4a65",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_every_playwright_carrier_uses_the_locked_build"
+        }
+      },
+      "facet": "A stale Playwright carrier, or a version literal returned to the module, fails against the dashboard lock's build.",
+      "id": "PRF-AZDE41",
+      "invariant": "INV-8SQBRK",
+      "origin": {
+        "handoffEntry": "DEP-R21@v1 RULE 4 — Playwright version from the dashboard lock",
+        "leaf": "261125-DEP-L22"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c945c8986765eafcfc1bac4ad827601f038a2673",
         "content": "sha256:d3b6ea5b255f4032788b523e205b437151acdfcbd9625d6ac6093c3f31ca8fe1",
         "locator": {
           "kind": "symbol",
@@ -17,17 +34,54 @@
         "handoffEntry": "cur-20-bxwqrd-proof",
         "leaf": "261125-DEP-L20"
       }
+    },
+    {
+      "anchor": {
+        "blob": "c945c8986765eafcfc1bac4ad827601f038a2673",
+        "content": "sha256:f9f15d84b02029c4b9fd96eabfb9ed08d02d6a78c7c73da09a64b4f8c7ea4a65",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_every_playwright_carrier_uses_the_locked_build"
+        }
+      },
+      "facet": "The guard fails when any Playwright carrier or the module's literal drifts from the dashboard lock.",
+      "id": "PRF-WX9ZWC",
+      "invariant": "INV-7509VZ",
+      "origin": {
+        "handoffEntry": "DEP-R21@v1 §Checks — hook check and guard tests fail on a stale carrier",
+        "leaf": "261125-DEP-L22"
+      }
     }
   ],
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "c945c8986765eafcfc1bac4ad827601f038a2673",
+        "content": "sha256:9b007f80038b63bb92d287e4ac1705665919970ff417e5f0f7ce94e22acdd36c",
+        "locator": {
+          "end": 305,
+          "kind": "line_range",
+          "start": 242
+        }
+      },
+      "id": "RLZ-3G378W",
+      "invariant": "INV-7509VZ",
+      "origin": {
+        "handoffEntry": "DEP-R21@v1 §Checks — hook check and guard tests fail on a stale carrier",
+        "leaf": "261125-DEP-L22"
+      },
+      "rationale": "Guards every Playwright carrier against the lock's version and fails if a version literal returns to the module.",
+      "role": "enforcement"
+    }
+  ],
   "references": {
     "1": {
       "note": "Gate four not applicable result does not claim real codex execution.",
       "targets": [
         {
           "anchor": {
-            "blob": "f775af2503f9267308853e1359a7f26fe95dc780",
-            "content": "sha256:bfd0fd0ec20533a8ba327bab3d6861aadbc8ac5e852c71d90aa5e040bed91488",
+            "blob": "c945c8986765eafcfc1bac4ad827601f038a2673",
+            "content": "sha256:4b984ae1e9109cdf23e66cc7c8bf1c8705759f079100a1496a28e0584fff941c",
             "locator": {
               "kind": "file"
             }
@@ -41,7 +95,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f775af2503f9267308853e1359a7f26fe95dc780",
+            "blob": "c945c8986765eafcfc1bac4ad827601f038a2673",
             "content": "sha256:92ca0b9e8a2a2db963af56358895358a7369c2353e159341f830774bdf30abf4",
             "locator": {
               "kind": "symbol",
@@ -57,7 +111,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f775af2503f9267308853e1359a7f26fe95dc780",
+            "blob": "c945c8986765eafcfc1bac4ad827601f038a2673",
             "content": "sha256:d3b6ea5b255f4032788b523e205b437151acdfcbd9625d6ac6093c3f31ca8fe1",
             "locator": {
               "kind": "symbol",
@@ -73,7 +127,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f775af2503f9267308853e1359a7f26fe95dc780",
+            "blob": "c945c8986765eafcfc1bac4ad827601f038a2673",
             "content": "sha256:7853382bea458dac8616eb3c8dc7264795580ad727ce05eb43bc70ffbcaf750a",
             "locator": {
               "kind": "symbol",

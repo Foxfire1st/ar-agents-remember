@@ -38,6 +38,40 @@
     {
       "anchor": {
         "blob": "a54aa8a2f30a22785420514e7cfd82be4f81b833",
+        "content": "sha256:87289a81b5183d4b2f0bc66decb687918460a8df21386239f13497f36415bbc8",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_module_and_profile_playwright_carriers_agree"
+        }
+      },
+      "facet": "The quality module and the certification profile name the same Playwright image tag and digest.",
+      "id": "PRF-89B3RX",
+      "invariant": "INV-EKZD14",
+      "origin": {
+        "handoffEntry": "DEP-R21@v1 §Dagger carrier — image tag and profile digest follow the lock",
+        "leaf": "261125-DEP-L22"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "a54aa8a2f30a22785420514e7cfd82be4f81b833",
+        "content": "sha256:780125c8c63c705567db8747d521dbbcf6960fd57998fc994c3521419205f5eb",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_profile_playwright_image_tracks_the_dashboard_lockfile"
+        }
+      },
+      "facet": "The profile's Playwright image follows the dashboard lock's resolved build.",
+      "id": "PRF-D1Y3FK",
+      "invariant": "INV-EKZD14",
+      "origin": {
+        "handoffEntry": "DEP-R21@v1 §Dagger carrier — image tag and profile digest follow the lock",
+        "leaf": "261125-DEP-L22"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "a54aa8a2f30a22785420514e7cfd82be4f81b833",
         "content": "sha256:f62d4b4702c5633936ccab31c4c952802e72d41a94673e973ddd190122660022",
         "locator": {
           "kind": "symbol",
@@ -50,6 +84,23 @@
       "origin": {
         "handoffEntry": "261125-DEP-L17 §profile two-lock digest",
         "leaf": "261125-DEP-L17"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "a54aa8a2f30a22785420514e7cfd82be4f81b833",
+        "content": "sha256:f62d4b4702c5633936ccab31c4c952802e72d41a94673e973ddd190122660022",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_profile_rail_lock_digests_track_both_runtime_lockfiles"
+        }
+      },
+      "facet": "The profile's rail lock digests track both runtime lockfiles after the refresh.",
+      "id": "PRF-E4FC7T",
+      "invariant": "INV-EKZD14",
+      "origin": {
+        "handoffEntry": "DEP-R21@v1 §Dagger carrier — image tag and profile digest follow the lock",
+        "leaf": "261125-DEP-L22"
       }
     },
     {

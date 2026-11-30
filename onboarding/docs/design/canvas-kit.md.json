@@ -1,0 +1,26 @@
+{
+  "path": "docs/design/canvas-kit.md",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "34a2a1e50ad45fa4a51a6a66ae87c0108afef2fa",
+        "content": "sha256:07cd7287d5e6eca16673bf0ea33e600cc3262bf92c1bd0f0f1c4faffcebe50f2",
+        "locator": {
+          "end": 35,
+          "kind": "line_range",
+          "start": 20
+        }
+      },
+      "id": "RLZ-6HXCNQ",
+      "invariant": "INV-7XXFM7",
+      "origin": {
+        "handoffEntry": "DEP-R21@v1 §Doctrine — policy and canvas-kit docs state the mechanism and measured bytes",
+        "leaf": "261125-DEP-L22"
+      },
+      "rationale": "Carries the 4.6.0 entry row, licence text, 727,514 entry bytes, 948,430 total, 967,408 shipped and the per-file byte table.",
+      "role": "support"
+    }
+  ],
+  "references": {},
+  "schema": "ar-onboarding-file/v1"
+}

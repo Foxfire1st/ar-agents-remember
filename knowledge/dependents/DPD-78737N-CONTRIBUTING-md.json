@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "8b277fb2d8b54e2563405ee93b0b76f349e7303c",
-    "commit": "20c9704e5ed4b6f4e3815ad1636630199c1fa9b7",
+    "codeTree": "e817d1416399136e8a27b44401c3ec94439dd40b",
+    "commit": "8ae0e4f93c840f02c51b8e4c000b64251053ff4d",
     "role": "curator",
-    "statement": "Re-confirmed CONTRIBUTING.md at the merged tip (code tree 8b277fb2 on 20c9704e): its dashboard command table still names `npm --prefix dashboard test` for the Vitest unit and component tests, with the `oxlint` lint, TypeScript `tsc -b` typecheck, codegen and e2e rows unchanged after jsdom moved to 31 and the runner stayed at 5.1.2, and every recorded link resolves at the final tree.",
-    "task": "261125_dependencies-brought-current/17_vitest-5.json",
+    "statement": "Re-confirmed CONTRIBUTING.md at the synced, reviewed candidate e817d141 on base 8ae0e4f9 (DEP-R21@v1): its statement that mcp/certification-profile-v1.json names four certification gates in a fixed order still holds after the L17 rail regeneration — the gate list is unchanged and only the profileDigest (8bc6051b) and lockDigest (d1b90213) values moved — and every recorded link resolves at the new tree.",
+    "task": "261125-DEP-L22",
     "uncommitted": true
   },
   "document": "CONTRIBUTING.md",
@@ -46,7 +46,7 @@
       "path": "setup-hooks.sh"
     },
     {
-      "blob": "659a38ec04220822e81341aef0f77c0357f31b6e",
+      "blob": "83630576dc31af97ed2ad92b73336ea24b484717",
       "kind": "file",
       "path": ".githooks/_gate.sh"
     },
@@ -76,7 +76,7 @@
       "path": ".dagger/src/agents_remember_quality/main.py"
     },
     {
-      "blob": "1f9eab0bd48206a4615b4d2ee5267b32b2a487a9",
+      "blob": "519f771c5641f53166d6216714b448d1dc1c80a8",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -212,14 +212,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-30T19:59:45+01:00",
+    "at": "2026-11-30T21:24:22+01:00",
     "by": "agent",
     "effort": "unknown",
     "harness": "hermes",
-    "leaf": "261125-DEP-L17",
+    "leaf": "261125-DEP-L22",
     "model": "opencode-go:deepseek-v4.1-flash",
     "role": "curator",
-    "seat": "50224e6d-41eb-4ad6-9147-fc25751f44de",
+    "seat": "82e2effc-6d37-47ff-8c71-7825076594f8",
     "task": "261125-DEP",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"

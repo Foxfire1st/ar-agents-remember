@@ -7,12 +7,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "659a38ec04220822e81341aef0f77c0357f31b6e",
+            "blob": "83630576dc31af97ed2ad92b73336ea24b484717",
             "content": "sha256:f1e2c3df896b8a6f4941406b4747157b17150530003da1426cf89141fbe869e6",
             "locator": {
-              "end": 307,
+              "end": 308,
               "kind": "line_range",
-              "start": 299
+              "start": 300
             },
             "path": ".githooks/_gate.sh"
           },
@@ -25,12 +25,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "659a38ec04220822e81341aef0f77c0357f31b6e",
+            "blob": "83630576dc31af97ed2ad92b73336ea24b484717",
             "content": "sha256:92ce66a9b5633d54c7d44a45b52f178c0ca86ea27409a7c69671867a72c8d7c0",
             "locator": {
-              "end": 302,
+              "end": 303,
               "kind": "line_range",
-              "start": 302
+              "start": 303
             },
             "path": ".githooks/_gate.sh"
           },

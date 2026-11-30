@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "8b277fb2d8b54e2563405ee93b0b76f349e7303c",
-    "commit": "20c9704e5ed4b6f4e3815ad1636630199c1fa9b7",
+    "codeTree": "e817d1416399136e8a27b44401c3ec94439dd40b",
+    "commit": "8ae0e4f93c840f02c51b8e4c000b64251053ff4d",
     "role": "curator",
-    "statement": "Re-confirmed docs/reference/repository-certification-profile.md at the merged tip (code tree 8b277fb2 on 20c9704e): its field table still describes `profileDigest`, `runtimeInputs.lockDigest` and `configurationDigest` as the profile declares them, and the merged values (`profileDigest 4fe4598a…`, rail `lockDigest 681bdc82…`) fit those documented forms.",
-    "task": "261125_dependencies-brought-current/17_vitest-5.json",
+    "statement": "Re-confirmed docs/reference/repository-certification-profile.md at the synced, reviewed candidate e817d141 on base 8ae0e4f9 (DEP-R21@v1): its format, refusal-code, gate, decoder and artifact claims still match the moved certification modules, and its published-artifact and timeout paragraphs match clean_executor.py's coverage-sibling exclusion and its exit-124 timeout state, with every recorded link resolving at the new tree.",
+    "task": "261125-DEP-L22",
     "uncommitted": true
   },
   "document": "docs/reference/repository-certification-profile.md",
@@ -96,7 +96,7 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "1f9eab0bd48206a4615b4d2ee5267b32b2a487a9",
+      "blob": "519f771c5641f53166d6216714b448d1dc1c80a8",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -134,14 +134,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-30T19:59:45+01:00",
+    "at": "2026-11-30T21:24:22+01:00",
     "by": "agent",
     "effort": "unknown",
     "harness": "hermes",
-    "leaf": "261125-DEP-L17",
+    "leaf": "261125-DEP-L22",
     "model": "opencode-go:deepseek-v4.1-flash",
     "role": "curator",
-    "seat": "50224e6d-41eb-4ad6-9147-fc25751f44de",
+    "seat": "82e2effc-6d37-47ff-8c71-7825076594f8",
     "task": "261125-DEP",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"
