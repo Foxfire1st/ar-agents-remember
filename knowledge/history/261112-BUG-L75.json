@@ -1,0 +1,229 @@
+{
+  "closed": true,
+  "leaf": "261112-BUG-L75",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-11-30T19:17:25+01:00",
+      "by": "agent",
+      "effort": "unknown",
+      "harness": "hermes",
+      "leaf": "261112-BUG-L75",
+      "model": "opencode-go:deepseek-v4.1-flash",
+      "role": "curator",
+      "seat": "113c8bd7-6bfd-4f30-8b31-1940052095d4",
+      "task": "261112-BUG",
+      "unknown": {
+        "effort": "the launch receipt does not hold the effort"
+      }
+    },
+    "reviewer": {
+      "at": "2026-11-30T19:17:25+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "claude",
+      "leaf": "261112-BUG-L75",
+      "model": "claude-opus-5-5",
+      "role": "reviewer",
+      "seat": "9f6ac52e-555e-4eef-939f-b69d078ad635",
+      "task": "261112-BUG"
+    },
+    "round": 2,
+    "tree": "b904b82d4eedac25c1cbbeed4557c080ff32a055",
+    "verdictRef": "notes/reports/reviewer/9f6ac52e-555e-4eef-939f-b69d078ad635/261112-BUG-L75-memory-round1-verdict.md"
+  },
+  "rows": [
+    {
+      "disposition": "updated",
+      "id": "ROW-8V5HBS",
+      "items": [
+        "sha256:460da8d29b374483daac9c546bc2d56754bae844ad846c4446b42927a8de5cb7"
+      ],
+      "reason": "The Code Commentary now names the three languages commands in UNDOCUMENTED_COMMANDS, says why no role runs them, and names mcp/tests/test_role_instruction_corpus_policies.py as the second reader of the module.",
+      "sources": [
+        {
+          "blob": "552ff67180a06744fc31423b88c6fc9dba59c1a9",
+          "path": "mcp/test_support/agents_remember_test_support/testing/instruction_consistency.py"
+        }
+      ],
+      "subject": "onboarding:mcp/test_support/agents_remember_test_support/testing/instruction_consistency.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ff2eae976c861e510be5083bd447b0c14b1bfbf3",
+            "content": "sha256:6b913a962edfb4ea09a325079537c15f5f34ee97a77e4ea4f218b32e6b82d28f",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_knowledge_gate_and_worklist_explanations_cover_actual_landing_steps"
+            },
+            "path": "mcp/tests/test_role_instruction_corpus_policies.py"
+          },
+          "before": "absent",
+          "id": "PRF-147CG5"
+        },
+        {
+          "after": {
+            "blob": "e11849e74e6e0054bc9cf868807009c49904a6c2",
+            "content": "sha256:7ebc8f32780cbff9f1bc2c49b15a4a52b435d33acc025092ea328458ad3b4e9f",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_complete_instruction_documentation_and_registered_descriptions"
+            },
+            "path": "mcp/tests/test_instruction_consistency.py"
+          },
+          "before": "absent",
+          "id": "PRF-5Z0EFX"
+        },
+        {
+          "after": {
+            "blob": "ff2eae976c861e510be5083bd447b0c14b1bfbf3",
+            "content": "sha256:e8e53dcbf89910601bf40f53134d6375774a18c728a5ab2f7294d0da5c27d508",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_each_public_command_requires_its_documentation_owner"
+            },
+            "path": "mcp/tests/test_role_instruction_corpus_policies.py"
+          },
+          "before": "absent",
+          "id": "PRF-XDFQ22"
+        },
+        {
+          "after": {
+            "blob": "552ff67180a06744fc31423b88c6fc9dba59c1a9",
+            "content": "sha256:ee097f41ce0a9a077a328141b956c0a5e78c2afb3357401225c7330efef74c57",
+            "locator": {
+              "kind": "symbol",
+              "name": "UNDOCUMENTED_COMMANDS"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/instruction_consistency.py"
+          },
+          "before": {
+            "blob": "521dc573b61f9f6dd672ae42fb94abfcbde5e781",
+            "content": "sha256:7ad06254b8b11a29ef49fa411dc4208e2b782041704eb8b32cffe77554eac21a",
+            "locator": {
+              "kind": "symbol",
+              "name": "UNDOCUMENTED_COMMANDS"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/instruction_consistency.py"
+          },
+          "id": "RLZ-3FRRQP"
+        },
+        {
+          "after": {
+            "blob": "552ff67180a06744fc31423b88c6fc9dba59c1a9",
+            "content": "sha256:5c0f8ecbb0cdbde47fcbbe6ed8dc1c9cec0d36502d9d70c94982fdb70c41f9a5",
+            "locator": {
+              "kind": "symbol",
+              "name": "assert_public_command_reference"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/instruction_consistency.py"
+          },
+          "before": {
+            "blob": "521dc573b61f9f6dd672ae42fb94abfcbde5e781",
+            "content": "sha256:5c0f8ecbb0cdbde47fcbbe6ed8dc1c9cec0d36502d9d70c94982fdb70c41f9a5",
+            "locator": {
+              "kind": "symbol",
+              "name": "assert_public_command_reference"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/instruction_consistency.py"
+          },
+          "id": "RLZ-MRXRMP"
+        },
+        {
+          "after": {
+            "blob": "c6db9462ea5be8d931ef5515d12b7894d8931064",
+            "content": "sha256:d14679424591cb028f80d83921b38008575608e8843f6bf355fbdbf933177198",
+            "locator": {
+              "end": 920,
+              "kind": "line_range",
+              "start": 909
+            },
+            "path": "docs/reference/settings-json.md"
+          },
+          "before": "absent",
+          "id": "RLZ-XBJYNP"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-CEW6A9",
+      "items": [
+        "sha256:365c1427ebc14f7c1fe6ec93d9ee012565fc6767221cccac9c3f981ad45dbfb6"
+      ],
+      "reason": "BUG-R75 v1 amendment item 2 added languages, languages scan and languages warm to UNDOCUMENTED_COMMANDS, so the designed exclusion now covers thirteen command names and the check refuses a row for each of them. Evidence (BUG-R75@v1 amendment item 2): mcp/tests/test_role_instruction_corpus_policies.py::test_knowledge_gate_and_worklist_explanations_cover_actual_landing_steps passes on freeze tree 59d8bd4d5f597111e57cfbbe44d303acb2c71fc6 (failed on base 757ddbffc with AssertionError: languages); whole-parser check over 33 public commands: failing none, assert_public_command_reference PASS (scratch whole-parser-after.txt, freeze-checks.txt)",
+      "revision": 5,
+      "subject": "INV-SJ6T7P"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-TTN9D5",
+      "items": [
+        "sha256:4dccc66a5d7767345cc9f6504884c9a42912d6be884466249f671e57557ee990"
+      ],
+      "reason": "The overview describes the instruction helpers and their route in general terms. The set's membership change leaves its text true.",
+      "sources": [
+        {
+          "blob": "552ff67180a06744fc31423b88c6fc9dba59c1a9",
+          "path": "mcp/test_support/agents_remember_test_support/testing/instruction_consistency.py"
+        }
+      ],
+      "subject": "onboarding:mcp/test_support/agents_remember_test_support/testing/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "552ff67180a06744fc31423b88c6fc9dba59c1a9",
+            "content": "sha256:ee097f41ce0a9a077a328141b956c0a5e78c2afb3357401225c7330efef74c57",
+            "locator": {
+              "kind": "symbol",
+              "name": "UNDOCUMENTED_COMMANDS"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/instruction_consistency.py"
+          },
+          "before": {
+            "blob": "521dc573b61f9f6dd672ae42fb94abfcbde5e781",
+            "content": "sha256:7ad06254b8b11a29ef49fa411dc4208e2b782041704eb8b32cffe77554eac21a",
+            "locator": {
+              "kind": "symbol",
+              "name": "UNDOCUMENTED_COMMANDS"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/instruction_consistency.py"
+          },
+          "id": "RLZ-YNAVT0"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-X0ZXAJ",
+      "items": [
+        "sha256:79c7f6c9f2b1c27cbafff189ca3c2d31d7c2d747bb3a39e2b9f303c3a4e729a3"
+      ],
+      "reason": "The three languages names were added to UNDOCUMENTED_COMMANDS above this entry's anchor. The symbol moved down four lines and the rule text still holds for explainer-browser.",
+      "revision": 1,
+      "subject": "INV-Q3GMWZ"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:65eb5b9c59ff82d6b92560bc3b24dd66320b4dd58e0ab161286ae5ba2cb12135",
+      "record": "INV-SJ6T7P",
+      "revision": 5,
+      "writer": {
+        "at": "2026-11-30T17:56:50+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261112-BUG-L75",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "113c8bd7-6bfd-4f30-8b31-1940052095d4",
+        "task": "261112-BUG",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    }
+  ]
+}
