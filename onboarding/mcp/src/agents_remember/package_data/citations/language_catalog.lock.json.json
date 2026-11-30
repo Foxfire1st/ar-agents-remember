@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "ce880c37f7f779c36a9be9aff41640f801e5e359",
-        "content": "sha256:ceae79326d52c6a7b990e1c88d65cde233d3822094db1454e345e39d5d15e898",
+        "blob": "ec62aaa3f6ed28b2cc9fb1ebbe9fbfad4cf1a690",
+        "content": "sha256:6027532db62cec65e9208e8b98c2186fb982f146314ff6017096a6347ada3a10",
         "locator": {
           "kind": "file"
         }
@@ -20,8 +20,8 @@
     },
     {
       "anchor": {
-        "blob": "ce880c37f7f779c36a9be9aff41640f801e5e359",
-        "content": "sha256:ceae79326d52c6a7b990e1c88d65cde233d3822094db1454e345e39d5d15e898",
+        "blob": "ec62aaa3f6ed28b2cc9fb1ebbe9fbfad4cf1a690",
+        "content": "sha256:6027532db62cec65e9208e8b98c2186fb982f146314ff6017096a6347ada3a10",
         "locator": {
           "kind": "file"
         }
@@ -38,12 +38,12 @@
   ],
   "references": {
     "1": {
-      "note": "The lockfile pins `schema` (`ar-language-catalog/v1`), `treeSitter` version `0.26.1` (`minAbi: 13`, `maxAbi: 15`), reserved `.lean`, ambiguous suffixes (including `.h`, `.m`, `.v`, `.scm`), `tree-sitter-language-pack==0.13.0` wheels, 76 uniform `languages` entries (19 `pypi_wheel` with `highlightsQueries`, 56 `language_pack`, and `builtin_lean`), 9 `highlightLanguages` (8 `language_pack` + `yaml` `display_only`), and `displaySuffixes` (`.pyi` -> `python`).\n\nAnchor: whole file",
+      "note": "The lockfile pins `schema` (`ar-language-catalog/v1`), `treeSitter` version `0.27.0` (`minAbi: 13`, `maxAbi: 15`), reserved `.lean`, ambiguous suffixes (including `.h`, `.m`, `.v`, `.scm`), `tree-sitter-language-pack==0.13.0` wheels, 76 uniform `languages` entries (19 `pypi_wheel` with `highlightsQueries`, 56 `language_pack`, and `builtin_lean`), 9 `highlightLanguages` (8 `language_pack` + `yaml` `display_only`), and `displaySuffixes` (`.pyi` -> `python`).\n\nAnchor: whole file",
       "targets": [
         {
           "anchor": {
-            "blob": "ce880c37f7f779c36a9be9aff41640f801e5e359",
-            "content": "sha256:ceae79326d52c6a7b990e1c88d65cde233d3822094db1454e345e39d5d15e898",
+            "blob": "ec62aaa3f6ed28b2cc9fb1ebbe9fbfad4cf1a690",
+            "content": "sha256:6027532db62cec65e9208e8b98c2186fb982f146314ff6017096a6347ada3a10",
             "locator": {
               "kind": "file"
             }

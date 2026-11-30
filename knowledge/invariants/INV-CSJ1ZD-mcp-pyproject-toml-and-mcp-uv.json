@@ -9,7 +9,7 @@
   },
   "applicability": "Packaging metadata (mcp/pyproject.toml, mcp/uv.lock), internal grammar consumers (canvas/kit_references.py, review_memo_store.py), Dagger candidate/portable containers, post-transaction bootstrap (scripts/bootstrap-mcp-venv.sh), pytest HOME isolation (mcp/tests/conftest.py), and process-state reset registration (global_state.py).",
   "conditions": [
-    "mcp/pyproject.toml and mcp/uv.lock depend only on core tree-sitter==0.26.1 with zero privileged tree-sitter-* grammar packages.",
+    "mcp/pyproject.toml and mcp/uv.lock depend only on the core tree-sitter runtime at the 0.27 line (>=0.27,<0.28; the lock resolves 0.27.0) with zero privileged tree-sitter-* grammar packages.",
     "Internal consumers load grammars and compute memo namespaces through the uniform catalog seam instead of direct tree_sitter_* imports.",
     "Dagger containers mount and warm AR_LANGUAGE_CACHE, bootstrap-mcp-venv.sh pre-warms strictly after trap - EXIT outside the venv transaction, conftest.py preserves host AR_LANGUAGE_CACHE across HOME isolation, and global_state.py registers all new module caches."
   ],
@@ -28,20 +28,23 @@
     "leaf": "261112-KNO-L11",
     "task": "261112-KNO"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
   "statement": "mcp/pyproject.toml and mcp/uv.lock declare zero privileged tree-sitter-* grammar packages (only core tree-sitter), all internal consumers load grammars through the uniform catalog seam, wheel packaging ships the lock and query files, and Dagger, certification rails, post-transaction bootstrap, and pytest pre-warm and share AR_LANGUAGE_CACHE.",
   "supersedes": [],
   "title": "Zero tree-sitter-* venv deps with shared AR_LANGUAGE_CACHE pre-warm",
   "writer": {
-    "at": "2026-11-27T21:03:08+01:00",
+    "at": "2026-11-30T14:09:37+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261112-KNO-L11",
-    "model": "gemini-4-neon-high",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L13",
+    "model": "opencode-go:deepseek-v4.1-flash",
     "role": "curator",
-    "seat": "c9c2f2d2-1ee8-5762-8204-92ac38c65042",
-    "task": "261112-KNO"
+    "seat": "6cab59e4-ec38-47a9-9c44-bad035b7c979",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
   }
 }

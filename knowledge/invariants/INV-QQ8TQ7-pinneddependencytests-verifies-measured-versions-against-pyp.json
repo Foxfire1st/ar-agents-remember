@@ -8,7 +8,7 @@
   },
   "applicability": "Catalog tree-sitter dependency pin checks in PinnedDependencyTests and qualified symbol lookups in read_anchors._defining_extents and extents.qualified_spans.",
   "conditions": [
-    "language_catalog.load_language_catalog().tree_sitter.version aligns tree-sitter at 0.26.1 with mcp/pyproject.toml, mcp/uv.lock, and the installed distribution, with zero tree-sitter-* grammar package dependencies.",
+    "language_catalog.load_language_catalog().tree_sitter.version aligns tree-sitter at 0.27.0 with mcp/pyproject.toml, mcp/uv.lock, and the installed distribution, with zero tree-sitter-* grammar package dependencies.",
     "PinnedDependencyTests verifies the catalog tree-sitter pin, dependency purity, and default catalog provider query compilation without dead OFFLINE_PROBE code.",
     "read_anchors._defining_extents delegates to extents.qualified_spans so recorded-anchor reads apply the same enclosing-holder containment as writer and conversion."
   ],
@@ -27,20 +27,23 @@
     "leaf": "261112-KNO-L10",
     "task": "261112-KNO"
   },
-  "revision": 2,
+  "revision": 3,
   "schema": "ar-invariant/v1",
-  "statement": "PinnedDependencyTests verifies the bundled language catalog's tree-sitter pin (0.26.1) against pyproject.toml, uv.lock, and the installed wheel, enforces zero privileged tree-sitter-* grammar dependencies, checks query compilation across default catalog providers without dead OFFLINE_PROBE, and read_anchors._defining_extents shares extents.qualified_spans holder-containment semantics.",
+  "statement": "PinnedDependencyTests verifies the bundled language catalog's tree-sitter pin (0.27.0) against pyproject.toml, uv.lock, and the installed wheel, enforces zero privileged tree-sitter-* grammar dependencies, checks query compilation across default catalog providers without dead OFFLINE_PROBE, and read_anchors._defining_extents shares extents.qualified_spans holder-containment semantics.",
   "supersedes": [],
   "title": "Catalog tree-sitter pin matches lock/wheel and read_anchors shares containment",
   "writer": {
-    "at": "2026-11-27T21:03:08+01:00",
+    "at": "2026-11-30T14:09:37+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261112-KNO-L11",
-    "model": "gemini-4-neon-high",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L13",
+    "model": "opencode-go:deepseek-v4.1-flash",
     "role": "curator",
-    "seat": "c9c2f2d2-1ee8-5762-8204-92ac38c65042",
-    "task": "261112-KNO"
+    "seat": "6cab59e4-ec38-47a9-9c44-bad035b7c979",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
   }
 }

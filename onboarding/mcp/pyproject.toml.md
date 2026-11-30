@@ -100,7 +100,7 @@ the source rather than being repeated here; it is the same string
 
 ### Parser Runtime Pin And External Grammar Catalog
 
-Core dependencies pin only `tree-sitter==0.26.1`; no `tree-sitter-*` language grammar wheel is declared in `mcp/pyproject.toml` or `mcp/uv.lock`. All language grammar wheels (and `tree-sitter-language-pack` wheels) are pinned with per-platform URLs and SHA-256 digests in `mcp/src/agents_remember/package_data/citations/language_catalog.lock.json` and installed lazily on demand into the external language cache (`AR_LANGUAGE_CACHE` or `${XDG_STATE_HOME:-~/.local/state}/agents-remember/grammars`) without mutating the MCP venv.
+Core dependencies declare only the `tree-sitter` runtime at the 0.27 line (`>=0.27,<0.28`, with the lock resolving 0.27.0); no `tree-sitter-*` language grammar wheel is declared in `mcp/pyproject.toml` or `mcp/uv.lock`. All language grammar wheels (and `tree-sitter-language-pack` wheels) are pinned with per-platform URLs and SHA-256 digests in `mcp/src/agents_remember/package_data/citations/language_catalog.lock.json` and installed lazily on demand into the external language cache (`AR_LANGUAGE_CACHE` or `${XDG_STATE_HOME:-~/.local/state}/agents-remember/grammars`) without mutating the MCP venv.
 
 ### The SQLite Binding Is A Binary Wheel With A Build-Time Capability
 

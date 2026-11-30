@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "d6f288434f6eea3283b79236b831a66da28bf650",
+        "blob": "94c84753480b41e36d3a79c301abb52d78b11422",
         "content": "sha256:b709e12588b9a031c2aa46aa17c9930c79b942bb30c258d7bd059476f92a3962",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "d6f288434f6eea3283b79236b831a66da28bf650",
+        "blob": "94c84753480b41e36d3a79c301abb52d78b11422",
         "content": "sha256:659a179906f3f2fcf803a28a9bed96e74b1be287b75ce11f76fdc2bed06cf03c",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "d6f288434f6eea3283b79236b831a66da28bf650",
+        "blob": "94c84753480b41e36d3a79c301abb52d78b11422",
         "content": "sha256:c4c3ee2266a943958a7f6bf55657d7b968b90d59ec5a47579919322791f4b12b",
         "locator": {
           "kind": "symbol",
@@ -54,8 +54,8 @@
     },
     {
       "anchor": {
-        "blob": "d6f288434f6eea3283b79236b831a66da28bf650",
-        "content": "sha256:84660cbffb89327cb7b97af224871a1d148bd371eb74cefcecf214609e8779b5",
+        "blob": "94c84753480b41e36d3a79c301abb52d78b11422",
+        "content": "sha256:f7f526ee2d98d8a5bb3e4014494755c9e48dbed164fab6c03e99180b2e06c55f",
         "locator": {
           "kind": "symbol",
           "name": "test_dependency_purity_pyproject_uv_lock_and_zero_hardcoded_language_lists"
@@ -71,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "d6f288434f6eea3283b79236b831a66da28bf650",
+        "blob": "94c84753480b41e36d3a79c301abb52d78b11422",
         "content": "sha256:26e291d9cf8db16a44a88481ad91e82733b82a36b02682f60ceb0cfd34513a3b",
         "locator": {
           "kind": "symbol",
@@ -88,7 +88,7 @@
     },
     {
       "anchor": {
-        "blob": "d6f288434f6eea3283b79236b831a66da28bf650",
+        "blob": "94c84753480b41e36d3a79c301abb52d78b11422",
         "content": "sha256:3de4dec57917bc9755ab0cbcc663639df6b07731a5fb94f452641e198f768701",
         "locator": {
           "kind": "symbol",
@@ -105,7 +105,7 @@
     },
     {
       "anchor": {
-        "blob": "d6f288434f6eea3283b79236b831a66da28bf650",
+        "blob": "94c84753480b41e36d3a79c301abb52d78b11422",
         "content": "sha256:45d338d9cb0ca3633c6e4b4a93c8aaf3fe834cb1e28156083b8353e7e7dbd613",
         "locator": {
           "kind": "symbol",
@@ -122,7 +122,7 @@
     },
     {
       "anchor": {
-        "blob": "d6f288434f6eea3283b79236b831a66da28bf650",
+        "blob": "94c84753480b41e36d3a79c301abb52d78b11422",
         "content": "sha256:3dc69b2a5a5d62578ade1ca5fc11f150e11734b91fd382c97de2c7cc08a52774",
         "locator": {
           "kind": "symbol",
@@ -139,7 +139,7 @@
     },
     {
       "anchor": {
-        "blob": "d6f288434f6eea3283b79236b831a66da28bf650",
+        "blob": "94c84753480b41e36d3a79c301abb52d78b11422",
         "content": "sha256:91dfda107b213599535def493992d3a5d9d40cc7471b82531caad9db7dd7621f",
         "locator": {
           "kind": "symbol",
@@ -156,8 +156,8 @@
     },
     {
       "anchor": {
-        "blob": "d6f288434f6eea3283b79236b831a66da28bf650",
-        "content": "sha256:84660cbffb89327cb7b97af224871a1d148bd371eb74cefcecf214609e8779b5",
+        "blob": "94c84753480b41e36d3a79c301abb52d78b11422",
+        "content": "sha256:f7f526ee2d98d8a5bb3e4014494755c9e48dbed164fab6c03e99180b2e06c55f",
         "locator": {
           "kind": "symbol",
           "name": "test_dependency_purity_pyproject_uv_lock_and_zero_hardcoded_language_lists"
@@ -173,7 +173,7 @@
     },
     {
       "anchor": {
-        "blob": "d6f288434f6eea3283b79236b831a66da28bf650",
+        "blob": "94c84753480b41e36d3a79c301abb52d78b11422",
         "content": "sha256:14e2d7634f1189d49eecabd7131995641966608f77042495e6ff609393687043",
         "locator": {
           "kind": "symbol",
@@ -196,8 +196,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d6f288434f6eea3283b79236b831a66da28bf650",
-            "content": "sha256:84660cbffb89327cb7b97af224871a1d148bd371eb74cefcecf214609e8779b5",
+            "blob": "94c84753480b41e36d3a79c301abb52d78b11422",
+            "content": "sha256:f7f526ee2d98d8a5bb3e4014494755c9e48dbed164fab6c03e99180b2e06c55f",
             "locator": {
               "kind": "symbol",
               "name": "test_dependency_purity_pyproject_uv_lock_and_zero_hardcoded_language_lists"
@@ -212,7 +212,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d6f288434f6eea3283b79236b831a66da28bf650",
+            "blob": "94c84753480b41e36d3a79c301abb52d78b11422",
             "content": "sha256:91dfda107b213599535def493992d3a5d9d40cc7471b82531caad9db7dd7621f",
             "locator": {
               "kind": "symbol",
@@ -223,7 +223,7 @@
         },
         {
           "anchor": {
-            "blob": "d6f288434f6eea3283b79236b831a66da28bf650",
+            "blob": "94c84753480b41e36d3a79c301abb52d78b11422",
             "content": "sha256:3dc69b2a5a5d62578ade1ca5fc11f150e11734b91fd382c97de2c7cc08a52774",
             "locator": {
               "kind": "symbol",
@@ -234,7 +234,7 @@
         },
         {
           "anchor": {
-            "blob": "d6f288434f6eea3283b79236b831a66da28bf650",
+            "blob": "94c84753480b41e36d3a79c301abb52d78b11422",
             "content": "sha256:45d338d9cb0ca3633c6e4b4a93c8aaf3fe834cb1e28156083b8353e7e7dbd613",
             "locator": {
               "kind": "symbol",
@@ -250,7 +250,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d6f288434f6eea3283b79236b831a66da28bf650",
+            "blob": "94c84753480b41e36d3a79c301abb52d78b11422",
             "content": "sha256:14e2d7634f1189d49eecabd7131995641966608f77042495e6ff609393687043",
             "locator": {
               "kind": "symbol",
@@ -261,7 +261,7 @@
         },
         {
           "anchor": {
-            "blob": "d6f288434f6eea3283b79236b831a66da28bf650",
+            "blob": "94c84753480b41e36d3a79c301abb52d78b11422",
             "content": "sha256:c4c3ee2266a943958a7f6bf55657d7b968b90d59ec5a47579919322791f4b12b",
             "locator": {
               "kind": "symbol",
@@ -272,7 +272,7 @@
         },
         {
           "anchor": {
-            "blob": "d6f288434f6eea3283b79236b831a66da28bf650",
+            "blob": "94c84753480b41e36d3a79c301abb52d78b11422",
             "content": "sha256:26e291d9cf8db16a44a88481ad91e82733b82a36b02682f60ceb0cfd34513a3b",
             "locator": {
               "kind": "symbol",
@@ -288,7 +288,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d6f288434f6eea3283b79236b831a66da28bf650",
+            "blob": "94c84753480b41e36d3a79c301abb52d78b11422",
             "content": "sha256:b709e12588b9a031c2aa46aa17c9930c79b942bb30c258d7bd059476f92a3962",
             "locator": {
               "kind": "symbol",
@@ -299,7 +299,7 @@
         },
         {
           "anchor": {
-            "blob": "d6f288434f6eea3283b79236b831a66da28bf650",
+            "blob": "94c84753480b41e36d3a79c301abb52d78b11422",
             "content": "sha256:3de4dec57917bc9755ab0cbcc663639df6b07731a5fb94f452641e198f768701",
             "locator": {
               "kind": "symbol",
@@ -310,7 +310,7 @@
         },
         {
           "anchor": {
-            "blob": "d6f288434f6eea3283b79236b831a66da28bf650",
+            "blob": "94c84753480b41e36d3a79c301abb52d78b11422",
             "content": "sha256:659a179906f3f2fcf803a28a9bed96e74b1be287b75ce11f76fdc2bed06cf03c",
             "locator": {
               "kind": "symbol",
