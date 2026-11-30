@@ -1,0 +1,53 @@
+{
+  "admission": {
+    "criteria": [
+      "prevents_costly_mistake"
+    ],
+    "justification": "A stalled stdio session would otherwise hold the whole stress-durability lane until an outside timeout kills it, which is how the reported hangs ended twice before this bound existed."
+  },
+  "applicability": "Every run of the native stdio bounded-memory regression through the shared stdio driver.",
+  "conditions": [
+    "The whole session, from server start to server exit, is wrapped in one 1800-second asyncio timeout.",
+    "Each tool call is bounded at 300 seconds and initialize at 60 seconds.",
+    "An expiry fails with an AssertionError that names the stage; a call stage names the tool, its variant, the cycle and the position."
+  ],
+  "exclusions": [
+    "The fixture's own warm-index step has a separate 600-second bound outside the session bound.",
+    "A TimeoutError that did not expire the session bound is re-raised unchanged."
+  ],
+  "id": "INV-ES76S7",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "Forced-timeout run on tree 50e331467268d36949b18743b8b9fc8d8bd46b7b with the session bound set to 150 s by a scratch plugin: 'AssertionError: The native session passed its 150 s bound while calling memory_quality_check redacted at cycle 1 position 24', 1 failed in 200.01 s; report section 'Forced-timeout proof'."
+      ],
+      "path": "curator-handoff.json"
+    },
+    "handoffEntry": "BUG-R74@v1 §4 bound",
+    "leaf": "261112-BUG-L74",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The native stdio memory test bounds its whole server session at 1800 seconds, each call at 300 seconds and initialize at 60 seconds, and on expiry fails with a message that names the stage the session was in.",
+  "supersedes": [],
+  "title": "Native stdio memory session and calls are bounded, expiry names the stage",
+  "writer": {
+    "at": "2026-11-30T19:08:54+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "unknown",
+    "leaf": "261112-BUG-L74",
+    "model": "unknown",
+    "role": "unknown",
+    "seat": "unknown",
+    "task": "261112-BUG",
+    "unknown": {
+      "effort": "no launch receipt of the caller was found",
+      "harness": "no launch receipt of the caller was found",
+      "model": "no launch receipt of the caller was found",
+      "role": "this tool server was not launched for an agent",
+      "seat": "this tool server was not launched for an agent"
+    }
+  }
+}

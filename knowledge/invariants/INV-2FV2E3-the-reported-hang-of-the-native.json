@@ -1,0 +1,51 @@
+{
+  "admission": {
+    "criteria": [
+      "prevents_costly_mistake"
+    ],
+    "justification": "Without the comparison a slow run would be read as a code regression and the commits and SDK upgrade between the two dates re-investigated; the overlapping A/B shows the machine explains the doubling."
+  },
+  "applicability": "Interpreting the wall-clock time of the native stdio bounded-memory regression on the developer's machine.",
+  "conditions": [
+    "The same commit that passed in 230-238 seconds on 2026-11-27 took 533-552 seconds on 2026-11-30.",
+    "The alternating A/B runs overlap: 757ddbffc took 478 and 720 seconds, and 9bcd8e664 took 533 and 552 seconds.",
+    "Every reported hang used a 300-second outside timeout while the server was in a tool call."
+  ],
+  "exclusions": [
+    "No cause beyond machine load is claimed; the per-call slowdown was spread evenly.",
+    "No quiet-machine measurement exists for the 2026-11-27 runs.",
+    "The 1800-second session bound is a guard, not a target duration."
+  ],
+  "id": "INV-2FV2E3",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "Alternating A/B of 9bcd8e664 (BUG-L64 landed) and 757ddbffc from clean clones: 478, 552, 720, 533 s; machine snapshot load 11-26 on 20 CPUs, 36 tool servers, 26.6 GiB swap; faulthandler samples of a busy executor thread at about 95 percent CPU; report section 'Root cause'."
+      ],
+      "path": "curator-handoff.json"
+    },
+    "handoffEntry": "BUG-R74@v1 cause",
+    "leaf": "261112-BUG-L74",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The reported hang of the native stdio memory test was its run time under machine load, not a deadlock and not a commit: the same commit that passed in 230-238 seconds on 2026-11-27 took 533-552 seconds on the loaded machine of 2026-11-30, today's base took 478-720 seconds, and every hang report used a 300-second outside timeout while the server was busy in a tool call.",
+  "status": "retired",
+  "supersedes": [],
+  "title": "Native stdio test duration followed machine load, not a commit",
+  "writer": {
+    "at": "2026-11-30T19:49:16+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261112-BUG-L74",
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "role": "curator",
+    "seat": "c3a09791-3f0b-404c-bb63-aefd10f66534",
+    "task": "261112-BUG",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}
