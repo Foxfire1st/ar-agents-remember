@@ -1,0 +1,108 @@
+{
+  "path": "mcp/src/agents_remember/worktrees/modules/git_stash.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "ae9e9e4d7e33c7702cd406260bab3e25d080edc1",
+        "content": "sha256:3d73c5ee2a5766d6a8b150cf0859b57aa243f5c0b1eff78d4911364315609341",
+        "locator": {
+          "kind": "symbol",
+          "name": "drop_stash_commit"
+        }
+      },
+      "id": "RLZ-SMY9N4",
+      "invariant": "INV-2FMHMB",
+      "origin": {
+        "handoffEntry": "L78 W-1",
+        "leaf": "261112-BUG-L78"
+      },
+      "rationale": "The one place that turns a commit identity into git's position-only drop and repairs a drop that hit a moved position.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "ae9e9e4d7e33c7702cd406260bab3e25d080edc1",
+        "content": "sha256:c2f6f90ee999ca2e47cc3500a2e5b02c447b71a7702f0173645652e0eaf23250",
+        "locator": {
+          "kind": "symbol",
+          "name": "_drop_at"
+        }
+      },
+      "id": "RLZ-YFRJW2",
+      "invariant": "INV-2FMHMB",
+      "origin": {
+        "handoffEntry": "L78 W-1",
+        "leaf": "261112-BUG-L78"
+      },
+      "rationale": "Judges one git stash drop against the stack read before and after it: done, retry after a move, store back a wrongly dropped entry, or raise on an unchanged stack.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "The stack is listed with each entry's position, commit and subject; an unreadable stack raises with Git's words.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ae9e9e4d7e33c7702cd406260bab3e25d080edc1",
+            "content": "sha256:ac971e9aa7c782e29273fb54832d735578c126e0034413563b8f786d6340f23e",
+            "locator": {
+              "kind": "symbol",
+              "name": "list_stash_entries"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "A drop names its entry by commit, holds the per-repository stash lock for one list-and-drop, and reads the position again before each attempt.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ae9e9e4d7e33c7702cd406260bab3e25d080edc1",
+            "content": "sha256:3d73c5ee2a5766d6a8b150cf0859b57aa243f5c0b1eff78d4911364315609341",
+            "locator": {
+              "kind": "symbol",
+              "name": "drop_stash_commit"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "One drop is judged against the stack before and after it: retried after a move, a wrongly dropped entry stored back, a still-listed entry dropped again, an unchanged refusal raised.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ae9e9e4d7e33c7702cd406260bab3e25d080edc1",
+            "content": "sha256:c2f6f90ee999ca2e47cc3500a2e5b02c447b71a7702f0173645652e0eaf23250",
+            "locator": {
+              "kind": "symbol",
+              "name": "_drop_at"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "The lock resource lives in the repository's common Git directory, shared by all its worktrees.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ae9e9e4d7e33c7702cd406260bab3e25d080edc1",
+            "content": "sha256:a404a5b73a594419992963c1b82b4d28e06c4c44c10bf27a9c12dacea065267b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_stack_lock"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

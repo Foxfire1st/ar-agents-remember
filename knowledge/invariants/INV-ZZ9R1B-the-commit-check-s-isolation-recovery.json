@@ -1,0 +1,50 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Realized in commit_check_isolation_stash.py and landing_commit_check.py and proved by the parallel recovery test; popping the shared top accepted by its message gave one worktree another worktree's staged and untracked work."
+  },
+  "applicability": "Recovery of the gate's isolation stash after a stopped commit-check hook run in any worktree of the repository.",
+  "conditions": [
+    "The baseline, the head and every stash entry's commit, is read before the hook is spawned.",
+    "The entry taken back is new since the run started, carries the gate message, has the run's head as first parent, the run's index tree as index parent and the run's tracked regular-file blobs as its tree.",
+    "It is applied and dropped by its commit; an own entry applied back whose drop failed refuses as stash-undropped, any unproven entry as stash-left."
+  ],
+  "exclusions": [
+    "Another run whose start holds exactly the same head, index and bytes; its entry is byte-identical to this run's.",
+    "Symlinks and paths Git cannot hash are left out of the byte comparison.",
+    "The gate script's own restore in .githooks/_gate.sh, which still reads the stack top."
+  ],
+  "id": "INV-ZZ9R1B",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_sync_stash_ownership.py::test_two_commit_check_recoveries_in_parallel_each_take_back_their_own_entry; mcp/tests/test_landing_commit_check.py::StashRecoveryTests; mcp/tests/test_sync_stash_ownership.py::test_an_applied_entry_whose_drop_fails_is_named_as_applied_not_left_alone; 30 consecutive parallel repeats on freeze 3",
+        "mcp/tests/test_sync_stash_ownership.py::test_an_applied_entry_whose_drop_fails_is_named_as_applied_not_left_alone"
+      ],
+      "path": "l78-handoff.json"
+    },
+    "handoffEntry": "BUG-R78@v1 item 4",
+    "leaf": "261112-BUG-L78",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The commit check's isolation recovery takes back only the gate stash entry its own hook run provably created: new since the run started, carrying the gate message, with the run's head as first parent, the run's index tree as index parent and the run's tracked worktree bytes as its tree; it applies and drops that entry by its commit, names and leaves alone any entry it cannot prove its own, and where its own entry was applied back but the drop failed it refuses with stash-undropped, saying the work is back and the entry must not be applied again.",
+  "supersedes": [],
+  "title": "Commit-check isolation recovery takes back only its own run's gate entry",
+  "writer": {
+    "at": "2026-11-30T22:39:33+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L78",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "6a165187-1b29-4575-aa3e-2c0369343be8",
+    "task": "261112-BUG"
+  }
+}

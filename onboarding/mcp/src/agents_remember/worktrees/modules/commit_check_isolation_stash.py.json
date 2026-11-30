@@ -1,0 +1,108 @@
+{
+  "path": "mcp/src/agents_remember/worktrees/modules/commit_check_isolation_stash.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "02d354301132eed5e6a42142c2c2089eacaa2af2",
+        "content": "sha256:0362c86492bb5da483938275f7108d27c8916e4a2df9e2b71bb7752b1401a54c",
+        "locator": {
+          "kind": "symbol",
+          "name": "_holds_run_start"
+        }
+      },
+      "id": "RLZ-07SDMY",
+      "invariant": "INV-ZZ9R1B",
+      "origin": {
+        "handoffEntry": "BUG-R78@v1 item 4",
+        "leaf": "261112-BUG-L78"
+      },
+      "rationale": "Holds the byte-level comparison that makes an entry provably this run's: head, index tree and every tracked regular file's worktree blob.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "02d354301132eed5e6a42142c2c2089eacaa2af2",
+        "content": "sha256:c9600fe18442431f5deec0399a7e8732422fe72fb33683bb060fe92a6373dadf",
+        "locator": {
+          "kind": "symbol",
+          "name": "recover_isolation_stash"
+        }
+      },
+      "id": "RLZ-T7M0T6",
+      "invariant": "INV-ZZ9R1B",
+      "origin": {
+        "handoffEntry": "BUG-R78@v1 item 4",
+        "leaf": "261112-BUG-L78"
+      },
+      "rationale": "Chooses the entry to take back from the stash list by the run-start proof instead of popping the shared top accepted by its message (Issues row 3).",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "The baseline is the head and every stash entry's commit before the hook runs.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "02d354301132eed5e6a42142c2c2089eacaa2af2",
+            "content": "sha256:c9b3ef164bc1de415664ea5de5073112dcacc3777e8edbbe96a61d2615d99281",
+            "locator": {
+              "kind": "symbol",
+              "name": "stash_baseline"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Only the one new gate entry holding the run's head, index tree and tracked bytes is taken back; anything else is named and left alone.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "02d354301132eed5e6a42142c2c2089eacaa2af2",
+            "content": "sha256:c9600fe18442431f5deec0399a7e8732422fe72fb33683bb060fe92a6373dadf",
+            "locator": {
+              "kind": "symbol",
+              "name": "recover_isolation_stash"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "An entry is this run's only when its first parent, index tree and regular-file blobs equal the run's start.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "02d354301132eed5e6a42142c2c2089eacaa2af2",
+            "content": "sha256:0362c86492bb5da483938275f7108d27c8916e4a2df9e2b71bb7752b1401a54c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_holds_run_start"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "The take-back applies and drops by commit and marks an applied entry whose drop failed.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "02d354301132eed5e6a42142c2c2089eacaa2af2",
+            "content": "sha256:c845cca3122e3c01d714c495c4d940516b8c3c1dd0b3280e94d9f868cbeca204",
+            "locator": {
+              "kind": "symbol",
+              "name": "_take_back"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

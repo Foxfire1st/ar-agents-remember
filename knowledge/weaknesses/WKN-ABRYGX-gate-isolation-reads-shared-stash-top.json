@@ -1,0 +1,41 @@
+{
+  "anchor": {
+    "blob": "659a38ec04220822e81341aef0f77c0357f31b6e",
+    "content": "sha256:cbde55be37dd090d97b0a60fe47b2c1d224d4a497068d8b2828fbd0ff0d600c1",
+    "locator": {
+      "end": 446,
+      "kind": "line_range",
+      "start": 409
+    },
+    "path": ".githooks/_gate.sh"
+  },
+  "id": "WKN-ABRYGX",
+  "kind": "fault",
+  "origin": {
+    "handoff": {
+      "path": "l78-handoff.json"
+    },
+    "handoffEntry": "gate-stash-top",
+    "leaf": "261112-BUG-L78",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-weakness/v1",
+  "seen": {
+    "role": "worker",
+    "task": "261112-BUG-L78"
+  },
+  "state": "open",
+  "statement": "The repository gate .githooks/_gate.sh reads refs/stash after its own git stash push --keep-index and pops the top at restore, so another worktree's gate push landing in that window makes it take back the other worktree's entry.",
+  "writer": {
+    "at": "2026-11-30T22:36:03+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L78",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "6a165187-1b29-4575-aa3e-2c0369343be8",
+    "task": "261112-BUG"
+  }
+}
