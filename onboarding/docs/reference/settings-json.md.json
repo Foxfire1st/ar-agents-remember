@@ -40,6 +40,25 @@
     {
       "anchor": {
         "blob": "c6db9462ea5be8d931ef5515d12b7894d8931064",
+        "content": "sha256:d14679424591cb028f80d83921b38008575608e8843f6bf355fbdbf933177198",
+        "locator": {
+          "end": 920,
+          "kind": "line_range",
+          "start": 909
+        }
+      },
+      "id": "RLZ-XBJYNP",
+      "invariant": "INV-SJ6T7P",
+      "origin": {
+        "handoffEntry": "BUG-R75@v1 amendment item 2",
+        "leaf": "261112-BUG-L75"
+      },
+      "rationale": "The Language Configuration section tells a person at the installation to run languages scan and languages warm, which is why the command needs no row in the agents' command table.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "c6db9462ea5be8d931ef5515d12b7894d8931064",
         "content": "sha256:ae567a364dc0f50d8eff1c90069a47cd12515f3fd2995e160ca642105c8c4ec2",
         "locator": {
           "end": 891,
