@@ -18,6 +18,4 @@ The digest identifies a request, not a receipt, a host call or a launch success.
 
 ## Evidence
 
-| Finding | Anchor | Source |
-| --- | --- | --- |
-| The request digest binds the selection to the override and an explicit step-up, and drops an empty feature map. | `def request_digest` | mcp/src/agents_remember/cli/role_launch_request_digest.py:10-32 |
+- The request digest binds the selection to the override and an explicit step-up, and drops an empty feature map. [1]

@@ -1,0 +1,241 @@
+{
+  "attempt": 2,
+  "closed": true,
+  "leaf": "261130-FEA-L1",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-01T00:42:41+01:00",
+      "by": "agent",
+      "effort": "unknown",
+      "harness": "hermes",
+      "leaf": "261130-FEA-L1",
+      "model": "opencode-go:deepseek-v4.1-flash",
+      "role": "curator",
+      "seat": "b53eb1fd-a9e5-4799-b90b-95cb3d71fb90",
+      "task": "261130-FEA",
+      "unknown": {
+        "effort": "the launch receipt does not hold the effort"
+      }
+    },
+    "reviewer": {
+      "at": "2026-12-01T00:42:41+01:00",
+      "by": "agent",
+      "effort": "unknown",
+      "harness": "hermes",
+      "leaf": "261130-FEA-L1",
+      "model": "opencode-go:deepseek-v4.1-flash",
+      "role": "reviewer",
+      "seat": "8b7f1f36-0c58-4fcd-b9c0-2181b67b851c",
+      "task": "261130-FEA",
+      "unknown": {
+        "effort": "the launch receipt does not hold the effort"
+      }
+    },
+    "round": 3,
+    "tree": "7a53712e6992b184ee5dacae7b72b4231d65efaf",
+    "verdictRef": "notes/reports/reviewer/8b7f1f36-0c58-4fcd-b9c0-2181b67b851c/261130-FEA-L1-memory-verdict-r3.md"
+  },
+  "rows": [
+    {
+      "deferralIds": [
+        "DFR-GAXYQ0"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-1YEDW6",
+      "items": [
+        "sha256:392d830c3dd7742f33c8cda85f168a83df3f2f7a9494ab34a0cfa607e08813f0"
+      ],
+      "reason": "Corrected the dependent record: the prior task's confirmation stands and the known docs/concepts.md passage is re-deferred onto the line candidate blob without editing the document.",
+      "revision": 42,
+      "subject": "DPD-71WYH4"
+    },
+    {
+      "deferralIds": [
+        "DFR-RXEH97"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-5DA4CY",
+      "items": [
+        "sha256:ed78e3c2416037e956ebd461c3f3ca9529b100868e7f3588a65e676a1f38c126"
+      ],
+      "reason": "Corrected the dependent record: the prior task's confirmation stands and the known packaged runtime docs/tool-details.md passage is re-deferred onto the line candidate blob without editing the document.",
+      "revision": 29,
+      "subject": "DPD-NGC2F6"
+    },
+    {
+      "deferralIds": [
+        "DFR-ERFG3Z"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-67FTJG",
+      "items": [
+        "sha256:53513f7df68fd85689f8c0c941fc9513d88d67767c54229da291254f71179a60"
+      ],
+      "reason": "Corrected the dependent record: the prior task's confirmation stands and the known docs/reference/mcp-tools.md passage is re-deferred onto the line candidate blob without editing the document.",
+      "revision": 39,
+      "subject": "DPD-X6G7K3"
+    },
+    {
+      "deferralIds": [
+        "DFR-VP0TBB"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-8QNQX6",
+      "items": [
+        "sha256:fd01a10168bb3f35ec598fc13c56496b6d75441e367ee822af432f399ea18813"
+      ],
+      "reason": "Corrected the dependent record: the prior task's confirmation stands and the known docs/tool-details.md passage is re-deferred onto the line candidate blob without editing the document.",
+      "revision": 27,
+      "subject": "DPD-10YCT2"
+    },
+    {
+      "deferralIds": [
+        "DFR-78YMFH"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-EKKTQS",
+      "items": [
+        "sha256:c87e60fbe4fee66d1459d8e0432f8d33de3fdc8dee40bdb7e9c4d61cc54ade8c"
+      ],
+      "reason": "Corrected the dependent record: the prior task's confirmation stands and the known docs/getting-started.md passage is re-deferred onto the line candidate blob without editing the document.",
+      "revision": 24,
+      "subject": "DPD-MQCJK4"
+    },
+    {
+      "deferralIds": [
+        "DFR-8P3E7A"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-TC1J2V",
+      "items": [
+        "sha256:442b6e7359fb424413e1c2f6f34ad70dfb815db3f963fe6277a92ffd66a7ec7d"
+      ],
+      "reason": "Corrected the dependent record: the prior task's confirmation stands and the known docs/features.md passage is re-deferred onto the line candidate blob without editing the document.",
+      "revision": 46,
+      "subject": "DPD-EG5TYT"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:18568565e4eae5c1afd617cba9d62db02a3e80dff72a03aaf85fe9b4f8f2458a",
+      "record": "DPD-10YCT2",
+      "revision": 27,
+      "writer": {
+        "at": "2026-12-01T00:13:30+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261130-FEA-L1",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "b53eb1fd-a9e5-4799-b90b-95cb3d71fb90",
+        "task": "261130-FEA",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:2d08c9e0f3a938210cff487cdd37691de29623453f1e2d0105f7da99b861fe6b",
+      "record": "DPD-71WYH4",
+      "revision": 42,
+      "writer": {
+        "at": "2026-12-01T00:13:30+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261130-FEA-L1",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "b53eb1fd-a9e5-4799-b90b-95cb3d71fb90",
+        "task": "261130-FEA",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:77c3c81088491a7b8c4c3a73dd7c29367dad09d3bc0e0563a16beaf9787959ce",
+      "record": "DPD-EG5TYT",
+      "revision": 46,
+      "writer": {
+        "at": "2026-12-01T00:13:30+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261130-FEA-L1",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "b53eb1fd-a9e5-4799-b90b-95cb3d71fb90",
+        "task": "261130-FEA",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:711236fc77ab0b205ff90856a57c46ea94531e14acfed4342a762c00051698d3",
+      "record": "DPD-MQCJK4",
+      "revision": 24,
+      "writer": {
+        "at": "2026-12-01T00:13:30+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261130-FEA-L1",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "b53eb1fd-a9e5-4799-b90b-95cb3d71fb90",
+        "task": "261130-FEA",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:9e73708d48cfa2e2fd11d550b067d3f1536f71c1db9fd7c1ea34b0a285021fc9",
+      "record": "DPD-NGC2F6",
+      "revision": 29,
+      "writer": {
+        "at": "2026-12-01T00:13:30+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261130-FEA-L1",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "b53eb1fd-a9e5-4799-b90b-95cb3d71fb90",
+        "task": "261130-FEA",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:b0d5267d2a07eb3232074f96ba37675e0ebbc2673f9a0eed43e412995a2db2c4",
+      "record": "DPD-X6G7K3",
+      "revision": 39,
+      "writer": {
+        "at": "2026-12-01T00:13:30+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261130-FEA-L1",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "b53eb1fd-a9e5-4799-b90b-95cb3d71fb90",
+        "task": "261130-FEA",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    }
+  ]
+}

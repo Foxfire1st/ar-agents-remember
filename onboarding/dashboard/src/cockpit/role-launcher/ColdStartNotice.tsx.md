@@ -18,6 +18,4 @@ The notice reports the step the launcher ran; it is not an error, a retry and do
 
 ## Evidence
 
-| Finding | Anchor | Source |
-| --- | --- | --- |
-| The notice renders the one-step sentence for a cold Bootstrap launcher view. | `export function ColdStartNotice` | dashboard/src/cockpit/role-launcher/ColdStartNotice.tsx:1-11 |
+- The notice renders the one-step sentence for a cold Bootstrap launcher view. [1]

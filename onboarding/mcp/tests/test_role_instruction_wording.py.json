@@ -409,12 +409,12 @@
       ]
     },
     "3": {
-      "note": "Compiled parented handovers distinguish fixed starter identity from ordinary return role/task addresses; leaf returns name the current Manager.",
+      "note": "The compiled capsules send a return through `role_message` and never point a seat at the agent chat; each stage keeps its assigned reporting route and a chat reply reaches a sender only on its wait.",
       "targets": [
         {
           "anchor": {
-            "blob": "3c386e4df180676a26a51c5a92a66fe9cf33bb9c",
-            "content": "sha256:8463a17a633962d70a94e7bd6b93c5f0ed1e59a3bec5e9b78d1c00396ad4319c",
+            "blob": "f554e998ed7c0ef8b9dccf0b8c220f1463fee8bd",
+            "content": "sha256:1551d6e0a160bd8af7128f6963a43d47972e13dbbac5f3bdc35fe1567b59aa4e",
             "locator": {
               "kind": "file"
             }
@@ -424,12 +424,12 @@
       ]
     },
     "4": {
-      "note": "Current instruction cases require staged individual Manager starts: Worker at build, Reviewer at freeze and Curator after code PASS. Handover tests keep agent-ID and recorded-reporting-recipient developer questions distinct from ordinary role/task returns and pin held-message ordering and permission boundaries. The tool-description census still covers role_start_set beside role_start and role_message; those source-text checks prove no live recipient or host consumption.",
+      "note": "Current coordination cases require staged individual Manager starts (Worker at build, Reviewer at freeze and Curator after code PASS), and each role is told how to reach its parent, peers and the developer.",
       "targets": [
         {
           "anchor": {
-            "blob": "3c386e4df180676a26a51c5a92a66fe9cf33bb9c",
-            "content": "sha256:8463a17a633962d70a94e7bd6b93c5f0ed1e59a3bec5e9b78d1c00396ad4319c",
+            "blob": "f554e998ed7c0ef8b9dccf0b8c220f1463fee8bd",
+            "content": "sha256:1551d6e0a160bd8af7128f6963a43d47972e13dbbac5f3bdc35fe1567b59aa4e",
             "locator": {
               "kind": "file"
             }

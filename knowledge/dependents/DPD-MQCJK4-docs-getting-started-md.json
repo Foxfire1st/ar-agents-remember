@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "a449006453aa3f03806efc553240200f6daa7482",
-    "commit": "757ddbffc0020237d662492f47e4986585e8667f",
+    "codeTree": "17c064d81db68c239ef23b6b5db4a497df3e553e",
+    "commit": "2e09518f0610cfc33b5773b40f8c83f2243380a3",
     "role": "curator",
-    "statement": "Audited docs/getting-started.md at this leaf's candidate: the guide now gives four steps from install through the dashboard Bootstrap start; no harness registration remains.",
-    "task": "261130-FEA-L1",
+    "statement": "Verified docs/getting-started.md against 17c064d8: install, setup, and initial workflow guidance remain accurate after KNO-R05@v3.",
+    "task": "261112-KNO-L5",
     "uncommitted": true
   },
   "deferrals": [
@@ -12,13 +12,13 @@
       "condition": {
         "file": "docs/getting-started.md"
       },
-      "createdAt": "2026-11-30T21:26:23.485330Z",
+      "createdAt": "2026-11-30T23:13:32.083756Z",
       "createdByLeaf": "261130-FEA-L1",
       "fileBlob": "d58c2e309c2ccbda49632b93d2225bdacee6cafa",
-      "id": "DFR-XST0BS",
+      "id": "DFR-78YMFH",
       "owner": "261112-BUG",
       "passage": "docs/getting-started.md lines 196-200 (Step 5 first-visit 20 s timeout workaround)",
-      "reason": "This leaf changed the watched document only outside the deferred passage; re-defer it onto this leaf's candidate blob."
+      "reason": "The line sync moved docs/getting-started.md; re-defer the known passage onto the current candidate blob without editing it. The prior task's confirmation stands."
     }
   ],
   "document": "docs/getting-started.md",
@@ -31,16 +31,16 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 23,
+  "revision": 24,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "a78c5cbc4186f45b1736dc3dc2b431b1df996348",
+      "blob": "68023c34b7d22c6b4131caed18c611104caae038",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     },
     {
-      "blob": "f8539861d43158f3b4eb9f0be9cd5e950fef2d98",
+      "blob": "f773661b8296054004b3ee3642cfe01836a8f11c",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/dashboard.py"
     },
@@ -50,7 +50,7 @@
       "path": "mcp/src/agents_remember/kernel/primitives/mcp_settings_location.py"
     },
     {
-      "blob": "08f73604be1d5983fb54570ca5a5850cbd5f5ff4",
+      "blob": "db98b24ece4db859be7ae59e4702eb4aacbc9f9e",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_role_start.py"
     },
@@ -65,7 +65,7 @@
       "path": "scripts/sync-dashboard.py"
     },
     {
-      "blob": "19a9318dc06a4d006000ca1613a11d647966e0ff",
+      "blob": "9f2e68edb2191a0eafbbb0148baead33d08e37d4",
       "kind": "file",
       "path": "dashboard/package.json"
     },
@@ -85,12 +85,12 @@
       "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/load.ts"
     },
     {
-      "blob": "55ea11293361efe0b37290de4d45b1a3eec2f96c",
+      "blob": "71deece51f15de37724bf2d20cc1dadab12cbe4a",
       "kind": "file",
       "path": "dashboard/src/cockpit/paseoFrameControl.ts"
     },
     {
-      "blob": "17cdf340ee66cdd49834beb352cc6d9c3098bf2b",
+      "blob": "682c59f651ead75bb5469a5fe8deb363921cf5a8",
       "kind": "file",
       "path": "mcp/src/agents_remember/models/tools/tool_answer.py"
     },
@@ -100,7 +100,7 @@
       "path": "mcp/src/agents_remember/cli/role_launch_first_run.py"
     },
     {
-      "blob": "3abae7da8a54e80f11d628e0e357640a6b9ce4a0",
+      "blob": "210872f08a0a898df592f68e2330120a451b3ea5",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_request_rules.py"
     },
@@ -115,27 +115,27 @@
       "path": "mcp/src/agents_remember/cli/discovery.py"
     },
     {
-      "blob": "e46f280c0ee70f5f2fdce299c6493e9280827c3a",
+      "blob": "960570fd8cca7ae2b03709ba08c2e8e74abc269a",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
     },
     {
-      "blob": "81d0835e29e069f9ba1dc94ec0249b30ecee232a",
+      "blob": "832422ed3bf6d60b4bda6f5af1df91efc0218205",
       "kind": "file",
       "path": "mcp/src/agents_remember/install/runtime.py"
     },
     {
-      "blob": "e26559f9b9f90de45e6883302abde5e9a41d00bd",
+      "blob": "0eaef8fb2966ce40738225cccbbb3814c89da5c5",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/primitives/fresh_host.py"
     },
     {
-      "blob": "8752415c2d5366c8a14cf97e5cffd51e86e1c2a8",
+      "blob": "cd4c4a00df96929ccc38d0999d3611018afc6272",
       "kind": "file",
       "path": "dashboard/src/cockpit/role-launcher/RoleLauncher.tsx"
     },
     {
-      "blob": "f3989dd4cd84d4ee15fe48b72b961b9c1ea0849a",
+      "blob": "9198c4f4ce12d5d17e469b271028357fb1a1ecb5",
       "kind": "file",
       "path": "dashboard/package-lock.json"
     },
@@ -146,14 +146,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-30T22:26:17+01:00",
+    "at": "2026-12-01T00:13:30+01:00",
     "by": "agent",
     "effort": "unknown",
     "harness": "hermes",
     "leaf": "261130-FEA-L1",
     "model": "opencode-go:deepseek-v4.1-flash",
     "role": "curator",
-    "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+    "seat": "b53eb1fd-a9e5-4799-b90b-95cb3d71fb90",
     "task": "261130-FEA",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"
