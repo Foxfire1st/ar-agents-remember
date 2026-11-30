@@ -307,12 +307,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4bd2e520db6c10ea7f07bb462e719d7067dad9b9",
+            "blob": "6d7d48927cec4c9acf3442022a1cf1ba57698b09",
             "content": "sha256:d9958030fe3a89c162058fab1e297994b6cf353e24f0a230a4261fa4b921ef0e",
             "locator": {
-              "end": 153,
+              "end": 151,
               "kind": "line_range",
-              "start": 153
+              "start": 151
             },
             "path": "dashboard/src/test/wireFixtureGuard.test.ts"
           },

@@ -4,12 +4,10 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "96f3e45719d2bb6f9ddbcf020c9a2a362fbd4c5e",
-        "content": "sha256:20fd88405b65a81b2f441677a2c9f1f1fec8ded2e2d412ced86c6bd9c7a799f5",
+        "blob": "8c7fdcd4a86228219ba86e14bb16588b3149b02e",
+        "content": "sha256:c0270aa988851216c53920eb498d9fb6d83d690de71e86cf7be91e94bdcbdc03",
         "locator": {
-          "end": 76,
-          "kind": "line_range",
-          "start": 75
+          "kind": "file"
         }
       },
       "id": "RLZ-XRC3C6",
@@ -18,365 +16,34 @@
         "handoffEntry": "DEP-R06@v1 §3 (TypeScript 7.0.2 + Option B compiler-API alias)",
         "leaf": "261125-DEP-L6"
       },
-      "rationale": "Imports the TypeScript 6.0.3 JS compiler API through the allowlisted typescript-compiler-api alias until TypeScript 7's programmatic API leaves unstable/.",
+      "rationale": "The guard opens one session through src/test/compilerProgram.ts and reads the AST, checker and kinds from it; it imports no compiler package.",
       "role": "support"
     }
   ],
   "references": {
-    "1": {
-      "note": "The header: seven one-token opt-outs, why three of them carry no assertion at all, what makes the sweep fail-closed, and the rule scopes.\n\nAnchor: \"as unknown as TaskEntry\"",
+    "24": {
+      "note": "The header: seven one-token opt-outs, why three carry no assertion, what makes the sweep fail-closed, and the rule scopes.",
       "targets": [
         {
           "anchor": {
-            "blob": "96f3e45719d2bb6f9ddbcf020c9a2a362fbd4c5e",
-            "content": "sha256:03b8725b27766b3eae262bd6a4689ffc0d729cd27acab3227429afc701906257",
+            "blob": "8c7fdcd4a86228219ba86e14bb16588b3149b02e",
+            "content": "sha256:6c2e899f1dd1401fd8d98acd9d42c9ff2532d156649cb393c9c979640c54ed9c",
             "locator": {
-              "end": 10,
-              "kind": "line_range",
-              "start": 10
-            }
-          },
-          "kind": "test"
-        }
-      ]
-    },
-    "10": {
-      "note": "`isCandidateForExcessCheck` — the four node kinds, which is the exact shape of gap 1.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "96f3e45719d2bb6f9ddbcf020c9a2a362fbd4c5e",
-            "content": "sha256:5210bf1bdd33d1f76b8a152b5bd3872e28e4c5bce9bb003e32ae412a9d8c16a1",
-            "locator": {
-              "kind": "symbol",
-              "name": "isCandidateForExcessCheck"
-            }
-          },
-          "kind": "test"
-        }
-      ]
-    },
-    "11": {
-      "note": "`directiveLines` + `DIRECTIVE` — suppressions read as comment trivia, not raw lines.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "96f3e45719d2bb6f9ddbcf020c9a2a362fbd4c5e",
-            "content": "sha256:d7e3b7204d6484b019cc3d4a09b7b33de0c06a3f8fde61ebf9a35ad2eb8780d8",
-            "locator": {
-              "kind": "symbol",
-              "name": "directiveLines"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "96f3e45719d2bb6f9ddbcf020c9a2a362fbd4c5e",
-            "content": "sha256:09904e2ab0d73b87558887f82fa551c6bf2bf1983c00400470a0c2f9e3c6f0af",
-            "locator": {
-              "kind": "symbol",
-              "name": "DIRECTIVE"
-            }
-          },
-          "kind": "test"
-        }
-      ]
-    },
-    "12": {
-      "note": "`excessPropertyVerdict` — undeclared properties, and the union blend no single member declares.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "96f3e45719d2bb6f9ddbcf020c9a2a362fbd4c5e",
-            "content": "sha256:57da3a1738c634d53cf373179ecbfff8539d70624a6078fddd5484f77b373172",
-            "locator": {
-              "kind": "symbol",
-              "name": "excessPropertyVerdict"
-            }
-          },
-          "kind": "test"
-        }
-      ]
-    },
-    "13": {
-      "note": "`reconcileWithRegistry` — unregistered / spent / miscounted / unreasoned.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "96f3e45719d2bb6f9ddbcf020c9a2a362fbd4c5e",
-            "content": "sha256:114909792405f49dde0a20cc2b4415fccc5827255d838fba729a6757cc78efd7",
-            "locator": {
-              "kind": "symbol",
-              "name": "reconcileWithRegistry"
-            }
-          },
-          "kind": "test"
-        }
-      ]
-    },
-    "14": {
-      "note": "The registry, planted bypasses and vacuity checks this module deliberately does not own.\n\nAnchor: `SANCTIONED_WIRE_SITES`, `PLANTED_FILES`, `Source`: `dashboard/src/test/wireFixtureGuard.test.ts:51-92` and `dashboard/src/test/wireFixtureGuard.test.ts:105-316`",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "4bd2e520db6c10ea7f07bb462e719d7067dad9b9",
-            "content": "sha256:da3c912f898893b9be554792bc94473ac9d2ce5842bd9f64fe2bdca1d27f6310",
-            "locator": {
-              "kind": "symbol",
-              "name": "SANCTIONED_WIRE_SITES"
-            },
-            "path": "dashboard/src/test/wireFixtureGuard.test.ts"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "4bd2e520db6c10ea7f07bb462e719d7067dad9b9",
-            "content": "sha256:41da5f7ac574d5946583e4bf34265193f59dc4aef5c99c3569a656dd3ba34e26",
-            "locator": {
-              "kind": "symbol",
-              "name": "PLANTED_FILES"
-            },
-            "path": "dashboard/src/test/wireFixtureGuard.test.ts"
-          },
-          "kind": "test"
-        }
-      ]
-    },
-    "15": {
-      "note": "The current TaskEntry/TaskSummary pair illustrates why every union member is checked independently.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "294cebd2400db3b904f1717094a2b9ba6dcab8d5",
-            "content": "sha256:2676eab498252894c4dd259864476e85018ca8cc75e55f1504a3856583ff3abd",
-            "locator": {
-              "end": 528,
-              "kind": "line_range",
-              "start": 509
-            },
-            "path": "dashboard/src/types/projection.ts"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "294cebd2400db3b904f1717094a2b9ba6dcab8d5",
-            "content": "sha256:9933cc3a0efbe17d64661898348101d966da4db29c5e0f7f112db9ffb6a562b6",
-            "locator": {
-              "end": 674,
-              "kind": "line_range",
-              "start": 635
-            },
-            "path": "dashboard/src/types/projection.ts"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "96f3e45719d2bb6f9ddbcf020c9a2a362fbd4c5e",
-            "content": "sha256:d8528ab7118305d925e7480c2b19902f8e8f39947002c7a357640fb406b14cff",
-            "locator": {
-              "end": 369,
-              "kind": "line_range",
-              "start": 361
-            }
-          },
-          "kind": "test"
-        }
-      ]
-    },
-    "16": {
-      "note": "Gap 3, live: the first line is a \"Same-origin client for …\" header, not a `mirror of` marker, so nothing this module declares enters the vocabulary.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "712748c7ffd0e87c32977a1ffbc0ab54e1e6135d",
-            "content": "sha256:cb802f4cfac5fa4f802acc3d2f5821a61ce766c281c56aaf813ca34831835357",
-            "locator": {
-              "kind": "symbol",
-              "name": "ChangedFile"
-            },
-            "path": "dashboard/src/data/changeset.ts"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "17": {
-      "note": "Same, for the read-only files API client.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "b38bc3cad6ab252b4f787c5f018822b95bf5d067",
-            "content": "sha256:2e0a62fadcd51c893c2d319e5299680f2f937dd141a922df3b45a91a618870e0",
-            "locator": {
-              "kind": "symbol",
-              "name": "RepoCatalogEntry"
-            },
-            "path": "dashboard/src/data/files.ts"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "18": {
-      "note": "The coordination-notes client declares FolderEntry, NotesFolder and NoteContent under its Same-origin client header; NoteContent now also carries media metadata and a media URL.\n\nAnchor: line range",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "63d5070050e62f0b000540ca07d7e0a754eb9cdd",
-            "content": "sha256:220ece9b9a6d6afbe2bd70285a3f369c2cf40851a2d8d98f50386a4ad9441471",
-            "locator": {
-              "end": 50,
+              "end": 38,
               "kind": "line_range",
               "start": 1
-            },
-            "path": "dashboard/src/data/notes.ts"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "2": {
-      "note": "`WHAT THIS DOES NOT COVER`, items 1-5.\n\nAnchor: \"WHAT THIS DOES NOT COVER\"",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "96f3e45719d2bb6f9ddbcf020c9a2a362fbd4c5e",
-            "content": "sha256:af994e03936b14b21ced4609ea8f1d7b5177460e2a2b5c2d7632bd27104efcae",
-            "locator": {
-              "end": 39,
-              "kind": "line_range",
-              "start": 39
             }
           },
           "kind": "test"
         }
       ]
     },
-    "21": {
-      "note": "Gap 5's answer: the call-site constraint the builders carry instead of the project-wide flag.",
+    "25": {
+      "note": "`MIRROR_MARKER`, `declaresItselfAMirror`, `isWireModule` — the discovered vocabulary and its first-line rule.",
       "targets": [
         {
           "anchor": {
-            "blob": "c1728908f2e1d3aa121a935b106bb55590cb0bbc",
-            "content": "sha256:6f0551e6feea6c5ac5293a4de3eb72fdfe92c5864c12eb7f96bba1c5da212696",
-            "locator": {
-              "kind": "symbol",
-              "name": "Overrides"
-            },
-            "path": "dashboard/src/test/fixtures/overrides.ts"
-          },
-          "kind": "test"
-        }
-      ]
-    },
-    "22": {
-      "note": "The scanned roots are all inside `dashboard/`; nothing outside this repository is read.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "96f3e45719d2bb6f9ddbcf020c9a2a362fbd4c5e",
-            "content": "sha256:3d749a3bd1af25ed418d7774a2209c8c2c6cf0a8136d2bf4d524fc62aad15ac4",
-            "locator": {
-              "kind": "symbol",
-              "name": "SCANNED_ROOTS"
-            }
-          },
-          "kind": "test"
-        }
-      ]
-    },
-    "23": {
-      "note": "`wireFixtureGuard.ts`, `fixtureOverrides.test.ts`, and `loadIndependence.test.ts` import the TypeScript 6 compiler API via the `typescript-compiler-api` (`npm:typescript@^6.0.3`) alias, restricted to those three paths by `eslint/no-restricted-imports` in `dashboard/.oxlintrc.json` while `typescript` runs on `^7.0.2`.\n\nAnchor: `typescript-compiler-api`",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "96f3e45719d2bb6f9ddbcf020c9a2a362fbd4c5e",
-            "content": "sha256:5982266bf6f29eb63c6bca5e1139e77e2a4c4186753165e1e675eb268dfcaf4a",
-            "locator": {
-              "end": 75,
-              "kind": "line_range",
-              "start": 75
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "41ddb1d3c3074d19528a578314aad448414e6399",
-            "content": "sha256:25e84b1cd0a01f0e71536c08c4dbf0c2b2a67c18314023767aac1401e1d6c430",
-            "locator": {
-              "end": 1,
-              "kind": "line_range",
-              "start": 1
-            },
-            "path": "dashboard/src/test/fixtureOverrides.test.ts"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "ea6923d301abe7065f0cd1533c6a573153c2bf56",
-            "content": "sha256:2ffe3c0847060462d68c3c21adbfe97676fc4349a7167293a1739dfd54ee516c",
-            "locator": {
-              "end": 12,
-              "kind": "line_range",
-              "start": 5
-            },
-            "path": "dashboard/src/test/loadIndependence.test.ts"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "bf589d8858f08c89a19fd6268a971dbc5e69cfcf",
-            "content": "sha256:c654aece1c3a6b0c6c07b3ceecb97edfb3673aac1dfe377c3463e836f178cb06",
-            "locator": {
-              "end": 61,
-              "kind": "line_range",
-              "start": 60
-            },
-            "path": "dashboard/package.json"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "8cfbfe42cda23045025c901a5c99af2d5318b9f9",
-            "content": "sha256:4a79e6d2ee8318b0d4be0a51bdb5e83830ce4182035e4040a950048b28cc8b9e",
-            "locator": {
-              "end": 110,
-              "kind": "line_range",
-              "start": 100
-            },
-            "path": "dashboard/.oxlintrc.json"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "8cfbfe42cda23045025c901a5c99af2d5318b9f9",
-            "content": "sha256:b5730f1b942c95e37b2b9de8d59b5285b2e8c0736051ef839ad1b8426e81aec4",
-            "locator": {
-              "end": 481,
-              "kind": "line_range",
-              "start": 472
-            },
-            "path": "dashboard/.oxlintrc.json"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "3": {
-      "note": "`MIRROR_MARKER`, `declaresItselfAMirror`, `isWireModule` — the discovered vocabulary.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "96f3e45719d2bb6f9ddbcf020c9a2a362fbd4c5e",
+            "blob": "8c7fdcd4a86228219ba86e14bb16588b3149b02e",
             "content": "sha256:49bbbd80a469a0bf47f5f425475e27526e64730af5ccb37716d6c2017becbee3",
             "locator": {
               "kind": "symbol",
@@ -384,38 +51,64 @@
             }
           },
           "kind": "test"
-        },
+        }
+      ]
+    },
+    "26": {
+      "note": "`WireVocabulary` collects exports whose flags include Interface/TypeAlias/Enum.",
+      "targets": [
         {
           "anchor": {
-            "blob": "96f3e45719d2bb6f9ddbcf020c9a2a362fbd4c5e",
-            "content": "sha256:9cbd02f35fb2a2c735934928b210e031c756503bddb582931a0e73e3093e472d",
+            "blob": "8c7fdcd4a86228219ba86e14bb16588b3149b02e",
+            "content": "sha256:400a5d9bd5c0807eae59800023e0ded13b3520439ef12a57446430bd3187365d",
             "locator": {
               "kind": "symbol",
-              "name": "declaresItselfAMirror"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "96f3e45719d2bb6f9ddbcf020c9a2a362fbd4c5e",
-            "content": "sha256:c21aa521feee485646d51650a9982f1c6b7faf97f295b6a5c62994958d640868",
-            "locator": {
-              "kind": "symbol",
-              "name": "isWireModule"
+              "name": "WireVocabulary"
             }
           },
           "kind": "test"
         }
       ]
     },
-    "4": {
+    "27": {
+      "note": "`typeLikeMask` reads the exported `SymbolFlags` from the program's build; TypeScript 7 renumbers `TypeFlags`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8c7fdcd4a86228219ba86e14bb16588b3149b02e",
+            "content": "sha256:e0b3e5fed4a25a626858373a36da5d38a0fd1559eb023c812e15a962277ceb75",
+            "locator": {
+              "kind": "symbol",
+              "name": "typeLikeMask"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "28": {
+      "note": "`wireTypeNames` exposes the discovery so the test can refuse a vacuous run.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8c7fdcd4a86228219ba86e14bb16588b3149b02e",
+            "content": "sha256:6928c655870f12bc420499acf1ea659ee3af2ba52d7c456825fbcaf23847a97b",
+            "locator": {
+              "kind": "symbol",
+              "name": "wireTypeNames"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "29": {
       "note": "`isFixtureSurface` — the surface rules 2-5 are strict on.",
       "targets": [
         {
           "anchor": {
-            "blob": "96f3e45719d2bb6f9ddbcf020c9a2a362fbd4c5e",
-            "content": "sha256:bfd215215fadf859c32fbce793a6edf12e0b518a69b7c139241025a43677cff3",
+            "blob": "8c7fdcd4a86228219ba86e14bb16588b3149b02e",
+            "content": "sha256:092f20ee2ff909575d44441af0a9adbc665e323eb25334c3a84c684db100a3c3",
             "locator": {
               "kind": "symbol",
               "name": "isFixtureSurface"
@@ -425,104 +118,208 @@
         }
       ]
     },
-    "5": {
-      "note": "`GUARD_COMPILER_OPTIONS` (strict, bundler, `resolveJsonModule`, and no `exactOptionalPropertyTypes`).",
+    "30": {
+      "note": "`openCompilerProgram` owns the virtual config and layered filesystem; the guard opens one session over `src` and `e2e`.",
       "targets": [
         {
           "anchor": {
-            "blob": "96f3e45719d2bb6f9ddbcf020c9a2a362fbd4c5e",
-            "content": "sha256:0c1963e5cd5a238d452bac7b1ed7c6deadd83bafbf1164e771793307a2c6165b",
+            "blob": "771f7d92ccdafc11e415c959496adf01d775a9d4",
+            "content": "sha256:7fdf1e470afd29652e241aa401872973b05e8f16b9e498907f1c9a8b811dfda9",
+            "locator": {
+              "kind": "symbol",
+              "name": "openCompilerProgram"
+            },
+            "path": "dashboard/src/test/compilerProgram.ts"
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "31": {
+      "note": "`GUARD_COMPILER_OPTIONS` keeps strict/bundler/resolveJsonModule and omits `exactOptionalPropertyTypes`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "771f7d92ccdafc11e415c959496adf01d775a9d4",
+            "content": "sha256:a5466f79bf9a8a0ba43a6979e1b82efa6a261dd2dcdddf1ab96aa35bdf100794",
             "locator": {
               "kind": "symbol",
               "name": "GUARD_COMPILER_OPTIONS"
-            }
+            },
+            "path": "dashboard/src/test/compilerProgram.ts"
           },
           "kind": "test"
         }
       ]
     },
-    "6": {
-      "note": "`buildProgramWithVirtualFiles`, including the `directoryExists` override without which a two-module planted case silently degrades to `any`.",
+    "32": {
+      "note": "`layeredFileSystem` answers owned files and returns `undefined` for the real tree, which keeps real imports resolvable.",
       "targets": [
         {
           "anchor": {
-            "blob": "96f3e45719d2bb6f9ddbcf020c9a2a362fbd4c5e",
-            "content": "sha256:8ecca33cdfb7e0b823d4923484faf52c8b455c7c8c5b93334df94dc82f59e9c0",
+            "blob": "771f7d92ccdafc11e415c959496adf01d775a9d4",
+            "content": "sha256:5f7d6f6dca756aa076307e099608f81736718fc2ff4313e868897c36c76b763f",
             "locator": {
               "kind": "symbol",
-              "name": "buildProgramWithVirtualFiles"
-            }
+              "name": "layeredFileSystem"
+            },
+            "path": "dashboard/src/test/compilerProgram.ts"
           },
           "kind": "test"
         }
       ]
     },
-    "7": {
+    "33": {
       "note": "`mentionedByTypeNode` / `mentionedByType`, and `UNRESOLVED` as a finding rather than a skip.",
       "targets": [
         {
           "anchor": {
-            "blob": "96f3e45719d2bb6f9ddbcf020c9a2a362fbd4c5e",
-            "content": "sha256:aec706fd6941ffaefb8a1e7b84ca98e2e7ddfd9e77cc966d31a94bd59bceea53",
+            "blob": "8c7fdcd4a86228219ba86e14bb16588b3149b02e",
+            "content": "sha256:971c2a33726695bf9e215aeb5d9afa7f79dcfdfac4b7f6232dccac7b8e772e2b",
             "locator": {
               "kind": "symbol",
               "name": "mentionedByTypeNode"
             }
           },
           "kind": "test"
-        },
+        }
+      ]
+    },
+    "34": {
+      "note": "`wireSlotTarget` answers a union with every member, with the entry/summary union worked example.",
+      "targets": [
         {
           "anchor": {
-            "blob": "96f3e45719d2bb6f9ddbcf020c9a2a362fbd4c5e",
-            "content": "sha256:17e06b69bf1a2f85fa0f7f3daa6edb67d6d805b795012a31b445ff6d29982d30",
+            "blob": "8c7fdcd4a86228219ba86e14bb16588b3149b02e",
+            "content": "sha256:f541d048c566a60470e8e90fec1535a2ee574dfde969378ca0dd873a4012c31e",
             "locator": {
               "kind": "symbol",
-              "name": "mentionedByType"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "96f3e45719d2bb6f9ddbcf020c9a2a362fbd4c5e",
-            "content": "sha256:e02877d7b4b156ca1cb5d048ee126e86bc1eb1a67fc2d56d322a67c650a7d248",
-            "locator": {
-              "kind": "symbol",
-              "name": "UNRESOLVED"
+              "name": "wireSlotTarget"
             }
           },
           "kind": "test"
         }
       ]
     },
-    "8": {
-      "note": "`wireSlotTarget` answering a union with every member, with the current `TaskEntry | TaskSummary` worked example.\n\nAnchor: current union-slot example and implementation",
+    "35": {
+      "note": "`collectWireFixtureFindings` — the five rules and the fresh-literal exception.",
       "targets": [
         {
           "anchor": {
-            "blob": "96f3e45719d2bb6f9ddbcf020c9a2a362fbd4c5e",
-            "content": "sha256:e78676eabc731a146b0ae29909de21362e8527f6e0785fbf6c72ab758eba2b1f",
-            "locator": {
-              "end": 394,
-              "kind": "line_range",
-              "start": 355
-            }
-          },
-          "kind": "test"
-        }
-      ]
-    },
-    "9": {
-      "note": "`collectWireFixtureFindings` — the five rules, and the fresh-literal exception that keeps rule 4 from second-guessing `tsc`.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "96f3e45719d2bb6f9ddbcf020c9a2a362fbd4c5e",
-            "content": "sha256:18bc516d082e4191214ef67a5850700280733efa468b9781879757ed5dfe0270",
+            "blob": "8c7fdcd4a86228219ba86e14bb16588b3149b02e",
+            "content": "sha256:2627a14c25a7512320796660223a17e8ef9d324518ee5a300391cc677a4df5e8",
             "locator": {
               "kind": "symbol",
               "name": "collectWireFixtureFindings"
             }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "36": {
+      "note": "`isCandidateForExcessCheck` — the four node kinds, which is the exact shape of gap 1.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8c7fdcd4a86228219ba86e14bb16588b3149b02e",
+            "content": "sha256:468975a26491d7166cda673287f84a17368f97a648b178d94cb66c93ba89a75f",
+            "locator": {
+              "kind": "symbol",
+              "name": "isCandidateForExcessCheck"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "8c7fdcd4a86228219ba86e14bb16588b3149b02e",
+            "content": "sha256:67a62094809482b3c905fff1383eedf68c8650bbd110e9c15770d07c5c6b67ee",
+            "locator": {
+              "end": 542,
+              "kind": "line_range",
+              "start": 509
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "37": {
+      "note": "`directiveLines` + `DIRECTIVE` — suppressions read as comment trivia, not raw lines.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8c7fdcd4a86228219ba86e14bb16588b3149b02e",
+            "content": "sha256:4ff9804373d505e56bb8c7fb9e9d7022c6e3d32dbdfa55e8ffe5b16519d8dc7c",
+            "locator": {
+              "kind": "symbol",
+              "name": "directiveLines"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "38": {
+      "note": "`excessPropertyVerdict` — undeclared properties and the union blend no single member declares.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8c7fdcd4a86228219ba86e14bb16588b3149b02e",
+            "content": "sha256:24864713e7f6968a91d43678ca2ef4da2c7b3435085bcfa2bef25d4906eee586",
+            "locator": {
+              "kind": "symbol",
+              "name": "excessPropertyVerdict"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "39": {
+      "note": "`reconcileWithRegistry` — unregistered / spent / miscounted / unreasoned.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8c7fdcd4a86228219ba86e14bb16588b3149b02e",
+            "content": "sha256:3c9d62909d9e9c712a355f6c2ad9a08987389dbe177fd670a90932f4de4beeb4",
+            "locator": {
+              "kind": "symbol",
+              "name": "reconcileWithRegistry"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "40": {
+      "note": "Gap 3's live examples: the client modules declare response types under a \"Same-origin client\" header, not a `mirror of` marker.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "712748c7ffd0e87c32977a1ffbc0ab54e1e6135d",
+            "content": "sha256:294344e96c2c78dc6217a4524d391016b76594b1e55dbb12ab51cc484dfd9e08",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/data/changeset.ts"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "41": {
+      "note": "Gap 5's answer: the call-site constraint the builders carry instead of the project-wide flag.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c1728908f2e1d3aa121a935b106bb55590cb0bbc",
+            "content": "sha256:bec694a187a7c744411f306e75532993362c05e89b41c87124debfc636b76358",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/test/fixtures/overrides.ts"
           },
           "kind": "test"
         }

@@ -231,7 +231,7 @@
       ]
     },
     "103": {
-      "note": "Dashboard typechecking runs on TypeScript 7 (`tsc -b`, explicit `\"types\": [\"node\"]`), linting runs on `oxlint` (`dashboard/.oxlintrc.json`), three compiler-API test files use the allowlisted `typescript-compiler-api` (`npm:typescript@^6.0.3`) alias, and `setup.ts` implements CSSOM `CSS.escape` covered by `cssEscape.test.ts`.",
+      "note": "Dashboard typechecking runs on TypeScript 7; linting runs on oxlint; the compiler-API tests read the unstable surface through the single seam; setup.ts implements CSSOM CSS.escape, covered by cssEscape.test.ts.",
       "targets": [
         {
           "anchor": {
@@ -248,67 +248,15 @@
         {
           "anchor": {
             "blob": "9e9ca68b1cc6b6036b04c4de53a36e959468f917",
-            "content": "sha256:45a87e7b8eedb91ebf6e57f18adf1948b040bae19dc8b598054cf3f7d2c639f5",
+            "content": "sha256:bcf6aade7d2b28041758d82405023f05b9915219c8c83d65f612ed69be993b79",
             "locator": {
-              "end": 40,
+              "end": 165,
               "kind": "line_range",
-              "start": 1
+              "start": 123
             },
             "path": "dashboard/src/test/setup.ts"
           },
           "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "bf589d8858f08c89a19fd6268a971dbc5e69cfcf",
-            "content": "sha256:2ca6f773ed38c61cc901628e59836f89a588c17b98c99498b0740e228c943124",
-            "locator": {
-              "end": 14,
-              "kind": "line_range",
-              "start": 10
-            },
-            "path": "dashboard/package.json"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "bf589d8858f08c89a19fd6268a971dbc5e69cfcf",
-            "content": "sha256:6a51468dfad8cc5ac5135fae9008e967508d3959f3f8f0ee796c6a209169b8c5",
-            "locator": {
-              "end": 61,
-              "kind": "line_range",
-              "start": 58
-            },
-            "path": "dashboard/package.json"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "8cfbfe42cda23045025c901a5c99af2d5318b9f9",
-            "content": "sha256:4a79e6d2ee8318b0d4be0a51bdb5e83830ce4182035e4040a950048b28cc8b9e",
-            "locator": {
-              "end": 110,
-              "kind": "line_range",
-              "start": 100
-            },
-            "path": "dashboard/.oxlintrc.json"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "8cfbfe42cda23045025c901a5c99af2d5318b9f9",
-            "content": "sha256:b5730f1b942c95e37b2b9de8d59b5285b2e8c0736051ef839ad1b8426e81aec4",
-            "locator": {
-              "end": 481,
-              "kind": "line_range",
-              "start": 472
-            },
-            "path": "dashboard/.oxlintrc.json"
-          },
-          "kind": "code"
         },
         {
           "anchor": {
@@ -335,19 +283,57 @@
             "path": "dashboard/src/test/cssEscape.test.ts"
           },
           "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "de887fef64730c6d2d99672a4a7ca2a9c1bc1535",
+            "content": "sha256:c0c84d318bb6857a60843ead3d2dca64f4bf60b22c7ef9203b714fdab52f6426",
+            "locator": {
+              "end": 62,
+              "kind": "line_range",
+              "start": 58
+            },
+            "path": "dashboard/package.json"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ed59621ee175228b3b6d723677965d7535d9d1b8",
+            "content": "sha256:8b19009d8fea4b0fc81fc1d3cd98ce5c8b253898cbf7ddbf613a0672b50ec8e8",
+            "locator": {
+              "end": 110,
+              "kind": "line_range",
+              "start": 100
+            },
+            "path": "dashboard/.oxlintrc.json"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "771f7d92ccdafc11e415c959496adf01d775a9d4",
+            "content": "sha256:7fdf1e470afd29652e241aa401872973b05e8f16b9e498907f1c9a8b811dfda9",
+            "locator": {
+              "kind": "symbol",
+              "name": "openCompilerProgram"
+            },
+            "path": "dashboard/src/test/compilerProgram.ts"
+          },
+          "kind": "test"
         }
       ]
     },
     "11": {
-      "note": "Fixture-honesty sweep, its five rules, its scanned roots, and the unmarked-module blind spot. The third anchor is the guard header's own question, quoted as it is written; this row previously carried a paraphrase that occurs in no file.",
+      "note": "Fixture-honesty sweep, its five rules, its scanned roots, and the unmarked-module blind spot.",
       "targets": [
         {
           "anchor": {
-            "blob": "96f3e45719d2bb6f9ddbcf020c9a2a362fbd4c5e",
-            "content": "sha256:3d749a3bd1af25ed418d7774a2209c8c2c6cf0a8136d2bf4d524fc62aad15ac4",
+            "blob": "8c7fdcd4a86228219ba86e14bb16588b3149b02e",
+            "content": "sha256:2627a14c25a7512320796660223a17e8ef9d324518ee5a300391cc677a4df5e8",
             "locator": {
               "kind": "symbol",
-              "name": "SCANNED_ROOTS"
+              "name": "collectWireFixtureFindings"
             },
             "path": "dashboard/src/test/wireFixtureGuard.ts"
           },
@@ -355,38 +341,13 @@
         },
         {
           "anchor": {
-            "blob": "96f3e45719d2bb6f9ddbcf020c9a2a362fbd4c5e",
-            "content": "sha256:f21d8eb560fed0eee217854d3ff81ab2adfb0c8f56cd97417016d5f8cb0d1806",
+            "blob": "771f7d92ccdafc11e415c959496adf01d775a9d4",
+            "content": "sha256:7fdf1e470afd29652e241aa401872973b05e8f16b9e498907f1c9a8b811dfda9",
             "locator": {
-              "end": 3,
-              "kind": "line_range",
-              "start": 2
+              "kind": "symbol",
+              "name": "openCompilerProgram"
             },
-            "path": "dashboard/src/test/wireFixtureGuard.ts"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "96f3e45719d2bb6f9ddbcf020c9a2a362fbd4c5e",
-            "content": "sha256:87d9afb339b8148bd37f0e4ad0ab30a715763943d6df7e1aa4ffe338220f0d18",
-            "locator": {
-              "end": 53,
-              "kind": "line_range",
-              "start": 53
-            },
-            "path": "dashboard/src/test/wireFixtureGuard.ts"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "96f3e45719d2bb6f9ddbcf020c9a2a362fbd4c5e",
-            "content": "sha256:40b406df04ff5e7176d0a5cb30b1edd8dd52b1914c4badc5db26bae017eb6b77",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "dashboard/src/test/wireFixtureGuard.ts"
+            "path": "dashboard/src/test/compilerProgram.ts"
           },
           "kind": "test"
         }
@@ -1035,9 +996,9 @@
         {
           "anchor": {
             "blob": "3a0f7e17199c4c1c09f40f420d48f59eb22fcbe2",
-            "content": "sha256:18d3971c47efa3f35e3b376d52f488e933714be78ed85155bbc21f613279fe0e",
+            "content": "sha256:1d2f0ae0df146a6748a70aefe73f92099e6296d604e1582240c2784159727905",
             "locator": {
-              "end": 29,
+              "end": 30,
               "kind": "line_range",
               "start": 25
             },
@@ -1052,12 +1013,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ea6923d301abe7065f0cd1533c6a573153c2bf56",
+            "blob": "b6e79bb85afd61a3a554983840dc0fd6f0ea7895",
             "content": "sha256:14f4ae9e65512fd17bbff76f78e318de569fcd63e3cd9781776bbc1394268d28",
             "locator": {
-              "end": 222,
+              "end": 237,
               "kind": "line_range",
-              "start": 197
+              "start": 212
             },
             "path": "dashboard/src/test/loadIndependence.test.ts"
           },
@@ -1467,16 +1428,15 @@
       ]
     },
     "56": {
-      "note": "Wire discovery and fixture scope retain named blind spots",
+      "note": "Wire discovery and fixture scope retain named blind spots.",
       "targets": [
         {
           "anchor": {
-            "blob": "96f3e45719d2bb6f9ddbcf020c9a2a362fbd4c5e",
-            "content": "sha256:4faf8562d464fa9a730e5bce89510c98028e52fa97e02ffe2abf46486281c2dd",
+            "blob": "8c7fdcd4a86228219ba86e14bb16588b3149b02e",
+            "content": "sha256:49bbbd80a469a0bf47f5f425475e27526e64730af5ccb37716d6c2017becbee3",
             "locator": {
-              "end": 73,
-              "kind": "line_range",
-              "start": 22
+              "kind": "symbol",
+              "name": "MIRROR_MARKER"
             },
             "path": "dashboard/src/test/wireFixtureGuard.ts"
           },
@@ -1484,12 +1444,11 @@
         },
         {
           "anchor": {
-            "blob": "96f3e45719d2bb6f9ddbcf020c9a2a362fbd4c5e",
-            "content": "sha256:d31aaf51c9f02260f177528e626cee7093e4672f88a33e47ce74e6ea9530279c",
+            "blob": "8c7fdcd4a86228219ba86e14bb16588b3149b02e",
+            "content": "sha256:092f20ee2ff909575d44441af0a9adbc665e323eb25334c3a84c684db100a3c3",
             "locator": {
-              "end": 136,
-              "kind": "line_range",
-              "start": 105
+              "kind": "symbol",
+              "name": "isFixtureSurface"
             },
             "path": "dashboard/src/test/wireFixtureGuard.ts"
           },

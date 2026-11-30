@@ -4,16 +4,14 @@
       "spans_locations",
       "prevents_costly_mistake"
     ],
-    "justification": "Realized across dashboard/package.json, dashboard/tsconfig.{app,node,driver}.json, and the three allowlisted test files, preventing accidental imports of the temporary TypeScript 6 compiler-API alias outside those three tests or missing explicit Node ambient types under TypeScript 7."
+    "justification": "The guarantee binds the manifest, the lock, the lint configuration and four test files; without it a second unstable importer or a re-added alias would silently split the compiler surface across files again."
   },
-  "applicability": "Dashboard TypeScript project configs, package.json compiler dependencies, oxlint import restriction, and the three compiler-API test files.",
+  "applicability": "Every dashboard type-check, build and compiler-API test run in this repository.",
   "conditions": [
-    "typescript ^7.0.2 owns tsc -b, typecheck, and build; tsconfig.app.json, tsconfig.node.json, and tsconfig.driver.json explicitly declare types: ['node'].",
-    "Only dashboard/src/test/wireFixtureGuard.ts, fixtureOverrides.test.ts, and loadIndependence.test.ts may import typescript-compiler-api (npm:typescript@^6.0.3), enforced by eslint/no-restricted-imports in dashboard/.oxlintrc.json."
+    "TypeScript 7 owns tsc -b and exposes its programmatic API only under typescript/unstable/*."
   ],
   "exclusions": [
-    "TypeScript 7 programmatic APIs under typescript/unstable/* until they leave unstable/.",
-    "Standalone TypeScript packages outside dashboard/, which carry their own package.json and tsconfig.json."
+    "TypeScript packages outside dashboard/ that keep their own compilers."
   ],
   "id": "INV-C9JJFK",
   "origin": {
@@ -28,20 +26,23 @@
     "leaf": "261125-DEP-L6",
     "task": "261125-DEP"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "Dashboard type checking and builds run on TypeScript 7.0.2 with explicit types:['node'] in tsconfig.app.json, tsconfig.node.json, and tsconfig.driver.json (preserving BUG-L29 incremental .tsbuildinfo caches), while only the three JS compiler-API test files import the TypeScript 6.0.3 compatibility alias typescript-compiler-api enforced by oxlint no-restricted-imports.",
+  "statement": "Dashboard type checking and builds run on TypeScript 7, and the compiler-API tests reach its programmatic surface only through dashboard/src/test/compilerProgram.ts (typescript/unstable/*); the retired typescript-compiler-api alias is absent from the manifest, the lock and every scanned dashboard source.",
   "supersedes": [],
-  "title": "Dashboard compiles on TypeScript 7 while isolating TS 6 compiler API",
+  "title": "Dashboard compiles on TypeScript 7 with one compiler-program seam",
   "writer": {
-    "at": "2026-11-26T08:53:12+01:00",
+    "at": "2026-11-30T16:12:22+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261125-DEP-L6",
-    "model": "gemini-4-neon-high",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L23",
+    "model": "opencode-go:deepseek-v4.1-flash",
     "role": "curator",
-    "seat": "b9fcdfbf-a6f2-4121-9f3e-fd22cce4c0be",
-    "task": "261125-DEP"
+    "seat": "434fca73-7b56-45c0-80f7-70abd0e94374",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
   }
 }

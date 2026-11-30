@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "bf589d8858f08c89a19fd6268a971dbc5e69cfcf",
+        "blob": "de887fef64730c6d2d99672a4a7ca2a9c1bc1535",
         "content": "sha256:ed9d4ac2f4dc69d90c3f0ca23ca818cd902b84d180adc5ed9038f2a157179b4c",
         "locator": {
           "end": 10,
@@ -22,7 +22,7 @@
     },
     {
       "anchor": {
-        "blob": "bf589d8858f08c89a19fd6268a971dbc5e69cfcf",
+        "blob": "de887fef64730c6d2d99672a4a7ca2a9c1bc1535",
         "content": "sha256:2ca6f773ed38c61cc901628e59836f89a588c17b98c99498b0740e228c943124",
         "locator": {
           "end": 14,
@@ -41,8 +41,8 @@
     },
     {
       "anchor": {
-        "blob": "bf589d8858f08c89a19fd6268a971dbc5e69cfcf",
-        "content": "sha256:37536dcdf9719ff07f0b9c4aed5326e42afdd143e51a03d2afd417309836b70c",
+        "blob": "de887fef64730c6d2d99672a4a7ca2a9c1bc1535",
+        "content": "sha256:44a2c9f8a175a5865f6a202e471e6cef7e0aedb13f2df88cef490ff108e61348",
         "locator": {
           "kind": "file"
         }
@@ -58,12 +58,10 @@
     },
     {
       "anchor": {
-        "blob": "bf589d8858f08c89a19fd6268a971dbc5e69cfcf",
-        "content": "sha256:2cb1998a56e97b758dc3e75ca3d1b7bdf709889c38628df45742a75444ba586c",
+        "blob": "de887fef64730c6d2d99672a4a7ca2a9c1bc1535",
+        "content": "sha256:44a2c9f8a175a5865f6a202e471e6cef7e0aedb13f2df88cef490ff108e61348",
         "locator": {
-          "end": 64,
-          "kind": "line_range",
-          "start": 44
+          "kind": "file"
         }
       },
       "id": "RLZ-HDYGR9",
@@ -72,13 +70,13 @@
         "handoffEntry": "DEP-R06@v1 §3 (TS 7 + Option B) post-sync reattach",
         "leaf": "261125-DEP-L6"
       },
-      "rationale": "Upgrades typescript to ^7.0.2 for tsc -b/typecheck/build and declares typescript-compiler-api aliased to npm:typescript@^6.0.3 (newest release line still shipping lib/typescript.js).",
+      "rationale": "The manifest declares TypeScript 7 and no compiler-API alias; the compiler-API tests read its unstable surface through src/test/compilerProgram.ts.",
       "role": "primary-authority"
     },
     {
       "anchor": {
-        "blob": "bf589d8858f08c89a19fd6268a971dbc5e69cfcf",
-        "content": "sha256:36400903e48105bb57a67e49e3534a984fafa30402b3b2cd6a2718dcb2149c9a",
+        "blob": "de887fef64730c6d2d99672a4a7ca2a9c1bc1535",
+        "content": "sha256:e53c5ec3d5e6ceac8272ec7db629792e4745009c8eb980ba23b60d8f312128e1",
         "locator": {
           "end": 62,
           "kind": "line_range",
@@ -101,7 +99,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bf589d8858f08c89a19fd6268a971dbc5e69cfcf",
+            "blob": "de887fef64730c6d2d99672a4a7ca2a9c1bc1535",
             "content": "sha256:82650815407469c0cbeee5919694ec239fb2a7f649a08198ac8a1e55d2e804d1",
             "locator": {
               "end": 48,
@@ -114,14 +112,16 @@
       ]
     },
     "2": {
-      "note": "The manifest separates dashboard dependencies (without `@codemirror/lang-*` packs), development dependencies and executable scripts.\n\nAnchor: `devDependencies`",
+      "note": "The manifest separates dashboard dependencies, development dependencies and executable scripts.",
       "targets": [
         {
           "anchor": {
-            "blob": "bf589d8858f08c89a19fd6268a971dbc5e69cfcf",
-            "content": "sha256:37536dcdf9719ff07f0b9c4aed5326e42afdd143e51a03d2afd417309836b70c",
+            "blob": "de887fef64730c6d2d99672a4a7ca2a9c1bc1535",
+            "content": "sha256:6552cdde082370bc22f9f49b2c48223835eab22e70cd7f12605b2ba61124c2a0",
             "locator": {
-              "kind": "file"
+              "end": 63,
+              "kind": "line_range",
+              "start": 1
             }
           },
           "kind": "code"
@@ -129,58 +129,33 @@
       ]
     },
     "3": {
-      "note": "Linting delegates to `oxlint .`; typechecking and build run `tsc -b` on `typescript`, while `typescript-compiler-api` aliases `npm:typescript@^6.0.3` under `.oxlintrc.json`'s three-file restriction.\n\nAnchor: `typescript-compiler-api`",
+      "note": "Linting delegates to `oxlint .`; typechecking and build run `tsc -b` on `typescript`, and the compiler-API tests read its unstable surface through the single `src/test/compilerProgram.ts` seam.",
       "targets": [
         {
           "anchor": {
-            "blob": "bf589d8858f08c89a19fd6268a971dbc5e69cfcf",
-            "content": "sha256:2ca6f773ed38c61cc901628e59836f89a588c17b98c99498b0740e228c943124",
+            "blob": "de887fef64730c6d2d99672a4a7ca2a9c1bc1535",
+            "content": "sha256:ec644c1c889f0e657d06d3f3fc4d68bcbe3dd575ceb1b25fb5c265ce0f4eb2e7",
             "locator": {
               "end": 14,
               "kind": "line_range",
-              "start": 10
+              "start": 6
             }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "bf589d8858f08c89a19fd6268a971dbc5e69cfcf",
-            "content": "sha256:6a51468dfad8cc5ac5135fae9008e967508d3959f3f8f0ee796c6a209169b8c5",
-            "locator": {
-              "end": 61,
-              "kind": "line_range",
-              "start": 58
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "8cfbfe42cda23045025c901a5c99af2d5318b9f9",
-            "content": "sha256:4a79e6d2ee8318b0d4be0a51bdb5e83830ce4182035e4040a950048b28cc8b9e",
-            "locator": {
-              "end": 110,
-              "kind": "line_range",
-              "start": 100
-            },
-            "path": "dashboard/.oxlintrc.json"
           },
           "kind": "code"
         }
       ]
     },
     "4": {
-      "note": "The manifest declares `@pandacss/dev` and both default Panda presets at `^2.6.0`.\n\nAnchor: `@pandacss/dev`",
+      "note": "The manifest declares `@pandacss/dev` and both default Panda presets at `^2.6.0`.",
       "targets": [
         {
           "anchor": {
-            "blob": "bf589d8858f08c89a19fd6268a971dbc5e69cfcf",
-            "content": "sha256:6d329b47dcd36174ecd64f019c8e4924e150fb0b655a6a9494ece755b9c01db9",
+            "blob": "de887fef64730c6d2d99672a4a7ca2a9c1bc1535",
+            "content": "sha256:89caaa9a4ca90074bfe4c9237a9dd73bcf103a3d107c8c8bcceccedea1ec1fdc",
             "locator": {
-              "end": 47,
+              "end": 48,
               "kind": "line_range",
-              "start": 45
+              "start": 44
             }
           },
           "kind": "code"
@@ -188,11 +163,11 @@
       ]
     },
     "5": {
-      "note": "All three Panda code-generation scripts pass `--clean`; `prepare` uses `--log-level silent`.\n\nAnchor: `codegen`",
+      "note": "All Panda code-generation scripts pass `--clean`; `prepare` uses `--log-level silent`.",
       "targets": [
         {
           "anchor": {
-            "blob": "bf589d8858f08c89a19fd6268a971dbc5e69cfcf",
+            "blob": "de887fef64730c6d2d99672a4a7ca2a9c1bc1535",
             "content": "sha256:ed9d4ac2f4dc69d90c3f0ca23ca818cd902b84d180adc5ed9038f2a157179b4c",
             "locator": {
               "end": 10,
@@ -209,13 +184,31 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bf589d8858f08c89a19fd6268a971dbc5e69cfcf",
-            "content": "sha256:c6941e524ea5b6ee48292130e8651b1b22310e55a99e8fca29c9bc3f04c1ae37",
+            "blob": "de887fef64730c6d2d99672a4a7ca2a9c1bc1535",
+            "content": "sha256:c682cae0049ce38d5d079e9d0f2f07cfdf7e81e864d27bb591121a54a6330051",
             "locator": {
               "end": 63,
               "kind": "line_range",
               "start": 54
             }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "7": {
+      "note": "The restricted-import entry bans the retired alias.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ed59621ee175228b3b6d723677965d7535d9d1b8",
+            "content": "sha256:8b19009d8fea4b0fc81fc1d3cd98ce5c8b253898cbf7ddbf613a0672b50ec8e8",
+            "locator": {
+              "end": 110,
+              "kind": "line_range",
+              "start": 100
+            },
+            "path": "dashboard/.oxlintrc.json"
           },
           "kind": "code"
         }

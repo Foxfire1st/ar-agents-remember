@@ -185,11 +185,11 @@
         {
           "anchor": {
             "blob": "3a0f7e17199c4c1c09f40f420d48f59eb22fcbe2",
-            "content": "sha256:1589566b403687c6a77d09981a6116dbbddbedc6c9a496dab156fbb63dd2fe4c",
+            "content": "sha256:2a76d877a5d2b149e7ff26d32cb62964569cb28e5fdbee5514fe75701b7482af",
             "locator": {
-              "end": 55,
+              "end": 54,
               "kind": "line_range",
-              "start": 52
+              "start": 51
             },
             "path": "dashboard/vitest.config.ts"
           },
@@ -202,7 +202,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bf589d8858f08c89a19fd6268a971dbc5e69cfcf",
+            "blob": "de887fef64730c6d2d99672a4a7ca2a9c1bc1535",
             "content": "sha256:3bb09a31d42165f61e95dddb126f5f4015f9a16f5d5b79d9c73058e87e352c54",
             "locator": {
               "end": 22,

@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "e817d1416399136e8a27b44401c3ec94439dd40b",
-    "commit": "8ae0e4f93c840f02c51b8e4c000b64251053ff4d",
+    "codeTree": "aa6179f2b4457134c74872a10eacd2c270777fe0",
+    "commit": "b2d437d0a79b2f80ef8b22fd321381be735ed900",
     "role": "curator",
-    "statement": "Re-confirmed docs/reference/repository-certification-profile.md at the synced, reviewed candidate e817d141 on base 8ae0e4f9 (DEP-R21@v1): its format, refusal-code, gate, decoder and artifact claims still match the moved certification modules, and its published-artifact and timeout paragraphs match clean_executor.py's coverage-sibling exclusion and its exit-124 timeout state, with every recorded link resolving at the new tree.",
-    "task": "261125-DEP-L22",
+    "statement": "Re-confirmed docs/reference/repository-certification-profile.md at candidate aa6179f2 on base b2d437d0 (DEP-R22@v1): its profile statements still hold after the main merge; the selection and rail semantics are unchanged and the profile regeneration was a no-op (profileDigest bc10ae05), and every recorded link resolves at the new tree.",
+    "task": "261125-DEP-L23",
     "uncommitted": true
   },
   "document": "docs/reference/repository-certification-profile.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 19,
+  "revision": 20,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -96,7 +96,7 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "519f771c5641f53166d6216714b448d1dc1c80a8",
+      "blob": "190b7d582a725e8e76a6540a5680aaebc673b3ef",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -134,14 +134,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-30T21:24:22+01:00",
+    "at": "2026-12-01T00:05:13+01:00",
     "by": "agent",
     "effort": "unknown",
     "harness": "hermes",
-    "leaf": "261125-DEP-L22",
+    "leaf": "261125-DEP-L23",
     "model": "opencode-go:deepseek-v4.1-flash",
     "role": "curator",
-    "seat": "82e2effc-6d37-47ff-8c71-7825076594f8",
+    "seat": "434fca73-7b56-45c0-80f7-70abd0e94374",
     "task": "261125-DEP",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"

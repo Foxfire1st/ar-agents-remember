@@ -93,33 +93,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "41ddb1d3c3074d19528a578314aad448414e6399",
-            "content": "sha256:7ca09dbdd351354a71f1cc7306f2e2911583d6bac1cb637a2a6f78155dad3530",
-            "locator": {
-              "kind": "symbol",
-              "name": "diagnosticsFor"
-            },
-            "path": "dashboard/src/test/fixtureOverrides.test.ts"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "41ddb1d3c3074d19528a578314aad448414e6399",
-            "content": "sha256:90b7b81cde51b2c5f0ca5a224093d6ac6f264100165168f2f43dc4709b274a6d",
-            "locator": {
-              "end": 70,
-              "kind": "line_range",
-              "start": 67
-            },
-            "path": "dashboard/src/test/fixtureOverrides.test.ts"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "41ddb1d3c3074d19528a578314aad448414e6399",
-            "content": "sha256:4ff5b4d1479a5f2167cb23740e0b54e438bc2ba62f6f767d29ff8115a659aa82",
+            "blob": "1ddd0906e956cd4a2f3c851f15db9687894414cc",
+            "content": "sha256:8ac773ef096c455a4df7cce530dbed1fd18cdb4a3e8871c326cf7751321f0654",
             "locator": {
               "kind": "file"
             },
