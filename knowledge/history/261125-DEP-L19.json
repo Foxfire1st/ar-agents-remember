@@ -1,6 +1,39 @@
 {
-  "closed": false,
+  "closed": true,
   "leaf": "261125-DEP-L19",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-11-30T07:35:04+01:00",
+      "by": "agent",
+      "effort": "unknown",
+      "harness": "hermes",
+      "leaf": "261125-DEP-L19",
+      "model": "deepseek:deepseek-flash",
+      "role": "curator",
+      "seat": "93cb31b9-a78b-5573-a039-7bc33f30774a",
+      "task": "261125-DEP",
+      "unknown": {
+        "effort": "the launch receipt does not hold the effort"
+      }
+    },
+    "reviewer": {
+      "at": "2026-11-30T07:35:04+01:00",
+      "by": "agent",
+      "effort": "unknown",
+      "harness": "hermes",
+      "leaf": "261125-DEP-L19",
+      "model": "deepseek:deepseek-flash",
+      "role": "reviewer",
+      "seat": "02c6b0e5-ec75-5a6e-93c0-71216bd17c00",
+      "task": "261125-DEP",
+      "unknown": {
+        "effort": "the launch receipt does not hold the effort"
+      }
+    },
+    "round": 3,
+    "tree": "7c37736935d35f4dc3ff747f6118dc60b7b38bfe",
+    "verdictRef": "notes/reports/reviewer/02c6b0e5-ec75-5a6e-93c0-71216bd17c00/role-launch/l19-memory-review-verdict-03.md"
+  },
   "rows": [
     {
       "disposition": "updated",
@@ -343,7 +376,7 @@
       "covers": [
         {
           "after": {
-            "blob": "72321376a0ee02aa4c24d7e582b5ff25e2ffe3b1",
+            "blob": "ca8c282d13c88861333890ab41a787b2482998d3",
             "content": "sha256:2005b2e1c6438a6ffd580cdf457d12b303e288507116be8a39ad0ed94891ce3e",
             "locator": {
               "kind": "symbol",
@@ -364,7 +397,7 @@
         },
         {
           "after": {
-            "blob": "72321376a0ee02aa4c24d7e582b5ff25e2ffe3b1",
+            "blob": "ca8c282d13c88861333890ab41a787b2482998d3",
             "content": "sha256:cb8660df554ca9e9939a51d46613ccee6afbb298386454a4953376ae59a51555",
             "locator": {
               "kind": "symbol",
@@ -385,7 +418,7 @@
         },
         {
           "after": {
-            "blob": "72321376a0ee02aa4c24d7e582b5ff25e2ffe3b1",
+            "blob": "ca8c282d13c88861333890ab41a787b2482998d3",
             "content": "sha256:dc20a0539f5f0340657f546748616eaf1d62c23e262cbd1c72ee055968f4c786",
             "locator": {
               "kind": "symbol",
@@ -406,7 +439,7 @@
         },
         {
           "after": {
-            "blob": "72321376a0ee02aa4c24d7e582b5ff25e2ffe3b1",
+            "blob": "ca8c282d13c88861333890ab41a787b2482998d3",
             "content": "sha256:4e1455155b54656c35bb0c5363a4e469152541d0469edf59767d557d21656a3b",
             "locator": {
               "kind": "symbol",
@@ -427,7 +460,7 @@
         },
         {
           "after": {
-            "blob": "72321376a0ee02aa4c24d7e582b5ff25e2ffe3b1",
+            "blob": "ca8c282d13c88861333890ab41a787b2482998d3",
             "content": "sha256:87289a81b5183d4b2f0bc66decb687918460a8df21386239f13497f36415bbc8",
             "locator": {
               "kind": "symbol",
@@ -448,7 +481,7 @@
         },
         {
           "after": {
-            "blob": "72321376a0ee02aa4c24d7e582b5ff25e2ffe3b1",
+            "blob": "ca8c282d13c88861333890ab41a787b2482998d3",
             "content": "sha256:1f6678abda840f985d30a06e31d3bf0f9151234d63e9fe6ae8507ae637b6af04",
             "locator": {
               "kind": "symbol",
@@ -469,7 +502,7 @@
         },
         {
           "after": {
-            "blob": "72321376a0ee02aa4c24d7e582b5ff25e2ffe3b1",
+            "blob": "ca8c282d13c88861333890ab41a787b2482998d3",
             "content": "sha256:0f88c8d5af986e3faea552e0ab08775581e3a3d28b0c193d21bd5f468c4bd660",
             "locator": {
               "kind": "symbol",
@@ -490,8 +523,8 @@
         },
         {
           "after": {
-            "blob": "72321376a0ee02aa4c24d7e582b5ff25e2ffe3b1",
-            "content": "sha256:aaa7e5e07e1510ca2b129a497faae155f020b0a5132cad2a9be05b12c2233bc1",
+            "blob": "a54aa8a2f30a22785420514e7cfd82be4f81b833",
+            "content": "sha256:80369176c927b1d66a86ab8ba8d8482c1c35ef99f363c3ea3ff5ee440d2ef554",
             "locator": {
               "kind": "symbol",
               "name": "test_declared_constraints_are_ranges_outside_the_documented_exact_pins"
@@ -1137,8 +1170,8 @@
       "covers": [
         {
           "after": {
-            "blob": "7e93c02b4fc730723470e74a0c19bb589c8a1074",
-            "content": "sha256:03896d5b90278375f0decef2cd20ee86caaff12f8cefec36aaccfe7627c9c0ac",
+            "blob": "75b47f00716ce5b6ef51047e737620e77fc2a9bd",
+            "content": "sha256:0e6f61952387cfdc2e1a8ee5092dea3c2211bdf4aebaebed65d2c0a9491b0ca1",
             "locator": {
               "kind": "file"
             },
@@ -1438,8 +1471,8 @@
         },
         {
           "after": {
-            "blob": "7e93c02b4fc730723470e74a0c19bb589c8a1074",
-            "content": "sha256:03896d5b90278375f0decef2cd20ee86caaff12f8cefec36aaccfe7627c9c0ac",
+            "blob": "75b47f00716ce5b6ef51047e737620e77fc2a9bd",
+            "content": "sha256:0e6f61952387cfdc2e1a8ee5092dea3c2211bdf4aebaebed65d2c0a9491b0ca1",
             "locator": {
               "kind": "file"
             },
@@ -2074,7 +2107,7 @@
       "reason": "Reviewed the card at candidate 97dcb8f7; the source change is a comment-only version or fixture attribution, and the documented contract stands unchanged.",
       "sources": [
         {
-          "blob": "7e93c02b4fc730723470e74a0c19bb589c8a1074",
+          "blob": "75b47f00716ce5b6ef51047e737620e77fc2a9bd",
           "path": "mcp/tests/evidence-lifecycle.toml"
         }
       ],
@@ -2297,12 +2330,12 @@
         },
         {
           "after": {
-            "blob": "7e93c02b4fc730723470e74a0c19bb589c8a1074",
-            "content": "sha256:a18c6a1a74a44b25625fd44c1401fa7209110b39ab864ffe38cb2e4f71afbd27",
+            "blob": "75b47f00716ce5b6ef51047e737620e77fc2a9bd",
+            "content": "sha256:ddc78d11f21ec512e2ca0dbffd2ec3a1fe6cd0e7f628cde365e36f02c0cbd6eb",
             "locator": {
-              "end": 4536,
+              "end": 4545,
               "kind": "line_range",
-              "start": 4536
+              "start": 4545
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -2490,11 +2523,11 @@
       "reason": "Reviewed the card at candidate 97dcb8f7; the source change is a comment-only version or fixture attribution, and the documented contract stands unchanged.",
       "sources": [
         {
-          "blob": "7e93c02b4fc730723470e74a0c19bb589c8a1074",
+          "blob": "75b47f00716ce5b6ef51047e737620e77fc2a9bd",
           "path": "mcp/tests/evidence-lifecycle.toml"
         },
         {
-          "blob": "72321376a0ee02aa4c24d7e582b5ff25e2ffe3b1",
+          "blob": "a54aa8a2f30a22785420514e7cfd82be4f81b833",
           "path": "mcp/tests/test_dependency_refresh_automation.py"
         },
         {
@@ -3417,7 +3450,7 @@
       "reason": "Reviewed the card at candidate 97dcb8f7; the source change is a comment-only version or fixture attribution, and the documented contract stands unchanged.",
       "sources": [
         {
-          "blob": "72321376a0ee02aa4c24d7e582b5ff25e2ffe3b1",
+          "blob": "a54aa8a2f30a22785420514e7cfd82be4f81b833",
           "path": "mcp/tests/test_dependency_refresh_automation.py"
         }
       ],
@@ -4028,8 +4061,8 @@
       "covers": [
         {
           "after": {
-            "blob": "7e93c02b4fc730723470e74a0c19bb589c8a1074",
-            "content": "sha256:03896d5b90278375f0decef2cd20ee86caaff12f8cefec36aaccfe7627c9c0ac",
+            "blob": "75b47f00716ce5b6ef51047e737620e77fc2a9bd",
+            "content": "sha256:0e6f61952387cfdc2e1a8ee5092dea3c2211bdf4aebaebed65d2c0a9491b0ca1",
             "locator": {
               "kind": "file"
             },
