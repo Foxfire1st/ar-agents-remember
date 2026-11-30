@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "c897247bb65172afdadb9f4cca5bbf267400f1e4",
-    "commit": "b54712bf7b9676572538bb2050e9ba8232976067",
+    "codeTree": "a984937cc69ffe98b99e16153368d00cb55da34a",
+    "commit": "240837bff2cb0e7e55a2ff144963dfa7d316eba1",
     "role": "curator",
-    "statement": "Re-read docs/features.md at LRL-R05: its knowledge-index paragraphs now add the landing prewarm of the next leaf's base through the same build path in a bounded child, admitted only within the cache's free room, while the earlier budget, attribution and eviction statements remain current.",
-    "task": "261128-LRL-L5",
+    "statement": "Re-read docs/features.md at LRL-R07: its knowledge-index paragraph now scopes age-and-budget eviction to every index file and states the build's bounded parse store, its blob-path-model reuse keys, its own least-recently-used bound and its store-failure miss; the earlier budget, attribution and eviction statements remain current, and the 4,000-token exception passage at lines 421-423 is unchanged, so the open deferral is re-deferred.",
+    "task": "261128-LRL-L7",
     "uncommitted": true
   },
   "deferrals": [
@@ -13,13 +13,13 @@
         "file": "docs/features.md",
         "note": "Re-deferred until the Features-level exception ceiling is documented or its paragraph changes."
       },
-      "createdAt": "2026-11-29T17:35:31.782737Z",
-      "createdByLeaf": "261128-LRL-L5",
-      "fileBlob": "91709d7e41a8afa6dda622c08aaca89d966bb9e6",
-      "id": "DFR-0VJYEC",
+      "createdAt": "2026-11-30T05:31:51.022485Z",
+      "createdByLeaf": "261128-LRL-L7",
+      "fileBlob": "5febdecbe99c90b7051375c74b5d5f6848552b71",
+      "id": "DFR-68B74D",
       "owner": "261112-KNO",
       "passage": "docs/features.md lines 421-423: the 4,000-token knowledge_read exception ceiling remains unstated in the public tool contract narrative.",
-      "reason": "The Features-level knowledge_read exception ceiling of 4,000 tokens is unchanged; LRL-R05 added the prewarm paragraph above it."
+      "reason": "The Features-level knowledge_read exception ceiling of 4,000 tokens is unchanged; LRL-R07 changed the knowledge-index paragraph above it, so the deferral moves to the new document blob."
     }
   ],
   "document": "docs/features.md",
@@ -32,7 +32,7 @@
     "leaf": "260928-MIK-L188",
     "task": "260928-MIK"
   },
-  "revision": 43,
+  "revision": 44,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -198,7 +198,7 @@
       "path": "mcp/src/agents_remember/worktrees/integration/direct_landing/direct_landing_execution.py"
     },
     {
-      "blob": "fde6f54816f48035b742a803d60c1c9ff942a901",
+      "blob": "4a489f5f5900c3f9d07dbf14ea57ceeffc661b03",
       "kind": "file",
       "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
     },
@@ -293,8 +293,8 @@
     },
     {
       "anchor": {
-        "blob": "fde6f54816f48035b742a803d60c1c9ff942a901",
-        "content": "sha256:8e0297c4b5af2438b6cbd59b39cfc00808a52575247f79943477a9260699605e",
+        "blob": "4a489f5f5900c3f9d07dbf14ea57ceeffc661b03",
+        "content": "sha256:3355bfab08070c52ee3c793e9bb853f7d24f700aba2b6a856e60b98bc583869a",
         "locator": {
           "kind": "symbol",
           "name": "KnowledgeIndexCache"
@@ -315,14 +315,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-29T18:35:29+01:00",
+    "at": "2026-11-30T06:31:49+01:00",
     "by": "agent",
     "effort": "unknown",
     "harness": "hermes",
-    "leaf": "261128-LRL-L5",
+    "leaf": "261128-LRL-L7",
     "model": "deepseek:deepseek-flash",
     "role": "curator",
-    "seat": "912e9c99-e045-5062-9cca-43c4e837cf08",
+    "seat": "29cba5fa-0b5a-55b7-bbb5-a9394b841b61",
     "task": "261128-LRL",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"

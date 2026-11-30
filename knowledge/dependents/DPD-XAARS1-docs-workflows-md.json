@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "d00ed4669a2867b786ae6a6d39c7620328120777",
-    "commit": "22bbb3620d00ff4c820d7b89ea1709c4fa2030bb",
+    "codeTree": "a984937cc69ffe98b99e16153368d00cb55da34a",
+    "commit": "240837bff2cb0e7e55a2ff144963dfa7d316eba1",
     "role": "curator",
-    "statement": "Re-confirmed docs/workflows.md at DEP-R05a@v1 Freeze 3 candidate d00ed4669a28 after task_doc_tools.py._build_doc recognized master slug='task' file stems; workflow documentation remains accurate.",
-    "task": "261125-DEP-L5",
+    "statement": "Re-read docs/workflows.md at LRL-R07: its Landing section now states that a leaf landing also asks, out of band, for the master's new memory tip to be built as a knowledge index, in a bounded child the landing never waits on and whose answer does not depend on it; every workflow statement it made before remains accurate.",
+    "task": "261128-LRL-L7",
     "uncommitted": true
   },
   "document": "docs/workflows.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 19,
+  "revision": 20,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -96,7 +96,7 @@
       "path": "mcp/src/agents_remember/worktrees/direct_landing.py"
     },
     {
-      "blob": "04140c248f496d59ae76fdda5f7c8a7d5bec193b",
+      "blob": "68d93ce2c9d614ee8de561c18def9f4a61b797b2",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/worktree_tools.py"
     },
@@ -157,14 +157,17 @@
     }
   ],
   "writer": {
-    "at": "2026-11-28T14:27:15+01:00",
+    "at": "2026-11-30T06:31:49+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261125-DEP-L5",
-    "model": "gemini-4-neon-high",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261128-LRL-L7",
+    "model": "deepseek:deepseek-flash",
     "role": "curator",
-    "seat": "1345d655-dba6-5cae-8bd2-12bc88257e85",
-    "task": "261125-DEP"
+    "seat": "29cba5fa-0b5a-55b7-bbb5-a9394b841b61",
+    "task": "261128-LRL",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
   }
 }
