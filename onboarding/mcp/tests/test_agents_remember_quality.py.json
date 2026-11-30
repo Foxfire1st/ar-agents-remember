@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "54886710f76cde3bf9249f7eeb22899e084f49c7",
+        "blob": "f775af2503f9267308853e1359a7f26fe95dc780",
         "content": "sha256:d3b6ea5b255f4032788b523e205b437151acdfcbd9625d6ac6093c3f31ca8fe1",
         "locator": {
           "kind": "symbol",

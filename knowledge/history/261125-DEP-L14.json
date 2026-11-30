@@ -1,6 +1,39 @@
 {
-  "closed": false,
+  "closed": true,
   "leaf": "261125-DEP-L14",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-11-30T09:03:45+01:00",
+      "by": "agent",
+      "effort": "unknown",
+      "harness": "hermes",
+      "leaf": "261125-DEP-L14",
+      "model": "deepseek:deepseek-flash",
+      "role": "curator",
+      "seat": "364fa7f8-447b-587c-be17-0fe67556476b",
+      "task": "261125-DEP",
+      "unknown": {
+        "effort": "the launch receipt does not hold the effort"
+      }
+    },
+    "reviewer": {
+      "at": "2026-11-30T09:03:45+01:00",
+      "by": "agent",
+      "effort": "unknown",
+      "harness": "hermes",
+      "leaf": "261125-DEP-L14",
+      "model": "deepseek:deepseek-flash",
+      "role": "reviewer",
+      "seat": "b5c456a8-a9a5-514a-8c66-b5463ec6454d",
+      "task": "261125-DEP",
+      "unknown": {
+        "effort": "the launch receipt does not hold the effort"
+      }
+    },
+    "round": 3,
+    "tree": "304018849db00f6095199af450a78a60c4127859",
+    "verdictRef": "notes/reports/reviewer/b5c456a8-a9a5-514a-8c66-b5463ec6454d/261125-DEP-L14-memory-review-round3-verdict.md"
+  },
   "rows": [
     {
       "disposition": "no_impact",
@@ -28,7 +61,7 @@
       "reason": "The lock is generated, not hand-edited: its three hunks record the resolved react-resizable-panels 4.27.0 entry and its dependency edge, and the card's description of the resolution record stays true.",
       "sources": [
         {
-          "blob": "831f279ec3d787c2c82eb4e122caa371c29c31d0",
+          "blob": "f2d1eda10c7f9bbdb222a6297a323e5c49b1351b",
           "path": "dashboard/package-lock.json"
         }
       ],
@@ -42,6 +75,37 @@
       ],
       "reason": "The hunk adds the shared panel and layout hooks to ReaderLayout; INV-8QBF57's realization at ReaderLayout records the hide it implements, and the two hook calls carry no separate rule.",
       "subject": "hunk:sha256:d02602d0dc2c26dff792cba2067afa74d198cbf4cfa4d40e13d0e592a4bc17f8"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "e3730d489af882e5aa1328adcdae39d8293a179c",
+            "content": "sha256:b50fa3f86bae962645f0818666b37fb1841ee3a4c96b81e6ff5e52c644623a9d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "168bb2e4c81c736a0f97704dc27f770541481175",
+            "content": "sha256:4cae5f9e67745e34591e8fbdac01ffca689c559b1003df60b35be2cc8eef08c9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-XQXYDT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-2JJ1ZD",
+      "items": [
+        "sha256:e1275e6d73274e4059dbbb5c5014e78105302c412086607e6f9c92df58ac301c"
+      ],
+      "reason": "Its RLZ-XQXYDT realization is a whole-file anchor on mcp/tests/test-evidence-lanes.toml: citation_fix does not verify a file-kind locator, so the anchor was renewed by hand from catalog blob 168bb2e4 (content 4cae5f9e) to the candidate's blob e3730d48 (content b50fa3f8). The claim it supports is unchanged.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
     },
     {
       "disposition": "no_impact",
@@ -176,6 +240,15 @@
       "subject": "FAM-AWDGE2"
     },
     {
+      "disposition": "no_invariant",
+      "id": "ROW-3FF7A2",
+      "items": [
+        "sha256:4d8543abe1e7d97fccd61c22359d5ba432b34576c76d33d85f6141a447ab9532"
+      ],
+      "reason": "The lock is generated, not hand-edited: this hunk records the resolved react-resizable-panels 4.27.0 entry and its dependency edge (and the Playwright 1.65.1 resolution), so it states no separate rule.",
+      "subject": "hunk:sha256:4d8543abe1e7d97fccd61c22359d5ba432b34576c76d33d85f6141a447ab9532"
+    },
+    {
       "disposition": "updated",
       "id": "ROW-4KS03K",
       "items": [
@@ -189,6 +262,37 @@
         }
       ],
       "subject": "onboarding:dashboard/src/panels/file-viewer/DualPane.tsx"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "e3730d489af882e5aa1328adcdae39d8293a179c",
+            "content": "sha256:b50fa3f86bae962645f0818666b37fb1841ee3a4c96b81e6ff5e52c644623a9d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "168bb2e4c81c736a0f97704dc27f770541481175",
+            "content": "sha256:4cae5f9e67745e34591e8fbdac01ffca689c559b1003df60b35be2cc8eef08c9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BJ41EY"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-4TSCHK",
+      "items": [
+        "sha256:9e21ce5bba2b97cfe1dfb93f01d82c9d81e11f78c6dc9a5b8dfccb9a4355a759"
+      ],
+      "reason": "Its RLZ-BJ41EY realization is a whole-file anchor on mcp/tests/test-evidence-lanes.toml: citation_fix does not verify a file-kind locator, so the anchor was renewed by hand from catalog blob 168bb2e4 (content 4cae5f9e) to the candidate's blob e3730d48 (content b50fa3f8). The claim it supports is unchanged.",
+      "revision": 1,
+      "subject": "INV-T8672G"
     },
     {
       "disposition": "updated",
@@ -239,6 +343,69 @@
       "covers": [
         {
           "after": {
+            "blob": "fda1bd182d9dcd2d6547fdd2a153189624103456",
+            "content": "sha256:8ff7f3ea9b82a4bb7eba852a6dd28d3489eb603dec36a675a9d6949797cd1e3f",
+            "locator": {
+              "kind": "symbol",
+              "name": "toggles the tree with [ and the chat with ], never in a text field"
+            },
+            "path": "dashboard/src/panels/review/reading/ReviewPage.selection.test.tsx"
+          },
+          "before": {
+            "blob": "fda1bd182d9dcd2d6547fdd2a153189624103456",
+            "content": "sha256:8ff7f3ea9b82a4bb7eba852a6dd28d3489eb603dec36a675a9d6949797cd1e3f",
+            "locator": {
+              "kind": "symbol",
+              "name": "toggles the tree with [ and the chat with ], never in a text field"
+            },
+            "path": "dashboard/src/panels/review/reading/ReviewPage.selection.test.tsx"
+          },
+          "id": "PRF-8V7B50"
+        },
+        {
+          "after": {
+            "blob": "41374cc8afa870a303583e94ef85847a83409a7f",
+            "content": "sha256:53a1e79b724cfb7ccc5d5d11e978e6ce4f1f5d7ab7243455dd98b566e1ff53fd",
+            "locator": {
+              "kind": "symbol",
+              "name": "draws no toggle where a page has no sidebar: the notes reader without a rail"
+            },
+            "path": "dashboard/src/cockpit/sidebarToggle.pages.test.tsx"
+          },
+          "before": {
+            "blob": "41374cc8afa870a303583e94ef85847a83409a7f",
+            "content": "sha256:53a1e79b724cfb7ccc5d5d11e978e6ce4f1f5d7ab7243455dd98b566e1ff53fd",
+            "locator": {
+              "kind": "symbol",
+              "name": "draws no toggle where a page has no sidebar: the notes reader without a rail"
+            },
+            "path": "dashboard/src/cockpit/sidebarToggle.pages.test.tsx"
+          },
+          "id": "PRF-FAP10C"
+        },
+        {
+          "after": {
+            "blob": "eed7754afd2294da2ba93cb6992cbc0a1f4d02e3",
+            "content": "sha256:f3b1d7d55fea4453dc4ce21d8a59140f4d6e6ef39ef87b9155d8c3876d79257c",
+            "locator": {
+              "kind": "symbol",
+              "name": "names its sidebar, says whether it is shown, and toggles by click, Enter and Space"
+            },
+            "path": "dashboard/src/grammar/SidebarToggle.test.tsx"
+          },
+          "before": {
+            "blob": "eed7754afd2294da2ba93cb6992cbc0a1f4d02e3",
+            "content": "sha256:f3b1d7d55fea4453dc4ce21d8a59140f4d6e6ef39ef87b9155d8c3876d79257c",
+            "locator": {
+              "kind": "symbol",
+              "name": "names its sidebar, says whether it is shown, and toggles by click, Enter and Space"
+            },
+            "path": "dashboard/src/grammar/SidebarToggle.test.tsx"
+          },
+          "id": "PRF-HNW234"
+        },
+        {
+          "after": {
             "blob": "be92273878df8ba77be43d2864ffe934d9e5e04c",
             "content": "sha256:0a2f6643a9cbe254f503218ea5d3ad0d3389af851abc6167397cedf4744889f6",
             "locator": {
@@ -248,8 +415,8 @@
             "path": "dashboard/src/panels/knowledge-reader/KnowledgeReader.test.tsx"
           },
           "before": {
-            "blob": "15e507a03300de2994d51d3c9ef5f0c0f92757e2",
-            "content": "sha256:6b6df921134cf9a495857cd2e79a5c282fae89e53ce6d87e898c4325ae79e819",
+            "blob": "be92273878df8ba77be43d2864ffe934d9e5e04c",
+            "content": "sha256:0a2f6643a9cbe254f503218ea5d3ad0d3389af851abc6167397cedf4744889f6",
             "locator": {
               "kind": "symbol",
               "name": "opens wide citations beside unchanged prose, and phone citations as a page with Browse navigation"
@@ -257,6 +424,195 @@
             "path": "dashboard/src/panels/knowledge-reader/KnowledgeReader.test.tsx"
           },
           "id": "PRF-JAXE78"
+        },
+        {
+          "after": {
+            "blob": "c1c5d7aea51b5efe72dea5df3ae49b1639434a85",
+            "content": "sha256:c5c6b1581aab0a21dd8046f76c5f3cfc86463b3a1d6598dddf0e23d0489dc15c",
+            "locator": {
+              "kind": "symbol",
+              "name": "stacks Operations at 40rem without gutters and restores the stored rail widths above it"
+            },
+            "path": "dashboard/src/cockpit/Cockpit.narrow.test.tsx"
+          },
+          "before": {
+            "blob": "c1c5d7aea51b5efe72dea5df3ae49b1639434a85",
+            "content": "sha256:c5c6b1581aab0a21dd8046f76c5f3cfc86463b3a1d6598dddf0e23d0489dc15c",
+            "locator": {
+              "kind": "symbol",
+              "name": "stacks Operations at 40rem without gutters and restores the stored rail widths above it"
+            },
+            "path": "dashboard/src/cockpit/Cockpit.narrow.test.tsx"
+          },
+          "id": "PRF-S2Y1YA"
+        },
+        {
+          "after": {
+            "blob": "8f4998204a34b80f70297edf507fb5b12d9aaada",
+            "content": "sha256:ba6443b61220f566d40df83093cfb8df289aac8b8ba2dc98dd895237cfc781c9",
+            "locator": {
+              "kind": "symbol",
+              "name": "lies over the reading column below 1440 px as the same element, at its width class"
+            },
+            "path": "dashboard/src/cockpit/reviewChatColumn.test.tsx"
+          },
+          "before": {
+            "blob": "8f4998204a34b80f70297edf507fb5b12d9aaada",
+            "content": "sha256:ba6443b61220f566d40df83093cfb8df289aac8b8ba2dc98dd895237cfc781c9",
+            "locator": {
+              "kind": "symbol",
+              "name": "lies over the reading column below 1440 px as the same element, at its width class"
+            },
+            "path": "dashboard/src/cockpit/reviewChatColumn.test.tsx"
+          },
+          "id": "PRF-S9C0DN"
+        },
+        {
+          "after": {
+            "blob": "8f4998204a34b80f70297edf507fb5b12d9aaada",
+            "content": "sha256:afa2c6f6d1b9591fdda306d9da01550481905d54470ace4ccaea269a9de63ca4",
+            "locator": {
+              "kind": "symbol",
+              "name": "never makes the narrow page scroll sideways"
+            },
+            "path": "dashboard/src/cockpit/reviewChatColumn.test.tsx"
+          },
+          "before": {
+            "blob": "8f4998204a34b80f70297edf507fb5b12d9aaada",
+            "content": "sha256:afa2c6f6d1b9591fdda306d9da01550481905d54470ace4ccaea269a9de63ca4",
+            "locator": {
+              "kind": "symbol",
+              "name": "never makes the narrow page scroll sideways"
+            },
+            "path": "dashboard/src/cockpit/reviewChatColumn.test.tsx"
+          },
+          "id": "PRF-WZN9ZT"
+        },
+        {
+          "after": {
+            "blob": "8f4998204a34b80f70297edf507fb5b12d9aaada",
+            "content": "sha256:008f13fe6b1f4d04dd6e475474013af4cc48b080d6bf68b0af9118e7f642e19c",
+            "locator": {
+              "kind": "symbol",
+              "name": "walks Operations → task document → review → open column → Back on the same frame, loaded once"
+            },
+            "path": "dashboard/src/cockpit/reviewChatColumn.test.tsx"
+          },
+          "before": {
+            "blob": "8f4998204a34b80f70297edf507fb5b12d9aaada",
+            "content": "sha256:008f13fe6b1f4d04dd6e475474013af4cc48b080d6bf68b0af9118e7f642e19c",
+            "locator": {
+              "kind": "symbol",
+              "name": "walks Operations → task document → review → open column → Back on the same frame, loaded once"
+            },
+            "path": "dashboard/src/cockpit/reviewChatColumn.test.tsx"
+          },
+          "id": "PRF-Z2QN05"
+        },
+        {
+          "after": {
+            "blob": "f8009641b9edd4b7cd8fb5ad5c0a9e974bb87f2d",
+            "content": "sha256:ed9951429449e38544ef4aa2b6daddd82ca954f1a923967a86e12fe86b560de4",
+            "locator": {
+              "kind": "symbol",
+              "name": "ReviewChatClose"
+            },
+            "path": "dashboard/src/cockpit/reviewPage.tsx"
+          },
+          "before": {
+            "blob": "f8009641b9edd4b7cd8fb5ad5c0a9e974bb87f2d",
+            "content": "sha256:ed9951429449e38544ef4aa2b6daddd82ca954f1a923967a86e12fe86b560de4",
+            "locator": {
+              "kind": "symbol",
+              "name": "ReviewChatClose"
+            },
+            "path": "dashboard/src/cockpit/reviewPage.tsx"
+          },
+          "id": "RLZ-0286EV"
+        },
+        {
+          "after": {
+            "blob": "b28e711c9da97d4a8bfeee3c5d43ea1c20e36510",
+            "content": "sha256:809122a7e20f9531f7fcc8300a6c87d3cb25221e0e745acd52ed23ed48bd09eb",
+            "locator": {
+              "kind": "symbol",
+              "name": "sidebarHandleProps"
+            },
+            "path": "dashboard/src/grammar/SidebarToggle.tsx"
+          },
+          "before": {
+            "blob": "b28e711c9da97d4a8bfeee3c5d43ea1c20e36510",
+            "content": "sha256:809122a7e20f9531f7fcc8300a6c87d3cb25221e0e745acd52ed23ed48bd09eb",
+            "locator": {
+              "kind": "symbol",
+              "name": "sidebarHandleProps"
+            },
+            "path": "dashboard/src/grammar/SidebarToggle.tsx"
+          },
+          "id": "RLZ-10Z4FW"
+        },
+        {
+          "after": {
+            "blob": "96cca80f6952e25677774d05e11c4271824ed470",
+            "content": "sha256:f07ba411128550531d953d5945a702e3ef1151efa896e1558cd8f5bcee7ed84f",
+            "locator": {
+              "kind": "symbol",
+              "name": "asideToggle"
+            },
+            "path": "dashboard/src/panels/knowledge-reader/KnowledgeReader.tsx"
+          },
+          "before": {
+            "blob": "96cca80f6952e25677774d05e11c4271824ed470",
+            "content": "sha256:f07ba411128550531d953d5945a702e3ef1151efa896e1558cd8f5bcee7ed84f",
+            "locator": {
+              "kind": "symbol",
+              "name": "asideToggle"
+            },
+            "path": "dashboard/src/panels/knowledge-reader/KnowledgeReader.tsx"
+          },
+          "id": "RLZ-5BTD4M"
+        },
+        {
+          "after": {
+            "blob": "f8009641b9edd4b7cd8fb5ad5c0a9e974bb87f2d",
+            "content": "sha256:75b0feebaf3ae72283b3ce3f7c491fc08beb96c7b174f5bd908417e251359840",
+            "locator": {
+              "kind": "symbol",
+              "name": "columnPlacement"
+            },
+            "path": "dashboard/src/cockpit/reviewPage.tsx"
+          },
+          "before": {
+            "blob": "f8009641b9edd4b7cd8fb5ad5c0a9e974bb87f2d",
+            "content": "sha256:75b0feebaf3ae72283b3ce3f7c491fc08beb96c7b174f5bd908417e251359840",
+            "locator": {
+              "kind": "symbol",
+              "name": "columnPlacement"
+            },
+            "path": "dashboard/src/cockpit/reviewPage.tsx"
+          },
+          "id": "RLZ-5FBFS3"
+        },
+        {
+          "after": {
+            "blob": "b28e711c9da97d4a8bfeee3c5d43ea1c20e36510",
+            "content": "sha256:5f28c53827723bfb872e35bb22501f7b5afcbde7ca58bf77d9dbcd19d440ba35",
+            "locator": {
+              "kind": "symbol",
+              "name": "SidebarToggle"
+            },
+            "path": "dashboard/src/grammar/SidebarToggle.tsx"
+          },
+          "before": {
+            "blob": "b28e711c9da97d4a8bfeee3c5d43ea1c20e36510",
+            "content": "sha256:5f28c53827723bfb872e35bb22501f7b5afcbde7ca58bf77d9dbcd19d440ba35",
+            "locator": {
+              "kind": "symbol",
+              "name": "SidebarToggle"
+            },
+            "path": "dashboard/src/grammar/SidebarToggle.tsx"
+          },
+          "id": "RLZ-5R944R"
         },
         {
           "after": {
@@ -268,8 +624,8 @@
             "path": "dashboard/src/panels/file-viewer/FileViewer.tsx"
           },
           "before": {
-            "blob": "28cb6dd831efd6bab220c0265ac517df832899ae",
-            "content": "sha256:0295d01571e1af9b60e0fdfe508e3d5d0d2b158a2e03358576620714dcd3d44c",
+            "blob": "8b6b47333c3cd9eee3d775cc310cd98e399bde6b",
+            "content": "sha256:ad6206798474e35d70c6df0a919249905403c45baffafe737fd9279b01241003",
             "locator": {
               "kind": "file"
             },
@@ -288,8 +644,8 @@
             "path": "dashboard/src/panels/knowledge-reader/KnowledgeReader.tsx"
           },
           "before": {
-            "blob": "a4f07bffe14341a99eb320bdf2a28ac21454914a",
-            "content": "sha256:9f7d70a012886623f6f19abb1cbf39a131685cb17e63b54f0d93c41fb6974e8f",
+            "blob": "96cca80f6952e25677774d05e11c4271824ed470",
+            "content": "sha256:950f64894e0c809fdf6a0991805ca51340e60200acb7433fac7321622273d620",
             "locator": {
               "kind": "symbol",
               "name": "ReaderDocument"
@@ -297,6 +653,69 @@
             "path": "dashboard/src/panels/knowledge-reader/KnowledgeReader.tsx"
           },
           "id": "RLZ-787PSC"
+        },
+        {
+          "after": {
+            "blob": "6ad6d3a0f7add2f77d6450f5347b61416090768c",
+            "content": "sha256:c35375dd33e3168059c40ca83a0daad019b5df17d8de07c905390ca9e03c26d2",
+            "locator": {
+              "kind": "symbol",
+              "name": "ReadingColumn"
+            },
+            "path": "dashboard/src/panels/review/reading/ReadingColumn.tsx"
+          },
+          "before": {
+            "blob": "6ad6d3a0f7add2f77d6450f5347b61416090768c",
+            "content": "sha256:c35375dd33e3168059c40ca83a0daad019b5df17d8de07c905390ca9e03c26d2",
+            "locator": {
+              "kind": "symbol",
+              "name": "ReadingColumn"
+            },
+            "path": "dashboard/src/panels/review/reading/ReadingColumn.tsx"
+          },
+          "id": "RLZ-8SASP9"
+        },
+        {
+          "after": {
+            "blob": "dfe3e58cde4ac1927db493e04ea33c243cf9b653",
+            "content": "sha256:d757d00659c1317b8fae09d60622d196a804ee9b0b139793a76dbba455db824d",
+            "locator": {
+              "kind": "symbol",
+              "name": "railedColumns"
+            },
+            "path": "dashboard/src/cockpit/Cockpit.tsx"
+          },
+          "before": {
+            "blob": "dfe3e58cde4ac1927db493e04ea33c243cf9b653",
+            "content": "sha256:d757d00659c1317b8fae09d60622d196a804ee9b0b139793a76dbba455db824d",
+            "locator": {
+              "kind": "symbol",
+              "name": "railedColumns"
+            },
+            "path": "dashboard/src/cockpit/Cockpit.tsx"
+          },
+          "id": "RLZ-97RX3X"
+        },
+        {
+          "after": {
+            "blob": "da9f3022282b5fd1f6a068f3c0e958d5edb801d3",
+            "content": "sha256:d1323c11337e6dcb983eda04d9356b9291f969c461c518e87bd0777c4bd302a5",
+            "locator": {
+              "kind": "symbol",
+              "name": "PageReading"
+            },
+            "path": "dashboard/src/panels/review/ReviewSurface.tsx"
+          },
+          "before": {
+            "blob": "da9f3022282b5fd1f6a068f3c0e958d5edb801d3",
+            "content": "sha256:d1323c11337e6dcb983eda04d9356b9291f969c461c518e87bd0777c4bd302a5",
+            "locator": {
+              "kind": "symbol",
+              "name": "PageReading"
+            },
+            "path": "dashboard/src/panels/review/ReviewSurface.tsx"
+          },
+          "id": "RLZ-9ZEATQ"
         },
         {
           "after": {
@@ -309,8 +728,8 @@
             "path": "dashboard/src/panels/knowledge-reader/KnowledgeReader.tsx"
           },
           "before": {
-            "blob": "a4f07bffe14341a99eb320bdf2a28ac21454914a",
-            "content": "sha256:3e9bb9bcb30ab2cd4dacad822ff1d85f5501fe8891cc0310ce83070eb2124bb8",
+            "blob": "96cca80f6952e25677774d05e11c4271824ed470",
+            "content": "sha256:06f00df488e412356186830ebd592ed7d953a5952a948f4c2ae6feab37ee7670",
             "locator": {
               "kind": "symbol",
               "name": "ReaderTree"
@@ -318,6 +737,134 @@
             "path": "dashboard/src/panels/knowledge-reader/KnowledgeReader.tsx"
           },
           "id": "RLZ-DT31E4"
+        },
+        {
+          "after": {
+            "blob": "dfe3e58cde4ac1927db493e04ea33c243cf9b653",
+            "content": "sha256:58e6a0f6c6f4761665f0f839e49053ec659d4fc86a599191c1ac0a8b7c3cb16c",
+            "locator": {
+              "end": 600,
+              "kind": "line_range",
+              "start": 523
+            },
+            "path": "dashboard/src/cockpit/Cockpit.tsx"
+          },
+          "before": {
+            "blob": "dfe3e58cde4ac1927db493e04ea33c243cf9b653",
+            "content": "sha256:58e6a0f6c6f4761665f0f839e49053ec659d4fc86a599191c1ac0a8b7c3cb16c",
+            "locator": {
+              "end": 600,
+              "kind": "line_range",
+              "start": 523
+            },
+            "path": "dashboard/src/cockpit/Cockpit.tsx"
+          },
+          "id": "RLZ-DYQR7W"
+        },
+        {
+          "after": {
+            "blob": "1966b41dd85b7de3f0205cd0231ded65a7772c78",
+            "content": "sha256:b574f7d08ff5e39ecc346bc75fd5b282a4c82b35de2c6f5d2d0364bbee670b7a",
+            "locator": {
+              "kind": "symbol",
+              "name": "useReviewChatWidth"
+            },
+            "path": "dashboard/src/cockpit/reviewChat.ts"
+          },
+          "before": {
+            "blob": "1966b41dd85b7de3f0205cd0231ded65a7772c78",
+            "content": "sha256:b574f7d08ff5e39ecc346bc75fd5b282a4c82b35de2c6f5d2d0364bbee670b7a",
+            "locator": {
+              "kind": "symbol",
+              "name": "useReviewChatWidth"
+            },
+            "path": "dashboard/src/cockpit/reviewChat.ts"
+          },
+          "id": "RLZ-G1X9Y5"
+        },
+        {
+          "after": {
+            "blob": "da9f3022282b5fd1f6a068f3c0e958d5edb801d3",
+            "content": "sha256:4d6aa797d5b4df0f354109f681145557824b9251a29ca509f7719f18c8b467f6",
+            "locator": {
+              "kind": "symbol",
+              "name": "ReviewSurface"
+            },
+            "path": "dashboard/src/panels/review/ReviewSurface.tsx"
+          },
+          "before": {
+            "blob": "da9f3022282b5fd1f6a068f3c0e958d5edb801d3",
+            "content": "sha256:4d6aa797d5b4df0f354109f681145557824b9251a29ca509f7719f18c8b467f6",
+            "locator": {
+              "kind": "symbol",
+              "name": "ReviewSurface"
+            },
+            "path": "dashboard/src/panels/review/ReviewSurface.tsx"
+          },
+          "id": "RLZ-J5BPW2"
+        },
+        {
+          "after": {
+            "blob": "dfe3e58cde4ac1927db493e04ea33c243cf9b653",
+            "content": "sha256:ba05633139a8b3dc98955101d18b2859622ea3fe4f67c24606c01c44826fec50",
+            "locator": {
+              "kind": "symbol",
+              "name": "OperationsSidebarStrip"
+            },
+            "path": "dashboard/src/cockpit/Cockpit.tsx"
+          },
+          "before": {
+            "blob": "dfe3e58cde4ac1927db493e04ea33c243cf9b653",
+            "content": "sha256:ba05633139a8b3dc98955101d18b2859622ea3fe4f67c24606c01c44826fec50",
+            "locator": {
+              "kind": "symbol",
+              "name": "OperationsSidebarStrip"
+            },
+            "path": "dashboard/src/cockpit/Cockpit.tsx"
+          },
+          "id": "RLZ-J78MSW"
+        },
+        {
+          "after": {
+            "blob": "e5a39d2696fb623960725d081d87a81d303feb34",
+            "content": "sha256:8e958b03ff4723089b081dc7b4493053f63608e8cd1287dfa6fd5256466f4ba7",
+            "locator": {
+              "kind": "symbol",
+              "name": "grid"
+            },
+            "path": "dashboard/src/panels/review/reading/ReviewLayout.tsx"
+          },
+          "before": {
+            "blob": "e5a39d2696fb623960725d081d87a81d303feb34",
+            "content": "sha256:8e958b03ff4723089b081dc7b4493053f63608e8cd1287dfa6fd5256466f4ba7",
+            "locator": {
+              "kind": "symbol",
+              "name": "grid"
+            },
+            "path": "dashboard/src/panels/review/reading/ReviewLayout.tsx"
+          },
+          "id": "RLZ-K3SH3S"
+        },
+        {
+          "after": {
+            "blob": "96cca80f6952e25677774d05e11c4271824ed470",
+            "content": "sha256:8c5a8b8358d36b143cfdc6bd660a11c69dfbd914437d4ce02b5cb4416504bcd9",
+            "locator": {
+              "kind": "symbol",
+              "name": "useReaderSidebars"
+            },
+            "path": "dashboard/src/panels/knowledge-reader/KnowledgeReader.tsx"
+          },
+          "before": {
+            "blob": "96cca80f6952e25677774d05e11c4271824ed470",
+            "content": "sha256:8c5a8b8358d36b143cfdc6bd660a11c69dfbd914437d4ce02b5cb4416504bcd9",
+            "locator": {
+              "kind": "symbol",
+              "name": "useReaderSidebars"
+            },
+            "path": "dashboard/src/panels/knowledge-reader/KnowledgeReader.tsx"
+          },
+          "id": "RLZ-KBZ4FJ"
         },
         {
           "after": {
@@ -330,15 +877,80 @@
             "path": "dashboard/src/grammar/SidebarToggle.tsx"
           },
           "before": {
-            "blob": "2e696ca5b2ebe948a00eedcdfd5893b121074fad",
-            "content": "sha256:2a996d4ae1a4fec70f96b26dd952717b2ed8896cf2ca3af5347ccde8c290721f",
+            "blob": "b28e711c9da97d4a8bfeee3c5d43ea1c20e36510",
+            "content": "sha256:ad7160e0c3e5c47b41d3bd466f5c8c4c4dca94e089f1f64ca87935bdf41fe5c8",
             "locator": {
               "kind": "symbol",
-              "name": "sidebarPanelProps"
+              "name": "useSidebarPanelProps"
             },
             "path": "dashboard/src/grammar/SidebarToggle.tsx"
           },
           "id": "RLZ-KWB85J"
+        },
+        {
+          "after": {
+            "blob": "dfe3e58cde4ac1927db493e04ea33c243cf9b653",
+            "content": "sha256:330ca28f4169c431e3e762656113684377b0215fb3ecce84c1a579c9f11dbca2",
+            "locator": {
+              "end": 602,
+              "kind": "line_range",
+              "start": 602
+            },
+            "path": "dashboard/src/cockpit/Cockpit.tsx"
+          },
+          "before": {
+            "blob": "dfe3e58cde4ac1927db493e04ea33c243cf9b653",
+            "content": "sha256:330ca28f4169c431e3e762656113684377b0215fb3ecce84c1a579c9f11dbca2",
+            "locator": {
+              "end": 602,
+              "kind": "line_range",
+              "start": 602
+            },
+            "path": "dashboard/src/cockpit/Cockpit.tsx"
+          },
+          "id": "RLZ-PYHCH0"
+        },
+        {
+          "after": {
+            "blob": "e5a39d2696fb623960725d081d87a81d303feb34",
+            "content": "sha256:10a588fad28195b8338358d32fac328564a96e0949c4ede80fe87d2fdaf33a3a",
+            "locator": {
+              "kind": "symbol",
+              "name": "ReviewGrid"
+            },
+            "path": "dashboard/src/panels/review/reading/ReviewLayout.tsx"
+          },
+          "before": {
+            "blob": "e5a39d2696fb623960725d081d87a81d303feb34",
+            "content": "sha256:10a588fad28195b8338358d32fac328564a96e0949c4ede80fe87d2fdaf33a3a",
+            "locator": {
+              "kind": "symbol",
+              "name": "ReviewGrid"
+            },
+            "path": "dashboard/src/panels/review/reading/ReviewLayout.tsx"
+          },
+          "id": "RLZ-Q95FT7"
+        },
+        {
+          "after": {
+            "blob": "96cca80f6952e25677774d05e11c4271824ed470",
+            "content": "sha256:501a689b00155ee81f79e3329cc3f85e8383092c650e910f01e3bd13e2fd5be3",
+            "locator": {
+              "kind": "symbol",
+              "name": "ReaderSidebarToggles"
+            },
+            "path": "dashboard/src/panels/knowledge-reader/KnowledgeReader.tsx"
+          },
+          "before": {
+            "blob": "96cca80f6952e25677774d05e11c4271824ed470",
+            "content": "sha256:501a689b00155ee81f79e3329cc3f85e8383092c650e910f01e3bd13e2fd5be3",
+            "locator": {
+              "kind": "symbol",
+              "name": "ReaderSidebarToggles"
+            },
+            "path": "dashboard/src/panels/knowledge-reader/KnowledgeReader.tsx"
+          },
+          "id": "RLZ-RFR6TS"
         },
         {
           "after": {
@@ -351,8 +963,8 @@
             "path": "dashboard/src/panels/changeset/ChangeSetViewer.tsx"
           },
           "before": {
-            "blob": "ad07331f0d9d2333c73512e63f1a13cf82ede0ce",
-            "content": "sha256:7cc44086fe9dd65d01ba64a00d91b0f369fc27c606a1684c805cfa7042f0c965",
+            "blob": "df79ca5f2ffbd6591ccf8382d70532e547066d7f",
+            "content": "sha256:c75d5217d2f14ff441530799fbddd859ee4689e7720a1dc4e83748995f3d51c2",
             "locator": {
               "kind": "symbol",
               "name": "WorkspacePanels"
@@ -372,8 +984,8 @@
             "path": "dashboard/src/panels/changeset/ChangeSetViewer.tsx"
           },
           "before": {
-            "blob": "ad07331f0d9d2333c73512e63f1a13cf82ede0ce",
-            "content": "sha256:9288132b13a09673ccfbc41319787f8f2fa29440da9e16ce13228c84cc4cdce9",
+            "blob": "df79ca5f2ffbd6591ccf8382d70532e547066d7f",
+            "content": "sha256:e96b2d57e8eb700ef5d4c55cc7e456b03c8a47e49f400dbf81c896ed819a21d7",
             "locator": {
               "kind": "symbol",
               "name": "ChangeSetViewer"
@@ -393,8 +1005,8 @@
             "path": "dashboard/src/panels/notes-reader/NotesReaderViewer.tsx"
           },
           "before": {
-            "blob": "c4083e5b45f31a554b90363161810fe855741d5c",
-            "content": "sha256:f54e8e08220ef270cbbb28d53a16bc560235fc237c33418cbc1d29c14a3c21c0",
+            "blob": "c65f0bdf48a35066b30989088a1e5496eca59546",
+            "content": "sha256:c1dea32b0d5c3db158ac0b1984590b9193abf476b970fedd3c0f162ee616e2b0",
             "locator": {
               "kind": "symbol",
               "name": "ReaderLayout"
@@ -402,16 +1014,79 @@
             "path": "dashboard/src/panels/notes-reader/NotesReaderViewer.tsx"
           },
           "id": "RLZ-VCTC13"
+        },
+        {
+          "after": {
+            "blob": "96cca80f6952e25677774d05e11c4271824ed470",
+            "content": "sha256:416ed283ec762019ac71404ff63e72642cbcafda009bfb2b712b9930eede9615",
+            "locator": {
+              "kind": "symbol",
+              "name": "toggleLine"
+            },
+            "path": "dashboard/src/panels/knowledge-reader/KnowledgeReader.tsx"
+          },
+          "before": {
+            "blob": "96cca80f6952e25677774d05e11c4271824ed470",
+            "content": "sha256:416ed283ec762019ac71404ff63e72642cbcafda009bfb2b712b9930eede9615",
+            "locator": {
+              "kind": "symbol",
+              "name": "toggleLine"
+            },
+            "path": "dashboard/src/panels/knowledge-reader/KnowledgeReader.tsx"
+          },
+          "id": "RLZ-XARYD2"
+        },
+        {
+          "after": {
+            "blob": "e5a39d2696fb623960725d081d87a81d303feb34",
+            "content": "sha256:db8c5db8fef69a697ca0cf67adefcd7f71fb06e8b0f6a83c06b0a8889441deac",
+            "locator": {
+              "kind": "symbol",
+              "name": "treeColumn"
+            },
+            "path": "dashboard/src/panels/review/reading/ReviewLayout.tsx"
+          },
+          "before": {
+            "blob": "e5a39d2696fb623960725d081d87a81d303feb34",
+            "content": "sha256:db8c5db8fef69a697ca0cf67adefcd7f71fb06e8b0f6a83c06b0a8889441deac",
+            "locator": {
+              "kind": "symbol",
+              "name": "treeColumn"
+            },
+            "path": "dashboard/src/panels/review/reading/ReviewLayout.tsx"
+          },
+          "id": "RLZ-YH1ZPN"
+        },
+        {
+          "after": {
+            "blob": "1966b41dd85b7de3f0205cd0231ded65a7772c78",
+            "content": "sha256:f10e6ecbddb9fdc286aaad30e24ff9c7eaa3a6590c71b36392a81d91d214ce27",
+            "locator": {
+              "kind": "symbol",
+              "name": "useReviewChatPlacement"
+            },
+            "path": "dashboard/src/cockpit/reviewChat.ts"
+          },
+          "before": {
+            "blob": "1966b41dd85b7de3f0205cd0231ded65a7772c78",
+            "content": "sha256:f10e6ecbddb9fdc286aaad30e24ff9c7eaa3a6590c71b36392a81d91d214ce27",
+            "locator": {
+              "kind": "symbol",
+              "name": "useReviewChatPlacement"
+            },
+            "path": "dashboard/src/cockpit/reviewChat.ts"
+          },
+          "id": "RLZ-ZEBH53"
         }
       ],
       "disposition": "changed",
       "effect": "clarify",
       "id": "ROW-78H5EA",
       "items": [
-        "sha256:98b2027b1538325736a03200da8c96c38844a26dfca3ee652ace10ad37ebb99f"
+        "sha256:643e220f4897ab6879ac89ea754149c387e9728b4d025542876af5d72a3250af"
       ],
-      "reason": "The v4 library hides a mounted panel by collapsing it to its zero collapsed size; the rule's Notes/Knowledge condition said the panel leaves the row. The obligation is unchanged (the main content takes the released width, the panel is unreachable, the handle is disabled) and the condition now states the collapse. The useSidebarPanelProps realization replaces the removed sidebarPanelProps with a collapse-based rationale; the other seven touched realizations and the proof are re-anchored at the candidate.",
-      "revision": 2,
+      "reason": "Its Operations condition now names the shell's railedColumns and the stored opsLeft.open/opsRight.open that remove a hidden rail's track; the Operations-rails exclusion added in the previous pass is withdrawn because it disclaimed the rails to the panel rule.",
+      "revision": 3,
       "subject": "INV-7QYXJP"
     },
     {
@@ -518,6 +1193,46 @@
       "covers": [
         {
           "after": {
+            "blob": "e3730d489af882e5aa1328adcdae39d8293a179c",
+            "content": "sha256:b50fa3f86bae962645f0818666b37fb1841ee3a4c96b81e6ff5e52c644623a9d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "168bb2e4c81c736a0f97704dc27f770541481175",
+            "content": "sha256:4cae5f9e67745e34591e8fbdac01ffca689c559b1003df60b35be2cc8eef08c9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-MC12B0"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-9Y9PJE",
+      "items": [
+        "sha256:0f7e51f80b4e47051306da693ef868d36ab322d1e8302bbf2bbf724a5a640600"
+      ],
+      "reason": "Its RLZ-MC12B0 realization is a whole-file anchor on mcp/tests/test-evidence-lanes.toml: citation_fix does not verify a file-kind locator, so the anchor was renewed by hand from catalog blob 168bb2e4 (content 4cae5f9e) to the candidate's blob e3730d48 (content b50fa3f8). The claim it supports is unchanged.",
+      "revision": 3,
+      "subject": "INV-H1BCMX"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-BGXSDT",
+      "items": [
+        "sha256:dcd9b18895a5157b69add7051430959fabb19d34c5c40f7f51d4478a63bfe8f9"
+      ],
+      "reason": "The lock is generated, not hand-edited: this hunk records the resolved react-resizable-panels 4.27.0 entry and its dependency edge (and the Playwright 1.65.1 resolution), so it states no separate rule.",
+      "subject": "hunk:sha256:dcd9b18895a5157b69add7051430959fabb19d34c5c40f7f51d4478a63bfe8f9"
+    },
+    {
+      "covers": [
+        {
+          "after": {
             "blob": "96cca80f6952e25677774d05e11c4271824ed470",
             "content": "sha256:21c1a2bfb0bc27dca58095aa92a11ab274e7b0c7cadd41fb99f5fb039af5e5cf",
             "locator": {
@@ -598,6 +1313,37 @@
       "reason": "Every member was examined at its current revision; the v4 panel upgrade changes no guarantee the family states and no route it names.",
       "revision": 5,
       "subject": "FAM-EASWS6"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "e3730d489af882e5aa1328adcdae39d8293a179c",
+            "content": "sha256:b50fa3f86bae962645f0818666b37fb1841ee3a4c96b81e6ff5e52c644623a9d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "168bb2e4c81c736a0f97704dc27f770541481175",
+            "content": "sha256:4cae5f9e67745e34591e8fbdac01ffca689c559b1003df60b35be2cc8eef08c9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BNMQ79"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-CB96KB",
+      "items": [
+        "sha256:a2997f5df4461fe6c63918277b70cc2be3f95332bb4eddc2cd362ef14c9ddc0a"
+      ],
+      "reason": "Its RLZ-BNMQ79 realization is a whole-file anchor on mcp/tests/test-evidence-lanes.toml: citation_fix does not verify a file-kind locator, so the anchor was renewed by hand from catalog blob 168bb2e4 (content 4cae5f9e) to the candidate's blob e3730d48 (content b50fa3f8). The claim it supports is unchanged.",
+      "revision": 10,
+      "subject": "INV-1ZKP4R"
     },
     {
       "disposition": "no_impact",
@@ -690,11 +1436,11 @@
       "reason": "The repository overview describes the product and its layout; the dashboard dependency line moves within its declared range and changes no statement the overview makes.",
       "sources": [
         {
-          "blob": "831f279ec3d787c2c82eb4e122caa371c29c31d0",
+          "blob": "f2d1eda10c7f9bbdb222a6297a323e5c49b1351b",
           "path": "dashboard/package-lock.json"
         },
         {
-          "blob": "801675c72677611272786959627267508f62b0d2",
+          "blob": "f1bb0cfa15c21545805e9effa6627aa6f1c341aa",
           "path": "dashboard/package.json"
         },
         {
@@ -703,6 +1449,15 @@
         }
       ],
       "subject": "onboarding:overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-E6XT3C",
+      "items": [
+        "sha256:7a5424d1db9db823936ed6735807ca12745d8e63a9bc96438f5446c5b14a8933"
+      ],
+      "reason": "The lock is generated, not hand-edited: this hunk records the resolved react-resizable-panels 4.27.0 entry and its dependency edge (and the Playwright 1.65.1 resolution), so it states no separate rule.",
+      "subject": "hunk:sha256:7a5424d1db9db823936ed6735807ca12745d8e63a9bc96438f5446c5b14a8933"
     },
     {
       "disposition": "updated",
@@ -848,10 +1603,10 @@
       "disposition": "no_family",
       "id": "ROW-HGY3V1",
       "items": [
-        "sha256:c6061bbd15db44833a95b5c13254a2b7b34453bf8cb23643201ec29f1a55e4fc"
+        "sha256:96eefa4871894b8030d5986290151c61959306fd0a61c757668ae2341b738db1"
       ],
       "reason": "The rule states a dashboard panel-local obligation; each family this change reached governs a different surface (test guards, the comparison page, the viewer, the knowledge document or the review workspace) and none lists it, so it joins no family.",
-      "revision": 1,
+      "revision": 2,
       "subject": "membership:INV-8QBF57"
     },
     {
@@ -956,16 +1711,16 @@
       "covers": [
         {
           "after": {
-            "blob": "801675c72677611272786959627267508f62b0d2",
-            "content": "sha256:61abaa114f0a7b10e6a35f785182e4c90c8c9a81330ba93fbc33d3b2f8296e32",
+            "blob": "f1bb0cfa15c21545805e9effa6627aa6f1c341aa",
+            "content": "sha256:dfa62896009f11aa4727cf4c4ced7a2bb5956eb77dc8129101ce517d38b10237",
             "locator": {
               "kind": "file"
             },
             "path": "dashboard/package.json"
           },
           "before": {
-            "blob": "5e6e4fdec1252362218edcbfbef11b6dec0c3ef5",
-            "content": "sha256:929119afa5c649e9b8daf00f4f376752afe0679ddab78bd1674766002371f09a",
+            "blob": "2932f7c36a8a42aa3a02810ab4c3e37d619983b4",
+            "content": "sha256:7a0df17599d8c5198510b6593c2f94a7c324ca7572b44a7d93594f35544f866c",
             "locator": {
               "kind": "file"
             },
@@ -974,12 +1729,12 @@
           "id": "RLZ-DQ09BN"
         }
       ],
-      "disposition": "moved",
+      "disposition": "no_impact",
       "id": "ROW-N17QP2",
       "items": [
-        "sha256:4130255ee98758efa89034b29fd336b1b8dbcf668d08e3d5bf1e45c014f75873"
+        "sha256:163df4ca38f24099c21cf5a563a7702553ee4841977d8ce694dc0cf8d73ee105"
       ],
-      "reason": "The dashboard's declaration now names the panels v4 line as a caret range; the range obligation is unchanged and the whole-file realization is re-anchored at the candidate. The code around the realization changed; the rule's meaning is unchanged.",
+      "reason": "The dashboard manifest's whole-file realization is re-anchored at the final tree: the L20 toolchain bump moved the Playwright declaration to ^1.65.1 while the react-resizable-panels ^4.27.0 caret range stands. The range obligation and the weekly lockfile refresh are unaffected.",
       "revision": 1,
       "subject": "INV-41H1CS"
     },
@@ -1256,13 +2011,100 @@
       "subject": "hunk:sha256:bcf77339b021498d8f6b5ab1b9cf43270b57bf40d8b781a56302924eb6f99915"
     },
     {
-      "covers": [],
+      "covers": [
+        {
+          "after": {
+            "blob": "41374cc8afa870a303583e94ef85847a83409a7f",
+            "content": "sha256:53a1e79b724cfb7ccc5d5d11e978e6ce4f1f5d7ab7243455dd98b566e1ff53fd",
+            "locator": {
+              "kind": "symbol",
+              "name": "draws no toggle where a page has no sidebar: the notes reader without a rail"
+            },
+            "path": "dashboard/src/cockpit/sidebarToggle.pages.test.tsx"
+          },
+          "before": {
+            "blob": "41374cc8afa870a303583e94ef85847a83409a7f",
+            "content": "sha256:53a1e79b724cfb7ccc5d5d11e978e6ce4f1f5d7ab7243455dd98b566e1ff53fd",
+            "locator": {
+              "kind": "symbol",
+              "name": "draws no toggle where a page has no sidebar: the notes reader without a rail"
+            },
+            "path": "dashboard/src/cockpit/sidebarToggle.pages.test.tsx"
+          },
+          "id": "PRF-PTAPTK"
+        },
+        {
+          "after": {
+            "blob": "41374cc8afa870a303583e94ef85847a83409a7f",
+            "content": "sha256:d5c00e4b5090b2a8fb461ad472be9f1e300377b2c04f25dee871f422767e3633",
+            "locator": {
+              "end": 200,
+              "kind": "line_range",
+              "start": 171
+            },
+            "path": "dashboard/src/cockpit/sidebarToggle.pages.test.tsx"
+          },
+          "before": {
+            "blob": "41374cc8afa870a303583e94ef85847a83409a7f",
+            "content": "sha256:d5c00e4b5090b2a8fb461ad472be9f1e300377b2c04f25dee871f422767e3633",
+            "locator": {
+              "end": 200,
+              "kind": "line_range",
+              "start": 171
+            },
+            "path": "dashboard/src/cockpit/sidebarToggle.pages.test.tsx"
+          },
+          "id": "PRF-ZN1FP5"
+        },
+        {
+          "after": {
+            "blob": "b28e711c9da97d4a8bfeee3c5d43ea1c20e36510",
+            "content": "sha256:809122a7e20f9531f7fcc8300a6c87d3cb25221e0e745acd52ed23ed48bd09eb",
+            "locator": {
+              "kind": "symbol",
+              "name": "sidebarHandleProps"
+            },
+            "path": "dashboard/src/grammar/SidebarToggle.tsx"
+          },
+          "before": {
+            "blob": "b28e711c9da97d4a8bfeee3c5d43ea1c20e36510",
+            "content": "sha256:809122a7e20f9531f7fcc8300a6c87d3cb25221e0e745acd52ed23ed48bd09eb",
+            "locator": {
+              "kind": "symbol",
+              "name": "sidebarHandleProps"
+            },
+            "path": "dashboard/src/grammar/SidebarToggle.tsx"
+          },
+          "id": "RLZ-DDCD3V"
+        },
+        {
+          "after": {
+            "blob": "b28e711c9da97d4a8bfeee3c5d43ea1c20e36510",
+            "content": "sha256:ad7160e0c3e5c47b41d3bd466f5c8c4c4dca94e089f1f64ca87935bdf41fe5c8",
+            "locator": {
+              "kind": "symbol",
+              "name": "useSidebarPanelProps"
+            },
+            "path": "dashboard/src/grammar/SidebarToggle.tsx"
+          },
+          "before": {
+            "blob": "b28e711c9da97d4a8bfeee3c5d43ea1c20e36510",
+            "content": "sha256:ad7160e0c3e5c47b41d3bd466f5c8c4c4dca94e089f1f64ca87935bdf41fe5c8",
+            "locator": {
+              "kind": "symbol",
+              "name": "useSidebarPanelProps"
+            },
+            "path": "dashboard/src/grammar/SidebarToggle.tsx"
+          },
+          "id": "RLZ-WBKGKN"
+        }
+      ],
       "disposition": "changed",
       "effect": "clarify",
       "id": "ROW-YS73MH",
       "items": [],
-      "reason": "Applicability narrowed: Operations hides its rails by removing CSS grid tracks, so it does not mount a panel inside a react-resizable-panels group; the Operations rails stay with INV-7QYXJP. Statement, conditions, admission and exclusions are unchanged.",
-      "revision": 1,
+      "reason": "It gains the one-state condition: the panel hide rides the toggle's per-page, per-side open state, so panel and control report one state. It states nothing about the Operations rails; those are INV-7QYXJP's alone.",
+      "revision": 2,
       "subject": "INV-8QBF57"
     },
     {
@@ -1397,6 +2239,25 @@
       }
     },
     {
+      "contentDigest": "sha256:82d702e17ec599fd58c25b2874a60f96dcc12c0969aa0b7ce9dc8debeb974f37",
+      "record": "INV-7QYXJP",
+      "revision": 3,
+      "writer": {
+        "at": "2026-11-30T08:45:36+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L14",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "364fa7f8-447b-587c-be17-0fe67556476b",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
       "contentDigest": "sha256:42aef3dead8b83fd75c40e09c9413348b491f4be92b1bce89573120ebbc1b3a8",
       "record": "INV-7WZB6F",
       "revision": 1,
@@ -1421,6 +2282,25 @@
       "revision": 1,
       "writer": {
         "at": "2026-11-29T15:01:13+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L14",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "364fa7f8-447b-587c-be17-0fe67556476b",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:18469bc628e517f8ac7e32b7268e0d69bd1d56247e33a2109619c40f7632b2d6",
+      "record": "INV-8QBF57",
+      "revision": 2,
+      "writer": {
+        "at": "2026-11-30T08:53:49+01:00",
         "by": "agent",
         "effort": "unknown",
         "harness": "hermes",
