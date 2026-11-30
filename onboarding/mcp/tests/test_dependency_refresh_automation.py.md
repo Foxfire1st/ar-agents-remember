@@ -10,7 +10,7 @@ Guard the declared dependency policy and its refresh automation: a declaration i
 
 ## Code Commentary
 
-The module reads the manifests, `.github/renovate.json5`, `.github/workflows/dependency-refresh.yml`, the Dagger quality module and the certification profile. Its cases require the Docker manager's regex to match the module and the profile; the module's `PLAYWRIGHT_IMAGE` and the profile's `imageReference`, `imageDigest` and `node-playwright-*` identities to agree; every label the fallback uses to be created by it; the host package rule to disable only ordinary update types while global lockfile maintenance stays enabled; the OSV reusable workflow to be pinned by a commit digest; the declared Python and npm constraints to be ranges outside `dagger-io==0.21.12` and `@getpaseo/plugin:0.16.2`; and the policy page to name every exact carrier it keeps.
+The module reads the manifests, `.github/renovate.json5`, `.github/workflows/dependency-refresh.yml`, the Dagger quality module and the certification profile. Its cases require the Docker manager's regex to match the module and the profile; the module's `PLAYWRIGHT_IMAGE` and the profile's `imageReference`, `imageDigest` and `node-playwright-*` identities to agree; every label the fallback uses to be created by it; the host package rule to disable only ordinary update types while global lockfile maintenance stays enabled; the OSV reusable workflow to be pinned by a commit digest; the declared Python and npm constraints to be ranges outside `dagger-io==0.21.12` and `@getpaseo/plugin:0.16.2`; and the policy page to name every exact carrier it keeps. A separate case reads the profile's image tag and the dashboard lock's `@playwright/test` version and fails when they disagree.
 
 ## Evidence
 

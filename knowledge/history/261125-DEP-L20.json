@@ -1,7 +1,19 @@
 {
-  "closed": false,
+  "closed": true,
   "leaf": "261125-DEP-L20",
   "rows": [
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-05JG5Z",
+      "items": [
+        "sha256:15d8052760a1c6a67ab48dbd400b03f5452eed8ca24b92783017504db79f21a3",
+        "sha256:faa0b1b61627c1a814d5f4093b105ca354f7944a0108bf9bc251be193fe4551f"
+      ],
+      "reason": "Re-confirmed docs/guides/review-page-and-explainer.md at the frozen d0b445c2 candidate on base 4e0bfdfe2: the checkout sentence names Playwright 1.65.1, the guide's remaining instructions stand, and its 56 stands_on links re-resolve at the frozen tree.",
+      "revision": 27,
+      "subject": "DPD-PMZ21Z"
+    },
     {
       "covers": [
         {
@@ -104,6 +116,41 @@
       "subject": "onboarding:mcp/tests/test_quality_report_publication_security.py"
     },
     {
+      "covers": [
+        {
+          "after": {
+            "blob": "2932f7c36a8a42aa3a02810ab4c3e37d619983b4",
+            "content": "sha256:0b827925a4dc43c501ca5510414068b0a3d6b450bfd51f064b3bcb2aae5ea117",
+            "locator": {
+              "end": 66,
+              "kind": "line_range",
+              "start": 44
+            },
+            "path": "dashboard/package.json"
+          },
+          "before": {
+            "blob": "5e6e4fdec1252362218edcbfbef11b6dec0c3ef5",
+            "content": "sha256:020119975b137bc617e8ca84db3a6b8ca741e5c410c0f3ce5d3adc64ad6a91ea",
+            "locator": {
+              "end": 66,
+              "kind": "line_range",
+              "start": 44
+            },
+            "path": "dashboard/package.json"
+          },
+          "id": "RLZ-HDYGR9"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-2ZEHJB",
+      "items": [
+        "sha256:0b827925a4dc43c501ca5510414068b0a3d6b450bfd51f064b3bcb2aae5ea117"
+      ],
+      "reason": "The TypeScript 7 / TS 6 compiler-API guarantee is unchanged; at b0fd3427 its devDependency realization moved with the Playwright range line inside the manifest's 44-66 block, so the entry re-anchors there.",
+      "revision": 1,
+      "subject": "INV-C9JJFK"
+    },
+    {
       "disposition": "no_invariant",
       "id": "ROW-3AECXX",
       "items": [
@@ -125,28 +172,58 @@
       "disposition": "updated",
       "id": "ROW-4A19XV",
       "items": [
-        "sha256:77437d122b3b9dec5c8f9b81f7ff709d046b44bb8c7cb9f8fa3e8f13cc7a72c1",
-        "sha256:85d42b24af6b7f2484d8a16c74bff60b836075b36ddd9fa22935cfddbde4e0da"
+        "sha256:157ae72a75a0207979553cb9cf702509d5d87d40454172e03bd515991e41ac32"
       ],
-      "reason": "The card now states the timed-out terminal-result case and its first reference was re-anchored to the candidate file.",
+      "reason": "The card now records the Playwright 1.65.1 carrier guard: the image, dashboard manifest, lock, explainer pin and the eight node runtime identities must agree; its first reference is re-anchored to the candidate file.",
       "sources": [
         {
-          "blob": "54886710f76cde3bf9249f7eeb22899e084f49c7",
+          "blob": "f775af2503f9267308853e1359a7f26fe95dc780",
           "path": "mcp/tests/test_agents_remember_quality.py"
         }
       ],
       "subject": "onboarding:mcp/tests/test_agents_remember_quality.py"
     },
     {
+      "covers": [
+        {
+          "after": {
+            "blob": "ca8ee9ed1df8955cc99e5a3c208b118fd4c89448",
+            "content": "sha256:98693a5c725c826a11b11ea50bbea2ac046fbd9e53f818dfbbcec8da637c48cd",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/guides/review-page-and-explainer.md"
+          },
+          "before": {
+            "blob": "06a29017c896054f25135a9d780599c59e7b89b7",
+            "content": "sha256:1d6284987e938d06427555e6ca89078063e2e2b1352c66a6496a93e07900921f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/guides/review-page-and-explainer.md"
+          },
+          "id": "RLZ-QQVKY7"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-4SDQYF",
+      "items": [
+        "sha256:98693a5c725c826a11b11ea50bbea2ac046fbd9e53f818dfbbcec8da637c48cd"
+      ],
+      "reason": "The explainer capability-text guarantee is unchanged; at b0fd3427 its guide realization moved with the checkout sentence that now names Playwright 1.65.1, so the entry re-anchors to the new guide blob.",
+      "revision": 1,
+      "subject": "INV-453GX6"
+    },
+    {
       "disposition": "changed",
       "effect": "clarify",
       "id": "ROW-51788M",
       "items": [
-        "sha256:30ce4a528aa3f215e6d7085623082d45027cab64e8b2d76abb6d23b4e9ecc01e",
-        "sha256:d04967769a8f1f95fa838a489d0422b4ab1235498b838d1a2936aff6fc091daf"
+        "sha256:5b777235c139ceb01e927987a0ec8190af67f79a50689e0e16ff05c59383d69c",
+        "sha256:b814382ec32eab1a50464de7254331e3e620755d2c01228875baadd12bdbe18d"
       ],
-      "reason": "Re-confirmed CONTRIBUTING.md at the frozen 69b2eea candidate on base ad6b2db2e: the certification section still pins the Dagger engine and host-declaration example at v0.21.12, its worktree/closeout/checking instructions stand, and every recorded link resolves at the frozen tree. The profile's python-suite timeoutSeconds is 5400, its canonical profileDigest is 4832930002deccc0192383f7ab4c4143ee7b2ebbe3ca581abae2be266390d7bc, and the 197 declared test consumers are unchanged.",
-      "revision": 41,
+      "reason": "Re-confirmed CONTRIBUTING.md at the frozen d0b445c2 candidate on base 4e0bfdfe2 (DEP-R19@v3): its certification section still pins the Dagger engine and the host-declaration example at v0.21.12, its worktree/closeout/checking instructions stand, and every recorded link resolves at the frozen tree. The candidate aligns every Playwright carrier at 1.65.1 — image mcr.microsoft.com/playwright:v1.65.1-noble@sha256:1507cbfc550a63a6b7396791ca4f00df17beb56342d2447b3f106c306f525579, dashboard/package.json ^1.65.1, its lock resolving test-1.65.1.tgz, the explainer pin and the eight node runtime identities — refreshes the rail lockDigest to e0a0ec1a9ad25e97fab1c69179856f2edcbf6697ba101ce818c7c7ab7904f3d3 across all 28 rails with the workflows on checkout@v7 and setup-node@v7, guarded by the carrier and rail-lock tests, keeps python-suite.timeoutSeconds at 5400 and coverage.data.maxBytes at 2147483648, and leaves the canonical profileDigest at 1c55f97b3408077baae19c85d20bc98c16106e5bb20512f2768dd5e507a50b90 and the selector configurationDigest at 5a2652c4e326f806c463ec8233cfef021f523e2a1b57285f556cc04dafd56e8c; the 197 declared test consumers are unchanged and the a29b39a0 measurement is recorded as a measurement. Gate 2 is not green and gates 3-4 were not run: on report set generation 3d5b2034461c1e0443ed1ba838987e40a421d8facace6e1b5d6a4260d2d47182 (hash 79d8319b, 2,860.44 s) the candidate reports 16,252 passed and 183 failed with 175 unique; the base 4e0bfdfe2 population is 211 events and 202 unique (profileDigest 269191b5, tree fa3d657f); the 185/176 run at profileDigest 4934ae2c is a diagnostic only and never the base; candidate-minus-base is empty, base-minus-candidate is exactly 27 named repairs (26 canvas plus 1 explainer), the 175 common reds are signature-equal with 0 canonical mismatches, and d0b445c2 is uncapped and base-identical, the two gigabytes being coverage.data.maxBytes rather than RLIMIT_AS. The four dashboard reds are external at LRL 0e2363c and belong to neither L20 nor L69; gates 3-4 transfer to L9, and the changeset.py:854 product debt is disclosed, not fixed, with L69 owning the remedy.",
+      "revision": 43,
       "subject": "DPD-78737N"
     },
     {
@@ -185,8 +262,8 @@
         },
         {
           "after": {
-            "blob": "bd3eaaf54a990f8cd4db07afd8160a76f7d9862f",
-            "content": "sha256:524c297059c07ff396f8d6b0324d09a78dc785ea4a77c27137c0139a8dd35a77",
+            "blob": "ee0797f6504a3fc2044ebd60e19882c06829e54f",
+            "content": "sha256:0cae6aff4172a71338f8081fc6b12099da7400abd9373c8a8b1a939b03d1ff29",
             "locator": {
               "end": 112,
               "kind": "line_range",
@@ -208,12 +285,12 @@
         },
         {
           "after": {
-            "blob": "bd3eaaf54a990f8cd4db07afd8160a76f7d9862f",
+            "blob": "ee0797f6504a3fc2044ebd60e19882c06829e54f",
             "content": "sha256:d22e3355f747aa5f94eb193735d9cc713b9ec82dcaf3d7fc7159f97de74a0f8e",
             "locator": {
-              "end": 3180,
+              "end": 3183,
               "kind": "line_range",
-              "start": 3180
+              "start": 3183
             },
             "path": "mcp/certification-profile-v1.json"
           },
@@ -234,10 +311,10 @@
       "effect": "strengthen",
       "id": "ROW-5TW313",
       "items": [
-        "sha256:b19912ac599a9c0460aac567fdd0643e4f3e3c318a66ddf88bad2a996010a638",
-        "sha256:ff4bc8c318fee77caaa7c8899d252cd907a09009fa52f72db5cb4e2d38d2ed6f"
+        "sha256:524c297059c07ff396f8d6b0324d09a78dc785ea4a77c27137c0139a8dd35a77",
+        "sha256:d22e3355f747aa5f94eb193735d9cc713b9ec82dcaf3d7fc7159f97de74a0f8e"
       ],
-      "reason": "The profile's python-suite timeoutSeconds is 5400 and its canonical profileDigest at line 112 is 4832930002deccc0192383f7ab4c4143ee7b2ebbe3ca581abae2be266390d7bc; the selector configurationDigest at line 3180 remains 5a2652c4e326f806c463ec8233cfef021f523e2a1b57285f556cc04dafd56e8c and still equals ownership_configuration_digest(). At the frozen 69b2eea candidate the profile blob is bd3eaaf5 and both realization anchors are unchanged, as is RLZ-0D0535 on REPOSITORY_TEST_INPUT_CONSUMERS with the 197-entry declaration.",
+      "reason": "INV-FRMTDQ is restated at revision 2 without a meaning change: the 197 declared consumers still equal the source-observed set and the selector configurationDigest is still 5a2652c4, while the canonical profileDigest stays 48329300. At the b0fd3427 candidate its realization moved: the profile blob is bb2a922f, the profileDigest line is 112 and the selector configurationDigest line is 3183, so the three recorded entries re-anchor there under the same guarantee.",
       "revision": 2,
       "subject": "INV-FRMTDQ"
     },
@@ -249,6 +326,21 @@
       ],
       "reason": "dagger.json's engineVersion moved from v0.21.8 to v0.21.12, matching the installed CLI and engine. The engine pin is a declared value the certification profile and the Dagger authority read; no invariant is realized at dagger.json and the change adds no behavior.",
       "subject": "hunk:sha256:5383fd4c239a4f30210c95255737af460418e6da3774eb428470ce9560fafc33"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-67EF80",
+      "items": [
+        "sha256:c73fd3251bd3b8fce6e2da7bbac5fc1e19a76d785f7b42fb8eb165b6ebd00046"
+      ],
+      "reason": "The canvas overview now binds the changed explainer browser module at b0fd3427; the overview text stands.",
+      "sources": [
+        {
+          "blob": "fb3bcd59955857162516e9b4202cf7d5a51f86e7",
+          "path": "mcp/src/agents_remember/canvas/explainer_browser.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/canvas/overview"
     },
     {
       "disposition": "no_impact",
@@ -320,12 +412,12 @@
       "disposition": "updated",
       "id": "ROW-930ZTA",
       "items": [
-        "sha256:2273b0c0f1672771f68c2e0c043887fe74a1b8a6ca7a2180de0798c2c5d026f6"
+        "sha256:5e2e4fda102b3fb1388885298b57dd65995cb93af018128cf49b65e2a366cdba"
       ],
-      "reason": "The profile card's references and five realization anchors bind the frozen 69b2eea profile (blob bd3eaaf5): the python-suite timeout row and the canonical profileDigest line are 5400/48329300..., the selector configurationDigest is unchanged at 5a2652c4..., and the card's statements still describe the declaration.",
+      "reason": "The profile card's references and five realization anchors bind the d0b445c2 profile (blob ee0797f6): the python-suite timeout row is 5400, the canonical profileDigest line is 112 at 1c55f97b..., the selector configurationDigest is unchanged at 5a2652c4..., the image reference and the eight node identities name v1.65.1-noble, the rail lockDigest is e0a0ec1a..., and the card's statements still describe the declaration.",
       "sources": [
         {
-          "blob": "bd3eaaf54a990f8cd4db07afd8160a76f7d9862f",
+          "blob": "ee0797f6504a3fc2044ebd60e19882c06829e54f",
           "path": "mcp/certification-profile-v1.json"
         }
       ],
@@ -333,22 +425,52 @@
     },
     {
       "disposition": "updated",
+      "id": "ROW-9C0QD0",
+      "items": [
+        "sha256:cd65d57f2857f451cbafd16196bb843c6469b490f28a416c3199a7b15af8c9e5"
+      ],
+      "reason": "The lock's three Playwright packages move to 1.65.1 at b0fd3427 with real registry integrity, so the resolved tree equals the product pin and the profile image; the card's version sentences were updated.",
+      "sources": [
+        {
+          "blob": "193ccf2e4c1fdb9ac9f3189da176bc0be81f575f",
+          "path": "dashboard/package-lock.json"
+        }
+      ],
+      "subject": "onboarding:dashboard/package-lock.json"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-9CB61M",
+      "items": [
+        "sha256:1df1c2292d4a433639886fb8d3caa007ba9c10dfe06fbed1e804616d2bd1a50a"
+      ],
+      "reason": "The explainer's PLAYWRIGHT_VERSION pin moved to 1.65.1 at b0fd3427 and its sidecar reference re-anchored mechanically; the card names no version literal, so its statements stand.",
+      "sources": [
+        {
+          "blob": "fb3bcd59955857162516e9b4202cf7d5a51f86e7",
+          "path": "mcp/src/agents_remember/canvas/explainer_browser.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/canvas/explainer_browser.py"
+    },
+    {
+      "disposition": "updated",
       "id": "ROW-9Z2EWN",
       "items": [
-        "sha256:e8fdd8d952501cdf89e6453a94543eb0ed3664f0e836d806747b8a35815109b1"
+        "sha256:1f4bf1d55a747866df631e52d55f3e265e9c4c87aa84503646f63a484db8b7e6"
       ],
-      "reason": "The tests overview's evidence-lifecycle and lane references were re-anchored to the candidate's exact lines, and its account of the retained populations still holds.",
+      "reason": "The tests overview row now binds every changed test file at b0fd3427 (quality, dependency-refresh, profile support and report-publication modules); the overview text stands.",
       "sources": [
         {
           "blob": "e24db808dc1d2cae40a20d4f7b3f4c47592005da",
           "path": "mcp/tests/repository_profile_test_support.py"
         },
         {
-          "blob": "54886710f76cde3bf9249f7eeb22899e084f49c7",
+          "blob": "f775af2503f9267308853e1359a7f26fe95dc780",
           "path": "mcp/tests/test_agents_remember_quality.py"
         },
         {
-          "blob": "ca8c282d13c88861333890ab41a787b2482998d3",
+          "blob": "b14755a3d9fe6e94e4fc888ee7eb66e723b51964",
           "path": "mcp/tests/test_dependency_refresh_automation.py"
         },
         {
@@ -366,6 +488,40 @@
       ],
       "reason": "The fixture profile's adapter version moved to 0.21.12 so the test-support fixture agrees with the repository profile it mirrors. The fixtures are test-only; no product behavior or invariant changes.",
       "subject": "hunk:sha256:58fa9b29926404d4bc491ec75d57f43dddeecd0ca4073f7ced5178a3983094c3"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "fb3bcd59955857162516e9b4202cf7d5a51f86e7",
+            "content": "sha256:47471b75817b7dd7560aea2680a7e4eb402d4074ec58bc5f149a8747a3c09d35",
+            "locator": {
+              "kind": "symbol",
+              "name": "PLAYWRIGHT_VERSION"
+            },
+            "path": "mcp/src/agents_remember/canvas/explainer_browser.py"
+          },
+          "before": {
+            "blob": "eb15c8f953dacb85aa2b7a13e76144c934012484",
+            "content": "sha256:c9918bbb2b4f371ee2e295df581f362b6e18a4ab351f4047d7b8918cc7aca4d2",
+            "locator": {
+              "kind": "symbol",
+              "name": "PLAYWRIGHT_VERSION"
+            },
+            "path": "mcp/src/agents_remember/canvas/explainer_browser.py"
+          },
+          "id": "RLZ-ZE347S"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-ASH1DB",
+      "items": [
+        "sha256:47471b75817b7dd7560aea2680a7e4eb402d4074ec58bc5f149a8747a3c09d35"
+      ],
+      "reason": "INV-4FR86X is restated at revision 2: the pinned pair moves from Playwright 1.65.0 to 1.65.1 with chromium (the Ubuntu 26.04 measurement's conclusion stands; 1.60.0 with chromium-headless-shell still fails). The explainer's PLAYWRIGHT_VERSION symbol and the dashboard lock both name 1.65.1, so the product pin and the checkout lock agree again.",
+      "revision": 2,
+      "subject": "INV-4FR86X"
     },
     {
       "disposition": "no_impact",
@@ -418,6 +574,18 @@
         {
           "blob": "3f02e16602b480b9e392402e0fd5700b66861cae",
           "path": "dagger.json"
+        },
+        {
+          "blob": "0d3648ff79b79d8c22cb1c3b372df5fd96c38ab2",
+          "path": ".github/workflows/dependency-refresh.yml"
+        },
+        {
+          "blob": "193ccf2e4c1fdb9ac9f3189da176bc0be81f575f",
+          "path": "dashboard/package-lock.json"
+        },
+        {
+          "blob": "2932f7c36a8a42aa3a02810ab4c3e37d619983b4",
+          "path": "dashboard/package.json"
         }
       ],
       "subject": "onboarding:overview"
@@ -445,6 +613,21 @@
         }
       ],
       "subject": "onboarding:dagger.json"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-E2PZMB",
+      "items": [
+        "sha256:6e1ce43fd24c014f21a01a231ea5d440d7f6d77dd0d11f1ed083a209bb45353e"
+      ],
+      "reason": "The dashboard manifest's @playwright/test range and its resolved version move to 1.65.1 at b0fd3427, so it agrees with the profile image v1.65.1-noble and the explainer pin; the card's version sentences were updated.",
+      "sources": [
+        {
+          "blob": "2932f7c36a8a42aa3a02810ab4c3e37d619983b4",
+          "path": "dashboard/package.json"
+        }
+      ],
+      "subject": "onboarding:dashboard/package.json"
     },
     {
       "disposition": "no_impact",
@@ -478,8 +661,8 @@
         },
         {
           "after": {
-            "blob": "bd3eaaf54a990f8cd4db07afd8160a76f7d9862f",
-            "content": "sha256:386d221fa079eda458c70ea8669d340520dd5f501b00960d71482ad5aa4c5b78",
+            "blob": "ee0797f6504a3fc2044ebd60e19882c06829e54f",
+            "content": "sha256:5e2e4fda102b3fb1388885298b57dd65995cb93af018128cf49b65e2a366cdba",
             "locator": {
               "kind": "file"
             },
@@ -609,6 +792,44 @@
         },
         {
           "after": {
+            "blob": "2932f7c36a8a42aa3a02810ab4c3e37d619983b4",
+            "content": "sha256:7a0df17599d8c5198510b6593c2f94a7c324ca7572b44a7d93594f35544f866c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/package.json"
+          },
+          "before": {
+            "blob": "5e6e4fdec1252362218edcbfbef11b6dec0c3ef5",
+            "content": "sha256:929119afa5c649e9b8daf00f4f376752afe0679ddab78bd1674766002371f09a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/package.json"
+          },
+          "id": "RLZ-DQ09BN"
+        },
+        {
+          "after": {
+            "blob": "0d3648ff79b79d8c22cb1c3b372df5fd96c38ab2",
+            "content": "sha256:ec7e77d9674d7394c4f3cb5953f0715cd83a16e343cae31c2053c9e1544a7b41",
+            "locator": {
+              "kind": "file"
+            },
+            "path": ".github/workflows/dependency-refresh.yml"
+          },
+          "before": {
+            "blob": "1a612b68b41c66ab70acb3618aa0606ae99f10ef",
+            "content": "sha256:6e7aa556d7e51779344a17b9df12e2cfc0c6f385b0cec3c6b9ca58a2787873a4",
+            "locator": {
+              "kind": "file"
+            },
+            "path": ".github/workflows/dependency-refresh.yml"
+          },
+          "id": "RLZ-HQ6RFP"
+        },
+        {
+          "after": {
             "blob": "1268afe99afbaf53d80c81aa434c3132f94db172",
             "content": "sha256:e3e5c8a753917fae22268b050a0d8d7b33bb01a68168fd7f74ad70793f05ced9",
             "locator": {
@@ -632,7 +853,7 @@
       "items": [
         "sha256:86587d94dab4e0c664aaa4ff9716038e14c2b987b53268cc76b8bd7eac821341"
       ],
-      "reason": "The proof PRF-XCFM83 on the declared-constraint test was re-anchored at the candidate, and the two whole-file manifest realizations RLZ-K7SH9W (mcp/pyproject.toml) and RLZ-D34EAS (mcp/uv.lock) were re-anchored with the moved dagger-io pin. The case still asserts that the sole exact Python pin is dagger-io==0.21.12 and that the dashboard and plugin manifests declare ranges outside the two documented exact pins; the invariant's statement, conditions and exclusions are unchanged.",
+      "reason": "The proof PRF-XCFM83 on the declared-constraint test was re-anchored at the candidate, and the two whole-file manifest realizations RLZ-K7SH9W (mcp/pyproject.toml) and RLZ-D34EAS (mcp/uv.lock) were re-anchored with the moved dagger-io pin. The case still asserts that the sole exact Python pin is dagger-io==0.21.12 and that the dashboard and plugin manifests declare ranges outside the two documented exact pins; the invariant's statement, conditions and exclusions are unchanged. The candidate also moves the dashboard manifest's whole-file realization RLZ-DQ09BN, so this row covers that entry too.",
       "revision": 1,
       "subject": "INV-41H1CS"
     },
@@ -650,6 +871,21 @@
         }
       ],
       "subject": "onboarding:mcp/src/agents_remember/worktrees/modules/quality/clean_executor.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-N9TME9",
+      "items": [
+        "sha256:faa0b1b61627c1a814d5f4093b105ca354f7944a0108bf9bc251be193fe4551f"
+      ],
+      "reason": "The guide's checkout sentence now names Playwright 1.65.1 at b0fd3427 and its sidecar reference re-anchored mechanically; the card quotes no version, so its statements stand.",
+      "sources": [
+        {
+          "blob": "ca8ee9ed1df8955cc99e5a3c208b118fd4c89448",
+          "path": "docs/guides/review-page-and-explainer.md"
+        }
+      ],
+      "subject": "onboarding:docs/guides/review-page-and-explainer.md"
     },
     {
       "disposition": "updated",
@@ -795,8 +1031,8 @@
       "covers": [
         {
           "after": {
-            "blob": "bd3eaaf54a990f8cd4db07afd8160a76f7d9862f",
-            "content": "sha256:386d221fa079eda458c70ea8669d340520dd5f501b00960d71482ad5aa4c5b78",
+            "blob": "ee0797f6504a3fc2044ebd60e19882c06829e54f",
+            "content": "sha256:5e2e4fda102b3fb1388885298b57dd65995cb93af018128cf49b65e2a366cdba",
             "locator": {
               "kind": "file"
             },
@@ -844,12 +1080,12 @@
       "disposition": "no_impact",
       "id": "ROW-Z6BNX9",
       "items": [
-        "sha256:f1c613c2e1202635f9257a4ded9d9f6390f2b0d6271ce2edf9788fe73a8a2dad"
+        "sha256:19983c001da49086cd7fd6c2fa3e6d57f4c551cc445377382aaa1da534a83d5c"
       ],
-      "reason": "The mcp overview's row binds the frozen 69b2eea package-declaration sources (profile bd3eaaf5, pyproject 1268afe9, uv.lock 8dfd3095); the profile timeout edit changes no package-overview statement.",
+      "reason": "The mcp overview's row binds the frozen d0b445c2 package-declaration sources (profile ee0797f6, pyproject, uv.lock); the Playwright carrier alignment changes no package-overview statement.",
       "sources": [
         {
-          "blob": "bd3eaaf54a990f8cd4db07afd8160a76f7d9862f",
+          "blob": "ee0797f6504a3fc2044ebd60e19882c06829e54f",
           "path": "mcp/certification-profile-v1.json"
         },
         {
@@ -867,8 +1103,8 @@
       "covers": [
         {
           "after": {
-            "blob": "bd3eaaf54a990f8cd4db07afd8160a76f7d9862f",
-            "content": "sha256:386d221fa079eda458c70ea8669d340520dd5f501b00960d71482ad5aa4c5b78",
+            "blob": "ee0797f6504a3fc2044ebd60e19882c06829e54f",
+            "content": "sha256:5e2e4fda102b3fb1388885298b57dd65995cb93af018128cf49b65e2a366cdba",
             "locator": {
               "kind": "file"
             },
@@ -898,12 +1134,12 @@
       "disposition": "updated",
       "id": "ROW-ZBZXWE",
       "items": [
-        "sha256:2b9799d2b59f5886b6115f27d2170422834d401f4d4b7667543b991a816d1ed6"
+        "sha256:1f4b0e7e8651343fd6fded13b7fba4464b42a8c9ac19fd39389c60d9c0b0e41e"
       ],
-      "reason": "The card's exact Python pin is dagger-io==0.21.12 and its declared-constraint sentence reflects the candidate test at its new symbol anchor.",
+      "reason": "The card now records the profile-image-versus-dashboard-lock agreement case and the rail lockDigest/action-target guard added at d0b445c2, with its references re-anchored to the new test.",
       "sources": [
         {
-          "blob": "ca8c282d13c88861333890ab41a787b2482998d3",
+          "blob": "b14755a3d9fe6e94e4fc888ee7eb66e723b51964",
           "path": "mcp/tests/test_dependency_refresh_automation.py"
         }
       ],
@@ -917,6 +1153,42 @@
       ],
       "reason": "The module's PLAYWRIGHT_IMAGE reference moved to the v1.65.1-noble digest. The image is a declared runtime input whose digest the certification profile carries; the change alters no command, boundary or contract this file owns.",
       "subject": "hunk:sha256:dafd988a74c12bd082c020d3d5d591567ba9f1a5482ccb3201c7de5bf21bff99"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-0B3Q36",
+          "revision": 2
+        },
+        {
+          "id": "INV-29DEHG",
+          "revision": 1
+        },
+        {
+          "id": "INV-453GX6",
+          "revision": 1
+        },
+        {
+          "id": "INV-ET42V0",
+          "revision": 1
+        },
+        {
+          "id": "INV-W55VKB",
+          "revision": 1
+        },
+        {
+          "id": "INV-X073BM",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-ZQ7MQ9",
+      "items": [
+        "sha256:1f359c45b56ca7820ed02d5620a86029a9bba4ab7d752fb8728256d89e7b3bad"
+      ],
+      "reason": "Re-examined all six members at b0fd3427. The family's guarantee, member set and routes stand unchanged; only INV-453GX6's guide realization and INV-4FR86X's Playwright pin moved, and INV-4FR86X's own row carries that revision.",
+      "revision": 2,
+      "subject": "FAM-MS7NC5"
     }
   ],
   "schema": "ar-history/v1",
@@ -960,25 +1232,6 @@
       }
     },
     {
-      "contentDigest": "sha256:bf08fa73f97c5a2e07e44fc42f37d87594a6a4b6402542fe5626a59c7bcabe43",
-      "record": "INV-FRMTDQ",
-      "revision": 2,
-      "writer": {
-        "at": "2026-11-29T07:20:51+01:00",
-        "by": "agent",
-        "effort": "unknown",
-        "harness": "hermes",
-        "leaf": "261125-DEP-L20",
-        "model": "deepseek:deepseek-flash",
-        "role": "curator",
-        "seat": "1cd6cc6f-c4eb-43e4-8870-98d12d57fb61",
-        "task": "261125-DEP",
-        "unknown": {
-          "effort": "the launch receipt does not hold the effort"
-        }
-      }
-    },
-    {
       "contentDigest": "sha256:13f324ab095d6610c0b68772bed8a0f9d74aae903849b717d1ff84803d30543d",
       "record": "DPD-78737N",
       "revision": 40,
@@ -1010,6 +1263,63 @@
         "model": "deepseek:deepseek-flash",
         "role": "curator",
         "seat": "7c1e5a42-33d9-4f0e-9a51-2f8b6c4d1e07",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:71fb04cbddc11964483bcecdfa32fa836aabecc65d3d81f10351d4fa90490cdc",
+      "record": "DPD-78737N",
+      "revision": 42,
+      "writer": {
+        "at": "2026-11-29T22:34:12+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L20",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "3f60b928-b069-485c-95e2-dac05c1128e6",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:bf08fa73f97c5a2e07e44fc42f37d87594a6a4b6402542fe5626a59c7bcabe43",
+      "record": "INV-FRMTDQ",
+      "revision": 2,
+      "writer": {
+        "at": "2026-11-29T07:20:51+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L20",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "1cd6cc6f-c4eb-43e4-8870-98d12d57fb61",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:62f19b165ada7c18ccc0764308732ffcc303f54e9e14fc34472bc1b3043aef49",
+      "record": "DPD-78737N",
+      "revision": 43,
+      "writer": {
+        "at": "2026-11-30T05:49:47+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L20",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "3f60b928-b069-485c-95e2-dac05c1128e6",
         "task": "261125-DEP",
         "unknown": {
           "effort": "the launch receipt does not hold the effort"
