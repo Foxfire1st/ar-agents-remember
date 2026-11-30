@@ -37,7 +37,7 @@ which is what makes it a class detector rather than a spelling list.
 ### Conventions
 
 `STAGE_CONTRACTS` gives every facet its owning document, heading, current clause and the clause its deletion
-control removes; the Reviewer also needs `REVIEWER_RECORD_POINTER` in its own role section. Curator facets directly name its current stage-end obligations, including manual provenance and covered-write recovery. Manager facets distinguish notifying its reporting recipient on outside-authority blocks from recording a working-child wait in its end line and status file with no message sent. `STOPS` and `STAGE_PARTS` name the facet identities that `STAGE_CONTRACTS` binds to their owning sections.
+control removes; the Reviewer also needs `REVIEWER_RECORD_POINTER` in its own role section. Curator facets directly name its current stage-end obligations, including manual provenance and covered-write recovery. Manager facets distinguish notifying its reporting recipient on outside-authority blocks from recording a working-child wait in its status file with a `WAITING FOR <child>:` end line and no message sent. `STOPS` and `STAGE_PARTS` name the facet identities that `STAGE_CONTRACTS` binds to their owning sections.
 
 ### Invariants And Boundaries
 

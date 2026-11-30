@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "58741cf122bf63ea3bb6dfc88afc8f302b0375f4",
-    "commit": "34a73ee6df2a8f06a97e3e3fa86bf31d6fd4b960",
+    "codeTree": "0d19dcb23d68dc256b4498c7c10d3ff349e754db",
+    "commit": "80509423928c40f2605d5c142e397082d274201d",
     "role": "curator",
-    "statement": "Verified docs/roles.md against frozen tree 58741cf1: full role guide remains accurate across all nine roles with zero contradictions against pre-base BUG-L58 or KNO-R14@v1 knowledge_read view cues.",
-    "task": "261112-KNO-L14",
+    "statement": "Verified docs/roles.md at the leaf 76 candidate: the role guide still states the wait rules, now including `WAITING FOR <agent>:` and the three-check cap, with no contradiction.",
+    "task": "261112-BUG-L76",
     "uncommitted": true
   },
   "document": "docs/roles.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 21,
+  "revision": 22,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -46,7 +46,7 @@
       "path": "mcp/src/agents_remember/cli/paseo_role_caller.py"
     },
     {
-      "blob": "2a29108757394bb6c66baa607c8f979b7815a77c",
+      "blob": "8a2e7bdd5741cfa0145d123c23599a5f9074ca14",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
     },
@@ -61,7 +61,7 @@
       "path": "mcp/src/agents_remember/cli/role_launch_workspace.py"
     },
     {
-      "blob": "127ed491cba3ce33cdf2d5562b9092bc842eff27",
+      "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
     },
@@ -76,22 +76,22 @@
       "path": "mcp/src/agents_remember/cli/role_handover_file.py"
     },
     {
-      "blob": "80020ef4b054224e20381c0518b5bbab0e8894c0",
+      "blob": "eec3603c25934205a0b50a0943b1bdb15a9b0571",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/worktree_contract.py"
     },
     {
-      "blob": "9ed8f658a4fac81065a481f1c77a01b7315b5e1f",
+      "blob": "62ddc6a89f3db5fa8fc8924d81489360224fbec6",
       "kind": "file",
       "path": "mcp/src/agents_remember/controlplane/held_store_layout.py"
     },
     {
-      "blob": "c2c9b4346f852ba071706f09c32a57bc41fb72e8",
+      "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
       "kind": "file",
       "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
     },
     {
-      "blob": "5af0810d48c7081071943b58140287ce1a2dc662",
+      "blob": "3a1b6d46dd7b24932261c9e3853e780acadb1f42",
       "kind": "file",
       "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/background_wait.ts"
     },
@@ -101,7 +101,7 @@
       "path": "mcp/src/agents_remember/observer/native_attention.py"
     },
     {
-      "blob": "e2db8b0a0ff10909e397778d10d756bf5eb9eb64",
+      "blob": "20b3cfddf57d84f521ce170d38bc5dc707e3c628",
       "kind": "file",
       "path": "mcp/src/agents_remember/observer/reducer_impl/_attention_native.py"
     },
@@ -126,7 +126,7 @@
       "path": "skills/l-01-agent-lifecycles/roles/investigator.md"
     },
     {
-      "blob": "e86960ed019133fb2c05cc281c991f1003d8aa3e",
+      "blob": "4f27ddde1f8b4c53a5a52cce476972ed27197bb6",
       "kind": "file",
       "path": "skills/l-01-agent-lifecycles/roles/manager.md"
     },
@@ -151,7 +151,7 @@
       "path": "skills/l-01-agent-lifecycles/core/launcher.md"
     },
     {
-      "blob": "f6902925631dc9f3ccc6fcc52d20c7b019f8831e",
+      "blob": "f70363567f07a71c94b751d9c61b9064ae21ddf3",
       "kind": "file",
       "path": "skills/l-01-agent-lifecycles/core/authority.md"
     },
@@ -171,20 +171,27 @@
       "path": "skills/l-01-agent-lifecycles/operations/implementation.md"
     },
     {
-      "blob": "7b476b181dd790dd9ad89cec3113dbc202c31add",
+      "blob": "31501ff29c4aa9f156fb2187c93ce7401f4fdb2a",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
     }
   ],
   "writer": {
-    "at": "2026-11-27T18:29:49+01:00",
+    "at": "2026-11-30T21:54:08+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261112-KNO-L14",
-    "model": "gemini-4-neon-high",
-    "role": "curator",
-    "seat": "b3c99746-f800-5893-bdb3-233959f70423",
-    "task": "261112-KNO"
+    "effort": "unknown",
+    "harness": "unknown",
+    "leaf": "261112-BUG-L76",
+    "model": "unknown",
+    "role": "unknown",
+    "seat": "unknown",
+    "task": "261112-BUG",
+    "unknown": {
+      "effort": "no launch receipt of the caller was found",
+      "harness": "no launch receipt of the caller was found",
+      "model": "no launch receipt of the caller was found",
+      "role": "this tool server was not launched for an agent",
+      "seat": "this tool server was not launched for an agent"
+    }
   }
 }

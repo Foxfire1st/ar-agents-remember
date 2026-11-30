@@ -3,7 +3,43 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "ec81bb3b77ea5d9a5b4c13ceeb88512fad0140d0",
+        "blob": "bc353e80797674fb949475ccfea442f6c99c3d9b",
+        "content": "sha256:42f8b37a1f6b2bd0d4ebf5bc29383cf71e7cbd5aa9a42d9f5841bfb993766c49",
+        "locator": {
+          "kind": "symbol",
+          "name": "WIRE_TOKEN_CEILINGS"
+        }
+      },
+      "id": "RLZ-217N5D",
+      "invariant": "INV-8C1DX2",
+      "origin": {
+        "handoffEntry": "M1-F03 INV-8C1DX2 standing rule",
+        "leaf": "261112-BUG-L76"
+      },
+      "rationale": "Holds the nine default launch-pair ceilings.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "bc353e80797674fb949475ccfea442f6c99c3d9b",
+        "content": "sha256:c11c5b791e7484d89a436bb47c29f1fb68031f1b7dda25788df13f1a95e64651",
+        "locator": {
+          "kind": "symbol",
+          "name": "COMPILED_CAPSULE_TOKEN_CEILINGS"
+        }
+      },
+      "id": "RLZ-DMG24Q",
+      "invariant": "INV-8C1DX2",
+      "origin": {
+        "handoffEntry": "M1-F03 INV-8C1DX2 standing rule",
+        "leaf": "261112-BUG-L76"
+      },
+      "rationale": "Holds the 37-key compiled capsule ceilings.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "bc353e80797674fb949475ccfea442f6c99c3d9b",
         "content": "sha256:edaf9eb0d77dc101aeb7fcd0d94adf938af51879b3c343e4508b62a0e3121d19",
         "locator": {
           "kind": "symbol",
@@ -21,7 +57,25 @@
     },
     {
       "anchor": {
-        "blob": "ec81bb3b77ea5d9a5b4c13ceeb88512fad0140d0",
+        "blob": "bc353e80797674fb949475ccfea442f6c99c3d9b",
+        "content": "sha256:42f8b37a1f6b2bd0d4ebf5bc29383cf71e7cbd5aa9a42d9f5841bfb993766c49",
+        "locator": {
+          "kind": "symbol",
+          "name": "WIRE_TOKEN_CEILINGS"
+        }
+      },
+      "id": "RLZ-PTQAC5",
+      "invariant": "INV-8C1DX2",
+      "origin": {
+        "handoffEntry": "D1112 D1113 D1114 ceilings",
+        "leaf": "261112-BUG-L76"
+      },
+      "rationale": "Holds the nine default launch-pair fresh base prompt ceilings.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "bc353e80797674fb949475ccfea442f6c99c3d9b",
         "content": "sha256:edaf9eb0d77dc101aeb7fcd0d94adf938af51879b3c343e4508b62a0e3121d19",
         "locator": {
           "kind": "symbol",
@@ -39,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "ec81bb3b77ea5d9a5b4c13ceeb88512fad0140d0",
+        "blob": "bc353e80797674fb949475ccfea442f6c99c3d9b",
         "content": "sha256:d543aae5b6e562d1236a3945c000f7ce64ae9f776a7e0e666c31ef07989e72c3",
         "locator": {
           "kind": "symbol",
@@ -57,7 +111,25 @@
     },
     {
       "anchor": {
-        "blob": "ec81bb3b77ea5d9a5b4c13ceeb88512fad0140d0",
+        "blob": "bc353e80797674fb949475ccfea442f6c99c3d9b",
+        "content": "sha256:c11c5b791e7484d89a436bb47c29f1fb68031f1b7dda25788df13f1a95e64651",
+        "locator": {
+          "kind": "symbol",
+          "name": "COMPILED_CAPSULE_TOKEN_CEILINGS"
+        }
+      },
+      "id": "RLZ-WN2WNC",
+      "invariant": "INV-8C1DX2",
+      "origin": {
+        "handoffEntry": "D1112 D1113 D1114 ceilings",
+        "leaf": "261112-BUG-L76"
+      },
+      "rationale": "Holds the 37-key compiled capsule ceilings.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "bc353e80797674fb949475ccfea442f6c99c3d9b",
         "content": "sha256:b97e9a3b0ec6b0d0d140a10ec57351dfb7cec95694c5e513bdcfab80a9d6a362",
         "locator": {
           "kind": "symbol",
@@ -75,39 +147,12 @@
     }
   ],
   "references": {
-    "1": {
-      "note": "`WIRE_TOKEN_CEILINGS` exports immutable Turn-1 ceilings for all nine default launch pairs (2,500 / 3,000 / 3,800) beside 37-key `COMPILED_CAPSULE_TOKEN_CEILINGS` (1,500 / 2,000 / 2,600).\n\nAnchor: `WIRE_TOKEN_CEILINGS`, `COMPILED_CAPSULE_TOKEN_CEILINGS`",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "ec81bb3b77ea5d9a5b4c13ceeb88512fad0140d0",
-            "content": "sha256:141c295b8b060aeb7e3a4ab36abe0f8bfafeb5b9510d6a358f596cf3ee2a581e",
-            "locator": {
-              "kind": "symbol",
-              "name": "WIRE_TOKEN_CEILINGS"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "ec81bb3b77ea5d9a5b4c13ceeb88512fad0140d0",
-            "content": "sha256:33508e4a8d636f351b53922b26e4ae010e482a7f33660035ed1b2d08210bb3a1",
-            "locator": {
-              "kind": "symbol",
-              "name": "COMPILED_CAPSULE_TOKEN_CEILINGS"
-            }
-          },
-          "kind": "code"
-        }
-      ]
-    },
     "2": {
       "note": "`measure_wire_tokens` loads the vendored offline `o200k_base` encoding, applies ordered normalizations, and tokenizes plain text with `disallowed_special=()`.",
       "targets": [
         {
           "anchor": {
-            "blob": "ec81bb3b77ea5d9a5b4c13ceeb88512fad0140d0",
+            "blob": "bc353e80797674fb949475ccfea442f6c99c3d9b",
             "content": "sha256:b97e9a3b0ec6b0d0d140a10ec57351dfb7cec95694c5e513bdcfab80a9d6a362",
             "locator": {
               "kind": "symbol",
@@ -123,7 +168,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ec81bb3b77ea5d9a5b4c13ceeb88512fad0140d0",
+            "blob": "bc353e80797674fb949475ccfea442f6c99c3d9b",
             "content": "sha256:edaf9eb0d77dc101aeb7fcd0d94adf938af51879b3c343e4508b62a0e3121d19",
             "locator": {
               "kind": "symbol",
@@ -139,11 +184,50 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ec81bb3b77ea5d9a5b4c13ceeb88512fad0140d0",
+            "blob": "bc353e80797674fb949475ccfea442f6c99c3d9b",
             "content": "sha256:d543aae5b6e562d1236a3945c000f7ce64ae9f776a7e0e666c31ef07989e72c3",
             "locator": {
               "kind": "symbol",
               "name": "measure_compiled_capsule_tokens"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "`WIRE_TOKEN_CEILINGS` exports immutable Turn-1 ceilings for all nine default launch pairs (2,600 / 3,100 / 3,800) beside 37-key `COMPILED_CAPSULE_TOKEN_CEILINGS` (1,500 / 2,000 / 2,600; architect/coordination and manager/coordination 2,700). [5]",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "bc353e80797674fb949475ccfea442f6c99c3d9b",
+            "content": "sha256:42f8b37a1f6b2bd0d4ebf5bc29383cf71e7cbd5aa9a42d9f5841bfb993766c49",
+            "locator": {
+              "kind": "symbol",
+              "name": "WIRE_TOKEN_CEILINGS"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "bc353e80797674fb949475ccfea442f6c99c3d9b",
+            "content": "sha256:c11c5b791e7484d89a436bb47c29f1fb68031f1b7dda25788df13f1a95e64651",
+            "locator": {
+              "kind": "symbol",
+              "name": "COMPILED_CAPSULE_TOKEN_CEILINGS"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "bc353e80797674fb949475ccfea442f6c99c3d9b",
+            "content": "sha256:e077c89986dc41b4edbc9beb119d5cc06a8c2cc8127b6b026f725e3817ec34cf",
+            "locator": {
+              "end": 60,
+              "kind": "line_range",
+              "start": 20
             }
           },
           "kind": "code"

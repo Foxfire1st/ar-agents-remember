@@ -1,9 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "e273d1c908ab60b4ab2135327141a25ae28c40ea",
-    "commit": "5bfea7adf5b047ca42a4e6b468f94f1215966e2a",
+    "codeTree": "0d19dcb23d68dc256b4498c7c10d3ff349e754db",
+    "commit": "80509423928c40f2605d5c142e397082d274201d",
     "role": "curator",
-    "task": "261112-KNO-L5",
+    "statement": "Verified docs/reference/role-capsules.md at the leaf 76 candidate: the capsule reference still matches the delivered capsule text and its raised ceilings.",
+    "task": "261112-BUG-L76",
     "uncommitted": true
   },
   "deferrals": [
@@ -12,13 +13,13 @@
         "file": "docs/reference/role-capsules.md",
         "note": "Update Option C deferred-held-seat wording when this standing doc is next edited."
       },
-      "createdAt": "2026-11-27T01:48:17.093995Z",
-      "createdByLeaf": "261112-BUG-L58",
-      "fileBlob": "246b45f9ea072fea09dc823369e3e654edfeea2d",
-      "id": "DFR-69Y75A",
+      "createdAt": "2026-11-30T19:06:37.399008Z",
+      "createdByLeaf": "261112-BUG-L76",
+      "fileBlob": "ec5e9418c7e16ca877744ae52beea9dbec115f08",
+      "id": "DFR-XGT9A7",
       "owner": "261112-BUG",
       "passage": "docs/reference/role-capsules.md ## Held starts and held messages (lines 33-36: 'exists in the host')",
-      "reason": "Contradicted by BUG-R58@v2 Option C (D1045): reserved deferred held seats are stored on disk without creating a host agent until first role_message. Preserves existing open 261124-CAP-L5 deferral DFR-BKQ5CP untouched; code freeze preserved per Manager directive."
+      "reason": "This leaf edited the watched document elsewhere (the declared-wait wording), not the deferred passage; the passage still stands and the deferral is re-deferred at the new blob."
     }
   ],
   "document": "docs/reference/role-capsules.md",
@@ -31,7 +32,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 13,
+  "revision": 14,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -65,7 +66,7 @@
       "path": "mcp/src/agents_remember/cli/role_start_answer.py"
     },
     {
-      "blob": "317bd1841f51d34dc9f8c15551825eab5b2bcb95",
+      "blob": "8a2e7bdd5741cfa0145d123c23599a5f9074ca14",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
     },
@@ -75,7 +76,7 @@
       "path": "dashboard/src/cockpit/role-launcher/RoleLauncher.tsx"
     },
     {
-      "blob": "5865a5625745237980b5f2727a2b258b47488104",
+      "blob": "0893b6627f9bd4da04fb89e3060ca9f5da2f6745",
       "kind": "file",
       "path": "mcp/src/agents_remember/mcp/registration/capsule_serving.py"
     },
@@ -85,7 +86,7 @@
       "path": "mcp/src/agents_remember/cli/role_instruction_details.py"
     },
     {
-      "blob": "127ed491cba3ce33cdf2d5562b9092bc842eff27",
+      "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
     },
@@ -96,14 +97,21 @@
     }
   ],
   "writer": {
-    "at": "2026-11-30T04:22:39+01:00",
+    "at": "2026-11-30T21:54:08+01:00",
     "by": "agent",
-    "effort": "none",
-    "harness": "hermes",
-    "leaf": "261128-LRL-L6",
-    "model": "deepseek-flash",
-    "role": "curator",
-    "seat": "45e84767-ad21-4f0c-86d1-8248bf1084b8",
-    "task": "261128-LRL-L6"
+    "effort": "unknown",
+    "harness": "unknown",
+    "leaf": "261112-BUG-L76",
+    "model": "unknown",
+    "role": "unknown",
+    "seat": "unknown",
+    "task": "261112-BUG",
+    "unknown": {
+      "effort": "no launch receipt of the caller was found",
+      "harness": "no launch receipt of the caller was found",
+      "model": "no launch receipt of the caller was found",
+      "role": "this tool server was not launched for an agent",
+      "seat": "this tool server was not launched for an agent"
+    }
   }
 }

@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "461651fb3faf19ad5d81f35ed38c99076bc36bba",
+        "blob": "404cb39598712d9d598318bb486bad17c7f604a4",
         "content": "sha256:4d73bc201adcf3e1d83326ef3945271c823b12c2bea11d49fcf2b755a14eac26",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "461651fb3faf19ad5d81f35ed38c99076bc36bba",
-        "content": "sha256:5a984d22b4292af5c06c2637207ecf4aa720ddb93e33d5bdb2746a82e1499228",
+        "blob": "404cb39598712d9d598318bb486bad17c7f604a4",
+        "content": "sha256:889ccd99de29f652d49fbff018de60c322ac9d438f2c077c4e2f8e28dcffdb08",
         "locator": {
           "kind": "file"
         }
@@ -38,7 +38,7 @@
     },
     {
       "anchor": {
-        "blob": "461651fb3faf19ad5d81f35ed38c99076bc36bba",
+        "blob": "404cb39598712d9d598318bb486bad17c7f604a4",
         "content": "sha256:8ca067a86d2ee83d9c1b56d58218d06b03dc5fe4f8d930335be216512b7848c0",
         "locator": {
           "kind": "symbol",
@@ -56,7 +56,7 @@
     },
     {
       "anchor": {
-        "blob": "461651fb3faf19ad5d81f35ed38c99076bc36bba",
+        "blob": "404cb39598712d9d598318bb486bad17c7f604a4",
         "content": "sha256:48de0c9a5927d664ad57b424366a96de5cbe63165fa355809fa071a02ce44225",
         "locator": {
           "kind": "symbol",
@@ -74,7 +74,7 @@
     },
     {
       "anchor": {
-        "blob": "461651fb3faf19ad5d81f35ed38c99076bc36bba",
+        "blob": "404cb39598712d9d598318bb486bad17c7f604a4",
         "content": "sha256:349958ad29d9023a1585a1dbcd5ac4459a1ecf200fe0d5b38c420a1e747acbe6",
         "locator": {
           "kind": "symbol",
@@ -92,7 +92,7 @@
     },
     {
       "anchor": {
-        "blob": "461651fb3faf19ad5d81f35ed38c99076bc36bba",
+        "blob": "404cb39598712d9d598318bb486bad17c7f604a4",
         "content": "sha256:0eb38b6e2fc63076263a6b8e0b7d2fc798a9d7220c2a0fbf0d8729eaaf73e2e5",
         "locator": {
           "kind": "symbol",
@@ -110,8 +110,26 @@
     },
     {
       "anchor": {
-        "blob": "461651fb3faf19ad5d81f35ed38c99076bc36bba",
-        "content": "sha256:17c03ea692ccc4e8b7b67c5631d314bcf168092e273dac608bf5f9e47ef4224d",
+        "blob": "404cb39598712d9d598318bb486bad17c7f604a4",
+        "content": "sha256:252c60febf50af9d67d776ff1c1b2356ab49af950837796045eeeb3d182d8849",
+        "locator": {
+          "kind": "symbol",
+          "name": "agent_check_pending"
+        }
+      },
+      "id": "RLZ-F0V1NW",
+      "invariant": "INV-VDWN33",
+      "origin": {
+        "handoffEntry": "curator-task-activity",
+        "leaf": "261112-BUG-L76"
+      },
+      "rationale": "Separates the timed check the stall clock reads from an agent wait that has none.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "404cb39598712d9d598318bb486bad17c7f604a4",
+        "content": "sha256:e3319fd81b35fa0a684dddd09ad8f9a6db3fcd8b78158e28cbe49c080f96bdcd",
         "locator": {
           "kind": "symbol",
           "name": "task_state"
@@ -128,8 +146,8 @@
     },
     {
       "anchor": {
-        "blob": "461651fb3faf19ad5d81f35ed38c99076bc36bba",
-        "content": "sha256:4630f102f8f2ac6f7a3c69ef1795a315caaa687366fe9d02378a08c20bf00fc8",
+        "blob": "404cb39598712d9d598318bb486bad17c7f604a4",
+        "content": "sha256:8a4af63ecd9c81e40f0074f0e0dc1874e1a56140be9aef4591351ea47f8e9728",
         "locator": {
           "kind": "symbol",
           "name": "_waiting_seats"
@@ -146,8 +164,8 @@
     },
     {
       "anchor": {
-        "blob": "461651fb3faf19ad5d81f35ed38c99076bc36bba",
-        "content": "sha256:63270e270b3de548860b6b02e119669e6165e8de93c867266711ef4af68398df",
+        "blob": "404cb39598712d9d598318bb486bad17c7f604a4",
+        "content": "sha256:8d9a716860a522503c521d8222203d3af23c2c947d0f0579d13cf1967fae996b",
         "locator": {
           "kind": "symbol",
           "name": "agent_waits"
@@ -164,7 +182,43 @@
     },
     {
       "anchor": {
-        "blob": "461651fb3faf19ad5d81f35ed38c99076bc36bba",
+        "blob": "404cb39598712d9d598318bb486bad17c7f604a4",
+        "content": "sha256:252c60febf50af9d67d776ff1c1b2356ab49af950837796045eeeb3d182d8849",
+        "locator": {
+          "kind": "symbol",
+          "name": "agent_check_pending"
+        }
+      },
+      "id": "RLZ-MRYR5T",
+      "invariant": "INV-3WWG5K",
+      "origin": {
+        "handoffEntry": "BUG-R76@v1 §4 surfaces",
+        "leaf": "261112-BUG-L76"
+      },
+      "rationale": "Keeps the timed rule that the stall clock reads as busy.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "404cb39598712d9d598318bb486bad17c7f604a4",
+        "content": "sha256:8d9a716860a522503c521d8222203d3af23c2c947d0f0579d13cf1967fae996b",
+        "locator": {
+          "kind": "symbol",
+          "name": "agent_waits"
+        }
+      },
+      "id": "RLZ-P4NGSE",
+      "invariant": "INV-VDWN33",
+      "origin": {
+        "handoffEntry": "curator-task-activity",
+        "leaf": "261112-BUG-L76"
+      },
+      "rationale": "The one definition of a waiting seat now includes an open agent wait.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "404cb39598712d9d598318bb486bad17c7f604a4",
         "content": "sha256:8ca067a86d2ee83d9c1b56d58218d06b03dc5fe4f8d930335be216512b7848c0",
         "locator": {
           "kind": "symbol",
@@ -182,7 +236,25 @@
     },
     {
       "anchor": {
-        "blob": "461651fb3faf19ad5d81f35ed38c99076bc36bba",
+        "blob": "404cb39598712d9d598318bb486bad17c7f604a4",
+        "content": "sha256:8d9a716860a522503c521d8222203d3af23c2c947d0f0579d13cf1967fae996b",
+        "locator": {
+          "kind": "symbol",
+          "name": "agent_waits"
+        }
+      },
+      "id": "RLZ-WR3CSB",
+      "invariant": "INV-3WWG5K",
+      "origin": {
+        "handoffEntry": "BUG-R76@v1 §4 surfaces",
+        "leaf": "261112-BUG-L76"
+      },
+      "rationale": "The one definition of waiting now includes an open agent wait.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "404cb39598712d9d598318bb486bad17c7f604a4",
         "content": "sha256:d1fdd46de7e3835f6ab74f75cdd7e66c814beb79b729db03939b5fd86b3711eb",
         "locator": {
           "kind": "symbol",
@@ -205,7 +277,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "461651fb3faf19ad5d81f35ed38c99076bc36bba",
+            "blob": "404cb39598712d9d598318bb486bad17c7f604a4",
             "content": "sha256:8ca067a86d2ee83d9c1b56d58218d06b03dc5fe4f8d930335be216512b7848c0",
             "locator": {
               "kind": "symbol",
@@ -233,7 +305,7 @@
         },
         {
           "anchor": {
-            "blob": "461651fb3faf19ad5d81f35ed38c99076bc36bba",
+            "blob": "404cb39598712d9d598318bb486bad17c7f604a4",
             "content": "sha256:f72df02b7dbf7ffd43b74f2b40495f3d9804750d0f7a51469cd09c69fca53a46",
             "locator": {
               "end": 103,
@@ -263,7 +335,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "461651fb3faf19ad5d81f35ed38c99076bc36bba",
+            "blob": "404cb39598712d9d598318bb486bad17c7f604a4",
             "content": "sha256:63760c15950a3b9e89e91991b26a60e778e57486a1e3e5bd02a27100235bdc89",
             "locator": {
               "end": 66,
@@ -293,24 +365,24 @@
       "targets": [
         {
           "anchor": {
-            "blob": "461651fb3faf19ad5d81f35ed38c99076bc36bba",
+            "blob": "404cb39598712d9d598318bb486bad17c7f604a4",
             "content": "sha256:76bd62182513d9ed10cc580fc5a358def615b1ce0dd7d8b7828a3ae60445214e",
             "locator": {
-              "end": 322,
+              "end": 337,
               "kind": "line_range",
-              "start": 294
+              "start": 309
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "461651fb3faf19ad5d81f35ed38c99076bc36bba",
+            "blob": "404cb39598712d9d598318bb486bad17c7f604a4",
             "content": "sha256:ee9a7b94ba0aa56862d632811a4d0b128aa495307d53aec69f208cb1afadc314",
             "locator": {
-              "end": 491,
+              "end": 506,
               "kind": "line_range",
-              "start": 415
+              "start": 430
             }
           },
           "kind": "code"

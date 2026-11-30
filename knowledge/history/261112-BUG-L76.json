@@ -1,0 +1,4824 @@
+{
+  "closed": true,
+  "leaf": "261112-BUG-L76",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-11-30T23:11:23+01:00",
+      "by": "agent",
+      "effort": "unknown",
+      "harness": "hermes",
+      "leaf": "261112-BUG-L76",
+      "model": "opencode-go:deepseek-v4.1-flash",
+      "role": "curator",
+      "seat": "9cd14c21-7bb0-4ba1-b19c-5666bfe77795",
+      "task": "261112-BUG",
+      "unknown": {
+        "effort": "the launch receipt does not hold the effort"
+      }
+    },
+    "reviewer": {
+      "at": "2026-11-30T23:11:23+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "claude",
+      "leaf": "261112-BUG-L76",
+      "model": "claude-opus-5-5",
+      "role": "reviewer",
+      "seat": "d3f0070d-34df-4f0d-9257-943cf4647ae5",
+      "task": "261112-BUG"
+    },
+    "round": 3,
+    "tree": "3fedd3911fed81b33b5dd32950703e20fbdbd666",
+    "verdictRef": "notes/reports/reviewer/d3f0070d-34df-4f0d-9257-943cf4647ae5/role-launch/261112-BUG-L76-memory-verdict-m3.md"
+  },
+  "rows": [
+    {
+      "because": [
+        {
+          "id": "BUG-R76",
+          "packet": "requirements/BUG-R76-v1-a-declared-wait-is-checked-at-most-three-times-and-a-seat-can-wait-on-an-agent.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "f554e998ed7c0ef8b9dccf0b8c220f1463fee8bd",
+            "content": "sha256:2fbbb4c68cdb865694adba0882a46cf7eda23992267f87a58a7f3c5bc2cf0e1e",
+            "locator": {
+              "kind": "symbol",
+              "name": "InstructionFileWordingTests.test_the_capsules_send_a_return_and_never_point_at_the_agent_chat"
+            },
+            "path": "mcp/tests/test_role_instruction_wording.py"
+          },
+          "before": {
+            "blob": "3c386e4df180676a26a51c5a92a66fe9cf33bb9c",
+            "content": "sha256:03b1ef8d99d9ff356ea0cb7f1c9c4de9cf5f938dc5d6fe114658f05e803152d5",
+            "locator": {
+              "kind": "symbol",
+              "name": "InstructionFileWordingTests.test_the_capsules_send_a_return_and_never_point_at_the_agent_chat"
+            },
+            "path": "mcp/tests/test_role_instruction_wording.py"
+          },
+          "id": "PRF-CN33QG"
+        },
+        {
+          "after": {
+            "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+            "content": "sha256:92b53ca659918a92531bf748846f87d2f336bd18766756fb87bee5f81b590f64",
+            "locator": {
+              "kind": "symbol",
+              "name": "a re-wait on the seat's own child or on the developer needs no new request"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/agent_wait.test.ts"
+          },
+          "before": "absent",
+          "id": "PRF-PTA9KD"
+        },
+        {
+          "after": {
+            "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+            "content": "sha256:157721c4140124f538abc6802a6fe9825ebca20ff0e7e833f5b4509c2f06aed0",
+            "locator": {
+              "kind": "symbol",
+              "name": "a message from the awaited agent ends the wait on it, and a re-wait needs a new request"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/agent_wait.test.ts"
+          },
+          "before": "absent",
+          "id": "PRF-WZFTED"
+        },
+        {
+          "after": {
+            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+            "content": "sha256:ce5016141fb93abf90289258fa14d8f4bf76ff519130b05d2123f11cf470bf18",
+            "locator": {
+              "kind": "symbol",
+              "name": "noteTurnEnded"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "before": "absent",
+          "id": "RLZ-6J1SF8"
+        },
+        {
+          "after": {
+            "blob": "a00a651d2d7b033b357246477776337116180204",
+            "content": "sha256:8c287a06e0ace67884b81c05a5e4cb0cd8296bbfd6677fddf71dd56fd07ba723",
+            "locator": {
+              "kind": "symbol",
+              "name": "judgeAwaitedAgents"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/awaited_agents.ts"
+          },
+          "before": "absent",
+          "id": "RLZ-85A24M"
+        },
+        {
+          "after": {
+            "blob": "0f98c6cf57b9dfbe539d80eaa9a8a3ff4b92d9d5",
+            "content": "sha256:7eeb6d6038c807e2dd5a72a5d9512a4ebc78ed2e95b45e21aba044daf8efc5d5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/orientation.md"
+          },
+          "before": {
+            "blob": "07f37b69df9aa36c430b3833cc6a8e6e09ec986f",
+            "content": "sha256:8db591e5b0556d517f97c7afcb38e2c41fffe77fa6eac78cacbbcf8a596eb2e5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/orientation.md"
+          },
+          "id": "RLZ-EB0X1K"
+        },
+        {
+          "after": {
+            "blob": "4f27ddde1f8b4c53a5a52cce476972ed27197bb6",
+            "content": "sha256:07ad8dd7b7321f81fc37f3cf1eb559a6d3ebb5f7e63c8d960f83cc02da3b216a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "before": {
+            "blob": "e86960ed019133fb2c05cc281c991f1003d8aa3e",
+            "content": "sha256:17b4cd9d71cfd888e08759dcf1d6bc2729e6c79b2ec6b3cee429bdb369ac26c5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "id": "RLZ-VT0A1C"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-08F75W",
+      "items": [
+        "sha256:3271b29515c2e58027a3f1fda0c98f7de74767332f39f38da97446c6341d589f"
+      ],
+      "reason": "Restores the transport, manager and developer-chat conditions and the permission-prompt, instruction-text and generated-copy exclusions; corrects the writer wait form and the external-message rule. Evidence (M1-F01/F04 INV-QZW2X2 restored scope): the reviewer's M1 findings against tree 0d19dcb2",
+      "revision": 4,
+      "subject": "INV-QZW2X2"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-0AM55Q",
+      "items": [
+        "sha256:16b843e98d833a8cb18bb5073b4c5faf0dcc9d485669579ffcda9c5850b23159"
+      ],
+      "reason": "The Manager's local wait is now the named end line.",
+      "sources": [
+        {
+          "blob": "4f27ddde1f8b4c53a5a52cce476972ed27197bb6",
+          "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/roles/manager.md"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-0ZMQJJ",
+      "items": [
+        "sha256:3808f93abf51ad7f17e84c812e18c11f3005e932a9252cca3d461177b196a8c8"
+      ],
+      "reason": "The card now records the live-order case with its two counted wakes and the reset by another agent's message.",
+      "sources": [
+        {
+          "blob": "e5651347952ead66d73a731c0d1438f15907a1f9",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.test.ts"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.test.ts"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R76",
+          "packet": "requirements/BUG-R76-v1-a-declared-wait-is-checked-at-most-three-times-and-a-seat-can-wait-on-an-agent.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-12X1MY",
+      "items": [
+        "sha256:ca66fc2869df5f0ed0227b76cfcc3117a9de56c1def82734458ed53701e8053c"
+      ],
+      "reason": "A document this dependent stands on changed in this leaf.",
+      "revision": 16,
+      "subject": "DPD-23C91T"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-17P7MV",
+      "items": [
+        "sha256:268d41c5cfc572e535c30b97a92742b9e07adbccc711d518338454b116203efc"
+      ],
+      "reason": "Waiting now includes a wait on another agent; the dashboard prose states it.",
+      "sources": [
+        {
+          "blob": "c5850c375864bd892fa5ac4c45bc7e4065a8ebc7",
+          "path": "dashboard/src/fixtures/snapshot.json"
+        },
+        {
+          "blob": "70c4ec5dff6a0da6b4550d848c1983dd7fdadda0",
+          "path": "dashboard/src/test/contract.test.ts"
+        },
+        {
+          "blob": "d4437ba29a0a337e6478b0fb2b04e3260009cc01",
+          "path": "dashboard/src/types/projection.schema.json"
+        },
+        {
+          "blob": "294cebd2400db3b904f1717094a2b9ba6dcab8d5",
+          "path": "dashboard/src/types/projection.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+            "content": "sha256:ce5016141fb93abf90289258fa14d8f4bf76ff519130b05d2123f11cf470bf18",
+            "locator": {
+              "kind": "symbol",
+              "name": "noteTurnEnded"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "before": {
+            "blob": "c2c9b4346f852ba071706f09c32a57bc41fb72e8",
+            "content": "sha256:553b2e07f070b74ef2f4c4535590d8e07b8547318aeeaa14144627ec7fd1893b",
+            "locator": {
+              "kind": "symbol",
+              "name": "noteTurnEnded"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "id": "RLZ-SZ8YKS"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-194E2E",
+      "items": [
+        "sha256:d308395ee993ec77fe24db70b1f1455d2474fc2f0521677a688a110bf867e013"
+      ],
+      "reason": "The change moved this invariant's anchors only; its meaning stands as recorded.",
+      "revision": 1,
+      "subject": "INV-VD1BVN"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "e13ab1a00da0af0d02209d057603659224b5c31b",
+            "content": "sha256:3d50abf896d33c9b23a855fdc5e41d7db598bb06fc848cbd8698ae2568bb2ac6",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/every-role.md"
+          },
+          "before": {
+            "blob": "f5b3f64633a651c44081098ef5bb89203e068538",
+            "content": "sha256:fda58cd22dac9080d0ff8dcb93b49a20985c84c54c780be64d5a1045790dfabd",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/every-role.md"
+          },
+          "id": "RLZ-D4DDFG"
+        },
+        {
+          "after": {
+            "blob": "f70363567f07a71c94b751d9c61b9064ae21ddf3",
+            "content": "sha256:44719ab8474ff5f1b76932fc24379bfb687c7d28ea80ea262880d88c7f79bff9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/authority.md"
+          },
+          "before": {
+            "blob": "f6902925631dc9f3ccc6fcc52d20c7b019f8831e",
+            "content": "sha256:22fe207bffb1bc3392cbf264c8efbe6f9d5bffd99a651d7bbfcb3f431d7665bf",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/authority.md"
+          },
+          "id": "RLZ-DQAR5E"
+        },
+        {
+          "after": {
+            "blob": "6aa395a509ca9625c7a44148d4e58e4758bec174",
+            "content": "sha256:cce537fd27d5cdff264aef15fba4c8e000bcf40ca870c9373bc581dd2e176bd9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/digest-map.json"
+          },
+          "before": {
+            "blob": "d622ef8d96852b1a68ec03bd42f0d1a31da91736",
+            "content": "sha256:091cf0d309781e4a0254e9b575ce127c32047867ab4e7ebee1b904c553bea7a7",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/digest-map.json"
+          },
+          "id": "RLZ-V9RRXD"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-1C9KBH",
+      "items": [
+        "sha256:96ce8e45e97b3e978bde361ef5f1244bb1c2130e2f5694f33ec4356583d19518"
+      ],
+      "reason": "The change moved this invariant's anchors only; its meaning stands as recorded.",
+      "revision": 1,
+      "subject": "INV-X0VQ3D"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-1JKTEB",
+      "items": [
+        "sha256:662584bc41d38a42127cbd79d8eb656fec365d915c8c996746d6693315927b48"
+      ],
+      "reason": "The served seat admits awaits and AwaitedAgent.",
+      "sources": [
+        {
+          "blob": "d4437ba29a0a337e6478b0fb2b04e3260009cc01",
+          "path": "dashboard/src/types/projection.schema.json"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/types/projection.schema.json"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-1W75FC",
+      "items": [
+        "sha256:53f7e959ae937e739f5211f4ed845bf1da02e39c9fc334a2d55a33b7b5756eae"
+      ],
+      "reason": "The wire ceiling line includes bootstrap and the stray marker is removed.",
+      "sources": [
+        {
+          "blob": "bc353e80797674fb949475ccfea442f6c99c3d9b",
+          "path": "mcp/src/agents_remember/application/role_capsules/wire_budget.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/role_capsules/wire_budget.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "6d1d52290f1879479dda5470446e21c0e6b59809",
+            "content": "sha256:dfe8d4afd320c4f1f663c7ef2af202b73392c48f534133146b6138b592c54fe8",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/serving/projections/native_attention.py"
+          },
+          "before": {
+            "blob": "98bb5f4342165b781768db38a0f09dcd615767b5",
+            "content": "sha256:21901a1a1b2121a57f169983e69ce7e330f7310fb5831ccf01e6ed7af0eaf7d6",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/serving/projections/native_attention.py"
+          },
+          "id": "RLZ-7MQEW5"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-28B6M4",
+      "items": [
+        "sha256:ed1aac1d774223ff3046a4c88e93c69dc22ecb9120d16229a1e162159af72854"
+      ],
+      "reason": "The change moved this invariant's anchors only; its meaning stands as recorded.",
+      "revision": 1,
+      "subject": "INV-XP08W1"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-2EGDQB",
+      "items": [
+        "sha256:6e803f18944849abd56a73bcc11cd7b84115858f4c1ba442ee92fc666d8f3766",
+        "sha256:d10377cf8e0239640e32aec0f299d0c86f60618e97afd3cbb17873bcb7ed9fd1"
+      ],
+      "reason": "New card for the cap and agent-wait cases.",
+      "sources": [
+        {
+          "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/agent_wait.test.ts"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/agent_wait.test.ts"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-2JEQDJ",
+      "items": [
+        "sha256:4ad1136553f23c302ba2f12168d68c102e1b33873081dd3906cb067fb1fe4600",
+        "sha256:510c8782dbfa37674a9874f21ae246ce9660042da69de837e37067d66a806a22",
+        "sha256:5a0a01d875bd0391856d93193837da066a44112c6a86f4c18a2091ba86ab6734"
+      ],
+      "reason": "The fixture now samples a wait on an orchestrator agent with its awaited words.",
+      "sources": [
+        {
+          "blob": "c5850c375864bd892fa5ac4c45bc7e4065a8ebc7",
+          "path": "dashboard/src/fixtures/snapshot.json"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/fixtures/snapshot.json"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R76",
+          "packet": "requirements/BUG-R76-v1-a-declared-wait-is-checked-at-most-three-times-and-a-seat-can-wait-on-an-agent.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-311EB1",
+      "items": [
+        "sha256:7d01d4b4b5e2fda38f1847b6812bdda580c5140daa9f49c05fd1dd2169d4b3c3"
+      ],
+      "reason": "Re-confirmed at this task after its standing code moved: docs/install/hermes.md's first-check passage is still true and does not name the three-check cap, which is incomplete, not false.",
+      "revision": 20,
+      "subject": "DPD-GHEXS9"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-3B2C5E",
+      "items": [
+        "sha256:0a16d3d0844ff28e5dd57b9c90629781f0a84ad7d0e7b3bc7b5889391807cc8f"
+      ],
+      "reason": "The delivered Manager wording now uses the named end line.",
+      "sources": [
+        {
+          "blob": "f554e998ed7c0ef8b9dccf0b8c220f1463fee8bd",
+          "path": "mcp/tests/test_role_instruction_wording.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_role_instruction_wording.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7SARPM",
+          "revision": 1
+        },
+        {
+          "id": "INV-7XBR6C",
+          "revision": 2
+        },
+        {
+          "id": "INV-85VB61",
+          "revision": 2
+        },
+        {
+          "id": "INV-8PK7FQ",
+          "revision": 1
+        },
+        {
+          "id": "INV-CQCPAD",
+          "revision": 3
+        },
+        {
+          "id": "INV-MM4B51",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-3W5DD3",
+      "items": [
+        "sha256:7f7c339f7d8aaced5613bc5b1c63c382df8788f672a9b0cf96a29bf6d2e6781c"
+      ],
+      "reason": "The leaf changed member code and wording but not this family's joint guarantee; every member was examined at its current revision.",
+      "revision": 4,
+      "subject": "FAM-CR0HHJ"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "20b3cfddf57d84f521ce170d38bc5dc707e3c628",
+            "content": "sha256:ca3409f7bd6ce90df2595541efe43314c73ec3ba488c4eda269ce5a987c76677",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/observer/reducer_impl/_attention_native.py"
+          },
+          "before": {
+            "blob": "e2db8b0a0ff10909e397778d10d756bf5eb9eb64",
+            "content": "sha256:395b02619637690d11d0292942b9e8449f3ddb800379ab561f88bb80df1c8e12",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/observer/reducer_impl/_attention_native.py"
+          },
+          "id": "RLZ-V2YF3Y"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-3ZT59S",
+      "items": [
+        "sha256:3dee3f6d6075ab7c488fb48f92812eee2c8594eafbc783ad52d01f60fa9bdf47"
+      ],
+      "reason": "The change moved this invariant's anchors only; its meaning stands as recorded.",
+      "revision": 1,
+      "subject": "INV-9V3W1R"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-479RFN",
+      "items": [
+        "sha256:0e851975784acba945540fdd6c9faabf1bfde9570819b0bc80d9407b9c3f138b"
+      ],
+      "reason": "The waiting sentence and the test line references match the candidate.",
+      "sources": [
+        {
+          "blob": "794bfaec98b777df5517090ed703717682d02e20",
+          "path": "mcp/tests/test_task_entries.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_task_entries.py"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R76",
+          "packet": "requirements/BUG-R76-v1-a-declared-wait-is-checked-at-most-three-times-and-a-seat-can-wait-on-an-agent.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-48FRY5",
+      "items": [
+        "sha256:bfde42452fab09a2d60df812c052eda1aa75d8fa57db992ede4cc39969f583cd"
+      ],
+      "reason": "A document this dependent stands on changed in this leaf.",
+      "revision": 22,
+      "subject": "DPD-B540GW"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-4AMEP6",
+      "items": [
+        "sha256:ffc35aa9bedacf6bf8de950910092cf71f6e90e68f7bcff670a92c6467619a7b"
+      ],
+      "reason": "Reviewed the digest map; the change reached no claim it makes.",
+      "sources": [
+        {
+          "blob": "6aa395a509ca9625c7a44148d4e58e4758bec174",
+          "path": "skills/l-01-agent-lifecycles/core/digest-map.json"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/core/digest-map.json"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R76",
+          "packet": "requirements/BUG-R76-v1-a-declared-wait-is-checked-at-most-three-times-and-a-seat-can-wait-on-an-agent.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "794bfaec98b777df5517090ed703717682d02e20",
+            "content": "sha256:4f3cfc0bc8a136591e42e7406644fadf09549b8e7ea852d440e79e3042322ab5",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_wait_on_another_agent_waits_with_no_check_and_names_the_agent"
+            },
+            "path": "mcp/tests/test_task_entries.py"
+          },
+          "before": "absent",
+          "id": "PRF-917CPK"
+        },
+        {
+          "after": {
+            "blob": "855ea80197542fe3ab00755dd674d8ceba55afcb",
+            "content": "sha256:e4a8ae05d1d35ba20f68bc971e6fdc3a1af8e9701762675aba55c0c75ef4088a",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_wait_on_another_agent_shows_waiting_and_does_not_hold_the_stall_clock"
+            },
+            "path": "mcp/tests/test_attention_native_wait_clock.py"
+          },
+          "before": "absent",
+          "id": "PRF-BQE1FR"
+        },
+        {
+          "after": {
+            "blob": "6d1d52290f1879479dda5470446e21c0e6b59809",
+            "content": "sha256:aa7fe44603a5cee4c08efac3f38899dce4f0622d09d26fa2f38823fc73fde90b",
+            "locator": {
+              "kind": "symbol",
+              "name": "NativeAttentionInput._read_stall_clocks"
+            },
+            "path": "mcp/src/agents_remember/serving/projections/native_attention.py"
+          },
+          "before": "absent",
+          "id": "RLZ-002B57"
+        },
+        {
+          "after": {
+            "blob": "1ce2f918ced37f5668e38553db28fdaae97cbdf0",
+            "content": "sha256:e58389254123bad620a015aebb6d70def5ac15e92607f2a000745675998608bd",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/observer/host_activity.py"
+          },
+          "before": {
+            "blob": "30796084c46058cf14e00e4aff7de46e6e646552",
+            "content": "sha256:cc6a5d7ffca9abe085722699bdaf4383ee1e93d17341190a36cd7b8fb308f6aa",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/observer/host_activity.py"
+          },
+          "id": "RLZ-1TPG1E"
+        },
+        {
+          "after": {
+            "blob": "404cb39598712d9d598318bb486bad17c7f604a4",
+            "content": "sha256:889ccd99de29f652d49fbff018de60c322ac9d438f2c077c4e2f8e28dcffdb08",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/observer/task_entries.py"
+          },
+          "before": {
+            "blob": "461651fb3faf19ad5d81f35ed38c99076bc36bba",
+            "content": "sha256:5a984d22b4292af5c06c2637207ecf4aa720ddb93e33d5bdb2746a82e1499228",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/observer/task_entries.py"
+          },
+          "id": "RLZ-4RDRMH"
+        },
+        {
+          "after": {
+            "blob": "404cb39598712d9d598318bb486bad17c7f604a4",
+            "content": "sha256:252c60febf50af9d67d776ff1c1b2356ab49af950837796045eeeb3d182d8849",
+            "locator": {
+              "kind": "symbol",
+              "name": "agent_check_pending"
+            },
+            "path": "mcp/src/agents_remember/observer/task_entries.py"
+          },
+          "before": "absent",
+          "id": "RLZ-F0V1NW"
+        },
+        {
+          "after": {
+            "blob": "404cb39598712d9d598318bb486bad17c7f604a4",
+            "content": "sha256:e3319fd81b35fa0a684dddd09ad8f9a6db3fcd8b78158e28cbe49c080f96bdcd",
+            "locator": {
+              "kind": "symbol",
+              "name": "task_state"
+            },
+            "path": "mcp/src/agents_remember/observer/task_entries.py"
+          },
+          "before": {
+            "blob": "461651fb3faf19ad5d81f35ed38c99076bc36bba",
+            "content": "sha256:17c03ea692ccc4e8b7b67c5631d314bcf168092e273dac608bf5f9e47ef4224d",
+            "locator": {
+              "kind": "symbol",
+              "name": "task_state"
+            },
+            "path": "mcp/src/agents_remember/observer/task_entries.py"
+          },
+          "id": "RLZ-FJEEV2"
+        },
+        {
+          "after": {
+            "blob": "404cb39598712d9d598318bb486bad17c7f604a4",
+            "content": "sha256:8d9a716860a522503c521d8222203d3af23c2c947d0f0579d13cf1967fae996b",
+            "locator": {
+              "kind": "symbol",
+              "name": "agent_waits"
+            },
+            "path": "mcp/src/agents_remember/observer/task_entries.py"
+          },
+          "before": "absent",
+          "id": "RLZ-P4NGSE"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-4D9KFT",
+      "items": [
+        "sha256:aec7a18ec82bd7dc44d5e86a20269f94b6627b916022eb792827f8df0cb1c0c3"
+      ],
+      "reason": "Restores the stage normalisation, unknown observation, eventAt and age derivation and the limited rule, and adds the agent wait's waiting and stall-clock split. Evidence (M1-F01 INV-VDWN33 restored scope): the reviewer's M1 findings against tree 0d19dcb2",
+      "revision": 5,
+      "subject": "INV-VDWN33"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-4KW6BV",
+      "items": [
+        "sha256:eaa84475644f8464896e95438ebbb086dc909d79ac5613d76ae4928804efc301"
+      ],
+      "reason": "The Manager measurement is 722, not 724.",
+      "sources": [
+        {
+          "blob": "2f2a92867769cf80fb7cb2eadde35f00612ed7b7",
+          "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "d4437ba29a0a337e6478b0fb2b04e3260009cc01",
+            "content": "sha256:2344ae99effe2ede176e0afa3df06358731a398f97175609683397a591796280",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/types/projection.schema.json"
+          },
+          "before": {
+            "blob": "e469fa1d06fdd5a87be383a5aa21a5333f640268",
+            "content": "sha256:04315e070f4b9ec8ac645456dc029c51b88c9e9da1c99f753029a82cdd43fc91",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/types/projection.schema.json"
+          },
+          "id": "RLZ-67JYPK"
+        },
+        {
+          "after": {
+            "blob": "70c4ec5dff6a0da6b4550d848c1983dd7fdadda0",
+            "content": "sha256:0bc84534473db82ee7163fb18199f28056ea308a9dd771a22ef7e28d4e64d416",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/test/contract.test.ts"
+          },
+          "before": {
+            "blob": "53107b7072793673424eb49aed1bdb47996bc845",
+            "content": "sha256:8c568bbf96cf9f330992b2b077cc0be570e67c401335f505ea101a85182e8997",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/test/contract.test.ts"
+          },
+          "id": "RLZ-78S7A2"
+        },
+        {
+          "after": {
+            "blob": "294cebd2400db3b904f1717094a2b9ba6dcab8d5",
+            "content": "sha256:c67979f33cbc56e20bbe74ba5078641affa878a386babc9fddc4cf0cb8adfd3b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/types/projection.ts"
+          },
+          "before": {
+            "blob": "d9c674677c35b4cf4e4870f25a25a6d9b0c7c68f",
+            "content": "sha256:5bade37b6a03c9422ee866e1ffc05fea98eb2fa35d440b4502986131a0ff1160",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/types/projection.ts"
+          },
+          "id": "RLZ-QGQ03S"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-4MV1PB",
+      "items": [
+        "sha256:840041a0c7c0a7e8e05a8321120bf191859300f4433673d6d762448b77ec527f"
+      ],
+      "reason": "The change moved this invariant's anchors only; its meaning stands as recorded.",
+      "revision": 3,
+      "subject": "INV-XZYGEB"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R76",
+          "packet": "requirements/BUG-R76-v1-a-declared-wait-is-checked-at-most-three-times-and-a-seat-can-wait-on-an-agent.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+            "content": "sha256:0d7691272b55b7a5ba474ed6a4418ceca268ff02436a9820ca2b476f562b3a80",
+            "locator": {
+              "kind": "symbol",
+              "name": "a wait on an agent asked nothing gives the parent one line per open wait"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/agent_wait.test.ts"
+          },
+          "before": "absent",
+          "id": "PRF-6DEEQR"
+        },
+        {
+          "after": {
+            "blob": "e5651347952ead66d73a731c0d1438f15907a1f9",
+            "content": "sha256:3386e59a91e5b1f6974103266d0dabad8f44222bb1be6b50d49a5d763deb9219",
+            "locator": {
+              "kind": "symbol",
+              "name": "L181-C1-F02 (R2): a boundary during the send writes no seat row and restores no count"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.test.ts"
+          },
+          "before": "absent",
+          "id": "PRF-7JEAJ5"
+        },
+        {
+          "after": {
+            "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+            "content": "sha256:d7b9785e5f48e10192b078ec074e69d63c423ad7eef6cfc16b1cc9e12cfd531c",
+            "locator": {
+              "kind": "symbol",
+              "name": "no line for the seat's own child or for the developer; a name with no agent says so"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/agent_wait.test.ts"
+          },
+          "before": "absent",
+          "id": "PRF-PDQ8E8"
+        },
+        {
+          "after": {
+            "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+            "content": "sha256:da3f1da59523e3149aeedd326c2f07da67ab2c58f2d29f322e913e515692d009",
+            "locator": {
+              "kind": "symbol",
+              "name": "one request covers the whole open wait, a role_start too"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/agent_wait.test.ts"
+          },
+          "before": "absent",
+          "id": "PRF-RJCMJZ"
+        },
+        {
+          "after": {
+            "blob": "e5651347952ead66d73a731c0d1438f15907a1f9",
+            "content": "sha256:18af70e8a67c920413f9aa484a1677abb43f942e6561a1b066f130b9e1a11e1f",
+            "locator": {
+              "kind": "symbol",
+              "name": "live order: a wake whose own send starts the seat's turn is counted and logged, and the third end goes to the parent"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.test.ts"
+          },
+          "before": "absent",
+          "id": "PRF-VBWADZ"
+        },
+        {
+          "after": {
+            "blob": "e5651347952ead66d73a731c0d1438f15907a1f9",
+            "content": "sha256:18af70e8a67c920413f9aa484a1677abb43f942e6561a1b066f130b9e1a11e1f",
+            "locator": {
+              "kind": "symbol",
+              "name": "live order: a wake whose own send starts the seat's turn is counted and logged, and the third end goes to the parent"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.test.ts"
+          },
+          "before": "absent",
+          "id": "PRF-Y4BFYZ"
+        },
+        {
+          "after": {
+            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+            "content": "sha256:ceff958831c89d0506b11831cd96391cf24715af0cb34bd5b642bdc3de21b70b",
+            "locator": {
+              "kind": "symbol",
+              "name": "recogniseArTool"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "before": {
+            "blob": "c2c9b4346f852ba071706f09c32a57bc41fb72e8",
+            "content": "sha256:ef50419252e4831af82c29406368bcb1f2139f5ce1acb70fd72073436e519c2c",
+            "locator": {
+              "kind": "symbol",
+              "name": "recogniseArTool"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "id": "RLZ-0T6GGZ"
+        },
+        {
+          "after": {
+            "blob": "a00a651d2d7b033b357246477776337116180204",
+            "content": "sha256:674fb55790fd5965cba2470213cc44f4c93865278ed49df5ea31639ecec0ce35",
+            "locator": {
+              "kind": "symbol",
+              "name": "askedAgent"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/awaited_agents.ts"
+          },
+          "before": "absent",
+          "id": "RLZ-10HQG6"
+        },
+        {
+          "after": {
+            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+            "content": "sha256:448b28eb2c505a4891f04438cbcef51e383f7574ab986274d105f1a00c114519",
+            "locator": {
+              "kind": "symbol",
+              "name": "TurnEndedTracker"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "before": {
+            "blob": "c2c9b4346f852ba071706f09c32a57bc41fb72e8",
+            "content": "sha256:d8d6bb954a53bc0bd3b1c5bb837d7297341c14e8481d23b55d8a0d6c0fa97454",
+            "locator": {
+              "kind": "symbol",
+              "name": "TurnEndedTracker"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "id": "RLZ-78JFRR"
+        },
+        {
+          "after": {
+            "blob": "68edd2d8776b5da8f7d2e8d31e8624aa9b305145",
+            "content": "sha256:8ec2871c28e12fa693d2f143ed8235986f3cbc8479eace42b58ecf21c75feae4",
+            "locator": {
+              "kind": "symbol",
+              "name": "unrequestedMark"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/agent_wait.ts"
+          },
+          "before": "absent",
+          "id": "RLZ-7MHRVE"
+        },
+        {
+          "after": {
+            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+            "content": "sha256:24baf1ea4c8badbc6453fa322ed67e563b4d1bc6203181326364dd8227dd9817",
+            "locator": {
+              "kind": "symbol",
+              "name": "seatWakeDelivery"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "before": "absent",
+          "id": "RLZ-ASTYTJ"
+        },
+        {
+          "after": {
+            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+            "content": "sha256:c6af59ecd758dfc6eb723f66f106f868a8dda887bcc2ed08c7d9273cd817e330",
+            "locator": {
+              "kind": "symbol",
+              "name": "composeSeatWakeMessage"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "before": "absent",
+          "id": "RLZ-AY4YTK"
+        },
+        {
+          "after": {
+            "blob": "a00a651d2d7b033b357246477776337116180204",
+            "content": "sha256:20581ccba09dd4f7517877e166faac79a297dff2335efe15fb4550ef6a1f0181",
+            "locator": {
+              "kind": "symbol",
+              "name": "awaitedAgentIds"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/awaited_agents.ts"
+          },
+          "before": "absent",
+          "id": "RLZ-BB2E28"
+        },
+        {
+          "after": {
+            "blob": "e5651347952ead66d73a731c0d1438f15907a1f9",
+            "content": "sha256:9247e75ea9403e51e68b09d2e861c10951ce35a1c5450e323eb242d351ff89fa",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.test.ts"
+          },
+          "before": {
+            "blob": "19e63d1c4db73d94a6fdaea40978f4d240f70f90",
+            "content": "sha256:049289c5ff4c64a83c89bd9f6b86ec449cbf8f975022160d476cece37d01ce71",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.test.ts"
+          },
+          "id": "RLZ-CTTYCZ"
+        },
+        {
+          "after": {
+            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+            "content": "sha256:d35493a494343594c49a07c0d19e75ae00187e8a58c92b12f8e29166c4228cdc",
+            "locator": {
+              "kind": "symbol",
+              "name": "markThirdSilentEnd"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "before": "absent",
+          "id": "RLZ-DKEX3P"
+        },
+        {
+          "after": {
+            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+            "content": "sha256:1e96a07db8ff16cff2a73e8e39d34f72e59279b7a4b24133b4a140fa66e2c898",
+            "locator": {
+              "kind": "symbol",
+              "name": "wakeOwnTurn"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "before": "absent",
+          "id": "RLZ-DVSNQ7"
+        },
+        {
+          "after": {
+            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+            "content": "sha256:ce5016141fb93abf90289258fa14d8f4bf76ff519130b05d2123f11cf470bf18",
+            "locator": {
+              "kind": "symbol",
+              "name": "noteTurnEnded"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "before": {
+            "blob": "c2c9b4346f852ba071706f09c32a57bc41fb72e8",
+            "content": "sha256:553b2e07f070b74ef2f4c4535590d8e07b8547318aeeaa14144627ec7fd1893b",
+            "locator": {
+              "kind": "symbol",
+              "name": "noteTurnEnded"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "id": "RLZ-EC5NRM"
+        },
+        {
+          "after": {
+            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+            "content": "sha256:ce5016141fb93abf90289258fa14d8f4bf76ff519130b05d2123f11cf470bf18",
+            "locator": {
+              "kind": "symbol",
+              "name": "noteTurnEnded"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "before": "absent",
+          "id": "RLZ-GRW052"
+        },
+        {
+          "after": {
+            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+            "content": "sha256:32c5fdef5b538f3bdc6a628ad5ee165142775026aa6f967786c9eef4c8ea3015",
+            "locator": {
+              "kind": "symbol",
+              "name": "createTurnEndedTracker"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "before": {
+            "blob": "c2c9b4346f852ba071706f09c32a57bc41fb72e8",
+            "content": "sha256:42a6a98ce2c964b993d736e5d0c9f0d0aeeadc940b35b9ffd7739ed014289e68",
+            "locator": {
+              "kind": "symbol",
+              "name": "createTurnEndedTracker"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "id": "RLZ-H3YF9Z"
+        },
+        {
+          "after": {
+            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+            "content": "sha256:ade7f30a407bf4eae6d99a28f52974cf869fa564b505f2de67b440bd2f1ab6ae",
+            "locator": {
+              "kind": "symbol",
+              "name": "cleanupSeatWaits"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "before": {
+            "blob": "c2c9b4346f852ba071706f09c32a57bc41fb72e8",
+            "content": "sha256:0bdf8b7eb484ffe76cf076320b68b9b2285092386d40daf72ad782e3a1725ebf",
+            "locator": {
+              "kind": "symbol",
+              "name": "cleanupSeatWaits"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "id": "RLZ-HTHGJ3"
+        },
+        {
+          "after": {
+            "blob": "a00a651d2d7b033b357246477776337116180204",
+            "content": "sha256:8c287a06e0ace67884b81c05a5e4cb0cd8296bbfd6677fddf71dd56fd07ba723",
+            "locator": {
+              "kind": "symbol",
+              "name": "judgeAwaitedAgents"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/awaited_agents.ts"
+          },
+          "before": "absent",
+          "id": "RLZ-J2GQ68"
+        },
+        {
+          "after": {
+            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+            "content": "sha256:1a42ea5686de7ce98fda393608487f57a5ffa4b073951ee547a6b1d88f71f6b3",
+            "locator": {
+              "kind": "symbol",
+              "name": "awaitedAgentView"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "before": "absent",
+          "id": "RLZ-NCCHB2"
+        },
+        {
+          "after": {
+            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+            "content": "sha256:3b9bf7e7a4c2dddc5c08ec5bec1fd848b5cec6e9e98ec48f71ed8c92bf518cce",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "before": {
+            "blob": "c2c9b4346f852ba071706f09c32a57bc41fb72e8",
+            "content": "sha256:830f3d8b979de3e8cd45f9fa05b5e89c77ae741e018e060649dcdea0d01455c5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "id": "RLZ-RDK1XC"
+        },
+        {
+          "after": {
+            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+            "content": "sha256:a9f3ae70f9647c63f5d0dea067ad5429524711b13be5776c810d0c598c2d5228",
+            "locator": {
+              "kind": "symbol",
+              "name": "scheduleWaitCheck"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "before": {
+            "blob": "c2c9b4346f852ba071706f09c32a57bc41fb72e8",
+            "content": "sha256:16605a1322a83536cfbf7c0c90021be4e3a58d8708985413faaa38f28e12d1a6",
+            "locator": {
+              "kind": "symbol",
+              "name": "scheduleWaitCheck"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "id": "RLZ-WVVR4F"
+        },
+        {
+          "after": {
+            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+            "content": "sha256:1142cfbd1ae541198bc26fed46c42d6dc6ca58b07e3062cbac82249890b606ab",
+            "locator": {
+              "kind": "symbol",
+              "name": "notSilentReason"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "before": "absent",
+          "id": "RLZ-X00MB3"
+        },
+        {
+          "after": {
+            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+            "content": "sha256:ce5016141fb93abf90289258fa14d8f4bf76ff519130b05d2123f11cf470bf18",
+            "locator": {
+              "kind": "symbol",
+              "name": "noteTurnEnded"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "before": {
+            "blob": "c2c9b4346f852ba071706f09c32a57bc41fb72e8",
+            "content": "sha256:553b2e07f070b74ef2f4c4535590d8e07b8547318aeeaa14144627ec7fd1893b",
+            "locator": {
+              "kind": "symbol",
+              "name": "noteTurnEnded"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "id": "RLZ-ZA95M4"
+        },
+        {
+          "after": {
+            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+            "content": "sha256:ce5016141fb93abf90289258fa14d8f4bf76ff519130b05d2123f11cf470bf18",
+            "locator": {
+              "kind": "symbol",
+              "name": "noteTurnEnded"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "before": {
+            "blob": "c2c9b4346f852ba071706f09c32a57bc41fb72e8",
+            "content": "sha256:553b2e07f070b74ef2f4c4535590d8e07b8547318aeeaa14144627ec7fd1893b",
+            "locator": {
+              "kind": "symbol",
+              "name": "noteTurnEnded"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "id": "RLZ-ZT2RRK"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-5QMXWP",
+      "items": [
+        "sha256:92ba59d808f72445cffff213dc7fdef6f1b2bdef445689cae09c45047e9732e1"
+      ],
+      "reason": "Restores the 19 conditions and 5 exclusions an earlier revision dropped (row-shape recognition, answer reading, the 300-character line, parent re-resolution, log rotation, reload cleanup, the limit file, the provider verdict and close semantics) and adds the agent-wait and amendment-2 clauses; the exclusions now name the live-order test. Evidence (M1-F01/F05 INV-1ZKP4R restored scope): the reviewer's M1 findings against tree 0d19dcb2",
+      "revision": 11,
+      "subject": "INV-1ZKP4R"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-64ETV2",
+      "items": [
+        "sha256:255777bc75624ae96fa7f7e38295e07853874ab135d4d3e71b11b58af00a98d2",
+        "sha256:9e963b90626ced8d4790daf585e2bb944349fc1e2e9237043e7fe6eb046c28e9"
+      ],
+      "reason": "New card for the agent declaration, the limit and the marks.",
+      "sources": [
+        {
+          "blob": "68edd2d8776b5da8f7d2e8d31e8624aa9b305145",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/agent_wait.ts"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/agent_wait.ts"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-64EX5Z",
+      "items": [
+        "sha256:5aa3d50b611512aa30da9c7e18602104b2fb1f6fcc755653ab24e91da4a24722"
+      ],
+      "reason": "Other roles also end with WAITING FOR <recipient>:.",
+      "sources": [
+        {
+          "blob": "524eace03ba98d2274503d0209a633a0d57da580",
+          "path": "mcp/tests/test_developer_question_wording.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_developer_question_wording.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-7AJSE0",
+      "items": [
+        "sha256:21f066b5a22ff3499e27c9e69dfbcfde5d5fcccede4620d70ed2b7abd2546cb1"
+      ],
+      "reason": "Line references follow the candidate.",
+      "sources": [
+        {
+          "blob": "6d1d52290f1879479dda5470446e21c0e6b59809",
+          "path": "mcp/src/agents_remember/serving/projections/native_attention.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/serving/projections/native_attention.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "2f2a92867769cf80fb7cb2eadde35f00612ed7b7",
+            "content": "sha256:576aaabcac60db0e929e460d9d41d916a0bbc00f0e87b5702a16d005efd4db81",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "before": {
+            "blob": "085ee6788de2ba564a5ef8a3cc1616604b47ef5c",
+            "content": "sha256:ad54436876770bff65993e1d9dc738b2bac52f554d2a98f6312f4fe6c8572401",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "id": "RLZ-RHRQZQ"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-7PGT07",
+      "items": [
+        "sha256:93ff8ea564d0e2535622f84b09a234e8f2beef948946d1f4c042f78ac9a08b85"
+      ],
+      "reason": "The change moved this invariant's anchors only; its meaning stands as recorded.",
+      "revision": 3,
+      "subject": "INV-4HZG3V"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "20b3cfddf57d84f521ce170d38bc5dc707e3c628",
+            "content": "sha256:ca3409f7bd6ce90df2595541efe43314c73ec3ba488c4eda269ce5a987c76677",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/observer/reducer_impl/_attention_native.py"
+          },
+          "before": {
+            "blob": "e2db8b0a0ff10909e397778d10d756bf5eb9eb64",
+            "content": "sha256:395b02619637690d11d0292942b9e8449f3ddb800379ab561f88bb80df1c8e12",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/observer/reducer_impl/_attention_native.py"
+          },
+          "id": "RLZ-EZRQ0Y"
+        },
+        {
+          "after": {
+            "blob": "1ce2f918ced37f5668e38553db28fdaae97cbdf0",
+            "content": "sha256:e58389254123bad620a015aebb6d70def5ac15e92607f2a000745675998608bd",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/observer/host_activity.py"
+          },
+          "before": {
+            "blob": "30796084c46058cf14e00e4aff7de46e6e646552",
+            "content": "sha256:cc6a5d7ffca9abe085722699bdaf4383ee1e93d17341190a36cd7b8fb308f6aa",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/observer/host_activity.py"
+          },
+          "id": "RLZ-N7TG5B"
+        },
+        {
+          "after": {
+            "blob": "6d1d52290f1879479dda5470446e21c0e6b59809",
+            "content": "sha256:dfe8d4afd320c4f1f663c7ef2af202b73392c48f534133146b6138b592c54fe8",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/serving/projections/native_attention.py"
+          },
+          "before": {
+            "blob": "98bb5f4342165b781768db38a0f09dcd615767b5",
+            "content": "sha256:21901a1a1b2121a57f169983e69ce7e330f7310fb5831ccf01e6ed7af0eaf7d6",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/serving/projections/native_attention.py"
+          },
+          "id": "RLZ-R7ECM6"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-7REX5D",
+      "items": [
+        "sha256:cc99d1f67fde9f69020ab1eda031dafa5220833e6ddbd5bf480b1a5d0c4d49af"
+      ],
+      "reason": "The change moved this invariant's anchors only; its meaning stands as recorded.",
+      "revision": 2,
+      "subject": "INV-0DZX66"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-40JW44",
+          "revision": 2
+        },
+        {
+          "id": "INV-7KDG7C",
+          "revision": 2
+        },
+        {
+          "id": "INV-MQ3K06",
+          "revision": 1
+        },
+        {
+          "id": "INV-WR3J18",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZA67WW",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-8EJ6VC",
+      "items": [
+        "sha256:cd4cd3b03dc921cbac1451a7d818b24348361abb467afbf23a4963799db73ffb"
+      ],
+      "reason": "The leaf changed member code and wording but not this family's joint guarantee; every member was examined at its current revision.",
+      "revision": 4,
+      "subject": "FAM-N36SWD"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-8N526G",
+      "items": [
+        "sha256:78b97a9324ff8e44ac11218b8f70e18144187c92bf9b1643543b1dd29f0185b4"
+      ],
+      "reason": "The changed word table and line clause present the declared-wait facts recorded in INV-3WWG5K; the hunk carries no rule of its own.",
+      "subject": "hunk:sha256:78b97a9324ff8e44ac11218b8f70e18144187c92bf9b1643543b1dd29f0185b4"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-8VK0BS",
+      "items": [
+        "sha256:1b39a1bd465a0dfce67bb907c5eaf496d248648b987327f298c8cafc3016c584"
+      ],
+      "reason": "The debt still stands at the same subject; the anchor moved with the projection schema change that this leaf made.",
+      "revision": 4,
+      "subject": "WKN-KEBWW1"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-93KYRY",
+      "items": [
+        "sha256:7cfd3695ac0957587fcefffa87d0086246de84c7aa8e2c98dd058ed4e8f4fc48"
+      ],
+      "reason": "The owed-line sentence now matches the exemption rule and unresolved names.",
+      "sources": [
+        {
+          "blob": "a00a651d2d7b033b357246477776337116180204",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/awaited_agents.ts"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/awaited_agents.ts"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "e13ab1a00da0af0d02209d057603659224b5c31b",
+            "content": "sha256:d544b6421411bf3d97cfd6f4858c0a3712c841051f1ecd3f2e184a0b4152a9bd",
+            "locator": {
+              "end": 15,
+              "kind": "line_range",
+              "start": 15
+            },
+            "path": "skills/l-01-agent-lifecycles/core/every-role.md"
+          },
+          "before": {
+            "blob": "f5b3f64633a651c44081098ef5bb89203e068538",
+            "content": "sha256:e3bd9cbd6d06b7c24baa2e253992c4153180725109a5b5ef4af0225f9985a03b",
+            "locator": {
+              "end": 15,
+              "kind": "line_range",
+              "start": 15
+            },
+            "path": "skills/l-01-agent-lifecycles/core/every-role.md"
+          },
+          "id": "RLZ-2N35WC"
+        },
+        {
+          "after": {
+            "blob": "f70363567f07a71c94b751d9c61b9064ae21ddf3",
+            "content": "sha256:758b9b3f300926723dd6b413ac3128fb29dea484756b3a7cb7a859692f605982",
+            "locator": {
+              "end": 108,
+              "kind": "line_range",
+              "start": 98
+            },
+            "path": "skills/l-01-agent-lifecycles/core/authority.md"
+          },
+          "before": {
+            "blob": "f6902925631dc9f3ccc6fcc52d20c7b019f8831e",
+            "content": "sha256:89bf98de11bedf7490c369e42ccbbecbf302f5febdb65c82e8f30602d1d3e257",
+            "locator": {
+              "end": 108,
+              "kind": "line_range",
+              "start": 98
+            },
+            "path": "skills/l-01-agent-lifecycles/core/authority.md"
+          },
+          "id": "RLZ-RJJN3V"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-96PSR3",
+      "items": [
+        "sha256:35b41cc1eec54ce5835f67c4e27d2d4aae4ea7074c23af68ab97b552432c2028"
+      ],
+      "reason": "The change moved this invariant's anchors only; its meaning stands as recorded.",
+      "revision": 1,
+      "subject": "INV-JAACMT"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R76",
+          "packet": "requirements/BUG-R76-v1-a-declared-wait-is-checked-at-most-three-times-and-a-seat-can-wait-on-an-agent.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+            "content": "sha256:23d96490fd85ba375976052eb6d9bf2ef51edd734ae5ff67a56d4997546ed558",
+            "locator": {
+              "kind": "symbol",
+              "name": "the run returns to zero on an external message, a hand-off and an undeclared end"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/agent_wait.test.ts"
+          },
+          "before": "absent",
+          "id": "PRF-NMWE8Y"
+        },
+        {
+          "after": {
+            "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+            "content": "sha256:1b52b840a85df685f707ba46be1ec30e1348ffa3f4e6d39669cf689587f81bc5",
+            "locator": {
+              "end": 145,
+              "kind": "line_range",
+              "start": 119
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/agent_wait.test.ts"
+          },
+          "before": "absent",
+          "id": "PRF-W95JBA"
+        },
+        {
+          "after": {
+            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+            "content": "sha256:ce5016141fb93abf90289258fa14d8f4bf76ff519130b05d2123f11cf470bf18",
+            "locator": {
+              "kind": "symbol",
+              "name": "noteTurnEnded"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "before": {
+            "blob": "c2c9b4346f852ba071706f09c32a57bc41fb72e8",
+            "content": "sha256:cd053c2c480809b1ab77496b255b149939dd6bf13c75866bb4412a6b83d258b7",
+            "locator": {
+              "end": 2668,
+              "kind": "line_range",
+              "start": 2647
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "id": "RLZ-47VRN3"
+        },
+        {
+          "after": {
+            "blob": "68edd2d8776b5da8f7d2e8d31e8624aa9b305145",
+            "content": "sha256:9a181aafedc8a9b6aca3cd834b8f27cc5571e0d77bf7d5554ac0b6a714b59949",
+            "locator": {
+              "kind": "symbol",
+              "name": "cappedMark"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/agent_wait.ts"
+          },
+          "before": "absent",
+          "id": "RLZ-4SEKPG"
+        },
+        {
+          "after": {
+            "blob": "68edd2d8776b5da8f7d2e8d31e8624aa9b305145",
+            "content": "sha256:9a181aafedc8a9b6aca3cd834b8f27cc5571e0d77bf7d5554ac0b6a714b59949",
+            "locator": {
+              "kind": "symbol",
+              "name": "cappedMark"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/agent_wait.ts"
+          },
+          "before": "absent",
+          "id": "RLZ-675TRQ"
+        },
+        {
+          "after": {
+            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+            "content": "sha256:77eb2f069de30bec409ea3f91ef4d616b8377acc99097b1f5f31e2b884d8d82c",
+            "locator": {
+              "kind": "symbol",
+              "name": "isWaitCheckMessage"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "before": "absent",
+          "id": "RLZ-DA36MG"
+        },
+        {
+          "after": {
+            "blob": "4991b7ad2171c545cd836dec0f200c9fe3abf620",
+            "content": "sha256:98701bdc6acf0519dbca242b3a0b952db76e7cff71cfb17ac5e6f47f47d5a00a",
+            "locator": {
+              "kind": "symbol",
+              "name": "noteDeclaredEnd"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/declared_end.ts"
+          },
+          "before": "absent",
+          "id": "RLZ-H21YAD"
+        },
+        {
+          "after": {
+            "blob": "4991b7ad2171c545cd836dec0f200c9fe3abf620",
+            "content": "sha256:98701bdc6acf0519dbca242b3a0b952db76e7cff71cfb17ac5e6f47f47d5a00a",
+            "locator": {
+              "kind": "symbol",
+              "name": "noteDeclaredEnd"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/declared_end.ts"
+          },
+          "before": "absent",
+          "id": "RLZ-KFRWKP"
+        },
+        {
+          "after": {
+            "blob": "4991b7ad2171c545cd836dec0f200c9fe3abf620",
+            "content": "sha256:a63ba81138002cb80c46794801a2cd3cd6d4152f72fae20e5e56ed19aa235ee6",
+            "locator": {
+              "kind": "symbol",
+              "name": "countWaitCheck"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/declared_end.ts"
+          },
+          "before": "absent",
+          "id": "RLZ-M2Z9BK"
+        },
+        {
+          "after": {
+            "blob": "4991b7ad2171c545cd836dec0f200c9fe3abf620",
+            "content": "sha256:a63ba81138002cb80c46794801a2cd3cd6d4152f72fae20e5e56ed19aa235ee6",
+            "locator": {
+              "kind": "symbol",
+              "name": "countWaitCheck"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/declared_end.ts"
+          },
+          "before": "absent",
+          "id": "RLZ-M8VKP7"
+        },
+        {
+          "after": {
+            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+            "content": "sha256:ce5016141fb93abf90289258fa14d8f4bf76ff519130b05d2123f11cf470bf18",
+            "locator": {
+              "kind": "symbol",
+              "name": "noteTurnEnded"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "before": "absent",
+          "id": "RLZ-MEES5Y"
+        },
+        {
+          "after": {
+            "blob": "68edd2d8776b5da8f7d2e8d31e8624aa9b305145",
+            "content": "sha256:29c6057e2d7330a2d439ce79fcdd9cdf42245722ab2b378406a232046f00f423",
+            "locator": {
+              "kind": "symbol",
+              "name": "DECLARED_WAIT_CHECK_LIMIT"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/agent_wait.ts"
+          },
+          "before": "absent",
+          "id": "RLZ-PDVGYR"
+        },
+        {
+          "after": {
+            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+            "content": "sha256:4c50df23e3ce7bbfb87b44cb638ba02b0dce5a310b56bf2a9a7eee7e2f0d8215",
+            "locator": {
+              "kind": "symbol",
+              "name": "stopSeatWork"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "before": {
+            "blob": "c2c9b4346f852ba071706f09c32a57bc41fb72e8",
+            "content": "sha256:31e1bbc109bebe79b3c367fe04d33838f9728e166f415c8fcf19f55f76b0b1f4",
+            "locator": {
+              "end": 1632,
+              "kind": "line_range",
+              "start": 1613
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "id": "RLZ-QT0FCM"
+        },
+        {
+          "after": {
+            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+            "content": "sha256:4c50df23e3ce7bbfb87b44cb638ba02b0dce5a310b56bf2a9a7eee7e2f0d8215",
+            "locator": {
+              "kind": "symbol",
+              "name": "stopSeatWork"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "before": "absent",
+          "id": "RLZ-SF2AE2"
+        },
+        {
+          "after": {
+            "blob": "68edd2d8776b5da8f7d2e8d31e8624aa9b305145",
+            "content": "sha256:29c6057e2d7330a2d439ce79fcdd9cdf42245722ab2b378406a232046f00f423",
+            "locator": {
+              "kind": "symbol",
+              "name": "DECLARED_WAIT_CHECK_LIMIT"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/agent_wait.ts"
+          },
+          "before": "absent",
+          "id": "RLZ-SJDDPB"
+        },
+        {
+          "after": {
+            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+            "content": "sha256:77eb2f069de30bec409ea3f91ef4d616b8377acc99097b1f5f31e2b884d8d82c",
+            "locator": {
+              "kind": "symbol",
+              "name": "isWaitCheckMessage"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "before": "absent",
+          "id": "RLZ-YTSQQT"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-9BFBMM",
+      "items": [
+        "sha256:6c1f0fba56cd5999b55ab77b3f44401efffd90fbef1d535ce741570890a52c2d"
+      ],
+      "reason": "Re-names the row after the two realization anchors moved to symbols (noteTurnEnded, stopSeatWork), so their recorded anchors match the candidate.",
+      "revision": 3,
+      "subject": "INV-CAAWDR"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "6d1d52290f1879479dda5470446e21c0e6b59809",
+            "content": "sha256:dfe8d4afd320c4f1f663c7ef2af202b73392c48f534133146b6138b592c54fe8",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/serving/projections/native_attention.py"
+          },
+          "before": {
+            "blob": "98bb5f4342165b781768db38a0f09dcd615767b5",
+            "content": "sha256:21901a1a1b2121a57f169983e69ce7e330f7310fb5831ccf01e6ed7af0eaf7d6",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/serving/projections/native_attention.py"
+          },
+          "id": "RLZ-X4Q38J"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-9KYYVY",
+      "items": [
+        "sha256:03530dd8819d256a0fed9c77c8b8e0d579cb721687bff650fa6cb481fe8edf3d"
+      ],
+      "reason": "The change moved this invariant's anchors only; its meaning stands as recorded.",
+      "revision": 1,
+      "subject": "INV-XERGJ0"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R76",
+          "packet": "requirements/BUG-R76-v1-a-declared-wait-is-checked-at-most-three-times-and-a-seat-can-wait-on-an-agent.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-9TXHV0",
+      "items": [
+        "sha256:70641b6974ec1db901e3065aca24a5cccaebf03dae4c6fecb2c0800a551e2e95"
+      ],
+      "reason": "A document this dependent stands on changed in this leaf.",
+      "revision": 14,
+      "subject": "DPD-QFGFS0"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-ACF03E",
+      "items": [
+        "sha256:ca48b4ac44d11daed08916d68817059912a91a5fd316dd8b4906cb701ada778a",
+        "sha256:ca5ecba5c9b725a2bcac83477fcc7ba7c774f3a4b6cd988eff13958ba3029025"
+      ],
+      "reason": "Reviewed the delivery-contract test card; the change reached no claim it makes.",
+      "sources": [
+        {
+          "blob": "fd8e450158203786f102fa9597059ceb94f5f723",
+          "path": "mcp/tests/test_curator_delivery_contracts.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_curator_delivery_contracts.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4f27ddde1f8b4c53a5a52cce476972ed27197bb6",
+            "content": "sha256:311eb19ed8f5af1e3a635fcbad29c42eb9a8cc667a1403593dec4c647ccae064",
+            "locator": {
+              "end": 41,
+              "kind": "line_range",
+              "start": 32
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "before": {
+            "blob": "e86960ed019133fb2c05cc281c991f1003d8aa3e",
+            "content": "sha256:4e5236525594cd345db44967952dddf5d92073dd84231826a870fd71649453d3",
+            "locator": {
+              "end": 41,
+              "kind": "line_range",
+              "start": 32
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "id": "RLZ-V9GWTW"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-AGYYX8",
+      "items": [
+        "sha256:9913d78cbd8242322eb2fce965af7fd2cc25aa5b41680f1c2ed1e9a86efc9b10"
+      ],
+      "reason": "The change moved this invariant's anchors only; its meaning stands as recorded.",
+      "revision": 2,
+      "subject": "INV-7FMDAS"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4f27ddde1f8b4c53a5a52cce476972ed27197bb6",
+            "content": "sha256:105a847268e3d720d3ee3df184773d96ff8dd0c2bd541795a4abd180c3833335",
+            "locator": {
+              "end": 34,
+              "kind": "line_range",
+              "start": 30
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "before": {
+            "blob": "e86960ed019133fb2c05cc281c991f1003d8aa3e",
+            "content": "sha256:60e0f0b31667b300769b3597a51bc4e4cc44c67ba2005d878d3269988e6e2ffc",
+            "locator": {
+              "end": 34,
+              "kind": "line_range",
+              "start": 30
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "id": "RLZ-64DTJW"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-B0DZAG",
+      "items": [
+        "sha256:6bda83ba46e6b5b0c0151ad312ee1988a62ae43377a5f7f985f6006ecc9e57e5"
+      ],
+      "reason": "The change moved this invariant's anchors only; its meaning stands as recorded.",
+      "revision": 2,
+      "subject": "INV-5M79ZP"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-BAPK1X",
+      "items": [
+        "sha256:4ee294c4919229a962cd0db38d6d735dcce0eddee9361ad2b97649a83bc089d0"
+      ],
+      "reason": "Reviewed the test-support overview; the change reached no claim it makes.",
+      "sources": [
+        {
+          "blob": "ac32698686ba85c96072e4a27cadbe2c55c4e1ae",
+          "path": "mcp/test_support/agents_remember_test_support/testing/capsule_audience_fixtures.py"
+        }
+      ],
+      "subject": "onboarding:mcp/test_support/agents_remember_test_support/testing/overview"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R76",
+          "packet": "requirements/BUG-R76-v1-a-declared-wait-is-checked-at-most-three-times-and-a-seat-can-wait-on-an-agent.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "855ea80197542fe3ab00755dd674d8ceba55afcb",
+            "content": "sha256:e4a8ae05d1d35ba20f68bc971e6fdc3a1af8e9701762675aba55c0c75ef4088a",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_wait_on_another_agent_shows_waiting_and_does_not_hold_the_stall_clock"
+            },
+            "path": "mcp/tests/test_attention_native_wait_clock.py"
+          },
+          "before": "absent",
+          "id": "PRF-3C7YCX"
+        },
+        {
+          "after": {
+            "blob": "e3fbdb5a7f4c783e4b3e0e573b3203f45866043b",
+            "content": "sha256:d05bbe4f587ba36a96d99c4b14bf7acaa892c2ef131d29c830252ca001c43b35",
+            "locator": {
+              "kind": "symbol",
+              "name": "names the agent a seat waits on, with no check"
+            },
+            "path": "dashboard/src/panels/lifecycle-list/waiting.test.tsx"
+          },
+          "before": "absent",
+          "id": "PRF-9QD7M3"
+        },
+        {
+          "after": {
+            "blob": "794bfaec98b777df5517090ed703717682d02e20",
+            "content": "sha256:4f3cfc0bc8a136591e42e7406644fadf09549b8e7ea852d440e79e3042322ab5",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_wait_on_another_agent_waits_with_no_check_and_names_the_agent"
+            },
+            "path": "mcp/tests/test_task_entries.py"
+          },
+          "before": "absent",
+          "id": "PRF-W5S0ZZ"
+        },
+        {
+          "after": {
+            "blob": "5eb69ec85585b3e6949cc0e2e714116cbe967058",
+            "content": "sha256:8ecd550b5a2cf8013e97d48b5e59b3d26380cb39e80536da926af20c61ec9e57",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_task_that_waits_only_on_an_agent_stalls_and_names_it"
+            },
+            "path": "mcp/tests/test_attention_native_kinds.py"
+          },
+          "before": "absent",
+          "id": "PRF-WD63B1"
+        },
+        {
+          "after": {
+            "blob": "6d1d52290f1879479dda5470446e21c0e6b59809",
+            "content": "sha256:aa7fe44603a5cee4c08efac3f38899dce4f0622d09d26fa2f38823fc73fde90b",
+            "locator": {
+              "kind": "symbol",
+              "name": "NativeAttentionInput._read_stall_clocks"
+            },
+            "path": "mcp/src/agents_remember/serving/projections/native_attention.py"
+          },
+          "before": "absent",
+          "id": "RLZ-12K9XZ"
+        },
+        {
+          "after": {
+            "blob": "1ce2f918ced37f5668e38553db28fdaae97cbdf0",
+            "content": "sha256:2ce019ba84efbfbba42784a9a09345b2b6158be15b439e834c8ed3adc715eaa0",
+            "locator": {
+              "kind": "symbol",
+              "name": "AwaitedAgent"
+            },
+            "path": "mcp/src/agents_remember/observer/host_activity.py"
+          },
+          "before": "absent",
+          "id": "RLZ-5TY1R6"
+        },
+        {
+          "after": {
+            "blob": "20b3cfddf57d84f521ce170d38bc5dc707e3c628",
+            "content": "sha256:696ed24931ad3765db2cc9ad70e96c2b1e08f2715ec99672e176371813d6b8e4",
+            "locator": {
+              "kind": "symbol",
+              "name": "_awaited_words"
+            },
+            "path": "mcp/src/agents_remember/observer/reducer_impl/_attention_native.py"
+          },
+          "before": "absent",
+          "id": "RLZ-6TT04A"
+        },
+        {
+          "after": {
+            "blob": "6f7ce2d9e29b03bb657052228791eb234004e6be",
+            "content": "sha256:d61040abf8155532d24da3dfd8e3aa89f6c28945cc4c299f88e5479306704cc5",
+            "locator": {
+              "kind": "symbol",
+              "name": "waitLines"
+            },
+            "path": "dashboard/src/panels/detail-panel/waitWords.ts"
+          },
+          "before": {
+            "blob": "ef873d0fce95d4c8be313f68c176497834eb29d2",
+            "content": "sha256:4064589400818a173ac473a762571e3a8b05ed09369c87dba09d877fba6bde1d",
+            "locator": {
+              "kind": "symbol",
+              "name": "waitLines"
+            },
+            "path": "dashboard/src/panels/detail-panel/waitWords.ts"
+          },
+          "id": "RLZ-8XY228"
+        },
+        {
+          "after": {
+            "blob": "6d1d52290f1879479dda5470446e21c0e6b59809",
+            "content": "sha256:aa7fe44603a5cee4c08efac3f38899dce4f0622d09d26fa2f38823fc73fde90b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_read_stall_clocks"
+            },
+            "path": "mcp/src/agents_remember/serving/projections/native_attention.py"
+          },
+          "before": {
+            "blob": "98bb5f4342165b781768db38a0f09dcd615767b5",
+            "content": "sha256:f202f72139c1f9912aacb540fd739ebae675b929d9608fce1d6faecadab82462",
+            "locator": {
+              "kind": "symbol",
+              "name": "_read_stall_clocks"
+            },
+            "path": "mcp/src/agents_remember/serving/projections/native_attention.py"
+          },
+          "id": "RLZ-F8CFCG"
+        },
+        {
+          "after": {
+            "blob": "4eb23d93b0afaf4bcab8e6197e5742942a2581a1",
+            "content": "sha256:8ee128dc6e1fa11f82b2fbc4bc0424a980efe67bb845f606ca077bd7597e92e7",
+            "locator": {
+              "kind": "symbol",
+              "name": "openDeclaredWait"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/declared_wait_state.ts"
+          },
+          "before": "absent",
+          "id": "RLZ-H73933"
+        },
+        {
+          "after": {
+            "blob": "404cb39598712d9d598318bb486bad17c7f604a4",
+            "content": "sha256:8a4af63ecd9c81e40f0074f0e0dc1874e1a56140be9aef4591351ea47f8e9728",
+            "locator": {
+              "kind": "symbol",
+              "name": "_waiting_seats"
+            },
+            "path": "mcp/src/agents_remember/observer/task_entries.py"
+          },
+          "before": {
+            "blob": "461651fb3faf19ad5d81f35ed38c99076bc36bba",
+            "content": "sha256:4630f102f8f2ac6f7a3c69ef1795a315caaa687366fe9d02378a08c20bf00fc8",
+            "locator": {
+              "kind": "symbol",
+              "name": "_waiting_seats"
+            },
+            "path": "mcp/src/agents_remember/observer/task_entries.py"
+          },
+          "id": "RLZ-KHS853"
+        },
+        {
+          "after": {
+            "blob": "404cb39598712d9d598318bb486bad17c7f604a4",
+            "content": "sha256:8d9a716860a522503c521d8222203d3af23c2c947d0f0579d13cf1967fae996b",
+            "locator": {
+              "kind": "symbol",
+              "name": "agent_waits"
+            },
+            "path": "mcp/src/agents_remember/observer/task_entries.py"
+          },
+          "before": {
+            "blob": "461651fb3faf19ad5d81f35ed38c99076bc36bba",
+            "content": "sha256:63270e270b3de548860b6b02e119669e6165e8de93c867266711ef4af68398df",
+            "locator": {
+              "kind": "symbol",
+              "name": "agent_waits"
+            },
+            "path": "mcp/src/agents_remember/observer/task_entries.py"
+          },
+          "id": "RLZ-M3YHT5"
+        },
+        {
+          "after": {
+            "blob": "404cb39598712d9d598318bb486bad17c7f604a4",
+            "content": "sha256:252c60febf50af9d67d776ff1c1b2356ab49af950837796045eeeb3d182d8849",
+            "locator": {
+              "kind": "symbol",
+              "name": "agent_check_pending"
+            },
+            "path": "mcp/src/agents_remember/observer/task_entries.py"
+          },
+          "before": "absent",
+          "id": "RLZ-MRYR5T"
+        },
+        {
+          "after": {
+            "blob": "6f7ce2d9e29b03bb657052228791eb234004e6be",
+            "content": "sha256:d61040abf8155532d24da3dfd8e3aa89f6c28945cc4c299f88e5479306704cc5",
+            "locator": {
+              "kind": "symbol",
+              "name": "waitLines"
+            },
+            "path": "dashboard/src/panels/detail-panel/waitWords.ts"
+          },
+          "before": "absent",
+          "id": "RLZ-P5077K"
+        },
+        {
+          "after": {
+            "blob": "1ce2f918ced37f5668e38553db28fdaae97cbdf0",
+            "content": "sha256:dc88c375c5aa1fd2b7b928b5135d1887b75e1ff86f3b17fff837201627069d09",
+            "locator": {
+              "kind": "symbol",
+              "name": "DeclaredWait"
+            },
+            "path": "mcp/src/agents_remember/observer/host_activity.py"
+          },
+          "before": {
+            "blob": "30796084c46058cf14e00e4aff7de46e6e646552",
+            "content": "sha256:ea494ea06174759ceaa98fb0fa4ed9ddbb474248fc239c5e139413aa8466460a",
+            "locator": {
+              "kind": "symbol",
+              "name": "DeclaredWait"
+            },
+            "path": "mcp/src/agents_remember/observer/host_activity.py"
+          },
+          "id": "RLZ-R8M94T"
+        },
+        {
+          "after": {
+            "blob": "404cb39598712d9d598318bb486bad17c7f604a4",
+            "content": "sha256:8d9a716860a522503c521d8222203d3af23c2c947d0f0579d13cf1967fae996b",
+            "locator": {
+              "kind": "symbol",
+              "name": "agent_waits"
+            },
+            "path": "mcp/src/agents_remember/observer/task_entries.py"
+          },
+          "before": "absent",
+          "id": "RLZ-WR3CSB"
+        },
+        {
+          "after": {
+            "blob": "e3fbdb5a7f4c783e4b3e0e573b3203f45866043b",
+            "content": "sha256:d8c026fe53201561b3d804251ca93bd8ee125ccb669aa5f825145266435f5d1a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/panels/lifecycle-list/waiting.test.tsx"
+          },
+          "before": {
+            "blob": "1507226d88986bffb8a8561058f7ab421d29ee9d",
+            "content": "sha256:253ececa6ec6f4b64383457071a79a109432bdf1af6a0f89959ebf2dacd1871f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/panels/lifecycle-list/waiting.test.tsx"
+          },
+          "id": "RLZ-XXR9QP"
+        },
+        {
+          "after": {
+            "blob": "20b3cfddf57d84f521ce170d38bc5dc707e3c628",
+            "content": "sha256:f062003d2914be1dd5a19974d38a98aeab7b3dc7b964082e2e480ae08c0c2831",
+            "locator": {
+              "kind": "symbol",
+              "name": "_waits_on_agents_only"
+            },
+            "path": "mcp/src/agents_remember/observer/reducer_impl/_attention_native.py"
+          },
+          "before": "absent",
+          "id": "RLZ-ZCXYWN"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-BN43FC",
+      "items": [
+        "sha256:6d175d37982646cd177f2156d9229cdad032f80c29709b4753828be87d792eb5"
+      ],
+      "reason": "The stall row names only the awaited agent; the 'what for' is the hover's. Evidence (M1-F04 INV-3WWG5K stall row detail): the reviewer's M1 findings against tree 0d19dcb2",
+      "revision": 3,
+      "subject": "INV-3WWG5K"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "6aa395a509ca9625c7a44148d4e58e4758bec174",
+            "content": "sha256:cce537fd27d5cdff264aef15fba4c8e000bcf40ca870c9373bc581dd2e176bd9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/digest-map.json"
+          },
+          "before": {
+            "blob": "d622ef8d96852b1a68ec03bd42f0d1a31da91736",
+            "content": "sha256:091cf0d309781e4a0254e9b575ce127c32047867ab4e7ebee1b904c553bea7a7",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/digest-map.json"
+          },
+          "id": "RLZ-BZ71PH"
+        },
+        {
+          "after": {
+            "blob": "e13ab1a00da0af0d02209d057603659224b5c31b",
+            "content": "sha256:3d50abf896d33c9b23a855fdc5e41d7db598bb06fc848cbd8698ae2568bb2ac6",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/every-role.md"
+          },
+          "before": {
+            "blob": "f5b3f64633a651c44081098ef5bb89203e068538",
+            "content": "sha256:fda58cd22dac9080d0ff8dcb93b49a20985c84c54c780be64d5a1045790dfabd",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/every-role.md"
+          },
+          "id": "RLZ-HR7SPS"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-BNJX0C",
+      "items": [
+        "sha256:eee46d766de8365031e920b0d5867cd58434182ae8e4fb6b0e19e6818ed5f1bd"
+      ],
+      "reason": "The change moved this invariant's anchors only; its meaning stands as recorded.",
+      "revision": 2,
+      "subject": "INV-40JW44"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-C2PQQ5",
+      "items": [
+        "sha256:71053c2582fe1ffdc27868b361634ba7a7cb373840eb28f2eed2d7e0710d8bf3",
+        "sha256:8b4998e850a786dfaf24f361b814dabe394c03b12da81da995f4a93b5dc7834b"
+      ],
+      "reason": "The no-stall case's line range is corrected.",
+      "sources": [
+        {
+          "blob": "5eb69ec85585b3e6949cc0e2e714116cbe967058",
+          "path": "mcp/tests/test_attention_native_kinds.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_attention_native_kinds.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-C40C31",
+      "items": [
+        "sha256:69747454695c519f47b389048e6200fb1179caf9089e4c2a88535cd4f55b139f"
+      ],
+      "reason": "The changed word table and line clause present the declared-wait facts recorded in INV-3WWG5K; the hunk carries no rule of its own.",
+      "subject": "hunk:sha256:69747454695c519f47b389048e6200fb1179caf9089e4c2a88535cd4f55b139f"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
+            "content": "sha256:92b2cc126f5fbc165925d52d6013918c48cb36ad480eebf2637de54ff61f8e45",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "before": {
+            "blob": "7893b835c74381f771be3538a2fe1aa5fceebad8",
+            "content": "sha256:748304b5926c3af0a979708ea0ba032d5a4de8621a72f28ebf75f927174154b1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "id": "RLZ-BKYWR9"
+        },
+        {
+          "after": {
+            "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
+            "content": "sha256:92b2cc126f5fbc165925d52d6013918c48cb36ad480eebf2637de54ff61f8e45",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "before": {
+            "blob": "7893b835c74381f771be3538a2fe1aa5fceebad8",
+            "content": "sha256:3f52a4546303520f008bfeecfe63fd51d3a69684465130ee350b45f6d2460451",
+            "locator": {
+              "end": 15,
+              "kind": "line_range",
+              "start": 8
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "id": "RLZ-CG94JY"
+        },
+        {
+          "after": {
+            "blob": "4f27ddde1f8b4c53a5a52cce476972ed27197bb6",
+            "content": "sha256:07ad8dd7b7321f81fc37f3cf1eb559a6d3ebb5f7e63c8d960f83cc02da3b216a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "before": {
+            "blob": "e86960ed019133fb2c05cc281c991f1003d8aa3e",
+            "content": "sha256:17b4cd9d71cfd888e08759dcf1d6bc2729e6c79b2ec6b3cee429bdb369ac26c5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "id": "RLZ-EQZH1P"
+        },
+        {
+          "after": {
+            "blob": "0f98c6cf57b9dfbe539d80eaa9a8a3ff4b92d9d5",
+            "content": "sha256:7eeb6d6038c807e2dd5a72a5d9512a4ebc78ed2e95b45e21aba044daf8efc5d5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/operations/orientation.md"
+          },
+          "before": {
+            "blob": "07f37b69df9aa36c430b3833cc6a8e6e09ec986f",
+            "content": "sha256:8db591e5b0556d517f97c7afcb38e2c41fffe77fa6eac78cacbbcf8a596eb2e5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/operations/orientation.md"
+          },
+          "id": "RLZ-K6HJZY"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-D2FQ6Y",
+      "items": [
+        "sha256:0e7446ce889fe419b6b41feb78bfb0f899779e322ad5176a1c9ff5ff0fb4a978",
+        "sha256:7feaa4ad30d7b3209804dc53fe66d019525338ddfbb20e486fabfac5119114f9"
+      ],
+      "reason": "The runtime and source skill copies moved with this leaf's wording; the rule that canonical skills are authored in skills/ and propagated unchanged stands.",
+      "revision": 3,
+      "subject": "INV-NNQR91"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-D48KEB",
+      "items": [
+        "sha256:ad33ad3756dd521d296fd87d43b6d58176b529cf8bc0f51c5b4a9c481e3f8177"
+      ],
+      "reason": "Line references follow the candidate.",
+      "sources": [
+        {
+          "blob": "20b3cfddf57d84f521ce170d38bc5dc707e3c628",
+          "path": "mcp/src/agents_remember/observer/reducer_impl/_attention_native.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/observer/reducer_impl/_attention_native.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-D8Z246",
+      "items": [
+        "sha256:0423ae3f1af42b260e3b8304443ff742e6d0da88443a06cd9889d35fb26355f0"
+      ],
+      "reason": "The server overview now describes an agent wait as waiting.",
+      "sources": [
+        {
+          "blob": "2f2a92867769cf80fb7cb2eadde35f00612ed7b7",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+        },
+        {
+          "blob": "f70363567f07a71c94b751d9c61b9064ae21ddf3",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/core/authority.md"
+        },
+        {
+          "blob": "6aa395a509ca9625c7a44148d4e58e4758bec174",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/core/digest-map.json"
+        },
+        {
+          "blob": "e13ab1a00da0af0d02209d057603659224b5c31b",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/core/every-role.md"
+        },
+        {
+          "blob": "0f98c6cf57b9dfbe539d80eaa9a8a3ff4b92d9d5",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/operations/orientation.md"
+        },
+        {
+          "blob": "504f5f13a38fbe520a872af80afba74b88cc782c",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/reference/coordination/shared/seat-recovery.md"
+        },
+        {
+          "blob": "4f27ddde1f8b4c53a5a52cce476972ed27197bb6",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/manager.md"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "considered": [
+        "FAM-K65H24",
+        "FAM-N36SWD"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-DGAE2B",
+      "items": [],
+      "reason": "The ceiling raise is a budget decision about the wait line's growth, not a joint guarantee of a family.",
+      "revision": 1,
+      "subject": "membership:INV-8C1DX2"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-E002EB",
+      "items": [
+        "sha256:1f133ffbc523ff74da8ed37cc53573c7ccaffed883f27614a381a7e243c22da3"
+      ],
+      "reason": "Orientation carries the developer form; the child form is message-handover's.",
+      "sources": [
+        {
+          "blob": "0f98c6cf57b9dfbe539d80eaa9a8a3ff4b92d9d5",
+          "path": "skills/l-01-agent-lifecycles/operations/orientation.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/operations/orientation.md"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-E7Q9YC",
+      "items": [
+        "sha256:e3e9ae47d96627e712676b7438da086933b39ea5c99b9b5994add73fef2a4a94"
+      ],
+      "reason": "The stall watch reads the pending check, not the waiting definition.",
+      "sources": [
+        {
+          "blob": "855ea80197542fe3ab00755dd674d8ceba55afcb",
+          "path": "mcp/tests/test_attention_native_wait_clock.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_attention_native_wait_clock.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-FV6784",
+      "items": [
+        "sha256:ed96a92b50163cd3e1f58a7054a758e0ad3192611443641977f1638e1b74bd0d"
+      ],
+      "reason": "The open declaration now carries awaited agents and their rows.",
+      "sources": [
+        {
+          "blob": "4eb23d93b0afaf4bcab8e6197e5742942a2581a1",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/declared_wait_state.ts"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/declared_wait_state.ts"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-GGVZ94",
+      "items": [
+        "sha256:dadd8b5e92f41063310b671882d204a2e3001b6201f1f689998a1d09565190ba"
+      ],
+      "reason": "The changed declaration state and rows carry the rules recorded in INV-CAAWDR and INV-TJBYKK; the hunk adds no independent rule.",
+      "subject": "hunk:sha256:dadd8b5e92f41063310b671882d204a2e3001b6201f1f689998a1d09565190ba"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-MGGEBY",
+          "revision": 2
+        },
+        {
+          "id": "INV-VDWN33",
+          "revision": 5
+        },
+        {
+          "id": "INV-WQ8YGE",
+          "revision": 2
+        },
+        {
+          "id": "INV-X0KED3",
+          "revision": 3
+        },
+        {
+          "id": "INV-XZYGEB",
+          "revision": 3
+        },
+        {
+          "id": "INV-YK0D2W",
+          "revision": 1
+        },
+        {
+          "id": "INV-Z0BXKJ",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-GJN4GZ",
+      "items": [
+        "sha256:741f134f56043bf1ed1f8208111e3b239d9c724e9d2bcdbed968a908f5860fb9"
+      ],
+      "reason": "The leaf changed member code and wording but not this family's joint guarantee; every member was examined at its current revision.",
+      "revision": 5,
+      "subject": "FAM-14NZRC"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4f27ddde1f8b4c53a5a52cce476972ed27197bb6",
+            "content": "sha256:994636a346d8f540944ed78d77711de132d2677632817056b6aaa904d3e151f3",
+            "locator": {
+              "end": 40,
+              "kind": "line_range",
+              "start": 16
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "before": {
+            "blob": "e86960ed019133fb2c05cc281c991f1003d8aa3e",
+            "content": "sha256:5f790c9c2eaeb75c50f22cd6508bc346a7feb41b38d044bde55c89e167246d42",
+            "locator": {
+              "end": 40,
+              "kind": "line_range",
+              "start": 16
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "id": "RLZ-WDW9QT"
+        },
+        {
+          "after": {
+            "blob": "798bfdaadc283804274f3fc17721fca4e2dd9dd6",
+            "content": "sha256:6a1717cde14a711983cfd7f48ba386857c1ecdde9b76eafbf2cef28678e57871",
+            "locator": {
+              "end": 483,
+              "kind": "line_range",
+              "start": 164
+            },
+            "path": "mcp/tests/test_review_limit_wording.py"
+          },
+          "before": {
+            "blob": "88ea72f056486f38b9e3b7506463885827821cdf",
+            "content": "sha256:3c8841ae81bc37efe504beb588fc4667c4630a4d256b26fb4e531875e55635de",
+            "locator": {
+              "end": 483,
+              "kind": "line_range",
+              "start": 164
+            },
+            "path": "mcp/tests/test_review_limit_wording.py"
+          },
+          "id": "RLZ-X1RT42"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-GMYTY4",
+      "items": [
+        "sha256:af3e0d84c8d2ca0cb2703cdde38ebe32b587cc95c5514c075f92968eb1fa4351"
+      ],
+      "reason": "The change moved this invariant's anchors only; its meaning stands as recorded.",
+      "revision": 3,
+      "subject": "INV-CV3MW4"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-GTB9R8",
+      "items": [
+        "sha256:fd69b20e4870de12d6a73459e31a703dd5b41f1b63b6f125aad3d7180e17fe58"
+      ],
+      "reason": "Reviewed the fixture helper; its claims still hold and its bytes are unchanged.",
+      "sources": [
+        {
+          "blob": "ac32698686ba85c96072e4a27cadbe2c55c4e1ae",
+          "path": "mcp/test_support/agents_remember_test_support/testing/capsule_audience_fixtures.py"
+        }
+      ],
+      "subject": "onboarding:mcp/test_support/agents_remember_test_support/testing/capsule_audience_fixtures.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-HBRAHK",
+      "items": [
+        "sha256:da22ec54b0b7484d5c013c13e99936f52be07f1306f50609585171efb848bbd7"
+      ],
+      "reason": "The changed row kinds and published wait shape carry the rules recorded in INV-CAAWDR and INV-TJBYKK; the hunk adds no independent rule.",
+      "subject": "hunk:sha256:da22ec54b0b7484d5c013c13e99936f52be07f1306f50609585171efb848bbd7"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-HNFE3Q",
+      "items": [
+        "sha256:1c81ca526648a6ec12332497be90b69490be2551a7ab464f39dd0936ab26b72c"
+      ],
+      "reason": "The changed word table and line clause present the declared-wait facts recorded in INV-3WWG5K; the hunk carries no rule of its own.",
+      "subject": "hunk:sha256:1c81ca526648a6ec12332497be90b69490be2551a7ab464f39dd0936ab26b72c"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R76",
+          "packet": "requirements/BUG-R76-v1-a-declared-wait-is-checked-at-most-three-times-and-a-seat-can-wait-on-an-agent.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+            "content": "sha256:1b52b840a85df685f707ba46be1ec30e1348ffa3f4e6d39669cf689587f81bc5",
+            "locator": {
+              "end": 145,
+              "kind": "line_range",
+              "start": 119
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/agent_wait.test.ts"
+          },
+          "before": "absent",
+          "id": "PRF-VFRYJK"
+        },
+        {
+          "after": {
+            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+            "content": "sha256:a9f3ae70f9647c63f5d0dea067ad5429524711b13be5776c810d0c598c2d5228",
+            "locator": {
+              "kind": "symbol",
+              "name": "scheduleWaitCheck"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "before": {
+            "blob": "c2c9b4346f852ba071706f09c32a57bc41fb72e8",
+            "content": "sha256:16605a1322a83536cfbf7c0c90021be4e3a58d8708985413faaa38f28e12d1a6",
+            "locator": {
+              "kind": "symbol",
+              "name": "scheduleWaitCheck"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "id": "RLZ-C1VRTM"
+        },
+        {
+          "after": {
+            "blob": "68edd2d8776b5da8f7d2e8d31e8624aa9b305145",
+            "content": "sha256:29c6057e2d7330a2d439ce79fcdd9cdf42245722ab2b378406a232046f00f423",
+            "locator": {
+              "kind": "symbol",
+              "name": "DECLARED_WAIT_CHECK_LIMIT"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/agent_wait.ts"
+          },
+          "before": "absent",
+          "id": "RLZ-DFZEV2"
+        },
+        {
+          "after": {
+            "blob": "4991b7ad2171c545cd836dec0f200c9fe3abf620",
+            "content": "sha256:a63ba81138002cb80c46794801a2cd3cd6d4152f72fae20e5e56ed19aa235ee6",
+            "locator": {
+              "kind": "symbol",
+              "name": "countWaitCheck"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/declared_end.ts"
+          },
+          "before": "absent",
+          "id": "RLZ-RMCPYV"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-HQ8K39",
+      "items": [
+        "sha256:c6281847b8255de4ad73e6a09b7ff2bf801e88ab0f21b82b9a2cf22de495952d"
+      ],
+      "reason": "The requirement BUG-R76@v1 revises this invariant for the declared-wait cap and the wait on another agent. Evidence (curator-cap-helpers): curator pass of leaf 76 on the candidate tree; server/agent_wait.test.ts",
+      "revision": 4,
+      "subject": "INV-G841F9"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-JBDENH",
+      "items": [
+        "sha256:690a457bb332f639ecd9170494e04b8b0d39acc0f66a83e5798a1aea024c4a47"
+      ],
+      "reason": "The skill overview now names the agent wait and the cap.",
+      "sources": [
+        {
+          "blob": "2f2a92867769cf80fb7cb2eadde35f00612ed7b7",
+          "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+        },
+        {
+          "blob": "f70363567f07a71c94b751d9c61b9064ae21ddf3",
+          "path": "skills/l-01-agent-lifecycles/core/authority.md"
+        },
+        {
+          "blob": "6aa395a509ca9625c7a44148d4e58e4758bec174",
+          "path": "skills/l-01-agent-lifecycles/core/digest-map.json"
+        },
+        {
+          "blob": "e13ab1a00da0af0d02209d057603659224b5c31b",
+          "path": "skills/l-01-agent-lifecycles/core/every-role.md"
+        },
+        {
+          "blob": "0f98c6cf57b9dfbe539d80eaa9a8a3ff4b92d9d5",
+          "path": "skills/l-01-agent-lifecycles/operations/orientation.md"
+        },
+        {
+          "blob": "504f5f13a38fbe520a872af80afba74b88cc782c",
+          "path": "skills/l-01-agent-lifecycles/reference/coordination/shared/seat-recovery.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-JH00F0",
+      "items": [
+        "sha256:834c6918a63a60e3c78a65199d8b81a085de4115d9a7f2de52d6ab8da6841604"
+      ],
+      "reason": "The changed declaration state and rows carry the rules recorded in INV-CAAWDR and INV-TJBYKK; the hunk adds no independent rule.",
+      "subject": "hunk:sha256:834c6918a63a60e3c78a65199d8b81a085de4115d9a7f2de52d6ab8da6841604"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "e13ab1a00da0af0d02209d057603659224b5c31b",
+            "content": "sha256:3d50abf896d33c9b23a855fdc5e41d7db598bb06fc848cbd8698ae2568bb2ac6",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/every-role.md"
+          },
+          "before": {
+            "blob": "f5b3f64633a651c44081098ef5bb89203e068538",
+            "content": "sha256:fda58cd22dac9080d0ff8dcb93b49a20985c84c54c780be64d5a1045790dfabd",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/every-role.md"
+          },
+          "id": "RLZ-RXRS9D"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-JM487D",
+      "items": [
+        "sha256:c9ba2942e9972a3e118bb98c5a45b769fa7048777ef720b71c054002cfeb2225"
+      ],
+      "reason": "The change moved this invariant's anchors only; its meaning stands as recorded.",
+      "revision": 1,
+      "subject": "INV-GWA6VR"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-JN3NZH",
+      "items": [
+        "sha256:8cda3cd4088c211294e28ff8a4eaa3acde8851df65a6acc848738302e20dcd09"
+      ],
+      "reason": "Recovery counts the agent wait too.",
+      "sources": [
+        {
+          "blob": "504f5f13a38fbe520a872af80afba74b88cc782c",
+          "path": "skills/l-01-agent-lifecycles/reference/coordination/shared/seat-recovery.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/reference/coordination/shared/seat-recovery.md"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-0V8R02",
+          "revision": 1
+        },
+        {
+          "id": "INV-HJ5A68",
+          "revision": 1
+        },
+        {
+          "id": "INV-Q2HENX",
+          "revision": 2
+        },
+        {
+          "id": "INV-W6HBYY",
+          "revision": 3
+        }
+      ],
+      "id": "ROW-JTFNHJ",
+      "items": [
+        "sha256:5e3b29a070a14504958d50005d1ef3d4714fcda795949b79764a4beb215aaa93"
+      ],
+      "reason": "The leaf changed member code and wording but not this family's joint guarantee; every member was examined at its current revision.",
+      "revision": 1,
+      "subject": "FAM-8DPMB4"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-K1MMMJ",
+      "items": [
+        "sha256:7921ba718beee40f9529efa7eeca12c102e7305cac32f8b5ce38a0852a08a6e9"
+      ],
+      "reason": "The changed declaration state and rows carry the rules recorded in INV-CAAWDR and INV-TJBYKK; the hunk adds no independent rule.",
+      "subject": "hunk:sha256:7921ba718beee40f9529efa7eeca12c102e7305cac32f8b5ce38a0852a08a6e9"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7FMDAS",
+          "revision": 2
+        },
+        {
+          "id": "INV-82ZTHK",
+          "revision": 3
+        },
+        {
+          "id": "INV-8AMSGV",
+          "revision": 7
+        },
+        {
+          "id": "INV-9S49CW",
+          "revision": 3
+        },
+        {
+          "id": "INV-HGSFJ8",
+          "revision": 5
+        }
+      ],
+      "id": "ROW-K683A2",
+      "items": [
+        "sha256:000a4e18a5de4c639f3274a3d1076eee420a3114a92e7ff4c3f739ac2ccf17c1"
+      ],
+      "reason": "The leaf changed member code and wording but not this family's joint guarantee; every member was examined at its current revision.",
+      "revision": 3,
+      "subject": "FAM-7AEA19"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "6aa395a509ca9625c7a44148d4e58e4758bec174",
+            "content": "sha256:cce537fd27d5cdff264aef15fba4c8e000bcf40ca870c9373bc581dd2e176bd9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/digest-map.json"
+          },
+          "before": {
+            "blob": "d622ef8d96852b1a68ec03bd42f0d1a31da91736",
+            "content": "sha256:091cf0d309781e4a0254e9b575ce127c32047867ab4e7ebee1b904c553bea7a7",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/digest-map.json"
+          },
+          "id": "RLZ-0E8J78"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-KAYJQF",
+      "items": [
+        "sha256:a0d1e8e6db0e4b8e4232e8a531525ee4227dcd2ef138edb20c21053675af393f"
+      ],
+      "reason": "The change moved this invariant's anchors only; its meaning stands as recorded.",
+      "revision": 1,
+      "subject": "INV-HN54VG"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-KDD28K",
+      "items": [
+        "sha256:c138cbbe571e84e386135d4295271e2672ebd2e788f66cfa7a6b4deadc40bc4c"
+      ],
+      "reason": "The changed row kinds and published wait shape carry the rules recorded in INV-CAAWDR and INV-TJBYKK; the hunk adds no independent rule.",
+      "subject": "hunk:sha256:c138cbbe571e84e386135d4295271e2672ebd2e788f66cfa7a6b4deadc40bc4c"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "f70363567f07a71c94b751d9c61b9064ae21ddf3",
+            "content": "sha256:44719ab8474ff5f1b76932fc24379bfb687c7d28ea80ea262880d88c7f79bff9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/authority.md"
+          },
+          "before": {
+            "blob": "f6902925631dc9f3ccc6fcc52d20c7b019f8831e",
+            "content": "sha256:22fe207bffb1bc3392cbf264c8efbe6f9d5bffd99a651d7bbfcb3f431d7665bf",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/authority.md"
+          },
+          "id": "RLZ-BNWWSD"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-KH7D2J",
+      "items": [
+        "sha256:3f9610cdafbcb89e30b9c225be0f95f255e6630a5a8054e9b221f565c3369ffe"
+      ],
+      "reason": "The change moved this invariant's anchors only; its meaning stands as recorded.",
+      "revision": 3,
+      "subject": "INV-CQCPAD"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-MCXF70",
+      "items": [
+        "sha256:696aeca3a85d60db45ffe12fa7022096922cd38bd77889a591754bc22f61e2c6"
+      ],
+      "reason": "The projection overview now states the agent wait and the check split.",
+      "sources": [
+        {
+          "blob": "6d1d52290f1879479dda5470446e21c0e6b59809",
+          "path": "mcp/src/agents_remember/serving/projections/native_attention.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/serving/projections/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "294cebd2400db3b904f1717094a2b9ba6dcab8d5",
+            "content": "sha256:c67979f33cbc56e20bbe74ba5078641affa878a386babc9fddc4cf0cb8adfd3b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/types/projection.ts"
+          },
+          "before": {
+            "blob": "d9c674677c35b4cf4e4870f25a25a6d9b0c7c68f",
+            "content": "sha256:5bade37b6a03c9422ee866e1ffc05fea98eb2fa35d440b4502986131a0ff1160",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/types/projection.ts"
+          },
+          "id": "RLZ-P2X7X4"
+        },
+        {
+          "after": {
+            "blob": "d4437ba29a0a337e6478b0fb2b04e3260009cc01",
+            "content": "sha256:2344ae99effe2ede176e0afa3df06358731a398f97175609683397a591796280",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/types/projection.schema.json"
+          },
+          "before": {
+            "blob": "e469fa1d06fdd5a87be383a5aa21a5333f640268",
+            "content": "sha256:04315e070f4b9ec8ac645456dc029c51b88c9e9da1c99f753029a82cdd43fc91",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/types/projection.schema.json"
+          },
+          "id": "RLZ-T8YPHW"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-MJ87HR",
+      "items": [
+        "sha256:4cfd650e014c1c07c60bfe65ba36897986c6189eeabb55746e918870ba82ca6a"
+      ],
+      "reason": "The change moved this invariant's anchors only; its meaning stands as recorded.",
+      "revision": 2,
+      "subject": "INV-EQGQ9G"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-MPEZW9",
+      "items": [
+        "sha256:c5bbef5a15ec58401ad85533a0d2841ba9525293c16bf12900fefa3f3be14136"
+      ],
+      "reason": "Reviewed the tests overview; the change reached no claim it makes.",
+      "sources": [
+        {
+          "blob": "5eb69ec85585b3e6949cc0e2e714116cbe967058",
+          "path": "mcp/tests/test_attention_native_kinds.py"
+        },
+        {
+          "blob": "855ea80197542fe3ab00755dd674d8ceba55afcb",
+          "path": "mcp/tests/test_attention_native_wait_clock.py"
+        },
+        {
+          "blob": "fd8e450158203786f102fa9597059ceb94f5f723",
+          "path": "mcp/tests/test_curator_delivery_contracts.py"
+        },
+        {
+          "blob": "524eace03ba98d2274503d0209a633a0d57da580",
+          "path": "mcp/tests/test_developer_question_wording.py"
+        },
+        {
+          "blob": "338606ef697a84ea5e6c23b29f9136498f3301b4",
+          "path": "mcp/tests/test_l84_unique_detail_pointers_actions.py"
+        },
+        {
+          "blob": "f8b12db3f13791de092e3e5b6bddc7eb213fd579",
+          "path": "mcp/tests/test_l84_unique_detail_pointers_rules.py"
+        },
+        {
+          "blob": "798bfdaadc283804274f3fc17721fca4e2dd9dd6",
+          "path": "mcp/tests/test_review_limit_wording.py"
+        },
+        {
+          "blob": "f554e998ed7c0ef8b9dccf0b8c220f1463fee8bd",
+          "path": "mcp/tests/test_role_instruction_wording.py"
+        },
+        {
+          "blob": "794bfaec98b777df5517090ed703717682d02e20",
+          "path": "mcp/tests/test_task_entries.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-MQHH4H",
+      "items": [
+        "sha256:94f320bd77506cbcc314e315167237de1af72f9167b0f745e3a2655d468376d8"
+      ],
+      "reason": "The hover names each awaited agent and its detail.",
+      "sources": [
+        {
+          "blob": "6f7ce2d9e29b03bb657052228791eb234004e6be",
+          "path": "dashboard/src/panels/detail-panel/waitWords.ts"
+        },
+        {
+          "blob": "e3fbdb5a7f4c783e4b3e0e573b3203f45866043b",
+          "path": "dashboard/src/panels/lifecycle-list/waiting.test.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-MVFVNJ",
+      "items": [
+        "sha256:080a3950ea98daa4d9c201e32e55d7cb38a6d9dfb957358c81789b28d370ec11",
+        "sha256:e6c36660452e86d82395ca1900146124ef65b10a340ba418f384cbe16ce83177"
+      ],
+      "reason": "New card for the capping end.",
+      "sources": [
+        {
+          "blob": "4991b7ad2171c545cd836dec0f200c9fe3abf620",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/declared_end.ts"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/declared_end.ts"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-N6XA63",
+      "items": [
+        "sha256:758424a7ca0e14d03febf6d701b0d22fa7e0ebbcf2efda35cc3c805294680560"
+      ],
+      "reason": "The changed row kinds and published wait shape carry the rules recorded in INV-CAAWDR and INV-TJBYKK; the hunk adds no independent rule.",
+      "subject": "hunk:sha256:758424a7ca0e14d03febf6d701b0d22fa7e0ebbcf2efda35cc3c805294680560"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-63Z0MN",
+          "revision": 4
+        },
+        {
+          "id": "INV-NNQR91",
+          "revision": 3
+        }
+      ],
+      "id": "ROW-N7E13T",
+      "items": [
+        "sha256:b4dfa7ecf96d730f9a2f2aa0cb139e4e33f371034d0dc889e118b27ffb8f54e9"
+      ],
+      "reason": "The leaf changed member code and wording but not this family's joint guarantee; every member was examined at its current revision.",
+      "revision": 8,
+      "subject": "FAM-GDXSJG"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-NAERZ2",
+      "items": [
+        "sha256:87d97284f7f7c452458fdb4d5bceb0dc428259767a5c4f702427c4dd82a6d63d"
+      ],
+      "reason": "The dashboard's waiting rule now includes an agent wait with no check.",
+      "sources": [
+        {
+          "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-NG8TGN",
+      "items": [
+        "sha256:70d9d2e2541ee267a6dd0595bcf06794d9dca7b5834c75f8d2d8ef4c817b9a04"
+      ],
+      "reason": "The published wait shape now carries awaits and the agent name.",
+      "sources": [
+        {
+          "blob": "3a1b6d46dd7b24932261c9e3853e780acadb1f42",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/background_wait.ts"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/background_wait.ts"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "f554e998ed7c0ef8b9dccf0b8c220f1463fee8bd",
+            "content": "sha256:1551d6e0a160bd8af7128f6963a43d47972e13dbbac5f3bdc35fe1567b59aa4e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test_role_instruction_wording.py"
+          },
+          "before": {
+            "blob": "3c386e4df180676a26a51c5a92a66fe9cf33bb9c",
+            "content": "sha256:8463a17a633962d70a94e7bd6b93c5f0ed1e59a3bec5e9b78d1c00396ad4319c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test_role_instruction_wording.py"
+          },
+          "id": "RLZ-B44GTW"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-NNAGXY",
+      "items": [
+        "sha256:58004de2e5da591c326bd758159da564e42155a253d0be6f6b54c5c09807e1a2"
+      ],
+      "reason": "The change moved this invariant's anchors only; its meaning stands as recorded.",
+      "revision": 1,
+      "subject": "INV-AZTTPZ"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-NQAEQG",
+      "items": [
+        "sha256:f2f2ca0923f1291eb81684499dd5b75cb4a4dbfb5cf1e67302b757fb6e8cb471"
+      ],
+      "reason": "The declared wait admits an agent wait and its awaited agents.",
+      "sources": [
+        {
+          "blob": "1ce2f918ced37f5668e38553db28fdaae97cbdf0",
+          "path": "mcp/src/agents_remember/observer/host_activity.py"
+        },
+        {
+          "blob": "20b3cfddf57d84f521ce170d38bc5dc707e3c628",
+          "path": "mcp/src/agents_remember/observer/reducer_impl/_attention_native.py"
+        },
+        {
+          "blob": "404cb39598712d9d598318bb486bad17c7f604a4",
+          "path": "mcp/src/agents_remember/observer/task_entries.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/observer/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "6d1d52290f1879479dda5470446e21c0e6b59809",
+            "content": "sha256:dfe8d4afd320c4f1f663c7ef2af202b73392c48f534133146b6138b592c54fe8",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/serving/projections/native_attention.py"
+          },
+          "before": {
+            "blob": "98bb5f4342165b781768db38a0f09dcd615767b5",
+            "content": "sha256:21901a1a1b2121a57f169983e69ce7e330f7310fb5831ccf01e6ed7af0eaf7d6",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/serving/projections/native_attention.py"
+          },
+          "id": "RLZ-RYN9PC"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-PA70NB",
+      "items": [
+        "sha256:399b13ddfbcd2adeb78cce12ac95b72f612ec3aa31eea39adf58df0d30e18156"
+      ],
+      "reason": "The change moved this invariant's anchors only; its meaning stands as recorded.",
+      "revision": 1,
+      "subject": "INV-KZE8P3"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-QAX8ND",
+      "items": [
+        "sha256:09e34f7718b8fe1a0f31d797495d7b58cacb7028ddd167f3901bb2025b235359",
+        "sha256:2c68209f943b55f433ceac5cf8586498102cf72c142067e04938e38ddf56fd08"
+      ],
+      "reason": "Reviewed the L84 rules test card; the change reached no claim it makes.",
+      "sources": [
+        {
+          "blob": "f8b12db3f13791de092e3e5b6bddc7eb213fd579",
+          "path": "mcp/tests/test_l84_unique_detail_pointers_rules.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_l84_unique_detail_pointers_rules.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "f70363567f07a71c94b751d9c61b9064ae21ddf3",
+            "content": "sha256:44719ab8474ff5f1b76932fc24379bfb687c7d28ea80ea262880d88c7f79bff9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/authority.md"
+          },
+          "before": {
+            "blob": "f6902925631dc9f3ccc6fcc52d20c7b019f8831e",
+            "content": "sha256:22fe207bffb1bc3392cbf264c8efbe6f9d5bffd99a651d7bbfcb3f431d7665bf",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/authority.md"
+          },
+          "id": "RLZ-VCT9ZR"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-R82Q9M",
+      "items": [
+        "sha256:c40717a9914bb7cb48f3e0ff53f21a5536955f23607f3edec581aa9e8b5bc099"
+      ],
+      "reason": "The change moved this invariant's anchors only; its meaning stands as recorded.",
+      "revision": 5,
+      "subject": "INV-HGSFJ8"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "f70363567f07a71c94b751d9c61b9064ae21ddf3",
+            "content": "sha256:2f13de11dfa2e449b516431562c0a446b5b9871d0bebca79d6dec999cbf43b7b",
+            "locator": {
+              "end": 106,
+              "kind": "line_range",
+              "start": 106
+            },
+            "path": "skills/l-01-agent-lifecycles/core/authority.md"
+          },
+          "before": {
+            "blob": "f6902925631dc9f3ccc6fcc52d20c7b019f8831e",
+            "content": "sha256:0b5793a5eed7f39d50472afc02642112829537759300ebe9e0997e4415bf22ba",
+            "locator": {
+              "end": 106,
+              "kind": "line_range",
+              "start": 106
+            },
+            "path": "skills/l-01-agent-lifecycles/core/authority.md"
+          },
+          "id": "RLZ-WH7GSH"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-R9VJCB",
+      "items": [
+        "sha256:0603f66fc17df14430eb6c9e2fcd2951ec4e0c112df5c2e8dfc7f8dae1ae77ac"
+      ],
+      "reason": "The change moved this invariant's anchors only; its meaning stands as recorded.",
+      "revision": 1,
+      "subject": "INV-0V8R02"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-RR3W50",
+      "items": [
+        "sha256:78855125de7f16d3c3d53f24b6e280d3dda483d41c00e5e87203bd9267c1eff6"
+      ],
+      "reason": "The changed row kinds and published wait shape carry the rules recorded in INV-CAAWDR and INV-TJBYKK; the hunk adds no independent rule.",
+      "subject": "hunk:sha256:78855125de7f16d3c3d53f24b6e280d3dda483d41c00e5e87203bd9267c1eff6"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R76",
+          "packet": "requirements/BUG-R76-v1-a-declared-wait-is-checked-at-most-three-times-and-a-seat-can-wait-on-an-agent.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "f554e998ed7c0ef8b9dccf0b8c220f1463fee8bd",
+            "content": "sha256:12f6c5ff5efb783607b4b820216c008b0da6cfb1cf37dee28ee5fce7b59229a9",
+            "locator": {
+              "kind": "symbol",
+              "name": "InstructionFileWordingTests"
+            },
+            "path": "mcp/tests/test_role_instruction_wording.py"
+          },
+          "before": "absent",
+          "id": "PRF-0MNX0X"
+        },
+        {
+          "after": {
+            "blob": "524eace03ba98d2274503d0209a633a0d57da580",
+            "content": "sha256:fbb7efbec02969c9740f33661be6bc0c223a1cb67b04372887505aabb6a45cab",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_manager_records_an_already_sent_developer_question_wait_locally"
+            },
+            "path": "mcp/tests/test_developer_question_wording.py"
+          },
+          "before": "absent",
+          "id": "PRF-BT4MYC"
+        },
+        {
+          "after": {
+            "blob": "504f5f13a38fbe520a872af80afba74b88cc782c",
+            "content": "sha256:d40ebc4027638a8000fbaa2abcd605ce9795add018fdeafdc44cb53afcc82f83",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 7
+            },
+            "path": "skills/l-01-agent-lifecycles/reference/coordination/shared/seat-recovery.md"
+          },
+          "before": {
+            "blob": "f86213cc1d6c8e3788c2da261ad9cda25b0700f7",
+            "content": "sha256:b9fbad012bff36f1d17ca9859b4e9eb4716e1d476dd7966e424448b3557ba15d",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 7
+            },
+            "path": "skills/l-01-agent-lifecycles/reference/coordination/shared/seat-recovery.md"
+          },
+          "id": "RLZ-23HXB7"
+        },
+        {
+          "after": {
+            "blob": "504f5f13a38fbe520a872af80afba74b88cc782c",
+            "content": "sha256:4569d354f1ac7de419a71cab35f6b0e22618ef429cba3b2b33ad3c3e69346361",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/reference/coordination/shared/seat-recovery.md"
+          },
+          "before": "absent",
+          "id": "RLZ-3K3FME"
+        },
+        {
+          "after": {
+            "blob": "f70363567f07a71c94b751d9c61b9064ae21ddf3",
+            "content": "sha256:44719ab8474ff5f1b76932fc24379bfb687c7d28ea80ea262880d88c7f79bff9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/authority.md"
+          },
+          "before": "absent",
+          "id": "RLZ-C9263Y"
+        },
+        {
+          "after": {
+            "blob": "e13ab1a00da0af0d02209d057603659224b5c31b",
+            "content": "sha256:d544b6421411bf3d97cfd6f4858c0a3712c841051f1ecd3f2e184a0b4152a9bd",
+            "locator": {
+              "end": 15,
+              "kind": "line_range",
+              "start": 15
+            },
+            "path": "skills/l-01-agent-lifecycles/core/every-role.md"
+          },
+          "before": {
+            "blob": "f5b3f64633a651c44081098ef5bb89203e068538",
+            "content": "sha256:e3bd9cbd6d06b7c24baa2e253992c4153180725109a5b5ef4af0225f9985a03b",
+            "locator": {
+              "end": 15,
+              "kind": "line_range",
+              "start": 15
+            },
+            "path": "skills/l-01-agent-lifecycles/core/every-role.md"
+          },
+          "id": "RLZ-ECXHS8"
+        },
+        {
+          "after": {
+            "blob": "f70363567f07a71c94b751d9c61b9064ae21ddf3",
+            "content": "sha256:44719ab8474ff5f1b76932fc24379bfb687c7d28ea80ea262880d88c7f79bff9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/authority.md"
+          },
+          "before": "absent",
+          "id": "RLZ-FJNP52"
+        },
+        {
+          "after": {
+            "blob": "0f98c6cf57b9dfbe539d80eaa9a8a3ff4b92d9d5",
+            "content": "sha256:7eeb6d6038c807e2dd5a72a5d9512a4ebc78ed2e95b45e21aba044daf8efc5d5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/orientation.md"
+          },
+          "before": "absent",
+          "id": "RLZ-GJMF1N"
+        },
+        {
+          "after": {
+            "blob": "0f98c6cf57b9dfbe539d80eaa9a8a3ff4b92d9d5",
+            "content": "sha256:7eeb6d6038c807e2dd5a72a5d9512a4ebc78ed2e95b45e21aba044daf8efc5d5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/orientation.md"
+          },
+          "before": "absent",
+          "id": "RLZ-JKVRAT"
+        },
+        {
+          "after": {
+            "blob": "4f27ddde1f8b4c53a5a52cce476972ed27197bb6",
+            "content": "sha256:07ad8dd7b7321f81fc37f3cf1eb559a6d3ebb5f7e63c8d960f83cc02da3b216a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "before": "absent",
+          "id": "RLZ-MNQ404"
+        },
+        {
+          "after": {
+            "blob": "4f27ddde1f8b4c53a5a52cce476972ed27197bb6",
+            "content": "sha256:07ad8dd7b7321f81fc37f3cf1eb559a6d3ebb5f7e63c8d960f83cc02da3b216a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "before": "absent",
+          "id": "RLZ-P956HN"
+        },
+        {
+          "after": {
+            "blob": "f70363567f07a71c94b751d9c61b9064ae21ddf3",
+            "content": "sha256:2f13de11dfa2e449b516431562c0a446b5b9871d0bebca79d6dec999cbf43b7b",
+            "locator": {
+              "end": 106,
+              "kind": "line_range",
+              "start": 106
+            },
+            "path": "skills/l-01-agent-lifecycles/core/authority.md"
+          },
+          "before": {
+            "blob": "f6902925631dc9f3ccc6fcc52d20c7b019f8831e",
+            "content": "sha256:0b5793a5eed7f39d50472afc02642112829537759300ebe9e0997e4415bf22ba",
+            "locator": {
+              "end": 106,
+              "kind": "line_range",
+              "start": 106
+            },
+            "path": "skills/l-01-agent-lifecycles/core/authority.md"
+          },
+          "id": "RLZ-PGN9GF"
+        },
+        {
+          "after": {
+            "blob": "e13ab1a00da0af0d02209d057603659224b5c31b",
+            "content": "sha256:3d50abf896d33c9b23a855fdc5e41d7db598bb06fc848cbd8698ae2568bb2ac6",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/every-role.md"
+          },
+          "before": "absent",
+          "id": "RLZ-PNRRGP"
+        },
+        {
+          "after": {
+            "blob": "e13ab1a00da0af0d02209d057603659224b5c31b",
+            "content": "sha256:3d50abf896d33c9b23a855fdc5e41d7db598bb06fc848cbd8698ae2568bb2ac6",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/every-role.md"
+          },
+          "before": "absent",
+          "id": "RLZ-RHGH22"
+        },
+        {
+          "after": {
+            "blob": "504f5f13a38fbe520a872af80afba74b88cc782c",
+            "content": "sha256:4569d354f1ac7de419a71cab35f6b0e22618ef429cba3b2b33ad3c3e69346361",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/reference/coordination/shared/seat-recovery.md"
+          },
+          "before": "absent",
+          "id": "RLZ-X8F9BY"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-S3FDZQ",
+      "items": [
+        "sha256:66aa9dc4c873ac983cdd1a0c67a12393bbf49088f57f4845a77628e334b71587"
+      ],
+      "reason": "Re-names the row after the seat-recovery rationale and anchor were corrected for the agent wait.",
+      "revision": 3,
+      "subject": "INV-K48GZ2"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-S4NGQF",
+      "items": [
+        "sha256:86e0dbc67f5e47e0ddb4f6a67e221242f102b8f8a5932d289fe4cf1db170a1ee"
+      ],
+      "reason": "The case order and the uncovered list match the suite.",
+      "sources": [
+        {
+          "blob": "e3fbdb5a7f4c783e4b3e0e573b3203f45866043b",
+          "path": "dashboard/src/panels/lifecycle-list/waiting.test.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/lifecycle-list/waiting.test.tsx"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-SZ54Q6",
+      "items": [
+        "sha256:89d38b60730fcc7c7eab4a695d7100683d3abb25916ff1d0734100fd2ebace71"
+      ],
+      "reason": "The changed row kinds and published wait shape carry the rules recorded in INV-CAAWDR and INV-TJBYKK; the hunk adds no independent rule.",
+      "subject": "hunk:sha256:89d38b60730fcc7c7eab4a695d7100683d3abb25916ff1d0734100fd2ebace71"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-T7JVFA",
+      "items": [
+        "sha256:0c3fa2a578919f45fbbdf19baee3367c045ccfc9121e0170d05304076eae66bc"
+      ],
+      "reason": "The changed word table and line clause present the declared-wait facts recorded in INV-3WWG5K; the hunk carries no rule of its own.",
+      "subject": "hunk:sha256:0c3fa2a578919f45fbbdf19baee3367c045ccfc9121e0170d05304076eae66bc"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-THNYME",
+      "items": [
+        "sha256:6e9be9cb0d5cd45e98d730919343373f1faa0cb3b455dc3b2598e51afa6a8ab5"
+      ],
+      "reason": "The changed declaration state and rows carry the rules recorded in INV-CAAWDR and INV-TJBYKK; the hunk adds no independent rule.",
+      "subject": "hunk:sha256:6e9be9cb0d5cd45e98d730919343373f1faa0cb3b455dc3b2598e51afa6a8ab5"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "6d1d52290f1879479dda5470446e21c0e6b59809",
+            "content": "sha256:dfe8d4afd320c4f1f663c7ef2af202b73392c48f534133146b6138b592c54fe8",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/serving/projections/native_attention.py"
+          },
+          "before": {
+            "blob": "98bb5f4342165b781768db38a0f09dcd615767b5",
+            "content": "sha256:21901a1a1b2121a57f169983e69ce7e330f7310fb5831ccf01e6ed7af0eaf7d6",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/serving/projections/native_attention.py"
+          },
+          "id": "RLZ-BERCC1"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-TMSDRA",
+      "items": [
+        "sha256:074deaa742c11f519b8e1f9a1c79b657f2cc46234d96de6b36138567fd3e1d33"
+      ],
+      "reason": "The change moved this invariant's anchors only; its meaning stands as recorded.",
+      "revision": 1,
+      "subject": "INV-AYW07B"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-TNFS66",
+      "items": [
+        "sha256:8d30aa82b3e03e16852b783a242d0ef86458e2dd8c9dbb224eb341f50a309631"
+      ],
+      "reason": "The Manager facet now states the named end line.",
+      "sources": [
+        {
+          "blob": "798bfdaadc283804274f3fc17721fca4e2dd9dd6",
+          "path": "mcp/tests/test_review_limit_wording.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_review_limit_wording.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7HBKZR",
+          "revision": 2
+        },
+        {
+          "id": "INV-AF2DN3",
+          "revision": 1
+        },
+        {
+          "id": "INV-AW14ZP",
+          "revision": 1
+        },
+        {
+          "id": "INV-CV3MW4",
+          "revision": 3
+        },
+        {
+          "id": "INV-K76Z77",
+          "revision": 1
+        },
+        {
+          "id": "INV-S9H78W",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-V1MEFY",
+      "items": [
+        "sha256:7e486a7272e1909a7ac0c0abe6ef1a92cbb8ea7362e292c4d9b99987734f83b5"
+      ],
+      "reason": "The leaf changed member code and wording but not this family's joint guarantee; every member was examined at its current revision.",
+      "revision": 3,
+      "subject": "FAM-K65H24"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "0f98c6cf57b9dfbe539d80eaa9a8a3ff4b92d9d5",
+            "content": "sha256:1c7c1b52fcfd4356d83469ab8569894c655e818e84347d22c2164e961effe001",
+            "locator": {
+              "end": 40,
+              "kind": "line_range",
+              "start": 27
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/orientation.md"
+          },
+          "before": {
+            "blob": "07f37b69df9aa36c430b3833cc6a8e6e09ec986f",
+            "content": "sha256:01d54e8a8f0dc85fa2799485ae422e1ca7a0ce4f276e13768e9ccc4f66c39ed2",
+            "locator": {
+              "end": 40,
+              "kind": "line_range",
+              "start": 27
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/orientation.md"
+          },
+          "id": "RLZ-CJF248"
+        },
+        {
+          "after": {
+            "blob": "0f98c6cf57b9dfbe539d80eaa9a8a3ff4b92d9d5",
+            "content": "sha256:60a6720c2a20ad0e202eddb13095ed979eecb3d7f39db1461df8296b47bdeb09",
+            "locator": {
+              "end": 35,
+              "kind": "line_range",
+              "start": 27
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/orientation.md"
+          },
+          "before": {
+            "blob": "07f37b69df9aa36c430b3833cc6a8e6e09ec986f",
+            "content": "sha256:f6df33b734bd2e429d2a2815f6618791bb9e2ad7de5c2d4b370be110b09a510c",
+            "locator": {
+              "end": 35,
+              "kind": "line_range",
+              "start": 27
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/orientation.md"
+          },
+          "id": "RLZ-E9F3YP"
+        },
+        {
+          "after": {
+            "blob": "4f27ddde1f8b4c53a5a52cce476972ed27197bb6",
+            "content": "sha256:2aadf3605ef79f34c7cf9011cd510d36866e10f5dbe2f9d8189f6cbeaa38aebb",
+            "locator": {
+              "end": 34,
+              "kind": "line_range",
+              "start": 32
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "before": {
+            "blob": "e86960ed019133fb2c05cc281c991f1003d8aa3e",
+            "content": "sha256:d258fb8024528285d80c91ef7ad1107cb827f9c4a05e5a8876d3d3581a469465",
+            "locator": {
+              "end": 34,
+              "kind": "line_range",
+              "start": 32
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+          },
+          "id": "RLZ-HSZ8FM"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-V8C3P2",
+      "items": [
+        "sha256:822d693acdf28f263bb3c4b972250fb1d505eac3cb5b426f7365b5d781524c01"
+      ],
+      "reason": "The change moved this invariant's anchors only; its meaning stands as recorded.",
+      "revision": 3,
+      "subject": "INV-9S49CW"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-V8DV74",
+      "items": [
+        "sha256:f567c958366de739c0c4958226ccff7a16eca9b72bffcd79e3a669d1dccccf2c"
+      ],
+      "reason": "The sampled seat carries subagent, background and agent.",
+      "sources": [
+        {
+          "blob": "70c4ec5dff6a0da6b4550d848c1983dd7fdadda0",
+          "path": "dashboard/src/test/contract.test.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/test/contract.test.ts"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-VAF0JJ",
+      "items": [
+        "sha256:a1907a5981b9f663a9cc185d061f77da74c8b3ba03f7f8b8747aeda78fb29cde"
+      ],
+      "reason": "Reviewed the application overview; the change reached no claim it makes.",
+      "sources": [
+        {
+          "blob": "bc353e80797674fb949475ccfea442f6c99c3d9b",
+          "path": "mcp/src/agents_remember/application/role_capsules/wire_budget.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/overview"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-1PBH5A",
+          "revision": 1
+        },
+        {
+          "id": "INV-3ZXAD9",
+          "revision": 1
+        },
+        {
+          "id": "INV-4R5HAZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-HD8CC1",
+          "revision": 1
+        },
+        {
+          "id": "INV-HE32N8",
+          "revision": 1
+        },
+        {
+          "id": "INV-HPD40B",
+          "revision": 1
+        },
+        {
+          "id": "INV-J4MDWS",
+          "revision": 1
+        },
+        {
+          "id": "INV-SAK9RR",
+          "revision": 1
+        },
+        {
+          "id": "INV-VETCYM",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-VN8WN4",
+      "items": [
+        "sha256:0559dc92a09175fcefe5c9bfdeb75d5ce166219564c04136ada6ce0899da132e"
+      ],
+      "reason": "The leaf changed member code and wording but not this family's joint guarantee; every member was examined at its current revision.",
+      "revision": 1,
+      "subject": "FAM-7ZPFMC"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-VS74N1",
+      "items": [
+        "sha256:36c097643fa6a116218db0a35ba7bb7d9a92a23b16aeefba857c00e8f43a4d23"
+      ],
+      "reason": "The host-activity record carries awaits and the agent wait kind.",
+      "sources": [
+        {
+          "blob": "1ce2f918ced37f5668e38553db28fdaae97cbdf0",
+          "path": "mcp/src/agents_remember/observer/host_activity.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/observer/host_activity.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-VZESTW",
+      "items": [
+        "sha256:a756abad50eb6fc081ec8fe9d1c5970f2a9a94419d985a27dce1976641a7a1f5"
+      ],
+      "reason": "The waiting definition splits the timed check from the agent wait.",
+      "sources": [
+        {
+          "blob": "404cb39598712d9d598318bb486bad17c7f604a4",
+          "path": "mcp/src/agents_remember/observer/task_entries.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/observer/task_entries.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-WCA8ME",
+      "items": [
+        "sha256:b5aaf4f7a9e473224c7a32f4b9372aa12b15be490a3e89b0b02f934edc9ea6a2"
+      ],
+      "reason": "The role overview now names the agent declaration.",
+      "sources": [
+        {
+          "blob": "4f27ddde1f8b4c53a5a52cce476972ed27197bb6",
+          "path": "skills/l-01-agent-lifecycles/roles/manager.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/roles/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "6d1d52290f1879479dda5470446e21c0e6b59809",
+            "content": "sha256:dfe8d4afd320c4f1f663c7ef2af202b73392c48f534133146b6138b592c54fe8",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/serving/projections/native_attention.py"
+          },
+          "before": {
+            "blob": "98bb5f4342165b781768db38a0f09dcd615767b5",
+            "content": "sha256:21901a1a1b2121a57f169983e69ce7e330f7310fb5831ccf01e6ed7af0eaf7d6",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/serving/projections/native_attention.py"
+          },
+          "id": "RLZ-NXTR5G"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-WKFMW7",
+      "items": [
+        "sha256:7e4d55d1fbe932ea7c5f9ff5da75a080bd8df9ed0b45fcb0a1108892d49e758e"
+      ],
+      "reason": "The change moved this invariant's anchors only; its meaning stands as recorded.",
+      "revision": 1,
+      "subject": "INV-976SFG"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "2f2a92867769cf80fb7cb2eadde35f00612ed7b7",
+            "content": "sha256:576aaabcac60db0e929e460d9d41d916a0bbc00f0e87b5702a16d005efd4db81",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "before": {
+            "blob": "085ee6788de2ba564a5ef8a3cc1616604b47ef5c",
+            "content": "sha256:ad54436876770bff65993e1d9dc738b2bac52f554d2a98f6312f4fe6c8572401",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "id": "RLZ-9J6CEC"
+        },
+        {
+          "after": {
+            "blob": "6aa395a509ca9625c7a44148d4e58e4758bec174",
+            "content": "sha256:cce537fd27d5cdff264aef15fba4c8e000bcf40ca870c9373bc581dd2e176bd9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/core/digest-map.json"
+          },
+          "before": {
+            "blob": "d622ef8d96852b1a68ec03bd42f0d1a31da91736",
+            "content": "sha256:091cf0d309781e4a0254e9b575ce127c32047867ab4e7ebee1b904c553bea7a7",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/core/digest-map.json"
+          },
+          "id": "RLZ-WZZ5BF"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-WP10F7",
+      "items": [
+        "sha256:91b94ab40de2c0a0f2d6e24f534e252b6f03c0605dd56b3f6cf10cf8c8ec3ccd"
+      ],
+      "reason": "The change moved this invariant's anchors only; its meaning stands as recorded.",
+      "revision": 1,
+      "subject": "INV-EHJV8E"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "f70363567f07a71c94b751d9c61b9064ae21ddf3",
+            "content": "sha256:44719ab8474ff5f1b76932fc24379bfb687c7d28ea80ea262880d88c7f79bff9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/authority.md"
+          },
+          "before": {
+            "blob": "f6902925631dc9f3ccc6fcc52d20c7b019f8831e",
+            "content": "sha256:22fe207bffb1bc3392cbf264c8efbe6f9d5bffd99a651d7bbfcb3f431d7665bf",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/authority.md"
+          },
+          "id": "RLZ-EK96T9"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-WRXZWE",
+      "items": [
+        "sha256:5042ec56480de66cfbdbb586d2479ee6645ff9b4817f8ced3bc74eaeb80b5bfa"
+      ],
+      "reason": "The change moved this invariant's anchors only; its meaning stands as recorded.",
+      "revision": 2,
+      "subject": "INV-7VZRZW"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "2f2a92867769cf80fb7cb2eadde35f00612ed7b7",
+            "content": "sha256:576aaabcac60db0e929e460d9d41d916a0bbc00f0e87b5702a16d005efd4db81",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "before": {
+            "blob": "085ee6788de2ba564a5ef8a3cc1616604b47ef5c",
+            "content": "sha256:ad54436876770bff65993e1d9dc738b2bac52f554d2a98f6312f4fe6c8572401",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "id": "RLZ-9FX5WR"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-WVSPE7",
+      "items": [
+        "sha256:18659a440d12bcf270540e1f60aef1c79cd43e04cbd34d7f69c8bc62a3aea902"
+      ],
+      "reason": "The change moved this invariant's anchors only; its meaning stands as recorded.",
+      "revision": 7,
+      "subject": "INV-Y6GVZ7"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "524eace03ba98d2274503d0209a633a0d57da580",
+            "content": "sha256:c62df2c004277becb18d09100313bac632cbbe64806f8f49e87ef7fdc109162d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test_developer_question_wording.py"
+          },
+          "before": {
+            "blob": "929317c883b72cbb2c912bbf1dee02e1ab26e951",
+            "content": "sha256:59ab08d957b940e1dca2d757436745a8ec8d14e5e2ff4a1b88625a52377c67d2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test_developer_question_wording.py"
+          },
+          "id": "RLZ-GPQWQP"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-WVWSBJ",
+      "items": [
+        "sha256:601739e6c703f76f345a87801ea42e6c747ea47ea8ff9a5cfb514375ea2bdd28"
+      ],
+      "reason": "The change moved this invariant's anchors only; its meaning stands as recorded.",
+      "revision": 1,
+      "subject": "INV-DHKR4G"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-XNM0D4",
+      "items": [
+        "sha256:e7793682d2693abc092e131174b9e83fa4c1d4f6e2a60ec1a9713ecab2d17a0c"
+      ],
+      "reason": "The changed row kinds and published wait shape carry the rules recorded in INV-CAAWDR and INV-TJBYKK; the hunk adds no independent rule.",
+      "subject": "hunk:sha256:e7793682d2693abc092e131174b9e83fa4c1d4f6e2a60ec1a9713ecab2d17a0c"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ac32698686ba85c96072e4a27cadbe2c55c4e1ae",
+            "content": "sha256:905b250c117b6031c210e4fe6e5a706555786614eb8feb2061579c15c74dc8b2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/capsule_audience_fixtures.py"
+          },
+          "before": {
+            "blob": "60e4053e5a29db9b44e0941b688ee13d3cb9d7e8",
+            "content": "sha256:e37c79286ceef16fbcc242819675d4e27c55ff3f14c85e796f326b4af7624ee1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/capsule_audience_fixtures.py"
+          },
+          "id": "RLZ-QKB9HT"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-YENSFM",
+      "items": [
+        "sha256:8188b98e3aecf094e565c58479cddde9e522033c122fb676bf03c26853eec6af"
+      ],
+      "reason": "The change moved this invariant's anchors only; its meaning stands as recorded.",
+      "revision": 1,
+      "subject": "INV-NDGJ3M"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-YHRACS",
+      "items": [
+        "sha256:6fc2447bb811ebbd6e6f049fa9dbe15180d2f0d0a298c48b437a3fae5e052e70"
+      ],
+      "reason": "The line's own wording, the AU10.3 attribution and the Manager end-line evidence are corrected.",
+      "sources": [
+        {
+          "blob": "e13ab1a00da0af0d02209d057603659224b5c31b",
+          "path": "skills/l-01-agent-lifecycles/core/every-role.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/core/every-role.md"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R76",
+          "packet": "requirements/BUG-R76-v1-a-declared-wait-is-checked-at-most-three-times-and-a-seat-can-wait-on-an-agent.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+            "content": "sha256:d306e358431cf0d1956a55867221d75a6f4c18408b6f7cd0eb133c69167385e7",
+            "locator": {
+              "kind": "symbol",
+              "name": "close clears the run of answered checks"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/agent_wait.test.ts"
+          },
+          "before": "absent",
+          "id": "PRF-8HQE02"
+        },
+        {
+          "after": {
+            "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+            "content": "sha256:23d96490fd85ba375976052eb6d9bf2ef51edd734ae5ff67a56d4997546ed558",
+            "locator": {
+              "kind": "symbol",
+              "name": "the run returns to zero on an external message, a hand-off and an undeclared end"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/agent_wait.test.ts"
+          },
+          "before": "absent",
+          "id": "PRF-9RKJJS"
+        },
+        {
+          "after": {
+            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+            "content": "sha256:ce5016141fb93abf90289258fa14d8f4bf76ff519130b05d2123f11cf470bf18",
+            "locator": {
+              "kind": "symbol",
+              "name": "noteTurnEnded"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "before": "absent",
+          "id": "RLZ-8EC6XF"
+        },
+        {
+          "after": {
+            "blob": "4eb23d93b0afaf4bcab8e6197e5742942a2581a1",
+            "content": "sha256:3bf4650e01f2075f31c5ca7d85dd25b72ec41d567e6fbd1ce94251a0dcf85cec",
+            "locator": {
+              "kind": "symbol",
+              "name": "rememberDeclaration"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/declared_wait_state.ts"
+          },
+          "before": {
+            "blob": "8ea3ddc298ef935cbc6a9ab828ccb4c5246056e1",
+            "content": "sha256:abdd4a6e1f8f49c4f80b5676d6d8a9b72c23de90c0932eea142b1471a8e4e4aa",
+            "locator": {
+              "kind": "symbol",
+              "name": "rememberDeclaration"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/declared_wait_state.ts"
+          },
+          "id": "RLZ-C39QBT"
+        },
+        {
+          "after": {
+            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+            "content": "sha256:4c50df23e3ce7bbfb87b44cb638ba02b0dce5a310b56bf2a9a7eee7e2f0d8215",
+            "locator": {
+              "kind": "symbol",
+              "name": "stopSeatWork"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "before": "absent",
+          "id": "RLZ-QCJKGW"
+        },
+        {
+          "after": {
+            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+            "content": "sha256:ade7f30a407bf4eae6d99a28f52974cf869fa564b505f2de67b440bd2f1ab6ae",
+            "locator": {
+              "kind": "symbol",
+              "name": "cleanupSeatWaits"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "before": "absent",
+          "id": "RLZ-SPZQ7W"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-YNMH62",
+      "items": [
+        "sha256:53e20ae94ecce47095f6273837bf65f49a8a57fd96f08a1e4203cc7c42e00071"
+      ],
+      "reason": "The acceptance now covers the agent wait the applicability names, and the ACP progress-check exclusion is restored. Evidence (M1-F04 INV-60H3WR applicability): the reviewer's M1 findings against tree 0d19dcb2",
+      "revision": 2,
+      "subject": "INV-60H3WR"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-YRN5YK",
+      "items": [
+        "sha256:b9cd0fb9c26000b94a4790c52daf9061a68621119e0bbf006d9ce987de83ddf3"
+      ],
+      "reason": "The overview now states that the wake's own send is counted on a live host and names the exceptions.",
+      "sources": [
+        {
+          "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/agent_wait.test.ts"
+        },
+        {
+          "blob": "68edd2d8776b5da8f7d2e8d31e8624aa9b305145",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/agent_wait.ts"
+        },
+        {
+          "blob": "a00a651d2d7b033b357246477776337116180204",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/awaited_agents.ts"
+        },
+        {
+          "blob": "3a1b6d46dd7b24932261c9e3853e780acadb1f42",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/background_wait.ts"
+        },
+        {
+          "blob": "4991b7ad2171c545cd836dec0f200c9fe3abf620",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/declared_end.ts"
+        },
+        {
+          "blob": "4eb23d93b0afaf4bcab8e6197e5742942a2581a1",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/declared_wait_state.ts"
+        },
+        {
+          "blob": "e5651347952ead66d73a731c0d1438f15907a1f9",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.test.ts"
+        },
+        {
+          "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "5c446e0e56c975def7f7c46e665a1a7c8b07ba41",
+            "content": "sha256:dfa06e828cd70f0859435c3ebf767e2a54fd3e9362d1e050cc50192b2e9942e8",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/roles.md"
+          },
+          "before": {
+            "blob": "a65274bcf7e6f1f6bfda666a0ff483e294b36a32",
+            "content": "sha256:77c1c67aeb48526ff413d18053e896c57801a3815d013d2fdaff71ec748d267a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/roles.md"
+          },
+          "id": "RLZ-25YEF1"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-YTGZ0Y",
+      "items": [
+        "sha256:62d2f49fbaea0590d123e56275a1f9c299caa9385bdca215d25f2f5dd17ca5ec"
+      ],
+      "reason": "The change moved this invariant's anchors only; its meaning stands as recorded.",
+      "revision": 1,
+      "subject": "INV-3ZXAD9"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-5MFB9S",
+          "revision": 2
+        },
+        {
+          "id": "INV-BPDGMZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-D5BANQ",
+          "revision": 1
+        },
+        {
+          "id": "INV-JV7S6Y",
+          "revision": 2
+        },
+        {
+          "id": "INV-VD1BVN",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-YVMMCT",
+      "items": [
+        "sha256:872f2aabb4af6a44aa4f6b8e649fff87c83c10e037d8e7debc762339fad3890b"
+      ],
+      "reason": "The leaf changed member code and wording but not this family's joint guarantee; every member was examined at its current revision.",
+      "revision": 2,
+      "subject": "FAM-N6S3XT"
+    },
+    {
+      "considered": [
+        "FAM-14NZRC",
+        "FAM-GDXSJG",
+        "FAM-N6S3XT"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-Z15JA7",
+      "items": [],
+      "reason": "The new rule governs one seat's declared wait; no family's joint guarantee covers it.",
+      "revision": 1,
+      "subject": "membership:INV-TJBYKK"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+            "content": "sha256:ce5016141fb93abf90289258fa14d8f4bf76ff519130b05d2123f11cf470bf18",
+            "locator": {
+              "kind": "symbol",
+              "name": "noteTurnEnded"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "before": {
+            "blob": "c2c9b4346f852ba071706f09c32a57bc41fb72e8",
+            "content": "sha256:553b2e07f070b74ef2f4c4535590d8e07b8547318aeeaa14144627ec7fd1893b",
+            "locator": {
+              "kind": "symbol",
+              "name": "noteTurnEnded"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "id": "RLZ-PTKFRD"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-Z7G92K",
+      "items": [
+        "sha256:7dbe42a56a82092e5f53d3949f2658f3e1accd6e2b3647b7742532d5b3692bf3"
+      ],
+      "reason": "The change moved this invariant's anchors only; its meaning stands as recorded.",
+      "revision": 1,
+      "subject": "INV-TD175J"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ZGPKWB",
+      "items": [
+        "sha256:63a4bd82f52ba21861757389562bb02ef587f75e2a89d351ff6889b4851285e9"
+      ],
+      "reason": "The projection types carry agent and awaits.",
+      "sources": [
+        {
+          "blob": "294cebd2400db3b904f1717094a2b9ba6dcab8d5",
+          "path": "dashboard/src/types/projection.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/types/projection.ts"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ZGT346",
+      "items": [
+        "sha256:21fbc206f24f7d3847edb6b618951558374cbbd1c0a3e46e03982d07ec4037d3"
+      ],
+      "reason": "AU10.3 now names the agent wait and the cap.",
+      "sources": [
+        {
+          "blob": "f70363567f07a71c94b751d9c61b9064ae21ddf3",
+          "path": "skills/l-01-agent-lifecycles/core/authority.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/core/authority.md"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ZSRB8M",
+      "items": [
+        "sha256:89e4d9f52c5ca3e7f567d12fc3b4503651b052e7256ac115ec80de2123d4e56a"
+      ],
+      "reason": "The hover now names each awaited agent and what it waits on it for.",
+      "sources": [
+        {
+          "blob": "6f7ce2d9e29b03bb657052228791eb234004e6be",
+          "path": "dashboard/src/panels/detail-panel/waitWords.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/detail-panel/waitWords.ts"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-ZW8ENY",
+      "items": [
+        "sha256:36b02f4adbdf4220a592a2cc8c08f31c5afad48459f6d455ae7814f7ca70c31a",
+        "sha256:661f1aafbd5f21fe443e58de0adef7401f228891a1252dc85e33955cabb296af",
+        "sha256:9f9e7ed414e6614b905a3224a690e18cfa68ab06f287b3795a8c561cdd8d0305",
+        "sha256:d2964c478542ce83e9cd74b25b082a4a4bc59991cdda82b44a061ebc39a0809a"
+      ],
+      "reason": "Reviewed the L84 actions test card; the change reached no claim it makes.",
+      "sources": [
+        {
+          "blob": "338606ef697a84ea5e6c23b29f9136498f3301b4",
+          "path": "mcp/tests/test_l84_unique_detail_pointers_actions.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_l84_unique_detail_pointers_actions.py"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:dcda9b5b1151ab700a061412ee69db35303da119d1abf1f1234f7495138535b1",
+      "record": "DPD-23C91T",
+      "revision": 16,
+      "writer": {
+        "at": "2026-11-30T21:54:08+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "unknown",
+        "leaf": "261112-BUG-L76",
+        "model": "unknown",
+        "role": "unknown",
+        "seat": "unknown",
+        "task": "261112-BUG",
+        "unknown": {
+          "effort": "no launch receipt of the caller was found",
+          "harness": "no launch receipt of the caller was found",
+          "model": "no launch receipt of the caller was found",
+          "role": "this tool server was not launched for an agent",
+          "seat": "this tool server was not launched for an agent"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:18b15707fe9b314199a7da75d9e9da2ed022376d30aa696619c07d7adce1a1cc",
+      "record": "DPD-B540GW",
+      "revision": 22,
+      "writer": {
+        "at": "2026-11-30T21:54:08+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "unknown",
+        "leaf": "261112-BUG-L76",
+        "model": "unknown",
+        "role": "unknown",
+        "seat": "unknown",
+        "task": "261112-BUG",
+        "unknown": {
+          "effort": "no launch receipt of the caller was found",
+          "harness": "no launch receipt of the caller was found",
+          "model": "no launch receipt of the caller was found",
+          "role": "this tool server was not launched for an agent",
+          "seat": "this tool server was not launched for an agent"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:2d8ed8ebcda65ef6056d6e1fb8972563cef015679939bd1fbd96cfc319ac05bd",
+      "record": "DPD-GHEXS9",
+      "revision": 20,
+      "writer": {
+        "at": "2026-11-30T22:44:21+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "unknown",
+        "leaf": "261112-BUG-L76",
+        "model": "unknown",
+        "role": "unknown",
+        "seat": "unknown",
+        "task": "261112-BUG",
+        "unknown": {
+          "effort": "no launch receipt of the caller was found",
+          "harness": "no launch receipt of the caller was found",
+          "model": "no launch receipt of the caller was found",
+          "role": "this tool server was not launched for an agent",
+          "seat": "this tool server was not launched for an agent"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:c55f705bb1e4895f229d9da119dbe21e9fa6b02010c10994868e1a7a5a144fa4",
+      "record": "DPD-QFGFS0",
+      "revision": 14,
+      "writer": {
+        "at": "2026-11-30T21:54:08+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "unknown",
+        "leaf": "261112-BUG-L76",
+        "model": "unknown",
+        "role": "unknown",
+        "seat": "unknown",
+        "task": "261112-BUG",
+        "unknown": {
+          "effort": "no launch receipt of the caller was found",
+          "harness": "no launch receipt of the caller was found",
+          "model": "no launch receipt of the caller was found",
+          "role": "this tool server was not launched for an agent",
+          "seat": "this tool server was not launched for an agent"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:78332562890add93fa796c868952adccdf38fda24d95667c8af4efa03e970f7c",
+      "record": "INV-1ZKP4R",
+      "revision": 11,
+      "writer": {
+        "at": "2026-11-30T22:44:21+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "unknown",
+        "leaf": "261112-BUG-L76",
+        "model": "unknown",
+        "role": "unknown",
+        "seat": "unknown",
+        "task": "261112-BUG",
+        "unknown": {
+          "effort": "no launch receipt of the caller was found",
+          "harness": "no launch receipt of the caller was found",
+          "model": "no launch receipt of the caller was found",
+          "role": "this tool server was not launched for an agent",
+          "seat": "this tool server was not launched for an agent"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:74afda147efcb35d55e1f2e76a19af944519128b77c0c2885412685faa3f277a",
+      "record": "INV-3WWG5K",
+      "revision": 3,
+      "writer": {
+        "at": "2026-11-30T22:44:21+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "unknown",
+        "leaf": "261112-BUG-L76",
+        "model": "unknown",
+        "role": "unknown",
+        "seat": "unknown",
+        "task": "261112-BUG",
+        "unknown": {
+          "effort": "no launch receipt of the caller was found",
+          "harness": "no launch receipt of the caller was found",
+          "model": "no launch receipt of the caller was found",
+          "role": "this tool server was not launched for an agent",
+          "seat": "this tool server was not launched for an agent"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:2a88ba799cfed4b9798ca4e4eb3eb6f0e8c92124e2493ea1f69c59e1ead59cd4",
+      "record": "INV-60H3WR",
+      "revision": 2,
+      "writer": {
+        "at": "2026-11-30T22:44:21+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "unknown",
+        "leaf": "261112-BUG-L76",
+        "model": "unknown",
+        "role": "unknown",
+        "seat": "unknown",
+        "task": "261112-BUG",
+        "unknown": {
+          "effort": "no launch receipt of the caller was found",
+          "harness": "no launch receipt of the caller was found",
+          "model": "no launch receipt of the caller was found",
+          "role": "this tool server was not launched for an agent",
+          "seat": "this tool server was not launched for an agent"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:ac1c1936cd9f98930a5edf773d66999e2bf53572bf446f08ecaa5ead3325dcf4",
+      "record": "INV-8C1DX2",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-30T22:44:21+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "unknown",
+        "leaf": "261112-BUG-L76",
+        "model": "unknown",
+        "role": "unknown",
+        "seat": "unknown",
+        "task": "261112-BUG",
+        "unknown": {
+          "effort": "no launch receipt of the caller was found",
+          "harness": "no launch receipt of the caller was found",
+          "model": "no launch receipt of the caller was found",
+          "role": "this tool server was not launched for an agent",
+          "seat": "this tool server was not launched for an agent"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:f893417d81b6945d1df5eb641276a8fa0f9d4a9504e2b4c340cc24f7384e37c5",
+      "record": "INV-CAAWDR",
+      "revision": 3,
+      "writer": {
+        "at": "2026-11-30T22:44:21+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "unknown",
+        "leaf": "261112-BUG-L76",
+        "model": "unknown",
+        "role": "unknown",
+        "seat": "unknown",
+        "task": "261112-BUG",
+        "unknown": {
+          "effort": "no launch receipt of the caller was found",
+          "harness": "no launch receipt of the caller was found",
+          "model": "no launch receipt of the caller was found",
+          "role": "this tool server was not launched for an agent",
+          "seat": "this tool server was not launched for an agent"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:8f1ba6b6af91b829773e197a795fd68b98df3ea6d847d553bff9a3e836897a7e",
+      "record": "INV-G841F9",
+      "revision": 4,
+      "writer": {
+        "at": "2026-11-30T19:52:31+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "unknown",
+        "leaf": "261112-BUG-L76",
+        "model": "unknown",
+        "role": "unknown",
+        "seat": "unknown",
+        "task": "261112-BUG",
+        "unknown": {
+          "effort": "no launch receipt of the caller was found",
+          "harness": "no launch receipt of the caller was found",
+          "model": "no launch receipt of the caller was found",
+          "role": "this tool server was not launched for an agent",
+          "seat": "this tool server was not launched for an agent"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:4ba5fee46b060e0ef6e6a5d068b7a3b298d7c1911ffaf74cb6713bd020b4db25",
+      "record": "INV-K48GZ2",
+      "revision": 3,
+      "writer": {
+        "at": "2026-11-30T22:44:21+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "unknown",
+        "leaf": "261112-BUG-L76",
+        "model": "unknown",
+        "role": "unknown",
+        "seat": "unknown",
+        "task": "261112-BUG",
+        "unknown": {
+          "effort": "no launch receipt of the caller was found",
+          "harness": "no launch receipt of the caller was found",
+          "model": "no launch receipt of the caller was found",
+          "role": "this tool server was not launched for an agent",
+          "seat": "this tool server was not launched for an agent"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:89e5b68f5d0cf3b2a3435456ce4acca775bb62eeba3343e36889c2ab41019dfa",
+      "record": "INV-QZW2X2",
+      "revision": 4,
+      "writer": {
+        "at": "2026-11-30T22:44:21+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "unknown",
+        "leaf": "261112-BUG-L76",
+        "model": "unknown",
+        "role": "unknown",
+        "seat": "unknown",
+        "task": "261112-BUG",
+        "unknown": {
+          "effort": "no launch receipt of the caller was found",
+          "harness": "no launch receipt of the caller was found",
+          "model": "no launch receipt of the caller was found",
+          "role": "this tool server was not launched for an agent",
+          "seat": "this tool server was not launched for an agent"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:13cd56cdf5af2005803a08496467eb1a71b42cfb7a1aebb29be182b62c0b8429",
+      "record": "INV-TJBYKK",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-30T22:44:21+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "unknown",
+        "leaf": "261112-BUG-L76",
+        "model": "unknown",
+        "role": "unknown",
+        "seat": "unknown",
+        "task": "261112-BUG",
+        "unknown": {
+          "effort": "no launch receipt of the caller was found",
+          "harness": "no launch receipt of the caller was found",
+          "model": "no launch receipt of the caller was found",
+          "role": "this tool server was not launched for an agent",
+          "seat": "this tool server was not launched for an agent"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:250c3764ed3e1deb7aaf6d4a24421259de2d32ffbf0fe28c2300769a174250c9",
+      "record": "INV-VDWN33",
+      "revision": 5,
+      "writer": {
+        "at": "2026-11-30T22:44:21+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "unknown",
+        "leaf": "261112-BUG-L76",
+        "model": "unknown",
+        "role": "unknown",
+        "seat": "unknown",
+        "task": "261112-BUG",
+        "unknown": {
+          "effort": "no launch receipt of the caller was found",
+          "harness": "no launch receipt of the caller was found",
+          "model": "no launch receipt of the caller was found",
+          "role": "this tool server was not launched for an agent",
+          "seat": "this tool server was not launched for an agent"
+        }
+      }
+    }
+  ]
+}

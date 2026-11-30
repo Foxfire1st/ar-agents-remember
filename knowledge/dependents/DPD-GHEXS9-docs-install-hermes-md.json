@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "d35efbe2f746a2455624c834e9fc56d8b8229750",
-    "commit": "22bbb3620d00ff4c820d7b89ea1709c4fa2030bb",
+    "codeTree": "0d19dcb23d68dc256b4498c7c10d3ff349e754db",
+    "commit": "80509423928c40f2605d5c142e397082d274201d",
     "role": "curator",
-    "statement": "Audited docs/install/hermes.md against DEP-R05a@v1 candidate d35efbe2f746: Hermes MCP installation guidance remains accurate.",
-    "task": "261125-DEP-L5",
+    "statement": "Verified docs/install/hermes.md at the leaf 76 candidate: its wait passage still describes the first check truthfully and does not contradict the three-check cap; it does not name the cap, which is incomplete, not false.",
+    "task": "261112-BUG-L76",
     "uncommitted": true
   },
   "document": "docs/install/hermes.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 19,
+  "revision": 20,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -91,7 +91,7 @@
       "path": "mcp/pyproject.toml"
     },
     {
-      "blob": "5af0810d48c7081071943b58140287ce1a2dc662",
+      "blob": "3a1b6d46dd7b24932261c9e3853e780acadb1f42",
       "kind": "file",
       "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/background_wait.ts"
     },
@@ -101,7 +101,7 @@
       "path": "mcp/src/agents_remember/application/landing_answer_shapes.py"
     },
     {
-      "blob": "c2c9b4346f852ba071706f09c32a57bc41fb72e8",
+      "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
       "kind": "file",
       "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
     },
@@ -112,14 +112,21 @@
     }
   ],
   "writer": {
-    "at": "2026-11-28T13:45:45+01:00",
+    "at": "2026-11-30T22:44:21+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261125-DEP-L5",
-    "model": "gemini-4-neon-high",
-    "role": "curator",
-    "seat": "1345d655-dba6-5cae-8bd2-12bc88257e85",
-    "task": "261125-DEP"
+    "effort": "unknown",
+    "harness": "unknown",
+    "leaf": "261112-BUG-L76",
+    "model": "unknown",
+    "role": "unknown",
+    "seat": "unknown",
+    "task": "261112-BUG",
+    "unknown": {
+      "effort": "no launch receipt of the caller was found",
+      "harness": "no launch receipt of the caller was found",
+      "model": "no launch receipt of the caller was found",
+      "role": "this tool server was not launched for an agent",
+      "seat": "this tool server was not launched for an agent"
+    }
   }
 }

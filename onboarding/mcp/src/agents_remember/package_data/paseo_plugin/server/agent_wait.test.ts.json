@@ -1,0 +1,351 @@
+{
+  "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/agent_wait.test.ts",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+        "content": "sha256:e40f1b8cbc17e4ffd099c5e72f532ef715cd4dc97a24f8c3daaa0ca136b30368",
+        "locator": {
+          "kind": "symbol",
+          "name": "a combined wait keeps its checks, capped, and the agent wait stays open"
+        }
+      },
+      "facet": "A combined helper or background wait keeps its checks, capped, while the agent wait stays open.",
+      "id": "PRF-2ZQZMD",
+      "invariant": "INV-TJBYKK",
+      "origin": {
+        "handoffEntry": "M1-F04 INV-TJBYKK developer wait",
+        "leaf": "261112-BUG-L76"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+        "content": "sha256:0d7691272b55b7a5ba474ed6a4418ceca268ff02436a9820ca2b476f562b3a80",
+        "locator": {
+          "kind": "symbol",
+          "name": "a wait on an agent asked nothing gives the parent one line per open wait"
+        }
+      },
+      "facet": "A wait the seat asked nothing gives the parent one line per open wait.",
+      "id": "PRF-6DEEQR",
+      "invariant": "INV-1ZKP4R",
+      "origin": {
+        "handoffEntry": "BUG-R76@v1 §3 missing request (Architect ruling 2026-11-30)",
+        "leaf": "261112-BUG-L76"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+        "content": "sha256:d306e358431cf0d1956a55867221d75a6f4c18408b6f7cd0eb133c69167385e7",
+        "locator": {
+          "kind": "symbol",
+          "name": "close clears the run of answered checks"
+        }
+      },
+      "facet": "Close clears the run with the seat's other work.",
+      "id": "PRF-8HQE02",
+      "invariant": "INV-60H3WR",
+      "origin": {
+        "handoffEntry": "BUG-R76@v1 §2 reset",
+        "leaf": "261112-BUG-L76"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+        "content": "sha256:23d96490fd85ba375976052eb6d9bf2ef51edd734ae5ff67a56d4997546ed558",
+        "locator": {
+          "kind": "symbol",
+          "name": "the run returns to zero on an external message, a hand-off and an undeclared end"
+        }
+      },
+      "facet": "Each reset point returns the run to zero.",
+      "id": "PRF-9RKJJS",
+      "invariant": "INV-60H3WR",
+      "origin": {
+        "handoffEntry": "BUG-R76@v1 §2 reset",
+        "leaf": "261112-BUG-L76"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+        "content": "sha256:d324da0bb0f9bb8ca9213766657becb6344f8d98e333bd01ed6947b89f0dc486",
+        "locator": {
+          "kind": "symbol",
+          "name": "a declaration names a role or an agent id; SUBAGENTS, BACKGROUND and other words are none"
+        }
+      },
+      "facet": "Only a role or the host's agent-id form names an agent.",
+      "id": "PRF-MRXA3G",
+      "invariant": "INV-TJBYKK",
+      "origin": {
+        "handoffEntry": "BUG-R76@v1 §3 agent wait",
+        "leaf": "261112-BUG-L76"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+        "content": "sha256:6f5e120a3aafa5a89f36eb482445fe7845cd1437db200f72476120e5ed4587e8",
+        "locator": {
+          "kind": "symbol",
+          "name": "a wait on the Manager after its request is not checked, shows as waiting and wakes on its message"
+        }
+      },
+      "facet": "An agent wait arms no check, shows as waiting and continues when the awaited agent's message opens the next turn.",
+      "id": "PRF-N2R0EG",
+      "invariant": "INV-TJBYKK",
+      "origin": {
+        "handoffEntry": "BUG-R76@v1 §3 agent wait",
+        "leaf": "261112-BUG-L76"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+        "content": "sha256:23d96490fd85ba375976052eb6d9bf2ef51edd734ae5ff67a56d4997546ed558",
+        "locator": {
+          "kind": "symbol",
+          "name": "the run returns to zero on an external message, a hand-off and an undeclared end"
+        }
+      },
+      "facet": "The run of answered checks returns to zero on an external opening, a hand-off and an undeclared end.",
+      "id": "PRF-NMWE8Y",
+      "invariant": "INV-CAAWDR",
+      "origin": {
+        "handoffEntry": "BUG-R76@v1 §2 cap",
+        "leaf": "261112-BUG-L76"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+        "content": "sha256:d7b9785e5f48e10192b078ec074e69d63c423ad7eef6cfc16b1cc9e12cfd531c",
+        "locator": {
+          "kind": "symbol",
+          "name": "no line for the seat's own child or for the developer; a name with no agent says so"
+        }
+      },
+      "facet": "The child and developer exemptions hold and an unresolved name gives a line that says so.",
+      "id": "PRF-PDQ8E8",
+      "invariant": "INV-1ZKP4R",
+      "origin": {
+        "handoffEntry": "BUG-R76@v1 §3 missing request (Architect ruling 2026-11-30)",
+        "leaf": "261112-BUG-L76"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+        "content": "sha256:92b53ca659918a92531bf748846f87d2f336bd18766756fb87bee5f81b590f64",
+        "locator": {
+          "kind": "symbol",
+          "name": "a re-wait on the seat's own child or on the developer needs no new request"
+        }
+      },
+      "facet": "The child and developer exemptions need no new request.",
+      "id": "PRF-PTA9KD",
+      "invariant": "INV-QZW2X2",
+      "origin": {
+        "handoffEntry": "R1-A01 (item-3 addition, Architect ruling 2026-11-30)",
+        "leaf": "261112-BUG-L76"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+        "content": "sha256:da3f1da59523e3149aeedd326c2f07da67ab2c58f2d29f322e913e515692d009",
+        "locator": {
+          "kind": "symbol",
+          "name": "one request covers the whole open wait, a role_start too"
+        }
+      },
+      "facet": "One delivered role_message or non-refused role_start covers the whole open wait.",
+      "id": "PRF-RJCMJZ",
+      "invariant": "INV-1ZKP4R",
+      "origin": {
+        "handoffEntry": "BUG-R76@v1 §3 missing request (Architect ruling 2026-11-30)",
+        "leaf": "261112-BUG-L76"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+        "content": "sha256:1b52b840a85df685f707ba46be1ec30e1348ffa3f4e6d39669cf689587f81bc5",
+        "locator": {
+          "end": 145,
+          "kind": "line_range",
+          "start": 119
+        }
+      },
+      "facet": "A re-declared helper wait is checked three times, then not again, and the parent gets one counted line.",
+      "id": "PRF-VFRYJK",
+      "invariant": "INV-G841F9",
+      "origin": {
+        "handoffEntry": "curator-cap-helpers",
+        "leaf": "261112-BUG-L76"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+        "content": "sha256:1b52b840a85df685f707ba46be1ec30e1348ffa3f4e6d39669cf689587f81bc5",
+        "locator": {
+          "end": 145,
+          "kind": "line_range",
+          "start": 119
+        }
+      },
+      "facet": "A re-declared helper or background wait is checked three times, then gets no further check, and the parent gets one line marked with the count.",
+      "id": "PRF-W95JBA",
+      "invariant": "INV-CAAWDR",
+      "origin": {
+        "handoffEntry": "BUG-R76@v1 §2 cap",
+        "leaf": "261112-BUG-L76"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+        "content": "sha256:157721c4140124f538abc6802a6fe9825ebca20ff0e7e833f5b4509c2f06aed0",
+        "locator": {
+          "kind": "symbol",
+          "name": "a message from the awaited agent ends the wait on it, and a re-wait needs a new request"
+        }
+      },
+      "facet": "The awaited agent's message ends the wait on it and a re-wait needs a new request.",
+      "id": "PRF-WZFTED",
+      "invariant": "INV-QZW2X2",
+      "origin": {
+        "handoffEntry": "R1-A01 (item-3 addition, Architect ruling 2026-11-30)",
+        "leaf": "261112-BUG-L76"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "A re-declared helper or background wait is checked three times and then gets no further check, with one counted parent line.\n\nAnchor: \"a re-declared ${label} wait is checked three times, then not again, and the parent gets one counted line\"",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+            "content": "sha256:71b8496899f21c9635f5f9e4beaf8e7a4e4f2b458e9e2c9fc95d225a0ef6aebe",
+            "locator": {
+              "end": 147,
+              "kind": "line_range",
+              "start": 119
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "The run of answered checks returns to zero on an external message, a hand-off and an undeclared end, and close clears it.\n\nAnchor: \"the run returns to zero on an external message, a hand-off and an undeclared end\"",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+            "content": "sha256:24f6c6b98ed254866952b449bc0b6cc9aec450c4042ffc6b8842cdd7b8e89a62",
+            "locator": {
+              "end": 188,
+              "kind": "line_range",
+              "start": 148
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "A wait on the Manager after its request is not checked, shows as waiting and wakes on its message.\n\nAnchor: \"a wait on the Manager after its request is not checked, shows as waiting and wakes on its message\"",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+            "content": "sha256:22a9cdd9b760385f74823d989c33bf767280bd48e0a486914661f50321479a05",
+            "locator": {
+              "end": 215,
+              "kind": "line_range",
+              "start": 189
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "A wait on an agent asked nothing gives the parent one line per open wait, and one request covers the whole wait.\n\nAnchor: \"a wait on an agent asked nothing gives the parent one line per open wait\"",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+            "content": "sha256:846d28d97c01e96e23b1fb610a0682a0cf6ad4b6a48bc900d8101a111f08a4c5",
+            "locator": {
+              "end": 248,
+              "kind": "line_range",
+              "start": 216
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "5": {
+      "note": "A message from the awaited agent ends the wait on it, and a re-wait needs a new request; the seat's own child and the developer are exempt.\n\nAnchor: \"a message from the awaited agent ends the wait on it, and a re-wait needs a new request\"",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+            "content": "sha256:e4544393f4b5fd55f9e5b87a9269a7e3a336a6177e8caed76a2d642677e88ea5",
+            "locator": {
+              "end": 312,
+              "kind": "line_range",
+              "start": 249
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "6": {
+      "note": "A combined helper and agent wait keeps its checks, capped, while the agent wait stays open.\n\nAnchor: \"a combined wait keeps its checks, capped, and the agent wait stays open\"",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+            "content": "sha256:75beb2fc0ca09aedee1cb44fff595cf528d1e21f831e373fb05330b868ede9ab",
+            "locator": {
+              "end": 344,
+              "kind": "line_range",
+              "start": 313
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "7": {
+      "note": "A declaration names a role or an agent id, never SUBAGENTS, BACKGROUND or another word.\n\nAnchor: \"a declaration names a role or an agent id; SUBAGENTS, BACKGROUND and other words are none\"",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+            "content": "sha256:d324da0bb0f9bb8ca9213766657becb6344f8d98e333bd01ed6947b89f0dc486",
+            "locator": {
+              "end": 364,
+              "kind": "line_range",
+              "start": 345
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}
