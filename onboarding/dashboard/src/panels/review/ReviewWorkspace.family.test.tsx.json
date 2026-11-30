@@ -55,6 +55,23 @@
     {
       "anchor": {
         "blob": "c474deeb563c6bb8476bc0e970449ef467955187",
+        "content": "sha256:b88a343564a9ca6549b93f261c8a11493f5490e5e1cc5d5f230fe5fb637a66c8",
+        "locator": {
+          "kind": "symbol",
+          "name": "keeps a whole family view at the disclosure cap with every judgment and proof identifier listed"
+        }
+      },
+      "facet": "The family view stays at the disclosure cap with every judgment and proof identifier listed.",
+      "id": "PRF-T4HXP8",
+      "invariant": "INV-QQKZ9E",
+      "origin": {
+        "handoffEntry": "LRL-R06 B3 — the stages disclosure names its identifiers",
+        "leaf": "261128-LRL-L6"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c474deeb563c6bb8476bc0e970449ef467955187",
         "content": "sha256:ad709e8fd0dc7ed5731ea63761c328f9c9630d237438b431bd3f045bb39e9dc6",
         "locator": {
           "kind": "symbol",
@@ -67,6 +84,23 @@
       "origin": {
         "handoffEntry": "RP21_REVISION_WRITER",
         "leaf": "260928-MIK-L89"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c474deeb563c6bb8476bc0e970449ef467955187",
+        "content": "sha256:24eb6643bb5bb115e47b9e48e185f652bcf0e2e95d4f3cf79b62f201dfd7d412",
+        "locator": {
+          "kind": "symbol",
+          "name": "keeps a whole invariant view at the disclosure cap with every judgment and proof identifier listed"
+        }
+      },
+      "facet": "The invariant view stays at the disclosure cap with every judgment and proof identifier listed.",
+      "id": "PRF-TWZHMS",
+      "invariant": "INV-QQKZ9E",
+      "origin": {
+        "handoffEntry": "LRL-R06 B3 — the stages disclosure names its identifiers",
+        "leaf": "261128-LRL-L6"
       }
     }
   ],

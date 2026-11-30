@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "4979ebd37bd9e43135f22c3a1a92c62f609b92d2",
-        "content": "sha256:ee48261ff2064ee6809c811cedaef4c01b555dd526f64ed38642844cc70737dd",
+        "blob": "df82c33011d9e043839e1e43b1676439199b4072",
+        "content": "sha256:faa3b6d7857d542788d7b895c17dac159722efee4c8bbbfbb0abf9230415ecd1",
         "locator": {
           "kind": "symbol",
           "name": "StagesLine"
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "4979ebd37bd9e43135f22c3a1a92c62f609b92d2",
-        "content": "sha256:ee48261ff2064ee6809c811cedaef4c01b555dd526f64ed38642844cc70737dd",
+        "blob": "df82c33011d9e043839e1e43b1676439199b4072",
+        "content": "sha256:faa3b6d7857d542788d7b895c17dac159722efee4c8bbbfbb0abf9230415ecd1",
         "locator": {
           "kind": "symbol",
           "name": "StagesLine"
@@ -39,7 +39,25 @@
     },
     {
       "anchor": {
-        "blob": "4979ebd37bd9e43135f22c3a1a92c62f609b92d2",
+        "blob": "df82c33011d9e043839e1e43b1676439199b4072",
+        "content": "sha256:faa3b6d7857d542788d7b895c17dac159722efee4c8bbbfbb0abf9230415ecd1",
+        "locator": {
+          "kind": "symbol",
+          "name": "StagesLine"
+        }
+      },
+      "id": "RLZ-CKVX16",
+      "invariant": "INV-QQKZ9E",
+      "origin": {
+        "handoffEntry": "LRL-R06 B3 — the stages disclosure names its identifiers",
+        "leaf": "261128-LRL-L6"
+      },
+      "rationale": "StagesLine draws the stages panel as a details element; the attribute added here is the only thing that tells the disclosure contract which kind of disclosure this element is, and its absence was the whole defect.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "df82c33011d9e043839e1e43b1676439199b4072",
         "content": "sha256:834f3c55345a71670d0a5c6597210239e12e46455e138199186a70b5e8e757f2",
         "locator": {
           "kind": "symbol",
@@ -62,8 +80,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4979ebd37bd9e43135f22c3a1a92c62f609b92d2",
-            "content": "sha256:ee48261ff2064ee6809c811cedaef4c01b555dd526f64ed38642844cc70737dd",
+            "blob": "df82c33011d9e043839e1e43b1676439199b4072",
+            "content": "sha256:faa3b6d7857d542788d7b895c17dac159722efee4c8bbbfbb0abf9230415ecd1",
             "locator": {
               "kind": "symbol",
               "name": "StagesLine"
@@ -90,7 +108,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4979ebd37bd9e43135f22c3a1a92c62f609b92d2",
+            "blob": "df82c33011d9e043839e1e43b1676439199b4072",
             "content": "sha256:83dbdd9247c8aa05a83de44183761d82c19b208be6d0ed13e4eb5dc64555c228",
             "locator": {
               "kind": "symbol",
@@ -101,7 +119,7 @@
         },
         {
           "anchor": {
-            "blob": "4979ebd37bd9e43135f22c3a1a92c62f609b92d2",
+            "blob": "df82c33011d9e043839e1e43b1676439199b4072",
             "content": "sha256:4633aecfe9189fbbbc44f875ab4978c39f522598aa11f583bc34cada40e0361c",
             "locator": {
               "kind": "symbol",
@@ -117,7 +135,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4979ebd37bd9e43135f22c3a1a92c62f609b92d2",
+            "blob": "df82c33011d9e043839e1e43b1676439199b4072",
             "content": "sha256:834f3c55345a71670d0a5c6597210239e12e46455e138199186a70b5e8e757f2",
             "locator": {
               "kind": "symbol",
@@ -133,7 +151,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4979ebd37bd9e43135f22c3a1a92c62f609b92d2",
+            "blob": "df82c33011d9e043839e1e43b1676439199b4072",
             "content": "sha256:d752e378c0604dff5b444af65a74af2fccfce83b87d5b03e716892c6e60f7f00",
             "locator": {
               "kind": "symbol",

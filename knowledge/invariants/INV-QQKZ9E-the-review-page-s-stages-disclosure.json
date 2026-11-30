@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test"
+    ],
+    "justification": "The disclosure contract's own dashboard cases fail without the attribute and pass with it."
+  },
+  "applicability": "Every details element the review reading column draws.",
+  "conditions": [
+    "The stages disclosure carries data-disclosure=\"identifiers\".",
+    "A disclosure carries only identifiers or provenance, never review content."
+  ],
+  "exclusions": [],
+  "id": "INV-QQKZ9E",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "Four navigation cases red before and green after on the L6 tree; final tree 3a01e7c6: ReviewSurface.navigationTree.test.tsx (2 cases) and the two disclosure-cap cases in ReviewWorkspace.family.test.tsx were 4 failed / 30 passed on the untouched bytes and 34 passed after; broad after 5 files / 89 passed. Transcripts in scratch/worker/f884d137-1852-484e-a9d7-a156e65b0697/b3/."
+      ],
+      "path": "261128-LRL-L6-curator-3a-entries"
+    },
+    "handoffEntry": "LRL-R06 B3 — the stages disclosure names its identifiers",
+    "leaf": "261128-LRL-L6",
+    "task": "261128-LRL"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The review page's stages disclosure carries data-disclosure=\"identifiers\", so every details element the reading column draws satisfies the disclosure contract that admits only identifiers or provenance disclosures and no review content.",
+  "supersedes": [],
+  "title": "The stages disclosure names its identifiers",
+  "writer": {
+    "at": "2026-11-30T02:29:40+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261128-LRL-L6",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "45e84767-ad21-4f0c-86d1-8248bf1084b8",
+    "task": "261128-LRL",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "path": "mcp/src/agents_remember/memory/knowledge_index/parse_cache.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "41b497e9490398fd25d3469979f8c2c1e3b4b6c8",
+        "content": "sha256:6a4cc09d970a3746a2bc43038e8fdc5b4044972343d5dc7ac943616401afba4d",
+        "locator": {
+          "kind": "symbol",
+          "name": "ParseCache._load"
+        }
+      },
+      "id": "RLZ-6HP62A",
+      "invariant": "INV-1ZTJ8B",
+      "origin": {
+        "handoffEntry": "cheaper-index-build",
+        "leaf": "261128-LRL-L6"
+      },
+      "rationale": "Reuses an entry only when its schema, model class, source digest and supplied-field set all match.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "41b497e9490398fd25d3469979f8c2c1e3b4b6c8",
+        "content": "sha256:615c0648c142705d4188baa4fd4eba7539fadd89d1e2fd78d75d2de280d9c0eb",
+        "locator": {
+          "kind": "symbol",
+          "name": "ParseCache._adopt_version"
+        }
+      },
+      "id": "RLZ-8VBW6A",
+      "invariant": "INV-1ZTJ8B",
+      "origin": {
+        "handoffEntry": "cheaper-index-build",
+        "leaf": "261128-LRL-L6"
+      },
+      "rationale": "Drops every entry when the store's shape or the record-model revision moves.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "41b497e9490398fd25d3469979f8c2c1e3b4b6c8",
+        "content": "sha256:f01236063a1ab932f63613a796f75329aa368052a7efc4db025f5a03963b4441",
+        "locator": {
+          "kind": "symbol",
+          "name": "ParseCache"
+        }
+      },
+      "id": "RLZ-EGGR7J",
+      "invariant": "INV-1ZTJ8B",
+      "origin": {
+        "handoffEntry": "cheaper-index-build",
+        "leaf": "261128-LRL-L6"
+      },
+      "rationale": "One store of parsed documents as a parses.store file inside the index cache, opened for a cache build and read before parsing.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "41b497e9490398fd25d3469979f8c2c1e3b4b6c8",
+        "content": "sha256:c00a5dbc5e4678c9f11400a1eeab0d45d2efa2d305c3459577ded2ef102a4155",
+        "locator": {
+          "kind": "symbol",
+          "name": "ParseCache._evict"
+        }
+      },
+      "id": "RLZ-KF85RR",
+      "invariant": "INV-1ZTJ8B",
+      "origin": {
+        "handoffEntry": "cheaper-index-build",
+        "leaf": "261128-LRL-L6"
+      },
+      "rationale": "Evicts least recently used entries down to the retained-byte bound on every flush.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "41b497e9490398fd25d3469979f8c2c1e3b4b6c8",
+        "content": "sha256:f01236063a1ab932f63613a796f75329aa368052a7efc4db025f5a03963b4441",
+        "locator": {
+          "kind": "symbol",
+          "name": "ParseCache"
+        }
+      },
+      "id": "RLZ-M38M47",
+      "invariant": "INV-AVVZAK",
+      "origin": {
+        "handoffEntry": "LRL-R06@v1 §Required behavior — persistent per-blob parse cache",
+        "leaf": "261128-LRL-L6"
+      },
+      "rationale": "ParseCache is the store: it owns the SQLite table keyed by (blob, path, record-model revision), the version row that invalidates the whole store on a model bump, the size sum and LRU eviction that keep it inside its bound, the restricted unpickler that cannot execute code from a payload, and the broken-on-failure state that makes every later lookup a miss; it lives as one parses.store file inside the index cache directory with its own .lock.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {},
+  "schema": "ar-onboarding-file/v1"
+}

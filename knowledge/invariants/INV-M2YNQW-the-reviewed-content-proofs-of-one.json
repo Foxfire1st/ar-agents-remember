@@ -1,0 +1,49 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "The batch reader, the request collector, the frame decoder and the build seam each carry the rule, and four tests compare its answers with the per-proof reader."
+  },
+  "applicability": "Reviewed-content proof resolution during one derived knowledge-index build.",
+  "conditions": [
+    "Each named reviewed tree is listed once and every named blob is read in one Git cat-file batch.",
+    "An object the repository no longer holds is answered absent rather than failing the batch.",
+    "A proof the caller did not name still resolves through the single-blob read."
+  ],
+  "exclusions": [
+    "A proof's answer is unchanged by the batch."
+  ],
+  "id": "INV-M2YNQW",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "Round-4 code PASS on tree 3a01e7c6; earlier round-2 PASS on 9eee83f52ab0; test_the_batched_proof_reads_answer_exactly_as_the_per_proof_reads, test_an_unknown_record_id_is_no_proof_in_either_reader, test_a_missing_blob_is_no_proof_in_either_reader (fabricated missing frame and a git mktree --missing tree), test_the_hint_names_every_proof_the_deriver_asks_for; stage measurement: proof-stage Git processes 1044 (base) to 100 (candidate) on the same tree."
+      ],
+      "path": "261128-LRL-L6-curator-3a-entries"
+    },
+    "handoffEntry": "LRL-R06@v1 §Required behavior — batched proof reads",
+    "leaf": "261128-LRL-L6",
+    "task": "261128-LRL"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The reviewed-content proofs of one build are resolved with one batch read per tree set instead of one Git process per proof: each named reviewed tree is listed once, every named blob is read in a single cat-file batch, an object the repository no longer holds is answered absent rather than failing the batch, a proof the caller did not name still resolves through the single-blob read, and a proof's answer is unchanged.",
+  "supersedes": [],
+  "title": "The build reads its review proofs in one batch",
+  "writer": {
+    "at": "2026-11-30T02:29:40+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261128-LRL-L6",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "45e84767-ad21-4f0c-86d1-8248bf1084b8",
+    "task": "261128-LRL",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

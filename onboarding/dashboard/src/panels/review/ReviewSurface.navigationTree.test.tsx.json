@@ -17,6 +17,40 @@
         "handoffEntry": "curator-BUG-L5-INV-J1DFZS-proofs",
         "leaf": "261112-BUG-L5"
       }
+    },
+    {
+      "anchor": {
+        "blob": "c4badbc5b450c3684735f149ea466a2e8be4accf",
+        "content": "sha256:cebe0d99e61dcfc53f745b00e1a5de18ebd3dc3ad18b4a9c2f50d0c30b680dcf",
+        "locator": {
+          "kind": "symbol",
+          "name": "opens with nothing selected, shows compact changed/all views and filters without disclosure"
+        }
+      },
+      "facet": "The surface's details elements satisfy the disclosure contract without review content.",
+      "id": "PRF-7GC6AH",
+      "invariant": "INV-QQKZ9E",
+      "origin": {
+        "handoffEntry": "LRL-R06 B3 — the stages disclosure names its identifiers",
+        "leaf": "261128-LRL-L6"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c4badbc5b450c3684735f149ea466a2e8be4accf",
+        "content": "sha256:0ac4e4f808dd361d5649074b7d3569b9e72e89040275272430fb13101b5fd9a7",
+        "locator": {
+          "kind": "symbol",
+          "name": "shows the persisted worklist as its own open view and preserves the named subject"
+        }
+      },
+      "facet": "The worklist view's details elements satisfy the disclosure contract.",
+      "id": "PRF-H88FZH",
+      "invariant": "INV-QQKZ9E",
+      "origin": {
+        "handoffEntry": "LRL-R06 B3 — the stages disclosure names its identifiers",
+        "leaf": "261128-LRL-L6"
+      }
     }
   ],
   "realizes": [],

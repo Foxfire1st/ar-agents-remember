@@ -38,6 +38,10 @@ The existing canonical user-settings guard (`mcp/tests/_user_settings_guard.py`)
 
 `test_review_delivered_comparison.py` is now named by the canonical user-settings guard's consumer list and by the portable Node-lockfile fixture's consumer list, which are the two source-derived lists the evidence-lifecycle validator checks for a new governed module. Membership establishes dependency reachability; it does not establish that the module ran.
 
+## Parse-cache test consumer registration
+
+`mcp/tests/test_knowledge_index_parse_cache.py` is declared as an exact consumer of the six existing support and fixture rows the source-derived ownership names: `mcp/tests/_user_settings_guard.py`, `mcp/tests/anchor_fixture_models.py`, `mcp/tests/fixtures/repository_profiles/node/package-lock.json`, `mcp/tests/knowledge_index_test_support.py`, `mcp/tests/knowledge_review_fact_test_support.py` and `mcp/tests/knowledge_rows_test_support.py`. The registration adds no contract or artifact and certifies no invocation.
+
 ## Tool-log cancellation and hook prerequisite consumers
 
 The catalog declares `test_mcp_cancelled_tool_log.py` as an exact consumer of `_user_settings_guard.py`, `curator_coherence_test_support.py`, `tool_answer_l110_rows.py` and the Node fixture lockfile, and `test_git_hook_dashboard_prerequisites.py` as an exact consumer of the settings guard and the lockfile. These are source declarations, not invocation.

@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
+        "blob": "f3e42f52b8b80d9e91c2a44a307777374f31a7ed",
         "content": "sha256:376abb9ce5ed86082039ea6004e91393cec55d7e63efdf36fc3fcd72a50ade56",
         "locator": {
           "kind": "symbol",
@@ -20,8 +20,8 @@
     },
     {
       "anchor": {
-        "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
-        "content": "sha256:166bdaf96e4b06b996673ce835e9ace0071bea9500566992f39169387f712cdb",
+        "blob": "f3e42f52b8b80d9e91c2a44a307777374f31a7ed",
+        "content": "sha256:028dbc895f379ccd1460b867575ee7a8581603c49c33c26dfbf4e0853190fc63",
         "locator": {
           "kind": "symbol",
           "name": "test_failed_build_reaches_all_waiters_and_a_later_lookup_rebuilds"
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
+        "blob": "f3e42f52b8b80d9e91c2a44a307777374f31a7ed",
         "content": "sha256:9ec7f928764387d37dd55e2de4f5d8ccfebc6e30c1a9915682a1b19698ff295c",
         "locator": {
           "kind": "symbol",
@@ -54,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
+        "blob": "f3e42f52b8b80d9e91c2a44a307777374f31a7ed",
         "content": "sha256:93698b9dc10b05dbbc192b425d46a0f7fe047adf53962d20a4e5370a3557bd45",
         "locator": {
           "kind": "symbol",
@@ -71,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
+        "blob": "f3e42f52b8b80d9e91c2a44a307777374f31a7ed",
         "content": "sha256:06814611e535f53d7a45f8efa28ecaef3de7f2260d5c265576c9bf7f4bd5ba11",
         "locator": {
           "kind": "symbol",
@@ -88,8 +88,8 @@
     },
     {
       "anchor": {
-        "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
-        "content": "sha256:22d114d93e8ca15e2880acb623d59e462db015f5785926e7721e788228140597",
+        "blob": "f3e42f52b8b80d9e91c2a44a307777374f31a7ed",
+        "content": "sha256:21498626215c4b1d715ee9765268c7417ea435235479a9cca7e383627c5ae8f5",
         "locator": {
           "kind": "symbol",
           "name": "test_eviction_keeps_registered_and_ambiguous_current_pid_temps"
@@ -105,7 +105,7 @@
     },
     {
       "anchor": {
-        "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
+        "blob": "f3e42f52b8b80d9e91c2a44a307777374f31a7ed",
         "content": "sha256:0a6283662bd22e60f8b821e90bbe9975fb1588ed7e1c7b656d9991ae0d736fcc",
         "locator": {
           "kind": "symbol",
@@ -122,8 +122,8 @@
     },
     {
       "anchor": {
-        "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
-        "content": "sha256:7db07f1f28872c4ee5a0a78774b82641918f58f8faa164138c9a9b9d99073956",
+        "blob": "f3e42f52b8b80d9e91c2a44a307777374f31a7ed",
+        "content": "sha256:d475606c9bb38014b12a02893f9a58c8c7cf480d1bda46ec04319a5d288f0f2a",
         "locator": {
           "kind": "symbol",
           "name": "test_eight_cold_callers_share_one_build"
@@ -139,7 +139,7 @@
     },
     {
       "anchor": {
-        "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
+        "blob": "f3e42f52b8b80d9e91c2a44a307777374f31a7ed",
         "content": "sha256:06814611e535f53d7a45f8efa28ecaef3de7f2260d5c265576c9bf7f4bd5ba11",
         "locator": {
           "kind": "symbol",
@@ -156,8 +156,8 @@
     },
     {
       "anchor": {
-        "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
-        "content": "sha256:1e38ae9071a45fc152f7f06210c2f365b28013ce0a02fdacd92c4161d89c9976",
+        "blob": "f3e42f52b8b80d9e91c2a44a307777374f31a7ed",
+        "content": "sha256:29ce9c68ca6b81b87b0a185f870bf90231c6701b011846a5fd1f702895ac963e",
         "locator": {
           "kind": "symbol",
           "name": "test_unknown_build_private_files_support_real_reads_and_are_not_shared"
@@ -173,8 +173,8 @@
     },
     {
       "anchor": {
-        "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
-        "content": "sha256:7db07f1f28872c4ee5a0a78774b82641918f58f8faa164138c9a9b9d99073956",
+        "blob": "f3e42f52b8b80d9e91c2a44a307777374f31a7ed",
+        "content": "sha256:d475606c9bb38014b12a02893f9a58c8c7cf480d1bda46ec04319a5d288f0f2a",
         "locator": {
           "kind": "symbol",
           "name": "test_eight_cold_callers_share_one_build"
@@ -190,8 +190,8 @@
     },
     {
       "anchor": {
-        "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
-        "content": "sha256:e771f72b50675cf80216c408e5f718e21a62a5b78fd8e6291c7c804da957c9f3",
+        "blob": "f3e42f52b8b80d9e91c2a44a307777374f31a7ed",
+        "content": "sha256:2939504a39067db50f63d39ef80d77120b9f56cb0fa64c6872b38bab8286b0ae",
         "locator": {
           "kind": "symbol",
           "name": "test_two_destinations_build_at_once_under_their_own_locks"
@@ -207,7 +207,7 @@
     },
     {
       "anchor": {
-        "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
+        "blob": "f3e42f52b8b80d9e91c2a44a307777374f31a7ed",
         "content": "sha256:646a39dda3e05822ae0ba0eabf914caaa61e6c5a7a95c38fdfad99cf2292241e",
         "locator": {
           "kind": "symbol",
@@ -224,8 +224,8 @@
     },
     {
       "anchor": {
-        "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
-        "content": "sha256:e771f72b50675cf80216c408e5f718e21a62a5b78fd8e6291c7c804da957c9f3",
+        "blob": "f3e42f52b8b80d9e91c2a44a307777374f31a7ed",
+        "content": "sha256:2939504a39067db50f63d39ef80d77120b9f56cb0fa64c6872b38bab8286b0ae",
         "locator": {
           "kind": "symbol",
           "name": "test_two_destinations_build_at_once_under_their_own_locks"
@@ -241,8 +241,8 @@
     },
     {
       "anchor": {
-        "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
-        "content": "sha256:7db07f1f28872c4ee5a0a78774b82641918f58f8faa164138c9a9b9d99073956",
+        "blob": "f3e42f52b8b80d9e91c2a44a307777374f31a7ed",
+        "content": "sha256:d475606c9bb38014b12a02893f9a58c8c7cf480d1bda46ec04319a5d288f0f2a",
         "locator": {
           "kind": "symbol",
           "name": "test_eight_cold_callers_share_one_build"
@@ -258,7 +258,7 @@
     },
     {
       "anchor": {
-        "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
+        "blob": "f3e42f52b8b80d9e91c2a44a307777374f31a7ed",
         "content": "sha256:06814611e535f53d7a45f8efa28ecaef3de7f2260d5c265576c9bf7f4bd5ba11",
         "locator": {
           "kind": "symbol",
@@ -275,7 +275,7 @@
     },
     {
       "anchor": {
-        "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
+        "blob": "f3e42f52b8b80d9e91c2a44a307777374f31a7ed",
         "content": "sha256:d8fa2c9babe7692f3115dce763048e673789c9d2843d17159c7f3a21c72bf267",
         "locator": {
           "kind": "symbol",
@@ -292,7 +292,7 @@
     },
     {
       "anchor": {
-        "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
+        "blob": "f3e42f52b8b80d9e91c2a44a307777374f31a7ed",
         "content": "sha256:629430044d100948beda413161aa59ce8888923ea60c1f073d5924234d1a2c5d",
         "locator": {
           "kind": "symbol",
@@ -309,7 +309,7 @@
     },
     {
       "anchor": {
-        "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
+        "blob": "f3e42f52b8b80d9e91c2a44a307777374f31a7ed",
         "content": "sha256:c973f6a97d44b66c91fbb798ebc8688720782431f48aa551ddc047b8007d8090",
         "locator": {
           "kind": "symbol",
@@ -326,7 +326,7 @@
     },
     {
       "anchor": {
-        "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
+        "blob": "f3e42f52b8b80d9e91c2a44a307777374f31a7ed",
         "content": "sha256:376abb9ce5ed86082039ea6004e91393cec55d7e63efdf36fc3fcd72a50ade56",
         "locator": {
           "kind": "symbol",
@@ -349,7 +349,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
+            "blob": "f3e42f52b8b80d9e91c2a44a307777374f31a7ed",
             "content": "sha256:93698b9dc10b05dbbc192b425d46a0f7fe047adf53962d20a4e5370a3557bd45",
             "locator": {
               "kind": "symbol",
@@ -365,7 +365,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
+            "blob": "f3e42f52b8b80d9e91c2a44a307777374f31a7ed",
             "content": "sha256:5173bd23384cdd023be1cd9ed2f05fb5923db0b406e8e1b34b952f6ee5791a2a",
             "locator": {
               "kind": "symbol",
@@ -381,7 +381,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
+            "blob": "f3e42f52b8b80d9e91c2a44a307777374f31a7ed",
             "content": "sha256:629430044d100948beda413161aa59ce8888923ea60c1f073d5924234d1a2c5d",
             "locator": {
               "kind": "symbol",
@@ -397,7 +397,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
+            "blob": "f3e42f52b8b80d9e91c2a44a307777374f31a7ed",
             "content": "sha256:d8fa2c9babe7692f3115dce763048e673789c9d2843d17159c7f3a21c72bf267",
             "locator": {
               "kind": "symbol",
@@ -413,8 +413,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
-            "content": "sha256:1e38ae9071a45fc152f7f06210c2f365b28013ce0a02fdacd92c4161d89c9976",
+            "blob": "f3e42f52b8b80d9e91c2a44a307777374f31a7ed",
+            "content": "sha256:29ce9c68ca6b81b87b0a185f870bf90231c6701b011846a5fd1f702895ac963e",
             "locator": {
               "kind": "symbol",
               "name": "test_unknown_build_private_files_support_real_reads_and_are_not_shared"
@@ -429,7 +429,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
+            "blob": "f3e42f52b8b80d9e91c2a44a307777374f31a7ed",
             "content": "sha256:376abb9ce5ed86082039ea6004e91393cec55d7e63efdf36fc3fcd72a50ade56",
             "locator": {
               "kind": "symbol",

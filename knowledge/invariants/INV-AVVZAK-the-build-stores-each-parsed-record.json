@@ -1,0 +1,51 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "The store, the reader seam, the tree walk and the temporary build each carry the rule, and six parse-cache tests prove reuse, invalidation, fallback and the bound."
+  },
+  "applicability": "Every derived knowledge-index build served by the shared index cache.",
+  "conditions": [
+    "A store entry is used only when its schema class, source-byte digest and supplied-field set match the document being parsed.",
+    "A corrupt or foreign entry is forgotten and the document reparsed.",
+    "Any failure of the store itself is a miss that falls back to parsing.",
+    "The store is bounded in retained bytes and evicts its least recently used entries."
+  ],
+  "exclusions": [
+    "It does not change the index rows or a document's meaning.",
+    "It does not store a document that failed to parse."
+  ],
+  "id": "INV-AVVZAK",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "Round-4 code PASS on tree 3a01e7c6 (archive sha256 15c67c3e…); the five earlier candidate-only ids and the writer census id are fixed; test_a_one_document_diff_parses_only_the_document_that_changed, test_a_changed_blob_and_a_moved_path_both_reparse, test_a_parser_version_bump_invalidates_every_entry, test_a_corrupt_or_foreign_entry_is_ignored_and_the_document_reparsed[payload|fields|digest], test_a_store_that_cannot_open_falls_back_to_parsing, test_the_store_evicts_down_to_its_bound; focused 16-file set 311 passed. The store is one <cache>/parses.store file with its own .lock inside the index cache directory."
+      ],
+      "path": "261128-LRL-L6-curator-3a-entries"
+    },
+    "handoffEntry": "LRL-R06@v1 §Required behavior — persistent per-blob parse cache",
+    "leaf": "261128-LRL-L6",
+    "task": "261128-LRL"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The build stores each parsed record keyed by its Git blob id, its path and the record-model revision, in a bounded store as its own file inside the derived-index cache; it consults the entry before parsing and writes it after, an entry is used only when its schema class, source-byte digest and supplied-field set match, a corrupt or foreign entry is forgotten and the document reparsed, and any failure of the store itself is a miss that falls back to parsing.",
+  "supersedes": [],
+  "title": "The build reuses parsed blobs from a bounded store",
+  "writer": {
+    "at": "2026-11-30T02:29:40+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261128-LRL-L6",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "45e84767-ad21-4f0c-86d1-8248bf1084b8",
+    "task": "261128-LRL",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

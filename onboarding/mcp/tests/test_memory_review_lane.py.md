@@ -22,8 +22,11 @@ memory-side configuration, and the cases drive `task_doc_route_review`, `task_do
 - **Independent lane.** `test_memory_record_answer_uses_curator_lane_without_reopening_passed_code` and
   `test_memory_baseline_after_code_pass_is_independent_and_persisted` keep the memory answer and its baseline
   independent of the code pass.
-- **What is bound.** `test_memory_record_only_binds_memory_bytes_not_code_bytes` binds memory bytes only, and
-  `test_memory_lane_strict_reader_and_launch_only_diagnostic_preserve_raw_state` keeps the strict reader and
+- **What is bound.** `test_memory_record_only_binds_memory_bytes_not_code_bytes` binds memory bytes only and
+  freezes `agents_remember.application.task_docs.task_doc_steps.datetime` at `2026-01-01T12:00Z`
+  through `monkeypatch`, so the second-resolution `recordedBy.at` stamp cannot differ by a second
+  boundary; the equality claim is about the round, not about when it ran. The case alongside,
+  `test_memory_lane_strict_reader_and_launch_only_diagnostic_preserve_raw_state`, keeps the strict reader and
   the launch-only diagnostic from rewriting state.
 - **Who may write.** `test_memory_lane_cannot_be_authored_or_erased_by_generic_task_mutations` and
   `test_memory_candidate_authority_uses_contract_or_configured_fallback_only` bound the lane to the contract or

@@ -1,0 +1,331 @@
+{
+  "path": "mcp/tests/test_knowledge_index_parse_cache.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "9084c7e08e92bff29dfe9e938f3bbb66234b0755",
+        "content": "sha256:c0d08adf4ed473542180cfcb938d081d1b27ec74cc691564847f00cabbd79471",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_changed_blob_and_a_moved_path_both_reparse"
+        }
+      },
+      "facet": "A changed blob and a moved path are both misses.",
+      "id": "PRF-1PQ9PK",
+      "invariant": "INV-1ZTJ8B",
+      "origin": {
+        "handoffEntry": "cheaper-index-build",
+        "leaf": "261128-LRL-L6"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "9084c7e08e92bff29dfe9e938f3bbb66234b0755",
+        "content": "sha256:508aaa57ad050d64757ce5a57a2bf75f5558987b47564e9087592b189d3b4351",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_an_unknown_record_id_is_no_proof_in_either_reader"
+        }
+      },
+      "facet": "An unknown record id is no proof in either reader.",
+      "id": "PRF-2FF909",
+      "invariant": "INV-M2YNQW",
+      "origin": {
+        "handoffEntry": "LRL-R06@v1 §Required behavior — batched proof reads",
+        "leaf": "261128-LRL-L6"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "9084c7e08e92bff29dfe9e938f3bbb66234b0755",
+        "content": "sha256:2ea77a9f926dcbb058afb6dd9b533a146c3136096078a1f29f6a7303a2767c74",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_store_that_cannot_open_falls_back_to_parsing"
+        }
+      },
+      "facet": "An unusable store path is a miss and the build still answers.",
+      "id": "PRF-34F7WE",
+      "invariant": "INV-1ZTJ8B",
+      "origin": {
+        "handoffEntry": "cheaper-index-build",
+        "leaf": "261128-LRL-L6"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "9084c7e08e92bff29dfe9e938f3bbb66234b0755",
+        "content": "sha256:838d8fc4d8b3d3bd9f59de1a7a462aa210650e92c730257051a8be04cded61aa",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_store_evicts_down_to_its_bound"
+        }
+      },
+      "facet": "The store evicts least recently used entries down to its retained-byte bound.",
+      "id": "PRF-3RYVGS",
+      "invariant": "INV-1ZTJ8B",
+      "origin": {
+        "handoffEntry": "cheaper-index-build",
+        "leaf": "261128-LRL-L6"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "9084c7e08e92bff29dfe9e938f3bbb66234b0755",
+        "content": "sha256:1c5bfbc7fed3d24d42c5fd9aca5f7cbdfe5321ed629ac49880a1dbd8bdb72641",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_parser_version_bump_invalidates_every_entry"
+        }
+      },
+      "facet": "A record-model revision bump invalidates every stored entry.",
+      "id": "PRF-4ARHC9",
+      "invariant": "INV-AVVZAK",
+      "origin": {
+        "handoffEntry": "LRL-R06@v1 §Required behavior — persistent per-blob parse cache",
+        "leaf": "261128-LRL-L6"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "9084c7e08e92bff29dfe9e938f3bbb66234b0755",
+        "content": "sha256:ccef7ce0ebf97edf0eeacfe59e4748bb0d21bca5a4cad7c38903026120d320cb",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_hint_names_every_proof_the_deriver_asks_for"
+        }
+      },
+      "facet": "The request collector names every proof the deriver later asks for.",
+      "id": "PRF-D7V6M6",
+      "invariant": "INV-1ZTJ8B",
+      "origin": {
+        "handoffEntry": "cheaper-index-build",
+        "leaf": "261128-LRL-L6"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "9084c7e08e92bff29dfe9e938f3bbb66234b0755",
+        "content": "sha256:95e20225106613414bcf64a835150e6015708e33a4980b2f746348b70227cf0a",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_corrupt_or_foreign_entry_is_ignored_and_the_document_reparsed"
+        }
+      },
+      "facet": "A corrupt or foreign payload is a miss and the document is parsed.",
+      "id": "PRF-DWQMR2",
+      "invariant": "INV-AVVZAK",
+      "origin": {
+        "handoffEntry": "LRL-R06@v1 §Required behavior — persistent per-blob parse cache",
+        "leaf": "261128-LRL-L6"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "9084c7e08e92bff29dfe9e938f3bbb66234b0755",
+        "content": "sha256:1c5bfbc7fed3d24d42c5fd9aca5f7cbdfe5321ed629ac49880a1dbd8bdb72641",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_parser_version_bump_invalidates_every_entry"
+        }
+      },
+      "facet": "A record-model revision bump invalidates every stored entry.",
+      "id": "PRF-F7GFWK",
+      "invariant": "INV-1ZTJ8B",
+      "origin": {
+        "handoffEntry": "cheaper-index-build",
+        "leaf": "261128-LRL-L6"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "9084c7e08e92bff29dfe9e938f3bbb66234b0755",
+        "content": "sha256:c7f4352af78cf62c3fa5f29cff571d2230bb24fd80dd6e869d00d18e6b96b730",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_one_document_diff_parses_only_the_document_that_changed"
+        }
+      },
+      "facet": "A one-document tree diff reuses every unchanged parse and parses only the changed document, and the cached rows equal the uncached rows.",
+      "id": "PRF-GW6VF0",
+      "invariant": "INV-1ZTJ8B",
+      "origin": {
+        "handoffEntry": "cheaper-index-build",
+        "leaf": "261128-LRL-L6"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "9084c7e08e92bff29dfe9e938f3bbb66234b0755",
+        "content": "sha256:ccef7ce0ebf97edf0eeacfe59e4748bb0d21bca5a4cad7c38903026120d320cb",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_hint_names_every_proof_the_deriver_asks_for"
+        }
+      },
+      "facet": "The request collector names every proof the deriver later asks for.",
+      "id": "PRF-KNH5KS",
+      "invariant": "INV-M2YNQW",
+      "origin": {
+        "handoffEntry": "LRL-R06@v1 §Required behavior — batched proof reads",
+        "leaf": "261128-LRL-L6"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "9084c7e08e92bff29dfe9e938f3bbb66234b0755",
+        "content": "sha256:95e20225106613414bcf64a835150e6015708e33a4980b2f746348b70227cf0a",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_corrupt_or_foreign_entry_is_ignored_and_the_document_reparsed"
+        }
+      },
+      "facet": "A corrupt or foreign payload is a miss and the document is parsed.",
+      "id": "PRF-S957YH",
+      "invariant": "INV-1ZTJ8B",
+      "origin": {
+        "handoffEntry": "cheaper-index-build",
+        "leaf": "261128-LRL-L6"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "9084c7e08e92bff29dfe9e938f3bbb66234b0755",
+        "content": "sha256:c2812c40041f3039b193c53e28a7824996556201d4d94e4c422136d086a1086b",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_batched_proof_reads_answer_exactly_as_the_per_proof_reads"
+        }
+      },
+      "facet": "The batched reader and the single-blob reader answer the same pairs, including a pair the hint omits.",
+      "id": "PRF-SFZ2A7",
+      "invariant": "INV-1ZTJ8B",
+      "origin": {
+        "handoffEntry": "cheaper-index-build",
+        "leaf": "261128-LRL-L6"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "9084c7e08e92bff29dfe9e938f3bbb66234b0755",
+        "content": "sha256:453cc58daaba0656ed4cc37a4c36173143d56817e471f586a30104a9f23445df",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_missing_blob_is_no_proof_in_either_reader"
+        }
+      },
+      "facet": "A missing object is no proof in either reader, and the batch stays aligned.",
+      "id": "PRF-SM01BW",
+      "invariant": "INV-M2YNQW",
+      "origin": {
+        "handoffEntry": "LRL-R06@v1 §Required behavior — batched proof reads",
+        "leaf": "261128-LRL-L6"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "9084c7e08e92bff29dfe9e938f3bbb66234b0755",
+        "content": "sha256:838d8fc4d8b3d3bd9f59de1a7a462aa210650e92c730257051a8be04cded61aa",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_store_evicts_down_to_its_bound"
+        }
+      },
+      "facet": "The store evicts least recently used entries down to its retained-byte bound.",
+      "id": "PRF-V7MDET",
+      "invariant": "INV-AVVZAK",
+      "origin": {
+        "handoffEntry": "LRL-R06@v1 §Required behavior — persistent per-blob parse cache",
+        "leaf": "261128-LRL-L6"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "9084c7e08e92bff29dfe9e938f3bbb66234b0755",
+        "content": "sha256:c7f4352af78cf62c3fa5f29cff571d2230bb24fd80dd6e869d00d18e6b96b730",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_one_document_diff_parses_only_the_document_that_changed"
+        }
+      },
+      "facet": "A one-document tree diff reuses every unchanged parse and parses only the changed document, and the cached rows equal the uncached rows.",
+      "id": "PRF-XE34TS",
+      "invariant": "INV-AVVZAK",
+      "origin": {
+        "handoffEntry": "LRL-R06@v1 §Required behavior — persistent per-blob parse cache",
+        "leaf": "261128-LRL-L6"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "9084c7e08e92bff29dfe9e938f3bbb66234b0755",
+        "content": "sha256:c0d08adf4ed473542180cfcb938d081d1b27ec74cc691564847f00cabbd79471",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_changed_blob_and_a_moved_path_both_reparse"
+        }
+      },
+      "facet": "A changed blob and a moved path are both misses.",
+      "id": "PRF-XJS1RH",
+      "invariant": "INV-AVVZAK",
+      "origin": {
+        "handoffEntry": "LRL-R06@v1 §Required behavior — persistent per-blob parse cache",
+        "leaf": "261128-LRL-L6"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "9084c7e08e92bff29dfe9e938f3bbb66234b0755",
+        "content": "sha256:c7f4352af78cf62c3fa5f29cff571d2230bb24fd80dd6e869d00d18e6b96b730",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_one_document_diff_parses_only_the_document_that_changed"
+        }
+      },
+      "facet": "A one-document tree diff reuses the unchanged parses, and the cached rows equal the uncached rows.",
+      "id": "PRF-Y3MWTZ",
+      "invariant": "INV-9PJKKB",
+      "origin": {
+        "handoffEntry": "LRL-R06@v1 §Measurement — the index is unchanged and the cheaper build is reported",
+        "leaf": "261128-LRL-L6"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "9084c7e08e92bff29dfe9e938f3bbb66234b0755",
+        "content": "sha256:c2812c40041f3039b193c53e28a7824996556201d4d94e4c422136d086a1086b",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_batched_proof_reads_answer_exactly_as_the_per_proof_reads"
+        }
+      },
+      "facet": "The batched reader and the single-blob reader answer the same pairs, including a pair the hint omits.",
+      "id": "PRF-Y45WKB",
+      "invariant": "INV-M2YNQW",
+      "origin": {
+        "handoffEntry": "LRL-R06@v1 §Required behavior — batched proof reads",
+        "leaf": "261128-LRL-L6"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "9084c7e08e92bff29dfe9e938f3bbb66234b0755",
+        "content": "sha256:2ea77a9f926dcbb058afb6dd9b533a146c3136096078a1f29f6a7303a2767c74",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_store_that_cannot_open_falls_back_to_parsing"
+        }
+      },
+      "facet": "An unusable store path is a miss and the build still answers.",
+      "id": "PRF-YGHZVQ",
+      "invariant": "INV-AVVZAK",
+      "origin": {
+        "handoffEntry": "LRL-R06@v1 §Required behavior — persistent per-blob parse cache",
+        "leaf": "261128-LRL-L6"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {},
+  "schema": "ar-onboarding-file/v1"
+}
