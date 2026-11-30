@@ -3,80 +3,34 @@
   "proves": [
     {
       "anchor": {
-        "blob": "d6c0ae916100f439f62d8cf495f81de8c6c65f65",
-        "content": "sha256:f54a10906ebc85e48535cb057e569294d10893ba22a04a909c470e7a9f03b4c7",
+        "blob": "dc8fcbdc60c463f5576e33e943871de6bea7e22d",
+        "content": "sha256:77ca4e53665e0bc7ea2b4dbc7a50c1ea021d8f2c03c5ad1bb412fd2cd3a7babf",
         "locator": {
           "kind": "symbol",
-          "name": "test_a_bootstrap_start_answers_with_its_seat_and_the_place_it_is_continued"
+          "name": "test_an_unbound_bootstrap_start_refuses_with_the_dashboard_pointer"
         }
       },
-      "facet": "The answer carries the started agent identity and the host's chat route for that seat.",
-      "id": "PRF-VZEYSS",
-      "invariant": "INV-0GPNBS",
+      "facet": "an unbound Bootstrap start answers caller-has-no-binding with a dashboard next action and writes no launch or receipt",
+      "id": "PRF-BSGM7C",
+      "invariant": "INV-85VB61",
       "origin": {
-        "handoffEntry": "L188-B02",
-        "leaf": "260928-MIK-L188"
-      }
-    },
-    {
-      "anchor": {
-        "blob": "d6c0ae916100f439f62d8cf495f81de8c6c65f65",
-        "content": "sha256:5a005f7655f2b922f2038d1ccbde5a2df48bf4248428ebb271bcb13224d15534",
-        "locator": {
-          "kind": "symbol",
-          "name": "FreeSeatOverrideTests.test_real_session_client_info_arrives_via_injected_context"
-        }
-      },
-      "facet": "Verifies a real MCP session's client_info.name reaches role_start via injected Context while ctx stays absent from inputSchema and outside-request calls return None.",
-      "id": "PRF-W0ZVFA",
-      "invariant": "INV-82K3AM",
-      "origin": {
-        "handoffEntry": "DEP-R03@v2-R5-explicit-context",
-        "leaf": "261125-DEP-L3"
+        "handoffEntry": "E-85VB61",
+        "leaf": "261130-FEA-L1"
       }
     }
   ],
   "realizes": [],
   "references": {
-    "1": {
-      "note": "A start answers with the seat it made and the address at which the user continues it, and a repeat reconciles that seat.",
+    "4": {
+      "note": "An unbound Bootstrap start refuses with `caller-has-no-binding` and a dashboard next action, and writes no launch or receipt.",
       "targets": [
         {
           "anchor": {
-            "blob": "d6c0ae916100f439f62d8cf495f81de8c6c65f65",
-            "content": "sha256:8f4d5dc8ecad59350b1ae8c913671857ea4507e587bf168da472c9deb9ffb131",
+            "blob": "dc8fcbdc60c463f5576e33e943871de6bea7e22d",
+            "content": "sha256:77ca4e53665e0bc7ea2b4dbc7a50c1ea021d8f2c03c5ad1bb412fd2cd3a7babf",
             "locator": {
-              "kind": "file"
-            }
-          },
-          "kind": "test"
-        }
-      ]
-    },
-    "2": {
-      "note": "A model-only choice binds the caller's own harness, and an unoffered model is refused before a seat exists.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "d6c0ae916100f439f62d8cf495f81de8c6c65f65",
-            "content": "sha256:8f4d5dc8ecad59350b1ae8c913671857ea4507e587bf168da472c9deb9ffb131",
-            "locator": {
-              "kind": "file"
-            }
-          },
-          "kind": "test"
-        }
-      ]
-    },
-    "3": {
-      "note": "A preparation refusal reports the files already written and each returned effect's identity.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "d6c0ae916100f439f62d8cf495f81de8c6c65f65",
-            "content": "sha256:8f4d5dc8ecad59350b1ae8c913671857ea4507e587bf168da472c9deb9ffb131",
-            "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_an_unbound_bootstrap_start_refuses_with_the_dashboard_pointer"
             }
           },
           "kind": "test"

@@ -1106,27 +1106,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fdfe00e4159d2c80677bfa363263e414f93827e3",
-            "content": "sha256:ce161272614d41159cb2cd2461007466b8db6bf4c3ad9725c46b82b598305c20",
+            "blob": "7d683af08e6c03ed01997cd5badcd6eb096d6670",
+            "content": "sha256:05279159a737e3c19903fb904805f54ec7f621d3b6368e34ebe25864935524f8",
             "locator": {
-              "end": 70,
-              "kind": "line_range",
-              "start": 53
+              "kind": "file"
             },
-            "path": "mcp/src/agents_remember/models/role_launcher.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "fdfe00e4159d2c80677bfa363263e414f93827e3",
-            "content": "sha256:c2c351ee65b4c89f84a4ae83a1a7909911c43bdd9d2c693d59aa4d2da387cfb5",
-            "locator": {
-              "end": 37,
-              "kind": "line_range",
-              "start": 23
-            },
-            "path": "mcp/src/agents_remember/models/role_launcher.py"
+            "path": "skills/l-01-agent-lifecycles/core/launcher.md"
           },
           "kind": "code"
         }
@@ -1955,40 +1940,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5c00de98823ae8d0ddbdd099bf55902a15dcf453",
-            "content": "sha256:52a4ace12d610e0b0651a58e95476725c948aebc08f70cbeaf6341482e6192f2",
+            "blob": "7d683af08e6c03ed01997cd5badcd6eb096d6670",
+            "content": "sha256:05279159a737e3c19903fb904805f54ec7f621d3b6368e34ebe25864935524f8",
             "locator": {
-              "end": 22,
-              "kind": "line_range",
-              "start": 22
+              "kind": "file"
             },
             "path": "skills/l-01-agent-lifecycles/core/launcher.md"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "f70363567f07a71c94b751d9c61b9064ae21ddf3",
-            "content": "sha256:e4d89780ab73efbe5409eca12711de948ef2495c51d5d6f01f78e88351c8d71e",
-            "locator": {
-              "end": 45,
-              "kind": "line_range",
-              "start": 39
-            },
-            "path": "skills/l-01-agent-lifecycles/core/authority.md"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "5c446e0e56c975def7f7c46e665a1a7c8b07ba41",
-            "content": "sha256:f6cad09e64771c0562f477176bbac5e6e3164496fcb291278e0e64b4a8f49f9a",
-            "locator": {
-              "end": 115,
-              "kind": "line_range",
-              "start": 109
-            },
-            "path": "docs/roles.md"
           },
           "kind": "code"
         }

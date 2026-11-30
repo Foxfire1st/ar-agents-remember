@@ -10,16 +10,15 @@
   "deferrals": [
     {
       "condition": {
-        "file": "docs/reference/mcp-tools.md",
-        "note": "Update docs/reference/mcp-tools.md line 31 from 4,000-token ceiling to 5,000-token ceiling for knowledge_read and note post-landing brief refresh where appropriate."
+        "file": "docs/reference/mcp-tools.md"
       },
-      "createdAt": "2026-11-28T12:45:48.703954Z",
-      "createdByLeaf": "261125-DEP-L5",
-      "fileBlob": "b0e0cf1a44defd5c3e9da0782332e05203a74936",
-      "id": "DFR-3XCXXZ",
+      "createdAt": "2026-11-30T23:13:32.111473Z",
+      "createdByLeaf": "261130-FEA-L1",
+      "fileBlob": "91eda7de306be400c0cf564e2c08bd77b92c7299",
+      "id": "DFR-ERFG3Z",
       "owner": "261112-KNO",
       "passage": "docs/reference/mcp-tools.md line 31 (4,000-token higher bound ceiling)",
-      "reason": "DEP-R05a@v1 updated docs/reference/mcp-tools.md for Wave 1a compact projections and refusal guards without modifying the unrelated line 31 4,000-token higher bound ceiling passage; re-deferred onto the updated blob without lifting."
+      "reason": "The line sync moved docs/reference/mcp-tools.md; re-defer the known passage onto the current candidate blob without editing it. The prior task's confirmation stands."
     }
   ],
   "document": "docs/reference/mcp-tools.md",
@@ -32,7 +31,7 @@
     "leaf": "260928-MIK-L204",
     "task": "260928-MIK"
   },
-  "revision": 37,
+  "revision": 39,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -438,14 +437,17 @@
     }
   ],
   "writer": {
-    "at": "2026-11-28T14:24:18+01:00",
+    "at": "2026-12-01T00:13:30+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261125-DEP-L5",
-    "model": "gemini-4-neon-high",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261130-FEA-L1",
+    "model": "opencode-go:deepseek-v4.1-flash",
     "role": "curator",
-    "seat": "1345d655-dba6-5cae-8bd2-12bc88257e85",
-    "task": "261125-DEP"
+    "seat": "b53eb1fd-a9e5-4799-b90b-95cb3d71fb90",
+    "task": "261130-FEA",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
   }
 }

@@ -39,6 +39,7 @@ The byte-equal package copy is a distribution carrier, not an independent role, 
 
 
 
+
 - A hand-over counts only on a reply naming its exact object; busy refusals are retried. [3]
 
 

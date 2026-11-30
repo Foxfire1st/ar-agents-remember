@@ -8544,64 +8544,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3c6e0239bfeaad43239f0725759b605a205ed12e",
-            "content": "sha256:2a5e9d595f1ee2ad790399ca7aa759685160aa2a88ccbdf5aa46ae57daf3b122",
-            "locator": {
-              "end": 88,
-              "kind": "line_range",
-              "start": 8
-            },
-            "path": "docs/design/python-pytest-bootstrap.md"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "12df9eb6ff6f77f6562e679634a7e61591789d15",
-            "content": "sha256:a45f05c153d1b724bd7bfe5527b5534499d94b58cd5742e0a22db07b37cb65f7",
-            "locator": {
-              "end": 371,
-              "kind": "line_range",
-              "start": 370
-            },
-            "path": "pyproject.toml"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "12df9eb6ff6f77f6562e679634a7e61591789d15",
-            "content": "sha256:c94d379927cda9a0cfaf2b1a1c2f5d8e2020e4e0d2e51359dad9fcac5237d8a8",
-            "locator": {
-              "end": 125,
-              "kind": "line_range",
-              "start": 120
-            },
-            "path": "pyproject.toml"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "c83ccfb416cc0fac4eeea3355022aa20f9dc61c6",
-            "content": "sha256:a07d0b7752834084edfa9ee8e773f0d6988d3bae408759c2e909618c7eef8806",
-            "locator": {
-              "end": 142,
-              "kind": "line_range",
-              "start": 137
-            },
-            "path": "AGENTS.md"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "6a630140b5e905d2d3478038049fb8d58c5b8c39",
-            "content": "sha256:8ae8a77149d86e212c23d4c52ba3924e615328930861ac1b0c4d3a8c3c3cbd33",
+            "blob": "76cb476bd7765cc0ce0dbe8b94a55df15b42f404",
+            "content": "sha256:60e7e3ba45e3e8d39ee80c82eb5806b5bd957400fff2e8d08a88f719ea21d050",
             "locator": {
               "kind": "file"
             },
-            "path": "mcp/tests/test_landing_report.py"
+            "path": "mcp/tests/test_paseo_role_tools_start.py"
           },
           "kind": "test"
         }
@@ -8612,66 +8560,14 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6a630140b5e905d2d3478038049fb8d58c5b8c39",
-            "content": "sha256:dd0d4c5b78ed289a5fb0037292c7047363bc97432be49facd32bdb1da7211fe1",
-            "locator": {
-              "end": 773,
-              "kind": "line_range",
-              "start": 81
-            },
-            "path": "mcp/tests/test_landing_report.py"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "12df9eb6ff6f77f6562e679634a7e61591789d15",
-            "content": "sha256:a45f05c153d1b724bd7bfe5527b5534499d94b58cd5742e0a22db07b37cb65f7",
-            "locator": {
-              "end": 371,
-              "kind": "line_range",
-              "start": 370
-            },
-            "path": "pyproject.toml"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "12df9eb6ff6f77f6562e679634a7e61591789d15",
-            "content": "sha256:c94d379927cda9a0cfaf2b1a1c2f5d8e2020e4e0d2e51359dad9fcac5237d8a8",
-            "locator": {
-              "end": 125,
-              "kind": "line_range",
-              "start": 120
-            },
-            "path": "pyproject.toml"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "c83ccfb416cc0fac4eeea3355022aa20f9dc61c6",
-            "content": "sha256:a07d0b7752834084edfa9ee8e773f0d6988d3bae408759c2e909618c7eef8806",
-            "locator": {
-              "end": 142,
-              "kind": "line_range",
-              "start": 137
-            },
-            "path": "AGENTS.md"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "3c6e0239bfeaad43239f0725759b605a205ed12e",
-            "content": "sha256:90329b2fbca51ed4d927deda8f373c4a35b82e1b2df24b952d8d7ac92c8f07fa",
+            "blob": "76cb476bd7765cc0ce0dbe8b94a55df15b42f404",
+            "content": "sha256:60e7e3ba45e3e8d39ee80c82eb5806b5bd957400fff2e8d08a88f719ea21d050",
             "locator": {
               "kind": "file"
             },
-            "path": "docs/design/python-pytest-bootstrap.md"
+            "path": "mcp/tests/test_paseo_role_tools_start.py"
           },
-          "kind": "code"
+          "kind": "test"
         }
       ]
     },
@@ -8680,53 +8576,14 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6a630140b5e905d2d3478038049fb8d58c5b8c39",
-            "content": "sha256:dd0d4c5b78ed289a5fb0037292c7047363bc97432be49facd32bdb1da7211fe1",
-            "locator": {
-              "end": 773,
-              "kind": "line_range",
-              "start": 81
-            },
-            "path": "mcp/tests/test_landing_report.py"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "3c6e0239bfeaad43239f0725759b605a205ed12e",
-            "content": "sha256:2a5e9d595f1ee2ad790399ca7aa759685160aa2a88ccbdf5aa46ae57daf3b122",
-            "locator": {
-              "end": 88,
-              "kind": "line_range",
-              "start": 8
-            },
-            "path": "docs/design/python-pytest-bootstrap.md"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "c83ccfb416cc0fac4eeea3355022aa20f9dc61c6",
-            "content": "sha256:a07d0b7752834084edfa9ee8e773f0d6988d3bae408759c2e909618c7eef8806",
-            "locator": {
-              "end": 142,
-              "kind": "line_range",
-              "start": 137
-            },
-            "path": "AGENTS.md"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "12df9eb6ff6f77f6562e679634a7e61591789d15",
-            "content": "sha256:f07a3ba9cee17b720f70bc5892678231981209f3fb15cc27dc7c73dcb244fd47",
+            "blob": "76cb476bd7765cc0ce0dbe8b94a55df15b42f404",
+            "content": "sha256:60e7e3ba45e3e8d39ee80c82eb5806b5bd957400fff2e8d08a88f719ea21d050",
             "locator": {
               "kind": "file"
             },
-            "path": "pyproject.toml"
+            "path": "mcp/tests/test_paseo_role_tools_start.py"
           },
-          "kind": "code"
+          "kind": "test"
         }
       ]
     },
@@ -8735,53 +8592,14 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6a630140b5e905d2d3478038049fb8d58c5b8c39",
-            "content": "sha256:dd0d4c5b78ed289a5fb0037292c7047363bc97432be49facd32bdb1da7211fe1",
-            "locator": {
-              "end": 773,
-              "kind": "line_range",
-              "start": 81
-            },
-            "path": "mcp/tests/test_landing_report.py"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "3c6e0239bfeaad43239f0725759b605a205ed12e",
-            "content": "sha256:2a5e9d595f1ee2ad790399ca7aa759685160aa2a88ccbdf5aa46ae57daf3b122",
-            "locator": {
-              "end": 88,
-              "kind": "line_range",
-              "start": 8
-            },
-            "path": "docs/design/python-pytest-bootstrap.md"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "c83ccfb416cc0fac4eeea3355022aa20f9dc61c6",
-            "content": "sha256:a07d0b7752834084edfa9ee8e773f0d6988d3bae408759c2e909618c7eef8806",
-            "locator": {
-              "end": 142,
-              "kind": "line_range",
-              "start": 137
-            },
-            "path": "AGENTS.md"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "12df9eb6ff6f77f6562e679634a7e61591789d15",
-            "content": "sha256:f07a3ba9cee17b720f70bc5892678231981209f3fb15cc27dc7c73dcb244fd47",
+            "blob": "76cb476bd7765cc0ce0dbe8b94a55df15b42f404",
+            "content": "sha256:60e7e3ba45e3e8d39ee80c82eb5806b5bd957400fff2e8d08a88f719ea21d050",
             "locator": {
               "kind": "file"
             },
-            "path": "pyproject.toml"
+            "path": "mcp/tests/test_paseo_role_tools_start.py"
           },
-          "kind": "code"
+          "kind": "test"
         }
       ]
     },
@@ -8822,64 +8640,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3c6e0239bfeaad43239f0725759b605a205ed12e",
-            "content": "sha256:2a5e9d595f1ee2ad790399ca7aa759685160aa2a88ccbdf5aa46ae57daf3b122",
-            "locator": {
-              "end": 88,
-              "kind": "line_range",
-              "start": 8
-            },
-            "path": "docs/design/python-pytest-bootstrap.md"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "12df9eb6ff6f77f6562e679634a7e61591789d15",
-            "content": "sha256:a45f05c153d1b724bd7bfe5527b5534499d94b58cd5742e0a22db07b37cb65f7",
-            "locator": {
-              "end": 371,
-              "kind": "line_range",
-              "start": 370
-            },
-            "path": "pyproject.toml"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "12df9eb6ff6f77f6562e679634a7e61591789d15",
-            "content": "sha256:c94d379927cda9a0cfaf2b1a1c2f5d8e2020e4e0d2e51359dad9fcac5237d8a8",
-            "locator": {
-              "end": 125,
-              "kind": "line_range",
-              "start": 120
-            },
-            "path": "pyproject.toml"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "c83ccfb416cc0fac4eeea3355022aa20f9dc61c6",
-            "content": "sha256:a07d0b7752834084edfa9ee8e773f0d6988d3bae408759c2e909618c7eef8806",
-            "locator": {
-              "end": 142,
-              "kind": "line_range",
-              "start": 137
-            },
-            "path": "AGENTS.md"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "6a630140b5e905d2d3478038049fb8d58c5b8c39",
-            "content": "sha256:8ae8a77149d86e212c23d4c52ba3924e615328930861ac1b0c4d3a8c3c3cbd33",
+            "blob": "76cb476bd7765cc0ce0dbe8b94a55df15b42f404",
+            "content": "sha256:60e7e3ba45e3e8d39ee80c82eb5806b5bd957400fff2e8d08a88f719ea21d050",
             "locator": {
               "kind": "file"
             },
-            "path": "mcp/tests/test_landing_report.py"
+            "path": "mcp/tests/test_paseo_role_tools_start.py"
           },
           "kind": "test"
         }
@@ -8890,66 +8656,14 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6a630140b5e905d2d3478038049fb8d58c5b8c39",
-            "content": "sha256:dd0d4c5b78ed289a5fb0037292c7047363bc97432be49facd32bdb1da7211fe1",
-            "locator": {
-              "end": 773,
-              "kind": "line_range",
-              "start": 81
-            },
-            "path": "mcp/tests/test_landing_report.py"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "12df9eb6ff6f77f6562e679634a7e61591789d15",
-            "content": "sha256:a45f05c153d1b724bd7bfe5527b5534499d94b58cd5742e0a22db07b37cb65f7",
-            "locator": {
-              "end": 371,
-              "kind": "line_range",
-              "start": 370
-            },
-            "path": "pyproject.toml"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "12df9eb6ff6f77f6562e679634a7e61591789d15",
-            "content": "sha256:c94d379927cda9a0cfaf2b1a1c2f5d8e2020e4e0d2e51359dad9fcac5237d8a8",
-            "locator": {
-              "end": 125,
-              "kind": "line_range",
-              "start": 120
-            },
-            "path": "pyproject.toml"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "c83ccfb416cc0fac4eeea3355022aa20f9dc61c6",
-            "content": "sha256:a07d0b7752834084edfa9ee8e773f0d6988d3bae408759c2e909618c7eef8806",
-            "locator": {
-              "end": 142,
-              "kind": "line_range",
-              "start": 137
-            },
-            "path": "AGENTS.md"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "3c6e0239bfeaad43239f0725759b605a205ed12e",
-            "content": "sha256:90329b2fbca51ed4d927deda8f373c4a35b82e1b2df24b952d8d7ac92c8f07fa",
+            "blob": "76cb476bd7765cc0ce0dbe8b94a55df15b42f404",
+            "content": "sha256:60e7e3ba45e3e8d39ee80c82eb5806b5bd957400fff2e8d08a88f719ea21d050",
             "locator": {
               "kind": "file"
             },
-            "path": "docs/design/python-pytest-bootstrap.md"
+            "path": "mcp/tests/test_paseo_role_tools_start.py"
           },
-          "kind": "code"
+          "kind": "test"
         }
       ]
     },
@@ -8958,53 +8672,14 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6a630140b5e905d2d3478038049fb8d58c5b8c39",
-            "content": "sha256:dd0d4c5b78ed289a5fb0037292c7047363bc97432be49facd32bdb1da7211fe1",
-            "locator": {
-              "end": 773,
-              "kind": "line_range",
-              "start": 81
-            },
-            "path": "mcp/tests/test_landing_report.py"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "3c6e0239bfeaad43239f0725759b605a205ed12e",
-            "content": "sha256:2a5e9d595f1ee2ad790399ca7aa759685160aa2a88ccbdf5aa46ae57daf3b122",
-            "locator": {
-              "end": 88,
-              "kind": "line_range",
-              "start": 8
-            },
-            "path": "docs/design/python-pytest-bootstrap.md"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "c83ccfb416cc0fac4eeea3355022aa20f9dc61c6",
-            "content": "sha256:a07d0b7752834084edfa9ee8e773f0d6988d3bae408759c2e909618c7eef8806",
-            "locator": {
-              "end": 142,
-              "kind": "line_range",
-              "start": 137
-            },
-            "path": "AGENTS.md"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "12df9eb6ff6f77f6562e679634a7e61591789d15",
-            "content": "sha256:f07a3ba9cee17b720f70bc5892678231981209f3fb15cc27dc7c73dcb244fd47",
+            "blob": "76cb476bd7765cc0ce0dbe8b94a55df15b42f404",
+            "content": "sha256:60e7e3ba45e3e8d39ee80c82eb5806b5bd957400fff2e8d08a88f719ea21d050",
             "locator": {
               "kind": "file"
             },
-            "path": "pyproject.toml"
+            "path": "mcp/tests/test_paseo_role_tools_start.py"
           },
-          "kind": "code"
+          "kind": "test"
         }
       ]
     },
@@ -9013,53 +8688,14 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6a630140b5e905d2d3478038049fb8d58c5b8c39",
-            "content": "sha256:dd0d4c5b78ed289a5fb0037292c7047363bc97432be49facd32bdb1da7211fe1",
-            "locator": {
-              "end": 773,
-              "kind": "line_range",
-              "start": 81
-            },
-            "path": "mcp/tests/test_landing_report.py"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "3c6e0239bfeaad43239f0725759b605a205ed12e",
-            "content": "sha256:2a5e9d595f1ee2ad790399ca7aa759685160aa2a88ccbdf5aa46ae57daf3b122",
-            "locator": {
-              "end": 88,
-              "kind": "line_range",
-              "start": 8
-            },
-            "path": "docs/design/python-pytest-bootstrap.md"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "c83ccfb416cc0fac4eeea3355022aa20f9dc61c6",
-            "content": "sha256:a07d0b7752834084edfa9ee8e773f0d6988d3bae408759c2e909618c7eef8806",
-            "locator": {
-              "end": 142,
-              "kind": "line_range",
-              "start": 137
-            },
-            "path": "AGENTS.md"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "12df9eb6ff6f77f6562e679634a7e61591789d15",
-            "content": "sha256:f07a3ba9cee17b720f70bc5892678231981209f3fb15cc27dc7c73dcb244fd47",
+            "blob": "76cb476bd7765cc0ce0dbe8b94a55df15b42f404",
+            "content": "sha256:60e7e3ba45e3e8d39ee80c82eb5806b5bd957400fff2e8d08a88f719ea21d050",
             "locator": {
               "kind": "file"
             },
-            "path": "pyproject.toml"
+            "path": "mcp/tests/test_paseo_role_tools_start.py"
           },
-          "kind": "code"
+          "kind": "test"
         }
       ]
     },
@@ -11017,40 +10653,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c83ccfb416cc0fac4eeea3355022aa20f9dc61c6",
-            "content": "sha256:e15eee777a36b82097f8c457084770fb81729645426ab7ce3e3d975981597acd",
+            "blob": "76cb476bd7765cc0ce0dbe8b94a55df15b42f404",
+            "content": "sha256:60e7e3ba45e3e8d39ee80c82eb5806b5bd957400fff2e8d08a88f719ea21d050",
             "locator": {
-              "end": 154,
-              "kind": "line_range",
-              "start": 137
+              "kind": "file"
             },
-            "path": "AGENTS.md"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "242fa9628c1d0e80773a8a2964188677c544f8e3",
-            "content": "sha256:013ed1fd3dd7833f4de10bb34a713396dfe6ad4b52f0092864f0a22d8a6b74b6",
-            "locator": {
-              "end": 991,
-              "kind": "line_range",
-              "start": 956
-            },
-            "path": "mcp/tests/test_evidence_catalog_canonical_form.py"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "f40a3a8a81aedab18a40612b4b76c14ee44e0a88",
-            "content": "sha256:9bbfb09d0b16b067a99d7a25949ea7efe69ba7382ea8eff5a2f51f14ba396695",
-            "locator": {
-              "end": 356,
-              "kind": "line_range",
-              "start": 350
-            },
-            "path": "mcp/tests/test_suite_load_independence.py"
+            "path": "mcp/tests/test_paseo_role_tools_start.py"
           },
           "kind": "test"
         }

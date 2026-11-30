@@ -145,14 +145,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "532cb568b8b42c4f4519a1d95ae9949991b4d47a",
-            "content": "sha256:7fd82a87cd1a73540efe6632a25f2c2b0a298ae7b96f86946f91e27d5e24875f",
+            "blob": "4b436b7020b6b03ff25f7505439740836c318ab6",
+            "content": "sha256:70d2295effbf3522843c1a59753449bf2ef8926bd525399d1aa64cb69d1b02b1",
             "locator": {
-              "end": 386,
-              "kind": "line_range",
-              "start": 341
-            },
-            "path": "dashboard/src/cockpit/roleLaunchModel.ts"
+              "kind": "file"
+            }
           },
           "kind": "code"
         }

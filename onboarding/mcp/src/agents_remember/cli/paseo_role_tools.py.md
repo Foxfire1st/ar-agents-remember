@@ -69,6 +69,7 @@ The role-message facade, native held ordering, recipient identity, parent contai
 
 
 
+
 - The start path validates the dispatch request, checks the caller’s authority and sends it through the shared endpoint. [2]
 
 
@@ -140,14 +141,18 @@ Architect, Orchestrator and Manager may start Investigator only within their adm
 
 
 
+
 - Typed public start conversion includes stepUp. [15]
+
 
 
 
 - The extracted answer owner derives second-copy status from the applied task-server flag and recorded exclusion. [16]
 
 
+
 - Readback, provenance and retry advice are extracted without changing receipt identity. [17]
+
 
 
 
@@ -166,6 +171,7 @@ Architect, Orchestrator and Manager may start Investigator only within their adm
 `_start_role` carries `callerHarness` into the dispatch request, so the transport's own report about its client reaches the launch instead of being reconstructed from a settings path. `_agent_override` delegates to `cli.role_agent_override.agent_override`, and before the dispatch endpoint runs, `_start_role` validates a bound free-agent override through `bound_to_caller_harness` with the caller-harness binding — on an already configured host, a model the bound provider does not offer is refused under the binding’s own sentence before preparation. At a cold root, provider binding and model validation occur after first-run preparation, whose report retains the effects already made. Every other role keeps the refusal a model given without its agent already gets.
 
 - The start path's own override rule, now owned by the caller-harness module. [19]
+
 
 
 

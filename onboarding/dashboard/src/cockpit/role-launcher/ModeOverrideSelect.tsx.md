@@ -19,4 +19,5 @@ The empty first option names the mode the start takes when the operator makes no
 ## Evidence
 
 - The first option labels the default and its source. The selected value and missing-offer option retain an explicit mode. [1]
+
 - Changing the mode updates the launch override and carries the model, effort and feature values. [2]

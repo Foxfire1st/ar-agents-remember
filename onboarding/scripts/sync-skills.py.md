@@ -72,6 +72,7 @@ This card uses repository-owned code and test references and invokes no sibling-
 
 ## Current source evidence
 
+
 - Root AGENTS instructions require editing canonical skills/ and running mcp/.venv/bin/python scripts/renew-instructions.py, which renews facts and propagates the generated package copy. [4]
 
 - Targets/ignore policy come from the declaration and profile bytes are validated before target replacement, then published and checked beside copy bytes. [5]

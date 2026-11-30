@@ -1,0 +1,5445 @@
+{
+  "closed": true,
+  "leaf": "261130-FEA-L1",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-11-30T23:22:26+01:00",
+      "by": "agent",
+      "effort": "unknown",
+      "harness": "hermes",
+      "leaf": "261130-FEA-L1",
+      "model": "opencode-go:deepseek-v4.1-flash",
+      "role": "curator",
+      "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+      "task": "261130-FEA",
+      "unknown": {
+        "effort": "the launch receipt does not hold the effort"
+      }
+    },
+    "reviewer": {
+      "at": "2026-11-30T23:22:26+01:00",
+      "by": "agent",
+      "effort": "unknown",
+      "harness": "hermes",
+      "leaf": "261130-FEA-L1",
+      "model": "opencode-go:deepseek-v4.1-flash",
+      "role": "reviewer",
+      "seat": "8bee1924-d243-48e3-80d1-0789cd91b5c5",
+      "task": "261130-FEA",
+      "unknown": {
+        "effort": "the launch receipt does not hold the effort"
+      }
+    },
+    "round": 2,
+    "tree": "b0684f23a5cb3d79b88da8ee33796a25ab02cafb",
+    "verdictRef": "notes/reports/reviewer/8bee1924-d243-48e3-80d1-0789cd91b5c5/261130-FEA-L1-memory-verdict-r2.md"
+  },
+  "rows": [
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7FMDAS",
+          "revision": 2
+        },
+        {
+          "id": "INV-82ZTHK",
+          "revision": 3
+        },
+        {
+          "id": "INV-8AMSGV",
+          "revision": 7
+        },
+        {
+          "id": "INV-9S49CW",
+          "revision": 3
+        },
+        {
+          "id": "INV-HGSFJ8",
+          "revision": 5
+        }
+      ],
+      "id": "ROW-079SWA",
+      "items": [
+        "sha256:000a4e18a5de4c639f3274a3d1076eee420a3114a92e7ff4c3f739ac2ccf17c1"
+      ],
+      "reason": "Re-examined every member at this leaf's candidate; the leaf's launcher and start changes do not alter the family's joint guarantee.",
+      "revision": 3,
+      "subject": "FAM-7AEA19"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "8752415c2d5366c8a14cf97e5cffd51e86e1c2a8",
+            "content": "sha256:92334509d622fa2365e96345d3c069c4c747c1fd666a4a96bc7bfb1512e7e4a9",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleLauncher"
+            },
+            "path": "dashboard/src/cockpit/role-launcher/RoleLauncher.tsx"
+          },
+          "before": {
+            "blob": "cd4c4a00df96929ccc38d0999d3611018afc6272",
+            "content": "sha256:41ee0c38173647b37aa3ccb1316bc7221f48a54d76c1b289b62655c904785513",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleLauncher"
+            },
+            "path": "dashboard/src/cockpit/role-launcher/RoleLauncher.tsx"
+          },
+          "id": "RLZ-MKCYCH"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-08FCDQ",
+      "items": [
+        "sha256:91a0d2afbaada6da4ea55fdfef771497b670c91c3b13a86eed4f6cbfabd3e982"
+      ],
+      "reason": "Re-anchored the invariant's realizations after this leaf changed dashboard/src/cockpit/role-launcher/RoleLauncher.tsx; the invariant's meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-WEZ24E"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "07d02575edccfd72cf447b3de11c54abfe891124",
+            "content": "sha256:23dfc85e2f7fc848978ecc39e7ca0d9c9b4941c8a09a38afcdea1d5a0abf40ce",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
+          },
+          "before": {
+            "blob": "31501ff29c4aa9f156fb2187c93ce7401f4fdb2a",
+            "content": "sha256:5acfd6829c72f987a8f798237a607dbf56674cd94bf19bba18e6a5e79093a776",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
+          },
+          "id": "RLZ-QQR1B1"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-0XCE0S",
+      "items": [
+        "sha256:c70edfe524b6b64b66e4b4cec8c1ab11ace9ee04003d141e255adc8abbf7d705"
+      ],
+      "reason": "Re-anchored the invariant's realizations after this leaf changed mcp/src/agents_remember/cli/role_launch_routes.py; the invariant's meaning is unchanged.",
+      "revision": 4,
+      "subject": "INV-7DMXZ3"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-0ZBNC4",
+      "items": [
+        "sha256:13fde24a9d2aba36e20b40c7ecea3cfe741561d59ba92519ebea7bd80a487a8f",
+        "sha256:2e4cbd61c3a32fb9bc72b1e694983355459c35eb6cde717e1768ca70361d0ad3",
+        "sha256:5f1a32c8c5d158618b2db546a74e766b17c5a545a5a5ad6ad1d2dc39cc2f7bba",
+        "sha256:7afb23100c80f455eb34749853af6fd5937f2115d98a71e4796335c661e62216",
+        "sha256:7def2e0cdc2a59dffd0263cdbed06f25fbb358775721cd71a4c88546024389c3",
+        "sha256:808badaf1ec0184daa4cc3a3698ff57f26f9e22b5d6a2a3158ee6d540b5caa80",
+        "sha256:8d1300b8b27627c5b1793117690316e77b246ef25bb75056d0bbb126c47b5277",
+        "sha256:966b94203c35e24a8b22a6e2095b29241d36f0437067082783babb291f4bce76",
+        "sha256:9aa3fcb9134b131e86c257f926b001582a83e1656b3baa9bfc99f6a37e1b84a9",
+        "sha256:a7230056c5d983388a5277017a8ca039c6d81a57c89e3898f08179568ef72719",
+        "sha256:cbd806643abc000451d0ff965c950a4c6ba89f701ff1c90c48ab010cc03c9ac8",
+        "sha256:e0249f3a5bf8d678a6b02afb4195a60eeed9295447ba5710212099a8e2e51f8d",
+        "sha256:e1ccc01ea17da711ff2b0936a79312e0b897c73b3103ba5dcf2c05952410934d",
+        "sha256:f52eb4f6f88f35d40b57eb1ec4cd3148ad8d2c1c4066adb02cc7e4c5607fafc4"
+      ],
+      "reason": "Revised the card for the dashboard-only start, the unbound refusal, the Bootstrap launcher or the second-copy warning.",
+      "sources": [
+        {
+          "blob": "dc8fcbdc60c463f5576e33e943871de6bea7e22d",
+          "path": "mcp/tests/test_mik_r196_bootstrap_delivery.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_mik_r196_bootstrap_delivery.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-1BC82R",
+      "items": [
+        "sha256:370bccb159dc112da55b39874117521ad5bc8c887a4b9ed8ff11f7c893fc1b7c",
+        "sha256:48efee6cadd4a7884a3e920e6417fdafd9e278a862b741e2fe8a209637ad132e",
+        "sha256:5026c6611ab3cd5ef0893bfeb18f5358ddda0e4f22399cbd0c446e1984e0433a",
+        "sha256:6dbde6dda0d2ae06d13cb146c7498b4798c8d19603a5eef3ea7b734ea58b19af",
+        "sha256:a5447f3f4ea6fb5762d7ee860bceae69e2b589bd9131aa63f89e4035248e1065"
+      ],
+      "reason": "Revised the card for the dashboard-only start, the unbound refusal, the Bootstrap launcher or the second-copy warning.",
+      "sources": [
+        {
+          "blob": "e26559f9b9f90de45e6883302abde5e9a41d00bd",
+          "path": "mcp/src/agents_remember/kernel/primitives/fresh_host.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/kernel/primitives/fresh_host.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-3DKC7T",
+          "revision": 2
+        },
+        {
+          "id": "INV-MXTMP8",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-1EA5HJ",
+      "items": [
+        "sha256:04c7d05a7be9d8b1571e76511d5ed0479c84dfe5409f95981608f0991744978a"
+      ],
+      "reason": "Re-examined every member at this leaf's candidate; the leaf's launcher and start changes do not alter the family's joint guarantee.",
+      "revision": 1,
+      "subject": "FAM-AW30YS"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-1N18ZW",
+      "items": [
+        "sha256:11a741be6157aad4c4bb385216b3ec2130654b5c0e26c0dbd25add031fee69c1",
+        "sha256:24c8ded9fe1a9c8b403b1e63f614bb7477a2c6468145f82430319f4c31b30349",
+        "sha256:30895ddabc1429ece47325947c0d6673578453399afc34bf43d01cfb56f89c7c",
+        "sha256:3c6fa74cac26e8439537bfd3047bc5416fa3460eef7b417da77665665fe36cd8",
+        "sha256:8aadd54e3f1da741c3d0f9654e5c29a929c56b03b1f0de867455512bc24f48c6"
+      ],
+      "reason": "Revised the card for the dashboard-only start, the unbound refusal, the Bootstrap launcher or the second-copy warning.",
+      "sources": [
+        {
+          "blob": "f748afaf70f91c14f2d6c5b60c0053ba2febe49f",
+          "path": "mcp/tests/test_role_launch_routes.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_role_launch_routes.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "6d40507720118d715b275f474656aea00cd4fcc6",
+            "content": "sha256:bea8d5272bd6544403087c384bc6051c1d6995ac73914af7e2b9933729702c04",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/digest-map.json"
+          },
+          "before": {
+            "blob": "d622ef8d96852b1a68ec03bd42f0d1a31da91736",
+            "content": "sha256:091cf0d309781e4a0254e9b575ce127c32047867ab4e7ebee1b904c553bea7a7",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/digest-map.json"
+          },
+          "id": "RLZ-BZ71PH"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-1N3BJD",
+      "items": [
+        "sha256:3b9d757490ade84c4a97efabff6116609558b1ae60256757a0c72f69763285c4"
+      ],
+      "reason": "Re-anchored the invariant's realizations after this leaf changed skills/l-01-agent-lifecycles/core/digest-map.json; the invariant's meaning is unchanged.",
+      "revision": 2,
+      "subject": "INV-40JW44"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "162fe48f2be43e618c726e59d68440efc176863d",
+            "content": "sha256:6088c2245e81fa667dd09097d221cee72e1500ad23d1ee56e1276e7a83a8c9af",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/authority.md"
+          },
+          "before": {
+            "blob": "f6902925631dc9f3ccc6fcc52d20c7b019f8831e",
+            "content": "sha256:22fe207bffb1bc3392cbf264c8efbe6f9d5bffd99a651d7bbfcb3f431d7665bf",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/authority.md"
+          },
+          "id": "RLZ-DQAR5E"
+        },
+        {
+          "after": {
+            "blob": "6d40507720118d715b275f474656aea00cd4fcc6",
+            "content": "sha256:bea8d5272bd6544403087c384bc6051c1d6995ac73914af7e2b9933729702c04",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/digest-map.json"
+          },
+          "before": {
+            "blob": "d622ef8d96852b1a68ec03bd42f0d1a31da91736",
+            "content": "sha256:091cf0d309781e4a0254e9b575ce127c32047867ab4e7ebee1b904c553bea7a7",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/digest-map.json"
+          },
+          "id": "RLZ-V9RRXD"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-1PKNW0",
+      "items": [
+        "sha256:16fc88b613de8e337ca3bdf540672b4a62810f1cc27812dbcae5500e5c7bd857"
+      ],
+      "reason": "Re-anchored the invariant's realizations after this leaf changed skills/l-01-agent-lifecycles/core/authority.md, skills/l-01-agent-lifecycles/core/digest-map.json; the invariant's meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-X0VQ3D"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-8XCZY1",
+          "revision": 1
+        },
+        {
+          "id": "INV-K03WFZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-N70HF0",
+          "revision": 1
+        },
+        {
+          "id": "INV-Z0DCW1",
+          "revision": 1
+        },
+        {
+          "id": "INV-Z1HWDF",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-1QJKZ8",
+      "items": [
+        "sha256:2f362fd1d941cf4b60b74a52db902f75df89a749e5a22be918392ab95e170d8b"
+      ],
+      "reason": "Re-examined every member at this leaf's candidate; the leaf's launcher and start changes do not alter the family's joint guarantee.",
+      "revision": 2,
+      "subject": "FAM-2BRZW7"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-1S5V3M",
+      "items": [
+        "sha256:d73f68e3c148ba38e8487983c52b975dc4eed233bee7d1d0929293d71f216bf0"
+      ],
+      "reason": "Reviewed the file's change; the card's description remains accurate, so no edit was needed.",
+      "sources": [
+        {
+          "blob": "0e28a7d8f9a0db5dc26a6e49feebe274e960e425",
+          "path": "mcp/src/agents_remember/cli/paseo_role_caller.py"
+        },
+        {
+          "blob": "08f73604be1d5983fb54570ca5a5850cbd5f5ff4",
+          "path": "mcp/src/agents_remember/cli/paseo_role_start.py"
+        },
+        {
+          "blob": "7c8621c26be3393a79cec92bf2b3b4907eff40e2",
+          "path": "mcp/src/agents_remember/cli/role_launch_cold.py"
+        },
+        {
+          "blob": "59924ae352defaea0475ce718400c4e22644ee1c",
+          "path": "mcp/src/agents_remember/cli/role_launch_digest.py"
+        },
+        {
+          "blob": "5a1d8913cdeb457dd876691460d94bd0a683dbf1",
+          "path": "mcp/src/agents_remember/cli/role_launch_outcome.py"
+        },
+        {
+          "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
+          "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+        },
+        {
+          "blob": "86f794f82bc27536b1d7f05de3eee699e14fcfe7",
+          "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
+        },
+        {
+          "blob": "e968306aa83a0489b99443283020cc806414a50f",
+          "path": "mcp/src/agents_remember/cli/role_launch_request_digest.py"
+        },
+        {
+          "blob": "3abae7da8a54e80f11d628e0e357640a6b9ce4a0",
+          "path": "mcp/src/agents_remember/cli/role_launch_request_rules.py"
+        },
+        {
+          "blob": "07d02575edccfd72cf447b3de11c54abfe891124",
+          "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
+        },
+        {
+          "blob": "9de4876a21a4398f633e5f39956bd554f0b31938",
+          "path": "mcp/src/agents_remember/cli/role_launch_second_copy.py"
+        },
+        {
+          "blob": "01be7c6240c30a85839123e84e39656b517eff10",
+          "path": "mcp/src/agents_remember/cli/role_start_answer.py"
+        },
+        {
+          "blob": "5adf4518e53f5f3cc54dc2162303e5c4f8328247",
+          "path": "mcp/src/agents_remember/cli/role_start_execution.py"
+        },
+        {
+          "blob": "a37b4f8ab58a03f6c121f734ee370c2aa0d04ecd",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+        },
+        {
+          "blob": "162fe48f2be43e618c726e59d68440efc176863d",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/core/authority.md"
+        },
+        {
+          "blob": "6d40507720118d715b275f474656aea00cd4fcc6",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/core/digest-map.json"
+        },
+        {
+          "blob": "7d683af08e6c03ed01997cd5badcd6eb096d6670",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/core/launcher.md"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-43CXH6",
+          "revision": 2
+        },
+        {
+          "id": "INV-5MP23G",
+          "revision": 3
+        },
+        {
+          "id": "INV-6SGHBB",
+          "revision": 5
+        },
+        {
+          "id": "INV-8J056T",
+          "revision": 1
+        },
+        {
+          "id": "INV-C7AT8R",
+          "revision": 3
+        },
+        {
+          "id": "INV-DH5NRM",
+          "revision": 1
+        },
+        {
+          "id": "INV-EFDE52",
+          "revision": 1
+        },
+        {
+          "id": "INV-TA2JW5",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZVQ7E3",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-1S9SZ9",
+      "items": [
+        "sha256:7ac9d01dbac48ba68d7ed0b74fa8954ff5366401fe7f095d4f64f4117ea3a6ca"
+      ],
+      "reason": "Re-examined every member at this leaf's candidate; the leaf's launcher and start changes do not alter the family's joint guarantee.",
+      "revision": 8,
+      "subject": "FAM-RT2XDA"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "86f794f82bc27536b1d7f05de3eee699e14fcfe7",
+            "content": "sha256:32caa15ccec56db8c61e7325ff81fceb0adbf16ec6af00126754bd622152abc0",
+            "locator": {
+              "kind": "symbol",
+              "name": "_public_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
+          },
+          "before": {
+            "blob": "110905c498c836b76b43e94314dcb569d93e3749",
+            "content": "sha256:e9295dfd22ddb548508e474041b154b09812d85fb3f27c7450913ac9f4a9b47e",
+            "locator": {
+              "kind": "symbol",
+              "name": "_public_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
+          },
+          "id": "RLZ-N8SXH0"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-1T76M7",
+      "items": [
+        "sha256:5e4d4001f29a0fc2b27d26a4d251f515b5c02c51d8cad69c5cd57732fcf66b36"
+      ],
+      "reason": "Re-anchored the invariant's realizations after this leaf changed mcp/src/agents_remember/cli/role_launch_receipts.py; the invariant's meaning is unchanged.",
+      "revision": 3,
+      "subject": "INV-4E130M"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a37b4f8ab58a03f6c121f734ee370c2aa0d04ecd",
+            "content": "sha256:779acb6a95f65a403b84a1774cde8fe3b017fb5f6f38c8ed762e37cc8a1e86b5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "before": {
+            "blob": "085ee6788de2ba564a5ef8a3cc1616604b47ef5c",
+            "content": "sha256:ad54436876770bff65993e1d9dc738b2bac52f554d2a98f6312f4fe6c8572401",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "id": "RLZ-RHRQZQ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-2000GW",
+      "items": [
+        "sha256:d366dbfb01a9830eedf836b7414e0cfadbf616c1ff056d3ea04335042ece15be"
+      ],
+      "reason": "Re-anchored the invariant's realizations after this leaf changed skills/l-01-agent-lifecycles/capsule-budgets-current.json; the invariant's meaning is unchanged.",
+      "revision": 3,
+      "subject": "INV-4HZG3V"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-2399C3",
+      "items": [
+        "sha256:95e2dd3a7995583f9712792a69f62f0d8b7d1b24bcaff1055b6accf8b39eac31"
+      ],
+      "reason": "Reviewed the file's change; the card's description remains accurate, so no edit was needed.",
+      "sources": [
+        {
+          "blob": "dc8fcbdc60c463f5576e33e943871de6bea7e22d",
+          "path": "mcp/tests/test_mik_r196_bootstrap_delivery.py"
+        },
+        {
+          "blob": "eff016123ac58929580514f41b0c22206efd4bbb",
+          "path": "mcp/tests/test_paseo_launch_outcomes.py"
+        },
+        {
+          "blob": "70b0a2b28ca833d047e8799edc29208c3fcdb897",
+          "path": "mcp/tests/test_paseo_role_tools.py"
+        },
+        {
+          "blob": "76cb476bd7765cc0ce0dbe8b94a55df15b42f404",
+          "path": "mcp/tests/test_paseo_role_tools_start.py"
+        },
+        {
+          "blob": "b0d50ba87f2529a52017349c8eb62f2f5e191ab6",
+          "path": "mcp/tests/test_pnt_sandbox_settings.py"
+        },
+        {
+          "blob": "de898b23ac6ef2cb35c3c33d9dee193ce41b5d4a",
+          "path": "mcp/tests/test_role_instruction_wording_handover.py"
+        },
+        {
+          "blob": "f748afaf70f91c14f2d6c5b60c0053ba2febe49f",
+          "path": "mcp/tests/test_role_launch_routes.py"
+        },
+        {
+          "blob": "1ac5e4f9ee95e11974d4e921d1fc8173cf7d8fb9",
+          "path": "mcp/tests/test_role_single_server.py"
+        },
+        {
+          "blob": "8cb89b100474561f3ed00a8adcf4ecc4561f7529",
+          "path": "mcp/tests/test_role_wire_token_budgets.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-2YGA9Q",
+      "items": [
+        "sha256:00ac55c3e7e3e6cca2080fc5c540ebad5e2ab1b0c22bbbec0d7e87e52d0cbaf8",
+        "sha256:0375c744564316969bfd0be5a858c349f6e7264626e00263ea6bf99b24df1514",
+        "sha256:da70491f6365ada621bb185dbb849a67dc027ce5639017c6a23444464314bc22"
+      ],
+      "reason": "Reviewed the file's change; the card's description remains accurate, so no edit was needed.",
+      "sources": [
+        {
+          "blob": "de898b23ac6ef2cb35c3c33d9dee193ce41b5d4a",
+          "path": "mcp/tests/test_role_instruction_wording_handover.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_role_instruction_wording_handover.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-3XH6Q0",
+          "revision": 1
+        },
+        {
+          "id": "INV-4R4PF0",
+          "revision": 1
+        },
+        {
+          "id": "INV-8PGMJB",
+          "revision": 1
+        },
+        {
+          "id": "INV-8V44VE",
+          "revision": 1
+        },
+        {
+          "id": "INV-97T18K",
+          "revision": 1
+        },
+        {
+          "id": "INV-HVXZ6N",
+          "revision": 1
+        },
+        {
+          "id": "INV-HYEKF9",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZYWR60",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-32C926",
+      "items": [
+        "sha256:cc005d270121954ed53ab8ecf6030960d2763b1fb08f12e35f79fea9232760fd"
+      ],
+      "reason": "Re-examined every member at this leaf's candidate; the leaf's launcher and start changes do not alter the family's joint guarantee.",
+      "revision": 1,
+      "subject": "FAM-MEH3SB"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "86f794f82bc27536b1d7f05de3eee699e14fcfe7",
+            "content": "sha256:32caa15ccec56db8c61e7325ff81fceb0adbf16ec6af00126754bd622152abc0",
+            "locator": {
+              "kind": "symbol",
+              "name": "_public_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
+          },
+          "before": {
+            "blob": "110905c498c836b76b43e94314dcb569d93e3749",
+            "content": "sha256:e9295dfd22ddb548508e474041b154b09812d85fb3f27c7450913ac9f4a9b47e",
+            "locator": {
+              "kind": "symbol",
+              "name": "_public_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
+          },
+          "id": "RLZ-DDBBDE"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-3936TB",
+      "items": [
+        "sha256:0ea211e077cd1848e6885418628bd695026301af8debe0134c2482183dd3361a"
+      ],
+      "reason": "Re-anchored the invariant's realizations after this leaf changed mcp/src/agents_remember/cli/role_launch_receipts.py; the invariant's meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-72PQ2M"
+    },
+    {
+      "because": [
+        {
+          "id": "FEA-R01",
+          "packet": "requirements/FEA-R01-v1-start-from-the-dashboard-without-harness-registration.md",
+          "task": {
+            "path": "261130_small-features",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "9de4876a21a4398f633e5f39956bd554f0b31938",
+            "content": "sha256:041231683ceead6dc11a18dc77b12a2f367e1c4d2f1b4870975273bd07d5be28",
+            "locator": {
+              "kind": "symbol",
+              "name": "second_copy_loaded"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_second_copy.py"
+          },
+          "before": "absent",
+          "id": "RLZ-1SNG7F"
+        },
+        {
+          "after": {
+            "blob": "08f73604be1d5983fb54570ca5a5850cbd5f5ff4",
+            "content": "sha256:f6bf258ab46d0b02f5df785283429ebc3542a4067d129e88d909ae608276ddcf",
+            "locator": {
+              "kind": "symbol",
+              "name": "_with_second_copies"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_start.py"
+          },
+          "before": "absent",
+          "id": "RLZ-2JDBQK"
+        },
+        {
+          "after": {
+            "blob": "08f73604be1d5983fb54570ca5a5850cbd5f5ff4",
+            "content": "sha256:f6bf258ab46d0b02f5df785283429ebc3542a4067d129e88d909ae608276ddcf",
+            "locator": {
+              "kind": "symbol",
+              "name": "_with_second_copies"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_start.py"
+          },
+          "before": {
+            "blob": "db98b24ece4db859be7ae59e4702eb4aacbc9f9e",
+            "content": "sha256:abd8d2ff3ba2ae76819edcfe569cc5228b1732f97797006da1b82761dfc2ee1e",
+            "locator": {
+              "kind": "symbol",
+              "name": "_with_second_copies"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_start.py"
+          },
+          "id": "RLZ-CJK95R"
+        },
+        {
+          "after": "absent",
+          "before": {
+            "blob": "411af9bcc0ee7e14580f70910fd96aec495deefc",
+            "content": "sha256:ce7afe7a2c98da194eacfd8b0c70bcd1cc86e033855db28325a12cfa834e484e",
+            "locator": {
+              "kind": "symbol",
+              "name": "second_copy_loaded"
+            },
+            "path": "mcp/src/agents_remember/cli/role_start_answer.py"
+          },
+          "id": "RLZ-D5PVDQ"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-3GESJW",
+      "items": [
+        "sha256:30dcbe6dddbfe4381b932740f42fc6e0fb97febec4568b35788f98ab9463c880"
+      ],
+      "reason": "The second-copy finding now also follows an ACP instruction that gives the session the request's servers alone, not only an exclusion record. Evidence (E-HFREW1-REAL): Requirement FEA-R01-v1 item 5; role_launch_second_copy.py",
+      "revision": 2,
+      "subject": "INV-HFREW1"
+    },
+    {
+      "because": [
+        {
+          "id": "FEA-R01",
+          "packet": "requirements/FEA-R01-v1-start-from-the-dashboard-without-harness-registration.md",
+          "task": {
+            "path": "261130_small-features",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "replace",
+      "id": "ROW-3JQ524",
+      "items": [],
+      "reason": "The record stays in the tree: removing it left 32 historical rows in other tasks naming it, which the landing route refuses. Its document is deleted by this leaf, so it is reported as not holding and is not confirmed.",
+      "revision": 15,
+      "subject": "DPD-21GMJ5"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
+            "content": "sha256:c2904ca8f8d27f220db1e963ffbc06f9b51cb7e991f4e4e3182eacfff921b0dc",
+            "locator": {
+              "kind": "symbol",
+              "name": "_compile_handover"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+          },
+          "before": {
+            "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
+            "content": "sha256:e9b58e74003083a2bdd9efc3a0030c38451d52edfe70282c586f43791acca085",
+            "locator": {
+              "kind": "symbol",
+              "name": "_compile_handover"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+          },
+          "id": "RLZ-KABSJ7"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-3RG0GD",
+      "items": [
+        "sha256:67e2b89f54d0d58055487d90be48b426cb6469350788b7734200194ba8ab970d"
+      ],
+      "reason": "Re-anchored the invariant's realizations after this leaf changed mcp/src/agents_remember/cli/role_launch_preparation.py; the invariant's meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-QZP9PM"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "05f5bc6bf7411d5018ac1d4644129c380065b91f",
+            "content": "sha256:34ab7c1244a6e32a1fbcf99316e02855e156f0536c71baec3e1bdd9528592e3b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "AGENTS.md"
+          },
+          "before": {
+            "blob": "c83ccfb416cc0fac4eeea3355022aa20f9dc61c6",
+            "content": "sha256:91e4690f9c5144d86185429d4b7b973fc3323038f8fe4631431a3963ec7ba3a0",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "AGENTS.md"
+          },
+          "id": "RLZ-01HFHG"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-3SY8Q9",
+      "items": [
+        "sha256:7147f8f6cc6db06f966fa703e14c0024024531d24adfbc36673bf707c2aa2663"
+      ],
+      "reason": "Re-anchored the invariant's realizations after this leaf changed AGENTS.md; the invariant's meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-8YX6P5"
+    },
+    {
+      "because": [
+        {
+          "id": "FEA-R01",
+          "packet": "requirements/FEA-R01-v1-start-from-the-dashboard-without-harness-registration.md",
+          "task": {
+            "path": "261130_small-features",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-3THVDV",
+      "items": [
+        "sha256:8d2e53eda8f47224a118bdb9df6f5924a11cf7bbc72ebc7bf66aa4cc072183fe",
+        "sha256:d8f3fa7e2d1487de6ae71219fc99cdfa8f09a610125030b5b8228a131a9e7a3c"
+      ],
+      "reason": "Confirmed the changed document for this leaf's task; its start and install account names the dashboard launcher and every dependent link resolves.",
+      "revision": 12,
+      "subject": "DPD-1DXK6Q"
+    },
+    {
+      "because": [
+        {
+          "id": "FEA-R01",
+          "packet": "requirements/FEA-R01-v1-start-from-the-dashboard-without-harness-registration.md",
+          "task": {
+            "path": "261130_small-features",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-40EARX",
+      "items": [
+        "sha256:9484861b34ce0fc633eb81a01b4b6329320505ee81ef2ad5b806abe239fc2bc6",
+        "sha256:dbd34567c8b335705c3ed96432edec3e6dcbf91a9e209a67677e52aa566fc66a"
+      ],
+      "reason": "Confirmed the changed document for this leaf's task; its start and install account names the dashboard launcher and every dependent link resolves.",
+      "revision": 7,
+      "subject": "DPD-T00S78"
+    },
+    {
+      "covers": [
+        {
+          "after": "absent",
+          "before": {
+            "blob": "d6c0ae916100f439f62d8cf495f81de8c6c65f65",
+            "content": "sha256:5a005f7655f2b922f2038d1ccbde5a2df48bf4248428ebb271bcb13224d15534",
+            "locator": {
+              "kind": "symbol",
+              "name": "FreeSeatOverrideTests.test_real_session_client_info_arrives_via_injected_context"
+            },
+            "path": "mcp/tests/test_mik_r196_bootstrap_delivery.py"
+          },
+          "id": "PRF-W0ZVFA"
+        }
+      ],
+      "disposition": "deleted",
+      "id": "ROW-43P45J",
+      "items": [
+        "sha256:f9fb9cc1461d9652abd41a254ccd9362816282b5b947c995de81c725ba65c4ea"
+      ],
+      "reason": "The unbound free-seat delivery was removed; its only proof no longer exists, and no surviving test reaches this mechanism.",
+      "revision": 1,
+      "subject": "INV-82K3AM"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a37b4f8ab58a03f6c121f734ee370c2aa0d04ecd",
+            "content": "sha256:779acb6a95f65a403b84a1774cde8fe3b017fb5f6f38c8ed762e37cc8a1e86b5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "before": {
+            "blob": "085ee6788de2ba564a5ef8a3cc1616604b47ef5c",
+            "content": "sha256:ad54436876770bff65993e1d9dc738b2bac52f554d2a98f6312f4fe6c8572401",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "id": "RLZ-9FX5WR"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-48E3YA",
+      "items": [
+        "sha256:6ff0e2ff0e65049c37df4a76538953dbc6bdffc9bad6fe918cca0bb5bbc9d015"
+      ],
+      "reason": "Re-anchored the invariant's realizations after this leaf changed skills/l-01-agent-lifecycles/capsule-budgets-current.json; the invariant's meaning is unchanged.",
+      "revision": 7,
+      "subject": "INV-Y6GVZ7"
+    },
+    {
+      "covers": [],
+      "disposition": "deleted",
+      "effect": "retire",
+      "id": "ROW-4AZF72",
+      "items": [],
+      "reason": "The free-chat model-only override path is removed. The dashboard launcher always names an agent, so this exception has no subject left. Evidence (E-RNPZRD): D1100 in the 261130-FEA task document; requirement FEA-R01-v1 item 3 removes the unbound start path",
+      "revision": 1,
+      "subject": "INV-RNPZRD"
+    },
+    {
+      "because": [
+        {
+          "id": "FEA-R01",
+          "packet": "requirements/FEA-R01-v1-start-from-the-dashboard-without-harness-registration.md",
+          "task": {
+            "path": "261130_small-features",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "replace",
+      "id": "ROW-4NS0X3",
+      "items": [
+        "sha256:00c457a4b5c9ced77517f37312e5bb98baa61ebe2f6e105b20144e19e5302863",
+        "sha256:dd06dbc1ec7b055035a4644e63d0d075e25869f454b56353fbfe63a7ad4aca4e"
+      ],
+      "reason": "Confirmed the changed document for this leaf's task; its start and install account names the dashboard launcher and every dependent link resolves.",
+      "revision": 6,
+      "subject": "DPD-Y454FF"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-4PCRWC",
+      "items": [
+        "sha256:ce06d3d16a39883fea56fd5449a6db55caf6055824161a7f1e4524d29a3af4ec"
+      ],
+      "reason": "Revised the card for the dashboard-only start, the unbound refusal, the Bootstrap launcher or the second-copy warning.",
+      "sources": [
+        {
+          "blob": "07d02575edccfd72cf447b3de11c54abfe891124",
+          "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_launch_routes.py"
+    },
+    {
+      "because": [
+        {
+          "id": "FEA-R01",
+          "packet": "requirements/FEA-R01-v1-start-from-the-dashboard-without-harness-registration.md",
+          "task": {
+            "path": "261130_small-features",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "deferralIds": [
+        "DFR-SY5H07"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-5ASNP5",
+      "items": [
+        "sha256:6476337f35ae320ece77d605b353a44ef10c802c97f6b2f7cc1ec16dbc160944",
+        "sha256:dc0163dd9a6cfe35de7e8763075264f845f27c6b5f2aff5599cf6b625f3b672d"
+      ],
+      "reason": "Confirmed the changed document for this leaf's task; its start and install account names the dashboard launcher and every dependent link resolves. The due deferrals were re-deferred onto this leaf's candidate blob.",
+      "revision": 26,
+      "subject": "DPD-10YCT2"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "3465ebd58ff3feee0b23c89ade590492b7a23311",
+            "content": "sha256:ca794ccea9e8777ca669a57b5284b83b49233f709c89fe795f417a5ab5ef860f",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleExecutionStatus"
+            },
+            "path": "dashboard/src/cockpit/RoleExecutionStatus.tsx"
+          },
+          "before": {
+            "blob": "8434598e9ac8d189927a8bed217cf6eee18dca61",
+            "content": "sha256:83d308d6473ef4b17e4fbde94e68db79a5bbee6de2261e04fbc8c6f1ed22c673",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleExecutionStatus"
+            },
+            "path": "dashboard/src/cockpit/RoleExecutionStatus.tsx"
+          },
+          "id": "RLZ-59C2R6"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-5P2TCD",
+      "items": [
+        "sha256:2e726d28a41b28ebcb127403f4cbe702f67e4b1199d4508dc4f4d069ebe280bd"
+      ],
+      "reason": "Re-anchored the invariant's realizations after this leaf changed dashboard/src/cockpit/RoleExecutionStatus.tsx; the invariant's meaning is unchanged.",
+      "revision": 2,
+      "subject": "INV-43CXH6"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-5MFB9S",
+          "revision": 2
+        },
+        {
+          "id": "INV-BPDGMZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-D5BANQ",
+          "revision": 1
+        },
+        {
+          "id": "INV-JV7S6Y",
+          "revision": 2
+        },
+        {
+          "id": "INV-VD1BVN",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-5PZ69P",
+      "items": [
+        "sha256:872f2aabb4af6a44aa4f6b8e649fff87c83c10e037d8e7debc762339fad3890b"
+      ],
+      "reason": "Re-examined every member at this leaf's candidate; the leaf's launcher and start changes do not alter the family's joint guarantee.",
+      "revision": 2,
+      "subject": "FAM-N6S3XT"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "91eda7de306be400c0cf564e2c08bd77b92c7299",
+            "content": "sha256:91e6d358990a81a8d5a80767398b5b5883de552fd2dbe0a0554f6c98eab3f318",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "before": {
+            "blob": "b0e0cf1a44defd5c3e9da0782332e05203a74936",
+            "content": "sha256:756fad61bb26d2de137c2a20b8e90a7b6fc5448573571d749da39cbb5fb5e55d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "id": "RLZ-7YMNE5"
+        },
+        {
+          "after": {
+            "blob": "29817af9f5f6940ce1869fe8f36d37dfb2e0572d",
+            "content": "sha256:9ff3499373ba04800b2ba07674af6a25b630140104a92f6fa75ebacec028eac3",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/runtime-layout.md"
+          },
+          "before": {
+            "blob": "60732c271887f8015ba04f9708e788be9fde871f",
+            "content": "sha256:05d0715520ccfa6f5ffab6f8db1304b89c5bda5b1638fe3034a20a45f814b81f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/runtime-layout.md"
+          },
+          "id": "RLZ-AHFJXT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-5TEPF8",
+      "items": [
+        "sha256:02c5a094297cbd9e58e879c1c58831f9216d90413f4568cfc6082a153e029107"
+      ],
+      "reason": "Re-anchored the invariant's realizations after this leaf changed docs/reference/mcp-tools.md, docs/reference/runtime-layout.md; the invariant's meaning is unchanged.",
+      "revision": 2,
+      "subject": "INV-6ZZXV3"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-1Q4W04",
+          "revision": 1
+        },
+        {
+          "id": "INV-QZP9PM",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-61Z7AS",
+      "items": [
+        "sha256:f73fe831d168e5d5fb032f061ede1763c0976c73bed31e02fbc40bad0dfda51d"
+      ],
+      "reason": "Re-examined every member at this leaf's candidate; the leaf's launcher and start changes do not alter the family's joint guarantee.",
+      "revision": 2,
+      "subject": "FAM-XX4TGY"
+    },
+    {
+      "because": [
+        {
+          "id": "FEA-R01",
+          "packet": "requirements/FEA-R01-v1-start-from-the-dashboard-without-harness-registration.md",
+          "task": {
+            "path": "261130_small-features",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "replace",
+      "id": "ROW-65JYDN",
+      "items": [
+        "sha256:89a9f003df3756c02a122e2278b613d22ca41f81afc6c82c36318f29f3d68658",
+        "sha256:997cbaffe2ab9e098342496484867fa241f407721ef37eec0299a900fa44364f"
+      ],
+      "reason": "Confirmed the changed document for this leaf's task; its start and install account names the dashboard launcher and every dependent link resolves.",
+      "revision": 24,
+      "subject": "DPD-8PE0G9"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c5062b0248ab581f56391b390ea9a4bb245bd5bd",
+            "content": "sha256:8d56f3ed9a00cb187e2c2be2510c9461f89ab453e25f529a91466c46ba0c2bd7",
+            "locator": {
+              "end": 129,
+              "kind": "line_range",
+              "start": 127
+            },
+            "path": "docs/dashboard.md"
+          },
+          "before": {
+            "blob": "b41657ee78918b4cb1e833731f5f59b95bad900a",
+            "content": "sha256:27d13042f3aba8c8d080b8171bfb746eb68f6fbf550a2bfed869372b44a0f2ff",
+            "locator": {
+              "end": 129,
+              "kind": "line_range",
+              "start": 127
+            },
+            "path": "docs/dashboard.md"
+          },
+          "id": "RLZ-9NWQP5"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-6CG8C1",
+      "items": [
+        "sha256:49b7f340c75a7221da2c7a4e0efcfaf770132f91906df403cab66f32d2f8bf99"
+      ],
+      "reason": "Re-anchored the invariant's realizations after this leaf changed docs/dashboard.md; the invariant's meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-Q1GFQS"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-C9SY1X",
+          "revision": 1
+        },
+        {
+          "id": "INV-EMEW6K",
+          "revision": 2
+        },
+        {
+          "id": "INV-GKNF5W",
+          "revision": 1
+        },
+        {
+          "id": "INV-HFREW1",
+          "revision": 2
+        },
+        {
+          "id": "INV-P8F6BT",
+          "revision": 1
+        },
+        {
+          "id": "INV-XJJ3NX",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZKEF8F",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZKV9B3",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-6HY2XQ",
+      "items": [
+        "sha256:46442828846eda2a2a3806d3f662f91f5dc5d0c8ed254eb3f02089b1dd59e033"
+      ],
+      "reason": "Re-examined every member at this leaf's candidate; the leaf's launcher and start changes do not alter the family's joint guarantee.",
+      "revision": 1,
+      "subject": "FAM-QDEPNF"
+    },
+    {
+      "because": [
+        {
+          "id": "FEA-R01",
+          "packet": "requirements/FEA-R01-v1-start-from-the-dashboard-without-harness-registration.md",
+          "task": {
+            "path": "261130_small-features",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "replace",
+      "id": "ROW-6KSRRA",
+      "items": [
+        "sha256:b7573dccc114797d0ff817c89a15ae549176a915891cabf9f29456f69af2f67f",
+        "sha256:de4deebebd619f630423fd691cd33ed509f6dc45cc6057694f5eb102b32a72f9"
+      ],
+      "reason": "Confirmed the changed document for this leaf's task; its start and install account names the dashboard launcher and every dependent link resolves.",
+      "revision": 18,
+      "subject": "DPD-XV7QBE"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-6M4XEY",
+      "items": [
+        "sha256:285de1871ef774f584eb234987e8b547298472087e5999f123014c3afd44a42a"
+      ],
+      "reason": "Revised the card for the dashboard-only start, the unbound refusal, the Bootstrap launcher or the second-copy warning.",
+      "sources": [
+        {
+          "blob": "0e28a7d8f9a0db5dc26a6e49feebe274e960e425",
+          "path": "mcp/src/agents_remember/cli/paseo_role_caller.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/paseo_role_caller.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-6QHQQ4",
+      "items": [
+        "sha256:ba5c9b0de4dda843d8a66d34805bf86a10f27f6a32d9cd7e9310e8b838be3c87"
+      ],
+      "reason": "Revised the card for the dashboard-only start, the unbound refusal, the Bootstrap launcher or the second-copy warning.",
+      "sources": [
+        {
+          "blob": "3abae7da8a54e80f11d628e0e357640a6b9ce4a0",
+          "path": "mcp/src/agents_remember/cli/role_launch_request_rules.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_launch_request_rules.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
+            "content": "sha256:473f935a64d954058d1d87e34b8f7a21e30bc767b8a48078c01b5a2d67e4d588",
+            "locator": {
+              "kind": "symbol",
+              "name": "prepare_role_handover"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+          },
+          "before": {
+            "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
+            "content": "sha256:cf82360facb4158bf314dff7157656fa762324895c9c3775ac6b12000e20ead2",
+            "locator": {
+              "kind": "symbol",
+              "name": "prepare_role_handover"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+          },
+          "id": "RLZ-8N10TZ"
+        },
+        {
+          "after": {
+            "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
+            "content": "sha256:473f935a64d954058d1d87e34b8f7a21e30bc767b8a48078c01b5a2d67e4d588",
+            "locator": {
+              "kind": "symbol",
+              "name": "prepare_role_handover"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+          },
+          "before": {
+            "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
+            "content": "sha256:cf82360facb4158bf314dff7157656fa762324895c9c3775ac6b12000e20ead2",
+            "locator": {
+              "kind": "symbol",
+              "name": "prepare_role_handover"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+          },
+          "id": "RLZ-DFH2HW"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-6WER08",
+      "items": [
+        "sha256:d69fab403599d387880bb2848716ae73e35114fbccaba44b7aab51b455b472ef"
+      ],
+      "reason": "Re-anchored the invariant's realizations after this leaf changed mcp/src/agents_remember/cli/role_launch_preparation.py; the invariant's meaning is unchanged.",
+      "revision": 4,
+      "subject": "INV-RQ2ZB8"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-4S93MX",
+          "revision": 1
+        },
+        {
+          "id": "INV-7D9QDG",
+          "revision": 2
+        },
+        {
+          "id": "INV-7QV5CQ",
+          "revision": 1
+        },
+        {
+          "id": "INV-A3AK6R",
+          "revision": 1
+        },
+        {
+          "id": "INV-QS9SRX",
+          "revision": 2
+        },
+        {
+          "id": "INV-STRQX4",
+          "revision": 1
+        },
+        {
+          "id": "INV-WEZ24E",
+          "revision": 1
+        },
+        {
+          "id": "INV-X60KEC",
+          "revision": 3
+        },
+        {
+          "id": "INV-XQMXT2",
+          "revision": 1
+        },
+        {
+          "id": "INV-YJ2H50",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-6XD6D4",
+      "items": [
+        "sha256:84ad9248c762191772e39f42c8cecbd1c44e909ffda4cd73e78816e0bdacea56"
+      ],
+      "reason": "Re-examined every member at this leaf's candidate; the leaf's launcher and start changes do not alter the family's joint guarantee.",
+      "revision": 4,
+      "subject": "FAM-8GST1A"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-701B1G",
+      "items": [
+        "sha256:24221f0b9885a6d4bc7fefa4c11faeb021175d2761d1601c2d618e85af7cb395"
+      ],
+      "reason": "Revised the card for the dashboard-only start, the unbound refusal, the Bootstrap launcher or the second-copy warning.",
+      "sources": [
+        {
+          "blob": "08f73604be1d5983fb54570ca5a5850cbd5f5ff4",
+          "path": "mcp/src/agents_remember/cli/paseo_role_start.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/paseo_role_start.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-7MG3AY",
+      "items": [
+        "sha256:3b41aa932f84286fa5b21bc0b59b9a194bf65dc48ee040f2a01ba38ec5226e21"
+      ],
+      "reason": "Reviewed the file's change; the card's description remains accurate, so no edit was needed.",
+      "sources": [
+        {
+          "blob": "05537bf4f2c868875eddfeffea09d987aabbb4bf",
+          "path": "mcp/src/agents_remember/models/role_launcher.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/models/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
+            "content": "sha256:473f935a64d954058d1d87e34b8f7a21e30bc767b8a48078c01b5a2d67e4d588",
+            "locator": {
+              "kind": "symbol",
+              "name": "prepare_role_handover"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+          },
+          "before": {
+            "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
+            "content": "sha256:cf82360facb4158bf314dff7157656fa762324895c9c3775ac6b12000e20ead2",
+            "locator": {
+              "kind": "symbol",
+              "name": "prepare_role_handover"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+          },
+          "id": "RLZ-0ZG5YM"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-82WTCF",
+      "items": [
+        "sha256:1f538e127629359ccf3554f50e614884338d2cf21ce7021f0dec3b82f5d0b275"
+      ],
+      "reason": "Re-anchored the invariant's realizations after this leaf changed mcp/src/agents_remember/cli/role_launch_preparation.py; the invariant's meaning is unchanged.",
+      "revision": 4,
+      "subject": "INV-5ATS9T"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-84SK3H",
+      "items": [
+        "sha256:b5469f2d89432842615acb434adbcd22058c1090906554fed8587cd66fe34c20"
+      ],
+      "reason": "Authored the onboarding card for this new file at the candidate.",
+      "sources": [
+        {
+          "blob": "59924ae352defaea0475ce718400c4e22644ee1c",
+          "path": "mcp/src/agents_remember/cli/role_launch_digest.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_launch_digest.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-89RHVZ",
+      "items": [
+        "sha256:21fbc206f24f7d3847edb6b618951558374cbbd1c0a3e46e03982d07ec4037d3"
+      ],
+      "reason": "Revised the card for the dashboard-only start, the unbound refusal, the Bootstrap launcher or the second-copy warning.",
+      "sources": [
+        {
+          "blob": "162fe48f2be43e618c726e59d68440efc176863d",
+          "path": "skills/l-01-agent-lifecycles/core/authority.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/core/authority.md"
+    },
+    {
+      "because": [
+        {
+          "id": "FEA-R01",
+          "packet": "requirements/FEA-R01-v1-start-from-the-dashboard-without-harness-registration.md",
+          "task": {
+            "path": "261130_small-features",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-8D4XSW",
+      "items": [
+        "sha256:6aa6c92092a9e7f6dc83ef4e614157490fc180c0a07750a4d4a9a8af541c8b10",
+        "sha256:ee0be7158ccc3e13fedd07b3bec7928d5b24e516d85ed5ef03f8d998bb5d130f"
+      ],
+      "reason": "Confirmed the changed document for this leaf's task; its start and install account names the dashboard launcher and every dependent link resolves.",
+      "revision": 11,
+      "subject": "DPD-9F0Q8G"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "8752415c2d5366c8a14cf97e5cffd51e86e1c2a8",
+            "content": "sha256:92334509d622fa2365e96345d3c069c4c747c1fd666a4a96bc7bfb1512e7e4a9",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleLauncher"
+            },
+            "path": "dashboard/src/cockpit/role-launcher/RoleLauncher.tsx"
+          },
+          "before": {
+            "blob": "cd4c4a00df96929ccc38d0999d3611018afc6272",
+            "content": "sha256:41ee0c38173647b37aa3ccb1316bc7221f48a54d76c1b289b62655c904785513",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleLauncher"
+            },
+            "path": "dashboard/src/cockpit/role-launcher/RoleLauncher.tsx"
+          },
+          "id": "RLZ-6DAG9Q"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-8HZ4RV",
+      "items": [
+        "sha256:ef58b3e204b71102d5852c2e18c05743512053a2356f3e67f680bfcb4f499274"
+      ],
+      "reason": "Re-anchored the invariant's realizations after this leaf changed dashboard/src/cockpit/role-launcher/RoleLauncher.tsx; the invariant's meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-A0240E"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-8ZMSED",
+      "items": [
+        "sha256:eea5690ae5e65125f64402954424811a7edc102f6cf7de9b2c6943a522dffcf1"
+      ],
+      "reason": "Authored the onboarding card for this new file at the candidate.",
+      "sources": [
+        {
+          "blob": "e968306aa83a0489b99443283020cc806414a50f",
+          "path": "mcp/src/agents_remember/cli/role_launch_request_digest.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_launch_request_digest.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-40JW44",
+          "revision": 2
+        },
+        {
+          "id": "INV-7KDG7C",
+          "revision": 2
+        },
+        {
+          "id": "INV-MQ3K06",
+          "revision": 1
+        },
+        {
+          "id": "INV-WR3J18",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZA67WW",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-90R928",
+      "items": [
+        "sha256:cd4cd3b03dc921cbac1451a7d818b24348361abb467afbf23a4963799db73ffb"
+      ],
+      "reason": "Re-examined every member at this leaf's candidate; the leaf's launcher and start changes do not alter the family's joint guarantee.",
+      "revision": 4,
+      "subject": "FAM-N36SWD"
+    },
+    {
+      "because": [
+        {
+          "id": "FEA-R01",
+          "packet": "requirements/FEA-R01-v1-start-from-the-dashboard-without-harness-registration.md",
+          "task": {
+            "path": "261130_small-features",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "replace",
+      "id": "ROW-938M7A",
+      "items": [
+        "sha256:8c338a50609fcbceeea0766ba1960913e7bd5dc8268f8ab148a2f87aa343e3b9",
+        "sha256:d95e6267231fecde89cb463c3c313cc241d6d206ca4e934cc1dcdbd3edee6549"
+      ],
+      "reason": "Confirmed the changed document for this leaf's task; its start and install account names the dashboard launcher and every dependent link resolves.",
+      "revision": 23,
+      "subject": "DPD-633P3W"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-95SD47",
+      "items": [
+        "sha256:645698396de548bf252a154865710a53fcf161ef88b6ffb9e6e7958591c94dd7"
+      ],
+      "reason": "Authored the onboarding card for this new file at the candidate.",
+      "sources": [
+        {
+          "blob": "9de4876a21a4398f633e5f39956bd554f0b31938",
+          "path": "mcp/src/agents_remember/cli/role_launch_second_copy.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_launch_second_copy.py"
+    },
+    {
+      "because": [
+        {
+          "id": "FEA-R01",
+          "packet": "requirements/FEA-R01-v1-start-from-the-dashboard-without-harness-registration.md",
+          "task": {
+            "path": "261130_small-features",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "deferralIds": [
+        "DFR-9EM54S"
+      ],
+      "disposition": "changed",
+      "effect": "replace",
+      "id": "ROW-9E1Q17",
+      "items": [
+        "sha256:9b1d45db55fb8b5c3c6d34fbe127ff007916a1feb6500174ca9b67112528e6b8",
+        "sha256:bf7514a628f9c02a8144aad3f8dd6adebc7c6d20878ac710fc77288ed782a723"
+      ],
+      "reason": "Confirmed the changed document for this leaf's task; its start and install account names the dashboard launcher and every dependent link resolves. The due deferrals were re-deferred onto this leaf's candidate blob.",
+      "revision": 45,
+      "subject": "DPD-EG5TYT"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
+            "content": "sha256:c2904ca8f8d27f220db1e963ffbc06f9b51cb7e991f4e4e3182eacfff921b0dc",
+            "locator": {
+              "kind": "symbol",
+              "name": "_compile_handover"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+          },
+          "before": {
+            "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
+            "content": "sha256:e9b58e74003083a2bdd9efc3a0030c38451d52edfe70282c586f43791acca085",
+            "locator": {
+              "kind": "symbol",
+              "name": "_compile_handover"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+          },
+          "id": "RLZ-TRMKTB"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-9FTZMS",
+      "items": [
+        "sha256:c0a82eb0fda3a6bf48d2df8cb79d3fb886c3ff5bf45403636715491afcf465f0"
+      ],
+      "reason": "Re-anchored the invariant's realizations after this leaf changed mcp/src/agents_remember/cli/role_launch_preparation.py; the invariant's meaning is unchanged.",
+      "revision": 3,
+      "subject": "INV-QZW2X2"
+    },
+    {
+      "because": [
+        {
+          "id": "FEA-R01",
+          "packet": "requirements/FEA-R01-v1-start-from-the-dashboard-without-harness-registration.md",
+          "task": {
+            "path": "261130_small-features",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "dc8fcbdc60c463f5576e33e943871de6bea7e22d",
+            "content": "sha256:77ca4e53665e0bc7ea2b4dbc7a50c1ea021d8f2c03c5ad1bb412fd2cd3a7babf",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_an_unbound_bootstrap_start_refuses_with_the_dashboard_pointer"
+            },
+            "path": "mcp/tests/test_mik_r196_bootstrap_delivery.py"
+          },
+          "before": "absent",
+          "id": "PRF-BSGM7C"
+        },
+        {
+          "after": {
+            "blob": "76cb476bd7765cc0ce0dbe8b94a55df15b42f404",
+            "content": "sha256:f19680bb06163830a7232e2a3c2f070ca0186558a141333babefe8fdc9e6b4c8",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_an_unbound_start_is_refused_before_any_selection"
+            },
+            "path": "mcp/tests/test_paseo_role_tools_start.py"
+          },
+          "before": "absent",
+          "id": "PRF-EE5Y8N"
+        },
+        {
+          "after": {
+            "blob": "08f73604be1d5983fb54570ca5a5850cbd5f5ff4",
+            "content": "sha256:a6198ce06fef8f794174175568d9e8c518f5f83cc34e7e777540bc3e5539d3da",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_start.py"
+          },
+          "before": "absent",
+          "id": "RLZ-6E87RJ"
+        },
+        {
+          "after": {
+            "blob": "7d683af08e6c03ed01997cd5badcd6eb096d6670",
+            "content": "sha256:ad8cec1971e1ebca144ddf5df12b0d6760b23fe4ba0246704898887eb08fbd6a",
+            "locator": {
+              "end": 22,
+              "kind": "line_range",
+              "start": 5
+            },
+            "path": "skills/l-01-agent-lifecycles/core/launcher.md"
+          },
+          "before": {
+            "blob": "5c00de98823ae8d0ddbdd099bf55902a15dcf453",
+            "content": "sha256:df97cad78c77873d7101e258358c846543f712d98291b781d67f10916d6090db",
+            "locator": {
+              "end": 22,
+              "kind": "line_range",
+              "start": 5
+            },
+            "path": "skills/l-01-agent-lifecycles/core/launcher.md"
+          },
+          "id": "RLZ-EDMVAT"
+        },
+        {
+          "after": {
+            "blob": "e99cbd8edad10a663933895a4feaf2c6aeb2b18a",
+            "content": "sha256:8f47a2e4df3ed63c0461a72826e3e7052722a74aedc75808c51253f2e102c54e",
+            "locator": {
+              "kind": "symbol",
+              "name": "PARENTLESS_START_SELECTIONS"
+            },
+            "path": "mcp/src/agents_remember/application/role_launch_context.py"
+          },
+          "before": "absent",
+          "id": "RLZ-G0AN9Z"
+        },
+        {
+          "after": {
+            "blob": "0e28a7d8f9a0db5dc26a6e49feebe274e960e425",
+            "content": "sha256:0217dd19294504fd82879f4e7f4e19b6f9596035e949e3b31eaed84f997656cd",
+            "locator": {
+              "kind": "symbol",
+              "name": "_no_binding"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_caller.py"
+          },
+          "before": "absent",
+          "id": "RLZ-QDKETK"
+        },
+        {
+          "after": {
+            "blob": "0e28a7d8f9a0db5dc26a6e49feebe274e960e425",
+            "content": "sha256:0217dd19294504fd82879f4e7f4e19b6f9596035e949e3b31eaed84f997656cd",
+            "locator": {
+              "kind": "symbol",
+              "name": "_no_binding"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_caller.py"
+          },
+          "before": {
+            "blob": "f1ec784fb712132b80aeefee987941d3ebcf5feb",
+            "content": "sha256:53f31d090bda3f68a2e83d16b4b0dde4dbc06a5569b939eba6c5e967482dbcb9",
+            "locator": {
+              "kind": "symbol",
+              "name": "_no_binding"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_caller.py"
+          },
+          "id": "RLZ-S952ET"
+        },
+        {
+          "after": {
+            "blob": "7d683af08e6c03ed01997cd5badcd6eb096d6670",
+            "content": "sha256:05279159a737e3c19903fb904805f54ec7f621d3b6368e34ebe25864935524f8",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/launcher.md"
+          },
+          "before": "absent",
+          "id": "RLZ-S9JRQB"
+        },
+        {
+          "after": {
+            "blob": "3abae7da8a54e80f11d628e0e357640a6b9ce4a0",
+            "content": "sha256:5d16342aed6fcaa3876dc361801983cb94818840f2ba335cfa59a8a413ea05d6",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_request_rules.py"
+          },
+          "before": "absent",
+          "id": "RLZ-STD30X"
+        },
+        {
+          "after": {
+            "blob": "e99cbd8edad10a663933895a4feaf2c6aeb2b18a",
+            "content": "sha256:c34329895afbe23e7aac751cb15de83764427ecd6345def0b2a93525405134dd",
+            "locator": {
+              "kind": "symbol",
+              "name": "parentless_selection_violation"
+            },
+            "path": "mcp/src/agents_remember/application/role_launch_context.py"
+          },
+          "before": "absent",
+          "id": "RLZ-Z1AAT7"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "replace",
+      "id": "ROW-A17CRV",
+      "items": [
+        "sha256:ccc061bff35992c7a9d2e20debe8bd25486b112cb489e7fd6f532079933db84b"
+      ],
+      "reason": "D1100 makes the dashboard role launcher the only start: an unbound tool server is refused with caller-has-no-binding instead of using the dashboard's start function. Evidence (E-85VB61): D1100 in the 261130-FEA task document; requirement FEA-R01-v1 items 3 and 4; reviewer verdict r3",
+      "revision": 3,
+      "subject": "INV-85VB61"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "3abae7da8a54e80f11d628e0e357640a6b9ce4a0",
+            "content": "sha256:df9d4d040c3a7e59918032c7182b5e28184a0cfbddba1f5f612011a063f7b890",
+            "locator": {
+              "kind": "symbol",
+              "name": "missing_copies_receipt_warning"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_request_rules.py"
+          },
+          "before": {
+            "blob": "210872f08a0a898df592f68e2330120a451b3ea5",
+            "content": "sha256:b32995aafbb8bc8d800d958b09d2c247f3f3dbd21205dd4a19555053503feece",
+            "locator": {
+              "kind": "symbol",
+              "name": "missing_copies_receipt_warning"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_request_rules.py"
+          },
+          "id": "RLZ-4RC28W"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-AS8QJJ",
+      "items": [
+        "sha256:120af8434679ba3a30ed1612cb1b65bc29dbdc2b9530864c96f43ac13c3e0be0"
+      ],
+      "reason": "Re-anchored the invariant's realizations after this leaf changed mcp/src/agents_remember/cli/role_launch_request_rules.py; the invariant's meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-1N75CV"
+    },
+    {
+      "considered": [
+        "FAM-MEH3SB",
+        "FAM-14NZRC",
+        "FAM-RT2XDA",
+        "FAM-QDY93G"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-AXFMY5",
+      "items": [
+        "sha256:afad5aa75442626e0e9acb1a595fe1c0f7a088f3becfa4f9e3406a4cb334b27a"
+      ],
+      "reason": "No family's joint guarantee owns the dashboard launcher's free-agent row; the launcher-strip family is about execution prose, and the host-lifecycle family is about the host, not the seat offer.",
+      "revision": 1,
+      "subject": "membership:INV-Y9RR2B"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "8752415c2d5366c8a14cf97e5cffd51e86e1c2a8",
+            "content": "sha256:92334509d622fa2365e96345d3c069c4c747c1fd666a4a96bc7bfb1512e7e4a9",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleLauncher"
+            },
+            "path": "dashboard/src/cockpit/role-launcher/RoleLauncher.tsx"
+          },
+          "before": {
+            "blob": "cd4c4a00df96929ccc38d0999d3611018afc6272",
+            "content": "sha256:41ee0c38173647b37aa3ccb1316bc7221f48a54d76c1b289b62655c904785513",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleLauncher"
+            },
+            "path": "dashboard/src/cockpit/role-launcher/RoleLauncher.tsx"
+          },
+          "id": "RLZ-RKR5QW"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-AXXSXC",
+      "items": [
+        "sha256:545ba8290e5ddb17785b7637dbc7ba5b6a433e1bf8172c8b0ec389347bee52bb"
+      ],
+      "reason": "Re-anchored the invariant's realizations after this leaf changed dashboard/src/cockpit/role-launcher/RoleLauncher.tsx; the invariant's meaning is unchanged.",
+      "revision": 2,
+      "subject": "INV-3DKC7T"
+    },
+    {
+      "because": [
+        {
+          "id": "FEA-R01",
+          "packet": "requirements/FEA-R01-v1-start-from-the-dashboard-without-harness-registration.md",
+          "task": {
+            "path": "261130_small-features",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "replace",
+      "id": "ROW-AZC5NX",
+      "items": [
+        "sha256:3cfe648273108b8ada92a7951baa2e20c1ee69ba1c08e1b347addf924b8aac54",
+        "sha256:724d07203388959c0d4e9a769482fb363e65f0865bccc0520a74d8dadd66ba03"
+      ],
+      "reason": "Confirmed the changed document for this leaf's task; its start and install account names the dashboard launcher and every dependent link resolves.",
+      "revision": 36,
+      "subject": "DPD-86HJGF"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-B0Z927",
+      "items": [
+        "sha256:10286a3d7a075943c4f6742c37c2909c01e796a9a437d00efac62227ce66e7f3"
+      ],
+      "reason": "Reviewed the file's change; the card's description remains accurate, so no edit was needed.",
+      "sources": [
+        {
+          "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
+          "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_launch_preparation.py"
+    },
+    {
+      "because": [
+        {
+          "id": "FEA-R01",
+          "packet": "requirements/FEA-R01-v1-start-from-the-dashboard-without-harness-registration.md",
+          "task": {
+            "path": "261130_small-features",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-B1ANDK",
+      "items": [
+        "sha256:71b85745cb2b7e14d284ffb55979c6dc83a2460ef96559482873aa16c16eab69",
+        "sha256:fe763de232a971ea0ac12f18a60da5a57a842b44697fbaa759b7196c63207275"
+      ],
+      "reason": "Confirmed the changed document for this leaf's task; its start and install account names the dashboard launcher and every dependent link resolves.",
+      "revision": 20,
+      "subject": "DPD-327MNX"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "467894bbf1ecba68a4e3b28a53476eb72261279e",
+            "content": "sha256:ecc9810ad8cb1401feb7a218ca0e22b7b588de184cdd8c642b275f449afc4912",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/README.md"
+          },
+          "before": {
+            "blob": "5ce939c5423b60d4f10d099b2d0c630f17b20f04",
+            "content": "sha256:c2e7ae740d57ce20a44243ac50c6f16631f34420497adffff793230007472c01",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/README.md"
+          },
+          "id": "RLZ-33J0TW"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-BDFJWN",
+      "items": [
+        "sha256:ec703e019acf332d6246bd3f7dc5d144898593602587aebb2c064377aee38515"
+      ],
+      "reason": "Re-anchored the invariant's realizations after this leaf changed docs/README.md; the invariant's meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-PFK6DV"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "6d40507720118d715b275f474656aea00cd4fcc6",
+            "content": "sha256:bea8d5272bd6544403087c384bc6051c1d6995ac73914af7e2b9933729702c04",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/digest-map.json"
+          },
+          "before": {
+            "blob": "d622ef8d96852b1a68ec03bd42f0d1a31da91736",
+            "content": "sha256:091cf0d309781e4a0254e9b575ce127c32047867ab4e7ebee1b904c553bea7a7",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/digest-map.json"
+          },
+          "id": "RLZ-0E8J78"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-BGKQGR",
+      "items": [
+        "sha256:207fa0fcde64d035ce84f0e4a13a78b742545dd743ff301be924e86e7abc0f6d"
+      ],
+      "reason": "Re-anchored the invariant's realizations after this leaf changed skills/l-01-agent-lifecycles/core/digest-map.json; the invariant's meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-HN54VG"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-C5EH90",
+      "items": [
+        "sha256:aa7b985f3294545172d0e65698552518188c97a6a078701cd47fccb25c912c38"
+      ],
+      "reason": "Authored the onboarding card for this new file at the candidate.",
+      "sources": [
+        {
+          "blob": "d8fd40b830cf7ef8760757c6447ee2e1bdf21483",
+          "path": "dashboard/src/cockpit/role-launcher/ColdStartNotice.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/cockpit/role-launcher/ColdStartNotice.tsx"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
+            "content": "sha256:c2904ca8f8d27f220db1e963ffbc06f9b51cb7e991f4e4e3182eacfff921b0dc",
+            "locator": {
+              "kind": "symbol",
+              "name": "_compile_handover"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+          },
+          "before": {
+            "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
+            "content": "sha256:e9b58e74003083a2bdd9efc3a0030c38451d52edfe70282c586f43791acca085",
+            "locator": {
+              "kind": "symbol",
+              "name": "_compile_handover"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+          },
+          "id": "RLZ-5DAQEC"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-CKMP71",
+      "items": [
+        "sha256:9ec1f4ebd16773d9628c2211e60ee831b18f112fe1265665dba56eb8a29c7515"
+      ],
+      "reason": "Re-anchored the invariant's realizations after this leaf changed mcp/src/agents_remember/cli/role_launch_preparation.py; the invariant's meaning is unchanged.",
+      "revision": 4,
+      "subject": "INV-W58B84"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7SARPM",
+          "revision": 1
+        },
+        {
+          "id": "INV-7XBR6C",
+          "revision": 2
+        },
+        {
+          "id": "INV-85VB61",
+          "revision": 3
+        },
+        {
+          "id": "INV-8PK7FQ",
+          "revision": 1
+        },
+        {
+          "id": "INV-CQCPAD",
+          "revision": 3
+        },
+        {
+          "id": "INV-MM4B51",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-D8VDVZ",
+      "items": [
+        "sha256:7f7c339f7d8aaced5613bc5b1c63c382df8788f672a9b0cf96a29bf6d2e6781c"
+      ],
+      "reason": "Re-examined every member at this leaf's candidate; the leaf's launcher and start changes do not alter the family's joint guarantee.",
+      "revision": 4,
+      "subject": "FAM-CR0HHJ"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-DMMP5Z",
+      "items": [
+        "sha256:10e47d193d8ea6a15cf87c341d3e5e33293b5678dbbffe563d43ddbddb85017a"
+      ],
+      "reason": "The hunk only removes an unused import left by the chat-start path; no invariant governs an import removal.",
+      "subject": "hunk:sha256:10e47d193d8ea6a15cf87c341d3e5e33293b5678dbbffe563d43ddbddb85017a"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-DVAR5P",
+      "items": [
+        "sha256:e553b0a23dd61e9eaf77b519da76498491f1fa00dfe673bf8b1ee68acf67155b"
+      ],
+      "reason": "The hunk only removes an unused import left by the chat-start path; no invariant governs an import removal.",
+      "subject": "hunk:sha256:e553b0a23dd61e9eaf77b519da76498491f1fa00dfe673bf8b1ee68acf67155b"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "8752415c2d5366c8a14cf97e5cffd51e86e1c2a8",
+            "content": "sha256:92334509d622fa2365e96345d3c069c4c747c1fd666a4a96bc7bfb1512e7e4a9",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleLauncher"
+            },
+            "path": "dashboard/src/cockpit/role-launcher/RoleLauncher.tsx"
+          },
+          "before": {
+            "blob": "cd4c4a00df96929ccc38d0999d3611018afc6272",
+            "content": "sha256:41ee0c38173647b37aa3ccb1316bc7221f48a54d76c1b289b62655c904785513",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleLauncher"
+            },
+            "path": "dashboard/src/cockpit/role-launcher/RoleLauncher.tsx"
+          },
+          "id": "RLZ-MKJATY"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-DWC42F",
+      "items": [
+        "sha256:d12caa1c6d6051dfc00becacb20e9069446551ed2eec0e050f6f1663a5ccf5d9"
+      ],
+      "reason": "Re-anchored the invariant's realizations after this leaf changed dashboard/src/cockpit/role-launcher/RoleLauncher.tsx; the invariant's meaning is unchanged.",
+      "revision": 3,
+      "subject": "INV-5MP23G"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "29817af9f5f6940ce1869fe8f36d37dfb2e0572d",
+            "content": "sha256:9ff3499373ba04800b2ba07674af6a25b630140104a92f6fa75ebacec028eac3",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/runtime-layout.md"
+          },
+          "before": {
+            "blob": "60732c271887f8015ba04f9708e788be9fde871f",
+            "content": "sha256:05d0715520ccfa6f5ffab6f8db1304b89c5bda5b1638fe3034a20a45f814b81f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/runtime-layout.md"
+          },
+          "id": "RLZ-6K9201"
+        },
+        {
+          "after": {
+            "blob": "44f0d07d60bbc3735b43f663bc0caa8f7b61582f",
+            "content": "sha256:d6214a498d401659a12ea96afd8512e6d8bba3c1036fa9e31264418af3607efc",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/architecture.md"
+          },
+          "before": {
+            "blob": "b199656b5f434d777ea8a9e72285716a74dc3a8b",
+            "content": "sha256:729f86cd57316b41ecce7ceed01ffd9ad35af002572e284a601bfcc3c4d84166",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/architecture.md"
+          },
+          "id": "RLZ-ER09WE"
+        },
+        {
+          "after": {
+            "blob": "b3949efa1e38353d2a1e78b8a0a1dca8d4021f5a",
+            "content": "sha256:da80773fee79331a8946410b3c13d64bf766ac9bb5b1bdfe3261cfb413789122",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/features.md"
+          },
+          "before": {
+            "blob": "5febdecbe99c90b7051375c74b5d5f6848552b71",
+            "content": "sha256:a3fcac9c4c7e8562b1890d45bb921afe6345afd528c52f165bcd1506ff3c88b7",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/features.md"
+          },
+          "id": "RLZ-Q94ZSY"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-E55TNF",
+      "items": [
+        "sha256:478f9a3954337ac9d93bf482a5b2232b8f33f07b238a74649e8ff9931d069944"
+      ],
+      "reason": "Re-anchored the invariant's realizations after this leaf changed docs/architecture.md, docs/features.md, docs/reference/runtime-layout.md; the invariant's meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-0H5MHX"
+    },
+    {
+      "considered": [
+        "FAM-QDY93G",
+        "FAM-V05YXP",
+        "FAM-MEH3SB",
+        "FAM-14NZRC"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-E7P35F",
+      "items": [
+        "sha256:f8b46fcbe672728e2728bff29bce5b33ccbbafbfe40d28f7e45c830c9c0f5d01"
+      ],
+      "reason": "The cold Bootstrap options view joins the host provision and the launcher row; no existing family states that joint guarantee without also claiming the broader host lifecycle.",
+      "revision": 1,
+      "subject": "membership:INV-XY3SMD"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-E97TJP",
+      "items": [
+        "sha256:f3d854b4a574460229aec215914b8db71474566c28be9557bf26dcefbf8e2160"
+      ],
+      "reason": "Revised the card for the dashboard-only start, the unbound refusal, the Bootstrap launcher or the second-copy warning.",
+      "sources": [
+        {
+          "blob": "83e0da55c1ce6e8f310e0ed8072b8647161207cc",
+          "path": "dashboard/src/cockpit/roleLaunchModel.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/cockpit/roleLaunchModel.ts"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-EACTDY",
+      "items": [
+        "sha256:2196b42fef67206cb9bdbb35485bf40a938ae108aa6893b0dd8ea425074b3e22",
+        "sha256:407ce4be9a1680474e24437b43938eeff494015cbd1247f3eb258d08cf150374",
+        "sha256:6044d32fe1c76cba8063d0ef74babfde14a3f205b59bce8cf5a8a74b9192a886"
+      ],
+      "reason": "Reviewed the file's change; the card's description remains accurate, so no edit was needed.",
+      "sources": [
+        {
+          "blob": "20eccc29230eb2dff3977387273d6cdf657edfb8",
+          "path": "dashboard/src/cockpit/role-launcher/RoleLauncher.standalone.test.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/cockpit/role-launcher/RoleLauncher.standalone.test.tsx"
+    },
+    {
+      "because": [
+        {
+          "id": "FEA-R01",
+          "packet": "requirements/FEA-R01-v1-start-from-the-dashboard-without-harness-registration.md",
+          "task": {
+            "path": "261130_small-features",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "replace",
+      "id": "ROW-EAHRAE",
+      "items": [],
+      "reason": "Confirmed the whole certification-profile reference at the candidate tree; the leaf changes no profile behaviour or status.",
+      "revision": 13,
+      "subject": "DPD-FR0VZP"
+    },
+    {
+      "because": [
+        {
+          "id": "FEA-R01",
+          "packet": "requirements/FEA-R01-v1-start-from-the-dashboard-without-harness-registration.md",
+          "task": {
+            "path": "261130_small-features",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "deferralIds": [
+        "DFR-4PMGB3"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-EEGMRN",
+      "items": [
+        "sha256:119beee5a55d91ab0308a2c488178d9cf622424f9e3337c5736394bf1a4c500a",
+        "sha256:e2957147916c3eeb5ee2a4ae3677681223432d9dc127b1246ff0d1a3abad604b"
+      ],
+      "reason": "Confirmed the changed document for this leaf's task; its start and install account names the dashboard launcher and every dependent link resolves. The due deferrals were re-deferred onto this leaf's candidate blob.",
+      "revision": 28,
+      "subject": "DPD-NGC2F6"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-ENX2FA",
+      "items": [
+        "sha256:eaa84475644f8464896e95438ebbb086dc909d79ac5613d76ae4928804efc301"
+      ],
+      "reason": "Reviewed the file's change; the card's description remains accurate, so no edit was needed.",
+      "sources": [
+        {
+          "blob": "a37b4f8ab58a03f6c121f734ee370c2aa0d04ecd",
+          "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-F0A6C4",
+      "items": [
+        "sha256:6f461edc169bc143e8666ce8ea922920dc49f1241701bbe73a8fd86bd212eeac"
+      ],
+      "reason": "Authored the onboarding card for this new file at the candidate.",
+      "sources": [
+        {
+          "blob": "7c8621c26be3393a79cec92bf2b3b4907eff40e2",
+          "path": "mcp/src/agents_remember/cli/role_launch_cold.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_launch_cold.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-1PBH5A",
+          "revision": 1
+        },
+        {
+          "id": "INV-3ZXAD9",
+          "revision": 1
+        },
+        {
+          "id": "INV-4R5HAZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-HD8CC1",
+          "revision": 1
+        },
+        {
+          "id": "INV-HE32N8",
+          "revision": 1
+        },
+        {
+          "id": "INV-HPD40B",
+          "revision": 1
+        },
+        {
+          "id": "INV-J4MDWS",
+          "revision": 1
+        },
+        {
+          "id": "INV-SAK9RR",
+          "revision": 1
+        },
+        {
+          "id": "INV-VETCYM",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-F36WVR",
+      "items": [
+        "sha256:0559dc92a09175fcefe5c9bfdeb75d5ce166219564c04136ada6ce0899da132e"
+      ],
+      "reason": "Re-examined every member at this leaf's candidate; the leaf's launcher and start changes do not alter the family's joint guarantee.",
+      "revision": 1,
+      "subject": "FAM-7ZPFMC"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-F7A61H",
+      "items": [
+        "sha256:5dbd8e17c7fc62d93acfea0eb2f85c96e220577f60cea36e05fd909f29252f20"
+      ],
+      "reason": "Revised the card for the dashboard-only start, the unbound refusal, the Bootstrap launcher or the second-copy warning.",
+      "sources": [
+        {
+          "blob": "3465ebd58ff3feee0b23c89ade590492b7a23311",
+          "path": "dashboard/src/cockpit/RoleExecutionStatus.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/cockpit/RoleExecutionStatus.tsx"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "8752415c2d5366c8a14cf97e5cffd51e86e1c2a8",
+            "content": "sha256:92334509d622fa2365e96345d3c069c4c747c1fd666a4a96bc7bfb1512e7e4a9",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleLauncher"
+            },
+            "path": "dashboard/src/cockpit/role-launcher/RoleLauncher.tsx"
+          },
+          "before": {
+            "blob": "cd4c4a00df96929ccc38d0999d3611018afc6272",
+            "content": "sha256:41ee0c38173647b37aa3ccb1316bc7221f48a54d76c1b289b62655c904785513",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleLauncher"
+            },
+            "path": "dashboard/src/cockpit/role-launcher/RoleLauncher.tsx"
+          },
+          "id": "RLZ-2RCSQR"
+        },
+        {
+          "after": {
+            "blob": "3465ebd58ff3feee0b23c89ade590492b7a23311",
+            "content": "sha256:ca794ccea9e8777ca669a57b5284b83b49233f709c89fe795f417a5ab5ef860f",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleExecutionStatus"
+            },
+            "path": "dashboard/src/cockpit/RoleExecutionStatus.tsx"
+          },
+          "before": {
+            "blob": "8434598e9ac8d189927a8bed217cf6eee18dca61",
+            "content": "sha256:83d308d6473ef4b17e4fbde94e68db79a5bbee6de2261e04fbc8c6f1ed22c673",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleExecutionStatus"
+            },
+            "path": "dashboard/src/cockpit/RoleExecutionStatus.tsx"
+          },
+          "id": "RLZ-FDMVYM"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-FFGZB8",
+      "items": [
+        "sha256:162e1acf49abeed6ae909e7e49aec50c8ede0d3592dcfc736cfd392ee369b6f3"
+      ],
+      "reason": "Re-anchored the invariant's realizations after this leaf changed dashboard/src/cockpit/RoleExecutionStatus.tsx, dashboard/src/cockpit/role-launcher/RoleLauncher.tsx; the invariant's meaning is unchanged.",
+      "revision": 5,
+      "subject": "INV-6SGHBB"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "3465ebd58ff3feee0b23c89ade590492b7a23311",
+            "content": "sha256:ca794ccea9e8777ca669a57b5284b83b49233f709c89fe795f417a5ab5ef860f",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleExecutionStatus"
+            },
+            "path": "dashboard/src/cockpit/RoleExecutionStatus.tsx"
+          },
+          "before": {
+            "blob": "8434598e9ac8d189927a8bed217cf6eee18dca61",
+            "content": "sha256:83d308d6473ef4b17e4fbde94e68db79a5bbee6de2261e04fbc8c6f1ed22c673",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleExecutionStatus"
+            },
+            "path": "dashboard/src/cockpit/RoleExecutionStatus.tsx"
+          },
+          "id": "RLZ-PVSA13"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-FWVTYF",
+      "items": [
+        "sha256:2b0b21526266522bba04bf3e1efd6812726b91c68cbb76e629c6a00abcf8ea90"
+      ],
+      "reason": "Re-anchored the invariant's realizations after this leaf changed dashboard/src/cockpit/RoleExecutionStatus.tsx; the invariant's meaning is unchanged.",
+      "revision": 3,
+      "subject": "INV-C7AT8R"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-G1SAT7",
+      "items": [
+        "sha256:ffc35aa9bedacf6bf8de950910092cf71f6e90e68f7bcff670a92c6467619a7b"
+      ],
+      "reason": "Reviewed the file's change; the card's description remains accurate, so no edit was needed.",
+      "sources": [
+        {
+          "blob": "6d40507720118d715b275f474656aea00cd4fcc6",
+          "path": "skills/l-01-agent-lifecycles/core/digest-map.json"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/core/digest-map.json"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-G4RNWT",
+      "items": [
+        "sha256:c132fb04da658395d5db728b1dbe59c10ce904df5bbb91e3d09069a30403a2fc",
+        "sha256:c961650c10fd58ab6ed2f5b2f415757cedb20941f53debf69c824c8eb102b770",
+        "sha256:d2aeea600818301dafa643114f4042bc4a14af54b6580c9d7b587fdadbe4ebb5"
+      ],
+      "reason": "Reviewed the file's change; the card's description remains accurate, so no edit was needed.",
+      "sources": [
+        {
+          "blob": "eff016123ac58929580514f41b0c22206efd4bbb",
+          "path": "mcp/tests/test_paseo_launch_outcomes.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_paseo_launch_outcomes.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-GCCB0Z",
+      "items": [
+        "sha256:2f57df9353dc70ade90b2606efbc913b23137e9d64e96628117a3de1a97afbfe",
+        "sha256:3c83c3830dfd8d513a1f0f76f9ed5118c9c258f6b933c88a4a84c81cb519e06e",
+        "sha256:404a31f3cf817837007cfb2b5c55567beda3dc7dd6789eddc61f65a96e85f4b6",
+        "sha256:54cabbfa57a2a119f1623749233c78fbada7ee812781e4b293f8dc6c819b764e",
+        "sha256:5c9f9d10ba3309dc56725c9152e6adae8aa8b80774f9543d282e91ce12b75791",
+        "sha256:677a3d305e3d784e301f869890cd4ac8ae0a818b898867f5281b6eed572d8c61",
+        "sha256:6a524a76757f435be15a7dee35f5640444f03bcf67635c9b94a1a179536f7100",
+        "sha256:a7391d65e465541f4dc5f11653927a8f163ccf0472452e778be2a205c3a81691",
+        "sha256:a73dc025505bd8ceacec2bbd88859a708858685408770f57f6d6b9841d1716ea",
+        "sha256:aa99f7002c8b1fbbbf50fd4a415b2703c80d4fdec4bb28b947092829078b7f78",
+        "sha256:af5618de6a2ab559dc169fecca62824ac6f6f96d2cfb9169cbbde6e4b4f27b9c",
+        "sha256:dbeb55db731274bb3e71e9b98ddc3a164abcd15d4a286f85876b1b7119a228a1",
+        "sha256:e34fa71a295453580ad30b10e24447263e5686175e9724346971016dac0cc3e5",
+        "sha256:e4c13bf33b8224cad37469e9161cbe3ceb8d00520c9bf9a422a9b0305663eb75",
+        "sha256:eb23859c79de0e5483d99bb39aafa6df58c136c1297bd85cbfa587ba0c9ca273"
+      ],
+      "reason": "Revised the card for the dashboard-only start, the unbound refusal, the Bootstrap launcher or the second-copy warning.",
+      "sources": [
+        {
+          "blob": "70b0a2b28ca833d047e8799edc29208c3fcdb897",
+          "path": "mcp/tests/test_paseo_role_tools.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_paseo_role_tools.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-GP4NVE",
+      "items": [
+        "sha256:2bdc4923b570c11ee0b3218261e56df85e1f4ff33ff8a01062d0155d3e22a2dd"
+      ],
+      "reason": "Revised the card for the dashboard-only start, the unbound refusal, the Bootstrap launcher or the second-copy warning.",
+      "sources": [
+        {
+          "blob": "05537bf4f2c868875eddfeffea09d987aabbb4bf",
+          "path": "mcp/src/agents_remember/models/role_launcher.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/models/role_launcher.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7E3JNX",
+          "revision": 1
+        },
+        {
+          "id": "INV-RKGNF8",
+          "revision": 1
+        },
+        {
+          "id": "INV-V7M37D",
+          "revision": 5
+        },
+        {
+          "id": "INV-W24J6Q",
+          "revision": 2
+        },
+        {
+          "id": "INV-W58B84",
+          "revision": 4
+        },
+        {
+          "id": "INV-ZNJ14G",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-GWMBJ7",
+      "items": [
+        "sha256:2042df190fb71ef666098ff9c3bc4f41fedabc0b2a5daf37c8b60ecc7c2c6a60"
+      ],
+      "reason": "Re-examined every member at this leaf's candidate; the leaf's launcher and start changes do not alter the family's joint guarantee.",
+      "revision": 4,
+      "subject": "FAM-83BTBD"
+    },
+    {
+      "because": [
+        {
+          "id": "FEA-R01",
+          "packet": "requirements/FEA-R01-v1-start-from-the-dashboard-without-harness-registration.md",
+          "task": {
+            "path": "261130_small-features",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "replace",
+      "id": "ROW-GXYMA3",
+      "items": [
+        "sha256:2893d9cdeadabae1d7f74b021023fb1f19a10ac756aecb27c14e323466203477",
+        "sha256:33adcdd911094f4750830db2b9cf7da180407dba03368cf775d1817a34e3d9d6"
+      ],
+      "reason": "Confirmed the changed document for this leaf's task; its start and install account names the dashboard launcher and every dependent link resolves.",
+      "revision": 19,
+      "subject": "DPD-3E9E2R"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "162fe48f2be43e618c726e59d68440efc176863d",
+            "content": "sha256:6088c2245e81fa667dd09097d221cee72e1500ad23d1ee56e1276e7a83a8c9af",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/authority.md"
+          },
+          "before": {
+            "blob": "f6902925631dc9f3ccc6fcc52d20c7b019f8831e",
+            "content": "sha256:22fe207bffb1bc3392cbf264c8efbe6f9d5bffd99a651d7bbfcb3f431d7665bf",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/authority.md"
+          },
+          "id": "RLZ-VCT9ZR"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-HDCTVN",
+      "items": [
+        "sha256:e41bd887d33a583bda9e002e9d4026f53a5c23aa0966b5453efeee7679f2f66d"
+      ],
+      "reason": "Re-anchored the invariant's realizations after this leaf changed skills/l-01-agent-lifecycles/core/authority.md; the invariant's meaning is unchanged.",
+      "revision": 5,
+      "subject": "INV-HGSFJ8"
+    },
+    {
+      "because": [
+        {
+          "id": "FEA-R01",
+          "packet": "requirements/FEA-R01-v1-start-from-the-dashboard-without-harness-registration.md",
+          "task": {
+            "path": "261130_small-features",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "replace",
+      "id": "ROW-HHZ45H",
+      "items": [
+        "sha256:039263dffb687b2ac9a21865183d5b08eb5e61210a5a8c8519e2190727f0432f",
+        "sha256:a82a916d47269da7eee89d97e08e78def59fe482fef07b682ae5d7512743c880"
+      ],
+      "reason": "Confirmed the changed document for this leaf's task; its start and install account names the dashboard launcher and every dependent link resolves.",
+      "revision": 26,
+      "subject": "DPD-CZBR1Q"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "05f5bc6bf7411d5018ac1d4644129c380065b91f",
+            "content": "sha256:34ab7c1244a6e32a1fbcf99316e02855e156f0536c71baec3e1bdd9528592e3b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "AGENTS.md"
+          },
+          "before": {
+            "blob": "c83ccfb416cc0fac4eeea3355022aa20f9dc61c6",
+            "content": "sha256:91e4690f9c5144d86185429d4b7b973fc3323038f8fe4631431a3963ec7ba3a0",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "AGENTS.md"
+          },
+          "id": "RLZ-83SNC5"
+        },
+        {
+          "after": {
+            "blob": "e64bdf91af23b29b2702041a2bd0d2a0a8fd67c4",
+            "content": "sha256:bbbfd2aac1c0f38771d6f3943866176f4ad3de95b9de8ee1149f145d6b0dd830",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/skills.md"
+          },
+          "before": {
+            "blob": "092d6fb838245f42a046b0c70cd6044b1de447f8",
+            "content": "sha256:2354df8e414ed02537ec0736123defe3322ea26e166f37aa036f5d1e65b090c6",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/skills.md"
+          },
+          "id": "RLZ-PN2Q7F"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-HNAKJA",
+      "items": [
+        "sha256:07bd5fd092451225747562b735837b331ce2dc57f4ae6696a46424daaf40bd69"
+      ],
+      "reason": "Re-anchored the invariant's realizations after this leaf changed AGENTS.md, docs/reference/skills.md; the invariant's meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-J2CHWZ"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-0EASG7",
+          "revision": 2
+        },
+        {
+          "id": "INV-68QN0P",
+          "revision": 1
+        },
+        {
+          "id": "INV-A0240E",
+          "revision": 1
+        },
+        {
+          "id": "INV-BS7TH8",
+          "revision": 2
+        },
+        {
+          "id": "INV-VZJRTM",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-HT9P7R",
+      "items": [
+        "sha256:e57e4f6de1c1179ecce2b3ab4b704b041a330bbafeae2490e9c5d906e6276798"
+      ],
+      "reason": "Re-examined every member at this leaf's candidate; the leaf's launcher and start changes do not alter the family's joint guarantee.",
+      "revision": 2,
+      "subject": "FAM-3NG1K9"
+    },
+    {
+      "because": [
+        {
+          "id": "FEA-R01",
+          "packet": "requirements/FEA-R01-v1-start-from-the-dashboard-without-harness-registration.md",
+          "task": {
+            "path": "261130_small-features",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "deferralIds": [
+        "DFR-614754"
+      ],
+      "disposition": "changed",
+      "effect": "replace",
+      "id": "ROW-HTH943",
+      "items": [
+        "sha256:8660162650f3a0706946900907a851adb18be1cb93532e1305df883957fb5ac6",
+        "sha256:b615a0e0e42215df7798b36125d881989ac6087744c143c3058a5bb038a6aca5"
+      ],
+      "reason": "Confirmed the changed document for this leaf's task; its start and install account names the dashboard launcher and every dependent link resolves. The due deferrals were re-deferred onto this leaf's candidate blob.",
+      "revision": 38,
+      "subject": "DPD-X6G7K3"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-J6A0MT",
+      "items": [
+        "sha256:1e6e9c2a56802dbfe945185f92845e5945acd04ebd77187cfcf604651dd355f2"
+      ],
+      "reason": "The hunk only removes an unused import left by the chat-start path; no invariant governs an import removal.",
+      "subject": "hunk:sha256:1e6e9c2a56802dbfe945185f92845e5945acd04ebd77187cfcf604651dd355f2"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-JD8HM8",
+      "items": [
+        "sha256:c20d4390ac19856fecc57249d7a8895cc5dec33b805780d18301b08605bc5070"
+      ],
+      "reason": "Reviewed the file's change; the card's description remains accurate, so no edit was needed.",
+      "sources": [
+        {
+          "blob": "e26559f9b9f90de45e6883302abde5e9a41d00bd",
+          "path": "mcp/src/agents_remember/kernel/primitives/fresh_host.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/kernel/primitives/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": "absent",
+          "before": {
+            "blob": "110905c498c836b76b43e94314dcb569d93e3749",
+            "content": "sha256:6e1e9914f4cc0d0fbe3a0f34fc74430708e260aa16b1b528ff2fca05686bbe4f",
+            "locator": {
+              "kind": "symbol",
+              "name": "_request_digest"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
+          },
+          "id": "RLZ-S4B768"
+        },
+        {
+          "after": {
+            "blob": "e968306aa83a0489b99443283020cc806414a50f",
+            "content": "sha256:13e32c77e1eeff690dbbe2c1b8bcd3eac80c55debd9ff9d9fbe917a185dabf36",
+            "locator": {
+              "kind": "symbol",
+              "name": "request_digest"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_request_digest.py"
+          },
+          "before": "absent",
+          "id": "RLZ-X20545"
+        }
+      ],
+      "disposition": "extended",
+      "id": "ROW-JK81ZX",
+      "items": [
+        "sha256:f439774e59d0241d520d87b265b736a6b92fcb151270dd76d09d0a8ab32c4965"
+      ],
+      "reason": "The request digest moved to its own module; the statement and conditions are unchanged. Evidence (E-YDDMGJ-REAL): The request digest moved to role_launch_request_digest.py in this leaf",
+      "revision": 1,
+      "subject": "INV-YDDMGJ"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "30f99c87b81f90b13ef58b5569da57614a70f2dc",
+            "content": "sha256:0b320ecb28ce719427134d87dcb3174acdf21940a8d7d947a59ea00a054c16b5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/llms.txt"
+          },
+          "before": {
+            "blob": "a1ea11a061d1871a9bc98ca23a6d8743d7006035",
+            "content": "sha256:fa51e92de221840cf442d04108c75d0dcdbb71397d501182efcb304db1492796",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/llms.txt"
+          },
+          "id": "RLZ-DDS22S"
+        },
+        {
+          "after": {
+            "blob": "b3949efa1e38353d2a1e78b8a0a1dca8d4021f5a",
+            "content": "sha256:da80773fee79331a8946410b3c13d64bf766ac9bb5b1bdfe3261cfb413789122",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/features.md"
+          },
+          "before": {
+            "blob": "5febdecbe99c90b7051375c74b5d5f6848552b71",
+            "content": "sha256:a3fcac9c4c7e8562b1890d45bb921afe6345afd528c52f165bcd1506ff3c88b7",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/features.md"
+          },
+          "id": "RLZ-ENHE2G"
+        },
+        {
+          "after": {
+            "blob": "44f0d07d60bbc3735b43f663bc0caa8f7b61582f",
+            "content": "sha256:d6214a498d401659a12ea96afd8512e6d8bba3c1036fa9e31264418af3607efc",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/architecture.md"
+          },
+          "before": {
+            "blob": "b199656b5f434d777ea8a9e72285716a74dc3a8b",
+            "content": "sha256:729f86cd57316b41ecce7ceed01ffd9ad35af002572e284a601bfcc3c4d84166",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/architecture.md"
+          },
+          "id": "RLZ-FBQJBC"
+        },
+        {
+          "after": {
+            "blob": "91eda7de306be400c0cf564e2c08bd77b92c7299",
+            "content": "sha256:91e6d358990a81a8d5a80767398b5b5883de552fd2dbe0a0554f6c98eab3f318",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "before": {
+            "blob": "b0e0cf1a44defd5c3e9da0782332e05203a74936",
+            "content": "sha256:756fad61bb26d2de137c2a20b8e90a7b6fc5448573571d749da39cbb5fb5e55d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "id": "RLZ-J6887M"
+        },
+        {
+          "after": {
+            "blob": "5e7fd21df5d72efb60e82256b57f826f57505013",
+            "content": "sha256:be3c9d3ebaa02c2614208d96f24f4ac08c7d4cb69fcdab60daa97f349ed3281e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/concepts.md"
+          },
+          "before": {
+            "blob": "bc96955b384042546e380f9fa5e29ed37268e5a8",
+            "content": "sha256:92f10aee1434f278e310dee1b24292ae6bbf7e370d19d246df2e2c6167e1dcb2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/concepts.md"
+          },
+          "id": "RLZ-MXG2PQ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-JQQ9H9",
+      "items": [
+        "sha256:1a6f88d6650e517de38c3f6293e2805c31583719b4f8df456882eb3ffd9aa805"
+      ],
+      "reason": "Re-anchored the invariant's realizations after this leaf changed docs/architecture.md, docs/concepts.md, docs/features.md, docs/llms.txt, docs/reference/mcp-tools.md; the invariant's meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-A3XH71"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-JS5SAH",
+      "items": [
+        "sha256:5a37d11670eac16d4f8d173841153aaf19db6ea0aba9f2da617a948a32660456"
+      ],
+      "reason": "Revised the card for the dashboard-only start, the unbound refusal, the Bootstrap launcher or the second-copy warning.",
+      "sources": [
+        {
+          "blob": "01be7c6240c30a85839123e84e39656b517eff10",
+          "path": "mcp/src/agents_remember/cli/role_start_answer.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_start_answer.py"
+    },
+    {
+      "disposition": "still_rejected",
+      "id": "ROW-K10MD9",
+      "items": [
+        "sha256:490e1a3af2dd9500ebe7e17b2c43fc3a53b70a1370542f1bfe08888d86e9cfd7"
+      ],
+      "reason": "The host still advertises each harness's modes and accepts the mode the launcher names; this leaf only re-anchored INV-7DMXZ3's realizations. Deriving a least permissive mode in the product would still duplicate Paseo's mode system.",
+      "subject": "reconsider:DEC-6BZSX5#1"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "162fe48f2be43e618c726e59d68440efc176863d",
+            "content": "sha256:6088c2245e81fa667dd09097d221cee72e1500ad23d1ee56e1276e7a83a8c9af",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/authority.md"
+          },
+          "before": {
+            "blob": "f6902925631dc9f3ccc6fcc52d20c7b019f8831e",
+            "content": "sha256:22fe207bffb1bc3392cbf264c8efbe6f9d5bffd99a651d7bbfcb3f431d7665bf",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/authority.md"
+          },
+          "id": "RLZ-EK96T9"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-K474MP",
+      "items": [
+        "sha256:26cac15658c142bec67c8b0f29cb688245b7d86a8a13398b3a0c85d6fcec9c7d"
+      ],
+      "reason": "Re-anchored the invariant's realizations after this leaf changed skills/l-01-agent-lifecycles/core/authority.md; the invariant's meaning is unchanged.",
+      "revision": 2,
+      "subject": "INV-7VZRZW"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a37b4f8ab58a03f6c121f734ee370c2aa0d04ecd",
+            "content": "sha256:779acb6a95f65a403b84a1774cde8fe3b017fb5f6f38c8ed762e37cc8a1e86b5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "before": {
+            "blob": "085ee6788de2ba564a5ef8a3cc1616604b47ef5c",
+            "content": "sha256:ad54436876770bff65993e1d9dc738b2bac52f554d2a98f6312f4fe6c8572401",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "id": "RLZ-9J6CEC"
+        },
+        {
+          "after": {
+            "blob": "6d40507720118d715b275f474656aea00cd4fcc6",
+            "content": "sha256:bea8d5272bd6544403087c384bc6051c1d6995ac73914af7e2b9933729702c04",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/core/digest-map.json"
+          },
+          "before": {
+            "blob": "d622ef8d96852b1a68ec03bd42f0d1a31da91736",
+            "content": "sha256:091cf0d309781e4a0254e9b575ce127c32047867ab4e7ebee1b904c553bea7a7",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/core/digest-map.json"
+          },
+          "id": "RLZ-WZZ5BF"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-KX2RN6",
+      "items": [
+        "sha256:47224bdbd024761f4f5f706725c2fadf868ce10cddf9a11b251f856ffa10029d"
+      ],
+      "reason": "Re-anchored the invariant's realizations after this leaf changed mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/capsule-budgets-current.json, mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/core/digest-map.json; the invariant's meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-EHJV8E"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-MMT147",
+      "items": [
+        "sha256:032f373c07949f7d3d7d0b7293ddeab9d48279d779d83ade2cc76f007e52d0a8"
+      ],
+      "reason": "Reviewed the file's change; the card's description remains accurate, so no edit was needed.",
+      "sources": [
+        {
+          "blob": "5adf4518e53f5f3cc54dc2162303e5c4f8328247",
+          "path": "mcp/src/agents_remember/cli/role_start_execution.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_start_execution.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-MV332E",
+      "items": [
+        "sha256:075e63652c104ee950206619771127669411c4919ef23a1bed003311356c5148",
+        "sha256:07f2c7339b2d9b13391ad68719e09f693821bdff701a7177412de63f4cb2ea01",
+        "sha256:0817b1bafc025155e3298a140a5019775d0f8d3dec039cd82c724117c6755f60",
+        "sha256:2bdfaabaf0692c30d54af40335e28e202f19f35797d77c0b8b573871451c4dc7",
+        "sha256:2e2c516833e67f5c5fe81ae2766ada9d14cf0cedaa08e675fae636f41a0e8168",
+        "sha256:2f430e64e67dda1f6cd12b7a420b7caef9ed268bcc758ecbaecea0d3cce5578b",
+        "sha256:5736ff0495e4ca75f55ed0ea1d646aeb8a66f45fcff51a415c4d3934bed96ac2",
+        "sha256:899ee6a309ef27e1b410d1927ce5fb44e87dca54fbfc778826bd8f66aa31d242",
+        "sha256:9a2399989f82c5340da28aeeb29b3f06b22610f722f5328c79c6c7ca6dd97c11",
+        "sha256:a034a868f12639c4324e5c9cde1381ed30bee1040ad4e51a18649f18eed74b87",
+        "sha256:a1d5da5fb25ae3ff477515f8ed4d4c4eb183b27359525ae76ce3502b6485ad7d",
+        "sha256:a685cb368547ac45bf151047830047432fbf762f9a1fd45ae0935fbcbd382d85",
+        "sha256:ac66a499ec8ca6d90cc2bdd622456a4968e11b0bb9c837db2ea7b1b1693d06c0",
+        "sha256:ad534afbc7597080cbfb53004125f87e6501ddc0f9262cad7fe01abe415b9691",
+        "sha256:bd5223e8663c90fa0a1a3deb37c5741eb49732bccb372082cfb75bf5427175f0",
+        "sha256:d28683b8d582d520cc0c9645ee0c94ce4bd9297ab2207d441d2e6b7691759ebf",
+        "sha256:e17c28b069cf56d25d6997e636ac61bb5dc714534ba1cc8d05e3f6781c58f19b",
+        "sha256:e9d5c510a9ec828fc1a99ce0449b3c9416a4f6c26db937d78e6ba4ca8ff6fdf9",
+        "sha256:f2d42d9047db4afcc76ca187b88b7afe85e4211034a8e2d768702537c4a6e7c1",
+        "sha256:f57d286d42e04c7ab13632b856ed5c46f64a573594e8f9484a075637b1222168"
+      ],
+      "reason": "Revised the card for the dashboard-only start, the unbound refusal, the Bootstrap launcher or the second-copy warning.",
+      "sources": [
+        {
+          "blob": "76cb476bd7765cc0ce0dbe8b94a55df15b42f404",
+          "path": "mcp/tests/test_paseo_role_tools_start.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_paseo_role_tools_start.py"
+    },
+    {
+      "because": [
+        {
+          "id": "FEA-R01",
+          "packet": "requirements/FEA-R01-v1-start-from-the-dashboard-without-harness-registration.md",
+          "task": {
+            "path": "261130_small-features",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "deferralIds": [
+        "DFR-MJEX9H",
+        "DFR-E7A46E"
+      ],
+      "disposition": "changed",
+      "effect": "replace",
+      "id": "ROW-MVDRV9",
+      "items": [
+        "sha256:ca66fc2869df5f0ed0227b76cfcc3117a9de56c1def82734458ed53701e8053c",
+        "sha256:e3cf7659ec998cf008aedb1f2c972d6df9efc539753256c9dcd9f3aee2365905"
+      ],
+      "reason": "Confirmed the changed document for this leaf's task; its start and install account names the dashboard launcher and every dependent link resolves. The due deferrals were re-deferred onto this leaf's candidate blob.",
+      "revision": 16,
+      "subject": "DPD-23C91T"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-N9P1WM",
+      "items": [
+        "sha256:c9c41d47a950681639a21276aa55ba16eeae582a1e3c0b54d36c91c03600e760"
+      ],
+      "reason": "Revised the card for the dashboard-only start, the unbound refusal, the Bootstrap launcher or the second-copy warning.",
+      "sources": [
+        {
+          "blob": "7d683af08e6c03ed01997cd5badcd6eb096d6670",
+          "path": "skills/l-01-agent-lifecycles/core/launcher.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/core/launcher.md"
+    },
+    {
+      "because": [
+        {
+          "id": "FEA-R01",
+          "packet": "requirements/FEA-R01-v1-start-from-the-dashboard-without-harness-registration.md",
+          "task": {
+            "path": "261130_small-features",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-NP7Z35",
+      "items": [
+        "sha256:6e01448e28b25ab5ef3b9cec26c61302ba579149fe3e8a6076f5edc5650c09f8",
+        "sha256:880503627c4736ea600505aa3c41df7baaa0b927e22318010831b0b39a84971f"
+      ],
+      "reason": "Confirmed the changed document for this leaf's task; its start and install account names the dashboard launcher and every dependent link resolves.",
+      "revision": 5,
+      "subject": "DPD-F7QBDJ"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "0c0967a96fd13c222d93df1c1bdabb5307c24db3",
+            "content": "sha256:ae106b49cae9ae5b0411dadc016d713c753b670b48b302dc26c5e72f3479d1de",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/roles.md"
+          },
+          "before": {
+            "blob": "a65274bcf7e6f1f6bfda666a0ff483e294b36a32",
+            "content": "sha256:77c1c67aeb48526ff413d18053e896c57801a3815d013d2fdaff71ec748d267a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/roles.md"
+          },
+          "id": "RLZ-25YEF1"
+        },
+        {
+          "after": {
+            "blob": "d353f909e43ba1f008bf309cedcc99d6aac3dd10",
+            "content": "sha256:55ebcd942f3352a5893e2a571b4ec92041b40e2ab77a9ab5c4dfabc766eeffb2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/workflows.md"
+          },
+          "before": {
+            "blob": "e4c85ccc0e585e9e9f63a202e678c9f68b8bb87d",
+            "content": "sha256:eb5d3ab1b313c9c4fa786746bd858699da74d0a881479fd16baf7de51101eae0",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/workflows.md"
+          },
+          "id": "RLZ-2AJ1MS"
+        },
+        {
+          "after": {
+            "blob": "91eda7de306be400c0cf564e2c08bd77b92c7299",
+            "content": "sha256:91e6d358990a81a8d5a80767398b5b5883de552fd2dbe0a0554f6c98eab3f318",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "before": {
+            "blob": "b0e0cf1a44defd5c3e9da0782332e05203a74936",
+            "content": "sha256:756fad61bb26d2de137c2a20b8e90a7b6fc5448573571d749da39cbb5fb5e55d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "id": "RLZ-C1M5FZ"
+        },
+        {
+          "after": {
+            "blob": "30f99c87b81f90b13ef58b5569da57614a70f2dc",
+            "content": "sha256:0b320ecb28ce719427134d87dcb3174acdf21940a8d7d947a59ea00a054c16b5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/llms.txt"
+          },
+          "before": {
+            "blob": "a1ea11a061d1871a9bc98ca23a6d8743d7006035",
+            "content": "sha256:fa51e92de221840cf442d04108c75d0dcdbb71397d501182efcb304db1492796",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/llms.txt"
+          },
+          "id": "RLZ-PYN607"
+        },
+        {
+          "after": {
+            "blob": "e64bdf91af23b29b2702041a2bd0d2a0a8fd67c4",
+            "content": "sha256:bbbfd2aac1c0f38771d6f3943866176f4ad3de95b9de8ee1149f145d6b0dd830",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/skills.md"
+          },
+          "before": {
+            "blob": "092d6fb838245f42a046b0c70cd6044b1de447f8",
+            "content": "sha256:2354df8e414ed02537ec0736123defe3322ea26e166f37aa036f5d1e65b090c6",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/skills.md"
+          },
+          "id": "RLZ-TC6K2P"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-P4GGRC",
+      "items": [
+        "sha256:08a62e2c08eef53eb2cdf76928f8d2695959ce1c2400ef9766941b4f720cdae9"
+      ],
+      "reason": "Re-anchored the invariant's realizations after this leaf changed docs/llms.txt, docs/reference/mcp-tools.md, docs/reference/skills.md, docs/roles.md, docs/workflows.md; the invariant's meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-3ZXAD9"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "86f794f82bc27536b1d7f05de3eee699e14fcfe7",
+            "content": "sha256:32caa15ccec56db8c61e7325ff81fceb0adbf16ec6af00126754bd622152abc0",
+            "locator": {
+              "kind": "symbol",
+              "name": "_public_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
+          },
+          "before": {
+            "blob": "110905c498c836b76b43e94314dcb569d93e3749",
+            "content": "sha256:e9295dfd22ddb548508e474041b154b09812d85fb3f27c7450913ac9f4a9b47e",
+            "locator": {
+              "kind": "symbol",
+              "name": "_public_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
+          },
+          "id": "RLZ-J152FK"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-PB0E66",
+      "items": [
+        "sha256:dccfbfa79e3c74409b9edf2dd5ae34080aa3af0beba95b4429692ee3538463ed"
+      ],
+      "reason": "Re-anchored the invariant's realizations after this leaf changed mcp/src/agents_remember/cli/role_launch_receipts.py; the invariant's meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-Z0DCW1"
+    },
+    {
+      "because": [
+        {
+          "id": "FEA-R01",
+          "packet": "requirements/FEA-R01-v1-start-from-the-dashboard-without-harness-registration.md",
+          "task": {
+            "path": "261130_small-features",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "replace",
+      "id": "ROW-PRJP1W",
+      "items": [],
+      "reason": "Confirmed the whole review-page and explainer guide at the candidate tree; the leaf's launcher-route change leaves its claims accurate.",
+      "revision": 27,
+      "subject": "DPD-PMZ21Z"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-8AMSGV",
+          "revision": 7
+        },
+        {
+          "id": "INV-A6GAKX",
+          "revision": 1
+        },
+        {
+          "id": "INV-CAJ09X",
+          "revision": 2
+        },
+        {
+          "id": "INV-NFV5VJ",
+          "revision": 3
+        },
+        {
+          "id": "INV-P2WRNQ",
+          "revision": 2
+        },
+        {
+          "id": "INV-PEVJ6G",
+          "revision": 3
+        }
+      ],
+      "id": "ROW-PTPJKQ",
+      "items": [
+        "sha256:dc916577af44079d2f445ca8021fa35713bd5996ea87bb740e2797003ab8b193"
+      ],
+      "reason": "Re-examined every member at this leaf's candidate; the leaf's launcher and start changes do not alter the family's joint guarantee.",
+      "revision": 6,
+      "subject": "FAM-PNH1QS"
+    },
+    {
+      "because": [
+        {
+          "id": "FEA-R01",
+          "packet": "requirements/FEA-R01-v1-start-from-the-dashboard-without-harness-registration.md",
+          "task": {
+            "path": "261130_small-features",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "deferralIds": [
+        "DFR-X961QQ"
+      ],
+      "disposition": "changed",
+      "effect": "replace",
+      "id": "ROW-PVH8E0",
+      "items": [
+        "sha256:2cd62fdea00a28923101d8d9dd76933273be6950623d7534577c448edcebe723",
+        "sha256:42723b235548fc23d378926b6bc48ea0e0b6e8373f62dba6dcec75dcc5ae8180"
+      ],
+      "reason": "Confirmed the changed document for this leaf's task; its start and install account names the dashboard launcher and every dependent link resolves. The due deferrals were re-deferred onto this leaf's candidate blob.",
+      "revision": 41,
+      "subject": "DPD-71WYH4"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-Q4CSHX",
+      "items": [
+        "sha256:026e4681f39900f97094e34ce274e5adb79ee8b611456b8a917baf74ca57c64f",
+        "sha256:20880648943e6c91e345f8db042fbe7cb109d20d26db5bda362c8edb5be7b737",
+        "sha256:38829c0b2f8944399fd24c0d1e0af86f48d53116420e27250e7373329fd6d330",
+        "sha256:8064c8f2451cc02895d3745819dc1bc9a5d80fca98aec2586e7cfe4dd4300806",
+        "sha256:a46933ea52c15260f21c28bf2be30e34d74ff73f53d42d0d95d6f660fca8a1e5",
+        "sha256:ac96bcc6b121519f6971c3651a676521f7619649a888bbc7cefa128402beb004",
+        "sha256:e7c6257783d216174f3558e585e8ba7e70f4b1c14dfb70836cf23ac5e6e0ea38",
+        "sha256:e9796db100b56829db118fe8b44f9fb50dc877245dfa3c1c60986c860731a388",
+        "sha256:ec98128dd27322996f7083d1e1d61015448d58b9e9052daa979f007a68ded3db",
+        "sha256:f0c17d3f2705ae7e5cf2719bd5a2e68380bee4cd9b79cd326de34793f40dd3d8"
+      ],
+      "reason": "Reviewed the file's change; the card's description remains accurate, so no edit was needed.",
+      "sources": [
+        {
+          "blob": "1ac5e4f9ee95e11974d4e921d1fc8173cf7d8fb9",
+          "path": "mcp/tests/test_role_single_server.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_role_single_server.py"
+    },
+    {
+      "because": [
+        {
+          "id": "FEA-R01",
+          "packet": "requirements/FEA-R01-v1-start-from-the-dashboard-without-harness-registration.md",
+          "task": {
+            "path": "261130_small-features",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "replace",
+      "id": "ROW-Q62EGG",
+      "items": [
+        "sha256:08678bfb097ae1800cc891c860b51852f6b1f6307a0ff2aaab75b5127163fe89",
+        "sha256:69acd87636e4bc4dd9a33bd71e5283bcfd7bb02c557e86520f8e72bf17491926"
+      ],
+      "reason": "Confirmed the changed document for this leaf's task; its start and install account names the dashboard launcher and every dependent link resolves.",
+      "revision": 19,
+      "subject": "DPD-06057Y"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-S2M1YR",
+      "items": [
+        "sha256:3fbe51b5eb3918fd13a622263d846f035f6b39249c6d7ca0b96d3e97d73f07ea",
+        "sha256:bedfcc63a2f2d41a91806382642c6e560d702dcadeb11df6819e4bc0c7fb1380",
+        "sha256:ec1a32b9462b3d67c6c4b3a543e4d1179ae3297d7017d3b85ec82e99b05e4fe4"
+      ],
+      "reason": "Reviewed the file's change; the card's description remains accurate, so no edit was needed.",
+      "sources": [
+        {
+          "blob": "1227c5db1b0799f9d518825fefb67257218b0901",
+          "path": "dashboard/src/cockpit/RoleLauncher.row.test.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/cockpit/RoleLauncher.row.test.tsx"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "162fe48f2be43e618c726e59d68440efc176863d",
+            "content": "sha256:6088c2245e81fa667dd09097d221cee72e1500ad23d1ee56e1276e7a83a8c9af",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/authority.md"
+          },
+          "before": {
+            "blob": "f6902925631dc9f3ccc6fcc52d20c7b019f8831e",
+            "content": "sha256:22fe207bffb1bc3392cbf264c8efbe6f9d5bffd99a651d7bbfcb3f431d7665bf",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/authority.md"
+          },
+          "id": "RLZ-BNWWSD"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-SEFJMD",
+      "items": [
+        "sha256:2a7571c7f870e4ee8fb68938d9104685fa1c5b59c036b659da45ca5781bbd604"
+      ],
+      "reason": "Re-anchored the invariant's realizations after this leaf changed skills/l-01-agent-lifecycles/core/authority.md; the invariant's meaning is unchanged.",
+      "revision": 3,
+      "subject": "INV-CQCPAD"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-SG7V0N",
+      "items": [
+        "sha256:d8289872ff3aae217ba5553917f91bd9e37375d9ffa7a279aed1dd9f5ea50df2"
+      ],
+      "reason": "Reviewed the file's change; the card's description remains accurate, so no edit was needed.",
+      "sources": [
+        {
+          "blob": "8cb89b100474561f3ed00a8adcf4ecc4561f7529",
+          "path": "mcp/tests/test_role_wire_token_budgets.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_role_wire_token_budgets.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "86f794f82bc27536b1d7f05de3eee699e14fcfe7",
+            "content": "sha256:1b9e33838e1c4d5bfdf0625473b5c019507c1a69120b7b1dfbe704eef5d6560a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
+          },
+          "before": {
+            "blob": "110905c498c836b76b43e94314dcb569d93e3749",
+            "content": "sha256:8d8b83e051915b35fbde9472c963efca9a436106dcf4f73ce7f5762574597feb",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
+          },
+          "id": "RLZ-SA35BD"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-SSW8XA",
+      "items": [
+        "sha256:d967ad6fb5b02d53c912f7435989b80198e3269e2634fe1fa9b911b302eccda3"
+      ],
+      "reason": "Re-anchored the invariant's realizations after this leaf changed mcp/src/agents_remember/cli/role_launch_receipts.py; the invariant's meaning is unchanged.",
+      "revision": 3,
+      "subject": "INV-87JRHY"
+    },
+    {
+      "because": [
+        {
+          "id": "FEA-R01",
+          "packet": "requirements/FEA-R01-v1-start-from-the-dashboard-without-harness-registration.md",
+          "task": {
+            "path": "261130_small-features",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "replace",
+      "id": "ROW-SZ2D2B",
+      "items": [
+        "sha256:1f11166dfa0d631478009a15c6b56593d82a94a1030bda162d00c5127de9b0cd",
+        "sha256:c9c14da2d48d27b9dfa42a63c34d8829929028d45a5b2b3030a7b6651ecbb324"
+      ],
+      "reason": "Confirmed the changed document for this leaf's task; its start and install account names the dashboard launcher and every dependent link resolves.",
+      "revision": 37,
+      "subject": "DPD-Q4APMS"
+    },
+    {
+      "because": [
+        {
+          "id": "FEA-R01",
+          "packet": "requirements/FEA-R01-v1-start-from-the-dashboard-without-harness-registration.md",
+          "task": {
+            "path": "261130_small-features",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "eff016123ac58929580514f41b0c22206efd4bbb",
+            "content": "sha256:5111a69bd553071890e45bd88b9341b650787b8abc7d591233d8daf47cd72ba8",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_seat_without_a_task_server_does_not_claim_a_loaded_registration"
+            },
+            "path": "mcp/tests/test_paseo_launch_outcomes.py"
+          },
+          "before": "absent",
+          "id": "PRF-1ASR29"
+        },
+        {
+          "after": {
+            "blob": "1ac5e4f9ee95e11974d4e921d1fc8173cf7d8fb9",
+            "content": "sha256:e279a7f158e623c0cdc007ad95a4ee5ab6a546a4ec57eeabff11ef716281fac0",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_answer_says_loaded_unless_the_record_of_the_host_s_mode_is_there"
+            },
+            "path": "mcp/tests/test_role_single_server.py"
+          },
+          "before": "absent",
+          "id": "PRF-MD4KAK"
+        },
+        {
+          "after": {
+            "blob": "eff016123ac58929580514f41b0c22206efd4bbb",
+            "content": "sha256:6c3c09dd3a31e96ae52e5a58d55c4ba6632a0a23e444a25abe12bf7299baf941",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_pi_seat_warns_that_the_users_registered_server_may_be_loaded"
+            },
+            "path": "mcp/tests/test_paseo_launch_outcomes.py"
+          },
+          "before": "absent",
+          "id": "PRF-PZXS8X"
+        },
+        {
+          "after": {
+            "blob": "5a1d8913cdeb457dd876691460d94bd0a683dbf1",
+            "content": "sha256:84ddc66dac91fe1cf837d34a74dd21f6ba6b4d7845a2c0496d70a98def31426b",
+            "locator": {
+              "kind": "symbol",
+              "name": "publish_launch_outcome"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_outcome.py"
+          },
+          "before": "absent",
+          "id": "RLZ-8GDW2N"
+        },
+        {
+          "after": {
+            "blob": "9de4876a21a4398f633e5f39956bd554f0b31938",
+            "content": "sha256:041231683ceead6dc11a18dc77b12a2f367e1c4d2f1b4870975273bd07d5be28",
+            "locator": {
+              "kind": "symbol",
+              "name": "second_copy_loaded"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_second_copy.py"
+          },
+          "before": "absent",
+          "id": "RLZ-CK0PCM"
+        },
+        {
+          "after": {
+            "blob": "9de4876a21a4398f633e5f39956bd554f0b31938",
+            "content": "sha256:5688d56f474524eb1d54d9ae4b8461aec1749d072849cc13565351915626dee3",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_second_copy.py"
+          },
+          "before": "absent",
+          "id": "RLZ-MRKRTV"
+        },
+        {
+          "after": {
+            "blob": "01be7c6240c30a85839123e84e39656b517eff10",
+            "content": "sha256:52ae32e6a2dbcd8c11f672e1b5d0a80097b74eb416a9efe6eb149949c8aa18ec",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_start_answer.py"
+          },
+          "before": "absent",
+          "id": "RLZ-VP3VPF"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "replace",
+      "id": "ROW-T4FWPT",
+      "items": [
+        "sha256:afc30ff066b7f99d04191da98aeb05ebc7b86f902b415f0b936133febc9935d3"
+      ],
+      "reason": "The warning is now receipt-derived and follows the launch's exclusion or ACP record, not a provider list. ACP suppression is explicit and no start is refused.",
+      "revision": 2,
+      "subject": "INV-EMEW6K"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-T6W64Y",
+      "items": [
+        "sha256:c9d6e33c3ba8ac182190456352f2beb361e109f8966ac8dbdce0f5b480adc205"
+      ],
+      "reason": "Revised the card for the dashboard-only start, the unbound refusal, the Bootstrap launcher or the second-copy warning.",
+      "sources": [
+        {
+          "blob": "8752415c2d5366c8a14cf97e5cffd51e86e1c2a8",
+          "path": "dashboard/src/cockpit/role-launcher/RoleLauncher.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/cockpit/role-launcher/RoleLauncher.tsx"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
+            "content": "sha256:838806de747edaf9adb56014b787a22d8b9eae4581996012f239466fe5219186",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+          },
+          "before": {
+            "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
+            "content": "sha256:51addfa878d5c10db93a4b8ce845b75c8f76ba00c291d93a7c33445a971b0411",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+          },
+          "id": "RLZ-T0T191"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-T7ARFB",
+      "items": [
+        "sha256:aca01d273be710b795a8ff508203f0378e035de82096551e832f9f5df72b62d5"
+      ],
+      "reason": "Re-anchored the invariant's realizations after this leaf changed mcp/src/agents_remember/cli/role_launch_preparation.py; the invariant's meaning is unchanged.",
+      "revision": 3,
+      "subject": "INV-X9GE8J"
+    },
+    {
+      "because": [
+        {
+          "id": "FEA-R01",
+          "packet": "requirements/FEA-R01-v1-start-from-the-dashboard-without-harness-registration.md",
+          "task": {
+            "path": "261130_small-features",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-TB2ZDR",
+      "items": [
+        "sha256:5d81aea1b6531df99687df28fec30d24e470401f69c8bc2d7e09d47d75d711a4",
+        "sha256:75aa3d0613747540ae677c7ade32d7d347f582ca8232ea91736c6c3cf3fe2b83"
+      ],
+      "reason": "Confirmed the changed document for this leaf's task; its start and install account names the dashboard launcher and every dependent link resolves.",
+      "revision": 12,
+      "subject": "DPD-ZQB4YZ"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
+            "content": "sha256:473f935a64d954058d1d87e34b8f7a21e30bc767b8a48078c01b5a2d67e4d588",
+            "locator": {
+              "kind": "symbol",
+              "name": "prepare_role_handover"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+          },
+          "before": {
+            "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
+            "content": "sha256:cf82360facb4158bf314dff7157656fa762324895c9c3775ac6b12000e20ead2",
+            "locator": {
+              "kind": "symbol",
+              "name": "prepare_role_handover"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+          },
+          "id": "RLZ-73WGEA"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-TPE60R",
+      "items": [
+        "sha256:9b02dee1af84b4bd2df5d3990b607d6743b6f3bb15e7e2a0729bc8f39ae70815"
+      ],
+      "reason": "Re-anchored the invariant's realizations after this leaf changed mcp/src/agents_remember/cli/role_launch_preparation.py; the invariant's meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-RVQGY8"
+    },
+    {
+      "because": [
+        {
+          "id": "FEA-R01",
+          "packet": "requirements/FEA-R01-v1-start-from-the-dashboard-without-harness-registration.md",
+          "task": {
+            "path": "261130_small-features",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "replace",
+      "id": "ROW-VB9ZD0",
+      "items": [
+        "sha256:b5e595422630d4809bb2150eb71d9f9ccb34b85868bb366f9902deaac297b06a",
+        "sha256:f4bc57e34352c31e4d04e57d45c71488be5416b2f10e4e3313d50b83b74cdb52"
+      ],
+      "reason": "Confirmed the changed document for this leaf's task; its start and install account names the dashboard launcher and every dependent link resolves.",
+      "revision": 21,
+      "subject": "DPD-XAARS1"
+    },
+    {
+      "because": [
+        {
+          "id": "FEA-R01",
+          "packet": "requirements/FEA-R01-v1-start-from-the-dashboard-without-harness-registration.md",
+          "task": {
+            "path": "261130_small-features",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "replace",
+      "id": "ROW-VEHSCF",
+      "items": [],
+      "reason": "The record stays in the tree: removing it left 32 historical rows in other tasks naming it, which the landing route refuses. Its document is deleted by this leaf, so it is reported as not holding and is not confirmed.",
+      "revision": 15,
+      "subject": "DPD-6528VF"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-0VAC47",
+          "revision": 2
+        },
+        {
+          "id": "INV-180VCA",
+          "revision": 2
+        },
+        {
+          "id": "INV-1N75CV",
+          "revision": 1
+        },
+        {
+          "id": "INV-2N79MT",
+          "revision": 1
+        },
+        {
+          "id": "INV-ANKVYJ",
+          "revision": 1
+        },
+        {
+          "id": "INV-B7J1PZ",
+          "revision": 2
+        },
+        {
+          "id": "INV-CQSY2Z",
+          "revision": 3
+        },
+        {
+          "id": "INV-E8S0YF",
+          "revision": 1
+        },
+        {
+          "id": "INV-GWG9HD",
+          "revision": 1
+        },
+        {
+          "id": "INV-JRV850",
+          "revision": 1
+        },
+        {
+          "id": "INV-KJFNBQ",
+          "revision": 1
+        },
+        {
+          "id": "INV-MDE1ZN",
+          "revision": 1
+        },
+        {
+          "id": "INV-QN78E9",
+          "revision": 2
+        },
+        {
+          "id": "INV-RF4W8Q",
+          "revision": 1
+        },
+        {
+          "id": "INV-SYBT3F",
+          "revision": 2
+        },
+        {
+          "id": "INV-WJ9ZD7",
+          "revision": 1
+        },
+        {
+          "id": "INV-XJ7GV5",
+          "revision": 2
+        },
+        {
+          "id": "INV-Y3TD13",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-VF3WSE",
+      "items": [
+        "sha256:4831f3a898b34c1d01ca3e3d0a0c7048659aaaec9013de8cdf86cce1e65417f5"
+      ],
+      "reason": "Re-examined every member at this leaf's candidate; the leaf's launcher and start changes do not alter the family's joint guarantee.",
+      "revision": 4,
+      "subject": "FAM-8SX6BT"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-VNZ531",
+      "items": [
+        "sha256:2a8e4c9d20eb1d1592c6f0f694faa7d6dc8eac0fab5461643740feced6536140"
+      ],
+      "reason": "Reviewed the file's change; the card's description remains accurate, so no edit was needed.",
+      "sources": [
+        {
+          "blob": "3465ebd58ff3feee0b23c89ade590492b7a23311",
+          "path": "dashboard/src/cockpit/RoleExecutionStatus.tsx"
+        },
+        {
+          "blob": "1227c5db1b0799f9d518825fefb67257218b0901",
+          "path": "dashboard/src/cockpit/RoleLauncher.row.test.tsx"
+        },
+        {
+          "blob": "d8fd40b830cf7ef8760757c6447ee2e1bdf21483",
+          "path": "dashboard/src/cockpit/role-launcher/ColdStartNotice.tsx"
+        },
+        {
+          "blob": "20eccc29230eb2dff3977387273d6cdf657edfb8",
+          "path": "dashboard/src/cockpit/role-launcher/RoleLauncher.standalone.test.tsx"
+        },
+        {
+          "blob": "8752415c2d5366c8a14cf97e5cffd51e86e1c2a8",
+          "path": "dashboard/src/cockpit/role-launcher/RoleLauncher.tsx"
+        },
+        {
+          "blob": "caa31acfc6216dcacef66f4423c052aaebd7d897",
+          "path": "dashboard/src/cockpit/roleChatExecutionView.ts"
+        },
+        {
+          "blob": "83e0da55c1ce6e8f310e0ed8072b8647161207cc",
+          "path": "dashboard/src/cockpit/roleLaunchModel.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/overview"
+    },
+    {
+      "because": [
+        {
+          "id": "FEA-R01",
+          "packet": "requirements/FEA-R01-v1-start-from-the-dashboard-without-harness-registration.md",
+          "task": {
+            "path": "261130_small-features",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "replace",
+      "id": "ROW-VXYY38",
+      "items": [
+        "sha256:092201f7b9983ba11e233c1fdfc14a4d681a6e20ed21b7c8938bd6adc3d883df",
+        "sha256:1f2d96934ae9448677ec945fac0ba2bbc888ec6a4f5f477aa5589227ac982c4a"
+      ],
+      "reason": "Confirmed the changed document for this leaf's task; its start and install account names the dashboard launcher and every dependent link resolves.",
+      "revision": 13,
+      "subject": "DPD-2B7PTY"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-W9Y8X4",
+      "items": [
+        "sha256:4c40f9cd7185e0704f3ebe1181d93d7e44e90a22ec6261305813a52b0835531e",
+        "sha256:622d3d4c02140ec9b309b294ffb28758e74a3c041eda0fa44a6aee940cd9b59f",
+        "sha256:98576584f27a3ae17a3fd15c0278378ac41f7fa4def431b64e66ea07797c2fa7",
+        "sha256:ba1ca2dac4f51006e3ee7768472dd65293823c409eb63a730afd3ac14ca16751"
+      ],
+      "reason": "Reviewed the file's change; the card's description remains accurate, so no edit was needed.",
+      "sources": [
+        {
+          "blob": "b0d50ba87f2529a52017349c8eb62f2f5e191ab6",
+          "path": "mcp/tests/test_pnt_sandbox_settings.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_pnt_sandbox_settings.py"
+    },
+    {
+      "because": [
+        {
+          "id": "FEA-R01",
+          "packet": "requirements/FEA-R01-v1-start-from-the-dashboard-without-harness-registration.md",
+          "task": {
+            "path": "261130_small-features",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "replace",
+      "id": "ROW-WAHK7E",
+      "items": [
+        "sha256:4e0a6a2f88b8a94e88ec62df3b85dfd5ff681c3207cbbb9a850b0bb25a88415c",
+        "sha256:7d01d4b4b5e2fda38f1847b6812bdda580c5140daa9f49c05fd1dd2169d4b3c3"
+      ],
+      "reason": "Confirmed the changed document for this leaf's task; its start and install account names the dashboard launcher and every dependent link resolves.",
+      "revision": 20,
+      "subject": "DPD-GHEXS9"
+    },
+    {
+      "because": [
+        {
+          "id": "FEA-R01",
+          "packet": "requirements/FEA-R01-v1-start-from-the-dashboard-without-harness-registration.md",
+          "task": {
+            "path": "261130_small-features",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "replace",
+      "id": "ROW-WB6Q7B",
+      "items": [
+        "sha256:a49d67a4cc231827cac1545d152825ffa19280f9a70f11011740fb4ed75dfb59",
+        "sha256:aaad56ca1293be5d148d09fb3a0aff9c5aba6dc59c58528553ed4d664f2d629d"
+      ],
+      "reason": "Confirmed the changed document for this leaf's task; its start and install account names the dashboard launcher and every dependent link resolves.",
+      "revision": 29,
+      "subject": "DPD-K2QMWQ"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-WMSDGR",
+      "items": [
+        "sha256:a19fcb9f0cfc2ef63bfaa55dc55735ce678279db558836a6e5e0b431a81bf5c5"
+      ],
+      "reason": "Revised the card for the dashboard-only start, the unbound refusal, the Bootstrap launcher or the second-copy warning.",
+      "sources": [
+        {
+          "blob": "a37b4f8ab58a03f6c121f734ee370c2aa0d04ecd",
+          "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+        },
+        {
+          "blob": "162fe48f2be43e618c726e59d68440efc176863d",
+          "path": "skills/l-01-agent-lifecycles/core/authority.md"
+        },
+        {
+          "blob": "6d40507720118d715b275f474656aea00cd4fcc6",
+          "path": "skills/l-01-agent-lifecycles/core/digest-map.json"
+        },
+        {
+          "blob": "7d683af08e6c03ed01997cd5badcd6eb096d6670",
+          "path": "skills/l-01-agent-lifecycles/core/launcher.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
+            "content": "sha256:c2904ca8f8d27f220db1e963ffbc06f9b51cb7e991f4e4e3182eacfff921b0dc",
+            "locator": {
+              "kind": "symbol",
+              "name": "_compile_handover"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+          },
+          "before": {
+            "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
+            "content": "sha256:e9b58e74003083a2bdd9efc3a0030c38451d52edfe70282c586f43791acca085",
+            "locator": {
+              "kind": "symbol",
+              "name": "_compile_handover"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+          },
+          "id": "RLZ-45D08P"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-WPMPQS",
+      "items": [
+        "sha256:4a95a9b08e1c2d6548345d683ced4d50285bcb235053ed4800daf2b2f8d9d016"
+      ],
+      "reason": "Re-anchored the invariant's realizations after this leaf changed mcp/src/agents_remember/cli/role_launch_preparation.py; the invariant's meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-3XH6Q0"
+    },
+    {
+      "because": [
+        {
+          "id": "FEA-R01",
+          "packet": "requirements/FEA-R01-v1-start-from-the-dashboard-without-harness-registration.md",
+          "task": {
+            "path": "261130_small-features",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "deferralIds": [
+        "DFR-XST0BS"
+      ],
+      "disposition": "changed",
+      "effect": "replace",
+      "id": "ROW-WPY4G5",
+      "items": [
+        "sha256:502df3055761560f788da403c79f6e466357e661760d0da1b577bffb27756758",
+        "sha256:eb93e1f6cc93a3ee482555e405171449cb95cff516632e8dba7436251b58d583"
+      ],
+      "reason": "Confirmed the changed document for this leaf's task; its start and install account names the dashboard launcher and every dependent link resolves. The due deferrals were re-deferred onto this leaf's candidate blob.",
+      "revision": 23,
+      "subject": "DPD-MQCJK4"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "07d02575edccfd72cf447b3de11c54abfe891124",
+            "content": "sha256:5fbfafc90685395071954f802ed36740e6b84bb8678ae4738630b7ca9809f739",
+            "locator": {
+              "end": 232,
+              "kind": "line_range",
+              "start": 222
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
+          },
+          "before": {
+            "blob": "31501ff29c4aa9f156fb2187c93ce7401f4fdb2a",
+            "content": "sha256:c3a66e4689cfebaf00db5d8992bc622e70c428b23569f9a095b1895b8ade3a9c",
+            "locator": {
+              "end": 232,
+              "kind": "line_range",
+              "start": 222
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
+          },
+          "id": "RLZ-0GEZAR"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-WSJGCR",
+      "items": [
+        "sha256:e4af56514ab16dd350121a4b097820cf8e2fb1677f35e21f43362efb39dfcd96"
+      ],
+      "reason": "Re-anchored the invariant's realizations after this leaf changed mcp/src/agents_remember/cli/role_launch_routes.py; the invariant's meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-GPC5PN"
+    },
+    {
+      "because": [
+        {
+          "id": "FEA-R01",
+          "packet": "requirements/FEA-R01-v1-start-from-the-dashboard-without-harness-registration.md",
+          "task": {
+            "path": "261130_small-features",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "replace",
+      "id": "ROW-WSTBVF",
+      "items": [
+        "sha256:263a654a331b93ae017f2a947d8440842844019b504b9ff42f09ee7d47d77831",
+        "sha256:69ecd2cabf7552e5b29f3dd66d21aca8bf51c191b4ee40cc959ce068af50c892"
+      ],
+      "reason": "Confirmed the changed document for this leaf's task; its start and install account names the dashboard launcher and every dependent link resolves.",
+      "revision": 12,
+      "subject": "DPD-PYMM5P"
+    },
+    {
+      "because": [
+        {
+          "id": "FEA-R01",
+          "packet": "requirements/FEA-R01-v1-start-from-the-dashboard-without-harness-registration.md",
+          "task": {
+            "path": "261130_small-features",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "f5004e3f8aab0d49d896e53f228f8c7dbf041656",
+            "content": "sha256:b4267ce911a138f03c3f540ee01f084c86dc81aec962340389cdb47e13b16d96",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_dashboard_that_does_not_answer_is_reported_not_published"
+            },
+            "path": "mcp/tests/test_mik_r196_dashboard_address_truth.py"
+          },
+          "before": "absent",
+          "id": "PRF-B21NRX"
+        },
+        {
+          "after": {
+            "blob": "f5004e3f8aab0d49d896e53f228f8c7dbf041656",
+            "content": "sha256:4f07d132857c04fdfd47298f63897424297f5e1e482920bbe9a4efad50d5774b",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_an_address_is_answered_only_after_the_origin_answers"
+            },
+            "path": "mcp/tests/test_mik_r196_dashboard_address_truth.py"
+          },
+          "before": "absent",
+          "id": "PRF-NPGXGB"
+        },
+        {
+          "after": "absent",
+          "before": {
+            "blob": "d6c0ae916100f439f62d8cf495f81de8c6c65f65",
+            "content": "sha256:f54a10906ebc85e48535cb057e569294d10893ba22a04a909c470e7a9f03b4c7",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_bootstrap_start_answers_with_its_seat_and_the_place_it_is_continued"
+            },
+            "path": "mcp/tests/test_mik_r196_bootstrap_delivery.py"
+          },
+          "id": "PRF-VZEYSS"
+        },
+        {
+          "after": {
+            "blob": "01be7c6240c30a85839123e84e39656b517eff10",
+            "content": "sha256:52ae32e6a2dbcd8c11f672e1b5d0a80097b74eb416a9efe6eb149949c8aa18ec",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_start_answer.py"
+          },
+          "before": "absent",
+          "id": "RLZ-DRD8Z5"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "replace",
+      "id": "ROW-X07TXR",
+      "items": [
+        "sha256:362c15b0459cdd039567ac62e3c74f230fedf057b7bcc7708da0bf8e09e0ac63"
+      ],
+      "reason": "The Bootstrap answer now names only the dashboard address; the chat address was removed. The statement and conditions cover the dashboard-only continuation and its reported failure. Evidence (E-0GPNBS): Requirement FEA-R01-v1 item 3; test_mik_r196_dashboard_address_truth.py",
+      "revision": 2,
+      "subject": "INV-0GPNBS"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-X4HR96",
+      "items": [
+        "sha256:556666f7b97830b412c053d3680474383d1b9d0a727aeec6365c51ded6da0a3b",
+        "sha256:75e130fbb83a10edfd69b0577e5a493a2aec4dce13484b8c4ce2a80c2849efe4",
+        "sha256:e268a762c5bdf51dab4ed02f1557eddcef891a6ed9402e7605dfc8f2d1850876"
+      ],
+      "reason": "Revised the card for the dashboard-only start, the unbound refusal, the Bootstrap launcher or the second-copy warning.",
+      "sources": [
+        {
+          "blob": "caa31acfc6216dcacef66f4423c052aaebd7d897",
+          "path": "dashboard/src/cockpit/roleChatExecutionView.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/cockpit/roleChatExecutionView.ts"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-X6ZXD1",
+      "items": [
+        "sha256:9e8629633870610e25a080bf951088fd3ca2952fc59f898657af3649d8fd8622"
+      ],
+      "reason": "Revised the card for the dashboard-only start, the unbound refusal, the Bootstrap launcher or the second-copy warning.",
+      "sources": [
+        {
+          "blob": "86f794f82bc27536b1d7f05de3eee699e14fcfe7",
+          "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_launch_receipts.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "5a1d8913cdeb457dd876691460d94bd0a683dbf1",
+            "content": "sha256:84ddc66dac91fe1cf837d34a74dd21f6ba6b4d7845a2c0496d70a98def31426b",
+            "locator": {
+              "kind": "symbol",
+              "name": "publish_launch_outcome"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_outcome.py"
+          },
+          "before": {
+            "blob": "b3017688eb1bbdc4729ef8af8ea0d5c5e397212f",
+            "content": "sha256:795193d696e1ee7c2831f44f48e509116b702b17c1217116f875fe6ec1b3afa7",
+            "locator": {
+              "kind": "symbol",
+              "name": "publish_launch_outcome"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_outcome.py"
+          },
+          "id": "RLZ-WS25Z3"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-XFN3QV",
+      "items": [
+        "sha256:2cb803b0e68741cb5a19b0921e3836b3fc0224a8176607f6170225e3bf58f379"
+      ],
+      "reason": "Re-anchored the invariant's realizations after this leaf changed mcp/src/agents_remember/cli/role_launch_outcome.py; the invariant's meaning is unchanged.",
+      "revision": 2,
+      "subject": "INV-JV7S6Y"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-2KVT5S",
+          "revision": 1
+        },
+        {
+          "id": "INV-2PVK9H",
+          "revision": 1
+        },
+        {
+          "id": "INV-41J2Q6",
+          "revision": 1
+        },
+        {
+          "id": "INV-6ZZXV3",
+          "revision": 2
+        },
+        {
+          "id": "INV-795NRN",
+          "revision": 2
+        },
+        {
+          "id": "INV-ESZKHN",
+          "revision": 1
+        },
+        {
+          "id": "INV-JDZG62",
+          "revision": 1
+        },
+        {
+          "id": "INV-KM9V3K",
+          "revision": 1
+        },
+        {
+          "id": "INV-SDEXYK",
+          "revision": 1
+        },
+        {
+          "id": "INV-VEGPXX",
+          "revision": 1
+        },
+        {
+          "id": "INV-XN49FH",
+          "revision": 1
+        },
+        {
+          "id": "INV-YEQENJ",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-XHCDFE",
+      "items": [
+        "sha256:ed0d776840c4b8f2629d92eb69ca318cc1f3354b465b09e8f8562ce94040d0e3"
+      ],
+      "reason": "Re-examined every member at this leaf's candidate; the leaf's launcher and start changes do not alter the family's joint guarantee.",
+      "revision": 2,
+      "subject": "FAM-FD58VB"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-XK7XE7",
+      "items": [
+        "sha256:e93aa5f4675ed6c9e4dc73ddaba80fec875c8013328446cad582fb7fbf34b40c"
+      ],
+      "reason": "Revised the card for the dashboard-only start, the unbound refusal, the Bootstrap launcher or the second-copy warning.",
+      "sources": [
+        {
+          "blob": "5a1d8913cdeb457dd876691460d94bd0a683dbf1",
+          "path": "mcp/src/agents_remember/cli/role_launch_outcome.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_launch_outcome.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "de898b23ac6ef2cb35c3c33d9dee193ce41b5d4a",
+            "content": "sha256:ff1b2474d5e6dc0206be80953e95f6202e60c670e66cea6d4f5137a3f16116ec",
+            "locator": {
+              "kind": "symbol",
+              "name": "HandoverTextWordingTests.test_developer_question_channel_matches_role_and_parent"
+            },
+            "path": "mcp/tests/test_role_instruction_wording_handover.py"
+          },
+          "before": {
+            "blob": "6b4860c3eb0a410222229dc58be2937de903995f",
+            "content": "sha256:4c731570bf7d23e941603d53198fcec22eb7b78a24fb00eea163aee8db7fcfd8",
+            "locator": {
+              "kind": "symbol",
+              "name": "HandoverTextWordingTests.test_developer_question_channel_matches_role_and_parent"
+            },
+            "path": "mcp/tests/test_role_instruction_wording_handover.py"
+          },
+          "id": "PRF-18H967"
+        },
+        {
+          "after": {
+            "blob": "8cb89b100474561f3ed00a8adcf4ecc4561f7529",
+            "content": "sha256:a3ce1d391a1ff5d4c48d7dd6fbc06c347df0924d0feedfded083eae972ba34f8",
+            "locator": {
+              "kind": "symbol",
+              "name": "WireTokenBudgetMatrixTests.test_conditional_first_read_dedup_and_four_case_developer_question_route"
+            },
+            "path": "mcp/tests/test_role_wire_token_budgets.py"
+          },
+          "before": {
+            "blob": "4b5ae391947d790d65e8b1db7f22768055d8a18d",
+            "content": "sha256:acaca9468c87ac2ea20e0fc8cfd468a2e12eb3253340c8121e9be06e81b272ba",
+            "locator": {
+              "kind": "symbol",
+              "name": "WireTokenBudgetMatrixTests.test_conditional_first_read_dedup_and_four_case_developer_question_route"
+            },
+            "path": "mcp/tests/test_role_wire_token_budgets.py"
+          },
+          "id": "PRF-PHN9N9"
+        },
+        {
+          "after": {
+            "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
+            "content": "sha256:c2904ca8f8d27f220db1e963ffbc06f9b51cb7e991f4e4e3182eacfff921b0dc",
+            "locator": {
+              "kind": "symbol",
+              "name": "_compile_handover"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+          },
+          "before": {
+            "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
+            "content": "sha256:e9b58e74003083a2bdd9efc3a0030c38451d52edfe70282c586f43791acca085",
+            "locator": {
+              "kind": "symbol",
+              "name": "_compile_handover"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+          },
+          "id": "RLZ-2E88NK"
+        },
+        {
+          "after": {
+            "blob": "5adf4518e53f5f3cc54dc2162303e5c4f8328247",
+            "content": "sha256:d093358c1dc78d11128582a08d297bfb5e3312514d9f9ada2812335f936e93c0",
+            "locator": {
+              "kind": "symbol",
+              "name": "start_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_start_execution.py"
+          },
+          "before": {
+            "blob": "c812eb84e3b5c0f807f8f76389156aa1a5c1986f",
+            "content": "sha256:82a96c4dbd5bb7047f2111ac575f896490c3ce7dc81f4c7311db4ba5ca729b9a",
+            "locator": {
+              "kind": "symbol",
+              "name": "start_execution"
+            },
+            "path": "mcp/src/agents_remember/cli/role_start_execution.py"
+          },
+          "id": "RLZ-JPEXMT"
+        },
+        {
+          "after": {
+            "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
+            "content": "sha256:15d4698585ad486bc6f67e1d3eaef89d41d18586f25e60e2a91ed211b0c4c47c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_owner_relation"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+          },
+          "before": {
+            "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
+            "content": "sha256:db06e400a6daf483d3384241587779fe2bf2a6c647584088ed59376447ddb473",
+            "locator": {
+              "kind": "symbol",
+              "name": "_owner_relation"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+          },
+          "id": "RLZ-Y18EZK"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-XRRZ5R",
+      "items": [
+        "sha256:38a80c28114108b7b2ac12cb3a3a1f5665ea46c1a057a4c3e8c50c9727992d14"
+      ],
+      "reason": "Re-anchored the invariant's realizations after this leaf changed mcp/src/agents_remember/cli/role_launch_preparation.py, mcp/src/agents_remember/cli/role_start_execution.py, mcp/tests/test_role_instruction_wording_handover.py, mcp/tests/test_role_wire_token_budgets.py; the invariant's meaning is unchanged.",
+      "revision": 7,
+      "subject": "INV-8AMSGV"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-002A1G",
+          "revision": 1
+        },
+        {
+          "id": "INV-1Q4W04",
+          "revision": 1
+        },
+        {
+          "id": "INV-7DMXZ3",
+          "revision": 4
+        },
+        {
+          "id": "INV-AFTG56",
+          "revision": 2
+        },
+        {
+          "id": "INV-N9D91D",
+          "revision": 4
+        },
+        {
+          "id": "INV-VKTCC4",
+          "revision": 1
+        },
+        {
+          "id": "INV-WT3VCM",
+          "revision": 1
+        },
+        {
+          "id": "INV-YDDMGJ",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-Y50BWF",
+      "items": [
+        "sha256:f5b1713baabdcdc5e886ca8084e7d3dfc292c91123bfa331b9d8a6b6189677be"
+      ],
+      "reason": "Re-examined every member at this leaf's candidate; the leaf's launcher and start changes do not alter the family's joint guarantee.",
+      "revision": 6,
+      "subject": "FAM-N17BB4"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "8752415c2d5366c8a14cf97e5cffd51e86e1c2a8",
+            "content": "sha256:92334509d622fa2365e96345d3c069c4c747c1fd666a4a96bc7bfb1512e7e4a9",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleLauncher"
+            },
+            "path": "dashboard/src/cockpit/role-launcher/RoleLauncher.tsx"
+          },
+          "before": {
+            "blob": "cd4c4a00df96929ccc38d0999d3611018afc6272",
+            "content": "sha256:41ee0c38173647b37aa3ccb1316bc7221f48a54d76c1b289b62655c904785513",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleLauncher"
+            },
+            "path": "dashboard/src/cockpit/role-launcher/RoleLauncher.tsx"
+          },
+          "id": "RLZ-W3VMNM"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-YYQ5QC",
+      "items": [
+        "sha256:5d90701f8bfd72894d6c8652d69db29c2338c07ba8717ef0be1c48c8b474b7d5"
+      ],
+      "reason": "Re-anchored the invariant's realizations after this leaf changed dashboard/src/cockpit/role-launcher/RoleLauncher.tsx; the invariant's meaning is unchanged.",
+      "revision": 2,
+      "subject": "INV-MXTMP8"
+    },
+    {
+      "because": [
+        {
+          "id": "FEA-R01",
+          "packet": "requirements/FEA-R01-v1-start-from-the-dashboard-without-harness-registration.md",
+          "task": {
+            "path": "261130_small-features",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "replace",
+      "id": "ROW-Z5JM27",
+      "items": [
+        "sha256:75b5117c615f9b43218d2694b98500e0afb6e260f4c8c2e4aacb13b617eda012",
+        "sha256:bfde42452fab09a2d60df812c052eda1aa75d8fa57db992ede4cc39969f583cd"
+      ],
+      "reason": "Confirmed the changed document for this leaf's task; its start and install account names the dashboard launcher and every dependent link resolves.",
+      "revision": 22,
+      "subject": "DPD-B540GW"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "05537bf4f2c868875eddfeffea09d987aabbb4bf",
+            "content": "sha256:3e3d95b572cfe6d097e821f6a67437d369f0b6ea46868a53e0f9fd2cdfe84c21",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/models/role_launcher.py"
+          },
+          "before": {
+            "blob": "fdfe00e4159d2c80677bfa363263e414f93827e3",
+            "content": "sha256:6a57878d9870f3f201718304bbb3e1d403831abba3a1757c11b67c7a0fa695f8",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/models/role_launcher.py"
+          },
+          "id": "RLZ-7HQW7Z"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-ZAC9EH",
+      "items": [
+        "sha256:cf4ba6c59c1c4db820c481c7b9cb5a8904815aa18c0978baacc4400b6d0aaa4d"
+      ],
+      "reason": "Re-anchored the invariant's realizations after this leaf changed mcp/src/agents_remember/models/role_launcher.py; the invariant's meaning is unchanged.",
+      "revision": 2,
+      "subject": "INV-AFTG56"
+    },
+    {
+      "because": [
+        {
+          "id": "FEA-R01",
+          "packet": "requirements/FEA-R01-v1-start-from-the-dashboard-without-harness-registration.md",
+          "task": {
+            "path": "261130_small-features",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "replace",
+      "id": "ROW-ZFHWJG",
+      "items": [
+        "sha256:672708a4dbba6f90808080d926aee0b5ec20d214ff75ccda21542ed1b4382880",
+        "sha256:ca54f4e376ebd4efd64a8dcd8b45978cdace3b205be9f8929e1f7e816f8a53ae"
+      ],
+      "reason": "Confirmed the changed document for this leaf's task; its start and install account names the dashboard launcher and every dependent link resolves.",
+      "revision": 12,
+      "subject": "DPD-GNFCSM"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:2e1a4a630271c0f364b6eb2d9e69a43c526dc0de9a39035395750f7c236afcc7",
+      "record": "DEC-4ZF7PG",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-30T22:11:46+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261130-FEA-L1",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+        "task": "261130-FEA",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:98f5cf48305728f43ae8f422e3a59e27e488e3590fc26455a252f309082f404f",
+      "record": "DPD-06057Y",
+      "revision": 19,
+      "writer": {
+        "at": "2026-11-30T22:26:17+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261130-FEA-L1",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+        "task": "261130-FEA",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:30b4e17b68d93e39ddd106400e2c053d7de95402f6f3723212afaf39d7c5896d",
+      "record": "DPD-10YCT2",
+      "revision": 26,
+      "writer": {
+        "at": "2026-11-30T22:26:17+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261130-FEA-L1",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+        "task": "261130-FEA",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:b49e8fa6f439b86ecdce78a00ed48abe387be3d417222768d4e0b0a4aea0f04e",
+      "record": "DPD-1DXK6Q",
+      "revision": 12,
+      "writer": {
+        "at": "2026-11-30T22:26:17+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261130-FEA-L1",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+        "task": "261130-FEA",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:de9e801a7e28d34a2612cf6dd9262bc4f2e4443ec900ae54cf71b392e75f90f2",
+      "record": "DPD-23C91T",
+      "revision": 16,
+      "writer": {
+        "at": "2026-11-30T22:26:17+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261130-FEA-L1",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+        "task": "261130-FEA",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:137c71495ed317f516b46cd30cbaeea8548d2d1982c88e16cf05e0aa0621905c",
+      "record": "DPD-2B7PTY",
+      "revision": 13,
+      "writer": {
+        "at": "2026-11-30T22:26:17+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261130-FEA-L1",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+        "task": "261130-FEA",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:e9d8c5d4cba49b494b933db8c2e48ceca51877a6b2de71c4e406a5fec015f173",
+      "record": "DPD-327MNX",
+      "revision": 20,
+      "writer": {
+        "at": "2026-11-30T22:26:17+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261130-FEA-L1",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+        "task": "261130-FEA",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:1ba58bb78bb91cdcbd91e347ae63e857c7912e77ca44640e73c7639a2286a6a7",
+      "record": "DPD-3E9E2R",
+      "revision": 19,
+      "writer": {
+        "at": "2026-11-30T22:26:17+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261130-FEA-L1",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+        "task": "261130-FEA",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:533b91e10ce250a9fd2309ef8ffc746e2bcae3e0547201dbc387886fae57f2af",
+      "record": "DPD-633P3W",
+      "revision": 23,
+      "writer": {
+        "at": "2026-11-30T22:26:17+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261130-FEA-L1",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+        "task": "261130-FEA",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:89a74f4a3938f127ef38135ac12cb0492517c2bda19669e613a431e5ed654fdb",
+      "record": "DPD-71WYH4",
+      "revision": 41,
+      "writer": {
+        "at": "2026-11-30T22:26:17+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261130-FEA-L1",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+        "task": "261130-FEA",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:9a71e2bb4106fdef8f774c8e0b2bf947c1b72214c964dd7c4e4e8c6c43310e43",
+      "record": "DPD-86HJGF",
+      "revision": 36,
+      "writer": {
+        "at": "2026-11-30T22:26:17+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261130-FEA-L1",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+        "task": "261130-FEA",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:152f24d2a6aa650bc05cb56637f6711c603ceb8942a68c8ec19aad5797b794e8",
+      "record": "DPD-8PE0G9",
+      "revision": 24,
+      "writer": {
+        "at": "2026-11-30T22:26:17+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261130-FEA-L1",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+        "task": "261130-FEA",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:85c118552bf95598fa42669efd849210b67eda20eee0fe04019bf9869c8fda3e",
+      "record": "DPD-9F0Q8G",
+      "revision": 11,
+      "writer": {
+        "at": "2026-11-30T22:26:17+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261130-FEA-L1",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+        "task": "261130-FEA",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:8cfbad2edbb3f2352f9ba4bb5fe5f17a73268bf56b94d6d283a25f6935a58604",
+      "record": "DPD-B540GW",
+      "revision": 22,
+      "writer": {
+        "at": "2026-11-30T22:26:17+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261130-FEA-L1",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+        "task": "261130-FEA",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:ff6aebb6e60f87679b03694223dc743f7e110d66567547995813d938a7be7a5a",
+      "record": "DPD-CZBR1Q",
+      "revision": 26,
+      "writer": {
+        "at": "2026-11-30T22:26:17+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261130-FEA-L1",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+        "task": "261130-FEA",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:64b8eb18815c04dd0b7c765d1597698aede6f2b6545de99cbefe7ce6df8ba6cf",
+      "record": "DPD-EG5TYT",
+      "revision": 45,
+      "writer": {
+        "at": "2026-11-30T22:26:17+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261130-FEA-L1",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+        "task": "261130-FEA",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:b6e5a344de96e64953453d5dc7bd2466a1b9c8d2245ac29e0d6cb561a7256b01",
+      "record": "DPD-F7QBDJ",
+      "revision": 5,
+      "writer": {
+        "at": "2026-11-30T22:26:17+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261130-FEA-L1",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+        "task": "261130-FEA",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:58dd97e496116339bbaa432066d0186bdfa2404998cd8ae8722336fbb09b5700",
+      "record": "DPD-FR0VZP",
+      "revision": 13,
+      "writer": {
+        "at": "2026-11-30T23:01:06+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261130-FEA-L1",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+        "task": "261130-FEA",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:806772b4f006211be57c7dc0b118ef8ecef6446ef7291b91256a4ffa185661d5",
+      "record": "DPD-GHEXS9",
+      "revision": 20,
+      "writer": {
+        "at": "2026-11-30T22:26:17+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261130-FEA-L1",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+        "task": "261130-FEA",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:e862314fe95e5b9d9ec2d50a6e1882787dbcb5ffb44aba7cffdf89d914f68218",
+      "record": "DPD-GNFCSM",
+      "revision": 12,
+      "writer": {
+        "at": "2026-11-30T22:26:17+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261130-FEA-L1",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+        "task": "261130-FEA",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:b907f57c74b4fec65f8f6a47bc1d521b2f802ffd949071681a6c0505eab28edd",
+      "record": "DPD-K2QMWQ",
+      "revision": 29,
+      "writer": {
+        "at": "2026-11-30T22:26:17+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261130-FEA-L1",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+        "task": "261130-FEA",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:1282303169d6931412673572c55e3c06bc73b14e9e616f0f19c79527858e1998",
+      "record": "DPD-MQCJK4",
+      "revision": 23,
+      "writer": {
+        "at": "2026-11-30T22:26:17+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261130-FEA-L1",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+        "task": "261130-FEA",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:36f99fa936e69c20e8c58de69243860e348983bbb3015a4bb70315ed1e5389a1",
+      "record": "DPD-NGC2F6",
+      "revision": 28,
+      "writer": {
+        "at": "2026-11-30T22:26:17+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261130-FEA-L1",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+        "task": "261130-FEA",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:24b6094103740e70ab0d0e0d30c92ab7028a919163d76e42bda88e076655e418",
+      "record": "DPD-PMZ21Z",
+      "revision": 27,
+      "writer": {
+        "at": "2026-11-30T23:01:06+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261130-FEA-L1",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+        "task": "261130-FEA",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:8bc64af9755267d08f5458a850261ed0892c2f98297ef9132ff7e45fe01ed533",
+      "record": "DPD-PYMM5P",
+      "revision": 12,
+      "writer": {
+        "at": "2026-11-30T22:26:17+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261130-FEA-L1",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+        "task": "261130-FEA",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:667583c4c17e020b44afd82af87112955142e4e72b63a97057e8b2413910444c",
+      "record": "DPD-Q4APMS",
+      "revision": 37,
+      "writer": {
+        "at": "2026-11-30T22:26:17+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261130-FEA-L1",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+        "task": "261130-FEA",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:35b8baa9e890ca7fc0378ed97a624fd63f26535f44bee1d57ed3c5c3a4991be7",
+      "record": "DPD-T00S78",
+      "revision": 7,
+      "writer": {
+        "at": "2026-11-30T22:26:17+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261130-FEA-L1",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+        "task": "261130-FEA",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:5dd14a2f4519da0b936775c79526e7a49e39e7cb7bcb09755605a72d65a651ca",
+      "record": "DPD-X6G7K3",
+      "revision": 38,
+      "writer": {
+        "at": "2026-11-30T22:26:17+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261130-FEA-L1",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+        "task": "261130-FEA",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:9fd9ec8d045c28bc5d9c513e1fb58b84267f497cc88510e9dbf16f9134442320",
+      "record": "DPD-XAARS1",
+      "revision": 21,
+      "writer": {
+        "at": "2026-11-30T22:26:17+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261130-FEA-L1",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+        "task": "261130-FEA",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:b99efb4fb831f2b6d14b7107369971d5287ef411b9119aaf5e7f09e04e319ece",
+      "record": "DPD-XV7QBE",
+      "revision": 18,
+      "writer": {
+        "at": "2026-11-30T22:26:17+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261130-FEA-L1",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+        "task": "261130-FEA",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:b29d8cd5fe502b494b86a8b0ecac306becde57d0da1565cd19e887c4ad3ee65d",
+      "record": "DPD-Y454FF",
+      "revision": 6,
+      "writer": {
+        "at": "2026-11-30T22:26:17+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261130-FEA-L1",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+        "task": "261130-FEA",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:1ebd22c1c7e127ab583080b9a2783517aca6e9f248ffd82393420b5f5fe2f761",
+      "record": "DPD-ZQB4YZ",
+      "revision": 12,
+      "writer": {
+        "at": "2026-11-30T22:26:17+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261130-FEA-L1",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+        "task": "261130-FEA",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:14827fd4a741594c28c798da5bdf6511e0ddc248e3cf7b4eabe1758e630935e5",
+      "record": "INV-0GPNBS",
+      "revision": 2,
+      "writer": {
+        "at": "2026-11-30T22:11:46+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261130-FEA-L1",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+        "task": "261130-FEA",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:27751855a4efcb0a48b082efa977362a5ddbdb25e9c4057748093d2e1dafe6c0",
+      "record": "INV-85VB61",
+      "revision": 3,
+      "writer": {
+        "at": "2026-11-30T22:11:46+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261130-FEA-L1",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+        "task": "261130-FEA",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:b6437f65843de7036aef8c2c9c2e6f155c7c0188ee689ef5424f6ffe10e4ff98",
+      "record": "INV-EMEW6K",
+      "revision": 2,
+      "writer": {
+        "at": "2026-11-30T22:11:46+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261130-FEA-L1",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+        "task": "261130-FEA",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:6a4d91c1bff7a56b3555adcce37aebc826345f9d8ea3963e2fc7fc10534463bc",
+      "record": "INV-HFREW1",
+      "revision": 2,
+      "writer": {
+        "at": "2026-11-30T22:16:50+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261130-FEA-L1",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+        "task": "261130-FEA",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:a532a7f1a5b30e3dfd9a42c96a797438f6a0892c975e95b1c93534339eed7bdd",
+      "record": "INV-XY3SMD",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-30T22:11:46+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261130-FEA-L1",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+        "task": "261130-FEA",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:860ad6dc81352c775006ee1dea3128bb8e0060a0762256dcffc9a6fc0bbfe331",
+      "record": "INV-Y9RR2B",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-30T22:11:46+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261130-FEA-L1",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+        "task": "261130-FEA",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    }
+  ]
+}

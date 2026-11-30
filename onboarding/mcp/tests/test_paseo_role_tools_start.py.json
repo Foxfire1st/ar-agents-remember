@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "3566f9861416d08897be7bf9c76f98588274c9a4",
+        "blob": "76cb476bd7765cc0ce0dbe8b94a55df15b42f404",
         "content": "sha256:d045ef94c9920b1023b49ebe798e6c79360adb88d0138bba21b99d8b88eb3fd7",
         "locator": {
           "kind": "symbol",
@@ -17,79 +17,69 @@
         "handoffEntry": "MIK-R95@v1 rule7",
         "leaf": "260928-MIK-L95"
       }
+    },
+    {
+      "anchor": {
+        "blob": "76cb476bd7765cc0ce0dbe8b94a55df15b42f404",
+        "content": "sha256:f19680bb06163830a7232e2a3c2f070ca0186558a141333babefe8fdc9e6b4c8",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_an_unbound_start_is_refused_before_any_selection"
+        }
+      },
+      "facet": "an unbound server is refused for architect, manager and worker before any parentless selection is checked",
+      "id": "PRF-EE5Y8N",
+      "invariant": "INV-85VB61",
+      "origin": {
+        "handoffEntry": "E-85VB61",
+        "leaf": "261130-FEA-L1"
+      }
     }
   ],
   "realizes": [],
   "references": {
-    "1": {
-      "note": "A parentless chat uses the dashboard role table. The fixture names a selection outside the admitted table.",
+    "4": {
+      "note": "The parentless table names every launchable role, and an unbound start is refused before any selection.",
       "targets": [
         {
           "anchor": {
-            "blob": "3566f9861416d08897be7bf9c76f98588274c9a4",
-            "content": "sha256:e9a6eb2171b338a980c86e65c201398d6d6b31981f315a85f5736eaafccae9c3",
+            "blob": "76cb476bd7765cc0ce0dbe8b94a55df15b42f404",
+            "content": "sha256:f19680bb06163830a7232e2a3c2f070ca0186558a141333babefe8fdc9e6b4c8",
             "locator": {
-              "end": 214,
-              "kind": "line_range",
-              "start": 74
+              "kind": "symbol",
+              "name": "test_an_unbound_start_is_refused_before_any_selection"
             }
           },
           "kind": "test"
         }
       ]
     },
-    "2": {
+    "5": {
       "note": "Dispatch names the caller as parent. An exact request ID is repeatable by its starter and the launcher.",
       "targets": [
         {
           "anchor": {
-            "blob": "3566f9861416d08897be7bf9c76f98588274c9a4",
-            "content": "sha256:b9c4e513a9982681dcbe5a206b0519860f96cecf0337a8ab461cab0f3dfaec65",
+            "blob": "76cb476bd7765cc0ce0dbe8b94a55df15b42f404",
+            "content": "sha256:ca1b26c26c9eddee2ba10e56cad9637bec834b0e132e7cb166a1aa2c9dfb4886",
             "locator": {
-              "end": 432,
-              "kind": "line_range",
-              "start": 346
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "3566f9861416d08897be7bf9c76f98588274c9a4",
-            "content": "sha256:27b4202c1d3034e810fa7b74933d5555e8f56b1861029783d05bc1591a3d38e8",
-            "locator": {
-              "end": 677,
-              "kind": "line_range",
-              "start": 602
+              "kind": "symbol",
+              "name": "test_a_start_runs_the_launchers_path_with_the_caller_as_parent"
             }
           },
           "kind": "test"
         }
       ]
     },
-    "3": {
+    "6": {
       "note": "Concurrent Starts serialize. A Start that exceeds the wait names the retry action.",
       "targets": [
         {
           "anchor": {
-            "blob": "3566f9861416d08897be7bf9c76f98588274c9a4",
+            "blob": "76cb476bd7765cc0ce0dbe8b94a55df15b42f404",
             "content": "sha256:515d79f812a63b5a96aee250d737b66136d8d676024112cc373b84bad46eb3c0",
             "locator": {
-              "end": 742,
-              "kind": "line_range",
-              "start": 687
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "3566f9861416d08897be7bf9c76f98588274c9a4",
-            "content": "sha256:7c0bc5647ab6d3e629a63fe54375afe823640d8e45effcb8ce4446420fd7813c",
-            "locator": {
-              "end": 772,
-              "kind": "line_range",
-              "start": 744
+              "kind": "symbol",
+              "name": "test_starts_run_one_at_a_time_and_a_start_waits_for_the_one_before_it"
             }
           },
           "kind": "test"

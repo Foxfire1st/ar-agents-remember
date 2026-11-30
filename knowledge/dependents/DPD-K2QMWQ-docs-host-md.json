@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "d35efbe2f746a2455624c834e9fc56d8b8229750",
-    "commit": "22bbb3620d00ff4c820d7b89ea1709c4fa2030bb",
+    "codeTree": "a449006453aa3f03806efc553240200f6daa7482",
+    "commit": "757ddbffc0020237d662492f47e4986585e8667f",
     "role": "curator",
-    "statement": "Audited docs/host.md against DEP-R05a@v1 candidate d35efbe2f746: host/server startup and registry behavior remain accurate.",
-    "task": "261125-DEP-L5",
+    "statement": "Audited docs/host.md at this leaf's candidate: the host page places the first host install in the Bootstrap launcher view; the host facts remain accurate.",
+    "task": "261130-FEA-L1",
     "uncommitted": true
   },
   "document": "docs/host.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 28,
+  "revision": 29,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -26,7 +26,7 @@
       "path": "mcp/src/agents_remember/kernel/primitives/paseo_runtime_settings.py"
     },
     {
-      "blob": "0eaef8fb2966ce40738225cccbbb3814c89da5c5",
+      "blob": "e26559f9b9f90de45e6883302abde5e9a41d00bd",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/primitives/fresh_host.py"
     },
@@ -167,8 +167,8 @@
     },
     {
       "anchor": {
-        "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
-        "content": "sha256:e1f349edb3365ab10239f3616a70dd6a2d20f5c8ca28764fec9decfc0be49b40",
+        "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
+        "content": "sha256:818dc762739b1f13a4aa31512a62a0e2fc55b6191b3fc77b4019bbfcc74ff38a",
         "locator": {
           "end": 232,
           "kind": "line_range",
@@ -265,14 +265,17 @@
     }
   ],
   "writer": {
-    "at": "2026-11-28T13:45:45+01:00",
+    "at": "2026-11-30T22:26:17+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261125-DEP-L5",
-    "model": "gemini-4-neon-high",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261130-FEA-L1",
+    "model": "opencode-go:deepseek-v4.1-flash",
     "role": "curator",
-    "seat": "1345d655-dba6-5cae-8bd2-12bc88257e85",
-    "task": "261125-DEP"
+    "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+    "task": "261130-FEA",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
   }
 }

@@ -20,6 +20,8 @@ A sandbox is one ordinary installation: it writes its own settings file and trea
 
 ### Repo-Internal References
 
+
 - Prepared settings differ from the template only in the recorded coordination root and dashboard port. [1]
+
 
 - The developer's user settings file is never written or created, and an invalid existing authority is refused rather than replaced. [2]

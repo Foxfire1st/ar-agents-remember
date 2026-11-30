@@ -129,25 +129,10 @@
         {
           "anchor": {
             "blob": "446a7390fb949b8ceb2c55aa03a886a15ba6601d",
-            "content": "sha256:039274234510c7e793f8b089ac2395db01ae91790c622c316fbd22258ae26f35",
+            "content": "sha256:c07b4036c6b6e43d601b2128821aeca1f25a56a5b6c2878ea6762e50e5c1f561",
             "locator": {
-              "end": 57,
-              "kind": "line_range",
-              "start": 49
+              "kind": "file"
             }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "3c3f99dfc8bf4b4c18e930053d0a08816f4c3872",
-            "content": "sha256:31655070a26f67dc9090df10d6d6fed7e66bd644b9023da1bf3c7ed1653acc14",
-            "locator": {
-              "end": 86,
-              "kind": "line_range",
-              "start": 79
-            },
-            "path": "docs/install/codex.md"
           },
           "kind": "code"
         }

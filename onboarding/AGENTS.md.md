@@ -12,7 +12,7 @@ The source-checkout operating contract routes repository work through the resolv
 
 ### Logic
 
-The opening distinguishes this source package from the installed runtime and sends sibling-repository work to that repository's role instructions and resolved memory-layer guidance. Free chat answers questions inline. For managed-repository work it creates or resolves the sprint document, writes the developer’s request into it, calls `role_start` once for an Architect without any document reference or brief, and tells the developer where the agent and request are. The developer speaks with the started agent in the dashboard. A different role is started this way only when the developer explicitly names the role and task. A launched role follows its handover; unbound `role_message` remains refused, and a refusal admits no alternative launch route. Approved durable task documents own code changes; explicit authorization determines which workflow actions are already approved.
+The opening distinguishes this source package from the installed runtime and sends sibling-repository work to that repository's role instructions and resolved memory-layer guidance. A free chat answers research questions inline and takes no role. For work on this repository it routes the developer to the dashboard's role launcher: it starts no role, writes no task document and calls no Agents Remember tool. The launcher starts the seat, including Bootstrap, with the seat's own bound `agents-remember-task` server, and the developer speaks with it in the dashboard. A launched role follows its handover; a refusal in the dashboard is reported, never retried from the free chat. Approved durable task documents own code changes; explicit authorization determines which workflow actions are already approved.
 
 Memory context is resolved before relying on onboarding, through the `context_packet` tool reference and the memory-quality tool guidance of the l-01 skill. The file names semantic, relationship and intent retrieval strategies and the resolved memory layer's settings, tools, sources and coding guidelines. Root `skills/` is the canonical authoring source. `mcp/.venv/bin/python scripts/renew-instructions.py` renews instruction facts and copies that source into the sole generated package copy; contributors run it after every skill edit. No harness starter package carries a skill folder, and the coordination root carries none either. Runtime assets under `benchmarks/` and `system/` are refreshed by `scripts/sync-runtime.py`. The checkout carries no harness starter packages; harness configuration belongs to user-level harness settings.
 
@@ -38,7 +38,9 @@ No configured external domain documentation applies.
 
 ### Repo-Internal References
 
+
 - Source scope and role routing. [1]
+
 
 - Resolved memory and retrieval strategy. [2]
 
@@ -48,6 +50,8 @@ Installed runtime handoff is declared by the source above; no separate cross-rep
 
 ### Repo-Internal References (continued)
 
+
 - Canonical sources and generated-copy boundaries. [3]
+
 
 - Current testing, diagnostic and enforcing policy. [4]

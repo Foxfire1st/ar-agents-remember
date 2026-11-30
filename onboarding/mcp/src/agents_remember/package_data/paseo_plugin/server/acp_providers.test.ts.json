@@ -115,29 +115,13 @@
       "targets": [
         {
           "anchor": {
-            "blob": "31501ff29c4aa9f156fb2187c93ce7401f4fdb2a",
-            "content": "sha256:30b166acf861f594e5f33f7db4e6984230a84908c4ade30c8310a4c1457e6591",
+            "blob": "6975c6185be276d4ac2117cafe7a04fc8aa8f1cf",
+            "content": "sha256:7586511e45d9344f94a387dd0ceccdb0e861199c9f8e63f1988aefe43d15d770",
             "locator": {
-              "end": 675,
-              "kind": "line_range",
-              "start": 663
-            },
-            "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
+              "kind": "file"
+            }
           },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "bbb12d34a5ef4aaed3993881dd4f8f537cc9c7e8",
-            "content": "sha256:9e111273a2125c450572f7e8b5763e2a455205cc2566c29a2e94a64f6abb87e2",
-            "locator": {
-              "end": 113,
-              "kind": "line_range",
-              "start": 74
-            },
-            "path": "mcp/src/agents_remember/observer/acp_providers.py"
-          },
-          "kind": "code"
+          "kind": "test"
         }
       ]
     },

@@ -4,8 +4,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "c83ccfb416cc0fac4eeea3355022aa20f9dc61c6",
-        "content": "sha256:91e4690f9c5144d86185429d4b7b973fc3323038f8fe4631431a3963ec7ba3a0",
+        "blob": "05f5bc6bf7411d5018ac1d4644129c380065b91f",
+        "content": "sha256:34ab7c1244a6e32a1fbcf99316e02855e156f0536c71baec3e1bdd9528592e3b",
         "locator": {
           "kind": "file"
         }
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "c83ccfb416cc0fac4eeea3355022aa20f9dc61c6",
-        "content": "sha256:91e4690f9c5144d86185429d4b7b973fc3323038f8fe4631431a3963ec7ba3a0",
+        "blob": "05f5bc6bf7411d5018ac1d4644129c380065b91f",
+        "content": "sha256:34ab7c1244a6e32a1fbcf99316e02855e156f0536c71baec3e1bdd9528592e3b",
         "locator": {
           "kind": "file"
         }
@@ -43,12 +43,10 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c83ccfb416cc0fac4eeea3355022aa20f9dc61c6",
-            "content": "sha256:66d508d9e3e5ec41bf4b4375c840db5848e77f2a28b9eac008f0e0ddf93b3c83",
+            "blob": "05f5bc6bf7411d5018ac1d4644129c380065b91f",
+            "content": "sha256:34ab7c1244a6e32a1fbcf99316e02855e156f0536c71baec3e1bdd9528592e3b",
             "locator": {
-              "end": 46,
-              "kind": "line_range",
-              "start": 1
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -56,16 +54,14 @@
       ]
     },
     "2": {
-      "note": "Resolved memory and retrieval strategy.\n\nAnchor: `## Memory And Onboarding` / `### Memory Retrieval Strategies`",
+      "note": "Resolved memory and retrieval strategy.",
       "targets": [
         {
           "anchor": {
-            "blob": "c83ccfb416cc0fac4eeea3355022aa20f9dc61c6",
-            "content": "sha256:5f34698cbd649f508ac8d21ae66c185076374b2ecfb99392fed2a7ec527b3596",
+            "blob": "05f5bc6bf7411d5018ac1d4644129c380065b91f",
+            "content": "sha256:34ab7c1244a6e32a1fbcf99316e02855e156f0536c71baec3e1bdd9528592e3b",
             "locator": {
-              "end": 87,
-              "kind": "line_range",
-              "start": 47
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -73,16 +69,14 @@
       ]
     },
     "3": {
-      "note": "Canonical sources and generated-copy boundaries.\n\nAnchor: `## Source Layout` / `## Boundaries`",
+      "note": "Canonical sources and generated-copy boundaries.",
       "targets": [
         {
           "anchor": {
-            "blob": "c83ccfb416cc0fac4eeea3355022aa20f9dc61c6",
-            "content": "sha256:ef066cb7e49f05d5b61eba611d01fb2c34e063c9a3ba6ef664e050530552001f",
+            "blob": "05f5bc6bf7411d5018ac1d4644129c380065b91f",
+            "content": "sha256:34ab7c1244a6e32a1fbcf99316e02855e156f0536c71baec3e1bdd9528592e3b",
             "locator": {
-              "end": 127,
-              "kind": "line_range",
-              "start": 88
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -94,12 +88,10 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c83ccfb416cc0fac4eeea3355022aa20f9dc61c6",
-            "content": "sha256:e3c8a94181a7d1874dc250f9be9690b52e73b10385f4e704aa157cf28cde7559",
+            "blob": "05f5bc6bf7411d5018ac1d4644129c380065b91f",
+            "content": "sha256:34ab7c1244a6e32a1fbcf99316e02855e156f0536c71baec3e1bdd9528592e3b",
             "locator": {
-              "end": 184,
-              "kind": "line_range",
-              "start": 128
+              "kind": "file"
             }
           },
           "kind": "code"

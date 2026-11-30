@@ -409,88 +409,30 @@
       ]
     },
     "3": {
-      "note": "Compiled parented handovers distinguish fixed starter identity from ordinary return role/task addresses; leaf returns name the current Manager.",
+      "note": "The compiled capsules send a return through `role_message` and never point a seat at the agent chat; each stage keeps its assigned reporting route and a chat reply reaches a sender only on its wait.",
       "targets": [
         {
           "anchor": {
-            "blob": "6b4860c3eb0a410222229dc58be2937de903995f",
-            "content": "sha256:4c731570bf7d23e941603d53198fcec22eb7b78a24fb00eea163aee8db7fcfd8",
+            "blob": "f554e998ed7c0ef8b9dccf0b8c220f1463fee8bd",
+            "content": "sha256:1551d6e0a160bd8af7128f6963a43d47972e13dbbac5f3bdc35fe1567b59aa4e",
             "locator": {
-              "end": 365,
-              "kind": "line_range",
-              "start": 264
-            },
-            "path": "mcp/tests/test_role_instruction_wording_handover.py"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "6b4860c3eb0a410222229dc58be2937de903995f",
-            "content": "sha256:b954a1bde3e4094b803e7b56899489cd532c9e1b6b402bdc4285a0d2d43ed895",
-            "locator": {
-              "end": 433,
-              "kind": "line_range",
-              "start": 367
-            },
-            "path": "mcp/tests/test_role_instruction_wording_handover.py"
+              "kind": "file"
+            }
           },
           "kind": "test"
         }
       ]
     },
     "4": {
-      "note": "Current instruction cases require staged individual Manager starts: Worker at build, Reviewer at freeze and Curator after code PASS. Handover tests keep agent-ID and recorded-reporting-recipient developer questions distinct from ordinary role/task returns and pin held-message ordering and permission boundaries. The tool-description census still covers role_start_set beside role_start and role_message; those source-text checks prove no live recipient or host consumption.",
+      "note": "Current coordination cases require staged individual Manager starts (Worker at build, Reviewer at freeze and Curator after code PASS), and each role is told how to reach its parent, peers and the developer.",
       "targets": [
         {
           "anchor": {
-            "blob": "5ecbfcc4c16da9ab9ef020e17ee2adbdb44869b2",
-            "content": "sha256:aadb5c52f0a2b5525bbe1f40822aac42ad0e26933ea7133a59e53d7f02c5038f",
+            "blob": "f554e998ed7c0ef8b9dccf0b8c220f1463fee8bd",
+            "content": "sha256:1551d6e0a160bd8af7128f6963a43d47972e13dbbac5f3bdc35fe1567b59aa4e",
             "locator": {
-              "end": 130,
-              "kind": "line_range",
-              "start": 126
-            },
-            "path": "mcp/test_support/agents_remember_test_support/testing/coordination_wording.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "6b4860c3eb0a410222229dc58be2937de903995f",
-            "content": "sha256:6ee982a2aea54b080f0f36e75f8eb59ef8572afbac4f1542c6eb69f636f29e1e",
-            "locator": {
-              "end": 433,
-              "kind": "line_range",
-              "start": 264
-            },
-            "path": "mcp/tests/test_role_instruction_wording_handover.py"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "6b4860c3eb0a410222229dc58be2937de903995f",
-            "content": "sha256:6675b03c49527d7ef70519f05e7df11010c7681f5384fc21c8cc1350015ccff7",
-            "locator": {
-              "end": 620,
-              "kind": "line_range",
-              "start": 535
-            },
-            "path": "mcp/tests/test_role_instruction_wording_handover.py"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "6b4860c3eb0a410222229dc58be2937de903995f",
-            "content": "sha256:70fa487da9f6101c13e816b0a25f6b29b6397b10e60b08512a8a04aa4dd68f88",
-            "locator": {
-              "end": 778,
-              "kind": "line_range",
-              "start": 677
-            },
-            "path": "mcp/tests/test_role_instruction_wording_handover.py"
+              "kind": "file"
+            }
           },
           "kind": "test"
         }

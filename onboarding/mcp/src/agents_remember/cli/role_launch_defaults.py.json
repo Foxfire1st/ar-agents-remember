@@ -69,13 +69,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
-            "content": "sha256:d6bee5d8e2ab2748115514e0f60af6b4be865d324bd52a5754df3646272561e7",
+            "blob": "66fb93ef27f70a6571c32983a0e1c591ce1bcfa2",
+            "content": "sha256:bcf5671c2d2610b8a9aad6b76987299682e89b492edbbc21db88863400fb178e",
             "locator": {
-              "kind": "symbol",
-              "name": "_role_defaults"
-            },
-            "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+              "kind": "file"
+            }
           },
           "kind": "code"
         }

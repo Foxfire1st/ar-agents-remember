@@ -74,6 +74,7 @@ The byte-equal package copy is a distribution carrier, not an independent role, 
 
 
 
+
 - Current coordination separates coordinating-role stage-start and seat/message boundaries from Manager-specific first Reviewer intake and notice duties. Worker starts at build, Reviewer at freeze and Curator after code PASS; the recipient reads the exact object and the sender does not resend a held message. [4]
 
 
