@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "7b1d33e1125524745c69d2507e2cb949237fac31",
-    "commit": "1ef1da4baddc229a2bb80dd02a86e19a4abe7059",
+    "codeTree": "a984937cc69ffe98b99e16153368d00cb55da34a",
+    "commit": "240837bff2cb0e7e55a2ff144963dfa7d316eba1",
     "role": "curator",
-    "statement": "Re-read CONTRIBUTING.md's lane-rules section at LRL-R03@v1; adding test_review_open_stages.py to unit-regression and evidence-lifecycle.toml leaves the documented catalog rules accurate.",
-    "task": "261128_intent-review-load-latency",
+    "statement": "Re-read CONTRIBUTING.md's Lanes section at LRL-R07: the lane manifest still assigns every test file to exactly one of the seven lanes, the integration and stress-durability files still carry the marker and stay out of the default run, pyproject.toml still declares the 10,000 and 2,000 case budgets, and both catalogs are still validated by the documented command; the two files L6 added sit in unit-regression and no sentence of the section is false.",
+    "task": "261128-LRL-L7",
     "uncommitted": true
   },
   "document": "CONTRIBUTING.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 35,
+  "revision": 36,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -56,7 +56,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "648f6602bcdc257fe64e101bceaa191a03cac2bb",
+      "blob": "74a0d5cada2818b5d0464dbd8856979e2809aeff",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -212,14 +212,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-29T03:29:42+01:00",
+    "at": "2026-11-30T06:41:43+01:00",
     "by": "agent",
     "effort": "unknown",
     "harness": "hermes",
-    "leaf": "261128-LRL-L3",
+    "leaf": "261128-LRL-L7",
     "model": "deepseek:deepseek-flash",
     "role": "curator",
-    "seat": "a9a7e954-fe08-5d7a-adb5-38f2cfa321a8",
+    "seat": "29cba5fa-0b5a-55b7-bbb5-a9394b841b61",
     "task": "261128-LRL",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"

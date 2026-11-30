@@ -1,0 +1,525 @@
+{
+  "closed": true,
+  "leaf": "261128-LRL-L7",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-11-30T07:40:47+01:00",
+      "by": "agent",
+      "effort": "unknown",
+      "harness": "hermes",
+      "leaf": "261128-LRL-L7",
+      "model": "deepseek:deepseek-flash",
+      "role": "curator",
+      "seat": "34e511c8-0bae-488b-aa3c-81d7f3dfb8a5",
+      "task": "261128-LRL",
+      "unknown": {
+        "effort": "the launch receipt does not hold the effort"
+      }
+    },
+    "reviewer": {
+      "at": "2026-11-30T07:40:47+01:00",
+      "by": "agent",
+      "effort": "unknown",
+      "harness": "hermes",
+      "leaf": "261128-LRL-L7",
+      "model": "deepseek:deepseek-flash",
+      "role": "reviewer",
+      "seat": "a55442cf-e230-4901-9643-b72a12611cd0",
+      "task": "261128-LRL",
+      "unknown": {
+        "effort": "the launch receipt does not hold the effort"
+      }
+    },
+    "round": 2,
+    "tree": "2ff7919d6908fa71f57f6e99a972d35580358566",
+    "verdictRef": "notes/reports/reviewer/a55442cf-e230-4901-9643-b72a12611cd0/verdict/261128-LRL-L7-memory-verdict-round-2.md"
+  },
+  "rows": [
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-26FM5X",
+      "items": [
+        "sha256:6ee9c163e016f364a74f97e7a8e8dc64f8a137f7aa312e289c12a4f44a37d8dc"
+      ],
+      "reason": "The document's Landing Serialization section gained the out-of-band index prewarm after a leaf landing; the record was confirmed at the new blob and every earlier worktree-transition statement still stands.",
+      "revision": 20,
+      "subject": "DPD-9K25G8"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-1PBH5A",
+          "revision": 1
+        },
+        {
+          "id": "INV-3ZXAD9",
+          "revision": 1
+        },
+        {
+          "id": "INV-4R5HAZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-HD8CC1",
+          "revision": 1
+        },
+        {
+          "id": "INV-HE32N8",
+          "revision": 1
+        },
+        {
+          "id": "INV-HPD40B",
+          "revision": 1
+        },
+        {
+          "id": "INV-J4MDWS",
+          "revision": 1
+        },
+        {
+          "id": "INV-SAK9RR",
+          "revision": 1
+        },
+        {
+          "id": "INV-VETCYM",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-7EC0FQ",
+      "items": [
+        "sha256:0559dc92a09175fcefe5c9bfdeb75d5ce166219564c04136ada6ce0899da132e"
+      ],
+      "reason": "The leaf re-anchors one member's documentation realization in docs/workflows.md without changing the family's guarantee, member list or routes.",
+      "revision": 1,
+      "subject": "FAM-7ZPFMC"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-913FN6",
+      "items": [],
+      "reason": "The document's Lanes section stands on the lane manifest and pyproject.toml, which L6 changed; the record was re-read and confirmed at the final tip, and every catalog and budget statement still holds.",
+      "revision": 36,
+      "subject": "DPD-78737N"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-AD079P",
+      "items": [],
+      "reason": "The document's memory-speed answer stands on the knowledge index, whose build changed under L6; the record was re-read and confirmed at the final tip and no statement is false.",
+      "revision": 18,
+      "subject": "DPD-A3XZ3Q"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-BYMPJP",
+      "items": [
+        "sha256:2d90b30eed369154b4255bdef677a86ef1c9ff5f689ef022e11990aeb658790d"
+      ],
+      "reason": "The document's Landing section gained the out-of-band index prewarm; the record was confirmed at the new blob and every workflow statement it made before remains accurate.",
+      "revision": 20,
+      "subject": "DPD-XAARS1"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-DE7Z9F",
+      "items": [
+        "sha256:e8ff11802c50a09dd4cf7a2ff7797efc28332162cf4c209582d395bc56a0c468"
+      ],
+      "reason": "The document's derived-index section gained the parse store and the one-exchange reviewed-content proof read; the record was confirmed at the new blob and its briefs section still omits the `agents-remember memory-briefs` command, which WKN-97CD8S records.",
+      "revision": 21,
+      "subject": "DPD-TXRND9"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-H1CN1T",
+      "items": [],
+      "reason": "The document's budget and command statements stand on pyproject.toml and the lane manifest, which L6 changed; the record was re-read and confirmed at the final tip and the declared pair and selections are unchanged.",
+      "revision": 52,
+      "subject": "DPD-ZT8YY7"
+    },
+    {
+      "deferralIds": [
+        "DFR-68B74D"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-HS36GE",
+      "items": [
+        "sha256:25b660b73b6b99df23873b0da7babacf290358f2ecc1c95975282826691b27e8"
+      ],
+      "reason": "The document's knowledge-index paragraph now scopes eviction to index files and states the build's bounded parse store; the record was confirmed at the new blob and its open deferral DFR-0VJYEC was re-deferred because the 4,000-token exception passage it names is unchanged.",
+      "revision": 44,
+      "subject": "DPD-EG5TYT"
+    },
+    {
+      "deferralIds": [
+        "DFR-H63EZQ"
+      ],
+      "disposition": "deferred",
+      "id": "ROW-K64DQZ",
+      "items": [],
+      "reason": "FALSE at a984937c and NOT re-confirmed: docs/concepts.md:679-680 says 'A held start means that the role agent exists in the host and has taken no turn', but role_deferred_held.py:28-37 (is_deferred_held_receipt) requires hostAgentExists false for a held seat, and role_launch_archive.py:95-100 (the check the ruling cites at :96) with its answer at :158 and :400 says 'The deferred held seat was never created on the host'. The passage is pre-existing and deferral-owned by DFR-H63EZQ (owner 261112-BUG), untouched by this leaf; the dependent is therefore not confirmed at this tip. This row's wording was revised in place under Ruling 91f5b503; the judgment is unchanged.",
+      "revision": 40,
+      "subject": "DPD-71WYH4"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "5febdecbe99c90b7051375c74b5d5f6848552b71",
+            "content": "sha256:a3fcac9c4c7e8562b1890d45bb921afe6345afd528c52f165bcd1506ff3c88b7",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/features.md"
+          },
+          "before": {
+            "blob": "91709d7e41a8afa6dda622c08aaca89d966bb9e6",
+            "content": "sha256:e83eb95962220c2159664707474fc72527ae34af95da32f0a9c9dbfb230a53f2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/features.md"
+          },
+          "id": "RLZ-Q94ZSY"
+        },
+        {
+          "after": {
+            "blob": "93a3d2bbd87cb83dbc4f4114414468556faf4059",
+            "content": "sha256:4dfd6c83469791473839fa2a93f265c5245d8a2487f84490d753e6a1f6a7dc54",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/knowledge-system.md"
+          },
+          "before": {
+            "blob": "9bf378f362116af0312be0b7c3c003f763d8c993",
+            "content": "sha256:03e47d58a80496ff3b71e01e31f02526c81c5df98f25c0d881136cc5fde6af39",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/knowledge-system.md"
+          },
+          "id": "RLZ-TV09XR"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-NK5C0J",
+      "items": [
+        "sha256:b75e97d35a7c61f491d242d3fe203cf8433c61e6cf8a946233229887911112ae"
+      ],
+      "reason": "The rule is unchanged; its two documentation realizations moved when the parse-store and prewarm paragraphs shifted docs/features.md and docs/reference/knowledge-system.md, and both were re-anchored at the same multi-language sentences. Touched files: docs/features.md, docs/reference/knowledge-system.md.",
+      "revision": 1,
+      "subject": "INV-0H5MHX"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "5febdecbe99c90b7051375c74b5d5f6848552b71",
+            "content": "sha256:a3fcac9c4c7e8562b1890d45bb921afe6345afd528c52f165bcd1506ff3c88b7",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/features.md"
+          },
+          "before": {
+            "blob": "91709d7e41a8afa6dda622c08aaca89d966bb9e6",
+            "content": "sha256:e83eb95962220c2159664707474fc72527ae34af95da32f0a9c9dbfb230a53f2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/features.md"
+          },
+          "id": "RLZ-ENHE2G"
+        },
+        {
+          "after": {
+            "blob": "93a3d2bbd87cb83dbc4f4114414468556faf4059",
+            "content": "sha256:4dfd6c83469791473839fa2a93f265c5245d8a2487f84490d753e6a1f6a7dc54",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/knowledge-system.md"
+          },
+          "before": {
+            "blob": "9bf378f362116af0312be0b7c3c003f763d8c993",
+            "content": "sha256:03e47d58a80496ff3b71e01e31f02526c81c5df98f25c0d881136cc5fde6af39",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/knowledge-system.md"
+          },
+          "id": "RLZ-QTWS6Q"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-TM7CC9",
+      "items": [
+        "sha256:d4ef78b674e42595f5b3097c5c1bd47cd8a771743942ed8f827e25ff5d5ee1bd"
+      ],
+      "reason": "The rule is unchanged; its two documentation realizations moved when the parse-store and prewarm paragraphs shifted docs/features.md and docs/reference/knowledge-system.md, and each still names the same knowledge_read views. Touched files: docs/features.md, docs/reference/knowledge-system.md.",
+      "revision": 1,
+      "subject": "INV-A3XH71"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-V7SYPK",
+      "items": [],
+      "reason": "The document's lane paragraphs stand on the two test catalogs L6 changed; the record was re-read and confirmed at the final tip, and the seven accepting lanes and non-accepting diagnostic value are unchanged.",
+      "revision": 38,
+      "subject": "DPD-ZMQ523"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "e4c85ccc0e585e9e9f63a202e678c9f68b8bb87d",
+            "content": "sha256:eb5d3ab1b313c9c4fa786746bd858699da74d0a881479fd16baf7de51101eae0",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/workflows.md"
+          },
+          "before": {
+            "blob": "c820ea75f09f18817cfa8c47f140f9b44509ad94",
+            "content": "sha256:b2a90a068ee4750b16720b141fd4a84738aecdd3bedad1c927642d8203a460fb",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/workflows.md"
+          },
+          "id": "RLZ-2AJ1MS"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-W6KD2Z",
+      "items": [
+        "sha256:c88dba3e48b57d5b623dd5abeb21a4ca85d0791dac97d922a99d22c479d05795"
+      ],
+      "reason": "The rule is unchanged; its documentation realization in docs/workflows.md moved when the Landing section gained the out-of-band prewarm sentence, and the page still names the Consolidator role and its two-seat memory-only pass. Touched files: docs/workflows.md.",
+      "revision": 1,
+      "subject": "INV-3ZXAD9"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-Z0NZFS",
+      "items": [
+        "sha256:96ceefefab28158e7a7522ad776436c868e3065607926cefda8afc9df7187446"
+      ],
+      "reason": "The weakness still stands: the public reference gained the parse-store and proof-read paragraphs and still does not name the `agents-remember memory-briefs` command; only its whole-file anchor moved with the document.",
+      "revision": 5,
+      "subject": "WKN-97CD8S"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-ZQTQ6H",
+      "items": [],
+      "reason": "The document's index and read paragraphs stand on the knowledge index, the git command module and the review tree comparison, which this master changed; the record was re-read and confirmed at the final tip and the described key, context and spool still hold.",
+      "revision": 35,
+      "subject": "DPD-86HJGF"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:09da740ac4524c9e7a192ca687e14d3ff9011e661c7a1703e12735e34bade15c",
+      "record": "DPD-78737N",
+      "revision": 36,
+      "writer": {
+        "at": "2026-11-30T06:41:43+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L7",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "29cba5fa-0b5a-55b7-bbb5-a9394b841b61",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:e1ad3f86e87242199bdc5b3fc4bdd6f3d6514e6499aad575d56b896d4feb1684",
+      "record": "DPD-86HJGF",
+      "revision": 35,
+      "writer": {
+        "at": "2026-11-30T06:41:43+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L7",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "29cba5fa-0b5a-55b7-bbb5-a9394b841b61",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:b2c9874ea5cb45f6cb38daef43b84c42468db597e15bd7269d02713afb5829e6",
+      "record": "DPD-9K25G8",
+      "revision": 20,
+      "writer": {
+        "at": "2026-11-30T06:31:49+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L7",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "29cba5fa-0b5a-55b7-bbb5-a9394b841b61",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:3b92be9893bc415070a566e2cdfad0f1c63f150dc74c5d3afa4ab9015aa6695f",
+      "record": "DPD-A3XZ3Q",
+      "revision": 18,
+      "writer": {
+        "at": "2026-11-30T06:41:43+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L7",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "29cba5fa-0b5a-55b7-bbb5-a9394b841b61",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:471ef54965c0aff3ef2b04caf4e83bbd82da80cce532efa28787274a2e5bf5b4",
+      "record": "DPD-EG5TYT",
+      "revision": 44,
+      "writer": {
+        "at": "2026-11-30T06:31:49+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L7",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "29cba5fa-0b5a-55b7-bbb5-a9394b841b61",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:dc9677b543d42a42372c49fb0b40c4b247282580aaadb6d70b9395b2a285721d",
+      "record": "DPD-TXRND9",
+      "revision": 21,
+      "writer": {
+        "at": "2026-11-30T06:31:49+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L7",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "29cba5fa-0b5a-55b7-bbb5-a9394b841b61",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:7e74b935e272444235351e6ae32b3547d56dfa8b5ce2bb994a50ea473833bc93",
+      "record": "DPD-XAARS1",
+      "revision": 20,
+      "writer": {
+        "at": "2026-11-30T06:31:49+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L7",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "29cba5fa-0b5a-55b7-bbb5-a9394b841b61",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:54e162a5c8974493c7a723d4f3008d452f46d7e256510c2af672c2fcdd0e4ae0",
+      "record": "DPD-ZMQ523",
+      "revision": 38,
+      "writer": {
+        "at": "2026-11-30T06:41:43+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L7",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "29cba5fa-0b5a-55b7-bbb5-a9394b841b61",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:80e291b5eded2f23f85fa9d1d4c8b2d2f0d09a5814902119c63a21912f6a38f8",
+      "record": "DPD-ZT8YY7",
+      "revision": 52,
+      "writer": {
+        "at": "2026-11-30T06:41:43+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L7",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "29cba5fa-0b5a-55b7-bbb5-a9394b841b61",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:43f62c9547b9d8aa73e5e903f185d8e5c8912459fa9b82b23813f4c6aad3617c",
+      "record": "WKN-97CD8S",
+      "revision": 5,
+      "writer": {
+        "at": "2026-11-30T06:31:49+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L7",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "29cba5fa-0b5a-55b7-bbb5-a9394b841b61",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    }
+  ]
+}

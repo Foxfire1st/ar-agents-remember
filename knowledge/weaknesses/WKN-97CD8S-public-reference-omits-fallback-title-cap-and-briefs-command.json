@@ -1,7 +1,7 @@
 {
   "anchor": {
-    "blob": "9bf378f362116af0312be0b7c3c003f763d8c993",
-    "content": "sha256:03e47d58a80496ff3b71e01e31f02526c81c5df98f25c0d881136cc5fde6af39",
+    "blob": "93a3d2bbd87cb83dbc4f4114414468556faf4059",
+    "content": "sha256:4dfd6c83469791473839fa2a93f265c5245d8a2487f84490d753e6a1f6a7dc54",
     "locator": {
       "kind": "file"
     },
@@ -17,7 +17,7 @@
     "leaf": "261128-LRL-L1",
     "task": "261128-LRL"
   },
-  "revision": 4,
+  "revision": 5,
   "schema": "ar-weakness/v1",
   "seen": {
     "role": "curator",
@@ -26,14 +26,14 @@
   "state": "open",
   "statement": "The public reference `docs/reference/knowledge-system.md` does not name the `agents-remember memory-briefs` command, so a reader of its briefs section cannot learn from the document which command refreshes briefs.",
   "writer": {
-    "at": "2026-11-29T18:35:29+01:00",
+    "at": "2026-11-30T06:31:49+01:00",
     "by": "agent",
     "effort": "unknown",
     "harness": "hermes",
-    "leaf": "261128-LRL-L5",
+    "leaf": "261128-LRL-L7",
     "model": "deepseek:deepseek-flash",
     "role": "curator",
-    "seat": "912e9c99-e045-5062-9cca-43c4e837cf08",
+    "seat": "29cba5fa-0b5a-55b7-bbb5-a9394b841b61",
     "task": "261128-LRL",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"

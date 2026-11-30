@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "8efc8e125fc4755bcec1ff982e615aafd9ef13ec",
-    "commit": "a29075b20eede7fe985f6830727e8d62ad3153aa",
+    "codeTree": "a984937cc69ffe98b99e16153368d00cb55da34a",
+    "commit": "240837bff2cb0e7e55a2ff144963dfa7d316eba1",
     "role": "curator",
-    "statement": "Re-read docs/FAQ.md at LRL-R02@v1: its 'Does memory get slower as it grows?' answer now says the index is derived for the current index format and record model and is reused across code changes; the brief-freshness guidance remains.",
-    "task": "261128-LRL-L2",
+    "statement": "Re-read docs/FAQ.md's memory-speed answer at LRL-R07: the knowledge index is still keyed by the index format and record-model revision and still reused across a code change, cards are still read by path, and the build now also reuses parsed documents without changing any statement the answer makes.",
+    "task": "261128-LRL-L7",
     "uncommitted": true
   },
   "document": "docs/FAQ.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 17,
+  "revision": 18,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -107,8 +107,8 @@
     },
     {
       "anchor": {
-        "blob": "9cbed7a45e7d3ff3ba32f8af8f7ac6ee23228411",
-        "content": "sha256:ebbefa18e4e6bb0a5d5bc0264b95dd1e55b6c07b1e677c598fbe5695578e92ee",
+        "blob": "4a489f5f5900c3f9d07dbf14ea57ceeffc661b03",
+        "content": "sha256:3355bfab08070c52ee3c793e9bb853f7d24f700aba2b6a856e60b98bc583869a",
         "locator": {
           "kind": "symbol",
           "name": "KnowledgeIndexCache"
@@ -119,14 +119,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-29T13:31:01+01:00",
+    "at": "2026-11-30T06:41:43+01:00",
     "by": "agent",
     "effort": "unknown",
     "harness": "hermes",
-    "leaf": "261128-LRL-L2",
+    "leaf": "261128-LRL-L7",
     "model": "deepseek:deepseek-flash",
     "role": "curator",
-    "seat": "7d44fda4-1475-53b4-8529-f8d9e5e3ac2e",
+    "seat": "29cba5fa-0b5a-55b7-bbb5-a9394b841b61",
     "task": "261128-LRL",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"

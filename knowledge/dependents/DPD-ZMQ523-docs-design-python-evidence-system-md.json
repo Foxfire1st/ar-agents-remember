@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "7b1d33e1125524745c69d2507e2cb949237fac31",
-    "commit": "1ef1da4baddc229a2bb80dd02a86e19a4abe7059",
+    "codeTree": "a984937cc69ffe98b99e16153368d00cb55da34a",
+    "commit": "240837bff2cb0e7e55a2ff144963dfa7d316eba1",
     "role": "curator",
-    "statement": "Re-read docs/design/python-evidence-system.md at LRL-R03@v1; the new module's registration in unit-regression and its two consumer lines leave the documented lane and catalog rules accurate.",
-    "task": "261128_intent-review-load-latency",
+    "statement": "Re-read docs/design/python-evidence-system.md's lane paragraphs at LRL-R07: the manifest still assigns every test file to exactly one of the seven accepting lanes, diagnostic is still the non-accepting eighth value holding no test file, the per-class and per-node override still exists, and the document pins no catalog byte or count, so every statement it makes remains true.",
+    "task": "261128-LRL-L7",
     "uncommitted": true
   },
   "document": "docs/design/python-evidence-system.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 37,
+  "revision": 38,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -66,12 +66,12 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "648f6602bcdc257fe64e101bceaa191a03cac2bb",
+      "blob": "74a0d5cada2818b5d0464dbd8856979e2809aeff",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
     {
-      "blob": "ec010535ecb0cc4f10694a1905a99062f2a9452f",
+      "blob": "3d3437c37f30d948a692ebc9810e9c4f1695d716",
       "kind": "file",
       "path": "mcp/tests/evidence-lifecycle.toml"
     },
@@ -107,14 +107,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-29T03:29:42+01:00",
+    "at": "2026-11-30T06:41:43+01:00",
     "by": "agent",
     "effort": "unknown",
     "harness": "hermes",
-    "leaf": "261128-LRL-L3",
+    "leaf": "261128-LRL-L7",
     "model": "deepseek:deepseek-flash",
     "role": "curator",
-    "seat": "a9a7e954-fe08-5d7a-adb5-38f2cfa321a8",
+    "seat": "29cba5fa-0b5a-55b7-bbb5-a9394b841b61",
     "task": "261128-LRL",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"
