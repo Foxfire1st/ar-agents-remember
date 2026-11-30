@@ -4,6 +4,23 @@
     {
       "anchor": {
         "blob": "ff2eae976c861e510be5083bd447b0c14b1bfbf3",
+        "content": "sha256:6b913a962edfb4ea09a325079537c15f5f34ee97a77e4ea4f218b32e6b82d28f",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_knowledge_gate_and_worklist_explanations_cover_actual_landing_steps"
+        }
+      },
+      "facet": "It requires the closeout and brief texts to keep the exact-tree gate and worklist clauses, including the public-command documentation owner for every parser command, and it shows that deleting a clause fails.",
+      "id": "PRF-147CG5",
+      "invariant": "INV-SJ6T7P",
+      "origin": {
+        "handoffEntry": "BUG-R75@v1 amendment item 2",
+        "leaf": "261112-BUG-L75"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "ff2eae976c861e510be5083bd447b0c14b1bfbf3",
         "content": "sha256:21c5f99232624906e28b1151346f089bd59f120ee32e0053cfb775eaff04cbab",
         "locator": {
           "kind": "symbol",
@@ -16,6 +33,23 @@
       "origin": {
         "handoffEntry": "L84-CUR-07-architect",
         "leaf": "260928-MIK-L84"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "ff2eae976c861e510be5083bd447b0c14b1bfbf3",
+        "content": "sha256:e8e53dcbf89910601bf40f53134d6375774a18c728a5ab2f7294d0da5c27d508",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_each_public_command_requires_its_documentation_owner"
+        }
+      },
+      "facet": "For each parser command it requires one complete four-cell reference row, and it shows that removing that command's row or giving a row to a command in the undocumented set fails.",
+      "id": "PRF-XDFQ22",
+      "invariant": "INV-SJ6T7P",
+      "origin": {
+        "handoffEntry": "BUG-R75@v1 amendment item 2",
+        "leaf": "261112-BUG-L75"
       }
     },
     {

@@ -1,0 +1,144 @@
+{
+  "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/awaited_agents.ts",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "a00a651d2d7b033b357246477776337116180204",
+        "content": "sha256:674fb55790fd5965cba2470213cc44f4c93865278ed49df5ea31639ecec0ce35",
+        "locator": {
+          "kind": "symbol",
+          "name": "askedAgent"
+        }
+      },
+      "id": "RLZ-10HQG6",
+      "invariant": "INV-1ZKP4R",
+      "origin": {
+        "handoffEntry": "BUG-R76@v1 §3 missing request (Architect ruling 2026-11-30)",
+        "leaf": "261112-BUG-L76"
+      },
+      "rationale": "Finds a delivered role_message or non-refused role_start to the awaited agent among the turn's requests.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "a00a651d2d7b033b357246477776337116180204",
+        "content": "sha256:8c287a06e0ace67884b81c05a5e4cb0cd8296bbfd6677fddf71dd56fd07ba723",
+        "locator": {
+          "kind": "symbol",
+          "name": "judgeAwaitedAgents"
+        }
+      },
+      "id": "RLZ-85A24M",
+      "invariant": "INV-QZW2X2",
+      "origin": {
+        "handoffEntry": "R1-A01 (item-3 addition, Architect ruling 2026-11-30)",
+        "leaf": "261112-BUG-L76"
+      },
+      "rationale": "Drops the open wait's requested and told for an agent whose own message opened the ended turn, and returns it as answered.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "a00a651d2d7b033b357246477776337116180204",
+        "content": "sha256:20581ccba09dd4f7517877e166faac79a297dff2335efe15fb4550ef6a1f0181",
+        "locator": {
+          "kind": "symbol",
+          "name": "awaitedAgentIds"
+        }
+      },
+      "id": "RLZ-BB2E28",
+      "invariant": "INV-1ZKP4R",
+      "origin": {
+        "handoffEntry": "BUG-R76@v1 §3 missing request (Architect ruling 2026-11-30)",
+        "leaf": "261112-BUG-L76"
+      },
+      "rationale": "Resolves a declared name to agents on the seat's task, its parent or current Manager, or its children.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "a00a651d2d7b033b357246477776337116180204",
+        "content": "sha256:8c287a06e0ace67884b81c05a5e4cb0cd8296bbfd6677fddf71dd56fd07ba723",
+        "locator": {
+          "kind": "symbol",
+          "name": "judgeAwaitedAgents"
+        }
+      },
+      "id": "RLZ-J2GQ68",
+      "invariant": "INV-1ZKP4R",
+      "origin": {
+        "handoffEntry": "BUG-R76@v1 §3 missing request (Architect ruling 2026-11-30)",
+        "leaf": "261112-BUG-L76"
+      },
+      "rationale": "Decides per agent whether the line is owed and carries requested and told across the open wait, ending them when the awaited agent's own message opened the turn.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "A declared name resolves on the seat's task: an id as given, the recorded parent or current Manager for `manager`, that role's agents and the seat's own children for another role, none for `developer`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "a00a651d2d7b033b357246477776337116180204",
+            "content": "sha256:20581ccba09dd4f7517877e166faac79a297dff2335efe15fb4550ef6a1f0181",
+            "locator": {
+              "kind": "symbol",
+              "name": "awaitedAgentIds"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "A delivered `role_message` or non-refused `role_start` to the awaited agent is a request, read from structured recipient holders or the answer recipient.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "a00a651d2d7b033b357246477776337116180204",
+            "content": "sha256:674fb55790fd5965cba2470213cc44f4c93865278ed49df5ea31639ecec0ce35",
+            "locator": {
+              "kind": "symbol",
+              "name": "askedAgent"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "A message from the awaited agent ends the open wait on it; the parent is owed the line at most once per open wait, never for its own child or `developer`, and an unresolved name still gives it.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "a00a651d2d7b033b357246477776337116180204",
+            "content": "sha256:8c287a06e0ace67884b81c05a5e4cb0cd8296bbfd6677fddf71dd56fd07ba723",
+            "locator": {
+              "kind": "symbol",
+              "name": "judgeAwaitedAgents"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "The host facts and the turn's calls reach the judgment through one injected view, so it reads no host state itself.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "a00a651d2d7b033b357246477776337116180204",
+            "content": "sha256:d1bdf45876adee5391f724761a50498d4f0307ac21e96f6fb0409351ed1aa3fb",
+            "locator": {
+              "kind": "symbol",
+              "name": "AwaitedAgentView"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -3,8 +3,44 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "98bb5f4342165b781768db38a0f09dcd615767b5",
-        "content": "sha256:21901a1a1b2121a57f169983e69ce7e330f7310fb5831ccf01e6ed7af0eaf7d6",
+        "blob": "6d1d52290f1879479dda5470446e21c0e6b59809",
+        "content": "sha256:aa7fe44603a5cee4c08efac3f38899dce4f0622d09d26fa2f38823fc73fde90b",
+        "locator": {
+          "kind": "symbol",
+          "name": "NativeAttentionInput._read_stall_clocks"
+        }
+      },
+      "id": "RLZ-002B57",
+      "invariant": "INV-VDWN33",
+      "origin": {
+        "handoffEntry": "curator-task-activity",
+        "leaf": "261112-BUG-L76"
+      },
+      "rationale": "Holds the stall clock only for a pending check.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "6d1d52290f1879479dda5470446e21c0e6b59809",
+        "content": "sha256:aa7fe44603a5cee4c08efac3f38899dce4f0622d09d26fa2f38823fc73fde90b",
+        "locator": {
+          "kind": "symbol",
+          "name": "NativeAttentionInput._read_stall_clocks"
+        }
+      },
+      "id": "RLZ-12K9XZ",
+      "invariant": "INV-3WWG5K",
+      "origin": {
+        "handoffEntry": "BUG-R76@v1 §4 surfaces",
+        "leaf": "261112-BUG-L76"
+      },
+      "rationale": "Holds the stall clock only for a pending check, never for an agent wait.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "6d1d52290f1879479dda5470446e21c0e6b59809",
+        "content": "sha256:dfe8d4afd320c4f1f663c7ef2af202b73392c48f534133146b6138b592c54fe8",
         "locator": {
           "kind": "file"
         }
@@ -20,8 +56,8 @@
     },
     {
       "anchor": {
-        "blob": "98bb5f4342165b781768db38a0f09dcd615767b5",
-        "content": "sha256:21901a1a1b2121a57f169983e69ce7e330f7310fb5831ccf01e6ed7af0eaf7d6",
+        "blob": "6d1d52290f1879479dda5470446e21c0e6b59809",
+        "content": "sha256:dfe8d4afd320c4f1f663c7ef2af202b73392c48f534133146b6138b592c54fe8",
         "locator": {
           "kind": "file"
         }
@@ -37,8 +73,8 @@
     },
     {
       "anchor": {
-        "blob": "98bb5f4342165b781768db38a0f09dcd615767b5",
-        "content": "sha256:f202f72139c1f9912aacb540fd739ebae675b929d9608fce1d6faecadab82462",
+        "blob": "6d1d52290f1879479dda5470446e21c0e6b59809",
+        "content": "sha256:aa7fe44603a5cee4c08efac3f38899dce4f0622d09d26fa2f38823fc73fde90b",
         "locator": {
           "kind": "symbol",
           "name": "_read_stall_clocks"
@@ -55,8 +91,8 @@
     },
     {
       "anchor": {
-        "blob": "98bb5f4342165b781768db38a0f09dcd615767b5",
-        "content": "sha256:21901a1a1b2121a57f169983e69ce7e330f7310fb5831ccf01e6ed7af0eaf7d6",
+        "blob": "6d1d52290f1879479dda5470446e21c0e6b59809",
+        "content": "sha256:dfe8d4afd320c4f1f663c7ef2af202b73392c48f534133146b6138b592c54fe8",
         "locator": {
           "kind": "file"
         }
@@ -72,8 +108,8 @@
     },
     {
       "anchor": {
-        "blob": "98bb5f4342165b781768db38a0f09dcd615767b5",
-        "content": "sha256:21901a1a1b2121a57f169983e69ce7e330f7310fb5831ccf01e6ed7af0eaf7d6",
+        "blob": "6d1d52290f1879479dda5470446e21c0e6b59809",
+        "content": "sha256:dfe8d4afd320c4f1f663c7ef2af202b73392c48f534133146b6138b592c54fe8",
         "locator": {
           "kind": "file"
         }
@@ -89,8 +125,8 @@
     },
     {
       "anchor": {
-        "blob": "98bb5f4342165b781768db38a0f09dcd615767b5",
-        "content": "sha256:21901a1a1b2121a57f169983e69ce7e330f7310fb5831ccf01e6ed7af0eaf7d6",
+        "blob": "6d1d52290f1879479dda5470446e21c0e6b59809",
+        "content": "sha256:dfe8d4afd320c4f1f663c7ef2af202b73392c48f534133146b6138b592c54fe8",
         "locator": {
           "kind": "file"
         }
@@ -106,8 +142,8 @@
     },
     {
       "anchor": {
-        "blob": "98bb5f4342165b781768db38a0f09dcd615767b5",
-        "content": "sha256:21901a1a1b2121a57f169983e69ce7e330f7310fb5831ccf01e6ed7af0eaf7d6",
+        "blob": "6d1d52290f1879479dda5470446e21c0e6b59809",
+        "content": "sha256:dfe8d4afd320c4f1f663c7ef2af202b73392c48f534133146b6138b592c54fe8",
         "locator": {
           "kind": "file"
         }

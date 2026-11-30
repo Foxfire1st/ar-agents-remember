@@ -40,7 +40,7 @@
     }
   ],
   "references": {
-    "16": {
+    "20": {
       "note": "A chat outside Agents Remember takes no role, starts none and calls no AR tool; every seat starts from the dashboard role launcher.\n\nAnchor: `A chat outside Agents Remember`",
       "targets": [
         {
@@ -57,7 +57,7 @@
         }
       ]
     },
-    "17": {
+    "21": {
       "note": "Research questions are answered inline without a role, task document, worktree or task artifact.\n\nAnchor: `Answer research questions in the chat`",
       "targets": [
         {
@@ -74,7 +74,7 @@
         }
       ]
     },
-    "18": {
+    "22": {
       "note": "Role work is routed to the dashboard launcher, and no `role_start`, `role_message` or other AR tool is called from the chat.\n\nAnchor: `Route role work to the dashboard`",
       "targets": [
         {
@@ -91,7 +91,7 @@
         }
       ]
     },
-    "19": {
+    "23": {
       "note": "The routing condition stays outside the role registry.\n\nAnchor: `Keep this routing condition outside the role registry`",
       "targets": [
         {

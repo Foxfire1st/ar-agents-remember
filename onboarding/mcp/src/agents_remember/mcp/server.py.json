@@ -825,7 +825,7 @@
       ]
     },
     "14": {
-      "note": "`run_server` registers both the `\"mcp\"` running-server record and the per-PID binding/ancestry record (`bound`, `unbound`, or `unreadable`) via `_register_process_binding` before serving and runs both cleanups when serving ends.",
+      "note": "`run_server` registers both the `\"mcp\"` running-server record and the per-PID binding/ancestry record (`bound`, `unbound`, or `unreadable`) via `_register_process_binding` before serving, returns from the stdio run loop only after the in-flight call's handler completes, and runs both cleanups when serving ends.",
       "targets": [
         {
           "anchor": {

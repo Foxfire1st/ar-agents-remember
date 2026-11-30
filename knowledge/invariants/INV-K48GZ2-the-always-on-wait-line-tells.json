@@ -5,9 +5,11 @@
     ],
     "justification": "The shared line, its authority copy, the recovery detail and the size budget must agree, so one statement keeps every seat told the same way to declare a wait."
   },
-  "applicability": "The always-on wait line that every role capsule receives via core/every-role.md and its authority/recovery references.",
+  "applicability": "The always-on wait line that every role capsule receives via core/every-role.md and its authority, recovery and role references.",
   "conditions": [
-    "The line is composed from core/every-role.md (backed by AU10.3 in core/authority.md) into every role capsule."
+    "The line is composed from core/every-role.md (backed by AU10.3 in core/authority.md) into every role capsule.",
+    "AU10.3 states the agent wait's role-or-agent-id reading, its absent timed check and the counted cap line; every-role.md carries the short line with `each ≤3 checks`.",
+    "The Manager's local named wait and the other roles' awaited answer use the same declaration form."
   ],
   "exclusions": [
     "Role-specific wait rules, which live in their own texts."
@@ -24,20 +26,27 @@
     "leaf": "260928-MIK-L60",
     "task": "260928-MIK"
   },
-  "revision": 2,
+  "revision": 3,
   "schema": "ar-invariant/v1",
-  "statement": "The always-on wait line in core/every-role.md tells every seat, on any harness, how to declare a helper wait (WAITING FOR SUBAGENTS:) or a background wait (WAITING FOR BACKGROUND:, naming process, id/log, expected end, check in 1-30 min, default 3), that a harness wake continues its own work, and sends no progress role_message; its canonical authority is AU10.3 in core/authority.md, and recovery counts either declared wait as a wait.",
+  "statement": "The always-on wait line in core/every-role.md tells every seat, on any harness, how to declare a helper wait (`WAITING FOR SUBAGENTS:`), a background wait (`WAITING FOR BACKGROUND:`, naming process, id/log, expected end, check in 1-30 min, default 3) or, after sending its request, a wait on another agent (`WAITING FOR <agent>:`), that a harness wake continues its own work, that a helper or background wait is checked at most three times in a row (`each ≤3 checks`), and sends no progress role_message. Its canonical authority is AU10.3 in core/authority.md, which states that the line reads a role or an agent id, that a wait on another agent gets no timed check and wakes on that agent's message, and that a capped wait gives the parent one counted line. The Manager's local named wait uses the same form, and recovery counts any declared wait as a wait.",
   "supersedes": [],
-  "title": "Always-on wait line defines helper and background wait markers uniformly",
+  "title": "The wait line and its canonical authority",
   "writer": {
-    "at": "2026-11-26T13:09:23+01:00",
+    "at": "2026-11-30T22:44:21+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261124-CAP-L3",
-    "model": "gemini-4-neon-high",
-    "role": "curator",
-    "seat": "917aa0fb-4930-5289-932c-5894b7081491",
-    "task": "261124-CAP"
+    "effort": "unknown",
+    "harness": "unknown",
+    "leaf": "261112-BUG-L76",
+    "model": "unknown",
+    "role": "unknown",
+    "seat": "unknown",
+    "task": "261112-BUG",
+    "unknown": {
+      "effort": "no launch receipt of the caller was found",
+      "harness": "no launch receipt of the caller was found",
+      "model": "no launch receipt of the caller was found",
+      "role": "this tool server was not launched for an agent",
+      "seat": "this tool server was not launched for an agent"
+    }
   }
 }

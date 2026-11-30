@@ -14,7 +14,7 @@ This routing condition lives in `core/` so readers enumerating `roles/` see only
 
 ## Evidence
 
-- A chat outside Agents Remember takes no role, starts none and calls no AR tool; every seat starts from the dashboard role launcher. [16]
-- Research questions are answered inline without a role, task document, worktree or task artifact. [17]
-- Role work is routed to the dashboard launcher, and no `role_start`, `role_message` or other AR tool is called from the chat. [18]
-- The routing condition stays outside the role registry. [19]
+- A chat outside Agents Remember takes no role, starts none and calls no AR tool; every seat starts from the dashboard role launcher. [20]
+- Research questions are answered inline without a role, task document, worktree or task artifact. [21]
+- Role work is routed to the dashboard launcher, and no `role_start`, `role_message` or other AR tool is called from the chat. [22]
+- The routing condition stays outside the role registry. [23]

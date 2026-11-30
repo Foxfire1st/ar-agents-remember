@@ -1,13 +1,140 @@
 {
   "path": "mcp/tests/mcp_memory_bounded_stdio_support.py",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "4514d4be85737abb891bbfba1b98ec64179af51a",
+        "content": "sha256:dee131553a32489ddc76f704abec1a620df176fc5f24eed00c71cb669cefaf3c",
+        "locator": {
+          "kind": "symbol",
+          "name": "_CHILD"
+        }
+      },
+      "id": "RLZ-1EDKQC",
+      "invariant": "INV-B2S3J6",
+      "origin": {
+        "handoffEntry": "BUG-R74@v1 §4 server ended",
+        "leaf": "261112-BUG-L74"
+      },
+      "rationale": "The child bootstrap sets PR_SET_PDEATHSIG to SIGKILL before it imports the server and exits when its parent is no longer the test process, so the kernel ends the server when the test process dies without teardown.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "4514d4be85737abb891bbfba1b98ec64179af51a",
+        "content": "sha256:7018665b9f5ae21f0ce26f95f6dd425219c67a6fedcabd8e187dbb77330cf8e8",
+        "locator": {
+          "kind": "symbol",
+          "name": "run_selection"
+        }
+      },
+      "id": "RLZ-1YNXME",
+      "invariant": "INV-ES76S7",
+      "origin": {
+        "handoffEntry": "BUG-R74@v1 §4 bound",
+        "leaf": "261112-BUG-L74"
+      },
+      "rationale": "run_selection wraps the whole session in one asyncio timeout of _SESSION_TIMEOUT seconds and turns its expiry into an AssertionError that names the stage recorded in _Progress.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "4514d4be85737abb891bbfba1b98ec64179af51a",
+        "content": "sha256:00c09678cc3699310f26b0aaee8371d1740b4854afd28ff5537c968cf894b8a2",
+        "locator": {
+          "kind": "symbol",
+          "name": "_child_parameters"
+        }
+      },
+      "id": "RLZ-84WRA1",
+      "invariant": "INV-B2S3J6",
+      "origin": {
+        "handoffEntry": "BUG-R74@v1 §4 server ended",
+        "leaf": "261112-BUG-L74"
+      },
+      "rationale": "_child_parameters passes the test process ID to the child under _CLIENT_PID, which the bootstrap compares with its parent to close the race where the test process dies before the signal is set.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "4514d4be85737abb891bbfba1b98ec64179af51a",
+        "content": "sha256:9d22d62e37c4ab1459fe2cf6371f7fe403bd275a6b5bc22b883a8aa5f8dd8d29",
+        "locator": {
+          "kind": "symbol",
+          "name": "_end_server"
+        }
+      },
+      "id": "RLZ-AFJEX3",
+      "invariant": "INV-B2S3J6",
+      "origin": {
+        "handoffEntry": "BUG-R74@v1 §4 server ended",
+        "leaf": "261112-BUG-L74"
+      },
+      "rationale": "_end_server runs in run_selection's finally block on pass, failure, timeout and cancellation, and fails after killing the server's process group when the server is still alive with its recorded start time.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "4514d4be85737abb891bbfba1b98ec64179af51a",
+        "content": "sha256:659dcdc4baeada614140b9da4c20c81da66a3d8d2c7da241e6b8a79287261303",
+        "locator": {
+          "kind": "symbol",
+          "name": "_call_stage"
+        }
+      },
+      "id": "RLZ-B7D29G",
+      "invariant": "INV-ES76S7",
+      "origin": {
+        "handoffEntry": "BUG-R74@v1 §4 bound",
+        "leaf": "261112-BUG-L74"
+      },
+      "rationale": "_call_stage builds the stage text a timeout names: the tool, its variant, the cycle and the position, or the binding phase.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "4514d4be85737abb891bbfba1b98ec64179af51a",
+        "content": "sha256:9c774012f39072ce3aa0df7cfeeda5e20312d6559b14380ec65715eb5d00216f",
+        "locator": {
+          "kind": "symbol",
+          "name": "_answer"
+        }
+      },
+      "id": "RLZ-C63BQK",
+      "invariant": "INV-ES76S7",
+      "origin": {
+        "handoffEntry": "BUG-R74@v1 §4 bound",
+        "leaf": "261112-BUG-L74"
+      },
+      "rationale": "_answer bounds one awaited answer (initialize or a tool call) and turns its timeout into an AssertionError that names the stage, so a per-call timeout is not reported as the session bound.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "4514d4be85737abb891bbfba1b98ec64179af51a",
+        "content": "sha256:ce2b44ffa66f138132f0ed2e5d5f818101f5d77b9ef07bc7fd01fcc98df41732",
+        "locator": {
+          "kind": "symbol",
+          "name": "_SESSION_TIMEOUT"
+        }
+      },
+      "id": "RLZ-M3YMZH",
+      "invariant": "INV-ES76S7",
+      "origin": {
+        "handoffEntry": "BUG-R74@v1 §4 bound",
+        "leaf": "261112-BUG-L74"
+      },
+      "rationale": "_SESSION_TIMEOUT holds the measured session bound with its measurement: 600 seconds at a load average of 24 on 20 cores, times three.",
+      "role": "primary-authority"
+    }
+  ],
   "references": {
     "1": {
       "note": "Server binding verifies the selected build and fixture scope.",
       "targets": [
         {
           "anchor": {
-            "blob": "8524e64d8b95da92d6b131af521a82b0dc8bac7d",
+            "blob": "4514d4be85737abb891bbfba1b98ec64179af51a",
             "content": "sha256:6c784ef8e008ac37e964624062c809d9e3ca4bbf95da186cbbc7b02e0ea270eb",
             "locator": {
               "kind": "symbol",
@@ -23,12 +150,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8524e64d8b95da92d6b131af521a82b0dc8bac7d",
+            "blob": "4514d4be85737abb891bbfba1b98ec64179af51a",
             "content": "sha256:8e722939d3a3f0c5b43facb040ac8ed128527fd1a0c683b57c5ce639022a4292",
             "locator": {
-              "end": 328,
+              "end": 393,
               "kind": "line_range",
-              "start": 318
+              "start": 383
             }
           },
           "kind": "test"
@@ -36,15 +163,42 @@
       ]
     },
     "3": {
-      "note": "One session runs the complete fixed selection.",
+      "note": "One bounded session runs the complete fixed selection.",
       "targets": [
         {
           "anchor": {
-            "blob": "8524e64d8b95da92d6b131af521a82b0dc8bac7d",
-            "content": "sha256:0db0090abe8ad1939fb3ec6d81139f02acdf6ae51cd0ab5e1810a44c02d36aed",
+            "blob": "4514d4be85737abb891bbfba1b98ec64179af51a",
+            "content": "sha256:7018665b9f5ae21f0ce26f95f6dd425219c67a6fedcabd8e187dbb77330cf8e8",
             "locator": {
               "kind": "symbol",
               "name": "run_selection"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "The server child ends with a test process killed from outside, and a surviving server is killed when the session ends.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "4514d4be85737abb891bbfba1b98ec64179af51a",
+            "content": "sha256:dee131553a32489ddc76f704abec1a620df176fc5f24eed00c71cb669cefaf3c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_CHILD"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "4514d4be85737abb891bbfba1b98ec64179af51a",
+            "content": "sha256:9d22d62e37c4ab1459fe2cf6371f7fe403bd275a6b5bc22b883a8aa5f8dd8d29",
+            "locator": {
+              "kind": "symbol",
+              "name": "_end_server"
             }
           },
           "kind": "test"

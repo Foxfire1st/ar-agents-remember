@@ -1,13 +1,26 @@
 {
   "confirmed": {
-    "codeTree": "a449006453aa3f03806efc553240200f6daa7482",
-    "commit": "757ddbffc0020237d662492f47e4986585e8667f",
+    "codeTree": "0d19dcb23d68dc256b4498c7c10d3ff349e754db",
+    "commit": "80509423928c40f2605d5c142e397082d274201d",
     "role": "curator",
-    "statement": "Audited docs/dashboard.md at this leaf's candidate: it adds Bootstrap as the first, taskless launcher role and the one host-install step; the rest of the dashboard guide remains accurate.",
-    "task": "261130-FEA-L1",
+    "statement": "Verified docs/dashboard.md at the leaf 76 candidate: the dashboard guide still matches the waiting view, now including an agent wait with its awaited words and no check.",
+    "task": "261112-BUG-L76",
     "uncommitted": true
   },
   "deferrals": [
+    {
+      "condition": {
+        "file": "docs/dashboard.md",
+        "note": "Update docs/dashboard.md lines 256-262 to reflect BUG-R62@v1 onLoad-anchored readiness, 45 s non-reloading cold-load cap, and unconfirmed URL-landed waiting notice with Retry."
+      },
+      "createdAt": "2026-11-30T19:06:37.373015Z",
+      "createdByLeaf": "261112-BUG-L76",
+      "fileBlob": "161b10ecbc26412e3845fee795d2383e06ff5576",
+      "id": "DFR-98E0NJ",
+      "owner": "261112-BUG",
+      "passage": "docs/dashboard.md lines 256-262 (Chats frame timeout and first-visit 20 s recovery)",
+      "reason": "This leaf edited the watched document elsewhere (the declared-wait wording), not the deferred passage; the passage still stands and the deferral is re-deferred at the new blob."
+    },
     {
       "condition": {
         "file": "docs/dashboard.md"
@@ -19,6 +32,19 @@
       "owner": "261112-BUG",
       "passage": "docs/dashboard.md lines 256-262 (Chats frame timeout and first-visit 20 s recovery)",
       "reason": "This leaf changed the watched document only outside the deferred passage; re-defer it onto this leaf's candidate blob."
+    },
+    {
+      "condition": {
+        "file": "docs/dashboard.md",
+        "note": "Update docs/dashboard.md line 131 to note that the Agent selector omits role-start-refused providers such as native antigravity."
+      },
+      "createdAt": "2026-11-30T19:06:37.372810Z",
+      "createdByLeaf": "261112-BUG-L76",
+      "fileBlob": "161b10ecbc26412e3845fee795d2383e06ff5576",
+      "id": "DFR-KCYY13",
+      "owner": "261112-BUG",
+      "passage": "docs/dashboard.md line 131 ('then every harness that the host knows')",
+      "reason": "This leaf edited the watched document elsewhere (the declared-wait wording), not the deferred passage; the passage still stands and the deferral is re-deferred at the new blob."
     },
     {
       "condition": {
@@ -52,7 +78,7 @@
       "path": "dashboard/src/cockpit/Cockpit.tsx"
     },
     {
-      "blob": "8752415c2d5366c8a14cf97e5cffd51e86e1c2a8",
+      "blob": "cd4c4a00df96929ccc38d0999d3611018afc6272",
       "kind": "file",
       "path": "dashboard/src/cockpit/role-launcher/RoleLauncher.tsx"
     },
@@ -62,7 +88,7 @@
       "path": "dashboard/src/cockpit/role-launcher/roleLauncherReadiness.ts"
     },
     {
-      "blob": "83e0da55c1ce6e8f310e0ed8072b8647161207cc",
+      "blob": "532cb568b8b42c4f4519a1d95ae9949991b4d47a",
       "kind": "file",
       "path": "dashboard/src/cockpit/roleLaunchModel.ts"
     },
@@ -112,12 +138,12 @@
       "path": "dashboard/src/tray/TrayPanel.tsx"
     },
     {
-      "blob": "e2db8b0a0ff10909e397778d10d756bf5eb9eb64",
+      "blob": "20b3cfddf57d84f521ce170d38bc5dc707e3c628",
       "kind": "file",
       "path": "mcp/src/agents_remember/observer/reducer_impl/_attention_native.py"
     },
     {
-      "blob": "461651fb3faf19ad5d81f35ed38c99076bc36bba",
+      "blob": "404cb39598712d9d598318bb486bad17c7f604a4",
       "kind": "file",
       "path": "mcp/src/agents_remember/observer/task_entries.py"
     },
@@ -226,7 +252,7 @@
       "path": "mcp/src/agents_remember/observer/provider_limits.py"
     },
     {
-      "blob": "30796084c46058cf14e00e4aff7de46e6e646552",
+      "blob": "1ce2f918ced37f5668e38553db28fdaae97cbdf0",
       "kind": "file",
       "path": "mcp/src/agents_remember/observer/host_activity.py"
     },
@@ -417,8 +443,8 @@
     },
     {
       "anchor": {
-        "blob": "07d02575edccfd72cf447b3de11c54abfe891124",
-        "content": "sha256:56f807577861c19a4c4380c97b0f5240274d0004f99dc5846bc473758a14a333",
+        "blob": "31501ff29c4aa9f156fb2187c93ce7401f4fdb2a",
+        "content": "sha256:28a79445bbadd86b10e647ab1db675251565bd9eee9c7030bbb56abce391e018",
         "locator": {
           "end": 235,
           "kind": "line_range",
@@ -430,7 +456,7 @@
     },
     {
       "anchor": {
-        "blob": "461651fb3faf19ad5d81f35ed38c99076bc36bba",
+        "blob": "404cb39598712d9d598318bb486bad17c7f604a4",
         "content": "sha256:349958ad29d9023a1585a1dbcd5ac4459a1ecf200fe0d5b38c420a1e747acbe6",
         "locator": {
           "kind": "symbol",
@@ -442,8 +468,8 @@
     },
     {
       "anchor": {
-        "blob": "461651fb3faf19ad5d81f35ed38c99076bc36bba",
-        "content": "sha256:63270e270b3de548860b6b02e119669e6165e8de93c867266711ef4af68398df",
+        "blob": "404cb39598712d9d598318bb486bad17c7f604a4",
+        "content": "sha256:8d9a716860a522503c521d8222203d3af23c2c947d0f0579d13cf1967fae996b",
         "locator": {
           "kind": "symbol",
           "name": "agent_waits"
@@ -454,7 +480,7 @@
     },
     {
       "anchor": {
-        "blob": "30796084c46058cf14e00e4aff7de46e6e646552",
+        "blob": "1ce2f918ced37f5668e38553db28fdaae97cbdf0",
         "content": "sha256:9ba870ad9c81b7dbfe0410715ff825dce3d8c3c90ce9ab16d6ab0b139ed77b27",
         "locator": {
           "kind": "symbol",
@@ -464,19 +490,5 @@
       },
       "kind": "anchor"
     }
-  ],
-  "writer": {
-    "at": "2026-11-30T22:26:17+01:00",
-    "by": "agent",
-    "effort": "unknown",
-    "harness": "hermes",
-    "leaf": "261130-FEA-L1",
-    "model": "opencode-go:deepseek-v4.1-flash",
-    "role": "curator",
-    "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
-    "task": "261130-FEA",
-    "unknown": {
-      "effort": "the launch receipt does not hold the effort"
-    }
-  }
+  ]
 }

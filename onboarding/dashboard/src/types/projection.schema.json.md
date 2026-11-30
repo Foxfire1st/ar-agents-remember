@@ -48,8 +48,9 @@ operation for the dashboard to wait on. The JSON Schema remains generated from t
   `digest` and constrains `schema` to `task-intent/v1`.
 - `TaskEntry.activity` has the closed values `works`, `waiting`, `paused` and `unknown`, `TaskCounts`
   has an integer `waiting` (default 0), and `TaskEntry` has an optional `waitingSeats` array of closed
-  `WaitingSeat` objects: `agentId`, `waitsFor` (`subagent` and/or `background`) and `since` are
-  required; `role`, `checkDueAt` and `detail` may be absent/null. This exposes what the producer
+  `WaitingSeat` objects: `agentId`, `waitsFor` (`subagent`, `background` and/or `agent`) and `since` are
+  required; `role`, `checkDueAt` and `detail` may be absent/null, and `awaits` may hold `AwaitedAgent`
+  entries (`agent`, `detail`). This exposes what the producer
   serves for a waiting task, not browser authority over it.
 
 ### Conventions

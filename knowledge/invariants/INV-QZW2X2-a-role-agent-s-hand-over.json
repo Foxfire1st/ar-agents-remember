@@ -11,7 +11,8 @@
     "A message another agent sent begins with a `From` line; the agent's reply in that turn reaches the sender only when the sender waits on its own call.",
     "Otherwise a hand-over, a Manager's blocked-outside-authority notice, and any non-Manager role's statement of what is awaited and from whom are sent with `role_message` on `agents-remember-task` to the waiting agent; a final chat line may repeat that statement and is not its transport.",
     "While a Manager's child works, or after the Manager sends a developer question and has no independent work left, the Manager records the seat/wait and awaited stage in its end line and status file (declaring a valid named wait for continuation checks) and sends no wait message.",
-    "An agent without a parent asks the developer, and reports to the developer, in its own chat."
+    "An agent without a parent asks the developer, and reports to the developer, in its own chat.",
+    "The Manager's local named wait uses the same end-line form, and the awaited agent's own message ends the wait on it."
   ],
   "exclusions": [
     "The harness permission prompt is answered in the agent's own chat; that answer is not a return.",
@@ -30,20 +31,27 @@
     "leaf": "260928-MIK-L172",
     "task": "260928-MIK"
   },
-  "revision": 3,
+  "revision": 4,
   "schema": "ar-invariant/v1",
-  "statement": "A role agent's hand-over, blocked-outside-authority notice, and non-Manager statement of what it awaits reach the waiting agent with role_message; its own chat text is an answer only for a sender that waits on its own call, except that a Manager awaiting a working child or an already-sent developer question with no independent work left records that wait locally in its end line and status file (declaring a valid named wait) and sends no message for that wait.",
+  "statement": "A role agent's hand-over, blocked-outside-authority notice, and non-Manager statement of what it awaits reach the waiting agent with role_message; its own chat text is an answer only for a sender that waits on its own call, except that a Manager awaiting a working child or an already-sent developer question with no independent work left records that wait locally in its end line and status file (declaring a valid named wait) and sends no message for that wait. The Manager's local line is `WAITING FOR <child|developer>:`. A message from the awaited agent ends the open wait on that agent, so a later declaration that names it is a new wait whose earlier request no longer counts and the parent gets the line once for the new wait unless the agent is the seat's own child or the name is developer; a message from another agent resets the answered-check run, and an undeclared end then ends the wait.",
   "supersedes": [],
   "title": "Role-message hand-over transport and Manager local named-wait carve-out",
   "writer": {
-    "at": "2026-11-26T02:58:55+01:00",
+    "at": "2026-11-30T22:44:21+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L41",
-    "model": "gemini-4-neon-high",
-    "role": "curator",
-    "seat": "ad022c47-4c94-5461-83e2-8347b5f62f65",
-    "task": "261112-BUG"
+    "effort": "unknown",
+    "harness": "unknown",
+    "leaf": "261112-BUG-L76",
+    "model": "unknown",
+    "role": "unknown",
+    "seat": "unknown",
+    "task": "261112-BUG",
+    "unknown": {
+      "effort": "no launch receipt of the caller was found",
+      "harness": "no launch receipt of the caller was found",
+      "model": "no launch receipt of the caller was found",
+      "role": "this tool server was not launched for an agent",
+      "seat": "this tool server was not launched for an agent"
+    }
   }
 }

@@ -106,7 +106,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "53107b7072793673424eb49aed1bdb47996bc845",
+            "blob": "70c4ec5dff6a0da6b4550d848c1983dd7fdadda0",
             "content": "sha256:cc552e64d9835d5841f2d0a4c809bb4ae532b93f7c7b46d16da823968bb51597",
             "locator": {
               "end": 634,
@@ -119,7 +119,7 @@
         },
         {
           "anchor": {
-            "blob": "53107b7072793673424eb49aed1bdb47996bc845",
+            "blob": "70c4ec5dff6a0da6b4550d848c1983dd7fdadda0",
             "content": "sha256:cc552e64d9835d5841f2d0a4c809bb4ae532b93f7c7b46d16da823968bb51597",
             "locator": {
               "end": 634,

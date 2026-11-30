@@ -4,7 +4,7 @@
       "spans_locations",
       "guarded_by_test"
     ],
-    "justification": "The obligation is split between the pure decision that recognises a call, tests the hand-off, scopes the turn's rows and chooses between the seat's message and the parent's marked line, and the host handler that reads the host's agent state and writes the plugin's own log; the host-free suite proves the recognised row shapes, the silence and send gates, the count and its reset, and the log rows."
+    "justification": "The turn-end decision, its gates, the seat message, the count mark, the wake delivery and its own-turn check are separate functions in one file, and the live-order case proves the counted wake."
   },
   "applicability": "Every `agent.turn_ended` event the AR Paseo plugin handles for a role agent the product's agent list holds, and every role launch whose agent the plugin's own provider verdict puts on an ACP connection.",
   "conditions": [
@@ -13,8 +13,8 @@
     "The recipient is read from Codex's `input` or from a Hermes answer that names it; a row that shows no recipient is a hand-off where it is one but never a return to the parent.",
     "A turn hands off on a `role_message` whose finished answer is not `refused`, `ok: false` or `recipient-busy`, or on a `task_doc` write that is not `ok: false`; a leaf seat starts no role, so `role_start` is not its hand-off.",
     "The turn's rows are those after the seat's previous end as this build saw it — its remembered row count and last row identity — falling back to the last `user_message` on the first end seen or when a replaced timeline no longer holds that row.",
-    "An end is silent only when the turn completed, holds no hand-off, does not end with an `IDENTITY MISMATCH:` line, declares no helper or background wait, and the seat is open and unarchived, owes no permission and has no child agent in a turn, and the end is not a reply to a waiting sender in a turn; a child is an agent whose `paseo.parent-agent-id` label names the seat, and only an exhausted host listing supplies these facts.",
-    "Every silent end waits 60 seconds before it acts, the counted parent line included; a turn of the seat that starts inside the wait cancels the send and the end is not counted, and at the end of the wait a seat that is closed, in a turn, archived or owing a permission is left alone, with the skip written and the end not counted.",
+    "An end is silent only when the turn completed, holds no hand-off, does not end with an `IDENTITY MISMATCH:` line, declares no helper, background or agent wait, and the seat is open and unarchived, owes no permission and has no child agent in a turn, and the end is not a reply to a waiting sender in a turn; a child is an agent whose `paseo.parent-agent-id` label names the seat, and only an exhausted host listing supplies these facts.",
+    "Every silent end waits 60 seconds before it acts, the counted parent line included; a turn of the seat that starts inside the wait cancels the send and the end is not counted, except when the wake's own send started it before the send resolved (condition 29), and at the end of the wait a seat that is closed, in a turn, archived or owing a permission is left alone, with the skip written and the end not counted.",
     "The first two silent ends in a row send the seat a message with the plugin's own fixed first line, naming its role and task, quoting the ended turn's last line, saying the turn ended with no hand-off, and asking it to go on with its stage or to send what blocks it to its parent; a turn whose rows hold a `delegate_task` call adds that a helper's result does not come back as a message, and the closing instruction names the declaration: on an ACP seat one sentence that names it among the ways to end a turn and asks for a progress report naming each helper, what it does, its status and what came back, on any other seat the helper-declaration sentence, and on every seat the sentence that names the background declaration.",
     "From the third silent end in a row the seat receives nothing and its parent receives the line marked with the count; the count is per seat agent id and returns to zero on a hand-off or on a turn begun by a message the plugin did not send.",
     "Only Worker, Reviewer, Curator and Consolidator seats are sent back; the Manager, the Orchestrator, the Architect and every other role keep MIK-R172's line.",
@@ -32,17 +32,22 @@
     "The provider verdict is the plugin's own `acp-providers.json`: the Paseo version, the files read, each provider's class, ACP verdict and reason, and the drop-outs kept across restarts, written by staging and rename; a provider that reported a helper call is not ACP for that process or a later one, an unreadable or foreign document leaves every provider out of ACP rather than guessed, and one row per provider per process names an unread verdict.",
     "The launch appends the declaration instruction to a seat the verdict puts on ACP before the hand-over artifact is published, so the stored first message and a retry's byte check range over one text, and the receipt records the verdict it acted on with the reason it added or skipped the sentence.",
     "An inactive seat cannot arm a new check. The ordinary close hook ends the wait with its close reason. Where a capped pending wait sheds its own check, the skip row is the only row that undelivered check produces. Ordinary wakes keep their ordinary send-skipped row.",
-    "A close stops the seat's own waits, self-wake and limit resume. It preserves lines held to or about the seat. An active turn-end continuation may finish its parent notification after the close."
+    "A close stops the seat's own waits, self-wake and limit resume. It preserves lines held to or about the seat. An active turn-end continuation may finish its parent notification after the close.",
+    "A line of the last assistant message starting `WAITING FOR <agent>:` (a role, an agent id or `developer`; SUBAGENTS and BACKGROUND excluded) declares a wait on that agent: the plugin arms no check, sends the seat nothing and adds no silent-end count; the wait stays open through turns and ends at the next undeclared end, the awaited agent's own message, a close or an archive.",
+    "At most once per open wait, the parent gets one line when the seat has sent the named agent nothing: no line when the named agent is the seat's own child by its `paseo.parent-agent-id` label, when the seat delivered a `role_message` or a non-refused `role_start` to it in any turn of the same open wait, or when the name is `developer`; a name that resolves to no agent still gives the line, saying so.",
+    "`manager` resolves to the seat's recorded parent, or the current Manager of its master when that parent is archived or missing; any other role resolves to that role's agents on the seat's task and the seat's own children of that role; an agent id is taken as given. A combined helper or background wait keeps its own checks, capped, while the agent wait stays open.",
+    "A silent-end wake whose own send starts the seat's turn before the send resolves is counted and writes its seat-message row when the only boundary is that still-running start (same epoch, turn and work each one up, seat in turn, not archived); a close, an archive, a shutdown or a second start restores no count and writes no row, and a turn opened by anything else still resets the run at its end."
   ],
   "exclusions": [
     "The host and its SDK, Hermes and its ACP adapter, `delegate_task` and `/goal` are outside this obligation.",
     "The product's held-message store, `host-activity.json`'s schema and every Python part of the product are not read for this rule, save the launch that appends the instruction and the reader of the plugin's verdict file.",
     "The role and operation texts of the lifecycle skill carry no part of it; the message carries its own sentences.",
-    "No live-host delivery, plugin load or semantic acceptance is claimed; the suite is a host-free composition, and the log is the plugin's own record of decisions, not a census of host deliveries.",
+    "No live-host delivery beyond the send ordering the live-order test models, no plugin load and no semantic acceptance is claimed; the suite remains a host-free composition, and the log is the plugin's own record of decisions, not a census of host deliveries.",
     "The held-message sweep's own delivery is INV-4DQMNE's clause, not this one; this record owns which end is acted on and which line is sent.",
     "The presenter's send holds no role seat and is out of scope.",
     "The host's provider registry, its agent clients and the ACP protocol are read as data; no behaviour of them is claimed, and a published verdict is that plugin's own decision, not a proof about another machine.",
-    "A turn ending with an `IDENTITY MISMATCH:` line is not a silent end; it skips the 60-second wait and seat wakes and delivers the mismatch line straight to the parent under BUG-R51@v1 §4."
+    "A turn ending with an `IDENTITY MISMATCH:` line is not a silent end; it skips the 60-second wait and seat wakes and delivers the mismatch line straight to the parent under BUG-R51@v1 §4.",
+    "A close, an archive, a shutdown or a second start during the wake's send, which the live-order test separates from the seat's own still-running turn start: none of these writes a seat-message row or restores the count."
   ],
   "id": "INV-1ZKP4R",
   "origin": {
@@ -56,20 +61,27 @@
     "leaf": "260928-MIK-L117",
     "task": "260928-MIK"
   },
-  "revision": 10,
+  "revision": 11,
   "schema": "ar-invariant/v1",
-  "statement": "A silent role-agent turn end — a completed turn that hands off to no one, does not end with an `IDENTITY MISMATCH:` line, declares no helper or background wait, that nothing holds and that is not a reply to a waiting sender — wakes the agent that waits, its recorded parent or the current Manager of its master when that parent is archived or missing, with one line naming the role, agent, task, the ended turn's own last line of text and the newest report, except that a Worker, Reviewer, Curator or Consolidator is sent back to its work at the first two silent ends in a row and only from the third gives its parent that line, marked with the count; a delivered return to the parent in that turn suppresses the line wherever the row shows the recipient, a turn with no text says so, and a recipient that is in a turn is told when that turn ends rather than steered into it, unless the product knows that provider keeps its turn under a steer. A seat whose publication shows a running subagent is not a silent end and is left alone at that end, and a provider limit delays the send-back: a seat the limit file names as limited gets neither the seat message nor the counted line until its reset. A limited parent's line is held and flushed once that parent is no longer limited. A provider-limited recipient’s held messages stay queued unless confirmed archive or absence resolves them undelivered. After reset, eligible provider-limited messages are delivered in order through the durable reset index and independent 16-worker reset scheduler (within about 30 seconds up to about 300 due recipients, and at about 11 recipients per second beyond), without waiting for the bounded rotating receipt cursor. A role seat on any provider may declare a helper or background-process wait. A declaration alone sends no parent line. A handoff in the same turn retains the ordinary recipient and suppression rules. A current declaration can arm one check after that path returns. A later undeclared end, close or archive ends the wait. The plug-in provider verdict still determines the ACP launch instruction and the wake message's closing sentence.",
+  "statement": "A silent role-agent turn end — a completed turn that hands off to no one, does not end with an `IDENTITY MISMATCH:` line, declares no helper, background or agent wait, that nothing holds and that is not a reply to a waiting sender — wakes the agent that waits, its recorded parent or the current Manager of its master when that parent is archived or missing, with one line naming the role, agent, task, the ended turn's own last line of text and the newest report, except that a Worker, Reviewer, Curator or Consolidator is sent back to its work at the first two silent ends in a row and only from the third gives its parent that line, marked with the count; a delivered return to the parent in that turn suppresses the line wherever the row shows the recipient, a turn with no text says so, and a recipient that is in a turn is told when that turn ends rather than steered into it, unless the product knows that provider keeps its turn under a steer. A seat whose publication shows a running subagent is not a silent end and is left alone at that end, and a provider limit delays the send-back: a seat the limit file names as limited gets neither the seat message nor the counted line until its reset. A limited parent's line is held and flushed once that parent is no longer limited. A provider-limited recipient’s held messages stay queued unless confirmed archive or absence resolves them undelivered. After reset, eligible provider-limited messages are delivered in order through the durable reset index and independent 16-worker reset scheduler (within about 30 seconds up to about 300 due recipients, and at about 11 recipients per second beyond), without waiting for the bounded rotating receipt cursor. A role seat on any provider may declare a helper or background-process wait. A declaration alone adds no silent-end count and sends no ordinary parent line; a capped end and an unrequested agent wait each give their own line. A handoff in the same turn retains the ordinary recipient and suppression rules. A current declaration can arm one check after that path returns. A later undeclared end, close or archive ends the wait. A seat may also declare a wait on another agent, and that wait is not a silent end: it arms no check, adds no silent-end count and the seat wakes on the next message it receives. At most once per open wait, the parent gets one line when the seat has sent the named agent nothing: no line goes out when the named agent is the seat's own child by its `paseo.parent-agent-id` label, when the seat delivered a `role_message` or a non-refused `role_start` to it in any turn of the same open wait, or when the name is `developer`; a name that resolves to no agent gives the line, which says so. `manager` resolves to the seat's recorded parent, or the current Manager of its master when that parent is archived or missing; any other role resolves to that role's agents on the seat's task and the seat's own children of that role; an agent id is taken as given. A silent-end wake whose own send starts the seat's turn before that send resolves is still counted and writes its seat-message row when the only boundary is that one still-running start — the same epoch, the seat's turn and work each one up, the seat in turn and not archived — while a close, an archive, a shutdown or a second start restores no count and writes no row, and a turn opened by anything else still resets the run at its end. The plug-in provider verdict still determines the ACP launch instruction and the wake message's closing sentence.",
   "supersedes": [],
   "title": "Silent role-agent turn-end notification and wake policy",
   "writer": {
-    "at": "2026-11-27T21:15:46+01:00",
+    "at": "2026-11-30T22:44:21+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L32",
-    "model": "gemini-4-neon-high",
-    "role": "curator",
-    "seat": "45cd6d09-fb48-4137-aa04-22efa0c6f083",
-    "task": "261112-BUG"
+    "effort": "unknown",
+    "harness": "unknown",
+    "leaf": "261112-BUG-L76",
+    "model": "unknown",
+    "role": "unknown",
+    "seat": "unknown",
+    "task": "261112-BUG",
+    "unknown": {
+      "effort": "no launch receipt of the caller was found",
+      "harness": "no launch receipt of the caller was found",
+      "model": "no launch receipt of the caller was found",
+      "role": "this tool server was not launched for an agent",
+      "seat": "this tool server was not launched for an agent"
+    }
   }
 }

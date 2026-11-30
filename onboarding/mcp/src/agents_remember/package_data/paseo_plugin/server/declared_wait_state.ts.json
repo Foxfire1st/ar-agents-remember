@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "8ea3ddc298ef935cbc6a9ab828ccb4c5246056e1",
+        "blob": "4eb23d93b0afaf4bcab8e6197e5742942a2581a1",
         "content": "sha256:4b1e2b34d0cdda8ac37743f1c9d03400c343676bd2673cb47a3cc62850aaee2b",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "8ea3ddc298ef935cbc6a9ab828ccb4c5246056e1",
-        "content": "sha256:abdd4a6e1f8f49c4f80b5676d6d8a9b72c23de90c0932eea142b1471a8e4e4aa",
+        "blob": "4eb23d93b0afaf4bcab8e6197e5742942a2581a1",
+        "content": "sha256:3bf4650e01f2075f31c5ca7d85dd25b72ec41d567e6fbd1ce94251a0dcf85cec",
         "locator": {
           "kind": "symbol",
           "name": "rememberDeclaration"
@@ -39,7 +39,61 @@
     },
     {
       "anchor": {
-        "blob": "8ea3ddc298ef935cbc6a9ab828ccb4c5246056e1",
+        "blob": "4eb23d93b0afaf4bcab8e6197e5742942a2581a1",
+        "content": "sha256:aabbac360658db04c4484cb8db015e22577dc430f826416a538190e8beb8f4b6",
+        "locator": {
+          "kind": "symbol",
+          "name": "holdsCheckedWait"
+        }
+      },
+      "id": "RLZ-EH7Q1H",
+      "invariant": "INV-TJBYKK",
+      "origin": {
+        "handoffEntry": "BUG-R76@v1 §3 agent wait",
+        "leaf": "261112-BUG-L76"
+      },
+      "rationale": "Separates the checked waits from the agent wait, so no check is armed for an agent wait alone.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "4eb23d93b0afaf4bcab8e6197e5742942a2581a1",
+        "content": "sha256:8ee128dc6e1fa11f82b2fbc4bc0424a980efe67bb845f606ca077bd7597e92e7",
+        "locator": {
+          "kind": "symbol",
+          "name": "openDeclaredWait"
+        }
+      },
+      "id": "RLZ-H73933",
+      "invariant": "INV-3WWG5K",
+      "origin": {
+        "handoffEntry": "BUG-R76@v1 §4 surfaces",
+        "leaf": "261112-BUG-L76"
+      },
+      "rationale": "Publishes awaits beside the wait, with no checkDueAt when no check is armed.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "4eb23d93b0afaf4bcab8e6197e5742942a2581a1",
+        "content": "sha256:d5471c0e0894f7c0312a99bb53a691e125a11e94e988896413a52e4eacc55b37",
+        "locator": {
+          "kind": "symbol",
+          "name": "judgeDeclaredEnd"
+        }
+      },
+      "id": "RLZ-QKM84W",
+      "invariant": "INV-TJBYKK",
+      "origin": {
+        "handoffEntry": "BUG-R76@v1 §3 agent wait",
+        "leaf": "261112-BUG-L76"
+      },
+      "rationale": "Opens or renews the wait with the agent list and writes the agent-wait-declared row.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "4eb23d93b0afaf4bcab8e6197e5742942a2581a1",
         "content": "sha256:f7c2f6f4b3b15934404735c9190c87235e39fc6a2b94169193dc2f83bd13b547",
         "locator": {
           "kind": "symbol",
@@ -62,7 +116,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8ea3ddc298ef935cbc6a9ab828ccb4c5246056e1",
+            "blob": "4eb23d93b0afaf4bcab8e6197e5742942a2581a1",
             "content": "sha256:63b37f5664fa76b1741798f161603d7cdcd36bb96245e936593ac584f81a9265",
             "locator": {
               "kind": "symbol",
@@ -78,8 +132,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8ea3ddc298ef935cbc6a9ab828ccb4c5246056e1",
-            "content": "sha256:c0249847f987fd450411279126c362b2afc26d1d489aab231445ce60db674e4a",
+            "blob": "4eb23d93b0afaf4bcab8e6197e5742942a2581a1",
+            "content": "sha256:8ee128dc6e1fa11f82b2fbc4bc0424a980efe67bb845f606ca077bd7597e92e7",
             "locator": {
               "kind": "symbol",
               "name": "openDeclaredWait"
@@ -94,7 +148,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8ea3ddc298ef935cbc6a9ab828ccb4c5246056e1",
+            "blob": "4eb23d93b0afaf4bcab8e6197e5742942a2581a1",
             "content": "sha256:d5c9ee713ca05f389c982145a2a1fa41a49489ff30e66f928413c84b4cd4f1c9",
             "locator": {
               "kind": "symbol",
@@ -110,7 +164,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8ea3ddc298ef935cbc6a9ab828ccb4c5246056e1",
+            "blob": "4eb23d93b0afaf4bcab8e6197e5742942a2581a1",
             "content": "sha256:4b1e2b34d0cdda8ac37743f1c9d03400c343676bd2673cb47a3cc62850aaee2b",
             "locator": {
               "kind": "symbol",
@@ -126,7 +180,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8ea3ddc298ef935cbc6a9ab828ccb4c5246056e1",
+            "blob": "4eb23d93b0afaf4bcab8e6197e5742942a2581a1",
             "content": "sha256:f7c2f6f4b3b15934404735c9190c87235e39fc6a2b94169193dc2f83bd13b547",
             "locator": {
               "kind": "symbol",
@@ -142,8 +196,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8ea3ddc298ef935cbc6a9ab828ccb4c5246056e1",
-            "content": "sha256:77b0b08f56207ce4faf9017b0227060d7ab8150de7b8a9aa0215eb5da2fa88d2",
+            "blob": "4eb23d93b0afaf4bcab8e6197e5742942a2581a1",
+            "content": "sha256:d5471c0e0894f7c0312a99bb53a691e125a11e94e988896413a52e4eacc55b37",
             "locator": {
               "kind": "symbol",
               "name": "judgeDeclaredEnd"
@@ -158,8 +212,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8ea3ddc298ef935cbc6a9ab828ccb4c5246056e1",
-            "content": "sha256:abdd4a6e1f8f49c4f80b5676d6d8a9b72c23de90c0932eea142b1471a8e4e4aa",
+            "blob": "4eb23d93b0afaf4bcab8e6197e5742942a2581a1",
+            "content": "sha256:3bf4650e01f2075f31c5ca7d85dd25b72ec41d567e6fbd1ce94251a0dcf85cec",
             "locator": {
               "kind": "symbol",
               "name": "rememberDeclaration"

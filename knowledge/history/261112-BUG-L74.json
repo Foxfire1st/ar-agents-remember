@@ -1,0 +1,290 @@
+{
+  "closed": true,
+  "leaf": "261112-BUG-L74",
+  "rows": [
+    {
+      "disposition": "updated",
+      "id": "ROW-16RFDN",
+      "items": [
+        "sha256:2cf79c108ab394380773c62d4e86f68d1a8434bf7e0a5f640e5c48abf7f8e609",
+        "sha256:2e3a3c856c90b763b2fe4082a1207732ff92813112baf616abb4b7f01c918e7e",
+        "sha256:3903c0eb1f0d500697bb82da3b920274abd6cf3caf4cf82ac43c9526269409f2",
+        "sha256:3c5a7c1dce5f866e53e4d117b67787014ca735719af1896304c647b050f724ba",
+        "sha256:3f4911ae04a2e48472ed311463aa2918f15dea955e3791e152e18563f83cd38f",
+        "sha256:42d224601a30e221f0c6810129c816a7b0014eb7a0e8e94b853818e6ecc84b7d",
+        "sha256:4d4acc1b2f767c0c562ab7ffa62fdc2f6faf4f66f715c7a22d26535638406fe7",
+        "sha256:53b12edc0b91fead84e52f3b2326ed66c6a5ca73b3bab89b96473638a9ac5e07",
+        "sha256:58f523c39210ae66eb7182908a1bcb63dad5d7619b4703aaefaf6a6bf7e64887",
+        "sha256:67ae0c19eb8db9a93c9bd8730ed9460bb3b144d539fa87f8512f18047cd165b6",
+        "sha256:87d472709128801a6fbe89df25115999b5365d3bd7eb5bb48eea70835c640431",
+        "sha256:a36fb4c9356d28f4205728d22a1ce5462ae07a5ef96338a7334eae5a94f7d4fc",
+        "sha256:bbc322559f2216d148cc23e0b555cac49d93f26ee296974307706253ff1f7438",
+        "sha256:be87ef14a226918f45de75a09d7ccaba1455b7d3f3a4a0cd54218de92760c204",
+        "sha256:e0fbe7d05388903f4371b5073478975069bd7697fd9c054de28141484ff70588",
+        "sha256:e813e1cb7d19b1fe42fbc8584221fb1db1a829b87ffcb21f895ca1b9ce2fee18",
+        "sha256:eeead367d90a0ff20f0b6b0cac73d011d8d8409a9e8c2aebe420ebb9c5d7056f",
+        "sha256:fb0aac062676c658897fa1c9466a7ade344505fc75274bf2788f8b977051935a"
+      ],
+      "reason": "Added the 1800-second session bound, the per-call and initialize bounds, the stage-named expiry, the parent-death signal and the surviving-server check to the card, and re-anchored all four references to the candidate.",
+      "sources": [
+        {
+          "blob": "4514d4be85737abb891bbfba1b98ec64179af51a",
+          "path": "mcp/tests/mcp_memory_bounded_stdio_support.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/mcp_memory_bounded_stdio_support.py"
+    },
+    {
+      "covers": [],
+      "disposition": "deleted",
+      "effect": "retire",
+      "id": "ROW-5CNVBX",
+      "items": [],
+      "reason": "Withdrawn as a dated incident account, not a standing invariant. The cause it recorded: the reported hang was run time under machine load, not a deadlock and not a commit — the same test commit took 230-238 s on 2026-11-27 and 533-552 s on 2026-11-30, base 757ddbffc took 478 and 720 s, and every report used a 300 s outside timeout while the server was in a tool call. The bound's measured basis remains in the code comment beside _SESSION_TIMEOUT.",
+      "revision": 1,
+      "subject": "INV-2FV2E3"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-BR73SJ",
+      "items": [],
+      "reason": "Described the stdio run loop's return after the in-flight call's handler completes and extended reference 14; the source file itself is unchanged and the observation now lives only in WKN-V52QRX and this card sentence.",
+      "sources": [
+        {
+          "blob": "ddf1bf7088639211a53bc33d73caa92d7c5d1964",
+          "path": "mcp/src/agents_remember/mcp/server.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/mcp/server.py"
+    },
+    {
+      "covers": [],
+      "disposition": "deleted",
+      "effect": "retire",
+      "id": "ROW-C3EW06",
+      "items": [],
+      "reason": "Withdrawn as a duplicate of the open weakness WKN-V52QRX. The observation — the server finishes its in-flight call after stdin EOF and can outlive a vanished client by 80 s — stays in the weakness and in the server card's run_server paragraph; a standing rule would instead protect the delay the weakness exists to repair.",
+      "revision": 1,
+      "subject": "INV-671BY2"
+    },
+    {
+      "considered": [
+        "FAM-3FTGSA",
+        "FAM-98S8TF",
+        "FAM-TG3WK0"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-EYZZS7",
+      "items": [
+        "sha256:7aba53ca63b5c1f03af768ff98ff35faa2136bd6d77aeebde2eb2b06ac23a60f"
+      ],
+      "reason": "Ending this test's own server child on every exit path is not the cross-process isolation promise of FAM-3FTGSA, the observation guards of FAM-98S8TF, or the reader and sweep waits of FAM-TG3WK0.",
+      "revision": 1,
+      "subject": "membership:INV-B2S3J6"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-HER3WS",
+      "items": [
+        "sha256:0bbbb8447ede147ea037265310908ac6106ca65dad8538cfcd25f20c8a83c62e"
+      ],
+      "reason": "Re-reviewed the MCP Tests overview: its sentence that the native stdio regression repeats its fixed selection three times in one bound process is still true, and the new bound, stage names and child end belong to the file card.",
+      "sources": [
+        {
+          "blob": "4514d4be85737abb891bbfba1b98ec64179af51a",
+          "path": "mcp/tests/mcp_memory_bounded_stdio_support.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-QX9P2J",
+      "items": [
+        "sha256:c02dcd0604ea3dad753de70a9e137ac044a85ac1605ffd78fe02957716487de6"
+      ],
+      "reason": "Reconfirmed the design note at the candidate: its budget, selection, worker and lane-marker sections still hold, and its sentence about the measured stdio child and server remains true; the two stdio support anchors now point at the candidate.",
+      "revision": 53,
+      "subject": "DPD-ZT8YY7"
+    },
+    {
+      "considered": [
+        "FAM-3FTGSA",
+        "FAM-98S8TF",
+        "FAM-TG3WK0"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-Y27C27",
+      "items": [
+        "sha256:73a621b860f344650e1aeb039e6377ae9aa1dd52069e039c22580f5ab363ef00"
+      ],
+      "reason": "The session and call bounds are a test-local failure budget, not the cross-process mutable-owner isolation of FAM-3FTGSA, the dashboard hang guards of FAM-98S8TF, or the reader and sweep limits of FAM-TG3WK0.",
+      "revision": 1,
+      "subject": "membership:INV-ES76S7"
+    },
+    {
+      "considered": [
+        "FAM-AHHW29",
+        "FAM-3FTGSA",
+        "FAM-98S8TF"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-YQX2Z0",
+      "items": [
+        "sha256:79108232e2ac6d4d122edfcc9ad34d2812c8db7f4c78fa373c90698f50aa112e"
+      ],
+      "reason": "The product server's in-flight-call exit delay is a process-lifetime behavior, not the request-owned observation lifetime of FAM-AHHW29, the cross-process isolation of FAM-3FTGSA, or the observation guards of FAM-98S8TF.",
+      "revision": 1,
+      "subject": "membership:INV-671BY2"
+    },
+    {
+      "considered": [
+        "FAM-98S8TF",
+        "FAM-TG3WK0",
+        "FAM-3FTGSA"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-Z2BNZX",
+      "items": [
+        "sha256:4a0bfbb1044001ff07b311f1dc8ad5b5ff54c4279e1ccf9f9a94e4c496cf1d5c"
+      ],
+      "reason": "Reading this test's duration as machine load rather than a commit regression is a measured interpretation for one regression, not the observation-guard scans of FAM-98S8TF, the reader and sweep limits of FAM-TG3WK0, or the isolation promise of FAM-3FTGSA.",
+      "revision": 1,
+      "subject": "membership:INV-2FV2E3"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:89c25b59fca63e4a440c1e706c8fa65688c9d676e7b08c432e12cb282e0bc2f6",
+      "record": "DPD-ZT8YY7",
+      "revision": 53,
+      "writer": {
+        "at": "2026-11-30T19:08:54+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "unknown",
+        "leaf": "261112-BUG-L74",
+        "model": "unknown",
+        "role": "unknown",
+        "seat": "unknown",
+        "task": "261112-BUG",
+        "unknown": {
+          "effort": "no launch receipt of the caller was found",
+          "harness": "no launch receipt of the caller was found",
+          "model": "no launch receipt of the caller was found",
+          "role": "this tool server was not launched for an agent",
+          "seat": "this tool server was not launched for an agent"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:3199cd082643ad0087c5c835211dbb0382370f9248d4491a796014c54dacfd8d",
+      "record": "INV-2FV2E3",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-30T19:49:16+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261112-BUG-L74",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "c3a09791-3f0b-404c-bb63-aefd10f66534",
+        "task": "261112-BUG",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:d77c3209b65ac407166bd16da2790fe7b258ff512670cea0f5765a81b655536e",
+      "record": "INV-671BY2",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-30T19:49:16+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261112-BUG-L74",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "c3a09791-3f0b-404c-bb63-aefd10f66534",
+        "task": "261112-BUG",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:fb13526a4126bd0798654f956a16f8a8a54d76f1499ae234484c6157be8a7b93",
+      "record": "INV-B2S3J6",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-30T19:08:54+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "unknown",
+        "leaf": "261112-BUG-L74",
+        "model": "unknown",
+        "role": "unknown",
+        "seat": "unknown",
+        "task": "261112-BUG",
+        "unknown": {
+          "effort": "no launch receipt of the caller was found",
+          "harness": "no launch receipt of the caller was found",
+          "model": "no launch receipt of the caller was found",
+          "role": "this tool server was not launched for an agent",
+          "seat": "this tool server was not launched for an agent"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:c3b77b87572e90f6e29c35f0d8feb380578b0f2ba2fdba2cc491a598db86ebad",
+      "record": "INV-ES76S7",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-30T19:08:54+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "unknown",
+        "leaf": "261112-BUG-L74",
+        "model": "unknown",
+        "role": "unknown",
+        "seat": "unknown",
+        "task": "261112-BUG",
+        "unknown": {
+          "effort": "no launch receipt of the caller was found",
+          "harness": "no launch receipt of the caller was found",
+          "model": "no launch receipt of the caller was found",
+          "role": "this tool server was not launched for an agent",
+          "seat": "this tool server was not launched for an agent"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:015b2aff5c9420137d101740694b8ef62cf9896f3de6c7809d532af03b97f41e",
+      "record": "WKN-V52QRX",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-30T19:08:54+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "unknown",
+        "leaf": "261112-BUG-L74",
+        "model": "unknown",
+        "role": "unknown",
+        "seat": "unknown",
+        "task": "261112-BUG",
+        "unknown": {
+          "effort": "no launch receipt of the caller was found",
+          "harness": "no launch receipt of the caller was found",
+          "model": "no launch receipt of the caller was found",
+          "role": "this tool server was not launched for an agent",
+          "seat": "this tool server was not launched for an agent"
+        }
+      }
+    }
+  ]
+}

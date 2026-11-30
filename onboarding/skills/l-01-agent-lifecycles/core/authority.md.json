@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "162fe48f2be43e618c726e59d68440efc176863d",
+        "blob": "f70363567f07a71c94b751d9c61b9064ae21ddf3",
         "content": "sha256:a801839c908a1556102e5b810654315d8fd55ec1bc2e0c7936d1c87416e36d9a",
         "locator": {
           "end": 17,
@@ -22,8 +22,8 @@
     },
     {
       "anchor": {
-        "blob": "162fe48f2be43e618c726e59d68440efc176863d",
-        "content": "sha256:6088c2245e81fa667dd09097d221cee72e1500ad23d1ee56e1276e7a83a8c9af",
+        "blob": "f70363567f07a71c94b751d9c61b9064ae21ddf3",
+        "content": "sha256:44719ab8474ff5f1b76932fc24379bfb687c7d28ea80ea262880d88c7f79bff9",
         "locator": {
           "kind": "file"
         }
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "162fe48f2be43e618c726e59d68440efc176863d",
+        "blob": "f70363567f07a71c94b751d9c61b9064ae21ddf3",
         "content": "sha256:ad9f119a7958565ab77be711cc7dfb008c591a88f70e894fe52c0f071430fc3b",
         "locator": {
           "end": 43,
@@ -58,7 +58,24 @@
     },
     {
       "anchor": {
-        "blob": "162fe48f2be43e618c726e59d68440efc176863d",
+        "blob": "f70363567f07a71c94b751d9c61b9064ae21ddf3",
+        "content": "sha256:44719ab8474ff5f1b76932fc24379bfb687c7d28ea80ea262880d88c7f79bff9",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-C9263Y",
+      "invariant": "INV-K48GZ2",
+      "origin": {
+        "handoffEntry": "BUG-R76@v1 §5 instructions",
+        "leaf": "261112-BUG-L76"
+      },
+      "rationale": "Holds AU10.1, AU14.3 and AU10.3, the canonical wait authority.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "f70363567f07a71c94b751d9c61b9064ae21ddf3",
         "content": "sha256:504a3d76f4d3082d9e46f23392ddd2feb9cfa1e10871342fd207c591d4839ac3",
         "locator": {
           "end": 124,
@@ -77,8 +94,8 @@
     },
     {
       "anchor": {
-        "blob": "162fe48f2be43e618c726e59d68440efc176863d",
-        "content": "sha256:6088c2245e81fa667dd09097d221cee72e1500ad23d1ee56e1276e7a83a8c9af",
+        "blob": "f70363567f07a71c94b751d9c61b9064ae21ddf3",
+        "content": "sha256:44719ab8474ff5f1b76932fc24379bfb687c7d28ea80ea262880d88c7f79bff9",
         "locator": {
           "kind": "file"
         }
@@ -94,8 +111,8 @@
     },
     {
       "anchor": {
-        "blob": "162fe48f2be43e618c726e59d68440efc176863d",
-        "content": "sha256:6088c2245e81fa667dd09097d221cee72e1500ad23d1ee56e1276e7a83a8c9af",
+        "blob": "f70363567f07a71c94b751d9c61b9064ae21ddf3",
+        "content": "sha256:44719ab8474ff5f1b76932fc24379bfb687c7d28ea80ea262880d88c7f79bff9",
         "locator": {
           "kind": "file"
         }
@@ -111,7 +128,24 @@
     },
     {
       "anchor": {
-        "blob": "162fe48f2be43e618c726e59d68440efc176863d",
+        "blob": "f70363567f07a71c94b751d9c61b9064ae21ddf3",
+        "content": "sha256:44719ab8474ff5f1b76932fc24379bfb687c7d28ea80ea262880d88c7f79bff9",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-FJNP52",
+      "invariant": "INV-K48GZ2",
+      "origin": {
+        "handoffEntry": "M1-F04 INV-K48GZ2 attribution",
+        "leaf": "261112-BUG-L76"
+      },
+      "rationale": "AU10.3 holds the role-or-agent-id reading, the absent timed check and the counted cap line.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "f70363567f07a71c94b751d9c61b9064ae21ddf3",
         "content": "sha256:2f401fff6d696e22477c74102a78bb81df6e2874c5bbc2137d70bdd5ccf6c47d",
         "locator": {
           "end": 120,
@@ -130,8 +164,8 @@
     },
     {
       "anchor": {
-        "blob": "162fe48f2be43e618c726e59d68440efc176863d",
-        "content": "sha256:0b5793a5eed7f39d50472afc02642112829537759300ebe9e0997e4415bf22ba",
+        "blob": "f70363567f07a71c94b751d9c61b9064ae21ddf3",
+        "content": "sha256:2f13de11dfa2e449b516431562c0a446b5b9871d0bebca79d6dec999cbf43b7b",
         "locator": {
           "end": 106,
           "kind": "line_range",
@@ -149,8 +183,8 @@
     },
     {
       "anchor": {
-        "blob": "162fe48f2be43e618c726e59d68440efc176863d",
-        "content": "sha256:89bf98de11bedf7490c369e42ccbbecbf302f5febdb65c82e8f30602d1d3e257",
+        "blob": "f70363567f07a71c94b751d9c61b9064ae21ddf3",
+        "content": "sha256:758b9b3f300926723dd6b413ac3128fb29dea484756b3a7cb7a859692f605982",
         "locator": {
           "end": 108,
           "kind": "line_range",
@@ -168,8 +202,8 @@
     },
     {
       "anchor": {
-        "blob": "162fe48f2be43e618c726e59d68440efc176863d",
-        "content": "sha256:6088c2245e81fa667dd09097d221cee72e1500ad23d1ee56e1276e7a83a8c9af",
+        "blob": "f70363567f07a71c94b751d9c61b9064ae21ddf3",
+        "content": "sha256:44719ab8474ff5f1b76932fc24379bfb687c7d28ea80ea262880d88c7f79bff9",
         "locator": {
           "kind": "file"
         }
@@ -185,8 +219,8 @@
     },
     {
       "anchor": {
-        "blob": "162fe48f2be43e618c726e59d68440efc176863d",
-        "content": "sha256:0b5793a5eed7f39d50472afc02642112829537759300ebe9e0997e4415bf22ba",
+        "blob": "f70363567f07a71c94b751d9c61b9064ae21ddf3",
+        "content": "sha256:2f13de11dfa2e449b516431562c0a446b5b9871d0bebca79d6dec999cbf43b7b",
         "locator": {
           "end": 106,
           "kind": "line_range",
@@ -224,7 +258,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "162fe48f2be43e618c726e59d68440efc176863d",
+            "blob": "f70363567f07a71c94b751d9c61b9064ae21ddf3",
             "content": "sha256:aeff19dcc7ebf01b30f7ea03bac1b0bc17c3b16c2a756ebc47553ba2920f059f",
             "locator": {
               "end": 140,
@@ -241,7 +275,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "162fe48f2be43e618c726e59d68440efc176863d",
+            "blob": "f70363567f07a71c94b751d9c61b9064ae21ddf3",
             "content": "sha256:e4d89780ab73efbe5409eca12711de948ef2495c51d5d6f01f78e88351c8d71e",
             "locator": {
               "end": 45,

@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "5bda2d7f40dcba7b16d3c89a272965b7e82dec75",
+        "blob": "794bfaec98b777df5517090ed703717682d02e20",
         "content": "sha256:46902c6a77c26ab7e215a1dfa22ea6f0dda46f3b130a16a75cc72ec7465898a9",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "5bda2d7f40dcba7b16d3c89a272965b7e82dec75",
+        "blob": "794bfaec98b777df5517090ed703717682d02e20",
         "content": "sha256:9f77aaed92cee2256fa2177958c1a138558b8b0a13b14c2b33ccab9a976c9233",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,24 @@
     },
     {
       "anchor": {
-        "blob": "5bda2d7f40dcba7b16d3c89a272965b7e82dec75",
+        "blob": "794bfaec98b777df5517090ed703717682d02e20",
+        "content": "sha256:4f3cfc0bc8a136591e42e7406644fadf09549b8e7ea852d440e79e3042322ab5",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_wait_on_another_agent_waits_with_no_check_and_names_the_agent"
+        }
+      },
+      "facet": "The task-entry producer reads an agent wait as waiting with no check.",
+      "id": "PRF-917CPK",
+      "invariant": "INV-VDWN33",
+      "origin": {
+        "handoffEntry": "curator-task-activity",
+        "leaf": "261112-BUG-L76"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "794bfaec98b777df5517090ed703717682d02e20",
         "content": "sha256:7790eb1bf3d61bb572693f096ca46d0a2f8e4bd39fc7f12fa200be0ea0c3294c",
         "locator": {
           "kind": "symbol",
@@ -54,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "5bda2d7f40dcba7b16d3c89a272965b7e82dec75",
+        "blob": "794bfaec98b777df5517090ed703717682d02e20",
         "content": "sha256:ea7ebcd825c3467b51e92cc36f14598960e6b026bb10e306ffc648233c47cec3",
         "locator": {
           "kind": "symbol",
@@ -71,7 +88,7 @@
     },
     {
       "anchor": {
-        "blob": "5bda2d7f40dcba7b16d3c89a272965b7e82dec75",
+        "blob": "794bfaec98b777df5517090ed703717682d02e20",
         "content": "sha256:7ecf6390cfea81857ec4dfe1408b0ef03d1efb6c5e07d2c709f7e0a8a4c7ff79",
         "locator": {
           "kind": "symbol",
@@ -88,7 +105,7 @@
     },
     {
       "anchor": {
-        "blob": "5bda2d7f40dcba7b16d3c89a272965b7e82dec75",
+        "blob": "794bfaec98b777df5517090ed703717682d02e20",
         "content": "sha256:f60076a4aea489e289115eaf00902add2ec0d7a26a1ccf91ebaeef3d6f1522dc",
         "locator": {
           "kind": "symbol",
@@ -105,7 +122,7 @@
     },
     {
       "anchor": {
-        "blob": "5bda2d7f40dcba7b16d3c89a272965b7e82dec75",
+        "blob": "794bfaec98b777df5517090ed703717682d02e20",
         "content": "sha256:f616649353165bd6f9eb30f39d61bfa825c2383ec2b65df9c07e01d507e488f7",
         "locator": {
           "kind": "symbol",
@@ -122,7 +139,7 @@
     },
     {
       "anchor": {
-        "blob": "5bda2d7f40dcba7b16d3c89a272965b7e82dec75",
+        "blob": "794bfaec98b777df5517090ed703717682d02e20",
         "content": "sha256:33a79e3a123d8bedddd5e4c5c1eb95028ff21b12dcd4a4dff8e6d4fcbb8b0189",
         "locator": {
           "kind": "symbol",
@@ -139,7 +156,7 @@
     },
     {
       "anchor": {
-        "blob": "5bda2d7f40dcba7b16d3c89a272965b7e82dec75",
+        "blob": "794bfaec98b777df5517090ed703717682d02e20",
         "content": "sha256:eaf2cb3600ab28ac0175f39f89d85f41316ac7854956690c54e19fc21ef560ae",
         "locator": {
           "kind": "symbol",
@@ -156,7 +173,24 @@
     },
     {
       "anchor": {
-        "blob": "5bda2d7f40dcba7b16d3c89a272965b7e82dec75",
+        "blob": "794bfaec98b777df5517090ed703717682d02e20",
+        "content": "sha256:4f3cfc0bc8a136591e42e7406644fadf09549b8e7ea852d440e79e3042322ab5",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_wait_on_another_agent_waits_with_no_check_and_names_the_agent"
+        }
+      },
+      "facet": "A task with an agent wait stays waiting with no check and names the awaited agent in its waiting seat.",
+      "id": "PRF-W5S0ZZ",
+      "invariant": "INV-3WWG5K",
+      "origin": {
+        "handoffEntry": "BUG-R76@v1 §4 surfaces",
+        "leaf": "261112-BUG-L76"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "794bfaec98b777df5517090ed703717682d02e20",
         "content": "sha256:e8446165df3ff8fd7a9ad9ad1d07047bb19b80c4e552c6583aa805d3c675ac54",
         "locator": {
           "kind": "symbol",
@@ -179,7 +213,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5bda2d7f40dcba7b16d3c89a272965b7e82dec75",
+            "blob": "794bfaec98b777df5517090ed703717682d02e20",
             "content": "sha256:46902c6a77c26ab7e215a1dfa22ea6f0dda46f3b130a16a75cc72ec7465898a9",
             "locator": {
               "end": 49,
@@ -196,7 +230,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5bda2d7f40dcba7b16d3c89a272965b7e82dec75",
+            "blob": "794bfaec98b777df5517090ed703717682d02e20",
             "content": "sha256:7ecf6390cfea81857ec4dfe1408b0ef03d1efb6c5e07d2c709f7e0a8a4c7ff79",
             "locator": {
               "end": 79,
@@ -213,8 +247,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5bda2d7f40dcba7b16d3c89a272965b7e82dec75",
-            "content": "sha256:f52bf6c7b0aef33a58c258be41a1c0e4da9c8e3a122c421faede367514c31206",
+            "blob": "794bfaec98b777df5517090ed703717682d02e20",
+            "content": "sha256:16a6be1eb520f101cfe277cd2a6b975d79645f8ccf40465158f278d7d230511c",
             "locator": {
               "kind": "file"
             }
@@ -228,8 +262,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5bda2d7f40dcba7b16d3c89a272965b7e82dec75",
-            "content": "sha256:f52bf6c7b0aef33a58c258be41a1c0e4da9c8e3a122c421faede367514c31206",
+            "blob": "794bfaec98b777df5517090ed703717682d02e20",
+            "content": "sha256:16a6be1eb520f101cfe277cd2a6b975d79645f8ccf40465158f278d7d230511c",
             "locator": {
               "kind": "file"
             }
@@ -243,8 +277,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5bda2d7f40dcba7b16d3c89a272965b7e82dec75",
-            "content": "sha256:f52bf6c7b0aef33a58c258be41a1c0e4da9c8e3a122c421faede367514c31206",
+            "blob": "794bfaec98b777df5517090ed703717682d02e20",
+            "content": "sha256:16a6be1eb520f101cfe277cd2a6b975d79645f8ccf40465158f278d7d230511c",
             "locator": {
               "kind": "file"
             }
@@ -258,8 +292,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5bda2d7f40dcba7b16d3c89a272965b7e82dec75",
-            "content": "sha256:f52bf6c7b0aef33a58c258be41a1c0e4da9c8e3a122c421faede367514c31206",
+            "blob": "794bfaec98b777df5517090ed703717682d02e20",
+            "content": "sha256:16a6be1eb520f101cfe277cd2a6b975d79645f8ccf40465158f278d7d230511c",
             "locator": {
               "kind": "file"
             }
@@ -273,7 +307,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5bda2d7f40dcba7b16d3c89a272965b7e82dec75",
+            "blob": "794bfaec98b777df5517090ed703717682d02e20",
             "content": "sha256:33a79e3a123d8bedddd5e4c5c1eb95028ff21b12dcd4a4dff8e6d4fcbb8b0189",
             "locator": {
               "kind": "symbol",
@@ -289,7 +323,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "461651fb3faf19ad5d81f35ed38c99076bc36bba",
+            "blob": "404cb39598712d9d598318bb486bad17c7f604a4",
             "content": "sha256:48de0c9a5927d664ad57b424366a96de5cbe63165fa355809fa071a02ce44225",
             "locator": {
               "kind": "symbol",
@@ -301,12 +335,12 @@
         },
         {
           "anchor": {
-            "blob": "461651fb3faf19ad5d81f35ed38c99076bc36bba",
+            "blob": "404cb39598712d9d598318bb486bad17c7f604a4",
             "content": "sha256:ee9a7b94ba0aa56862d632811a4d0b128aa495307d53aec69f208cb1afadc314",
             "locator": {
-              "end": 491,
+              "end": 506,
               "kind": "line_range",
-              "start": 415
+              "start": 430
             },
             "path": "mcp/src/agents_remember/observer/task_entries.py"
           },
@@ -319,12 +353,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5bda2d7f40dcba7b16d3c89a272965b7e82dec75",
+            "blob": "794bfaec98b777df5517090ed703717682d02e20",
             "content": "sha256:70f42e34ec2f0eff8a48aa21d5ab643ea1342e8c4a0ec5a0e107096a5e9fd112",
             "locator": {
-              "end": 576,
+              "end": 607,
               "kind": "line_range",
-              "start": 563
+              "start": 594
             }
           },
           "kind": "test"

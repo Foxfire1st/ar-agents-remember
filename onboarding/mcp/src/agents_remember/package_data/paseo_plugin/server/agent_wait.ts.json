@@ -1,0 +1,232 @@
+{
+  "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/agent_wait.ts",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "68edd2d8776b5da8f7d2e8d31e8624aa9b305145",
+        "content": "sha256:43f0e07b41a04c28a8bfbb5f18a1d7002a72f10391b96f140eb2138248a1811f",
+        "locator": {
+          "kind": "symbol",
+          "name": "readAgentWaitDeclarations"
+        }
+      },
+      "id": "RLZ-0ACS41",
+      "invariant": "INV-TJBYKK",
+      "origin": {
+        "handoffEntry": "BUG-R76@v1 §3 agent wait",
+        "leaf": "261112-BUG-L76"
+      },
+      "rationale": "Reads every agent-wait line behind the keyword markers, one per named agent, with its words.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "68edd2d8776b5da8f7d2e8d31e8624aa9b305145",
+        "content": "sha256:9a181aafedc8a9b6aca3cd834b8f27cc5571e0d77bf7d5554ac0b6a714b59949",
+        "locator": {
+          "kind": "symbol",
+          "name": "cappedMark"
+        }
+      },
+      "id": "RLZ-4SEKPG",
+      "invariant": "INV-CAAWDR",
+      "origin": {
+        "handoffEntry": "M1-F02/F04 INV-CAAWDR anchors and text",
+        "leaf": "261112-BUG-L76"
+      },
+      "rationale": "Words the parent line's count mark.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "68edd2d8776b5da8f7d2e8d31e8624aa9b305145",
+        "content": "sha256:9a181aafedc8a9b6aca3cd834b8f27cc5571e0d77bf7d5554ac0b6a714b59949",
+        "locator": {
+          "kind": "symbol",
+          "name": "cappedMark"
+        }
+      },
+      "id": "RLZ-675TRQ",
+      "invariant": "INV-CAAWDR",
+      "origin": {
+        "handoffEntry": "BUG-R76@v1 §2 cap",
+        "leaf": "261112-BUG-L76"
+      },
+      "rationale": "Words the parent line's count mark.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "68edd2d8776b5da8f7d2e8d31e8624aa9b305145",
+        "content": "sha256:8ec2871c28e12fa693d2f143ed8235986f3cbc8479eace42b58ecf21c75feae4",
+        "locator": {
+          "kind": "symbol",
+          "name": "unrequestedMark"
+        }
+      },
+      "id": "RLZ-7MHRVE",
+      "invariant": "INV-1ZKP4R",
+      "origin": {
+        "handoffEntry": "BUG-R76@v1 §3 missing request (Architect ruling 2026-11-30)",
+        "leaf": "261112-BUG-L76"
+      },
+      "rationale": "Words the parent line, naming an unresolved name as no agent on its task.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "68edd2d8776b5da8f7d2e8d31e8624aa9b305145",
+        "content": "sha256:29c6057e2d7330a2d439ce79fcdd9cdf42245722ab2b378406a232046f00f423",
+        "locator": {
+          "kind": "symbol",
+          "name": "DECLARED_WAIT_CHECK_LIMIT"
+        }
+      },
+      "id": "RLZ-DFZEV2",
+      "invariant": "INV-G841F9",
+      "origin": {
+        "handoffEntry": "curator-cap-helpers",
+        "leaf": "261112-BUG-L76"
+      },
+      "rationale": "Holds the limit of three that the helper wait now shares with a background wait.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "68edd2d8776b5da8f7d2e8d31e8624aa9b305145",
+        "content": "sha256:fe2ac3833b0dea01d9ba279a086e6b9918542c5e164eedaad89a272f24497271",
+        "locator": {
+          "kind": "symbol",
+          "name": "awaitedAgentOf"
+        }
+      },
+      "id": "RLZ-DSHSTC",
+      "invariant": "INV-TJBYKK",
+      "origin": {
+        "handoffEntry": "BUG-R76@v1 §3 agent wait",
+        "leaf": "261112-BUG-L76"
+      },
+      "rationale": "Admits a role, an agent UUID or developer, and refuses SUBAGENTS, BACKGROUND and other words.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "68edd2d8776b5da8f7d2e8d31e8624aa9b305145",
+        "content": "sha256:29c6057e2d7330a2d439ce79fcdd9cdf42245722ab2b378406a232046f00f423",
+        "locator": {
+          "kind": "symbol",
+          "name": "DECLARED_WAIT_CHECK_LIMIT"
+        }
+      },
+      "id": "RLZ-PDVGYR",
+      "invariant": "INV-CAAWDR",
+      "origin": {
+        "handoffEntry": "M1-F02/F04 INV-CAAWDR anchors and text",
+        "leaf": "261112-BUG-L76"
+      },
+      "rationale": "Holds the limit of three.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "68edd2d8776b5da8f7d2e8d31e8624aa9b305145",
+        "content": "sha256:29c6057e2d7330a2d439ce79fcdd9cdf42245722ab2b378406a232046f00f423",
+        "locator": {
+          "kind": "symbol",
+          "name": "DECLARED_WAIT_CHECK_LIMIT"
+        }
+      },
+      "id": "RLZ-SJDDPB",
+      "invariant": "INV-CAAWDR",
+      "origin": {
+        "handoffEntry": "BUG-R76@v1 §2 cap",
+        "leaf": "261112-BUG-L76"
+      },
+      "rationale": "Holds the limit of three.",
+      "role": "support"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "A declaration names a role or the host's agent-id form, and `developer` is admitted as a name that stands for no agent.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "68edd2d8776b5da8f7d2e8d31e8624aa9b305145",
+            "content": "sha256:fe2ac3833b0dea01d9ba279a086e6b9918542c5e164eedaad89a272f24497271",
+            "locator": {
+              "kind": "symbol",
+              "name": "awaitedAgentOf"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Every agent-wait line in the last assistant message is read once per named agent, in line order, and the words are shortened to the quote limit.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "68edd2d8776b5da8f7d2e8d31e8624aa9b305145",
+            "content": "sha256:43f0e07b41a04c28a8bfbb5f18a1d7002a72f10391b96f140eb2138248a1811f",
+            "locator": {
+              "kind": "symbol",
+              "name": "readAgentWaitDeclarations"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "The most helper or background checks in a row is three.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "68edd2d8776b5da8f7d2e8d31e8624aa9b305145",
+            "content": "sha256:29c6057e2d7330a2d439ce79fcdd9cdf42245722ab2b378406a232046f00f423",
+            "locator": {
+              "kind": "symbol",
+              "name": "DECLARED_WAIT_CHECK_LIMIT"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "The parent's unrequested mark names each unasked agent and says so when the name resolves to no agent.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "68edd2d8776b5da8f7d2e8d31e8624aa9b305145",
+            "content": "sha256:8ec2871c28e12fa693d2f143ed8235986f3cbc8479eace42b58ecf21c75feae4",
+            "locator": {
+              "kind": "symbol",
+              "name": "unrequestedMark"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "The capped mark states the count and that no further check follows.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "68edd2d8776b5da8f7d2e8d31e8624aa9b305145",
+            "content": "sha256:9a181aafedc8a9b6aca3cd834b8f27cc5571e0d77bf7d5554ac0b6a714b59949",
+            "locator": {
+              "kind": "symbol",
+              "name": "cappedMark"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

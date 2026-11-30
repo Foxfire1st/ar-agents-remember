@@ -3,15 +3,16 @@
     "criteria": [
       "prevents_costly_mistake"
     ],
-    "justification": "A row for one of the ten in the agents' command table would present that command to every role that reads the table, so the check refuses the row. Refusing a mention would be the opposite mistake: it would fail the three guide lines that tell knowledge-convert to the user of a memory repository cloned before memory_init, so the check requires no mention and refuses none."
+    "justification": "A row for one of the thirteen in the agents' command table would present that command to every role that reads the table, so the check refuses the row. Refusing a mention would be the opposite mistake: it would fail the guide lines that tell knowledge-convert to the user of a memory repository cloned before memory_init and the settings and reference lines that tell languages scan and languages warm, so the check requires no mention and refuses none."
   },
-  "applicability": "The ten command names of the set UNDOCUMENTED_COMMANDS, in the instruction consistency check and the CLI parser.",
+  "applicability": "The thirteen command names of the set UNDOCUMENTED_COMMANDS, in the instruction consistency check and the CLI parser.",
   "conditions": [
-    "The names are registered commands.",
-    "The check refuses no mention of them: two guide pages name knowledge-convert in three lines, and the install page and the guide name explainer-browser.",
+    "The names are registered commands: the real parser yields every one of them.",
     "The check requires no documentation row and no mention for them.",
     "The check refuses a row for one of them in the agents' command table.",
-    "The set includes knowledge-convert-states for the operator's one-time state conversion."
+    "The set includes knowledge-convert-states for the operator's one-time state conversion.",
+    "The set includes languages, languages scan and languages warm: docs/reference/settings-json.md tells a person at the installation to run the scan and warm commands, docs/reference/knowledge-system.md lists both, and docs/reference/runtime-layout.md names the warm command; no role skill text runs the command.",
+    "knowledge-convert is told in three lines of two guide pages, and explainer-browser on the install page and in the guide."
   ],
   "exclusions": [
     "Every public command outside the set: the check requires one complete row in the agents' command table for it."
@@ -28,19 +29,23 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 4,
+  "revision": 5,
   "schema": "ar-invariant/v1",
-  "statement": "The ten command names of the set UNDOCUMENTED_COMMANDS are registered commands outside the agents' command table: the consistency check requires no row and no mention for them and refuses a row for one of them in that table. knowledge-convert is told in three lines of two guide pages, for a memory repository that was cloned before memory_init; explainer-browser is told on the install page and in the guide, because a person at the installation runs it and no role has a step for it.",
+  "statement": "The thirteen command names of the set UNDOCUMENTED_COMMANDS are registered commands outside the agents' command table, now including languages, languages scan and languages warm, which people run at the installation to inspect language detection and pre-warm the grammar cache while no role has a step for them: the consistency check requires no row and no mention for these names and refuses a row for one of them in that table, and every other public command keeps its one complete row.",
   "supersedes": [],
+  "title": "Undocumented commands stay out of the role command table",
   "writer": {
-    "at": "2026-11-25T22:16:56+01:00",
+    "at": "2026-11-30T17:56:50+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261125-DEP-L2",
-    "model": "gemini-4-neon-high",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261112-BUG-L75",
+    "model": "opencode-go:deepseek-v4.1-flash",
     "role": "curator",
-    "seat": "2424643a-91e9-4c95-ab58-87443229a30b",
-    "task": "261125-DEP"
+    "seat": "113c8bd7-6bfd-4f30-8b31-1940052095d4",
+    "task": "261112-BUG",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
   }
 }

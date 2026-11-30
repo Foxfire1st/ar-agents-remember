@@ -5,9 +5,10 @@
     ],
     "justification": "The line recognizer and the remembered declaration are in two files, so one statement keeps every harness's seat treated alike."
   },
-  "applicability": "Declarations of helper and background waits from any seat.",
+  "applicability": "Declarations of helper, background and agent waits from any seat, and the per-seat run of answered checks.",
   "conditions": [
-    "The seat ends its turn with either declaration line."
+    "The seat ends its turn with a declaration line.",
+    "A hand-off, an external opening message, an end that leaves no checked wait open, or a close resets the run."
   ],
   "exclusions": [
     "The ACP progress check, which keeps its own behaviour."
@@ -24,27 +25,27 @@
     "leaf": "260928-MIK-L60",
     "task": "260928-MIK"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "`WAITING FOR BACKGROUND:` and `WAITING FOR SUBAGENTS:` are accepted from any seat (Claude, Codex, ACP or not); a harness wake is the seat's own continuation and the wait ends at its next undeclared end; MIK-R216's ACP progress check stays as built.",
+  "statement": "`WAITING FOR BACKGROUND:` and `WAITING FOR SUBAGENTS:` are accepted from any seat (Claude, Codex, ACP or not); a harness wake is the seat's own continuation and the wait ends at its next undeclared end; MIK-R216's ACP progress check stays as built. The run of answered checks that decides the three-check cap returns to zero at an end that leaves no checked wait open, at a hand-off, at a turn begun by a message the plugin did not send, and at close, archive and reload. A wait on another agent is accepted the same way and arms no check.",
   "supersedes": [],
+  "title": "Any seat may declare a wait, and the wait's lifetime",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
+    "at": "2026-11-30T22:44:21+01:00",
+    "by": "agent",
     "effort": "unknown",
     "harness": "unknown",
-    "leaf": "260928-MIK-L60",
+    "leaf": "261112-BUG-L76",
     "model": "unknown",
-    "operation": "state-conversion",
     "role": "unknown",
     "seat": "unknown",
-    "task": "260928-MIK",
+    "task": "261112-BUG",
     "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
+      "effort": "no launch receipt of the caller was found",
+      "harness": "no launch receipt of the caller was found",
+      "model": "no launch receipt of the caller was found",
+      "role": "this tool server was not launched for an agent",
+      "seat": "this tool server was not launched for an agent"
     }
   }
 }
