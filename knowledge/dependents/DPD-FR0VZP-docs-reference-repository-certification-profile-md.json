@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "e520a5abcecda3b000dad1a53ca7a6c44fa62930",
-    "commit": "bf2f37723bec1ec87d3d8e8ee6446f2eeeb28fde",
+    "codeTree": "d448a52246923d4b9d73dd1f2077280860f61c4f",
+    "commit": "2f4ecc18bbfca1421ed6153c46c87b04dbab59b4",
     "role": "curator",
-    "statement": "Reviewed the certification-profile reference at the merged candidate (code tree e520a5ab): its selector and profileDigest definitions and its description of configurationDigest as the selector's configuration identity remain accurate; the renewed values fit the documented fields without changing the format.",
-    "task": "261125-DEP-L26",
+    "statement": "Re-confirmed docs/reference/repository-certification-profile.md at the rebound candidate d448a522 on base 2f4ecc18b (DEP-R14@v1): its format, refusal-code, gate, decoder and artifact claims still match the moved certification modules, and its published-artifact and timeout paragraphs now match clean_executor.py's coverage-sibling exclusion and its exit-124 timeout state, with every recorded link resolving at the new tree.",
+    "task": "261125-DEP-L15",
     "uncommitted": true
   },
   "document": "docs/reference/repository-certification-profile.md",
@@ -17,11 +17,11 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 15,
+  "revision": 16,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "f00422a28439082d2b7c652601a8e24931781fc8",
+      "blob": "c28ec6cc17b1c60a2aded513c48504f69f91e11e",
       "kind": "file",
       "path": "mcp/src/agents_remember/certification/repository_profiles/models.py"
     },
@@ -66,7 +66,7 @@
       "path": "mcp/src/agents_remember/models/certification/base.py"
     },
     {
-      "blob": "8634c5737fc80f98a695df3620a2c6910fb459f0",
+      "blob": "23967965354dc31075f60ca4f1d3988a190345c2",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/modules/quality/clean_executor.py"
     },
@@ -81,7 +81,7 @@
       "path": "mcp/src/agents_remember/worktrees/modules/quality/gate.py"
     },
     {
-      "blob": "94aeef70ebe94f4b3f4042c781b5461a3352a908",
+      "blob": "6df6e0cf48ee268de5c0430493cbc7140c3cb710",
       "kind": "file",
       "path": "mcp/src/agents_remember/errors.py"
     },
@@ -96,7 +96,7 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "742a1478e5190c6157f3c60c0dcaf71438c1b712",
+      "blob": "cd7f6708ec970dbebddc32d7ec96643bd469bfaf",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -118,30 +118,30 @@
       "path": "mcp/src/agents_remember/certification/repository_profiles/source_selection/validation.py"
     },
     {
-      "blob": "72fab32729140db99b44b8a4ae10e5bac1dc2660",
+      "blob": "c68db00bda00b3cbc716e32df91612b77984989d",
       "kind": "file",
       "path": ".dagger/src/agents_remember_quality/main.py"
     },
     {
-      "blob": "a1748d36eb104418d424c84a97a233c890f77a33",
+      "blob": "c190919826a06fcbed1932bdad7607c3ce26dfc4",
       "kind": "file",
       "path": ".dagger/src/agents_remember_quality/profile_execution.py"
     },
     {
-      "blob": "aee246cb0e15687b5baf01465a453b611543a85c",
+      "blob": "1268afe99afbaf53d80c81aa434c3132f94db172",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     }
   ],
   "writer": {
-    "at": "2026-11-28T21:28:01+01:00",
+    "at": "2026-11-30T13:51:08+01:00",
     "by": "agent",
     "effort": "unknown",
     "harness": "hermes",
-    "leaf": "261125-DEP-L26",
+    "leaf": "261125-DEP-L15",
     "model": "deepseek:deepseek-flash",
     "role": "curator",
-    "seat": "19056bdc-10f5-4572-9528-47215995493d",
+    "seat": "ac8926a9-61dd-491b-9b6d-d2b1b55b84c2",
     "task": "261125-DEP",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"

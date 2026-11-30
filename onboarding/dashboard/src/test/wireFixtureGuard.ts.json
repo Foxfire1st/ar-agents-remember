@@ -332,12 +332,12 @@
         },
         {
           "anchor": {
-            "blob": "f1bb0cfa15c21545805e9effa6627aa6f1c341aa",
+            "blob": "be454599436321d05a9331eed25a6d7046dce399",
             "content": "sha256:c654aece1c3a6b0c6c07b3ceecb97edfb3673aac1dfe377c3463e836f178cb06",
             "locator": {
-              "end": 59,
+              "end": 61,
               "kind": "line_range",
-              "start": 58
+              "start": 60
             },
             "path": "dashboard/package.json"
           },

@@ -1,0 +1,131 @@
+{
+  "path": "dashboard/panda.config.ts",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "cd26be4c2f5e50f033e5b1fbf4eda53fe26c17e0",
+        "content": "sha256:c9c477f291a270e291e26877eebeab513328efa3c8508def1ccc6d3df9f28f57",
+        "locator": {
+          "end": 20,
+          "kind": "line_range",
+          "start": 16
+        }
+      },
+      "id": "RLZ-7PAJ2F",
+      "invariant": "INV-NR2BB6",
+      "origin": {
+        "handoffEntry": "261125-DEP-L15 §test-source exclusion",
+        "leaf": "261125-DEP-L15"
+      },
+      "rationale": "This exclusion is the only thing keeping test fixtures out of the generated stylesheet; without it the build fails on a `content` utility derived from a change-set fixture, so the obligation is carried by this declaration.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "cd26be4c2f5e50f033e5b1fbf4eda53fe26c17e0",
+        "content": "sha256:b4b2885cfa1d5201a5da287c7afbe9ec3417271348372b4c27296a63f1f49df5",
+        "locator": {
+          "end": 8,
+          "kind": "line_range",
+          "start": 4
+        }
+      },
+      "id": "RLZ-WWRPQM",
+      "invariant": "INV-R5SYZY",
+      "origin": {
+        "handoffEntry": "DEP-R14@v1 §Scope and required work / presets",
+        "leaf": "261125-DEP-L15"
+      },
+      "rationale": "This is the only place the two default presets are named; removing the key is what drops the preset condition and token map, so the obligation lives on this declaration rather than anywhere the compiler runs.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "The config names both default presets, so Panda 2 loads the preset conditions and tokens instead of its bare utility set.\n\nAnchor: `presets`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "cd26be4c2f5e50f033e5b1fbf4eda53fe26c17e0",
+            "content": "sha256:b4b2885cfa1d5201a5da287c7afbe9ec3417271348372b4c27296a63f1f49df5",
+            "locator": {
+              "end": 8,
+              "kind": "line_range",
+              "start": 4
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Style extraction skips dashboard test files and their fixtures.\n\nAnchor: `exclude`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "cd26be4c2f5e50f033e5b1fbf4eda53fe26c17e0",
+            "content": "sha256:c9c477f291a270e291e26877eebeab513328efa3c8508def1ccc6d3df9f28f57",
+            "locator": {
+              "end": 20,
+              "kind": "line_range",
+              "start": 16
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "The generated tree is written to the Git-ignored `styled-system` directory at the dashboard root.\n\nAnchor: `outdir`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "cd26be4c2f5e50f033e5b1fbf4eda53fe26c17e0",
+            "content": "sha256:e0521202c122d06d17231b66679aa831a54862823df45572b77b42fc0bdaaaab",
+            "locator": {
+              "end": 24,
+              "kind": "line_range",
+              "start": 22
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "`hover` and `focus` extend to React Aria's `data-hovered` and `data-focused` attributes.\n\nAnchor: `conditions`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "cd26be4c2f5e50f033e5b1fbf4eda53fe26c17e0",
+            "content": "sha256:b2246f684195f8ebd88e61782e5846ef3f1cd26f6b8ff5286c7ed4795b61d810",
+            "locator": {
+              "end": 34,
+              "kind": "line_range",
+              "start": 26
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "The theme carries the podracer OKLCH palette and the mono font stack.\n\nAnchor: `bgPanel`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "cd26be4c2f5e50f033e5b1fbf4eda53fe26c17e0",
+            "content": "sha256:cdb11d0af8e90cb2856e44b4dcfef4753c6285bac0b3264a8e2894c77ccacca2",
+            "locator": {
+              "end": 59,
+              "kind": "line_range",
+              "start": 36
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

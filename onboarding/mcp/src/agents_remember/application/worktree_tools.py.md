@@ -342,7 +342,6 @@ Certification refusals use the same projector when a `routeReview` finding is pr
 all original findings and gate-start facts. The catches remain narrow (`RouteReviewError` and
 `CertificationContractError`); no broad fallback or task-document mutation occurs in this adapter.
 
-- Closeout apply and integration call their synchronous transaction owners. The separate direct-landing recovery route retains the accepted generation. [1]
 
 - Public status observes the stable journal through the canonical locator and preserves it in the result. [2]
 
@@ -511,3 +510,6 @@ field is additive: a caller that does not read it sees the sync result it always
 - Worktree response models define the public tool envelopes and context summary, including activation/admission fields and the checkpoint-landing envelope.  Anchor: `WorktreeSummary` `WorktreeCheckpointLandingResponse` [8]
 
 - Sync admission, the sync tool call and its review rebinding, and closeout admission, input, transaction and receipt run inside named progress phases. [27]
+
+
+- Closeout apply and integration call their synchronous transaction owners. The separate direct-landing recovery route retains the accepted generation. [1]

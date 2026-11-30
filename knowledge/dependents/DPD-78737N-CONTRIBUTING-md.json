@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "d0b445c21ab357679db4b7380fcc99d068e427f3",
-    "commit": "4e0bfdfe22cdb7a3208cd9c33f9db78eac27ab40",
+    "codeTree": "d448a52246923d4b9d73dd1f2077280860f61c4f",
+    "commit": "2f4ecc18bbfca1421ed6153c46c87b04dbab59b4",
     "role": "curator",
-    "statement": "Re-confirmed CONTRIBUTING.md at the frozen d0b445c2 candidate on base 4e0bfdfe2 (DEP-R19@v3): its certification section still pins the Dagger engine and the host-declaration example at v0.21.12, its worktree/closeout/checking instructions stand, and every recorded link resolves at the frozen tree. The candidate aligns every Playwright carrier at 1.65.1 — image mcr.microsoft.com/playwright:v1.65.1-noble@sha256:1507cbfc550a63a6b7396791ca4f00df17beb56342d2447b3f106c306f525579, dashboard/package.json ^1.65.1, its lock resolving test-1.65.1.tgz, the explainer pin and the eight node runtime identities — refreshes the rail lockDigest to e0a0ec1a9ad25e97fab1c69179856f2edcbf6697ba101ce818c7c7ab7904f3d3 across all 28 rails with the workflows on checkout@v7 and setup-node@v7, guarded by the carrier and rail-lock tests, keeps python-suite.timeoutSeconds at 5400 and coverage.data.maxBytes at 2147483648, and leaves the canonical profileDigest at 1c55f97b3408077baae19c85d20bc98c16106e5bb20512f2768dd5e507a50b90 and the selector configurationDigest at 5a2652c4e326f806c463ec8233cfef021f523e2a1b57285f556cc04dafd56e8c; the 197 declared test consumers are unchanged and the a29b39a0 measurement is recorded as a measurement. Gate 2 is not green and gates 3-4 were not run: on report set generation 3d5b2034461c1e0443ed1ba838987e40a421d8facace6e1b5d6a4260d2d47182 (hash 79d8319b, 2,860.44 s) the candidate reports 16,252 passed and 183 failed with 175 unique; the base 4e0bfdfe2 population is 211 events and 202 unique (profileDigest 269191b5, tree fa3d657f); the 185/176 run at profileDigest 4934ae2c is a diagnostic only and never the base; candidate-minus-base is empty, base-minus-candidate is exactly 27 named repairs (26 canvas plus 1 explainer), the 175 common reds are signature-equal with 0 canonical mismatches, and d0b445c2 is uncapped and base-identical, the two gigabytes being coverage.data.maxBytes rather than RLIMIT_AS. The four dashboard reds are external at LRL 0e2363c and belong to neither L20 nor L69; gates 3-4 transfer to L9, and the changeset.py:854 product debt is disclosed, not fixed, with L69 owning the remedy.",
-    "task": "261125-DEP-L20",
+    "statement": "Re-confirmed CONTRIBUTING.md at candidate d448a522 on base 2f4ecc18b (DEP-R14@v1): its statement that mcp/certification-profile-v1.json names four certification gates in a fixed order still holds after the profile's digest renewal — the gate list is unchanged and only the profileDigest and lockDigest values moved — and every recorded link resolves at the new tree.",
+    "task": "261125-DEP-L15",
     "uncommitted": true
   },
   "document": "CONTRIBUTING.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 43,
+  "revision": 44,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -56,7 +56,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "e3730d489af882e5aa1328adcdae39d8293a179c",
+      "blob": "b1d736f3341546b9a362329e20a3b85477d3b614",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -76,7 +76,7 @@
       "path": ".dagger/src/agents_remember_quality/main.py"
     },
     {
-      "blob": "ee0797f6504a3fc2044ebd60e19882c06829e54f",
+      "blob": "cd7f6708ec970dbebddc32d7ec96643bd469bfaf",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -116,7 +116,7 @@
       "path": "scripts/test-under-load.sh"
     },
     {
-      "blob": "2932f7c36a8a42aa3a02810ab4c3e37d619983b4",
+      "blob": "be454599436321d05a9331eed25a6d7046dce399",
       "kind": "file",
       "path": "dashboard/package.json"
     },
@@ -210,5 +210,19 @@
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/modules/quality/execution/sandbox.py"
     }
-  ]
+  ],
+  "writer": {
+    "at": "2026-11-30T14:26:32+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L15",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "ac8926a9-61dd-491b-9b6d-d2b1b55b84c2",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
 }

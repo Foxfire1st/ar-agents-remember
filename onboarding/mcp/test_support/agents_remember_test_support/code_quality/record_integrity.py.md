@@ -198,7 +198,6 @@ No cross-repository evidence is required for these file-local claims.
 - The enclosure-contract frontmatter helpers; canonical leaf documents and masters are parsed separately as JSON. [12]
 
 
-- The lane this module's contract suite is registered in, so the fail-closed manifest admits it. Source caption: "mcp/tests/test_record_integrity.py" [26]
 
 
 
@@ -207,3 +206,6 @@ No cross-repository evidence is required for these file-local claims.
 - The master-row comparison selects early, late or general mismatch rules for its findings. [15]
 
 - The scanner applies the exclusion to relative path parts and admits the expected task document shape. [27]
+
+
+- The lane this module's contract suite is registered in, so the fail-closed manifest admits it. Source caption: "mcp/tests/test_record_integrity.py" [26]

@@ -247,10 +247,23 @@
         },
         {
           "anchor": {
-            "blob": "f1bb0cfa15c21545805e9effa6627aa6f1c341aa",
-            "content": "sha256:b527a4483e9c3b817ce0e2099d4e49e37acd757bda5421683e2fa5a00fbd1eaf",
+            "blob": "0c6c1918d8c4dc55fdf23dc274050d9090e6ee94",
+            "content": "sha256:737a97a057cf18ac0ea544d289f70d28b7a9762b9eb49927492cb88085018c91",
             "locator": {
-              "end": 13,
+              "end": 40,
+              "kind": "line_range",
+              "start": 1
+            },
+            "path": "dashboard/src/test/setup.ts"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "be454599436321d05a9331eed25a6d7046dce399",
+            "content": "sha256:2ca6f773ed38c61cc901628e59836f89a588c17b98c99498b0740e228c943124",
+            "locator": {
+              "end": 14,
               "kind": "line_range",
               "start": 10
             },
@@ -260,12 +273,12 @@
         },
         {
           "anchor": {
-            "blob": "f1bb0cfa15c21545805e9effa6627aa6f1c341aa",
+            "blob": "be454599436321d05a9331eed25a6d7046dce399",
             "content": "sha256:6a51468dfad8cc5ac5135fae9008e967508d3959f3f8f0ee796c6a209169b8c5",
             "locator": {
-              "end": 59,
+              "end": 61,
               "kind": "line_range",
-              "start": 56
+              "start": 58
             },
             "path": "dashboard/package.json"
           },

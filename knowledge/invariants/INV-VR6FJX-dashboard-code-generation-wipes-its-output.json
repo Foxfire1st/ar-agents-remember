@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "prevents_costly_mistake"
+    ],
+    "justification": "Panda 2 no longer wipes its output directory; over a v1 tree it leaves the old `.mjs` modules beside the new `.js` modules, and Vite resolves `.mjs` first, so the app would run the previous styling runtime while every check passes."
+  },
+  "applicability": "Every generation of `dashboard/styled-system` through the dashboard's npm scripts or a direct `panda codegen` run.",
+  "conditions": [
+    "`dashboard/package.json`'s `codegen`, `prepare` and `build` scripts pass `--clean` to `panda codegen`."
+  ],
+  "exclusions": [
+    "The content of the generated modules; they are Git-ignored output and no one edits them by hand.",
+    "A build that does not regenerate the tree, such as `vite build` alone."
+  ],
+  "id": "INV-VR6FJX",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "261125-DEP-L15 worker report, Issue \"Stale generated tree\": `panda codegen` over a v1 tree produced 44 files that left the v1 `.mjs` modules in place (Vite resolves `.mjs` before `.js`); `panda codegen --clean` produces the clean 127-file v2 tree and `npm run build` passes."
+      ],
+      "path": "261125-DEP-L15-curator-ac8926a9"
+    },
+    "handoffEntry": "261125-DEP-L15 §codegen clean",
+    "leaf": "261125-DEP-L15",
+    "task": "261125-DEP"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Dashboard code generation wipes its output directory first: Panda 2 removed the configuration `clean` option and no longer empties the output by default, so the scripts pass the CLI `--clean` before writing, because a surviving v1 tree's .mjs modules otherwise win Vite's extension resolution over the new .js output.",
+  "supersedes": [],
+  "title": "Dashboard Panda codegen wipes its output first",
+  "writer": {
+    "at": "2026-11-30T11:56:11+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L15",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "ac8926a9-61dd-491b-9b6d-d2b1b55b84c2",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

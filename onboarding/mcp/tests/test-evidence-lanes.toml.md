@@ -298,15 +298,17 @@ Membership selects evidence without proving invocation.
 - `mcp/tests/test_provider_limit_suppression.py` is registered once in `unit-regression` at line 473 (716 unit-regression, 871 total). [936]
 
 
+
+
+
+
+
+
+
+
 - The current lane catalog retains host-module and other declared populations; lists select evidence and do not establish execution. [925]
-
-
 - The current lane catalog declares test populations; no invocation or pass is implied. [926]
-
 - The current lane catalog retains host-module and other declared populations; lists select evidence and do not establish execution. [927]
-
 - The seven lane identities remain declared; this is membership, not execution. [928]
-
 - The four DEP-R07 type-checker defect regression modules are declared once each in unit-regression in canonical order; membership selects evidence and certifies no invocation. [933]
-
 - The lane catalog declares 871 distinct modules across seven lanes: 716 unit-regression, 3 public-contract, 126 integration, 25 architecture-fitness and one stress-durability module. Provider-conformance and migration are empty. These source declarations establish no execution or passing result. [940]

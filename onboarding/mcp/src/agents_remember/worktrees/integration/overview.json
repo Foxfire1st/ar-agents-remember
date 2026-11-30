@@ -513,12 +513,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "68d93ce2c9d614ee8de561c18def9f4a61b797b2",
+            "blob": "57beb379563436d5f4e8097507c912b3da6e7723",
             "content": "sha256:3d0849c889d58c090cf88c69dbc773bfb7dc65d726aa07f911e4a98f74201fe2",
             "locator": {
-              "end": 368,
+              "end": 373,
               "kind": "line_range",
-              "start": 330
+              "start": 335
             },
             "path": "mcp/src/agents_remember/application/worktree_tools.py"
           },
@@ -678,12 +678,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "68d93ce2c9d614ee8de561c18def9f4a61b797b2",
+            "blob": "57beb379563436d5f4e8097507c912b3da6e7723",
             "content": "sha256:ab53844328620871d7158937a5bdfc2830bccb901f7f81fe1a3fbca62d45d276",
             "locator": {
-              "end": 492,
+              "end": 497,
               "kind": "line_range",
-              "start": 455
+              "start": 460
             },
             "path": "mcp/src/agents_remember/application/worktree_tools.py"
           },

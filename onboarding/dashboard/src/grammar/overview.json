@@ -6,7 +6,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "90e8e5f30e2b11529dc15cae0f19b20a9cf4be1c",
+            "blob": "cd26be4c2f5e50f033e5b1fbf4eda53fe26c17e0",
             "content": "sha256:b2cecb144a46f5dcf12a6169fceed7695e8294b090de76f3661cdd0249300147",
             "locator": {
               "end": 3,
@@ -224,12 +224,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "90e8e5f30e2b11529dc15cae0f19b20a9cf4be1c",
+            "blob": "cd26be4c2f5e50f033e5b1fbf4eda53fe26c17e0",
             "content": "sha256:e16b47be0657b66a2213fd936a17a7e8131a744184a51d01c57aacf6ac1d678b",
             "locator": {
-              "end": 21,
+              "end": 31,
               "kind": "line_range",
-              "start": 21
+              "start": 31
             },
             "path": "dashboard/panda.config.ts"
           },

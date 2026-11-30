@@ -56,16 +56,15 @@
       ]
     },
     "2": {
-      "note": "The wave grid declares three columns and a single column at widths of 720px or less. Box titles and leaf lines use ellipsis. The dependency style recipe declares ready, waiting and cycle states. The dashboard manifest declares no @xyflow/react dependency.",
+      "note": "The wave grid declares three columns and a single column at widths of 720px or less. Box titles and leaf lines use ellipsis. The dependency style recipe declares ready, waiting and cycle states. The dashboard manifest declares no `@xyflow/react` dependency.",
       "targets": [
         {
           "anchor": {
             "blob": "4e9801e315eb3e0cb3f9d8873ee957b31c30c2b6",
-            "content": "sha256:93eae204ce5db4e5154a7b94dc696b2d4c30e6bd9f4e40c7afe63400ee2d16eb",
+            "content": "sha256:a7c143c5403c829dcbcea7c2d72dba4c457a7fbb592b560a6fb03c100d53f3ca",
             "locator": {
-              "end": 12,
-              "kind": "line_range",
-              "start": 3
+              "kind": "symbol",
+              "name": "waveGridStyles"
             },
             "path": "dashboard/src/panels/sprint-graph/styles.ts"
           },
@@ -99,8 +98,8 @@
         },
         {
           "anchor": {
-            "blob": "f1bb0cfa15c21545805e9effa6627aa6f1c341aa",
-            "content": "sha256:dfa62896009f11aa4727cf4c4ced7a2bb5956eb77dc8129101ce517d38b10237",
+            "blob": "be454599436321d05a9331eed25a6d7046dce399",
+            "content": "sha256:72b767edfbb02d22bb049be598437f4c70e64d15556b15a341a99c59b7045eb6",
             "locator": {
               "kind": "file"
             },

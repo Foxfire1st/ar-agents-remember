@@ -6,7 +6,7 @@
 
 ## Purpose
 
-The dashboard’s npm manifest declares its dependency ranges, development tools and scripts. Runtime dependencies include React, CodeMirror and Zustand; development dependencies include Vite, Vitest, oxlint, TypeScript 7, Panda and Playwright’s test runner.
+The dashboard’s npm manifest declares its dependency ranges, development tools and scripts. Runtime dependencies include React, CodeMirror and Zustand; development dependencies include Vite, Vitest, oxlint, TypeScript 7, Panda 2 and Playwright’s test runner.
 
 ## Code Commentary
 
@@ -14,6 +14,7 @@ The dashboard’s npm manifest declares its dependency ranges, development tools
 - `react-resizable-panels` declares the v4 line `^4.27.0`; `dashboard/package-lock.json` resolves the installed 4.27.0 build.
 - `dependencies` contains dashboard runtime libraries (CodeMirror core `@codemirror/merge`, `@codemirror/state`, `@codemirror/view` — with all hardcoded `@codemirror/lang-*`, `@codemirror/language`, and `@lezer/highlight` packages removed in favor of server-computed tree-sitter highlights) as well as testing packages; `devDependencies` declares development tools. Scripts define development, build, checking, formatting and test commands. A published Python installation does not run a dashboard npm dependency installation; the explainer browser fetch has its own product-owned path.
 - `scripts.lint` runs `oxlint .` against `dashboard/.oxlintrc.json`; `scripts.typecheck` and `scripts.build` run `tsc -b` on `typescript` (`^7.0.2`). `typescript-compiler-api` (`npm:typescript@^6.0.3`) is a temporary compatibility alias restricted by `dashboard/.oxlintrc.json` to three compiler-API test files (`src/test/wireFixtureGuard.ts`, `src/test/fixtureOverrides.test.ts`, and `src/test/loadIndependence.test.ts`) until TypeScript 7's programmatic API leaves `unstable/`.
+- `@pandacss/dev`, `@pandacss/preset-base` and `@pandacss/preset-panda` declare the 2.6 line (`^2.6.0`), which keeps the app on the Panda 2 styling pipeline; the two presets are declared packages because `dashboard/panda.config.ts` names them explicitly. The `codegen`, `prepare` and `build` scripts pass `--clean` to `panda codegen`: Panda 2 no longer wipes its output directory, and a surviving v1 `.mjs` tree would win Vite's extension resolution over the new `.js` modules. `prepare` replaces the removed `--silent` flag with `--log-level silent`.
 
 ## Relationships
 
@@ -24,5 +25,7 @@ The dashboard’s npm manifest declares its dependency ranges, development tools
 - The manifest declares `@playwright/test` at `^1.65.1`. [1]
 
 - The manifest separates dashboard dependencies (without `@codemirror/lang-*` packs), development dependencies and executable scripts. [2]
+- Linting delegates to `oxlint .`; typechecking and build run `tsc -b` on `typescript`, while `typescript-compiler-api` aliases `npm:typescript@^6.0.3` under `.oxlintrc.json`'s three-file restriction. [3]
 
-- Linting delegates to `oxlint .` (`^1.95.0`); typechecking and build run `tsc -b` on `typescript` (`^7.0.2`), while `typescript-compiler-api` aliases `npm:typescript@^6.0.3` under `.oxlintrc.json`'s three-file restriction. [3]
+- The manifest declares `@pandacss/dev` and both default Panda presets at `^2.6.0`. [4]
+- All three Panda code-generation scripts pass `--clean`; `prepare` uses `--log-level silent`. [5]
