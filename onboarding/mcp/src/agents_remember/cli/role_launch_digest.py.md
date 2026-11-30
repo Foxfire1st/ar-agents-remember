@@ -18,6 +18,4 @@ The digest is stable for equal values and independent of dictionary insertion or
 
 ## Evidence
 
-| Finding | Anchor | Source |
-| --- | --- | --- |
-| The digest is the SHA-256 of canonical JSON: sorted keys, compact separators and UTF-8. | `def digest` | mcp/src/agents_remember/cli/role_launch_digest.py:10-15 |
+- The digest is the SHA-256 of canonical JSON: sorted keys, compact separators and UTF-8. [1]

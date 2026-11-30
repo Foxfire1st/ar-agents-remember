@@ -20,8 +20,6 @@ The finding follows the launch record, never the harness name or provider. An ab
 
 ## Evidence
 
-| Finding | Anchor | Source |
-| --- | --- | --- |
-| The second-copy finding follows the launch's exclusion or ACP record and treats an absent record as loaded. | `def second_copy_loaded` | mcp/src/agents_remember/cli/role_launch_second_copy.py:21-42 |
-| An ACP session's instruction keeps the harness registration out without an exclusion record. | `instruction.get("acp") is True` | mcp/src/agents_remember/cli/role_launch_second_copy.py:37-41 |
-| The warning names the registration as not needed and advises its removal. | `SECOND_COPY_WARNING` | mcp/src/agents_remember/cli/role_launch_second_copy.py:14-18 |
+- The second-copy finding follows the launch's exclusion or ACP record and treats an absent record as loaded. [1]
+- An ACP session's instruction keeps the harness registration out without an exclusion record. [2]
+- The warning names the registration as not needed and advises its removal. [3]

@@ -20,6 +20,24 @@
       "role": "presentation"
     }
   ],
-  "references": {},
+  "references": {
+    "1": {
+      "note": "The notice renders the one-step sentence for a cold Bootstrap launcher view.\n\nAnchor: `export function ColdStartNotice`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d8fd40b830cf7ef8760757c6447ee2e1bdf21483",
+            "content": "sha256:90ab2ef5624182e82322fa4ec885fc20d8bd235ca9d2ae45de04311e06bdaba8",
+            "locator": {
+              "end": 11,
+              "kind": "line_range",
+              "start": 1
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
   "schema": "ar-onboarding-file/v1"
 }

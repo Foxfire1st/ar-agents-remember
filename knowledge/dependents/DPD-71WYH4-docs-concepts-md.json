@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "a449006453aa3f03806efc553240200f6daa7482",
-    "commit": "757ddbffc0020237d662492f47e4986585e8667f",
+    "codeTree": "c897247bb65172afdadb9f4cca5bbf267400f1e4",
+    "commit": "b54712bf7b9676572538bb2050e9ba8232976067",
     "role": "curator",
-    "statement": "Audited docs/concepts.md at this leaf's candidate: the glossary now defines the Bootstrap start, the dashboard role launcher and the unsupported chat without a role.",
-    "task": "261130-FEA-L1",
+    "statement": "Re-read docs/concepts.md at LRL-R05: its knowledge-index paragraph is unchanged and still states the working-set budget and the guarantee floor; the file gained only the landing-prewarm sentence that the next leaf's base is warmed out of band within the budget's free room, which the Concept-level statements do not contradict.",
+    "task": "261128-LRL-L5",
     "uncommitted": true
   },
   "deferrals": [
@@ -12,13 +12,13 @@
       "condition": {
         "file": "docs/concepts.md"
       },
-      "createdAt": "2026-11-30T21:26:23.051705Z",
+      "createdAt": "2026-11-30T23:13:32.056125Z",
       "createdByLeaf": "261130-FEA-L1",
       "fileBlob": "5e7fd21df5d72efb60e82256b57f826f57505013",
-      "id": "DFR-X961QQ",
+      "id": "DFR-GAXYQ0",
       "owner": "261112-BUG",
       "passage": "docs/concepts.md ### Held lines 677-683: the held Option C wording still says the role agent 'exists in the host'.",
-      "reason": "This leaf changed the watched document only outside the deferred passage; re-defer it onto this leaf's candidate blob."
+      "reason": "The line sync moved docs/concepts.md; re-defer the known passage onto the current candidate blob without editing it. The prior task's confirmation stands."
     }
   ],
   "document": "docs/concepts.md",
@@ -31,7 +31,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 41,
+  "revision": 42,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -70,7 +70,7 @@
       "path": "mcp/src/agents_remember/application/context_packet.py"
     },
     {
-      "blob": "05537bf4f2c868875eddfeffea09d987aabbb4bf",
+      "blob": "fdfe00e4159d2c80677bfa363263e414f93827e3",
       "kind": "file",
       "path": "mcp/src/agents_remember/models/role_launcher.py"
     },
@@ -135,7 +135,7 @@
       "path": "mcp/src/agents_remember/memory_quality/curator_checklist.py"
     },
     {
-      "blob": "4a489f5f5900c3f9d07dbf14ea57ceeffc661b03",
+      "blob": "fde6f54816f48035b742a803d60c1c9ff942a901",
       "kind": "file",
       "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
     },
@@ -340,7 +340,7 @@
       "path": "skills/l-01-agent-lifecycles/core/every-role.md"
     },
     {
-      "blob": "162fe48f2be43e618c726e59d68440efc176863d",
+      "blob": "f6902925631dc9f3ccc6fcc52d20c7b019f8831e",
       "kind": "file",
       "path": "skills/l-01-agent-lifecycles/core/authority.md"
     },
@@ -426,8 +426,8 @@
     },
     {
       "anchor": {
-        "blob": "4a489f5f5900c3f9d07dbf14ea57ceeffc661b03",
-        "content": "sha256:3355bfab08070c52ee3c793e9bb853f7d24f700aba2b6a856e60b98bc583869a",
+        "blob": "fde6f54816f48035b742a803d60c1c9ff942a901",
+        "content": "sha256:8e0297c4b5af2438b6cbd59b39cfc00808a52575247f79943477a9260699605e",
         "locator": {
           "kind": "symbol",
           "name": "KnowledgeIndexCache"
@@ -482,14 +482,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-30T22:26:17+01:00",
+    "at": "2026-12-01T00:13:30+01:00",
     "by": "agent",
     "effort": "unknown",
     "harness": "hermes",
     "leaf": "261130-FEA-L1",
     "model": "opencode-go:deepseek-v4.1-flash",
     "role": "curator",
-    "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+    "seat": "b53eb1fd-a9e5-4799-b90b-95cb3d71fb90",
     "task": "261130-FEA",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"

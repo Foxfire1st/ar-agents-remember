@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "a449006453aa3f03806efc553240200f6daa7482",
-    "commit": "757ddbffc0020237d662492f47e4986585e8667f",
+    "codeTree": "d35efbe2f746a2455624c834e9fc56d8b8229750",
+    "commit": "22bbb3620d00ff4c820d7b89ea1709c4fa2030bb",
     "role": "curator",
-    "statement": "Audited docs/tool-details.md at this leaf's candidate: the tool contract now says the first Bootstrap start writes the host block; the rest of the tool details remain accurate.",
-    "task": "261130-FEA-L1",
+    "statement": "Audited docs/tool-details.md at DEP-R05a@v1 candidate d35efbe2f746: updates server_info, runtime_install, knowledge_integrity_check, worktree_sync, knowledge_write, and task_doc descriptions to match Wave 1a compact projections and review target guard; pre-existing Option C held-seat deferral re-deferred onto the new blob.",
+    "task": "261125-DEP-L5",
     "uncommitted": true
   },
   "deferrals": [
@@ -12,13 +12,13 @@
       "condition": {
         "file": "docs/tool-details.md"
       },
-      "createdAt": "2026-11-30T21:26:22.745022Z",
+      "createdAt": "2026-11-30T23:13:32.038232Z",
       "createdByLeaf": "261130-FEA-L1",
       "fileBlob": "cbc263b0439afd80137561729486b72af55fb240",
-      "id": "DFR-SY5H07",
+      "id": "DFR-VP0TBB",
       "owner": "261112-BUG",
       "passage": "docs/tool-details.md role_start_set (lines 457-459: 'each exists on the host') and retire_child (lines 429-431: omits host-free retirement of uncreated deferred held seats)",
-      "reason": "This leaf changed the watched document only outside the deferred passage; re-defer it onto this leaf's candidate blob."
+      "reason": "The line sync moved docs/tool-details.md; re-defer the known passage onto the current candidate blob without editing it. The prior task's confirmation stands."
     }
   ],
   "document": "docs/tool-details.md",
@@ -31,7 +31,7 @@
     "leaf": "260928-MIK-L188",
     "task": "260928-MIK"
   },
-  "revision": 26,
+  "revision": 27,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -223,8 +223,8 @@
     },
     {
       "anchor": {
-        "blob": "4a489f5f5900c3f9d07dbf14ea57ceeffc661b03",
-        "content": "sha256:3355bfab08070c52ee3c793e9bb853f7d24f700aba2b6a856e60b98bc583869a",
+        "blob": "3f98b8e6d698ba4d1ac8e4ba3a6850e6959016dc",
+        "content": "sha256:5e934e7c35e4b849bc5713c201ec85cee9227fc4aff9ce16b0331e69779ca539",
         "locator": {
           "kind": "symbol",
           "name": "KnowledgeIndexCache"
@@ -286,14 +286,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-30T22:26:17+01:00",
+    "at": "2026-12-01T00:13:30+01:00",
     "by": "agent",
     "effort": "unknown",
     "harness": "hermes",
     "leaf": "261130-FEA-L1",
     "model": "opencode-go:deepseek-v4.1-flash",
     "role": "curator",
-    "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+    "seat": "b53eb1fd-a9e5-4799-b90b-95cb3d71fb90",
     "task": "261130-FEA",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"

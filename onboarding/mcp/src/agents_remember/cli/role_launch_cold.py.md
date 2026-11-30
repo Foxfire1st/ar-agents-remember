@@ -20,7 +20,5 @@ The provision is the existing first-run owner, not a second installer. Only a no
 
 ## Evidence
 
-| Finding | Anchor | Source |
-| --- | --- | --- |
-| The cold Bootstrap view runs the same first-run provision and retries only a daemon that is not answering yet. | `def provision_bootstrap_host` | mcp/src/agents_remember/cli/role_launch_cold.py:20-31 |
-| The one-step sentence follows the report's host stage. | `def cold_start_detail` | mcp/src/agents_remember/cli/role_launch_cold.py:34-54 |
+- The cold Bootstrap view runs the same first-run provision and retries only a daemon that is not answering yet. [1]
+- The one-step sentence follows the report's host stage. [2]
