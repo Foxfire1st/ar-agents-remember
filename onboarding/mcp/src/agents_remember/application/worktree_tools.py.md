@@ -9,6 +9,8 @@ The current source facts below replace the former operative inventory. The separ
 
 Ordinary closeout apply and integration enter their worktree owners synchronously and return the reached result. Worktree status reads retained operation rows. Only a direct-landing generation supports executable journal controls. Sync admission, the sync tool call and its review rebinding, and closeout admission, input, transaction and receipt each run inside a named progress phase, so their durations reach the daily tool log.
 
+After a successful non-dry-run integration the tool also asks the process's review-prewarm worker for the master's next base index and discards the answer, so the landing's own result and duration never depend on the prewarm.
+
 ### Superseded inventory
 
 - Pre-repair card claim: Card says generated start settings use authority.apply(config)’s live provider map. This is superseded archival wording, not a current prescription.
@@ -508,4 +510,4 @@ field is additive: a caller that does not read it sees the sync result it always
 
 - Worktree response models define the public tool envelopes and context summary, including activation/admission fields and the checkpoint-landing envelope.  Anchor: `WorktreeSummary` `WorktreeCheckpointLandingResponse` [8]
 
-- Sync admission, the sync tool call and its review rebinding, and closeout admission, input, transaction and receipt run inside named progress phases. [26]
+- Sync admission, the sync tool call and its review rebinding, and closeout admission, input, transaction and receipt run inside named progress phases. [27]

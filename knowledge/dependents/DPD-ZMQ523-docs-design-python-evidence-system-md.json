@@ -105,19 +105,5 @@
       "kind": "file",
       "path": "mcp/test_support/agents_remember_test_support/testing/lane_manifest.py"
     }
-  ],
-  "writer": {
-    "at": "2026-11-29T14:18:46+01:00",
-    "by": "agent",
-    "effort": "unknown",
-    "harness": "hermes",
-    "leaf": "261125-DEP-L19",
-    "model": "deepseek:deepseek-flash",
-    "role": "curator",
-    "seat": "93cb31b9-a78b-5573-a039-7bc33f30774a",
-    "task": "261125-DEP",
-    "unknown": {
-      "effort": "the launch receipt does not hold the effort"
-    }
-  }
+  ]
 }

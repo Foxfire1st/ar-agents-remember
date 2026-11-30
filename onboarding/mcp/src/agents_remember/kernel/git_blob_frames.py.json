@@ -3,7 +3,61 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "b81241b1ecdcba97b81a57938e795ed5daf041a1",
+        "blob": "1dc927293ce8ca954f85da4e63773bad86b080cf",
+        "content": "sha256:ab16cb608f5c1918656b934c5bfbbb9e57d6a278807ff57aabd28872aaafcc5c",
+        "locator": {
+          "kind": "symbol",
+          "name": "_read_blob_size_or_missing"
+        }
+      },
+      "id": "RLZ-3FKD6B",
+      "invariant": "INV-1ZTJ8B",
+      "origin": {
+        "handoffEntry": "cheaper-index-build",
+        "leaf": "261128-LRL-L6"
+      },
+      "rationale": "Reports a missing object before its size and body are read.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "1dc927293ce8ca954f85da4e63773bad86b080cf",
+        "content": "sha256:4d27fa9a6aff15306791155bb65a9d00d403d869de88af58ed2d36f30748f072",
+        "locator": {
+          "kind": "symbol",
+          "name": "read_blob_frames_if_present"
+        }
+      },
+      "id": "RLZ-DEG0C8",
+      "invariant": "INV-1ZTJ8B",
+      "origin": {
+        "handoffEntry": "cheaper-index-build",
+        "leaf": "261128-LRL-L6"
+      },
+      "rationale": "Decodes the batch's frames tolerantly: a missing frame is None and the stream stays aligned.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "1dc927293ce8ca954f85da4e63773bad86b080cf",
+        "content": "sha256:4d27fa9a6aff15306791155bb65a9d00d403d869de88af58ed2d36f30748f072",
+        "locator": {
+          "kind": "symbol",
+          "name": "read_blob_frames_if_present"
+        }
+      },
+      "id": "RLZ-WNF95K",
+      "invariant": "INV-M2YNQW",
+      "origin": {
+        "handoffEntry": "LRL-R06@v1 §Required behavior — batched proof reads",
+        "leaf": "261128-LRL-L6"
+      },
+      "rationale": "The frame decoder keeps the batch aligned across absent and non-blob answers: a missing frame and a frame of another type are answered None while the bodies after them are consumed, which is what lets one batch serve a proof set whose older trees may name objects the repository no longer holds.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "1dc927293ce8ca954f85da4e63773bad86b080cf",
         "content": "sha256:508ddf88a1c0836c6ea2785910b72753f81675cd57e122cb25371f394b4facec",
         "locator": {
           "kind": "symbol",
@@ -26,7 +80,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b81241b1ecdcba97b81a57938e795ed5daf041a1",
+            "blob": "1dc927293ce8ca954f85da4e63773bad86b080cf",
             "content": "sha256:508ddf88a1c0836c6ea2785910b72753f81675cd57e122cb25371f394b4facec",
             "locator": {
               "kind": "symbol",
@@ -42,7 +96,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b81241b1ecdcba97b81a57938e795ed5daf041a1",
+            "blob": "1dc927293ce8ca954f85da4e63773bad86b080cf",
             "content": "sha256:1d4afd900feec093f418b13a03c21c4bc1607e100f420c140a787127404779de",
             "locator": {
               "kind": "symbol",

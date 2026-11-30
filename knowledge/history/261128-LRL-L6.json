@@ -1,0 +1,2302 @@
+{
+  "closed": true,
+  "leaf": "261128-LRL-L6",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-11-30T05:53:23+01:00",
+      "by": "agent",
+      "effort": "unknown",
+      "harness": "hermes",
+      "leaf": "261128-LRL-L6",
+      "model": "deepseek:deepseek-flash",
+      "role": "curator",
+      "seat": "45e84767-ad21-4f0c-86d1-8248bf1084b8",
+      "task": "261128-LRL",
+      "unknown": {
+        "effort": "the launch receipt does not hold the effort"
+      }
+    },
+    "reviewer": {
+      "at": "2026-11-30T05:53:23+01:00",
+      "by": "agent",
+      "effort": "unknown",
+      "harness": "hermes",
+      "leaf": "261128-LRL-L6",
+      "model": "deepseek:deepseek-flash",
+      "role": "reviewer",
+      "seat": "da2b6de5-637d-4280-9dd5-1c2a8f88cc09",
+      "task": "261128-LRL",
+      "unknown": {
+        "effort": "the launch receipt does not hold the effort"
+      }
+    },
+    "round": 3,
+    "tree": "9732647d321e112a3a6e7dc1a8c5d81c54d38fd3",
+    "verdictRef": "notes/reports/reviewer/da2b6de5-637d-4280-9dd5-1c2a8f88cc09/role-launch/261128-LRL-L6-reviewer-da2b6de5-637d-4280-9dd5-1c2a8f88cc09-memory-verdict.md"
+  },
+  "rows": [
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-1PBH5A",
+          "revision": 1
+        },
+        {
+          "id": "INV-3ZXAD9",
+          "revision": 1
+        },
+        {
+          "id": "INV-4R5HAZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-HD8CC1",
+          "revision": 1
+        },
+        {
+          "id": "INV-HE32N8",
+          "revision": 1
+        },
+        {
+          "id": "INV-HPD40B",
+          "revision": 1
+        },
+        {
+          "id": "INV-J4MDWS",
+          "revision": 1
+        },
+        {
+          "id": "INV-SAK9RR",
+          "revision": 1
+        },
+        {
+          "id": "INV-VETCYM",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-0EM21X",
+      "items": [
+        "sha256:0559dc92a09175fcefe5c9bfdeb75d5ce166219564c04136ada6ce0899da132e"
+      ],
+      "reason": "The leaf re-anchors realizations and proofs of its members without changing the family's guarantee, member list or routes.",
+      "revision": 1,
+      "subject": "FAM-7ZPFMC"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-0FJP8Q",
+      "items": [
+        "sha256:faa81255ddbe1340b30da8ed3316c298c331be5f6e03bf27335e672f447ea5fc"
+      ],
+      "reason": "The import, the monkeypatch parameter and the frozen-clock setup are test isolation bookkeeping; the recorded invariant's behavior is unchanged.",
+      "subject": "hunk:sha256:faa81255ddbe1340b30da8ed3316c298c331be5f6e03bf27335e672f447ea5fc"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-266T4F",
+      "items": [
+        "sha256:5915055a78e17921a5bd945e897a931bbf857f800fe471f7cebd9fce0c12ff63"
+      ],
+      "reason": "The line registers the parse store or its directory as an allowed non-knowledge store; the behavior it protects is realized in parse_cache.py.",
+      "subject": "hunk:sha256:5915055a78e17921a5bd945e897a931bbf857f800fe471f7cebd9fce0c12ff63"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "7493f28d33ce50d14808835aa679a7bc92f53748",
+            "content": "sha256:001cd7d69182254696cb3e8e76df5e5d3e62b13cab291082f3200eaf4f9394eb",
+            "locator": {
+              "kind": "symbol",
+              "name": "PROCESS_MUTABLE_STATES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "before": {
+            "blob": "04cd7abc1b3856990bf09d7bf1b06dc8e7970582",
+            "content": "sha256:b86e057259c6622121c9b14952cfacfcc78c8f8a157d84c28cd6f51337ff6153",
+            "locator": {
+              "kind": "symbol",
+              "name": "PROCESS_MUTABLE_STATES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "id": "RLZ-1563PY"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-3H7C8E",
+      "items": [
+        "sha256:dc3fb89687eb81f773d5572fb46ab6a81f3196a0d3eb4b0f9785638a543e9e63"
+      ],
+      "reason": "The leaf re-anchors this invariant's realizations and proofs after the index build gained the persistent parse store and the batched proof read, and this tree adds two test-isolation guards; the record's statement and meaning are unchanged. Touched files: mcp/test_support/agents_remember_test_support/testing/global_state.py.",
+      "revision": 2,
+      "subject": "INV-KE2ZHT"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "df82c33011d9e043839e1e43b1676439199b4072",
+            "content": "sha256:faa3b6d7857d542788d7b895c17dac159722efee4c8bbbfbb0abf9230415ecd1",
+            "locator": {
+              "kind": "symbol",
+              "name": "StagesLine"
+            },
+            "path": "dashboard/src/panels/review/reading/StagesLine.tsx"
+          },
+          "before": {
+            "blob": "4979ebd37bd9e43135f22c3a1a92c62f609b92d2",
+            "content": "sha256:ee48261ff2064ee6809c811cedaef4c01b555dd526f64ed38642844cc70737dd",
+            "locator": {
+              "kind": "symbol",
+              "name": "StagesLine"
+            },
+            "path": "dashboard/src/panels/review/reading/StagesLine.tsx"
+          },
+          "id": "RLZ-50A1A5"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-3KVJN9",
+      "items": [
+        "sha256:1a7a0e99d2bd563c17eefe8e5b7baf918ed57b6c70e6e4f996c65b1ea2b8fd5c"
+      ],
+      "reason": "The leaf re-anchors this invariant's realizations and proofs after the index build gained the persistent parse store and the batched proof read, and this tree adds two test-isolation guards; the record's statement and meaning are unchanged. Touched files: dashboard/src/panels/review/reading/StagesLine.tsx.",
+      "revision": 1,
+      "subject": "INV-1VRJ6K"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-3N43BN",
+      "items": [
+        "sha256:97d205bab134ae35a93fe0f5b411f0521d464458dfc59b99af02dbe4fd8a39f2"
+      ],
+      "reason": "The hunk is plumbing for the recorded change; its behavior is realized by the recorded invariant's targets.",
+      "subject": "hunk:sha256:97d205bab134ae35a93fe0f5b411f0521d464458dfc59b99af02dbe4fd8a39f2"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-3TCAE8",
+      "items": [
+        "sha256:2874f723852276e44c0e19ef098613ce83115c23ff5eda392c75d82a83f98aa0"
+      ],
+      "reason": "The hunk is plumbing for the recorded change; its behavior is realized by the recorded invariant's targets.",
+      "subject": "hunk:sha256:2874f723852276e44c0e19ef098613ce83115c23ff5eda392c75d82a83f98aa0"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-FM7P08",
+          "revision": 1
+        },
+        {
+          "id": "INV-KTGZFV",
+          "revision": 2
+        },
+        {
+          "id": "INV-TT65V5",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-3XFP44",
+      "items": [
+        "sha256:9c85a607f38378109d7e69f20a7c0f212af3863350d728c3061712aa69804aaf"
+      ],
+      "reason": "The leaf re-anchors realizations and proofs of its members without changing the family's guarantee, member list or routes.",
+      "revision": 2,
+      "subject": "FAM-ZPQR9K"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-40VG05",
+      "items": [
+        "sha256:397d395f3fe30ff8a093c3b7f1a7ff5f2f2235feb7f003972228ffdd46dd8da2"
+      ],
+      "reason": "The hunk is plumbing for the recorded change; its behavior is realized by the recorded invariant's targets.",
+      "subject": "hunk:sha256:397d395f3fe30ff8a093c3b7f1a7ff5f2f2235feb7f003972228ffdd46dd8da2"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-420SKW",
+      "items": [
+        "sha256:27f7d1444fc3427415d62d585cb22ac81d7fde99a63d05b72f77bb068fee35ff"
+      ],
+      "reason": "The panel overview describes the review page and is not changed by one disclosure attribute.",
+      "sources": [
+        {
+          "blob": "df82c33011d9e043839e1e43b1676439199b4072",
+          "path": "dashboard/src/panels/review/reading/StagesLine.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/review/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-45DE9M",
+      "items": [
+        "sha256:0714e2b873d70e08585219b0fdb26da40bd9decdff6b5cb2b81f6fc8e814dc6d"
+      ],
+      "reason": "The hunk is plumbing for the recorded change; its behavior is realized by the recorded invariant's targets.",
+      "subject": "hunk:sha256:0714e2b873d70e08585219b0fdb26da40bd9decdff6b5cb2b81f6fc8e814dc6d"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "f3e42f52b8b80d9e91c2a44a307777374f31a7ed",
+            "content": "sha256:028dbc895f379ccd1460b867575ee7a8581603c49c33c26dfbf4e0853190fc63",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_failed_build_reaches_all_waiters_and_a_later_lookup_rebuilds"
+            },
+            "path": "mcp/tests/test_knowledge_index_build_identity.py"
+          },
+          "before": {
+            "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
+            "content": "sha256:166bdaf96e4b06b996673ce835e9ace0071bea9500566992f39169387f712cdb",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_failed_build_reaches_all_waiters_and_a_later_lookup_rebuilds"
+            },
+            "path": "mcp/tests/test_knowledge_index_build_identity.py"
+          },
+          "id": "PRF-74KB5Y"
+        },
+        {
+          "after": {
+            "blob": "f3e42f52b8b80d9e91c2a44a307777374f31a7ed",
+            "content": "sha256:d475606c9bb38014b12a02893f9a58c8c7cf480d1bda46ec04319a5d288f0f2a",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_eight_cold_callers_share_one_build"
+            },
+            "path": "mcp/tests/test_knowledge_index_build_identity.py"
+          },
+          "before": {
+            "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
+            "content": "sha256:7db07f1f28872c4ee5a0a78774b82641918f58f8faa164138c9a9b9d99073956",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_eight_cold_callers_share_one_build"
+            },
+            "path": "mcp/tests/test_knowledge_index_build_identity.py"
+          },
+          "id": "PRF-PWG6NF"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-4RB81S",
+      "items": [
+        "sha256:5952cc59f37b073206f43c63fc0d5b4e4ef34e728f3cc359ce27ec5c436d7a01"
+      ],
+      "reason": "The leaf re-anchors this invariant's realizations and proofs after the index build gained the persistent parse store and the batched proof read, and this tree adds two test-isolation guards; the record's statement and meaning are unchanged. Touched files: mcp/tests/test_knowledge_index_build_identity.py.",
+      "revision": 1,
+      "subject": "INV-8SMQAE"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-56GDPK",
+      "items": [
+        "sha256:de48770878483b6a360401f7911fd16612066f72262ddb58890ee878520379db"
+      ],
+      "reason": "The hunk is plumbing for the recorded change; its behavior is realized by the recorded invariant's targets.",
+      "subject": "hunk:sha256:de48770878483b6a360401f7911fd16612066f72262ddb58890ee878520379db"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-5SCTVM",
+      "items": [
+        "sha256:306187253f4b947b58b284fbae35dd202b9cc8a174d7c21741b943b4331d29b2"
+      ],
+      "reason": "The hunk is plumbing for the recorded change; its behavior is realized by the recorded invariant's targets.",
+      "subject": "hunk:sha256:306187253f4b947b58b284fbae35dd202b9cc8a174d7c21741b943b4331d29b2"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-61CQ70",
+      "items": [
+        "sha256:63d79251048710b9680b4896b09a5da8708c69acd7038a387715b458ed3b7055"
+      ],
+      "reason": "The hunk is plumbing for the recorded change; its behavior is realized by the recorded invariant's targets.",
+      "subject": "hunk:sha256:63d79251048710b9680b4896b09a5da8708c69acd7038a387715b458ed3b7055"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-69WW0R",
+      "items": [
+        "sha256:4805aca500a861517628fad9cded527120a8b16251752bbe1b721b49d4f4aca4"
+      ],
+      "reason": "The hunk is plumbing for the recorded change; its behavior is realized by the recorded invariant's targets.",
+      "subject": "hunk:sha256:4805aca500a861517628fad9cded527120a8b16251752bbe1b721b49d4f4aca4"
+    },
+    {
+      "disposition": "still_rejected",
+      "id": "ROW-6TZS9M",
+      "items": [
+        "sha256:57542d4452709a62d2892b4643e94005b5365bf81702423e1a3237eb21b91245"
+      ],
+      "reason": "This leaf adds a bounded parse store and a batched proof read to the existing index build. It does not restore the wider shared-cache and first-view implementation whose measured conversion, first-view and index regressions the decision rejected, and it carries no separately authorized nonregression evidence for that alternative, so the rejection stands.",
+      "subject": "reconsider:DEC-H24NXK#1"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-7302A1",
+      "items": [
+        "sha256:ba6cc36d6477fbe0f506e886c7c6adabe50176695c292cb81181f4e23c816c59"
+      ],
+      "reason": "The hunk is plumbing for the recorded change; its behavior is realized by the recorded invariant's targets.",
+      "subject": "hunk:sha256:ba6cc36d6477fbe0f506e886c7c6adabe50176695c292cb81181f4e23c816c59"
+    },
+    {
+      "considered": [
+        "FAM-7NBVYB",
+        "FAM-7ZPFMC",
+        "FAM-ZPQR9K"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-76RVVC",
+      "items": [],
+      "reason": "This rule states a build-cost mechanism or its measurement; the existing families' joint guarantees do not name it, so it stands alone.",
+      "revision": 1,
+      "subject": "membership:INV-QQKZ9E"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-7H1KG1",
+      "items": [
+        "sha256:8500563682634c01d8290ecf88e218c72240c28e26cd97e3b5986090b67518b4"
+      ],
+      "reason": "The hunk is plumbing for the recorded change; its behavior is realized by the recorded invariant's targets.",
+      "subject": "hunk:sha256:8500563682634c01d8290ecf88e218c72240c28e26cd97e3b5986090b67518b4"
+    },
+    {
+      "considered": [
+        "FAM-7NBVYB",
+        "FAM-7ZPFMC",
+        "FAM-ZPQR9K"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-7RM7D2",
+      "items": [],
+      "reason": "This rule states a build-cost mechanism or its measurement; the existing families' joint guarantees do not name it, so it stands alone.",
+      "revision": 1,
+      "subject": "membership:INV-M2YNQW"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-82X6JS",
+      "items": [
+        "sha256:652c870d9dc4df9594e84f1ab83208a8d5c27c914dbc68b84c2fef4d345e3e8b"
+      ],
+      "reason": "The card records the disclosure's new data-disclosure attribute and its navigation meaning.",
+      "sources": [
+        {
+          "blob": "df82c33011d9e043839e1e43b1676439199b4072",
+          "path": "dashboard/src/panels/review/reading/StagesLine.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/review/reading/StagesLine.tsx"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-559QV5",
+          "revision": 1
+        },
+        {
+          "id": "INV-5FFC2H",
+          "revision": 1
+        },
+        {
+          "id": "INV-AVRNNJ",
+          "revision": 1
+        },
+        {
+          "id": "INV-EW1ST5",
+          "revision": 1
+        },
+        {
+          "id": "INV-KJDERT",
+          "revision": 1
+        },
+        {
+          "id": "INV-KQ8BKK",
+          "revision": 1
+        },
+        {
+          "id": "INV-MMN8G0",
+          "revision": 1
+        },
+        {
+          "id": "INV-TFPK5R",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZYP9YD",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-9DYKYM",
+      "items": [
+        "sha256:787fa072651c0d31c720da8340e2ea008b969ee67b4bc2add786efd94ee7e14d"
+      ],
+      "reason": "The leaf re-anchors realizations and proofs of its members without changing the family's guarantee, member list or routes.",
+      "revision": 3,
+      "subject": "FAM-CSVQBJ"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-A09FZF",
+      "items": [
+        "sha256:6ddc5099c7f609e91f80e37c0db7043c12c48c8e4585f6a2f5fd4dee30ef0862"
+      ],
+      "reason": "The overview's source blob for test_memory_review_lane.py was refreshed to the typing-fix tree 02873d69; its counts and prose are unchanged.",
+      "sources": [
+        {
+          "blob": "3d3437c37f30d948a692ebc9810e9c4f1695d716",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        },
+        {
+          "blob": "74a0d5cada2818b5d0464dbd8856979e2809aeff",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        },
+        {
+          "blob": "242fa9628c1d0e80773a8a2964188677c544f8e3",
+          "path": "mcp/tests/test_evidence_catalog_canonical_form.py"
+        },
+        {
+          "blob": "2d30e3d670826391f187ba25766efda414df8e4e",
+          "path": "mcp/tests/test_knowledge_database_retired.py"
+        },
+        {
+          "blob": "5e4588b8d624993c271d695b9b24063c29eeb30e",
+          "path": "mcp/tests/test_knowledge_index.py"
+        },
+        {
+          "blob": "f3e42f52b8b80d9e91c2a44a307777374f31a7ed",
+          "path": "mcp/tests/test_knowledge_index_build_identity.py"
+        },
+        {
+          "blob": "9084c7e08e92bff29dfe9e938f3bbb66234b0755",
+          "path": "mcp/tests/test_knowledge_index_parse_cache.py"
+        },
+        {
+          "blob": "a9b0d56dc45ad19ac8f3c8c4fc3b08c0f714a0a8",
+          "path": "mcp/tests/test_memory_review_lane.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-AV2B1E",
+      "items": [
+        "sha256:d0bd6ef027fda8c85f82ad7cbb9baedef60c467c6a72f9b42ceb7e7465981852"
+      ],
+      "reason": "The card records whole-tree prefetch and the one-batch proof read.",
+      "sources": [
+        {
+          "blob": "6c57e87e52826c47cf83d6f2f7d74b16292d5f41",
+          "path": "mcp/src/agents_remember/memory/reviewed_content.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/memory/reviewed_content.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-AWWG33",
+      "items": [
+        "sha256:24525506b5077231b959f58befd9a6c8e8199a2ce57c7e11076b7388e7149bb1"
+      ],
+      "reason": "The card records the new test module's six consumer declarations.",
+      "sources": [
+        {
+          "blob": "3d3437c37f30d948a692ebc9810e9c4f1695d716",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/evidence-lifecycle.toml"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-AZJAG7",
+      "items": [
+        "sha256:58a0b82def6975505573b8210a53374994d25dfa1053815028ad152c62858b18"
+      ],
+      "reason": "The package overview describes the MCP package's shape; the change stays inside the memory and tests packages.",
+      "sources": [
+        {
+          "blob": "024a5e9a79e479cf538c32ad1588938722d72d20",
+          "path": "mcp/src/agents_remember/cli/knowledge_index.py"
+        },
+        {
+          "blob": "1dc927293ce8ca954f85da4e63773bad86b080cf",
+          "path": "mcp/src/agents_remember/kernel/git_blob_frames.py"
+        },
+        {
+          "blob": "bec2898dde768b6f3a3162dc5c7e54c107b1b5fd",
+          "path": "mcp/src/agents_remember/kernel/git_command.py"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-BE8E2K",
+      "items": [
+        "sha256:87d71a05e7256d84f81b7f771cd07ac6038280610d8847adee600e85052eb3c2"
+      ],
+      "reason": "The card records the tolerant batch decoder that answers a missing frame as None.",
+      "sources": [
+        {
+          "blob": "1dc927293ce8ca954f85da4e63773bad86b080cf",
+          "path": "mcp/src/agents_remember/kernel/git_blob_frames.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/kernel/git_blob_frames.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "7493f28d33ce50d14808835aa679a7bc92f53748",
+            "content": "sha256:001cd7d69182254696cb3e8e76df5e5d3e62b13cab291082f3200eaf4f9394eb",
+            "locator": {
+              "kind": "symbol",
+              "name": "PROCESS_MUTABLE_STATES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "before": {
+            "blob": "04cd7abc1b3856990bf09d7bf1b06dc8e7970582",
+            "content": "sha256:b86e057259c6622121c9b14952cfacfcc78c8f8a157d84c28cd6f51337ff6153",
+            "locator": {
+              "kind": "symbol",
+              "name": "PROCESS_MUTABLE_STATES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "id": "RLZ-C7MAGV"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-BECVDY",
+      "items": [
+        "sha256:a543fbb3b85b0a151a97bf6558c37515d9101aeb1e9996c9d448ee885905bd50"
+      ],
+      "reason": "The leaf re-anchors this invariant's realizations and proofs after the index build gained the persistent parse store and the batched proof read, and this tree adds two test-isolation guards; the record's statement and meaning are unchanged. Touched files: mcp/test_support/agents_remember_test_support/testing/global_state.py.",
+      "revision": 1,
+      "subject": "INV-7AAS8F"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-BJXQ3T",
+      "items": [
+        "sha256:9277fb5bfb38182a2737c1feb1948186d3b8a94c5e6baf1ec1ea9e40eda97760"
+      ],
+      "reason": "The document's held-seat passage is contradicted by open deferral DFR-69Y75A (owner 261112-BUG); the prior 'remains accurate' confirmation sentence is withdrawn, so the record no longer asserts the whole document is accurate. The deferral and its owner are unchanged.",
+      "revision": 13,
+      "subject": "DPD-QFGFS0"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "f3e42f52b8b80d9e91c2a44a307777374f31a7ed",
+            "content": "sha256:d475606c9bb38014b12a02893f9a58c8c7cf480d1bda46ec04319a5d288f0f2a",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_eight_cold_callers_share_one_build"
+            },
+            "path": "mcp/tests/test_knowledge_index_build_identity.py"
+          },
+          "before": {
+            "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
+            "content": "sha256:7db07f1f28872c4ee5a0a78774b82641918f58f8faa164138c9a9b9d99073956",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_eight_cold_callers_share_one_build"
+            },
+            "path": "mcp/tests/test_knowledge_index_build_identity.py"
+          },
+          "id": "PRF-NVKKK3"
+        },
+        {
+          "after": {
+            "blob": "f3e42f52b8b80d9e91c2a44a307777374f31a7ed",
+            "content": "sha256:2939504a39067db50f63d39ef80d77120b9f56cb0fa64c6872b38bab8286b0ae",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_two_destinations_build_at_once_under_their_own_locks"
+            },
+            "path": "mcp/tests/test_knowledge_index_build_identity.py"
+          },
+          "before": {
+            "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
+            "content": "sha256:e771f72b50675cf80216c408e5f718e21a62a5b78fd8e6291c7c804da957c9f3",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_two_destinations_build_at_once_under_their_own_locks"
+            },
+            "path": "mcp/tests/test_knowledge_index_build_identity.py"
+          },
+          "id": "PRF-PJ513R"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-BK4QH3",
+      "items": [
+        "sha256:5b3e5439b498cfd122ff2969a36860dd0a10142207946119a2a8507ab05636e9"
+      ],
+      "reason": "The leaf re-anchors this invariant's realizations and proofs after the index build gained the persistent parse store and the batched proof read, and this tree adds two test-isolation guards; the record's statement and meaning are unchanged. Touched files: mcp/tests/test_knowledge_index_build_identity.py.",
+      "revision": 1,
+      "subject": "INV-WQF7HK"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-BMYF6W",
+      "items": [
+        "sha256:9c21473d4b3fa208404fbde6593b38edeb73a747bcd054e4b3c4fcda682d7c21"
+      ],
+      "reason": "The card records the blob id each indexed path was read from.",
+      "sources": [
+        {
+          "blob": "656c906c446f9f2cfe8c1fb7b9d7c7ed8121966d",
+          "path": "mcp/src/agents_remember/memory/knowledge_index/tree.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/memory/knowledge_index/tree.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-C1SC9N",
+      "items": [
+        "sha256:17f0d6c55652eae2a9d82e3f509f6f3e3404e70652d82f48ad313b9b9f5527f7"
+      ],
+      "reason": "The card records read_git_blobs_if_present, the one-batch review-proof reader.",
+      "sources": [
+        {
+          "blob": "bec2898dde768b6f3a3162dc5c7e54c107b1b5fd",
+          "path": "mcp/src/agents_remember/kernel/git_command.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/kernel/git_command.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "159d5eeceba50f7c7c02ed25d14198d19f32c17a",
+            "content": "sha256:4fe78acf1e0c7314cbfd560590ca3eb730c914f8ea6a9d2dc7b78d3c6f570b19",
+            "locator": {
+              "kind": "symbol",
+              "name": "RevisionStates"
+            },
+            "path": "mcp/src/agents_remember/models/knowledge_files/record_state.py"
+          },
+          "before": {
+            "blob": "fb49b4615b68340bbf04ef366c15fe4e4931468e",
+            "content": "sha256:2789e906e131105881dbe2045f47f263d84f25c88c5ebc644397b3e7dbae6a54",
+            "locator": {
+              "kind": "symbol",
+              "name": "RevisionStates"
+            },
+            "path": "mcp/src/agents_remember/models/knowledge_files/record_state.py"
+          },
+          "id": "RLZ-TA8FCF"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-C3M9M8",
+      "items": [
+        "sha256:8ed64cbefd83b6fb327e6ca373a837412f4c0a723f5402fa278cc042f71a5b0b"
+      ],
+      "reason": "The leaf re-anchors this invariant's realizations and proofs after the index build gained the persistent parse store and the batched proof read, and this tree adds two test-isolation guards; the record's statement and meaning are unchanged. Touched files: mcp/src/agents_remember/models/knowledge_files/record_state.py.",
+      "revision": 1,
+      "subject": "INV-HD8CC1"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "74a0d5cada2818b5d0464dbd8856979e2809aeff",
+            "content": "sha256:9016de6d905449e1b81f5115673bf1555995337d4ac5b00f5eeb024379b0d1ce",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "7a81036a8146f9f23dfceebf34149512dd8f9dfe",
+            "content": "sha256:1fb132008130fdd25ad8c01c33c211cffedf52976e46ca551f02cc8109cc1f6d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BNMQ79"
+        },
+        {
+          "after": {
+            "blob": "3d3437c37f30d948a692ebc9810e9c4f1695d716",
+            "content": "sha256:a3e3cf321fbcc7f99eec47103709023618c173427c56505273c9b00c896fe840",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "fa5aaff0d42b399fe1fd97c4280f5040a2abf761",
+            "content": "sha256:94091aff5f260c62b6aec2ddf2567cb63520d7360b2c18798a7fa7338c171868",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-GEMVNE"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-CFKMA8",
+      "items": [
+        "sha256:a71330cca541460c2f5f4b7ba0ca69c804e972ffadd6b2febc31ec133954c84a"
+      ],
+      "reason": "The leaf re-anchors this invariant's realizations and proofs after the index build gained the persistent parse store and the batched proof read, and this tree adds two test-isolation guards; the record's statement and meaning are unchanged. Touched files: mcp/tests/evidence-lifecycle.toml, mcp/tests/test-evidence-lanes.toml.",
+      "revision": 10,
+      "subject": "INV-1ZKP4R"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "74a0d5cada2818b5d0464dbd8856979e2809aeff",
+            "content": "sha256:9016de6d905449e1b81f5115673bf1555995337d4ac5b00f5eeb024379b0d1ce",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "7a81036a8146f9f23dfceebf34149512dd8f9dfe",
+            "content": "sha256:1fb132008130fdd25ad8c01c33c211cffedf52976e46ca551f02cc8109cc1f6d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BJ41EY"
+        },
+        {
+          "after": {
+            "blob": "3d3437c37f30d948a692ebc9810e9c4f1695d716",
+            "content": "sha256:a3e3cf321fbcc7f99eec47103709023618c173427c56505273c9b00c896fe840",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "fa5aaff0d42b399fe1fd97c4280f5040a2abf761",
+            "content": "sha256:94091aff5f260c62b6aec2ddf2567cb63520d7360b2c18798a7fa7338c171868",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-H44S0N"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-CFRHN9",
+      "items": [
+        "sha256:7400553ca4f79f4cc39d97c17091621fa56e32f62860babe63428d4b89bb9e41"
+      ],
+      "reason": "The leaf re-anchors this invariant's realizations and proofs after the index build gained the persistent parse store and the batched proof read, and this tree adds two test-isolation guards; the record's statement and meaning are unchanged. Touched files: mcp/tests/evidence-lifecycle.toml, mcp/tests/test-evidence-lanes.toml.",
+      "revision": 1,
+      "subject": "INV-T8672G"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "f3e42f52b8b80d9e91c2a44a307777374f31a7ed",
+            "content": "sha256:d475606c9bb38014b12a02893f9a58c8c7cf480d1bda46ec04319a5d288f0f2a",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_eight_cold_callers_share_one_build"
+            },
+            "path": "mcp/tests/test_knowledge_index_build_identity.py"
+          },
+          "before": {
+            "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
+            "content": "sha256:7db07f1f28872c4ee5a0a78774b82641918f58f8faa164138c9a9b9d99073956",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_eight_cold_callers_share_one_build"
+            },
+            "path": "mcp/tests/test_knowledge_index_build_identity.py"
+          },
+          "id": "PRF-JB1C2C"
+        },
+        {
+          "after": {
+            "blob": "f3e42f52b8b80d9e91c2a44a307777374f31a7ed",
+            "content": "sha256:2939504a39067db50f63d39ef80d77120b9f56cb0fa64c6872b38bab8286b0ae",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_two_destinations_build_at_once_under_their_own_locks"
+            },
+            "path": "mcp/tests/test_knowledge_index_build_identity.py"
+          },
+          "before": {
+            "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
+            "content": "sha256:e771f72b50675cf80216c408e5f718e21a62a5b78fd8e6291c7c804da957c9f3",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_two_destinations_build_at_once_under_their_own_locks"
+            },
+            "path": "mcp/tests/test_knowledge_index_build_identity.py"
+          },
+          "id": "PRF-P3FXVA"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-CKZ1Y0",
+      "items": [
+        "sha256:05f9738654268af52c1eb723e7b2415a9374afaa39dfe41dcaa4801fda951943"
+      ],
+      "reason": "The leaf re-anchors this invariant's realizations and proofs after the index build gained the persistent parse store and the batched proof read, and this tree adds two test-isolation guards; the record's statement and meaning are unchanged. Touched files: mcp/tests/test_knowledge_index_build_identity.py.",
+      "revision": 2,
+      "subject": "INV-5SX7YZ"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-CRC68B",
+      "items": [
+        "sha256:9b8d53002172fd75d40bc94c243469306c2ae66a472af700611a3f9f9ef47487"
+      ],
+      "reason": "The card records the parse store's allowance in the retirement guard.",
+      "sources": [
+        {
+          "blob": "aa3fa4b5c95c39e7ff0d5adeeee9279869dbeaf5",
+          "path": "mcp/test_support/agents_remember_test_support/testing/database_retirement_guard.py"
+        }
+      ],
+      "subject": "onboarding:mcp/test_support/agents_remember_test_support/testing/database_retirement_guard.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "df82c33011d9e043839e1e43b1676439199b4072",
+            "content": "sha256:faa3b6d7857d542788d7b895c17dac159722efee4c8bbbfbb0abf9230415ecd1",
+            "locator": {
+              "kind": "symbol",
+              "name": "StagesLine"
+            },
+            "path": "dashboard/src/panels/review/reading/StagesLine.tsx"
+          },
+          "before": {
+            "blob": "4979ebd37bd9e43135f22c3a1a92c62f609b92d2",
+            "content": "sha256:ee48261ff2064ee6809c811cedaef4c01b555dd526f64ed38642844cc70737dd",
+            "locator": {
+              "kind": "symbol",
+              "name": "StagesLine"
+            },
+            "path": "dashboard/src/panels/review/reading/StagesLine.tsx"
+          },
+          "id": "RLZ-1G7NAF"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-D6PK8A",
+      "items": [
+        "sha256:71ed8cc95bd2b76d96a78c01fe83b755d3e8ba922651b22142cb03b7b11d702f"
+      ],
+      "reason": "The leaf re-anchors this invariant's realizations and proofs after the index build gained the persistent parse store and the batched proof read, and this tree adds two test-isolation guards; the record's statement and meaning are unchanged. Touched files: dashboard/src/panels/review/reading/StagesLine.tsx.",
+      "revision": 1,
+      "subject": "INV-1K90VW"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-D6SVF2",
+      "items": [
+        "sha256:49ce8931bf8d24ca94c213657e136e38ef5eed9e7cdccc2e0008345581acf392"
+      ],
+      "reason": "The card records the request collector for batched review proofs.",
+      "sources": [
+        {
+          "blob": "159d5eeceba50f7c7c02ed25d14198d19f32c17a",
+          "path": "mcp/src/agents_remember/models/knowledge_files/record_state.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/models/knowledge_files/record_state.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-D73FQ9",
+      "items": [
+        "sha256:b30e3c1ea4320e4522208dfb8b09bd7915e0b04542f0fea7c084f9e801906180",
+        "sha256:c2d0786f5c8fd9fd7f125994d33cda350b3b10c7653fdc5ceadfc252563a6e03",
+        "sha256:de48770878483b6a360401f7911fd16612066f72262ddb58890ee878520379db",
+        "sha256:f1a328e2a616910482e95b79bf29ba9dd1fd55dded05591356cefd30e6d9fcf0"
+      ],
+      "reason": "The card records the parse store's file and lock among the cache's expected files and the command's parse counters.",
+      "sources": [
+        {
+          "blob": "5e4588b8d624993c271d695b9b24063c29eeb30e",
+          "path": "mcp/tests/test_knowledge_index.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_index.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-DEG9AN",
+      "items": [
+        "sha256:9ede3a2e0e2f1f1902e77d4baed71f33ebd3c23ee928672be1abd7639591cc22"
+      ],
+      "reason": "The card is new and describes the bounded persistent parse store as one file with its own lock.",
+      "sources": [
+        {
+          "blob": "41b497e9490398fd25d3469979f8c2c1e3b4b6c8",
+          "path": "mcp/src/agents_remember/memory/knowledge_index/parse_cache.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/memory/knowledge_index/parse_cache.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "f3e42f52b8b80d9e91c2a44a307777374f31a7ed",
+            "content": "sha256:29ce9c68ca6b81b87b0a185f870bf90231c6701b011846a5fd1f702895ac963e",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_unknown_build_private_files_support_real_reads_and_are_not_shared"
+            },
+            "path": "mcp/tests/test_knowledge_index_build_identity.py"
+          },
+          "before": {
+            "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
+            "content": "sha256:1e38ae9071a45fc152f7f06210c2f365b28013ce0a02fdacd92c4161d89c9976",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_unknown_build_private_files_support_real_reads_and_are_not_shared"
+            },
+            "path": "mcp/tests/test_knowledge_index_build_identity.py"
+          },
+          "id": "PRF-MYD7PC"
+        },
+        {
+          "after": {
+            "blob": "4a489f5f5900c3f9d07dbf14ea57ceeffc661b03",
+            "content": "sha256:3355bfab08070c52ee3c793e9bb853f7d24f700aba2b6a856e60b98bc583869a",
+            "locator": {
+              "kind": "symbol",
+              "name": "KnowledgeIndexCache"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+          },
+          "before": {
+            "blob": "fde6f54816f48035b742a803d60c1c9ff942a901",
+            "content": "sha256:8e0297c4b5af2438b6cbd59b39cfc00808a52575247f79943477a9260699605e",
+            "locator": {
+              "kind": "symbol",
+              "name": "KnowledgeIndexCache"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+          },
+          "id": "RLZ-8GPEZZ"
+        },
+        {
+          "after": {
+            "blob": "024a5e9a79e479cf538c32ad1588938722d72d20",
+            "content": "sha256:5ce111dfb249b928117d5ca772d38bb2c1ff11b7304c33ea69e4ae3079f2d31a",
+            "locator": {
+              "kind": "symbol",
+              "name": "run"
+            },
+            "path": "mcp/src/agents_remember/cli/knowledge_index.py"
+          },
+          "before": {
+            "blob": "0b1b8df603c67c119e171343c1a99b158893e166",
+            "content": "sha256:bd36bba591fb309489798b0af230731f56943d3c117b0ada805ebac03fa20838",
+            "locator": {
+              "kind": "symbol",
+              "name": "run"
+            },
+            "path": "mcp/src/agents_remember/cli/knowledge_index.py"
+          },
+          "id": "RLZ-ZRFENE"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-EPA3AB",
+      "items": [
+        "sha256:da8fbdd5203b14fa7613224f1a1c529d7fed844c61b009f2f016a3ba9dd826db"
+      ],
+      "reason": "The leaf re-anchors this invariant's realizations and proofs after the index build gained the persistent parse store and the batched proof read, and this tree adds two test-isolation guards; the record's statement and meaning are unchanged. Touched files: mcp/src/agents_remember/cli/knowledge_index.py, mcp/src/agents_remember/memory/knowledge_index/cache.py, mcp/tests/test_knowledge_index_build_identity.py.",
+      "revision": 3,
+      "subject": "INV-AYMK61"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-FBWWAG",
+      "items": [
+        "sha256:35eccdd3c0933f321739ecb2f8aae6e516e55490389428784e53114cd4c342c9"
+      ],
+      "reason": "The hunk is plumbing for the recorded change; its behavior is realized by the recorded invariant's targets.",
+      "subject": "hunk:sha256:35eccdd3c0933f321739ecb2f8aae6e516e55490389428784e53114cd4c342c9"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "7493f28d33ce50d14808835aa679a7bc92f53748",
+            "content": "sha256:001cd7d69182254696cb3e8e76df5e5d3e62b13cab291082f3200eaf4f9394eb",
+            "locator": {
+              "kind": "symbol",
+              "name": "PROCESS_MUTABLE_STATES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "before": {
+            "blob": "04cd7abc1b3856990bf09d7bf1b06dc8e7970582",
+            "content": "sha256:b86e057259c6622121c9b14952cfacfcc78c8f8a157d84c28cd6f51337ff6153",
+            "locator": {
+              "kind": "symbol",
+              "name": "PROCESS_MUTABLE_STATES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "id": "RLZ-FXCVRG"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-FCSK4J",
+      "items": [
+        "sha256:a39a9f01d34a7c7246d22270f640c42da19be7ba276b77eefb197301e53ffdba"
+      ],
+      "reason": "The leaf re-anchors this invariant's realizations and proofs after the index build gained the persistent parse store and the batched proof read, and this tree adds two test-isolation guards; the record's statement and meaning are unchanged. Touched files: mcp/test_support/agents_remember_test_support/testing/global_state.py.",
+      "revision": 1,
+      "subject": "INV-CSJ1ZD"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-G323FM",
+      "items": [
+        "sha256:6fd9cdfff721146bb9f45c9e4216ec742e75b484784dc0fd340232c564821735"
+      ],
+      "reason": "The hunk is plumbing for the recorded change; its behavior is realized by the recorded invariant's targets.",
+      "subject": "hunk:sha256:6fd9cdfff721146bb9f45c9e4216ec742e75b484784dc0fd340232c564821735"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-G9AWTG",
+      "items": [
+        "sha256:2c6db737750d727d9a260decc00eef8e4f53588c36c8866ae536d8112462cacb"
+      ],
+      "reason": "The overview records the persistent parse store file and the batched proof read in the cache paragraph.",
+      "sources": [
+        {
+          "blob": "73036d37584d244182a23a08747e2419e1291851",
+          "path": "mcp/src/agents_remember/memory/knowledge_index/build.py"
+        },
+        {
+          "blob": "4a489f5f5900c3f9d07dbf14ea57ceeffc661b03",
+          "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+        },
+        {
+          "blob": "41b497e9490398fd25d3469979f8c2c1e3b4b6c8",
+          "path": "mcp/src/agents_remember/memory/knowledge_index/parse_cache.py"
+        },
+        {
+          "blob": "656c906c446f9f2cfe8c1fb7b9d7c7ed8121966d",
+          "path": "mcp/src/agents_remember/memory/knowledge_index/tree.py"
+        },
+        {
+          "blob": "6c57e87e52826c47cf83d6f2f7d74b16292d5f41",
+          "path": "mcp/src/agents_remember/memory/reviewed_content.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/memory/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "73036d37584d244182a23a08747e2419e1291851",
+            "content": "sha256:3ff5a662a18657411559982d8edfade7981364b44c457a410e6b474c3d8e9e5c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_reader"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/build.py"
+          },
+          "before": {
+            "blob": "cb87a7fa7ca0acce616f3741e047de5b116a78da",
+            "content": "sha256:d69b010fe15c199e2ff460e09858de2d0e976e6db6d20592cd97662361aeeb46",
+            "locator": {
+              "kind": "symbol",
+              "name": "_reader"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/build.py"
+          },
+          "id": "RLZ-ZAA224"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-GG374M",
+      "items": [
+        "sha256:f40951e55ba341a2a3b47e64dcc3d4221203f765af7c19cd5642f80febc75eec"
+      ],
+      "reason": "The leaf re-anchors this invariant's realizations and proofs after the index build gained the persistent parse store and the batched proof read, and this tree adds two test-isolation guards; the record's statement and meaning are unchanged. Touched files: mcp/src/agents_remember/memory/knowledge_index/build.py.",
+      "revision": 1,
+      "subject": "INV-CZXXR2"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "73036d37584d244182a23a08747e2419e1291851",
+            "content": "sha256:b5283c8b6d43dea0da4af93b85c0e876deb11607bc0b3d1f74b13e70dd1b6eb1",
+            "locator": {
+              "end": 310,
+              "kind": "line_range",
+              "start": 241
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/build.py"
+          },
+          "before": {
+            "blob": "cb87a7fa7ca0acce616f3741e047de5b116a78da",
+            "content": "sha256:005572adf84af8a257c0171eea0a98b60474a23aec2b532bb27168d16a73d601",
+            "locator": {
+              "end": 269,
+              "kind": "line_range",
+              "start": 219
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/build.py"
+          },
+          "id": "RLZ-6S51VT"
+        },
+        {
+          "after": {
+            "blob": "6c57e87e52826c47cf83d6f2f7d74b16292d5f41",
+            "content": "sha256:f5f8bf73bbc42baeac5b7ccab4ceb303ef1047a7efe3846f0965c52c22337c3d",
+            "locator": {
+              "kind": "symbol",
+              "name": "reviewed_content"
+            },
+            "path": "mcp/src/agents_remember/memory/reviewed_content.py"
+          },
+          "before": {
+            "blob": "6cd5fcc58f7a1e9175f3e79a0548bd814ba74ea8",
+            "content": "sha256:721001edfa9772e86fd5b1eedca869d8cfc156e66aed7fddca2f4b2759fe900b",
+            "locator": {
+              "kind": "symbol",
+              "name": "reviewed_content"
+            },
+            "path": "mcp/src/agents_remember/memory/reviewed_content.py"
+          },
+          "id": "RLZ-8SXTRG"
+        },
+        {
+          "after": {
+            "blob": "656c906c446f9f2cfe8c1fb7b9d7c7ed8121966d",
+            "content": "sha256:cc403ad146391bd8e58e4f22ae7bfe1d70fbe1aeb7e407256118b302eb2dec5e",
+            "locator": {
+              "end": 163,
+              "kind": "line_range",
+              "start": 138
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/tree.py"
+          },
+          "before": {
+            "blob": "29a9a2217da6095bc74b7e5c46ef90516cb969a5",
+            "content": "sha256:1b66919613846cde7bca234e3c827d5891196962b5bc89f8cb221bc28a1a10d1",
+            "locator": {
+              "end": 141,
+              "kind": "line_range",
+              "start": 121
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/tree.py"
+          },
+          "id": "RLZ-8WWHRV"
+        },
+        {
+          "after": {
+            "blob": "656c906c446f9f2cfe8c1fb7b9d7c7ed8121966d",
+            "content": "sha256:a56ff4adf520c4fb8b9d8f72f7d7a35847bc569f07dd345c69e6420df4b185af",
+            "locator": {
+              "end": 71,
+              "kind": "line_range",
+              "start": 58
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/tree.py"
+          },
+          "before": {
+            "blob": "29a9a2217da6095bc74b7e5c46ef90516cb969a5",
+            "content": "sha256:2db334d822b9b98c190185357a333f842e67bae698aac0dd721156e1cf747655",
+            "locator": {
+              "end": 66,
+              "kind": "line_range",
+              "start": 58
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/tree.py"
+          },
+          "id": "RLZ-FTHSPZ"
+        },
+        {
+          "after": {
+            "blob": "656c906c446f9f2cfe8c1fb7b9d7c7ed8121966d",
+            "content": "sha256:f8b38c81767bd0863abc9fc6c1ee30a084b30e968dc3efc166ae96242554b9a7",
+            "locator": {
+              "end": 135,
+              "kind": "line_range",
+              "start": 116
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/tree.py"
+          },
+          "before": {
+            "blob": "29a9a2217da6095bc74b7e5c46ef90516cb969a5",
+            "content": "sha256:60bd04265b93a94a52d273e18f61eac528b1ed67aba7643186e2bb71a43be528",
+            "locator": {
+              "end": 118,
+              "kind": "line_range",
+              "start": 104
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/tree.py"
+          },
+          "id": "RLZ-XVDBDE"
+        },
+        {
+          "after": {
+            "blob": "159d5eeceba50f7c7c02ed25d14198d19f32c17a",
+            "content": "sha256:4fe78acf1e0c7314cbfd560590ca3eb730c914f8ea6a9d2dc7b78d3c6f570b19",
+            "locator": {
+              "kind": "symbol",
+              "name": "RevisionStates"
+            },
+            "path": "mcp/src/agents_remember/models/knowledge_files/record_state.py"
+          },
+          "before": {
+            "blob": "fb49b4615b68340bbf04ef366c15fe4e4931468e",
+            "content": "sha256:2789e906e131105881dbe2045f47f263d84f25c88c5ebc644397b3e7dbae6a54",
+            "locator": {
+              "kind": "symbol",
+              "name": "RevisionStates"
+            },
+            "path": "mcp/src/agents_remember/models/knowledge_files/record_state.py"
+          },
+          "id": "RLZ-Z3HRBT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-GTJYA4",
+      "items": [
+        "sha256:29e99750b47b38be8dddeb7119cb75ec0d508429656fed7afb63f80226be1af1"
+      ],
+      "reason": "The leaf re-anchors this invariant's realizations and proofs after the index build gained the persistent parse store and the batched proof read, and this tree adds two test-isolation guards; the record's statement and meaning are unchanged. Touched files: mcp/src/agents_remember/memory/knowledge_index/build.py, mcp/src/agents_remember/memory/knowledge_index/tree.py, mcp/src/agents_remember/memory/reviewed_content.py, mcp/src/agents_remember/models/knowledge_files/record_state.py.",
+      "revision": 2,
+      "subject": "INV-X8FRT8"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-GZ041A",
+      "items": [
+        "sha256:4e2dc6d30889ba1eb8d8abad907ad68dd0b67917e08780487bc3bdeb69353f4e"
+      ],
+      "reason": "The hunk is plumbing for the recorded change; its behavior is realized by the recorded invariant's targets.",
+      "subject": "hunk:sha256:4e2dc6d30889ba1eb8d8abad907ad68dd0b67917e08780487bc3bdeb69353f4e"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "242fa9628c1d0e80773a8a2964188677c544f8e3",
+            "content": "sha256:013ed1fd3dd7833f4de10bb34a713396dfe6ad4b52f0092864f0a22d8a6b74b6",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_test_run_prints_the_lane_refusal_once_with_the_command"
+            },
+            "path": "mcp/tests/test_evidence_catalog_canonical_form.py"
+          },
+          "before": {
+            "blob": "4932eb280652fcb97ec2520ad96dc009cb7b4a83",
+            "content": "sha256:29f5446bf3ddeabed6e2bce6985d076aedf5bae0a8991745c212f502d7a236aa",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_test_run_prints_the_lane_refusal_once_with_the_command"
+            },
+            "path": "mcp/tests/test_evidence_catalog_canonical_form.py"
+          },
+          "id": "PRF-D12G9F"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-H98B72",
+      "items": [
+        "sha256:ffc60b66dff8271b6fcb795f5c3e9a3f0bf8e1f1152241b798d386a83532f188"
+      ],
+      "reason": "The leaf re-anchors this invariant's realizations and proofs after the index build gained the persistent parse store and the batched proof read, and this tree adds two test-isolation guards; the record's statement and meaning are unchanged. Touched files: mcp/tests/test_evidence_catalog_canonical_form.py.",
+      "revision": 2,
+      "subject": "INV-K0CS85"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-HVPDJX",
+      "items": [
+        "sha256:cf2a46a953d6dc16a1afe1268af12c398419e69d36cbd98a4212cdf3558951c1"
+      ],
+      "reason": "The hunk is plumbing for the recorded change; its behavior is realized by the recorded invariant's targets.",
+      "subject": "hunk:sha256:cf2a46a953d6dc16a1afe1268af12c398419e69d36cbd98a4212cdf3558951c1"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-JC82Y4",
+      "items": [
+        "sha256:612652c26fd3a6285850388fcb91300c38241a453aa322887f770211a92dc879"
+      ],
+      "reason": "The card records the parse store's module registration and the cache-only inside set the surface test allows.",
+      "sources": [
+        {
+          "blob": "2d30e3d670826391f187ba25766efda414df8e4e",
+          "path": "mcp/tests/test_knowledge_database_retired.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_database_retired.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-JRGQET",
+      "items": [
+        "sha256:377af4d3a77bd94ff0ffc662078df26ad5fbd3aefee9e133a26d9f2cfde0dd07"
+      ],
+      "reason": "The card records the parse store file the temporary build opens inside the cache and closes.",
+      "sources": [
+        {
+          "blob": "4a489f5f5900c3f9d07dbf14ea57ceeffc661b03",
+          "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/memory/knowledge_index/cache.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-K0Q586",
+      "items": [
+        "sha256:527dbe2ee63759f86ca94b7420acae08b4e3ca57afb0e8f59ed959eaa9bc0ca8"
+      ],
+      "reason": "The support overview describes the testing package; the guard's allowance does not change its description.",
+      "sources": [
+        {
+          "blob": "aa3fa4b5c95c39e7ff0d5adeeee9279869dbeaf5",
+          "path": "mcp/test_support/agents_remember_test_support/testing/database_retirement_guard.py"
+        },
+        {
+          "blob": "7493f28d33ce50d14808835aa679a7bc92f53748",
+          "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+        }
+      ],
+      "subject": "onboarding:mcp/test_support/agents_remember_test_support/testing/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-KEQW2E",
+      "items": [
+        "sha256:39d270bccf044586d9f878011f1ab3d6822569cec8a9d9f547649a712de4f6a7"
+      ],
+      "reason": "The hunk is plumbing for the recorded change; its behavior is realized by the recorded invariant's targets.",
+      "subject": "hunk:sha256:39d270bccf044586d9f878011f1ab3d6822569cec8a9d9f547649a712de4f6a7"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-5YPFVJ",
+          "revision": 4
+        },
+        {
+          "id": "INV-KE2ZHT",
+          "revision": 2
+        },
+        {
+          "id": "INV-KJN5GP",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-KWM3GB",
+      "items": [
+        "sha256:a17458178fa776633f5cfdd5c23d35e50721e6c04675a22cc927ff831237d185"
+      ],
+      "reason": "The leaf re-anchors realizations and proofs of its members without changing the family's guarantee, member list or routes.",
+      "revision": 5,
+      "subject": "FAM-3FTGSA"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-MAYCPS",
+      "items": [
+        "sha256:5c9b357de5e4735834298f40af78e3501ecf34b4af40203eec2ccfbea2bee4d5"
+      ],
+      "reason": "The import, the monkeypatch parameter and the frozen-clock setup are test isolation bookkeeping; the recorded invariant's behavior is unchanged.",
+      "subject": "hunk:sha256:5c9b357de5e4735834298f40af78e3501ecf34b4af40203eec2ccfbea2bee4d5"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-MC6Q0Y",
+      "items": [
+        "sha256:8e46b8920913a7ea3cedcc64753a6f2a7a9a138f7860d9ebcb29460bd4818a5c"
+      ],
+      "reason": "The card records the new module's lane registration and the current 714/868 counts.",
+      "sources": [
+        {
+          "blob": "74a0d5cada2818b5d0464dbd8856979e2809aeff",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test-evidence-lanes.toml"
+    },
+    {
+      "because": [
+        {
+          "id": "LRL-R06",
+          "packet": "requirements/LRL-R06-v1-the-index-build-costs-less.md",
+          "task": {
+            "path": "261128_intent-review-load-latency",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-MKSWZ7",
+      "items": [
+        "sha256:b9a2227a028073c177eaec9e03d32ed5f214a5546859dfbb78c7267e31dbfb90"
+      ],
+      "reason": "The reconsideration refresh re-anchored the fired link to the current index build; the chosen option and both alternatives are unchanged, so the record is clarified, not re-decided.",
+      "revision": 13,
+      "subject": "DEC-H24NXK"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-N2J7HK",
+      "items": [
+        "sha256:3428d931395455e2e61dfd0e9946769e1fac60adff13e79c2b84a95263b5daed",
+        "sha256:5a39bed4fc054ac683c5a257156c4e6e8a8e27ccc77b396beb84df4a6fa5cea7",
+        "sha256:acbc0ec9cafadd112e7f525230d4c73a8a7cad45c010b773ef2233399cc1d491",
+        "sha256:c6e72bdb4b65ec9fefb2fe136e36e0c0c4fdd26e97e9b559b1a2ef8cf251adca"
+      ],
+      "reason": "The card's anchors were refreshed to the typing-fix tree 02873d69 (blob a9b0d56d); the freeze guard, its instant and its one claim are unchanged.",
+      "sources": [
+        {
+          "blob": "a9b0d56dc45ad19ac8f3c8c4fc3b08c0f714a0a8",
+          "path": "mcp/tests/test_memory_review_lane.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_memory_review_lane.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-NA25WT",
+      "items": [
+        "sha256:be28d7bd15544bcc3582b258b44744f78fccc8bc9dc61e680dd3aa682cf1681d"
+      ],
+      "reason": "The test-support register gains the parse store's resolved-class row, so a preceding module's pickle payloads cannot make a later module's parse decision depend on import order; the module reset clears it.",
+      "sources": [
+        {
+          "blob": "7493f28d33ce50d14808835aa679a7bc92f53748",
+          "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+        }
+      ],
+      "subject": "onboarding:mcp/test_support/agents_remember_test_support/testing/global_state.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-NC1E7G",
+      "items": [
+        "sha256:3691dd79f0437c5644537669486132712c98a87e030ff70b99e9e415d4f1b72e"
+      ],
+      "reason": "The hunk is plumbing for the recorded change; its behavior is realized by the recorded invariant's targets.",
+      "subject": "hunk:sha256:3691dd79f0437c5644537669486132712c98a87e030ff70b99e9e415d4f1b72e"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-NKBFFQ",
+      "items": [
+        "sha256:f1a328e2a616910482e95b79bf29ba9dd1fd55dded05591356cefd30e6d9fcf0"
+      ],
+      "reason": "The hunk is plumbing for the recorded change; its behavior is realized by the recorded invariant's targets.",
+      "subject": "hunk:sha256:f1a328e2a616910482e95b79bf29ba9dd1fd55dded05591356cefd30e6d9fcf0"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-NMNDV4",
+      "items": [
+        "sha256:5d993e738f9667e068432f210b1798d37da18a226b07256ed7028a0204fd1b24"
+      ],
+      "reason": "The card records the parse store, the batched proof read and the build's parse counters.",
+      "sources": [
+        {
+          "blob": "73036d37584d244182a23a08747e2419e1291851",
+          "path": "mcp/src/agents_remember/memory/knowledge_index/build.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/memory/knowledge_index/build.py"
+    },
+    {
+      "because": [
+        {
+          "id": "LRL-R06",
+          "packet": "requirements/LRL-R06-v1-the-index-build-costs-less.md",
+          "task": {
+            "path": "261128_intent-review-load-latency",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-NR3NA0",
+      "items": [
+        "sha256:abef160f759253d51a58377508ae889c8b40c5797d1ee65b8fc00a32387f9928"
+      ],
+      "reason": "The reconsideration refresh re-anchored the fired link to the current knowledge-index cache; the chosen option and both alternatives are unchanged, so the record is clarified, not re-decided.",
+      "revision": 6,
+      "subject": "DEC-RHA6S1"
+    },
+    {
+      "disposition": "still_rejected",
+      "id": "ROW-NV16CV",
+      "items": [
+        "sha256:e524742e34def385e65d8b8e35568bebbd6ca41fa3242f3a5e0583d03be022d1"
+      ],
+      "reason": "This leaf makes a cold build cheaper by reusing parses within the existing per-destination cache. It adds no shared warm serving daemon and no log or benchmark showing cold index opens dominating concurrent-turn latency across seats, so the deferral stands.",
+      "subject": "reconsider:DEC-RHA6S1#1"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-6GVK07",
+          "revision": 1
+        },
+        {
+          "id": "INV-K0CS85",
+          "revision": 2
+        },
+        {
+          "id": "INV-RDQYV3",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-P26K19",
+      "items": [
+        "sha256:c851006f9f4bf3ab0d7a987b1afff8999fc30a4120ae83ab8fa291969124c362"
+      ],
+      "reason": "The leaf re-anchors realizations and proofs of its members without changing the family's guarantee, member list or routes.",
+      "revision": 2,
+      "subject": "FAM-DBX1PN"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-P98YAT",
+      "items": [
+        "sha256:a1b03ff5eadb1d2e936868d16492b8ec76fe001170fbf9e940750f031d8bd60a"
+      ],
+      "reason": "The card records the build's parse hit, miss and retained-byte counters in the command's JSON.",
+      "sources": [
+        {
+          "blob": "024a5e9a79e479cf538c32ad1588938722d72d20",
+          "path": "mcp/src/agents_remember/cli/knowledge_index.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/knowledge_index.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-PBSYKF",
+      "items": [
+        "sha256:b05a1ebd859592509d2f46a83095ba9da6c888f493bda771f5aeac7fc70c7d4a"
+      ],
+      "reason": "The hunk is plumbing for the recorded change; its behavior is realized by the recorded invariant's targets.",
+      "subject": "hunk:sha256:b05a1ebd859592509d2f46a83095ba9da6c888f493bda771f5aeac7fc70c7d4a"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-PJ7FBV",
+      "items": [
+        "sha256:973a0abae644ef1298151cb39b8e0d943958e570413ba9d5df9031dadc282905"
+      ],
+      "reason": "The overview describes the model package; the changed file only gains a request method and the overview's description still holds.",
+      "sources": [
+        {
+          "blob": "159d5eeceba50f7c7c02ed25d14198d19f32c17a",
+          "path": "mcp/src/agents_remember/models/knowledge_files/record_state.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/models/overview"
+    },
+    {
+      "considered": [
+        "FAM-7NBVYB",
+        "FAM-7ZPFMC",
+        "FAM-ZPQR9K"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-PJGRRX",
+      "items": [],
+      "reason": "This rule states a build-cost mechanism or its measurement; the existing families' joint guarantees do not name it, so it stands alone.",
+      "revision": 1,
+      "subject": "membership:INV-AVVZAK"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-PMXHKV",
+      "items": [
+        "sha256:b30e3c1ea4320e4522208dfb8b09bd7915e0b04542f0fea7c084f9e801906180"
+      ],
+      "reason": "The hunk is plumbing for the recorded change; its behavior is realized by the recorded invariant's targets.",
+      "subject": "hunk:sha256:b30e3c1ea4320e4522208dfb8b09bd7915e0b04542f0fea7c084f9e801906180"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "7493f28d33ce50d14808835aa679a7bc92f53748",
+            "content": "sha256:001cd7d69182254696cb3e8e76df5e5d3e62b13cab291082f3200eaf4f9394eb",
+            "locator": {
+              "kind": "symbol",
+              "name": "PROCESS_MUTABLE_STATES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "before": {
+            "blob": "04cd7abc1b3856990bf09d7bf1b06dc8e7970582",
+            "content": "sha256:b86e057259c6622121c9b14952cfacfcc78c8f8a157d84c28cd6f51337ff6153",
+            "locator": {
+              "kind": "symbol",
+              "name": "PROCESS_MUTABLE_STATES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "id": "RLZ-CSYDPS"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-PP83FK",
+      "items": [
+        "sha256:19e2d4a1eb95096cd9aef5d15fde86da1c3d66da2123c8d27c94f59aa821b37b"
+      ],
+      "reason": "The leaf re-anchors this invariant's realizations and proofs after the index build gained the persistent parse store and the batched proof read, and this tree adds two test-isolation guards; the record's statement and meaning are unchanged. Touched files: mcp/test_support/agents_remember_test_support/testing/global_state.py.",
+      "revision": 1,
+      "subject": "INV-KQ8BKK"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-QX7D09",
+      "items": [
+        "sha256:3115527c7b96df1e3b28b8b4a29c4ea403e426c8bb25bc64b3a36fe0bce8af6c"
+      ],
+      "reason": "The hunk is plumbing for the recorded change; its behavior is realized by the recorded invariant's targets.",
+      "subject": "hunk:sha256:3115527c7b96df1e3b28b8b4a29c4ea403e426c8bb25bc64b3a36fe0bce8af6c"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "3d3437c37f30d948a692ebc9810e9c4f1695d716",
+            "content": "sha256:a3e3cf321fbcc7f99eec47103709023618c173427c56505273c9b00c896fe840",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "fa5aaff0d42b399fe1fd97c4280f5040a2abf761",
+            "content": "sha256:94091aff5f260c62b6aec2ddf2567cb63520d7360b2c18798a7fa7338c171868",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-8RHQED"
+        },
+        {
+          "after": {
+            "blob": "74a0d5cada2818b5d0464dbd8856979e2809aeff",
+            "content": "sha256:9016de6d905449e1b81f5115673bf1555995337d4ac5b00f5eeb024379b0d1ce",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "7a81036a8146f9f23dfceebf34149512dd8f9dfe",
+            "content": "sha256:1fb132008130fdd25ad8c01c33c211cffedf52976e46ca551f02cc8109cc1f6d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-MC12B0"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-R2DJBV",
+      "items": [
+        "sha256:75dc1444e62da3abdbd0a9e9466d5a3b42ba03d865fe3f2cb054fca35bead04b"
+      ],
+      "reason": "The leaf re-anchors this invariant's realizations and proofs after the index build gained the persistent parse store and the batched proof read, and this tree adds two test-isolation guards; the record's statement and meaning are unchanged. Touched files: mcp/tests/evidence-lifecycle.toml, mcp/tests/test-evidence-lanes.toml.",
+      "revision": 3,
+      "subject": "INV-H1BCMX"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "6c57e87e52826c47cf83d6f2f7d74b16292d5f41",
+            "content": "sha256:f5f8bf73bbc42baeac5b7ccab4ceb303ef1047a7efe3846f0965c52c22337c3d",
+            "locator": {
+              "kind": "symbol",
+              "name": "reviewed_content"
+            },
+            "path": "mcp/src/agents_remember/memory/reviewed_content.py"
+          },
+          "before": {
+            "blob": "6cd5fcc58f7a1e9175f3e79a0548bd814ba74ea8",
+            "content": "sha256:721001edfa9772e86fd5b1eedca869d8cfc156e66aed7fddca2f4b2759fe900b",
+            "locator": {
+              "kind": "symbol",
+              "name": "reviewed_content"
+            },
+            "path": "mcp/src/agents_remember/memory/reviewed_content.py"
+          },
+          "id": "RLZ-75FCS1"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-RE3ZQ6",
+      "items": [
+        "sha256:2d659f142b3678c767630214b104881aa531ba8f54fcaeb24f3c567cb16a8337"
+      ],
+      "reason": "The leaf re-anchors this invariant's realizations and proofs after the index build gained the persistent parse store and the batched proof read, and this tree adds two test-isolation guards; the record's statement and meaning are unchanged. Touched files: mcp/src/agents_remember/memory/reviewed_content.py.",
+      "revision": 1,
+      "subject": "INV-Z0FRT0"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "74a0d5cada2818b5d0464dbd8856979e2809aeff",
+            "content": "sha256:9016de6d905449e1b81f5115673bf1555995337d4ac5b00f5eeb024379b0d1ce",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "7a81036a8146f9f23dfceebf34149512dd8f9dfe",
+            "content": "sha256:1fb132008130fdd25ad8c01c33c211cffedf52976e46ca551f02cc8109cc1f6d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-XQXYDT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-RJ2KEP",
+      "items": [
+        "sha256:c492952437a730e2e9c9fb9f2589e42b61fdec8ba42f5f53c161f440f5c7eb44"
+      ],
+      "reason": "The leaf re-anchors this invariant's realizations and proofs after the index build gained the persistent parse store and the batched proof read, and this tree adds two test-isolation guards; the record's statement and meaning are unchanged. Touched files: mcp/tests/test-evidence-lanes.toml.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4a489f5f5900c3f9d07dbf14ea57ceeffc661b03",
+            "content": "sha256:bd234ef8750096d6d2e65e44aef1289637b5bf94737039fd57268bdda96c60a4",
+            "locator": {
+              "kind": "symbol",
+              "name": "KnowledgeIndexCache._build_temporary"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+          },
+          "before": {
+            "blob": "fde6f54816f48035b742a803d60c1c9ff942a901",
+            "content": "sha256:29f046f114284f76f2c9a2a6502142b03288a9b2a3c54b1f5bd4ce80c9859ba6",
+            "locator": {
+              "kind": "symbol",
+              "name": "KnowledgeIndexCache._build_temporary"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+          },
+          "id": "RLZ-GHSJKB"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-RJFSH8",
+      "items": [
+        "sha256:dfb50f7085fcd0b60660b5c5bf4b294a614d366bc80ce1262acffa1aaabdfd97"
+      ],
+      "reason": "The leaf re-anchors this invariant's realizations and proofs after the index build gained the persistent parse store and the batched proof read, and this tree adds two test-isolation guards; the record's statement and meaning are unchanged. Touched files: mcp/src/agents_remember/memory/knowledge_index/cache.py.",
+      "revision": 1,
+      "subject": "INV-D0JY09"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-SBKEG3",
+      "items": [
+        "sha256:182f2d6a3035a206fe0013175e5edec59baac013d78ff5409b267c5a1a95fc35"
+      ],
+      "reason": "The hunk is plumbing for the recorded change; its behavior is realized by the recorded invariant's targets.",
+      "subject": "hunk:sha256:182f2d6a3035a206fe0013175e5edec59baac013d78ff5409b267c5a1a95fc35"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "f3e42f52b8b80d9e91c2a44a307777374f31a7ed",
+            "content": "sha256:21498626215c4b1d715ee9765268c7417ea435235479a9cca7e383627c5ae8f5",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_eviction_keeps_registered_and_ambiguous_current_pid_temps"
+            },
+            "path": "mcp/tests/test_knowledge_index_build_identity.py"
+          },
+          "before": {
+            "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
+            "content": "sha256:22d114d93e8ca15e2880acb623d59e462db015f5785926e7721e788228140597",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_eviction_keeps_registered_and_ambiguous_current_pid_temps"
+            },
+            "path": "mcp/tests/test_knowledge_index_build_identity.py"
+          },
+          "id": "PRF-FFKG8M"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-SE7EX6",
+      "items": [
+        "sha256:21c697436753607162a24353b67e7d07e0a4fc69027a257f97eea1046d068c87"
+      ],
+      "reason": "The leaf re-anchors this invariant's realizations and proofs after the index build gained the persistent parse store and the batched proof read, and this tree adds two test-isolation guards; the record's statement and meaning are unchanged. Touched files: mcp/tests/test_knowledge_index_build_identity.py.",
+      "revision": 2,
+      "subject": "INV-2B865P"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-SGH47S",
+      "items": [
+        "sha256:de650bdcb2b97b9c10190e4d7ae8eec2731e9b327f077dbf8c11edf26875eb55"
+      ],
+      "reason": "The card records the nested controller run's 120-second hang guard and why it is a bound, not a performance claim.",
+      "sources": [
+        {
+          "blob": "242fa9628c1d0e80773a8a2964188677c544f8e3",
+          "path": "mcp/tests/test_evidence_catalog_canonical_form.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_evidence_catalog_canonical_form.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-TDYPZW",
+      "items": [
+        "sha256:35eccdd3c0933f321739ecb2f8aae6e516e55490389428784e53114cd4c342c9",
+        "sha256:368da99fb56635520a16767967b7d0c94876ce8a957c34786bb2080d633a3b15",
+        "sha256:39d270bccf044586d9f878011f1ab3d6822569cec8a9d9f547649a712de4f6a7",
+        "sha256:7bec3feba59dbb6c83c82ed1448588108a80179e1eef7ecbcc0ab504c5d422de",
+        "sha256:97d205bab134ae35a93fe0f5b411f0521d464458dfc59b99af02dbe4fd8a39f2"
+      ],
+      "reason": "The card records the build doubles' parse_cache keyword and the parse store file left after eviction.",
+      "sources": [
+        {
+          "blob": "f3e42f52b8b80d9e91c2a44a307777374f31a7ed",
+          "path": "mcp/tests/test_knowledge_index_build_identity.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_index_build_identity.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "024a5e9a79e479cf538c32ad1588938722d72d20",
+            "content": "sha256:5ce111dfb249b928117d5ca772d38bb2c1ff11b7304c33ea69e4ae3079f2d31a",
+            "locator": {
+              "kind": "symbol",
+              "name": "run"
+            },
+            "path": "mcp/src/agents_remember/cli/knowledge_index.py"
+          },
+          "before": {
+            "blob": "0b1b8df603c67c119e171343c1a99b158893e166",
+            "content": "sha256:bd36bba591fb309489798b0af230731f56943d3c117b0ada805ebac03fa20838",
+            "locator": {
+              "kind": "symbol",
+              "name": "run"
+            },
+            "path": "mcp/src/agents_remember/cli/knowledge_index.py"
+          },
+          "id": "RLZ-6DB5TV"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-TM0WWT",
+      "items": [
+        "sha256:684b2c30d91983ce9276a5069e05f88c9d5a63f88c555142bf0ba20e69957202"
+      ],
+      "reason": "The leaf re-anchors this invariant's realizations and proofs after the index build gained the persistent parse store and the batched proof read, and this tree adds two test-isolation guards; the record's statement and meaning are unchanged. Touched files: mcp/src/agents_remember/cli/knowledge_index.py.",
+      "revision": 1,
+      "subject": "INV-QQGSAN"
+    },
+    {
+      "considered": [
+        "FAM-7NBVYB",
+        "FAM-7ZPFMC",
+        "FAM-ZPQR9K"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-TZXVH9",
+      "items": [
+        "sha256:55cb6b9ff2db5d5465cb3b8e695049ab891e1930ce91825b074cf7507bd224cb"
+      ],
+      "reason": "No existing family guarantees the cost of an index build or the reuse of parsed documents; the three families that reach the changed files keep their own guarantees.",
+      "revision": 1,
+      "subject": "membership:INV-1ZTJ8B"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-V1TPT7",
+      "items": [
+        "sha256:d461151684b2c367ee6a1329bb36500f2862e7b33c21d180efd573be5674f3c5"
+      ],
+      "reason": "The hunk is plumbing for the recorded change; its behavior is realized by the recorded invariant's targets.",
+      "subject": "hunk:sha256:d461151684b2c367ee6a1329bb36500f2862e7b33c21d180efd573be5674f3c5"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-VRXPDJ",
+      "items": [
+        "sha256:16464fe6ef81220e7b3bc8a64291ef35fd91906a7b1fe2c99a12284864349b10"
+      ],
+      "reason": "The hunk is plumbing for the recorded change; its behavior is realized by the recorded invariant's targets.",
+      "subject": "hunk:sha256:16464fe6ef81220e7b3bc8a64291ef35fd91906a7b1fe2c99a12284864349b10"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-0R04WY",
+          "revision": 1
+        },
+        {
+          "id": "INV-1QE8YM",
+          "revision": 1
+        },
+        {
+          "id": "INV-5GEDEX",
+          "revision": 2
+        },
+        {
+          "id": "INV-69M737",
+          "revision": 1
+        },
+        {
+          "id": "INV-793X8F",
+          "revision": 1
+        },
+        {
+          "id": "INV-AV04NY",
+          "revision": 1
+        },
+        {
+          "id": "INV-B79B38",
+          "revision": 1
+        },
+        {
+          "id": "INV-BNDKC8",
+          "revision": 1
+        },
+        {
+          "id": "INV-CZXJCP",
+          "revision": 1
+        },
+        {
+          "id": "INV-G8AX2H",
+          "revision": 1
+        },
+        {
+          "id": "INV-JAFF6J",
+          "revision": 1
+        },
+        {
+          "id": "INV-KPK1WT",
+          "revision": 2
+        },
+        {
+          "id": "INV-PD5ZD5",
+          "revision": 1
+        },
+        {
+          "id": "INV-TRMMZA",
+          "revision": 1
+        },
+        {
+          "id": "INV-X8FRT8",
+          "revision": 2
+        },
+        {
+          "id": "INV-Z0FRT0",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-WAWNR3",
+      "items": [
+        "sha256:4d689df3833836a4acca6471664b78a0d4fa61453a42b7e1c9d857651e9f08a3"
+      ],
+      "reason": "The leaf re-anchors realizations and proofs of its members without changing the family's guarantee, member list or routes.",
+      "revision": 4,
+      "subject": "FAM-7NBVYB"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-WP6G74",
+      "items": [
+        "sha256:368da99fb56635520a16767967b7d0c94876ce8a957c34786bb2080d633a3b15"
+      ],
+      "reason": "The hunk is plumbing for the recorded change; its behavior is realized by the recorded invariant's targets.",
+      "subject": "hunk:sha256:368da99fb56635520a16767967b7d0c94876ce8a957c34786bb2080d633a3b15"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-WWCBDS",
+      "items": [
+        "sha256:b5e3f68a98458613407d4e996ad5c8e747aaa4579cfc471a5675f19750b6bf18"
+      ],
+      "reason": "The card is new and describes the parse-cache and batched-reader tests as ten functions collecting twelve cases.",
+      "sources": [
+        {
+          "blob": "9084c7e08e92bff29dfe9e938f3bbb66234b0755",
+          "path": "mcp/tests/test_knowledge_index_parse_cache.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_index_parse_cache.py"
+    },
+    {
+      "considered": [
+        "FAM-7NBVYB",
+        "FAM-7ZPFMC",
+        "FAM-ZPQR9K"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-Y6Q137",
+      "items": [],
+      "reason": "This rule states a build-cost mechanism or its measurement; the existing families' joint guarantees do not name it, so it stands alone.",
+      "revision": 1,
+      "subject": "membership:INV-9PJKKB"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-YHTE36",
+      "items": [
+        "sha256:acbc0ec9cafadd112e7f525230d4c73a8a7cad45c010b773ef2233399cc1d491"
+      ],
+      "reason": "The import, the monkeypatch parameter and the frozen-clock setup are test isolation bookkeeping; the recorded invariant's behavior is unchanged.",
+      "subject": "hunk:sha256:acbc0ec9cafadd112e7f525230d4c73a8a7cad45c010b773ef2233399cc1d491"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "73036d37584d244182a23a08747e2419e1291851",
+            "content": "sha256:973cc41cdd3bf476b34bb8129fe4e78601a46cbcb2791d6fa7ca55a515c2351a",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_index"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/build.py"
+          },
+          "before": {
+            "blob": "cb87a7fa7ca0acce616f3741e047de5b116a78da",
+            "content": "sha256:a97871da5278590182cefc3d46df876527e89cb45e690a778166aeac4d71c70c",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_index"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/build.py"
+          },
+          "id": "RLZ-2CGMKD"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-Z7W4MQ",
+      "items": [
+        "sha256:8e51f0da8528170828e7e186469640b09a144e7dfdd85e618a62b50af01b01f1"
+      ],
+      "reason": "The leaf re-anchors this invariant's realizations and proofs after the index build gained the persistent parse store and the batched proof read, and this tree adds two test-isolation guards; the record's statement and meaning are unchanged. Touched files: mcp/src/agents_remember/memory/knowledge_index/build.py.",
+      "revision": 1,
+      "subject": "INV-TT65V5"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ZZGSK7",
+      "items": [
+        "sha256:81753fb55655b35f2e7a2daed598d583bc7af13c422627ce10fcd1c37fd501e8"
+      ],
+      "reason": "The line registers the parse store or its directory as an allowed non-knowledge store; the behavior it protects is realized in parse_cache.py.",
+      "subject": "hunk:sha256:81753fb55655b35f2e7a2daed598d583bc7af13c422627ce10fcd1c37fd501e8"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:c553aed525fcc65e21d6fe26f3bf2b0748776e92e2541ddb8a9ed769c25fe506",
+      "record": "DEC-H24NXK",
+      "revision": 13,
+      "writer": {
+        "at": "2026-11-30T01:03:39+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L6",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "45e84767-ad21-4f0c-86d1-8248bf1084b8",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:281fa690aa402d0571b00b6392bb3dfa07815f230e3f9719d494466abcfccf25",
+      "record": "DEC-RHA6S1",
+      "revision": 6,
+      "writer": {
+        "at": "2026-11-30T02:42:13+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L6",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "45e84767-ad21-4f0c-86d1-8248bf1084b8",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:b768d72552e5581ffc55f991aaf80c8367f7c7e4651ea7e0618af5103870a8e9",
+      "record": "INV-1ZTJ8B",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-30T02:29:40+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L6",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "45e84767-ad21-4f0c-86d1-8248bf1084b8",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:8bb006a1ccbbcd0962c504c36c5e4d7c4861690eaa0e5685ab4db3f80399e86e",
+      "record": "INV-9PJKKB",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-30T02:29:40+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L6",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "45e84767-ad21-4f0c-86d1-8248bf1084b8",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:6b29c3705fdd1b044390742c8dec0439285e96c8b2cb44252fbfa17985dba161",
+      "record": "INV-AVVZAK",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-30T02:29:40+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L6",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "45e84767-ad21-4f0c-86d1-8248bf1084b8",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:364f622fe8b72ce7c8c46f746a2440bfcf73295d28e240e3d3962bb72694f4a0",
+      "record": "INV-M2YNQW",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-30T02:29:40+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L6",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "45e84767-ad21-4f0c-86d1-8248bf1084b8",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:d6fbc8ea05d60e4753e3b0cb233747730b3f8fc0cdd0aa4444db851a10fd11a2",
+      "record": "INV-QQKZ9E",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-30T02:29:40+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261128-LRL-L6",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "45e84767-ad21-4f0c-86d1-8248bf1084b8",
+        "task": "261128-LRL",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    }
+  ]
+}

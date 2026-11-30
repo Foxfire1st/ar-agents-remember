@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test"
+    ],
+    "justification": "test_the_outcome_is_one_structured_log_line captures the single line and its fields for one attempt."
+  },
+  "applicability": "Every prewarm attempt.",
+  "conditions": [
+    "One structured line states the state, reason, base tree, master, leaf, bytes and seconds."
+  ],
+  "exclusions": [
+    "The eviction pass's own line."
+  ],
+  "id": "INV-17MDGK",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_review_prewarm.py::test_the_outcome_is_one_structured_log_line (one record with state, reason, baseTree, master, leaf, bytes, seconds, detail); ::test_a_prewarmed_entry_is_counted_under_its_master_in_the_cache_report."
+      ],
+      "path": "261128-LRL-L5-curator"
+    },
+    "handoffEntry": "LRL-R05/report-line",
+    "leaf": "261128-LRL-L5",
+    "task": "261128-LRL"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Each prewarm writes one structured line stating its state, reason, base tree, master, leaf, bytes and duration, and the published entry is counted under its master in the cache's report.",
+  "supersedes": [],
+  "title": "Each prewarm writes one structured line and is attributed in the master's report",
+  "writer": {
+    "at": "2026-11-29T18:35:29+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261128-LRL-L5",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "912e9c99-e045-5062-9cca-43c4e837cf08",
+    "task": "261128-LRL",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

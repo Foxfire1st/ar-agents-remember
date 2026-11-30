@@ -3,8 +3,44 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "6cd5fcc58f7a1e9175f3e79a0548bd814ba74ea8",
-        "content": "sha256:721001edfa9772e86fd5b1eedca869d8cfc156e66aed7fddca2f4b2759fe900b",
+        "blob": "6c57e87e52826c47cf83d6f2f7d74b16292d5f41",
+        "content": "sha256:f5f8bf73bbc42baeac5b7ccab4ceb303ef1047a7efe3846f0965c52c22337c3d",
+        "locator": {
+          "kind": "symbol",
+          "name": "reviewed_content"
+        }
+      },
+      "id": "RLZ-0BJ698",
+      "invariant": "INV-1ZTJ8B",
+      "origin": {
+        "handoffEntry": "cheaper-index-build",
+        "leaf": "261128-LRL-L6"
+      },
+      "rationale": "Uses a hint's cached pairs and otherwise reads single blobs lazily.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "6c57e87e52826c47cf83d6f2f7d74b16292d5f41",
+        "content": "sha256:ec7176d3d384008c9ad8bed339aa014e5fb994c77d0e2ad14f9f8314ddc1f8ef",
+        "locator": {
+          "kind": "symbol",
+          "name": "_reviewed_records"
+        }
+      },
+      "id": "RLZ-49V7YC",
+      "invariant": "INV-1ZTJ8B",
+      "origin": {
+        "handoffEntry": "cheaper-index-build",
+        "leaf": "261128-LRL-L6"
+      },
+      "rationale": "Lists a reviewed tree's canonical record locations.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "6c57e87e52826c47cf83d6f2f7d74b16292d5f41",
+        "content": "sha256:f5f8bf73bbc42baeac5b7ccab4ceb303ef1047a7efe3846f0965c52c22337c3d",
         "locator": {
           "kind": "symbol",
           "name": "reviewed_content"
@@ -21,8 +57,26 @@
     },
     {
       "anchor": {
-        "blob": "6cd5fcc58f7a1e9175f3e79a0548bd814ba74ea8",
-        "content": "sha256:721001edfa9772e86fd5b1eedca869d8cfc156e66aed7fddca2f4b2759fe900b",
+        "blob": "6c57e87e52826c47cf83d6f2f7d74b16292d5f41",
+        "content": "sha256:1c579fd1a183242c8ad2e217a6f962801f282ec01f1911086055cdec9c3abfb0",
+        "locator": {
+          "kind": "symbol",
+          "name": "_verified_trees"
+        }
+      },
+      "id": "RLZ-82NEV4",
+      "invariant": "INV-1ZTJ8B",
+      "origin": {
+        "handoffEntry": "cheaper-index-build",
+        "leaf": "261128-LRL-L6"
+      },
+      "rationale": "Verifies each named tree with one batch check.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "6c57e87e52826c47cf83d6f2f7d74b16292d5f41",
+        "content": "sha256:f5f8bf73bbc42baeac5b7ccab4ceb303ef1047a7efe3846f0965c52c22337c3d",
         "locator": {
           "kind": "symbol",
           "name": "reviewed_content"
@@ -36,6 +90,96 @@
       },
       "rationale": "Reads immutable tree entries by stable record ID and checks the parsed record's revision and meaning even when the review used an earlier filename.",
       "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "6c57e87e52826c47cf83d6f2f7d74b16292d5f41",
+        "content": "sha256:4f3100770212007c1c96885c796b216ff0ab3da005a5870a5c02e55b06531ac3",
+        "locator": {
+          "kind": "symbol",
+          "name": "_read_blob"
+        }
+      },
+      "id": "RLZ-EVBFY7",
+      "invariant": "INV-1ZTJ8B",
+      "origin": {
+        "handoffEntry": "cheaper-index-build",
+        "leaf": "261128-LRL-L6"
+      },
+      "rationale": "The lazy single-blob read a pair the hint missed still uses.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "6c57e87e52826c47cf83d6f2f7d74b16292d5f41",
+        "content": "sha256:cb3888a6eb61dbe5b81127a4ad7bc23cf40bce90b79a13a7fe3ec8131a97dd5f",
+        "locator": {
+          "kind": "symbol",
+          "name": "ReviewedContent.prefetch"
+        }
+      },
+      "id": "RLZ-FQ3N12",
+      "invariant": "INV-1ZTJ8B",
+      "origin": {
+        "handoffEntry": "cheaper-index-build",
+        "leaf": "261128-LRL-L6"
+      },
+      "rationale": "Fills the proof cache from the caller's named pairs in one batch.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "6c57e87e52826c47cf83d6f2f7d74b16292d5f41",
+        "content": "sha256:fed18510f410c1a612eee398e210ded954edd6c5ac35d180986cf72169c245c2",
+        "locator": {
+          "kind": "symbol",
+          "name": "_parsed"
+        }
+      },
+      "id": "RLZ-KTTF7W",
+      "invariant": "INV-1ZTJ8B",
+      "origin": {
+        "handoffEntry": "cheaper-index-build",
+        "leaf": "261128-LRL-L6"
+      },
+      "rationale": "Parses a blob only as a record of its own directory, as the batch reader does.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "6c57e87e52826c47cf83d6f2f7d74b16292d5f41",
+        "content": "sha256:cb3888a6eb61dbe5b81127a4ad7bc23cf40bce90b79a13a7fe3ec8131a97dd5f",
+        "locator": {
+          "kind": "symbol",
+          "name": "ReviewedContent.prefetch"
+        }
+      },
+      "id": "RLZ-YHHY61",
+      "invariant": "INV-M2YNQW",
+      "origin": {
+        "handoffEntry": "LRL-R06@v1 §Required behavior — batched proof reads",
+        "leaf": "261128-LRL-L6"
+      },
+      "rationale": "prefetch is the exchange: it verifies the named trees in one batch-check, lists each one once, reads every named blob in one cat-file batch, and records the parsed contents so the shared matcher answers from them; _tree and _content keep the lazy single-blob path for anything unnamed.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "6c57e87e52826c47cf83d6f2f7d74b16292d5f41",
+        "content": "sha256:6d5951dae407353f3039007fcda4c1f85f12893384b6f96f4a59d794dad1fa55",
+        "locator": {
+          "kind": "symbol",
+          "name": "ReviewedContent"
+        }
+      },
+      "id": "RLZ-ZVQ33D",
+      "invariant": "INV-1ZTJ8B",
+      "origin": {
+        "handoffEntry": "cheaper-index-build",
+        "leaf": "261128-LRL-L6"
+      },
+      "rationale": "Lists each named reviewed tree once and restores its records.",
+      "role": "primary-authority"
     }
   ],
   "references": {
@@ -44,8 +188,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6cd5fcc58f7a1e9175f3e79a0548bd814ba74ea8",
-            "content": "sha256:721001edfa9772e86fd5b1eedca869d8cfc156e66aed7fddca2f4b2759fe900b",
+            "blob": "6c57e87e52826c47cf83d6f2f7d74b16292d5f41",
+            "content": "sha256:f5f8bf73bbc42baeac5b7ccab4ceb303ef1047a7efe3846f0965c52c22337c3d",
             "locator": {
               "kind": "symbol",
               "name": "reviewed_content"

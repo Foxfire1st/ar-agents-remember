@@ -501,8 +501,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "72087932e46cf7db67e722e0b5ff42830b1529d1",
-            "content": "sha256:644c8e53db867fd69359c466c02ee22eb216312a0a5e4516ce85c7a68d199c01",
+            "blob": "68d93ce2c9d614ee8de561c18def9f4a61b797b2",
+            "content": "sha256:dbb1647026df85a91309b56ca3e076a14929ef298647d97757fc004d9b0ffae8",
             "locator": {
               "kind": "symbol",
               "name": "worktree_sync_tool"

@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "fb49b4615b68340bbf04ef366c15fe4e4931468e",
+        "blob": "159d5eeceba50f7c7c02ed25d14198d19f32c17a",
         "content": "sha256:f52368bbcd14b98d6522392acb8ed4f66476fcc3856cd6973116fe695ec63461",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,25 @@
     },
     {
       "anchor": {
-        "blob": "fb49b4615b68340bbf04ef366c15fe4e4931468e",
+        "blob": "159d5eeceba50f7c7c02ed25d14198d19f32c17a",
+        "content": "sha256:c3a09158af75a3c8687ff8499fcc12eb8a7d64643c05830c630d00758ad55c7f",
+        "locator": {
+          "kind": "symbol",
+          "name": "RevisionStates.review_content_requests"
+        }
+      },
+      "id": "RLZ-A60FS5",
+      "invariant": "INV-M2YNQW",
+      "origin": {
+        "handoffEntry": "LRL-R06@v1 §Required behavior — batched proof reads",
+        "leaf": "261128-LRL-L6"
+      },
+      "rationale": "The request collector is what makes one exchange possible: it names every (tree, record) pair a standing resolution can consult, including the writer owner's first attempt named by a writer stamp and by each record's own writer, so the build reads them up front instead of discovering them one proof at a time; a pair it misses costs a lazy read, never a different answer.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "159d5eeceba50f7c7c02ed25d14198d19f32c17a",
         "content": "sha256:a30b3b6e623d74c77a0e3f00e3e8e4d4d1219b44623784b9957fe1ee6f91d228",
         "locator": {
           "kind": "symbol",
@@ -39,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "fb49b4615b68340bbf04ef366c15fe4e4931468e",
+        "blob": "159d5eeceba50f7c7c02ed25d14198d19f32c17a",
         "content": "sha256:e3d86dad2e311d601c3c66745f2a52ad57c6e7ab38a4ed220a9ae5e99e4e7d63",
         "locator": {
           "kind": "symbol",
@@ -57,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "fb49b4615b68340bbf04ef366c15fe4e4931468e",
+        "blob": "159d5eeceba50f7c7c02ed25d14198d19f32c17a",
         "content": "sha256:32a8792d05cdb217237b380afabee768606ae49c7dab85ff5f76dcc4288a07b1",
         "locator": {
           "kind": "symbol",
@@ -75,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "fb49b4615b68340bbf04ef366c15fe4e4931468e",
+        "blob": "159d5eeceba50f7c7c02ed25d14198d19f32c17a",
         "content": "sha256:08bbe93ed175bf941dbb3f726302133fe510e3eb6d57c0e9ae242e9efc2e2084",
         "locator": {
           "kind": "symbol",
@@ -93,8 +111,8 @@
     },
     {
       "anchor": {
-        "blob": "fb49b4615b68340bbf04ef366c15fe4e4931468e",
-        "content": "sha256:2789e906e131105881dbe2045f47f263d84f25c88c5ebc644397b3e7dbae6a54",
+        "blob": "159d5eeceba50f7c7c02ed25d14198d19f32c17a",
+        "content": "sha256:4fe78acf1e0c7314cbfd560590ca3eb730c914f8ea6a9d2dc7b78d3c6f570b19",
         "locator": {
           "kind": "symbol",
           "name": "RevisionStates"
@@ -111,7 +129,7 @@
     },
     {
       "anchor": {
-        "blob": "fb49b4615b68340bbf04ef366c15fe4e4931468e",
+        "blob": "159d5eeceba50f7c7c02ed25d14198d19f32c17a",
         "content": "sha256:f52368bbcd14b98d6522392acb8ed4f66476fcc3856cd6973116fe695ec63461",
         "locator": {
           "kind": "symbol",
@@ -129,8 +147,26 @@
     },
     {
       "anchor": {
-        "blob": "fb49b4615b68340bbf04ef366c15fe4e4931468e",
-        "content": "sha256:2789e906e131105881dbe2045f47f263d84f25c88c5ebc644397b3e7dbae6a54",
+        "blob": "159d5eeceba50f7c7c02ed25d14198d19f32c17a",
+        "content": "sha256:c3a09158af75a3c8687ff8499fcc12eb8a7d64643c05830c630d00758ad55c7f",
+        "locator": {
+          "kind": "symbol",
+          "name": "RevisionStates.review_content_requests"
+        }
+      },
+      "id": "RLZ-VMKC4V",
+      "invariant": "INV-1ZTJ8B",
+      "origin": {
+        "handoffEntry": "cheaper-index-build",
+        "leaf": "261128-LRL-L6"
+      },
+      "rationale": "Names every tree and record pair a standing resolution could consult.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "159d5eeceba50f7c7c02ed25d14198d19f32c17a",
+        "content": "sha256:4fe78acf1e0c7314cbfd560590ca3eb730c914f8ea6a9d2dc7b78d3c6f570b19",
         "locator": {
           "kind": "symbol",
           "name": "RevisionStates"
@@ -152,8 +188,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fb49b4615b68340bbf04ef366c15fe4e4931468e",
-            "content": "sha256:2789e906e131105881dbe2045f47f263d84f25c88c5ebc644397b3e7dbae6a54",
+            "blob": "159d5eeceba50f7c7c02ed25d14198d19f32c17a",
+            "content": "sha256:4fe78acf1e0c7314cbfd560590ca3eb730c914f8ea6a9d2dc7b78d3c6f570b19",
             "locator": {
               "kind": "symbol",
               "name": "RevisionStates"

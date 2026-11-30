@@ -4,7 +4,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "72087932e46cf7db67e722e0b5ff42830b1529d1",
+        "blob": "68d93ce2c9d614ee8de561c18def9f4a61b797b2",
         "content": "sha256:cf58cc0256d90a4890876d33d0545cbeb4029c462716d4ae6b2fa17c35424e5a",
         "locator": {
           "kind": "symbol",
@@ -22,7 +22,7 @@
     },
     {
       "anchor": {
-        "blob": "72087932e46cf7db67e722e0b5ff42830b1529d1",
+        "blob": "68d93ce2c9d614ee8de561c18def9f4a61b797b2",
         "content": "sha256:cf58cc0256d90a4890876d33d0545cbeb4029c462716d4ae6b2fa17c35424e5a",
         "locator": {
           "kind": "symbol",
@@ -40,8 +40,8 @@
     },
     {
       "anchor": {
-        "blob": "72087932e46cf7db67e722e0b5ff42830b1529d1",
-        "content": "sha256:438b89c6e0cc2297422d8e105e2d76877828e4f5288bf43a2f07e995c7b3c960",
+        "blob": "68d93ce2c9d614ee8de561c18def9f4a61b797b2",
+        "content": "sha256:8d9b7756752afe3b86a03c7da12f68b940095da81db8f72e616435ab54e06ebc",
         "locator": {
           "kind": "symbol",
           "name": "worktree_integrate_tool"
@@ -76,8 +76,26 @@
     },
     {
       "anchor": {
-        "blob": "72087932e46cf7db67e722e0b5ff42830b1529d1",
-        "content": "sha256:644c8e53db867fd69359c466c02ee22eb216312a0a5e4516ce85c7a68d199c01",
+        "blob": "68d93ce2c9d614ee8de561c18def9f4a61b797b2",
+        "content": "sha256:8d9b7756752afe3b86a03c7da12f68b940095da81db8f72e616435ab54e06ebc",
+        "locator": {
+          "kind": "symbol",
+          "name": "worktree_integrate_tool"
+        }
+      },
+      "id": "RLZ-JRV6YT",
+      "invariant": "INV-Z3JA5H",
+      "origin": {
+        "handoffEntry": "LRL-R05/landing-request",
+        "leaf": "261128-LRL-L5"
+      },
+      "rationale": "The integration tool asks for the prewarm only after the landing's own receipt and movement blocks report ok, and it discards the answer, so nothing in the landing's result or its return path waits on the build.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "68d93ce2c9d614ee8de561c18def9f4a61b797b2",
+        "content": "sha256:dbb1647026df85a91309b56ca3e076a14929ef298647d97757fc004d9b0ffae8",
         "locator": {
           "kind": "symbol",
           "name": "worktree_sync_tool"
@@ -112,8 +130,8 @@
     },
     {
       "anchor": {
-        "blob": "72087932e46cf7db67e722e0b5ff42830b1529d1",
-        "content": "sha256:438b89c6e0cc2297422d8e105e2d76877828e4f5288bf43a2f07e995c7b3c960",
+        "blob": "68d93ce2c9d614ee8de561c18def9f4a61b797b2",
+        "content": "sha256:8d9b7756752afe3b86a03c7da12f68b940095da81db8f72e616435ab54e06ebc",
         "locator": {
           "kind": "symbol",
           "name": "worktree_integrate_tool"
@@ -176,8 +194,20 @@
       "targets": [
         {
           "anchor": {
-            "blob": "72087932e46cf7db67e722e0b5ff42830b1529d1",
+            "blob": "68d93ce2c9d614ee8de561c18def9f4a61b797b2",
             "content": "sha256:b419d7e08f9f0add5be0ae490f9339aacb7053f6473099b8228503cf0534983a",
+            "locator": {
+              "end": 857,
+              "kind": "line_range",
+              "start": 857
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "68d93ce2c9d614ee8de561c18def9f4a61b797b2",
+            "content": "sha256:f93c813b1a66458b9632dad282744dc7f0741c545c1917c7de93be1a542f2088",
             "locator": {
               "end": 860,
               "kind": "line_range",
@@ -188,36 +218,24 @@
         },
         {
           "anchor": {
-            "blob": "72087932e46cf7db67e722e0b5ff42830b1529d1",
-            "content": "sha256:f93c813b1a66458b9632dad282744dc7f0741c545c1917c7de93be1a542f2088",
-            "locator": {
-              "end": 863,
-              "kind": "line_range",
-              "start": 863
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "72087932e46cf7db67e722e0b5ff42830b1529d1",
+            "blob": "68d93ce2c9d614ee8de561c18def9f4a61b797b2",
             "content": "sha256:645963c4485cea41bd7caed2105f8bcc10c15cb649e8b03297ef4fe90038eb52",
             "locator": {
-              "end": 395,
+              "end": 391,
               "kind": "line_range",
-              "start": 395
+              "start": 391
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "72087932e46cf7db67e722e0b5ff42830b1529d1",
+            "blob": "68d93ce2c9d614ee8de561c18def9f4a61b797b2",
             "content": "sha256:e35595c929d11d6a728aa94457216f7e1b53f8d6aee0567c502d06119f575955",
             "locator": {
-              "end": 459,
+              "end": 460,
               "kind": "line_range",
-              "start": 459
+              "start": 460
             }
           },
           "kind": "code"
@@ -282,7 +300,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "72087932e46cf7db67e722e0b5ff42830b1529d1",
+            "blob": "68d93ce2c9d614ee8de561c18def9f4a61b797b2",
             "content": "sha256:b1e4c9ab22c38e3d829ba7aec4b53d63a123dd47157b5bd10cb499df3ed8b0b1",
             "locator": {
               "kind": "symbol",
@@ -298,7 +316,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "72087932e46cf7db67e722e0b5ff42830b1529d1",
+            "blob": "68d93ce2c9d614ee8de561c18def9f4a61b797b2",
             "content": "sha256:b1e4c9ab22c38e3d829ba7aec4b53d63a123dd47157b5bd10cb499df3ed8b0b1",
             "locator": {
               "kind": "symbol",
@@ -350,7 +368,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "72087932e46cf7db67e722e0b5ff42830b1529d1",
+            "blob": "68d93ce2c9d614ee8de561c18def9f4a61b797b2",
             "content": "sha256:99b60ccfb9dc974c453576282bd0f5915fcafd5decd2148e81681e49c0b552cf",
             "locator": {
               "end": 227,
@@ -367,7 +385,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "72087932e46cf7db67e722e0b5ff42830b1529d1",
+            "blob": "68d93ce2c9d614ee8de561c18def9f4a61b797b2",
             "content": "sha256:99b60ccfb9dc974c453576282bd0f5915fcafd5decd2148e81681e49c0b552cf",
             "locator": {
               "end": 227,
@@ -379,7 +397,7 @@
         }
       ]
     },
-    "26": {
+    "27": {
       "note": "Sync admission, the sync tool call and its review rebinding, and closeout admission, input, transaction and receipt run inside named progress phases.",
       "targets": [
         {
@@ -412,7 +430,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "72087932e46cf7db67e722e0b5ff42830b1529d1",
+            "blob": "68d93ce2c9d614ee8de561c18def9f4a61b797b2",
             "content": "sha256:0d4e525b9f0d0ea995c2107c65791ebdbdef60caea4202924a769f7353ff6465",
             "locator": {
               "kind": "symbol",
@@ -428,7 +446,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "72087932e46cf7db67e722e0b5ff42830b1529d1",
+            "blob": "68d93ce2c9d614ee8de561c18def9f4a61b797b2",
             "content": "sha256:46b51cbb5c6f0c8b9573f5ee38ce6baf5899bdb8e95618951660aa3acdf46cef",
             "locator": {
               "kind": "symbol",

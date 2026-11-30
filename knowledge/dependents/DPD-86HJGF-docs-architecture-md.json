@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "8efc8e125fc4755bcec1ff982e615aafd9ef13ec",
-    "commit": "a29075b20eede7fe985f6830727e8d62ad3153aa",
+    "codeTree": "a984937cc69ffe98b99e16153368d00cb55da34a",
+    "commit": "240837bff2cb0e7e55a2ff144963dfa7d316eba1",
     "role": "curator",
-    "statement": "Re-read docs/architecture.md at LRL-R02@v1: its derived-index paragraph now names the text tree, index format and record-model revision with the serving digest as metadata, and its paired-review flow remains accurate.",
-    "task": "261128-LRL-L2",
+    "statement": "Re-read docs/architecture.md's index and read paragraphs at LRL-R07: the index is still a disposable SQLite cache outside Git working trees keyed by the selected text tree, the index format and the record-model revision with the serving digest as metadata, anchor lookups still share one operation-local grammar context, and batched blob reads still use a private spool; the bounded parse store sits beside the indexes and changes none of these statements.",
+    "task": "261128-LRL-L7",
     "uncommitted": true
   },
   "document": "docs/architecture.md",
@@ -17,11 +17,11 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 34,
+  "revision": 35,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "aee246cb0e15687b5baf01465a453b611543a85c",
+      "blob": "a78c5cbc4186f45b1736dc3dc2b431b1df996348",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     },
@@ -86,12 +86,12 @@
       "path": "mcp/src/agents_remember/kernel/memory_init.py"
     },
     {
-      "blob": "b93298d71ae31a3cf1981642149e0a113a41bb32",
+      "blob": "bec2898dde768b6f3a3162dc5c7e54c107b1b5fd",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/git_command.py"
     },
     {
-      "blob": "b0ded045994c0f33f08b592285a3ef8070d98581",
+      "blob": "877eeb8f0b5f1c59fe557ebbe6001c0eb8c602e4",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/review_tree_comparison.py"
     },
@@ -122,8 +122,8 @@
     },
     {
       "anchor": {
-        "blob": "3f98b8e6d698ba4d1ac8e4ba3a6850e6959016dc",
-        "content": "sha256:5e934e7c35e4b849bc5713c201ec85cee9227fc4aff9ce16b0331e69779ca539",
+        "blob": "4a489f5f5900c3f9d07dbf14ea57ceeffc661b03",
+        "content": "sha256:3355bfab08070c52ee3c793e9bb853f7d24f700aba2b6a856e60b98bc583869a",
         "locator": {
           "kind": "symbol",
           "name": "KnowledgeIndexCache"
@@ -194,7 +194,7 @@
     },
     {
       "anchor": {
-        "blob": "b93298d71ae31a3cf1981642149e0a113a41bb32",
+        "blob": "bec2898dde768b6f3a3162dc5c7e54c107b1b5fd",
         "content": "sha256:032539c90a6959c16332f1c0c884b82ec12b42f658148bfe1897d693a8903fd2",
         "locator": {
           "kind": "symbol",

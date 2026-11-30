@@ -127,19 +127,5 @@
       },
       "kind": "anchor"
     }
-  ],
-  "writer": {
-    "at": "2026-11-28T22:22:58+01:00",
-    "by": "agent",
-    "effort": "unknown",
-    "harness": "hermes",
-    "leaf": "261125-DEP-L28",
-    "model": "deepseek:deepseek-flash",
-    "role": "curator",
-    "seat": "877a97c6-63fb-4d05-a636-08222feaedf4",
-    "task": "261125-DEP",
-    "unknown": {
-      "effort": "the launch receipt does not hold the effort"
-    }
-  }
+  ]
 }

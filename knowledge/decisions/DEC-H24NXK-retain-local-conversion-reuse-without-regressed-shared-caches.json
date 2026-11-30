@@ -64,8 +64,8 @@
       "alternative": 1,
       "relation": "reconsider_on",
       "target": {
-        "blob": "cb87a7fa7ca0acce616f3741e047de5b116a78da",
-        "content": "sha256:c19dbe20391954f76b8ced39a943bff10bb16726284d6ccd3171f2e454379618",
+        "blob": "73036d37584d244182a23a08747e2419e1291851",
+        "content": "sha256:7f7827aaf58147671fb8c6380e391c15d8ebda37a4002e836fcdd340d5883ed6",
         "locator": {
           "kind": "file"
         },
@@ -123,19 +123,19 @@
     "leaf": "260928-MIK-L59",
     "task": "260928-MIK"
   },
-  "revision": 12,
+  "revision": 13,
   "schema": "ar-decision/v1",
   "status": "active",
   "supersedes": [],
   "writer": {
-    "at": "2026-11-29T13:04:51+01:00",
+    "at": "2026-11-30T01:03:39+01:00",
     "by": "agent",
     "effort": "unknown",
     "harness": "hermes",
-    "leaf": "261128-LRL-L2",
+    "leaf": "261128-LRL-L6",
     "model": "deepseek:deepseek-flash",
     "role": "curator",
-    "seat": "7d44fda4-1475-53b4-8529-f8d9e5e3ac2e",
+    "seat": "45e84767-ad21-4f0c-86d1-8248bf1084b8",
     "task": "261128-LRL",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"

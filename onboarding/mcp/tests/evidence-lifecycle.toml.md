@@ -23,6 +23,10 @@ The exact consumer lists for the existing settings guard (`_user_settings_guard.
 
 The workflow, launch, sweep, table and other split supports retain explicit replacement nodes and lifetimes. These are source declarations of reuse and ownership, not test invocation or a newly measured evidence lifetime.
 
+## Prewarm consumer registration
+
+`mcp/tests/test_review_prewarm.py` is declared as an exact consumer on five existing support/fixture rows: `mcp/tests/_user_settings_guard.py`, `mcp/tests/anchor_fixture_models.py`, `mcp/tests/fixtures/repository_profiles/node/package-lock.json`, `mcp/tests/knowledge_index_test_support.py`, and `mcp/tests/knowledge_rows_test_support.py`. The registration adds no contract or artifact and certifies no invocation.
+
 ## Crossing-history and lean-anchor consumers
 
 Existing artifact consumer lists also name `test_crossing_history_interruption.py`, `test_crossing_knowledge_writer.py`, `test_knowledge_crossing_git_paths.py`, `test_lean_card_citations.py`, `test_lean_symbol_anchors.py` and `test_worktree_sync_crossing_history.py`. Every module exists on this tree. These memberships account for dependency reachability; they establish no execution or passing result.
@@ -38,6 +42,10 @@ The existing canonical user-settings guard (`mcp/tests/_user_settings_guard.py`)
 ## Dependency-policy refresh consumer declarations
 
 `mcp/tests/test_dependency_refresh_automation.py` and `mcp/tests/test_tokens.py` are declared as exact consumers of `_user_settings_guard.py` and the portable Node `package-lock.json` fixture, in both consumer lists. These registrations change consumer membership only: no contract or artifact is added, the catalog retains 18 contracts and 124 artifacts, and each of the two shared rows now names 865 consumers. Membership is dependency accounting, not test execution.
+
+## Parse-cache test consumer registration
+
+`mcp/tests/test_knowledge_index_parse_cache.py` is declared as an exact consumer of the six existing support and fixture rows the source-derived ownership names: `mcp/tests/_user_settings_guard.py`, `mcp/tests/anchor_fixture_models.py`, `mcp/tests/fixtures/repository_profiles/node/package-lock.json`, `mcp/tests/knowledge_index_test_support.py`, `mcp/tests/knowledge_review_fact_test_support.py` and `mcp/tests/knowledge_rows_test_support.py`. The registration adds no contract or artifact and certifies no invocation.
 
 ## Tool-log cancellation and hook prerequisite consumers
 

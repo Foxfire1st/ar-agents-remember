@@ -1,0 +1,538 @@
+{
+  "path": "mcp/tests/test_review_prewarm.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "0a752a8c6c556529ca27480be1b2a73d9e94cdf2",
+        "content": "sha256:52589d725d6e68b20847120e6634f0a150db4be3a035d4f407f75ccb699e874a",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_process_without_a_servable_build_skips_before_any_build"
+        }
+      },
+      "facet": "A process with no loaded build identity answers no-servable-build before any build.",
+      "id": "PRF-2VC1XW",
+      "invariant": "INV-KEPHTW",
+      "origin": {
+        "handoffEntry": "LRL-R05/skips-and-failures",
+        "leaf": "261128-LRL-L5"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "0a752a8c6c556529ca27480be1b2a73d9e94cdf2",
+        "content": "sha256:2a60e09b651366e9ff5a288781b4681522a2f7bea1638d54b05126729bfc4775",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_prewarm_builds_the_base_entry_and_the_first_open_is_a_hit"
+        }
+      },
+      "facet": "A prewarm publishes the base entry and the first open reuses it as a hit.",
+      "id": "PRF-5EMB3X",
+      "invariant": "INV-D0JY09",
+      "origin": {
+        "handoffEntry": "LRL-R05/build-path",
+        "leaf": "261128-LRL-L5"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "0a752a8c6c556529ca27480be1b2a73d9e94cdf2",
+        "content": "sha256:4d19d9b91bc174d5735cdd28dae52fe76973b28b4c753b90968f04fea5c0d404",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_parent_keeps_a_real_childs_build_refusal"
+        }
+      },
+      "facet": "A real child's build refusal reaches the parent's answer unchanged.",
+      "id": "PRF-6R8SVX",
+      "invariant": "INV-QP9MEZ",
+      "origin": {
+        "handoffEntry": "LRL-R05/child-identity",
+        "leaf": "261128-LRL-L5"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "0a752a8c6c556529ca27480be1b2a73d9e94cdf2",
+        "content": "sha256:7f1b1e0cdec2bbb69957fa5d28e2cb91c7d40e941856b11ecb16c82f5c9741eb",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_outcome_is_one_structured_log_line"
+        }
+      },
+      "facet": "One attempt writes one structured line carrying the outcome's fields.",
+      "id": "PRF-ASJ3DP",
+      "invariant": "INV-17MDGK",
+      "origin": {
+        "handoffEntry": "LRL-R05/report-line",
+        "leaf": "261128-LRL-L5"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "0a752a8c6c556529ca27480be1b2a73d9e94cdf2",
+        "content": "sha256:65bca3161e42ef32628be7e414cfcb203fb4e184ebbbbafdbedeb0221653f81e",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_landing_helper_asks_the_process_worker_and_never_raises"
+        }
+      },
+      "facet": "The landing helper hands the next base to the process worker and returns false instead of raising when the request path fails.",
+      "id": "PRF-BTZY8M",
+      "invariant": "INV-Z3JA5H",
+      "origin": {
+        "handoffEntry": "LRL-R05/landing-request",
+        "leaf": "261128-LRL-L5"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "0a752a8c6c556529ca27480be1b2a73d9e94cdf2",
+        "content": "sha256:f1f6251b6cda582b5a8b19c3ce8d3e74993dbe880d5ab2d6dba0d8a00c300cef",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_landing_request_records_the_worker_and_returns_at_once"
+        }
+      },
+      "facet": "The landing records one request on the process worker and returns before the worker starts.",
+      "id": "PRF-EPT32Q",
+      "invariant": "INV-Z3JA5H",
+      "origin": {
+        "handoffEntry": "LRL-R05/landing-request",
+        "leaf": "261128-LRL-L5"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "0a752a8c6c556529ca27480be1b2a73d9e94cdf2",
+        "content": "sha256:2990f169b63d5584941df0e53933d75012259aaaca81d90bf12b3331e2b59d94",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_build_that_does_not_fit_the_budget_is_refused_and_leaves_no_entry"
+        }
+      },
+      "facet": "A build larger than the budget's free room is refused and leaves no entry or temporary behind.",
+      "id": "PRF-KQNFHM",
+      "invariant": "INV-J4W42Z",
+      "origin": {
+        "handoffEntry": "LRL-R05/admission",
+        "leaf": "261128-LRL-L5"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "0a752a8c6c556529ca27480be1b2a73d9e94cdf2",
+        "content": "sha256:5ee37db12cd96fe14b8c078b495df11966c1a8cd718ceaf4d77e41a635282136",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_prewarmed_entry_is_counted_under_its_master_in_the_cache_report"
+        }
+      },
+      "facet": "The prewarmed entry carries the master attribution and appears under that master in the cache report.",
+      "id": "PRF-KWE1TM",
+      "invariant": "INV-D0JY09",
+      "origin": {
+        "handoffEntry": "LRL-R05/build-path",
+        "leaf": "261128-LRL-L5"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "0a752a8c6c556529ca27480be1b2a73d9e94cdf2",
+        "content": "sha256:5ee37db12cd96fe14b8c078b495df11966c1a8cd718ceaf4d77e41a635282136",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_prewarmed_entry_is_counted_under_its_master_in_the_cache_report"
+        }
+      },
+      "facet": "The prewarmed entry carries the master attribution and appears under that master in the cache report.",
+      "id": "PRF-M35YMN",
+      "invariant": "INV-17MDGK",
+      "origin": {
+        "handoffEntry": "LRL-R05/report-line",
+        "leaf": "261128-LRL-L5"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "0a752a8c6c556529ca27480be1b2a73d9e94cdf2",
+        "content": "sha256:a2c8cb9c118db96a2235f16f967fc31048309659b40b5df58d18ea3dd143f93f",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_child_that_answered_nothing_reports_the_measured_elapsed"
+        }
+      },
+      "facet": "A silent child is reported with its exit and the measured elapsed time.",
+      "id": "PRF-RW566Z",
+      "invariant": "INV-QP9MEZ",
+      "origin": {
+        "handoffEntry": "LRL-R05/child-identity",
+        "leaf": "261128-LRL-L5"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "0a752a8c6c556529ca27480be1b2a73d9e94cdf2",
+        "content": "sha256:6987e9981ca3671816f0a9964c40f2519de950d639ea2d7a23d26537c8775e51",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_childs_own_refusal_is_surfaced_with_its_reason_and_detail"
+        }
+      },
+      "facet": "The parent keeps the child's own reason and detail in the answer.",
+      "id": "PRF-T9HA0K",
+      "invariant": "INV-QP9MEZ",
+      "origin": {
+        "handoffEntry": "LRL-R05/child-identity",
+        "leaf": "261128-LRL-L5"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "0a752a8c6c556529ca27480be1b2a73d9e94cdf2",
+        "content": "sha256:2135432dcc796a4714780f65a293b394b7ca9d1cd94e7b55052057a0ce2677dd",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_next_open_with_a_prewarmed_base_hits_it_and_builds_only_its_candidate"
+        }
+      },
+      "facet": "The next open records a base hit with no base build span and builds only its candidate.",
+      "id": "PRF-VFFCX2",
+      "invariant": "INV-K3DJQ2",
+      "origin": {
+        "handoffEntry": "LRL-R05/next-open-hit",
+        "leaf": "261128-LRL-L5"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "0a752a8c6c556529ca27480be1b2a73d9e94cdf2",
+        "content": "sha256:7606f90f3078ae31c31df086bf22dc3d712d688ce04867422936cdc1709c56ed",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_request_names_the_landed_memory_tip_and_the_master"
+        }
+      },
+      "facet": "A parent memory tip one commit ahead of the landed commit becomes the request's base and the request names the master.",
+      "id": "PRF-XD2ZB8",
+      "invariant": "INV-HRCME4",
+      "origin": {
+        "handoffEntry": "LRL-R05/next-base",
+        "leaf": "261128-LRL-L5"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "0a752a8c6c556529ca27480be1b2a73d9e94cdf2",
+        "content": "sha256:da67e8b45c76772899b6a1b87f87011bab47043ee037c5295827328389c9a476",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_child_refuses_a_build_the_landing_does_not_share"
+        }
+      },
+      "facet": "A child whose source digest differs from the landing's refuses with identity-mismatch.",
+      "id": "PRF-XRV4JS",
+      "invariant": "INV-QP9MEZ",
+      "origin": {
+        "handoffEntry": "LRL-R05/child-identity",
+        "leaf": "261128-LRL-L5"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "0a752a8c6c556529ca27480be1b2a73d9e94cdf2",
+        "content": "sha256:e5a9786d2b5d32c0289d2b5dd82f90ccfc0e3e62e268735e156800249c9c1966",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_failed_prewarm_leaves_the_next_open_building"
+        }
+      },
+      "facet": "A failed prewarm reports its failure and the next open still builds its base.",
+      "id": "PRF-Y1B96Z",
+      "invariant": "INV-KEPHTW",
+      "origin": {
+        "handoffEntry": "LRL-R05/skips-and-failures",
+        "leaf": "261128-LRL-L5"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "0a752a8c6c556529ca27480be1b2a73d9e94cdf2",
+        "content": "sha256:47889c3118a405dbb47046640343891747df28fe0d3a4b42dcefac57859065b9",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_warm_entry_is_skipped_as_present_without_a_second_build"
+        }
+      },
+      "facet": "A warm entry answers skipped/present and no second build starts.",
+      "id": "PRF-YM0NTG",
+      "invariant": "INV-KEPHTW",
+      "origin": {
+        "handoffEntry": "LRL-R05/skips-and-failures",
+        "leaf": "261128-LRL-L5"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "0a752a8c6c556529ca27480be1b2a73d9e94cdf2",
+        "content": "sha256:4c99832965918aea240a83b8d0e3815e740face81ac9a2bf4996b076d65610ef",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_terminal_master_reports_no_next_leaf_and_builds_nothing"
+        }
+      },
+      "facet": "A master whose own document is terminal answers no-next-leaf without a cache write.",
+      "id": "PRF-YQHQNP",
+      "invariant": "INV-KEPHTW",
+      "origin": {
+        "handoffEntry": "LRL-R05/skips-and-failures",
+        "leaf": "261128-LRL-L5"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "A prewarm builds the base entry and the next first open is a base hit that builds only its candidate.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "0a752a8c6c556529ca27480be1b2a73d9e94cdf2",
+            "content": "sha256:2a60e09b651366e9ff5a288781b4681522a2f7bea1638d54b05126729bfc4775",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_prewarm_builds_the_base_entry_and_the_first_open_is_a_hit"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "10": {
+      "note": "The outcome is one structured log line.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "0a752a8c6c556529ca27480be1b2a73d9e94cdf2",
+            "content": "sha256:7f1b1e0cdec2bbb69957fa5d28e2cb91c7d40e941856b11ecb16c82f5c9741eb",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_outcome_is_one_structured_log_line"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "11": {
+      "note": "The child builds the landed base and answers one line, and refuses a build the landing does not share.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "0a752a8c6c556529ca27480be1b2a73d9e94cdf2",
+            "content": "sha256:79fff12b5c571c0d26e7894d96b703d0a8e37290866db29ec25c5d5c234f3939",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_child_builds_the_landed_base_and_answers_one_line"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "12": {
+      "note": "A landing request writes the entry the next open reuses.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "0a752a8c6c556529ca27480be1b2a73d9e94cdf2",
+            "content": "sha256:e019a6df34d7c1b719284e9a2c28e461f3876902478bc3b8ee1c68325bf1c1e1",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_landing_request_writes_the_entry_the_next_open_reuses"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "13": {
+      "note": "The landing helper asks the process worker and never raises.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "0a752a8c6c556529ca27480be1b2a73d9e94cdf2",
+            "content": "sha256:65bca3161e42ef32628be7e414cfcb203fb4e184ebbbbafdbedeb0221653f81e",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_landing_helper_asks_the_process_worker_and_never_raises"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "14": {
+      "note": "A raising build is one failed line and never escapes.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "0a752a8c6c556529ca27480be1b2a73d9e94cdf2",
+            "content": "sha256:89ecf4289d125c38710c7e2bd2ecc201fcbb9836aa7ecd2eb01c1630d74647ea",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_raising_build_is_one_failed_line_and_never_escapes"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "15": {
+      "note": "The child's refusal is surfaced with its reason and detail.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "0a752a8c6c556529ca27480be1b2a73d9e94cdf2",
+            "content": "sha256:6987e9981ca3671816f0a9964c40f2519de950d639ea2d7a23d26537c8775e51",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_childs_own_refusal_is_surfaced_with_its_reason_and_detail"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "The next open with a prewarmed base reuses the entry and records no base build span.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "0a752a8c6c556529ca27480be1b2a73d9e94cdf2",
+            "content": "sha256:2135432dcc796a4714780f65a293b394b7ca9d1cd94e7b55052057a0ce2677dd",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_next_open_with_a_prewarmed_base_hits_it_and_builds_only_its_candidate"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "A warm entry is skipped as `present` without a second build.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "0a752a8c6c556529ca27480be1b2a73d9e94cdf2",
+            "content": "sha256:47889c3118a405dbb47046640343891747df28fe0d3a4b42dcefac57859065b9",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_warm_entry_is_skipped_as_present_without_a_second_build"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "A build that does not fit the budget's free room is refused and leaves no entry.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "0a752a8c6c556529ca27480be1b2a73d9e94cdf2",
+            "content": "sha256:2990f169b63d5584941df0e53933d75012259aaaca81d90bf12b3331e2b59d94",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_build_that_does_not_fit_the_budget_is_refused_and_leaves_no_entry"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "5": {
+      "note": "A process without a servable build skips before any build, and a failed prewarm leaves the next open building.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "0a752a8c6c556529ca27480be1b2a73d9e94cdf2",
+            "content": "sha256:52589d725d6e68b20847120e6634f0a150db4be3a035d4f407f75ccb699e874a",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_process_without_a_servable_build_skips_before_any_build"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "6": {
+      "note": "A terminal master reports `no-next-leaf` and builds nothing.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "0a752a8c6c556529ca27480be1b2a73d9e94cdf2",
+            "content": "sha256:4c99832965918aea240a83b8d0e3815e740face81ac9a2bf4996b076d65610ef",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_terminal_master_reports_no_next_leaf_and_builds_nothing"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "7": {
+      "note": "The request names the landed memory tip and the master.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "0a752a8c6c556529ca27480be1b2a73d9e94cdf2",
+            "content": "sha256:7606f90f3078ae31c31df086bf22dc3d712d688ce04867422936cdc1709c56ed",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_request_names_the_landed_memory_tip_and_the_master"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "8": {
+      "note": "A master's own landing and a source-mode contract request no prewarm.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "0a752a8c6c556529ca27480be1b2a73d9e94cdf2",
+            "content": "sha256:889496ea07a4ab066ed1985776924d58dec66a8492377cfea3f4fdfc84505c10",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_masters_own_landing_and_a_source_mode_contract_request_no_prewarm"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "9": {
+      "note": "One landing records the worker and returns at once; one landing is warmed once.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "0a752a8c6c556529ca27480be1b2a73d9e94cdf2",
+            "content": "sha256:f1f6251b6cda582b5a8b19c3ce8d3e74993dbe880d5ab2d6dba0d8a00c300cef",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_landing_request_records_the_worker_and_returns_at_once"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}
