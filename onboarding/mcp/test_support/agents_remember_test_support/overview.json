@@ -62,28 +62,16 @@
       ]
     },
     "12": {
-      "note": "Consumer-only catalog changes preserve old and new consumers; repository inputs use explicit consumer declarations.",
+      "note": "Consumer-only catalog changes preserve old and new consumers; repository inputs use explicit consumer declarations.\n\nAnchor: `REPOSITORY_TEST_INPUT_CONSUMERS`",
       "targets": [
         {
           "anchor": {
             "blob": "7e4d5f2ab56addb7d5706d7f0d7d51bd701358cf",
-            "content": "sha256:6d46ad15ac776593ed428840117fda401172672ec98fd1cc6dd4ed715bb68e7f",
-            "locator": {
-              "kind": "symbol",
-              "name": "REPOSITORY_TEST_INPUT_CONSUMERS"
-            },
-            "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "a4145e3bfb88c4eb2ff3232e8dfbe207d7e66dc7",
-            "content": "sha256:5db21017679e10feef589354af3c3dec6f24a5225b91cdfa7897631c4731c40c",
+            "content": "sha256:b95ebf4021963ec4365627c8cf35dae249c3014c51e18362dabf30ebaa933226",
             "locator": {
               "kind": "file"
             },
-            "path": "mcp/test_support/agents_remember_test_support/code_quality/catalog_selection.py"
+            "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
           },
           "kind": "code"
         }
@@ -194,7 +182,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "72fab32729140db99b44b8a4ae10e5bac1dc2660",
+            "blob": "c68db00bda00b3cbc716e32df91612b77984989d",
             "content": "sha256:2ae2ae6e9c785c9488a305aa18b2bb1f3d3b9a14eff317d46187f76e5797a5d3",
             "locator": {
               "end": 165,
@@ -207,7 +195,7 @@
         },
         {
           "anchor": {
-            "blob": "72fab32729140db99b44b8a4ae10e5bac1dc2660",
+            "blob": "c68db00bda00b3cbc716e32df91612b77984989d",
             "content": "sha256:94c7c81c1baee3096c70b650f98c3f3d7832e2230adc4c1014f8aed8cf34399d",
             "locator": {
               "end": 259,
@@ -220,7 +208,7 @@
         },
         {
           "anchor": {
-            "blob": "72fab32729140db99b44b8a4ae10e5bac1dc2660",
+            "blob": "c68db00bda00b3cbc716e32df91612b77984989d",
             "content": "sha256:0a43c8d5259c19788d88e03b08769ef39af3456bb44248728aab0fcd8e3e7dc0",
             "locator": {
               "end": 257,
@@ -340,7 +328,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "aee246cb0e15687b5baf01465a453b611543a85c",
+            "blob": "1268afe99afbaf53d80c81aa434c3132f94db172",
             "content": "sha256:c3566bb76d04bb29fb5df72925d693a3e7a0aaa01f9c4f0c1603935ac690ea1c",
             "locator": {
               "end": 73,
@@ -366,7 +354,7 @@
         },
         {
           "anchor": {
-            "blob": "72fab32729140db99b44b8a4ae10e5bac1dc2660",
+            "blob": "c68db00bda00b3cbc716e32df91612b77984989d",
             "content": "sha256:04e6c1cfb80d069095215884792aee4145606659458cd0ac6627d63db7534797",
             "locator": {
               "end": 255,
@@ -379,8 +367,8 @@
         },
         {
           "anchor": {
-            "blob": "aee246cb0e15687b5baf01465a453b611543a85c",
-            "content": "sha256:c930824e77ee6cf5e003c223a1eef040e7ed9422c3d4255de1d4e214d8357484",
+            "blob": "1268afe99afbaf53d80c81aa434c3132f94db172",
+            "content": "sha256:e3e5c8a753917fae22268b050a0d8d7b33bb01a68168fd7f74ad70793f05ced9",
             "locator": {
               "kind": "file"
             },

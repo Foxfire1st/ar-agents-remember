@@ -364,12 +364,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ba68f27fe27321dc8d24204fda88dfa7306c90d3",
+            "blob": "75b47f00716ce5b6ef51047e737620e77fc2a9bd",
             "content": "sha256:68c092443ee3e1c4e14e0fc76500eb64e4800b9832a41f06c21f9a3a61cc88e1",
             "locator": {
-              "end": 4749,
+              "end": 4751,
               "kind": "line_range",
-              "start": 4701
+              "start": 4703
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -377,12 +377,12 @@
         },
         {
           "anchor": {
-            "blob": "ba68f27fe27321dc8d24204fda88dfa7306c90d3",
+            "blob": "75b47f00716ce5b6ef51047e737620e77fc2a9bd",
             "content": "sha256:cb641267e11b8aec644ea6ca3e0ee68f833e7a2d4d2c480e3ee02aba12f59d59",
             "locator": {
-              "end": 5536,
+              "end": 5538,
               "kind": "line_range",
-              "start": 5533
+              "start": 5535
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },

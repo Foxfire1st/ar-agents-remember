@@ -29,7 +29,9 @@ published comparison generations are walked newest-first (`read_generation_refs`
 manifest records exactly the requested pair is reopened through `resolve_committed_leaf_review`, and
 its retained halves answer. With no such generation the answer is a **determined** "no knowledge is
 bound to the requested comparison" — the knowledge the leaf holds now is never substituted. A
-generation that records the pair but cannot be reopened is **undetermined**.
+generation that records the pair but cannot be reopened is **undetermined**. When it has a resolved
+contract, the trees it reopens are opened with `master_claim(resolved.contract)`, so a
+source-realization read's indexes belong to the same working set.
 
 **Which halves (`_halves`).** Before and after, except that a half a closed leaf's generation manifest
 did not retain is left out rather than looked for elsewhere.
@@ -104,11 +106,15 @@ No configured domain documentation could be checked.
 - The published surface and the half order. [2]
 - **The answer value: linking halves, the stated sentence, whether the negative was established, and whether the unread knowledge was never created.** [3]
 
+
 - **The entry point: bind the comparison, check the spelling, read the namespace, ask each half; the halves' answer composed apart.** [4]
+
 
 - **Exact-spelling check: the validated seed must equal the request string.** [5]
 
+
 - **Comparison binding: current pair, recorded superseded pair, or nothing — never the leaf's current knowledge.** [6]
+
 
 - Halves a closed leaf's generation did not retain are not read. [7]
 - **One half asked by the exact claim-at-path query, with unreadable kept apart from not linked, and an absent snapshot marked.** [8]

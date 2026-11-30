@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "338ef9b0e4468aed55124615399bff4d70c41cc9",
+        "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
         "content": "sha256:376abb9ce5ed86082039ea6004e91393cec55d7e63efdf36fc3fcd72a50ade56",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "338ef9b0e4468aed55124615399bff4d70c41cc9",
+        "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
         "content": "sha256:166bdaf96e4b06b996673ce835e9ace0071bea9500566992f39169387f712cdb",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "338ef9b0e4468aed55124615399bff4d70c41cc9",
+        "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
         "content": "sha256:9ec7f928764387d37dd55e2de4f5d8ccfebc6e30c1a9915682a1b19698ff295c",
         "locator": {
           "kind": "symbol",
@@ -54,7 +54,24 @@
     },
     {
       "anchor": {
-        "blob": "338ef9b0e4468aed55124615399bff4d70c41cc9",
+        "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
+        "content": "sha256:93698b9dc10b05dbbc192b425d46a0f7fe047adf53962d20a4e5370a3557bd45",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_code_change_reuses_the_index_and_a_model_bump_rebuilds"
+        }
+      },
+      "facet": "A digest-only change hits the same file; a record-model bump builds a new namespace and leaves the old file evictable.",
+      "id": "PRF-BJG0R6",
+      "invariant": "INV-AYMK61",
+      "origin": {
+        "handoffEntry": "LRL-R02@v1 §1",
+        "leaf": "261128-LRL-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
         "content": "sha256:06814611e535f53d7a45f8efa28ecaef3de7f2260d5c265576c9bf7f4bd5ba11",
         "locator": {
           "kind": "symbol",
@@ -71,7 +88,7 @@
     },
     {
       "anchor": {
-        "blob": "338ef9b0e4468aed55124615399bff4d70c41cc9",
+        "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
         "content": "sha256:22d114d93e8ca15e2880acb623d59e462db015f5785926e7721e788228140597",
         "locator": {
           "kind": "symbol",
@@ -88,7 +105,7 @@
     },
     {
       "anchor": {
-        "blob": "338ef9b0e4468aed55124615399bff4d70c41cc9",
+        "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
         "content": "sha256:0a6283662bd22e60f8b821e90bbe9975fb1588ed7e1c7b656d9991ae0d736fcc",
         "locator": {
           "kind": "symbol",
@@ -105,7 +122,7 @@
     },
     {
       "anchor": {
-        "blob": "338ef9b0e4468aed55124615399bff4d70c41cc9",
+        "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
         "content": "sha256:7db07f1f28872c4ee5a0a78774b82641918f58f8faa164138c9a9b9d99073956",
         "locator": {
           "kind": "symbol",
@@ -122,7 +139,7 @@
     },
     {
       "anchor": {
-        "blob": "338ef9b0e4468aed55124615399bff4d70c41cc9",
+        "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
         "content": "sha256:06814611e535f53d7a45f8efa28ecaef3de7f2260d5c265576c9bf7f4bd5ba11",
         "locator": {
           "kind": "symbol",
@@ -139,8 +156,8 @@
     },
     {
       "anchor": {
-        "blob": "338ef9b0e4468aed55124615399bff4d70c41cc9",
-        "content": "sha256:5bcc48de29524fbb1d0ec26b14c2df673e1278d8ea71fff2949f4948a9c65507",
+        "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
+        "content": "sha256:1e38ae9071a45fc152f7f06210c2f365b28013ce0a02fdacd92c4161d89c9976",
         "locator": {
           "kind": "symbol",
           "name": "test_unknown_build_private_files_support_real_reads_and_are_not_shared"
@@ -156,7 +173,24 @@
     },
     {
       "anchor": {
-        "blob": "338ef9b0e4468aed55124615399bff4d70c41cc9",
+        "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
+        "content": "sha256:7db07f1f28872c4ee5a0a78774b82641918f58f8faa164138c9a9b9d99073956",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_eight_cold_callers_share_one_build"
+        }
+      },
+      "facet": "Eight callers aligned at one cold miss share one build.",
+      "id": "PRF-NVKKK3",
+      "invariant": "INV-WQF7HK",
+      "origin": {
+        "handoffEntry": "LRL-R04/preserved-behavior",
+        "leaf": "261128-LRL-L4"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
         "content": "sha256:e771f72b50675cf80216c408e5f718e21a62a5b78fd8e6291c7c804da957c9f3",
         "locator": {
           "kind": "symbol",
@@ -173,7 +207,41 @@
     },
     {
       "anchor": {
-        "blob": "338ef9b0e4468aed55124615399bff4d70c41cc9",
+        "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
+        "content": "sha256:646a39dda3e05822ae0ba0eabf914caaa61e6c5a7a95c38fdfad99cf2292241e",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_file_at_the_destination_with_another_record_model_is_rebuilt"
+        }
+      },
+      "facet": "A file at the destination whose modelRevision is foreign is refused and rebuilt.",
+      "id": "PRF-PC1PHZ",
+      "invariant": "INV-AYMK61",
+      "origin": {
+        "handoffEntry": "LRL-R02@v1 §1",
+        "leaf": "261128-LRL-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
+        "content": "sha256:e771f72b50675cf80216c408e5f718e21a62a5b78fd8e6291c7c804da957c9f3",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_two_destinations_build_at_once_under_their_own_locks"
+        }
+      },
+      "facet": "Two cold destinations hold their own build locks and build at once.",
+      "id": "PRF-PJ513R",
+      "invariant": "INV-WQF7HK",
+      "origin": {
+        "handoffEntry": "LRL-R04/preserved-behavior",
+        "leaf": "261128-LRL-L4"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
         "content": "sha256:7db07f1f28872c4ee5a0a78774b82641918f58f8faa164138c9a9b9d99073956",
         "locator": {
           "kind": "symbol",
@@ -190,7 +258,58 @@
     },
     {
       "anchor": {
-        "blob": "338ef9b0e4468aed55124615399bff4d70c41cc9",
+        "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
+        "content": "sha256:06814611e535f53d7a45f8efa28ecaef3de7f2260d5c265576c9bf7f4bd5ba11",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_two_processes_share_one_cold_index"
+        }
+      },
+      "facet": "A second process waits for the first builder and reuses one published index.",
+      "id": "PRF-Q92Z2B",
+      "invariant": "INV-WQF7HK",
+      "origin": {
+        "handoffEntry": "LRL-R04/preserved-behavior",
+        "leaf": "261128-LRL-L4"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
+        "content": "sha256:d8fa2c9babe7692f3115dce763048e673789c9d2843d17159c7f3a21c72bf267",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_files_under_an_old_name_are_never_read_and_are_evictable"
+        }
+      },
+      "facet": "Old tree-key and digest names are neither reused nor migrated, and age eviction removes them.",
+      "id": "PRF-W38FSR",
+      "invariant": "INV-AYMK61",
+      "origin": {
+        "handoffEntry": "LRL-R02@v1 §1",
+        "leaf": "261128-LRL-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
+        "content": "sha256:629430044d100948beda413161aa59ce8888923ea60c1f073d5924234d1a2c5d",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_serving_digest_is_metadata_and_never_the_key"
+        }
+      },
+      "facet": "The file's row keeps the writing build's digest, a later build reports its own, and the digest is absent from the name.",
+      "id": "PRF-WEFHXP",
+      "invariant": "INV-AYMK61",
+      "origin": {
+        "handoffEntry": "LRL-R02@v1 §1",
+        "leaf": "261128-LRL-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
         "content": "sha256:c973f6a97d44b66c91fbb798ebc8688720782431f48aa551ddc047b8007d8090",
         "locator": {
           "kind": "symbol",
@@ -207,7 +326,7 @@
     },
     {
       "anchor": {
-        "blob": "338ef9b0e4468aed55124615399bff4d70c41cc9",
+        "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
         "content": "sha256:376abb9ce5ed86082039ea6004e91393cec55d7e63efdf36fc3fcd72a50ade56",
         "locator": {
           "kind": "symbol",
@@ -221,37 +340,20 @@
         "handoffEntry": "E-stages",
         "leaf": "261128-LRL-L3"
       }
-    },
-    {
-      "anchor": {
-        "blob": "338ef9b0e4468aed55124615399bff4d70c41cc9",
-        "content": "sha256:e470bbb0f01524ab510003a8bfbef157eb6ae5e4293f7273dba0e3f96336a291",
-        "locator": {
-          "kind": "symbol",
-          "name": "test_another_build_rebuilds_a_partial_index_and_the_same_build_reuses_it"
-        }
-      },
-      "facet": "A second loaded build rebuilds a foreign incomplete index and its own matching build reuses that rebuilt index.",
-      "id": "PRF-YV7TN6",
-      "invariant": "INV-AYMK61",
-      "origin": {
-        "handoffEntry": "BUG-R09@v3 rule 6",
-        "leaf": "261112-BUG-L9"
-      }
     }
   ],
   "realizes": [],
   "references": {
     "1": {
-      "note": "A foreign partial index is rebuilt and a matching build is reused.",
+      "note": "A code change reuses the index; a record-model change rebuilds it in a new namespace.",
       "targets": [
         {
           "anchor": {
-            "blob": "338ef9b0e4468aed55124615399bff4d70c41cc9",
-            "content": "sha256:e470bbb0f01524ab510003a8bfbef157eb6ae5e4293f7273dba0e3f96336a291",
+            "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
+            "content": "sha256:93698b9dc10b05dbbc192b425d46a0f7fe047adf53962d20a4e5370a3557bd45",
             "locator": {
               "kind": "symbol",
-              "name": "test_another_build_rebuilds_a_partial_index_and_the_same_build_reuses_it"
+              "name": "test_a_code_change_reuses_the_index_and_a_model_bump_rebuilds"
             }
           },
           "kind": "test"
@@ -263,7 +365,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "338ef9b0e4468aed55124615399bff4d70c41cc9",
+            "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
             "content": "sha256:5173bd23384cdd023be1cd9ed2f05fb5923db0b406e8e1b34b952f6ee5791a2a",
             "locator": {
               "kind": "symbol",
@@ -275,15 +377,15 @@
       ]
     },
     "3": {
-      "note": "Loaded source identity survives disk changes and excludes documents.",
+      "note": "The serving digest is recorded in the file and reported with the cache entry, never in its name.",
       "targets": [
         {
           "anchor": {
-            "blob": "338ef9b0e4468aed55124615399bff4d70c41cc9",
-            "content": "sha256:7f4ae8a5174afcd8a6c31d0218945cc5b2cc8f4d12d0fdac4d4c8163eace9997",
+            "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
+            "content": "sha256:629430044d100948beda413161aa59ce8888923ea60c1f073d5924234d1a2c5d",
             "locator": {
               "kind": "symbol",
-              "name": "test_identity_uses_loaded_source_and_package_changes_but_not_documents"
+              "name": "test_the_serving_digest_is_metadata_and_never_the_key"
             }
           },
           "kind": "test"
@@ -291,15 +393,15 @@
       ]
     },
     "4": {
-      "note": "Legacy and build-qualified filenames remain isolated.",
+      "note": "Tree-key-only and serving-digest names are never read and are evictable.",
       "targets": [
         {
           "anchor": {
-            "blob": "338ef9b0e4468aed55124615399bff4d70c41cc9",
-            "content": "sha256:859d4ffc174571c1fffc32132cb4e083b40703e7661438191e24d836a9bbe690",
+            "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
+            "content": "sha256:d8fa2c9babe7692f3115dce763048e673789c9d2843d17159c7f3a21c72bf267",
             "locator": {
               "kind": "symbol",
-              "name": "test_legacy_and_new_builds_never_find_each_others_file"
+              "name": "test_files_under_an_old_name_are_never_read_and_are_evictable"
             }
           },
           "kind": "test"
@@ -311,8 +413,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "338ef9b0e4468aed55124615399bff4d70c41cc9",
-            "content": "sha256:5bcc48de29524fbb1d0ec26b14c2df673e1278d8ea71fff2949f4948a9c65507",
+            "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
+            "content": "sha256:1e38ae9071a45fc152f7f06210c2f365b28013ce0a02fdacd92c4161d89c9976",
             "locator": {
               "kind": "symbol",
               "name": "test_unknown_build_private_files_support_real_reads_and_are_not_shared"
@@ -327,7 +429,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "338ef9b0e4468aed55124615399bff4d70c41cc9",
+            "blob": "69cd8d859f50dcdae42a549d7151ad6de5bd6618",
             "content": "sha256:376abb9ce5ed86082039ea6004e91393cec55d7e63efdf36fc3fcd72a50ade56",
             "locator": {
               "kind": "symbol",

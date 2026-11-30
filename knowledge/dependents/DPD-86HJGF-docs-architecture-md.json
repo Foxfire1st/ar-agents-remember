@@ -1,11 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "a663cc8cdbbe8b6a98a5d3b4830f48a968f92b73",
-    "commit": "4a281cf4e9af11397f044034f70fe4fcd2d6ff94",
+    "codeTree": "8efc8e125fc4755bcec1ff982e615aafd9ef13ec",
+    "commit": "a29075b20eede7fe985f6830727e8d62ad3153aa",
     "role": "curator",
-    "statement": "Audited docs/architecture.md at this leaf's candidate: it describes the package, programs and files and names no dependency declaration or exact pin, so its statements remain accurate.",
-    "task": "261125-DEP-L11",
-    "uncommitted": false
+    "statement": "Re-read docs/architecture.md at LRL-R02@v1: its derived-index paragraph now names the text tree, index format and record-model revision with the serving digest as metadata, and its paired-review flow remains accurate.",
+    "task": "261128-LRL-L2",
+    "uncommitted": true
   },
   "document": "docs/architecture.md",
   "id": "DPD-86HJGF",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 33,
+  "revision": 34,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -293,19 +293,5 @@
       "kind": "file",
       "path": "mcp/src/agents_remember/memory_quality/style/citations/language_cache.py"
     }
-  ],
-  "writer": {
-    "at": "2026-11-28T19:03:30+01:00",
-    "by": "agent",
-    "effort": "unknown",
-    "harness": "hermes",
-    "leaf": "261125-DEP-L11",
-    "model": "deepseek:deepseek-flash",
-    "role": "curator",
-    "seat": "91a534d3-6811-4d17-bf67-de435db0e303",
-    "task": "261125-DEP",
-    "unknown": {
-      "effort": "the launch receipt does not hold the effort"
-    }
-  }
+  ]
 }

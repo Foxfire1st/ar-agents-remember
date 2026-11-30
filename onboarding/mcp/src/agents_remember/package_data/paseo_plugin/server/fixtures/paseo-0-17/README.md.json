@@ -1,5 +1,5 @@
 {
-  "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/README.md",
+  "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/README.md",
   "realizes": [],
   "references": {
     "1": {
@@ -7,12 +7,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0c7577be5e764b26e524654ae5562cb01f529f7e",
-            "content": "sha256:365345d13ca786d5a250cf0db6cb39b5db64c757c91ad650d3f35de911622edb",
+            "blob": "59c440bfaccb82ea107daddf16dec94f8e75c39f",
+            "content": "sha256:54cd1a010fea8429cc709b500e04ea1cbc0d4995f2bad7cfa99218bbee351623",
             "locator": {
-              "end": 20,
+              "end": 13,
               "kind": "line_range",
-              "start": 3
+              "start": 1
             }
           },
           "kind": "code"
@@ -24,12 +24,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0c7577be5e764b26e524654ae5562cb01f529f7e",
-            "content": "sha256:e016ecf7dc1a66fc6c34e699cb697a4880e3affef769b095883a83f24ea5994e",
+            "blob": "59c440bfaccb82ea107daddf16dec94f8e75c39f",
+            "content": "sha256:b577cb26357096c1ef0106f09cae7833aecf8ac0de702a4b68496132ac588cad",
             "locator": {
-              "end": 45,
+              "end": 33,
               "kind": "line_range",
-              "start": 22
+              "start": 14
             }
           },
           "kind": "code"

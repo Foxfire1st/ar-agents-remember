@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "6f8a1b5f2e12e8aabdd86ebd9ce6cd08658bed0d",
-        "content": "sha256:84b2d04fbd8aa7173a1d0ba23d4cf985e1bea2fb5b4a52e366129b99665ce893",
+        "blob": "0b1b8df603c67c119e171343c1a99b158893e166",
+        "content": "sha256:bd36bba591fb309489798b0af230731f56943d3c117b0ada805ebac03fa20838",
         "locator": {
           "kind": "symbol",
           "name": "run"
@@ -18,6 +18,43 @@
       },
       "rationale": "The index command is where 'complete' was answered for an unconverted tree; it now names the legacy format and exits 2 instead.",
       "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "0b1b8df603c67c119e171343c1a99b158893e166",
+        "content": "sha256:d976ee3c32f93bbe2317e399e3cc632b382f63d2b1e74f3edc2f3d7eec44af37",
+        "locator": {
+          "end": 159,
+          "kind": "line_range",
+          "start": 134
+        }
+      },
+      "id": "RLZ-Q487W3",
+      "invariant": "INV-86H6NP",
+      "origin": {
+        "handoffEntry": "LRL-R04/report",
+        "leaf": "261128-LRL-L4"
+      },
+      "rationale": "The operator command prints the same report as a JSON block, naming each master and repository.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "0b1b8df603c67c119e171343c1a99b158893e166",
+        "content": "sha256:bd36bba591fb309489798b0af230731f56943d3c117b0ada805ebac03fa20838",
+        "locator": {
+          "kind": "symbol",
+          "name": "run"
+        }
+      },
+      "id": "RLZ-ZRFENE",
+      "invariant": "INV-AYMK61",
+      "origin": {
+        "handoffEntry": "LRL-R02@v1 §1",
+        "leaf": "261128-LRL-L2"
+      },
+      "rationale": "Reports the namespace and the loaded source digest beside the tree key, path, reuse state and build counts.",
+      "role": "presentation"
     }
   ],
   "references": {
@@ -26,10 +63,10 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6f8a1b5f2e12e8aabdd86ebd9ce6cd08658bed0d",
-            "content": "sha256:93dc888ffd7fe61f1fa2fb0176a9409d4237b3d4c3bf5d309294646ee4e8227a",
+            "blob": "0b1b8df603c67c119e171343c1a99b158893e166",
+            "content": "sha256:50142e414b82e6b21ad996c30e1947d5c38b2a6d1d7677171ccf0aefe8349d20",
             "locator": {
-              "end": 14,
+              "end": 24,
               "kind": "line_range",
               "start": 1
             }
@@ -39,12 +76,12 @@
       ]
     },
     "2": {
-      "note": "Arguments.\n\nAnchor: `add_arguments`",
+      "note": "Arguments.",
       "targets": [
         {
           "anchor": {
-            "blob": "6f8a1b5f2e12e8aabdd86ebd9ce6cd08658bed0d",
-            "content": "sha256:8fa8066f8dd699a35d0ec87335fe4b84391e0176bd5d71accbcd722b2b10701b",
+            "blob": "0b1b8df603c67c119e171343c1a99b158893e166",
+            "content": "sha256:cf35feb90e2bb05206dd93e015ea54150c71ad3369fc89bfed35d8c4431efaa5",
             "locator": {
               "kind": "file"
             }
@@ -54,14 +91,15 @@
       ]
     },
     "3": {
-      "note": "The build or reuse, the JSON report and the exit status by state.\n\nAnchor: `run`",
+      "note": "The build or reuse, the JSON report and the exit status by state.",
       "targets": [
         {
           "anchor": {
-            "blob": "6f8a1b5f2e12e8aabdd86ebd9ce6cd08658bed0d",
-            "content": "sha256:8fa8066f8dd699a35d0ec87335fe4b84391e0176bd5d71accbcd722b2b10701b",
+            "blob": "0b1b8df603c67c119e171343c1a99b158893e166",
+            "content": "sha256:bd36bba591fb309489798b0af230731f56943d3c117b0ada805ebac03fa20838",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "run"
             }
           },
           "kind": "code"
@@ -91,8 +129,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "47a1a9e36de80a9b84f4ebffe208a2dfa355f0b0",
-            "content": "sha256:10fe873bfec2191113b61650c7095fb6c6ce515a7953b4c5f10346ee4db013e1",
+            "blob": "968929a7cec11b5b8f9eaa45651e9fcbc6b6a864",
+            "content": "sha256:73f49ef1456a0eda43eced4cf2b005b2427852bf7600c75551092a0573cd3a7e",
             "locator": {
               "kind": "symbol",
               "name": "test_the_command_reports_the_index_and_exits_by_state"

@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "83a6eb8464ac8bd4bfd7289c664547428826fc76",
-        "content": "sha256:4c5bd379cc3bbe33fe92718038976a8b527bf4b8081838cc3f12d57ed0e0a8b3",
+        "blob": "7a91953657a4fa3a4e2496b99a253018dcc4ae10",
+        "content": "sha256:9084de4e6a3ea515056f28e7a9e27b5f84e428c23b32f4d8c112efb0475edbda",
         "locator": {
           "kind": "file"
         }
@@ -20,8 +20,8 @@
     },
     {
       "anchor": {
-        "blob": "83a6eb8464ac8bd4bfd7289c664547428826fc76",
-        "content": "sha256:25497a31fb56c1024372b21786d1c8c22472da03f320046e67f89bb1ed7162a7",
+        "blob": "7a91953657a4fa3a4e2496b99a253018dcc4ae10",
+        "content": "sha256:38a93af2078cb6eaf8fa7d8faf6028370200d636d735eb150a16f72c75235ce3",
         "locator": {
           "end": 3,
           "kind": "line_range",
@@ -40,12 +40,12 @@
   ],
   "references": {
     "1": {
-      "note": "The manifest declares exactly one host dependency, `@getpaseo/cli` 0.16.2.",
+      "note": "The manifest declares exactly one host dependency, `@getpaseo/cli` 0.17.4.",
       "targets": [
         {
           "anchor": {
-            "blob": "83a6eb8464ac8bd4bfd7289c664547428826fc76",
-            "content": "sha256:4c5bd379cc3bbe33fe92718038976a8b527bf4b8081838cc3f12d57ed0e0a8b3",
+            "blob": "7a91953657a4fa3a4e2496b99a253018dcc4ae10",
+            "content": "sha256:9084de4e6a3ea515056f28e7a9e27b5f84e428c23b32f4d8c112efb0475edbda",
             "locator": {
               "end": 5,
               "kind": "line_range",

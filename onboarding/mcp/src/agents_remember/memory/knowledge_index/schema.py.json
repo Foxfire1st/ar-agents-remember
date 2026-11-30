@@ -3,8 +3,26 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "138ba0a694646332bf4af6a9e7385dde088a7f0b",
-        "content": "sha256:86458aa87a94a4499035ec33715d7dfeafd9bb8bf0f2b4ff522f48b7840af52d",
+        "blob": "eee438f8e8183d5860b7620be2be14018f7a88f0",
+        "content": "sha256:5910ca4d9a24a24b4d8470cbf78ada2750899144e1641c586fe6bcd16222c871",
+        "locator": {
+          "kind": "symbol",
+          "name": "RECORD_MODEL_REVISION"
+        }
+      },
+      "id": "RLZ-320BPD",
+      "invariant": "INV-AYMK61",
+      "origin": {
+        "handoffEntry": "LRL-R02@v1 §1",
+        "leaf": "261128-LRL-L2"
+      },
+      "rationale": "Declares the parsed record-model revision beside the index format; it is the model half of the reuse key and moves only when the index schema or parsed record model changes, never with the serving code.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "eee438f8e8183d5860b7620be2be14018f7a88f0",
+        "content": "sha256:8906ab0b7319050c3a03d7bf9bf6e3630a589302453274a9419c5f4bb3ad1269",
         "locator": {
           "kind": "file"
         }
@@ -20,7 +38,7 @@
     },
     {
       "anchor": {
-        "blob": "138ba0a694646332bf4af6a9e7385dde088a7f0b",
+        "blob": "eee438f8e8183d5860b7620be2be14018f7a88f0",
         "content": "sha256:26a6f86e96d0c678f7b14b970f10d1346f37339aad5954e0c8db73d298c992a9",
         "locator": {
           "kind": "symbol",
@@ -43,8 +61,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "138ba0a694646332bf4af6a9e7385dde088a7f0b",
-            "content": "sha256:86458aa87a94a4499035ec33715d7dfeafd9bb8bf0f2b4ff522f48b7840af52d",
+            "blob": "eee438f8e8183d5860b7620be2be14018f7a88f0",
+            "content": "sha256:8906ab0b7319050c3a03d7bf9bf6e3630a589302453274a9419c5f4bb3ad1269",
             "locator": {
               "kind": "file"
             }
@@ -58,8 +76,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "138ba0a694646332bf4af6a9e7385dde088a7f0b",
-            "content": "sha256:86458aa87a94a4499035ec33715d7dfeafd9bb8bf0f2b4ff522f48b7840af52d",
+            "blob": "eee438f8e8183d5860b7620be2be14018f7a88f0",
+            "content": "sha256:8906ab0b7319050c3a03d7bf9bf6e3630a589302453274a9419c5f4bb3ad1269",
             "locator": {
               "kind": "file"
             }
@@ -73,12 +91,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "138ba0a694646332bf4af6a9e7385dde088a7f0b",
+            "blob": "eee438f8e8183d5860b7620be2be14018f7a88f0",
             "content": "sha256:01fa4fe982e23e1db8f4bde0fb785c58beedfb302297a1b64b2f0d1a7f250941",
             "locator": {
-              "end": 107,
+              "end": 115,
               "kind": "line_range",
-              "start": 97
+              "start": 105
             }
           },
           "kind": "code"
@@ -90,12 +108,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "138ba0a694646332bf4af6a9e7385dde088a7f0b",
+            "blob": "eee438f8e8183d5860b7620be2be14018f7a88f0",
             "content": "sha256:ee5d5036ee488668410a0f91e0aefd2ae1029dfae06e6e3d3146c4285acb2e66",
             "locator": {
-              "end": 118,
+              "end": 126,
               "kind": "line_range",
-              "start": 109
+              "start": 117
             }
           },
           "kind": "code"

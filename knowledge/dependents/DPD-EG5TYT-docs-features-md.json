@@ -1,25 +1,25 @@
 {
   "confirmed": {
-    "codeTree": "e222729eff1bc2f2e9c731b34d63e99e891f19e8",
-    "commit": "17d808f3ce4cae0b192c731958c11539029ff627",
+    "codeTree": "afed5a3de5f367f8bc211fb6e00fc5dc67923e11",
+    "commit": "3d1a0cfd420b239d71477f971b2b87875bb9afde",
     "role": "curator",
-    "statement": "Verified docs/features.md against frozen L12 tree e222729eff1b: lines 137-146 accurately document the 75-tree-sitter plus Lean catalog, lazy AR_LANGUAGE_CACHE verification, ambiguous suffix defaults, and languages.json overrides; pre-existing out-of-scope deferral DFR-M29BGY (shifted to lines 409-410) is re-deferred onto the L12 blob.",
-    "task": "261112-KNO-L12",
+    "statement": "Re-read docs/features.md at LRL-R04: its knowledge-index paragraphs now state the working-set budget, the attribution condition (a review open records the repository-qualified master; an operator or reader open states none, is reported unattributed and is reclaimed first) and age and budget eviction; the rest of the document remains current.",
+    "task": "261128-LRL-L4",
     "uncommitted": true
   },
   "deferrals": [
     {
       "condition": {
         "file": "docs/features.md",
-        "note": "Update docs/features.md lines 409-410 from 4,000-token to 5,000-token knowledge_read exception ceiling."
+        "note": "Update the 4,000-token knowledge_read exception ceiling wording at lines 418-419 when this standing doc is next edited for 261112-KNO."
       },
-      "createdAt": "2026-11-28T00:52:25.688762Z",
-      "createdByLeaf": "261112-KNO-L12",
-      "fileBlob": "8240792dc2023c6f219fe628bfb39350b7279640",
-      "id": "DFR-Q2J6S3",
+      "createdAt": "2026-11-29T15:24:16.704778Z",
+      "createdByLeaf": "261128-LRL-L4",
+      "fileBlob": "bdf6971cfca04c1fee967c2969edeb8b22151d99",
+      "id": "DFR-ECK909",
       "owner": "261112-KNO",
-      "passage": "docs/features.md lines 409-410 (4,000-token knowledge_read exception ceiling)",
-      "reason": "Re-deferred onto KNO-L12 frozen blob of docs/features.md: KNO-R12@v1 added lines 137-146 for multi-language catalog anchors and AR_LANGUAGE_CACHE, shifting the pre-existing out-of-scope 4,000-token ceiling passage from lines 398-399 to lines 409-410 without changing that ceiling claim."
+      "passage": "docs/features.md lines 418-419 (4,000-token knowledge_read exception ceiling)",
+      "reason": "Re-deferred onto the L4 candidate blob of docs/features.md: LRL-R04@v1 edited only the knowledge-index paragraph, shifting the pre-existing out-of-scope 4,000-token ceiling passage from lines 410-411 to 418-419 without changing that ceiling claim."
     }
   ],
   "document": "docs/features.md",
@@ -32,7 +32,7 @@
     "leaf": "260928-MIK-L188",
     "task": "260928-MIK"
   },
-  "revision": 40,
+  "revision": 42,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -73,12 +73,12 @@
       "path": "mcp/src/agents_remember/worktrees/modules/closeout_external.py"
     },
     {
-      "blob": "682c59f651ead75bb5469a5fe8deb363921cf5a8",
+      "blob": "17cdf340ee66cdd49834beb352cc6d9c3098bf2b",
       "kind": "file",
       "path": "mcp/src/agents_remember/models/tools/tool_answer.py"
     },
     {
-      "blob": "d2759addfda330d39e833316cf12ac3a11aa5f51",
+      "blob": "ddf1bf7088639211a53bc33d73caa92d7c5d1964",
       "kind": "file",
       "path": "mcp/src/agents_remember/mcp/server.py"
     },
@@ -93,7 +93,7 @@
       "path": "mcp/src/agents_remember/kernel/coordination_context/cross_repo.py"
     },
     {
-      "blob": "079e802775e9ec4fe80515d847c3aceb1946d358",
+      "blob": "56fef293d71aba0615280a4296032a8886a9a340",
       "kind": "file",
       "path": "mcp/src/agents_remember/memory/carryover.py"
     },
@@ -103,7 +103,7 @@
       "path": "mcp/src/agents_remember/benchmarks/runner_modules/cli.py"
     },
     {
-      "blob": "28334b7d7f4661e9186441234de85ca1d34ab491",
+      "blob": "4e3376aa3731943f2167c379cf90bf7793dc4669",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/task_docs/task_doc_tools.py"
     },
@@ -198,7 +198,7 @@
       "path": "mcp/src/agents_remember/worktrees/integration/direct_landing/direct_landing_execution.py"
     },
     {
-      "blob": "3f98b8e6d698ba4d1ac8e4ba3a6850e6959016dc",
+      "blob": "12b67c697c437917bf2e6ccf722a505411243a15",
       "kind": "file",
       "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
     },
@@ -282,7 +282,7 @@
       "path": "dashboard/src/panels/file-viewer/FileViewer.tsx"
     },
     {
-      "blob": "e0e66bac35ec6cdfb9fbb6b39badaf39bb6a33b4",
+      "blob": "8387c40917b39a00694dd9f3db7cc3377f15cd40",
       "kind": "file",
       "path": "dashboard/src/panels/file-viewer/DualPane.tsx"
     },
@@ -293,8 +293,8 @@
     },
     {
       "anchor": {
-        "blob": "3f98b8e6d698ba4d1ac8e4ba3a6850e6959016dc",
-        "content": "sha256:5e934e7c35e4b849bc5713c201ec85cee9227fc4aff9ce16b0331e69779ca539",
+        "blob": "12b67c697c437917bf2e6ccf722a505411243a15",
+        "content": "sha256:7de440467aa7b889eddd10d1cf3906be8c1d56f053023995df48ae9682b44f4a",
         "locator": {
           "kind": "symbol",
           "name": "KnowledgeIndexCache"
@@ -309,20 +309,23 @@
       "path": "mcp/src/agents_remember/canvas/review-presenter.md"
     },
     {
-      "blob": "685e20d9fe8b36517c7c5740e467b0580ab6188d",
+      "blob": "ce880c37f7f779c36a9be9aff41640f801e5e359",
       "kind": "file",
       "path": "mcp/src/agents_remember/package_data/citations/language_catalog.lock.json"
     }
   ],
   "writer": {
-    "at": "2026-11-28T01:52:22+01:00",
+    "at": "2026-11-29T16:24:14+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261112-KNO-L12",
-    "model": "gemini-4-neon-high",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261128-LRL-L4",
+    "model": "deepseek:deepseek-flash",
     "role": "curator",
-    "seat": "e4757655-3ff1-523d-8720-9b5776ea3a8b",
-    "task": "261112-KNO"
+    "seat": "0e3efc60-253b-555d-9ae5-4de3b4b4aadf",
+    "task": "261128-LRL",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
   }
 }

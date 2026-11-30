@@ -46,7 +46,9 @@ No Domain Documentation source is configured.
 - Recursive inventory exposes irregular entries. [2]
 - Report reopening validates the safe locator, path nodes, size and digest. [3]
 - All managed generation candidates are preflighted before bounded retention pruning. [4]
+
 - The publisher supplies selected-certificate and prior-current protection before moving the pointer. [5]
+
 
 ### Cross-Repo References
 

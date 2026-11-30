@@ -226,7 +226,9 @@ memory trees (never a copy); a pin failure or an unreadable side is a `ReviewRef
 
 
 
+
 - Live resolution opens the captured comparison when either memory side is converted. A named failure resolving the recorded base propagates as a refusal. Without converted memory, it returns source identities with legacy-unavailable knowledge sides. [41]
+
 
 
 

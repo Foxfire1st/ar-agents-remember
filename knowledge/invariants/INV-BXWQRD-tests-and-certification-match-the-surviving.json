@@ -30,6 +30,7 @@
   "schema": "ar-invariant/v1",
   "statement": "Tests and certification match the surviving operations: the shipped rail list no longer declares the provider-runtime integration rail, the profile's digests are renewed against the sources they measure rather than left stale, and the lane catalogs list only test modules that exist on this tree.",
   "supersedes": [],
+  "title": "Tests and certification match the surviving operations",
   "writer": {
     "at": "2026-11-26T12:07:40+01:00",
     "by": "conversion",

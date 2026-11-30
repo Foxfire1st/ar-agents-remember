@@ -1,11 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "a663cc8cdbbe8b6a98a5d3b4830f48a968f92b73",
-    "commit": "4a281cf4e9af11397f044034f70fe4fcd2d6ff94",
+    "codeTree": "97dcb8f7853face7b118dbe157c935b149d41e2f",
+    "commit": "268b5e2861c845d008efe7ab314f1b6fe8a4d0ed",
     "role": "curator",
-    "statement": "Audited docs/install/hermes.md at this leaf's candidate: its registration, provider and settings steps name no dependency declaration or exact pin and remain accurate.",
-    "task": "261125-DEP-L11",
-    "uncommitted": false
+    "statement": "Audited docs/install/hermes.md at the 97dcb8f7 candidate: its Paseo provisioning steps and paseoRuntime guidance name no host version and remain accurate after the bridge comment moved to the 0.17.4 pin.",
+    "task": "261125-DEP-L19",
+    "uncommitted": true
   },
   "document": "docs/install/hermes.md",
   "id": "DPD-GHEXS9",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 20,
+  "revision": 21,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -66,7 +66,7 @@
       "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
     },
     {
-      "blob": "fe2f215b9c6a5d603b281c6640c8840b3706516e",
+      "blob": "1f4143995ef12b33e47da72a6ab14dc5efb7b09f",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_bridge.mjs"
     },
@@ -112,14 +112,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-28T19:03:30+01:00",
+    "at": "2026-11-29T14:18:46+01:00",
     "by": "agent",
     "effort": "unknown",
     "harness": "hermes",
-    "leaf": "261125-DEP-L11",
+    "leaf": "261125-DEP-L19",
     "model": "deepseek:deepseek-flash",
     "role": "curator",
-    "seat": "91a534d3-6811-4d17-bf67-de435db0e303",
+    "seat": "93cb31b9-a78b-5573-a039-7bc33f30774a",
     "task": "261125-DEP",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"

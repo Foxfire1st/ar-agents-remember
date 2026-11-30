@@ -23,12 +23,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "94aeef70ebe94f4b3f4042c781b5461a3352a908",
+            "blob": "6df6e0cf48ee268de5c0430493cbc7140c3cb710",
             "content": "sha256:11142066d10a588715d80e9487d69f7495be79aba5644cb41370aeb7b90280d3",
             "locator": {
-              "end": 701,
+              "end": 705,
               "kind": "line_range",
-              "start": 691
+              "start": 695
             },
             "path": "mcp/src/agents_remember/errors.py"
           },

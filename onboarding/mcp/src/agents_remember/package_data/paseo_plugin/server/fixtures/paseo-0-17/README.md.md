@@ -1,4 +1,4 @@
-# mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/README.md
+# mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/README.md
 
 ## Governing Overview
 
@@ -6,7 +6,7 @@
 
 ## Purpose
 
-This README describes the distribution files copied for ACP discovery at the Paseo 0.16.2 pin.
+This README describes the distribution files copied for ACP discovery at the Paseo 0.17.4 pin.
 
 ## Code Commentary
 

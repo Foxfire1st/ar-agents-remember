@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "7e12d6bf85a4776aa714bd7e1fcbcc7dceac34c5",
-    "commit": "5ef73268d3a08c1cc7cbaeb4a92f63dcee00b7e4",
+    "codeTree": "d0b445c21ab357679db4b7380fcc99d068e427f3",
+    "commit": "4e0bfdfe22cdb7a3208cd9c33f9db78eac27ab40",
     "role": "curator",
-    "statement": "Re-confirmed CONTRIBUTING.md whole at the post-L10 merged candidate: its pyproject.toml settings summary, pytest commands, case budgets, hook checks and certification procedure remain accurate with the ctrace coverage core, the jsdom Storage restore and the renewed certification-profile digests; the evidence-lane file that L10 changed was re-resolved at the new tree.",
-    "task": "261125-DEP-L28",
+    "statement": "Re-confirmed CONTRIBUTING.md at the frozen d0b445c2 candidate on base 4e0bfdfe2 (DEP-R19@v3): its certification section still pins the Dagger engine and the host-declaration example at v0.21.12, its worktree/closeout/checking instructions stand, and every recorded link resolves at the frozen tree. The candidate aligns every Playwright carrier at 1.65.1 — image mcr.microsoft.com/playwright:v1.65.1-noble@sha256:1507cbfc550a63a6b7396791ca4f00df17beb56342d2447b3f106c306f525579, dashboard/package.json ^1.65.1, its lock resolving test-1.65.1.tgz, the explainer pin and the eight node runtime identities — refreshes the rail lockDigest to e0a0ec1a9ad25e97fab1c69179856f2edcbf6697ba101ce818c7c7ab7904f3d3 across all 28 rails with the workflows on checkout@v7 and setup-node@v7, guarded by the carrier and rail-lock tests, keeps python-suite.timeoutSeconds at 5400 and coverage.data.maxBytes at 2147483648, and leaves the canonical profileDigest at 1c55f97b3408077baae19c85d20bc98c16106e5bb20512f2768dd5e507a50b90 and the selector configurationDigest at 5a2652c4e326f806c463ec8233cfef021f523e2a1b57285f556cc04dafd56e8c; the 197 declared test consumers are unchanged and the a29b39a0 measurement is recorded as a measurement. Gate 2 is not green and gates 3-4 were not run: on report set generation 3d5b2034461c1e0443ed1ba838987e40a421d8facace6e1b5d6a4260d2d47182 (hash 79d8319b, 2,860.44 s) the candidate reports 16,252 passed and 183 failed with 175 unique; the base 4e0bfdfe2 population is 211 events and 202 unique (profileDigest 269191b5, tree fa3d657f); the 185/176 run at profileDigest 4934ae2c is a diagnostic only and never the base; candidate-minus-base is empty, base-minus-candidate is exactly 27 named repairs (26 canvas plus 1 explainer), the 175 common reds are signature-equal with 0 canonical mismatches, and d0b445c2 is uncapped and base-identical, the two gigabytes being coverage.data.maxBytes rather than RLIMIT_AS. The four dashboard reds are external at LRL 0e2363c and belong to neither L20 nor L69; gates 3-4 transfer to L9, and the changeset.py:854 product debt is disclosed, not fixed, with L69 owning the remedy.",
+    "task": "261125-DEP-L20",
     "uncommitted": true
   },
   "document": "CONTRIBUTING.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 38,
+  "revision": 43,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -56,7 +56,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "cbf5b16a90d8f4a1255b2137d72c9ace6ca87ad9",
+      "blob": "e3730d489af882e5aa1328adcdae39d8293a179c",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -71,12 +71,12 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "72fab32729140db99b44b8a4ae10e5bac1dc2660",
+      "blob": "c68db00bda00b3cbc716e32df91612b77984989d",
       "kind": "file",
       "path": ".dagger/src/agents_remember_quality/main.py"
     },
     {
-      "blob": "742a1478e5190c6157f3c60c0dcaf71438c1b712",
+      "blob": "ee0797f6504a3fc2044ebd60e19882c06829e54f",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -116,7 +116,7 @@
       "path": "scripts/test-under-load.sh"
     },
     {
-      "blob": "5e6e4fdec1252362218edcbfbef11b6dec0c3ef5",
+      "blob": "2932f7c36a8a42aa3a02810ab4c3e37d619983b4",
       "kind": "file",
       "path": "dashboard/package.json"
     },
@@ -131,12 +131,12 @@
       "path": "mcp/src/agents_remember/kernel/primitives/checkout_coordination.py"
     },
     {
-      "blob": "0988ee6b13058fa73ce31467ccdca20cdecbf369",
+      "blob": "c55978d0c1f6ac3656af873596e343717d6127eb",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/modules/quality/dagger_authority.py"
     },
     {
-      "blob": "8634c5737fc80f98a695df3620a2c6910fb459f0",
+      "blob": "23967965354dc31075f60ca4f1d3988a190345c2",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/modules/quality/clean_executor.py"
     },
@@ -212,14 +212,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-28T23:35:43+01:00",
+    "at": "2026-11-30T05:49:47+01:00",
     "by": "agent",
     "effort": "unknown",
     "harness": "hermes",
-    "leaf": "261125-DEP-L28",
+    "leaf": "261125-DEP-L20",
     "model": "deepseek:deepseek-flash",
     "role": "curator",
-    "seat": "877a97c6-63fb-4d05-a636-08222feaedf4",
+    "seat": "3f60b928-b069-485c-95e2-dac05c1128e6",
     "task": "261125-DEP",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"

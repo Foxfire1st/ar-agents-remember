@@ -1,0 +1,52 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "The re-derivation is realized in attribution.current and the cache's per-pass resolver, and the transition, documentless and unreadable-document cases exercise it through a real task document."
+  },
+  "applicability": "Every eviction pass and every report over cached indexes attributed to a master.",
+  "conditions": [
+    "Each distinct master's state is read from its own task document when the pass plans or the report is read, once per identity.",
+    "A master that completed after its indexes were cached is reclaimed first and keeps no guarantee.",
+    "A document that cannot be read or parsed keeps the master active."
+  ],
+  "exclusions": [
+    "A claim that carries no document; its recorded state is all the cache has.",
+    "The recorded state itself, which is a hint and never the decision."
+  ],
+  "id": "INV-8YZEEZ",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_knowledge_index_access_time.py::test_a_master_that_completes_after_its_files_are_cached_is_evicted_first (repairs review finding F1)",
+        "mcp/tests/test_review_master_claim.py::test_current_re_derives_a_master_that_completed_since_the_claim_was_recorded",
+        "role-reports/reviewer/90b5d8ce-0ee4-5e51-a83d-19f2f40a2741/verdict/261128-LRL-L4-route-review-verdict.md (F1)"
+      ],
+      "path": "261128-LRL-L4-curator-handoff-a"
+    },
+    "handoffEntry": "LRL-R04/state-current",
+    "leaf": "261128-LRL-L4",
+    "task": "261128-LRL"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Each master's state is re-derived from its own task document whenever a pass plans or a report is read, so a master that completed after its indexes were cached is reclaimed first and keeps no guarantee, while a document that cannot be read keeps the master active.",
+  "supersedes": [],
+  "title": "A pass re-derives each master's state before it decides",
+  "writer": {
+    "at": "2026-11-29T15:58:50+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261128-LRL-L4",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "0e3efc60-253b-555d-9ae5-4de3b4b4aadf",
+    "task": "261128-LRL",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

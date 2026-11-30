@@ -22,8 +22,8 @@
     },
     {
       "anchor": {
-        "blob": "801675c72677611272786959627267508f62b0d2",
-        "content": "sha256:61abaa114f0a7b10e6a35f785182e4c90c8c9a81330ba93fbc33d3b2f8296e32",
+        "blob": "2932f7c36a8a42aa3a02810ab4c3e37d619983b4",
+        "content": "sha256:7a0df17599d8c5198510b6593c2f94a7c324ca7572b44a7d93594f35544f866c",
         "locator": {
           "kind": "file"
         }
@@ -39,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "801675c72677611272786959627267508f62b0d2",
-        "content": "sha256:020119975b137bc617e8ca84db3a6b8ca741e5c410c0f3ce5d3adc64ad6a91ea",
+        "blob": "2932f7c36a8a42aa3a02810ab4c3e37d619983b4",
+        "content": "sha256:0b827925a4dc43c501ca5510414068b0a3d6b450bfd51f064b3bcb2aae5ea117",
         "locator": {
           "end": 66,
           "kind": "line_range",
@@ -59,12 +59,12 @@
   ],
   "references": {
     "1": {
-      "note": "The manifest declares `@playwright/test` at `^1.65.0`.",
+      "note": "The manifest declares `@playwright/test` at `^1.65.1`.",
       "targets": [
         {
           "anchor": {
-            "blob": "801675c72677611272786959627267508f62b0d2",
-            "content": "sha256:426846889c456fb14af26e9eb94a4e0f80041364d2eaafb721065074469a1934",
+            "blob": "2932f7c36a8a42aa3a02810ab4c3e37d619983b4",
+            "content": "sha256:82650815407469c0cbeee5919694ec239fb2a7f649a08198ac8a1e55d2e804d1",
             "locator": {
               "end": 46,
               "kind": "line_range",
@@ -97,7 +97,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "801675c72677611272786959627267508f62b0d2",
+            "blob": "2932f7c36a8a42aa3a02810ab4c3e37d619983b4",
             "content": "sha256:b527a4483e9c3b817ce0e2099d4e49e37acd757bda5421683e2fa5a00fbd1eaf",
             "locator": {
               "end": 13,
@@ -109,7 +109,7 @@
         },
         {
           "anchor": {
-            "blob": "801675c72677611272786959627267508f62b0d2",
+            "blob": "2932f7c36a8a42aa3a02810ab4c3e37d619983b4",
             "content": "sha256:6a51468dfad8cc5ac5135fae9008e967508d3959f3f8f0ee796c6a209169b8c5",
             "locator": {
               "end": 59,

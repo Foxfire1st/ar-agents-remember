@@ -183,7 +183,9 @@ resolution owners it delegates to, the transport route that reaches it through a
 that measure it against real repositories.
 
 
+
 - **The admission owner this module calls: a changed path of a measured change set, or an unchanged path a recorded realization or proof of the same comparison links; the admission travels on the value.** [10]
+
 
 - The refusals that keep the read confined, now in the admission owner: an unmeasured pair with no admitting change set, a measured pair whose recorded knowledge does not link the path, and a link that could not be determined. [11]
 - The status of an admitted path — the entry's own, `unchanged` for attributed context, and `unknown` when the pair's change set was not measured, rather than a status guessed from the bytes that happen to be there. [12]
@@ -212,7 +214,9 @@ No meaningful cross-repo references found.
 
 
 
+
 - **The module's own statement of the three properties it exists for — the generation is an input, every side states its own truth, and which paths are addressable is decided by the admission owner (inventory entries and recorded realization-or-proof context) — and of what it deliberately does not own (no diff, no re-measurement, no admission policy).**  Anchor: "does not decide which paths are addressable" [1]
+
 
 - The published surface: the expansion's text bound, the operation's own reference, and the one entry point. [2]
 - The bound one side may carry — the same 2 MiB the shipped file reader applies — and the window Git itself inspects before this surface classifies a blob. [3]

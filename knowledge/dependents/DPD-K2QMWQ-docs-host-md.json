@@ -1,11 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "a663cc8cdbbe8b6a98a5d3b4830f48a968f92b73",
-    "commit": "4a281cf4e9af11397f044034f70fe4fcd2d6ff94",
+    "codeTree": "97dcb8f7853face7b118dbe157c935b149d41e2f",
+    "commit": "268b5e2861c845d008efe7ab314f1b6fe8a4d0ed",
     "role": "curator",
-    "statement": "Audited docs/host.md at this leaf's candidate: its host, pin and provisioning statements describe the Paseo contract and the runtime lines, which this leaf leaves exact, and they remain accurate.",
-    "task": "261125-DEP-L11",
-    "uncommitted": false
+    "statement": "Audited docs/host.md at the 97dcb8f7 candidate: its Paseo 0.16.2 statements name the release examined for those behaviors and do not claim the current pin; the same ACP adapter bytes now stand at the paseo-0-17 fixture, where its anchors are re-pointed.",
+    "task": "261125-DEP-L19",
+    "uncommitted": true
   },
   "document": "docs/host.md",
   "id": "DPD-K2QMWQ",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 29,
+  "revision": 30,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -76,7 +76,7 @@
       "path": "mcp/src/agents_remember/serving/paseo/paseo_harness_homes.py"
     },
     {
-      "blob": "d564766a2112b76c74a5277a83fdcec6409845b1",
+      "blob": "b5381c76651c0f3ddc0c832efe989322e58f02dc",
       "kind": "file",
       "path": "mcp/src/agents_remember/package_data/paseo_host/contract.json"
     },
@@ -116,7 +116,7 @@
       "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/hierarchy.ts"
     },
     {
-      "blob": "24e8d0fea6b826394b656b7aa5bce3993d5eabbe",
+      "blob": "39d02729309e8ab8ecbe092e9bb7b4497870aa63",
       "kind": "file",
       "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/selection.ts"
     },
@@ -126,7 +126,7 @@
       "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_log.ts"
     },
     {
-      "blob": "5598442d7754f520edb9f950f12afd0bd77e86c2",
+      "blob": "9b7ddb0eb7faaeab33c88812d585d8c4afe8a317",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/agent_binding.py"
     },
@@ -141,7 +141,7 @@
       "path": "mcp/src/agents_remember/serving/paseo/paseo_settings.py"
     },
     {
-      "blob": "fe2f215b9c6a5d603b281c6640c8840b3706516e",
+      "blob": "1f4143995ef12b33e47da72a6ab14dc5efb7b09f",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_bridge.mjs"
     },
@@ -193,7 +193,7 @@
     },
     {
       "anchor": {
-        "blob": "fe2f215b9c6a5d603b281c6640c8840b3706516e",
+        "blob": "1f4143995ef12b33e47da72a6ab14dc5efb7b09f",
         "content": "sha256:91acdcf384530ac62b5c1ad7c896aa02d31a72df6a1c43f751e8011a4febfdf3",
         "locator": {
           "end": 682,
@@ -213,7 +213,7 @@
           "kind": "line_range",
           "start": 1211
         },
-        "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/acp-agent.js"
+        "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/acp-agent.js"
       },
       "kind": "anchor"
     },
@@ -226,7 +226,7 @@
           "kind": "line_range",
           "start": 2223
         },
-        "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/acp-agent.js"
+        "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/acp-agent.js"
       },
       "kind": "anchor"
     },
@@ -239,7 +239,7 @@
           "kind": "line_range",
           "start": 2784
         },
-        "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/acp-agent.js"
+        "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/acp-agent.js"
       },
       "kind": "anchor"
     },
@@ -265,14 +265,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-28T19:03:30+01:00",
+    "at": "2026-11-29T14:18:46+01:00",
     "by": "agent",
     "effort": "unknown",
     "harness": "hermes",
-    "leaf": "261125-DEP-L11",
+    "leaf": "261125-DEP-L19",
     "model": "deepseek:deepseek-flash",
     "role": "curator",
-    "seat": "91a534d3-6811-4d17-bf67-de435db0e303",
+    "seat": "93cb31b9-a78b-5573-a039-7bc33f30774a",
     "task": "261125-DEP",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"

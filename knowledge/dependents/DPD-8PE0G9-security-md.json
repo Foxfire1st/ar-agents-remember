@@ -1,11 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "a663cc8cdbbe8b6a98a5d3b4830f48a968f92b73",
-    "commit": "4a281cf4e9af11397f044034f70fe4fcd2d6ff94",
+    "codeTree": "97dcb8f7853face7b118dbe157c935b149d41e2f",
+    "commit": "268b5e2861c845d008efe7ab314f1b6fe8a4d0ed",
     "role": "curator",
-    "statement": "Audited SECURITY.md at this leaf's candidate: relaxing declared ranges and adding the refresh automation changes no scope, disclosure or supported-release statement it makes, and it names no dependency pin.",
-    "task": "261125-DEP-L11",
-    "uncommitted": false
+    "statement": "Audited SECURITY.md at the 97dcb8f7 candidate: its Paseo reporting and install statements name no version and remain accurate with the regenerated 0.17.4 lock.",
+    "task": "261125-DEP-L19",
+    "uncommitted": true
   },
   "document": "SECURITY.md",
   "id": "DPD-8PE0G9",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 24,
+  "revision": 25,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -41,7 +41,7 @@
       "path": "mcp/src/agents_remember/cli/paseo_frame.py"
     },
     {
-      "blob": "ddf1bf7088639211a53bc33d73caa92d7c5d1964",
+      "blob": "ac27878f66809b38af1b0024e578929952f086fd",
       "kind": "file",
       "path": "mcp/src/agents_remember/mcp/server.py"
     },
@@ -111,20 +111,20 @@
       "path": "mcp/src/agents_remember/cli/role_launch_first_run.py"
     },
     {
-      "blob": "35f29aba0e4b605f09b297b0774caa5bc705842e",
+      "blob": "8de36ffc09afbdb02e4e434e63bf0d2e80d04775",
       "kind": "file",
       "path": "mcp/src/agents_remember/package_data/paseo_host/package-lock.json"
     }
   ],
   "writer": {
-    "at": "2026-11-28T19:03:30+01:00",
+    "at": "2026-11-29T14:18:46+01:00",
     "by": "agent",
     "effort": "unknown",
     "harness": "hermes",
-    "leaf": "261125-DEP-L11",
+    "leaf": "261125-DEP-L19",
     "model": "deepseek:deepseek-flash",
     "role": "curator",
-    "seat": "91a534d3-6811-4d17-bf67-de435db0e303",
+    "seat": "93cb31b9-a78b-5573-a039-7bc33f30774a",
     "task": "261125-DEP",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"

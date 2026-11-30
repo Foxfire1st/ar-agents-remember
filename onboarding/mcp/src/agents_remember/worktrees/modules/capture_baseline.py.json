@@ -125,12 +125,12 @@
         },
         {
           "anchor": {
-            "blob": "03ea7fc010dbc327075cb9da7288807b4bb31673",
+            "blob": "877eeb8f0b5f1c59fe557ebbe6001c0eb8c602e4",
             "content": "sha256:255e1982262c2f39dc07d7ef75bc29705282501467bb620404a8af062a143bf7",
             "locator": {
-              "end": 392,
+              "end": 399,
               "kind": "line_range",
-              "start": 332
+              "start": 339
             },
             "path": "mcp/src/agents_remember/application/review_tree_comparison.py"
           },

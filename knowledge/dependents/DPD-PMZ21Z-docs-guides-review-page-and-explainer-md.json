@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "9da11f4c449ceef388455616425442310157c9ad",
-    "commit": "8905801b8a5e761fe8e25ef79afa935b8833e58d",
+    "codeTree": "d0b445c21ab357679db4b7380fcc99d068e427f3",
+    "commit": "4e0bfdfe22cdb7a3208cd9c33f9db78eac27ab40",
     "role": "curator",
-    "statement": "Verified docs/guides/review-page-and-explainer.md against post-sync L13 code tree 9da11f4c449ceef388455616425442310157c9ad (synced onto DEP-L8 main 8905801b8a5e): Pyrefly typing updates and migrating DiffPane/ChangeSetPane to server-computed tree-sitter highlight Compartments preserve all review-page modes, navigation, plain-mode toggle, and explainer guidance.",
-    "task": "261112-KNO-L13",
+    "statement": "Re-confirmed docs/guides/review-page-and-explainer.md at the frozen d0b445c2 candidate on base 4e0bfdfe2: the checkout sentence names Playwright 1.65.1, the guide's remaining instructions stand, and its 56 stands_on links re-resolve at the frozen tree.",
+    "task": "261125-DEP-L20",
     "uncommitted": true
   },
   "document": "docs/guides/review-page-and-explainer.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 26,
+  "revision": 27,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -330,14 +330,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-28T06:19:30+01:00",
+    "at": "2026-11-30T05:49:47+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
     "leaf": "261112-KNO-L13",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "def410de-2687-53a7-bf31-50157129b105",
+    "seat": "3f60b928-b069-485c-95e2-dac05c1128e6",
     "task": "261112-KNO"
   }
 }

@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "d564766a2112b76c74a5277a83fdcec6409845b1",
-        "content": "sha256:57c6957246b97dbc1ab522e6c7781e9237576da37b50f264b2ae75700f632c08",
+        "blob": "b5381c76651c0f3ddc0c832efe989322e58f02dc",
+        "content": "sha256:755e9f32a5c10ad035e48ecdab3fa55eaa6cd78001cbd087119dbeb6b05dba99",
         "locator": {
           "end": 3,
           "kind": "line_range",
@@ -22,8 +22,8 @@
     },
     {
       "anchor": {
-        "blob": "d564766a2112b76c74a5277a83fdcec6409845b1",
-        "content": "sha256:19f9e0eb406454cd2a2cd23b6a33c012b6ca0b9395305efeb2e0e5d4f1103304",
+        "blob": "b5381c76651c0f3ddc0c832efe989322e58f02dc",
+        "content": "sha256:7a6c847d409c346cf0322ab4df4a87650b8f94646f8bf5b579c9c0d44a5765fc",
         "locator": {
           "kind": "file"
         }
@@ -40,12 +40,12 @@
   ],
   "references": {
     "1": {
-      "note": "The contract selects `@getpaseo/cli` 0.16.2 and Node 26.13.1 for linux-x64.",
+      "note": "The contract selects `@getpaseo/cli` 0.17.4 and Node 26.13.1 for linux-x64.",
       "targets": [
         {
           "anchor": {
-            "blob": "d564766a2112b76c74a5277a83fdcec6409845b1",
-            "content": "sha256:19f9e0eb406454cd2a2cd23b6a33c012b6ca0b9395305efeb2e0e5d4f1103304",
+            "blob": "b5381c76651c0f3ddc0c832efe989322e58f02dc",
+            "content": "sha256:7a6c847d409c346cf0322ab4df4a87650b8f94646f8bf5b579c9c0d44a5765fc",
             "locator": {
               "end": 13,
               "kind": "line_range",

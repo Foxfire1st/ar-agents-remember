@@ -1,0 +1,51 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "The report is built in budget.py, reached through cache.report and the CLI budget block, and named by the report and command cases."
+  },
+  "applicability": "Every read of the cache's working-set report and every eviction pass.",
+  "conditions": [
+    "The report states the total, the budget, each master's repository-qualified usage with guarantee, ceiling and state, the unattributed share, the shortfall and the last pass's decisions.",
+    "The report only stats the directory and reads the sidecars; it opens, builds or evicts no index.",
+    "One structured line is written for each eviction pass."
+  ],
+  "exclusions": [
+    "A persisted or unbounded history of decisions; the recent list is bounded and in memory.",
+    "The command's JSON projection, which is presentation of the same report."
+  ],
+  "id": "INV-86H6NP",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_knowledge_index_access_time.py::test_the_report_names_the_budget_each_master_and_the_last_decisions",
+        "mcp/tests/test_knowledge_index.py::test_the_command_reports_the_index_and_exits_by_state (budget block: 16/2/4 GiB, unattributed == total)"
+      ],
+      "path": "261128-LRL-L4-curator-handoff-a"
+    },
+    "handoffEntry": "LRL-R04/report",
+    "leaf": "261128-LRL-L4",
+    "task": "261128-LRL"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The cache reports its total, budget, each master's repository-qualified usage with guarantee and ceiling and state, and the last pass's decisions, writes one structured line for each eviction pass, and the report only reads.",
+  "supersedes": [],
+  "title": "The cache reports its budget and decisions read-only",
+  "writer": {
+    "at": "2026-11-29T15:58:50+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261128-LRL-L4",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "0e3efc60-253b-555d-9ae5-4de3b4b4aadf",
+    "task": "261128-LRL",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}
