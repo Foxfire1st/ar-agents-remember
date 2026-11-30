@@ -1,0 +1,73 @@
+{
+  "admission": {
+    "criteria": [
+      "real_alternatives",
+      "constrains_future_work"
+    ],
+    "justification": "The choice removes an installed start route and binds later installation, instructions and launch work to the dashboard launcher."
+  },
+  "alternatives": [
+    {
+      "option": "Every role, Bootstrap included, starts from the dashboard role launcher with its own bound task server.",
+      "reason": "The seat carries its exact binding, scoped tools and receipt without a second registration.",
+      "status": "chosen"
+    },
+    {
+      "option": "Keep a native chat start through a user-registered tool server.",
+      "reason": "That server has no seat binding and reproduces a second launch authority; D1100 rejects it.",
+      "reconsider_when": "A supported non-dashboard surface can start a role while carrying the seat's exact binding.",
+      "status": "rejected"
+    }
+  ],
+  "consequences": [
+    "No installation step registers the tool server in a harness.",
+    "An unbound role_start or role_message is refused and pointed at the dashboard."
+  ],
+  "context": "A user-registered agents-remember tool server could start a parentless Architect from a chat without a seat binding.",
+  "decider": "D1100 in the 261130-FEA task document; requirement FEA-R01-v1",
+  "id": "DEC-4ZF7PG",
+  "links": [
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "08f73604be1d5983fb54570ca5a5850cbd5f5ff4",
+        "content": "sha256:0756b41291da38d66e074f877221f809d22e1370f3f282f135726ab6b9d80bfc",
+        "locator": {
+          "kind": "symbol",
+          "name": "start_role"
+        },
+        "path": "mcp/src/agents_remember/cli/paseo_role_start.py"
+      }
+    },
+    {
+      "relation": "explains",
+      "target": "INV-85VB61"
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "path": "261130-FEA-L1-curator-handoff"
+    },
+    "handoffEntry": "D-DASHBOARD-ONLY",
+    "leaf": "261130-FEA-L1",
+    "task": "261130-FEA"
+  },
+  "revision": 1,
+  "schema": "ar-decision/v1",
+  "status": "active",
+  "supersedes": [],
+  "writer": {
+    "at": "2026-11-30T22:11:46+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261130-FEA-L1",
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "role": "curator",
+    "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+    "task": "261130-FEA",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

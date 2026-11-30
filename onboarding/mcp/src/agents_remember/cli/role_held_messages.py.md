@@ -47,5 +47,6 @@ A `ValueError` from `_restore_launch_handover` releases the claim and returns `c
 - Yielded receipt paths, reads and drains are capped; each directory stays open as a live filesystem-order scan. Delivery root discovery is synchronous and retains one walk per discovered root, without the attention reader's sixty-four-folder cap. [4]
 
 - `role_held_opening.open_held_seat` (delegated from `_open_held_seat`) runs handover restoration (`cannot-open` on `ValueError`) and `prepare_held_opening_batch` (`open-failed` on `AgenticSettingsError`/`OSError`/`ValueError`) before host launch, releasing the claim and preserving waiting messages on failure. [5]
+
 - Held-seat opening checks frozen details and restores or verifies recorded handover/opening artifact files before composing its message. [6]
 - The held opening inserts its product notice between the restored prompt (ending with its suffix `artifact_line`) and the bounded FIFO batch. [9]

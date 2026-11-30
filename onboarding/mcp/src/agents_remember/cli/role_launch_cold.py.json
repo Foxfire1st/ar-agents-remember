@@ -1,0 +1,43 @@
+{
+  "path": "mcp/src/agents_remember/cli/role_launch_cold.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "7c8621c26be3393a79cec92bf2b3b4907eff40e2",
+        "content": "sha256:ed08e31fb881251073d154a0ab7c38979558a7374f6b2d4f275a359287fdf495",
+        "locator": {
+          "kind": "symbol",
+          "name": "cold_start_detail"
+        }
+      },
+      "id": "RLZ-4ZXK40",
+      "invariant": "INV-XY3SMD",
+      "origin": {
+        "handoffEntry": "E-COLD",
+        "leaf": "261130-FEA-L1"
+      },
+      "rationale": "The one-step detail follows the provision report.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "7c8621c26be3393a79cec92bf2b3b4907eff40e2",
+        "content": "sha256:5911a75edf485c8ac87d4228e10eef5b7a8047c99c054c5054bc24d5c14e2264",
+        "locator": {
+          "kind": "symbol",
+          "name": "provision_bootstrap_host"
+        }
+      },
+      "id": "RLZ-TXNNC7",
+      "invariant": "INV-XY3SMD",
+      "origin": {
+        "handoffEntry": "E-COLD",
+        "leaf": "261130-FEA-L1"
+      },
+      "rationale": "The cold path runs the existing first-run provision.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {},
+  "schema": "ar-onboarding-file/v1"
+}

@@ -176,32 +176,17 @@
       ]
     },
     "4": {
-      "note": "While `capsule-budgets-current.json` retains historical word-ceiling fields (5500 Architect, 4600 Manager, 4537 Curator, 4200 Reviewer, 4000 Bootstrap, 3800 Orchestrator, 3742 other roles; 2750 step-detail; 2327 digest), `_current_area_findings` in `capsule_budget_d695.py` no longer enforces word ceilings and checks only registry completeness and exact renewed measurement freshness. These are source assertions/support behavior, not a fresh invocation, host result or AR acceptance.\n\nAnchor: `current_step_ceiling_words`",
+      "note": "While `capsule-budgets-current.json` retains historical word-ceiling fields (5500 Architect, 4600 Manager, 4537 Curator, 4200 Reviewer, 4000 Bootstrap, 3800 Orchestrator, 3742 other roles; 2750 step-detail; 2327 digest), `_current_area_findings` in `capsule_budget_d695.py` no longer enforces word ceilings and checks only registry completeness and exact renewed measurement freshness. These are source assertions/support behavior, not a fresh invocation, host result or AR acceptance.",
       "targets": [
         {
           "anchor": {
-            "blob": "10ca20dcd2823cfe2b42bfb00ae948c88693ef13",
-            "content": "sha256:2d2dbc40b42e85784a1eca78117a32670bbc33b49aa4aba3f3ee8e3004322025",
+            "blob": "56c56e319f8c13a5ab4f72810645e3f27512169a",
+            "content": "sha256:66e2f714d5faa756deaaa9251768aa0c3d970c8f9e7c54563215b37527f4154e",
             "locator": {
-              "kind": "symbol",
-              "name": "_current_area_findings"
-            },
-            "path": "mcp/test_support/agents_remember_test_support/testing/capsule_budget_d695.py"
+              "kind": "file"
+            }
           },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "085ee6788de2ba564a5ef8a3cc1616604b47ef5c",
-            "content": "sha256:5c97589759a835246b0fc68a54782ba30cb81d1caa7f0e4d7e3549d59ee8a0a8",
-            "locator": {
-              "end": 6177,
-              "kind": "line_range",
-              "start": 6165
-            },
-            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
-          },
-          "kind": "code"
+          "kind": "test"
         }
       ]
     },
@@ -222,20 +207,17 @@
       ]
     },
     "6": {
-      "note": "The current record's capsule, step-detail and digest ceilings.\n\nAnchor: `current_step_ceiling_words`",
+      "note": "The current record's capsule, step-detail and digest ceilings.",
       "targets": [
         {
           "anchor": {
-            "blob": "085ee6788de2ba564a5ef8a3cc1616604b47ef5c",
-            "content": "sha256:2ddf39d46989403ce3ff317178ce3f56524c6befd68f53472fe692609e177404",
+            "blob": "56c56e319f8c13a5ab4f72810645e3f27512169a",
+            "content": "sha256:66e2f714d5faa756deaaa9251768aa0c3d970c8f9e7c54563215b37527f4154e",
             "locator": {
-              "end": 6175,
-              "kind": "line_range",
-              "start": 6165
-            },
-            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+              "kind": "file"
+            }
           },
-          "kind": "code"
+          "kind": "test"
         }
       ]
     },

@@ -5,11 +5,10 @@
     ],
     "justification": "The seat identity is produced by the start answer and consumed by the dashboard chat route and its landing shape, so the promise only holds when those three agree."
   },
-  "applicability": "The success answer of a registered Bootstrap role start, whether the host was already running or was prepared by this call.",
+  "applicability": "The success answer of a registered Bootstrap role start, whether the host was already running or was prepared by that call.",
   "conditions": [
-    "The answer names the started seat's identity and the dashboard and chat addresses of that seat.",
-    "dashboardAddress is published only when the dashboard origin actually answers and the dashboard owner's action is not failed; otherwise the answer reports the owner/origin result.",
-    "chatAddress is honestly derived from the configured embed frame base URL, bridge-reported serverId and receipt agentId; this route is not an HTTP-probed chat-page witness.",
+    "The answer names the started seat's identity and the dashboard address where the developer continues.",
+    "dashboardAddress is published only when the dashboard origin actually answers and the dashboard owner's action is not failed; otherwise the answer reports the owner or origin result.",
     "A same-request retry reconciles to the same seat instead of starting a second one."
   ],
   "exclusions": [
@@ -28,27 +27,23 @@
     "leaf": "260928-MIK-L188",
     "task": "260928-MIK"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "The registered Bootstrap success response preserves its actual seat identity and usable dashboard/chat continuation.",
+  "statement": "The registered Bootstrap success response preserves its actual seat identity and names the dashboard address where the developer continues the setup, reporting a dashboard that does not answer instead of publishing it.",
   "supersedes": [],
+  "title": "Bootstrap start answer names its seat and dashboard address",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
+    "at": "2026-11-30T22:11:46+01:00",
+    "by": "agent",
     "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "260928-MIK-L188",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "260928-MIK",
+    "harness": "hermes",
+    "leaf": "261130-FEA-L1",
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "role": "curator",
+    "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+    "task": "261130-FEA",
     "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
+      "effort": "the launch receipt does not hold the effort"
     }
   }
 }

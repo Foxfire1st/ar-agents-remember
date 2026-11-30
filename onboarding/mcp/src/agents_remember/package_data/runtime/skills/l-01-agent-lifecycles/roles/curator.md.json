@@ -96,64 +96,10 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b0e0cf1a44defd5c3e9da0782332e05203a74936",
-            "content": "sha256:0f4e00a1f99299f38bec9dc8bc2b9f58d765476cdef61c0d9e74481ff3a07093",
-            "locator": {
-              "end": 100,
-              "kind": "line_range",
-              "start": 100
-            },
-            "path": "docs/reference/mcp-tools.md"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "27bf6c5fa9b27ac9eb9fdac78d13a4d107a2007f",
-            "content": "sha256:471da92ea95b622c6fcabcbf2c3ee284c21b03fa248586ea8e61e90211f6a18a",
-            "locator": {
-              "end": 120,
-              "kind": "line_range",
-              "start": 96
-            },
-            "path": "mcp/src/agents_remember/application/read_files_briefs.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "27bf6c5fa9b27ac9eb9fdac78d13a4d107a2007f",
-            "content": "sha256:3c1a348d7cfa45de1bb40dc5a48c75b8a1bf0bb1559a37321d0699f5bdfc29e3",
-            "locator": {
-              "end": 231,
-              "kind": "line_range",
-              "start": 158
-            },
-            "path": "mcp/src/agents_remember/application/read_files_briefs.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "b1c36e5ae6160b8579f2f1783a7ac45cdb961d74",
-            "content": "sha256:d12893bc8963ee3c8f1abcaf553337e94c78a293eb0cf399ee18707e7dd51be3",
-            "locator": {
-              "end": 254,
-              "kind": "line_range",
-              "start": 238
-            },
-            "path": "mcp/tests/tool_answer_l109_cases.py"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
             "blob": "0c50cc0f677dcd2c826c7a988d6a337afdb25e98",
-            "content": "sha256:c10bf61473d638dd294f8a66d8d2978f10ca75d029571245722ada219b09583b",
+            "content": "sha256:ed43e6c329a45b41e309c91e8bc0fba6bf1dd52be51d82385f33223627e087bc",
             "locator": {
-              "end": 10,
-              "kind": "line_range",
-              "start": 10
+              "kind": "file"
             }
           },
           "kind": "code"

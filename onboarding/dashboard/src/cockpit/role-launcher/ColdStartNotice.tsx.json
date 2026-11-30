@@ -1,0 +1,25 @@
+{
+  "path": "dashboard/src/cockpit/role-launcher/ColdStartNotice.tsx",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "d8fd40b830cf7ef8760757c6447ee2e1bdf21483",
+        "content": "sha256:8bf134b16135f948efef0e18230812129a98c6556f43ab6d927d7e009a727f3f",
+        "locator": {
+          "kind": "symbol",
+          "name": "ColdStartNotice"
+        }
+      },
+      "id": "RLZ-V3KDWC",
+      "invariant": "INV-XY3SMD",
+      "origin": {
+        "handoffEntry": "E-COLD",
+        "leaf": "261130-FEA-L1"
+      },
+      "rationale": "The launcher row renders the one host-install step.",
+      "role": "presentation"
+    }
+  ],
+  "references": {},
+  "schema": "ar-onboarding-file/v1"
+}

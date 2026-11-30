@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "19783aba4f19ac9264a6665e4d201c1ebee34dde",
+        "blob": "54d72804665762b65613c8bae0babedc3e57241c",
         "content": "sha256:cec968c928e1559fb86eaf08a9200bcb80d77abaa78cfd97054e5367eea76678",
         "locator": {
           "end": 140,
@@ -27,12 +27,10 @@
       "targets": [
         {
           "anchor": {
-            "blob": "19783aba4f19ac9264a6665e4d201c1ebee34dde",
-            "content": "sha256:14189e2458562ccdbb377ae69aaabcd731b48e0d82f73507e695c7a4b50751e9",
+            "blob": "54d72804665762b65613c8bae0babedc3e57241c",
+            "content": "sha256:5077db42d6874aec45a14a901fe3c604d35f0e04394931dd9f310ee5b8e85038",
             "locator": {
-              "end": 12,
-              "kind": "line_range",
-              "start": 3
+              "kind": "file"
             }
           },
           "kind": "code"

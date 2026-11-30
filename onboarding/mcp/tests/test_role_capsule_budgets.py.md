@@ -43,8 +43,10 @@ The current record sets capsule ceilings of 5500 words for Architect, 4600 for M
 
 
 
+
 - The current record's capsule, step-detail and digest ceilings. [6]
 
 ### Repo-Internal References (renewed)
+
 
 - While `capsule-budgets-current.json` retains historical word-ceiling fields (5500 Architect, 4600 Manager, 4537 Curator, 4200 Reviewer, 4000 Bootstrap, 3800 Orchestrator, 3742 other roles; 2750 step-detail; 2327 digest), `_current_area_findings` in `capsule_budget_d695.py` no longer enforces word ceilings and checks only registry completeness and exact renewed measurement freshness. These are source assertions/support behavior, not a fresh invocation, host result or AR acceptance. [4]

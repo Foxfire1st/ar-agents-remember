@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "f1ec784fb712132b80aeefee987941d3ebcf5feb",
+        "blob": "0e28a7d8f9a0db5dc26a6e49feebe274e960e425",
         "content": "sha256:abc46ebc54f949331380ba3558112928d12e7f63ac57d7435d43ebaf17a2ef95",
         "locator": {
           "end": 34,
@@ -22,7 +22,7 @@
     },
     {
       "anchor": {
-        "blob": "f1ec784fb712132b80aeefee987941d3ebcf5feb",
+        "blob": "0e28a7d8f9a0db5dc26a6e49feebe274e960e425",
         "content": "sha256:68dd03c55d195ea34ce52b0977c306487e68c20d24155ca2a4d45d506c606f82",
         "locator": {
           "kind": "symbol",
@@ -40,7 +40,7 @@
     },
     {
       "anchor": {
-        "blob": "f1ec784fb712132b80aeefee987941d3ebcf5feb",
+        "blob": "0e28a7d8f9a0db5dc26a6e49feebe274e960e425",
         "content": "sha256:bf1abd8d163d47dce1d79d5ceec67be4737fe3a91b67d7d50c88f7085ff4419a",
         "locator": {
           "kind": "symbol",
@@ -58,7 +58,25 @@
     },
     {
       "anchor": {
-        "blob": "f1ec784fb712132b80aeefee987941d3ebcf5feb",
+        "blob": "0e28a7d8f9a0db5dc26a6e49feebe274e960e425",
+        "content": "sha256:0217dd19294504fd82879f4e7f4e19b6f9596035e949e3b31eaed84f997656cd",
+        "locator": {
+          "kind": "symbol",
+          "name": "_no_binding"
+        }
+      },
+      "id": "RLZ-QDKETK",
+      "invariant": "INV-85VB61",
+      "origin": {
+        "handoffEntry": "E-85VB61",
+        "leaf": "261130-FEA-L1"
+      },
+      "rationale": "The shared caller refusal names the missing binding and the dashboard next action.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "0e28a7d8f9a0db5dc26a6e49feebe274e960e425",
         "content": "sha256:bf1abd8d163d47dce1d79d5ceec67be4737fe3a91b67d7d50c88f7085ff4419a",
         "locator": {
           "kind": "symbol",
@@ -76,8 +94,8 @@
     },
     {
       "anchor": {
-        "blob": "f1ec784fb712132b80aeefee987941d3ebcf5feb",
-        "content": "sha256:53f31d090bda3f68a2e83d16b4b0dde4dbc06a5569b939eba6c5e967482dbcb9",
+        "blob": "0e28a7d8f9a0db5dc26a6e49feebe274e960e425",
+        "content": "sha256:0217dd19294504fd82879f4e7f4e19b6f9596035e949e3b31eaed84f997656cd",
         "locator": {
           "kind": "symbol",
           "name": "_no_binding"
@@ -94,7 +112,7 @@
     },
     {
       "anchor": {
-        "blob": "f1ec784fb712132b80aeefee987941d3ebcf5feb",
+        "blob": "0e28a7d8f9a0db5dc26a6e49feebe274e960e425",
         "content": "sha256:7d1e77434f1ece959cd8f20db179a9a3f78d0a06c010410e11bbf2635a3c8323",
         "locator": {
           "kind": "symbol",
@@ -117,8 +135,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f1ec784fb712132b80aeefee987941d3ebcf5feb",
-            "content": "sha256:857f3e3c166605d156e5ad99869f08751797fbc832b601b7bff898083b546ece",
+            "blob": "0e28a7d8f9a0db5dc26a6e49feebe274e960e425",
+            "content": "sha256:632c0cd0426909d28579e1128ad6e1fdae60698c6fdb11b0f29100750e3db7ab",
             "locator": {
               "kind": "file"
             }
@@ -132,12 +150,10 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f1ec784fb712132b80aeefee987941d3ebcf5feb",
-            "content": "sha256:bf1abd8d163d47dce1d79d5ceec67be4737fe3a91b67d7d50c88f7085ff4419a",
+            "blob": "0e28a7d8f9a0db5dc26a6e49feebe274e960e425",
+            "content": "sha256:632c0cd0426909d28579e1128ad6e1fdae60698c6fdb11b0f29100750e3db7ab",
             "locator": {
-              "end": 220,
-              "kind": "line_range",
-              "start": 211
+              "kind": "file"
             }
           },
           "kind": "code"

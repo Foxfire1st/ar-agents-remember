@@ -46,7 +46,7 @@ Reviewer scope is explicit: organizational leaf, atomic-master integration, mast
 
 The retained planning doctrine keeps planning truth upstream of scheduling. Otherwise-valid task authoring is not permissioned by a queue or atomic-series selector. Material changes invalidate disposable projections and require frontier recomputation. The documented graph-less atomic-sequential sprint describes execution shape rather than serialization; it is not proof of graph-less authoring admission at every task API; only explicit dependencies hold a master for predecessors. Multiple atomic masters on a protected source pair remain normal: activation belongs to each exact contract, `reconciling` does not suspend another master, and conflicting protected-ref landing is a separate exclusion. Organizational leaves branch from the current super line and may land independently; atomic masters keep an integration branch and expose no partial result. Integration lines are not repair workbenches. These are inherited semantic contracts, not a fresh runtime certification of the complete scheduling path.
 
-Free chat starts an Architect with `role_start`, which names no document and carries no brief; the request stands in the task document before the start. Current native role coordination names individual `role_start` and `role_message`; the unchanged `role_start_set` API does not establish the normal leaf-start policy. The current leaf resolver refuses two live occupants rather than selecting by age; `retire_child` restores starter-authorized retirement, with explicit permission to interrupt an active turn. Source-lineage and exact-brief correlations remain control-plane responsibilities; stale lineage must not be repaired by invented source identities or a retry through another transport.
+Free chat takes no role and makes no start call; work on a repository is routed to the dashboard's role launcher, which starts the seat with its own bound server. Current native role coordination names individual `role_start` and `role_message`; the unchanged `role_start_set` API does not establish the normal leaf-start policy. The current leaf resolver refuses two live occupants rather than selecting by age; `retire_child` restores starter-authorized retirement, with explicit permission to interrupt an active turn. Source-lineage and exact-brief correlations remain control-plane responsibilities; stale lineage must not be repaired by invented source identities or a retry through another transport.
 
 Requirement completion preserves the exact stable-ID/version set dispatched to Worker and Reviewer. Worker supplies one independently inspectable acceptance envelope per owned requirement; Reviewer adjudicates every requirement against an exact attempt and candidate. Wrong evidence class, invalid citations or missing required rulings cannot be rounded into aggregate PASS. Non-code deliverables use real artifact paths and stable section anchors.
 
@@ -396,6 +396,8 @@ Knowledge curation authors the obligation and its scoped judgment. The product s
 - Role compiler scope distinguishes ambient launcher core from dispatched role composition. [60]
 
 
+
+
 - Launcher wire vocabulary retains system-specialist as an alias of Investigator. Anchor: `LauncherRole`, `RoleSelection.canonical_role_id` [61]
 
 
@@ -442,6 +444,8 @@ Knowledge curation authors the obligation and its scoped judgment. The product s
 - The writer section names knowledge-ingest or mounted knowledge_write under the task contract; when trusted CLI authority settings cannot publish a raise, the same hand-off goes through mounted knowledge_write with the declared arguments, preview and file-write word. [22]
 
 - The manifest composes the selected role followed by its operation and keeps shared core blocks out of that instruction stream; the shared digest accompanies the capsule in the first message. Anchor: `composition_order` [53]
+
+
 
 
 

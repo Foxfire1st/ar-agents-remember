@@ -1,10 +1,9 @@
 {
   "admission": {
     "criteria": [
-      "guarded_by_test",
       "prevents_costly_mistake"
     ],
-    "justification": "Guarded by FreeSeatOverrideTests.test_real_session_client_info_arrives_via_injected_context and prevents silent empty caller_harness from 1.x clientInfo spelling or unhandled ValueError outside a request."
+    "justification": "The explicit Context injection is what carries the caller's harness name, so a silent regression would misbind or refuse a start; the removed free-seat test was its only proof, so the checkable guarded_by_test criterion is demoted rather than claimed."
   },
   "applicability": "Caller harness name resolution in registered role_start tool calls.",
   "conditions": [

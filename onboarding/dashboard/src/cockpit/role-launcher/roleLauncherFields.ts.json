@@ -24,13 +24,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cd4c4a00df96929ccc38d0999d3611018afc6272",
-            "content": "sha256:1b82c274556b2944144ea73674c31503477db1b7786ae43f615e1ee735c9f4c4",
+            "blob": "69a36394176730f9d376d1eb74e1575c4e7f68b4",
+            "content": "sha256:8f64def679afe0136534bed149b7f5ea5b697053ad49ea7385189e2d60f4abb6",
             "locator": {
-              "kind": "symbol",
-              "name": "roleLauncherGrid"
-            },
-            "path": "dashboard/src/cockpit/role-launcher/RoleLauncher.tsx"
+              "kind": "file"
+            }
           },
           "kind": "code"
         }

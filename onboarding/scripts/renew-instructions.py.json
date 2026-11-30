@@ -154,14 +154,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "092d6fb838245f42a046b0c70cd6044b1de447f8",
-            "content": "sha256:d2791604d141e390a28188675352a91716a73bfab73ca0247fcf3eaf750dba7b",
+            "blob": "388fa4ba0118396a9905774abb83b2d001238bbe",
+            "content": "sha256:2dba5a7941999b70833076aea52240d722d05da53dab67c7cabd1910460c7b3a",
             "locator": {
-              "end": 21,
-              "kind": "line_range",
-              "start": 17
-            },
-            "path": "docs/reference/skills.md"
+              "kind": "file"
+            }
           },
           "kind": "code"
         }

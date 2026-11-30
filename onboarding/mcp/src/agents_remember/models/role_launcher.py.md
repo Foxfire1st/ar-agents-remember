@@ -10,7 +10,7 @@ Defines canonical role selections and HTTP launcher call models.
 
 ## Code Commentary
 
-RoleSelection carries exact sprint/master/leaf references; request aliases keep the current role/Paseo vocabulary. `RoleAgentOverride` carries optional `agentId`, `modelId`, `effortId`, `modeId` and `featureValues`. `featureValues` carries strict booleans or option IDs. Service tier retains its own native capability and configuration. The host decides whether to apply a mode. RoleDispatchRequest distinguishes start/revive under the saved request UUID and carries optional replacesAgentId plus replacesInterruptTurn. Replacement remains an explicit request; the model does not authorize retirement or free an occupied seat. The default-false `chatStarted` field records a parentless start from a chat without a role under R113 rule6; dashboard/role-agent starts do not use it. This wire marker is not authority to start, attach a parent or bypass replacement admission.
+RoleSelection carries exact sprint/master/leaf references; request aliases keep the current role/Paseo vocabulary. `RoleAgentOverride` carries optional `agentId`, `modelId`, `effortId`, `modeId` and `featureValues`. `featureValues` carries strict booleans or option IDs. Service tier retains its own native capability and configuration. The host decides whether to apply a mode. RoleDispatchRequest distinguishes start/revive under the saved request UUID and carries optional replacesAgentId plus replacesInterruptTurn. Replacement remains an explicit request; the model does not authorize retirement or free an occupied seat. The dispatch request carries no chat-start marker: a role starts from the dashboard launcher or from a role agent's `role_start`, and neither is a wire field.
 
 ## Current Contract
 
@@ -31,16 +31,19 @@ RoleDispatchRequest declares optional step_up aliased stepUp, constrained to str
 
 
 
+
 - The wire models carry optional provider and model IDs for selected options, explicit dispatch overrides and replacement markers, and a saved request UUID for Result. [8]
 
 
-- Parentless chat-start marker is default false wire data, not launch or replacement authority. [5]
+
+- The dispatch request carries no chat-start marker; its `callerHarness` is model data, not authority. [5]
 
 
 
 
 
 - The launcher override carries an optional modeId alongside its other launch choices. [2]
+
 
 - Frozen implementation of RoleDispatchRequest supporting the stated file behavior. [3]
 
@@ -58,12 +61,14 @@ Investigator is canonical in new selection output. The parsed selection retains 
 
 ## The free agent as a launcher role
 
-`LauncherRole` admits `bootstrap`, the free agent a new user reaches through the one start call; `system-specialist` normalizes to `investigator`. `RoleDispatchRequest` carries `caller_harness` (`callerHarness`, at most 120 characters), the harness the calling chat itself runs: absent means the caller named none, and nothing substitutes a provider for it. Neither addition authorizes a start, a parent or a replacement.
+`LauncherRole` admits `bootstrap`, the free agent a new user starts from the dashboard role launcher; `system-specialist` normalizes to `investigator`. `RoleDispatchRequest` carries `caller_harness` (`callerHarness`, at most 120 characters), the harness a caller names for a free seat's start: absent means the caller named none, and nothing substitutes a provider for it. Neither addition authorizes a start, a parent or a replacement.
 
 
 - The launcher role set that includes the free agent. [9]
 
+
 - The dispatch request, which carries the caller's harness name. [10]
+
 
 
 - The earlier system-specialist spelling names Investigator; Bootstrap and callerHarness remain launcher model data rather than caller permission. [11]

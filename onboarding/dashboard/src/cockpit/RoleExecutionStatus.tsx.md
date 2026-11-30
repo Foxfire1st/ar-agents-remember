@@ -10,7 +10,7 @@ The component renders the launcher's one failure line, optionally falls back to 
 
 ## Code Commentary
 
-The line combines an action failure, an unreachable host and an unresolved launch; with no failure it renders StepUpStatus unless showStepUp is false, and a successful explicit action can clear the failure. RoleReviveControl renders only for canRevive=true and delegates to its owner callback with the current enabled flag. Execution detail, reply text and report availability are no longer printed here (MIK-R75 rules 1 to 3).
+The line combines an action failure, an unreachable host and an unresolved launch; with no failure it renders the execution's advisory warning, and with neither it renders StepUpStatus unless showStepUp is false, and a successful explicit action can clear the failure. RoleReviveControl renders only for canRevive=true and delegates to its owner callback with the current enabled flag. Execution detail, reply text and report availability are no longer printed here (MIK-R75 rules 1 to 3).
 
 ## Invariants And Boundaries
 
@@ -29,10 +29,12 @@ This account is bound to the candidate source, not a claim of a running serving 
 
 - Reason admission, threshold and differing-harness/model inheritance boundary. [2]
 
+
 - File-local implementation of the stated contract; caller-owned effects and governing workflow are separate evidence. [3]
 - File-local implementation of the stated contract; caller-owned effects and governing workflow are separate evidence. [4]
 
 The current source and test assertions below establish the documented ownership; test citations do not claim a rerun in this pass.
+
 
 - Current source owner or exact assertion described above. [5]
 - Current source owner or exact assertion described above. [6]

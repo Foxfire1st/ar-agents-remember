@@ -506,6 +506,8 @@ Anchor: `useReviewCatalogue` `DocChangeSetBar`
 - Topology maps the bound task through shared status presentation; an unbound enclosure is idle. [71]
 
 
+
+
 - The configured Step up button sends canonical document scope and a trimmed nonblank reason. The status shows the host’s observed mode when present and uses the requested choice’s provenance in hover. Without an observation it labels the mode unreported. [72]
 
 
@@ -602,6 +604,8 @@ Anchor: `useReviewCatalogue` `DocChangeSetBar`
 - Current watch owners for the review page account. [84]
 - Current composition owners for the review page account. [87]
 - Current details owners for the review page account. [89]
+
+
 - Matching saved inventory keeps eligible Start available while metadata is pending. With a settled response that has an empty agent list and unknown discovery, a configured selection can pass the catalog check unchecked. The mounted launcher shows no separate catalog-status line. [102]
 
 - The shared catalogue hook takes repository/task context and calls the existing subject catalogue client. [24]

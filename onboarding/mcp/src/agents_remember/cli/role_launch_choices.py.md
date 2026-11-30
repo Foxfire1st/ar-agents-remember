@@ -22,6 +22,7 @@ The former receipt-local observer is imported under its old private name, so exi
 - Observed values and mode/feature warnings retain source attribution. [2]
 
 
+
 - A created outcome invokes the imported receipt seam. [3]
 
 

@@ -4,12 +4,12 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "b3017688eb1bbdc4729ef8af8ea0d5c5e397212f",
+        "blob": "5a1d8913cdeb457dd876691460d94bd0a683dbf1",
         "content": "sha256:deec7c55a3c740540045f59d404a5587b6d96b8d1fcf752debfc43928d64541e",
         "locator": {
-          "end": 92,
+          "end": 98,
           "kind": "line_range",
-          "start": 92
+          "start": 98
         }
       },
       "id": "RLZ-36FEFX",
@@ -23,7 +23,25 @@
     },
     {
       "anchor": {
-        "blob": "b3017688eb1bbdc4729ef8af8ea0d5c5e397212f",
+        "blob": "5a1d8913cdeb457dd876691460d94bd0a683dbf1",
+        "content": "sha256:84ddc66dac91fe1cf837d34a74dd21f6ba6b4d7845a2c0496d70a98def31426b",
+        "locator": {
+          "kind": "symbol",
+          "name": "publish_launch_outcome"
+        }
+      },
+      "id": "RLZ-8GDW2N",
+      "invariant": "INV-EMEW6K",
+      "origin": {
+        "handoffEntry": "E-EMEW6K",
+        "leaf": "261130-FEA-L1"
+      },
+      "rationale": "A created running seat appends the warning to its outcome.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "5a1d8913cdeb457dd876691460d94bd0a683dbf1",
         "content": "sha256:fa28967c902869afdcf43800c14b9dfb2d13fcd734d398975c4ca890953289c1",
         "locator": {
           "kind": "symbol",
@@ -41,8 +59,8 @@
     },
     {
       "anchor": {
-        "blob": "b3017688eb1bbdc4729ef8af8ea0d5c5e397212f",
-        "content": "sha256:795193d696e1ee7c2831f44f48e509116b702b17c1217116f875fe6ec1b3afa7",
+        "blob": "5a1d8913cdeb457dd876691460d94bd0a683dbf1",
+        "content": "sha256:84ddc66dac91fe1cf837d34a74dd21f6ba6b4d7845a2c0496d70a98def31426b",
         "locator": {
           "kind": "symbol",
           "name": "publish_launch_outcome"
@@ -59,7 +77,7 @@
     },
     {
       "anchor": {
-        "blob": "b3017688eb1bbdc4729ef8af8ea0d5c5e397212f",
+        "blob": "5a1d8913cdeb457dd876691460d94bd0a683dbf1",
         "content": "sha256:810677752676f694684b07c7dc3df4836c4d62102c81aaf6a0411d11c1fe3669",
         "locator": {
           "kind": "symbol",
@@ -82,8 +100,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b3017688eb1bbdc4729ef8af8ea0d5c5e397212f",
-            "content": "sha256:1f8c5ccd29b4fa995225bc852bcf0468b907b2dabbf4cdf6ed54654f829ab0e5",
+            "blob": "5a1d8913cdeb457dd876691460d94bd0a683dbf1",
+            "content": "sha256:66bd074fd9db09a0fe25c037a51092a52c97fada3ef133d011009084082ca356",
             "locator": {
               "kind": "file"
             }
@@ -97,12 +115,10 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b3017688eb1bbdc4729ef8af8ea0d5c5e397212f",
-            "content": "sha256:810677752676f694684b07c7dc3df4836c4d62102c81aaf6a0411d11c1fe3669",
+            "blob": "5a1d8913cdeb457dd876691460d94bd0a683dbf1",
+            "content": "sha256:66bd074fd9db09a0fe25c037a51092a52c97fada3ef133d011009084082ca356",
             "locator": {
-              "end": 126,
-              "kind": "line_range",
-              "start": 89
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -114,14 +130,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "110905c498c836b76b43e94314dcb569d93e3749",
-            "content": "sha256:5138e5f113d4e09a9b6ceee2d12d71de2e2dae51bc4b548dc9bf57e504d8bf12",
+            "blob": "5a1d8913cdeb457dd876691460d94bd0a683dbf1",
+            "content": "sha256:66bd074fd9db09a0fe25c037a51092a52c97fada3ef133d011009084082ca356",
             "locator": {
-              "end": 249,
-              "kind": "line_range",
-              "start": 149
-            },
-            "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
+              "kind": "file"
+            }
           },
           "kind": "code"
         }

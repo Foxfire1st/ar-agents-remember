@@ -1,25 +1,24 @@
 {
   "confirmed": {
-    "codeTree": "d35efbe2f746a2455624c834e9fc56d8b8229750",
-    "commit": "22bbb3620d00ff4c820d7b89ea1709c4fa2030bb",
+    "codeTree": "a449006453aa3f03806efc553240200f6daa7482",
+    "commit": "757ddbffc0020237d662492f47e4986585e8667f",
     "role": "curator",
-    "statement": "Audited packaged runtime docs/tool-details.md parity copy at DEP-R05a@v1 candidate d35efbe2f746: matches canonical docs/tool-details.md byte-for-byte after renew-instructions.py; pre-existing Option C held-seat deferral re-deferred onto the new blob.",
-    "task": "261125-DEP-L5",
+    "statement": "Audited mcp/src/agents_remember/package_data/runtime/docs/tool-details.md at this leaf's candidate: the generated copy carries the same Bootstrap-start wording as docs/tool-details.md.",
+    "task": "261130-FEA-L1",
     "uncommitted": true
   },
   "deferrals": [
     {
       "condition": {
-        "file": "mcp/src/agents_remember/package_data/runtime/docs/tool-details.md",
-        "note": "Update Option C deferred-held-seat wording when this standing doc is next edited."
+        "file": "mcp/src/agents_remember/package_data/runtime/docs/tool-details.md"
       },
-      "createdAt": "2026-11-28T12:45:48.644689Z",
-      "createdByLeaf": "261125-DEP-L5",
-      "fileBlob": "8e5bcccd11db4589ffcdabaa3c9bc264604ad662",
-      "id": "DFR-DX51NC",
+      "createdAt": "2026-11-30T21:26:23.508937Z",
+      "createdByLeaf": "261130-FEA-L1",
+      "fileBlob": "cbc263b0439afd80137561729486b72af55fb240",
+      "id": "DFR-4PMGB3",
       "owner": "261112-BUG",
       "passage": "package_data/runtime/docs/tool-details.md role_start_set ('each exists on the host') and retire_child (omits host-free retirement of uncreated deferred held seats)",
-      "reason": "DEP-R05a@v1 refreshed the packaged parity copy via renew-instructions.py for Wave 1a without editing the unrelated BUG-R58@v2 Option C role_start_set/retire_child passage; re-deferred onto the updated blob without lifting."
+      "reason": "This leaf changed the watched document only outside the deferred passage; re-defer it onto this leaf's candidate blob."
     }
   ],
   "document": "mcp/src/agents_remember/package_data/runtime/docs/tool-details.md",
@@ -32,7 +31,7 @@
     "leaf": "260928-MIK-L188",
     "task": "260928-MIK"
   },
-  "revision": 27,
+  "revision": 28,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -70,7 +69,7 @@
       "revision": 2
     },
     {
-      "blob": "8e5bcccd11db4589ffcdabaa3c9bc264604ad662",
+      "blob": "cbc263b0439afd80137561729486b72af55fb240",
       "kind": "file",
       "path": "docs/tool-details.md"
     },
@@ -191,8 +190,8 @@
     },
     {
       "anchor": {
-        "blob": "3f98b8e6d698ba4d1ac8e4ba3a6850e6959016dc",
-        "content": "sha256:5e934e7c35e4b849bc5713c201ec85cee9227fc4aff9ce16b0331e69779ca539",
+        "blob": "4a489f5f5900c3f9d07dbf14ea57ceeffc661b03",
+        "content": "sha256:3355bfab08070c52ee3c793e9bb853f7d24f700aba2b6a856e60b98bc583869a",
         "locator": {
           "kind": "symbol",
           "name": "KnowledgeIndexCache"
@@ -254,14 +253,17 @@
     }
   ],
   "writer": {
-    "at": "2026-11-28T13:45:45+01:00",
+    "at": "2026-11-30T22:26:17+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261125-DEP-L5",
-    "model": "gemini-4-neon-high",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261130-FEA-L1",
+    "model": "opencode-go:deepseek-v4.1-flash",
     "role": "curator",
-    "seat": "1345d655-dba6-5cae-8bd2-12bc88257e85",
-    "task": "261125-DEP"
+    "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+    "task": "261130-FEA",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
   }
 }

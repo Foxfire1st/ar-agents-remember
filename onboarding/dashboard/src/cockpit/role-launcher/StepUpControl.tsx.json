@@ -63,12 +63,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "532cb568b8b42c4f4519a1d95ae9949991b4d47a",
-            "content": "sha256:452820d8b50657fd90338f21b26ef367d859ea139d8d00563c9f45b02296ff99",
+            "blob": "eb679f7ebe908f402c7206a7e41321494d12c943",
+            "content": "sha256:ed94630d9d4087a9412cc7bd09ce6aae987a0e554027eae1bc8cb6eb54db7e71",
             "locator": {
               "kind": "file"
-            },
-            "path": "dashboard/src/cockpit/roleLaunchModel.ts"
+            }
           },
           "kind": "code"
         }
@@ -98,38 +97,10 @@
         {
           "anchor": {
             "blob": "eb679f7ebe908f402c7206a7e41321494d12c943",
-            "content": "sha256:310e206f9793276211d7de0cf81cbaaf8604324351aaed6f83d133c88af1b55c",
+            "content": "sha256:ed94630d9d4087a9412cc7bd09ce6aae987a0e554027eae1bc8cb6eb54db7e71",
             "locator": {
-              "end": 38,
-              "kind": "line_range",
-              "start": 5
+              "kind": "file"
             }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "532cb568b8b42c4f4519a1d95ae9949991b4d47a",
-            "content": "sha256:e94ce744138d811be42f0b09155b403c8b40d85032929844d944b28d2867fae2",
-            "locator": {
-              "end": 133,
-              "kind": "line_range",
-              "start": 120
-            },
-            "path": "dashboard/src/cockpit/roleLaunchModel.ts"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "aa67492c22dfb0af1fca1cc4c454ffcac086b375",
-            "content": "sha256:d6c2707ff3aa64881b04913c64c8567224457b1e3b5caa630dcb2c8e1512e554",
-            "locator": {
-              "end": 28,
-              "kind": "line_range",
-              "start": 8
-            },
-            "path": "mcp/src/agents_remember/cli/role_launch_choices.py"
           },
           "kind": "code"
         }
