@@ -22,14 +22,17 @@ block uses v8 with `src/**/*.{ts,tsx}` include and test/dev/types exclusions and
 text/JSON/HTML reporters without thresholds. Both aggregate and changed-line coverage are
 diagnostic; metric percentages cannot block delivery.
 `include` collects `src/**/*.{test,spec}.{ts,tsx}` plus
-`scripts/**/*.test.mjs` (round-8 addition so the diff-coverage contract suite runs
-in CI and hooks).
+`scripts/**/*.test.mjs`, so the diff-coverage contract suite runs
+in CI and hooks.
 
 ### Conventions
 
 The `react-resizable-panels` alias points Vitest at v4's single ESM build
 (`node_modules/react-resizable-panels/dist/react-resizable-panels.js`), the same file the
 browser build imports.
+
+`clearMocks: false` keeps Vitest 4's mock-history semantics: Vitest 5 otherwise clears every
+mock's recorded calls before each test, which would change the whole suite at once.
 
 ### Invariants And Boundaries
 
@@ -67,6 +70,8 @@ The exact source declarations below establish the current behavior; this invento
 - Worker cap, setup, coverage scope and diagnostic reporters [3]
 
 - Source/script unit tests, excluding Playwright collection [4]
+
+- The suite keeps Vitest 4's mock-history semantics by declaring `clearMocks: false`. [6]
 
 ### Cross-Repo References
 

@@ -1,0 +1,49 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test"
+    ],
+    "justification": "test_the_profile_rail_lock_digests_track_both_runtime_lockfiles asserts that all 28 declared rail lock digests equal the content digest over dashboard/package-lock.json and mcp/uv.lock, so a stale or hand-edited rail digest fails a test."
+  },
+  "applicability": "Every rail of mcp/certification-profile-v1.json and the profile's outer profileDigest.",
+  "conditions": [
+    "Each rail's runtimeInputs.lockDigest is the content digest over dashboard/package-lock.json and mcp/uv.lock together.",
+    "profileDigest is the canonical digest over the profile's content without that field."
+  ],
+  "exclusions": [
+    "toolchainDigest, which stays an opaque declared identity that changes when the toolchain changes.",
+    "The lockfiles themselves, which the digest measures rather than governs."
+  ],
+  "id": "INV-JFXH4G",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "261125-DEP-L17 worker report §5 and Events E9–E10: focused pytest first failed test_the_profile_rail_lock_digests_track_both_runtime_lockfiles; refreshed with repository_profile_digest (lockDigest e0a0ec1a… → 73dfd292…, profileDigest 1c55f97b… → d1dd3f11…), rerun 39 passed.",
+        "261125-DEP-L17 worker report §5, Post-Sync and Events E9–E10: the pre-sync guard failure (test_the_profile_rail_lock_digests_track_both_runtime_lockfiles) was repaired, and after L15 landed the profile was regenerated from L15's file: all 28 lockDigest a51fd469... -> 25308d848a0d15c49ce6a6ae5730d01a31f99513dc4c42289d927d1b50f972ca and profileDigest 611388a1... -> 74b84a62574c75ff67f2df9045213f8876e139387b48b062486c2658aa0c8ba4; 29-line diff vs HEAD; focused pytest 29 passed on the synced tree."
+      ],
+      "path": "handoff.json"
+    },
+    "handoffEntry": "261125-DEP-L17 §profile two-lock digest",
+    "leaf": "261125-DEP-L17",
+    "task": "261125-DEP"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The certification profile carries one content digest over both runtime lockfiles at every rail (and in profileDigest), so any dashboard lock change must regenerate all 28 lockDigest values and the profile digest with the product's own models.",
+  "supersedes": [],
+  "title": "Certification rail lock digests cover both runtime locks",
+  "writer": {
+    "at": "2026-11-30T16:15:37+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L17",
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "role": "curator",
+    "seat": "50224e6d-41eb-4ad6-9147-fc25751f44de",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "7b1411e3554d88cf01309479fe008b0974070d9b",
-    "commit": "1b445c410be12ae3bb83d2d1d39e693b4c88102e",
+    "codeTree": "8b277fb2d8b54e2563405ee93b0b76f349e7303c",
+    "commit": "20c9704e5ed4b6f4e3815ad1636630199c1fa9b7",
     "role": "curator",
-    "statement": "Re-confirmed CONTRIBUTING.md at the L18 re-synced pair (code 7b1411e3 on base 1b445c41): its worktree, closeout and checking instructions stand, its certification section still names the Dagger engine and the host-declaration example, and the regenerated profile digests change no wording the page carries; every recorded link resolves at this candidate.",
-    "task": "261125-DEP-L18",
+    "statement": "Re-confirmed CONTRIBUTING.md at the merged tip (code tree 8b277fb2 on 20c9704e): its dashboard command table still names `npm --prefix dashboard test` for the Vitest unit and component tests, with the `oxlint` lint, TypeScript `tsc -b` typecheck, codegen and e2e rows unchanged after jsdom moved to 31 and the runner stayed at 5.1.2, and every recorded link resolves at the final tree.",
+    "task": "261125_dependencies-brought-current/17_vitest-5.json",
     "uncommitted": true
   },
   "document": "CONTRIBUTING.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 46,
+  "revision": 47,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -76,7 +76,7 @@
       "path": ".dagger/src/agents_remember_quality/main.py"
     },
     {
-      "blob": "b47b1b1d1e594f4e4a965079cf3c7d56229b80a6",
+      "blob": "1f9eab0bd48206a4615b4d2ee5267b32b2a487a9",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -116,7 +116,7 @@
       "path": "scripts/test-under-load.sh"
     },
     {
-      "blob": "cd8ea7c586c2171c5001232acbb298c2ad792ecc",
+      "blob": "bf589d8858f08c89a19fd6268a971dbc5e69cfcf",
       "kind": "file",
       "path": "dashboard/package.json"
     },
@@ -212,14 +212,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-30T17:28:00+01:00",
+    "at": "2026-11-30T19:59:45+01:00",
     "by": "agent",
     "effort": "unknown",
     "harness": "hermes",
-    "leaf": "261125-DEP-L18",
+    "leaf": "261125-DEP-L17",
     "model": "opencode-go:deepseek-v4.1-flash",
     "role": "curator",
-    "seat": "685f60ff-2cb3-4185-a7a5-d8fcf777122a",
+    "seat": "50224e6d-41eb-4ad6-9147-fc25751f44de",
     "task": "261125-DEP",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"

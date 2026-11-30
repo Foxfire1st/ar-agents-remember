@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "cd8ea7c586c2171c5001232acbb298c2ad792ecc",
+        "blob": "bf589d8858f08c89a19fd6268a971dbc5e69cfcf",
         "content": "sha256:ed9d4ac2f4dc69d90c3f0ca23ca818cd902b84d180adc5ed9038f2a157179b4c",
         "locator": {
           "end": 10,
@@ -22,7 +22,7 @@
     },
     {
       "anchor": {
-        "blob": "cd8ea7c586c2171c5001232acbb298c2ad792ecc",
+        "blob": "bf589d8858f08c89a19fd6268a971dbc5e69cfcf",
         "content": "sha256:2ca6f773ed38c61cc901628e59836f89a588c17b98c99498b0740e228c943124",
         "locator": {
           "end": 14,
@@ -41,8 +41,8 @@
     },
     {
       "anchor": {
-        "blob": "cd8ea7c586c2171c5001232acbb298c2ad792ecc",
-        "content": "sha256:5796ff0bc2aa97fb2d53fd5249cad8096c6826c5a9a9822643e36527e1233f7b",
+        "blob": "bf589d8858f08c89a19fd6268a971dbc5e69cfcf",
+        "content": "sha256:37536dcdf9719ff07f0b9c4aed5326e42afdd143e51a03d2afd417309836b70c",
         "locator": {
           "kind": "file"
         }
@@ -58,8 +58,8 @@
     },
     {
       "anchor": {
-        "blob": "cd8ea7c586c2171c5001232acbb298c2ad792ecc",
-        "content": "sha256:895e7796d0a99ceedc40dd4f76bad51ad2e32173ef85e3f13be249813a111845",
+        "blob": "bf589d8858f08c89a19fd6268a971dbc5e69cfcf",
+        "content": "sha256:2cb1998a56e97b758dc3e75ca3d1b7bdf709889c38628df45742a75444ba586c",
         "locator": {
           "end": 64,
           "kind": "line_range",
@@ -82,7 +82,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cd8ea7c586c2171c5001232acbb298c2ad792ecc",
+            "blob": "bf589d8858f08c89a19fd6268a971dbc5e69cfcf",
             "content": "sha256:82650815407469c0cbeee5919694ec239fb2a7f649a08198ac8a1e55d2e804d1",
             "locator": {
               "end": 48,
@@ -99,8 +99,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cd8ea7c586c2171c5001232acbb298c2ad792ecc",
-            "content": "sha256:5796ff0bc2aa97fb2d53fd5249cad8096c6826c5a9a9822643e36527e1233f7b",
+            "blob": "bf589d8858f08c89a19fd6268a971dbc5e69cfcf",
+            "content": "sha256:37536dcdf9719ff07f0b9c4aed5326e42afdd143e51a03d2afd417309836b70c",
             "locator": {
               "kind": "file"
             }
@@ -114,7 +114,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cd8ea7c586c2171c5001232acbb298c2ad792ecc",
+            "blob": "bf589d8858f08c89a19fd6268a971dbc5e69cfcf",
             "content": "sha256:2ca6f773ed38c61cc901628e59836f89a588c17b98c99498b0740e228c943124",
             "locator": {
               "end": 14,
@@ -126,7 +126,7 @@
         },
         {
           "anchor": {
-            "blob": "cd8ea7c586c2171c5001232acbb298c2ad792ecc",
+            "blob": "bf589d8858f08c89a19fd6268a971dbc5e69cfcf",
             "content": "sha256:6a51468dfad8cc5ac5135fae9008e967508d3959f3f8f0ee796c6a209169b8c5",
             "locator": {
               "end": 61,
@@ -156,7 +156,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cd8ea7c586c2171c5001232acbb298c2ad792ecc",
+            "blob": "bf589d8858f08c89a19fd6268a971dbc5e69cfcf",
             "content": "sha256:6d329b47dcd36174ecd64f019c8e4924e150fb0b655a6a9494ece755b9c01db9",
             "locator": {
               "end": 47,
@@ -173,12 +173,29 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cd8ea7c586c2171c5001232acbb298c2ad792ecc",
+            "blob": "bf589d8858f08c89a19fd6268a971dbc5e69cfcf",
             "content": "sha256:ed9d4ac2f4dc69d90c3f0ca23ca818cd902b84d180adc5ed9038f2a157179b4c",
             "locator": {
               "end": 10,
               "kind": "line_range",
               "start": 8
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "6": {
+      "note": "The manifest declares the test runner on the `^5.1.2` line beside the coverage provider.\n\nAnchor: `\"vitest\"`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "bf589d8858f08c89a19fd6268a971dbc5e69cfcf",
+            "content": "sha256:c6941e524ea5b6ee48292130e8651b1b22310e55a99e8fca29c9bc3f04c1ae37",
+            "locator": {
+              "end": 63,
+              "kind": "line_range",
+              "start": 54
             }
           },
           "kind": "code"

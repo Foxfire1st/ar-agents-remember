@@ -248,9 +248,11 @@
         {
           "anchor": {
             "blob": "9e9ca68b1cc6b6036b04c4de53a36e959468f917",
-            "content": "sha256:ec178010dd8acf97aefeda07c3ddf9ecf9355229fd0725ce3305afd05f6af42c",
+            "content": "sha256:45a87e7b8eedb91ebf6e57f18adf1948b040bae19dc8b598054cf3f7d2c639f5",
             "locator": {
-              "kind": "file"
+              "end": 40,
+              "kind": "line_range",
+              "start": 1
             },
             "path": "dashboard/src/test/setup.ts"
           },
@@ -258,7 +260,7 @@
         },
         {
           "anchor": {
-            "blob": "cd8ea7c586c2171c5001232acbb298c2ad792ecc",
+            "blob": "bf589d8858f08c89a19fd6268a971dbc5e69cfcf",
             "content": "sha256:2ca6f773ed38c61cc901628e59836f89a588c17b98c99498b0740e228c943124",
             "locator": {
               "end": 14,
@@ -271,7 +273,7 @@
         },
         {
           "anchor": {
-            "blob": "cd8ea7c586c2171c5001232acbb298c2ad792ecc",
+            "blob": "bf589d8858f08c89a19fd6268a971dbc5e69cfcf",
             "content": "sha256:6a51468dfad8cc5ac5135fae9008e967508d3959f3f8f0ee796c6a209169b8c5",
             "locator": {
               "end": 61,
@@ -1032,10 +1034,10 @@
       "targets": [
         {
           "anchor": {
-            "blob": "dcecc21533705201fe205b8257be883a82699824",
-            "content": "sha256:94bd62113a653331247f545cdff0961f18765b354052ac8292df3c2cabfb0ffd",
+            "blob": "3a0f7e17199c4c1c09f40f420d48f59eb22fcbe2",
+            "content": "sha256:18d3971c47efa3f35e3b376d52f488e933714be78ed85155bbc21f613279fe0e",
             "locator": {
-              "end": 30,
+              "end": 29,
               "kind": "line_range",
               "start": 25
             },

@@ -38,6 +38,23 @@
     {
       "anchor": {
         "blob": "a54aa8a2f30a22785420514e7cfd82be4f81b833",
+        "content": "sha256:f62d4b4702c5633936ccab31c4c952802e72d41a94673e973ddd190122660022",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_profile_rail_lock_digests_track_both_runtime_lockfiles"
+        }
+      },
+      "facet": "Holds all 28 declared rail lock digests to the content digest over both runtime lockfiles, so a lock move that skips the profile fails.",
+      "id": "PRF-DBTQBM",
+      "invariant": "INV-JFXH4G",
+      "origin": {
+        "handoffEntry": "261125-DEP-L17 §profile two-lock digest",
+        "leaf": "261125-DEP-L17"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "a54aa8a2f30a22785420514e7cfd82be4f81b833",
         "content": "sha256:dc20a0539f5f0340657f546748616eaf1d62c23e262cbd1c72ee055968f4c786",
         "locator": {
           "kind": "symbol",
