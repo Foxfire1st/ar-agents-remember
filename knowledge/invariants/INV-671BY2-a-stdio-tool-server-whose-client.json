@@ -1,0 +1,51 @@
+{
+  "admission": {
+    "criteria": [
+      "prevents_costly_mistake"
+    ],
+    "justification": "A test or operator that kills the client and starts the next run would otherwise assume the old server is gone, while it still holds the knowledge index and serves no client."
+  },
+  "applicability": "The stdio tool server process when its client closes or dies during a synchronous tool call.",
+  "conditions": [
+    "The server's synchronous tool work runs in an executor thread.",
+    "The SDK's stdio run loop returns only after the handler of the in-flight call completes.",
+    "After the client was SIGKILLed 37 seconds into a 117-second memory_quality_check, the server lived 80 seconds more and then exited by itself."
+  ],
+  "exclusions": [
+    "The server does exit; this is a delay, not a failure to exit.",
+    "No claim is made about a call that never returns; the call bound belongs to the test, not the server.",
+    "Repairing this behavior is outside BUG-R74."
+  ],
+  "id": "INV-671BY2",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "Client pytest SIGKILLed 37 s into a 117 s memory_quality_check: the server lived 80 s more and then exited; under an outside timeout that sent SIGTERM, a server lived 37 s until its quality call ended; report section 'Root cause'."
+      ],
+      "path": "curator-handoff.json"
+    },
+    "handoffEntry": "BUG-L74 finding: server outlives a vanished client",
+    "leaf": "261112-BUG-L74",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "A stdio tool server whose client closed stdin exits only after the tool call in progress returns, so a server whose client was killed mid-call keeps working for the rest of that call.",
+  "status": "retired",
+  "supersedes": [],
+  "title": "A stdio server finishes the in-flight call after its client closes stdin",
+  "writer": {
+    "at": "2026-11-30T19:49:16+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261112-BUG-L74",
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "role": "curator",
+    "seat": "c3a09791-3f0b-404c-bb63-aefd10f66534",
+    "task": "261112-BUG",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}
