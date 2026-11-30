@@ -20,5 +20,4 @@ The test calls the fixture builder, stdio driver and receipt reader. Its executa
 
 - The test matches each of the three distinct applied weakness records to its cycle, revision, writer stamp and content digest in the owning leaf history. [1]
 - The executable case checks workload completion, absent preview records, effective brief exclusion from Git and the existing memory bounds. [2]
-
-- Release certification selects the stress case. The warm-index child and measured server start without child coverage. \[3] [3]
+- Release certification selects the stress case. The warm-index child and measured server start without child coverage. [3]

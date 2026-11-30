@@ -34,6 +34,40 @@
         "handoffEntry": "BUG-R64-Option3B-tree-bound",
         "leaf": "261112-BUG-L64"
       }
+    },
+    {
+      "anchor": {
+        "blob": "1e2e355c1da61d56ca7b0745abbe5f339123f7f9",
+        "content": "sha256:567ac684a891089c67be2c8da2cfa0a45668420c4f483c3b608eaf66da1a50f9",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_native_stdio_memory_stays_bounded"
+        }
+      },
+      "facet": "The executable case runs the server through the client transport and fails after killing its process group if the server outlives the session.",
+      "id": "PRF-CE8N2C",
+      "invariant": "INV-B2S3J6",
+      "origin": {
+        "handoffEntry": "BUG-R74@v1 §4 server ended",
+        "leaf": "261112-BUG-L74"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "1e2e355c1da61d56ca7b0745abbe5f339123f7f9",
+        "content": "sha256:567ac684a891089c67be2c8da2cfa0a45668420c4f483c3b608eaf66da1a50f9",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_native_stdio_memory_stays_bounded"
+        }
+      },
+      "facet": "The executable case drives the whole fixed selection through the bounded session driver and completes it within the session bound.",
+      "id": "PRF-SP3GKV",
+      "invariant": "INV-ES76S7",
+      "origin": {
+        "handoffEntry": "BUG-R74@v1 §4 bound",
+        "leaf": "261112-BUG-L74"
+      }
     }
   ],
   "realizes": [
@@ -90,8 +124,45 @@
       ]
     },
     "3": {
-      "note": "Release certification selects the stress case. The warm-index child and measured server start without child coverage. [3]",
+      "note": "Release certification selects the stress case. The warm-index child and measured server start without child coverage.\n\nAnchor: `stress-durability`; \"without child coverage\"",
       "targets": [
+        {
+          "anchor": {
+            "blob": "4514d4be85737abb891bbfba1b98ec64179af51a",
+            "content": "sha256:00c09678cc3699310f26b0aaee8371d1740b4854afd28ff5537c968cf894b8a2",
+            "locator": {
+              "kind": "symbol",
+              "name": "_child_parameters"
+            },
+            "path": "mcp/tests/mcp_memory_bounded_stdio_support.py"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "5ddc0d85ac592ec22aaccb4fad5ea3886266b04f",
+            "content": "sha256:dd8bf626f1696fd400e31a3849e4a80a760853ab2a7ed6fe32251e6c5e14f45d",
+            "locator": {
+              "kind": "symbol",
+              "name": "_warm_index"
+            },
+            "path": "mcp/tests/mcp_memory_bounded_fixture.py"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "74a0d5cada2818b5d0464dbd8856979e2809aeff",
+            "content": "sha256:cd1aadd0727e9055f7406e87eef73a6c7dd5a3457bbfc784c93a7ed4fc7eccc7",
+            "locator": {
+              "end": 889,
+              "kind": "line_range",
+              "start": 887
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "kind": "test"
+        },
         {
           "anchor": {
             "blob": "3c6e0239bfeaad43239f0725759b605a205ed12e",
@@ -104,45 +175,6 @@
             "path": "docs/design/python-pytest-bootstrap.md"
           },
           "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "74a0d5cada2818b5d0464dbd8856979e2809aeff",
-            "content": "sha256:bcc4ade20e19642e956536d6662d0c20a8343feed9984bdf943fe982348cd7d1",
-            "locator": {
-              "end": 890,
-              "kind": "line_range",
-              "start": 887
-            },
-            "path": "mcp/tests/test-evidence-lanes.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "5ddc0d85ac592ec22aaccb4fad5ea3886266b04f",
-            "content": "sha256:dd8bf626f1696fd400e31a3849e4a80a760853ab2a7ed6fe32251e6c5e14f45d",
-            "locator": {
-              "end": 281,
-              "kind": "line_range",
-              "start": 247
-            },
-            "path": "mcp/tests/mcp_memory_bounded_fixture.py"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "8524e64d8b95da92d6b131af521a82b0dc8bac7d",
-            "content": "sha256:b339770887b57e6cd195a3caaead1d9462ce3c14570df67813856e00cfd640c0",
-            "locator": {
-              "end": 199,
-              "kind": "line_range",
-              "start": 180
-            },
-            "path": "mcp/tests/mcp_memory_bounded_stdio_support.py"
-          },
-          "kind": "test"
         }
       ]
     }

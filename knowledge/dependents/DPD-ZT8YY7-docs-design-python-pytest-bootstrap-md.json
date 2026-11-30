@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "a984937cc69ffe98b99e16153368d00cb55da34a",
-    "commit": "240837bff2cb0e7e55a2ff144963dfa7d316eba1",
+    "codeTree": "50e331467268d36949b18743b8b9fc8d8bd46b7b",
+    "commit": "757ddbffc0020237d662492f47e4986585e8667f",
     "role": "curator",
-    "statement": "Re-read docs/design/python-pytest-bootstrap.md's budget and command sections at LRL-R07: the declared pair is still 10,000 unit and 2,000 integration cases counted with parameters, an over-budget selection still ends before any test runs, four workers and the not-integration default selection still hold, and the integration markers still follow the lane manifest.",
-    "task": "261128-LRL-L7",
+    "statement": "Re-read the design note at BUG-L74: its budget, selection, worker and lane-marker sections still hold against pyproject.toml and the testing support, and its sentence that the measured stdio child and server run without coverage remains true after the test gained a session bound and a parent-death signal.",
+    "task": "261112-BUG-L74",
     "uncommitted": true
   },
   "document": "docs/design/python-pytest-bootstrap.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 52,
+  "revision": 53,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -79,8 +79,8 @@
     },
     {
       "anchor": {
-        "blob": "8524e64d8b95da92d6b131af521a82b0dc8bac7d",
-        "content": "sha256:b339770887b57e6cd195a3caaead1d9462ce3c14570df67813856e00cfd640c0",
+        "blob": "4514d4be85737abb891bbfba1b98ec64179af51a",
+        "content": "sha256:00c09678cc3699310f26b0aaee8371d1740b4854afd28ff5537c968cf894b8a2",
         "locator": {
           "kind": "symbol",
           "name": "_child_parameters"
@@ -91,8 +91,8 @@
     },
     {
       "anchor": {
-        "blob": "8524e64d8b95da92d6b131af521a82b0dc8bac7d",
-        "content": "sha256:0db0090abe8ad1939fb3ec6d81139f02acdf6ae51cd0ab5e1810a44c02d36aed",
+        "blob": "4514d4be85737abb891bbfba1b98ec64179af51a",
+        "content": "sha256:7018665b9f5ae21f0ce26f95f6dd425219c67a6fedcabd8e187dbb77330cf8e8",
         "locator": {
           "kind": "symbol",
           "name": "run_selection"
@@ -129,17 +129,21 @@
     }
   ],
   "writer": {
-    "at": "2026-11-30T06:41:43+01:00",
+    "at": "2026-11-30T19:08:54+01:00",
     "by": "agent",
     "effort": "unknown",
-    "harness": "hermes",
-    "leaf": "261128-LRL-L7",
-    "model": "deepseek:deepseek-flash",
-    "role": "curator",
-    "seat": "29cba5fa-0b5a-55b7-bbb5-a9394b841b61",
-    "task": "261128-LRL",
+    "harness": "unknown",
+    "leaf": "261112-BUG-L74",
+    "model": "unknown",
+    "role": "unknown",
+    "seat": "unknown",
+    "task": "261112-BUG",
     "unknown": {
-      "effort": "the launch receipt does not hold the effort"
+      "effort": "no launch receipt of the caller was found",
+      "harness": "no launch receipt of the caller was found",
+      "model": "no launch receipt of the caller was found",
+      "role": "this tool server was not launched for an agent",
+      "seat": "this tool server was not launched for an agent"
     }
   }
 }
