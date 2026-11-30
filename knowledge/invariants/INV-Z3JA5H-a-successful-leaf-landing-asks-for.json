@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations"
+    ],
+    "justification": "The request is one path across the integration tool that makes it and the worker module that records and runs it; no single location states the whole rule."
+  },
+  "applicability": "A successful, non-dry-run leaf landing whose contract carries external memory.",
+  "conditions": [
+    "The landing's own receipt and movement blocks report ok.",
+    "The process can resolve the parent line's memory tip or the landed memory commit."
+  ],
+  "exclusions": [
+    "A master's own landing, a source-mode contract and a contract without a landed memory commit, which name no next base."
+  ],
+  "id": "INV-Z3JA5H",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_review_prewarm.py::test_a_landing_request_records_the_worker_and_returns_at_once (the request is recorded and observed before the injected run starts); ::test_the_landing_helper_asks_the_process_worker_and_never_raises (a raising run is one failed answer, the helper still answers)."
+      ],
+      "path": "261128-LRL-L5-curator"
+    },
+    "handoffEntry": "LRL-R05/landing-request",
+    "leaf": "261128-LRL-L5",
+    "task": "261128-LRL"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "A successful leaf landing asks for exactly one prewarm of the master's new memory tip and returns before any build starts, so the landing's own result and duration never depend on the prewarm.",
+  "supersedes": [],
+  "title": "A landing asks for one out-of-band prewarm of the next base index",
+  "writer": {
+    "at": "2026-11-29T18:35:29+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261128-LRL-L5",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "912e9c99-e045-5062-9cca-43c4e837cf08",
+    "task": "261128-LRL",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

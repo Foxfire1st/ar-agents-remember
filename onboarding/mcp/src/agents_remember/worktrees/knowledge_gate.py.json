@@ -112,6 +112,24 @@
     {
       "anchor": {
         "blob": "bbb1a4961a2a8061215547e5911b36278115ab75",
+        "content": "sha256:2b6e0d91659164d31c1cbafd2d4c1ea899312a03d7a70c6a7bd572bacb7ac151",
+        "locator": {
+          "kind": "symbol",
+          "name": "parent_memory_tip"
+        }
+      },
+      "id": "RLZ-FW3W2Z",
+      "invariant": "INV-HRCME4",
+      "origin": {
+        "handoffEntry": "LRL-R05/next-base",
+        "leaf": "261128-LRL-L5"
+      },
+      "rationale": "The gate's own definition of a leaf's base is the memory source branch's commit, so the prewarm reads the same place the next leaf's activation would.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "bbb1a4961a2a8061215547e5911b36278115ab75",
         "content": "sha256:7e62f02406a1bca57e4306035af6d5886206e02c2f674f2f64628597fec7b90e",
         "locator": {
           "kind": "symbol",

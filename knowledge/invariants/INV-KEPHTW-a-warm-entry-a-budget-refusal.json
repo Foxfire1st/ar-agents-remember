@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test"
+    ],
+    "justification": "The four skip and failure tests each drive one named outcome and show the next open still building."
+  },
+  "applicability": "Every prewarm attempt that does not publish an entry.",
+  "conditions": [
+    "A warm entry, a budget refusal, a terminal master and a process without a build identity are skips with their reasons.",
+    "A failed prewarm states its reason and leaves the next open building."
+  ],
+  "exclusions": [
+    "A successful build, whose outcome the report line states."
+  ],
+  "id": "INV-KEPHTW",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_review_prewarm.py::test_a_warm_entry_is_skipped_as_present_without_a_second_build (skipped/present, same bytes, one build); ::test_a_terminal_master_reports_no_next_leaf_and_builds_nothing; ::test_a_failed_prewarm_leaves_the_next_open_building (failed/base-unreadable, then the open builds); ::test_a_process_without_a_servable_build_skips_before_any_build."
+      ],
+      "path": "261128-LRL-L5-curator"
+    },
+    "handoffEntry": "LRL-R05/skips-and-failures",
+    "leaf": "261128-LRL-L5",
+    "task": "261128-LRL"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "A warm entry, a budget refusal, a master with no next leaf and a process with no build identity are reported skips with their reasons, and a failed prewarm reports its own reason and leaves the next open building exactly as before.",
+  "supersedes": [],
+  "title": "A prewarm reports every skip and failure and leaves the next open building",
+  "writer": {
+    "at": "2026-11-29T18:35:29+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261128-LRL-L5",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "912e9c99-e045-5062-9cca-43c4e837cf08",
+    "task": "261128-LRL",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

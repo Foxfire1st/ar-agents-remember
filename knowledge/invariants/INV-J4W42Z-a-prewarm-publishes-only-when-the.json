@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test"
+    ],
+    "justification": "test_a_build_that_does_not_fit_the_budget_is_refused_and_leaves_no_entry shows the free-room boundary and that a refused attempt leaves nothing behind."
+  },
+  "applicability": "Publishing a speculative base-index entry.",
+  "conditions": [
+    "The built file's bytes fit the cache budget's remaining room.",
+    "The admission decision is made under the directory guard before the rename."
+  ],
+  "exclusions": [
+    "Ordinary read builds, which keep the eviction-based budget rules."
+  ],
+  "id": "INV-J4W42Z",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_review_prewarm.py::test_a_build_that_does_not_fit_the_budget_is_refused_and_leaves_no_entry (a 1 KiB budget answers skipped/budget, no .sqlite and no temporary remains, and the following open still builds)."
+      ],
+      "path": "261128-LRL-L5-curator"
+    },
+    "handoffEntry": "LRL-R05/admission",
+    "leaf": "261128-LRL-L5",
+    "task": "261128-LRL"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "A prewarm publishes only when the built entry fits the budget's free room, so a speculative entry never evicts another entry, never takes an active master below its guarantee and never leaves the cache over its total.",
+  "supersedes": [],
+  "title": "A prewarm is admitted only within the budget's free room",
+  "writer": {
+    "at": "2026-11-29T18:35:29+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261128-LRL-L5",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "912e9c99-e045-5062-9cca-43c4e837cf08",
+    "task": "261128-LRL",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

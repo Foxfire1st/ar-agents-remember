@@ -1,0 +1,386 @@
+{
+  "path": "mcp/src/agents_remember/application/review_prewarm.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "66cccc10319dd7e6069eb64e12e0e4c16d848c39",
+        "content": "sha256:05cc26ed76b382840e54e338211c9b85199888eba6bea48dd200bacd30f44f20",
+        "locator": {
+          "kind": "symbol",
+          "name": "landed_base_request"
+        }
+      },
+      "id": "RLZ-66KCGJ",
+      "invariant": "INV-HRCME4",
+      "origin": {
+        "handoffEntry": "LRL-R05/next-base",
+        "leaf": "261128-LRL-L5"
+      },
+      "rationale": "The request builder resolves the tip through parent_memory_tip and falls back to the contract's landed commit inside a suppressed read error, which states in one place that the tip is the next leaf's base.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "66cccc10319dd7e6069eb64e12e0e4c16d848c39",
+        "content": "sha256:f1dedf6502f620b114c9014bb5f9099dd9f1b7191d91e5f444703e5a895d9d28",
+        "locator": {
+          "kind": "symbol",
+          "name": "_log_answer"
+        }
+      },
+      "id": "RLZ-EXTYRA",
+      "invariant": "INV-17MDGK",
+      "origin": {
+        "handoffEntry": "LRL-R05/report-line",
+        "leaf": "261128-LRL-L5"
+      },
+      "rationale": "The one logger call carries the whole outcome as structured fields under the fixed message 'review base prewarm', so a reader finds one line per attempt and no second line elsewhere.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "66cccc10319dd7e6069eb64e12e0e4c16d848c39",
+        "content": "sha256:81790930870748868e0b2c7946d65b8e2205d648d95656c36d4c8419dbb821b6",
+        "locator": {
+          "kind": "symbol",
+          "name": "_identity_mismatch"
+        }
+      },
+      "id": "RLZ-J4J7KV",
+      "invariant": "INV-QP9MEZ",
+      "origin": {
+        "handoffEntry": "LRL-R05/child-identity",
+        "leaf": "261128-LRL-L5"
+      },
+      "rationale": "The child compares its imported package root, interpreter and source digest with the landing's boot identity before it builds, which is the guard that keeps an index from being published for another build.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "66cccc10319dd7e6069eb64e12e0e4c16d848c39",
+        "content": "sha256:cf262ec35734b51b598d00a42d3b67070858f6afbd3888e2b80a425e216806d3",
+        "locator": {
+          "kind": "symbol",
+          "name": "_process_answer"
+        }
+      },
+      "id": "RLZ-NH33PF",
+      "invariant": "INV-QP9MEZ",
+      "origin": {
+        "handoffEntry": "LRL-R05/child-identity",
+        "leaf": "261128-LRL-L5"
+      },
+      "rationale": "The no-answer fallback reports the parent's measured elapsed time and the child's exit and last stderr line, so an attempt that took time is never reported as a zero duration.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "66cccc10319dd7e6069eb64e12e0e4c16d848c39",
+        "content": "sha256:39a306d6dc8061db8812f3453f0d86a8007731d1e3b7595e939b20d7554e6dfa",
+        "locator": {
+          "kind": "symbol",
+          "name": "run_prewarm"
+        }
+      },
+      "id": "RLZ-PK9XHY",
+      "invariant": "INV-KEPHTW",
+      "origin": {
+        "handoffEntry": "LRL-R05/skips-and-failures",
+        "leaf": "261128-LRL-L5"
+      },
+      "rationale": "The child's one operation answers skipped/no-next-leaf from the master's own terminal document and maps a cache or tree failure to a failed answer, so each outcome carries a reason instead of an empty result.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "66cccc10319dd7e6069eb64e12e0e4c16d848c39",
+        "content": "sha256:e0a6e21c0ecab230a4fb7035542c19b7fae80465f7852b60435890b71e7cba8a",
+        "locator": {
+          "kind": "symbol",
+          "name": "_parsed_answer"
+        }
+      },
+      "id": "RLZ-PN5WZP",
+      "invariant": "INV-QP9MEZ",
+      "origin": {
+        "handoffEntry": "LRL-R05/child-identity",
+        "leaf": "261128-LRL-L5"
+      },
+      "rationale": "The parser reads an absent bytes or seconds as not-yet-measured instead of rejecting the answer, so the child's early bad-arguments and build-mismatch answers keep their state, reason and detail.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "66cccc10319dd7e6069eb64e12e0e4c16d848c39",
+        "content": "sha256:689e376073e5968809e256cc0a314a6e57da72f51e3bdfdcc36b3089d2eef30b",
+        "locator": {
+          "kind": "symbol",
+          "name": "request_landed_base_prewarm"
+        }
+      },
+      "id": "RLZ-PVYSPJ",
+      "invariant": "INV-Z3JA5H",
+      "origin": {
+        "handoffEntry": "LRL-R05/landing-request",
+        "leaf": "261128-LRL-L5"
+      },
+      "rationale": "The helper is the landing's only call into the prewarm; it catches every construction and request error and answers False, so a prewarm can never turn a landing into a failure.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "66cccc10319dd7e6069eb64e12e0e4c16d848c39",
+        "content": "sha256:29c7ec3e88e579d9056f55d9c5236cc75d42f4a0a4902f8fc54207f9e01e8e36",
+        "locator": {
+          "kind": "symbol",
+          "name": "LandedBasePrewarm"
+        }
+      },
+      "id": "RLZ-SX7Y7X",
+      "invariant": "INV-Z3JA5H",
+      "origin": {
+        "handoffEntry": "LRL-R05/landing-request",
+        "leaf": "261128-LRL-L5"
+      },
+      "rationale": "The class keeps one pending request in a single slot and a daemon thread takes it, so recording a request is a memory write and the one build happens off the landing's thread.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "66cccc10319dd7e6069eb64e12e0e4c16d848c39",
+        "content": "sha256:ec40409da5838e5e524547099ae860c698bc77e9b6e5c4c2d743904ec7d35d4a",
+        "locator": {
+          "kind": "symbol",
+          "name": "main"
+        }
+      },
+      "id": "RLZ-VYYA3F",
+      "invariant": "INV-QP9MEZ",
+      "origin": {
+        "handoffEntry": "LRL-R05/child-identity",
+        "leaf": "261128-LRL-L5"
+      },
+      "rationale": "The child's entry answers its two early refusals as one JSON line carrying state, reason and detail, which is the answer shape the parent must accept as an answer.",
+      "role": "support"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "The module states the landing-time prewarm is out of band and never delays or fails a landing.\n\nAnchor: `\"Prewarming the next leaf's base index at a landing, out of band\"`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "66cccc10319dd7e6069eb64e12e0e4c16d848c39",
+            "content": "sha256:7566790ddddf68a5a333b00c9929b41be6051b5418d5d94aa8c051cfaa752419",
+            "locator": {
+              "end": 26,
+              "kind": "line_range",
+              "start": 1
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "10": {
+      "note": "Each attempt is one structured line with state, reason, tree, master, leaf, bytes and seconds.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "66cccc10319dd7e6069eb64e12e0e4c16d848c39",
+            "content": "sha256:f1dedf6502f620b114c9014bb5f9099dd9f1b7191d91e5f444703e5a895d9d28",
+            "locator": {
+              "kind": "symbol",
+              "name": "_log_answer"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "11": {
+      "note": "The cache builds a speculative entry through the read path and admits it only within the budget's free room.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "fde6f54816f48035b742a803d60c1c9ff942a901",
+            "content": "sha256:94a56d46b07cde82ca1b408c4651c2431535fd36e9266fa42692246e8bfa9e67",
+            "locator": {
+              "kind": "symbol",
+              "name": "prewarm"
+            },
+            "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "12": {
+      "note": "A successful non-dry-run integration asks for the next base and discards the answer.\n\nAnchor: `request_landed_base_prewarm(config, configured.contract)`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "68d93ce2c9d614ee8de561c18def9f4a61b797b2",
+            "content": "sha256:e899880e2af033f379b7ca2921674146b912da98617fabc7dd4e250f8325a939",
+            "locator": {
+              "end": 405,
+              "kind": "line_range",
+              "start": 395
+            },
+            "path": "mcp/src/agents_remember/application/worktree_tools.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "13": {
+      "note": "The next open with a prewarmed base is a base hit that builds only its candidate.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "0a752a8c6c556529ca27480be1b2a73d9e94cdf2",
+            "content": "sha256:2135432dcc796a4714780f65a293b394b7ca9d1cd94e7b55052057a0ce2677dd",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_next_open_with_a_prewarmed_base_hits_it_and_builds_only_its_candidate"
+            },
+            "path": "mcp/tests/test_review_prewarm.py"
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "The request is made only for a leaf's external memory and otherwise names no request.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "66cccc10319dd7e6069eb64e12e0e4c16d848c39",
+            "content": "sha256:05cc26ed76b382840e54e338211c9b85199888eba6bea48dd200bacd30f44f20",
+            "locator": {
+              "kind": "symbol",
+              "name": "landed_base_request"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "The next base is the parent line's memory tip, with the landed commit as the fallback.\n\nAnchor: `parent_memory_tip(contract) or commit`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "66cccc10319dd7e6069eb64e12e0e4c16d848c39",
+            "content": "sha256:88d241646b57c082a1ad3930ec12e094891eec1e96440851fa114874cc663d8c",
+            "locator": {
+              "end": 146,
+              "kind": "line_range",
+              "start": 141
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "A terminal master is skipped as `no-next-leaf` and the cache build is the only path.\n\nAnchor: `\"no-next-leaf\"`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "66cccc10319dd7e6069eb64e12e0e4c16d848c39",
+            "content": "sha256:39a306d6dc8061db8812f3453f0d86a8007731d1e3b7595e939b20d7554e6dfa",
+            "locator": {
+              "end": 172,
+              "kind": "line_range",
+              "start": 153
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "One pending request is kept and a newer one supersedes an unstarted request.\n\nAnchor: `request`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "66cccc10319dd7e6069eb64e12e0e4c16d848c39",
+            "content": "sha256:82dffd7fde0cd4eafb495e2de82f8ad59048e385a32c9bede76ba68b8f7243a4",
+            "locator": {
+              "end": 212,
+              "kind": "line_range",
+              "start": 195
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "6": {
+      "note": "The child's refusal is surfaced with its own reason and detail and the measured elapsed.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "66cccc10319dd7e6069eb64e12e0e4c16d848c39",
+            "content": "sha256:cf262ec35734b51b598d00a42d3b67070858f6afbd3888e2b80a425e216806d3",
+            "locator": {
+              "kind": "symbol",
+              "name": "_process_answer"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "7": {
+      "note": "The child refuses a build when the package root, interpreter or source digest differs.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "66cccc10319dd7e6069eb64e12e0e4c16d848c39",
+            "content": "sha256:81790930870748868e0b2c7946d65b8e2205d648d95656c36d4c8419dbb821b6",
+            "locator": {
+              "kind": "symbol",
+              "name": "_identity_mismatch"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "8": {
+      "note": "The landing helper never raises; a failed request is a warning line.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "66cccc10319dd7e6069eb64e12e0e4c16d848c39",
+            "content": "sha256:689e376073e5968809e256cc0a314a6e57da72f51e3bdfdcc36b3089d2eef30b",
+            "locator": {
+              "kind": "symbol",
+              "name": "request_landed_base_prewarm"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "9": {
+      "note": "The child process builds the landed base and answers one line.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "66cccc10319dd7e6069eb64e12e0e4c16d848c39",
+            "content": "sha256:ec40409da5838e5e524547099ae860c698bc77e9b6e5c4c2d743904ec7d35d4a",
+            "locator": {
+              "kind": "symbol",
+              "name": "main"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -1,25 +1,25 @@
 {
   "confirmed": {
-    "codeTree": "afed5a3de5f367f8bc211fb6e00fc5dc67923e11",
-    "commit": "3d1a0cfd420b239d71477f971b2b87875bb9afde",
+    "codeTree": "c897247bb65172afdadb9f4cca5bbf267400f1e4",
+    "commit": "b54712bf7b9676572538bb2050e9ba8232976067",
     "role": "curator",
-    "statement": "Re-read docs/features.md at LRL-R04: its knowledge-index paragraphs now state the working-set budget, the attribution condition (a review open records the repository-qualified master; an operator or reader open states none, is reported unattributed and is reclaimed first) and age and budget eviction; the rest of the document remains current.",
-    "task": "261128-LRL-L4",
+    "statement": "Re-read docs/features.md at LRL-R05: its knowledge-index paragraphs now add the landing prewarm of the next leaf's base through the same build path in a bounded child, admitted only within the cache's free room, while the earlier budget, attribution and eviction statements remain current.",
+    "task": "261128-LRL-L5",
     "uncommitted": true
   },
   "deferrals": [
     {
       "condition": {
         "file": "docs/features.md",
-        "note": "Update the 4,000-token knowledge_read exception ceiling wording at lines 418-419 when this standing doc is next edited for 261112-KNO."
+        "note": "Re-deferred until the Features-level exception ceiling is documented or its paragraph changes."
       },
-      "createdAt": "2026-11-29T15:24:16.704778Z",
-      "createdByLeaf": "261128-LRL-L4",
-      "fileBlob": "bdf6971cfca04c1fee967c2969edeb8b22151d99",
-      "id": "DFR-ECK909",
+      "createdAt": "2026-11-29T17:35:31.782737Z",
+      "createdByLeaf": "261128-LRL-L5",
+      "fileBlob": "91709d7e41a8afa6dda622c08aaca89d966bb9e6",
+      "id": "DFR-0VJYEC",
       "owner": "261112-KNO",
-      "passage": "docs/features.md lines 418-419 (4,000-token knowledge_read exception ceiling)",
-      "reason": "Re-deferred onto the L4 candidate blob of docs/features.md: LRL-R04@v1 edited only the knowledge-index paragraph, shifting the pre-existing out-of-scope 4,000-token ceiling passage from lines 410-411 to 418-419 without changing that ceiling claim."
+      "passage": "docs/features.md lines 421-423: the 4,000-token knowledge_read exception ceiling remains unstated in the public tool contract narrative.",
+      "reason": "The Features-level knowledge_read exception ceiling of 4,000 tokens is unchanged; LRL-R05 added the prewarm paragraph above it."
     }
   ],
   "document": "docs/features.md",
@@ -32,7 +32,7 @@
     "leaf": "260928-MIK-L188",
     "task": "260928-MIK"
   },
-  "revision": 42,
+  "revision": 43,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -198,7 +198,7 @@
       "path": "mcp/src/agents_remember/worktrees/integration/direct_landing/direct_landing_execution.py"
     },
     {
-      "blob": "12b67c697c437917bf2e6ccf722a505411243a15",
+      "blob": "fde6f54816f48035b742a803d60c1c9ff942a901",
       "kind": "file",
       "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
     },
@@ -249,7 +249,7 @@
     },
     {
       "anchor": {
-        "blob": "04140c248f496d59ae76fdda5f7c8a7d5bec193b",
+        "blob": "68d93ce2c9d614ee8de561c18def9f4a61b797b2",
         "content": "sha256:cf58cc0256d90a4890876d33d0545cbeb4029c462716d4ae6b2fa17c35424e5a",
         "locator": {
           "kind": "symbol",
@@ -261,8 +261,8 @@
     },
     {
       "anchor": {
-        "blob": "04140c248f496d59ae76fdda5f7c8a7d5bec193b",
-        "content": "sha256:438b89c6e0cc2297422d8e105e2d76877828e4f5288bf43a2f07e995c7b3c960",
+        "blob": "68d93ce2c9d614ee8de561c18def9f4a61b797b2",
+        "content": "sha256:8d9b7756752afe3b86a03c7da12f68b940095da81db8f72e616435ab54e06ebc",
         "locator": {
           "kind": "symbol",
           "name": "worktree_integrate_tool"
@@ -293,8 +293,8 @@
     },
     {
       "anchor": {
-        "blob": "12b67c697c437917bf2e6ccf722a505411243a15",
-        "content": "sha256:7de440467aa7b889eddd10d1cf3906be8c1d56f053023995df48ae9682b44f4a",
+        "blob": "fde6f54816f48035b742a803d60c1c9ff942a901",
+        "content": "sha256:8e0297c4b5af2438b6cbd59b39cfc00808a52575247f79943477a9260699605e",
         "locator": {
           "kind": "symbol",
           "name": "KnowledgeIndexCache"
@@ -315,14 +315,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-29T16:24:14+01:00",
+    "at": "2026-11-29T18:35:29+01:00",
     "by": "agent",
     "effort": "unknown",
     "harness": "hermes",
-    "leaf": "261128-LRL-L4",
+    "leaf": "261128-LRL-L5",
     "model": "deepseek:deepseek-flash",
     "role": "curator",
-    "seat": "0e3efc60-253b-555d-9ae5-4de3b4b4aadf",
+    "seat": "912e9c99-e045-5062-9cca-43c4e837cf08",
     "task": "261128-LRL",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"

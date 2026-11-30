@@ -22,6 +22,10 @@ The exact consumer lists for the existing settings guard (`_user_settings_guard.
 
 The workflow, launch, sweep, table and other split supports retain explicit replacement nodes and lifetimes. These are source declarations of reuse and ownership, not test invocation or a newly measured evidence lifetime.
 
+## Prewarm consumer registration
+
+`mcp/tests/test_review_prewarm.py` is declared as an exact consumer on five existing support/fixture rows: `mcp/tests/_user_settings_guard.py`, `mcp/tests/anchor_fixture_models.py`, `mcp/tests/fixtures/repository_profiles/node/package-lock.json`, `mcp/tests/knowledge_index_test_support.py`, and `mcp/tests/knowledge_rows_test_support.py`. The registration adds no contract or artifact and certifies no invocation.
+
 ## Crossing-history and lean-anchor consumers
 
 Existing artifact consumer lists also name `test_crossing_history_interruption.py`, `test_crossing_knowledge_writer.py`, `test_knowledge_crossing_git_paths.py`, `test_lean_card_citations.py`, `test_lean_symbol_anchors.py` and `test_worktree_sync_crossing_history.py`. Every module exists on this tree. These memberships account for dependency reachability; they establish no execution or passing result.

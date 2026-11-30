@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test"
+    ],
+    "justification": "test_the_next_open_with_a_prewarmed_base_hits_it_and_builds_only_its_candidate records the base hit and the single candidate build."
+  },
+  "applicability": "A review pair's first open after a landing warmed its base.",
+  "conditions": [
+    "The base side reuses the prewarmed entry and records no build span.",
+    "Only the candidate side builds."
+  ],
+  "exclusions": [
+    "An entry a later build refused or evicted; the open then builds exactly as before."
+  ],
+  "id": "INV-K3DJQ2",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_review_prewarm.py::test_the_next_open_with_a_prewarmed_base_hits_it_and_builds_only_its_candidate (two real trees, open_side_pair, stage table: the base side carries no buildSeconds and the candidate is the only row that does)."
+      ],
+      "path": "261128-LRL-L5-curator"
+    },
+    "handoffEntry": "LRL-R05/next-open-hit",
+    "leaf": "261128-LRL-L5",
+    "task": "261128-LRL"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "With a prewarmed base, the next leaf's first open shows a base hit with no base build span and builds only its candidate.",
+  "supersedes": [],
+  "title": "A prewarmed base makes the next first open a base hit",
+  "writer": {
+    "at": "2026-11-29T18:35:29+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261128-LRL-L5",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "912e9c99-e045-5062-9cca-43c4e837cf08",
+    "task": "261128-LRL",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

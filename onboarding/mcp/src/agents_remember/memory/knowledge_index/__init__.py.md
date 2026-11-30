@@ -16,7 +16,7 @@
 
 - The cache groups files by the index format, record-model revision and memory-tree key; `open_cached_index` exposes read-only reuse of an existing matching file. `budget.py` owns the working-set budget and its eviction order, and `attribution.py` owns the per-master claim recorded in a bounded sidecar and re-derived from the master's document.
 
-- `__all__` re-exports `RecordStanding`, `RecordWriter`, and the FTS5 search surface (`ALLOWED_SEARCH_KINDS`, `DEFAULT_SEARCH_KINDS`, `FtsHit`) from `.fts` alongside the public names of those modules, so callers (`application/published_intent.py`, `mcp/tools/knowledge.py`, `cli/knowledge_index.py`) import from the package.
+- `__all__` re-exports `RecordStanding`, `RecordWriter`, and the FTS5 search surface (`ALLOWED_SEARCH_KINDS`, `DEFAULT_SEARCH_KINDS`, `FtsHit`) from `.fts` alongside the public names of those modules, so callers (`application/published_intent.py`, `mcp/tools/knowledge.py`, `cli/knowledge_index.py`) import from the package. The cache's `PrewarmOutcome` is re-exported with `CacheOutcome` and `KnowledgeIndexCache`, so the landing prewarm names the answer type through the package door.
 
 ### Conventions
 
