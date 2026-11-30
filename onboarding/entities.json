@@ -304,8 +304,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "461651fb3faf19ad5d81f35ed38c99076bc36bba",
-            "content": "sha256:5a984d22b4292af5c06c2637207ecf4aa720ddb93e33d5bdb2746a82e1499228",
+            "blob": "404cb39598712d9d598318bb486bad17c7f604a4",
+            "content": "sha256:889ccd99de29f652d49fbff018de60c322ac9d438f2c077c4e2f8e28dcffdb08",
             "locator": {
               "kind": "file"
             },
@@ -320,12 +320,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "461651fb3faf19ad5d81f35ed38c99076bc36bba",
+            "blob": "404cb39598712d9d598318bb486bad17c7f604a4",
             "content": "sha256:200300e3a4736dcaa7a6f7a2dae57bfb9ff96eed99bea37ea376e479d89b2ada",
             "locator": {
-              "end": 369,
+              "end": 384,
               "kind": "line_range",
-              "start": 246
+              "start": 261
             },
             "path": "mcp/src/agents_remember/observer/task_entries.py"
           },
@@ -333,25 +333,25 @@
         },
         {
           "anchor": {
-            "blob": "461651fb3faf19ad5d81f35ed38c99076bc36bba",
+            "blob": "404cb39598712d9d598318bb486bad17c7f604a4",
             "content": "sha256:d1fdd46de7e3835f6ab74f75cdd7e66c814beb79b729db03939b5fd86b3711eb",
-            "locator": {
-              "end": 476,
-              "kind": "line_range",
-              "start": 435
-            },
-            "path": "mcp/src/agents_remember/observer/task_entries.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "461651fb3faf19ad5d81f35ed38c99076bc36bba",
-            "content": "sha256:ee9a7b94ba0aa56862d632811a4d0b128aa495307d53aec69f208cb1afadc314",
             "locator": {
               "end": 491,
               "kind": "line_range",
-              "start": 415
+              "start": 450
+            },
+            "path": "mcp/src/agents_remember/observer/task_entries.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "404cb39598712d9d598318bb486bad17c7f604a4",
+            "content": "sha256:ee9a7b94ba0aa56862d632811a4d0b128aa495307d53aec69f208cb1afadc314",
+            "locator": {
+              "end": 506,
+              "kind": "line_range",
+              "start": 430
             },
             "path": "mcp/src/agents_remember/observer/task_entries.py"
           },
@@ -412,7 +412,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e86960ed019133fb2c05cc281c991f1003d8aa3e",
+            "blob": "4f27ddde1f8b4c53a5a52cce476972ed27197bb6",
             "content": "sha256:42494704d35cfb8f68d73b8e97c57cdc4529647d0c33c4c7b43ef388d7c91790",
             "locator": {
               "end": 16,

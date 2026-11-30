@@ -10,7 +10,7 @@ Defines the non-ratcheting final Turn-1 wire-token ceilings (`WIRE_TOKEN_CEILING
 
 ## Code Commentary
 
-`WIRE_TOKEN_CEILINGS` is an immutable `MappingProxyType` holding the nine default `(role, operation)` fresh base prompt ceilings (`investigator/orientation: 2_500`, `bootstrap/bootstrap: 2_500`, `worker/implementation: 2_500`, `reviewer/review: 3_000`, `curator/curation: 3_000`, `consolidator/consolidation: 3_000`, `orchestrator/coordination: 3_800`, `manager/coordination: 3_800`, `architect/planning: 3_800`). `COMPILED_CAPSULE_TOKEN_CEILINGS` is an immutable `MappingProxyType` covering all 37 matrix keys (`worker/*`, `investigator/*`, `bootstrap/*`, `launcher/*`: `1_500`; `reviewer/*`, `curator/*`, `consolidator/*`: `2_000`; `architect/*`, `orchestrator/*`, `manager/*`: `2_600`). Phase 1 appendix allowance constants were removed; caller-supplied held-message payloads and launch appendices are bounded by the 1,000-character offload rule rather than capsule token ceilings.
+`WIRE_TOKEN_CEILINGS` is an immutable `MappingProxyType` holding the nine default `(role, operation)` fresh base prompt ceilings (`investigator/orientation: 2_600`, `bootstrap/bootstrap: 2_500`, `worker/implementation: 2_600`, `reviewer/review: 3_100`, `curator/curation: 3_100`, `consolidator/consolidation: 3_100`, `orchestrator/coordination: 3_800`, `manager/coordination: 3_800`, `architect/planning: 3_800`). `COMPILED_CAPSULE_TOKEN_CEILINGS` is an immutable `MappingProxyType` covering all 37 matrix keys (`worker/*`, `investigator/*`, `bootstrap/*`, `launcher/*`: `1_500`; `reviewer/*`, `curator/*`, `consolidator/*`: `2_000`; `architect/*`, `orchestrator/*`, `manager/*`: `2_600`, save `architect/coordination` and `manager/coordination` at `2_700`). Phase 1 appendix allowance constants were removed; caller-supplied held-message payloads and launch appendices are bounded by the 1,000-character offload rule rather than capsule token ceilings.
 
 `measure_wire_tokens(message, *, replacements=())` applies ordered `(old, new)` replacements (skipping empty `old` strings) and counts tokens using the cached vendored `o200k_base` vocabulary (`models/tokens.py::vendored_vocabulary_cache`) with `disallowed_special=()` so special-token literals in prompt text do not raise.
 
@@ -25,8 +25,7 @@ Defines the non-ratcheting final Turn-1 wire-token ceilings (`WIRE_TOKEN_CEILING
 
 ## Evidence
 
-
-- `WIRE_TOKEN_CEILINGS` exports immutable Turn-1 ceilings for all nine default launch pairs (2,500 / 3,000 / 3,800) beside 37-key `COMPILED_CAPSULE_TOKEN_CEILINGS` (1,500 / 2,000 / 2,600). [1]
+- `WIRE_TOKEN_CEILINGS` exports immutable Turn-1 ceilings for all nine default launch pairs (2,500 / 2,600 / 3,100 / 3,800) beside 37-key `COMPILED_CAPSULE_TOKEN_CEILINGS` (1,500 / 2,000 / 2,600; architect/coordination and manager/coordination 2,700). [5]
 
 
 - `measure_wire_tokens` loads the vendored offline `o200k_base` encoding, applies ordered normalizations, and tokenizes plain text with `disallowed_special=()`. [2]

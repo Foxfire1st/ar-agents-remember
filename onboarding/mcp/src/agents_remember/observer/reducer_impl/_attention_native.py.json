@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "e2db8b0a0ff10909e397778d10d756bf5eb9eb64",
+        "blob": "20b3cfddf57d84f521ce170d38bc5dc707e3c628",
         "content": "sha256:ccde3b25061b069a2429e931455f47c710766f7f0556b30f25fc45813e490b6b",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,26 @@
     },
     {
       "anchor": {
-        "blob": "e2db8b0a0ff10909e397778d10d756bf5eb9eb64",
-        "content": "sha256:395b02619637690d11d0292942b9e8449f3ddb800379ab561f88bb80df1c8e12",
+        "blob": "20b3cfddf57d84f521ce170d38bc5dc707e3c628",
+        "content": "sha256:696ed24931ad3765db2cc9ad70e96c2b1e08f2715ec99672e176371813d6b8e4",
+        "locator": {
+          "kind": "symbol",
+          "name": "_awaited_words"
+        }
+      },
+      "id": "RLZ-6TT04A",
+      "invariant": "INV-3WWG5K",
+      "origin": {
+        "handoffEntry": "BUG-R76@v1 §4 surfaces",
+        "leaf": "261112-BUG-L76"
+      },
+      "rationale": "Names the awaited agents in the stall row.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "20b3cfddf57d84f521ce170d38bc5dc707e3c628",
+        "content": "sha256:ca3409f7bd6ce90df2595541efe43314c73ec3ba488c4eda269ce5a987c76677",
         "locator": {
           "kind": "file"
         }
@@ -38,7 +56,7 @@
     },
     {
       "anchor": {
-        "blob": "e2db8b0a0ff10909e397778d10d756bf5eb9eb64",
+        "blob": "20b3cfddf57d84f521ce170d38bc5dc707e3c628",
         "content": "sha256:ccde3b25061b069a2429e931455f47c710766f7f0556b30f25fc45813e490b6b",
         "locator": {
           "kind": "symbol",
@@ -56,8 +74,8 @@
     },
     {
       "anchor": {
-        "blob": "e2db8b0a0ff10909e397778d10d756bf5eb9eb64",
-        "content": "sha256:395b02619637690d11d0292942b9e8449f3ddb800379ab561f88bb80df1c8e12",
+        "blob": "20b3cfddf57d84f521ce170d38bc5dc707e3c628",
+        "content": "sha256:ca3409f7bd6ce90df2595541efe43314c73ec3ba488c4eda269ce5a987c76677",
         "locator": {
           "kind": "file"
         }
@@ -73,7 +91,7 @@
     },
     {
       "anchor": {
-        "blob": "e2db8b0a0ff10909e397778d10d756bf5eb9eb64",
+        "blob": "20b3cfddf57d84f521ce170d38bc5dc707e3c628",
         "content": "sha256:22e6ab97398213e9558009e6775d99beccf40068a681b881c02de715b6e2165c",
         "locator": {
           "kind": "symbol",
@@ -88,6 +106,24 @@
       },
       "rationale": "Publishes the interval-bearing stall id for every started task that is idle now, from the same eligibility owner the row builder reads.",
       "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "20b3cfddf57d84f521ce170d38bc5dc707e3c628",
+        "content": "sha256:f062003d2914be1dd5a19974d38a98aeab7b3dc7b964082e2e480ae08c0c2831",
+        "locator": {
+          "kind": "symbol",
+          "name": "_waits_on_agents_only"
+        }
+      },
+      "id": "RLZ-ZCXYWN",
+      "invariant": "INV-3WWG5K",
+      "origin": {
+        "handoffEntry": "BUG-R76@v1 §4 surfaces",
+        "leaf": "261112-BUG-L76"
+      },
+      "rationale": "Makes a task waiting only on agents a stall candidate.",
+      "role": "enforcement"
     }
   ],
   "references": {},

@@ -12,11 +12,13 @@ Pins that a started task the server serves as `waiting`, with its `waitingSeats`
 
 `SEAT` is one served `WaitingSeat`: a worker that waits for background since 10:00 with its check due at 10:03 and its own words as `detail`. `waiting(id)` builds a `task()` entry with `activity: 'waiting'`, `eventAt` at the seat's `since` and `waitingSeats` holding that seat.
 
+A later case serves a seat that waits on another agent: `waitsFor: ['agent']`, `awaits` naming `manager` with the words "the go for the freeze", and no `checkDueAt`. The row word starts `waiting for manager`, and `waitLines` gives one line without a check clause but with `manager: the go for the freeze`.
+
 The first case runs at a fixed display clock (10:02, two minutes after `since`) with a fetch that never answers. The row's `task-word` and the task page's `doc-status` both read `waiting for background 2m` and the row word carries `data-status="waiting"`. The row word's title is the single line `waitLines` builds for the seat — role, agent id, what it waits for since when, the check due and the seat's words — and `rowHover` at that instant holds `State: waiting` followed by that line. The second case serves a seat that declared both waits and expects the word to start `waiting for subagents and background`, with `taskStatusKey` returning `waiting`.
 
-The third case serves a started task as waiting with a `taskCounts.waiting` of one. BY PHASE draws one group headed `waiting` with count one, and the mounted shell's `task-counts` header holds `1 waiting` and `0 paused`. The fourth case serves a paused task with a waiting count of zero and expects no `waiting` in the header, so the line keeps its earlier form while nothing waits.
+The fourth case serves a started task as waiting with a `taskCounts.waiting` of one. BY PHASE draws one group headed `waiting` with count one, and the mounted shell's `task-counts` header holds `1 waiting` and `0 paused`. The fifth case serves a paused task with a waiting count of zero and expects no `waiting` in the header, so the line keeps its earlier form while nothing waits.
 
-These are jsdom component cases over the real store, list, page and shell: they are not a browser or accessibility acceptance, and they do not cover the master child-count cells, a waiting seat with no served `checkDueAt`, or the server's rules for when a task counts as waiting.
+These are jsdom component cases over the real store, list, page and shell: they are not a browser or accessibility acceptance, and they do not cover the master child-count cells or the server's rules for when a task counts as waiting.
 
 ## Relationships
 
