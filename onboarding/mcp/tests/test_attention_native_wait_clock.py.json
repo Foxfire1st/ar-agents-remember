@@ -1,5 +1,41 @@
 {
   "path": "mcp/tests/test_attention_native_wait_clock.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "855ea80197542fe3ab00755dd674d8ceba55afcb",
+        "content": "sha256:e4a8ae05d1d35ba20f68bc971e6fdc3a1af8e9701762675aba55c0c75ef4088a",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_wait_on_another_agent_shows_waiting_and_does_not_hold_the_stall_clock"
+        }
+      },
+      "facet": "An agent wait shows waiting and does not hold the stall clock.",
+      "id": "PRF-3C7YCX",
+      "invariant": "INV-3WWG5K",
+      "origin": {
+        "handoffEntry": "BUG-R76@v1 §4 surfaces",
+        "leaf": "261112-BUG-L76"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "855ea80197542fe3ab00755dd674d8ceba55afcb",
+        "content": "sha256:e4a8ae05d1d35ba20f68bc971e6fdc3a1af8e9701762675aba55c0c75ef4088a",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_wait_on_another_agent_shows_waiting_and_does_not_hold_the_stall_clock"
+        }
+      },
+      "facet": "The stall reader keeps no clock for an agent wait.",
+      "id": "PRF-BQE1FR",
+      "invariant": "INV-VDWN33",
+      "origin": {
+        "handoffEntry": "curator-task-activity",
+        "leaf": "261112-BUG-L76"
+      }
+    }
+  ],
   "realizes": [],
   "references": {
     "1": {
@@ -7,7 +43,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b4ba5a2a8181715d32abda6547f55584b9288511",
+            "blob": "855ea80197542fe3ab00755dd674d8ceba55afcb",
             "content": "sha256:aaebedef8ecbdf2934cccbbcfd66deb6ce36548532372f6a0d65a27998e174c0",
             "locator": {
               "end": 42,
@@ -24,7 +60,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b4ba5a2a8181715d32abda6547f55584b9288511",
+            "blob": "855ea80197542fe3ab00755dd674d8ceba55afcb",
             "content": "sha256:9168ff8cbcf91257f9dfb334493d9f8df1e42b2edd45cfcb14cf9a792c20665e",
             "locator": {
               "end": 56,
@@ -41,7 +77,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b4ba5a2a8181715d32abda6547f55584b9288511",
+            "blob": "855ea80197542fe3ab00755dd674d8ceba55afcb",
             "content": "sha256:73821c4d415d98a98d39a7de0c7d6af58af86feed34f1732dcca9402858b520f",
             "locator": {
               "end": 62,
@@ -58,7 +94,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "461651fb3faf19ad5d81f35ed38c99076bc36bba",
+            "blob": "404cb39598712d9d598318bb486bad17c7f604a4",
             "content": "sha256:e55a2941253845beea372cd8d62a5823048c1b41664d6f44907e1c9da3d1e5ab",
             "locator": {
               "kind": "symbol",
@@ -75,8 +111,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "98bb5f4342165b781768db38a0f09dcd615767b5",
-            "content": "sha256:746fd732f28acc16f40ec051a96b763ea2e1b910c14e023b745059c59a82a7df",
+            "blob": "6d1d52290f1879479dda5470446e21c0e6b59809",
+            "content": "sha256:1a7d39599142920c44cde3377c199b5da2e4e735bfcd92acb7003d33a070b5b6",
             "locator": {
               "end": 463,
               "kind": "line_range",

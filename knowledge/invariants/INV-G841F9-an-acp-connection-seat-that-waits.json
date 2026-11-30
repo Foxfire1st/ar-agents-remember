@@ -30,27 +30,27 @@
     "leaf": "260928-MIK-L203",
     "task": "260928-MIK"
   },
-  "revision": 3,
+  "revision": 4,
   "schema": "ar-invariant/v1",
-  "statement": "A seat waiting for its helpers declares WAITING FOR SUBAGENTS and reports progress. An eligible declaring end can arm one progress check after three minutes, or earlier if a simultaneous background check is due sooner. A successful check consumes its timer. Another successful check needs another declaring end. The plug-in adds no installed harness component.",
+  "statement": "A seat waiting for its helpers declares WAITING FOR SUBAGENTS and reports progress. An eligible declaring end can arm one progress check after three minutes, or earlier if a simultaneous background check is due sooner; a helper wait gets at most three checks in a row, a check counting when the turn it opened ends by declaring the wait again, and from the third answered check a declaring end arms no check, sends the seat nothing, writes a `subagent-wait-capped` row and gives the parent one line marked with the count. The run returns to zero at an end that leaves no checked wait open, a hand-off and an external opening, and close, archive and reload clear it. The plug-in adds no installed harness component.",
   "supersedes": [],
+  "title": "Helper wait declaration and its three checks",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
+    "at": "2026-11-30T19:52:31+01:00",
+    "by": "agent",
     "effort": "unknown",
     "harness": "unknown",
-    "leaf": "261112-BUG-L20",
+    "leaf": "261112-BUG-L76",
     "model": "unknown",
-    "operation": "state-conversion",
     "role": "unknown",
     "seat": "unknown",
     "task": "261112-BUG",
     "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
+      "effort": "no launch receipt of the caller was found",
+      "harness": "no launch receipt of the caller was found",
+      "model": "no launch receipt of the caller was found",
+      "role": "this tool server was not launched for an agent",
+      "seat": "this tool server was not launched for an agent"
     }
   }
 }

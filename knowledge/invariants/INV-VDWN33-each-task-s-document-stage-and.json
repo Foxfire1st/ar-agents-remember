@@ -1,17 +1,18 @@
 {
   "admission": {
     "criteria": [
-      "guarded_by_test",
-      "prevents_costly_mistake"
+      "spans_locations",
+      "guarded_by_test"
     ],
-    "justification": "Future changes to host intake, task projection or task-status consumers must preserve this bounded authority: duplicate task truth, unsupported paused observations, reconstructed membership or conflicting status/age presentation produce incorrect task operations. The named current source assertions guard the specified facets; this is no fresh Curator execution grade."
+    "justification": "The stage normalisation, the host observation, the event-time and age derivation and the served waiting word live in separate functions of the observer and projection; the tests prove each stage, wait and limit case."
   },
   "applicability": "Native task stage, started-task host activity and the contributing event timestamp computed by `task_state`, including the task's provider limit.",
   "conditions": [
     "Document planning/inProgress/abandoned/Completed normalize to planned/started/aborted/completed; non-started stage takes precedence and has no activity/event time.",
-    "An unqualified host observation gives started/unknown, not paused; a state of in-turn or permission gives works, and an open session with a running subagent count above zero also gives works; with none working, an open seat whose declared wait has an eligible armed check (until sixty seconds past the check's due time) gives waiting, naming each such seat; otherwise a complete host observation gives paused.",
+    "An unqualified host observation gives started/unknown, not paused; a state of in-turn or permission gives works, and an open session with a running subagent count above zero also gives works; with none working, an open seat whose declared wait has an eligible armed check (until sixty seconds past the check's due time), or names another agent, gives waiting, naming each such seat; otherwise a complete host observation gives paused.",
     "For an agent that works only through subagents the contributing start is the oldest running subagent's start, and an agent in a turn keeps its turn's start; the latest timestamp among the working contributors, or all observed contributors when paused, supplies eventAt (the earliest waiting seat's start when the task is waiting), and display age derives from that timestamp, not a serialized elapsed-age field.",
-    "A task is limited when it is started, none of its agents works or waits, and at least one of its agents is limited; the earliest reset among them is the task's, and once the display clock passes it the word is paused again with its age."
+    "A task is limited when it is started, none of its agents works or waits, and at least one of its agents is limited; the earliest reset among them is the task's, and once the display clock passes it the word is paused again with its age.",
+    "A wait on another agent carries no check: it shows waiting while its session is open and never holds the stall clock, so a request nobody answers still stalls."
   ],
   "exclusions": [
     "Task body hydration, dependency readiness, worktree/process phase and session records are not additional task-stage authorities.",
@@ -30,27 +31,27 @@
     "leaf": "260928-MIK-L168",
     "task": "260928-MIK"
   },
-  "revision": 4,
+  "revision": 5,
   "schema": "ar-invariant/v1",
-  "statement": "Each task's document stage and bound-host activity determine its only stage/activity/age facts, with a permission prompt counting as work. An open agent session that works only through a running subagent counts as working from that subagent's oldest start, a started task with none of its agents working and at least one open seat with a declared wait and an eligible armed check is waiting, from the earliest of those waits' starts, in place of paused, and a started task with none of its agents working or waiting and at least one of them limited takes the served limited word in place of paused.",
+  "statement": "Each task's document stage and bound-host activity determine its only stage/activity/age facts, with a permission prompt counting as work. An open agent session that works only through a running subagent counts as working from that subagent's oldest start, a started task with none of its agents working and at least one open seat with a declared wait and an eligible armed check, or with a wait on another agent, is waiting, from the earliest of those waits' starts, in place of paused, and a started task with none of its agents working or waiting and at least one of them limited takes the served limited word in place of paused. A wait on another agent carries no check and never holds the stall clock; only a pending helper or background check does.",
   "supersedes": [],
+  "title": "Task activity from stage and bound-host facts",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
+    "at": "2026-11-30T22:44:21+01:00",
+    "by": "agent",
     "effort": "unknown",
     "harness": "unknown",
-    "leaf": "261112-BUG-L20",
+    "leaf": "261112-BUG-L76",
     "model": "unknown",
-    "operation": "state-conversion",
     "role": "unknown",
     "seat": "unknown",
     "task": "261112-BUG",
     "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
+      "effort": "no launch receipt of the caller was found",
+      "harness": "no launch receipt of the caller was found",
+      "model": "no launch receipt of the caller was found",
+      "role": "this tool server was not launched for an agent",
+      "seat": "this tool server was not launched for an agent"
     }
   }
 }

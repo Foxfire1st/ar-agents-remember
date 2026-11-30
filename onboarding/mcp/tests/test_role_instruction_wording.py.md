@@ -40,7 +40,7 @@ copy, and it compiles capsules with `role_capsules.compilation` and `skill_resou
   `test_the_router_names_the_host_the_two_tools_and_the_only_tool_server` and
   `test_the_orientation_says_where_the_tools_are_and_what_a_reply_is` keep every mention of an AR tool tied
   to the task tool server.
-- **Reach and return.** `test_each_role_is_told_how_to_reach_agents_and_the_developer` and `test_the_capsules_send_a_return_and_never_point_at_the_agent_chat` keep `role_message` as the way handovers and leaf awaits travel, while the Manager notifies its reporting recipient on outside-authority blocks and records a working-child wait in its end line and status file without sending a message; `test_the_workers_report_names_its_agent_id` keeps the Worker's report naming its own agent.
+- **Reach and return.** `test_each_role_is_told_how_to_reach_agents_and_the_developer` and `test_the_capsules_send_a_return_and_never_point_at_the_agent_chat` keep `role_message` as the way handovers and leaf awaits travel, while the Manager notifies its reporting recipient on outside-authority blocks and records a working-child wait in its status file and a `WAITING FOR <child>:` end line without sending a message; `test_the_workers_report_names_its_agent_id` keeps the Worker's report naming its own agent.
 - **Sync and repair.** `test_a_clean_sync_keeps_the_review_and_a_repair_stays_visible` pins the conditional clean-sync clauses (including the Manager obtaining the Curator's refreshed read for a changed pair before routine closeout), Manager precedent/case-reservation clauses, and visible direct-repair clauses at their delivered audiences.
 
 ### Conventions

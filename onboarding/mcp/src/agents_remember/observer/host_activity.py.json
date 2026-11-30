@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "30796084c46058cf14e00e4aff7de46e6e646552",
-        "content": "sha256:cc6a5d7ffca9abe085722699bdaf4383ee1e93d17341190a36cd7b8fb308f6aa",
+        "blob": "1ce2f918ced37f5668e38553db28fdaae97cbdf0",
+        "content": "sha256:e58389254123bad620a015aebb6d70def5ac15e92607f2a000745675998608bd",
         "locator": {
           "kind": "file"
         }
@@ -20,7 +20,25 @@
     },
     {
       "anchor": {
-        "blob": "30796084c46058cf14e00e4aff7de46e6e646552",
+        "blob": "1ce2f918ced37f5668e38553db28fdaae97cbdf0",
+        "content": "sha256:2ce019ba84efbfbba42784a9a09345b2b6158be15b439e834c8ed3adc715eaa0",
+        "locator": {
+          "kind": "symbol",
+          "name": "AwaitedAgent"
+        }
+      },
+      "id": "RLZ-5TY1R6",
+      "invariant": "INV-3WWG5K",
+      "origin": {
+        "handoffEntry": "BUG-R76@v1 §4 surfaces",
+        "leaf": "261112-BUG-L76"
+      },
+      "rationale": "Carries the awaited agent in the host-activity record and the waiting seat.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "1ce2f918ced37f5668e38553db28fdaae97cbdf0",
         "content": "sha256:9ba870ad9c81b7dbfe0410715ff825dce3d8c3c90ce9ab16d6ab0b139ed77b27",
         "locator": {
           "kind": "symbol",
@@ -38,8 +56,8 @@
     },
     {
       "anchor": {
-        "blob": "30796084c46058cf14e00e4aff7de46e6e646552",
-        "content": "sha256:cc6a5d7ffca9abe085722699bdaf4383ee1e93d17341190a36cd7b8fb308f6aa",
+        "blob": "1ce2f918ced37f5668e38553db28fdaae97cbdf0",
+        "content": "sha256:e58389254123bad620a015aebb6d70def5ac15e92607f2a000745675998608bd",
         "locator": {
           "kind": "file"
         }
@@ -55,8 +73,8 @@
     },
     {
       "anchor": {
-        "blob": "30796084c46058cf14e00e4aff7de46e6e646552",
-        "content": "sha256:ea494ea06174759ceaa98fb0fa4ed9ddbb474248fc239c5e139413aa8466460a",
+        "blob": "1ce2f918ced37f5668e38553db28fdaae97cbdf0",
+        "content": "sha256:dc88c375c5aa1fd2b7b928b5135d1887b75e1ff86f3b17fff837201627069d09",
         "locator": {
           "kind": "symbol",
           "name": "DeclaredWait"
@@ -78,36 +96,36 @@
       "targets": [
         {
           "anchor": {
-            "blob": "30796084c46058cf14e00e4aff7de46e6e646552",
+            "blob": "1ce2f918ced37f5668e38553db28fdaae97cbdf0",
             "content": "sha256:9ba870ad9c81b7dbfe0410715ff825dce3d8c3c90ce9ab16d6ab0b139ed77b27",
             "locator": {
-              "end": 93,
+              "end": 106,
               "kind": "line_range",
-              "start": 55
+              "start": 68
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "30796084c46058cf14e00e4aff7de46e6e646552",
+            "blob": "1ce2f918ced37f5668e38553db28fdaae97cbdf0",
             "content": "sha256:a11190345954066193af9f3596871300d38b55d901857a3819559dedef35e8e5",
             "locator": {
-              "end": 110,
+              "end": 123,
               "kind": "line_range",
-              "start": 96
+              "start": 109
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "30796084c46058cf14e00e4aff7de46e6e646552",
+            "blob": "1ce2f918ced37f5668e38553db28fdaae97cbdf0",
             "content": "sha256:7cb5727d3d5ccc7b511949aa2c764caae258a85fc6850fa9df1bd9a757d9c96d",
             "locator": {
-              "end": 132,
+              "end": 145,
               "kind": "line_range",
-              "start": 123
+              "start": 136
             }
           },
           "kind": "code"

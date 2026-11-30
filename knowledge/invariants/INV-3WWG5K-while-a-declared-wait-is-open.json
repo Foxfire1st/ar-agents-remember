@@ -7,10 +7,11 @@
   },
   "applicability": "AR's task, operations and stall-watch surfaces while a declared wait is open.",
   "conditions": [
-    "An open session holds a declaration with an armed check. The wait counts before the due time plus sixty seconds when work does not take precedence."
+    "An open session holds a declaration with an armed check within its due time plus sixty seconds, or a wait on another agent with no check.",
+    "Work takes precedence over waiting, and a capped or spent check no longer counts."
   ],
   "exclusions": [
-    "Paseo's own agent list, which AR does not change."
+    "Paseo's own agent list, which the declared wait never moves."
   ],
   "id": "INV-3WWG5K",
   "origin": {
@@ -24,27 +25,27 @@
     "leaf": "260928-MIK-L60",
     "task": "260928-MIK"
   },
-  "revision": 2,
+  "revision": 3,
   "schema": "ar-invariant/v1",
-  "statement": "While an open session has a declared wait with an armed check within its grace period, AR's surfaces show the seat and its task as waiting (what for, since when, check due): the host-activity record carries declaredWait without moving the host's idle state, the task projection reports activity 'waiting' with waitingSeats, the dashboard task and operations views show it, and the stall watch treats a seat whose check is still to come (plus 60 s grace) as busy; Paseo's own agent list is untouched.",
+  "statement": "While an open session has a declared wait with an armed check within its grace period, AR's surfaces show the seat and its task as waiting (what for, since when, check due): the host-activity record carries declaredWait without moving the host's idle state, the task projection reports activity 'waiting' with waitingSeats, the dashboard task and operations views show it, and the stall watch treats a seat whose check is still to come (plus 60 s grace) as busy; Paseo's own agent list is untouched. A seat that waits on another agent has no check: it shows waiting while its session is open, names the awaited agent and what it waits on it for in the hover, and names the awaited agent in the stall row, and never holds the stall clock, so a request nobody answers stalls like a paused task. A capped wait stops counting as waiting once its last check is spent.",
   "supersedes": [],
+  "title": "Declared waits on AR's surfaces",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
+    "at": "2026-11-30T22:44:21+01:00",
+    "by": "agent",
     "effort": "unknown",
     "harness": "unknown",
-    "leaf": "261112-BUG-L20",
+    "leaf": "261112-BUG-L76",
     "model": "unknown",
-    "operation": "state-conversion",
     "role": "unknown",
     "seat": "unknown",
     "task": "261112-BUG",
     "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
+      "effort": "no launch receipt of the caller was found",
+      "harness": "no launch receipt of the caller was found",
+      "model": "no launch receipt of the caller was found",
+      "role": "this tool server was not launched for an agent",
+      "seat": "this tool server was not launched for an agent"
     }
   }
 }

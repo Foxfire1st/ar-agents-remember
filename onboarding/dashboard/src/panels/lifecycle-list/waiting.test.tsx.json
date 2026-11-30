@@ -1,10 +1,29 @@
 {
   "path": "dashboard/src/panels/lifecycle-list/waiting.test.tsx",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "e3fbdb5a7f4c783e4b3e0e573b3203f45866043b",
+        "content": "sha256:d05bbe4f587ba36a96d99c4b14bf7acaa892c2ef131d29c830252ca001c43b35",
+        "locator": {
+          "kind": "symbol",
+          "name": "names the agent a seat waits on, with no check"
+        }
+      },
+      "facet": "The dashboard names the awaited agent and shows no check clause for it.",
+      "id": "PRF-9QD7M3",
+      "invariant": "INV-3WWG5K",
+      "origin": {
+        "handoffEntry": "BUG-R76@v1 §4 surfaces",
+        "leaf": "261112-BUG-L76"
+      }
+    }
+  ],
   "realizes": [
     {
       "anchor": {
-        "blob": "1507226d88986bffb8a8561058f7ab421d29ee9d",
-        "content": "sha256:253ececa6ec6f4b64383457071a79a109432bdf1af6a0f89959ebf2dacd1871f",
+        "blob": "e3fbdb5a7f4c783e4b3e0e573b3203f45866043b",
+        "content": "sha256:d8c026fe53201561b3d804251ca93bd8ee125ccb669aa5f825145266435f5d1a",
         "locator": {
           "kind": "file"
         }
@@ -25,7 +44,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1507226d88986bffb8a8561058f7ab421d29ee9d",
+            "blob": "e3fbdb5a7f4c783e4b3e0e573b3203f45866043b",
             "content": "sha256:ae4ba882a8b0c73537d3c8d8819f5c5f86cc06009fc4a73099c59b120c6e2a21",
             "locator": {
               "kind": "symbol",
@@ -41,7 +60,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1507226d88986bffb8a8561058f7ab421d29ee9d",
+            "blob": "e3fbdb5a7f4c783e4b3e0e573b3203f45866043b",
             "content": "sha256:5fbc6406e0af0f8a25d6c8e616df3ca598d98809e4a50c443d5e49b00563bbcd",
             "locator": {
               "end": 68,
@@ -58,7 +77,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1507226d88986bffb8a8561058f7ab421d29ee9d",
+            "blob": "e3fbdb5a7f4c783e4b3e0e573b3203f45866043b",
             "content": "sha256:4898459a4c9e78ed680ea9a3b9abd0f7d754d0f2f0dad3b8ae851906901ee174",
             "locator": {
               "end": 76,
@@ -75,12 +94,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1507226d88986bffb8a8561058f7ab421d29ee9d",
+            "blob": "e3fbdb5a7f4c783e4b3e0e573b3203f45866043b",
             "content": "sha256:2d5c1bcc453c6cb7525802d60a0755c9fb7aa88701f3e7bbcf7d5d0c330fa77d",
             "locator": {
-              "end": 89,
+              "end": 106,
               "kind": "line_range",
-              "start": 78
+              "start": 95
             }
           },
           "kind": "test"
@@ -92,12 +111,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1507226d88986bffb8a8561058f7ab421d29ee9d",
+            "blob": "e3fbdb5a7f4c783e4b3e0e573b3203f45866043b",
             "content": "sha256:3f9b682c86cdfc2aeb2af36b8becb8cca3bfecb5baf7836cdf4a8f12249fb41e",
             "locator": {
-              "end": 97,
+              "end": 114,
               "kind": "line_range",
-              "start": 91
+              "start": 108
             }
           },
           "kind": "test"
@@ -109,8 +128,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ef873d0fce95d4c8be313f68c176497834eb29d2",
-            "content": "sha256:829cb56b11978fe6f13d768b08b527b44fac939c5b99f6c80045a1739e41eb7a",
+            "blob": "6f7ce2d9e29b03bb657052228791eb234004e6be",
+            "content": "sha256:c1a5592b69f8108d10e09d717ab74eca92b4379c0931c45ffb265a6ab413af0c",
             "locator": {
               "kind": "symbol",
               "name": "waitWhat"
@@ -126,8 +145,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ef873d0fce95d4c8be313f68c176497834eb29d2",
-            "content": "sha256:4064589400818a173ac473a762571e3a8b05ed09369c87dba09d877fba6bde1d",
+            "blob": "6f7ce2d9e29b03bb657052228791eb234004e6be",
+            "content": "sha256:d61040abf8155532d24da3dfd8e3aa89f6c28945cc4c299f88e5479306704cc5",
             "locator": {
               "kind": "symbol",
               "name": "waitLines"

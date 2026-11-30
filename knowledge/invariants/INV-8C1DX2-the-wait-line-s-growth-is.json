@@ -1,0 +1,53 @@
+{
+  "admission": {
+    "criteria": [
+      "prevents_costly_mistake"
+    ],
+    "justification": "The rule guards the ceiling constants and each leaf's decision record; no test can prove a decision was the developer's, so no test or multi-file guard is claimed."
+  },
+  "applicability": "Every role-capsule token ceiling in mcp/src/agents_remember/application/role_capsules/wire_budget.py.",
+  "conditions": [
+    "WIRE_TOKEN_CEILINGS holds the nine default launch pairs and COMPILED_CAPSULE_TOKEN_CEILINGS covers the 37 matrix keys.",
+    "A leaf that grows a capsule past a ceiling names the developer's decision in its task document and records the new value beside the measured count.",
+    "A ceiling changes only on a decision the developer gave."
+  ],
+  "exclusions": [
+    "A capsule's content and length below its ceiling, which the capsule skill owns."
+  ],
+  "id": "INV-8C1DX2",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "Measured 2,623/2,622 capsule and 3,019/3,019/3,014/2,519/2,519 wire tokens; leaf decision log entries 2026-11-30T17:47 and 17:58",
+        "the reviewer's M1 findings against tree 0d19dcb2"
+      ],
+      "path": "handoff.json"
+    },
+    "handoffEntry": "D1112 D1113 D1114 ceilings",
+    "leaf": "261112-BUG-L76",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Only the developer sets or raises a role-capsule token ceiling. The ceilings live in `wire_budget.py`: the nine default launch pairs' fresh base prompt ceilings and the 37-key compiled capsule ceilings. A leaf that grows a capsule beyond a ceiling names the developer's decision in its task document and records the new value beside the measured count; no ceiling changes without that decision.",
+  "supersedes": [],
+  "title": "Role-capsule token ceilings are set by the developer",
+  "writer": {
+    "at": "2026-11-30T22:44:21+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "unknown",
+    "leaf": "261112-BUG-L76",
+    "model": "unknown",
+    "role": "unknown",
+    "seat": "unknown",
+    "task": "261112-BUG",
+    "unknown": {
+      "effort": "no launch receipt of the caller was found",
+      "harness": "no launch receipt of the caller was found",
+      "model": "no launch receipt of the caller was found",
+      "role": "this tool server was not launched for an agent",
+      "seat": "this tool server was not launched for an agent"
+    }
+  }
+}

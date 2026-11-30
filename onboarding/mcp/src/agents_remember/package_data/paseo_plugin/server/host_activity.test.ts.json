@@ -135,12 +135,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5bda2d7f40dcba7b16d3c89a272965b7e82dec75",
+            "blob": "794bfaec98b777df5517090ed703717682d02e20",
             "content": "sha256:f616649353165bd6f9eb30f39d61bfa825c2383ec2b65df9c07e01d507e488f7",
             "locator": {
-              "end": 560,
+              "end": 591,
               "kind": "line_range",
-              "start": 537
+              "start": 568
             },
             "path": "mcp/tests/test_task_entries.py"
           },
