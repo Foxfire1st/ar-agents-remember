@@ -31,6 +31,7 @@ The contributor guide prescribes renewal for instruction facts and the generated
 - The contributor guide gives the command for instruction facts and the generated skills and tool-details copies, with a read-only check mode. [4]
 
 
+
 - The skills reference names the exact renewal command for the generated skills copy and points to the contributor rules. [5]
 - The release checklist requires a clean renewal check and current instruction facts and package copies, including tool-details. [6]
 - The hook checks projection, skills and runtime copies. Skills use the instruction renewal command. [7]

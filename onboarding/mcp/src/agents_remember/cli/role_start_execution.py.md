@@ -18,6 +18,7 @@ The context-local fallback permits broken review evidence to be read diagnostica
 
 ## Evidence
 
+
 - Exact replay precedes fresh preparation (including `owning_architect_id` lookup for a parented Manager) and validated successor reservation. [1]
 - The diagnostic scope resets on exit. [2]
 - Validated alternatives may infer a base holder without interrupt permission. [3]

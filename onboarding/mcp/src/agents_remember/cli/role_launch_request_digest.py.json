@@ -1,0 +1,25 @@
+{
+  "path": "mcp/src/agents_remember/cli/role_launch_request_digest.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "e968306aa83a0489b99443283020cc806414a50f",
+        "content": "sha256:13e32c77e1eeff690dbbe2c1b8bcd3eac80c55debd9ff9d9fbe917a185dabf36",
+        "locator": {
+          "kind": "symbol",
+          "name": "request_digest"
+        }
+      },
+      "id": "RLZ-X20545",
+      "invariant": "INV-YDDMGJ",
+      "origin": {
+        "handoffEntry": "E-YDDMGJ-REAL",
+        "leaf": "261130-FEA-L1"
+      },
+      "rationale": "The request digest now lives in its own module and still drops an empty feature map.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {},
+  "schema": "ar-onboarding-file/v1"
+}

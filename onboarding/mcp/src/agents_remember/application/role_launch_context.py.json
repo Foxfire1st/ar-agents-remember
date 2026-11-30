@@ -23,6 +23,24 @@
     {
       "anchor": {
         "blob": "e99cbd8edad10a663933895a4feaf2c6aeb2b18a",
+        "content": "sha256:8f47a2e4df3ed63c0461a72826e3e7052722a74aedc75808c51253f2e102c54e",
+        "locator": {
+          "kind": "symbol",
+          "name": "PARENTLESS_START_SELECTIONS"
+        }
+      },
+      "id": "RLZ-G0AN9Z",
+      "invariant": "INV-85VB61",
+      "origin": {
+        "handoffEntry": "E-85VB61",
+        "leaf": "261130-FEA-L1"
+      },
+      "rationale": "The table names the roles a dashboard start may launch without a parent.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "e99cbd8edad10a663933895a4feaf2c6aeb2b18a",
         "content": "sha256:c34329895afbe23e7aac751cb15de83764427ecd6345def0b2a93525405134dd",
         "locator": {
           "kind": "symbol",
@@ -165,6 +183,24 @@
       },
       "rationale": "The table declares which selections a parentless start accepts; its sprint entries are optional and its master rows are the shape a standalone master uses.",
       "role": "unclassified"
+    },
+    {
+      "anchor": {
+        "blob": "e99cbd8edad10a663933895a4feaf2c6aeb2b18a",
+        "content": "sha256:c34329895afbe23e7aac751cb15de83764427ecd6345def0b2a93525405134dd",
+        "locator": {
+          "kind": "symbol",
+          "name": "parentless_selection_violation"
+        }
+      },
+      "id": "RLZ-Z1AAT7",
+      "invariant": "INV-85VB61",
+      "origin": {
+        "handoffEntry": "E-85VB61",
+        "leaf": "261130-FEA-L1"
+      },
+      "rationale": "The dashboard's parentless selection table still admits the free seats it controls.",
+      "role": "enforcement"
     }
   ],
   "references": {

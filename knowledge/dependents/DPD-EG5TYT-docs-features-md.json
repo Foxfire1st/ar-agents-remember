@@ -1,25 +1,24 @@
 {
   "confirmed": {
-    "codeTree": "a984937cc69ffe98b99e16153368d00cb55da34a",
-    "commit": "240837bff2cb0e7e55a2ff144963dfa7d316eba1",
+    "codeTree": "a449006453aa3f03806efc553240200f6daa7482",
+    "commit": "757ddbffc0020237d662492f47e4986585e8667f",
     "role": "curator",
-    "statement": "Re-read docs/features.md at LRL-R07: its knowledge-index paragraph now scopes age-and-budget eviction to every index file and states the build's bounded parse store, its blob-path-model reuse keys, its own least-recently-used bound and its store-failure miss; the earlier budget, attribution and eviction statements remain current, and the 4,000-token exception passage at lines 421-423 is unchanged, so the open deferral is re-deferred.",
-    "task": "261128-LRL-L7",
+    "statement": "Audited docs/features.md at this leaf's candidate: the feature account now says the launcher starts Bootstrap and warns about an old registration; the feature list remains accurate.",
+    "task": "261130-FEA-L1",
     "uncommitted": true
   },
   "deferrals": [
     {
       "condition": {
-        "file": "docs/features.md",
-        "note": "Re-deferred until the Features-level exception ceiling is documented or its paragraph changes."
+        "file": "docs/features.md"
       },
-      "createdAt": "2026-11-30T05:31:51.022485Z",
-      "createdByLeaf": "261128-LRL-L7",
-      "fileBlob": "5febdecbe99c90b7051375c74b5d5f6848552b71",
-      "id": "DFR-68B74D",
+      "createdAt": "2026-11-30T21:26:23.320852Z",
+      "createdByLeaf": "261130-FEA-L1",
+      "fileBlob": "b3949efa1e38353d2a1e78b8a0a1dca8d4021f5a",
+      "id": "DFR-9EM54S",
       "owner": "261112-KNO",
       "passage": "docs/features.md lines 421-423: the 4,000-token knowledge_read exception ceiling remains unstated in the public tool contract narrative.",
-      "reason": "The Features-level knowledge_read exception ceiling of 4,000 tokens is unchanged; LRL-R07 changed the knowledge-index paragraph above it, so the deferral moves to the new document blob."
+      "reason": "This leaf changed the watched document only outside the deferred passage; re-defer it onto this leaf's candidate blob."
     }
   ],
   "document": "docs/features.md",
@@ -32,7 +31,7 @@
     "leaf": "260928-MIK-L188",
     "task": "260928-MIK"
   },
-  "revision": 44,
+  "revision": 45,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -233,7 +232,7 @@
       "path": "mcp/src/agents_remember/memory/carryover_evidence.py"
     },
     {
-      "blob": "db98b24ece4db859be7ae59e4702eb4aacbc9f9e",
+      "blob": "08f73604be1d5983fb54570ca5a5850cbd5f5ff4",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_role_start.py"
     },
@@ -315,15 +314,15 @@
     }
   ],
   "writer": {
-    "at": "2026-11-30T06:31:49+01:00",
+    "at": "2026-11-30T22:26:17+01:00",
     "by": "agent",
     "effort": "unknown",
     "harness": "hermes",
-    "leaf": "261128-LRL-L7",
-    "model": "deepseek:deepseek-flash",
+    "leaf": "261130-FEA-L1",
+    "model": "opencode-go:deepseek-v4.1-flash",
     "role": "curator",
-    "seat": "29cba5fa-0b5a-55b7-bbb5-a9394b841b61",
-    "task": "261128-LRL",
+    "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+    "task": "261130-FEA",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"
     }

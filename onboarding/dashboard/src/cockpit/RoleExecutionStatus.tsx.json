@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "8434598e9ac8d189927a8bed217cf6eee18dca61",
-        "content": "sha256:83d308d6473ef4b17e4fbde94e68db79a5bbee6de2261e04fbc8c6f1ed22c673",
+        "blob": "3465ebd58ff3feee0b23c89ade590492b7a23311",
+        "content": "sha256:ca794ccea9e8777ca669a57b5284b83b49233f709c89fe795f417a5ab5ef860f",
         "locator": {
           "kind": "symbol",
           "name": "RoleExecutionStatus"
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "8434598e9ac8d189927a8bed217cf6eee18dca61",
-        "content": "sha256:83d308d6473ef4b17e4fbde94e68db79a5bbee6de2261e04fbc8c6f1ed22c673",
+        "blob": "3465ebd58ff3feee0b23c89ade590492b7a23311",
+        "content": "sha256:ca794ccea9e8777ca669a57b5284b83b49233f709c89fe795f417a5ab5ef860f",
         "locator": {
           "kind": "symbol",
           "name": "RoleExecutionStatus"
@@ -39,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "8434598e9ac8d189927a8bed217cf6eee18dca61",
-        "content": "sha256:83d308d6473ef4b17e4fbde94e68db79a5bbee6de2261e04fbc8c6f1ed22c673",
+        "blob": "3465ebd58ff3feee0b23c89ade590492b7a23311",
+        "content": "sha256:ca794ccea9e8777ca669a57b5284b83b49233f709c89fe795f417a5ab5ef860f",
         "locator": {
           "kind": "symbol",
           "name": "RoleExecutionStatus"
@@ -94,16 +94,14 @@
       ]
     },
     "3": {
-      "note": "File-local implementation of the stated contract; caller-owned effects and governing workflow are separate evidence.\n\nAnchor: L7–L37",
+      "note": "File-local implementation of the stated contract; caller-owned effects and governing workflow are separate evidence.",
       "targets": [
         {
           "anchor": {
-            "blob": "8434598e9ac8d189927a8bed217cf6eee18dca61",
-            "content": "sha256:a4a6f65116f3cfcc0f7d347f9bf169dbd04466f8c23b91dcdb2183b9cea45e6a",
+            "blob": "3465ebd58ff3feee0b23c89ade590492b7a23311",
+            "content": "sha256:b5379c5116d9e5b82c3370bbc491240c7b839e6a15263b2d75264a2a827ce738",
             "locator": {
-              "end": 37,
-              "kind": "line_range",
-              "start": 7
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -111,16 +109,14 @@
       ]
     },
     "4": {
-      "note": "File-local implementation of the stated contract; caller-owned effects and governing workflow are separate evidence.\n\nAnchor: L40–L58",
+      "note": "File-local implementation of the stated contract; caller-owned effects and governing workflow are separate evidence.",
       "targets": [
         {
           "anchor": {
-            "blob": "8434598e9ac8d189927a8bed217cf6eee18dca61",
-            "content": "sha256:09a74254b1df03861a4dcfd99f714a2fa034a9c8728bdcf1bd73b04f44a7ac9e",
+            "blob": "3465ebd58ff3feee0b23c89ade590492b7a23311",
+            "content": "sha256:b5379c5116d9e5b82c3370bbc491240c7b839e6a15263b2d75264a2a827ce738",
             "locator": {
-              "end": 58,
-              "kind": "line_range",
-              "start": 40
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -128,15 +124,14 @@
       ]
     },
     "5": {
-      "note": "Current source owner or exact assertion described above.",
+      "note": "Current source owner or exact assertion described above.\n\nAnchor: RoleExecutionStatus",
       "targets": [
         {
           "anchor": {
-            "blob": "8434598e9ac8d189927a8bed217cf6eee18dca61",
-            "content": "sha256:83d308d6473ef4b17e4fbde94e68db79a5bbee6de2261e04fbc8c6f1ed22c673",
+            "blob": "3465ebd58ff3feee0b23c89ade590492b7a23311",
+            "content": "sha256:b5379c5116d9e5b82c3370bbc491240c7b839e6a15263b2d75264a2a827ce738",
             "locator": {
-              "kind": "symbol",
-              "name": "RoleExecutionStatus"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -148,7 +143,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8434598e9ac8d189927a8bed217cf6eee18dca61",
+            "blob": "3465ebd58ff3feee0b23c89ade590492b7a23311",
             "content": "sha256:81fb217aa26fb64007a69745111526017203626095fe453716bee72d10139d08",
             "locator": {
               "kind": "symbol",

@@ -25,4 +25,5 @@ Tours Agents Remember's product capabilities—mirrored cards, sidecars, knowled
 - Knowledge retrieval routes with `read_ar_files` brief-to-compact row degradation and 11-view text-bearing `knowledge_read` (`impact`, `search`, `records`, and compact `dependent` triage). [2]
 
 
+
 - MCP tool server read-only versus mutating trust boundaries, role-scoped allowlists, fail-closed bindings, lossless schema compaction, Poka-Yoke refusal pointers, answer token bounds, and tool-log locations. [3]

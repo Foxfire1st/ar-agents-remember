@@ -40,4 +40,5 @@ Role sections cover all eight non-Bootstrap roles with anti-overreach boundaries
 
 
 
+
 - The knowledge-use detail names `briefs/<path>.md` under the memory root. The Worker role directs the pre-edit brief read. Fuller runtime rows can include rule text. Compact rows can retain a pointer even when the saved brief is missing. [8]

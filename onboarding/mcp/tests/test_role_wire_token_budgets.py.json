@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "4b5ae391947d790d65e8b1db7f22768055d8a18d",
+        "blob": "8cb89b100474561f3ed00a8adcf4ecc4561f7529",
         "content": "sha256:bdc1bb78f49c076fabb30a1d6c2c17884a1d8116d2cc11d50083e10b3d458a09",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "4b5ae391947d790d65e8b1db7f22768055d8a18d",
+        "blob": "8cb89b100474561f3ed00a8adcf4ecc4561f7529",
         "content": "sha256:9c1e6bd7df6048e946e9bedc46a81e0d92241262e06bb87eee542ddacde78f90",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "4b5ae391947d790d65e8b1db7f22768055d8a18d",
+        "blob": "8cb89b100474561f3ed00a8adcf4ecc4561f7529",
         "content": "sha256:2b586aa307f25e74c68d833793298d3b6b03df159684d8aa0a3529b85a98bfc5",
         "locator": {
           "kind": "symbol",
@@ -54,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "4b5ae391947d790d65e8b1db7f22768055d8a18d",
+        "blob": "8cb89b100474561f3ed00a8adcf4ecc4561f7529",
         "content": "sha256:90863487bc35529aa7a3b0cf5e59ef14f2194d8e3d7be424a5b73316fe0488c3",
         "locator": {
           "kind": "symbol",
@@ -71,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "4b5ae391947d790d65e8b1db7f22768055d8a18d",
+        "blob": "8cb89b100474561f3ed00a8adcf4ecc4561f7529",
         "content": "sha256:97aafadbfed205a71e72fbd6572bd61cb47c274f115fd8b93285e26aeafa595c",
         "locator": {
           "kind": "symbol",
@@ -88,7 +88,7 @@
     },
     {
       "anchor": {
-        "blob": "4b5ae391947d790d65e8b1db7f22768055d8a18d",
+        "blob": "8cb89b100474561f3ed00a8adcf4ecc4561f7529",
         "content": "sha256:754c5ed0108e58123b06248737181e4af64b2732b7a9826ef964ccdac0adda77",
         "locator": {
           "kind": "symbol",
@@ -105,7 +105,7 @@
     },
     {
       "anchor": {
-        "blob": "4b5ae391947d790d65e8b1db7f22768055d8a18d",
+        "blob": "8cb89b100474561f3ed00a8adcf4ecc4561f7529",
         "content": "sha256:f3986c8df48f48981c6a28e7759cca28df77b61529e66945ac481a42167cc69d",
         "locator": {
           "kind": "symbol",
@@ -122,7 +122,7 @@
     },
     {
       "anchor": {
-        "blob": "4b5ae391947d790d65e8b1db7f22768055d8a18d",
+        "blob": "8cb89b100474561f3ed00a8adcf4ecc4561f7529",
         "content": "sha256:425d54709491cddcb98f70d5dc1a9bd8f15b8bff8aaaed1df810e6d50bc1ab9d",
         "locator": {
           "kind": "symbol",
@@ -139,7 +139,7 @@
     },
     {
       "anchor": {
-        "blob": "4b5ae391947d790d65e8b1db7f22768055d8a18d",
+        "blob": "8cb89b100474561f3ed00a8adcf4ecc4561f7529",
         "content": "sha256:8b3a322493372b32ddf70b709f2a06617d93f9471e7ebc2ef2763d6060c72aec",
         "locator": {
           "kind": "symbol",
@@ -156,7 +156,7 @@
     },
     {
       "anchor": {
-        "blob": "4b5ae391947d790d65e8b1db7f22768055d8a18d",
+        "blob": "8cb89b100474561f3ed00a8adcf4ecc4561f7529",
         "content": "sha256:8874451040e0826450dcce93250c33f473f7af7b9c17763ce5d8f87b7d698010",
         "locator": {
           "kind": "symbol",
@@ -173,7 +173,7 @@
     },
     {
       "anchor": {
-        "blob": "4b5ae391947d790d65e8b1db7f22768055d8a18d",
+        "blob": "8cb89b100474561f3ed00a8adcf4ecc4561f7529",
         "content": "sha256:0c632ca8f145e3f929ac4c2aab0254e78e31f4412246b76d4b31bbda9d387669",
         "locator": {
           "kind": "symbol",
@@ -190,7 +190,7 @@
     },
     {
       "anchor": {
-        "blob": "4b5ae391947d790d65e8b1db7f22768055d8a18d",
+        "blob": "8cb89b100474561f3ed00a8adcf4ecc4561f7529",
         "content": "sha256:717e287768ebb540a5d2b3b0ff25053ef11ebcb0ae2785ae0427ee5d81321e36",
         "locator": {
           "kind": "symbol",
@@ -207,7 +207,7 @@
     },
     {
       "anchor": {
-        "blob": "4b5ae391947d790d65e8b1db7f22768055d8a18d",
+        "blob": "8cb89b100474561f3ed00a8adcf4ecc4561f7529",
         "content": "sha256:90863487bc35529aa7a3b0cf5e59ef14f2194d8e3d7be424a5b73316fe0488c3",
         "locator": {
           "kind": "symbol",
@@ -224,7 +224,7 @@
     },
     {
       "anchor": {
-        "blob": "4b5ae391947d790d65e8b1db7f22768055d8a18d",
+        "blob": "8cb89b100474561f3ed00a8adcf4ecc4561f7529",
         "content": "sha256:bdc1bb78f49c076fabb30a1d6c2c17884a1d8116d2cc11d50083e10b3d458a09",
         "locator": {
           "kind": "symbol",
@@ -241,7 +241,7 @@
     },
     {
       "anchor": {
-        "blob": "4b5ae391947d790d65e8b1db7f22768055d8a18d",
+        "blob": "8cb89b100474561f3ed00a8adcf4ecc4561f7529",
         "content": "sha256:717e287768ebb540a5d2b3b0ff25053ef11ebcb0ae2785ae0427ee5d81321e36",
         "locator": {
           "kind": "symbol",
@@ -258,7 +258,7 @@
     },
     {
       "anchor": {
-        "blob": "4b5ae391947d790d65e8b1db7f22768055d8a18d",
+        "blob": "8cb89b100474561f3ed00a8adcf4ecc4561f7529",
         "content": "sha256:bdc1bb78f49c076fabb30a1d6c2c17884a1d8116d2cc11d50083e10b3d458a09",
         "locator": {
           "kind": "symbol",
@@ -275,8 +275,8 @@
     },
     {
       "anchor": {
-        "blob": "4b5ae391947d790d65e8b1db7f22768055d8a18d",
-        "content": "sha256:acaca9468c87ac2ea20e0fc8cfd468a2e12eb3253340c8121e9be06e81b272ba",
+        "blob": "8cb89b100474561f3ed00a8adcf4ecc4561f7529",
+        "content": "sha256:a3ce1d391a1ff5d4c48d7dd6fbc06c347df0924d0feedfded083eae972ba34f8",
         "locator": {
           "kind": "symbol",
           "name": "WireTokenBudgetMatrixTests.test_conditional_first_read_dedup_and_four_case_developer_question_route"
@@ -292,7 +292,7 @@
     },
     {
       "anchor": {
-        "blob": "4b5ae391947d790d65e8b1db7f22768055d8a18d",
+        "blob": "8cb89b100474561f3ed00a8adcf4ecc4561f7529",
         "content": "sha256:bdc1bb78f49c076fabb30a1d6c2c17884a1d8116d2cc11d50083e10b3d458a09",
         "locator": {
           "kind": "symbol",
@@ -309,7 +309,7 @@
     },
     {
       "anchor": {
-        "blob": "4b5ae391947d790d65e8b1db7f22768055d8a18d",
+        "blob": "8cb89b100474561f3ed00a8adcf4ecc4561f7529",
         "content": "sha256:90863487bc35529aa7a3b0cf5e59ef14f2194d8e3d7be424a5b73316fe0488c3",
         "locator": {
           "kind": "symbol",
@@ -326,7 +326,7 @@
     },
     {
       "anchor": {
-        "blob": "4b5ae391947d790d65e8b1db7f22768055d8a18d",
+        "blob": "8cb89b100474561f3ed00a8adcf4ecc4561f7529",
         "content": "sha256:3209ea7629079ec7d54aaf1cfcddc0888d2244eea876b68156f6b7f6da65c5fd",
         "locator": {
           "kind": "symbol",
@@ -343,7 +343,7 @@
     },
     {
       "anchor": {
-        "blob": "4b5ae391947d790d65e8b1db7f22768055d8a18d",
+        "blob": "8cb89b100474561f3ed00a8adcf4ecc4561f7529",
         "content": "sha256:d7038f51fefd617d32300cd32de95d032d3c801aa315246d17524c816afffbf3",
         "locator": {
           "kind": "symbol",
@@ -366,7 +366,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4b5ae391947d790d65e8b1db7f22768055d8a18d",
+            "blob": "8cb89b100474561f3ed00a8adcf4ecc4561f7529",
             "content": "sha256:b960be80b31ff6f0174f2ca0122924b6caccf73dabc4883ae5f4a565eb7cab2e",
             "locator": {
               "kind": "symbol",
@@ -382,7 +382,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4b5ae391947d790d65e8b1db7f22768055d8a18d",
+            "blob": "8cb89b100474561f3ed00a8adcf4ecc4561f7529",
             "content": "sha256:3209ea7629079ec7d54aaf1cfcddc0888d2244eea876b68156f6b7f6da65c5fd",
             "locator": {
               "kind": "symbol",
@@ -394,15 +394,14 @@
       ]
     },
     "3": {
-      "note": "`WireTokenBudgetMatrixTests` gates all 8 default fresh base launch pairs against `WIRE_TOKEN_CEILINGS` (with deterministic repeat checks), held opening prefixes against `WIRE_TOKEN_CEILINGS` and 1,000-character bounded appendix offload (including multi-byte Unicode and negative over-ceiling rejection), 8-pair KV static prefix byte equality, four-case `host.developerQuestionRoute`, and direct/held offload boundaries.",
+      "note": "`WireTokenBudgetMatrixTests` gates all 8 default fresh base launch pairs against `WIRE_TOKEN_CEILINGS` (with deterministic repeat checks), held opening prefixes against `WIRE_TOKEN_CEILINGS` and 1,000-character bounded appendix offload (including multi-byte Unicode and negative over-ceiling rejection), 8-pair KV static prefix byte equality, four-case `host.developerQuestionRoute`, and direct/held offload boundaries.\n\nAnchor: WireTokenBudgetMatrixTests",
       "targets": [
         {
           "anchor": {
-            "blob": "4b5ae391947d790d65e8b1db7f22768055d8a18d",
-            "content": "sha256:c05e1631dd74c53459927577650384c35d6fde40a9e16ac352ea090076b3f6aa",
+            "blob": "8cb89b100474561f3ed00a8adcf4ecc4561f7529",
+            "content": "sha256:a2a7e611f7c9290dd6d5b84699ae20e61c140fee3e62fa1db7d2ad4f2306eb47",
             "locator": {
-              "kind": "symbol",
-              "name": "WireTokenBudgetMatrixTests"
+              "kind": "file"
             }
           },
           "kind": "test"

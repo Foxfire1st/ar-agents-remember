@@ -22,4 +22,5 @@ The shared field wrapper establishes the grid, auto basis and minimum width. Age
 - The shared field uses a grid wrapper. The two override variants have the same shrink factor, with different caps and wide-viewport minimum widths. [1]
 
 
+
 - The row wraps its child controls. [2]

@@ -20,6 +20,7 @@ Messages carry the request and artifact locations; files carry evidence and verd
 
 - Filing and receipt searches use their actual shared-task and transcript scopes. [3]
 
+
 - Held receipts and withdrawal of a superseded held message are governed by the shared authority file. [4]
 
 - Seats continue step to step and wave to wave in one turn without waiting for a new Manager go, ending only at verdict/handover, a named wait, or nearly full context. [5]

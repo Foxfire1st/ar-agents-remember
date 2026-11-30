@@ -5,15 +5,14 @@
     ],
     "justification": "Keeping dispatch as a fallback or accepting a broader unbound selection creates a second launch authority."
   },
-  "applicability": "Unbound MCP role_start and the dashboard's parentless start selection.",
+  "applicability": "An unbound tool server calling role_start or role_message, and the dashboard's parentless start selection.",
   "conditions": [
-    "Both use the same admitted selection table and role settings.",
-    "An Architect's start names no document argument; the durable sprint prose carries the request.",
-    "Unbound role_message remains refused and the started agent has no fabricated parent."
+    "The refusal carries caller-has-no-binding and names the dashboard's role launcher as the only next action.",
+    "The dashboard's parentless selection table still governs which roles may start without a parent.",
+    "No agent is created, no parent is fabricated, and no replacement is accepted from an unbound caller."
   ],
   "exclusions": [
-    "The unbound MCP role_start tool accepts no caller-chosen permission mode or pasted launch brief and uses the existing host launch function.",
-    "The dashboard can carry its own explicit mode through the same host launch function."
+    "A bound role agent's role_start, which keeps its existing caller and target rules."
   ],
   "id": "INV-85VB61",
   "origin": {
@@ -27,27 +26,23 @@
     "leaf": "260928-MIK-L113",
     "task": "260928-MIK"
   },
-  "revision": 2,
+  "revision": 3,
   "schema": "ar-invariant/v1",
-  "statement": "A `role_start` from a tool server without a binding is carried out by the dashboard's own start function under the same checks, for the selections of one table of what may be started without a parent; an Architect is started without a document, and `role_message` from such a server stays refused.",
+  "statement": "A tool server that no AR role launch started refuses `role_start` with `caller-has-no-binding` and a pointer to the dashboard; every free seat, Bootstrap included, starts from the dashboard role launcher, and `role_message` from such a server stays refused.",
   "supersedes": [],
+  "title": "Unbound role_start refuses with the dashboard pointer",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
+    "at": "2026-11-30T22:11:46+01:00",
+    "by": "agent",
     "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "261112-BUG-L11",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "261112-BUG",
+    "harness": "hermes",
+    "leaf": "261130-FEA-L1",
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "role": "curator",
+    "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+    "task": "261130-FEA",
     "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
+      "effort": "the launch receipt does not hold the effort"
     }
   }
 }

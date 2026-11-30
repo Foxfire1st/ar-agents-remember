@@ -240,6 +240,7 @@ The curator role's `tools` list requests `knowledge_write` beside `knowledge_rea
 - The core-source map's lifecycle-frame entry names task worktree records and the landing chain's lifecycle, not session adoption; the lifecycle-frame source points to the public worktree_start, worktree_attach and terminal-lifecycle references. [4]
 
 
+
 - The manifest retains canonical Investigator with ten declared tool IDs, matching its allowlist entry, and separately names Bootstrap; the current public LauncherRole roster has nine canonical roles plus the system-specialist alias, not a second Investigator role. [14]
 
 

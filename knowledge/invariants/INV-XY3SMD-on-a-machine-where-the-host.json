@@ -1,0 +1,49 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations"
+    ],
+    "justification": "The rule joins the options route, the first-run provision, the fresh host block and the launcher row; a local guard on any one cannot keep the catalog the host's own."
+  },
+  "applicability": "A Bootstrap launcher options request when the host is absent or unreachable, or when its answer holds no real catalog.",
+  "conditions": [
+    "Only Bootstrap takes the cold provision; every other role still refuses a missing host.",
+    "After provisioning, the host's catalog is read again until it names agents and an available default, up to 120 seconds.",
+    "The fresh runtime block names a provider entry for each ACP harness command installed on the machine and none for an absent command."
+  ],
+  "exclusions": [
+    "A configured host that fails for another reason.",
+    "A static catalog or a first start fixed to a host default."
+  ],
+  "id": "INV-XY3SMD",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "Requirement FEA-R01-v1 item 2; BootstrapColdLauncherTests; fresh_host provider tests"
+      ],
+      "path": "261130-FEA-L1-curator-handoff"
+    },
+    "handoffEntry": "E-COLD",
+    "leaf": "261130-FEA-L1",
+    "task": "261130-FEA"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "On a machine where the host is absent or unreachable, Bootstrap's first launcher view runs the same first-run provision the cold start runs — the scaffold, the runtime block once and the host — and then answers with the host's real harness, model, effort and mode catalog; a bridge failure that is not an absent or unreachable runtime provisions nothing.",
+  "supersedes": [],
+  "title": "The cold Bootstrap view installs the host and reads its choices",
+  "writer": {
+    "at": "2026-11-30T22:11:46+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261130-FEA-L1",
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "role": "curator",
+    "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+    "task": "261130-FEA",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

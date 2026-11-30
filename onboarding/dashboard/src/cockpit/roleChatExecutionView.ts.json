@@ -1,13 +1,32 @@
 {
   "path": "dashboard/src/cockpit/roleChatExecutionView.ts",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "caa31acfc6216dcacef66f4423c052aaebd7d897",
+        "content": "sha256:3c515ee7a8c88ce49ae3f172023187c33a4f26cec9b255511ad3ab241ec0ecd8",
+        "locator": {
+          "kind": "symbol",
+          "name": "resolveLauncherCatalog"
+        }
+      },
+      "id": "RLZ-TVX432",
+      "invariant": "INV-XY3SMD",
+      "origin": {
+        "handoffEntry": "E-COLD",
+        "leaf": "261130-FEA-L1"
+      },
+      "rationale": "The settled options answer carries coldStart and coldStartDetail to the row.",
+      "role": "support"
+    }
+  ],
   "references": {
     "1": {
       "note": "resolveRequestExecution is a current owner of the behavior described above.",
       "targets": [
         {
           "anchor": {
-            "blob": "048b32b6982011c16588c213c0e77d2c806b8886",
+            "blob": "caa31acfc6216dcacef66f4423c052aaebd7d897",
             "content": "sha256:d4a498189b572064fcd25cc36f014dbad368adb39c5ab29e02db8dccd069ec0c",
             "locator": {
               "kind": "symbol",
@@ -19,15 +38,14 @@
       ]
     },
     "2": {
-      "note": "resolveLauncherCatalog uses one settled options answer or the saved disk catalog, never merged inventories; pending display carries no role defaults and is not ready.",
+      "note": "resolveLauncherCatalog uses one settled options answer or the saved disk catalog, never merged inventories; pending display carries no role defaults and is not ready.\n\nAnchor: resolveLauncherCatalog",
       "targets": [
         {
           "anchor": {
-            "blob": "048b32b6982011c16588c213c0e77d2c806b8886",
-            "content": "sha256:f4f5b3713cde05e8dc0f2ab1deec608cc2d005d0cbd51835a1056a8df349c22a",
+            "blob": "caa31acfc6216dcacef66f4423c052aaebd7d897",
+            "content": "sha256:5173dd382e9f2366a30d00676fe35152f622bcb9355d13faa44293526a66bc37",
             "locator": {
-              "kind": "symbol",
-              "name": "resolveLauncherCatalog"
+              "kind": "file"
             }
           },
           "kind": "code"

@@ -4,8 +4,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "5c00de98823ae8d0ddbdd099bf55902a15dcf453",
-        "content": "sha256:df97cad78c77873d7101e258358c846543f712d98291b781d67f10916d6090db",
+        "blob": "7d683af08e6c03ed01997cd5badcd6eb096d6670",
+        "content": "sha256:ad8cec1971e1ebca144ddf5df12b0d6760b23fe4ba0246704898887eb08fbd6a",
         "locator": {
           "end": 22,
           "kind": "line_range",
@@ -20,160 +20,35 @@
       },
       "rationale": "The launcher reference is the text for a chat without a role. It answers research-only questions inline, writes the request into the sprint document, calls role_start once to start an Architect with no brief and no document, and tells the developer that the agent is in the dashboard and which sprint document holds the request.",
       "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "7d683af08e6c03ed01997cd5badcd6eb096d6670",
+        "content": "sha256:05279159a737e3c19903fb904805f54ec7f621d3b6368e34ebe25864935524f8",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-S9JRQB",
+      "invariant": "INV-85VB61",
+      "origin": {
+        "handoffEntry": "E-85VB61",
+        "leaf": "261130-FEA-L1"
+      },
+      "rationale": "The launcher prose routes every role start to the dashboard and states that no AR tool is called from the chat.",
+      "role": "presentation"
     }
   ],
   "references": {
-    "10": {
-      "note": "Only an explicitly developer-named role and task takes the bounded takeover route.",
+    "16": {
+      "note": "A chat outside Agents Remember takes no role, starts none and calls no AR tool; every seat starts from the dashboard role launcher.\n\nAnchor: `A chat outside Agents Remember`",
       "targets": [
         {
           "anchor": {
-            "blob": "5c00de98823ae8d0ddbdd099bf55902a15dcf453",
-            "content": "sha256:a4d1702b9c6a9b3ffecf65bdd1adc3379bcc11b77ce820a0553ce031ead44b66",
+            "blob": "7d683af08e6c03ed01997cd5badcd6eb096d6670",
+            "content": "sha256:f2f9731b5ed4bdc39682a0ea30f63b38cc723560f73b19a5a3ae0911c1da6b9c",
             "locator": {
-              "end": 30,
-              "kind": "line_range",
-              "start": 26
-            }
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "11": {
-      "note": "No other start or message route and no local work after start is permitted.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "5c00de98823ae8d0ddbdd099bf55902a15dcf453",
-            "content": "sha256:f5006efe88892423512fd1bd4f6060f6365541918aa37754acaf663afb43365c",
-            "locator": {
-              "end": 36,
-              "kind": "line_range",
-              "start": 32
-            }
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "12": {
-      "note": "The launcher remains outside roles because it is not a role seat.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "5c00de98823ae8d0ddbdd099bf55902a15dcf453",
-            "content": "sha256:65262dc7f264fa8b770af9f8507a60980867770dd40340f0dba03ff5cdf06914",
-            "locator": {
-              "end": 40,
-              "kind": "line_range",
-              "start": 38
-            }
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "13": {
-      "note": "The manifest retains ambient-launcher metadata outside the role registry; this is not the native routing-condition set. Anchor: `is_role`",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "e323af67d2e727ace06153d4365d98193d75eb44",
-            "content": "sha256:7ff90fe1949d4460c9e3194ffff4cba7453c9c642f5756423b1a5c9984660dfd",
-            "locator": {
-              "end": 621,
-              "kind": "line_range",
-              "start": 608
-            },
-            "path": "skills/l-01-agent-lifecycles/composition-manifest.json"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "14": {
-      "note": "The source assertions exclude launcher from roles, retain ambient metadata and separately check the two native routing conditions; this is not an executed PASS.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "be4b9527d49eb88b7d7b18cd4b519fbd054abf21",
-            "content": "sha256:e685768c8a9255765f66be0003aca7d1eeec7069e3441ec540bc025ad19b3ff1",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_manifest_resolves_every_role_and_operation_source"
-            },
-            "path": "mcp/tests/test_role_instruction_corpus.py"
-          },
-          "kind": "test"
-        }
-      ]
-    },
-    "15": {
-      "note": "Launch settings and host data supply an applicable permission mode at creation.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "5c00de98823ae8d0ddbdd099bf55902a15dcf453",
-            "content": "sha256:d76e0d20597041d95c519996a777c5f90064a60843304e5b896b4dd525a2af7d",
-            "locator": {
-              "end": 24,
-              "kind": "line_range",
-              "start": 15
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "a65274bcf7e6f1f6bfda666a0ff483e294b36a32",
-            "content": "sha256:f6cad09e64771c0562f477176bbac5e6e3164496fcb291278e0e64b4a8f49f9a",
-            "locator": {
-              "end": 115,
-              "kind": "line_range",
-              "start": 109
-            },
-            "path": "docs/roles.md"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "e46f280c0ee70f5f2fdce299c6493e9280827c3a",
-            "content": "sha256:03486b1da4a44c77a9cb965476fa8f9db5d3f0fbafdd3127ca21d3ee475ec203",
-            "locator": {
-              "end": 372,
-              "kind": "line_range",
-              "start": 355
-            },
-            "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
-            "content": "sha256:b0aedec5125e7a9ab2a347fbf26618023f1a8302ba3b7c6b309cbd0a0747ac5e",
-            "locator": {
-              "end": 450,
-              "kind": "line_range",
-              "start": 449
-            },
-            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "8": {
-      "note": "Unbound free chat has no role binding or worktree; research stays inline and does not become a role.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "5c00de98823ae8d0ddbdd099bf55902a15dcf453",
-            "content": "sha256:dd96ffced9938f6479df7a6238d4ba7175b6d2d01cd6d03b58771e6ceba94a3b",
-            "locator": {
-              "end": 11,
+              "end": 6,
               "kind": "line_range",
               "start": 1
             }
@@ -182,17 +57,51 @@
         }
       ]
     },
-    "9": {
-      "note": "Managed work is written into the sprint before one parentless Architect start without a brief or document reference.",
+    "17": {
+      "note": "Research questions are answered inline without a role, task document, worktree or task artifact.\n\nAnchor: `Answer research questions in the chat`",
       "targets": [
         {
           "anchor": {
-            "blob": "5c00de98823ae8d0ddbdd099bf55902a15dcf453",
-            "content": "sha256:0f78c458506581b75ef33747f35ca579bd78c7a56fba69143422008a190304e0",
+            "blob": "7d683af08e6c03ed01997cd5badcd6eb096d6670",
+            "content": "sha256:f0914777a578daabe3d343607fbb1b299fbd99c1d836f5b69b336aebc8c2d40e",
+            "locator": {
+              "end": 12,
+              "kind": "line_range",
+              "start": 8
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "18": {
+      "note": "Role work is routed to the dashboard launcher, and no `role_start`, `role_message` or other AR tool is called from the chat.\n\nAnchor: `Route role work to the dashboard`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7d683af08e6c03ed01997cd5badcd6eb096d6670",
+            "content": "sha256:93ac3428723b244b683e5111559401663abb0c4e9222072a3d43e36a022913b7",
             "locator": {
               "end": 24,
               "kind": "line_range",
-              "start": 13
+              "start": 14
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "19": {
+      "note": "The routing condition stays outside the role registry.\n\nAnchor: `Keep this routing condition outside the role registry`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7d683af08e6c03ed01997cd5badcd6eb096d6670",
+            "content": "sha256:27c7e24297b0fc841e39a8f78103a1f2bc1971ce20eafae07e9e344c7acfd868",
+            "locator": {
+              "end": 29,
+              "kind": "line_range",
+              "start": 26
             }
           },
           "kind": "code"

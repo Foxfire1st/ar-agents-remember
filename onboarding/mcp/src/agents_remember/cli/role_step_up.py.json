@@ -126,104 +126,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c812eb84e3b5c0f807f8f76389156aa1a5c1986f",
-            "content": "sha256:149fd7443497f82afe499c25f7426673b51f3d61b82458272b1a7dcbef842541",
-            "locator": {
-              "end": 74,
-              "kind": "line_range",
-              "start": 60
-            },
-            "path": "mcp/src/agents_remember/cli/role_start_execution.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
-            "content": "sha256:662e6d32322a753e5c484e498378c84da0be2ec6adff9ef19279915b30bd2693",
-            "locator": {
-              "end": 231,
-              "kind": "line_range",
-              "start": 225
-            },
-            "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
             "blob": "cb9e560291de989692e3124f74421da1d1fd592a",
-            "content": "sha256:45c14a3a984936634088d098d4a94d833017537623d05eb3b0e925b88ad1846d",
+            "content": "sha256:cffbf911c1c643f7ad55e742d34c13cf6dd50e8d581d7ede7633b4670cc76f8d",
             "locator": {
-              "end": 88,
-              "kind": "line_range",
-              "start": 71
+              "kind": "file"
             }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "ea658dc71d32bc3e38d448dc67af8b4c42c14d04",
-            "content": "sha256:194d1b7b154648b320a7be0b7e0f5e63bfed7f43d41e01ee812d9781c1bb81fb",
-            "locator": {
-              "end": 377,
-              "kind": "line_range",
-              "start": 356
-            },
-            "path": "mcp/src/agents_remember/kernel/agentic_settings.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "e46f280c0ee70f5f2fdce299c6493e9280827c3a",
-            "content": "sha256:9cf4969d72e6b64d7baa6fd0fa8a90b07965987e21e11e707f22bfdd4532121d",
-            "locator": {
-              "end": 372,
-              "kind": "line_range",
-              "start": 356
-            },
-            "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "e46f280c0ee70f5f2fdce299c6493e9280827c3a",
-            "content": "sha256:5f67a7a9003eb64471e805484105c55d118baff4839f8c2c587757c886b68262",
-            "locator": {
-              "end": 441,
-              "kind": "line_range",
-              "start": 434
-            },
-            "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "e46f280c0ee70f5f2fdce299c6493e9280827c3a",
-            "content": "sha256:97504366f9da7c1af4b264edb05eef9a592df204edfeb099162bb6467753cb62",
-            "locator": {
-              "end": 561,
-              "kind": "line_range",
-              "start": 539
-            },
-            "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "eb679f7ebe908f402c7206a7e41321494d12c943",
-            "content": "sha256:757a092abb1b2a892ef8fd929175b839064825ac85bab2ce5ceb897b8ebc9dc8",
-            "locator": {
-              "end": 16,
-              "kind": "line_range",
-              "start": 7
-            },
-            "path": "dashboard/src/cockpit/role-launcher/StepUpControl.tsx"
           },
           "kind": "code"
         }

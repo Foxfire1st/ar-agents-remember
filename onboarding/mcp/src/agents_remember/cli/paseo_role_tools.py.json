@@ -333,7 +333,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "db98b24ece4db859be7ae59e4702eb4aacbc9f9e",
+            "blob": "08f73604be1d5983fb54570ca5a5850cbd5f5ff4",
             "content": "sha256:5289953892804e2e8f37b69db34b8274f7e338386cdff2c89830d0bf231e9b72",
             "locator": {
               "kind": "symbol",
@@ -399,14 +399,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "db98b24ece4db859be7ae59e4702eb4aacbc9f9e",
-            "content": "sha256:ad9666c4654130de6c0d003278b0167fd2369ddae3e4b212fc792f1ff42c923f",
+            "blob": "8a2e7bdd5741cfa0145d123c23599a5f9074ca14",
+            "content": "sha256:69fc1611cd1c9f0c62c7aa17b25ec98662dfe70368cd528a040394a7723f0e03",
             "locator": {
-              "end": 314,
-              "kind": "line_range",
-              "start": 246
-            },
-            "path": "mcp/src/agents_remember/cli/paseo_role_start.py"
+              "kind": "file"
+            }
           },
           "kind": "code"
         }
@@ -417,87 +414,41 @@
       "targets": [
         {
           "anchor": {
-            "blob": "411af9bcc0ee7e14580f70910fd96aec495deefc",
-            "content": "sha256:bae4627cff64a6320a1f7b275993044113038bc0bd40eb71731ec564c6d32579",
+            "blob": "8a2e7bdd5741cfa0145d123c23599a5f9074ca14",
+            "content": "sha256:69fc1611cd1c9f0c62c7aa17b25ec98662dfe70368cd528a040394a7723f0e03",
             "locator": {
-              "end": 172,
-              "kind": "line_range",
-              "start": 171
-            },
-            "path": "mcp/src/agents_remember/cli/role_start_answer.py"
+              "kind": "file"
+            }
           },
           "kind": "code"
         }
       ]
     },
     "17": {
-      "note": "Readback, provenance and retry advice are extracted without changing receipt identity.\n\nAnchor: Current source; preserved L88 property 17",
+      "note": "Readback, provenance and retry advice are extracted without changing receipt identity.",
       "targets": [
         {
           "anchor": {
-            "blob": "411af9bcc0ee7e14580f70910fd96aec495deefc",
-            "content": "sha256:26d87d9df225d7f7552bd73bd494540cb202246d07350830a53ecec682da9c76",
+            "blob": "8a2e7bdd5741cfa0145d123c23599a5f9074ca14",
+            "content": "sha256:69fc1611cd1c9f0c62c7aa17b25ec98662dfe70368cd528a040394a7723f0e03",
             "locator": {
-              "end": 88,
-              "kind": "line_range",
-              "start": 22
-            },
-            "path": "mcp/src/agents_remember/cli/role_start_answer.py"
+              "kind": "file"
+            }
           },
           "kind": "code"
         }
       ]
     },
     "18": {
-      "note": "Prepared launch and receipt-aware resume publish role facts before their host call. The answer builder projects the saved receipt. Best-effort publication establishes no plug-in consumption.\n\nAnchor: `publish_launch_role_agent`, `_execute_prepared_launch`, `started_answer`",
+      "note": "Prepared launch and receipt-aware resume publish role facts before their host call. The answer builder projects the saved receipt. Best-effort publication establishes no plug-in consumption.\n\nAnchor: _execute_prepared_launch",
       "targets": [
         {
           "anchor": {
-            "blob": "110905c498c836b76b43e94314dcb569d93e3749",
-            "content": "sha256:1600ec17021e147bf20fddc989bd7f8305aba43470f5810c182f7b6a6db24f75",
+            "blob": "8a2e7bdd5741cfa0145d123c23599a5f9074ca14",
+            "content": "sha256:69fc1611cd1c9f0c62c7aa17b25ec98662dfe70368cd528a040394a7723f0e03",
             "locator": {
-              "kind": "symbol",
-              "name": "_execute_prepared_launch"
-            },
-            "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "411af9bcc0ee7e14580f70910fd96aec495deefc",
-            "content": "sha256:612ca20a5d158914f857d2d18b07ebb7fb80289f46eb95aef6e11822b7d4a56d",
-            "locator": {
-              "kind": "symbol",
-              "name": "started_answer"
-            },
-            "path": "mcp/src/agents_remember/cli/role_start_answer.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "ed67a8139e3c2333b37f39992a46802e3aa0397a",
-            "content": "sha256:848e228dcfbf37a58064be066e884e709befe8a1a199f2e1bbe475981e604e29",
-            "locator": {
-              "end": 73,
-              "kind": "line_range",
-              "start": 13
-            },
-            "path": "mcp/src/agents_remember/cli/role_activity.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "411af9bcc0ee7e14580f70910fd96aec495deefc",
-            "content": "sha256:335301dc67e6a6ce25d1e76d95073f50c01b78998c766e879349f05afade47e3",
-            "locator": {
-              "end": 87,
-              "kind": "line_range",
-              "start": 1
-            },
-            "path": "mcp/src/agents_remember/cli/role_start_answer.py"
+              "kind": "file"
+            }
           },
           "kind": "code"
         }
@@ -508,7 +459,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "db98b24ece4db859be7ae59e4702eb4aacbc9f9e",
+            "blob": "08f73604be1d5983fb54570ca5a5850cbd5f5ff4",
             "content": "sha256:3ac5d9853ec3a35ba0bfce2b34dd1067035a83f8254e5dc3ad97fdc96376d5bc",
             "locator": {
               "kind": "symbol",
@@ -525,14 +476,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "db98b24ece4db859be7ae59e4702eb4aacbc9f9e",
-            "content": "sha256:e8e48e7f5234f83a0bfb46bbf6d5c63963a8d8f007a052d27b9c079bc50301c0",
+            "blob": "8a2e7bdd5741cfa0145d123c23599a5f9074ca14",
+            "content": "sha256:69fc1611cd1c9f0c62c7aa17b25ec98662dfe70368cd528a040394a7723f0e03",
             "locator": {
-              "end": 324,
-              "kind": "line_range",
-              "start": 246
-            },
-            "path": "mcp/src/agents_remember/cli/paseo_role_start.py"
+              "kind": "file"
+            }
           },
           "kind": "code"
         }
@@ -543,51 +491,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "db98b24ece4db859be7ae59e4702eb4aacbc9f9e",
-            "content": "sha256:e8e48e7f5234f83a0bfb46bbf6d5c63963a8d8f007a052d27b9c079bc50301c0",
-            "locator": {
-              "end": 324,
-              "kind": "line_range",
-              "start": 246
-            },
-            "path": "mcp/src/agents_remember/cli/paseo_role_start.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "932a9eb64943b87d06372b21f57b90a7dbfad8a7",
-            "content": "sha256:2d7fe72ec2ec30854a656e4268f25ac0df823db80c5e45d800cd4544f695e866",
-            "locator": {
-              "end": 101,
-              "kind": "line_range",
-              "start": 63
-            },
-            "path": "mcp/src/agents_remember/cli/role_agent_override.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "31501ff29c4aa9f156fb2187c93ce7401f4fdb2a",
-            "content": "sha256:7928e80a269ad98095e1ab1f7a6085424da6acfb557dc9969c3f5f15ec78cbbb",
-            "locator": {
-              "end": 281,
-              "kind": "line_range",
-              "start": 242
-            },
-            "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "932a9eb64943b87d06372b21f57b90a7dbfad8a7",
-            "content": "sha256:9bc0df8385879b45f8fc2a81c89b74d4005f4c6bb842c47f060b2903ef46d49f",
+            "blob": "8a2e7bdd5741cfa0145d123c23599a5f9074ca14",
+            "content": "sha256:69fc1611cd1c9f0c62c7aa17b25ec98662dfe70368cd528a040394a7723f0e03",
             "locator": {
               "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/cli/role_agent_override.py"
+            }
           },
           "kind": "code"
         }
@@ -615,7 +523,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a0ab846da2c242f30c4b2b4118fca9cf19f55763",
+            "blob": "70b0a2b28ca833d047e8799edc29208c3fcdb897",
             "content": "sha256:a05207532d693a393d2ecbcdf67644d53d0556909f179f10fb0acdc0e6129c20",
             "locator": {
               "kind": "symbol",
@@ -632,7 +540,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a0ab846da2c242f30c4b2b4118fca9cf19f55763",
+            "blob": "70b0a2b28ca833d047e8799edc29208c3fcdb897",
             "content": "sha256:0aaf9db27ae898b6697a1fb98b89cbfb5740a347139afbd5c61282db2d04250d",
             "locator": {
               "kind": "symbol",
@@ -703,7 +611,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f1ec784fb712132b80aeefee987941d3ebcf5feb",
+            "blob": "0e28a7d8f9a0db5dc26a6e49feebe274e960e425",
             "content": "sha256:6360d6906f33f67364a091fa810512750413c1193bdccd08992ec081f5f091b8",
             "locator": {
               "kind": "symbol",

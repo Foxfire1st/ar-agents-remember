@@ -27,6 +27,7 @@ The reasoned step-up case mounts `RoleLauncher`, asserts `{role, stepUp}` at `on
 
 
 
+
 - Mounted row tests cover the shared control structure, fixture-projected choices and action readiness. [1]
 
 
@@ -35,7 +36,9 @@ The reasoned step-up case mounts `RoleLauncher`, asserts `{role, stepUp}` at `on
 
 
 
+
 - Fixtures supply offered modes, choice provenance and instruction metadata. Model-specific replies reuse the requested model’s fixture data. [2]
+
 
 
 
