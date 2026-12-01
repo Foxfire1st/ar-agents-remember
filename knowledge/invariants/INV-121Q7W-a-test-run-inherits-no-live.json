@@ -1,0 +1,48 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Realized in mcp/tests/conftest.py, which strips inherited opt-ins and registers the option, and in mcp/tests/paseo_live_host.py, which skips the lane without it; it prevents a run started from a shell that exports a live opt-in from starting a real Paseo host, spending model turns and copying the developer's Claude login."
+  },
+  "applicability": "Every pytest run of mcp/tests and the live-host evidence lane in mcp/tests/test_paseo_live_host_evidence.py.",
+  "conditions": [
+    "conftest removes, at import, every name that starts with AR_RUN_, AR_SPAWN_ or AR_HOSTED_, every name that ends with _API_KEY, _ACCESS_TOKEN or _AUTH_TOKEN, the harness and cloud credentials the suffix rule misses, named one by one in _HARNESS_CREDENTIALS (CLAUDE_CODE_OAUTH_TOKEN, CLAUDE_CODE_OAUTH_REFRESH_TOKEN, CLAUDE_CODE_SESSIONS_OAUTH_TOKEN, CLAUDE_BRIDGE_OAUTH_TOKEN, CLAUDE_TRUSTED_DEVICE_TOKEN, CLAUDE_CODE_MESSAGING_TOKEN, CLAUDE_CODE_CLIENT_KEY, CLAUDE_CODE_CLIENT_KEY_PASSPHRASE, CLAUDE_CODE_ARTIFACTS_API_TOKEN, CLAUDE_CODE_MEMORY_API_TOKEN, CLAUDE_CODE_HFI_BEARER_TOKEN, CLAUDE_CODE_SLACK_TAG_TOKEN, ANTHROPIC_IDENTITY_TOKEN, AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY, AWS_SESSION_TOKEN, AWS_BEARER_TOKEN_BEDROCK, AWS_CONTAINER_AUTHORIZATION_TOKEN, GOOGLE_APPLICATION_CREDENTIALS, GITHUB_ENTERPRISE_TOKEN, GH_ENTERPRISE_TOKEN, MCP_CLIENT_SECRET and MCP_XAA_IDP_CLIENT_SECRET), and a named list that holds the live opt-ins AR_CLAUDE_STREAM_SMOKE, AR_CODEX_APP_SERVER_LIVE_SMOKE, AR_CODEX_APP_SERVER_LIVE_CONFORMANCE and AR_LIVE_PASEO_HOST.",
+    "The live-host world fixture asks for the --live-paseo-host option before it builds anything and skips when the option is off, whatever the environment holds."
+  ],
+  "exclusions": [
+    "Not proven: that the stripped prefixes, suffixes and named variables cover every credential or opt-in a harness or service reads; a variable that matches none of them is kept."
+  ],
+  "id": "INV-121Q7W",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_paseo_live_host_world.py::test_an_exported_opt_in_variable_neither_survives_the_run_nor_opts_the_lane_in; CONTRIBUTING.md:226 and docs/design/python-pytest-bootstrap.md:89 state the rule",
+        "mcp/tests/test_paseo_live_host_world.py::test_an_exported_opt_in_variable_neither_survives_the_run_nor_opts_the_lane_in (extended in freeze 6 5b28e4d8)",
+        "mcp/tests/test_paseo_live_host_world.py::test_an_exported_opt_in_variable_neither_survives_the_run_nor_opts_the_lane_in (extended in freeze 6 5b28e4d8); CONTRIBUTING.md:226 and docs/design/python-pytest-bootstrap.md:89 state the rule"
+      ],
+      "path": "261112-BUG-L69-curator-increment2"
+    },
+    "handoffEntry": "L69-I2-C1-F1-live-opt-in",
+    "leaf": "261112-BUG-L69",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "A test run inherits no live-service opt-in or credential from its shell: conftest removes them from the process environment before collection, and the live-host evidence lane runs only when the run's own command line names --live-paseo-host.",
+  "supersedes": [],
+  "title": "A test run inherits no live opt-in; the live-host lane needs --live-paseo-host",
+  "writer": {
+    "at": "2026-12-01T04:08:17+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L69",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "a4354dbd-fd58-4f43-be35-d67006aad81f",
+    "task": "261112-BUG"
+  }
+}

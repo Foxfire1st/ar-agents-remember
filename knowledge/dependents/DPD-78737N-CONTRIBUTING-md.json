@@ -1,9 +1,9 @@
 {
   "confirmed": {
-    "codeTree": "aea8ce7cb386c38125e7ff0f8e4c7f05ec4c6741",
-    "commit": "3ecbb52312193fcb4b253afa3d6b315aa823d4de",
+    "codeTree": "ef7dc020a0f59ab6de5933396d1e59cf3f279ff6",
+    "commit": "a6c9551c2c9be9248932706713431743eedc3dce",
     "role": "curator",
-    "statement": "Re-confirmed CONTRIBUTING.md at the L16 synced candidate on the merged DEP master tip: its worktree, closeout and checking instructions stand; the manifest now carries motion ^14.14.0, jsdom ^31.0.1, vitest ^5.1.2 and the six in-range refreshes, and every recorded link resolves at this candidate.",
+    "statement": "Fourth DEP master sync at code tree ef7dc020 on a6c9551c: Re-confirmed CONTRIBUTING.md at the L16 synced candidate on the merged DEP master tip: its worktree, closeout and checking instructions stand; the manifest now carries motion ^14.14.0, jsdom ^31.0.1, vitest ^5.1.2 and the six in-range refreshes, and every recorded link resolves at this candidate. Re-read CONTRIBUTING.md against BUG-L69 increment 2 (freeze 6, code tree 5b28e4d8): the run environment passage holds, because conftest now strips AR_LIVE_PASEO_HOST with the other live opt-ins and the named harness credentials such as CLAUDE_CODE_OAUTH_TOKEN and the live-host lane opts in only with the command-line option --live-paseo-host; the seven-lane list, the integration-marker sentence (the provider-conformance live module carries the marker through its own pytestmark) and the two catalog descriptions still hold.",
     "task": "261125-DEP-L16",
     "uncommitted": true
   },
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 50,
+  "revision": 51,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -51,12 +51,12 @@
       "path": ".githooks/_gate.sh"
     },
     {
-      "blob": "7ba541e5fe2cce94d7fe7f45722aae6c0d3a0235",
+      "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
       "kind": "file",
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "c658644ba7700943a75d14888fcf4cb02bc12f05",
+      "blob": "921f22d8a8e37a90f900ea002ac286a2fe9fa506",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -210,19 +210,5 @@
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/modules/quality/execution/sandbox.py"
     }
-  ],
-  "writer": {
-    "at": "2026-12-01T03:17:53+01:00",
-    "by": "agent",
-    "effort": "unknown",
-    "harness": "hermes",
-    "leaf": "261125-DEP-L16",
-    "model": "opencode-go:deepseek-v4.1-flash",
-    "role": "curator",
-    "seat": "35c6fc21-2388-44bf-ac0a-2e3c27fd38ea",
-    "task": "261125-DEP",
-    "unknown": {
-      "effort": "the launch receipt does not hold the effort"
-    }
-  }
+  ]
 }

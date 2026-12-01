@@ -12,7 +12,8 @@
   ],
   "exclusions": [
     "A failed refetch supplies no hand-over evidence and does not establish a turn without text.",
-    "The host-free assertions establish the contributed handler’s behavior without asserting a live plugin load or host delivery."
+    "The failed-refetch branch (an unreadable last line) is proven host-free only; no live case produces a failed read on Paseo 0.16.2.",
+    "The live cases prove Paseo 0.16.2 only; no other host release is proven live."
   ],
   "id": "INV-HERZ7X",
   "origin": {
@@ -28,21 +29,7 @@
   },
   "revision": 3,
   "schema": "ar-invariant/v1",
-  "statement": "The Paseo plugin reads the ended turn through context.paseo.agents.ref(id).timeline.refetch. The pinned SDK event exposes no turn history, and a refetched hand-over still counts for its own turn.",
+  "statement": "The Paseo plugin reads the ended turn through context.paseo.agents.ref(id).timeline.refetch. The Paseo 0.16.2 SDK event exposes no turn history, and a refetched hand-over still counts for its own turn.",
   "supersedes": [],
-  "title": "The ended-turn timeline read survives the pinned host's empty event",
-  "writer": {
-    "at": "2026-11-29T14:18:46+01:00",
-    "by": "agent",
-    "effort": "unknown",
-    "harness": "hermes",
-    "leaf": "261125-DEP-L19",
-    "model": "deepseek:deepseek-flash",
-    "role": "curator",
-    "seat": "93cb31b9-a78b-5573-a039-7bc33f30774a",
-    "task": "261125-DEP",
-    "unknown": {
-      "effort": "the launch receipt does not hold the effort"
-    }
-  }
+  "title": "The Paseo plugin reads an ended turn through timeline refetch"
 }

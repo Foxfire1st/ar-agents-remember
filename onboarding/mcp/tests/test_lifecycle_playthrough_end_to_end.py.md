@@ -178,7 +178,6 @@ No external domain claim is required.
 - The driver helpers call the registered master-level tools and separately reload the local contract. [3]
 - The ordered run and the eight beats, including step 8 — a leaf commanded after the checkpoint landing still starts on a new base. [4]
 
-
 - The public tools the master-level beats drive. [6]
 
 - The one eligibility decision the checkpoint preview and apply both read, and the `checkpointed` cell this module asserts after the landing. [7]

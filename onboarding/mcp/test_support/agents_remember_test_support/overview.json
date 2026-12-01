@@ -395,12 +395,12 @@
         },
         {
           "anchor": {
-            "blob": "7ba541e5fe2cce94d7fe7f45722aae6c0d3a0235",
+            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
             "content": "sha256:cdb54e0ac5059b2ef23570765fb083db3535872b1f04eae495834182b6a9be36",
             "locator": {
-              "end": 218,
+              "end": 266,
               "kind": "line_range",
-              "start": 204
+              "start": 252
             },
             "path": "mcp/tests/conftest.py"
           },
