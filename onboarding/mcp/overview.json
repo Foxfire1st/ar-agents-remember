@@ -464,12 +464,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "51eccae7827324b1bc2915c0eed4742f5dd0f773",
+            "blob": "71ca380365c0ed10a0ccced3fec298fedcdd99d6",
             "content": "sha256:f11e58ea821e6720184e3bb473453cd052de565f5578e75c717551dc7820a53a",
             "locator": {
-              "end": 81,
+              "end": 49,
               "kind": "line_range",
-              "start": 68
+              "start": 36
             },
             "path": "mcp/src/agents_remember/mcp/registration/knowledge.py"
           },
@@ -6544,8 +6544,8 @@
         },
         {
           "anchor": {
-            "blob": "bd8c5abf70114ad970ce567d8119f171d9b510c9",
-            "content": "sha256:f9c6206e9af0e329c0dea797d32447ab26a0953f152b74bf98b889adc91461f2",
+            "blob": "393c46a26ed9736d6b9fc66db9d80b3779c83f31",
+            "content": "sha256:ce7d8e863fb647350fa5ec745355b5674d131481a535e41689dccb0a690353b3",
             "locator": {
               "kind": "file"
             },
@@ -6923,7 +6923,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bd8c5abf70114ad970ce567d8119f171d9b510c9",
+            "blob": "393c46a26ed9736d6b9fc66db9d80b3779c83f31",
             "content": "sha256:7fffdcb7bb12a477931fce751c44f0d545603e6735db5c1c9686e85f414e6491",
             "locator": {
               "kind": "symbol",

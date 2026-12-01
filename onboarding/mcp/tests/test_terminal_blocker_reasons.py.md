@@ -10,7 +10,7 @@
 finalize blockage always names the component it stopped on and carries a non-empty reason, so a
 blockage an operator cannot read — and cannot tell apart from a spurious one — is impossible to emit.
 
-The cases are integration-lane members (`mcp/tests/test-evidence-lanes.toml:852`).
+The cases are integration-lane members (`mcp/tests/test-evidence-lanes.toml:853`).
 The complete lifecycle catalog declares this module as an exact consumer on **12**
 artifact rows. That dependency ownership and the ambient-role runner declaration
 are selection metadata, not execution evidence.

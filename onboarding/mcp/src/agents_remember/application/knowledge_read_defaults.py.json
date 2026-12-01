@@ -1,0 +1,130 @@
+{
+  "path": "mcp/src/agents_remember/application/knowledge_read_defaults.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "6ab278f62a8fa675f501248f60b49c4e437f9745",
+        "content": "sha256:b9a2168beab97a6daf1bfbc94494364992eff899efa38e2057631a4b43cbf8f3",
+        "locator": {
+          "kind": "symbol",
+          "name": "resolve_memory_root"
+        }
+      },
+      "id": "RLZ-8Q38Y7",
+      "invariant": "INV-XBFEEQ",
+      "origin": {
+        "handoffEntry": "BUG-R79@v1 §2",
+        "leaf": "261112-BUG-L79"
+      },
+      "rationale": "This function owns the explicit-root/contractPath/repo_id precedence and returns the typed refusal that stops an unselectable read.",
+      "role": "unclassified"
+    },
+    {
+      "anchor": {
+        "blob": "6ab278f62a8fa675f501248f60b49c4e437f9745",
+        "content": "sha256:3ba8d6eda7211c5f06ba2f81744dba41183648d516fcca8804a1e568b400e7c2",
+        "locator": {
+          "kind": "symbol",
+          "name": "_inside_leaf_enclosure"
+        }
+      },
+      "id": "RLZ-C0ERA3",
+      "invariant": "INV-XBFEEQ",
+      "origin": {
+        "handoffEntry": "BUG-R79@v1 §2",
+        "leaf": "261112-BUG-L79"
+      },
+      "rationale": "It detects the leaf enclosure manifest beside the workspace root or its parent, which is what makes the bare-repo_id refusal reachable.",
+      "role": "unclassified"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`effective_compact` defaults `impact` and `dependent` to `True` when `compact` is `None` while preserving explicit `bool` overrides and defaulting other views to `False`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6ab278f62a8fa675f501248f60b49c4e437f9745",
+            "content": "sha256:b1efd354d185ab4dd5ec1cc9828496396513aaaaf1c7060c68944112fc1e6b69",
+            "locator": {
+              "kind": "symbol",
+              "name": "effective_compact"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`resolve_memory_root` enforces `memoryRoot` > `contractPath` > `repo_id` precedence, treats blank strings as omitted, and refuses `invalid-input` when all three are absent.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6ab278f62a8fa675f501248f60b49c4e437f9745",
+            "content": "sha256:b9a2168beab97a6daf1bfbc94494364992eff899efa38e2057631a4b43cbf8f3",
+            "locator": {
+              "kind": "symbol",
+              "name": "resolve_memory_root"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`_from_contract` and `_from_repository` refuse unloadable/rootless contracts, bare `repo_id` inside a leaf enclosure (via `_inside_leaf_enclosure`), and unconfigured repositories with `selected_input_unavailable`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6ab278f62a8fa675f501248f60b49c4e437f9745",
+            "content": "sha256:5ecb7cc1cfa3b102159326c216451dd14b55ed3e0a251ae8c1ac0aac8b06d75f",
+            "locator": {
+              "kind": "symbol",
+              "name": "_from_contract"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6ab278f62a8fa675f501248f60b49c4e437f9745",
+            "content": "sha256:89b75e02f6e18006ef8bcd3df1655c319af902b1f959cf9acd4bfdf3c632762e",
+            "locator": {
+              "kind": "symbol",
+              "name": "_from_repository"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6ab278f62a8fa675f501248f60b49c4e437f9745",
+            "content": "sha256:3ba8d6eda7211c5f06ba2f81744dba41183648d516fcca8804a1e568b400e7c2",
+            "locator": {
+              "kind": "symbol",
+              "name": "_inside_leaf_enclosure"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "`names_worktree_relative_locations` determines worktree-relative vs absolute row locations from the resolved memory root and configured repositories.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6ab278f62a8fa675f501248f60b49c4e437f9745",
+            "content": "sha256:559fca5cdd12e4ef76b53903df31e48b6c9afb730406c90eecdf288c0e21c299",
+            "locator": {
+              "kind": "symbol",
+              "name": "names_worktree_relative_locations"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

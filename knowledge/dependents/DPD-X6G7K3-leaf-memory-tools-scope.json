@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "fe2aa3fdbb5c206306e80a63a1da4b47c3c50d26",
-    "commit": "aa89d976734d177f8048b98b8bdbf73a008d4de2",
+    "codeTree": "4df4d1089db984855b5545424079443788e54969",
+    "commit": "9d465fb438736deb20ca50a35be3fec482755025",
     "role": "curator",
-    "statement": "docs/reference/mcp-tools.md holds unchanged at synced candidate tree fe2aa3fd: marks.py and knowledge.py::_marks_rows preserve the exact knowledge_read wire schema, parameter defaults, full moving-commit attribution, and compact dependent projection contracts while knowledge.py::_refused_check is untouched.",
-    "task": "261130-FEA-L2",
+    "statement": "docs/reference/mcp-tools.md was updated at candidate tree 4df4d108 to match mcp/registration/knowledge.py and knowledge_read_defaults.py: memoryRoot optional via repo_id/contractPath, compact=true defaults on impact and dependent with explicit compact=false for full guarantees/siblings/receipt rows, and record(compact=true) bounded inside the answer bound.",
+    "task": "261112-BUG-L79",
     "uncommitted": true
   },
   "document": "docs/reference/mcp-tools.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L204",
     "task": "260928-MIK"
   },
-  "revision": 43,
+  "revision": 44,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -78,7 +78,7 @@
       "path": "mcp/src/agents_remember/mcp/registration/explainer_tools.py"
     },
     {
-      "blob": "51eccae7827324b1bc2915c0eed4742f5dd0f773",
+      "blob": "71ca380365c0ed10a0ccced3fec298fedcdd99d6",
       "kind": "file",
       "path": "mcp/src/agents_remember/mcp/registration/knowledge.py"
     },
@@ -336,7 +336,7 @@
     },
     {
       "anchor": {
-        "blob": "bd8c5abf70114ad970ce567d8119f171d9b510c9",
+        "blob": "393c46a26ed9736d6b9fc66db9d80b3779c83f31",
         "content": "sha256:3ebb97025105171a88b5a176c9a9d9e5317c5116b3bc90648c6a27d044a3dbe7",
         "locator": {
           "kind": "symbol",
@@ -567,14 +567,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-01T14:46:34+01:00",
+    "at": "2026-12-01T17:57:18+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261130-FEA-L2",
+    "leaf": "261112-BUG-L79",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "86a5a3a0-b176-407a-ad18-94a22d4aedee",
-    "task": "261130-FEA"
+    "seat": "9e3c5a17-4b82-4f90-a6d1-120117300001",
+    "task": "261112-BUG"
   }
 }

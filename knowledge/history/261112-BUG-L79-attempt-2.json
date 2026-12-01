@@ -1,0 +1,151 @@
+{
+  "attempt": 2,
+  "closed": true,
+  "leaf": "261112-BUG-L79",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-01T22:50:43+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261112-BUG-L79",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "e4a7c291-6f3b-4d8e-a512-120120250001",
+      "task": "261112-BUG"
+    },
+    "reviewer": {
+      "at": "2026-12-01T22:50:43+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261112-BUG-L79",
+      "model": "gemini-4-neon-high",
+      "role": "reviewer",
+      "seat": "f8b3d614-2c9a-4e7f-b831-120120530001",
+      "task": "261112-BUG"
+    },
+    "round": 5,
+    "tree": "89ca53eb0ad9d7658951d817b949d572e5a89c72",
+    "verdictRef": "notes/reports/reviewer/f8b3d614-2c9a-4e7f-b831-120120530001/261112-BUG-L79-memory-review-round-5-verdict.md"
+  },
+  "rows": [
+    {
+      "because": [
+        {
+          "id": "BUG-R79",
+          "packet": "requirements/BUG-R79-v1-knowledge-read-defaults-optional-memory-root-and-crew-hints.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-37DDKB",
+      "items": [
+        "sha256:6557d4546114fe333acd7a32a17895efc4df0f43624b496c50e4d46270ee2dc0"
+      ],
+      "reason": "Confirmed docs/roles.md holds unchanged at post-3.2.0 crossing-9 code 9a75a346a (tree f863eb80) after BUG-L79 refined knowledge_read cues in roles/curator.md and roles/reviewer.md.",
+      "revision": 28,
+      "subject": "DPD-B540GW"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R79",
+          "packet": "requirements/BUG-R79-v1-knowledge-read-defaults-optional-memory-root-and-crew-hints.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-FNF12M",
+      "items": [
+        "sha256:1bd625f0e53a1319743676da753db2f5c1b083d87a9f783fd295895518ae2eba"
+      ],
+      "reason": "Confirmed CONTRIBUTING.md holds unchanged at post-3.2.0 crossing-9 code 9a75a346a (tree f863eb80) after test-evidence-lanes.toml merged BUG-L79's unit-regression entry.",
+      "revision": 55,
+      "subject": "DPD-78737N"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R79",
+          "packet": "requirements/BUG-R79-v1-knowledge-read-defaults-optional-memory-root-and-crew-hints.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-H4KXKT",
+      "items": [
+        "sha256:6d8c7f86eabfba95b0569a6b408d97fc117f3ffbcce114797fc8f3cb20ca764c"
+      ],
+      "reason": "Confirmed mcp/README.md holds unchanged at post-3.2.0 crossing-9 code 9a75a346a (tree f863eb80) after BUG-L79 updated knowledge_read details in docs/reference/mcp-tools.md.",
+      "revision": 42,
+      "subject": "DPD-Q4APMS"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:bb58eb95b4ea35cbf0b70918ed037abe2d49942a4c763bbb7b1a73201b6c87a0",
+      "record": "DPD-78737N",
+      "revision": 55,
+      "writer": {
+        "at": "2026-12-01T22:17:36+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L79",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "e4a7c291-6f3b-4d8e-a512-120120250001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:c6b049fd5643e175def08c7b3ec9ef867ec042743f87c2fdb2478359e6417cdc",
+      "record": "DPD-B540GW",
+      "revision": 28,
+      "writer": {
+        "at": "2026-12-01T22:17:36+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L79",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "e4a7c291-6f3b-4d8e-a512-120120250001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:f64c6c1ba4bfcac85d7bbcedc75f048930fec0b63ce7345159e6972f31964015",
+      "record": "DPD-Q4APMS",
+      "revision": 42,
+      "writer": {
+        "at": "2026-12-01T22:17:36+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L79",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "e4a7c291-6f3b-4d8e-a512-120120250001",
+        "task": "261112-BUG"
+      }
+    }
+  ]
+}

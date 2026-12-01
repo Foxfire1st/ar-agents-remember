@@ -101,8 +101,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0c50cc0f677dcd2c826c7a988d6a337afdb25e98",
-            "content": "sha256:ed43e6c329a45b41e309c91e8bc0fba6bf1dd52be51d82385f33223627e087bc",
+            "blob": "1a3e08c9f5ded6b814edde8eb689a72f0e55c0ea",
+            "content": "sha256:bde3efa92fffa459985bb257fa260bbf83f0e52b00217dd77211b9e8188c7227",
             "locator": {
               "kind": "file"
             },
@@ -113,7 +113,7 @@
       ]
     },
     "13": {
-      "note": "Worker and reviewer roles define the two independent halves of per-ID acceptance.\n\nAnchor: \"Adjudicate (accepted/rejected) attempt\"",
+      "note": "Worker and reviewer roles define the two independent halves of per-ID acceptance.",
       "targets": [
         {
           "anchor": {
@@ -128,8 +128,8 @@
         },
         {
           "anchor": {
-            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
-            "content": "sha256:25383de5856874f0bc7e95989899281214d9f000a249f7e8b56e1df7df71e02e",
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
+            "content": "sha256:0408094e521fc337742a73527f1be200aedd8f0c3a765c55de7c572bd0426b7f",
             "locator": {
               "kind": "file"
             },
@@ -214,7 +214,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0c50cc0f677dcd2c826c7a988d6a337afdb25e98",
+            "blob": "1a3e08c9f5ded6b814edde8eb689a72f0e55c0ea",
             "content": "sha256:fbae3823da23858c1751c1554ce86aca4a4defced607a24619c683acd891ea98",
             "locator": {
               "end": 15,
@@ -259,12 +259,12 @@
       ]
     },
     "2": {
-      "note": "The Reviewer checks declared `expectedKnowledgeEffects` during review.\n\nAnchor: \"Adjudicate (accepted/rejected) attempt\"",
+      "note": "The Reviewer checks declared `expectedKnowledgeEffects` during review.",
       "targets": [
         {
           "anchor": {
-            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
-            "content": "sha256:25383de5856874f0bc7e95989899281214d9f000a249f7e8b56e1df7df71e02e",
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
+            "content": "sha256:0408094e521fc337742a73527f1be200aedd8f0c3a765c55de7c572bd0426b7f",
             "locator": {
               "kind": "file"
             },
@@ -368,12 +368,12 @@
       ]
     },
     "23": {
-      "note": "Independent exact assigned review and sealed findings.\n\nAnchor: \"Adjudicate (accepted/rejected) attempt\"",
+      "note": "Independent exact assigned review and sealed findings.",
       "targets": [
         {
           "anchor": {
-            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
-            "content": "sha256:25383de5856874f0bc7e95989899281214d9f000a249f7e8b56e1df7df71e02e",
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
+            "content": "sha256:0408094e521fc337742a73527f1be200aedd8f0c3a765c55de7c572bd0426b7f",
             "locator": {
               "kind": "file"
             },
@@ -399,8 +399,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0c50cc0f677dcd2c826c7a988d6a337afdb25e98",
-            "content": "sha256:7edbcd6224f6c205689f19d0bde44f055823d2c0e72bbffe802b7744451c6341",
+            "blob": "1a3e08c9f5ded6b814edde8eb689a72f0e55c0ea",
+            "content": "sha256:5e8d81ea0f390037051a653c53a2ab4d62706745724a147c293a4f228c92ac9b",
             "locator": {
               "end": 17,
               "kind": "line_range",
@@ -448,7 +448,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0c50cc0f677dcd2c826c7a988d6a337afdb25e98",
+            "blob": "1a3e08c9f5ded6b814edde8eb689a72f0e55c0ea",
             "content": "sha256:fbae3823da23858c1751c1554ce86aca4a4defced607a24619c683acd891ea98",
             "locator": {
               "end": 15,
@@ -554,8 +554,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0c50cc0f677dcd2c826c7a988d6a337afdb25e98",
-            "content": "sha256:ed43e6c329a45b41e309c91e8bc0fba6bf1dd52be51d82385f33223627e087bc",
+            "blob": "1a3e08c9f5ded6b814edde8eb689a72f0e55c0ea",
+            "content": "sha256:bde3efa92fffa459985bb257fa260bbf83f0e52b00217dd77211b9e8188c7227",
             "locator": {
               "kind": "file"
             },
@@ -739,12 +739,12 @@
       ]
     },
     "35": {
-      "note": "Reviewer independently checks exact attempts, knowledge-effect declarations and separately sealed memory evidence.\n\nAnchor: \"Adjudicate (accepted/rejected) attempt\"",
+      "note": "Reviewer independently checks exact attempts, knowledge-effect declarations and separately sealed memory evidence.",
       "targets": [
         {
           "anchor": {
-            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
-            "content": "sha256:25383de5856874f0bc7e95989899281214d9f000a249f7e8b56e1df7df71e02e",
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
+            "content": "sha256:0408094e521fc337742a73527f1be200aedd8f0c3a765c55de7c572bd0426b7f",
             "locator": {
               "kind": "file"
             },
@@ -863,8 +863,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0c50cc0f677dcd2c826c7a988d6a337afdb25e98",
-            "content": "sha256:d1e113099fb25c412209939bfbf4ca1e5d16c94fa31710f6881288020caac6df",
+            "blob": "1a3e08c9f5ded6b814edde8eb689a72f0e55c0ea",
+            "content": "sha256:fc3f9242b8a5dae16a76f95c267f654ee12ef4a02813b0d9641300f62a1744d6",
             "locator": {
               "end": 15,
               "kind": "line_range",
@@ -1179,7 +1179,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0c50cc0f677dcd2c826c7a988d6a337afdb25e98",
+            "blob": "1a3e08c9f5ded6b814edde8eb689a72f0e55c0ea",
             "content": "sha256:b1c2eb9199201832d35a4520bf4aa2bc8a606d09bd50bc24e27d37350b1a4654",
             "locator": {
               "end": 29,
@@ -1285,7 +1285,7 @@
         },
         {
           "anchor": {
-            "blob": "0c50cc0f677dcd2c826c7a988d6a337afdb25e98",
+            "blob": "1a3e08c9f5ded6b814edde8eb689a72f0e55c0ea",
             "content": "sha256:bd2dae8ab1d8a5f444457e460d89dc1058446a700c31e88b206f8e132a2c453b",
             "locator": {
               "end": 21,
@@ -1311,7 +1311,7 @@
         },
         {
           "anchor": {
-            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
             "content": "sha256:ea0fe48290b138f15f34b2663888b5395e0436081f248382377e82120c685db6",
             "locator": {
               "end": 27,
@@ -1360,7 +1360,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0c50cc0f677dcd2c826c7a988d6a337afdb25e98",
+            "blob": "1a3e08c9f5ded6b814edde8eb689a72f0e55c0ea",
             "content": "sha256:fbae3823da23858c1751c1554ce86aca4a4defced607a24619c683acd891ea98",
             "locator": {
               "end": 15,
@@ -1707,7 +1707,7 @@
         },
         {
           "anchor": {
-            "blob": "0c50cc0f677dcd2c826c7a988d6a337afdb25e98",
+            "blob": "1a3e08c9f5ded6b814edde8eb689a72f0e55c0ea",
             "content": "sha256:16d9344feb6378f6e8d14812172455eb8cd4f8a774be834d33a411f1b9cef84c",
             "locator": {
               "end": 17,
@@ -1720,7 +1720,7 @@
         },
         {
           "anchor": {
-            "blob": "0c50cc0f677dcd2c826c7a988d6a337afdb25e98",
+            "blob": "1a3e08c9f5ded6b814edde8eb689a72f0e55c0ea",
             "content": "sha256:b1c2eb9199201832d35a4520bf4aa2bc8a606d09bd50bc24e27d37350b1a4654",
             "locator": {
               "end": 29,
@@ -1738,8 +1738,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0c50cc0f677dcd2c826c7a988d6a337afdb25e98",
-            "content": "sha256:ce6efd934ed8372e148c07499ff9146f6d06ad7b3237fc324a003e005772aa48",
+            "blob": "1a3e08c9f5ded6b814edde8eb689a72f0e55c0ea",
+            "content": "sha256:a7ca4967cdab375508e44a3145f7bf96449b67cef95b5ad7265c1d24323fce17",
             "locator": {
               "end": 21,
               "kind": "line_range",

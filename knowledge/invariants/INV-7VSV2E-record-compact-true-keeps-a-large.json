@@ -1,0 +1,50 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Spans record_compact.py and knowledge.py::_record_view, prevents guardCut overflows on large records and dependent document-path deletion (F1), and is proven by synthetic and end-to-end tests in test_knowledge_read_defaults.py."
+  },
+  "applicability": "Mounted knowledge_read view='record' when effective_compact resolves True, covering invariant, family, and dependent records.",
+  "conditions": [
+    "Compaction runs strictly inside mcp/tools/knowledge_views/record_compact.py via knowledge.py::_record_view, leaving application/knowledge_reader/truth.py::record_view untouched for the dashboard.",
+    "Bounds timeline.events to at most 5 compact events while preserving timelineCount, timelineTruncated, timeline.sources, and timeline.continuation.",
+    "Preserves dependent['document'] path string while bounding movedLinks (8) and facet stands_on (12) and stripping 40-char blob hashes and verbose prose.",
+    "Bounds family locations (8), per-location entries (3), members/routes/staleMembers (8), and outgoing/incoming links (8) with *Count and *Truncated fields.",
+    "When compact is False or omitted, full record output is unchanged."
+  ],
+  "exclusions": [
+    "Does not raise the 5,000-token knowledge_read answer bound.",
+    "Does not modify dashboard record_view semantics."
+  ],
+  "id": "INV-7VSV2E",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "real tree on the freeze: INV-H1BCMX compact 1488 tokens, INV-QBWBNV 2005, DPD-MQCJK4 1976, DPD-X6G7K3 1703, FAM-7ZPFMC 3448, FAM-83BTBD 4158, all overflow=false; full shapes cut at 9498-32281 tokens"
+      ],
+      "path": "curation-handoff-run1.json"
+    },
+    "handoffEntry": "BUG-R79@v1 §4",
+    "leaf": "261112-BUG-L79",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "record(compact=true) keeps a large record's identities, paths, locators and currentness states while bounding its timeline and list sections inside the 5,000-token answer bound.",
+  "supersedes": [],
+  "title": "record(compact=true) bounds large records inside 5,000 tokens in tool layer",
+  "writer": {
+    "at": "2026-12-01T17:57:18+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L79",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "9e3c5a17-4b82-4f90-a6d1-120117300001",
+    "task": "261112-BUG"
+  }
+}

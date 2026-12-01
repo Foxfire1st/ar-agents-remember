@@ -7,11 +7,11 @@
     ],
     "justification": "Realized across marks.py, knowledge_impact.py, and mcp/tools/knowledge.py; flipping the default would strip moving-commit attribution from full and landing callers while omitting the compact opt-out triggers unused git log walks."
   },
-  "applicability": "dependent_list, dependent_state, dependent_movement, knowledge_impact._scope_dependents, and mcp/tools/knowledge.py::_marks_rows.",
+  "applicability": "dependent_list, dependent_state, dependent_movement, knowledge_impact._scope_dependents, and mcp/tools/knowledge_views/marks_rows.py::marks_rows.",
   "conditions": [
     "DependentRead.include_moving_commit and dependent_movement default to True so full dependent reads, dependent_detail, and document_staleness.py landing callers keep moving-commit attribution.",
     "When include_moving_commit is False, record, file, and anchor states, deferrals, stalenessState, and movedLinks counts stay identical while _moving_commit and _anchor_moving_commit git log walks are skipped.",
-    "_scope_dependents and compact dependent reads in _marks_rows pass include_moving_commit=False."
+    "_scope_dependents and compact dependent reads in knowledge_views/marks_rows.py::marks_rows (via effective_compact, which defaults dependent to compact unless compact=False) pass include_moving_commit=False."
   ],
   "exclusions": [
     "Direct landing-gate callers in application/knowledge_gate/document_staleness.py, which retain default full attribution.",
@@ -29,20 +29,20 @@
     "leaf": "261130-FEA-L2",
     "task": "261130-FEA"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
   "statement": "include_moving_commit defaults to True and, when False, keeps every record, file and anchor state and moved-link count while skipping the moving-commit history walks; compact dependent rows and impact dependents use that opt-out.",
   "supersedes": [],
   "title": "include_moving_commit defaults True and skips history walks in compact reads",
   "writer": {
-    "at": "2026-12-01T14:46:34+01:00",
+    "at": "2026-12-01T17:59:38+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261130-FEA-L2",
+    "leaf": "261112-BUG-L79",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "86a5a3a0-b176-407a-ad18-94a22d4aedee",
-    "task": "261130-FEA"
+    "seat": "9e3c5a17-4b82-4f90-a6d1-120117300001",
+    "task": "261112-BUG"
   }
 }

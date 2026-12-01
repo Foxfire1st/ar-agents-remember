@@ -26,7 +26,8 @@ the worktree layer through `memory_commit_refusal`, the one route entry point ev
   this landing of memory commit …"; a `SubprocessError` anywhere is one `knowledge-worklist-incomplete [git]` finding
   ("the landing is blocked until the trees can be read"). When a stale or unverifiable entry is among them, it names
   the remedy: a knowledge-maintenance leaf within this master (`knowledgeMaintenanceScope: true`) whose rows and
-  re-anchors make them current.
+  re-anchors make them current. For `UNVERIFIABLE_AT_LANDING` on master-end dependents, `_findings` directs callers to
+  `knowledge_read view=dependent, compact=false` so full per-link `unverifiable` reasons are returned.
 - **`_history_closed`** (a request with `leaf_owner`): reads `knowledge/history/<leaf>.json` at the landed commit. A
   listed blob that cannot be read is an unreadable input, never "absent"; an absent or open file is
   `knowledge-history-not-closed` ("this commit is not a closed-out leaf's").

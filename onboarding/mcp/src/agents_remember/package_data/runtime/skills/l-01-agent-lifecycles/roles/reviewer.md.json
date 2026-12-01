@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
-        "content": "sha256:25383de5856874f0bc7e95989899281214d9f000a249f7e8b56e1df7df71e02e",
+        "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
+        "content": "sha256:0408094e521fc337742a73527f1be200aedd8f0c3a765c55de7c572bd0426b7f",
         "locator": {
           "kind": "file"
         }
@@ -21,12 +21,12 @@
   ],
   "references": {
     "13": {
-      "note": "The Reviewer checks targeted tests, running full suites and drift reporting only on request or when listed under `## Final checks`.\n\nAnchor: \"Adjudicate (accepted/rejected) attempt\"",
+      "note": "The Reviewer checks targeted tests, running full suites and drift reporting only on request or when listed under `## Final checks`.",
       "targets": [
         {
           "anchor": {
-            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
-            "content": "sha256:25383de5856874f0bc7e95989899281214d9f000a249f7e8b56e1df7df71e02e",
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
+            "content": "sha256:0408094e521fc337742a73527f1be200aedd8f0c3a765c55de7c572bd0426b7f",
             "locator": {
               "kind": "file"
             }
@@ -54,12 +54,12 @@
       ]
     },
     "16": {
-      "note": "Full suites and drift reporting run only on request or under `## Final checks`, while curation always requires full `memory_quality_check` (blocking on Curator-actionable findings).\n\nAnchor: \"Adjudicate (accepted/rejected) attempt\"",
+      "note": "Full suites and drift reporting run only on request or under `## Final checks`, while curation always requires full `memory_quality_check` (blocking on Curator-actionable findings).",
       "targets": [
         {
           "anchor": {
-            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
-            "content": "sha256:25383de5856874f0bc7e95989899281214d9f000a249f7e8b56e1df7df71e02e",
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
+            "content": "sha256:0408094e521fc337742a73527f1be200aedd8f0c3a765c55de7c572bd0426b7f",
             "locator": {
               "kind": "file"
             }
@@ -73,7 +73,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
             "content": "sha256:e04c4a678d78b98573781230d6a31432868076b5814c78593c2aafda9fc89234",
             "locator": {
               "end": 8,
@@ -85,7 +85,7 @@
         },
         {
           "anchor": {
-            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
             "content": "sha256:3dbf395d87e12a9b9c3809a8f906e57a2309f72d2b155ef839453316d606f9f1",
             "locator": {
               "end": 35,
@@ -102,7 +102,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
             "content": "sha256:8f98c8c27ba4559aa9c9d4dcc1af2ccb9600049ac6be6e1a319a2ca2899fece8",
             "locator": {
               "end": 8,
@@ -115,12 +115,12 @@
       ]
     },
     "22": {
-      "note": "The Reviewer writes local report-folder verdicts (template for verdictRef), edits via `task_doc`, reads briefs via `read_ar_files` and `knowledge_read`, checks focused tests (full/drift on request or Final checks) plus full `memory_quality_check` curation evidence, and makes no gate decisions.\n\nAnchor: \"Adjudicate (accepted/rejected) attempt\"",
+      "note": "The Reviewer writes local report-folder verdicts (template for verdictRef), edits via `task_doc`, reads briefs via `read_ar_files` and `knowledge_read`, checks focused tests (full/drift on request or Final checks) plus full `memory_quality_check` curation evidence, and makes no gate decisions.",
       "targets": [
         {
           "anchor": {
-            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
-            "content": "sha256:25383de5856874f0bc7e95989899281214d9f000a249f7e8b56e1df7df71e02e",
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
+            "content": "sha256:0408094e521fc337742a73527f1be200aedd8f0c3a765c55de7c572bd0426b7f",
             "locator": {
               "kind": "file"
             }
@@ -134,7 +134,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
             "content": "sha256:fc72e534adf9e90c7dd26c389512e390c246cef2b36b5b042192db053871866c",
             "locator": {
               "end": 25,
@@ -151,7 +151,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
             "content": "sha256:5b4ab46746e88e55c7c1ec5b1303de212d3abfb87819e2aea4b394f6ef455d6e",
             "locator": {
               "end": 15,
@@ -164,12 +164,12 @@
       ]
     },
     "28": {
-      "note": "The Reviewer's permitted read and check surface and its prohibitions on implementing, recording task acceptance, starting roles, publishing Git, deciding gates and absorbing another seat's work.\n\nAnchor: \"Adjudicate (accepted/rejected) attempt\"",
+      "note": "The Reviewer's permitted read and check surface and its prohibitions on implementing, recording task acceptance, starting roles, publishing Git, deciding gates and absorbing another seat's work.",
       "targets": [
         {
           "anchor": {
-            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
-            "content": "sha256:25383de5856874f0bc7e95989899281214d9f000a249f7e8b56e1df7df71e02e",
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
+            "content": "sha256:0408094e521fc337742a73527f1be200aedd8f0c3a765c55de7c572bd0426b7f",
             "locator": {
               "kind": "file"
             }
@@ -183,7 +183,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
             "content": "sha256:5b4ab46746e88e55c7c1ec5b1303de212d3abfb87819e2aea4b394f6ef455d6e",
             "locator": {
               "end": 15,
@@ -200,7 +200,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
             "content": "sha256:ea0fe48290b138f15f34b2663888b5395e0436081f248382377e82120c685db6",
             "locator": {
               "end": 27,
@@ -213,12 +213,12 @@
       ]
     },
     "36": {
-      "note": "The role directs opening available saved briefs before its source work. Compact rows can give applicable card status and a brief pointer with saved freshness. Fuller replies can include rule text. `knowledge_read` retrieves text-bearing views (`impact`, `search`, `records`, and `dependent`) paired with the code tree.\n\nAnchor: \"Adjudicate (accepted/rejected) attempt\"",
+      "note": "The role directs opening available saved briefs before its source work. Compact rows can give applicable card status and a brief pointer with saved freshness. Fuller replies can include rule text. `knowledge_read` retrieves text-bearing views (`impact`, `search`, `records`, and `dependent`) paired with the code tree.",
       "targets": [
         {
           "anchor": {
-            "blob": "d8dc851816bb59a2b83875750a85b09ae5d94e0a",
-            "content": "sha256:9ed1f75f7eddb604bd7984b66475ef70c533b07f859d77bb4e1ec2fee6d9934a",
+            "blob": "c58db04ddb2ba5adce25d268a056af21e550bebd",
+            "content": "sha256:4bf49d072378066d97c50393bc803d495ab2849616922aaebf689b8a9356f421",
             "locator": {
               "kind": "file"
             },
@@ -250,8 +250,8 @@
         },
         {
           "anchor": {
-            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
-            "content": "sha256:25383de5856874f0bc7e95989899281214d9f000a249f7e8b56e1df7df71e02e",
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
+            "content": "sha256:0408094e521fc337742a73527f1be200aedd8f0c3a765c55de7c572bd0426b7f",
             "locator": {
               "kind": "file"
             }
@@ -265,7 +265,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
             "content": "sha256:07d3356c259adf2ecf75dd2bc2cf51e60b16ba242bedc572cc9b7396fbb98454",
             "locator": {
               "end": 25,
@@ -300,7 +300,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
             "content": "sha256:7282beae94e8d66b11dafd9fe4429f3381944ed5fab651dce27d384e8ae05f71",
             "locator": {
               "end": 19,

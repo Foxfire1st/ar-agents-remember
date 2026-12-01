@@ -157,12 +157,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bd8c5abf70114ad970ce567d8119f171d9b510c9",
-            "content": "sha256:a5824e1c2ef143cdffea0f9bd5130b705f31e9c8752b1bd592b22b3cbc2798dc",
+            "blob": "393c46a26ed9736d6b9fc66db9d80b3779c83f31",
+            "content": "sha256:f759158d67e29e545b08d2a5e9df5bd72f459c681c1102d20310c8f07eb97daa",
             "locator": {
-              "end": 772,
+              "end": 756,
               "kind": "line_range",
-              "start": 725
+              "start": 688
             },
             "path": "mcp/src/agents_remember/mcp/tools/knowledge.py"
           },
@@ -170,12 +170,12 @@
         },
         {
           "anchor": {
-            "blob": "bd8c5abf70114ad970ce567d8119f171d9b510c9",
-            "content": "sha256:5d99f2c6b27e2468a571ec62cbcbf0522bbe1803f7d742b1e0bd3d43449d19cb",
+            "blob": "393c46a26ed9736d6b9fc66db9d80b3779c83f31",
+            "content": "sha256:74d0f1491b694ddbf65584b36f18073c55516147b11d07e54af4adddb94414be",
             "locator": {
-              "end": 979,
+              "end": 924,
               "kind": "line_range",
-              "start": 875
+              "start": 819
             },
             "path": "mcp/src/agents_remember/mcp/tools/knowledge.py"
           },

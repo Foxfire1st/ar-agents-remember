@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "fbb72bd710070b667954db00cb96e7c025875f14",
-        "content": "sha256:6719229f92906566ec63f012ae416bac7c6986c9e8e460b43f20b6206e714202",
+        "blob": "ee8d114e85a761f648e036d8a55e867e910840e5",
+        "content": "sha256:2bcc630bc6013d9eac173417ba13eb627874e526bbf264b03527180a412b1222",
         "locator": {
           "kind": "symbol",
           "name": "_writers_view"
@@ -22,15 +22,14 @@
   ],
   "references": {
     "1": {
-      "note": "`_record_view` validates `record_id` and tree presence, reads one record via `record_view`, strips inline `document`/`prose` text to location metadata, attaches standing, and bounds link/timeline lists.",
+      "note": "`_record_view` validates `record_id` and tree presence, reads one record via `record_view`, strips inline `document`/`prose` text to location metadata, attaches standing, and bounds link/timeline lists.\n\nAnchor: `_record_view`",
       "targets": [
         {
           "anchor": {
-            "blob": "fbb72bd710070b667954db00cb96e7c025875f14",
-            "content": "sha256:1e44a3f33c3194b139d9094935ad9e7b9d7a63d86b28b659122abb519aa28c8f",
+            "blob": "ee8d114e85a761f648e036d8a55e867e910840e5",
+            "content": "sha256:f9199d4f084a3d43462ed0ccf2bd2988f072c1b6c6ebc3aa1d95671a1b2dd57a",
             "locator": {
-              "kind": "symbol",
-              "name": "_record_view"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -42,7 +41,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fbb72bd710070b667954db00cb96e7c025875f14",
+            "blob": "ee8d114e85a761f648e036d8a55e867e910840e5",
             "content": "sha256:31be6e5fc691530669c71d9c906d06ae4ee8cdf0d7660ba803ce26cf371badee",
             "locator": {
               "kind": "symbol",
@@ -54,15 +53,14 @@
       ]
     },
     "3": {
-      "note": "`_marks_view` pages `weakness` and `dependent` rows using strict `rows:<n>` continuation tokens capped by `TOOL_ANSWER_LIST_MAX` and emits `readOn` when rows remain.",
+      "note": "`_marks_view` pages `weakness` and `dependent` rows using strict `rows:<n>` continuation tokens capped by `TOOL_ANSWER_LIST_MAX` and emits `readOn` when rows remain.\n\nAnchor: `_marks_view`",
       "targets": [
         {
           "anchor": {
-            "blob": "fbb72bd710070b667954db00cb96e7c025875f14",
-            "content": "sha256:257091113916685966e040de9ac06c088f9a6c02f695ecb5918b23941aae9cb9",
+            "blob": "ee8d114e85a761f648e036d8a55e867e910840e5",
+            "content": "sha256:f9199d4f084a3d43462ed0ccf2bd2988f072c1b6c6ebc3aa1d95671a1b2dd57a",
             "locator": {
-              "kind": "symbol",
-              "name": "_marks_view"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -70,15 +68,14 @@
       ]
     },
     "4": {
-      "note": "`_proposal_view` forwards `master_id`, `record_id`, `source_path`, and `limit` to `application.knowledge_consolidation_proposal.proposal_view` and translates `ProposalRefusal` into `_refused_read`.",
+      "note": "`_proposal_view` forwards `master_id`, `record_id`, `source_path`, and `limit` to `application.knowledge_consolidation_proposal.proposal_view` and translates `ProposalRefusal` into `_refused_read`.\n\nAnchor: `_proposal_view`",
       "targets": [
         {
           "anchor": {
-            "blob": "fbb72bd710070b667954db00cb96e7c025875f14",
-            "content": "sha256:ffac089c4a6474237a9e4237054af57eed447e9c60649ea7a2cd8cbbb1b568f6",
+            "blob": "ee8d114e85a761f648e036d8a55e867e910840e5",
+            "content": "sha256:f9199d4f084a3d43462ed0ccf2bd2988f072c1b6c6ebc3aa1d95671a1b2dd57a",
             "locator": {
-              "kind": "symbol",
-              "name": "_proposal_view"
+              "kind": "file"
             }
           },
           "kind": "code"

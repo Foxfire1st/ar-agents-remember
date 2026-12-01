@@ -13,7 +13,7 @@ Shared fixture and request-builder support for the dependent-deferral test suite
 ### Logic
 
 - Wraps `knowledge_writer_test_support.build_world` to create real temporary Git code and memory repositories paired with canonical `ar-task-document/v1` master task trees (`261112-BUG` and cross-master `261124-CAP`) under `tmp_path`.
-- Provides `seed_tasks`, `build_deferral_world`, `seed_deferred_world`, `write_dep`, `create_dependent`, operation builders (`defer_spec`, `defer_op`, `redefer_op`, `lift_op`, `confirm_op`, `row_op`), `dependent_doc`, `commit_memory` (refreshing `layout.json` `dependent_links` and `Code-Commit` trailer), `gate_trees`, `run_mqc`, and `read_dependents`.
+- Provides `seed_tasks`, `build_deferral_world`, `seed_deferred_world`, `write_dep`, `create_dependent`, operation builders (`defer_spec`, `defer_op`, `redefer_op`, `lift_op`, `confirm_op`, `row_op`), `dependent_doc`, `commit_memory` (refreshing `layout.json` `dependent_links` and `Code-Commit` trailer), `gate_trees`, `run_mqc`, and `read_dependents` (accepting `(world, *, stale_only=False)` and passing explicit `compact=False` into `ReadToolRequest` so deferral-row assertions keep reading full rows now that the `dependent` view defaults to compact).
 
 ## Relationships
 

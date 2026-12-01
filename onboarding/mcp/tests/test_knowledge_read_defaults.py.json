@@ -1,0 +1,433 @@
+{
+  "path": "mcp/tests/test_knowledge_read_defaults.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "7809f861fc0f19ea0fb8f50fd01f1d0dc847ded1",
+        "content": "sha256:631416556d51235ddfec89731c66065b222a24497755fdff75e701323f68bbd1",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_unknown_repo_id_and_no_selection_are_refused"
+        }
+      },
+      "facet": "Unknown repo_id refuses selected_input_unavailable and omitting all three selectors refuses invalid-input.",
+      "id": "PRF-2DDE1P",
+      "invariant": "INV-XBFEEQ",
+      "origin": {
+        "handoffEntry": "BUG-R79@v1 §2",
+        "leaf": "261112-BUG-L79"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7809f861fc0f19ea0fb8f50fd01f1d0dc847ded1",
+        "content": "sha256:185b9d215c17d89a580b08603a2de25e5f19cf5e102079e4115006329bda736c",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_continuation_pages_pair_the_same_code_tree_under_a_resolved_root"
+        }
+      },
+      "facet": "Continuation pages under a resolved memoryRoot preserve identical code-tree pairing.",
+      "id": "PRF-5D6H5W",
+      "invariant": "INV-XBFEEQ",
+      "origin": {
+        "handoffEntry": "BUG-R79@v1 §2",
+        "leaf": "261112-BUG-L79"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7809f861fc0f19ea0fb8f50fd01f1d0dc847ded1",
+        "content": "sha256:ea989cc3b09ae9b56431e602de9f1cab51102857bdf3d091cae81ae89c2d3a0b",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_record_compact_end_to_end_cuts_a_real_timeline"
+        }
+      },
+      "facet": "End-to-end record(compact=True) cuts a real large invariant timeline inside the 5,000-token bound without overflow.",
+      "id": "PRF-5Q4S5R",
+      "invariant": "INV-7VSV2E",
+      "origin": {
+        "handoffEntry": "BUG-R79@v1 §4",
+        "leaf": "261112-BUG-L79"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7809f861fc0f19ea0fb8f50fd01f1d0dc847ded1",
+        "content": "sha256:9d5aed0116117def6a7345e099ab6a9160681f12b5fb7671d3b18c746c88123b",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_record_compact_bounds_a_large_family_end_to_end"
+        }
+      },
+      "facet": "End-to-end record(compact=True) bounds a large family's locations, entries, members, and routes inside the 5,000-token bound.",
+      "id": "PRF-6MRY9C",
+      "invariant": "INV-7VSV2E",
+      "origin": {
+        "handoffEntry": "BUG-R79@v1 §4",
+        "leaf": "261112-BUG-L79"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7809f861fc0f19ea0fb8f50fd01f1d0dc847ded1",
+        "content": "sha256:288e43568b42a8a89a136510bf33df8bec048e556edf8c4d6cfe116f97840310",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_relative_locations_use_the_resolved_root_and_configured_repositories"
+        }
+      },
+      "facet": "relative_locations is computed against the resolved memory root rather than None.",
+      "id": "PRF-8KMHCS",
+      "invariant": "INV-XBFEEQ",
+      "origin": {
+        "handoffEntry": "BUG-R79@v1 §2",
+        "leaf": "261112-BUG-L79"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7809f861fc0f19ea0fb8f50fd01f1d0dc847ded1",
+        "content": "sha256:7d11c8b2fa66bb626588dd1e057d98d7a3b210eaa49c28873eed920b585190d0",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_explicit_memory_root_wins_over_contract_and_repo_id"
+        }
+      },
+      "facet": "Explicit memoryRoot always takes precedence over contractPath and repo_id.",
+      "id": "PRF-ASM62S",
+      "invariant": "INV-XBFEEQ",
+      "origin": {
+        "handoffEntry": "BUG-R79@v1 §2",
+        "leaf": "261112-BUG-L79"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7809f861fc0f19ea0fb8f50fd01f1d0dc847ded1",
+        "content": "sha256:b3719b0e980d1417f010207662e66a664eaf283731415e8c2d6b1ef2275b3f9a",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_record_compact_projects_events_entries_and_stays_bounded"
+        }
+      },
+      "facet": "record(compact=True) projects timeline events and entry arrays to compact shapes inside 5,000 tokens while leaving truth.record_view untouched.",
+      "id": "PRF-CZMZY2",
+      "invariant": "INV-7VSV2E",
+      "origin": {
+        "handoffEntry": "BUG-R79@v1 §4",
+        "leaf": "261112-BUG-L79"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7809f861fc0f19ea0fb8f50fd01f1d0dc847ded1",
+        "content": "sha256:3ccb9805358781ba9210c868a4aff8be237a7c94120cf3ef6691b1d2b5b112e2",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_leaf_enclosure_refuses_a_bare_repo_id"
+        }
+      },
+      "facet": "Inside a leaf enclosure, bare repo_id without memoryRoot or contractPath refuses selected_input_unavailable.",
+      "id": "PRF-D76SGA",
+      "invariant": "INV-XBFEEQ",
+      "origin": {
+        "handoffEntry": "BUG-R79@v1 §2",
+        "leaf": "261112-BUG-L79"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7809f861fc0f19ea0fb8f50fd01f1d0dc847ded1",
+        "content": "sha256:a8ceb003b42a77d7303007cae67eb2f16da7a1afd9531be95c274ca796c1e3dc",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_repo_id_resolves_the_configured_memory_root"
+        }
+      },
+      "facet": "Omitting memoryRoot with repo_id outside a leaf enclosure resolves the configured memory root.",
+      "id": "PRF-D7QE6G",
+      "invariant": "INV-XBFEEQ",
+      "origin": {
+        "handoffEntry": "BUG-R79@v1 §2",
+        "leaf": "261112-BUG-L79"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7809f861fc0f19ea0fb8f50fd01f1d0dc847ded1",
+        "content": "sha256:81b5f2194c9cc9e8907c7e37768f49d9b4b47d0651ed65be8b727e2e2dbc8684",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_record_keeps_the_full_shape_when_compact_is_omitted"
+        }
+      },
+      "facet": "Omitting compact on view='record' preserves the full uncompacted record shape.",
+      "id": "PRF-GX33HW",
+      "invariant": "INV-7VSV2E",
+      "origin": {
+        "handoffEntry": "BUG-R79@v1 §4",
+        "leaf": "261112-BUG-L79"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7809f861fc0f19ea0fb8f50fd01f1d0dc847ded1",
+        "content": "sha256:66889a6c6a20909fbbd5ca965e09e3ca5c3a69aeeb13bcc853e0b1cafa620d41",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_contract_path_resolves_the_leaf_memory_root_and_pairs_its_code"
+        }
+      },
+      "facet": "Omitting memoryRoot with contractPath resolves the leaf memory worktree and pairs the leaf code tree.",
+      "id": "PRF-J75Y64",
+      "invariant": "INV-XBFEEQ",
+      "origin": {
+        "handoffEntry": "BUG-R79@v1 §2",
+        "leaf": "261112-BUG-L79"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7809f861fc0f19ea0fb8f50fd01f1d0dc847ded1",
+        "content": "sha256:7aefcc7a8eb89988ec98feddfa402cd56a8aed9bacc6493b56ff63bfec81c262",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_impact_defaults_compact_and_explicit_false_returns_full_rows"
+        }
+      },
+      "facet": "impact defaults to compact output and returns full rows when compact=False is passed.",
+      "id": "PRF-JP13NC",
+      "invariant": "INV-32YB23",
+      "origin": {
+        "handoffEntry": "BUG-R79@v1 §3",
+        "leaf": "261112-BUG-L79"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7809f861fc0f19ea0fb8f50fd01f1d0dc847ded1",
+        "content": "sha256:eceac42d252ba2be2d383320b41b88d0a121f6657cfbe2487d8e83a081c9c26c",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_effective_compact_names_each_view_default_and_honours_explicit_values"
+        }
+      },
+      "facet": "effective_compact defaults impact and dependent to True, defaults other views to False, and honors explicit bool overrides.",
+      "id": "PRF-QBRWY2",
+      "invariant": "INV-32YB23",
+      "origin": {
+        "handoffEntry": "BUG-R79@v1 §3",
+        "leaf": "261112-BUG-L79"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7809f861fc0f19ea0fb8f50fd01f1d0dc847ded1",
+        "content": "sha256:c156cca2b4758c22d18e63f06a342b0584a2649a341a407bcefbff92f4b19245",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_dependent_defaults_compact_and_explicit_false_returns_full_rows"
+        }
+      },
+      "facet": "dependent defaults to compact output without moving-commit walks and returns full rows when compact=False is passed.",
+      "id": "PRF-VX1AE0",
+      "invariant": "INV-32YB23",
+      "origin": {
+        "handoffEntry": "BUG-R79@v1 §3",
+        "leaf": "261112-BUG-L79"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7809f861fc0f19ea0fb8f50fd01f1d0dc847ded1",
+        "content": "sha256:77930eab7996a0b59f29253e3df2b3622fca3b9ae38f84a10af0ece2acae4ee0",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_record_compact_keeps_a_dependent_document_and_bounds_its_links"
+        }
+      },
+      "facet": "End-to-end record(compact=True) preserves dependent['document'] while bounding movedLinks and stands_on without blob hashes.",
+      "id": "PRF-YH4RTA",
+      "invariant": "INV-7VSV2E",
+      "origin": {
+        "handoffEntry": "BUG-R79@v1 §4",
+        "leaf": "261112-BUG-L79"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Tests per-view `effective_compact` defaults, compact-by-default `impact` and `dependent` with explicit `compact=False` full rows, and omitted-compact full `record` output.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7809f861fc0f19ea0fb8f50fd01f1d0dc847ded1",
+            "content": "sha256:eceac42d252ba2be2d383320b41b88d0a121f6657cfbe2487d8e83a081c9c26c",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_effective_compact_names_each_view_default_and_honours_explicit_values"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "7809f861fc0f19ea0fb8f50fd01f1d0dc847ded1",
+            "content": "sha256:7aefcc7a8eb89988ec98feddfa402cd56a8aed9bacc6493b56ff63bfec81c262",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_impact_defaults_compact_and_explicit_false_returns_full_rows"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "7809f861fc0f19ea0fb8f50fd01f1d0dc847ded1",
+            "content": "sha256:c156cca2b4758c22d18e63f06a342b0584a2649a341a407bcefbff92f4b19245",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_dependent_defaults_compact_and_explicit_false_returns_full_rows"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "7809f861fc0f19ea0fb8f50fd01f1d0dc847ded1",
+            "content": "sha256:81b5f2194c9cc9e8907c7e37768f49d9b4b47d0651ed65be8b727e2e2dbc8684",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_record_keeps_the_full_shape_when_compact_is_omitted"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "Tests optional `memoryRoot` precedence (`memoryRoot` > `contractPath` > `repo_id`), leaf-enclosure bare-`repo_id` refusal, error refusals, blank selectors, `relative_locations`, and continuation pairing.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7809f861fc0f19ea0fb8f50fd01f1d0dc847ded1",
+            "content": "sha256:66889a6c6a20909fbbd5ca965e09e3ca5c3a69aeeb13bcc853e0b1cafa620d41",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_contract_path_resolves_the_leaf_memory_root_and_pairs_its_code"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "7809f861fc0f19ea0fb8f50fd01f1d0dc847ded1",
+            "content": "sha256:a8ceb003b42a77d7303007cae67eb2f16da7a1afd9531be95c274ca796c1e3dc",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_repo_id_resolves_the_configured_memory_root"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "7809f861fc0f19ea0fb8f50fd01f1d0dc847ded1",
+            "content": "sha256:7d11c8b2fa66bb626588dd1e057d98d7a3b210eaa49c28873eed920b585190d0",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_explicit_memory_root_wins_over_contract_and_repo_id"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "7809f861fc0f19ea0fb8f50fd01f1d0dc847ded1",
+            "content": "sha256:3ccb9805358781ba9210c868a4aff8be237a7c94120cf3ef6691b1d2b5b112e2",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_leaf_enclosure_refuses_a_bare_repo_id"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "7809f861fc0f19ea0fb8f50fd01f1d0dc847ded1",
+            "content": "sha256:631416556d51235ddfec89731c66065b222a24497755fdff75e701323f68bbd1",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_unknown_repo_id_and_no_selection_are_refused"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "7809f861fc0f19ea0fb8f50fd01f1d0dc847ded1",
+            "content": "sha256:185b9d215c17d89a580b08603a2de25e5f19cf5e102079e4115006329bda736c",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_continuation_pages_pair_the_same_code_tree_under_a_resolved_root"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "Tests bounded `record(compact=True)` within 5,000 tokens across synthetic, dependent, large-family, and real-timeline end-to-end cases.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7809f861fc0f19ea0fb8f50fd01f1d0dc847ded1",
+            "content": "sha256:b3719b0e980d1417f010207662e66a664eaf283731415e8c2d6b1ef2275b3f9a",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_record_compact_projects_events_entries_and_stays_bounded"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "7809f861fc0f19ea0fb8f50fd01f1d0dc847ded1",
+            "content": "sha256:77930eab7996a0b59f29253e3df2b3622fca3b9ae38f84a10af0ece2acae4ee0",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_record_compact_keeps_a_dependent_document_and_bounds_its_links"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "7809f861fc0f19ea0fb8f50fd01f1d0dc847ded1",
+            "content": "sha256:9d5aed0116117def6a7345e099ab6a9160681f12b5fb7671d3b18c746c88123b",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_record_compact_bounds_a_large_family_end_to_end"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "7809f861fc0f19ea0fb8f50fd01f1d0dc847ded1",
+            "content": "sha256:ea989cc3b09ae9b56431e602de9f1cab51102857bdf3d091cae81ae89c2d3a0b",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_record_compact_end_to_end_cuts_a_real_timeline"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

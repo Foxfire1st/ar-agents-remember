@@ -1,0 +1,16 @@
+{
+  "closed": true,
+  "crossing": "261112_BUG-FIXES-AND-ISSUE-TRACKING-crossing-9",
+  "rows": [],
+  "schema": "ar-history/v1",
+  "sharedRevisions": [
+    {
+      "record": "DPD-PYMM5P",
+      "revision": 13
+    },
+    {
+      "record": "INV-HERZ7X",
+      "revision": 3
+    }
+  ]
+}
