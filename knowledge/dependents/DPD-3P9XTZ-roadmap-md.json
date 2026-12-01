@@ -1,27 +1,12 @@
 {
   "confirmed": {
-    "codeTree": "af88a85dc8da08e4a316a4b458227cad59e76c91",
-    "commit": "021fb21ad55e9964c7186b48309321206775a51d",
+    "codeTree": "75d08b452ae939df96709f629468b0ec9684f5a1",
+    "commit": "b9cd4b5f795b15fe67b5e2e9b1f875a3301ab44b",
     "role": "curator",
-    "statement": "Audited ROADMAP.md (lines 1-152) against CAP-L5 tree af88a85d after docs/concepts.md updates: core memory model, Beyond code directions, and Nearer for code directions remain accurate with zero contradiction.",
-    "task": "261124-CAP-L5",
+    "statement": "Audited ROADMAP.md (lines 1-156) at candidate tree 75d08b452ae9 over mcp-v3.2.0: lines 137-138 accurately state that a tool searches records by words (resolving DFR-CHCWF5), lines 141-144 add a non-promissory local curation model direction, and all remaining claims hold against all four stands_on targets.",
+    "task": "261130-FEA-L3",
     "uncommitted": true
   },
-  "deferrals": [
-    {
-      "condition": {
-        "file": "ROADMAP.md",
-        "note": "Update ROADMAP.md line 137 to reflect knowledge_read FTS5 word search."
-      },
-      "createdAt": "2026-11-27T05:21:53.021838Z",
-      "createdByLeaf": "261112-KNO-L5",
-      "fileBlob": "aea3f91850e82875762348cd5c92a3525a30a89a",
-      "id": "DFR-CHCWF5",
-      "owner": "261112-KNO",
-      "passage": "ROADMAP.md line 137 ('no tool searches the memory by words')",
-      "reason": "Pre-existing KNO-R07 contradiction (knowledge_read view='search' provides FTS5 word search); accepted as non-L5 deferral under 261112-KNO by Reviewer in KNO-L5-F07."
-    }
-  ],
   "document": "ROADMAP.md",
   "id": "DPD-3P9XTZ",
   "origin": {
@@ -32,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 12,
+  "revision": 13,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -46,25 +31,25 @@
       "path": "dashboard/src/panels/review/tree/ReviewTree.tsx"
     },
     {
-      "blob": "a4cd8f85d3c687f5538b0215ce749f90d773af10",
+      "blob": "47e6c9d6a41cc0a7245aabc15e52d504562d95ae",
       "kind": "file",
       "path": "docs/concepts.md"
     },
     {
-      "blob": "7fc484927e69f78af2b11c24a5b8a78585ce3c41",
+      "blob": "1df0d8045902f18be3157b09b8f090aa0b0a4ef0",
       "kind": "file",
       "path": "docs/benchmarks-methodology.md"
     }
   ],
   "writer": {
-    "at": "2026-11-26T23:45:16+01:00",
+    "at": "2026-12-01T21:42:24+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261124-CAP-L5",
+    "leaf": "261130-FEA-L3",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "070ba77b-3cd4-5c53-bf76-974cdc140846",
-    "task": "261124-CAP"
+    "seat": "00782282-4381-42ae-9f3e-3e9b87b342a5",
+    "task": "261130-FEA"
   }
 }
