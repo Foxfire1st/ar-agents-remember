@@ -280,12 +280,12 @@
       ]
     },
     "41": {
-      "note": "The cases that measure the movement inference: a source rename is never a recorded movement and carries no inference, the same rename with no authored edge is a retraction and an addition, and a side that did not resolve exactly keeps its own state and reason.\n\nAnchor: `test_a_source_rename_is_displayed_as_a_labelled_git_inference`",
+      "note": "The cases that measure the movement inference: a source rename is never a recorded movement and carries no inference, the same rename with no authored edge is a retraction and an addition, and a side that did not resolve exactly keeps its own state and reason.",
       "targets": [
         {
           "anchor": {
-            "blob": "b2988f6b2880854b942ad85dea6de14ff88eb7c9",
-            "content": "sha256:d48782df1cc07dc9fa8556307192ab80fe5651cdc798afaab7fd5d94fd22b31e",
+            "blob": "0055b9ff1fe5e3931a930764101f9a571e5a65f2",
+            "content": "sha256:cff950fd3c22be990b83a180fe89059340c8a9dde3e1312378b55418be0691c6",
             "locator": {
               "kind": "file"
             },

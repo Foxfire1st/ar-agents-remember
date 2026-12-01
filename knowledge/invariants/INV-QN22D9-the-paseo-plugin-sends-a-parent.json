@@ -1,0 +1,52 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Realized in parent_line_policy.ts, turn_ended.ts and declared_end.ts and proved by the plugin's turn-end tests; it prevents a Manager from being woken for every ordinary hand-off or reply between its seats, which spent most of its turns and cache reads on lines it could not act on."
+  },
+  "applicability": "Every role-agent turn end the AR Paseo plugin handles, and the line it may send the agent's recorded parent or the current Manager standing in for it.",
+  "conditions": [
+    "A leaf seat's silent end gives its parent the counted line only from the third silent end in a row; a role that is never sent back gives the line at its first silent end, since it has no tries.",
+    "A turn that did not complete (failed, cancelled or without a reported outcome) gives the line whatever else the turn holds, a declaring turn included.",
+    "An `IDENTITY MISMATCH:` last line, a declared wait checked three times and an agent wait the seat asked nothing each give their own line, whatever hand-off the turn also holds.",
+    "When the host's facts are unavailable, an end that holds no hand-off gives the line as the safe act.",
+    "A delivered return to the parent still suppresses an owed line that carries no capped or unrequested mark; a marked line goes out despite the return.",
+    "The ends that give a line take precedence over a hand-off: a hand-off to anyone, and a declared wait with a hand-off, give the parent nothing only in a completed turn whose declaration carries no capped or unrequested mark."
+  ],
+  "exclusions": [
+    "A seat that completed its task or comes with an issue reaches its Manager by its own `role_message`, which this rule does not change.",
+    "Which seats are sent back, how often, and the silent-end count belong to INV-1ZKP4R.",
+    "The holds, order and provider-limit gates of an owed line are unchanged."
+  ],
+  "id": "INV-QN22D9",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "node --experimental-strip-types --test server/*.test.ts (paseo_plugin) -> 338 pass; mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.test.ts::\"L77-R2: a parent hears of a turn end only when the child went silent, cannot report, or cannot be judged\""
+      ],
+      "path": "l77-handoff.json"
+    },
+    "handoffEntry": "BUG-R77@v1 §2",
+    "leaf": "261112-BUG-L77",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The Paseo plugin sends a parent a line about a child's turn end only for a leaf seat's counted third-or-later silent end, a silent end of a role that is never sent back, a turn that did not complete, an IDENTITY MISMATCH: last line, a declared wait's capped or unrequested mark, or an end whose host facts are unavailable and that holds no hand-off; a hand-off to anyone, a reply to a waiting sender, a running subagent, a child in a turn, a closed or archived seat, a permission wait and a declared wait with a hand-off give the parent nothing.",
+  "supersedes": [],
+  "title": "A parent hears of a child's turn end only when the end concerns it",
+  "writer": {
+    "at": "2026-12-01T01:44:24+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L77",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "8f9dc7e2-bc48-460d-95be-b540ce8d7ed2",
+    "task": "261112-BUG"
+  }
+}

@@ -3,8 +3,26 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "4991b7ad2171c545cd836dec0f200c9fe3abf620",
-        "content": "sha256:98701bdc6acf0519dbca242b3a0b952db76e7cff71cfb17ac5e6f47f47d5a00a",
+        "blob": "cd239259cdcae9c5a320804ec736b7475429c0e9",
+        "content": "sha256:71e63dae85cf3e7c4dec775555d8572fb1389bae47840155790319a23ac79597",
+        "locator": {
+          "kind": "symbol",
+          "name": "noteDeclaredEnd"
+        }
+      },
+      "id": "RLZ-82ZTD9",
+      "invariant": "INV-QJTQ98",
+      "origin": {
+        "handoffEntry": "BUG-R77@v1 §3",
+        "leaf": "261112-BUG-L77"
+      },
+      "rationale": "Writes the marked left-alone hand-off row for a declaring end with a hand-off and no mark.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "cd239259cdcae9c5a320804ec736b7475429c0e9",
+        "content": "sha256:71e63dae85cf3e7c4dec775555d8572fb1389bae47840155790319a23ac79597",
         "locator": {
           "kind": "symbol",
           "name": "noteDeclaredEnd"
@@ -16,13 +34,13 @@
         "handoffEntry": "M1-F02/F04 INV-CAAWDR anchors and text",
         "leaf": "261112-BUG-L76"
       },
-      "rationale": "Decides a declaring end: counts the answered check, arms no check past the limit, writes the capped rows and sends the marked parent line.",
+      "rationale": "Decides a declaring end: counts the answered check, arms no check past the limit, writes the capped rows and sends the marked parent line, or the plain line for a turn that did not complete.",
       "role": "primary-authority"
     },
     {
       "anchor": {
-        "blob": "4991b7ad2171c545cd836dec0f200c9fe3abf620",
-        "content": "sha256:98701bdc6acf0519dbca242b3a0b952db76e7cff71cfb17ac5e6f47f47d5a00a",
+        "blob": "cd239259cdcae9c5a320804ec736b7475429c0e9",
+        "content": "sha256:71e63dae85cf3e7c4dec775555d8572fb1389bae47840155790319a23ac79597",
         "locator": {
           "kind": "symbol",
           "name": "noteDeclaredEnd"
@@ -34,12 +52,12 @@
         "handoffEntry": "BUG-R76@v1 §2 cap",
         "leaf": "261112-BUG-L76"
       },
-      "rationale": "Decides a declaring end: counts the answered check, arms no check past the limit, writes the capped rows and sends the marked parent line through the injected parent send.",
+      "rationale": "Decides a declaring end: counts the answered check, arms no check past the limit, writes the capped rows and sends the marked parent line, or the plain line for a turn that did not complete, through the injected parent send.",
       "role": "primary-authority"
     },
     {
       "anchor": {
-        "blob": "4991b7ad2171c545cd836dec0f200c9fe3abf620",
+        "blob": "cd239259cdcae9c5a320804ec736b7475429c0e9",
         "content": "sha256:a63ba81138002cb80c46794801a2cd3cd6d4152f72fae20e5e56ed19aa235ee6",
         "locator": {
           "kind": "symbol",
@@ -57,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "4991b7ad2171c545cd836dec0f200c9fe3abf620",
+        "blob": "cd239259cdcae9c5a320804ec736b7475429c0e9",
         "content": "sha256:a63ba81138002cb80c46794801a2cd3cd6d4152f72fae20e5e56ed19aa235ee6",
         "locator": {
           "kind": "symbol",
@@ -75,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "4991b7ad2171c545cd836dec0f200c9fe3abf620",
+        "blob": "cd239259cdcae9c5a320804ec736b7475429c0e9",
         "content": "sha256:a63ba81138002cb80c46794801a2cd3cd6d4152f72fae20e5e56ed19aa235ee6",
         "locator": {
           "kind": "symbol",
@@ -90,6 +108,24 @@
       },
       "rationale": "Counts the answered helper check and bounds the per-seat run.",
       "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "cd239259cdcae9c5a320804ec736b7475429c0e9",
+        "content": "sha256:71e63dae85cf3e7c4dec775555d8572fb1389bae47840155790319a23ac79597",
+        "locator": {
+          "kind": "symbol",
+          "name": "noteDeclaredEnd"
+        }
+      },
+      "id": "RLZ-T0QKKC",
+      "invariant": "INV-QN22D9",
+      "origin": {
+        "handoffEntry": "BUG-R77@v1 §2",
+        "leaf": "261112-BUG-L77"
+      },
+      "rationale": "A declaring end sends the parent the marked line of a wait the plugin gives up on, or the line of a turn that did not complete; a hand-off beside the declaration alone no longer sends one.",
+      "role": "enforcement"
     }
   ],
   "references": {
@@ -98,7 +134,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4991b7ad2171c545cd836dec0f200c9fe3abf620",
+            "blob": "cd239259cdcae9c5a320804ec736b7475429c0e9",
             "content": "sha256:a63ba81138002cb80c46794801a2cd3cd6d4152f72fae20e5e56ed19aa235ee6",
             "locator": {
               "kind": "symbol",
@@ -114,8 +150,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4991b7ad2171c545cd836dec0f200c9fe3abf620",
-            "content": "sha256:98701bdc6acf0519dbca242b3a0b952db76e7cff71cfb17ac5e6f47f47d5a00a",
+            "blob": "cd239259cdcae9c5a320804ec736b7475429c0e9",
+            "content": "sha256:71e63dae85cf3e7c4dec775555d8572fb1389bae47840155790319a23ac79597",
             "locator": {
               "kind": "symbol",
               "name": "noteDeclaredEnd"
@@ -130,8 +166,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4991b7ad2171c545cd836dec0f200c9fe3abf620",
-            "content": "sha256:98701bdc6acf0519dbca242b3a0b952db76e7cff71cfb17ac5e6f47f47d5a00a",
+            "blob": "cd239259cdcae9c5a320804ec736b7475429c0e9",
+            "content": "sha256:71e63dae85cf3e7c4dec775555d8572fb1389bae47840155790319a23ac79597",
             "locator": {
               "kind": "symbol",
               "name": "noteDeclaredEnd"
@@ -142,12 +178,12 @@
       ]
     },
     "4": {
-      "note": "The parent line carries every mark of the end, and a hand-off alone still gives the hand-off's line.",
+      "note": "The parent line carries every mark of the end and is sent for a marked end or a turn that did not complete; a hand-off alone gives no line and writes its no-line row.",
       "targets": [
         {
           "anchor": {
-            "blob": "4991b7ad2171c545cd836dec0f200c9fe3abf620",
-            "content": "sha256:98701bdc6acf0519dbca242b3a0b952db76e7cff71cfb17ac5e6f47f47d5a00a",
+            "blob": "cd239259cdcae9c5a320804ec736b7475429c0e9",
+            "content": "sha256:71e63dae85cf3e7c4dec775555d8572fb1389bae47840155790319a23ac79597",
             "locator": {
               "kind": "symbol",
               "name": "noteDeclaredEnd"
@@ -162,8 +198,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4991b7ad2171c545cd836dec0f200c9fe3abf620",
-            "content": "sha256:98701bdc6acf0519dbca242b3a0b952db76e7cff71cfb17ac5e6f47f47d5a00a",
+            "blob": "cd239259cdcae9c5a320804ec736b7475429c0e9",
+            "content": "sha256:71e63dae85cf3e7c4dec775555d8572fb1389bae47840155790319a23ac79597",
             "locator": {
               "kind": "symbol",
               "name": "noteDeclaredEnd"

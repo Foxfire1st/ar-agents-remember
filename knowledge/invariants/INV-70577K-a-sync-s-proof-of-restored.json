@@ -8,6 +8,7 @@
   },
   "applicability": "Restoration of substantive tracked and untracked parked work onto an admitted carried code or memory head.",
   "conditions": [
+    "The recorded stash is this side's own park, checked before the proof reads it; a foreign recorded entry refuses instead of being compared.",
     "Proof enumerates the complete live recorded stash, including its untracked third parent.",
     "The expected reapply is computable and every expected entry matches the worktree; already-held edits are restored.",
     "An unreadable inventory is a failed proof, never acceptance from a capped sample."
@@ -28,27 +29,20 @@
     "leaf": "260928-MIK-L153",
     "task": "260928-MIK"
   },
-  "revision": 2,
+  "revision": 3,
   "schema": "ar-invariant/v1",
-  "statement": "A sync proves restoration across the complete live recorded stash, including entries beyond the journal sample, by comparing every substantive entry with its computable prescribed native reapply result; already-held edits pass, while mismatch, unreadable inventory and uncomputable expectations fail without sample acceptance.",
+  "statement": "A sync proves restoration across the complete live recorded stash, an entry first proven to be this sync side's own park, including entries beyond the journal sample, by comparing every substantive entry with its computable prescribed native reapply result; already-held edits pass, while mismatch, unreadable inventory and uncomputable expectations fail without sample acceptance.",
   "supersedes": [],
+  "title": "Restoration is proven over the complete own-park recorded stash",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "260928-MIK-L61",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "260928-MIK",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-11-30T22:36:03+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L78",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "6a165187-1b29-4575-aa3e-2c0369343be8",
+    "task": "261112-BUG"
   }
 }

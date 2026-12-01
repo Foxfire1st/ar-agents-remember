@@ -4,8 +4,26 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "f80913c6c0c03f887222d9ae1b8fb523f2d2844f",
-        "content": "sha256:0112f53ac6a8c48dfee7be224f560ebba39aec58e64bc79e69a1c16a1037e8e5",
+        "blob": "c0bda114f95657268a5d8cbd7d7e890caa10bd2f",
+        "content": "sha256:e0c3afa9e273d17b5b88f0217e8201984e997d578162063c5f6e2c62231a98c1",
+        "locator": {
+          "kind": "symbol",
+          "name": "create_app"
+        }
+      },
+      "id": "RLZ-05H2FX",
+      "invariant": "INV-K7E4TT",
+      "origin": {
+        "handoffEntry": "BUG-R72@v1 item 5 / _BoundedReads deterministic teardown",
+        "leaf": "261112-BUG-L69"
+      },
+      "rationale": "The serving app replaces its lifespan with the serving lifespan after the routes register, so it installs the teardown again around that lifespan; without this the served app would lose the deterministic teardown.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "c0bda114f95657268a5d8cbd7d7e890caa10bd2f",
+        "content": "sha256:e0c3afa9e273d17b5b88f0217e8201984e997d578162063c5f6e2c62231a98c1",
         "locator": {
           "kind": "symbol",
           "name": "create_app"
@@ -22,12 +40,12 @@
     },
     {
       "anchor": {
-        "blob": "f80913c6c0c03f887222d9ae1b8fb523f2d2844f",
+        "blob": "c0bda114f95657268a5d8cbd7d7e890caa10bd2f",
         "content": "sha256:b0302869279c44b6140dccf2b8be95d70735be0a47bd73f46e447cdb22de1484",
         "locator": {
-          "end": 143,
+          "end": 144,
           "kind": "line_range",
-          "start": 96
+          "start": 97
         }
       },
       "id": "RLZ-K8504A",
@@ -41,7 +59,7 @@
     },
     {
       "anchor": {
-        "blob": "f80913c6c0c03f887222d9ae1b8fb523f2d2844f",
+        "blob": "c0bda114f95657268a5d8cbd7d7e890caa10bd2f",
         "content": "sha256:594e15b9b4fbc0139d61473bf108a57d9edcf8058d3d535c0c2ff0e90e8b6d51",
         "locator": {
           "kind": "symbol",
@@ -59,8 +77,8 @@
     },
     {
       "anchor": {
-        "blob": "f80913c6c0c03f887222d9ae1b8fb523f2d2844f",
-        "content": "sha256:d4d903cffcfc7a64944dd2d7e851eb956fd42a40cd648bd02c75ca7b5ad48164",
+        "blob": "c0bda114f95657268a5d8cbd7d7e890caa10bd2f",
+        "content": "sha256:32c30e39dff4208c8d5d6926923083f86f62d2b36fc8b88e005edcc2c0957939",
         "locator": {
           "kind": "file"
         }
@@ -81,8 +99,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f80913c6c0c03f887222d9ae1b8fb523f2d2844f",
-            "content": "sha256:0112f53ac6a8c48dfee7be224f560ebba39aec58e64bc79e69a1c16a1037e8e5",
+            "blob": "c0bda114f95657268a5d8cbd7d7e890caa10bd2f",
+            "content": "sha256:e0c3afa9e273d17b5b88f0217e8201984e997d578162063c5f6e2c62231a98c1",
             "locator": {
               "kind": "symbol",
               "name": "create_app"
@@ -97,24 +115,24 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f80913c6c0c03f887222d9ae1b8fb523f2d2844f",
+            "blob": "c0bda114f95657268a5d8cbd7d7e890caa10bd2f",
             "content": "sha256:8cefbf065294bb243ae149ae0cbae2cb9eabf17fe9de232cab85532b576416f4",
             "locator": {
-              "end": 250,
+              "end": 252,
               "kind": "line_range",
-              "start": 242
+              "start": 244
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "f80913c6c0c03f887222d9ae1b8fb523f2d2844f",
+            "blob": "c0bda114f95657268a5d8cbd7d7e890caa10bd2f",
             "content": "sha256:19d37f2073afce4e2b986327eaf142bc27c860696d3f1bb6f37203a8baf3a27d",
             "locator": {
-              "end": 282,
+              "end": 284,
               "kind": "line_range",
-              "start": 277
+              "start": 279
             }
           },
           "kind": "code"
@@ -126,24 +144,24 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f80913c6c0c03f887222d9ae1b8fb523f2d2844f",
+            "blob": "c0bda114f95657268a5d8cbd7d7e890caa10bd2f",
             "content": "sha256:594e15b9b4fbc0139d61473bf108a57d9edcf8058d3d535c0c2ff0e90e8b6d51",
             "locator": {
-              "end": 182,
+              "end": 183,
               "kind": "line_range",
-              "start": 158
+              "start": 159
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "f80913c6c0c03f887222d9ae1b8fb523f2d2844f",
+            "blob": "c0bda114f95657268a5d8cbd7d7e890caa10bd2f",
             "content": "sha256:56fd848ad8d50d4755644ec2b3082345a01488d076940b9a93fce9fce0955aba",
             "locator": {
-              "end": 274,
+              "end": 276,
               "kind": "line_range",
-              "start": 242
+              "start": 244
             }
           },
           "kind": "code"

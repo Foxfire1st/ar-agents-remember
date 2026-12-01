@@ -34,33 +34,33 @@ The NET/generation cases assert these properties:
   (`superseded`) while the live view moves on (`current`, new digest). cit:([`test_a_pinned_generation_reopens_after_the_branch_advances`], mcp/tests/test_master_net_generation.py:306-329)
 - `test_an_opened_file_stays_bound_to_the_listed_generation` — a pinned file expansion
   returns the recorded bytes while the live expansion returns `after: None`.
-  cit:([`test_an_opened_file_stays_bound_to_the_listed_generation`], mcp/tests/test_master_net_generation.py:332-363)
+  cit:([`test_an_opened_file_stays_bound_to_the_listed_generation`], mcp/tests/test_master_net_generation.py:332-365)
 - `test_an_unreadable_child_never_invalidates_the_net` — a garbage leaf contract plus an
   unresolvable leaf commit leave the net matching the live integrated result.
-  cit:([`test_an_unreadable_child_never_invalidates_the_net`], mcp/tests/test_master_net_generation.py:366-383)
+  cit:([`test_an_unreadable_child_never_invalidates_the_net`], mcp/tests/test_master_net_generation.py:368-385)
 - `test_a_missing_code_endpoint_is_refused_never_substituted` — a missing endpoint is
   refused by name (`not-recorded` / `unresolvable`), never substituted with a later tip;
-  an unknown master keeps degrading to empty. cit:([`test_a_missing_code_endpoint_is_refused_never_substituted`], mcp/tests/test_master_net_generation.py:386-417)
+  an unknown master keeps degrading to empty. cit:([`test_a_missing_code_endpoint_is_refused_never_substituted`], mcp/tests/test_master_net_generation.py:388-419)
 - `test_a_live_leaf_is_labelled_working_and_its_draft_stays_out_of_the_net` — a live leaf
   row reads `working` beside the integrated net and its uncommitted delta never leaks in.
-  cit:([`test_a_live_leaf_is_labelled_working_and_its_draft_stays_out_of_the_net`], mcp/tests/test_master_net_generation.py:420-473)
+  cit:([`test_a_live_leaf_is_labelled_working_and_its_draft_stays_out_of_the_net`], mcp/tests/test_master_net_generation.py:422-475)
 - `test_the_master_routes_carry_the_generation_and_its_named_refusal` — the served routes:
   the list publishes `generation` + `currentness` + `scope`, and the shared 400/404 mapping
-  carries the named refusal. cit:([`test_the_master_routes_carry_the_generation_and_its_named_refusal`], mcp/tests/test_master_net_generation.py:476-502)
+  carries the named refusal. cit:([`test_the_master_routes_carry_the_generation_and_its_named_refusal`], mcp/tests/test_master_net_generation.py:478-504)
 - `test_a_diff_failure_after_validation_is_refused_never_reported_as_zero` — the F1 fix:
   a diff that fails *after* endpoint validation (monkeypatched
   `changed_files_with_counts` raising) is refused with `kind == "unresolvable"`, never
-  reported as an empty net. cit:([`test_a_diff_failure_after_validation_is_refused_never_reported_as_zero`], mcp/tests/test_master_net_generation.py:505-523)
+  reported as an empty net. cit:([`test_a_diff_failure_after_validation_is_refused_never_reported_as_zero`], mcp/tests/test_master_net_generation.py:507-525)
 
 Two cases hold the master net's endpoint-keyed reuse.
 `test_a_master_net_is_served_again_from_its_endpoint_commits` reads the real
 `/api/changeset/master` route twice on one registered app and requires the second read to
 add no net diff and no sidecar decision while both bodies match.
-cit:([`test_a_master_net_is_served_again_from_its_endpoint_commits`], mcp/tests/test_master_net_generation.py:743-790)
+cit:([`test_a_master_net_is_served_again_from_its_endpoint_commits`], mcp/tests/test_master_net_generation.py:745-792)
 `test_a_master_nets_sidecar_flags_follow_the_onboarding_index` requires a created or
 rewritten onboarding route index to move the `hasSidecar` flag on the next read, so the
 flags are observed rather than frozen.
-cit:([`test_a_master_nets_sidecar_flags_follow_the_onboarding_index`], mcp/tests/test_master_net_generation.py:793-844)
+cit:([`test_a_master_nets_sidecar_flags_follow_the_onboarding_index`], mcp/tests/test_master_net_generation.py:795-846)
 
 Additional address-preservation cases exercise quoted names, leading spaces and literal backslashes
 through inventory, closeout worklists, rename destinations and the changeset route. Their literal

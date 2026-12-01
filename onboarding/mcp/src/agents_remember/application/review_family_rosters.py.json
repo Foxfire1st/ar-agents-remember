@@ -469,14 +469,15 @@
       ]
     },
     "33": {
-      "note": "The cases that drive the roster read through the production review over a real enclosure.\n\nAnchor: `test_a_successor_family_revision_is_read_from_its_own_rows_not_inherited`",
+      "note": "The cases that drive the roster read through the production review over a real enclosure.",
       "targets": [
         {
           "anchor": {
-            "blob": "ad638ac1b54db37d8ed4f7655ba8f7a94063bbec",
-            "content": "sha256:4a078d59f7bbd0a4200d4558e70c6a9acb1aa2a641ab803150b92035d440abae",
+            "blob": "1c2ceedf245951c0e197dddd9ad444bb886890ae",
+            "content": "sha256:c5bba3f2b9cdb23158327fda9f2fac10f2722489bf65482217c9b7a1a4952684",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_a_successor_family_revision_is_read_from_its_own_rows_not_inherited"
             },
             "path": "mcp/tests/test_review_family_context.py"
           },

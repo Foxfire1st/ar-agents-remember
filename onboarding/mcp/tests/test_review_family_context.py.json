@@ -4,14 +4,15 @@
   "realizes": [],
   "references": {
     "42": {
-      "note": "`test_a_successor_family_revision_is_read_from_its_own_rows_not_inherited` supplies the current fixture or assertion described above.\n\nAnchor: `test_a_successor_family_revision_is_read_from_its_own_rows_not_inherited`",
+      "note": "`test_a_successor_family_revision_is_read_from_its_own_rows_not_inherited` supplies the current fixture or assertion described above.",
       "targets": [
         {
           "anchor": {
-            "blob": "ad638ac1b54db37d8ed4f7655ba8f7a94063bbec",
-            "content": "sha256:4a078d59f7bbd0a4200d4558e70c6a9acb1aa2a641ab803150b92035d440abae",
+            "blob": "1c2ceedf245951c0e197dddd9ad444bb886890ae",
+            "content": "sha256:c5bba3f2b9cdb23158327fda9f2fac10f2722489bf65482217c9b7a1a4952684",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_a_successor_family_revision_is_read_from_its_own_rows_not_inherited"
             }
           },
           "kind": "test"
@@ -19,14 +20,15 @@
       ]
     },
     "43": {
-      "note": "`test_a_shared_member_is_one_canonical_revision_referenced_in_two_contexts` supplies the current fixture or assertion described above.\n\nAnchor: `test_a_shared_member_is_one_canonical_revision_referenced_in_two_contexts`",
+      "note": "`test_a_shared_member_is_one_canonical_revision_referenced_in_two_contexts` supplies the current fixture or assertion described above.",
       "targets": [
         {
           "anchor": {
-            "blob": "ad638ac1b54db37d8ed4f7655ba8f7a94063bbec",
-            "content": "sha256:4a078d59f7bbd0a4200d4558e70c6a9acb1aa2a641ab803150b92035d440abae",
+            "blob": "1c2ceedf245951c0e197dddd9ad444bb886890ae",
+            "content": "sha256:c3835850d63b2382297abe38480d2397e57bc11a6bee8024c4ae22d6c3b5de51",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_a_shared_member_is_one_canonical_revision_referenced_in_two_contexts"
             }
           },
           "kind": "test"
@@ -38,7 +40,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ad638ac1b54db37d8ed4f7655ba8f7a94063bbec",
+            "blob": "1c2ceedf245951c0e197dddd9ad444bb886890ae",
             "content": "sha256:4a96b2f2715b6ae54ce0bb4a46be04669f042e40bdb09a3300437768d5dc8ca1",
             "locator": {
               "kind": "symbol",
@@ -54,7 +56,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ad638ac1b54db37d8ed4f7655ba8f7a94063bbec",
+            "blob": "1c2ceedf245951c0e197dddd9ad444bb886890ae",
             "content": "sha256:3f20aeadf06591947c1cb32bf37b371480244ff4225ca1da6b6c2f643b76eee3",
             "locator": {
               "kind": "symbol",
@@ -66,14 +68,15 @@
       ]
     },
     "46": {
-      "note": "`test_a_roster_walk_larger_than_one_page_terminates_with_a_page_and_no_failure` supplies the current fixture or assertion described above.\n\nAnchor: `test_a_roster_walk_larger_than_one_page_terminates_with_a_page_and_no_failure`",
+      "note": "`test_a_roster_walk_larger_than_one_page_terminates_with_a_page_and_no_failure` supplies the current fixture or assertion described above.",
       "targets": [
         {
           "anchor": {
-            "blob": "ad638ac1b54db37d8ed4f7655ba8f7a94063bbec",
-            "content": "sha256:4a078d59f7bbd0a4200d4558e70c6a9acb1aa2a641ab803150b92035d440abae",
+            "blob": "1c2ceedf245951c0e197dddd9ad444bb886890ae",
+            "content": "sha256:28cc6917a6b51891aa52ac599107eaffd7731190ce3886765051b45999f73049",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_a_roster_walk_larger_than_one_page_terminates_with_a_page_and_no_failure"
             }
           },
           "kind": "test"
@@ -85,7 +88,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ad638ac1b54db37d8ed4f7655ba8f7a94063bbec",
+            "blob": "1c2ceedf245951c0e197dddd9ad444bb886890ae",
             "content": "sha256:dab1c6896d19d89c9e8807fb3a8cee4137e3c904fd507a838878c1fdb2e3e14d",
             "locator": {
               "end": 74,
@@ -114,14 +117,15 @@
       ]
     },
     "49": {
-      "note": "**The leaf's load-bearing properties, one case each, and the fact that nothing here builds a review payload.**\n\nAnchor: `build_family_scenario`",
+      "note": "**The leaf's load-bearing properties, one case each, and the fact that nothing here builds a review payload.**",
       "targets": [
         {
           "anchor": {
-            "blob": "ad638ac1b54db37d8ed4f7655ba8f7a94063bbec",
-            "content": "sha256:4a078d59f7bbd0a4200d4558e70c6a9acb1aa2a641ab803150b92035d440abae",
+            "blob": "1c2ceedf245951c0e197dddd9ad444bb886890ae",
+            "content": "sha256:3f6ecdd1cd8f2c8d9ffeec5ad98399edb381c34398c27c4a10357a5bd7d02f9d",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "build_family_scenario"
             }
           },
           "kind": "test"
@@ -129,14 +133,15 @@
       ]
     },
     "50": {
-      "note": "The frozen scenario handle the cases read.\n\nAnchor: `FamilyScenario`",
+      "note": "The frozen scenario handle the cases read.",
       "targets": [
         {
           "anchor": {
-            "blob": "ad638ac1b54db37d8ed4f7655ba8f7a94063bbec",
-            "content": "sha256:4a078d59f7bbd0a4200d4558e70c6a9acb1aa2a641ab803150b92035d440abae",
+            "blob": "1c2ceedf245951c0e197dddd9ad444bb886890ae",
+            "content": "sha256:c3781872d77ae2db4ffe1beaa74335232c5f9315814e98875bd23d2339c4b27e",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "FamilyScenario"
             }
           },
           "kind": "test"
@@ -144,16 +149,16 @@
       ]
     },
     "51": {
-      "note": "The module-scoped scenario fixture.",
+      "note": "The module-scoped scenario fixture.\n\nAnchor: `scenario`",
       "targets": [
         {
           "anchor": {
-            "blob": "ad638ac1b54db37d8ed4f7655ba8f7a94063bbec",
-            "content": "sha256:b1106045aaae1caaab2872dec7f9717c802e0a983e5fcd114489c090cb335485",
+            "blob": "1c2ceedf245951c0e197dddd9ad444bb886890ae",
+            "content": "sha256:1f34b6c8edeba98cf3d42e7a237175564936aba55d1f96be9651a4dc66fd2fdf",
             "locator": {
-              "end": 131,
+              "end": 129,
               "kind": "line_range",
-              "start": 128
+              "start": 125
             }
           },
           "kind": "test"
@@ -161,14 +166,15 @@
       ]
     },
     "52": {
-      "note": "**The real leaf enclosure built over the shared endpoint fixture, with two real knowledge datasets.**\n\nAnchor: `build_family_scenario`",
+      "note": "**The real leaf enclosure built over the shared endpoint fixture, with two real knowledge datasets.**",
       "targets": [
         {
           "anchor": {
-            "blob": "ad638ac1b54db37d8ed4f7655ba8f7a94063bbec",
-            "content": "sha256:4a078d59f7bbd0a4200d4558e70c6a9acb1aa2a641ab803150b92035d440abae",
+            "blob": "1c2ceedf245951c0e197dddd9ad444bb886890ae",
+            "content": "sha256:3f6ecdd1cd8f2c8d9ffeec5ad98399edb381c34398c27c4a10357a5bd7d02f9d",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "build_family_scenario"
             }
           },
           "kind": "test"
@@ -176,14 +182,15 @@
       ]
     },
     "55": {
-      "note": "**One membership row built by the test-only fixture helper, not the retired canonical authoring plane.**\n\nAnchor: `_author_membership`",
+      "note": "**One membership row built by the test-only fixture helper, not the retired canonical authoring plane.**",
       "targets": [
         {
           "anchor": {
-            "blob": "ad638ac1b54db37d8ed4f7655ba8f7a94063bbec",
-            "content": "sha256:4a078d59f7bbd0a4200d4558e70c6a9acb1aa2a641ab803150b92035d440abae",
+            "blob": "1c2ceedf245951c0e197dddd9ad444bb886890ae",
+            "content": "sha256:8af2319642f50d5a1222a3f994f5c365aa514d1de3d770223417ad5aa8d25b32",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "_author_membership"
             }
           },
           "kind": "test"
@@ -195,7 +202,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ad638ac1b54db37d8ed4f7655ba8f7a94063bbec",
+            "blob": "1c2ceedf245951c0e197dddd9ad444bb886890ae",
             "content": "sha256:3d3bce080767be5b51fb5e92ef5367f803c5d7282534d3fb3fa097be7744a0ef",
             "locator": {
               "kind": "symbol",
@@ -211,7 +218,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ad638ac1b54db37d8ed4f7655ba8f7a94063bbec",
+            "blob": "1c2ceedf245951c0e197dddd9ad444bb886890ae",
             "content": "sha256:8228c0821e2a0b8d68f8fe65f2d9aa4269a91c919a8c8733a7d9d34ab6eca5da",
             "locator": {
               "kind": "symbol",
@@ -227,7 +234,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ad638ac1b54db37d8ed4f7655ba8f7a94063bbec",
+            "blob": "1c2ceedf245951c0e197dddd9ad444bb886890ae",
             "content": "sha256:3f6873b3d82e3d9ea7a8dcde01d3ae410dcb42ea7dc2311a5471d0f31b4f10be",
             "locator": {
               "kind": "symbol",
@@ -243,7 +250,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ad638ac1b54db37d8ed4f7655ba8f7a94063bbec",
+            "blob": "1c2ceedf245951c0e197dddd9ad444bb886890ae",
             "content": "sha256:647eec84575f88665c35ffbb1d828ab5515e718ac5ac41fbce8eaa5641b4c8a3",
             "locator": {
               "kind": "symbol",
@@ -259,7 +266,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ad638ac1b54db37d8ed4f7655ba8f7a94063bbec",
+            "blob": "1c2ceedf245951c0e197dddd9ad444bb886890ae",
             "content": "sha256:316eb67aa9a8163f8e3f94bdb6dfb4658570ebc28ffdb75fde574759258dad51",
             "locator": {
               "kind": "symbol",
@@ -271,14 +278,15 @@
       ]
     },
     "61": {
-      "note": "An unchanged family still composed at its own revision.\n\nAnchor: `test_a_family_that_did_not_move_is_still_composed_at_its_own_revision`",
+      "note": "An unchanged family still composed at its own revision.",
       "targets": [
         {
           "anchor": {
-            "blob": "ad638ac1b54db37d8ed4f7655ba8f7a94063bbec",
-            "content": "sha256:4a078d59f7bbd0a4200d4558e70c6a9acb1aa2a641ab803150b92035d440abae",
+            "blob": "1c2ceedf245951c0e197dddd9ad444bb886890ae",
+            "content": "sha256:5a6dd06f0eb4744c36f17909bfe605e8c270030edb03bd4fb82d1dfa4e7691d5",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_a_family_that_did_not_move_is_still_composed_at_its_own_revision"
             }
           },
           "kind": "test"
@@ -286,14 +294,15 @@
       ]
     },
     "62": {
-      "note": "**A successor revision read from its own rows, with the dropped membership still carried on the side that records it.**\n\nAnchor: `test_a_successor_family_revision_is_read_from_its_own_rows_not_inherited`",
+      "note": "**A successor revision read from its own rows, with the dropped membership still carried on the side that records it.**",
       "targets": [
         {
           "anchor": {
-            "blob": "ad638ac1b54db37d8ed4f7655ba8f7a94063bbec",
-            "content": "sha256:4a078d59f7bbd0a4200d4558e70c6a9acb1aa2a641ab803150b92035d440abae",
+            "blob": "1c2ceedf245951c0e197dddd9ad444bb886890ae",
+            "content": "sha256:c5bba3f2b9cdb23158327fda9f2fac10f2722489bf65482217c9b7a1a4952684",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_a_successor_family_revision_is_read_from_its_own_rows_not_inherited"
             }
           },
           "kind": "test"
@@ -301,14 +310,15 @@
       ]
     },
     "63": {
-      "note": "**One canonical revision referenced in two contexts, with the unique count not growing.**\n\nAnchor: `test_a_shared_member_is_one_canonical_revision_referenced_in_two_contexts`",
+      "note": "**One canonical revision referenced in two contexts, with the unique count not growing.**",
       "targets": [
         {
           "anchor": {
-            "blob": "ad638ac1b54db37d8ed4f7655ba8f7a94063bbec",
-            "content": "sha256:4a078d59f7bbd0a4200d4558e70c6a9acb1aa2a641ab803150b92035d440abae",
+            "blob": "1c2ceedf245951c0e197dddd9ad444bb886890ae",
+            "content": "sha256:c3835850d63b2382297abe38480d2397e57bc11a6bee8024c4ae22d6c3b5de51",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_a_shared_member_is_one_canonical_revision_referenced_in_two_contexts"
             }
           },
           "kind": "test"
@@ -316,14 +326,15 @@
       ]
     },
     "64": {
-      "note": "**A member change making its family context available and concluding nothing about the guarantee.**\n\nAnchor: `test_a_member_change_makes_its_family_context_available_and_concludes_nothing`",
+      "note": "**A member change making its family context available and concluding nothing about the guarantee.**",
       "targets": [
         {
           "anchor": {
-            "blob": "ad638ac1b54db37d8ed4f7655ba8f7a94063bbec",
-            "content": "sha256:4a078d59f7bbd0a4200d4558e70c6a9acb1aa2a641ab803150b92035d440abae",
+            "blob": "1c2ceedf245951c0e197dddd9ad444bb886890ae",
+            "content": "sha256:bad96c362a0cb799577ce4c2656c4c34c213e16e6d2fc2f2bb7c7e32bfefdc74",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_a_member_change_makes_its_family_context_available_and_concludes_nothing"
             }
           },
           "kind": "test"
@@ -335,7 +346,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ad638ac1b54db37d8ed4f7655ba8f7a94063bbec",
+            "blob": "1c2ceedf245951c0e197dddd9ad444bb886890ae",
             "content": "sha256:87cb9bbe5b9f2b4610ba0c2cef638f3f3fcc0682939c458f1e922b7120a88251",
             "locator": {
               "kind": "symbol",
@@ -351,7 +362,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ad638ac1b54db37d8ed4f7655ba8f7a94063bbec",
+            "blob": "1c2ceedf245951c0e197dddd9ad444bb886890ae",
             "content": "sha256:4a96b2f2715b6ae54ce0bb4a46be04669f042e40bdb09a3300437768d5dc8ca1",
             "locator": {
               "kind": "symbol",
@@ -367,7 +378,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ad638ac1b54db37d8ed4f7655ba8f7a94063bbec",
+            "blob": "1c2ceedf245951c0e197dddd9ad444bb886890ae",
             "content": "sha256:eb22ff5b03bcac6d12325be3c6a82ef9421e9fe7276e81ae56ce0f0f1b79dc1b",
             "locator": {
               "kind": "symbol",
@@ -379,14 +390,15 @@
       ]
     },
     "68": {
-      "note": "A family only the candidate records as a one-sided context with a stated absence.\n\nAnchor: `test_a_family_only_the_candidate_records_is_a_one_sided_context_with_a_stated_absence`",
+      "note": "A family only the candidate records as a one-sided context with a stated absence.",
       "targets": [
         {
           "anchor": {
-            "blob": "ad638ac1b54db37d8ed4f7655ba8f7a94063bbec",
-            "content": "sha256:4a078d59f7bbd0a4200d4558e70c6a9acb1aa2a641ab803150b92035d440abae",
+            "blob": "1c2ceedf245951c0e197dddd9ad444bb886890ae",
+            "content": "sha256:ab7a1f130e1d623cc4538224993a2e0a64890a51f53119000fe477e3d058be44",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_a_family_only_the_candidate_records_is_a_one_sided_context_with_a_stated_absence"
             }
           },
           "kind": "test"
@@ -394,14 +406,15 @@
       ]
     },
     "71": {
-      "note": "**A truncated roster staying partial with the owner's counts and the cursor that reaches the rest.**\n\nAnchor: `test_a_truncated_roster_stays_partial_with_the_owners_counts_and_continuation`",
+      "note": "**A truncated roster staying partial with the owner's counts and the cursor that reaches the rest.**",
       "targets": [
         {
           "anchor": {
-            "blob": "ad638ac1b54db37d8ed4f7655ba8f7a94063bbec",
-            "content": "sha256:4a078d59f7bbd0a4200d4558e70c6a9acb1aa2a641ab803150b92035d440abae",
+            "blob": "1c2ceedf245951c0e197dddd9ad444bb886890ae",
+            "content": "sha256:b55dbffb43fe033f58d0fc82ab1834e5c8517276daaa40b8d96b323f2fe9a006",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_a_truncated_roster_stays_partial_with_the_owners_counts_and_continuation"
             }
           },
           "kind": "test"
@@ -413,7 +426,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ad638ac1b54db37d8ed4f7655ba8f7a94063bbec",
+            "blob": "1c2ceedf245951c0e197dddd9ad444bb886890ae",
             "content": "sha256:3a8e3899ae9c77bd8b5fe0ea9997c92f22f51c0b26a259a14ddaf7f803543eba",
             "locator": {
               "kind": "symbol",
@@ -429,7 +442,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ad638ac1b54db37d8ed4f7655ba8f7a94063bbec",
+            "blob": "1c2ceedf245951c0e197dddd9ad444bb886890ae",
             "content": "sha256:3f20aeadf06591947c1cb32bf37b371480244ff4225ca1da6b6c2f643b76eee3",
             "locator": {
               "kind": "symbol",
@@ -445,7 +458,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ad638ac1b54db37d8ed4f7655ba8f7a94063bbec",
+            "blob": "1c2ceedf245951c0e197dddd9ad444bb886890ae",
             "content": "sha256:c843df0735fee9c74f0bd3897e2e4a03de65a2ff87f0c7e81a90655a0f524601",
             "locator": {
               "kind": "symbol",
@@ -461,7 +474,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ad638ac1b54db37d8ed4f7655ba8f7a94063bbec",
+            "blob": "1c2ceedf245951c0e197dddd9ad444bb886890ae",
             "content": "sha256:1abf318900d0df914418afdf04c0d9170ae747cc83291e715170cccbd356e832",
             "locator": {
               "kind": "symbol",
@@ -477,7 +490,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ad638ac1b54db37d8ed4f7655ba8f7a94063bbec",
+            "blob": "1c2ceedf245951c0e197dddd9ad444bb886890ae",
             "content": "sha256:e157b8681c725e8634add396a8cbe08c9ab00719b1feec0a54ac780e0cd68f71",
             "locator": {
               "kind": "symbol",
@@ -489,14 +502,15 @@
       ]
     },
     "77": {
-      "note": "**The complete source inventory and its unique counts not growing with a repeated membership.**\n\nAnchor: `test_the_complete_source_population_does_not_grow_with_a_repeated_membership`",
+      "note": "**The complete source inventory and its unique counts not growing with a repeated membership.**",
       "targets": [
         {
           "anchor": {
-            "blob": "ad638ac1b54db37d8ed4f7655ba8f7a94063bbec",
-            "content": "sha256:4a078d59f7bbd0a4200d4558e70c6a9acb1aa2a641ab803150b92035d440abae",
+            "blob": "1c2ceedf245951c0e197dddd9ad444bb886890ae",
+            "content": "sha256:2800f27110fa267317ab99d21441e3c2e51d8aa4389b980ad2228342b4e10ea1",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_the_complete_source_population_does_not_grow_with_a_repeated_membership"
             }
           },
           "kind": "test"
@@ -504,12 +518,12 @@
       ]
     },
     "78": {
-      "note": "The one-sided family fixture.\n\nAnchor: `_author_added_family`",
+      "note": "The one-sided family fixture.",
       "targets": [
         {
           "anchor": {
-            "blob": "ad638ac1b54db37d8ed4f7655ba8f7a94063bbec",
-            "content": "sha256:4a078d59f7bbd0a4200d4558e70c6a9acb1aa2a641ab803150b92035d440abae",
+            "blob": "1c2ceedf245951c0e197dddd9ad444bb886890ae",
+            "content": "sha256:696cd6bacc804a722572ca980d37e671fea078485d0a236777c1cd73064e2528",
             "locator": {
               "kind": "file"
             }
@@ -519,14 +533,15 @@
       ]
     },
     "79": {
-      "note": "The review of a subject the fixture never authored.\n\nAnchor: `_review_of_unfamiliar_invariant`",
+      "note": "The review of a subject the fixture never authored.",
       "targets": [
         {
           "anchor": {
-            "blob": "ad638ac1b54db37d8ed4f7655ba8f7a94063bbec",
-            "content": "sha256:4a078d59f7bbd0a4200d4558e70c6a9acb1aa2a641ab803150b92035d440abae",
+            "blob": "1c2ceedf245951c0e197dddd9ad444bb886890ae",
+            "content": "sha256:a992c957acc682088f07563fd278b8c8fcf0c5c2db9e4884ee56d7c7b10c9a9a",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "_review_of_unfamiliar_invariant"
             }
           },
           "kind": "test"
@@ -538,7 +553,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ad638ac1b54db37d8ed4f7655ba8f7a94063bbec",
+            "blob": "1c2ceedf245951c0e197dddd9ad444bb886890ae",
             "content": "sha256:ca4f2764502b0e8a42a713e1e682739caf27bb92c42bd99d2543ae8dbf2555ff",
             "locator": {
               "kind": "symbol",
@@ -554,7 +569,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ad638ac1b54db37d8ed4f7655ba8f7a94063bbec",
+            "blob": "1c2ceedf245951c0e197dddd9ad444bb886890ae",
             "content": "sha256:1b0e9f056c525652a65a6eea40cf62cd6226505b4ce2310f92f492ddc35f3543",
             "locator": {
               "kind": "symbol",
@@ -566,14 +581,15 @@
       ]
     },
     "82": {
-      "note": "**Further memberships built through test-only row construction, so a roster needs more than one page of the production read walk.**\n\nAnchor: `_author_extra_roster_rows`",
+      "note": "**Further memberships built through test-only row construction, so a roster needs more than one page of the production read walk.**",
       "targets": [
         {
           "anchor": {
-            "blob": "ad638ac1b54db37d8ed4f7655ba8f7a94063bbec",
-            "content": "sha256:4a078d59f7bbd0a4200d4558e70c6a9acb1aa2a641ab803150b92035d440abae",
+            "blob": "1c2ceedf245951c0e197dddd9ad444bb886890ae",
+            "content": "sha256:e8946ed22f049d0afd94b4469a13f100aad75ac5c5011e97b50dd9f2f6b1dde3",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "_author_extra_roster_rows"
             }
           },
           "kind": "test"
@@ -585,7 +601,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ad638ac1b54db37d8ed4f7655ba8f7a94063bbec",
+            "blob": "1c2ceedf245951c0e197dddd9ad444bb886890ae",
             "content": "sha256:efddf612bc46aab78ea6cefdbc7372fb900d35de4d478e63ad9e97e0fa388b12",
             "locator": {
               "kind": "symbol",
@@ -601,7 +617,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ad638ac1b54db37d8ed4f7655ba8f7a94063bbec",
+            "blob": "1c2ceedf245951c0e197dddd9ad444bb886890ae",
             "content": "sha256:c8abbe0c101e73c3af483adf8a09805f216d3f1c5bbdcdf377172da387a7fa2c",
             "locator": {
               "kind": "symbol",
@@ -613,14 +629,15 @@
       ]
     },
     "85": {
-      "note": "**The page the pre-correction guard refused: a completed FINAL page carrying only its own share, which used to answer a server failure.**\n\nAnchor: `test_the_final_page_of_a_long_walk_may_carry_only_its_own_share`",
+      "note": "**The page the pre-correction guard refused: a completed FINAL page carrying only its own share, which used to answer a server failure.**",
       "targets": [
         {
           "anchor": {
-            "blob": "ad638ac1b54db37d8ed4f7655ba8f7a94063bbec",
-            "content": "sha256:4a078d59f7bbd0a4200d4558e70c6a9acb1aa2a641ab803150b92035d440abae",
+            "blob": "1c2ceedf245951c0e197dddd9ad444bb886890ae",
+            "content": "sha256:9322c340c3268a97e9c570d3b81a4167e6e41e929affa4e05b245299e718bfa8",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_the_final_page_of_a_long_walk_may_carry_only_its_own_share"
             }
           },
           "kind": "test"
@@ -628,14 +645,15 @@
       ]
     },
     "86": {
-      "note": "**The multi-page boundary: every step is this route's own answer and the pages together carried exactly the owner's total.**\n\nAnchor: `test_a_roster_walk_larger_than_one_page_terminates_with_a_page_and_no_failure`",
+      "note": "**The multi-page boundary: every step is this route's own answer and the pages together carried exactly the owner's total.**",
       "targets": [
         {
           "anchor": {
-            "blob": "ad638ac1b54db37d8ed4f7655ba8f7a94063bbec",
-            "content": "sha256:4a078d59f7bbd0a4200d4558e70c6a9acb1aa2a641ab803150b92035d440abae",
+            "blob": "1c2ceedf245951c0e197dddd9ad444bb886890ae",
+            "content": "sha256:28cc6917a6b51891aa52ac599107eaffd7731190ce3886765051b45999f73049",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_a_roster_walk_larger_than_one_page_terminates_with_a_page_and_no_failure"
             }
           },
           "kind": "test"

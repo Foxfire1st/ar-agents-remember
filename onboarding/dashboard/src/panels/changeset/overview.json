@@ -8,7 +8,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bc619da1b078b6dec2504f6ccd2110d41805a24a",
+            "blob": "3737e7bc424b19079e6ec5d8c569af08377beae8",
             "content": "sha256:4c1ee7ea52690bf26e08d81dae077c82c25e2b12b98eac954503f2824feda89e",
             "locator": {
               "kind": "symbol",
@@ -20,12 +20,12 @@
         },
         {
           "anchor": {
-            "blob": "bc619da1b078b6dec2504f6ccd2110d41805a24a",
+            "blob": "3737e7bc424b19079e6ec5d8c569af08377beae8",
             "content": "sha256:8806057e1f4126c574302654a3671bcc196c4b79905ae08946128c0e758d9b13",
             "locator": {
-              "end": 127,
+              "end": 131,
               "kind": "line_range",
-              "start": 108
+              "start": 112
             },
             "path": "mcp/src/agents_remember/serving/changeset.py"
           },
@@ -859,12 +859,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bc619da1b078b6dec2504f6ccd2110d41805a24a",
+            "blob": "3737e7bc424b19079e6ec5d8c569af08377beae8",
             "content": "sha256:c0ad04ef56c199e4145dee058c921ac7700e48c5b6c2392b857c0c04641fe5b9",
             "locator": {
-              "end": 383,
+              "end": 387,
               "kind": "line_range",
-              "start": 326
+              "start": 330
             },
             "path": "mcp/src/agents_remember/serving/changeset.py"
           },
@@ -872,12 +872,12 @@
         },
         {
           "anchor": {
-            "blob": "bc619da1b078b6dec2504f6ccd2110d41805a24a",
+            "blob": "3737e7bc424b19079e6ec5d8c569af08377beae8",
             "content": "sha256:5bab569843b75404aeee826ce4d9597cba896f8f2563eecba60aea8853334d45",
             "locator": {
-              "end": 547,
+              "end": 551,
               "kind": "line_range",
-              "start": 446
+              "start": 450
             },
             "path": "mcp/src/agents_remember/serving/changeset.py"
           },

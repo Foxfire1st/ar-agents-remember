@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "a97e2f2ffff5af2f9a27813fb81ad88400e499fa",
+        "blob": "bea8faa2a933b6a4244cde10186802a507efd1ec",
         "content": "sha256:922996d688a0da0b1b5ea5a4a8a115a7bbc3a4d464e26834da27e36fa9a9613c",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "a97e2f2ffff5af2f9a27813fb81ad88400e499fa",
+        "blob": "bea8faa2a933b6a4244cde10186802a507efd1ec",
         "content": "sha256:630defe29a0c2a1845cab84ad949294c8213b3e9fb96fecc25b043e1ae8d0d1e",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "a97e2f2ffff5af2f9a27813fb81ad88400e499fa",
+        "blob": "bea8faa2a933b6a4244cde10186802a507efd1ec",
         "content": "sha256:e1313da8f56b303cb703c063979ceede04d9f96d1f81d2fec9252dcab608a86f",
         "locator": {
           "kind": "symbol",
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "a97e2f2ffff5af2f9a27813fb81ad88400e499fa",
+        "blob": "bea8faa2a933b6a4244cde10186802a507efd1ec",
         "content": "sha256:7f721e32abafe703b0d3c6e1f7f66ea25148fed031b5ace96e9bcacf899e5d3f",
         "locator": {
           "kind": "symbol",
@@ -75,7 +75,25 @@
     },
     {
       "anchor": {
-        "blob": "a97e2f2ffff5af2f9a27813fb81ad88400e499fa",
+        "blob": "bea8faa2a933b6a4244cde10186802a507efd1ec",
+        "content": "sha256:a785390c945231d744bae20382cf17f5156f13eaca26dae7b0cef6f9eef738f6",
+        "locator": {
+          "kind": "symbol",
+          "name": "restore_parked_wip"
+        }
+      },
+      "id": "RLZ-BN4TT3",
+      "invariant": "INV-AADV7Q",
+      "origin": {
+        "handoffEntry": "BUG-R78@v1 item 3",
+        "leaf": "261112-BUG-L78"
+      },
+      "rationale": "Calls the ownership check before the crash-window retention, the already-held proof and the re-apply, so a foreign recorded stash is never compared, applied or marked restored.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "bea8faa2a933b6a4244cde10186802a507efd1ec",
         "content": "sha256:7ded4584d75bd0d66abef0c4dea9f4c6c024cc3571ddbc44584e112b0ab463e2",
         "locator": {
           "kind": "symbol",
@@ -93,7 +111,7 @@
     },
     {
       "anchor": {
-        "blob": "a97e2f2ffff5af2f9a27813fb81ad88400e499fa",
+        "blob": "bea8faa2a933b6a4244cde10186802a507efd1ec",
         "content": "sha256:df20c5fc6f50a38ec260bbaa6172fe162e85a7fc4a91c4ccffe824d3e1692782",
         "locator": {
           "kind": "symbol",
@@ -111,7 +129,7 @@
     },
     {
       "anchor": {
-        "blob": "a97e2f2ffff5af2f9a27813fb81ad88400e499fa",
+        "blob": "bea8faa2a933b6a4244cde10186802a507efd1ec",
         "content": "sha256:5e272c22cc08b6237bb712684d8ad38c400ba8b7fd693e8a3a046c66ccb7d962",
         "locator": {
           "kind": "symbol",
@@ -129,7 +147,7 @@
     },
     {
       "anchor": {
-        "blob": "a97e2f2ffff5af2f9a27813fb81ad88400e499fa",
+        "blob": "bea8faa2a933b6a4244cde10186802a507efd1ec",
         "content": "sha256:80d1610f228ba9d72ea9b088dc869c26928e10d1861d0aaefbddc7c59f45123d",
         "locator": {
           "kind": "symbol",
@@ -147,7 +165,7 @@
     },
     {
       "anchor": {
-        "blob": "a97e2f2ffff5af2f9a27813fb81ad88400e499fa",
+        "blob": "bea8faa2a933b6a4244cde10186802a507efd1ec",
         "content": "sha256:e7ccfa5ee84155c1f48195b0ead457be0001019f22fd4236e203ae0e46cc7d51",
         "locator": {
           "kind": "symbol",
@@ -165,7 +183,7 @@
     },
     {
       "anchor": {
-        "blob": "a97e2f2ffff5af2f9a27813fb81ad88400e499fa",
+        "blob": "bea8faa2a933b6a4244cde10186802a507efd1ec",
         "content": "sha256:d028a8fe2bfab6fd2a9097ac6cfd8f5d7dafa4043a48a071b7c2b2d22ed3da61",
         "locator": {
           "kind": "symbol",
@@ -183,7 +201,7 @@
     },
     {
       "anchor": {
-        "blob": "a97e2f2ffff5af2f9a27813fb81ad88400e499fa",
+        "blob": "bea8faa2a933b6a4244cde10186802a507efd1ec",
         "content": "sha256:8bee8debcc97521a56dd713f0884c3e94df8d496ab8a7efc08ec7efb3468b0d0",
         "locator": {
           "kind": "symbol",
@@ -201,8 +219,8 @@
     },
     {
       "anchor": {
-        "blob": "a97e2f2ffff5af2f9a27813fb81ad88400e499fa",
-        "content": "sha256:24779f813bd8290b1748e51b97be0fca07d3572973add82c75462be577077837",
+        "blob": "bea8faa2a933b6a4244cde10186802a507efd1ec",
+        "content": "sha256:a785390c945231d744bae20382cf17f5156f13eaca26dae7b0cef6f9eef738f6",
         "locator": {
           "kind": "symbol",
           "name": "restore_parked_wip"
@@ -219,7 +237,7 @@
     },
     {
       "anchor": {
-        "blob": "a97e2f2ffff5af2f9a27813fb81ad88400e499fa",
+        "blob": "bea8faa2a933b6a4244cde10186802a507efd1ec",
         "content": "sha256:e47cadf755d462cd525b383d9702a3f905592d6e3aa2e4070147ca2144468a8b",
         "locator": {
           "kind": "symbol",
@@ -237,7 +255,7 @@
     },
     {
       "anchor": {
-        "blob": "a97e2f2ffff5af2f9a27813fb81ad88400e499fa",
+        "blob": "bea8faa2a933b6a4244cde10186802a507efd1ec",
         "content": "sha256:630defe29a0c2a1845cab84ad949294c8213b3e9fb96fecc25b043e1ae8d0d1e",
         "locator": {
           "kind": "symbol",
@@ -255,7 +273,7 @@
     },
     {
       "anchor": {
-        "blob": "a97e2f2ffff5af2f9a27813fb81ad88400e499fa",
+        "blob": "bea8faa2a933b6a4244cde10186802a507efd1ec",
         "content": "sha256:541ad345ff83c9dacb613b072e0526e18a9d5839a532b0d2b147ee833f4d0eea",
         "locator": {
           "kind": "symbol",
@@ -273,7 +291,7 @@
     },
     {
       "anchor": {
-        "blob": "a97e2f2ffff5af2f9a27813fb81ad88400e499fa",
+        "blob": "bea8faa2a933b6a4244cde10186802a507efd1ec",
         "content": "sha256:630defe29a0c2a1845cab84ad949294c8213b3e9fb96fecc25b043e1ae8d0d1e",
         "locator": {
           "kind": "symbol",
@@ -296,7 +314,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a97e2f2ffff5af2f9a27813fb81ad88400e499fa",
+            "blob": "bea8faa2a933b6a4244cde10186802a507efd1ec",
             "content": "sha256:d028a8fe2bfab6fd2a9097ac6cfd8f5d7dafa4043a48a071b7c2b2d22ed3da61",
             "locator": {
               "kind": "symbol",
@@ -324,7 +342,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a97e2f2ffff5af2f9a27813fb81ad88400e499fa",
+            "blob": "bea8faa2a933b6a4244cde10186802a507efd1ec",
             "content": "sha256:80d1610f228ba9d72ea9b088dc869c26928e10d1861d0aaefbddc7c59f45123d",
             "locator": {
               "kind": "symbol",
@@ -335,7 +353,7 @@
         },
         {
           "anchor": {
-            "blob": "a97e2f2ffff5af2f9a27813fb81ad88400e499fa",
+            "blob": "bea8faa2a933b6a4244cde10186802a507efd1ec",
             "content": "sha256:e1313da8f56b303cb703c063979ceede04d9f96d1f81d2fec9252dcab608a86f",
             "locator": {
               "kind": "symbol",
@@ -351,7 +369,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a97e2f2ffff5af2f9a27813fb81ad88400e499fa",
+            "blob": "bea8faa2a933b6a4244cde10186802a507efd1ec",
             "content": "sha256:541ad345ff83c9dacb613b072e0526e18a9d5839a532b0d2b147ee833f4d0eea",
             "locator": {
               "kind": "symbol",
@@ -362,7 +380,7 @@
         },
         {
           "anchor": {
-            "blob": "a97e2f2ffff5af2f9a27813fb81ad88400e499fa",
+            "blob": "bea8faa2a933b6a4244cde10186802a507efd1ec",
             "content": "sha256:938284b4dab9d820f24656f4527d44eda425dfc1db7b4f96f5bff0f87743a684",
             "locator": {
               "kind": "symbol",
@@ -374,12 +392,12 @@
       ]
     },
     "4": {
-      "note": "Parked-content restoration and settlement retain the exact stash until safe.\n\nAnchor: `restore_parked_wip`, `settle_resolved_parked_wip`",
+      "note": "Parked-content restoration and settlement retain the exact stash until safe.\n\nAnchor: `restore_parked_wip` `settle_resolved_parked_wip`",
       "targets": [
         {
           "anchor": {
-            "blob": "a97e2f2ffff5af2f9a27813fb81ad88400e499fa",
-            "content": "sha256:24779f813bd8290b1748e51b97be0fca07d3572973add82c75462be577077837",
+            "blob": "bea8faa2a933b6a4244cde10186802a507efd1ec",
+            "content": "sha256:a785390c945231d744bae20382cf17f5156f13eaca26dae7b0cef6f9eef738f6",
             "locator": {
               "kind": "symbol",
               "name": "restore_parked_wip"
@@ -389,7 +407,7 @@
         },
         {
           "anchor": {
-            "blob": "a97e2f2ffff5af2f9a27813fb81ad88400e499fa",
+            "blob": "bea8faa2a933b6a4244cde10186802a507efd1ec",
             "content": "sha256:5e272c22cc08b6237bb712684d8ad38c400ba8b7fd693e8a3a046c66ccb7d962",
             "locator": {
               "kind": "symbol",
@@ -401,12 +419,12 @@
       ]
     },
     "5": {
-      "note": "Restoration accepts only complete proven reapply and retains live stash authority.",
+      "note": "Restoration accepts only complete proven reapply of a recorded stash proven its own and retains live stash authority.",
       "targets": [
         {
           "anchor": {
-            "blob": "a97e2f2ffff5af2f9a27813fb81ad88400e499fa",
-            "content": "sha256:24779f813bd8290b1748e51b97be0fca07d3572973add82c75462be577077837",
+            "blob": "bea8faa2a933b6a4244cde10186802a507efd1ec",
+            "content": "sha256:a785390c945231d744bae20382cf17f5156f13eaca26dae7b0cef6f9eef738f6",
             "locator": {
               "kind": "symbol",
               "name": "restore_parked_wip"
@@ -421,7 +439,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a97e2f2ffff5af2f9a27813fb81ad88400e499fa",
+            "blob": "bea8faa2a933b6a4244cde10186802a507efd1ec",
             "content": "sha256:630defe29a0c2a1845cab84ad949294c8213b3e9fb96fecc25b043e1ae8d0d1e",
             "locator": {
               "kind": "symbol",
@@ -433,14 +451,15 @@
       ]
     },
     "7": {
-      "note": "Cancellation restores already-restored sides and supports pre-sync reapply retry.\n\nAnchor: `restore_cancelled_wip`",
+      "note": "Cancellation restores already-restored sides and supports pre-sync reapply retry.",
       "targets": [
         {
           "anchor": {
-            "blob": "a97e2f2ffff5af2f9a27813fb81ad88400e499fa",
-            "content": "sha256:bc6d38632c06e37a2c49dd470445bc369a002d1ee99a340aa8e5f6f5d572848f",
+            "blob": "bea8faa2a933b6a4244cde10186802a507efd1ec",
+            "content": "sha256:922996d688a0da0b1b5ea5a4a8a115a7bbc3a4d464e26834da27e36fa9a9613c",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "restore_cancelled_wip"
             }
           },
           "kind": "code"

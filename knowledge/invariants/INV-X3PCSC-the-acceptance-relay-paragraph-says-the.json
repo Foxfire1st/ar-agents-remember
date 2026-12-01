@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Realized in core/acceptance.md, core/authority.md and the owed-statement table of the turn-truth test, which fails when a relay sentence is removed; it keeps the role texts from promising a line at every turn end that the host no longer sends."
+  },
+  "applicability": "The relay paragraph of core/acceptance.md, the hand-over paragraph of core/authority.md and the owed-statement table that pins the relay sentences.",
+  "conditions": [
+    "The relay paragraph lists the ends that reach the owner: a leaf seat still silent after its tries, another role's silent end, a turn that did not complete or ends on `IDENTITY MISMATCH:`, a declared wait the host gives up on, and an end it cannot judge.",
+    "The owed-statement test fails when either relay sentence leaves core/acceptance.md."
+  ],
+  "exclusions": [
+    "The packaged copies are written by instruction renewal and are no independent authority.",
+    "Role texts that never promised a line per seat end are unchanged."
+  ],
+  "id": "INV-X3PCSC",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/.venv/bin/python scripts/renew-instructions.py --check -> current; pytest test_role_capsule_budgets*.py test_role_wire_token_budgets.py test_lifecycle_turn_truth_*.py -> 90 passed"
+      ],
+      "path": "l77-handoff.json"
+    },
+    "handoffEntry": "BUG-R77@v1 §5",
+    "leaf": "261112-BUG-L77",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The acceptance relay paragraph says the host sends the waiting owner a line only for the ends that concern it, and that a hand-off, a reply to a waiting sender and every other end give the owner no line; the authority text says other roles give the parent a line at a silent end and none for a hand-off or a reply.",
+  "supersedes": [],
+  "title": "The relay paragraph names which turn ends reach the waiting owner",
+  "writer": {
+    "at": "2026-12-01T00:14:14+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L77",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "8f9dc7e2-bc48-460d-95be-b540ce8d7ed2",
+    "task": "261112-BUG"
+  }
+}

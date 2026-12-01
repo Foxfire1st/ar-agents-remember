@@ -79,8 +79,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cc7256c264f26cfec9ea56dae7ad2ffb6f0136bb",
-            "content": "sha256:d2dd4dcc07156d56f62c61c675c345791a6988024dfbc99514f14034c89277c6",
+            "blob": "dfc9f81a10975d1ad14360b725c27453103c5de4",
+            "content": "sha256:8a05e901f74208c478e2c88fc89d3df2abae7380d89e5b00aebec31937507d0c",
             "locator": {
               "end": 18,
               "kind": "line_range",
@@ -97,7 +97,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2da604ccdc7941168ce368bca7cdd92d772e6882",
+            "blob": "bc52f16503ce216a306df85b82d5d2acec9a4323",
             "content": "sha256:063c8695dc795bbad5e8779d073b6d4b23e0760cc8bbdf3eb751a799709cdc8b",
             "locator": {
               "kind": "symbol",
@@ -114,36 +114,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2da604ccdc7941168ce368bca7cdd92d772e6882",
-            "content": "sha256:022c6fe20343985d61f41926efb01b2bba669a8bba3c9536b1c50a402d745232",
+            "blob": "bc52f16503ce216a306df85b82d5d2acec9a4323",
+            "content": "sha256:2eeb2a739d6dfab999d32ed39d609994149ca57665b8e56d23a655e802b8883a",
             "locator": {
               "kind": "symbol",
               "name": "OWED_STATEMENTS"
-            },
-            "path": "mcp/tests/test_lifecycle_turn_truth_handovers.py"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "bc480c3e7a3ad6c9c6da5a7bbb34882d4819b733",
-            "content": "sha256:fc98da591368ab1f8eb75d2b3d06034d373ef5b84caabf2cac39ae4911f6dc0f",
-            "locator": {
-              "end": 125,
-              "kind": "line_range",
-              "start": 107
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "2da604ccdc7941168ce368bca7cdd92d772e6882",
-            "content": "sha256:dd98484d254d8a6cf0b3ee566aff067d545ddcb569712d96e2fa02553cc73ae3",
-            "locator": {
-              "end": 166,
-              "kind": "line_range",
-              "start": 163
             },
             "path": "mcp/tests/test_lifecycle_turn_truth_handovers.py"
           },
@@ -230,8 +205,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2da604ccdc7941168ce368bca7cdd92d772e6882",
-            "content": "sha256:827684f930a2e8691f74b66ee2cc36c229ddee5b68bfc361cc8a3a2f824c3024",
+            "blob": "bc52f16503ce216a306df85b82d5d2acec9a4323",
+            "content": "sha256:9f17862b33b6cfb096957a5da56c316ae1417d335b488c6245912c220d4906da",
             "locator": {
               "kind": "symbol",
               "name": "test_a_worker_hands_its_frozen_report_directly_to_the_reviewer"

@@ -127,8 +127,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "de0a8a0b0119a78dd5df51e3d24f2f84b65b0b0f",
-            "content": "sha256:e1f0d69e8a2163f9b256e8987ea6e682c0d1229627242de39882cd21d6c8f7e1",
+            "blob": "202d5fe8268d769d6f58a13779dfb9d736948bc2",
+            "content": "sha256:4702fba49c16c4c71e7cb11b39e002f839be8f4c0ae2359b2b22c2a512411fcf",
             "locator": {
               "kind": "symbol",
               "name": "_run_checked"
@@ -144,7 +144,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "de0a8a0b0119a78dd5df51e3d24f2f84b65b0b0f",
+            "blob": "202d5fe8268d769d6f58a13779dfb9d736948bc2",
             "content": "sha256:38154042c74d7412b48d4a1b5d93334c715e7c426490479f758bb1aba2e4b567",
             "locator": {
               "kind": "symbol",
@@ -156,7 +156,7 @@
         },
         {
           "anchor": {
-            "blob": "de0a8a0b0119a78dd5df51e3d24f2f84b65b0b0f",
+            "blob": "202d5fe8268d769d6f58a13779dfb9d736948bc2",
             "content": "sha256:13f79186bf9fdce46b69cadc0391d76e4b3aa6f3acc8d3ecf01139454e86aef1",
             "locator": {
               "kind": "symbol",
@@ -219,6 +219,56 @@
               "kind": "file"
             },
             "path": "mcp/src/agents_remember/worktrees/modules/record_landing.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "107": {
+      "note": "The isolation recovery takes back only the gate entry its own run provably created.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "02d354301132eed5e6a42142c2c2089eacaa2af2",
+            "content": "sha256:c9600fe18442431f5deec0399a7e8732422fe72fb33683bb060fe92a6373dadf",
+            "locator": {
+              "kind": "symbol",
+              "name": "recover_isolation_stash"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/commit_check_isolation_stash.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "108": {
+      "note": "A stash entry is dropped by its commit under a per-repository lock, never by a moved position.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ae9e9e4d7e33c7702cd406260bab3e25d080edc1",
+            "content": "sha256:3d73c5ee2a5766d6a8b150cf0859b57aa243f5c0b1eff78d4911364315609341",
+            "locator": {
+              "kind": "symbol",
+              "name": "drop_stash_commit"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/git_stash.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "109": {
+      "note": "Start helpers live below the dedicated startup package marker.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b7f2e0ce3caef6ab0293505d001ce2cb5edaf05b",
+            "content": "sha256:a939b30cc39c18fb8ded50ced516f607b69fd73aa3bb76bad50ad697bf9cb53e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/startup/__init__.py"
           },
           "kind": "code"
         }

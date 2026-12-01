@@ -1,0 +1,48 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Realized in the park in _stash.py and the orphan adoption in sync_transaction_parking.py and proved by the interleaving test; it prevents a sync from recording another worktree's parked work as its own and then restoring the wrong work without any error."
+  },
+  "applicability": "Parking of a dirty sync side's candidate in a repository whose worktrees share one stash stack.",
+  "conditions": [
+    "The park message names the side, the task and the contract path, so no other sync's push carries it.",
+    "The entry is chosen from the stack listed after the push against the commits listed before it, never from refs/stash or a stash@{n} position.",
+    "Its first parent equals the head the push ran on and its index parent's tree equals the index tree the push saw."
+  ],
+  "exclusions": [
+    "A pop or drop elsewhere that removes this entry before the read makes the park refuse; it cannot put another entry in its place.",
+    "The repository gate hook's own isolation stash, which the sync does not park."
+  ],
+  "id": "INV-83SQ72",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_sync_stash_ownership.py::test_two_parks_interleaved_each_record_and_restore_their_own_work; fail-before and pass-after runs in the Worker report"
+      ],
+      "path": "l78-handoff.json"
+    },
+    "handoffEntry": "BUG-R78@v1 item 2",
+    "leaf": "261112-BUG-L78",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "A sync records as its parked work only the stash entry its own push created: the entry was not on the shared stack before the push, its subject is the park message naming the side, task and contract, its first parent is the head the push ran on and its index parent holds the index tree the push saw; the park never reads the shared refs/stash top, and an entry it cannot prove (none or more than one) refuses naming the new entries with that message.",
+  "supersedes": [],
+  "title": "A sync park records only the stash entry its own push created",
+  "writer": {
+    "at": "2026-11-30T22:36:03+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L78",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "6a165187-1b29-4575-aa3e-2c0369343be8",
+    "task": "261112-BUG"
+  }
+}

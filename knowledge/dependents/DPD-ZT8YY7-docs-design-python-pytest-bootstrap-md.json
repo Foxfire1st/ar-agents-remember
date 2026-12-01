@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "50e331467268d36949b18743b8b9fc8d8bd46b7b",
-    "commit": "757ddbffc0020237d662492f47e4986585e8667f",
+    "codeTree": "a979bcb27f70afc1850bcca83e4b029b7dae6687",
+    "commit": "970acd0c27cf03760dac70ee1ed426acbea0d1e4",
     "role": "curator",
-    "statement": "Re-read the design note at BUG-L74: its budget, selection, worker and lane-marker sections still hold against pyproject.toml and the testing support, and its sentence that the measured stdio child and server run without coverage remains true after the test gained a session bound and a parent-death signal.",
-    "task": "261112-BUG-L74",
+    "statement": "Re-read the pytest bootstrap design note against BUG-L69 tree a979bcb2 (code 970acd0c, synced with L76 and L78; this leaf's diff is the one reviewed at 834a7f2a, and the document itself is unchanged by L76 and L78): its budget, selection, worker and lane sections still hold; pyproject.toml only adds tmp_path_retention_policy and conftest.py only adds the per-test data-home and module-folder fixtures, which the note does not describe. L78 added one unit-regression module to the lane catalog; the note's account of the integration lanes and the bootstrap still holds, as L78 confirmed.",
+    "task": "261112-BUG-L69",
     "uncommitted": true
   },
   "document": "docs/design/python-pytest-bootstrap.md",
@@ -17,21 +17,21 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 53,
+  "revision": 55,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "12df9eb6ff6f77f6562e679634a7e61591789d15",
+      "blob": "b520c3a78cd4ab7c42e14e4dffdf122a1c563315",
       "kind": "file",
       "path": "pyproject.toml"
     },
     {
-      "blob": "34e17f298861636a07b44574213d6f2bdbd94246",
+      "blob": "7ba541e5fe2cce94d7fe7f45722aae6c0d3a0235",
       "kind": "file",
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "74a0d5cada2818b5d0464dbd8856979e2809aeff",
+      "blob": "634e12133ddab010c1d81bec2cfe78ee82326179",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -103,8 +103,8 @@
     },
     {
       "anchor": {
-        "blob": "74a0d5cada2818b5d0464dbd8856979e2809aeff",
-        "content": "sha256:575936dca41fd58679fab1972fedf276fbf3a36121c33beb6db8a9eb96c39ac9",
+        "blob": "634e12133ddab010c1d81bec2cfe78ee82326179",
+        "content": "sha256:d9b7e0188bd0ee0c0269b7c93f6679bcd732b61c41bd52a399aa6d82b50f5ff1",
         "locator": {
           "end": 882,
           "kind": "line_range",
@@ -116,7 +116,7 @@
     },
     {
       "anchor": {
-        "blob": "12df9eb6ff6f77f6562e679634a7e61591789d15",
+        "blob": "b520c3a78cd4ab7c42e14e4dffdf122a1c563315",
         "content": "sha256:920f9c91a233b6fea2889eee929b0c3dcad1799a845c7874bd4a4cb04294cb0c",
         "locator": {
           "end": 109,
@@ -129,21 +129,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-30T19:08:54+01:00",
+    "at": "2026-12-01T00:22:12+01:00",
     "by": "agent",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "261112-BUG-L74",
-    "model": "unknown",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "261112-BUG",
-    "unknown": {
-      "effort": "no launch receipt of the caller was found",
-      "harness": "no launch receipt of the caller was found",
-      "model": "no launch receipt of the caller was found",
-      "role": "this tool server was not launched for an agent",
-      "seat": "this tool server was not launched for an agent"
-    }
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L69",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "5897bb45-9262-4404-a9e8-5a099f4cf721",
+    "task": "261112-BUG"
   }
 }

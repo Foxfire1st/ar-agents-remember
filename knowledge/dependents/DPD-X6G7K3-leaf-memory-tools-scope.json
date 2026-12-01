@@ -1,26 +1,12 @@
 {
   "confirmed": {
-    "codeTree": "d00ed4669a2867b786ae6a6d39c7620328120777",
-    "commit": "22bbb3620d00ff4c820d7b89ea1709c4fa2030bb",
+    "codeTree": "cf422366508fd6db7e4e1ac77d83841ae03e2a1b",
+    "commit": "e3019ececa3c81066c9c39e396a39a757b68f103",
     "role": "curator",
-    "statement": "Re-confirmed docs/reference/mcp-tools.md at DEP-R05a@v1 Freeze 3 candidate d00ed4669a28 after task_doc_tools.py resolved kind before the create slug mismatch check; all public MCP tool documentation remains accurate and pre-existing deferral DFR-3XCXXZ remains intact.",
-    "task": "261125-DEP-L5",
+    "statement": "Re-read docs/reference/mcp-tools.md \"The line a parent receives when a turn ends\" at freeze 4 (3bfbef7c): it now names the same ends as the plug-in's parent-line rule, including the unrequested agent wait and the third or later silent end of a Worker, Consolidator, Reviewer or Curator, and the parentLine \"none\" row; the rest of the page's statements about the changed files still hold. At freeze 5 (dcc70173, BUG-R77 amendment 2) lines 31-32 add \"and `knowledge_read` one of 5,000 tokens\" to the answer bound, which matches tool_answer.py (1,500 by default, 4,000 for the exception tools, 5,000 for knowledge_read); this resolved DFR-V8PYTR, the re-deferral of KNO's DFR-3XCXXZ. Re-read after sync 3 on master e3019ece, where 261130-FEA changed the role-start and binding passages (lines 23-25, 671-675, 763-768); both L77 passages stand unchanged, so this resolves DFR-ERFG3Z, FEA-L1's line-sync re-deferral of the same passage.",
+    "task": "261112-BUG-L77",
     "uncommitted": true
   },
-  "deferrals": [
-    {
-      "condition": {
-        "file": "docs/reference/mcp-tools.md"
-      },
-      "createdAt": "2026-11-30T23:13:32.111473Z",
-      "createdByLeaf": "261130-FEA-L1",
-      "fileBlob": "91eda7de306be400c0cf564e2c08bd77b92c7299",
-      "id": "DFR-ERFG3Z",
-      "owner": "261112-KNO",
-      "passage": "docs/reference/mcp-tools.md line 31 (4,000-token higher bound ceiling)",
-      "reason": "The line sync moved docs/reference/mcp-tools.md; re-defer the known passage onto the current candidate blob without editing it. The prior task's confirmation stands."
-    }
-  ],
   "document": "docs/reference/mcp-tools.md",
   "id": "DPD-X6G7K3",
   "origin": {
@@ -31,7 +17,7 @@
     "leaf": "260928-MIK-L204",
     "task": "260928-MIK"
   },
-  "revision": 39,
+  "revision": 40,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -142,7 +128,7 @@
       "path": "mcp/src/agents_remember/mcp/read_only.py"
     },
     {
-      "blob": "db98b24ece4db859be7ae59e4702eb4aacbc9f9e",
+      "blob": "08f73604be1d5983fb54570ca5a5850cbd5f5ff4",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_role_start.py"
     },
@@ -152,7 +138,7 @@
       "path": "mcp/src/agents_remember/application/role_launch_context.py"
     },
     {
-      "blob": "411af9bcc0ee7e14580f70910fd96aec495deefc",
+      "blob": "01be7c6240c30a85839123e84e39656b517eff10",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_start_answer.py"
     },
@@ -167,12 +153,12 @@
       "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
     },
     {
-      "blob": "c2c9b4346f852ba071706f09c32a57bc41fb72e8",
+      "blob": "8bb66d64687e9b95372e22b9ce82035120634e1f",
       "kind": "file",
       "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
     },
     {
-      "blob": "de0a8a0b0119a78dd5df51e3d24f2f84b65b0b0f",
+      "blob": "202d5fe8268d769d6f58a13779dfb9d736948bc2",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/modules/landing_commit_check.py"
     },
@@ -374,8 +360,8 @@
     },
     {
       "anchor": {
-        "blob": "210872f08a0a898df592f68e2330120a451b3ea5",
-        "content": "sha256:b32995aafbb8bc8d800d958b09d2c247f3f3dbd21205dd4a19555053503feece",
+        "blob": "3abae7da8a54e80f11d628e0e357640a6b9ce4a0",
+        "content": "sha256:df9d4d040c3a7e59918032c7182b5e28184a0cfbddba1f5f612011a063f7b890",
         "locator": {
           "kind": "symbol",
           "name": "missing_copies_receipt_warning"
@@ -437,17 +423,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-01T00:13:30+01:00",
+    "at": "2026-12-01T01:15:50+01:00",
     "by": "agent",
-    "effort": "unknown",
-    "harness": "hermes",
-    "leaf": "261130-FEA-L1",
-    "model": "opencode-go:deepseek-v4.1-flash",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L77",
+    "model": "claude-opus-5-5",
     "role": "curator",
-    "seat": "b53eb1fd-a9e5-4799-b90b-95cb3d71fb90",
-    "task": "261130-FEA",
-    "unknown": {
-      "effort": "the launch receipt does not hold the effort"
-    }
+    "seat": "8f9dc7e2-bc48-460d-95be-b540ce8d7ed2",
+    "task": "261112-BUG"
   }
 }

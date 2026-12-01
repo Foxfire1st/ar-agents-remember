@@ -1,26 +1,12 @@
 {
   "confirmed": {
-    "codeTree": "a984937cc69ffe98b99e16153368d00cb55da34a",
-    "commit": "240837bff2cb0e7e55a2ff144963dfa7d316eba1",
+    "codeTree": "cf422366508fd6db7e4e1ac77d83841ae03e2a1b",
+    "commit": "e3019ececa3c81066c9c39e396a39a757b68f103",
     "role": "curator",
-    "statement": "Re-read docs/features.md at LRL-R07: its knowledge-index paragraph now scopes age-and-budget eviction to every index file and states the build's bounded parse store, its blob-path-model reuse keys, its own least-recently-used bound and its store-failure miss; the earlier budget, attribution and eviction statements remain current, and the 4,000-token exception passage at lines 421-423 is unchanged, so the open deferral is re-deferred.",
-    "task": "261128-LRL-L7",
+    "statement": "Re-read docs/features.md at freeze 5 (dcc70173, BUG-R77 amendment 2): its tool-answer passage (lines 425-426) now gives 1,500 tokens by default, at most 4,000 for some tools, among them server_info and role_message, and 5,000 for knowledge_read, which matches tool_answer.py; no other line of the page changed and none of its stood-on files changed since its last confirmation, so its other statements still hold. That resolved DFR-68B74D. Re-read after sync 3 on master e3019ece: 261130-FEA rewrote the setup section (now \"Setup from the dashboard\") and the role-start paragraph; the tool-answer bound passage (lines 426-427) still carries L77's correction, so this resolves DFR-8P3E7A, FEA-L1's line-sync re-deferral of the same passage.",
+    "task": "261112-BUG-L77",
     "uncommitted": true
   },
-  "deferrals": [
-    {
-      "condition": {
-        "file": "docs/features.md"
-      },
-      "createdAt": "2026-11-30T23:13:32.069978Z",
-      "createdByLeaf": "261130-FEA-L1",
-      "fileBlob": "b3949efa1e38353d2a1e78b8a0a1dca8d4021f5a",
-      "id": "DFR-8P3E7A",
-      "owner": "261112-KNO",
-      "passage": "docs/features.md lines 421-423: the 4,000-token knowledge_read exception ceiling remains unstated in the public tool contract narrative.",
-      "reason": "The line sync moved docs/features.md; re-defer the known passage onto the current candidate blob without editing it. The prior task's confirmation stands."
-    }
-  ],
   "document": "docs/features.md",
   "id": "DPD-EG5TYT",
   "origin": {
@@ -31,7 +17,7 @@
     "leaf": "260928-MIK-L188",
     "task": "260928-MIK"
   },
-  "revision": 46,
+  "revision": 47,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -112,7 +98,7 @@
       "path": "skills/l-01-agent-lifecycles/roles/worker.md"
     },
     {
-      "blob": "e8d846a824b15bd083af5bf92c715d5a68ce2ce4",
+      "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
       "kind": "file",
       "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
     },
@@ -142,7 +128,7 @@
       "path": "mcp/src/agents_remember/kernel/coordination_context/serialize.py"
     },
     {
-      "blob": "e2db8b0a0ff10909e397778d10d756bf5eb9eb64",
+      "blob": "20b3cfddf57d84f521ce170d38bc5dc707e3c628",
       "kind": "file",
       "path": "mcp/src/agents_remember/observer/reducer_impl/_attention_native.py"
     },
@@ -232,7 +218,7 @@
       "path": "mcp/src/agents_remember/memory/carryover_evidence.py"
     },
     {
-      "blob": "db98b24ece4db859be7ae59e4702eb4aacbc9f9e",
+      "blob": "08f73604be1d5983fb54570ca5a5850cbd5f5ff4",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_role_start.py"
     },
@@ -314,17 +300,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-01T00:13:30+01:00",
+    "at": "2026-12-01T01:15:50+01:00",
     "by": "agent",
-    "effort": "unknown",
-    "harness": "hermes",
-    "leaf": "261130-FEA-L1",
-    "model": "opencode-go:deepseek-v4.1-flash",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L77",
+    "model": "claude-opus-5-5",
     "role": "curator",
-    "seat": "b53eb1fd-a9e5-4799-b90b-95cb3d71fb90",
-    "task": "261130-FEA",
-    "unknown": {
-      "effort": "the launch receipt does not hold the effort"
-    }
+    "seat": "8f9dc7e2-bc48-460d-95be-b540ce8d7ed2",
+    "task": "261112-BUG"
   }
 }

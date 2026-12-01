@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Realized in git_stash.py and in the sync's giveback and retirement in _stash.py and proved by the moved-stack drop test; a drop by a moved position deletes another worktree's entry or none while Git reports success."
+  },
+  "applicability": "Every drop of a sync's or a commit check's own stash entry on the stack the repository's worktrees share.",
+  "conditions": [
+    "The drop holds the exclusive lock agents-remember-stash in the common Git directory for one list-and-drop.",
+    "The position is read again before each git stash drop and the stack is compared before and after it."
+  ],
+  "exclusions": [
+    "An outside mover that takes no lock making Git delete another entry inside Git's own drop.",
+    "Drops made by the repository gate hook or by a person, which take no lock."
+  ],
+  "id": "INV-2FMHMB",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_sync_stash_ownership.py::test_a_drop_by_commit_survives_the_stack_moving_before_the_drop[drop-above,push] (drop-above fails on freeze 2 with 'log for stash only has 1 entries', passes on freeze 3); mcp/tests/test_sync_parked_candidate.py; 30 consecutive passes of test_two_commit_check_recoveries_in_parallel_each_take_back_their_own_entry on freeze 4 (freeze 3 without the lock: 28/30)"
+      ],
+      "path": "l78-handoff.json"
+    },
+    "handoffEntry": "L78 W-1",
+    "leaf": "261112-BUG-L78",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Every drop of a sync's or commit check's own stash entry names the entry by its commit and runs under one lock per repository in the common git directory, so two AR drops never interleave inside git's two-step drop; against movers that take no lock, the position is read again before the drop, a refused drop after the stack changed is retried, an entry git dropped in place of this one is stored back under its own subject, and an entry still listed after git reported it dropped is dropped again; a refusal or a no-op on an unchanged stack is raised.",
+  "supersedes": [],
+  "title": "Stash entries are dropped by commit, one product drop per repository at a time",
+  "writer": {
+    "at": "2026-11-30T22:36:03+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L78",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "6a165187-1b29-4575-aa3e-2c0369343be8",
+    "task": "261112-BUG"
+  }
+}

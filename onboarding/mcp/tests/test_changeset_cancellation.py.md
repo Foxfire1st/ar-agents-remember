@@ -17,8 +17,10 @@ never produces; over the cap the route answers an explicit 503; an abandoned suc
 cached; the cancellation is scoped to its copied request context and does not reach another task's
 Git child; the runner has one kill owner; a read abandoned during finish admits nothing; a queued
 abandoned read releases its slot at once; repeated populations bound admission and reclaim abandoned
-jobs; copied request contexts are released; and a running abandoned job keeps its slot until its
-worker ends. These are in-process fixture assertions, not installed throughput or a whole-suite run.
+jobs; copied request contexts are released; a running abandoned job keeps its slot until its
+worker ends; and `_BoundedReads.shutdown` cancels a running Git read before it joins the workers,
+returns with no worker thread left and can be called again safely
+(`test_shutdown_cancels_a_running_read_and_joins_every_worker`). These are in-process fixture assertions, not installed throughput or a whole-suite run.
 
 ## Evidence
 

@@ -3,8 +3,44 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "de0a8a0b0119a78dd5df51e3d24f2f84b65b0b0f",
-        "content": "sha256:e1f0d69e8a2163f9b256e8987ea6e682c0d1229627242de39882cd21d6c8f7e1",
+        "blob": "202d5fe8268d769d6f58a13779dfb9d736948bc2",
+        "content": "sha256:4a6d5e66679edc3520c2cca06e464472c524f90f61168ee4ff9e51548c6ed026",
+        "locator": {
+          "kind": "symbol",
+          "name": "LandingCommitCheckRefusal"
+        }
+      },
+      "id": "RLZ-2BE0PA",
+      "invariant": "INV-ZZ9R1B",
+      "origin": {
+        "handoffEntry": "BUG-R78@v1 item 4",
+        "leaf": "261112-BUG-L78"
+      },
+      "rationale": "Carries the two leftover refusals apart: stash-left (not proven, left alone) and stash-undropped (applied back, drop failed, do not apply again).",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "202d5fe8268d769d6f58a13779dfb9d736948bc2",
+        "content": "sha256:73029816fc9afc6fe8e8e14d6ac6aaf87eb0ade875be2d641e4507f30f52ded8",
+        "locator": {
+          "kind": "symbol",
+          "name": "_judge_hook_result"
+        }
+      },
+      "id": "RLZ-2XW70Z",
+      "invariant": "INV-ZZ9R1B",
+      "origin": {
+        "handoffEntry": "L78 C-3",
+        "leaf": "261112-BUG-L78"
+      },
+      "rationale": "Turns the recovery's leftover into the refusal reason: stash-undropped for this run's entry applied back whose drop failed, stash-left for an entry not proven this run's.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "202d5fe8268d769d6f58a13779dfb9d736948bc2",
+        "content": "sha256:4702fba49c16c4c71e7cb11b39e002f839be8f4c0ae2359b2b22c2a512411fcf",
         "locator": {
           "kind": "symbol",
           "name": "_run_checked"
@@ -21,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "de0a8a0b0119a78dd5df51e3d24f2f84b65b0b0f",
+        "blob": "202d5fe8268d769d6f58a13779dfb9d736948bc2",
         "content": "sha256:13f79186bf9fdce46b69cadc0391d76e4b3aa6f3acc8d3ecf01139454e86aef1",
         "locator": {
           "kind": "symbol",
@@ -39,7 +75,25 @@
     },
     {
       "anchor": {
-        "blob": "de0a8a0b0119a78dd5df51e3d24f2f84b65b0b0f",
+        "blob": "202d5fe8268d769d6f58a13779dfb9d736948bc2",
+        "content": "sha256:4702fba49c16c4c71e7cb11b39e002f839be8f4c0ae2359b2b22c2a512411fcf",
+        "locator": {
+          "kind": "symbol",
+          "name": "_run_checked"
+        }
+      },
+      "id": "RLZ-C81Z2S",
+      "invariant": "INV-ZZ9R1B",
+      "origin": {
+        "handoffEntry": "BUG-R78@v1 item 4",
+        "leaf": "261112-BUG-L78"
+      },
+      "rationale": "Records the stash baseline (head and every entry's commit) before the hook is spawned, the state the recovery proves against.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "202d5fe8268d769d6f58a13779dfb9d736948bc2",
         "content": "sha256:38154042c74d7412b48d4a1b5d93334c715e7c426490479f758bb1aba2e4b567",
         "locator": {
           "kind": "symbol",
@@ -57,8 +111,26 @@
     },
     {
       "anchor": {
-        "blob": "de0a8a0b0119a78dd5df51e3d24f2f84b65b0b0f",
-        "content": "sha256:384628672694f66ba4179c87d7896a820fbdc3b50276ad7220a5da0a891dde49",
+        "blob": "202d5fe8268d769d6f58a13779dfb9d736948bc2",
+        "content": "sha256:2f65ca286e3604810d7b2019ef932ed03b73eaf9bf4e952c6b485fbaa219d89e",
+        "locator": {
+          "kind": "symbol",
+          "name": "_HookRunState"
+        }
+      },
+      "id": "RLZ-HQ92KF",
+      "invariant": "INV-ZZ9R1B",
+      "origin": {
+        "handoffEntry": "L78 C-3",
+        "leaf": "261112-BUG-L78"
+      },
+      "rationale": "Carries the stash baseline (head and every entry's commit) recorded before the hook ran, instead of the old stack top.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "202d5fe8268d769d6f58a13779dfb9d736948bc2",
+        "content": "sha256:c89778810acfc321aae9eeb6134a2a72476fab438585ab58d42dc0be6cbc2cf7",
         "locator": {
           "kind": "symbol",
           "name": "run_landing_commit_check"
@@ -72,6 +144,24 @@
       },
       "rationale": "Runs the actual repository pre-commit hook on the exact staged tree, bounds execution/output, rejects unrunnable, failed or tracked/index-mutating checks and records the tree-bound fact.",
       "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "202d5fe8268d769d6f58a13779dfb9d736948bc2",
+        "content": "sha256:270627f1b8ce6b9a062f49cbd8af78f02d66ee44ef86c00046d7b11c163024cf",
+        "locator": {
+          "kind": "symbol",
+          "name": "_recover_isolation_stash"
+        }
+      },
+      "id": "RLZ-XA8WQ3",
+      "invariant": "INV-ZZ9R1B",
+      "origin": {
+        "handoffEntry": "L78 C-3",
+        "leaf": "261112-BUG-L78"
+      },
+      "rationale": "Hands the run's recorded stash baseline and start state to the recovery module, so the take-back proves against what the run began with.",
+      "role": "propagation-persistence"
     }
   ],
   "references": {
@@ -80,7 +170,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "de0a8a0b0119a78dd5df51e3d24f2f84b65b0b0f",
+            "blob": "202d5fe8268d769d6f58a13779dfb9d736948bc2",
             "content": "sha256:dc57df3e14c29af468bfd58a4235c6229de499de4bc8827a1ad552a7c40a426a",
             "locator": {
               "kind": "symbol",
@@ -96,8 +186,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "de0a8a0b0119a78dd5df51e3d24f2f84b65b0b0f",
-            "content": "sha256:e1f0d69e8a2163f9b256e8987ea6e682c0d1229627242de39882cd21d6c8f7e1",
+            "blob": "202d5fe8268d769d6f58a13779dfb9d736948bc2",
+            "content": "sha256:4702fba49c16c4c71e7cb11b39e002f839be8f4c0ae2359b2b22c2a512411fcf",
             "locator": {
               "kind": "symbol",
               "name": "_run_checked"
@@ -129,7 +219,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "de0a8a0b0119a78dd5df51e3d24f2f84b65b0b0f",
+            "blob": "202d5fe8268d769d6f58a13779dfb9d736948bc2",
             "content": "sha256:62ca0035241cb952d7d940c861e2eb8d7608b1690e995b10a7e73b06be032479",
             "locator": {
               "kind": "symbol",
@@ -140,7 +230,7 @@
         },
         {
           "anchor": {
-            "blob": "de0a8a0b0119a78dd5df51e3d24f2f84b65b0b0f",
+            "blob": "202d5fe8268d769d6f58a13779dfb9d736948bc2",
             "content": "sha256:38154042c74d7412b48d4a1b5d93334c715e7c426490479f758bb1aba2e4b567",
             "locator": {
               "kind": "symbol",
@@ -151,11 +241,43 @@
         },
         {
           "anchor": {
-            "blob": "de0a8a0b0119a78dd5df51e3d24f2f84b65b0b0f",
+            "blob": "202d5fe8268d769d6f58a13779dfb9d736948bc2",
             "content": "sha256:13f79186bf9fdce46b69cadc0391d76e4b3aa6f3acc8d3ecf01139454e86aef1",
             "locator": {
               "kind": "symbol",
               "name": "_borrow_dashboard_node_modules"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "13": {
+      "note": "A leftover isolation entry refuses as stash-left when it was not proven this run's and left alone, and as stash-undropped when this run's entry was applied back and its drop failed.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "202d5fe8268d769d6f58a13779dfb9d736948bc2",
+            "content": "sha256:73029816fc9afc6fe8e8e14d6ac6aaf87eb0ade875be2d641e4507f30f52ded8",
+            "locator": {
+              "kind": "symbol",
+              "name": "_judge_hook_result"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "14": {
+      "note": "The two leftover refusals tell the operator to inspect and apply an unproven entry, or to drop an applied one by hand without applying it again.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "202d5fe8268d769d6f58a13779dfb9d736948bc2",
+            "content": "sha256:4a6d5e66679edc3520c2cca06e464472c524f90f61168ee4ff9e51548c6ed026",
+            "locator": {
+              "kind": "symbol",
+              "name": "LandingCommitCheckRefusal"
             }
           },
           "kind": "code"
@@ -167,8 +289,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "de0a8a0b0119a78dd5df51e3d24f2f84b65b0b0f",
-            "content": "sha256:384628672694f66ba4179c87d7896a820fbdc3b50276ad7220a5da0a891dde49",
+            "blob": "202d5fe8268d769d6f58a13779dfb9d736948bc2",
+            "content": "sha256:c89778810acfc321aae9eeb6134a2a72476fab438585ab58d42dc0be6cbc2cf7",
             "locator": {
               "kind": "symbol",
               "name": "run_landing_commit_check"
@@ -183,7 +305,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "de0a8a0b0119a78dd5df51e3d24f2f84b65b0b0f",
+            "blob": "202d5fe8268d769d6f58a13779dfb9d736948bc2",
             "content": "sha256:3af2a137c97ad5ce65d93a21a8edde41008a966ac393a1832011157b1b29bedd",
             "locator": {
               "kind": "symbol",
@@ -199,7 +321,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "de0a8a0b0119a78dd5df51e3d24f2f84b65b0b0f",
+            "blob": "202d5fe8268d769d6f58a13779dfb9d736948bc2",
             "content": "sha256:0f948b9ce92862a85c546d752e2b7d444a640270ea608eeca46cc760517b14dd",
             "locator": {
               "kind": "symbol",
@@ -215,7 +337,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "de0a8a0b0119a78dd5df51e3d24f2f84b65b0b0f",
+            "blob": "202d5fe8268d769d6f58a13779dfb9d736948bc2",
             "content": "sha256:01dc94ae7f33429ff9ef665247bccff4a5aceb4c1b6b1f8c7a0f369e67fd1353",
             "locator": {
               "kind": "symbol",
@@ -231,7 +353,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "de0a8a0b0119a78dd5df51e3d24f2f84b65b0b0f",
+            "blob": "202d5fe8268d769d6f58a13779dfb9d736948bc2",
             "content": "sha256:000a88edd6aa461f90731be7829077f0579f96981adedde65e2863d2f87e2e49",
             "locator": {
               "kind": "symbol",
@@ -247,7 +369,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "de0a8a0b0119a78dd5df51e3d24f2f84b65b0b0f",
+            "blob": "202d5fe8268d769d6f58a13779dfb9d736948bc2",
             "content": "sha256:6295c7f5990827901ddc6be63a715497af6d4802702d941af2134ab0d65d2937",
             "locator": {
               "kind": "symbol",

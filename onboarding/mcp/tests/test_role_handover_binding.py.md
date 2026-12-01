@@ -34,8 +34,9 @@ and one timed-out creation.
 
 ### Conventions
 
-Cases compile the real handover and stand in only for the bridge, so what a seat receives is the
-production compilation rather than a fixture string.
+Cases compile the real handover. The stand-ins are the bridge and, in the taskless Architect cases,
+the workspace, catalogue, role-default and agent-selection lookups; the compiled first message is
+still the production compilation rather than a fixture string.
 
 ### Invariants And Boundaries
 
@@ -47,7 +48,7 @@ Reusing an enclosure reports its resolved `referenceRoot`; failure to copy an ag
 ## Evidence
 
 - Scoped compilation, taskless planning, repeats, enclosure binding, report isolation and folder/grant preparation are asserted here. [4]
-- Taskless Architect planning passes `role=architect` to the resolver and keeps the existing binding, no-invented-task and no-invented-repository assertions. [5]
 
+- Taskless Architect planning passes `role=architect` and the launcher catalogue (`catalog=`), which `prepare_role_handover` reads before host selection, to the resolver and keeps the existing binding, no-invented-task and no-invented-repository assertions. [5]
 
 - Reusing an enclosure reports its resolved `referenceRoot`; failure to copy an agreed-reference source is returned as a `referenceWarning` naming that leaf file, while the existing enclosure is still reused and no new start is called. The fixture deliberately has no leaf file, so the test checks a named warning rather than claiming a successful copy. [3]

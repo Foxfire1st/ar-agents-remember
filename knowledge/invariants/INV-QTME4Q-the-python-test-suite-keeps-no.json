@@ -1,0 +1,49 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "prevents_costly_mistake"
+    ],
+    "justification": "It is realized in the root pyproject.toml (the retention policy) and in mcp/tests/conftest.py (the data-home and module-folder fixtures); without it, concurrent runs of the seats on one host fill the shared temporary file system's inodes, and unrelated tests then fail with no space left on the device."
+  },
+  "applicability": "The repository's Python pytest suite, configured by the root pyproject.toml and mcp/tests/conftest.py.",
+  "conditions": [
+    "A passing test's tmp_path is removed at its teardown; a failed test keeps its tmp_path for diagnosis.",
+    "Each test's data home is its own folder beside its tmp_path and is removed when the test ends, also after a failure.",
+    "A module-scoped fixture folder that comes from module_tmp_path is removed when the module's tests end.",
+    "Each test still has its own XDG_CONFIG_HOME and its own XDG_DATA_HOME."
+  ],
+  "exclusions": [
+    "A fixture that calls tmp_path_factory directly instead of module_tmp_path.",
+    "The location of the base temporary directory; the suite sets no default basetemp.",
+    "The folders of failed tests, which stay by design."
+  ],
+  "id": "INV-QTME4Q",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "scratch/worker/359a3705-3bfd-460e-ac2a-cb415c0ac575/inodes/{base,candidate,synced}-result.txt and measure.sh; worker report sections 'Freeze 1' and the synced-tree addendum; reviewer verdict r1 CS-6 and r2 PASS on b0a7d872."
+      ],
+      "path": "261112-BUG-L69-curator-increment1"
+    },
+    "handoffEntry": "BUG-R72@v1 amendment 2 item 2 / test temp footprint",
+    "leaf": "261112-BUG-L69",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The Python test suite keeps no temp folder of a passing test, removes each test's private data home and each module-shared fixture folder when they end, and still gives every test its own user settings home and data home.",
+  "supersedes": [],
+  "title": "A test run leaves no temp folder of a passing test or of a shared fixture",
+  "writer": {
+    "at": "2026-11-30T22:30:39+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L69",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "5897bb45-9262-4404-a9e8-5a099f4cf721",
+    "task": "261112-BUG"
+  }
+}
