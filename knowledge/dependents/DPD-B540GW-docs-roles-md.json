@@ -1,11 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "5391f9b7919d310ac72fba1eba397f48f28600eb",
-    "commit": "7d7c27e1f8d01a77d990fccc828acdcd566d4247",
+    "codeTree": "f863eb80b46f66c5bea1b945a8d34776e2b43fa5",
+    "commit": "9a75a346ad299eaac0b7f3aef1fd3c1fc07d6698",
     "role": "curator",
-    "statement": "Audited docs/roles.md at the L12+L25 final candidate (code 5391f9b7 on 7d7c27e1): the changed content still supports its role table and workflow text; its links keep the old paths where the content stays and name the new port modules (paseo_role_registry.py) where the content moved.",
-    "task": "261125-DEP-L25",
-    "uncommitted": true
+    "statement": "Audited docs/roles.md at post-3.2.0 crossing-9 code 9a75a346a (tree f863eb80): skills/l-01-agent-lifecycles/roles/curator.md and roles/reviewer.md only refined knowledge_read query cues (batching recordIds up to 25 and preferring one impact(files=[...]) call over per-file source_context); the nine-role table, launcher/start selection, task order, consolidation, Tier-1/Tier-2 capsule delivery, file locations, role_message/waits, turn-end, and retire_child rules all hold.",
+    "task": "261112-BUG-L79",
+    "uncommitted": false
   },
   "document": "docs/roles.md",
   "id": "DPD-B540GW",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 27,
+  "revision": 28,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -116,7 +116,7 @@
       "path": "skills/l-01-agent-lifecycles/roles/bootstrap.md"
     },
     {
-      "blob": "0c50cc0f677dcd2c826c7a988d6a337afdb25e98",
+      "blob": "1a3e08c9f5ded6b814edde8eb689a72f0e55c0ea",
       "kind": "file",
       "path": "skills/l-01-agent-lifecycles/roles/curator.md"
     },
@@ -136,7 +136,7 @@
       "path": "skills/l-01-agent-lifecycles/roles/orchestrator.md"
     },
     {
-      "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
+      "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
       "kind": "file",
       "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
     },
@@ -180,5 +180,16 @@
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_role_registry.py"
     }
-  ]
+  ],
+  "writer": {
+    "at": "2026-12-01T22:17:36+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L79",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "e4a7c291-6f3b-4d8e-a512-120120250001",
+    "task": "261112-BUG"
+  }
 }

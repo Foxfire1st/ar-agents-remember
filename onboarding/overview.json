@@ -852,12 +852,12 @@
       ]
     },
     "264": {
-      "note": "Retained reference account (no fresh execution or acceptance inferred): The reviewer's declaration check, mirrored into the package copy.\n\nAnchor: \"Adjudicate (accepted/rejected) attempt\"",
+      "note": "Retained reference account (no fresh execution or acceptance inferred): The reviewer's declaration check, mirrored into the package copy.",
       "targets": [
         {
           "anchor": {
-            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
-            "content": "sha256:682e7f76e87c0d45e483c53b21ca74dbc2afdbdbf7246ab014ca776f48914820",
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
+            "content": "sha256:c80cf855ef1a729047f10eda66b436687c82f704512166987ac732533dabd18a",
             "locator": {
               "end": 21,
               "kind": "line_range",
@@ -1574,7 +1574,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d8dc851816bb59a2b83875750a85b09ae5d94e0a",
+            "blob": "c58db04ddb2ba5adce25d268a056af21e550bebd",
             "content": "sha256:0f4e00a1f99299f38bec9dc8bc2b9f58d765476cdef61c0d9e74481ff3a07093",
             "locator": {
               "end": 102,
@@ -1886,7 +1886,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d8dc851816bb59a2b83875750a85b09ae5d94e0a",
+            "blob": "c58db04ddb2ba5adce25d268a056af21e550bebd",
             "content": "sha256:0f4e00a1f99299f38bec9dc8bc2b9f58d765476cdef61c0d9e74481ff3a07093",
             "locator": {
               "end": 102,
@@ -5335,7 +5335,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d8dc851816bb59a2b83875750a85b09ae5d94e0a",
+            "blob": "c58db04ddb2ba5adce25d268a056af21e550bebd",
             "content": "sha256:0f4e00a1f99299f38bec9dc8bc2b9f58d765476cdef61c0d9e74481ff3a07093",
             "locator": {
               "end": 102,

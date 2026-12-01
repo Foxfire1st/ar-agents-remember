@@ -301,12 +301,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f4b279cc495902e20a30ab1ac548fcb9ff4ca37a",
+            "blob": "2cd08b0df546e110caf90172c6c0c51bbae392ea",
             "content": "sha256:2dd99c9e52f63e5221c224ae0d283ef40913b8a2439b10aa38e0a14b9fa0fb48",
             "locator": {
-              "end": 305,
+              "end": 306,
               "kind": "line_range",
-              "start": 305
+              "start": 306
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -314,7 +314,7 @@
         },
         {
           "anchor": {
-            "blob": "c12ef047b44431f4aae82a3c1521dbbe5eb5cccc",
+            "blob": "4ccc2309d1e116d35c33ed8b62dc29d077b53ddf",
             "content": "sha256:2ce63aa8a66aeb5b7bafb88763c4755e77ee3136f99ed5fed179a35273205fd2",
             "locator": {
               "end": 65,

@@ -105,7 +105,7 @@ object. Retired capsule/catalog tools stay absent from the SDK roster; resource/
 and role-start compilation retain their distinct boundaries. Startup installs the workspace river writer; start and attach publish the addressed native task facts and derive guidance from the enclosure contract.
 Paired lineage fixtures create the memory repository
 and both branch edges (`test_worktree_support.py:149-232`), and the socket-bearing support builds on a temporary directory
-of its own (`pnt_sandbox_test_support.py:231-255`), which is also where the capsule-launch world builds under pytest's `tmp_path` (`test_capsule_launch_wiring.py:122-126`). This prose does not establish an endpoint-guard identity: the port claim's abstract socket name carries no filesystem path, and no guarded path limit is named here. These are source contracts, not a fresh execution verdict.
+of its own (`pnt_sandbox_test_support.py:247-260`), which is also where the capsule-launch world builds under pytest's `tmp_path` (`test_capsule_launch_wiring.py:122-126`). This prose does not establish an endpoint-guard identity: the port claim's abstract socket name carries no filesystem path, and no guarded path limit is named here. These are source contracts, not a fresh execution verdict.
 
 The river event cases and the envelope-stripping choke case use `server_info`. The self-contained sweep seeds its code and memory roots, obtains the guarded user-settings path and carries explicit grant/direct-leaf input; overflow-sensitive tests assert displaced facts in the logged whole result. Packaging witnesses author fixture/XDG dimensions before production and compare emitted objects unchanged; log-path witnesses separate preservation within the length domain from exact length/digest shortening. These are assertion contracts, not a fresh whole-lane result or installed-host acceptance.
 
@@ -121,7 +121,7 @@ Both reopened-history changed-row refusal cases supply the gate’s worklist to 
 
 Three plugins are registered: pytest bootstrap, evidence lanes and database retirement. The latter is intended to catch production database access/file mutation outside its named allowed modules. `--certify` takes a separate genuine-Dagger admission path; ordinary test bootstrap supplies no lifecycle-worker or Dagger capability. The source policy distinguishes ordinary development feedback from immutable candidate-bound evidence issued by the pinned delivery graph and existing lifecycle owners.
 
-The root `pyproject.toml` owns test paths, default selection, four-worker file distribution, strict markers/configuration and collected-case budgets. The current candidate declares 10,500 unit and 2,000 integration cases (`pyproject.toml:371-372`). The current Python test-policy design note agrees on 10,500/2,000. This is source agreement, not fresh collection or execution. File distribution and collection refusal behavior remain their existing owners’ contracts.
+The root `pyproject.toml` owns test paths, default selection, four-worker file distribution, strict markers/configuration and collected-case budgets. The current candidate declares 10,500 unit and 2,000 integration cases (`pyproject.toml:377-378`). The current Python test-policy design note agrees on 10,500/2,000. This is source agreement, not fresh collection or execution. File distribution and collection refusal behavior remain their existing owners’ contracts.
 
 `test-evidence-lanes.toml` assigns the explicit base lane of every durable test module. The lane loader derives the repository test population and refuses missing/stale members, invalid categories, noncanonical lists and invalid overrides. Collection requires a Git checkout through that dependency discovery. Membership classifies selection, cost and fidelity; it is not execution or acceptance. Derive populations from the manifest instead of pinning counts in this overview.
 
@@ -365,7 +365,7 @@ The source-file regression exercises the synchronous public quality route with G
 
 - **The fixture and the governed contract it is registered under.**
 
-> The root `pyproject.toml` owns test paths, default selection, four-worker file distribution, strict markers/configuration and collected-case budgets. The current candidate declares 10,500 unit and 2,000 integration cases (`pyproject.toml:371-372`). The current Python test-policy design note agrees on 10,500/2,000. This is source agreement, not fresh collection or execution. File distribution and collection refusal behavior remain their existing owners’ contracts.
+> The root `pyproject.toml` owns test paths, default selection, four-worker file distribution, strict markers/configuration and collected-case budgets. The current candidate declares 10,500 unit and 2,000 integration cases (`pyproject.toml:377-378`). The current Python test-policy design note agrees on 10,500/2,000. This is source agreement, not fresh collection or execution. File distribution and collection refusal behavior remain their existing owners’ contracts.
 
 Source cases separate named renames, copies, Git metadata, full-removal threshold and proven/unproven absence.
 

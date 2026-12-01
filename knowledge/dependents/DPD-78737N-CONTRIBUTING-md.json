@@ -1,11 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "1af3b5fc6bceecef7c85ff6948ed1f3bf46042a5",
-    "commit": "1c534bfcaa02b3e347d05f03e1ad98219196cef2",
+    "codeTree": "f863eb80b46f66c5bea1b945a8d34776e2b43fa5",
+    "commit": "9a75a346ad299eaac0b7f3aef1fd3c1fc07d6698",
     "role": "curator",
-    "statement": "Audited CONTRIBUTING.md at 3.2.0 Freeze 3 tree 1af3b5fc (after Manager Path B M-2 edit): ## Generated copies now includes scripts/sync-playwright-version.py (explainer-browser.lock.json) and states all four pre-commit generated-copy checks matching .githooks/_gate.sh:212-221; repository map, Python 3.14 bootstrap, dashboard commands, pytest budgets, lanes, closeout/landing checks, and Dagger certification all hold.",
-    "task": "261125-DEP-L32",
-    "uncommitted": true
+    "statement": "Audited CONTRIBUTING.md at post-3.2.0 crossing-9 code 9a75a346a (tree f863eb80): mcp/tests/test-evidence-lanes.toml only merged BUG-L79's test_knowledge_read_defaults.py into unit-regression alongside 3.2.0 entries; all seven lane names, canonical catalog rules, pyproject.toml budgets (10500/2000), generated-copy checks, hooks, closeout/landing checks, and Dagger certification statements hold.",
+    "task": "261112-BUG-L79",
+    "uncommitted": false
   },
   "document": "CONTRIBUTING.md",
   "id": "DPD-78737N",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 54,
+  "revision": 55,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -56,7 +56,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "f4b279cc495902e20a30ab1ac548fcb9ff4ca37a",
+      "blob": "2cd08b0df546e110caf90172c6c0c51bbae392ea",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -210,5 +210,16 @@
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/modules/quality/execution/sandbox.py"
     }
-  ]
+  ],
+  "writer": {
+    "at": "2026-12-01T22:17:36+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L79",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "e4a7c291-6f3b-4d8e-a512-120120250001",
+    "task": "261112-BUG"
+  }
 }

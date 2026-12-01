@@ -65,8 +65,8 @@ rather than against a shape that could be anything.
 ### Conventions
 
 `pytestmark = pytest.mark.evidence_unit` is the module's whole lane declaration; its membership is the
-`unit-regression` row at `mcp/tests/test-evidence-lanes.toml:277`, and its consumption of
-`read_scope_test_support` is the consumer row at `mcp/tests/evidence-lifecycle.toml:4525` on that
+`unit-regression` row at `mcp/tests/test-evidence-lanes.toml:297`, and its consumption of
+`read_scope_test_support` is the consumer row at `mcp/tests/evidence-lifecycle.toml:4818` on that
 artifact's `consumer_scope = "exact"` list. The import block is alphabetical within its groups, and
 the case functions are full sentences naming the rendering obligation they measure. Constants are
 module-level and upper-case, and each case's docstring states the property rather than the mechanics.
@@ -149,7 +149,7 @@ Current source: The current lifecycle catalog declares test_knowledge_review_one
 
 - The pair is built from independent fixtures. The after fixture names the leaf whose closed history proves the shared revision. [15]
 
-- The `unit-regression` lane selects `mcp/tests/test_knowledge_review_one_sided_statements.py` (`mcp/tests/test-evidence-lanes.toml:295`). [25]
+- The `unit-regression` lane selects `mcp/tests/test_knowledge_review_one_sided_statements.py` (`mcp/tests/test-evidence-lanes.toml:297`). [25]
 
 - An invariant text record stores one numeric revision and one statement. It accepts a separate optional title. [20]
 

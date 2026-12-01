@@ -8,7 +8,7 @@
 
 Checks launch-capsule compilation, identity and named no-delivery refusals against a real fixture coordination world. The capsule-launch world builds under pytest's `tmp_path`
 (`:122`) rather than a selected short root, and the socket-bearing support builds on a temporary directory of its own
-(`pnt_sandbox_test_support.py:231-232`); this card does not establish a production Unix-domain path limit, and the port
+(`pnt_sandbox_test_support.py:247-250`); this card does not establish a production Unix-domain path limit, and the port
 claim's abstract socket name carries no filesystem path. No provider turn or live process acceptance is implied.
 
 ## Current operative account — MIK-R112
@@ -21,7 +21,7 @@ The current source facts below replace the former operative inventory. The separ
 
 ### Source and authority bounds
 
-- Current D13 case: `mcp/tests/test_capsule_launch_wiring.py:381-414` (its `pytest.mark.anyio` decorator is at line380).
+- Current D13 case: `mcp/tests/test_capsule_launch_wiring.py:381-413` (its `pytest.mark.anyio` decorator is at line 380).
 - Frozen module comparison: `git diff 59b01fb8f72a38d2d27f9c37b8b9ca2513fd3fa0 6db7c75557a5d040db6cc2938c3f8a53f658bebe -- mcp/tests/test_capsule_launch_wiring.py`. This names source inputs and claims no test execution.
 
 Source inspection supplies no new test, native-host, whole-build, landing or memory acceptance. Retained internal services and historical fixtures do not re-advertise deleted MCP tools. Numbered references retain historical custody and may include disclosed inherited stale targets; currentness or proof truth is not inferred from them.

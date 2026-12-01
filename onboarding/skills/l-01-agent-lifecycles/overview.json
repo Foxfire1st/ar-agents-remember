@@ -1746,12 +1746,12 @@
       ]
     },
     "9": {
-      "note": "The Reviewer's declaration check inspects `expectedKnowledgeEffects`.\n\nAnchor: \"Adjudicate (accepted/rejected) attempt\"",
+      "note": "The Reviewer's declaration check inspects `expectedKnowledgeEffects`.",
       "targets": [
         {
           "anchor": {
-            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
-            "content": "sha256:25383de5856874f0bc7e95989899281214d9f000a249f7e8b56e1df7df71e02e",
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
+            "content": "sha256:0408094e521fc337742a73527f1be200aedd8f0c3a765c55de7c572bd0426b7f",
             "locator": {
               "kind": "file"
             },

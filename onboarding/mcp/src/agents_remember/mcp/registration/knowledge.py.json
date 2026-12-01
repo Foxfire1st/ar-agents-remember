@@ -186,12 +186,12 @@
   ],
   "references": {
     "10": {
-      "note": "The statement of what the runtime configuration supplies to this family — the workspace root a read falls back to as a **default repository**, never half of a resolution pair, and the coordination root under which a converted memory tree's derived index is cached — and the configuration type whose `workspace_root` is the first value.\n\nAnchor: `register_knowledge_tools`; `McpRuntimeConfig`",
+      "note": "The statement of what the runtime configuration supplies to this family — the workspace root a read falls back to as a **default repository**, never half of a resolution pair, and the coordination root under which a converted memory tree's derived index is cached — and the configuration type whose `workspace_root` is the first value.",
       "targets": [
         {
           "anchor": {
-            "blob": "51eccae7827324b1bc2915c0eed4742f5dd0f773",
-            "content": "sha256:3496f21f8977d6ecf74fdbce0b0ae98b57534921327b12baa7de4cd8441f6152",
+            "blob": "71ca380365c0ed10a0ccced3fec298fedcdd99d6",
+            "content": "sha256:ce19af296cf36e7cae5a26a43d0112cc59b4129e48a6dffe4f654463f1155286",
             "locator": {
               "kind": "file"
             }
