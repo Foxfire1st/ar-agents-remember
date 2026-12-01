@@ -16,7 +16,7 @@ The closeout fixture includes the optional briefsProblem field as response-shape
 
 The location splitter recursively removes absolute-path string values from mappings, including mappings inside lists; a bare list string remains content. The target helper separately asserts location-free content tokens, at most two distinct location values, and the entire delivered answer against its unchanged bound. Paths are measured, not normalized into shorter roots.
 
-The delegating spy captures post-validation wholes at `finalize_tool_response` before projection, without replacing product behavior. Detail readback compares the complete parsed mapping to that independent whole and enforces the existing detail-file byte budget; it does not assert raw JSON formatting equality or impose a delivered-token ceiling on the file. Deleting a dropped field or changing a retained value is tested by the consuming discriminator tests, not by executing this support file itself.
+The delegating spy captures post-validation wholes at `finalize_tool_response` before projection, without replacing product behavior. Detail readback (`assert_detail_holds_whole_result`) compares the complete parsed mapping to that independent whole and enforces the existing detail-file byte budget; when checking derived `next`, it mirrors `tool_response._without_repeated_enclosure` by treating an `enclosure_path` equal to `contract_path` as the same address when comparing `next.args` with `nextArgs`; it does not assert raw JSON formatting equality or impose a delivered-token ceiling on the file. Deleting a dropped field or changing a retained value is tested by the consuming discriminator tests, not by executing this support file itself.
 
 The task-document illustration includes `put_open_question` in `_L111_TASK_DOC_UPDATED`, with the synthetic text `put_open_question applied`. This is an operation-specific updated-answer example, not proof of task ownership, concurrent keyed publication or a live operation result.
 
@@ -31,7 +31,7 @@ The task-document illustration includes `put_open_question` in `_L111_TASK_DOC_U
 
 
 
-- Detail identity is complete parsed-mapping equality under the file's byte budget. Anchor: `assert_detail_holds_whole_result` [5]
+- Detail identity is complete parsed-mapping equality under the file's byte budget, mirroring the redundant `enclosure_path` rule for derived `next`. [5]
 
 
 

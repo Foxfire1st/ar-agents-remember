@@ -28,7 +28,7 @@ Five unittest classes contain 26 statically observed test-method definitions, no
   with two backslashes the second is the one consumed and the source's `a | b` stays unmatched in the tested parser.
 
 - **The budget screen** (`BudgetAgreementTests`, `:378-654`). The declared pair is read from
-  `pyproject.toml` at run time. The current declaration assertion pins 10,000/2,000, and the stub mirror must follow it; the repaired sentence must state that pair and the declaration's line range as computed by `declared_lines` (currently `pyproject.toml:334-335`). The
+  `pyproject.toml` at run time. The current declaration assertion pins 10,500/2,000, and the stub mirror must follow it; the repaired sentence must state that pair and the declaration's line range as computed by `declared_lines` (currently `pyproject.toml:371-372`). The
   declarations on `conftest.py` must register both names and state no value; the two stale-figure
   classes are counted separately; and the superseded-pair worklist is pinned as **the count
   `superseded_pair_sites` returns**, not as a literal.
@@ -308,7 +308,7 @@ No configured domain evidence applies to the file-local claims above.
 
 
 
-- The current declaration assertion pins 10,000 unit/2,000 integration and checks the matching stub mirrors.  Anchor: `unit_case_budget` [33]
+- The current declaration assertion pins 10,500 unit/2,000 integration and checks the matching stub mirrors. [33]
 
 
 The anchors below identify current behaviour of this module; they are not execution evidence and they
@@ -335,7 +335,7 @@ The product refusal is definition-addressed rather than the old module-header lo
 - The census constant: the pinned tuple the live arm compares against, and what each entry means. [21]
 - The live arm that reds when the pinned population moves in either direction. [22]
 
-- The budget screen dynamically reads declaration line positions, pins 10,000/2,000 and matching stubs, and bounds the live overview sentence check. [24]
+- The budget screen dynamically reads declaration line positions, pins 10,500/2,000 and matching stubs, and bounds the live overview sentence check. [24]
 
 - Both figures asserted separately at every pinned site, so a site that has moved on is red. [26]
 - The two figure classes counted separately: a live claim is not a dated record, and the worklist is larger than the set a repair moves. [27]
@@ -349,10 +349,8 @@ No repository or external-system boundary is proved by this module.
 
 ### Repo-Internal References (continued)
 
-- The repaired sentence held by a case now that its stale entry is gone, so a repair is not a gap.  Anchor: `test_the_repaired_site_states_the_declared_pair` [25]
-
-- The declaration assertion and stub screen use 10,000 unit and 2,000 integration cases; the overview citation range is derived from the actual declaration lines.  Anchor: `unit_case_budget` [34]
-
+- The repaired sentence held by a case now that its stale entry is gone, so a repair is not a gap. [25]
+- The declaration assertion and stub screen use 10,500 unit and 2,000 integration cases; the overview citation range is derived from the actual declaration lines. [34]
 - Both cells and the quote path preserve escaped/plain anchor agreement; the row case derives text from live cell spans. The separately retained budget-test range covers the declared-pair sentence, constant, marker-registration and older-budget-site assertions. [10]
 
 

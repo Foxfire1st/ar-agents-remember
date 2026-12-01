@@ -58,8 +58,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8fe7764387ba89c594fb18a146c8cb2528bb00fb",
-            "content": "sha256:747e6cd713cf22be461bb47814c2cb294a4a55c41ff4208956ab657af4349192",
+            "blob": "36aa5989757fc8517b3ab2ffb08bee770dd0154a",
+            "content": "sha256:88b3e5a4d2e2dfb629e41babb8b58341f82ddbd0033efc4a738ac18d97015af5",
             "locator": {
               "kind": "symbol",
               "name": "complete_tool_response"
@@ -662,7 +662,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8fe7764387ba89c594fb18a146c8cb2528bb00fb",
+            "blob": "36aa5989757fc8517b3ab2ffb08bee770dd0154a",
             "content": "sha256:129afbc7db95453225dc24dc3d91b07668c255b319898fb911556658fe5c0777",
             "locator": {
               "kind": "symbol",

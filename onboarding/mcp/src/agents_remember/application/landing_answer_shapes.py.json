@@ -113,6 +113,24 @@
     {
       "anchor": {
         "blob": "3d79c2cb1b0b4cee4c33d92d9aebef545b09fed7",
+        "content": "sha256:f7b9f1d107f55a02183f078877491d30d040e6b516f719eebc496ed7629da33b",
+        "locator": {
+          "kind": "symbol",
+          "name": "_strip_redundant_answer_addresses"
+        }
+      },
+      "id": "RLZ-AJAGEQ",
+      "invariant": "INV-MNRPTE",
+      "origin": {
+        "handoffEntry": "BUG-R72@v1 amendment 5 (SHA-256 f0d48245) rule 1 / closeout next step keeps its address once",
+        "leaf": "261112-BUG-L69"
+      },
+      "rationale": "The existing rule this follows: the top-level nextArgs keeps one copy of the enclosure's address because no tool takes enclosure_path.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "3d79c2cb1b0b4cee4c33d92d9aebef545b09fed7",
         "content": "sha256:e0f726d565cfcc5f3dfc7ca17342df9b1391c9a717213b510316e8ddb133a276",
         "locator": {
           "kind": "symbol",

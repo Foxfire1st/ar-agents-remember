@@ -398,12 +398,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "43773442dc036099b1e1b09e474d46b04e6b0be7",
+            "blob": "03b023c457aea8c2019797296cfe30c99711f8cf",
             "content": "sha256:0852502c1203e1419f3b32b1960bc9c536649c61bcc450c55214020d11fe0ade",
             "locator": {
-              "end": 84,
+              "end": 85,
               "kind": "line_range",
-              "start": 54
+              "start": 55
             },
             "path": "mcp/tests/test_step_up_recovery.py"
           },
@@ -411,12 +411,12 @@
         },
         {
           "anchor": {
-            "blob": "43773442dc036099b1e1b09e474d46b04e6b0be7",
+            "blob": "03b023c457aea8c2019797296cfe30c99711f8cf",
             "content": "sha256:b2e6843a6349fee1a7543cc7cecdf577c1879ba5868e3b9534b7786c4d1ec08e",
             "locator": {
-              "end": 85,
+              "end": 86,
               "kind": "line_range",
-              "start": 55
+              "start": 56
             },
             "path": "mcp/tests/test_step_up_recovery.py"
           },

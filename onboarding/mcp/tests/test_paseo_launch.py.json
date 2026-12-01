@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "fbef0b9b6cd2d6311f5c7fb61e8cd20c61e15a28",
+        "blob": "65f7445e6486f06279804365f2a8ea4953f136db",
         "content": "sha256:4fc6c86144efc6ea4ea7de90f7638f64f463ba53d18dfb21b81faa7abe9bec43",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "fbef0b9b6cd2d6311f5c7fb61e8cd20c61e15a28",
+        "blob": "65f7445e6486f06279804365f2a8ea4953f136db",
         "content": "sha256:075ae1c1a8142264d8f1e0827602e18cc86dc817387f335fce8797c7d342f4fa",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "fbef0b9b6cd2d6311f5c7fb61e8cd20c61e15a28",
+        "blob": "65f7445e6486f06279804365f2a8ea4953f136db",
         "content": "sha256:bfe689a02b0f9c767c9e61c3c1c21db29186be808feff8d93f4ba847097c204b",
         "locator": {
           "kind": "symbol",
@@ -54,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "fbef0b9b6cd2d6311f5c7fb61e8cd20c61e15a28",
+        "blob": "65f7445e6486f06279804365f2a8ea4953f136db",
         "content": "sha256:3b997d7c8e812d3b584c33737ddac69af36a8024f6823a127cfa25d0e264ce30",
         "locator": {
           "kind": "symbol",
@@ -71,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "fbef0b9b6cd2d6311f5c7fb61e8cd20c61e15a28",
+        "blob": "65f7445e6486f06279804365f2a8ea4953f136db",
         "content": "sha256:075ae1c1a8142264d8f1e0827602e18cc86dc817387f335fce8797c7d342f4fa",
         "locator": {
           "kind": "symbol",
@@ -85,16 +85,33 @@
         "handoffEntry": "curator-z17ehy-role-grant-proofs",
         "leaf": "261124-CAP-L1"
       }
+    },
+    {
+      "anchor": {
+        "blob": "65f7445e6486f06279804365f2a8ea4953f136db",
+        "content": "sha256:cd21ecac40436c6774f15a7aad5a1ebf4b4a9a2c6374ed2db43acbdb5b483c62",
+        "locator": {
+          "kind": "symbol",
+          "name": "DeepLaunchFolderTests.test_the_note_has_one_shape_and_measure_at_a_short_and_a_long_home_folder"
+        }
+      },
+      "facet": "Dispatches under a short home folder and a home folder of at least 400 characters keep the same recovery-note shape, open the frozen handover bytes through the absolute locator, and stay at or under 600 characters with the home folder counted as one even when raw note length exceeds 600.",
+      "id": "PRF-MFFD5Y",
+      "invariant": "INV-ZBKDZR",
+      "origin": {
+        "handoffEntry": "BUG-R72@v1 amendment 4 (SHA-256 1d5fe630) / recovery-note measure",
+        "leaf": "261112-BUG-L69"
+      }
     }
   ],
   "realizes": [],
   "references": {
     "1": {
-      "note": "Dispatch fixtures cover refusal boundaries, ACP task-server binding, feature-value merging and recovery notes at both report depths.",
+      "note": "Dispatch fixtures cover refusal boundaries, ACP task-server binding, feature-value merging and recovery notes at both report depths and short/long home folders.",
       "targets": [
         {
           "anchor": {
-            "blob": "fbef0b9b6cd2d6311f5c7fb61e8cd20c61e15a28",
+            "blob": "65f7445e6486f06279804365f2a8ea4953f136db",
             "content": "sha256:6fc93a7fe72a0335c1f59afd0abccf398fbde89e905d8beac29f11b8e0dc9721",
             "locator": {
               "end": 517,
@@ -106,7 +123,7 @@
         },
         {
           "anchor": {
-            "blob": "fbef0b9b6cd2d6311f5c7fb61e8cd20c61e15a28",
+            "blob": "65f7445e6486f06279804365f2a8ea4953f136db",
             "content": "sha256:0a5160ca9ebeb61bdc94f39b22a3a7f9491dd0f4dbc7ea59c3254602fabb0634",
             "locator": {
               "end": 594,
@@ -118,10 +135,10 @@
         },
         {
           "anchor": {
-            "blob": "fbef0b9b6cd2d6311f5c7fb61e8cd20c61e15a28",
-            "content": "sha256:10a0ef9024182bacbfd6ab708d828e1973b9c963ab406b46aa8e03a8878ff8f5",
+            "blob": "65f7445e6486f06279804365f2a8ea4953f136db",
+            "content": "sha256:8a0cfa97cb68a6050de1bee280fcbb55b3348decfd738d6419f3642066211476",
             "locator": {
-              "end": 685,
+              "end": 724,
               "kind": "line_range",
               "start": 597
             }
@@ -135,7 +152,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fbef0b9b6cd2d6311f5c7fb61e8cd20c61e15a28",
+            "blob": "65f7445e6486f06279804365f2a8ea4953f136db",
             "content": "sha256:97d148c3198db7f7a9eddc7a2ac7686220c621d6e466840331e5fa2ad8e6685b",
             "locator": {
               "end": 64,
@@ -147,12 +164,29 @@
         },
         {
           "anchor": {
-            "blob": "fbef0b9b6cd2d6311f5c7fb61e8cd20c61e15a28",
+            "blob": "65f7445e6486f06279804365f2a8ea4953f136db",
             "content": "sha256:d7c90b2151927e837d31116751beefbefa8cfaf30e31b20619daaf2ddc54246c",
             "locator": {
               "end": 271,
               "kind": "line_range",
               "start": 237
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "Launches at a short home folder and a home folder of at least 400 characters produce the same recovery-note shape within 600 characters measured with the home folder counted as one.\n\nAnchor: `DeepLaunchFolderTests.test_the_note_has_one_shape_and_measure_at_a_short_and_a_long_home_folder`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "65f7445e6486f06279804365f2a8ea4953f136db",
+            "content": "sha256:cd21ecac40436c6774f15a7aad5a1ebf4b4a9a2c6374ed2db43acbdb5b483c62",
+            "locator": {
+              "end": 701,
+              "kind": "line_range",
+              "start": 668
             }
           },
           "kind": "test"

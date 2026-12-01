@@ -54,12 +54,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8fe7764387ba89c594fb18a146c8cb2528bb00fb",
+            "blob": "36aa5989757fc8517b3ab2ffb08bee770dd0154a",
             "content": "sha256:5e192ba740a65dca453c9de2ab97f70c6477e0370192dac81cc934244a4ee017",
             "locator": {
-              "end": 446,
+              "end": 459,
               "kind": "line_range",
-              "start": 407
+              "start": 420
             },
             "path": "mcp/src/agents_remember/application/tool_response.py"
           },

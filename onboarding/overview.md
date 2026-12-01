@@ -204,7 +204,7 @@ These superseded descriptions retain their historical wording; the current accou
 
 - Retained reference account (no fresh execution or acceptance inferred): the provider-database data roots of the retired pgvector and falkordb backends; settings emits no provider block at C and neither backend remains.
 
-The root configuration and contributor guidance state 10000 unit and 2000 integration selected cases. Integration headroom changes do not weaken cases, move them into the unit lane or change the collection guard; the dated source block owns the measured tradeoff.
+The root configuration and contributor guidance state 10500 unit and 2000 integration selected cases. Headroom changes do not weaken cases, move them into the unit lane or change the collection guard; the dated source block owns the measured tradeoff.
 
 > Retained earlier citation wording: - Knowledge authoring is in memory; evidence/working files are outside it, with report/task and scratch custody separated. Retired provider IDs are disabled by the shared predicate; installation reports unused keys and continues after a failed old-watcher stop. Anchor: provider_enabled and install watcher phase
 

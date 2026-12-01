@@ -3,12 +3,12 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "54d6682bbfc149c19c80c754d2a969cfa2fe82ca",
+        "blob": "29cf47d7e274427824d534feb726f30d1c3099d0",
         "content": "sha256:4ca5a986ac868368ba6b09193860a9894262cd3855c1c5a69b55b47fb659a6d6",
         "locator": {
-          "end": 393,
+          "end": 385,
           "kind": "line_range",
-          "start": 340
+          "start": 332
         }
       },
       "id": "RLZ-3NCW5Y",
@@ -22,8 +22,8 @@
     },
     {
       "anchor": {
-        "blob": "54d6682bbfc149c19c80c754d2a969cfa2fe82ca",
-        "content": "sha256:280a83c60d5992c458f835ee1bd677e7e25ccbdba48fdc1c9caa1f3014babbf6",
+        "blob": "29cf47d7e274427824d534feb726f30d1c3099d0",
+        "content": "sha256:a0108c6511a450fd97b6c8724aafa340a84a32c105fc35ea7e5c4583024cba79",
         "locator": {
           "kind": "file"
         }
@@ -44,7 +44,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "54d6682bbfc149c19c80c754d2a969cfa2fe82ca",
+            "blob": "29cf47d7e274427824d534feb726f30d1c3099d0",
             "content": "sha256:49c587175eb3af01b25586010f9a6e86e0d2096249787600788e9adc42d2bf2d",
             "locator": {
               "end": 5,
@@ -56,7 +56,7 @@
         }
       ]
     },
-    "2": {
+    "3": {
       "note": "The guide states the declared-range and exact-lock rule, points to the dependency policy for the exceptions and refresh paths, and names the lock regeneration commands. [2]\n\nAnchor: `Dependencies and lock refresh`",
       "targets": [
         {

@@ -1,6 +1,41 @@
 {
   "path": "mcp/tests/test_workflow_chain_guidance.py",
-  "proves": [],
+  "proves": [
+    {
+      "anchor": {
+        "blob": "d022e395c2aa60d2ccdf7dbfa8b761a8dd0167ed",
+        "content": "sha256:3e14af6ab317b9a857fe564b85409b03f9d988045ceb7b627a34478389f0bb99",
+        "locator": {
+          "kind": "symbol",
+          "name": "WorkflowChainTests.test_every_recommended_step_is_callable_with_the_args_its_guidance_supplies"
+        }
+      },
+      "facet": "Calls every published next-step triple with the exact arguments supplied by the guidance, proving worktree_closeout_apply's next step remains callable without next.args.",
+      "id": "PRF-SWB487",
+      "invariant": "INV-MNRPTE",
+      "origin": {
+        "handoffEntry": "BUG-R72@v1 amendment 5 (SHA-256 f0d48245) rule 1 / closeout next step keeps its address once",
+        "leaf": "261112-BUG-L69"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "d022e395c2aa60d2ccdf7dbfa8b761a8dd0167ed",
+        "content": "sha256:ccd757d75de453e23991af97df9654112f4ec55105c99a00bca1b441a34ef2fc",
+        "locator": {
+          "kind": "symbol",
+          "name": "WorkflowChainTests.test_every_guidance_channel_names_the_callers_own_task"
+        }
+      },
+      "facet": "Asserts per hop that every hop publishing a next step names this task's contract on at least one guidance channel, catching a hop that loses its path to overflow.",
+      "id": "PRF-TADP8B",
+      "invariant": "INV-MNRPTE",
+      "origin": {
+        "handoffEntry": "BUG-R72@v1 amendment 5 (SHA-256 f0d48245) rule 1 / closeout next step keeps its address once",
+        "leaf": "261112-BUG-L69"
+      }
+    }
+  ],
   "realizes": [],
   "references": {
     "1": {
@@ -21,7 +56,7 @@
         },
         {
           "anchor": {
-            "blob": "7d589bf1cadc01c13f213c2af6ab3c4bd9ef0752",
+            "blob": "d022e395c2aa60d2ccdf7dbfa8b761a8dd0167ed",
             "content": "sha256:9efe7bc5e587b6afb144ec5bd01a6790ef2513a8be38e580d74097399cb54823",
             "locator": {
               "end": 105,
@@ -82,8 +117,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7d589bf1cadc01c13f213c2af6ab3c4bd9ef0752",
-            "content": "sha256:cfe3588ffb871e0828c5dbb17cfc13f3232210350b6c1fdc6e9fcd396306c2e3",
+            "blob": "d022e395c2aa60d2ccdf7dbfa8b761a8dd0167ed",
+            "content": "sha256:9457d137ab0a29f3a2c00d660221ac26adc95e935238183193813ebb7ce09687",
             "locator": {
               "kind": "file"
             }
@@ -208,10 +243,10 @@
         },
         {
           "anchor": {
-            "blob": "7d589bf1cadc01c13f213c2af6ab3c4bd9ef0752",
-            "content": "sha256:f2de37a0ada847c79104c827e9ad670cc32b7b08a1bc2c8a87f949670bd4305b",
+            "blob": "d022e395c2aa60d2ccdf7dbfa8b761a8dd0167ed",
+            "content": "sha256:ac1bb139c1e71bc4fa3d27d01362bdd76e1a49f4ce95190ee0caaedc6e51d626",
             "locator": {
-              "end": 202,
+              "end": 210,
               "kind": "line_range",
               "start": 160
             }
@@ -238,7 +273,7 @@
         },
         {
           "anchor": {
-            "blob": "7d589bf1cadc01c13f213c2af6ab3c4bd9ef0752",
+            "blob": "d022e395c2aa60d2ccdf7dbfa8b761a8dd0167ed",
             "content": "sha256:7fa2e0c8f048ecb86adfd7fa6e5d6afc6a444cd90f3f50e5f115ee06a144d030",
             "locator": {
               "end": 113,
@@ -255,12 +290,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7d589bf1cadc01c13f213c2af6ab3c4bd9ef0752",
+            "blob": "d022e395c2aa60d2ccdf7dbfa8b761a8dd0167ed",
             "content": "sha256:b7aa46052647679c15c2daefc32446420f6b13ec8ebd8879db3b35b3e2123c79",
             "locator": {
-              "end": 414,
+              "end": 422,
               "kind": "line_range",
-              "start": 381
+              "start": 389
             }
           },
           "kind": "test"
@@ -272,12 +307,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7d589bf1cadc01c13f213c2af6ab3c4bd9ef0752",
+            "blob": "d022e395c2aa60d2ccdf7dbfa8b761a8dd0167ed",
             "content": "sha256:a274a52e0f42bb81106615e36282b09931da9fb2ee7acf97aa692ba8bcf883fa",
             "locator": {
-              "end": 265,
+              "end": 273,
               "kind": "line_range",
-              "start": 227
+              "start": 235
             }
           },
           "kind": "test"
@@ -302,12 +337,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7d589bf1cadc01c13f213c2af6ab3c4bd9ef0752",
+            "blob": "d022e395c2aa60d2ccdf7dbfa8b761a8dd0167ed",
             "content": "sha256:3e14af6ab317b9a857fe564b85409b03f9d988045ceb7b627a34478389f0bb99",
             "locator": {
-              "end": 225,
+              "end": 233,
               "kind": "line_range",
-              "start": 206
+              "start": 214
             }
           },
           "kind": "test"
@@ -319,7 +354,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7d589bf1cadc01c13f213c2af6ab3c4bd9ef0752",
+            "blob": "d022e395c2aa60d2ccdf7dbfa8b761a8dd0167ed",
             "content": "sha256:9efe7bc5e587b6afb144ec5bd01a6790ef2513a8be38e580d74097399cb54823",
             "locator": {
               "end": 105,
@@ -336,7 +371,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7d589bf1cadc01c13f213c2af6ab3c4bd9ef0752",
+            "blob": "d022e395c2aa60d2ccdf7dbfa8b761a8dd0167ed",
             "content": "sha256:ead2983065a8b78459a890e0409bcfce8632a824e5f52a0dc66ae7798386e964",
             "locator": {
               "end": 156,
@@ -349,16 +384,15 @@
       ]
     },
     "26": {
-      "note": "The separate own-task case checks each present address value against the own contract and requires checked >= observed hops; it does not require an address on each individual channel.\n\nAnchor: own-task-case assertions",
+      "note": "The separate own-task case checks each present address value against the own contract and requires every hop publishing a next step to name its contract on at least one channel.",
       "targets": [
         {
           "anchor": {
-            "blob": "7d589bf1cadc01c13f213c2af6ab3c4bd9ef0752",
-            "content": "sha256:3eff1de2f738fa20d2904568bcb975269cea1fae40a199c5ea19612f4b483923",
+            "blob": "d022e395c2aa60d2ccdf7dbfa8b761a8dd0167ed",
+            "content": "sha256:ccd757d75de453e23991af97df9654112f4ec55105c99a00bca1b441a34ef2fc",
             "locator": {
-              "end": 178,
-              "kind": "line_range",
-              "start": 160
+              "kind": "symbol",
+              "name": "test_every_guidance_channel_names_the_callers_own_task"
             }
           },
           "kind": "test"
@@ -370,12 +404,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7d589bf1cadc01c13f213c2af6ab3c4bd9ef0752",
+            "blob": "d022e395c2aa60d2ccdf7dbfa8b761a8dd0167ed",
             "content": "sha256:f5c06ceff0a5d25c525636cbb681dc31ea72e230fbe67b37b787cc039b18d33c",
             "locator": {
-              "end": 202,
+              "end": 210,
               "kind": "line_range",
-              "start": 180
+              "start": 188
             }
           },
           "kind": "test"
@@ -387,12 +421,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7d589bf1cadc01c13f213c2af6ab3c4bd9ef0752",
+            "blob": "d022e395c2aa60d2ccdf7dbfa8b761a8dd0167ed",
             "content": "sha256:3e14af6ab317b9a857fe564b85409b03f9d988045ceb7b627a34478389f0bb99",
             "locator": {
-              "end": 225,
+              "end": 233,
               "kind": "line_range",
-              "start": 206
+              "start": 214
             }
           },
           "kind": "test"
@@ -404,12 +438,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7d589bf1cadc01c13f213c2af6ab3c4bd9ef0752",
+            "blob": "d022e395c2aa60d2ccdf7dbfa8b761a8dd0167ed",
             "content": "sha256:a274a52e0f42bb81106615e36282b09931da9fb2ee7acf97aa692ba8bcf883fa",
             "locator": {
-              "end": 265,
+              "end": 273,
               "kind": "line_range",
-              "start": 227
+              "start": 235
             }
           },
           "kind": "test"
@@ -434,7 +468,7 @@
         },
         {
           "anchor": {
-            "blob": "7d589bf1cadc01c13f213c2af6ab3c4bd9ef0752",
+            "blob": "d022e395c2aa60d2ccdf7dbfa8b761a8dd0167ed",
             "content": "sha256:66b6247aa7f3b4fd2b99d97d80852251835d65813613cc8d21f5b23fd28bcfa3",
             "locator": {
               "end": 120,
@@ -464,12 +498,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7d589bf1cadc01c13f213c2af6ab3c4bd9ef0752",
+            "blob": "d022e395c2aa60d2ccdf7dbfa8b761a8dd0167ed",
             "content": "sha256:604c714b8eb1b19fb2fdc00ac2bae3137165a28c28d32947d4626e8bf6ef7e18",
             "locator": {
-              "end": 297,
+              "end": 305,
               "kind": "line_range",
-              "start": 267
+              "start": 275
             }
           },
           "kind": "test"
@@ -481,12 +515,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7d589bf1cadc01c13f213c2af6ab3c4bd9ef0752",
+            "blob": "d022e395c2aa60d2ccdf7dbfa8b761a8dd0167ed",
             "content": "sha256:6c20aab7356881c81bfd36b6eb3aea4e61849b29d1e286ca5b5c42de29c0cc27",
             "locator": {
-              "end": 335,
+              "end": 343,
               "kind": "line_range",
-              "start": 314
+              "start": 322
             }
           },
           "kind": "test"
@@ -498,12 +532,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7d589bf1cadc01c13f213c2af6ab3c4bd9ef0752",
+            "blob": "d022e395c2aa60d2ccdf7dbfa8b761a8dd0167ed",
             "content": "sha256:f815a91b6a78f49c23e1ce5d0512d3ffc105ddd312cca852fdbd3e49a5bfce6e",
             "locator": {
-              "end": 379,
+              "end": 387,
               "kind": "line_range",
-              "start": 339
+              "start": 347
             }
           },
           "kind": "test"
@@ -515,12 +549,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7d589bf1cadc01c13f213c2af6ab3c4bd9ef0752",
+            "blob": "d022e395c2aa60d2ccdf7dbfa8b761a8dd0167ed",
             "content": "sha256:b7aa46052647679c15c2daefc32446420f6b13ec8ebd8879db3b35b3e2123c79",
             "locator": {
-              "end": 414,
+              "end": 422,
               "kind": "line_range",
-              "start": 381
+              "start": 389
             }
           },
           "kind": "test"
@@ -532,12 +566,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7d589bf1cadc01c13f213c2af6ab3c4bd9ef0752",
+            "blob": "d022e395c2aa60d2ccdf7dbfa8b761a8dd0167ed",
             "content": "sha256:36e1d4abe81da191cd750a6d5af735bca00260cefb6ee4c85a224eaa719d0908",
             "locator": {
-              "end": 486,
+              "end": 494,
               "kind": "line_range",
-              "start": 415
+              "start": 423
             }
           },
           "kind": "test"
@@ -642,7 +676,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8fe7764387ba89c594fb18a146c8cb2528bb00fb",
+            "blob": "36aa5989757fc8517b3ab2ffb08bee770dd0154a",
             "content": "sha256:129afbc7db95453225dc24dc3d91b07668c255b319898fb911556658fe5c0777",
             "locator": {
               "kind": "symbol",
@@ -672,12 +706,12 @@
         },
         {
           "anchor": {
-            "blob": "7d589bf1cadc01c13f213c2af6ab3c4bd9ef0752",
+            "blob": "d022e395c2aa60d2ccdf7dbfa8b761a8dd0167ed",
             "content": "sha256:3e14af6ab317b9a857fe564b85409b03f9d988045ceb7b627a34478389f0bb99",
             "locator": {
-              "end": 225,
+              "end": 233,
               "kind": "line_range",
-              "start": 206
+              "start": 214
             }
           },
           "kind": "test"
@@ -805,12 +839,12 @@
         },
         {
           "anchor": {
-            "blob": "7d589bf1cadc01c13f213c2af6ab3c4bd9ef0752",
+            "blob": "d022e395c2aa60d2ccdf7dbfa8b761a8dd0167ed",
             "content": "sha256:eac032458b7014cad99ffaea669bf227fd183bb87f3d56990afbc2f9404af295",
             "locator": {
-              "end": 486,
+              "end": 494,
               "kind": "line_range",
-              "start": 466
+              "start": 474
             }
           },
           "kind": "test"
@@ -927,12 +961,12 @@
         },
         {
           "anchor": {
-            "blob": "7d589bf1cadc01c13f213c2af6ab3c4bd9ef0752",
+            "blob": "d022e395c2aa60d2ccdf7dbfa8b761a8dd0167ed",
             "content": "sha256:6c20aab7356881c81bfd36b6eb3aea4e61849b29d1e286ca5b5c42de29c0cc27",
             "locator": {
-              "end": 335,
+              "end": 343,
               "kind": "line_range",
-              "start": 314
+              "start": 322
             }
           },
           "kind": "test"
@@ -979,7 +1013,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7d589bf1cadc01c13f213c2af6ab3c4bd9ef0752",
+            "blob": "d022e395c2aa60d2ccdf7dbfa8b761a8dd0167ed",
             "content": "sha256:9bfdfd1c15548b6101c495b0e761f30f8c118e899b65f43029fc4f013edac368",
             "locator": {
               "kind": "symbol",
@@ -995,12 +1029,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7d589bf1cadc01c13f213c2af6ab3c4bd9ef0752",
+            "blob": "d022e395c2aa60d2ccdf7dbfa8b761a8dd0167ed",
             "content": "sha256:f5c06ceff0a5d25c525636cbb681dc31ea72e230fbe67b37b787cc039b18d33c",
             "locator": {
-              "end": 202,
+              "end": 210,
               "kind": "line_range",
-              "start": 180
+              "start": 188
             }
           },
           "kind": "test"
@@ -1012,7 +1046,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7d589bf1cadc01c13f213c2af6ab3c4bd9ef0752",
+            "blob": "d022e395c2aa60d2ccdf7dbfa8b761a8dd0167ed",
             "content": "sha256:9bfdfd1c15548b6101c495b0e761f30f8c118e899b65f43029fc4f013edac368",
             "locator": {
               "kind": "symbol",
@@ -1024,14 +1058,14 @@
       ]
     },
     "55": {
-      "note": "Own/sibling checks apply to present truthy path channels, with conditional public-tool membership and observed-hop bounds.\n\nAnchor: \"checked\"",
+      "note": "Own/sibling checks apply to present truthy path channels, with conditional public-tool membership and per-hop contract-naming assertions for hops that publish a next step.",
       "targets": [
         {
           "anchor": {
-            "blob": "7d589bf1cadc01c13f213c2af6ab3c4bd9ef0752",
-            "content": "sha256:f2de37a0ada847c79104c827e9ad670cc32b7b08a1bc2c8a87f949670bd4305b",
+            "blob": "d022e395c2aa60d2ccdf7dbfa8b761a8dd0167ed",
+            "content": "sha256:ac1bb139c1e71bc4fa3d27d01362bdd76e1a49f4ce95190ee0caaedc6e51d626",
             "locator": {
-              "end": 202,
+              "end": 210,
               "kind": "line_range",
               "start": 160
             }
@@ -1226,12 +1260,12 @@
         },
         {
           "anchor": {
-            "blob": "7d589bf1cadc01c13f213c2af6ab3c4bd9ef0752",
+            "blob": "d022e395c2aa60d2ccdf7dbfa8b761a8dd0167ed",
             "content": "sha256:604c714b8eb1b19fb2fdc00ac2bae3137165a28c28d32947d4626e8bf6ef7e18",
             "locator": {
-              "end": 297,
+              "end": 305,
               "kind": "line_range",
-              "start": 267
+              "start": 275
             }
           },
           "kind": "test"
@@ -1256,12 +1290,12 @@
         },
         {
           "anchor": {
-            "blob": "7d589bf1cadc01c13f213c2af6ab3c4bd9ef0752",
+            "blob": "d022e395c2aa60d2ccdf7dbfa8b761a8dd0167ed",
             "content": "sha256:604c714b8eb1b19fb2fdc00ac2bae3137165a28c28d32947d4626e8bf6ef7e18",
             "locator": {
-              "end": 297,
+              "end": 305,
               "kind": "line_range",
-              "start": 267
+              "start": 275
             }
           },
           "kind": "test"

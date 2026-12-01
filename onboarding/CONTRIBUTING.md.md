@@ -16,4 +16,4 @@ A `Dependencies and lock refresh` section states the rule: a declared dependency
 
 - This guide describes the repository layout, development setup, checks and pull request procedure. [1]
 
-- The guide states the declared-range and exact-lock rule, points to the dependency policy for the exceptions and refresh paths, and names the lock regeneration commands. [2]
+- The guide states the declared-range and exact-lock rule, points to the dependency policy for the exceptions and refresh paths, and names the lock regeneration commands. [3]

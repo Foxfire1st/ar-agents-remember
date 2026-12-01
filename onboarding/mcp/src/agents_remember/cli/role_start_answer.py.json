@@ -165,8 +165,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "43773442dc036099b1e1b09e474d46b04e6b0be7",
-            "content": "sha256:08b0253c5c205f75dcfe81f7f0eebee5baed056d371b558eaa52e7703aa6e34e",
+            "blob": "03b023c457aea8c2019797296cfe30c99711f8cf",
+            "content": "sha256:5b776fd93cffc91689e7546a5ca2fd168ccd6e0957bdf1410ab11835a62aafc3",
             "locator": {
               "kind": "symbol",
               "name": "test_retryable_empty_seat_tool_answer_preserves_same_request"
@@ -182,7 +182,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "43773442dc036099b1e1b09e474d46b04e6b0be7",
+            "blob": "03b023c457aea8c2019797296cfe30c99711f8cf",
             "content": "sha256:9ced9aed8c51779af29b6e64f032eaff532eb8f55f27832cec4fc17d4d915041",
             "locator": {
               "kind": "symbol",

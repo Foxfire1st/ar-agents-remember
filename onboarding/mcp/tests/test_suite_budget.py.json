@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "730fe0af2f4f304ee6e4b2c76e0683cff9e842fa",
+        "blob": "b1fd11c1506f232eeb9659f4a2410e9a8752eb98",
         "content": "sha256:dfb975b002026525cc8ccdf35158210f1e10fc85d8496eecbe06b240ce745b48",
         "locator": {
           "kind": "symbol",
@@ -22,8 +22,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "730fe0af2f4f304ee6e4b2c76e0683cff9e842fa",
-        "content": "sha256:7885e634d5fed5ff4509e800ab4a7e2cfc937fe43383802746c8f34f18e10012",
+        "blob": "b1fd11c1506f232eeb9659f4a2410e9a8752eb98",
+        "content": "sha256:8bba34ad515227109c3bc799e888d6bcba667c11ac74a24121a56eec97d41569",
         "locator": {
           "end": 17,
           "kind": "line_range",
@@ -36,7 +36,7 @@
         "handoffEntry": "MIK-R146@v1 rule 3 — budget screen mirror",
         "leaf": "260928-MIK-L146"
       },
-      "rationale": "The deliberate stub mirrors the current 10000 unit/1000 integration declarations; its independent equality test detects a stale second copy.",
+      "rationale": "The deliberate stub mirrors the current 10500 unit and 2000 integration declarations; its independent equality test detects a stale second copy.",
       "role": "support"
     }
   ],
@@ -46,7 +46,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "730fe0af2f4f304ee6e4b2c76e0683cff9e842fa",
+            "blob": "b1fd11c1506f232eeb9659f4a2410e9a8752eb98",
             "content": "sha256:cc3e8849bac0b8d1afbedd3d2f8f3616195f6b014305fb612e86249da44ed182",
             "locator": {
               "kind": "symbol",
@@ -57,7 +57,7 @@
         },
         {
           "anchor": {
-            "blob": "730fe0af2f4f304ee6e4b2c76e0683cff9e842fa",
+            "blob": "b1fd11c1506f232eeb9659f4a2410e9a8752eb98",
             "content": "sha256:1124446ec97f490d03a274ca6bf80efc50758754a3123d210da234cb94b5c5d4",
             "locator": {
               "end": 41,
@@ -74,7 +74,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "730fe0af2f4f304ee6e4b2c76e0683cff9e842fa",
+            "blob": "b1fd11c1506f232eeb9659f4a2410e9a8752eb98",
             "content": "sha256:9134ae5e2ff9950b195edf03b1b5b85f02939ac565ab2a0f533db786c703e9a2",
             "locator": {
               "kind": "symbol",
@@ -86,12 +86,12 @@
       ]
     },
     "3": {
-      "note": "Refuses a default on either budget declaration, so a dead number cannot return to the tree.  Anchor: `test_the_option_declarations_state_no_budget_of_their_own`",
+      "note": "Refuses a default on either budget declaration, so a dead number cannot return to the tree.\n\nAnchor: `test_the_option_declarations_state_no_budget_of_their_own`",
       "targets": [
         {
           "anchor": {
-            "blob": "730fe0af2f4f304ee6e4b2c76e0683cff9e842fa",
-            "content": "sha256:1128930e2d2210b4adf2819cf98e6188e04a6f494c052e814515c50df9fc991a",
+            "blob": "b1fd11c1506f232eeb9659f4a2410e9a8752eb98",
+            "content": "sha256:bf5ef730ac22c2879c153c6698f3fe9b7356882aa0cb4a1440946d149eba69b3",
             "locator": {
               "kind": "file"
             }
@@ -105,7 +105,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "730fe0af2f4f304ee6e4b2c76e0683cff9e842fa",
+            "blob": "b1fd11c1506f232eeb9659f4a2410e9a8752eb98",
             "content": "sha256:69ea7da23d36e3a8de6a02e2d18474d5bfd7ee0cc075ce22192fb1651013376c",
             "locator": {
               "kind": "symbol",
@@ -117,16 +117,16 @@
       ]
     },
     "5": {
-      "note": "The current root declaration is 10000 unit and 2000 integration; the synthetic stub and both guard-relative boundary cases follow it.",
+      "note": "The current root declaration is 10500 unit and 2000 integration; the synthetic stub and both guard-relative boundary cases follow it.",
       "targets": [
         {
           "anchor": {
-            "blob": "7934c9cd19f302ad0af1d715a57bb2707e4ce8b1",
-            "content": "sha256:d54efa326c1d4128e0c15e19ae1c2e3f9fb44b9af2c0cfbcfa5bca0306be0494",
+            "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+            "content": "sha256:0bd0f3d6a71fdd8b4ce74486bd0c22733bef639726d70570a07d6ccb9ed041b0",
             "locator": {
-              "end": 377,
+              "end": 372,
               "kind": "line_range",
-              "start": 363
+              "start": 357
             },
             "path": "pyproject.toml"
           },
