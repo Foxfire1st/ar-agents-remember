@@ -492,12 +492,12 @@
       ]
     },
     "22": {
-      "note": "The five-key host block a cold settings file receives.",
+      "note": "-",
       "targets": [
         {
           "anchor": {
-            "blob": "0eaef8fb2966ce40738225cccbbb3814c89da5c5",
-            "content": "sha256:78180989561acac0d64631f2d3766ea0661355ee738075a3766a8f600eae127c",
+            "blob": "e26559f9b9f90de45e6883302abde5e9a41d00bd",
+            "content": "sha256:8f079e2576e9683fcc649aa855a09869d7eb79a2e15e8a0b894707e87425c841",
             "locator": {
               "kind": "file"
             },
@@ -552,6 +552,22 @@
               "name": "discover_config"
             },
             "path": "mcp/src/agents_remember/cli/discovery.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "26": {
+      "note": "\\[22] mcp/src/agents_remember/kernel/primitives/fresh_host.py — symbol fresh_host_block",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e26559f9b9f90de45e6883302abde5e9a41d00bd",
+            "content": "sha256:8f079e2576e9683fcc649aa855a09869d7eb79a2e15e8a0b894707e87425c841",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/kernel/primitives/fresh_host.py"
           },
           "kind": "code"
         }

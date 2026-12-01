@@ -27,7 +27,7 @@ The source cases cover:
   nor resets it;
 - a declared end without a hand-off gives the parent nothing.
 
-- a task step plus declaration remains a wait, while a sibling hand-off keeps the parent’s hand-off line;
+- a task step plus declaration remains a wait, while a sibling hand-off gives the parent nothing and writes its no-line row;
 - a Worker that stops declaring receives the ACP seat message naming the declaration;
 - an ACP Worker’s delegate_task call without a declaration arms only the ordinary sixty-second wake;
 - an Investigator’s declaration gets checks, and its silent end keeps its existing parent-line behavior;

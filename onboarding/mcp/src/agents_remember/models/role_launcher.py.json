@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "fdfe00e4159d2c80677bfa363263e414f93827e3",
-        "content": "sha256:6a57878d9870f3f201718304bbb3e1d403831abba3a1757c11b67c7a0fa695f8",
+        "blob": "05537bf4f2c868875eddfeffea09d987aabbb4bf",
+        "content": "sha256:3e3d95b572cfe6d097e821f6a67437d369f0b6ea46868a53e0f9fd2cdfe84c21",
         "locator": {
           "kind": "file"
         }
@@ -17,6 +17,23 @@
       },
       "rationale": "The launcher response models retain catalog choices and source/default metadata for the dashboard without becoming another settings authority.",
       "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "05537bf4f2c868875eddfeffea09d987aabbb4bf",
+        "content": "sha256:3e3d95b572cfe6d097e821f6a67437d369f0b6ea46868a53e0f9fd2cdfe84c21",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-RRCBDZ",
+      "invariant": "INV-Y9RR2B",
+      "origin": {
+        "handoffEntry": "E-BOOTSTRAP",
+        "leaf": "261130-FEA-L1"
+      },
+      "rationale": "The wire launcher role set admits bootstrap.",
+      "role": "primary-authority"
     }
   ],
   "references": {
@@ -25,7 +42,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fdfe00e4159d2c80677bfa363263e414f93827e3",
+            "blob": "05537bf4f2c868875eddfeffea09d987aabbb4bf",
             "content": "sha256:8d1d0947f12616edc007da49926186ec7cffaec310ad78ef070b88c3b200a934",
             "locator": {
               "kind": "symbol",
@@ -37,15 +54,14 @@
       ]
     },
     "10": {
-      "note": "The dispatch request, which carries the caller's harness name.",
+      "note": "The dispatch request, which carries the caller's harness name.\n\nAnchor: RoleDispatchRequest",
       "targets": [
         {
           "anchor": {
-            "blob": "fdfe00e4159d2c80677bfa363263e414f93827e3",
-            "content": "sha256:805168af60c28797b6db053b1d928ab341e428856a8558395fa614997b343b83",
+            "blob": "05537bf4f2c868875eddfeffea09d987aabbb4bf",
+            "content": "sha256:3e3d95b572cfe6d097e821f6a67437d369f0b6ea46868a53e0f9fd2cdfe84c21",
             "locator": {
-              "kind": "symbol",
-              "name": "RoleDispatchRequest"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -53,38 +69,14 @@
       ]
     },
     "11": {
-      "note": "The earlier system-specialist spelling names Investigator; Bootstrap and callerHarness remain launcher model data rather than caller permission.\n\nAnchor: `canonical_role`, `LauncherRole`, `RoleDispatchRequest`",
+      "note": "The earlier system-specialist spelling names Investigator; Bootstrap and callerHarness remain launcher model data rather than caller permission.\n\nAnchor: canonical_role",
       "targets": [
         {
           "anchor": {
-            "blob": "eaa80b15a8cb525216fee33b67ed58739e06313c",
-            "content": "sha256:78495cf20f8a2b13010cebc23fbee4e53a72cdfe35205c9474fff799aa8c99ec",
+            "blob": "05537bf4f2c868875eddfeffea09d987aabbb4bf",
+            "content": "sha256:3e3d95b572cfe6d097e821f6a67437d369f0b6ea46868a53e0f9fd2cdfe84c21",
             "locator": {
-              "kind": "symbol",
-              "name": "canonical_role"
-            },
-            "path": "mcp/src/agents_remember/models/role_identity.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "fdfe00e4159d2c80677bfa363263e414f93827e3",
-            "content": "sha256:83d5515d7e5d4ea1ad2aaf36780078344aa0ba3f94db44ead26bc2472b909551",
-            "locator": {
-              "kind": "symbol",
-              "name": "LauncherRole"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "fdfe00e4159d2c80677bfa363263e414f93827e3",
-            "content": "sha256:805168af60c28797b6db053b1d928ab341e428856a8558395fa614997b343b83",
-            "locator": {
-              "kind": "symbol",
-              "name": "RoleDispatchRequest"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -96,7 +88,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fdfe00e4159d2c80677bfa363263e414f93827e3",
+            "blob": "05537bf4f2c868875eddfeffea09d987aabbb4bf",
             "content": "sha256:9ec474cab516dfa6fb8db235bd3e83ab8ffc3a559f55f559b2c4ea8637d0929c",
             "locator": {
               "end": 50,
@@ -109,15 +101,14 @@
       ]
     },
     "3": {
-      "note": "Frozen implementation of RoleDispatchRequest supporting the stated file behavior.",
+      "note": "Frozen implementation of RoleDispatchRequest supporting the stated file behavior.\n\nAnchor: RoleDispatchRequest",
       "targets": [
         {
           "anchor": {
-            "blob": "fdfe00e4159d2c80677bfa363263e414f93827e3",
-            "content": "sha256:805168af60c28797b6db053b1d928ab341e428856a8558395fa614997b343b83",
+            "blob": "05537bf4f2c868875eddfeffea09d987aabbb4bf",
+            "content": "sha256:3e3d95b572cfe6d097e821f6a67437d369f0b6ea46868a53e0f9fd2cdfe84c21",
             "locator": {
-              "kind": "symbol",
-              "name": "RoleDispatchRequest"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -129,7 +120,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fdfe00e4159d2c80677bfa363263e414f93827e3",
+            "blob": "05537bf4f2c868875eddfeffea09d987aabbb4bf",
             "content": "sha256:8d1d0947f12616edc007da49926186ec7cffaec310ad78ef070b88c3b200a934",
             "locator": {
               "kind": "symbol",
@@ -165,15 +156,14 @@
       ]
     },
     "5": {
-      "note": "Parentless chat-start marker is default false wire data, not launch or replacement authority.",
+      "note": "The dispatch request carries no chat-start marker; its `callerHarness` is model data, not authority.\n\nAnchor: RoleDispatchRequest",
       "targets": [
         {
           "anchor": {
-            "blob": "fdfe00e4159d2c80677bfa363263e414f93827e3",
-            "content": "sha256:805168af60c28797b6db053b1d928ab341e428856a8558395fa614997b343b83",
+            "blob": "05537bf4f2c868875eddfeffea09d987aabbb4bf",
+            "content": "sha256:3e3d95b572cfe6d097e821f6a67437d369f0b6ea46868a53e0f9fd2cdfe84c21",
             "locator": {
-              "kind": "symbol",
-              "name": "RoleDispatchRequest"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -221,12 +211,10 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fdfe00e4159d2c80677bfa363263e414f93827e3",
-            "content": "sha256:588ff42b6178dad47170efcf3e8583abc4fea2f8cea54ab8d937b813a3a10816",
+            "blob": "05537bf4f2c868875eddfeffea09d987aabbb4bf",
+            "content": "sha256:3e3d95b572cfe6d097e821f6a67437d369f0b6ea46868a53e0f9fd2cdfe84c21",
             "locator": {
-              "end": 109,
-              "kind": "line_range",
-              "start": 78
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -238,7 +226,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fdfe00e4159d2c80677bfa363263e414f93827e3",
+            "blob": "05537bf4f2c868875eddfeffea09d987aabbb4bf",
             "content": "sha256:83d5515d7e5d4ea1ad2aaf36780078344aa0ba3f94db44ead26bc2472b909551",
             "locator": {
               "kind": "symbol",

@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "a979bcb27f70afc1850bcca83e4b029b7dae6687",
-    "commit": "970acd0c27cf03760dac70ee1ed426acbea0d1e4",
+    "codeTree": "cf422366508fd6db7e4e1ac77d83841ae03e2a1b",
+    "commit": "e3019ececa3c81066c9c39e396a39a757b68f103",
     "role": "curator",
-    "statement": "Re-read docs/roles.md against BUG-L69 tree a979bcb2 (code 970acd0c, synced with L76 and L78; docs/roles.md is unchanged by L78): its one link this leaf moves, skills/l-01-agent-lifecycles/roles/reviewer.md, changes only line 21 from 'Adjudicate (accepted/rejected)/attempt' to 'Adjudicate each attempt (accepted/rejected)'. The document describes the Reviewer as reviewing one task's code and memory change and recording a verdict with findings; it states no adjudication wording, and the wait rules L76 confirmed are untouched by this leaf. Nothing it states changed.",
-    "task": "261112-BUG-L69",
+    "statement": "Re-read docs/roles.md \"When a turn ends\" at freeze 4 (3bfbef7c): it now lists the ends that give the parent a line (a leaf seat's third or later silent end, another role's silent end, a turn that did not complete or ends on IDENTITY MISMATCH:, a declared wait the plug-in stops checking or one on an agent the seat sent nothing, unreadable host state without a hand-off), says every other end gives none, and names the parentLine \"none\" row; this matches noteTurnEnded, noteDeclaredEnd and leftAloneEndOwesLine, and the declared-wait passage below it agrees. On the synced candidate c884425e (freeze 4 plus L69), L69's one-line change to roles/reviewer.md (its tool checklist) touches no statement of the page; freeze 5 (dcc70173) leaves the page unchanged. Re-read after sync 3 on master e3019ece: 261130-FEA shortened the role-start passages (lines 41-62, 69-78) and left \"When a turn ends\" as L77 wrote it.",
+    "task": "261112-BUG-L77",
     "uncommitted": true
   },
   "document": "docs/roles.md",
@@ -17,11 +17,11 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 23,
+  "revision": 24,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "fdfe00e4159d2c80677bfa363263e414f93827e3",
+      "blob": "05537bf4f2c868875eddfeffea09d987aabbb4bf",
       "kind": "file",
       "path": "mcp/src/agents_remember/models/role_launcher.py"
     },
@@ -36,12 +36,12 @@
       "path": "mcp/src/agents_remember/application/role_launch_context.py"
     },
     {
-      "blob": "db98b24ece4db859be7ae59e4702eb4aacbc9f9e",
+      "blob": "08f73604be1d5983fb54570ca5a5850cbd5f5ff4",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_role_start.py"
     },
     {
-      "blob": "f1ec784fb712132b80aeefee987941d3ebcf5feb",
+      "blob": "0e28a7d8f9a0db5dc26a6e49feebe274e960e425",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_role_caller.py"
     },
@@ -61,7 +61,7 @@
       "path": "mcp/src/agents_remember/cli/role_launch_workspace.py"
     },
     {
-      "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
+      "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
     },
@@ -86,7 +86,7 @@
       "path": "mcp/src/agents_remember/controlplane/held_store_layout.py"
     },
     {
-      "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+      "blob": "8bb66d64687e9b95372e22b9ce82035120634e1f",
       "kind": "file",
       "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
     },
@@ -146,12 +146,12 @@
       "path": "skills/l-01-agent-lifecycles/roles/worker.md"
     },
     {
-      "blob": "5c00de98823ae8d0ddbdd099bf55902a15dcf453",
+      "blob": "7d683af08e6c03ed01997cd5badcd6eb096d6670",
       "kind": "file",
       "path": "skills/l-01-agent-lifecycles/core/launcher.md"
     },
     {
-      "blob": "f70363567f07a71c94b751d9c61b9064ae21ddf3",
+      "blob": "852b1f690d16672831b26bdd44faa7033302b973",
       "kind": "file",
       "path": "skills/l-01-agent-lifecycles/core/authority.md"
     },
@@ -171,20 +171,20 @@
       "path": "skills/l-01-agent-lifecycles/operations/implementation.md"
     },
     {
-      "blob": "31501ff29c4aa9f156fb2187c93ce7401f4fdb2a",
+      "blob": "07d02575edccfd72cf447b3de11c54abfe891124",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
     }
   ],
   "writer": {
-    "at": "2026-12-01T00:22:12+01:00",
+    "at": "2026-12-01T01:15:50+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "claude",
-    "leaf": "261112-BUG-L69",
+    "leaf": "261112-BUG-L77",
     "model": "claude-opus-5-5",
     "role": "curator",
-    "seat": "5897bb45-9262-4404-a9e8-5a099f4cf721",
+    "seat": "8f9dc7e2-bc48-460d-95be-b540ce8d7ed2",
     "task": "261112-BUG"
   }
 }

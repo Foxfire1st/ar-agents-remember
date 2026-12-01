@@ -152,8 +152,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2da604ccdc7941168ce368bca7cdd92d772e6882",
-            "content": "sha256:827684f930a2e8691f74b66ee2cc36c229ddee5b68bfc361cc8a3a2f824c3024",
+            "blob": "bc52f16503ce216a306df85b82d5d2acec9a4323",
+            "content": "sha256:9f17862b33b6cfb096957a5da56c316ae1417d335b488c6245912c220d4906da",
             "locator": {
               "kind": "symbol",
               "name": "test_a_worker_hands_its_frozen_report_directly_to_the_reviewer"
@@ -169,7 +169,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2da604ccdc7941168ce368bca7cdd92d772e6882",
+            "blob": "bc52f16503ce216a306df85b82d5d2acec9a4323",
             "content": "sha256:c0f89204befdacad16e6d177057bb647e152a65f75eca0f816302da5ac7d9243",
             "locator": {
               "kind": "symbol",

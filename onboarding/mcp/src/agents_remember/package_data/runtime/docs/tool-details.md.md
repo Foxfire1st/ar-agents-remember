@@ -14,5 +14,7 @@ Coherence publication binds the leaf's place in its master and any sprint that c
 
 ## Evidence
 
+
 - The served tool contract binds the master and any commanding sprint and names the caller's task document by role. [3]
+
 - The canonical tool contract names the task's own document for a Curator or a Consolidator and the commanding sprint or standalone master for other authorized callers. [4]

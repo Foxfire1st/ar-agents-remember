@@ -3,7 +3,24 @@
   "proves": [
     {
       "anchor": {
-        "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+        "blob": "378a40ca9b80a25816e8053e59293004c0cd1e91",
+        "content": "sha256:66b8b3f506bf809a3a9e14a4fe4d6db53abb59420f5c184491b409b2a523ee07",
+        "locator": {
+          "kind": "symbol",
+          "name": "a wait on the Manager after its request is not checked, shows as waiting and wakes on its message"
+        }
+      },
+      "facet": "A declared agent wait whose turn holds the request writes its declared row and a hand-off row saying no parent line was sent.",
+      "id": "PRF-1PDH7T",
+      "invariant": "INV-QJTQ98",
+      "origin": {
+        "handoffEntry": "BUG-R77@v1 §3",
+        "leaf": "261112-BUG-L77"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "378a40ca9b80a25816e8053e59293004c0cd1e91",
         "content": "sha256:e40f1b8cbc17e4ffd099c5e72f532ef715cd4dc97a24f8c3daaa0ca136b30368",
         "locator": {
           "kind": "symbol",
@@ -20,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+        "blob": "378a40ca9b80a25816e8053e59293004c0cd1e91",
         "content": "sha256:0d7691272b55b7a5ba474ed6a4418ceca268ff02436a9820ca2b476f562b3a80",
         "locator": {
           "kind": "symbol",
@@ -37,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+        "blob": "378a40ca9b80a25816e8053e59293004c0cd1e91",
         "content": "sha256:d306e358431cf0d1956a55867221d75a6f4c18408b6f7cd0eb133c69167385e7",
         "locator": {
           "kind": "symbol",
@@ -54,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+        "blob": "378a40ca9b80a25816e8053e59293004c0cd1e91",
         "content": "sha256:23d96490fd85ba375976052eb6d9bf2ef51edd734ae5ff67a56d4997546ed558",
         "locator": {
           "kind": "symbol",
@@ -71,7 +88,7 @@
     },
     {
       "anchor": {
-        "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+        "blob": "378a40ca9b80a25816e8053e59293004c0cd1e91",
         "content": "sha256:d324da0bb0f9bb8ca9213766657becb6344f8d98e333bd01ed6947b89f0dc486",
         "locator": {
           "kind": "symbol",
@@ -88,8 +105,8 @@
     },
     {
       "anchor": {
-        "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
-        "content": "sha256:6f5e120a3aafa5a89f36eb482445fe7845cd1437db200f72476120e5ed4587e8",
+        "blob": "378a40ca9b80a25816e8053e59293004c0cd1e91",
+        "content": "sha256:66b8b3f506bf809a3a9e14a4fe4d6db53abb59420f5c184491b409b2a523ee07",
         "locator": {
           "kind": "symbol",
           "name": "a wait on the Manager after its request is not checked, shows as waiting and wakes on its message"
@@ -105,7 +122,7 @@
     },
     {
       "anchor": {
-        "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+        "blob": "378a40ca9b80a25816e8053e59293004c0cd1e91",
         "content": "sha256:23d96490fd85ba375976052eb6d9bf2ef51edd734ae5ff67a56d4997546ed558",
         "locator": {
           "kind": "symbol",
@@ -122,7 +139,7 @@
     },
     {
       "anchor": {
-        "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+        "blob": "378a40ca9b80a25816e8053e59293004c0cd1e91",
         "content": "sha256:d7b9785e5f48e10192b078ec074e69d63c423ad7eef6cfc16b1cc9e12cfd531c",
         "locator": {
           "kind": "symbol",
@@ -139,7 +156,7 @@
     },
     {
       "anchor": {
-        "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+        "blob": "378a40ca9b80a25816e8053e59293004c0cd1e91",
         "content": "sha256:92b53ca659918a92531bf748846f87d2f336bd18766756fb87bee5f81b590f64",
         "locator": {
           "kind": "symbol",
@@ -156,7 +173,7 @@
     },
     {
       "anchor": {
-        "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+        "blob": "378a40ca9b80a25816e8053e59293004c0cd1e91",
         "content": "sha256:da3f1da59523e3149aeedd326c2f07da67ab2c58f2d29f322e913e515692d009",
         "locator": {
           "kind": "symbol",
@@ -173,7 +190,7 @@
     },
     {
       "anchor": {
-        "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+        "blob": "378a40ca9b80a25816e8053e59293004c0cd1e91",
         "content": "sha256:1b52b840a85df685f707ba46be1ec30e1348ffa3f4e6d39669cf689587f81bc5",
         "locator": {
           "end": 145,
@@ -191,7 +208,7 @@
     },
     {
       "anchor": {
-        "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+        "blob": "378a40ca9b80a25816e8053e59293004c0cd1e91",
         "content": "sha256:1b52b840a85df685f707ba46be1ec30e1348ffa3f4e6d39669cf689587f81bc5",
         "locator": {
           "end": 145,
@@ -209,7 +226,7 @@
     },
     {
       "anchor": {
-        "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+        "blob": "378a40ca9b80a25816e8053e59293004c0cd1e91",
         "content": "sha256:157721c4140124f538abc6802a6fe9825ebca20ff0e7e833f5b4509c2f06aed0",
         "locator": {
           "kind": "symbol",
@@ -232,7 +249,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+            "blob": "378a40ca9b80a25816e8053e59293004c0cd1e91",
             "content": "sha256:71b8496899f21c9635f5f9e4beaf8e7a4e4f2b458e9e2c9fc95d225a0ef6aebe",
             "locator": {
               "end": 147,
@@ -249,7 +266,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+            "blob": "378a40ca9b80a25816e8053e59293004c0cd1e91",
             "content": "sha256:24f6c6b98ed254866952b449bc0b6cc9aec450c4042ffc6b8842cdd7b8e89a62",
             "locator": {
               "end": 188,
@@ -262,14 +279,14 @@
       ]
     },
     "3": {
-      "note": "A wait on the Manager after its request is not checked, shows as waiting and wakes on its message.\n\nAnchor: \"a wait on the Manager after its request is not checked, shows as waiting and wakes on its message\"",
+      "note": "A wait on the Manager after its request is not checked, shows as waiting and wakes on its message, and the turn's hand-off writes its no-line row.\n\nAnchor: \"a wait on the Manager after its request is not checked, shows as waiting and wakes on its message\"",
       "targets": [
         {
           "anchor": {
-            "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
-            "content": "sha256:22a9cdd9b760385f74823d989c33bf767280bd48e0a486914661f50321479a05",
+            "blob": "378a40ca9b80a25816e8053e59293004c0cd1e91",
+            "content": "sha256:66b8b3f506bf809a3a9e14a4fe4d6db53abb59420f5c184491b409b2a523ee07",
             "locator": {
-              "end": 215,
+              "end": 217,
               "kind": "line_range",
               "start": 189
             }
@@ -283,12 +300,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+            "blob": "378a40ca9b80a25816e8053e59293004c0cd1e91",
             "content": "sha256:846d28d97c01e96e23b1fb610a0682a0cf6ad4b6a48bc900d8101a111f08a4c5",
             "locator": {
-              "end": 248,
+              "end": 251,
               "kind": "line_range",
-              "start": 216
+              "start": 219
             }
           },
           "kind": "test"
@@ -300,12 +317,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+            "blob": "378a40ca9b80a25816e8053e59293004c0cd1e91",
             "content": "sha256:e4544393f4b5fd55f9e5b87a9269a7e3a336a6177e8caed76a2d642677e88ea5",
             "locator": {
-              "end": 312,
+              "end": 315,
               "kind": "line_range",
-              "start": 249
+              "start": 252
             }
           },
           "kind": "test"
@@ -317,12 +334,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+            "blob": "378a40ca9b80a25816e8053e59293004c0cd1e91",
             "content": "sha256:75beb2fc0ca09aedee1cb44fff595cf528d1e21f831e373fb05330b868ede9ab",
             "locator": {
-              "end": 344,
+              "end": 347,
               "kind": "line_range",
-              "start": 313
+              "start": 316
             }
           },
           "kind": "test"
@@ -334,12 +351,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+            "blob": "378a40ca9b80a25816e8053e59293004c0cd1e91",
             "content": "sha256:d324da0bb0f9bb8ca9213766657becb6344f8d98e333bd01ed6947b89f0dc486",
             "locator": {
-              "end": 364,
+              "end": 367,
               "kind": "line_range",
-              "start": 345
+              "start": 348
             }
           },
           "kind": "test"

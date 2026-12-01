@@ -3,7 +3,41 @@
   "proves": [
     {
       "anchor": {
-        "blob": "2da604ccdc7941168ce368bca7cdd92d772e6882",
+        "blob": "bc52f16503ce216a306df85b82d5d2acec9a4323",
+        "content": "sha256:1bf2ec9a7f9edf8c5c47509dd49b9169d6a8ef60b651b58bbb0d04931e8990db",
+        "locator": {
+          "kind": "symbol",
+          "name": "ConvergenceTeethTests.test_removing_an_owed_clause_from_the_shipped_text_still_fails_its_surface"
+        }
+      },
+      "facet": "Removing either relay sentence from the shipped acceptance text fails its surface.",
+      "id": "PRF-995SQ6",
+      "invariant": "INV-X3PCSC",
+      "origin": {
+        "handoffEntry": "BUG-R77@v1 §5",
+        "leaf": "261112-BUG-L77"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "bc52f16503ce216a306df85b82d5d2acec9a4323",
+        "content": "sha256:a1b4b35cadcabea35613bd815023bf2e5e99592c9b178cbc4ae9a6a427d10b65",
+        "locator": {
+          "kind": "symbol",
+          "name": "AgreementAcrossTheRoleSetTests.test_every_declared_surface_states_its_owed_clause"
+        }
+      },
+      "facet": "core/acceptance.md states both relay sentences: a line goes out only when the end concerns the owner, and a hand-off, a reply and every other end give it none.",
+      "id": "PRF-F1M9QR",
+      "invariant": "INV-X3PCSC",
+      "origin": {
+        "handoffEntry": "BUG-R77@v1 §5",
+        "leaf": "261112-BUG-L77"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "bc52f16503ce216a306df85b82d5d2acec9a4323",
         "content": "sha256:c0f89204befdacad16e6d177057bb647e152a65f75eca0f816302da5ac7d9243",
         "locator": {
           "kind": "symbol",
@@ -20,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "2da604ccdc7941168ce368bca7cdd92d772e6882",
+        "blob": "bc52f16503ce216a306df85b82d5d2acec9a4323",
         "content": "sha256:063c8695dc795bbad5e8779d073b6d4b23e0760cc8bbdf3eb751a799709cdc8b",
         "locator": {
           "kind": "symbol",
@@ -37,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "2da604ccdc7941168ce368bca7cdd92d772e6882",
+        "blob": "bc52f16503ce216a306df85b82d5d2acec9a4323",
         "content": "sha256:e0f1cb203b018a760be7900c53cfa9d1c7e7169373135b21239c125573a96df2",
         "locator": {
           "kind": "symbol",
@@ -56,12 +90,12 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "2da604ccdc7941168ce368bca7cdd92d772e6882",
-        "content": "sha256:411f00599e091c77551963da418be62497840a8f1c5c15a78c18be4240ba44a2",
+        "blob": "bc52f16503ce216a306df85b82d5d2acec9a4323",
+        "content": "sha256:4c9835926a9a6fb1f4cd0e3d280df865de3019e35a8507e71124d1daf26b30b2",
         "locator": {
-          "end": 247,
+          "end": 249,
           "kind": "line_range",
-          "start": 168
+          "start": 170
         }
       },
       "id": "RLZ-1PRTFZ",
@@ -75,7 +109,7 @@
     },
     {
       "anchor": {
-        "blob": "2da604ccdc7941168ce368bca7cdd92d772e6882",
+        "blob": "bc52f16503ce216a306df85b82d5d2acec9a4323",
         "content": "sha256:eff9000261e0e44f8cbb63ee87b502382495a36a9de601fa5ceb4287f08b90b7",
         "locator": {
           "kind": "symbol",
@@ -93,12 +127,30 @@
     },
     {
       "anchor": {
-        "blob": "2da604ccdc7941168ce368bca7cdd92d772e6882",
+        "blob": "bc52f16503ce216a306df85b82d5d2acec9a4323",
+        "content": "sha256:2eeb2a739d6dfab999d32ed39d609994149ca57665b8e56d23a655e802b8883a",
+        "locator": {
+          "kind": "symbol",
+          "name": "OWED_STATEMENTS"
+        }
+      },
+      "id": "RLZ-M112WS",
+      "invariant": "INV-X3PCSC",
+      "origin": {
+        "handoffEntry": "BUG-R77@v1 §5",
+        "leaf": "261112-BUG-L77"
+      },
+      "rationale": "Pins the relay paragraph's new sentences as owed statements of acceptance.md.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "bc52f16503ce216a306df85b82d5d2acec9a4323",
         "content": "sha256:bee39b54aeafc24c82080e05210cc07c3df81c325a51605ff80df96ef16a876c",
         "locator": {
-          "end": 266,
+          "end": 268,
           "kind": "line_range",
-          "start": 249
+          "start": 251
         }
       },
       "id": "RLZ-TM9N6T",
@@ -117,8 +169,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2da604ccdc7941168ce368bca7cdd92d772e6882",
-            "content": "sha256:ef35dbe2ac2da8d5dec86e53955204c7447024e6c1b7f7c90f6c0ce001ef1b3f",
+            "blob": "bc52f16503ce216a306df85b82d5d2acec9a4323",
+            "content": "sha256:2e3a0497c5264b3dcc62e7c3c4b43fbb9bd32ba2c7c2671815ee54f8f034b806",
             "locator": {
               "kind": "symbol",
               "name": "AgreementAcrossTheRoleSetTests"
@@ -133,8 +185,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2da604ccdc7941168ce368bca7cdd92d772e6882",
-            "content": "sha256:827684f930a2e8691f74b66ee2cc36c229ddee5b68bfc361cc8a3a2f824c3024",
+            "blob": "bc52f16503ce216a306df85b82d5d2acec9a4323",
+            "content": "sha256:9f17862b33b6cfb096957a5da56c316ae1417d335b488c6245912c220d4906da",
             "locator": {
               "kind": "symbol",
               "name": "test_a_worker_hands_its_frozen_report_directly_to_the_reviewer"
@@ -144,7 +196,7 @@
         },
         {
           "anchor": {
-            "blob": "2da604ccdc7941168ce368bca7cdd92d772e6882",
+            "blob": "bc52f16503ce216a306df85b82d5d2acec9a4323",
             "content": "sha256:c0f89204befdacad16e6d177057bb647e152a65f75eca0f816302da5ac7d9243",
             "locator": {
               "kind": "symbol",
@@ -160,7 +212,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2da604ccdc7941168ce368bca7cdd92d772e6882",
+            "blob": "bc52f16503ce216a306df85b82d5d2acec9a4323",
             "content": "sha256:9e73f68a57a45be926c152c274d7ec99f0ff4dedb4e3d1d6bf4555c168b80498",
             "locator": {
               "kind": "symbol",

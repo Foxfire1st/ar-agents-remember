@@ -1,0 +1,49 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations"
+    ],
+    "justification": "The rule crosses the dashboard role model and launcher row, the Python launcher role, and the shared instructions; no single local guard admits a taskless Bootstrap seat."
+  },
+  "applicability": "A Bootstrap start from the dashboard role launcher.",
+  "conditions": [
+    "The role, agent, model, effort and mode choices come from the host catalog.",
+    "The start carries no task document and no parent.",
+    "The existing first-run dispatch and parentless selection table carry the start; no separate start path exists."
+  ],
+  "exclusions": [
+    "A role start from a tool server outside AR, which is refused.",
+    "The cold host installation that the launcher's first view performs before the start."
+  ],
+  "id": "INV-Y9RR2B",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "Requirement FEA-R01-v1 items 1 and 2; test_paseo_role_tools_start.py parentless table"
+      ],
+      "path": "261130-FEA-L1-curator-handoff"
+    },
+    "handoffEntry": "E-BOOTSTRAP",
+    "leaf": "261130-FEA-L1",
+    "task": "261130-FEA"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The dashboard role launcher offers Bootstrap as a free agent with the same harness, model, effort and mode choices as the other roles, binds no task document and no parent, and starts through the same first-run dispatch and parentless selection table as every free seat.",
+  "supersedes": [],
+  "title": "Bootstrap starts from the dashboard role launcher",
+  "writer": {
+    "at": "2026-11-30T22:11:46+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261130-FEA-L1",
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "role": "curator",
+    "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+    "task": "261130-FEA",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

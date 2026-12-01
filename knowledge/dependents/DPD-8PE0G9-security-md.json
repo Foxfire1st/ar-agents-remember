@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "a979bcb27f70afc1850bcca83e4b029b7dae6687",
-    "commit": "970acd0c27cf03760dac70ee1ed426acbea0d1e4",
+    "codeTree": "cf422366508fd6db7e4e1ac77d83841ae03e2a1b",
+    "commit": "e3019ececa3c81066c9c39e396a39a757b68f103",
     "role": "curator",
-    "statement": "Re-read SECURITY.md against BUG-L69 tree a979bcb2 (code 970acd0c, synced with L76 and L78; this leaf's diff is the one reviewed at 834a7f2a, and the document itself is unchanged by L76 and L78): app.py only installs the change-set read pool teardown after the serving lifespan; the write guards and other security boundaries the document states are unchanged.",
-    "task": "261112-BUG-L69",
+    "statement": "Re-read SECURITY.md at the leaf 77 candidate after sync 3 against its one changed stood-on file: serving/app.py now installs a changeset shutdown hook at app creation. The page's statements on the dashboard, host and tool server addresses, loopback binding and the dashboard's missing login name none of this and still hold.",
+    "task": "261112-BUG-L77",
     "uncommitted": true
   },
   "document": "SECURITY.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 24,
+  "revision": 25,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -71,7 +71,7 @@
       "path": "mcp/src/agents_remember/kernel/primitives/paseo_runtime_settings.py"
     },
     {
-      "blob": "0eaef8fb2966ce40738225cccbbb3814c89da5c5",
+      "blob": "e26559f9b9f90de45e6883302abde5e9a41d00bd",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/primitives/fresh_host.py"
     },
@@ -101,7 +101,7 @@
       "path": "mcp/src/agents_remember/serving/daemon.py"
     },
     {
-      "blob": "411af9bcc0ee7e14580f70910fd96aec495deefc",
+      "blob": "01be7c6240c30a85839123e84e39656b517eff10",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_start_answer.py"
     },
@@ -117,14 +117,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-01T00:22:12+01:00",
+    "at": "2026-12-01T01:31:46+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "claude",
-    "leaf": "261112-BUG-L69",
+    "leaf": "261112-BUG-L77",
     "model": "claude-opus-5-5",
     "role": "curator",
-    "seat": "5897bb45-9262-4404-a9e8-5a099f4cf721",
+    "seat": "8f9dc7e2-bc48-460d-95be-b540ce8d7ed2",
     "task": "261112-BUG"
   }
 }

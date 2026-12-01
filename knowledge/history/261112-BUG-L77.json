@@ -1,0 +1,2581 @@
+{
+  "closed": true,
+  "leaf": "261112-BUG-L77",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-01T01:52:24+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "claude",
+      "leaf": "261112-BUG-L77",
+      "model": "claude-opus-5-5",
+      "role": "curator",
+      "seat": "8f9dc7e2-bc48-460d-95be-b540ce8d7ed2",
+      "task": "261112-BUG"
+    },
+    "reviewer": {
+      "at": "2026-12-01T01:52:24+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "claude",
+      "leaf": "261112-BUG-L77",
+      "model": "claude-opus-5-5",
+      "role": "reviewer",
+      "seat": "1e6ef631-b7b7-4115-a365-eadc32b1b96d",
+      "task": "261112-BUG"
+    },
+    "round": 2,
+    "tree": "930a03018ee19403f83e60d592ae43c0bc77411c",
+    "verdictRef": "notes/reports/reviewer/1e6ef631-b7b7-4115-a365-eadc32b1b96d/261112-BUG-L77-memory-review-verdict.md"
+  },
+  "rows": [
+    {
+      "because": [
+        {
+          "id": "BUG-R77",
+          "packet": "requirements/BUG-R77-v1-a-manager-hears-of-a-seats-turn-end-only-when-it-concerns-it.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-1ENN9F",
+      "items": [
+        "sha256:a5cb001696bea46128c163341571201e2ab27b12f7927ebc0fa6f93ab598a369",
+        "sha256:b4df292681fd602b405392751f47d7c151c2c835bd9ea2e470ff5d4fd3595618"
+      ],
+      "reason": "The Architect's ruling on the amended BUG-R77 has this leaf correct the document; freeze 4 corrected the turn-end section (resolving DFR-5RM3DE, which this leaf opened; an earlier rerun's duplicate was lifted before), and amendment 2's freeze 5 corrected the knowledge_read bound at lines 31-32, so the confirmation resolved DFR-V8PYTR, this leaf's gate-required re-deferral of KNO's DFR-3XCXXZ (KNO has ended). After sync 3 the master carried FEA-L1's line-sync re-deferral of the same passage, DFR-ERFG3Z; the confirmation on the synced text resolves it.",
+      "revision": 40,
+      "subject": "DPD-X6G7K3"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-1MTPQD",
+      "items": [
+        "sha256:87d97284f7f7c452458fdb4d5bceb0dc428259767a5c4f702427c4dd82a6d63d"
+      ],
+      "reason": "Card says which ends that are not silent still give the parent a line, that a never-sent-back role's silent end gives it at once, and that a no-line row carries parentLine none; stale references re-authored.",
+      "sources": [
+        {
+          "blob": "8bb66d64687e9b95372e22b9ce82035120634e1f",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-1RNH1G",
+      "items": [
+        "sha256:b496d1862fa774d7e137f8f4c81c1386cff7416c02dd49f44372e3483e871eff"
+      ],
+      "reason": "Card says a sibling hand-off beside a declaration gives the parent nothing.",
+      "sources": [
+        {
+          "blob": "13d4caab271acd23510837d830f2fcf9d1276da3",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/subagent_wait.test.ts"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/subagent_wait.test.ts"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-2AQWXP",
+      "items": [
+        "sha256:d24ebb98720f2496132af943bf3156cde1c42c2ef8eccfb8fe3cd2484948f475"
+      ],
+      "reason": "The new `incomplete` port field carries the outcome into noteDeclaredEnd; the rule that a turn that did not complete gives the line is INV-QN22D9's, realized in noteDeclaredEnd.",
+      "subject": "hunk:sha256:d24ebb98720f2496132af943bf3156cde1c42c2ef8eccfb8fe3cd2484948f475"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "f2fdbfc906be8893883e40eb31ba12ec151a44a1",
+            "content": "sha256:4f9dada415571fc426c4cb0cec38b3a0b0e316cfa18bcaa5d47351888a7e84bc",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "before": {
+            "blob": "91eda7de306be400c0cf564e2c08bd77b92c7299",
+            "content": "sha256:91e6d358990a81a8d5a80767398b5b5883de552fd2dbe0a0554f6c98eab3f318",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "id": "RLZ-7YMNE5"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-2DBP0X",
+      "items": [
+        "sha256:8027bf736dfe1831db27eb950eafe448192799a0579148330d9f47e8dd783231"
+      ],
+      "reason": "mcp-tools.md changed only its turn-end passage; the recheck, suppression and early-release description is unchanged.",
+      "revision": 2,
+      "subject": "INV-6ZZXV3"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7FMDAS",
+          "revision": 2
+        },
+        {
+          "id": "INV-82ZTHK",
+          "revision": 3
+        },
+        {
+          "id": "INV-8AMSGV",
+          "revision": 7
+        },
+        {
+          "id": "INV-9S49CW",
+          "revision": 3
+        },
+        {
+          "id": "INV-HGSFJ8",
+          "revision": 5
+        }
+      ],
+      "id": "ROW-3897MA",
+      "items": [
+        "sha256:000a4e18a5de4c639f3274a3d1076eee420a3114a92e7ff4c3f739ac2ccf17c1"
+      ],
+      "reason": "Reached through INV-HGSFJ8's authority.md anchor; the developer question chain is unchanged.",
+      "revision": 3,
+      "subject": "FAM-7AEA19"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R77",
+          "packet": "requirements/BUG-R77-v1-a-manager-hears-of-a-seats-turn-end-only-when-it-concerns-it.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-3JAG8D",
+      "items": [
+        "sha256:145367b2256902883f917ff2481d96d291c791d297de7e179bc9e7d2149b803e",
+        "sha256:3376fbf5027fcfed2372ddd76b78c81b767d2d1a5f1e4f6c4340f5278393c653"
+      ],
+      "reason": "The Architect's ruling on the amended BUG-R77 has this leaf correct the document; freeze 4 did, and the confirmation at its tree resolves DFR-VT4870, which this leaf opened. An earlier rerun's duplicate was lifted before. Renewed at freeze 5, which leaves the page unchanged.",
+      "revision": 24,
+      "subject": "DPD-B540GW"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-1PBH5A",
+          "revision": 1
+        },
+        {
+          "id": "INV-3ZXAD9",
+          "revision": 1
+        },
+        {
+          "id": "INV-4R5HAZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-HD8CC1",
+          "revision": 1
+        },
+        {
+          "id": "INV-HE32N8",
+          "revision": 1
+        },
+        {
+          "id": "INV-HPD40B",
+          "revision": 1
+        },
+        {
+          "id": "INV-J4MDWS",
+          "revision": 1
+        },
+        {
+          "id": "INV-SAK9RR",
+          "revision": 1
+        },
+        {
+          "id": "INV-VETCYM",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-4G20QN",
+      "items": [
+        "sha256:0559dc92a09175fcefe5c9bfdeb75d5ce166219564c04136ada6ce0899da132e"
+      ],
+      "reason": "Reached through INV-3ZXAD9's docs anchors; only the turn-end passages of roles.md and mcp-tools.md changed, so the family's guarantee and routes stand.",
+      "revision": 1,
+      "subject": "FAM-7ZPFMC"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "378a40ca9b80a25816e8053e59293004c0cd1e91",
+            "content": "sha256:66b8b3f506bf809a3a9e14a4fe4d6db53abb59420f5c184491b409b2a523ee07",
+            "locator": {
+              "kind": "symbol",
+              "name": "a wait on the Manager after its request is not checked, shows as waiting and wakes on its message"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/agent_wait.test.ts"
+          },
+          "before": {
+            "blob": "79b37dda68c21a74a30bc5be197a80d39d9b0e0c",
+            "content": "sha256:6f5e120a3aafa5a89f36eb482445fe7845cd1437db200f72476120e5ed4587e8",
+            "locator": {
+              "kind": "symbol",
+              "name": "a wait on the Manager after its request is not checked, shows as waiting and wakes on its message"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/agent_wait.test.ts"
+          },
+          "id": "PRF-N2R0EG"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-5N6VGX",
+      "items": [
+        "sha256:763be4736a67a1be88bb4221bd315a062dda314e3cc47d11e588abacdc561c0c"
+      ],
+      "reason": "The case also asserts the hand-off's no-line row; the agent wait still arms no check and wakes on the awaited message.",
+      "revision": 1,
+      "subject": "INV-TJBYKK"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R77",
+          "packet": "requirements/BUG-R77-v1-a-manager-hears-of-a-seats-turn-end-only-when-it-concerns-it.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-5ZNSYR",
+      "items": [
+        "sha256:02f9a2f4f721f094c092af88703fa73df7b222b919745aefe72ef1bf2a0f7d67",
+        "sha256:9e43e5c29283602b833852a2107bde836166fe54c3a618d999423846fb5add1f"
+      ],
+      "reason": "BUG-R77 amendment 2 has this leaf correct the knowledge_read bound in docs/features.md; freeze 5 did at lines 425-426, so the confirmation at its tree resolved DFR-68B74D, KNO's orphaned deferral on that passage (KNO has ended). After sync 3 the master carried FEA-L1's line-sync re-deferral of the same passage, DFR-8P3E7A; the confirmation on the synced text resolves it.",
+      "revision": 47,
+      "subject": "DPD-EG5TYT"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "852b1f690d16672831b26bdd44faa7033302b973",
+            "content": "sha256:65c59261b204f82b39459676d6002fcb47fa8444a21e31676b497f83348e69cf",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/authority.md"
+          },
+          "before": {
+            "blob": "f70363567f07a71c94b751d9c61b9064ae21ddf3",
+            "content": "sha256:44719ab8474ff5f1b76932fc24379bfb687c7d28ea80ea262880d88c7f79bff9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/authority.md"
+          },
+          "id": "RLZ-BNWWSD"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-64SEWE",
+      "items": [
+        "sha256:941dd1375e7d08315f9a87e16c866662a6a8e2ca50d437c50badccb163a98f02"
+      ],
+      "reason": "authority.md changed one sentence about the parent's line; it names no removed part.",
+      "revision": 3,
+      "subject": "INV-CQCPAD"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R77",
+          "packet": "requirements/BUG-R77-v1-a-manager-hears-of-a-seats-turn-end-only-when-it-concerns-it.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-686Z2W",
+      "items": [
+        "sha256:05de5df1501ce97b712c0ef3c6771ec98dd1d17c98f344c37ce5229deaa59c56"
+      ],
+      "reason": "Stale dependent of no open leaf met after sync 3 (D617): main's line changed serving/app.py (a changeset shutdown hook). Re-read, SECURITY.md still holds, so the confirmation is renewed at this leaf's candidate.",
+      "revision": 25,
+      "subject": "DPD-8PE0G9"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-6SSBMK",
+      "items": [
+        "sha256:a3f8839e25cd5d98bd39c8590f736393e9a22d0efac365b76a4092035ab5cced"
+      ],
+      "reason": "The row type's comment names the parentLine field; the field and its rule are INV-QJTQ98's.",
+      "subject": "hunk:sha256:a3f8839e25cd5d98bd39c8590f736393e9a22d0efac365b76a4092035ab5cced"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-2KVT5S",
+          "revision": 1
+        },
+        {
+          "id": "INV-2PVK9H",
+          "revision": 1
+        },
+        {
+          "id": "INV-41J2Q6",
+          "revision": 1
+        },
+        {
+          "id": "INV-6ZZXV3",
+          "revision": 2
+        },
+        {
+          "id": "INV-795NRN",
+          "revision": 2
+        },
+        {
+          "id": "INV-ESZKHN",
+          "revision": 1
+        },
+        {
+          "id": "INV-JDZG62",
+          "revision": 1
+        },
+        {
+          "id": "INV-KM9V3K",
+          "revision": 1
+        },
+        {
+          "id": "INV-SDEXYK",
+          "revision": 1
+        },
+        {
+          "id": "INV-VEGPXX",
+          "revision": 1
+        },
+        {
+          "id": "INV-XN49FH",
+          "revision": 1
+        },
+        {
+          "id": "INV-YEQENJ",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-7XAFGH",
+      "items": [
+        "sha256:ed0d776840c4b8f2629d92eb69ca318cc1f3354b465b09e8f8562ce94040d0e3"
+      ],
+      "reason": "Reached through INV-2KVT5S's proof; early clears still release held resumes and parent lines.",
+      "revision": 2,
+      "subject": "FAM-FD58VB"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-86242Y",
+      "items": [
+        "sha256:cc3033701e552b921acba694a14ad271e8bed83a0ca9ec6a34352513608e57bd"
+      ],
+      "reason": "The card describes OWED_STATEMENTS generally; two owed sentences changed and the description still holds.",
+      "sources": [
+        {
+          "blob": "bc52f16503ce216a306df85b82d5d2acec9a4323",
+          "path": "mcp/tests/test_lifecycle_turn_truth_handovers.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_lifecycle_turn_truth_handovers.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "5c595a8b6dedb92f1140d6b0b9866c8ac88fb66e",
+            "content": "sha256:b437ae73b5f0bc82cd97d623868818aa6a9c8f4ada098fa361f78a6fa95c3ca0",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "before": {
+            "blob": "07387e6dbde75677732f2bfa8ac47d0a912a1d87",
+            "content": "sha256:32ffda2efa12b7a480c2613163d9baaefeb57209d58b5a8a3bdcc2294b592c46",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "id": "RLZ-RHRQZQ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-9D777B",
+      "items": [
+        "sha256:8557ca1403ab8f20a20c28341d98b5764527eb03964a63b553d76f446bec588d"
+      ],
+      "reason": "Renewal regenerated the two changed sources' measurements and identities; no token ceiling changed.",
+      "revision": 3,
+      "subject": "INV-4HZG3V"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b18c80983e1b5c88fe83ad812d72fd963bb41e54",
+            "content": "sha256:a4f54b76c2e740a78aec692de685419fdee147f81d3c1fc03bd6fe63df9173a2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/digest-map.json"
+          },
+          "before": {
+            "blob": "6aa395a509ca9625c7a44148d4e58e4758bec174",
+            "content": "sha256:cce537fd27d5cdff264aef15fba4c8e000bcf40ca870c9373bc581dd2e176bd9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/digest-map.json"
+          },
+          "id": "RLZ-0E8J78"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-9RCPS5",
+      "items": [
+        "sha256:81f72a8a2a852575d922e62ab4d9a97c5487999d6e3cfcd56750873d77af10bf"
+      ],
+      "reason": "The changed passages AU10.1 and AC0.2 were re-bound by explicit named binding, as the rule requires for changed text.",
+      "revision": 1,
+      "subject": "INV-HN54VG"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-9RZMWD",
+      "items": [
+        "sha256:fde1c1d2a4c54d77c255e62186a8659d16aa1c48ca47dcbf5bc75bd4f497e344"
+      ],
+      "reason": "The module comment restates the declaring end's parent-line rule recorded in INV-QN22D9 and INV-CAAWDR; it carries no rule of its own.",
+      "subject": "hunk:sha256:fde1c1d2a4c54d77c255e62186a8659d16aa1c48ca47dcbf5bc75bd4f497e344"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "852b1f690d16672831b26bdd44faa7033302b973",
+            "content": "sha256:65c59261b204f82b39459676d6002fcb47fa8444a21e31676b497f83348e69cf",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/authority.md"
+          },
+          "before": {
+            "blob": "f70363567f07a71c94b751d9c61b9064ae21ddf3",
+            "content": "sha256:44719ab8474ff5f1b76932fc24379bfb687c7d28ea80ea262880d88c7f79bff9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/authority.md"
+          },
+          "id": "RLZ-C9263Y"
+        },
+        {
+          "after": {
+            "blob": "852b1f690d16672831b26bdd44faa7033302b973",
+            "content": "sha256:65c59261b204f82b39459676d6002fcb47fa8444a21e31676b497f83348e69cf",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/authority.md"
+          },
+          "before": {
+            "blob": "f70363567f07a71c94b751d9c61b9064ae21ddf3",
+            "content": "sha256:44719ab8474ff5f1b76932fc24379bfb687c7d28ea80ea262880d88c7f79bff9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/authority.md"
+          },
+          "id": "RLZ-FJNP52"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-A1GZAG",
+      "items": [
+        "sha256:33ce48d4da960298c03c42f3cbcce8a04679abd581e3fee0f62173862b6ff3f8"
+      ],
+      "reason": "authority.md changed one sentence about the parent's line; AU10.3's wait-line rules are unchanged.",
+      "revision": 3,
+      "subject": "INV-K48GZ2"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-BEFYRC",
+      "items": [
+        "sha256:21fbc206f24f7d3847edb6b618951558374cbbd1c0a3e46e03982d07ec4037d3"
+      ],
+      "reason": "The card does not restate the hand-over paragraph's parent-line sentence.",
+      "sources": [
+        {
+          "blob": "852b1f690d16672831b26bdd44faa7033302b973",
+          "path": "skills/l-01-agent-lifecycles/core/authority.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/core/authority.md"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-BTR3NP",
+      "items": [
+        "sha256:356fe7d7f5a75b7ae540546d74e91079e5dbbe307adf351ba9a11c1ac7ebb531"
+      ],
+      "reason": "Evidence line [1836] on the plugin's turn tracker re-authored against noteTurnEnded at the candidate; its statements still hold.",
+      "sources": [
+        {
+          "blob": "bc52f16503ce216a306df85b82d5d2acec9a4323",
+          "path": "mcp/tests/test_lifecycle_turn_truth_handovers.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-CCYZC4",
+      "items": [
+        "sha256:395f78c5fe35ce2e7fab39765061bb4f0eee073aada1e90537668f9e13d44409"
+      ],
+      "reason": "New card for the new policy module.",
+      "sources": [
+        {
+          "blob": "79efce3ed0091a2aa85406c3036cc1f0f2c9eeb9",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/parent_line_policy.ts"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/parent_line_policy.ts"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "f3b457162d4ecacafbcf859a70fef94391adfbee",
+            "content": "sha256:45c411d428ebcc96ddbd8c96a9fbe10c3858386db2d8198ffcdecce08ddba44a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/features.md"
+          },
+          "before": {
+            "blob": "b3949efa1e38353d2a1e78b8a0a1dca8d4021f5a",
+            "content": "sha256:da80773fee79331a8946410b3c13d64bf766ac9bb5b1bdfe3261cfb413789122",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/features.md"
+          },
+          "id": "RLZ-Q94ZSY"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-CP6C9S",
+      "items": [
+        "sha256:a25cc3acd252ab9f78a54842d0eb306616de27ca609756d8cdd19ce1f9c432df"
+      ],
+      "reason": "features.md changed only its answer-bound sentence (BUG-R77 amendment 2) and, through sync 3, its setup section; the summary of language-agnostic anchors, AR_LANGUAGE_CACHE (line 141) and local grammars is unchanged. The whole-file anchor is re-recorded at the candidate.",
+      "revision": 1,
+      "subject": "INV-0H5MHX"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "460ecf956a4a6e982d124a3c85e239831e316663",
+            "content": "sha256:1e5f7590bb51a75be80986b2bf19558cc79ec736f883e793df3664fc33654f0a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/roles.md"
+          },
+          "before": {
+            "blob": "5c446e0e56c975def7f7c46e665a1a7c8b07ba41",
+            "content": "sha256:dfa06e828cd70f0859435c3ebf767e2a54fd3e9362d1e050cc50192b2e9942e8",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/roles.md"
+          },
+          "id": "RLZ-25YEF1"
+        },
+        {
+          "after": {
+            "blob": "f2fdbfc906be8893883e40eb31ba12ec151a44a1",
+            "content": "sha256:4f9dada415571fc426c4cb0cec38b3a0b0e316cfa18bcaa5d47351888a7e84bc",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "before": {
+            "blob": "91eda7de306be400c0cf564e2c08bd77b92c7299",
+            "content": "sha256:91e6d358990a81a8d5a80767398b5b5883de552fd2dbe0a0554f6c98eab3f318",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "id": "RLZ-C1M5FZ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-D6GXBK",
+      "items": [
+        "sha256:9ada3a220e5a036bf00ecf9007b6780679311c10783f5a00f281bfd608dcffdf",
+        "sha256:b8ab97788b535895f64d7b80bf2f7e0fc2ab07cccdabb53a60dabd19d5007cad"
+      ],
+      "reason": "roles.md and mcp-tools.md changed only their turn-end passages; the role and operation census they declare is unchanged.",
+      "revision": 1,
+      "subject": "INV-3ZXAD9"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R77",
+          "packet": "requirements/BUG-R77-v1-a-manager-hears-of-a-seats-turn-end-only-when-it-concerns-it.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "dc0c4ced9d19c7705a439bd48e7a61c2914c607c",
+            "content": "sha256:0f07e82492473a9927ac1c821e4bcb490e4fcf2865c09a1937d9c89d767dec4f",
+            "locator": {
+              "kind": "symbol",
+              "name": "L77-R2: a parent hears of a turn end only when the child went silent, cannot report, or cannot be judged"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.test.ts"
+          },
+          "before": "absent",
+          "id": "PRF-YR1RD6"
+        },
+        {
+          "after": {
+            "blob": "8bb66d64687e9b95372e22b9ce82035120634e1f",
+            "content": "sha256:bba3b39f5251b15bb670d979b61c4688206e0f8d40d99bf1687117acce6a18c6",
+            "locator": {
+              "kind": "symbol",
+              "name": "noteTurnEnded"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "before": {
+            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+            "content": "sha256:ce5016141fb93abf90289258fa14d8f4bf76ff519130b05d2123f11cf470bf18",
+            "locator": {
+              "kind": "symbol",
+              "name": "noteTurnEnded"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "id": "RLZ-47VRN3"
+        },
+        {
+          "after": {
+            "blob": "cd239259cdcae9c5a320804ec736b7475429c0e9",
+            "content": "sha256:71e63dae85cf3e7c4dec775555d8572fb1389bae47840155790319a23ac79597",
+            "locator": {
+              "kind": "symbol",
+              "name": "noteDeclaredEnd"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/declared_end.ts"
+          },
+          "before": {
+            "blob": "4991b7ad2171c545cd836dec0f200c9fe3abf620",
+            "content": "sha256:98701bdc6acf0519dbca242b3a0b952db76e7cff71cfb17ac5e6f47f47d5a00a",
+            "locator": {
+              "kind": "symbol",
+              "name": "noteDeclaredEnd"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/declared_end.ts"
+          },
+          "id": "RLZ-H21YAD"
+        },
+        {
+          "after": {
+            "blob": "cd239259cdcae9c5a320804ec736b7475429c0e9",
+            "content": "sha256:71e63dae85cf3e7c4dec775555d8572fb1389bae47840155790319a23ac79597",
+            "locator": {
+              "kind": "symbol",
+              "name": "noteDeclaredEnd"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/declared_end.ts"
+          },
+          "before": {
+            "blob": "4991b7ad2171c545cd836dec0f200c9fe3abf620",
+            "content": "sha256:98701bdc6acf0519dbca242b3a0b952db76e7cff71cfb17ac5e6f47f47d5a00a",
+            "locator": {
+              "kind": "symbol",
+              "name": "noteDeclaredEnd"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/declared_end.ts"
+          },
+          "id": "RLZ-KFRWKP"
+        },
+        {
+          "after": {
+            "blob": "8bb66d64687e9b95372e22b9ce82035120634e1f",
+            "content": "sha256:bba3b39f5251b15bb670d979b61c4688206e0f8d40d99bf1687117acce6a18c6",
+            "locator": {
+              "kind": "symbol",
+              "name": "noteTurnEnded"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "before": {
+            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+            "content": "sha256:ce5016141fb93abf90289258fa14d8f4bf76ff519130b05d2123f11cf470bf18",
+            "locator": {
+              "kind": "symbol",
+              "name": "noteTurnEnded"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "id": "RLZ-MEES5Y"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "replace",
+      "id": "ROW-D9QKSN",
+      "items": [
+        "sha256:b53701756a550fad97f1a9dd278273846fafd3a0951d1a099226ea374da570c9"
+      ],
+      "reason": "'A same-turn handoff keeps the ordinary parent rules' meant the hand-off's line; a hand-off beside a declaration now gives the parent no line and writes its no-line row, and a declaring turn that did not complete gives the line. Statement revised; the two noteDeclaredEnd rationales name the plain line; the noteTurnEnded entries are re-anchored. After memory review L77-RVM1-F2, the hand-off sentence is qualified to a completed turn whose declaration carries no capped or unrequested mark. Evidence (L77 C-2): mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.test.ts::\"L77-R2: a parent hears of a turn end only when the child went silent, cannot report, or cannot be judged\"",
+      "revision": 4,
+      "subject": "INV-CAAWDR"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-EFR3TN",
+      "items": [
+        "sha256:db39469c949d1b4c7eb13bd4304848a9d71cc5fd75198ed91c633f5d69b63793"
+      ],
+      "reason": "A doc comment on the sendParentLine port now says 'the plain line'; it carries no rule of its own.",
+      "subject": "hunk:sha256:db39469c949d1b4c7eb13bd4304848a9d71cc5fd75198ed91c633f5d69b63793"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R77",
+          "packet": "requirements/BUG-R77-v1-a-manager-hears-of-a-seats-turn-end-only-when-it-concerns-it.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-EXGB40",
+      "items": [
+        "sha256:e3175b082c0764aff44163db66be3a913b1430521d6eab969354a2599ea132e1"
+      ],
+      "reason": "This leaf's edit of docs/reference/mcp-tools.md (answer bound and turn-end section) made the README's dependent stale; re-read, its claim about the tool reference still holds, so the confirmation is renewed at this leaf's candidate.",
+      "revision": 38,
+      "subject": "DPD-Q4APMS"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "8bb66d64687e9b95372e22b9ce82035120634e1f",
+            "content": "sha256:bba3b39f5251b15bb670d979b61c4688206e0f8d40d99bf1687117acce6a18c6",
+            "locator": {
+              "kind": "symbol",
+              "name": "noteTurnEnded"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "before": {
+            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+            "content": "sha256:ce5016141fb93abf90289258fa14d8f4bf76ff519130b05d2123f11cf470bf18",
+            "locator": {
+              "kind": "symbol",
+              "name": "noteTurnEnded"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "id": "RLZ-8EC6XF"
+        },
+        {
+          "after": {
+            "blob": "13d4caab271acd23510837d830f2fcf9d1276da3",
+            "content": "sha256:9827292ca102eab890df698f006d3f6194ba242f16473e90c9a73b17a226636c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/subagent_wait.test.ts"
+          },
+          "before": {
+            "blob": "101639061673ec6f576386b27b2010923ab87bfa",
+            "content": "sha256:fcb762e148d229ef91e9edad2c6f2cddddb7b8a4bd48c59dd11ac6e43f741171",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/subagent_wait.test.ts"
+          },
+          "id": "RLZ-CTP2DY"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-FBZAT8",
+      "items": [
+        "sha256:2c95aaef6b6e5d35a63b963092d1fba05988468412de7a888283088d1e37a9bc"
+      ],
+      "reason": "noteTurnEnded and the helper-wait cases changed around the parent line only; a hand-off, an external opening and an end leaving no checked wait still reset the run.",
+      "revision": 2,
+      "subject": "INV-60H3WR"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-40JW44",
+          "revision": 2
+        },
+        {
+          "id": "INV-7KDG7C",
+          "revision": 2
+        },
+        {
+          "id": "INV-MQ3K06",
+          "revision": 1
+        },
+        {
+          "id": "INV-WR3J18",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZA67WW",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-FHYS32",
+      "items": [
+        "sha256:cd4cd3b03dc921cbac1451a7d818b24348361abb467afbf23a4963799db73ffb"
+      ],
+      "reason": "Reached through INV-40JW44's digest-map anchor; the filtered digest delivery is unchanged.",
+      "revision": 4,
+      "subject": "FAM-N36SWD"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "5c595a8b6dedb92f1140d6b0b9866c8ac88fb66e",
+            "content": "sha256:b437ae73b5f0bc82cd97d623868818aa6a9c8f4ada098fa361f78a6fa95c3ca0",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "before": {
+            "blob": "07387e6dbde75677732f2bfa8ac47d0a912a1d87",
+            "content": "sha256:32ffda2efa12b7a480c2613163d9baaefeb57209d58b5a8a3bdcc2294b592c46",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "id": "RLZ-9J6CEC"
+        },
+        {
+          "after": {
+            "blob": "b18c80983e1b5c88fe83ad812d72fd963bb41e54",
+            "content": "sha256:a4f54b76c2e740a78aec692de685419fdee147f81d3c1fc03bd6fe63df9173a2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/core/digest-map.json"
+          },
+          "before": {
+            "blob": "6aa395a509ca9625c7a44148d4e58e4758bec174",
+            "content": "sha256:cce537fd27d5cdff264aef15fba4c8e000bcf40ca870c9373bc581dd2e176bd9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/core/digest-map.json"
+          },
+          "id": "RLZ-WZZ5BF"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-FQGZV1",
+      "items": [
+        "sha256:4c463d4be9a6416ae53d83f0af97e6f16175f579ca056722871ded5a6fd8a931"
+      ],
+      "reason": "The renewal entry point wrote the new measurements and digest bindings for the two changed sources; its contract is unchanged.",
+      "revision": 1,
+      "subject": "INV-EHJV8E"
+    },
+    {
+      "disposition": "changed",
+      "effect": "strengthen",
+      "examined": [
+        {
+          "id": "INV-7E3JNX",
+          "revision": 1
+        },
+        {
+          "id": "INV-QN22D9",
+          "revision": 1
+        },
+        {
+          "id": "INV-RKGNF8",
+          "revision": 1
+        },
+        {
+          "id": "INV-V7M37D",
+          "revision": 5
+        },
+        {
+          "id": "INV-W24J6Q",
+          "revision": 2
+        },
+        {
+          "id": "INV-W58B84",
+          "revision": 4
+        },
+        {
+          "id": "INV-ZNJ14G",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-FY2JB5",
+      "items": [
+        "sha256:5e0d476f3760613bf2cebb681a96005a41b82f3ca2c0d4bff7ec5adf4f0ede87",
+        "sha256:d9b27a6d901ea94be729fbd44ad7b932ab7e42269c579315f1d0441e3b6c6c66"
+      ],
+      "reason": "The guarantee says the Manager receives only its named occasions; the host's turn-end relay now holds to it, so the parent-line rule joins as a member and the guarantee names it. Route mcp/src/agents_remember/package_data/paseo_plugin/server added for the new member's realizations; the other members are unchanged.",
+      "revision": 5,
+      "subject": "FAM-83BTBD"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-G8KDNT",
+      "items": [
+        "sha256:5b8499e42632014a2f451fdd3688e40f01fcc4eb6adbcac489dfaf760a12b037"
+      ],
+      "reason": "Card names the parentLine field and withoutParentLine; stale reference re-authored.",
+      "sources": [
+        {
+          "blob": "7e9e14bb51d024d9427f6b3ee1572f7ce712c4e4",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_log.ts"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/turn_log.ts"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-HFJDYS",
+      "items": [
+        "sha256:ffc35aa9bedacf6bf8de950910092cf71f6e90e68f7bcff670a92c6467619a7b"
+      ],
+      "reason": "Two unit hashes renewed and its whole-file reference re-recorded; the card's description of the map holds.",
+      "sources": [
+        {
+          "blob": "b18c80983e1b5c88fe83ad812d72fd963bb41e54",
+          "path": "skills/l-01-agent-lifecycles/core/digest-map.json"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/core/digest-map.json"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-HRFJC4",
+      "items": [
+        "sha256:f2a8587425df1184fe45348fc47968829ae5bc86f57550b286407111585d82f3"
+      ],
+      "reason": "NO_PARENT_LINE is the value withoutParentLine writes; the rule is INV-QJTQ98's, realized by withoutParentLine and TurnEndLogRow.",
+      "subject": "hunk:sha256:f2a8587425df1184fe45348fc47968829ae5bc86f57550b286407111585d82f3"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R77",
+          "packet": "requirements/BUG-R77-v1-a-manager-hears-of-a-seats-turn-end-only-when-it-concerns-it.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-HYY815",
+      "items": [
+        "sha256:006254599f38da83fc09039963a531998a1429bbc7b6d621f6ae3d3e7d521b26"
+      ],
+      "reason": "Confirmation renewed at this leaf's candidate: the document's statements about the turn-end files L77 changed still hold.",
+      "revision": 21,
+      "subject": "DPD-GHEXS9"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-J14BPA",
+      "items": [
+        "sha256:02a20dc4b5eabb457cd1dc3652756546bf6388b6064d182fa1b09049329de023"
+      ],
+      "reason": "The import of withoutParentLine; the no-line row rule is INV-QJTQ98's, realized where the row is built and written.",
+      "subject": "hunk:sha256:02a20dc4b5eabb457cd1dc3652756546bf6388b6064d182fa1b09049329de023"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "852b1f690d16672831b26bdd44faa7033302b973",
+            "content": "sha256:65c59261b204f82b39459676d6002fcb47fa8444a21e31676b497f83348e69cf",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/authority.md"
+          },
+          "before": {
+            "blob": "f70363567f07a71c94b751d9c61b9064ae21ddf3",
+            "content": "sha256:44719ab8474ff5f1b76932fc24379bfb687c7d28ea80ea262880d88c7f79bff9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/authority.md"
+          },
+          "id": "RLZ-DQAR5E"
+        },
+        {
+          "after": {
+            "blob": "b18c80983e1b5c88fe83ad812d72fd963bb41e54",
+            "content": "sha256:a4f54b76c2e740a78aec692de685419fdee147f81d3c1fc03bd6fe63df9173a2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/digest-map.json"
+          },
+          "before": {
+            "blob": "6aa395a509ca9625c7a44148d4e58e4758bec174",
+            "content": "sha256:cce537fd27d5cdff264aef15fba4c8e000bcf40ca870c9373bc581dd2e176bd9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/digest-map.json"
+          },
+          "id": "RLZ-V9RRXD"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-J1FRSY",
+      "items": [
+        "sha256:65d694207522e25a58e3e427302d2ea552719ca782a832d593b830dc9ddbe474"
+      ],
+      "reason": "authority.md and the digest map changed for one sentence and its unit binding; the Tier-0 kernel and its accounting are unchanged.",
+      "revision": 1,
+      "subject": "INV-X0VQ3D"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "852b1f690d16672831b26bdd44faa7033302b973",
+            "content": "sha256:65c59261b204f82b39459676d6002fcb47fa8444a21e31676b497f83348e69cf",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/authority.md"
+          },
+          "before": {
+            "blob": "f70363567f07a71c94b751d9c61b9064ae21ddf3",
+            "content": "sha256:44719ab8474ff5f1b76932fc24379bfb687c7d28ea80ea262880d88c7f79bff9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/authority.md"
+          },
+          "id": "RLZ-EK96T9"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-J28ZYP",
+      "items": [
+        "sha256:170165ad9e175605553d332071227aa32953a4ff8d752539bba85e64b5203222"
+      ],
+      "reason": "authority.md changed one sentence of the hand-over paragraph about the parent's line; the helper and harness rules are untouched.",
+      "revision": 2,
+      "subject": "INV-7VZRZW"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "852b1f690d16672831b26bdd44faa7033302b973",
+            "content": "sha256:65c59261b204f82b39459676d6002fcb47fa8444a21e31676b497f83348e69cf",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/authority.md"
+          },
+          "before": {
+            "blob": "f70363567f07a71c94b751d9c61b9064ae21ddf3",
+            "content": "sha256:44719ab8474ff5f1b76932fc24379bfb687c7d28ea80ea262880d88c7f79bff9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/authority.md"
+          },
+          "id": "RLZ-VCT9ZR"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-J7WCJ7",
+      "items": [
+        "sha256:90439126a660469d85b5cf759b2d72e91ae61c287ed11bd9ca1e43e589908b41"
+      ],
+      "reason": "authority.md changed one sentence about the parent's line; developer requests still go through the parent and no retired wording returned.",
+      "revision": 5,
+      "subject": "INV-HGSFJ8"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R77",
+          "packet": "requirements/BUG-R77-v1-a-manager-hears-of-a-seats-turn-end-only-when-it-concerns-it.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-K12TMV",
+      "items": [
+        "sha256:b6065a78e77930733e857782b9ca468cee184f5aa88cd45ae9989f62bb980494"
+      ],
+      "reason": "Stale dependent of no open leaf, healed under D617 at the Manager's assignment (issues row 791): confirmation renewed at this leaf's candidate after re-reading the document against its changed stood-on files; it still holds.",
+      "revision": 14,
+      "subject": "DPD-FR0VZP"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R77",
+          "packet": "requirements/BUG-R77-v1-a-manager-hears-of-a-seats-turn-end-only-when-it-concerns-it.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-KVZXWW",
+      "items": [
+        "sha256:62694785b0b3f117ab792754b936b327121365765a77a725f7588435aa17d661"
+      ],
+      "reason": "Stale dependent of no open leaf, healed under D617 at the Manager's assignment (issues row 791): confirmation renewed at this leaf's candidate after re-reading the document against its changed stood-on files; it still holds.",
+      "revision": 13,
+      "subject": "DPD-GNFCSM"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "dc0c4ced9d19c7705a439bd48e7a61c2914c607c",
+            "content": "sha256:677ead67d7f9d1a9755bb883e14e41f18361b3fe3719e50bd970c3342ad7fb30",
+            "locator": {
+              "kind": "symbol",
+              "name": "a declaration cannot arm its check after seat work stops during parent delivery"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.test.ts"
+          },
+          "before": {
+            "blob": "e5651347952ead66d73a731c0d1438f15907a1f9",
+            "content": "sha256:6688fbf3f169400d75b08975ef2042edb9d22ae5c6bc134510691f8f35809db4",
+            "locator": {
+              "kind": "symbol",
+              "name": "a declaration cannot arm its check after seat work stops during parent delivery"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.test.ts"
+          },
+          "id": "PRF-4JE7J9"
+        },
+        {
+          "after": {
+            "blob": "dc0c4ced9d19c7705a439bd48e7a61c2914c607c",
+            "content": "sha256:940742e33c9eae3d2c53354fa55a4c88a0ff97d5a5524114b8e6d44753d10e91",
+            "locator": {
+              "kind": "symbol",
+              "name": "a close during a turn-end read keeps its parent notification"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.test.ts"
+          },
+          "before": {
+            "blob": "e5651347952ead66d73a731c0d1438f15907a1f9",
+            "content": "sha256:4832000904c12aad8c177fc0b46e815eebb9d7e609f970480480b6abb1f4241d",
+            "locator": {
+              "kind": "symbol",
+              "name": "a close during a turn-end read keeps its parent notification"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.test.ts"
+          },
+          "id": "PRF-NHCYKW"
+        },
+        {
+          "after": {
+            "blob": "8bb66d64687e9b95372e22b9ce82035120634e1f",
+            "content": "sha256:bba3b39f5251b15bb670d979b61c4688206e0f8d40d99bf1687117acce6a18c6",
+            "locator": {
+              "kind": "symbol",
+              "name": "noteTurnEnded"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "before": {
+            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+            "content": "sha256:ce5016141fb93abf90289258fa14d8f4bf76ff519130b05d2123f11cf470bf18",
+            "locator": {
+              "kind": "symbol",
+              "name": "noteTurnEnded"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "id": "RLZ-PTKFRD"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-M8P6A2",
+      "items": [
+        "sha256:081dd1ef1ec147002cb65fac3768459d173a97c219053fd6bb2f7a8020535e38"
+      ],
+      "reason": "The two proofs now drive an end that still owes its parent a line (a failed end, an unrequested agent wait) so they still prove that a close keeps the owed line and arms nothing; noteTurnEnded still resolves the current recipient.",
+      "revision": 1,
+      "subject": "INV-TD175J"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "f3b457162d4ecacafbcf859a70fef94391adfbee",
+            "content": "sha256:45c411d428ebcc96ddbd8c96a9fbe10c3858386db2d8198ffcdecce08ddba44a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/features.md"
+          },
+          "before": {
+            "blob": "b3949efa1e38353d2a1e78b8a0a1dca8d4021f5a",
+            "content": "sha256:da80773fee79331a8946410b3c13d64bf766ac9bb5b1bdfe3261cfb413789122",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/features.md"
+          },
+          "id": "RLZ-ENHE2G"
+        },
+        {
+          "after": {
+            "blob": "f2fdbfc906be8893883e40eb31ba12ec151a44a1",
+            "content": "sha256:4f9dada415571fc426c4cb0cec38b3a0b0e316cfa18bcaa5d47351888a7e84bc",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "before": {
+            "blob": "91eda7de306be400c0cf564e2c08bd77b92c7299",
+            "content": "sha256:91e6d358990a81a8d5a80767398b5b5883de552fd2dbe0a0554f6c98eab3f318",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "id": "RLZ-J6887M"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-ME8NYD",
+      "items": [
+        "sha256:1627e446d05cc9dc1b4a88d82b96b3ab8c59875e2d5b96ddde2d5ad068102889"
+      ],
+      "reason": "mcp-tools.md changed only its turn-end passage and its knowledge_read answer bound, and features.md only its answer-bound sentence (BUG-R77 amendment 2); after sync 3 both pages still describe the eleven knowledge_read views and the text-bearing impact, search and records replies (features.md lines 208-221). Both whole-file anchors are re-recorded at the candidate.",
+      "revision": 1,
+      "subject": "INV-A3XH71"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-MWR96E",
+      "items": [
+        "sha256:469f21248c655b7813ddefcb0839641a52072c0342bcbd0cc62ff2296615c065"
+      ],
+      "reason": "Evidence line [428] on the identity-mismatch interception re-authored against noteTurnEnded at the candidate; the overview does not describe the narrowed parent line.",
+      "sources": [
+        {
+          "blob": "5c595a8b6dedb92f1140d6b0b9866c8ac88fb66e",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+        },
+        {
+          "blob": "dfc9f81a10975d1ad14360b725c27453103c5de4",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/core/acceptance.md"
+        },
+        {
+          "blob": "852b1f690d16672831b26bdd44faa7033302b973",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/core/authority.md"
+        },
+        {
+          "blob": "b18c80983e1b5c88fe83ad812d72fd963bb41e54",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/core/digest-map.json"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R77",
+          "packet": "requirements/BUG-R77-v1-a-manager-hears-of-a-seats-turn-end-only-when-it-concerns-it.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-NE8KTX",
+      "items": [
+        "sha256:4bcef8ec597f9a10ae3ed1e6a23bd9d64be8bbae59319697d14178ed8d5d3483"
+      ],
+      "reason": "Stale dependent of no open leaf, healed under D617 at the Manager's assignment (issues row 791): confirmation renewed at this leaf's candidate after re-reading the document against its changed stood-on files; it still holds.",
+      "revision": 24,
+      "subject": "DPD-633P3W"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-PRF386",
+      "items": [
+        "sha256:3b32d296a1e076401eaf2dc9bea495921d83ea0bfa851de8749757106acdc46a"
+      ],
+      "reason": "Card's relay sentence says which ends reach the owner.",
+      "sources": [
+        {
+          "blob": "dfc9f81a10975d1ad14360b725c27453103c5de4",
+          "path": "skills/l-01-agent-lifecycles/core/acceptance.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/core/acceptance.md"
+    },
+    {
+      "considered": [
+        "FAM-83BTBD",
+        "FAM-7AEA19",
+        "FAM-CR0HHJ"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-PZKGR8",
+      "items": [
+        "sha256:e3132227d7cffc9be508ccaa2762b13ab3f77c771ca3a181f758663ce07b08f7"
+      ],
+      "reason": "The rule is a local record-keeping or instruction-text obligation; no family's joint guarantee needs it.",
+      "revision": 1,
+      "subject": "membership:INV-X3PCSC"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R77",
+          "packet": "requirements/BUG-R77-v1-a-manager-hears-of-a-seats-turn-end-only-when-it-concerns-it.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "covers": [
+        {
+          "after": "absent",
+          "before": {
+            "blob": "e5651347952ead66d73a731c0d1438f15907a1f9",
+            "content": "sha256:c32eac5534c057e557a0f4edf0dc39d4c6d2f92fba3b46ad677e0e8dc34f5358",
+            "locator": {
+              "kind": "symbol",
+              "name": "a Hermes row that shows no recipient is a hand-off but keeps the parent's line"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.test.ts"
+          },
+          "id": "PRF-1A2PEY"
+        },
+        {
+          "after": {
+            "blob": "dc0c4ced9d19c7705a439bd48e7a61c2914c607c",
+            "content": "sha256:c73a0be755693b57c35742b36583b27ee572144097968aba8276ca7557085efa",
+            "locator": {
+              "kind": "symbol",
+              "name": "a child found by its paseo.parent-agent-id label holds the seat, also when its turn began before the plugin loaded"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.test.ts"
+          },
+          "before": {
+            "blob": "e5651347952ead66d73a731c0d1438f15907a1f9",
+            "content": "sha256:4b39e636211ec348b87125f552cf1efb2efd60522fe8b90e1d5f03a8153ac046",
+            "locator": {
+              "kind": "symbol",
+              "name": "a child found by its paseo.parent-agent-id label holds the seat, also when its turn began before the plugin loaded"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.test.ts"
+          },
+          "id": "PRF-CWKV66"
+        },
+        {
+          "after": {
+            "blob": "dc0c4ced9d19c7705a439bd48e7a61c2914c607c",
+            "content": "sha256:52b851aacc01d80d6cd3a3e59c4303e6dd6b3f36d97896cac9d64cf8fc395a75",
+            "locator": {
+              "kind": "symbol",
+              "name": "a Hermes row that shows no recipient is a hand-off and gives the parent nothing"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.test.ts"
+          },
+          "before": "absent",
+          "id": "PRF-FPYZRE"
+        },
+        {
+          "after": {
+            "blob": "dc0c4ced9d19c7705a439bd48e7a61c2914c607c",
+            "content": "sha256:841c5133c00d46a744dcb3bef9cfd4d3f3defdb5d9e5c372c04a5a3ca08764ab",
+            "locator": {
+              "kind": "symbol",
+              "name": "L181-C1-F07: the exact captured rows drive the required cases"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.test.ts"
+          },
+          "before": {
+            "blob": "e5651347952ead66d73a731c0d1438f15907a1f9",
+            "content": "sha256:41bf125751f1bc5879bfc14ea82acdcea49d5ea72d717220f64d452a40e0592a",
+            "locator": {
+              "kind": "symbol",
+              "name": "L181-C1-F07: the exact captured rows drive the required cases"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.test.ts"
+          },
+          "id": "PRF-SM302G"
+        },
+        {
+          "after": {
+            "blob": "dc0c4ced9d19c7705a439bd48e7a61c2914c607c",
+            "content": "sha256:0f07e82492473a9927ac1c821e4bcb490e4fcf2865c09a1937d9c89d767dec4f",
+            "locator": {
+              "kind": "symbol",
+              "name": "L77-R2: a parent hears of a turn end only when the child went silent, cannot report, or cannot be judged"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.test.ts"
+          },
+          "before": "absent",
+          "id": "PRF-VQHXHM"
+        },
+        {
+          "after": {
+            "blob": "8bb66d64687e9b95372e22b9ce82035120634e1f",
+            "content": "sha256:cce744720398ff8e3f70e6bb888aa5efe0b70abe783c9071988cdb0ac2db87a3",
+            "locator": {
+              "kind": "symbol",
+              "name": "TURN_ENDED_SEAT_ROLES"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "before": {
+            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+            "content": "sha256:cce744720398ff8e3f70e6bb888aa5efe0b70abe783c9071988cdb0ac2db87a3",
+            "locator": {
+              "kind": "symbol",
+              "name": "TURN_ENDED_SEAT_ROLES"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "id": "RLZ-9T3E30"
+        },
+        {
+          "after": {
+            "blob": "dc0c4ced9d19c7705a439bd48e7a61c2914c607c",
+            "content": "sha256:d252f62955e4f090d9effcc7b589adc7fde29b8c87ac417ee550bcb7d7749a50",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.test.ts"
+          },
+          "before": {
+            "blob": "e5651347952ead66d73a731c0d1438f15907a1f9",
+            "content": "sha256:9247e75ea9403e51e68b09d2e861c10951ce35a1c5450e323eb242d351ff89fa",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.test.ts"
+          },
+          "id": "RLZ-CTTYCZ"
+        },
+        {
+          "after": {
+            "blob": "8bb66d64687e9b95372e22b9ce82035120634e1f",
+            "content": "sha256:bba3b39f5251b15bb670d979b61c4688206e0f8d40d99bf1687117acce6a18c6",
+            "locator": {
+              "kind": "symbol",
+              "name": "noteTurnEnded"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "before": {
+            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+            "content": "sha256:ce5016141fb93abf90289258fa14d8f4bf76ff519130b05d2123f11cf470bf18",
+            "locator": {
+              "kind": "symbol",
+              "name": "noteTurnEnded"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "id": "RLZ-EC5NRM"
+        },
+        {
+          "after": {
+            "blob": "8bb66d64687e9b95372e22b9ce82035120634e1f",
+            "content": "sha256:bba3b39f5251b15bb670d979b61c4688206e0f8d40d99bf1687117acce6a18c6",
+            "locator": {
+              "kind": "symbol",
+              "name": "noteTurnEnded"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "before": {
+            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+            "content": "sha256:ce5016141fb93abf90289258fa14d8f4bf76ff519130b05d2123f11cf470bf18",
+            "locator": {
+              "kind": "symbol",
+              "name": "noteTurnEnded"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "id": "RLZ-GRW052"
+        },
+        {
+          "after": {
+            "blob": "8bb66d64687e9b95372e22b9ce82035120634e1f",
+            "content": "sha256:b1eccd85d212f3fefaba180e9c34d6edb126ac733b06c14119b547d684d8dd00",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "before": {
+            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+            "content": "sha256:3b9bf7e7a4c2dddc5c08ec5bec1fd848b5cec6e9e98ec48f71ed8c92bf518cce",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "id": "RLZ-RDK1XC"
+        },
+        {
+          "after": {
+            "blob": "8bb66d64687e9b95372e22b9ce82035120634e1f",
+            "content": "sha256:bba3b39f5251b15bb670d979b61c4688206e0f8d40d99bf1687117acce6a18c6",
+            "locator": {
+              "kind": "symbol",
+              "name": "noteTurnEnded"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "before": {
+            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+            "content": "sha256:ce5016141fb93abf90289258fa14d8f4bf76ff519130b05d2123f11cf470bf18",
+            "locator": {
+              "kind": "symbol",
+              "name": "noteTurnEnded"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "id": "RLZ-ZA95M4"
+        },
+        {
+          "after": {
+            "blob": "8bb66d64687e9b95372e22b9ce82035120634e1f",
+            "content": "sha256:bba3b39f5251b15bb670d979b61c4688206e0f8d40d99bf1687117acce6a18c6",
+            "locator": {
+              "kind": "symbol",
+              "name": "noteTurnEnded"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "before": {
+            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+            "content": "sha256:ce5016141fb93abf90289258fa14d8f4bf76ff519130b05d2123f11cf470bf18",
+            "locator": {
+              "kind": "symbol",
+              "name": "noteTurnEnded"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "id": "RLZ-ZT2RRK"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "replace",
+      "id": "ROW-QAFCY1",
+      "items": [
+        "sha256:4b1117d872f65db2c596abdf77506823dbb61938a55d0778d1f74552f2a68a9f"
+      ],
+      "reason": "The record carried the per-end parent line: a same-turn hand-off kept the ordinary parent rules and every role but the leaf seats kept that line. Statement, conditions 9 and 19 and exclusion 4 now say a hand-off gives the parent no line, a declaring turn that did not complete gives it, and a never-sent-back role's silent end gives it at once; a new exclusion hands the non-silent ends to the parent-line rule. The renamed Hermes proof is replaced with its new title and facet, TURN_ENDED_SEAT_ROLES's rationale no longer names MIK-R172's line, and the touched noteTurnEnded and test entries are re-anchored. After memory review L77-RVM1-F2, the hand-off sentence in the statement and condition 20 is qualified: a hand-off gives no line only in a completed turn whose declaration carries no capped or unrequested mark. Evidence (L77 C-1): mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.test.ts::\"L77-R2: a parent hears of a turn end only when the child went silent, cannot report, or cannot be judged\"",
+      "revision": 12,
+      "subject": "INV-1ZKP4R"
+    },
+    {
+      "disposition": "deferred",
+      "id": "ROW-QS7F1K",
+      "items": [
+        "sha256:76a66210a7826f15efec2e714d4fbe6b75f0ef7613714e13a0e1bae9b1ba3cc5"
+      ],
+      "reason": "Stale dependent of no open leaf met after sync 3 (D617): docs/install/cursor.md no longer exists at the candidate; 261130-FEA-L1 (commit bdcd9ade0) deleted the page but left its dependent record. It cannot be confirmed, and removing it would leave earlier leaves' history rows naming no record, so it is marked with a deferral owned by 261112-BUG and routed to the Manager for the Architect.",
+      "revision": 16,
+      "subject": "DPD-21GMJ5"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-QTV81A",
+      "items": [
+        "sha256:e6c36660452e86d82395ca1900146124ef65b10a340ba418f384cbe16ce83177"
+      ],
+      "reason": "Card says a declaring turn that did not complete gives the line and a hand-off alone gives none and writes its no-line row; stale references re-authored.",
+      "sources": [
+        {
+          "blob": "cd239259cdcae9c5a320804ec736b7475429c0e9",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/declared_end.ts"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/declared_end.ts"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "dc0c4ced9d19c7705a439bd48e7a61c2914c607c",
+            "content": "sha256:bfe0835d37a8f7cd067e9e094ec0cf529bdcc3fa572072d9f634d8967e068baf",
+            "locator": {
+              "kind": "symbol",
+              "name": "a provider clear during parent-flush registration releases the line"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.test.ts"
+          },
+          "before": {
+            "blob": "e5651347952ead66d73a731c0d1438f15907a1f9",
+            "content": "sha256:97215d79d7d7981bcf184d8391408cb2bf68755acfdbece73907ebf7a0ef3f80",
+            "locator": {
+              "kind": "symbol",
+              "name": "a provider clear during parent-flush registration releases the line"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.test.ts"
+          },
+          "id": "PRF-91EK5G"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-RA4DAD",
+      "items": [
+        "sha256:75f448b3bd6c264871b7f1400ced3df0d78fa79cb5474362218e56e592ea64b1"
+      ],
+      "reason": "The case now takes a failed end, which still owes its parent the line, so the line is still held behind the running child and released by the clear; it proves the same flush.",
+      "revision": 1,
+      "subject": "INV-2KVT5S"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-RQEPGS",
+      "items": [
+        "sha256:eaa84475644f8464896e95438ebbb086dc909d79ac5613d76ae4928804efc301"
+      ],
+      "reason": "Renewed measurements only; the card describes the record's shape, not its numbers.",
+      "sources": [
+        {
+          "blob": "5c595a8b6dedb92f1140d6b0b9866c8ac88fb66e",
+          "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b18c80983e1b5c88fe83ad812d72fd963bb41e54",
+            "content": "sha256:a4f54b76c2e740a78aec692de685419fdee147f81d3c1fc03bd6fe63df9173a2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/digest-map.json"
+          },
+          "before": {
+            "blob": "6aa395a509ca9625c7a44148d4e58e4758bec174",
+            "content": "sha256:cce537fd27d5cdff264aef15fba4c8e000bcf40ca870c9373bc581dd2e176bd9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/digest-map.json"
+          },
+          "id": "RLZ-BZ71PH"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-SGTPN0",
+      "items": [
+        "sha256:fd6895d12faa7557cedf1f973e7b629989c53b0b4fba70df0c598fe9844e5c61"
+      ],
+      "reason": "The digest map re-bound two units to the changed relay and hand-over sentences; the filtered digest and its audit map are unchanged in kind.",
+      "revision": 2,
+      "subject": "INV-40JW44"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "5c595a8b6dedb92f1140d6b0b9866c8ac88fb66e",
+            "content": "sha256:b437ae73b5f0bc82cd97d623868818aa6a9c8f4ada098fa361f78a6fa95c3ca0",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "before": {
+            "blob": "07387e6dbde75677732f2bfa8ac47d0a912a1d87",
+            "content": "sha256:32ffda2efa12b7a480c2613163d9baaefeb57209d58b5a8a3bdcc2294b592c46",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "id": "RLZ-9FX5WR"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-SMDR00",
+      "items": [
+        "sha256:54b186fb3642c798620fef453302f5e76fa8815c8d43a1165bec57743a9d2ad0"
+      ],
+      "reason": "The current budget record holds fresh measurements for the two changed sources within their ceilings.",
+      "revision": 7,
+      "subject": "INV-Y6GVZ7"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-T340W4",
+      "items": [
+        "sha256:d271b92f49952c146f02ea961c0dccd3d80b4a66d9310a4a95253b0c527f4b2f"
+      ],
+      "reason": "Overview states the parent-line rule, lists parent_line_policy.ts, and drops 'other roles are unchanged' and the hand-off's ordinary line.",
+      "sources": [
+        {
+          "blob": "378a40ca9b80a25816e8053e59293004c0cd1e91",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/agent_wait.test.ts"
+        },
+        {
+          "blob": "cd239259cdcae9c5a320804ec736b7475429c0e9",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/declared_end.ts"
+        },
+        {
+          "blob": "79efce3ed0091a2aa85406c3036cc1f0f2c9eeb9",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/parent_line_policy.ts"
+        },
+        {
+          "blob": "13d4caab271acd23510837d830f2fcf9d1276da3",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/subagent_wait.test.ts"
+        },
+        {
+          "blob": "dc0c4ced9d19c7705a439bd48e7a61c2914c607c",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.test.ts"
+        },
+        {
+          "blob": "8bb66d64687e9b95372e22b9ce82035120634e1f",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+        },
+        {
+          "blob": "7e9e14bb51d024d9427f6b3ee1572f7ce712c4e4",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_log.ts"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-T3RBK2",
+      "items": [
+        "sha256:3808f93abf51ad7f17e84c812e18c11f3005e932a9252cca3d461177b196a8c8"
+      ],
+      "reason": "Card names the L77-R2 parent-line case and the revised pins.",
+      "sources": [
+        {
+          "blob": "dc0c4ced9d19c7705a439bd48e7a61c2914c607c",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.test.ts"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.test.ts"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7SARPM",
+          "revision": 1
+        },
+        {
+          "id": "INV-7XBR6C",
+          "revision": 2
+        },
+        {
+          "id": "INV-85VB61",
+          "revision": 3
+        },
+        {
+          "id": "INV-8PK7FQ",
+          "revision": 1
+        },
+        {
+          "id": "INV-CQCPAD",
+          "revision": 3
+        },
+        {
+          "id": "INV-MM4B51",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-TH9GMF",
+      "items": [
+        "sha256:95e92a35e1027927da4c226dc893f3fb45d68efc311ffd20c4064afecc17c39a"
+      ],
+      "reason": "Reached through INV-CQCPAD's authority.md anchor; no removed part is named and no start or tool rule changed.",
+      "revision": 4,
+      "subject": "FAM-CR0HHJ"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-VRT94C",
+      "items": [
+        "sha256:d10377cf8e0239640e32aec0f299d0c86f60618e97afd3cbb17873bcb7ed9fd1",
+        "sha256:dc4176d77390ebd8a181682d484896803663a7cb9c9791d9e467c826edaa6bd0"
+      ],
+      "reason": "Card says the wait on the Manager writes the hand-off's no-line row.",
+      "sources": [
+        {
+          "blob": "378a40ca9b80a25816e8053e59293004c0cd1e91",
+          "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/agent_wait.test.ts"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/paseo_plugin/server/agent_wait.test.ts"
+    },
+    {
+      "considered": [
+        "FAM-83BTBD",
+        "FAM-FD58VB",
+        "FAM-N6S3XT"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-WCBM1N",
+      "items": [
+        "sha256:d07abf47d461dfc40610e8949675bf9452878aaf0b29b66099f7c6142b867786"
+      ],
+      "reason": "The rule is a local record-keeping or instruction-text obligation; no family's joint guarantee needs it.",
+      "revision": 1,
+      "subject": "membership:INV-QJTQ98"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "852b1f690d16672831b26bdd44faa7033302b973",
+            "content": "sha256:92fb44170b7acf7410228d055866861fb1febaff2822eacc9153d46db7c5ea7a",
+            "locator": {
+              "end": 108,
+              "kind": "line_range",
+              "start": 98
+            },
+            "path": "skills/l-01-agent-lifecycles/core/authority.md"
+          },
+          "before": {
+            "blob": "e5462203731b46e0f8f5356c28e7bda1f0a79cd3",
+            "content": "sha256:758b9b3f300926723dd6b413ac3128fb29dea484756b3a7cb7a859692f605982",
+            "locator": {
+              "end": 108,
+              "kind": "line_range",
+              "start": 98
+            },
+            "path": "skills/l-01-agent-lifecycles/core/authority.md"
+          },
+          "id": "RLZ-RJJN3V"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-XCGNTS",
+      "items": [
+        "sha256:fdab2838c7a9da571750520739cbb34469545498ef2c3d4dde9089c73aa44c15"
+      ],
+      "reason": "The cited authority.md range gained only the changed hand-over sentence about the parent's line; the Curator's continuation rule it carries is unchanged.",
+      "revision": 1,
+      "subject": "INV-JAACMT"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R77",
+          "packet": "requirements/BUG-R77-v1-a-manager-hears-of-a-seats-turn-end-only-when-it-concerns-it.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-XHEDYY",
+      "items": [
+        "sha256:9715d94bd9039d7e1c4ebd3391dbf0f669451b2ef827985b75c7649a2f74d198"
+      ],
+      "reason": "Confirmation renewed at this leaf's candidate: the document's statements about the turn-end files L77 changed still hold.",
+      "revision": 30,
+      "subject": "DPD-K2QMWQ"
+    },
+    {
+      "disposition": "deferred",
+      "id": "ROW-Y5VD7J",
+      "items": [
+        "sha256:198f97c4d8a3468218ab1f1ff8b38beffc3d1e53013f8c417b2c352a93fc0927"
+      ],
+      "reason": "Stale dependent of no open leaf met after sync 3 (D617): docs/install/openclaw.md no longer exists at the candidate; 261130-FEA-L1 (commit bdcd9ade0) deleted the page but left its dependent record. It cannot be confirmed, and removing it would leave earlier leaves' history rows naming no record, so it is marked with a deferral owned by 261112-BUG and routed to the Manager for the Architect.",
+      "revision": 16,
+      "subject": "DPD-6528VF"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-5MFB9S",
+          "revision": 2
+        },
+        {
+          "id": "INV-BPDGMZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-D5BANQ",
+          "revision": 1
+        },
+        {
+          "id": "INV-JV7S6Y",
+          "revision": 2
+        },
+        {
+          "id": "INV-VD1BVN",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-Y7H4E3",
+      "items": [
+        "sha256:872f2aabb4af6a44aa4f6b8e649fff87c83c10e037d8e7debc762339fad3890b"
+      ],
+      "reason": "Reached through INV-VD1BVN's noteTurnEnded anchor; the identity-mismatch line still goes to the parent with zero wakes.",
+      "revision": 2,
+      "subject": "FAM-N6S3XT"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "8bb66d64687e9b95372e22b9ce82035120634e1f",
+            "content": "sha256:bba3b39f5251b15bb670d979b61c4688206e0f8d40d99bf1687117acce6a18c6",
+            "locator": {
+              "kind": "symbol",
+              "name": "noteTurnEnded"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "before": {
+            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+            "content": "sha256:ce5016141fb93abf90289258fa14d8f4bf76ff519130b05d2123f11cf470bf18",
+            "locator": {
+              "kind": "symbol",
+              "name": "noteTurnEnded"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "id": "RLZ-SZ8YKS"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-YRV255",
+      "items": [
+        "sha256:b768b0906f5e550b1dc37e49aec1e8864117817da05f5a1de2d309b133bfab3a"
+      ],
+      "reason": "noteTurnEnded's identity-mismatch branch is unchanged and still runs before the hand-off and silence paths.",
+      "revision": 1,
+      "subject": "INV-VD1BVN"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "bc52f16503ce216a306df85b82d5d2acec9a4323",
+            "content": "sha256:4c9835926a9a6fb1f4cd0e3d280df865de3019e35a8507e71124d1daf26b30b2",
+            "locator": {
+              "end": 249,
+              "kind": "line_range",
+              "start": 170
+            },
+            "path": "mcp/tests/test_lifecycle_turn_truth_handovers.py"
+          },
+          "before": {
+            "blob": "2da604ccdc7941168ce368bca7cdd92d772e6882",
+            "content": "sha256:411f00599e091c77551963da418be62497840a8f1c5c15a78c18be4240ba44a2",
+            "locator": {
+              "end": 247,
+              "kind": "line_range",
+              "start": 168
+            },
+            "path": "mcp/tests/test_lifecycle_turn_truth_handovers.py"
+          },
+          "id": "RLZ-1PRTFZ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-YSCPJK",
+      "items": [
+        "sha256:cf0a890429ff438ae395be5c5c9ab9318b88ad924302ad137be7fcc56570d7bf"
+      ],
+      "reason": "The test's range 170-249 still holds test_a_worker_hands_its_frozen_report_directly_to_the_reviewer whole; amendment 3 changed one asserted sentence to the synced authority.md text (a role started from the dashboard's role launcher has no parent). The route checks for the Manager start notice, direct Reviewer delivery and exact-object handover are unchanged, so the enforcement still holds; the range is re-recorded at the candidate.",
+      "revision": 2,
+      "subject": "INV-ZNJ14G"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-ZNKSC7",
+      "items": [
+        "sha256:3a36c23b2320f17409fba4e9a301e50d604db63a81583300ed89caa1bc029591"
+      ],
+      "reason": "The skill overview says the Manager relays no hand-over contents, which still holds; it does not describe the host's turn-end line.",
+      "sources": [
+        {
+          "blob": "5c595a8b6dedb92f1140d6b0b9866c8ac88fb66e",
+          "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+        },
+        {
+          "blob": "dfc9f81a10975d1ad14360b725c27453103c5de4",
+          "path": "skills/l-01-agent-lifecycles/core/acceptance.md"
+        },
+        {
+          "blob": "852b1f690d16672831b26bdd44faa7033302b973",
+          "path": "skills/l-01-agent-lifecycles/core/authority.md"
+        },
+        {
+          "blob": "b18c80983e1b5c88fe83ad812d72fd963bb41e54",
+          "path": "skills/l-01-agent-lifecycles/core/digest-map.json"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "8bb66d64687e9b95372e22b9ce82035120634e1f",
+            "content": "sha256:bba3b39f5251b15bb670d979b61c4688206e0f8d40d99bf1687117acce6a18c6",
+            "locator": {
+              "kind": "symbol",
+              "name": "noteTurnEnded"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "before": {
+            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+            "content": "sha256:ce5016141fb93abf90289258fa14d8f4bf76ff519130b05d2123f11cf470bf18",
+            "locator": {
+              "kind": "symbol",
+              "name": "noteTurnEnded"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
+          },
+          "id": "RLZ-6J1SF8"
+        },
+        {
+          "after": {
+            "blob": "dfc9f81a10975d1ad14360b725c27453103c5de4",
+            "content": "sha256:9e48aff21a6f46631511d0fdbe0917765b26b91f339231ac98f1e3ec87d2c4d5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/acceptance.md"
+          },
+          "before": {
+            "blob": "cc7256c264f26cfec9ea56dae7ad2ffb6f0136bb",
+            "content": "sha256:579904c9e64af0329dc249bcd3d95cf7af4e306321f1ffce0dca1a3f89dd41af",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/core/acceptance.md"
+          },
+          "id": "RLZ-AH7N65"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-ZY42XK",
+      "items": [
+        "sha256:03f4575a69da01cd7d2e87aff06cf0f70b39e8426bb931bac0e92dc816116387"
+      ],
+      "reason": "noteTurnEnded and acceptance.md changed only the parent's turn-end line; the agent-wait rows and the hand-over transport are unchanged.",
+      "revision": 4,
+      "subject": "INV-QZW2X2"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:024309e7541dbd77252a14fb9a5193c3e618342676a0aab3637f3563b17f63a2",
+      "record": "DPD-21GMJ5",
+      "revision": 16,
+      "writer": {
+        "at": "2026-12-01T01:31:46+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L77",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "8f9dc7e2-bc48-460d-95be-b540ce8d7ed2",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:2c4b904b8e065ba69d04c910b8feff038504102442328d840d1de14521d63109",
+      "record": "DPD-633P3W",
+      "revision": 23,
+      "writer": {
+        "at": "2026-12-01T00:59:22+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L77",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "8f9dc7e2-bc48-460d-95be-b540ce8d7ed2",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:ee775bc5d694d581ba69c5603198c05fb3e75d32306db21476611b7d6cbf0555",
+      "record": "DPD-633P3W",
+      "revision": 24,
+      "writer": {
+        "at": "2026-12-01T01:15:50+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L77",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "8f9dc7e2-bc48-460d-95be-b540ce8d7ed2",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:ffc770648a2710a63fec8d99c43a2af9af2b14da95da3e623688a03fb35871d3",
+      "record": "DPD-6528VF",
+      "revision": 16,
+      "writer": {
+        "at": "2026-12-01T01:31:46+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L77",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "8f9dc7e2-bc48-460d-95be-b540ce8d7ed2",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:fcf067da2e5bbf87d4bf42674482d25b1c614b9eebfa3fc048b5c115cf338735",
+      "record": "DPD-8PE0G9",
+      "revision": 25,
+      "writer": {
+        "at": "2026-12-01T01:31:46+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L77",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "8f9dc7e2-bc48-460d-95be-b540ce8d7ed2",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:1e0c1e21bb7750c9d4bfd6d368a4aad56b2fe8d19baf269174a13a02c9fdbbdb",
+      "record": "DPD-B540GW",
+      "revision": 23,
+      "writer": {
+        "at": "2026-12-01T00:37:30+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L77",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "8f9dc7e2-bc48-460d-95be-b540ce8d7ed2",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:a648f2f274cc6d525ed45122e4e70d7ecab18f8f8ddee23b04013b37ec821c3e",
+      "record": "DPD-B540GW",
+      "revision": 24,
+      "writer": {
+        "at": "2026-12-01T01:15:50+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L77",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "8f9dc7e2-bc48-460d-95be-b540ce8d7ed2",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:a4ecc7d4c347286dc22c6462d9befa01b17aa28ee9462514591e174b7b015400",
+      "record": "DPD-EG5TYT",
+      "revision": 45,
+      "writer": {
+        "at": "2026-12-01T00:59:22+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L77",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "8f9dc7e2-bc48-460d-95be-b540ce8d7ed2",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:beafb4aef5d31fce0d9445a3974d518939369df2d919db3436bc0a7d4ff1fdc3",
+      "record": "DPD-EG5TYT",
+      "revision": 47,
+      "writer": {
+        "at": "2026-12-01T01:15:50+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L77",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "8f9dc7e2-bc48-460d-95be-b540ce8d7ed2",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:557b84b9ee09013f9df924e215144dca52ea74a5c792c8f0a3db5c665a1c8ecd",
+      "record": "DPD-FR0VZP",
+      "revision": 13,
+      "writer": {
+        "at": "2026-12-01T00:59:22+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L77",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "8f9dc7e2-bc48-460d-95be-b540ce8d7ed2",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:92e71c0d4e393344898237c548890f21bfcf5f328067f6ffa3cd0ce43bb65c6c",
+      "record": "DPD-FR0VZP",
+      "revision": 14,
+      "writer": {
+        "at": "2026-12-01T01:15:50+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L77",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "8f9dc7e2-bc48-460d-95be-b540ce8d7ed2",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:bf4b8be41514ae66a5c96606bdf052d6a767eaad932b543c71d51a8a4ab011e9",
+      "record": "DPD-GHEXS9",
+      "revision": 21,
+      "writer": {
+        "at": "2026-12-01T01:15:50+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L77",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "8f9dc7e2-bc48-460d-95be-b540ce8d7ed2",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:97370237a790a52a0be74012c03110ad151ba8600aa4e292a1521c338f88b7c0",
+      "record": "DPD-GNFCSM",
+      "revision": 12,
+      "writer": {
+        "at": "2026-12-01T00:59:22+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L77",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "8f9dc7e2-bc48-460d-95be-b540ce8d7ed2",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:939d61e7af4476625da74237b731cef30eac2a2c014eae04d57e70cc9810a263",
+      "record": "DPD-GNFCSM",
+      "revision": 13,
+      "writer": {
+        "at": "2026-12-01T01:15:50+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L77",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "8f9dc7e2-bc48-460d-95be-b540ce8d7ed2",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:4cf83c5f7bf85871edbdafac4e8c55f63e4883c8589637f177b01b2823aac6d0",
+      "record": "DPD-K2QMWQ",
+      "revision": 29,
+      "writer": {
+        "at": "2026-12-01T00:59:22+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L77",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "8f9dc7e2-bc48-460d-95be-b540ce8d7ed2",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:ad04842c71be4ab9e0e86ac5611b8634c8f112f9a48ae834a45b4f37673f555d",
+      "record": "DPD-K2QMWQ",
+      "revision": 30,
+      "writer": {
+        "at": "2026-12-01T01:15:50+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L77",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "8f9dc7e2-bc48-460d-95be-b540ce8d7ed2",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:04715e55f9d04e68f53ea4875b498dc9824923d722f9b0a249248e31704e297b",
+      "record": "DPD-Q4APMS",
+      "revision": 38,
+      "writer": {
+        "at": "2026-12-01T01:31:46+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L77",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "8f9dc7e2-bc48-460d-95be-b540ce8d7ed2",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:df0a9fa21b62f5d4aadc9cb12910e7fc90fe1c0617c84ba6624da1e155ad291d",
+      "record": "DPD-X6G7K3",
+      "revision": 38,
+      "writer": {
+        "at": "2026-12-01T00:59:22+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L77",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "8f9dc7e2-bc48-460d-95be-b540ce8d7ed2",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:6a9ff15a3d03ca00522da33b080505225ac71ef41cddd97f1f52cacf5ca411b2",
+      "record": "DPD-X6G7K3",
+      "revision": 40,
+      "writer": {
+        "at": "2026-12-01T01:15:50+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L77",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "8f9dc7e2-bc48-460d-95be-b540ce8d7ed2",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:e149e86c35e0256e05563d446f9da14ef52f4ec059f852804a54a66adaef5699",
+      "record": "FAM-83BTBD",
+      "revision": 5,
+      "writer": {
+        "at": "2026-12-01T00:14:14+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L77",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "8f9dc7e2-bc48-460d-95be-b540ce8d7ed2",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:b0fd1fdc6cebf0745b02eade45826c4ab9d42f5a8a67deab2df8293ed738bd2c",
+      "record": "INV-1ZKP4R",
+      "revision": 12,
+      "writer": {
+        "at": "2026-12-01T01:44:24+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L77",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "8f9dc7e2-bc48-460d-95be-b540ce8d7ed2",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:e0eb5e657b40e478e58d4ecf1cce2aade5950272f9b706fd169e542a18096a78",
+      "record": "INV-CAAWDR",
+      "revision": 4,
+      "writer": {
+        "at": "2026-12-01T01:44:24+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L77",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "8f9dc7e2-bc48-460d-95be-b540ce8d7ed2",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:593a5089ee3d0a1f52a487f4292468a214d548448c3d7e23c6bb87f9976225f4",
+      "record": "INV-QJTQ98",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-01T01:44:24+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L77",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "8f9dc7e2-bc48-460d-95be-b540ce8d7ed2",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:b0778b591fd8bd764de68ab572ef3cea9a9dda1d3e88dd02ede88207df4afb87",
+      "record": "INV-QN22D9",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-01T01:44:24+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L77",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "8f9dc7e2-bc48-460d-95be-b540ce8d7ed2",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:32be6a786589932cb4c01a8b50c431dae1986c89fd121363319ac2b6d99a31da",
+      "record": "INV-X3PCSC",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-01T00:14:14+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L77",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "8f9dc7e2-bc48-460d-95be-b540ce8d7ed2",
+        "task": "261112-BUG"
+      }
+    }
+  ]
+}

@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "0b0419690d12100ee208d0d34680df87b9edb6fb",
-    "commit": "995a84835c85c216acc71e6f2ff0802b326792d1",
+    "codeTree": "cf422366508fd6db7e4e1ac77d83841ae03e2a1b",
+    "commit": "e3019ececa3c81066c9c39e396a39a757b68f103",
     "role": "curator",
-    "statement": "Audited docs/reference/repository-certification-profile.md at post-sync code tree 0b0419690d12: touched stands_on files (mcp/certification-profile-v1.json, mcp/pyproject.toml, repository_profiles/canonical.py, planning.py, quality/gate.py) renamed the Gate-1 rail to python-typecheck and added behavior-preserving typing adjustments; profile schema specification remains tool-neutral and accurate.",
-    "task": "261125-DEP-L8",
+    "statement": "Re-read docs/reference/repository-certification-profile.md at the leaf 77 candidate against its two changed stood-on files: errors.py gained IndexBudgetError and certification-profile-v1.json dropped the Codex read-only probe rail with a new profileDigest; the page describes the profile schema, gates, rail classes and digest procedure, names neither, and still holds. Re-read after sync 3 on master e3019ece: 261130-FEA left the page unchanged.",
+    "task": "261112-BUG-L77",
     "uncommitted": true
   },
   "document": "docs/reference/repository-certification-profile.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 12,
+  "revision": 14,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -81,7 +81,7 @@
       "path": "mcp/src/agents_remember/worktrees/modules/quality/gate.py"
     },
     {
-      "blob": "94aeef70ebe94f4b3f4042c781b5461a3352a908",
+      "blob": "6df6e0cf48ee268de5c0430493cbc7140c3cb710",
       "kind": "file",
       "path": "mcp/src/agents_remember/errors.py"
     },
@@ -96,7 +96,7 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "f73735bea917e96b9b5cc762dbf04109a6fd4715",
+      "blob": "be2f723338b8e84844d9e966c3d42f3df4b89148",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -134,14 +134,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-28T04:34:14+01:00",
+    "at": "2026-12-01T01:15:50+01:00",
     "by": "agent",
     "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261125-DEP-L8",
-    "model": "gemini-4-neon-high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L77",
+    "model": "claude-opus-5-5",
     "role": "curator",
-    "seat": "40e76d23-43e0-5148-8dbe-ec857dd4f623",
-    "task": "261125-DEP"
+    "seat": "8f9dc7e2-bc48-460d-95be-b540ce8d7ed2",
+    "task": "261112-BUG"
   }
 }

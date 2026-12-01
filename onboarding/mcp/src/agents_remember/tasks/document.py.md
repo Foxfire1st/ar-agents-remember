@@ -239,6 +239,7 @@ The document API re-exports the review-addition request and amended-round types 
 
 - Reason admission, threshold and differing-harness/model inheritance boundary. [24]
 
+
 - Launch scope opts in to review-only tolerance and forwards the same request reason. [25]
 
 - Child start enters the review-tolerance scope after root validation. Context variables do not cross exec. [26]

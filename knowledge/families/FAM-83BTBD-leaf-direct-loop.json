@@ -5,7 +5,7 @@
     ],
     "justification": "The six member obligations together promise the leaf's seats run their loop directly with exact objects, own bookkeeping and own recovery while the Manager keeps only its named occasions; no single member states that joint guarantee."
   },
-  "guarantee": "A leaf's seats — Worker, Reviewer and Curator on ordinary leaves, or Consolidator and Reviewer on consolidation leaves — run the leaf's work directly between their seats: each hands the exact freeze, sealed verdict, producer list, memory candidate or code concern directly, each seat keeps its own ordinary bookkeeping lane and its own pending-and-retry discipline, and the Manager receives only its named occasions and relays none of a hand-over's contents.",
+  "guarantee": "A leaf's seats — Worker, Reviewer and Curator on ordinary leaves, or Consolidator and Reviewer on consolidation leaves — run the leaf's work directly between their seats: each hands the exact freeze, sealed verdict, producer list, memory candidate or code concern directly, each seat keeps its own ordinary bookkeeping lane and its own pending-and-retry discipline, and the Manager receives only its named occasions and relays none of a hand-over's contents, and the host's turn-end relay gives the Manager no line for a hand-off between the seats or a reply, only for an end that concerns it.",
   "id": "FAM-83BTBD",
   "members": [
     "INV-ZNJ14G",
@@ -13,7 +13,8 @@
     "INV-W58B84",
     "INV-7E3JNX",
     "INV-RKGNF8",
-    "INV-W24J6Q"
+    "INV-W24J6Q",
+    "INV-QN22D9"
   ],
   "origin": {
     "handoff": {
@@ -23,7 +24,7 @@
     "leaf": "260928-MIK-L99",
     "task": "260928-MIK"
   },
-  "revision": 4,
+  "revision": 5,
   "routes": [
     "skills/l-01-agent-lifecycles/roles",
     "skills/l-01-agent-lifecycles/operations",
@@ -33,19 +34,20 @@
     "mcp/test_support/agents_remember_test_support/testing",
     "skills/l-01-agent-lifecycles/reference/curator",
     "skills/l-01-agent-lifecycles/reference/review",
-    "skills/l-01-agent-lifecycles/reference/worker"
+    "skills/l-01-agent-lifecycles/reference/worker",
+    "mcp/src/agents_remember/package_data/paseo_plugin/server"
   ],
   "schema": "ar-family/v1",
   "title": "The leaf's seats run their loop directly",
   "writer": {
-    "at": "2026-11-27T06:21:49+01:00",
+    "at": "2026-12-01T00:14:14+01:00",
     "by": "agent",
     "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261112-KNO-L5",
-    "model": "gemini-4-neon-high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L77",
+    "model": "claude-opus-5-5",
     "role": "curator",
-    "seat": "9912e621-bf86-5308-9af5-d32e5077e25a",
-    "task": "261112-KNO"
+    "seat": "8f9dc7e2-bc48-460d-95be-b540ce8d7ed2",
+    "task": "261112-BUG"
   }
 }

@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "d35efbe2f746a2455624c834e9fc56d8b8229750",
-    "commit": "22bbb3620d00ff4c820d7b89ea1709c4fa2030bb",
+    "codeTree": "cf422366508fd6db7e4e1ac77d83841ae03e2a1b",
+    "commit": "e3019ececa3c81066c9c39e396a39a757b68f103",
     "role": "curator",
-    "statement": "Audited docs/host.md against DEP-R05a@v1 candidate d35efbe2f746: host/server startup and registry behavior remain accurate.",
-    "task": "261125-DEP-L5",
+    "statement": "Re-read docs/host.md at the leaf 77 candidate: it says the plug-in tells a parent when a role agent's turn ended without a hand-off, which still holds; the plug-in's turn-end log gained a parentLine field the document does not describe and does not contradict. Re-read after sync 3 on master e3019ece: 261130-FEA's changes to the page (starts from the dashboard only, one tool server bound to each start, no harness registration) describe no turn-end line and contradict none of the statements above.",
+    "task": "261112-BUG-L77",
     "uncommitted": true
   },
   "document": "docs/host.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 28,
+  "revision": 30,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -26,7 +26,7 @@
       "path": "mcp/src/agents_remember/kernel/primitives/paseo_runtime_settings.py"
     },
     {
-      "blob": "0eaef8fb2966ce40738225cccbbb3814c89da5c5",
+      "blob": "e26559f9b9f90de45e6883302abde5e9a41d00bd",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/primitives/fresh_host.py"
     },
@@ -121,7 +121,7 @@
       "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/selection.ts"
     },
     {
-      "blob": "4955512944a504f1f5ae785bd0dac9de3757abe2",
+      "blob": "7e9e14bb51d024d9427f6b3ee1572f7ce712c4e4",
       "kind": "file",
       "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_log.ts"
     },
@@ -167,8 +167,8 @@
     },
     {
       "anchor": {
-        "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
-        "content": "sha256:e1f349edb3365ab10239f3616a70dd6a2d20f5c8ca28764fec9decfc0be49b40",
+        "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
+        "content": "sha256:818dc762739b1f13a4aa31512a62a0e2fc55b6191b3fc77b4019bbfcc74ff38a",
         "locator": {
           "end": 232,
           "kind": "line_range",
@@ -265,14 +265,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-28T13:45:45+01:00",
+    "at": "2026-12-01T01:15:50+01:00",
     "by": "agent",
     "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261125-DEP-L5",
-    "model": "gemini-4-neon-high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L77",
+    "model": "claude-opus-5-5",
     "role": "curator",
-    "seat": "1345d655-dba6-5cae-8bd2-12bc88257e85",
-    "task": "261125-DEP"
+    "seat": "8f9dc7e2-bc48-460d-95be-b540ce8d7ed2",
+    "task": "261112-BUG"
   }
 }

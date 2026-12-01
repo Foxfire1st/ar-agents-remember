@@ -3,7 +3,43 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "4955512944a504f1f5ae785bd0dac9de3757abe2",
+        "blob": "7e9e14bb51d024d9427f6b3ee1572f7ce712c4e4",
+        "content": "sha256:8d7c40b684c45110053bc7c0c0cd4b737488f77135dbe116f58486d9bd0f11b5",
+        "locator": {
+          "kind": "symbol",
+          "name": "TurnEndLogRow"
+        }
+      },
+      "id": "RLZ-A8CG7P",
+      "invariant": "INV-QJTQ98",
+      "origin": {
+        "handoffEntry": "BUG-R77@v1 §3",
+        "leaf": "261112-BUG-L77"
+      },
+      "rationale": "The row shape admits the optional parentLine field beside the fields rule 7 names.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "7e9e14bb51d024d9427f6b3ee1572f7ce712c4e4",
+        "content": "sha256:c8e3036e899b9fbb8a43c25e286b62bd516f13c42f5b56e22c950b4976e830d8",
+        "locator": {
+          "kind": "symbol",
+          "name": "withoutParentLine"
+        }
+      },
+      "id": "RLZ-AJ522R",
+      "invariant": "INV-QJTQ98",
+      "origin": {
+        "handoffEntry": "BUG-R77@v1 §3",
+        "leaf": "261112-BUG-L77"
+      },
+      "rationale": "Marks a turn-end row with parentLine \"none\", the one field that says the parent was sent no line.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "7e9e14bb51d024d9427f6b3ee1572f7ce712c4e4",
         "content": "sha256:4c2febb4ae9a7135a8e0c1992581ca0f9bb4f678ca08f21e9a526cdda411d31c",
         "locator": {
           "kind": "symbol",
@@ -26,10 +62,38 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4955512944a504f1f5ae785bd0dac9de3757abe2",
-            "content": "sha256:4714844e3ee4695f693bc14a216317e56011de34579f08d54aec87b07a322109",
+            "blob": "7e9e14bb51d024d9427f6b3ee1572f7ce712c4e4",
+            "content": "sha256:86d238d137c4bad964c0990383d924a78261565104cfd57ba1a0f94eb52951a8",
             "locator": {
               "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "A row may carry `parentLine: \"none\"`, set by `withoutParentLine`, to say that the end gave its parent no line.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7e9e14bb51d024d9427f6b3ee1572f7ce712c4e4",
+            "content": "sha256:c8e3036e899b9fbb8a43c25e286b62bd516f13c42f5b56e22c950b4976e830d8",
+            "locator": {
+              "kind": "symbol",
+              "name": "withoutParentLine"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "7e9e14bb51d024d9427f6b3ee1572f7ce712c4e4",
+            "content": "sha256:b9b1edd3e74aa6130bca2feb5b5a02f2ee94f8075b75cf55345bc8e8923f2fd6",
+            "locator": {
+              "end": 40,
+              "kind": "line_range",
+              "start": 24
             }
           },
           "kind": "code"

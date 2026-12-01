@@ -4,7 +4,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "411af9bcc0ee7e14580f70910fd96aec495deefc",
+        "blob": "01be7c6240c30a85839123e84e39656b517eff10",
         "content": "sha256:7a3de4ee03db69a68bb7bed2d91817592aca3d20f0cb22440f1a885e41f46635",
         "locator": {
           "kind": "symbol",
@@ -22,7 +22,7 @@
     },
     {
       "anchor": {
-        "blob": "411af9bcc0ee7e14580f70910fd96aec495deefc",
+        "blob": "01be7c6240c30a85839123e84e39656b517eff10",
         "content": "sha256:5b3730cf58e1473a47c87533c76e443d291cf1b1603775ac37bd189520cc6443",
         "locator": {
           "kind": "symbol",
@@ -40,25 +40,24 @@
     },
     {
       "anchor": {
-        "blob": "411af9bcc0ee7e14580f70910fd96aec495deefc",
-        "content": "sha256:ce7afe7a2c98da194eacfd8b0c70bcd1cc86e033855db28325a12cfa834e484e",
+        "blob": "01be7c6240c30a85839123e84e39656b517eff10",
+        "content": "sha256:52ae32e6a2dbcd8c11f672e1b5d0a80097b74eb416a9efe6eb149949c8aa18ec",
         "locator": {
-          "kind": "symbol",
-          "name": "second_copy_loaded"
+          "kind": "file"
         }
       },
-      "id": "RLZ-D5PVDQ",
-      "invariant": "INV-HFREW1",
+      "id": "RLZ-DRD8Z5",
+      "invariant": "INV-0GPNBS",
       "origin": {
-        "handoffEntry": "MIK-R132@v1 rule 5",
-        "leaf": "260928-MIK-L113"
+        "handoffEntry": "E-0GPNBS",
+        "leaf": "261130-FEA-L1"
       },
-      "rationale": "Reads the launch receipt: a second copy is loaded where the agent carries the task server and no record of the host's mode keeps the other out.",
+      "rationale": "The Bootstrap answer names the started seat and the dashboard address only when the origin answers.",
       "role": "primary-authority"
     },
     {
       "anchor": {
-        "blob": "411af9bcc0ee7e14580f70910fd96aec495deefc",
+        "blob": "01be7c6240c30a85839123e84e39656b517eff10",
         "content": "sha256:612ca20a5d158914f857d2d18b07ebb7fb80289f46eb95aef6e11822b7d4a56d",
         "locator": {
           "kind": "symbol",
@@ -76,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "411af9bcc0ee7e14580f70910fd96aec495deefc",
+        "blob": "01be7c6240c30a85839123e84e39656b517eff10",
         "content": "sha256:7781bfcbcbdf5f6706a7e352e24f8ab303f89836ba57b562ec6410dc1480f2bc",
         "locator": {
           "kind": "symbol",
@@ -94,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "411af9bcc0ee7e14580f70910fd96aec495deefc",
+        "blob": "01be7c6240c30a85839123e84e39656b517eff10",
         "content": "sha256:fcb9199bf1b2a0c593c157799034494f393d5dac61995270667e5c72fd5bd361",
         "locator": {
           "kind": "symbol",
@@ -109,6 +108,23 @@
       },
       "rationale": "Reads the host state for the recorded agent, reports an unreachable read, and refuses an archived or missing agent without creating a replacement for that request.",
       "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "01be7c6240c30a85839123e84e39656b517eff10",
+        "content": "sha256:52ae32e6a2dbcd8c11f672e1b5d0a80097b74eb416a9efe6eb149949c8aa18ec",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-VP3VPF",
+      "invariant": "INV-EMEW6K",
+      "origin": {
+        "handoffEntry": "E-EMEW6K",
+        "leaf": "261130-FEA-L1"
+      },
+      "rationale": "The start answer carries the receipt warning.",
+      "role": "presentation"
     }
   ],
   "references": {
@@ -117,12 +133,10 @@
       "targets": [
         {
           "anchor": {
-            "blob": "411af9bcc0ee7e14580f70910fd96aec495deefc",
-            "content": "sha256:612ca20a5d158914f857d2d18b07ebb7fb80289f46eb95aef6e11822b7d4a56d",
+            "blob": "01be7c6240c30a85839123e84e39656b517eff10",
+            "content": "sha256:52ae32e6a2dbcd8c11f672e1b5d0a80097b74eb416a9efe6eb149949c8aa18ec",
             "locator": {
-              "end": 113,
-              "kind": "line_range",
-              "start": 23
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -134,7 +148,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "db98b24ece4db859be7ae59e4702eb4aacbc9f9e",
+            "blob": "08f73604be1d5983fb54570ca5a5850cbd5f5ff4",
             "content": "sha256:482394491c5ccfc71c75ec8a1d8cf243273b23a4cb06930b267e4f0a43d713b0",
             "locator": {
               "kind": "symbol",
@@ -185,38 +199,10 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ed67a8139e3c2333b37f39992a46802e3aa0397a",
-            "content": "sha256:848e228dcfbf37a58064be066e884e709befe8a1a199f2e1bbe475981e604e29",
+            "blob": "01be7c6240c30a85839123e84e39656b517eff10",
+            "content": "sha256:52ae32e6a2dbcd8c11f672e1b5d0a80097b74eb416a9efe6eb149949c8aa18ec",
             "locator": {
-              "end": 73,
-              "kind": "line_range",
-              "start": 13
-            },
-            "path": "mcp/src/agents_remember/cli/role_activity.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "110905c498c836b76b43e94314dcb569d93e3749",
-            "content": "sha256:5138e5f113d4e09a9b6ceee2d12d71de2e2dae51bc4b548dc9bf57e504d8bf12",
-            "locator": {
-              "end": 249,
-              "kind": "line_range",
-              "start": 149
-            },
-            "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "411af9bcc0ee7e14580f70910fd96aec495deefc",
-            "content": "sha256:335301dc67e6a6ce25d1e76d95073f50c01b78998c766e879349f05afade47e3",
-            "locator": {
-              "end": 87,
-              "kind": "line_range",
-              "start": 1
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -228,12 +214,10 @@
       "targets": [
         {
           "anchor": {
-            "blob": "411af9bcc0ee7e14580f70910fd96aec495deefc",
-            "content": "sha256:612ca20a5d158914f857d2d18b07ebb7fb80289f46eb95aef6e11822b7d4a56d",
+            "blob": "01be7c6240c30a85839123e84e39656b517eff10",
+            "content": "sha256:52ae32e6a2dbcd8c11f672e1b5d0a80097b74eb416a9efe6eb149949c8aa18ec",
             "locator": {
-              "end": 113,
-              "kind": "line_range",
-              "start": 23
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -245,52 +229,25 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d6c0ae916100f439f62d8cf495f81de8c6c65f65",
-            "content": "sha256:8f4d5dc8ecad59350b1ae8c913671857ea4507e587bf168da472c9deb9ffb131",
+            "blob": "01be7c6240c30a85839123e84e39656b517eff10",
+            "content": "sha256:52ae32e6a2dbcd8c11f672e1b5d0a80097b74eb416a9efe6eb149949c8aa18ec",
             "locator": {
               "kind": "file"
-            },
-            "path": "mcp/tests/test_mik_r196_bootstrap_delivery.py"
+            }
           },
-          "kind": "test"
+          "kind": "code"
         }
       ]
     },
     "8": {
-      "note": "Dashboard publication requires the owner/origin result; host chat independently derives its route from embed, reported server id and receipt agent id without an HTTP chat-page probe.",
+      "note": "Dashboard publication requires the owner/origin result; host chat independently derives its route from embed, reported server id and receipt agent id without an HTTP chat-page probe.\n\nAnchor: dashboard_address_for",
       "targets": [
         {
           "anchor": {
-            "blob": "3f1ec695e5131272c4180270ee35efa6b5ff40fa",
-            "content": "sha256:637fde14e767a78cb86fe2ce679d961415dda1a3f3e3f7fa821f305676d57911",
+            "blob": "01be7c6240c30a85839123e84e39656b517eff10",
+            "content": "sha256:52ae32e6a2dbcd8c11f672e1b5d0a80097b74eb416a9efe6eb149949c8aa18ec",
             "locator": {
-              "kind": "symbol",
-              "name": "dashboard_address_for"
-            },
-            "path": "mcp/src/agents_remember/cli/dashboard_address.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "3f1ec695e5131272c4180270ee35efa6b5ff40fa",
-            "content": "sha256:53239494da66b4ef460dc4a4a4e13e8f370130c0a50808d331accb2f112b17c5",
-            "locator": {
-              "kind": "symbol",
-              "name": "chat_address_for"
-            },
-            "path": "mcp/src/agents_remember/cli/dashboard_address.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "411af9bcc0ee7e14580f70910fd96aec495deefc",
-            "content": "sha256:ad95058fbcf856b0e4b52dafe052aa9d252ef588543e0131c13ff6e5fa16751c",
-            "locator": {
-              "end": 112,
-              "kind": "line_range",
-              "start": 94
+              "kind": "file"
             }
           },
           "kind": "code"

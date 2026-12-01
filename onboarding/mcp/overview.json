@@ -3020,14 +3020,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
-            "content": "sha256:5d18007d7c41c667d4f32c74f467bcdf21f4b9af3e1997092a65ba673d4e9bab",
+            "blob": "08f73604be1d5983fb54570ca5a5850cbd5f5ff4",
+            "content": "sha256:a6198ce06fef8f794174175568d9e8c518f5f83cc34e7e777540bc3e5539d3da",
             "locator": {
-              "end": 853,
-              "kind": "line_range",
-              "start": 834
+              "kind": "file"
             },
-            "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+            "path": "mcp/src/agents_remember/cli/paseo_role_start.py"
           },
           "kind": "code"
         }
@@ -3527,7 +3525,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "110905c498c836b76b43e94314dcb569d93e3749",
+            "blob": "86f794f82bc27536b1d7f05de3eee699e14fcfe7",
             "content": "sha256:1600ec17021e147bf20fddc989bd7f8305aba43470f5810c182f7b6a6db24f75",
             "locator": {
               "kind": "symbol",
@@ -3660,7 +3658,7 @@
         },
         {
           "anchor": {
-            "blob": "110905c498c836b76b43e94314dcb569d93e3749",
+            "blob": "86f794f82bc27536b1d7f05de3eee699e14fcfe7",
             "content": "sha256:d170f7faed8a438bfc3895cff2b0b41ae9a716a66b62109c14cd6bfd4450230c",
             "locator": {
               "kind": "symbol",
@@ -3713,14 +3711,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b3017688eb1bbdc4729ef8af8ea0d5c5e397212f",
-            "content": "sha256:810677752676f694684b07c7dc3df4836c4d62102c81aaf6a0411d11c1fe3669",
+            "blob": "08f73604be1d5983fb54570ca5a5850cbd5f5ff4",
+            "content": "sha256:a6198ce06fef8f794174175568d9e8c518f5f83cc34e7e777540bc3e5539d3da",
             "locator": {
-              "end": 126,
-              "kind": "line_range",
-              "start": 89
+              "kind": "file"
             },
-            "path": "mcp/src/agents_remember/cli/role_launch_outcome.py"
+            "path": "mcp/src/agents_remember/cli/paseo_role_start.py"
           },
           "kind": "code"
         }
@@ -4944,7 +4940,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "31501ff29c4aa9f156fb2187c93ce7401f4fdb2a",
+            "blob": "07d02575edccfd72cf447b3de11c54abfe891124",
             "content": "sha256:c66af9c85cd326f4a585ffaf27da472e2b8490f9b8ccc51ed0f0e125ca59bfbd",
             "locator": {
               "kind": "symbol",
@@ -5058,53 +5054,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e46f280c0ee70f5f2fdce299c6493e9280827c3a",
-            "content": "sha256:6acd83ced086f30d7aacea896e63e62c9fab1667c93a0cb50604ab9675afc52b",
+            "blob": "08f73604be1d5983fb54570ca5a5850cbd5f5ff4",
+            "content": "sha256:a6198ce06fef8f794174175568d9e8c518f5f83cc34e7e777540bc3e5539d3da",
             "locator": {
-              "end": 160,
-              "kind": "line_range",
-              "start": 85
+              "kind": "file"
             },
-            "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "0554881d5c79e63acbf12acfb1e13cb65cdbe98d",
-            "content": "sha256:0570e65b14ca8d8a261e2abf430c428c0249c35c5d5f2744e1cea8eba02eec67",
-            "locator": {
-              "end": 61,
-              "kind": "line_range",
-              "start": 24
-            },
-            "path": "mcp/src/agents_remember/cli/paseo_catalog_features.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "31501ff29c4aa9f156fb2187c93ce7401f4fdb2a",
-            "content": "sha256:5fe191cf7114f08dbe30c2f5ed30949cf9bfa98a663431f88b23d042f350baba",
-            "locator": {
-              "end": 232,
-              "kind": "line_range",
-              "start": 217
-            },
-            "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "7c5533926f11113ddb2cc813604988d2f775292f",
-            "content": "sha256:9507f194f1fcd5aef67148991aa444ab80f8cd3917b081a28f8e384489751e57",
-            "locator": {
-              "end": 83,
-              "kind": "line_range",
-              "start": 49
-            },
-            "path": "dashboard/src/cockpit/roleChatModelOptions.ts"
+            "path": "mcp/src/agents_remember/cli/paseo_role_start.py"
           },
           "kind": "code"
         }
@@ -5507,92 +5462,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c812eb84e3b5c0f807f8f76389156aa1a5c1986f",
-            "content": "sha256:149fd7443497f82afe499c25f7426673b51f3d61b82458272b1a7dcbef842541",
+            "blob": "08f73604be1d5983fb54570ca5a5850cbd5f5ff4",
+            "content": "sha256:a6198ce06fef8f794174175568d9e8c518f5f83cc34e7e777540bc3e5539d3da",
             "locator": {
-              "end": 74,
-              "kind": "line_range",
-              "start": 60
+              "kind": "file"
             },
-            "path": "mcp/src/agents_remember/cli/role_start_execution.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
-            "content": "sha256:662e6d32322a753e5c484e498378c84da0be2ec6adff9ef19279915b30bd2693",
-            "locator": {
-              "end": 231,
-              "kind": "line_range",
-              "start": 225
-            },
-            "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "cb9e560291de989692e3124f74421da1d1fd592a",
-            "content": "sha256:45c14a3a984936634088d098d4a94d833017537623d05eb3b0e925b88ad1846d",
-            "locator": {
-              "end": 88,
-              "kind": "line_range",
-              "start": 71
-            },
-            "path": "mcp/src/agents_remember/cli/role_step_up.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "ea658dc71d32bc3e38d448dc67af8b4c42c14d04",
-            "content": "sha256:194d1b7b154648b320a7be0b7e0f5e63bfed7f43d41e01ee812d9781c1bb81fb",
-            "locator": {
-              "end": 377,
-              "kind": "line_range",
-              "start": 356
-            },
-            "path": "mcp/src/agents_remember/kernel/agentic_settings.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "e46f280c0ee70f5f2fdce299c6493e9280827c3a",
-            "content": "sha256:9cf4969d72e6b64d7baa6fd0fa8a90b07965987e21e11e707f22bfdd4532121d",
-            "locator": {
-              "end": 372,
-              "kind": "line_range",
-              "start": 356
-            },
-            "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "e46f280c0ee70f5f2fdce299c6493e9280827c3a",
-            "content": "sha256:5f67a7a9003eb64471e805484105c55d118baff4839f8c2c587757c886b68262",
-            "locator": {
-              "end": 441,
-              "kind": "line_range",
-              "start": 434
-            },
-            "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "e46f280c0ee70f5f2fdce299c6493e9280827c3a",
-            "content": "sha256:97504366f9da7c1af4b264edb05eef9a592df204edfeb099162bb6467753cb62",
-            "locator": {
-              "end": 561,
-              "kind": "line_range",
-              "start": 539
-            },
-            "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
+            "path": "mcp/src/agents_remember/cli/paseo_role_start.py"
           },
           "kind": "code"
         }
@@ -5827,40 +5702,17 @@
       ]
     },
     "428": {
-      "note": "Opening brief identity self-check and Paseo plugin `IDENTITY MISMATCH:` turn-end interception forward the verbatim mismatch line directly to the parent without waking the seat. [428]",
+      "note": "Opening brief identity self-check and Paseo plugin `IDENTITY MISMATCH:` turn-end interception forward the verbatim mismatch line directly to the parent without waking the seat.",
       "targets": [
         {
           "anchor": {
-            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
-            "content": "sha256:26aa64613d7dbe6f92ad3f3f232a03335abf21895b01ea6259cab1d0032fbc46",
+            "blob": "8bb66d64687e9b95372e22b9ce82035120634e1f",
+            "content": "sha256:bba3b39f5251b15bb670d979b61c4688206e0f8d40d99bf1687117acce6a18c6",
             "locator": {
-              "end": 2721,
-              "kind": "line_range",
-              "start": 2563
+              "kind": "symbol",
+              "name": "noteTurnEnded"
             },
             "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "62d50f1ffe4dc49949fef12de8be2ee6275ec28d",
-            "content": "sha256:7acff34407a927a358240bbc657b1568a4a839122bf9c9e72859bb7d475e1ca8",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/cli/role_brief_message.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "cb6055b074ff090db41960cb498070113888327f",
-            "content": "sha256:5118cf72fd6930015385ff8c3dafcd696238176062c4b261f57c5c6454081336",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/identity_mismatch.ts"
           },
           "kind": "code"
         }
@@ -5871,12 +5723,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8e5bcccd11db4589ffcdabaa3c9bc264604ad662",
-            "content": "sha256:1d496532047205cb3d4f46e627e5e83af6daa68c66a75330a27c9d02a663e97e",
+            "blob": "08f73604be1d5983fb54570ca5a5850cbd5f5ff4",
+            "content": "sha256:a6198ce06fef8f794174175568d9e8c518f5f83cc34e7e777540bc3e5539d3da",
             "locator": {
               "kind": "file"
             },
-            "path": "mcp/src/agents_remember/package_data/runtime/docs/tool-details.md"
+            "path": "mcp/src/agents_remember/cli/paseo_role_start.py"
           },
           "kind": "code"
         }

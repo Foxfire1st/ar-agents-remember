@@ -426,51 +426,10 @@
         {
           "anchor": {
             "blob": "e46f280c0ee70f5f2fdce299c6493e9280827c3a",
-            "content": "sha256:d16bc71d6303aa5a00460a328603f5f639f171cd419466763c2f57169e3c1f8f",
+            "content": "sha256:912c36d4223452b823eba0b48b08c5a1027246173ea2cbdfe70417ea3e175b7c",
             "locator": {
-              "end": 155,
-              "kind": "line_range",
-              "start": 85
+              "kind": "file"
             }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "0554881d5c79e63acbf12acfb1e13cb65cdbe98d",
-            "content": "sha256:0570e65b14ca8d8a261e2abf430c428c0249c35c5d5f2744e1cea8eba02eec67",
-            "locator": {
-              "end": 61,
-              "kind": "line_range",
-              "start": 24
-            },
-            "path": "mcp/src/agents_remember/cli/paseo_catalog_features.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "31501ff29c4aa9f156fb2187c93ce7401f4fdb2a",
-            "content": "sha256:5fe191cf7114f08dbe30c2f5ed30949cf9bfa98a663431f88b23d042f350baba",
-            "locator": {
-              "end": 232,
-              "kind": "line_range",
-              "start": 217
-            },
-            "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "7c5533926f11113ddb2cc813604988d2f775292f",
-            "content": "sha256:9507f194f1fcd5aef67148991aa444ab80f8cd3917b081a28f8e384489751e57",
-            "locator": {
-              "end": 83,
-              "kind": "line_range",
-              "start": 49
-            },
-            "path": "dashboard/src/cockpit/roleChatModelOptions.ts"
           },
           "kind": "code"
         }
@@ -540,14 +499,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "110905c498c836b76b43e94314dcb569d93e3749",
-            "content": "sha256:6e1e9914f4cc0d0fbe3a0f34fc74430708e260aa16b1b528ff2fca05686bbe4f",
+            "blob": "e46f280c0ee70f5f2fdce299c6493e9280827c3a",
+            "content": "sha256:912c36d4223452b823eba0b48b08c5a1027246173ea2cbdfe70417ea3e175b7c",
             "locator": {
-              "end": 702,
-              "kind": "line_range",
-              "start": 680
-            },
-            "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
+              "kind": "file"
+            }
           },
           "kind": "code"
         }

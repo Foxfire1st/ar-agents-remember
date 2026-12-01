@@ -33,10 +33,12 @@ This is candidate-source onboarding, not execution, CODE/MEMORY acceptance, serv
 
 
 
+
 - The launcher model restores the saved taskless request ID, pending flag and override with a trimmed reason. Investigator retains its original storage slot. [3]
 
 
 
 
 - The same start-only reason enters saved retry payload and POST body. [4]
+
 - The configured Step up button sends canonical document scope and a trimmed nonblank reason. The status shows the host’s observed mode when present and uses the requested choice’s provenance in hover. Without an observation it labels the mode unreported. [5]

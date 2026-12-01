@@ -38,4 +38,5 @@ A prior selection is retained while an alternative remains configured, not an im
 - Test source keeps record-only checks and the memory sequence independent. [6]
 
 
+
 - The alternative row supplies defaults on its effective harness without inheriting the original mode. Final resolution takes an explicit launcher mode first and omits mode when no applicable named mode or known advertised default exists. The Step up button sends scope and reason without agent override. [7]

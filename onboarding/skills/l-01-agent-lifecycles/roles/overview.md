@@ -200,6 +200,8 @@ The Curator authors knowledge and supporting judgments while the product owns wr
 
 
 
+
+
 - The capsule vocabulary holds nine roles — architect, orchestrator, manager, worker, curator, reviewer, consolidator, investigator and bootstrap — the same set the launcher can select; the launcher also accepts the system-specialist alias. [12]
 
 
@@ -272,6 +274,8 @@ The Curator authors knowledge and supporting judgments while the product owns wr
 
 
 - Stage boundaries, the settings-owned review budget, local working-child waits and recorded approval duties are carried by the role instruction sources, for example the Manager's stop list. [28]
+
+
 
 
 

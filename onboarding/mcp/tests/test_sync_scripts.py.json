@@ -210,8 +210,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2da604ccdc7941168ce368bca7cdd92d772e6882",
-            "content": "sha256:022c6fe20343985d61f41926efb01b2bba669a8bba3c9536b1c50a402d745232",
+            "blob": "bc52f16503ce216a306df85b82d5d2acec9a4323",
+            "content": "sha256:2eeb2a739d6dfab999d32ed39d609994149ca57665b8e56d23a655e802b8883a",
             "locator": {
               "kind": "symbol",
               "name": "OWED_STATEMENTS"

@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "fec7d543368e851f88ac988bbc18de48032aa82d",
-    "commit": "b853e12db84bca08e474dadb3629a75b05c49624",
+    "codeTree": "a449006453aa3f03806efc553240200f6daa7482",
+    "commit": "757ddbffc0020237d662492f47e4986585e8667f",
     "role": "curator",
-    "statement": "Re-read docs/guides/use-external-memory.md after the commit check's stash recovery change: its Commit-Check-Pass trailer and hook-absence account still match landing_commit_check.py.",
-    "task": "261112-BUG-L78",
+    "statement": "Audited docs/guides/use-external-memory.md at this leaf's candidate: the guide now reaches Bootstrap through the Bootstrap start.",
+    "task": "261130-FEA-L1",
     "uncommitted": true
   },
   "document": "docs/guides/use-external-memory.md",
@@ -65,16 +65,5 @@
       "kind": "file",
       "path": "mcp/src/agents_remember/application/worktree_tool_requests.py"
     }
-  ],
-  "writer": {
-    "at": "2026-11-30T23:39:00+01:00",
-    "by": "agent",
-    "effort": "high",
-    "harness": "claude",
-    "leaf": "261112-BUG-L78",
-    "model": "claude-opus-5-5",
-    "role": "curator",
-    "seat": "6a165187-1b29-4575-aa3e-2c0369343be8",
-    "task": "261112-BUG"
-  }
+  ]
 }

@@ -10,16 +10,15 @@
   "deferrals": [
     {
       "condition": {
-        "file": "docs/concepts.md",
-        "note": "Re-deferred until the Concepts-level held-seat wording or its carrier changes; the prewarm paragraph did not touch it."
+        "file": "docs/concepts.md"
       },
-      "createdAt": "2026-11-29T17:35:31.755135Z",
-      "createdByLeaf": "261128-LRL-L5",
-      "fileBlob": "bc96955b384042546e380f9fa5e29ed37268e5a8",
-      "id": "DFR-H63EZQ",
+      "createdAt": "2026-11-30T23:13:32.056125Z",
+      "createdByLeaf": "261130-FEA-L1",
+      "fileBlob": "5e7fd21df5d72efb60e82256b57f826f57505013",
+      "id": "DFR-GAXYQ0",
       "owner": "261112-BUG",
       "passage": "docs/concepts.md ### Held lines 677-683: the held Option C wording still says the role agent 'exists in the host'.",
-      "reason": "The Concepts-level wording that hides the index-detail split still stands; LRL-R05 added the prewarm sentence, which does not remove the deferred Option C wording gap."
+      "reason": "The line sync moved docs/concepts.md; re-defer the known passage onto the current candidate blob without editing it. The prior task's confirmation stands."
     }
   ],
   "document": "docs/concepts.md",
@@ -32,7 +31,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 40,
+  "revision": 42,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -483,15 +482,15 @@
     }
   ],
   "writer": {
-    "at": "2026-11-29T18:35:29+01:00",
+    "at": "2026-12-01T00:13:30+01:00",
     "by": "agent",
     "effort": "unknown",
     "harness": "hermes",
-    "leaf": "261128-LRL-L5",
-    "model": "deepseek:deepseek-flash",
+    "leaf": "261130-FEA-L1",
+    "model": "opencode-go:deepseek-v4.1-flash",
     "role": "curator",
-    "seat": "912e9c99-e045-5062-9cca-43c4e837cf08",
-    "task": "261128-LRL",
+    "seat": "b53eb1fd-a9e5-4799-b90b-95cb3d71fb90",
+    "task": "261130-FEA",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"
     }

@@ -1,0 +1,58 @@
+{
+  "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/parent_line_policy.ts",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "79efce3ed0091a2aa85406c3036cc1f0f2c9eeb9",
+        "content": "sha256:1eedf80842c3965e2057ab5db25261168703d13e325a2742899b5ce8ed27a7d3",
+        "locator": {
+          "kind": "symbol",
+          "name": "leftAloneEndOwesLine"
+        }
+      },
+      "id": "RLZ-RA3RPW",
+      "invariant": "INV-QN22D9",
+      "origin": {
+        "handoffEntry": "BUG-R77@v1 §2",
+        "leaf": "261112-BUG-L77"
+      },
+      "rationale": "Decides, for an end the plugin leaves alone, whether the parent still gets the line: only a turn that did not complete, or one the host facts cannot judge and that holds no hand-off.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "A permission wait owes no line, a turn that did not complete owes it, and any other left-alone end owes it only when host facts are unavailable and the turn holds no hand-off.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "79efce3ed0091a2aa85406c3036cc1f0f2c9eeb9",
+            "content": "sha256:1eedf80842c3965e2057ab5db25261168703d13e325a2742899b5ce8ed27a7d3",
+            "locator": {
+              "kind": "symbol",
+              "name": "leftAloneEndOwesLine"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Every case of the rule is exercised through the real turn-end decision, each no-line end with its row.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "dc0c4ced9d19c7705a439bd48e7a61c2914c607c",
+            "content": "sha256:d252f62955e4f090d9effcc7b589adc7fde29b8c87ac417ee550bcb7d7749a50",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.test.ts"
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

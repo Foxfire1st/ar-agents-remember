@@ -1,0 +1,111 @@
+{
+  "path": "mcp/src/agents_remember/cli/role_launch_second_copy.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "9de4876a21a4398f633e5f39956bd554f0b31938",
+        "content": "sha256:041231683ceead6dc11a18dc77b12a2f367e1c4d2f1b4870975273bd07d5be28",
+        "locator": {
+          "kind": "symbol",
+          "name": "second_copy_loaded"
+        }
+      },
+      "id": "RLZ-1SNG7F",
+      "invariant": "INV-HFREW1",
+      "origin": {
+        "handoffEntry": "E-HFREW1-REAL",
+        "leaf": "261130-FEA-L1"
+      },
+      "rationale": "The finding reads the launch's exclusion or ACP record and treats an absent record as loaded.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "9de4876a21a4398f633e5f39956bd554f0b31938",
+        "content": "sha256:041231683ceead6dc11a18dc77b12a2f367e1c4d2f1b4870975273bd07d5be28",
+        "locator": {
+          "kind": "symbol",
+          "name": "second_copy_loaded"
+        }
+      },
+      "id": "RLZ-CK0PCM",
+      "invariant": "INV-EMEW6K",
+      "origin": {
+        "handoffEntry": "E-EMEW6K",
+        "leaf": "261130-FEA-L1"
+      },
+      "rationale": "The finding follows the launch record and admits the ACP instruction as proof the copy is kept out.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "9de4876a21a4398f633e5f39956bd554f0b31938",
+        "content": "sha256:5688d56f474524eb1d54d9ae4b8461aec1749d072849cc13565351915626dee3",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-MRKRTV",
+      "invariant": "INV-EMEW6K",
+      "origin": {
+        "handoffEntry": "E-EMEW6K",
+        "leaf": "261130-FEA-L1"
+      },
+      "rationale": "The module owns the receipt-derived warning text.",
+      "role": "support"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "The second-copy finding follows the launch's exclusion or ACP record and treats an absent record as loaded.\n\nAnchor: `def second_copy_loaded`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9de4876a21a4398f633e5f39956bd554f0b31938",
+            "content": "sha256:041231683ceead6dc11a18dc77b12a2f367e1c4d2f1b4870975273bd07d5be28",
+            "locator": {
+              "end": 42,
+              "kind": "line_range",
+              "start": 21
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "An ACP session's instruction keeps the harness registration out without an exclusion record.\n\nAnchor: `instruction.get(\"acp\") is True`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9de4876a21a4398f633e5f39956bd554f0b31938",
+            "content": "sha256:118d585a5e1590a3390d7fcbef12edb221290faa5d298287dbb18d93e043e4dd",
+            "locator": {
+              "end": 41,
+              "kind": "line_range",
+              "start": 37
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "The warning names the registration as not needed and advises its removal.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9de4876a21a4398f633e5f39956bd554f0b31938",
+            "content": "sha256:ba44f44ebc770d3c6c79f8dd93bc12b3ab5b326ff6a5ff2b189f95a65c9501d2",
+            "locator": {
+              "kind": "symbol",
+              "name": "SECOND_COPY_WARNING"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

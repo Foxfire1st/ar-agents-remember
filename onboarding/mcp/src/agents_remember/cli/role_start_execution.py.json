@@ -4,8 +4,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "c812eb84e3b5c0f807f8f76389156aa1a5c1986f",
-        "content": "sha256:82a96c4dbd5bb7047f2111ac575f896490c3ce7dc81f4c7311db4ba5ca729b9a",
+        "blob": "5adf4518e53f5f3cc54dc2162303e5c4f8328247",
+        "content": "sha256:d093358c1dc78d11128582a08d297bfb5e3312514d9f9ada2812335f936e93c0",
         "locator": {
           "kind": "symbol",
           "name": "start_execution"
@@ -23,12 +23,12 @@
   ],
   "references": {
     "1": {
-      "note": "Exact replay precedes fresh preparation (including `owning_architect_id` lookup for a parented Manager) and validated successor reservation.\n\nAnchor: `start_execution`",
+      "note": "Exact replay precedes fresh preparation (including `owning_architect_id` lookup for a parented Manager) and validated successor reservation.",
       "targets": [
         {
           "anchor": {
-            "blob": "c812eb84e3b5c0f807f8f76389156aa1a5c1986f",
-            "content": "sha256:10ba92e3c722b278f48343455ab01be420a26893162233617bf51fde1056b80c",
+            "blob": "5adf4518e53f5f3cc54dc2162303e5c4f8328247",
+            "content": "sha256:86889a6ee90c89c4bd6ea5f9f8e4d2cc2a71dbada8cff004b4aebbcc3a1ffad1",
             "locator": {
               "kind": "file"
             }

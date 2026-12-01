@@ -87,6 +87,7 @@ A result added to an operation projection uses the shared envelope binder so the
 
 - The direct recovery handler continues its admitted generation inline and settles a completed closing receipt. [5]
 
+
 - The public tool table describes absent, matching and stale generation cases and the replacement calls. [6]
 - The operation journal guide describes inline closeout, the historical audit record and generation-bound controls. [7]
 - The integration guide describes the inline call and its lack of an operation journal record. [8]

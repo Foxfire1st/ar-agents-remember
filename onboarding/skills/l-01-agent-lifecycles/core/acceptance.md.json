@@ -3,7 +3,26 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "cc7256c264f26cfec9ea56dae7ad2ffb6f0136bb",
+        "blob": "dfc9f81a10975d1ad14360b725c27453103c5de4",
+        "content": "sha256:d04906d8b71911fa112e5f42c2b0fb1a7ffa1e8fa839a560c3c65a04daa5dfe3",
+        "locator": {
+          "end": 14,
+          "kind": "line_range",
+          "start": 14
+        }
+      },
+      "id": "RLZ-11DFF9",
+      "invariant": "INV-X3PCSC",
+      "origin": {
+        "handoffEntry": "BUG-R77@v1 §5",
+        "leaf": "261112-BUG-L77"
+      },
+      "rationale": "The canonical relay paragraph every role reads names which ends reach the owner.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "dfc9f81a10975d1ad14360b725c27453103c5de4",
         "content": "sha256:fb025a200afe6ac8d334342fcb121c2933cc522c599a350fcf66a0842e600f0d",
         "locator": {
           "end": 39,
@@ -22,7 +41,7 @@
     },
     {
       "anchor": {
-        "blob": "cc7256c264f26cfec9ea56dae7ad2ffb6f0136bb",
+        "blob": "dfc9f81a10975d1ad14360b725c27453103c5de4",
         "content": "sha256:94a4ae742f4467090aaba6a711f66c8677be6c4be239447798097b312cc5f88b",
         "locator": {
           "end": 60,
@@ -41,8 +60,8 @@
     },
     {
       "anchor": {
-        "blob": "cc7256c264f26cfec9ea56dae7ad2ffb6f0136bb",
-        "content": "sha256:579904c9e64af0329dc249bcd3d95cf7af4e306321f1ffce0dca1a3f89dd41af",
+        "blob": "dfc9f81a10975d1ad14360b725c27453103c5de4",
+        "content": "sha256:9e48aff21a6f46631511d0fdbe0917765b26b91f339231ac98f1e3ec87d2c4d5",
         "locator": {
           "kind": "file"
         }
@@ -58,7 +77,7 @@
     },
     {
       "anchor": {
-        "blob": "cc7256c264f26cfec9ea56dae7ad2ffb6f0136bb",
+        "blob": "dfc9f81a10975d1ad14360b725c27453103c5de4",
         "content": "sha256:4e09a45481d6041e1a4c45cbc141ebf65d7bc6d54a661ca84eefabad4cc40254",
         "locator": {
           "end": 18,
@@ -77,7 +96,7 @@
     },
     {
       "anchor": {
-        "blob": "cc7256c264f26cfec9ea56dae7ad2ffb6f0136bb",
+        "blob": "dfc9f81a10975d1ad14360b725c27453103c5de4",
         "content": "sha256:029282b960ad449b8bfde36bc5b46d81abb39232409b6d49031da6df26d36326",
         "locator": {
           "end": 24,
@@ -101,8 +120,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cc7256c264f26cfec9ea56dae7ad2ffb6f0136bb",
-            "content": "sha256:9cd80acee3a4afd36c9ea8fff7aea7a32943cb978c0fe7dc38663f57980d0de2",
+            "blob": "dfc9f81a10975d1ad14360b725c27453103c5de4",
+            "content": "sha256:d7c03289014eed954540c4500aa4ba29936a7d6ab73f020dbf0be33acd0f8c9c",
             "locator": {
               "end": 20,
               "kind": "line_range",
@@ -118,7 +137,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cc7256c264f26cfec9ea56dae7ad2ffb6f0136bb",
+            "blob": "dfc9f81a10975d1ad14360b725c27453103c5de4",
             "content": "sha256:a30bd0f4f975ce0eea8693f292d5b3478480d91614e324dd58653c76827763f3",
             "locator": {
               "end": 62,
@@ -135,7 +154,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cc7256c264f26cfec9ea56dae7ad2ffb6f0136bb",
+            "blob": "dfc9f81a10975d1ad14360b725c27453103c5de4",
             "content": "sha256:8618afe3b198e71d75ab81f676df6dcc629c16edc3bf9b3b41a772ac282cf6fa",
             "locator": {
               "end": 70,
@@ -152,7 +171,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cc7256c264f26cfec9ea56dae7ad2ffb6f0136bb",
+            "blob": "dfc9f81a10975d1ad14360b725c27453103c5de4",
             "content": "sha256:5b09e9550514fd926d498855ff4fc242ede87dc697df6a863bffe8f8ae7acb9d",
             "locator": {
               "end": 126,
@@ -169,7 +188,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cc7256c264f26cfec9ea56dae7ad2ffb6f0136bb",
+            "blob": "dfc9f81a10975d1ad14360b725c27453103c5de4",
             "content": "sha256:d2df7bfce82472f0486da721c1d51a2270011d9fc3013035ccc71bde788a8234",
             "locator": {
               "end": 35,
@@ -186,7 +205,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cc7256c264f26cfec9ea56dae7ad2ffb6f0136bb",
+            "blob": "dfc9f81a10975d1ad14360b725c27453103c5de4",
             "content": "sha256:475b017f5a8ae0388c03de2cc7ef5f023156af481b4957e071215f0da05053ab",
             "locator": {
               "end": 107,
@@ -203,7 +222,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cc7256c264f26cfec9ea56dae7ad2ffb6f0136bb",
+            "blob": "dfc9f81a10975d1ad14360b725c27453103c5de4",
             "content": "sha256:168a3a4ae452a875bf0429d49082f922c2a859356ba3eebaade01e74a57d97a0",
             "locator": {
               "end": 113,
@@ -247,12 +266,12 @@
       ]
     },
     "8": {
-      "note": "The host relays mechanical turn completion without inspecting acceptance artifacts.",
+      "note": "The host relays mechanical turn completion, and only the ends that concern the owner, without inspecting acceptance artifacts.",
       "targets": [
         {
           "anchor": {
-            "blob": "cc7256c264f26cfec9ea56dae7ad2ffb6f0136bb",
-            "content": "sha256:338e801d4df395f116683bc4df6bcc751d73d997dcc14699292fbeed9c3dd871",
+            "blob": "dfc9f81a10975d1ad14360b725c27453103c5de4",
+            "content": "sha256:85f15afd7ffdf76d6d0ece747c8dfd6baf1192247aeeb4553f78311a92983130",
             "locator": {
               "end": 20,
               "kind": "line_range",
@@ -268,7 +287,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cc7256c264f26cfec9ea56dae7ad2ffb6f0136bb",
+            "blob": "dfc9f81a10975d1ad14360b725c27453103c5de4",
             "content": "sha256:a141be6b67f3695edf4421cf4815de8c400b7f7597f53bd51fe0504b89b618e4",
             "locator": {
               "end": 33,

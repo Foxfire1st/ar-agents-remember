@@ -195,14 +195,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b0e0cf1a44defd5c3e9da0782332e05203a74936",
-            "content": "sha256:af3a43997e5a6d21aace827cc88ef71f98fde2ce4d8f10516965c75f6b090768",
+            "blob": "65597f52711773d7755f813da12995da8fc98197",
+            "content": "sha256:6e81a1abda3d5981e98e3af5de7c91d31dc79d2bf24edc50435eb5927d37a426",
             "locator": {
-              "end": 394,
-              "kind": "line_range",
-              "start": 390
-            },
-            "path": "docs/reference/mcp-tools.md"
+              "kind": "file"
+            }
           },
           "kind": "code"
         }

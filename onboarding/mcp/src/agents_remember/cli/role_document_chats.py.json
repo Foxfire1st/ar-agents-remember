@@ -270,31 +270,17 @@
       ]
     },
     "9": {
-      "note": "A bootstrap seat behind architect records is reached across pages, and naming the free agent answers with its own seat.",
+      "note": "A bootstrap seat behind architect records is reached across pages, and naming the free agent answers with its own seat.\n\nAnchor: test_a_bootstrap_seat_behind_architect_records_is_reached_across_pages",
       "targets": [
         {
           "anchor": {
-            "blob": "d6c0ae916100f439f62d8cf495f81de8c6c65f65",
-            "content": "sha256:de8d95b3b7ab1ac6a18cf4451b0f9e5071475db66e7dd36bdb8476d84b25c501",
+            "blob": "932147f1ec94bc0228c0709d7722b56a9ee1203c",
+            "content": "sha256:364b8e34ae15ef8188ebdb50655c6456846e0f6b1c8d7d43f34f328ad67f144a",
             "locator": {
-              "kind": "symbol",
-              "name": "test_a_bootstrap_seat_behind_architect_records_is_reached_across_pages"
-            },
-            "path": "mcp/tests/test_mik_r196_bootstrap_delivery.py"
+              "kind": "file"
+            }
           },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "d6c0ae916100f439f62d8cf495f81de8c6c65f65",
-            "content": "sha256:972b676de97753d3f8517f9522193c5c49df9786be1a9e0f5d042e228779a573",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_an_explicit_bootstrap_selection_answers_with_the_bootstrap_seat"
-            },
-            "path": "mcp/tests/test_mik_r196_bootstrap_delivery.py"
-          },
-          "kind": "test"
+          "kind": "code"
         }
       ]
     }

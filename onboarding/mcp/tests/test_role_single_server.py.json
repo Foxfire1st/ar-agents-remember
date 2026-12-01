@@ -1,5 +1,24 @@
 {
   "path": "mcp/tests/test_role_single_server.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "1ac5e4f9ee95e11974d4e921d1fc8173cf7d8fb9",
+        "content": "sha256:e279a7f158e623c0cdc007ad95a4ee5ab6a546a4ec57eeabff11ef716281fac0",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_answer_says_loaded_unless_the_record_of_the_host_s_mode_is_there"
+        }
+      },
+      "facet": "an ACP instruction that gives the session the request's servers alone reads as kept out; an absent record reads as loaded",
+      "id": "PRF-MD4KAK",
+      "invariant": "INV-EMEW6K",
+      "origin": {
+        "handoffEntry": "E-EMEW6K",
+        "leaf": "261130-FEA-L1"
+      }
+    }
+  ],
   "realizes": [],
   "references": {
     "1": {
@@ -7,8 +26,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d6e37b4806d2bab90f46929c69179f32df12e046",
-            "content": "sha256:75da005965ffcc521c2397a7b7697836dba9b530aafbef9018878a4faffcbf9f",
+            "blob": "1ac5e4f9ee95e11974d4e921d1fc8173cf7d8fb9",
+            "content": "sha256:d3cf172deeca7d7a1b74baa55c542a68bcbe1bb5de89f8de41e8576861e45c45",
             "locator": {
               "kind": "file"
             }
