@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "a12015160bf05d691718b844b7b8ba9ac9b8ddc3",
+        "blob": "08be9aee7a4de5928ecbdb3981be37f593077b45",
         "content": "sha256:ac146a623ca093ce74767daedf304d41c97268e3d0e3f1a0f234d3019eed3206",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "a12015160bf05d691718b844b7b8ba9ac9b8ddc3",
+        "blob": "08be9aee7a4de5928ecbdb3981be37f593077b45",
         "content": "sha256:06cb7125dc8179179670e65165110453332938e89d4109a6ce0c74c4fd324bec",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "a12015160bf05d691718b844b7b8ba9ac9b8ddc3",
+        "blob": "08be9aee7a4de5928ecbdb3981be37f593077b45",
         "content": "sha256:9c3da1ee755b11bfbc1f6b620fedcc93dfaafac51032bd4ad129fae35ffb3a20",
         "locator": {
           "kind": "symbol",
@@ -54,6 +54,24 @@
       },
       "rationale": "The detached worker runs its computation in fresh request memo and definition scopes, separate from the call that started it.",
       "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "08be9aee7a4de5928ecbdb3981be37f593077b45",
+        "content": "sha256:a5cafc633a56eb96e00d6b49350f3b682004f14104be8396278c113a849cc818",
+        "locator": {
+          "kind": "symbol",
+          "name": "running_quality_runs"
+        }
+      },
+      "id": "RLZ-G4BJ63",
+      "invariant": "INV-YQV5CY",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 3, the idle end",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Counts the admitted runs whose status is still `running`, which is the detached work that holds a seat server.",
+      "role": "support"
     }
   ],
   "references": {
@@ -62,7 +80,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a12015160bf05d691718b844b7b8ba9ac9b8ddc3",
+            "blob": "08be9aee7a4de5928ecbdb3981be37f593077b45",
             "content": "sha256:06cb7125dc8179179670e65165110453332938e89d4109a6ce0c74c4fd324bec",
             "locator": {
               "kind": "symbol",
@@ -73,7 +91,7 @@
         },
         {
           "anchor": {
-            "blob": "a12015160bf05d691718b844b7b8ba9ac9b8ddc3",
+            "blob": "08be9aee7a4de5928ecbdb3981be37f593077b45",
             "content": "sha256:cce232136fcf2bc9ce14736c719ab18f6d12f49e75f840713acc3f68fc9016b4",
             "locator": {
               "kind": "symbol",
@@ -84,7 +102,7 @@
         },
         {
           "anchor": {
-            "blob": "a12015160bf05d691718b844b7b8ba9ac9b8ddc3",
+            "blob": "08be9aee7a4de5928ecbdb3981be37f593077b45",
             "content": "sha256:1b4ca342ac43bf92aaf0222a65a8b9c2916e0511e6e74bfc74a0c4d7028a7518",
             "locator": {
               "kind": "symbol",
@@ -100,7 +118,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a12015160bf05d691718b844b7b8ba9ac9b8ddc3",
+            "blob": "08be9aee7a4de5928ecbdb3981be37f593077b45",
             "content": "sha256:ac146a623ca093ce74767daedf304d41c97268e3d0e3f1a0f234d3019eed3206",
             "locator": {
               "kind": "symbol",
@@ -116,7 +134,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a12015160bf05d691718b844b7b8ba9ac9b8ddc3",
+            "blob": "08be9aee7a4de5928ecbdb3981be37f593077b45",
             "content": "sha256:93dfb160f51d1d36e41bed9fefe52ff0a860b5a9b8b2134f74b5ab0e8bb7af42",
             "locator": {
               "kind": "symbol",
@@ -132,7 +150,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a12015160bf05d691718b844b7b8ba9ac9b8ddc3",
+            "blob": "08be9aee7a4de5928ecbdb3981be37f593077b45",
             "content": "sha256:afb5b9fe27f63187e71e93daee41a0731ddc51e356730e770c2c1898e40c4dba",
             "locator": {
               "kind": "symbol",
@@ -203,7 +221,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a12015160bf05d691718b844b7b8ba9ac9b8ddc3",
+            "blob": "08be9aee7a4de5928ecbdb3981be37f593077b45",
             "content": "sha256:06cb7125dc8179179670e65165110453332938e89d4109a6ce0c74c4fd324bec",
             "locator": {
               "kind": "symbol",
@@ -219,25 +237,82 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a12015160bf05d691718b844b7b8ba9ac9b8ddc3",
+            "blob": "08be9aee7a4de5928ecbdb3981be37f593077b45",
             "content": "sha256:93dfb160f51d1d36e41bed9fefe52ff0a860b5a9b8b2134f74b5ab0e8bb7af42",
             "locator": {
-              "end": 131,
-              "kind": "line_range",
-              "start": 118
+              "kind": "symbol",
+              "name": "poll_quality_run"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "a12015160bf05d691718b844b7b8ba9ac9b8ddc3",
+            "blob": "08be9aee7a4de5928ecbdb3981be37f593077b45",
             "content": "sha256:9c3da1ee755b11bfbc1f6b620fedcc93dfaafac51032bd4ad129fae35ffb3a20",
             "locator": {
-              "end": 154,
-              "kind": "line_range",
-              "start": 134
+              "kind": "symbol",
+              "name": "_complete_quality_run"
             }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "8": {
+      "note": "`running_quality_runs` counts, under the module lock, the retained runs whose status is `running`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "08be9aee7a4de5928ecbdb3981be37f593077b45",
+            "content": "sha256:a5cafc633a56eb96e00d6b49350f3b682004f14104be8396278c113a849cc818",
+            "locator": {
+              "kind": "symbol",
+              "name": "running_quality_runs"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "9": {
+      "note": "The seat server does not end while a detached run of its process is running, and reads the count only when the runs module is already loaded.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+            "content": "sha256:a43a6e3a474e3bdcc5d06a9e1f23c54380a0c28e4268d795ba4036f1577e1926",
+            "locator": {
+              "kind": "symbol",
+              "name": "_detached_run_running"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat_server.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+            "content": "sha256:38a19df18e0893391b7d33fe4c434688a9512d4418155e050a49189e8dea841a",
+            "locator": {
+              "end": 11,
+              "kind": "line_range",
+              "start": 7
+            },
+            "path": "mcp/src/agents_remember/mcp/seat_server.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+            "content": "sha256:22ecbec611d41e56499438fe23b085d1fbaa0d78850f939d2a0e89bca1de57f7",
+            "locator": {
+              "end": 397,
+              "kind": "line_range",
+              "start": 397
+            },
+            "path": "mcp/src/agents_remember/mcp/seat_server.py"
           },
           "kind": "code"
         }

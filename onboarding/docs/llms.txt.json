@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "30f99c87b81f90b13ef58b5569da57614a70f2dc",
-        "content": "sha256:0b320ecb28ce719427134d87dcb3174acdf21940a8d7d947a59ea00a054c16b5",
+        "blob": "0fb76b0170194272b142100c8c8b2a6409dd8ea7",
+        "content": "sha256:98124fd30037fd900a4cada0a53ed104bf5b8e6b50b2e75604b0ccb5b866a2ce",
         "locator": {
           "kind": "file"
         }
@@ -20,8 +20,8 @@
     },
     {
       "anchor": {
-        "blob": "30f99c87b81f90b13ef58b5569da57614a70f2dc",
-        "content": "sha256:0b320ecb28ce719427134d87dcb3174acdf21940a8d7d947a59ea00a054c16b5",
+        "blob": "0fb76b0170194272b142100c8c8b2a6409dd8ea7",
+        "content": "sha256:98124fd30037fd900a4cada0a53ed104bf5b8e6b50b2e75604b0ccb5b866a2ce",
         "locator": {
           "kind": "file"
         }
@@ -37,12 +37,12 @@
     },
     {
       "anchor": {
-        "blob": "fcb0a8e279db666ec6a153b28a96258c0c2f0ff8",
+        "blob": "0fb76b0170194272b142100c8c8b2a6409dd8ea7",
         "content": "sha256:5c2661f85968c32df81f35597e552b9c14d2c0e56106e97256ac74c8a44949e3",
         "locator": {
-          "end": 57,
+          "end": 62,
           "kind": "line_range",
-          "start": 53
+          "start": 58
         }
       },
       "id": "RLZ-TPGPXF",
@@ -57,12 +57,12 @@
   ],
   "references": {
     "1": {
-      "note": "Product summary covering the eight MCP tool groups, harnesses, Paseo host, dashboard tabs, roles, and intent-review gate.",
+      "note": "Product summary covering the eight MCP tool groups, harnesses, Paseo host, dashboard tabs, roles, and intent-review gate.\n\nAnchor: \"docs/llms.txt\"",
       "targets": [
         {
           "anchor": {
-            "blob": "fcb0a8e279db666ec6a153b28a96258c0c2f0ff8",
-            "content": "sha256:4156c63ff89069b2f5b1781803ba495956f2f9a5d090f65cd9741b119460eede",
+            "blob": "0fb76b0170194272b142100c8c8b2a6409dd8ea7",
+            "content": "sha256:98124fd30037fd900a4cada0a53ed104bf5b8e6b50b2e75604b0ccb5b866a2ce",
             "locator": {
               "kind": "file"
             }
@@ -76,12 +76,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fcb0a8e279db666ec6a153b28a96258c0c2f0ff8",
+            "blob": "0fb76b0170194272b142100c8c8b2a6409dd8ea7",
             "content": "sha256:1e6455f0d594ae992a82350847383b6a33764d9cb11c8f69137fb178c7da749e",
             "locator": {
-              "end": 60,
+              "end": 65,
               "kind": "line_range",
-              "start": 46
+              "start": 51
             }
           },
           "kind": "code"
@@ -89,12 +89,12 @@
       ]
     },
     "3": {
-      "note": "Four dashboard-first install steps from `uv tool install` through the Bootstrap start.",
+      "note": "Four dashboard-first install steps from `uv tool install` through the Bootstrap start.\n\nAnchor: \"docs/llms.txt\"",
       "targets": [
         {
           "anchor": {
-            "blob": "fcb0a8e279db666ec6a153b28a96258c0c2f0ff8",
-            "content": "sha256:4156c63ff89069b2f5b1781803ba495956f2f9a5d090f65cd9741b119460eede",
+            "blob": "0fb76b0170194272b142100c8c8b2a6409dd8ea7",
+            "content": "sha256:98124fd30037fd900a4cada0a53ed104bf5b8e6b50b2e75604b0ccb5b866a2ce",
             "locator": {
               "kind": "file"
             }

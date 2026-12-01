@@ -1,5 +1,24 @@
 {
   "path": "mcp/tests/test_paseo_bridge_agents.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "749fae066c48c3ac87c0701b8dcee2991fe0c5d8",
+        "content": "sha256:fcda0e8c2ba3a076227b9f4798eb2f203e9c2afe8a33ab194ba61f1ff48510fb",
+        "locator": {
+          "kind": "symbol",
+          "name": "AgentCommandScriptTests.test_the_first_message_follows_the_creation_and_goes_to_an_agent_that_has_none"
+        }
+      },
+      "facet": "The wait is 5000 ms, and a new agent with tool servers is created without a message, given the wait, then sent its first message.",
+      "id": "PRF-AEWDFC",
+      "invariant": "INV-XRQ056",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 14, the bridge's wait",
+        "leaf": "261112-BUG-L14"
+      }
+    }
+  ],
   "realizes": [],
   "references": {
     "1": {
@@ -7,48 +26,44 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f71ac409630934455f17aaa78656bea352b62bd9",
+            "blob": "749fae066c48c3ac87c0701b8dcee2991fe0c5d8",
             "content": "sha256:88e4726b19c54c4c99242bdaeabad9e709b1447c41411ccd4e6b75d30eb3ce54",
             "locator": {
-              "end": 501,
-              "kind": "line_range",
-              "start": 477
+              "kind": "symbol",
+              "name": "test_workspace_open_reuses_or_creates_through_the_public_client"
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "f71ac409630934455f17aaa78656bea352b62bd9",
+            "blob": "749fae066c48c3ac87c0701b8dcee2991fe0c5d8",
             "content": "sha256:4f9451df842410df591d465371b25b40df03a5d144638ac2e4a77586350eab4c",
             "locator": {
-              "end": 750,
-              "kind": "line_range",
-              "start": 589
+              "kind": "symbol",
+              "name": "test_agent_create_uses_the_given_id_and_tells_created_existing_and_refused_apart"
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "f71ac409630934455f17aaa78656bea352b62bd9",
-            "content": "sha256:8205525d6ebf87cb8668ea78eb1a072a5a4baa63fcd5aa53f5b1746cdf640a9f",
+            "blob": "749fae066c48c3ac87c0701b8dcee2991fe0c5d8",
+            "content": "sha256:fcda0e8c2ba3a076227b9f4798eb2f203e9c2afe8a33ab194ba61f1ff48510fb",
             "locator": {
-              "end": 917,
-              "kind": "line_range",
-              "start": 790
+              "kind": "symbol",
+              "name": "test_the_first_message_follows_the_creation_and_goes_to_an_agent_that_has_none"
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "f71ac409630934455f17aaa78656bea352b62bd9",
-            "content": "sha256:c0b81d9b61ea4c0c377451130b6e875b8bf47ca6521ca683d0fe2b42b32c3abe",
+            "blob": "749fae066c48c3ac87c0701b8dcee2991fe0c5d8",
+            "content": "sha256:c8a2e5cf3f2f1293e9973adaeff1cba412a3a381c0a3a0e045102952a975ab86",
             "locator": {
-              "end": 1004,
-              "kind": "line_range",
-              "start": 919
+              "kind": "symbol",
+              "name": "test_agent_get_and_archive_address_exactly_one_agent"
             }
           },
           "kind": "test"
@@ -60,7 +75,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f71ac409630934455f17aaa78656bea352b62bd9",
+            "blob": "749fae066c48c3ac87c0701b8dcee2991fe0c5d8",
             "content": "sha256:228b1cc3cf1f005098c942a50ca5ea775720284d5c8817a1bb1818145713e7ae",
             "locator": {
               "kind": "symbol",
@@ -76,7 +91,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f71ac409630934455f17aaa78656bea352b62bd9",
+            "blob": "749fae066c48c3ac87c0701b8dcee2991fe0c5d8",
             "content": "sha256:2b65b9c73e88e00e53428936bb9e7ab495e8532da493ba1346a982c61350d3e2",
             "locator": {
               "end": 166,
@@ -85,6 +100,47 @@
             }
           },
           "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "The first-message case reads the bridge's `TOOL_SERVER_START_MS` from `paseo_bridge.mjs` and pins it at 5000 ms.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "749fae066c48c3ac87c0701b8dcee2991fe0c5d8",
+            "content": "sha256:22897d4095dea782ba9c05f0237637f01d7f96aad1bf2e20782dda825b9a2a7b",
+            "locator": {
+              "kind": "symbol",
+              "name": "TOOL_SERVER_START_MS"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "749fae066c48c3ac87c0701b8dcee2991fe0c5d8",
+            "content": "sha256:58da6a2adb046f57ef5e787281edb2f730dfd9b76cfe2f5697139fbbdfc52985",
+            "locator": {
+              "end": 834,
+              "kind": "line_range",
+              "start": 826
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "51b75126ab44256c8947678d15c058a9888ba764",
+            "content": "sha256:27bffef2eaa1de77cecad3fd3c4151503330f62f351f9016b9d1a517a3b38dd1",
+            "locator": {
+              "end": 343,
+              "kind": "line_range",
+              "start": 343
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_bridge.mjs"
+          },
+          "kind": "code"
         }
       ]
     }

@@ -86,7 +86,7 @@ The Paseo host implementation belongs under `serving/paseo/`, shared by install 
 
 The dashboard bundle is placed from Vite output into ignored package data by `scripts/sync-dashboard.py`, with build-input freshness checks and a non-writing check mode. An absent bundle produces the named 503/build-command response. The repository’s canonical pre-commit and pre-push hooks check generated copies and run dashboard codegen, oxlint linting (`dashboard/.oxlintrc.json`), and TypeScript 7 typecheck (`tsc -b`); neither runs dashboard bundle placement. The packaged tokenizer vocabulary avoids a network download: its own hash check precedes tiktoken consumption, and missing/damaged data raises the named vocabulary error.
 
-Startup qualification has its own measurement owner. `scripts/measure-ar-server-start.py` measures process spawn through completed `initialize` and `tools/list` for ordinary or explainer mode and records command, environment, source and load; its 5-second/one-minute-load-at-most-40 qualification is not an any-load guarantee. Reading this script supplies no new startup run, performance acceptance or installed-build verdict.
+Startup qualification has its own measurement owner. `scripts/measure-ar-server-start.py` measures a seat's tool-server start as the harness starts it, through the forwarder of the product's launch definition: in each run a first thread starts the seat's server and a second thread joins it, and each is timed from process spawn through completed `initialize` and `tools/list` for ordinary or explainer mode. It records command, environment, source and load, and counts a run only when each thread's own `server_info`, asked after the times, shows the measured route; its 5-second/one-minute-load-at-most-40 qualification is judged on the first thread and is not an any-load guarantee. Reading this script supplies no new startup run, performance acceptance or installed-build verdict. Its `--route plain` measures the full server on its own standard streams with the same environment, once per thread, for comparison; there each thread must be served by its own process. The PNT sandbox's `stop` (`scripts/pnt_sandbox/commands.py`) also ends the tool servers of the sandbox's seats, which no record names, once it proves each one from `/proc` by its command line and the socket it listens on, and it fails while one still runs.
 
 MIK-R109: use AR reads to name governing knowledge and its computed state, then open source, cards, overviews and records with harness-native file tools. `read_ar_files` keeps up to twenty paths, can include nearest-first governing overviews in a fuller reply and has no session carry or continuation; `knowledge_read` keeps bounded continuation but emits record names, and `knowledge_diff` files the whole comparison and names its report. Mounted `context_packet` supplies slim roots/task/actions/build/pair; settings/mode/policy authority stays with the source-bound settings and retained internal resolver, not guessed from a compact answer.
 
@@ -496,7 +496,7 @@ Historical L111 predecessor account, not the composed R113 roster: - Historical 
 
 - Current source literal PUBLIC_TOOLS has 44 names; converted MQC status answers carry cut-card and added-file counts and bounded first rows. Complete lists are log data when retained, not a promise that an overflow kept the whole result. Static source census, no fresh live-advertisement or CODE execution. [313]
 
-- The measurement records spawn-to-initialize/tool-list arrival and environment/load context; no tool invocation or fresh result inferred. [360]
+- The measurement records spawn-to-initialize/tool-list arrival for both threads of a seat and environment/load context, and calls `server_info` only after those times to check the route; no fresh result inferred. [360]
 
 - Current 44-name ordinary literal includes user_settings_init, explainer_control and `citation_note_revision`. [362]
 
@@ -654,3 +654,8 @@ Historical L111 predecessor account, not the composed R113 roster: - Historical 
 
 
 - In task_doc construction, _build_doc refuses kind="light" with a TaskDocError directing the caller to a master or subTask; when kind is omitted, a leaf contract selects subTask and otherwise the default is master. [98]
+
+
+- The docs index owns the start-here, install, operational and reference map. [276]
+
+- The start measurement's plain route runs the full server once per thread for comparison, and the sandbox's `stop` ends the seat servers it proves by command line and socket. [375]

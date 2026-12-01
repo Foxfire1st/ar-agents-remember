@@ -1,0 +1,44 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Realized in the forwarder's start, the launch definition and the seat server; it prevents a seat server that ends with one thread's harness or that serves without the seat's binding and carried variables."
+  },
+  "applicability": "Every seat server a forwarder starts.",
+  "conditions": [
+    "The harness gives the forwarder the definition's environment, which the forwarder passes to the server unchanged."
+  ],
+  "exclusions": [
+    "A thread that falls back, whose full server is the forwarder's own process on the harness's streams."
+  ],
+  "id": "INV-4ZDDA6",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_paseo_tool_server_start.py::ToolServerStartTests::test_the_definition_starts_this_builds_tool_server_which_reports_source_and_binding; mcp/tests/test_paseo_agent_tools.py::ToolServerDefinitionTests::test_the_definition_starts_this_builds_tool_server_with_its_source_and_settings"
+      ],
+      "path": "l14-v2-curation"
+    },
+    "handoffEntry": "BUG-R14@v2 rule 2, the started server",
+    "leaf": "261112-BUG-L14",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The server that a forwarder starts runs detached from the forwarder, the harness and the host, gets the environment of the definition that started the forwarder, and answers with that seat's binding.",
+  "supersedes": [],
+  "title": "A started seat server runs detached with the definition's environment",
+  "writer": {
+    "at": "2026-11-30T21:56:49+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
+  }
+}

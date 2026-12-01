@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "5c595a8b6dedb92f1140d6b0b9866c8ac88fb66e",
-        "content": "sha256:b437ae73b5f0bc82cd97d623868818aa6a9c8f4ada098fa361f78a6fa95c3ca0",
+        "blob": "eb4bd9d45de56fc73607f6cccbee5d42969e2924",
+        "content": "sha256:78c1a32f1d7c4525fd2ee8a0654a1642a9dfdb95da3d28dde8eeefc6634249e3",
         "locator": {
           "kind": "file"
         }
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "5c595a8b6dedb92f1140d6b0b9866c8ac88fb66e",
+        "blob": "eb4bd9d45de56fc73607f6cccbee5d42969e2924",
         "content": "sha256:a0abc4ead569d8a67d67a8e01a8d07edd5dc33813d24be486be77735cda4a99a",
         "locator": {
           "end": 6163,
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "5c595a8b6dedb92f1140d6b0b9866c8ac88fb66e",
+        "blob": "eb4bd9d45de56fc73607f6cccbee5d42969e2924",
         "content": "sha256:86ffd298030ed1ed89b21939e6217dcec9fce742e95fc56ab8222d99068d4014",
         "locator": {
           "end": 5103,
@@ -58,8 +58,8 @@
     },
     {
       "anchor": {
-        "blob": "5c595a8b6dedb92f1140d6b0b9866c8ac88fb66e",
-        "content": "sha256:b437ae73b5f0bc82cd97d623868818aa6a9c8f4ada098fa361f78a6fa95c3ca0",
+        "blob": "eb4bd9d45de56fc73607f6cccbee5d42969e2924",
+        "content": "sha256:78c1a32f1d7c4525fd2ee8a0654a1642a9dfdb95da3d28dde8eeefc6634249e3",
         "locator": {
           "kind": "file"
         }
@@ -80,7 +80,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5c595a8b6dedb92f1140d6b0b9866c8ac88fb66e",
+            "blob": "eb4bd9d45de56fc73607f6cccbee5d42969e2924",
             "content": "sha256:1556b38430b0b91643d0aca13936052e01cf50233bcb7f447833531577dd9011",
             "locator": {
               "end": 15,
@@ -92,7 +92,7 @@
         },
         {
           "anchor": {
-            "blob": "5c595a8b6dedb92f1140d6b0b9866c8ac88fb66e",
+            "blob": "eb4bd9d45de56fc73607f6cccbee5d42969e2924",
             "content": "sha256:e0384fd7a2fb1b964c2b6d2a3453d3456017a6a0751411176817ae3633b28718",
             "locator": {
               "end": 6163,
@@ -109,7 +109,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5c595a8b6dedb92f1140d6b0b9866c8ac88fb66e",
+            "blob": "eb4bd9d45de56fc73607f6cccbee5d42969e2924",
             "content": "sha256:23ad49cb57e0865d9303685542438541f8b8e3934ed67448a2ad38e8e4f30301",
             "locator": {
               "end": 6684,
@@ -122,12 +122,12 @@
       ]
     },
     "2": {
-      "note": "Generated measurements cover current capsules, declared details and the shared digest without individual item limits.\n\nAnchor: \"current_measurements\"",
+      "note": "Generated measurements cover current capsules, declared details and the shared digest without individual item limits.\n\nAnchor: `current_measurements`",
       "targets": [
         {
           "anchor": {
-            "blob": "5c595a8b6dedb92f1140d6b0b9866c8ac88fb66e",
-            "content": "sha256:b437ae73b5f0bc82cd97d623868818aa6a9c8f4ada098fa361f78a6fa95c3ca0",
+            "blob": "eb4bd9d45de56fc73607f6cccbee5d42969e2924",
+            "content": "sha256:78c1a32f1d7c4525fd2ee8a0654a1642a9dfdb95da3d28dde8eeefc6634249e3",
             "locator": {
               "kind": "file"
             }
@@ -141,7 +141,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5c595a8b6dedb92f1140d6b0b9866c8ac88fb66e",
+            "blob": "eb4bd9d45de56fc73607f6cccbee5d42969e2924",
             "content": "sha256:ba07118ef71ef4bb22c3aac786916a3ff0ca49f24986873567230ba3e0bbb66c",
             "locator": {
               "end": 6704,
@@ -158,7 +158,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5c595a8b6dedb92f1140d6b0b9866c8ac88fb66e",
+            "blob": "eb4bd9d45de56fc73607f6cccbee5d42969e2924",
             "content": "sha256:5c97589759a835246b0fc68a54782ba30cb81d1caa7f0e4d7e3549d59ee8a0a8",
             "locator": {
               "end": 6177,

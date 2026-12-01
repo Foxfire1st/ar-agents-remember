@@ -4,12 +4,12 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-        "content": "sha256:04140a1d7484a49bd4e2dd4a73be6c7f08a0ab56c7425feabeade22531c20cf3",
+        "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+        "content": "sha256:bfc4ee2c439ed9f3f6c70824ea9beadc4b4ba0240035daaf1e5fc7d4617192e0",
         "locator": {
-          "end": 3071,
+          "end": 3083,
           "kind": "line_range",
-          "start": 3071
+          "start": 3083
         }
       },
       "id": "RLZ-1WK7P0",
@@ -23,8 +23,8 @@
     },
     {
       "anchor": {
-        "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-        "content": "sha256:5e91092cbb30a1af028c25327b44888f6bd866e06815363201102be1ab3ac3a5",
+        "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+        "content": "sha256:cf7fd50f7715c45552f94eacd04f2e837b9ec978ab79cd9ec1630a46075a82f0",
         "locator": {
           "kind": "file"
         }
@@ -40,12 +40,12 @@
     },
     {
       "anchor": {
-        "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-        "content": "sha256:a18c6a1a74a44b25625fd44c1401fa7209110b39ab864ffe38cb2e4f71afbd27",
+        "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+        "content": "sha256:0619c308bf7e3693bf4e089706e2a4e4e9afbb4bc5265d6af206f1913cb75c7f",
         "locator": {
-          "end": 4593,
+          "end": 4614,
           "kind": "line_range",
-          "start": 4593
+          "start": 4614
         }
       },
       "id": "RLZ-A31DQW",
@@ -59,8 +59,8 @@
     },
     {
       "anchor": {
-        "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-        "content": "sha256:5e91092cbb30a1af028c25327b44888f6bd866e06815363201102be1ab3ac3a5",
+        "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+        "content": "sha256:cf7fd50f7715c45552f94eacd04f2e837b9ec978ab79cd9ec1630a46075a82f0",
         "locator": {
           "kind": "file"
         }
@@ -76,8 +76,8 @@
     },
     {
       "anchor": {
-        "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-        "content": "sha256:5e91092cbb30a1af028c25327b44888f6bd866e06815363201102be1ab3ac3a5",
+        "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+        "content": "sha256:cf7fd50f7715c45552f94eacd04f2e837b9ec978ab79cd9ec1630a46075a82f0",
         "locator": {
           "kind": "file"
         }
@@ -93,12 +93,12 @@
     },
     {
       "anchor": {
-        "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+        "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
         "content": "sha256:2850f75115d97a8e9361014f78331d9d3aa97c0bda2d1eeee86f0137e933220a",
         "locator": {
-          "end": 1374,
+          "end": 1380,
           "kind": "line_range",
-          "start": 1374
+          "start": 1380
         }
       },
       "id": "RLZ-TB9TST",
@@ -112,12 +112,12 @@
     },
     {
       "anchor": {
-        "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+        "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
         "content": "sha256:74ff6bbb6ab3e6c1659d7601677a67294699baad4edbdcf2f46ef402a396b938",
         "locator": {
-          "end": 3379,
+          "end": 3392,
           "kind": "line_range",
-          "start": 3379
+          "start": 3392
         }
       },
       "id": "RLZ-VQZWNZ",
@@ -136,7 +136,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:1b040cdd5c5848b8cd6ef5959a60be2ceff3aa6dbdb5840b8d55f20f5386868b",
             "locator": {
               "end": 2,
@@ -218,12 +218,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:2e75aecef7732387589ac0894f66fe040076563eefec8e87d1a4b653ba254593",
             "locator": {
-              "end": 5605,
+              "end": 5615,
               "kind": "line_range",
-              "start": 5602
+              "start": 5612
             }
           },
           "kind": "test"
@@ -235,7 +235,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:1b040cdd5c5848b8cd6ef5959a60be2ceff3aa6dbdb5840b8d55f20f5386868b",
             "locator": {
               "end": 2,
@@ -252,12 +252,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:9d1d851271470019fc874deb2eba60e1f566cf750c68b3d196fe9e3028e93a2d",
             "locator": {
-              "end": 5620,
+              "end": 5630,
               "kind": "line_range",
-              "start": 5602
+              "start": 5612
             }
           },
           "kind": "test"
@@ -305,12 +305,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:5175cd781ff3d2ac995e576fa125e2199507ba3319dcf8953ebe2a34406eb100",
             "locator": {
-              "end": 2647,
+              "end": 2653,
               "kind": "line_range",
-              "start": 2634
+              "start": 2640
             }
           },
           "kind": "test"
@@ -358,12 +358,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:68c092443ee3e1c4e14e0fc76500eb64e4800b9832a41f06c21f9a3a61cc88e1",
             "locator": {
-              "end": 4806,
+              "end": 4822,
               "kind": "line_range",
-              "start": 4758
+              "start": 4774
             }
           },
           "kind": "test"
@@ -393,12 +393,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:5175cd781ff3d2ac995e576fa125e2199507ba3319dcf8953ebe2a34406eb100",
             "locator": {
-              "end": 2647,
+              "end": 2653,
               "kind": "line_range",
-              "start": 2634
+              "start": 2640
             }
           },
           "kind": "test"
@@ -410,12 +410,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:5175cd781ff3d2ac995e576fa125e2199507ba3319dcf8953ebe2a34406eb100",
             "locator": {
-              "end": 2647,
+              "end": 2653,
               "kind": "line_range",
-              "start": 2634
+              "start": 2640
             }
           },
           "kind": "test"
@@ -427,12 +427,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:5175cd781ff3d2ac995e576fa125e2199507ba3319dcf8953ebe2a34406eb100",
             "locator": {
-              "end": 2647,
+              "end": 2653,
               "kind": "line_range",
-              "start": 2634
+              "start": 2640
             }
           },
           "kind": "test"
@@ -444,12 +444,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:5175cd781ff3d2ac995e576fa125e2199507ba3319dcf8953ebe2a34406eb100",
             "locator": {
-              "end": 2647,
+              "end": 2653,
               "kind": "line_range",
-              "start": 2634
+              "start": 2640
             }
           },
           "kind": "test"
@@ -461,12 +461,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:5175cd781ff3d2ac995e576fa125e2199507ba3319dcf8953ebe2a34406eb100",
             "locator": {
-              "end": 2647,
+              "end": 2653,
               "kind": "line_range",
-              "start": 2634
+              "start": 2640
             }
           },
           "kind": "test"
@@ -478,12 +478,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:5175cd781ff3d2ac995e576fa125e2199507ba3319dcf8953ebe2a34406eb100",
             "locator": {
-              "end": 2647,
+              "end": 2653,
               "kind": "line_range",
-              "start": 2634
+              "start": 2640
             }
           },
           "kind": "test"
@@ -495,12 +495,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:5175cd781ff3d2ac995e576fa125e2199507ba3319dcf8953ebe2a34406eb100",
             "locator": {
-              "end": 2647,
+              "end": 2653,
               "kind": "line_range",
-              "start": 2634
+              "start": 2640
             }
           },
           "kind": "test"
@@ -512,7 +512,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:1b040cdd5c5848b8cd6ef5959a60be2ceff3aa6dbdb5840b8d55f20f5386868b",
             "locator": {
               "end": 2,
@@ -529,32 +529,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:2e75aecef7732387589ac0894f66fe040076563eefec8e87d1a4b653ba254593",
-            "locator": {
-              "end": 5605,
-              "kind": "line_range",
-              "start": 5602
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-            "content": "sha256:3e13fb06608cdf54f509e104a83ed24690b049fe7e27cc7107e60f958f6c3353",
-            "locator": {
-              "end": 5610,
-              "kind": "line_range",
-              "start": 5607
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-            "content": "sha256:dd29b9575318035917550d8cd687bff9d97bc8f7656afd6847e27186bf2bdcd1",
             "locator": {
               "end": 5615,
               "kind": "line_range",
@@ -565,8 +541,8 @@
         },
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-            "content": "sha256:cb641267e11b8aec644ea6ca3e0ee68f833e7a2d4d2c480e3ee02aba12f59d59",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:3e13fb06608cdf54f509e104a83ed24690b049fe7e27cc7107e60f958f6c3353",
             "locator": {
               "end": 5620,
               "kind": "line_range",
@@ -577,12 +553,36 @@
         },
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:dd29b9575318035917550d8cd687bff9d97bc8f7656afd6847e27186bf2bdcd1",
+            "locator": {
+              "end": 5625,
+              "kind": "line_range",
+              "start": 5622
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:cb641267e11b8aec644ea6ca3e0ee68f833e7a2d4d2c480e3ee02aba12f59d59",
+            "locator": {
+              "end": 5630,
+              "kind": "line_range",
+              "start": 5627
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:9d1d851271470019fc874deb2eba60e1f566cf750c68b3d196fe9e3028e93a2d",
             "locator": {
-              "end": 5620,
+              "end": 5630,
               "kind": "line_range",
-              "start": 5602
+              "start": 5612
             }
           },
           "kind": "test"
@@ -594,12 +594,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:e5336ed92047d4ead5e41c1087a68425bdd7376eaf1714bcfa3b8343bd9a4d99",
             "locator": {
-              "end": 1215,
+              "end": 1221,
               "kind": "line_range",
-              "start": 1186
+              "start": 1192
             }
           },
           "kind": "test"
@@ -629,24 +629,24 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:f795cf30e8c5878be2eed8ac355e667ddc68fd67550093db87b6a596bb73e398",
             "locator": {
-              "end": 1156,
+              "end": 1162,
               "kind": "line_range",
-              "start": 1139
+              "start": 1145
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:e5336ed92047d4ead5e41c1087a68425bdd7376eaf1714bcfa3b8343bd9a4d99",
             "locator": {
-              "end": 1215,
+              "end": 1221,
               "kind": "line_range",
-              "start": 1186
+              "start": 1192
             }
           },
           "kind": "test"
@@ -676,12 +676,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:37c45ca29f20c16c71cce34687645b274c060a55a7064a6a4a0e465af74fa0bd",
             "locator": {
-              "end": 4727,
+              "end": 4743,
               "kind": "line_range",
-              "start": 4709
+              "start": 4725
             }
           },
           "kind": "test"
@@ -709,36 +709,36 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:f027265a628fa48d2b4c619fdcb79c726477056ad81f22bb54e97af528ee1ac4",
             "locator": {
-              "end": 4756,
+              "end": 4772,
               "kind": "line_range",
-              "start": 4729
+              "start": 4745
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:68c092443ee3e1c4e14e0fc76500eb64e4800b9832a41f06c21f9a3a61cc88e1",
             "locator": {
-              "end": 4806,
+              "end": 4822,
               "kind": "line_range",
-              "start": 4758
+              "start": 4774
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:cb641267e11b8aec644ea6ca3e0ee68f833e7a2d4d2c480e3ee02aba12f59d59",
             "locator": {
-              "end": 5620,
+              "end": 5630,
               "kind": "line_range",
-              "start": 5617
+              "start": 5627
             }
           },
           "kind": "test"
@@ -750,72 +750,72 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:73881167c0480008f076dc12c546c7d7cc17da735e87a230fc1a3069a03d8920",
             "locator": {
-              "end": 2518,
+              "end": 2524,
               "kind": "line_range",
-              "start": 2490
+              "start": 2496
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:a86a6f50bb81265e680af2fa4ba47297f2122d8c2696ff9de2b33908335e7728",
             "locator": {
-              "end": 2538,
+              "end": 2544,
               "kind": "line_range",
-              "start": 2520
+              "start": 2526
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:e6e5bae1ab68486bbf9c448797cd1fc332b4a84be1129aa1f36a80cb7c7dde54",
             "locator": {
-              "end": 2558,
+              "end": 2564,
               "kind": "line_range",
-              "start": 2540
+              "start": 2546
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:bd7d80cc4f0c99d44eeb949d8d9a81dbc414939639f458ce534cbcb355a92bfa",
             "locator": {
-              "end": 2614,
+              "end": 2620,
               "kind": "line_range",
-              "start": 2598
+              "start": 2604
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:c0f0c2d47e852dd884fc66693a34be625d2543e659f675969764cc02bcb0e816",
             "locator": {
-              "end": 2488,
+              "end": 2494,
               "kind": "line_range",
-              "start": 2460
+              "start": 2466
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:aa4fac7cca6e17cfc4c689c809de8aeda4bcabf07ade391ecbf7ae0ea9f20167",
             "locator": {
-              "end": 2558,
+              "end": 2564,
               "kind": "line_range",
-              "start": 2520
+              "start": 2526
             }
           },
           "kind": "test"
@@ -827,36 +827,36 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:44a2b8c96e4bbf157f9dc7aa453bcb3fac70b0b0b47992d290e87d3592cf1738",
             "locator": {
-              "end": 4905,
+              "end": 4921,
               "kind": "line_range",
-              "start": 4887
+              "start": 4903
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:755a59f202c6dce53e22a3f6b671780979bdc2ae513e70d96a170371078310ac",
             "locator": {
-              "end": 4930,
+              "end": 4946,
               "kind": "line_range",
-              "start": 4907
+              "start": 4923
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:4034408eaab3d62b71058a147e65955d0c33ff777b196d55c60e803434c5bcdc",
             "locator": {
-              "end": 4930,
+              "end": 4946,
               "kind": "line_range",
-              "start": 4887
+              "start": 4903
             }
           },
           "kind": "test"
@@ -868,12 +868,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:469c3ef7694d58fd6b73ca65699beec5fc267378bc514630f705b97f61c83747",
             "locator": {
-              "end": 5170,
+              "end": 5181,
               "kind": "line_range",
-              "start": 5133
+              "start": 5144
             }
           },
           "kind": "test"
@@ -963,12 +963,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:992f9f63d29085a218450c8b5795f5b59687414c83aa86be086ad159a5ada361",
             "locator": {
-              "end": 2308,
+              "end": 2314,
               "kind": "line_range",
-              "start": 2280
+              "start": 2286
             }
           },
           "kind": "test"
@@ -980,12 +980,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:14b140d954c60ad66f38f61229dd0998e9a92655376bf918131eee23ed757c1f",
             "locator": {
-              "end": 2338,
+              "end": 2344,
               "kind": "line_range",
-              "start": 2310
+              "start": 2316
             }
           },
           "kind": "test"
@@ -997,36 +997,36 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:14b140d954c60ad66f38f61229dd0998e9a92655376bf918131eee23ed757c1f",
             "locator": {
-              "end": 2338,
+              "end": 2344,
               "kind": "line_range",
-              "start": 2310
+              "start": 2316
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:372f1842a82db77d16b928c3f8ff130b864ef406cadca0a3360fed472e67cc7c",
             "locator": {
-              "end": 2368,
+              "end": 2374,
               "kind": "line_range",
-              "start": 2340
+              "start": 2346
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:992f9f63d29085a218450c8b5795f5b59687414c83aa86be086ad159a5ada361",
             "locator": {
-              "end": 2308,
+              "end": 2314,
               "kind": "line_range",
-              "start": 2280
+              "start": 2286
             }
           },
           "kind": "test"
@@ -1038,36 +1038,36 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:372f1842a82db77d16b928c3f8ff130b864ef406cadca0a3360fed472e67cc7c",
             "locator": {
-              "end": 2368,
+              "end": 2374,
               "kind": "line_range",
-              "start": 2340
+              "start": 2346
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:3963ae8e7e721d50444e62f09f232cc00edc3678969f674ff018b2b5d82e4661",
             "locator": {
-              "end": 2398,
+              "end": 2404,
               "kind": "line_range",
-              "start": 2370
+              "start": 2376
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:14b140d954c60ad66f38f61229dd0998e9a92655376bf918131eee23ed757c1f",
             "locator": {
-              "end": 2338,
+              "end": 2344,
               "kind": "line_range",
-              "start": 2310
+              "start": 2316
             }
           },
           "kind": "test"
@@ -1079,36 +1079,36 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:3963ae8e7e721d50444e62f09f232cc00edc3678969f674ff018b2b5d82e4661",
             "locator": {
-              "end": 2398,
+              "end": 2404,
               "kind": "line_range",
-              "start": 2370
+              "start": 2376
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:d5af6a7c4ef128a6596a89af811ea9fcd3a98734e2159c5184115e04887ad604",
             "locator": {
-              "end": 2428,
+              "end": 2434,
               "kind": "line_range",
-              "start": 2400
+              "start": 2406
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:372f1842a82db77d16b928c3f8ff130b864ef406cadca0a3360fed472e67cc7c",
             "locator": {
-              "end": 2368,
+              "end": 2374,
               "kind": "line_range",
-              "start": 2340
+              "start": 2346
             }
           },
           "kind": "test"
@@ -1120,36 +1120,36 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:d5af6a7c4ef128a6596a89af811ea9fcd3a98734e2159c5184115e04887ad604",
             "locator": {
-              "end": 2428,
+              "end": 2434,
               "kind": "line_range",
-              "start": 2400
+              "start": 2406
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:ff1787d40ee7da1cafa26ca998c15dd009167ebda94802cea8975b655b12e27f",
             "locator": {
-              "end": 2458,
+              "end": 2464,
               "kind": "line_range",
-              "start": 2430
+              "start": 2436
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:3963ae8e7e721d50444e62f09f232cc00edc3678969f674ff018b2b5d82e4661",
             "locator": {
-              "end": 2398,
+              "end": 2404,
               "kind": "line_range",
-              "start": 2370
+              "start": 2376
             }
           },
           "kind": "test"
@@ -1161,36 +1161,36 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:ff1787d40ee7da1cafa26ca998c15dd009167ebda94802cea8975b655b12e27f",
             "locator": {
-              "end": 2458,
+              "end": 2464,
               "kind": "line_range",
-              "start": 2430
+              "start": 2436
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:c0f0c2d47e852dd884fc66693a34be625d2543e659f675969764cc02bcb0e816",
             "locator": {
-              "end": 2488,
+              "end": 2494,
               "kind": "line_range",
-              "start": 2460
+              "start": 2466
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:d5af6a7c4ef128a6596a89af811ea9fcd3a98734e2159c5184115e04887ad604",
             "locator": {
-              "end": 2428,
+              "end": 2434,
               "kind": "line_range",
-              "start": 2400
+              "start": 2406
             }
           },
           "kind": "test"
@@ -1202,36 +1202,36 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:c0f0c2d47e852dd884fc66693a34be625d2543e659f675969764cc02bcb0e816",
             "locator": {
-              "end": 2488,
+              "end": 2494,
               "kind": "line_range",
-              "start": 2460
+              "start": 2466
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:73881167c0480008f076dc12c546c7d7cc17da735e87a230fc1a3069a03d8920",
             "locator": {
-              "end": 2518,
+              "end": 2524,
               "kind": "line_range",
-              "start": 2490
+              "start": 2496
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:ff1787d40ee7da1cafa26ca998c15dd009167ebda94802cea8975b655b12e27f",
             "locator": {
-              "end": 2458,
+              "end": 2464,
               "kind": "line_range",
-              "start": 2430
+              "start": 2436
             }
           },
           "kind": "test"
@@ -1243,36 +1243,36 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:d4ecf1584b6bf44d25922eab97a526bbe944a3ec758fa0fd198d284bb80f5f33",
             "locator": {
-              "end": 3964,
+              "end": 3975,
               "kind": "line_range",
-              "start": 3828
+              "start": 3839
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:fd5a49cee30a87a2a4c86ac056dcb8b611b0ea350dd13c25791a58a063cecd3e",
             "locator": {
-              "end": 3692,
+              "end": 3703,
               "kind": "line_range",
-              "start": 3675
+              "start": 3686
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:bc293c3809c4a7540c7e1567668f221b216a13f18e9711aec2cf269bfae24437",
             "locator": {
-              "end": 3744,
+              "end": 3755,
               "kind": "line_range",
-              "start": 3728
+              "start": 3739
             }
           },
           "kind": "test"
@@ -1301,24 +1301,24 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:44a2b8c96e4bbf157f9dc7aa453bcb3fac70b0b0b47992d290e87d3592cf1738",
             "locator": {
-              "end": 4905,
+              "end": 4921,
               "kind": "line_range",
-              "start": 4887
+              "start": 4903
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:755a59f202c6dce53e22a3f6b671780979bdc2ae513e70d96a170371078310ac",
             "locator": {
-              "end": 4930,
+              "end": 4946,
               "kind": "line_range",
-              "start": 4907
+              "start": 4923
             }
           },
           "kind": "test"
@@ -1330,12 +1330,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:37c45ca29f20c16c71cce34687645b274c060a55a7064a6a4a0e465af74fa0bd",
             "locator": {
-              "end": 4727,
+              "end": 4743,
               "kind": "line_range",
-              "start": 4709
+              "start": 4725
             }
           },
           "kind": "test"
@@ -1347,36 +1347,36 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:f027265a628fa48d2b4c619fdcb79c726477056ad81f22bb54e97af528ee1ac4",
             "locator": {
-              "end": 4756,
+              "end": 4772,
               "kind": "line_range",
-              "start": 4729
+              "start": 4745
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:68c092443ee3e1c4e14e0fc76500eb64e4800b9832a41f06c21f9a3a61cc88e1",
             "locator": {
-              "end": 4806,
+              "end": 4822,
               "kind": "line_range",
-              "start": 4758
+              "start": 4774
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:cb641267e11b8aec644ea6ca3e0ee68f833e7a2d4d2c480e3ee02aba12f59d59",
             "locator": {
-              "end": 5620,
+              "end": 5630,
               "kind": "line_range",
-              "start": 5617
+              "start": 5627
             }
           },
           "kind": "test"
@@ -1388,24 +1388,24 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-            "content": "sha256:231777a940f304e0aacf54313a7056512a44556a769f35bd0820f679ce2fcf63",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:f5231ab2c6ac3cbd34e8434bbd39223aa295c89ceb925ff851db4a8a9e0a5fd9",
             "locator": {
-              "end": 1138,
+              "end": 1143,
               "kind": "line_range",
-              "start": 1067
+              "start": 1072
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:014c5dd4d644bf43305ca1aebaa0dfe5a0020fa45934cd85ec6f7db3beec98a3",
             "locator": {
-              "end": 5601,
+              "end": 5611,
               "kind": "line_range",
-              "start": 5597
+              "start": 5607
             }
           },
           "kind": "test"
@@ -1417,12 +1417,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "921f22d8a8e37a90f900ea002ac286a2fe9fa506",
+            "blob": "7fd8d8711249af360b180fcac924679aadc00c25",
             "content": "sha256:007154d77ae9705b65ddac136462c9e9961d3b7c8733d63fd4c1ec3eb54ac7b8",
             "locator": {
-              "end": 488,
+              "end": 490,
               "kind": "line_range",
-              "start": 487
+              "start": 489
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -1435,12 +1435,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:5187759dd6296819d4d34463de47bcd6c46909ea7c53d6a826bbb51edef3ba1a",
             "locator": {
-              "end": 1508,
+              "end": 1513,
               "kind": "line_range",
-              "start": 1472
+              "start": 1477
             }
           },
           "kind": "test"
@@ -1452,12 +1452,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:5187759dd6296819d4d34463de47bcd6c46909ea7c53d6a826bbb51edef3ba1a",
             "locator": {
-              "end": 1508,
+              "end": 1513,
               "kind": "line_range",
-              "start": 1472
+              "start": 1477
             }
           },
           "kind": "test"
@@ -1469,12 +1469,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:5187759dd6296819d4d34463de47bcd6c46909ea7c53d6a826bbb51edef3ba1a",
             "locator": {
-              "end": 1508,
+              "end": 1513,
               "kind": "line_range",
-              "start": 1472
+              "start": 1477
             }
           },
           "kind": "test"
@@ -1486,12 +1486,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:5187759dd6296819d4d34463de47bcd6c46909ea7c53d6a826bbb51edef3ba1a",
             "locator": {
-              "end": 1508,
+              "end": 1513,
               "kind": "line_range",
-              "start": 1472
+              "start": 1477
             }
           },
           "kind": "test"
@@ -1503,12 +1503,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:fa11f265b09035031170d5bdc2464d8161204aa1e36f1c837b2f4c16eb5e796b",
             "locator": {
-              "end": 4215,
+              "end": 4226,
               "kind": "line_range",
-              "start": 4153
+              "start": 4164
             }
           },
           "kind": "test"
@@ -1516,16 +1516,16 @@
       ]
     },
     "342": {
-      "note": "The shared review-fact support declares test_file_briefs.py among its 43 exact consumers.",
+      "note": "The shared review-fact support declares test_file_briefs.py among its 44 exact consumers.",
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:d95177434dce83f84e1cbc394b9de34e037ff80c91c072acd18b153ec1bce252",
             "locator": {
-              "end": 3964,
+              "end": 3975,
               "kind": "line_range",
-              "start": 3907
+              "start": 3918
             }
           },
           "kind": "test"
@@ -1533,12 +1533,12 @@
       ]
     },
     "343": {
-      "note": "The lifecycle catalog declares `mcp/tests/test_githooks_l29_repairs.py` and `mcp/tests/test_sync_commit_check.py` as exact consumers on the user-settings guard and portable Node-lockfile artifacts.",
+      "note": "The lifecycle catalog declares `mcp/tests/test_githooks_l29_repairs.py` and `mcp/tests/test_sync_commit_check.py` as exact consumers on the user-settings guard and portable Node-lockfile artifacts.\n\nAnchor: \"mcp/tests/evidence-lifecycle.toml\"",
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-            "content": "sha256:5e91092cbb30a1af028c25327b44888f6bd866e06815363201102be1ab3ac3a5",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:cf7fd50f7715c45552f94eacd04f2e837b9ec978ab79cd9ec1630a46075a82f0",
             "locator": {
               "kind": "file"
             }
@@ -1548,12 +1548,12 @@
       ]
     },
     "346": {
-      "note": "The four DEP-R07 type-checker defect regression modules are declared as exact consumers on the settings-guard and Node-lockfile rows, and `test_organizational_completion_repair.py` is also declared on `node/package.json` and `repository_profile_test_support.py`.",
+      "note": "The four DEP-R07 type-checker defect regression modules are declared as exact consumers on the settings-guard and Node-lockfile rows, and `test_organizational_completion_repair.py` is also declared on `node/package.json` and `repository_profile_test_support.py`.\n\nAnchor: \"mcp/tests/evidence-lifecycle.toml\"",
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-            "content": "sha256:5e91092cbb30a1af028c25327b44888f6bd866e06815363201102be1ab3ac3a5",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:cf7fd50f7715c45552f94eacd04f2e837b9ec978ab79cd9ec1630a46075a82f0",
             "locator": {
               "kind": "file"
             }
@@ -1563,12 +1563,12 @@
       ]
     },
     "347": {
-      "note": "The three Paseo support rows — launch, role tools and runtime — register the developer-message consumer test_developer_messages.py and declare in-process fidelity. The `paseo_role_tools_test_support.py` artifact row declares `test_developer_messages.py` as an exact consumer. The `paseo_runtime_test_support.py` artifact row declares `test_developer_messages.py` as an exact consumer.",
+      "note": "The three Paseo support rows — launch, role tools and runtime — register the developer-message consumer test_developer_messages.py and declare in-process fidelity. The `paseo_role_tools_test_support.py` artifact row declares `test_developer_messages.py` as an exact consumer. The `paseo_runtime_test_support.py` artifact row declares `test_developer_messages.py` as an exact consumer.\n\nAnchor: \"mcp/tests/evidence-lifecycle.toml\"",
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-            "content": "sha256:5e91092cbb30a1af028c25327b44888f6bd866e06815363201102be1ab3ac3a5",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:cf7fd50f7715c45552f94eacd04f2e837b9ec978ab79cd9ec1630a46075a82f0",
             "locator": {
               "kind": "file"
             }
@@ -1582,48 +1582,48 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:d5a4171e25aa82480855ee3155bf330126d742fb4d588d2882b77be7870fecb9",
             "locator": {
-              "end": 5660,
+              "end": 5670,
               "kind": "line_range",
-              "start": 5657
+              "start": 5667
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:469c3ef7694d58fd6b73ca65699beec5fc267378bc514630f705b97f61c83747",
             "locator": {
-              "end": 5170,
+              "end": 5181,
               "kind": "line_range",
-              "start": 5133
+              "start": 5144
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:5821e1faf58918ffd687607d649bfb09b9db65759228aaa80111e8f69b3f0a99",
             "locator": {
-              "end": 5203,
+              "end": 5214,
               "kind": "line_range",
-              "start": 5172
+              "start": 5183
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:47b91b848f95245bf8f3426108439e9f66dcb23c49948263d199ecf7063657e9",
             "locator": {
-              "end": 4016,
+              "end": 4027,
               "kind": "line_range",
-              "start": 3980
+              "start": 3991
             }
           },
           "kind": "test"
@@ -1631,12 +1631,12 @@
       ]
     },
     "515": {
-      "note": "The catalog declares nine fixture artifacts under mcp/tests/fixtures/knowledge_files/, each introduced by 260928-MIK-L21 and each naming node:mcp/tests/test_knowledge_census_files.py::test_every_census_file_parses_by_schema_and_is_canonical as its replacement contract. This is the complete named nine-artifact class; catalog declarations do not establish execution.",
+      "note": "The catalog declares nine fixture artifacts under mcp/tests/fixtures/knowledge_files/, each introduced by 260928-MIK-L21 and each naming node:mcp/tests/test_knowledge_census_files.py::test_every_census_file_parses_by_schema_and_is_canonical as its replacement contract. This is the complete named nine-artifact class; catalog declarations do not establish execution.\n\nAnchor: \"mcp/tests/evidence-lifecycle.toml\"",
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-            "content": "sha256:5e91092cbb30a1af028c25327b44888f6bd866e06815363201102be1ab3ac3a5",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:cf7fd50f7715c45552f94eacd04f2e837b9ec978ab79cd9ec1630a46075a82f0",
             "locator": {
               "kind": "file"
             }
@@ -1646,12 +1646,12 @@
       ]
     },
     "516": {
-      "note": "The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. These source declarations establish no execution or passing result.",
+      "note": "The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. These source declarations establish no execution or passing result.\n\nAnchor: \"mcp/tests/evidence-lifecycle.toml\"",
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-            "content": "sha256:5e91092cbb30a1af028c25327b44888f6bd866e06815363201102be1ab3ac3a5",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:cf7fd50f7715c45552f94eacd04f2e837b9ec978ab79cd9ec1630a46075a82f0",
             "locator": {
               "kind": "file"
             }
@@ -1661,12 +1661,12 @@
       ]
     },
     "517": {
-      "note": "The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. These source declarations establish no execution or passing result.",
+      "note": "The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. These source declarations establish no execution or passing result.\n\nAnchor: \"mcp/tests/evidence-lifecycle.toml\"",
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-            "content": "sha256:5e91092cbb30a1af028c25327b44888f6bd866e06815363201102be1ab3ac3a5",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:cf7fd50f7715c45552f94eacd04f2e837b9ec978ab79cd9ec1630a46075a82f0",
             "locator": {
               "kind": "file"
             }
@@ -1676,12 +1676,12 @@
       ]
     },
     "518": {
-      "note": "The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. These source declarations establish no execution or passing result.",
+      "note": "The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. These source declarations establish no execution or passing result.\n\nAnchor: \"mcp/tests/evidence-lifecycle.toml\"",
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-            "content": "sha256:5e91092cbb30a1af028c25327b44888f6bd866e06815363201102be1ab3ac3a5",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:cf7fd50f7715c45552f94eacd04f2e837b9ec978ab79cd9ec1630a46075a82f0",
             "locator": {
               "kind": "file"
             }
@@ -1691,12 +1691,12 @@
       ]
     },
     "519": {
-      "note": "The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. These source declarations establish no execution or passing result.",
+      "note": "The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. These source declarations establish no execution or passing result.\n\nAnchor: \"mcp/tests/evidence-lifecycle.toml\"",
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-            "content": "sha256:5e91092cbb30a1af028c25327b44888f6bd866e06815363201102be1ab3ac3a5",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:cf7fd50f7715c45552f94eacd04f2e837b9ec978ab79cd9ec1630a46075a82f0",
             "locator": {
               "kind": "file"
             }
@@ -1706,12 +1706,12 @@
       ]
     },
     "520": {
-      "note": "The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. These source declarations establish no execution or passing result.",
+      "note": "The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. These source declarations establish no execution or passing result.\n\nAnchor: \"mcp/tests/evidence-lifecycle.toml\"",
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-            "content": "sha256:5e91092cbb30a1af028c25327b44888f6bd866e06815363201102be1ab3ac3a5",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:cf7fd50f7715c45552f94eacd04f2e837b9ec978ab79cd9ec1630a46075a82f0",
             "locator": {
               "kind": "file"
             }
@@ -1721,12 +1721,12 @@
       ]
     },
     "521": {
-      "note": "The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. These source declarations establish no execution or passing result.",
+      "note": "The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. These source declarations establish no execution or passing result.\n\nAnchor: \"mcp/tests/evidence-lifecycle.toml\"",
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-            "content": "sha256:5e91092cbb30a1af028c25327b44888f6bd866e06815363201102be1ab3ac3a5",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:cf7fd50f7715c45552f94eacd04f2e837b9ec978ab79cd9ec1630a46075a82f0",
             "locator": {
               "kind": "file"
             }
@@ -1736,12 +1736,12 @@
       ]
     },
     "522": {
-      "note": "The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. These source declarations establish no execution or passing result.",
+      "note": "The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. These source declarations establish no execution or passing result.\n\nAnchor: \"mcp/tests/evidence-lifecycle.toml\"",
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-            "content": "sha256:5e91092cbb30a1af028c25327b44888f6bd866e06815363201102be1ab3ac3a5",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:cf7fd50f7715c45552f94eacd04f2e837b9ec978ab79cd9ec1630a46075a82f0",
             "locator": {
               "kind": "file"
             }
@@ -1751,12 +1751,12 @@
       ]
     },
     "523": {
-      "note": "The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. These source declarations establish no execution or passing result.",
+      "note": "The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. These source declarations establish no execution or passing result.\n\nAnchor: \"mcp/tests/evidence-lifecycle.toml\"",
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-            "content": "sha256:5e91092cbb30a1af028c25327b44888f6bd866e06815363201102be1ab3ac3a5",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:cf7fd50f7715c45552f94eacd04f2e837b9ec978ab79cd9ec1630a46075a82f0",
             "locator": {
               "kind": "file"
             }
@@ -1766,12 +1766,12 @@
       ]
     },
     "524": {
-      "note": "The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. These source declarations establish no execution or passing result.",
+      "note": "The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. These source declarations establish no execution or passing result.\n\nAnchor: \"mcp/tests/evidence-lifecycle.toml\"",
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-            "content": "sha256:5e91092cbb30a1af028c25327b44888f6bd866e06815363201102be1ab3ac3a5",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:cf7fd50f7715c45552f94eacd04f2e837b9ec978ab79cd9ec1630a46075a82f0",
             "locator": {
               "kind": "file"
             }
@@ -1781,12 +1781,12 @@
       ]
     },
     "525": {
-      "note": "The permanent shared settings guard declares its owner, replacement node and exact consumers.",
+      "note": "The permanent shared settings guard declares its owner, replacement node and exact consumers.\n\nAnchor: \"mcp/tests/evidence-lifecycle.toml\"",
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-            "content": "sha256:5e91092cbb30a1af028c25327b44888f6bd866e06815363201102be1ab3ac3a5",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:cf7fd50f7715c45552f94eacd04f2e837b9ec978ab79cd9ec1630a46075a82f0",
             "locator": {
               "kind": "file"
             }
@@ -1796,12 +1796,12 @@
       ]
     },
     "526": {
-      "note": "The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. These source declarations establish no execution or passing result.",
+      "note": "The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. These source declarations establish no execution or passing result.\n\nAnchor: \"mcp/tests/evidence-lifecycle.toml\"",
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-            "content": "sha256:5e91092cbb30a1af028c25327b44888f6bd866e06815363201102be1ab3ac3a5",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:cf7fd50f7715c45552f94eacd04f2e837b9ec978ab79cd9ec1630a46075a82f0",
             "locator": {
               "kind": "file"
             }
@@ -1811,12 +1811,12 @@
       ]
     },
     "527": {
-      "note": "The role-agent and role-message consumer declarations belong to the existing settings-guard, Node-lockfile, Paseo-launch and Paseo-runtime artifact rows; declarations establish reachability, not execution.",
+      "note": "The role-agent and role-message consumer declarations belong to the existing settings-guard, Node-lockfile, Paseo-launch and Paseo-runtime artifact rows; declarations establish reachability, not execution.\n\nAnchor: \"mcp/tests/evidence-lifecycle.toml\"",
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-            "content": "sha256:5e91092cbb30a1af028c25327b44888f6bd866e06815363201102be1ab3ac3a5",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:cf7fd50f7715c45552f94eacd04f2e837b9ec978ab79cd9ec1630a46075a82f0",
             "locator": {
               "kind": "file"
             }
@@ -1826,12 +1826,12 @@
       ]
     },
     "528": {
-      "note": "The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. These source declarations establish no execution or passing result.",
+      "note": "The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. These source declarations establish no execution or passing result.\n\nAnchor: \"mcp/tests/evidence-lifecycle.toml\"",
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-            "content": "sha256:5e91092cbb30a1af028c25327b44888f6bd866e06815363201102be1ab3ac3a5",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:cf7fd50f7715c45552f94eacd04f2e837b9ec978ab79cd9ec1630a46075a82f0",
             "locator": {
               "kind": "file"
             }
@@ -1841,12 +1841,12 @@
       ]
     },
     "529": {
-      "note": "The held consumers of `mcp/tests/anchor_fixture_models.py` include `mcp/tests/test_landing_state_refusals.py`, `mcp/tests/test_tool_answer_rows_l111.py`. The existing artifact identity and metadata remain declared; this is not a new addition or execution account.",
+      "note": "The held consumers of `mcp/tests/anchor_fixture_models.py` include `mcp/tests/test_landing_state_refusals.py`, `mcp/tests/test_tool_answer_rows_l111.py`. The existing artifact identity and metadata remain declared; this is not a new addition or execution account.\n\nAnchor: \"mcp/tests/evidence-lifecycle.toml\"",
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-            "content": "sha256:5e91092cbb30a1af028c25327b44888f6bd866e06815363201102be1ab3ac3a5",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:cf7fd50f7715c45552f94eacd04f2e837b9ec978ab79cd9ec1630a46075a82f0",
             "locator": {
               "kind": "file"
             }
@@ -1856,12 +1856,12 @@
       ]
     },
     "530": {
-      "note": "The held consumers of `mcp/tests/knowledge_rows_test_support.py` include `mcp/tests/test_landing_state_refusals.py`, `mcp/tests/test_tool_answer_rows_l111.py`. The existing artifact identity and metadata remain declared; this is not a new addition or execution account.",
+      "note": "The held consumers of `mcp/tests/knowledge_rows_test_support.py` include `mcp/tests/test_landing_state_refusals.py`, `mcp/tests/test_tool_answer_rows_l111.py`. The existing artifact identity and metadata remain declared; this is not a new addition or execution account.\n\nAnchor: \"mcp/tests/evidence-lifecycle.toml\"",
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-            "content": "sha256:5e91092cbb30a1af028c25327b44888f6bd866e06815363201102be1ab3ac3a5",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:cf7fd50f7715c45552f94eacd04f2e837b9ec978ab79cd9ec1630a46075a82f0",
             "locator": {
               "kind": "file"
             }
@@ -1871,12 +1871,12 @@
       ]
     },
     "531": {
-      "note": "The read_boundary_oracle_test_support.py artifact declares test_abandoned_series_closeout.py, test_closeout_refusal_aftermath.py, test_direct_landing_leaf_identity.py, test_enclosure_without_remains.py, test_knowledge_gate_routes.py and test_master_chain_public_routes.py among its exact consumers, alongside its retained metadata and other consumers. Declaration is not execution.",
+      "note": "The read_boundary_oracle_test_support.py artifact declares test_abandoned_series_closeout.py, test_closeout_refusal_aftermath.py, test_direct_landing_leaf_identity.py, test_enclosure_without_remains.py, test_knowledge_gate_routes.py and test_master_chain_public_routes.py among its exact consumers, alongside its retained metadata and other consumers. Declaration is not execution.\n\nAnchor: \"mcp/tests/evidence-lifecycle.toml\"",
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-            "content": "sha256:5e91092cbb30a1af028c25327b44888f6bd866e06815363201102be1ab3ac3a5",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:cf7fd50f7715c45552f94eacd04f2e837b9ec978ab79cd9ec1630a46075a82f0",
             "locator": {
               "kind": "file"
             }
@@ -1886,16 +1886,14 @@
       ]
     },
     "532": {
-      "note": "The held consumers of `mcp/tests/read_scope_test_support.py` include `mcp/tests/test_landing_state_refusals.py`, `mcp/tests/test_tool_answer_rows_l111.py`. The existing artifact identity and metadata remain declared; this is not a new addition or execution account.",
+      "note": "The held consumers of `mcp/tests/read_scope_test_support.py` include `mcp/tests/test_landing_state_refusals.py`, `mcp/tests/test_tool_answer_rows_l111.py`. The existing artifact identity and metadata remain declared; this is not a new addition or execution account.\n\nAnchor: \"mcp/tests/evidence-lifecycle.toml\"",
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-            "content": "sha256:9d4c390e1cd6bddeab0ac590f244f69177c3d67b1c98c4c656c50d5af477cd79",
+            "blob": "175c8d2d597540472f3eb3b69f9dcaa9649e39f2",
+            "content": "sha256:8fc695120513b32c141d63d1288592093db2e27e04d35b3b39374590398947b4",
             "locator": {
-              "end": 4804,
-              "kind": "line_range",
-              "start": 4759
+              "kind": "file"
             }
           },
           "kind": "test"
@@ -1903,12 +1901,12 @@
       ]
     },
     "533": {
-      "note": "The native-worklist support artifact mcp/tests/writer_worklist_test_support.py declares mcp/tests/test_closeout_live_gate.py and mcp/tests/test_workspace_wake_zero_census.py as exact consumers. The current declaration establishes dependency reachability, not execution.",
+      "note": "The native-worklist support artifact mcp/tests/writer_worklist_test_support.py declares mcp/tests/test_closeout_live_gate.py and mcp/tests/test_workspace_wake_zero_census.py as exact consumers. The current declaration establishes dependency reachability, not execution.\n\nAnchor: \"mcp/tests/evidence-lifecycle.toml\"",
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-            "content": "sha256:5e91092cbb30a1af028c25327b44888f6bd866e06815363201102be1ab3ac3a5",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:cf7fd50f7715c45552f94eacd04f2e837b9ec978ab79cd9ec1630a46075a82f0",
             "locator": {
               "kind": "file"
             }
@@ -1918,16 +1916,14 @@
       ]
     },
     "534": {
-      "note": "The exact consumer populations are eight for test_comparison_changeset.py, twelve for test_knowledge_overview_order.py and thirteen for test_cleanup_repeated_archive_ready.py. conversation_open_test_support.py and eve_adapter_event_test_support.py have no artifact record. reviewer_worklist_process_test_support.py is a declared artifact. These source declarations establish no execution or passing result.",
+      "note": "The exact consumer populations are eight for test_comparison_changeset.py, twelve for test_knowledge_overview_order.py and thirteen for test_cleanup_repeated_archive_ready.py. conversation_open_test_support.py and eve_adapter_event_test_support.py have no artifact record. reviewer_worklist_process_test_support.py is a declared artifact. These source declarations establish no execution or passing result.\n\nAnchor: \"mcp/tests/evidence-lifecycle.toml\"",
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-            "content": "sha256:ed54a755fbed1c6105c41a3a53be5406fd9fb2e09b07091b1075370d6f47125b",
+            "blob": "175c8d2d597540472f3eb3b69f9dcaa9649e39f2",
+            "content": "sha256:8fc695120513b32c141d63d1288592093db2e27e04d35b3b39374590398947b4",
             "locator": {
-              "end": 4933,
-              "kind": "line_range",
-              "start": 4933
+              "kind": "file"
             }
           },
           "kind": "test"
@@ -1935,12 +1931,12 @@
       ]
     },
     "535": {
-      "note": "The five test_review_evidence_ modules — bounded_collections, eof, intended, packet and residuals — are declared as exact consumers of _user_settings_guard.py and the portable Node package-lock fixture, and of no other artifact. Catalog membership is not execution. The portable Node package-lock fixture row lists the same five modules. No other artifact row in the catalog lists any of the five modules.",
+      "note": "The five test_review_evidence_ modules — bounded_collections, eof, intended, packet and residuals — are declared as exact consumers of _user_settings_guard.py and the portable Node package-lock fixture, and of no other artifact. Catalog membership is not execution. The portable Node package-lock fixture row lists the same five modules. No other artifact row in the catalog lists any of the five modules.\n\nAnchor: \"mcp/tests/evidence-lifecycle.toml\"",
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-            "content": "sha256:5e91092cbb30a1af028c25327b44888f6bd866e06815363201102be1ab3ac3a5",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:cf7fd50f7715c45552f94eacd04f2e837b9ec978ab79cd9ec1630a46075a82f0",
             "locator": {
               "kind": "file"
             }
@@ -1950,12 +1946,12 @@
       ]
     },
     "536": {
-      "note": "The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. These source declarations establish no execution or passing result.",
+      "note": "The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. These source declarations establish no execution or passing result.\n\nAnchor: \"mcp/tests/evidence-lifecycle.toml\"",
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-            "content": "sha256:5e91092cbb30a1af028c25327b44888f6bd866e06815363201102be1ab3ac3a5",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:cf7fd50f7715c45552f94eacd04f2e837b9ec978ab79cd9ec1630a46075a82f0",
             "locator": {
               "kind": "file"
             }
@@ -1965,12 +1961,12 @@
       ]
     },
     "537": {
-      "note": "The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. These source declarations establish no execution or passing result.",
+      "note": "The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. These source declarations establish no execution or passing result.\n\nAnchor: \"mcp/tests/evidence-lifecycle.toml\"",
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-            "content": "sha256:5e91092cbb30a1af028c25327b44888f6bd866e06815363201102be1ab3ac3a5",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:cf7fd50f7715c45552f94eacd04f2e837b9ec978ab79cd9ec1630a46075a82f0",
             "locator": {
               "kind": "file"
             }
@@ -1980,12 +1976,12 @@
       ]
     },
     "538": {
-      "note": "The catalog declares the browser suite as a consumer of the settings-guard and portable Node-lockfile artifacts.",
+      "note": "The catalog declares the browser suite as a consumer of the settings-guard and portable Node-lockfile artifacts.\n\nAnchor: \"mcp/tests/evidence-lifecycle.toml\"",
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-            "content": "sha256:5e91092cbb30a1af028c25327b44888f6bd866e06815363201102be1ab3ac3a5",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:cf7fd50f7715c45552f94eacd04f2e837b9ec978ab79cd9ec1630a46075a82f0",
             "locator": {
               "kind": "file"
             }
@@ -1995,12 +1991,12 @@
       ]
     },
     "539": {
-      "note": "The existing user-settings guard and portable Node-lockfile artifact rows each declare the digest, manifest and pointer instruction-renewal test modules as exact consumers. Membership establishes dependency reachability, not execution or acceptance.",
+      "note": "The existing user-settings guard and portable Node-lockfile artifact rows each declare the digest, manifest and pointer instruction-renewal test modules as exact consumers. Membership establishes dependency reachability, not execution or acceptance.\n\nAnchor: \"mcp/tests/evidence-lifecycle.toml\"",
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-            "content": "sha256:5e91092cbb30a1af028c25327b44888f6bd866e06815363201102be1ab3ac3a5",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:cf7fd50f7715c45552f94eacd04f2e837b9ec978ab79cd9ec1630a46075a82f0",
             "locator": {
               "kind": "file"
             }
@@ -2010,12 +2006,12 @@
       ]
     },
     "540": {
-      "note": "The two new modules appear on the settings-guard, coherence-support, L110-rows and Node-lockfile consumer lists.",
+      "note": "The two new modules appear on the settings-guard, coherence-support, L110-rows and Node-lockfile consumer lists.\n\nAnchor: \"mcp/tests/evidence-lifecycle.toml\"",
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-            "content": "sha256:5e91092cbb30a1af028c25327b44888f6bd866e06815363201102be1ab3ac3a5",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:cf7fd50f7715c45552f94eacd04f2e837b9ec978ab79cd9ec1630a46075a82f0",
             "locator": {
               "kind": "file"
             }
@@ -2025,12 +2021,12 @@
       ]
     },
     "541": {
-      "note": "The existing artifact rows name the two Lean modules as consumers.",
+      "note": "The existing artifact rows name the two Lean modules as consumers.\n\nAnchor: \"mcp/tests/evidence-lifecycle.toml\"",
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-            "content": "sha256:5e91092cbb30a1af028c25327b44888f6bd866e06815363201102be1ab3ac3a5",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:cf7fd50f7715c45552f94eacd04f2e837b9ec978ab79cd9ec1630a46075a82f0",
             "locator": {
               "kind": "file"
             }
@@ -2040,12 +2036,12 @@
       ]
     },
     "542": {
-      "note": "The settings guard lists the crossing dependent writer test as a consumer.",
+      "note": "The settings guard lists the crossing dependent writer test as a consumer.\n\nAnchor: \"mcp/tests/evidence-lifecycle.toml\"",
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-            "content": "sha256:5e91092cbb30a1af028c25327b44888f6bd866e06815363201102be1ab3ac3a5",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:cf7fd50f7715c45552f94eacd04f2e837b9ec978ab79cd9ec1630a46075a82f0",
             "locator": {
               "kind": "file"
             }
@@ -2055,12 +2051,12 @@
       ]
     },
     "543": {
-      "note": "The portable Node lockfile lists the crossing dependent writer test as a consumer.",
+      "note": "The portable Node lockfile lists the crossing dependent writer test as a consumer.\n\nAnchor: \"mcp/tests/evidence-lifecycle.toml\"",
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-            "content": "sha256:5e91092cbb30a1af028c25327b44888f6bd866e06815363201102be1ab3ac3a5",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:cf7fd50f7715c45552f94eacd04f2e837b9ec978ab79cd9ec1630a46075a82f0",
             "locator": {
               "kind": "file"
             }
@@ -2502,12 +2498,12 @@
       ]
     },
     "569": {
-      "note": "The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. Both settings-guard and Node-lockfile artifact rows declare the four surviving unit-regression L192 retired-provider tests (the five removed provider-specific L192 suites, including test_l192_projection_watch_roots.py, are absent from the shared rows and Paseo runtime support). The two shared rows also declare the after-discovery, publication merge admission and landing workflow setting cases. The retired provider-current-state module has no exact consumer declaration. These source declarations establish no execution or passing result.",
+      "note": "The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. Both settings-guard and Node-lockfile artifact rows declare the four surviving unit-regression L192 retired-provider tests (the five removed provider-specific L192 suites, including test_l192_projection_watch_roots.py, are absent from the shared rows and Paseo runtime support). The two shared rows also declare the after-discovery, publication merge admission and landing workflow setting cases. The retired provider-current-state module has no exact consumer declaration. These source declarations establish no execution or passing result.\n\nAnchor: \"mcp/tests/test-evidence-lanes.toml\"",
       "targets": [
         {
           "anchor": {
-            "blob": "921f22d8a8e37a90f900ea002ac286a2fe9fa506",
-            "content": "sha256:96a95274051b9fd87446270c59740ac13373d86eaf43194f478f83a9f1f33919",
+            "blob": "7fd8d8711249af360b180fcac924679aadc00c25",
+            "content": "sha256:7aee0543533030941fea0c58b974f7197906058b9afc00e3925d92e061d21d1e",
             "locator": {
               "kind": "file"
             },
@@ -2603,12 +2599,12 @@
       ]
     },
     "574": {
-      "note": "The catalog includes the permanent local-composition tool_answer_l111_test_support artifact and tool-answer-l111-shaped-rows replacement contract. These declarations establish ownership/reachability, not observed execution or a fresh acceptance census.",
+      "note": "The catalog includes the permanent local-composition tool_answer_l111_test_support artifact and tool-answer-l111-shaped-rows replacement contract. These declarations establish ownership/reachability, not observed execution or a fresh acceptance census.\n\nAnchor: \"mcp/tests/evidence-lifecycle.toml\"",
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-            "content": "sha256:5e91092cbb30a1af028c25327b44888f6bd866e06815363201102be1ab3ac3a5",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:cf7fd50f7715c45552f94eacd04f2e837b9ec978ab79cd9ec1630a46075a82f0",
             "locator": {
               "kind": "file"
             }
@@ -2618,12 +2614,12 @@
       ]
     },
     "575": {
-      "note": "The Node package-lock artifact declares test_reviewer_worklist_process.py, test_reviewer_worklist_reads.py and test_reviewer_worklist_warm.py as exact consumers.",
+      "note": "The Node package-lock artifact declares test_reviewer_worklist_process.py, test_reviewer_worklist_reads.py and test_reviewer_worklist_warm.py as exact consumers.\n\nAnchor: \"mcp/tests/evidence-lifecycle.toml\"",
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-            "content": "sha256:5e91092cbb30a1af028c25327b44888f6bd866e06815363201102be1ab3ac3a5",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:cf7fd50f7715c45552f94eacd04f2e837b9ec978ab79cd9ec1630a46075a82f0",
             "locator": {
               "kind": "file"
             }
@@ -2633,12 +2629,12 @@
       ]
     },
     "576": {
-      "note": "The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. These source declarations establish no execution or passing result.",
+      "note": "The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. These source declarations establish no execution or passing result.\n\nAnchor: \"mcp/tests/evidence-lifecycle.toml\"",
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-            "content": "sha256:5e91092cbb30a1af028c25327b44888f6bd866e06815363201102be1ab3ac3a5",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:cf7fd50f7715c45552f94eacd04f2e837b9ec978ab79cd9ec1630a46075a82f0",
             "locator": {
               "kind": "file"
             }
@@ -2648,12 +2644,12 @@
       ]
     },
     "584": {
-      "note": "The catalog includes the permanent local-composition tool_answer_l111_test_support artifact and tool-answer-l111-shaped-rows replacement contract. These declarations establish ownership/reachability, not observed execution or a fresh acceptance census.",
+      "note": "The catalog includes the permanent local-composition tool_answer_l111_test_support artifact and tool-answer-l111-shaped-rows replacement contract. These declarations establish ownership/reachability, not observed execution or a fresh acceptance census.\n\nAnchor: \"mcp/tests/evidence-lifecycle.toml\"",
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-            "content": "sha256:5e91092cbb30a1af028c25327b44888f6bd866e06815363201102be1ab3ac3a5",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:cf7fd50f7715c45552f94eacd04f2e837b9ec978ab79cd9ec1630a46075a82f0",
             "locator": {
               "kind": "file"
             }
@@ -2663,12 +2659,12 @@
       ]
     },
     "585": {
-      "note": "The Node package-lock artifact declares test_reviewer_worklist_process.py, test_reviewer_worklist_reads.py and test_reviewer_worklist_warm.py as exact consumers.",
+      "note": "The Node package-lock artifact declares test_reviewer_worklist_process.py, test_reviewer_worklist_reads.py and test_reviewer_worklist_warm.py as exact consumers.\n\nAnchor: \"mcp/tests/evidence-lifecycle.toml\"",
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-            "content": "sha256:5e91092cbb30a1af028c25327b44888f6bd866e06815363201102be1ab3ac3a5",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:cf7fd50f7715c45552f94eacd04f2e837b9ec978ab79cd9ec1630a46075a82f0",
             "locator": {
               "kind": "file"
             }
@@ -2678,12 +2674,12 @@
       ]
     },
     "586": {
-      "note": "The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. These source declarations establish no execution or passing result.",
+      "note": "The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. These source declarations establish no execution or passing result.\n\nAnchor: \"mcp/tests/evidence-lifecycle.toml\"",
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-            "content": "sha256:5e91092cbb30a1af028c25327b44888f6bd866e06815363201102be1ab3ac3a5",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:cf7fd50f7715c45552f94eacd04f2e837b9ec978ab79cd9ec1630a46075a82f0",
             "locator": {
               "kind": "file"
             }
@@ -2697,36 +2693,36 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:9e9bfe02970066420a05cc2782937c2b6051ff5245de00653cc928d997519a61",
             "locator": {
-              "end": 636,
+              "end": 637,
               "kind": "line_range",
-              "start": 636
+              "start": 637
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:9e9bfe02970066420a05cc2782937c2b6051ff5245de00653cc928d997519a61",
             "locator": {
-              "end": 3206,
+              "end": 3213,
               "kind": "line_range",
-              "start": 3206
+              "start": 3213
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:9e9bfe02970066420a05cc2782937c2b6051ff5245de00653cc928d997519a61",
             "locator": {
-              "end": 4670,
+              "end": 4686,
               "kind": "line_range",
-              "start": 4670
+              "start": 4686
             }
           },
           "kind": "test"
@@ -2738,7 +2734,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:2ce63aa8a66aeb5b7bafb88763c4755e77ee3136f99ed5fed179a35273205fd2",
             "locator": {
               "end": 65,
@@ -2750,12 +2746,12 @@
         },
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:7f392a0880e392b9a28b05b4fe546666dca5bac25836c7a5f57c9c67c2af599a",
             "locator": {
-              "end": 2635,
+              "end": 2641,
               "kind": "line_range",
-              "start": 2635
+              "start": 2641
             }
           },
           "kind": "test"
@@ -2767,12 +2763,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:5305b7ef369303a4707a3a401b6589ac9e08326e08e57b2febd4d83a7c88791a",
             "locator": {
-              "end": 4330,
+              "end": 4341,
               "kind": "line_range",
-              "start": 4313
+              "start": 4324
             }
           },
           "kind": "test"
@@ -2784,12 +2780,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:2ceb7aef3e32c00ff61ffbd8ecf7ab7c87aba4c393349a12ab78d7e342290f0c",
             "locator": {
-              "end": 4542,
+              "end": 4555,
               "kind": "line_range",
-              "start": 4525
+              "start": 4538
             }
           },
           "kind": "test"
@@ -2801,12 +2797,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:43e7fad41597b082705d5c8daaefe486311e09644797b7a5f525d4a1a06b8887",
             "locator": {
-              "end": 5635,
+              "end": 5645,
               "kind": "line_range",
-              "start": 5632
+              "start": 5642
             }
           },
           "kind": "test"
@@ -2814,6 +2810,189 @@
       ]
     },
     "592": {
+      "note": "The seat forwarder support is a permanent `seat-tool-server` shared-support artifact with five exact consumers and the twenty-threads node as its replacement contract.\n\nAnchor: \"mcp/tests/seat_forwarder_support.py\"",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:fc2ecd98734c2ebfd70deeed72520fa4888c3963a6ef10238c587f310d3b3325",
+            "locator": {
+              "end": 5049,
+              "kind": "line_range",
+              "start": 5030
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "593": {
+      "note": "The settings guard and the Node lockfile declare the seat tool-server modules as exact consumers.\n\nAnchor: \"mcp/tests/test_seat_folder_bounds.py\"",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:6cbdc153e5c0246b1bc55585ebbf6dff77ccf9c82c29b2e6f1da35a381865949",
+            "locator": {
+              "end": 795,
+              "kind": "line_range",
+              "start": 790
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:6cbdc153e5c0246b1bc55585ebbf6dff77ccf9c82c29b2e6f1da35a381865949",
+            "locator": {
+              "end": 3371,
+              "kind": "line_range",
+              "start": 3366
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:320dc9022d89940c97290b4aeffde4f9763ed9b4ee7b5493ba217311082c94e7",
+            "locator": {
+              "end": 307,
+              "kind": "line_range",
+              "start": 307
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:dba73c33b1ef97984d7eb42e60d0887a954f8bf16e203eaec7b55db7844a1f8a",
+            "locator": {
+              "end": 481,
+              "kind": "line_range",
+              "start": 481
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:320dc9022d89940c97290b4aeffde4f9763ed9b4ee7b5493ba217311082c94e7",
+            "locator": {
+              "end": 2883,
+              "kind": "line_range",
+              "start": 2883
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:dba73c33b1ef97984d7eb42e60d0887a954f8bf16e203eaec7b55db7844a1f8a",
+            "locator": {
+              "end": 3057,
+              "kind": "line_range",
+              "start": 3057
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "594": {
+      "note": "The explainer-host, canvas-host and launch support rows declare the adopted-seat, seat-record and tool-server start modules.\n\nAnchor: \"mcp/tests/test_explainer_seat_tool_server.py\"; \"mcp/tests/test_launch_seat_server_records.py\"; \"mcp/tests/test_paseo_tool_server_start.py\"",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:320dc9022d89940c97290b4aeffde4f9763ed9b4ee7b5493ba217311082c94e7",
+            "locator": {
+              "end": 1131,
+              "kind": "line_range",
+              "start": 1131
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:320dc9022d89940c97290b4aeffde4f9763ed9b4ee7b5493ba217311082c94e7",
+            "locator": {
+              "end": 1531,
+              "kind": "line_range",
+              "start": 1531
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:dba73c33b1ef97984d7eb42e60d0887a954f8bf16e203eaec7b55db7844a1f8a",
+            "locator": {
+              "end": 4504,
+              "kind": "line_range",
+              "start": 4504
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:b978f0b835db8c9e614c91a0beb679f82ebf50980fea52f428a1412b3537b448",
+            "locator": {
+              "end": 4520,
+              "kind": "line_range",
+              "start": 4520
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:dba73c33b1ef97984d7eb42e60d0887a954f8bf16e203eaec7b55db7844a1f8a",
+            "locator": {
+              "end": 4590,
+              "kind": "line_range",
+              "start": 4590
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:dba73c33b1ef97984d7eb42e60d0887a954f8bf16e203eaec7b55db7844a1f8a",
+            "locator": {
+              "end": 4648,
+              "kind": "line_range",
+              "start": 4648
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:b978f0b835db8c9e614c91a0beb679f82ebf50980fea52f428a1412b3537b448",
+            "locator": {
+              "end": 4682,
+              "kind": "line_range",
+              "start": 4682
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "595": {
       "note": "Under `261125-DEP-L12`, the lifecycle catalog declares `mcp/tests/task_doc_refusal_test_support.py` as a permanent `shared-support` artifact owned by `task-doc-refusal-repins`, with ten exact consumers: the eight repaired refusal modules plus `test_series_finalize_rules.py` and `test_sprint_archive_enclosures.py`. It adds the shared typed refusal envelope and no contract.\n\nAnchor: `mcp/tests/task_doc_refusal_test_support.py`",
       "targets": [
         {
@@ -2916,12 +3095,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:5175cd781ff3d2ac995e576fa125e2199507ba3319dcf8953ebe2a34406eb100",
             "locator": {
-              "end": 2647,
+              "end": 2653,
               "kind": "line_range",
-              "start": 2634
+              "start": 2640
             }
           },
           "kind": "test"
@@ -2933,12 +3112,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
             "content": "sha256:109a32f3bb37d39cecba57ae8adcbf43efd4a48853aa30c127577b79d131ca94",
             "locator": {
-              "end": 4956,
+              "end": 4972,
               "kind": "line_range",
-              "start": 4932
+              "start": 4948
             }
           },
           "kind": "test"

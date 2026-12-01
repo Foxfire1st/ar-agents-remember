@@ -26,6 +26,8 @@ launch must give its agent from that request: `receipt()`, `artifact()`, `handov
 `watch_launch()` recording, at each launch command, the receipt on disk and whether its artifact exists.
 `assert_applied_is_recorded()` checks the receipt says what the agent was given.
 
+`tool_server()` expects the canonical seat definition: the launching interpreter runs the fixture source's `mcp/seat/forwarder.py` with `-I -S`, followed by `--seat <agent id>` and `--config <settings file>`, with `PYTHONPATH` set to the source tree. `assert_applied_is_recorded()` expects the receipt's tool server to record `plannedServing` `seat server` beside the applied flag, the command, the environment and the source root.
+
 - **Creation payloads.** `_agent_create()` records a service tier only when `featureValues` actually carries
   `service_tier`, copies any supplied `featureValues` map separately and keeps `modeId` when it is supplied, so a
   permission-feature-only payload needs no service tier. An existing-only request for an absent agent returns a typed failure before the fake creates an agent.
@@ -46,6 +48,7 @@ test cannot pass on a value production would never send.
 ## Evidence
 
 - The shared fixture records bridge calls and derives the handover artifacts, recovery note and task-server definition from each launch request. [1]
+- The expected tool server is the source's forwarder with `--seat` and `--config`, and the receipt must record `plannedServing` `seat server`. [5]
 
 
 - The stateful fake records calls, can fail before or after an effect, and supports incomplete live listings. Fixture message formatting uses the production artifact helper. [2]

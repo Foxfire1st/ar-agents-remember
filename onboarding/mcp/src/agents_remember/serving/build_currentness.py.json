@@ -3,8 +3,26 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "1163730323bb54006aede86eb251a53e97a8ecc5",
-        "content": "sha256:ad29bddfed7c93af39c1532a2ee5739fa5ba872b055db1c55fcc1bcc39f218e1",
+        "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
+        "content": "sha256:086a5f47f45d023905aaeabf49d2317f4602af5b73f3870cbc36b2b91150ad99",
+        "locator": {
+          "kind": "symbol",
+          "name": "_REMEDIES"
+        }
+      },
+      "id": "RLZ-BX3H2B",
+      "invariant": "INV-DGTQG6",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 9, the advice to reconnect",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Gives the `mcp-seat` role a remedy of its own and keeps the restart advice for every other tool-server role.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
+        "content": "sha256:05d096e1b1a9d2b1c23c930da33fd5d4332ca1c3fddfd3cccfaef7745f443609",
         "locator": {
           "kind": "symbol",
           "name": "build_currentness"
@@ -21,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "1163730323bb54006aede86eb251a53e97a8ecc5",
-        "content": "sha256:323abf566f9a68ea2510c1b8cc769b3351a96ef9047d91d33088bbe31f84226d",
+        "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
+        "content": "sha256:065c0aaa0402187bd74cf5a41fd4ee57b21afa075d831eb426686dd1f05f3ae8",
         "locator": {
           "kind": "symbol",
           "name": "_BuildComparisons.inspect"
@@ -36,6 +54,24 @@
       },
       "rationale": "Compares a fixed loaded build identity with the current installed digest and reports current, stale or unknown without replacing that boot identity.",
       "role": "unclassified"
+    },
+    {
+      "anchor": {
+        "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
+        "content": "sha256:065c0aaa0402187bd74cf5a41fd4ee57b21afa075d831eb426686dd1f05f3ae8",
+        "locator": {
+          "kind": "symbol",
+          "name": "_BuildComparisons.inspect"
+        }
+      },
+      "id": "RLZ-WA6MYX",
+      "invariant": "INV-DGTQG6",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 9, the advice to reconnect",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Chooses the remedy by the role of the process it inspects.",
+      "role": "enforcement"
     }
   ],
   "references": {
@@ -44,12 +80,90 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1163730323bb54006aede86eb251a53e97a8ecc5",
-            "content": "sha256:323abf566f9a68ea2510c1b8cc769b3351a96ef9047d91d33088bbe31f84226d",
+            "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
+            "content": "sha256:065c0aaa0402187bd74cf5a41fd4ee57b21afa075d831eb426686dd1f05f3ae8",
             "locator": {
               "kind": "symbol",
               "name": "inspect"
             }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "10": {
+      "note": "A seat-server role gets the reconnect remedy; `mcp`, `mcp-fallback` and an unknown role get the restart-or-reconnect remedy.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "afe412ef9cff6f9f05ea24471910c0089237022d",
+            "content": "sha256:a867f3144ec0d479c09c573ba98024ecd96c4450300dd105e78b612d7775dbc5",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_inventory_identifies_stale_servers_and_role_specific_remedies"
+            },
+            "path": "mcp/tests/test_build_currentness.py"
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "11": {
+      "note": "The tool dispatcher and `server_info` read currentness under the process's running-server role.\n\nAnchor: `registry_role`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
+            "content": "sha256:756138814366f1b68c0bb98aea029feed1787f5b11fd55843d683180827b0703",
+            "locator": {
+              "end": 252,
+              "kind": "line_range",
+              "start": 248
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "106ff84b2ee4e38d557e9ec6470199afc8822dc9",
+            "content": "sha256:eb607e51048cda26f43cafe04f1a2b6beaa03919311210d24fdfce7f7dbb7bb0",
+            "locator": {
+              "end": 119,
+              "kind": "line_range",
+              "start": 119
+            },
+            "path": "mcp/src/agents_remember/mcp/tools/core.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "12": {
+      "note": "The installed digest comes from `runtime_source_digest`, which `build_info` imports from the kernel module.\n\nAnchor: `runtime_source_digest`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
+            "content": "sha256:8f5ef87a8df2649aa993700635c6265c31637f923e270a9425dfd3e6213059e3",
+            "locator": {
+              "end": 100,
+              "kind": "line_range",
+              "start": 100
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "32924bf2df1c67028a252a4b35cee5d06de3dc85",
+            "content": "sha256:89f624379ef414bf46b4bf1692dda7a3548e4ee6aaa08b45973efe1bfa87f04a",
+            "locator": {
+              "end": 35,
+              "kind": "line_range",
+              "start": 35
+            },
+            "path": "mcp/src/agents_remember/serving/build_info.py"
           },
           "kind": "code"
         }
@@ -60,7 +174,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1163730323bb54006aede86eb251a53e97a8ecc5",
+            "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
             "content": "sha256:18906e2b1ee5c79100eb2936663099eaebb9b71325d6f218c9abb0a8654d7615",
             "locator": {
               "kind": "symbol",
@@ -71,12 +185,11 @@
         },
         {
           "anchor": {
-            "blob": "1163730323bb54006aede86eb251a53e97a8ecc5",
+            "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
             "content": "sha256:1f36cf4a1dfa2aa56a945bd87801a53f9e21a37d3159a5d5de2d3781ffc52ec7",
             "locator": {
-              "end": 90,
-              "kind": "line_range",
-              "start": 83
+              "kind": "symbol",
+              "name": "_digest"
             }
           },
           "kind": "code"
@@ -88,7 +201,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1163730323bb54006aede86eb251a53e97a8ecc5",
+            "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
             "content": "sha256:5f55224d40a5e44bb0079fd8438da70e6271001975c6a81c414ec4894a7b65b4",
             "locator": {
               "kind": "symbol",
@@ -104,7 +217,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1163730323bb54006aede86eb251a53e97a8ecc5",
+            "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
             "content": "sha256:a016fd0635bfb5ac9ee1e8d0e439579203f0115ff3fcbad7df2d365f8c582e01",
             "locator": {
               "kind": "symbol",
@@ -120,12 +233,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1163730323bb54006aede86eb251a53e97a8ecc5",
-            "content": "sha256:ad29bddfed7c93af39c1532a2ee5739fa5ba872b055db1c55fcc1bcc39f218e1",
+            "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
+            "content": "sha256:05d096e1b1a9d2b1c23c930da33fd5d4332ca1c3fddfd3cccfaef7745f443609",
             "locator": {
-              "end": 144,
-              "kind": "line_range",
-              "start": 137
+              "kind": "symbol",
+              "name": "build_currentness"
             }
           },
           "kind": "code"
@@ -133,18 +245,29 @@
       ]
     },
     "6": {
-      "note": "The digest covers `*.py` files only.\n\nAnchor: `rglob(\"*.py\")`",
+      "note": "The digest covers `*.py` files only.",
       "targets": [
         {
           "anchor": {
-            "blob": "0a98d07922b6fc1d752ba17136ea7a1634652373",
-            "content": "sha256:29d066a4fa51853d90b9d76b61e391ad6bb832eb997b57147da52424a9808943",
+            "blob": "2207e4775192f0df73a77fc9f1a96a2d06c2f2ef",
+            "content": "sha256:8ea260803c6d78217e2707edcfb388eb37f2097b339dda7e3a375e84b0328727",
             "locator": {
-              "end": 101,
-              "kind": "line_range",
-              "start": 76
+              "kind": "symbol",
+              "name": "runtime_source_digest"
             },
-            "path": "mcp/src/agents_remember/serving/build_info.py"
+            "path": "mcp/src/agents_remember/kernel/source_digest.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "2207e4775192f0df73a77fc9f1a96a2d06c2f2ef",
+            "content": "sha256:f3e6eed0706a95f9c248fa43866b0ed6cac9e40969820a44fcc6e5a7c7d0dfb8",
+            "locator": {
+              "kind": "symbol",
+              "name": "_python_files"
+            },
+            "path": "mcp/src/agents_remember/kernel/source_digest.py"
           },
           "kind": "code"
         }
@@ -155,8 +278,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ac27878f66809b38af1b0024e578929952f086fd",
-            "content": "sha256:e76204e842ef58a2a4c5637bcd33380e0a6abc09045a4af8f080a3db14a73c60",
+            "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
+            "content": "sha256:c22e58fc6e4f274dd9b4cfec0e6e07e344d658f2ae6f4cf82beb099366b677f0",
             "locator": {
               "kind": "symbol",
               "name": "_execute_tool_call"
@@ -167,7 +290,7 @@
         },
         {
           "anchor": {
-            "blob": "f1c2eb61e0318bb2a848df1b5f21920d8025e2a1",
+            "blob": "4a84d755788bed1d06b34566dbba423de0f16243",
             "content": "sha256:48c22a79603dc0f189ea2e04e1aa05ed09d6c892e9cc88c45ee316a3dc072ece",
             "locator": {
               "kind": "symbol",
@@ -191,6 +314,34 @@
               "name": "BuildCurrentnessPayload"
             },
             "path": "mcp/src/agents_remember/models/build_currentness.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "9": {
+      "note": "The stale remedy is chosen by role: the dashboard's, the seat server's, and the tool-server remedy for every other role.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
+            "content": "sha256:086a5f47f45d023905aaeabf49d2317f4602af5b73f3870cbc36b2b91150ad99",
+            "locator": {
+              "kind": "symbol",
+              "name": "_REMEDIES"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
+            "content": "sha256:960e90099097e86948d6e6eb8996a40729d97b1c01dfb38e6ca68cd10441ed94",
+            "locator": {
+              "end": 92,
+              "kind": "line_range",
+              "start": 92
+            }
           },
           "kind": "code"
         }

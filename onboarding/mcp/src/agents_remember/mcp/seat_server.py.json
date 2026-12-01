@@ -1,0 +1,984 @@
+{
+  "path": "mcp/src/agents_remember/mcp/seat_server.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+        "content": "sha256:e876b77fc9399a8123766c94d5b035dffad167d25c29572b8ae5b8c296dd6a23",
+        "locator": {
+          "kind": "symbol",
+          "name": "_serve"
+        }
+      },
+      "id": "RLZ-1JAXFC",
+      "invariant": "INV-MMN8Z2",
+      "origin": {
+        "handoffEntry": "2026-11-23T04:17:48Z (1)",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Gives up the socket's path and closes the listener while it holds the lock, or without it when `_folder_lock` returned `None`, and hangs up the open connections after.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+        "content": "sha256:a43a6e3a474e3bdcc5d06a9e1f23c54380a0c28e4268d795ba4036f1577e1926",
+        "locator": {
+          "kind": "symbol",
+          "name": "_detached_run_running"
+        }
+      },
+      "id": "RLZ-5AHCP5",
+      "invariant": "INV-YQV5CY",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 3, the idle end",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Counts a running detached quality run as work, looking the runs' module up among the loaded modules only; a finished run that nobody fetched is not work.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+        "content": "sha256:fd89e082097f0ece11f864461f633e3060f7801f82d271f9c465a3bb914d05d6",
+        "locator": {
+          "kind": "symbol",
+          "name": "_tool_session"
+        }
+      },
+      "id": "RLZ-5Z2GTN",
+      "invariant": "INV-19Y5AJ",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 3, one instance",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Frames one connection's messages as on standard streams and hands them to `run_session` of the shared instance.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+        "content": "sha256:16d68317c9774141a0eb13caec9f9590dc558c5587f9c4822276fedc142e3612",
+        "locator": {
+          "kind": "symbol",
+          "name": "_bound_log"
+        }
+      },
+      "id": "RLZ-6QXEBA",
+      "invariant": "INV-JSBGXW",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 3, the files on disk",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Cuts the server's own error log to its last `LOG_TAIL_BYTES` once it is larger than `LOG_BYTES`; `_keep_log_bounded` runs it every minute while the server serves.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+        "content": "sha256:84db007a659c5f47687f2a13e7e5dafbfac328edfd21ddceb3f468592720dc28",
+        "locator": {
+          "kind": "symbol",
+          "name": "_greeting_binding_info"
+        }
+      },
+      "id": "RLZ-7KWJPH",
+      "invariant": "INV-S2G66K",
+      "origin": {
+        "handoffEntry": "bab8f008 (c) 1, the forwarder's binding record",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Puts the seat server's binding state, binding, bindings folder and settings path into the greeting, bounded, so the forwarder never validates a binding itself.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+        "content": "sha256:b5e851a7cf4df0e34b9b47527ffa11dcbaa22683b7c8af3a792b7011da89d1a9",
+        "locator": {
+          "kind": "symbol",
+          "name": "SeatActivity.connection"
+        }
+      },
+      "id": "RLZ-8H33TA",
+      "invariant": "INV-YQV5CY",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 3, the idle end",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Counts a connection as a session only after its forwarder's hello and until its tool session returns, which `run_session` does only after the session's last call has left its worker thread.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+        "content": "sha256:2a3c34ebf0df95b8f30c65e3fff16eda0c3e43d037f994c34f61741a8f349dcf",
+        "locator": {
+          "kind": "symbol",
+          "name": "_note_rejoined"
+        }
+      },
+      "id": "RLZ-9FZYZG",
+      "invariant": "INV-QV56TX",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 4",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Writes one line to `seat-serving.jsonl` for a thread that came to this server after it had lost one.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+        "content": "sha256:8ae490f53237e3588b74bbdca8bf4ccd6548b43d69b2256a5ab230154466e33d",
+        "locator": {
+          "kind": "symbol",
+          "name": "run_seat_server"
+        }
+      },
+      "id": "RLZ-ACSSXY",
+      "invariant": "INV-YQV5CY",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 3, the idle end",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Registers the server under `mcp-seat` and runs the registration's cleanup in a `finally` after serving returns, with `IDLE_SECONDS` (30) as the idle time when the entry file names none.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+        "content": "sha256:02f0aeadbac65261d7aebe1ebdc6cd8ca7525da85855bcf23f919cbe8c0e470f",
+        "locator": {
+          "kind": "symbol",
+          "name": "_this_build"
+        }
+      },
+      "id": "RLZ-AGRYRR",
+      "invariant": "INV-V4BFZ8",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 8",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Makes a server end with code 3 when the build it loaded is not the build its socket was named after, so no server serves under another build's name.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+        "content": "sha256:8ae490f53237e3588b74bbdca8bf4ccd6548b43d69b2256a5ab230154466e33d",
+        "locator": {
+          "kind": "symbol",
+          "name": "run_seat_server"
+        }
+      },
+      "id": "RLZ-C1DRGT",
+      "invariant": "INV-KK7SWT",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 9, server_info and the list of running servers",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Registers the seat server once under `ROLE_SEAT_SERVER`, however many sessions it serves.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+        "content": "sha256:8ae490f53237e3588b74bbdca8bf4ccd6548b43d69b2256a5ab230154466e33d",
+        "locator": {
+          "kind": "symbol",
+          "name": "run_seat_server"
+        }
+      },
+      "id": "RLZ-C4G2X9",
+      "invariant": "INV-4ZDDA6",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 2, the started server",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Serves with the settings file of the forwarder's `--config`, in the environment it inherited, so `server_info` reports the launch's binding and settings.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+        "content": "sha256:0d6c73547fdf4451a21ee48a890f3131d6ebb87c9e385a0c4a0b4e10b43de35a",
+        "locator": {
+          "kind": "symbol",
+          "name": "_folder_lock"
+        }
+      },
+      "id": "RLZ-DMC31T",
+      "invariant": "INV-MMN8Z2",
+      "origin": {
+        "handoffEntry": "2026-11-23T04:17:48Z (1)",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Tries the folder's lock until `END_LOCK_SECONDS` (5) have passed and returns `None` then, so a holder that keeps the lock does not keep the server.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+        "content": "sha256:094740f2fa44201d9dcacd69da3c2f9ab4d08593fddce6e3c480a369b9d25c16",
+        "locator": {
+          "kind": "symbol",
+          "name": "_frames_in"
+        }
+      },
+      "id": "RLZ-EGH4ZV",
+      "invariant": "INV-19Y5AJ",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 3, one instance",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Reads each frame of a connection as a whole line, with `_WHOLE_LINE` as the only limit, and decodes it as the SDK's stdio reader does, so a frame the plain server accepts is handed to the session on the seat's socket too, and one it cannot read is answered, not taken for a lost connection.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+        "content": "sha256:5cd813c24a701ef62001d31525ccc7d8d75dcae1b580e0d60f13cbf9bb67ffb5",
+        "locator": {
+          "kind": "symbol",
+          "name": "SeatActivity.idle_for"
+        }
+      },
+      "id": "RLZ-EP783J",
+      "invariant": "INV-YQV5CY",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 3, the idle end",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Returns with the closing mark only after no session was open and the work check was false for the whole idle time, counted from the end of the last session or from the first look that found the work ended, never from the last look that found it running; it ends at most one look of `_RUN_LOOK_SECONDS` after that time.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+        "content": "sha256:e876b77fc9399a8123766c94d5b035dffad167d25c29572b8ae5b8c296dd6a23",
+        "locator": {
+          "kind": "symbol",
+          "name": "_serve"
+        }
+      },
+      "id": "RLZ-FRD2GM",
+      "invariant": "INV-19Y5AJ",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 3, one instance",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Accepts every connection of the seat's socket on its one listener and runs each as a tool session on the server instance that `run_seat_server` created once.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+        "content": "sha256:0d6c73547fdf4451a21ee48a890f3131d6ebb87c9e385a0c4a0b4e10b43de35a",
+        "locator": {
+          "kind": "symbol",
+          "name": "_folder_lock"
+        }
+      },
+      "id": "RLZ-GV6JST",
+      "invariant": "INV-VRRSAF",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 3, a connection while the server ends",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Takes the folder's lock for the ending, so a server does not give up its path while a forwarder starts a server in the folder.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+        "content": "sha256:e876b77fc9399a8123766c94d5b035dffad167d25c29572b8ae5b8c296dd6a23",
+        "locator": {
+          "kind": "symbol",
+          "name": "_serve"
+        }
+      },
+      "id": "RLZ-K66SV4",
+      "invariant": "INV-KK7SWT",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 9, server_info and the list of running servers",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Declares the way `seat server` with the socket and a live count of the sessions, which every session's `server_info` reads.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+        "content": "sha256:8ae490f53237e3588b74bbdca8bf4ccd6548b43d69b2256a5ab230154466e33d",
+        "locator": {
+          "kind": "symbol",
+          "name": "run_seat_server"
+        }
+      },
+      "id": "RLZ-M1Z1RB",
+      "invariant": "INV-TNKAMP",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 5, a failed start",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Ends a seat server whose settings cannot be loaded with code 2 and a line in its log, so its forwarder sees it end before its greeting and does not wait for it.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+        "content": "sha256:a43a6e3a474e3bdcc5d06a9e1f23c54380a0c28e4268d795ba4036f1577e1926",
+        "locator": {
+          "kind": "symbol",
+          "name": "_detached_run_running"
+        }
+      },
+      "id": "RLZ-MZRXXY",
+      "invariant": "INV-VC01NK",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 11",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Looks the detached runs' module up among the loaded modules and never imports it, so a seat server's start loads no module of the product beyond a plain server's start and its own five seat modules, and not the runs package with the modules it brings.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+        "content": "sha256:5cd813c24a701ef62001d31525ccc7d8d75dcae1b580e0d60f13cbf9bb67ffb5",
+        "locator": {
+          "kind": "symbol",
+          "name": "SeatActivity.idle_for"
+        }
+      },
+      "id": "RLZ-PN1VWA",
+      "invariant": "INV-VRRSAF",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 3, a connection while the server ends",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Sets the closing mark only while no connection is arriving, with no await between the count and the mark, so a connection is either counted before the decision or meets the mark.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+        "content": "sha256:e876b77fc9399a8123766c94d5b035dffad167d25c29572b8ae5b8c296dd6a23",
+        "locator": {
+          "kind": "symbol",
+          "name": "_serve"
+        }
+      },
+      "id": "RLZ-Y710N5",
+      "invariant": "INV-VRRSAF",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 3, a connection while the server ends",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Closes a connection accepted after the closing mark without a greeting, and gives up the socket's path before it closes the listener: under the folder's lock when that lock is free within `END_LOCK_SECONDS`, and without it otherwise.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+        "content": "sha256:2a3c34ebf0df95b8f30c65e3fff16eda0c3e43d037f994c34f61741a8f349dcf",
+        "locator": {
+          "kind": "symbol",
+          "name": "_note_rejoined"
+        }
+      },
+      "id": "RLZ-YXA0G3",
+      "invariant": "INV-QJANTP",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 8, an earlier build after a loss",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Writes the line that names the lost build and the move to this build.",
+      "role": "propagation-persistence"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "The module states its start by a forwarder, the one instance per seat, the idle ending by the normal exit path and the SIGTERM ending.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+            "content": "sha256:4fa169990a69bc53248009a43539e01b8607e5d94dd7851cf25253c9258abe07",
+            "locator": {
+              "end": 16,
+              "kind": "line_range",
+              "start": 1
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "10": {
+      "note": "A running detached run is looked up among loaded modules only.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+            "content": "sha256:a43a6e3a474e3bdcc5d06a9e1f23c54380a0c28e4268d795ba4036f1577e1926",
+            "locator": {
+              "kind": "symbol",
+              "name": "_detached_run_running"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "11": {
+      "note": "SIGTERM sets the closing mark at once.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+            "content": "sha256:10978ea51307e8be7a603ccd2a85953983e14e71f40cd1acd9b8d533d9c7338b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_until_ending"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "12": {
+      "note": "The loaded build must have a source digest and must name the given socket.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+            "content": "sha256:02f0aeadbac65261d7aebe1ebdc6cd8ca7525da85855bcf23f919cbe8c0e470f",
+            "locator": {
+              "kind": "symbol",
+              "name": "_this_build"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "13": {
+      "note": "The greeting's binding summary is bounded.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+            "content": "sha256:84db007a659c5f47687f2a13e7e5dafbfac328edfd21ddceb3f468592720dc28",
+            "locator": {
+              "kind": "symbol",
+              "name": "_greeting_binding_info"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "14": {
+      "note": "The server refuses unreadable settings with code 2 and another build with code 3, registers once as `mcp-seat` with a detached binding record, and cleans both up.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+            "content": "sha256:8ae490f53237e3588b74bbdca8bf4ccd6548b43d69b2256a5ab230154466e33d",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_seat_server"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "15": {
+      "note": "One instance runs a session per given stream pair, and its write lock is per instance.\n\nAnchor: `AgentsRememberMCP.run_session`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
+            "content": "sha256:6c0bc4ef62465d76bf72160221c3d68d7eeee2e0570f22c64feb1ed82f7b1f82",
+            "locator": {
+              "kind": "symbol",
+              "name": "_write_lock_for_call"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
+            "content": "sha256:88e0dccc2af935ef446d768507131de8a0f56bbb1091b2230b85241414d9d804",
+            "locator": {
+              "end": 207,
+              "kind": "line_range",
+              "start": 196
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "16": {
+      "note": "Detached runs count while their status is `running`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "08be9aee7a4de5928ecbdb3981be37f593077b45",
+            "content": "sha256:a5cafc633a56eb96e00d6b49350f3b682004f14104be8396278c113a849cc818",
+            "locator": {
+              "kind": "symbol",
+              "name": "running_quality_runs"
+            },
+            "path": "mcp/src/agents_remember/application/memory_quality/runs.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "17": {
+      "note": "A seat server's stale-build remedy is to reconnect the seat's threads; the server ends by itself.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
+            "content": "sha256:086a5f47f45d023905aaeabf49d2317f4602af5b73f3870cbc36b2b91150ad99",
+            "locator": {
+              "kind": "symbol",
+              "name": "_REMEDIES"
+            },
+            "path": "mcp/src/agents_remember/serving/build_currentness.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "18": {
+      "note": "The host guide states that a seat's threads share one server and that a long call of one thread slows the others.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "92d66d103c5ea915238eb0f36c91fbcb9fa792a2",
+            "content": "sha256:c9470bbab7b8712d7c1d5dd77965714b9fb53122acf04a784b0677823ced2286",
+            "locator": {
+              "end": 365,
+              "kind": "line_range",
+              "start": 362
+            },
+            "path": "docs/host.md"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "19": {
+      "note": "The sandbox tool ends a recorded process with SIGTERM, then SIGKILL.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7faade6c8571e1bf201657a6a30bc0d3921b3182",
+            "content": "sha256:e77ddba5cade831c4bdd61698599cb807a3b83d0577e6ac37e6628fd46f30c8b",
+            "locator": {
+              "kind": "symbol",
+              "name": "terminate"
+            },
+            "path": "scripts/pnt_sandbox/procfs.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "The idle time, hello time, look interval, end-lock time, whole-line limit and log bounds are constants.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+            "content": "sha256:63d37084776df1147981bfa5f95ac30f6db986b3af95876c6756b554284fdfb5",
+            "locator": {
+              "kind": "symbol",
+              "name": "IDLE_SECONDS"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+            "content": "sha256:80dcb66bb7e041d8404abfed746ddf616ec5f3135c6363c25419b192615d2395",
+            "locator": {
+              "kind": "symbol",
+              "name": "END_LOCK_SECONDS"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+            "content": "sha256:fb062a37d4d3d2108d2db936780d4909b3c830d5a7524a7c599b5b8b71df6d8b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_WHOLE_LINE"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "20": {
+      "note": "Session tests pin the shared write lock, staying while a call or a detached run runs, peers without a hello, the ending under the lock and the stdio-equal framing.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "572593f8052c906dd57d4d932da2258bb454b0d7",
+            "content": "sha256:c0fa41cb102cf24e7dc0a84bf5017902e5752d5a65248052727d9643fefff260",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_writers_of_two_sessions_share_the_lock_and_run_one_at_a_time"
+            },
+            "path": "mcp/tests/test_seat_server_sessions.py"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "572593f8052c906dd57d4d932da2258bb454b0d7",
+            "content": "sha256:126e9d6e868d2c245ac3525143f1b9114a84ce8f32bafd0faa19cf9c7b6f1585",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_server_stays_while_a_call_of_a_session_that_left_still_runs"
+            },
+            "path": "mcp/tests/test_seat_server_sessions.py"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "572593f8052c906dd57d4d932da2258bb454b0d7",
+            "content": "sha256:c761e6bc60e290bf79d6902d17f2f7dd0db5b052e97ae5d3d0ba3ca5915a99ad",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_server_stays_under_a_running_detached_run_and_ends_after_it"
+            },
+            "path": "mcp/tests/test_seat_server_sessions.py"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "572593f8052c906dd57d4d932da2258bb454b0d7",
+            "content": "sha256:ec4fd6c9764fda52cfb0ed10e4529c6b1119b4a990b9cf1f1f3c405e49b46f00",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_peers_that_never_name_themselves_do_not_keep_the_server"
+            },
+            "path": "mcp/tests/test_seat_server_sessions.py"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "572593f8052c906dd57d4d932da2258bb454b0d7",
+            "content": "sha256:4962dd36bd63fe72eba8ecf070911e9a25040b0875517d121991c48747e476d4",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_an_ending_server_gives_up_its_socket_under_the_folders_lock"
+            },
+            "path": "mcp/tests/test_seat_server_sessions.py"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "572593f8052c906dd57d4d932da2258bb454b0d7",
+            "content": "sha256:b71d45f0cff1d2d964211d7d386621014c8a244365f92f96327eed3d4cf92538",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_seats_socket_hands_the_session_what_plain_stdio_hands_it"
+            },
+            "path": "mcp/tests/test_seat_server_sessions.py"
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "21": {
+      "note": "Process tests pin the idle ending that leaves nothing and a thread that arrives while the server ends.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+            "content": "sha256:989ddc0c103d66eb740a3fbc37624b4b4ba3403d2529f4d4b80f033ebcfd2203",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_server_ends_after_its_idle_time_and_leaves_nothing"
+            },
+            "path": "mcp/tests/test_seat_forwarder_processes.py"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+            "content": "sha256:5efd4f52daf2ada1ef3b9f93f484827452fefa587d682b964664158e60ae6671",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_thread_that_arrives_while_the_server_ends_is_served_and_loses_nothing"
+            },
+            "path": "mcp/tests/test_seat_forwarder_processes.py"
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "22": {
+      "note": "The explainer's Retire and the reclaim of an old explainer seat end, by SIGTERM and then SIGKILL, every process whose environment carries the seat's markers; the explainer's launch environment puts the markers into the tool-server definition, and the forwarder starts the seat server with its own environment.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "2ae0638d1795363f3720d48ac449c9f2df179c09",
+            "content": "sha256:7621da33b055ec6082c970076b55f89edd52ccef4ca6296a3b966900e116cf76",
+            "locator": {
+              "kind": "symbol",
+              "name": "end_processes"
+            },
+            "path": "mcp/src/agents_remember/canvas/explainer_state.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5b1738c086693bc7df299c48692b82bb3c07b680",
+            "content": "sha256:1b5cd04aafffc95bbf2206bc82fb00f8c2402a1a6e2a391e35b463200a36e38d",
+            "locator": {
+              "kind": "symbol",
+              "name": "settle_retire"
+            },
+            "path": "mcp/src/agents_remember/canvas/explainer_workspace.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ed247cdb9c51911cd9ceef881176719bb4a4a7a5",
+            "content": "sha256:7e782e5f5d95000e232dcf5c53788873471313c92f22bf01b98671eb713bb813",
+            "locator": {
+              "kind": "symbol",
+              "name": "_reclaim_old_seat"
+            },
+            "path": "mcp/src/agents_remember/canvas/explainer_service.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
+            "content": "sha256:c7a6dde00df7e3e295aa2c9cb7679c67d075358b17f44fee6333c2cc42969260",
+            "locator": {
+              "kind": "symbol",
+              "name": "_launch_env"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_explainer_host.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+            "content": "sha256:bf0a4d22030f487d0430719370535a0a1d9b7be7ef9010e43c123be3b2f0f1ca",
+            "locator": {
+              "kind": "symbol",
+              "name": "tool_server_definition"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:ef4982ed3909ef36cc3d5f6fc213646a12e40220a219edbfb971efb5fd662673",
+            "locator": {
+              "kind": "symbol",
+              "name": "spawn"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat/forwarder.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+            "content": "sha256:8bb192bce97d39f33db5405be786ba317484e184f6a283cc370114d318d4417b",
+            "locator": {
+              "end": 15,
+              "kind": "line_range",
+              "start": 13
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "23": {
+      "note": "Importing the seat server after a plain server adds exactly five product modules: `mcp.seat`, `mcp.seat.place`, `mcp.seat.wire`, `mcp.seat_server` and `mcp.seat_serving_record`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+            "content": "sha256:8cf339bcd7b21a4ebfd5896b2ce52f6a6d6c01196f97daf89715d99aeda010a4",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_seat_server_loads_for_its_start_what_a_plain_server_loads"
+            },
+            "path": "mcp/tests/test_seat_forwarder_parts.py"
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "Connections are arriving until named and sessions until their tool session returns; the idle time is counted after the work's end, and the closing mark is set only while nothing arrives.\n\nAnchor: `SeatActivity.idle_for`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+            "content": "sha256:39872f60913520195d2cbb237ec31ad21febf7cb607965ce47136da668c25a71",
+            "locator": {
+              "kind": "symbol",
+              "name": "SeatActivity"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "The log is cut to its end once it is over the bound, checked every minute.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+            "content": "sha256:16d68317c9774141a0eb13caec9f9590dc558c5587f9c4822276fedc142e3612",
+            "locator": {
+              "kind": "symbol",
+              "name": "_bound_log"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+            "content": "sha256:cc5f8a19d226a83e5d392504bbe076a9f9b4136967541209a3b3934f62fb7b96",
+            "locator": {
+              "kind": "symbol",
+              "name": "_keep_log_bounded"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "Frames are read as whole lines decoded with replacement, and an unreadable frame goes to the session.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+            "content": "sha256:094740f2fa44201d9dcacd69da3c2f9ab4d08593fddce6e3c480a369b9d25c16",
+            "locator": {
+              "kind": "symbol",
+              "name": "_frames_in"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "6": {
+      "note": "One connection runs one session on the shared instance.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+            "content": "sha256:fd89e082097f0ece11f864461f633e3060f7801f82d271f9c465a3bb914d05d6",
+            "locator": {
+              "kind": "symbol",
+              "name": "_tool_session"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "7": {
+      "note": "A thread that came after a loss is written to the seat-serving file.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+            "content": "sha256:2a3c34ebf0df95b8f30c65e3fff16eda0c3e43d037f994c34f61741a8f349dcf",
+            "locator": {
+              "kind": "symbol",
+              "name": "_note_rejoined"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "8": {
+      "note": "The server declares its way with socket and session count, greets each connection, closes one that arrives after the mark, and at the end gives up the path before hanging up, under the folder's lock when it got the lock within `END_LOCK_SECONDS` and without it otherwise.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+            "content": "sha256:e876b77fc9399a8123766c94d5b035dffad167d25c29572b8ae5b8c296dd6a23",
+            "locator": {
+              "kind": "symbol",
+              "name": "_serve"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+            "content": "sha256:0d6c73547fdf4451a21ee48a890f3131d6ebb87c9e385a0c4a0b4e10b43de35a",
+            "locator": {
+              "kind": "symbol",
+              "name": "_folder_lock"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "9": {
+      "note": "The ending waits at most 5 s for the folder's lock.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+            "content": "sha256:0d6c73547fdf4451a21ee48a890f3131d6ebb87c9e385a0c4a0b4e10b43de35a",
+            "locator": {
+              "kind": "symbol",
+              "name": "_folder_lock"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

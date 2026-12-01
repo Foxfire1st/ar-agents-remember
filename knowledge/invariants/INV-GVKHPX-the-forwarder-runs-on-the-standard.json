@@ -1,0 +1,44 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Realized in the forwarder's loader and in the five small files it loads; it keeps every thread's start from paying for the product's import and keeps a forked identity reader from inheriting another thread's lock."
+  },
+  "applicability": "Every forwarder process, from its start until it falls back or ends.",
+  "conditions": [
+    "The interpreter runs the forwarder isolated (`-I -S`)."
+  ],
+  "exclusions": [
+    "The fallback, which replaces the forwarder's process with the plain server and its imports."
+  ],
+  "id": "INV-GVKHPX",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_seat_forwarder_parts.py::test_the_forwarder_loads_the_standard_library_and_five_files_by_path_and_no_thread (five files by path; no `threading` module)"
+      ],
+      "path": "l14-v2-curation"
+    },
+    "handoffEntry": "BUG-R14@v2 rule 1, the forwarder's imports",
+    "leaf": "261112-BUG-L14",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The forwarder runs on the standard library alone and loads only `mcp/seat/place.py`, `mcp/seat/wire.py`, `mcp/seat/children.py`, `mcp/seat/binding.py` and `kernel/source_digest.py` of the product, each by its file path, so a thread's start imports no package of the product; it loads no module that starts a thread.",
+  "supersedes": [],
+  "title": "The forwarder runs on the standard library and loads five files by path",
+  "writer": {
+    "at": "2026-11-30T21:56:49+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
+  }
+}

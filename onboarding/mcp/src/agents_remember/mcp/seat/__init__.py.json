@@ -1,0 +1,94 @@
+{
+  "path": "mcp/src/agents_remember/mcp/seat/__init__.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "The docstring names the forwarder, the server's entry and the two shared modules, and states the standard-library-only rule and the by-path loading.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "89d06b10bd983a4b821b59cfa25732cea19c4a2e",
+            "content": "sha256:76dd2d1359b3a96fbcc091a78d34713197d5a80f69133c6e7965c78b786f7e29",
+            "locator": {
+              "end": 12,
+              "kind": "line_range",
+              "start": 1
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "The forwarder's docstring names `children.py` and `binding.py` as its own modules, loaded by path.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:53cd697a7bd3273a19d7274a8d3e92d6207856fce27778d5fd1499e5600fc408",
+            "locator": {
+              "end": 16,
+              "kind": "line_range",
+              "start": 14
+            },
+            "path": "mcp/src/agents_remember/mcp/seat/forwarder.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "The seat server imports `place` and `wire` through this package.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+            "content": "sha256:0da5365f390b1cb36825da1237b20b32c23959eed78261425e9f1028192229f3",
+            "locator": {
+              "end": 49,
+              "kind": "line_range",
+              "start": 49
+            },
+            "path": "mcp/src/agents_remember/mcp/seat_server.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "A seat server's start loads this package and four other own modules beyond a plain server's start.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+            "content": "sha256:8cf339bcd7b21a4ebfd5896b2ce52f6a6d6c01196f97daf89715d99aeda010a4",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_seat_server_loads_for_its_start_what_a_plain_server_loads"
+            },
+            "path": "mcp/tests/test_seat_forwarder_parts.py"
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "5": {
+      "note": "Every module of the folder imports only standard-library names at its top level.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+            "content": "sha256:9613ed0ea8aafca1bbd65e8590a070a02958b53283f37602fd7a0f627a74c7d1",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_forwarder_loads_the_standard_library_and_five_files_by_path_and_no_thread"
+            },
+            "path": "mcp/tests/test_seat_forwarder_parts.py"
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

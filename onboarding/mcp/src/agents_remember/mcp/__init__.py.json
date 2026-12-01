@@ -7,8 +7,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "63f22fc7b74c34650580e3b87b93c0f953a195b6",
-            "content": "sha256:295938385cc39c4c1d31e00b8abb90d2cc862eee0a0109fae95eee11c9ed57f4",
+            "blob": "106ff84b2ee4e38d557e9ec6470199afc8822dc9",
+            "content": "sha256:5ad6064d4d161101dd9479535925254e15c5c6219137db5ffa842a6258798291",
             "locator": {
               "kind": "symbol",
               "name": "server_info_payload"

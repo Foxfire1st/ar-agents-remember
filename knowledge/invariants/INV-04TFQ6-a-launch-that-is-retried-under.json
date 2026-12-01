@@ -1,0 +1,44 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Proof entries name the rewrite test and the retry test, and the rule prevents a retried seat's forwarder from joining the failed agent's seat server and answering with a foreign binding."
+  },
+  "applicability": "The one retry of an eager-harness launch under a fresh agent id, cli/role_launch_confirmation.py::_retry_launch_call.",
+  "conditions": [
+    "The saved launch call holds the agents-remember-task tool server with an argument list and an environment."
+  ],
+  "exclusions": [
+    "The saved call itself, which keeps its original arguments: the retry works on a copy."
+  ],
+  "id": "INV-04TFQ6",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_launch_seat_server_records.py::TestSeatServerRecords::test_retry_launch_call_rewrites_seat_flag_in_both_forms; mcp/tests/test_launch_identity_confirmation.py::TestForeignBindingAndSingleRetry::test_foreign_binding_retries_once_and_succeeds_when_retry_confirms"
+      ],
+      "path": "l14-v2-curation"
+    },
+    "handoffEntry": "bab8f008 (b), a retried launch rewrites the seat flag",
+    "leaf": "261112-BUG-L14",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "A launch that is retried under a new agent id carries the new id in the tool server's `--seat <id>` or `--seat=<id>` argument as well as in the agent id and the binding variable, so the retried seat's forwarder joins the new agent's own seat server.",
+  "supersedes": [],
+  "title": "A retried launch carries the new agent id in the tool server's --seat flag",
+  "writer": {
+    "at": "2026-11-30T21:56:49+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
+  }
+}

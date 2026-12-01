@@ -1,0 +1,310 @@
+{
+  "path": "mcp/tests/test_seat_identity_reader.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "ba8fad756e39cdf7de24a0fbe96cb5784fe830d9",
+        "content": "sha256:36d2771727fe07bca6e8db02bda8a85b33864c9975bbce1e64cc2ec0d907968b",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_reader_holds_only_its_answer_and_is_no_child_of_the_forwarder"
+        }
+      },
+      "facet": "Through either listing, the reader holds the null device on 0 to 2 and one pipe only, a copy of the seat lock's descriptor above a lowered soft limit is not among them, and the reader is no child of the forwarder.",
+      "id": "PRF-KQ7SEZ",
+      "invariant": "INV-N2WNZM",
+      "origin": {
+        "handoffEntry": "2026-11-23T18:56:21Z",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "ba8fad756e39cdf7de24a0fbe96cb5784fe830d9",
+        "content": "sha256:30bac0b1f3028d2a52e6b8e739b13815e9f1795033f9202d067d25c5c8b97e82",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_reader_that_cannot_be_started_is_a_failure_known_at_once"
+        }
+      },
+      "facet": "A failed fork, or no descriptor listing, gives the fallback and the call's error at once with the stated reason.",
+      "id": "PRF-VD8A8T",
+      "invariant": "INV-N2WNZM",
+      "origin": {
+        "handoffEntry": "2026-11-23T18:56:21Z",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "ba8fad756e39cdf7de24a0fbe96cb5784fe830d9",
+        "content": "sha256:369046de756d090ce86f61c19ef1a8396ff2cd54d4d481708d73ee43cf33af30",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_build_read_that_ends_late_or_never_is_not_waited_for"
+        }
+      },
+      "facet": "On the real clock, a build read that ends late or never gives the fallback or the call's error at the deadline and not before, and its answer is never used.",
+      "id": "PRF-WJVM91",
+      "invariant": "INV-X5YYNC",
+      "origin": {
+        "handoffEntry": "2026-11-23T02:17:08Z (1)",
+        "leaf": "261112-BUG-L14"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "The reader design and the case set are stated in the module.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ba8fad756e39cdf7de24a0fbe96cb5784fe830d9",
+            "content": "sha256:f5c176b88b08fc14295d2847813719cec9922c9bf58909b3aed60720a2a1bc3d",
+            "locator": {
+              "end": 11,
+              "kind": "line_range",
+              "start": 1
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "10": {
+      "note": "An intermediate that inherits `SIGCHLD` ignored keeps the reader's id until the pidfd is opened.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ba8fad756e39cdf7de24a0fbe96cb5784fe830d9",
+            "content": "sha256:18e269a4e1d6454399900da25cbda1a42b1bc758e271e6192a609c3bf65f2804",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_an_intermediate_that_inherits_the_end_of_its_children_ignored_keeps_the_readers_id"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "11": {
+      "note": "A reader that cannot be started is a failure known at once.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ba8fad756e39cdf7de24a0fbe96cb5784fe830d9",
+            "content": "sha256:30bac0b1f3028d2a52e6b8e739b13815e9f1795033f9202d067d25c5c8b97e82",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_reader_that_cannot_be_started_is_a_failure_known_at_once"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "12": {
+      "note": "The file is a `unit-regression` member.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7fd8d8711249af360b180fcac924679aadc00c25",
+            "content": "sha256:e256d7c25d8782b5e9aee7a939653e2ccce1f48590f985f3b14706228aa3855d",
+            "locator": {
+              "end": 609,
+              "kind": "line_range",
+              "start": 609
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "A forwarder runs in process with the deadline its case gives, 1 s in most cases and the hang guard in two, and a start or a call's attempt is measured on the real clock.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ba8fad756e39cdf7de24a0fbe96cb5784fe830d9",
+            "content": "sha256:db81da9de5dd04f0b8b14338a3f33e9d330bedceea566fcdd396137d817c47ca",
+            "locator": {
+              "kind": "symbol",
+              "name": "SECONDS"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "ba8fad756e39cdf7de24a0fbe96cb5784fe830d9",
+            "content": "sha256:af625632e3c4e6e739a06d6beb3ce7a1a566067ae79cbf3cdd00886080420649",
+            "locator": {
+              "kind": "symbol",
+              "name": "_forwarder_in"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "ba8fad756e39cdf7de24a0fbe96cb5784fe830d9",
+            "content": "sha256:6a9f28887c5965ef091453e5064e8ba28b26413ff44a1d4b91b78475e2a7b6f0",
+            "locator": {
+              "kind": "symbol",
+              "name": "_where_it_leads"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "ba8fad756e39cdf7de24a0fbe96cb5784fe830d9",
+            "content": "sha256:e62713ace31da6a4d9aaf76e6baef023969886c8a7910438e7ac26e80b9d2355",
+            "locator": {
+              "kind": "symbol",
+              "name": "_start_with_children_ignored"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "ba8fad756e39cdf7de24a0fbe96cb5784fe830d9",
+            "content": "sha256:30bac0b1f3028d2a52e6b8e739b13815e9f1795033f9202d067d25c5c8b97e82",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_reader_that_cannot_be_started_is_a_failure_known_at_once"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "A read that ends late or never is not waited for at the start or in a call, and its result is never answered.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ba8fad756e39cdf7de24a0fbe96cb5784fe830d9",
+            "content": "sha256:369046de756d090ce86f61c19ef1a8396ff2cd54d4d481708d73ee43cf33af30",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_build_read_that_ends_late_or_never_is_not_waited_for"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "The reader holds only its answer's pipe on both descriptor listings and is no child of the forwarder.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ba8fad756e39cdf7de24a0fbe96cb5784fe830d9",
+            "content": "sha256:36d2771727fe07bca6e8db02bda8a85b33864c9975bbce1e64cc2ec0d907968b",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_reader_holds_only_its_answer_and_is_no_child_of_the_forwarder"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "5": {
+      "note": "The wrappers note forks, reaps, bytes to the child between, kills by id and signals through a pidfd.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ba8fad756e39cdf7de24a0fbe96cb5784fe830d9",
+            "content": "sha256:2e09b3d72e18b1ac88944cd7b52ef4f5c0dd6870989dcd0c00dcc85ad8e9d42e",
+            "locator": {
+              "kind": "symbol",
+              "name": "_Watched"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "ba8fad756e39cdf7de24a0fbe96cb5784fe830d9",
+            "content": "sha256:5538c48be7977c65fa998b58a3debf3decc330ec8035c5caa12fb83bc86b146a",
+            "locator": {
+              "kind": "symbol",
+              "name": "_Signals"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "6": {
+      "note": "The reader is signalled only through its pidfd, and without one not at all.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ba8fad756e39cdf7de24a0fbe96cb5784fe830d9",
+            "content": "sha256:6937ecee1e724bb4a63348006ec1a3f726cbb010d1efa9c9e8ec22824fbc2a82",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_reader_is_signalled_through_its_pidfd_and_without_one_not_at_all"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "7": {
+      "note": "A pidfd not proven to name the reader is declined and nothing is signalled.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ba8fad756e39cdf7de24a0fbe96cb5784fe830d9",
+            "content": "sha256:994ab7a29d239fb45773658079164c2f0983d5d4221b55ae28b2f7d1a4e01e40",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_pidfd_not_proven_to_name_the_reader_is_not_kept_and_nothing_is_signalled"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "8": {
+      "note": "The child between leaves at once when the forwarder is gone.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ba8fad756e39cdf7de24a0fbe96cb5784fe830d9",
+            "content": "sha256:0148f0fad8120ad169ec61a340f7c28e8e0830818aee3153441d5534523ffa0e",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_child_between_leaves_at_once_when_the_forwarder_is_gone"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "9": {
+      "note": "A forwarder started with `SIGCHLD` ignored resets it and reaps each child itself.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ba8fad756e39cdf7de24a0fbe96cb5784fe830d9",
+            "content": "sha256:d0feba0e8f2d132a3945c4a105cc3f6a8b8f768ad5a8ab3143f0b0d9652756fa",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_forwarder_started_with_the_end_of_its_children_ignored_reaps_each_child_itself"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

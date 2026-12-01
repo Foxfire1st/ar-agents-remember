@@ -3,8 +3,76 @@
   "proves": [
     {
       "anchor": {
-        "blob": "182806c9fa54b460da7ec042b1a749630ecc8024",
-        "content": "sha256:74ee16bd81c9748a88f3a0e22f66b8fbf2e43436f6a7aa07b4fb013e815ecc90",
+        "blob": "f3b85c5bd4564f250c3c62f4f64e6925d6e1b404",
+        "content": "sha256:4f3c4e4f0d2bc7782c3c5f6fbc1686c4e032262ad67f76317905a37149cdd2a1",
+        "locator": {
+          "kind": "symbol",
+          "name": "ToolServerStartTests.test_the_definition_starts_this_builds_tool_server_which_reports_source_and_binding"
+        }
+      },
+      "facet": "Threads started from the launch's definition answer with transport `stdio`, the way `seat server` and one serving process.",
+      "id": "PRF-3NV2PH",
+      "invariant": "INV-KK7SWT",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 9, server_info and the list of running servers",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "f3b85c5bd4564f250c3c62f4f64e6925d6e1b404",
+        "content": "sha256:766fa2207d6e5428f5e50db26805260e8b71017791298aa87f1ee73a15ee4b52",
+        "locator": {
+          "kind": "symbol",
+          "name": "ToolServerStartTests.test_the_start_measurement_counts_a_sample_only_on_the_route_it_observed"
+        }
+      },
+      "facet": "A sample served by the fallback on the forwarder route records no seat server, names each thread's mismatch in `route_errors`, and records both threads as served by `fallback`.",
+      "id": "PRF-6FR1X4",
+      "invariant": "INV-JQ1WC6",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 11, the start measurement",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "f3b85c5bd4564f250c3c62f4f64e6925d6e1b404",
+        "content": "sha256:4f3c4e4f0d2bc7782c3c5f6fbc1686c4e032262ad67f76317905a37149cdd2a1",
+        "locator": {
+          "kind": "symbol",
+          "name": "ToolServerStartTests.test_the_definition_starts_this_builds_tool_server_which_reports_source_and_binding"
+        }
+      },
+      "facet": "Two threads started from the launch's definition are served by one seat server, whose `server_info` reports this build's source, the settings file and the seat's binding, and whose environment holds the carried variables.",
+      "id": "PRF-A4Y8FP",
+      "invariant": "INV-4ZDDA6",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 2, the started server",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "f3b85c5bd4564f250c3c62f4f64e6925d6e1b404",
+        "content": "sha256:42aec40fe942c3785ad4c8eddd247b57747a58c3956c5d6d49db229e1e7b4fa0",
+        "locator": {
+          "kind": "symbol",
+          "name": "RepeatAndAdoptionServingTests.test_a_repeat_and_an_adoption_of_a_served_seat_leave_its_one_serving_process"
+        }
+      },
+      "facet": "With real forwarders, a repeat and an adoption after the launching build and a carried variable changed leave the seat with the same one serving process number.",
+      "id": "PRF-PSKG71",
+      "invariant": "INV-MH04VZ",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 1, the kept definition",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "f3b85c5bd4564f250c3c62f4f64e6925d6e1b404",
+        "content": "sha256:4f3c4e4f0d2bc7782c3c5f6fbc1686c4e032262ad67f76317905a37149cdd2a1",
         "locator": {
           "kind": "symbol",
           "name": "ToolServerStartTests.test_the_definition_starts_this_builds_tool_server_which_reports_source_and_binding"
@@ -22,17 +90,215 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "The scoped current source carries the module/document behavior described above.\n\nAnchor: `` `ToolServerStartTests` ``",
+      "note": "A definition started for two threads at once is served by one seat server of this build with the carried variables, and answers with the given settings and the launch's binding alone.",
       "targets": [
         {
           "anchor": {
-            "blob": "182806c9fa54b460da7ec042b1a749630ecc8024",
-            "content": "sha256:c53f0f5ba3484131444da1b5a938cccd4ee7ccca968c28d0ea5c93fca889e8ae",
+            "blob": "f3b85c5bd4564f250c3c62f4f64e6925d6e1b404",
+            "content": "sha256:4f3c4e4f0d2bc7782c3c5f6fbc1686c4e032262ad67f76317905a37149cdd2a1",
             "locator": {
-              "end": 128,
-              "kind": "line_range",
-              "start": 62
+              "kind": "symbol",
+              "name": "test_the_definition_starts_this_builds_tool_server_which_reports_source_and_binding"
             }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "The module states that the definition's command is the forwarder and that the launcher replaces the socket folder, shortens the idle time and lengthens the forwarder's time.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f3b85c5bd4564f250c3c62f4f64e6925d6e1b404",
+            "content": "sha256:440f1cac94339df5dba227829a9208e61e1fe393109a0dd0859b9019fdf945ba",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 1
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "The decoys in the working directory and the inherited variables of another launch are what a harness could hand the tool server.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f3b85c5bd4564f250c3c62f4f64e6925d6e1b404",
+            "content": "sha256:de11b1b46fb561032b7a6c48700cd2228a783ac301486d8beb52117c87106b1b",
+            "locator": {
+              "kind": "symbol",
+              "name": "INHERITED"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "f3b85c5bd4564f250c3c62f4f64e6925d6e1b404",
+            "content": "sha256:90fd2b908f4f0c1d7aaf4002df0096aa05c5a602776f9619df9f94853cb62083",
+            "locator": {
+              "kind": "symbol",
+              "name": "DECOYS"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "The serving process's environment is read while the session still holds the server.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f3b85c5bd4564f250c3c62f4f64e6925d6e1b404",
+            "content": "sha256:fc90771bd2fe86ec1fac983b64f4957fa7103609e60ab7ffca8e75aa5ccc9758",
+            "locator": {
+              "kind": "symbol",
+              "name": "_started_with"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "f3b85c5bd4564f250c3c62f4f64e6925d6e1b404",
+            "content": "sha256:e74b59636dd3bcfdb21b2899670d825e29e1dc0bbfeab63f65ea6f2c09ace209",
+            "locator": {
+              "kind": "symbol",
+              "name": "_server_info"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "5": {
+      "note": "The start measurement counts a sample only when each thread's own `server_info` shows the route measured.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f3b85c5bd4564f250c3c62f4f64e6925d6e1b404",
+            "content": "sha256:766fa2207d6e5428f5e50db26805260e8b71017791298aa87f1ee73a15ee4b52",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_start_measurement_counts_a_sample_only_on_the_route_it_observed"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "6": {
+      "note": "A repeat and an adoption of a served seat leave its one serving process.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f3b85c5bd4564f250c3c62f4f64e6925d6e1b404",
+            "content": "sha256:42aec40fe942c3785ad4c8eddd247b57747a58c3956c5d6d49db229e1e7b4fa0",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_repeat_and_an_adoption_of_a_served_seat_leave_its_one_serving_process"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "7": {
+      "note": "The file is an `integration` member.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7fd8d8711249af360b180fcac924679aadc00c25",
+            "content": "sha256:b978f0b835db8c9e614c91a0beb679f82ebf50980fea52f428a1412b3537b448",
+            "locator": {
+              "end": 807,
+              "kind": "line_range",
+              "start": 807
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "8": {
+      "note": "The definition cases pass a launch's definition through `in_private_folder`, and the start-measurement case uses `SeatWorld.command` with the support's forwarder and the world's settings file.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9746b6568a59109a63798930bb3cafbb9623fa96",
+            "content": "sha256:0215d3993bc9adafcb2fcc06dc13eeb222b8c8f740a966841103f8851332ca25",
+            "locator": {
+              "kind": "symbol",
+              "name": "in_private_folder"
+            },
+            "path": "mcp/tests/seat_forwarder_support.py"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "9746b6568a59109a63798930bb3cafbb9623fa96",
+            "content": "sha256:af2e0d36773cd34e519027575f6ef379ade4f515045cbd517e10771691d0afd9",
+            "locator": {
+              "kind": "symbol",
+              "name": "FORWARDER"
+            },
+            "path": "mcp/tests/seat_forwarder_support.py"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "f3b85c5bd4564f250c3c62f4f64e6925d6e1b404",
+            "content": "sha256:20ef405d504093047a678fb37ab8ae72f650dea414abf752e4ee63b57f6c5200",
+            "locator": {
+              "end": 145,
+              "kind": "line_range",
+              "start": 137
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "f3b85c5bd4564f250c3c62f4f64e6925d6e1b404",
+            "content": "sha256:6811d70d1283536e28b41f722843d0f3e452bd284dd4b754d456a6dc955022d7",
+            "locator": {
+              "end": 213,
+              "kind": "line_range",
+              "start": 208
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "f3b85c5bd4564f250c3c62f4f64e6925d6e1b404",
+            "content": "sha256:11e82a2de499153650640c3b039131169e3ce33a6967c9c04fec0e63f7a46b58",
+            "locator": {
+              "end": 297,
+              "kind": "line_range",
+              "start": 289
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "9746b6568a59109a63798930bb3cafbb9623fa96",
+            "content": "sha256:debd17899266ff1da2f960a46431deeeccf764140798769af15792ddd4b63fc0",
+            "locator": {
+              "end": 591,
+              "kind": "line_range",
+              "start": 578
+            },
+            "path": "mcp/tests/seat_forwarder_support.py"
           },
           "kind": "test"
         }

@@ -726,16 +726,31 @@
       ]
     },
     "42": {
-      "note": "Shared role-capsule routing doctrine is canonical here, with `composition-manifest.json` as the routing metadata authority.",
+      "note": "Shared role-capsule routing doctrine is canonical here, with `composition-manifest.json` as the routing metadata authority.\n\nAnchor: `composition-manifest.json`",
       "targets": [
         {
           "anchor": {
-            "blob": "44016dc9a9474a64e3eb33a2b6270c65e4d14c00",
-            "content": "sha256:e7cb60f1a0cde0715476847a15043a78a2bd3f05458dfa9d40a6cb80bdc8fa87",
+            "blob": "059b6588fe9f5b3296cdcdf131a59e92578d01f2",
+            "content": "sha256:ebff0fdec400062275061eed2f03e71519b82274eccb03063f56fffb373dbc27",
             "locator": {
-              "kind": "file"
+              "end": 8,
+              "kind": "line_range",
+              "start": 6
             },
             "path": "skills/l-01-agent-lifecycles/SKILL.md"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "05f5bc6bf7411d5018ac1d4644129c380065b91f",
+            "content": "sha256:ae4093257fefe27d2d1e4e75b12960d5c7a803d40e7958967884c176e7e60262",
+            "locator": {
+              "end": 88,
+              "kind": "line_range",
+              "start": 88
+            },
+            "path": "AGENTS.md"
           },
           "kind": "code"
         }
@@ -898,14 +913,16 @@
       ]
     },
     "52": {
-      "note": "Current supplied role/operation, Projects scope, bound tools and execution/semantic separation.",
+      "note": "Current supplied role/operation, Projects scope, bound tools and execution/semantic separation.\n\nAnchor: `agents-remember-task`; `role_start`",
       "targets": [
         {
           "anchor": {
-            "blob": "44016dc9a9474a64e3eb33a2b6270c65e4d14c00",
-            "content": "sha256:e7cb60f1a0cde0715476847a15043a78a2bd3f05458dfa9d40a6cb80bdc8fa87",
+            "blob": "059b6588fe9f5b3296cdcdf131a59e92578d01f2",
+            "content": "sha256:9790f72842e8528c032ef31dbc31022a2e0b1134db5e31ca456df529f94c470e",
             "locator": {
-              "kind": "file"
+              "end": 35,
+              "kind": "line_range",
+              "start": 10
             },
             "path": "skills/l-01-agent-lifecycles/SKILL.md"
           },
@@ -1052,7 +1069,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "44016dc9a9474a64e3eb33a2b6270c65e4d14c00",
+            "blob": "059b6588fe9f5b3296cdcdf131a59e92578d01f2",
             "content": "sha256:f0aa3d3453b5539cb39d7eda28d03c338e775aadc42891c7e658c39b5bbb0cbe",
             "locator": {
               "end": 12,

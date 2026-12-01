@@ -632,7 +632,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ac27878f66809b38af1b0024e578929952f086fd",
+            "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
             "content": "sha256:e22854763582c42f1554890b37300e774a7d7a18074c9c9a3e70fa4eb2d39b69",
             "locator": {
               "kind": "symbol",
@@ -752,14 +752,322 @@
       ]
     },
     "148": {
-      "note": "`ServerBindingRecord` schema, `register_server_binding` atomic write and idempotent cleanup, `live_server_bindings` liveness/PID-reuse reclamation, and `harness_root_pids` procfs discovery live in `serving/server_bindings.py`.\n\nAnchor: `ServerBindingRecord`; `register_server_binding`; `live_server_bindings`; `harness_root_pids`",
+      "note": "`ServerBindingRecord` schema, `register_server_binding` atomic write and idempotent cleanup, `live_server_bindings` liveness/PID-reuse reclamation, and `harness_root_pids` procfs discovery live in `serving/server_bindings.py`.",
       "targets": [
         {
           "anchor": {
-            "blob": "42e2cf05d7801962fc50e09223d6e66c11a8d71b",
-            "content": "sha256:7e9a2921f4c248c88d77f0595cb35f8839fe2be450a3c6b1a2d92257c13a80df",
+            "blob": "ca79c2d48e88c3b6e571cc44f03efcda94c01050",
+            "content": "sha256:5b74c494fc8bd53b97e45ed7b8c5fd1f41e25c983bf3304e90631f82a0f65c34",
             "locator": {
               "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/serving/server_bindings.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "149": {
+      "note": "The installed digest comes from `runtime_source_digest`, which `build_info` imports from the kernel module, the one definition of the build identity rule.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "2207e4775192f0df73a77fc9f1a96a2d06c2f2ef",
+            "content": "sha256:8ea260803c6d78217e2707edcfb388eb37f2097b339dda7e3a375e84b0328727",
+            "locator": {
+              "kind": "symbol",
+              "name": "runtime_source_digest"
+            },
+            "path": "mcp/src/agents_remember/kernel/source_digest.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
+            "content": "sha256:1f36cf4a1dfa2aa56a945bd87801a53f9e21a37d3159a5d5de2d3781ffc52ec7",
+            "locator": {
+              "end": 102,
+              "kind": "line_range",
+              "start": 95
+            },
+            "path": "mcp/src/agents_remember/serving/build_currentness.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "32924bf2df1c67028a252a4b35cee5d06de3dc85",
+            "content": "sha256:89f624379ef414bf46b4bf1692dda7a3548e4ee6aaa08b45973efe1bfa87f04a",
+            "locator": {
+              "end": 35,
+              "kind": "line_range",
+              "start": 35
+            },
+            "path": "mcp/src/agents_remember/serving/build_info.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "2207e4775192f0df73a77fc9f1a96a2d06c2f2ef",
+            "content": "sha256:6c73d256e43f449048a7e20e2190eefe94bcc129bc5ab9a8ad69901077242f77",
+            "locator": {
+              "end": 9,
+              "kind": "line_range",
+              "start": 1
+            },
+            "path": "mcp/src/agents_remember/kernel/source_digest.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "150": {
+      "note": "The seat forwarder loads the kernel digest module by its path and computes the build identity with it.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:bafe01dfeaf32956d5de4c9fc341e74f67a9bb0a399a77defddd571fc4a8abf2",
+            "locator": {
+              "kind": "symbol",
+              "name": "source_digest"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat/forwarder.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:cda67da3f319574b6ca4bdd6bf255b9d2566f89db3c33cf7c69addd9c8c10f4e",
+            "locator": {
+              "end": 113,
+              "kind": "line_range",
+              "start": 106
+            },
+            "path": "mcp/src/agents_remember/mcp/seat/forwarder.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "151": {
+      "note": "The stale remedy depends on the role: the dashboard's, the seat server's reconnect remedy, and the restart-or-reconnect remedy for every other role.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
+            "content": "sha256:086a5f47f45d023905aaeabf49d2317f4602af5b73f3870cbc36b2b91150ad99",
+            "locator": {
+              "kind": "symbol",
+              "name": "_REMEDIES"
+            },
+            "path": "mcp/src/agents_remember/serving/build_currentness.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
+            "content": "sha256:960e90099097e86948d6e6eb8996a40729d97b1c01dfb38e6ca68cd10441ed94",
+            "locator": {
+              "end": 92,
+              "kind": "line_range",
+              "start": 92
+            },
+            "path": "mcp/src/agents_remember/serving/build_currentness.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "152": {
+      "note": "The tool dispatcher reads currentness under the process's running-server role.\n\nAnchor: `registry_role`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
+            "content": "sha256:756138814366f1b68c0bb98aea029feed1787f5b11fd55843d683180827b0703",
+            "locator": {
+              "end": 252,
+              "kind": "line_range",
+              "start": 248
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "153": {
+      "note": "The registry records each server under the role its caller gives; own servers and fallbacks register under their way's role, and the seat server under `mcp-seat`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "00e0026c74c9ae008642aa171b70ec87da5fb234",
+            "content": "sha256:653a573e6125c60c1beebc19c549ecfe7c2f31954017ba279d4ebfe9f1db0df9",
+            "locator": {
+              "kind": "symbol",
+              "name": "register_server"
+            },
+            "path": "mcp/src/agents_remember/serving/server_registry.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "73e1f1a835a97a801b6579185f927a4250d5df69",
+            "content": "sha256:cc7d965b1d52ae1d2853a0c1067260f869968aba1db74056ef115628e909ff8c",
+            "locator": {
+              "kind": "symbol",
+              "name": "REGISTRY_ROLES"
+            },
+            "path": "mcp/src/agents_remember/mcp/serving_way.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
+            "content": "sha256:a0c5e8eef1cfe7655e21bf8b6b3097e49adb725fb41f42a614e3651a6fee92fb",
+            "locator": {
+              "end": 602,
+              "kind": "line_range",
+              "start": 601
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+            "content": "sha256:311212afb8af404a8245565f8a61e6844d46cdbf12d00b0849eb8415b6dfad0d",
+            "locator": {
+              "end": 455,
+              "kind": "line_range",
+              "start": 455
+            },
+            "path": "mcp/src/agents_remember/mcp/seat_server.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "154": {
+      "note": "A live record is listed whatever its role.\n\nAnchor: `inspect_build`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "00e0026c74c9ae008642aa171b70ec87da5fb234",
+            "content": "sha256:85695a20f8ff0c0015f3a8ee812f12529ba339089eac2ae0c11fb2dd377e46e5",
+            "locator": {
+              "end": 168,
+              "kind": "line_range",
+              "start": 159
+            },
+            "path": "mcp/src/agents_remember/serving/server_registry.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "155": {
+      "note": "A binding record carries `detached`, written only when true; the seat server registers its record as detached.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ca79c2d48e88c3b6e571cc44f03efcda94c01050",
+            "content": "sha256:478d6ab328ecda90b4e6e645e1383bdd3c2b3e58060a09e7e876287aed36f388",
+            "locator": {
+              "kind": "symbol",
+              "name": "ServerBindingRecord"
+            },
+            "path": "mcp/src/agents_remember/serving/server_bindings.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ca79c2d48e88c3b6e571cc44f03efcda94c01050",
+            "content": "sha256:eb113e375610a883305bb06c84cada77eb7aa29ca1867cb3add8db15d797ecf8",
+            "locator": {
+              "kind": "symbol",
+              "name": "register_server_binding"
+            },
+            "path": "mcp/src/agents_remember/serving/server_bindings.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+            "content": "sha256:d177a853ae1c7b2590c2572d02d3e824598435d17e222c73009eea0e153b34cd",
+            "locator": {
+              "end": 458,
+              "kind": "line_range",
+              "start": 458
+            },
+            "path": "mcp/src/agents_remember/mcp/seat_server.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "156": {
+      "note": "The forwarder's standard-library mirror writes its own record from the seat server's greeting and its own ancestry.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3582ce1a1113bb114c2e64ecf901f2ce3a6d4274",
+            "content": "sha256:14d0aa685bb8f84dd4a44f9db8baefe9353bdbee2b42a7c9daf36016db0f6fb1",
+            "locator": {
+              "kind": "symbol",
+              "name": "BindingRegistration"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat/binding.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3582ce1a1113bb114c2e64ecf901f2ce3a6d4274",
+            "content": "sha256:1fc5f219f9de2cb5e87df914e2f4733ef128b960c0dd65086dc7aef2e6901c28",
+            "locator": {
+              "end": 9,
+              "kind": "line_range",
+              "start": 1
+            },
+            "path": "mcp/src/agents_remember/mcp/seat/binding.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "157": {
+      "note": "Harness root discovery leaves out processes whose command line names the plain server module, the seat forwarder or the seat server.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ca79c2d48e88c3b6e571cc44f03efcda94c01050",
+            "content": "sha256:249b0b3cf2220a2bdb9a5b28e182bca18615ece872829bb2745bbf90b7b43189",
+            "locator": {
+              "kind": "symbol",
+              "name": "_MCP_SERVER_CMDLINE_MARKERS"
+            },
+            "path": "mcp/src/agents_remember/serving/server_bindings.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ca79c2d48e88c3b6e571cc44f03efcda94c01050",
+            "content": "sha256:9d1c84697305307af5e026a3bda1861ff92c14b5903d29cb40f6c6027d16e7c9",
+            "locator": {
+              "kind": "symbol",
+              "name": "_is_mcp_server_process"
             },
             "path": "mcp/src/agents_remember/serving/server_bindings.py"
           },

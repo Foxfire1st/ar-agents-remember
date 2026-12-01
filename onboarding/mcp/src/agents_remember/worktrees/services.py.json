@@ -448,12 +448,12 @@
         },
         {
           "anchor": {
-            "blob": "ac27878f66809b38af1b0024e578929952f086fd",
+            "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
             "content": "sha256:b9ba5d6ad25727f1353e152a76e136365e35a117771f99e559317612065a4067",
             "locator": {
-              "end": 458,
+              "end": 473,
               "kind": "line_range",
-              "start": 410
+              "start": 425
             },
             "path": "mcp/src/agents_remember/mcp/server.py"
           },

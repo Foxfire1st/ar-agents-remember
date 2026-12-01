@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "725c3ee3e512ebf727784c26042c7a648825ad2b",
+        "blob": "fcd864dc08f5eb667d0454d0f51c78f48d090386",
         "content": "sha256:89a6195b6e820ef1cda784428f63965d46c1ed836adac69c780d2fbf4fc1bec9",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "725c3ee3e512ebf727784c26042c7a648825ad2b",
+        "blob": "fcd864dc08f5eb667d0454d0f51c78f48d090386",
         "content": "sha256:ee40f1e9e6c721898c621eadc7a225c73962f4cde850991be1dfc18fceb2ef24",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,24 @@
     },
     {
       "anchor": {
-        "blob": "725c3ee3e512ebf727784c26042c7a648825ad2b",
+        "blob": "fcd864dc08f5eb667d0454d0f51c78f48d090386",
+        "content": "sha256:7b0e0cd1fca05f209e23f9e74fb149939abbb4e92a59e01b5570251be3969252",
+        "locator": {
+          "kind": "symbol",
+          "name": "ToolServerDefinitionTests.test_the_definition_starts_this_builds_tool_server_with_its_source_and_settings"
+        }
+      },
+      "facet": "The definition's environment carries the seat's binding variables and each carried launch variable that the launching process has with a value.",
+      "id": "PRF-7H5BBN",
+      "invariant": "INV-4ZDDA6",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 2, the started server",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "fcd864dc08f5eb667d0454d0f51c78f48d090386",
         "content": "sha256:23595632f944f972f803cac8a0b233adbedccf20fc77876268d515f439688f48",
         "locator": {
           "kind": "symbol",
@@ -54,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "725c3ee3e512ebf727784c26042c7a648825ad2b",
+        "blob": "fcd864dc08f5eb667d0454d0f51c78f48d090386",
         "content": "sha256:16da99a2af12298407c726759b957cf42f04291b8ad24273f5d2d7afbd2fe395",
         "locator": {
           "kind": "symbol",
@@ -71,7 +88,7 @@
     },
     {
       "anchor": {
-        "blob": "725c3ee3e512ebf727784c26042c7a648825ad2b",
+        "blob": "fcd864dc08f5eb667d0454d0f51c78f48d090386",
         "content": "sha256:ee40f1e9e6c721898c621eadc7a225c73962f4cde850991be1dfc18fceb2ef24",
         "locator": {
           "kind": "symbol",
@@ -88,8 +105,8 @@
     },
     {
       "anchor": {
-        "blob": "725c3ee3e512ebf727784c26042c7a648825ad2b",
-        "content": "sha256:7f9fa0052b9d97cf4b34df0a748c3f79106c43f384a04fceded525fdaab0156e",
+        "blob": "fcd864dc08f5eb667d0454d0f51c78f48d090386",
+        "content": "sha256:35e43a82c7e4b8183e86ebe02944810ddd683234e741b7e33654755cb80ff199",
         "locator": {
           "kind": "symbol",
           "name": "HandoverArtifactOnTheRouteTests.test_a_held_seat_that_cannot_restore_its_object_returns_cannot_open"
@@ -105,7 +122,7 @@
     },
     {
       "anchor": {
-        "blob": "725c3ee3e512ebf727784c26042c7a648825ad2b",
+        "blob": "fcd864dc08f5eb667d0454d0f51c78f48d090386",
         "content": "sha256:37dda973b7b4e6c5b0ddbc93c4e6a2c266e023a21ce47129ce72265d1703027c",
         "locator": {
           "kind": "symbol",
@@ -122,7 +139,7 @@
     },
     {
       "anchor": {
-        "blob": "725c3ee3e512ebf727784c26042c7a648825ad2b",
+        "blob": "fcd864dc08f5eb667d0454d0f51c78f48d090386",
         "content": "sha256:ee40f1e9e6c721898c621eadc7a225c73962f4cde850991be1dfc18fceb2ef24",
         "locator": {
           "kind": "symbol",
@@ -139,7 +156,7 @@
     },
     {
       "anchor": {
-        "blob": "725c3ee3e512ebf727784c26042c7a648825ad2b",
+        "blob": "fcd864dc08f5eb667d0454d0f51c78f48d090386",
         "content": "sha256:3be784b682d17a0d01ae3b40071d847264f7777c4d62ec48665cca2020d9af22",
         "locator": {
           "kind": "symbol",
@@ -156,7 +173,24 @@
     },
     {
       "anchor": {
-        "blob": "725c3ee3e512ebf727784c26042c7a648825ad2b",
+        "blob": "fcd864dc08f5eb667d0454d0f51c78f48d090386",
+        "content": "sha256:35e43a82c7e4b8183e86ebe02944810ddd683234e741b7e33654755cb80ff199",
+        "locator": {
+          "kind": "symbol",
+          "name": "HandoverArtifactOnTheRouteTests.test_a_held_seat_that_cannot_restore_its_object_returns_cannot_open"
+        }
+      },
+      "facet": "A held seat's receipt records `plannedServing` `seat server` and the forwarder command.",
+      "id": "PRF-KW9BZG",
+      "invariant": "INV-2CGGW5",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 9, the receipts",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "fcd864dc08f5eb667d0454d0f51c78f48d090386",
         "content": "sha256:eae3214eedf76e8bb23d7ccbb37fa1fef206208bedc2fcc98334aaefde57ae24",
         "locator": {
           "kind": "symbol",
@@ -173,7 +207,24 @@
     },
     {
       "anchor": {
-        "blob": "725c3ee3e512ebf727784c26042c7a648825ad2b",
+        "blob": "fcd864dc08f5eb667d0454d0f51c78f48d090386",
+        "content": "sha256:7b0e0cd1fca05f209e23f9e74fb149939abbb4e92a59e01b5570251be3969252",
+        "locator": {
+          "kind": "symbol",
+          "name": "ToolServerDefinitionTests.test_the_definition_starts_this_builds_tool_server_with_its_source_and_settings"
+        }
+      },
+      "facet": "Checks the exact definition for each source placement and surrounding environment: the launching interpreter with `-I -S`, this build's forwarder file, `--seat` with the agent id and `--config` with the settings file, under the name `agents-remember-task`.",
+      "id": "PRF-QQA7G7",
+      "invariant": "INV-C8SVFY",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 1",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "fcd864dc08f5eb667d0454d0f51c78f48d090386",
         "content": "sha256:4d7130535ff980d18da82c4067e784dec069f6ad80dd10cd17018f06ea87c2c5",
         "locator": {
           "kind": "symbol",
@@ -187,23 +238,6 @@
         "handoffEntry": "L183-browser-module-carry",
         "leaf": "260928-MIK-L183"
       }
-    },
-    {
-      "anchor": {
-        "blob": "725c3ee3e512ebf727784c26042c7a648825ad2b",
-        "content": "sha256:2c1fa5fc562c7174dcaa4c45db2c0e143648ee7d6dbe903ec304e5a00fbd5ec0",
-        "locator": {
-          "kind": "symbol",
-          "name": "ToolServerDefinitionTests.test_the_definition_starts_this_builds_tool_server_with_its_source_and_settings"
-        }
-      },
-      "facet": "Checks interpreter, -P module invocation, source, selected settings and single canonical server definition.",
-      "id": "PRF-YZBBAC",
-      "invariant": "INV-C8SVFY",
-      "origin": {
-        "handoffEntry": "PNT-R04@v1 §1 / F1",
-        "leaf": "260928-MIK-L90"
-      }
     }
   ],
   "realizes": [],
@@ -213,8 +247,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "725c3ee3e512ebf727784c26042c7a648825ad2b",
-            "content": "sha256:9bdb230edbe726c57a52a7c79a18b857db6125a5ae69bbb60045efbad7cbdafb",
+            "blob": "fcd864dc08f5eb667d0454d0f51c78f48d090386",
+            "content": "sha256:e19bca700a51f3dd623a914fd923b6bd9d64805552be32f39e99f4ae3715e8ce",
             "locator": {
               "kind": "file"
             }
@@ -228,8 +262,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "725c3ee3e512ebf727784c26042c7a648825ad2b",
-            "content": "sha256:9bdb230edbe726c57a52a7c79a18b857db6125a5ae69bbb60045efbad7cbdafb",
+            "blob": "fcd864dc08f5eb667d0454d0f51c78f48d090386",
+            "content": "sha256:e19bca700a51f3dd623a914fd923b6bd9d64805552be32f39e99f4ae3715e8ce",
             "locator": {
               "kind": "file"
             }
@@ -243,10 +277,42 @@
       "targets": [
         {
           "anchor": {
-            "blob": "725c3ee3e512ebf727784c26042c7a648825ad2b",
-            "content": "sha256:9bdb230edbe726c57a52a7c79a18b857db6125a5ae69bbb60045efbad7cbdafb",
+            "blob": "fcd864dc08f5eb667d0454d0f51c78f48d090386",
+            "content": "sha256:e19bca700a51f3dd623a914fd923b6bd9d64805552be32f39e99f4ae3715e8ce",
             "locator": {
               "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "The definition runs this build's forwarder isolated with only `--seat` and `--config`, and carries the source path, the launching write-location variables and the binding.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "fcd864dc08f5eb667d0454d0f51c78f48d090386",
+            "content": "sha256:7b0e0cd1fca05f209e23f9e74fb149939abbb4e92a59e01b5570251be3969252",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_definition_starts_this_builds_tool_server_with_its_source_and_settings"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "5": {
+      "note": "A held seat's receipt names the forwarder command and `plannedServing` `seat server`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "fcd864dc08f5eb667d0454d0f51c78f48d090386",
+            "content": "sha256:35e43a82c7e4b8183e86ebe02944810ddd683234e741b7e33654755cb80ff199",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_held_seat_that_cannot_restore_its_object_returns_cannot_open"
             }
           },
           "kind": "test"

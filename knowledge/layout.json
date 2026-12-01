@@ -640,6 +640,9 @@
       "knowledge/dependents/DPD-71WYH4-docs-concepts-md.json",
       "knowledge/dependents/DPD-PMZ21Z-docs-guides-review-page-and-explainer-md.json"
     ],
+    "file:mcp/src/agents_remember/canvas/explainer_state.py": [
+      "knowledge/dependents/DPD-PMZ21Z-docs-guides-review-page-and-explainer-md.json"
+    ],
     "file:mcp/src/agents_remember/canvas/explainer_target.py": [
       "knowledge/dependents/DPD-86HJGF-docs-architecture-md.json"
     ],
@@ -757,6 +760,7 @@
       "knowledge/dependents/DPD-2B7PTY-docs-install-pi-md.json",
       "knowledge/dependents/DPD-3E9E2R-docs-install-claude-code-md.json",
       "knowledge/dependents/DPD-71WYH4-docs-concepts-md.json",
+      "knowledge/dependents/DPD-86HJGF-docs-architecture-md.json",
       "knowledge/dependents/DPD-GHEXS9-docs-install-hermes-md.json",
       "knowledge/dependents/DPD-GNFCSM-docs-install-codex-md.json",
       "knowledge/dependents/DPD-K2QMWQ-docs-host-md.json",
@@ -767,6 +771,7 @@
     ],
     "file:mcp/src/agents_remember/cli/paseo_explainer_host.py": [
       "knowledge/dependents/DPD-7YCJ2B-docs-design-canvas-host-md.json",
+      "knowledge/dependents/DPD-K2QMWQ-docs-host-md.json",
       "knowledge/dependents/DPD-PMZ21Z-docs-guides-review-page-and-explainer-md.json"
     ],
     "file:mcp/src/agents_remember/cli/paseo_frame.py": [
@@ -775,11 +780,18 @@
     ],
     "file:mcp/src/agents_remember/cli/paseo_launch.py": [
       "knowledge/dependents/DPD-3E9E2R-docs-install-claude-code-md.json",
+      "knowledge/dependents/DPD-71WYH4-docs-concepts-md.json",
       "knowledge/dependents/DPD-86HJGF-docs-architecture-md.json",
+      "knowledge/dependents/DPD-8PE0G9-security-md.json",
+      "knowledge/dependents/DPD-B540GW-docs-roles-md.json",
+      "knowledge/dependents/DPD-FGNEWC-serving-build.json",
       "knowledge/dependents/DPD-GHEXS9-docs-install-hermes-md.json",
       "knowledge/dependents/DPD-GNFCSM-docs-install-codex-md.json",
       "knowledge/dependents/DPD-K2QMWQ-docs-host-md.json",
-      "knowledge/dependents/DPD-W0T9V9-l188-docs-reference-settings-json-md.json"
+      "knowledge/dependents/DPD-PYMM5P-docs-reference-harnesses-md.json",
+      "knowledge/dependents/DPD-W0T9V9-l188-docs-reference-settings-json-md.json",
+      "knowledge/dependents/DPD-X6G7K3-leaf-memory-tools-scope.json",
+      "knowledge/dependents/DPD-ZMQVXY-scripts-pnt-sandbox-readme-md.json"
     ],
     "file:mcp/src/agents_remember/cli/paseo_role_caller.py": [
       "knowledge/dependents/DPD-B540GW-docs-roles-md.json"
@@ -1235,14 +1247,64 @@
       "knowledge/dependents/DPD-71WYH4-docs-concepts-md.json",
       "knowledge/dependents/DPD-X6G7K3-leaf-memory-tools-scope.json"
     ],
+    "file:mcp/src/agents_remember/mcp/seat/forwarder.py": [
+      "knowledge/dependents/DPD-71WYH4-docs-concepts-md.json",
+      "knowledge/dependents/DPD-86HJGF-docs-architecture-md.json",
+      "knowledge/dependents/DPD-8PE0G9-security-md.json",
+      "knowledge/dependents/DPD-B540GW-docs-roles-md.json",
+      "knowledge/dependents/DPD-FGNEWC-serving-build.json",
+      "knowledge/dependents/DPD-GNFCSM-docs-install-codex-md.json",
+      "knowledge/dependents/DPD-K2QMWQ-docs-host-md.json",
+      "knowledge/dependents/DPD-PYMM5P-docs-reference-harnesses-md.json",
+      "knowledge/dependents/DPD-X6G7K3-leaf-memory-tools-scope.json",
+      "knowledge/dependents/DPD-ZMQVXY-scripts-pnt-sandbox-readme-md.json"
+    ],
+    "file:mcp/src/agents_remember/mcp/seat/place.py": [
+      "knowledge/dependents/DPD-327MNX-docs-reference-runtime-layout-md.json",
+      "knowledge/dependents/DPD-71WYH4-docs-concepts-md.json",
+      "knowledge/dependents/DPD-8PE0G9-security-md.json",
+      "knowledge/dependents/DPD-K2QMWQ-docs-host-md.json",
+      "knowledge/dependents/DPD-ZMQVXY-scripts-pnt-sandbox-readme-md.json"
+    ],
+    "file:mcp/src/agents_remember/mcp/seat/serve.py": [
+      "knowledge/dependents/DPD-327MNX-docs-reference-runtime-layout-md.json",
+      "knowledge/dependents/DPD-8PE0G9-security-md.json",
+      "knowledge/dependents/DPD-K2QMWQ-docs-host-md.json"
+    ],
+    "file:mcp/src/agents_remember/mcp/seat/wire.py": [
+      "knowledge/dependents/DPD-K2QMWQ-docs-host-md.json",
+      "knowledge/dependents/DPD-X6G7K3-leaf-memory-tools-scope.json"
+    ],
+    "file:mcp/src/agents_remember/mcp/seat_server.py": [
+      "knowledge/dependents/DPD-327MNX-docs-reference-runtime-layout-md.json",
+      "knowledge/dependents/DPD-71WYH4-docs-concepts-md.json",
+      "knowledge/dependents/DPD-86HJGF-docs-architecture-md.json",
+      "knowledge/dependents/DPD-B540GW-docs-roles-md.json",
+      "knowledge/dependents/DPD-GNFCSM-docs-install-codex-md.json",
+      "knowledge/dependents/DPD-K2QMWQ-docs-host-md.json",
+      "knowledge/dependents/DPD-ZMQVXY-scripts-pnt-sandbox-readme-md.json"
+    ],
+    "file:mcp/src/agents_remember/mcp/seat_serving_record.py": [
+      "knowledge/dependents/DPD-327MNX-docs-reference-runtime-layout-md.json",
+      "knowledge/dependents/DPD-86HJGF-docs-architecture-md.json",
+      "knowledge/dependents/DPD-K2QMWQ-docs-host-md.json"
+    ],
     "file:mcp/src/agents_remember/mcp/server.py": [
       "knowledge/dependents/DPD-10YCT2-docs-tool-details-md.json",
       "knowledge/dependents/DPD-71WYH4-docs-concepts-md.json",
       "knowledge/dependents/DPD-86HJGF-docs-architecture-md.json",
       "knowledge/dependents/DPD-8PE0G9-security-md.json",
       "knowledge/dependents/DPD-EG5TYT-docs-features-md.json",
+      "knowledge/dependents/DPD-K2QMWQ-docs-host-md.json",
       "knowledge/dependents/DPD-NGC2F6-mcp-src-agents_remember-package_data-runtime-docs-tool-details-md.json",
       "knowledge/dependents/DPD-Q4APMS-mcp-readme-md.json",
+      "knowledge/dependents/DPD-X6G7K3-leaf-memory-tools-scope.json"
+    ],
+    "file:mcp/src/agents_remember/mcp/serving_way.py": [
+      "knowledge/dependents/DPD-10YCT2-docs-tool-details-md.json",
+      "knowledge/dependents/DPD-71WYH4-docs-concepts-md.json",
+      "knowledge/dependents/DPD-FGNEWC-serving-build.json",
+      "knowledge/dependents/DPD-NGC2F6-mcp-src-agents_remember-package_data-runtime-docs-tool-details-md.json",
       "knowledge/dependents/DPD-X6G7K3-leaf-memory-tools-scope.json"
     ],
     "file:mcp/src/agents_remember/mcp/thread_workers.py": [
@@ -1252,8 +1314,10 @@
     "file:mcp/src/agents_remember/mcp/tools/core.py": [
       "knowledge/dependents/DPD-10YCT2-docs-tool-details-md.json",
       "knowledge/dependents/DPD-8PE0G9-security-md.json",
+      "knowledge/dependents/DPD-K2QMWQ-docs-host-md.json",
       "knowledge/dependents/DPD-NGC2F6-mcp-src-agents_remember-package_data-runtime-docs-tool-details-md.json",
-      "knowledge/dependents/DPD-PYMM5P-docs-reference-harnesses-md.json"
+      "knowledge/dependents/DPD-PYMM5P-docs-reference-harnesses-md.json",
+      "knowledge/dependents/DPD-X6G7K3-leaf-memory-tools-scope.json"
     ],
     "file:mcp/src/agents_remember/mcp/tools/explainer_control.py": [
       "knowledge/dependents/DPD-PMZ21Z-docs-guides-review-page-and-explainer-md.json",
@@ -1400,6 +1464,10 @@
     ],
     "file:mcp/src/agents_remember/models/context_packet.py": [
       "knowledge/dependents/DPD-EJ2Y7Z-docs-reference-resolver-c08-md.json"
+    ],
+    "file:mcp/src/agents_remember/models/core.py": [
+      "knowledge/dependents/DPD-10YCT2-docs-tool-details-md.json",
+      "knowledge/dependents/DPD-NGC2F6-mcp-src-agents_remember-package_data-runtime-docs-tool-details-md.json"
     ],
     "file:mcp/src/agents_remember/models/drift.py": [
       "knowledge/dependents/DPD-GRXQW5-docs-reference-drift-c02-md.json",
@@ -1618,14 +1686,14 @@
       "knowledge/dependents/DPD-B540GW-docs-roles-md.json",
       "knowledge/dependents/DPD-GHEXS9-docs-install-hermes-md.json"
     ],
-    "file:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/protocol/dist/provider-manifest.js": [
-      "knowledge/dependents/DPD-3E9E2R-docs-install-claude-code-md.json"
-    ],
-    "file:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/acp-agent.js": [
+    "file:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/acp-agent.js": [
       "knowledge/dependents/DPD-K2QMWQ-docs-host-md.json"
     ],
-    "file:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/codex-app-server-agent.js": [
+    "file:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/codex-app-server-agent.js": [
       "knowledge/dependents/DPD-GNFCSM-docs-install-codex-md.json"
+    ],
+    "file:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/protocol/dist/provider-manifest.js": [
+      "knowledge/dependents/DPD-3E9E2R-docs-install-claude-code-md.json"
     ],
     "file:mcp/src/agents_remember/package_data/paseo_plugin/server/host_activity.ts": [
       "knowledge/dependents/DPD-327MNX-docs-reference-runtime-layout-md.json",
@@ -1648,7 +1716,10 @@
       "knowledge/dependents/DPD-8PE0G9-security-md.json"
     ],
     "file:mcp/src/agents_remember/serving/build_currentness.py": [
-      "knowledge/dependents/DPD-327MNX-docs-reference-runtime-layout-md.json"
+      "knowledge/dependents/DPD-10YCT2-docs-tool-details-md.json",
+      "knowledge/dependents/DPD-327MNX-docs-reference-runtime-layout-md.json",
+      "knowledge/dependents/DPD-K2QMWQ-docs-host-md.json",
+      "knowledge/dependents/DPD-NGC2F6-mcp-src-agents_remember-package_data-runtime-docs-tool-details-md.json"
     ],
     "file:mcp/src/agents_remember/serving/build_info.py": [
       "knowledge/dependents/DPD-10YCT2-docs-tool-details-md.json",
@@ -2135,8 +2206,14 @@
     "file:scripts/pnt_sandbox/cli.py": [
       "knowledge/dependents/DPD-78737N-CONTRIBUTING-md.json"
     ],
+    "file:scripts/pnt_sandbox/commands.py": [
+      "knowledge/dependents/DPD-ZMQVXY-scripts-pnt-sandbox-readme-md.json"
+    ],
     "file:scripts/pnt_sandbox/operations.py": [
       "knowledge/dependents/DPD-78737N-CONTRIBUTING-md.json",
+      "knowledge/dependents/DPD-ZMQVXY-scripts-pnt-sandbox-readme-md.json"
+    ],
+    "file:scripts/pnt_sandbox/record.py": [
       "knowledge/dependents/DPD-ZMQVXY-scripts-pnt-sandbox-readme-md.json"
     ],
     "file:scripts/python-runtime-contract.env": [

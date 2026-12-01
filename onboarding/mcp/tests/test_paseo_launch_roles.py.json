@@ -10,12 +10,46 @@
           "name": "RoleFolderAndIdentityTests.test_each_role_class_gets_one_agent_in_its_folder_with_title_and_labels"
         }
       },
+      "facet": "Shows that each role class's launch hands the host one `agents-remember-task` definition in its create call.",
+      "id": "PRF-17EEJF",
+      "invariant": "INV-C8SVFY",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 1",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "f576c20da09d7302838f54a3c73261b896caff00",
+        "content": "sha256:a047e5d7335531e5a9f59b777f932a71d16cc80393ae559b558ce110164023ed",
+        "locator": {
+          "kind": "symbol",
+          "name": "RoleFolderAndIdentityTests.test_each_role_class_gets_one_agent_in_its_folder_with_title_and_labels"
+        }
+      },
       "facet": "The complete create payload for Architect, Orchestrator, Manager and Worker includes the bound Codex preapproval for each tool of that role's allowlist.",
       "id": "PRF-BYC6RY",
       "invariant": "INV-Z17EHY",
       "origin": {
         "handoffEntry": "curator-z17ehy-role-grant-proofs",
         "leaf": "261124-CAP-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "f576c20da09d7302838f54a3c73261b896caff00",
+        "content": "sha256:a047e5d7335531e5a9f59b777f932a71d16cc80393ae559b558ce110164023ed",
+        "locator": {
+          "kind": "symbol",
+          "name": "RoleFolderAndIdentityTests.test_each_role_class_gets_one_agent_in_its_folder_with_title_and_labels"
+        }
+      },
+      "facet": "Each role's launch receipt records the tool server's command with `plannedServing`.",
+      "id": "PRF-HG8960",
+      "invariant": "INV-2CGGW5",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 9, the receipts",
+        "leaf": "261112-BUG-L14"
       }
     },
     {

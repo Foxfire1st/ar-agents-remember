@@ -1,0 +1,1606 @@
+{
+  "path": "mcp/src/agents_remember/mcp/seat/forwarder.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:4e932a0b85ddfb805a38032ccd7d0cbe2e32c80fbde91d711c5860dd75213db5",
+        "locator": {
+          "kind": "symbol",
+          "name": "Session._replay"
+        }
+      },
+      "id": "RLZ-06KSNP",
+      "invariant": "INV-QV56TX",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 4",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Sends the harness's `initialize` and `initialized` frames to the new server and keeps the answer that the harness already has from reaching it a second time.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:8596b2392445168283dabc4a37c138d14f33b8e280c2ce0a5e01144769383c87",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-14VSQK",
+      "invariant": "INV-GVKHPX",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 1, the forwarder's imports",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "The forwarder file is the import boundary as a whole: every top-level import in it names a standard-library module.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:1ddc0b049c0d48937fc52e96ac56422cd2bdf74ef1e8d07ae4717f876213bdd2",
+        "locator": {
+          "kind": "symbol",
+          "name": "time_left"
+        }
+      },
+      "id": "RLZ-1TZEE3",
+      "invariant": "INV-X5YYNC",
+      "origin": {
+        "handoffEntry": "2026-11-23T02:17:08Z (1)",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Bounds every wait by the time left and raises `NoServer` once it is over.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:a773f58cbd5598ba791005af4cecdafd5834b9211f89ea3ceaea187b714e5423",
+        "locator": {
+          "kind": "symbol",
+          "name": "start_server"
+        }
+      },
+      "id": "RLZ-259GZT",
+      "invariant": "INV-W0SB05",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 2",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Under the folder's lock tries the socket again before it starts anything, so a forwarder that waited for the lock joins the server another forwarder started instead of starting a second one.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:96e71fac273fef1baaa1b48d634bff02e96622cf8a59e9ec1e6e76d9c7a28fd1",
+        "locator": {
+          "kind": "symbol",
+          "name": "main"
+        }
+      },
+      "id": "RLZ-2AEQDC",
+      "invariant": "INV-X5YYNC",
+      "origin": {
+        "handoffEntry": "2026-11-23T02:17:08Z (1)",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Gives the whole order the deadline `STARTED + DEADLINE_SECONDS`, counted from the forwarder's own start.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:2c441d6634ed9614ff9afbee216e153a5d8e6b19e53bb8f0e8c0bc96537c5a08",
+        "locator": {
+          "kind": "symbol",
+          "name": "take_lock"
+        }
+      },
+      "id": "RLZ-344ASN",
+      "invariant": "INV-W0SB05",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 2",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Takes the folder's `lock` with `flock`, so one forwarder at a time removes dead sockets and starts a server.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:5cac7da84918a1e39b7ee6c7d2dab7e2524e24ac2bca4e55d3fec23ff77e0c07",
+        "locator": {
+          "end": 623,
+          "kind": "line_range",
+          "start": 598
+        }
+      },
+      "id": "RLZ-3FEVA8",
+      "invariant": "INV-QV56TX",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 4",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Runs when the server's side closes: drops the link and, when a call waits for an answer, opens the session on a new server at once; otherwise the next call does.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:a6a03977536311cd9dc47768835bfb7b172cd3f2959aee03cfbfd3e81d7e8b71",
+        "locator": {
+          "kind": "symbol",
+          "name": "open_link"
+        }
+      },
+      "id": "RLZ-3SZGFT",
+      "invariant": "INV-VRRSAF",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 3, a connection while the server ends",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Takes a connection that closes before its greeting for a server that is ending and looks for a server again within its deadline, before the thread has sent anything to it.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:26c8f2f194a217f4c1f20aa2b4a3976a3f9ec6d3e4fc8a14199b10d0ff7808e9",
+        "locator": {
+          "kind": "symbol",
+          "name": "_greeted"
+        }
+      },
+      "id": "RLZ-4RJZ8N",
+      "invariant": "INV-V4BFZ8",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 8",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Refuses a greeting whose protocol or digest differs from the forwarder's own and closes the connection without a hello, so the thread never joins that server.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:a6a03977536311cd9dc47768835bfb7b172cd3f2959aee03cfbfd3e81d7e8b71",
+        "locator": {
+          "kind": "symbol",
+          "name": "open_link"
+        }
+      },
+      "id": "RLZ-6KGSCZ",
+      "invariant": "INV-W0SB05",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 2",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Joins the seat's socket first, in the place a start would use and then in the other place, and calls `start_server` only when nothing listens in either, then joins the server that came up; forwarders that arrive meanwhile wait in the listener's queue or join after it.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:8d5eeb24d0efe48394a6f8d17018fe696bfbb7e5317de753e133b1644bf23eb4",
+        "locator": {
+          "kind": "symbol",
+          "name": "join"
+        }
+      },
+      "id": "RLZ-76PS3C",
+      "invariant": "INV-A5WT5A",
+      "origin": {
+        "handoffEntry": "2026-11-23T15:47:52Z (1)",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Tries the socket in rule 7's place first and then the same name in the other place.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:c5fa6b5c527bdfe819c0f235ff2dbc445b9787a0ea5a77a7f589e51bec63ede3",
+        "locator": {
+          "kind": "symbol",
+          "name": "Session._reopen"
+        }
+      },
+      "id": "RLZ-7Y1X0V",
+      "invariant": "INV-QV56TX",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 4",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Locates the installed build again, joins or starts its server with the hello `after-loss` within `DEADLINE_SECONDS` (14.5 s, inside the 15 s bound), and replays the session's opening there.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:96e71fac273fef1baaa1b48d634bff02e96622cf8a59e9ec1e6e76d9c7a28fd1",
+        "locator": {
+          "kind": "symbol",
+          "name": "main"
+        }
+      },
+      "id": "RLZ-8E5VC2",
+      "invariant": "INV-BSWZCR",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 5",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Sets one deadline, `STARTED + DEADLINE_SECONDS`, for the whole order and calls `fall_back` with the cause on every `NoServer` and every `OSError`.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:b4737004095c7faee37e36c623777a5fa923bbe65fdde078475661aeef3c1ec7",
+        "locator": {
+          "kind": "symbol",
+          "name": "Session._reached"
+        }
+      },
+      "id": "RLZ-8WZFCG",
+      "invariant": "INV-NZ0Z70",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 5, in mid-session",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "With no server joined, makes one attempt for a call of the harness and refuses that call when the attempt fails; the process stays the forwarder.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:ef4982ed3909ef36cc3d5f6fc213646a12e40220a219edbfb971efb5fd662673",
+        "locator": {
+          "kind": "symbol",
+          "name": "spawn"
+        }
+      },
+      "id": "RLZ-AC6DNG",
+      "invariant": "INV-4ZDDA6",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 2, the started server",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Starts the server through a child that calls `setsid` and leaves at once, so the server is no descendant of the forwarder or the harness; `execv` hands it the forwarder's environment unchanged, with its log, `/dev/null` and the pipe's end open and the other descriptors closed up to `children.descriptor_limit()`, the open-file limit.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:c5fa6b5c527bdfe819c0f235ff2dbc445b9787a0ea5a77a7f589e51bec63ede3",
+        "locator": {
+          "kind": "symbol",
+          "name": "Session._reopen"
+        }
+      },
+      "id": "RLZ-AJZ6TN",
+      "invariant": "INV-QJANTP",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 8, an earlier build after a loss",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Compares the installed build with the build that served the session last, sends the hello with `lostDigest` when they differ, queues `TOOLS_CHANGED` for a harness that has its opening answer, and marks a build of another protocol as unusable.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:4e932a0b85ddfb805a38032ccd7d0cbe2e32c80fbde91d711c5860dd75213db5",
+        "locator": {
+          "kind": "symbol",
+          "name": "Session._replay"
+        }
+      },
+      "id": "RLZ-CGHYN2",
+      "invariant": "INV-X5YYNC",
+      "origin": {
+        "handoffEntry": "2026-11-23T02:17:08Z (1)",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Gives the initialized notice the time that the wait for the opening's answer left, not a wait set before it.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:a773f58cbd5598ba791005af4cecdafd5834b9211f89ea3ceaea187b714e5423",
+        "locator": {
+          "kind": "symbol",
+          "name": "start_server"
+        }
+      },
+      "id": "RLZ-CQE4X2",
+      "invariant": "INV-A5WT5A",
+      "origin": {
+        "handoffEntry": "2026-11-23T15:47:52Z (1)",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Starts a server only in rule 7's place, under that folder's lock, after one more `join` in both places.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:b4737004095c7faee37e36c623777a5fa923bbe65fdde078475661aeef3c1ec7",
+        "locator": {
+          "kind": "symbol",
+          "name": "Session._reached"
+        }
+      },
+      "id": "RLZ-CR0GP0",
+      "invariant": "INV-QV56TX",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 4",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "With no server joined, makes a new attempt for each call of the harness, so a later call reaches a new server.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:c5fa6b5c527bdfe819c0f235ff2dbc445b9787a0ea5a77a7f589e51bec63ede3",
+        "locator": {
+          "kind": "symbol",
+          "name": "Session._reopen"
+        }
+      },
+      "id": "RLZ-D46J9F",
+      "invariant": "INV-X5YYNC",
+      "origin": {
+        "handoffEntry": "2026-11-23T02:17:08Z (1)",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Sets the attempt's deadline, `DEADLINE_SECONDS` from its start, before it reads the build's identity again, so the read is part of the attempt.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:7a48a3edd214087194cd2b942ac90667b78460e9de9a23546953674461a3c499",
+        "locator": {
+          "kind": "symbol",
+          "name": "server_command"
+        }
+      },
+      "id": "RLZ-D81ME9",
+      "invariant": "INV-ET2ZX0",
+      "origin": {
+        "handoffEntry": "bab8f008 (a), harness roots exclude the product's tool-server processes",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Builds the seat server's command line, the one the forwarder starts and the marker of `serve.py` recognises.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:89127c018d2e52905cc92e4a33228ab369a29ae4b5f0928c8076cb1caf8f14ce",
+        "locator": {
+          "kind": "symbol",
+          "name": "Seat.locate"
+        }
+      },
+      "id": "RLZ-DB5FX6",
+      "invariant": "INV-A5WT5A",
+      "origin": {
+        "handoffEntry": "2026-11-23T15:47:52Z (1)",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Names the socket in rule 7's place and, beside it, the same socket in the other place.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:89127c018d2e52905cc92e4a33228ab369a29ae4b5f0928c8076cb1caf8f14ce",
+        "locator": {
+          "kind": "symbol",
+          "name": "Seat.locate"
+        }
+      },
+      "id": "RLZ-E5PZ6F",
+      "invariant": "INV-RAA1VA",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 7, the socket's name",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Names the socket from `--seat`, `--config` and the digest it computes, and from nothing else.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:76e0889b5a6c37e767b27b51ca6ae99be723fcf50115b1a9378fdf1369472482",
+        "locator": {
+          "kind": "symbol",
+          "name": "DEADLINE_SECONDS"
+        }
+      },
+      "id": "RLZ-ET742J",
+      "invariant": "INV-X5YYNC",
+      "origin": {
+        "handoffEntry": "2026-11-23T02:17:08Z (1)",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "The forwarder's own deadline, 14.5 s: half a second inside the 15 s bound, at a thread's start from the forwarder's start and in mid-session from the attempt's start; every wait's time left is computed from it.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:5cac7da84918a1e39b7ee6c7d2dab7e2524e24ac2bca4e55d3fec23ff77e0c07",
+        "locator": {
+          "end": 623,
+          "kind": "line_range",
+          "start": 598
+        }
+      },
+      "id": "RLZ-F34HZJ",
+      "invariant": "INV-R6C4VE",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 4, the call in flight",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Answers every call in flight with `ERROR_SERVER_RESTARTED` and the restarted, lost or other-build message. When the session reopens, the unsent calls go to the new server; when no server can be reached, they are refused with `ERROR_SERVER_UNREACHABLE` (-32002), or with `ERROR_RELOAD_SEAT` (-32003) for a server of another protocol.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:a6a03977536311cd9dc47768835bfb7b172cd3f2959aee03cfbfd3e81d7e8b71",
+        "locator": {
+          "kind": "symbol",
+          "name": "open_link"
+        }
+      },
+      "id": "RLZ-FVWSSN",
+      "invariant": "INV-BSWZCR",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 5",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Runs the order (join, in the place a start would use and then in the other; start under the lock and join; one more round when a started server ends before its greeting), sends the hello within the time left, and raises `NoServer` at a known failure or at the deadline.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:89127c018d2e52905cc92e4a33228ab369a29ae4b5f0928c8076cb1caf8f14ce",
+        "locator": {
+          "kind": "symbol",
+          "name": "Seat.locate"
+        }
+      },
+      "id": "RLZ-GM4A7G",
+      "invariant": "INV-85BP34",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 6",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Turns a refused folder into `NoServer`, so the thread falls back to a server of its own on its standard streams instead of using the folder.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:d2d0dbcf01452d1db628031eb7cba2c04aa150ae31b6fc4340cd3a8903b9246e",
+        "locator": {
+          "kind": "symbol",
+          "name": "Session._waiting"
+        }
+      },
+      "id": "RLZ-GW5MNE",
+      "invariant": "INV-R6C4VE",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 4, the call in flight",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Splits the waiting calls by the bytes the lost server's socket had taken: a call whose frame began before that count may have run and is in flight; the others were never sent, and go to the new server when the session reopens.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:4d2dae0ef9b8b43fb2d2ce0ccf2b24459f333412017fbbe5709adb0ca4717e0c",
+        "locator": {
+          "kind": "symbol",
+          "name": "pause"
+        }
+      },
+      "id": "RLZ-H6VS7S",
+      "invariant": "INV-X5YYNC",
+      "origin": {
+        "handoffEntry": "2026-11-23T02:17:08Z (1)",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Waits before each retry of the order (after a busy or absent server, an unread greeting or a hello that was not read) at most the time left, and raises `NoServer` once it is over, so no retry starts and no sleep runs past the deadline.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:89127c018d2e52905cc92e4a33228ab369a29ae4b5f0928c8076cb1caf8f14ce",
+        "locator": {
+          "kind": "symbol",
+          "name": "Seat.locate"
+        }
+      },
+      "id": "RLZ-KYST1W",
+      "invariant": "INV-X5YYNC",
+      "origin": {
+        "handoffEntry": "2026-11-23T02:17:08Z (1)",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Reads the identity through `children.read_identity` and turns `NotRead` into `NoServer`, so a late or stuck read gives the fallback or the call's error, never a join.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:b8758358b4ffc39e65ea0a4434f633984311b32bd67dbd0e6136debdfb7f3ea0",
+        "locator": {
+          "kind": "symbol",
+          "name": "wait_published"
+        }
+      },
+      "id": "RLZ-MHP3HG",
+      "invariant": "INV-BSWZCR",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 5",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Waits for the started server's socket within `BIND_SECONDS` and the deadline, and reports at once a server that ended before it listened.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:c5fa6b5c527bdfe819c0f235ff2dbc445b9787a0ea5a77a7f589e51bec63ede3",
+        "locator": {
+          "kind": "symbol",
+          "name": "Session._reopen"
+        }
+      },
+      "id": "RLZ-NS270X",
+      "invariant": "INV-S2G66K",
+      "origin": {
+        "handoffEntry": "bab8f008 (c) 1, the forwarder's binding record",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Refreshes the record when the forwarder opens its session again on a new server.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:37b710e334101457d659c533dfc051ab5923532d0c503d92ec5a31b9206e6301",
+        "locator": {
+          "kind": "symbol",
+          "name": "_load"
+        }
+      },
+      "id": "RLZ-NWTX20",
+      "invariant": "INV-GVKHPX",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 1, the forwarder's imports",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Loads `place`, `wire`, `children`, `binding` and `source_digest` by file path with `importlib.util.spec_from_file_location`, so no `__init__` module of the product's packages runs in a forwarder.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:89127c018d2e52905cc92e4a33228ab369a29ae4b5f0928c8076cb1caf8f14ce",
+        "locator": {
+          "kind": "symbol",
+          "name": "Seat.locate"
+        }
+      },
+      "id": "RLZ-PH4SG4",
+      "invariant": "INV-V4BFZ8",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 8",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Computes the package's source digest at the forwarder's start, and again after a loss, and names the socket with it.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:89127c018d2e52905cc92e4a33228ab369a29ae4b5f0928c8076cb1caf8f14ce",
+        "locator": {
+          "kind": "symbol",
+          "name": "Seat.locate"
+        }
+      },
+      "id": "RLZ-Q8FP7X",
+      "invariant": "INV-MH04VZ",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 1, the kept definition",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Names the socket only from the definition's `--seat` and `--config` and from the digest of the forwarder file's own package, so equal definitions lead every thread of the seat to the same server.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:666419d2be56ee840a186cba0cff6edabcdd50bbbe7a3b6de145a68d1100f188",
+        "locator": {
+          "kind": "symbol",
+          "name": "reap_starter"
+        }
+      },
+      "id": "RLZ-QN75V2",
+      "invariant": "INV-X5YYNC",
+      "origin": {
+        "handoffEntry": "2026-11-23T02:17:08Z (1)",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Ends the starter child at the deadline when it has not left (`children.reap`), so a blocked start cannot hold the fallback.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:1ddc0b049c0d48937fc52e96ac56422cd2bdf74ef1e8d07ae4717f876213bdd2",
+        "locator": {
+          "kind": "symbol",
+          "name": "time_left"
+        }
+      },
+      "id": "RLZ-QNZEXC",
+      "invariant": "INV-BSWZCR",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 5",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Gives each step the time left until the deadline, at most its own limit, and raises `NoServer` once the deadline has passed, so no step begins after it.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:a6a03977536311cd9dc47768835bfb7b172cd3f2959aee03cfbfd3e81d7e8b71",
+        "locator": {
+          "kind": "symbol",
+          "name": "open_link"
+        }
+      },
+      "id": "RLZ-QVJDNE",
+      "invariant": "INV-X5YYNC",
+      "origin": {
+        "handoffEntry": "2026-11-23T02:17:08Z (1)",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Takes every pause between its attempts through `pause`, and gives the hello the time left as its socket's wait.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:8d5eeb24d0efe48394a6f8d17018fe696bfbb7e5317de753e133b1644bf23eb4",
+        "locator": {
+          "kind": "symbol",
+          "name": "join"
+        }
+      },
+      "id": "RLZ-QZHFK5",
+      "invariant": "INV-W0SB05",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 2",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Tries the socket in the place a start would use, then the same name in the other place, so a server started in `/tmp/agents-remember-<uid>/` before `/run/user/<uid>` appeared is joined and no second one is started.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:9414af6f66d58338b325a85b2abec77eb72c65faf1a2588317db37eb938c506d",
+        "locator": {
+          "kind": "symbol",
+          "name": "fold_log"
+        }
+      },
+      "id": "RLZ-RFCSCM",
+      "invariant": "INV-JSBGXW",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 3, the files on disk",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Before a start puts the end of a failed earlier server's log of this seat and build into `crashes.log` and empties the log, so repeated failed starts do not grow it.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:64415c664b30ed9e57aaec51ad7e7586a10f64fca88d1861a77c4c80e9de311e",
+        "locator": {
+          "kind": "symbol",
+          "name": "fall_back"
+        }
+      },
+      "id": "RLZ-RX4MHS",
+      "invariant": "INV-BSWZCR",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 5",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Replaces the forwarder's process with `python -P -m agents_remember.mcp --config <settings>` on the same standard streams and passes the cause and the seat.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:c5fa6b5c527bdfe819c0f235ff2dbc445b9787a0ea5a77a7f589e51bec63ede3",
+        "locator": {
+          "kind": "symbol",
+          "name": "Session._reopen"
+        }
+      },
+      "id": "RLZ-S39PPC",
+      "invariant": "INV-NZ0Z70",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 5, in mid-session",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Bounds each attempt by `DEADLINE_SECONDS` (14.5 s, inside the 15 s bound) and remembers a build whose server speaks another protocol, so later calls do not try that server again.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:5cac7da84918a1e39b7ee6c7d2dab7e2524e24ac2bca4e55d3fec23ff77e0c07",
+        "locator": {
+          "end": 623,
+          "kind": "line_range",
+          "start": 598
+        }
+      },
+      "id": "RLZ-VK54RJ",
+      "invariant": "INV-QJANTP",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 8, an earlier build after a loss",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Answers the call in flight with `other_build_message` when the new server runs another build.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:64415c664b30ed9e57aaec51ad7e7586a10f64fca88d1861a77c4c80e9de311e",
+        "locator": {
+          "kind": "symbol",
+          "name": "fall_back"
+        }
+      },
+      "id": "RLZ-VM4XFV",
+      "invariant": "INV-TNKAMP",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 5, a failed start",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "When the `execv` of the plain server fails, writes the seat server's cause and the `execv` error to standard error and returns 1.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:73fd52ac046912505be88a2857e5c57df4ac083d15e51b6a2e8cf2002f329484",
+        "locator": {
+          "kind": "symbol",
+          "name": "Session._refuse"
+        }
+      },
+      "id": "RLZ-X9JXME",
+      "invariant": "INV-NZ0Z70",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 5, in mid-session",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Answers the unsent calls with `-32002` and the cause, or with `-32003` and the advice to reload the seat when the server speaks another forwarder protocol.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:96e71fac273fef1baaa1b48d634bff02e96622cf8a59e9ec1e6e76d9c7a28fd1",
+        "locator": {
+          "kind": "symbol",
+          "name": "main"
+        }
+      },
+      "id": "RLZ-XA4K55",
+      "invariant": "INV-S2G66K",
+      "origin": {
+        "handoffEntry": "bab8f008 (c) 1, the forwarder's binding record",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Writes the record only after `open_link` returned a greeted server; the fallback paths before it start with none.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:740155b291e13e7dcf3581a96f1253586988f3b18691c57ede6985c824e7f422",
+        "locator": {
+          "kind": "symbol",
+          "name": "BIND_SECONDS"
+        }
+      },
+      "id": "RLZ-Z22JDJ",
+      "invariant": "INV-X5YYNC",
+      "origin": {
+        "handoffEntry": "2026-11-23T02:17:08Z (1)",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Gives a started server 5 s to listen, inside the deadline.",
+      "role": "support"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "The module states its usage, its join, start and fallback, the mid-session recovery, the by-path loading of five files and that it starts no thread.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:a83dbd33c5b5b13047d073314544605e5eb14389de50386a10d98dd42373e250",
+            "locator": {
+              "end": 17,
+              "kind": "line_range",
+              "start": 1
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "10": {
+      "note": "The starter is reaped by the deadline; the wait for the socket ends early when the server ends first.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:666419d2be56ee840a186cba0cff6edabcdd50bbbe7a3b6de145a68d1100f188",
+            "locator": {
+              "kind": "symbol",
+              "name": "reap_starter"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:b8758358b4ffc39e65ea0a4434f633984311b32bd67dbd0e6136debdfb7f3ea0",
+            "locator": {
+              "kind": "symbol",
+              "name": "wait_published"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "11": {
+      "note": "Under the lock the forwarder joins once more, sweeps, folds the log and starts a server.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:a773f58cbd5598ba791005af4cecdafd5834b9211f89ea3ceaea187b714e5423",
+            "locator": {
+              "kind": "symbol",
+              "name": "start_server"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "12": {
+      "note": "A greeting of another kind, protocol or build is refused; its binding summary is stored.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:26c8f2f194a217f4c1f20aa2b4a3976a3f9ec6d3e4fc8a14199b10d0ff7808e9",
+            "locator": {
+              "kind": "symbol",
+              "name": "_greeted"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "13": {
+      "note": "The order joins, starts at most twice, retries after a closed greeting and sends the hello within the time left.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:a6a03977536311cd9dc47768835bfb7b172cd3f2959aee03cfbfd3e81d7e8b71",
+            "locator": {
+              "kind": "symbol",
+              "name": "open_link"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "14": {
+      "note": "The fallback restores SIGCHLD and execs the plain server with the cause and the seat; a failed exec writes both causes and returns 1.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:64415c664b30ed9e57aaec51ad7e7586a10f64fca88d1861a77c4c80e9de311e",
+            "locator": {
+              "kind": "symbol",
+              "name": "fall_back"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "15": {
+      "note": "A reopen counts its deadline before the identity read, refuses an unusable build, replays the opening, announces a changed tool list after a build move and refreshes the record.\n\nAnchor: `Session._reopen`; `Session._replay`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:6235f24f0a96da1e8899225288e638777db1249bde5ac7c8294db1979c219bbb",
+            "locator": {
+              "end": 588,
+              "kind": "line_range",
+              "start": 538
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "16": {
+      "note": "A loss splits waiting calls by the bytes the socket took and answers those in flight with -32001; it sends the others to the new server, or refuses them with -32002 or -32003 when the reopen fails.\n\nAnchor: `lost`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:d2d0dbcf01452d1db628031eb7cba2c04aa150ae31b6fc4340cd3a8903b9246e",
+            "locator": {
+              "kind": "symbol",
+              "name": "_waiting"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:73fd52ac046912505be88a2857e5c57df4ac083d15e51b6a2e8cf2002f329484",
+            "locator": {
+              "kind": "symbol",
+              "name": "_refuse"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:5cac7da84918a1e39b7ee6c7d2dab7e2524e24ac2bca4e55d3fec23ff77e0c07",
+            "locator": {
+              "end": 623,
+              "kind": "line_range",
+              "start": 598
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "17": {
+      "note": "With no server joined, each request makes one attempt and a failed attempt refuses that call.\n\nAnchor: `Session._reached`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:5199b4fba14f1b95756bbb0a5d06769b9ddc54a43a2d7c3591d322c40970eabc",
+            "locator": {
+              "end": 690,
+              "kind": "line_range",
+              "start": 664
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "18": {
+      "note": "The copying loop reads a direction's source only while that direction's queue of whole frames is below `BUFFER_BYTES`, keeps the end of an unfinished frame apart from the queue, and drains a closed harness side for a bounded time.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:fd33ca548aa42ae918b538afff11df33965af8aeff72a066bb47dfd0bb29b2b5",
+            "locator": {
+              "kind": "symbol",
+              "name": "BUFFER_BYTES"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:887d9cc9458c7851b0be47434f25fc2edcc97a26f2ab14873e52f4d77f1e9618",
+            "locator": {
+              "kind": "symbol",
+              "name": "_wanted"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:463742cacfa4b0beb1740474aae7385db145b2c36f77cb0a684eedd4b081cf87",
+            "locator": {
+              "kind": "symbol",
+              "name": "_feed_server"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:7010eeb9f01ca416798bd2f7411f07e5a6bf5ca4ce0f9533cf676306b7ff04e1",
+            "locator": {
+              "kind": "symbol",
+              "name": "_feed_harness"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:a3d00272cb98ba8c91b9a252cbfafd82a2f56fe5ff0b54aab5c1c1a9e4933555",
+            "locator": {
+              "kind": "symbol",
+              "name": "_finish"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "19": {
+      "note": "Entry sets SIGINT and SIGCHLD, falls back on `NoServer` or `OSError`, and writes the binding record only after a greeted server.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:96e71fac273fef1baaa1b48d634bff02e96622cf8a59e9ec1e6e76d9c7a28fd1",
+            "locator": {
+              "kind": "symbol",
+              "name": "main"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Top-level imports are standard library; five files are loaded by path under private module names.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:37b710e334101457d659c533dfc051ab5923532d0c503d92ec5a31b9206e6301",
+            "locator": {
+              "kind": "symbol",
+              "name": "_load"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "20": {
+      "note": "The launch definition runs this file by its path with `-I -S`, `--seat` and `--config`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+            "content": "sha256:bf0a4d22030f487d0430719370535a0a1d9b7be7ef9010e43c123be3b2f0f1ca",
+            "locator": {
+              "kind": "symbol",
+              "name": "tool_server_definition"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+            "content": "sha256:341936375ec570d34356178b872880d84b052f58349188f42fc6354aeea3b16e",
+            "locator": {
+              "kind": "symbol",
+              "name": "forwarder_file"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "21": {
+      "note": "The explainer seat's definition comes from the same builder with the explainer's agent id.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
+            "content": "sha256:83a2d6b44d703cc8d45b0ea19344fb576dc9eddf37beb509533e5623a130ec58",
+            "locator": {
+              "kind": "symbol",
+              "name": "_ExplainerServerBinding"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_explainer_host.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
+            "content": "sha256:b58014c898255be710ab4ab44c4acfe560a4841753ef2c0c2e6cc1f62cdbcc72",
+            "locator": {
+              "end": 458,
+              "kind": "line_range",
+              "start": 456
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_explainer_host.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "22": {
+      "note": "The product's tool-server markers include this file, and launch confirmation rests only on records that are not detached.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ca79c2d48e88c3b6e571cc44f03efcda94c01050",
+            "content": "sha256:249b0b3cf2220a2bdb9a5b28e182bca18615ece872829bb2745bbf90b7b43189",
+            "locator": {
+              "kind": "symbol",
+              "name": "_MCP_SERVER_CMDLINE_MARKERS"
+            },
+            "path": "mcp/src/agents_remember/serving/server_bindings.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f5f04c0366a1785dccd507682e2f74178f69f23e",
+            "content": "sha256:8c10dd29f8eba070f2bcfa294de0e000f0d5f56e6196711d7ebb4ed1a37abdb0",
+            "locator": {
+              "kind": "symbol",
+              "name": "_attached"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "23": {
+      "note": "The plain server's hidden options declare the fallback and record its reason.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
+            "content": "sha256:5ab8e91c41508e7c4ac8ab3b6e28b9d4194c1010812003ceb3551cebf723f99e",
+            "locator": {
+              "kind": "symbol",
+              "name": "main"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
+            "content": "sha256:d7b2502ac42a992b50a0876c71cad65ac4eabfdf971806c67ab93d73a5a0941b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_declare_fallback"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "24": {
+      "note": "A test pins the standard-library imports, the five by-path files and the absence of `threading`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+            "content": "sha256:9613ed0ea8aafca1bbd65e8590a070a02958b53283f37602fd7a0f627a74c7d1",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_forwarder_loads_the_standard_library_and_five_files_by_path_and_no_thread"
+            },
+            "path": "mcp/tests/test_seat_forwarder_parts.py"
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "25": {
+      "note": "Tests pin that every step of a start and of a call's attempt ends at the one deadline.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+            "content": "sha256:8bbbab70cda2c99a8998b18166fed8f0db365fa14bfff2ae5e31a5525e575de1",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_every_step_of_a_threads_start_ends_at_its_one_deadline"
+            },
+            "path": "mcp/tests/test_seat_forwarder_parts.py"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+            "content": "sha256:b2b808c0234354e4be0c24809d48135c67cfde1c8ea66efe206e0d555481d77e",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_calls_attempt_ends_at_its_deadline_counted_from_before_the_build_is_read"
+            },
+            "path": "mcp/tests/test_seat_forwarder_parts.py"
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "26": {
+      "note": "Process tests pin twenty threads on one server, recovery from a lost server, the error of a call in flight and the build-change moves.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+            "content": "sha256:916d1ada35a6a5668eb9d483f6f56c0bd4092b4c42396138668d051e90c9d12f",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_twenty_threads_that_start_at_once_share_one_server"
+            },
+            "path": "mcp/tests/test_seat_forwarder_processes.py"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+            "content": "sha256:5b65a7981dd1b869a3142612bd8fa3414d9e7d537338f869f0a97383876d0134",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_call_in_flight_when_the_server_dies_says_its_outcome_is_not_known"
+            },
+            "path": "mcp/tests/test_seat_forwarder_processes.py"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+            "content": "sha256:51a0de3232de71bfa92c08c1fd614e2757bf8dac3624c02077f76cca6bca9936",
+            "locator": {
+              "end": 477,
+              "kind": "line_range",
+              "start": 369
+            },
+            "path": "mcp/tests/test_seat_forwarder_processes.py"
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "27": {
+      "note": "Fallback tests pin a refused folder, an unreadable settings file, a failed interpreter and a step that does not end.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d200fd37a62532509b1eee49789f3c8d8bf6e76d",
+            "content": "sha256:bb0a1904b998b226fafe47aab9e01a9161495b8f80a03e5cf6c4794e8a82426e",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_folder_open_to_other_users_is_not_used_and_each_thread_falls_back"
+            },
+            "path": "mcp/tests/test_seat_forwarder_fallback.py"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "d200fd37a62532509b1eee49789f3c8d8bf6e76d",
+            "content": "sha256:b2f6a935cce6562ad90e8db43a0956e7c366c4b079530bf3f605421cef23961a",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_thread_whose_settings_cannot_be_read_fails_cleanly"
+            },
+            "path": "mcp/tests/test_seat_forwarder_fallback.py"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "d200fd37a62532509b1eee49789f3c8d8bf6e76d",
+            "content": "sha256:d3529124014383df84d2b7e38fa475133442cdf39d65ad6ca26c2e6f2ee2fce7",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_thread_whose_interpreter_cannot_be_started_ends_at_once_with_both_causes"
+            },
+            "path": "mcp/tests/test_seat_forwarder_fallback.py"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "d200fd37a62532509b1eee49789f3c8d8bf6e76d",
+            "content": "sha256:d0af004e7012f5abf9e018cd0bd26b8d14652eb620bf685e606e0a1ed774ff4e",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_step_that_does_not_end_makes_the_thread_fall_back_when_its_time_is_over"
+            },
+            "path": "mcp/tests/test_seat_forwarder_fallback.py"
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "28": {
+      "note": "A forwarder that falls back execs the plain server in its own process, and that server's `run_server` writes the process's binding record.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:64415c664b30ed9e57aaec51ad7e7586a10f64fca88d1861a77c4c80e9de311e",
+            "locator": {
+              "kind": "symbol",
+              "name": "fall_back"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
+            "content": "sha256:db2a8fb96dca312c196848e953d14a43306f8c9737b5731d794f137057b84b27",
+            "locator": {
+              "kind": "symbol",
+              "name": "_register_process_binding"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
+            "content": "sha256:5a70eb248e7820b1a6d522d85274913c07f1fb0f50d6a1bbf8fa8163c6fd2501",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_server"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`DEADLINE_SECONDS` is 14.5 s, half a second inside the 15 s bound, and every wait gets the time left; the bind time, drain time, starts per attempt, buffer and reason limits are constants.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:76e0889b5a6c37e767b27b51ca6ae99be723fcf50115b1a9378fdf1369472482",
+            "locator": {
+              "kind": "symbol",
+              "name": "DEADLINE_SECONDS"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:740155b291e13e7dcf3581a96f1253586988f3b18691c57ede6985c824e7f422",
+            "locator": {
+              "kind": "symbol",
+              "name": "BIND_SECONDS"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "`Seat` reads only `--seat` and `--config`, and `locate` reads the identity through the build reader and names the socket in both places.\n\nAnchor: `Seat.locate`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:846fcce25c46d38cea75db73e4a53a661a149995cd9b07472cb9097c23ce5e32",
+            "locator": {
+              "kind": "symbol",
+              "name": "Seat"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "No step or retry starts after the deadline.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:1ddc0b049c0d48937fc52e96ac56422cd2bdf74ef1e8d07ae4717f876213bdd2",
+            "locator": {
+              "kind": "symbol",
+              "name": "time_left"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:4d2dae0ef9b8b43fb2d2ce0ccf2b24459f333412017fbbe5709adb0ca4717e0c",
+            "locator": {
+              "kind": "symbol",
+              "name": "pause"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "6": {
+      "note": "A connection attempt distinguishes no server, a busy listener and an unusable socket; the sweep's probe treats only a refusal as dead.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:c41e83279f1e45097cb46afb8143606ead644cc3acfb48054cc577e5dabdd913",
+            "locator": {
+              "kind": "symbol",
+              "name": "try_connect"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:2a5cdb1856e69a23947b1676b42b8eeb764e71bf87ac33c5a3cb2bc33447fcb1",
+            "locator": {
+              "kind": "symbol",
+              "name": "refuses"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "7": {
+      "note": "A join tries the chosen place, then the other place.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:8d5eeb24d0efe48394a6f8d17018fe696bfbb7e5317de753e133b1644bf23eb4",
+            "locator": {
+              "kind": "symbol",
+              "name": "join"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "8": {
+      "note": "The folder's lock is polled until the deadline, and a failed server's log is folded into the crash log before a start.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:2c441d6634ed9614ff9afbee216e153a5d8e6b19e53bb8f0e8c0bc96537c5a08",
+            "locator": {
+              "kind": "symbol",
+              "name": "take_lock"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:9414af6f66d58338b325a85b2abec77eb72c65faf1a2588317db37eb938c506d",
+            "locator": {
+              "kind": "symbol",
+              "name": "fold_log"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "9": {
+      "note": "The server is started through a starter that calls `setsid`, puts the null device and the seat's log on its standard streams, closes every other descriptor below `children.descriptor_limit()` except the pipe's end and leaves at once; the command runs `serve.py` by its path.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:ef4982ed3909ef36cc3d5f6fc213646a12e40220a219edbfb971efb5fd662673",
+            "locator": {
+              "kind": "symbol",
+              "name": "spawn"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:7a48a3edd214087194cd2b942ac90667b78460e9de9a23546953674461a3c499",
+            "locator": {
+              "kind": "symbol",
+              "name": "server_command"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3a006bdd2b29f570aa9ee214c643c076bd143695",
+            "content": "sha256:4abbdfc72a92c42b43cfba818f540eaf18cc41580a2f283ac9b83f8233cb65db",
+            "locator": {
+              "kind": "symbol",
+              "name": "descriptor_limit"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat/children.py"
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

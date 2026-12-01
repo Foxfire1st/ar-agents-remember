@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Realized in the folder sweep, the crash-log cut, the forwarder's log fold, the server's own log cut and its clean exit; it prevents the socket folder from growing without bound across many seats and failed starts."
+  },
+  "applicability": "The socket folder of a user's seat servers and the files in it: sockets, `.tmp` sockets, error logs and `crashes.log`.",
+  "conditions": [
+    "A starting forwarder sweeps the folder while it holds the folder's lock.",
+    "A live server looks at the size of its error log once a minute."
+  ],
+  "exclusions": [
+    "Files of a starting or live server, which the sweep keeps.",
+    "A sweep that reaches the start's deadline, which stops with what it has done; the next start goes on."
+  ],
+  "id": "INV-JSBGXW",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_seat_folder_bounds.py::test_a_sweep_removes_what_dead_servers_left_and_keeps_what_live_and_starting_ones_use; mcp/tests/test_seat_folder_bounds.py::test_the_crash_log_keeps_the_newest_ends_within_its_bound_at_every_size; mcp/tests/test_seat_server_sessions.py::SeatServerLogTests::test_a_grown_error_log_is_cut_to_its_end_and_a_small_one_is_left; mcp/tests/test_seat_forwarder_processes.py::test_what_killed_servers_leave_is_removed_by_the_next_start; mcp/tests/test_seat_forwarder_processes.py::test_a_dead_servers_socket_is_replaced_and_its_log_kept_short; mcp/tests/test_seat_forwarder_parts.py::test_an_ending_server_gives_up_its_names_once_and_never_touches_the_next_servers"
+      ],
+      "path": "l14-v2-curation"
+    },
+    "handoffEntry": "BUG-R14@v2 rule 3, the files on disk",
+    "leaf": "261112-BUG-L14",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "What seat servers leave in the socket folder stays bounded: a starting forwarder removes what dead servers left and keeps at most 64 KiB of each of their logs in a `crashes.log` of at most 256 KiB, a live server cuts its own log to its last 64 KiB once it passes 1 MiB, and a server that ended without an error leaves no file.",
+  "supersedes": [],
+  "title": "What seat servers leave in the socket folder stays bounded",
+  "writer": {
+    "at": "2026-11-30T21:56:49+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
+  }
+}

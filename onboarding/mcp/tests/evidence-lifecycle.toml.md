@@ -55,6 +55,10 @@ The existing canonical user-settings guard (`mcp/tests/_user_settings_guard.py`)
 
 The catalog declares `test_mcp_cancelled_tool_log.py` as an exact consumer of `_user_settings_guard.py`, `curator_coherence_test_support.py`, `tool_answer_l110_rows.py` and the Node fixture lockfile, and `test_git_hook_dashboard_prerequisites.py` as an exact consumer of the settings guard and the lockfile. These are source declarations, not invocation.
 
+## Seat tool-server support and consumers
+
+`mcp/tests/seat_forwarder_support.py` is a permanent `shared-support` artifact of owner `seat-tool-server`, with category `integration`, fidelity `process-race` and cadence `affected`. Its exact consumers are `test_paseo_tool_server_start.py`, `test_role_tool_scope.py`, `test_seat_forwarder_fallback.py`, `test_seat_forwarder_processes.py` and `test_seat_identity_reader.py`, and its replacement contract is the node `mcp/tests/test_seat_forwarder_processes.py::test_twenty_threads_that_start_at_once_share_one_server`. The six `test_seat_*` modules, `test_explainer_seat_tool_server.py` and `test_launch_seat_server_records.py` are exact consumers of `_user_settings_guard.py` and the portable Node-profile `package-lock.json`. `test_explainer_seat_tool_server.py` is also declared on `canvas_host_test_support.py` and `explainer_host_test_support.py`. `test_launch_seat_server_records.py` is also declared on `paseo_launch_test_support.py`, `paseo_role_tools_test_support.py` and `paseo_runtime_test_support.py`, and `paseo_launch_test_support.py` and `paseo_runtime_test_support.py` also declare `test_paseo_tool_server_start.py`. Membership is dependency accounting and certifies no invocation.
+
 ## Governing Overview
 
 The catalog declares `test_converted_onboarding_baseline.py` as a permanent unit-regression/local-composition migration proof owned by `memory/baseline.py`, with its stale-anchor refusal/repaired-adoption case as replacement node. Existing support/fixture consumer lists include the new census, publication-owner and note-revision suites. These are ownership and reachability declarations, not execution receipts.
@@ -128,7 +132,7 @@ Native reapply and task-document Order remain declared on the existing Node lock
 
 ### Current Contract
 
-The shared review-fact fixture is a permanent, affected test-support artifact. Its row names the replacement test and 43 exact consumers, with no implication that a consumer ran.
+The shared review-fact fixture is a permanent, affected test-support artifact. Its row names the replacement test and 44 exact consumers, with no implication that a consumer ran.
 
 The current source TOML retains the `canvas-host-and-presenter-cases` contract and its shared-support artifact. The retired closeout fixture-support artifact is absent from this current catalog. The remaining R111 shaped-row support retains its declaration and replacement contract. Counts are source inventory, not executed catalog validation or acceptance.
 Native source-reference currency alone cannot establish semantic correspondence.
@@ -836,7 +840,7 @@ These are retained prior measurements, not renewed source locations or present r
 
 Historical BUG-R03 observation: the BUG-R03 candidate catalog declared `test_sprint_archive_enclosures.py` on the existing curator-coherence support row and `test_tool_answer_table_guards.py` on the existing sweep-support row. Across the L3 comparison from code base `a874131c25b919356a3bd507713ead449b8491cd` to candidate tree `cb321e2ad3b69d960c4ca1ddf9442663278f429c`, 26 existing artifact consumer lists gained 49 edges and lost none; all 17 contract rows, all 116 artifact identities, all non-consumer metadata and all previous consumer edges were preserved. These were registration declarations, not test execution or acceptance.
 
-- The shared review-fact support declares test_file_briefs.py among its 43 exact consumers. [342]
+- The shared review-fact support declares test_file_briefs.py among its 44 exact consumers. [342]
 
 - The schema version and the large-fixture threshold at the top of the file. Anchor: file [1]
 
@@ -1071,8 +1075,9 @@ Historical BUG-R03 observation: the BUG-R03 candidate catalog declared `test_spr
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3 with 19 contracts and 127 artifacts. These source declarations establish no execution or passing result. [576]
 - The catalog includes the permanent local-composition tool_answer_l111_test_support artifact and tool-answer-l111-shaped-rows replacement contract. These declarations establish ownership/reachability, not observed execution or a fresh acceptance census. [584]
 - The Node package-lock artifact declares test_reviewer_worklist_process.py, test_reviewer_worklist_reads.py and test_reviewer_worklist_warm.py as exact consumers. [585]
-- The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3 with 19 contracts and 127 artifacts. These source declarations establish no execution or passing result. [586]
-- `mcp/tests/test_provider_limit_suppression.py` is declared as an exact consumer of `_user_settings_guard.py`, `fixtures/repository_profiles/node/package-lock.json`, and `paseo_runtime_test_support.py` (19 contracts, 127 artifacts). [587]
-
-
-- Under `261125-DEP-L12`, the lifecycle catalog declares `mcp/tests/task_doc_refusal_test_support.py` as a permanent `shared-support` artifact owned by `task-doc-refusal-repins`, with ten exact consumers: the eight repaired refusal modules plus `test_series_finalize_rules.py` and `test_sprint_archive_enclosures.py`. It adds the shared typed refusal envelope and no contract. [592]
+- The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. These source declarations establish no execution or passing result. [586]
+- `mcp/tests/test_provider_limit_suppression.py` is declared as an exact consumer of `_user_settings_guard.py`, `fixtures/repository_profiles/node/package-lock.json`, and `paseo_runtime_test_support.py`. [587]
+- The seat forwarder support is a permanent `seat-tool-server` shared-support artifact with five exact consumers and the twenty-threads node as its replacement contract. [592]
+- The settings guard and the Node lockfile declare the seat tool-server modules as exact consumers. [593]
+- The explainer-host, canvas-host and launch support rows declare the adopted-seat, seat-record and tool-server start modules. [594]
+- Under `261125-DEP-L12`, the lifecycle catalog declares `mcp/tests/task_doc_refusal_test_support.py` as a permanent `shared-support` artifact owned by `task-doc-refusal-repins`, with ten exact consumers: the eight repaired refusal modules plus `test_series_finalize_rules.py` and `test_sprint_archive_enclosures.py`. It adds the shared typed refusal envelope and no contract. [595]

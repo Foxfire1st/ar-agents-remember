@@ -20,7 +20,7 @@
     }
   ],
   "consequences": [
-    "Every eager-harness start pays a bounded server-binding confirmation poll (up to 5.0 s, skipping the legacy 6 s blind sleep on confirmation) and keeps a single automatic retry under the same requestId.",
+    "Every eager-harness start pays a bounded server-binding confirmation poll (up to 5.0 s, skipping the bridge's fixed `TOOL_SERVER_START_MS` pause on confirmation) and keeps a single automatic retry under the same requestId.",
     "Every role seat's opening brief carries the mandatory server_info self-check and IDENTITY MISMATCH: termination rule, and the turn-end plug-in delivers mismatch lines straight to the parent without wake messages.",
     "Hosts without /proc fall back to (agentId, requestId) confirmation without ancestry inspection and disclose ancestrySkippedReason=proc-unavailable in the launch receipt."
   ],
@@ -91,17 +91,15 @@
   "status": "active",
   "supersedes": [],
   "writer": {
-    "at": "2026-11-28T19:25:55+01:00",
-    "by": "agent",
-    "effort": "unknown",
-    "harness": "hermes",
-    "leaf": "261125-DEP-L10",
-    "model": "deepseek:deepseek-flash",
-    "role": "curator",
-    "seat": "0f531ec6-2e46-4ecf-8d7a-c0dbdd164d49",
-    "task": "261125-DEP",
-    "unknown": {
-      "effort": "the launch receipt does not hold the effort"
-    }
+    "at": "2026-12-01T08:48:07+01:00",
+    "by": "product",
+    "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-20",
+    "effort": "none",
+    "harness": "product",
+    "model": "none",
+    "operation": "crossing-merge",
+    "role": "product",
+    "seat": "product",
+    "task": "261125_DEPENDENCIES-BROUGHT-CURRENT"
   }
 }

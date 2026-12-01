@@ -17,6 +17,23 @@
         "handoffEntry": "48c1c392-751b-4803-b74c-ff1d307b1e6d ruling 1",
         "leaf": "261112-BUG-L17"
       }
+    },
+    {
+      "anchor": {
+        "blob": "ff6ee2d3b9552012d9d3186aff92ae30d1ce7d63",
+        "content": "sha256:8c1548db101b40395ee8fd1625eabf8b4cad6ca50718f91b61d2804e9e78ab7e",
+        "locator": {
+          "kind": "symbol",
+          "name": "StdioTransportTests.test_server_info_returns_over_stdio"
+        }
+      },
+      "facet": "The plain server answers `server_info` over stdio.",
+      "id": "PRF-6DC873",
+      "invariant": "INV-VC01NK",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 11",
+        "leaf": "261112-BUG-L14"
+      }
     }
   ],
   "realizes": [],

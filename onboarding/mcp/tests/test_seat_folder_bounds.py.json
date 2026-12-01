@@ -1,0 +1,226 @@
+{
+  "path": "mcp/tests/test_seat_folder_bounds.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "5043902ca98cbc7200b3f33fc1403f6cabbbd4c4",
+        "content": "sha256:989ecd30bd84e17fc1c995aa47d8ecaaa221f61b5ed797f16774dc986e983c36",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_sweep_removes_what_dead_servers_left_and_keeps_what_live_and_starting_ones_use"
+        }
+      },
+      "facet": "The sweep removes refusing sockets and keeps the sockets of live and starting servers.",
+      "id": "PRF-5JVZ26",
+      "invariant": "INV-W0SB05",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 2",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "5043902ca98cbc7200b3f33fc1403f6cabbbd4c4",
+        "content": "sha256:92bd9ae2d3bfda4283edca3ce7a734a4ba1e1903aa3e7b196224db3a1a846a00",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_crash_log_keeps_the_newest_ends_within_its_bound_at_every_size"
+        }
+      },
+      "facet": "`crashes.log` keeps the newest log ends within 256 KiB at every size, each end at most 64 KiB.",
+      "id": "PRF-7Q8CV6",
+      "invariant": "INV-JSBGXW",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 3, the files on disk",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "5043902ca98cbc7200b3f33fc1403f6cabbbd4c4",
+        "content": "sha256:989ecd30bd84e17fc1c995aa47d8ecaaa221f61b5ed797f16774dc986e983c36",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_sweep_removes_what_dead_servers_left_and_keeps_what_live_and_starting_ones_use"
+        }
+      },
+      "facet": "The sweep removes dead servers' sockets and logs and keeps the files of live and starting servers.",
+      "id": "PRF-NQ9HTX",
+      "invariant": "INV-JSBGXW",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 3, the files on disk",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "5043902ca98cbc7200b3f33fc1403f6cabbbd4c4",
+        "content": "sha256:989ecd30bd84e17fc1c995aa47d8ecaaa221f61b5ed797f16774dc986e983c36",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_sweep_removes_what_dead_servers_left_and_keeps_what_live_and_starting_ones_use"
+        }
+      },
+      "facet": "A sweep under the folder's lock removes old logs and sockets that dead servers left, puts each removed log's end once into crashes.log, and keeps what live and starting servers use.",
+      "id": "PRF-QJKJ6X",
+      "invariant": "INV-0HBDV3",
+      "origin": {
+        "handoffEntry": "2026-11-23T04:17:48Z (2)",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "5043902ca98cbc7200b3f33fc1403f6cabbbd4c4",
+        "content": "sha256:8502a5e32e5dd6f65412ba66f01885a7c6db934cf06b69c735c945736d174e99",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_seat_serving_file_keeps_its_newest_lines_at_every_size"
+        }
+      },
+      "facet": "The seat-serving file keeps its newest 500 lines at every size.",
+      "id": "PRF-ZFDM09",
+      "invariant": "INV-MP02G2",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 5, the reason",
+        "leaf": "261112-BUG-L14"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "The suite's subject is the socket folder's sweep, the cut crash log and the newest lines of the seat-serving file, each at two sizes at least.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5043902ca98cbc7200b3f33fc1403f6cabbbd4c4",
+            "content": "sha256:931a70450e0973c6b76a212e9c4fe3f1055f1ed8e9ae280af1fb69c22d4c76e6",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 1
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "The sweep runs with the forwarder's own probe and time enough to finish.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5043902ca98cbc7200b3f33fc1403f6cabbbd4c4",
+            "content": "sha256:8d2f1e869352ffab743a04f4331ea25a83e60803150cde620bede745d4aff496",
+            "locator": {
+              "kind": "symbol",
+              "name": "_sweep"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "The layout places dead, live and starting servers' files with ages on both sides of the stale age and lists what a sweep keeps and folds.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5043902ca98cbc7200b3f33fc1403f6cabbbd4c4",
+            "content": "sha256:aa2ada174daf8b9fcc0891e65ff6f127bb45d714e7efed3bd2e484f2ca273b6a",
+            "locator": {
+              "kind": "symbol",
+              "name": "_lay_out"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "A sweep under the folder's lock keeps only what live and starting servers use and folds each removed log into the crash log once.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5043902ca98cbc7200b3f33fc1403f6cabbbd4c4",
+            "content": "sha256:989ecd30bd84e17fc1c995aa47d8ecaaa221f61b5ed797f16774dc986e983c36",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_sweep_removes_what_dead_servers_left_and_keeps_what_live_and_starting_ones_use"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "5": {
+      "note": "The crash log stays within its bound at two sizes, keeps the newest ends whole and drops the oldest first.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5043902ca98cbc7200b3f33fc1403f6cabbbd4c4",
+            "content": "sha256:92bd9ae2d3bfda4283edca3ce7a734a4ba1e1903aa3e7b196224db3a1a846a00",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_crash_log_keeps_the_newest_ends_within_its_bound_at_every_size"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "6": {
+      "note": "A long log is folded to its last `CRASH_TAIL_BYTES` after one head line and emptied, not removed.\n\nAnchor: `fold_log`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5043902ca98cbc7200b3f33fc1403f6cabbbd4c4",
+            "content": "sha256:8e13495b918736b614747c84684a44b1f7be5d3102857ae9fe54b7e89320e863",
+            "locator": {
+              "end": 192,
+              "kind": "line_range",
+              "start": 173
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "7": {
+      "note": "The seat-serving file keeps its newest `KEPT_LINES` lines from three starting sizes, and new lines carry the way and the build.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5043902ca98cbc7200b3f33fc1403f6cabbbd4c4",
+            "content": "sha256:8502a5e32e5dd6f65412ba66f01885a7c6db934cf06b69c735c945736d174e99",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_seat_serving_file_keeps_its_newest_lines_at_every_size"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "8": {
+      "note": "The file is a `unit-regression` member.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7fd8d8711249af360b180fcac924679aadc00c25",
+            "content": "sha256:ad34bdc1647918e135dc6f1dda84b17e417174d37ca9508a8e83e81b0872e87b",
+            "locator": {
+              "end": 607,
+              "kind": "line_range",
+              "start": 607
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

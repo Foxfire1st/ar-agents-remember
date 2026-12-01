@@ -34,4 +34,4 @@ Called exclusively from `mcp/server.py` (`AgentsRememberMCP.add_tool`), delegati
 
 - `AgentsRememberMCP.add_tool` merges `read_only_annotations`, disables `structured_output` for generic `dict[str, Any]`/`dict[str, object]` tools before computing `structured_output_spec`, wraps each tool with `wrap_registered_tool`, and registers it via public `MCPServer.add_tool`. [6]
 
-- A synchronous call opens a `waiting for write lock` phase only on a held lock, ends it on acquisition or cancellation, and then announces the running tool. [7]
+- A synchronous call opens a `waiting for write lock` phase only on a held lock, ends it on acquisition or cancellation, and then announces the running tool. [8]

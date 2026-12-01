@@ -1,0 +1,43 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test"
+    ],
+    "justification": "Guarded by tests of both places; it prevents an environment variable, which a sandbox removes or redirects, from deciding where a seat's server is found."
+  },
+  "applicability": "The choice of the socket folder by every forwarder and seat server.",
+  "conditions": [
+    "`/run/user/<uid>/agents-remember/` is chosen only when `/run/user/<uid>` is a real folder that belongs to that uid."
+  ],
+  "exclusions": [
+    "The other place, which a forwarder also looks in for a server that started there but never creates or starts in."
+  ],
+  "id": "INV-FJ1BZ2",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_seat_forwarder_parts.py::test_the_two_places_come_from_the_uid_and_from_nothing_else; mcp/tests/test_seat_forwarder_parts.py::test_the_folder_is_the_first_place_where_the_runtime_folder_is_the_users"
+      ],
+      "path": "l14-v2-curation"
+    },
+    "handoffEntry": "BUG-R14@v2 rule 7",
+    "leaf": "261112-BUG-L14",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The socket folder is `/run/user/<uid>/agents-remember/` when `/run/user/<uid>` is a real folder of the user and `/tmp/agents-remember-<uid>/` otherwise, with the uid taken from the process and no environment variable taking part.",
+  "supersedes": [],
+  "title": "The socket folder is chosen from the process's uid alone",
+  "writer": {
+    "at": "2026-11-30T21:56:49+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
+  }
+}

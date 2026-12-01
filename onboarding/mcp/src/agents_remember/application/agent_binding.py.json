@@ -308,42 +308,15 @@
       ]
     },
     "3": {
-      "note": "Checks interpreter, -P module invocation, source, selected settings and single canonical server definition.\n\nAnchor: `ToolServerDefinitionTests.test_the_definition_starts_this_builds_tool_server_with_its_source_and_settings`",
+      "note": "Checks interpreter, isolated forwarder invocation with the seat id, source path variable, selected settings and single canonical server definition.",
       "targets": [
         {
           "anchor": {
-            "blob": "725c3ee3e512ebf727784c26042c7a648825ad2b",
-            "content": "sha256:22bc349351bd8af2100aeac13fc4c7778bbc399dba5194344c66299f8b6c8f59",
+            "blob": "fcd864dc08f5eb667d0454d0f51c78f48d090386",
+            "content": "sha256:7b0e0cd1fca05f209e23f9e74fb149939abbb4e92a59e01b5570251be3969252",
             "locator": {
-              "end": 202,
-              "kind": "line_range",
-              "start": 128
-            },
-            "path": "mcp/tests/test_paseo_agent_tools.py"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "725c3ee3e512ebf727784c26042c7a648825ad2b",
-            "content": "sha256:2c1fa5fc562c7174dcaa4c45db2c0e143648ee7d6dbe903ec304e5a00fbd5ec0",
-            "locator": {
-              "end": 203,
-              "kind": "line_range",
-              "start": 129
-            },
-            "path": "mcp/tests/test_paseo_agent_tools.py"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "725c3ee3e512ebf727784c26042c7a648825ad2b",
-            "content": "sha256:2d438796aceb5e76ff5fad176adea4f38eac4e80cd423f215e2fc9fa0092eb2f",
-            "locator": {
-              "end": 194,
-              "kind": "line_range",
-              "start": 120
+              "kind": "symbol",
+              "name": "test_the_definition_starts_this_builds_tool_server_with_its_source_and_settings"
             },
             "path": "mcp/tests/test_paseo_agent_tools.py"
           },
@@ -352,16 +325,15 @@
       ]
     },
     "4": {
-      "note": "Starts generated stdio server and checks serving build package root and binding from selected source.\n\nAnchor: `` `test_the_definition_starts_this_builds_tool_server_which_reports_source_and_binding` ``",
+      "note": "Starts generated stdio server and checks serving build package root and binding from selected source.",
       "targets": [
         {
           "anchor": {
-            "blob": "182806c9fa54b460da7ec042b1a749630ecc8024",
-            "content": "sha256:74ee16bd81c9748a88f3a0e22f66b8fbf2e43436f6a7aa07b4fb013e815ecc90",
+            "blob": "f3b85c5bd4564f250c3c62f4f64e6925d6e1b404",
+            "content": "sha256:4f3c4e4f0d2bc7782c3c5f6fbc1686c4e032262ad67f76317905a37149cdd2a1",
             "locator": {
-              "end": 128,
-              "kind": "line_range",
-              "start": 63
+              "kind": "symbol",
+              "name": "test_the_definition_starts_this_builds_tool_server_which_reports_source_and_binding"
             },
             "path": "mcp/tests/test_paseo_tool_server_start.py"
           },
@@ -374,8 +346,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "725c3ee3e512ebf727784c26042c7a648825ad2b",
-            "content": "sha256:9bdb230edbe726c57a52a7c79a18b857db6125a5ae69bbb60045efbad7cbdafb",
+            "blob": "fcd864dc08f5eb667d0454d0f51c78f48d090386",
+            "content": "sha256:e19bca700a51f3dd623a914fd923b6bd9d64805552be32f39e99f4ae3715e8ce",
             "locator": {
               "kind": "file"
             },

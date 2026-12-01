@@ -3,7 +3,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "38b359054b75ab860bf8f3c1da8523ac71881983",
+        "blob": "f5f04c0366a1785dccd507682e2f74178f69f23e",
+        "content": "sha256:8c10dd29f8eba070f2bcfa294de0e000f0d5f56e6196711d7ebb4ed1a37abdb0",
+        "locator": {
+          "kind": "symbol",
+          "name": "_attached"
+        }
+      },
+      "id": "RLZ-8PF8D2",
+      "invariant": "INV-BT54AJ",
+      "origin": {
+        "handoffEntry": "bab8f008 (c) 2, detached seat-server binding records",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "The records a confirmation may rest on: those of a process the harness started; a detached record waits for its forwarder's.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "f5f04c0366a1785dccd507682e2f74178f69f23e",
         "content": "sha256:c4861bdc3dc550ae5886d1eef66344b52c411b735233dbb26e296c9ea8498e36",
         "locator": {
           "kind": "symbol",
@@ -21,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "38b359054b75ab860bf8f3c1da8523ac71881983",
+        "blob": "f5f04c0366a1785dccd507682e2f74178f69f23e",
         "content": "sha256:dbc6ad22f3be79bc53ab8f6c82f07ab2f7d8b9d26aee31f3dab0fb02c16a5e99",
         "locator": {
           "kind": "symbol",
@@ -39,8 +57,98 @@
     },
     {
       "anchor": {
-        "blob": "38b359054b75ab860bf8f3c1da8523ac71881983",
-        "content": "sha256:de166c750a636064568ee91bacad2c0ec2405e10f6077911656970faa2f19921",
+        "blob": "f5f04c0366a1785dccd507682e2f74178f69f23e",
+        "content": "sha256:aa2a8ad5ee794cd3ecbdf7dc6ecfca3ff82310b3713194f8ccfe6131c1e0465b",
+        "locator": {
+          "kind": "symbol",
+          "name": "_evaluate_without_roots"
+        }
+      },
+      "id": "RLZ-G65852",
+      "invariant": "INV-BT54AJ",
+      "origin": {
+        "handoffEntry": "bab8f008 (c) 2, detached seat-server binding records",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Without the harness's process roots, confirms the seat only on a non-detached record of it; a detached record never confirms, and detached records are left out of the sibling-collision check.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "f5f04c0366a1785dccd507682e2f74178f69f23e",
+        "content": "sha256:41ecad646d5753ff354ea57ddc83bc19c83af4f58c409233731d80786fe999e9",
+        "locator": {
+          "kind": "symbol",
+          "name": "_retry_launch_call"
+        }
+      },
+      "id": "RLZ-KB4GQM",
+      "invariant": "INV-04TFQ6",
+      "origin": {
+        "handoffEntry": "bab8f008 (b), a retried launch rewrites the seat flag",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Applies the rewrite with the agent id and the binding variable when it builds the retried call.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "f5f04c0366a1785dccd507682e2f74178f69f23e",
+        "content": "sha256:55522bfc9eddfbf4c76d0f3001f07edc19a785adb328b98ef890cf968e8c508c",
+        "locator": {
+          "kind": "symbol",
+          "name": "_rewrite_seat_arg"
+        }
+      },
+      "id": "RLZ-KV2ASF",
+      "invariant": "INV-04TFQ6",
+      "origin": {
+        "handoffEntry": "bab8f008 (b), a retried launch rewrites the seat flag",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Rewrites both forms of the seat argument in the tool server's argument list to the new agent id.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "f5f04c0366a1785dccd507682e2f74178f69f23e",
+        "content": "sha256:9aacf33b07dab04b2de90097d8fcef8ab95fc5b15e3464998ece79d48ee5c9ea",
+        "locator": {
+          "kind": "symbol",
+          "name": "_evaluate_under_roots"
+        }
+      },
+      "id": "RLZ-TNCXZV",
+      "invariant": "INV-BT54AJ",
+      "origin": {
+        "handoffEntry": "bab8f008 (c) 2, detached seat-server binding records",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Requires a non-detached record when it confirms under the harness roots.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "f5f04c0366a1785dccd507682e2f74178f69f23e",
+        "content": "sha256:b9d6b66c59ba89720659e7ca3274750b643c019c97ff9e75da802b470d86b973",
+        "locator": {
+          "kind": "symbol",
+          "name": "_evaluate_snapshot"
+        }
+      },
+      "id": "RLZ-XVCP23",
+      "invariant": "INV-BT54AJ",
+      "origin": {
+        "handoffEntry": "bab8f008 (c) 2, detached seat-server binding records",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Where no process table can be read, confirms the seat only on a non-detached record of it; a detached record never confirms.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "f5f04c0366a1785dccd507682e2f74178f69f23e",
+        "content": "sha256:322029c3812ff412a14ee73ee254db39928fe0cfd1cf8fc8ece95b9c88dcd280",
         "locator": {
           "kind": "symbol",
           "name": "execute_confirmed_launch"
@@ -73,10 +181,26 @@
         },
         {
           "anchor": {
-            "blob": "38b359054b75ab860bf8f3c1da8523ac71881983",
-            "content": "sha256:4c838aa8cb0607d6b1058d2a963477b2b7e0cd22b5b5a902ace1f6d69d5ce039",
+            "blob": "f5f04c0366a1785dccd507682e2f74178f69f23e",
+            "content": "sha256:a6e3e281ef86a8edf1fcba4f9126002c920f4dd9a0712e11dfd89e43597d4881",
             "locator": {
               "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "10": {
+      "note": "The confirmation path announces the confirming progress phase immediately before the binding work; the skip path returns before it.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "38b359054b75ab860bf8f3c1da8523ac71881983",
+            "content": "sha256:de166c750a636064568ee91bacad2c0ec2405e10f6077911656970faa2f19921",
+            "locator": {
+              "kind": "symbol",
+              "name": "execute_confirmed_launch"
             }
           },
           "kind": "code"
@@ -88,7 +212,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "38b359054b75ab860bf8f3c1da8523ac71881983",
+            "blob": "f5f04c0366a1785dccd507682e2f74178f69f23e",
             "content": "sha256:0512833ba4242f9f0c88eb2330149101021a807a1bbf0357b44e56912f88d395",
             "locator": {
               "kind": "symbol",
@@ -99,8 +223,8 @@
         },
         {
           "anchor": {
-            "blob": "38b359054b75ab860bf8f3c1da8523ac71881983",
-            "content": "sha256:106073560892c740fb9fabe77b92376ef0a60e0965cdf6cfa7c0557e6613baa6",
+            "blob": "f5f04c0366a1785dccd507682e2f74178f69f23e",
+            "content": "sha256:9aacf33b07dab04b2de90097d8fcef8ab95fc5b15e3464998ece79d48ee5c9ea",
             "locator": {
               "kind": "symbol",
               "name": "_evaluate_under_roots"
@@ -110,8 +234,8 @@
         },
         {
           "anchor": {
-            "blob": "38b359054b75ab860bf8f3c1da8523ac71881983",
-            "content": "sha256:4b5d2d2e7d604b622651a9bf2fccfc0a822d024a8ce81c119e6ce7bc8a083844",
+            "blob": "f5f04c0366a1785dccd507682e2f74178f69f23e",
+            "content": "sha256:aa2a8ad5ee794cd3ecbdf7dc6ecfca3ff82310b3713194f8ccfe6131c1e0465b",
             "locator": {
               "kind": "symbol",
               "name": "_evaluate_without_roots"
@@ -121,8 +245,8 @@
         },
         {
           "anchor": {
-            "blob": "38b359054b75ab860bf8f3c1da8523ac71881983",
-            "content": "sha256:a7de77fda6aa7569ebc4949e428535d0bcf9cdb6b6a3f44b5551b88c8cbbf714",
+            "blob": "f5f04c0366a1785dccd507682e2f74178f69f23e",
+            "content": "sha256:b9d6b66c59ba89720659e7ca3274750b643c019c97ff9e75da802b470d86b973",
             "locator": {
               "kind": "symbol",
               "name": "_evaluate_snapshot"
@@ -132,7 +256,7 @@
         },
         {
           "anchor": {
-            "blob": "38b359054b75ab860bf8f3c1da8523ac71881983",
+            "blob": "f5f04c0366a1785dccd507682e2f74178f69f23e",
             "content": "sha256:efe51fd67d6e8a87de37ffac2e10e92036db8b91cc5c83aa735b48829a99c701",
             "locator": {
               "kind": "symbol",
@@ -143,7 +267,7 @@
         },
         {
           "anchor": {
-            "blob": "38b359054b75ab860bf8f3c1da8523ac71881983",
+            "blob": "f5f04c0366a1785dccd507682e2f74178f69f23e",
             "content": "sha256:dbc6ad22f3be79bc53ab8f6c82f07ab2f7d8b9d26aee31f3dab0fb02c16a5e99",
             "locator": {
               "kind": "symbol",
@@ -159,8 +283,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "38b359054b75ab860bf8f3c1da8523ac71881983",
-            "content": "sha256:4d21a33ebf2f0583c6220ce63cc956c8e033ae9749bb52e1ad749e4caee45203",
+            "blob": "f5f04c0366a1785dccd507682e2f74178f69f23e",
+            "content": "sha256:41ecad646d5753ff354ea57ddc83bc19c83af4f58c409233731d80786fe999e9",
             "locator": {
               "kind": "symbol",
               "name": "_retry_launch_call"
@@ -170,7 +294,7 @@
         },
         {
           "anchor": {
-            "blob": "38b359054b75ab860bf8f3c1da8523ac71881983",
+            "blob": "f5f04c0366a1785dccd507682e2f74178f69f23e",
             "content": "sha256:b4fd85d90de0e9e768e53bf35b429526b7a6c3378f9c37e4d020c6411eba0aca",
             "locator": {
               "kind": "symbol",
@@ -181,7 +305,7 @@
         },
         {
           "anchor": {
-            "blob": "38b359054b75ab860bf8f3c1da8523ac71881983",
+            "blob": "f5f04c0366a1785dccd507682e2f74178f69f23e",
             "content": "sha256:b07e4828184206a6ad0d5d076857d75e8eeeba81d2e3df1dda8f8386795858a3",
             "locator": {
               "kind": "symbol",
@@ -192,7 +316,7 @@
         },
         {
           "anchor": {
-            "blob": "38b359054b75ab860bf8f3c1da8523ac71881983",
+            "blob": "f5f04c0366a1785dccd507682e2f74178f69f23e",
             "content": "sha256:281bdd76e29e54ead01b7f1a0b573e09cc261485d327dfc0530ba4059278950d",
             "locator": {
               "kind": "symbol",
@@ -203,7 +327,7 @@
         },
         {
           "anchor": {
-            "blob": "38b359054b75ab860bf8f3c1da8523ac71881983",
+            "blob": "f5f04c0366a1785dccd507682e2f74178f69f23e",
             "content": "sha256:75f7b6f018c388a3fdb6df28322d0c45c154ab14ddeb8143f3d163816fc74e2d",
             "locator": {
               "kind": "symbol",
@@ -214,7 +338,7 @@
         },
         {
           "anchor": {
-            "blob": "38b359054b75ab860bf8f3c1da8523ac71881983",
+            "blob": "f5f04c0366a1785dccd507682e2f74178f69f23e",
             "content": "sha256:d992237bc0749f3989f7c51c5dd3793911fa1f1f9cd1a72d43b7caae311d8e5d",
             "locator": {
               "kind": "symbol",
@@ -230,8 +354,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "38b359054b75ab860bf8f3c1da8523ac71881983",
-            "content": "sha256:de166c750a636064568ee91bacad2c0ec2405e10f6077911656970faa2f19921",
+            "blob": "f5f04c0366a1785dccd507682e2f74178f69f23e",
+            "content": "sha256:322029c3812ff412a14ee73ee254db39928fe0cfd1cf8fc8ece95b9c88dcd280",
             "locator": {
               "kind": "symbol",
               "name": "execute_confirmed_launch"
@@ -246,7 +370,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "38b359054b75ab860bf8f3c1da8523ac71881983",
+            "blob": "f5f04c0366a1785dccd507682e2f74178f69f23e",
             "content": "sha256:33ab97f52e73af0e4a3a3c85af537e1b44b59033c1c6a706c8960490b949fa64",
             "locator": {
               "kind": "symbol",
@@ -257,7 +381,7 @@
         },
         {
           "anchor": {
-            "blob": "38b359054b75ab860bf8f3c1da8523ac71881983",
+            "blob": "f5f04c0366a1785dccd507682e2f74178f69f23e",
             "content": "sha256:db7719c460cc46ec430aa672b45efcbc561656402d5d332d734c8d9923a1d7cd",
             "locator": {
               "kind": "symbol",
@@ -268,7 +392,7 @@
         },
         {
           "anchor": {
-            "blob": "38b359054b75ab860bf8f3c1da8523ac71881983",
+            "blob": "f5f04c0366a1785dccd507682e2f74178f69f23e",
             "content": "sha256:f09b71b2ac115fd7598ffb96aa7fb1cef8d01f29efa0bb4d544c27f707fa2a05",
             "locator": {
               "kind": "symbol",
@@ -279,7 +403,7 @@
         },
         {
           "anchor": {
-            "blob": "38b359054b75ab860bf8f3c1da8523ac71881983",
+            "blob": "f5f04c0366a1785dccd507682e2f74178f69f23e",
             "content": "sha256:5f29080ea66f81ac788d84e517b4bcb5ba93ce1c9b3f4c62fee02e05f12784c5",
             "locator": {
               "kind": "symbol",
@@ -291,18 +415,100 @@
       ]
     },
     "6": {
-      "note": "The confirmation path announces the confirming progress phase immediately before the binding work; the skip path returns before it.",
+      "note": "Confirmation rests only on non-detached records; with no harness root found or without `/proc`, the seat stays pending until such a record matches it.",
       "targets": [
         {
           "anchor": {
-            "blob": "38b359054b75ab860bf8f3c1da8523ac71881983",
-            "content": "sha256:de166c750a636064568ee91bacad2c0ec2405e10f6077911656970faa2f19921",
+            "blob": "f5f04c0366a1785dccd507682e2f74178f69f23e",
+            "content": "sha256:8c10dd29f8eba070f2bcfa294de0e000f0d5f56e6196711d7ebb4ed1a37abdb0",
             "locator": {
               "kind": "symbol",
-              "name": "execute_confirmed_launch"
+              "name": "_attached"
             }
           },
           "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f5f04c0366a1785dccd507682e2f74178f69f23e",
+            "content": "sha256:b9d6b66c59ba89720659e7ca3274750b643c019c97ff9e75da802b470d86b973",
+            "locator": {
+              "kind": "symbol",
+              "name": "_evaluate_snapshot"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "7": {
+      "note": "Under harness roots and among siblings of a matched record, detached records neither confirm the seat nor count against it.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f5f04c0366a1785dccd507682e2f74178f69f23e",
+            "content": "sha256:9aacf33b07dab04b2de90097d8fcef8ab95fc5b15e3464998ece79d48ee5c9ea",
+            "locator": {
+              "kind": "symbol",
+              "name": "_evaluate_under_roots"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f5f04c0366a1785dccd507682e2f74178f69f23e",
+            "content": "sha256:aa2a8ad5ee794cd3ecbdf7dc6ecfca3ff82310b3713194f8ccfe6131c1e0465b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_evaluate_without_roots"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "8": {
+      "note": "A retried call gets the fresh agent id in the tool server's environment and in its `--seat` argument, in either spelling.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f5f04c0366a1785dccd507682e2f74178f69f23e",
+            "content": "sha256:55522bfc9eddfbf4c76d0f3001f07edc19a785adb328b98ef890cf968e8c508c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_rewrite_seat_arg"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f5f04c0366a1785dccd507682e2f74178f69f23e",
+            "content": "sha256:41ecad646d5753ff354ea57ddc83bc19c83af4f58c409233731d80786fe999e9",
+            "locator": {
+              "kind": "symbol",
+              "name": "_retry_launch_call"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "9": {
+      "note": "The seat-server record tests cover the `--seat` rewrite and detached records with harness roots, without harness roots and without `/proc`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "0363c06f71a2f3e0b3febd1ad50fd762b20a306f",
+            "content": "sha256:6b604b0c03aa90765f02bb41a65c115a268a78130c3689c788ca6b8e3b964471",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestSeatServerRecords"
+            },
+            "path": "mcp/tests/test_launch_seat_server_records.py"
+          },
+          "kind": "test"
         }
       ]
     }

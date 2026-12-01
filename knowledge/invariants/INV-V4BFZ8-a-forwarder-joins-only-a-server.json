@@ -1,0 +1,44 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Realized in the forwarder's digest and greeting check and in the server's check of the build it loaded; it prevents a thread started after an install from being served by the old build."
+  },
+  "applicability": "Every connection a forwarder makes to a seat server, at its start and after a loss.",
+  "conditions": [
+    "The forwarder computes the build's source digest at its start and again after a loss."
+  ],
+  "exclusions": [
+    "Threads already served by the earlier build's server, which keep it until it is lost; the seat then has one server per build for a time."
+  ],
+  "id": "INV-V4BFZ8",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_seat_forwarder_processes.py::test_a_thread_started_after_a_build_change_gets_a_server_of_the_new_build; mcp/tests/test_seat_forwarder_parts.py::test_a_server_is_joined_only_when_its_greeting_names_this_threads_protocol_and_build; mcp/tests/test_seat_forwarder_parts.py::test_the_opening_lines_are_read_back_and_anything_else_is_not_an_opening"
+      ],
+      "path": "l14-v2-curation"
+    },
+    "handoffEntry": "BUG-R14@v2 rule 8",
+    "leaf": "261112-BUG-L14",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "A forwarder joins only a server whose greeting names the forwarder's own protocol version and the source digest it computed at its start, so a thread that starts after a build change, also from a definition saved before the change, is served by a server of the new build.",
+  "supersedes": [],
+  "title": "A forwarder joins only a server of its own protocol and build",
+  "writer": {
+    "at": "2026-11-30T21:56:49+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
+  }
+}

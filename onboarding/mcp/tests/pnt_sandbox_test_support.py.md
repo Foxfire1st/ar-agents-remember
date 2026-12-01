@@ -17,7 +17,7 @@ per run, so two modules running at once do not collide.
 `free_port()`/`release_port()` pick a port nothing listens on and no other run of these modules has claimed, and
 `ended()` waits until a killed session leader and what it started have left the process table.
 
-`SandboxCase` gives a case its sandbox: `mark_built()`, `child()` (a real process, leader of its own session),
+`SandboxCase` gives a case its sandbox: `mark_built()`, `child()` (a real process of this interpreter running `-c` code, leader of its own session), `program()` (the same for a whole argument list, which `child()` uses),
 `end()` (kill it with its session and wait), `dashboard()`, `supervisor()`, `paseo_record()` and `good_roots()`.
 Its `Path.exists` view hides named harness configuration markers at ancestors outside its owned fixture while
 existence inside the fixture and for every other path uses the real filesystem, so production location guards and
@@ -43,8 +43,6 @@ simulated where the tooling inspects `/proc` or a process record.
 
 
 - The sandbox fixture, its real child processes, port claims and recorded fake operations. [1]
-
-
-
-
 - `SandboxCase` hides named harness configuration markers at ancestors outside its owned fixture through a scoped existence view, while the fixture's own paths and all others use the real filesystem. [2]
+
+- `child()` runs `-c` code through `program()`, which starts any argument list of this interpreter as the leader of its own session. [3]

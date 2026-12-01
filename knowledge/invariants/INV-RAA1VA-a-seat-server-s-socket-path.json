@@ -1,0 +1,43 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Realized in the path's construction and in the forwarder's lookup; it prevents two seats, a sandbox seat and an installation seat, or two builds from sharing one server, and keeps the path within the 103-byte limit of macOS."
+  },
+  "applicability": "The socket path of every seat server.",
+  "conditions": [
+    "The seat's part is 20 hexadecimal digits of the SHA-256 of the agent id and the absolute settings path.",
+    "The build's part is the first 12 digits of the source digest."
+  ],
+  "exclusions": [],
+  "id": "INV-RAA1VA",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_seat_forwarder_parts.py::test_the_path_is_short_whatever_the_seat_the_settings_file_and_the_uid_are; mcp/tests/test_seat_forwarder_parts.py::test_two_seats_two_settings_files_and_two_builds_never_share_a_socket; mcp/tests/test_seat_forwarder_processes.py::test_what_killed_servers_leave_is_removed_by_the_next_start"
+      ],
+      "path": "l14-v2-curation"
+    },
+    "handoffEntry": "BUG-R14@v2 rule 7, the socket's name",
+    "leaf": "261112-BUG-L14",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "A seat server's socket path is `<folder>/<seat>.<build>.sock`, made only from the seat's agent id and settings file and from the build's source digest, and is at most 75 bytes whatever those inputs are, so two seats, a sandbox seat and an installation seat, and two builds never share a socket.",
+  "supersedes": [],
+  "title": "A seat socket path is named from seat, settings and build, within 75 bytes",
+  "writer": {
+    "at": "2026-11-30T21:56:49+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
+  }
+}

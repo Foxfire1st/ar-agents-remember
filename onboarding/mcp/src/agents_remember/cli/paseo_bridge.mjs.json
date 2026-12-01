@@ -4,7 +4,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "1f4143995ef12b33e47da72a6ab14dc5efb7b09f",
+        "blob": "51b75126ab44256c8947678d15c058a9888ba764",
         "content": "sha256:016f000a661414a0fcf3354dcf8d2c5741cf232328c734ce36edae1f09a2f0b1",
         "locator": {
           "kind": "symbol",
@@ -22,12 +22,12 @@
     },
     {
       "anchor": {
-        "blob": "1f4143995ef12b33e47da72a6ab14dc5efb7b09f",
+        "blob": "51b75126ab44256c8947678d15c058a9888ba764",
         "content": "sha256:ce585a05e817ac7c850a0e1ad34c3830a2b543bfa8caf5e879a42662ee773fa3",
         "locator": {
-          "end": 416,
+          "end": 422,
           "kind": "line_range",
-          "start": 403
+          "start": 409
         }
       },
       "id": "RLZ-2WG6NC",
@@ -41,7 +41,7 @@
     },
     {
       "anchor": {
-        "blob": "1f4143995ef12b33e47da72a6ab14dc5efb7b09f",
+        "blob": "51b75126ab44256c8947678d15c058a9888ba764",
         "content": "sha256:14a3c70b338ddd80b68af4f59bec9ef9c5cc6d9b2408feb2ae6ed36e86d8ed28",
         "locator": {
           "kind": "symbol",
@@ -59,7 +59,25 @@
     },
     {
       "anchor": {
-        "blob": "1f4143995ef12b33e47da72a6ab14dc5efb7b09f",
+        "blob": "51b75126ab44256c8947678d15c058a9888ba764",
+        "content": "sha256:27bffef2eaa1de77cecad3fd3c4151503330f62f351f9016b9d1a517a3b38dd1",
+        "locator": {
+          "kind": "symbol",
+          "name": "TOOL_SERVER_START_MS"
+        }
+      },
+      "id": "RLZ-3ATFDH",
+      "invariant": "INV-XRQ056",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 14, the bridge's wait",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Holds the fixed pause the bridge gives a new agent's tool servers before its first message. A harness that starts its tool server at the agent's creation, such as Codex, skips it: the launcher confirms the seat's bound server first and sends `skipToolServerWait`. Of a role launch, the pause comes before a first message only for `claude` and native `antigravity`, and before a message after a resume; any other call that applies tool servers without `skipToolServerWait`, such as the evaluation adapter's fixture agent, gets it too; its comment says what it does not cover.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "51b75126ab44256c8947678d15c058a9888ba764",
         "content": "sha256:dde3196997ecb99484b431c4bdcdea7319f9ffbfb3abdd7b98bbdbbdcabe1e6c",
         "locator": {
           "kind": "symbol",
@@ -77,12 +95,12 @@
     },
     {
       "anchor": {
-        "blob": "1f4143995ef12b33e47da72a6ab14dc5efb7b09f",
+        "blob": "51b75126ab44256c8947678d15c058a9888ba764",
         "content": "sha256:7cf3cac952f00d34244e85ca24b2f48b6d4c742c90eccb28570d9e7b0bab2efa",
         "locator": {
-          "end": 714,
+          "end": 720,
           "kind": "line_range",
-          "start": 683
+          "start": 689
         }
       },
       "id": "RLZ-4N8M52",
@@ -96,7 +114,7 @@
     },
     {
       "anchor": {
-        "blob": "1f4143995ef12b33e47da72a6ab14dc5efb7b09f",
+        "blob": "51b75126ab44256c8947678d15c058a9888ba764",
         "content": "sha256:60f5f7af4e9af4e0eca486f963b45ce6f1ceae769c39ecc605219f1246ecef8e",
         "locator": {
           "kind": "symbol",
@@ -114,12 +132,12 @@
     },
     {
       "anchor": {
-        "blob": "1f4143995ef12b33e47da72a6ab14dc5efb7b09f",
+        "blob": "51b75126ab44256c8947678d15c058a9888ba764",
         "content": "sha256:86f7700d1f0741abe346cce072d7ca2c1f36e98fa6cb2c6deb1c7df70e1232f8",
         "locator": {
-          "end": 442,
+          "end": 448,
           "kind": "line_range",
-          "start": 388
+          "start": 394
         }
       },
       "id": "RLZ-7J6Y4G",
@@ -133,7 +151,7 @@
     },
     {
       "anchor": {
-        "blob": "1f4143995ef12b33e47da72a6ab14dc5efb7b09f",
+        "blob": "51b75126ab44256c8947678d15c058a9888ba764",
         "content": "sha256:b9b2843e139c2fcd9a7afbcc8dadf61073c0d0ca6f1daf7c4e9922f2682b9eca",
         "locator": {
           "end": 276,
@@ -152,7 +170,7 @@
     },
     {
       "anchor": {
-        "blob": "1f4143995ef12b33e47da72a6ab14dc5efb7b09f",
+        "blob": "51b75126ab44256c8947678d15c058a9888ba764",
         "content": "sha256:e1cfa231d748577a0ca40dc2f13ba8b9e3bc35a6c2ac1c04ade586a69d5575ef",
         "locator": {
           "kind": "symbol",
@@ -170,12 +188,12 @@
     },
     {
       "anchor": {
-        "blob": "1f4143995ef12b33e47da72a6ab14dc5efb7b09f",
+        "blob": "51b75126ab44256c8947678d15c058a9888ba764",
         "content": "sha256:d4d1f8a53afc2055357352246b9b9b0f2a61a4a7d5570f2b83c18b9056fb1569",
         "locator": {
-          "end": 677,
+          "end": 683,
           "kind": "line_range",
-          "start": 677
+          "start": 683
         }
       },
       "id": "RLZ-BMAVX4",
@@ -189,7 +207,7 @@
     },
     {
       "anchor": {
-        "blob": "1f4143995ef12b33e47da72a6ab14dc5efb7b09f",
+        "blob": "51b75126ab44256c8947678d15c058a9888ba764",
         "content": "sha256:75900b8557745b97f613a702c436f4f9d035483edaad70c0f851b9bb1b7f84ea",
         "locator": {
           "kind": "symbol",
@@ -207,7 +225,7 @@
     },
     {
       "anchor": {
-        "blob": "1f4143995ef12b33e47da72a6ab14dc5efb7b09f",
+        "blob": "51b75126ab44256c8947678d15c058a9888ba764",
         "content": "sha256:eb965c50d97b4d583cefe1ad5bd54453088164b6884bd14d6eedd34e169811a9",
         "locator": {
           "kind": "symbol",
@@ -225,12 +243,12 @@
     },
     {
       "anchor": {
-        "blob": "1f4143995ef12b33e47da72a6ab14dc5efb7b09f",
-        "content": "sha256:7c133e7f0277d8f98f52ab25890b042bcfe43122b20e95f33e0f15cbc018178c",
+        "blob": "51b75126ab44256c8947678d15c058a9888ba764",
+        "content": "sha256:07da0822e9c263b96c934e4d1057b59aada3bba410b1cb2c267752819263bb89",
         "locator": {
-          "end": 635,
+          "end": 641,
           "kind": "line_range",
-          "start": 616
+          "start": 622
         }
       },
       "id": "RLZ-HFGK3E",
@@ -244,12 +262,12 @@
     },
     {
       "anchor": {
-        "blob": "1f4143995ef12b33e47da72a6ab14dc5efb7b09f",
+        "blob": "51b75126ab44256c8947678d15c058a9888ba764",
         "content": "sha256:e67e22c6ba2055cb4059061dcb2e51ff15f19926463f6df7f91e1ed3f812527f",
         "locator": {
-          "end": 788,
+          "end": 794,
           "kind": "line_range",
-          "start": 751
+          "start": 757
         }
       },
       "id": "RLZ-N01B6H",
@@ -258,12 +276,12 @@
         "handoffEntry": "BUG-R51@v1 §2-p2-reattach",
         "leaf": "261112-BUG-L51"
       },
-      "rationale": "Accepts optional boolean skipToolServerWait so Step 3 skips the legacy 6 s tool-server sleep after Step 2 already confirmed the bound server.",
+      "rationale": "Accepts optional boolean skipToolServerWait so Step 3 skips the TOOL_SERVER_START_MS tool-server wait after Step 2 already confirmed the bound server.",
       "role": "support"
     },
     {
       "anchor": {
-        "blob": "1f4143995ef12b33e47da72a6ab14dc5efb7b09f",
+        "blob": "51b75126ab44256c8947678d15c058a9888ba764",
         "content": "sha256:016f000a661414a0fcf3354dcf8d2c5741cf232328c734ce36edae1f09a2f0b1",
         "locator": {
           "kind": "symbol",
@@ -281,7 +299,7 @@
     },
     {
       "anchor": {
-        "blob": "1f4143995ef12b33e47da72a6ab14dc5efb7b09f",
+        "blob": "51b75126ab44256c8947678d15c058a9888ba764",
         "content": "sha256:6c07cdcacec59018a2d37926c78d7c5116144e7adfd092686dc81af532beb3fb",
         "locator": {
           "kind": "symbol",
@@ -299,7 +317,7 @@
     },
     {
       "anchor": {
-        "blob": "1f4143995ef12b33e47da72a6ab14dc5efb7b09f",
+        "blob": "51b75126ab44256c8947678d15c058a9888ba764",
         "content": "sha256:952d5e8b06ad3f5c89d83c07111787f3737a0939a5dcd9b0b4ce0fe0dcac8b4f",
         "locator": {
           "kind": "symbol",
@@ -317,7 +335,7 @@
     },
     {
       "anchor": {
-        "blob": "1f4143995ef12b33e47da72a6ab14dc5efb7b09f",
+        "blob": "51b75126ab44256c8947678d15c058a9888ba764",
         "content": "sha256:7a10d57d523966bba3cebe6f4f6b5dd321cc23e068c9c8daf909957b772839ae",
         "locator": {
           "kind": "symbol",
@@ -335,7 +353,7 @@
     },
     {
       "anchor": {
-        "blob": "1f4143995ef12b33e47da72a6ab14dc5efb7b09f",
+        "blob": "51b75126ab44256c8947678d15c058a9888ba764",
         "content": "sha256:773f6528c0313df70b181925f552765ca75485f7368e6d53d10dbc13e95a2c7c",
         "locator": {
           "kind": "symbol",
@@ -358,36 +376,36 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1f4143995ef12b33e47da72a6ab14dc5efb7b09f",
+            "blob": "51b75126ab44256c8947678d15c058a9888ba764",
             "content": "sha256:dc4b0ba7d331f26aac77692912e4b0a24eb1526a7618e6d7b3d902492fb188a0",
             "locator": {
-              "end": 1417,
+              "end": 1423,
               "kind": "line_range",
-              "start": 1407
+              "start": 1413
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "1f4143995ef12b33e47da72a6ab14dc5efb7b09f",
+            "blob": "51b75126ab44256c8947678d15c058a9888ba764",
             "content": "sha256:7a10d57d523966bba3cebe6f4f6b5dd321cc23e068c9c8daf909957b772839ae",
             "locator": {
-              "end": 1446,
+              "end": 1452,
               "kind": "line_range",
-              "start": 1436
+              "start": 1442
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "1f4143995ef12b33e47da72a6ab14dc5efb7b09f",
+            "blob": "51b75126ab44256c8947678d15c058a9888ba764",
             "content": "sha256:0d5e445b019128ecebe46e232d30f49c6695f2761a825540af92458db1082715",
             "locator": {
-              "end": 1179,
+              "end": 1185,
               "kind": "line_range",
-              "start": 1169
+              "start": 1175
             }
           },
           "kind": "code"
@@ -399,7 +417,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1f4143995ef12b33e47da72a6ab14dc5efb7b09f",
+            "blob": "51b75126ab44256c8947678d15c058a9888ba764",
             "content": "sha256:2eaca809b9ad7e6e8deb267b1d23fc58e9a168b3f6004404cbcbfecc5399ef01",
             "locator": {
               "end": 141,
@@ -411,7 +429,7 @@
         },
         {
           "anchor": {
-            "blob": "1f4143995ef12b33e47da72a6ab14dc5efb7b09f",
+            "blob": "51b75126ab44256c8947678d15c058a9888ba764",
             "content": "sha256:999c0a9e16fe47e5fb07e910fefc7f81fc9ab2cb78fcd0418ce7434d3f7dcd85",
             "locator": {
               "end": 288,
@@ -424,17 +442,169 @@
       ]
     },
     "11": {
-      "note": "`agentCreation` validates optional boolean `skipToolServerWait` and `sendFirstMessage` skips the 6 s `toolServerStart()` wait when `skipToolServerWait` is true. [11]",
+      "note": "`agentCreation` validates the optional boolean `skipToolServerWait`, and `sendFirstMessage` waits `TOOL_SERVER_START_MS` (5000 ms) through `toolServerStart()` before the first message of an agent with tool servers unless `skipToolServerWait` is true; the constant's comment derives the value from the latest measured tool-list answer, 4.4 s, rounded up to the next second.",
       "targets": [
         {
           "anchor": {
-            "blob": "1f4143995ef12b33e47da72a6ab14dc5efb7b09f",
-            "content": "sha256:d0043a1d73a7400fb2da73a7263e8383594613578520939fd5f7e69330f00eb5",
+            "blob": "51b75126ab44256c8947678d15c058a9888ba764",
+            "content": "sha256:27bffef2eaa1de77cecad3fd3c4151503330f62f351f9016b9d1a517a3b38dd1",
             "locator": {
-              "end": 792,
-              "kind": "line_range",
-              "start": 734
+              "kind": "symbol",
+              "name": "TOOL_SERVER_START_MS"
             }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "51b75126ab44256c8947678d15c058a9888ba764",
+            "content": "sha256:0149149abbd29289def966b959605399a28b991e0e358dfbe19c74af1081d598",
+            "locator": {
+              "kind": "symbol",
+              "name": "sendFirstMessage"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "51b75126ab44256c8947678d15c058a9888ba764",
+            "content": "sha256:196fbfcbe894413acb654417bc058522b25198580de93d2df29282fdb617784d",
+            "locator": {
+              "kind": "symbol",
+              "name": "toolServerStart"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "51b75126ab44256c8947678d15c058a9888ba764",
+            "content": "sha256:016f000a661414a0fcf3354dcf8d2c5741cf232328c734ce36edae1f09a2f0b1",
+            "locator": {
+              "kind": "symbol",
+              "name": "agentCreation"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "12": {
+      "note": "Role launch confirmation skips confirmation for an `existingOnly` call, a call without the `agents-remember-task` server and a provider that does not start its tool server at creation (`claude`, `antigravity`); otherwise it sends the first message with `skipToolServerWait` set after a confirmed binding, on a created seat and on an opened held seat.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f5f04c0366a1785dccd507682e2f74178f69f23e",
+            "content": "sha256:36a7a131eb854c8cf870c2dd94397a16c05c1174002a690786c4ac98788052d3",
+            "locator": {
+              "kind": "symbol",
+              "name": "confirmation_skip_reason"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "446a7390fb949b8ceb2c55aa03a886a15ba6601d",
+            "content": "sha256:f4fc3914f3499269c16ed60a20ca7089fce6476d3546064baf437b10f424eb89",
+            "locator": {
+              "kind": "symbol",
+              "name": "provider_starts_tool_server_at_create"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_seat_policy.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f5f04c0366a1785dccd507682e2f74178f69f23e",
+            "content": "sha256:75f7b6f018c388a3fdb6df28322d0c45c154ab14ddeb8143f3d163816fc74e2d",
+            "locator": {
+              "kind": "symbol",
+              "name": "_create_confirm_and_send"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f5f04c0366a1785dccd507682e2f74178f69f23e",
+            "content": "sha256:322029c3812ff412a14ee73ee254db39928fe0cfd1cf8fc8ece95b9c88dcd280",
+            "locator": {
+              "kind": "symbol",
+              "name": "execute_confirmed_launch"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f5f04c0366a1785dccd507682e2f74178f69f23e",
+            "content": "sha256:a5fd1311e0f294f797b57af05b0d7bb004f0813cafb3c96fe4e20445f84abb6d",
+            "locator": {
+              "end": 11,
+              "kind": "line_range",
+              "start": 1
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "13": {
+      "note": "`agent-send` waits `TOOL_SERVER_START_MS` before it reads the recipient when the payload sets `afterResume`; role messages and developer deliveries set it on the send after they resumed a closed session whose receipt records an applied tool server.\n\nAnchor: `afterResume`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "51b75126ab44256c8947678d15c058a9888ba764",
+            "content": "sha256:14a3c70b338ddd80b68af4f59bec9ef9c5cc6d9b2408feb2ae6ed36e86d8ed28",
+            "locator": {
+              "kind": "symbol",
+              "name": "sendToAgent"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "51b75126ab44256c8947678d15c058a9888ba764",
+            "content": "sha256:5683e9dbe5b07f6968ae05999f706df4748428130724bb1c5643b0726f8e93e8",
+            "locator": {
+              "end": 199,
+              "kind": "line_range",
+              "start": 196
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "8a2e7bdd5741cfa0145d123c23599a5f9074ca14",
+            "content": "sha256:534e8c5d19cd9ae7bbaf33a304ce7c82129863fcd1a579c78c8bb0b387256beb",
+            "locator": {
+              "end": 934,
+              "kind": "line_range",
+              "start": 924
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "db2da68c2baec09b960f87cf16f6e1208c685874",
+            "content": "sha256:08fa4405ea35ca9f391cb90a3fdf0bae1fc78eb08ef7c36fd09cd87285890868",
+            "locator": {
+              "end": 186,
+              "kind": "line_range",
+              "start": 180
+            },
+            "path": "mcp/src/agents_remember/cli/developer_delivery.py"
           },
           "kind": "code"
         }
@@ -475,24 +645,24 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1f4143995ef12b33e47da72a6ab14dc5efb7b09f",
+            "blob": "51b75126ab44256c8947678d15c058a9888ba764",
             "content": "sha256:362f112cc75b38942edabd4d8cbdb1e4f58dfd4e07ff62dec49a52a93e5f12ee",
             "locator": {
-              "end": 442,
+              "end": 448,
               "kind": "line_range",
-              "start": 403
+              "start": 409
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "1f4143995ef12b33e47da72a6ab14dc5efb7b09f",
+            "blob": "51b75126ab44256c8947678d15c058a9888ba764",
             "content": "sha256:e07aa5fd9174a29ae4edf0f78b600fac1147937404ed678de7dcf48248d68b42",
             "locator": {
-              "end": 535,
+              "end": 541,
               "kind": "line_range",
-              "start": 505
+              "start": 511
             }
           },
           "kind": "code"
@@ -504,7 +674,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1f4143995ef12b33e47da72a6ab14dc5efb7b09f",
+            "blob": "51b75126ab44256c8947678d15c058a9888ba764",
             "content": "sha256:2be8c7c2b18877c0ced55ffdf4f0f3a1b60fc98230d53168171f3046650ee73a",
             "locator": {
               "end": 278,
@@ -517,11 +687,11 @@
       ]
     },
     "5": {
-      "note": "`agentCreation` uses the selected settings role and supplies its applied options (plus `allowMissingParent` handling in `createAgent`). The bound tool server registers the general tools and four explainer tools, and checks the launched seat on calls to those four.\n\nAnchor: `agentCreation`; `createAgent`",
+      "note": "`agentCreation` uses the selected settings role and supplies its applied options (plus `allowMissingParent` handling in `createAgent`). The bound tool server registers the general tools and four explainer tools, and checks the launched seat on calls to those four.",
       "targets": [
         {
           "anchor": {
-            "blob": "ac27878f66809b38af1b0024e578929952f086fd",
+            "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
             "content": "sha256:6fdb4fe2cd91d73de74c322372caa7e23da088785e7ce2dab6f3265e5216b2e0",
             "locator": {
               "kind": "symbol",
@@ -533,7 +703,7 @@
         },
         {
           "anchor": {
-            "blob": "ac27878f66809b38af1b0024e578929952f086fd",
+            "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
             "content": "sha256:e22854763582c42f1554890b37300e774a7d7a18074c9c9a3e70fa4eb2d39b69",
             "locator": {
               "kind": "symbol",
@@ -545,8 +715,8 @@
         },
         {
           "anchor": {
-            "blob": "1f4143995ef12b33e47da72a6ab14dc5efb7b09f",
-            "content": "sha256:397a20194a2988226a3ca73d75eb651ed1c89cdc20d836529cf08274057ded5a",
+            "blob": "51b75126ab44256c8947678d15c058a9888ba764",
+            "content": "sha256:1b2b104f2ad3c81d2bbca1ec796abf0fe7d73e8e72f516f1cb1f104961ccdf26",
             "locator": {
               "kind": "file"
             }
@@ -560,7 +730,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1f4143995ef12b33e47da72a6ab14dc5efb7b09f",
+            "blob": "51b75126ab44256c8947678d15c058a9888ba764",
             "content": "sha256:14a3c70b338ddd80b68af4f59bec9ef9c5cc6d9b2408feb2ae6ed36e86d8ed28",
             "locator": {
               "kind": "symbol",
@@ -571,7 +741,7 @@
         },
         {
           "anchor": {
-            "blob": "c85b0171808ac4db7af820e1ebdc748950b3f893",
+            "blob": "e208f8071de2a5e03b4ef2e219911997583ba06a",
             "content": "sha256:b64dbf12f1d75397980d4e00a8d9cd7dd0bf4466d3565d651723d079dd0679da",
             "locator": {
               "kind": "symbol",
@@ -583,7 +753,7 @@
         },
         {
           "anchor": {
-            "blob": "c85b0171808ac4db7af820e1ebdc748950b3f893",
+            "blob": "e208f8071de2a5e03b4ef2e219911997583ba06a",
             "content": "sha256:eb841119c142e5bdabb37b0080a5cdbc4a07988a80f88c299b0779f190953a3a",
             "locator": {
               "end": 28,
@@ -601,7 +771,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1f4143995ef12b33e47da72a6ab14dc5efb7b09f",
+            "blob": "51b75126ab44256c8947678d15c058a9888ba764",
             "content": "sha256:75900b8557745b97f613a702c436f4f9d035483edaad70c0f851b9bb1b7f84ea",
             "locator": {
               "kind": "symbol",
@@ -612,7 +782,7 @@
         },
         {
           "anchor": {
-            "blob": "1f4143995ef12b33e47da72a6ab14dc5efb7b09f",
+            "blob": "51b75126ab44256c8947678d15c058a9888ba764",
             "content": "sha256:dde3196997ecb99484b431c4bdcdea7319f9ffbfb3abdd7b98bbdbbdcabe1e6c",
             "locator": {
               "kind": "symbol",
@@ -628,24 +798,24 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1f4143995ef12b33e47da72a6ab14dc5efb7b09f",
+            "blob": "51b75126ab44256c8947678d15c058a9888ba764",
             "content": "sha256:001006e278ad5f22fd0dba2388a5ab0c9291f7310eec55869301795cc24697e1",
             "locator": {
-              "end": 590,
+              "end": 596,
               "kind": "line_range",
-              "start": 574
+              "start": 580
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "1f4143995ef12b33e47da72a6ab14dc5efb7b09f",
-            "content": "sha256:7a187d1bafebe071544f81bceb9fc0fee836df854ba29104d68f7b4d9e706e9c",
+            "blob": "51b75126ab44256c8947678d15c058a9888ba764",
+            "content": "sha256:346399eb9d5c2d43844d087331c5d11bbdeceb411d0c15d57ef8a9655982bf35",
             "locator": {
-              "end": 665,
+              "end": 671,
               "kind": "line_range",
-              "start": 593
+              "start": 599
             }
           },
           "kind": "code"
@@ -657,7 +827,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1f4143995ef12b33e47da72a6ab14dc5efb7b09f",
+            "blob": "51b75126ab44256c8947678d15c058a9888ba764",
             "content": "sha256:137228d0eeadd8fd4af4ac9d0ea8be0e1c05d91c0793e58c794d881a30afdec1",
             "locator": {
               "end": 41,
@@ -669,7 +839,7 @@
         },
         {
           "anchor": {
-            "blob": "1f4143995ef12b33e47da72a6ab14dc5efb7b09f",
+            "blob": "51b75126ab44256c8947678d15c058a9888ba764",
             "content": "sha256:b9b2843e139c2fcd9a7afbcc8dadf61073c0d0ca6f1daf7c4e9922f2682b9eca",
             "locator": {
               "end": 276,

@@ -5,14 +5,14 @@
     ],
     "justification": "The startup witness records spawn-to-response timing with load, command, dependency, source and cache facts, which prevents a timing from an overloaded host or from the wrong checkout interpreter being presented as a preserved contract."
   },
-  "applicability": "The repository script scripts/measure-ar-server-start.py and its explicit scratch subprocess world. The proposed 5s/20CPU/load<=40 bound is a measured condition, not a host-independent runtime guarantee.",
+  "applicability": "`scripts/measure-ar-server-start.py`, on the forwarder route and, with `--route plain`, on the plain route.",
   "conditions": [
-    "The script executes its own ordinary or explainer subprocess world without calling a tool.",
-    "Timing records spawn-to-response, load, command, dependencies, source and cache facts."
+    "Each thread is asked `server_info` after its times were taken, outside the timed span.",
+    "It records the load, the source it ran, its dependencies and cache facts beside the times."
   ],
   "exclusions": [
-    "Runtime refusals, installed acceptance, first-call runtime effects or any-load timing guarantees.",
-    "Reporting an over-load witness as representative, or adjacency of a venv as proof of executed source."
+    "Timing guarantees at any load, and installed acceptance, which the measurement does not give.",
+    "Runtime refusal tests and first-call runtime effects, which the measurement does not replace."
   ],
   "id": "INV-JQ1WC6",
   "origin": {
@@ -26,27 +26,20 @@
     "leaf": "260928-MIK-L183",
     "task": "260928-MIK"
   },
-  "revision": 2,
+  "revision": 3,
   "schema": "ar-invariant/v1",
-  "statement": "The startup witness keeps its actual execution source and limits: scripts/measure-ar-server-start.py measures spawn through initialize and the completed tools/list without a tool call and records load, source, dependency and cache facts; it does not substitute for runtime refusal tests or installed acceptance.",
+  "statement": "`scripts/measure-ar-server-start.py` measures a server start as a seat launches it, through the forwarder of the launch's definition, timing a first thread that starts the seat's server and a second thread that joins it, and waits for the servers it started to end. Its record takes the best times and `within_bound` over all its runs, and sets `route_observed` only when in every run each thread's own `server_info` showed the route measured (on the forwarder route both threads still forward and are served by the seat's one server); it exits 0 only when the best time is within the bound and the route was observed in every run.",
   "supersedes": [],
+  "title": "The start measurement passes only in bound and on the route seen in every run",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "260928-MIK-L84",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "260928-MIK",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-11-30T22:31:43+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
   }
 }

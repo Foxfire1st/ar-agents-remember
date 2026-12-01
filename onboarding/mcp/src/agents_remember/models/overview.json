@@ -4937,6 +4937,82 @@
         }
       ]
     },
+    "347": {
+      "note": "`core.py` declares the closed serving-way names, the four running-server role constants and the strict serving-way payload.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f4d6d6f8c5f67265ac95a022b61b1f9c78be545a",
+            "content": "sha256:56fdf843b5d66785e981416c449260e12b451cafaef2af0d9eab047f27024dbf",
+            "locator": {
+              "kind": "symbol",
+              "name": "ServingWayName"
+            },
+            "path": "mcp/src/agents_remember/models/core.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f4d6d6f8c5f67265ac95a022b61b1f9c78be545a",
+            "content": "sha256:8b14bb8c44fbc42d8a4fd8024e1384a89cd7ab72603531ff4aea137198728107",
+            "locator": {
+              "kind": "symbol",
+              "name": "ServingWayPayload"
+            },
+            "path": "mcp/src/agents_remember/models/core.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "348": {
+      "note": "`ServerInfoResponse` declares the optional `serving` field, and `RunningServerPayload.role` is a plain string.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f4d6d6f8c5f67265ac95a022b61b1f9c78be545a",
+            "content": "sha256:c466c0f0dd34043d06a6009ccfacc7ed094dc0b9120d1ef82d8f13103b2e98fa",
+            "locator": {
+              "kind": "symbol",
+              "name": "ServerInfoResponse"
+            },
+            "path": "mcp/src/agents_remember/models/core.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f4d6d6f8c5f67265ac95a022b61b1f9c78be545a",
+            "content": "sha256:efe79a5a96f0dbe54d30c3e9845a4684b6592bb9a5aa49e06319aeab55d3e89f",
+            "locator": {
+              "kind": "symbol",
+              "name": "RunningServerPayload"
+            },
+            "path": "mcp/src/agents_remember/models/core.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "349": {
+      "note": "The registry lists a live record whatever its role.\n\nAnchor: `inspect_build`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "00e0026c74c9ae008642aa171b70ec87da5fb234",
+            "content": "sha256:85695a20f8ff0c0015f3a8ee812f12529ba339089eac2ae0c11fb2dd377e46e5",
+            "locator": {
+              "end": 168,
+              "kind": "line_range",
+              "start": 159
+            },
+            "path": "mcp/src/agents_remember/serving/server_registry.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
     "35": {
       "note": "The integrity response's optional fields.\n\nAnchor: \"class KnowledgeIntegrityCheckResponse(ToolResponse):\"; \"worklistState: Literal[\"",
       "targets": [

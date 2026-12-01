@@ -1,11 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "7f958d524ac1f26a61fe12c983763dac7323f183",
-    "commit": "37fb79c3280f10ce9a49b5a696d473a5bd8a3ee5",
+    "codeTree": "94f115b3692a1d775ccb4c815b452961df1606b9",
+    "commit": "2a7ee4d8a89ae6015421b5995d00a97fc8d7de66",
     "role": "curator",
-    "statement": "Re-confirmed docs/guides/review-page-and-explainer.md at the merged DEP master-sync tree 7f958d52 (DEP master over FEA-L1): the review page, the review-presenter row, the model selector and every role-launcher reference remain accurate with no registration or chat-start claim remaining.",
-    "task": "261125-DEP-L16",
-    "uncommitted": false
+    "statement": "docs/guides/review-page-and-explainer.md holds at code 2a7ee4d8 with this leaf's change (tree 94f115b3): its review page, review-presenter row, model selector and role-launcher references stand as 261130-FEA-L1 confirmed; Retire ends every process that carries the explainer's launch markers, and the explainer's seat server, which inherits those markers through its forwarder, is one of the processes that end.",
+    "task": "261112-BUG-L14",
+    "uncommitted": true
   },
   "document": "docs/guides/review-page-and-explainer.md",
   "id": "DPD-PMZ21Z",
@@ -136,7 +136,7 @@
       "path": "mcp/src/agents_remember/canvas/review-presenter.md"
     },
     {
-      "blob": "6b6b5bcc16b8e1f874cae855057079820f53ebaa",
+      "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_explainer_host.py"
     },
@@ -327,20 +327,32 @@
         "path": "mcp/src/agents_remember/mcp/registration/explainer_tools.py"
       },
       "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "2ae0638d1795363f3720d48ac449c9f2df179c09",
+        "content": "sha256:7621da33b055ec6082c970076b55f89edd52ccef4ca6296a3b966900e116cf76",
+        "locator": {
+          "kind": "symbol",
+          "name": "end_processes"
+        },
+        "path": "mcp/src/agents_remember/canvas/explainer_state.py"
+      },
+      "heading": "Retire the explainer",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
+        "content": "sha256:c7a6dde00df7e3e295aa2c9cb7679c67d075358b17f44fee6333c2cc42969260",
+        "locator": {
+          "kind": "symbol",
+          "name": "_launch_env"
+        },
+        "path": "mcp/src/agents_remember/cli/paseo_explainer_host.py"
+      },
+      "heading": "Retire the explainer",
+      "kind": "anchor"
     }
-  ],
-  "writer": {
-    "at": "2026-12-01T01:41:43+01:00",
-    "by": "agent",
-    "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-17",
-    "effort": "unknown",
-    "harness": "hermes",
-    "model": "opencode-go:deepseek-v4.1-flash",
-    "role": "curator",
-    "seat": "4ee62efa-f33d-400f-85e6-bc9ca24e68e7",
-    "task": "261125-DEP",
-    "unknown": {
-      "effort": "the launch receipt does not hold the effort"
-    }
-  }
+  ]
 }

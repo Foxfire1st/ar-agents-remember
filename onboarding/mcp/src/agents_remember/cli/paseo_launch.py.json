@@ -4,7 +4,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
+        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
         "content": "sha256:a685eb497828defe10452def100b63f3cf707e2fbfa0d7c9e4edf53bcf2fdb50",
         "locator": {
           "kind": "symbol",
@@ -22,7 +22,7 @@
     },
     {
       "anchor": {
-        "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
+        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
         "content": "sha256:ff5daff4dd37ba2cddd3058ae438a18152c47935c27eb0a088e81d744b00ff25",
         "locator": {
           "kind": "symbol",
@@ -40,7 +40,7 @@
     },
     {
       "anchor": {
-        "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
+        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
         "content": "sha256:98c152e6a21d39f762c75d2c1b99ced73a8efca43d56e73a1864df8efa558d99",
         "locator": {
           "kind": "symbol",
@@ -58,8 +58,8 @@
     },
     {
       "anchor": {
-        "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
-        "content": "sha256:ce91d15f428c893c8331e6fe963ba4cf8a277783be36f85032ffdacd4e4f3d74",
+        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+        "content": "sha256:5520d20e590b94a184d6ceee22f2c3587616c0d8363f72c0a9b2ecbde0d8c2fa",
         "locator": {
           "kind": "file"
         }
@@ -75,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
+        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
         "content": "sha256:8107b8e0c3d245051f7a36f9093ae6b6b6be7a4ef7826d023a7c9b7967845ecf",
         "locator": {
           "kind": "symbol",
@@ -93,7 +93,25 @@
     },
     {
       "anchor": {
-        "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
+        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+        "content": "sha256:6f76cd29ed2b559521ec5897324c5c6f1c0e46d07017c9179db89446174fc0aa",
+        "locator": {
+          "kind": "symbol",
+          "name": "planned_serving"
+        }
+      },
+      "id": "RLZ-87YEDZ",
+      "invariant": "INV-2CGGW5",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 9, the receipts",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Reads the plan from a command alone: this product's forwarder is `seat server`, its plain module `own server`, any other command `unknown`.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
         "content": "sha256:a82b0108b65417661402d17fbb334d7b33c48fbd13fc9ee36116f7599d0216ab",
         "locator": {
           "kind": "symbol",
@@ -111,7 +129,7 @@
     },
     {
       "anchor": {
-        "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
+        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
         "content": "sha256:dc8d3435354a13b5726e7fce39e7cd546d827ec13f8820633739f55fdf4a8749",
         "locator": {
           "kind": "symbol",
@@ -129,7 +147,25 @@
     },
     {
       "anchor": {
-        "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
+        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+        "content": "sha256:d35fa066cd72a7ec32b1ff6ac0427642978b6680d4b78c7441ff8bc7e65657c0",
+        "locator": {
+          "kind": "symbol",
+          "name": "UNKNOWN_COMMAND_REASON"
+        }
+      },
+      "id": "RLZ-8SGJD1",
+      "invariant": "INV-2CGGW5",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 9, the receipts",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "The reason a receipt writes beside `unknown`: the applied command is neither this product's forwarder nor its plain server.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
         "content": "sha256:dc8d3435354a13b5726e7fce39e7cd546d827ec13f8820633739f55fdf4a8749",
         "locator": {
           "kind": "symbol",
@@ -147,12 +183,30 @@
     },
     {
       "anchor": {
-        "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
+        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+        "content": "sha256:341936375ec570d34356178b872880d84b052f58349188f42fc6354aeea3b16e",
+        "locator": {
+          "kind": "symbol",
+          "name": "forwarder_file"
+        }
+      },
+      "id": "RLZ-AHP1QN",
+      "invariant": "INV-C8SVFY",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 1",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Names the forwarder as a file below the launching build's source root, so the harness runs that build's forwarder by its path and no package import decides which forwarder runs.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
         "content": "sha256:66cbd3e374e81718d46e14824061905ab7d785aa33422b3fa584e6d96899973b",
         "locator": {
-          "end": 567,
+          "end": 610,
           "kind": "line_range",
-          "start": 556
+          "start": 599
         }
       },
       "id": "RLZ-BRK9VA",
@@ -166,7 +220,7 @@
     },
     {
       "anchor": {
-        "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
+        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
         "content": "sha256:dc8d3435354a13b5726e7fce39e7cd546d827ec13f8820633739f55fdf4a8749",
         "locator": {
           "kind": "symbol",
@@ -184,7 +238,7 @@
     },
     {
       "anchor": {
-        "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
+        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
         "content": "sha256:8107b8e0c3d245051f7a36f9093ae6b6b6be7a4ef7826d023a7c9b7967845ecf",
         "locator": {
           "kind": "symbol",
@@ -202,7 +256,7 @@
     },
     {
       "anchor": {
-        "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
+        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
         "content": "sha256:dc8d3435354a13b5726e7fce39e7cd546d827ec13f8820633739f55fdf4a8749",
         "locator": {
           "kind": "symbol",
@@ -220,8 +274,8 @@
     },
     {
       "anchor": {
-        "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
-        "content": "sha256:bb5f95ed4aa40134659f1b481854cfdb2c08726f5de6f52d4bf1c4b03b5eb3dc",
+        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+        "content": "sha256:bf0a4d22030f487d0430719370535a0a1d9b7be7ef9010e43c123be3b2f0f1ca",
         "locator": {
           "kind": "symbol",
           "name": "tool_server_definition"
@@ -233,12 +287,12 @@
         "handoffEntry": "L183-browser-module-carry",
         "leaf": "260928-MIK-L183"
       },
-      "rationale": "The definition copies only nonempty supplied values from that register into the server environment without substituting an installation.",
+      "rationale": "The definition copies only nonempty supplied values from that register into the forwarder's environment, which the forwarder hands unchanged to the seat server it starts or to its own fallback server, without substituting an installation.",
       "role": "propagation-persistence"
     },
     {
       "anchor": {
-        "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
+        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
         "content": "sha256:ff5daff4dd37ba2cddd3058ae438a18152c47935c27eb0a088e81d744b00ff25",
         "locator": {
           "kind": "symbol",
@@ -256,7 +310,7 @@
     },
     {
       "anchor": {
-        "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
+        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
         "content": "sha256:66cbd3e374e81718d46e14824061905ab7d785aa33422b3fa584e6d96899973b",
         "locator": {
           "kind": "symbol",
@@ -274,7 +328,7 @@
     },
     {
       "anchor": {
-        "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
+        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
         "content": "sha256:a82b0108b65417661402d17fbb334d7b33c48fbd13fc9ee36116f7599d0216ab",
         "locator": {
           "kind": "symbol",
@@ -292,7 +346,7 @@
     },
     {
       "anchor": {
-        "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
+        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
         "content": "sha256:ced19ea6b174f056a8a1a08c19beae94f6b0d78ab2659cc9b98e33781f3681e4",
         "locator": {
           "kind": "symbol",
@@ -310,8 +364,8 @@
     },
     {
       "anchor": {
-        "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
-        "content": "sha256:bb5f95ed4aa40134659f1b481854cfdb2c08726f5de6f52d4bf1c4b03b5eb3dc",
+        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+        "content": "sha256:bf0a4d22030f487d0430719370535a0a1d9b7be7ef9010e43c123be3b2f0f1ca",
         "locator": {
           "kind": "symbol",
           "name": "tool_server_definition"
@@ -323,12 +377,30 @@
         "handoffEntry": "PNT-R04@v1 §1 / F1",
         "leaf": "260928-MIK-L90"
       },
-      "rationale": "Builds stdio definition from the launching interpreter, source package and exact settings.",
+      "rationale": "Builds the one stdio definition: the launching interpreter runs this build's forwarder file isolated (-I -S) with --seat <agent id> and --config <the exact settings file>, with the source package path and the carried variables in its environment.",
       "role": "primary-authority"
     },
     {
       "anchor": {
-        "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
+        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+        "content": "sha256:48948bccd36f8e9187fcfecbf4a6a122bef0bd005a7a59336c66aa4819c16c32",
+        "locator": {
+          "kind": "symbol",
+          "name": "applied_to_agent"
+        }
+      },
+      "id": "RLZ-KS72MZ",
+      "invariant": "INV-2CGGW5",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 9, the receipts",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Writes `toolServer` into the receipt of a launch whose provider takes a tool server: the command and environment the call applies, `plannedServing` read from that command by `planned_serving`, and `plannedServingReason` beside `unknown`. A held seat's receipt is rewritten from the call it opened with when its opening retries, so a seat an earlier build queued names the plan of that build's command. A provider that takes no tool server gets `applied: false` and no plan.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
         "content": "sha256:de784e5d3fb71ae32154fee207ffdb165e7b6ade06c310b3621167a96bdf0b7b",
         "locator": {
           "kind": "symbol",
@@ -346,7 +418,25 @@
     },
     {
       "anchor": {
-        "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
+        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+        "content": "sha256:4a01d46f1eba237fc02ccf03f943568719ccd4f37d995b80442180b7e4cb2980",
+        "locator": {
+          "kind": "symbol",
+          "name": "PLANNED_SERVING"
+        }
+      },
+      "id": "RLZ-M2RGDQ",
+      "invariant": "INV-2CGGW5",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 9, the receipts",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "States in one place the plan of this build's definition, `seat server`, from the closed set `PlannedServing`.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
         "content": "sha256:b23b5a34c786635449ee1f046d515494ee161ef24d4367d029d5cf01b1609f88",
         "locator": {
           "kind": "symbol",
@@ -364,7 +454,7 @@
     },
     {
       "anchor": {
-        "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
+        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
         "content": "sha256:dc8d3435354a13b5726e7fce39e7cd546d827ec13f8820633739f55fdf4a8749",
         "locator": {
           "kind": "symbol",
@@ -382,7 +472,25 @@
     },
     {
       "anchor": {
-        "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
+        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+        "content": "sha256:bf0a4d22030f487d0430719370535a0a1d9b7be7ef9010e43c123be3b2f0f1ca",
+        "locator": {
+          "kind": "symbol",
+          "name": "tool_server_definition"
+        }
+      },
+      "id": "RLZ-NKZRP8",
+      "invariant": "INV-C8SVFY",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 1",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Builds the one definition, and no provider is among its inputs: the interpreter in isolated mode (`-I -S`), the forwarder's file, `--seat` with the agent id, `--config` with the settings file, and the environment for the server that the forwarder starts.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
         "content": "sha256:8107b8e0c3d245051f7a36f9093ae6b6b6be7a4ef7826d023a7c9b7967845ecf",
         "locator": {
           "kind": "symbol",
@@ -400,7 +508,7 @@
     },
     {
       "anchor": {
-        "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
+        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
         "content": "sha256:a685eb497828defe10452def100b63f3cf707e2fbfa0d7c9e4edf53bcf2fdb50",
         "locator": {
           "kind": "symbol",
@@ -418,7 +526,7 @@
     },
     {
       "anchor": {
-        "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
+        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
         "content": "sha256:a685eb497828defe10452def100b63f3cf707e2fbfa0d7c9e4edf53bcf2fdb50",
         "locator": {
           "kind": "symbol",
@@ -436,7 +544,7 @@
     },
     {
       "anchor": {
-        "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
+        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
         "content": "sha256:dc8d3435354a13b5726e7fce39e7cd546d827ec13f8820633739f55fdf4a8749",
         "locator": {
           "kind": "symbol",
@@ -454,7 +562,25 @@
     },
     {
       "anchor": {
-        "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
+        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+        "content": "sha256:dc8d3435354a13b5726e7fce39e7cd546d827ec13f8820633739f55fdf4a8749",
+        "locator": {
+          "kind": "symbol",
+          "name": "build_launch_call"
+        }
+      },
+      "id": "RLZ-SJA3AH",
+      "invariant": "INV-C8SVFY",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 1",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Puts the definition into the host's create call only when the runtime reports that the provider accepts tool servers, so a provider that takes none receives no `mcpServers` entry.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
         "content": "sha256:dc8d3435354a13b5726e7fce39e7cd546d827ec13f8820633739f55fdf4a8749",
         "locator": {
           "kind": "symbol",
@@ -469,6 +595,24 @@
       },
       "rationale": "modeId and featureValues are in agent creation, so a first edit cannot race a later mode-setting call; this also accounts for the received L48 initial-mode authority.",
       "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+        "content": "sha256:bf0a4d22030f487d0430719370535a0a1d9b7be7ef9010e43c123be3b2f0f1ca",
+        "locator": {
+          "kind": "symbol",
+          "name": "tool_server_definition"
+        }
+      },
+      "id": "RLZ-Y6Q2HF",
+      "invariant": "INV-4ZDDA6",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 2, the started server",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Carries the seat's binding variables and the variables a launch carries in the definition's environment, which the harness gives the forwarder and the forwarder passes on to the server.",
+      "role": "propagation-persistence"
     }
   ],
   "references": {
@@ -477,8 +621,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
-            "content": "sha256:bb5f95ed4aa40134659f1b481854cfdb2c08726f5de6f52d4bf1c4b03b5eb3dc",
+            "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+            "content": "sha256:bf0a4d22030f487d0430719370535a0a1d9b7be7ef9010e43c123be3b2f0f1ca",
             "locator": {
               "kind": "symbol",
               "name": "tool_server_definition"
@@ -493,12 +637,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
+            "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
             "content": "sha256:dc8d3435354a13b5726e7fce39e7cd546d827ec13f8820633739f55fdf4a8749",
             "locator": {
-              "end": 480,
-              "kind": "line_range",
-              "start": 416
+              "kind": "symbol",
+              "name": "build_launch_call"
             }
           },
           "kind": "code"
@@ -510,24 +653,22 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
-            "content": "sha256:40e6ba044aecc821e0c17344e614ff65da6f7a78df11aef4c90d46423107243d",
+            "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+            "content": "sha256:b86f458a87089982dead7b7cf740d82dc6f03de8f87762a0bfdc37726522a35b",
             "locator": {
-              "end": 74,
-              "kind": "line_range",
-              "start": 68
+              "kind": "symbol",
+              "name": "RECOVERY_NOTE_LIMIT"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
+            "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
             "content": "sha256:a82b0108b65417661402d17fbb334d7b33c48fbd13fc9ee36116f7599d0216ab",
             "locator": {
-              "end": 306,
-              "kind": "line_range",
-              "start": 267
+              "kind": "symbol",
+              "name": "recovery_note"
             }
           },
           "kind": "code"
@@ -539,36 +680,34 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
-            "content": "sha256:887738f2dad83b76f8360c013dcdc425912b7b8584be5d6efeba4f1ef5985c40",
-            "locator": {
-              "end": 480,
-              "kind": "line_range",
-              "start": 460
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
+            "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
             "content": "sha256:ced19ea6b174f056a8a1a08c19beae94f6b0d78ab2659cc9b98e33781f3681e4",
             "locator": {
-              "end": 553,
-              "kind": "line_range",
-              "start": 529
+              "kind": "symbol",
+              "name": "exclusion_applied_agent"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
+            "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
             "content": "sha256:66cbd3e374e81718d46e14824061905ab7d785aa33422b3fa584e6d96899973b",
             "locator": {
-              "end": 567,
+              "kind": "symbol",
+              "name": "agent_create_input"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+            "content": "sha256:887738f2dad83b76f8360c013dcdc425912b7b8584be5d6efeba4f1ef5985c40",
+            "locator": {
+              "end": 523,
               "kind": "line_range",
-              "start": 556
+              "start": 503
             }
           },
           "kind": "code"
@@ -576,12 +715,12 @@
       ]
     },
     "13": {
-      "note": "`LaunchOutcome` carries `binding_confirmation` and `effective_launch_call`, `LaunchExecutionPolicy` configures `create` vs `open-held` confirmation, and `run_launch_call` delegates post-`before_create` execution to `role_launch_confirmation.execute_confirmed_launch`. \\",
+      "note": "`LaunchOutcome` carries `binding_confirmation` and `effective_launch_call`, `LaunchExecutionPolicy` configures `create` vs `open-held` confirmation, and `run_launch_call` delegates post-`before_create` execution to `role_launch_confirmation.execute_confirmed_launch`. \\[13]\n\nAnchor: \"mcp/src/agents_remember/cli/paseo_launch.py\"; \"mcp/src/agents_remember/cli/role_launch_confirmation.py\"",
       "targets": [
         {
           "anchor": {
-            "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
-            "content": "sha256:ce91d15f428c893c8331e6fe963ba4cf8a277783be36f85032ffdacd4e4f3d74",
+            "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+            "content": "sha256:5520d20e590b94a184d6ceee22f2c3587616c0d8363f72c0a9b2ecbde0d8c2fa",
             "locator": {
               "kind": "file"
             }
@@ -590,10 +729,144 @@
         },
         {
           "anchor": {
-            "blob": "38b359054b75ab860bf8f3c1da8523ac71881983",
-            "content": "sha256:4c838aa8cb0607d6b1058d2a963477b2b7e0cd22b5b5a902ace1f6d69d5ce039",
+            "blob": "a5b851bd8516e6c4252be42a47c05fcbea0f5a48",
+            "content": "sha256:8fed2c916b4f94e5a17c3beb71f1ca017c8db7880d773081bdb7373ad647c34f",
             "locator": {
               "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "14": {
+      "note": "The definition runs this build's forwarder isolated with the seat id and the settings file, and keeps the source path variable, carried variables and binding in its environment.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+            "content": "sha256:bf0a4d22030f487d0430719370535a0a1d9b7be7ef9010e43c123be3b2f0f1ca",
+            "locator": {
+              "kind": "symbol",
+              "name": "tool_server_definition"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+            "content": "sha256:341936375ec570d34356178b872880d84b052f58349188f42fc6354aeea3b16e",
+            "locator": {
+              "kind": "symbol",
+              "name": "forwarder_file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "15": {
+      "note": "A receipt's applied tool server names the plan that `planned_serving` reads from the applied command, with `UNKNOWN_COMMAND_REASON` beside `unknown`, beside the command and environment; a provider without a tool server gets `applied: false` and no plan.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+            "content": "sha256:48948bccd36f8e9187fcfecbf4a6a122bef0bd005a7a59336c66aa4819c16c32",
+            "locator": {
+              "kind": "symbol",
+              "name": "applied_to_agent"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+            "content": "sha256:d35fa066cd72a7ec32b1ff6ac0427642978b6680d4b78c7441ff8bc7e65657c0",
+            "locator": {
+              "kind": "symbol",
+              "name": "UNKNOWN_COMMAND_REASON"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "16": {
+      "note": "`planned_serving` maps this product's forwarder file to `seat server`, the plain module to `own server` and every other command to `unknown`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+            "content": "sha256:6f76cd29ed2b559521ec5897324c5c6f1c0e46d07017c9179db89446174fc0aa",
+            "locator": {
+              "kind": "symbol",
+              "name": "planned_serving"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "17": {
+      "note": "The seat server's socket is named from the socket folder, the seat, the settings file and the loaded build identity.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+            "content": "sha256:02f0aeadbac65261d7aebe1ebdc6cd8ca7525da85855bcf23f919cbe8c0e470f",
+            "locator": {
+              "kind": "symbol",
+              "name": "_this_build"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat_server.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "18": {
+      "note": "A launch's tool-server definition starts one server for two threads of the seat, which answers as `seat server` with the launch's binding.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f3b85c5bd4564f250c3c62f4f64e6925d6e1b404",
+            "content": "sha256:4f3c4e4f0d2bc7782c3c5f6fbc1686c4e032262ad67f76317905a37149cdd2a1",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_definition_starts_this_builds_tool_server_which_reports_source_and_binding"
+            },
+            "path": "mcp/tests/test_paseo_tool_server_start.py"
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "19": {
+      "note": "A held seat's opening that retries rewrites its receipt through `applied_to_agent` from the call it opened with.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f5f04c0366a1785dccd507682e2f74178f69f23e",
+            "content": "sha256:5f29080ea66f81ac788d84e517b4bcb5ba93ce1c9b3f4c62fee02e05f12784c5",
+            "locator": {
+              "kind": "symbol",
+              "name": "apply_held_open_confirmation"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f5f04c0366a1785dccd507682e2f74178f69f23e",
+            "content": "sha256:32e443a4f6308313dbc90ca189fe74ac210e927d18a3149ccad117dab00a2040",
+            "locator": {
+              "end": 750,
+              "kind": "line_range",
+              "start": 736
             },
             "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
           },
@@ -606,12 +879,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
+            "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
             "content": "sha256:dc8d3435354a13b5726e7fce39e7cd546d827ec13f8820633739f55fdf4a8749",
             "locator": {
-              "end": 480,
-              "kind": "line_range",
-              "start": 416
+              "kind": "symbol",
+              "name": "build_launch_call"
             }
           },
           "kind": "code"
@@ -623,12 +895,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
-            "content": "sha256:7fe9f47637dc74c2f9eb2bf08459170749a826fbcdea86824b20421693fccff8",
+            "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+            "content": "sha256:8107b8e0c3d245051f7a36f9093ae6b6b6be7a4ef7826d023a7c9b7967845ecf",
             "locator": {
-              "end": 709,
-              "kind": "line_range",
-              "start": 627
+              "kind": "symbol",
+              "name": "run_launch_call"
             }
           },
           "kind": "code"
@@ -636,16 +907,15 @@
       ]
     },
     "6": {
-      "note": "Checks interpreter, -P module invocation, source, selected settings and single canonical server definition.\n\nAnchor: `ToolServerDefinitionTests.test_the_definition_starts_this_builds_tool_server_with_its_source_and_settings`",
+      "note": "Checks interpreter, isolated forwarder invocation with the seat id, source path variable, selected settings and single canonical server definition.",
       "targets": [
         {
           "anchor": {
-            "blob": "725c3ee3e512ebf727784c26042c7a648825ad2b",
-            "content": "sha256:2c1fa5fc562c7174dcaa4c45db2c0e143648ee7d6dbe903ec304e5a00fbd5ec0",
+            "blob": "fcd864dc08f5eb667d0454d0f51c78f48d090386",
+            "content": "sha256:7b0e0cd1fca05f209e23f9e74fb149939abbb4e92a59e01b5570251be3969252",
             "locator": {
-              "end": 203,
-              "kind": "line_range",
-              "start": 129
+              "kind": "symbol",
+              "name": "test_the_definition_starts_this_builds_tool_server_with_its_source_and_settings"
             },
             "path": "mcp/tests/test_paseo_agent_tools.py"
           },
@@ -654,16 +924,15 @@
       ]
     },
     "7": {
-      "note": "Starts generated stdio server and checks serving build package root and binding from selected source.\n\nAnchor: `` `test_the_definition_starts_this_builds_tool_server_which_reports_source_and_binding` ``",
+      "note": "Starts generated stdio server and checks serving build package root and binding from selected source.",
       "targets": [
         {
           "anchor": {
-            "blob": "182806c9fa54b460da7ec042b1a749630ecc8024",
-            "content": "sha256:74ee16bd81c9748a88f3a0e22f66b8fbf2e43436f6a7aa07b4fb013e815ecc90",
+            "blob": "f3b85c5bd4564f250c3c62f4f64e6925d6e1b404",
+            "content": "sha256:4f3c4e4f0d2bc7782c3c5f6fbc1686c4e032262ad67f76317905a37149cdd2a1",
             "locator": {
-              "end": 128,
-              "kind": "line_range",
-              "start": 63
+              "kind": "symbol",
+              "name": "test_the_definition_starts_this_builds_tool_server_which_reports_source_and_binding"
             },
             "path": "mcp/tests/test_paseo_tool_server_start.py"
           },
@@ -676,8 +945,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "725c3ee3e512ebf727784c26042c7a648825ad2b",
-            "content": "sha256:9bdb230edbe726c57a52a7c79a18b857db6125a5ae69bbb60045efbad7cbdafb",
+            "blob": "fcd864dc08f5eb667d0454d0f51c78f48d090386",
+            "content": "sha256:e19bca700a51f3dd623a914fd923b6bd9d64805552be32f39e99f4ae3715e8ce",
             "locator": {
               "kind": "file"
             },
@@ -692,24 +961,22 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
-            "content": "sha256:7e3ab3bd4c80561f0f210d96ef771c443d58c32765c6a3d91c6d4b99b42906b4",
+            "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+            "content": "sha256:a685eb497828defe10452def100b63f3cf707e2fbfa0d7c9e4edf53bcf2fdb50",
             "locator": {
-              "end": 88,
-              "kind": "line_range",
-              "start": 82
+              "kind": "symbol",
+              "name": "_CARRIED_VARIABLES"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
-            "content": "sha256:bb5f95ed4aa40134659f1b481854cfdb2c08726f5de6f52d4bf1c4b03b5eb3dc",
+            "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+            "content": "sha256:bf0a4d22030f487d0430719370535a0a1d9b7be7ef9010e43c123be3b2f0f1ca",
             "locator": {
-              "end": 258,
-              "kind": "line_range",
-              "start": 231
+              "kind": "symbol",
+              "name": "tool_server_definition"
             }
           },
           "kind": "code"

@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "a4f026f8fda8838d20b19dae774506d1a8b3d24b",
-    "commit": "29195b213c2b2065cee45958b650e07b76cf2aa3",
+    "codeTree": "94f115b3692a1d775ccb4c815b452961df1606b9",
+    "commit": "2a7ee4d8a89ae6015421b5995d00a97fc8d7de66",
     "role": "curator",
-    "statement": "Audited scripts/pnt_sandbox/README.md against L11 candidate tree a4f026f8 after bootstrap-mcp-venv.sh added post-transaction languages warm; sandbox README remains accurate.",
-    "task": "261112-KNO-L11",
+    "statement": "scripts/pnt_sandbox/README.md holds at the L14 candidate: stop proves a seat server by its serve.py command line on the sandbox settings and its listening .tmp socket, gives it SIGTERM with 15 seconds before SIGKILL, fails while one runs, and reset deletes nothing then.",
+    "task": "261112-BUG-L14",
     "uncommitted": true
   },
   "document": "scripts/pnt_sandbox/README.md",
@@ -17,7 +17,7 @@
     "leaf": "261112-BUG-L33",
     "task": "261112-BUG"
   },
-  "revision": 2,
+  "revision": 3,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -34,17 +34,186 @@
       "blob": "2ff86b1f520e1e134b2495685423cef3df3a65ef",
       "kind": "file",
       "path": "scripts/bootstrap-mcp-venv.sh"
+    },
+    {
+      "anchor": {
+        "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+        "content": "sha256:e9b1ccb49e51582fa55eddaa76c2187d8f9fe10c16f375330abe3afe22fd3e23",
+        "locator": {
+          "kind": "symbol",
+          "name": "folder_candidates"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/place.py"
+      },
+      "heading": "PNT sandbox",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "20e36c36a24a9b3c21f386a3f3a29c12da2ccffa",
+        "content": "sha256:8b038e969dcea505127536ce1aa639e73bbdd9d5d41a21c9c6d84b5f3844d593",
+        "locator": {
+          "kind": "symbol",
+          "name": "seat_servers"
+        },
+        "path": "scripts/pnt_sandbox/record.py"
+      },
+      "heading": "Processes",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "20e36c36a24a9b3c21f386a3f3a29c12da2ccffa",
+        "content": "sha256:d15dbaeccf45bc7bd934992eaa3a6c2f14bdea7449c5716a26be21b27b1356c2",
+        "locator": {
+          "kind": "symbol",
+          "name": "_seat_server_options"
+        },
+        "path": "scripts/pnt_sandbox/record.py"
+      },
+      "heading": "Processes",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:ef4982ed3909ef36cc3d5f6fc213646a12e40220a219edbfb971efb5fd662673",
+        "locator": {
+          "kind": "symbol",
+          "name": "spawn"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/forwarder.py"
+      },
+      "heading": "Processes",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+        "content": "sha256:63d37084776df1147981bfa5f95ac30f6db986b3af95876c6756b554284fdfb5",
+        "locator": {
+          "kind": "symbol",
+          "name": "IDLE_SECONDS"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat_server.py"
+      },
+      "heading": "Processes",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "c559ade315dcfaaafb535386300f527d0b0376ec",
+        "content": "sha256:8f3f6e0a5870320261c305ceb7d507177fc1b8629a280924f568cb2d604f6a5b",
+        "locator": {
+          "kind": "symbol",
+          "name": "_stop_seat_servers"
+        },
+        "path": "scripts/pnt_sandbox/commands.py"
+      },
+      "heading": "Processes",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "c559ade315dcfaaafb535386300f527d0b0376ec",
+        "content": "sha256:ef7e376d22c14ae0ba45d03b321bd3f76f413924325617a48d7f1ac2f6f02879",
+        "locator": {
+          "kind": "symbol",
+          "name": "SEAT_SERVER_GRACE_SECONDS"
+        },
+        "path": "scripts/pnt_sandbox/commands.py"
+      },
+      "heading": "Processes",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "c559ade315dcfaaafb535386300f527d0b0376ec",
+        "content": "sha256:c47b35ddfb908ec4256c51abfcded8cf646b9d816e0166761b8bdda2efb1a8a3",
+        "locator": {
+          "kind": "symbol",
+          "name": "reset"
+        },
+        "path": "scripts/pnt_sandbox/commands.py"
+      },
+      "heading": "Processes",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+        "content": "sha256:51d3c2c4f5577d1f1f855574fac6ee8968cfd014d42df06f55c52f6e2b756223",
+        "locator": {
+          "kind": "symbol",
+          "name": "socket_path"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/place.py"
+      },
+      "heading": "Processes",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+        "content": "sha256:9788cdb26f227e996b6223b6728e6a26a1c6a4fb67c0f274491c655b22824c57",
+        "locator": {
+          "kind": "symbol",
+          "name": "sweep"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/place.py"
+      },
+      "heading": "Processes",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+        "content": "sha256:bf0a4d22030f487d0430719370535a0a1d9b7be7ef9010e43c123be3b2f0f1ca",
+        "locator": {
+          "kind": "symbol",
+          "name": "tool_server_definition"
+        },
+        "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+      },
+      "heading": "Environment",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+        "content": "sha256:7d29983eb0be0083aec6fe3051acd5d1199012885099b8d7c49f0bb54cb7e4a1",
+        "locator": {
+          "kind": "symbol",
+          "name": "socket_folder"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/place.py"
+      },
+      "heading": "Writes outside the sandbox that the sandbox cannot prevent",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "20e36c36a24a9b3c21f386a3f3a29c12da2ccffa",
+        "content": "sha256:80e6623a18de8f9c0239b681b69eda8e983033c690d4fdd9b503638fa99ed4d6",
+        "locator": {
+          "kind": "symbol",
+          "name": "_listens_as_seat_server"
+        },
+        "path": "scripts/pnt_sandbox/record.py"
+      },
+      "heading": "Processes",
+      "kind": "anchor"
     }
   ],
   "writer": {
-    "at": "2026-11-27T21:03:08+01:00",
+    "at": "2026-12-01T04:46:27+01:00",
     "by": "agent",
     "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261112-KNO-L11",
-    "model": "gemini-4-neon-high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
     "role": "curator",
-    "seat": "c9c2f2d2-1ee8-5762-8204-92ac38c65042",
-    "task": "261112-KNO"
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
   }
 }

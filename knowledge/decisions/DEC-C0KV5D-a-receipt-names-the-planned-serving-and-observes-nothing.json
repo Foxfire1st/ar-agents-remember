@@ -1,0 +1,93 @@
+{
+  "admission": {
+    "criteria": [
+      "real_alternatives",
+      "constrains_future_work"
+    ],
+    "justification": "An observation field holding prose was weighed and rejected, and the choice binds every receipt that describes a seat's tool server."
+  },
+  "alternatives": [
+    {
+      "option": "The receipt names the plan in a field whose name says so, plannedServing, from the closed set seat server, own server and unknown, with plannedServingReason beside unknown; the real way is read from server_info and, for a fallback, from its reason in the seat-serving record.",
+      "reason": "It states only what the receipt can know when it is written, and the true picture per session is already in server_info.",
+      "status": "chosen"
+    },
+    {
+      "option": "A field named as an observation (observed) that holds a sentence about how the seat is served.",
+      "reason": "A receipt cannot observe the serving, and a key named observed with prose in it would look like a reading.",
+      "reconsider_when": "The host reports the tool-server definition that a seat's thread actually runs, so that a receipt could record an observation.",
+      "status": "rejected"
+    }
+  ],
+  "consequences": [
+    "An adopted seat takes its command from its creation provenance where that exists; a seat from before the seat server records its plain command as own server; without a record the plan is unknown, with the requested command beside it as requestedCommand."
+  ],
+  "context": "The launch receipt, a held seat's receipt and the explainer seat's provenance are written before any thread of the seat has run, and the host reports no tool-server definition. A receipt therefore cannot observe how the seat's threads are served.",
+  "decider": "The Architect (task decision log, 2026-11-23T15:47:52Z, V2-F06).",
+  "id": "DEC-C0KV5D",
+  "links": [
+    {
+      "relation": "explains",
+      "target": "INV-2CGGW5"
+    },
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+        "content": "sha256:82385ab17a2edc74621b12f17321236ece9be5fa6f832638bb0c62d8e5c2603d",
+        "locator": {
+          "kind": "symbol",
+          "name": "PlannedServing"
+        },
+        "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+      }
+    },
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
+        "content": "sha256:260837ac5e3ae1d76783b51768ff4569586aab8aa1e8241f1057e45b25650a36",
+        "locator": {
+          "kind": "symbol",
+          "name": "PaseoExplainerHost._held_tool_server"
+        },
+        "path": "mcp/src/agents_remember/cli/paseo_explainer_host.py"
+      }
+    },
+    {
+      "relation": "explains",
+      "target": {
+        "id": "BUG-R14",
+        "packet": "requirements/BUG-R14-v2-one-tool-server-per-seat.md",
+        "task": {
+          "path": "261112_bug-fixes-and-issue-tracking",
+          "repository": "agents-remember"
+        },
+        "version": "v2"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "path": "l14-v2-curation"
+    },
+    "handoffEntry": "dec-planned-serving-names-a-plan",
+    "leaf": "261112-BUG-L14",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-decision/v1",
+  "status": "active",
+  "supersedes": [],
+  "writer": {
+    "at": "2026-12-01T00:40:13+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
+  }
+}

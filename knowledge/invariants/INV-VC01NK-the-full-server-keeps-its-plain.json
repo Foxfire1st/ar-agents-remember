@@ -1,0 +1,44 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Realized in the plain server's entry, the default serving way and the seat server's work check; it prevents hand-registered agents, the sandbox's tool calls and the evaluation adapters from breaking, and keeps a seat server's start as light as a plain server's."
+  },
+  "applicability": "The plain tool server (`python -P -m agents_remember.mcp --config <settings>`) and the start of a seat server.",
+  "conditions": [
+    "The two hidden fallback options are absent from a plain start."
+  ],
+  "exclusions": [
+    "The fallback, which is the plain server started with the hidden options and declares the way `fallback`."
+  ],
+  "id": "INV-VC01NK",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_mcp_stdio_transport.py::StdioTransportTests::test_server_info_returns_over_stdio; mcp/tests/test_server_startup_imports.py::test_the_real_command_answers_initialize_and_tools_list; mcp/tests/test_server_startup_imports.py::test_discovery_loads_no_implementation_module; mcp/tests/test_pnt_sandbox.py::test_the_tool_server_receives_the_sandbox_environment; mcp/tests/test_agent_eval_adapters.py::test_paseo_native_connection_probes_build_and_applies_actor_before_message; mcp/tests/test_seat_forwarder_parts.py::test_a_seat_server_loads_for_its_start_what_a_plain_server_loads"
+      ],
+      "path": "l14-v2-curation"
+    },
+    "handoffEntry": "BUG-R14@v2 rule 11",
+    "leaf": "261112-BUG-L14",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The full server keeps its plain stdio mode and its import boundary at start, so an agent registered by hand, the sandbox's own tool calls and the evaluation adapters work unchanged, and a seat server loads for its start only its own five modules beyond what a plain server loads.",
+  "supersedes": [],
+  "title": "The plain tool server keeps its stdio mode and start-up import boundary",
+  "writer": {
+    "at": "2026-11-30T21:56:49+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
+  }
+}

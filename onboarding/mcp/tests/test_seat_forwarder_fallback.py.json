@@ -1,0 +1,458 @@
+{
+  "path": "mcp/tests/test_seat_forwarder_fallback.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "d200fd37a62532509b1eee49789f3c8d8bf6e76d",
+        "content": "sha256:460b91ca2477e233139e6b83222f5fbb177014608c9f32843f4e923a923552bd",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_server_that_cannot_be_reached_or_started_makes_the_thread_fall_back_at_once"
+        }
+      },
+      "facet": "A server that can be neither reached nor started makes the thread fall back at once.",
+      "id": "PRF-5B10FF",
+      "invariant": "INV-BSWZCR",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 5",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "d200fd37a62532509b1eee49789f3c8d8bf6e76d",
+        "content": "sha256:d0af004e7012f5abf9e018cd0bd26b8d14652eb620bf685e606e0a1ed774ff4e",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_step_that_does_not_end_makes_the_thread_fall_back_when_its_time_is_over"
+        }
+      },
+      "facet": "Each of four steps that does not end (a socket queue that stays full, a server that never greets, a folder lock that is never free, a started server that never listens) makes the thread fall back with that step's own reason once its time is over.",
+      "id": "PRF-60RYDG",
+      "invariant": "INV-X5YYNC",
+      "origin": {
+        "handoffEntry": "2026-11-23T02:17:08Z (1)",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "d200fd37a62532509b1eee49789f3c8d8bf6e76d",
+        "content": "sha256:bb0a1904b998b226fafe47aab9e01a9161495b8f80a03e5cf6c4794e8a82426e",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_folder_open_to_other_users_is_not_used_and_each_thread_falls_back"
+        }
+      },
+      "facet": "Each thread that falls back stands in the list as `mcp-fallback`.",
+      "id": "PRF-6E9TRB",
+      "invariant": "INV-KK7SWT",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 9, server_info and the list of running servers",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "d200fd37a62532509b1eee49789f3c8d8bf6e76d",
+        "content": "sha256:d3529124014383df84d2b7e38fa475133442cdf39d65ad6ca26c2e6f2ee2fce7",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_thread_whose_interpreter_cannot_be_started_ends_at_once_with_both_causes"
+        }
+      },
+      "facet": "A thread whose interpreter cannot be started ends at once with a non-zero code and both causes on standard error.",
+      "id": "PRF-6EQPMW",
+      "invariant": "INV-TNKAMP",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 5, a failed start",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "d200fd37a62532509b1eee49789f3c8d8bf6e76d",
+        "content": "sha256:bb0a1904b998b226fafe47aab9e01a9161495b8f80a03e5cf6c4794e8a82426e",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_folder_open_to_other_users_is_not_used_and_each_thread_falls_back"
+        }
+      },
+      "facet": "With real processes, each of three threads that fell back answers with serving way fallback and its reason, and the summary counts the three under mcp-fallback.",
+      "id": "PRF-72V7NS",
+      "invariant": "INV-A73MER",
+      "origin": {
+        "handoffEntry": "2026-11-30 sync onto 757ddbffc, server_info running servers",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "d200fd37a62532509b1eee49789f3c8d8bf6e76d",
+        "content": "sha256:bb0a1904b998b226fafe47aab9e01a9161495b8f80a03e5cf6c4794e8a82426e",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_folder_open_to_other_users_is_not_used_and_each_thread_falls_back"
+        }
+      },
+      "facet": "A known failure, a socket folder open to other users, makes each thread fall back at once.",
+      "id": "PRF-958PM8",
+      "invariant": "INV-BSWZCR",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 5",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "d200fd37a62532509b1eee49789f3c8d8bf6e76d",
+        "content": "sha256:460b91ca2477e233139e6b83222f5fbb177014608c9f32843f4e923a923552bd",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_server_that_cannot_be_reached_or_started_makes_the_thread_fall_back_at_once"
+        }
+      },
+      "facet": "The fallback's `server_info` names the cause that made the thread fall back.",
+      "id": "PRF-G9MM4E",
+      "invariant": "INV-MP02G2",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 5, the reason",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "d200fd37a62532509b1eee49789f3c8d8bf6e76d",
+        "content": "sha256:d0af004e7012f5abf9e018cd0bd26b8d14652eb620bf685e606e0a1ed774ff4e",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_step_that_does_not_end_makes_the_thread_fall_back_when_its_time_is_over"
+        }
+      },
+      "facet": "A step that does not end makes the thread fall back when its total time is over.",
+      "id": "PRF-HZ1F3Y",
+      "invariant": "INV-BSWZCR",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 5",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "d200fd37a62532509b1eee49789f3c8d8bf6e76d",
+        "content": "sha256:bb80647416ace8a2c3cf08d4e44ff2913130b7db4dc52cf7d9037a9f973d930d",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_server_that_leaves_before_its_greeting_gets_one_more_round"
+        }
+      },
+      "facet": "A server that leaves before its greeting gets one more round before the fallback.",
+      "id": "PRF-P6FTTS",
+      "invariant": "INV-BSWZCR",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 5",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "d200fd37a62532509b1eee49789f3c8d8bf6e76d",
+        "content": "sha256:8594923d1be9446c76ec47ae1ddf641ad69eb04a83efa11dd4f768b3315ee45c",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_server_of_another_forwarder_protocol_is_not_joined"
+        }
+      },
+      "facet": "A server of another forwarder protocol is not joined.",
+      "id": "PRF-T4STDW",
+      "invariant": "INV-BSWZCR",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 5",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "d200fd37a62532509b1eee49789f3c8d8bf6e76d",
+        "content": "sha256:778236c0839c384df69fc27ad79422ef343883428d6b6ab0166d0494bb4e0eee",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_build_read_that_never_returns_is_left_at_the_deadline_with_none_of_the_harness_streams"
+        }
+      },
+      "facet": "With a reader that never returns, the forwarder, one thread only, falls back at or before 15.0 s, and the harness's output ends once the forwarder is ended while a child holding all that the stuck reader held still runs.",
+      "id": "PRF-TYGDJW",
+      "invariant": "INV-N2WNZM",
+      "origin": {
+        "handoffEntry": "2026-11-23T18:56:21Z",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "d200fd37a62532509b1eee49789f3c8d8bf6e76d",
+        "content": "sha256:bb0a1904b998b226fafe47aab9e01a9161495b8f80a03e5cf6c4794e8a82426e",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_folder_open_to_other_users_is_not_used_and_each_thread_falls_back"
+        }
+      },
+      "facet": "A forwarder does not use a folder open to other users and falls back instead.",
+      "id": "PRF-W0KBBJ",
+      "invariant": "INV-85BP34",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 6",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "d200fd37a62532509b1eee49789f3c8d8bf6e76d",
+        "content": "sha256:bb0a1904b998b226fafe47aab9e01a9161495b8f80a03e5cf6c4794e8a82426e",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_folder_open_to_other_users_is_not_used_and_each_thread_falls_back"
+        }
+      },
+      "facet": "Each thread that falls back reports the way `fallback` and its reason in `server_info`, and the reason is written to the seat-serving file.",
+      "id": "PRF-Z972YM",
+      "invariant": "INV-MP02G2",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 5, the reason",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "d200fd37a62532509b1eee49789f3c8d8bf6e76d",
+        "content": "sha256:b2f6a935cce6562ad90e8db43a0956e7c366c4b079530bf3f605421cef23961a",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_thread_whose_settings_cannot_be_read_fails_cleanly"
+        }
+      },
+      "facet": "A thread whose settings cannot be read ends as a failed tool server without a hang.",
+      "id": "PRF-ZPHM3E",
+      "invariant": "INV-TNKAMP",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 5, a failed start",
+        "leaf": "261112-BUG-L14"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "The start order and the three outcomes of a failed start are the subject of the suite.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d200fd37a62532509b1eee49789f3c8d8bf6e76d",
+            "content": "sha256:c7d678c3071117a3af8916716cc41af1e2e48958b18d09b8af054a1cedb3ae70",
+            "locator": {
+              "end": 12,
+              "kind": "line_range",
+              "start": 1
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "10": {
+      "note": "A child left at the exec is reaped by the system when ignored, or stays a zombie of the fallback until the fallback ends.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d200fd37a62532509b1eee49789f3c8d8bf6e76d",
+            "content": "sha256:b7bb6b13d40e12424f5caa2621bafadfd47882a6d966a24610a3ec571643ad18",
+            "locator": {
+              "kind": "symbol",
+              "name": "_served_after_its_end"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "11": {
+      "note": "A server that leaves before its greeting gets one more round, and the first server's log is kept.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d200fd37a62532509b1eee49789f3c8d8bf6e76d",
+            "content": "sha256:bb80647416ace8a2c3cf08d4e44ff2913130b7db4dc52cf7d9037a9f973d930d",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_server_that_leaves_before_its_greeting_gets_one_more_round"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "12": {
+      "note": "A server of another forwarder protocol is not joined.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d200fd37a62532509b1eee49789f3c8d8bf6e76d",
+            "content": "sha256:8594923d1be9446c76ec47ae1ddf641ad69eb04a83efa11dd4f768b3315ee45c",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_server_of_another_forwarder_protocol_is_not_joined"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "13": {
+      "note": "The file is an `integration` member.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7fd8d8711249af360b180fcac924679aadc00c25",
+            "content": "sha256:bc6aefa8010b2dd81b24cbd2f31ba2ec4b40f39c78b412af98191ac61bfbc540",
+            "locator": {
+              "end": 827,
+              "kind": "line_range",
+              "start": 827
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "A fallback reports way `fallback`, the forwarder's own process and the same reason as the seat-serving file.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d200fd37a62532509b1eee49789f3c8d8bf6e76d",
+            "content": "sha256:2af98effd7a244aed81d307bf5438271810017e13348a1187c10cee00e9025e9",
+            "locator": {
+              "kind": "symbol",
+              "name": "_fell_back"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "A folder open to other users makes each thread fall back, counted as `mcp-fallback` servers, with no socket and one serving line per thread.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d200fd37a62532509b1eee49789f3c8d8bf6e76d",
+            "content": "sha256:bb0a1904b998b226fafe47aab9e01a9161495b8f80a03e5cf6c4794e8a82426e",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_folder_open_to_other_users_is_not_used_and_each_thread_falls_back"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "Unreadable settings end the forwarder with a non-zero code, and the servers it started end without leaving a socket.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d200fd37a62532509b1eee49789f3c8d8bf6e76d",
+            "content": "sha256:b2f6a935cce6562ad90e8db43a0956e7c366c4b079530bf3f605421cef23961a",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_thread_whose_settings_cannot_be_read_fails_cleanly"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "5": {
+      "note": "A missing interpreter ends the forwarder at once with code 1 and both causes on standard error.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d200fd37a62532509b1eee49789f3c8d8bf6e76d",
+            "content": "sha256:d3529124014383df84d2b7e38fa475133442cdf39d65ad6ca26c2e6f2ee2fce7",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_thread_whose_interpreter_cannot_be_started_ends_at_once_with_both_causes"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "6": {
+      "note": "Known failures fall back at once with the cause in the reason.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d200fd37a62532509b1eee49789f3c8d8bf6e76d",
+            "content": "sha256:460b91ca2477e233139e6b83222f5fbb177014608c9f32843f4e923a923552bd",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_server_that_cannot_be_reached_or_started_makes_the_thread_fall_back_at_once"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "7": {
+      "note": "Steps that do not end fall back no earlier than the total, and the forwarder's deadline and bind wait are 14.5 s and 5 s.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d200fd37a62532509b1eee49789f3c8d8bf6e76d",
+            "content": "sha256:d0af004e7012f5abf9e018cd0bd26b8d14652eb620bf685e606e0a1ed774ff4e",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_step_that_does_not_end_makes_the_thread_fall_back_when_its_time_is_over"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "8": {
+      "note": "A build read that never returns brings the fallback within 15 s with one forwarder thread, and the harness's output still ends.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d200fd37a62532509b1eee49789f3c8d8bf6e76d",
+            "content": "sha256:778236c0839c384df69fc27ad79422ef343883428d6b6ab0166d0494bb4e0eee",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_build_read_that_never_returns_is_left_at_the_deadline_with_none_of_the_harness_streams"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "9": {
+      "note": "The fallback's program begins in the forwarder's process no more than half a second before the total, with the inherited `SIGCHLD` disposition, after one kill of the child between, and never waits for that child.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d200fd37a62532509b1eee49789f3c8d8bf6e76d",
+            "content": "sha256:b813644dea47097323e31df77feab7db5858c9f07b0ec56e531447c60a52b01e",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_fallback_serves_by_the_deadline_with_the_child_between_ended_or_left_to_it"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

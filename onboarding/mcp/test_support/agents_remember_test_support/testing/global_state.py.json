@@ -4,8 +4,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "7493f28d33ce50d14808835aa679a7bc92f53748",
-        "content": "sha256:001cd7d69182254696cb3e8e76df5e5d3e62b13cab291082f3200eaf4f9394eb",
+        "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
+        "content": "sha256:bb56293e3793f1cf45a0ba488eaceb9a0e72ca4abf282b52b001abb6dcb245ef",
         "locator": {
           "kind": "symbol",
           "name": "PROCESS_MUTABLE_STATES"
@@ -22,12 +22,12 @@
     },
     {
       "anchor": {
-        "blob": "7493f28d33ce50d14808835aa679a7bc92f53748",
+        "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
         "content": "sha256:1265ddd815d30bd9f670e25e3b816285ec9abd5c043d19fb3ffca9d78f546ed7",
         "locator": {
-          "end": 425,
+          "end": 463,
           "kind": "line_range",
-          "start": 416
+          "start": 454
         }
       },
       "id": "RLZ-7TS022",
@@ -41,8 +41,8 @@
     },
     {
       "anchor": {
-        "blob": "7493f28d33ce50d14808835aa679a7bc92f53748",
-        "content": "sha256:001cd7d69182254696cb3e8e76df5e5d3e62b13cab291082f3200eaf4f9394eb",
+        "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
+        "content": "sha256:bb56293e3793f1cf45a0ba488eaceb9a0e72ca4abf282b52b001abb6dcb245ef",
         "locator": {
           "kind": "symbol",
           "name": "PROCESS_MUTABLE_STATES"
@@ -59,8 +59,8 @@
     },
     {
       "anchor": {
-        "blob": "7493f28d33ce50d14808835aa679a7bc92f53748",
-        "content": "sha256:001cd7d69182254696cb3e8e76df5e5d3e62b13cab291082f3200eaf4f9394eb",
+        "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
+        "content": "sha256:bb56293e3793f1cf45a0ba488eaceb9a0e72ca4abf282b52b001abb6dcb245ef",
         "locator": {
           "kind": "symbol",
           "name": "PROCESS_MUTABLE_STATES"
@@ -77,8 +77,8 @@
     },
     {
       "anchor": {
-        "blob": "7493f28d33ce50d14808835aa679a7bc92f53748",
-        "content": "sha256:001cd7d69182254696cb3e8e76df5e5d3e62b13cab291082f3200eaf4f9394eb",
+        "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
+        "content": "sha256:bb56293e3793f1cf45a0ba488eaceb9a0e72ca4abf282b52b001abb6dcb245ef",
         "locator": {
           "kind": "symbol",
           "name": "PROCESS_MUTABLE_STATES"
@@ -100,7 +100,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7493f28d33ce50d14808835aa679a7bc92f53748",
+            "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
             "content": "sha256:ffcae9eeee6545e17885b99259aff32e190c7f7246443f57580d5dc308160253",
             "locator": {
               "kind": "symbol",
@@ -112,28 +112,28 @@
       ]
     },
     "10": {
-      "note": "The closeout digest-file stats, lifecycle location cache and process-owned lifecycle operation-record memo use ordinary _clear resets between test modules.",
+      "note": "The closeout digest-file stats, lifecycle location cache and process-owned lifecycle operation-record memo use ordinary _clear resets between test modules.\n\nAnchor: `_digest_file_stats`; `_location_cache`; `_process_operation_records`",
       "targets": [
         {
           "anchor": {
-            "blob": "7493f28d33ce50d14808835aa679a7bc92f53748",
+            "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
             "content": "sha256:b22de22be79a13546d249e67b5de979ef176fc6d9cb061cbee98ef62c40ffdad",
             "locator": {
-              "end": 435,
+              "end": 473,
               "kind": "line_range",
-              "start": 431
+              "start": 469
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "7493f28d33ce50d14808835aa679a7bc92f53748",
+            "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
             "content": "sha256:870b458e5b8c769edd514627c968c6a5289200ab58d444152ebb2f4cc9e0629f",
             "locator": {
-              "end": 471,
+              "end": 509,
               "kind": "line_range",
-              "start": 462
+              "start": 500
             }
           },
           "kind": "code"
@@ -141,40 +141,40 @@
       ]
     },
     "11": {
-      "note": "The reset register discards loaded master-architect host adapters, Explainer send and build ledgers, and per-root move watches between test modules.",
+      "note": "The reset register discards loaded master-architect host adapters, Explainer send and build ledgers, and per-root move watches between test modules.\n\nAnchor: `_HOST_PORTS`; `_IN_FLIGHT_SENDS`; `_BUILD_STATES`; `_WATCHES`",
       "targets": [
         {
           "anchor": {
-            "blob": "7493f28d33ce50d14808835aa679a7bc92f53748",
+            "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
             "content": "sha256:1e0250c9e087e4c45a1bfda1dcaf47329ce093a472fe6d5ddac344fd32ba23e7",
             "locator": {
-              "end": 162,
+              "end": 188,
               "kind": "line_range",
-              "start": 158
+              "start": 184
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "7493f28d33ce50d14808835aa679a7bc92f53748",
+            "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
             "content": "sha256:1f3b97942e0d821d2fd0af51a07f246814b4b3b6ac602877a05f47eb0156ca54",
             "locator": {
-              "end": 219,
+              "end": 245,
               "kind": "line_range",
-              "start": 210
+              "start": 236
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "7493f28d33ce50d14808835aa679a7bc92f53748",
+            "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
             "content": "sha256:a29c11eb2f4bbfd563f3f47e204c9476a2f69c46715c5414b189234884110a20",
             "locator": {
-              "end": 404,
+              "end": 442,
               "kind": "line_range",
-              "start": 400
+              "start": 438
             }
           },
           "kind": "code"
@@ -182,16 +182,16 @@
       ]
     },
     "13": {
-      "note": "The reset register clears `canvas.kit_references._js_language` with `_clear_cache` between test modules to forget loaded JavaScript grammar memoization.",
+      "note": "The reset register clears `canvas.kit_references._js_language` with `_clear_cache` between test modules to forget loaded JavaScript grammar memoization.\n\nAnchor: `_js_language`",
       "targets": [
         {
           "anchor": {
-            "blob": "7493f28d33ce50d14808835aa679a7bc92f53748",
+            "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
             "content": "sha256:863cc578fe0511007949107ae9a30bede64480a910e0584dd6b2bb320ba074ce",
             "locator": {
-              "end": 239,
+              "end": 265,
               "kind": "line_range",
-              "start": 234
+              "start": 260
             }
           },
           "kind": "code"
@@ -199,15 +199,59 @@
       ]
     },
     "14": {
-      "note": "The register also forgets `PAGE_READS` held opens and `OPEN_OBSERVATIONS` page streams between test modules. [14]",
+      "note": "The register also forgets `PAGE_READS` held opens and `OPEN_OBSERVATIONS` page streams between test modules.",
       "targets": [
         {
           "anchor": {
-            "blob": "7493f28d33ce50d14808835aa679a7bc92f53748",
-            "content": "sha256:001cd7d69182254696cb3e8e76df5e5d3e62b13cab291082f3200eaf4f9394eb",
+            "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
+            "content": "sha256:bb56293e3793f1cf45a0ba488eaceb9a0e72ca4abf282b52b001abb6dcb245ef",
             "locator": {
               "kind": "symbol",
               "name": "PROCESS_MUTABLE_STATES"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "15": {
+      "note": "The handed-over-children resetter reaps without blocking, drops ended children and ids that are no longer this process's children, and keeps a running child; the serving-way resetter declares the default way again.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
+            "content": "sha256:9e8d79cb5c41698e2d07de2222f1acea06881bb5c6ae34d802b64f9e53e47ac2",
+            "locator": {
+              "kind": "symbol",
+              "name": "_reap_handed_over"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
+            "content": "sha256:99b67901b2de2ec7b7cb2ac3e22cde59e244bb06863550b65fa0ea0e210af9d6",
+            "locator": {
+              "kind": "symbol",
+              "name": "_declare_default_serving_way"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "16": {
+      "note": "The register rows name `mcp.seat.children._handed_over` and `mcp.serving_way._declared` with those resetters.\n\nAnchor: `_handed_over`; `_declared`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
+            "content": "sha256:ec19772bf8d7129883d686dcbe9e7c91fb68eef0ca01c27fd99b213095b956a8",
+            "locator": {
+              "end": 325,
+              "kind": "line_range",
+              "start": 314
             }
           },
           "kind": "code"
@@ -219,7 +263,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7493f28d33ce50d14808835aa679a7bc92f53748",
+            "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
             "content": "sha256:cc9d5c3656d5622c4c4b6fb88b49adeee1266da659b6887d71283ffb81724162",
             "locator": {
               "kind": "symbol",
@@ -230,7 +274,7 @@
         },
         {
           "anchor": {
-            "blob": "7493f28d33ce50d14808835aa679a7bc92f53748",
+            "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
             "content": "sha256:8aef1c2a76ebeda48c8c7b6f0fd4404d64af40c72638c5e1eb9f8695e54ef77a",
             "locator": {
               "kind": "symbol",
@@ -241,7 +285,7 @@
         },
         {
           "anchor": {
-            "blob": "7493f28d33ce50d14808835aa679a7bc92f53748",
+            "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
             "content": "sha256:d2530de545842cfcc3d49962b1d11f78af8555fd6fbe9b89aaee99a7bbd32402",
             "locator": {
               "kind": "symbol",
@@ -257,8 +301,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7493f28d33ce50d14808835aa679a7bc92f53748",
-            "content": "sha256:001cd7d69182254696cb3e8e76df5e5d3e62b13cab291082f3200eaf4f9394eb",
+            "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
+            "content": "sha256:bb56293e3793f1cf45a0ba488eaceb9a0e72ca4abf282b52b001abb6dcb245ef",
             "locator": {
               "kind": "symbol",
               "name": "PROCESS_MUTABLE_STATES"
@@ -273,7 +317,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7493f28d33ce50d14808835aa679a7bc92f53748",
+            "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
             "content": "sha256:80068ea5fda12ee371d15fa0b0015285dc018e4d29308d159ed6f4214ffcab8d",
             "locator": {
               "kind": "symbol",
@@ -289,7 +333,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7493f28d33ce50d14808835aa679a7bc92f53748",
+            "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
             "content": "sha256:fecf325cce31d06171e585a777aa0d59ef6f55ee13e0b4b5e09a9b3c28567d37",
             "locator": {
               "kind": "symbol",
@@ -305,7 +349,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7493f28d33ce50d14808835aa679a7bc92f53748",
+            "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
             "content": "sha256:b526214cf1d90732f739832b696528694ec2db83e24ee3732b5b86a29b7e6201",
             "locator": {
               "kind": "symbol",
@@ -321,7 +365,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7493f28d33ce50d14808835aa679a7bc92f53748",
+            "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
             "content": "sha256:7694ebbfdd147cd4f8b074fb0e8c660446e333f7a5fa5f2b851a6c8a7fd2d9f3",
             "locator": {
               "kind": "symbol",
@@ -332,7 +376,7 @@
         },
         {
           "anchor": {
-            "blob": "7493f28d33ce50d14808835aa679a7bc92f53748",
+            "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
             "content": "sha256:c4aa327e1a57bda2c7ea1aa8c451521ad85f62c0eca4efa5c69cfd4d9e7ca9c8",
             "locator": {
               "kind": "symbol",
@@ -344,16 +388,16 @@
       ]
     },
     "9": {
-      "note": "The closed process registry gives _LEGACY_GATE_DELEGATION_WARNED the default _clear reset between test modules when its owner is already loaded.",
+      "note": "The closed process registry gives _LEGACY_GATE_DELEGATION_WARNED the default _clear reset between test modules when its owner is already loaded.\n\nAnchor: `_LEGACY_GATE_DELEGATION_WARNED`",
       "targets": [
         {
           "anchor": {
-            "blob": "7493f28d33ce50d14808835aa679a7bc92f53748",
+            "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
             "content": "sha256:160292d7e4c42d854fe0ec5cfa5a617f4f20673493f839da4b8dabfa25fdec6c",
             "locator": {
-              "end": 282,
+              "end": 308,
               "kind": "line_range",
-              "start": 278
+              "start": 304
             }
           },
           "kind": "code"

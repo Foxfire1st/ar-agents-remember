@@ -1,5 +1,24 @@
 {
   "path": "mcp/tests/test_agent_eval_adapters.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "fd31649de774f5e9402709806dc805c1abf5b852",
+        "content": "sha256:9875907d0f01e9b4dfa42719a23592176e704cf1f4419ad701aa08542e51756a",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_paseo_native_connection_probes_build_and_applies_actor_before_message"
+        }
+      },
+      "facet": "The evaluation adapter's connection works unchanged.",
+      "id": "PRF-4PF1D6",
+      "invariant": "INV-VC01NK",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 11",
+        "leaf": "261112-BUG-L14"
+      }
+    }
+  ],
   "realizes": [
     {
       "anchor": {

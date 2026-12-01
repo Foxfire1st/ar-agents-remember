@@ -7,24 +7,22 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6076920b18d0038b03e379ab42df38a81f1c6e77",
-            "content": "sha256:5391544ec7e63a742feb20dfc8ecc6d1a1b7d5e2066b1c001418e9508d1aeb6d",
+            "blob": "6b8f6c9930ee1163ef492c0757bceec553f3d5be",
+            "content": "sha256:b31f4b4be0461c1818df2d651e8a43dedef351c29c5962a5c06d537292c2d875",
             "locator": {
-              "end": 163,
-              "kind": "line_range",
-              "start": 69
+              "kind": "symbol",
+              "name": "FakeRuntime"
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "6076920b18d0038b03e379ab42df38a81f1c6e77",
-            "content": "sha256:f98873a4a9ffe4fc9303abae65c9cd32719a63e772fd97740f88744de07dc178",
+            "blob": "6b8f6c9930ee1163ef492c0757bceec553f3d5be",
+            "content": "sha256:ebaba2a76b983923d57c8da2391538bf9e1b6f2c69731ce87856bd1d88e7db1c",
             "locator": {
-              "end": 434,
-              "kind": "line_range",
-              "start": 295
+              "kind": "symbol",
+              "name": "GivenToAgentExpectations"
             }
           },
           "kind": "test"
@@ -36,7 +34,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6076920b18d0038b03e379ab42df38a81f1c6e77",
+            "blob": "6b8f6c9930ee1163ef492c0757bceec553f3d5be",
             "content": "sha256:5391544ec7e63a742feb20dfc8ecc6d1a1b7d5e2066b1c001418e9508d1aeb6d",
             "locator": {
               "end": 163,
@@ -48,7 +46,7 @@
         },
         {
           "anchor": {
-            "blob": "6076920b18d0038b03e379ab42df38a81f1c6e77",
+            "blob": "6b8f6c9930ee1163ef492c0757bceec553f3d5be",
             "content": "sha256:3be200af7e9dfe2b44b7434f021ba1847ff71fb070c367c0605618b5e002cde6",
             "locator": {
               "end": 241,
@@ -60,7 +58,7 @@
         },
         {
           "anchor": {
-            "blob": "6076920b18d0038b03e379ab42df38a81f1c6e77",
+            "blob": "6b8f6c9930ee1163ef492c0757bceec553f3d5be",
             "content": "sha256:1c2be0fd23374ac4cecd1f53fd6c3deca3bdc10743d255a4803136b6bdcd1f7e",
             "locator": {
               "end": 351,
@@ -77,7 +75,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6076920b18d0038b03e379ab42df38a81f1c6e77",
+            "blob": "6b8f6c9930ee1163ef492c0757bceec553f3d5be",
             "content": "sha256:fd6c853b89536f46d29cdf3a490cab0e2c58ecc451491bfc2535434322d047e9",
             "locator": {
               "end": 224,
@@ -90,11 +88,11 @@
       ]
     },
     "4": {
-      "note": "`FakeRuntime` writes synthetic `ServerBindingRecord` files for eager providers (`provider_starts_tool_server_at_create`) on `agent-create` when `write_server_bindings` is enabled and removes them on `agent-archive`.\n\nAnchor: `_record_fake_binding`, `_remove_fake_binding`",
+      "note": "`FakeRuntime` writes synthetic `ServerBindingRecord` files for eager providers (`provider_starts_tool_server_at_create`) on `agent-create` when `write_server_bindings` is enabled and removes them on `agent-archive`.",
       "targets": [
         {
           "anchor": {
-            "blob": "6076920b18d0038b03e379ab42df38a81f1c6e77",
+            "blob": "6b8f6c9930ee1163ef492c0757bceec553f3d5be",
             "content": "sha256:ea6e48d592125a4f64ef15dc7e80e3515f5a96af68368bcdb3d27ca0f4d67ea9",
             "locator": {
               "kind": "symbol",
@@ -105,7 +103,7 @@
         },
         {
           "anchor": {
-            "blob": "6076920b18d0038b03e379ab42df38a81f1c6e77",
+            "blob": "6b8f6c9930ee1163ef492c0757bceec553f3d5be",
             "content": "sha256:d9942d9691e7f05709b6ee9e7b4ae1dd01ed1cfe61779f4cfddbb706d68630ea",
             "locator": {
               "kind": "symbol",
@@ -116,7 +114,7 @@
         },
         {
           "anchor": {
-            "blob": "6076920b18d0038b03e379ab42df38a81f1c6e77",
+            "blob": "6b8f6c9930ee1163ef492c0757bceec553f3d5be",
             "content": "sha256:f1905f0b0eb640c18872834b5097ffc6c5a4d2c89b30125495e9f5156fc2bec7",
             "locator": {
               "end": 88,
@@ -128,10 +126,37 @@
         },
         {
           "anchor": {
-            "blob": "6076920b18d0038b03e379ab42df38a81f1c6e77",
-            "content": "sha256:cd9e874845a37c4424cf8f8c24c50be2651dc7f2af5039c38d2931467d293934",
+            "blob": "6b8f6c9930ee1163ef492c0757bceec553f3d5be",
+            "content": "sha256:e519287d64233dc54da77f649ddf995ccf0bcdf48e4b4835eeac986970c39a31",
             "locator": {
               "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "5": {
+      "note": "The expected tool server is the source's forwarder with `--seat` and `--config`, and the receipt must record `plannedServing` `seat server`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6b8f6c9930ee1163ef492c0757bceec553f3d5be",
+            "content": "sha256:35d64f1f7f40e5516e5cc1d1cbd53ee8ce73d292f97ea26ed05a8f3c92a62ffe",
+            "locator": {
+              "kind": "symbol",
+              "name": "tool_server"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "6b8f6c9930ee1163ef492c0757bceec553f3d5be",
+            "content": "sha256:1ebb46f9908b9e2da5fb64ec0f476ffd20110714a806932df6034ab03dd2207f",
+            "locator": {
+              "kind": "symbol",
+              "name": "assert_applied_is_recorded"
             }
           },
           "kind": "test"

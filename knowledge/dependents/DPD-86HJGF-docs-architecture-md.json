@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "d46421b06cd326d9b371d2f3c029771fe6b42fdf",
-    "commit": "4ab5e9732c9be9248932706713431743eedc3dce",
+    "codeTree": "94f115b3692a1d775ccb4c815b452961df1606b9",
+    "commit": "2a7ee4d8a89ae6015421b5995d00a97fc8d7de66",
     "role": "curator",
-    "statement": "Re-read docs/architecture.md at the final L12/L16 sync pair (code tree d46421b0 on 4ab5e973): its statements remain true after the L18-plus-L12 re-lock, profile regeneration and DEP-L5 test-side refusal repins; its stands_on links resolve at the new tree.",
-    "task": "261125-DEP-L12",
+    "statement": "docs/architecture.md holds at code 2a7ee4d8 with this leaf's change (tree 94f115b3): the first Bootstrap start, made from the dashboard's role launcher, writes the host block, as 261130-FEA-L1 confirmed; the start hands the harness a forwarder command, every thread's forwarder joins the role agent's one seat server on a Unix socket or starts it, the seat server ends itself when idle, and the coordination root's logs folder holds seat-serving.jsonl.",
+    "task": "261112-BUG-L14",
     "uncommitted": true
   },
   "document": "docs/architecture.md",
@@ -21,17 +21,17 @@
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "3b633f3c26957d56a13eaf1e26e6cf40f7eac483",
+      "blob": "a78c5cbc4186f45b1736dc3dc2b431b1df996348",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     },
     {
-      "blob": "ac27878f66809b38af1b0024e578929952f086fd",
+      "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
       "kind": "file",
       "path": "mcp/src/agents_remember/mcp/server.py"
     },
     {
-      "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
+      "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_launch.py"
     },
@@ -101,7 +101,7 @@
       "path": "mcp/src/agents_remember/serving/server_registry.py"
     },
     {
-      "blob": "e496667bc8c44cc62fe612d6ec8962b452bb0545",
+      "blob": "0f06668f2c9a22f3921a749b5d11880fdbdf3118",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/tool_answer_log.py"
     },
@@ -170,8 +170,8 @@
     },
     {
       "anchor": {
-        "blob": "ac27878f66809b38af1b0024e578929952f086fd",
-        "content": "sha256:6fc4757d8136596a0efeb08bb9ce45db58fe71b8337d280c804e53af0670d040",
+        "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
+        "content": "sha256:6450559436c42e2ff12c1fbb64a0c34374a0d285fc85bf155b1ef533b86a900f",
         "locator": {
           "kind": "symbol",
           "name": "call_tool"
@@ -182,7 +182,7 @@
     },
     {
       "anchor": {
-        "blob": "a12015160bf05d691718b844b7b8ba9ac9b8ddc3",
+        "blob": "08be9aee7a4de5928ecbdb3981be37f593077b45",
         "content": "sha256:9c3da1ee755b11bfbc1f6b620fedcc93dfaafac51032bd4ad129fae35ffb3a20",
         "locator": {
           "kind": "symbol",
@@ -230,8 +230,8 @@
     },
     {
       "anchor": {
-        "blob": "ac27878f66809b38af1b0024e578929952f086fd",
-        "content": "sha256:6fc4757d8136596a0efeb08bb9ce45db58fe71b8337d280c804e53af0670d040",
+        "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
+        "content": "sha256:6450559436c42e2ff12c1fbb64a0c34374a0d285fc85bf155b1ef533b86a900f",
         "locator": {
           "kind": "symbol",
           "name": "AgentsRememberMCP.call_tool"
@@ -242,8 +242,8 @@
     },
     {
       "anchor": {
-        "blob": "ac27878f66809b38af1b0024e578929952f086fd",
-        "content": "sha256:e76204e842ef58a2a4c5637bcd33380e0a6abc09045a4af8f080a3db14a73c60",
+        "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
+        "content": "sha256:c22e58fc6e4f274dd9b4cfec0e6e07e344d658f2ae6f4cf82beb099366b677f0",
         "locator": {
           "kind": "symbol",
           "name": "AgentsRememberMCP._execute_tool_call"
@@ -292,20 +292,97 @@
       "blob": "32df1de5d5f62dedd027b42ba665f93ab5a36bd6",
       "kind": "file",
       "path": "mcp/src/agents_remember/memory_quality/style/citations/language_cache.py"
+    },
+    {
+      "anchor": {
+        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+        "content": "sha256:bf0a4d22030f487d0430719370535a0a1d9b7be7ef9010e43c123be3b2f0f1ca",
+        "locator": {
+          "kind": "symbol",
+          "name": "tool_server_definition"
+        },
+        "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+      },
+      "heading": "Architecture",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:a6a03977536311cd9dc47768835bfb7b172cd3f2959aee03cfbfd3e81d7e8b71",
+        "locator": {
+          "kind": "symbol",
+          "name": "open_link"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/forwarder.py"
+      },
+      "heading": "The tool server",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+        "content": "sha256:e876b77fc9399a8123766c94d5b035dffad167d25c29572b8ae5b8c296dd6a23",
+        "locator": {
+          "kind": "symbol",
+          "name": "_serve"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat_server.py"
+      },
+      "heading": "The tool server",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+        "content": "sha256:5cd813c24a701ef62001d31525ccc7d8d75dcae1b580e0d60f13cbf9bb67ffb5",
+        "locator": {
+          "kind": "symbol",
+          "name": "SeatActivity.idle_for"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat_server.py"
+      },
+      "heading": "The tool server",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:64415c664b30ed9e57aaec51ad7e7586a10f64fca88d1861a77c4c80e9de311e",
+        "locator": {
+          "kind": "symbol",
+          "name": "fall_back"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/forwarder.py"
+      },
+      "heading": "The tool server",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "a9c6302fb43aa8731a15993cd5a7b456fbc6e0eb",
+        "content": "sha256:6b9c4a089e52a1ea5755157a931e4571ae5a82461921d32509a66a33195d2544",
+        "locator": {
+          "kind": "symbol",
+          "name": "seat_serving_file"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat_serving_record.py"
+      },
+      "heading": "The coordination root",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "e46f280c0ee70f5f2fdce299c6493e9280827c3a",
+        "content": "sha256:21f0800be2a7997db8296707a004b040b28dba444cb781207687a04bf3ee2259",
+        "locator": {
+          "kind": "symbol",
+          "name": "provider_accepts_tool_servers"
+        },
+        "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
+      },
+      "heading": "The tool server",
+      "kind": "anchor"
     }
-  ],
-  "writer": {
-    "at": "2026-12-01T04:24:35+01:00",
-    "by": "agent",
-    "effort": "unknown",
-    "harness": "hermes",
-    "leaf": "261125-DEP-L12",
-    "model": "opencode-go:deepseek-v4.1-flash",
-    "role": "curator",
-    "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
-    "task": "261125-DEP",
-    "unknown": {
-      "effort": "the launch receipt does not hold the effort"
-    }
-  }
+  ]
 }

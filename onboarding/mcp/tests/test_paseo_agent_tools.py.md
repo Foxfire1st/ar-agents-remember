@@ -10,16 +10,21 @@ The suite checks the same-build tool definition and returned binding, a compact 
 
 ## Locator path beside the stored artifact
 
-The hand-over cases now read the written file through `canonicalPath`, which is the artifact beside the report, while the reference's `path` is the request's locator: the path the recovery note and the first message give the agent. The leaf retry that restores a removed report folder brings the same locator back, so the path the agent was given opens the restored bytes; the retry of a saved receipt compares `canonicalPath`, and the conflicting complete hand-over control passes a request id so publication settles a locator before writing. The recovery-note case asserts both the stored assignment beside the report and the reachable locator path, and the receipt keeps the two apart.
+The hand-over cases read the written file through `canonicalPath`, which is the artifact beside the report, while the reference's `path` is the request's locator: the path the recovery note and the first message give the agent. The leaf retry that restores a removed report folder brings the same locator back, so the path the agent was given opens the restored bytes; the retry of a saved receipt compares `canonicalPath`, and the conflicting complete hand-over control passes a request id so publication settles a locator before writing. The recovery-note case asserts both the stored assignment beside the report and the reachable locator path, and the receipt keeps the two apart.
 
 The binding cases also accept the sprint-less shape for a manager, worker, reviewer or curator and a master-only Investigator, while a sprint-bound orchestrator without its sprint is refused.
 
 The launch-definition case pins `AR_PLAYWRIGHT` in the explicit carried-environment register and checks that the host's module path appears unchanged in the tool-server definition. This is a definition-level environment assertion, not a browser load or page-publication result.
 
+## The seat's tool-server definition
+
+`ToolServerDefinitionTests` requires one exact definition from `tool_server_definition`: the launching interpreter runs this build's `mcp/seat/forwarder.py` isolated with `-I -S`, followed only by `--seat <agent id>` and `--config <settings file>`. The environment carries `PYTHONPATH` (the source tree, or empty for a package inside the interpreter), the write-location variables the launching process has, and the seat's binding variables. The case checks this for both package placements and three sets of launching variables, and refuses an empty interpreter. A held seat's receipt names the same forwarder command and `plannedServing` `seat server`, as a started seat's receipt does. These are definition and receipt assertions; the processes the definition starts are the subject of `test_paseo_tool_server_start.py`.
+
 ## Evidence
 
 - The scoped current source carries the module/document behavior described above. [1]
-
 - New real report folders and retained alias receipts have distinct retry controls. [2]
-
 - The launch-definition case pins `AR_PLAYWRIGHT` in the explicit carried-environment register and checks that the host's module path appears unchanged in the tool-server definition. This is a definition-level environment assertion, not a browser load or page-publication result. [3]
+
+- The definition runs this build's forwarder isolated with only `--seat` and `--config`, and carries the source path, the launching write-location variables and the binding. [4]
+- A held seat's receipt names the forwarder command and `plannedServing` `seat server`. [5]

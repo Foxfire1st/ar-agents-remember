@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "d46421b06cd326d9b371d2f3c029771fe6b42fdf",
-    "commit": "4ab5e9732c9be9248932706713431743eedc3dce",
+    "codeTree": "94f115b3692a1d775ccb4c815b452961df1606b9",
+    "commit": "2a7ee4d8a89ae6015421b5995d00a97fc8d7de66",
     "role": "curator",
-    "statement": "Re-read docs/host.md at the final L12/L16 sync pair (code tree d46421b0 on 4ab5e973): its statements remain true after the L18-plus-L12 re-lock, profile regeneration and DEP-L5 test-side refusal repins; its stands_on links resolve at the new tree.",
-    "task": "261125-DEP-L12",
+    "statement": "docs/host.md holds at code 2a7ee4d8 with this leaf's change (tree 94f115b3): the plug-in tells a parent when a role agent's turn ended without a hand-off, as 261112-BUG-L77 confirmed; it places the first host install in the Bootstrap launcher view, as 261130-FEA-L1 confirmed, and its section on the tool server of a role agent matches the forwarder, the seat server's idle end, the two socket folders, one server per build with the stale count in server_info, the fallback, seat-serving.jsonl and the plannedServing records of a start.",
+    "task": "261112-BUG-L14",
     "uncommitted": true
   },
   "document": "docs/host.md",
@@ -76,7 +76,7 @@
       "path": "mcp/src/agents_remember/serving/paseo/paseo_harness_homes.py"
     },
     {
-      "blob": "b5381c76651c0f3ddc0c832efe989322e58f02dc",
+      "blob": "d564766a2112b76c74a5277a83fdcec6409845b1",
       "kind": "file",
       "path": "mcp/src/agents_remember/package_data/paseo_host/contract.json"
     },
@@ -86,7 +86,7 @@
       "path": "mcp/src/agents_remember/package_data/host-harness-homes.json"
     },
     {
-      "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
+      "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_launch.py"
     },
@@ -116,7 +116,7 @@
       "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/hierarchy.ts"
     },
     {
-      "blob": "39d02729309e8ab8ecbe092e9bb7b4497870aa63",
+      "blob": "24e8d0fea6b826394b656b7aa5bce3993d5eabbe",
       "kind": "file",
       "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/selection.ts"
     },
@@ -126,7 +126,7 @@
       "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_log.ts"
     },
     {
-      "blob": "9b7ddb0eb7faaeab33c88812d585d8c4afe8a317",
+      "blob": "5598442d7754f520edb9f950f12afd0bd77e86c2",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/agent_binding.py"
     },
@@ -141,7 +141,7 @@
       "path": "mcp/src/agents_remember/serving/paseo/paseo_settings.py"
     },
     {
-      "blob": "1f4143995ef12b33e47da72a6ab14dc5efb7b09f",
+      "blob": "51b75126ab44256c8947678d15c058a9888ba764",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_bridge.mjs"
     },
@@ -180,12 +180,12 @@
     },
     {
       "anchor": {
-        "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
-        "content": "sha256:36aa5c232c87685b65a4dff3ed98eb90bd772ab470a3602c24c3a41a15c32ab8",
+        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+        "content": "sha256:f7fe5f733af7cdd899cc88665fb4b49b9e5a432c578048b6f350e3b85e4bfa2c",
         "locator": {
-          "end": 566,
+          "end": 605,
           "kind": "line_range",
-          "start": 546
+          "start": 585
         },
         "path": "mcp/src/agents_remember/cli/paseo_launch.py"
       },
@@ -193,12 +193,12 @@
     },
     {
       "anchor": {
-        "blob": "1f4143995ef12b33e47da72a6ab14dc5efb7b09f",
+        "blob": "51b75126ab44256c8947678d15c058a9888ba764",
         "content": "sha256:91acdcf384530ac62b5c1ad7c896aa02d31a72df6a1c43f751e8011a4febfdf3",
         "locator": {
-          "end": 682,
+          "end": 688,
           "kind": "line_range",
-          "start": 668
+          "start": 674
         },
         "path": "mcp/src/agents_remember/cli/paseo_bridge.mjs"
       },
@@ -213,7 +213,7 @@
           "kind": "line_range",
           "start": 1211
         },
-        "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/acp-agent.js"
+        "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/acp-agent.js"
       },
       "kind": "anchor"
     },
@@ -226,7 +226,7 @@
           "kind": "line_range",
           "start": 2223
         },
-        "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/acp-agent.js"
+        "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/acp-agent.js"
       },
       "kind": "anchor"
     },
@@ -239,7 +239,7 @@
           "kind": "line_range",
           "start": 2784
         },
-        "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/acp-agent.js"
+        "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/acp-agent.js"
       },
       "kind": "anchor"
     },
@@ -259,23 +259,361 @@
       "path": "scripts/bootstrap-mcp-venv.sh"
     },
     {
-      "blob": "3b633f3c26957d56a13eaf1e26e6cf40f7eac483",
+      "blob": "a78c5cbc4186f45b1736dc3dc2b431b1df996348",
       "kind": "file",
       "path": "mcp/pyproject.toml"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:89127c018d2e52905cc92e4a33228ab369a29ae4b5f0928c8076cb1caf8f14ce",
+        "locator": {
+          "kind": "symbol",
+          "name": "Seat.locate"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/forwarder.py"
+      },
+      "heading": "After a new version of the package",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+        "content": "sha256:bf0a4d22030f487d0430719370535a0a1d9b7be7ef9010e43c123be3b2f0f1ca",
+        "locator": {
+          "kind": "symbol",
+          "name": "tool_server_definition"
+        },
+        "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+      },
+      "heading": "The tool server of a role agent",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
+        "content": "sha256:83a2d6b44d703cc8d45b0ea19344fb576dc9eddf37beb509533e5623a130ec58",
+        "locator": {
+          "kind": "symbol",
+          "name": "_ExplainerServerBinding"
+        },
+        "path": "mcp/src/agents_remember/cli/paseo_explainer_host.py"
+      },
+      "heading": "The tool server of a role agent",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+        "content": "sha256:e876b77fc9399a8123766c94d5b035dffad167d25c29572b8ae5b8c296dd6a23",
+        "locator": {
+          "kind": "symbol",
+          "name": "_serve"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat_server.py"
+      },
+      "heading": "The tool server of a role agent",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
+        "content": "sha256:72d85e00289e88237fe2a4195f5fcca9711a2ca7cc64a58389a9e3c586e34725",
+        "locator": {
+          "kind": "symbol",
+          "name": "AgentsRememberMCP._dispatch_tool"
+        },
+        "path": "mcp/src/agents_remember/mcp/server.py"
+      },
+      "heading": "The tool server of a role agent",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:a773f58cbd5598ba791005af4cecdafd5834b9211f89ea3ceaea187b714e5423",
+        "locator": {
+          "kind": "symbol",
+          "name": "start_server"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/forwarder.py"
+      },
+      "heading": "The tool server of a role agent",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:ef4982ed3909ef36cc3d5f6fc213646a12e40220a219edbfb971efb5fd662673",
+        "locator": {
+          "kind": "symbol",
+          "name": "spawn"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/forwarder.py"
+      },
+      "heading": "The tool server of a role agent",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+        "content": "sha256:5cd813c24a701ef62001d31525ccc7d8d75dcae1b580e0d60f13cbf9bb67ffb5",
+        "locator": {
+          "kind": "symbol",
+          "name": "SeatActivity.idle_for"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat_server.py"
+      },
+      "heading": "The tool server of a role agent",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+        "content": "sha256:a43a6e3a474e3bdcc5d06a9e1f23c54380a0c28e4268d795ba4036f1577e1926",
+        "locator": {
+          "kind": "symbol",
+          "name": "_detached_run_running"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat_server.py"
+      },
+      "heading": "The tool server of a role agent",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+        "content": "sha256:7d29983eb0be0083aec6fe3051acd5d1199012885099b8d7c49f0bb54cb7e4a1",
+        "locator": {
+          "kind": "symbol",
+          "name": "socket_folder"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/place.py"
+      },
+      "heading": "The tool server of a role agent",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+        "content": "sha256:e9b1ccb49e51582fa55eddaa76c2187d8f9fe10c16f375330abe3afe22fd3e23",
+        "locator": {
+          "kind": "symbol",
+          "name": "folder_candidates"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/place.py"
+      },
+      "heading": "The tool server of a role agent",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "73a78f541223156c93b82a3cb96cb9ad6f5e7a3b",
+        "content": "sha256:7d5b607878770d63e1fef338c968f41c966873fb11d1aaee1a13518e6f9ef876",
+        "locator": {
+          "kind": "symbol",
+          "name": "publish"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/serve.py"
+      },
+      "heading": "The tool server of a role agent",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+        "content": "sha256:51d3c2c4f5577d1f1f855574fac6ee8968cfd014d42df06f55c52f6e2b756223",
+        "locator": {
+          "kind": "symbol",
+          "name": "socket_path"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/place.py"
+      },
+      "heading": "The tool server of a role agent",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "106ff84b2ee4e38d557e9ec6470199afc8822dc9",
+        "content": "sha256:415c61193cf1cf45cc52bc171bf9d218df6ea78e94b30a82710dfcff41cd3aea",
+        "locator": {
+          "kind": "symbol",
+          "name": "_compact_running_servers"
+        },
+        "path": "mcp/src/agents_remember/mcp/tools/core.py"
+      },
+      "heading": "The tool server of a role agent",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:5cac7da84918a1e39b7ee6c7d2dab7e2524e24ac2bca4e55d3fec23ff77e0c07",
+        "locator": {
+          "end": 623,
+          "kind": "line_range",
+          "start": 598
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/forwarder.py"
+      },
+      "heading": "The tool server of a role agent",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "9772dd5c0d9cb5890b9918bf82ee3488b348eced",
+        "content": "sha256:8dd4cacd7b2e21d62a99bf91bcde30cc3539a04f073f1d7db05a8013211c4725",
+        "locator": {
+          "kind": "symbol",
+          "name": "restarted_message"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/wire.py"
+      },
+      "heading": "The tool server of a role agent",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:76e0889b5a6c37e767b27b51ca6ae99be723fcf50115b1a9378fdf1369472482",
+        "locator": {
+          "kind": "symbol",
+          "name": "DEADLINE_SECONDS"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/forwarder.py"
+      },
+      "heading": "The tool server of a role agent",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:64415c664b30ed9e57aaec51ad7e7586a10f64fca88d1861a77c4c80e9de311e",
+        "locator": {
+          "kind": "symbol",
+          "name": "fall_back"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/forwarder.py"
+      },
+      "heading": "The tool server of a role agent",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
+        "content": "sha256:d7b2502ac42a992b50a0876c71cad65ac4eabfdf971806c67ab93d73a5a0941b",
+        "locator": {
+          "kind": "symbol",
+          "name": "_declare_fallback"
+        },
+        "path": "mcp/src/agents_remember/mcp/server.py"
+      },
+      "heading": "The tool server of a role agent",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "a9c6302fb43aa8731a15993cd5a7b456fbc6e0eb",
+        "content": "sha256:e5e18b330064cd23afb7b2b7e1fb5cd27325781ee20e34de04b85a9977df5e96",
+        "locator": {
+          "kind": "symbol",
+          "name": "record_seat_serving"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat_serving_record.py"
+      },
+      "heading": "The tool server of a role agent",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:8d5eeb24d0efe48394a6f8d17018fe696bfbb7e5317de753e133b1644bf23eb4",
+        "locator": {
+          "kind": "symbol",
+          "name": "join"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/forwarder.py"
+      },
+      "heading": "The tool server of a role agent",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+        "content": "sha256:914815890319c1f2684536a74fa6faf4dc6b12c1bbe62f1d7d1736ef52090adf",
+        "locator": {
+          "kind": "symbol",
+          "name": "other_folder"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/place.py"
+      },
+      "heading": "The tool server of a role agent",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+        "content": "sha256:6f76cd29ed2b559521ec5897324c5c6f1c0e46d07017c9179db89446174fc0aa",
+        "locator": {
+          "kind": "symbol",
+          "name": "planned_serving"
+        },
+        "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+      },
+      "heading": "The tool server of a role agent",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
+        "content": "sha256:260837ac5e3ae1d76783b51768ff4569586aab8aa1e8241f1057e45b25650a36",
+        "locator": {
+          "kind": "symbol",
+          "name": "PaseoExplainerHost._held_tool_server"
+        },
+        "path": "mcp/src/agents_remember/cli/paseo_explainer_host.py"
+      },
+      "heading": "The tool server of a role agent",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "e46f280c0ee70f5f2fdce299c6493e9280827c3a",
+        "content": "sha256:21f0800be2a7997db8296707a004b040b28dba444cb781207687a04bf3ee2259",
+        "locator": {
+          "kind": "symbol",
+          "name": "provider_accepts_tool_servers"
+        },
+        "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
+      },
+      "heading": "The tool server of a role agent",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
+        "content": "sha256:245929d58c22e9b7db1165822a9f348c37d9531b26f25b8deee37a5cb522ebae",
+        "locator": {
+          "kind": "symbol",
+          "name": "inspect_build"
+        },
+        "path": "mcp/src/agents_remember/serving/build_currentness.py"
+      },
+      "heading": "The tool server of a role agent",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "106ff84b2ee4e38d557e9ec6470199afc8822dc9",
+        "content": "sha256:ccb1a50d0b7983628c66fd427f5d9f0701a9664a77ada821e881806b7698ce0b",
+        "locator": {
+          "kind": "symbol",
+          "name": "_server_info_answer"
+        },
+        "path": "mcp/src/agents_remember/mcp/tools/core.py"
+      },
+      "heading": "The tool server of a role agent",
+      "kind": "anchor"
     }
-  ],
-  "writer": {
-    "at": "2026-12-01T04:24:35+01:00",
-    "by": "agent",
-    "effort": "unknown",
-    "harness": "hermes",
-    "leaf": "261125-DEP-L12",
-    "model": "opencode-go:deepseek-v4.1-flash",
-    "role": "curator",
-    "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
-    "task": "261125-DEP",
-    "unknown": {
-      "effort": "the launch receipt does not hold the effort"
-    }
-  }
+  ]
 }

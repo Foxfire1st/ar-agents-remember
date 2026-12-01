@@ -1,0 +1,173 @@
+{
+  "path": "mcp/src/agents_remember/mcp/session_runner.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "The module states why a public low-level `Server` delegating to an `MCPServer` is built for stream sessions such as a seat server's socket.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6ae7d8e391d6ddad42d53cf14ed3fc3c454734a5",
+            "content": "sha256:6cf0e597c06620ae3bf9ca43f68215aef6449aa54034c38810c2ad1a0fa55dbe",
+            "locator": {
+              "end": 8,
+              "kind": "line_range",
+              "start": 1
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "10": {
+      "note": "A test pins that `run_session` serves extensions, resources and tool errors.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "572593f8052c906dd57d4d932da2258bb454b0d7",
+            "content": "sha256:d507efe5c8894e31b4dd7bf71d1bc4d7d2ce3213e1c9cec83d83bcd740e6ec32",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_run_session_serves_extensions_resources_and_tool_errors"
+            },
+            "path": "mcp/tests/test_seat_server_sessions.py"
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "Expected tool errors are logged briefly, with validation failures reduced to field names, and others with their traceback.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6ae7d8e391d6ddad42d53cf14ed3fc3c454734a5",
+            "content": "sha256:2a7855b80565cf19ccc01654da1c3560bc3cd58771882e9180e2951fd054d2f8",
+            "locator": {
+              "kind": "symbol",
+              "name": "_log_tool_error"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "Byte resource contents are base64-encoded and text contents kept, with default MIME types.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6ae7d8e391d6ddad42d53cf14ed3fc3c454734a5",
+            "content": "sha256:2a24f129bc327a747542303fbf81a301b7f3a111c028da77de2223c60343d12f",
+            "locator": {
+              "kind": "symbol",
+              "name": "_resource_contents"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "A tool call goes to the instance's `call_tool`; protocol errors pass and other exceptions become an error result.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6ae7d8e391d6ddad42d53cf14ed3fc3c454734a5",
+            "content": "sha256:761a820482d645b5edda15150f245ccc42811d309d30a507b8bc8b0306799f1c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_on_call_tool"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "Resource errors become protocol errors with the URI, invalid-params for not found.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6ae7d8e391d6ddad42d53cf14ed3fc3c454734a5",
+            "content": "sha256:0a622ca5473fe7d79d67571cbece6864aa88ef3b11833a5683a7b50292fbc394",
+            "locator": {
+              "kind": "symbol",
+              "name": "_on_read_resource"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "6": {
+      "note": "The bridge copies the instance's identity, registers delegating handlers, copies middleware and adds extensions.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6ae7d8e391d6ddad42d53cf14ed3fc3c454734a5",
+            "content": "sha256:b60aa5e10ea61b60a1ef033ebd1be1c3879cc9cc4920ec0c4895f999996b44fc",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_session_server"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "7": {
+      "note": "The server instance builds the bridge once and runs one session per given stream pair.\n\nAnchor: `AgentsRememberMCP.run_session`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
+            "content": "sha256:88e0dccc2af935ef446d768507131de8a0f56bbb1091b2230b85241414d9d804",
+            "locator": {
+              "end": 207,
+              "kind": "line_range",
+              "start": 196
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "8": {
+      "note": "A seat server runs one session per connection on the shared instance.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+            "content": "sha256:fd89e082097f0ece11f864461f633e3060f7801f82d271f9c465a3bb914d05d6",
+            "locator": {
+              "kind": "symbol",
+              "name": "_tool_session"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat_server.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "9": {
+      "note": "The plain server runs its stdio session through the instance's own `run`, not through this bridge.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
+            "content": "sha256:5a70eb248e7820b1a6d522d85274913c07f1fb0f50d6a1bbf8fa8163c6fd2501",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_server"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}
