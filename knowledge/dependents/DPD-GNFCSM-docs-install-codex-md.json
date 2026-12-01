@@ -1,11 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "97dcb8f7853face7b118dbe157c935b149d41e2f",
-    "commit": "268b5e2861c845d008efe7ab314f1b6fe8a4d0ed",
+    "codeTree": "7f958d524ac1f26a61fe12c983763dac7323f183",
+    "commit": "37fb79c3280f10ce9a49b5a696d473a5bd8a3ee5",
     "role": "curator",
-    "statement": "Audited docs/install/codex.md at the 97dcb8f7 candidate: its Paseo 0.16.2 examined-release statements keep that attribution and remain true, and none claims the new pin.",
-    "task": "261125-DEP-L19",
-    "uncommitted": true
+    "statement": "Re-confirmed docs/install/codex.md at the merged DEP master-sync tree 7f958d52 (DEP master over FEA-L1): the Codex page starts from the dashboard and keeps only the provider-specific setup, and its Paseo 0.16.2 examined-release statements keep that attribution without claiming the new pin.",
+    "task": "261125-DEP-L16",
+    "uncommitted": false
   },
   "document": "docs/install/codex.md",
   "id": "DPD-GNFCSM",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 12,
+  "revision": 13,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -51,7 +51,7 @@
       "path": "mcp/src/agents_remember/application/agent_binding.py"
     },
     {
-      "blob": "411af9bcc0ee7e14580f70910fd96aec495deefc",
+      "blob": "01be7c6240c30a85839123e84e39656b517eff10",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_start_answer.py"
     },
@@ -61,7 +61,7 @@
       "path": "mcp/src/agents_remember/models/role_agents.py"
     },
     {
-      "blob": "210872f08a0a898df592f68e2330120a451b3ea5",
+      "blob": "3abae7da8a54e80f11d628e0e357640a6b9ce4a0",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_request_rules.py"
     },
@@ -150,14 +150,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-29T14:18:46+01:00",
+    "at": "2026-12-01T01:41:43+01:00",
     "by": "agent",
+    "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-17",
     "effort": "unknown",
     "harness": "hermes",
-    "leaf": "261125-DEP-L19",
-    "model": "deepseek:deepseek-flash",
+    "model": "opencode-go:deepseek-v4.1-flash",
     "role": "curator",
-    "seat": "93cb31b9-a78b-5573-a039-7bc33f30774a",
+    "seat": "4ee62efa-f33d-400f-85e6-bc9ca24e68e7",
     "task": "261125-DEP",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"

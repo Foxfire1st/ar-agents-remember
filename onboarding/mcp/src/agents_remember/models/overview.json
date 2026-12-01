@@ -4615,41 +4615,16 @@
       ]
     },
     "336": {
-      "note": "Launcher selections include Bootstrap, normalize the earlier system-specialist spelling to Investigator, and carry the caller harness as separate request data.\n\nAnchor: `LauncherRole`, `RoleDispatchRequest`, `canonical_role`",
+      "note": "Launcher selections include Bootstrap, normalize the earlier system-specialist spelling to Investigator, and carry the caller harness as separate request data.",
       "targets": [
         {
           "anchor": {
-            "blob": "fdfe00e4159d2c80677bfa363263e414f93827e3",
-            "content": "sha256:83d5515d7e5d4ea1ad2aaf36780078344aa0ba3f94db44ead26bc2472b909551",
+            "blob": "05537bf4f2c868875eddfeffea09d987aabbb4bf",
+            "content": "sha256:3e3d95b572cfe6d097e821f6a67437d369f0b6ea46868a53e0f9fd2cdfe84c21",
             "locator": {
-              "kind": "symbol",
-              "name": "LauncherRole"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/models/role_launcher.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "fdfe00e4159d2c80677bfa363263e414f93827e3",
-            "content": "sha256:805168af60c28797b6db053b1d928ab341e428856a8558395fa614997b343b83",
-            "locator": {
-              "kind": "symbol",
-              "name": "RoleDispatchRequest"
-            },
-            "path": "mcp/src/agents_remember/models/role_launcher.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "eaa80b15a8cb525216fee33b67ed58739e06313c",
-            "content": "sha256:78495cf20f8a2b13010cebc23fbee4e53a72cdfe35205c9474fff799aa8c99ec",
-            "locator": {
-              "kind": "symbol",
-              "name": "canonical_role"
-            },
-            "path": "mcp/src/agents_remember/models/role_identity.py"
           },
           "kind": "code"
         }
@@ -4805,7 +4780,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fdfe00e4159d2c80677bfa363263e414f93827e3",
+            "blob": "05537bf4f2c868875eddfeffea09d987aabbb4bf",
             "content": "sha256:9ec474cab516dfa6fb8db235bd3e83ab8ffc3a559f55f559b2c4ea8637d0929c",
             "locator": {
               "end": 50,
@@ -4818,7 +4793,7 @@
         },
         {
           "anchor": {
-            "blob": "fdfe00e4159d2c80677bfa363263e414f93827e3",
+            "blob": "05537bf4f2c868875eddfeffea09d987aabbb4bf",
             "content": "sha256:b111fb9dbad84f24b136385801bcf69e8c0bf46bb5ccb89e579f441bb7ee6ef6",
             "locator": {
               "end": 91,

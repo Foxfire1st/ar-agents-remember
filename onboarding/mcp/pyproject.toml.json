@@ -154,12 +154,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e04afe8ed921e7da09ad9f9e16a24bdcf4c274e0",
-            "content": "sha256:123e772cff12e6f48a7f2fa7c3d401916a9d05f93b037b32e4c314ca6fc1a823",
+            "blob": "a78c5cbc4186f45b1736dc3dc2b431b1df996348",
+            "content": "sha256:0e0a474707ff9bc748b88407ef7b498e54d413fc3dff4b72f717f5a5785c37da",
             "locator": {
               "kind": "file"
-            },
-            "path": "mcp/README.md"
+            }
           },
           "kind": "code"
         }

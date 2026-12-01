@@ -22,5 +22,7 @@ The tool reference links the `Tool log` entry from its sync and closeout section
 
 ## Evidence
 
+
 - The tool log entry names the daily file, the enclosure folder and the transcript root. [1]
+
 - The entry names the raised and cancelled rows and their detail fields. [2]

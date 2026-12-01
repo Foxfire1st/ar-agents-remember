@@ -90,14 +90,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "02f555894fb593d11cc54be3386fe56f2c7d0f99",
-            "content": "sha256:b15e3e051c3a6e2371c192a775d0c5c7f819540642b34e5e0a270fe6f5770bf3",
+            "blob": "0d91d5d53527ae0d509c0ab880b87323474a745a",
+            "content": "sha256:8b85bb65e05a26a9d2de54a5a4439ddea0ec156f0a55d364ef26740144d60b5e",
             "locator": {
-              "end": 26,
-              "kind": "line_range",
-              "start": 24
-            },
-            "path": "docs/install/README.md"
+              "kind": "file"
+            }
           },
           "kind": "code"
         }

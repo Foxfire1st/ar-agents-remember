@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "a663cc8cdbbe8b6a98a5d3b4830f48a968f92b73",
-    "commit": "4a281cf4e9af11397f044034f70fe4fcd2d6ff94",
+    "codeTree": "7f958d524ac1f26a61fe12c983763dac7323f183",
+    "commit": "37fb79c3280f10ce9a49b5a696d473a5bd8a3ee5",
     "role": "curator",
-    "statement": "Audited docs/install/README.md at this leaf's candidate: its five install steps and platform list name no dependency declaration or exact pin and remain accurate.",
-    "task": "261125-DEP-L11",
+    "statement": "Re-confirmed docs/install/README.md at the merged DEP master-sync tree 7f958d52 (DEP master over FEA-L1): the install index lists four dashboard-first steps with no harness registration, and its platform list names no dependency declaration or exact pin.",
+    "task": "261125-DEP-L16",
     "uncommitted": false
   },
   "document": "docs/install/README.md",
@@ -17,11 +17,11 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 18,
+  "revision": 19,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "aee246cb0e15687b5baf01465a453b611543a85c",
+      "blob": "3031d7375138a639cb806dee896556e7e8d12b14",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     },
@@ -36,7 +36,7 @@
       "path": "mcp/src/agents_remember/kernel/primitives/mcp_settings_location.py"
     },
     {
-      "blob": "db98b24ece4db859be7ae59e4702eb4aacbc9f9e",
+      "blob": "08f73604be1d5983fb54570ca5a5850cbd5f5ff4",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_role_start.py"
     },
@@ -72,14 +72,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-28T19:03:30+01:00",
+    "at": "2026-12-01T01:41:43+01:00",
     "by": "agent",
+    "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-17",
     "effort": "unknown",
     "harness": "hermes",
-    "leaf": "261125-DEP-L11",
-    "model": "deepseek:deepseek-flash",
+    "model": "opencode-go:deepseek-v4.1-flash",
     "role": "curator",
-    "seat": "91a534d3-6811-4d17-bf67-de435db0e303",
+    "seat": "4ee62efa-f33d-400f-85e6-bc9ca24e68e7",
     "task": "261125-DEP",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"

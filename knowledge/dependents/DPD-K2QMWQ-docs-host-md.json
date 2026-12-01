@@ -1,11 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "97dcb8f7853face7b118dbe157c935b149d41e2f",
-    "commit": "268b5e2861c845d008efe7ab314f1b6fe8a4d0ed",
+    "codeTree": "7f958d524ac1f26a61fe12c983763dac7323f183",
+    "commit": "37fb79c3280f10ce9a49b5a696d473a5bd8a3ee5",
     "role": "curator",
-    "statement": "Audited docs/host.md at the 97dcb8f7 candidate: its Paseo 0.16.2 statements name the release examined for those behaviors and do not claim the current pin; the same ACP adapter bytes now stand at the paseo-0-17 fixture, where its anchors are re-pointed.",
-    "task": "261125-DEP-L19",
-    "uncommitted": true
+    "statement": "Re-confirmed docs/host.md at the merged DEP master-sync tree 7f958d52 (DEP master over FEA-L1): the host page places the first host install in the Bootstrap launcher view, its Paseo 0.16.2 statements keep that examined-release attribution, and the ACP adapter bytes at the current fixture are anchored where they stand.",
+    "task": "261125-DEP-L16",
+    "uncommitted": false
   },
   "document": "docs/host.md",
   "id": "DPD-K2QMWQ",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 30,
+  "revision": 31,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -26,7 +26,7 @@
       "path": "mcp/src/agents_remember/kernel/primitives/paseo_runtime_settings.py"
     },
     {
-      "blob": "0eaef8fb2966ce40738225cccbbb3814c89da5c5",
+      "blob": "e26559f9b9f90de45e6883302abde5e9a41d00bd",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/primitives/fresh_host.py"
     },
@@ -167,8 +167,8 @@
     },
     {
       "anchor": {
-        "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
-        "content": "sha256:e1f349edb3365ab10239f3616a70dd6a2d20f5c8ca28764fec9decfc0be49b40",
+        "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
+        "content": "sha256:818dc762739b1f13a4aa31512a62a0e2fc55b6191b3fc77b4019bbfcc74ff38a",
         "locator": {
           "end": 232,
           "kind": "line_range",
@@ -259,20 +259,20 @@
       "path": "scripts/bootstrap-mcp-venv.sh"
     },
     {
-      "blob": "aee246cb0e15687b5baf01465a453b611543a85c",
+      "blob": "3031d7375138a639cb806dee896556e7e8d12b14",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     }
   ],
   "writer": {
-    "at": "2026-11-29T14:18:46+01:00",
+    "at": "2026-12-01T01:41:43+01:00",
     "by": "agent",
+    "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-17",
     "effort": "unknown",
     "harness": "hermes",
-    "leaf": "261125-DEP-L19",
-    "model": "deepseek:deepseek-flash",
+    "model": "opencode-go:deepseek-v4.1-flash",
     "role": "curator",
-    "seat": "93cb31b9-a78b-5573-a039-7bc33f30774a",
+    "seat": "4ee62efa-f33d-400f-85e6-bc9ca24e68e7",
     "task": "261125-DEP",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"

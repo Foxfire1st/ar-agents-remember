@@ -1,13 +1,25 @@
 {
   "confirmed": {
-    "codeTree": "17c064d81db68c239ef23b6b5db4a497df3e553e",
-    "commit": "2e09518f0610cfc33b5773b40f8c83f2243380a3",
+    "codeTree": "7f958d524ac1f26a61fe12c983763dac7323f183",
+    "commit": "37fb79c3280f10ce9a49b5a696d473a5bd8a3ee5",
     "role": "curator",
-    "statement": "Verified docs/getting-started.md against 17c064d8: install, setup, and initial workflow guidance remain accurate after KNO-R05@v3.",
-    "task": "261112-KNO-L5",
-    "uncommitted": true
+    "statement": "Re-confirmed docs/getting-started.md at the merged DEP master-sync tree 7f958d52 (DEP master over FEA-L1): the install, setup and initial workflow guidance remain accurate, with the two open deferrals unchanged.",
+    "task": "261125-DEP-L16",
+    "uncommitted": false
   },
   "deferrals": [
+    {
+      "condition": {
+        "file": "docs/getting-started.md"
+      },
+      "createdAt": "2026-11-30T23:13:32.083756Z",
+      "createdByLeaf": "261130-FEA-L1",
+      "fileBlob": "d58c2e309c2ccbda49632b93d2225bdacee6cafa",
+      "id": "DFR-78YMFH",
+      "owner": "261112-BUG",
+      "passage": "docs/getting-started.md lines 196-200 (Step 5 first-visit 20 s timeout workaround)",
+      "reason": "The line sync moved docs/getting-started.md; re-defer the known passage onto the current candidate blob without editing it. The prior task's confirmation stands."
+    },
     {
       "condition": {
         "file": "docs/getting-started.md",
@@ -20,19 +32,6 @@
       "owner": "261125-DEP",
       "passage": "docs/getting-started.md lines 21-25 (Node floor for a checkout build)",
       "reason": "The page says Node.js 22.13 or a later 22 release, and Node.js 24 or later, meet every dashboard lock range; jsdom 31.0.1 declares engines ^22.22.2 || ^24.15.0 || >=26.0.0, so Node 22.13-22.21 and Node 24.0-24.14 no longer meet it. The page update is outside DEP-R17@v1's code scope."
-    },
-    {
-      "condition": {
-        "file": "docs/getting-started.md",
-        "note": "Update docs/getting-started.md lines 196-200 to match BUG-R62@v1 onLoad-anchored readiness and 45 s outer cold-load cap."
-      },
-      "createdAt": "2026-11-27T01:39:09.842481Z",
-      "createdByLeaf": "261112-BUG-L62",
-      "fileBlob": "1b3be23cea168bdec51dedcc87ecb6c0d369aece",
-      "id": "DFR-JPRPD6",
-      "owner": "261112-BUG",
-      "passage": "docs/getting-started.md lines 196-200 (Step 5 first-visit 20 s timeout workaround)",
-      "reason": "Lines 196-200 still describe the pre-BUG-R62 ~20 s first-visit timeout to 'embedded chat control unavailable', whereas BUG-R62@v1 anchors the 10 s readiness window to iframe onLoad (resetting across bootstrap double-loads) with a 45 s outer cold-load cap; deferred to preserve the passed frontend-only code freeze."
     }
   ],
   "document": "docs/getting-started.md",
@@ -45,16 +44,16 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 23,
+  "revision": 24,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "68023c34b7d22c6b4131caed18c611104caae038",
+      "blob": "3031d7375138a639cb806dee896556e7e8d12b14",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     },
     {
-      "blob": "f773661b8296054004b3ee3642cfe01836a8f11c",
+      "blob": "f8539861d43158f3b4eb9f0be9cd5e950fef2d98",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/dashboard.py"
     },
@@ -64,7 +63,7 @@
       "path": "mcp/src/agents_remember/kernel/primitives/mcp_settings_location.py"
     },
     {
-      "blob": "db98b24ece4db859be7ae59e4702eb4aacbc9f9e",
+      "blob": "08f73604be1d5983fb54570ca5a5850cbd5f5ff4",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_role_start.py"
     },
@@ -79,7 +78,7 @@
       "path": "scripts/sync-dashboard.py"
     },
     {
-      "blob": "9f2e68edb2191a0eafbbb0148baead33d08e37d4",
+      "blob": "de887fef64730c6d2d99672a4a7ca2a9c1bc1535",
       "kind": "file",
       "path": "dashboard/package.json"
     },
@@ -99,12 +98,12 @@
       "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/load.ts"
     },
     {
-      "blob": "71deece51f15de37724bf2d20cc1dadab12cbe4a",
+      "blob": "55ea11293361efe0b37290de4d45b1a3eec2f96c",
       "kind": "file",
       "path": "dashboard/src/cockpit/paseoFrameControl.ts"
     },
     {
-      "blob": "682c59f651ead75bb5469a5fe8deb363921cf5a8",
+      "blob": "17cdf340ee66cdd49834beb352cc6d9c3098bf2b",
       "kind": "file",
       "path": "mcp/src/agents_remember/models/tools/tool_answer.py"
     },
@@ -114,7 +113,7 @@
       "path": "mcp/src/agents_remember/cli/role_launch_first_run.py"
     },
     {
-      "blob": "210872f08a0a898df592f68e2330120a451b3ea5",
+      "blob": "3abae7da8a54e80f11d628e0e357640a6b9ce4a0",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_request_rules.py"
     },
@@ -129,45 +128,45 @@
       "path": "mcp/src/agents_remember/cli/discovery.py"
     },
     {
-      "blob": "960570fd8cca7ae2b03709ba08c2e8e74abc269a",
+      "blob": "e46f280c0ee70f5f2fdce299c6493e9280827c3a",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
     },
     {
-      "blob": "832422ed3bf6d60b4bda6f5af1df91efc0218205",
+      "blob": "81d0835e29e069f9ba1dc94ec0249b30ecee232a",
       "kind": "file",
       "path": "mcp/src/agents_remember/install/runtime.py"
     },
     {
-      "blob": "0eaef8fb2966ce40738225cccbbb3814c89da5c5",
+      "blob": "e26559f9b9f90de45e6883302abde5e9a41d00bd",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/primitives/fresh_host.py"
     },
     {
-      "blob": "cd4c4a00df96929ccc38d0999d3611018afc6272",
+      "blob": "8752415c2d5366c8a14cf97e5cffd51e86e1c2a8",
       "kind": "file",
       "path": "dashboard/src/cockpit/role-launcher/RoleLauncher.tsx"
     },
     {
-      "blob": "9198c4f4ce12d5d17e469b271028357fb1a1ecb5",
+      "blob": "5be4a0043a9133dbd4ef49eb9eef1c3addce1568",
       "kind": "file",
       "path": "dashboard/package-lock.json"
     },
     {
-      "blob": "4b1a3301286cb9514f0070cbef4894712ff74b91",
+      "blob": "556f57c2a12c218c8ff5cfde5edf3a74b60eed4d",
       "kind": "file",
       "path": ".github/workflows/publish-mcp-to-pypi.yml"
     }
   ],
   "writer": {
-    "at": "2026-11-30T14:39:00+01:00",
+    "at": "2026-12-01T01:41:43+01:00",
     "by": "agent",
+    "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-17",
     "effort": "unknown",
     "harness": "hermes",
-    "leaf": "261125-DEP-L18",
     "model": "opencode-go:deepseek-v4.1-flash",
     "role": "curator",
-    "seat": "685f60ff-2cb3-4185-a7a5-d8fcf777122a",
+    "seat": "4ee62efa-f33d-400f-85e6-bc9ca24e68e7",
     "task": "261125-DEP",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"

@@ -205,7 +205,9 @@ None.
 
 [4] mcp/src/agents_remember/kernel/primitives/paseo_runtime_settings.py — code file
 
-[22]
+
+
+- - [22]
 - [4]
 
 [5] mcp/src/agents_remember/kernel/primitives/runtime_config.py — code file
@@ -280,7 +282,9 @@ None.
 
 - The default listen address a fresh block carries. [21]
 
-[22] mcp/src/agents_remember/kernel/primitives/fresh_host.py — symbol fresh_host_block
+
+
+- \[22] mcp/src/agents_remember/kernel/primitives/fresh_host.py — symbol fresh_host_block [26]
 
 - Control vocabulary is a zero-internal-import owner of receipt/store/log names and bridge outcome bytes shared by execution, application, explainer and serving seams. [23]
 

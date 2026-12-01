@@ -390,17 +390,6 @@
             }
           },
           "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "110905c498c836b76b43e94314dcb569d93e3749",
-            "content": "sha256:8d8b83e051915b35fbde9472c963efca9a436106dcf4f73ce7f5762574597feb",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
-          },
-          "kind": "code"
         }
       ]
     },

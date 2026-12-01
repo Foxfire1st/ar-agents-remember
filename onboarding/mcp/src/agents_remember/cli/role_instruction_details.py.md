@@ -28,6 +28,7 @@ Preparation calls composition; the receipt restoration path and delayed held-sea
 - `compose_launch_instructions` freezes details (nested symlink-confined `<stem>.details/<source>` when `compact_links=True` or flat `.detail-<sha256>.md` when `compact_links=False`) and substitutes pointers before user-note composition. [1]
 - `_require_detail_target` and `_require_nested_detail_target` accept either legacy flat `.detail-<sha256>.md` or interior-non-symlink-confined `<stem>.details/<source_path>` targets beside the saved handover's canonical directory. [3]
 
+
 - Held-seat opening and receipt restoration invoke `validate_instruction_detail_artifacts` before sending the opening message. [4]
 
 

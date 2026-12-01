@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "f8752a87c3eb6df1b9d60db95ecda912d2574b55",
+        "blob": "88b855378779a840fd37fb636ca8f0bca6b88b63",
         "content": "sha256:a0abc4ead569d8a67d67a8e01a8d07edd5dc33813d24be486be77735cda4a99a",
         "locator": {
           "end": 6163,
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "f8752a87c3eb6df1b9d60db95ecda912d2574b55",
+        "blob": "88b855378779a840fd37fb636ca8f0bca6b88b63",
         "content": "sha256:86ffd298030ed1ed89b21939e6217dcec9fce742e95fc56ab8222d99068d4014",
         "locator": {
           "end": 5103,
@@ -80,7 +80,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f8752a87c3eb6df1b9d60db95ecda912d2574b55",
+            "blob": "88b855378779a840fd37fb636ca8f0bca6b88b63",
             "content": "sha256:1556b38430b0b91643d0aca13936052e01cf50233bcb7f447833531577dd9011",
             "locator": {
               "end": 15,
@@ -92,7 +92,7 @@
         },
         {
           "anchor": {
-            "blob": "f8752a87c3eb6df1b9d60db95ecda912d2574b55",
+            "blob": "88b855378779a840fd37fb636ca8f0bca6b88b63",
             "content": "sha256:e0384fd7a2fb1b964c2b6d2a3453d3456017a6a0751411176817ae3633b28718",
             "locator": {
               "end": 6163,
@@ -109,7 +109,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f8752a87c3eb6df1b9d60db95ecda912d2574b55",
+            "blob": "88b855378779a840fd37fb636ca8f0bca6b88b63",
             "content": "sha256:23ad49cb57e0865d9303685542438541f8b8e3934ed67448a2ad38e8e4f30301",
             "locator": {
               "end": 6684,
@@ -126,12 +126,22 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f8752a87c3eb6df1b9d60db95ecda912d2574b55",
-            "content": "sha256:1bf8c9451213f26b6d371ec683c417383e1e4c3d2bec945584be78a2b5d62295",
+            "blob": "88b855378779a840fd37fb636ca8f0bca6b88b63",
+            "content": "sha256:512c34a35694e5c81599f0816969b891017ce763004eb7c45150b650da143fa9",
             "locator": {
               "end": 6286,
               "kind": "line_range",
               "start": 6186
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "88b855378779a840fd37fb636ca8f0bca6b88b63",
+            "content": "sha256:8030b231319f3d74b07bdb3aa4084ab9dabd6a4645b3a97f59170c18fc8a00e5",
+            "locator": {
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -143,7 +153,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f8752a87c3eb6df1b9d60db95ecda912d2574b55",
+            "blob": "88b855378779a840fd37fb636ca8f0bca6b88b63",
             "content": "sha256:ba07118ef71ef4bb22c3aac786916a3ff0ca49f24986873567230ba3e0bbb66c",
             "locator": {
               "end": 6704,
@@ -160,7 +170,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f8752a87c3eb6df1b9d60db95ecda912d2574b55",
+            "blob": "88b855378779a840fd37fb636ca8f0bca6b88b63",
             "content": "sha256:5c97589759a835246b0fc68a54782ba30cb81d1caa7f0e4d7e3549d59ee8a0a8",
             "locator": {
               "end": 6177,
@@ -227,16 +237,26 @@
       ]
     },
     "8": {
-      "note": "The generated size record holds the current curation capsule (411 Curator, 724 Manager) and judgment detail (355) measurements.\n\nAnchor: \"curator/curation\": 411",
+      "note": "The generated size record holds the current curation capsule (411 Curator, 722 Manager) and judgment detail (355) measurements.\n\nAnchor: \"curator/curation\": 411",
       "targets": [
         {
           "anchor": {
-            "blob": "f8752a87c3eb6df1b9d60db95ecda912d2574b55",
-            "content": "sha256:7ad4cbae342bb609f60c0608eca95dcd241a8bd91d122a582b7f6a487fe7a800",
+            "blob": "88b855378779a840fd37fb636ca8f0bca6b88b63",
+            "content": "sha256:40a6abc8e2de27efc33bd2f9c0f1ddf1f0fdf3b69c393ac0ee1ed87dc83d24c9",
             "locator": {
               "end": 6244,
               "kind": "line_range",
               "start": 6202
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "88b855378779a840fd37fb636ca8f0bca6b88b63",
+            "content": "sha256:8030b231319f3d74b07bdb3aa4084ab9dabd6a4645b3a97f59170c18fc8a00e5",
+            "locator": {
+              "kind": "file"
             }
           },
           "kind": "code"

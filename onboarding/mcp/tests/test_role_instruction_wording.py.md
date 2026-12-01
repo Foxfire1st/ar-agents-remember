@@ -59,11 +59,13 @@ Named-section deletion and relocation controls cover construction-cost escalatio
 ## Evidence
 
 
-- Compiled parented handovers distinguish fixed starter identity from ordinary return role/task addresses; leaf returns name the current Manager. [3]
+
+- The compiled capsules send a return through `role_message` and never point a seat at the agent chat; each stage keeps its assigned reporting route and a chat reply reaches a sender only on its wait. [3]
 
 
 
-- Current instruction cases require staged individual Manager starts: Worker at build, Reviewer at freeze and Curator after code PASS. Handover tests keep agent-ID and recorded-reporting-recipient developer questions distinct from ordinary role/task returns and pin held-message ordering and permission boundaries. The tool-description census still covers role_start_set beside role_start and role_message; those source-text checks prove no live recipient or host consumption. [4]
+
+- Current coordination cases require staged individual Manager starts (Worker at build, Reviewer at freeze and Curator after code PASS), and each role is told how to reach its parent, peers and the developer. [4]
 
 
 

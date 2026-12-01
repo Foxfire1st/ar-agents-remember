@@ -28,25 +28,10 @@
         {
           "anchor": {
             "blob": "ed67a8139e3c2333b37f39992a46802e3aa0397a",
-            "content": "sha256:b3a47ae7ae869522ad91e2099e959c5e2608fb02dc5e39db0821f26397f53021",
+            "content": "sha256:3ffee53b68f50925759229ea661ff3eb0cc0664f7a011adc71bea524384b0cc8",
             "locator": {
-              "end": 73,
-              "kind": "line_range",
-              "start": 65
+              "kind": "file"
             }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "110905c498c836b76b43e94314dcb569d93e3749",
-            "content": "sha256:5138e5f113d4e09a9b6ceee2d12d71de2e2dae51bc4b548dc9bf57e504d8bf12",
-            "locator": {
-              "end": 249,
-              "kind": "line_range",
-              "start": 149
-            },
-            "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
           },
           "kind": "code"
         }

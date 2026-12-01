@@ -32,6 +32,7 @@ dispatch, and the identity a taskless execution keeps across a revive.
 - **Standalone selections.** `StandaloneMasterSelectionTests` admits a manager, a leaf crew and an
   Investigator on a master that no sprint commands, keeps a commanded master's exact-sprint requirement,
   and refuses a sprint supplied for a standalone master.
+- **Bootstrap cold options.** `BootstrapColdLauncherTests` makes a hostless Bootstrap launcher view install the host and then read real options, accepts a block-present soft catalog through the same provision, carries a selected cold payload into the start, refuses to turn a real bridge failure into an install, and keeps another role's missing-host refusal unchanged.
 
 ### Conventions
 
@@ -44,6 +45,7 @@ app so each case observes the answer the dashboard receives.
 - A request's identity does not drift between a taskless revive and a bound one.
 
 ## Evidence
+
 
 
 

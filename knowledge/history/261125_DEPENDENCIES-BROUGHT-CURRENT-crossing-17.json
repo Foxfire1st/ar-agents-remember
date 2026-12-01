@@ -1,0 +1,339 @@
+{
+  "closed": true,
+  "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-17",
+  "rows": [],
+  "schema": "ar-history/v1",
+  "sharedRevisions": [
+    {
+      "record": "DPD-06057Y",
+      "revision": 19
+    },
+    {
+      "record": "DPD-23C91T",
+      "revision": 16
+    },
+    {
+      "record": "DPD-2B7PTY",
+      "revision": 13
+    },
+    {
+      "record": "DPD-3E9E2R",
+      "revision": 19
+    },
+    {
+      "record": "DPD-633P3W",
+      "revision": 23
+    },
+    {
+      "record": "DPD-CZBR1Q",
+      "revision": 26
+    },
+    {
+      "record": "DPD-GNFCSM",
+      "revision": 12
+    },
+    {
+      "record": "DPD-PMZ21Z",
+      "revision": 27
+    },
+    {
+      "record": "DPD-Q4APMS",
+      "revision": 37
+    },
+    {
+      "record": "DPD-XV7QBE",
+      "revision": 18
+    },
+    {
+      "record": "DPD-ZT8YY7",
+      "revision": 53
+    }
+  ],
+  "written": [
+    {
+      "contentDigest": "sha256:57f5c1f85b3d89153ec6225e14ab7208aa93cebc92115ef5c0c0cc3e3a58fdaa",
+      "record": "DPD-06057Y",
+      "revision": 20,
+      "writer": {
+        "at": "2026-12-01T01:41:43+01:00",
+        "by": "agent",
+        "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-17",
+        "effort": "unknown",
+        "harness": "hermes",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "4ee62efa-f33d-400f-85e6-bc9ca24e68e7",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:d8b78f4c45ee461d4fc3dd8de54369cdf27ef2d66dbff287b563a7c8643fbd6d",
+      "record": "DPD-2B7PTY",
+      "revision": 14,
+      "writer": {
+        "at": "2026-12-01T01:41:43+01:00",
+        "by": "agent",
+        "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-17",
+        "effort": "unknown",
+        "harness": "hermes",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "4ee62efa-f33d-400f-85e6-bc9ca24e68e7",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:60c28138414d6f8256e33c6aaeecd03a480f657d0f610273749aa28f5bf14723",
+      "record": "DPD-3E9E2R",
+      "revision": 20,
+      "writer": {
+        "at": "2026-12-01T01:41:43+01:00",
+        "by": "agent",
+        "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-17",
+        "effort": "unknown",
+        "harness": "hermes",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "4ee62efa-f33d-400f-85e6-bc9ca24e68e7",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:f64dc8c7e8d641cd63eae2d86603de652f1bb94c76af6ed06bb5c58928b860df",
+      "record": "DPD-633P3W",
+      "revision": 24,
+      "writer": {
+        "at": "2026-12-01T01:41:43+01:00",
+        "by": "agent",
+        "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-17",
+        "effort": "unknown",
+        "harness": "hermes",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "4ee62efa-f33d-400f-85e6-bc9ca24e68e7",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:39ca2abf7c3f64205f57d2bbdc4cd1e126326de35d07d0f88c9de754302187fb",
+      "record": "DPD-8PE0G9",
+      "revision": 26,
+      "writer": {
+        "at": "2026-12-01T01:41:43+01:00",
+        "by": "agent",
+        "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-17",
+        "effort": "unknown",
+        "harness": "hermes",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "4ee62efa-f33d-400f-85e6-bc9ca24e68e7",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:7a0eca2c02362c92a23676acc65fdfe15cf0ec62ad5638f5b19d7c4773632401",
+      "record": "DPD-B540GW",
+      "revision": 25,
+      "writer": {
+        "at": "2026-12-01T01:41:43+01:00",
+        "by": "agent",
+        "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-17",
+        "effort": "unknown",
+        "harness": "hermes",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "4ee62efa-f33d-400f-85e6-bc9ca24e68e7",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:23b73a44e7a69b1b5bc1fcc8cce3cafcdbc74e8f4294160f63c162b9f375c313",
+      "record": "DPD-CZBR1Q",
+      "revision": 27,
+      "writer": {
+        "at": "2026-12-01T01:41:43+01:00",
+        "by": "agent",
+        "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-17",
+        "effort": "unknown",
+        "harness": "hermes",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "4ee62efa-f33d-400f-85e6-bc9ca24e68e7",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:9171eac6850a8a36b3e9b4f8b2ac54ffb9f138231fd94b2299adf4b70f8fae1f",
+      "record": "DPD-FR0VZP",
+      "revision": 21,
+      "writer": {
+        "at": "2026-12-01T01:41:43+01:00",
+        "by": "agent",
+        "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-17",
+        "effort": "unknown",
+        "harness": "hermes",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "4ee62efa-f33d-400f-85e6-bc9ca24e68e7",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:f6a942705b0df982e503722829320cc34c547450e4574e8b320b72e2b13f5920",
+      "record": "DPD-GHEXS9",
+      "revision": 23,
+      "writer": {
+        "at": "2026-12-01T01:41:43+01:00",
+        "by": "agent",
+        "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-17",
+        "effort": "unknown",
+        "harness": "hermes",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "4ee62efa-f33d-400f-85e6-bc9ca24e68e7",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:6dadf935a1011c582c5046e922ea9f322b4cade27332f542db97140e8ab286c2",
+      "record": "DPD-GNFCSM",
+      "revision": 13,
+      "writer": {
+        "at": "2026-12-01T01:41:43+01:00",
+        "by": "agent",
+        "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-17",
+        "effort": "unknown",
+        "harness": "hermes",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "4ee62efa-f33d-400f-85e6-bc9ca24e68e7",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:5c00af254a15de3048b78a836a7031c912760798d17f96679b905230e5751ff2",
+      "record": "DPD-K2QMWQ",
+      "revision": 31,
+      "writer": {
+        "at": "2026-12-01T01:41:43+01:00",
+        "by": "agent",
+        "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-17",
+        "effort": "unknown",
+        "harness": "hermes",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "4ee62efa-f33d-400f-85e6-bc9ca24e68e7",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:4f5cdd3f86320200aefeb4b56e961b2d7cdf45eec0dc9dfea2d95b0298722085",
+      "record": "DPD-MQCJK4",
+      "revision": 24,
+      "writer": {
+        "at": "2026-12-01T01:41:43+01:00",
+        "by": "agent",
+        "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-17",
+        "effort": "unknown",
+        "harness": "hermes",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "4ee62efa-f33d-400f-85e6-bc9ca24e68e7",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:343ceec89b5031f36a5dc2935e38588f83f8994a28208ba79b1081511712b1d9",
+      "record": "DPD-PMZ21Z",
+      "revision": 28,
+      "writer": {
+        "at": "2026-12-01T01:41:43+01:00",
+        "by": "agent",
+        "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-17",
+        "effort": "unknown",
+        "harness": "hermes",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "4ee62efa-f33d-400f-85e6-bc9ca24e68e7",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:0082a40d6413f1168ea220ad03b00d5f6f1c96fa951d44186fc18d6e708fcfab",
+      "record": "DPD-Q4APMS",
+      "revision": 38,
+      "writer": {
+        "at": "2026-12-01T01:41:43+01:00",
+        "by": "agent",
+        "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-17",
+        "effort": "unknown",
+        "harness": "hermes",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "4ee62efa-f33d-400f-85e6-bc9ca24e68e7",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:5c7507cca5617b90f9daa5b01a9e23b1a51d1b9204fecd9e67d8edaa459f6952",
+      "record": "DPD-XV7QBE",
+      "revision": 19,
+      "writer": {
+        "at": "2026-12-01T01:41:43+01:00",
+        "by": "agent",
+        "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-17",
+        "effort": "unknown",
+        "harness": "hermes",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "4ee62efa-f33d-400f-85e6-bc9ca24e68e7",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    }
+  ]
+}

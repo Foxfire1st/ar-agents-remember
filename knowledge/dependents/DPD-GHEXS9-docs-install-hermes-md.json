@@ -1,11 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "97dcb8f7853face7b118dbe157c935b149d41e2f",
-    "commit": "268b5e2861c845d008efe7ab314f1b6fe8a4d0ed",
+    "codeTree": "7f958d524ac1f26a61fe12c983763dac7323f183",
+    "commit": "37fb79c3280f10ce9a49b5a696d473a5bd8a3ee5",
     "role": "curator",
-    "statement": "Audited docs/install/hermes.md at the 97dcb8f7 candidate: its Paseo provisioning steps and paseoRuntime guidance name no host version and remain accurate after the bridge comment moved to the 0.17.4 pin.",
-    "task": "261125-DEP-L19",
-    "uncommitted": true
+    "statement": "Re-confirmed docs/install/hermes.md at the merged DEP master-sync tree 7f958d52 (DEP master over FEA-L1): the Hermes page starts from the dashboard launcher with no tool-server registration, and its Paseo provisioning steps and paseoRuntime guidance name no host version and remain accurate after the bridge comment moved to the 0.17.4 pin.",
+    "task": "261125-DEP-L16",
+    "uncommitted": false
   },
   "document": "docs/install/hermes.md",
   "id": "DPD-GHEXS9",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 22,
+  "revision": 23,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -26,7 +26,7 @@
       "path": "mcp/src/agents_remember/kernel/primitives/paseo_runtime_settings.py"
     },
     {
-      "blob": "0eaef8fb2966ce40738225cccbbb3814c89da5c5",
+      "blob": "e26559f9b9f90de45e6883302abde5e9a41d00bd",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/primitives/fresh_host.py"
     },
@@ -36,12 +36,12 @@
       "path": "mcp/src/agents_remember/serving/paseo/paseo_provision.py"
     },
     {
-      "blob": "210872f08a0a898df592f68e2330120a451b3ea5",
+      "blob": "3abae7da8a54e80f11d628e0e357640a6b9ce4a0",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_request_rules.py"
     },
     {
-      "blob": "31501ff29c4aa9f156fb2187c93ce7401f4fdb2a",
+      "blob": "07d02575edccfd72cf447b3de11c54abfe891124",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
     },
@@ -106,9 +106,23 @@
       "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
     },
     {
-      "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
+      "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
     }
-  ]
+  ],
+  "writer": {
+    "at": "2026-12-01T01:41:43+01:00",
+    "by": "agent",
+    "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-17",
+    "effort": "unknown",
+    "harness": "hermes",
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "role": "curator",
+    "seat": "4ee62efa-f33d-400f-85e6-bc9ca24e68e7",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
 }

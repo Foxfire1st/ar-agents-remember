@@ -30,7 +30,7 @@ saved-call replay semantics are otherwise unchanged.
 
 ## Predecessor reports, observed choices and public fields
 
-`_run_prepared_launch` collects predecessor reports before running, routes held launches without a prompt to `role_deferred_held.defer_held_launch` (which archives a live predecessor first, settles it via `finish_replacing_predecessor`, or keeps `pendingArchiveAgentId` debt without reserving on archive/write failure), and for non-held launches delegates confirmed predecessor retirement and folder closure to `role_retirement_receipt.finish_replacing_predecessor` (also settling the predecessor's held store when `settled.predecessor_settled`). The imported compatibility name `_observe_launch_choices` delegates to `role_launch_choices.observe_launch_choices`: it records requested/observed model, effort, mode and feature facts, updates a step-up’s displayed model while retaining requestedModel, and warns on stated mode/feature mismatches.  `_public_execution` additionally exposes `choices`, `instructionComposition`, `taskDocumentFiles`, `assignmentReadGrant`, `predecessorCollectionError` and `reportCollection`, delegating leaf holder and closing-mark projection to `role_deferred_held`. `_request_digest` drops an empty feature map so old requests keep their digest, and `_archived_receipt_for_selection` returns the archived receipt so the dispatch route can record predecessor reports.
+`_run_prepared_launch` collects predecessor reports before running, routes held launches without a prompt to `role_deferred_held.defer_held_launch` (which archives a live predecessor first, settles it via `finish_replacing_predecessor`, or keeps `pendingArchiveAgentId` debt without reserving on archive/write failure), and for non-held launches delegates confirmed predecessor retirement and folder closure to `role_retirement_receipt.finish_replacing_predecessor` (also settling the predecessor's held store when `settled.predecessor_settled`). The imported compatibility name `_observe_launch_choices` delegates to `role_launch_choices.observe_launch_choices`: it records requested/observed model, effort, mode and feature facts, updates a step-up’s displayed model while retaining requestedModel, and warns on stated mode/feature mismatches.  `_public_execution` additionally exposes `choices`, `instructionComposition`, `taskDocumentFiles`, `assignmentReadGrant`, `predecessorCollectionError`, `reportCollection` and `secondCopyLoaded`, delegating leaf holder and closing-mark projection to `role_deferred_held`. Canonical digests live in `role_launch_digest` and `role_launch_request_digest`; `role_launch_second_copy` owns the second-copy finding and warning; this module re-exports those names for its callers. `_request_digest` drops an empty feature map so old requests keep their digest, and `_archived_receipt_for_selection` returns the archived receipt so the dispatch route can record predecessor reports.
 
 ## Current Contract — Scoped Launch And Settings Changes
 
@@ -52,6 +52,7 @@ Existing schema/read refusals, exclusive receipt creation, canonical taskless id
 
 
 - The receipt reader (defined in `role_receipt_files.py` and re-exported here) distinguishes absence, unreadable bytes, invalid JSON and wrong or non-object receipt schemas. [3]
+
 
 
 
@@ -90,6 +91,7 @@ An Investigator receipt address requires its exact request UUID.
 
 
 ## Refreshed current evidence
+
 
 
 
@@ -154,12 +156,15 @@ A receipt moved by Start between inspection and reading is treated as absent.
 
 
 
+
 - Ordinary Retry enters restoration for a recorded artifact reference. The restore path checks its targets and validates frozen detail references before writing. [17]
 
 
 
 
+
 - Request identity includes a supplied step-up value and normalizes an override with an empty feature map. [18]
+
 
 
 
@@ -189,6 +194,7 @@ A receipt moved by Start between inspection and reading is treated as absent.
 
 
 - `_read_receipt` (in `role_receipt_files.py`, re-exported here) distinguishes a missing receipt from an unreadable or malformed one: non-regular paths refuse, decoding/JSON/value-conversion/depth failures return HTTP 409 with reconcile advice, and non-object/wrong-schema records are malformed. The document reader adds shared chat-shape validation; none of these refusals rewrites a receipt or starts/replays a launch. [15]
+
 
 
 

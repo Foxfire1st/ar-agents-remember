@@ -25,7 +25,7 @@ the dashboard refuses, in the same words.
   `compile_handover()` supplying the binding that names the selection.
 - **The registered surface.** `RegisteredRoleToolTests` registers the tools and calls them as a harness
   would: they are registered under their names and answer inside the envelope; `mode` is absent from the
-  tool schema and rejected by the HTTP route; a chat without a role starts a parentless Architect; and
+  tool schema and rejected by the HTTP route; a chat without a role is refused and pointed at the dashboard; and
   the registered tool refuses what the dashboard refuses in the same words.
 - **Brief deferral.** The first start and same-request retry both warn about deferral. The log linked from each response reports `preparation.briefsProblem`, running status and the same agent ID. The fixture records one seat and one enclosure start, leaves `.gitignore` unchanged and creates no `briefs/` directory. The ordinary start omits the advisory and the preparation model rejects an unrelated field.
 - **Reads during catalog discovery.**
@@ -53,13 +53,16 @@ the CLI helpers directly, and use `paseo_role_tools_test_support` for the bridge
 
 
 
+
 - The serialization test observes the second Start reaching the held dispatch lock before it checks that the call remains pending. [2]
+
 
 
 
 - The create observer sees the role, task and report registration under the dispatch lock before the host creates the agent. [6]
 
+
 - May-start rules, another starter's receipt, a reused request id and the registered tool surface are asserted here. [1]
-- The controlled fixture patches the actual bridge, caller, recipient, held-store and retirement owners after extraction. The registry still exposes role_start, role_start_set, user_settings_init and role_message, and an unbound role_start_set call is refused. [3]
+- The controlled fixture patches the actual bridge, caller, recipient, held-store and retirement owners after extraction. The registry exposes role_start, role_start_set, user_settings_init and role_message; an unbound caller is refused before any selection is checked. [3]
 - A native binding refusal carries no redundant operation envelope. [4]
 - The role answer stays concise while a real `tool_call_context` supplies the dispatch log for detailed controls. [5]

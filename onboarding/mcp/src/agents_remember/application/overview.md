@@ -446,6 +446,8 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/application/review
 - **The shipped read the new route delegates to, reused unchanged by this leaf.** [241]
 
 
+
+
 - The `read_ar_files` application entry point can name cards and overviews and add rule text in a fuller reply. A compact reply can keep only the bounded row fields and brief pointer. The response model has no `published_intent` field. [242]
 
 
@@ -554,6 +556,8 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/application/review
 - The chain rows last in the declared order. [335]
 - The family seed's selection. [336]
 - The family seed on the mounted read, and one rule for a named revision. [337]
+
+
 
 
 - The mounted read_ar_files route can return governing locations, states and rule text when space permits. Compact rows can retain paths, status and brief pointers with freshness. Source, card and overview bodies stay in their files. [338]
@@ -688,6 +692,8 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/application/review
 - **Retained historical source account — superseded by the current route account:** Knowledge threshold remains 8,000 tokens; count belongs to the log under MIK-R108. [477]
 
 - Complete response validation and logging remain separate from caller-sized status projection. [478]
+
+
 
 
 - **Retained historical source account — superseded by the current route account:** Native sibling preparation, held delivery and starter-owned retirement stay distinct from task acceptance. Anchor: `_launch_prepared_role_session`, `dispatch_leaf_set` [480]

@@ -1,11 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "f8e412b1dbc181af07626c6fef1622b7cefa54f7",
-    "commit": "1b5eaf90305a4d2722e8a69024656d9856759335",
+    "codeTree": "7f958d524ac1f26a61fe12c983763dac7323f183",
+    "commit": "37fb79c3280f10ce9a49b5a696d473a5bd8a3ee5",
     "role": "curator",
-    "statement": "Verified docs/roles.md against the L27 rebound candidate: its role table and workflow text still stand on the Reviewer role, every recorded link resolves at the rebound code tree, and nothing contradicts the first-message token repair or the zero-headroom wire fact.",
-    "task": "261125-DEP-L27",
-    "uncommitted": true
+    "statement": "Re-confirmed docs/roles.md at the merged DEP master-sync tree 7f958d52 (DEP master over FEA-L1): the roles page places every role start in the dashboard launcher, describes Bootstrap as the free agent, and its role table and workflow text still stand on the Reviewer role with every recorded link resolving.",
+    "task": "261125-DEP-L16",
+    "uncommitted": false
   },
   "document": "docs/roles.md",
   "id": "DPD-B540GW",
@@ -17,11 +17,11 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 24,
+  "revision": 25,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "fdfe00e4159d2c80677bfa363263e414f93827e3",
+      "blob": "05537bf4f2c868875eddfeffea09d987aabbb4bf",
       "kind": "file",
       "path": "mcp/src/agents_remember/models/role_launcher.py"
     },
@@ -36,12 +36,12 @@
       "path": "mcp/src/agents_remember/application/role_launch_context.py"
     },
     {
-      "blob": "db98b24ece4db859be7ae59e4702eb4aacbc9f9e",
+      "blob": "08f73604be1d5983fb54570ca5a5850cbd5f5ff4",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_role_start.py"
     },
     {
-      "blob": "f1ec784fb712132b80aeefee987941d3ebcf5feb",
+      "blob": "0e28a7d8f9a0db5dc26a6e49feebe274e960e425",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_role_caller.py"
     },
@@ -61,7 +61,7 @@
       "path": "mcp/src/agents_remember/cli/role_launch_workspace.py"
     },
     {
-      "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
+      "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
     },
@@ -146,12 +146,12 @@
       "path": "skills/l-01-agent-lifecycles/roles/worker.md"
     },
     {
-      "blob": "5c00de98823ae8d0ddbdd099bf55902a15dcf453",
+      "blob": "7d683af08e6c03ed01997cd5badcd6eb096d6670",
       "kind": "file",
       "path": "skills/l-01-agent-lifecycles/core/launcher.md"
     },
     {
-      "blob": "f70363567f07a71c94b751d9c61b9064ae21ddf3",
+      "blob": "e5462203731b46e0f8f5356c28e7bda1f0a79cd3",
       "kind": "file",
       "path": "skills/l-01-agent-lifecycles/core/authority.md"
     },
@@ -171,9 +171,23 @@
       "path": "skills/l-01-agent-lifecycles/operations/implementation.md"
     },
     {
-      "blob": "31501ff29c4aa9f156fb2187c93ce7401f4fdb2a",
+      "blob": "07d02575edccfd72cf447b3de11c54abfe891124",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
     }
-  ]
+  ],
+  "writer": {
+    "at": "2026-12-01T01:41:43+01:00",
+    "by": "agent",
+    "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-17",
+    "effort": "unknown",
+    "harness": "hermes",
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "role": "curator",
+    "seat": "4ee62efa-f33d-400f-85e6-bc9ca24e68e7",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
 }

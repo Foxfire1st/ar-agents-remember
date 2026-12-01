@@ -2,38 +2,19 @@
 
 ## Purpose
 
-Describe the developer-facing chat without a role. It answers research inline and hands managed work to a distinct host agent; it never becomes the Architect.
+Describe a chat outside Agents Remember. It answers research questions inline and routes role work to the dashboard; it never starts a role or calls an Agents Remember tool.
 
 ## Code Commentary
 
-The current source has no spawn-role or plane identity selector. The launcher has no seat binding or worktree; its free-chat routing name does not imply an ambient session lifecycle. It resolves the sprint and writes the developer’s request into its canonical document before one `role_start` call. An Architect start carries neither a brief nor a document reference; the developer is told where the request lives and speaks with the agent in the dashboard. Role settings supply the harness, model and effort. A dashboard start uses the mode chosen in its launcher first. The role_start tool carries no mode argument. In the absence of a dashboard choice, the next sources are the applicable host profile, the matching role settings row and the advertised host default, in that order. The last choice requires a known mode catalog and an advertised default. The create request omits the mode field when no choice applies. `role_message` from this unbound chat is refused, and a refused start never falls back to another tool.
+A chat that no role start launched is outside Agents Remember: that mode is unsupported. It takes no role, starts none, and calls no Agents Remember tool. The product registers no tool server in a harness, and every seat, the Bootstrap included, starts from the dashboard's role launcher, which gives the seat its own bound `agents-remember-task` server and the role's scoped tools.
 
-For a first sprint only, the launcher creates the sprint document, a master and its first leaf before it starts the Architect, and writes into them only the developer's request and scope: no requirement packets and no approved order.
+Research-only questions are answered inline without a role, task document, worktree or task artifact. Work on a code repository is routed to the dashboard: open `agents-remember dashboard`, choose the role in the launcher on the Chats tab, and press Start. The file calls no `role_start`, `role_message` or other Agents Remember tool; a refusal in the dashboard is reported to the developer, never retried from the chat.
 
-An explicit developer-named role and task selects the bounded takeover route through the same `role_start`; no incumbent is privately replaced and no exact-id attachment is improvised. After a start the launcher stops local role work. The launcher remains outside `roles/`, because it is not a role seat.
-
-Retained corpus composition metadata is not proof of what a native launched agent receives.
+This routing condition lives in `core/` so readers enumerating `roles/` see only seats. It is not a role and holds no binding or worktree.
 
 ## Evidence
 
-- Unbound free chat has no role binding or worktree; research stays inline and does not become a role. [8]
-
-
-- Managed work is written into the sprint before one parentless Architect start without a brief or document reference. [9]
-
-
-- Only an explicitly developer-named role and task takes the bounded takeover route. [10]
-
-- No other start or message route and no local work after start is permitted. [11]
-
-- The launcher remains outside roles because it is not a role seat. [12]
-
-
-
-- The source assertions exclude launcher from roles, retain ambient metadata and separately check the two native routing conditions; this is not an executed PASS. [14]
-
-### Repo-Internal References (renewed)
-
-- The manifest retains ambient-launcher metadata outside the role registry; this is not the native routing-condition set. Anchor: `is_role` [13]
-
-- Launch settings and host data supply an applicable permission mode at creation. [15]
+- A chat outside Agents Remember takes no role, starts none and calls no AR tool; every seat starts from the dashboard role launcher. [20]
+- Research questions are answered inline without a role, task document, worktree or task artifact. [21]
+- Role work is routed to the dashboard launcher, and no `role_start`, `role_message` or other AR tool is called from the chat. [22]
+- The routing condition stays outside the role registry. [23]

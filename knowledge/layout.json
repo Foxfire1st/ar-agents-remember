@@ -275,9 +275,6 @@
     "file:docs/concepts.md": [
       "knowledge/dependents/DPD-3P9XTZ-roadmap-md.json"
     ],
-    "file:docs/install/cursor.md": [
-      "knowledge/dependents/DPD-CZBR1Q-readme-md.json"
-    ],
     "file:docs/reference/mcp-tools.md": [
       "knowledge/dependents/DPD-Q4APMS-mcp-readme-md.json"
     ],

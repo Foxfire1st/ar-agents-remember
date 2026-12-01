@@ -17,4 +17,5 @@ Observe the mutations one installer call makes, including the ones an interrupte
 - The call-local capture, set and reset around the one call. [1]
 - The before/after observation that names changed entries without masking the error. [2]
 - Missing ancestors, a removed tree and a copied file's entry states. [3]
+
 - An installer failure reports the files already written, an occupied file returns a refusal with its partial effects, and a partial tree removal names the deleted child. [4]

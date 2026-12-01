@@ -100,133 +100,14 @@
       "targets": [
         {
           "anchor": {
-            "blob": "821f21c80bdb705adf01849d194ac6ef9bfb6375",
-            "content": "sha256:444c32f1b0e907dbe1245fa6a174a4a8ed0b637d22f18a99bb24dfd9b993c819",
+            "blob": "caa31acfc6216dcacef66f4423c052aaebd7d897",
+            "content": "sha256:5173dd382e9f2366a30d00676fe35152f622bcb9355d13faa44293526a66bc37",
             "locator": {
-              "end": 223,
-              "kind": "line_range",
-              "start": 175
-            },
-            "path": "dashboard/src/cockpit/RoleChatsView.tsx"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "048b32b6982011c16588c213c0e77d2c806b8886",
-            "content": "sha256:b48673f228293f174d0711ec94007ede82850ec36fbb210a4c78af09c3f8633c",
-            "locator": {
-              "end": 199,
-              "kind": "line_range",
-              "start": 166
+              "kind": "file"
             },
             "path": "dashboard/src/cockpit/roleChatExecutionView.ts"
           },
           "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "9587f2f625e895a2933a3474ec4cfab7f630fdc0",
-            "content": "sha256:52cc94fcb358aeaf1bbef412313954442891c30ecc80a4c3e5f2c89be6bc52c8",
-            "locator": {
-              "end": 62,
-              "kind": "line_range",
-              "start": 47
-            },
-            "path": "dashboard/src/cockpit/role-launcher/roleLauncherReadiness.ts"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "9587f2f625e895a2933a3474ec4cfab7f630fdc0",
-            "content": "sha256:d5372224738d6383300f87859323a20ef703f4356b1634538e513c6740fc91a5",
-            "locator": {
-              "end": 101,
-              "kind": "line_range",
-              "start": 90
-            },
-            "path": "dashboard/src/cockpit/role-launcher/roleLauncherReadiness.ts"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "cd4c4a00df96929ccc38d0999d3611018afc6272",
-            "content": "sha256:8d87115e45a40832bb2083b5baf17e3d23c36a2595e57c1e8864fb76d418bd02",
-            "locator": {
-              "end": 1035,
-              "kind": "line_range",
-              "start": 1003
-            },
-            "path": "dashboard/src/cockpit/role-launcher/RoleLauncher.tsx"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "4840d92f984d048a79d6a1d03e3dd98b87b8273b",
-            "content": "sha256:9847c20aaaf04fbf7961c5ed515c85e558d4bf60ec38e52e55e0e6b5bd69b57e",
-            "locator": {
-              "end": 544,
-              "kind": "line_range",
-              "start": 521
-            },
-            "path": "dashboard/src/cockpit/RoleChats.launcher.test.tsx"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "4840d92f984d048a79d6a1d03e3dd98b87b8273b",
-            "content": "sha256:1de984a534016cc8f5dfedc2db9559aa0d868c49b18d3f043a3c1c6bb3743b61",
-            "locator": {
-              "end": 573,
-              "kind": "line_range",
-              "start": 548
-            },
-            "path": "dashboard/src/cockpit/RoleChats.launcher.test.tsx"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "4840d92f984d048a79d6a1d03e3dd98b87b8273b",
-            "content": "sha256:dd9da0e260fbe28fdbec9343e12f6594d463e7aea14aebf6702ba324aa75579b",
-            "locator": {
-              "end": 627,
-              "kind": "line_range",
-              "start": 599
-            },
-            "path": "dashboard/src/cockpit/RoleChats.launcher.test.tsx"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "532cb568b8b42c4f4519a1d95ae9949991b4d47a",
-            "content": "sha256:27947e2886962c8e1ac6e7f5cbee84a495eb0834496e138706848e032dc5cf87",
-            "locator": {
-              "end": 482,
-              "kind": "line_range",
-              "start": 475
-            },
-            "path": "dashboard/src/cockpit/roleLaunchModel.ts"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "033dc28fc218f4f1005b043737f724ce1ce3fe74",
-            "content": "sha256:e2aac63e23625b3e61f0f5ec132f80dc5848bfcfc5bf0f3c7120ac70144c4122",
-            "locator": {
-              "end": 44,
-              "kind": "line_range",
-              "start": 26
-            },
-            "path": "dashboard/src/cockpit/role-launcher/RoleLauncher.catalog.test.tsx"
-          },
-          "kind": "test"
         }
       ]
     },
@@ -1228,7 +1109,7 @@
         },
         {
           "anchor": {
-            "blob": "048b32b6982011c16588c213c0e77d2c806b8886",
+            "blob": "caa31acfc6216dcacef66f4423c052aaebd7d897",
             "content": "sha256:b092cafb815fd85b0f00794dcbf5206b8e2ca9f8dfe5c72030d845b316f0a735",
             "locator": {
               "end": 85,
@@ -1819,40 +1700,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "eb679f7ebe908f402c7206a7e41321494d12c943",
-            "content": "sha256:310e206f9793276211d7de0cf81cbaaf8604324351aaed6f83d133c88af1b55c",
+            "blob": "caa31acfc6216dcacef66f4423c052aaebd7d897",
+            "content": "sha256:5173dd382e9f2366a30d00676fe35152f622bcb9355d13faa44293526a66bc37",
             "locator": {
-              "end": 38,
-              "kind": "line_range",
-              "start": 5
+              "kind": "file"
             },
-            "path": "dashboard/src/cockpit/role-launcher/StepUpControl.tsx"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "532cb568b8b42c4f4519a1d95ae9949991b4d47a",
-            "content": "sha256:e94ce744138d811be42f0b09155b403c8b40d85032929844d944b28d2867fae2",
-            "locator": {
-              "end": 133,
-              "kind": "line_range",
-              "start": 120
-            },
-            "path": "dashboard/src/cockpit/roleLaunchModel.ts"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "aa67492c22dfb0af1fca1cc4c454ffcac086b375",
-            "content": "sha256:d6c2707ff3aa64881b04913c64c8567224457b1e3b5caa630dcb2c8e1512e554",
-            "locator": {
-              "end": 28,
-              "kind": "line_range",
-              "start": 8
-            },
-            "path": "mcp/src/agents_remember/cli/role_launch_choices.py"
+            "path": "dashboard/src/cockpit/roleChatExecutionView.ts"
           },
           "kind": "code"
         }

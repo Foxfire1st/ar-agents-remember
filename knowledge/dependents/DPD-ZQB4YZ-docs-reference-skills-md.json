@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "39b7bfbd8f61c30ea846d1f26bc74a3dc2f5b355",
-    "commit": "11cd92e384253e666c47a1acc25ac57aec56a9ec",
+    "codeTree": "a449006453aa3f03806efc553240200f6daa7482",
+    "commit": "757ddbffc0020237d662492f47e4986585e8667f",
     "role": "curator",
-    "statement": "Audited docs/reference/skills.md against 261125-DEP-L4 tree 39b7bfbd (DEP-R04@v2 public-API-only mcp 2.3.0 boundary): SEP-2640 skills extension serving and resource publication remain accurate with zero contradictions.",
-    "task": "261125-DEP-L4",
+    "statement": "Audited docs/reference/skills.md at this leaf's candidate: the skills reference now describes the launcher's dashboard start and the Bootstrap free agent.",
+    "task": "261130-FEA-L1",
     "uncommitted": true
   },
   "document": "docs/reference/skills.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 11,
+  "revision": 12,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -72,14 +72,17 @@
     }
   ],
   "writer": {
-    "at": "2026-11-27T21:28:23+01:00",
+    "at": "2026-11-30T22:26:17+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261125-DEP-L4",
-    "model": "gemini-4-neon-high",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261130-FEA-L1",
+    "model": "opencode-go:deepseek-v4.1-flash",
     "role": "curator",
-    "seat": "2db9b00b-8a63-5de8-aa57-db3b054d6d43",
-    "task": "261125-DEP"
+    "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+    "task": "261130-FEA",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
   }
 }

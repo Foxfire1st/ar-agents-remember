@@ -32,11 +32,14 @@ Current source: The handover test asserts Paseo and agents-remember-task host fi
 
 Current source: The first-message control rejects forbidden host strings across generated role prompts. The description control checks three role-agent tool descriptions—role_start, role_message and role_start_set—and separately checks user_settings_init; no stored description or first-message assertion proves host delivery.
 
+
 - The handover test asserts Paseo and agents-remember-task host fields, the role_start/role_message tool names, scoped reader-discovery instructions and held/permission wording. The parentless control requires no invented parent; a started role records its actual starter and role/task return address. The shared handover case pins the six condensed `arMcpUsage` clauses and checks once-only placement before `AR owner assignment and canonical task handover:`. [1]
 
 
 
+
 - The first-message control rejects forbidden host strings across generated role prompts. The description control checks three role-agent tool descriptions—role_start, role_message and role_start_set—and separately checks user_settings_init; no stored description or first-message assertion proves host delivery. [2]
+
 
 
 

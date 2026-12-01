@@ -3,16 +3,14 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "The install guide links five common installation steps and the harness-specific instructions, and records the Python and role-host requirements.",
+      "note": "The install guide links four common installation steps and the harness-specific instructions, and records the Python and role-host requirements.",
       "targets": [
         {
           "anchor": {
-            "blob": "02f555894fb593d11cc54be3386fe56f2c7d0f99",
-            "content": "sha256:6cca5b3798361324f0eb71ca7d7f3ea794671a4bbc4f4cbfdf8f23cc1e98976b",
+            "blob": "a2abf4825f14447af6db4fa80c1c1ed7e47736c5",
+            "content": "sha256:0ab42597769467632fadd32074dd1cffc6083200ad64d708510ff8d9c2e7c280",
             "locator": {
-              "end": 15,
-              "kind": "line_range",
-              "start": 1
+              "kind": "file"
             }
           },
           "kind": "code"

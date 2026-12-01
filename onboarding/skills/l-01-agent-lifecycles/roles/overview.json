@@ -101,27 +101,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "89229a581d2e3e79af8e714c0a36cc07a558b8ba",
-            "content": "sha256:1928921101d2e5e5d6cb143fe8cdc816061da7ccae4be712de000814b6d3dc04",
+            "blob": "0c50cc0f677dcd2c826c7a988d6a337afdb25e98",
+            "content": "sha256:ed43e6c329a45b41e309c91e8bc0fba6bf1dd52be51d82385f33223627e087bc",
             "locator": {
-              "end": 84,
-              "kind": "line_range",
-              "start": 75
+              "kind": "file"
             },
-            "path": "mcp/src/agents_remember/models/role_capsules/vocabulary.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "fdfe00e4159d2c80677bfa363263e414f93827e3",
-            "content": "sha256:c2c351ee65b4c89f84a4ae83a1a7909911c43bdd9d2c693d59aa4d2da387cfb5",
-            "locator": {
-              "end": 37,
-              "kind": "line_range",
-              "start": 23
-            },
-            "path": "mcp/src/agents_remember/models/role_launcher.py"
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
           },
           "kind": "code"
         }
@@ -583,40 +568,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "89229a581d2e3e79af8e714c0a36cc07a558b8ba",
-            "content": "sha256:1928921101d2e5e5d6cb143fe8cdc816061da7ccae4be712de000814b6d3dc04",
+            "blob": "0c50cc0f677dcd2c826c7a988d6a337afdb25e98",
+            "content": "sha256:ed43e6c329a45b41e309c91e8bc0fba6bf1dd52be51d82385f33223627e087bc",
             "locator": {
-              "end": 84,
-              "kind": "line_range",
-              "start": 75
+              "kind": "file"
             },
-            "path": "mcp/src/agents_remember/models/role_capsules/vocabulary.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "fdfe00e4159d2c80677bfa363263e414f93827e3",
-            "content": "sha256:c2c351ee65b4c89f84a4ae83a1a7909911c43bdd9d2c693d59aa4d2da387cfb5",
-            "locator": {
-              "end": 37,
-              "kind": "line_range",
-              "start": 23
-            },
-            "path": "mcp/src/agents_remember/models/role_launcher.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "fdfe00e4159d2c80677bfa363263e414f93827e3",
-            "content": "sha256:ce161272614d41159cb2cd2461007466b8db6bf4c3ad9725c46b82b598305c20",
-            "locator": {
-              "end": 70,
-              "kind": "line_range",
-              "start": 53
-            },
-            "path": "mcp/src/agents_remember/models/role_launcher.py"
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
           },
           "kind": "code"
         }

@@ -21,16 +21,14 @@
   ],
   "references": {
     "2": {
-      "note": "The packaged budget registry records approved word ceilings and the current renewal measurements for instruction capsules.\n\nAnchor: `current_step_ceiling_words`",
+      "note": "The packaged budget registry records approved word ceilings and the current renewal measurements for instruction capsules.",
       "targets": [
         {
           "anchor": {
-            "blob": "f8752a87c3eb6df1b9d60db95ecda912d2574b55",
-            "content": "sha256:61bfe8c540d6c7c993f83cf85a1e453e8689de343539f218197fcb406f9c9286",
+            "blob": "d1e790dce425a17fdccbdd33543f52c9ea5e05d9",
+            "content": "sha256:f9e22252733271600fafabd7413c154502afd45c2f896bb1ffe86d55aac6b926",
             "locator": {
-              "end": 6286,
-              "kind": "line_range",
-              "start": 6165
+              "kind": "file"
             }
           },
           "kind": "code"
