@@ -359,12 +359,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c0bda114f95657268a5d8cbd7d7e890caa10bd2f",
+            "blob": "487f9afa871958242080a39090bd721e91189b70",
             "content": "sha256:5b618c916233fbb800ee634903cc0930bb1d1e99c6bbc106d13abe9f2987055f",
             "locator": {
-              "end": 225,
+              "end": 232,
               "kind": "line_range",
-              "start": 225
+              "start": 232
             },
             "path": "mcp/src/agents_remember/serving/app.py"
           },
@@ -580,27 +580,14 @@
       ]
     },
     "4": {
-      "note": "`McpRuntimeConfig` and `path_is_relative_to` provide configuration and path confinement.\n\nAnchor: `McpRuntimeConfig`, `path_is_relative_to`",
+      "note": "`McpRuntimeConfig` and `path_is_relative_to` provide configuration and path confinement.\n\nAnchor: `McpRuntimeConfig`; `path_is_relative_to`",
       "targets": [
         {
           "anchor": {
-            "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
-            "content": "sha256:f7e3a671dd74edaf4fb7458e477f6f647558535e95963c0686671d32dce9da45",
+            "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
+            "content": "sha256:787701d6d5831d941dce41aea0f15f7a9c1cc1e9599cfb8f3c3822fcf64d92fe",
             "locator": {
-              "kind": "symbol",
-              "name": "McpRuntimeConfig"
-            },
-            "path": "mcp/src/agents_remember/kernel/primitives/runtime_config.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
-            "content": "sha256:034c7e359c605efda03d85d4b7bd1aded24ca7f3d65e4e37234ebb131288dffa",
-            "locator": {
-              "kind": "symbol",
-              "name": "path_is_relative_to"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/kernel/primitives/runtime_config.py"
           },

@@ -3,12 +3,12 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "ed67a8139e3c2333b37f39992a46802e3aa0397a",
-        "content": "sha256:4df62a309c9297b418d3a432286648b3977d819b0b295b3f0f20bb8e6a6c4455",
+        "blob": "33ca088b7b92190d79c65e1e3c189ba9ecd83257",
+        "content": "sha256:d8f223057fb64cbf5004706474cfa32ce32a96719be843193be7daeeb47e6b1a",
         "locator": {
-          "end": 73,
+          "end": 63,
           "kind": "line_range",
-          "start": 70
+          "start": 60
         }
       },
       "id": "RLZ-9GVD09",
@@ -27,11 +27,22 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ed67a8139e3c2333b37f39992a46802e3aa0397a",
-            "content": "sha256:3ffee53b68f50925759229ea661ff3eb0cc0664f7a011adc71bea524384b0cc8",
+            "blob": "33ca088b7b92190d79c65e1e3c189ba9ecd83257",
+            "content": "sha256:d108b56c5e4466c2c4f53f30de96f7f5531f466660f71385bd419ad1d6dc5d88",
             "locator": {
               "kind": "file"
             }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b2e7f2de83b6ac6024f99d0a3b33b5125fd7f211",
+            "content": "sha256:c553cb8db405eef5f9072aebd05976b1a6db2f86ec356f4fd440f418862bf96a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
           },
           "kind": "code"
         }

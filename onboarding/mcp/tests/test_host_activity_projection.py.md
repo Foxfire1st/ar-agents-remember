@@ -19,17 +19,18 @@ The dashboard composition fixture supplies empty registry history and checks tha
 
 ## Evidence
 
-- Watch roots admit the activity directory, not the supervisor lease or broad host home. [1]
 
 
-- The composition fixture reads empty registry history before the snapshot. A separate case rejects a stale reconciliation ID for the same boot. [2]
 
 - Reconciliation replaces stale startup activity and joins only registered roles. [3]
 - New boot requires matching acknowledgement and failed bridge reads remain unknown. [4]
 
 
-- Idle heartbeat passes neither read publications nor relaunch the bridge snapshot. [5]
-- Periodic healing/degraded wakes do not poll host activity or role records. [6]
 
 
 - A failed boot attempt retries only after new publication bytes. [7]
+
+- Watch roots admit the activity directory, not the supervisor lease or broad host home. [1]
+- The composition fixture reads empty registry history before the snapshot. A separate case rejects a stale reconciliation ID for the same boot. [2]
+- Idle heartbeat passes neither read publications nor relaunch the bridge snapshot. [5]
+- Periodic healing/degraded wakes do not poll host activity or role records. [6]

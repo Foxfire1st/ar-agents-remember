@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "d04d4923c6ff209775dfc8e580a922da21fdcba2",
-        "content": "sha256:62d01c4e3b8b9be89dbed2b1ddb48d0e6ed39b877e10006ffdfabf528b482c26",
+        "blob": "a788215c83b8c1e6dd80705c883bf2ff59e55fb1",
+        "content": "sha256:46b888ae3e279baa4c5b9551404a4ddcbc286b89529a569f62ce9445c5c0a13f",
         "locator": {
           "kind": "symbol",
           "name": "pause_for_provider_limit"
@@ -22,15 +22,14 @@
   ],
   "references": {
     "1": {
-      "note": "The drain bypasses uncreated deferred held receipts, uses one confirmation read per new ended stamp for limited live seats, and resolves held messages on confirmed archive or absence.",
+      "note": "The drain bypasses uncreated deferred held receipts, uses one confirmation read per new ended stamp for limited live seats, and resolves held messages on confirmed archive or absence.\n\nAnchor: `pause_for_provider_limit`",
       "targets": [
         {
           "anchor": {
-            "blob": "d04d4923c6ff209775dfc8e580a922da21fdcba2",
-            "content": "sha256:62d01c4e3b8b9be89dbed2b1ddb48d0e6ed39b877e10006ffdfabf528b482c26",
+            "blob": "a788215c83b8c1e6dd80705c883bf2ff59e55fb1",
+            "content": "sha256:e3f2da9e4a4a199a7793af284247030523bab39551bc308c66cd32ec9872921c",
             "locator": {
-              "kind": "symbol",
-              "name": "pause_for_provider_limit"
+              "kind": "file"
             }
           },
           "kind": "code"

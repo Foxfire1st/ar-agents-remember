@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
+        "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
         "content": "sha256:b3abc7cde873284822f4960af79c105794aea858f4768bcad460b4b29d58326d",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
+        "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
         "content": "sha256:d261edb9e59c2b79cf168075d714ea8fa292ab911f2da81beee7f0af3632ea45",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
+        "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
         "content": "sha256:db6c5f786f081df38c1c644faeb54a76f5a6678dc6b732f094ab03fce390b4f7",
         "locator": {
           "kind": "symbol",
@@ -54,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
+        "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
         "content": "sha256:6f1a486fd9f3e6c7c2f5aa9278476b10a684880d1a1388a03222a8b458274f5e",
         "locator": {
           "kind": "symbol",
@@ -71,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
+        "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
         "content": "sha256:a10f35afdc7f18c4e382c96c828b5de597b7467abcafcaa47602b84dfb04b7ca",
         "locator": {
           "kind": "symbol",
@@ -88,7 +88,7 @@
     },
     {
       "anchor": {
-        "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
+        "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
         "content": "sha256:23e8c25c00f9b85edb6e5838f31fc350b3b5bde98e55e7354332f1145aae189d",
         "locator": {
           "kind": "symbol",
@@ -105,8 +105,8 @@
     },
     {
       "anchor": {
-        "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
-        "content": "sha256:4c9359aebd564dac25d3b010d5d6979490e89d0781b1ee219ccc4b2c0fa915dc",
+        "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
+        "content": "sha256:acb32dc98357deb699fe1d693c2bdb403f07460e9864d5873b47e1f49e0fef83",
         "locator": {
           "kind": "symbol",
           "name": "test_foreign_binding_retries_once_and_succeeds_when_retry_confirms"
@@ -122,8 +122,8 @@
     },
     {
       "anchor": {
-        "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
-        "content": "sha256:f52fc8f5bd72943b50ac8d3988782a7e21686af0c09de1f5a366b43311c3685e",
+        "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
+        "content": "sha256:0fa989ccb6d20d62d902111c3139284320fde252b51bad7f807e0e815c98bd6d",
         "locator": {
           "kind": "symbol",
           "name": "TestHeldSeatReconfirmation.test_held_seat_open_retries_once_when_existing_server_is_gone"
@@ -139,7 +139,7 @@
     },
     {
       "anchor": {
-        "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
+        "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
         "content": "sha256:10e7d6727f90c3f3411f0591e2b06ff57d097f779b4efcef8d41b7bdbe5906b3",
         "locator": {
           "kind": "symbol",
@@ -156,8 +156,8 @@
     },
     {
       "anchor": {
-        "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
-        "content": "sha256:4c9359aebd564dac25d3b010d5d6979490e89d0781b1ee219ccc4b2c0fa915dc",
+        "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
+        "content": "sha256:acb32dc98357deb699fe1d693c2bdb403f07460e9864d5873b47e1f49e0fef83",
         "locator": {
           "kind": "symbol",
           "name": "TestForeignBindingAndSingleRetry.test_foreign_binding_retries_once_and_succeeds_when_retry_confirms"
@@ -173,7 +173,7 @@
     },
     {
       "anchor": {
-        "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
+        "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
         "content": "sha256:e91bac5d08450e4c704672e394624586b86bc7d099ac29cb4bf5e924e9f6f6de",
         "locator": {
           "kind": "symbol",
@@ -190,7 +190,7 @@
     },
     {
       "anchor": {
-        "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
+        "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
         "content": "sha256:7f91eaca222cb4746030c357d794394e992209cd382a860af00f96ec32c8f654",
         "locator": {
           "kind": "symbol",
@@ -207,7 +207,7 @@
     },
     {
       "anchor": {
-        "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
+        "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
         "content": "sha256:1077ebec37653d8f6b1d8965f7953b67672a802f8e82ed9343eed8dbdd4e68c8",
         "locator": {
           "kind": "symbol",
@@ -226,15 +226,14 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Foreign binding on attempt 1 archives attempt 1 and retries once under the same `requestId` (`:retry-1`); double failure refuses HTTP 502 with zero live seats.",
+      "note": "Foreign binding on attempt 1 archives attempt 1 and retries once under the same `requestId` (`:retry-1`); double failure refuses HTTP 502 with zero live seats.\n\nAnchor: `TestForeignBindingAndSingleRetry`",
       "targets": [
         {
           "anchor": {
-            "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
-            "content": "sha256:0a4ad5763a3634e6e1fd2e39a4ccba0e8415417837b25592d351a2bc38db9fd1",
+            "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
+            "content": "sha256:e0224bb76d7d5b599eda49800afbbbff1e0932ab1f19ea9714e76d4fe64dbed5",
             "locator": {
-              "kind": "symbol",
-              "name": "TestForeignBindingAndSingleRetry"
+              "kind": "file"
             }
           },
           "kind": "test"
@@ -246,7 +245,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
+            "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
             "content": "sha256:6af1b06aee6443d8ac4d1c0b63b309b60375cd5b7804874355fa1280dcabd2f6",
             "locator": {
               "kind": "symbol",
@@ -262,7 +261,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
+            "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
             "content": "sha256:a3cc4fbf35de8b13d24895509295af98264c6705b6e1cfccd679f9dd8d4d0e89",
             "locator": {
               "kind": "symbol",
@@ -274,15 +273,14 @@
       ]
     },
     "4": {
-      "note": "Held seats create and confirm on first message (or re-confirm legacy pre-created seats) with `skipToolServerWait=True`, return live `recipientAgentId` and `bindingConfirmation` (including on single retry and skipped confirmation), and archive both on double failure.",
+      "note": "Held seats create and confirm on first message (or re-confirm legacy pre-created seats) with `skipToolServerWait=True`, return live `recipientAgentId` and `bindingConfirmation` (including on single retry and skipped confirmation), and archive both on double failure.\n\nAnchor: `TestHeldSeatReconfirmation`",
       "targets": [
         {
           "anchor": {
-            "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
-            "content": "sha256:e127c52c15e12e5ba177a3c608468d77339e365e6db9b411fda05d3b4987b8bd",
+            "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
+            "content": "sha256:e0224bb76d7d5b599eda49800afbbbff1e0932ab1f19ea9714e76d4fe64dbed5",
             "locator": {
-              "kind": "symbol",
-              "name": "TestHeldSeatReconfirmation"
+              "kind": "file"
             }
           },
           "kind": "test"
@@ -294,7 +292,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
+            "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
             "content": "sha256:63ede3fb8e90606a46a7c7a55958fbd4d480bba642e3d2bb3f03b25d6d801f7d",
             "locator": {
               "kind": "symbol",
@@ -305,7 +303,7 @@
         },
         {
           "anchor": {
-            "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
+            "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
             "content": "sha256:c49e7709fc0d14ffcd2335a615d33d0a362ddb9071039a17df0292ddd4a6aacc",
             "locator": {
               "kind": "symbol",
@@ -321,8 +319,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
-            "content": "sha256:4c9359aebd564dac25d3b010d5d6979490e89d0781b1ee219ccc4b2c0fa915dc",
+            "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
+            "content": "sha256:acb32dc98357deb699fe1d693c2bdb403f07460e9864d5873b47e1f49e0fef83",
             "locator": {
               "kind": "symbol",
               "name": "test_foreign_binding_retries_once_and_succeeds_when_retry_confirms"
@@ -337,7 +335,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
+            "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
             "content": "sha256:734e67a89c506664865ea717321dcf2ab194cc6a478255eb76f90045aae714b7",
             "locator": {
               "kind": "symbol",
@@ -353,7 +351,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "749fae066c48c3ac87c0701b8dcee2991fe0c5d8",
+            "blob": "e8d52a350838e382389ef90cd0ad34bbd2c3044e",
             "content": "sha256:22897d4095dea782ba9c05f0237637f01d7f96aad1bf2e20782dda825b9a2a7b",
             "locator": {
               "kind": "symbol",
@@ -365,19 +363,19 @@
         },
         {
           "anchor": {
-            "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
+            "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
             "content": "sha256:b3abc7cde873284822f4960af79c105794aea858f4768bcad460b4b29d58326d",
             "locator": {
-              "end": 723,
+              "end": 732,
               "kind": "line_range",
-              "start": 695
+              "start": 704
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "51b75126ab44256c8947678d15c058a9888ba764",
+            "blob": "1423e4ad7a129c82003753d64cf980681fe89525",
             "content": "sha256:27bffef2eaa1de77cecad3fd3c4151503330f62f351f9016b9d1a517a3b38dd1",
             "locator": {
               "end": 343,
@@ -395,7 +393,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
+            "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
             "content": "sha256:14a263bd4fd2d3b96d1a1dea96fcee0a729ffbb9759ef2d2bd0f4029af765cbf",
             "locator": {
               "kind": "symbol",
@@ -406,7 +404,7 @@
         },
         {
           "anchor": {
-            "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
+            "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
             "content": "sha256:9c9bfe21db522ee91d4e433b1133ad8570278fc0576236d0e969c4b629b8c6ff",
             "locator": {
               "kind": "symbol",

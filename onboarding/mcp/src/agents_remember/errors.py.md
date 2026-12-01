@@ -140,7 +140,6 @@ No cross-repository evidence is required for these file-local claims.
 
 `PaseoRuntimeFailure` now lives here, beside the other named errors, so the shared host modules and the bridge can raise it without importing the CLI package; it carries the code, step, message and optional Paseo detail.
 
-- The shared named host failure and its code/step/message/detail fields. [24]
 
 `SourceFileUnavailableError` carries the reason a cited file cannot be read within the quality check's source policy. Anchor observation handles it as a named not-indexed result rather than aborting the synchronous check.
 
@@ -151,8 +150,10 @@ No cross-repository evidence is required for these file-local claims.
 
 
 
-- **The tokenizer vocabulary and the grammar an install cannot supply: the counter's missing vendored vocabulary and a citation check's missing grammar, each raised rather than downloaded or approximated.** Current anchors: `TokenizerVocabularyError`, `GrammarUnavailableError`. The earlier `ConversationCompositionError`, `HarnessAdapterDisconnectedError` and `NativeHistoryLimitExceeded` names are historical, not classes in this source. [5]
 
 
 
 - **The retention owner's typed failure, whose status distinguishes a ref the record never held, a ref that has moved and a ref that could not be deleted.**  Anchor: `CodeObjectRetentionError` [18]
+
+- The tokenizer vocabulary and the grammar an install cannot supply: the counter's missing vendored vocabulary and a citation check's missing grammar, each raised rather than downloaded or approximated.** Current anchors: `TokenizerVocabularyError`, `GrammarUnavailableError`. The earlier `ConversationCompositionError`, `HarnessAdapterDisconnectedError` and `NativeHistoryLimitExceeded` names are historical, not classes in this source. [5]
+- The shared named host failure and its code/step/message/detail fields. [24]

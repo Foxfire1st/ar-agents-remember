@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "76cb476bd7765cc0ce0dbe8b94a55df15b42f404",
+        "blob": "f901686d30ac95a7fa64c0c25008904e66919e3b",
         "content": "sha256:d045ef94c9920b1023b49ebe798e6c79360adb88d0138bba21b99d8b88eb3fd7",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "76cb476bd7765cc0ce0dbe8b94a55df15b42f404",
+        "blob": "f901686d30ac95a7fa64c0c25008904e66919e3b",
         "content": "sha256:f19680bb06163830a7232e2a3c2f070ca0186558a141333babefe8fdc9e6b4c8",
         "locator": {
           "kind": "symbol",
@@ -38,48 +38,75 @@
   ],
   "realizes": [],
   "references": {
-    "4": {
-      "note": "The parentless table names every launchable role, and an unbound start is refused before any selection.",
+    "1": {
+      "note": "A parentless chat uses the dashboard role table. The fixture names a selection outside the admitted table.",
       "targets": [
         {
           "anchor": {
-            "blob": "76cb476bd7765cc0ce0dbe8b94a55df15b42f404",
-            "content": "sha256:f19680bb06163830a7232e2a3c2f070ca0186558a141333babefe8fdc9e6b4c8",
+            "blob": "f901686d30ac95a7fa64c0c25008904e66919e3b",
+            "content": "sha256:39118baeed6daf7aa8dbab1c16b4dd7ca5d9449766dd2b97827a5b23537bcdda",
             "locator": {
-              "kind": "symbol",
-              "name": "test_an_unbound_start_is_refused_before_any_selection"
+              "end": 217,
+              "kind": "line_range",
+              "start": 77
             }
           },
           "kind": "test"
         }
       ]
     },
-    "5": {
+    "2": {
       "note": "Dispatch names the caller as parent. An exact request ID is repeatable by its starter and the launcher.",
       "targets": [
         {
           "anchor": {
-            "blob": "76cb476bd7765cc0ce0dbe8b94a55df15b42f404",
-            "content": "sha256:ca1b26c26c9eddee2ba10e56cad9637bec834b0e132e7cb166a1aa2c9dfb4886",
+            "blob": "f901686d30ac95a7fa64c0c25008904e66919e3b",
+            "content": "sha256:4c005c0b63ad768ba5d73665d4cb15d205fa101ed3930ecf7fcf42e2a6560907",
             "locator": {
-              "kind": "symbol",
-              "name": "test_a_start_runs_the_launchers_path_with_the_caller_as_parent"
+              "end": 432,
+              "kind": "line_range",
+              "start": 346
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "f901686d30ac95a7fa64c0c25008904e66919e3b",
+            "content": "sha256:27b4202c1d3034e810fa7b74933d5555e8f56b1861029783d05bc1591a3d38e8",
+            "locator": {
+              "end": 649,
+              "kind": "line_range",
+              "start": 574
             }
           },
           "kind": "test"
         }
       ]
     },
-    "6": {
+    "3": {
       "note": "Concurrent Starts serialize. A Start that exceeds the wait names the retry action.",
       "targets": [
         {
           "anchor": {
-            "blob": "76cb476bd7765cc0ce0dbe8b94a55df15b42f404",
+            "blob": "f901686d30ac95a7fa64c0c25008904e66919e3b",
             "content": "sha256:515d79f812a63b5a96aee250d737b66136d8d676024112cc373b84bad46eb3c0",
             "locator": {
-              "kind": "symbol",
-              "name": "test_starts_run_one_at_a_time_and_a_start_waits_for_the_one_before_it"
+              "end": 714,
+              "kind": "line_range",
+              "start": 659
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "f901686d30ac95a7fa64c0c25008904e66919e3b",
+            "content": "sha256:7c0bc5647ab6d3e629a63fe54375afe823640d8e45effcb8ce4446420fd7813c",
+            "locator": {
+              "end": 744,
+              "kind": "line_range",
+              "start": 716
             }
           },
           "kind": "test"

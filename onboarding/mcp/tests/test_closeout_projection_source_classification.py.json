@@ -24,12 +24,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7fd8d8711249af360b180fcac924679aadc00c25",
+            "blob": "b994b8fd69566a852a219bed2e6808131fdbce07",
             "content": "sha256:f2f7882c560a46435e5dc6a031595cd7f97f4385083121decc311cfead18b409",
             "locator": {
-              "end": 755,
+              "end": 758,
               "kind": "line_range",
-              "start": 755
+              "start": 758
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -74,11 +74,11 @@
       ]
     },
     "14": {
-      "note": "The lifecycle catalog lists `mcp/tests/test_closeout_projection_source_classification.py` as an exact consumer of `mcp/tests/_user_settings_guard.py`, `mcp/tests/curator_coherence_test_support.py`, `mcp/tests/fixtures/repository_profiles/node/package-lock.json`, `mcp/tests/writer_worklist_test_support.py`. These source declarations establish no execution or passing result.\n\nAnchor: `mcp/tests/test_closeout_projection_source_classification.py`",
+      "note": "The lifecycle catalog lists `mcp/tests/test_closeout_projection_source_classification.py` as an exact consumer of `mcp/tests/_user_settings_guard.py`, `mcp/tests/curator_coherence_test_support.py`, `mcp/tests/fixtures/repository_profiles/node/package-lock.json`, `mcp/tests/writer_worklist_test_support.py`. These source declarations establish no execution or passing result.",
       "targets": [
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "98e9718d1da6c0e7a9fbd0a86d42d9fa52668f59",
             "content": "sha256:f2f7882c560a46435e5dc6a031595cd7f97f4385083121decc311cfead18b409",
             "locator": {
               "end": 208,
@@ -91,8 +91,8 @@
         },
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
-            "content": "sha256:5e91092cbb30a1af028c25327b44888f6bd866e06815363201102be1ab3ac3a5",
+            "blob": "98e9718d1da6c0e7a9fbd0a86d42d9fa52668f59",
+            "content": "sha256:7e31eef1fa7d24cf1eb10221235c7c40291f3bf9845dd1d21621809241bc1900",
             "locator": {
               "kind": "file"
             },

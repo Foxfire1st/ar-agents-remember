@@ -22,4 +22,5 @@ Apply the two request rules a role launch owes before it writes: the caller's ow
 
 - A harness the host does not run is refused by name. [3]
 
+- The free seat bound to the caller's harness, or refused with the list the host runs. [1]
 - The bridge status mapping the route answers with. [4]

@@ -21,7 +21,8 @@ The native identity discovery case creates its project under a short temporary r
 ## Evidence
 
 
-- The source defines the adapter fixtures and their asserted boundaries. [1]
 
 
 - The native identity discovery case creates its project under a short temporary root. Paseo flattens the absolute project path into one filename component, so the case owns that width while exercising fresh, stale and ambiguous records. [2]
+
+- The source defines the adapter fixtures and their asserted boundaries. [1]

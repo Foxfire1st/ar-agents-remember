@@ -136,12 +136,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "29cf47d7e274427824d534feb726f30d1c3099d0",
+            "blob": "3c8dddafb1c6ca968ce21b835711bb9bf7f50fd8",
             "content": "sha256:fcb57e07c69242e57cf402b54e7177fa03764b47fb25050ddb65e4d460be6816",
             "locator": {
-              "end": 160,
+              "end": 168,
               "kind": "line_range",
-              "start": 129
+              "start": 137
             },
             "path": "CONTRIBUTING.md"
           },

@@ -68,3 +68,6 @@ Leaf revival (`_verify_leaf_revival_scope`, `_revival_contract_path`, `_recorded
 - `_task_document_read_metadata` names `task_doc` first and conditionally deduplicates the `refused-write.md` ladder only when `shared_block` already carries it. [17]
 
 - `_assembled_brief` compacts `shared_block` `skill://` URIs via `compact_skill_uri_links` and passes `link_roots` and condensed `_AR_TOOL_SERVER_USAGE*` into `BriefParts`. [21]
+
+- The shared preparer resolves launch choices before workspace preparation, then compiles the bound task readers and handover. [1]
+- Selection validation and the native Antigravity refusal run before workspace and enclosure preparation. [11]

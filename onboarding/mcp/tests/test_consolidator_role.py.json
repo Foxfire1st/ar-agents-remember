@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "764f40d3105c1cc9f185bbeab7a1521100caab73",
+        "blob": "1159ae44ca231915738a2371812b194d1a3d6a2d",
         "content": "sha256:f7d56c57c544619a6e2bbeaa709737a296fdc7a34a2d694ffbb1bfea51758720",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "764f40d3105c1cc9f185bbeab7a1521100caab73",
+        "blob": "1159ae44ca231915738a2371812b194d1a3d6a2d",
         "content": "sha256:57fd1f718299aefad0563c9817d432a81d2afd64f024fb75a74b321f15376720",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "764f40d3105c1cc9f185bbeab7a1521100caab73",
+        "blob": "1159ae44ca231915738a2371812b194d1a3d6a2d",
         "content": "sha256:351a7f36422963145a2437791b1a3723ec829d5e90940a1d3de746186a29f43b",
         "locator": {
           "kind": "symbol",
@@ -54,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "764f40d3105c1cc9f185bbeab7a1521100caab73",
+        "blob": "1159ae44ca231915738a2371812b194d1a3d6a2d",
         "content": "sha256:137aeefa0be943afadf35196198e32f9c32a21c85665ece888e1820d131567d6",
         "locator": {
           "kind": "symbol",
@@ -71,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "764f40d3105c1cc9f185bbeab7a1521100caab73",
+        "blob": "1159ae44ca231915738a2371812b194d1a3d6a2d",
         "content": "sha256:7b7510372d05c911997d65871da878feb74c57c831444bf68134fb4850b32225",
         "locator": {
           "kind": "symbol",
@@ -88,7 +88,7 @@
     },
     {
       "anchor": {
-        "blob": "764f40d3105c1cc9f185bbeab7a1521100caab73",
+        "blob": "1159ae44ca231915738a2371812b194d1a3d6a2d",
         "content": "sha256:46a7746f0c8b116ca303a9535ff7b9da740a3c078951f9788959acf286a8f20d",
         "locator": {
           "kind": "symbol",
@@ -107,15 +107,14 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "`ConsolidatorStartTests` proves Architect, own-sprint Orchestrator, and Manager can launch `consolidator`, while Worker, Reviewer, and foreign-sprint Orchestrator are refused without creating agents.",
+      "note": "`ConsolidatorStartTests` proves Architect, own-sprint Orchestrator, and Manager can launch `consolidator`, while Worker, Reviewer, and foreign-sprint Orchestrator are refused without creating agents.\n\nAnchor: `ConsolidatorStartTests`",
       "targets": [
         {
           "anchor": {
-            "blob": "764f40d3105c1cc9f185bbeab7a1521100caab73",
-            "content": "sha256:2aa1341a0469fb08e84a4b84459244735ac3f3570527ac9ee1947d67f3b24d3c",
+            "blob": "1159ae44ca231915738a2371812b194d1a3d6a2d",
+            "content": "sha256:3d5d28798f5cd21e684321f069381b41baa989549959b189125ddb71ce5246c3",
             "locator": {
-              "kind": "symbol",
-              "name": "ConsolidatorStartTests"
+              "kind": "file"
             }
           },
           "kind": "test"
@@ -127,7 +126,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "764f40d3105c1cc9f185bbeab7a1521100caab73",
+            "blob": "1159ae44ca231915738a2371812b194d1a3d6a2d",
             "content": "sha256:895e0773dffeed1f381cacd9cad48302b45a5ba637a3755b84a75a5d86adebbc",
             "locator": {
               "kind": "symbol",
@@ -143,7 +142,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "764f40d3105c1cc9f185bbeab7a1521100caab73",
+            "blob": "1159ae44ca231915738a2371812b194d1a3d6a2d",
             "content": "sha256:351a7f36422963145a2437791b1a3723ec829d5e90940a1d3de746186a29f43b",
             "locator": {
               "kind": "symbol",
@@ -159,7 +158,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "764f40d3105c1cc9f185bbeab7a1521100caab73",
+            "blob": "1159ae44ca231915738a2371812b194d1a3d6a2d",
             "content": "sha256:204476cb8960f739bde5934b551c7f3dba3e736e32dae6751ac0693c2c0ee824",
             "locator": {
               "kind": "symbol",

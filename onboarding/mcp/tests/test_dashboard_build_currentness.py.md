@@ -28,7 +28,6 @@ Proves that dashboard supervision follows the process and code actually answerin
 - The HTTP build and the socket owner must be the same process. [6]
 - An unresponsive same-root owner can be stopped and replaced. [7]
 - A foreign, changed or absent owner is not signalled. [8]
-- Repeated status prints the served first-seen time. [9]
 
 - An unresponsive owner does not prove a new child ready; its one-second bound runs on the fake clock. [10]
 
@@ -42,3 +41,5 @@ Proves that dashboard supervision follows the process and code actually answerin
 - An unchanged projection poll and an open stream observe a newly stale build. [16]
 
 - The macOS adoption readiness waits run under the suite's hang guard, and the unresponsive-owner case's one-second bound runs on a fake clock, so neither depends on machine load. [17]
+
+- Repeated status prints the served first-seen time. [9]

@@ -131,15 +131,14 @@
   ],
   "references": {
     "1": {
-      "note": "The MCP application entry point forwards one typed request to the installer.",
+      "note": "The MCP application entry point forwards one typed request to the installer.\n\nAnchor: `run_runtime_install`",
       "targets": [
         {
           "anchor": {
-            "blob": "16250406ac4e1e246f17713ee131ee995b443880",
-            "content": "sha256:22eddc56abc6bee2dc2ddfe967800e3fde68c261a4ed6d7ade10ef5ac92cf4f0",
+            "blob": "e15eba1b6285d227b794928015dbc77fea14e2a8",
+            "content": "sha256:f64485f99f0c7ac62416c23d9a10a493956e9b13583950b70a65e10301537712",
             "locator": {
-              "kind": "symbol",
-              "name": "run_runtime_install"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/application/runtime/install.py"
           },
@@ -148,12 +147,12 @@
       ]
     },
     "11": {
-      "note": "The application entry that composes the host step onto the lower service result.\n\nAnchor: `install_host`",
+      "note": "The application entry that composes the host step onto the lower service result.",
       "targets": [
         {
           "anchor": {
-            "blob": "16250406ac4e1e246f17713ee131ee995b443880",
-            "content": "sha256:b2a7e2beeba2fa2b9a24be0dcd2f4db50d65523ddd43812a1c2eceb6b64bc0ff",
+            "blob": "e15eba1b6285d227b794928015dbc77fea14e2a8",
+            "content": "sha256:9b70b785bd7340b82c4009603a585cecc0b75aa0369fe3f4f27fa537280be9c0",
             "locator": {
               "end": 46,
               "kind": "line_range",
@@ -343,15 +342,14 @@
       ]
     },
     "21": {
-      "note": "The application entry adds the dashboard ensure and the running-server inventory to the install result. Anchor: `server_inventory(config)`",
+      "note": "The application entry adds the dashboard ensure and the running-server inventory to the install result. Anchor: `server_inventory(config)`\n\nAnchor: `run_runtime_install`",
       "targets": [
         {
           "anchor": {
-            "blob": "16250406ac4e1e246f17713ee131ee995b443880",
-            "content": "sha256:22eddc56abc6bee2dc2ddfe967800e3fde68c261a4ed6d7ade10ef5ac92cf4f0",
+            "blob": "e15eba1b6285d227b794928015dbc77fea14e2a8",
+            "content": "sha256:f64485f99f0c7ac62416c23d9a10a493956e9b13583950b70a65e10301537712",
             "locator": {
-              "kind": "symbol",
-              "name": "run_runtime_install"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/application/runtime/install.py"
           },

@@ -132,9 +132,10 @@ The prepared-memory certification service and continuation were removed. Retaine
 
 The default application composition installs no `PreparedCloseoutContinuation` or `PreparedMemoryCertificationAdapter`. Its remaining mandatory gate/validation ports keep their own missing-port refusals; binding is not execution or certification evidence.
 
-- The services facade re-exports the shared binding functions and exception unchanged. Server startup registers a supplier. The first worktree operation imports service composition and builds the bundle. Cleanup uses the optional explainer root for task-owned retirement. An absent root leaves explainer files untouched. [24]
 
 
 
 
 - The worktree refresh port supplies the selected memory root and exact code pair to the composed brief service. [27]
+
+- The services facade re-exports the shared binding functions and exception unchanged. Server startup registers a supplier. The first worktree operation imports service composition and builds the bundle. Cleanup uses the optional explainer root for task-owned retirement. An absent root leaves explainer files untouched. [24]

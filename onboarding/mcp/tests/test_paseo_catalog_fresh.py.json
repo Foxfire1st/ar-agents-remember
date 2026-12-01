@@ -3,8 +3,8 @@
   "proves": [
     {
       "anchor": {
-        "blob": "ce3f065b9937f68974ed0ab9275be80062d805ff",
-        "content": "sha256:c309ccac06e074998b73ad3e30cabd9c083d704165c20faa2c197abeecb9f476",
+        "blob": "b089ec69f8b8557dcbfceff7d1d2a120c3f5b388",
+        "content": "sha256:db4761e6b101037c0cdce73bfadd75a032eb8281f1ab478e188299c182fd5ae9",
         "locator": {
           "kind": "symbol",
           "name": "FreshCatalogTests.test_next_view_asks_fresh_and_replaces_changed_choices"
@@ -20,8 +20,8 @@
     },
     {
       "anchor": {
-        "blob": "ce3f065b9937f68974ed0ab9275be80062d805ff",
-        "content": "sha256:f0fa2eebe35e6bb20380db4e660f51de276f7d9882bf70a098c5e8e9187e0f66",
+        "blob": "b089ec69f8b8557dcbfceff7d1d2a120c3f5b388",
+        "content": "sha256:1d8496c4905e591db724b637927c9c53132da644e22c44eab7dd244c7411cbe8",
         "locator": {
           "kind": "symbol",
           "name": "FreshCatalogTests.test_whole_failure_survives_new_process_with_saved_timestamp"
@@ -37,8 +37,8 @@
     },
     {
       "anchor": {
-        "blob": "ce3f065b9937f68974ed0ab9275be80062d805ff",
-        "content": "sha256:ddfe5923ed23980c02cd0362192e436e4a352645a567185ef809687134c1ca47",
+        "blob": "b089ec69f8b8557dcbfceff7d1d2a120c3f5b388",
+        "content": "sha256:7803fb9c47656f234810d8c512a88f9f6c4b7401ba385e5238fcf12da4f7c193",
         "locator": {
           "kind": "symbol",
           "name": "FreshCatalogTests.test_saved_reader_never_queries_or_creates_or_writes_files"
@@ -54,8 +54,8 @@
     },
     {
       "anchor": {
-        "blob": "ce3f065b9937f68974ed0ab9275be80062d805ff",
-        "content": "sha256:ecf059d727d7b0382b21be0b1c0b3e82381db914496f68342c8bee4b6023507b",
+        "blob": "b089ec69f8b8557dcbfceff7d1d2a120c3f5b388",
+        "content": "sha256:6acf86ef7626bd6e1aa895c567fc0cfcb4f1ba669c5ddc7cc50053ab2fbf99a1",
         "locator": {
           "kind": "symbol",
           "name": "FreshCatalogTests.test_start_questions_only_selected_features_after_precedence_and_labels"
@@ -71,8 +71,8 @@
     },
     {
       "anchor": {
-        "blob": "ce3f065b9937f68974ed0ab9275be80062d805ff",
-        "content": "sha256:bcdf0bbc28a3de4687146f7a3b7f0090383245e8a1c91863303171cb47985973",
+        "blob": "b089ec69f8b8557dcbfceff7d1d2a120c3f5b388",
+        "content": "sha256:02128f594fa7b25a83d1e172feafeea1c1d6caa809455f473bb89570380bdc5e",
         "locator": {
           "kind": "symbol",
           "name": "FreshCatalogTests.test_no_answer_leaves_all_configured_choices_unchecked"
@@ -88,7 +88,7 @@
     },
     {
       "anchor": {
-        "blob": "ce3f065b9937f68974ed0ab9275be80062d805ff",
+        "blob": "b089ec69f8b8557dcbfceff7d1d2a120c3f5b388",
         "content": "sha256:6182659d70bece3cd99b7cc8211a2d2053f211984ecf86574a1f923a13ef1c51",
         "locator": {
           "kind": "symbol",
@@ -105,8 +105,8 @@
     },
     {
       "anchor": {
-        "blob": "ce3f065b9937f68974ed0ab9275be80062d805ff",
-        "content": "sha256:d52539a04c4fd29feb01b0ffb71d5efa4a847fbd302706b3962baf80635965a4",
+        "blob": "b089ec69f8b8557dcbfceff7d1d2a120c3f5b388",
+        "content": "sha256:e1c02e47f3b158869d518418792d82c343cf74bdca2f1cc09e46d320298486c5",
         "locator": {
           "kind": "symbol",
           "name": "FreshCatalogTests.test_selected_feature_failure_uses_saved_part_or_passes_unknown_value"
@@ -122,8 +122,8 @@
     },
     {
       "anchor": {
-        "blob": "ce3f065b9937f68974ed0ab9275be80062d805ff",
-        "content": "sha256:21edd1bdafc99ea85beb0ab3040bab27006897fe166af604a533cc2e2f92c5b1",
+        "blob": "b089ec69f8b8557dcbfceff7d1d2a120c3f5b388",
+        "content": "sha256:f7d0dcf4a5e619be39ea7c0d9f751d4bb9d4bcb01d877b377bb17f41d0c85c4c",
         "locator": {
           "kind": "symbol",
           "name": "FreshCatalogTests.test_request_scope_asks_once_then_discards_its_answer"
@@ -141,12 +141,12 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "A later view asks again and displays the changed host answer.\n\nAnchor: `FreshCatalogTests.test_next_view_asks_fresh_and_replaces_changed_choices`",
+      "note": "A later view asks again and displays the changed host answer.",
       "targets": [
         {
           "anchor": {
-            "blob": "ce3f065b9937f68974ed0ab9275be80062d805ff",
-            "content": "sha256:c309ccac06e074998b73ad3e30cabd9c083d704165c20faa2c197abeecb9f476",
+            "blob": "b089ec69f8b8557dcbfceff7d1d2a120c3f5b388",
+            "content": "sha256:b122b425d76b146480d4711dcef7da741a6b4f11f84de5685560b6ba7e928a96",
             "locator": {
               "end": 104,
               "kind": "line_range",
@@ -158,12 +158,12 @@
       ]
     },
     "10": {
-      "note": "Saved reads neither query nor write; a start cannot treat that snapshot as its fresh answer.\n\nAnchor: `FreshCatalogTests.test_saved_reader_never_queries_or_creates_or_writes_files`",
+      "note": "Saved reads neither query nor write; a start cannot treat that snapshot as its fresh answer.",
       "targets": [
         {
           "anchor": {
-            "blob": "ce3f065b9937f68974ed0ab9275be80062d805ff",
-            "content": "sha256:ddfe5923ed23980c02cd0362192e436e4a352645a567185ef809687134c1ca47",
+            "blob": "b089ec69f8b8557dcbfceff7d1d2a120c3f5b388",
+            "content": "sha256:5f3732190651b7b9fa82875d4df35057155644626aa3893df3bebd4c4a40c7dd",
             "locator": {
               "end": 494,
               "kind": "line_range",
@@ -175,12 +175,12 @@
       ]
     },
     "11": {
-      "note": "Concurrent processes retain their disjoint successful catalog parts.\n\nAnchor: `FreshCatalogTests.test_concurrent_processes_merge_disjoint_successful_parts`",
+      "note": "Concurrent processes retain their disjoint successful catalog parts.",
       "targets": [
         {
           "anchor": {
-            "blob": "ce3f065b9937f68974ed0ab9275be80062d805ff",
-            "content": "sha256:e579c24725b5a99903b9a526c1c474246c0cdcef244f5cb69b75dc97b6914df2",
+            "blob": "b089ec69f8b8557dcbfceff7d1d2a120c3f5b388",
+            "content": "sha256:41e76d82951b0d458fb4e449dafc14bd1d86254a9db0e8f7f42f9ef7a5c0b8a2",
             "locator": {
               "end": 533,
               "kind": "line_range",
@@ -192,12 +192,12 @@
       ]
     },
     "2": {
-      "note": "A new process recovers successful saved parts with their original read time.\n\nAnchor: `FreshCatalogTests.test_whole_failure_survives_new_process_with_saved_timestamp`",
+      "note": "A new process recovers successful saved parts with their original read time.",
       "targets": [
         {
           "anchor": {
-            "blob": "ce3f065b9937f68974ed0ab9275be80062d805ff",
-            "content": "sha256:f0fa2eebe35e6bb20380db4e660f51de276f7d9882bf70a098c5e8e9187e0f66",
+            "blob": "b089ec69f8b8557dcbfceff7d1d2a120c3f5b388",
+            "content": "sha256:a7ad6aa1a71f78a0034a4f6131ed904603144f617d83e67bb76f0c611715f957",
             "locator": {
               "end": 138,
               "kind": "line_range",
@@ -213,12 +213,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ce3f065b9937f68974ed0ab9275be80062d805ff",
+            "blob": "b089ec69f8b8557dcbfceff7d1d2a120c3f5b388",
             "content": "sha256:6182659d70bece3cd99b7cc8211a2d2053f211984ecf86574a1f923a13ef1c51",
             "locator": {
-              "end": 174,
+              "end": 182,
               "kind": "line_range",
-              "start": 140
+              "start": 148
             }
           },
           "kind": "test"
@@ -226,12 +226,12 @@
       ]
     },
     "4": {
-      "note": "With neither fresh nor saved answers, configured values pass through unchecked.\n\nAnchor: `FreshCatalogTests.test_no_answer_leaves_all_configured_choices_unchecked`",
+      "note": "With neither fresh nor saved answers, configured values pass through unchecked.",
       "targets": [
         {
           "anchor": {
-            "blob": "ce3f065b9937f68974ed0ab9275be80062d805ff",
-            "content": "sha256:bcdf0bbc28a3de4687146f7a3b7f0090383245e8a1c91863303171cb47985973",
+            "blob": "b089ec69f8b8557dcbfceff7d1d2a120c3f5b388",
+            "content": "sha256:a0a8990e33b2208fac186f000d95d9ce2b124cf7aa5d3c791ca4ece38a23d490",
             "locator": {
               "end": 209,
               "kind": "line_range",
@@ -243,12 +243,12 @@
       ]
     },
     "5": {
-      "note": "Host IDs and labels match without case, and distinct resolved tier IDs conflict.\n\nAnchor: `FreshCatalogTests.test_names_match_ids_or_labels_without_case_and_conflicts_use_ids`",
+      "note": "Host IDs and labels match without case, and distinct resolved tier IDs conflict.",
       "targets": [
         {
           "anchor": {
-            "blob": "ce3f065b9937f68974ed0ab9275be80062d805ff",
-            "content": "sha256:a4f2a697000f179e50f25e7d1ffb833cbf713f1cc80047abefd412a051464999",
+            "blob": "b089ec69f8b8557dcbfceff7d1d2a120c3f5b388",
+            "content": "sha256:d35ec6247570e8c07218b544f79eae61cb852f48b2e1f8c4725e2e7fef646046",
             "locator": {
               "end": 250,
               "kind": "line_range",
@@ -260,12 +260,12 @@
       ]
     },
     "6": {
-      "note": "Nested operation scopes share one answer; another scope or later call asks again.\n\nAnchor: `FreshCatalogTests.test_request_scope_asks_once_then_discards_its_answer`",
+      "note": "Nested operation scopes share one answer; another scope or later call asks again.",
       "targets": [
         {
           "anchor": {
-            "blob": "ce3f065b9937f68974ed0ab9275be80062d805ff",
-            "content": "sha256:21edd1bdafc99ea85beb0ab3040bab27006897fe166af604a533cc2e2f92c5b1",
+            "blob": "b089ec69f8b8557dcbfceff7d1d2a120c3f5b388",
+            "content": "sha256:ede21d10cf995f47537f6c47988e15132951714e6efd520423744510106f4796",
             "locator": {
               "end": 263,
               "kind": "line_range",
@@ -281,12 +281,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ce3f065b9937f68974ed0ab9275be80062d805ff",
+            "blob": "b089ec69f8b8557dcbfceff7d1d2a120c3f5b388",
             "content": "sha256:3da55b0bffcd0990471c9430f32f137a21e237502cbeabd4e1edd6e5b9a519a5",
             "locator": {
-              "end": 317,
+              "end": 325,
               "kind": "line_range",
-              "start": 265
+              "start": 273
             }
           },
           "kind": "test"
@@ -294,12 +294,12 @@
       ]
     },
     "8": {
-      "note": "Start resolution asks metadata then only the final selected model’s features, sharing both inside the operation.\n\nAnchor: `FreshCatalogTests.test_start_questions_only_selected_features_after_precedence_and_labels`",
+      "note": "Start resolution asks metadata then only the final selected model’s features, sharing both inside the operation.",
       "targets": [
         {
           "anchor": {
-            "blob": "ce3f065b9937f68974ed0ab9275be80062d805ff",
-            "content": "sha256:ecf059d727d7b0382b21be0b1c0b3e82381db914496f68342c8bee4b6023507b",
+            "blob": "b089ec69f8b8557dcbfceff7d1d2a120c3f5b388",
+            "content": "sha256:1bb7ad2f981ae971f5a4b869c199c789486af6dc1e31c3d0e8e950dbc4c7a331",
             "locator": {
               "end": 372,
               "kind": "line_range",
@@ -311,12 +311,12 @@
       ]
     },
     "9": {
-      "note": "An unavailable selected-feature answer uses saved data or passes the unknown value through.\n\nAnchor: `FreshCatalogTests.test_selected_feature_failure_uses_saved_part_or_passes_unknown_value`",
+      "note": "An unavailable selected-feature answer uses saved data or passes the unknown value through.",
       "targets": [
         {
           "anchor": {
-            "blob": "ce3f065b9937f68974ed0ab9275be80062d805ff",
-            "content": "sha256:d52539a04c4fd29feb01b0ffb71d5efa4a847fbd302706b3962baf80635965a4",
+            "blob": "b089ec69f8b8557dcbfceff7d1d2a120c3f5b388",
+            "content": "sha256:b193bc7d63e84583fa6cc94e1b094b36c77ce6192a4020ccbf8c955c2622c491",
             "locator": {
               "end": 396,
               "kind": "line_range",

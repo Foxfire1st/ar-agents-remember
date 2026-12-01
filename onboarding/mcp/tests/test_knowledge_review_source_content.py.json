@@ -524,12 +524,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "921f22d8a8e37a90f900ea002ac286a2fe9fa506",
+            "blob": "b994b8fd69566a852a219bed2e6808131fdbce07",
             "content": "sha256:eab64d260194c5f36644cc4bc3d873faed91e35e43249c7ecde01524f853437f",
             "locator": {
-              "end": 300,
+              "end": 301,
               "kind": "line_range",
-              "start": 300
+              "start": 301
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -537,7 +537,7 @@
         },
         {
           "anchor": {
-            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "blob": "98e9718d1da6c0e7a9fbd0a86d42d9fa52668f59",
             "content": "sha256:2ce63aa8a66aeb5b7bafb88763c4755e77ee3136f99ed5fed179a35273205fd2",
             "locator": {
               "end": 65,
@@ -623,18 +623,6 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bd7143ff18e59fb58b8115e362455a4e5dc66284",
-            "content": "sha256:7a71c6aa065e4c675cc52debce57c452cc234e283c30bce536b251b1bb363146",
-            "locator": {
-              "kind": "symbol",
-              "name": "build_endpoint_fixture"
-            },
-            "path": "mcp/tests/test_knowledge_review_source_endpoints.py"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
             "blob": "311e58a2b77c5b2fe0036ebbb98a88798cc389ed",
             "content": "sha256:71c084d5c2e0d8ac7a2af262f02f85b4b47492a9c2eb83054886b4fdec56301f",
             "locator": {
@@ -642,6 +630,19 @@
               "kind": "line_range",
               "start": 168
             }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "bd7143ff18e59fb58b8115e362455a4e5dc66284",
+            "content": "sha256:7a71c6aa065e4c675cc52debce57c452cc234e283c30bce536b251b1bb363146",
+            "locator": {
+              "end": 244,
+              "kind": "line_range",
+              "start": 214
+            },
+            "path": "mcp/tests/test_knowledge_review_source_endpoints.py"
           },
           "kind": "test"
         },

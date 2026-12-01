@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "fb78e142d61cf5b5b5abb2cba8f6b442d16968b7",
+        "blob": "59c0dbb4903f0fb56e3d15e757e495466c698920",
         "content": "sha256:e512c1becdf7b555ef6e8566cafc2e61c130bb4057e015262e3bb77fd1e321d4",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "fb78e142d61cf5b5b5abb2cba8f6b442d16968b7",
+        "blob": "59c0dbb4903f0fb56e3d15e757e495466c698920",
         "content": "sha256:2e409a94a05fd17e25096ec85d594f54d276e97f1756740baddd7916f77e1417",
         "locator": {
           "kind": "symbol",
@@ -44,12 +44,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fb78e142d61cf5b5b5abb2cba8f6b442d16968b7",
+            "blob": "59c0dbb4903f0fb56e3d15e757e495466c698920",
             "content": "sha256:61b43250af83907ebd646bb36ac4d74c4a9c7ef5ef02edcaa631dd07e645105d",
             "locator": {
-              "end": 155,
+              "end": 151,
               "kind": "line_range",
-              "start": 147
+              "start": 143
             }
           },
           "kind": "code"
@@ -61,12 +61,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fb78e142d61cf5b5b5abb2cba8f6b442d16968b7",
+            "blob": "59c0dbb4903f0fb56e3d15e757e495466c698920",
             "content": "sha256:e512c1becdf7b555ef6e8566cafc2e61c130bb4057e015262e3bb77fd1e321d4",
             "locator": {
-              "end": 281,
+              "end": 277,
               "kind": "line_range",
-              "start": 217
+              "start": 213
             }
           },
           "kind": "code"
@@ -78,12 +78,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fb78e142d61cf5b5b5abb2cba8f6b442d16968b7",
+            "blob": "59c0dbb4903f0fb56e3d15e757e495466c698920",
             "content": "sha256:2e409a94a05fd17e25096ec85d594f54d276e97f1756740baddd7916f77e1417",
             "locator": {
-              "end": 197,
+              "end": 193,
               "kind": "line_range",
-              "start": 170
+              "start": 166
             }
           },
           "kind": "code"
@@ -91,12 +91,12 @@
       ]
     },
     "4": {
-      "note": "A withdrawn report follows delivery, held, unknown or fallback handling; if no backing file exists, fallback attempts to restore the previous held custody\n\nAnchor: `_transfer_withdrawn_report`",
+      "note": "A withdrawn report follows delivery, held, unknown or fallback handling; if no backing file exists, fallback attempts to restore the previous held custody",
       "targets": [
         {
           "anchor": {
-            "blob": "fb78e142d61cf5b5b5abb2cba8f6b442d16968b7",
-            "content": "sha256:6c4eecb9294b78e5affc2d3f43c141fae575549d8de58bf629f75c230a48d8a9",
+            "blob": "59c0dbb4903f0fb56e3d15e757e495466c698920",
+            "content": "sha256:ed55adf7bc866b29a891480a4c40936775bb47ad3fa15c35f405caf5226bdd33",
             "locator": {
               "kind": "file"
             }
@@ -106,12 +106,12 @@
       ]
     },
     "6": {
-      "note": "Provider-limit, unopened, unfinished, permission, waiting-message and active-turn conditions are checked before a send attempt\n\nAnchor: `_pre_send_hold`",
+      "note": "Provider-limit, unopened, unfinished, permission, waiting-message and active-turn conditions are checked before a send attempt",
       "targets": [
         {
           "anchor": {
-            "blob": "fb78e142d61cf5b5b5abb2cba8f6b442d16968b7",
-            "content": "sha256:6c4eecb9294b78e5affc2d3f43c141fae575549d8de58bf629f75c230a48d8a9",
+            "blob": "59c0dbb4903f0fb56e3d15e757e495466c698920",
+            "content": "sha256:ed55adf7bc866b29a891480a4c40936775bb47ad3fa15c35f405caf5226bdd33",
             "locator": {
               "kind": "file"
             }

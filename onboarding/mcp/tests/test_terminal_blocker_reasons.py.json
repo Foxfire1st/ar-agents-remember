@@ -375,12 +375,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7fd8d8711249af360b180fcac924679aadc00c25",
+            "blob": "b994b8fd69566a852a219bed2e6808131fdbce07",
             "content": "sha256:06a67c632b602d07cfac5d4d9d68bc41b1ccc49755c8de3da23a46a236adaa70",
             "locator": {
-              "end": 848,
+              "end": 851,
               "kind": "line_range",
-              "start": 848
+              "start": 851
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -434,12 +434,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7fd8d8711249af360b180fcac924679aadc00c25",
+            "blob": "b994b8fd69566a852a219bed2e6808131fdbce07",
             "content": "sha256:06a67c632b602d07cfac5d4d9d68bc41b1ccc49755c8de3da23a46a236adaa70",
             "locator": {
-              "end": 848,
+              "end": 851,
               "kind": "line_range",
-              "start": 848
+              "start": 851
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -494,8 +494,19 @@
         },
         {
           "anchor": {
-            "blob": "175c8d2d597540472f3eb3b69f9dcaa9649e39f2",
-            "content": "sha256:8fc695120513b32c141d63d1288592093db2e27e04d35b3b39374590398947b4",
+            "blob": "7e4d5f2ab56addb7d5706d7f0d7d51bd701358cf",
+            "content": "sha256:b95ebf4021963ec4365627c8cf35dae249c3014c51e18362dabf30ebaa933226",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "98e9718d1da6c0e7a9fbd0a86d42d9fa52668f59",
+            "content": "sha256:7e31eef1fa7d24cf1eb10221235c7c40291f3bf9845dd1d21621809241bc1900",
             "locator": {
               "kind": "file"
             },
@@ -523,8 +534,19 @@
         },
         {
           "anchor": {
-            "blob": "175c8d2d597540472f3eb3b69f9dcaa9649e39f2",
-            "content": "sha256:8fc695120513b32c141d63d1288592093db2e27e04d35b3b39374590398947b4",
+            "blob": "7e4d5f2ab56addb7d5706d7f0d7d51bd701358cf",
+            "content": "sha256:b95ebf4021963ec4365627c8cf35dae249c3014c51e18362dabf30ebaa933226",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "98e9718d1da6c0e7a9fbd0a86d42d9fa52668f59",
+            "content": "sha256:7e31eef1fa7d24cf1eb10221235c7c40291f3bf9845dd1d21621809241bc1900",
             "locator": {
               "kind": "file"
             },

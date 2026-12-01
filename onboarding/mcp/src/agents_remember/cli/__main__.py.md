@@ -125,7 +125,6 @@ The knowledge-command registry also exposes handoff-check, delegating its argume
 
 ### Repo-Internal References
 
-- The `dashboard` subcommand adapter this dispatches to. [1]
 
 - The peer CLI adapter pattern. [2]
 
@@ -169,11 +168,10 @@ Source: mcp/src/agents_remember/cli/__main__.py
 - **The `knowledge-worklist` subparser: the change-to-knowledge worklist of a leaf or of four named sides.** [12]
 - **The `knowledge-routes` subparser: the read-only family route report with the mechanical suggestion.** [13]
 - **The `knowledge-census` subparser: the migration census’s inventory and report.** [14]
-- Frozen implementation of main supporting the stated file behavior. [17]
 
 - Frozen implementation of build_parser supporting the stated file behavior. [16]
 
+- The `dashboard` subcommand adapter this dispatches to. [1]
+- Frozen implementation of main supporting the stated file behavior. [17]
 - The runtime-command registry registers `provider-limits` and `upgrade-user-settings` with their adapters; `handoff-check` is registered separately in the knowledge-command registry. [18]
-
-
 - Registers `memory-briefs` under `_register_memory_commands` to refresh derived `briefs/` in a converted external memory checkout. [26]

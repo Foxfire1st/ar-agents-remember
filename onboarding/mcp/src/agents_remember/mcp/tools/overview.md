@@ -234,7 +234,6 @@ Anchor: `role_start_set_payload`, `role_start_payload`, `role_message_payload`, 
 - Read carries tree/index state and partial-index completeness. [34]
 - Legacy paths and unheld current seeds refuse truthfully. [35]
 
-- Current ordinary model roster has 44 names, including citation_note_revision, nine ordered registrars include explainer control, and the facade exports its DTO/builder; a valid explainer binding adds four tools to the ordinary registration. [63]
 
 
 
@@ -257,3 +256,5 @@ Anchor: `role_start_set_payload`, `role_start_payload`, `role_message_payload`, 
 - The inline server-info answer keeps every non-null field other than the envelope fields and replaces only `runningServers` with the compact summary of count, stale count, roles and the newest five. [71]
 - In each of the three ways of serving, the answer names its way and process and counts its own server under that way's role, and the call's log lists it. [72]
 - Own servers and fallbacks serve through `run_server`, the seat server through `run_seat_server`; both build the server with `create_server`, whose registered `server_info` calls `server_info_payload`. [73]
+
+- Current ordinary model roster has 44 names, including citation_note_revision, nine ordered registrars include explainer control, and the facade exports its DTO/builder; a valid explainer binding adds four tools to the ordinary registration. [63]

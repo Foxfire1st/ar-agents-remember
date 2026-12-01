@@ -8,7 +8,7 @@
   },
   "applicability": "Every start and resume of a role seat through the host, from harness-level and role-level settings.",
   "conditions": [
-    "Harness entries follow the harness the start actually uses; only a harness that takes extra command-line arguments in this build receives any.",
+    "Harness entries follow the harness the start actually uses; only a harness the host release contract's extraArgsProviders list names at settings load receives any, and a missing or malformed list fails the load with no default.",
     "Role entries lay over the harness entry key by key, and a role entry set to false removes the harness entry of that name; a role entry takes effect only when the start's harness is the role's settings harness, so a start on another harness, or one with no settings harness at all, takes none of them and records why.",
     "Every argument a start takes carries its provenance (harness entry or role entry, with its key), and every entry the start does not take is recorded with its reason rather than silently dropped.",
     "The host's own configured arguments are noted as configuration and never taken; a map that could not be read is recorded as unread, so a clean configuration file is not reported as a clean host.",
@@ -32,27 +32,23 @@
     "leaf": "260928-MIK-L184",
     "task": "260928-MIK"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
   "statement": "A role's settings may carry extra harness arguments, laid over the harness entry key by key, with a role entry set to false removing the harness entry, and a confined capability receiving none; role entries are taken only where the start's harness is the role's own settings harness and that harness takes extra arguments in this build, and a start that does not match says so instead of taking them.",
   "supersedes": [],
+  "title": "Extra harness arguments from harness and role settings",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
+    "at": "2026-11-30T19:34:01+01:00",
+    "by": "agent",
     "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "260928-MIK-L184",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "260928-MIK",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L25",
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "role": "curator",
+    "seat": "92b24fa5-3153-47f7-904a-ebdace35d027",
+    "task": "261125-DEP",
     "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
+      "effort": "the launch receipt does not hold the effort"
     }
   }
 }

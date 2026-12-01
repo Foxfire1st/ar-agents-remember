@@ -19,7 +19,6 @@ A present block must carry the five operational facts (`installPrefix`, `home`, 
 
 - Frozen implementation of parse_paseo_runtime_settings supporting the stated file behavior. [1]
 - Frozen implementation of _embed_entry supporting the stated file behavior. [3]
-- Exercises absent, valid empty providers/embed, missing and unknown runtime fields and rejects malformed block shapes. [4]
 - Runs all three commands without the block and checks named refusal, exit two and no process operation. [5]
 - Checks a mismatched install is replaced and a failed staged installation preserves the preceding install and daemon. [6]
 
@@ -36,3 +35,5 @@ A present `paseoRuntime` block now requires the five operational facts (`install
 
 - The default listen address of the dedicated host. [9]
 - The dashboard origins a fresh block carries. [10]
+
+- Exercises absent, valid empty providers/embed, missing and unknown runtime fields and rejects malformed block shapes. [4]

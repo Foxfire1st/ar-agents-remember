@@ -44,8 +44,9 @@ Cleanup attempts process/group termination and waits up to the configured reap i
 
 - Partial inventories expose recovery instead of pretending completeness. [6]
 
-- Test source exercises bounded partial inventory without blocking later seat start. [7]
 
 
 - Capture enforces aggregate bytes, diagnostics and NUL-record budgets. [9]
 - Selector readiness precedes each descriptor read; the loop checks its monotonic remaining budget and rejects incomplete final records. No descriptor-nonblocking setting or universal OS-read timing bound is inferred. [10]
+
+- Test source exercises bounded partial inventory without blocking later seat start. [7]

@@ -3,8 +3,8 @@
   "proves": [
     {
       "anchor": {
-        "blob": "81ec61e238a2e8e9d9b7fb98fa85bba3068040a4",
-        "content": "sha256:79eed616551e01614386dbb8a4a520173c0ab497f4b90b1c5e4fde40c80be8ea",
+        "blob": "835a059d42cee6017b3db077cc70c315316ba6a5",
+        "content": "sha256:e328d00a3e2f0ad01865cbd19acca12050299e404ba473e9b68c33660e9d16b6",
         "locator": {
           "kind": "symbol",
           "name": "test_the_explainer_records_an_absent_host_mode_as_absent"
@@ -20,8 +20,8 @@
     },
     {
       "anchor": {
-        "blob": "81ec61e238a2e8e9d9b7fb98fa85bba3068040a4",
-        "content": "sha256:a1728df0ad659922a6e83babf6b38fba339cd29a309fd3d3aa0393ed8fe9d173",
+        "blob": "835a059d42cee6017b3db077cc70c315316ba6a5",
+        "content": "sha256:2a508b557e9a60ea622d0d16ccf189a54c81a5b7f397bcf026d0b98056a50a4d",
         "locator": {
           "kind": "symbol",
           "name": "test_a_cancel_targets_the_exact_seat_and_request_and_closes_the_pending_decision"
@@ -37,8 +37,8 @@
     },
     {
       "anchor": {
-        "blob": "81ec61e238a2e8e9d9b7fb98fa85bba3068040a4",
-        "content": "sha256:a010c53b4ec1dd4dfa0e12c77d956cb616e177a248164672e45e4b0925a0ba5e",
+        "blob": "835a059d42cee6017b3db077cc70c315316ba6a5",
+        "content": "sha256:3020b53185348b2d31266522c95a88032b3eba4587a6ca01ca267d75de493be0",
         "locator": {
           "kind": "symbol",
           "name": "test_the_seat_is_created_with_the_capsule_and_no_first_prompt"
@@ -54,8 +54,8 @@
     },
     {
       "anchor": {
-        "blob": "81ec61e238a2e8e9d9b7fb98fa85bba3068040a4",
-        "content": "sha256:c0814aa6b2dc5cd9069d375e1720e3ae9953b5a7158eb7e97189aacec73b3467",
+        "blob": "835a059d42cee6017b3db077cc70c315316ba6a5",
+        "content": "sha256:8b03fa8059e8e67a6f4675d8a593cc1b0334d3dea88d0bda153cf30f925537f4",
         "locator": {
           "kind": "symbol",
           "name": "test_the_policy_is_a_task_agents_with_the_four_tools_granted"
@@ -71,8 +71,8 @@
     },
     {
       "anchor": {
-        "blob": "81ec61e238a2e8e9d9b7fb98fa85bba3068040a4",
-        "content": "sha256:a010c53b4ec1dd4dfa0e12c77d956cb616e177a248164672e45e4b0925a0ba5e",
+        "blob": "835a059d42cee6017b3db077cc70c315316ba6a5",
+        "content": "sha256:3020b53185348b2d31266522c95a88032b3eba4587a6ca01ca267d75de493be0",
         "locator": {
           "kind": "symbol",
           "name": "test_the_seat_is_created_with_the_capsule_and_no_first_prompt"
@@ -88,8 +88,8 @@
     },
     {
       "anchor": {
-        "blob": "81ec61e238a2e8e9d9b7fb98fa85bba3068040a4",
-        "content": "sha256:54ad25438155a8811374bf50638a5b9b379b41f033598f1478465f876bc15b60",
+        "blob": "835a059d42cee6017b3db077cc70c315316ba6a5",
+        "content": "sha256:ff1bffcdb693aa59508c0babd21c9bff897b53a962a26e987636dc158cbedc81",
         "locator": {
           "kind": "symbol",
           "name": "test_the_launch_environment_carries_the_module_the_product_fetched"
@@ -105,7 +105,7 @@
     },
     {
       "anchor": {
-        "blob": "81ec61e238a2e8e9d9b7fb98fa85bba3068040a4",
+        "blob": "835a059d42cee6017b3db077cc70c315316ba6a5",
         "content": "sha256:2a32a67a97dd5f10e473502120eae9ff52e9ccf4141eb253969f2dda96487d48",
         "locator": {
           "kind": "symbol",
@@ -122,8 +122,8 @@
     },
     {
       "anchor": {
-        "blob": "81ec61e238a2e8e9d9b7fb98fa85bba3068040a4",
-        "content": "sha256:fc46c2a1810f4dcca0f8e000760e7ddd8a3c98eb48a69a3876d424e237e4a069",
+        "blob": "835a059d42cee6017b3db077cc70c315316ba6a5",
+        "content": "sha256:7e6ec7e1eb7485d8de3f2616f6e30f405b2312c74fe394f1d3412689c7aa76b7",
         "locator": {
           "kind": "symbol",
           "name": "test_the_explainer_records_a_differing_host_mode_apart_from_the_request"
@@ -139,8 +139,8 @@
     },
     {
       "anchor": {
-        "blob": "81ec61e238a2e8e9d9b7fb98fa85bba3068040a4",
-        "content": "sha256:6ca1b39639c53c08ffa3877f362265824430318f6ef79c1cee2378483d333005",
+        "blob": "835a059d42cee6017b3db077cc70c315316ba6a5",
+        "content": "sha256:fcc12d3a3adfdaf5e974ac67f9bc3939023c41af3426ef27e46873c121affbe3",
         "locator": {
           "kind": "symbol",
           "name": "test_a_real_explainer_launch_always_carries_both_launch_words"
@@ -162,8 +162,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "81ec61e238a2e8e9d9b7fb98fa85bba3068040a4",
-            "content": "sha256:a010c53b4ec1dd4dfa0e12c77d956cb616e177a248164672e45e4b0925a0ba5e",
+            "blob": "835a059d42cee6017b3db077cc70c315316ba6a5",
+            "content": "sha256:3020b53185348b2d31266522c95a88032b3eba4587a6ca01ca267d75de493be0",
             "locator": {
               "kind": "symbol",
               "name": "test_the_seat_is_created_with_the_capsule_and_no_first_prompt"
@@ -178,8 +178,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "81ec61e238a2e8e9d9b7fb98fa85bba3068040a4",
-            "content": "sha256:fc46c2a1810f4dcca0f8e000760e7ddd8a3c98eb48a69a3876d424e237e4a069",
+            "blob": "835a059d42cee6017b3db077cc70c315316ba6a5",
+            "content": "sha256:7e6ec7e1eb7485d8de3f2616f6e30f405b2312c74fe394f1d3412689c7aa76b7",
             "locator": {
               "kind": "symbol",
               "name": "test_the_explainer_records_a_differing_host_mode_apart_from_the_request"
@@ -194,8 +194,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "81ec61e238a2e8e9d9b7fb98fa85bba3068040a4",
-            "content": "sha256:79eed616551e01614386dbb8a4a520173c0ab497f4b90b1c5e4fde40c80be8ea",
+            "blob": "835a059d42cee6017b3db077cc70c315316ba6a5",
+            "content": "sha256:e328d00a3e2f0ad01865cbd19acca12050299e404ba473e9b68c33660e9d16b6",
             "locator": {
               "kind": "symbol",
               "name": "test_the_explainer_records_an_absent_host_mode_as_absent"
@@ -210,12 +210,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "81ec61e238a2e8e9d9b7fb98fa85bba3068040a4",
+            "blob": "835a059d42cee6017b3db077cc70c315316ba6a5",
             "content": "sha256:342b12181a3765fe5ac5ecbb594574e042ec78ee37f6a3e6365de965bddc351c",
             "locator": {
-              "end": 246,
+              "end": 252,
               "kind": "line_range",
-              "start": 235
+              "start": 241
             }
           },
           "kind": "test"
@@ -227,7 +227,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "81ec61e238a2e8e9d9b7fb98fa85bba3068040a4",
+            "blob": "835a059d42cee6017b3db077cc70c315316ba6a5",
             "content": "sha256:2a32a67a97dd5f10e473502120eae9ff52e9ccf4141eb253969f2dda96487d48",
             "locator": {
               "kind": "symbol",
@@ -243,8 +243,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "81ec61e238a2e8e9d9b7fb98fa85bba3068040a4",
-            "content": "sha256:a03f74b56879a35cf511b8a80d63349b4b54ff9560dcaf72c51ffbf55f5ed1a3",
+            "blob": "835a059d42cee6017b3db077cc70c315316ba6a5",
+            "content": "sha256:bcbab08e02ae6945207cac441a085fe7c05af66cf1757c44c7c5cd0acb2978f9",
             "locator": {
               "kind": "symbol",
               "name": "test_the_settings_role_owns_the_seats_model_effort_and_mode"
@@ -259,8 +259,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "81ec61e238a2e8e9d9b7fb98fa85bba3068040a4",
-            "content": "sha256:a1728df0ad659922a6e83babf6b38fba339cd29a309fd3d3aa0393ed8fe9d173",
+            "blob": "835a059d42cee6017b3db077cc70c315316ba6a5",
+            "content": "sha256:2a508b557e9a60ea622d0d16ccf189a54c81a5b7f397bcf026d0b98056a50a4d",
             "locator": {
               "kind": "symbol",
               "name": "test_a_cancel_targets_the_exact_seat_and_request_and_closes_the_pending_decision"
@@ -271,15 +271,14 @@
       ]
     },
     "7": {
-      "note": "The launch environment carries the module the product fetched.",
+      "note": "The launch environment carries the module the product fetched.\n\nAnchor: `test_the_launch_environment_carries_the_module_the_product_fetched`",
       "targets": [
         {
           "anchor": {
-            "blob": "81ec61e238a2e8e9d9b7fb98fa85bba3068040a4",
-            "content": "sha256:54ad25438155a8811374bf50638a5b9b379b41f033598f1478465f876bc15b60",
+            "blob": "835a059d42cee6017b3db077cc70c315316ba6a5",
+            "content": "sha256:ed7ab86a433ec2a7f97ccf9e27f3415dfcd42c775c4d3094cc8c4f24eaad247c",
             "locator": {
-              "kind": "symbol",
-              "name": "test_the_launch_environment_carries_the_module_the_product_fetched"
+              "kind": "file"
             }
           },
           "kind": "test"
@@ -291,8 +290,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "81ec61e238a2e8e9d9b7fb98fa85bba3068040a4",
-            "content": "sha256:c0814aa6b2dc5cd9069d375e1720e3ae9953b5a7158eb7e97189aacec73b3467",
+            "blob": "835a059d42cee6017b3db077cc70c315316ba6a5",
+            "content": "sha256:8b03fa8059e8e67a6f4675d8a593cc1b0334d3dea88d0bda153cf30f925537f4",
             "locator": {
               "kind": "symbol",
               "name": "test_the_policy_is_a_task_agents_with_the_four_tools_granted"
@@ -303,15 +302,14 @@
       ]
     },
     "9": {
-      "note": "A host map with extra arguments and an unreadable daemon configuration still permits creating and sending to the seat.",
+      "note": "A host map with extra arguments and an unreadable daemon configuration still permits creating and sending to the seat.\n\nAnchor: `test_a_host_map_with_extra_arguments_starts_the_seat_like_any_workspace`",
       "targets": [
         {
           "anchor": {
-            "blob": "81ec61e238a2e8e9d9b7fb98fa85bba3068040a4",
-            "content": "sha256:5589a062a0131069d27a1db2b7237611c1b4fb83ea41289d1ab023986803ff38",
+            "blob": "835a059d42cee6017b3db077cc70c315316ba6a5",
+            "content": "sha256:ed7ab86a433ec2a7f97ccf9e27f3415dfcd42c775c4d3094cc8c4f24eaad247c",
             "locator": {
-              "kind": "symbol",
-              "name": "test_a_host_map_with_extra_arguments_starts_the_seat_like_any_workspace"
+              "kind": "file"
             }
           },
           "kind": "test"

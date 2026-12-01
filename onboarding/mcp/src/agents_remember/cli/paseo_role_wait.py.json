@@ -3,15 +3,14 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Frozen implementation of wait_for_turn supporting the stated file behavior.",
+      "note": "Frozen implementation of wait_for_turn supporting the stated file behavior.\n\nAnchor: `wait_for_turn`",
       "targets": [
         {
           "anchor": {
-            "blob": "119ea8cadd61920127a48ba1b08d9e5cfb20bedd",
-            "content": "sha256:5fb9fd82c06e699ac846481fc863963872555cb7baac1beed172562869adde54",
+            "blob": "dffe1f3e0e7bc56ee204238b6cce2bbcc6226d7b",
+            "content": "sha256:6aa5a9441ca10e4e145e3c88b0283b186f1dd3dc465fa90cf3de66de4a0c13cb",
             "locator": {
-              "kind": "symbol",
-              "name": "wait_for_turn"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -19,15 +18,14 @@
       ]
     },
     "2": {
-      "note": "Frozen implementation of _turn_result supporting the stated file behavior.",
+      "note": "Frozen implementation of _turn_result supporting the stated file behavior.\n\nAnchor: `_turn_result`",
       "targets": [
         {
           "anchor": {
-            "blob": "119ea8cadd61920127a48ba1b08d9e5cfb20bedd",
-            "content": "sha256:359aaaa153b08411858b7ad56cc02759b369f9fc21d72f5ecb50f0e07c0160ba",
+            "blob": "dffe1f3e0e7bc56ee204238b6cce2bbcc6226d7b",
+            "content": "sha256:6aa5a9441ca10e4e145e3c88b0283b186f1dd3dc465fa90cf3de66de4a0c13cb",
             "locator": {
-              "kind": "symbol",
-              "name": "_turn_result"
+              "kind": "file"
             }
           },
           "kind": "code"

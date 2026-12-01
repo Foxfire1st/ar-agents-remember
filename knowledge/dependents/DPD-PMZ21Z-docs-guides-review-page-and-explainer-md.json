@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "94f115b3692a1d775ccb4c815b452961df1606b9",
-    "commit": "2a7ee4d8a89ae6015421b5995d00a97fc8d7de66",
+    "codeTree": "5391f9b7919d310ac72fba1eba397f48f28600eb",
+    "commit": "7d7c27e1f8d01a77d990fccc828acdcd566d4247",
     "role": "curator",
-    "statement": "docs/guides/review-page-and-explainer.md holds at code 2a7ee4d8 with this leaf's change (tree 94f115b3): its review page, review-presenter row, model selector and role-launcher references stand as 261130-FEA-L1 confirmed; Retire ends every process that carries the explainer's launch markers, and the explainer's seat server, which inherits those markers through its forwarder, is one of the processes that end.",
-    "task": "261112-BUG-L14",
+    "statement": "Audited docs/guides/review-page-and-explainer.md at the L12+L25 final candidate (code 5391f9b7 on 7d7c27e1): the changed content still supports its review-page, comparison and explainer instructions; its links keep the old paths where the content stays and name the new port modules (explainer_seat_launch.py, paseo_host.py, port.py, paseo_catalog_reader.py) where the content moved.",
+    "task": "261125-DEP-L25",
     "uncommitted": true
   },
   "document": "docs/guides/review-page-and-explainer.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 28,
+  "revision": 29,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -121,7 +121,7 @@
       "path": "mcp/src/agents_remember/canvas/explainer_maintenance.py"
     },
     {
-      "blob": "fb78e142d61cf5b5b5abb2cba8f6b442d16968b7",
+      "blob": "59c0dbb4903f0fb56e3d15e757e495466c698920",
       "kind": "file",
       "path": "mcp/src/agents_remember/mcp/tools/explainer_control.py"
     },
@@ -136,7 +136,7 @@
       "path": "mcp/src/agents_remember/canvas/review-presenter.md"
     },
     {
-      "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
+      "blob": "bd2dfd7dcbad90f17fc94ce9b337206962058ba8",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_explainer_host.py"
     },
@@ -201,7 +201,7 @@
       "path": "mcp/src/agents_remember/application/review_frame_store.py"
     },
     {
-      "blob": "0bab3e5070078a9c42079e5b7a0a3f9b7ad2a96c",
+      "blob": "cb5421cd34a1bbd33c859a72b0d6cf580f7be81e",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/master_architect_record.py"
     },
@@ -221,7 +221,7 @@
       "path": "mcp/src/agents_remember/models/knowledge/review_evidence.py"
     },
     {
-      "blob": "650359ea3471433f1c3c5e62278eeea45f144c12",
+      "blob": "7a53ae86f4cb36f3566ec1b9b15321af05402c19",
       "kind": "file",
       "path": "mcp/src/agents_remember/serving/explainer_watcher.py"
     },
@@ -231,7 +231,7 @@
       "path": "mcp/src/agents_remember/canvas/explainer_access.py"
     },
     {
-      "blob": "ed247cdb9c51911cd9ceef881176719bb4a4a7a5",
+      "blob": "26d7f7d719e8fdc5a6eb94be2fb0d69fbb0ab2c3",
       "kind": "file",
       "path": "mcp/src/agents_remember/canvas/explainer_service.py"
     },
@@ -251,12 +251,12 @@
       "path": "mcp/src/agents_remember/mcp/registration/explainer.py"
     },
     {
-      "blob": "07d02575edccfd72cf447b3de11c54abfe891124",
+      "blob": "233b5db3fa101e2b093211f613b276b891d33e26",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
     },
     {
-      "blob": "e46f280c0ee70f5f2fdce299c6493e9280827c3a",
+      "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
     },
@@ -266,7 +266,7 @@
       "path": "mcp/src/agents_remember/kernel/agentic_settings.py"
     },
     {
-      "blob": "ecd1e409ff24a3f0cb1d8385a08193d0bcb1cfab",
+      "blob": "5bb31ecafb0c8f7416b18b423f5c9981faf7d2ac",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/_agentic_settings_core.py"
     },
@@ -294,7 +294,7 @@
     },
     {
       "anchor": {
-        "blob": "ed247cdb9c51911cd9ceef881176719bb4a4a7a5",
+        "blob": "26d7f7d719e8fdc5a6eb94be2fb0d69fbb0ab2c3",
         "content": "sha256:6d7f703faeddb933b076136cdf3cd7a1f92407ce3693b988ff3e31c32ec93695",
         "locator": {
           "kind": "symbol",
@@ -329,30 +329,38 @@
       "kind": "anchor"
     },
     {
-      "anchor": {
-        "blob": "2ae0638d1795363f3720d48ac449c9f2df179c09",
-        "content": "sha256:7621da33b055ec6082c970076b55f89edd52ccef4ca6296a3b966900e116cf76",
-        "locator": {
-          "kind": "symbol",
-          "name": "end_processes"
-        },
-        "path": "mcp/src/agents_remember/canvas/explainer_state.py"
-      },
-      "heading": "Retire the explainer",
-      "kind": "anchor"
+      "blob": "c05b83748f4d96746c197ea8f31fcd3e1f5abbd4",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/cli/explainer_seat_launch.py"
     },
     {
-      "anchor": {
-        "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
-        "content": "sha256:c7a6dde00df7e3e295aa2c9cb7679c67d075358b17f44fee6333c2cc42969260",
-        "locator": {
-          "kind": "symbol",
-          "name": "_launch_env"
-        },
-        "path": "mcp/src/agents_remember/cli/paseo_explainer_host.py"
-      },
-      "heading": "Retire the explainer",
-      "kind": "anchor"
+      "blob": "008b4488eb079f4265a3413a86e85053b51eed40",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/cli/paseo_host.py"
+    },
+    {
+      "blob": "8f99f6e8ed58dcaae23bdd0dd2ed48b162a270cb",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/models/host/port.py"
+    },
+    {
+      "blob": "793fb486660e158a1e889c23b0ca1cb1f8576501",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/cli/paseo_catalog_reader.py"
     }
-  ]
+  ],
+  "writer": {
+    "at": "2026-12-01T07:36:16+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L25",
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "role": "curator",
+    "seat": "92b24fa5-3153-47f7-904a-ebdace35d027",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
 }

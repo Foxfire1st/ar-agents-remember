@@ -29,3 +29,5 @@ No external repository is cited by this file card.
 
 
 - Product notices identify the product and leaf without an agent ID. [2]
+
+- The source implements the behavior and boundaries described above. [1]

@@ -4,12 +4,12 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "29bb5137456bd658ad4c32ae410ebdd8e500a8b4",
-        "content": "sha256:4bcfb50317177298a29872dc1c8e95835aab6ef8c03427a916e792ededae4822",
+        "blob": "6b141388297dee20b374a7b8ca6ded09a2a1d9cf",
+        "content": "sha256:bf9675ff09c99655e9c2db075cb42012e61e6d3e9557f7d63cb88934884611a1",
         "locator": {
-          "end": 336,
+          "end": 326,
           "kind": "line_range",
-          "start": 285
+          "start": 275
         }
       },
       "id": "RLZ-AJJHFC",
@@ -23,12 +23,12 @@
     },
     {
       "anchor": {
-        "blob": "29bb5137456bd658ad4c32ae410ebdd8e500a8b4",
-        "content": "sha256:842ecb7f0b54c004ef33e512586e12626fbed10242f7ad5ecfcf699e74b82f84",
+        "blob": "6b141388297dee20b374a7b8ca6ded09a2a1d9cf",
+        "content": "sha256:7bec7be20c83d61528196b9a53b53e275999221a62c87e8681b28badb55902fe",
         "locator": {
-          "end": 84,
+          "end": 74,
           "kind": "line_range",
-          "start": 65
+          "start": 61
         }
       },
       "id": "RLZ-BQ33S1",
@@ -42,8 +42,8 @@
     },
     {
       "anchor": {
-        "blob": "29bb5137456bd658ad4c32ae410ebdd8e500a8b4",
-        "content": "sha256:5d252ee6f35f4bebc6c8c13eaaf4b3bc2a1b85573ede9070f3a9d2c3964888c5",
+        "blob": "6b141388297dee20b374a7b8ca6ded09a2a1d9cf",
+        "content": "sha256:dbb96530afbcbbeb65fb70b74ba7fedb260f7e716191f7fd3d09f3c2b5e3aa87",
         "locator": {
           "kind": "symbol",
           "name": "tree_agent_ids"
@@ -65,8 +65,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "29bb5137456bd658ad4c32ae410ebdd8e500a8b4",
-            "content": "sha256:3f386b2c5cee92657f13c0fd5d4cc2c96000c359069d53b90ad52fe05599f9ae",
+            "blob": "6b141388297dee20b374a7b8ca6ded09a2a1d9cf",
+            "content": "sha256:cc67dedf54784a5bbb7000c79c02a35a5f7a76afddeaa6a7878593cb9c78a272",
             "locator": {
               "kind": "file"
             }
@@ -76,12 +76,12 @@
       ]
     },
     "2": {
-      "note": "Warmup removes all explainer_seat_ids derived from environments after collecting ordinary role ids; a host restart does not load those seats.\n\nAnchor: `tree_agent_ids`",
+      "note": "Warmup removes all explainer_seat_ids derived from environments after collecting ordinary role ids; a host restart does not load those seats.",
       "targets": [
         {
           "anchor": {
-            "blob": "29bb5137456bd658ad4c32ae410ebdd8e500a8b4",
-            "content": "sha256:3f386b2c5cee92657f13c0fd5d4cc2c96000c359069d53b90ad52fe05599f9ae",
+            "blob": "6b141388297dee20b374a7b8ca6ded09a2a1d9cf",
+            "content": "sha256:cc67dedf54784a5bbb7000c79c02a35a5f7a76afddeaa6a7878593cb9c78a272",
             "locator": {
               "kind": "file"
             }

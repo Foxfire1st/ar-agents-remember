@@ -20,6 +20,7 @@ The dashboard's activity input invokes the reader on startup and on a new plug-i
 
 ## Evidence
 
+- The writer rechecks the observed rows under its own registry lock. [3]
+
 - Inventory admits receipt-backed recovery and requires usable exact evidence for reclamation. [1]
 - A failed inventory qualification returns before a snapshot can publish the attempt's next input. [2]
-- The writer rechecks the observed rows under its own registry lock. [3]

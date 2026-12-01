@@ -24,9 +24,10 @@ The one owner of the Playwright module and Chromium that the explainer loads a p
 
 - The module and its browser live in one product-owned folder under the user's data home. [1]
 - A first fetch installs the pinned module and its Chromium into staging and moves the folder in whole, under one lock. [2]
-- The fetch runs the product's own Node and npm and refuses by name when that Node is not installed. [3]
 - A failed fetch refuses with what is missing and the command that gets it. [4]
 - A module named in AR_PLAYWRIGHT is used as given, and an absent one refuses before any fetch. [5]
-- One Playwright version is the pin the checkout lock and the fetch share: the generated lock carries it and the module reads it. [6]
+- One Playwright version is the pin the checkout lock and the fetch share. [6]
+
+- The fetch runs the product's own Node and npm and refuses by name when that Node is not installed. [3]
 - The fetch's child runs bounded in the canvas tier, and a missing or timed-out child is an answer. [7]
 - The carrier guard and the fast hook's generated-lock check enforce the one source. [8]

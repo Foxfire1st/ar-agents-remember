@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "1ac5e4f9ee95e11974d4e921d1fc8173cf7d8fb9",
+        "blob": "46dfb3efc698b268c1f17b0bbc844e8762d92619",
         "content": "sha256:e279a7f158e623c0cdc007ad95a4ee5ab6a546a4ec57eeabff11ef716281fac0",
         "locator": {
           "kind": "symbol",
@@ -26,8 +26,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1ac5e4f9ee95e11974d4e921d1fc8173cf7d8fb9",
-            "content": "sha256:d3cf172deeca7d7a1b74baa55c542a68bcbe1bb5de89f8de41e8576861e45c45",
+            "blob": "46dfb3efc698b268c1f17b0bbc844e8762d92619",
+            "content": "sha256:7e74b5a89f145d06160c78c973b3d80b554b6b770716d3fa7f0f28c08b9bec3f",
             "locator": {
               "kind": "file"
             }

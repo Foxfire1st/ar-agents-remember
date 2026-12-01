@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "6c94e6c8ef7bc9b8610d7c27d6312e87a31d9ed5",
-    "commit": "a6c9551c249d3def3a45771be071aada259c200e",
+    "codeTree": "5391f9b7919d310ac72fba1eba397f48f28600eb",
+    "commit": "7d7c27e1f8d01a77d990fccc828acdcd566d4247",
     "role": "curator",
-    "statement": "Re-confirmed CONTRIBUTING.md at the final L12/DEP master-sync pair (code tree 6c94e6c8 on a6c9551c). The fourth DEP master sync from main (3560186a) and the L12 sync left the document statements true; its stands_on links resolve at this final tree.",
-    "task": "261125-DEP-L12",
+    "statement": "Audited CONTRIBUTING.md at the L12+L25 final candidate (code 5391f9b7 on 7d7c27e1): its dashboard command table still names the unit/component, lint, typecheck, codegen and e2e commands after the L17 runner and profile refresh, its worktree, closeout and certification account still holds, and its links stay on the same paths.",
+    "task": "261125-DEP-L25",
     "uncommitted": true
   },
   "document": "CONTRIBUTING.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 52,
+  "revision": 53,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -56,7 +56,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "921f22d8a8e37a90f900ea002ac286a2fe9fa506",
+      "blob": "9653353996cdf2d1066dc63eb796656a2a33c54e",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -121,7 +121,7 @@
       "path": "dashboard/package.json"
     },
     {
-      "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
+      "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/primitives/runtime_config.py"
     },
@@ -210,5 +210,19 @@
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/modules/quality/execution/sandbox.py"
     }
-  ]
+  ],
+  "writer": {
+    "at": "2026-12-01T07:36:16+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L25",
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "role": "curator",
+    "seat": "92b24fa5-3153-47f7-904a-ebdace35d027",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
 }

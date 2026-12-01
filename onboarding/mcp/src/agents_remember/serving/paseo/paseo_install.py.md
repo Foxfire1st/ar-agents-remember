@@ -18,8 +18,8 @@ The preview's `changes` is the action list of `paseo_install_plan.planned_change
 
 - The install host entry point and its configured/absent result. [1]
 
-- The read-only preview that makes no changing call. [2]
 
 - The install host entry point and the authority file it reads. [3]
 
+- The read-only preview that makes no changing call. [2]
 - The preview's action list, daemon action and deferred restart come from the shared install plan. [4]

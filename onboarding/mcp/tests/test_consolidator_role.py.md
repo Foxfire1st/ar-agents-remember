@@ -18,7 +18,8 @@ Exercises `cli.leaf_seat_handover.leaf_seats`, `cli.seat_variant_rows`, `cli.rol
 
 ## Evidence
 
-- `ConsolidatorStartTests` proves Architect, own-sprint Orchestrator, and Manager can launch `consolidator`, while Worker, Reviewer, and foreign-sprint Orchestrator are refused without creating agents. [1]
 - Verifies `load_agentic_settings` admits all 11 role rows (including `consolidator` `stepUp`, `consolidation-reviewer` `extraArgs`, and leaf-level overrides) and rejects typos like `consolidation-reviewr`. [2]
 - Verifies a consolidation task's Reviewer inherits the `reviewer` model while taking `effort` from `consolidation-reviewer`, even when started before any Consolidator. [3]
 - Verifies `leaf_seats` exposes only `["consolidator", "reviewer"]` (and single-sibling `roleMessageArguments`) on a consolidation leaf versus `["worker", "reviewer", "curator"]` on an ordinary leaf. [4]
+
+- `ConsolidatorStartTests` proves Architect, own-sprint Orchestrator, and Manager can launch `consolidator`, while Worker, Reviewer, and foreign-sprint Orchestrator are refused without creating agents. [1]

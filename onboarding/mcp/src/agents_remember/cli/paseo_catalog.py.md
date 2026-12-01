@@ -25,7 +25,6 @@ Explicit provider refresh, host-profile discovery, per-choice provider/model bin
 
 ## Evidence
 
-- Launcher options expose metadata, resolved sources and any configured step-up alternative. [6]
 
 
 
@@ -80,3 +79,7 @@ Explicit provider refresh, host-profile discovery, per-choice provider/model bin
 - The mode follows launcher, applicable host profile and matching settings-row precedence. The create request includes a mode only when resolution supplies one. [11]
 
 - The digest excludes an empty feature override map. [12]
+
+- The metadata reader shares its answer within an operation. Start validation memoizes selected-pair answers. The direct model-options branch queries its supplied pair and the pane keeps its answer. [1]
+- Launcher options expose metadata, resolved sources and any configured step-up alternative. [6]
+- The mode follows launcher, applicable host profile and matching settings-row precedence. The create request includes a mode only when resolution supplies one. [11]

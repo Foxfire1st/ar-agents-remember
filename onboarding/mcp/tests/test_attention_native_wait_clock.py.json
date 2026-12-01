@@ -3,8 +3,8 @@
   "proves": [
     {
       "anchor": {
-        "blob": "855ea80197542fe3ab00755dd674d8ceba55afcb",
-        "content": "sha256:e4a8ae05d1d35ba20f68bc971e6fdc3a1af8e9701762675aba55c0c75ef4088a",
+        "blob": "5d8f0921e36b9d08ecd30fa48c5f3a9101baf6a6",
+        "content": "sha256:b41a36b59cccf909d5d269264498e1152af2c02be399462f83a3ff259c6ec870",
         "locator": {
           "kind": "symbol",
           "name": "test_a_wait_on_another_agent_shows_waiting_and_does_not_hold_the_stall_clock"
@@ -20,8 +20,8 @@
     },
     {
       "anchor": {
-        "blob": "855ea80197542fe3ab00755dd674d8ceba55afcb",
-        "content": "sha256:e4a8ae05d1d35ba20f68bc971e6fdc3a1af8e9701762675aba55c0c75ef4088a",
+        "blob": "5d8f0921e36b9d08ecd30fa48c5f3a9101baf6a6",
+        "content": "sha256:b41a36b59cccf909d5d269264498e1152af2c02be399462f83a3ff259c6ec870",
         "locator": {
           "kind": "symbol",
           "name": "test_a_wait_on_another_agent_shows_waiting_and_does_not_hold_the_stall_clock"
@@ -43,12 +43,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "855ea80197542fe3ab00755dd674d8ceba55afcb",
+            "blob": "5d8f0921e36b9d08ecd30fa48c5f3a9101baf6a6",
             "content": "sha256:aaebedef8ecbdf2934cccbbcfd66deb6ce36548532372f6a0d65a27998e174c0",
             "locator": {
-              "end": 42,
+              "end": 44,
               "kind": "line_range",
-              "start": 35
+              "start": 37
             }
           },
           "kind": "test"
@@ -60,12 +60,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "855ea80197542fe3ab00755dd674d8ceba55afcb",
+            "blob": "5d8f0921e36b9d08ecd30fa48c5f3a9101baf6a6",
             "content": "sha256:9168ff8cbcf91257f9dfb334493d9f8df1e42b2edd45cfcb14cf9a792c20665e",
             "locator": {
-              "end": 56,
+              "end": 58,
               "kind": "line_range",
-              "start": 54
+              "start": 56
             }
           },
           "kind": "test"
@@ -77,12 +77,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "855ea80197542fe3ab00755dd674d8ceba55afcb",
+            "blob": "5d8f0921e36b9d08ecd30fa48c5f3a9101baf6a6",
             "content": "sha256:73821c4d415d98a98d39a7de0c7d6af58af86feed34f1732dcca9402858b520f",
             "locator": {
-              "end": 62,
+              "end": 64,
               "kind": "line_range",
-              "start": 57
+              "start": 59
             }
           },
           "kind": "test"

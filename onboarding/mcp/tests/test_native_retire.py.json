@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "ca59f3ac9b5254cce7cb91e533ab1a0ba70b21e9",
+        "blob": "9eab9e1fe86883ac462f9f6b008b0b09fdf63598",
         "content": "sha256:e9586f259d7aca10a79dfd3129690a49909d2fc2c93210be5de6101e5c353a55",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "ca59f3ac9b5254cce7cb91e533ab1a0ba70b21e9",
+        "blob": "9eab9e1fe86883ac462f9f6b008b0b09fdf63598",
         "content": "sha256:e10e0db5c337a2986822670908427b402ae485e0591c7a4914cb30547cc49bb2",
         "locator": {
           "kind": "symbol",
@@ -37,8 +37,8 @@
     },
     {
       "anchor": {
-        "blob": "ca59f3ac9b5254cce7cb91e533ab1a0ba70b21e9",
-        "content": "sha256:e8cdb342bbb6f9c191150dc42541e59689e97d1b55fb9cf22662b6720f4fa4d1",
+        "blob": "9eab9e1fe86883ac462f9f6b008b0b09fdf63598",
+        "content": "sha256:1c6d33c543e5687f79606054e5c2906b79febd987e6b1eb4e9109b0a75b9b229",
         "locator": {
           "kind": "symbol",
           "name": "NativeRetireTests.test_a_nonleaf_turn_and_subagents_need_interrupt_permission"
@@ -54,8 +54,8 @@
     },
     {
       "anchor": {
-        "blob": "ca59f3ac9b5254cce7cb91e533ab1a0ba70b21e9",
-        "content": "sha256:103238b14759a35a7c6124800855d6ec878a4f37e27c9438ad5b095e4a4cb2c4",
+        "blob": "9eab9e1fe86883ac462f9f6b008b0b09fdf63598",
+        "content": "sha256:bfc8afe3e87eec5d15ec19bbd852b3a5cb7570563d05830dc488ee6cbc94385b",
         "locator": {
           "kind": "symbol",
           "name": "NativeRetireTests.test_a_failed_record_reports_truthfully_and_retry_converges"
@@ -71,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "ca59f3ac9b5254cce7cb91e533ab1a0ba70b21e9",
+        "blob": "9eab9e1fe86883ac462f9f6b008b0b09fdf63598",
         "content": "sha256:82a596248eddca065a29c8538e99568cda4defb300dc45244ed4052233076968",
         "locator": {
           "kind": "symbol",
@@ -88,7 +88,7 @@
     },
     {
       "anchor": {
-        "blob": "ca59f3ac9b5254cce7cb91e533ab1a0ba70b21e9",
+        "blob": "9eab9e1fe86883ac462f9f6b008b0b09fdf63598",
         "content": "sha256:ecdb4162c8f0819c0289f4943d5d405e9c3267c4b3c7e456e155a7cfc9e68bb5",
         "locator": {
           "kind": "symbol",
@@ -105,7 +105,7 @@
     },
     {
       "anchor": {
-        "blob": "ca59f3ac9b5254cce7cb91e533ab1a0ba70b21e9",
+        "blob": "9eab9e1fe86883ac462f9f6b008b0b09fdf63598",
         "content": "sha256:f3ae843777c88550400912d031159bf8bf47490c0a2d4dd9adea84a16ba001fa",
         "locator": {
           "kind": "symbol",
@@ -122,7 +122,7 @@
     },
     {
       "anchor": {
-        "blob": "ca59f3ac9b5254cce7cb91e533ab1a0ba70b21e9",
+        "blob": "9eab9e1fe86883ac462f9f6b008b0b09fdf63598",
         "content": "sha256:a2f5d7aa269344033e78d4fee351db7e273a16a8e1a669912f22ef60f03433b1",
         "locator": {
           "kind": "symbol",
@@ -139,7 +139,7 @@
     },
     {
       "anchor": {
-        "blob": "ca59f3ac9b5254cce7cb91e533ab1a0ba70b21e9",
+        "blob": "9eab9e1fe86883ac462f9f6b008b0b09fdf63598",
         "content": "sha256:e0daab9d81aeb34177f8166999aa0fa08e5ce17cdda9a9abfaf6a1bced02fa04",
         "locator": {
           "kind": "symbol",
@@ -156,7 +156,7 @@
     },
     {
       "anchor": {
-        "blob": "ca59f3ac9b5254cce7cb91e533ab1a0ba70b21e9",
+        "blob": "9eab9e1fe86883ac462f9f6b008b0b09fdf63598",
         "content": "sha256:522e89dbc583b0180617044dd7235434f6f526c6a34296b9769ae1f6ca959d90",
         "locator": {
           "kind": "symbol",
@@ -173,7 +173,7 @@
     },
     {
       "anchor": {
-        "blob": "ca59f3ac9b5254cce7cb91e533ab1a0ba70b21e9",
+        "blob": "9eab9e1fe86883ac462f9f6b008b0b09fdf63598",
         "content": "sha256:e6bce367bfef3fbdb3b91e2bda746d181fa7fc79ecfa4880d20a32fc8abb804f",
         "locator": {
           "kind": "symbol",
@@ -196,12 +196,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ca59f3ac9b5254cce7cb91e533ab1a0ba70b21e9",
+            "blob": "9eab9e1fe86883ac462f9f6b008b0b09fdf63598",
             "content": "sha256:085713299c4819a2a4d9aadbefa5a94ea9a459fecb9f085c3687534cd85dce61",
             "locator": {
-              "end": 124,
+              "end": 139,
               "kind": "line_range",
-              "start": 93
+              "start": 108
             }
           },
           "kind": "test"
@@ -213,12 +213,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ca59f3ac9b5254cce7cb91e533ab1a0ba70b21e9",
+            "blob": "9eab9e1fe86883ac462f9f6b008b0b09fdf63598",
             "content": "sha256:e6bce367bfef3fbdb3b91e2bda746d181fa7fc79ecfa4880d20a32fc8abb804f",
             "locator": {
-              "end": 350,
+              "end": 365,
               "kind": "line_range",
-              "start": 328
+              "start": 343
             }
           },
           "kind": "test"
@@ -226,12 +226,12 @@
       ]
     },
     "3": {
-      "note": "A failed final receipt write reports the split with `retireIntent` and an identical retry converges.\n\nAnchor: `NativeRetireTests.test_a_failed_record_reports_truthfully_and_retry_converges`",
+      "note": "A failed final receipt write reports the split with `retireIntent` and an identical retry converges.",
       "targets": [
         {
           "anchor": {
-            "blob": "ca59f3ac9b5254cce7cb91e533ab1a0ba70b21e9",
-            "content": "sha256:c1c0e0b48ddc408ea9a6d93945c7b93d06adee47714a9626a39fd0429477d223",
+            "blob": "9eab9e1fe86883ac462f9f6b008b0b09fdf63598",
+            "content": "sha256:0eed9a13e89c69b4a6c74093d08b4f7480a0ddd3270fbf09677b08b2716f4aa4",
             "locator": {
               "end": 540,
               "kind": "line_range",

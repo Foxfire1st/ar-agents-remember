@@ -136,7 +136,6 @@ The generated route index lists the source files of this route and their cards.
 
 - The synchronization owner projects canonical skills to the sole declared package target, preserving every declared-copy check without harness mirrors. [14]
 
-- The collection register and explicit kernel service-holder reset are separate module-isolation paths. The collection register includes the explainer and watcher collections. [29]
 
 - Six instruction helpers own checkout-local renewal loading, digest traceability, policy/wording projection, pointer parsing and binding controls, and source-derived audience/link comparisons. [30]
 
@@ -151,3 +150,7 @@ The generated route index lists the source files of this route and their cards.
 - The deterministic Git hook fast tier invokes the lifecycle-catalog command; the targeted tier calls that same fast tier. [25]
 
 - The register prunes the seat forwarder's handed-over children with one non-blocking wait each and declares the default serving way again. [43]
+
+- The process register declares separate reset, restored, constant-for-tests and quiescent treatments, including `tags_engine.compile_query`. Anchor: `PROCESS_MUTABLE_STATES` [19]
+- The process register retains closeout and worktree landing-chain cache resets. It omits the former ambient session and log owners. Anchor: `PROCESS_MUTABLE_STATES` [28]
+- The collection register and explicit kernel service-holder reset are separate module-isolation paths. The collection register includes the explainer and watcher collections. [29]

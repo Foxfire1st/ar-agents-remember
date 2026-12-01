@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "d0b90abcc062aec1c5239d92cc5f5b03ec072a27",
-        "content": "sha256:a3b7b4442c8a606ee43b1db406f2183a28bc1eb0bdf9bcc4dcdfb0c4dbd74a6c",
+        "blob": "98455f8f09238290a010aa15f94cf5ff0ddea12e",
+        "content": "sha256:bb9fb775f16faae4c928a1f747a24def6279b8548823be55fc33e4aaa8bf1c2b",
         "locator": {
           "kind": "symbol",
           "name": "MoveNoticeWatch"
@@ -22,15 +22,14 @@
   ],
   "references": {
     "1": {
-      "note": "MoveNoticeWatch publishes a move to the subscribers keyed by the exact scope.",
+      "note": "MoveNoticeWatch publishes a move to the subscribers keyed by the exact scope.\n\nAnchor: `MoveNoticeWatch`",
       "targets": [
         {
           "anchor": {
-            "blob": "d0b90abcc062aec1c5239d92cc5f5b03ec072a27",
-            "content": "sha256:a3b7b4442c8a606ee43b1db406f2183a28bc1eb0bdf9bcc4dcdfb0c4dbd74a6c",
+            "blob": "98455f8f09238290a010aa15f94cf5ff0ddea12e",
+            "content": "sha256:151bd447125a7f7bffea1eaaef6847157f698cf4fb35f57d4cadf0420d1ff176",
             "locator": {
-              "kind": "symbol",
-              "name": "MoveNoticeWatch"
+              "kind": "file"
             }
           },
           "kind": "code"

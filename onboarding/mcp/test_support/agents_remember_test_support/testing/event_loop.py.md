@@ -17,4 +17,5 @@ Pytest installs this factory for Runner and the public asyncio loop constructor 
 ## Evidence
 
 - The selector limits idle waits and the factory installs it on an asyncio selector loop. [1]
+
 - Pytest installs both factory aliases and registers their restoration during cleanup. [2]

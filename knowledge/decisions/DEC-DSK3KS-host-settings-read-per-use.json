@@ -1,0 +1,100 @@
+{
+  "admission": {
+    "criteria": [
+      "real_alternatives"
+    ],
+    "justification": "The ruling weighs a real rejected design with its reason and the condition that would bring it back."
+  },
+  "alternatives": [
+    {
+      "option": "Read the configured host settings per use through configured_paseo_runtime(config); McpRuntimeConfig carries no Paseo settings property.",
+      "reason": "A per-use read applies an edited authority on the next call, as every other host read does, and removes the cached property from the runtime config.",
+      "status": "chosen"
+    },
+    {
+      "option": "Keep a cached paseo_runtime property on McpRuntimeConfig.",
+      "reason": "The cache serves a stale authority after a settings edit or host restart until the process is rebuilt, and hides which reads bypass the configured value.",
+      "reconsider_when": "The host authority becomes immutable for a process lifetime, so a per-use read can no longer observe a change the process must apply.",
+      "status": "rejected"
+    }
+  ],
+  "consequences": [
+    "No caller reads a cached Paseo settings property from McpRuntimeConfig.",
+    "Every host reader calls configured_paseo_runtime(config) per use."
+  ],
+  "context": "McpRuntimeConfig carried a cached Paseo settings property, so a settings edit could be served stale by a long-lived process.",
+  "decider": "DEP-R24 v2, H06",
+  "id": "DEC-DSK3KS",
+  "links": [
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
+        "content": "sha256:05cfe5fb8332e682c60913e0f4f0e429160b30446680f24587f48d14ab952eb6",
+        "locator": {
+          "kind": "symbol",
+          "name": "McpRuntimeConfig"
+        },
+        "path": "mcp/src/agents_remember/kernel/primitives/runtime_config.py"
+      }
+    },
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
+        "content": "sha256:d34a339d80d51e928d525cabd81b4c8d7b2caa98246cf5103dd777668cf71ce1",
+        "locator": {
+          "kind": "symbol",
+          "name": "configured_paseo_runtime"
+        },
+        "path": "mcp/src/agents_remember/kernel/primitives/runtime_config.py"
+      }
+    },
+    {
+      "relation": "explains",
+      "target": "INV-0PAKA9"
+    },
+    {
+      "alternative": 1,
+      "relation": "reconsider_on",
+      "target": {
+        "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
+        "content": "sha256:05cfe5fb8332e682c60913e0f4f0e429160b30446680f24587f48d14ab952eb6",
+        "locator": {
+          "kind": "symbol",
+          "name": "McpRuntimeConfig"
+        },
+        "path": "mcp/src/agents_remember/kernel/primitives/runtime_config.py"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "grep '\\.paseo_runtime\\b' over mcp/src, mcp/tests, mcp/test_support, scripts -> only cli.paseo_runtime module uses; role-reports/worker/fd3e1d29-f387-4e6d-b340-c8a9e3af6e92/role-launch/261125-DEP-L25-worker-fd3e1d29-f387-4e6d-b340-c8a9e3af6e92.md §H06 phase B and the paseo_runtime retirement"
+      ],
+      "path": "261125-DEP-L25-curator-handoff.json"
+    },
+    "handoffEntry": "DEP-R24@v2 H06 (paseo_runtime retirement)",
+    "leaf": "261125-DEP-L25",
+    "task": "261125-DEP"
+  },
+  "revision": 1,
+  "schema": "ar-decision/v1",
+  "status": "active",
+  "supersedes": [],
+  "writer": {
+    "at": "2026-11-30T19:34:01+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L25",
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "role": "curator",
+    "seat": "92b24fa5-3153-47f7-904a-ebdace35d027",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

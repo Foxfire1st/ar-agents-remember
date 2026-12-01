@@ -16,7 +16,6 @@ Serves saved catalog data while a fresh launcher question is pending.
 
 ## Repo-Internal References
 
-- The source implements the behavior and boundaries described above. [1]
 
 ## Docs References
 
@@ -25,3 +24,5 @@ No domain-documentation source is configured for this repository.
 ## Cross-Repo References
 
 No external repository is cited by this file card.
+
+- The source implements the behavior and boundaries described above. [1]

@@ -14,6 +14,7 @@ Chooses an existing Node for talking to an already running host, so a build that
 
 ## Evidence
 
-- The product Node first, then the owned running host's Node, else `node_not_installed`. [1]
 - The Paseo CLI selects this Node for every call that does not start a host. [2]
 - The bridge runs its script on this Node. [3]
+
+- The product Node first, then the owned running host's Node, else `node_not_installed`. [1]

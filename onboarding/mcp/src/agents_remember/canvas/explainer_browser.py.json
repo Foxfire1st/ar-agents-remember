@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "db9a39f922b63c0d773edbbcb0797ad717f590e7",
+        "blob": "20078f241e9ec6ea02bb21b906856194ebd021cd",
         "content": "sha256:b71c4873180a0a4b9c4e86169b0f1280978a3c06041f20bd6eacac9ef0c8b1bc",
         "locator": {
           "end": 91,
@@ -22,7 +22,7 @@
     },
     {
       "anchor": {
-        "blob": "db9a39f922b63c0d773edbbcb0797ad717f590e7",
+        "blob": "20078f241e9ec6ea02bb21b906856194ebd021cd",
         "content": "sha256:3a5f86705e1c150d5e01f1954d43d82c4f5e24102cb336eb501443758c442ed6",
         "locator": {
           "kind": "symbol",
@@ -40,8 +40,8 @@
     },
     {
       "anchor": {
-        "blob": "db9a39f922b63c0d773edbbcb0797ad717f590e7",
-        "content": "sha256:9475a4654574104d3c9dd1c00970a25ef120a7575736f616e76af52c67c97cf5",
+        "blob": "20078f241e9ec6ea02bb21b906856194ebd021cd",
+        "content": "sha256:b863ec187de327c6839316e12411875b42efdd9d3a2b24410880d3ec5777f72c",
         "locator": {
           "kind": "symbol",
           "name": "run_bounded"
@@ -58,7 +58,7 @@
     },
     {
       "anchor": {
-        "blob": "db9a39f922b63c0d773edbbcb0797ad717f590e7",
+        "blob": "20078f241e9ec6ea02bb21b906856194ebd021cd",
         "content": "sha256:23afc4198ab9c4c91be9cb0cb51f084c072bfde09d08a731d332feb33914d482",
         "locator": {
           "kind": "symbol",
@@ -76,7 +76,7 @@
     },
     {
       "anchor": {
-        "blob": "db9a39f922b63c0d773edbbcb0797ad717f590e7",
+        "blob": "20078f241e9ec6ea02bb21b906856194ebd021cd",
         "content": "sha256:8ba37e124a9dda0b7ff3b5c8d5c2452400b850ae740c925dfd1da6a0cf566f18",
         "locator": {
           "kind": "symbol",
@@ -94,7 +94,7 @@
     },
     {
       "anchor": {
-        "blob": "db9a39f922b63c0d773edbbcb0797ad717f590e7",
+        "blob": "20078f241e9ec6ea02bb21b906856194ebd021cd",
         "content": "sha256:f84e5d2aad249dc83a6caf432aa0ff845156b2a506de4fefe64ce93cc4b95d7a",
         "locator": {
           "kind": "symbol",
@@ -117,7 +117,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "db9a39f922b63c0d773edbbcb0797ad717f590e7",
+            "blob": "20078f241e9ec6ea02bb21b906856194ebd021cd",
             "content": "sha256:5956f23e99efca1890ad3b186aa9e92e191e3e8519023928769f40fbdca25aa2",
             "locator": {
               "kind": "symbol",
@@ -133,7 +133,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "db9a39f922b63c0d773edbbcb0797ad717f590e7",
+            "blob": "20078f241e9ec6ea02bb21b906856194ebd021cd",
             "content": "sha256:f881223e0f8a1a84c0b07ed3f0aa3593b1f704806b3415814f38fd3509820628",
             "locator": {
               "kind": "symbol",
@@ -145,15 +145,14 @@
       ]
     },
     "3": {
-      "note": "The fetch runs the product's own Node and npm and refuses by name when that Node is not installed.",
+      "note": "The fetch runs the product's own Node and npm and refuses by name when that Node is not installed.\n\nAnchor: `_product_runtime`",
       "targets": [
         {
           "anchor": {
-            "blob": "db9a39f922b63c0d773edbbcb0797ad717f590e7",
-            "content": "sha256:ba6b620e1e0b2180592798c5e5d3108ef36dbef6dc0b747277ea3dae73565a50",
+            "blob": "20078f241e9ec6ea02bb21b906856194ebd021cd",
+            "content": "sha256:9e75496c406c3ac227b88ed75ed9c7f7223a3b4cbcaf421c573e5f0887ae4404",
             "locator": {
-              "kind": "symbol",
-              "name": "_product_runtime"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -165,7 +164,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "db9a39f922b63c0d773edbbcb0797ad717f590e7",
+            "blob": "20078f241e9ec6ea02bb21b906856194ebd021cd",
             "content": "sha256:27aa487d106d2285d823c65e7b55d18bfcaa7b1e06cb48a1dbdcddae599f0e85",
             "locator": {
               "end": 487,
@@ -182,7 +181,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "db9a39f922b63c0d773edbbcb0797ad717f590e7",
+            "blob": "20078f241e9ec6ea02bb21b906856194ebd021cd",
             "content": "sha256:8ba37e124a9dda0b7ff3b5c8d5c2452400b850ae740c925dfd1da6a0cf566f18",
             "locator": {
               "kind": "symbol",
@@ -198,7 +197,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "db9a39f922b63c0d773edbbcb0797ad717f590e7",
+            "blob": "20078f241e9ec6ea02bb21b906856194ebd021cd",
             "content": "sha256:f84e5d2aad249dc83a6caf432aa0ff845156b2a506de4fefe64ce93cc4b95d7a",
             "locator": {
               "kind": "symbol",
@@ -210,15 +209,14 @@
       ]
     },
     "7": {
-      "note": "The fetch's child runs bounded in the canvas tier, and a missing or timed-out child is an answer.",
+      "note": "The fetch's child runs bounded in the canvas tier, and a missing or timed-out child is an answer.\n\nAnchor: `run_bounded`",
       "targets": [
         {
           "anchor": {
-            "blob": "db9a39f922b63c0d773edbbcb0797ad717f590e7",
-            "content": "sha256:9475a4654574104d3c9dd1c00970a25ef120a7575736f616e76af52c67c97cf5",
+            "blob": "20078f241e9ec6ea02bb21b906856194ebd021cd",
+            "content": "sha256:9e75496c406c3ac227b88ed75ed9c7f7223a3b4cbcaf421c573e5f0887ae4404",
             "locator": {
-              "kind": "symbol",
-              "name": "run_bounded"
+              "kind": "file"
             }
           },
           "kind": "code"

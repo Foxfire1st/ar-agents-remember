@@ -58,8 +58,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "36aa5989757fc8517b3ab2ffb08bee770dd0154a",
-            "content": "sha256:88b3e5a4d2e2dfb629e41babb8b58341f82ddbd0033efc4a738ac18d97015af5",
+            "blob": "59f0950adc498d8c2077e66ba64365d719ee4a21",
+            "content": "sha256:121cd42a6a7e6a96fd64fb7cad0a658baaac4a4fbd70eca3a75450add635058d",
             "locator": {
               "kind": "symbol",
               "name": "complete_tool_response"
@@ -632,8 +632,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8fe7764387ba89c594fb18a146c8cb2528bb00fb",
-            "content": "sha256:747e6cd713cf22be461bb47814c2cb294a4a55c41ff4208956ab657af4349192",
+            "blob": "59f0950adc498d8c2077e66ba64365d719ee4a21",
+            "content": "sha256:121cd42a6a7e6a96fd64fb7cad0a658baaac4a4fbd70eca3a75450add635058d",
             "locator": {
               "kind": "symbol",
               "name": "complete_tool_response"
@@ -644,12 +644,12 @@
         },
         {
           "anchor": {
-            "blob": "8fe7764387ba89c594fb18a146c8cb2528bb00fb",
+            "blob": "59f0950adc498d8c2077e66ba64365d719ee4a21",
             "content": "sha256:61b303bef738eca5787e4a9c7a1d96c52932ac8df6e71d2a05169a5e2de720f5",
             "locator": {
-              "end": 323,
+              "end": 336,
               "kind": "line_range",
-              "start": 248
+              "start": 261
             },
             "path": "mcp/src/agents_remember/application/tool_response.py"
           },
@@ -662,7 +662,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "36aa5989757fc8517b3ab2ffb08bee770dd0154a",
+            "blob": "59f0950adc498d8c2077e66ba64365d719ee4a21",
             "content": "sha256:129afbc7db95453225dc24dc3d91b07668c255b319898fb911556658fe5c0777",
             "locator": {
               "kind": "symbol",
@@ -1123,15 +1123,14 @@
       ]
     },
     "63": {
-      "note": "Current ordinary model roster has 44 names, including citation_note_revision, nine ordered registrars include explainer control, and the facade exports its DTO/builder; a valid explainer binding adds four tools to the ordinary registration.\n\nAnchor: `TOOL_REGISTRARS`",
+      "note": "Current ordinary model roster has 44 names, including citation_note_revision, nine ordered registrars include explainer control, and the facade exports its DTO/builder; a valid explainer binding adds four tools to the ordinary registration.\n\nAnchor: `create_server`",
       "targets": [
         {
           "anchor": {
-            "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
-            "content": "sha256:e22854763582c42f1554890b37300e774a7d7a18074c9c9a3e70fa4eb2d39b69",
+            "blob": "624533d5e0f037c18aa1a6e81f22fd4e0044c31b",
+            "content": "sha256:ccacc50abbe1b57cbe1d3863a3484daa9341adc3e83b47f276d75d9ff1db2d17",
             "locator": {
-              "kind": "symbol",
-              "name": "create_server"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/mcp/server.py"
           },
@@ -1433,8 +1432,8 @@
         },
         {
           "anchor": {
-            "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
-            "content": "sha256:e22854763582c42f1554890b37300e774a7d7a18074c9c9a3e70fa4eb2d39b69",
+            "blob": "624533d5e0f037c18aa1a6e81f22fd4e0044c31b",
+            "content": "sha256:25ca62173ceec77b75fe2de928d50da9009745d3ca464af61d7c7bef49f93561",
             "locator": {
               "kind": "symbol",
               "name": "create_server"
@@ -1445,7 +1444,7 @@
         },
         {
           "anchor": {
-            "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
+            "blob": "624533d5e0f037c18aa1a6e81f22fd4e0044c31b",
             "content": "sha256:5a70eb248e7820b1a6d522d85274913c07f1fb0f50d6a1bbf8fa8163c6fd2501",
             "locator": {
               "kind": "symbol",

@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "007aaa57c61a726cf13d1dd9e664070d698f82e3",
+        "blob": "837a9f76dbcead6de9018e3257e3043cd7777141",
         "content": "sha256:610aaac13134a318a185f20d20b5cf830fb14596ba7818ed2646751af780a299",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "007aaa57c61a726cf13d1dd9e664070d698f82e3",
+        "blob": "837a9f76dbcead6de9018e3257e3043cd7777141",
         "content": "sha256:1c59819d9dedc3acbf62dd7ee816514d9a8b7f85425f83a55f01013b6b9b0d24",
         "locator": {
           "kind": "symbol",
@@ -43,7 +43,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "007aaa57c61a726cf13d1dd9e664070d698f82e3",
+            "blob": "837a9f76dbcead6de9018e3257e3043cd7777141",
             "content": "sha256:1c59819d9dedc3acbf62dd7ee816514d9a8b7f85425f83a55f01013b6b9b0d24",
             "locator": {
               "kind": "symbol",
@@ -59,7 +59,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "007aaa57c61a726cf13d1dd9e664070d698f82e3",
+            "blob": "837a9f76dbcead6de9018e3257e3043cd7777141",
             "content": "sha256:610aaac13134a318a185f20d20b5cf830fb14596ba7818ed2646751af780a299",
             "locator": {
               "kind": "symbol",
@@ -75,12 +75,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "007aaa57c61a726cf13d1dd9e664070d698f82e3",
+            "blob": "837a9f76dbcead6de9018e3257e3043cd7777141",
             "content": "sha256:7bab40ff0cc245f871dff2f90ef71e8e3ef284de9738c217dcbec581641f07be",
             "locator": {
-              "end": 234,
+              "end": 235,
               "kind": "line_range",
-              "start": 218
+              "start": 219
             }
           },
           "kind": "test"
@@ -88,15 +88,14 @@
       ]
     },
     "4": {
-      "note": "Held opener restores missing role facts before native `agent-create` and leaves the other seat reserved.",
+      "note": "Held opener restores missing role facts before native `agent-create` and leaves the other seat reserved.\n\nAnchor: `test_a_first_message_opens_a_held_seat_and_leaves_the_other_held`",
       "targets": [
         {
           "anchor": {
-            "blob": "007aaa57c61a726cf13d1dd9e664070d698f82e3",
-            "content": "sha256:22f2dabd1cc888128e07e883cbd9059171ebee7e9b1eada1804de70304da4f17",
+            "blob": "837a9f76dbcead6de9018e3257e3043cd7777141",
+            "content": "sha256:58a972a967cab4de20d62264d274930f82cdd16c0dede611aa8dfec5f886acf8",
             "locator": {
-              "kind": "symbol",
-              "name": "test_a_first_message_opens_a_held_seat_and_leaves_the_other_held"
+              "kind": "file"
             }
           },
           "kind": "test"

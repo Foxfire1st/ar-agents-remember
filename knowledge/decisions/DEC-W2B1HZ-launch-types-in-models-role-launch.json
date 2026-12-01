@@ -1,0 +1,96 @@
+{
+  "admission": {
+    "criteria": [
+      "real_alternatives"
+    ],
+    "justification": "The ruling weighs a real rejected design with its reason and the condition that would bring it back."
+  },
+  "alternatives": [
+    {
+      "option": "Move LaunchOutcome and LaunchExecutionPolicy to models/role_launch.py in L25 and import them from there, with no re-export.",
+      "reason": "The port's run_launch returns and consumes these types; defining them below the port keeps the port from importing cli and gives every caller one home.",
+      "status": "chosen"
+    },
+    {
+      "option": "Leave the types in cli/paseo_launch.py until L31.",
+      "reason": "The port would import cli for its own return and policy types, recreating the upward edge the leaf removes; a later move would also leave two import paths during the interval.",
+      "reconsider_when": "The port no longer returns or accepts these types, or L31 moves them to providers/paseo and the import direction reverses.",
+      "status": "rejected"
+    }
+  ],
+  "consequences": [
+    "The launch outcome and policy are defined once in models/role_launch.py.",
+    "The port imports them from models and no caller imports them from cli/paseo_launch."
+  ],
+  "context": "The port must carry LaunchOutcome and LaunchExecutionPolicy, which the launcher still defined in cli/paseo_launch.py.",
+  "decider": "Architect f8972358, ruling R11 and addendum A2",
+  "id": "DEC-W2B1HZ",
+  "links": [
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "3756dbd3b09d2fff092bf7cd77eda93c8fffd698",
+        "content": "sha256:c27c56c7387d3e06413650acd4357443529d895212cef2232e67f85ddfa4f94f",
+        "locator": {
+          "kind": "symbol",
+          "name": "LaunchOutcome"
+        },
+        "path": "mcp/src/agents_remember/models/role_launch.py"
+      }
+    },
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "8f99f6e8ed58dcaae23bdd0dd2ed48b162a270cb",
+        "content": "sha256:d408128c931a8c09b263e11bfe1889185203cb1ece287fa114a3f5e67da1abdb",
+        "locator": {
+          "kind": "symbol",
+          "name": "HostPort"
+        },
+        "path": "mcp/src/agents_remember/models/host/port.py"
+      }
+    },
+    {
+      "alternative": 1,
+      "relation": "reconsider_on",
+      "target": {
+        "blob": "3756dbd3b09d2fff092bf7cd77eda93c8fffd698",
+        "content": "sha256:c27c56c7387d3e06413650acd4357443529d895212cef2232e67f85ddfa4f94f",
+        "locator": {
+          "kind": "symbol",
+          "name": "LaunchOutcome"
+        },
+        "path": "mcp/src/agents_remember/models/role_launch.py"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "scan_names.py agents_remember.cli.paseo_launch LaunchOutcome,LaunchExecutionPolicy -> 0; role-reports/worker/fd3e1d29-f387-4e6d-b340-c8a9e3af6e92/role-launch/261125-DEP-L25-worker-fd3e1d29-f387-4e6d-b340-c8a9e3af6e92.md §R11 move applied"
+      ],
+      "path": "261125-DEP-L25-curator-handoff.json"
+    },
+    "handoffEntry": "PKG RULINGS R11 / addendum A2",
+    "leaf": "261125-DEP-L25",
+    "task": "261125-DEP"
+  },
+  "revision": 1,
+  "schema": "ar-decision/v1",
+  "status": "active",
+  "supersedes": [],
+  "writer": {
+    "at": "2026-11-30T19:34:01+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L25",
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "role": "curator",
+    "seat": "92b24fa5-3153-47f7-904a-ebdace35d027",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

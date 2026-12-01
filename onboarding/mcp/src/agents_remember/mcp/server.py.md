@@ -61,7 +61,6 @@ Inside the tool-call context, a server with config reads its build currentness o
 
 - `_execute_tool_call` reads `build_currentness`, runs `_maybe_suppress_provider_limits` off-loop inside `suppress(Exception)`, and dispatches under `tool_build_currentness`; `wrap_registered_tool` refuses stale installed publication writes before calling the handler. [13]
 
-- `_maybe_suppress_provider_limits` skips when `config` or `_bound_agent_id` is absent and runs `suppress_provider_limits_for_live_tool_call` via `asyncio.to_thread` inside `suppress(Exception)`. [21]
 - `_snapshot_bound_agent_id` reads `read_agent_binding()` once at server creation and returns `None` when unbound or malformed (`ValueError`). [22]
 
 - `run_server` registers both the running-server record under its way of serving's role (`mcp` or `mcp-fallback`) and the per-PID binding/ancestry record (`bound`, `unbound`, or `unreadable`) via `_register_process_binding` before serving, returns from the stdio run loop only after the in-flight call's handler completes, and runs both cleanups when serving ends. [14]
@@ -188,8 +187,6 @@ Potentially mutating synchronous calls hold one per-server lock (`_write_lock_fo
 
 - Current transport wiring retains boot-time caller identity and lazy worktree service construction. It schedules a shared post-discovery sweep/conditional-dashboard latch after producing the list answer, with first-call fallback; application initialization installs no ambient lifecycle.
 
-- `create_server` builds `AgentsRememberMCP` with `version=SERVER_VERSION`, `extensions=[build_skills_extension()]`, `middleware=[preserve_handshake_extensions(extensions)]`, `subscriptions=False`, and `enforce_read_only_marks=True`, snapshots `_bound_agent_id`, invokes the tool registrars, enables listing-time schema compaction (`_compact_server_tool_schemas`), and narrows to a bound role's allowlist. [1]
-- `create_server` wires registration-time read-only annotations (`enforce_read_only_marks=True`), listing-time schema compaction (`_compact_server_tool_schemas`), and role narrowing without mutating stored SDK tools. [7]
 - `_bound_role_tools` resolves the binding precedence, and `_scope_server_tools` iterates `registered_tool_names()` to remove tools outside the allowlist via public `remove_tool`, keeping survivors' order. [20]
 
 - The server keeps its declared extensions, and `run_session` runs one session on given streams through one lazily built session bridge. [23]
@@ -203,9 +200,15 @@ Potentially mutating synchronous calls hold one per-server lock (`_write_lock_fo
 
 ## Retirements
 
+
+
+
+- `call_tool` enters the progress scope inside the request memo scope and before dispatch, and the scope drains before the memo scope and allocator trim. [23]
+
+- `create_server` builds `AgentsRememberMCP` with `version=SERVER_VERSION`, `extensions=[build_skills_extension()]`, `middleware=[preserve_handshake_extensions(extensions)]`, `subscriptions=False`, and `enforce_read_only_marks=True`, snapshots `_bound_agent_id`, invokes the tool registrars, enables listing-time schema compaction (`_compact_server_tool_schemas`), and narrows to a bound role's allowlist. [1]
+- `create_server` wires registration-time read-only annotations (`enforce_read_only_marks=True`), listing-time schema compaction (`_compact_server_tool_schemas`), and role narrowing without mutating stored SDK tools. [7]
 - Initialization installs the worktree supplier and tool registrars, adds explainer tools for a bound launch, and narrows by role binding; `list_tools` schedules `start_after_discovery` after producing its answer, and `call_tool` uses the same latch as fallback. [9]
-
-
 - The dashboard declares its durable-store role on the reload-worker and foreground or daemon entry paths. [15]
-
 - `call_tool` enters the progress scope inside the request memo scope and before dispatch, and the scope drains before the memo scope and allocator trim. [31]
+
+- `_maybe_suppress_provider_limits` skips when `config` or `_bound_agent_id` is absent and runs `suppress_provider_limits_for_live_tool_call` via `asyncio.to_thread` inside `suppress(Exception)`. [21]

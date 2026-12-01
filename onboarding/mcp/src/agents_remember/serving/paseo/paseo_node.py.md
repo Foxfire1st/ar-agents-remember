@@ -17,7 +17,6 @@ Fetches, verifies and atomically places the release-owned Node and never uses th
 ## Evidence
 
 
-- The acquisition entry point with exclusion and reclamation. [1]
 
 
 - The verified whole placement. [2]
@@ -25,5 +24,5 @@ Fetches, verifies and atomically places the release-owned Node and never uses th
 
 - The bounded download. [3]
 
-
+- The acquisition entry point with exclusion and reclamation. [1]
 - The shared read-only Node mismatch comparison. [4]

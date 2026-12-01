@@ -3,8 +3,8 @@
   "proves": [
     {
       "anchor": {
-        "blob": "adaefb77347cc1e07b571c8d40967b6b06a329fd",
-        "content": "sha256:b1354941864360aefc83550b689812b790d8a2ed474b66d513d53d7f93cf8342",
+        "blob": "d500b03f13b0ff39c2f38b590eadb9b745fcc755",
+        "content": "sha256:a3b05d129a08ff5b823bab948b244979bd4a22825d218ea26a32f9a0f926f15d",
         "locator": {
           "kind": "symbol",
           "name": "test_incomplete_recovery_retries_only_on_independent_input"
@@ -20,8 +20,8 @@
     },
     {
       "anchor": {
-        "blob": "adaefb77347cc1e07b571c8d40967b6b06a329fd",
-        "content": "sha256:d814e12ab4b6a5617f32d435229e62fadbf013afe66b7004350b782be7263c85",
+        "blob": "d500b03f13b0ff39c2f38b590eadb9b745fcc755",
+        "content": "sha256:e6291b008932d9544150f132a88946dc9702a927e52ef3e29d451461717b26a8",
         "locator": {
           "kind": "symbol",
           "name": "test_dashboard_heals_a_missing_seat_before_each_boot_publication"
@@ -43,7 +43,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "adaefb77347cc1e07b571c8d40967b6b06a329fd",
+            "blob": "d500b03f13b0ff39c2f38b590eadb9b745fcc755",
             "content": "sha256:471df8601870347338dccea3f430a204bd5967d5858f0bb82b479e397689aee0",
             "locator": {
               "kind": "symbol",
@@ -59,7 +59,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "adaefb77347cc1e07b571c8d40967b6b06a329fd",
+            "blob": "d500b03f13b0ff39c2f38b590eadb9b745fcc755",
             "content": "sha256:70e4b7ae4a4dc17b5682a8d052a1a892c3dac4bae1a2f0060711a641da5775c0",
             "locator": {
               "kind": "symbol",
@@ -75,7 +75,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "adaefb77347cc1e07b571c8d40967b6b06a329fd",
+            "blob": "d500b03f13b0ff39c2f38b590eadb9b745fcc755",
             "content": "sha256:edc442fc4016b5427b285b6bf60ca2ec2be0d13963cabd74a53ef2f582792620",
             "locator": {
               "kind": "symbol",
@@ -87,12 +87,12 @@
       ]
     },
     "4": {
-      "note": "Shared composition drives actual Node publisher, injected listings/resume and first-turn task activity.\n\nAnchor: `_restart_then_reopen`",
+      "note": "Shared composition drives actual Node publisher, injected listings/resume and first-turn task activity.",
       "targets": [
         {
           "anchor": {
-            "blob": "adaefb77347cc1e07b571c8d40967b6b06a329fd",
-            "content": "sha256:641fc5921ec98323726fb8ad702fcb65dd48a5955d20413903a5e1e16383492f",
+            "blob": "d500b03f13b0ff39c2f38b590eadb9b745fcc755",
+            "content": "sha256:18e1410d4ae24bb2cc2925bbb6f63477d04b0bfc3c05722e9ab62a27d90b2ab3",
             "locator": {
               "kind": "file"
             }
@@ -102,12 +102,12 @@
       ]
     },
     "5": {
-      "note": "Dashboard startup restores a missing receipt-backed seat before each boot snapshot.\n\nAnchor: `test_dashboard_heals_a_missing_seat_before_each_boot_publication`",
+      "note": "Dashboard startup restores a missing receipt-backed seat before each boot snapshot.",
       "targets": [
         {
           "anchor": {
-            "blob": "adaefb77347cc1e07b571c8d40967b6b06a329fd",
-            "content": "sha256:641fc5921ec98323726fb8ad702fcb65dd48a5955d20413903a5e1e16383492f",
+            "blob": "d500b03f13b0ff39c2f38b590eadb9b745fcc755",
+            "content": "sha256:18e1410d4ae24bb2cc2925bbb6f63477d04b0bfc3c05722e9ab62a27d90b2ab3",
             "locator": {
               "kind": "file"
             }

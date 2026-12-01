@@ -207,5 +207,4 @@ No cross-repository evidence is required for these file-local claims.
 
 - The scanner applies the exclusion to relative path parts and admits the expected task document shape. [27]
 
-
 - The lane this module's contract suite is registered in, so the fail-closed manifest admits it. Source caption: "mcp/tests/test_record_integrity.py" [26]

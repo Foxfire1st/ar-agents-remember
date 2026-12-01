@@ -6,7 +6,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3e7ce2d88be1b2bb346d42f401f765ad254b0098",
+            "blob": "c2c5833dd0ed7733f80afbab88be4f0998a810a2",
             "content": "sha256:8871d41faeb01e4371a59eeaaa76181e2fbaf1d9f69eea9aaabeea8b1bda5a5a",
             "locator": {
               "end": 1,
@@ -165,15 +165,14 @@
       ]
     },
     "19": {
-      "note": "The process register declares separate reset, restored, constant-for-tests and quiescent treatments, including `tags_engine.compile_query`. Anchor: `PROCESS_MUTABLE_STATES`",
+      "note": "The process register declares separate reset, restored, constant-for-tests and quiescent treatments, including `tags_engine.compile_query`. Anchor: `PROCESS_MUTABLE_STATES`\n\nAnchor: `PROCESS_MUTABLE_STATES`",
       "targets": [
         {
           "anchor": {
-            "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
-            "content": "sha256:bb56293e3793f1cf45a0ba488eaceb9a0e72ca4abf282b52b001abb6dcb245ef",
+            "blob": "f8f13457c81cb340a06923a4eec94eef20d84b76",
+            "content": "sha256:6a862d10dca5fae9d9813537a0d61e62a13a75e3aed790926bd79084add70cac",
             "locator": {
-              "kind": "symbol",
-              "name": "PROCESS_MUTABLE_STATES"
+              "kind": "file"
             },
             "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
           },
@@ -368,7 +367,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
+            "blob": "f8f13457c81cb340a06923a4eec94eef20d84b76",
             "content": "sha256:160292d7e4c42d854fe0ec5cfa5a617f4f20673493f839da4b8dabfa25fdec6c",
             "locator": {
               "end": 308,
@@ -386,12 +385,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
+            "blob": "f8f13457c81cb340a06923a4eec94eef20d84b76",
             "content": "sha256:b22de22be79a13546d249e67b5de979ef176fc6d9cb061cbee98ef62c40ffdad",
             "locator": {
-              "end": 473,
+              "end": 483,
               "kind": "line_range",
-              "start": 469
+              "start": 479
             },
             "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
           },
@@ -399,12 +398,12 @@
         },
         {
           "anchor": {
-            "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
+            "blob": "f8f13457c81cb340a06923a4eec94eef20d84b76",
             "content": "sha256:870b458e5b8c769edd514627c968c6a5289200ab58d444152ebb2f4cc9e0629f",
             "locator": {
-              "end": 509,
+              "end": 519,
               "kind": "line_range",
-              "start": 500
+              "start": 510
             },
             "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
           },
@@ -413,15 +412,14 @@
       ]
     },
     "28": {
-      "note": "The process register retains closeout and worktree landing-chain cache resets. It omits the former ambient session and log owners. Anchor: `PROCESS_MUTABLE_STATES`",
+      "note": "The process register retains closeout and worktree landing-chain cache resets. It omits the former ambient session and log owners. Anchor: `PROCESS_MUTABLE_STATES`\n\nAnchor: `PROCESS_MUTABLE_STATES`",
       "targets": [
         {
           "anchor": {
-            "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
-            "content": "sha256:bb56293e3793f1cf45a0ba488eaceb9a0e72ca4abf282b52b001abb6dcb245ef",
+            "blob": "f8f13457c81cb340a06923a4eec94eef20d84b76",
+            "content": "sha256:6a862d10dca5fae9d9813537a0d61e62a13a75e3aed790926bd79084add70cac",
             "locator": {
-              "kind": "symbol",
-              "name": "PROCESS_MUTABLE_STATES"
+              "kind": "file"
             },
             "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
           },
@@ -434,7 +432,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
+            "blob": "f8f13457c81cb340a06923a4eec94eef20d84b76",
             "content": "sha256:19c6e6c7e29f33c8d15fab937469b8310dcf0edb768fd10fdefd8da3d56f5884",
             "locator": {
               "end": 259,
@@ -447,12 +445,12 @@
         },
         {
           "anchor": {
-            "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
+            "blob": "f8f13457c81cb340a06923a4eec94eef20d84b76",
             "content": "sha256:a29c11eb2f4bbfd563f3f47e204c9476a2f69c46715c5414b189234884110a20",
             "locator": {
-              "end": 442,
+              "end": 452,
               "kind": "line_range",
-              "start": 438
+              "start": 448
             },
             "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
           },
@@ -460,8 +458,8 @@
         },
         {
           "anchor": {
-            "blob": "3e7ce2d88be1b2bb346d42f401f765ad254b0098",
-            "content": "sha256:e8aa5a4d89d78259884fb967c45d633d5a2a02fcaa975581d3899495c0b7cbe9",
+            "blob": "c2c5833dd0ed7733f80afbab88be4f0998a810a2",
+            "content": "sha256:2e29553e53a97f3070d878cf8a4a573a050b283ba2fb0169d5cd602f93b93cc0",
             "locator": {
               "kind": "file"
             },
@@ -644,12 +642,12 @@
         },
         {
           "anchor": {
-            "blob": "3e7ce2d88be1b2bb346d42f401f765ad254b0098",
+            "blob": "c2c5833dd0ed7733f80afbab88be4f0998a810a2",
             "content": "sha256:0de235338cb6d6e8480c77b395ce13f6b50373cb937da6e18e84a9b4030bb9e1",
             "locator": {
-              "end": 31,
+              "end": 35,
               "kind": "line_range",
-              "start": 26
+              "start": 30
             },
             "path": "mcp/test_support/agents_remember_test_support/testing/pytest_bootstrap.py"
           },
@@ -767,7 +765,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
+            "blob": "f8f13457c81cb340a06923a4eec94eef20d84b76",
             "content": "sha256:9e8d79cb5c41698e2d07de2222f1acea06881bb5c6ae34d802b64f9e53e47ac2",
             "locator": {
               "kind": "symbol",
@@ -779,7 +777,7 @@
         },
         {
           "anchor": {
-            "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
+            "blob": "f8f13457c81cb340a06923a4eec94eef20d84b76",
             "content": "sha256:99b67901b2de2ec7b7cb2ac3e22cde59e244bb06863550b65fa0ea0e210af9d6",
             "locator": {
               "kind": "symbol",
@@ -791,7 +789,7 @@
         },
         {
           "anchor": {
-            "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
+            "blob": "f8f13457c81cb340a06923a4eec94eef20d84b76",
             "content": "sha256:ec19772bf8d7129883d686dcbe9e7c91fb68eef0ca01c27fd99b213095b956a8",
             "locator": {
               "end": 325,
@@ -861,7 +859,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3e7ce2d88be1b2bb346d42f401f765ad254b0098",
+            "blob": "c2c5833dd0ed7733f80afbab88be4f0998a810a2",
             "content": "sha256:4373829e34c7085b32f70678c4dc4ab31cf2f9624fcddefdf4ee64e369df496c",
             "locator": {
               "kind": "symbol",

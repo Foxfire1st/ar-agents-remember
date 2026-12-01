@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "3dcea459e6d09537cb45d687d719f677526cdbb4",
+        "blob": "204f160ae6ec4e1b12c157f91a74b58b2a31f22d",
         "content": "sha256:ebab7a90111a508b1555ff8649d4494215fcd6c5cb72754a2ae8e05003b771f8",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "3dcea459e6d09537cb45d687d719f677526cdbb4",
-        "content": "sha256:af2af33d368513b1cdea63feda1898b8afc3152af36cb9dae8999bb8df5ca46b",
+        "blob": "204f160ae6ec4e1b12c157f91a74b58b2a31f22d",
+        "content": "sha256:9e6d8c7574f4d59752ba77668ecb4992d1184970662b47c08dedce14e3280451",
         "locator": {
           "kind": "symbol",
           "name": "preview_host"
@@ -44,7 +44,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3dcea459e6d09537cb45d687d719f677526cdbb4",
+            "blob": "204f160ae6ec4e1b12c157f91a74b58b2a31f22d",
             "content": "sha256:ebab7a90111a508b1555ff8649d4494215fcd6c5cb72754a2ae8e05003b771f8",
             "locator": {
               "kind": "symbol",
@@ -55,7 +55,7 @@
         },
         {
           "anchor": {
-            "blob": "3dcea459e6d09537cb45d687d719f677526cdbb4",
+            "blob": "204f160ae6ec4e1b12c157f91a74b58b2a31f22d",
             "content": "sha256:e6c6716d95d5a31ead17cd8300db17e5a2c357739b5c4e09e3189c184d37669d",
             "locator": {
               "end": 89,
@@ -68,15 +68,14 @@
       ]
     },
     "2": {
-      "note": "The read-only preview that makes no changing call.",
+      "note": "The read-only preview that makes no changing call.\n\nAnchor: `preview_host`",
       "targets": [
         {
           "anchor": {
-            "blob": "3dcea459e6d09537cb45d687d719f677526cdbb4",
-            "content": "sha256:af2af33d368513b1cdea63feda1898b8afc3152af36cb9dae8999bb8df5ca46b",
+            "blob": "204f160ae6ec4e1b12c157f91a74b58b2a31f22d",
+            "content": "sha256:3dd4d695ec94a9556abbe27f3df6163668979c0cc66c70bcef97c9f4ba42ccac",
             "locator": {
-              "kind": "symbol",
-              "name": "preview_host"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -88,7 +87,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3dcea459e6d09537cb45d687d719f677526cdbb4",
+            "blob": "204f160ae6ec4e1b12c157f91a74b58b2a31f22d",
             "content": "sha256:ebab7a90111a508b1555ff8649d4494215fcd6c5cb72754a2ae8e05003b771f8",
             "locator": {
               "kind": "symbol",
@@ -100,12 +99,12 @@
       ]
     },
     "4": {
-      "note": "The preview's action list, daemon action and deferred restart come from the shared install plan.\n\nAnchor: `planned_changes`",
+      "note": "The preview's action list, daemon action and deferred restart come from the shared install plan.",
       "targets": [
         {
           "anchor": {
-            "blob": "3dcea459e6d09537cb45d687d719f677526cdbb4",
-            "content": "sha256:af2af33d368513b1cdea63feda1898b8afc3152af36cb9dae8999bb8df5ca46b",
+            "blob": "204f160ae6ec4e1b12c157f91a74b58b2a31f22d",
+            "content": "sha256:9e6d8c7574f4d59752ba77668ecb4992d1184970662b47c08dedce14e3280451",
             "locator": {
               "end": 151,
               "kind": "line_range",

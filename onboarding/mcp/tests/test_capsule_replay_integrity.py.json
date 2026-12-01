@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "72dc3d5ff044774d328ad9fb07a2cd5f6b216106",
+        "blob": "7a8dc058455d1f9b222f91aee800a8836d84cb1e",
         "content": "sha256:974ddafaa5bca02dcb531fc26ef2a93ed3850ce2b5493de1d6e58b601e58a470",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "72dc3d5ff044774d328ad9fb07a2cd5f6b216106",
+        "blob": "7a8dc058455d1f9b222f91aee800a8836d84cb1e",
         "content": "sha256:93580a9199628c3c7f3eec8f84667fb9d247c0f80ef18dbf75ec0ef8e01bd75c",
         "locator": {
           "kind": "symbol",
@@ -43,7 +43,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "72dc3d5ff044774d328ad9fb07a2cd5f6b216106",
+            "blob": "7a8dc058455d1f9b222f91aee800a8836d84cb1e",
             "content": "sha256:a016751694f517d95f771a9fd24683288623338f80bc150bdc5210dc1886dd06",
             "locator": {
               "kind": "symbol",
@@ -59,7 +59,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "72dc3d5ff044774d328ad9fb07a2cd5f6b216106",
+            "blob": "7a8dc058455d1f9b222f91aee800a8836d84cb1e",
             "content": "sha256:ebd4c8f1b571e5e0e4fd608dbe636a7377baa91c781919f978461b863fd940ac",
             "locator": {
               "kind": "symbol",
@@ -75,7 +75,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "72dc3d5ff044774d328ad9fb07a2cd5f6b216106",
+            "blob": "7a8dc058455d1f9b222f91aee800a8836d84cb1e",
             "content": "sha256:974ddafaa5bca02dcb531fc26ef2a93ed3850ce2b5493de1d6e58b601e58a470",
             "locator": {
               "kind": "symbol",
@@ -91,7 +91,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "72dc3d5ff044774d328ad9fb07a2cd5f6b216106",
+            "blob": "7a8dc058455d1f9b222f91aee800a8836d84cb1e",
             "content": "sha256:dcafaeea8d16380430e14fd5d18650df515a7601d80e2a7802af91112626650b",
             "locator": {
               "kind": "symbol",
@@ -103,15 +103,14 @@
       ]
     },
     "5": {
-      "note": "Source assertion: test_saved_start_replay_refuses_missing_details_before_the_host_call. The declaration is not an execution receipt.",
+      "note": "A saved-start replay refuses missing details before the host call.\n\nAnchor: `test_saved_start_replay_refuses_missing_details_before_the_host_call`",
       "targets": [
         {
           "anchor": {
-            "blob": "72dc3d5ff044774d328ad9fb07a2cd5f6b216106",
-            "content": "sha256:140012d8899387d059b9e033e011bf0db1448125b40f693f41cf32aeea064279",
+            "blob": "7a8dc058455d1f9b222f91aee800a8836d84cb1e",
+            "content": "sha256:0945853dbfab3c4c5af2483a575f20715bb5ea7861b5e528761c33fd50db2a25",
             "locator": {
-              "kind": "symbol",
-              "name": "test_saved_start_replay_refuses_missing_details_before_the_host_call"
+              "kind": "file"
             }
           },
           "kind": "test"
@@ -119,15 +118,14 @@
       ]
     },
     "6": {
-      "note": "Source assertion: test_held_opening_refuses_changed_details_and_preserves_waiting_messages. The declaration is not an execution receipt.",
+      "note": "Source assertion: test_held_opening_refuses_changed_details_and_preserves_waiting_messages. The declaration is not an execution receipt.\n\nAnchor: `test_held_opening_refuses_changed_details_and_preserves_waiting_messages`",
       "targets": [
         {
           "anchor": {
-            "blob": "72dc3d5ff044774d328ad9fb07a2cd5f6b216106",
-            "content": "sha256:f63c2aa9d16419171dac9f13da68cbffac5b05691af049e5f0dba554ab7300a1",
+            "blob": "7a8dc058455d1f9b222f91aee800a8836d84cb1e",
+            "content": "sha256:0945853dbfab3c4c5af2483a575f20715bb5ea7861b5e528761c33fd50db2a25",
             "locator": {
-              "kind": "symbol",
-              "name": "test_held_opening_refuses_changed_details_and_preserves_waiting_messages"
+              "kind": "file"
             }
           },
           "kind": "test"
@@ -139,7 +137,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "72dc3d5ff044774d328ad9fb07a2cd5f6b216106",
+            "blob": "7a8dc058455d1f9b222f91aee800a8836d84cb1e",
             "content": "sha256:93580a9199628c3c7f3eec8f84667fb9d247c0f80ef18dbf75ec0ef8e01bd75c",
             "locator": {
               "kind": "symbol",
@@ -155,7 +153,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "72dc3d5ff044774d328ad9fb07a2cd5f6b216106",
+            "blob": "7a8dc058455d1f9b222f91aee800a8836d84cb1e",
             "content": "sha256:91570562d7984e834f6a65c2cb7fa916228a4b43d3b9c24364cb6a2fc014331d",
             "locator": {
               "kind": "symbol",

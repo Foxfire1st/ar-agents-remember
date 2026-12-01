@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "70b0a2b28ca833d047e8799edc29208c3fcdb897",
+        "blob": "629d1419354aa7ac3a5ee25402063ad8535b7c2d",
         "content": "sha256:a05207532d693a393d2ecbcdf67644d53d0556909f179f10fb0acdc0e6129c20",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "70b0a2b28ca833d047e8799edc29208c3fcdb897",
+        "blob": "629d1419354aa7ac3a5ee25402063ad8535b7c2d",
         "content": "sha256:0aaf9db27ae898b6697a1fb98b89cbfb5740a347139afbd5c61282db2d04250d",
         "locator": {
           "kind": "symbol",
@@ -43,8 +43,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "70b0a2b28ca833d047e8799edc29208c3fcdb897",
-            "content": "sha256:31c0ddfeadb4bdb34cda3213b38a65a24f3f8528e4d2d1777a596ab428b07f71",
+            "blob": "629d1419354aa7ac3a5ee25402063ad8535b7c2d",
+            "content": "sha256:3c19cbb25ec910922c88bc69fb44d966d7c114ea94d73651313d49bf4aa4b05c",
             "locator": {
               "kind": "file"
             }
@@ -58,11 +58,14 @@
       "targets": [
         {
           "anchor": {
-            "blob": "70b0a2b28ca833d047e8799edc29208c3fcdb897",
-            "content": "sha256:31c0ddfeadb4bdb34cda3213b38a65a24f3f8528e4d2d1777a596ab428b07f71",
+            "blob": "f901686d30ac95a7fa64c0c25008904e66919e3b",
+            "content": "sha256:515d79f812a63b5a96aee250d737b66136d8d676024112cc373b84bad46eb3c0",
             "locator": {
-              "kind": "file"
-            }
+              "end": 714,
+              "kind": "line_range",
+              "start": 659
+            },
+            "path": "mcp/tests/test_paseo_role_tools_start.py"
           },
           "kind": "test"
         }
@@ -73,8 +76,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "70b0a2b28ca833d047e8799edc29208c3fcdb897",
-            "content": "sha256:31c0ddfeadb4bdb34cda3213b38a65a24f3f8528e4d2d1777a596ab428b07f71",
+            "blob": "629d1419354aa7ac3a5ee25402063ad8535b7c2d",
+            "content": "sha256:3c19cbb25ec910922c88bc69fb44d966d7c114ea94d73651313d49bf4aa4b05c",
             "locator": {
               "kind": "file"
             }
@@ -88,8 +91,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "70b0a2b28ca833d047e8799edc29208c3fcdb897",
-            "content": "sha256:31c0ddfeadb4bdb34cda3213b38a65a24f3f8528e4d2d1777a596ab428b07f71",
+            "blob": "629d1419354aa7ac3a5ee25402063ad8535b7c2d",
+            "content": "sha256:3c19cbb25ec910922c88bc69fb44d966d7c114ea94d73651313d49bf4aa4b05c",
             "locator": {
               "kind": "file"
             }
@@ -103,8 +106,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "70b0a2b28ca833d047e8799edc29208c3fcdb897",
-            "content": "sha256:31c0ddfeadb4bdb34cda3213b38a65a24f3f8528e4d2d1777a596ab428b07f71",
+            "blob": "629d1419354aa7ac3a5ee25402063ad8535b7c2d",
+            "content": "sha256:3c19cbb25ec910922c88bc69fb44d966d7c114ea94d73651313d49bf4aa4b05c",
             "locator": {
               "kind": "file"
             }
@@ -118,11 +121,14 @@
       "targets": [
         {
           "anchor": {
-            "blob": "70b0a2b28ca833d047e8799edc29208c3fcdb897",
-            "content": "sha256:31c0ddfeadb4bdb34cda3213b38a65a24f3f8528e4d2d1777a596ab428b07f71",
+            "blob": "f901686d30ac95a7fa64c0c25008904e66919e3b",
+            "content": "sha256:4c005c0b63ad768ba5d73665d4cb15d205fa101ed3930ecf7fcf42e2a6560907",
             "locator": {
-              "kind": "file"
-            }
+              "end": 432,
+              "kind": "line_range",
+              "start": 346
+            },
+            "path": "mcp/tests/test_paseo_role_tools_start.py"
           },
           "kind": "test"
         }

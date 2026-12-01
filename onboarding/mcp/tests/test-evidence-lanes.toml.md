@@ -283,10 +283,7 @@ Membership selects evidence without proving invocation.
 
 - `mcp/tests/test_provider_limit_suppression.py` is registered once in `unit-regression`. [936]
 
-- `mcp/tests/test_review_open_stages.py` is registered once in `unit-regression`. [937]
-
-- The provider-conformance lane selects only the live-host evidence module. [939]
-- The host-free live-host world module is selected in unit-regression. [940]
+- `mcp/tests/test_provider_limit_suppression.py` is registered once in `unit-regression` at line 473 (716 unit-regression, 871 total). [936]
 
 - The current lane catalog retains host-module and other declared populations; lists select evidence and do not establish execution. [925]
 - The current lane catalog declares test populations; no invocation or pass is implied. [926]

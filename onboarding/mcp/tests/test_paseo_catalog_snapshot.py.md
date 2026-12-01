@@ -20,7 +20,6 @@ The route exposes previously saved offers; it does not validate a launch or deci
 
 ### Repo-Internal References
 
-- Unknown and saved responses preserve files, make no bridge call, invent no error and carry no start decision. [1]
 
 ## Docs References
 
@@ -29,3 +28,5 @@ No domain-documentation source is configured for this repository.
 ## Cross-Repo References
 
 No external repository is cited by this file card.
+
+- Unknown and saved responses preserve files, make no bridge call, invent no error and carry no start decision. [1]

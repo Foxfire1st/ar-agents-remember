@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "3abae7da8a54e80f11d628e0e357640a6b9ce4a0",
+        "blob": "0985e1115e5363b3c042bf20f3829846947bf78d",
         "content": "sha256:df9d4d040c3a7e59918032c7182b5e28184a0cfbddba1f5f612011a063f7b890",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "3abae7da8a54e80f11d628e0e357640a6b9ce4a0",
-        "content": "sha256:5d16342aed6fcaa3876dc361801983cb94818840f2ba335cfa59a8a413ea05d6",
+        "blob": "0985e1115e5363b3c042bf20f3829846947bf78d",
+        "content": "sha256:cfafe47b3f245f6fbf2558b5f486489f30830a5dbc7a2e8872cdc2f66be2148b",
         "locator": {
           "kind": "file"
         }
@@ -39,12 +39,12 @@
   ],
   "references": {
     "1": {
-      "note": "The free seat bound to the caller's harness, or refused with the list the host runs.\n\nAnchor: with_caller_harness",
+      "note": "The free seat bound to the caller's harness, or refused with the list the host runs.\n\nAnchor: `with_caller_harness`",
       "targets": [
         {
           "anchor": {
-            "blob": "3abae7da8a54e80f11d628e0e357640a6b9ce4a0",
-            "content": "sha256:5d16342aed6fcaa3876dc361801983cb94818840f2ba335cfa59a8a413ea05d6",
+            "blob": "0985e1115e5363b3c042bf20f3829846947bf78d",
+            "content": "sha256:cfafe47b3f245f6fbf2558b5f486489f30830a5dbc7a2e8872cdc2f66be2148b",
             "locator": {
               "kind": "file"
             }
@@ -58,10 +58,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3abae7da8a54e80f11d628e0e357640a6b9ce4a0",
-            "content": "sha256:5d16342aed6fcaa3876dc361801983cb94818840f2ba335cfa59a8a413ea05d6",
+            "blob": "0985e1115e5363b3c042bf20f3829846947bf78d",
+            "content": "sha256:df9d4d040c3a7e59918032c7182b5e28184a0cfbddba1f5f612011a063f7b890",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "missing_copies_receipt_warning"
             }
           },
           "kind": "code"
@@ -73,7 +74,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "00c9f324ec195c52bd7e5ff494b8a8e15a38afc2",
+            "blob": "51c9a4cd53d73d6f93b54318b05f4bb86a4317d6",
             "content": "sha256:10c5f14f4859e88da084df881bab90b607c0e937e308e7c78e5bc3ea54f119e2",
             "locator": {
               "kind": "symbol",
@@ -86,15 +87,14 @@
       ]
     },
     "4": {
-      "note": "The bridge status mapping the route answers with.",
+      "note": "The bridge status mapping the route answers with.\n\nAnchor: `bridge_http_error`",
       "targets": [
         {
           "anchor": {
-            "blob": "3abae7da8a54e80f11d628e0e357640a6b9ce4a0",
-            "content": "sha256:40b9b78a5d624b34e69c7053ecc525efc5c313167f38d9dac20a56bfc5682e88",
+            "blob": "0985e1115e5363b3c042bf20f3829846947bf78d",
+            "content": "sha256:cfafe47b3f245f6fbf2558b5f486489f30830a5dbc7a2e8872cdc2f66be2148b",
             "locator": {
-              "kind": "symbol",
-              "name": "bridge_http_error"
+              "kind": "file"
             }
           },
           "kind": "code"

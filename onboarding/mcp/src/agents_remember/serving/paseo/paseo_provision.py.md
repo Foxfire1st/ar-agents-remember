@@ -24,10 +24,11 @@ The setting, embed, plugin-copy and plugin-load changes are recorded with the de
 
 - The converge pass and its install entry. [1]
 
-- The no-stop admission read. [2]
 
-- Only the prior sibling product Node is reported unused; files are retained. [3]
 
 - The harness-home comparison runs before the stop of an owned host. [4]
 - The explicit provision that accepts a harness-home change. [5]
 - Home-file changes are recorded with the shared plan descriptions. [6]
+
+- The no-stop admission read. [2]
+- Only the prior sibling product Node is reported unused; files are retained. [3]

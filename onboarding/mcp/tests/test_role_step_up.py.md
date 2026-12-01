@@ -65,7 +65,6 @@ state and the settings file rather than on internal call order.
 - Source assertion: test_count_selects_step_up_at_and_above_threshold. The declaration is not an execution receipt. [5]
 
 
-- Source assertion: test_step_up_catalog_provenance_and_unoffered_choice. The declaration is not an execution receipt. [6]
 
 
 
@@ -91,7 +90,6 @@ state and the settings file rather than on internal call order.
 
 
 
-- Source assertion: test_unreadable_review_launches_base_with_warning. The declaration is not an execution receipt. [14]
 
 
 - Source assertion: test_unreadable_review_preserves_explicit_or_prior_step_up. The declaration is not an execution receipt. [15]
@@ -102,16 +100,19 @@ state and the settings file rather than on internal call order.
 
 
 
-- Source assertion: test_host_default_successor_model_is_observed_without_losing_requested_provenance. The declaration is not an execution receipt. [18]
 
 
 
 
 
 
-- An incomplete historical count warns without inventing tries. [19]
 
 
 
 
 - Source assertion: test_repository_cannot_supply_step_up. The declaration is not an execution receipt. [20]
+
+- Source assertion: test_step_up_catalog_provenance_and_unoffered_choice. The declaration is not an execution receipt. [6]
+- Source assertion: test_unreadable_review_launches_base_with_warning. The declaration is not an execution receipt. [14]
+- Source assertion: test_host_default_successor_model_is_observed_without_losing_requested_provenance. The declaration is not an execution receipt. [18]
+- An incomplete historical count warns without inventing tries. [19]

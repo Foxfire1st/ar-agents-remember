@@ -3,15 +3,14 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Own one native host-exit subscription feeding the existing projection change pacer.",
+      "note": "Own one native host-exit subscription feeding the existing projection change pacer.\n\nAnchor: `_open_supervisor`",
       "targets": [
         {
           "anchor": {
-            "blob": "1d394a931a4c8b983b9e40f0255036e8f401409d",
-            "content": "sha256:cbd411054ae7182a46443c3059e4750134c2386934cbadf8ab43f3946ac03c8c",
+            "blob": "ef9e49ac03ef165890029393b6fb999161904a60",
+            "content": "sha256:a68c4fbc909242ea80c602bb01b2f1f5ea7a7ca7abb5bd0c644c8ecbe57ee13f",
             "locator": {
-              "kind": "symbol",
-              "name": "_open_supervisor"
+              "kind": "file"
             }
           },
           "kind": "code"

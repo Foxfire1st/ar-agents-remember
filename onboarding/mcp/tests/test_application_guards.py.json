@@ -63,7 +63,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6df6e0cf48ee268de5c0430493cbc7140c3cb710",
+            "blob": "2eee6986c5a34763ce76f5d3ad29faf51e44a6dd",
             "content": "sha256:70861dfe62d814ce4a80c45b9acc983195298990e68c02373e0190608b90ed26",
             "locator": {
               "end": 125,
@@ -81,7 +81,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6df6e0cf48ee268de5c0430493cbc7140c3cb710",
+            "blob": "2eee6986c5a34763ce76f5d3ad29faf51e44a6dd",
             "content": "sha256:20c20f4fc731011816f8a9403d598d5363e401ba2e3601ef7639543dfe232398",
             "locator": {
               "end": 19,
@@ -95,39 +95,14 @@
       ]
     },
     "4": {
-      "note": "`McpRuntimeConfig`, `RepositoryScope`, and `path_is_relative_to` define the config and confinement primitives the guards rely on.\n\nAnchor: `RepositoryScope`, `McpRuntimeConfig`, `path_is_relative_to`",
+      "note": "`McpRuntimeConfig`, `RepositoryScope`, and `path_is_relative_to` define the config and confinement primitives the guards rely on.\n\nAnchor: `RepositoryScope`; `McpRuntimeConfig`; `path_is_relative_to`",
       "targets": [
         {
           "anchor": {
-            "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
-            "content": "sha256:c5738ba3812c2824dc7dd385bd062f74ab6d608d21aed6d5e8909de37f938cca",
+            "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
+            "content": "sha256:787701d6d5831d941dce41aea0f15f7a9c1cc1e9599cfb8f3c3822fcf64d92fe",
             "locator": {
-              "kind": "symbol",
-              "name": "RepositoryScope"
-            },
-            "path": "mcp/src/agents_remember/kernel/primitives/runtime_config.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
-            "content": "sha256:f7e3a671dd74edaf4fb7458e477f6f647558535e95963c0686671d32dce9da45",
-            "locator": {
-              "kind": "symbol",
-              "name": "McpRuntimeConfig"
-            },
-            "path": "mcp/src/agents_remember/kernel/primitives/runtime_config.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
-            "content": "sha256:034c7e359c605efda03d85d4b7bd1aded24ca7f3d65e4e37234ebb131288dffa",
-            "locator": {
-              "kind": "symbol",
-              "name": "path_is_relative_to"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/kernel/primitives/runtime_config.py"
           },

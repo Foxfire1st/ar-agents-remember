@@ -48,3 +48,5 @@ No configuration file, user server or harness model setting is changed by readin
 No Domain Documentation entries are configured in the resolved source registry.
 This card claims only the package-local source contract; no external runtime or
 cross-repository acceptance evidence is inferred.
+
+- The complete file owns the behavior and limits described above; documentation/tests are not fresh execution evidence. [1]

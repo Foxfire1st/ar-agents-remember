@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
+        "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
         "content": "sha256:2f263671c7d5b0d1a221c8a8f1d420249a377d4a8c0d78646d8f709579c0ebd1",
         "locator": {
           "kind": "symbol",
@@ -21,12 +21,12 @@
     },
     {
       "anchor": {
-        "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
+        "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
         "content": "sha256:45a7301add57769e2f7cda7664dce6fdcfe5f0b2dc2add24c8d48c87a2d79963",
         "locator": {
-          "end": 490,
+          "end": 493,
           "kind": "line_range",
-          "start": 476
+          "start": 479
         }
       },
       "id": "RLZ-CEMJ1B",
@@ -40,8 +40,8 @@
     },
     {
       "anchor": {
-        "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
-        "content": "sha256:f7e3a671dd74edaf4fb7458e477f6f647558535e95963c0686671d32dce9da45",
+        "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
+        "content": "sha256:05cfe5fb8332e682c60913e0f4f0e429160b30446680f24587f48d14ab952eb6",
         "locator": {
           "kind": "symbol",
           "name": "McpRuntimeConfig"
@@ -58,8 +58,8 @@
     },
     {
       "anchor": {
-        "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
-        "content": "sha256:f7e3a671dd74edaf4fb7458e477f6f647558535e95963c0686671d32dce9da45",
+        "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
+        "content": "sha256:05cfe5fb8332e682c60913e0f4f0e429160b30446680f24587f48d14ab952eb6",
         "locator": {
           "kind": "symbol",
           "name": "McpRuntimeConfig"
@@ -76,7 +76,7 @@
     },
     {
       "anchor": {
-        "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
+        "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
         "content": "sha256:c56ab3ab1a0bdf7e8b4a0d44faf2f541803bdf544715bae75a1658a79287bf48",
         "locator": {
           "kind": "symbol",
@@ -94,7 +94,7 @@
     },
     {
       "anchor": {
-        "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
+        "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
         "content": "sha256:1d9119bc64ab4dc5fd43c1b90c70440eaa0c51e7bba433af8ed35d886b413eb8",
         "locator": {
           "kind": "symbol",
@@ -112,8 +112,8 @@
     },
     {
       "anchor": {
-        "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
-        "content": "sha256:be673a5da0e4ef82c7af127236f0f481f21f6c61f6ada887bde59f396d2d909b",
+        "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
+        "content": "sha256:787701d6d5831d941dce41aea0f15f7a9c1cc1e9599cfb8f3c3822fcf64d92fe",
         "locator": {
           "kind": "file"
         }
@@ -134,7 +134,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
+            "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
             "content": "sha256:a45acb44467f2575b539b96d6ada7fc9a9cfd4d0d326be8fd8dbda9dd8c8a9db",
             "locator": {
               "end": 161,
@@ -150,7 +150,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
+            "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
             "content": "sha256:0fe315602c5e49c609c0f4551bb1b2ba10553895b424931005e166831ca4dbd8",
             "locator": {
               "kind": "symbol",
@@ -162,11 +162,10 @@
       ]
     },
     "17": {
-      "note": "Anchor: `McpRuntimeConfig.paseo_runtime`, `_paseo_runtime_block`",
       "targets": [
         {
           "anchor": {
-            "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
+            "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
             "content": "sha256:b3113dcf274907f999f4a1d4a5d5169c995041603d23e2696b2e42ba136ef419",
             "locator": {
               "kind": "symbol",
@@ -177,8 +176,8 @@
         },
         {
           "anchor": {
-            "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
-            "content": "sha256:793187d866d1722921e7d622acbe6bbc94d8f8cc9b17fa769e9143400b7cb0ec",
+            "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
+            "content": "sha256:ce1714c6452f4f1700c30bc0f9a47625ce383a0994688d40d3f8e35ffe6d4f3e",
             "locator": {
               "end": 190,
               "kind": "line_range",
@@ -186,15 +185,24 @@
             }
           },
           "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
+            "content": "sha256:787701d6d5831d941dce41aea0f15f7a9c1cc1e9599cfb8f3c3822fcf64d92fe",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
         }
       ]
     },
     "19": {
-      "note": "Anchor: `McpRuntimeConfig.paseo_runtime`, `load_paseo_runtime_settings`",
       "targets": [
         {
           "anchor": {
-            "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
+            "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
             "content": "sha256:dbc0d0de7748c2d157c740655c45d6c401a08cacc9bc2a48ec3aca7086f36716",
             "locator": {
               "kind": "symbol",
@@ -205,12 +213,22 @@
         },
         {
           "anchor": {
-            "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
-            "content": "sha256:793187d866d1722921e7d622acbe6bbc94d8f8cc9b17fa769e9143400b7cb0ec",
+            "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
+            "content": "sha256:ce1714c6452f4f1700c30bc0f9a47625ce383a0994688d40d3f8e35ffe6d4f3e",
             "locator": {
               "end": 190,
               "kind": "line_range",
               "start": 186
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
+            "content": "sha256:787701d6d5831d941dce41aea0f15f7a9c1cc1e9599cfb8f3c3822fcf64d92fe",
+            "locator": {
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -222,7 +240,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f5e98565595261000309d4af6931b1bd494a558b",
+            "blob": "28cf21f0e2d6e32fe9aab4d6e90a4a0e07653a78",
             "content": "sha256:74e3852e55b91ab7fbf8dde243da165660d8d747d4452c86c2d4f237e8863ee0",
             "locator": {
               "kind": "symbol",
@@ -238,7 +256,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
+            "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
             "content": "sha256:021a0e8c78cb3e1ac3ae4d94599aacc8a9f7ace5962881048bc4607695dff037",
             "locator": {
               "kind": "symbol",
@@ -250,12 +268,12 @@
       ]
     },
     "22": {
-      "note": "Legacy gateDelegation migration warnings are emitted once per authority-file-path/shadowed-state pair in the process, not at every configuration re-resolution. Retired retirement, providers, providerDegradation, and timeoutCaps.providerSetupSeconds keys load only as unread unused_settings_keys entries. This clarification introduces neither a restored provider/benchmark tool nor a new settings or delegation authority.\n\nAnchor: `_LEGACY_GATE_DELEGATION_WARNED`, `UNUSED_SETTINGS_SECTIONS`, `unused_settings_keys`, `_warn_legacy_gate_delegation`",
+      "note": "Legacy gateDelegation migration warnings are emitted once per authority-file-path/shadowed-state pair in the process, not at every configuration re-resolution. Retired retirement, providers, providerDegradation, and timeoutCaps.providerSetupSeconds keys load only as unread unused_settings_keys entries. This clarification introduces neither a restored provider/benchmark tool nor a new settings or delegation authority.",
       "targets": [
         {
           "anchor": {
-            "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
-            "content": "sha256:be673a5da0e4ef82c7af127236f0f481f21f6c61f6ada887bde59f396d2d909b",
+            "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
+            "content": "sha256:787701d6d5831d941dce41aea0f15f7a9c1cc1e9599cfb8f3c3822fcf64d92fe",
             "locator": {
               "kind": "file"
             }
@@ -265,15 +283,14 @@
       ]
     },
     "23": {
-      "note": "The per-use host block read from the named authority file.",
+      "note": "The per-use host block read from the named authority file.\n\nAnchor: `paseo_runtime`",
       "targets": [
         {
           "anchor": {
-            "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
-            "content": "sha256:793187d866d1722921e7d622acbe6bbc94d8f8cc9b17fa769e9143400b7cb0ec",
+            "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
+            "content": "sha256:787701d6d5831d941dce41aea0f15f7a9c1cc1e9599cfb8f3c3822fcf64d92fe",
             "locator": {
-              "kind": "symbol",
-              "name": "paseo_runtime"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -285,7 +302,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
+            "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
             "content": "sha256:dbc0d0de7748c2d157c740655c45d6c401a08cacc9bc2a48ec3aca7086f36716",
             "locator": {
               "kind": "symbol",
@@ -301,7 +318,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
+            "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
             "content": "sha256:eb10f07ce1aa1cde2f6245b200c58c9a90a4a871b1fbfe3f74cbdee7665852ce",
             "locator": {
               "kind": "symbol",
@@ -313,26 +330,14 @@
       ]
     },
     "6": {
-      "note": "McpRuntimeConfig retains repository, timeout, dashboard, orchestration, tool-log and unused_settings_keys fields while retirement, providers and providerDegradation load only as unread unused sections.\n\nAnchor: `UNUSED_SETTINGS_SECTIONS`, `McpRuntimeConfig`, `unused_settings_keys`",
+      "note": "McpRuntimeConfig retains repository, timeout, dashboard, orchestration, tool-log and unused_settings_keys fields while retirement, providers and providerDegradation load only as unread unused sections.\n\nAnchor: `UNUSED_SETTINGS_SECTIONS`; `McpRuntimeConfig`",
       "targets": [
         {
           "anchor": {
-            "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
-            "content": "sha256:dafd46150e303b52c0cda58d91488aff001a34d20d1fc49d0ff843161c527e54",
+            "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
+            "content": "sha256:787701d6d5831d941dce41aea0f15f7a9c1cc1e9599cfb8f3c3822fcf64d92fe",
             "locator": {
-              "kind": "symbol",
-              "name": "UNUSED_SETTINGS_SECTIONS"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
-            "content": "sha256:f7e3a671dd74edaf4fb7458e477f6f647558535e95963c0686671d32dce9da45",
-            "locator": {
-              "kind": "symbol",
-              "name": "McpRuntimeConfig"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -344,7 +349,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
+            "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
             "content": "sha256:eb10f07ce1aa1cde2f6245b200c58c9a90a4a871b1fbfe3f74cbdee7665852ce",
             "locator": {
               "kind": "symbol",
@@ -355,7 +360,7 @@
         },
         {
           "anchor": {
-            "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
+            "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
             "content": "sha256:eb10f07ce1aa1cde2f6245b200c58c9a90a4a871b1fbfe3f74cbdee7665852ce",
             "locator": {
               "end": 93,

@@ -162,12 +162,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7441ab31d2dbb655e2be4d5a04571166c9ee1a2a",
+            "blob": "84dd3119803c989dc967aa9e288a854859f9951c",
             "content": "sha256:9f48cc565b4f54100ed7a56c58f99c537e714c4ebea8ab36f7ed5cd3f1109419",
             "locator": {
-              "end": 278,
+              "end": 275,
               "kind": "line_range",
-              "start": 259
+              "start": 256
             },
             "path": "mcp/src/agents_remember/serving/projections/projection_inputs.py"
           },

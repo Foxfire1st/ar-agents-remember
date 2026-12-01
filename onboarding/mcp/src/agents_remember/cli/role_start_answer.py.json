@@ -4,7 +4,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "01be7c6240c30a85839123e84e39656b517eff10",
+        "blob": "1b06337204545826149db7d82f1f245a0f6230f6",
         "content": "sha256:7a3de4ee03db69a68bb7bed2d91817592aca3d20f0cb22440f1a885e41f46635",
         "locator": {
           "kind": "symbol",
@@ -22,7 +22,7 @@
     },
     {
       "anchor": {
-        "blob": "01be7c6240c30a85839123e84e39656b517eff10",
+        "blob": "1b06337204545826149db7d82f1f245a0f6230f6",
         "content": "sha256:5b3730cf58e1473a47c87533c76e443d291cf1b1603775ac37bd189520cc6443",
         "locator": {
           "kind": "symbol",
@@ -40,8 +40,8 @@
     },
     {
       "anchor": {
-        "blob": "01be7c6240c30a85839123e84e39656b517eff10",
-        "content": "sha256:52ae32e6a2dbcd8c11f672e1b5d0a80097b74eb416a9efe6eb149949c8aa18ec",
+        "blob": "1b06337204545826149db7d82f1f245a0f6230f6",
+        "content": "sha256:84a8e040e69e3a03fbb28c49c0a7d6cebacd5a41aa4f0226f2f11dd3897ca7d4",
         "locator": {
           "kind": "file"
         }
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "01be7c6240c30a85839123e84e39656b517eff10",
+        "blob": "1b06337204545826149db7d82f1f245a0f6230f6",
         "content": "sha256:612ca20a5d158914f857d2d18b07ebb7fb80289f46eb95aef6e11822b7d4a56d",
         "locator": {
           "kind": "symbol",
@@ -75,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "01be7c6240c30a85839123e84e39656b517eff10",
+        "blob": "1b06337204545826149db7d82f1f245a0f6230f6",
         "content": "sha256:7781bfcbcbdf5f6706a7e352e24f8ab303f89836ba57b562ec6410dc1480f2bc",
         "locator": {
           "kind": "symbol",
@@ -93,8 +93,8 @@
     },
     {
       "anchor": {
-        "blob": "01be7c6240c30a85839123e84e39656b517eff10",
-        "content": "sha256:fcb9199bf1b2a0c593c157799034494f393d5dac61995270667e5c72fd5bd361",
+        "blob": "1b06337204545826149db7d82f1f245a0f6230f6",
+        "content": "sha256:d2c035c7d55a42fe177f1e502936dbebbe16329d5ab137b713878758c35d9316",
         "locator": {
           "kind": "symbol",
           "name": "_refuse_agent_that_is_gone"
@@ -111,8 +111,8 @@
     },
     {
       "anchor": {
-        "blob": "01be7c6240c30a85839123e84e39656b517eff10",
-        "content": "sha256:52ae32e6a2dbcd8c11f672e1b5d0a80097b74eb416a9efe6eb149949c8aa18ec",
+        "blob": "1b06337204545826149db7d82f1f245a0f6230f6",
+        "content": "sha256:84a8e040e69e3a03fbb28c49c0a7d6cebacd5a41aa4f0226f2f11dd3897ca7d4",
         "locator": {
           "kind": "file"
         }
@@ -133,10 +133,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "01be7c6240c30a85839123e84e39656b517eff10",
-            "content": "sha256:52ae32e6a2dbcd8c11f672e1b5d0a80097b74eb416a9efe6eb149949c8aa18ec",
+            "blob": "1b06337204545826149db7d82f1f245a0f6230f6",
+            "content": "sha256:612ca20a5d158914f857d2d18b07ebb7fb80289f46eb95aef6e11822b7d4a56d",
             "locator": {
-              "kind": "file"
+              "end": 117,
+              "kind": "line_range",
+              "start": 27
             }
           },
           "kind": "code"
@@ -148,7 +150,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "08f73604be1d5983fb54570ca5a5850cbd5f5ff4",
+            "blob": "7aec14233d68aae37844e982b0e29cb3ac03b293",
             "content": "sha256:482394491c5ccfc71c75ec8a1d8cf243273b23a4cb06930b267e4f0a43d713b0",
             "locator": {
               "kind": "symbol",
@@ -165,7 +167,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "03b023c457aea8c2019797296cfe30c99711f8cf",
+            "blob": "ab6db740139511d16dc6e33dcf320c7f505d9895",
             "content": "sha256:5b776fd93cffc91689e7546a5ca2fd168ccd6e0957bdf1410ab11835a62aafc3",
             "locator": {
               "kind": "symbol",
@@ -182,7 +184,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "03b023c457aea8c2019797296cfe30c99711f8cf",
+            "blob": "ab6db740139511d16dc6e33dcf320c7f505d9895",
             "content": "sha256:9ced9aed8c51779af29b6e64f032eaff532eb8f55f27832cec4fc17d4d915041",
             "locator": {
               "kind": "symbol",
@@ -199,8 +201,30 @@
       "targets": [
         {
           "anchor": {
-            "blob": "01be7c6240c30a85839123e84e39656b517eff10",
-            "content": "sha256:52ae32e6a2dbcd8c11f672e1b5d0a80097b74eb416a9efe6eb149949c8aa18ec",
+            "blob": "33ca088b7b92190d79c65e1e3c189ba9ecd83257",
+            "content": "sha256:d108b56c5e4466c2c4f53f30de96f7f5531f466660f71385bd419ad1d6dc5d88",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_activity.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b2e7f2de83b6ac6024f99d0a3b33b5125fd7f211",
+            "content": "sha256:c553cb8db405eef5f9072aebd05976b1a6db2f86ec356f4fd440f418862bf96a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "1b06337204545826149db7d82f1f245a0f6230f6",
+            "content": "sha256:84a8e040e69e3a03fbb28c49c0a7d6cebacd5a41aa4f0226f2f11dd3897ca7d4",
             "locator": {
               "kind": "file"
             }
@@ -214,10 +238,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "01be7c6240c30a85839123e84e39656b517eff10",
-            "content": "sha256:52ae32e6a2dbcd8c11f672e1b5d0a80097b74eb416a9efe6eb149949c8aa18ec",
+            "blob": "1b06337204545826149db7d82f1f245a0f6230f6",
+            "content": "sha256:612ca20a5d158914f857d2d18b07ebb7fb80289f46eb95aef6e11822b7d4a56d",
             "locator": {
-              "kind": "file"
+              "end": 117,
+              "kind": "line_range",
+              "start": 27
             }
           },
           "kind": "code"
@@ -229,26 +255,40 @@
       "targets": [
         {
           "anchor": {
-            "blob": "01be7c6240c30a85839123e84e39656b517eff10",
-            "content": "sha256:52ae32e6a2dbcd8c11f672e1b5d0a80097b74eb416a9efe6eb149949c8aa18ec",
+            "blob": "dc8fcbdc60c463f5576e33e943871de6bea7e22d",
+            "content": "sha256:04a04e279deda12415e11f48bd798a57384ada61dd00e7e82d917573fbfbca5c",
             "locator": {
               "kind": "file"
-            }
+            },
+            "path": "mcp/tests/test_mik_r196_bootstrap_delivery.py"
           },
-          "kind": "code"
+          "kind": "test"
         }
       ]
     },
     "8": {
-      "note": "Dashboard publication requires the owner/origin result; host chat independently derives its route from embed, reported server id and receipt agent id without an HTTP chat-page probe.\n\nAnchor: dashboard_address_for",
+      "note": "Dashboard publication requires the owner/origin result; host chat independently derives its route from embed, reported server id and receipt agent id without an HTTP chat-page probe.\n\nAnchor: `dashboard_address_for`; `chat_address_for`",
       "targets": [
         {
           "anchor": {
-            "blob": "01be7c6240c30a85839123e84e39656b517eff10",
-            "content": "sha256:52ae32e6a2dbcd8c11f672e1b5d0a80097b74eb416a9efe6eb149949c8aa18ec",
+            "blob": "1b06337204545826149db7d82f1f245a0f6230f6",
+            "content": "sha256:ad95058fbcf856b0e4b52dafe052aa9d252ef588543e0131c13ff6e5fa16751c",
+            "locator": {
+              "end": 116,
+              "kind": "line_range",
+              "start": 98
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "37ce638f6df58c732acbf1929b06c054e2b5104f",
+            "content": "sha256:92bff058a630341677275706998559e5ca27db4680a5017a76c1ab056414755e",
             "locator": {
               "kind": "file"
-            }
+            },
+            "path": "mcp/src/agents_remember/cli/dashboard_address.py"
           },
           "kind": "code"
         }

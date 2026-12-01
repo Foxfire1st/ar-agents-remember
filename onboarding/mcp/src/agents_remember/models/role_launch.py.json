@@ -1,0 +1,51 @@
+{
+  "path": "mcp/src/agents_remember/models/role_launch.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "The outcome names the three launch outcomes and their carried facts.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3756dbd3b09d2fff092bf7cd77eda93c8fffd698",
+            "content": "sha256:c27c56c7387d3e06413650acd4357443529d895212cef2232e67f85ddfa4f94f",
+            "locator": {
+              "kind": "symbol",
+              "name": "LaunchOutcome"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3756dbd3b09d2fff092bf7cd77eda93c8fffd698",
+            "content": "sha256:efaf2d0d2070242a82844f8d9ae326f4c28b2ceb92b0cbc76bcd0f43e64c61ad",
+            "locator": {
+              "end": 34,
+              "kind": "line_range",
+              "start": 11
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "The policy selects create or open-held and carries the retry callback.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3756dbd3b09d2fff092bf7cd77eda93c8fffd698",
+            "content": "sha256:90fd0d2b9b39cb69a05ac45e9368a8639c0d1662f3f1734cbe5bca89b630a7f2",
+            "locator": {
+              "kind": "symbol",
+              "name": "LaunchExecutionPolicy"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

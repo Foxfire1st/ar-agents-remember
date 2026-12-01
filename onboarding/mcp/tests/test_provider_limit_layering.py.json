@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "16d4a1133648d32cee39318ad939a25f1b00f180",
+        "blob": "7fb08c0f71e5f09b62a7e3f96f223b9796e86b73",
         "content": "sha256:611bbbf9c3c52ca5a22ec76680586cd3a9114a8ee1e21dc591917f45b651348b",
         "locator": {
           "kind": "symbol",
@@ -20,8 +20,8 @@
     },
     {
       "anchor": {
-        "blob": "16d4a1133648d32cee39318ad939a25f1b00f180",
-        "content": "sha256:a5e5f3745ffe31a657f302bcc11aac35104070fc4b42bcf9a352976884b816f6",
+        "blob": "7fb08c0f71e5f09b62a7e3f96f223b9796e86b73",
+        "content": "sha256:6ed24c0e4c05c64e19c5581124b3c19ccf857bb87caefe18d3e3d2d8a7825163",
         "locator": {
           "kind": "symbol",
           "name": "test_the_usage_read_is_a_port_the_composition_root_binds"
@@ -37,7 +37,41 @@
     },
     {
       "anchor": {
-        "blob": "16d4a1133648d32cee39318ad939a25f1b00f180",
+        "blob": "7fb08c0f71e5f09b62a7e3f96f223b9796e86b73",
+        "content": "sha256:6ed24c0e4c05c64e19c5581124b3c19ccf857bb87caefe18d3e3d2d8a7825163",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_usage_read_is_a_port_the_composition_root_binds"
+        }
+      },
+      "facet": "The usage read is a port the composition root binds.",
+      "id": "PRF-5JDGSP",
+      "invariant": "INV-310NFF",
+      "origin": {
+        "handoffEntry": "DEP-R24@v2 Required work 5",
+        "leaf": "261125-DEP-L25"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7fb08c0f71e5f09b62a7e3f96f223b9796e86b73",
+        "content": "sha256:611bbbf9c3c52ca5a22ec76680586cd3a9114a8ee1e21dc591917f45b651348b",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_serving_tick_imports_no_bridge_or_limit_owner"
+        }
+      },
+      "facet": "The serving tick imports no bridge or limit owner.",
+      "id": "PRF-EAB75H",
+      "invariant": "INV-310NFF",
+      "origin": {
+        "handoffEntry": "DEP-R24@v2 Required work 5",
+        "leaf": "261125-DEP-L25"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7fb08c0f71e5f09b62a7e3f96f223b9796e86b73",
         "content": "sha256:25163d67deb14d0c1b980ca501b6f07622199ce8406a39081b052872d1b9a8dd",
         "locator": {
           "kind": "symbol",
@@ -51,13 +85,30 @@
         "handoffEntry": "BUG-R60@v1 R4",
         "leaf": "261112-BUG-L60"
       }
+    },
+    {
+      "anchor": {
+        "blob": "7fb08c0f71e5f09b62a7e3f96f223b9796e86b73",
+        "content": "sha256:25290d8cdb1e25d5d7201ee5575fe472c752d8558deb5d40ebfebe781253503a",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_tick_calls_the_port_with_the_agents_it_named"
+        }
+      },
+      "facet": "The tick calls the port with the agents it named.",
+      "id": "PRF-MSD50X",
+      "invariant": "INV-310NFF",
+      "origin": {
+        "handoffEntry": "DEP-R24@v2 Required work 5",
+        "leaf": "261125-DEP-L25"
+      }
     }
   ],
   "realizes": [
     {
       "anchor": {
-        "blob": "16d4a1133648d32cee39318ad939a25f1b00f180",
-        "content": "sha256:ec646887794da85b488e30120bdea19bb2ab94a2bfd6b91b0e07d6a83859c84b",
+        "blob": "7fb08c0f71e5f09b62a7e3f96f223b9796e86b73",
+        "content": "sha256:f7177a8347153a15e100b7369c652c94d0152f5a7bcfc005d8e8da91b3d4b685",
         "locator": {
           "kind": "file"
         }
@@ -70,6 +121,24 @@
       },
       "rationale": "This case guards the boundary rather than a plugin-only reader: serving declares and calls an injected port, and the composition root binds the real implementation, so no edge runs upward into cli.",
       "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "7fb08c0f71e5f09b62a7e3f96f223b9796e86b73",
+        "content": "sha256:611bbbf9c3c52ca5a22ec76680586cd3a9114a8ee1e21dc591917f45b651348b",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_serving_tick_imports_no_bridge_or_limit_owner"
+        }
+      },
+      "id": "RLZ-JBWTVA",
+      "invariant": "INV-310NFF",
+      "origin": {
+        "handoffEntry": "DEP-R24@v2 Required work 5",
+        "leaf": "261125-DEP-L25"
+      },
+      "rationale": "The test asserts the tick imports no bridge or limit owner.",
+      "role": "enforcement"
     }
   ],
   "references": {},

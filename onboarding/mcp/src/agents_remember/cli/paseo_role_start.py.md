@@ -37,3 +37,5 @@ No external repository is cited by this file card.
 
 
 - The direct start and leaf-set routes attach a product report for the applicable execution. [2]
+
+- The source implements the behavior and boundaries described above. [1]

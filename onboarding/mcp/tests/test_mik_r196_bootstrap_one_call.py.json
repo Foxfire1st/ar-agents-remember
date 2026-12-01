@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "00c9f324ec195c52bd7e5ff494b8a8e15a38afc2",
+        "blob": "51c9a4cd53d73d6f93b54318b05f4bb86a4317d6",
         "content": "sha256:726eca0a2eedab6f9784e2c2d0ef0bca7da79d3dd1369ec234710e993d6677f4",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "00c9f324ec195c52bd7e5ff494b8a8e15a38afc2",
+        "blob": "51c9a4cd53d73d6f93b54318b05f4bb86a4317d6",
         "content": "sha256:b2cb082cd1c397c7167fc80221058d3c535ab06ad08f6934d5e789b5f75795dc",
         "locator": {
           "kind": "symbol",
@@ -29,6 +29,23 @@
       },
       "facet": "A client that names no harness maps to nothing rather than to the first offered provider.",
       "id": "PRF-TM76CY",
+      "invariant": "INV-RNPZRD",
+      "origin": {
+        "handoffEntry": "L188-B09",
+        "leaf": "260928-MIK-L188"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "51c9a4cd53d73d6f93b54318b05f4bb86a4317d6",
+        "content": "sha256:10c5f14f4859e88da084df881bab90b607c0e937e308e7c78e5bc3ea54f119e2",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_harness_the_host_does_not_run_is_refused_by_name"
+        }
+      },
+      "facet": "An override naming a harness the host cannot offer is refused before dispatch.",
+      "id": "PRF-WPYP8D",
       "invariant": "INV-RNPZRD",
       "origin": {
         "handoffEntry": "L188-B09",
@@ -43,10 +60,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "00c9f324ec195c52bd7e5ff494b8a8e15a38afc2",
-            "content": "sha256:20bc965a391ba08f6e7d6d25c9c0cf59e03ca90909f61f164774495c10edf093",
+            "blob": "51c9a4cd53d73d6f93b54318b05f4bb86a4317d6",
+            "content": "sha256:21bbcd76d53720f4d4624dd2b4126c2764099f06dbcf27d21d34f0a956758f89",
             "locator": {
-              "kind": "file"
+              "end": 325,
+              "kind": "line_range",
+              "start": 309
             }
           },
           "kind": "test"

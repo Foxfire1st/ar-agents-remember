@@ -1,0 +1,48 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "prevents_costly_mistake"
+    ],
+    "justification": "The neutral bases are defined in errors.py, raised through the port and caught by launch callers; catching an adapter-specific Paseo failure instead would couple callers to one adapter and break on a host swap."
+  },
+  "applicability": "Every caller outside the Paseo adapter that handles a host failure.",
+  "conditions": [
+    "Callers catch HostCallFailure, HostRuntimeFailure, SeatRefusal or HostAuthorityRefusal rather than an adapter-specific exception.",
+    "An unbound port raises HostPortUnbound."
+  ],
+  "exclusions": [
+    "The adapter's internal translation of native failures."
+  ],
+  "id": "INV-A5SQPQ",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "role-reports/worker/fd3e1d29-f387-4e6d-b340-c8a9e3af6e92/role-launch/261125-DEP-L25-worker-fd3e1d29-f387-4e6d-b340-c8a9e3af6e92.md §What Was Done"
+      ],
+      "path": "261125-DEP-L25-curator-handoff.json"
+    },
+    "handoffEntry": "DEP-R24@v2 neutral failure bases",
+    "leaf": "261125-DEP-L25",
+    "task": "261125-DEP"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Callers outside the adapter catch the host-neutral failure bases (HostCallFailure, HostRuntimeFailure, SeatRefusal, HostAuthorityRefusal) that the Paseo failures subclass, and an unbound port raises HostPortUnbound.",
+  "supersedes": [],
+  "title": "Callers catch host-neutral failures, not adapter-specific ones",
+  "writer": {
+    "at": "2026-11-30T19:34:01+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L25",
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "role": "curator",
+    "seat": "92b24fa5-3153-47f7-904a-ebdace35d027",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

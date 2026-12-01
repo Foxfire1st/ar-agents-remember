@@ -106,7 +106,6 @@ protocol.
 - CLI dispatch (`--daemon`/`--status`/`--stop`) and the `--no-access-log` child flag. [1]
 
 - The `dashboard` settings key (`DashboardSettings`: autoStart, port) it consumes. [2]
-- The MCP boot seam calling `maybe_autostart_dashboard`. [3]
 
 - The version comparator uses installed package metadata with the source-checkout release fallback. [4]
 
@@ -141,3 +140,5 @@ it — an **adopted** daemon keeps the cadences it was started with.
 - The daemon ensure the dashboard calls. [5]
 
 - The spawn path the host is not part of. [6]
+
+- The MCP boot seam calling `maybe_autostart_dashboard`. [3]

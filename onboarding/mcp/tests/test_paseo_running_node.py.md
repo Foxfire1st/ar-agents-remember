@@ -18,4 +18,5 @@ The `old_host` fixture starts a fake host whose supervisor process facts name an
 - A missing, foreign or absent host Node refuses rather than selecting an unrelated executable [2]
 - Status, dashboard observation and the bridge use the old Node; start and restart never do [3]
 - A delivered acknowledgement survives an unreadable follow-up observation [4]
+
 - The selector under test [5]

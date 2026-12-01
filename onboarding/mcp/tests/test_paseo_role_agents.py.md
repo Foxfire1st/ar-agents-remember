@@ -41,16 +41,7 @@ Cases build their own `McpRuntimeConfig` in a temporary root, write the runtime 
 
 ## Evidence
 
-
 - Published facts round-trip. Same-identity republish refreshes registration time, and merging preserves other agents. [1]
-
-
-
 - The start hooks publish only when the runtime and the report facts exist. [2]
-
-
-
 - A positive archive reclaims a valid registration only when it is newer. An older archive, a close and listing omission preserve the row. [3]
-
-
 - Concurrent registrations retain every published agent's facts. [4]

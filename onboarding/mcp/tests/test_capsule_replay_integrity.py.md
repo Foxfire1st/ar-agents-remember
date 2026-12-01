@@ -51,10 +51,11 @@ preparation reads the catalogue before selection), so no host catalogue is read.
 - The replay refuses missing or non-regular detail targets. [2]
 - A rebound report folder is refused despite matching bytes, and an absent valid legacy link is restored. [3]
 - Shape controls refuse mismatched detail names, given paths and malformed or non-sibling saved handover references. [4]
-- A saved-start replay refuses missing details before the host call. [5]
 
-- Source assertion: test_held_opening_refuses_changed_details_and_preserves_waiting_messages. The declaration is not an execution receipt. [6]
 
 - Real local preparation and receipt restoration preserve frozen detail bytes for three role cases without launching a host. [7]
 
 - The fixture closes its private override stack before cleanup and checks the captured compiler identity. [8]
+
+- A saved-start replay refuses missing details before the host call. [5]
+- Source assertion: test_held_opening_refuses_changed_details_and_preserves_waiting_messages. The declaration is not an execution receipt. [6]

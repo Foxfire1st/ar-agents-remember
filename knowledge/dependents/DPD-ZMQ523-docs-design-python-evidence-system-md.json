@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "ef7dc020a0f59ab6de5933396d1e59cf3f279ff6",
-    "commit": "a6c9551c2c9be9248932706713431743eedc3dce",
+    "codeTree": "5391f9b7919d310ac72fba1eba397f48f28600eb",
+    "commit": "7d7c27e1f8d01a77d990fccc828acdcd566d4247",
     "role": "curator",
-    "statement": "Fourth DEP master sync at code tree ef7dc020 on a6c9551c: Re-confirmed docs/design/python-evidence-system.md at the merged DEP master-sync tree b8c3ef31 (DEP master over main 6aee068c). Audited docs/design/python-evidence-system.md at the 97dcb8f7 candidate: its evidence-catalog rules are unchanged by the lifecycle catalog's version-attribution comment. Re-read docs/design/python-evidence-system.md after one module was added to both catalogs: the lane and lifecycle catalog roles, validation and consumer selection it states still hold; it states no counts. Re-read docs/design/python-evidence-system.md against code tree db290ab7: the lane table, one lane per file, the marker projection, the lifecycle catalog's fields, canonical form and validation hold for the new provider-conformance live module and the two shared-support artifacts with their contract; it states no counts.",
-    "task": "261125-DEP-L16",
+    "statement": "Re-read docs/design/python-evidence-system.md at the L12+L25 final candidate (code 5391f9b7 on 7d7c27e1): its lifecycle-catalog fields, canonical form, validation and consumer rules still hold; the catalog content changed with L12 (mcp/tests/evidence-lifecycle.toml) and the document states no counts.",
+    "task": "261125-DEP-L25",
     "uncommitted": true
   },
   "document": "docs/design/python-evidence-system.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 41,
+  "revision": 42,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -66,12 +66,12 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "921f22d8a8e37a90f900ea002ac286a2fe9fa506",
+      "blob": "9653353996cdf2d1066dc63eb796656a2a33c54e",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
     {
-      "blob": "0c48bd603c27886d03dfd7815bacdccd89d7e497",
+      "blob": "c04486da6fc6c27a1cbbf68dc248d76ad5e1787c",
       "kind": "file",
       "path": "mcp/tests/evidence-lifecycle.toml"
     },
@@ -105,5 +105,19 @@
       "kind": "file",
       "path": "mcp/test_support/agents_remember_test_support/testing/lane_manifest.py"
     }
-  ]
+  ],
+  "writer": {
+    "at": "2026-12-01T07:36:16+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L25",
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "role": "curator",
+    "seat": "92b24fa5-3153-47f7-904a-ebdace35d027",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
 }

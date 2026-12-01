@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "d46421b06cd326d9b371d2f3c029771fe6b42fdf",
-    "commit": "4ab5e9732c9be9248932706713431743eedc3dce",
+    "codeTree": "5391f9b7919d310ac72fba1eba397f48f28600eb",
+    "commit": "7d7c27e1f8d01a77d990fccc828acdcd566d4247",
     "role": "curator",
-    "statement": "Re-read the certification-profile reference at the final L12/L16 sync pair (code tree d46421b0 on 4ab5e973): its profileDigest, lockDigest and configurationDigest definitions and its selector-identity description still describe the regenerated profile (f48fb0d8/fa16b6f4) and the two-lock digests; the documented format is unchanged and every stands_on link resolves.",
-    "task": "261125-DEP-L12",
+    "statement": "Audited docs/reference/repository-certification-profile.md at the L12+L25 final candidate (code 5391f9b7 on 7d7c27e1): its profileDigest, lockDigest and configurationDigest account still matches the merged profile, and its links stay on the same paths.",
+    "task": "261125-DEP-L25",
     "uncommitted": true
   },
   "document": "docs/reference/repository-certification-profile.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 24,
+  "revision": 25,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -81,12 +81,12 @@
       "path": "mcp/src/agents_remember/worktrees/modules/quality/gate.py"
     },
     {
-      "blob": "6df6e0cf48ee268de5c0430493cbc7140c3cb710",
+      "blob": "2eee6986c5a34763ce76f5d3ad29faf51e44a6dd",
       "kind": "file",
       "path": "mcp/src/agents_remember/errors.py"
     },
     {
-      "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
+      "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/primitives/runtime_config.py"
     },
@@ -134,14 +134,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-01T04:24:35+01:00",
+    "at": "2026-12-01T07:36:16+01:00",
     "by": "agent",
     "effort": "unknown",
     "harness": "hermes",
-    "leaf": "261125-DEP-L12",
+    "leaf": "261125-DEP-L25",
     "model": "opencode-go:deepseek-v4.1-flash",
     "role": "curator",
-    "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
+    "seat": "92b24fa5-3153-47f7-904a-ebdace35d027",
     "task": "261125-DEP",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"

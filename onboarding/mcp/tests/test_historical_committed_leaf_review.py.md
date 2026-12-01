@@ -27,10 +27,11 @@ The nine declared functions assert controlled Git/converted-memory and in-proces
 ## Evidence
 
 
-- The fresh child uses the actual serving composition and explicit configuration descriptor, and passes the shared test loop factory to `TestClient`. The launcher preserves inherited import paths. [38]
 
 - Recorded selected bytes and selector-free task-context facts survive cleanup independently. [39]
 - A fresh interpreter and later fixture commit retain exact recorded answers. [40]
 - Legacy source/typed absence and lost range retain distinct measured/unavailable/refused facts. [41]
 - Lost retained objects are unavailable without substitution; a never-recorded cleaned leaf stays not live. [42]
 - Numbered reads preserve their own outline/counts, unavailable-number limits and separate retained catalogue answers. [43]
+
+- The fresh child uses the actual serving composition and explicit configuration descriptor, and passes the shared test loop factory to `TestClient`. The launcher preserves inherited import paths. [38]

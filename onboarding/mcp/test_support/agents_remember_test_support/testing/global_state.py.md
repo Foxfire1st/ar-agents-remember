@@ -69,3 +69,6 @@ whose contract deliberately sets process state.
 - The reset register clears `canvas.kit_references._js_language` with `_clear_cache` between test modules to forget loaded JavaScript grammar memoization. [13]
 - The handed-over-children resetter reaps without blocking, drops ended children and ids that are no longer this process's children, and keeps a running child; the serving-way resetter declares the default way again. [15]
 - The register rows name `mcp.seat.children._handed_over` and `mcp.serving_way._declared` with those resetters. [16]
+
+- The closed register gives each registered process state one treatment and a reason, including `highlights_service`, `language_cache`, `language_catalog`, `language_scanner`, and `tags_engine` caches. [3]
+- The register also forgets `PAGE_READS` held opens and `OPEN_OBSERVATIONS` page streams between test modules. [14]

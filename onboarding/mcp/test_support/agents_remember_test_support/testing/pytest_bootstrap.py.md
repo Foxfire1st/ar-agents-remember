@@ -38,11 +38,9 @@ The module-boundary fixture resets the worktree service holder as well as the cl
 
 
 
-- The module fixture resets already-loaded registered owners before and after each test module. [2]
 
 - Per-test restoration runs before leak failure. [3]
 
-
+- The module fixture resets already-loaded registered owners before and after each test module. [2]
 - The module-boundary fixture resets the worktree service holder as well as the closed mutable-state register, before the module and in its `finally` cleanup. The holder is one object rather than a module-level collection the syntactic scanner discovers; an earlier module's server supplier cannot serve the next module's worktree operation. [4]
-
 - Both asyncio aliases use the shared test loop factory until pytest cleanup. [5]

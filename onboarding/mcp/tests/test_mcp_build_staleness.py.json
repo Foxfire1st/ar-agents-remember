@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "cf6028afc4f07bbac05cccfa0e7ca3affd0407b2",
+        "blob": "220dda6a492ededa0ef5775aeb59382bf189154f",
         "content": "sha256:53f8e5c5a3ea1816d04ecf8c834d814950d6c4e54a080c9d6f0ef6da02b8a71d",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "cf6028afc4f07bbac05cccfa0e7ca3affd0407b2",
+        "blob": "220dda6a492ededa0ef5775aeb59382bf189154f",
         "content": "sha256:6ecfe11406e7d09b2546af84258bd628c8f6be5f5a0e4ed83f8b595734aeb9a5",
         "locator": {
           "kind": "symbol",
@@ -43,7 +43,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cf6028afc4f07bbac05cccfa0e7ca3affd0407b2",
+            "blob": "220dda6a492ededa0ef5775aeb59382bf189154f",
             "content": "sha256:0902d9aa8dc284c7e5c6dcdbb76e0ca14d5f7804b6b23ddc2cb86a15b461515c",
             "locator": {
               "kind": "symbol",
@@ -54,7 +54,7 @@
         },
         {
           "anchor": {
-            "blob": "cf6028afc4f07bbac05cccfa0e7ca3affd0407b2",
+            "blob": "220dda6a492ededa0ef5775aeb59382bf189154f",
             "content": "sha256:db805adb47082bf9d61b3390c00143f0e6185c055a4c36d982c2183ebcf4d637",
             "locator": {
               "end": 120,
@@ -71,7 +71,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cf6028afc4f07bbac05cccfa0e7ca3affd0407b2",
+            "blob": "220dda6a492ededa0ef5775aeb59382bf189154f",
             "content": "sha256:53f8e5c5a3ea1816d04ecf8c834d814950d6c4e54a080c9d6f0ef6da02b8a71d",
             "locator": {
               "kind": "symbol",
@@ -87,7 +87,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cf6028afc4f07bbac05cccfa0e7ca3affd0407b2",
+            "blob": "220dda6a492ededa0ef5775aeb59382bf189154f",
             "content": "sha256:6ecfe11406e7d09b2546af84258bd628c8f6be5f5a0e4ed83f8b595734aeb9a5",
             "locator": {
               "kind": "symbol",
@@ -103,7 +103,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cf6028afc4f07bbac05cccfa0e7ca3affd0407b2",
+            "blob": "220dda6a492ededa0ef5775aeb59382bf189154f",
             "content": "sha256:d6c9df896f44065ab2d4a207807dc9a889428baf081c53abcf6e4873281ce3c8",
             "locator": {
               "kind": "symbol",
@@ -119,7 +119,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cf6028afc4f07bbac05cccfa0e7ca3affd0407b2",
+            "blob": "220dda6a492ededa0ef5775aeb59382bf189154f",
             "content": "sha256:ff2fcc5e70afaf5a239fa58e9e3257401bd9f894de2ec91bc967713c8787297d",
             "locator": {
               "kind": "symbol",
@@ -135,7 +135,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cf6028afc4f07bbac05cccfa0e7ca3affd0407b2",
+            "blob": "220dda6a492ededa0ef5775aeb59382bf189154f",
             "content": "sha256:62f5a4c3f11c814bf74dfc9933d288d992b1ed8fa233dc31241930e434c433a9",
             "locator": {
               "kind": "symbol",
@@ -147,15 +147,14 @@
       ]
     },
     "7": {
-      "note": "Runtime install previews the dashboard without restarting it and reports a failed restart",
+      "note": "Runtime install previews the dashboard without restarting it and reports a failed restart\n\nAnchor: `test_runtime_install_previews_dashboard_without_restarting_and_reports_failures`",
       "targets": [
         {
           "anchor": {
-            "blob": "cf6028afc4f07bbac05cccfa0e7ca3affd0407b2",
-            "content": "sha256:5350d5c90a18a448857c2760e4e175a1bc7611bcec0d1386ce9a5ae9ac506530",
+            "blob": "220dda6a492ededa0ef5775aeb59382bf189154f",
+            "content": "sha256:1c7255356bd962b8e30bcc4d8bcab83d0e4b0cc1f431113cd0880c8e14e9f804",
             "locator": {
-              "kind": "symbol",
-              "name": "test_runtime_install_previews_dashboard_without_restarting_and_reports_failures"
+              "kind": "file"
             }
           },
           "kind": "test"

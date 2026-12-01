@@ -1,0 +1,96 @@
+{
+  "admission": {
+    "criteria": [
+      "real_alternatives"
+    ],
+    "justification": "The ruling weighs a real rejected design with its reason and the condition that would bring it back."
+  },
+  "alternatives": [
+    {
+      "option": "Move ExplainerHost and HostReply verbatim into models/host/port.py in L25, retarget every importer, add explainer_host(config, supply) to the port, and let the dashboard lose its Paseo import.",
+      "reason": "The port owns the host contract; moving the types early removes the dashboard's upward import without a duplicate, and L31 can move the port types again as one range.",
+      "status": "chosen"
+    },
+    {
+      "option": "Duplicate the contract beside the port so both sides keep a local copy.",
+      "reason": "A duplicated host contract lets the two copies drift and gives callers two identities for one host, which addendum A5 refused.",
+      "reconsider_when": "The port truly needs a narrower explainer contract than the provider adapter can implement, so one shared type cannot serve both sides.",
+      "status": "rejected"
+    }
+  ],
+  "consequences": [
+    "The explainer host contract is defined only in the port.",
+    "No importer keeps a re-export or a shim; the dashboard reaches the explainer through host_port().explainer_host."
+  ],
+  "context": "The explainer host contract lived in canvas/explainer_service, above the port; the dashboard's explainer adapter still needed it during the L25 layering repair.",
+  "decider": "Architect f8972358, ruling R15 and addendum A5",
+  "id": "DEC-45JSZC",
+  "links": [
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "8f99f6e8ed58dcaae23bdd0dd2ed48b162a270cb",
+        "content": "sha256:746cab1ce115145a0198ed3df79e96705c2fb105c15b4bde869a574251c24e7a",
+        "locator": {
+          "kind": "symbol",
+          "name": "ExplainerHost"
+        },
+        "path": "mcp/src/agents_remember/models/host/port.py"
+      }
+    },
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
+        "content": "sha256:c1521271aa21513e2c1a9e289011b93889531edabfa0e934609709d967b827d9",
+        "locator": {
+          "kind": "symbol",
+          "name": "serving_collaborators"
+        },
+        "path": "mcp/src/agents_remember/cli/dashboard.py"
+      }
+    },
+    {
+      "alternative": 1,
+      "relation": "reconsider_on",
+      "target": {
+        "blob": "8f99f6e8ed58dcaae23bdd0dd2ed48b162a270cb",
+        "content": "sha256:746cab1ce115145a0198ed3df79e96705c2fb105c15b4bde869a574251c24e7a",
+        "locator": {
+          "kind": "symbol",
+          "name": "ExplainerHost"
+        },
+        "path": "mcp/src/agents_remember/models/host/port.py"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "scan_names.py agents_remember.canvas.explainer_service HostReply,ExplainerHost -> 0; role-reports/worker/fd3e1d29-f387-4e6d-b340-c8a9e3af6e92/role-launch/261125-DEP-L25-worker-fd3e1d29-f387-4e6d-b340-c8a9e3af6e92.md §PKG RULINGS R15"
+      ],
+      "path": "261125-DEP-L25-curator-handoff.json"
+    },
+    "handoffEntry": "PKG RULINGS R15 / addendum A5",
+    "leaf": "261125-DEP-L25",
+    "task": "261125-DEP"
+  },
+  "revision": 1,
+  "schema": "ar-decision/v1",
+  "status": "active",
+  "supersedes": [],
+  "writer": {
+    "at": "2026-11-30T19:34:01+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L25",
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "role": "curator",
+    "seat": "92b24fa5-3153-47f7-904a-ebdace35d027",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

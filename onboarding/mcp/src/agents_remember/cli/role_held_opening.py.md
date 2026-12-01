@@ -23,5 +23,6 @@ Owns held-seat opening (`open_held_seat`) and its concurrent leaf-closing fence 
 
 ## Evidence
 
-- `_run_held_open_call` fences leaf held-seat openings via `_leaf_before_create(..., opening_held=True)`, archives both original and retried IDs on concurrent close via `_refuse_closing_launch`, and clears `heldOpenPending` on completion. [1]
 - `open_held_seat` restores handover artifacts, bounds waiting batches, sets `allowMissingParent=True`, runs `mode="create"` for deferred held receipts (or `"open-held"` for legacy), stages delivery ends before removal, and settles seat-lost outcomes. [2]
+
+- `_run_held_open_call` fences leaf held-seat openings via `_leaf_before_create(..., opening_held=True)`, archives both original and retried IDs on concurrent close via `_refuse_closing_launch`, and clears `heldOpenPending` on completion. [1]

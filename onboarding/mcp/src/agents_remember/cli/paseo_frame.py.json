@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "418b476b368ff00c4acc18cdc93c9edbbb325edf",
-        "content": "sha256:e608fd267e6d120572012a15bd329cc1a2af9eed9623f8f20aead12a86045f5b",
+        "blob": "737839dfc3287a600ee5a18fba53627cb093b54b",
+        "content": "sha256:130da8ce8d7c213de21e61b471854c6fb91aec2685e4071ddc2a0e7569dd106c",
         "locator": {
           "kind": "symbol",
           "name": "frame_descriptor"
@@ -22,12 +22,12 @@
   ],
   "references": {
     "1": {
-      "note": "Frozen implementation of frame_descriptor supporting the stated file behavior.\n\nAnchor: `frame_descriptor`",
+      "note": "Frozen implementation of frame_descriptor supporting the stated file behavior.",
       "targets": [
         {
           "anchor": {
-            "blob": "418b476b368ff00c4acc18cdc93c9edbbb325edf",
-            "content": "sha256:89c8fb984ea1b42f7c92c2c1e3c089290af5890ad6bc50c6d518696c5cb863d8",
+            "blob": "737839dfc3287a600ee5a18fba53627cb093b54b",
+            "content": "sha256:ea66428ef472fc3dee41e96af6f80db51db636716fbea2bf943ac6246947cc11",
             "locator": {
               "kind": "file"
             }
@@ -41,7 +41,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "418b476b368ff00c4acc18cdc93c9edbbb325edf",
+            "blob": "737839dfc3287a600ee5a18fba53627cb093b54b",
             "content": "sha256:0a5e86fd0af26e80df5a27df7b2121455e0c286967fb38a11fb4736cd4c7f898",
             "locator": {
               "kind": "symbol",
@@ -53,15 +53,14 @@
       ]
     },
     "3": {
-      "note": "Frozen implementation of host_frame_facts supporting the stated file behavior.",
+      "note": "Frozen implementation of host_frame_facts supporting the stated file behavior.\n\nAnchor: `host_frame_facts`",
       "targets": [
         {
           "anchor": {
-            "blob": "418b476b368ff00c4acc18cdc93c9edbbb325edf",
-            "content": "sha256:20c4574cb94241fce609a3add0b5ae252c176dd06effcd03572900c4844f9ad3",
+            "blob": "737839dfc3287a600ee5a18fba53627cb093b54b",
+            "content": "sha256:ea66428ef472fc3dee41e96af6f80db51db636716fbea2bf943ac6246947cc11",
             "locator": {
-              "kind": "symbol",
-              "name": "host_frame_facts"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -73,7 +72,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "418b476b368ff00c4acc18cdc93c9edbbb325edf",
+            "blob": "737839dfc3287a600ee5a18fba53627cb093b54b",
             "content": "sha256:fe3798ef3c785f22f8f414efb05be264f4b7fa5200774ff9ffd218b5c78bc169",
             "locator": {
               "kind": "symbol",
@@ -85,15 +84,14 @@
       ]
     },
     "5": {
-      "note": "The host facts the frame reads.",
+      "note": "The host facts the frame reads.\n\nAnchor: `host_frame_facts`",
       "targets": [
         {
           "anchor": {
-            "blob": "418b476b368ff00c4acc18cdc93c9edbbb325edf",
-            "content": "sha256:20c4574cb94241fce609a3add0b5ae252c176dd06effcd03572900c4844f9ad3",
+            "blob": "737839dfc3287a600ee5a18fba53627cb093b54b",
+            "content": "sha256:ea66428ef472fc3dee41e96af6f80db51db636716fbea2bf943ac6246947cc11",
             "locator": {
-              "kind": "symbol",
-              "name": "host_frame_facts"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -105,8 +103,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "418b476b368ff00c4acc18cdc93c9edbbb325edf",
-            "content": "sha256:89c8fb984ea1b42f7c92c2c1e3c089290af5890ad6bc50c6d518696c5cb863d8",
+            "blob": "737839dfc3287a600ee5a18fba53627cb093b54b",
+            "content": "sha256:ea66428ef472fc3dee41e96af6f80db51db636716fbea2bf943ac6246947cc11",
             "locator": {
               "kind": "file"
             }

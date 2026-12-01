@@ -46,7 +46,8 @@ This is current-source interpretation of the A9 candidate, not a new test result
 - Anchor: Initial river compaction, projector prime, background tasks, child shutdown and drain.
 
 
-- Held-delivery collaborators keep usage-read-before-delivery ordering, then trigger moved comparison after ended-seat delivery. The dedicated watcher task joins the owned shutdown task list. [29]
 
 
 - The serving lifespan registers the dashboard's running-server record at start and removes it first on exit. [30]
+
+- Held-delivery collaborators keep usage-read-before-delivery ordering, then trigger moved comparison after ended-seat delivery. The dedicated watcher task joins the owned shutdown task list. [29]

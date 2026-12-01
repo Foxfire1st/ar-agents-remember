@@ -17,7 +17,6 @@ Reads features for the shown provider and model in the panel and for the resolve
 ## Repo-Internal References
 
 
-- The options route projects one pair. Start deduplicates selected feature reads within its operation. Both use the runtime-scoped durable result merger. [1]
 
 
 ## Docs References
@@ -27,3 +26,5 @@ No domain-documentation source is configured for this repository.
 ## Cross-Repo References
 
 No external repository is cited by this file card.
+
+- The options route projects one pair. Start deduplicates selected feature reads within its operation. Both use the runtime-scoped durable result merger. [1]

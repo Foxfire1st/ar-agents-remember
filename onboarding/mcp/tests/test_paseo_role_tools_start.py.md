@@ -20,6 +20,18 @@ The request id is the identity of a start, not a new one per attempt: it is asse
 
 ## Evidence
 
-- The parentless table names every launchable role, and an unbound start is refused before any selection. [4]
-- Dispatch names the caller as parent. An exact request ID is repeatable by its starter and the launcher. [5]
-- Concurrent Starts serialize. A Start that exceeds the wait names the retry action. [6]
+### Repo-Internal References
+
+
+
+- A parentless chat uses the dashboard role table. The fixture names a selection outside the admitted table. [1]
+
+
+
+
+
+
+
+- Concurrent Starts serialize. A Start that exceeds the wait names the retry action. [3]
+
+- Dispatch names the caller as parent. An exact request ID is repeatable by its starter and the launcher. [2]

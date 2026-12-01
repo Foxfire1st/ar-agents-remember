@@ -3,15 +3,14 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "ExplainerRefused is the named refusal a caller can distinguish from a fault.",
+      "note": "ExplainerRefused is the named refusal a caller can distinguish from a fault.\n\nAnchor: `ExplainerRefused`",
       "targets": [
         {
           "anchor": {
-            "blob": "062560a5747dae5bc5f8743904ce5731ee34150e",
-            "content": "sha256:ed00074254e1d8de5203d020f4a1f2eb4929b07c83f48dfd91a4538d027775fc",
+            "blob": "f7aa088cf228e1e8be485ff9763cd0a6b8cef90e",
+            "content": "sha256:4569113bff5ec58f319fa5debfde1087199f9ce44bd819484e73840e60114525",
             "locator": {
-              "kind": "symbol",
-              "name": "ExplainerRefused"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -23,7 +22,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "062560a5747dae5bc5f8743904ce5731ee34150e",
+            "blob": "f7aa088cf228e1e8be485ff9763cd0a6b8cef90e",
             "content": "sha256:823261979af8ba63f6329673f52c41cd192312b7b369a50bcd517d69f88da7b5",
             "locator": {
               "kind": "symbol",

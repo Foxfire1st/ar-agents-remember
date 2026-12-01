@@ -23,8 +23,8 @@ What a master retirement or a sprint archive does to every explainer environment
 - A dry run classifies each environment and mutates nothing [2]
 - A workspace and its counter are kept while a retire receipt is pending or unreadable [3]
 
-- A configured host archive failure leaves the retirement receipt pending; a host that reports the agent already absent is done, and an installation with no configured host supplies no archive callback [4]
 
 - Every explainer seat a coordination root holds is nameable without a live host, so a restart resumes none of them [5]
 
+- A configured host archive failure leaves the retirement receipt pending; a host that reports the agent already absent is done, and an installation with no configured host supplies no archive callback [4]
 - A configured host archive failure keeps the retirement receipt pending; no configured host supplies no archive callback, and an agent reported absent is already done. [6]

@@ -3,8 +3,8 @@
   "proves": [
     {
       "anchor": {
-        "blob": "c1cc54bcc786143265eef5cc92c068b5935503d3",
-        "content": "sha256:3d6c86987d66b794aa5cbfe7053f9d5f820310584a9385250db847e81c181e52",
+        "blob": "857fdb6a719d84c46d0bcee5c654c02b7ed5b20f",
+        "content": "sha256:288cf5a825a9fba69083e2b7fa670fa279030c40d6ff2b797918df0e43598b0e",
         "locator": {
           "kind": "symbol",
           "name": "test_stamped_empty_usage_list_can_remove_the_mapping_during_a_periodic_miss"
@@ -20,8 +20,8 @@
     },
     {
       "anchor": {
-        "blob": "c1cc54bcc786143265eef5cc92c068b5935503d3",
-        "content": "sha256:4b802679d74b2d39ff8bdb8a34c527f7f06e50826470f0c2181439e868f9df13",
+        "blob": "857fdb6a719d84c46d0bcee5c654c02b7ed5b20f",
+        "content": "sha256:a7738db95e8f613c8bd3a0f646fe87d9858771a746718e278a82073b2cd722b6",
         "locator": {
           "kind": "symbol",
           "name": "test_a_limited_recipient_costs_no_host_read"
@@ -37,8 +37,8 @@
     },
     {
       "anchor": {
-        "blob": "c1cc54bcc786143265eef5cc92c068b5935503d3",
-        "content": "sha256:3cc11313fce611e6bb0c6b5b7da917072f9f73c2f815eb36a291c6f82c83487f",
+        "blob": "857fdb6a719d84c46d0bcee5c654c02b7ed5b20f",
+        "content": "sha256:6d1d7ac0e81126deee331084d6b005268e5d2da55192230837e6dcc136e5278d",
         "locator": {
           "kind": "symbol",
           "name": "test_a_stored_fact_holds_the_message_with_its_reset_time"
@@ -56,8 +56,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "c1cc54bcc786143265eef5cc92c068b5935503d3",
-        "content": "sha256:a7202efa23252bd4dc5e9dd062136e67d5181024240032187b8799888b93f067",
+        "blob": "857fdb6a719d84c46d0bcee5c654c02b7ed5b20f",
+        "content": "sha256:49da6ebd01bfa0be548a1f05b828f8389412b66ec89ef65224d009082806fcc5",
         "locator": {
           "kind": "file"
         }

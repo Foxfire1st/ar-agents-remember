@@ -31,5 +31,6 @@ itself — the declaration, the three-minute check and the ending — is covered
 
 - The classifier reads the installed package files and host configuration. The test checks the resulting provider verdicts in the JSON the plugin publishes. [3]
 
-- Role launch reads the published verdict from the configured Paseo home and selects the helper-wait instruction for a provider marked ACP. [4]
 - The plugin passes the classifier’s in-memory verdict to the turn-end wake decision. [5]
+
+- Role launch reads the published verdict from the configured Paseo home and selects the helper-wait instruction for a provider marked ACP. [4]

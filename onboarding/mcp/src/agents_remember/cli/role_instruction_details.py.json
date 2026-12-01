@@ -194,10 +194,49 @@
         {
           "anchor": {
             "blob": "f21de0b64f65351d006b9584d9505233c87cecac",
-            "content": "sha256:d7c20ee35b7b54334a802563fc2b98b5cb3ea16cbae6f18f21f18acfdfe280d2",
+            "content": "sha256:013fd35cb59b3e2dfca99d5eed0a2db2ae42048952a03b6a87761f58fbdd9087",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "validate_instruction_detail_artifacts"
             }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f21de0b64f65351d006b9584d9505233c87cecac",
+            "content": "sha256:7acffd7f428605465f88b4fa07aac406f5338a1989072bf5079fc9392efa539f",
+            "locator": {
+              "end": 120,
+              "kind": "line_range",
+              "start": 1
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b5b5235d12dbdc210e3aa740d6d2024811899c63",
+            "content": "sha256:aadcceff67b7b600b19f575d97b0632b6013e9e3d592a25cfc2556ef9245fc1a",
+            "locator": {
+              "end": 157,
+              "kind": "line_range",
+              "start": 82
+            },
+            "path": "mcp/src/agents_remember/cli/role_held_opening.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b2e7f2de83b6ac6024f99d0a3b33b5125fd7f211",
+            "content": "sha256:6c42f5a7b393a6cbc366de91362cedfcca67306ba69b62abdb831c589327ddf2",
+            "locator": {
+              "end": 269,
+              "kind": "line_range",
+              "start": 251
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
           },
           "kind": "code"
         }
@@ -208,7 +247,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "72dc3d5ff044774d328ad9fb07a2cd5f6b216106",
+            "blob": "7a8dc058455d1f9b222f91aee800a8836d84cb1e",
             "content": "sha256:974ddafaa5bca02dcb531fc26ef2a93ed3850ce2b5493de1d6e58b601e58a470",
             "locator": {
               "kind": "symbol",

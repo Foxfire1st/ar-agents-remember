@@ -32,7 +32,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 16,
+  "revision": 18,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -72,15 +72,17 @@
     }
   ],
   "writer": {
-    "at": "2026-12-01T02:03:32+01:00",
-    "by": "product",
-    "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-18",
-    "effort": "none",
-    "harness": "product",
-    "model": "none",
-    "operation": "crossing-merge",
-    "role": "product",
-    "seat": "product",
-    "task": "261125_DEPENDENCIES-BROUGHT-CURRENT"
+    "at": "2026-12-01T09:54:06+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L25",
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "role": "curator",
+    "seat": "74036d4a-a811-4e30-9ef4-b79b74628600",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
   }
 }
