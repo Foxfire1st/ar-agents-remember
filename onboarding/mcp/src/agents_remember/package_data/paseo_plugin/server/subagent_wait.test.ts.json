@@ -1,10 +1,29 @@
 {
   "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/subagent_wait.test.ts",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "13d4caab271acd23510837d830f2fcf9d1276da3",
+        "content": "sha256:b3e4b04cfb453230f6e1c4d8abea205ed59a7cddf0c4ebec247438a4bc45fc8e",
+        "locator": {
+          "kind": "symbol",
+          "name": "a turn that writes a step and declares is still a wait, and a sibling hand-off gives the parent nothing"
+        }
+      },
+      "facet": "A declared wait with a task_doc write or a sibling hand-off gives the parent nothing.",
+      "id": "PRF-63BKRD",
+      "invariant": "INV-QN22D9",
+      "origin": {
+        "handoffEntry": "BUG-R77@v1 §2",
+        "leaf": "261112-BUG-L77"
+      }
+    }
+  ],
   "realizes": [
     {
       "anchor": {
-        "blob": "101639061673ec6f576386b27b2010923ab87bfa",
-        "content": "sha256:fcb762e148d229ef91e9edad2c6f2cddddb7b8a4bd48c59dd11ac6e43f741171",
+        "blob": "13d4caab271acd23510837d830f2fcf9d1276da3",
+        "content": "sha256:9827292ca102eab890df698f006d3f6194ba242f16473e90c9a73b17a226636c",
         "locator": {
           "kind": "file"
         }
@@ -25,8 +44,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "101639061673ec6f576386b27b2010923ab87bfa",
-            "content": "sha256:fcb762e148d229ef91e9edad2c6f2cddddb7b8a4bd48c59dd11ac6e43f741171",
+            "blob": "13d4caab271acd23510837d830f2fcf9d1276da3",
+            "content": "sha256:9827292ca102eab890df698f006d3f6194ba242f16473e90c9a73b17a226636c",
             "locator": {
               "kind": "file"
             }

@@ -143,12 +143,12 @@
         },
         {
           "anchor": {
-            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+            "blob": "8bb66d64687e9b95372e22b9ce82035120634e1f",
             "content": "sha256:e69418213740b5846279b4c1a68541ea548ce8ef4a9787697bb63e83ba88fa12",
             "locator": {
-              "end": 1466,
+              "end": 1471,
               "kind": "line_range",
-              "start": 1461
+              "start": 1466
             },
             "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
           },

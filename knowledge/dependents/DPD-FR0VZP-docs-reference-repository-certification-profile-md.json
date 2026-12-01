@@ -1,9 +1,9 @@
 {
   "confirmed": {
-    "codeTree": "7f958d524ac1f26a61fe12c983763dac7323f183",
-    "commit": "37fb79c3280f10ce9a49b5a696d473a5bd8a3ee5",
+    "codeTree": "b8c3ef31118385afb8b744d7f6d137aec3a1ed8c",
+    "commit": "3ecbb52312193fcb4b253afa3d6b315aa823d4de",
     "role": "curator",
-    "statement": "Re-confirmed docs/reference/repository-certification-profile.md at the merged DEP master-sync tree 7f958d52 (DEP master over FEA-L1): the profile format, authoring route, statuses and closeout behaviour are unchanged, the selection and rail semantics stand, and the profile regeneration was a no-op.",
+    "statement": "Re-confirmed docs/reference/repository-certification-profile.md at the merged DEP master-sync tree b8c3ef31 (DEP master over main 6aee068c). Re-confirmed docs/reference/repository-certification-profile.md at the merged DEP master-sync tree 7f958d52 (DEP master over FEA-L1): the profile format, authoring route, statuses and closeout behaviour are unchanged, the selection and rail semantics stand, and the profile regeneration was a no-op. Re-read docs/reference/repository-certification-profile.md at the leaf 77 candidate against its two changed stood-on files: errors.py gained IndexBudgetError and certification-profile-v1.json dropped the Codex read-only probe rail with a new profileDigest; the page describes the profile schema, gates, rail classes and digest procedure, names neither, and still holds. Re-read after sync 3 on master e3019ece: 261130-FEA left the page unchanged.",
     "task": "261125-DEP-L16",
     "uncommitted": false
   },
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 21,
+  "revision": 22,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -134,17 +134,21 @@
     }
   ],
   "writer": {
-    "at": "2026-12-01T01:41:43+01:00",
+    "at": "2026-12-01T02:31:30+01:00",
     "by": "agent",
-    "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-17",
+    "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-18",
     "effort": "unknown",
-    "harness": "hermes",
-    "model": "opencode-go:deepseek-v4.1-flash",
-    "role": "curator",
-    "seat": "4ee62efa-f33d-400f-85e6-bc9ca24e68e7",
+    "harness": "unknown",
+    "model": "unknown",
+    "role": "unknown",
+    "seat": "unknown",
     "task": "261125-DEP",
     "unknown": {
-      "effort": "the launch receipt does not hold the effort"
+      "effort": "no launch receipt of the caller was found",
+      "harness": "no launch receipt of the caller was found",
+      "model": "no launch receipt of the caller was found",
+      "role": "the write request named no caller",
+      "seat": "the write request named no caller"
     }
   }
 }

@@ -6,9 +6,7 @@
 
 ## Current source contract evidence
 
-
 - Public family/walk premises measure fitting text-free pages with continuation; complete domain-unit walks retain rows and filter raw or projected framing-reference vocabulary, not pointer proof or a runtime verdict.
-
 
 ## Purpose
 
@@ -74,9 +72,7 @@ No configured live documentation source was available for this pass.
 
 ### Repo-Internal References
 
-
 - The module statement. [1]
-
 
 - The reused L01 and `read_ar_files` helpers. [2]
 
@@ -87,17 +83,13 @@ No configured live documentation source was available for this pass.
 
 - The conforming example. [7]
 
-
 - Expansion from a family seed, and its spellings. [8]
 
-
 - The walk helper and the long fixture. [9]
-
 
 - The budget, the family-seed resume under any spelling, a lacking revision refused on resume, and the v1 token refused. [10]
 
 - Repeated calls name the same files, omit served_earlier and retain governing family/chain IDs without session state. [14]
-
 
 ### Cross-Repo References
 

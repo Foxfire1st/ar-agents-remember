@@ -202,4 +202,4 @@ No additional configured cross-repository contract is asserted.
 - Structural report paths survive retained conflicts/conversion. No canonical row conflict, accepted decision list or reconcile-cycling state is authored. [5]
 - `_continue_resolution` selects the retained side and finishes the staged merge or parked reapply before automatic progress resumes. [9]
 
-- The automatic driver reports its code side, memory side, memory knowledge validation and finalization as named progress phases. [52]
+- The automatic driver reports its code side, memory side, memory knowledge validation and finalization as named progress phases. [53]

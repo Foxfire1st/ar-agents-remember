@@ -45,12 +45,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bc619da1b078b6dec2504f6ccd2110d41805a24a",
+            "blob": "3737e7bc424b19079e6ec5d8c569af08377beae8",
             "content": "sha256:485bf901e349761b5e22c1cf968de1a9d13957255d17eeaefb379bff5a3d4236",
             "locator": {
-              "end": 91,
+              "end": 95,
               "kind": "line_range",
-              "start": 91
+              "start": 95
             },
             "path": "mcp/src/agents_remember/serving/changeset.py"
           },
@@ -58,12 +58,12 @@
         },
         {
           "anchor": {
-            "blob": "bc619da1b078b6dec2504f6ccd2110d41805a24a",
+            "blob": "3737e7bc424b19079e6ec5d8c569af08377beae8",
             "content": "sha256:5a806c50edfc5197e173a83194140f5608aa5687bdaf1bc524dc1ac65824d405",
             "locator": {
-              "end": 77,
+              "end": 81,
               "kind": "line_range",
-              "start": 77
+              "start": 81
             },
             "path": "mcp/src/agents_remember/serving/changeset.py"
           },

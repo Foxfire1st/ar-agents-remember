@@ -217,12 +217,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f80913c6c0c03f887222d9ae1b8fb523f2d2844f",
+            "blob": "c0bda114f95657268a5d8cbd7d7e890caa10bd2f",
             "content": "sha256:b12002ea4ac665e55cccfac20dbd5a10b42a968c1e4d0c1482ee7c0ea235a1b6",
             "locator": {
-              "end": 142,
+              "end": 143,
               "kind": "line_range",
-              "start": 108
+              "start": 109
             },
             "path": "mcp/src/agents_remember/serving/app.py"
           },

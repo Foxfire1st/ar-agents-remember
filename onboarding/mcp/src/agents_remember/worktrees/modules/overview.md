@@ -57,7 +57,7 @@ checkout_holding_branch selects the actual non-bare, non-detached owner of the n
 
 `git.py` owns Git helpers, candidate capture, staging and tree publication, importing the shared kernel runner rather than defining another runner. New tree publication runs the repository pre-commit check on the exact staged tree before commit-tree and records its Commit-Check-Pass fact; failing or mutating hooks refuse before refs move. Raw Git names/results preserve the runner's byte-decoding contract; raised diagnostics are made transport-safe. Name-only worklists deliberately filter to existing files. Committed worklist paths are the base-to-HEAD tree diff intersected with the last-verified-to-HEAD diff when applicable.
 
-`landing_commit_check.py` resolves and judges the repository hook on the exact tree a landing will publish. Before spawning a runnable hook in a linked or temporary checkout carrying `dashboard/package.json` without `dashboard/node_modules`, `landing_commit_check.py` symlinks the primary checkout's `dashboard/node_modules` only on an exact byte-for-byte `dashboard/package-lock.json` match when gitignored, unlinking it in `finally`, and refuses pre-spawn as `unrunnable` otherwise. `commit_check_process.py` owns the shared session-isolated spawn, the commit-check bound with its TERM-then-KILL grace, the common-directory log and the escaped-holder cleanup for both a landing and a continued code-side sync commit; the landing module delegates its hook run to it.
+`landing_commit_check.py` resolves and judges the repository hook on the exact tree a landing will publish. Before spawning a runnable hook in a linked or temporary checkout carrying `dashboard/package.json` without `dashboard/node_modules`, `landing_commit_check.py` symlinks the primary checkout's `dashboard/node_modules` only on an exact byte-for-byte `dashboard/package-lock.json` match when gitignored, unlinking it in `finally`, and refuses pre-spawn as `unrunnable` otherwise. `commit_check_process.py` owns the shared session-isolated spawn, the commit-check bound with its TERM-then-KILL grace, the common-directory log and the escaped-holder cleanup for both a landing and a continued code-side sync commit; the landing module delegates its hook run to it. `commit_check_isolation_stash.py` takes back the gate's isolation stash a stopped hook run left behind, but only the entry that run provably created, and names any other; `git_stash.py` names stash entries by commit on the stack every worktree of a repository shares and drops one named entry under a per-repository lock, for this recovery and for the sync's parked work.
 
 `git_changes.py` is the relocated counted-change owner. Its NUL-delimited status/numstat parsing preserves tabs, newlines, backslashes, destination names, deletions and unknown binary counts, with explicit malformed rename/copy refusal. Its Git read disables automatic index refresh, preserving the real index generation even for identical-byte replacements. The optional changed-path observer runs after status discovery and before numstat, so generation ownership can include the paths' attributes before their counts are read.
 
@@ -253,7 +253,7 @@ These superseded descriptions retain their historical wording; the current accou
 - Retained reference account (no fresh execution or acceptance inferred): Integration recovery requires exact authority-ref convergence and exact journaled memory-content proof. [43]
 
 
-- Retained reference account (no fresh execution or acceptance inferred): Start helpers now live below the dedicated startup package marker. \[44] [102]
+- Start helpers live below the dedicated startup package marker. [109]
 
 
 - Retained reference account (no fresh execution or acceptance inferred): Selected execution recomputes canonical reuse, validates exact green retained prefix publications, and refuses Dagger starts outside code gates 1–4. [45]
@@ -392,3 +392,6 @@ These superseded descriptions retain their historical wording; the current accou
 - `finalize._readiness` routes PR-landed standalone masters through `standalone_master_status` and `pr_landed_standalone_blockers`, and `record_landing_result` refuses abandoned contracts with `contract-abandoned` before the `already-recorded` short-circuit. [106]
 
 - Retained reference account (no fresh execution or acceptance inferred): The registered proof preserves startup/Git state and checks the call records. [63]
+
+- The isolation recovery takes back only the gate entry its own run provably created. [107]
+- A stash entry is dropped by its commit under a per-repository lock, never by a moved position. [108]

@@ -1,13 +1,32 @@
 {
   "path": "mcp/src/agents_remember/worktrees/sync_transaction_parking.py",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "4053c8ad068563228d073f161aa2cc77321142bc",
+        "content": "sha256:b324cefbad32ee6d8cdd8418b18b586210afdb9004b4b4bb31f91408613ab2ec",
+        "locator": {
+          "kind": "symbol",
+          "name": "_adopt_orphaned_park"
+        }
+      },
+      "id": "RLZ-75V3HH",
+      "invariant": "INV-83SQ72",
+      "origin": {
+        "handoffEntry": "BUG-R78@v1 item 2",
+        "leaf": "261112-BUG-L78"
+      },
+      "rationale": "An adopted orphan is read and journaled by the commit it was listed with, never again by its stash@{n} position, which another worktree can move.",
+      "role": "enforcement"
+    }
+  ],
   "references": {
     "1": {
       "note": "orphaned_cancel_record: qualified source contract.",
       "targets": [
         {
           "anchor": {
-            "blob": "339d5a7883c1d49ac0d57817e99b219a42a53d1d",
+            "blob": "4053c8ad068563228d073f161aa2cc77321142bc",
             "content": "sha256:76ab4a8886807e42d995572da97cdc50ba79e3ca74c7a86c98888ea9d8b10aa8",
             "locator": {
               "kind": "symbol",
@@ -23,7 +42,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "339d5a7883c1d49ac0d57817e99b219a42a53d1d",
+            "blob": "4053c8ad068563228d073f161aa2cc77321142bc",
             "content": "sha256:c2710a614801f9ffc0d2bd438e294a24b5e7d57ac01ebc0d0821308c414f44f9",
             "locator": {
               "kind": "symbol",
@@ -35,12 +54,12 @@
       ]
     },
     "3": {
-      "note": "_adopt_orphaned_park: qualified source contract.",
+      "note": "_adopt_orphaned_park reads the orphan's parent, paths and identity from its listed commit.",
       "targets": [
         {
           "anchor": {
-            "blob": "339d5a7883c1d49ac0d57817e99b219a42a53d1d",
-            "content": "sha256:b448901aee40e257d47a20b99d93bbb512e7994141024dae4960b63648743da3",
+            "blob": "4053c8ad068563228d073f161aa2cc77321142bc",
+            "content": "sha256:b324cefbad32ee6d8cdd8418b18b586210afdb9004b4b4bb31f91408613ab2ec",
             "locator": {
               "kind": "symbol",
               "name": "_adopt_orphaned_park"
@@ -55,7 +74,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "339d5a7883c1d49ac0d57817e99b219a42a53d1d",
+            "blob": "4053c8ad068563228d073f161aa2cc77321142bc",
             "content": "sha256:319c4bd3cb6a3681ceac19f292e1538ff5bd5fde5e96459914add45bbca58cae",
             "locator": {
               "kind": "symbol",

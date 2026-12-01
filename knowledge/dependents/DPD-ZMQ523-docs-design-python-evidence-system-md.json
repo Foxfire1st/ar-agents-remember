@@ -1,11 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "97dcb8f7853face7b118dbe157c935b149d41e2f",
-    "commit": "268b5e2861c845d008efe7ab314f1b6fe8a4d0ed",
+    "codeTree": "b8c3ef31118385afb8b744d7f6d137aec3a1ed8c",
+    "commit": "3ecbb52312193fcb4b253afa3d6b315aa823d4de",
     "role": "curator",
-    "statement": "Audited docs/design/python-evidence-system.md at the 97dcb8f7 candidate: its evidence-catalog rules are unchanged by the lifecycle catalog's version-attribution comment.",
-    "task": "261125-DEP-L19",
-    "uncommitted": true
+    "statement": "Re-confirmed docs/design/python-evidence-system.md at the merged DEP master-sync tree b8c3ef31 (DEP master over main 6aee068c). Audited docs/design/python-evidence-system.md at the 97dcb8f7 candidate: its evidence-catalog rules are unchanged by the lifecycle catalog's version-attribution comment. Re-read docs/design/python-evidence-system.md after one module was added to both catalogs: the lane and lifecycle catalog roles, validation and consumer selection it states still hold; it states no counts.",
+    "task": "261125-DEP-L16",
+    "uncommitted": false
   },
   "document": "docs/design/python-evidence-system.md",
   "id": "DPD-ZMQ523",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 39,
+  "revision": 40,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -66,17 +66,17 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "532fb12fd634bac7552fdd7353e9865ce339a376",
+      "blob": "c658644ba7700943a75d14888fcf4cb02bc12f05",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
     {
-      "blob": "7e93c02b4fc730723470e74a0c19bb589c8a1074",
+      "blob": "64ae366e1471c03714198fdecd1a133098cde0bf",
       "kind": "file",
       "path": "mcp/tests/evidence-lifecycle.toml"
     },
     {
-      "blob": "72fab32729140db99b44b8a4ae10e5bac1dc2660",
+      "blob": "c68db00bda00b3cbc716e32df91612b77984989d",
       "kind": "file",
       "path": ".dagger/src/agents_remember_quality/main.py"
     },
@@ -105,5 +105,23 @@
       "kind": "file",
       "path": "mcp/test_support/agents_remember_test_support/testing/lane_manifest.py"
     }
-  ]
+  ],
+  "writer": {
+    "at": "2026-12-01T02:31:30+01:00",
+    "by": "agent",
+    "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-18",
+    "effort": "unknown",
+    "harness": "unknown",
+    "model": "unknown",
+    "role": "unknown",
+    "seat": "unknown",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "no launch receipt of the caller was found",
+      "harness": "no launch receipt of the caller was found",
+      "model": "no launch receipt of the caller was found",
+      "role": "the write request named no caller",
+      "seat": "the write request named no caller"
+    }
+  }
 }

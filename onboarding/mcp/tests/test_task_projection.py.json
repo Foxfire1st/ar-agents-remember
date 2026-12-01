@@ -100,12 +100,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b1d736f3341546b9a362329e20a3b85477d3b614",
+            "blob": "634e12133ddab010c1d81bec2cfe78ee82326179",
             "content": "sha256:1e63282d454a81385c60d01480ef8f81c883423862b512a38619e46453b702f6",
             "locator": {
-              "end": 654,
+              "end": 655,
               "kind": "line_range",
-              "start": 654
+              "start": 655
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -118,12 +118,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ee49199c1174c8d285d33cebbe6375b2c87aef6c",
+            "blob": "b520c3a78cd4ab7c42e14e4dffdf122a1c563315",
             "content": "sha256:8b0582471cc7559215ce1e2562b241858f5adbcba15e90e6366c8376ee6c0f77",
             "locator": {
-              "end": 327,
+              "end": 321,
               "kind": "line_range",
-              "start": 327
+              "start": 321
             },
             "path": "pyproject.toml"
           },
@@ -131,12 +131,12 @@
         },
         {
           "anchor": {
-            "blob": "ee49199c1174c8d285d33cebbe6375b2c87aef6c",
+            "blob": "b520c3a78cd4ab7c42e14e4dffdf122a1c563315",
             "content": "sha256:2190a60352b4095e9f4ce96f02b3e1e1db6f520b056e958c782adade18cdf3d8",
             "locator": {
-              "end": 382,
+              "end": 376,
               "kind": "line_range",
-              "start": 382
+              "start": 376
             },
             "path": "pyproject.toml"
           },
@@ -246,12 +246,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b1d736f3341546b9a362329e20a3b85477d3b614",
+            "blob": "634e12133ddab010c1d81bec2cfe78ee82326179",
             "content": "sha256:1e63282d454a81385c60d01480ef8f81c883423862b512a38619e46453b702f6",
             "locator": {
-              "end": 654,
+              "end": 655,
               "kind": "line_range",
-              "start": 654
+              "start": 655
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },

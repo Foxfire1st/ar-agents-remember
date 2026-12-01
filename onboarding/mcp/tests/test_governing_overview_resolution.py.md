@@ -81,6 +81,6 @@ run in parallel with the rest of the unit population.
 
 
 
-- The population ceiling the module's one-case budget was measured against. [8]
+- The unit ceiling the collector enforces today; the module's own "1496 of a 1500 ceiling" is the population when it was written, not the current ceiling. [8]
 
 - The collector that refuses the entire run when the population exceeds that ceiling. [9]

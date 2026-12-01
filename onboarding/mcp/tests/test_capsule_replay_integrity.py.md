@@ -36,6 +36,9 @@ receipt and `_validate()` runs the replay check. `_HostBoundaryReached` stops at
 
 The fixture closes its own override stack before unittest cleanup and checks the captured compiler identity
 without undoing the shared pytest stack.
+Inside that override stack the fixture replaces `launcher_catalog` with a fixture catalogue and
+`resolve_agent_selection` with a stand-in that asserts it received that catalogue (launch
+preparation reads the catalogue before selection), so no host catalogue is read.
 
 ### Invariants And Boundaries
 

@@ -1,11 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "aa6179f2b4457134c74872a10eacd2c270777fe0",
-    "commit": "b2d437d0a79b2f80ef8b22fd321381be735ed900",
+    "codeTree": "b8c3ef31118385afb8b744d7f6d137aec3a1ed8c",
+    "commit": "3ecbb52312193fcb4b253afa3d6b315aa823d4de",
     "role": "curator",
-    "statement": "Re-confirmed CONTRIBUTING.md at candidate aa6179f2 on base b2d437d0 (DEP-R22@v1): its statement that mcp/certification-profile-v1.json names four certification gates in a fixed order still holds after the main merge; the gate list is unchanged and the profile regeneration was a no-op (profileDigest bc10ae05), and every recorded link resolves at the new tree.",
-    "task": "261125-DEP-L23",
-    "uncommitted": true
+    "statement": "Re-confirmed CONTRIBUTING.md at the merged DEP master-sync tree b8c3ef31 (DEP master over main 6aee068c). Re-confirmed CONTRIBUTING.md at candidate aa6179f2 on base b2d437d0 (DEP-R22@v1): its statement that mcp/certification-profile-v1.json names four certification gates in a fixed order still holds after the main merge; the gate list is unchanged and the profile regeneration was a no-op (profileDigest bc10ae05), and every recorded link resolves at the new tree. Re-read CONTRIBUTING.md against BUG-L69 tree a979bcb2 (code 970acd0c, synced with L76 and L78; this leaf's diff is the one reviewed at 834a7f2a, and the document itself is unchanged by L76 and L78): its pytest settings list and its per-run environment (own home with configuration, data and cache folders, no user Git configuration, no inherited credentials) still hold after the retention policy in pyproject.toml and the per-test data-home and module-folder fixtures in conftest.py; nothing it states changed. L78's stash-ownership change, which this tree includes, leaves it true as L78 confirmed: its catalog descriptions and its sync-commit and Commit-Check-Pass passages still match, and the isolation recovery it does not describe takes back only its own entry.",
+    "task": "261125-DEP-L16",
+    "uncommitted": false
   },
   "document": "CONTRIBUTING.md",
   "id": "DPD-78737N",
@@ -17,11 +17,11 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 48,
+  "revision": 49,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "ee49199c1174c8d285d33cebbe6375b2c87aef6c",
+      "blob": "b5a6a6dfb18df0c427e523da758129d5bd75b2a0",
       "kind": "file",
       "path": "pyproject.toml"
     },
@@ -51,17 +51,17 @@
       "path": ".githooks/_gate.sh"
     },
     {
-      "blob": "34e17f298861636a07b44574213d6f2bdbd94246",
+      "blob": "7ba541e5fe2cce94d7fe7f45722aae6c0d3a0235",
       "kind": "file",
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "b1d736f3341546b9a362329e20a3b85477d3b614",
+      "blob": "c658644ba7700943a75d14888fcf4cb02bc12f05",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
     {
-      "blob": "de0a8a0b0119a78dd5df51e3d24f2f84b65b0b0f",
+      "blob": "202d5fe8268d769d6f58a13779dfb9d736948bc2",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/modules/landing_commit_check.py"
     },
@@ -212,17 +212,21 @@
     }
   ],
   "writer": {
-    "at": "2026-12-01T00:05:13+01:00",
+    "at": "2026-12-01T02:31:30+01:00",
     "by": "agent",
+    "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-18",
     "effort": "unknown",
-    "harness": "hermes",
-    "leaf": "261125-DEP-L23",
-    "model": "opencode-go:deepseek-v4.1-flash",
-    "role": "curator",
-    "seat": "434fca73-7b56-45c0-80f7-70abd0e94374",
+    "harness": "unknown",
+    "model": "unknown",
+    "role": "unknown",
+    "seat": "unknown",
     "task": "261125-DEP",
     "unknown": {
-      "effort": "the launch receipt does not hold the effort"
+      "effort": "no launch receipt of the caller was found",
+      "harness": "no launch receipt of the caller was found",
+      "model": "no launch receipt of the caller was found",
+      "role": "the write request named no caller",
+      "seat": "the write request named no caller"
     }
   }
 }

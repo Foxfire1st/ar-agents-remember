@@ -652,12 +652,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b6a070007fd81451e3774b00e40abbda09cc3f54",
+            "blob": "bd7143ff18e59fb58b8115e362455a4e5dc66284",
             "content": "sha256:2a88445cf4b2a4107565296539834a4f3423c5f76f36e5f267aade5c5b0ab1c2",
             "locator": {
-              "end": 739,
+              "end": 742,
               "kind": "line_range",
-              "start": 700
+              "start": 703
             },
             "path": "mcp/tests/test_knowledge_review_source_endpoints.py"
           },
@@ -665,12 +665,12 @@
         },
         {
           "anchor": {
-            "blob": "b6a070007fd81451e3774b00e40abbda09cc3f54",
+            "blob": "bd7143ff18e59fb58b8115e362455a4e5dc66284",
             "content": "sha256:9d28c71bdbf0fce29f7812bc3f7b52d8741c45a5417d8fbb5282671e4dd8733f",
             "locator": {
-              "end": 775,
+              "end": 778,
               "kind": "line_range",
-              "start": 748
+              "start": 751
             },
             "path": "mcp/tests/test_knowledge_review_source_endpoints.py"
           },
@@ -678,12 +678,12 @@
         },
         {
           "anchor": {
-            "blob": "b6a070007fd81451e3774b00e40abbda09cc3f54",
+            "blob": "bd7143ff18e59fb58b8115e362455a4e5dc66284",
             "content": "sha256:84c59d31977e5671b74522dc856e15610355af59650f1d127609e095ac821a9c",
             "locator": {
-              "end": 801,
+              "end": 804,
               "kind": "line_range",
-              "start": 778
+              "start": 781
             },
             "path": "mcp/tests/test_knowledge_review_source_endpoints.py"
           },
@@ -691,12 +691,12 @@
         },
         {
           "anchor": {
-            "blob": "b6a070007fd81451e3774b00e40abbda09cc3f54",
+            "blob": "bd7143ff18e59fb58b8115e362455a4e5dc66284",
             "content": "sha256:70908d33b59472dab68a0ad49673e31ecba0f54f176d4dea5fc0e4c8de759771",
             "locator": {
-              "end": 833,
+              "end": 836,
               "kind": "line_range",
-              "start": 809
+              "start": 812
             },
             "path": "mcp/tests/test_knowledge_review_source_endpoints.py"
           },

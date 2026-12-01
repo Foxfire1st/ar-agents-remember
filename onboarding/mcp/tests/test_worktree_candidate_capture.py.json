@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "33f69742fc96c1f9e2cf4232a6cf9a3e1c4579f8",
+        "blob": "4ececfb71d7d53dd1cab2df1d135e93d89f0c4a3",
         "content": "sha256:1b14556f2d9da90a345510da012cdf1dfb6b002c20eee053125c3ed1bc68556b",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "33f69742fc96c1f9e2cf4232a6cf9a3e1c4579f8",
+        "blob": "4ececfb71d7d53dd1cab2df1d135e93d89f0c4a3",
         "content": "sha256:3637dc6820a96527ade60ce614a772678b6fb967993a63b671f781a8f9e32dbc",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "33f69742fc96c1f9e2cf4232a6cf9a3e1c4579f8",
+        "blob": "4ececfb71d7d53dd1cab2df1d135e93d89f0c4a3",
         "content": "sha256:cddd28daf5a333f50e9866dc74a12734bfe5d24f75f70413333f9f5301cd4788",
         "locator": {
           "kind": "symbol",
@@ -54,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "33f69742fc96c1f9e2cf4232a6cf9a3e1c4579f8",
+        "blob": "4ececfb71d7d53dd1cab2df1d135e93d89f0c4a3",
         "content": "sha256:8d09c03cf164f06467c2474ad62476cde820c4b9c44ca92ac571f8efbee79fd2",
         "locator": {
           "kind": "symbol",
@@ -71,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "33f69742fc96c1f9e2cf4232a6cf9a3e1c4579f8",
+        "blob": "4ececfb71d7d53dd1cab2df1d135e93d89f0c4a3",
         "content": "sha256:34daaa5536a59eea7f80f5d75e2488529f20507770dc4870aeb57dde4e3ab634",
         "locator": {
           "kind": "symbol",
@@ -94,7 +94,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "33f69742fc96c1f9e2cf4232a6cf9a3e1c4579f8",
+            "blob": "4ececfb71d7d53dd1cab2df1d135e93d89f0c4a3",
             "content": "sha256:cddd28daf5a333f50e9866dc74a12734bfe5d24f75f70413333f9f5301cd4788",
             "locator": {
               "kind": "symbol",
@@ -110,8 +110,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "33f69742fc96c1f9e2cf4232a6cf9a3e1c4579f8",
-            "content": "sha256:da5c01c419e61c5c4d410e87fd8f1011fc9b47d78500a27fd599ca776b481522",
+            "blob": "4ececfb71d7d53dd1cab2df1d135e93d89f0c4a3",
+            "content": "sha256:d87d2107bc7e1e9f67f4402c6832d4583da86e99d9fdab75745e26ae2cbc7aa0",
             "locator": {
               "kind": "file"
             }
@@ -125,7 +125,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "33f69742fc96c1f9e2cf4232a6cf9a3e1c4579f8",
+            "blob": "4ececfb71d7d53dd1cab2df1d135e93d89f0c4a3",
             "content": "sha256:4934cc938470f023d8b8d6a48ae29506e7adaa6ba7a63e5fc5a65b849fecd963",
             "locator": {
               "kind": "symbol",
@@ -137,14 +137,15 @@
       ]
     },
     "4": {
-      "note": "Unusable copied-index capture recovers through the original full owner.\n\nAnchor: `test_a_copy_git_cannot_use_falls_back_to_the_full_capture_and_the_same_tree`",
+      "note": "Unusable copied-index capture recovers through the original full owner.",
       "targets": [
         {
           "anchor": {
-            "blob": "33f69742fc96c1f9e2cf4232a6cf9a3e1c4579f8",
-            "content": "sha256:da5c01c419e61c5c4d410e87fd8f1011fc9b47d78500a27fd599ca776b481522",
+            "blob": "4ececfb71d7d53dd1cab2df1d135e93d89f0c4a3",
+            "content": "sha256:3637dc6820a96527ade60ce614a772678b6fb967993a63b671f781a8f9e32dbc",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_a_copy_git_cannot_use_falls_back_to_the_full_capture_and_the_same_tree"
             }
           },
           "kind": "test"

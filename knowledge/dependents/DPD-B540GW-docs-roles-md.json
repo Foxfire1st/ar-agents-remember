@@ -1,9 +1,9 @@
 {
   "confirmed": {
-    "codeTree": "7f958d524ac1f26a61fe12c983763dac7323f183",
-    "commit": "37fb79c3280f10ce9a49b5a696d473a5bd8a3ee5",
+    "codeTree": "b8c3ef31118385afb8b744d7f6d137aec3a1ed8c",
+    "commit": "3ecbb52312193fcb4b253afa3d6b315aa823d4de",
     "role": "curator",
-    "statement": "Re-confirmed docs/roles.md at the merged DEP master-sync tree 7f958d52 (DEP master over FEA-L1): the roles page places every role start in the dashboard launcher, describes Bootstrap as the free agent, and its role table and workflow text still stand on the Reviewer role with every recorded link resolving.",
+    "statement": "Re-confirmed docs/roles.md at the merged DEP master-sync tree b8c3ef31 (DEP master over main 6aee068c). Re-confirmed docs/roles.md at the merged DEP master-sync tree 7f958d52 (DEP master over FEA-L1): the roles page places every role start in the dashboard launcher, describes Bootstrap as the free agent, and its role table and workflow text still stand on the Reviewer role with every recorded link resolving. Re-read docs/roles.md \"When a turn ends\" at freeze 4 (3bfbef7c): it now lists the ends that give the parent a line (a leaf seat's third or later silent end, another role's silent end, a turn that did not complete or ends on IDENTITY MISMATCH:, a declared wait the plug-in stops checking or one on an agent the seat sent nothing, unreadable host state without a hand-off), says every other end gives none, and names the parentLine \"none\" row; this matches noteTurnEnded, noteDeclaredEnd and leftAloneEndOwesLine, and the declared-wait passage below it agrees. On the synced candidate c884425e (freeze 4 plus L69), L69's one-line change to roles/reviewer.md (its tool checklist) touches no statement of the page; freeze 5 (dcc70173) leaves the page unchanged. Re-read after sync 3 on master e3019ece: 261130-FEA shortened the role-start passages (lines 41-62, 69-78) and left \"When a turn ends\" as L77 wrote it.",
     "task": "261125-DEP-L16",
     "uncommitted": false
   },
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 25,
+  "revision": 26,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -86,7 +86,7 @@
       "path": "mcp/src/agents_remember/controlplane/held_store_layout.py"
     },
     {
-      "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+      "blob": "8bb66d64687e9b95372e22b9ce82035120634e1f",
       "kind": "file",
       "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
     },
@@ -136,7 +136,7 @@
       "path": "skills/l-01-agent-lifecycles/roles/orchestrator.md"
     },
     {
-      "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
+      "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
       "kind": "file",
       "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
     },
@@ -151,7 +151,7 @@
       "path": "skills/l-01-agent-lifecycles/core/launcher.md"
     },
     {
-      "blob": "e5462203731b46e0f8f5356c28e7bda1f0a79cd3",
+      "blob": "852b1f690d16672831b26bdd44faa7033302b973",
       "kind": "file",
       "path": "skills/l-01-agent-lifecycles/core/authority.md"
     },
@@ -177,17 +177,21 @@
     }
   ],
   "writer": {
-    "at": "2026-12-01T01:41:43+01:00",
+    "at": "2026-12-01T02:31:30+01:00",
     "by": "agent",
-    "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-17",
+    "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-18",
     "effort": "unknown",
-    "harness": "hermes",
-    "model": "opencode-go:deepseek-v4.1-flash",
-    "role": "curator",
-    "seat": "4ee62efa-f33d-400f-85e6-bc9ca24e68e7",
+    "harness": "unknown",
+    "model": "unknown",
+    "role": "unknown",
+    "seat": "unknown",
     "task": "261125-DEP",
     "unknown": {
-      "effort": "the launch receipt does not hold the effort"
+      "effort": "no launch receipt of the caller was found",
+      "harness": "no launch receipt of the caller was found",
+      "model": "no launch receipt of the caller was found",
+      "role": "the write request named no caller",
+      "seat": "the write request named no caller"
     }
   }
 }

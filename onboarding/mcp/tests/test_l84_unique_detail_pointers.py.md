@@ -34,7 +34,9 @@ The module compiles through the helpers of `test_l84_capsule_delivery_proofs.py`
 
 - Leaf authoring reaches the retained-evidence lifecycle. [9]
 
+
 - Architect action cues read their delivered detail and reject pointer removal. [10]
+
 
 
 - Only the Manager receives the refused-write detail; the other roles reach it through the served link. [11]

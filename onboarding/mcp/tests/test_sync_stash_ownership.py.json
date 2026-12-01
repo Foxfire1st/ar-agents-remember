@@ -1,0 +1,174 @@
+{
+  "path": "mcp/tests/test_sync_stash_ownership.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "c53cbd513ed11b3a3143d5bd8906fecb90c33b1d",
+        "content": "sha256:09ed44335a9ae06ff7edbcd1cadc4b472da8b871b8ffed693c47c14561c7f384",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_two_parks_interleaved_each_record_and_restore_their_own_work"
+        }
+      },
+      "facet": "With the other worktree's park landing between this push and any read, each park records its own entry and re-applies only its own work.",
+      "id": "PRF-89AAX0",
+      "invariant": "INV-83SQ72",
+      "origin": {
+        "handoffEntry": "BUG-R78@v1 item 2",
+        "leaf": "261112-BUG-L78"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c53cbd513ed11b3a3143d5bd8906fecb90c33b1d",
+        "content": "sha256:c5ac4a03fa5989e078f018a730cae07a17212f97a59e4b2dae4eb47ccd203f84",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_two_commit_check_recoveries_in_parallel_each_take_back_their_own_entry"
+        }
+      },
+      "facet": "Two commit checks stopped in parallel with gate entries of the same message each get back their own staged, unstaged and untracked bytes and leave the stack empty.",
+      "id": "PRF-CK19AB",
+      "invariant": "INV-ZZ9R1B",
+      "origin": {
+        "handoffEntry": "BUG-R78@v1 item 4",
+        "leaf": "261112-BUG-L78"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c53cbd513ed11b3a3143d5bd8906fecb90c33b1d",
+        "content": "sha256:8408ab9482ba1afc988f74f0ea362608a6458b4a9480a4f3b4ba3250e84a26af",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_restore_whose_recorded_stash_is_not_its_own_refuses_and_changes_nothing"
+        }
+      },
+      "facet": "A journal naming the other sync's entry refuses at restore and at the cancel precheck, names both entries, and leaves the stack, the worktree and the journal store unchanged.",
+      "id": "PRF-V2RHN5",
+      "invariant": "INV-AADV7Q",
+      "origin": {
+        "handoffEntry": "BUG-R78@v1 item 3",
+        "leaf": "261112-BUG-L78"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c53cbd513ed11b3a3143d5bd8906fecb90c33b1d",
+        "content": "sha256:d8ba5804f6e72c105115f6cb05bf50fde511d237e57401454b8245b27622909e",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_an_applied_entry_whose_drop_fails_is_named_as_applied_not_left_alone"
+        }
+      },
+      "facet": "An own entry applied back whose drop fails refuses as stash-undropped, tells the operator not to apply it again, and the work is back in the worktree.",
+      "id": "PRF-VP9R7G",
+      "invariant": "INV-ZZ9R1B",
+      "origin": {
+        "handoffEntry": "BUG-R78@v1 item 4",
+        "leaf": "261112-BUG-L78"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c53cbd513ed11b3a3143d5bd8906fecb90c33b1d",
+        "content": "sha256:0a89d9a10b04f927301762199cdf1294c2e7509bb5ab77277af9b24057548188",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_drop_by_commit_survives_the_stack_moving_before_the_drop"
+        }
+      },
+      "facet": "Another worktree's drop above the entry or push onto the stack between the position read and git stash drop still drops only the named entry.",
+      "id": "PRF-W2Q9D3",
+      "invariant": "INV-2FMHMB",
+      "origin": {
+        "handoffEntry": "L78 W-1",
+        "leaf": "261112-BUG-L78"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Two parks interleaved inside the push-to-read window each record and re-apply their own work.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c53cbd513ed11b3a3143d5bd8906fecb90c33b1d",
+            "content": "sha256:09ed44335a9ae06ff7edbcd1cadc4b472da8b871b8ffed693c47c14561c7f384",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_two_parks_interleaved_each_record_and_restore_their_own_work"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "A journal naming the other sync's entry refuses at restore and at the cancel precheck and changes nothing.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c53cbd513ed11b3a3143d5bd8906fecb90c33b1d",
+            "content": "sha256:8408ab9482ba1afc988f74f0ea362608a6458b4a9480a4f3b4ba3250e84a26af",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_restore_whose_recorded_stash_is_not_its_own_refuses_and_changes_nothing"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "Two parallel commit-check recoveries each take back only their own gate entry.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c53cbd513ed11b3a3143d5bd8906fecb90c33b1d",
+            "content": "sha256:c5ac4a03fa5989e078f018a730cae07a17212f97a59e4b2dae4eb47ccd203f84",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_two_commit_check_recoveries_in_parallel_each_take_back_their_own_entry"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "A drop by commit survives the stack moving before the drop.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c53cbd513ed11b3a3143d5bd8906fecb90c33b1d",
+            "content": "sha256:0a89d9a10b04f927301762199cdf1294c2e7509bb5ab77277af9b24057548188",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_drop_by_commit_survives_the_stack_moving_before_the_drop"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "5": {
+      "note": "An applied entry whose drop fails is named as applied, not left alone.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c53cbd513ed11b3a3143d5bd8906fecb90c33b1d",
+            "content": "sha256:d8ba5804f6e72c105115f6cb05bf50fde511d237e57401454b8245b27622909e",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_an_applied_entry_whose_drop_fails_is_named_as_applied_not_left_alone"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

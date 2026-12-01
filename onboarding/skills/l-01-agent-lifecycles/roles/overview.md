@@ -206,7 +206,9 @@ The Curator authors knowledge and supporting judgments while the product owns wr
 
 
 
+
 - Worker and reviewer roles define the two independent halves of per-ID acceptance. [13]
+
 
 
 
@@ -237,7 +239,9 @@ The Curator authors knowledge and supporting judgments while the product owns wr
 
 
 
+
 - Independent exact assigned review and sealed findings. [23]
+
 
 
 
@@ -297,7 +301,9 @@ The Curator authors knowledge and supporting judgments while the product owns wr
 
 
 
+
 - Reviewer independently checks exact attempts, knowledge-effect declarations and separately sealed memory evidence. [35]
+
 
 
 
@@ -344,7 +350,9 @@ The Curator authors knowledge and supporting judgments while the product owns wr
 - The decision-lifting duty is read in the governing-sources detail: lift decisions that keep governing code; task-only choices remain in the task. [1]
 
 
+
 - The Reviewer checks declared `expectedKnowledgeEffects` during review. [2]
+
 
 
 

@@ -70,7 +70,7 @@ No configured external domain documentation applies.
 
 
 - Coverage retains branch and Python-subprocess measurement and the file-size detector remains armed. Product roots name mcp/src/agents_remember; verification roots explicitly include .dagger/src/agents_remember_quality, mcp/test_support/agents_remember_test_support and scripts/agent_evals. These declarations classify operational ownership, not whether a package is installed. [3]
-- The coverage core is declared `ctrace` so pytest-cov can switch dynamic per-test contexts on CPython 3.14. [13]
+- The coverage core is declared `ctrace` so pytest-cov can switch dynamic per-test contexts on CPython 3.14. [14]
 
 
 - Radon reports. [4]
@@ -99,7 +99,9 @@ No configured external domain documentation applies.
 
 
 
+
 - Budgets, populations, collection and strictness, including the dated ceiling policy and tradeoff blocks. [10]
+
 
 
 

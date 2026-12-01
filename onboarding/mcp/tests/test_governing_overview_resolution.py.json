@@ -143,16 +143,16 @@
       ]
     },
     "8": {
-      "note": "The population ceiling the module's one-case budget was measured against.",
+      "note": "The unit ceiling the collector enforces today; the module's own \"1496 of a 1500 ceiling\" is the population when it was written, not the current ceiling.\n\nAnchor: `unit_case_budget`",
       "targets": [
         {
           "anchor": {
-            "blob": "ee49199c1174c8d285d33cebbe6375b2c87aef6c",
-            "content": "sha256:79c0d59db6d93b68aa53b2669223d644641ccdc0b40cf63850058ea3bf9c96cb",
+            "blob": "b520c3a78cd4ab7c42e14e4dffdf122a1c563315",
+            "content": "sha256:491f64c08426768394069607b3be0fb9b7d786a7920b9f6f8f01cd6b8d1cf425",
             "locator": {
-              "end": 321,
+              "end": 370,
               "kind": "line_range",
-              "start": 321
+              "start": 370
             },
             "path": "pyproject.toml"
           },
@@ -165,7 +165,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "34e17f298861636a07b44574213d6f2bdbd94246",
+            "blob": "7ba541e5fe2cce94d7fe7f45722aae6c0d3a0235",
             "content": "sha256:c5fd6518a2d5c334ecfc5e958e96bcde80ed2de7f5faca4a6c7538b5a3f98184",
             "locator": {
               "kind": "symbol",

@@ -43,12 +43,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "13ca170bad52685e8caca7967a429b1f4acf71fc",
+            "blob": "c805060078f761250a7c97c276aabe32a5fcbf4b",
             "content": "sha256:02d4c1b7b9aed8051fbe1d5465a8ab5a3e6f2322a9994c54e75c1f1c4dd937c2",
             "locator": {
-              "end": 474,
+              "end": 480,
               "kind": "line_range",
-              "start": 404
+              "start": 410
             },
             "path": "mcp/src/agents_remember/worktrees/sync_transaction_recovery.py"
           },
@@ -56,12 +56,12 @@
         },
         {
           "anchor": {
-            "blob": "13ca170bad52685e8caca7967a429b1f4acf71fc",
+            "blob": "c805060078f761250a7c97c276aabe32a5fcbf4b",
             "content": "sha256:9bdf79f0a04fb919cae29d06ddad576b1c37fc0efd8afd1f82c9e25e788a6b22",
             "locator": {
-              "end": 604,
+              "end": 610,
               "kind": "line_range",
-              "start": 537
+              "start": 543
             },
             "path": "mcp/src/agents_remember/worktrees/sync_transaction_recovery.py"
           },

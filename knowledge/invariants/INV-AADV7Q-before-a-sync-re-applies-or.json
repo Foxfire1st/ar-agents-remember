@@ -1,0 +1,49 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Realized in _stash.py, sync_transaction_authority.py and sync_transaction_recovery.py and proved by the swap test; without it a foreign recorded stash is compared, re-applied and reported restored with no error."
+  },
+  "applicability": "Restoration of parked work and the cancel precheck of a sync whose journal records a parked stash.",
+  "conditions": [
+    "Own means the subject is this side's park message for the journal's task and a contract path that resolves to the journal's, and the first parent is the side's pre-sync head.",
+    "The check runs before the crash-window retention, the already-held proof, the re-apply and any cancel rollback.",
+    "The refusal is a SyncGitProofError naming the recorded entry with its subject and this sync's own entry, or saying the stack holds none."
+  ],
+  "exclusions": [
+    "A recorded commit Git cannot read is left to the existing missing-stash handling.",
+    "An entry written by hand with this sync's message on the same head is not told apart.",
+    "While the journal names another sync's entry no continue or cancel returns the work; the refusal names the way back by hand."
+  ],
+  "id": "INV-AADV7Q",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_sync_stash_ownership.py::test_a_restore_whose_recorded_stash_is_not_its_own_refuses_and_changes_nothing"
+      ],
+      "path": "l78-handoff.json"
+    },
+    "handoffEntry": "BUG-R78@v1 item 3",
+    "leaf": "261112-BUG-L78",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Before a sync re-applies or proves its parked work, and before a cancel moves anything, it checks that the recorded stash is its own (subject is this side's park message for the journal's task and contract, first parent is the side's pre-sync head); on a mismatch it refuses naming the recorded entry and its own entry, re-applies nothing, keeps every stash entry and leaves the journal unchanged.",
+  "supersedes": [],
+  "title": "Restore and cancel refuse a recorded stash this sync did not park",
+  "writer": {
+    "at": "2026-11-30T22:36:03+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L78",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "6a165187-1b29-4575-aa3e-2c0369343be8",
+    "task": "261112-BUG"
+  }
+}

@@ -336,7 +336,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "08778197c16f5cd66490b89bdd80273a08cc42df",
+            "blob": "014e498e91f9f4b99f786496f96a843a2594a264",
             "content": "sha256:056271f4deb8b666d2f45b67c4eafddeeffb39380e30e41e997ff4244a1f8a04",
             "locator": {
               "kind": "symbol",
@@ -353,7 +353,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "08778197c16f5cd66490b89bdd80273a08cc42df",
+            "blob": "014e498e91f9f4b99f786496f96a843a2594a264",
             "content": "sha256:2c88cb7e4ccc6e6f31b85f6737cf90ce462e537c5625002e27cbb567f7f15df2",
             "locator": {
               "kind": "symbol",
@@ -365,7 +365,7 @@
         },
         {
           "anchor": {
-            "blob": "08778197c16f5cd66490b89bdd80273a08cc42df",
+            "blob": "014e498e91f9f4b99f786496f96a843a2594a264",
             "content": "sha256:a66dedf43017f357632ebd53db6a7da972e44024adeed1da988bc30787095c62",
             "locator": {
               "kind": "symbol",
@@ -988,12 +988,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f80913c6c0c03f887222d9ae1b8fb523f2d2844f",
+            "blob": "c0bda114f95657268a5d8cbd7d7e890caa10bd2f",
             "content": "sha256:e669e0d6d224ab2ead67e219cbde590be1a3421836c5127052544722903612f9",
             "locator": {
-              "end": 184,
+              "end": 185,
               "kind": "line_range",
-              "start": 178
+              "start": 179
             },
             "path": "mcp/src/agents_remember/serving/app.py"
           },
@@ -1001,12 +1001,12 @@
         },
         {
           "anchor": {
-            "blob": "f80913c6c0c03f887222d9ae1b8fb523f2d2844f",
+            "blob": "c0bda114f95657268a5d8cbd7d7e890caa10bd2f",
             "content": "sha256:8799ab5f946f88897082b48845edb7765e952ce9b376663a4451f91412100bdf",
             "locator": {
-              "end": 233,
+              "end": 235,
               "kind": "line_range",
-              "start": 227
+              "start": 229
             },
             "path": "mcp/src/agents_remember/serving/app.py"
           },
@@ -1470,12 +1470,12 @@
         },
         {
           "anchor": {
-            "blob": "f80913c6c0c03f887222d9ae1b8fb523f2d2844f",
+            "blob": "c0bda114f95657268a5d8cbd7d7e890caa10bd2f",
             "content": "sha256:6c9f0b508c6761d91dc59b44c289511fb9a5a67eecd54aa2ff8d11addefa7801",
             "locator": {
-              "end": 231,
+              "end": 233,
               "kind": "line_range",
-              "start": 225
+              "start": 227
             },
             "path": "mcp/src/agents_remember/serving/app.py"
           },
@@ -2651,12 +2651,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ee49199c1174c8d285d33cebbe6375b2c87aef6c",
+            "blob": "b520c3a78cd4ab7c42e14e4dffdf122a1c563315",
             "content": "sha256:a45f05c153d1b724bd7bfe5527b5534499d94b58cd5742e0a22db07b37cb65f7",
             "locator": {
-              "end": 377,
+              "end": 371,
               "kind": "line_range",
-              "start": 376
+              "start": 370
             },
             "path": "pyproject.toml"
           },
@@ -3139,12 +3139,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ee49199c1174c8d285d33cebbe6375b2c87aef6c",
+            "blob": "b520c3a78cd4ab7c42e14e4dffdf122a1c563315",
             "content": "sha256:4eaf913583adc97708111cd7ade739a0f30d50b79cfac37e3f8a9d1e36cc0d52",
             "locator": {
-              "end": 322,
+              "end": 316,
               "kind": "line_range",
-              "start": 321
+              "start": 315
             },
             "path": "pyproject.toml"
           },
@@ -3443,7 +3443,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "08778197c16f5cd66490b89bdd80273a08cc42df",
+            "blob": "014e498e91f9f4b99f786496f96a843a2594a264",
             "content": "sha256:056271f4deb8b666d2f45b67c4eafddeeffb39380e30e41e997ff4244a1f8a04",
             "locator": {
               "kind": "symbol",
@@ -3574,12 +3574,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ee49199c1174c8d285d33cebbe6375b2c87aef6c",
+            "blob": "b520c3a78cd4ab7c42e14e4dffdf122a1c563315",
             "content": "sha256:d54efa326c1d4128e0c15e19ae1c2e3f9fb44b9af2c0cfbcfa5bca0306be0494",
             "locator": {
-              "end": 377,
+              "end": 371,
               "kind": "line_range",
-              "start": 363
+              "start": 357
             },
             "path": "pyproject.toml"
           },
@@ -4505,12 +4505,12 @@
         },
         {
           "anchor": {
-            "blob": "f80913c6c0c03f887222d9ae1b8fb523f2d2844f",
+            "blob": "c0bda114f95657268a5d8cbd7d7e890caa10bd2f",
             "content": "sha256:e669e0d6d224ab2ead67e219cbde590be1a3421836c5127052544722903612f9",
             "locator": {
-              "end": 184,
+              "end": 185,
               "kind": "line_range",
-              "start": 178
+              "start": 179
             },
             "path": "mcp/src/agents_remember/serving/app.py"
           },
@@ -4518,12 +4518,12 @@
         },
         {
           "anchor": {
-            "blob": "f80913c6c0c03f887222d9ae1b8fb523f2d2844f",
+            "blob": "c0bda114f95657268a5d8cbd7d7e890caa10bd2f",
             "content": "sha256:0040e48daaeae2e64a9bbd610c309fc149e048df9d9363102a69e8432222bbb4",
             "locator": {
-              "end": 176,
+              "end": 177,
               "kind": "line_range",
-              "start": 170
+              "start": 171
             },
             "path": "mcp/src/agents_remember/serving/app.py"
           },
@@ -5686,40 +5686,17 @@
       ]
     },
     "428": {
-      "note": "Opening brief identity self-check and Paseo plugin `IDENTITY MISMATCH:` turn-end interception forward the verbatim mismatch line directly to the parent without waking the seat. [428]",
+      "note": "Opening brief identity self-check and Paseo plugin `IDENTITY MISMATCH:` turn-end interception forward the verbatim mismatch line directly to the parent without waking the seat.",
       "targets": [
         {
           "anchor": {
-            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
-            "content": "sha256:26aa64613d7dbe6f92ad3f3f232a03335abf21895b01ea6259cab1d0032fbc46",
+            "blob": "8bb66d64687e9b95372e22b9ce82035120634e1f",
+            "content": "sha256:bba3b39f5251b15bb670d979b61c4688206e0f8d40d99bf1687117acce6a18c6",
             "locator": {
-              "end": 2721,
-              "kind": "line_range",
-              "start": 2563
+              "kind": "symbol",
+              "name": "noteTurnEnded"
             },
             "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "62d50f1ffe4dc49949fef12de8be2ee6275ec28d",
-            "content": "sha256:7acff34407a927a358240bbc657b1568a4a839122bf9c9e72859bb7d475e1ca8",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/cli/role_brief_message.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "cb6055b074ff090db41960cb498070113888327f",
-            "content": "sha256:5118cf72fd6930015385ff8c3dafcd696238176062c4b261f57c5c6454081336",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/identity_mismatch.ts"
           },
           "kind": "code"
         }

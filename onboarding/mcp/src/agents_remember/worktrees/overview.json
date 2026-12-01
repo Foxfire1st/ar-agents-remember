@@ -353,12 +353,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "13ca170bad52685e8caca7967a429b1f4acf71fc",
+            "blob": "c805060078f761250a7c97c276aabe32a5fcbf4b",
             "content": "sha256:59c1c4ea48912f2598c838d15805d709585383e3888acabba22ee01281118819",
             "locator": {
-              "end": 109,
+              "end": 110,
               "kind": "line_range",
-              "start": 79
+              "start": 80
             },
             "path": "mcp/src/agents_remember/worktrees/sync_transaction_recovery.py"
           },
@@ -773,12 +773,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "13ca170bad52685e8caca7967a429b1f4acf71fc",
+            "blob": "c805060078f761250a7c97c276aabe32a5fcbf4b",
             "content": "sha256:d74213ca3a35f9ea8fedc15c9e4e70fa2bd9985de2a2135a5ef02a4a6501ce15",
             "locator": {
-              "end": 191,
+              "end": 192,
               "kind": "line_range",
-              "start": 142
+              "start": 143
             },
             "path": "mcp/src/agents_remember/worktrees/sync_transaction_recovery.py"
           },
@@ -786,12 +786,12 @@
         },
         {
           "anchor": {
-            "blob": "13ca170bad52685e8caca7967a429b1f4acf71fc",
+            "blob": "c805060078f761250a7c97c276aabe32a5fcbf4b",
             "content": "sha256:444d17161f68e749e5db42f23b58cd06eecfb7566f09ac3f42dfb4f13f559144",
             "locator": {
-              "end": 495,
+              "end": 501,
               "kind": "line_range",
-              "start": 404
+              "start": 410
             },
             "path": "mcp/src/agents_remember/worktrees/sync_transaction_recovery.py"
           },
@@ -816,7 +816,7 @@
         },
         {
           "anchor": {
-            "blob": "2f5bbf0d8893d7dc486970e9e8874c63ad32d4dc",
+            "blob": "9a7e852ea7920c8d6be14e0266a362655f91e3d2",
             "content": "sha256:36e8e6e3886d04112e9ee640f0ce775ab12ab51e902fa8086f496bd5abdeacf6",
             "locator": {
               "kind": "symbol",
@@ -828,7 +828,7 @@
         },
         {
           "anchor": {
-            "blob": "13ca170bad52685e8caca7967a429b1f4acf71fc",
+            "blob": "c805060078f761250a7c97c276aabe32a5fcbf4b",
             "content": "sha256:4c14ef1128e8d76827f7b5aad6fdd4f416ba99102bb37715a114928c26fcb5a9",
             "locator": {
               "kind": "symbol",
@@ -1461,12 +1461,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "13ca170bad52685e8caca7967a429b1f4acf71fc",
+            "blob": "c805060078f761250a7c97c276aabe32a5fcbf4b",
             "content": "sha256:7926ebf7315e7bd723648ace8311a8f8b0f7d5a3c8d533cc284ee6b8e21bf7ca",
             "locator": {
-              "end": 139,
+              "end": 140,
               "kind": "line_range",
-              "start": 110
+              "start": 111
             },
             "path": "mcp/src/agents_remember/worktrees/sync_transaction_recovery.py"
           },
@@ -2212,12 +2212,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "13ca170bad52685e8caca7967a429b1f4acf71fc",
+            "blob": "c805060078f761250a7c97c276aabe32a5fcbf4b",
             "content": "sha256:72e1daefa7f77ec7c67f11f3c2135bd6b08185a42ccb1e3d6caf76b103dacbc9",
             "locator": {
-              "end": 139,
+              "end": 140,
               "kind": "line_range",
-              "start": 79
+              "start": 80
             },
             "path": "mcp/src/agents_remember/worktrees/sync_transaction_recovery.py"
           },
@@ -2503,12 +2503,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "13ca170bad52685e8caca7967a429b1f4acf71fc",
-            "content": "sha256:d74213ca3a35f9ea8fedc15c9e4e70fa2bd9985de2a2135a5ef02a4a6501ce15",
+            "blob": "c805060078f761250a7c97c276aabe32a5fcbf4b",
+            "content": "sha256:16d9dbfad51d3d48ed7234febafe76993641fd112772fbd2c3c6015625fb254c",
             "locator": {
-              "end": 191,
+              "end": 193,
               "kind": "line_range",
-              "start": 142
+              "start": 144
             },
             "path": "mcp/src/agents_remember/worktrees/sync_transaction_recovery.py"
           },
@@ -2516,12 +2516,12 @@
         },
         {
           "anchor": {
-            "blob": "13ca170bad52685e8caca7967a429b1f4acf71fc",
-            "content": "sha256:72ca72e87fb331527637ded9a601210bf1a02968bd0d9d145894387faec28077",
+            "blob": "c805060078f761250a7c97c276aabe32a5fcbf4b",
+            "content": "sha256:d57164490669f38413798ff8d2ab2f1e15501f8930e89ff4c8bc3e5d80008b99",
             "locator": {
-              "end": 325,
+              "end": 327,
               "kind": "line_range",
-              "start": 236
+              "start": 238
             },
             "path": "mcp/src/agents_remember/worktrees/sync_transaction_recovery.py"
           },
@@ -2529,12 +2529,12 @@
         },
         {
           "anchor": {
-            "blob": "13ca170bad52685e8caca7967a429b1f4acf71fc",
-            "content": "sha256:02d57382c57ea567e0fcccfaba7683fa79d0fb6c3e188093380aa2dcf1e1a1b3",
+            "blob": "c805060078f761250a7c97c276aabe32a5fcbf4b",
+            "content": "sha256:cd5f24b323cf43e17229ab47d2bd65765fd087beae322ddf91046453d73a1cff",
             "locator": {
-              "end": 382,
+              "end": 388,
               "kind": "line_range",
-              "start": 366
+              "start": 367
             },
             "path": "mcp/src/agents_remember/worktrees/sync_transaction_recovery.py"
           },

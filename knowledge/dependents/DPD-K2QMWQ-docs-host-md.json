@@ -1,9 +1,9 @@
 {
   "confirmed": {
-    "codeTree": "7f958d524ac1f26a61fe12c983763dac7323f183",
-    "commit": "37fb79c3280f10ce9a49b5a696d473a5bd8a3ee5",
+    "codeTree": "b8c3ef31118385afb8b744d7f6d137aec3a1ed8c",
+    "commit": "3ecbb52312193fcb4b253afa3d6b315aa823d4de",
     "role": "curator",
-    "statement": "Re-confirmed docs/host.md at the merged DEP master-sync tree 7f958d52 (DEP master over FEA-L1): the host page places the first host install in the Bootstrap launcher view, its Paseo 0.16.2 statements keep that examined-release attribution, and the ACP adapter bytes at the current fixture are anchored where they stand.",
+    "statement": "Re-confirmed docs/host.md at the merged DEP master-sync tree b8c3ef31 (DEP master over main 6aee068c). Re-confirmed docs/host.md at the merged DEP master-sync tree 7f958d52 (DEP master over FEA-L1): the host page places the first host install in the Bootstrap launcher view, its Paseo 0.16.2 statements keep that examined-release attribution, and the ACP adapter bytes at the current fixture are anchored where they stand. Re-read docs/host.md at the leaf 77 candidate: it says the plug-in tells a parent when a role agent's turn ended without a hand-off, which still holds; the plug-in's turn-end log gained a parentLine field the document does not describe and does not contradict. Re-read after sync 3 on master e3019ece: 261130-FEA's changes to the page (starts from the dashboard only, one tool server bound to each start, no harness registration) describe no turn-end line and contradict none of the statements above.",
     "task": "261125-DEP-L16",
     "uncommitted": false
   },
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 31,
+  "revision": 32,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -121,7 +121,7 @@
       "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/selection.ts"
     },
     {
-      "blob": "4955512944a504f1f5ae785bd0dac9de3757abe2",
+      "blob": "7e9e14bb51d024d9427f6b3ee1572f7ce712c4e4",
       "kind": "file",
       "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_log.ts"
     },
@@ -265,17 +265,21 @@
     }
   ],
   "writer": {
-    "at": "2026-12-01T01:41:43+01:00",
+    "at": "2026-12-01T02:31:30+01:00",
     "by": "agent",
-    "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-17",
+    "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-18",
     "effort": "unknown",
-    "harness": "hermes",
-    "model": "opencode-go:deepseek-v4.1-flash",
-    "role": "curator",
-    "seat": "4ee62efa-f33d-400f-85e6-bc9ca24e68e7",
+    "harness": "unknown",
+    "model": "unknown",
+    "role": "unknown",
+    "seat": "unknown",
     "task": "261125-DEP",
     "unknown": {
-      "effort": "the launch receipt does not hold the effort"
+      "effort": "no launch receipt of the caller was found",
+      "harness": "no launch receipt of the caller was found",
+      "model": "no launch receipt of the caller was found",
+      "role": "the write request named no caller",
+      "seat": "the write request named no caller"
     }
   }
 }

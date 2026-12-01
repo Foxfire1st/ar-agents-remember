@@ -3,7 +3,24 @@
   "proves": [
     {
       "anchor": {
-        "blob": "cb3b9f4243e5856d4a5a30813fc27c97c515c489",
+        "blob": "733d15a63fee8d43c13c37916590f5758345eaac",
+        "content": "sha256:acd7030dfc0e6553d4f394bb0da6989bd3d012132ded9689fe207808312d85bf",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_repeated_app_lifetimes_leave_no_changeset_read_threads"
+        }
+      },
+      "facet": "Three complete lifespans of an app with the change-set routes each end with zero changeset-read worker threads, also when no request ran.",
+      "id": "PRF-3W52T3",
+      "invariant": "INV-K7E4TT",
+      "origin": {
+        "handoffEntry": "BUG-R72@v1 item 5 / _BoundedReads deterministic teardown",
+        "leaf": "261112-BUG-L69"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "733d15a63fee8d43c13c37916590f5758345eaac",
         "content": "sha256:a0823ffbd48068b8c6fd2a94d4c5f503d68dff38a97f8017e81f91a76ac23287",
         "locator": {
           "kind": "symbol",
@@ -20,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "cb3b9f4243e5856d4a5a30813fc27c97c515c489",
+        "blob": "733d15a63fee8d43c13c37916590f5758345eaac",
         "content": "sha256:9080b128b77ad7f119255942b413602825731eff58731947f1168d6f48f112a0",
         "locator": {
           "kind": "symbol",
@@ -37,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "cb3b9f4243e5856d4a5a30813fc27c97c515c489",
+        "blob": "733d15a63fee8d43c13c37916590f5758345eaac",
         "content": "sha256:1f84e9636a2f47fdb701938025b3f24b289aa2b23c40349daec33a23870c0b41",
         "locator": {
           "kind": "symbol",
@@ -54,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "cb3b9f4243e5856d4a5a30813fc27c97c515c489",
+        "blob": "733d15a63fee8d43c13c37916590f5758345eaac",
         "content": "sha256:ad3fb13cf791df7da962a6a53e271a8925fc00ef9a90e8c26ba01456499792ce",
         "locator": {
           "kind": "symbol",
@@ -71,7 +88,7 @@
     },
     {
       "anchor": {
-        "blob": "cb3b9f4243e5856d4a5a30813fc27c97c515c489",
+        "blob": "733d15a63fee8d43c13c37916590f5758345eaac",
         "content": "sha256:a0823ffbd48068b8c6fd2a94d4c5f503d68dff38a97f8017e81f91a76ac23287",
         "locator": {
           "kind": "symbol",
@@ -88,7 +105,7 @@
     },
     {
       "anchor": {
-        "blob": "cb3b9f4243e5856d4a5a30813fc27c97c515c489",
+        "blob": "733d15a63fee8d43c13c37916590f5758345eaac",
         "content": "sha256:e09c686343d78b5bc69126cf054f038abdbd3eb2790a3444b8027cce3f920e59",
         "locator": {
           "kind": "symbol",
@@ -107,14 +124,15 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Task/file/master routes retain exact native bytes and conditional responses without repeat Git children.\n\nAnchor: `test_landed_list_file_and_master_reuse_native_bytes_without_git`",
+      "note": "Task/file/master routes retain exact native bytes and conditional responses without repeat Git children.",
       "targets": [
         {
           "anchor": {
-            "blob": "cb3b9f4243e5856d4a5a30813fc27c97c515c489",
-            "content": "sha256:a95376ca1e98cdcbbeaf4d6b1dbbb27a36a8b7037d6c708353ea8e0f3b447059",
+            "blob": "733d15a63fee8d43c13c37916590f5758345eaac",
+            "content": "sha256:a0823ffbd48068b8c6fd2a94d4c5f503d68dff38a97f8017e81f91a76ac23287",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_landed_list_file_and_master_reuse_native_bytes_without_git"
             }
           },
           "kind": "test"
@@ -122,14 +140,15 @@
       ]
     },
     "10": {
-      "note": "Unrelated sibling activity and packed-ref removal preserve relevant cached results.\n\nAnchor: `test_sibling_commit_and_unrelated_packed_ref_removal_keep_other_results`",
+      "note": "Unrelated sibling activity and packed-ref removal preserve relevant cached results.",
       "targets": [
         {
           "anchor": {
-            "blob": "cb3b9f4243e5856d4a5a30813fc27c97c515c489",
-            "content": "sha256:a95376ca1e98cdcbbeaf4d6b1dbbb27a36a8b7037d6c708353ea8e0f3b447059",
+            "blob": "733d15a63fee8d43c13c37916590f5758345eaac",
+            "content": "sha256:61f58475d2533eaa4829040e0da3e63b1667a068a6661ffc2143193423a5db40",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_sibling_commit_and_unrelated_packed_ref_removal_keep_other_results"
             }
           },
           "kind": "test"
@@ -137,14 +156,15 @@
       ]
     },
     "2": {
-      "note": "Working reads detect restored-mtime edits and leave native index bytes and identity unchanged.\n\nAnchor: `test_working_bytes_and_unchanged_poll_then_restored_mtime_edit`",
+      "note": "Working reads detect restored-mtime edits and leave native index bytes and identity unchanged.",
       "targets": [
         {
           "anchor": {
-            "blob": "cb3b9f4243e5856d4a5a30813fc27c97c515c489",
-            "content": "sha256:a95376ca1e98cdcbbeaf4d6b1dbbb27a36a8b7037d6c708353ea8e0f3b447059",
+            "blob": "733d15a63fee8d43c13c37916590f5758345eaac",
+            "content": "sha256:4bc8259a69f4ef687e3f124f7bce8e87de8fe0d0861822b23335647388d38736",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_working_bytes_and_unchanged_poll_then_restored_mtime_edit"
             }
           },
           "kind": "test"
@@ -152,14 +172,15 @@
       ]
     },
     "3": {
-      "note": "Rename/delete/replace/add/index/HEAD/symlink mutations force fresh native equality.\n\nAnchor: `test_working_generation_covers_each_native_input`",
+      "note": "Rename/delete/replace/add/index/HEAD/symlink mutations force fresh native equality.",
       "targets": [
         {
           "anchor": {
-            "blob": "cb3b9f4243e5856d4a5a30813fc27c97c515c489",
-            "content": "sha256:a95376ca1e98cdcbbeaf4d6b1dbbb27a36a8b7037d6c708353ea8e0f3b447059",
+            "blob": "733d15a63fee8d43c13c37916590f5758345eaac",
+            "content": "sha256:1f9a6585925de844d79bec9a60cb2483417dc936fa1972120d425860f0926e52",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_working_generation_covers_each_native_input"
             }
           },
           "kind": "test"
@@ -167,14 +188,15 @@
       ]
     },
     "4": {
-      "note": "Missing commits preserve refusal and later restoration becomes visible.\n\nAnchor: `test_lost_recorded_commit_can_be_restored_after_repeated_refusals`",
+      "note": "A missing commit is not observed on a pair hit; a cold app refuses it, keeps no refusal, and sees the restoration.",
       "targets": [
         {
           "anchor": {
-            "blob": "cb3b9f4243e5856d4a5a30813fc27c97c515c489",
-            "content": "sha256:a95376ca1e98cdcbbeaf4d6b1dbbb27a36a8b7037d6c708353ea8e0f3b447059",
+            "blob": "733d15a63fee8d43c13c37916590f5758345eaac",
+            "content": "sha256:bb882f7bd780674df53919bb548fa8f2e4a7bbcd78eff4fc0108a2d81d9c1586",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_lost_recorded_commit_is_not_observed_on_a_hit_and_a_cold_refusal_recovers"
             }
           },
           "kind": "test"
@@ -182,14 +204,15 @@
       ]
     },
     "5": {
-      "note": "Sidecar appearance/disappearance updates live without rerunning Git.\n\nAnchor: `test_sidecar_presence_stays_live_around_kept_git_list`",
+      "note": "Sidecar appearance/disappearance updates live without rerunning Git.",
       "targets": [
         {
           "anchor": {
-            "blob": "cb3b9f4243e5856d4a5a30813fc27c97c515c489",
-            "content": "sha256:a95376ca1e98cdcbbeaf4d6b1dbbb27a36a8b7037d6c708353ea8e0f3b447059",
+            "blob": "733d15a63fee8d43c13c37916590f5758345eaac",
+            "content": "sha256:bfa808ea0187f61e58c5520bf3e9ca3993c9bdb08daf09b94f85130af188319c",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_sidecar_presence_stays_live_around_kept_git_list"
             }
           },
           "kind": "test"
@@ -201,7 +224,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cb3b9f4243e5856d4a5a30813fc27c97c515c489",
+            "blob": "733d15a63fee8d43c13c37916590f5758345eaac",
             "content": "sha256:1f84e9636a2f47fdb701938025b3f24b289aa2b23c40349daec33a23870c0b41",
             "locator": {
               "kind": "symbol",
@@ -217,7 +240,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cb3b9f4243e5856d4a5a30813fc27c97c515c489",
+            "blob": "733d15a63fee8d43c13c37916590f5758345eaac",
             "content": "sha256:f0aed9919384c4362a04512dbc0dd172eeb1351d7f386aaa5ae51ed6e91c6c45",
             "locator": {
               "kind": "symbol",
@@ -233,7 +256,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cb3b9f4243e5856d4a5a30813fc27c97c515c489",
+            "blob": "733d15a63fee8d43c13c37916590f5758345eaac",
             "content": "sha256:e09c686343d78b5bc69126cf054f038abdbd3eb2790a3444b8027cce3f920e59",
             "locator": {
               "kind": "symbol",
@@ -245,14 +268,15 @@
       ]
     },
     "9": {
-      "note": "Worktree/info/XDG attributes affect committed native results.\n\nAnchor: `test_landed_attributes_use_every_native_source`",
+      "note": "A worktree/info/XDG attribute change is not observed on a commit-pair hit; only a cold app sees it.",
       "targets": [
         {
           "anchor": {
-            "blob": "cb3b9f4243e5856d4a5a30813fc27c97c515c489",
-            "content": "sha256:a95376ca1e98cdcbbeaf4d6b1dbbb27a36a8b7037d6c708353ea8e0f3b447059",
+            "blob": "733d15a63fee8d43c13c37916590f5758345eaac",
+            "content": "sha256:541bfe077c1a82939d011beb3eefb1d5807ca9eeea35ddba9f1daad31b018699",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_landed_attributes_are_not_observed_on_a_pair_hit"
             }
           },
           "kind": "test"

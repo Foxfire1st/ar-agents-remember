@@ -1,0 +1,48 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "It is realized in the scheduler (the pool's shutdown and the lifespan wrapper), in the change-set route registration that installs it, and in the serving app that installs it again after it replaces the lifespan; if the last step is missing, the served app keeps its read workers alive after it ends, which the two named tests detect."
+  },
+  "applicability": "The change-set route family's bounded read pool (`_BoundedReads`) in an app on which `register_changeset_routes` ran, including the serving app that `create_app` builds.",
+  "conditions": [
+    "The app is entered as a lifespan context; the pool's shutdown runs after the wrapped lifespan exits.",
+    "Shutdown closes the pool once, cancels and releases every queued job, sets cancellation on every running job before it joins, and does not join the calling thread.",
+    "A repeated shutdown cancels nothing new and only joins workers that have already exited."
+  ],
+  "exclusions": [
+    "An app that is never entered as a lifespan keeps only the weak-reference finalizer and its garbage-collection timing.",
+    "The admission bound of eight threads and eight pending jobs, which teardown does not change.",
+    "Thread pools of other route families."
+  ],
+  "id": "INV-K7E4TT",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_changeset_cache.py::test_repeated_app_lifetimes_leave_no_changeset_read_threads and mcp/tests/test_changeset_cancellation.py::test_shutdown_cancels_a_running_read_and_joins_every_worker: fail-before on base 757ddbffc ([8, 16, 24] == [0, 0, 0]; running read not cancelled), pass-after; worker report 261112-BUG-L69-worker-359a3705-3bfd-460e-ac2a-cb415c0ac575.md section 3 and Increment 1; reviewer verdicts r1/r2 (PASS on b0a7d872)."
+      ],
+      "path": "261112-BUG-L69-curator-increment1"
+    },
+    "handoffEntry": "BUG-R72@v1 item 5 / _BoundedReads deterministic teardown",
+    "leaf": "261112-BUG-L69",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The change-set read pool closes with its app: shutdown is idempotent, cancels and releases queued reads, cancels running reads before it joins every worker, and returns only after the workers have exited; an app entered as a lifespan calls it when the lifespan ends, and the weak-reference finalizer stays only as the fallback for an app never entered; the eight-thread and eight-pending admission cap is unchanged.",
+  "supersedes": [],
+  "title": "The change-set read pool shuts down with its app and joins its workers",
+  "writer": {
+    "at": "2026-11-30T22:30:39+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L69",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "5897bb45-9262-4404-a9e8-5a099f4cf721",
+    "task": "261112-BUG"
+  }
+}

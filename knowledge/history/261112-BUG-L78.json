@@ -1,0 +1,1329 @@
+{
+  "closed": true,
+  "leaf": "261112-BUG-L78",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-11-30T23:47:08+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "claude",
+      "leaf": "261112-BUG-L78",
+      "model": "claude-opus-5-5",
+      "role": "curator",
+      "seat": "6a165187-1b29-4575-aa3e-2c0369343be8",
+      "task": "261112-BUG"
+    },
+    "reviewer": {
+      "at": "2026-11-30T23:47:08+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "claude",
+      "leaf": "261112-BUG-L78",
+      "model": "claude-opus-5-5",
+      "role": "reviewer",
+      "seat": "282e63b2-a0ad-44b6-8670-c868c7c52783",
+      "task": "261112-BUG"
+    },
+    "round": 2,
+    "tree": "a4ef9b2f66ffda61760c46e681c3e1842148f0ef",
+    "verdictRef": "notes/reports/reviewer/282e63b2-a0ad-44b6-8670-c868c7c52783/261112-BUG-L78-memory-review-r1-verdict.md"
+  },
+  "rows": [
+    {
+      "because": [
+        {
+          "id": "BUG-R78",
+          "packet": "requirements/BUG-R78-v1-two-syncs-in-one-repository-each-park-and-restore-their-own-work.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-0AZE81",
+      "items": [
+        "sha256:d8ebb73bce241fc59e8832f160a379f91807de39249dd9c1cb58521db9b9b48d"
+      ],
+      "reason": "Confirmation renewed at this leaf's candidate (revision raised by the re-recorded links): the document's statements about the files L78 changed still hold; stood-on set unchanged.",
+      "revision": 21,
+      "subject": "DPD-9K25G8"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "18831d9a8ea31fe87efc073d57cb81097f1c4a01",
+            "content": "sha256:86cbb8a8a61e16ed437a24129dcb3b085836fbed93c9f6549f4cc5ca62772e6d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/__init__.py"
+          },
+          "before": {
+            "blob": "f210a63c087b81ef18169dc48a9c0d1e1a734442",
+            "content": "sha256:66efd61cac2438615d12a98868681b882ff9e3f5212ad99a7ef5cb9a9a21c3a0",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/__init__.py"
+          },
+          "id": "RLZ-3ZBGM7"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-1XCRR8",
+      "items": [
+        "sha256:d4d4afd118979cf2ac5821d2497f14458373e40fc7a6de9dfe5d2efe2bd96b13"
+      ],
+      "reason": "The facade's file anchor moved because three ownership names were added to its exports; it still publishes the merge and base owners the debt answer is built from.",
+      "revision": 1,
+      "subject": "INV-033XSD"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c805060078f761250a7c97c276aabe32a5fcbf4b",
+            "content": "sha256:cd5f24b323cf43e17229ab47d2bd65765fd087beae322ddf91046453d73a1cff",
+            "locator": {
+              "kind": "symbol",
+              "name": "_precheck_cancel_sides"
+            },
+            "path": "mcp/src/agents_remember/worktrees/sync_transaction_recovery.py"
+          },
+          "before": {
+            "blob": "13ca170bad52685e8caca7967a429b1f4acf71fc",
+            "content": "sha256:02d57382c57ea567e0fcccfaba7683fa79d0fb6c3e188093380aa2dcf1e1a1b3",
+            "locator": {
+              "kind": "symbol",
+              "name": "_precheck_cancel_sides"
+            },
+            "path": "mcp/src/agents_remember/worktrees/sync_transaction_recovery.py"
+          },
+          "id": "RLZ-8GMPRJ"
+        },
+        {
+          "after": {
+            "blob": "bea8faa2a933b6a4244cde10186802a507efd1ec",
+            "content": "sha256:a785390c945231d744bae20382cf17f5156f13eaca26dae7b0cef6f9eef738f6",
+            "locator": {
+              "kind": "symbol",
+              "name": "restore_parked_wip"
+            },
+            "path": "mcp/src/agents_remember/worktrees/sync_transaction_authority.py"
+          },
+          "before": {
+            "blob": "a97e2f2ffff5af2f9a27813fb81ad88400e499fa",
+            "content": "sha256:24779f813bd8290b1748e51b97be0fca07d3572973add82c75462be577077837",
+            "locator": {
+              "kind": "symbol",
+              "name": "restore_parked_wip"
+            },
+            "path": "mcp/src/agents_remember/worktrees/sync_transaction_authority.py"
+          },
+          "id": "RLZ-RFN5TT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-3ZQ2NY",
+      "items": [
+        "sha256:b50157e41012480185691690218a87121e3c15c0a1016398b816c37edc04acdc"
+      ],
+      "reason": "restore_parked_wip and _precheck_cancel_sides now first check that the recorded stash is this sync's own park; that refusal writes no journal, so a repeated call answers the same, which this rule states.",
+      "revision": 2,
+      "subject": "INV-YVP7RQ"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-4AJH2J",
+      "items": [
+        "sha256:b77aaebed59b8156c0169177d3ecc64d9d1b31ddbf117eef3d1e3ae19f5119b8"
+      ],
+      "reason": "Overview states that restoration and cancellation rest on an own-park recorded stash and no step reads the shared top.",
+      "sources": [
+        {
+          "blob": "18831d9a8ea31fe87efc073d57cb81097f1c4a01",
+          "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/__init__.py"
+        },
+        {
+          "blob": "31b360012aac4b23caba9e3c097e6f5ae55c06ce",
+          "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/_stash.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/sync_transaction_git/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-4BRAZS",
+      "items": [
+        "sha256:75c7773493a260b4cce7d66c86b694412e297dcebf3dffd5b92cf97e4a27a8e0"
+      ],
+      "reason": "Card states that restore_parked_wip checks own-park identity first.",
+      "sources": [
+        {
+          "blob": "bea8faa2a933b6a4244cde10186802a507efd1ec",
+          "path": "mcp/src/agents_remember/worktrees/sync_transaction_authority.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/sync_transaction_authority.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-4H6K5Q",
+      "items": [
+        "sha256:3f91d57dec089eadac48348c103a340f844e95707efe2baaea2cc3c72af9f90f"
+      ],
+      "reason": "Card states that the cancel precheck refuses a foreign recorded stash before rollback and that the way back is by hand.",
+      "sources": [
+        {
+          "blob": "c805060078f761250a7c97c276aabe32a5fcbf4b",
+          "path": "mcp/src/agents_remember/worktrees/sync_transaction_recovery.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/sync_transaction_recovery.py"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R78",
+          "packet": "requirements/BUG-R78-v1-two-syncs-in-one-repository-each-park-and-restore-their-own-work.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-4Q6XX5",
+      "items": [
+        "sha256:1500ec8cc7c675ce47e31dc91a5580c1a96793f6b4d92364729c0b2a67d59b10"
+      ],
+      "reason": "Confirmation renewed at this leaf's candidate (revision raised by the re-recorded links): the document's statements about the files L78 changed still hold; stood-on set unchanged.",
+      "revision": 39,
+      "subject": "DPD-ZMQ523"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-5YH9NP",
+      "items": [
+        "sha256:43b50420de2951c8f2e14220ae9b9dc916ddc0860a8b7e9e75151550f627d278"
+      ],
+      "reason": "New card for the stash-ownership tests: interleaved parks, swapped journal, parallel recoveries, moved-stack drop, applied-undropped refusal.",
+      "sources": [
+        {
+          "blob": "c53cbd513ed11b3a3143d5bd8906fecb90c33b1d",
+          "path": "mcp/tests/test_sync_stash_ownership.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_sync_stash_ownership.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "202d5fe8268d769d6f58a13779dfb9d736948bc2",
+            "content": "sha256:c89778810acfc321aae9eeb6134a2a72476fab438585ab58d42dc0be6cbc2cf7",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_landing_commit_check"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/landing_commit_check.py"
+          },
+          "before": {
+            "blob": "de0a8a0b0119a78dd5df51e3d24f2f84b65b0b0f",
+            "content": "sha256:384628672694f66ba4179c87d7896a820fbdc3b50276ad7220a5da0a891dde49",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_landing_commit_check"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/landing_commit_check.py"
+          },
+          "id": "RLZ-NKKQHN"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-69XDHX",
+      "items": [
+        "sha256:cc022eabd5794b270e320cfbda4aa25eef8c4c77c2893bf6662e0f6f9c302f7b"
+      ],
+      "reason": "run_landing_commit_check's docstring now says an unproven stash entry is named, not touched; it still runs the actual pre-commit hook on the exact staged tree and records the tree-bound fact.",
+      "revision": 5,
+      "subject": "INV-2Q8RPR"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-6P80GJ",
+      "items": [
+        "sha256:e93f08c2479a864d5625c1c4ada16e85b4b2c88e0144f7e528c55d9017e740f2"
+      ],
+      "reason": "Catalog totals updated to 715 unit-regression and 869 distinct modules; catalog anchors re-authored through the diff.",
+      "sources": [
+        {
+          "blob": "eb29f7df942fe23b41907bed80f8bb866ac91711",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        },
+        {
+          "blob": "634e12133ddab010c1d81bec2cfe78ee82326179",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        },
+        {
+          "blob": "c53cbd513ed11b3a3143d5bd8906fecb90c33b1d",
+          "path": "mcp/tests/test_sync_stash_ownership.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-6ZGA6Y",
+      "items": [
+        "sha256:7b13e9951cf6e21b7b8f11b236ee6a165b640edbf8e77953293e824956ed982c"
+      ],
+      "reason": "Removes the stack-top helpers (_stash_top, _stash_message, _stash_entry_is_ours) that the recovery no longer uses; the recovery rule is INV-ZZ9R1B.",
+      "subject": "hunk:sha256:7b13e9951cf6e21b7b8f11b236ee6a165b640edbf8e77953293e824956ed982c"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-78DPD4",
+      "items": [
+        "sha256:1d2a8a0b86061a7510ab54a701169e984d7b10931d37f1921a3e5abe699c9cd9"
+      ],
+      "reason": "Card states the stash baseline, the sibling recovery module and the stash-left/stash-undropped refusals.",
+      "sources": [
+        {
+          "blob": "202d5fe8268d769d6f58a13779dfb9d736948bc2",
+          "path": "mcp/src/agents_remember/worktrees/modules/landing_commit_check.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/modules/landing_commit_check.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-7CANSG",
+      "items": [
+        "sha256:ad5932fe54b7551b8d0d4a0c3fa6817319490e4080394a6c5ca85bd6a67efaad"
+      ],
+      "reason": "Same shared UNHASHABLE_BLOB constant in worktree_blob_map's per-file fallback; no behaviour change.",
+      "subject": "hunk:sha256:ad5932fe54b7551b8d0d4a0c3fa6817319490e4080394a6c5ca85bd6a67efaad"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-7DAVZ9",
+      "items": [
+        "sha256:cbdb543982e093c8e9396aff62743e47f8954866fd502059ec06c559eb185e77"
+      ],
+      "reason": "Import of require_own_parked_stash; the call it enables is a realization of INV-AADV7Q.",
+      "subject": "hunk:sha256:cbdb543982e093c8e9396aff62743e47f8954866fd502059ec06c559eb185e77"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R78",
+          "packet": "requirements/BUG-R78-v1-two-syncs-in-one-repository-each-park-and-restore-their-own-work.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "covers": [],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-7PJ92M",
+      "items": [
+        "sha256:1997bb11249d422acb015565a31e3bb7c517c254472e3fed2c16d9666f13d775"
+      ],
+      "reason": "The proof compared the recorded stash with the worktree, so a foreign recorded entry passed; statement and conditions now require the own-park check before the proof reads the recorded stash. Realizations and proofs unchanged. Evidence (L78 C-1): mcp/tests/test_sync_stash_ownership.py::test_a_restore_whose_recorded_stash_is_not_its_own_refuses_and_changes_nothing",
+      "revision": 3,
+      "subject": "INV-70577K"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-8A84Z0",
+      "items": [
+        "sha256:e80ca1ddc12cf3fa60aff3baaf7c79952ca136b575fcc8b5eee55dc6a3e87763"
+      ],
+      "reason": "Removes the module-local gate message constant, now GATE_STASH_MESSAGE_SUFFIX in the recovery module.",
+      "subject": "hunk:sha256:e80ca1ddc12cf3fa60aff3baaf7c79952ca136b575fcc8b5eee55dc6a3e87763"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-8Q1P5P",
+      "items": [
+        "sha256:0698daf8e55e37ef0411c5aaf9409e9269432bdf209742dcbef6abbc2c5954db"
+      ],
+      "reason": "worktree_blob_map now uses the shared UNHASHABLE_BLOB constant from the recovery module; same marker value, no behaviour change.",
+      "subject": "hunk:sha256:0698daf8e55e37ef0411c5aaf9409e9269432bdf209742dcbef6abbc2c5954db"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-93PN56",
+      "items": [
+        "sha256:1f64b88e672021ca92de84705c4d8d8f97a37be0d9bd714e62aa75b6394c055e"
+      ],
+      "reason": "Three ownership exports added; the facade still re-exports qualified owners and implements nothing. Anchors refreshed only.",
+      "sources": [
+        {
+          "blob": "18831d9a8ea31fe87efc073d57cb81097f1c4a01",
+          "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/__init__.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/sync_transaction_git/__init__.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-C018S2",
+      "items": [
+        "sha256:2eb0ae419b212616cfb7da811b6069adf14f9337b4751e809955ce21ed246144"
+      ],
+      "reason": "New card for the commit-named stash helper and its per-repository drop lock.",
+      "sources": [
+        {
+          "blob": "ae9e9e4d7e33c7702cd406260bab3e25d080edc1",
+          "path": "mcp/src/agents_remember/worktrees/modules/git_stash.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/modules/git_stash.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-CXVCMV",
+      "items": [
+        "sha256:dad9444f318a0e25a931de91f8f1b0597378d4cde361adb5633ee688e1d181a8"
+      ],
+      "reason": "New card for the commit-check isolation recovery that takes back only its own run's entry.",
+      "sources": [
+        {
+          "blob": "02d354301132eed5e6a42142c2c2089eacaa2af2",
+          "path": "mcp/src/agents_remember/worktrees/modules/commit_check_isolation_stash.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/modules/commit_check_isolation_stash.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "634e12133ddab010c1d81bec2cfe78ee82326179",
+            "content": "sha256:1a317a30c7aa523ea940db715045d5e404870cdaf895718af6acf5d513d9e1fa",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "74a0d5cada2818b5d0464dbd8856979e2809aeff",
+            "content": "sha256:9016de6d905449e1b81f5115673bf1555995337d4ac5b00f5eeb024379b0d1ce",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BNMQ79"
+        },
+        {
+          "after": {
+            "blob": "eb29f7df942fe23b41907bed80f8bb866ac91711",
+            "content": "sha256:6de1ebc75b638c4dbf2d2edf32432025ca55a2f38ac91f269e3ec4c96b268c5b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "3d3437c37f30d948a692ebc9810e9c4f1695d716",
+            "content": "sha256:a3e3cf321fbcc7f99eec47103709023618c173427c56505273c9b00c896fe840",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-GEMVNE"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-DTQA2R",
+      "items": [
+        "sha256:ad4fd1e520e7f1281e29e8f31fe87fcb4394de40c1502b67ecff47bd852002ae"
+      ],
+      "reason": "Both catalogs gained one consumer row for the new stash-ownership test; they still list the provider-limit and held-delivery modules this rule names. Rechecked at revision 11 (L76's agent waits): that revision does not touch these catalog realizations.",
+      "revision": 11,
+      "subject": "INV-1ZKP4R"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-DVBD5H",
+      "items": [
+        "sha256:52f3b9f0b348a0d76a1e81e28ec6d766c409748d62c6afab8aaa58dc9fc0d4e3",
+        "sha256:8497d5017f2947b04f72f48da97d74180b0bb9c090ec1863ba865d26bd4dafdf",
+        "sha256:dc0a38db25163e0a1a9fbb0261064912ce3123428c0f0339a73adbc5b1fe3ed5",
+        "sha256:dd6c46bdffbf6bf752389dc0f688985939a7a005a6c3da7cc3ed443a2cb0912a"
+      ],
+      "reason": "Card states that orphan adoption reads by listed commit and shares the park message.",
+      "sources": [
+        {
+          "blob": "4053c8ad068563228d073f161aa2cc77321142bc",
+          "path": "mcp/src/agents_remember/worktrees/sync_transaction_parking.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/sync_transaction_parking.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-DYDTFY",
+      "items": [
+        "sha256:ab40425ef7a08e3ed713ed26ac0a2721229c52d781da536048d2b58c25f25f79"
+      ],
+      "reason": "Overview names git_stash.py and commit_check_isolation_stash.py; a stray [102] citation on an unrelated start-helpers account was removed.",
+      "sources": [
+        {
+          "blob": "02d354301132eed5e6a42142c2c2089eacaa2af2",
+          "path": "mcp/src/agents_remember/worktrees/modules/commit_check_isolation_stash.py"
+        },
+        {
+          "blob": "ae9e9e4d7e33c7702cd406260bab3e25d080edc1",
+          "path": "mcp/src/agents_remember/worktrees/modules/git_stash.py"
+        },
+        {
+          "blob": "202d5fe8268d769d6f58a13779dfb9d736948bc2",
+          "path": "mcp/src/agents_remember/worktrees/modules/landing_commit_check.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/modules/overview"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R78",
+          "packet": "requirements/BUG-R78-v1-two-syncs-in-one-repository-each-park-and-restore-their-own-work.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-GHPXSF",
+      "items": [
+        "sha256:ee0be7158ccc3e13fedd07b3bec7928d5b24e516d85ed5ef03f8d998bb5d130f"
+      ],
+      "reason": "Confirmation renewed at this leaf's candidate (revision raised by the re-recorded links): the document's statements about the files L78 changed still hold; stood-on set unchanged.",
+      "revision": 11,
+      "subject": "DPD-9F0Q8G"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-HGWDNN",
+      "items": [
+        "sha256:577575b07ad60064d4a4af87f8276f12a1d9abdbf1fdf5f8d41b0e244418726c",
+        "sha256:70dadf46170b4995acd81462a44d1ba6b064888c217d509a0432f6fb9ed21f44",
+        "sha256:ecee4f5db78294d6ab4f0deb93cbd1b36a15887c8f5f89dc27de042c1dad3cc7"
+      ],
+      "reason": "Card states the park's own-entry proof, the restore/cancel ownership check and drop by commit.",
+      "sources": [
+        {
+          "blob": "31b360012aac4b23caba9e3c097e6f5ae55c06ce",
+          "path": "mcp/src/agents_remember/worktrees/sync_transaction_git/_stash.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/sync_transaction_git/_stash.py"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R78",
+          "packet": "requirements/BUG-R78-v1-two-syncs-in-one-repository-each-park-and-restore-their-own-work.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-J6YHYM",
+      "items": [
+        "sha256:50eb4542e345fe3c67d4341ddfe4e0309a066a13113336c6ee6404b3bea7cbcb"
+      ],
+      "reason": "Confirmation renewed at this leaf's candidate (revision raised by the re-recorded links): the document's statements about the files L78 changed still hold; stood-on set unchanged.",
+      "revision": 54,
+      "subject": "DPD-ZT8YY7"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-2Q8RPR",
+          "revision": 5
+        },
+        {
+          "id": "INV-3BGCAT",
+          "revision": 2
+        },
+        {
+          "id": "INV-3FA4VG",
+          "revision": 1
+        },
+        {
+          "id": "INV-5JEN5D",
+          "revision": 1
+        },
+        {
+          "id": "INV-6DFQ9P",
+          "revision": 3
+        },
+        {
+          "id": "INV-78GNBA",
+          "revision": 2
+        },
+        {
+          "id": "INV-9CSYZS",
+          "revision": 1
+        },
+        {
+          "id": "INV-HAQRFD",
+          "revision": 1
+        },
+        {
+          "id": "INV-KSJZS0",
+          "revision": 1
+        },
+        {
+          "id": "INV-M0J963",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-JFB6C4",
+      "items": [
+        "sha256:c8269efe450443aab9db687b248fa2735bf88d5266e4d8aa5de2216c87a4611c"
+      ],
+      "reason": "Reached only through INV-2Q8RPR's moved anchor; which pair a landing admits is unchanged.",
+      "revision": 3,
+      "subject": "FAM-NQQP2T"
+    },
+    {
+      "disposition": "changed",
+      "effect": "strengthen",
+      "examined": [
+        {
+          "id": "INV-04KNZY",
+          "revision": 1
+        },
+        {
+          "id": "INV-2FMHMB",
+          "revision": 1
+        },
+        {
+          "id": "INV-70577K",
+          "revision": 3
+        },
+        {
+          "id": "INV-83SQ72",
+          "revision": 1
+        },
+        {
+          "id": "INV-AADV7Q",
+          "revision": 1
+        },
+        {
+          "id": "INV-JZRBBJ",
+          "revision": 2
+        },
+        {
+          "id": "INV-MS6H65",
+          "revision": 1
+        },
+        {
+          "id": "INV-T46B5W",
+          "revision": 3
+        },
+        {
+          "id": "INV-YVP7RQ",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-JG8G08",
+      "items": [
+        "sha256:aef58c4816313e8ace5be5ad49195ee8e5a7294042a7d9f80fdd38ee9794a055"
+      ],
+      "reason": "Guarantee now opens with own-park identity; the park, restore/cancel ownership and drop-by-commit rules join as members. Routes unchanged: every new realization lies under mcp/src/agents_remember/worktrees.",
+      "revision": 3,
+      "subject": "FAM-1SEJYW"
+    },
+    {
+      "considered": [
+        "FAM-1SEJYW",
+        "FAM-61DY2V",
+        "FAM-NQQP2T"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-KCX4ZH",
+      "items": [
+        "sha256:552f7902d907bbd6a8db48da0f5f32145cfd5248e51e2456aecce3602cc9ab03"
+      ],
+      "reason": "The commit check's isolation recovery guards hook-run isolation at publication, not sync parked work; the gated-publication families judge hook admission and the landed pair, which this rule does not change.",
+      "revision": 1,
+      "subject": "membership:INV-ZZ9R1B"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R78",
+          "packet": "requirements/BUG-R78-v1-two-syncs-in-one-repository-each-park-and-restore-their-own-work.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "covers": [],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-KE91G9",
+      "items": [
+        "sha256:721bf96bd95b6bc15e993c9b8ff2dcc93f67a88355bc3247f2eafc97c800ce4b"
+      ],
+      "reason": "The cancel precheck now refuses a journal naming another sync's stash instead of re-applying that sync's work as this one's; one exclusion added, since restoring exactly as parked never held for a foreign recorded entry. That state has no product way out, which MIK-R61 rule 12 otherwise excludes; reported to the Manager. Evidence (L78 C-2): mcp/tests/test_sync_stash_ownership.py::test_a_restore_whose_recorded_stash_is_not_its_own_refuses_and_changes_nothing",
+      "revision": 3,
+      "subject": "INV-T46B5W"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-KTN96C",
+      "items": [
+        "sha256:7826f4abe2ca6351cb497ae1d601d46fc0b7bf2ff496271b67d85a42701cc8e1"
+      ],
+      "reason": "Overview states how the park identifies its entry and the restore/cancel refusal of a foreign one.",
+      "sources": [
+        {
+          "blob": "bea8faa2a933b6a4244cde10186802a507efd1ec",
+          "path": "mcp/src/agents_remember/worktrees/sync_transaction_authority.py"
+        },
+        {
+          "blob": "4053c8ad068563228d073f161aa2cc77321142bc",
+          "path": "mcp/src/agents_remember/worktrees/sync_transaction_parking.py"
+        },
+        {
+          "blob": "c805060078f761250a7c97c276aabe32a5fcbf4b",
+          "path": "mcp/src/agents_remember/worktrees/sync_transaction_recovery.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/overview"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-0T84PZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-0XMNQZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-2Q8RPR",
+          "revision": 5
+        },
+        {
+          "id": "INV-49E649",
+          "revision": 5
+        },
+        {
+          "id": "INV-656CYW",
+          "revision": 2
+        },
+        {
+          "id": "INV-89A5AN",
+          "revision": 1
+        },
+        {
+          "id": "INV-9ZBTVA",
+          "revision": 1
+        },
+        {
+          "id": "INV-ANKPPE",
+          "revision": 1
+        },
+        {
+          "id": "INV-BEYEV2",
+          "revision": 1
+        },
+        {
+          "id": "INV-D2HZQ8",
+          "revision": 2
+        },
+        {
+          "id": "INV-FYZQK0",
+          "revision": 1
+        },
+        {
+          "id": "INV-G0Y4VR",
+          "revision": 2
+        },
+        {
+          "id": "INV-GSEMMW",
+          "revision": 3
+        },
+        {
+          "id": "INV-HR2JKQ",
+          "revision": 1
+        },
+        {
+          "id": "INV-HWAWFT",
+          "revision": 5
+        },
+        {
+          "id": "INV-KTMBMN",
+          "revision": 1
+        },
+        {
+          "id": "INV-MS9BMJ",
+          "revision": 4
+        },
+        {
+          "id": "INV-N5RBFK",
+          "revision": 1
+        },
+        {
+          "id": "INV-WC2EYG",
+          "revision": 1
+        },
+        {
+          "id": "INV-WV1YQE",
+          "revision": 3
+        },
+        {
+          "id": "INV-XN0FG8",
+          "revision": 3
+        },
+        {
+          "id": "INV-YZ45D7",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZGFZXT",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-NCQ2BP",
+      "items": [
+        "sha256:693614bf920d94eabefa627bb2fd720aaf1e5804c98dcbd17bca7f8db0c922b1"
+      ],
+      "reason": "Reached only through INV-2Q8RPR's moved anchor; the hook still runs on the exact judged tree before any ref moves, and the stash recovery changes no publication admission.",
+      "revision": 8,
+      "subject": "FAM-61DY2V"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-RV36DY",
+      "items": [
+        "sha256:4dc1e8de086da826fa62f968242c67c737359456c5b636f749ae57ae293a363c"
+      ],
+      "reason": "Removes the module-local unhashable marker, now the shared UNHASHABLE_BLOB constant.",
+      "subject": "hunk:sha256:4dc1e8de086da826fa62f968242c67c737359456c5b636f749ae57ae293a363c"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-RVFR51",
+      "items": [
+        "sha256:62e811ae299dbb906ccff8b342125a7133af35622245eb7b7fd262d35483b5e9"
+      ],
+      "reason": "Same shared UNHASHABLE_BLOB constant in worktree_blob_map's batch path; no behaviour change.",
+      "subject": "hunk:sha256:62e811ae299dbb906ccff8b342125a7133af35622245eb7b7fd262d35483b5e9"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R78",
+          "packet": "requirements/BUG-R78-v1-two-syncs-in-one-repository-each-park-and-restore-their-own-work.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-TJY4C4",
+      "items": [
+        "sha256:ec680eece5f02fe672ba34a2cb225c049d89dc8bbe9aa8a10bccdfb8bf30b0c5"
+      ],
+      "reason": "Confirmation renewed at this leaf's candidate (revision raised by the re-recorded links): the document's statements about the files L78 changed still hold; stood-on set unchanged.",
+      "revision": 6,
+      "subject": "DPD-6ZHCCN"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "634e12133ddab010c1d81bec2cfe78ee82326179",
+            "content": "sha256:1a317a30c7aa523ea940db715045d5e404870cdaf895718af6acf5d513d9e1fa",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "74a0d5cada2818b5d0464dbd8856979e2809aeff",
+            "content": "sha256:9016de6d905449e1b81f5115673bf1555995337d4ac5b00f5eeb024379b0d1ce",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-XQXYDT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-TT2RWG",
+      "items": [
+        "sha256:18c3134ff80f4a7eebd2a4d4e964fe4fe6c49aa9057e095c641a3c8756f193a3"
+      ],
+      "reason": "The lane catalog gained one existing test module; it still lists only modules that exist on this tree.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-VFT45D",
+      "items": [
+        "sha256:39ca658dae43b65ce44a8db5348915b671116d1354afff6c2da39eb90f8ff9bc"
+      ],
+      "reason": "Import of require_own_parked_stash; the call it enables is a realization of INV-AADV7Q.",
+      "subject": "hunk:sha256:39ca658dae43b65ce44a8db5348915b671116d1354afff6c2da39eb90f8ff9bc"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "eb29f7df942fe23b41907bed80f8bb866ac91711",
+            "content": "sha256:6de1ebc75b638c4dbf2d2edf32432025ca55a2f38ac91f269e3ec4c96b268c5b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "3d3437c37f30d948a692ebc9810e9c4f1695d716",
+            "content": "sha256:a3e3cf321fbcc7f99eec47103709023618c173427c56505273c9b00c896fe840",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-8RHQED"
+        },
+        {
+          "after": {
+            "blob": "634e12133ddab010c1d81bec2cfe78ee82326179",
+            "content": "sha256:1a317a30c7aa523ea940db715045d5e404870cdaf895718af6acf5d513d9e1fa",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "74a0d5cada2818b5d0464dbd8856979e2809aeff",
+            "content": "sha256:9016de6d905449e1b81f5115673bf1555995337d4ac5b00f5eeb024379b0d1ce",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-MC12B0"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-W5YRDN",
+      "items": [
+        "sha256:9c45dcb2b5afb4eb1cfa744a350a22a0372e15ec4c9336d90600785d0aa5c13a"
+      ],
+      "reason": "Both catalogs gained the new module's registrations without duplicate identity; the exact consumer sets remain current.",
+      "revision": 3,
+      "subject": "INV-H1BCMX"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-W9MB84",
+      "items": [
+        "sha256:24525506b5077231b959f58befd9a6c8e8199a2ce57c7e11076b7388e7149bb1"
+      ],
+      "reason": "One consumer row added in two artifacts; card sentences stay true. Anchors re-authored through the diff only.",
+      "sources": [
+        {
+          "blob": "eb29f7df942fe23b41907bed80f8bb866ac91711",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/evidence-lifecycle.toml"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "202d5fe8268d769d6f58a13779dfb9d736948bc2",
+            "content": "sha256:4702fba49c16c4c71e7cb11b39e002f839be8f4c0ae2359b2b22c2a512411fcf",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_checked"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/landing_commit_check.py"
+          },
+          "before": {
+            "blob": "de0a8a0b0119a78dd5df51e3d24f2f84b65b0b0f",
+            "content": "sha256:e1f0d69e8a2163f9b256e8987ea6e682c0d1229627242de39882cd21d6c8f7e1",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_checked"
+            },
+            "path": "mcp/src/agents_remember/worktrees/modules/landing_commit_check.py"
+          },
+          "id": "RLZ-4SG2MF"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-XZ2NT2",
+      "items": [
+        "sha256:f52597a49fbae04b846b8d4787f5ba58f372f8ab766db1a2d5063059f791abd6"
+      ],
+      "reason": "_run_checked now records a stash baseline instead of the stack top; it still delegates the bounded hook run to commit_check_process with closeout's arguments and verdicts.",
+      "revision": 1,
+      "subject": "INV-RMEPCX"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R78",
+          "packet": "requirements/BUG-R78-v1-two-syncs-in-one-repository-each-park-and-restore-their-own-work.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-YSPA0D",
+      "items": [
+        "sha256:c77570419eb8354c5605075da2ef58acc03587549c18427f64be6f29d3f45d7b"
+      ],
+      "reason": "Confirmation renewed at this leaf's candidate (revision raised by the re-recorded links): the document's statements about the files L78 changed still hold; stood-on set unchanged.",
+      "revision": 37,
+      "subject": "DPD-78737N"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "634e12133ddab010c1d81bec2cfe78ee82326179",
+            "content": "sha256:1a317a30c7aa523ea940db715045d5e404870cdaf895718af6acf5d513d9e1fa",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "74a0d5cada2818b5d0464dbd8856979e2809aeff",
+            "content": "sha256:9016de6d905449e1b81f5115673bf1555995337d4ac5b00f5eeb024379b0d1ce",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BJ41EY"
+        },
+        {
+          "after": {
+            "blob": "eb29f7df942fe23b41907bed80f8bb866ac91711",
+            "content": "sha256:6de1ebc75b638c4dbf2d2edf32432025ca55a2f38ac91f269e3ec4c96b268c5b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "3d3437c37f30d948a692ebc9810e9c4f1695d716",
+            "content": "sha256:a3e3cf321fbcc7f99eec47103709023618c173427c56505273c9b00c896fe840",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-H44S0N"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-ZEJ7W0",
+      "items": [
+        "sha256:4b50b7b831f3ed8d1ae03f35f354534b062feac99376c27f04de7ea2e2dceb85"
+      ],
+      "reason": "Both catalogs gained one consumer row for the new test; they still list the outside-scratch and start-preview modules.",
+      "revision": 1,
+      "subject": "INV-T8672G"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ZPT3QQ",
+      "items": [
+        "sha256:610f65cbc1328322ca6f9a89afa86fe40a25e32d90ea61c2957dd7c7e3359d9b"
+      ],
+      "reason": "Imports of the recovery module's names; the rule lives in commit_check_isolation_stash.py and its callers here.",
+      "subject": "hunk:sha256:610f65cbc1328322ca6f9a89afa86fe40a25e32d90ea61c2957dd7c7e3359d9b"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ZT9GZS",
+      "items": [
+        "sha256:8e46b8920913a7ea3cedcc64753a6f2a7a9a138f7860d9ebcb29460bd4818a5c"
+      ],
+      "reason": "Catalog totals updated to 715 unit-regression and 869 modules; anchors re-authored through the diff.",
+      "sources": [
+        {
+          "blob": "634e12133ddab010c1d81bec2cfe78ee82326179",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test-evidence-lanes.toml"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:42f1fa41e52b9baaac7c672a2fa628c985ee46f42e5fbfd50c6e580341a68d1a",
+      "record": "DPD-6ZHCCN",
+      "revision": 6,
+      "writer": {
+        "at": "2026-11-30T23:39:00+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L78",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "6a165187-1b29-4575-aa3e-2c0369343be8",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:fedfa842bce50429953f105f1879438015e70936f0b0458a7c37188231fdc205",
+      "record": "DPD-78737N",
+      "revision": 37,
+      "writer": {
+        "at": "2026-11-30T23:39:00+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L78",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "6a165187-1b29-4575-aa3e-2c0369343be8",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:826ab4832c701c883bd9ffcdc4fe2234dae4b2a7acfa33e4b4f27fc84b566018",
+      "record": "DPD-9F0Q8G",
+      "revision": 11,
+      "writer": {
+        "at": "2026-11-30T23:39:00+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L78",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "6a165187-1b29-4575-aa3e-2c0369343be8",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:8a9a5df711a1f0f67f8404273d6971a2697ed242903e1dbaec5840d380563a46",
+      "record": "DPD-9K25G8",
+      "revision": 21,
+      "writer": {
+        "at": "2026-11-30T23:39:00+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L78",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "6a165187-1b29-4575-aa3e-2c0369343be8",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:3fb0a7971e4dc34c3bbe3abf3e683a516e988e9ed837ae7cbfc1c86c57d7484f",
+      "record": "DPD-ZMQ523",
+      "revision": 39,
+      "writer": {
+        "at": "2026-11-30T23:39:00+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L78",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "6a165187-1b29-4575-aa3e-2c0369343be8",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:c8018355a01f610562cbb8163767fdd571a797a88f80369438af77afca367059",
+      "record": "DPD-ZT8YY7",
+      "revision": 54,
+      "writer": {
+        "at": "2026-11-30T23:39:00+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L78",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "6a165187-1b29-4575-aa3e-2c0369343be8",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:bade9104bd41187cb006683f3d539ad2bf51884b4cb468c207ee8e7cf3a4a927",
+      "record": "FAM-1SEJYW",
+      "revision": 3,
+      "writer": {
+        "at": "2026-11-30T22:36:03+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L78",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "6a165187-1b29-4575-aa3e-2c0369343be8",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:af8744da48323347b565e67e2a2d0e46eda677c3efb761fbd005e13079916166",
+      "record": "INV-2FMHMB",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-30T22:36:03+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L78",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "6a165187-1b29-4575-aa3e-2c0369343be8",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:b6c3b77c6466b2db43ed8c7e944796092a8ad438133d6e7dd47a5c5c6a3b489a",
+      "record": "INV-70577K",
+      "revision": 3,
+      "writer": {
+        "at": "2026-11-30T22:36:03+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L78",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "6a165187-1b29-4575-aa3e-2c0369343be8",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:7cfee4b97e2e172059b67a3a14757d7c25c9e8c2e5cdfaee8c1d0287a8128cf5",
+      "record": "INV-83SQ72",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-30T22:36:03+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L78",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "6a165187-1b29-4575-aa3e-2c0369343be8",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:1e0cbe75be12f4e4ab49afd06ff8be50fb31917022e550c9190f8bb0d2a1b516",
+      "record": "INV-AADV7Q",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-30T22:36:03+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L78",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "6a165187-1b29-4575-aa3e-2c0369343be8",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:a5ec828976945a7912accc62f0b40f52696b1918f7afcb4f64d05e2d085b80c4",
+      "record": "INV-T46B5W",
+      "revision": 3,
+      "writer": {
+        "at": "2026-11-30T22:36:03+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L78",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "6a165187-1b29-4575-aa3e-2c0369343be8",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:51fb86041c7cdbe6424caa9a871d06ab921f759dd6046d49fa79e912f4adb790",
+      "record": "INV-ZZ9R1B",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-30T22:39:33+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L78",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "6a165187-1b29-4575-aa3e-2c0369343be8",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:b70f492eb7dc97fc7a7cf0477355ae85f8cf9aa3a0f13f1b7aab8496dae3b51d",
+      "record": "WKN-ABRYGX",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-30T22:36:03+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L78",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "6a165187-1b29-4575-aa3e-2c0369343be8",
+        "task": "261112-BUG"
+      }
+    }
+  ]
+}

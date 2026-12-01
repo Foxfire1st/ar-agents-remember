@@ -109,14 +109,27 @@
       ]
     },
     "12": {
-      "note": "The production movement cases retain withdrawn realizations and distinguish each declared route from an unread route side; a moved realization is displayed as a retraction and an addition, not one movement.\n\nAnchor: `test_a_moved_realization_displays_both_recorded_paths_under_one_invariant_identity` `test_a_withdrawn_realization_stays_visible_with_its_deleted_file_and_its_identity` `test_each_declared_route_is_one_relationship_and_an_unread_side_is_never_ungoverned`",
+      "note": "The production movement cases retain withdrawn realizations and distinguish each declared route from an unread route side; a moved realization is displayed as a retraction and an addition, not one movement.",
       "targets": [
         {
           "anchor": {
-            "blob": "b2988f6b2880854b942ad85dea6de14ff88eb7c9",
-            "content": "sha256:d48782df1cc07dc9fa8556307192ab80fe5651cdc798afaab7fd5d94fd22b31e",
+            "blob": "0055b9ff1fe5e3931a930764101f9a571e5a65f2",
+            "content": "sha256:a55ca3b0f9bc96da3301643d768739e0458d3491665b547ed512800ed551b94c",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_a_withdrawn_realization_stays_visible_with_its_deleted_file_and_its_identity"
+            },
+            "path": "mcp/tests/test_knowledge_review_relationship_movement.py"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "0055b9ff1fe5e3931a930764101f9a571e5a65f2",
+            "content": "sha256:7a88a26130090bf4b55fadf1b248d6c1f651ab484508d73e2a715e9273df27d7",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_each_declared_route_is_one_relationship_and_an_unread_side_is_never_ungoverned"
             },
             "path": "mcp/tests/test_knowledge_review_relationship_movement.py"
           },

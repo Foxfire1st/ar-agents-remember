@@ -15,7 +15,8 @@
   "exclusions": [
     "Unsaveable unattributable state refuses without destructive progress; saved owner state is not adopted as transaction output.",
     "Malformed/missing authority retains its separate quarantine/manual-repair boundary.",
-    "Gitlink/submodule content without comparable byte ownership is not silently discarded."
+    "Gitlink/submodule content without comparable byte ownership is not silently discarded.",
+    "A recorded stash another sync parked refuses at the precheck before any rollback; no product step then returns that work, and the refusal names the way back by hand."
   ],
   "id": "INV-T46B5W",
   "origin": {
@@ -29,27 +30,20 @@
     "leaf": "260928-MIK-L153",
     "task": "260928-MIK"
   },
-  "revision": 2,
+  "revision": 3,
   "schema": "ar-invariant/v1",
   "statement": "Cancel from any stop between a head's move and the parked work's settling restores the pre-sync heads and the parked work exactly as parked — including already-restored sides, ordinary retained merges, and stash-owned uncomputable entries — and drops only its own stash.",
   "supersedes": [],
+  "title": "Cancel returns the pre-sync heads and the parked work exactly as parked",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "260928-MIK-L61",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "260928-MIK",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-11-30T22:36:03+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L78",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "6a165187-1b29-4575-aa3e-2c0369343be8",
+    "task": "261112-BUG"
   }
 }
