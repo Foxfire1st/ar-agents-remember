@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "3fd8be1e7bebc0c220756006409659de62da8d70",
+        "blob": "acf18b8efd5f24ba5e697aec638ac21820f20b7d",
         "content": "sha256:8a50640ad255ec0f45a4e522fc1f407b23fe2192f90b4faf3ef0d012489c8d9e",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "3fd8be1e7bebc0c220756006409659de62da8d70",
+        "blob": "acf18b8efd5f24ba5e697aec638ac21820f20b7d",
         "content": "sha256:872a564157e30fe51795d10c6e321823b2860a05d044982972e348308ade0be3",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "3fd8be1e7bebc0c220756006409659de62da8d70",
+        "blob": "acf18b8efd5f24ba5e697aec638ac21820f20b7d",
         "content": "sha256:40c02830486f2e4cf256656213c9552bfc5b023333709f0354e64e88727bec4b",
         "locator": {
           "kind": "symbol",
@@ -60,7 +60,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3fd8be1e7bebc0c220756006409659de62da8d70",
+            "blob": "acf18b8efd5f24ba5e697aec638ac21820f20b7d",
             "content": "sha256:8a50640ad255ec0f45a4e522fc1f407b23fe2192f90b4faf3ef0d012489c8d9e",
             "locator": {
               "kind": "symbol",
@@ -76,7 +76,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3fd8be1e7bebc0c220756006409659de62da8d70",
+            "blob": "acf18b8efd5f24ba5e697aec638ac21820f20b7d",
             "content": "sha256:40c02830486f2e4cf256656213c9552bfc5b023333709f0354e64e88727bec4b",
             "locator": {
               "kind": "symbol",
@@ -92,7 +92,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3fd8be1e7bebc0c220756006409659de62da8d70",
+            "blob": "acf18b8efd5f24ba5e697aec638ac21820f20b7d",
             "content": "sha256:872a564157e30fe51795d10c6e321823b2860a05d044982972e348308ade0be3",
             "locator": {
               "kind": "symbol",
@@ -108,7 +108,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3fd8be1e7bebc0c220756006409659de62da8d70",
+            "blob": "acf18b8efd5f24ba5e697aec638ac21820f20b7d",
             "content": "sha256:97f616a3073a880fd9457522a98bb032a0069bf0a4000d5fb82a8e71f3dcde1c",
             "locator": {
               "kind": "symbol",
@@ -120,12 +120,12 @@
       ]
     },
     "5": {
-      "note": "A restore conflict after merge commit has no crossing-history owner.",
+      "note": "A restore conflict after merge commit has no crossing-history owner; the case parks its memory WIP with `park_stash_message` so the restore recognizes it as the sync's own stash.",
       "targets": [
         {
           "anchor": {
-            "blob": "3fd8be1e7bebc0c220756006409659de62da8d70",
-            "content": "sha256:3b6f3945ff4c10f7245b3d9e04d9b983c8569c470dc5fc6794e1196493385694",
+            "blob": "acf18b8efd5f24ba5e697aec638ac21820f20b7d",
+            "content": "sha256:9b1160866fe08abef2e0ed6c3a45ad296838f8a6f78f75b91ba825c67572f845",
             "locator": {
               "kind": "symbol",
               "name": "test_post_commit_memory_restore_conflict_has_no_crossing_history"

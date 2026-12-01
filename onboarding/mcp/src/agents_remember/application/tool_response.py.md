@@ -15,7 +15,8 @@ Complete one tool result at the application boundary.
 Module-level surface:
 
 - `_attach_contract_guidance` — Attach a stale installed build's currentness reading; preserve explicit producer recovery; otherwise derive only exact-contract guidance and the two argument-bound preview stops.
-- `complete_tool_response` — Validate the whole result, shape or receive its status projection, log, measure final delivery, and observe one application result.
+- `_without_repeated_enclosure` — Strip an `enclosure_path` that repeats `contract_path` byte for byte before comparing a derived `next.args` mapping with top-level `nextArgs`, following `landing_answer_shapes._strip_redundant_answer_addresses`.
+- `complete_tool_response` — Validate the whole result, shape or receive its status projection, deduplicate derived `next.args` against `nextArgs` through `_without_repeated_enclosure`, log, measure final delivery, and observe one application result.
 
 The registered response model is selected and validated before final output. Contract-bounded operational hints,
 and the `buildCurrentness` reading of a call served by a stale installed build, are attached as model fields through the finalizer's enrichment callback;
@@ -77,7 +78,8 @@ This module defines the top-level symbols cited below; each row points at the ex
 
 
 
-- Completion validates the whole result, selects the answer, retains available caller diff reports, measures delivery and emits one event. The guard uses the tool name and validated whole result to select declared fields. The late writer restores an existing cut hint to the last position before re-guarding. [3]
+- Completion validates the whole result, selects the answer, drops derived `next.args` when it matches `nextArgs` after stripping a repeated `enclosure_path`, retains available caller diff reports, measures delivery and emits one event. The guard uses the tool name and validated whole result to select declared fields. The late writer restores an existing cut hint to the last position before re-guarding. [3]
+- `_without_repeated_enclosure` drops a duplicate `enclosure_path` equal to `contract_path` before comparing derived `next.args` against `nextArgs`. [12]
 
 
 

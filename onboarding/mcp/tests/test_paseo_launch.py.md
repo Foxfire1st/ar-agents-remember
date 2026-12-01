@@ -53,14 +53,13 @@ coordination root and read the receipt from the path the route reports.
 
 ## Bounded locator at any report depth
 
-`DeepLaunchFolderTests` compiles one launch at a shallow report folder and another under a deeply nested one. At both depths the stored artifact is beside its report under its own name and mode `0444`, the reference's `path` is the request's locator, the note stays within `RECOVERY_NOTE_LIMIT` and names the locator with the artifact's SHA-256, and the first message's last line names the same pair; the two notes are one length once the role is set aside, and the two locator paths are equally long while the deep artifact's own path is at least 318 characters. A further case plants a locator that leads to another folder and finds the launch refused with a 409 before it starts: no runtime call, no receipt, nothing written in the foreign folder, and the alias unchanged.
+`DeepLaunchFolderTests` compiles one launch at a shallow report folder and another under a deeply nested one. At both depths the stored artifact is beside its report under its own name and mode `0444`, the reference's `path` is the request's locator, the note stays within `RECOVERY_NOTE_LIMIT` and names the locator with the artifact's SHA-256, and the first message's last line names the same pair; the two notes are one length once the role is set aside, and the two locator paths are equally long while the deep artifact's own path is at least 318 characters. `test_the_note_has_one_shape_and_measure_at_a_short_and_a_long_home_folder` also dispatches under both a short home folder and a home folder of at least 400 characters: both locators open the frozen bytes, both notes have the same shape and stay at or under 600 characters with the home folder counted as one even though the long-home written note exceeds 600 characters. A further case plants a locator that leads to another folder and finds the launch refused with a 409 before it starts: no runtime call, no receipt, nothing written in the foreign folder, and the alias unchanged.
 
 The fixture now gives the process a short temporary home of its own, as a real account has, because each launch keeps its locator under it. `RoleFolderAndIdentityTests` reads that home after the launch census and finds one locator symlink per request and no file at all, with no harness configuration there.
 
 ## Evidence
 
-- Dispatch fixtures cover refusal boundaries, ACP task-server binding, feature-value merging and recovery notes at both report depths. [1]
-
-
+- Dispatch fixtures cover refusal boundaries, ACP task-server binding, feature-value merging and recovery notes at both report depths and short/long home folders. [1]
+- Launches at a short home folder and a home folder of at least 400 characters produce the same recovery-note shape within 600 characters measured with the home folder counted as one. [3]
 
 - The launch fixture reuses the shared fake runtime and connects it to catalogue, launch and status calls. [2]

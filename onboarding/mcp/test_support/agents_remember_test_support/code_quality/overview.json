@@ -4,12 +4,12 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "The current root policy is 10000 unit and 2000 integration selected cases. Collection rejects a lane above its declared ceiling; the raise changes headroom and preserves the guard.",
+      "note": "The current root policy is 10500 unit and 2000 integration selected cases. Collection rejects a lane above its declared ceiling; the raise changes headroom and preserves the guard.",
       "targets": [
         {
           "anchor": {
-            "blob": "3c6e0239bfeaad43239f0725759b605a205ed12e",
-            "content": "sha256:90329b2fbca51ed4d927deda8f373c4a35b82e1b2df24b952d8d7ac92c8f07fa",
+            "blob": "8de363d3a88644e3581bff2145e9a4281ad2cbe8",
+            "content": "sha256:3b5effc5323ead6491f8aed14da41b120c01b13a40dcd5df80f694b90effe379",
             "locator": {
               "kind": "file"
             },
@@ -89,16 +89,16 @@
       ]
     },
     "12": {
-      "note": "The current root policy is 10000 unit and 2000 integration selected cases. Collection rejects a lane above its declared ceiling; the raise changes headroom and preserves the guard.",
+      "note": "The current root policy is 10500 unit and 2000 integration selected cases. Collection rejects a lane above its declared ceiling; the raise changes headroom and preserves the guard.",
       "targets": [
         {
           "anchor": {
-            "blob": "b520c3a78cd4ab7c42e14e4dffdf122a1c563315",
-            "content": "sha256:a45f05c153d1b724bd7bfe5527b5534499d94b58cd5742e0a22db07b37cb65f7",
+            "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+            "content": "sha256:a102998a3a76d30d885d0cf359922bd1f635d7bbe47cf4c40250f8a4759778ff",
             "locator": {
-              "end": 371,
+              "end": 372,
               "kind": "line_range",
-              "start": 370
+              "start": 371
             },
             "path": "pyproject.toml"
           },
@@ -700,16 +700,16 @@
       ]
     },
     "29": {
-      "note": "The current root policy is 10000 unit and 2000 integration selected cases. Collection rejects a lane above its declared ceiling; the raise changes headroom and preserves the guard.",
+      "note": "The current root policy is 10500 unit and 2000 integration selected cases. Collection rejects a lane above its declared ceiling; the raise changes headroom and preserves the guard.",
       "targets": [
         {
           "anchor": {
-            "blob": "b520c3a78cd4ab7c42e14e4dffdf122a1c563315",
-            "content": "sha256:a45f05c153d1b724bd7bfe5527b5534499d94b58cd5742e0a22db07b37cb65f7",
+            "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+            "content": "sha256:a102998a3a76d30d885d0cf359922bd1f635d7bbe47cf4c40250f8a4759778ff",
             "locator": {
-              "end": 371,
+              "end": 372,
               "kind": "line_range",
-              "start": 370
+              "start": 371
             },
             "path": "pyproject.toml"
           },

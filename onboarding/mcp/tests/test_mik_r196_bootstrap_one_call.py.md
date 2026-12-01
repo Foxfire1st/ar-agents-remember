@@ -21,11 +21,7 @@ settings file.
   `bootstrap` is a `LauncherRole`, one of `TASKLESS_ROLES`, and that its `PARENTLESS_START_SELECTIONS` entry is
   `(False, False, False)`. `test_a_bootstrap_selection_refuses_every_document_reference` accepts the empty
   selection and refuses each single sprint, master or leaf reference with "does not accept" (rule 2).
-- **Overrides before dispatch.** `test_bootstrap_overrides_are_validated_before_dispatch_when_a_host_is_configured`
-  drives `start_role` over the selection/configured/refused table: a configured host validates and then dispatches
-  only when the selection is offered, a cold catalogue is bound to the caller's harness before validation, and a
-  refusal stops at validation with no configuration write and no `tasks/` scaffold.
-  `test_other_roles_still_refuse_a_model_without_its_agent` keeps that general rule for another role.
+- **Overrides.** `test_other_roles_still_refuse_a_model_without_its_agent` keeps the general rule that non-Bootstrap roles refuse a model supplied without its agent.
 - **Caller harness (rule 1).** `test_the_caller_harness_maps_to_a_provider_or_to_nothing` covers `claude-code`,
   `Codex`, `hermes-agent`, `cursor-vscode`, an unknown name, no name and an empty catalogue: a name nothing maps to
   is never replaced by the first provider the host lists.
@@ -57,12 +53,11 @@ settings file.
 
 The autouse fixture points `XDG_CONFIG_HOME`, `XDG_DATA_HOME` and `XDG_STATE_HOME` into the test's own
 `tmp_path`, so the one user settings path is never the developer's. The host's harness catalogue is replaced at
-`user_settings_init_module._runnable_harnesses`; the bootstrap override case also stubs the caller binding,
-the selection validation and the dispatch endpoint, and everything else runs as shipped.
+`user_settings_init_module._runnable_harnesses`, and everything else runs as shipped.
 
 ### Invariants And Boundaries
 
-- A bootstrap selection carries no sprint, master or leaf, and no override is dispatched unvalidated.
+- A bootstrap selection carries no sprint, master or leaf, and non-Bootstrap roles refuse a model without its agent.
 - An existing host block, an existing user settings file and an unreadable or symlinked destination are reported,
   never rewritten.
 - A created settings file holds only harnesses and carries no group or world read bit.
@@ -71,15 +66,12 @@ the selection validation and the dispatch endpoint, and everything else runs as 
 ## Evidence
 
 - The free agent is a taskless, parentless launcher role and refuses every document reference.
-- A configured override is validated before dispatch, and a refusal writes nothing and prepares no scaffold.
+- Other roles refuse a model supplied without its agent.
 - The caller harness maps from its own name or to nothing, never to the first offered provider.
 - The host authority is written once with its five keys and is read, not edited, when it already exists.
 - Role settings are written once, read back, and left alone when the file already holds choices.
 - The public refusals name their cause for an unhosted harness, no choice, an unreadable file, a symlinked
   destination and a destination that appeared after the preview.
 - The address helper case constructs the dashboard URL and host chat route from explicit inputs and checks named missing-input reasons; it does not start a seat or inspect a registered start response. The registered response/created-identity assertion is in the separate delivery case.
-
-
-
 
 - This address case invokes construction helpers with explicit server/agent inputs, while the separate registered delivery test requires returned identity and continuation to match its created seat; neither source reading is a native execution witness. [1]

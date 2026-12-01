@@ -1,0 +1,1787 @@
+{
+  "attempt": 3,
+  "closed": true,
+  "leaf": "261112-BUG-L69",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-01T13:27:49+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261112-BUG-L69",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "8c4a1d3e-6b29-4f71-a3e8-120111560001",
+      "task": "261112-BUG"
+    },
+    "reviewer": {
+      "at": "2026-12-01T13:27:49+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "claude",
+      "leaf": "261112-BUG-L69",
+      "model": "claude-opus-5-5",
+      "role": "reviewer",
+      "seat": "d81fcf0c-d8b4-4691-a304-5bbbca22735c",
+      "task": "261112-BUG"
+    },
+    "round": 8,
+    "tree": "babf2fdc4638094d0c2fd1ac45e6416d07dca0d3",
+    "verdictRef": "notes/reports/reviewer/d81fcf0c-d8b4-4691-a304-5bbbca22735c/261112-BUG-L69-inc3-memory-verdict-r1.md"
+  },
+  "rows": [
+    {
+      "disposition": "updated",
+      "id": "ROW-0ZSHB8",
+      "items": [
+        "sha256:592656a93cf562828cf81a63ca1a0852dee5a191d55f341117b1e21fbca651af"
+      ],
+      "reason": "Updated current selected-case budget declarations from 10,000/2,000 to 10,500/2,000, healed M1468 stale catalog line reference (:205 for test_fresh_user_harness.py), and re-authored stale budget/policy references.",
+      "sources": [
+        {
+          "blob": "1df01572850370fa4f312745acb01d0d0ddf333b",
+          "path": "mcp/tests/test_explainer_server.py"
+        },
+        {
+          "blob": "f3556b47773d2f3803f20b06632d423fdffce4a4",
+          "path": "mcp/tests/test_memory_citation_agreement.py"
+        },
+        {
+          "blob": "00c9f324ec195c52bd7e5ff494b8a8e15a38afc2",
+          "path": "mcp/tests/test_mik_r196_bootstrap_one_call.py"
+        },
+        {
+          "blob": "c7c7a51ea81ad510f194a51ae99208e533813182",
+          "path": "mcp/tests/test_paseo_agent_tools.py"
+        },
+        {
+          "blob": "65f7445e6486f06279804365f2a8ea4953f136db",
+          "path": "mcp/tests/test_paseo_launch.py"
+        },
+        {
+          "blob": "03b023c457aea8c2019797296cfe30c99711f8cf",
+          "path": "mcp/tests/test_step_up_recovery.py"
+        },
+        {
+          "blob": "b1fd11c1506f232eeb9659f4a2410e9a8752eb98",
+          "path": "mcp/tests/test_suite_budget.py"
+        },
+        {
+          "blob": "1cbd27d44bd98282706c6eb2f2812fef0dc636c8",
+          "path": "mcp/tests/test_task_reopen_series_extension.py"
+        },
+        {
+          "blob": "d022e395c2aa60d2ccdf7dbfa8b761a8dd0167ed",
+          "path": "mcp/tests/test_workflow_chain_guidance.py"
+        },
+        {
+          "blob": "acf18b8efd5f24ba5e697aec638ac21820f20b7d",
+          "path": "mcp/tests/test_worktree_sync_crossing_history.py"
+        },
+        {
+          "blob": "df5a1c1f3a91e17f835fac66ffd04aba0730fb4d",
+          "path": "mcp/tests/tool_answer_l111_test_support.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-1AA0WG",
+      "items": [
+        "sha256:85bcf8b23bf3e434aa456d4b1993e50e0f366cb03388e92eddf527fbf941a0c9"
+      ],
+      "reason": "Updated current selected-case budget prose from 10,000/2,000 to 10,500 unit and 2,000 integration cases under BUG-R72@v1 / Architect ruling A (M1480) and re-anchored stale references [40], [44], [76], [281], [358], [368].",
+      "sources": [
+        {
+          "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+          "path": "pyproject.toml"
+        }
+      ],
+      "subject": "onboarding:overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "00c9f324ec195c52bd7e5ff494b8a8e15a38afc2",
+            "content": "sha256:b2cb082cd1c397c7167fc80221058d3c535ab06ad08f6934d5e789b5f75795dc",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_caller_harness_maps_to_a_provider_or_to_nothing"
+            },
+            "path": "mcp/tests/test_mik_r196_bootstrap_one_call.py"
+          },
+          "before": {
+            "blob": "2b5a1b0cda1b430e64756ce5aaa3403ba1edcadd",
+            "content": "sha256:b2cb082cd1c397c7167fc80221058d3c535ab06ad08f6934d5e789b5f75795dc",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_caller_harness_maps_to_a_provider_or_to_nothing"
+            },
+            "path": "mcp/tests/test_mik_r196_bootstrap_one_call.py"
+          },
+          "id": "PRF-TM76CY"
+        },
+        {
+          "after": "absent",
+          "before": {
+            "blob": "2b5a1b0cda1b430e64756ce5aaa3403ba1edcadd",
+            "content": "sha256:cd7a16323f92584da8e2d0d1497e7048d56237f96acc67955f7e784e87f65ff0",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_bootstrap_overrides_are_validated_before_dispatch_when_a_host_is_configured"
+            },
+            "path": "mcp/tests/test_mik_r196_bootstrap_one_call.py"
+          },
+          "id": "PRF-WPYP8D"
+        }
+      ],
+      "disposition": "deleted",
+      "id": "ROW-1V6S4Z",
+      "items": [
+        "sha256:504e997435c0557a5ff9a8c2faeeefeb48c13ddc2b324a444357eaef97ec7c29"
+      ],
+      "reason": "M1477 ruling B: removed stale proof entry PRF-WPYP8D after deleting test_bootstrap_overrides_are_validated_before_dispatch_when_a_host_is_configured (whose retired rule INV-RNPZRD patched _caller to None), and re-anchored carried proof PRF-TM76CY at lines 112-128.",
+      "revision": 1,
+      "subject": "INV-RNPZRD"
+    },
+    {
+      "disposition": "changed",
+      "effect": "restore",
+      "id": "ROW-27BM3E",
+      "items": [
+        "sha256:8aa77c2015bcbbf0ef5f487f3a1826e87f8d8fdbe088ea9df038252f64bd5d0a"
+      ],
+      "reason": "L69-I3-MR1-F3: re-read docs/architecture.md against code freeze 4 (ddc0b0f2); paseo_launch.py changed only recovery_note measurement (_home_part, _measured), leaving tool_server_definition, seat-server forwarding and role-launcher architecture unchanged, advancing revision 37 to 38.",
+      "revision": 38,
+      "subject": "DPD-86HJGF"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "36aa5989757fc8517b3ab2ffb08bee770dd0154a",
+            "content": "sha256:88b3e5a4d2e2dfb629e41babb8b58341f82ddbd0033efc4a738ac18d97015af5",
+            "locator": {
+              "kind": "symbol",
+              "name": "complete_tool_response"
+            },
+            "path": "mcp/src/agents_remember/application/tool_response.py"
+          },
+          "before": {
+            "blob": "44965514704f09508b78c29839ced880346b1479",
+            "content": "sha256:515def62c972eebeb82b85386b549e5f1b26c515c4623479caedfac532cad505",
+            "locator": {
+              "kind": "symbol",
+              "name": "complete_tool_response"
+            },
+            "path": "mcp/src/agents_remember/application/tool_response.py"
+          },
+          "id": "RLZ-PW1SD4"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-3YDQNC",
+      "items": [
+        "sha256:0a9796408ce07e88b6fe8b233104f282eb58cd8365d35330c891d8094ea31a35"
+      ],
+      "reason": "Re-anchor RLZ-PW1SD4 (tool_response.py::complete_tool_response) at freeze 4 ddc0b0f2; reply-fitter invocation and brief assembly are unchanged.",
+      "revision": 1,
+      "subject": "INV-47NR7E"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-424PD3",
+      "items": [
+        "sha256:70745a2cc79a3c9a219e7b089cecca4e07996d2b96381ccb122f3250bc294db5",
+        "sha256:9cf1c2a7a4c691f8afe5d6da6e35dcea347df7db400306e364a4ba0adb0faa1a"
+      ],
+      "reason": "Documented the updated next.args deduplication check with repeated enclosure_path stripped against top-level nextArgs (BUG-R72@v1 amendment 5 rule 1) and re-anchored [11], [19], [26], [55].",
+      "sources": [
+        {
+          "blob": "d022e395c2aa60d2ccdf7dbfa8b761a8dd0167ed",
+          "path": "mcp/tests/test_workflow_chain_guidance.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_workflow_chain_guidance.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-4D6XFC",
+      "items": [
+        "sha256:8166c520715cc5ef477485567764d168f73b1c29c799a8c75d27a762dbc1e99b"
+      ],
+      "reason": "Updated declared root budget assertions from 10,000/2,000 to 10,500 unit and 2,000 integration cases (Architect ruling A / M1480) and re-anchored [3], [5].",
+      "sources": [
+        {
+          "blob": "b1fd11c1506f232eeb9659f4a2410e9a8752eb98",
+          "path": "mcp/tests/test_suite_budget.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_suite_budget.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-4EJC4Y",
+      "items": [
+        "sha256:1162e28c333fdc317dc9bad151fd6a129fccc4bff462e6695b5c421df2a742c7"
+      ],
+      "reason": "docs/design/python-pytest-bootstrap.md holds at code 66a84d133 with L69 increment 3 freeze 4 (tree ddc0b0f2): line 19 now states unit_case_budget = 10500 and integration_case_budget = 2000, matching pyproject.toml:371-372; its budgets, selection, worker, isolation and certification sections remain true.",
+      "revision": 58,
+      "subject": "DPD-ZT8YY7"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-67FAY4",
+      "items": [
+        "sha256:f0cf5a70d46e6a2f158f884ad12f6c452abf2418feca2c54fdbbf4ee2b898630"
+      ],
+      "reason": "Documented the recovery-note home-folder-as-one measurement test coverage (BUG-R72@v1 amendment 4) and re-anchored [1] and the new proof reference.",
+      "sources": [
+        {
+          "blob": "65f7445e6486f06279804365f2a8ea4953f136db",
+          "path": "mcp/tests/test_paseo_launch.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_paseo_launch.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-6JTXJA",
+      "items": [
+        "sha256:14540a9bd5aa95d525c627efe5f5740de93b944fe7fa5608e0acc9b6ecbd1eba"
+      ],
+      "reason": "Route overview describes tool_response.py at the high-level enrichment/shaping boundary and states no claim contradicted by adding _without_repeated_enclosure deduplication of next.args; detailed contract sits in tool_response.py.md.",
+      "sources": [
+        {
+          "blob": "36aa5989757fc8517b3ab2ffb08bee770dd0154a",
+          "path": "mcp/src/agents_remember/application/tool_response.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4dade2744f8eff0fe6d83992ce09640b887399c6",
+            "content": "sha256:fa7e22be8b530f7e486b1a488e9bfdd13877c07d49f31e7b290f4413541772f3",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "before": {
+            "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+            "content": "sha256:5520d20e590b94a184d6ceee22f2c3587616c0d8363f72c0a9b2ecbde0d8c2fa",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "id": "RLZ-2GJ47Y"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-6VTSWM",
+      "items": [
+        "sha256:f104c0e10161f87dddd5f0e9dc7799de0ee650c9fe3c51c77d03a724dccb7b39"
+      ],
+      "reason": "Re-anchor RLZ-2GJ47Y (paseo_launch.py whole file) at freeze 4 ddc0b0f2; extra harness argument handling is unchanged.",
+      "revision": 1,
+      "subject": "INV-9DMNQS"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-6Z235P",
+      "items": [
+        "sha256:6a31a49ef336501ddae90ab57730edd01d71c1c325da99010782e5fa8079fca2"
+      ],
+      "reason": "Class docstring update in test_memory_citation_agreement.py updating the current pair prose note from 10000/2000 to 10500/2000; no separate invariant.",
+      "subject": "hunk:sha256:6a31a49ef336501ddae90ab57730edd01d71c1c325da99010782e5fa8079fca2"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-7BR282",
+      "items": [
+        "sha256:81cea01f22d0399cb99c856928544da5355840f9583ebac4f0ea0eb9a94aa31f"
+      ],
+      "reason": "Documented the removed-workspace over-bound refusal proof case verifying bounded returns notKept without recreating the removed workspace directory (BUG-R72@v1 amendment 5 rule 2) and anchored the new proof citation.",
+      "sources": [
+        {
+          "blob": "1df01572850370fa4f312745acb01d0d0ddf333b",
+          "path": "mcp/tests/test_explainer_server.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_explainer_server.py"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R72",
+          "packet": "requirements/BUG-R72-v1-inherited-base-debt-behavioral-repair.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "f3556b47773d2f3803f20b06632d423fdffce4a4",
+            "content": "sha256:37eda90e5e8b7ed65fd5401958390a50dce239ca11cb5f298777b4b155c2fe72",
+            "locator": {
+              "kind": "symbol",
+              "name": "BudgetAgreementTests.test_the_declaration_is_the_ceiling_this_module_screens"
+            },
+            "path": "mcp/tests/test_memory_citation_agreement.py"
+          },
+          "before": "absent",
+          "id": "PRF-ASAP0V"
+        },
+        {
+          "after": "absent",
+          "before": {
+            "blob": "a4143e79e333e7e7ceefba0ea8694d97a7427da0",
+            "content": "sha256:16f67edf8d86b275b569df141b8afda9b81f1dc22ca0e4164441e37d95de5067",
+            "locator": {
+              "kind": "symbol",
+              "name": "BudgetAgreementTests.test_the_declaration_is_the_ceiling_this_module_screens"
+            },
+            "path": "mcp/tests/test_memory_citation_agreement.py"
+          },
+          "id": "PRF-GMYDWJ"
+        },
+        {
+          "after": {
+            "blob": "f3556b47773d2f3803f20b06632d423fdffce4a4",
+            "content": "sha256:e476333ab4f33ec1597d66ea126fe4b87d918f3f8b277f57b5c8f738f36a707c",
+            "locator": {
+              "end": 525,
+              "kind": "line_range",
+              "start": 520
+            },
+            "path": "mcp/tests/test_memory_citation_agreement.py"
+          },
+          "before": {
+            "blob": "a4143e79e333e7e7ceefba0ea8694d97a7427da0",
+            "content": "sha256:ba01326e937035c189a22431df5ed7cee1d450b8c945c8272388c5d3432e08eb",
+            "locator": {
+              "end": 525,
+              "kind": "line_range",
+              "start": 520
+            },
+            "path": "mcp/tests/test_memory_citation_agreement.py"
+          },
+          "id": "RLZ-Z3MFC9"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-7PBDYG",
+      "items": [
+        "sha256:bcb8117f0f2a392d6cedfaac8ce3f1ee302de3737d1c1c26caf1b77bbc713d55"
+      ],
+      "reason": "Architect ruling A (2026-12-01, M1480): BudgetAgreementTests.test_the_declaration_is_the_ceiling_this_module_screens now asserts 10500/2000; updated statement, applicability, re-anchored RLZ-Z3MFC9 and replaced stale 10000 proof facet PRF-GMYDWJ. Evidence (L69-I3-budget-INV-Z3DDAX): collect-only (-o unit_case_budget=100000) on main merges: 2a7ee4d8 9958, 66a84d13 10013, freeze 1 10009; node-id diff and lane scan scratch/worker/1b9511a9-82d1-403b-84dc-f2b87a0cec71/budget/{added-vs-2a7ee4d8.ids,added-scan.txt}; freeze-2 default collect without override: 10009/10085, exit 0",
+      "revision": 5,
+      "subject": "INV-Z3DDAX"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-84P2AE",
+      "items": [
+        "sha256:662cf8c39f6abbd52bc143f783d5b08fa7b9e491a644171cdeb1094fc8656f50"
+      ],
+      "reason": "Docstring example update in test_suite_budget.py updating 10000 to 10500; no separate invariant.",
+      "subject": "hunk:sha256:662cf8c39f6abbd52bc143f783d5b08fa7b9e491a644171cdeb1094fc8656f50"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R72",
+          "packet": "requirements/BUG-R72-v1-inherited-base-debt-behavioral-repair.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "covers": [
+        {
+          "after": "absent",
+          "before": {
+            "blob": "a4143e79e333e7e7ceefba0ea8694d97a7427da0",
+            "content": "sha256:16f67edf8d86b275b569df141b8afda9b81f1dc22ca0e4164441e37d95de5067",
+            "locator": {
+              "kind": "symbol",
+              "name": "BudgetAgreementTests.test_the_declaration_is_the_ceiling_this_module_screens"
+            },
+            "path": "mcp/tests/test_memory_citation_agreement.py"
+          },
+          "id": "PRF-B4E9Q1"
+        },
+        {
+          "after": {
+            "blob": "f3556b47773d2f3803f20b06632d423fdffce4a4",
+            "content": "sha256:37eda90e5e8b7ed65fd5401958390a50dce239ca11cb5f298777b4b155c2fe72",
+            "locator": {
+              "kind": "symbol",
+              "name": "BudgetAgreementTests.test_the_declaration_is_the_ceiling_this_module_screens"
+            },
+            "path": "mcp/tests/test_memory_citation_agreement.py"
+          },
+          "before": "absent",
+          "id": "PRF-XASF50"
+        },
+        {
+          "after": {
+            "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+            "content": "sha256:78ac6b541627510e77069ecad30b3e04b06d47ffee54cd49d93f4e602f6dc780",
+            "locator": {
+              "end": 372,
+              "kind": "line_range",
+              "start": 372
+            },
+            "path": "pyproject.toml"
+          },
+          "before": {
+            "blob": "b520c3a78cd4ab7c42e14e4dffdf122a1c563315",
+            "content": "sha256:78ac6b541627510e77069ecad30b3e04b06d47ffee54cd49d93f4e602f6dc780",
+            "locator": {
+              "end": 371,
+              "kind": "line_range",
+              "start": 371
+            },
+            "path": "pyproject.toml"
+          },
+          "id": "RLZ-WMQ90H"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-8KPX4P",
+      "items": [
+        "sha256:2a8d744266eaf2c40230c4f1ea9def12a8eba1b7ef86166d1364931f7affeb4a"
+      ],
+      "reason": "Architect ruling A (2026-12-01, M1480): integration_case_budget remains 2000 at shifted line pyproject.toml:372; updated applicability to the 10500/2000 policy and replaced stale 10000 proof facet PRF-B4E9Q1. Evidence (L69-I3-budget-INV-3NAQA6): collect-only (-o unit_case_budget=100000) on main merges: 2a7ee4d8 9958, 66a84d13 10013, freeze 1 10009; node-id diff and lane scan scratch/worker/1b9511a9-82d1-403b-84dc-f2b87a0cec71/budget/{added-vs-2a7ee4d8.ids,added-scan.txt}; freeze-2 default collect without override: 10009/10085, exit 0",
+      "revision": 5,
+      "subject": "INV-3NAQA6"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-8VKD6X",
+      "items": [
+        "sha256:263e30980b525267151564b7bf568fbb5f63048490439012b1220fc7681ba3ca"
+      ],
+      "reason": "Route overview describes the canvas host and explainer lifecycle without making any claim about explainer_answer_bounds.py scratch-directory creation; the removed-workspace spill boundary belongs in explainer_answer_bounds.py.md.",
+      "sources": [
+        {
+          "blob": "dfd556a5400329dd87fb1570c52c77f56ce2ee73",
+          "path": "mcp/src/agents_remember/canvas/explainer_answer_bounds.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/canvas/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-B27QPE",
+      "items": [
+        "sha256:048216886b7d74f49040e37203c2ec1b048a3e93819fca80c82dbfa5109b06ec",
+        "sha256:9bb8d61427dfb123f2d771a538a6357f21bca8957d4ef2f0ca9a33b43b261362",
+        "sha256:b8008e5ae10f6cae2f567347c8391567df0abb83c103633796e2804df8a38f78"
+      ],
+      "reason": "Documented row 810 test setup parking with park_stash_message so crossing-history restore-conflict fixtures match the sync park marker, and re-anchored [5].",
+      "sources": [
+        {
+          "blob": "acf18b8efd5f24ba5e697aec638ac21820f20b7d",
+          "path": "mcp/tests/test_worktree_sync_crossing_history.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_worktree_sync_crossing_history.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "restore",
+      "id": "ROW-B9HQF4",
+      "items": [
+        "sha256:793d3136e56245c216e9bbc8fb4e4c6cedd40abbf7bf03bc59b2b1a9547b4df8"
+      ],
+      "reason": "L69-I3-MR1-F3: re-read docs/reference/mcp-tools.md against code freeze 4 (ddc0b0f2); tool_response.py changed only redundant enclosure_path comparison before dropping duplicate next.args (leaving top-level nextArgs intact) and paseo_launch.py changed only recovery_note measurement, leaving documented MCP tool contracts unchanged, advancing revision 41 to 42.",
+      "revision": 42,
+      "subject": "DPD-X6G7K3"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-BA3TD9",
+      "items": [
+        "sha256:544aa1b29c701819b51cf2a774daa7814c8bc3b37abfad271b2fc0ae3f8b0379"
+      ],
+      "reason": "CONTRIBUTING.md holds at code 66a84d133 with L69 increment 3 freeze 4 (tree ddc0b0f2): line 242 now states unit_case_budget = 10500 and integration_case_budget = 2000, matching pyproject.toml:371-372; its pytest settings, environment isolation, catalog descriptions and sync-commit passages remain true.",
+      "revision": 41,
+      "subject": "DPD-78737N"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R72",
+          "packet": "requirements/BUG-R72-v1-inherited-base-debt-behavioral-repair.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "1cbd27d44bd98282706c6eb2f2812fef0dc636c8",
+            "content": "sha256:a887ef130b4ab685765bfcf8e17715e36ab3bd7cb50b0c9144258740e63d7925",
+            "locator": {
+              "kind": "symbol",
+              "name": "SeriesExtensionRouteTests.test_the_declared_case_rails_carry_the_developer_ruling"
+            },
+            "path": "mcp/tests/test_task_reopen_series_extension.py"
+          },
+          "before": "absent",
+          "id": "PRF-01CVP0"
+        },
+        {
+          "after": "absent",
+          "before": {
+            "blob": "13c22d1c5de81d7cb8fc7b1d23837a50d42019ec",
+            "content": "sha256:a887ef130b4ab685765bfcf8e17715e36ab3bd7cb50b0c9144258740e63d7925",
+            "locator": {
+              "kind": "symbol",
+              "name": "SeriesExtensionRouteTests.test_the_declared_case_rails_carry_the_developer_ruling"
+            },
+            "path": "mcp/tests/test_task_reopen_series_extension.py"
+          },
+          "id": "PRF-BJSCKW"
+        },
+        {
+          "after": {
+            "blob": "1cbd27d44bd98282706c6eb2f2812fef0dc636c8",
+            "content": "sha256:32030f62231e62e3de3742467b39a3e0d082dd84a8d286fde6246ea7c22a38cd",
+            "locator": {
+              "end": 84,
+              "kind": "line_range",
+              "start": 83
+            },
+            "path": "mcp/tests/test_task_reopen_series_extension.py"
+          },
+          "before": {
+            "blob": "13c22d1c5de81d7cb8fc7b1d23837a50d42019ec",
+            "content": "sha256:2331ffe18cb6d2aa7a1fa953e2b52152bd9f3c72f65509b06c66480385641176",
+            "locator": {
+              "end": 84,
+              "kind": "line_range",
+              "start": 83
+            },
+            "path": "mcp/tests/test_task_reopen_series_extension.py"
+          },
+          "id": "RLZ-PTRC2W"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-BXDBY3",
+      "items": [
+        "sha256:ecea863668522607a06b6a04c7fe05a59e1eb0c2a37c3ae87aeda64cae5c1912"
+      ],
+      "reason": "Architect ruling A (2026-12-01, M1480) + L69-I3-MR1-F1: RULED_UNIT_BUDGET moved from 10000 to 10500; updated statement to attribute 10500 to Architect ruling A (integration rail 2000 from D579) instead of developer-ruled, re-anchored RLZ-PTRC2W and replaced stale 10000 proof PRF-BJSCKW with PRF-01CVP0.",
+      "revision": 5,
+      "subject": "INV-RBJQVS"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "examined": [
+        {
+          "id": "INV-3NAQA6",
+          "revision": 5
+        },
+        {
+          "id": "INV-F0WP8H",
+          "revision": 5
+        },
+        {
+          "id": "INV-Q2VTFP",
+          "revision": 5
+        },
+        {
+          "id": "INV-RBJQVS",
+          "revision": 5
+        },
+        {
+          "id": "INV-Z3DDAX",
+          "revision": 5
+        }
+      ],
+      "id": "ROW-DGWAH6",
+      "items": [
+        "sha256:53af729a672f5ef0d7d8d32b592eaf0c8569cc8370bb71ecbecb8b5fe0f89602"
+      ],
+      "reason": "Examined all five members after raising unit_case_budget to 10500 under Architect ruling A (M1480); updated FAM-QH2SJV guarantee to the 10500/2000 pair with routes unchanged.",
+      "revision": 5,
+      "subject": "FAM-QH2SJV"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R72",
+          "packet": "requirements/BUG-R72-v1-inherited-base-debt-behavioral-repair.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "c7c7a51ea81ad510f194a51ae99208e533813182",
+            "content": "sha256:23595632f944f972f803cac8a0b233adbedccf20fc77876268d515f439688f48",
+            "locator": {
+              "kind": "symbol",
+              "name": "RecoveryNoteTests.test_the_note_names_role_references_and_artifact_within_600_characters"
+            },
+            "path": "mcp/tests/test_paseo_agent_tools.py"
+          },
+          "before": {
+            "blob": "fcd864dc08f5eb667d0454d0f51c78f48d090386",
+            "content": "sha256:23595632f944f972f803cac8a0b233adbedccf20fc77876268d515f439688f48",
+            "locator": {
+              "kind": "symbol",
+              "name": "RecoveryNoteTests.test_the_note_names_role_references_and_artifact_within_600_characters"
+            },
+            "path": "mcp/tests/test_paseo_agent_tools.py"
+          },
+          "id": "PRF-D4MS0S"
+        },
+        {
+          "after": {
+            "blob": "c7c7a51ea81ad510f194a51ae99208e533813182",
+            "content": "sha256:16e6079bced92b8768c8c27fa27a3fd6468af985f44ca1db2ddbf8b4099c7cb2",
+            "locator": {
+              "kind": "symbol",
+              "name": "RecoveryNoteTests.test_the_limit_and_the_shortest_form_are_exact"
+            },
+            "path": "mcp/tests/test_paseo_agent_tools.py"
+          },
+          "before": "absent",
+          "id": "PRF-K2J7EX"
+        },
+        {
+          "after": {
+            "blob": "c7c7a51ea81ad510f194a51ae99208e533813182",
+            "content": "sha256:eae3214eedf76e8bb23d7ccbb37fa1fef206208bedc2fcc98334aaefde57ae24",
+            "locator": {
+              "kind": "symbol",
+              "name": "RecoveryNoteTests.test_a_note_that_would_not_fit_shortens_the_less_specific_references_first"
+            },
+            "path": "mcp/tests/test_paseo_agent_tools.py"
+          },
+          "before": {
+            "blob": "fcd864dc08f5eb667d0454d0f51c78f48d090386",
+            "content": "sha256:eae3214eedf76e8bb23d7ccbb37fa1fef206208bedc2fcc98334aaefde57ae24",
+            "locator": {
+              "kind": "symbol",
+              "name": "RecoveryNoteTests.test_a_note_that_would_not_fit_shortens_the_less_specific_references_first"
+            },
+            "path": "mcp/tests/test_paseo_agent_tools.py"
+          },
+          "id": "PRF-M9XSMF"
+        },
+        {
+          "after": {
+            "blob": "65f7445e6486f06279804365f2a8ea4953f136db",
+            "content": "sha256:cd21ecac40436c6774f15a7aad5a1ebf4b4a9a2c6374ed2db43acbdb5b483c62",
+            "locator": {
+              "kind": "symbol",
+              "name": "DeepLaunchFolderTests.test_the_note_has_one_shape_and_measure_at_a_short_and_a_long_home_folder"
+            },
+            "path": "mcp/tests/test_paseo_launch.py"
+          },
+          "before": "absent",
+          "id": "PRF-MFFD5Y"
+        },
+        {
+          "after": {
+            "blob": "4dade2744f8eff0fe6d83992ce09640b887399c6",
+            "content": "sha256:e03f50b985797d67f16704a4ec2110cda1b565e123541e8154abe6a482286cbe",
+            "locator": {
+              "kind": "symbol",
+              "name": "recovery_note"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "before": {
+            "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+            "content": "sha256:a82b0108b65417661402d17fbb334d7b33c48fbd13fc9ee36116f7599d0216ab",
+            "locator": {
+              "kind": "symbol",
+              "name": "recovery_note"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "id": "RLZ-J0PZR0"
+        },
+        {
+          "after": {
+            "blob": "4dade2744f8eff0fe6d83992ce09640b887399c6",
+            "content": "sha256:eeda8864217a692c06825a43438664740375d4d71e37a0af6730477fc434e9cc",
+            "locator": {
+              "kind": "symbol",
+              "name": "_measured"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "before": "absent",
+          "id": "RLZ-T61DPV"
+        },
+        {
+          "after": {
+            "blob": "4dade2744f8eff0fe6d83992ce09640b887399c6",
+            "content": "sha256:7ea15c920abc1852a87c1a56016995b212ae3ca22722488adf2ff36bbcbcfd66",
+            "locator": {
+              "kind": "symbol",
+              "name": "_home_part"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "before": "absent",
+          "id": "RLZ-YRETZD"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-EDTHBW",
+      "items": [
+        "sha256:ae4a02d5054a041ae6b37767bf54652072b996b27e1e6d53d9c6d3f024ccb1f2"
+      ],
+      "reason": "BUG-R72@v1 amendment 4 + L69-I3-MR1-F5: narrowed INV-ZBKDZR to the home-folder-as-one measure implemented by recovery_note, _home_part and _measured in paseo_launch.py, added the short/long home and exact-limit proofs (PRF-K2J7EX, PRF-MFFD5Y), and added an exclusion recording that no test asserts the refusal's 'counted as one' or 'the folder is not the cause' wording.",
+      "revision": 2,
+      "subject": "INV-ZBKDZR"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "examined": [
+        {
+          "id": "INV-AV4AMJ",
+          "revision": 1
+        },
+        {
+          "id": "INV-B31E3G",
+          "revision": 1
+        },
+        {
+          "id": "INV-Q9AV3B",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZBKDZR",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-EV82SS",
+      "items": [
+        "sha256:eac470002a5bc43475357c07e00cc0ea85cc21968fd0ec0a2d3ada29e87f7b06"
+      ],
+      "reason": "Examined all four members after INV-ZBKDZR moved to revision 2 under BUG-R72@v1 amendment 4; updated FAM-40M4RD's guarantee to cover both report-folder depth and home-folder length while keeping routes unchanged.",
+      "revision": 2,
+      "subject": "FAM-40M4RD"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-FNXX55",
+      "items": [
+        "sha256:8f0ce370b1b358e92133b292410ddcd487dfd0fd2196596feab9a960742c180e"
+      ],
+      "reason": "Test signature parameter addition (monkeypatch) in test_explainer_server.py to drive the removed-workspace over-bound proof case; covered as a proof entry, not a product realization.",
+      "subject": "hunk:sha256:8f0ce370b1b358e92133b292410ddcd487dfd0fd2196596feab9a960742c180e"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-G7HNBE",
+      "items": [
+        "sha256:1dbf83512684ae0a8720b6225440a6ff314ee7539dfb819b6dba65cb727e75a2"
+      ],
+      "reason": "Test assertions in test_explainer_server.py verifying that a removed explainer workspace is not recreated on an over-bound refusal; covered as a proof entry for the new explainer spill invariant.",
+      "subject": "hunk:sha256:1dbf83512684ae0a8720b6225440a6ff314ee7539dfb819b6dba65cb727e75a2"
+    },
+    {
+      "considered": [
+        "FAM-8SX6BT",
+        "FAM-26BYAY"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-G928QV",
+      "items": [
+        "sha256:426d2ca3c892506a7c8cb57fa0c920f0321b1fed1c48a70b635075da48164208"
+      ],
+      "reason": "FAM-8SX6BT governs general bounded tool answers and detail-file custody across the response pipeline, and FAM-26BYAY governs bounded state and executable addressed recovery; neither is a joint guarantee about stripping a repeated enclosure_path from next.args when matching top-level nextArgs, so INV-MNRPTE stands alone as an independent single-surface response-shaping invariant.",
+      "revision": 1,
+      "subject": "membership:INV-MNRPTE"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R72",
+          "packet": "requirements/BUG-R72-v1-inherited-base-debt-behavioral-repair.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "f3556b47773d2f3803f20b06632d423fdffce4a4",
+            "content": "sha256:37eda90e5e8b7ed65fd5401958390a50dce239ca11cb5f298777b4b155c2fe72",
+            "locator": {
+              "kind": "symbol",
+              "name": "BudgetAgreementTests.test_the_declaration_is_the_ceiling_this_module_screens"
+            },
+            "path": "mcp/tests/test_memory_citation_agreement.py"
+          },
+          "before": "absent",
+          "id": "PRF-4CFMQ4"
+        },
+        {
+          "after": "absent",
+          "before": {
+            "blob": "a4143e79e333e7e7ceefba0ea8694d97a7427da0",
+            "content": "sha256:16f67edf8d86b275b569df141b8afda9b81f1dc22ca0e4164441e37d95de5067",
+            "locator": {
+              "kind": "symbol",
+              "name": "BudgetAgreementTests.test_the_declaration_is_the_ceiling_this_module_screens"
+            },
+            "path": "mcp/tests/test_memory_citation_agreement.py"
+          },
+          "id": "PRF-H98D4T"
+        },
+        {
+          "after": {
+            "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+            "content": "sha256:7b7a4ab943cd2f619257337ef90a4d21458611132e4053079a038590171c7843",
+            "locator": {
+              "end": 371,
+              "kind": "line_range",
+              "start": 371
+            },
+            "path": "pyproject.toml"
+          },
+          "before": {
+            "blob": "b520c3a78cd4ab7c42e14e4dffdf122a1c563315",
+            "content": "sha256:491f64c08426768394069607b3be0fb9b7d786a7920b9f6f8f01cd6b8d1cf425",
+            "locator": {
+              "end": 370,
+              "kind": "line_range",
+              "start": 370
+            },
+            "path": "pyproject.toml"
+          },
+          "id": "RLZ-YH43T3"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "replace",
+      "id": "ROW-HP8C6G",
+      "items": [
+        "sha256:5c4f20f8ab954f3845cb4c5e313e2927ad273630c461ee9bb4e97e78c0c9c228"
+      ],
+      "reason": "Architect ruling A (2026-12-01, M1480): unit_case_budget moved from 10000 to 10500 at pyproject.toml:371 after confirming all 56 added unit cases belong in the unit lane; re-anchored RLZ-YH43T3 and replaced stale 10000 proof facet PRF-H98D4T. Evidence (L69-I3-budget-INV-Q2VTFP): collect-only (-o unit_case_budget=100000) on main merges: 2a7ee4d8 9958, 66a84d13 10013, freeze 1 10009; node-id diff and lane scan scratch/worker/1b9511a9-82d1-403b-84dc-f2b87a0cec71/budget/{added-vs-2a7ee4d8.ids,added-scan.txt}; freeze-2 default collect without override: 10009/10085, exit 0",
+      "revision": 5,
+      "subject": "INV-Q2VTFP"
+    },
+    {
+      "disposition": "changed",
+      "effect": "restore",
+      "id": "ROW-HWETMN",
+      "items": [
+        "sha256:d9fd43a934072ba8bf63a3a27f7b5a264d00f1cf0f22899da8b8702ddf9802ed"
+      ],
+      "reason": "L69-I3-MR1-F3: re-read docs/install/claude-code.md against code freeze 4 (ddc0b0f2); paseo_launch.py changed only recovery_note measurement (_home_part, _measured), leaving Claude Code setup and denied-tool guidance unchanged, advancing revision 20 to 21.",
+      "revision": 21,
+      "subject": "DPD-3E9E2R"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-HYVSJE",
+      "items": [
+        "sha256:bc83427716c885563bf83dce861cd45ea866e975dea77fd9e8d4cd0ca3a613fd"
+      ],
+      "reason": "Test-support helper update in tool_answer_l111_test_support.py::assert_detail_holds_whole_result mirroring _without_repeated_enclosure; test support, not a separate product invariant.",
+      "subject": "hunk:sha256:bc83427716c885563bf83dce861cd45ea866e975dea77fd9e8d4cd0ca3a613fd"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-1V9ARB",
+          "revision": 1
+        },
+        {
+          "id": "INV-701KQ9",
+          "revision": 1
+        },
+        {
+          "id": "INV-REPB8B",
+          "revision": 1
+        },
+        {
+          "id": "INV-VH0QZ1",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-KB9S8W",
+      "items": [
+        "sha256:4bc273425b828cc63236f40424bc782afc508a68b44da70c3ffe969d29521a50"
+      ],
+      "reason": "Examined all four members after re-anchoring INV-1V9ARB; bounded status projection and corpus guarantees are unchanged.",
+      "revision": 2,
+      "subject": "FAM-ZVFPWJ"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-47NR7E",
+          "revision": 1
+        },
+        {
+          "id": "INV-8F4C0F",
+          "revision": 1
+        },
+        {
+          "id": "INV-9Z6T69",
+          "revision": 1
+        },
+        {
+          "id": "INV-M36NT5",
+          "revision": 1
+        },
+        {
+          "id": "INV-T50898",
+          "revision": 1
+        },
+        {
+          "id": "INV-XXG2W0",
+          "revision": 2
+        },
+        {
+          "id": "INV-ZYKN6P",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-KTXW8M",
+      "items": [
+        "sha256:e6763c4640c9e8257c7938aef9c1d9c8acddcdfc007b5a5f88523755ce57b0e3"
+      ],
+      "reason": "Examined all seven members after re-anchoring INV-47NR7E; file-brief assembly and refresh guarantees are unchanged.",
+      "revision": 2,
+      "subject": "FAM-0TR1G5"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-MAE6AP",
+      "items": [
+        "sha256:854d8ef5b4b829f226cae6021951a8740d5226cdcc854be8169f726b8351df1d"
+      ],
+      "reason": "Documented _without_repeated_enclosure and complete_tool_response omitting next['args'] when next['args'] without repeated enclosure_path matches top-level nextArgs (BUG-R72@v1 amendment 5 rule 1), re-anchored [3] and added [13].",
+      "sources": [
+        {
+          "blob": "36aa5989757fc8517b3ab2ffb08bee770dd0154a",
+          "path": "mcp/src/agents_remember/application/tool_response.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/tool_response.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-MX473T",
+      "items": [
+        "sha256:051e0da915057f31d77426a387a91a562e3f5b77b8629af9cedabbf7811a47d1"
+      ],
+      "reason": "Documented that deep-path recovery-note assertions measure the home folder as one character (BUG-R72@v1 amendment 4) and re-anchored [1], [2], [3].",
+      "sources": [
+        {
+          "blob": "c7c7a51ea81ad510f194a51ae99208e533813182",
+          "path": "mcp/tests/test_paseo_agent_tools.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_paseo_agent_tools.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-NCTMPP",
+      "items": [
+        "sha256:b267172a6ea282df19d29a98acd9056895778f38a08f80e71c094038b35af67a"
+      ],
+      "reason": "Documented the updated answer-shaping helper accounting for omitted next.args when enclosure_path repeats contract_path (BUG-R72@v1 amendment 5 rule 1) and re-anchored [5].",
+      "sources": [
+        {
+          "blob": "df5a1c1f3a91e17f835fac66ffd04aba0730fb4d",
+          "path": "mcp/tests/tool_answer_l111_test_support.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/tool_answer_l111_test_support.py"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R72",
+          "packet": "requirements/BUG-R72-v1-inherited-base-debt-behavioral-repair.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "b1fd11c1506f232eeb9659f4a2410e9a8752eb98",
+            "content": "sha256:dfb975b002026525cc8ccdf35158210f1e10fc85d8496eecbe06b240ce745b48",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_stub_matches_the_declared_pair"
+            },
+            "path": "mcp/tests/test_suite_budget.py"
+          },
+          "before": {
+            "blob": "730fe0af2f4f304ee6e4b2c76e0683cff9e842fa",
+            "content": "sha256:dfb975b002026525cc8ccdf35158210f1e10fc85d8496eecbe06b240ce745b48",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_stub_matches_the_declared_pair"
+            },
+            "path": "mcp/tests/test_suite_budget.py"
+          },
+          "id": "PRF-W4G24B"
+        },
+        {
+          "after": {
+            "blob": "b1fd11c1506f232eeb9659f4a2410e9a8752eb98",
+            "content": "sha256:8bba34ad515227109c3bc799e888d6bcba667c11ac74a24121a56eec97d41569",
+            "locator": {
+              "end": 17,
+              "kind": "line_range",
+              "start": 16
+            },
+            "path": "mcp/tests/test_suite_budget.py"
+          },
+          "before": {
+            "blob": "730fe0af2f4f304ee6e4b2c76e0683cff9e842fa",
+            "content": "sha256:7885e634d5fed5ff4509e800ab4a7e2cfc937fe43383802746c8f34f18e10012",
+            "locator": {
+              "end": 17,
+              "kind": "line_range",
+              "start": 16
+            },
+            "path": "mcp/tests/test_suite_budget.py"
+          },
+          "id": "RLZ-40PJ49"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-NJACFQ",
+      "items": [
+        "sha256:b3476d419044b6c3fef63d263158db2a662fe72972b69f7de6e287f726c36520"
+      ],
+      "reason": "Architect ruling A (2026-12-01, M1480): test_suite_budget.STUB_UNIT moved from 10000 to 10500; updated statement, applicability and RLZ-40PJ49 rationale and re-anchored PRF-W4G24B. Evidence (L69-I3-budget-INV-F0WP8H): collect-only (-o unit_case_budget=100000) on main merges: 2a7ee4d8 9958, 66a84d13 10013, freeze 1 10009; node-id diff and lane scan scratch/worker/1b9511a9-82d1-403b-84dc-f2b87a0cec71/budget/{added-vs-2a7ee4d8.ids,added-scan.txt}; freeze-2 default collect without override: 10009/10085, exit 0",
+      "revision": 5,
+      "subject": "INV-F0WP8H"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+            "content": "sha256:36d1d318eaa9a2af84c2f9e47728b03d520df730dc6332ecaab2619f69b8bc06",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "pyproject.toml"
+          },
+          "before": {
+            "blob": "b520c3a78cd4ab7c42e14e4dffdf122a1c563315",
+            "content": "sha256:3711458572df1e9658270d26db0cf50a1656b27b3a33e7e04698ba33401ecb81",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "pyproject.toml"
+          },
+          "id": "RLZ-G47RTT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-PS5418",
+      "items": [
+        "sha256:8558401e2f904cbafdb0c2438c44ff9496ae7bd64536d552be990b0b5f29f234"
+      ],
+      "reason": "Re-anchor RLZ-G47RTT (pyproject.toml whole file) at freeze 4 ddc0b0f2; file_size_armed and file-size detector rules are unchanged.",
+      "revision": 1,
+      "subject": "INV-PDCN3H"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-PSMFJD",
+      "items": [
+        "sha256:da7712b83632a0457671c95da6b52f921aaf9d7d1cc8cbcf6837125fcf05cf0f"
+      ],
+      "reason": "Updated T56 and surrounding selected-case budget prose to 10,500 unit and 2,000 integration cases (pyproject.toml:371-372), aligned recovery-note home-folder accounting, and re-anchored stale references [150], [287], [329], [427].",
+      "sources": [
+        {
+          "blob": "4dade2744f8eff0fe6d83992ce09640b887399c6",
+          "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "29cf47d7e274427824d534feb726f30d1c3099d0",
+            "content": "sha256:a0108c6511a450fd97b6c8724aafa340a84a32c105fc35ea7e5c4583024cba79",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "CONTRIBUTING.md"
+          },
+          "before": {
+            "blob": "4b86ad071981d024098f34d2130160eb29323359",
+            "content": "sha256:91cc93baa6a168d78f83ce439b2eec79ea05ed9fb12daa8109cabe93080f4df4",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "CONTRIBUTING.md"
+          },
+          "id": "RLZ-FS0ZY3"
+        },
+        {
+          "after": {
+            "blob": "1df01572850370fa4f312745acb01d0d0ddf333b",
+            "content": "sha256:d694076da3be8dc86f372362b6da973d5e00de300d17a3428bfa87848c0d6693",
+            "locator": {
+              "kind": "symbol",
+              "name": "_hold_leaf_lock"
+            },
+            "path": "mcp/tests/test_explainer_server.py"
+          },
+          "before": {
+            "blob": "66d120cb48f030eafa99a10e8e8f8ccda2764120",
+            "content": "sha256:d694076da3be8dc86f372362b6da973d5e00de300d17a3428bfa87848c0d6693",
+            "locator": {
+              "kind": "symbol",
+              "name": "_hold_leaf_lock"
+            },
+            "path": "mcp/tests/test_explainer_server.py"
+          },
+          "id": "RLZ-QQEJDN"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-QNTF0H",
+      "items": [
+        "sha256:3f680c26a2f0b44d26444498f899179fb4bc8140ed77ad386e4d0193a621967a"
+      ],
+      "reason": "Re-anchor RLZ-FS0ZY3 (CONTRIBUTING.md whole file) and RLZ-QQEJDN (test_explainer_server.py::_hold_leaf_lock) at freeze 4 ddc0b0f2; timing-wait guidance and lock helper are unchanged.",
+      "revision": 1,
+      "subject": "INV-7AAS8F"
+    },
+    {
+      "considered": [
+        "FAM-GPNRVQ",
+        "FAM-MS7NC5"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-R3CEV6",
+      "items": [
+        "sha256:55a793ac083e25fd7fc4b567bbbfe58cb4b083d64ee4b55d36a413973d61cac1"
+      ],
+      "reason": "FAM-GPNRVQ governs comparison-bound frame evidence and FAM-MS7NC5 governs comparison-scoped explainer authoring lifecycle; neither shares a multi-invariant joint guarantee with explainer_answer_bounds.py refusing to recreate a removed explainer workspace directory on an over-bound spill write, so INV-8JH76W stands alone.",
+      "revision": 1,
+      "subject": "membership:INV-8JH76W"
+    },
+    {
+      "disposition": "changed",
+      "effect": "restore",
+      "id": "ROW-RQNJTM",
+      "items": [
+        "sha256:607299f2a348f176f36a434ea512943392a1ece938393199c0b1a63512f3325b"
+      ],
+      "reason": "L69-I3-MR1-F3: re-read docs/host.md against code freeze 4 (ddc0b0f2); paseo_launch.py changed only recovery_note measurement (_home_part, _measured), and exclusion_applied_agent/agent_create_input shifted byte-identically from 585-605 to 603-623, leaving host guidance unchanged, advancing revision 31 to 32.",
+      "revision": 32,
+      "subject": "DPD-K2QMWQ"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-RSTRVK",
+      "items": [
+        "sha256:8bbc0097fe24fae546a9cc5a72e63c4363af0fd3f1c41fae00da6c9612cbfaf0",
+        "sha256:b230ad340204da0b02b63d110f916e45fc6676eeedf9f0848f2192c6fc4c02eb",
+        "sha256:d045b31159245dcb3ec8762cabb453216dc7e12be3c3a5f078e393a7110763dd"
+      ],
+      "reason": "Documented that step-up recovery tests bind an Architect caller identity on the shared role_start_tool seam (M1470 / M1477 ruling B) and re-anchored [2].",
+      "sources": [
+        {
+          "blob": "03b023c457aea8c2019797296cfe30c99711f8cf",
+          "path": "mcp/tests/test_step_up_recovery.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_step_up_recovery.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-SHBTQV",
+      "items": [
+        "sha256:4f3912bee3de0a1e9108483177b58cef92ebef1a1194e4c3da2ea543b691b78a"
+      ],
+      "reason": "Updated the declared budget pin from 10,000/2,000 to 10,500 unit and 2,000 integration cases while preserving the three pre-existing stale-site entries (T79/T112/T125, WKN-TZWM2C) and re-anchored [10], [14], [24], [25], [33], [34].",
+      "sources": [
+        {
+          "blob": "f3556b47773d2f3803f20b06632d423fdffce4a4",
+          "path": "mcp/tests/test_memory_citation_agreement.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_memory_citation_agreement.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-SV1JB0",
+      "items": [
+        "sha256:7c89f0809ba569d485ae5dd84257df3728879f8a749ca32bceebad5b600b0392",
+        "sha256:cc9d9f51e95e1194f83e642a5fe317e88253bfc59474ba477ef6ffba89d69378"
+      ],
+      "reason": "Documented that write_scratch never recreates a missing workspace directory and raises FileNotFoundError, which bounded catches to return preserved state/refusal with notKept and no file path (BUG-R72@v1 amendment 5 rule 2); re-anchored [2], [3].",
+      "sources": [
+        {
+          "blob": "dfd556a5400329dd87fb1570c52c77f56ce2ee73",
+          "path": "mcp/src/agents_remember/canvas/explainer_answer_bounds.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/canvas/explainer_answer_bounds.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "restore",
+      "id": "ROW-T5NZ47",
+      "items": [
+        "sha256:55b4ccbd719f7e79d7a22fd8413fc2b83c5af689cbf16b7859b6f317c60abe0a"
+      ],
+      "reason": "L69-I3-MR1-F3: re-read docs/install/hermes.md against code freeze 4 (ddc0b0f2); paseo_launch.py changed only recovery_note measurement (_home_part, _measured), leaving Hermes setup, held-message and tool-server guidance unchanged, advancing revision 22 to 23.",
+      "revision": 23,
+      "subject": "DPD-GHEXS9"
+    },
+    {
+      "disposition": "changed",
+      "effect": "restore",
+      "id": "ROW-T6QKWC",
+      "items": [
+        "sha256:30f8898617b4b802eee99a385ce4c1856ec9776df3544015342d8f22b45b56c1"
+      ],
+      "reason": "L69-I3-MR1-F3: re-read docs/install/codex.md against code freeze 4 (ddc0b0f2); paseo_launch.py changed only recovery_note measurement (_home_part, _measured), leaving tool_server_definition and Codex role-agent setup unchanged, advancing revision 14 to 15.",
+      "revision": 15,
+      "subject": "DPD-GNFCSM"
+    },
+    {
+      "disposition": "changed",
+      "effect": "restore",
+      "id": "ROW-W4J0Y0",
+      "items": [
+        "sha256:674871a1e906c89228939c9fae982ea8e38a9f42c53856d665b8a59b59e9fb41"
+      ],
+      "reason": "L69-I3-MR1-F3: re-read docs/guides/refresh-stale-onboarding.md against code freeze 4 (ddc0b0f2); tool_response.py changed only _without_repeated_enclosure deduplication of next.args against nextArgs, leaving onboarding refresh guidance and tool surfaces unchanged, advancing revision 8 to 9.",
+      "revision": 9,
+      "subject": "DPD-TCXJRQ"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-WRRA8K",
+      "items": [
+        "sha256:045f7fa2b3fa5dc5a1a9607ea5fdc3a9a88da2387eb8d04b5d8d6445e80dcbc2"
+      ],
+      "reason": "Documented home-folder-as-one recovery-note budgeting (count(report_home) == len(HOME) == 1) in _recovery_note_length and recovery_note (BUG-R72@v1 amendment 4) and re-anchored [8], [11], [13].",
+      "sources": [
+        {
+          "blob": "4dade2744f8eff0fe6d83992ce09640b887399c6",
+          "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/paseo_launch.py"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R72",
+          "packet": "requirements/BUG-R72-v1-inherited-base-debt-behavioral-repair.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "covers": [],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-XAEZXM",
+      "items": [],
+      "reason": "L69-I3-MR1-F4: dropped non-deterministic proof PRF-ECN1EF (test_a_grade_at_a_binding_the_environment_left_is_refused only reaches the spill at a long root and makes no late grade call); deterministic forced-bound proof PRF-77ZVBA stays.",
+      "revision": 1,
+      "subject": "INV-8JH76W"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-XEV9JJ",
+      "items": [
+        "sha256:a17e81970450c363071371e969ea854dc19313df4b985cf5cb810e506ae5f2f4"
+      ],
+      "reason": "Updated declared root budget constants from 10,000/2,000 to 10,500 unit and 2,000 integration cases while keeping the independent 1,000/250 lower-rail fixture, and re-anchored [25].",
+      "sources": [
+        {
+          "blob": "1cbd27d44bd98282706c6eb2f2812fef0dc636c8",
+          "path": "mcp/tests/test_task_reopen_series_extension.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_task_reopen_series_extension.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "65f7445e6486f06279804365f2a8ea4953f136db",
+            "content": "sha256:3b997d7c8e812d3b584c33737ddac69af36a8024f6823a127cfa25d0e264ce30",
+            "locator": {
+              "kind": "symbol",
+              "name": "DeepLaunchFolderTests.test_the_note_and_the_path_it_names_tell_the_same_at_any_depth"
+            },
+            "path": "mcp/tests/test_paseo_launch.py"
+          },
+          "before": {
+            "blob": "fbef0b9b6cd2d6311f5c7fb61e8cd20c61e15a28",
+            "content": "sha256:3b997d7c8e812d3b584c33737ddac69af36a8024f6823a127cfa25d0e264ce30",
+            "locator": {
+              "kind": "symbol",
+              "name": "DeepLaunchFolderTests.test_the_note_and_the_path_it_names_tell_the_same_at_any_depth"
+            },
+            "path": "mcp/tests/test_paseo_launch.py"
+          },
+          "id": "PRF-5Y115C"
+        },
+        {
+          "after": {
+            "blob": "4dade2744f8eff0fe6d83992ce09640b887399c6",
+            "content": "sha256:e03f50b985797d67f16704a4ec2110cda1b565e123541e8154abe6a482286cbe",
+            "locator": {
+              "kind": "symbol",
+              "name": "recovery_note"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "before": {
+            "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+            "content": "sha256:a82b0108b65417661402d17fbb334d7b33c48fbd13fc9ee36116f7599d0216ab",
+            "locator": {
+              "kind": "symbol",
+              "name": "recovery_note"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "id": "RLZ-8F7RC7"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-XH6FCQ",
+      "items": [
+        "sha256:f3e64d23ca6d93fd2175d1b731833a5ad22be8604e9a563153b6b31ca076f6ab"
+      ],
+      "reason": "Re-anchor RLZ-8F7RC7 (paseo_launch.py::recovery_note) and PRF-5Y115C at freeze 4 ddc0b0f2; meaning is unchanged because the recovery note and first-message line still name the same absolute locator and SHA-256.",
+      "revision": 1,
+      "subject": "INV-B31E3G"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "36aa5989757fc8517b3ab2ffb08bee770dd0154a",
+            "content": "sha256:88b3e5a4d2e2dfb629e41babb8b58341f82ddbd0033efc4a738ac18d97015af5",
+            "locator": {
+              "kind": "symbol",
+              "name": "complete_tool_response"
+            },
+            "path": "mcp/src/agents_remember/application/tool_response.py"
+          },
+          "before": {
+            "blob": "44965514704f09508b78c29839ced880346b1479",
+            "content": "sha256:515def62c972eebeb82b85386b549e5f1b26c515c4623479caedfac532cad505",
+            "locator": {
+              "kind": "symbol",
+              "name": "complete_tool_response"
+            },
+            "path": "mcp/src/agents_remember/application/tool_response.py"
+          },
+          "id": "RLZ-REZN43"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-XJ3K7G",
+      "items": [
+        "sha256:fdd51ba0d703141fbbe85288dc0a33082d0215f72b24a9011d6de8588213da75"
+      ],
+      "reason": "Re-anchor RLZ-REZN43 (tool_response.py::complete_tool_response) at freeze 4 ddc0b0f2; complete_tool_response only added _without_repeated_enclosure comparison before dropping duplicate next.args, leaving status projection semantics unchanged.",
+      "revision": 1,
+      "subject": "INV-1V9ARB"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-XXDY84",
+      "items": [
+        "sha256:1a2b7a194253c964c04e42d0b7ce611669560328ca21d32437792653e5970c25"
+      ],
+      "reason": "The weakness still stands at freeze 4 ddc0b0f2: L69 increment 3 updated only the declared 10500/2000 ceiling (T56), leaving the three stale live pins (T79, T112 count 53, T125) in test_memory_citation_agreement.py unchanged.",
+      "revision": 1,
+      "subject": "WKN-TZWM2C"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-Z54J08",
+      "items": [
+        "sha256:4f14a3dfa8285b4e514bec82d10779a98344b43cf2813dcab7a7024c645b65f2",
+        "sha256:664d6eccdbc01fc260b1b2030eea205597e98c7f4d0e1cad710a1f5f97e69eb2",
+        "sha256:9972ad7f63a6db032aae0e34fd5b3766ea91b65e27a55f373c8527d22573543f",
+        "sha256:e26afdba6317c0ba1fc84b6b6dd773f1e293e0d2544213d75baf2a861a359a7d"
+      ],
+      "reason": "Removed the claim for deleted test_bootstrap_overrides_are_validated_before_dispatch_when_a_host_is_configured (M1477 ruling B; INV-RNPZRD retired) and re-anchored [1].",
+      "sources": [
+        {
+          "blob": "00c9f324ec195c52bd7e5ff494b8a8e15a38afc2",
+          "path": "mcp/tests/test_mik_r196_bootstrap_one_call.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_mik_r196_bootstrap_one_call.py"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:aa3ecf2f6ea51c73bfa5a566793ebf001bd02a43c078649ac81033b11b67e664",
+      "record": "DPD-3E9E2R",
+      "revision": 21,
+      "writer": {
+        "at": "2026-12-01T12:11:07+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L69",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "8c4a1d3e-6b29-4f71-a3e8-120111560001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:f1a39a440872bf996bf2f1cc05387ccf4618f69aa85436ed450d0a867aecad97",
+      "record": "DPD-78737N",
+      "revision": 41,
+      "writer": {
+        "at": "2026-12-01T12:11:07+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L69",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "8c4a1d3e-6b29-4f71-a3e8-120111560001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:c031770d08c4181ed34f73ebbb184242d36b10c7d224f8b7fc0eec9130dfd027",
+      "record": "DPD-86HJGF",
+      "revision": 38,
+      "writer": {
+        "at": "2026-12-01T12:11:07+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L69",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "8c4a1d3e-6b29-4f71-a3e8-120111560001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:452d5a4e0940677b7983a7b441b6278a80283ecb25803a71f3e11f6ac31a8111",
+      "record": "DPD-GHEXS9",
+      "revision": 23,
+      "writer": {
+        "at": "2026-12-01T12:11:07+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L69",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "8c4a1d3e-6b29-4f71-a3e8-120111560001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:ecbd13913f681c717596d7ce10e081f0053ab7ab7c137e002f105a5130a2f69d",
+      "record": "DPD-GNFCSM",
+      "revision": 15,
+      "writer": {
+        "at": "2026-12-01T12:11:07+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L69",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "8c4a1d3e-6b29-4f71-a3e8-120111560001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:92607c00ed195b7bfed46d3751b903b4b8a9b7b42ae40baef8c84e3a2e908f89",
+      "record": "DPD-K2QMWQ",
+      "revision": 32,
+      "writer": {
+        "at": "2026-12-01T12:11:07+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L69",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "8c4a1d3e-6b29-4f71-a3e8-120111560001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:0408a4ad08b567a907144bf171ce2a9e74ea383a32865a4728a406dcbf691e8a",
+      "record": "DPD-TCXJRQ",
+      "revision": 9,
+      "writer": {
+        "at": "2026-12-01T12:11:07+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L69",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "8c4a1d3e-6b29-4f71-a3e8-120111560001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:41e46d9ec0bf73feb860570d0247df7d4c2e48606504e92a7e95b9ac54ef19aa",
+      "record": "DPD-X6G7K3",
+      "revision": 42,
+      "writer": {
+        "at": "2026-12-01T12:11:07+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L69",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "8c4a1d3e-6b29-4f71-a3e8-120111560001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:e3d6ae1cc363accc2e37efd62ec77c6eb2a0fdf0f826944c8c57645f1fb03c9c",
+      "record": "DPD-ZT8YY7",
+      "revision": 58,
+      "writer": {
+        "at": "2026-12-01T12:11:07+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L69",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "8c4a1d3e-6b29-4f71-a3e8-120111560001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:403d3eaf8783f6f8af92b491b47b6ac975dff0827943edb1ebdf4dc28c605fbf",
+      "record": "FAM-40M4RD",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-01T12:11:07+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L69",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "8c4a1d3e-6b29-4f71-a3e8-120111560001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:8061d15a05b79959d6d6673cd0a22b89b49d3d281c94e050e85ed3a50655b831",
+      "record": "FAM-QH2SJV",
+      "revision": 5,
+      "writer": {
+        "at": "2026-12-01T12:11:07+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L69",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "8c4a1d3e-6b29-4f71-a3e8-120111560001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:2905099a057b409eb614310dd9f768e5b56ac9aeba26c25226f63a12c9eb5dd3",
+      "record": "INV-3NAQA6",
+      "revision": 5,
+      "writer": {
+        "at": "2026-12-01T12:11:07+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L69",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "8c4a1d3e-6b29-4f71-a3e8-120111560001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:a34551bc78dc5c48257e870ed6204b408f57a085ec6c962cecf57d9a28a0e8d7",
+      "record": "INV-8JH76W",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-01T12:11:07+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L69",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "8c4a1d3e-6b29-4f71-a3e8-120111560001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:61731ff1e454ed684b8573cddf587cf39c4c8e08ca1c0f07e4ba92ac83cda7ab",
+      "record": "INV-F0WP8H",
+      "revision": 5,
+      "writer": {
+        "at": "2026-12-01T12:11:07+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L69",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "8c4a1d3e-6b29-4f71-a3e8-120111560001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:7ade3b5911804cbffe29e728e27b426d7dbf678af12b5b3a4bdeb39887e436df",
+      "record": "INV-MNRPTE",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-01T12:11:07+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L69",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "8c4a1d3e-6b29-4f71-a3e8-120111560001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:a8be9c1f58b0f9c7137958b5611e7a422228193cd58ec9efd8d69bdca1c582c0",
+      "record": "INV-Q2VTFP",
+      "revision": 5,
+      "writer": {
+        "at": "2026-12-01T12:11:07+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L69",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "8c4a1d3e-6b29-4f71-a3e8-120111560001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:94a4d2d92e80881a4b0239f9c5e9a01ea87a139b2097de77afcba909c7124895",
+      "record": "INV-RBJQVS",
+      "revision": 5,
+      "writer": {
+        "at": "2026-12-01T13:01:40+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L69",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "8c4a1d3e-6b29-4f71-a3e8-120111560001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:15cccb618d85821b3cee6880e38fa7634fe3d0751493b306abea9c5e1869362f",
+      "record": "INV-Z3DDAX",
+      "revision": 5,
+      "writer": {
+        "at": "2026-12-01T12:11:07+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L69",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "8c4a1d3e-6b29-4f71-a3e8-120111560001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:6c3a5897e03fd71e90ec1456c7850cb1b52dadcf5edd8178c6cec27646cf5cbc",
+      "record": "INV-ZBKDZR",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-01T13:01:40+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L69",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "8c4a1d3e-6b29-4f71-a3e8-120111560001",
+        "task": "261112-BUG"
+      }
+    }
+  ]
+}
