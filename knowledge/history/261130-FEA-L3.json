@@ -1,0 +1,66 @@
+{
+  "closed": true,
+  "leaf": "261130-FEA-L3",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-01T21:56:48+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261130-FEA-L3",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "00782282-4381-42ae-9f3e-3e9b87b342a5",
+      "task": "261130-FEA"
+    },
+    "reviewer": {
+      "at": "2026-12-01T21:56:48+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261130-FEA-L3",
+      "model": "gemini-4-neon-high",
+      "role": "reviewer",
+      "seat": "3cde7df8-e17a-4f24-ab9c-69db211b763b",
+      "task": "261130-FEA"
+    },
+    "round": 1,
+    "tree": "0474f5dcdf54016523fa5aa8b727aec2a0d79704",
+    "verdictRef": "notes/reports/reviewer/3cde7df8-e17a-4f24-ab9c-69db211b763b/role-launch/261130-FEA-L3-memory-round-1-verdict.md"
+  },
+  "rows": [
+    {
+      "deferralIds": [
+        "DFR-CHCWF5"
+      ],
+      "disposition": "changed",
+      "effect": "restore",
+      "id": "ROW-XFBAB6",
+      "items": [
+        "sha256:5ed3b014add0bd55c3b0f65e5083478bbe191c1a07dcbb55ca25e09b27ef4187"
+      ],
+      "reason": "Confirmed DPD-3P9XTZ against candidate tree 75d08b452ae9 over mcp-v3.2.0 under FEA-R03@v1, resolved due deferral DFR-CHCWF5 after verifying ROADMAP.md lines 137-138 accurately reflect FTS5 word search without promising semantic search, verified lines 141-144 against the decision-model experiment reports and public-prose rules, and refreshed all four stands_on file blobs (reconsideration.py, ReviewTree.tsx, docs/concepts.md, docs/benchmarks-methodology.md) with zero contradictions.",
+      "revision": 13,
+      "subject": "DPD-3P9XTZ"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:ae36e749cc2b80464c8e84df8ac4b07ad637519da1895e9f5d7826cb4a20e9ca",
+      "record": "DPD-3P9XTZ",
+      "revision": 13,
+      "writer": {
+        "at": "2026-12-01T21:42:24+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261130-FEA-L3",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "00782282-4381-42ae-9f3e-3e9b87b342a5",
+        "task": "261130-FEA"
+      }
+    }
+  ]
+}
