@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "94f115b3692a1d775ccb4c815b452961df1606b9",
-    "commit": "2a7ee4d8a89ae6015421b5995d00a97fc8d7de66",
+    "codeTree": "ddc0b0f2151bdab3e15b79aeae7f31f6915a3ddc",
+    "commit": "66a84d133dec7bee21303761ddc69ed02f5678a9",
     "role": "curator",
-    "statement": "docs/host.md holds at code 2a7ee4d8 with this leaf's change (tree 94f115b3): the plug-in tells a parent when a role agent's turn ended without a hand-off, as 261112-BUG-L77 confirmed; it places the first host install in the Bootstrap launcher view, as 261130-FEA-L1 confirmed, and its section on the tool server of a role agent matches the forwarder, the seat server's idle end, the two socket folders, one server per build with the stale count in server_info, the fallback, seat-serving.jsonl and the plannedServing records of a start.",
-    "task": "261112-BUG-L14",
+    "statement": "docs/host.md holds unchanged at code 66a84d133 with L69 increment 3 freeze 4 (tree ddc0b0f2): paseo_launch.py changed only recovery_note measurement (_home_part, _measured); tool_server_definition, planned_serving and the shifted exclusion_applied_agent/agent_create_input lines (603-623) are byte-identical.",
+    "task": "261112-BUG-L69",
     "uncommitted": true
   },
   "document": "docs/host.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 31,
+  "revision": 32,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -86,7 +86,7 @@
       "path": "mcp/src/agents_remember/package_data/host-harness-homes.json"
     },
     {
-      "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+      "blob": "4dade2744f8eff0fe6d83992ce09640b887399c6",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_launch.py"
     },
@@ -180,12 +180,12 @@
     },
     {
       "anchor": {
-        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+        "blob": "4dade2744f8eff0fe6d83992ce09640b887399c6",
         "content": "sha256:f7fe5f733af7cdd899cc88665fb4b49b9e5a432c578048b6f350e3b85e4bfa2c",
         "locator": {
-          "end": 605,
+          "end": 623,
           "kind": "line_range",
-          "start": 585
+          "start": 603
         },
         "path": "mcp/src/agents_remember/cli/paseo_launch.py"
       },
@@ -278,7 +278,7 @@
     },
     {
       "anchor": {
-        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+        "blob": "4dade2744f8eff0fe6d83992ce09640b887399c6",
         "content": "sha256:bf0a4d22030f487d0430719370535a0a1d9b7be7ef9010e43c123be3b2f0f1ca",
         "locator": {
           "kind": "symbol",
@@ -552,7 +552,7 @@
     },
     {
       "anchor": {
-        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+        "blob": "4dade2744f8eff0fe6d83992ce09640b887399c6",
         "content": "sha256:6f76cd29ed2b559521ec5897324c5c6f1c0e46d07017c9179db89446174fc0aa",
         "locator": {
           "kind": "symbol",
@@ -617,14 +617,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-01T04:46:27+01:00",
+    "at": "2026-12-01T12:11:07+01:00",
     "by": "agent",
     "effort": "high",
-    "harness": "claude",
-    "leaf": "261112-BUG-L14",
-    "model": "claude-opus-5-5",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L69",
+    "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "seat": "8c4a1d3e-6b29-4f71-a3e8-120111560001",
     "task": "261112-BUG"
   }
 }

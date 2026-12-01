@@ -7,13 +7,14 @@
   },
   "applicability": "Every role launch's recovery note.",
   "conditions": [
-    "The note is at most 600 characters; task references are shortened, least specific first, before the locator and the SHA-256 are touched.",
-    "A note that still cannot fit is refused before the agent starts, and the refusal names the task references and the locator as the cause while saying that the folder is not one."
+    "The note is at most 600 characters when the home folder's path at the start of a locator under Path.home() is counted as one character (as if spelled ~); any locator outside Path.home() counts whole. Task references are shortened, least specific first, before the locator and SHA-256 are touched.",
+    "A note that still cannot fit by that measure is refused before the agent starts, and the refusal names the task references and the locator as the cause while stating that the home folder is counted as one and the folder is not the cause."
   ],
   "exclusions": [
     "The first message's content.",
     "The roles' own task references and their spelling.",
-    "A deep report folder as a refusal cause."
+    "A deep report folder or a long home-folder path as a refusal cause.",
+    "The refusal's exact wording (no test asserts the 'counted as one' or 'the folder is not the cause' refusal phrasing; tests currently check only 'within 600 characters')."
   ],
   "id": "INV-ZBKDZR",
   "origin": {
@@ -27,27 +28,20 @@
     "leaf": "260928-MIK-L199",
     "task": "260928-MIK"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "The 600-character recovery-note ceiling and its impossible-to-fit refusal remain enforced before an agent starts.",
+  "statement": "The recovery note is at most 600 characters when the home folder's path at the start of the locator it names is counted as one character, so its absolute locator and SHA-256 stay whole at any home-folder length, task references are shortened first, and a note that still cannot fit by that measure is refused before the agent starts.",
   "supersedes": [],
+  "title": "Recovery-note 600-character ceiling counts the home folder as one",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "260928-MIK-L199",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "260928-MIK",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-12-01T13:01:40+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L69",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "8c4a1d3e-6b29-4f71-a3e8-120111560001",
+    "task": "261112-BUG"
   }
 }

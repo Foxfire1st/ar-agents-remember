@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Guarded by test_explainer_server; prevents an over-bound refusal after explainer retirement from recreating a removed workspace directory on disk via mkdir(parents=True)."
+  },
+  "applicability": "Every explainer tool answer checked by explainer_answer_bounds.bounded whose token count exceeds the tool's bound.",
+  "conditions": [
+    "write_scratch checks that the workspace directory already exists and raises FileNotFoundError instead of creating it.",
+    "bounded catches FileNotFoundError and returns the preserved state and refusal keys together with a notKept sentence and no answer file path."
+  ],
+  "exclusions": [
+    "Over-bound answers while the workspace directory still exists, which continue to spill into scratch/answers/.",
+    "Under-bound answers, which return unchanged without touching scratch."
+  ],
+  "id": "INV-8JH76W",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "scratch/worker/1b9511a9-82d1-403b-84dc-f2b87a0cec71/redgreen2/; /var/tmp/agents-remember/ar-29beae39532f/lanes/dumpx-160.jsonl"
+      ],
+      "path": "261112-BUG-L69-curator-increment3-p1"
+    },
+    "handoffEntry": "BUG-R72@v1 amendment 5 (SHA-256 f0d48245) rule 2 / an over-bound explainer answer never recreates a removed workspace",
+    "leaf": "261112-BUG-L69",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "An explainer tool answer over its bound is written to scratch/answers/ only inside an existing workspace; once the workspace is removed, no file is written and the reply keeps state and refusal with a notKept sentence, so a removed environment stays removed.",
+  "supersedes": [],
+  "title": "Over-bound explainer answer never recreates a removed workspace",
+  "writer": {
+    "at": "2026-12-01T12:11:07+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L69",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "8c4a1d3e-6b29-4f71-a3e8-120111560001",
+    "task": "261112-BUG"
+  }
+}

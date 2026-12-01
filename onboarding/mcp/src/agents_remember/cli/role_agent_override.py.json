@@ -76,28 +76,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2b5a1b0cda1b430e64756ce5aaa3403ba1edcadd",
+            "blob": "00c9f324ec195c52bd7e5ff494b8a8e15a38afc2",
             "content": "sha256:570ccf55ae775a4138a756c2eede73c0714e3043a4e8717d16caca4cc15760dd",
             "locator": {
               "kind": "symbol",
               "name": "test_other_roles_still_refuse_a_model_without_its_agent"
-            },
-            "path": "mcp/tests/test_mik_r196_bootstrap_one_call.py"
-          },
-          "kind": "test"
-        }
-      ]
-    },
-    "4": {
-      "note": "Bootstrap overrides are validated before dispatch when a host is configured.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "2b5a1b0cda1b430e64756ce5aaa3403ba1edcadd",
-            "content": "sha256:cd7a16323f92584da8e2d0d1497e7048d56237f96acc67955f7e784e87f65ff0",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_bootstrap_overrides_are_validated_before_dispatch_when_a_host_is_configured"
             },
             "path": "mcp/tests/test_mik_r196_bootstrap_one_call.py"
           },

@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "94f115b3692a1d775ccb4c815b452961df1606b9",
-    "commit": "2a7ee4d8a89ae6015421b5995d00a97fc8d7de66",
+    "codeTree": "ddc0b0f2151bdab3e15b79aeae7f31f6915a3ddc",
+    "commit": "66a84d133dec7bee21303761ddc69ed02f5678a9",
     "role": "curator",
-    "statement": "CONTRIBUTING.md stands unchanged at code 2a7ee4d8 (tree 94f115b3) and still holds: its pytest settings list and per-run environment, as leaf 69 confirmed, including at its increment 2, where conftest strips AR_LIVE_PASEO_HOST with the other live opt-ins and the named harness credentials and the live-host lane opts in only on its command line; its catalog descriptions and its sync-commit and Commit-Check-Pass passages, as leaf 78 confirmed; and the lane manifest it describes assigns every test file, the seat test files and leaf 69's live-host modules included, to exactly one lane.",
-    "task": "261112-BUG-L14",
+    "statement": "CONTRIBUTING.md holds at code 66a84d133 with L69 increment 3 freeze 4 (tree ddc0b0f2): line 242 now states unit_case_budget = 10500 and integration_case_budget = 2000, matching pyproject.toml:371-372; its pytest settings, environment isolation, catalog descriptions and sync-commit passages remain true.",
+    "task": "261112-BUG-L69",
     "uncommitted": true
   },
   "document": "CONTRIBUTING.md",
@@ -17,11 +17,11 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 40,
+  "revision": 41,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "b520c3a78cd4ab7c42e14e4dffdf122a1c563315",
+      "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
       "kind": "file",
       "path": "pyproject.toml"
     },
@@ -212,14 +212,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-01T04:46:27+01:00",
+    "at": "2026-12-01T12:11:07+01:00",
     "by": "agent",
     "effort": "high",
-    "harness": "claude",
-    "leaf": "261112-BUG-L14",
-    "model": "claude-opus-5-5",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L69",
+    "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "seat": "8c4a1d3e-6b29-4f71-a3e8-120111560001",
     "task": "261112-BUG"
   }
 }

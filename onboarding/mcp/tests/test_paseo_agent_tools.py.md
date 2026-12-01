@@ -10,7 +10,7 @@ The suite checks the same-build tool definition and returned binding, a compact 
 
 ## Locator path beside the stored artifact
 
-The hand-over cases read the written file through `canonicalPath`, which is the artifact beside the report, while the reference's `path` is the request's locator: the path the recovery note and the first message give the agent. The leaf retry that restores a removed report folder brings the same locator back, so the path the agent was given opens the restored bytes; the retry of a saved receipt compares `canonicalPath`, and the conflicting complete hand-over control passes a request id so publication settles a locator before writing. The recovery-note case asserts both the stored assignment beside the report and the reachable locator path, and the receipt keeps the two apart.
+The hand-over cases read the written file through `canonicalPath`, which is the artifact beside the report, while the reference's `path` is the request's locator: the path the recovery note and the first message give the agent. The leaf retry that restores a removed report folder brings the same locator back, so the path the agent was given opens the restored bytes; the retry of a saved receipt compares `canonicalPath`, and the conflicting complete hand-over control passes a request id so publication settles a locator before writing. The recovery-note cases assert both the stored assignment beside the report and the reachable locator path, keep the receipt fields apart, and verify exact 600 acceptance and 601 refusal both outside `HOME` and under a 300-character `HOME` where the home folder counts as one character (`RecoveryNoteTests.test_the_limit_and_the_shortest_form_are_exact`).
 
 The binding cases also accept the sprint-less shape for a manager, worker, reviewer or curator and a master-only Investigator, while a sprint-bound orchestrator without its sprint is refused.
 
@@ -25,6 +25,7 @@ The launch-definition case pins `AR_PLAYWRIGHT` in the explicit carried-environm
 - The scoped current source carries the module/document behavior described above. [1]
 - New real report folders and retained alias receipts have distinct retry controls. [2]
 - The launch-definition case pins `AR_PLAYWRIGHT` in the explicit carried-environment register and checks that the host's module path appears unchanged in the tool-server definition. This is a definition-level environment assertion, not a browser load or page-publication result. [3]
+- Exact recovery-note limit case verifies 600 acceptance and 601 refusal both outside `HOME` and under a 300-character `HOME` counting the home folder as one character. [6]
 
 - The definition runs this build's forwarder isolated with only `--seat` and `--config`, and carries the source path, the launching write-location variables and the binding. [4]
 - A held seat's receipt names the forwarder command and `plannedServing` `seat server`. [5]

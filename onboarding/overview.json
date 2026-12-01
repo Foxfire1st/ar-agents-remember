@@ -374,7 +374,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b520c3a78cd4ab7c42e14e4dffdf122a1c563315",
+            "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
             "content": "sha256:90847aaa9f7b2bb210eccc1b78f3fe7a2e1e7d70ebfe59bb019d5d8f805ff611",
             "locator": {
               "end": 41,
@@ -1204,7 +1204,7 @@
         },
         {
           "anchor": {
-            "blob": "4b86ad071981d024098f34d2130160eb29323359",
+            "blob": "29cf47d7e274427824d534feb726f30d1c3099d0",
             "content": "sha256:7966d22bb88ffde688184c10411a22c4e29f4b914fce61537c99db17fcc3c28f",
             "locator": {
               "end": 408,
@@ -1239,8 +1239,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4b86ad071981d024098f34d2130160eb29323359",
-            "content": "sha256:91cc93baa6a168d78f83ce439b2eec79ea05ed9fb12daa8109cabe93080f4df4",
+            "blob": "29cf47d7e274427824d534feb726f30d1c3099d0",
+            "content": "sha256:a0108c6511a450fd97b6c8724aafa340a84a32c105fc35ea7e5c4583024cba79",
             "locator": {
               "kind": "file"
             },
@@ -1407,7 +1407,7 @@
         },
         {
           "anchor": {
-            "blob": "4b86ad071981d024098f34d2130160eb29323359",
+            "blob": "29cf47d7e274427824d534feb726f30d1c3099d0",
             "content": "sha256:a987f35360e6c923130e35e738e51fe98cdeea1499aa0eab7ea4e391d72ba5ec",
             "locator": {
               "end": 402,
@@ -4117,12 +4117,12 @@
         },
         {
           "anchor": {
-            "blob": "44965514704f09508b78c29839ced880346b1479",
-            "content": "sha256:0c12fa9c31ce381fe205de03f84185ff7e54e4e2cb2d9e7718d12f8c0a4b15d3",
+            "blob": "36aa5989757fc8517b3ab2ffb08bee770dd0154a",
+            "content": "sha256:b4f49564cbcaafd90a23b21d3ec166c9b0f1b01c92e86948ba36e487626ca57e",
             "locator": {
-              "end": 531,
+              "end": 545,
               "kind": "line_range",
-              "start": 407
+              "start": 420
             },
             "path": "mcp/src/agents_remember/application/tool_response.py"
           },
@@ -4309,12 +4309,12 @@
       ]
     },
     "368": {
-      "note": "Current budget guidance agrees with the root declaration.",
+      "note": "Current budget guidance agrees with the root declaration. Target: pyproject.toml.",
       "targets": [
         {
           "anchor": {
-            "blob": "3c6e0239bfeaad43239f0725759b605a205ed12e",
-            "content": "sha256:5cc762b4d189331c5ded06ea6a39b7807b870900c2568f4f91a9e5adec263710",
+            "blob": "8de363d3a88644e3581bff2145e9a4281ad2cbe8",
+            "content": "sha256:82516a36fb1b2a1e6111709887a8d78f0917e65e9a98b1dad63e96bdc53a85e0",
             "locator": {
               "end": 23,
               "kind": "line_range",
@@ -4326,12 +4326,12 @@
         },
         {
           "anchor": {
-            "blob": "b520c3a78cd4ab7c42e14e4dffdf122a1c563315",
-            "content": "sha256:a45f05c153d1b724bd7bfe5527b5534499d94b58cd5742e0a22db07b37cb65f7",
+            "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+            "content": "sha256:a102998a3a76d30d885d0cf359922bd1f635d7bbe47cf4c40250f8a4759778ff",
             "locator": {
-              "end": 371,
+              "end": 372,
               "kind": "line_range",
-              "start": 370
+              "start": 371
             },
             "path": "pyproject.toml"
           },
@@ -4344,7 +4344,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4b86ad071981d024098f34d2130160eb29323359",
+            "blob": "29cf47d7e274427824d534feb726f30d1c3099d0",
             "content": "sha256:fcb57e07c69242e57cf402b54e7177fa03764b47fb25050ddb65e4d460be6816",
             "locator": {
               "end": 160,
@@ -4636,8 +4636,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4b86ad071981d024098f34d2130160eb29323359",
-            "content": "sha256:91cc93baa6a168d78f83ce439b2eec79ea05ed9fb12daa8109cabe93080f4df4",
+            "blob": "29cf47d7e274427824d534feb726f30d1c3099d0",
+            "content": "sha256:a0108c6511a450fd97b6c8724aafa340a84a32c105fc35ea7e5c4583024cba79",
             "locator": {
               "kind": "file"
             },
@@ -4668,8 +4668,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3c6e0239bfeaad43239f0725759b605a205ed12e",
-            "content": "sha256:90329b2fbca51ed4d927deda8f373c4a35b82e1b2df24b952d8d7ac92c8f07fa",
+            "blob": "8de363d3a88644e3581bff2145e9a4281ad2cbe8",
+            "content": "sha256:3b5effc5323ead6491f8aed14da41b120c01b13a40dcd5df80f694b90effe379",
             "locator": {
               "kind": "file"
             },
@@ -5068,12 +5068,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b520c3a78cd4ab7c42e14e4dffdf122a1c563315",
-            "content": "sha256:a45f05c153d1b724bd7bfe5527b5534499d94b58cd5742e0a22db07b37cb65f7",
+            "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+            "content": "sha256:a102998a3a76d30d885d0cf359922bd1f635d7bbe47cf4c40250f8a4759778ff",
             "locator": {
-              "end": 371,
+              "end": 372,
               "kind": "line_range",
-              "start": 370
+              "start": 371
             },
             "path": "pyproject.toml"
           },

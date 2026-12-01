@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "43773442dc036099b1e1b09e474d46b04e6b0be7",
+        "blob": "03b023c457aea8c2019797296cfe30c99711f8cf",
         "content": "sha256:991b888d4b19beebccdf8690c2a372058ea500cfb6be0addd6b5f6996bd09979",
         "locator": {
           "kind": "symbol",
@@ -26,7 +26,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "43773442dc036099b1e1b09e474d46b04e6b0be7",
+            "blob": "03b023c457aea8c2019797296cfe30c99711f8cf",
             "content": "sha256:5f46971883794a6617fdd8d825271e9a0cb7ab8cb07f5f3270007f4d4610ca4b",
             "locator": {
               "kind": "symbol",
@@ -42,7 +42,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "43773442dc036099b1e1b09e474d46b04e6b0be7",
+            "blob": "03b023c457aea8c2019797296cfe30c99711f8cf",
             "content": "sha256:6870e73174b4b30fab5423ef36fc6751dc7e316f4092e812059a82a9fd4a2059",
             "locator": {
               "kind": "symbol",
@@ -54,12 +54,12 @@
       ]
     },
     "2": {
-      "note": "Source assertion: test_retryable_empty_seat_tool_answer_preserves_same_request. The declaration is not an execution receipt.",
+      "note": "Source assertion: `test_retryable_empty_seat_tool_answer_preserves_same_request` (running under a bound Architect caller environment). The declaration is not an execution receipt.",
       "targets": [
         {
           "anchor": {
-            "blob": "43773442dc036099b1e1b09e474d46b04e6b0be7",
-            "content": "sha256:08b0253c5c205f75dcfe81f7f0eebee5baed056d371b558eaa52e7703aa6e34e",
+            "blob": "03b023c457aea8c2019797296cfe30c99711f8cf",
+            "content": "sha256:5b776fd93cffc91689e7546a5ca2fd168ccd6e0957bdf1410ab11835a62aafc3",
             "locator": {
               "kind": "symbol",
               "name": "test_retryable_empty_seat_tool_answer_preserves_same_request"
@@ -74,7 +74,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "43773442dc036099b1e1b09e474d46b04e6b0be7",
+            "blob": "03b023c457aea8c2019797296cfe30c99711f8cf",
             "content": "sha256:9ced9aed8c51779af29b6e64f032eaff532eb8f55f27832cec4fc17d4d915041",
             "locator": {
               "kind": "symbol",
@@ -90,7 +90,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "43773442dc036099b1e1b09e474d46b04e6b0be7",
+            "blob": "03b023c457aea8c2019797296cfe30c99711f8cf",
             "content": "sha256:f5eb0f9cf366e22915787901e976fd4e9528a3e3dbbc9639d61a0999826c2fac",
             "locator": {
               "kind": "symbol",
@@ -106,7 +106,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "43773442dc036099b1e1b09e474d46b04e6b0be7",
+            "blob": "03b023c457aea8c2019797296cfe30c99711f8cf",
             "content": "sha256:b2e84c645c42743be0e29fa14a1d5010d576f8acaf16f89ee056b247f5e8c864",
             "locator": {
               "kind": "symbol",
@@ -122,7 +122,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "43773442dc036099b1e1b09e474d46b04e6b0be7",
+            "blob": "03b023c457aea8c2019797296cfe30c99711f8cf",
             "content": "sha256:991b888d4b19beebccdf8690c2a372058ea500cfb6be0addd6b5f6996bd09979",
             "locator": {
               "kind": "symbol",
@@ -138,7 +138,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "43773442dc036099b1e1b09e474d46b04e6b0be7",
+            "blob": "03b023c457aea8c2019797296cfe30c99711f8cf",
             "content": "sha256:a26a2c5e164e167625fe2e2b6f25b182709af6be739480a0d143666218ecc35c",
             "locator": {
               "kind": "symbol",
@@ -154,7 +154,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "43773442dc036099b1e1b09e474d46b04e6b0be7",
+            "blob": "03b023c457aea8c2019797296cfe30c99711f8cf",
             "content": "sha256:dfb0bdb3f2b8d5325a2ec4182a9adf929c8af52f99937e9e2d6e27f937bf57cc",
             "locator": {
               "kind": "symbol",
@@ -170,7 +170,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "43773442dc036099b1e1b09e474d46b04e6b0be7",
+            "blob": "03b023c457aea8c2019797296cfe30c99711f8cf",
             "content": "sha256:3c80992011479cb850362c7118da9c8d25f5d4ffbd195f2fb4bfd668a8173834",
             "locator": {
               "kind": "symbol",

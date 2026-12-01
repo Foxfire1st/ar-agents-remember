@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "fcd864dc08f5eb667d0454d0f51c78f48d090386",
+        "blob": "c7c7a51ea81ad510f194a51ae99208e533813182",
         "content": "sha256:89a6195b6e820ef1cda784428f63965d46c1ed836adac69c780d2fbf4fc1bec9",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "fcd864dc08f5eb667d0454d0f51c78f48d090386",
+        "blob": "c7c7a51ea81ad510f194a51ae99208e533813182",
         "content": "sha256:ee40f1e9e6c721898c621eadc7a225c73962f4cde850991be1dfc18fceb2ef24",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "fcd864dc08f5eb667d0454d0f51c78f48d090386",
+        "blob": "c7c7a51ea81ad510f194a51ae99208e533813182",
         "content": "sha256:7b0e0cd1fca05f209e23f9e74fb149939abbb4e92a59e01b5570251be3969252",
         "locator": {
           "kind": "symbol",
@@ -54,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "fcd864dc08f5eb667d0454d0f51c78f48d090386",
+        "blob": "c7c7a51ea81ad510f194a51ae99208e533813182",
         "content": "sha256:23595632f944f972f803cac8a0b233adbedccf20fc77876268d515f439688f48",
         "locator": {
           "kind": "symbol",
@@ -71,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "fcd864dc08f5eb667d0454d0f51c78f48d090386",
+        "blob": "c7c7a51ea81ad510f194a51ae99208e533813182",
         "content": "sha256:16da99a2af12298407c726759b957cf42f04291b8ad24273f5d2d7afbd2fe395",
         "locator": {
           "kind": "symbol",
@@ -88,7 +88,7 @@
     },
     {
       "anchor": {
-        "blob": "fcd864dc08f5eb667d0454d0f51c78f48d090386",
+        "blob": "c7c7a51ea81ad510f194a51ae99208e533813182",
         "content": "sha256:ee40f1e9e6c721898c621eadc7a225c73962f4cde850991be1dfc18fceb2ef24",
         "locator": {
           "kind": "symbol",
@@ -105,7 +105,7 @@
     },
     {
       "anchor": {
-        "blob": "fcd864dc08f5eb667d0454d0f51c78f48d090386",
+        "blob": "c7c7a51ea81ad510f194a51ae99208e533813182",
         "content": "sha256:35e43a82c7e4b8183e86ebe02944810ddd683234e741b7e33654755cb80ff199",
         "locator": {
           "kind": "symbol",
@@ -122,7 +122,7 @@
     },
     {
       "anchor": {
-        "blob": "fcd864dc08f5eb667d0454d0f51c78f48d090386",
+        "blob": "c7c7a51ea81ad510f194a51ae99208e533813182",
         "content": "sha256:37dda973b7b4e6c5b0ddbc93c4e6a2c266e023a21ce47129ce72265d1703027c",
         "locator": {
           "kind": "symbol",
@@ -139,7 +139,7 @@
     },
     {
       "anchor": {
-        "blob": "fcd864dc08f5eb667d0454d0f51c78f48d090386",
+        "blob": "c7c7a51ea81ad510f194a51ae99208e533813182",
         "content": "sha256:ee40f1e9e6c721898c621eadc7a225c73962f4cde850991be1dfc18fceb2ef24",
         "locator": {
           "kind": "symbol",
@@ -156,7 +156,7 @@
     },
     {
       "anchor": {
-        "blob": "fcd864dc08f5eb667d0454d0f51c78f48d090386",
+        "blob": "c7c7a51ea81ad510f194a51ae99208e533813182",
         "content": "sha256:3be784b682d17a0d01ae3b40071d847264f7777c4d62ec48665cca2020d9af22",
         "locator": {
           "kind": "symbol",
@@ -173,7 +173,24 @@
     },
     {
       "anchor": {
-        "blob": "fcd864dc08f5eb667d0454d0f51c78f48d090386",
+        "blob": "c7c7a51ea81ad510f194a51ae99208e533813182",
+        "content": "sha256:16e6079bced92b8768c8c27fa27a3fd6468af985f44ca1db2ddbf8b4099c7cb2",
+        "locator": {
+          "kind": "symbol",
+          "name": "RecoveryNoteTests.test_the_limit_and_the_shortest_form_are_exact"
+        }
+      },
+      "facet": "Checks exact 600 acceptance and 601 refusal both for paths outside HOME and for a locator under a 300-character HOME (written length 899 accepted, 900 refused).",
+      "id": "PRF-K2J7EX",
+      "invariant": "INV-ZBKDZR",
+      "origin": {
+        "handoffEntry": "BUG-R72@v1 amendment 4 (SHA-256 1d5fe630) / recovery-note measure",
+        "leaf": "261112-BUG-L69"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c7c7a51ea81ad510f194a51ae99208e533813182",
         "content": "sha256:35e43a82c7e4b8183e86ebe02944810ddd683234e741b7e33654755cb80ff199",
         "locator": {
           "kind": "symbol",
@@ -190,7 +207,7 @@
     },
     {
       "anchor": {
-        "blob": "fcd864dc08f5eb667d0454d0f51c78f48d090386",
+        "blob": "c7c7a51ea81ad510f194a51ae99208e533813182",
         "content": "sha256:eae3214eedf76e8bb23d7ccbb37fa1fef206208bedc2fcc98334aaefde57ae24",
         "locator": {
           "kind": "symbol",
@@ -207,7 +224,7 @@
     },
     {
       "anchor": {
-        "blob": "fcd864dc08f5eb667d0454d0f51c78f48d090386",
+        "blob": "c7c7a51ea81ad510f194a51ae99208e533813182",
         "content": "sha256:7b0e0cd1fca05f209e23f9e74fb149939abbb4e92a59e01b5570251be3969252",
         "locator": {
           "kind": "symbol",
@@ -224,7 +241,7 @@
     },
     {
       "anchor": {
-        "blob": "fcd864dc08f5eb667d0454d0f51c78f48d090386",
+        "blob": "c7c7a51ea81ad510f194a51ae99208e533813182",
         "content": "sha256:4d7130535ff980d18da82c4067e784dec069f6ad80dd10cd17018f06ea87c2c5",
         "locator": {
           "kind": "symbol",
@@ -247,8 +264,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fcd864dc08f5eb667d0454d0f51c78f48d090386",
-            "content": "sha256:e19bca700a51f3dd623a914fd923b6bd9d64805552be32f39e99f4ae3715e8ce",
+            "blob": "c7c7a51ea81ad510f194a51ae99208e533813182",
+            "content": "sha256:7f44d1b720a8669a8ed30452e62236b1edafad90edfc7be9d580deba1494f712",
             "locator": {
               "kind": "file"
             }
@@ -262,8 +279,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fcd864dc08f5eb667d0454d0f51c78f48d090386",
-            "content": "sha256:e19bca700a51f3dd623a914fd923b6bd9d64805552be32f39e99f4ae3715e8ce",
+            "blob": "c7c7a51ea81ad510f194a51ae99208e533813182",
+            "content": "sha256:7f44d1b720a8669a8ed30452e62236b1edafad90edfc7be9d580deba1494f712",
             "locator": {
               "kind": "file"
             }
@@ -277,8 +294,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fcd864dc08f5eb667d0454d0f51c78f48d090386",
-            "content": "sha256:e19bca700a51f3dd623a914fd923b6bd9d64805552be32f39e99f4ae3715e8ce",
+            "blob": "c7c7a51ea81ad510f194a51ae99208e533813182",
+            "content": "sha256:7f44d1b720a8669a8ed30452e62236b1edafad90edfc7be9d580deba1494f712",
             "locator": {
               "kind": "file"
             }
@@ -292,7 +309,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fcd864dc08f5eb667d0454d0f51c78f48d090386",
+            "blob": "c7c7a51ea81ad510f194a51ae99208e533813182",
             "content": "sha256:7b0e0cd1fca05f209e23f9e74fb149939abbb4e92a59e01b5570251be3969252",
             "locator": {
               "kind": "symbol",
@@ -308,11 +325,28 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fcd864dc08f5eb667d0454d0f51c78f48d090386",
+            "blob": "c7c7a51ea81ad510f194a51ae99208e533813182",
             "content": "sha256:35e43a82c7e4b8183e86ebe02944810ddd683234e741b7e33654755cb80ff199",
             "locator": {
               "kind": "symbol",
               "name": "test_a_held_seat_that_cannot_restore_its_object_returns_cannot_open"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "6": {
+      "note": "Exact recovery-note limit case verifies 600 acceptance and 601 refusal both outside `HOME` and under a 300-character `HOME` counting the home folder as one character.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c7c7a51ea81ad510f194a51ae99208e533813182",
+            "content": "sha256:16e6079bced92b8768c8c27fa27a3fd6468af985f44ca1db2ddbf8b4099c7cb2",
+            "locator": {
+              "end": 589,
+              "kind": "line_range",
+              "start": 542
             }
           },
           "kind": "test"

@@ -118,7 +118,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b520c3a78cd4ab7c42e14e4dffdf122a1c563315",
+            "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
             "content": "sha256:8b0582471cc7559215ce1e2562b241858f5adbcba15e90e6366c8376ee6c0f77",
             "locator": {
               "end": 321,
@@ -131,12 +131,12 @@
         },
         {
           "anchor": {
-            "blob": "b520c3a78cd4ab7c42e14e4dffdf122a1c563315",
+            "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
             "content": "sha256:2190a60352b4095e9f4ce96f02b3e1e1db6f520b056e958c782adade18cdf3d8",
             "locator": {
-              "end": 376,
+              "end": 377,
               "kind": "line_range",
-              "start": 376
+              "start": 377
             },
             "path": "pyproject.toml"
           },

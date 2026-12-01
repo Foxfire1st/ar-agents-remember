@@ -1,13 +1,50 @@
 {
   "path": "mcp/src/agents_remember/canvas/explainer_answer_bounds.py",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "dfd556a5400329dd87fb1570c52c77f56ce2ee73",
+        "content": "sha256:1d3acf52da51927a18c64958c03f4d426d1e10b16e5ed7dd1f0b7d81c38f9f5e",
+        "locator": {
+          "kind": "symbol",
+          "name": "write_scratch"
+        }
+      },
+      "id": "RLZ-6K53HF",
+      "invariant": "INV-8JH76W",
+      "origin": {
+        "handoffEntry": "BUG-R72@v1 amendment 5 (SHA-256 f0d48245) rule 2 / an over-bound explainer answer never recreates a removed workspace",
+        "leaf": "261112-BUG-L69"
+      },
+      "rationale": "Never creates the workspace itself; raises FileNotFoundError for a missing one.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "dfd556a5400329dd87fb1570c52c77f56ce2ee73",
+        "content": "sha256:b224d8fd36bb752593c35cbb55b55cb80c10ac993e1e9cfdb88d5d7c698cb29b",
+        "locator": {
+          "kind": "symbol",
+          "name": "bounded"
+        }
+      },
+      "id": "RLZ-E4S66D",
+      "invariant": "INV-8JH76W",
+      "origin": {
+        "handoffEntry": "BUG-R72@v1 amendment 5 (SHA-256 f0d48245) rule 2 / an over-bound explainer answer never recreates a removed workspace",
+        "leaf": "261112-BUG-L69"
+      },
+      "rationale": "Decides the reply for an over-bound answer; answers without a file when the workspace is gone.",
+      "role": "primary-authority"
+    }
+  ],
   "references": {
     "1": {
       "note": "answer_tokens and bounded decide the bound and whether an answer passes it.",
       "targets": [
         {
           "anchor": {
-            "blob": "edf611db25fd829a5c973bcbdbc61c49353d32f0",
+            "blob": "dfd556a5400329dd87fb1570c52c77f56ce2ee73",
             "content": "sha256:80dd053fdb2cedc5c54e6c676444a6a59409357a04136b0edd5df34b7f42f3bd",
             "locator": {
               "kind": "symbol",
@@ -19,12 +56,12 @@
       ]
     },
     "2": {
-      "note": "write_scratch writes an over-bound answer into the workspace instead of truncating it.",
+      "note": "`write_scratch` writes an over-bound answer into an existing workspace instead of truncating it, and raises `FileNotFoundError` without recreating a missing workspace.",
       "targets": [
         {
           "anchor": {
-            "blob": "edf611db25fd829a5c973bcbdbc61c49353d32f0",
-            "content": "sha256:452ea2d94b758157161456255e9cb7fc8e36cb599d633f37b215f527ef31f6d4",
+            "blob": "dfd556a5400329dd87fb1570c52c77f56ce2ee73",
+            "content": "sha256:1d3acf52da51927a18c64958c03f4d426d1e10b16e5ed7dd1f0b7d81c38f9f5e",
             "locator": {
               "kind": "symbol",
               "name": "write_scratch"
@@ -35,12 +72,12 @@
       ]
     },
     "3": {
-      "note": "The four tools it bounds are the whole surface; no read-back tool exists to bound.",
+      "note": "`bounded` holds the four explainer tools to their bounds and returns `{state, refusal, notKept}` without writing a file when the workspace is gone; no read-back tool exists to bound.",
       "targets": [
         {
           "anchor": {
-            "blob": "edf611db25fd829a5c973bcbdbc61c49353d32f0",
-            "content": "sha256:067f5c5ef5259a8ae374f11b69710881c687b076521112d343514b39398a2dee",
+            "blob": "dfd556a5400329dd87fb1570c52c77f56ce2ee73",
+            "content": "sha256:b224d8fd36bb752593c35cbb55b55cb80c10ac993e1e9cfdb88d5d7c698cb29b",
             "locator": {
               "kind": "symbol",
               "name": "bounded"
