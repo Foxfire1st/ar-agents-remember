@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "fe2aa3fdbb5c206306e80a63a1da4b47c3c50d26",
-    "commit": "aa89d976734d177f8048b98b8bdbf73a008d4de2",
+    "codeTree": "4df4d1089db984855b5545424079443788e54969",
+    "commit": "9d465fb438736deb20ca50a35be3fec482755025",
     "role": "curator",
-    "statement": "docs/reference/knowledge-system.md holds unchanged at synced candidate tree fe2aa3fd: marks.py reuses OpenedCodeTree, adds per-call lazy caching, pre-filters scopes, and skips compact moving-commit walks with 100% behavioral parity, leaving knowledge.py::_observe_source and all documented knowledge-system rules true.",
-    "task": "261130-FEA-L2",
+    "statement": "docs/reference/knowledge-system.md holds unchanged at candidate tree 4df4d108: application/knowledge_gate/landing.py only added compact=false to the UNVERIFIABLE_AT_LANDING hint at line 182, leaving all gate, staleness, and prewarm contracts true.",
+    "task": "261112-BUG-L79",
     "uncommitted": true
   },
   "document": "docs/reference/knowledge-system.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 23,
+  "revision": 24,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -112,7 +112,7 @@
       "path": "mcp/src/agents_remember/application/knowledge_gate/predicates.py"
     },
     {
-      "blob": "c23087e8ef627349cbe6836f5adea40be938ce5c",
+      "blob": "08afb1ec4367946d30db1fd66bc3f5412e75e5d8",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_gate/landing.py"
     },
@@ -128,7 +128,7 @@
     },
     {
       "anchor": {
-        "blob": "bd8c5abf70114ad970ce567d8119f171d9b510c9",
+        "blob": "393c46a26ed9736d6b9fc66db9d80b3779c83f31",
         "content": "sha256:2ec8f3f4402f70629ceaa69f1c75b3d6d19beac1cb187289d850ab77a39851e3",
         "locator": {
           "kind": "symbol",
@@ -434,14 +434,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-01T14:46:34+01:00",
+    "at": "2026-12-01T17:57:18+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261130-FEA-L2",
+    "leaf": "261112-BUG-L79",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "86a5a3a0-b176-407a-ad18-94a22d4aedee",
-    "task": "261130-FEA"
+    "seat": "9e3c5a17-4b82-4f90-a6d1-120117300001",
+    "task": "261112-BUG"
   }
 }

@@ -1,0 +1,48 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Guards against leaf seats silently reading the official memory tree instead of their uncommitted leaf memory via bare repo_id and against guessed memoryRoot path refusals, proven by test_knowledge_read_defaults.py."
+  },
+  "applicability": "knowledge_read calls via MCP or direct Python ReadToolRequest when memoryRoot is omitted or explicitly supplied.",
+  "conditions": [
+    "Explicit non-blank memoryRoot always wins unchanged.",
+    "When memoryRoot is omitted or blank, contractPath takes precedence over repo_id, and bare repo_id inside a leaf enclosure refuses selected_input_unavailable.",
+    "When memoryRoot, contractPath, and repo_id are all omitted or blank, knowledge_read refuses invalid-input.",
+    "relative_locations is computed against the resolved memoryRoot before submission refusals or checkout-epoch checks."
+  ],
+  "exclusions": [
+    "Does not alter knowledge_diff or knowledge_write signatures.",
+    "Does not replace code-tree pairing (INV-4NNXH1), which still runs after memoryRoot resolution."
+  ],
+  "id": "INV-XBFEEQ",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_knowledge_read_defaults.py::test_repo_id_resolves_the_configured_memory_root, ::test_contract_path_resolves_the_leaf_memory_root_and_pairs_its_code, ::test_explicit_memory_root_wins_over_contract_and_repo_id, ::test_leaf_enclosure_refuses_a_bare_repo_id, ::test_unknown_repo_id_and_no_selection_are_refused"
+      ],
+      "path": "curation-handoff-run1.json"
+    },
+    "handoffEntry": "BUG-R79@v1 §2",
+    "leaf": "261112-BUG-L79",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "knowledge_read resolves memoryRoot from contractPath or a configured repo_id when it is omitted, and refuses a bare repo_id inside a leaf enclosure so a leaf seat never reads the official memory tree.",
+  "supersedes": [],
+  "title": "Optional memoryRoot via contractPath or repo_id with leaf-enclosure guard",
+  "writer": {
+    "at": "2026-12-01T17:57:18+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L79",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "9e3c5a17-4b82-4f90-a6d1-120117300001",
+    "task": "261112-BUG"
+  }
+}

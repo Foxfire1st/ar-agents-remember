@@ -11,7 +11,7 @@ Internal application query-view dispatcher bridging `knowledge_read` requests fo
 ## Code Commentary
 
 - `run_query_view` refuses (`snapshot_unavailable`) when `selected.memory_tree` is `None` or `selection_for_dataset` raises `READ_FAILURES`; converts `NoCodeTreeError` from `observe_code_source` into an unpaired read (`source = None`) rather than failing, and always closes `selection` and `source` in `finally` and on open error.
-- `_dispatch` maps `request` fields to `ImpactQuery` (with `folder = request.folder or request.source_path`), `SearchQuery`, or `records_view`.
+- `_dispatch` resolves `compact = effective_compact(view, request.compact)` once (defaulting `impact` to `True` and `search` to `False`, while honoring explicit `bool` overrides) and maps `request` fields to `ImpactQuery` (with `folder = request.folder or request.source_path`), `SearchQuery`, or `records_view`.
 - Application-level refusals (`"refusalCode"` in payload) map to `_refused` (`ok: True`, `state: "refused"`, `refusalCode`, `refusalDetail`), while `READ_FAILURES` during query execution return `refusalCode="unavailable"`.
 - Lifts `payload.pop("continuation", None)` to top-level `answer["continuation"]` and ANDs `payload["enumerationComplete"]` with `tree.index_state == "complete"` so partial indexes never advertise complete enumeration.
 
@@ -24,4 +24,4 @@ Internal application query-view dispatcher bridging `knowledge_read` requests fo
 
 - Declares `QUERY_VIEWS` (`impact`, `search`, `records`) and `QueryViewContext`. [1]
 - `run_query_view` pairs code source, closes resources safely, maps refusals, lifts `continuation`, and gates `completeWithinDeclaredScope` on `tree.index_state == "complete"`. [2]
-- `_dispatch` routes `impact`, `search`, and `records` requests to their application view functions. [3]
+- `_dispatch` resolves `effective_compact` once and routes `impact`, `search`, and `records` requests to their application view functions. [3]

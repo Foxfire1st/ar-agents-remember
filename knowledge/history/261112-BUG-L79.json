@@ -1,0 +1,2966 @@
+{
+  "closed": true,
+  "leaf": "261112-BUG-L79",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-01T18:45:28+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261112-BUG-L79",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "9e3c5a17-4b82-4f90-a6d1-120117300001",
+      "task": "261112-BUG"
+    },
+    "reviewer": {
+      "at": "2026-12-01T18:45:28+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261112-BUG-L79",
+      "model": "gemini-4-neon-high",
+      "role": "reviewer",
+      "seat": "6d9f2b14-3e7c-4a85-9f12-120116510001",
+      "task": "261112-BUG"
+    },
+    "round": 2,
+    "tree": "3b438070759346bd2909d6bc5b852d1a8e9bc27d",
+    "verdictRef": "notes/reports/reviewer/6d9f2b14-3e7c-4a85-9f12-120116510001/261112-BUG-L79-memory-review-round-2-verdict.md"
+  },
+  "rows": [
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c58db04ddb2ba5adce25d268a056af21e550bebd",
+            "content": "sha256:4bf49d072378066d97c50393bc803d495ab2849616922aaebf689b8a9356f421",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "before": {
+            "blob": "d8dc851816bb59a2b83875750a85b09ae5d94e0a",
+            "content": "sha256:9ed1f75f7eddb604bd7984b66475ef70c533b07f859d77bb4e1ec2fee6d9934a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "id": "RLZ-J6887M"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-0383K6",
+      "items": [
+        "sha256:1482b083c7995c30cf1e03a52c2a7e2a87e3c286c24d397379bd1283c5441f21"
+      ],
+      "reason": "docs/reference/mcp-tools.md retains all eleven knowledge_read views and text-bearing replies while adding optional memoryRoot and compact defaults.",
+      "revision": 1,
+      "subject": "INV-A3XH71"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7FMDAS",
+          "revision": 2
+        },
+        {
+          "id": "INV-82ZTHK",
+          "revision": 3
+        },
+        {
+          "id": "INV-8AMSGV",
+          "revision": 7
+        },
+        {
+          "id": "INV-9S49CW",
+          "revision": 3
+        },
+        {
+          "id": "INV-HGSFJ8",
+          "revision": 5
+        }
+      ],
+      "id": "ROW-0CRS31",
+      "items": [
+        "sha256:000a4e18a5de4c639f3274a3d1076eee420a3114a92e7ff4c3f739ac2ccf17c1"
+      ],
+      "reason": "Examined all 5 members; only INV-HGSFJ8 manager-brief.md anchor refreshed with unchanged developer-question routing; family guarantee holds unchanged.",
+      "revision": 3,
+      "subject": "FAM-7AEA19"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-0N7V2T",
+      "items": [
+        "sha256:01faa3e811b13673fa34d321faaf0b5ddb93a05c60ea600fd564bef851825856"
+      ],
+      "reason": "Import of effective_compact, names_worktree_relative_locations, and resolve_memory_root in mcp/tools/knowledge.py.",
+      "subject": "hunk:sha256:01faa3e811b13673fa34d321faaf0b5ddb93a05c60ea600fd564bef851825856"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-0VRS92",
+      "items": [
+        "sha256:88f13b42921d373d2cfb807bfddf0bfea5074ff47d216019fce8e923e4eceeca"
+      ],
+      "reason": "Reviewed skills/l-01-agent-lifecycles/overview.md: skill architecture unchanged by cue refinements; references refreshed.",
+      "sources": [
+        {
+          "blob": "c41e6ccfaebe3f648ce14e8e4ffcfaef153fa139",
+          "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+        },
+        {
+          "blob": "05e31e362a46956870b7d6a59eb7603c87cff391",
+          "path": "skills/l-01-agent-lifecycles/reference/knowledge/use.md"
+        },
+        {
+          "blob": "c6ff7162f4f13e25d7c4b6523c5ba37b6095a8de",
+          "path": "skills/l-01-agent-lifecycles/templates/curator-brief.md"
+        },
+        {
+          "blob": "3b07f3cb5ba7d4841eb0bebbe206eacd38cb4ad1",
+          "path": "skills/l-01-agent-lifecycles/templates/impact-analysis.md"
+        },
+        {
+          "blob": "964418ee72d0f0e848e20282f10749fab40d70b7",
+          "path": "skills/l-01-agent-lifecycles/templates/manager-brief.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-3A8J8S",
+      "items": [
+        "sha256:5ed9b3aadc324781298d4816f63ee647d6306c4516e1d6e340e8036ffd29d944"
+      ],
+      "reason": "Import of extracted bound_record_lists in mcp/tools/knowledge.py.",
+      "subject": "hunk:sha256:5ed9b3aadc324781298d4816f63ee647d6306c4516e1d6e340e8036ffd29d944"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-63Z0MN",
+          "revision": 4
+        },
+        {
+          "id": "INV-NNQR91",
+          "revision": 3
+        }
+      ],
+      "id": "ROW-3BB47P",
+      "items": [
+        "sha256:b4dfa7ecf96d730f9a2f2aa0cb139e4e33f371034d0dc889e118b27ffb8f54e9"
+      ],
+      "reason": "Examined both members; INV-NNQR91 canonical-to-package skill propagation verified current via scripts/renew-instructions.py --check; family guarantee holds unchanged.",
+      "revision": 8,
+      "subject": "FAM-GDXSJG"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "5905794dcb41cb557d9944122585175a898edd20",
+            "content": "sha256:a0bd10ab4e7917b3f564dbda9e9b767c9c2ac247da17865a710c9be487ef0d3f",
+            "locator": {
+              "kind": "symbol",
+              "name": "bound_record_lists"
+            },
+            "path": "mcp/src/agents_remember/mcp/tools/knowledge_views/record_compact.py"
+          },
+          "before": {
+            "blob": "bd8c5abf70114ad970ce567d8119f171d9b510c9",
+            "content": "sha256:9fe59b2e797af349562f7656c68733eb46b9e12c905e7b7a5c27191061fd71e5",
+            "locator": {
+              "kind": "symbol",
+              "name": "_bound_record_lists"
+            },
+            "path": "mcp/src/agents_remember/mcp/tools/knowledge.py"
+          },
+          "id": "RLZ-26QRE5"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-3BH74N",
+      "items": [
+        "sha256:c70c32a7d286dd3a1477f63e141def23b0eab3eb523ac7ea3ecd5b862b0e1049"
+      ],
+      "reason": "Extracted _bound_record_lists from mcp/tools/knowledge.py to mcp/tools/knowledge_views/record_compact.py::bound_record_lists; text ID and count semantics are unchanged.",
+      "revision": 1,
+      "subject": "INV-QGHZ02"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-3DV04D",
+      "items": [
+        "sha256:497a5f39d70996049a3f25aebb7e872e46e64214da8415308090498e872e01c2"
+      ],
+      "reason": "Created file card and sidecar documenting extracted marks_rows and effective_compact / DependentRead(include_moving_commit=not compact) wiring.",
+      "sources": [
+        {
+          "blob": "667951990bcde2792635520d57243503f17ab30c",
+          "path": "mcp/src/agents_remember/mcp/tools/knowledge_views/marks_rows.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/mcp/tools/knowledge_views/marks_rows.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-3P34KM",
+      "items": [
+        "sha256:7ba31d0ee04f890128d17f3103bd2179142a3d025109f88bc0d2a5dfb8af7870"
+      ],
+      "reason": "Updated Logic prose and references for resolve_memory_root, names_worktree_relative_locations, and extraction of marks_rows.py and record_compact.py.",
+      "sources": [
+        {
+          "blob": "393c46a26ed9736d6b9fc66db9d80b3779c83f31",
+          "path": "mcp/src/agents_remember/mcp/tools/knowledge.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/mcp/tools/knowledge.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-4BQ1VJ",
+      "items": [
+        "sha256:ad7d2ab5e00ed52fe924325ac3110ffb958018021f36a2414cb2fd5cca9ce98c"
+      ],
+      "reason": "Docstring update on knowledge_read_payload describing resolved memoryRoot and relative_locations.",
+      "subject": "hunk:sha256:ad7d2ab5e00ed52fe924325ac3110ffb958018021f36a2414cb2fd5cca9ce98c"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-4JYBXP",
+      "items": [
+        "sha256:5a2d86110591e90361bd5f89e7639af1d72f62fe7915aac693c55f68edcb9b68"
+      ],
+      "reason": "Using local memory_root variable in NameResolver.open.",
+      "subject": "hunk:sha256:5a2d86110591e90361bd5f89e7639af1d72f62fe7915aac693c55f68edcb9b68"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1a3e08c9f5ded6b814edde8eb689a72f0e55c0ea",
+            "content": "sha256:fc3f9242b8a5dae16a76f95c267f654ee12ef4a02813b0d9641300f62a1744d6",
+            "locator": {
+              "end": 15,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "before": {
+            "blob": "0c50cc0f677dcd2c826c7a988d6a337afdb25e98",
+            "content": "sha256:d1e113099fb25c412209939bfbf4ca1e5d16c94fa31710f6881288020caac6df",
+            "locator": {
+              "end": 15,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "id": "RLZ-0GEXHP"
+        },
+        {
+          "after": {
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
+            "content": "sha256:0408094e521fc337742a73527f1be200aedd8f0c3a765c55de7c572bd0426b7f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "before": {
+            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
+            "content": "sha256:25383de5856874f0bc7e95989899281214d9f000a249f7e8b56e1df7df71e02e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "id": "RLZ-BKYWR9"
+        },
+        {
+          "after": {
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
+            "content": "sha256:0408094e521fc337742a73527f1be200aedd8f0c3a765c55de7c572bd0426b7f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "before": {
+            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
+            "content": "sha256:25383de5856874f0bc7e95989899281214d9f000a249f7e8b56e1df7df71e02e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "id": "RLZ-CG94JY"
+        },
+        {
+          "after": {
+            "blob": "1a3e08c9f5ded6b814edde8eb689a72f0e55c0ea",
+            "content": "sha256:bde3efa92fffa459985bb257fa260bbf83f0e52b00217dd77211b9e8188c7227",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "before": {
+            "blob": "0c50cc0f677dcd2c826c7a988d6a337afdb25e98",
+            "content": "sha256:ed43e6c329a45b41e309c91e8bc0fba6bf1dd52be51d82385f33223627e087bc",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "id": "RLZ-EK6J3B"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-4QWRMF",
+      "items": [
+        "sha256:d63411dfa1067594036e4b94a0f029c182b4e9b6329793f6386e73e8cbb82172"
+      ],
+      "reason": "Canonical roles/curator.md and roles/reviewer.md edits propagated cleanly to package_data/runtime/skills via scripts/renew-instructions.py.",
+      "revision": 3,
+      "subject": "INV-NNQR91"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-4SDYT5",
+      "items": [
+        "sha256:436c4fde1135a3c1b430f7e318a4b7da329f21e3687444067a694f8556b0d8f8"
+      ],
+      "reason": "Call to resolve_memory_root at entry to knowledge_read_payload delegating to application/knowledge_read_defaults.py.",
+      "subject": "hunk:sha256:436c4fde1135a3c1b430f7e318a4b7da329f21e3687444067a694f8556b0d8f8"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R79",
+          "packet": "requirements/BUG-R79-v1-knowledge-read-defaults-optional-memory-root-and-crew-hints.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-4SVY71",
+      "items": [],
+      "reason": "Confirmed docs/reference/worktrees-c09.md holds unchanged after adding compact=false to the UNVERIFIABLE_AT_LANDING hint in landing.py.",
+      "revision": 22,
+      "subject": "DPD-9K25G8"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1a3e08c9f5ded6b814edde8eb689a72f0e55c0ea",
+            "content": "sha256:1087c80929a8bcb419b7c48bec215cec53965618ffbb59da918ef351045cc2ea",
+            "locator": {
+              "end": 10,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "before": {
+            "blob": "0c50cc0f677dcd2c826c7a988d6a337afdb25e98",
+            "content": "sha256:c10bf61473d638dd294f8a66d8d2978f10ca75d029571245722ada219b09583b",
+            "locator": {
+              "end": 10,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "id": "RLZ-N4VK1C"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-5NPWTY",
+      "items": [
+        "sha256:281ca8bdb0ddb4a2dc623f60e454f792a9d947a281ee9046cfb31b36bee988c0"
+      ],
+      "reason": "roles/curator.md:10 retains leaf-only task-document start ('Leaf task doc only.'); no removed part is referenced.",
+      "revision": 3,
+      "subject": "INV-CQCPAD"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "6927644eebcde470ddba3f4056c3456e02d9ef16",
+            "content": "sha256:38e6ed68f087eb038fa3600200293e6299b9772dfab77086dd1669bfb8267d3b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "c06b3375026762061b0ac065c0f5e2a174238c63",
+            "content": "sha256:3a95c43d2f3f1e1c18cff711f53bd0b2567c8091626a54b2cb5b4e11d9f8027b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BNMQ79"
+        },
+        {
+          "after": {
+            "blob": "b09d3a444b3bd5d8a3b46bc6732fe03297f7015f",
+            "content": "sha256:e110d2e598f38fe3b26dbd81e6801072a8a716142c21605ae9df5127a5eff735",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "c89c6c7188802505f9e62d8fc44b2c0087e1eeeb",
+            "content": "sha256:cb811e6269a7a76ca6fe3117bb3587779d79de5e058d8882fa96b86b58500fea",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-GEMVNE"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-673ZGD",
+      "items": [
+        "sha256:5c282d0173941881a2d7120c2df49d4d06b966da408465b07356caedf2006b48"
+      ],
+      "reason": "Evidence catalogs only added test_knowledge_read_defaults.py; provider-limit and held-delivery test registrations and invariant meaning are unchanged.",
+      "revision": 12,
+      "subject": "INV-1ZKP4R"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
+            "content": "sha256:c80cf855ef1a729047f10eda66b436687c82f704512166987ac732533dabd18a",
+            "locator": {
+              "end": 21,
+              "kind": "line_range",
+              "start": 21
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "before": {
+            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
+            "content": "sha256:682e7f76e87c0d45e483c53b21ca74dbc2afdbdbf7246ab014ca776f48914820",
+            "locator": {
+              "end": 21,
+              "kind": "line_range",
+              "start": 21
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "id": "RLZ-SQ8RXD"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-6EAYWY",
+      "items": [
+        "sha256:6cde80e39c598eba5af8f344da4eba5008d0b92b7ff5ed32754962b9c888d633"
+      ],
+      "reason": "roles/reviewer.md:21 preserves the focused-test/Final-checks rule unchanged while updating the knowledge_read query cue.",
+      "revision": 1,
+      "subject": "INV-5BPF6M"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "6927644eebcde470ddba3f4056c3456e02d9ef16",
+            "content": "sha256:38e6ed68f087eb038fa3600200293e6299b9772dfab77086dd1669bfb8267d3b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "c06b3375026762061b0ac065c0f5e2a174238c63",
+            "content": "sha256:3a95c43d2f3f1e1c18cff711f53bd0b2567c8091626a54b2cb5b4e11d9f8027b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-XQXYDT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-6V3TH8",
+      "items": [
+        "sha256:c7f3947517ced7e4a30f028109096c7c0115a13bce84a87d84124b073f6c3030"
+      ],
+      "reason": "test-evidence-lanes.toml added existing test_knowledge_read_defaults.py in unit-regression; every listed module exists on this tree.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-6Y76FC",
+      "items": [
+        "sha256:277c42752d8e8fda4a3c958700d7873bfd51a62781e1fceec7e669f8debe2ce2"
+      ],
+      "reason": "Using local memory_root variable in _projected_body selection refusal.",
+      "subject": "hunk:sha256:277c42752d8e8fda4a3c958700d7873bfd51a62781e1fceec7e669f8debe2ce2"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-7KS226",
+      "items": [
+        "sha256:154697e749643abc6507da270e6e38f92ef91515eb4d388a1ec5bbfea0fb81c6",
+        "sha256:286378c3ec107170d735ca3210de686205b9958a6d1f02468938fe2a6666992f",
+        "sha256:4242f329171471281c618e33866171c39c0a053bb819c1a22cf90dde172c77a6",
+        "sha256:61a86cadee77b4fe0577875324280b1d29f84922693a0783b4cfbf319c79a2fc",
+        "sha256:8c167f685d952724893cb2f874e73453becf4060be0ebb0410f568015de52b6f",
+        "sha256:a4757620104ebba9c84710175602b9a09133a9d13d482c0ca52e88de5215c344",
+        "sha256:ad5730df324b8039d03bc0fc14483167960f92336c0a4ab2c05ff4b0032360fd"
+      ],
+      "reason": "Updated card prose and reference [1] for view-first optional memory_root, nullable compact, and selected_memory_root().",
+      "sources": [
+        {
+          "blob": "aefe8a03e0e7be59941628fa69d4c1366d63b0a1",
+          "path": "mcp/src/agents_remember/mcp/tools/knowledge_views/read_request.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/mcp/tools/knowledge_views/read_request.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "strengthen",
+      "examined": [
+        {
+          "id": "INV-32YB23",
+          "revision": 1
+        },
+        {
+          "id": "INV-7VSV2E",
+          "revision": 1
+        },
+        {
+          "id": "INV-FM7P08",
+          "revision": 2
+        },
+        {
+          "id": "INV-KTGZFV",
+          "revision": 3
+        },
+        {
+          "id": "INV-TT65V5",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-8M696Z",
+      "items": [
+        "sha256:9c85a607f38378109d7e69f20a7c0f212af3863350d728c3061712aa69804aaf"
+      ],
+      "reason": "Added BUG-R79@v1 §3 (compact defaults on impact/dependent) and §4 (bounded record(compact=true)) as members, added mcp/src/agents_remember/mcp/tools route, and strengthened guarantee for compact defaults, optional memoryRoot, and bounded record(compact=true).",
+      "revision": 3,
+      "subject": "FAM-ZPQR9K"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
+            "content": "sha256:48a07458850a48d008084edb2ab15549d35ba3333baf1e3d9acfec510779c461",
+            "locator": {
+              "end": 21,
+              "kind": "line_range",
+              "start": 15
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "before": {
+            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
+            "content": "sha256:c16e2abbb1426f0b4551a7620eaa572bf18479463d0e781e55bf6f8a57077ddb",
+            "locator": {
+              "end": 21,
+              "kind": "line_range",
+              "start": 15
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "id": "RLZ-PC6PG7"
+        },
+        {
+          "after": {
+            "blob": "1a3e08c9f5ded6b814edde8eb689a72f0e55c0ea",
+            "content": "sha256:1087c80929a8bcb419b7c48bec215cec53965618ffbb59da918ef351045cc2ea",
+            "locator": {
+              "end": 10,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "before": {
+            "blob": "0c50cc0f677dcd2c826c7a988d6a337afdb25e98",
+            "content": "sha256:c10bf61473d638dd294f8a66d8d2978f10ca75d029571245722ada219b09583b",
+            "locator": {
+              "end": 10,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "id": "RLZ-PFT43W"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-8N2EQB",
+      "items": [
+        "sha256:d3c322a331f2143b7a2bb0f095a59139c5ab00c3c0720754da480eec84b5a474"
+      ],
+      "reason": "roles/reviewer.md:15-21 and roles/curator.md:10 retain exact per-call canonical task_context scope for read_ar_files and context_packet.",
+      "revision": 2,
+      "subject": "INV-K6Q2R4"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c58db04ddb2ba5adce25d268a056af21e550bebd",
+            "content": "sha256:4bf49d072378066d97c50393bc803d495ab2849616922aaebf689b8a9356f421",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "before": {
+            "blob": "d8dc851816bb59a2b83875750a85b09ae5d94e0a",
+            "content": "sha256:9ed1f75f7eddb604bd7984b66475ef70c533b07f859d77bb4e1ec2fee6d9934a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "id": "RLZ-7YMNE5"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-8X72PV",
+      "items": [
+        "sha256:f8f43992499a53d30b46065905addd1bc5c24b621bfdf7b03cc3ab453d36563a"
+      ],
+      "reason": "docs/reference/mcp-tools.md only updated knowledge_read; provider-limit recheck and suppression reference text is unchanged.",
+      "revision": 2,
+      "subject": "INV-6ZZXV3"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-9A6APG",
+      "items": [
+        "sha256:878aa4b804ca4f6ca0978c754584944d1eba4549982352d5f0720fd647c375a9"
+      ],
+      "reason": "Re-authored stale _register_knowledge_read references [3]-[5] and [22] to current lines and updated notes.",
+      "sources": [
+        {
+          "blob": "71ca380365c0ed10a0ccced3fec298fedcdd99d6",
+          "path": "mcp/src/agents_remember/mcp/registration/knowledge.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/mcp/registration/overview"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R79",
+          "packet": "requirements/BUG-R79-v1-knowledge-read-defaults-optional-memory-root-and-crew-hints.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-9AMQKS",
+      "items": [
+        "sha256:5ac9a17ca7acc72000e37cc9e8d4162313d01fc8ddf32ba5fcc3f041a967e12c"
+      ],
+      "reason": "Confirmed docs/design/python-pytest-bootstrap.md holds unchanged after shifting its Commands anchor on mcp/tests/test-evidence-lanes.toml from 890-892 to 891-893 (matching sha256:d9b7e0... after adding test_knowledge_read_defaults.py to unit-regression).",
+      "revision": 60,
+      "subject": "DPD-ZT8YY7"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-9JSXKD",
+      "items": [
+        "sha256:187698ded4d5e66ea704942fc051acfffc74a496c3f5f45f1ef8e1d282fe83be"
+      ],
+      "reason": "Reviewed test_kno_r07_knowledge_queries.py: only explicit compact=False added to full-shape impact tests; card prose remains accurate with refreshed references.",
+      "sources": [
+        {
+          "blob": "e1c7819ea52c65b149eddb31f910970aef1b9ba7",
+          "path": "mcp/tests/test_kno_r07_knowledge_queries.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_kno_r07_knowledge_queries.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-AZM0WS",
+          "revision": 1
+        },
+        {
+          "id": "INV-DGH0R7",
+          "revision": 2
+        },
+        {
+          "id": "INV-SDDMXE",
+          "revision": 1
+        },
+        {
+          "id": "INV-TQBGPP",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-9NWWA7",
+      "items": [
+        "sha256:bc194557a554b75d24bbe68b0e6f2980dd53a938e6334cc8d8843ec52b9606bb"
+      ],
+      "reason": "Re-examined all 4 members at INV-DGH0R7 revision 2 (marks_rows extracted to knowledge_views/marks_rows.py::marks_rows and routed via effective_compact); family guarantee and routes hold unchanged.",
+      "revision": 1,
+      "subject": "FAM-C20KNR"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R79",
+          "packet": "requirements/BUG-R79-v1-knowledge-read-defaults-optional-memory-root-and-crew-hints.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-9X41EN",
+      "items": [],
+      "reason": "Confirmed mcp/README.md holds unchanged after updating knowledge_read documentation in docs/reference/mcp-tools.md.",
+      "revision": 40,
+      "subject": "DPD-Q4APMS"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-A3VQAD",
+      "items": [
+        "sha256:790914caafb7e75313834ee7830c3354ab29a001ebe1be018c604253c09013ff"
+      ],
+      "reason": "Refusal return and names_worktree_relative_locations call in knowledge_read_payload delegating to application/knowledge_read_defaults.py.",
+      "subject": "hunk:sha256:790914caafb7e75313834ee7830c3354ab29a001ebe1be018c604253c09013ff"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R79",
+          "packet": "requirements/BUG-R79-v1-knowledge-read-defaults-optional-memory-root-and-crew-hints.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
+            "content": "sha256:c80cf855ef1a729047f10eda66b436687c82f704512166987ac732533dabd18a",
+            "locator": {
+              "end": 21,
+              "kind": "line_range",
+              "start": 21
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "before": {
+            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
+            "content": "sha256:682e7f76e87c0d45e483c53b21ca74dbc2afdbdbf7246ab014ca776f48914820",
+            "locator": {
+              "end": 21,
+              "kind": "line_range",
+              "start": 21
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "id": "RLZ-J9YP1X"
+        },
+        {
+          "after": {
+            "blob": "1a3e08c9f5ded6b814edde8eb689a72f0e55c0ea",
+            "content": "sha256:1087c80929a8bcb419b7c48bec215cec53965618ffbb59da918ef351045cc2ea",
+            "locator": {
+              "end": 10,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "before": {
+            "blob": "0c50cc0f677dcd2c826c7a988d6a337afdb25e98",
+            "content": "sha256:c10bf61473d638dd294f8a66d8d2978f10ca75d029571245722ada219b09583b",
+            "locator": {
+              "end": 10,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "id": "RLZ-ZJ0ARC"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-A63NVS",
+      "items": [
+        "sha256:272326901d60cfd04b87cd738db419a2d40ceacccbce1456c94014a3de4a25fe"
+      ],
+      "reason": "Strengthened INV-4BJMGY to require Reviewer's single code-lane impact sweep over changed files (compact default) separate from memory-lane dependent(staleOnly=true) and Curator's batched recordIds (up to 25) within unchanged compiled and wire token ceilings.",
+      "revision": 2,
+      "subject": "INV-4BJMGY"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ACDHY5",
+      "items": [
+        "sha256:07ae892ead3951b7950050eaa9ca37e6d1715fc28cb8e9b7d548b591f8612eef"
+      ],
+      "reason": "Forwarding resolved_request into _projected_body in knowledge_read_payload.",
+      "subject": "hunk:sha256:07ae892ead3951b7950050eaa9ca37e6d1715fc28cb8e9b7d548b591f8612eef"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "964418ee72d0f0e848e20282f10749fab40d70b7",
+            "content": "sha256:8bfa89c06dc67302ac3a1c58cc517ce80069f17848a03c718a8d6d32a897412e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/templates/manager-brief.md"
+          },
+          "before": {
+            "blob": "928145b67bf94c0353620e2436a380f67b3a8329",
+            "content": "sha256:2ccb23fb03ed924cb39c722e074382befd901678f30a7ded4eca61e3a75c2913",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/templates/manager-brief.md"
+          },
+          "id": "RLZ-VP8NQM"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-AJ18NQ",
+      "items": [
+        "sha256:b57673145fbe9a8520e22d8a0149aac160cc1bf5ddf56c7a0c6de615c695888f"
+      ],
+      "reason": "templates/manager-brief.md updated Knowledge reads hints only; subordinate template authority is unchanged.",
+      "revision": 3,
+      "subject": "INV-WHEFVS"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R79",
+          "packet": "requirements/BUG-R79-v1-knowledge-read-defaults-optional-memory-root-and-crew-hints.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "667951990bcde2792635520d57243503f17ab30c",
+            "content": "sha256:104208c6ac9131bd60e2d94cbb073ce8f876ab78513f86de7a3ec31152b47a80",
+            "locator": {
+              "kind": "symbol",
+              "name": "marks_rows"
+            },
+            "path": "mcp/src/agents_remember/mcp/tools/knowledge_views/marks_rows.py"
+          },
+          "before": {
+            "blob": "bd8c5abf70114ad970ce567d8119f171d9b510c9",
+            "content": "sha256:6004644c6047c57ea2ec5c023a7c74e41375a5a402dbbae1617be7c2c303111f",
+            "locator": {
+              "kind": "symbol",
+              "name": "_marks_rows"
+            },
+            "path": "mcp/src/agents_remember/mcp/tools/knowledge.py"
+          },
+          "id": "RLZ-PH5P9B"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-AQSGM8",
+      "items": [
+        "sha256:f544c4b172052907331608b0192e9e6546d54704394764b47269d3d41673ec2a"
+      ],
+      "reason": "Clarified INV-DGH0R7 applicability and conditions to name extracted mcp/tools/knowledge_views/marks_rows.py::marks_rows and effective_compact defaulting dependent reads to compact unless compact=False; covers moved RLZ-PH5P9B.",
+      "revision": 2,
+      "subject": "INV-DGH0R7"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-AVK2X7",
+      "items": [
+        "sha256:20b63aacc81e669a02d7c389a0c928e2dba1b614c3ddc01e0110e6cbcd3dd94f"
+      ],
+      "reason": "Updated Hot Path Summary to link extracted marks_rows.py and record_compact.py cards and re-authored references.",
+      "sources": [
+        {
+          "blob": "393c46a26ed9736d6b9fc66db9d80b3779c83f31",
+          "path": "mcp/src/agents_remember/mcp/tools/knowledge.py"
+        },
+        {
+          "blob": "667951990bcde2792635520d57243503f17ab30c",
+          "path": "mcp/src/agents_remember/mcp/tools/knowledge_views/marks_rows.py"
+        },
+        {
+          "blob": "aefe8a03e0e7be59941628fa69d4c1366d63b0a1",
+          "path": "mcp/src/agents_remember/mcp/tools/knowledge_views/read_request.py"
+        },
+        {
+          "blob": "5905794dcb41cb557d9944122585175a898edd20",
+          "path": "mcp/src/agents_remember/mcp/tools/knowledge_views/record_compact.py"
+        },
+        {
+          "blob": "ee8d114e85a761f648e036d8a55e867e910840e5",
+          "path": "mcp/src/agents_remember/mcp/tools/knowledge_views/record_views.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/mcp/tools/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-B2E5RT",
+      "items": [
+        "sha256:52e457c4916d7e9adb1436995d42250b441918a177cebe9395b789695de7c4ce"
+      ],
+      "reason": "Mechanical selected_memory_root() call in _submission_refusal after optional memoryRoot resolution.",
+      "subject": "hunk:sha256:52e457c4916d7e9adb1436995d42250b441918a177cebe9395b789695de7c4ce"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-CEGSMP",
+      "items": [
+        "sha256:1a680357120e84facefdda0a0bf9a5ffb175a34bacb5e86f23502118b354841a"
+      ],
+      "reason": "Using local memory_root variable in _read_result SelectionProvenance capture.",
+      "subject": "hunk:sha256:1a680357120e84facefdda0a0bf9a5ffb175a34bacb5e86f23502118b354841a"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-D3R6JY",
+      "items": [
+        "sha256:5eb31531e310d42c9a74de8f641904721eeb1c0fc99743ecef67d3ccc5def301"
+      ],
+      "reason": "Local memory_root = request.selected_memory_root() binding in _projected_body and _read_result.",
+      "subject": "hunk:sha256:5eb31531e310d42c9a74de8f641904721eeb1c0fc99743ecef67d3ccc5def301"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-DFP4J3",
+      "items": [
+        "sha256:799a03fa36bd349a1829b8450cb9752a88cb40f2853f6bb084b2bc3f533bfacb"
+      ],
+      "reason": "Reviewed mcp/overview.md: high-level package boundary unchanged; whole-file reference [45] refreshed.",
+      "sources": [
+        {
+          "blob": "c41e6ccfaebe3f648ce14e8e4ffcfaef153fa139",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+        },
+        {
+          "blob": "05e31e362a46956870b7d6a59eb7603c87cff391",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/reference/knowledge/use.md"
+        },
+        {
+          "blob": "1a3e08c9f5ded6b814edde8eb689a72f0e55c0ea",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/curator.md"
+        },
+        {
+          "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/reviewer.md"
+        },
+        {
+          "blob": "c6ff7162f4f13e25d7c4b6523c5ba37b6095a8de",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/templates/curator-brief.md"
+        },
+        {
+          "blob": "3b07f3cb5ba7d4841eb0bebbe206eacd38cb4ad1",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/templates/impact-analysis.md"
+        },
+        {
+          "blob": "964418ee72d0f0e848e20282f10749fab40d70b7",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/templates/manager-brief.md"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "6927644eebcde470ddba3f4056c3456e02d9ef16",
+            "content": "sha256:38e6ed68f087eb038fa3600200293e6299b9772dfab77086dd1669bfb8267d3b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "c06b3375026762061b0ac065c0f5e2a174238c63",
+            "content": "sha256:3a95c43d2f3f1e1c18cff711f53bd0b2567c8091626a54b2cb5b4e11d9f8027b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BJ41EY"
+        },
+        {
+          "after": {
+            "blob": "b09d3a444b3bd5d8a3b46bc6732fe03297f7015f",
+            "content": "sha256:e110d2e598f38fe3b26dbd81e6801072a8a716142c21605ae9df5127a5eff735",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "c89c6c7188802505f9e62d8fc44b2c0087e1eeeb",
+            "content": "sha256:cb811e6269a7a76ca6fe3117bb3587779d79de5e058d8882fa96b86b58500fea",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-H44S0N"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-E5Z445",
+      "items": [
+        "sha256:ee060df1333824bd4675d22976c973728cac796c90aab72944749659fa0f04a9"
+      ],
+      "reason": "Evidence catalogs only added test_knowledge_read_defaults.py; outside-scratch-root test registrations and invariant meaning are unchanged.",
+      "revision": 1,
+      "subject": "INV-T8672G"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-EJFR4H",
+      "items": [
+        "sha256:4fc7fdcbb9311065481b1e791da4b3cac21861713447c9e6e7c9c48f3eaf654b"
+      ],
+      "reason": "Updated curator-brief.md onboarding card prose for compact-by-default impact and dependent(staleOnly=true), explicit compact=false for full guarantees/siblings and full moved-link/unverifiable receipt rows, and records up to 25 recordIds; reference refreshed.",
+      "sources": [
+        {
+          "blob": "c6ff7162f4f13e25d7c4b6523c5ba37b6095a8de",
+          "path": "skills/l-01-agent-lifecycles/templates/curator-brief.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/templates/curator-brief.md"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R79",
+          "packet": "requirements/BUG-R79-v1-knowledge-read-defaults-optional-memory-root-and-crew-hints.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-EQCQF9",
+      "items": [],
+      "reason": "Confirmed docs/features.md holds unchanged after refining Reviewer's knowledge_read query cue in roles/reviewer.md.",
+      "revision": 49,
+      "subject": "DPD-EG5TYT"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ES86YA",
+      "items": [
+        "sha256:c3acc4b150da6cfd94d892d3ad0634196c3e1b3f8892256d10dbaf90b2aff8b3"
+      ],
+      "reason": "Updated card prose and reference [3] for effective_compact routing in _dispatch.",
+      "sources": [
+        {
+          "blob": "13c01eab142a77aa26002869c0e08781dbe2a7a8",
+          "path": "mcp/src/agents_remember/application/knowledge_queries.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_queries.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-F8XE90",
+      "items": [
+        "sha256:58b8cd067204ebdb7d6d9bc2590d2663d8457e31b7c40318097650e8f2f17832"
+      ],
+      "reason": "Updated card prose for single code-lane impact sweep vs memory-lane dependent cue and re-authored references.",
+      "sources": [
+        {
+          "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
+          "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/roles/reviewer.md"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-FJMF5K",
+      "items": [
+        "sha256:8a8eee85dcdb21610a664c920dbdf5cb3bd09c92be29028c870c10080fdfbef2"
+      ],
+      "reason": "Updated card prose for optional memoryRoot, compact defaults with explicit compact=false receipts, and record(compact=true), and re-authored references.",
+      "sources": [
+        {
+          "blob": "05e31e362a46956870b7d6a59eb7603c87cff391",
+          "path": "skills/l-01-agent-lifecycles/reference/knowledge/use.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/reference/knowledge/use.md"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "71ca380365c0ed10a0ccced3fec298fedcdd99d6",
+            "content": "sha256:ce19af296cf36e7cae5a26a43d0112cc59b4129e48a6dffe4f654463f1155286",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/knowledge.py"
+          },
+          "before": {
+            "blob": "51eccae7827324b1bc2915c0eed4742f5dd0f773",
+            "content": "sha256:3496f21f8977d6ecf74fdbce0b0ae98b57534921327b12baa7de4cd8441f6152",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/knowledge.py"
+          },
+          "id": "RLZ-GDNVPK"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-FNSXVA",
+      "items": [
+        "sha256:4510717fcb49dbd673161b99df33507bb1a5bd4c0c59b36fbc41cddf0669e449"
+      ],
+      "reason": "knowledge_read raw description updated to 491 characters (within the 500-character ceiling) while keeping all 11 views, optional memoryRoot, compact defaults, both writer CLI commands, and docs/reference/mcp-tools.md.",
+      "revision": 1,
+      "subject": "INV-06MGX9"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
+            "content": "sha256:0408094e521fc337742a73527f1be200aedd8f0c3a765c55de7c572bd0426b7f",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "before": {
+            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
+            "content": "sha256:25383de5856874f0bc7e95989899281214d9f000a249f7e8b56e1df7df71e02e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "id": "RLZ-1MJ3JN"
+        },
+        {
+          "after": {
+            "blob": "1a3e08c9f5ded6b814edde8eb689a72f0e55c0ea",
+            "content": "sha256:bde3efa92fffa459985bb257fa260bbf83f0e52b00217dd77211b9e8188c7227",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "before": {
+            "blob": "0c50cc0f677dcd2c826c7a988d6a337afdb25e98",
+            "content": "sha256:ed43e6c329a45b41e309c91e8bc0fba6bf1dd52be51d82385f33223627e087bc",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "id": "RLZ-ZN9615"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-FZQT2X",
+      "items": [
+        "sha256:623962c50ec87a0f688401af3941a91008b455a4c64d310352e44dd4f34a1c08"
+      ],
+      "reason": "Updated cue clauses in roles/reviewer.md and roles/curator.md explicitly name knowledge_read; always-on tool-naming invariant is unchanged.",
+      "revision": 1,
+      "subject": "INV-GWA6VR"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-G0RVTZ",
+      "items": [
+        "sha256:7136cf6c8a8f68d4ffeb954a105746682db06e6c18855170fb889ce8ebba5ac6"
+      ],
+      "reason": "Updated card prose for UNVERIFIABLE_AT_LANDING compact=false hint and refreshed _findings references.",
+      "sources": [
+        {
+          "blob": "08afb1ec4367946d30db1fd66bc3f5412e75e5d8",
+          "path": "mcp/src/agents_remember/application/knowledge_gate/landing.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_gate/landing.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-G8K2N4",
+      "items": [
+        "sha256:24525506b5077231b959f58befd9a6c8e8199a2ce57c7e11076b7388e7149bb1"
+      ],
+      "reason": "Updated card prose for test_knowledge_read_defaults.py consumer registrations and re-authored 71 shifted references.",
+      "sources": [
+        {
+          "blob": "b09d3a444b3bd5d8a3b46bc6732fe03297f7015f",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/evidence-lifecycle.toml"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-GEYDJQ",
+      "items": [
+        "sha256:b341995341ecdcad48cc6250f62aa9615abe22b409b41a9f25db3306fba25dbd"
+      ],
+      "reason": "Updated Purpose to link new test_knowledge_read_defaults.py card and re-authored 14 shifted TOML references.",
+      "sources": [
+        {
+          "blob": "3f2c4ab95a5f57ddb975b9e4261bd7424a55e703",
+          "path": "mcp/tests/dependent_deferrals_test_support.py"
+        },
+        {
+          "blob": "b09d3a444b3bd5d8a3b46bc6732fe03297f7015f",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        },
+        {
+          "blob": "6927644eebcde470ddba3f4056c3456e02d9ef16",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        },
+        {
+          "blob": "e1c7819ea52c65b149eddb31f910970aef1b9ba7",
+          "path": "mcp/tests/test_kno_r07_knowledge_queries.py"
+        },
+        {
+          "blob": "7809f861fc0f19ea0fb8f50fd01f1d0dc847ded1",
+          "path": "mcp/tests/test_knowledge_read_defaults.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-GFN634",
+      "items": [
+        "sha256:df1748688ddbde507edc0cffa652fad225923c1adb50e7d636d3d55d397681bb"
+      ],
+      "reason": "Using local memory_root variable in _read_result checkout-epoch capture.",
+      "subject": "hunk:sha256:df1748688ddbde507edc0cffa652fad225923c1adb50e7d636d3d55d397681bb"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b09d3a444b3bd5d8a3b46bc6732fe03297f7015f",
+            "content": "sha256:e110d2e598f38fe3b26dbd81e6801072a8a716142c21605ae9df5127a5eff735",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "c89c6c7188802505f9e62d8fc44b2c0087e1eeeb",
+            "content": "sha256:cb811e6269a7a76ca6fe3117bb3587779d79de5e058d8882fa96b86b58500fea",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-8RHQED"
+        },
+        {
+          "after": {
+            "blob": "6927644eebcde470ddba3f4056c3456e02d9ef16",
+            "content": "sha256:38e6ed68f087eb038fa3600200293e6299b9772dfab77086dd1669bfb8267d3b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "c06b3375026762061b0ac065c0f5e2a174238c63",
+            "content": "sha256:3a95c43d2f3f1e1c18cff711f53bd0b2567c8091626a54b2cb5b4e11d9f8027b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-MC12B0"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-GPDKN7",
+      "items": [
+        "sha256:164ace5a1ea086dfc380c67aba659028e2d2fef6e519a9c5e5c0940b9400b42e"
+      ],
+      "reason": "evidence-lifecycle.toml and test-evidence-lanes.toml register test_knowledge_read_defaults.py with exact consumer reachability and zero duplicates (evidence_lifecycle passes with 127 governed artifacts).",
+      "revision": 3,
+      "subject": "INV-H1BCMX"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-GRTDKH",
+      "items": [
+        "sha256:51d9ce715c134ef24f23e350997d48b5625be158de3ac70a1478d58966d70ce0"
+      ],
+      "reason": "Updated Hot Path Summary to link new knowledge_read_defaults.py card and describe request-level defaults.",
+      "sources": [
+        {
+          "blob": "08afb1ec4367946d30db1fd66bc3f5412e75e5d8",
+          "path": "mcp/src/agents_remember/application/knowledge_gate/landing.py"
+        },
+        {
+          "blob": "13c01eab142a77aa26002869c0e08781dbe2a7a8",
+          "path": "mcp/src/agents_remember/application/knowledge_queries.py"
+        },
+        {
+          "blob": "6ab278f62a8fa675f501248f60b49c4e437f9745",
+          "path": "mcp/src/agents_remember/application/knowledge_read_defaults.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/overview"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-HH81HK",
+      "items": [
+        "sha256:33d3a608473dd7cbe15c31e0eec2a3c9ce282912265a3253f9d035ecbf207d87"
+      ],
+      "reason": "Reviewed record_views.py: only mechanical selected_memory_root() call adaptation in unused duplicate copies (D167 out of scope); card prose remains accurate with refreshed references.",
+      "sources": [
+        {
+          "blob": "ee8d114e85a761f648e036d8a55e867e910840e5",
+          "path": "mcp/src/agents_remember/mcp/tools/knowledge_views/record_views.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/mcp/tools/knowledge_views/record_views.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-5BPF6M",
+          "revision": 1
+        },
+        {
+          "id": "INV-8SBKWP",
+          "revision": 1
+        },
+        {
+          "id": "INV-KVQ91Z",
+          "revision": 1
+        },
+        {
+          "id": "INV-WEF33P",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-HJBGXP",
+      "items": [
+        "sha256:c13b54ee7c700fdaaac1eb72af7532d8b1171043ff610428b71b854aa98ca456"
+      ],
+      "reason": "Examined all 4 members; only INV-5BPF6M roles/reviewer.md:21 anchor refreshed with unchanged round-check meaning; family guarantee holds unchanged.",
+      "revision": 1,
+      "subject": "FAM-CZZ8N4"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R79",
+          "packet": "requirements/BUG-R79-v1-knowledge-read-defaults-optional-memory-root-and-crew-hints.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-J5MCXN",
+      "items": [],
+      "reason": "Confirmed docs/reference/knowledge-system.md holds unchanged after adding compact=false to the UNVERIFIABLE_AT_LANDING hint in landing.py.",
+      "revision": 24,
+      "subject": "DPD-TXRND9"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R79",
+          "packet": "requirements/BUG-R79-v1-knowledge-read-defaults-optional-memory-root-and-crew-hints.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "964418ee72d0f0e848e20282f10749fab40d70b7",
+            "content": "sha256:8bfa89c06dc67302ac3a1c58cc517ce80069f17848a03c718a8d6d32a897412e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/templates/manager-brief.md"
+          },
+          "before": {
+            "blob": "928145b67bf94c0353620e2436a380f67b3a8329",
+            "content": "sha256:2ccb23fb03ed924cb39c722e074382befd901678f30a7ded4eca61e3a75c2913",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/templates/manager-brief.md"
+          },
+          "id": "RLZ-BVHQ2M"
+        },
+        {
+          "after": {
+            "blob": "c6ff7162f4f13e25d7c4b6523c5ba37b6095a8de",
+            "content": "sha256:f52f9600966474ab1e37e4f56d4c29b6f2f3cfb19731dca2f416afd46e42ce1c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/templates/curator-brief.md"
+          },
+          "before": {
+            "blob": "4692d8ba43f2db2e53f918ad723cadb8b4a902fd",
+            "content": "sha256:6f57d0bb29a9d5bcd6375f559116db738711ef45279e32763faad0f2357837fa",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/templates/curator-brief.md"
+          },
+          "id": "RLZ-KTTWAB"
+        },
+        {
+          "after": {
+            "blob": "05e31e362a46956870b7d6a59eb7603c87cff391",
+            "content": "sha256:f2927968374e7e03285a2aec85d63c03de5e23785a26c9a24c1649be4e40860c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/reference/knowledge/use.md"
+          },
+          "before": {
+            "blob": "d5a1d0937a7e21b6c28286535cf48625daaa195c",
+            "content": "sha256:feb043b8a547edd5349bab15c7076b38ea26c959571946b9cb3f3e739768b453",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/reference/knowledge/use.md"
+          },
+          "id": "RLZ-PBWG69"
+        },
+        {
+          "after": {
+            "blob": "3b07f3cb5ba7d4841eb0bebbe206eacd38cb4ad1",
+            "content": "sha256:9685d844b7490ac4fd61fb8d6011aa460c0d545eda6dcb75466edd1f47689157",
+            "locator": {
+              "end": 48,
+              "kind": "line_range",
+              "start": 11
+            },
+            "path": "skills/l-01-agent-lifecycles/templates/impact-analysis.md"
+          },
+          "before": {
+            "blob": "8ee580618943f5f0e042d72d15ff33db1a7e4d27",
+            "content": "sha256:5048519be5e68834660ac13944cb56472ddbcdef0c2ff61d51a5a7a5ce714cf7",
+            "locator": {
+              "end": 47,
+              "kind": "line_range",
+              "start": 11
+            },
+            "path": "skills/l-01-agent-lifecycles/templates/impact-analysis.md"
+          },
+          "id": "RLZ-Q75JVC"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-J81TKD",
+      "items": [
+        "sha256:1f766e4df9fde71e6fced3d52ad349ee9c5260149574ebd261407ff3d5dfaca0"
+      ],
+      "reason": "Strengthened INV-YSQJ5K to require documenting optional memoryRoot, compact-by-default impact and dependent (explicit compact=false for full guarantees/siblings/receipt rows), bounded record(compact=true), single impact sweeps, and batched recordIds while keeping full applicability parity across all seven Tier-2 references, criteria, and templates.",
+      "revision": 2,
+      "subject": "INV-YSQJ5K"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-JC1TAG",
+      "items": [
+        "sha256:89ac19a0f340e2cc3ed42c4a96652feb100f2870bd655409477faf4742d0269b"
+      ],
+      "reason": "Reviewed skills/l-01-agent-lifecycles/roles/overview.md: role responsibilities unchanged by query cue refinements; references refreshed.",
+      "sources": [
+        {
+          "blob": "1a3e08c9f5ded6b814edde8eb689a72f0e55c0ea",
+          "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+        },
+        {
+          "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
+          "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/roles/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-JED3ZF",
+      "items": [
+        "sha256:bd2676c2251c562d5b3d736af797f1fe291c8b684a05604d7080a16499003c95"
+      ],
+      "reason": "Created file card and sidecar documenting resolve_memory_root, _inside_leaf_enclosure, names_worktree_relative_locations, and effective_compact.",
+      "sources": [
+        {
+          "blob": "6ab278f62a8fa675f501248f60b49c4e437f9745",
+          "path": "mcp/src/agents_remember/application/knowledge_read_defaults.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_read_defaults.py"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R79",
+          "packet": "requirements/BUG-R79-v1-knowledge-read-defaults-optional-memory-root-and-crew-hints.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-JMG1P0",
+      "items": [],
+      "reason": "Confirmed docs/design/python-evidence-system.md holds unchanged after registering test_knowledge_read_defaults.py in test-evidence-lanes.toml and evidence-lifecycle.toml.",
+      "revision": 43,
+      "subject": "DPD-ZMQ523"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-JP9Z0A",
+      "items": [
+        "sha256:8e46b8920913a7ea3cedcc64753a6f2a7a9a138f7860d9ebcb29460bd4818a5c"
+      ],
+      "reason": "Updated card prose for test_knowledge_read_defaults.py registration and shifted line numbers, and re-authored 6 references.",
+      "sources": [
+        {
+          "blob": "6927644eebcde470ddba3f4056c3456e02d9ef16",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test-evidence-lanes.toml"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-2KVT5S",
+          "revision": 1
+        },
+        {
+          "id": "INV-2PVK9H",
+          "revision": 1
+        },
+        {
+          "id": "INV-41J2Q6",
+          "revision": 1
+        },
+        {
+          "id": "INV-6ZZXV3",
+          "revision": 2
+        },
+        {
+          "id": "INV-795NRN",
+          "revision": 2
+        },
+        {
+          "id": "INV-ESZKHN",
+          "revision": 1
+        },
+        {
+          "id": "INV-JDZG62",
+          "revision": 1
+        },
+        {
+          "id": "INV-KM9V3K",
+          "revision": 1
+        },
+        {
+          "id": "INV-SDEXYK",
+          "revision": 1
+        },
+        {
+          "id": "INV-VEGPXX",
+          "revision": 1
+        },
+        {
+          "id": "INV-XN49FH",
+          "revision": 1
+        },
+        {
+          "id": "INV-YEQENJ",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-KT6QZR",
+      "items": [
+        "sha256:ed0d776840c4b8f2629d92eb69ca318cc1f3354b465b09e8f8562ce94040d0e3"
+      ],
+      "reason": "Examined all 12 members; only INV-6ZZXV3 mcp-tools.md anchor refreshed with unchanged provider-limit suppression meaning; family guarantee holds unchanged.",
+      "revision": 2,
+      "subject": "FAM-FD58VB"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7SARPM",
+          "revision": 1
+        },
+        {
+          "id": "INV-7XBR6C",
+          "revision": 2
+        },
+        {
+          "id": "INV-85VB61",
+          "revision": 3
+        },
+        {
+          "id": "INV-8PK7FQ",
+          "revision": 1
+        },
+        {
+          "id": "INV-CQCPAD",
+          "revision": 3
+        },
+        {
+          "id": "INV-MM4B51",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-KW2S1F",
+      "items": [
+        "sha256:95e92a35e1027927da4c226dc893f3fb45d68efc311ffd20c4064afecc17c39a"
+      ],
+      "reason": "Examined all 6 members; only INV-CQCPAD roles/curator.md:10 anchor refreshed with unchanged removal/leaf-only meaning; family guarantee holds unchanged.",
+      "revision": 4,
+      "subject": "FAM-CR0HHJ"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-N0K26M",
+      "items": [
+        "sha256:3ae76538ddb751246a30f58fe6d67929b324cd59e80769fc43fd0227124f1fa6"
+      ],
+      "reason": "Created file card and sidecar documenting the BUG-R79@v1 unit-regression test suite.",
+      "sources": [
+        {
+          "blob": "7809f861fc0f19ea0fb8f50fd01f1d0dc847ded1",
+          "path": "mcp/tests/test_knowledge_read_defaults.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_read_defaults.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c41e6ccfaebe3f648ce14e8e4ffcfaef153fa139",
+            "content": "sha256:d277ff220938196d27dd2e3a92a0157a2944334fa70f128703c97155d641c7f5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "before": {
+            "blob": "eb4bd9d45de56fc73607f6cccbee5d42969e2924",
+            "content": "sha256:78c1a32f1d7c4525fd2ee8a0654a1642a9dfdb95da3d28dde8eeefc6634249e3",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "id": "RLZ-9J6CEC"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-NK1Z8Z",
+      "items": [
+        "sha256:245d18ad99761c69259b66932533d42f6cc9edfd1775881544713a64a9f722d2"
+      ],
+      "reason": "Packaged capsule-budgets-current.json was regenerated by scripts/renew-instructions.py from canonical skills sources.",
+      "revision": 1,
+      "subject": "INV-EHJV8E"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "08afb1ec4367946d30db1fd66bc3f5412e75e5d8",
+            "content": "sha256:add9c86bda105b527f7e7f71bb0321bbf20a3aa4c71c5a3be65b1ec7454c1f62",
+            "locator": {
+              "kind": "symbol",
+              "name": "_findings"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_gate/landing.py"
+          },
+          "before": {
+            "blob": "c23087e8ef627349cbe6836f5adea40be938ce5c",
+            "content": "sha256:6082768edc92293f96257f90e2d05f8ae876c3db9c13c0a7ca5dc3970c4cb3c8",
+            "locator": {
+              "kind": "symbol",
+              "name": "_findings"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_gate/landing.py"
+          },
+          "id": "RLZ-MFCGE8"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-P5YDK6",
+      "items": [
+        "sha256:89c47b563d07bb5bacec10c179e80a9c63e99315e651d682a77b610b102ba452"
+      ],
+      "reason": "application/knowledge_gate/landing.py::_findings only updated the UNVERIFIABLE_AT_LANDING remedy hint to pass compact=false; master-end staleness refusal logic is unchanged.",
+      "revision": 1,
+      "subject": "INV-PVTE0M"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "71ca380365c0ed10a0ccced3fec298fedcdd99d6",
+            "content": "sha256:69490cade0226a80795f3ae5d7b16aa49b3e41557c3c7fc7082b053b5e592d0a",
+            "locator": {
+              "kind": "symbol",
+              "name": "_register_knowledge_read"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/knowledge.py"
+          },
+          "before": {
+            "blob": "51eccae7827324b1bc2915c0eed4742f5dd0f773",
+            "content": "sha256:33f60a55955de897ba68887c137849d9faf8e0f194304ca2974ad08d829a6a57",
+            "locator": {
+              "kind": "symbol",
+              "name": "_register_knowledge_read"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/knowledge.py"
+          },
+          "id": "RLZ-8907S7"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-PKS9YB",
+      "items": [
+        "sha256:099617cfecc8b4f464ac34759f7432afed5fb9d35c0681a3925359d451d89df7"
+      ],
+      "reason": "_register_knowledge_read keeps lazy resolution through tools inside invocation; startup lazy-loading semantics are unchanged.",
+      "revision": 1,
+      "subject": "INV-990KQM"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-Q846YX",
+      "items": [
+        "sha256:c9bdee07adad8a110c308e999cf1b504dc0d5f08d5ac08db448ed6b3130890f4"
+      ],
+      "reason": "Import of effective_compact in application/knowledge_queries.py supporting the _dispatch compact-default realization.",
+      "subject": "hunk:sha256:c9bdee07adad8a110c308e999cf1b504dc0d5f08d5ac08db448ed6b3130890f4"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R79",
+          "packet": "requirements/BUG-R79-v1-knowledge-read-defaults-optional-memory-root-and-crew-hints.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-QMNFN4",
+      "items": [],
+      "reason": "Confirmed CONTRIBUTING.md holds unchanged after adding test_knowledge_read_defaults.py to unit-regression in test-evidence-lanes.toml.",
+      "revision": 43,
+      "subject": "DPD-78737N"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1a3e08c9f5ded6b814edde8eb689a72f0e55c0ea",
+            "content": "sha256:1087c80929a8bcb419b7c48bec215cec53965618ffbb59da918ef351045cc2ea",
+            "locator": {
+              "end": 10,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "before": {
+            "blob": "0c50cc0f677dcd2c826c7a988d6a337afdb25e98",
+            "content": "sha256:c10bf61473d638dd294f8a66d8d2978f10ca75d029571245722ada219b09583b",
+            "locator": {
+              "end": 10,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "id": "RLZ-97786Q"
+        },
+        {
+          "after": {
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
+            "content": "sha256:c80cf855ef1a729047f10eda66b436687c82f704512166987ac732533dabd18a",
+            "locator": {
+              "end": 21,
+              "kind": "line_range",
+              "start": 21
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "before": {
+            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
+            "content": "sha256:682e7f76e87c0d45e483c53b21ca74dbc2afdbdbf7246ab014ca776f48914820",
+            "locator": {
+              "end": 21,
+              "kind": "line_range",
+              "start": 21
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
+          },
+          "id": "RLZ-9FYETT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-QYZ5G9",
+      "items": [
+        "sha256:77f71e0e5b4c0db403e771477d80a1c1fc37f01fd90f75956a9b1876bb368688"
+      ],
+      "reason": "roles/curator.md:10 and roles/reviewer.md:21 still direct opening briefs via read_ar_files alongside knowledge_read; brief assembly meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-47NR7E"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c58db04ddb2ba5adce25d268a056af21e550bebd",
+            "content": "sha256:4bf49d072378066d97c50393bc803d495ab2849616922aaebf689b8a9356f421",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "before": {
+            "blob": "d8dc851816bb59a2b83875750a85b09ae5d94e0a",
+            "content": "sha256:9ed1f75f7eddb604bd7984b66475ef70c533b07f859d77bb4e1ec2fee6d9934a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "id": "RLZ-C1M5FZ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-R6HCEZ",
+      "items": [
+        "sha256:e41bb6b3b6c4154f4d559cb73de1ccba3dcc09a50de0130fa09946e47a159494"
+      ],
+      "reason": "docs/reference/mcp-tools.md only updated knowledge_read defaults; 9-role/10-operation and consolidation documentation are unchanged.",
+      "revision": 1,
+      "subject": "INV-3ZXAD9"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-RF233H",
+      "items": [
+        "sha256:ddaf8327df3c5bfeb9fc3dbf41a62c5e83d9cfbd2d2b2af4923f7711e0729834"
+      ],
+      "reason": "Optional relative_locations: bool | None = None parameter on knowledge_read_payload supporting resolved-root location computation.",
+      "subject": "hunk:sha256:ddaf8327df3c5bfeb9fc3dbf41a62c5e83d9cfbd2d2b2af4923f7711e0729834"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-RR1RN6",
+      "items": [
+        "sha256:503e628a5d81fef061a885ec237ba8a1dec90fbe68e63cda9d4fb828b878b885"
+      ],
+      "reason": "Import of extracted marks_rows in mcp/tools/knowledge.py.",
+      "subject": "hunk:sha256:503e628a5d81fef061a885ec237ba8a1dec90fbe68e63cda9d4fb828b878b885"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-S9QWCB",
+      "items": [
+        "sha256:eaa84475644f8464896e95438ebbb086dc909d79ac5613d76ae4928804efc301"
+      ],
+      "reason": "Updated regenerated Curator/Reviewer/Manager-brief word counts in card prose and re-authored stale references.",
+      "sources": [
+        {
+          "blob": "c41e6ccfaebe3f648ce14e8e4ffcfaef153fa139",
+          "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R79",
+          "packet": "requirements/BUG-R79-v1-knowledge-read-defaults-optional-memory-root-and-crew-hints.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-SFQFM4",
+      "items": [
+        "sha256:e1324bd6cb78888b3069420b1c7bed7d13273b2c58ad7d209f17796e86bfd25c"
+      ],
+      "reason": "Updated docs/reference/mcp-tools.md for BUG-R79@v1 optional memoryRoot, compact-by-default impact/dependent, and bounded record(compact=true), and confirmed all stands_on links at candidate tree 4df4d108.",
+      "revision": 44,
+      "subject": "DPD-X6G7K3"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-47NR7E",
+          "revision": 1
+        },
+        {
+          "id": "INV-8F4C0F",
+          "revision": 1
+        },
+        {
+          "id": "INV-9Z6T69",
+          "revision": 1
+        },
+        {
+          "id": "INV-M36NT5",
+          "revision": 1
+        },
+        {
+          "id": "INV-T50898",
+          "revision": 1
+        },
+        {
+          "id": "INV-XXG2W0",
+          "revision": 2
+        },
+        {
+          "id": "INV-ZYKN6P",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-SVFVBW",
+      "items": [
+        "sha256:e6763c4640c9e8257c7938aef9c1d9c8acddcdfc007b5a5f88523755ce57b0e3"
+      ],
+      "reason": "Examined all 7 members; only INV-47NR7E role-file lines moved with unchanged brief-assembly meaning; family guarantee holds unchanged.",
+      "revision": 2,
+      "subject": "FAM-0TR1G5"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-T21HME",
+      "items": [
+        "sha256:a38955c8dea60bb98ea969773aca788013f6caf1bed71b7dd880ca479383ea32"
+      ],
+      "reason": "Mechanical selected_memory_root() type-narrowing in unused duplicate record_views.py (D167 out of scope).",
+      "subject": "hunk:sha256:a38955c8dea60bb98ea969773aca788013f6caf1bed71b7dd880ca479383ea32"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "964418ee72d0f0e848e20282f10749fab40d70b7",
+            "content": "sha256:8bfa89c06dc67302ac3a1c58cc517ce80069f17848a03c718a8d6d32a897412e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/templates/manager-brief.md"
+          },
+          "before": {
+            "blob": "928145b67bf94c0353620e2436a380f67b3a8329",
+            "content": "sha256:2ccb23fb03ed924cb39c722e074382befd901678f30a7ded4eca61e3a75c2913",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/templates/manager-brief.md"
+          },
+          "id": "RLZ-WR7C61"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-T4C52Q",
+      "items": [
+        "sha256:1c72f7400bc27304fb7acfdf50d1a028759440be060571fd8ec1d0929af38afb"
+      ],
+      "reason": "templates/manager-brief.md only updated its Knowledge reads section; developer-question routing and round-limit wording are unchanged.",
+      "revision": 5,
+      "subject": "INV-HGSFJ8"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "393c46a26ed9736d6b9fc66db9d80b3779c83f31",
+            "content": "sha256:93c0bf6bdd16c74e7a45e26ae22733b642a5a11dcb0ae0ee1be30b14bf44d539",
+            "locator": {
+              "end": 334,
+              "kind": "line_range",
+              "start": 315
+            },
+            "path": "mcp/src/agents_remember/mcp/tools/knowledge.py"
+          },
+          "before": {
+            "blob": "bd8c5abf70114ad970ce567d8119f171d9b510c9",
+            "content": "sha256:9e70ac7cb9d4dbe88a2570a0480945cde18956efe47dff5815d73dd486373993",
+            "locator": {
+              "end": 372,
+              "kind": "line_range",
+              "start": 356
+            },
+            "path": "mcp/src/agents_remember/mcp/tools/knowledge.py"
+          },
+          "id": "RLZ-HC7CKC"
+        },
+        {
+          "after": {
+            "blob": "c58db04ddb2ba5adce25d268a056af21e550bebd",
+            "content": "sha256:7ddcc116be4b366b82350a6c914a92df9a48080410e7d8217ce76b2f23e05022",
+            "locator": {
+              "end": 205,
+              "kind": "line_range",
+              "start": 205
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "before": {
+            "blob": "d8dc851816bb59a2b83875750a85b09ae5d94e0a",
+            "content": "sha256:fcfd73061bba0b60faf21e2b9ad8478306844a0fd86cfa3d46e2e31d51ba12ee",
+            "locator": {
+              "end": 205,
+              "kind": "line_range",
+              "start": 205
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "id": "RLZ-QGFMNE"
+        },
+        {
+          "after": {
+            "blob": "ee8d114e85a761f648e036d8a55e867e910840e5",
+            "content": "sha256:2bcc630bc6013d9eac173417ba13eb627874e526bbf264b03527180a412b1222",
+            "locator": {
+              "kind": "symbol",
+              "name": "_writers_view"
+            },
+            "path": "mcp/src/agents_remember/mcp/tools/knowledge_views/record_views.py"
+          },
+          "before": {
+            "blob": "fbb72bd710070b667954db00cb96e7c025875f14",
+            "content": "sha256:6719229f92906566ec63f012ae416bac7c6986c9e8e460b43f20b6206e714202",
+            "locator": {
+              "kind": "symbol",
+              "name": "_writers_view"
+            },
+            "path": "mcp/src/agents_remember/mcp/tools/knowledge_views/record_views.py"
+          },
+          "id": "RLZ-S23JPD"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-T5E8G8",
+      "items": [
+        "sha256:5467481ea5d2382b6727f8f8b3b6334383b79d0059332c03771543389646e159"
+      ],
+      "reason": "writers view dispatch shifted to lines 315-334 of knowledge.py after view extraction; writers aggregates and report behavior are unchanged.",
+      "revision": 2,
+      "subject": "INV-5GEDEX"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-TH427Z",
+      "items": [
+        "sha256:f555868fe47c75c3c4c22230dae54ed153c88c6fabf9c93319071e0a4f335123"
+      ],
+      "reason": "Updated card prose for compact-by-default impact sweep / compact=false guarantees and re-authored reference [2].",
+      "sources": [
+        {
+          "blob": "3b07f3cb5ba7d4841eb0bebbe206eacd38cb4ad1",
+          "path": "skills/l-01-agent-lifecycles/templates/impact-analysis.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/templates/impact-analysis.md"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-TJCVE1",
+      "items": [
+        "sha256:63c44ae1bbe77f32c52a1dc3511736f883a27c90a2b0a9702b2ebf95fdf44a7f"
+      ],
+      "reason": "Updated manager-brief.md onboarding card prose for optional memoryRoot (contractPath/repo_id/memoryRoot), compact-by-default impact and dependent(staleOnly=true) with explicit compact=false for full rows, and records up to 25 recordIds; reference refreshed.",
+      "sources": [
+        {
+          "blob": "964418ee72d0f0e848e20282f10749fab40d70b7",
+          "path": "skills/l-01-agent-lifecycles/templates/manager-brief.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/templates/manager-brief.md"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-TPKNNM",
+      "items": [
+        "sha256:41240a674ba06f169f9ae2f41481644b0af0ce35da38fff1a61cf7c449cadd83"
+      ],
+      "reason": "Mechanical selected_memory_root() type-narrowing in _proposal_view in record_views.py.",
+      "subject": "hunk:sha256:41240a674ba06f169f9ae2f41481644b0af0ce35da38fff1a61cf7c449cadd83"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "393c46a26ed9736d6b9fc66db9d80b3779c83f31",
+            "content": "sha256:9cd3bdb0c45c1d6a281af20d20e3a42bb2cb8f3b3bf8767efd50d0576487a396",
+            "locator": {
+              "kind": "symbol",
+              "name": "_record_view"
+            },
+            "path": "mcp/src/agents_remember/mcp/tools/knowledge.py"
+          },
+          "before": {
+            "blob": "bd8c5abf70114ad970ce567d8119f171d9b510c9",
+            "content": "sha256:09d5b97f0d2602e1604ad59a0f72f27611c4bf3e36ae6b4a964112af7b196d03",
+            "locator": {
+              "kind": "symbol",
+              "name": "_record_view"
+            },
+            "path": "mcp/src/agents_remember/mcp/tools/knowledge.py"
+          },
+          "id": "RLZ-VVDQ78"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-V53C34",
+      "items": [
+        "sha256:776f267b3bce5d96273218a2ddc727526af3da4eb18888db17cdaa162b41db0c"
+      ],
+      "reason": "_record_view still delegates to shared truth.record_view untouched; compact=true projection runs strictly post-read in the tool layer, preserving full-shape parity with the dashboard.",
+      "revision": 1,
+      "subject": "INV-AJBF9F"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c41e6ccfaebe3f648ce14e8e4ffcfaef153fa139",
+            "content": "sha256:d277ff220938196d27dd2e3a92a0157a2944334fa70f128703c97155d641c7f5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "before": {
+            "blob": "eb4bd9d45de56fc73607f6cccbee5d42969e2924",
+            "content": "sha256:78c1a32f1d7c4525fd2ee8a0654a1642a9dfdb95da3d28dde8eeefc6634249e3",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "id": "RLZ-9FX5WR"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-VBQGYK",
+      "items": [
+        "sha256:92c30127158740320fd63e5fbc0143c8b2f9aa66890a761be4f19ba6c7556145"
+      ],
+      "reason": "capsule-budgets-current.json measurements and source hashes were renewed by scripts/renew-instructions.py; schema and token-ceiling enforcement are unchanged.",
+      "revision": 7,
+      "subject": "INV-Y6GVZ7"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-VWBAEP",
+      "items": [
+        "sha256:6337f5917f5b9558cb24f13573ca515ade74919408f2ffbfcd8059c84c419b92"
+      ],
+      "reason": "Updated card prose for batched recordIds cue and re-authored references.",
+      "sources": [
+        {
+          "blob": "1a3e08c9f5ded6b814edde8eb689a72f0e55c0ea",
+          "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/roles/curator.md"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-W44TBQ",
+      "items": [
+        "sha256:20a24aa6545de47d84aa88e6ef62a81b6552a758d2eda2547bef5967ba2f71f7"
+      ],
+      "reason": "Created file card and sidecar documenting tool-layer bound_record_lists and compact_record_answer projections for invariant, family, and dependent records.",
+      "sources": [
+        {
+          "blob": "5905794dcb41cb557d9944122585175a898edd20",
+          "path": "mcp/src/agents_remember/mcp/tools/knowledge_views/record_compact.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/mcp/tools/knowledge_views/record_compact.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "393c46a26ed9736d6b9fc66db9d80b3779c83f31",
+            "content": "sha256:6e41c80325b562ef40551d9df8cbfc53e1f617c88f17c50d338f060c037f6274",
+            "locator": {
+              "kind": "symbol",
+              "name": "_marks_view"
+            },
+            "path": "mcp/src/agents_remember/mcp/tools/knowledge.py"
+          },
+          "before": {
+            "blob": "bd8c5abf70114ad970ce567d8119f171d9b510c9",
+            "content": "sha256:f35648701bbf1d33ee721e9303f9238ab33606dc74cd94e316541164d2da1494",
+            "locator": {
+              "kind": "symbol",
+              "name": "_marks_view"
+            },
+            "path": "mcp/src/agents_remember/mcp/tools/knowledge.py"
+          },
+          "id": "RLZ-020T98"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-WDS7E3",
+      "items": [
+        "sha256:ee85951ee0a6a1b77c48e65fb7a16ae2ba5863590902ee7053e55e92b0f1f1b3"
+      ],
+      "reason": "_marks_view delegates row building to marks_rows while preserving read-only weakness observation, derived document staleness, and no new tool.",
+      "revision": 1,
+      "subject": "INV-HB6783"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c41e6ccfaebe3f648ce14e8e4ffcfaef153fa139",
+            "content": "sha256:d277ff220938196d27dd2e3a92a0157a2944334fa70f128703c97155d641c7f5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "before": {
+            "blob": "eb4bd9d45de56fc73607f6cccbee5d42969e2924",
+            "content": "sha256:78c1a32f1d7c4525fd2ee8a0654a1642a9dfdb95da3d28dde8eeefc6634249e3",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "id": "RLZ-RHRQZQ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-WW78GE",
+      "items": [
+        "sha256:7e4b78996e1a036dd72fcc58f555e3b62d844ca19b029bf665258528246e2d13"
+      ],
+      "reason": "scripts/renew-instructions.py regenerated capsule-budgets-current.json measurements without changing any authored ceiling.",
+      "revision": 3,
+      "subject": "INV-4HZG3V"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-XRTSG1",
+      "items": [
+        "sha256:1fad2fff6bbf47ed167a0db042ad5554be74d1044d186e319e4d0c6ecee0111c"
+      ],
+      "reason": "Updated operative account for optional memoryRoot, nullable compact, 11-view 491-char description, and refreshed references.",
+      "sources": [
+        {
+          "blob": "71ca380365c0ed10a0ccced3fec298fedcdd99d6",
+          "path": "mcp/src/agents_remember/mcp/registration/knowledge.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/mcp/registration/knowledge.py"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R79",
+          "packet": "requirements/BUG-R79-v1-knowledge-read-defaults-optional-memory-root-and-crew-hints.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "71ca380365c0ed10a0ccced3fec298fedcdd99d6",
+            "content": "sha256:69490cade0226a80795f3ae5d7b16aa49b3e41557c3c7fc7082b053b5e592d0a",
+            "locator": {
+              "kind": "symbol",
+              "name": "_register_knowledge_read"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/knowledge.py"
+          },
+          "before": {
+            "blob": "51eccae7827324b1bc2915c0eed4742f5dd0f773",
+            "content": "sha256:33f60a55955de897ba68887c137849d9faf8e0f194304ca2974ad08d829a6a57",
+            "locator": {
+              "kind": "symbol",
+              "name": "_register_knowledge_read"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/knowledge.py"
+          },
+          "id": "RLZ-TTEVYQ"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "replace",
+      "id": "ROW-YPYX3N",
+      "items": [
+        "sha256:754cba3700ed904478d46b254a67cae5f34e1c5b2fbfc4041badcdb8a94039e6"
+      ],
+      "reason": "Replaced the required-memoryRoot / bool-compact wire contract on INV-KTGZFV with optional memoryRoot (resolved from contractPath or repo_id, refusing bare repo_id inside a leaf enclosure) and nullable compact: bool | None = None while keeping zero added parameters, 491-char raw description (<= 500), and CAP-L4 role schema byte budgets.",
+      "revision": 3,
+      "subject": "INV-KTGZFV"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-Z27PEE",
+      "items": [
+        "sha256:93a7521869bfce0976fa93c51344241e4321543c6859ff1c80000c2fa6bd79e9"
+      ],
+      "reason": "Using local memory_root variable in _read_result _selection_refusal.",
+      "subject": "hunk:sha256:93a7521869bfce0976fa93c51344241e4321543c6859ff1c80000c2fa6bd79e9"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R79",
+          "packet": "requirements/BUG-R79-v1-knowledge-read-defaults-optional-memory-root-and-crew-hints.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "e1c7819ea52c65b149eddb31f910970aef1b9ba7",
+            "content": "sha256:50e0d6d39e870708d89e7cf629e576ca7d6032933007806274bd44144b44e8cc",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_impact_30_member_family_names_every_out_of_scope_sibling"
+            },
+            "path": "mcp/tests/test_kno_r07_knowledge_queries.py"
+          },
+          "before": {
+            "blob": "3265fe7f1cf4f552200307d7037062a183ecb808",
+            "content": "sha256:bef2a8becc076bd4c0f7f9c0df0ef4d72235512a0cf14167bf0bbf41bc08cd9f",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_impact_30_member_family_names_every_out_of_scope_sibling"
+            },
+            "path": "mcp/tests/test_kno_r07_knowledge_queries.py"
+          },
+          "id": "PRF-5P2FT1"
+        },
+        {
+          "after": {
+            "blob": "e1c7819ea52c65b149eddb31f910970aef1b9ba7",
+            "content": "sha256:928682782bdfad205a7fd6b698efd0607d7bc96eb9137248cce2cafb31f32eed",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_knowledge_read_impact_search_records_and_compact_dependent"
+            },
+            "path": "mcp/tests/test_kno_r07_knowledge_queries.py"
+          },
+          "before": {
+            "blob": "3265fe7f1cf4f552200307d7037062a183ecb808",
+            "content": "sha256:fa96624c65dfbd28a3b1cfece65ece835e16a6ee015d9c8ff0debb1e92396233",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_knowledge_read_impact_search_records_and_compact_dependent"
+            },
+            "path": "mcp/tests/test_kno_r07_knowledge_queries.py"
+          },
+          "id": "PRF-VGGQNG"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-Z7RA6Y",
+      "items": [
+        "sha256:ece329600ef2a9d1ec52e73de83fc19ef5e78341b72f9bb0e78cda8ac90ebf99"
+      ],
+      "reason": "Updated INV-FM7P08 to reflect default compact=true on impact and dependent (preserving explicit compact=false) and bounded record(compact=true) inside the 5,000-token answer bound; re-anchored updated tests in test_kno_r07_knowledge_queries.py.",
+      "revision": 2,
+      "subject": "INV-FM7P08"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-0R04WY",
+          "revision": 1
+        },
+        {
+          "id": "INV-1QE8YM",
+          "revision": 1
+        },
+        {
+          "id": "INV-5GEDEX",
+          "revision": 2
+        },
+        {
+          "id": "INV-69M737",
+          "revision": 1
+        },
+        {
+          "id": "INV-793X8F",
+          "revision": 1
+        },
+        {
+          "id": "INV-AV04NY",
+          "revision": 1
+        },
+        {
+          "id": "INV-B79B38",
+          "revision": 1
+        },
+        {
+          "id": "INV-BNDKC8",
+          "revision": 1
+        },
+        {
+          "id": "INV-CZXJCP",
+          "revision": 1
+        },
+        {
+          "id": "INV-G8AX2H",
+          "revision": 1
+        },
+        {
+          "id": "INV-JAFF6J",
+          "revision": 1
+        },
+        {
+          "id": "INV-KPK1WT",
+          "revision": 2
+        },
+        {
+          "id": "INV-PD5ZD5",
+          "revision": 1
+        },
+        {
+          "id": "INV-TRMMZA",
+          "revision": 1
+        },
+        {
+          "id": "INV-X8FRT8",
+          "revision": 2
+        },
+        {
+          "id": "INV-Z0FRT0",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-ZADNWD",
+      "items": [
+        "sha256:4d689df3833836a4acca6471664b78a0d4fa61453a42b7e1c9d857651e9f08a3"
+      ],
+      "reason": "Examined all 16 members; only INV-5GEDEX line anchors shifted in knowledge.py/mcp-tools.md/record_views.py with unchanged writer-credit meaning; family guarantee holds unchanged.",
+      "revision": 4,
+      "subject": "FAM-7NBVYB"
+    },
+    {
+      "considered": [
+        "FAM-TBXG7G",
+        "FAM-ZPQR9K"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-ZDKY8R",
+      "items": [],
+      "reason": "Optional memoryRoot resolution runs at request entry across all 11 views prior to view dispatch or code-tree pairing; it is a standalone request-selection obligation rather than part of FAM-TBXG7G (code-tree pairing/working-tree propagation) or FAM-ZPQR9K (bounded query/record shapes).",
+      "revision": 1,
+      "subject": "membership:INV-XBFEEQ"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ZGGKS1",
+      "items": [
+        "sha256:413f39e23282fd03514b4b79566d4cacbf7b28e20e8807e5a0fbfcd284692576",
+        "sha256:f4f6688ed77e2bf7bba2da849c00a8268d05cc79d8d85829bd21d6eee3d4b4e8",
+        "sha256:f78131b1418df4683302908cf422f81f91d75321cebde47f0baa50b587a611b2"
+      ],
+      "reason": "Updated card prose for read_dependents compact=False default parameter.",
+      "sources": [
+        {
+          "blob": "3f2c4ab95a5f57ddb975b9e4261bd7424a55e703",
+          "path": "mcp/tests/dependent_deferrals_test_support.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/dependent_deferrals_test_support.py"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R79",
+          "packet": "requirements/BUG-R79-v1-knowledge-read-defaults-optional-memory-root-and-crew-hints.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-ZP5JQS",
+      "items": [],
+      "reason": "Confirmed docs/roles.md holds unchanged after refining knowledge_read cues in roles/curator.md and roles/reviewer.md.",
+      "revision": 26,
+      "subject": "DPD-B540GW"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-1PBH5A",
+          "revision": 1
+        },
+        {
+          "id": "INV-3ZXAD9",
+          "revision": 1
+        },
+        {
+          "id": "INV-4R5HAZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-HD8CC1",
+          "revision": 1
+        },
+        {
+          "id": "INV-HE32N8",
+          "revision": 1
+        },
+        {
+          "id": "INV-HPD40B",
+          "revision": 1
+        },
+        {
+          "id": "INV-J4MDWS",
+          "revision": 1
+        },
+        {
+          "id": "INV-SAK9RR",
+          "revision": 1
+        },
+        {
+          "id": "INV-VETCYM",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-ZQWBHR",
+      "items": [
+        "sha256:0559dc92a09175fcefe5c9bfdeb75d5ce166219564c04136ada6ce0899da132e"
+      ],
+      "reason": "Examined all 9 members; only INV-3ZXAD9 mcp-tools.md whole-file anchor refreshed with unchanged consolidation lifecycle meaning; family guarantee holds unchanged.",
+      "revision": 1,
+      "subject": "FAM-7ZPFMC"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ZWBVHJ",
+      "items": [
+        "sha256:2772de369f79f03ea163b5cf7cab4d0d0ea8a03bf28a85b1dd439ec7f0fd50d3"
+      ],
+      "reason": "Forwarding resolved_request.selected_memory_root() into _selection_refusal in knowledge_read_payload.",
+      "subject": "hunk:sha256:2772de369f79f03ea163b5cf7cab4d0d0ea8a03bf28a85b1dd439ec7f0fd50d3"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:96c33afb7200a9388c4c2e570337ca0768a173b93540613750da5d934487fe64",
+      "record": "DPD-78737N",
+      "revision": 43,
+      "writer": {
+        "at": "2026-12-01T17:57:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L79",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "9e3c5a17-4b82-4f90-a6d1-120117300001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:ae5e69e8d84cdee7bd87d477d7f2ccff6f14bdb03bcb2b7dff029e164937b5a1",
+      "record": "DPD-9K25G8",
+      "revision": 22,
+      "writer": {
+        "at": "2026-12-01T17:57:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L79",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "9e3c5a17-4b82-4f90-a6d1-120117300001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:f9c73efa71fa88c66a718f59d0116c492ed7a20e330d84c3168b041782e829ab",
+      "record": "DPD-B540GW",
+      "revision": 26,
+      "writer": {
+        "at": "2026-12-01T17:57:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L79",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "9e3c5a17-4b82-4f90-a6d1-120117300001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:2ed76d0edf18da454f40e111d4eb1a7aa7215b640909e87ccef4855bca271b27",
+      "record": "DPD-EG5TYT",
+      "revision": 49,
+      "writer": {
+        "at": "2026-12-01T17:57:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L79",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "9e3c5a17-4b82-4f90-a6d1-120117300001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:1247073d3c86dcfb43b3e7a2feededdf0c7e4c60731a4ad70b3e1545351afdd2",
+      "record": "DPD-Q4APMS",
+      "revision": 40,
+      "writer": {
+        "at": "2026-12-01T17:57:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L79",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "9e3c5a17-4b82-4f90-a6d1-120117300001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:c11327adafd74b665a2d3f53b3c9bbf0795876617dfd5ce4c679d194b7a3941e",
+      "record": "DPD-TXRND9",
+      "revision": 24,
+      "writer": {
+        "at": "2026-12-01T17:57:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L79",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "9e3c5a17-4b82-4f90-a6d1-120117300001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:a3df6376e142324d59b555c81f24d63bfdeb0f926e011449e5f193d341e88446",
+      "record": "DPD-X6G7K3",
+      "revision": 44,
+      "writer": {
+        "at": "2026-12-01T17:57:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L79",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "9e3c5a17-4b82-4f90-a6d1-120117300001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:060d7904536332cc6de2d2f2dd34bb0098b0d541c9b90f0ad5239ceb66b0adf8",
+      "record": "DPD-ZMQ523",
+      "revision": 43,
+      "writer": {
+        "at": "2026-12-01T17:57:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L79",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "9e3c5a17-4b82-4f90-a6d1-120117300001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:e2a5a32ffb1dae73a0da3249886a1d60e8591e75b4059e7cbc65f0af27980a25",
+      "record": "DPD-ZT8YY7",
+      "revision": 60,
+      "writer": {
+        "at": "2026-12-01T18:31:48+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L79",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "9e3c5a17-4b82-4f90-a6d1-120117300001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:202e23aa955daf3ec140732b77a968f13b9b4a6a2e4f287b271156d220227283",
+      "record": "FAM-ZPQR9K",
+      "revision": 3,
+      "writer": {
+        "at": "2026-12-01T17:57:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L79",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "9e3c5a17-4b82-4f90-a6d1-120117300001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:27316acb2ffa12a09aa503079ce08827a37ff1225277dc2d6c351f888a8faa86",
+      "record": "INV-32YB23",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-01T17:57:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L79",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "9e3c5a17-4b82-4f90-a6d1-120117300001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:b7bb13b67e8e0cb964a5936d0a12ea69753f987b1b2d53f34330c78cbc8f19a1",
+      "record": "INV-4BJMGY",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-01T17:57:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L79",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "9e3c5a17-4b82-4f90-a6d1-120117300001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:76e55f31ab90ea4b0f77718b07c7a2e7f24a7821635462037ca58ee212385bac",
+      "record": "INV-7VSV2E",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-01T17:57:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L79",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "9e3c5a17-4b82-4f90-a6d1-120117300001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:14db64bd0f0166b30a71f09fc792add6833b75dcbb46f763d2d5a32a1d598f72",
+      "record": "INV-DGH0R7",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-01T17:59:38+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L79",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "9e3c5a17-4b82-4f90-a6d1-120117300001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:ce1120904769e5c24ffeb66ce6b315662e8510d58a086830d6af137f9d9788f1",
+      "record": "INV-FM7P08",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-01T17:57:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L79",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "9e3c5a17-4b82-4f90-a6d1-120117300001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:a4795b06224a300df55f0dc6ca7c9c2cc457c24b7cdcde0f44ab642b1dc67e3d",
+      "record": "INV-KTGZFV",
+      "revision": 3,
+      "writer": {
+        "at": "2026-12-01T17:57:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L79",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "9e3c5a17-4b82-4f90-a6d1-120117300001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:34c8b80a0c67894b3650b80c696cb4b5a75abdb05362a3f32d261346126ba16e",
+      "record": "INV-XBFEEQ",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-01T17:57:18+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L79",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "9e3c5a17-4b82-4f90-a6d1-120117300001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:6b82804e8973b3d858d319e9cd0c48a19661b5d324c18f7eb8ae68ecf2137806",
+      "record": "INV-YSQJ5K",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-01T18:31:48+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L79",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "9e3c5a17-4b82-4f90-a6d1-120117300001",
+        "task": "261112-BUG"
+      }
+    }
+  ]
+}

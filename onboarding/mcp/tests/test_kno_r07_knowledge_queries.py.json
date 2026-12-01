@@ -3,8 +3,8 @@
   "proves": [
     {
       "anchor": {
-        "blob": "3265fe7f1cf4f552200307d7037062a183ecb808",
-        "content": "sha256:bef2a8becc076bd4c0f7f9c0df0ef4d72235512a0cf14167bf0bbf41bc08cd9f",
+        "blob": "e1c7819ea52c65b149eddb31f910970aef1b9ba7",
+        "content": "sha256:50e0d6d39e870708d89e7cf629e576ca7d6032933007806274bd44144b44e8cc",
         "locator": {
           "kind": "symbol",
           "name": "test_impact_30_member_family_names_every_out_of_scope_sibling"
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "3265fe7f1cf4f552200307d7037062a183ecb808",
+        "blob": "e1c7819ea52c65b149eddb31f910970aef1b9ba7",
         "content": "sha256:f020c88800249ba6a8d6ac28f710b50fd26c51bec2dab5055fbe09c1b5acfe8a",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "3265fe7f1cf4f552200307d7037062a183ecb808",
+        "blob": "e1c7819ea52c65b149eddb31f910970aef1b9ba7",
         "content": "sha256:a81634b80ba150297ba9f606b50450911e872b55dd1e81429d8c25967de738d8",
         "locator": {
           "kind": "symbol",
@@ -54,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "3265fe7f1cf4f552200307d7037062a183ecb808",
+        "blob": "e1c7819ea52c65b149eddb31f910970aef1b9ba7",
         "content": "sha256:9df0e08ef01ac405f07525e78034058944b5847a8246060ef1410f3ca52ec7fe",
         "locator": {
           "kind": "symbol",
@@ -71,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "3265fe7f1cf4f552200307d7037062a183ecb808",
+        "blob": "e1c7819ea52c65b149eddb31f910970aef1b9ba7",
         "content": "sha256:6b5eda7f79a0eb5c971059425601830b8fbb260151061b2d171a6b9be8424434",
         "locator": {
           "kind": "symbol",
@@ -88,8 +88,8 @@
     },
     {
       "anchor": {
-        "blob": "3265fe7f1cf4f552200307d7037062a183ecb808",
-        "content": "sha256:fa96624c65dfbd28a3b1cfece65ece835e16a6ee015d9c8ff0debb1e92396233",
+        "blob": "e1c7819ea52c65b149eddb31f910970aef1b9ba7",
+        "content": "sha256:928682782bdfad205a7fd6b698efd0607d7bc96eb9137248cce2cafb31f32eed",
         "locator": {
           "kind": "symbol",
           "name": "test_knowledge_read_impact_search_records_and_compact_dependent"
@@ -105,7 +105,7 @@
     },
     {
       "anchor": {
-        "blob": "3265fe7f1cf4f552200307d7037062a183ecb808",
+        "blob": "e1c7819ea52c65b149eddb31f910970aef1b9ba7",
         "content": "sha256:6b5eda7f79a0eb5c971059425601830b8fbb260151061b2d171a6b9be8424434",
         "locator": {
           "kind": "symbol",
@@ -128,7 +128,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3265fe7f1cf4f552200307d7037062a183ecb808",
+            "blob": "e1c7819ea52c65b149eddb31f910970aef1b9ba7",
             "content": "sha256:9df0e08ef01ac405f07525e78034058944b5847a8246060ef1410f3ca52ec7fe",
             "locator": {
               "kind": "symbol",
@@ -140,15 +140,14 @@
       ]
     },
     "2": {
-      "note": "Verifies `impact` and `search` views within 3,500-token bound, family siblings, 80-word trimming, and `history` refusal.",
+      "note": "Verifies `impact` and `search` views within 3,500-token bound, family siblings, 80-word trimming, and `history` refusal.\n\nAnchor: `test_knowledge_read_impact_search_records_and_compact_dependent`",
       "targets": [
         {
           "anchor": {
-            "blob": "3265fe7f1cf4f552200307d7037062a183ecb808",
-            "content": "sha256:fa96624c65dfbd28a3b1cfece65ece835e16a6ee015d9c8ff0debb1e92396233",
+            "blob": "e1c7819ea52c65b149eddb31f910970aef1b9ba7",
+            "content": "sha256:8f2ab1cc5fa564335b64473e38728776da036bbd43db339d738181a9c3b0f642",
             "locator": {
-              "kind": "symbol",
-              "name": "test_knowledge_read_impact_search_records_and_compact_dependent"
+              "kind": "file"
             }
           },
           "kind": "test"
@@ -160,7 +159,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3265fe7f1cf4f552200307d7037062a183ecb808",
+            "blob": "e1c7819ea52c65b149eddb31f910970aef1b9ba7",
             "content": "sha256:6b5eda7f79a0eb5c971059425601830b8fbb260151061b2d171a6b9be8424434",
             "locator": {
               "kind": "symbol",
@@ -176,7 +175,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3265fe7f1cf4f552200307d7037062a183ecb808",
+            "blob": "e1c7819ea52c65b149eddb31f910970aef1b9ba7",
             "content": "sha256:f020c88800249ba6a8d6ac28f710b50fd26c51bec2dab5055fbe09c1b5acfe8a",
             "locator": {
               "kind": "symbol",
@@ -188,15 +187,14 @@
       ]
     },
     "5": {
-      "note": "Verifies 30-member family `impact` enumerates all 29 out-of-scope `familySiblings` across 2 pages without truncation.",
+      "note": "Verifies 30-member family `impact` enumerates all 29 out-of-scope `familySiblings` across 2 pages without truncation.\n\nAnchor: `test_impact_30_member_family_names_every_out_of_scope_sibling`",
       "targets": [
         {
           "anchor": {
-            "blob": "3265fe7f1cf4f552200307d7037062a183ecb808",
-            "content": "sha256:bef2a8becc076bd4c0f7f9c0df0ef4d72235512a0cf14167bf0bbf41bc08cd9f",
+            "blob": "e1c7819ea52c65b149eddb31f910970aef1b9ba7",
+            "content": "sha256:8f2ab1cc5fa564335b64473e38728776da036bbd43db339d738181a9c3b0f642",
             "locator": {
-              "kind": "symbol",
-              "name": "test_impact_30_member_family_names_every_out_of_scope_sibling"
+              "kind": "file"
             }
           },
           "kind": "test"

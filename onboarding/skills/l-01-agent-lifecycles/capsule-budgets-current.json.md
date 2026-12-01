@@ -10,7 +10,7 @@ The current size record keeps authored capsule, detail and digest ceilings separ
 
 ## Code Commentary
 
-The generated curation entries record 411 words for the Curator and 722 for the Manager, the Reviewer capsules measure 628 (`orientation`), 467 (`review`), and 376 (`recovery`) words, and the Consolidator capsules measure 682 (`orientation`), 458 (`consolidation`), and 430 (`recovery`) words. The coherence-judgments detail measures 355 words and `reference/consolidation-pass.md` measures 740 words. These measurements sit below the authored ceilings.
+The generated curation entries record 423 words for the Curator and 722 for the Manager, the Reviewer capsules measure 647 (`orientation`), 486 (`review`), and 395 (`recovery`) words, and the Consolidator capsules measure 682 (`orientation`), 458 (`consolidation`), and 430 (`recovery`) words. The coherence-judgments detail measures 355 words and `reference/consolidation-pass.md` measures 740 words. These measurements sit below the authored ceilings.
 
 The generated measurement for the Curator handoff ingestion template is 6,889 words and carries the current source digest. The measurement leaves the authored ceilings unchanged.
 
@@ -30,7 +30,7 @@ not the active renewal or a new source measurement.
 - Generated measurements cover current capsules, declared details and the shared digest without individual item limits. [2]
 
 
-- Generated approved source sizes record the Manager brief at 1,542 words and its exact source SHA-256; current generated measurements include ordinary linked templates. [3]
+- Generated approved source sizes record the Manager brief at 1,560 words and its exact source SHA-256; current generated measurements include ordinary linked templates. [3]
 
 - Authored role, detail and digest ceilings are separate from generated measurements. [4]
 
@@ -45,4 +45,4 @@ not the active renewal or a new source measurement.
 - The decision block retains authority and frozen historical registry and predecessor identities. [1]
 
 
-- The generated size record holds the current curation capsule (411 Curator, 722 Manager) and judgment detail (355) measurements. [8]
+- The generated size record holds the current curation capsule (423 Curator, 722 Manager) and judgment detail (355) measurements. [8]

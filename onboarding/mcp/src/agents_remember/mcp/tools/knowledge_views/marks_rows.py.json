@@ -1,0 +1,60 @@
+{
+  "path": "mcp/src/agents_remember/mcp/tools/knowledge_views/marks_rows.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "667951990bcde2792635520d57243503f17ab30c",
+        "content": "sha256:104208c6ac9131bd60e2d94cbb073ce8f876ab78513f86de7a3ec31152b47a80",
+        "locator": {
+          "kind": "symbol",
+          "name": "marks_rows"
+        }
+      },
+      "id": "RLZ-8DX8AW",
+      "invariant": "INV-32YB23",
+      "origin": {
+        "handoffEntry": "BUG-R79@v1 §3",
+        "leaf": "261112-BUG-L79"
+      },
+      "rationale": "It resolves effective_compact for the dependent view and wires include_moving_commit=not compact, which is the compact/full split for dependent rows.",
+      "role": "unclassified"
+    },
+    {
+      "anchor": {
+        "blob": "667951990bcde2792635520d57243503f17ab30c",
+        "content": "sha256:104208c6ac9131bd60e2d94cbb073ce8f876ab78513f86de7a3ec31152b47a80",
+        "locator": {
+          "kind": "symbol",
+          "name": "marks_rows"
+        }
+      },
+      "id": "RLZ-PH5P9B",
+      "invariant": "INV-DGH0R7",
+      "origin": {
+        "handoffEntry": "FEA-R02@v1 item 5",
+        "leaf": "261130-FEA-L2"
+      },
+      "rationale": "Resolves effective_compact for dependent reads and passes include_moving_commit=not compact to DependentRead, skipping moving-commit walks in compact mode while keeping full attribution when compact=False.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`marks_rows` routes `weakness` to `weakness_list` and `dependent` through `effective_compact`, setting `DependentRead(include_moving_commit=not compact)` and projecting compact rows via `compact_dependent_rows`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "667951990bcde2792635520d57243503f17ab30c",
+            "content": "sha256:104208c6ac9131bd60e2d94cbb073ce8f876ab78513f86de7a3ec31152b47a80",
+            "locator": {
+              "kind": "symbol",
+              "name": "marks_rows"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

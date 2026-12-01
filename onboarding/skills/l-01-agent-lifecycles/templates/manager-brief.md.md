@@ -48,7 +48,7 @@ candidate does not reopen accepted work.
 
 The brief also keeps task authoring independent of disposable closeout projections: valid task
 mutations proceed, projection effects are reported,
-and queue state is never treated as a task lock. Under `## Start defaults`, its `### Knowledge reads` section guides Manager `knowledge_read` usage (`impact` for leaf scope/overlap, `search` for prior rulings/terms, `records` for requirement/decision/invariant text, and `dependent(staleOnly=true, compact=true)` for closeout triage only—leaving full-row receipts and repairs with Curator/Consolidator and keeping `writers`/`consolidation_proposal` as specialist surfaces) at zero compiled capsule tokens.
+and queue state is never treated as a task lock. Under `## Start defaults`, its `### Knowledge reads` section guides Manager `knowledge_read` usage with optional `memoryRoot` (`contractPath` or `repo_id`, or `memoryRoot` when naming the tree directly: `impact` compact by default with `compact=false` for full guarantees for leaf scope/overlap, `search` for prior rulings/terms, `records` up to 25 `recordIds` for requirement/decision/invariant text, and `dependent(staleOnly=true)` compact by default with `compact=false` for full rows for closeout triage only—leaving full-row evidence receipts and repairs with Curator/Consolidator and keeping `writers`/`consolidation_proposal` as specialist surfaces) at zero compiled capsule tokens.
 
 ### Conventions
 

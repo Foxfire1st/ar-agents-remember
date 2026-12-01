@@ -23,7 +23,7 @@ Memory curation review requires a full `memory_quality_check` (blocking on Curat
 
 ## Code Commentary
 
-The Reviewer opens briefs (`read_ar_files`), calls `knowledge_read` (`impact`/`search`/`records`; memory-lane `dependent(staleOnly=true)`), carries the exact inline complete-diff rule (`inspect all changed/unattributed files`), checks card dates against commits, and preserves Curator producer fields.
+The Reviewer opens briefs (`read_ar_files`), uses one `knowledge_read view=impact` sweep over `files=[changed…]` (compact default) rather than per-file `source_context` in the code lane alongside memory-lane `dependent(staleOnly=true)` and `search`/`records` for prior findings and rule text, carries the exact inline complete-diff rule (`inspect all changed/unattributed files`), checks card dates against commits, and preserves Curator producer fields.
 
 ### Bound native review intake
 

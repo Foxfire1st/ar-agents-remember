@@ -1,0 +1,197 @@
+{
+  "path": "mcp/src/agents_remember/mcp/tools/knowledge_views/record_compact.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "5905794dcb41cb557d9944122585175a898edd20",
+        "content": "sha256:a0bd10ab4e7917b3f564dbda9e9b767c9c2ac247da17865a710c9be487ef0d3f",
+        "locator": {
+          "kind": "symbol",
+          "name": "bound_record_lists"
+        }
+      },
+      "id": "RLZ-26QRE5",
+      "invariant": "INV-QGHZ02",
+      "origin": {
+        "handoffEntry": "R73-R3-R8",
+        "leaf": "260928-MIK-L73"
+      },
+      "rationale": "Bounds record answer lists (and projects compact shapes when requested) while keeping every row's text ID and count semantics.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "5905794dcb41cb557d9944122585175a898edd20",
+        "content": "sha256:a0bd10ab4e7917b3f564dbda9e9b767c9c2ac247da17865a710c9be487ef0d3f",
+        "locator": {
+          "kind": "symbol",
+          "name": "bound_record_lists"
+        }
+      },
+      "id": "RLZ-DBVN4F",
+      "invariant": "INV-32YB23",
+      "origin": {
+        "handoffEntry": "BUG-R79@v1 §3",
+        "leaf": "261112-BUG-L79"
+      },
+      "rationale": "It bounds a record answer's links and timeline and applies the compact projection, keeping the counts and continuation the reader returned.",
+      "role": "unclassified"
+    },
+    {
+      "anchor": {
+        "blob": "5905794dcb41cb557d9944122585175a898edd20",
+        "content": "sha256:97a560472dcb3bd7e70d6a30a7f88b3f4202a1b5dafea8adca835b86ceb9f3f7",
+        "locator": {
+          "kind": "symbol",
+          "name": "compact_record_answer"
+        }
+      },
+      "id": "RLZ-WGJ4M0",
+      "invariant": "INV-7VSV2E",
+      "origin": {
+        "handoffEntry": "BUG-R79@v1 §4",
+        "leaf": "261112-BUG-L79"
+      },
+      "rationale": "It is the single projection that removes raw history documents, meaning diffs and blob hashes while keeping every record's identity, path and state.",
+      "role": "unclassified"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "Defines compact list caps (`COMPACT_RECORD_EVENTS = 5`, `COMPACT_LOCATIONS = 8`, `COMPACT_LOCATION_ENTRIES = 3`, `COMPACT_MEMBERS = 8`, `COMPACT_LINKS = 8`, `COMPACT_MOVED_LINKS = 8`, `COMPACT_STANDS_ON = 12`) and field/hash projection sets.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5905794dcb41cb557d9944122585175a898edd20",
+            "content": "sha256:662397014ef6996f70a9b778efc44f82ac3d240ead05b5f53754f714b7a61b1f",
+            "locator": {
+              "kind": "symbol",
+              "name": "COMPACT_RECORD_EVENTS"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`bound_record_lists` bounds `outgoing`, `incoming`, and `timeline.events` with counts/truncation flags and delegates `compact=True` to `compact_record_answer`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5905794dcb41cb557d9944122585175a898edd20",
+            "content": "sha256:a0bd10ab4e7917b3f564dbda9e9b767c9c2ac247da17865a710c9be487ef0d3f",
+            "locator": {
+              "kind": "symbol",
+              "name": "bound_record_lists"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5905794dcb41cb557d9944122585175a898edd20",
+            "content": "sha256:97a560472dcb3bd7e70d6a30a7f88b3f4202a1b5dafea8adca835b86ceb9f3f7",
+            "locator": {
+              "kind": "symbol",
+              "name": "compact_record_answer"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`_compact_family` and `_compact_location` bound family members, routes, staleMembers, locations, and per-location entries with counts and truncation flags.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5905794dcb41cb557d9944122585175a898edd20",
+            "content": "sha256:de607ff41b5b3c0bca6380f8bf87a7ebbd07fa16cdb97a39722cd3352d6ee861",
+            "locator": {
+              "kind": "symbol",
+              "name": "_compact_family"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5905794dcb41cb557d9944122585175a898edd20",
+            "content": "sha256:484e4579e617c229e097338ebccf87be679cc3edc79bb895acdcd5e9766008d0",
+            "locator": {
+              "kind": "symbol",
+              "name": "_compact_location"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "`_compact_dependent`, `_compact_stands_on`, and `_without_hashes` keep `dependent[\"document\"]` intact while bounding `movedLinks` and `stands_on` and stripping 40-char blob hashes and commit prose.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5905794dcb41cb557d9944122585175a898edd20",
+            "content": "sha256:c314579c1f94462167b5669956876aa05ddcd2aa4018ffe23f7bbf6293f2b91a",
+            "locator": {
+              "kind": "symbol",
+              "name": "_compact_dependent"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5905794dcb41cb557d9944122585175a898edd20",
+            "content": "sha256:4ccc39ad6ec5d783401b0e004453bea23b27cad7861ab23109bdcb6dc7529ee5",
+            "locator": {
+              "kind": "symbol",
+              "name": "_compact_stands_on"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5905794dcb41cb557d9944122585175a898edd20",
+            "content": "sha256:b43c5a97aeba60680319798430d3efac5b8fce66b6117c99755654c503f39170",
+            "locator": {
+              "kind": "symbol",
+              "name": "_without_hashes"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "`_compact_timeline` and `_compact_event` bound timelines to five compact events while retaining `timelineCount`, `timelineTruncated`, `sources`, and `continuation`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5905794dcb41cb557d9944122585175a898edd20",
+            "content": "sha256:8a633387971297c5155202e7da92730ef1095ac3c6c8a357db1984aef3329f3d",
+            "locator": {
+              "kind": "symbol",
+              "name": "_compact_timeline"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5905794dcb41cb557d9944122585175a898edd20",
+            "content": "sha256:8ac228aebace77b10f51c26e917920c311048572d4c48ce9a6904dde3b270a90",
+            "locator": {
+              "kind": "symbol",
+              "name": "_compact_event"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

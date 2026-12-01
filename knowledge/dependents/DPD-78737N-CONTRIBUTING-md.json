@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "fe2aa3fdbb5c206306e80a63a1da4b47c3c50d26",
-    "commit": "aa89d976734d177f8048b98b8bdbf73a008d4de2",
+    "codeTree": "4df4d1089db984855b5545424079443788e54969",
+    "commit": "9d465fb438736deb20ca50a35be3fec482755025",
     "role": "curator",
-    "statement": "CONTRIBUTING.md holds unchanged at synced candidate tree fe2aa3fd: test-evidence-lanes.toml only adds mcp/tests/test_knowledge_read_fast_dependent.py to unit-regression, leaving the seven lanes, budgets, hooks, and catalog procedures true.",
-    "task": "261130-FEA-L2",
+    "statement": "CONTRIBUTING.md holds unchanged at candidate tree 4df4d108: mcp/tests/test-evidence-lanes.toml only adds mcp/tests/test_knowledge_read_defaults.py to unit-regression, leaving the seven lanes, budgets, hooks, and catalog procedures true.",
+    "task": "261112-BUG-L79",
     "uncommitted": true
   },
   "document": "CONTRIBUTING.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 42,
+  "revision": 43,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -56,7 +56,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "c06b3375026762061b0ac065c0f5e2a174238c63",
+      "blob": "6927644eebcde470ddba3f4056c3456e02d9ef16",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -212,14 +212,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-01T14:46:34+01:00",
+    "at": "2026-12-01T17:57:18+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261130-FEA-L2",
+    "leaf": "261112-BUG-L79",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "86a5a3a0-b176-407a-ad18-94a22d4aedee",
-    "task": "261130-FEA"
+    "seat": "9e3c5a17-4b82-4f90-a6d1-120117300001",
+    "task": "261112-BUG"
   }
 }

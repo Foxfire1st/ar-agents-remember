@@ -4,10 +4,10 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "8ee580618943f5f0e042d72d15ff33db1a7e4d27",
-        "content": "sha256:5048519be5e68834660ac13944cb56472ddbcdef0c2ff61d51a5a7a5ce714cf7",
+        "blob": "3b07f3cb5ba7d4841eb0bebbe206eacd38cb4ad1",
+        "content": "sha256:9685d844b7490ac4fd61fb8d6011aa460c0d545eda6dcb75466edd1f47689157",
         "locator": {
-          "end": 47,
+          "end": 48,
           "kind": "line_range",
           "start": 11
         }
@@ -18,7 +18,7 @@
         "handoffEntry": "KNO-R14@v1 R2",
         "leaf": "261112-KNO-L14"
       },
-      "rationale": "Adds knowledge_read impact (files/folder) alongside read_ar_files brief/card pointers in impact analysis instructions and checklist.",
+      "rationale": "Adds one knowledge_read impact sweep (compact default, compact=false for full family guarantees) plus records alongside read_ar_files brief/card pointers in impact analysis instructions and checklist.",
       "role": "support"
     }
   ],
@@ -28,7 +28,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8ee580618943f5f0e042d72d15ff33db1a7e4d27",
+            "blob": "3b07f3cb5ba7d4841eb0bebbe206eacd38cb4ad1",
             "content": "sha256:22cbc5117252ff96a4ad45d9907f480b55e9736d3cd10a83500a6c6729b2cdc6",
             "locator": {
               "end": 5,
@@ -45,10 +45,10 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8ee580618943f5f0e042d72d15ff33db1a7e4d27",
-            "content": "sha256:cb9b93504dd5377f538087cdec939666da5d682bae248930cfa805867e4b8b86",
+            "blob": "3b07f3cb5ba7d4841eb0bebbe206eacd38cb4ad1",
+            "content": "sha256:4b7c9418eb69fe841bd180967f3b0b69fa6daa111ff35401b13a566fe9fd42f5",
             "locator": {
-              "end": 17,
+              "end": 18,
               "kind": "line_range",
               "start": 7
             }
@@ -62,12 +62,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8ee580618943f5f0e042d72d15ff33db1a7e4d27",
+            "blob": "3b07f3cb5ba7d4841eb0bebbe206eacd38cb4ad1",
             "content": "sha256:cfe303c451b842226410de2dac4fe68d5e7d51a8568258d71e51e7b27bded2d8",
             "locator": {
-              "end": 29,
+              "end": 30,
               "kind": "line_range",
-              "start": 22
+              "start": 23
             }
           },
           "kind": "code"
@@ -79,12 +79,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8ee580618943f5f0e042d72d15ff33db1a7e4d27",
+            "blob": "3b07f3cb5ba7d4841eb0bebbe206eacd38cb4ad1",
             "content": "sha256:46a0f3449dd7e3a52b43dbcdf0a5d5175766436b6a97715dd46dd55f79b8a9dd",
             "locator": {
-              "end": 42,
+              "end": 43,
               "kind": "line_range",
-              "start": 31
+              "start": 32
             }
           },
           "kind": "code"
@@ -96,12 +96,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8ee580618943f5f0e042d72d15ff33db1a7e4d27",
+            "blob": "3b07f3cb5ba7d4841eb0bebbe206eacd38cb4ad1",
             "content": "sha256:ed7123b06e5410952b2fbaf3d5e4ad467b0338427af89755e66e823b50f56278",
             "locator": {
-              "end": 50,
+              "end": 51,
               "kind": "line_range",
-              "start": 44
+              "start": 45
             }
           },
           "kind": "code"
