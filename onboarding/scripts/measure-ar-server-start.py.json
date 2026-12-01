@@ -3,8 +3,62 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "5dcc55a2ceabc33df376601e4547b0628ce15dd1",
-        "content": "sha256:6281b0b575a3141a9e01dd29bd804acc477d24b3f47b40fd07e3c52aa7c9f622",
+        "blob": "270dc29bfa8e4e6c69760b826abf0ebfc47b84be",
+        "content": "sha256:5fc13eb8310d69d620a7cb44a65f829b28f327a8c53c053c52e03290d4fb1a29",
+        "locator": {
+          "kind": "symbol",
+          "name": "measure"
+        }
+      },
+      "id": "RLZ-0JBSV8",
+      "invariant": "INV-JQ1WC6",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 11, the start measurement",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Starts two threads of one seat, times both, asks each for its `server_info` after its times, and records `threads_served` and `route_errors` beside the seat's server ids.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "270dc29bfa8e4e6c69760b826abf0ebfc47b84be",
+        "content": "sha256:0cd1b7376cd4d72bcdcf6ed6775e6d5f9aca7737b7d71926dd502546d3e6a6de",
+        "locator": {
+          "kind": "symbol",
+          "name": "run_record"
+        }
+      },
+      "id": "RLZ-8T2ZRF",
+      "invariant": "INV-JQ1WC6",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 11, the start measurement",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Builds the record: the best times and `within_bound` over all runs, `route_observed` only when no run has a route error, and whether the seat servers the runs started have ended.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "270dc29bfa8e4e6c69760b826abf0ebfc47b84be",
+        "content": "sha256:0593eab9821e595dd00abe7a38be2506b1764c20a2c7173447a5afa8d1a28108",
+        "locator": {
+          "kind": "symbol",
+          "name": "main"
+        }
+      },
+      "id": "RLZ-EA3KZ1",
+      "invariant": "INV-JQ1WC6",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 11, the start measurement",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Takes the route to measure (`--route`), measures each run through a seat's binding, and exits 0 only when the record is within the bound and the route was observed.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "270dc29bfa8e4e6c69760b826abf0ebfc47b84be",
+        "content": "sha256:5fc13eb8310d69d620a7cb44a65f829b28f327a8c53c053c52e03290d4fb1a29",
         "locator": {
           "kind": "symbol",
           "name": "measure"
@@ -16,13 +70,104 @@
         "handoffEntry": "L183-startup-evidence-witnesses",
         "leaf": "260928-MIK-L183"
       },
-      "rationale": "The script creates a minimal ordinary/explainer world, times initialize and tools/list arrival from spawn, makes no tool call and records command/load. main reports best time and representativeness separately; source provenance is reported, not inferred from adjacency of a venv.",
+      "rationale": "measure runs one seat with two threads on the launch's command: it times a first thread that starts the seat's server and a second that joins it, then asks each thread's server_info outside the times and names any route mismatch, so main reports the best time, the load's representativeness, route_observed and whether the started seat servers ended.",
       "role": "enforcement"
     },
     {
       "anchor": {
-        "blob": "5dcc55a2ceabc33df376601e4547b0628ce15dd1",
-        "content": "sha256:6281b0b575a3141a9e01dd29bd804acc477d24b3f47b40fd07e3c52aa7c9f622",
+        "blob": "270dc29bfa8e4e6c69760b826abf0ebfc47b84be",
+        "content": "sha256:766afc44c7dff7d4de40b4d7a1aedb7ed93506340857cd4c208ffc724fcb0b59",
+        "locator": {
+          "kind": "symbol",
+          "name": "seat_launch"
+        }
+      },
+      "id": "RLZ-JRV150",
+      "invariant": "INV-JQ1WC6",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 11, the start measurement",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Takes the command and the environment from `tool_server_definition`, which is the forwarder route; `--route plain` replaces the command with the plain server for comparison.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "270dc29bfa8e4e6c69760b826abf0ebfc47b84be",
+        "content": "sha256:914260c735d48a4c412ae6ecc04538a53a3d0b5e43ea6256fb9125a507356a4b",
+        "locator": {
+          "kind": "symbol",
+          "name": "route_errors"
+        }
+      },
+      "id": "RLZ-MRH0PJ",
+      "invariant": "INV-JQ1WC6",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 11, the start measurement",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Names each way a run fails to show the route: a thread served otherwise, one that no longer forwards, threads served by different processes, or a seat with no or several servers; `main` counts the sample only when the list is empty.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "270dc29bfa8e4e6c69760b826abf0ebfc47b84be",
+        "content": "sha256:d28c59dcb7d9221329ec72c6634b7c2c38e24fee2727e00c9b6a90e131833232",
+        "locator": {
+          "kind": "symbol",
+          "name": "servers_ended"
+        }
+      },
+      "id": "RLZ-NMXB5S",
+      "invariant": "INV-JQ1WC6",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 11, the start measurement",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Waits for the seat servers of the measured seats to end by themselves and records whether they did; with no server observed it records no ending.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "270dc29bfa8e4e6c69760b826abf0ebfc47b84be",
+        "content": "sha256:bc027e7d56e1c1401cee6d84b9e8c6ec86339ce1e6c44c1c4fd6662ef30cc629",
+        "locator": {
+          "end": 71,
+          "kind": "line_range",
+          "start": 65
+        }
+      },
+      "id": "RLZ-NVRDND",
+      "invariant": "INV-JQ1WC6",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 11, the start measurement",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "The routes the measurement knows, the path endings by which it tells a seat server's entry file and the forwarder's file, and the two ways `server_info` names.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "270dc29bfa8e4e6c69760b826abf0ebfc47b84be",
+        "content": "sha256:b2c161ed60079ba8123b704c773af4a758a4bb0b177a984d9051e1a4fcf12623",
+        "locator": {
+          "kind": "symbol",
+          "name": "thread_route"
+        }
+      },
+      "id": "RLZ-S3AEJ0",
+      "invariant": "INV-JQ1WC6",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 11, the start measurement",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Reads how a thread is served from its own `server_info`: the way, the serving process and whether the thread's process still runs the forwarder.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "270dc29bfa8e4e6c69760b826abf0ebfc47b84be",
+        "content": "sha256:5fc13eb8310d69d620a7cb44a65f829b28f327a8c53c053c52e03290d4fb1a29",
         "locator": {
           "kind": "symbol",
           "name": "measure"
@@ -34,56 +179,355 @@
         "handoffEntry": "K2b-JQ1WC6-startup-witness",
         "leaf": "260928-MIK-L84"
       },
-      "rationale": "This function spawns the server exactly as a seat launches it, sends initialize and tools/list without a tool call, and times each answer's arrival from spawn; main records the load before and after and the environment facts beside it.",
+      "rationale": "measure takes the command and environment from seat_launch, which is the launch's tool_server_definition (or the plain module with --route plain), and starts each thread with start_thread, which sends initialize and tools/list without a tool call and times each answer from spawn.",
       "role": "enforcement"
     }
   ],
   "references": {
     "1": {
-      "note": "The requirement's bound is stated as 5.0 s at a one-minute load of at most 40.\n\nAnchor: `BOUND_SECONDS = 5.0`",
+      "note": "The requirement's bound is stated as 5.0 s at a one-minute load of at most 40.",
       "targets": [
         {
           "anchor": {
-            "blob": "5dcc55a2ceabc33df376601e4547b0628ce15dd1",
-            "content": "sha256:9d4ef01b950264e30b02c5c99390bb6cdd3228434452f8cd083de117ee1850e9",
+            "blob": "270dc29bfa8e4e6c69760b826abf0ebfc47b84be",
+            "content": "sha256:03c2f0734310797cb252c20718b93b6cb2cd84a15319f216d9410c3b8205023d",
             "locator": {
-              "end": 40,
-              "kind": "line_range",
-              "start": 38
+              "kind": "symbol",
+              "name": "BOUND_SECONDS"
             }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "10": {
+      "note": "The record keeps the best second-thread time, the route measured and whether every run observed its route.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "270dc29bfa8e4e6c69760b826abf0ebfc47b84be",
+            "content": "sha256:0cd1b7376cd4d72bcdcf6ed6775e6d5f9aca7737b7d71926dd502546d3e6a6de",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_record"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "11": {
+      "note": "Standard error is read while a thread runs and its last 40 lines are kept.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "270dc29bfa8e4e6c69760b826abf0ebfc47b84be",
+            "content": "sha256:3c57d453569bd0b72a903b93e35a7ffade4ca335a54e99e86db1b896e938da02",
+            "locator": {
+              "kind": "symbol",
+              "name": "_drain"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "270dc29bfa8e4e6c69760b826abf0ebfc47b84be",
+            "content": "sha256:f02c65be01e5a09fce8cdd6b602acf540e01c96d1b4c4e5cd92ced5a75797bd1",
+            "locator": {
+              "kind": "symbol",
+              "name": "ERROR_LINES"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "270dc29bfa8e4e6c69760b826abf0ebfc47b84be",
+            "content": "sha256:49b099612f9b64f908e4c8ee882285d5aa8ce748fbcda1f136a937a9272041a5",
+            "locator": {
+              "end": 254,
+              "kind": "line_range",
+              "start": 251
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "12": {
+      "note": "Each thread's `server_info` is read for its way, its serving process id and whether the thread's process still runs the forwarder.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "270dc29bfa8e4e6c69760b826abf0ebfc47b84be",
+            "content": "sha256:b2c161ed60079ba8123b704c773af4a758a4bb0b177a984d9051e1a4fcf12623",
+            "locator": {
+              "kind": "symbol",
+              "name": "thread_route"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "270dc29bfa8e4e6c69760b826abf0ebfc47b84be",
+            "content": "sha256:8b66ee8c0c226842a5e849299ae5a304d65cabd0eeff0ba25fa1726ab1259afd",
+            "locator": {
+              "kind": "symbol",
+              "name": "_runs_forwarder"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "13": {
+      "note": "A forwarder-route run needs both threads forwarding to the seat's one server; a plain-route run needs each thread served by its own process; an unanswered thread is an error.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "270dc29bfa8e4e6c69760b826abf0ebfc47b84be",
+            "content": "sha256:914260c735d48a4c412ae6ecc04538a53a3d0b5e43ea6256fb9125a507356a4b",
+            "locator": {
+              "kind": "symbol",
+              "name": "route_errors"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "270dc29bfa8e4e6c69760b826abf0ebfc47b84be",
+            "content": "sha256:e7a16327b6e953134898528d81110ea8c9fc20a8cc18393d61d03c89c081cfb6",
+            "locator": {
+              "kind": "symbol",
+              "name": "_own_route_errors"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "270dc29bfa8e4e6c69760b826abf0ebfc47b84be",
+            "content": "sha256:9df307b32987b08981eb1a5c9aecca2d3edfd4c09f331bc4d759eb66d8738c4d",
+            "locator": {
+              "kind": "symbol",
+              "name": "_shared_route_errors"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "14": {
+      "note": "The script exits 1 unless the bound holds and every run observed its route.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "270dc29bfa8e4e6c69760b826abf0ebfc47b84be",
+            "content": "sha256:0593eab9821e595dd00abe7a38be2506b1764c20a2c7173447a5afa8d1a28108",
+            "locator": {
+              "kind": "symbol",
+              "name": "main"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "15": {
+      "note": "A seat's servers are found by a command line naming the entry file and the seat's id.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "270dc29bfa8e4e6c69760b826abf0ebfc47b84be",
+            "content": "sha256:8e8774a40a4c7ee7af25896a1d27e8f7f818c62381b92c05a2c8877b42ea7b86",
+            "locator": {
+              "kind": "symbol",
+              "name": "seat_server_pids"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "270dc29bfa8e4e6c69760b826abf0ebfc47b84be",
+            "content": "sha256:6f653e794b01ac121c10c6eae05a083f4b71ddda29d831b4f0080083f434f25c",
+            "locator": {
+              "kind": "symbol",
+              "name": "SEAT_SERVER_ENTRY"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "16": {
+      "note": "A thread is ended by closing its input and is killed only when it has not ended after 10 seconds.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "270dc29bfa8e4e6c69760b826abf0ebfc47b84be",
+            "content": "sha256:de033801dce24f976b694f8087e4df6c0f100ccb6eb1b7f3f241c1ae2d868746",
+            "locator": {
+              "kind": "symbol",
+              "name": "end_thread"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "270dc29bfa8e4e6c69760b826abf0ebfc47b84be",
+            "content": "sha256:0bac8995f885dff0af46869d546537e18a9be8be8735ce65873f0da39c5ba2e2",
+            "locator": {
+              "kind": "symbol",
+              "name": "THREAD_END_SECONDS"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "17": {
+      "note": "The script waits up to 90 seconds for the seen servers to end and records `None` when it saw none.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "270dc29bfa8e4e6c69760b826abf0ebfc47b84be",
+            "content": "sha256:d28c59dcb7d9221329ec72c6634b7c2c38e24fee2727e00c9b6a90e131833232",
+            "locator": {
+              "kind": "symbol",
+              "name": "servers_ended"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "270dc29bfa8e4e6c69760b826abf0ebfc47b84be",
+            "content": "sha256:22fb2786e06894eca619d92ebf67762ee778eb28c1a27ce58d66cba9cc36ca47",
+            "locator": {
+              "kind": "symbol",
+              "name": "SERVERS_END_SECONDS"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "18": {
+      "note": "Resident memory is read from `VmRSS` for each thread's process and each seat server.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "270dc29bfa8e4e6c69760b826abf0ebfc47b84be",
+            "content": "sha256:e1bb7d46613e99a1a88fb024026d2881b0d1b6ec90e9d86fd7e65fa0cb0b6b8d",
+            "locator": {
+              "kind": "symbol",
+              "name": "resident_kib"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "270dc29bfa8e4e6c69760b826abf0ebfc47b84be",
+            "content": "sha256:ef08e2fe334188441017fd5a673ed5f08509a3b56e67013b325afb6ae4c46f11",
+            "locator": {
+              "end": 293,
+              "kind": "line_range",
+              "start": 293
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "270dc29bfa8e4e6c69760b826abf0ebfc47b84be",
+            "content": "sha256:25bd2acd7825a3e3fadda843288f446ccd4efa13d99cbc7277b7d583a31ec0f7",
+            "locator": {
+              "end": 409,
+              "kind": "line_range",
+              "start": 408
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "19": {
+      "note": "`server_info` reports the answering process's own id with its serving way.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "73e1f1a835a97a801b6579185f927a4250d5df69",
+            "content": "sha256:3096303825d7bd32d545efb135ad7dea56776e543b7f23fa828ac52049ecd0de",
+            "locator": {
+              "kind": "symbol",
+              "name": "serving_way_payload"
+            },
+            "path": "mcp/src/agents_remember/mcp/serving_way.py"
           },
           "kind": "code"
         }
       ]
     },
     "2": {
-      "note": "The measured span starts before the process is spawned and ends when the tool list arrives.\n\nAnchor: `spawn = time.monotonic()`",
+      "note": "The measured span starts before the process is spawned and ends when the tool list arrives.",
       "targets": [
         {
           "anchor": {
-            "blob": "5dcc55a2ceabc33df376601e4547b0628ce15dd1",
-            "content": "sha256:6281b0b575a3141a9e01dd29bd804acc477d24b3f47b40fd07e3c52aa7c9f622",
+            "blob": "270dc29bfa8e4e6c69760b826abf0ebfc47b84be",
+            "content": "sha256:27bacde157e8e699a059464b05600adf637c68b7b0a9d68eeb5f53b78a23bcf3",
             "locator": {
-              "end": 163,
-              "kind": "line_range",
-              "start": 102
+              "kind": "symbol",
+              "name": "start_thread"
             }
           },
           "kind": "code"
         }
       ]
     },
-    "3": {
-      "note": "Each run records its own launch command, tool count and load before and after.\n\nAnchor: `\"command\": \" \".join(command[1:])`",
+    "20": {
+      "note": "By default a seat's server ends itself after 30 idle seconds.",
       "targets": [
         {
           "anchor": {
-            "blob": "5dcc55a2ceabc33df376601e4547b0628ce15dd1",
-            "content": "sha256:ce85f22c5e9a1cfc4353ae1fc06d7de278f9e567aa76ffaf52e4afaca16fe5a9",
+            "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+            "content": "sha256:63d37084776df1147981bfa5f95ac30f6db986b3af95876c6756b554284fdfb5",
             "locator": {
-              "end": 163,
-              "kind": "line_range",
-              "start": 154
+              "kind": "symbol",
+              "name": "IDLE_SECONDS"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat_server.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "Each run records its own launch command, tool count and load before and after.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "270dc29bfa8e4e6c69760b826abf0ebfc47b84be",
+            "content": "sha256:27bacde157e8e699a059464b05600adf637c68b7b0a9d68eeb5f53b78a23bcf3",
+            "locator": {
+              "kind": "symbol",
+              "name": "start_thread"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "270dc29bfa8e4e6c69760b826abf0ebfc47b84be",
+            "content": "sha256:5fc13eb8310d69d620a7cb44a65f829b28f327a8c53c053c52e03290d4fb1a29",
+            "locator": {
+              "kind": "symbol",
+              "name": "measure"
             }
           },
           "kind": "code"
@@ -91,16 +535,15 @@
       ]
     },
     "4": {
-      "note": "The reported bound is judged against the fastest of the repeated runs.\n\nAnchor: `best_tool_list_seconds`",
+      "note": "The reported bound is judged against the fastest of the repeated runs.",
       "targets": [
         {
           "anchor": {
-            "blob": "5dcc55a2ceabc33df376601e4547b0628ce15dd1",
-            "content": "sha256:544e5f9a8119f954087b788fc840039c3f21743f95dc04271411e216015f3392",
+            "blob": "270dc29bfa8e4e6c69760b826abf0ebfc47b84be",
+            "content": "sha256:0cd1b7376cd4d72bcdcf6ed6775e6d5f9aca7737b7d71926dd502546d3e6a6de",
             "locator": {
-              "end": 227,
-              "kind": "line_range",
-              "start": 218
+              "kind": "symbol",
+              "name": "run_record"
             }
           },
           "kind": "code"
@@ -112,12 +555,87 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5dcc55a2ceabc33df376601e4547b0628ce15dd1",
-            "content": "sha256:6dbdf8ec12f0da2a93be604c5bd0a418b5e996f8e3270d61dbfed2c05d5f6c6d",
+            "blob": "270dc29bfa8e4e6c69760b826abf0ebfc47b84be",
+            "content": "sha256:0cd1b7376cd4d72bcdcf6ed6775e6d5f9aca7737b7d71926dd502546d3e6a6de",
             "locator": {
-              "end": 234,
-              "kind": "line_range",
-              "start": 208
+              "kind": "symbol",
+              "name": "run_record"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "270dc29bfa8e4e6c69760b826abf0ebfc47b84be",
+            "content": "sha256:27bacde157e8e699a059464b05600adf637c68b7b0a9d68eeb5f53b78a23bcf3",
+            "locator": {
+              "kind": "symbol",
+              "name": "start_thread"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "6": {
+      "note": "Each run binds a new seat id, as a Worker binding or as an explainer binding in `AR_EXPLAINER_BINDING`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "270dc29bfa8e4e6c69760b826abf0ebfc47b84be",
+            "content": "sha256:8f46d141d975418002e34c5d592680f1e4d7e66bf365ccd24241ccd677113bad",
+            "locator": {
+              "kind": "symbol",
+              "name": "seat_binding"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "7": {
+      "note": "The command and the environment come from the product's tool-server definition; the plain route replaces only the command.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "270dc29bfa8e4e6c69760b826abf0ebfc47b84be",
+            "content": "sha256:766afc44c7dff7d4de40b4d7a1aedb7ed93506340857cd4c208ffc724fcb0b59",
+            "locator": {
+              "kind": "symbol",
+              "name": "seat_launch"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "8": {
+      "note": "The definition's command is the interpreter running the forwarder's file with `--seat` and `--config`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+            "content": "sha256:bf0a4d22030f487d0430719370535a0a1d9b7be7ef9010e43c123be3b2f0f1ca",
+            "locator": {
+              "kind": "symbol",
+              "name": "tool_server_definition"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "9": {
+      "note": "A run starts two threads with the same command, asks each for its route after the times, and records the second thread's times beside the first's.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "270dc29bfa8e4e6c69760b826abf0ebfc47b84be",
+            "content": "sha256:5fc13eb8310d69d620a7cb44a65f829b28f327a8c53c053c52e03290d4fb1a29",
+            "locator": {
+              "kind": "symbol",
+              "name": "measure"
             }
           },
           "kind": "code"

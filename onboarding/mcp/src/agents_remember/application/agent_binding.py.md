@@ -35,7 +35,7 @@ AgentBinding.environment emits all seven binding variables and clears hosted-sea
 
 - Frozen implementation of AgentBinding supporting the stated file behavior. [1]
 
-- Checks interpreter, -P module invocation, source, selected settings and single canonical server definition. [3]
+- Checks interpreter, isolated forwarder invocation with the seat id, source path variable, selected settings and single canonical server definition. [3]
 
 - Starts generated stdio server and checks serving build package root and binding from selected source. [4]
 

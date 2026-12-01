@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test"
+    ],
+    "justification": "Guarded by tests of each step of the order and of its deadline; it prevents a harness from waiting without end for a tool server that never answers."
+  },
+  "applicability": "The start of every forwarder process, from its own start until its first greeted connection.",
+  "conditions": [
+    "One deadline, 14.5 s after the forwarder's start, bounds every step, inside the stated bound of 15 s.",
+    "The fallback replaces the forwarder's process with the plain server on the same standard streams, with the cause and the seat."
+  ],
+  "exclusions": [
+    "Losses in mid-session, which never fall back.",
+    "A thread whose full server cannot run either, which ends as a failed tool server."
+  ],
+  "id": "INV-BSWZCR",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_seat_forwarder_fallback.py::test_a_server_that_cannot_be_reached_or_started_makes_the_thread_fall_back_at_once; mcp/tests/test_seat_forwarder_fallback.py::test_a_step_that_does_not_end_makes_the_thread_fall_back_when_its_time_is_over; mcp/tests/test_seat_forwarder_fallback.py::test_a_server_that_leaves_before_its_greeting_gets_one_more_round; mcp/tests/test_seat_forwarder_fallback.py::test_a_server_of_another_forwarder_protocol_is_not_joined; mcp/tests/test_seat_forwarder_fallback.py::test_a_folder_open_to_other_users_is_not_used_and_each_thread_falls_back; mcp/tests/test_seat_forwarder_parts.py::test_every_step_of_a_threads_start_ends_at_its_one_deadline; mcp/tests/test_seat_forwarder_parts.py::test_a_starter_that_does_not_leave_is_ended_at_the_deadline"
+      ],
+      "path": "l14-v2-curation"
+    },
+    "handoffEntry": "BUG-R14@v2 rule 5",
+    "leaf": "261112-BUG-L14",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "At its start a forwarder joins the seat's server, or else starts one and joins it, and when that fails it becomes the full tool server on its own standard streams, at once when the failure is known and at the latest when its total time from its own start is over.",
+  "supersedes": [],
+  "title": "A forwarder joins or starts its seat server, else falls back in time",
+  "writer": {
+    "at": "2026-11-30T21:56:49+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
+  }
+}

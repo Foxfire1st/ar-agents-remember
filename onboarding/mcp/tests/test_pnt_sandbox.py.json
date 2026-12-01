@@ -55,6 +55,23 @@
     {
       "anchor": {
         "blob": "e740f856942abdb1594f5e590d6e138a9e94f5d0",
+        "content": "sha256:f7d9d746aa776418e16539079d56ed695184d061d37f7710aab18ccd0a997d66",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_tool_server_receives_the_sandbox_environment"
+        }
+      },
+      "facet": "The sandbox's own tool calls start the plain server with the sandbox environment.",
+      "id": "PRF-4R4FEF",
+      "invariant": "INV-VC01NK",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 11",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "e740f856942abdb1594f5e590d6e138a9e94f5d0",
         "content": "sha256:035e2b66db6643045eea0d2a5bcd2d7dd43fe63a6f63e02be36b098ceb457c64",
         "locator": {
           "kind": "symbol",

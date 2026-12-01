@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "44016dc9a9474a64e3eb33a2b6270c65e4d14c00",
+        "blob": "059b6588fe9f5b3296cdcdf131a59e92578d01f2",
         "content": "sha256:184be4c9aa3c4cd62631168539645c00782089e88da946d19316e220c770cf03",
         "locator": {
           "end": 29,
@@ -22,8 +22,8 @@
     },
     {
       "anchor": {
-        "blob": "44016dc9a9474a64e3eb33a2b6270c65e4d14c00",
-        "content": "sha256:ebeceafc3cd5734abb69e12126f6e87e91b186250179f61e612e2ac7f2834ef9",
+        "blob": "059b6588fe9f5b3296cdcdf131a59e92578d01f2",
+        "content": "sha256:6d1efbb6ab9e613d610d703b71c29b5d03d85d014848f96e02a316399505f788",
         "locator": {
           "end": 20,
           "kind": "line_range",
@@ -41,7 +41,7 @@
     },
     {
       "anchor": {
-        "blob": "44016dc9a9474a64e3eb33a2b6270c65e4d14c00",
+        "blob": "059b6588fe9f5b3296cdcdf131a59e92578d01f2",
         "content": "sha256:df7ec6569be9063d9293bcbc5140aa18a2d6d30af747e77cb37107ce477570ae",
         "locator": {
           "end": 16,
@@ -60,7 +60,7 @@
     },
     {
       "anchor": {
-        "blob": "44016dc9a9474a64e3eb33a2b6270c65e4d14c00",
+        "blob": "059b6588fe9f5b3296cdcdf131a59e92578d01f2",
         "content": "sha256:f0aa3d3453b5539cb39d7eda28d03c338e775aadc42891c7e658c39b5bbb0cbe",
         "locator": {
           "end": 12,
@@ -79,7 +79,7 @@
     },
     {
       "anchor": {
-        "blob": "44016dc9a9474a64e3eb33a2b6270c65e4d14c00",
+        "blob": "059b6588fe9f5b3296cdcdf131a59e92578d01f2",
         "content": "sha256:241bf94e72190110e5074bf81927a22771bc9fc3371f360d4d236ee211590b8b",
         "locator": {
           "end": 31,
@@ -98,8 +98,8 @@
     },
     {
       "anchor": {
-        "blob": "44016dc9a9474a64e3eb33a2b6270c65e4d14c00",
-        "content": "sha256:e7cb60f1a0cde0715476847a15043a78a2bd3f05458dfa9d40a6cb80bdc8fa87",
+        "blob": "059b6588fe9f5b3296cdcdf131a59e92578d01f2",
+        "content": "sha256:a8405ccc439f75ab64b1a544888ddc730b2e5290b71624b8173f2fad3f8a63b6",
         "locator": {
           "kind": "file"
         }
@@ -115,7 +115,7 @@
     },
     {
       "anchor": {
-        "blob": "44016dc9a9474a64e3eb33a2b6270c65e4d14c00",
+        "blob": "059b6588fe9f5b3296cdcdf131a59e92578d01f2",
         "content": "sha256:184be4c9aa3c4cd62631168539645c00782089e88da946d19316e220c770cf03",
         "locator": {
           "end": 29,
@@ -134,8 +134,8 @@
     },
     {
       "anchor": {
-        "blob": "44016dc9a9474a64e3eb33a2b6270c65e4d14c00",
-        "content": "sha256:e7cb60f1a0cde0715476847a15043a78a2bd3f05458dfa9d40a6cb80bdc8fa87",
+        "blob": "059b6588fe9f5b3296cdcdf131a59e92578d01f2",
+        "content": "sha256:a8405ccc439f75ab64b1a544888ddc730b2e5290b71624b8173f2fad3f8a63b6",
         "locator": {
           "kind": "file"
         }
@@ -151,8 +151,8 @@
     },
     {
       "anchor": {
-        "blob": "44016dc9a9474a64e3eb33a2b6270c65e4d14c00",
-        "content": "sha256:e7cb60f1a0cde0715476847a15043a78a2bd3f05458dfa9d40a6cb80bdc8fa87",
+        "blob": "059b6588fe9f5b3296cdcdf131a59e92578d01f2",
+        "content": "sha256:a8405ccc439f75ab64b1a544888ddc730b2e5290b71624b8173f2fad3f8a63b6",
         "locator": {
           "kind": "file"
         }
@@ -168,8 +168,8 @@
     },
     {
       "anchor": {
-        "blob": "44016dc9a9474a64e3eb33a2b6270c65e4d14c00",
-        "content": "sha256:e7cb60f1a0cde0715476847a15043a78a2bd3f05458dfa9d40a6cb80bdc8fa87",
+        "blob": "059b6588fe9f5b3296cdcdf131a59e92578d01f2",
+        "content": "sha256:a8405ccc439f75ab64b1a544888ddc730b2e5290b71624b8173f2fad3f8a63b6",
         "locator": {
           "kind": "file"
         }
@@ -185,7 +185,7 @@
     },
     {
       "anchor": {
-        "blob": "44016dc9a9474a64e3eb33a2b6270c65e4d14c00",
+        "blob": "059b6588fe9f5b3296cdcdf131a59e92578d01f2",
         "content": "sha256:372b0095be3b7d9666f19b698f1d54b7f3fc95a937c444a882d9fc120b9e34e4",
         "locator": {
           "end": 35,
@@ -209,7 +209,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "44016dc9a9474a64e3eb33a2b6270c65e4d14c00",
+            "blob": "059b6588fe9f5b3296cdcdf131a59e92578d01f2",
             "content": "sha256:f0aa3d3453b5539cb39d7eda28d03c338e775aadc42891c7e658c39b5bbb0cbe",
             "locator": {
               "end": 12,
@@ -226,7 +226,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "44016dc9a9474a64e3eb33a2b6270c65e4d14c00",
+            "blob": "059b6588fe9f5b3296cdcdf131a59e92578d01f2",
             "content": "sha256:b32073bdeb2222dc8b1b3f4e4cb1a3a30e4b3621724f1c6c4b153f442deb5861",
             "locator": {
               "end": 12,
@@ -243,7 +243,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "44016dc9a9474a64e3eb33a2b6270c65e4d14c00",
+            "blob": "059b6588fe9f5b3296cdcdf131a59e92578d01f2",
             "content": "sha256:71ade18fa481d49c0b75dbbc129e1655591985ff39f7789ef7528cd77a265216",
             "locator": {
               "end": 8,
@@ -255,7 +255,7 @@
         },
         {
           "anchor": {
-            "blob": "44016dc9a9474a64e3eb33a2b6270c65e4d14c00",
+            "blob": "059b6588fe9f5b3296cdcdf131a59e92578d01f2",
             "content": "sha256:21f812e972299c0dd24e239d227f61e09e64a2f3d7c47d3c2302c332dae0f387",
             "locator": {
               "end": 14,
@@ -272,7 +272,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "44016dc9a9474a64e3eb33a2b6270c65e4d14c00",
+            "blob": "059b6588fe9f5b3296cdcdf131a59e92578d01f2",
             "content": "sha256:726e2fc9729719af993f688485b1c2eb8b66bb514513c8276faaa1936b02b641",
             "locator": {
               "end": 35,
@@ -285,12 +285,12 @@
       ]
     },
     "15": {
-      "note": "Native role starts and messages use the launching build's task server and actual returned identities. Developer questions follow the actual parent channel when a parent exists.\n\nAnchor: line 20-29",
+      "note": "Native role starts and messages use the `agents-remember-task` server that the agent's launch gives it and actual returned identities. Developer questions follow the actual parent channel when a parent exists.\n\nAnchor: `role_start`; `role_message`",
       "targets": [
         {
           "anchor": {
-            "blob": "44016dc9a9474a64e3eb33a2b6270c65e4d14c00",
-            "content": "sha256:38e2ffae55983bd0a9adf38a91c8a8422e73a95ab2a74488f334261cad70c040",
+            "blob": "059b6588fe9f5b3296cdcdf131a59e92578d01f2",
+            "content": "sha256:b629d82a294f6ff4860253a1198040b2ae00145eed96877fbe7a34af853f7236",
             "locator": {
               "end": 29,
               "kind": "line_range",
@@ -306,7 +306,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "44016dc9a9474a64e3eb33a2b6270c65e4d14c00",
+            "blob": "059b6588fe9f5b3296cdcdf131a59e92578d01f2",
             "content": "sha256:241bf94e72190110e5074bf81927a22771bc9fc3371f360d4d236ee211590b8b",
             "locator": {
               "end": 31,
@@ -319,14 +319,28 @@
       ]
     },
     "17": {
-      "note": "Investigator takes a scoped concern from the actual parent's first message, or the developer without a parent; its selected scope creates no fake task identity. Developer decisions go to the actual parent when one is named.",
+      "note": "Investigator takes a scoped concern from the actual parent's first message, or the developer without a parent; its selected scope creates no fake task identity. Developer decisions go to the actual parent when one is named.\n\nAnchor: `host.parent`",
       "targets": [
         {
           "anchor": {
-            "blob": "44016dc9a9474a64e3eb33a2b6270c65e4d14c00",
-            "content": "sha256:e7cb60f1a0cde0715476847a15043a78a2bd3f05458dfa9d40a6cb80bdc8fa87",
+            "blob": "059b6588fe9f5b3296cdcdf131a59e92578d01f2",
+            "content": "sha256:fbbfcdc14039c4b75531cdbbfe59dbc6a7913647944beab80ec04bdf25b9a21e",
             "locator": {
-              "kind": "file"
+              "end": 16,
+              "kind": "line_range",
+              "start": 16
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "059b6588fe9f5b3296cdcdf131a59e92578d01f2",
+            "content": "sha256:184be4c9aa3c4cd62631168539645c00782089e88da946d19316e220c770cf03",
+            "locator": {
+              "end": 29,
+              "kind": "line_range",
+              "start": 29
             }
           },
           "kind": "code"
@@ -338,7 +352,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "44016dc9a9474a64e3eb33a2b6270c65e4d14c00",
+            "blob": "059b6588fe9f5b3296cdcdf131a59e92578d01f2",
             "content": "sha256:f0aa3d3453b5539cb39d7eda28d03c338e775aadc42891c7e658c39b5bbb0cbe",
             "locator": {
               "end": 12,
@@ -350,7 +364,7 @@
         },
         {
           "anchor": {
-            "blob": "44016dc9a9474a64e3eb33a2b6270c65e4d14c00",
+            "blob": "059b6588fe9f5b3296cdcdf131a59e92578d01f2",
             "content": "sha256:f0aa3d3453b5539cb39d7eda28d03c338e775aadc42891c7e658c39b5bbb0cbe",
             "locator": {
               "end": 12,

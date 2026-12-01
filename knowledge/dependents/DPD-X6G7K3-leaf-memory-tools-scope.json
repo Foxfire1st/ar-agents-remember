@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "cf422366508fd6db7e4e1ac77d83841ae03e2a1b",
-    "commit": "e3019ececa3c81066c9c39e396a39a757b68f103",
+    "codeTree": "94f115b3692a1d775ccb4c815b452961df1606b9",
+    "commit": "2a7ee4d8a89ae6015421b5995d00a97fc8d7de66",
     "role": "curator",
-    "statement": "Re-read docs/reference/mcp-tools.md \"The line a parent receives when a turn ends\" at freeze 4 (3bfbef7c): it now names the same ends as the plug-in's parent-line rule, including the unrequested agent wait and the third or later silent end of a Worker, Consolidator, Reviewer or Curator, and the parentLine \"none\" row; the rest of the page's statements about the changed files still hold. At freeze 5 (dcc70173, BUG-R77 amendment 2) lines 31-32 add \"and `knowledge_read` one of 5,000 tokens\" to the answer bound, which matches tool_answer.py (1,500 by default, 4,000 for the exception tools, 5,000 for knowledge_read); this resolved DFR-V8PYTR, the re-deferral of KNO's DFR-3XCXXZ. Re-read after sync 3 on master e3019ece, where 261130-FEA changed the role-start and binding passages (lines 23-25, 671-675, 763-768); both L77 passages stand unchanged, so this resolves DFR-ERFG3Z, FEA-L1's line-sync re-deferral of the same passage.",
-    "task": "261112-BUG-L77",
+    "statement": "docs/reference/mcp-tools.md holds at code 2a7ee4d8 with this leaf's change (tree 94f115b3): its turn-end section names the same ends as the plug-in's parent-line rule and its answer bound names knowledge_read's 5,000 tokens, as 261112-BUG-L77 confirmed; server_info's row describes main's compact runningServers summary (count, stale count, roles, newest five, full list in the call's record) with the serving way, and the -32001, -32002 and -32003 answers match the forwarder's own error frames.",
+    "task": "261112-BUG-L14",
     "uncommitted": true
   },
   "document": "docs/reference/mcp-tools.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L204",
     "task": "260928-MIK"
   },
-  "revision": 40,
+  "revision": 41,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -395,7 +395,7 @@
       "kind": "anchor"
     },
     {
-      "blob": "ddf1bf7088639211a53bc33d73caa92d7c5d1964",
+      "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
       "kind": "file",
       "path": "mcp/src/agents_remember/mcp/server.py"
     },
@@ -420,17 +420,161 @@
       "blob": "49abd7dedfb211e2a1da7ba9ee529b133fc1cf74",
       "kind": "file",
       "path": "mcp/src/agents_remember/install/removed_stores.py"
+    },
+    {
+      "anchor": {
+        "blob": "106ff84b2ee4e38d557e9ec6470199afc8822dc9",
+        "content": "sha256:5ad6064d4d161101dd9479535925254e15c5c6219137db5ffa842a6258798291",
+        "locator": {
+          "kind": "symbol",
+          "name": "server_info_payload"
+        },
+        "path": "mcp/src/agents_remember/mcp/tools/core.py"
+      },
+      "heading": "Server and context",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "106ff84b2ee4e38d557e9ec6470199afc8822dc9",
+        "content": "sha256:415c61193cf1cf45cc52bc171bf9d218df6ea78e94b30a82710dfcff41cd3aea",
+        "locator": {
+          "kind": "symbol",
+          "name": "_compact_running_servers"
+        },
+        "path": "mcp/src/agents_remember/mcp/tools/core.py"
+      },
+      "heading": "Server and context",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "73e1f1a835a97a801b6579185f927a4250d5df69",
+        "content": "sha256:3096303825d7bd32d545efb135ad7dea56776e543b7f23fa828ac52049ecd0de",
+        "locator": {
+          "kind": "symbol",
+          "name": "serving_way_payload"
+        },
+        "path": "mcp/src/agents_remember/mcp/serving_way.py"
+      },
+      "heading": "Server and context",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+        "content": "sha256:dc8d3435354a13b5726e7fce39e7cd546d827ec13f8820633739f55fdf4a8749",
+        "locator": {
+          "kind": "symbol",
+          "name": "build_launch_call"
+        },
+        "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+      },
+      "heading": "Who can start which role",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+        "content": "sha256:bf0a4d22030f487d0430719370535a0a1d9b7be7ef9010e43c123be3b2f0f1ca",
+        "locator": {
+          "kind": "symbol",
+          "name": "tool_server_definition"
+        },
+        "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+      },
+      "heading": "The answer of a start",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:5cac7da84918a1e39b7ee6c7d2dab7e2524e24ac2bca4e55d3fec23ff77e0c07",
+        "locator": {
+          "end": 623,
+          "kind": "line_range",
+          "start": 598
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/forwarder.py"
+      },
+      "heading": "The answer of a start",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:73fd52ac046912505be88a2857e5c57df4ac083d15e51b6a2e8cf2002f329484",
+        "locator": {
+          "kind": "symbol",
+          "name": "Session._refuse"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/forwarder.py"
+      },
+      "heading": "The answer of a start",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:c5fa6b5c527bdfe819c0f235ff2dbc445b9787a0ea5a77a7f589e51bec63ede3",
+        "locator": {
+          "kind": "symbol",
+          "name": "Session._reopen"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/forwarder.py"
+      },
+      "heading": "The answer of a start",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "9772dd5c0d9cb5890b9918bf82ee3488b348eced",
+        "content": "sha256:d0f0dbe2e562753d4e1191afc7e07ba6991e0216550e0b2df9450458ea8bde30",
+        "locator": {
+          "kind": "symbol",
+          "name": "ERROR_SERVER_RESTARTED"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/wire.py"
+      },
+      "heading": "The answer of a start",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "9772dd5c0d9cb5890b9918bf82ee3488b348eced",
+        "content": "sha256:a0aae178110f40e0d1ca172ce190352ffa5cadcf6625ec128dcf264345c126ac",
+        "locator": {
+          "kind": "symbol",
+          "name": "ERROR_SERVER_UNREACHABLE"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/wire.py"
+      },
+      "heading": "The answer of a start",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "9772dd5c0d9cb5890b9918bf82ee3488b348eced",
+        "content": "sha256:4d50e701547deb7c99066f2019a1a3e55c163b3ea8d215ed2a80857a86f4b040",
+        "locator": {
+          "kind": "symbol",
+          "name": "ERROR_RELOAD_SEAT"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/wire.py"
+      },
+      "heading": "The answer of a start",
+      "kind": "anchor"
     }
   ],
   "writer": {
-    "at": "2026-12-01T01:15:50+01:00",
+    "at": "2026-12-01T04:46:27+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "claude",
-    "leaf": "261112-BUG-L77",
+    "leaf": "261112-BUG-L14",
     "model": "claude-opus-5-5",
     "role": "curator",
-    "seat": "8f9dc7e2-bc48-460d-95be-b540ce8d7ed2",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
     "task": "261112-BUG"
   }
 }

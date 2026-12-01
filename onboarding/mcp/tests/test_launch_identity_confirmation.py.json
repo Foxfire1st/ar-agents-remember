@@ -3,7 +3,24 @@
   "proves": [
     {
       "anchor": {
-        "blob": "33605be589232b19197288ab81737e968b83f78c",
+        "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
+        "content": "sha256:b3abc7cde873284822f4960af79c105794aea858f4768bcad460b4b29d58326d",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestBridgeSkipToolServerWait.test_bridge_skips_6s_wait_when_skip_tool_server_wait_is_true"
+        }
+      },
+      "facet": "With skipToolServerWait the bridge sends a new agent's first message without its tool-server wait: no wait is recorded and the call ends in under half of TOOL_SERVER_START_MS; without it, the same creation waits.",
+      "id": "PRF-2EYDG7",
+      "invariant": "INV-XRQ056",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 14, the bridge's wait",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
         "content": "sha256:d261edb9e59c2b79cf168075d714ea8fa292ab911f2da81beee7f0af3632ea45",
         "locator": {
           "kind": "symbol",
@@ -20,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "33605be589232b19197288ab81737e968b83f78c",
+        "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
         "content": "sha256:db6c5f786f081df38c1c644faeb54a76f5a6678dc6b732f094ab03fce390b4f7",
         "locator": {
           "kind": "symbol",
@@ -37,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "33605be589232b19197288ab81737e968b83f78c",
+        "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
         "content": "sha256:6f1a486fd9f3e6c7c2f5aa9278476b10a684880d1a1388a03222a8b458274f5e",
         "locator": {
           "kind": "symbol",
@@ -54,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "33605be589232b19197288ab81737e968b83f78c",
+        "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
         "content": "sha256:a10f35afdc7f18c4e382c96c828b5de597b7467abcafcaa47602b84dfb04b7ca",
         "locator": {
           "kind": "symbol",
@@ -71,7 +88,7 @@
     },
     {
       "anchor": {
-        "blob": "33605be589232b19197288ab81737e968b83f78c",
+        "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
         "content": "sha256:23e8c25c00f9b85edb6e5838f31fc350b3b5bde98e55e7354332f1145aae189d",
         "locator": {
           "kind": "symbol",
@@ -88,8 +105,8 @@
     },
     {
       "anchor": {
-        "blob": "33605be589232b19197288ab81737e968b83f78c",
-        "content": "sha256:e7a543dbb75afd8738ed4ceff6f95eaab6e81e3ee17f4aa875dfa5f8657efcf2",
+        "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
+        "content": "sha256:4c9359aebd564dac25d3b010d5d6979490e89d0781b1ee219ccc4b2c0fa915dc",
         "locator": {
           "kind": "symbol",
           "name": "test_foreign_binding_retries_once_and_succeeds_when_retry_confirms"
@@ -105,7 +122,7 @@
     },
     {
       "anchor": {
-        "blob": "33605be589232b19197288ab81737e968b83f78c",
+        "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
         "content": "sha256:f52fc8f5bd72943b50ac8d3988782a7e21686af0c09de1f5a366b43311c3685e",
         "locator": {
           "kind": "symbol",
@@ -122,7 +139,7 @@
     },
     {
       "anchor": {
-        "blob": "33605be589232b19197288ab81737e968b83f78c",
+        "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
         "content": "sha256:10e7d6727f90c3f3411f0591e2b06ff57d097f779b4efcef8d41b7bdbe5906b3",
         "locator": {
           "kind": "symbol",
@@ -139,24 +156,24 @@
     },
     {
       "anchor": {
-        "blob": "33605be589232b19197288ab81737e968b83f78c",
-        "content": "sha256:b3abc7cde873284822f4960af79c105794aea858f4768bcad460b4b29d58326d",
+        "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
+        "content": "sha256:4c9359aebd564dac25d3b010d5d6979490e89d0781b1ee219ccc4b2c0fa915dc",
         "locator": {
           "kind": "symbol",
-          "name": "test_bridge_skips_6s_wait_when_skip_tool_server_wait_is_true"
+          "name": "TestForeignBindingAndSingleRetry.test_foreign_binding_retries_once_and_succeeds_when_retry_confirms"
         }
       },
-      "facet": "Demonstrates paseo_bridge.mjs skips the 6-second toolServerStart sleep when skipToolServerWait is true.",
-      "id": "PRF-S35658",
-      "invariant": "INV-JV7S6Y",
+      "facet": "After a foreign binding the launch retries once, the retried create's tool server names the second attempt's agent id after --seat, and the retry confirms.",
+      "id": "PRF-TE92KV",
+      "invariant": "INV-04TFQ6",
       "origin": {
-        "handoffEntry": "BUG-R51@v1 §2",
-        "leaf": "261112-BUG-L51"
+        "handoffEntry": "bab8f008 (b), a retried launch rewrites the seat flag",
+        "leaf": "261112-BUG-L14"
       }
     },
     {
       "anchor": {
-        "blob": "33605be589232b19197288ab81737e968b83f78c",
+        "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
         "content": "sha256:e91bac5d08450e4c704672e394624586b86bc7d099ac29cb4bf5e924e9f6f6de",
         "locator": {
           "kind": "symbol",
@@ -173,7 +190,7 @@
     },
     {
       "anchor": {
-        "blob": "33605be589232b19197288ab81737e968b83f78c",
+        "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
         "content": "sha256:7f91eaca222cb4746030c357d794394e992209cd382a860af00f96ec32c8f654",
         "locator": {
           "kind": "symbol",
@@ -190,7 +207,7 @@
     },
     {
       "anchor": {
-        "blob": "33605be589232b19197288ab81737e968b83f78c",
+        "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
         "content": "sha256:1077ebec37653d8f6b1d8965f7953b67672a802f8e82ed9343eed8dbdd4e68c8",
         "locator": {
           "kind": "symbol",
@@ -213,8 +230,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "33605be589232b19197288ab81737e968b83f78c",
-            "content": "sha256:7de3beac66a26641bdfd952e6808d91d28e1834955ab6ab9e1e6f9aada538494",
+            "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
+            "content": "sha256:0a4ad5763a3634e6e1fd2e39a4ccba0e8415417837b25592d351a2bc38db9fd1",
             "locator": {
               "kind": "symbol",
               "name": "TestForeignBindingAndSingleRetry"
@@ -229,7 +246,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "33605be589232b19197288ab81737e968b83f78c",
+            "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
             "content": "sha256:6af1b06aee6443d8ac4d1c0b63b309b60375cd5b7804874355fa1280dcabd2f6",
             "locator": {
               "kind": "symbol",
@@ -245,7 +262,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "33605be589232b19197288ab81737e968b83f78c",
+            "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
             "content": "sha256:a3cc4fbf35de8b13d24895509295af98264c6705b6e1cfccd679f9dd8d4d0e89",
             "locator": {
               "kind": "symbol",
@@ -261,8 +278,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "33605be589232b19197288ab81737e968b83f78c",
-            "content": "sha256:1b4d83affb237e69a2555da89c564da4d7bdd37debc33d70a2ed29bec5378d9b",
+            "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
+            "content": "sha256:e127c52c15e12e5ba177a3c608468d77339e365e6db9b411fda05d3b4987b8bd",
             "locator": {
               "kind": "symbol",
               "name": "TestHeldSeatReconfirmation"
@@ -277,7 +294,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "33605be589232b19197288ab81737e968b83f78c",
+            "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
             "content": "sha256:63ede3fb8e90606a46a7c7a55958fbd4d480bba642e3d2bb3f03b25d6d801f7d",
             "locator": {
               "kind": "symbol",
@@ -288,11 +305,112 @@
         },
         {
           "anchor": {
-            "blob": "33605be589232b19197288ab81737e968b83f78c",
+            "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
             "content": "sha256:c49e7709fc0d14ffcd2335a615d33d0a362ddb9071039a17df0292ddd4a6aacc",
             "locator": {
               "kind": "symbol",
               "name": "TestRule5SenderIdentityFromBinding"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "6": {
+      "note": "The retried create carries the new agent id in the binding variable and in the tool server's `--seat` argument.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
+            "content": "sha256:4c9359aebd564dac25d3b010d5d6979490e89d0781b1ee219ccc4b2c0fa915dc",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_foreign_binding_retries_once_and_succeeds_when_retry_confirms"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "7": {
+      "note": "The binding-file helper writes the `detached` field.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
+            "content": "sha256:734e67a89c506664865ea717321dcf2ab194cc6a478255eb76f90045aae714b7",
+            "locator": {
+              "kind": "symbol",
+              "name": "_write_binding_file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "8": {
+      "note": "The skipped wait is checked against the bridge's own `TOOL_SERVER_START_MS`, 5000 ms.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "749fae066c48c3ac87c0701b8dcee2991fe0c5d8",
+            "content": "sha256:22897d4095dea782ba9c05f0237637f01d7f96aad1bf2e20782dda825b9a2a7b",
+            "locator": {
+              "kind": "symbol",
+              "name": "TOOL_SERVER_START_MS"
+            },
+            "path": "mcp/tests/test_paseo_bridge_agents.py"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
+            "content": "sha256:b3abc7cde873284822f4960af79c105794aea858f4768bcad460b4b29d58326d",
+            "locator": {
+              "end": 723,
+              "kind": "line_range",
+              "start": 695
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "51b75126ab44256c8947678d15c058a9888ba764",
+            "content": "sha256:27bffef2eaa1de77cecad3fd3c4151503330f62f351f9016b9d1a517a3b38dd1",
+            "locator": {
+              "end": 343,
+              "kind": "line_range",
+              "start": 343
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_bridge.mjs"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "9": {
+      "note": "A held seat whose receipt an earlier build saved with the plain module or a foreign command, and no plan, reopens on a retried confirmation, and its receipt then names that command with `plannedServing` `own server`, or `unknown` with `UNKNOWN_COMMAND_REASON`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
+            "content": "sha256:14a263bd4fd2d3b96d1a1dea96fcee0a729ffbb9759ef2d2bd0f4029af765cbf",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_retried_open_of_an_earlier_builds_held_seat_names_the_plan_of_its_command"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
+            "content": "sha256:9c9bfe21db522ee91d4e433b1133ad8570278fc0576236d0e969c4b629b8c6ff",
+            "locator": {
+              "kind": "symbol",
+              "name": "_saved_by_an_earlier_build"
             }
           },
           "kind": "test"

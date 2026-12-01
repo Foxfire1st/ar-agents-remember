@@ -41,7 +41,7 @@ from a refusal. A service tier travels as native creation data, and a tier exclu
   `fast`/`Fast` unchanged through an unknown launcher catalog, then confirms that the create
   boundary resolves the host's offered `Fast` label to ID `priority`.
 - **Messages.** `test_the_first_message_follows_the_creation_and_goes_to_an_agent_that_has_none` sends the first
-  message only to an agent that has none, and
+  message only to an agent that has none, after the bridge's `TOOL_SERVER_START_MS` wait for a new agent with tool servers, which the case pins at 5000 ms, and
   `test_a_300_000_byte_first_message_reaches_the_client_as_data` carries a large message to the client as data
   rather than as a path.
 - **Addressing and catalog.** `test_agent_get_and_archive_address_exactly_one_agent` addresses one agent by id,
@@ -64,6 +64,7 @@ the production ones — the fake is only the daemon behind them.
 
 
 - Real-bridge fixtures cover workspace open, creation outcomes, first-message delivery, and exact agent get and archive. [1]
+- The first-message case reads the bridge's `TOOL_SERVER_START_MS` from `paseo_bridge.mjs` and pins it at 5000 ms. [4]
 
 
 

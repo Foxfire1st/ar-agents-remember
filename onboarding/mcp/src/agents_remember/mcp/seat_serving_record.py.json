@@ -1,0 +1,216 @@
+{
+  "path": "mcp/src/agents_remember/mcp/seat_serving_record.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "a9c6302fb43aa8731a15993cd5a7b456fbc6e0eb",
+        "content": "sha256:6b9c4a089e52a1ea5755157a931e4571ae5a82461921d32509a66a33195d2544",
+        "locator": {
+          "kind": "symbol",
+          "name": "seat_serving_file"
+        }
+      },
+      "id": "RLZ-E9SD0A",
+      "invariant": "INV-MP02G2",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 5, the reason",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Places the file in the coordination root's `logs/` folder, beside the tool-log folders and not in one of them.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "a9c6302fb43aa8731a15993cd5a7b456fbc6e0eb",
+        "content": "sha256:e5e18b330064cd23afb7b2b7e1fb5cd27325781ee20e34de04b85a9977df5e96",
+        "locator": {
+          "kind": "symbol",
+          "name": "record_seat_serving"
+        }
+      },
+      "id": "RLZ-GPCKVY",
+      "invariant": "INV-MP02G2",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 5, the reason",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Adds one line under the file's lock and keeps the newest `KEPT_LINES` lines; a line that cannot be written is dropped and never fails serving.",
+      "role": "propagation-persistence"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "The module states the file's place, its two kinds of lines, its bound and that serving never depends on it.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "a9c6302fb43aa8731a15993cd5a7b456fbc6e0eb",
+            "content": "sha256:9f8f659ca24a9c1aa4b61a90ba0694cfaf268e6fd823952e6ae3a816ffc138c8",
+            "locator": {
+              "end": 10,
+              "kind": "line_range",
+              "start": 1
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "The file name, the kept-line count and the lock time are constants.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "a9c6302fb43aa8731a15993cd5a7b456fbc6e0eb",
+            "content": "sha256:22ca442caf1d40550217d8492b323c9c16f030ac9475a4e4778ba3aeaf32dfd3",
+            "locator": {
+              "kind": "symbol",
+              "name": "FILE_NAME"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "a9c6302fb43aa8731a15993cd5a7b456fbc6e0eb",
+            "content": "sha256:afd6b661588a9ce971ff342c6ce87de056e81c0b47198a2e3d2e3112d3321bef",
+            "locator": {
+              "kind": "symbol",
+              "name": "KEPT_LINES"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "a9c6302fb43aa8731a15993cd5a7b456fbc6e0eb",
+            "content": "sha256:6ffea7224c4ba5ca34857c2d83c38a06c49d0a1f1b2fcae1b01f539cc86c67f4",
+            "locator": {
+              "kind": "symbol",
+              "name": "_LOCK_SECONDS"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "The file lies in the coordination root's `logs/` folder.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "a9c6302fb43aa8731a15993cd5a7b456fbc6e0eb",
+            "content": "sha256:6b9c4a089e52a1ea5755157a931e4571ae5a82461921d32509a66a33195d2544",
+            "locator": {
+              "kind": "symbol",
+              "name": "seat_serving_file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "An unreadable file reads as no lines, and blank lines are skipped.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "a9c6302fb43aa8731a15993cd5a7b456fbc6e0eb",
+            "content": "sha256:9f863f47bf43908239b48a5921cc1ef7b059837a3e7ea40180aac62b6b01b21d",
+            "locator": {
+              "kind": "symbol",
+              "name": "_kept_lines"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "One line with time, seat, pid, way, build and a cut reason is appended under the lock, the newest 500 lines are kept, and failures drop the line.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "a9c6302fb43aa8731a15993cd5a7b456fbc6e0eb",
+            "content": "sha256:e5e18b330064cd23afb7b2b7e1fb5cd27325781ee20e34de04b85a9977df5e96",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_seat_serving"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "6": {
+      "note": "The plain server imports this module only to declare a fallback.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
+            "content": "sha256:d7b2502ac42a992b50a0876c71cad65ac4eabfdf971806c67ab93d73a5a0941b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_declare_fallback"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "7": {
+      "note": "A seat server writes the line of a thread that came after a loss.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+            "content": "sha256:2a3c34ebf0df95b8f30c65e3fff16eda0c3e43d037f994c34f61741a8f349dcf",
+            "locator": {
+              "kind": "symbol",
+              "name": "_note_rejoined"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat_server.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "8": {
+      "note": "A test pins that the file keeps its newest lines at every size.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5043902ca98cbc7200b3f33fc1403f6cabbbd4c4",
+            "content": "sha256:8502a5e32e5dd6f65412ba66f01885a7c6db934cf06b69c735c945736d174e99",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_seat_serving_file_keeps_its_newest_lines_at_every_size"
+            },
+            "path": "mcp/tests/test_seat_folder_bounds.py"
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "9": {
+      "note": "The runtime layout reference names the file.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "15731c9d89b37ee2be8cbd513ac3465784e2e4c1",
+            "content": "sha256:700b00d58ccd77e424f5b56736c4bbaf76c42b101c62f550f383cb5827d0b36e",
+            "locator": {
+              "end": 46,
+              "kind": "line_range",
+              "start": 46
+            },
+            "path": "docs/reference/runtime-layout.md"
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

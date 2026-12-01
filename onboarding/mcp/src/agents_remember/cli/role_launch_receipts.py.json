@@ -240,6 +240,24 @@
     {
       "anchor": {
         "blob": "86f794f82bc27536b1d7f05de3eee699e14fcfe7",
+        "content": "sha256:1600ec17021e147bf20fddc989bd7f8305aba43470f5810c182f7b6a6db24f75",
+        "locator": {
+          "kind": "symbol",
+          "name": "_execute_prepared_launch"
+        }
+      },
+      "id": "RLZ-S3Y24Y",
+      "invariant": "INV-MH04VZ",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 1, the kept definition",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Runs the receipt's saved launch call (`replayRequest`) again instead of building a new one, so a repeat or an adoption carries the first definition also after the launching build or a carried variable changed.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "86f794f82bc27536b1d7f05de3eee699e14fcfe7",
         "content": "sha256:1b9e33838e1c4d5bfdf0625473b5c019507c1a69120b7b1dfbe704eef5d6560a",
         "locator": {
           "kind": "file"
@@ -576,7 +594,7 @@
         },
         {
           "anchor": {
-            "blob": "6076920b18d0038b03e379ab42df38a81f1c6e77",
+            "blob": "6b8f6c9930ee1163ef492c0757bceec553f3d5be",
             "content": "sha256:24f5dbcc08c40cc834391fb6fee5739797a94a0c75a18be29a055878d7fdf199",
             "locator": {
               "end": 360,
@@ -626,7 +644,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "eff016123ac58929580514f41b0c22206efd4bbb",
+            "blob": "169f55020a6d4fce591d57cab4e12ff8ba77cd68",
             "content": "sha256:fad350e8510ef3d5275abfc15b970aba77dd3c03af6992e7609b01205cb07d4a",
             "locator": {
               "kind": "symbol",
@@ -643,8 +661,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "725c3ee3e512ebf727784c26042c7a648825ad2b",
-            "content": "sha256:a06578728d15416c8ee7b34b2b65febca53710e31e8588a8ea4eb9aa7306ec16",
+            "blob": "fcd864dc08f5eb667d0454d0f51c78f48d090386",
+            "content": "sha256:7c6efe5207d2a014086b26973ed438c61c41b490d85d8d5120e622165130e3fc",
             "locator": {
               "kind": "symbol",
               "name": "HandoverArtifactOnTheRouteTests"

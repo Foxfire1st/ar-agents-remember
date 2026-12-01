@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Realized in mcp/seat/forwarder.py, which looks in both places and starts only in one, and in mcp/seat/place.py, which names the other place without creating it; two real-process tests prove it."
+  },
+  "applicability": "Every seat forwarder's search for its seat's server and every start of a seat server, over the two socket places: /run/user/<uid>/agents-remember/ and /tmp/agents-remember-<uid>/.",
+  "conditions": [
+    "The other place is looked in only when it already holds a folder of this user alone; it is never created for a look.",
+    "A start runs under the lock of the folder that `place.socket_folder` chose for the attempt (/run/user/<uid>/agents-remember/ when /run/user/<uid> is a real folder of the user, else /tmp/agents-remember-<uid>/), after one more look in both places."
+  ],
+  "exclusions": [
+    "When the runtime folder goes while a seat runs, its socket goes with it and the seat has two servers until the first ends by its idle rule."
+  ],
+  "id": "INV-A5WT5A",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_seat_forwarder_processes.py::test_a_seat_keeps_its_one_server_when_the_runtime_folder_appears; mcp/tests/test_seat_forwarder_processes.py::test_a_seat_whose_runtime_folder_goes_has_two_servers_until_the_first_has_ended; docs/host.md and docs/reference/runtime-layout.md state the lookup and the limit"
+      ],
+      "path": "l14-v2-curation"
+    },
+    "handoffEntry": "2026-11-23T15:47:52Z (1)",
+    "leaf": "261112-BUG-L14",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "A forwarder looks for its seat's server in both places, rule 7's place first, and joins whichever answers; it starts a server only in rule 7's place, under that folder's lock alone, and creates `/tmp/agents-remember-<uid>/` only when that is the place of the start. When the socket's place goes away, the seat can have two servers for a time, each ending by rule 3.",
+  "supersedes": [],
+  "title": "A forwarder joins its seat's server in either place, starts it in the chosen one",
+  "writer": {
+    "at": "2026-11-30T22:31:43+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
+  }
+}

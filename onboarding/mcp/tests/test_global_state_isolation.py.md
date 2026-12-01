@@ -19,7 +19,9 @@ leak and restoration to test mode before failure. It verifies that only restored
 per-test snapshots, that reset never imports unloaded owners, and that a subsequently loaded cache
 is cleared. Every registered reset row exercises its
 declared cleanup through a local owner double, with the sweep-cursor and tool-writer rows asserting delegation to their owner resetters; each restored row keeps its original table while
-reporting the leaked addition.
+reporting the leaked addition. The delegated-writer and sweep-cursor controls share one branch, and each is asserted against its own callable. `_owned_background_pool` installs a mock executor and a real lock on the owner, and the background-pool row must make exactly one draining `shutdown(wait=True)` call on that executor and leave `_BackgroundPool.executor` cleared.
+
+The handed-over-children row of `mcp.seat.children` runs against `_ExactChildWaits`, which replaces the register's own `os` and offers only `waitpid`. Each handed-over id gets one `waitpid` with `WNOHANG`: the reaped child and an id that is no child of this process (`ChildProcessError`) leave the set, the pending child stays in the same set object, and any other call, such as a signal or a blocking wait, fails the reset. The serving-way row of `mcp.serving_way` replaces an owner's declared `seat server` way with a fresh default way.
 
 `test_tmux_cleanup_failures_do_not_skip_existing_pytest_teardown` drives the actual unconfigure
 hook with both timeout and spawn errors. It observes private server targeting, the shared guard,
@@ -64,12 +66,7 @@ restoration assertions.
 
 - Reset-row doubles assert owner delegation for sweep and tool-writer cleanup. [5]
 
-
-
-
-## 260928-MIK-L177 A9 — Reset Controls Cover The Background Pool
-
-The isolation suite now exercises the background-pool resetter: `_owned_background_pool` installs a
-mock executor and a real lock on the module, and the assertion requires exactly one draining call on
-that executor and a cleared `_BackgroundPool.executor`. The delegated-writer and sweep-cursor controls
-share one branch, so each is still asserted against its own callable.
+- The handed-over-children row is checked with exact non-blocking child waits: the reaped child and an id that is not this process's child leave, and the pending child stays in the same set. [6]
+- The serving-way row replaces a declared seat server way with a fresh default way. [7]
+- The reset-row proof patches the register's `os` with the exact child waits while every loaded reset row runs. [8]
+- The background-pool row makes one draining shutdown call and clears the executor. [9]

@@ -12,7 +12,7 @@ Tests the explainer seat’s host launch, capsule, settings-selected launch valu
 
 ## Code Commentary
 
-- A created seat carries the capsule as its instructions, takes no first prompt, and is left idle.
+- A created seat carries the capsule as its instructions, takes no first prompt, and is left idle. Its one tool server is the canonical seat definition, not a module of its own: this build's forwarder run with `-I -S`, `--seat` with the seat's own agent id, and `--config`. The provenance that `create_seat` returns names that command and `plannedServing` `seat server`.
 - The fixtures cover the host’s status, archivedAt, turnActive and lastTurn reports along with attentionReason and lastUserMessageAt. An initializing status is live and in turn even when turnActive is false. Prior-turn and archived evidence distinguish a closed seat from one that never ran.
 - The create-payload fixture asserts the exact Codex public roster plus `render`, `define_category`, `remove_category` and `grade`, and the exact Claude grant of `server_info` plus those four. The fixture observes the create payload through a fake bridge and checks both grants against the seat's own task server.
 - A host map with extra arguments and an unreadable daemon configuration still permits creating and sending to the explainer seat.
@@ -36,6 +36,7 @@ The cancel case sends the exact seat ID and request ID through the bridge, obser
 
 
 - The case checks that the capsule is the seat's instructions and no first prompt is sent. [1]
+- The created seat's tool server is this build's forwarder with the seat's agent id as `--seat`, and its provenance names that command and `plannedServing` `seat server`. [12]
 
 
 - The fixture reads seat state from the host view and checks an initializing seat stays live and in turn with `turnActive` false. [4]

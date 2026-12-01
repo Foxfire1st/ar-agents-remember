@@ -1,0 +1,48 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Realized in the seat server's idle clock and work checks, in the detached-run count and in the socket's withdrawal; it prevents a server from ending under a running call or detached run, and from staying alive after its seat has gone."
+  },
+  "applicability": "Every seat server process after it has published its socket.",
+  "conditions": [
+    "The idle time is 30 s unless the server's entry is given `--idle-seconds`.",
+    "A connection counts as a session from its forwarder's hello until its tool session returns, which is after its last call has left its worker thread.",
+    "A detached quality run counts as work while its status is `running`."
+  ],
+  "exclusions": [
+    "A server asked to end by SIGTERM, which ends before its idle time by the same path: it gives up its socket's path and closes its connections, and still lets every call running in a worker thread finish.",
+    "A finished detached run whose result nobody fetched, which is not work.",
+    "A peer that connects and leaves without a hello, which does not start the idle time again."
+  ],
+  "id": "INV-YQV5CY",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_seat_forwarder_processes.py::test_the_server_ends_after_its_idle_time_and_leaves_nothing; mcp/tests/test_seat_forwarder_processes.py::test_a_server_asked_to_end_leaves_as_an_idle_one_does; mcp/tests/test_seat_server_sessions.py::SeatServerSessionTests::test_the_server_stays_while_a_call_of_a_session_that_left_still_runs; mcp/tests/test_seat_server_sessions.py::SeatServerSessionTests::test_a_server_asked_to_end_hangs_up_while_a_call_of_the_session_still_runs; mcp/tests/test_seat_server_sessions.py::SeatServerSessionTests::test_the_server_stays_under_a_running_detached_run_and_ends_after_it; mcp/tests/test_seat_server_sessions.py::SeatServerSessionTests::test_peers_that_never_name_themselves_do_not_keep_the_server; mcp/tests/test_seat_server_sessions.py::SeatIdleClockTests::test_a_whole_idle_time_lies_after_work_that_ended_between_two_looks; on the round-7 tree a786de284d35147c1fffa5c75b8cb26e30f16d86: freeze-checks-r6.sh with tag r7 (S/freeze/runs-r7/summary.txt, SHA-256 08938641…): the fast tier's steps, structural limits among them, and Pyright (0 errors) exit 0; the 18 touched test files 231 passed, 483 subtests passed; with mcp/tests/test_suite_load_independence.py, test_build_currentness.py and test_seat_server_sessions.py 42 passed (S/freeze/runs-r7/added.log, SHA-256 27d12044…); tree unchanged"
+      ],
+      "path": "l14-v2-curation"
+    },
+    "handoffEntry": "BUG-R14@v2 rule 3, the idle end",
+    "leaf": "261112-BUG-L14",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "A seat server ends itself by its normal exit path once it has had no session, no call still running in a worker thread and no running detached quality run for its idle time of 30 s, counted from the end of the last session or from the first look that found the work ended, so a whole idle time lies after the work's end, and its socket's path and its entry in the list of running servers are then gone. SIGTERM asks it to end before its idle time: it then gives up its socket's path and closes its connections, and still lets every call that runs in a worker thread finish before the process ends.",
+  "supersedes": [],
+  "title": "A seat server ends itself after 30 s with no session and no running work",
+  "writer": {
+    "at": "2026-11-30T22:31:43+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
+  }
+}

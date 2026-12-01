@@ -12,7 +12,8 @@
     "Launch (and deferred held-seat open in mode=create) creates the seat without its first prompt, polls live server bindings for up to 5.0 seconds to verify one bound server matching (agentId, requestId) under the seat's harness with zero foreign or unreadable bindings, and only then delivers the first message with skipToolServerWait=true; legacy pre-created held seats re-confirm in mode=open-held before sending.",
     "On confirmation failure, launch archives the failed seat and retries once under the same requestId with a freshly minted agentId; a second failure archives both seats and refuses leaving zero live seats.",
     "Every held-seat opening role_message answer populates recipientAgentId from drain execution.agentId (including after a single retry) and carries drain bindingConfirmation on RoleMessageResponse.",
-    "When /proc is unavailable, confirmation verifies (agentId, requestId) without process ancestry and records ancestrySkippedReason=proc-unavailable in the receipt."
+    "When /proc is unavailable, confirmation verifies (agentId, requestId) without process ancestry and records ancestrySkippedReason=proc-unavailable in the receipt.",
+    "A binding record counts only when it is not detached: under the harness it is the seat's forwarder's record, which carries the seat server's binding with the forwarder's own ancestry; a seat server's detached record neither confirms the seat nor is counted in the check of other bindings beside it."
   ],
   "exclusions": [
     "Non-eager harnesses that start tool servers lazily only on the first turn skip pre-prompt confirmation and keep the legacy bridge startup path while still carrying skipped bindingConfirmation and live recipientAgentId on held-seat open.",
@@ -31,20 +32,20 @@
     "leaf": "261112-BUG-L51",
     "task": "261112-BUG"
   },
-  "revision": 2,
+  "revision": 3,
   "schema": "ar-invariant/v1",
   "statement": "Every eager-harness role launch and held-seat open confirms that a live bound agents-remember-task server carrying the seat's exact agentId and requestId runs under its harness with no foreign or unreadable bindings before delivering the first message, retries once under the same requestId with a freshly minted agentId on failure, and otherwise archives both attempts and refuses leaving zero live seats; deferred held seats defer creation until first role_message (opening in create mode while legacy pre-created held seats re-confirm in open-held mode), and every opened held-seat role_message answer names the live execution.agentId as recipientAgentId and carries bindingConfirmation on RoleMessageResponse; fail-closed eager classification treats every non-empty provider except lazy claude and native antigravity (D890) as eager.",
   "supersedes": [],
   "title": "Eager launch and held-seat open confirm exclusive seat binding",
   "writer": {
-    "at": "2026-11-27T02:48:12+01:00",
+    "at": "2026-12-01T03:36:56+01:00",
     "by": "agent",
     "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L58",
-    "model": "gemini-4-neon-high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
     "role": "curator",
-    "seat": "f05ca898-ff46-5ad7-b7cd-b46e4223b3e8",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
     "task": "261112-BUG"
   }
 }

@@ -3,7 +3,62 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "59aaa266e788a31f536b012040d3e897a85f4f43",
+        "blob": "20e36c36a24a9b3c21f386a3f3a29c12da2ccffa",
+        "content": "sha256:8b038e969dcea505127536ce1aa639e73bbdd9d5d41a21c9c6d84b5f3844d593",
+        "locator": {
+          "kind": "symbol",
+          "name": "seat_servers"
+        }
+      },
+      "id": "RLZ-3SMJT2",
+      "invariant": "INV-10EV37",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 10, the sandbox",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Looks over all processes for those whose command line names the entry `mcp/seat/serve.py` and, after it, this sandbox's settings file, and splits them into `proven` and `unproven`.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "20e36c36a24a9b3c21f386a3f3a29c12da2ccffa",
+        "content": "sha256:b100fa4593295d70ba9a522eb5bc8a48a2d09be47421790b8dda226fd990474f",
+        "locator": {
+          "end": 54,
+          "kind": "line_range",
+          "start": 48
+        }
+      },
+      "id": "RLZ-6CM3WM",
+      "invariant": "INV-10EV37",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 10, the sandbox",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "The exact command-line shape and socket names by which `seat_servers` recognizes a seat server: its entry file's path ending, the options a forwarder gives it and the one its usage adds, and the endings of its socket and of the socket it binds first.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "20e36c36a24a9b3c21f386a3f3a29c12da2ccffa",
+        "content": "sha256:80e6623a18de8f9c0239b681b69eda8e983033c690d4fdd9b503638fa99ed4d6",
+        "locator": {
+          "kind": "symbol",
+          "name": "_listens_as_seat_server"
+        }
+      },
+      "id": "RLZ-6QKC9H",
+      "invariant": "INV-10EV37",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 10, the sandbox",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Proves the process is serving by the listening socket it bound under its own id, `<socket without .sock>.<pid>.tmp`, read from `/proc/net/unix`.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "20e36c36a24a9b3c21f386a3f3a29c12da2ccffa",
         "content": "sha256:c3e4105f6a9ea914b6156a488706f1a39fcffa2c58cacade08845e83c51d6d2b",
         "locator": {
           "kind": "symbol",
@@ -21,7 +76,7 @@
     },
     {
       "anchor": {
-        "blob": "59aaa266e788a31f536b012040d3e897a85f4f43",
+        "blob": "20e36c36a24a9b3c21f386a3f3a29c12da2ccffa",
         "content": "sha256:7f4413da4252229410ea6c8fd45b82b5dfd363cbe986d773033d8d481005fb6c",
         "locator": {
           "kind": "symbol",
@@ -39,7 +94,7 @@
     },
     {
       "anchor": {
-        "blob": "59aaa266e788a31f536b012040d3e897a85f4f43",
+        "blob": "20e36c36a24a9b3c21f386a3f3a29c12da2ccffa",
         "content": "sha256:aa821cdf6abd0b02452c3c864b2b85544f73cf15641228f43bc3062a88c2e419",
         "locator": {
           "kind": "symbol",
@@ -57,7 +112,7 @@
     },
     {
       "anchor": {
-        "blob": "59aaa266e788a31f536b012040d3e897a85f4f43",
+        "blob": "20e36c36a24a9b3c21f386a3f3a29c12da2ccffa",
         "content": "sha256:04bd15338fb93f4515ddb96bd8356aa3aa834a62cb11d577c97ba2c0d8f9bb7f",
         "locator": {
           "kind": "symbol",
@@ -75,7 +130,7 @@
     },
     {
       "anchor": {
-        "blob": "59aaa266e788a31f536b012040d3e897a85f4f43",
+        "blob": "20e36c36a24a9b3c21f386a3f3a29c12da2ccffa",
         "content": "sha256:948a607f3d3ac4667cc31127999bfd9e60a618570b84b2a41fd1e6f82e31a161",
         "locator": {
           "kind": "symbol",
@@ -93,7 +148,7 @@
     },
     {
       "anchor": {
-        "blob": "59aaa266e788a31f536b012040d3e897a85f4f43",
+        "blob": "20e36c36a24a9b3c21f386a3f3a29c12da2ccffa",
         "content": "sha256:619e19c06c1b8408e9557378824d3e8dd61950b3366a00951ed683e01c3d525b",
         "locator": {
           "kind": "symbol",
@@ -111,7 +166,7 @@
     },
     {
       "anchor": {
-        "blob": "59aaa266e788a31f536b012040d3e897a85f4f43",
+        "blob": "20e36c36a24a9b3c21f386a3f3a29c12da2ccffa",
         "content": "sha256:99815e21fda94e1e8e6fdc283df8b366b289eb0b2b428782d2d73ca30dec0447",
         "locator": {
           "kind": "symbol",
@@ -129,7 +184,25 @@
     },
     {
       "anchor": {
-        "blob": "59aaa266e788a31f536b012040d3e897a85f4f43",
+        "blob": "20e36c36a24a9b3c21f386a3f3a29c12da2ccffa",
+        "content": "sha256:d15dbaeccf45bc7bd934992eaa3a6c2f14bdea7449c5716a26be21b27b1356c2",
+        "locator": {
+          "kind": "symbol",
+          "name": "_seat_server_options"
+        }
+      },
+      "id": "RLZ-V9Y685",
+      "invariant": "INV-10EV37",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 10, the sandbox",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Accepts only the command line a forwarder starts: the interpreter, `-P`, the entry file, then known option pairs with every required one; anything else is not proven.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "20e36c36a24a9b3c21f386a3f3a29c12da2ccffa",
         "content": "sha256:87856ed705e85baa1e3cee1951cb0e38528ba7b3bfee1a957a8f5b450c7a9dd1",
         "locator": {
           "kind": "symbol",
@@ -147,7 +220,7 @@
     },
     {
       "anchor": {
-        "blob": "59aaa266e788a31f536b012040d3e897a85f4f43",
+        "blob": "20e36c36a24a9b3c21f386a3f3a29c12da2ccffa",
         "content": "sha256:1b84775192278ced5699c1298d659c1338f4d3b38b8185565892408ad6011265",
         "locator": {
           "kind": "symbol",
@@ -170,11 +243,158 @@
       "targets": [
         {
           "anchor": {
-            "blob": "59aaa266e788a31f536b012040d3e897a85f4f43",
-            "content": "sha256:4b5e54df098f189237227184ba4c6eac5963a48040f57c127ae576451862bf15",
+            "blob": "20e36c36a24a9b3c21f386a3f3a29c12da2ccffa",
+            "content": "sha256:a23c379f8cadedd451ccf214a47709904ad56e9bf3e6b235bffe27f96c6ed7be",
             "locator": {
               "kind": "file"
             }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "The entry file's last path parts, the required and optional options and the two socket suffixes are fixed constants.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "20e36c36a24a9b3c21f386a3f3a29c12da2ccffa",
+            "content": "sha256:6f653e794b01ac121c10c6eae05a083f4b71ddda29d831b4f0080083f434f25c",
+            "locator": {
+              "kind": "symbol",
+              "name": "SEAT_SERVER_ENTRY"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "20e36c36a24a9b3c21f386a3f3a29c12da2ccffa",
+            "content": "sha256:1397070aeab39d490ce20583d2563ee68630aa769283395c961e4b9176bb015d",
+            "locator": {
+              "kind": "symbol",
+              "name": "SEAT_SERVER_REQUIRED"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "20e36c36a24a9b3c21f386a3f3a29c12da2ccffa",
+            "content": "sha256:53767bcc1cf00c3e4095b4c988f9133f8961b3679eef4ce2629ac1fc9cc11ebb",
+            "locator": {
+              "kind": "symbol",
+              "name": "SEAT_SERVER_OPTIONAL"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "The command-line shape is checked: `-P` second, the entry file third, then complete pairs of known options, each once, with every required option.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "20e36c36a24a9b3c21f386a3f3a29c12da2ccffa",
+            "content": "sha256:d15dbaeccf45bc7bd934992eaa3a6c2f14bdea7449c5716a26be21b27b1356c2",
+            "locator": {
+              "kind": "symbol",
+              "name": "_seat_server_options"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "A candidate is a process whose command line names the entry file and, after it, this sandbox's settings file.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "20e36c36a24a9b3c21f386a3f3a29c12da2ccffa",
+            "content": "sha256:04d1faa07fc9e80a74da39cc3a6a09cb2d276f0dd5cb15969632443629fdc2f1",
+            "locator": {
+              "kind": "symbol",
+              "name": "_names_entry_and_settings"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "The listening proof is the name `<socket without .sock>.<pid>.tmp` among the process's bound listening Unix sockets.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "20e36c36a24a9b3c21f386a3f3a29c12da2ccffa",
+            "content": "sha256:80e6623a18de8f9c0239b681b69eda8e983033c690d4fdd9b503638fa99ed4d6",
+            "locator": {
+              "kind": "symbol",
+              "name": "_listens_as_seat_server"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "6": {
+      "note": "Candidates are split into proven and unproven over all processes.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "20e36c36a24a9b3c21f386a3f3a29c12da2ccffa",
+            "content": "sha256:8b038e969dcea505127536ce1aa639e73bbdd9d5d41a21c9c6d84b5f3844d593",
+            "locator": {
+              "kind": "symbol",
+              "name": "seat_servers"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "20e36c36a24a9b3c21f386a3f3a29c12da2ccffa",
+            "content": "sha256:98ac56d7e5cfcaaeb079e1194d64277bdb9f48175d6cd1df67c00a4c392f0ee5",
+            "locator": {
+              "kind": "symbol",
+              "name": "SeatServers"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "7": {
+      "note": "The seat server's entry binds a name made of the socket path and its own process id before it puts the socket in place.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+            "content": "sha256:854bfedfd4e20896ceef3de4862b2da86a66576535be73dab87f0aa621fa97a9",
+            "locator": {
+              "kind": "symbol",
+              "name": "temporary_path"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat/place.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "8": {
+      "note": "A forwarder starts the seat server with the interpreter, `-P`, the entry file and the options `--config`, `--seat`, `--socket` and `--alive-fd`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:7a48a3edd214087194cd2b942ac90667b78460e9de9a23546953674461a3c499",
+            "locator": {
+              "kind": "symbol",
+              "name": "server_command"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat/forwarder.py"
           },
           "kind": "code"
         }

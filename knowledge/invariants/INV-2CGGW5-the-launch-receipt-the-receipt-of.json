@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Realized in the launch receipt and in the explainer seat's provenance; it prevents a record from naming a command or a way of serving that the seat was not created with."
+  },
+  "applicability": "Every launch receipt, held-seat receipt and explainer-seat provenance that this build writes for a provider that takes a tool server.",
+  "conditions": [
+    "`plannedServing` is read from the command the record names, and from nothing else: for a receipt the command the call applied, for an explainer seat the host already held the command its creation recorded; a seat the explainer host creates records `seat server`, the plan of the forwarder it is always given. This product's forwarder is `seat server`, its plain module `own server`, any other command `unknown` with `plannedServingReason` beside it."
+  ],
+  "exclusions": [
+    "How a thread is actually served, which only its `server_info` states.",
+    "A receipt for a provider that takes no tool server, which records the tool server as not applied and names no plan."
+  ],
+  "id": "INV-2CGGW5",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_paseo_launch_roles.py::RoleFolderAndIdentityTests::test_each_role_class_gets_one_agent_in_its_folder_with_title_and_labels; mcp/tests/test_paseo_agent_tools.py::HandoverArtifactOnTheRouteTests::test_a_held_seat_that_cannot_restore_its_object_returns_cannot_open; mcp/tests/test_explainer_host.py::test_the_seat_is_created_with_the_capsule_and_no_first_prompt; mcp/tests/test_explainer_seat_tool_server.py::test_an_adopted_seat_records_the_tool_server_its_creation_recorded_and_no_other",
+        "mcp/tests/test_paseo_launch_roles.py::RoleFolderAndIdentityTests::test_each_role_class_gets_one_agent_in_its_folder_with_title_and_labels; mcp/tests/test_paseo_agent_tools.py::HandoverArtifactOnTheRouteTests::test_a_held_seat_that_cannot_restore_its_object_returns_cannot_open; mcp/tests/test_explainer_host.py::test_the_seat_is_created_with_the_capsule_and_no_first_prompt; mcp/tests/test_explainer_seat_tool_server.py::test_an_adopted_seat_records_the_tool_server_its_creation_recorded_and_no_other; mcp/tests/test_launch_identity_confirmation.py::TestHeldSeatReconfirmation::test_a_retried_open_of_an_earlier_builds_held_seat_names_the_plan_of_its_command"
+      ],
+      "path": "l14-v2-curation"
+    },
+    "handoffEntry": "BUG-R14@v2 rule 9, the receipts",
+    "leaf": "261112-BUG-L14",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "For a provider that takes a tool server, the launch receipt, the receipt of a held seat and the explainer seat's provenance name the tool server's command and how that command plans to serve the seat, in `plannedServing`, one of `seat server`, `own server` and `unknown`, with `plannedServingReason` beside `unknown`; a held seat that an earlier build queued names the plan of that build's command when its opening retries, and keeps the receipt that build wrote when it opens without a retry. An explainer seat the host creates names `seat server`, the plan of the forwarder it is always given; one the host already held records the command its creation recorded, a pre-v2 seat's plain command as `own server`, and without that record `unknown` with `plannedServingReason` and the command asked for in `requestedCommand`. How a thread is served is read from its `server_info`. A receipt for a provider that takes no tool server records the tool server as not applied and names no plan.",
+  "supersedes": [],
+  "title": "Tool-server launch receipts and explainer provenance name the planned serving",
+  "writer": {
+    "at": "2026-12-01T03:36:56+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
+  }
+}

@@ -1,0 +1,301 @@
+{
+  "path": "mcp/src/agents_remember/mcp/seat/wire.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "9772dd5c0d9cb5890b9918bf82ee3488b348eced",
+        "content": "sha256:a175c7c696f1ec35d1bd979b9dcc571332afdd380b6eec147e565595bce323ef",
+        "locator": {
+          "kind": "symbol",
+          "name": "reload_message"
+        }
+      },
+      "id": "RLZ-3NAG4S",
+      "invariant": "INV-QJANTP",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 8, an earlier build after a loss",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Tells the caller that the call was not sent and that the seat must be reloaded.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "9772dd5c0d9cb5890b9918bf82ee3488b348eced",
+        "content": "sha256:8dd4cacd7b2e21d62a99bf91bcde30cc3539a04f073f1d7db05a8013211c4725",
+        "locator": {
+          "kind": "symbol",
+          "name": "restarted_message"
+        }
+      },
+      "id": "RLZ-4FVS2W",
+      "invariant": "INV-R6C4VE",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 4, the call in flight",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "States that the server was lost and restarted and that the call's outcome is not known and it may have run.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "9772dd5c0d9cb5890b9918bf82ee3488b348eced",
+        "content": "sha256:f86f07f7ecc7133995568b937de75e4ce89b70bd9fd1d1bf2a8d70e5f8b9b7d5",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-H1XPS6",
+      "invariant": "INV-GVKHPX",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 1, the forwarder's imports",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Imports only `json`, so the forwarder can load the opening lines and its own error answers by path.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "9772dd5c0d9cb5890b9918bf82ee3488b348eced",
+        "content": "sha256:62910646174fd19de6bb25b9f279cf049e769e9d1577e64fec2ab1c3492495b2",
+        "locator": {
+          "kind": "symbol",
+          "name": "lost_message"
+        }
+      },
+      "id": "RLZ-JJW6C0",
+      "invariant": "INV-R6C4VE",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 4, the call in flight",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "States the same outcome when no server could be restarted, and names the cause.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "9772dd5c0d9cb5890b9918bf82ee3488b348eced",
+        "content": "sha256:76601c20406325cb9f135da9fd76a595273214ffea0065cbfc056c360511e0e1",
+        "locator": {
+          "kind": "symbol",
+          "name": "greeting"
+        }
+      },
+      "id": "RLZ-K480EV",
+      "invariant": "INV-S2G66K",
+      "origin": {
+        "handoffEntry": "bab8f008 (c) 1, the forwarder's binding record",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Carries the binding information in the opening line, unchanged when none is given.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "9772dd5c0d9cb5890b9918bf82ee3488b348eced",
+        "content": "sha256:76601c20406325cb9f135da9fd76a595273214ffea0065cbfc056c360511e0e1",
+        "locator": {
+          "kind": "symbol",
+          "name": "greeting"
+        }
+      },
+      "id": "RLZ-KWV6AR",
+      "invariant": "INV-V4BFZ8",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 8",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Makes the server's first line carry its protocol version, its full source digest and its pid.",
+      "role": "support"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "The module describes the two opening lines, the same frames as stdio afterwards, the join rule and a connection closed before its greeting.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9772dd5c0d9cb5890b9918bf82ee3488b348eced",
+            "content": "sha256:135e16a01eaff58e92854bfe0e62bb0b2d9f377a984a8302dde33a63d66079e0",
+            "locator": {
+              "end": 15,
+              "kind": "line_range",
+              "start": 1
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "10": {
+      "note": "The forwarder reads the greeting line with no length limit.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:df91b23638fa0f88705f8cfcb3e7f9038d7556a34811af9dd18e5099d824d3ef",
+            "locator": {
+              "kind": "symbol",
+              "name": "read_line"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat/forwarder.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "The protocol version, the two words, the opening-line limit, the two opening reasons and the three error codes are fixed constants; the only import is `json`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9772dd5c0d9cb5890b9918bf82ee3488b348eced",
+            "content": "sha256:e2185893bb16079d2adef06406b069aa49c9fe88f41cd5d3e8faf31286963363",
+            "locator": {
+              "kind": "symbol",
+              "name": "PROTOCOL_VERSION"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9772dd5c0d9cb5890b9918bf82ee3488b348eced",
+            "content": "sha256:d0f0dbe2e562753d4e1191afc7e07ba6991e0216550e0b2df9450458ea8bde30",
+            "locator": {
+              "kind": "symbol",
+              "name": "ERROR_SERVER_RESTARTED"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "The greeting carries protocol, digest and pid, and `bindingInfo` when given.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9772dd5c0d9cb5890b9918bf82ee3488b348eced",
+            "content": "sha256:76601c20406325cb9f135da9fd76a595273214ffea0065cbfc056c360511e0e1",
+            "locator": {
+              "kind": "symbol",
+              "name": "greeting"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "The hello carries protocol and the reason, and `lostDigest` when given.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9772dd5c0d9cb5890b9918bf82ee3488b348eced",
+            "content": "sha256:51f402a20d69f2b2ae19627b98875c2e6c5db548037869cd6259eb79ebc72f95",
+            "locator": {
+              "kind": "symbol",
+              "name": "hello"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "An opening line of another kind or without a JSON object is not an opening.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9772dd5c0d9cb5890b9918bf82ee3488b348eced",
+            "content": "sha256:e260ff6defafbe45ae94c3b70acb841a3ac509a8f3564b343579f542836666c0",
+            "locator": {
+              "kind": "symbol",
+              "name": "read_opening"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "6": {
+      "note": "One error answer is one compact JSON-RPC frame.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9772dd5c0d9cb5890b9918bf82ee3488b348eced",
+            "content": "sha256:c3ec944146307b765bbe40c3894f66085c65ee13d0ff7f85ed12ce44e7036039",
+            "locator": {
+              "kind": "symbol",
+              "name": "error_answer"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "7": {
+      "note": "The messages state an unknown outcome for a call in flight and \"not sent\" for a refused call, and ask for a reload for another protocol.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9772dd5c0d9cb5890b9918bf82ee3488b348eced",
+            "content": "sha256:8dd4cacd7b2e21d62a99bf91bcde30cc3539a04f073f1d7db05a8013211c4725",
+            "locator": {
+              "kind": "symbol",
+              "name": "restarted_message"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9772dd5c0d9cb5890b9918bf82ee3488b348eced",
+            "content": "sha256:a175c7c696f1ec35d1bd979b9dcc571332afdd380b6eec147e565595bce323ef",
+            "locator": {
+              "kind": "symbol",
+              "name": "reload_message"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "8": {
+      "note": "The forwarder checks the greeting's protocol and digest and stores its binding summary.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:26c8f2f194a217f4c1f20aa2b4a3976a3f9ec6d3e4fc8a14199b10d0ff7808e9",
+            "locator": {
+              "kind": "symbol",
+              "name": "_greeted"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat/forwarder.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "9": {
+      "note": "The server reads the hello within its time, up to the opening-line limit, and only for this protocol version.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+            "content": "sha256:240a035ced9a0d05f90d2e9ec4c92e164a0f58ea7156b31bdb40d83f365a7c21",
+            "locator": {
+              "kind": "symbol",
+              "name": "_hello"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat_server.py"
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

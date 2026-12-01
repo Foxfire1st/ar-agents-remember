@@ -10,6 +10,23 @@
           "name": "test_discovery_loads_no_implementation_module"
         }
       },
+      "facet": "Discovery on the plain server loads no implementation module.",
+      "id": "PRF-1K8NWR",
+      "invariant": "INV-VC01NK",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 11",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "b5230ea7be518bc42b9b21257d98d0879fe725b4",
+        "content": "sha256:aa9de274d36c42cf54fd8fa63cd4bfff185a14189597d52e48d9de6ab7bd3537",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_discovery_loads_no_implementation_module"
+        }
+      },
       "facet": "A fresh process reaches initialize/tools-list without importing any fixed named implementation module under ordinary, rolebound and explainer discovery profiles.",
       "id": "PRF-DH2X31",
       "invariant": "INV-990KQM",
@@ -33,6 +50,23 @@
       "origin": {
         "handoffEntry": "L183-deferred-discovery-implementation",
         "leaf": "260928-MIK-L183"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "b5230ea7be518bc42b9b21257d98d0879fe725b4",
+        "content": "sha256:85ab4a3a7fd2bfc25ec539d6b13b2465c5607277c4fd7c6090c57d419eeee72a",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_real_command_answers_initialize_and_tools_list"
+        }
+      },
+      "facet": "The plain server's real command answers `initialize` and `tools/list`.",
+      "id": "PRF-MBB1HK",
+      "invariant": "INV-VC01NK",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 11",
+        "leaf": "261112-BUG-L14"
       }
     }
   ],

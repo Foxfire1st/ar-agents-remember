@@ -6,10 +6,15 @@
     ],
     "justification": "Binding server command, source, settings and intake prevents a role writing through another installed AR build."
   },
-  "applicability": "Role launches whose runtime provider accepts tool-server definitions.",
-  "conditions": [],
+  "applicability": "Every role launch through the product's launch call, for each provider the runtime reports.",
+  "conditions": [
+    "The runtime's report of whether a provider accepts tool servers decides; no table per provider takes part.",
+    "The definition stands in the create call under the fixed name `agents-remember-task`.",
+    "The launch writes and reads no harness configuration file, and a provider that takes no tool server gets no alternate configuration."
+  ],
   "exclusions": [
-    "Explicit supportsMcpServers=false withholds the definition and records that limit; no alternate harness configuration is created."
+    "A repeated launch or an adoption of a seat, which sends the definition the seat was created with, also after the launching build changed.",
+    "Tool servers a user registers by hand, which run the plain server."
   ],
   "id": "INV-C8SVFY",
   "origin": {
@@ -23,27 +28,20 @@
     "leaf": "260928-MIK-L90",
     "task": "260928-MIK"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "A launch passes the runtime exactly one tool-server definition for the agent, under the fixed name `agents-remember-task`: the interpreter that runs the launching process, started with `-P -m agents_remember.mcp --config <the settings file the launching process was started with>`; AR writes and reads no harness configuration file.",
+  "statement": "A launch hands every provider that takes a tool server a stdio definition of one form, whose command runs the launching build's forwarder by its file path with only `--seat <agent id>` and `--config <settings file>` (`-I -S <forwarder.py> --seat <agent id> --config <settings file>`); between seats only the agent id and the seat's binding environment differ. A provider that takes none gets no definition.",
   "supersedes": [],
+  "title": "A launch hands every tool-server provider a forwarder definition of one form",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "260928-MIK-L90",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "260928-MIK",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-11-30T22:31:43+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
   }
 }

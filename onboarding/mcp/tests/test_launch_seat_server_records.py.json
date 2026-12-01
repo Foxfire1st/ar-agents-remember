@@ -1,0 +1,209 @@
+{
+  "path": "mcp/tests/test_launch_seat_server_records.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "0363c06f71a2f3e0b3febd1ad50fd762b20a306f",
+        "content": "sha256:91e65ef019479c096f8b58389467671021b89b11685ace6c96dffb790f54cade",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestSeatServerRecords.test_without_proc_the_seat_waits_for_its_forwarder_and_confirms_on_it"
+        }
+      },
+      "facet": "Without /proc, the seat waits for the forwarder's attached record and confirms on it, not on the detached one.",
+      "id": "PRF-3HN614",
+      "invariant": "INV-BT54AJ",
+      "origin": {
+        "handoffEntry": "bab8f008 (c) 2, detached seat-server binding records",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "0363c06f71a2f3e0b3febd1ad50fd762b20a306f",
+        "content": "sha256:86954f92cb0e44d6a2f7748cbfb76a9920f26948420f603a5f1d3fe84c9839fd",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestSeatServerRecords.test_retry_launch_call_rewrites_seat_flag_in_both_forms"
+        }
+      },
+      "facet": "The retried call has the new agent id in --seat <id> and in --seat=<id>, in agentId and in the binding variable, while the saved call keeps its arguments.",
+      "id": "PRF-5A12S3",
+      "invariant": "INV-04TFQ6",
+      "origin": {
+        "handoffEntry": "bab8f008 (b), a retried launch rewrites the seat flag",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "0363c06f71a2f3e0b3febd1ad50fd762b20a306f",
+        "content": "sha256:7331f6e94e448ffc583653439c5b7a5d3a810c8fd7ef672b3b8a606f83a31991",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestSeatServerRecords.test_without_roots_the_seat_waits_for_its_forwarder_and_checks_the_forwarders_parent"
+        }
+      },
+      "facet": "Without harness roots, the seat waits for the forwarder's attached record and checks siblings of the forwarder's parent, leaving detached records out of that check.",
+      "id": "PRF-DMRJWY",
+      "invariant": "INV-BT54AJ",
+      "origin": {
+        "handoffEntry": "bab8f008 (c) 2, detached seat-server binding records",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "0363c06f71a2f3e0b3febd1ad50fd762b20a306f",
+        "content": "sha256:2ab2e47eb4bbcbc3e5629aa7f26cf9696e4444516a1075945ce70719137d70ed",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestSeatServerRecords.test_under_roots_detached_records_neither_confirm_nor_count_against_the_seat"
+        }
+      },
+      "facet": "Under harness roots, the seat server's detached record alone keeps the seat pending, another seat's detached record neither refuses nor counts, and another seat's attached record still refuses.",
+      "id": "PRF-NMAEHQ",
+      "invariant": "INV-BT54AJ",
+      "origin": {
+        "handoffEntry": "bab8f008 (c) 2, detached seat-server binding records",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "0363c06f71a2f3e0b3febd1ad50fd762b20a306f",
+        "content": "sha256:2ab2e47eb4bbcbc3e5629aa7f26cf9696e4444516a1075945ce70719137d70ed",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestSeatServerRecords.test_under_roots_detached_records_neither_confirm_nor_count_against_the_seat"
+        }
+      },
+      "facet": "Launch confirmation under harness roots confirms the seat on the forwarder's attached record.",
+      "id": "PRF-NWDAWN",
+      "invariant": "INV-S2G66K",
+      "origin": {
+        "handoffEntry": "bab8f008 (c) 1, the forwarder's binding record",
+        "leaf": "261112-BUG-L14"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Each record of a case gets a live process of its own.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "0363c06f71a2f3e0b3febd1ad50fd762b20a306f",
+            "content": "sha256:2263a88114b900837be1cdf84f5e4a7203ac4b8dbd837660158314d19114d8e4",
+            "locator": {
+              "kind": "symbol",
+              "name": "_live_pids"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "A retried launch rewrites the agent id, the binding variable and both spellings of the seat argument, and leaves the original call unchanged.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "0363c06f71a2f3e0b3febd1ad50fd762b20a306f",
+            "content": "sha256:86954f92cb0e44d6a2f7748cbfb76a9920f26948420f603a5f1d3fe84c9839fd",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_retry_launch_call_rewrites_seat_flag_in_both_forms"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "Under harness roots a detached record neither confirms nor refuses, the forwarder's record confirms, and another seat's or an unreadable forwarder record refuses.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "0363c06f71a2f3e0b3febd1ad50fd762b20a306f",
+            "content": "sha256:2ab2e47eb4bbcbc3e5629aa7f26cf9696e4444516a1075945ce70719137d70ed",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_under_roots_detached_records_neither_confirm_nor_count_against_the_seat"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "Without harness roots the seat waits for its forwarder, a detached server under the harness parent is no sibling, and another seat's forwarder under the same parent refuses.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "0363c06f71a2f3e0b3febd1ad50fd762b20a306f",
+            "content": "sha256:7331f6e94e448ffc583653439c5b7a5d3a810c8fd7ef672b3b8a606f83a31991",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_without_roots_the_seat_waits_for_its_forwarder_and_checks_the_forwarders_parent"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "5": {
+      "note": "Without `/proc` the detached record alone leaves the seat waiting and the forwarder's record confirms it without an ancestry check.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "0363c06f71a2f3e0b3febd1ad50fd762b20a306f",
+            "content": "sha256:91e65ef019479c096f8b58389467671021b89b11685ace6c96dffb790f54cade",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_without_proc_the_seat_waits_for_its_forwarder_and_confirms_on_it"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "6": {
+      "note": "The shared helper writes the `detached` field into a synthetic binding record.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "2a99132c8ca64b7ab298fbb352987ec1cb07b8f3",
+            "content": "sha256:734e67a89c506664865ea717321dcf2ab194cc6a478255eb76f90045aae714b7",
+            "locator": {
+              "kind": "symbol",
+              "name": "_write_binding_file"
+            },
+            "path": "mcp/tests/test_launch_identity_confirmation.py"
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "7": {
+      "note": "The file is a `unit-regression` member.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7fd8d8711249af360b180fcac924679aadc00c25",
+            "content": "sha256:dba73c33b1ef97984d7eb42e60d0887a954f8bf16e203eaec7b55db7844a1f8a",
+            "locator": {
+              "end": 346,
+              "kind": "line_range",
+              "start": 346
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

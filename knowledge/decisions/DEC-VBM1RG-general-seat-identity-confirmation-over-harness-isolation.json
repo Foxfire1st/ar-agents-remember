@@ -20,7 +20,7 @@
     }
   ],
   "consequences": [
-    "Every eager-harness start pays a bounded server-binding confirmation poll (up to 5.0 s, skipping the legacy 6 s blind sleep on confirmation) and keeps a single automatic retry under the same requestId.",
+    "Every eager-harness start pays a bounded server-binding confirmation poll (up to 5.0 s, skipping the bridge's fixed `TOOL_SERVER_START_MS` pause on confirmation) and keeps a single automatic retry under the same requestId.",
     "Every role seat's opening brief carries the mandatory server_info self-check and IDENTITY MISMATCH: termination rule, and the turn-end plug-in delivers mismatch lines straight to the parent without wake messages.",
     "Hosts without /proc fall back to (agentId, requestId) confirmation without ancestry inspection and disclose ancestrySkippedReason=proc-unavailable in the launch receipt."
   ],
@@ -86,19 +86,19 @@
     "leaf": "261112-BUG-L51",
     "task": "261112-BUG"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-decision/v1",
   "status": "active",
   "supersedes": [],
   "writer": {
-    "at": "2026-11-26T01:02:38+01:00",
+    "at": "2026-12-01T03:36:56+01:00",
     "by": "agent",
     "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L51",
-    "model": "gemini-4-neon-high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
     "role": "curator",
-    "seat": "d3e87258-b65a-5b27-8f60-6c7c0d9e5de1",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
     "task": "261112-BUG"
   }
 }

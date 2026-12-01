@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Realized across the forwarder's join-and-start order, the folder sweep and the server's publication; it prevents two servers for one seat and build, which would split the seat's write lock and add a server's memory."
+  },
+  "applicability": "Forwarders of one seat (agent id and settings file) and one build that look for its server at the same time, in either socket place.",
+  "conditions": [
+    "A forwarder starts a server only under the socket folder's lock, after it looked for the socket again under that lock.",
+    "A server links its socket's path only after it listens."
+  ],
+  "exclusions": [
+    "Threads of two builds, which have one server per build.",
+    "A thread that falls back, which serves itself."
+  ],
+  "id": "INV-W0SB05",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_seat_forwarder_processes.py::test_twenty_threads_that_start_at_once_share_one_server; mcp/tests/test_seat_forwarder_processes.py::test_a_dead_servers_socket_is_replaced_and_its_log_kept_short; mcp/tests/test_seat_forwarder_processes.py::test_what_killed_servers_leave_is_removed_by_the_next_start; mcp/tests/test_seat_folder_bounds.py::test_a_sweep_removes_what_dead_servers_left_and_keeps_what_live_and_starting_ones_use; mcp/tests/test_seat_forwarder_processes.py::test_a_seat_keeps_its_one_server_when_the_runtime_folder_appears"
+      ],
+      "path": "l14-v2-curation"
+    },
+    "handoffEntry": "BUG-R14@v2 rule 2",
+    "leaf": "261112-BUG-L14",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Forwarders of one seat and build that start at the same moment end on exactly one server, because one forwarder at a time starts a server under the socket folder's lock, and a socket file that refuses a connection is removed as a dead server's and is never joined.",
+  "supersedes": [],
+  "title": "Forwarders of one seat and build that start together end on one server",
+  "writer": {
+    "at": "2026-11-30T21:56:49+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "admission": {
+    "criteria": [
+      "joint_guarantee"
+    ],
+    "justification": "The one definition, the kept definition, the socket's name, the start under the folder's lock, the build check, the shared instance, the idle end, the recovery after a loss and the visible fallback each hold one part; only together do they give a seat one server per build that ends with the seat and lets a thread reach its tools again after a loss without a reload of the seat, except when the new server speaks another forwarder protocol."
+  },
+  "guarantee": "Every thread of a seat that the product starts, the explainer seat included, is served by the seat's one tool server for the build the thread reads at its start, except for the short time after the user's runtime folder goes, when the seat can have a second server until the first ends by its idle rule: the thread finds or starts that server without a race, at a place private to the user that no environment variable decides, and the server serves all of the seat's sessions on one instance and ends by itself once the seat has been idle, leaving a bounded folder behind. When that server is lost or cannot be reached, the thread reaches its tools again without a reload of the seat, on a new server of the installed build or, at its start only, on a full server of its own; in mid-session a call that finds no server is answered with an error and the next call tries again, and once the new server speaks another forwarder protocol every later call says to reload the seat. The thread's answers, the list of running servers and the seat-serving record say which way it is served and why, while the receipts name the planned serving.",
+  "id": "FAM-120T9N",
+  "members": [
+    "INV-C8SVFY",
+    "INV-MH04VZ",
+    "INV-W0SB05",
+    "INV-4ZDDA6",
+    "INV-19Y5AJ",
+    "INV-YQV5CY",
+    "INV-VRRSAF",
+    "INV-JSBGXW",
+    "INV-QV56TX",
+    "INV-R6C4VE",
+    "INV-BSWZCR",
+    "INV-MP02G2",
+    "INV-TNKAMP",
+    "INV-NZ0Z70",
+    "INV-85BP34",
+    "INV-FJ1BZ2",
+    "INV-RAA1VA",
+    "INV-V4BFZ8",
+    "INV-H8XBMZ",
+    "INV-QJANTP",
+    "INV-2CGGW5",
+    "INV-KK7SWT",
+    "INV-VXWT7K",
+    "INV-MMN8Z2",
+    "INV-0HBDV3",
+    "INV-X5YYNC",
+    "INV-A5WT5A",
+    "INV-N2WNZM",
+    "INV-GVKHPX"
+  ],
+  "origin": {
+    "handoff": {
+      "path": "l14-v2-curation"
+    },
+    "handoffEntry": "fam-one-seat-server",
+    "leaf": "261112-BUG-L14",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "routes": [
+    "mcp/src/agents_remember/mcp",
+    "mcp/src/agents_remember/cli",
+    "mcp/src/agents_remember/kernel",
+    "mcp/src/agents_remember/serving",
+    "mcp/src/agents_remember/models",
+    "mcp/src/agents_remember/application",
+    "skills/l-01-agent-lifecycles"
+  ],
+  "schema": "ar-family/v1",
+  "title": "A seat's threads share one seat server of their build",
+  "writer": {
+    "at": "2026-12-01T00:40:13+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
+  }
+}

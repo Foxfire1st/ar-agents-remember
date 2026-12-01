@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Realized where the receipt's saved call is run again and where the forwarder names its socket; it prevents a repeat or an adoption from giving a seat a second definition and so a second serving process."
+  },
+  "applicability": "Repeated launches and adoptions of a role seat whose receipt holds its saved launch call.",
+  "conditions": [
+    "The receipt keeps the launch call the seat was created with (`replayRequest`).",
+    "A forwarder names the socket only from the definition's `--seat` and `--config` and from the build it reads at its start."
+  ],
+  "exclusions": [
+    "Threads that start after an installed build change, which join or start that build's server, so the seat has one server per build for a time.",
+    "A receipt without a saved launch call, which the repeat refuses."
+  ],
+  "id": "INV-MH04VZ",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_paseo_launch_outcomes.py::SeatToolServerTests::test_a_repeat_and_an_adoption_hand_the_host_the_first_definition_so_one_server_serves; mcp/tests/test_seat_forwarder_processes.py::test_twenty_threads_that_start_at_once_share_one_server; mcp/tests/test_paseo_tool_server_start.py::RepeatAndAdoptionServingTests::test_a_repeat_and_an_adoption_of_a_served_seat_leave_its_one_serving_process (real forwarders from the definitions the launch route handed the host; one serving process number before and after the repeat or adoption, the launching build changed in between)"
+      ],
+      "path": "l14-v2-curation"
+    },
+    "handoffEntry": "BUG-R14@v2 rule 1, the kept definition",
+    "leaf": "261112-BUG-L14",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "A repeated launch and an adoption of a seat send the host the definition the seat was created with, byte for byte, so every forwarder of the seat names the same socket and the seat keeps one serving process.",
+  "supersedes": [],
+  "title": "A repeated launch or adoption keeps the seat's first tool-server definition",
+  "writer": {
+    "at": "2026-11-30T21:56:49+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
+  }
+}

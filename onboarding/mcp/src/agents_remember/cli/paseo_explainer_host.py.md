@@ -21,35 +21,24 @@ The explainer seat’s adapter to the Paseo host: create or adopt without a firs
 
 Create supplies the capsule as instructions and uses the shared seat policy for the bound task server. Codex receives the full public roster and the four explainer tools. Claude receives `server_info` and the four explainer tools.
 
+The bound task server is the role seats' definition (`tool_server_definition`): this build's seat forwarder. `_ExplainerServerBinding` gives it the explainer seat's agent id as `--seat`, because the explainer seat has no binding of the ordinary kind and its forwarders find its one server under that id.
+
+The seat's provenance records its `toolServer`. For a seat this call created, `_created_tool_server` records the definition it was created with: `plannedServing: "seat server"`, the command, `PYTHONPATH` and the source root. For an adopted seat the host keeps the definition it created the seat with and reports none of it, so this call's definition is not the seat's. `_held_tool_server` takes the command from the seat's own creation provenance: the record this host holds in memory when that record names a command, else the provenance file in the seat's workspace when it names this agent id. A record held after a cancel or a resume of a seat this host did not create names no command and is passed over. The plan is then read from that command with `planned_serving`, and an `unknown` plan carries `plannedServingReason`. Without either record the plan is `unknown`, the reason says that no creation record names the command, and this call's command stands apart as `requestedCommand`.
+
 ## Evidence
 
 
-
 - Fresh create compares reported provider and verifies requested model, effort and features. Adoption reads state without that check. Resume verifies requested model and effort only when the reply includes an agent record. [2]
-
-
-
-
 - A send whose outcome was unknown is reconciled by message id before any resend [5]
 - Cancellation names the exact request and never archives or replaces the seat [6]
-
-
-
-
 - The module the product fetched is preferred over a checkout's, so a package installation's module is handed on. [7]
-
-
-
 - Launch identity values must be nonempty. The browser module is supplied only when available. [1]
-
-
-
-
 - Creation carries the capsule as instructions and grants each seat its provider's tools on its own server. Codex gets the public roster plus the four explainer additions. Claude gets server_info plus those additions. [4]
-
-
-
 - Create and adoption store the normalized host mode separately from the requested choice. A differing or absent report remains observable. [8]
-
-
 - Resume can fill an absent top-level mode key from the agent report while leaving the initial observedChoices.mode intact. [9]
+- The explainer seat's definition is the role seats' forwarder definition, given the seat's agent id. [10]
+- A created seat's provenance records its definition with `plannedServing` `seat server`; an adopted seat's record comes from `_held_tool_server`. [11]
+- An adopted seat's command comes from the held record when it names one, else from the seat's provenance file for the same agent id; without either, the plan is `unknown` with its reason and the requested command apart. [12]
+
+- The adopted-seat tests cover a recorded command of each plan, a missing record, and a seat held after a cancel or a resume. [13]
+- A created seat's arguments are the forwarder isolated with `--seat <agent id>`, and its provenance names that command and the `seat server` plan. [14]

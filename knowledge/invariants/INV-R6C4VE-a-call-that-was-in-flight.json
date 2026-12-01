@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Realized in the forwarder's split of waiting calls and in the wire's messages; it prevents a caller from repeating a write that may have run because an error said that it did not run."
+  },
+  "applicability": "Calls the forwarder had begun to pass to a seat server that was then lost.",
+  "conditions": [
+    "A call is in flight when its frame began before the byte count the lost server's socket had taken."
+  ],
+  "exclusions": [
+    "Calls of which the lost server received no byte, which go to the new server.",
+    "The session's `initialize` while the harness still waits for its answer, which is sent to the new server with the session."
+  ],
+  "id": "INV-R6C4VE",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_seat_forwarder_processes.py::test_a_call_in_flight_when_the_server_dies_says_its_outcome_is_not_known; mcp/tests/test_seat_forwarder_processes.py::test_a_thread_of_the_earlier_build_that_loses_its_server_moves_and_says_so"
+      ],
+      "path": "l14-v2-curation"
+    },
+    "handoffEntry": "BUG-R14@v2 rule 4, the call in flight",
+    "leaf": "261112-BUG-L14",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "A call that was in flight when its seat server died is answered with error -32001, which says that the server was lost and that the call's outcome is not known, and never says that the call did not run.",
+  "supersedes": [],
+  "title": "A call in flight at a server loss is answered as of unknown outcome",
+  "writer": {
+    "at": "2026-11-30T21:56:49+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
+  }
+}

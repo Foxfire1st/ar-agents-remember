@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Realized in the forwarder's loss handling and session replay and in the server's rejoin note; it prevents a server crash or idle exit from costing a seat its tools until a reload."
+  },
+  "applicability": "A forwarder whose seat server closes the connection during a tool session.",
+  "conditions": [
+    "A server of the installed build can be joined or started within the attempt's deadline, 14.5 s after the attempt's start.",
+    "The forwarder replays the harness's `initialize` and `initialized` frames to the new server."
+  ],
+  "exclusions": [
+    "A call in flight at the loss, which is answered with the lost-server error.",
+    "An attempt that fails, after which the forwarder stays and the next call tries again.",
+    "A new server of another forwarder protocol, which the thread cannot use."
+  ],
+  "id": "INV-QV56TX",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_seat_forwarder_processes.py::test_a_server_lost_between_two_calls_costs_no_call; mcp/tests/test_seat_forwarder_parts.py::test_an_opening_that_was_answered_with_an_error_is_not_sent_again; on every harness: BUG-R14@v2 evidence item 7"
+      ],
+      "path": "l14-v2-curation"
+    },
+    "handoffEntry": "BUG-R14@v2 rule 4",
+    "leaf": "261112-BUG-L14",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "When a thread's seat server is lost, its forwarder joins or starts a server of the installed build and opens the tool session again by itself, so the thread's next call is answered without a reload of the seat.",
+  "supersedes": [],
+  "title": "A thread whose seat server is lost reopens its session on a new server",
+  "writer": {
+    "at": "2026-11-30T21:56:49+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
+  }
+}

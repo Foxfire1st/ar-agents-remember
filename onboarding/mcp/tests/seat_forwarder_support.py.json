@@ -1,0 +1,373 @@
+{
+  "path": "mcp/tests/seat_forwarder_support.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "The module states that the forwarder and the server run unchanged and that the launcher replaces the user's socket folder.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9746b6568a59109a63798930bb3cafbb9623fa96",
+            "content": "sha256:72ed1c4900c9fcba83b97f6f3d71e53f789c4f7cb264a91ef7cf740acf724e68",
+            "locator": {
+              "end": 12,
+              "kind": "line_range",
+              "start": 1
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "10": {
+      "note": "A world starts threads, stand-ins and build copies, names sockets and holds the folder's lock.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9746b6568a59109a63798930bb3cafbb9623fa96",
+            "content": "sha256:393dceea4658aba7d02a97fdfa9d6a27552dfd6c14b9326d32322ab27e65405c",
+            "locator": {
+              "kind": "symbol",
+              "name": "thread"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "9746b6568a59109a63798930bb3cafbb9623fa96",
+            "content": "sha256:6753a806d3cb89328a6d8aa59a0e991291d13d3de58f18cf4e6bc851bec807dc",
+            "locator": {
+              "kind": "symbol",
+              "name": "servers_do_not_come_up"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "9746b6568a59109a63798930bb3cafbb9623fa96",
+            "content": "sha256:eb893cbe5d51119b8cb14942f56bf6dca3433130a1bf372814566ec94933ee38",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_copy"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "9746b6568a59109a63798930bb3cafbb9623fa96",
+            "content": "sha256:80492a62631c3da15343c5dcd5c96b7ab801a54478c31e6f15b18d20a22ac4a9",
+            "locator": {
+              "kind": "symbol",
+              "name": "socket_path"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "9746b6568a59109a63798930bb3cafbb9623fa96",
+            "content": "sha256:ca56130f96445d233bd88dc35b75b5c81b31392c6f1378930ed9bc0a4e615bb1",
+            "locator": {
+              "kind": "symbol",
+              "name": "lock_held"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "11": {
+      "note": "A world finds seat servers by command line and reads the running-server records and the seat-serving lines.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9746b6568a59109a63798930bb3cafbb9623fa96",
+            "content": "sha256:a217a37cf2ab3a1cde638e38afc285e74270f933bb5faabeebc5d8da472b5d89",
+            "locator": {
+              "kind": "symbol",
+              "name": "seat_servers"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "9746b6568a59109a63798930bb3cafbb9623fa96",
+            "content": "sha256:259eb8881c22d7e00d6eb4fb2b5db65e3fef87c62dce91970801c8a528908200",
+            "locator": {
+              "kind": "symbol",
+              "name": "records"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "9746b6568a59109a63798930bb3cafbb9623fa96",
+            "content": "sha256:1d06a3d1b712c4fdfca8b9f0d509f0ffa6988d420cb3923341df7c4eb97a7d06",
+            "locator": {
+              "kind": "symbol",
+              "name": "serving_lines"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "12": {
+      "note": "Cleanup kills every forwarder and seen server, closes the pipes last and removes both folders.\n\nAnchor: `close`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9746b6568a59109a63798930bb3cafbb9623fa96",
+            "content": "sha256:6627832ec4c898fc476ce65074dbf4da9da9d2113c34ed29344d31dae49f6916",
+            "locator": {
+              "end": 758,
+              "kind": "line_range",
+              "start": 733
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "13": {
+      "note": "The lifecycle catalog registers the file as permanent `seat-tool-server` support with five exact consumers.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:fc2ecd98734c2ebfd70deeed72520fa4888c3963a6ef10238c587f310d3b3325",
+            "locator": {
+              "end": 5049,
+              "kind": "line_range",
+              "start": 5030
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "The total of a thread is 600 s unless a case is about it, and the forwarder's bound is 15 s.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9746b6568a59109a63798930bb3cafbb9623fa96",
+            "content": "sha256:a6dd39f201efa15239b1d4333f46a74b1e109afdebc221896a72e80e9d3dfae2",
+            "locator": {
+              "kind": "symbol",
+              "name": "LONG_TOTAL"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "9746b6568a59109a63798930bb3cafbb9623fa96",
+            "content": "sha256:e6101fa44395fd53ea42c1dd13bae6053247cf60e7d02eef2fbad22109fec069",
+            "locator": {
+              "kind": "symbol",
+              "name": "BOUND_SECONDS"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "The launcher loads the forwarder by path, replaces the two place functions and applies the `--test-*` arguments before it calls `main`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9746b6568a59109a63798930bb3cafbb9623fa96",
+            "content": "sha256:c174b27ad82016dfe28eb1b77390a7e59e6907898e8af4ce7dc3373939e375b8",
+            "locator": {
+              "kind": "symbol",
+              "name": "LAUNCHER"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "The seat server entry runs with a short idle time, and the stand-in behaves as its first argument says and notes its process id.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9746b6568a59109a63798930bb3cafbb9623fa96",
+            "content": "sha256:53218b712deac1c3e5303b1bc7b809a55a8015cc52a7c1644b9e1957d93bb907",
+            "locator": {
+              "kind": "symbol",
+              "name": "SERVER_WITH_IDLE"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "9746b6568a59109a63798930bb3cafbb9623fa96",
+            "content": "sha256:065c95d81a8d2e8bb1de0242b6588d63931503f0baed91ebf0130fecfc5dc786",
+            "locator": {
+              "kind": "symbol",
+              "name": "SERVER_STAND_IN"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "5": {
+      "note": "A process is alive while any of its threads is not a zombie, and pidfd, state, thread-count and command-line probes read process state.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9746b6568a59109a63798930bb3cafbb9623fa96",
+            "content": "sha256:85e79d55f95d868199e6416d2821fb8da82893abdb42773a29ec6f002dadc74c",
+            "locator": {
+              "kind": "symbol",
+              "name": "alive"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "9746b6568a59109a63798930bb3cafbb9623fa96",
+            "content": "sha256:eb0b0ad740a18623953e8655921fc1ba26132576413b8d599967cad852a4b72a",
+            "locator": {
+              "kind": "symbol",
+              "name": "state_of"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "9746b6568a59109a63798930bb3cafbb9623fa96",
+            "content": "sha256:d543631c0b7b06b0f908ab326f255f8e71450f0b431070b626c746cf15f39403",
+            "locator": {
+              "kind": "symbol",
+              "name": "reaped"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "9746b6568a59109a63798930bb3cafbb9623fa96",
+            "content": "sha256:e04b11a5fd9bfee69907366d9dccdbb112483746696435600d6f999b15a292a5",
+            "locator": {
+              "kind": "symbol",
+              "name": "threads_of"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "9746b6568a59109a63798930bb3cafbb9623fa96",
+            "content": "sha256:a3c08c90ae81ac398171778f9d380d8b2c022d215c200bcb5a870eedebeb49fb",
+            "locator": {
+              "kind": "symbol",
+              "name": "command_of"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "6": {
+      "note": "Connection and unread-byte probes read the kernel's Unix socket diagnostics.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9746b6568a59109a63798930bb3cafbb9623fa96",
+            "content": "sha256:d7af86e03eb66c50345f1dd1f214bd81b7a4a75f1bbd317e8abac1d67bd78559",
+            "locator": {
+              "kind": "symbol",
+              "name": "_unix_streams"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "9746b6568a59109a63798930bb3cafbb9623fa96",
+            "content": "sha256:861668cdd6b368038d2eeb4e117812e69020fa2cdf49fa53e89ec557457f7372",
+            "locator": {
+              "kind": "symbol",
+              "name": "holds_connection"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "9746b6568a59109a63798930bb3cafbb9623fa96",
+            "content": "sha256:b813e0efd0602049d8bf78515320c49ceff32334964f9e6f2a917a33573c5e2a",
+            "locator": {
+              "kind": "symbol",
+              "name": "has_unread_bytes"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "7": {
+      "note": "A launch definition is run through the launcher between the isolated interpreter flags and the forwarder file.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9746b6568a59109a63798930bb3cafbb9623fa96",
+            "content": "sha256:0215d3993bc9adafcb2fcc06dc13eeb222b8c8f740a966841103f8851332ca25",
+            "locator": {
+              "kind": "symbol",
+              "name": "in_private_folder"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "8": {
+      "note": "A thread is a forwarder process with piped standard streams and a frame reader.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9746b6568a59109a63798930bb3cafbb9623fa96",
+            "content": "sha256:0b7ce38061721ed6539f9bf1e04aa8562bda7e28c49511a6705a5236181c2777",
+            "locator": {
+              "kind": "symbol",
+              "name": "Thread"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "9": {
+      "note": "A world creates a settings file, a coordination root and a short socket folder under `/tmp`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9746b6568a59109a63798930bb3cafbb9623fa96",
+            "content": "sha256:9a639887b7c231bd3f00962a094e7734262be4f0e189015251dd836e89a39bb9",
+            "locator": {
+              "kind": "symbol",
+              "name": "SeatWorld"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Realized in the shared digest function and in the serving-build stamp; it prevents a forwarder and a server that read one package from naming two builds."
+  },
+  "applicability": "Every computation of the build's source digest: the serving-build stamp, the installed-build comparison and the forwarder.",
+  "conditions": [
+    "The forwarder loads `kernel/source_digest.py` by its path.",
+    "The digest covers the package's Python files without `__pycache__`."
+  ],
+  "exclusions": [
+    "A digest the forwarder cannot finish before its deadline, which gives no identity, so the thread falls back at its start."
+  ],
+  "id": "INV-H8XBMZ",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_seat_forwarder_parts.py::test_the_build_identity_is_one_rule_with_or_without_the_built_in_hash_module; mcp/tests/test_seat_forwarder_parts.py::test_the_forwarder_loads_the_standard_library_and_five_files_by_path_and_no_thread"
+      ],
+      "path": "l14-v2-curation"
+    },
+    "handoffEntry": "BUG-R14@v2 rule 8, one digest rule",
+    "leaf": "261112-BUG-L14",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The build's identity is computed by one function, `runtime_source_digest` in `kernel/source_digest.py`, which `serving/build_info.py` imports and the forwarder loads by its path, and the function gives the same value with the interpreter's built-in SHA-256 and with `hashlib`.",
+  "supersedes": [],
+  "title": "The build identity is computed by one function, shared with the forwarder",
+  "writer": {
+    "at": "2026-11-30T21:56:49+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
+  }
+}

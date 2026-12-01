@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Proof entries name the reader's descriptor test and the two end-of-output tests, and the rule prevents a stuck reader from holding the harness's pipes or the seat's lock file after the forwarder is done."
+  },
+  "applicability": "Every reader of the build's identity that mcp/seat/children.py::read_identity starts for a seat forwarder, at a thread's start and in each mid-session attempt.",
+  "conditions": [
+    "Before it starts the reader, the process between puts the null device on descriptors 0 to 2 and closes every other descriptor but the answer's pipe and the pipe it waits on, as /proc/self/fd or /dev/fd lists them.",
+    "Where neither listing exists, no reader is started and the start falls back, or the call fails, at once with the stated reason."
+  ],
+  "exclusions": [
+    "The forwarder's own descriptors, which it keeps."
+  ],
+  "id": "INV-N2WNZM",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_seat_forwarder_fallback.py::test_a_build_read_that_never_returns_is_left_at_the_deadline_with_none_of_the_harness_streams (the fallback seen by the deadline; the harness's output ends while a child holding all the stuck reader held still runs); mcp/tests/test_seat_forwarder_processes.py::test_a_calls_attempt_whose_build_read_never_returns_fails_by_its_deadline (the call's error by the attempt's deadline; the same end of output)"
+      ],
+      "path": "l14-v2-curation"
+    },
+    "handoffEntry": "2026-11-23T18:56:21Z",
+    "leaf": "261112-BUG-L14",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The reader detaches its standard input and output with every other inherited descriptor before it reads; with a reader that never returns, the harness sees the fallback or the reconnect failure by the deadline and the end of the forwarder's output once the forwarder is done.",
+  "supersedes": [],
+  "title": "The build reader holds only its answer pipe and the null streams",
+  "writer": {
+    "at": "2026-11-30T21:56:49+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
+  }
+}

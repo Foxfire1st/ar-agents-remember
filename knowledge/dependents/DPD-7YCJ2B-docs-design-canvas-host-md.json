@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "a979bcb27f70afc1850bcca83e4b029b7dae6687",
-    "commit": "970acd0c27cf03760dac70ee1ed426acbea0d1e4",
+    "codeTree": "94f115b3692a1d775ccb4c815b452961df1606b9",
+    "commit": "2a7ee4d8a89ae6015421b5995d00a97fc8d7de66",
     "role": "curator",
-    "statement": "Re-read docs/design/canvas-host.md against BUG-L69 tree a979bcb2 (code 970acd0c, synced with L76 and L78; this leaf's diff is the one reviewed at 834a7f2a, and the document itself is unchanged by L76 and L78): app.py only installs the change-set read pool teardown after the serving lifespan; the canvas host, presenter and explainer routes and their guards are unchanged.",
-    "task": "261112-BUG-L69",
+    "statement": "docs/design/canvas-host.md stands unchanged at code 2a7ee4d8 (tree 94f115b3) and still holds: the canvas host, presenter and explainer routes and their guards are unchanged, as leaf 69 confirmed, and the explainer host's refusals and the recorded mode it cites hold in cli/paseo_explainer_host.py; it does not describe the explainer's tool server or its provenance record.",
+    "task": "261112-BUG-L14",
     "uncommitted": true
   },
   "document": "docs/design/canvas-host.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 13,
+  "revision": 14,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -91,7 +91,7 @@
       "path": "mcp/src/agents_remember/cli/role_instructions.py"
     },
     {
-      "blob": "6b6b5bcc16b8e1f874cae855057079820f53ebaa",
+      "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_explainer_host.py"
     },
@@ -161,14 +161,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-01T00:22:12+01:00",
+    "at": "2026-12-01T04:46:27+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "claude",
-    "leaf": "261112-BUG-L69",
+    "leaf": "261112-BUG-L14",
     "model": "claude-opus-5-5",
     "role": "curator",
-    "seat": "5897bb45-9262-4404-a9e8-5a099f4cf721",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
     "task": "261112-BUG"
   }
 }

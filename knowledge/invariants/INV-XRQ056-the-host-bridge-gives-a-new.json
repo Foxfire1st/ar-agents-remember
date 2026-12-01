@@ -1,0 +1,44 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test"
+    ],
+    "justification": "Guarded by the bridge tests of the pause, the first message and the skip; it gives the tool servers of a harness that starts them lazily a fixed head start before the seat's first turn, and keeps a seat whose bound server was confirmed from pausing at all."
+  },
+  "applicability": "`agent-create` in the host bridge for a new agent with tool servers and a first message.",
+  "conditions": [
+    "The pause is the fixed `TOOL_SERVER_START_MS`, counted from the call's creation or lookup of the agent; the bridge does not wait on the server's answer."
+  ],
+  "exclusions": [
+    "A launch whose bound server the launcher already confirmed, which passes `skipToolServerWait` and has no pause.",
+    "A turn that begins before the server has answered: it has no AR tools at its start and gets them during the turn."
+  ],
+  "id": "INV-XRQ056",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_paseo_bridge_agents.py::AgentCommandScriptTests::test_the_first_message_follows_the_creation_and_goes_to_an_agent_that_has_none; the wait series r2w3 (idle) and r2w3b (eight busy processes), run again by ruling 2026-11-23T15:47:52Z with the same driver, rounds and loads on the frozen clone scratch/worker/1338edc9-7042-4149-b51e-5f75c230df1a/freeze/clone-r2c (tree 32293a4f16b36695c51112e03d27978681da3ee2) and a clean base clone, every tracked file byte-identical before and after (scratch/worker/1338edc9-7042-4149-b51e-5f75c230df1a/r2/series/series-r2.log); the longest first tool list of the candidate 4.488 s; BUG-R14@v2 evidence item 9"
+      ],
+      "path": "l14-v2-curation"
+    },
+    "handoffEntry": "BUG-R14@v2 rule 14, the bridge's wait",
+    "leaf": "261112-BUG-L14",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Before a new agent's first message, the host bridge gives an agent with tool servers the fixed pause `TOOL_SERVER_START_MS`, unless the launcher has confirmed the seat's bound server first and sends `skipToolServerWait`. The pause does not wait on the server: a turn that begins before the server has answered has no AR tools at its start and gets them during the turn.",
+  "supersedes": [],
+  "title": "The host bridge pauses before a new agent's first message unless confirmed",
+  "writer": {
+    "at": "2026-12-01T00:40:13+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
+  }
+}

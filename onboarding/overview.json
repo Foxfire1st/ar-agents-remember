@@ -1255,12 +1255,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "29817af9f5f6940ce1869fe8f36d37dfb2e0572d",
+            "blob": "15731c9d89b37ee2be8cbd513ac3465784e2e4c1",
             "content": "sha256:bbfd1937021076d96de292d1b156ca0ecfcc2ad34b7afac7ab45dbb9ed15bd80",
             "locator": {
-              "end": 109,
+              "end": 120,
               "kind": "line_range",
-              "start": 105
+              "start": 116
             },
             "path": "docs/reference/runtime-layout.md"
           },
@@ -4177,15 +4177,39 @@
       ]
     },
     "360": {
-      "note": "The measurement records spawn-to-initialize/tool-list arrival and environment/load context; no tool invocation or fresh result inferred.",
+      "note": "The measurement records spawn-to-initialize/tool-list arrival for both threads of a seat and environment/load context, and calls `server_info` only after those times to check the route; no fresh result inferred.",
       "targets": [
         {
           "anchor": {
-            "blob": "5dcc55a2ceabc33df376601e4547b0628ce15dd1",
-            "content": "sha256:6281b0b575a3141a9e01dd29bd804acc477d24b3f47b40fd07e3c52aa7c9f622",
+            "blob": "270dc29bfa8e4e6c69760b826abf0ebfc47b84be",
+            "content": "sha256:5fc13eb8310d69d620a7cb44a65f829b28f327a8c53c053c52e03290d4fb1a29",
             "locator": {
               "kind": "symbol",
               "name": "measure"
+            },
+            "path": "scripts/measure-ar-server-start.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "270dc29bfa8e4e6c69760b826abf0ebfc47b84be",
+            "content": "sha256:27bacde157e8e699a059464b05600adf637c68b7b0a9d68eeb5f53b78a23bcf3",
+            "locator": {
+              "kind": "symbol",
+              "name": "start_thread"
+            },
+            "path": "scripts/measure-ar-server-start.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "270dc29bfa8e4e6c69760b826abf0ebfc47b84be",
+            "content": "sha256:b2c161ed60079ba8123b704c773af4a758a4bb0b177a984d9051e1a4fcf12623",
+            "locator": {
+              "kind": "symbol",
+              "name": "thread_route"
             },
             "path": "scripts/measure-ar-server-start.py"
           },
@@ -4448,7 +4472,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5c595a8b6dedb92f1140d6b0b9866c8ac88fb66e",
+            "blob": "eb4bd9d45de56fc73607f6cccbee5d42969e2924",
             "content": "sha256:1556b38430b0b91643d0aca13936052e01cf50233bcb7f447833531577dd9011",
             "locator": {
               "end": 15,
@@ -4461,7 +4485,7 @@
         },
         {
           "anchor": {
-            "blob": "5c595a8b6dedb92f1140d6b0b9866c8ac88fb66e",
+            "blob": "eb4bd9d45de56fc73607f6cccbee5d42969e2924",
             "content": "sha256:c50f9e867d6d8ecfd6d01aba46170a274d11249ebb6817911173b74efc6ebea7",
             "locator": {
               "end": 5111,
@@ -4474,7 +4498,7 @@
         },
         {
           "anchor": {
-            "blob": "5c595a8b6dedb92f1140d6b0b9866c8ac88fb66e",
+            "blob": "eb4bd9d45de56fc73607f6cccbee5d42969e2924",
             "content": "sha256:64d7c18f32e28d717e83fb4725458739aa602cf372efabe5206861527a152c6e",
             "locator": {
               "end": 5398,
@@ -4487,7 +4511,7 @@
         },
         {
           "anchor": {
-            "blob": "5c595a8b6dedb92f1140d6b0b9866c8ac88fb66e",
+            "blob": "eb4bd9d45de56fc73607f6cccbee5d42969e2924",
             "content": "sha256:b2be9a0963c3d515736b3fa6c6d0f7787c9991de763d98e82c80b1f1cae1bf90",
             "locator": {
               "end": 6178,
@@ -4500,8 +4524,8 @@
         },
         {
           "anchor": {
-            "blob": "5c595a8b6dedb92f1140d6b0b9866c8ac88fb66e",
-            "content": "sha256:1db89e3db2aaab6a22298f4025ce0bf2dbc98d7cc5e65667414a955945d1d5b8",
+            "blob": "eb4bd9d45de56fc73607f6cccbee5d42969e2924",
+            "content": "sha256:41c5e3042ae1e9045439837dea72cd3e7f8c3869cabf8874f0e16f2f6ec4dbd1",
             "locator": {
               "end": 6286,
               "kind": "line_range",
@@ -4530,6 +4554,61 @@
               "kind": "file"
             },
             "path": "mcp/test_support/agents_remember_test_support/testing/capsule_budget_d695.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "375": {
+      "note": "The start measurement's plain route runs the full server once per thread for comparison, and the sandbox's `stop` ends the seat servers it proves by command line and socket.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "270dc29bfa8e4e6c69760b826abf0ebfc47b84be",
+            "content": "sha256:d8ea96d0174b2c1f7ec096a8b0ed23b0fd411c07600bbaddc3dc6e4450183676",
+            "locator": {
+              "kind": "symbol",
+              "name": "ROUTES"
+            },
+            "path": "scripts/measure-ar-server-start.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "c559ade315dcfaaafb535386300f527d0b0376ec",
+            "content": "sha256:8f3f6e0a5870320261c305ceb7d507177fc1b8629a280924f568cb2d604f6a5b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_stop_seat_servers"
+            },
+            "path": "scripts/pnt_sandbox/commands.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "270dc29bfa8e4e6c69760b826abf0ebfc47b84be",
+            "content": "sha256:1c16648f051dc4ec8884e7cd59ab6f72ba3bbf143eceb58468b1d295de892c63",
+            "locator": {
+              "end": 32,
+              "kind": "line_range",
+              "start": 14
+            },
+            "path": "scripts/measure-ar-server-start.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "c559ade315dcfaaafb535386300f527d0b0376ec",
+            "content": "sha256:78d2d68b5228bca78ebcc6324e7cb4fb04f50d2c3a738a5a6e0d5fb313955949",
+            "locator": {
+              "end": 12,
+              "kind": "line_range",
+              "start": 1
+            },
+            "path": "scripts/pnt_sandbox/commands.py"
           },
           "kind": "code"
         }
@@ -5093,7 +5172,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "44016dc9a9474a64e3eb33a2b6270c65e4d14c00",
+            "blob": "059b6588fe9f5b3296cdcdf131a59e92578d01f2",
             "content": "sha256:308f05b1e28be7d469487e5ce7a5ce9db966c00eefa50171634d76dfb0fb480a",
             "locator": {
               "end": 12,

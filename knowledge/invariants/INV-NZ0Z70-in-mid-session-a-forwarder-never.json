@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test"
+    ],
+    "justification": "Guarded by process tests; it prevents a thread from silently becoming a full server of its own in mid-session and prevents a refused call from being reported as sent."
+  },
+  "applicability": "A forwarder with an open tool session and no joined server.",
+  "conditions": [
+    "Each call of the harness makes one new attempt, bounded by 14.5 s from the attempt's start.",
+    "A build whose server speaks another forwarder protocol is remembered as unusable."
+  ],
+  "exclusions": [
+    "A forwarder's start, where the fallback applies.",
+    "Notices and answers of the harness, which go nowhere while no server is joined."
+  ],
+  "id": "INV-NZ0Z70",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_seat_forwarder_processes.py::test_a_thread_stays_when_its_new_server_fails_and_says_its_move_at_the_call_that_succeeds; mcp/tests/test_seat_forwarder_processes.py::test_a_thread_whose_new_server_speaks_another_protocol_is_told_to_reload_the_seat"
+      ],
+      "path": "l14-v2-curation"
+    },
+    "handoffEntry": "BUG-R14@v2 rule 5, in mid-session",
+    "leaf": "261112-BUG-L14",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "In mid-session a forwarder never falls back: a call that finds no reachable server is answered with an error that names the cause and says that the call was not sent, and each later call makes a new attempt of at most 15 s.",
+  "supersedes": [],
+  "title": "In mid-session a forwarder never falls back and refuses unsent calls",
+  "writer": {
+    "at": "2026-11-30T21:56:49+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
+  }
+}

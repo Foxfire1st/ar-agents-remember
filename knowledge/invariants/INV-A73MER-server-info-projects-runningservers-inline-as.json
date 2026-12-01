@@ -6,12 +6,15 @@
     ],
     "justification": "Guarded by test_server_info_compacts_large_running_servers_and_retains_full_list_in_log and prevents large running-server fleets from overflowing the inline server_info answer and dropping checkoutBinding, openUserSettings, or agentBinding."
   },
-  "applicability": "Every MCP server_info tool answer built by mcp/tools/core.py::server_info_payload.",
+  "applicability": "Every server_info answer built by mcp/tools/core.py::server_info_payload, in each of the three ways of serving: own server, seat server and fallback.",
   "conditions": [
-    "The running-server registry returns zero or more live server records."
+    "Each process registers in the running-server registry under the role of its way of serving: mcp for an own server, mcp-seat for a seat server and mcp-fallback for a forwarder that fell back.",
+    "The answer carries the caller's binding (toolServer and agentBinding) when the answering server was started with an agent binding.",
+    "A recent entry carries loadedDigest and state only where the server's record has them."
   ],
   "exclusions": [
-    "The full validated ServerInfoResponse persisted in the daily tool log."
+    "The full validated ServerInfoResponse in the call's log record, which lists every live running server whole.",
+    "runtime_install's answer, whose runningServers field is not projected by this summary."
   ],
   "id": "INV-A73MER",
   "origin": {
@@ -25,20 +28,20 @@
     "leaf": "261125-DEP-L5",
     "task": "261125-DEP"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "server_info projects runningServers inline as a compact summary holding count, staleCount, roles, and at most five recent entries while retaining the full runningServers list in the validated payload and daily tool log.",
+  "statement": "`server_info` answers with the line's compact running-servers summary (count, staleCount, the count per role and the newest five entries with pid, role, loadedDigest, startedAt and state) and keeps `serving` and the caller's binding in every way of serving, while the call's detail record lists every live running server whole, a seat server under `mcp-seat` and a thread that fell back under `mcp-fallback`.",
   "supersedes": [],
-  "title": "server_info compacts runningServers inline while logging full list",
+  "title": "server_info keeps serving inline and compacts runningServers by role",
   "writer": {
-    "at": "2026-11-28T13:45:45+01:00",
+    "at": "2026-11-30T21:56:49+01:00",
     "by": "agent",
     "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261125-DEP-L5",
-    "model": "gemini-4-neon-high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
     "role": "curator",
-    "seat": "1345d655-dba6-5cae-8bd2-12bc88257e85",
-    "task": "261125-DEP"
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
   }
 }

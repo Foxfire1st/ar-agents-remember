@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Realized in the forwarder's fallback and in the seat server's settings check; it prevents a harness start from hanging on a tool server that can never answer."
+  },
+  "applicability": "A forwarder that cannot reach or start its seat's server and falls back, when the full tool server then cannot run either.",
+  "conditions": [
+    "When the fallback's own `execv` fails, both causes go to standard error; when the full server starts and fails on its settings, only its own error goes there and the seat's causes are in the seat's log."
+  ],
+  "exclusions": [
+    "A plain server that starts and fails later, which the harness sees as any tool server's failure."
+  ],
+  "id": "INV-TNKAMP",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_seat_forwarder_fallback.py::test_a_thread_whose_settings_cannot_be_read_fails_cleanly; mcp/tests/test_seat_forwarder_fallback.py::test_a_thread_whose_interpreter_cannot_be_started_ends_at_once_with_both_causes",
+        "mcp/tests/test_seat_forwarder_fallback.py::test_a_thread_whose_settings_cannot_be_read_fails_cleanly; mcp/tests/test_seat_forwarder_fallback.py::test_a_thread_whose_interpreter_cannot_be_started_ends_at_once_with_both_causes (settings: the plain server's own error on standard error and two `seat server:` lines in the seat's log; interpreter: both causes on standard error)"
+      ],
+      "path": "l14-v2-curation"
+    },
+    "handoffEntry": "BUG-R14@v2 rule 5, a failed start",
+    "leaf": "261112-BUG-L14",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Where the full tool server cannot run either, the forwarder's process ends with a non-zero code, so the harness sees a failed tool server and no start hangs. When the fallback's own `execv` fails, the forwarder states both causes, the seat's and the exec's, on standard error. When the full tool server starts and then fails, for example on settings it cannot read, it states only its own error, and the seat servers tried first have written theirs to the seat's log in the socket folder.",
+  "supersedes": [],
+  "title": "A thread whose full tool server cannot run either fails without a hang",
+  "writer": {
+    "at": "2026-11-30T22:31:43+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
+  }
+}

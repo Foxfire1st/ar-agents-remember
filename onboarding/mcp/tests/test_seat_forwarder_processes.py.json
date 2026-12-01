@@ -1,0 +1,826 @@
+{
+  "path": "mcp/tests/test_seat_forwarder_processes.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+        "content": "sha256:47255556f3c2ac7af6c9eb93df222ac7a032e3c4d90eb05fee01d808ee2f0145",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_thread_started_after_a_build_change_gets_a_server_of_the_new_build"
+        }
+      },
+      "facet": "A thread started after a build change, also from the definition saved before it, is served by a server of the new build.",
+      "id": "PRF-05KMNE",
+      "invariant": "INV-V4BFZ8",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 8",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+        "content": "sha256:ace7eef344515c63337137c22a58246f62107012b8ad5d616acbb2c07653479c",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_forwarder_writes_refreshes_and_cleans_binding_record_while_seat_server_marks_detached"
+        }
+      },
+      "facet": "With real processes, the forwarder writes, refreshes and removes its own record while the seat server's record is marked detached.",
+      "id": "PRF-0WA1KA",
+      "invariant": "INV-S2G66K",
+      "origin": {
+        "handoffEntry": "bab8f008 (c) 1, the forwarder's binding record",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+        "content": "sha256:1b02c67d7c3c842fbc3467e340c7c6b7d712665e4beb8e245f37c3ca5f9206de",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_calls_attempt_whose_build_read_never_returns_fails_by_its_deadline"
+        }
+      },
+      "facet": "With real processes, a call whose attempt's build read never returns fails by the attempt's deadline.",
+      "id": "PRF-2925AX",
+      "invariant": "INV-X5YYNC",
+      "origin": {
+        "handoffEntry": "2026-11-23T02:17:08Z (1)",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+        "content": "sha256:5b65a7981dd1b869a3142612bd8fa3414d9e7d537338f869f0a97383876d0134",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_call_in_flight_when_the_server_dies_says_its_outcome_is_not_known"
+        }
+      },
+      "facet": "A call in flight when its server dies is answered with -32001 and a message that its outcome is not known.",
+      "id": "PRF-2T49PJ",
+      "invariant": "INV-R6C4VE",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 4, the call in flight",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+        "content": "sha256:1b02c67d7c3c842fbc3467e340c7c6b7d712665e4beb8e245f37c3ca5f9206de",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_calls_attempt_whose_build_read_never_returns_fails_by_its_deadline"
+        }
+      },
+      "facet": "With a reader that never returns in mid-session, the call's error comes by the attempt's deadline and the harness sees the end of the forwarder's output.",
+      "id": "PRF-53E38M",
+      "invariant": "INV-N2WNZM",
+      "origin": {
+        "handoffEntry": "2026-11-23T18:56:21Z",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+        "content": "sha256:47255556f3c2ac7af6c9eb93df222ac7a032e3c4d90eb05fee01d808ee2f0145",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_thread_started_after_a_build_change_gets_a_server_of_the_new_build"
+        }
+      },
+      "facet": "After a build change, the earlier build's seat server is listed with the reconnect remedy.",
+      "id": "PRF-7ZNJRC",
+      "invariant": "INV-DGTQG6",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 9, the advice to reconnect",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+        "content": "sha256:11031e47e2744bdc0dc65fd5efab7ca708ceeed878dc9c42fcf604e08f5e2fb2",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_seat_keeps_its_one_server_when_the_runtime_folder_appears"
+        }
+      },
+      "facet": "A server started in the second place is joined after the runtime folder appears, and no second server is started.",
+      "id": "PRF-8EB14Z",
+      "invariant": "INV-W0SB05",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 2",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+        "content": "sha256:5f592aef599c73d9b4a5ba7c04b649ffd3555b3d853a6f50d8355c940cadb78e",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_what_killed_servers_leave_is_removed_by_the_next_start"
+        }
+      },
+      "facet": "What killed servers left is removed by the next start.",
+      "id": "PRF-97FVRQ",
+      "invariant": "INV-JSBGXW",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 3, the files on disk",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+        "content": "sha256:5f592aef599c73d9b4a5ba7c04b649ffd3555b3d853a6f50d8355c940cadb78e",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_what_killed_servers_leave_is_removed_by_the_next_start"
+        }
+      },
+      "facet": "Real forwarders of two or six seats leave a socket and a log per seat, so none of those seats shares a socket, and the next start leaves only its own socket with the log named after it, the folder's lock and the crash log.",
+      "id": "PRF-99TGQW",
+      "invariant": "INV-RAA1VA",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 7, the socket's name",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+        "content": "sha256:916d1ada35a6a5668eb9d483f6f56c0bd4092b4c42396138668d051e90c9d12f",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_twenty_threads_that_start_at_once_share_one_server"
+        }
+      },
+      "facet": "Forwarders started from one definition end on one serving process.",
+      "id": "PRF-9CE2MC",
+      "invariant": "INV-MH04VZ",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 1, the kept definition",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+        "content": "sha256:cd097aa694f11e7c76dc5a22bd19d53c03023cbcf2ef6b2d23688cb1fa4c0f42",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_server_asked_to_end_leaves_as_an_idle_one_does"
+        }
+      },
+      "facet": "A real seat server's socket has mode 0600.",
+      "id": "PRF-ARNWR0",
+      "invariant": "INV-85BP34",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 6",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+        "content": "sha256:916d1ada35a6a5668eb9d483f6f56c0bd4092b4c42396138668d051e90c9d12f",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_twenty_threads_that_start_at_once_share_one_server"
+        }
+      },
+      "facet": "Twenty forwarders of one seat started at once end on exactly one seat server.",
+      "id": "PRF-BVDQV3",
+      "invariant": "INV-W0SB05",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 2",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+        "content": "sha256:bff228b45324f0562d2cec0bf7d9908b68c246f50746633a6c24a0dc903ca0d5",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_dead_servers_socket_is_replaced_and_its_log_kept_short"
+        }
+      },
+      "facet": "A socket file left by a dead server does not block a start and is replaced by the new server's socket.",
+      "id": "PRF-BXFBAY",
+      "invariant": "INV-W0SB05",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 2",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+        "content": "sha256:47255556f3c2ac7af6c9eb93df222ac7a032e3c4d90eb05fee01d808ee2f0145",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_thread_started_after_a_build_change_gets_a_server_of_the_new_build"
+        }
+      },
+      "facet": "After a build change the list holds one `mcp-seat` entry per seat and build.",
+      "id": "PRF-C1TJRT",
+      "invariant": "INV-KK7SWT",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 9, server_info and the list of running servers",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+        "content": "sha256:1f96bbb32724427b3c7b37de2571f7801b51bdea78899f0a44dc04c6cafad1f4",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_thread_of_the_earlier_build_that_loses_its_server_moves_and_says_so"
+        }
+      },
+      "facet": "A thread of the earlier build that loses its server moves to the installed build, names the other build in the lost call's error, sends `notifications/tools/list_changed` and writes a line to the seat-serving file.",
+      "id": "PRF-CMWRKC",
+      "invariant": "INV-QJANTP",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 8, an earlier build after a loss",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+        "content": "sha256:9811d5027c2b042ef58f03f9e8952dfc7a3e8e7952ee003f3c92aedf677f3e98",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_thread_stays_when_its_new_server_fails_and_says_its_move_at_the_call_that_succeeds"
+        }
+      },
+      "facet": "A thread whose new server fails stays a forwarder, refuses the call with its cause and reaches a server at a later call.",
+      "id": "PRF-DS8R6P",
+      "invariant": "INV-NZ0Z70",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 5, in mid-session",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+        "content": "sha256:e2233d1f7a93e208195526094d8e7bf94b18addf1d8eacd67e1df7e7c0c05ae0",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_thread_whose_new_server_speaks_another_protocol_is_told_to_reload_the_seat"
+        }
+      },
+      "facet": "A thread whose new server speaks another protocol answers each later call with the advice to reload the seat.",
+      "id": "PRF-E63TCQ",
+      "invariant": "INV-NZ0Z70",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 5, in mid-session",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+        "content": "sha256:9811d5027c2b042ef58f03f9e8952dfc7a3e8e7952ee003f3c92aedf677f3e98",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_thread_stays_when_its_new_server_fails_and_says_its_move_at_the_call_that_succeeds"
+        }
+      },
+      "facet": "A failed attempt says nothing; the move is said at the call that succeeds.",
+      "id": "PRF-HM1FFN",
+      "invariant": "INV-QJANTP",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 8, an earlier build after a loss",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+        "content": "sha256:916d1ada35a6a5668eb9d483f6f56c0bd4092b4c42396138668d051e90c9d12f",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_twenty_threads_that_start_at_once_share_one_server"
+        }
+      },
+      "facet": "With real processes, twenty threads of one seat share one seat server, which the answer's summary counts once under mcp-seat and names in recent.",
+      "id": "PRF-KF2J7M",
+      "invariant": "INV-A73MER",
+      "origin": {
+        "handoffEntry": "2026-11-30 sync onto 757ddbffc, server_info running servers",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+        "content": "sha256:cd097aa694f11e7c76dc5a22bd19d53c03023cbcf2ef6b2d23688cb1fa4c0f42",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_server_asked_to_end_leaves_as_an_idle_one_does"
+        }
+      },
+      "facet": "A server asked to end leaves by the same path as an idle one.",
+      "id": "PRF-MT4GB2",
+      "invariant": "INV-YQV5CY",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 3, the idle end",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+        "content": "sha256:916d1ada35a6a5668eb9d483f6f56c0bd4092b4c42396138668d051e90c9d12f",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_twenty_threads_that_start_at_once_share_one_server"
+        }
+      },
+      "facet": "All threads of the seat are sessions of one server process.",
+      "id": "PRF-NBHVJF",
+      "invariant": "INV-19Y5AJ",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 3, one instance",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+        "content": "sha256:5f592aef599c73d9b4a5ba7c04b649ffd3555b3d853a6f50d8355c940cadb78e",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_what_killed_servers_leave_is_removed_by_the_next_start"
+        }
+      },
+      "facet": "The next start removes what killed servers left, so their sockets are never joined.",
+      "id": "PRF-P3MR56",
+      "invariant": "INV-W0SB05",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 2",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+        "content": "sha256:5efd4f52daf2ada1ef3b9f93f484827452fefa587d682b964664158e60ae6671",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_thread_that_arrives_while_the_server_ends_is_served_and_loses_nothing"
+        }
+      },
+      "facet": "A thread that arrives while its server ends is served by a new server and loses no call.",
+      "id": "PRF-PEWP7F",
+      "invariant": "INV-VRRSAF",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 3, a connection while the server ends",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+        "content": "sha256:e2233d1f7a93e208195526094d8e7bf94b18addf1d8eacd67e1df7e7c0c05ae0",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_thread_whose_new_server_speaks_another_protocol_is_told_to_reload_the_seat"
+        }
+      },
+      "facet": "A new server of another protocol makes every later call say to reload the seat.",
+      "id": "PRF-PGJNAY",
+      "invariant": "INV-QJANTP",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 8, an earlier build after a loss",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+        "content": "sha256:7410f799c736fe3dd587cf565d687885bb674a8e868ff199071bb4cc087e555a",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_server_lost_between_two_calls_costs_no_call"
+        }
+      },
+      "facet": "A server killed between two calls costs no call: the next call is answered by a new server without a reload.",
+      "id": "PRF-PY1KQ7",
+      "invariant": "INV-QV56TX",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 4",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+        "content": "sha256:11031e47e2744bdc0dc65fd5efab7ca708ceeed878dc9c42fcf604e08f5e2fb2",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_seat_keeps_its_one_server_when_the_runtime_folder_appears"
+        }
+      },
+      "facet": "A seat whose server started under /tmp keeps that one server after the runtime folder appears: the next thread joins it.",
+      "id": "PRF-SJ1Y6T",
+      "invariant": "INV-A5WT5A",
+      "origin": {
+        "handoffEntry": "2026-11-23T15:47:52Z (1)",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+        "content": "sha256:916d1ada35a6a5668eb9d483f6f56c0bd4092b4c42396138668d051e90c9d12f",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_twenty_threads_that_start_at_once_share_one_server"
+        }
+      },
+      "facet": "Every thread's `server_info` names the way `seat server` and the one serving process, and the list holds one `mcp-seat` entry.",
+      "id": "PRF-T36CT2",
+      "invariant": "INV-KK7SWT",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 9, server_info and the list of running servers",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+        "content": "sha256:989ddc0c103d66eb740a3fbc37624b4b4ba3403d2529f4d4b80f033ebcfd2203",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_server_ends_after_its_idle_time_and_leaves_nothing"
+        }
+      },
+      "facet": "A real seat server ends after its idle time, and its socket path and its entry in the list of running servers are gone.",
+      "id": "PRF-TVWRER",
+      "invariant": "INV-YQV5CY",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 3, the idle end",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+        "content": "sha256:1f96bbb32724427b3c7b37de2571f7801b51bdea78899f0a44dc04c6cafad1f4",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_thread_of_the_earlier_build_that_loses_its_server_moves_and_says_so"
+        }
+      },
+      "facet": "After a loss onto another build, the call in flight gets the same error code with the other build named.",
+      "id": "PRF-VYHPNS",
+      "invariant": "INV-R6C4VE",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 4, the call in flight",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+        "content": "sha256:84a945c602b795d393b35b944d67eb9ecbf8d7879c8632afa961c9963971d273",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_seat_whose_runtime_folder_goes_has_two_servers_until_the_first_has_ended"
+        }
+      },
+      "facet": "When the runtime folder goes, a thread that starts afterwards starts a server under /tmp, and the seat has two servers until the first ends by its idle rule.",
+      "id": "PRF-XT348H",
+      "invariant": "INV-A5WT5A",
+      "origin": {
+        "handoffEntry": "2026-11-23T15:47:52Z (1)",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+        "content": "sha256:bff228b45324f0562d2cec0bf7d9908b68c246f50746633a6c24a0dc903ca0d5",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_dead_servers_socket_is_replaced_and_its_log_kept_short"
+        }
+      },
+      "facet": "A dead server's log is kept short when its socket is replaced.",
+      "id": "PRF-ZT931N",
+      "invariant": "INV-JSBGXW",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 3, the files on disk",
+        "leaf": "261112-BUG-L14"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "A call is made to be in flight by stopping the server and waiting for unread bytes before the kill.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+            "content": "sha256:b686ee6c06678accad8bc3eaecd2d5374ce80003fae9b6affe2b7a4160d723a8",
+            "locator": {
+              "kind": "symbol",
+              "name": "_a_call_in_flight_then_the_server_dies"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "10": {
+      "note": "A server asked to end with `SIGTERM` leaves as an idle one does, and its socket has mode 0600.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+            "content": "sha256:cd097aa694f11e7c76dc5a22bd19d53c03023cbcf2ef6b2d23688cb1fa4c0f42",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_server_asked_to_end_leaves_as_an_idle_one_does"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "11": {
+      "note": "A thread that arrives while the server ends is served by the next server and loses nothing.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+            "content": "sha256:5efd4f52daf2ada1ef3b9f93f484827452fefa587d682b964664158e60ae6671",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_thread_that_arrives_while_the_server_ends_is_served_and_loses_nothing"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "12": {
+      "note": "What two and six killed servers leave is removed by the next start.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+            "content": "sha256:5f592aef599c73d9b4a5ba7c04b649ffd3555b3d853a6f50d8355c940cadb78e",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_what_killed_servers_leave_is_removed_by_the_next_start"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "13": {
+      "note": "A thread started after a build change gets a server of the new build, and the earlier server is listed stale with the reconnect remedy.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+            "content": "sha256:47255556f3c2ac7af6c9eb93df222ac7a032e3c4d90eb05fee01d808ee2f0145",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_thread_started_after_a_build_change_gets_a_server_of_the_new_build"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "14": {
+      "note": "A thread of the earlier build that loses its server moves to the installed build and says so.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+            "content": "sha256:1f96bbb32724427b3c7b37de2571f7801b51bdea78899f0a44dc04c6cafad1f4",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_thread_of_the_earlier_build_that_loses_its_server_moves_and_says_so"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "15": {
+      "note": "A new server of another protocol makes every later call tell the harness to reload the seat.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+            "content": "sha256:e2233d1f7a93e208195526094d8e7bf94b18addf1d8eacd67e1df7e7c0c05ae0",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_thread_whose_new_server_speaks_another_protocol_is_told_to_reload_the_seat"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "16": {
+      "note": "A thread stays when its new server fails and reports its move at the call that succeeds.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+            "content": "sha256:9811d5027c2b042ef58f03f9e8952dfc7a3e8e7952ee003f3c92aedf677f3e98",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_thread_stays_when_its_new_server_fails_and_says_its_move_at_the_call_that_succeeds"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "17": {
+      "note": "The forwarder writes, rewrites and removes its attached record while the seat server's record is detached.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+            "content": "sha256:ace7eef344515c63337137c22a58246f62107012b8ad5d616acbb2c07653479c",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_forwarder_writes_refreshes_and_cleans_binding_record_while_seat_server_marks_detached"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "18": {
+      "note": "The file is an `integration` member.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7fd8d8711249af360b180fcac924679aadc00c25",
+            "content": "sha256:45806b33ae9e9edbe688de3481d19d69154e22f5c2081a69f5bb69be671d5be3",
+            "locator": {
+              "end": 828,
+              "kind": "line_range",
+              "start": 828
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "Twenty threads that start at once share one server, one socket and one `mcp-seat` entry.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+            "content": "sha256:916d1ada35a6a5668eb9d483f6f56c0bd4092b4c42396138668d051e90c9d12f",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_twenty_threads_that_start_at_once_share_one_server"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "A seat keeps its one server when the runtime folder appears.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+            "content": "sha256:11031e47e2744bdc0dc65fd5efab7ca708ceeed878dc9c42fcf604e08f5e2fb2",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_seat_keeps_its_one_server_when_the_runtime_folder_appears"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "A seat whose runtime folder goes has two servers until each ends by its idle rule.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+            "content": "sha256:84a945c602b795d393b35b944d67eb9ecbf8d7879c8632afa961c9963971d273",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_seat_whose_runtime_folder_goes_has_two_servers_until_the_first_has_ended"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "5": {
+      "note": "An open session keeps the server, and after its close the server ends and leaves only the lock.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+            "content": "sha256:989ddc0c103d66eb740a3fbc37624b4b4ba3403d2529f4d4b80f033ebcfd2203",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_server_ends_after_its_idle_time_and_leaves_nothing"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "6": {
+      "note": "A dead server's socket is replaced and the crash log stays within 256 KiB.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+            "content": "sha256:bff228b45324f0562d2cec0bf7d9908b68c246f50746633a6c24a0dc903ca0d5",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_dead_servers_socket_is_replaced_and_its_log_kept_short"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "7": {
+      "note": "A server lost between two calls costs no call and leaves one seat-serving line.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+            "content": "sha256:7410f799c736fe3dd587cf565d687885bb674a8e868ff199071bb4cc087e555a",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_server_lost_between_two_calls_costs_no_call"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "8": {
+      "note": "A call's attempt whose build read never returns fails within 15 s and starts no server.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+            "content": "sha256:1b02c67d7c3c842fbc3467e340c7c6b7d712665e4beb8e245f37c3ca5f9206de",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_calls_attempt_whose_build_read_never_returns_fails_by_its_deadline"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "9": {
+      "note": "A call in flight when the server dies says its outcome is not known.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c3cfdff29b87241660a727caaead8f395ffaa3e7",
+            "content": "sha256:5b65a7981dd1b869a3142612bd8fa3414d9e7d537338f869f0a97383876d0134",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_call_in_flight_when_the_server_dies_says_its_outcome_is_not_known"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}
