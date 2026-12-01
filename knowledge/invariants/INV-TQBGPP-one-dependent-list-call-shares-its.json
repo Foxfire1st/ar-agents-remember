@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Eager per-dependent version reads, unshared caches, or conflating absent confirmation provenance with the selected tree cause redundant Git/TOML reads or wrong provenance lookups, and are guarded by deterministic spy tests."
+  },
+  "applicability": "Every dependent_list call and direct _Observe or _moving_commit invocation in marks.py.",
+  "conditions": [
+    "One per-call cache dict shares canonical (path, canonical anchor JSON) observations, product-version lookups, selected-commit resolution, and path moving-commit lookups across all dependents evaluated in the call.",
+    "_file_link_moved returns early on observed == link.blob and _confirmed_version returns None when confirmed_revision is None before reading mcp/pyproject.toml.",
+    "All new fields on _Observe and cache parameters on _moving_commit remain optional with safe defaults."
+  ],
+  "exclusions": [
+    "Process-global cross-call caching; every new cache bucket lives only for one read call.",
+    "Alteration of INV-VBGXFE exact complete-token product-version substitution semantics."
+  ],
+  "id": "INV-TQBGPP",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_knowledge_read_fast_dependent.py::test_compact_rows_are_identical_with_and_without_moving_commit_history; mcp/tests/test_knowledge_read_fast_dependent.py::test_an_unconfirmed_file_link_is_stale_without_a_version_read; mcp/tests/test_knowledge_read_fast_dependent.py::test_current_file_links_read_no_product_version_and_a_version_only_change_does; mcp/tests/test_knowledge_read_fast_dependent.py::test_selected_commit_is_read_once_for_two_stale_files"
+      ],
+      "path": "curator-handoff-261130-FEA-L2.json"
+    },
+    "handoffEntry": "FEA-R02@v1 item 3",
+    "leaf": "261130-FEA-L2",
+    "task": "261130-FEA"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "One dependent_list call shares its anchor, product-version, selected-commit and moving-commit answers across every dependent, reads the confirmed product version only when a file blob actually changed, and leaves every new observation field and cache parameter optional with a safe default.",
+  "supersedes": [],
+  "title": "dependent_list shares per-call caches and reads product versions lazily",
+  "writer": {
+    "at": "2026-12-01T14:46:34+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261130-FEA-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "86a5a3a0-b176-407a-ad18-94a22d4aedee",
+    "task": "261130-FEA"
+  }
+}

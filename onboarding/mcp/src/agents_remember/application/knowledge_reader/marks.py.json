@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "e847930d44b35a21df3ab12eb97a23fce9ee5561",
-        "content": "sha256:11dfb5b83ffca0d6a81454454e2b5fb17581d75518ba70bf0b1d5dc83ba92e41",
+        "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
+        "content": "sha256:08169f5309bdf6366493ec0c5195a9473a094be7643ef47c4f68a2b69a5e3a67",
         "locator": {
           "kind": "symbol",
           "name": "weakness_list"
@@ -21,7 +21,43 @@
     },
     {
       "anchor": {
-        "blob": "e847930d44b35a21df3ab12eb97a23fce9ee5561",
+        "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
+        "content": "sha256:08169f5309bdf6366493ec0c5195a9473a094be7643ef47c4f68a2b69a5e3a67",
+        "locator": {
+          "kind": "symbol",
+          "name": "weakness_list"
+        }
+      },
+      "id": "RLZ-0WA0AT",
+      "invariant": "INV-AZM0WS",
+      "origin": {
+        "handoffEntry": "FEA-R02@v1 item 2",
+        "leaf": "261130-FEA-L2"
+      },
+      "rationale": "Opens the selection code tree once per call before observing any weakness anchor.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
+        "content": "sha256:507f44c46311f8ed58f272710b9a5b3b29df44b4bc8a3ac1fd15a4e1c29effd1",
+        "locator": {
+          "kind": "symbol",
+          "name": "_moving_commit"
+        }
+      },
+      "id": "RLZ-1V26CC",
+      "invariant": "INV-TQBGPP",
+      "origin": {
+        "handoffEntry": "FEA-R02@v1 item 3",
+        "leaf": "261130-FEA-L2"
+      },
+      "rationale": "Reads a path's moving commit once per call and remembers the answer for every later dependent at the same path.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
         "content": "sha256:4fab0b18db21d6bf2626c07259db8fc0cac131f586a6ac582272e5d78905e413",
         "locator": {
           "kind": "symbol",
@@ -39,8 +75,8 @@
     },
     {
       "anchor": {
-        "blob": "e847930d44b35a21df3ab12eb97a23fce9ee5561",
-        "content": "sha256:11dfb5b83ffca0d6a81454454e2b5fb17581d75518ba70bf0b1d5dc83ba92e41",
+        "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
+        "content": "sha256:08169f5309bdf6366493ec0c5195a9473a094be7643ef47c4f68a2b69a5e3a67",
         "locator": {
           "kind": "symbol",
           "name": "weakness_list"
@@ -57,7 +93,43 @@
     },
     {
       "anchor": {
-        "blob": "e847930d44b35a21df3ab12eb97a23fce9ee5561",
+        "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
+        "content": "sha256:b4220c025c9fc0d1b9843a68a32e9e298cf131a89ac69e600cdc06fc2aaa3d26",
+        "locator": {
+          "kind": "symbol",
+          "name": "_file_link_moved"
+        }
+      },
+      "id": "RLZ-5S12K0",
+      "invariant": "INV-TQBGPP",
+      "origin": {
+        "handoffEntry": "FEA-R02@v1 item 3",
+        "leaf": "261130-FEA-L2"
+      },
+      "rationale": "Compares a changed file blob only after lazily reading the confirmed product version, so current file links trigger no version read.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
+        "content": "sha256:853523b9f1977c1acb1c2329ad045e5cc8f23180fd2f63feb154866acfad5deb",
+        "locator": {
+          "kind": "symbol",
+          "name": "dependent_list"
+        }
+      },
+      "id": "RLZ-C8NYTF",
+      "invariant": "INV-AZM0WS",
+      "origin": {
+        "handoffEntry": "FEA-R02@v1 item 2",
+        "leaf": "261130-FEA-L2"
+      },
+      "rationale": "Opens the selection code tree once per call and passes that opened tree into every dependent's movement derivation.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
         "content": "sha256:d41c05d82a3804981d9934e356afa6fde2ce13dae7cad4e754e1cdec73da5925",
         "locator": {
           "kind": "symbol",
@@ -75,7 +147,7 @@
     },
     {
       "anchor": {
-        "blob": "e847930d44b35a21df3ab12eb97a23fce9ee5561",
+        "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
         "content": "sha256:ca746a700f22cd8bad6e297dd0ccfb752674c1c384a2bc413004dbafccb535b0",
         "locator": {
           "kind": "symbol",
@@ -93,7 +165,43 @@
     },
     {
       "anchor": {
-        "blob": "e847930d44b35a21df3ab12eb97a23fce9ee5561",
+        "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
+        "content": "sha256:081be65fb683e290549126bbc8690904539564225ba393debdd3b926924d2398",
+        "locator": {
+          "kind": "symbol",
+          "name": "DependentRead"
+        }
+      },
+      "id": "RLZ-HKX078",
+      "invariant": "INV-TQBGPP",
+      "origin": {
+        "handoffEntry": "FEA-R02@v1 item 3",
+        "leaf": "261130-FEA-L2"
+      },
+      "rationale": "Carries the code scope, the moving-commit choice and the one per-call cache across the list and state stages.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
+        "content": "sha256:6b09679e852cc9127e2ef8e7aef665d88a09852e624a08a7ee1a6c63b2e4cebb",
+        "locator": {
+          "kind": "symbol",
+          "name": "_anchor_observation"
+        }
+      },
+      "id": "RLZ-HV6M94",
+      "invariant": "INV-AZM0WS",
+      "origin": {
+        "handoffEntry": "FEA-R02@v1 item 2",
+        "leaf": "261130-FEA-L2"
+      },
+      "rationale": "Observes one anchor against the already-opened code tree and caches the answer by path and canonical anchor JSON instead of opening the tree again.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
         "content": "sha256:ca41b63af3d0c23ddbdfdd3fbcfa99312685a733ee8f88e4262eaa739c588d6b",
         "locator": {
           "kind": "symbol",
@@ -111,7 +219,7 @@
     },
     {
       "anchor": {
-        "blob": "e847930d44b35a21df3ab12eb97a23fce9ee5561",
+        "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
         "content": "sha256:8c35011c331e44cf16be47814f8a7dc825c5d83c293982a69b1ac713ed4f860c",
         "locator": {
           "kind": "symbol",
@@ -129,8 +237,44 @@
     },
     {
       "anchor": {
-        "blob": "e847930d44b35a21df3ab12eb97a23fce9ee5561",
-        "content": "sha256:a616c17d3031ad81e3d91768798f72d42ca2e004b82c9a88729bc0b35f153751",
+        "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
+        "content": "sha256:01994289bbe76eda8037fe696ea16cd4b3bf5d6d93c26b2c3438c4cf6b8e78b7",
+        "locator": {
+          "kind": "symbol",
+          "name": "dependent_movement"
+        }
+      },
+      "id": "RLZ-MQ4SD1",
+      "invariant": "INV-DGH0R7",
+      "origin": {
+        "handoffEntry": "FEA-R02@v1 item 5",
+        "leaf": "261130-FEA-L2"
+      },
+      "rationale": "Defaults include_moving_commit to True and passes the read's choice to the observation.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
+        "content": "sha256:16a1eeea58dc6adb48c304bf1a9380d999ed4a5dd1a59ec9651fd2b52e7a8a14",
+        "locator": {
+          "kind": "symbol",
+          "name": "_selected_commit_of"
+        }
+      },
+      "id": "RLZ-N5NYQ8",
+      "invariant": "INV-TQBGPP",
+      "origin": {
+        "handoffEntry": "FEA-R02@v1 item 3",
+        "leaf": "261130-FEA-L2"
+      },
+      "rationale": "Computes the selected commit at most once for one opened code tree.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
+        "content": "sha256:b4220c025c9fc0d1b9843a68a32e9e298cf131a89ac69e600cdc06fc2aaa3d26",
         "locator": {
           "kind": "symbol",
           "name": "_file_link_moved"
@@ -147,8 +291,26 @@
     },
     {
       "anchor": {
-        "blob": "e847930d44b35a21df3ab12eb97a23fce9ee5561",
-        "content": "sha256:792fa5695d27e868136d63a7ae3c3720df74f4bd02b3f24aa4e4ae245cda5946",
+        "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
+        "content": "sha256:a9c003f8b2a0301bbd5744f32ffe54f81ecefb8d6f760c26c514e5c954a6f985",
+        "locator": {
+          "kind": "symbol",
+          "name": "_product_version_of"
+        }
+      },
+      "id": "RLZ-PY4VJJ",
+      "invariant": "INV-TQBGPP",
+      "origin": {
+        "handoffEntry": "FEA-R02@v1 item 3",
+        "leaf": "261130-FEA-L2"
+      },
+      "rationale": "Caches the product version by confirmation revision or the selected tree.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
+        "content": "sha256:01994289bbe76eda8037fe696ea16cd4b3bf5d6d93c26b2c3438c4cf6b8e78b7",
         "locator": {
           "kind": "symbol",
           "name": "dependent_movement"
@@ -165,8 +327,62 @@
     },
     {
       "anchor": {
-        "blob": "e847930d44b35a21df3ab12eb97a23fce9ee5561",
-        "content": "sha256:ca86e1b7c0170d284a83beaf7ec095c449fe76fdc1e8b2cf7b98265a70b6633c",
+        "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
+        "content": "sha256:1b54c9874578baf3e057fa188b838ab404fee9bcbac4f1de076e419853677900",
+        "locator": {
+          "kind": "symbol",
+          "name": "_stands_on_scope"
+        }
+      },
+      "id": "RLZ-R1AX5D",
+      "invariant": "INV-SDDMXE",
+      "origin": {
+        "handoffEntry": "FEA-R02@v1 item 4",
+        "leaf": "261130-FEA-L2"
+      },
+      "rationale": "Tests one dependent's links against the named paths and record IDs as a union.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
+        "content": "sha256:853523b9f1977c1acb1c2329ad045e5cc8f23180fd2f63feb154866acfad5deb",
+        "locator": {
+          "kind": "symbol",
+          "name": "dependent_list"
+        }
+      },
+      "id": "RLZ-R7HSRB",
+      "invariant": "INV-SDDMXE",
+      "origin": {
+        "handoffEntry": "FEA-R02@v1 item 4",
+        "leaf": "261130-FEA-L2"
+      },
+      "rationale": "Applies the code-path and record-ID union in the same pass that decides which dependents to evaluate.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
+        "content": "sha256:718d3404e7574d4bff268e5ea73a9776287589ad659a668fe447820a067a65a4",
+        "locator": {
+          "kind": "symbol",
+          "name": "_moved_link"
+        }
+      },
+      "id": "RLZ-TRB7JG",
+      "invariant": "INV-DGH0R7",
+      "origin": {
+        "handoffEntry": "FEA-R02@v1 item 5",
+        "leaf": "261130-FEA-L2"
+      },
+      "rationale": "Emits the movement state without calling the moving-commit attributions when the read opted out of history walks.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
+        "content": "sha256:853523b9f1977c1acb1c2329ad045e5cc8f23180fd2f63feb154866acfad5deb",
         "locator": {
           "kind": "symbol",
           "name": "dependent_list"
@@ -183,8 +399,8 @@
     },
     {
       "anchor": {
-        "blob": "e847930d44b35a21df3ab12eb97a23fce9ee5561",
-        "content": "sha256:8a3046abb0ed41c597f8b76cc05a621af919dc4318c17b81ed3410e55c8996eb",
+        "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
+        "content": "sha256:718d3404e7574d4bff268e5ea73a9776287589ad659a668fe447820a067a65a4",
         "locator": {
           "kind": "symbol",
           "name": "_moved_link"
@@ -201,8 +417,8 @@
     },
     {
       "anchor": {
-        "blob": "e847930d44b35a21df3ab12eb97a23fce9ee5561",
-        "content": "sha256:228a870087b3f0101fb8219154b6a52d7184e75d91279bcfe2416fefaf4b8ab1",
+        "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
+        "content": "sha256:238f35c9dbd70a3715bda4643328972dfd7dd21bf90f1b2b9d7882632eb155e4",
         "locator": {
           "kind": "symbol",
           "name": "_differs_only_by_the_product_version"
@@ -220,12 +436,12 @@
   ],
   "references": {
     "1": {
-      "note": "Weakness lists and the shared open-index count retain validation/filtering and omit zero paths.",
+      "note": "Weakness lists open the selected code tree once, filter by folder/kind/open state and optional `WeaknessRead.paths` before observing anchors, and share open-index counting omitting zero paths.",
       "targets": [
         {
           "anchor": {
-            "blob": "e847930d44b35a21df3ab12eb97a23fce9ee5561",
-            "content": "sha256:11dfb5b83ffca0d6a81454454e2b5fb17581d75518ba70bf0b1d5dc83ba92e41",
+            "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
+            "content": "sha256:08169f5309bdf6366493ec0c5195a9473a094be7643ef47c4f68a2b69a5e3a67",
             "locator": {
               "kind": "symbol",
               "name": "weakness_list"
@@ -235,7 +451,7 @@
         },
         {
           "anchor": {
-            "blob": "e847930d44b35a21df3ab12eb97a23fce9ee5561",
+            "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
             "content": "sha256:d41c05d82a3804981d9934e356afa6fde2ce13dae7cad4e754e1cdec73da5925",
             "locator": {
               "kind": "symbol",
@@ -247,12 +463,12 @@
       ]
     },
     "2": {
-      "note": "Mixed moved/unverifiable links follow explicit stale-first precedence.",
+      "note": "Mixed moved/unverifiable links follow explicit stale-first precedence, with lazy per-call version reads and optional moving-commit history walks.",
       "targets": [
         {
           "anchor": {
-            "blob": "e847930d44b35a21df3ab12eb97a23fce9ee5561",
-            "content": "sha256:792fa5695d27e868136d63a7ae3c3720df74f4bd02b3f24aa4e4ae245cda5946",
+            "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
+            "content": "sha256:01994289bbe76eda8037fe696ea16cd4b3bf5d6d93c26b2c3438c4cf6b8e78b7",
             "locator": {
               "kind": "symbol",
               "name": "dependent_movement"
@@ -263,12 +479,12 @@
       ]
     },
     "3": {
-      "note": "Attribution checks the observed file/anchor transition rather than unrelated path edits.",
+      "note": "Attribution checks the observed file/anchor transition rather than unrelated path edits, reusing the open tree for the selected tree/commit and caching path movers per call.",
       "targets": [
         {
           "anchor": {
-            "blob": "e847930d44b35a21df3ab12eb97a23fce9ee5561",
-            "content": "sha256:65cb399b4c5506165a2e1a2f602b8e9726f2d012edd26f3b528257caf54221fe",
+            "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
+            "content": "sha256:507f44c46311f8ed58f272710b9a5b3b29df44b4bc8a3ac1fd15a4e1c29effd1",
             "locator": {
               "kind": "symbol",
               "name": "_moving_commit"
@@ -278,8 +494,8 @@
         },
         {
           "anchor": {
-            "blob": "e847930d44b35a21df3ab12eb97a23fce9ee5561",
-            "content": "sha256:9fe17f474eba0e9a79ef599ec789451c7a17a0c1507252f40fa0ac4306cb74ff",
+            "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
+            "content": "sha256:75e7f557d0435b66428984f9cba31e56ad8e4de6f24055ced3183d2fa734ac7d",
             "locator": {
               "kind": "symbol",
               "name": "_anchor_moving_commit"
@@ -290,16 +506,26 @@
       ]
     },
     "4": {
-      "note": "Only exact committed provenance can select history for attribution.\n\nAnchor: \"def _selected_commit(tree: CodeTree) -> str \\| None:\"",
+      "note": "Only exact committed provenance can select history for attribution, cached once per opened code tree by `_selected_commit_of`.",
       "targets": [
         {
           "anchor": {
-            "blob": "e847930d44b35a21df3ab12eb97a23fce9ee5561",
-            "content": "sha256:1b5c266cf6853cde14548d67ce414884f1f3bc99e03fdcefcfa005520a0b50ef",
+            "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
+            "content": "sha256:aa7e5b308eaec48ee7a490484727c016082e21dbcbf15f38de9cdf1fc602ba70",
             "locator": {
-              "end": 434,
-              "kind": "line_range",
-              "start": 386
+              "kind": "symbol",
+              "name": "_selected_commit"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
+            "content": "sha256:16a1eeea58dc6adb48c304bf1a9380d999ed4a5dd1a59ec9651fd2b52e7a8a14",
+            "locator": {
+              "kind": "symbol",
+              "name": "_selected_commit_of"
             }
           },
           "kind": "code"
@@ -307,16 +533,48 @@
       ]
     },
     "5": {
-      "note": "Dependent filters, per-path counts and single-record failure labels remain derived.",
+      "note": "Dependent union pre-filtering (`_stands_on_scope`), shared per-call caching, per-path counts and single-record failure labels remain derived.",
       "targets": [
         {
           "anchor": {
-            "blob": "e847930d44b35a21df3ab12eb97a23fce9ee5561",
-            "content": "sha256:a17519abd3acbaf11ede979a32bd96aedf2b2a9ac7bf268bd8f8f70ca6af3ad8",
+            "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
+            "content": "sha256:853523b9f1977c1acb1c2329ad045e5cc8f23180fd2f63feb154866acfad5deb",
             "locator": {
-              "end": 749,
-              "kind": "line_range",
-              "start": 616
+              "kind": "symbol",
+              "name": "dependent_list"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
+            "content": "sha256:1b54c9874578baf3e057fa188b838ab404fee9bcbac4f1de076e419853677900",
+            "locator": {
+              "kind": "symbol",
+              "name": "_stands_on_scope"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
+            "content": "sha256:9778b451ec37f776ab541ec561a8337c93b7f06177bf35189fcc2e13cc05335e",
+            "locator": {
+              "kind": "symbol",
+              "name": "dependent_counts"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
+            "content": "sha256:4fab0b18db21d6bf2626c07259db8fc0cac131f586a6ac582272e5d78905e413",
+            "locator": {
+              "kind": "symbol",
+              "name": "dependent_state_at"
             }
           },
           "kind": "code"
@@ -324,12 +582,12 @@
       ]
     },
     "6": {
-      "note": "Closed weakness rows use the shared closure display without changing the stored record. [6]",
+      "note": "Closed weakness rows use the shared closure display without changing the stored record.",
       "targets": [
         {
           "anchor": {
-            "blob": "e847930d44b35a21df3ab12eb97a23fce9ee5561",
-            "content": "sha256:11dfb5b83ffca0d6a81454454e2b5fb17581d75518ba70bf0b1d5dc83ba92e41",
+            "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
+            "content": "sha256:08169f5309bdf6366493ec0c5195a9473a094be7643ef47c4f68a2b69a5e3a67",
             "locator": {
               "kind": "symbol",
               "name": "weakness_list"

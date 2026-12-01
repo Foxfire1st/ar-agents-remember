@@ -1,0 +1,42 @@
+{
+  "admission": {
+    "criteria": [
+      "joint_guarantee"
+    ],
+    "justification": "Single-open tree reuse, per-call lazy caching, scope pre-filtering, and compact history-walk opt-out jointly deliver bounded-cost impact, dependent, and weakness reads with exact behavioral parity that no individual clause guarantees alone."
+  },
+  "guarantee": "knowledge_read impact, dependent, and weakness views evaluate only in-scope records against at most one open of the selected code tree per call using strictly per-call caches, lazy product-version reads, and compact moving-commit opt-out while keeping derived states, deferrals, and full-mode moving-commit attribution identical.",
+  "id": "FAM-C20KNR",
+  "members": [
+    "INV-AZM0WS",
+    "INV-TQBGPP",
+    "INV-SDDMXE",
+    "INV-DGH0R7"
+  ],
+  "origin": {
+    "handoff": {
+      "path": "curator-handoff-261130-FEA-L2.json"
+    },
+    "handoffEntry": "fam-fast-dependent-impact-reads",
+    "leaf": "261130-FEA-L2",
+    "task": "261130-FEA"
+  },
+  "revision": 1,
+  "routes": [
+    "mcp/src/agents_remember/application",
+    "mcp/src/agents_remember/mcp/tools"
+  ],
+  "schema": "ar-family/v1",
+  "title": "Single-open, pre-filtered, per-call-cached dependent and impact reads",
+  "writer": {
+    "at": "2026-12-01T14:46:34+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261130-FEA-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "86a5a3a0-b176-407a-ad18-94a22d4aedee",
+    "task": "261130-FEA"
+  }
+}
