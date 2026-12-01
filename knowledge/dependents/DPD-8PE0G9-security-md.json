@@ -1,11 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "b8c3ef31118385afb8b744d7f6d137aec3a1ed8c",
-    "commit": "3ecbb52312193fcb4b253afa3d6b315aa823d4de",
+    "codeTree": "d46421b06cd326d9b371d2f3c029771fe6b42fdf",
+    "commit": "4ab5e9732c9be9248932706713431743eedc3dce",
     "role": "curator",
-    "statement": "Re-confirmed SECURITY.md at the merged DEP master-sync tree b8c3ef31 (DEP master over main 6aee068c). Re-confirmed SECURITY.md at the merged DEP master-sync tree 7f958d52 (DEP master over FEA-L1): the security guidance names each seat's own tool server and the dashboard status line, its Paseo reporting and install statements name no version, and the claims remain accurate with the regenerated 0.17.4 lock. Re-read SECURITY.md at the leaf 77 candidate after sync 3 against its one changed stood-on file: serving/app.py now installs a changeset shutdown hook at app creation. The page's statements on the dashboard, host and tool server addresses, loopback binding and the dashboard's missing login name none of this and still hold.",
-    "task": "261125-DEP-L16",
-    "uncommitted": false
+    "statement": "Re-read SECURITY.md at the final L12/L16 sync pair (code tree d46421b0 on 4ab5e973): its statements remain true after the L18-plus-L12 re-lock, profile regeneration and DEP-L5 test-side refusal repins; its stands_on links resolve at the new tree.",
+    "task": "261125-DEP-L12",
+    "uncommitted": true
   },
   "document": "SECURITY.md",
   "id": "DPD-8PE0G9",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 27,
+  "revision": 28,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -76,7 +76,7 @@
       "path": "mcp/src/agents_remember/kernel/primitives/fresh_host.py"
     },
     {
-      "blob": "3031d7375138a639cb806dee896556e7e8d12b14",
+      "blob": "3b633f3c26957d56a13eaf1e26e6cf40f7eac483",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     },
@@ -117,21 +117,17 @@
     }
   ],
   "writer": {
-    "at": "2026-12-01T02:31:30+01:00",
+    "at": "2026-12-01T04:24:35+01:00",
     "by": "agent",
-    "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-18",
     "effort": "unknown",
-    "harness": "unknown",
-    "model": "unknown",
-    "role": "unknown",
-    "seat": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L12",
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "role": "curator",
+    "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
     "task": "261125-DEP",
     "unknown": {
-      "effort": "no launch receipt of the caller was found",
-      "harness": "no launch receipt of the caller was found",
-      "model": "no launch receipt of the caller was found",
-      "role": "the write request named no caller",
-      "seat": "the write request named no caller"
+      "effort": "the launch receipt does not hold the effort"
     }
   }
 }

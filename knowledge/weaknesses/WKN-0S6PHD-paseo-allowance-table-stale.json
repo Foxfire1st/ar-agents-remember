@@ -1,0 +1,44 @@
+{
+  "anchor": {
+    "blob": "628829e22af0a94a2d18ad3b5eff63057d040594",
+    "content": "sha256:e3f490b1e37cdf9a592032db7c02fa32a3e301cd80ad0f1418ae864ef9ba158b",
+    "locator": {
+      "end": 186,
+      "kind": "line_range",
+      "start": 186
+    },
+    "path": "mcp/tests/paseo_allowance_table.py"
+  },
+  "id": "WKN-0S6PHD",
+  "kind": "debt",
+  "origin": {
+    "handoff": {
+      "path": "261125-DEP-L12-dependents.json"
+    },
+    "handoffEntry": "W-L12-1",
+    "leaf": "261125-DEP-L12",
+    "task": "261125-DEP"
+  },
+  "revision": 1,
+  "schema": "ar-weakness/v1",
+  "seen": {
+    "role": "worker",
+    "task": "261125-DEP-L12"
+  },
+  "state": "open",
+  "statement": "The single-path scan's allowance table requires two ADDRESS-rule hits in cli/paseo_catalog.py that the module no longer contains, so test_paseo_single_path's boundary case is red at the base.",
+  "writer": {
+    "at": "2026-11-30T14:50:24+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L12",
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "role": "curator",
+    "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

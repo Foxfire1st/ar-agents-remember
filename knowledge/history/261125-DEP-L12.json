@@ -1,0 +1,3641 @@
+{
+  "closed": true,
+  "leaf": "261125-DEP-L12",
+  "rows": [
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "33bb6a4331a933a40ad2b7303600d79576d432d1",
+            "content": "sha256:91d051201816c461d0a96a40ab5ce6276e10bd58369b1c56e988788ca28831f9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "cfe5171cf61ecc409aa4ad7893c776aeee2ec826",
+            "content": "sha256:b9de8600bcffe5999ffc21f443bf406aa7f4933bcb725810b17500a45b3f2911",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-SM460F"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-0FQMM5",
+      "items": [
+        "sha256:413b4a86a414b5042acdc426cda4a370e8df2913c472fb049385ebe7c44fb6c6"
+      ],
+      "reason": "Re-recorded after the L16 sync; the realization anchors now name the final code profile blob 33bb6a43 / sha256:91d05120 and its current content, so the row re-anchors at the final code tree d46421b0 on 4ab5e973.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-0QE1AE",
+      "items": [
+        "sha256:8c5591231fc6981f30427105fb7609d3a885e45b75a7125695312f6524ae4848"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "47f543e6f8938531a9b9d47338c21ac978a0c542",
+          "path": "mcp/tests/test_review_final_output_receipt.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_review_final_output_receipt.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-0ZYHTR",
+      "items": [
+        "sha256:ffe504dd84a3cf0aa31a76ba051e147bd48b597baf3a067f2dddf79ff8fae77a"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "eca25743c9b12c3fe715eccf80cfa4ebdac5b498",
+          "path": "mcp/tests/fixtures/lifecycle/old-writer-integrate-record.json"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/fixtures/lifecycle/old-writer-integrate-record.json"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-12Q7RY",
+      "items": [
+        "sha256:9de74d68a00cc88ab89198f1f16b0e35515800c49d0c9173ef17a337f01f94bc"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "1dc6cf92cb458b6a8de9002bcda4c5f11f18bb67",
+          "path": "mcp/tests/test_knowledge_closeout_gate.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_closeout_gate.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-175C45",
+      "items": [
+        "sha256:df11bad1f55060397e6d6659d1a4c350f9a9a8ac15873dc50a0f63945a23e2d4"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "7b13c2a1e5cfb5d347bcabf91d466173a3ead8cf",
+          "path": "mcp/tests/test_memory_branch_authority.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_memory_branch_authority.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-1DY3CS",
+      "items": [
+        "sha256:08cf22ae89986b9b39d2ea2a842485de85295f15b2f701f936a4ffd285b73c53"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "a4ecbb879e692e08b8c029e0c8ab567479c6a44f",
+          "path": "mcp/tests/test_knowledge_file_canonical.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_file_canonical.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-1GWXXM",
+      "items": [
+        "sha256:ac5f4381dbe84c2a159cf2d291d20485d95da5d9a4a461d3eab0ee42f80b8304"
+      ],
+      "reason": "Re-confirmed DPD-633P3W at the final L12 code tree 6c94e6c8 on a6c9551c after the fourth DEP master sync; the record revision is 26 and the document statements remain true.",
+      "revision": 26,
+      "subject": "DPD-633P3W"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-1KKZTK",
+      "items": [
+        "sha256:3f49175abde52daecaa82fb9bdc9ef3b71a3bf6e1cd19f50822f914fd9541017"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "4510eb09db2a5f95a8b33ba5a8d0de15dc079129",
+          "path": "mcp/tests/test_unexplained_change_disposition.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_unexplained_change_disposition.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-1KWPM4",
+      "items": [
+        "sha256:8650b1904f0fa429f294b8071cd68f56e89481972362abebef6bc4df6f232cee"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "a4143e79e333e7e7ceefba0ea8694d97a7427da0",
+          "path": "mcp/tests/test_memory_citation_agreement.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_memory_citation_agreement.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-1WV8WK",
+      "items": [
+        "sha256:91e4e31bf7b5a22575a71427b0da19bf851411fc165b4e1ad6ebcac9da1a49fd"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "590cec5f16048fe5583eb197ca96f6ed2e29a709",
+          "path": "mcp/tests/test_review_bounded_pagination.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_review_bounded_pagination.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-1YFZAZ",
+      "items": [
+        "sha256:b6cef08ac576d27b2c0da24462168b520a8b04db0d53f6f1123dd259b558d99c"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "4154ad1215e039072285c5074d7423316d222927",
+          "path": "mcp/tests/test_terminal_blocker_reasons.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_terminal_blocker_reasons.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-2FTJ0K",
+      "items": [
+        "sha256:d070adca87481183dd427ad378af9ef9a06c83899b7908944b659576ee1b1f1f"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "f336c317b93c7f1dc58c086b93142b6feaa65e5b",
+          "path": "mcp/tests/test_tool_refusal_conformance.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_tool_refusal_conformance.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-2JDN3J",
+      "items": [
+        "sha256:55dfbf548a80c2432cfa87997cabe53d97c84328cb5cd89eb9adeb6e9b0ca753"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "f158a3201f14ff80393fad28555b022b5b22dd25",
+          "path": "mcp/tests/test_knowledge_index_reuse.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_index_reuse.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "content": "sha256:a18c6a1a74a44b25625fd44c1401fa7209110b39ab864ffe38cb2e4f71afbd27",
+            "locator": {
+              "end": 4593,
+              "kind": "line_range",
+              "start": 4593
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "c49d6b2848bb94a0ca68ef00477dba1ed6fccc3c",
+            "content": "sha256:0619c308bf7e3693bf4e089706e2a4e4e9afbb4bc5265d6af206f1913cb75c7f",
+            "locator": {
+              "end": 4593,
+              "kind": "line_range",
+              "start": 4593
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-A31DQW"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-2KMVJP",
+      "items": [
+        "sha256:a85827bd6f63621d5dd1b679a97d4efcba8d07b3de16d3fba9e500601a352261"
+      ],
+      "reason": "Fourth DEP master sync (code a6c9551c / tree 6c94e6c8) moved the RLZ-A31DQW anchor; the invariant is unchanged and the realization re-anchors at the final code tree. This row records the post-sync re-anchor.",
+      "revision": 3,
+      "subject": "INV-0TCWT9"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-2VMC16",
+      "items": [
+        "sha256:f54c9c06236a4228a9c99926273c27cf3a9e340dd99853d9993397f02cae1fd0"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "eb77c294716becf97828d08dec12995997c0fc04",
+          "path": "mcp/tests/test_multi_language_catalog_soundness.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_multi_language_catalog_soundness.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-2ZM0CB",
+      "items": [
+        "sha256:9baf0dc29aa97bc94251670eaa8c696fa1958e82a309685d33f67cd05a5bd31b"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "aa72c4ca690ade23457a79457c8763b055f326cf",
+          "path": "mcp/tests/fixtures/lifecycle/old-writer-closeout-record.json"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/fixtures/lifecycle/old-writer-closeout-record.json"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-30W8RH",
+      "items": [
+        "sha256:b0e80a6e34739427663b4f37f8cb634945c2981aca65285d516bc4ece45369ac"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "e78599f3e7793eee430113ecdc0a7d0f1a14e729",
+          "path": "mcp/tests/knowledge_conversion_test_support.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/knowledge_conversion_test_support.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-333JW7",
+      "items": [
+        "sha256:fa13f7681e896576d291ab0b937bfabcec40eac752099084520193d28bde1e51"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "31f8d765a2b7c2e7a01d5db4312a67116ce378ab",
+          "path": "mcp/tests/test_knowledge_diff_boundaries.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_diff_boundaries.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "content": "sha256:5e91092cbb30a1af028c25327b44888f6bd866e06815363201102be1ab3ac3a5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "c49d6b2848bb94a0ca68ef00477dba1ed6fccc3c",
+            "content": "sha256:6383d18162001f8d4721e457cb68cae9ce87d02e9c90c38f75d5fda19d1bd4e8",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-H44S0N"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-37Q1GW",
+      "items": [
+        "sha256:81f1047d5778dd578129d71880e866652cdc2044704e50cb985c37995eca63e3"
+      ],
+      "reason": "Fourth DEP master sync (code a6c9551c / tree 6c94e6c8) moved the RLZ-H44S0N anchor; the invariant is unchanged and the realization re-anchors at the final code tree. This row records the post-sync re-anchor.",
+      "revision": 1,
+      "subject": "INV-T8672G"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-3E8ZEQ",
+      "items": [
+        "sha256:4c8e743162bca4fdcdaacf55bc96d8a0a3787b9307d9e2372aa831319b3c4531"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "b04b2d84e920fde36816532999d3d7abd2656212",
+          "path": "mcp/tests/test_knowledge_review_attribution_precedence.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_review_attribution_precedence.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-3VRVN9",
+      "items": [
+        "sha256:a23a63f66198f2fa185fce363c5e819302ccfd1b712148b0ccf98a7675691716"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "cfd25e78c5d8b872c6c047c41c4e1c87f8b673d4",
+          "path": "mcp/tests/test_review_change_kinds.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_review_change_kinds.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-47FYWS",
+      "items": [
+        "sha256:60bd54855eb9ddc6d71f7dd5d20cec774f8637d3dda039138da46a0cc2eb8074"
+      ],
+      "reason": "Re-confirmed DPD-FR0VZP at the final L12 code tree 6c94e6c8 on a6c9551c after the fourth DEP master sync; the record revision is 24 and the document statements remain true.",
+      "revision": 24,
+      "subject": "DPD-FR0VZP"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-48SH2D",
+      "items": [
+        "sha256:84e577b6addd9d71f6e8e3ce41d58853a0c40682ee02d14c6c940e77715d084a"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "886a6295ef58c5cdbfa1e1682723c34ea51e94c1",
+          "path": "mcp/tests/test_knowledge_decisions.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_decisions.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-4CC32V",
+      "items": [],
+      "reason": "1 current-tense count line fixed from 18 contracts/122 artifacts to 19 contracts/127 artifacts. Count repair round from L12 final code (mcp/tests/evidence-lifecycle.toml at 6c94e6c8 over a6c9551c): 19 contracts / 127 artifacts. Whole-tree scan found 74 named count hits: 33 current-tense lines fixed (32 in evidence-lifecycle.toml.md, 1 in test_curator_review_assessment_publication.py.md); 41 left as history (40 revision-dated history rows and the earlier 18-contract/120-artifact snapshot at evidence-lifecycle.toml.md:730). test-evidence-lanes and overview cards had 0 current-tense stale count hits. Full fixed-vs-history hit list: scratch/l12-count-scan-round.json. No revision-dated history row changed.",
+      "sources": [
+        {
+          "blob": "e9081d1feee2f1cc6ff2a175072156f58e5b9253",
+          "path": "mcp/tests/test_curator_review_assessment_publication.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_curator_review_assessment_publication.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-4GS8CE",
+      "items": [
+        "sha256:09064969a7c99787a92ad1bd92cf50792e378760ed29c64f9199ed5b2aca406b",
+        "sha256:147c42bc23f41141d202f25f1b3310f848b6c3bd66ee84e314923c52244f1ea5",
+        "sha256:1f209ef86e2192146522973bba38cd5ab2fe7ee5fda25c5d585f2a4b3be86329",
+        "sha256:398eff79d906017292256ba3ef26f05436ce4247245aefcb84c9cfd872c52c59",
+        "sha256:60d327b88406de659f6c17ac2599127bbe9996dc61c417c9dc32d8d39e82dab3",
+        "sha256:65120109d5dcdb9386c1d4c6073a11b170809ef918a0b4923bd6f113b445169c",
+        "sha256:682220881ce8c50c0d49ba76175e339cd27618c04aba8f239e8b8486152f1563",
+        "sha256:80ed47070799c0cbc79090680489989fa0b1dfea1e08ccd56927b61fd567bcfc",
+        "sha256:95caaa2ba0e2b98d8652b68ee1daa71ca57c1f6c114121bde5b0b471562a6915",
+        "sha256:a94a15d6fdff99e9d44522401cbba72e7e13dbb3b13ff2efdb46f98c892f51d4",
+        "sha256:af99478615df261367ea366ec19a235cc04a77a4c77a7748763debdc8d7cef86",
+        "sha256:c307995868750218854999614ee5a53e6e4382662aaf18253cef3e39be3f6666",
+        "sha256:cbf4aee27c6904ed461c0e654e821b10f9bd2f50ef0f95ba51fab6d4f3d42de8",
+        "sha256:fe9d1e52ab732c516fe501599311746cd050aa495f8704254eeb69be37ba65bc"
+      ],
+      "reason": "Ruff code round at final code tree 7cde18f8: the source change is import ordering/removal and line wrapping only; the card statement is unchanged, and the sidecar anchors were re-recorded at the new code tree (record-only). MQC is checked on the final pair 7cde18f8/3e635d5f.",
+      "sources": [
+        {
+          "blob": "a600855b659a1fa8955edf2afe086552b2700566",
+          "path": "mcp/tests/test_master_retirement_state_machine.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_master_retirement_state_machine.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-4P8ZZX",
+      "items": [
+        "sha256:30ea00bd2916ee3288a8275ba47e4e41cd0697233501bc65f57ae0990ad3ba63",
+        "sha256:5aa12ddaf766248c0f754e302520cd43cadfbc7c56d01fcac80fdd24cc8b78f3",
+        "sha256:64badf5d3966d9f32ed84cbebb53a4793d9a2f07bfd4c33bb86db7127d987003",
+        "sha256:6bbaecab7485f2fec450d6be11486cebd9747b99b2592fa9c202355190d934d0",
+        "sha256:7f7b611693169a7a105faa4809c7a309398336f6c03cc450ededc532728d7cb2",
+        "sha256:88edc6bfeaef994e4bce7c6c03f21f78c41209c8f1bf35133c994795d563ac52",
+        "sha256:ab1e05b4cd5c2019156295f24391b80787627e19b75b1005eb593cb749bd0666",
+        "sha256:ac24425927ad8a59423e0bf6fa5be710f151018762542daa25f994fa8b40ce21",
+        "sha256:d99532b7dfbc799b0277bf3f0c06151127e70446e992b14a6e26b74c2376de3d",
+        "sha256:e0444665698d076d74c00d22cd742d38ac5600df75b0a6dd0ceb307e6eb49c42",
+        "sha256:e23c62e2b9d2ac47c82dd333f668340f856df652fa312ca5e9dde376e01a68e3"
+      ],
+      "reason": "Ruff code round at final code tree 7cde18f8: the source change is import ordering/removal and line wrapping only; the card statement is unchanged, and the sidecar anchors were re-recorded at the new code tree (record-only). MQC is checked on the final pair 7cde18f8/3e635d5f.",
+      "sources": [
+        {
+          "blob": "b70cc9401b6b20af009a977de30937b69f4a8a67",
+          "path": "mcp/tests/test_standalone_master_retirement.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_standalone_master_retirement.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-4X9177",
+      "items": [
+        "sha256:2d4027e5fe10e553de60be891272dfe7adbe427296fd3d20832f995cdf84054f"
+      ],
+      "reason": "Re-confirmed docs/design/python-pytest-bootstrap.md at the final L12 code tree 6c94e6c8 on a6c9551c and recorded revision 58; the fourth DEP master sync from main did not change the document statements.",
+      "revision": 58,
+      "subject": "DPD-ZT8YY7"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-53Y6RS",
+      "items": [
+        "sha256:ce3773e32913594592d5740e0216620990fb1f34376b368203a944b041dbc8fb"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "9c5a8d9415a05ab1d21c8d793896c230cccdba55",
+          "path": "mcp/tests/test_review_external_git_movement_read.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_review_external_git_movement_read.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-H88VNZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-SS31ZW",
+          "revision": 1
+        },
+        {
+          "id": "INV-T4G7VY",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-5V7KQ7",
+      "items": [
+        "sha256:cb712904315c4dbb931840f755f1402f0483033f5950f176b17ec6e8bf49ac3e"
+      ],
+      "reason": "The family guarantee and member list are unchanged; the touched member realizations re-anchor at code tree 8aef4225 after the L18-plus-L12 re-lock and DEP-L5 test-side repins.",
+      "revision": 1,
+      "subject": "FAM-HBNM5A"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "content": "sha256:5e91092cbb30a1af028c25327b44888f6bd866e06815363201102be1ab3ac3a5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "c49d6b2848bb94a0ca68ef00477dba1ed6fccc3c",
+            "content": "sha256:6383d18162001f8d4721e457cb68cae9ce87d02e9c90c38f75d5fda19d1bd4e8",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-GEMVNE"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-5Z9DZ3",
+      "items": [
+        "sha256:710b96e14bbda35d48230cb92d24fe623f5e36bbb3e1a9fc7fd0f70ca1f4b665"
+      ],
+      "reason": "Fourth DEP master sync (code a6c9551c / tree 6c94e6c8) moved the RLZ-GEMVNE anchor; the invariant is unchanged and the realization re-anchors at the final code tree. This row records the post-sync re-anchor.",
+      "revision": 12,
+      "subject": "INV-1ZKP4R"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "33bb6a4331a933a40ad2b7303600d79576d432d1",
+            "content": "sha256:91d051201816c461d0a96a40ab5ce6276e10bd58369b1c56e988788ca28831f9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "cfe5171cf61ecc409aa4ad7893c776aeee2ec826",
+            "content": "sha256:b9de8600bcffe5999ffc21f443bf406aa7f4933bcb725810b17500a45b3f2911",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-KGQVY0"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-6BPM3C",
+      "items": [
+        "sha256:5bd5706f97d66320ed76911a2e058ce0eb4a745761865da50a4a8ed1d3f8b299"
+      ],
+      "reason": "Fourth DEP master sync (code a6c9551c / tree 6c94e6c8) moved the RLZ-KGQVY0 anchor; the invariant is unchanged and the realization re-anchors at the final code tree. This row records the post-sync re-anchor.",
+      "revision": 1,
+      "subject": "INV-EKZD14"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-6C20FK",
+      "items": [
+        "sha256:c99829c7a051c884db3045e896aa54113cb1f08cb15a1d9be49fde3bc4cfa714"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "ac83299d9d3037c91b21a3dc5cb939646aa6a01f",
+          "path": "mcp/tests/test_knowledge_conversion_toolchain.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_conversion_toolchain.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-6CR107",
+      "items": [
+        "sha256:9e3557770dc6c008e4b8f246c763e7f6e18b77524ec02994931212f9e07c64fb"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "07dbc8795c33b5fe4b412750c5a33e9699c1915c",
+          "path": "mcp/tests/test_family_route_conditions.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_family_route_conditions.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-6RRBVX",
+      "items": [
+        "sha256:95e71022802a587dab01ceb81948b2c1006452c0977abce8bc656b13bad83f88",
+        "sha256:f4265ede6006bdb0285821f884b3f2cdca18c2b9d61a63347381a31533f73029"
+      ],
+      "reason": "Ruff code round at final code tree 7cde18f8: the source change is import ordering/removal and line wrapping only; the card statement is unchanged, and the sidecar anchors were re-recorded at the new code tree (record-only). MQC is checked on the final pair 7cde18f8/3e635d5f.",
+      "sources": [
+        {
+          "blob": "9a2ca5a1b563c5869480471b894d2fdd92787388",
+          "path": "mcp/tests/test_sprint_archive_custody.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_sprint_archive_custody.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-72PNFP",
+      "items": [
+        "sha256:46de78f951978e71b15c7b370b1f240fdf5b6641defde636cb9e92d190b30381"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "e40c7cd499efc655fb6f3715f720eff735f3dcf2",
+          "path": "mcp/tests/test_response_address_binding.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_response_address_binding.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-764240",
+      "items": [
+        "sha256:b7a70ec1472230ad09fb45dea8995f04a4c8350fcb3eb00454803cab55dcdb54"
+      ],
+      "reason": "Re-confirmed DPD-8PE0G9 at the final L12 code tree 6c94e6c8 on a6c9551c after the fourth DEP master sync; the record revision is 28 and the document statements remain true.",
+      "revision": 28,
+      "subject": "DPD-8PE0G9"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-7YDAHP",
+      "items": [
+        "sha256:8599a29fb8522ac1d62133e5b519a008e366f4f11ded80e5bad675296ee3445d"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "b4942d7571e3c7d037cb95290951fa852ecd2505",
+          "path": "mcp/tests/test_record_integrity.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_record_integrity.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-817RD4",
+      "items": [
+        "sha256:a4c5c347adeca80a6610962eded99f8854e85cc7c526398b688410ca814a30e8"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "080097757c1a53dbe3e5abec0d503afbc1e99338",
+          "path": "mcp/tests/test_retry_selection.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_retry_selection.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "54d6682bbfc149c19c80c754d2a969cfa2fe82ca",
+            "content": "sha256:280a83c60d5992c458f835ee1bd677e7e25ccbdba48fdc1c9caa1f3014babbf6",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "CONTRIBUTING.md"
+          },
+          "before": {
+            "blob": "210ea8d33523bf77fa3effd7c0cef70e8b430423",
+            "content": "sha256:b814382ec32eab1a50464de7254331e3e620755d2c01228875baadd12bdbe18d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "CONTRIBUTING.md"
+          },
+          "id": "RLZ-FS0ZY3"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-8EYF0S",
+      "items": [
+        "sha256:e1517edeb606a4780e068b69cc8fc6e61ec7dd251380fd1b5e230f50cd87cf63"
+      ],
+      "reason": "Freeze 2's CONTRIBUTING.md warning-policy fix re-anchored RLZ-FS0ZY3's whole-file anchor at code tree 465f65e5; the contributor-text obligation is unchanged, so the realization re-anchors and the rule stays moved.",
+      "revision": 1,
+      "subject": "INV-7AAS8F"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-8RRP3Y",
+      "items": [
+        "sha256:462a4f5830d6887926803f8ef1be7a7c864fb056b4aa626d4f5203afaa78eaeb"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "35bc38ba9dced7641747c1c7b08827c524e9ae95",
+          "path": "mcp/tests/test_evidence_catalog_gate_boundaries.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_evidence_catalog_gate_boundaries.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-8SBN5X",
+      "items": [
+        "sha256:01e942e1467496df58b053b5e609d1f2475f0b1f106593a8117086b6e7394d3b"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "d1d22b20b04b8f4ae8fe80c1bbeb5e5d125616c9",
+          "path": "mcp/tests/test_next_step_address_binding.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_next_step_address_binding.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-910J3X",
+      "items": [
+        "sha256:af4e835213ca1019682fd69fe0a1494128a3a80b94444b400e0fc62f56cfb115"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "8782f874fb743422a5c03599845ebe464f324be4",
+          "path": "mcp/tests/test_knowledge_review_comparison_generation.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_review_comparison_generation.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "content": "sha256:04140a1d7484a49bd4e2dd4a73be6c7f08a0ab56c7425feabeade22531c20cf3",
+            "locator": {
+              "end": 3071,
+              "kind": "line_range",
+              "start": 3071
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "c49d6b2848bb94a0ca68ef00477dba1ed6fccc3c",
+            "content": "sha256:bfc4ee2c439ed9f3f6c70824ea9beadc4b4ba0240035daaf1e5fc7d4617192e0",
+            "locator": {
+              "end": 3071,
+              "kind": "line_range",
+              "start": 3071
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-1WK7P0"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-9CRAXW",
+      "items": [],
+      "reason": "Fourth DEP master sync (code a6c9551c / tree 6c94e6c8) moved the RLZ-1WK7P0 anchor; the invariant is unchanged and the realization re-anchors at the final code tree. This row records the post-sync re-anchor.",
+      "revision": 1,
+      "subject": "INV-0H8WBQ"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "3b633f3c26957d56a13eaf1e26e6cf40f7eac483",
+            "content": "sha256:70003acce60b80beda7faad4072dd18ffe61c580d63437713bacf2bf7f2cf5b6",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "3031d7375138a639cb806dee896556e7e8d12b14",
+            "content": "sha256:379208880acc8a5f45f0e829207705e5b4b6b77ca26858a2b2264da127af24b5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-1NCXPM"
+        },
+        {
+          "after": {
+            "blob": "37769bf4735fae9d511425c931d76be899080a9a",
+            "content": "sha256:c3cac5a3dea814f9588ab3e04bb290c96f0a7b7edf6e75efbd40df8b45781248",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "55ff3b59f17db77ad24377046ba6df3b9f80c3ef",
+            "content": "sha256:f517f7540e1802c0e8b8e8665ecf12a829ac177dba070524b34306f57a85f18a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-XQXATE"
+        },
+        {
+          "after": {
+            "blob": "37769bf4735fae9d511425c931d76be899080a9a",
+            "content": "sha256:c3cac5a3dea814f9588ab3e04bb290c96f0a7b7edf6e75efbd40df8b45781248",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "55ff3b59f17db77ad24377046ba6df3b9f80c3ef",
+            "content": "sha256:f517f7540e1802c0e8b8e8665ecf12a829ac177dba070524b34306f57a85f18a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-XXV97Y"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-9S1YV0",
+      "items": [
+        "sha256:c3b43c2141789d3ca5a8026277fc17060c7f6df779a08c11b9a82b1e574a033a"
+      ],
+      "reason": "The `mcp` floor and ceiling are unchanged (`mcp>=2.3.0,<3`) and the lock still resolves an admissible 2.x release; only the neighbouring websockets line and lock entry moved, so the three touched realizations re-anchor. At the L21-plus-L12 pair (code tree 1e4bba95) the same ranges moved again under the L13/L21 re-lock; the realization re-anchors at the candidate without a meaning change.",
+      "revision": 2,
+      "subject": "INV-DY0898"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-A24T1J",
+      "items": [
+        "sha256:4aa3e681db59995951ec53241b200bccfae7e5351488769c73762c5d7ee3f27f"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "921f22d8a8e37a90f900ea002ac286a2fe9fa506",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test-evidence-lanes.toml"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-A8B6JZ",
+      "items": [
+        "sha256:d37185001a542eff1bc1e26b3f304e8593c7858c20a2d365bc8ba7d03a5e9be0"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "50b41aa7749feb4071dda7fd3d204a4cd8475cd7",
+          "path": "mcp/tests/test_knowledge_read_paths.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_read_paths.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-AF9YGG",
+      "items": [
+        "sha256:b037e62d4a75ba33350adc80019815c62116948aaccdb5a8a94709273169a4f3"
+      ],
+      "reason": "The mcp/pyproject.toml card's websockets>=17,<18 and dependency account remains true after the L13/L21 re-lock; the row re-binds the current source blob.",
+      "sources": [
+        {
+          "blob": "3b633f3c26957d56a13eaf1e26e6cf40f7eac483",
+          "path": "mcp/pyproject.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/pyproject.toml"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-AHFEXC",
+      "items": [
+        "sha256:d5f940376acbbd28adca5b8ad3a09b1c2641e2b9cba324751cf1a0e6e56709c8"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "7d589bf1cadc01c13f213c2af6ab3c4bd9ef0752",
+          "path": "mcp/tests/test_workflow_chain_guidance.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_workflow_chain_guidance.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-AMXRZC",
+      "items": [
+        "sha256:83f05c46508bbed5f5644430aa5c11deb3c087039874c96d961d5d3d2b0e87bb"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "6b679d1f9fe69764dfd3ade0763438efcec6681d",
+          "path": "mcp/tests/test_knowledge_read_boundaries.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_read_boundaries.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-AQVBFQ",
+      "items": [
+        "sha256:1f8a782cb0ba19e7bf0a16914be352e8957432e08e8b669b9fc88d21c4970532"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "a24443a30248d8bc65193ddde2d9f9ca3bd89244",
+          "path": "mcp/tests/test_pause_is_not_publication.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_pause_is_not_publication.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "9a2ca5a1b563c5869480471b894d2fdd92787388",
+            "content": "sha256:948310ff2b50a67651537c4d233943b75a6e9975021a1bdc5d4063647d1d1564",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_open_legacy_seat_row_refuses_and_terminal_passes"
+            },
+            "path": "mcp/tests/test_sprint_archive_custody.py"
+          },
+          "before": {
+            "blob": "92727675a97d40c7ec3277321ac17c258d8594b5",
+            "content": "sha256:f33658271f8782d921dcde9d52413b1ba71edd2e6f0303ee58d2271998627b12",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_open_legacy_seat_row_refuses_and_terminal_passes"
+            },
+            "path": "mcp/tests/test_sprint_archive_custody.py"
+          },
+          "id": "PRF-PC2GNV"
+        },
+        {
+          "after": {
+            "blob": "9a2ca5a1b563c5869480471b894d2fdd92787388",
+            "content": "sha256:d8b15ff44926802e815b006478c6dce8c79352b42733b0c231142d6c6dd58006",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_unknown_seat_row_refuses"
+            },
+            "path": "mcp/tests/test_sprint_archive_custody.py"
+          },
+          "before": {
+            "blob": "92727675a97d40c7ec3277321ac17c258d8594b5",
+            "content": "sha256:fafb53b8b7e84652c5f5dca276fc3926835781ce802b9e74a5a7fded6bfab984",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_unknown_seat_row_refuses"
+            },
+            "path": "mcp/tests/test_sprint_archive_custody.py"
+          },
+          "id": "PRF-XSYX1R"
+        },
+        {
+          "after": {
+            "blob": "9a2ca5a1b563c5869480471b894d2fdd92787388",
+            "content": "sha256:a51465f8e708b0e9120597675b940195be19eac26279f5312d2d1690837874d6",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_ambiguous_legacy_rows_refuse"
+            },
+            "path": "mcp/tests/test_sprint_archive_custody.py"
+          },
+          "before": {
+            "blob": "92727675a97d40c7ec3277321ac17c258d8594b5",
+            "content": "sha256:7f590887ddfba45503f6aa87f56321c54156ae10727f853f59fe043a4cb749b6",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_ambiguous_legacy_rows_refuse"
+            },
+            "path": "mcp/tests/test_sprint_archive_custody.py"
+          },
+          "id": "PRF-YVBQHY"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-AY2ZBR",
+      "items": [
+        "sha256:161183062a69253173d1f4d16bde2dbc3e6928f99ee21d54030115c313b9661c"
+      ],
+      "reason": "The DEP-L5 task-document refusal repins changed the proof test bodies for PRF-PC2GNV, PRF-XSYX1R, PRF-YVBQHY; the proofs re-anchor at code tree 8aef4225 and the invariant statement is unchanged.",
+      "revision": 1,
+      "subject": "INV-10GFBN"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-B0GSRR",
+      "items": [
+        "sha256:a5fc493ae0fc866a785335015bd4b7b6c22c2acd16e1f9afc257f62e78fe171d"
+      ],
+      "reason": "Ruff code round at final code tree 7cde18f8: the tests overview statement still holds; its sidecar references were re-recorded at the new tree, and the changed source files (the eight repin tests plus evidence-lifecycle and task_doc_refusal_test_support) now bind to this row. Record-only, no statement change.",
+      "sources": [
+        {
+          "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        },
+        {
+          "blob": "2ac9b20a1f306b3d41d6e735ada9e9d3b84f3746",
+          "path": "mcp/tests/task_doc_refusal_test_support.py"
+        },
+        {
+          "blob": "33281b2b23a5ced4d2c87969e5567f7d7e9125a5",
+          "path": "mcp/tests/test_emptied_sprint.py"
+        },
+        {
+          "blob": "4d094d92b5570281bb1980d8c9bdb2e257739b7f",
+          "path": "mcp/tests/test_master_retirement_refusals.py"
+        },
+        {
+          "blob": "a600855b659a1fa8955edf2afe086552b2700566",
+          "path": "mcp/tests/test_master_retirement_state_machine.py"
+        },
+        {
+          "blob": "dc12070cd6bedcd542136adda93e5c9e8c5ae743",
+          "path": "mcp/tests/test_mcp_dispatch_concurrency.py"
+        },
+        {
+          "blob": "9231d66c067923d0c15c9c3f733e7fbb142e4657",
+          "path": "mcp/tests/test_sprint_archive.py"
+        },
+        {
+          "blob": "9a2ca5a1b563c5869480471b894d2fdd92787388",
+          "path": "mcp/tests/test_sprint_archive_custody.py"
+        },
+        {
+          "blob": "bc1f4f5d82ac19456f1e3edf07e7620364aaa905",
+          "path": "mcp/tests/test_sprint_archive_phases.py"
+        },
+        {
+          "blob": "b70cc9401b6b20af009a977de30937b69f4a8a67",
+          "path": "mcp/tests/test_standalone_master_retirement.py"
+        },
+        {
+          "blob": "9e284e878e624db7db48c1263a32e60cc1fec03f",
+          "path": "mcp/tests/test_untyped_sprint_rows.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-B14AZH",
+      "items": [
+        "sha256:6047a71c8d412ad08ea0153c33c7153c1e57f23658c20c44e8238bbd715d3ff2"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "346618fc1ffeaea60a35ac57fadcb471ac70984e",
+          "path": "mcp/tests/test_onboarding_trace_gate.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_onboarding_trace_gate.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-B5PJTZ",
+      "items": [
+        "sha256:7dcefff5f54cb13732446c07a0f9ab790dcf5033bace9457e70493c47e297ceb"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "57a9d02cb9368158ac152ea6010b478c2a5bf7ed",
+          "path": "mcp/tests/test_knowledge_family_routes.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_family_routes.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-B72FBA",
+      "items": [
+        "sha256:ac0c54d4e9e73bb69120e9b9ce01cd19311e55f630e94c77efa7183d28081916"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "a2954294417e6bb9b24a36f5d824b64093280317",
+          "path": "mcp/tests/test_curator_coherence_publication_discoverability.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_curator_coherence_publication_discoverability.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "3b633f3c26957d56a13eaf1e26e6cf40f7eac483",
+            "content": "sha256:98f6f4d19596b08a18e51648dea3529e4fb6d2593ce78287a757fad3d15d3c25",
+            "locator": {
+              "end": 42,
+              "kind": "line_range",
+              "start": 37
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "3031d7375138a639cb806dee896556e7e8d12b14",
+            "content": "sha256:98f6f4d19596b08a18e51648dea3529e4fb6d2593ce78287a757fad3d15d3c25",
+            "locator": {
+              "end": 42,
+              "kind": "line_range",
+              "start": 37
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-KPC3PQ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-B9WW0B",
+      "items": [
+        "sha256:c39958bc032d55a6cf4633f173fb4b372e0b9013bbe97b39ab02eb9fa07e13d2"
+      ],
+      "reason": "The tree-sitter 0.27 declaration moved with the L13/L21 re-lock; the no-privileged-grammar rule is unchanged, so the realization re-anchors at code tree 1e4bba95.",
+      "revision": 2,
+      "subject": "INV-CSJ1ZD"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-BB3RSS",
+      "items": [
+        "sha256:14de5a3350ec90e3e07b4af79675ab1474874e1d334317b5cd3cb5a9357b2cb4"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "c1df7dc9c76ce0a5dc7de8f59a775a80d48db33b",
+          "path": "mcp/tests/test_knowledge_worklist_leaf.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_worklist_leaf.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-BMPRM6",
+      "items": [
+        "sha256:3319bba5989b79e8fb4ed2ca01476a58beb09c481914bff7bd0d785ddbfb2e3a",
+        "sha256:8a3d9127e54d56be2224477bc714cf13356ea9f8a6ce7ae6aba4b47665406771",
+        "sha256:8f683b8c54ce44e7c8ccfcf9597745e70f387003fd4ffdd33920680099efe21b",
+        "sha256:cf6c374c9f5411e9eca88610cd5cb8311c2f3d42021e580fc243e74b73cb9ecb",
+        "sha256:e57209d3e378c0b4b55dce1d601af8ff90811d3cf5a57e369d26df8d7b9ed195",
+        "sha256:f5539ac4282be470afd46072e7e88c38968308a42e128f4c90ce6a9eda653c1c"
+      ],
+      "reason": "Ruff code round at final code tree 7cde18f8: the source change is import ordering/removal and line wrapping only; the card statement is unchanged, and the sidecar anchors were re-recorded at the new code tree (record-only). MQC is checked on the final pair 7cde18f8/3e635d5f.",
+      "sources": [
+        {
+          "blob": "4d094d92b5570281bb1980d8c9bdb2e257739b7f",
+          "path": "mcp/tests/test_master_retirement_refusals.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_master_retirement_refusals.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-BNPZH7",
+      "items": [
+        "sha256:ca4af471606ab07b55abed5445522ec4ed81ff5b1cd15872f27d372ed2293297"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "ca59a4f2fd8ec92a443e023eca567b43728eba56",
+          "path": "mcp/tests/test_knowledge_leaf_read.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_leaf_read.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-C019H8",
+      "items": [
+        "sha256:1dff44f4f9d67e50aedb69a91a8426316af1df0fd44a891c8b6e27e9c3bd8b16"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "509503bdf36eecc4fa1bf8a141285835c6fb0a58",
+          "path": "mcp/tests/test_instrument_discipline.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_instrument_discipline.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-CBMS2X",
+      "items": [
+        "sha256:0c238c5ba1aed6c65cc941c7d1fba35935e4506b143b48d179d5ce4a3991eb93",
+        "sha256:6a8b9f237bc2a06f5bd8fb5405ec8f45acd87b2822ae49752fb7a6b0b2dc7043",
+        "sha256:81e446d215b6107b9d04379f0433b83b5ad422d3a28eb797daf70a818da525a0",
+        "sha256:8d6d3971801fd639c2f517ac6ebedcc6bab216a81061929122ea587368124fe4",
+        "sha256:b4505560eabc2a0b0b2cae6bc7b44288f8d9ccc9ae7119402fc5e769ffa6b3fa",
+        "sha256:b952cd779740d037f2b688afa788c039deca14a676b83aabd4151d28b57ca015",
+        "sha256:e94f5f18ea52baa1ce62edb7c9105487239787fd16f618b62675a6c6c287427b"
+      ],
+      "reason": "Ruff code round at final code tree 7cde18f8: the source change is import ordering/removal and line wrapping only; the card statement is unchanged, and the sidecar anchors were re-recorded at the new code tree (record-only). MQC is checked on the final pair 7cde18f8/3e635d5f.",
+      "sources": [
+        {
+          "blob": "9231d66c067923d0c15c9c3f733e7fbb142e4657",
+          "path": "mcp/tests/test_sprint_archive.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_sprint_archive.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "dc12070cd6bedcd542136adda93e5c9e8c5ae743",
+            "content": "sha256:97c0b55d793e1ae07c6d9b14947453afc9dad15f6561fb02ac67a05b0345e307",
+            "locator": {
+              "kind": "symbol",
+              "name": "DispatchConcurrencyTests.test_concurrent_calls_keep_context_caches_and_answer_logs_separate"
+            },
+            "path": "mcp/tests/test_mcp_dispatch_concurrency.py"
+          },
+          "before": {
+            "blob": "61278f1db00afedff11cb177bec49b8f57af5928",
+            "content": "sha256:a7a097090ac040bde5aa40e224c07b5d2336a2f8ca024ae349336be1ada7c571",
+            "locator": {
+              "kind": "symbol",
+              "name": "DispatchConcurrencyTests.test_concurrent_calls_keep_context_caches_and_answer_logs_separate"
+            },
+            "path": "mcp/tests/test_mcp_dispatch_concurrency.py"
+          },
+          "id": "PRF-JYKGMF"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-D2BD9H",
+      "items": [
+        "sha256:e322226cfa966cfe65e486a37eb4e0ded06fc7858b1e679910ecea639ac14b36"
+      ],
+      "reason": "The row-772 repair changed the dispatch-concurrency test so the read answer is one TextContent of compact JSON with no structured_content; the proof re-anchors at the repaired test and its facet is unchanged.",
+      "revision": 2,
+      "subject": "INV-T3CE64"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "33bb6a4331a933a40ad2b7303600d79576d432d1",
+            "content": "sha256:0f88f3c63d823a071348794c8410e63c1ed07fc0129416065e44a8888e2ccab6",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "cfe5171cf61ecc409aa4ad7893c776aeee2ec826",
+            "content": "sha256:3df8500aece9881c488f645603b3912926d0bd747ca6e644414a4183141f3fcc",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-DWBCCP"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-D51XQ1",
+      "items": [
+        "sha256:e60ee86d617cdb490aad9f68f19a835ad4ecc47b5b551158a1e17062fbfd4f97"
+      ],
+      "reason": "Re-recorded after the L16 sync; the realization anchors now name the final code profile blob 33bb6a43 / sha256:91d05120 and its current content, so the row re-anchors at the final code tree d46421b0 on 4ab5e973.",
+      "revision": 2,
+      "subject": "INV-FRMTDQ"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-D5PKH0",
+      "items": [
+        "sha256:36b7a0027b7dc7809455e9f4fdc662ce2b3f583ee59e8542f4b07b215763c238"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "e614928ddff39aa02dafe0ea5fcb3a999c2b2e17",
+          "path": "mcp/tests/test_evidence_lanes.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_evidence_lanes.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-DA9676",
+      "items": [
+        "sha256:24525506b5077231b959f58befd9a6c8e8199a2ce57c7e11076b7388e7149bb1"
+      ],
+      "reason": "32 current-tense count lines fixed to 19 contracts and 127 artifacts. Count repair round from L12 final code (mcp/tests/evidence-lifecycle.toml at 6c94e6c8 over a6c9551c): 19 contracts / 127 artifacts. Whole-tree scan found 74 named count hits: 33 current-tense lines fixed (32 in evidence-lifecycle.toml.md, 1 in test_curator_review_assessment_publication.py.md); 41 left as history (40 revision-dated history rows and the earlier 18-contract/120-artifact snapshot at evidence-lifecycle.toml.md:730). test-evidence-lanes and overview cards had 0 current-tense stale count hits. Full fixed-vs-history hit list: scratch/l12-count-scan-round.json. No revision-dated history row changed.",
+      "sources": [
+        {
+          "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/evidence-lifecycle.toml"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-DKWQYV",
+      "items": [
+        "sha256:e9336711c8dbd8b364b89a3901eb7ad0dfbd58a64e3473388cc54893b5b0eeb3"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "3817940555ea17f9d31013646c648a96699094b4",
+          "path": "mcp/tests/test_knowledge_gate_routes.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_gate_routes.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-EAA85D",
+      "items": [
+        "sha256:0833f15c36628f926d0a7ebe0675704aa7b6e8377bf166804690605174850e28"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "08bea4f9b3ca380cc4c3bb5a101b29d3db8479d2",
+          "path": "mcp/tests/test_knowledge_review_surface.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_review_surface.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-F91PEP",
+      "items": [
+        "sha256:d50bcdc22630e0c995c49501ca427a07cfef8ca1f514a710cda76aa7ba6bef54"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "e387e20d2d112b8a2e55682a24f40865dfcbc25c",
+          "path": "mcp/tests/test_read_anchor_memo.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_read_anchor_memo.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-FD4C3G",
+      "items": [
+        "sha256:9be1f7a727793cb1824b6d9fb5f822345d45c500fc450643489b0ce2f17f0ea5"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "b9991ab53e44e727208b5ce953c5a72c0e9ad25d",
+          "path": "mcp/tests/test_task_projection.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_task_projection.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-FDDRZJ",
+      "items": [
+        "sha256:bd1cef4ec05c7c568d9bf43b8d7bee31af9b48c038bf5ecee1e8e597c505b83d"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "6524de15cb8e3481454eaa8e94d67a6e646fa201",
+          "path": "mcp/tests/test_task_document_body_lookup.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_task_document_body_lookup.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-FGTC8N",
+      "items": [
+        "sha256:4f223be3e268c0513eaccc0dc8922d7f68f5e9b2102902163d3d526146ee020e"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "98815d30e11cd49318c46d378120468004db7891",
+          "path": "mcp/tests/test_kernel_pure_regressions.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_kernel_pure_regressions.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-FT1F9E",
+      "items": [],
+      "reason": "Revised DEC-PPC47C at the L12 over L21 pair: the cp314-wheel reconsider condition is met by websockets 17.4 (uv.lock lines 1498-1545), raised by DEP-R11@v1 / 261125-DEP-L12. The L91 choice remains chosen for the L91 move; the later dependency-refresh leaf follows from the met condition. No new alternative was chosen and no developer question is opened.",
+      "revision": 2,
+      "subject": "DEC-PPC47C"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-G488H8",
+      "items": [
+        "sha256:16070d2a64498561d130abb4d915314e6e187d91e906ace936b4957b826d1a8b"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "ac53ee63e71fc1466cc080cb13729c0064c5ed03",
+          "path": "mcp/tests/test_knowledge_crossing.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_crossing.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-G7TM9A",
+      "items": [
+        "sha256:01b8bed6275c51c49051e831034a7e6d7eb54d7c09c65879f49520bec6d86a0e"
+      ],
+      "reason": "Re-confirmed DPD-CZBR1Q at the final L12 code tree 6c94e6c8 on a6c9551c after the fourth DEP master sync; the record revision is 28 and the document statements remain true.",
+      "revision": 28,
+      "subject": "DPD-CZBR1Q"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-GE68A1",
+      "items": [
+        "sha256:6f9b44aa1f2be30612d2c8b928d67c47fdb6454db1f1e798f1520aa19f7a0976"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "9839c9e547dcd8e3341a62da7f9166dc08ba7271",
+          "path": "mcp/tests/test_knowledge_history_files.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_history_files.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "9231d66c067923d0c15c9c3f733e7fbb142e4657",
+            "content": "sha256:d0613d5c6a50a1bdf1565bd6d5e8f741e37fd1f90ae2aac6da31859a3e4df920",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_archive_names_every_blocked_master_in_one_refusal"
+            },
+            "path": "mcp/tests/test_sprint_archive.py"
+          },
+          "before": {
+            "blob": "a7314ab8cd11328b8d8cdfb8adac64ff2dc69e45",
+            "content": "sha256:a0b99326ca09662b74e9bd8fd1f3a06526d614e31a483b8cc4f1fef02fa985b3",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_archive_names_every_blocked_master_in_one_refusal"
+            },
+            "path": "mcp/tests/test_sprint_archive.py"
+          },
+          "id": "PRF-KXFY3Q"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-GEEXBX",
+      "items": [
+        "sha256:557017c341b9a403b41f2e97f7f3750b1884f57b88a57caf271c8326ee9d9369"
+      ],
+      "reason": "The DEP-L5 task-document refusal repins changed the proof test bodies for PRF-KXFY3Q; the proofs re-anchor at code tree 8aef4225 and the invariant statement is unchanged.",
+      "revision": 1,
+      "subject": "INV-4MGFDR"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-GMJGGY",
+      "items": [
+        "sha256:4b8268806ae22f715ef094a39f4ec2a2ddefc087a7c3f239fe85dc74b6ebb324"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "4f1ab6d9c150e96c234127a7f40c93a768c81e1f",
+          "path": "mcp/tests/test_knowledge_reader_tree_coverage.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_reader_tree_coverage.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-GSEFHV",
+      "items": [
+        "sha256:e2f9b28668a264c2e8de07fb66b7490e3b1ad97c9aa04192dd0ed3ec97d1eb2a"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "a5222c4eec50b2e2ccd24fd1e8e8fb1a18964b32",
+          "path": "mcp/tests/test_knowledge_read_scope.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_read_scope.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "3b633f3c26957d56a13eaf1e26e6cf40f7eac483",
+            "content": "sha256:fe3e0e061d2c9b785ec2d5f42aaf8af8308b60352d173bfa7421f47676d62b60",
+            "locator": {
+              "end": 42,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "3031d7375138a639cb806dee896556e7e8d12b14",
+            "content": "sha256:d5699362f6436265914b48540cb4d8517ea2cc4f6208e62ff6abbf43f094ac12",
+            "locator": {
+              "end": 42,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-K062EX"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-GSEQEM",
+      "items": [
+        "sha256:0f1bf5a192d0a39acd0b9352bce165a3301232c27467b6382c29efcc47b54106"
+      ],
+      "reason": "The dev-extra Pyrefly/pyright declarations are unchanged; the touched 10-42 block moved with the websockets dependency line, so the realization re-anchors without a meaning change. At the L21-plus-L12 pair (code tree 1e4bba95) the same ranges moved again under the L13/L21 re-lock; the realization re-anchors at the candidate without a meaning change.",
+      "revision": 1,
+      "subject": "INV-Y212FN"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-GWZ8AX",
+      "items": [
+        "sha256:9462a94ea2d31d68a36bbca07c687c318640c2afdd069487c61806c1439f0511"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "f43f2cfeb97e1480b885bba3821e2ae00214aee4",
+          "path": "mcp/tests/test_knowledge_diff_scope.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_diff_scope.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-HBSNQ1",
+      "items": [
+        "sha256:b5eaeb8e0f3dcd9ca2a18c62782eed011ad04e400291626b2ca0ef5f815152b1"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "08c6a57293dca2a8883c2fc89c3ecdd1acf81782",
+          "path": "mcp/tests/test_knowledge_diff_attribution.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_diff_attribution.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-HNHMXA",
+      "items": [
+        "sha256:5a3e51aaded01253bdee3944753059a597db6d99954c1312b8ba990bb22bcf7e"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "c7bf5f92752d5c7050f25a9ca2eef255baad2a78",
+          "path": "mcp/tests/test_knowledge_currentness.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_currentness.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-JAHDVW",
+      "items": [
+        "sha256:5038ad5033c38c084294e2a0765ee27c3fe0a08bb529fa1583d6668d27bab8ca"
+      ],
+      "reason": "Re-confirmed DPD-86HJGF at the final L12 code tree 6c94e6c8 on a6c9551c after the fourth DEP master sync; the record revision is 37 and the document statements remain true.",
+      "revision": 37,
+      "subject": "DPD-86HJGF"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-K1WWYJ",
+      "items": [
+        "sha256:be53c8e81f8382985889d780990bc06f725683770108a2c099cf2eed743d49dc"
+      ],
+      "reason": "Re-confirmed DPD-GHEXS9 at the final L12 code tree 6c94e6c8 on a6c9551c after the fourth DEP master sync; the record revision is 25 and the document statements remain true.",
+      "revision": 25,
+      "subject": "DPD-GHEXS9"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-KH98T4",
+      "items": [
+        "sha256:7562f6d76670eb835e63aad377a38d700ef0478025ff3a75ce4222b024e49c42"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "2624f6a91df5eda68266647ac063ce45c8b8bb6f",
+          "path": "mcp/tests/test_review_family_member_sources.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_review_family_member_sources.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-KSVRT3",
+      "items": [
+        "sha256:7ff511d5d36d40307f7a0fc9e23ca7383f8692f5edff2ab1dcdaeb64823bd097"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "99896de847cf457209b32c62e5db1eb7b85cdb3a",
+          "path": "mcp/tests/test_review_unexplained_lane.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_review_unexplained_lane.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-10GFBN",
+          "revision": 1
+        },
+        {
+          "id": "INV-A704ST",
+          "revision": 1
+        },
+        {
+          "id": "INV-G4ED1Q",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-KZG2JJ",
+      "items": [
+        "sha256:be3db45528291156a6de87924dc8684892eec188734860ebaf76e028fd7aad1a"
+      ],
+      "reason": "The family guarantee and member list are unchanged; the touched member realizations re-anchor at code tree 8aef4225 after the L18-plus-L12 re-lock and DEP-L5 test-side repins.",
+      "revision": 1,
+      "subject": "FAM-KVC8JB"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-M8W7JV",
+      "items": [
+        "sha256:bea846fde4134aa69c286b76fbd2853eb8f0c2e06c1eea7055233a4c98d271ac"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "c9ea5e59144137567efd4d48dbec29c997a58a16",
+          "path": "mcp/tests/test_knowledge_index_surfaces.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_index_surfaces.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-MBEKMA",
+      "items": [
+        "sha256:02ac226ab676f0103bfc05d397b983907703cc7d8cc222e309f61433cabcb0e4"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "ea4492b964ab7b9ce5113501e5f706b70e4d44b0",
+          "path": "mcp/tests/test_pause_stop_only_end_to_end.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_pause_stop_only_end_to_end.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-MMYMR7",
+      "items": [
+        "sha256:53206c0aac680b6cf60b378c15ec2ed7593ce4b686d36e672b67ebe8f825a919"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "b18e57337b3833e796714b31fa9e79f295a125ca",
+          "path": "mcp/tests/test_capsule_launch_wiring.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_capsule_launch_wiring.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b70cc9401b6b20af009a977de30937b69f4a8a67",
+            "content": "sha256:f3b690931d5c19559bafdc63dba3c81fd924caa057443bee0bca82e89be42d2b",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_any_exception_before_archival_ends_restored_on_both_routes"
+            },
+            "path": "mcp/tests/test_standalone_master_retirement.py"
+          },
+          "before": {
+            "blob": "139e788dbd8dcb39da0498d136bf9d05282d5b02",
+            "content": "sha256:f59717cea4a517e5b6cbf1b9bbb588f87e4be4d5f10a71caf70838a4b6454fd9",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_any_exception_before_archival_ends_restored_on_both_routes"
+            },
+            "path": "mcp/tests/test_standalone_master_retirement.py"
+          },
+          "id": "PRF-S37G97"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-MX8VAJ",
+      "items": [
+        "sha256:cbd406b61c52eb715dd0eade4086efed51df34c50043186f890c9bea7a3623f6"
+      ],
+      "reason": "The DEP-L5 task-document refusal repins changed the proof test bodies for PRF-S37G97; the proofs re-anchor at code tree 8aef4225 and the invariant statement is unchanged.",
+      "revision": 1,
+      "subject": "INV-H88VNZ"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-N3Q8DQ",
+      "items": [
+        "sha256:1b11652f45fd828e03a8689f3bfae4ead0f3e59ee1bb9bf0e17e28386d49d9bb"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "dade756cab6395af1f9da4677342c28398b45017",
+          "path": "mcp/tests/read_scope_test_support.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/read_scope_test_support.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "33bb6a4331a933a40ad2b7303600d79576d432d1",
+            "content": "sha256:91d051201816c461d0a96a40ab5ce6276e10bd58369b1c56e988788ca28831f9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "cfe5171cf61ecc409aa4ad7893c776aeee2ec826",
+            "content": "sha256:b9de8600bcffe5999ffc21f443bf406aa7f4933bcb725810b17500a45b3f2911",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-VY12CQ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-NAJH4F",
+      "items": [
+        "sha256:90187f2f93ad9a76e1bb5267cc6935ab4f44567561ad8921cebe782287ca8554"
+      ],
+      "reason": "Re-recorded after the L16 sync; the realization anchors now name the final code profile blob 33bb6a43 / sha256:91d05120 and its current content, so the row re-anchors at the final code tree d46421b0 on 4ab5e973.",
+      "revision": 1,
+      "subject": "INV-8B9XTK"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-NBSZRK",
+      "items": [
+        "sha256:7f02542ee38c865d3130851cad3257279be916a2fdce8d1faa0f4e261ea5465a"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "57d707d85cd92b037c1dc86bfb3a310db97446eb",
+          "path": "scripts/e2e_harness/run_fresh_user.py"
+        }
+      ],
+      "subject": "onboarding:scripts/e2e_harness/run_fresh_user.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7VGMWY",
+          "revision": 2
+        },
+        {
+          "id": "INV-XG226D",
+          "revision": 2
+        },
+        {
+          "id": "INV-XWNDYE",
+          "revision": 1
+        },
+        {
+          "id": "INV-Y2SXDZ",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-NBVTA7",
+      "items": [
+        "sha256:a49254079e560ebd680fcf353c703a8e389cc74f14f486cdd8dd45adbd994fcf"
+      ],
+      "reason": "The family guarantee and member list are unchanged; the touched member realizations re-anchor at code tree 8aef4225 after the L18-plus-L12 re-lock and DEP-L5 test-side repins.",
+      "revision": 3,
+      "subject": "FAM-Z69A94"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-ND2CHP",
+      "items": [
+        "sha256:20bcfe3c06c9e4b7fa0834b8d4266160d8a389fed2f2b23a6254df27be6f4202"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "014e498e91f9f4b99f786496f96a843a2594a264",
+          "path": "mcp/tests/test_knowledge_review_one_sided_statements.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_review_one_sided_statements.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-NHC3Q1",
+      "items": [
+        "sha256:109a3e3b8dacd13d7011dc0980ecab23f6184d30edb731a3442bce38e028d774"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "b8d90c27e4e7d4b99088e5c8e0a5e90dfa23fb7e",
+          "path": "mcp/tests/test_knowledge_store.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_store.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-NHP9ZR",
+      "items": [
+        "sha256:52b84c935b8d243c579780d8a214c7c29cb80d06fdd7224e318de4952ec6d731"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "5326dde5297deef1bfee2f628ae5f7843ca2e89d",
+          "path": "mcp/tests/test_knowledge_review_resolution_and_route.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_review_resolution_and_route.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-NWRMZD",
+      "items": [
+        "sha256:4cac668ab1f9d2de6609a626b51e863f3be7ca12696b01904125a4744b1d18c6"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "2752814792df538b1f2af5dc080ab27db3712ade",
+          "path": "mcp/tests/test_lifecycle_playthrough_end_to_end.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_lifecycle_playthrough_end_to_end.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-PKXS3A",
+      "items": [
+        "sha256:6dcd229626c2acb0e42ee46fa1c298bcd0ee7bedd57262abbb398dc7b5ee6182"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "0a72e2638ee6764f1790d47bd2ae3a5f34f63e50",
+          "path": "mcp/tests/test_review_intent_summary.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_review_intent_summary.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-PMAVDE",
+      "items": [
+        "sha256:0eb456ed489db44e2dc16a8ab751ac77a0c3422ddc05fe31fedb25a3269509ad"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "09457d7c9f56df389c27f22b74a9a73c780e0ec9",
+          "path": "mcp/tests/test_knowledge_route_chain.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_route_chain.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-QCQZ4E",
+      "items": [
+        "sha256:819a2aa6d1cab2dde57bfa7c62a34135e7af4b2eeafcc621165e94baad216280"
+      ],
+      "reason": "The new card describes the shared typed-refusal assertions used by the eight repaired test modules; the row binds the new source.",
+      "sources": [
+        {
+          "blob": "2ac9b20a1f306b3d41d6e735ada9e9d3b84f3746",
+          "path": "mcp/tests/task_doc_refusal_test_support.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/task_doc_refusal_test_support.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-QD6CYM",
+      "items": [
+        "sha256:00efadb3e4cf657ba43fcd4c1618f0060092fa0abf85c5719acc072d11a5bd08",
+        "sha256:12cbd26043f984d58ee958ce18b0ff6db39255e87e0f669d933ddcde114b25d0",
+        "sha256:33c67effb90890e8ef825f845d8699623709e9c8eead4e9da91488b31fd9cd48",
+        "sha256:9782028af6061e74980c728c4931e780adb11dd4a28063e4927b14a170ae1c94",
+        "sha256:9bb06e0f46e1b923bc05a70e5abfbd404f3f6e21afdb474d55fcf247ff9906e9",
+        "sha256:dd62a791d4649d1b5391721c0bc103ab4be05a9fe196aa4b4ce8ca1050c2a041",
+        "sha256:ecd27f6bb1431eeb580d66a3ac14732a0d14bddbb4a061d397beb3f505e33e3f",
+        "sha256:f3a6613f8a822ce6c72b6c46ec8e5b61a34a8d34aa50aca286ade8708f1706ab"
+      ],
+      "reason": "Ruff code round at final code tree 7cde18f8: the source change is import ordering/removal and line wrapping only; the card statement is unchanged, and the sidecar anchors were re-recorded at the new code tree (record-only). MQC is checked on the final pair 7cde18f8/3e635d5f.",
+      "sources": [
+        {
+          "blob": "33281b2b23a5ced4d2c87969e5567f7d7e9125a5",
+          "path": "mcp/tests/test_emptied_sprint.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_emptied_sprint.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-QJQ46Y",
+      "items": [
+        "sha256:f50ae97ed89125c6618f01f29fecc501dc65cbe9a3e1f6fc1e6e1b7b6e3f6e31"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "f71d2f06be49d435153b9c1758713da504a05c2e",
+          "path": "mcp/tests/diff_scope_test_support.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/diff_scope_test_support.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b70cc9401b6b20af009a977de30937b69f4a8a67",
+            "content": "sha256:9e6da6a35d6a93f2b89c92dd087e8d756e924c70c831416895e8e4f109c79950",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_lone_master_partial_hook_failure_keeps_the_retirement_and_retries_cleanup_only"
+            },
+            "path": "mcp/tests/test_standalone_master_retirement.py"
+          },
+          "before": {
+            "blob": "139e788dbd8dcb39da0498d136bf9d05282d5b02",
+            "content": "sha256:d488304ae4594ddc3322add6ad4587025719469ce008c9dc9c3a2546d68da208",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_lone_master_partial_hook_failure_keeps_the_retirement_and_retries_cleanup_only"
+            },
+            "path": "mcp/tests/test_standalone_master_retirement.py"
+          },
+          "id": "PRF-CNHZ7D"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-QPF1FA",
+      "items": [
+        "sha256:1fd5bd9838dff933d8ab2bace73468600e5b32dca93dc468f5ddf0b93fc3547f"
+      ],
+      "reason": "The DEP-L5 task-document refusal repins changed the proof test bodies for PRF-CNHZ7D; the proofs re-anchor at code tree 8aef4225 and the invariant statement is unchanged.",
+      "revision": 1,
+      "subject": "INV-SS31ZW"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "content": "sha256:5e91092cbb30a1af028c25327b44888f6bd866e06815363201102be1ab3ac3a5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "c49d6b2848bb94a0ca68ef00477dba1ed6fccc3c",
+            "content": "sha256:6383d18162001f8d4721e457cb68cae9ce87d02e9c90c38f75d5fda19d1bd4e8",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-8RHQED"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-QTNGR9",
+      "items": [
+        "sha256:b71628a07a2f544b12e8eab4ae388046edf7e24ad5bf1c9d000e8382e444943f"
+      ],
+      "reason": "Fourth DEP master sync (code a6c9551c / tree 6c94e6c8) moved the RLZ-8RHQED anchor; the invariant is unchanged and the realization re-anchors at the final code tree. This row records the post-sync re-anchor.",
+      "revision": 3,
+      "subject": "INV-H1BCMX"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-QWZMRQ",
+      "items": [
+        "sha256:002f4e24ee4699084e6abcb07b6aff238a23285b1b2893bb4a9d52fdbf9e2d4d"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "1e2e355c1da61d56ca7b0745abbe5f339123f7f9",
+          "path": "mcp/tests/test_mcp_memory_bounded_stdio.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_mcp_memory_bounded_stdio.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-R8EZ04",
+      "items": [
+        "sha256:0965a502c6f392f646111da211ecffc9c243cf3f77583ca148ef3be7cace25da",
+        "sha256:b53eb7309f69088f35342747eaaec116a111ac222a6ef8d1293bfa257bcdb315"
+      ],
+      "reason": "Re-confirmed CONTRIBUTING.md at the final L12 code tree 6c94e6c8 on a6c9551c and recorded revision 52; the fourth DEP master sync from main did not change the document statements.",
+      "revision": 52,
+      "subject": "DPD-78737N"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-RB3PQG",
+      "items": [
+        "sha256:016df992a7c9573cf9e91a585d8c229119aec6532366263fb2055ec712145474",
+        "sha256:172ee7159eca7c295804f2447604014a90b3daa40c871aa48ee7259b2bfd8cb1",
+        "sha256:246efb80ed78b6c38166aba3220d8098215080e72c3feb55594cde09f70b0e37",
+        "sha256:8395048dd6f8d4e10893c1e421fa99d8b2031d4d1c195512a0e6378e1fd9088a",
+        "sha256:c7cdb66a9f5d93169a9377b7066b2500f80ce1dc136e24d18a915b67e94b39a1",
+        "sha256:d7c5f92e4056be15033bf1ca9155e13827f4b1e90c390091172518e0e839d28a",
+        "sha256:f600554ea93b3540e8929bb8b0d16487aa771712df756cdc30375a6cffdcb2f6"
+      ],
+      "reason": "Ruff code round at final code tree 7cde18f8: the source change is import ordering/removal and line wrapping only; the card statement is unchanged, and the sidecar anchors were re-recorded at the new code tree (record-only). MQC is checked on the final pair 7cde18f8/3e635d5f.",
+      "sources": [
+        {
+          "blob": "bc1f4f5d82ac19456f1e3edf07e7620364aaa905",
+          "path": "mcp/tests/test_sprint_archive_phases.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_sprint_archive_phases.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-RWZ0BW",
+      "items": [
+        "sha256:eb779d5f74f8e06416935a076cd92a6a4cb9357e1e7337c70101c4be31a595bb"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "d5c5bcc2b42a937331bff5916696b3954a234cf1",
+          "path": "mcp/tests/test_tool_response_conformance.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_tool_response_conformance.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-S3T7Y7",
+      "items": [
+        "sha256:3f7312f6f067c898f28c35e756f8bacdd827f1ea536c7ec72cedff6e6ebeeae1"
+      ],
+      "reason": "Re-confirmed DPD-0K35N0 at the final L12 code tree 6c94e6c8 on a6c9551c after the fourth DEP master sync; the record revision is 18 and the document statements remain true.",
+      "revision": 18,
+      "subject": "DPD-0K35N0"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-S4HN70",
+      "items": [
+        "sha256:5d7b4374f146ada25583e6e9ef4dafd3a6baf403b6ce91e5ed94785c49069b3e"
+      ],
+      "reason": "Re-confirmed DPD-K2QMWQ at the final L12 code tree 6c94e6c8 on a6c9551c after the fourth DEP master sync; the record revision is 33 and the document statements remain true.",
+      "revision": 33,
+      "subject": "DPD-K2QMWQ"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-S73TNV",
+      "items": [
+        "sha256:19091bb02b2eea525a0f0ab6dadfc73805294f0087ab99960cb72e5d5deaafa6"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "5e4588b8d624993c271d695b9b24063c29eeb30e",
+          "path": "mcp/tests/test_knowledge_index.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_index.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-SGGJN8",
+      "items": [
+        "sha256:95049d5606bfa1f01d0d0f93d0e7ad8bcb670110d16465aa63f17176fb9f5ed2"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "c4a411ef16912c22689033ed0f5c6d91bd452b34",
+          "path": "mcp/tests/multi_language_soundness_fixtures.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/multi_language_soundness_fixtures.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "7934c9cd19f302ad0af1d715a57bb2707e4ce8b1",
+            "content": "sha256:c0948ce3eff72fc0b397f23a6fdc359ed81ead9c27fbee52f737508811e7f46e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "pyproject.toml"
+          },
+          "before": {
+            "blob": "b520c3a78cd4ab7c42e14e4dffdf122a1c563315",
+            "content": "sha256:3711458572df1e9658270d26db0cf50a1656b27b3a33e7e04698ba33401ecb81",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "pyproject.toml"
+          },
+          "id": "RLZ-G47RTT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-SHBX19",
+      "items": [
+        "sha256:38f0b20f81dc31556bf50766cdee5aa21acfe784030c3cddabf528ed347f9e45"
+      ],
+      "reason": "Fourth DEP master sync (code a6c9551c / tree 6c94e6c8) moved the RLZ-G47RTT anchor; the invariant is unchanged and the realization re-anchors at the final code tree. This row records the post-sync re-anchor.",
+      "revision": 1,
+      "subject": "INV-PDCN3H"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-SPKRHQ",
+      "items": [
+        "sha256:af2012ad0c34417db5b32c3b395391567198bb063fdd20043bd02d9b9d0ea7fb"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "8782b8087fda99980b7af7701739e7ff9a3541f3",
+          "path": "mcp/tests/test_closeout_projection_source_classification.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_closeout_projection_source_classification.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "33bb6a4331a933a40ad2b7303600d79576d432d1",
+            "content": "sha256:91d051201816c461d0a96a40ab5ce6276e10bd58369b1c56e988788ca28831f9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "cfe5171cf61ecc409aa4ad7893c776aeee2ec826",
+            "content": "sha256:b9de8600bcffe5999ffc21f443bf406aa7f4933bcb725810b17500a45b3f2911",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-8ZDDHS"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-SY5REH",
+      "items": [
+        "sha256:3c6f9df6525cde8da601abd143d6a30a802ac7cc6cd40a33c22258aa8e0352f1"
+      ],
+      "reason": "Re-recorded after the L16 sync; the realization anchors now name the final code profile blob 33bb6a43 / sha256:91d05120 and its current content, so the row re-anchors at the final code tree d46421b0 on 4ab5e973.",
+      "revision": 2,
+      "subject": "INV-Y2SXDZ"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-T4TVJP",
+      "items": [
+        "sha256:16a20ef8e0773d98f08165207e79a008229ceedea394850292068cca20c4eb0a"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "b88287461b307446f70db6c1c509b1f8032c2621",
+          "path": "mcp/tests/test_knowledge_worklist.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_worklist.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-TEECZS",
+      "items": [
+        "sha256:8abc7a414734854184efbea13ef390c89abf765582e1c799c3a0945577dbcc9e"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "b52f280e9aa3e6cfc4f32f0ae7c60db7f8f78231",
+          "path": "mcp/tests/test_review_assessments.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_review_assessments.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-V4A5K0",
+      "items": [
+        "sha256:ac5cc0307b8462f3b5ed68bd2851d00ef69737e691bb05e791b379b0a47b8812"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "27ef5773a2dfaf104a95a4c3640adfad1fbece52",
+          "path": "mcp/test_support/agents_remember_test_support/code_quality/record_integrity.py"
+        }
+      ],
+      "subject": "onboarding:mcp/test_support/agents_remember_test_support/code_quality/record_integrity.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-V95ZW4",
+      "items": [
+        "sha256:f1c613c2e1202635f9257a4ded9d9f6390f2b0d6271ce2edf9788fe73a8a2dad"
+      ],
+      "reason": "The fourth DEP master sync changed mcp/certification-profile-v1.json, mcp/pyproject.toml and mcp/uv.lock; the mcp route overview still holds, and this no-impact row re-binds its source blobs.",
+      "sources": [
+        {
+          "blob": "33bb6a4331a933a40ad2b7303600d79576d432d1",
+          "path": "mcp/certification-profile-v1.json"
+        },
+        {
+          "blob": "3b633f3c26957d56a13eaf1e26e6cf40f7eac483",
+          "path": "mcp/pyproject.toml"
+        },
+        {
+          "blob": "37769bf4735fae9d511425c931d76be899080a9a",
+          "path": "mcp/uv.lock"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-VBWCKS",
+      "items": [
+        "sha256:5f8248fbb4f2ce1d731c41b9b7356ef55b8d14298fd8be9f0212b37092b6803a"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "4f7f1cbd45fd13dbca164afff48eeea241bf146d",
+          "path": "mcp/tests/test_terminal_preview_expectation.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_terminal_preview_expectation.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-VQBCQJ",
+      "items": [
+        "sha256:eefaa2cc89330deba761f8d3c47cfe7c1a253a8dc0b9213e756e9f4f0cc59cf9"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "6225987c6e00d97ca42132b37ecbb0446f5ba773",
+          "path": "mcp/tests/test_knowledge_conversion.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_conversion.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "9a2ca5a1b563c5869480471b894d2fdd92787388",
+            "content": "sha256:e7738f14f2512ead18b2220a0b98757132569a8535fe9ace28cbab00c6bded22",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_recorded_retry_refuses_missing_master_custody"
+            },
+            "path": "mcp/tests/test_sprint_archive_custody.py"
+          },
+          "before": {
+            "blob": "92727675a97d40c7ec3277321ac17c258d8594b5",
+            "content": "sha256:47d2e4270cb74324eaf306ca18c91b8d6e6748a99e205ff9d3031731d5c95455",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_recorded_retry_refuses_missing_master_custody"
+            },
+            "path": "mcp/tests/test_sprint_archive_custody.py"
+          },
+          "id": "PRF-163F81"
+        },
+        {
+          "after": {
+            "blob": "9a2ca5a1b563c5869480471b894d2fdd92787388",
+            "content": "sha256:b75e973cedb5a97d25bbc69241733a72a7f8b4026d1dffa4d8bb26d61f34a319",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_recorded_retry_refuses_changed_archived_sprint_bytes"
+            },
+            "path": "mcp/tests/test_sprint_archive_custody.py"
+          },
+          "before": {
+            "blob": "92727675a97d40c7ec3277321ac17c258d8594b5",
+            "content": "sha256:cf98daaf589fe462933e01e4c27d2ad359d7fb0e98c3fa6f8086495ff96ce499",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_recorded_retry_refuses_changed_archived_sprint_bytes"
+            },
+            "path": "mcp/tests/test_sprint_archive_custody.py"
+          },
+          "id": "PRF-8Z1R7G"
+        },
+        {
+          "after": {
+            "blob": "9a2ca5a1b563c5869480471b894d2fdd92787388",
+            "content": "sha256:eb430631ea7378316dd9fb2eb13e4582a8835b9e8d231625b3b811a1f6e9bab9",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_resumed_prefix_failure_restores_all_and_removes_record"
+            },
+            "path": "mcp/tests/test_sprint_archive_custody.py"
+          },
+          "before": {
+            "blob": "92727675a97d40c7ec3277321ac17c258d8594b5",
+            "content": "sha256:7006eef963be7a84aca5a274d80bcc3551a6626e99cf7c8b26d6d0b666778c90",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_resumed_prefix_failure_restores_all_and_removes_record"
+            },
+            "path": "mcp/tests/test_sprint_archive_custody.py"
+          },
+          "id": "PRF-PV2RT1"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-VYP4RY",
+      "items": [
+        "sha256:ec85d42b98b9c8b3759ea68b5a653c3bf5593b44a941b8a9d8e9cea094cd68a1"
+      ],
+      "reason": "The DEP-L5 task-document refusal repins changed the proof test bodies for PRF-163F81, PRF-8Z1R7G, PRF-PV2RT1; the proofs re-anchor at code tree 8aef4225 and the invariant statement is unchanged.",
+      "revision": 1,
+      "subject": "INV-G4ED1Q"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-W6EN83",
+      "items": [
+        "sha256:e97388e8617af47f8c27fd9b7e17fab03985582e3324899c3fba5d5d19f267cd"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "52c612f24f8a11ebd50a596cfdad580c051603b7",
+          "path": "mcp/tests/test_knowledge_reader.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_reader.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-W75B2W",
+      "items": [
+        "sha256:d0defa329e7c5639d9a9dd7bd5161f1cb29dcd03e08c0aa7a9f0e67dec4d13d0"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "c016bb78fdf29532debe7734de0bd6f6011834c1",
+          "path": "mcp/tests/test_knowledge_requirement_reference_contract.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_requirement_reference_contract.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "37769bf4735fae9d511425c931d76be899080a9a",
+            "content": "sha256:c3cac5a3dea814f9588ab3e04bb290c96f0a7b7edf6e75efbd40df8b45781248",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "55ff3b59f17db77ad24377046ba6df3b9f80c3ef",
+            "content": "sha256:f517f7540e1802c0e8b8e8665ecf12a829ac177dba070524b34306f57a85f18a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-D34EAS"
+        },
+        {
+          "after": {
+            "blob": "3b633f3c26957d56a13eaf1e26e6cf40f7eac483",
+            "content": "sha256:70003acce60b80beda7faad4072dd18ffe61c580d63437713bacf2bf7f2cf5b6",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "3031d7375138a639cb806dee896556e7e8d12b14",
+            "content": "sha256:379208880acc8a5f45f0e829207705e5b4b6b77ca26858a2b2264da127af24b5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-K7SH9W"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-WQPYFB",
+      "items": [
+        "sha256:3a31598b10e154d58e9cc287bda2f71f1d7da1fd7958cf8c223047e45657717b"
+      ],
+      "reason": "The websockets declaration moved from the 12-15 line to the 17 major line (`websockets>=17,<18`) and `mcp/uv.lock` re-resolved it to 17.4; the range-and-weekly-refresh rule is unchanged, so the two realizations re-anchor at the candidate and the new websockets line and resolution join the same obligation. At the L21-plus-L12 pair (code tree 1e4bba95) the same ranges moved again under the L13/L21 re-lock; the realization re-anchors at the candidate without a meaning change.",
+      "revision": 1,
+      "subject": "INV-41H1CS"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-WWRQ9C",
+      "items": [
+        "sha256:da20ec23f3151d58fc5f1bcc64314d919794e913d92cc475905423c35ce43a5b"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "2959895bcaa7731db7b61a82a290094350cefb15",
+          "path": "mcp/tests/test_tool_entry_point_sweep.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_tool_entry_point_sweep.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-WYP8FY",
+      "items": [
+        "sha256:8e6b863b6967a32b0984707cbc01e00e88af163c7a05e4fa1c6139c619ec57b5"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "5611dfabbfb044d0e59b1487b317ac3c21e8332d",
+          "path": "mcp/tests/test_knowledge_revision_seals.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_revision_seals.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "9a2ca5a1b563c5869480471b894d2fdd92787388",
+            "content": "sha256:a51465f8e708b0e9120597675b940195be19eac26279f5312d2d1690837874d6",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_ambiguous_legacy_rows_refuse"
+            },
+            "path": "mcp/tests/test_sprint_archive_custody.py"
+          },
+          "before": {
+            "blob": "92727675a97d40c7ec3277321ac17c258d8594b5",
+            "content": "sha256:7f590887ddfba45503f6aa87f56321c54156ae10727f853f59fe043a4cb749b6",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_ambiguous_legacy_rows_refuse"
+            },
+            "path": "mcp/tests/test_sprint_archive_custody.py"
+          },
+          "id": "PRF-23K7VH"
+        },
+        {
+          "after": {
+            "blob": "9a2ca5a1b563c5869480471b894d2fdd92787388",
+            "content": "sha256:d8b15ff44926802e815b006478c6dce8c79352b42733b0c231142d6c6dd58006",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_unknown_seat_row_refuses"
+            },
+            "path": "mcp/tests/test_sprint_archive_custody.py"
+          },
+          "before": {
+            "blob": "92727675a97d40c7ec3277321ac17c258d8594b5",
+            "content": "sha256:fafb53b8b7e84652c5f5dca276fc3926835781ce802b9e74a5a7fded6bfab984",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_unknown_seat_row_refuses"
+            },
+            "path": "mcp/tests/test_sprint_archive_custody.py"
+          },
+          "id": "PRF-E6GXY8"
+        },
+        {
+          "after": {
+            "blob": "9a2ca5a1b563c5869480471b894d2fdd92787388",
+            "content": "sha256:948310ff2b50a67651537c4d233943b75a6e9975021a1bdc5d4063647d1d1564",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_open_legacy_seat_row_refuses_and_terminal_passes"
+            },
+            "path": "mcp/tests/test_sprint_archive_custody.py"
+          },
+          "before": {
+            "blob": "92727675a97d40c7ec3277321ac17c258d8594b5",
+            "content": "sha256:f33658271f8782d921dcde9d52413b1ba71edd2e6f0303ee58d2271998627b12",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_open_legacy_seat_row_refuses_and_terminal_passes"
+            },
+            "path": "mcp/tests/test_sprint_archive_custody.py"
+          },
+          "id": "PRF-R046G5"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-X1REN1",
+      "items": [
+        "sha256:19e218e68ea1c30c8dd2db7bddb0a8437d36d1bc3d708449be36afc76bc1a8e2"
+      ],
+      "reason": "The DEP-L5 task-document refusal repins changed the proof test bodies for PRF-23K7VH, PRF-E6GXY8, PRF-R046G5; the proofs re-anchor at code tree 8aef4225 and the invariant statement is unchanged.",
+      "revision": 1,
+      "subject": "INV-8ACXK0"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-X2186Z",
+      "items": [
+        "sha256:f75542bcdb0ce0397b4a34755d3f506b8d5f6069cfa3b9d978e8da56fa98166c"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "7e3b65e69f60c91aa2a33415f9557c35a21c134c",
+          "path": "mcp/tests/test_master_net_generation.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_master_net_generation.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-XBH000",
+      "items": [
+        "sha256:2da2920404565af8f36896e30f17b5e1b4e37579303a977c857d91b97f7f4901"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "13c22d1c5de81d7cb8fc7b1d23837a50d42019ec",
+          "path": "mcp/tests/test_task_reopen_series_extension.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_task_reopen_series_extension.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-XBK97G",
+      "items": [
+        "sha256:3d39159bf9b2af192fcb57dc99276e49bedd9f90350c7ace5b3d98ba52607364"
+      ],
+      "reason": "Re-confirmed DPD-XV7QBE at the final L12 code tree 6c94e6c8 on a6c9551c after the fourth DEP master sync; the record revision is 20 and the document statements remain true.",
+      "revision": 20,
+      "subject": "DPD-XV7QBE"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-XQT0XZ",
+      "items": [
+        "sha256:5e17c6c5f336adf03bebe9aff81ef31021313dead34ae37dbbf28270ea78f0a6"
+      ],
+      "reason": "Re-confirmed DPD-06057Y at the final L12 code tree 6c94e6c8 on a6c9551c after the fourth DEP master sync; the record revision is 21 and the document statements remain true.",
+      "revision": 21,
+      "subject": "DPD-06057Y"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "33bb6a4331a933a40ad2b7303600d79576d432d1",
+            "content": "sha256:0f88f3c63d823a071348794c8410e63c1ed07fc0129416065e44a8888e2ccab6",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "cfe5171cf61ecc409aa4ad7893c776aeee2ec826",
+            "content": "sha256:3df8500aece9881c488f645603b3912926d0bd747ca6e644414a4183141f3fcc",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-5KKG1K"
+        },
+        {
+          "after": {
+            "blob": "33bb6a4331a933a40ad2b7303600d79576d432d1",
+            "content": "sha256:6291337fe1b277d8931d9b78f47750be4fbc8ac2cf74032d9aa55e445ced171c",
+            "locator": {
+              "end": 587,
+              "kind": "line_range",
+              "start": 587
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "cfe5171cf61ecc409aa4ad7893c776aeee2ec826",
+            "content": "sha256:030bb51bd3daee18426cf077221dce3eb9e75e4fa369893fba181d457580fd58",
+            "locator": {
+              "end": 587,
+              "kind": "line_range",
+              "start": 587
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-Z74C0T"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-XT393X",
+      "items": [
+        "sha256:af7db6e66b356ef98e3d1e42e9e269dd1530e0f3f30d25e6cc3ae94612121611"
+      ],
+      "reason": "Re-recorded after the L16 sync; the realization anchors now name the final code profile blob 33bb6a43 / sha256:91d05120 and its current content, so the row re-anchors at the final code tree d46421b0 on 4ab5e973.",
+      "revision": 1,
+      "subject": "INV-JFXH4G"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-XTA7A5",
+      "items": [
+        "sha256:11f6b4f02a21c04a6afc4fe25ee26ee727bd78c9260ca2b646a93b4fcc6bf039"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "9e3e6783d7e5ecab9b659fb3428c64b31ca57085",
+          "path": "mcp/tests/test_knowledge_file_formats.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_file_formats.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-Y1DPE4",
+      "items": [
+        "sha256:2273b0c0f1672771f68c2e0c043887fe74a1b8a6ca7a2180de0798c2c5d026f6"
+      ],
+      "reason": "The fourth DEP master sync changed mcp/certification-profile-v1.json; the existing certification-profile card still holds, and this no-impact row re-binds its source blobs.",
+      "sources": [
+        {
+          "blob": "33bb6a4331a933a40ad2b7303600d79576d432d1",
+          "path": "mcp/certification-profile-v1.json"
+        }
+      ],
+      "subject": "onboarding:mcp/certification-profile-v1.json"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-Y601M8",
+      "items": [
+        "sha256:ecfe80027d91f75e662ba0df07f74d25b8ca11d2628f7e3d7b1224044e2510d8"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "78651bc2d50b9841df2038fb897149ae1ff7e0a5",
+          "path": "mcp/tests/test_capsule_experiment_install.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_capsule_experiment_install.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-YKG69Z",
+      "items": [
+        "sha256:bd21632987882efe14622381248e6c6c24b00d34b28bb9bc9d3e0f78fa91ce3c"
+      ],
+      "reason": "Re-confirmed DPD-Q4APMS at the final L12 code tree 6c94e6c8 on a6c9551c after the fourth DEP master sync; the record revision is 40 and the document statements remain true.",
+      "revision": 40,
+      "subject": "DPD-Q4APMS"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-Z1ES1Y",
+      "items": [
+        "sha256:2e357d590ff286d11d638a9bd1f785d4db10de2b90ac65111ec4555fcfa4e8f8"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "311e58a2b77c5b2fe0036ebbb98a88798cc389ed",
+          "path": "mcp/tests/test_knowledge_review_source_content.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_review_source_content.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ZEZNDS",
+      "items": [
+        "sha256:32c1e893b5c6183290f9dbb49c5ea6b0b0a75a20646c7ae178a427f9ff37c827",
+        "sha256:57e0bd36b38a7f8735834471d82364ed656bae4fd7456db8227dcd0145b4e1bb"
+      ],
+      "reason": "The dispatch-concurrency card now follows the row-772 repair: concurrent reads assert one TextContent of compact JSON and no structured_content; the row re-binds the changed test source.",
+      "sources": [
+        {
+          "blob": "dc12070cd6bedcd542136adda93e5c9e8c5ae743",
+          "path": "mcp/tests/test_mcp_dispatch_concurrency.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_mcp_dispatch_concurrency.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "9a2ca5a1b563c5869480471b894d2fdd92787388",
+            "content": "sha256:b75e973cedb5a97d25bbc69241733a72a7f8b4026d1dffa4d8bb26d61f34a319",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_recorded_retry_refuses_changed_archived_sprint_bytes"
+            },
+            "path": "mcp/tests/test_sprint_archive_custody.py"
+          },
+          "before": {
+            "blob": "92727675a97d40c7ec3277321ac17c258d8594b5",
+            "content": "sha256:cf98daaf589fe462933e01e4c27d2ad359d7fb0e98c3fa6f8086495ff96ce499",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_recorded_retry_refuses_changed_archived_sprint_bytes"
+            },
+            "path": "mcp/tests/test_sprint_archive_custody.py"
+          },
+          "id": "PRF-1KA4XZ"
+        },
+        {
+          "after": {
+            "blob": "9a2ca5a1b563c5869480471b894d2fdd92787388",
+            "content": "sha256:e7738f14f2512ead18b2220a0b98757132569a8535fe9ace28cbab00c6bded22",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_recorded_retry_refuses_missing_master_custody"
+            },
+            "path": "mcp/tests/test_sprint_archive_custody.py"
+          },
+          "before": {
+            "blob": "92727675a97d40c7ec3277321ac17c258d8594b5",
+            "content": "sha256:47d2e4270cb74324eaf306ca18c91b8d6e6748a99e205ff9d3031731d5c95455",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_recorded_retry_refuses_missing_master_custody"
+            },
+            "path": "mcp/tests/test_sprint_archive_custody.py"
+          },
+          "id": "PRF-614TGE"
+        },
+        {
+          "after": {
+            "blob": "9a2ca5a1b563c5869480471b894d2fdd92787388",
+            "content": "sha256:eb430631ea7378316dd9fb2eb13e4582a8835b9e8d231625b3b811a1f6e9bab9",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_resumed_prefix_failure_restores_all_and_removes_record"
+            },
+            "path": "mcp/tests/test_sprint_archive_custody.py"
+          },
+          "before": {
+            "blob": "92727675a97d40c7ec3277321ac17c258d8594b5",
+            "content": "sha256:7006eef963be7a84aca5a274d80bcc3551a6626e99cf7c8b26d6d0b666778c90",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_resumed_prefix_failure_restores_all_and_removes_record"
+            },
+            "path": "mcp/tests/test_sprint_archive_custody.py"
+          },
+          "id": "PRF-669B3A"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-ZKWBMW",
+      "items": [
+        "sha256:9000fc13b3ea01cbc5970ebd9e6df53b7dc9418240a5596c6a0029124758dc75"
+      ],
+      "reason": "The DEP-L5 task-document refusal repins changed the proof test bodies for PRF-1KA4XZ, PRF-614TGE, PRF-669B3A; the proofs re-anchor at code tree 8aef4225 and the invariant statement is unchanged.",
+      "revision": 1,
+      "subject": "INV-4RTF8V"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-ZNY3PK",
+      "items": [
+        "sha256:0e940a2f6581b03b403fe5769f3f02bed99d30a9ab6c973978f5287fb081082f"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "c95abf0f95f7fa1dac3ec13f46ca2cd719d72d89",
+          "path": "mcp/tests/test_family_row_writer_gate_alignment.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_family_row_writer_gate_alignment.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-ZPXGYK",
+      "items": [
+        "sha256:0cfdbf5c9f545bf094c1dc8e719cb5af44423501ba7f5cd44f94d28ef3c88fa3",
+        "sha256:623d2a50e9466ace763ee9bd697a761b4642ae52fc245f1615b99918f5149942",
+        "sha256:a17c4c85c3515b42c4614dc5a895e72e8ff611d1941a8fa37a5743d674517378",
+        "sha256:d8ddf0d7689c79447efd83d78cc39fc356c009d020f992a7b332f6fe4ae52696"
+      ],
+      "reason": "Ruff code round at final code tree 7cde18f8: the source change is import ordering/removal and line wrapping only; the card statement is unchanged, and the sidecar anchors were re-recorded at the new code tree (record-only). MQC is checked on the final pair 7cde18f8/3e635d5f.",
+      "sources": [
+        {
+          "blob": "9e284e878e624db7db48c1263a32e60cc1fec03f",
+          "path": "mcp/tests/test_untyped_sprint_rows.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_untyped_sprint_rows.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-ZTQS42",
+      "items": [
+        "sha256:85bcf8b23bf3e434aa456d4b1993e50e0f366cb03388e92eddf527fbf941a0c9"
+      ],
+      "reason": "The fourth DEP master sync changed pyproject.toml; the root overview still holds, and this no-impact row re-binds its source blob.",
+      "sources": [
+        {
+          "blob": "7934c9cd19f302ad0af1d715a57bb2707e4ce8b1",
+          "path": "pyproject.toml"
+        }
+      ],
+      "subject": "onboarding:overview"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-ZY8V95",
+      "items": [
+        "sha256:c90515a234342ac971194d9c8e224a203058cf77dbf23e947b139056e7507ff5"
+      ],
+      "reason": "Fourth DEP master sync from main (code a6c9551c / memory 3560186a) anchor maintenance, not an L12-authored change: 503 reference-anchor refusals across 92 sidecars after the merge — 234 moved:range, 159 stale:blob, 96 stale:content, 14 stale:ambiguous. Only anchor fields (locator range, blob and content digest) were refreshed; no statement, applicability or membership was edited in this sync-maintenance pass.",
+      "sources": [
+        {
+          "blob": "8de1e06d23c5922b53fccda3560452e94ebb9542",
+          "path": "mcp/tests/test_review_artifact_cleanup.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_review_artifact_cleanup.py"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:b59b38c1421d5005f1f137a156cde05aeda8c9ad5f26840a1427183e24b882c6",
+      "record": "DEC-PPC47C",
+      "revision": 2,
+      "writer": {
+        "at": "2026-11-30T19:17:43+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L12",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:3ea9bdb556e635933fce9a699568d1d6bd2abf325530de45dfcfe0637c4a3482",
+      "record": "DPD-06057Y",
+      "revision": 20,
+      "writer": {
+        "at": "2026-11-30T20:58:39+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L12",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:806e66a5ce81b30d7b7ef56e502d648c683125e6cc48aa49c9f131879f1bccc7",
+      "record": "DPD-06057Y",
+      "revision": 21,
+      "writer": {
+        "at": "2026-12-01T04:24:35+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L12",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:948337d74eb428522ec0139351ccea21b558310d960b3228ed89877101124342",
+      "record": "DPD-0K35N0",
+      "revision": 17,
+      "writer": {
+        "at": "2026-11-30T20:58:39+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L12",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:f6029a7428ca941f4a4170990751f5bbd591a3d70fefa41e8137eff31e5fe94c",
+      "record": "DPD-0K35N0",
+      "revision": 18,
+      "writer": {
+        "at": "2026-12-01T04:24:35+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L12",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:f8eee23fe8ebe583245ecadeb0b8b21e7e88403c0adef1b139e0ebdb57c4aa60",
+      "record": "DPD-633P3W",
+      "revision": 24,
+      "writer": {
+        "at": "2026-11-30T20:58:39+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L12",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:0d45d7bb0347d2d66e45b4db1b5d52276e737f6a750a3361615a8ea22a5c4413",
+      "record": "DPD-633P3W",
+      "revision": 26,
+      "writer": {
+        "at": "2026-12-01T04:24:35+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L12",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:011a65dcb0d66bfc698c32dfbfc23add0ba5909e53e06a19e98474d86963efd7",
+      "record": "DPD-78737N",
+      "revision": 45,
+      "writer": {
+        "at": "2026-11-30T15:52:37+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L12",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:91409b64b936b5760e7c08b8ddc032e6e115fedff8e205ca5ac53b6812bcc7fb",
+      "record": "DPD-78737N",
+      "revision": 46,
+      "writer": {
+        "at": "2026-11-30T19:26:52+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L12",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:c4ca57809976780e4c356bd52fbe072f237a7ec122c2e4275696ac7a2f534d96",
+      "record": "DPD-78737N",
+      "revision": 47,
+      "writer": {
+        "at": "2026-11-30T20:58:39+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L12",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:18d287da3badba5e10d393c443911ce97d69e8632522abc0a96386c72bac2a6c",
+      "record": "DPD-78737N",
+      "revision": 48,
+      "writer": {
+        "at": "2026-11-30T22:13:21+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L12",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:c25ae49f4e1ed56bc0ef9b92b8abb4fc5f1f5b21c8039aad32305d61cf93e74e",
+      "record": "DPD-78737N",
+      "revision": 51,
+      "writer": {
+        "at": "2026-12-01T04:24:35+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L12",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:327f44c8f63a578b1b53ace3f6507e4cecf35741f1c54e6b5b39099488482685",
+      "record": "DPD-78737N",
+      "revision": 52,
+      "writer": {
+        "at": "2026-12-01T05:22:49+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L12",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:83e45a4fcbaa33d840cd3354f807453819d73cb7d13b6d030af482c533d29f75",
+      "record": "DPD-86HJGF",
+      "revision": 36,
+      "writer": {
+        "at": "2026-11-30T20:58:39+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L12",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:76aa1aedc0360bbf1e946bd3007448080b21e44fb56cfbeda5761e1f3725f12f",
+      "record": "DPD-86HJGF",
+      "revision": 37,
+      "writer": {
+        "at": "2026-12-01T04:24:35+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L12",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:7ff9dbbcb9e15e3043e985d86f1db4dd16340b2515fb5ab4c7df7a50b7b303d6",
+      "record": "DPD-8PE0G9",
+      "revision": 26,
+      "writer": {
+        "at": "2026-11-30T20:58:39+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L12",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:49ac5793b4993abacf22c87c74d38dea0599856e6c312217ea4c7d105dca9cbe",
+      "record": "DPD-8PE0G9",
+      "revision": 28,
+      "writer": {
+        "at": "2026-12-01T04:24:35+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L12",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:829b77d42b89a385333f196d58223b7c39732fa969499748077c09345fa57c08",
+      "record": "DPD-CZBR1Q",
+      "revision": 27,
+      "writer": {
+        "at": "2026-11-30T20:58:39+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L12",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:91c296436689492398c4621895fe422713c59daadbe23b0a4bd4147d811403aa",
+      "record": "DPD-CZBR1Q",
+      "revision": 28,
+      "writer": {
+        "at": "2026-12-01T04:24:35+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L12",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:14b4a4b25411411132887592acbd60466d9329d1c21b209939d47fb93640e250",
+      "record": "DPD-FR0VZP",
+      "revision": 16,
+      "writer": {
+        "at": "2026-11-30T14:50:24+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L12",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:72aacb3ed326edec361781e52e0a2c61bca01997729f5af635032554769fd46b",
+      "record": "DPD-FR0VZP",
+      "revision": 18,
+      "writer": {
+        "at": "2026-11-30T19:26:52+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L12",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:b7c0fab0a704120fcba7d8fb93e50880cc8b8ab4425e4b2e62e550c80a40a68b",
+      "record": "DPD-FR0VZP",
+      "revision": 19,
+      "writer": {
+        "at": "2026-11-30T20:58:39+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L12",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:94e0486e66822933973c953fc942d02a40ba775f3d3e5544b736acdb3b6a5948",
+      "record": "DPD-FR0VZP",
+      "revision": 20,
+      "writer": {
+        "at": "2026-11-30T22:13:21+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L12",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:ba3f72e34ed33f3d462ae4b5f8d21dff7e999d1c79b1dba7e4faf06ddd571c40",
+      "record": "DPD-FR0VZP",
+      "revision": 24,
+      "writer": {
+        "at": "2026-12-01T04:24:35+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L12",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:fdaff29ade1aee3b5410a23ce641f6d5b511cdabe04b291eb0911aa8e1b36ddd",
+      "record": "DPD-GHEXS9",
+      "revision": 22,
+      "writer": {
+        "at": "2026-11-30T20:58:39+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L12",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:33360794a2c9ee1b3661e2908c2161ff4fde97e522348ad339aaab75db25ea23",
+      "record": "DPD-GHEXS9",
+      "revision": 25,
+      "writer": {
+        "at": "2026-12-01T04:24:35+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L12",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:8c62a7b2377a90022701c41dd57de4eaa24868f6cfc77722454c44523e2e7614",
+      "record": "DPD-K2QMWQ",
+      "revision": 31,
+      "writer": {
+        "at": "2026-11-30T20:58:39+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L12",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:70c3355f3d4d4b27c00019a5ca2d95fc91731cfa62c6a337d6b96e48ff621eff",
+      "record": "DPD-K2QMWQ",
+      "revision": 33,
+      "writer": {
+        "at": "2026-12-01T04:24:35+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L12",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:e5e4ba9134777c16db35da1232e68f3364adf959faa8f743f4082b3ef0188876",
+      "record": "DPD-Q4APMS",
+      "revision": 38,
+      "writer": {
+        "at": "2026-11-30T20:58:39+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L12",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:79967faccf824f314112843a16c5cb40832b9d2b76570a5b1bf909779d6f2ec1",
+      "record": "DPD-Q4APMS",
+      "revision": 40,
+      "writer": {
+        "at": "2026-12-01T04:24:35+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L12",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:99ad91378992508243192a8bfccb6adf3912cecba5922dc158c20eca6cedb0d1",
+      "record": "DPD-XV7QBE",
+      "revision": 19,
+      "writer": {
+        "at": "2026-11-30T20:58:39+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L12",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:e443ba304a568202fad6a032aae8300752d865c40ed5da43b25178ff8b6d2781",
+      "record": "DPD-XV7QBE",
+      "revision": 20,
+      "writer": {
+        "at": "2026-12-01T04:24:35+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L12",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:9a6dfde37d91f70f767f8c16db96f9e83e7c72a28b88c933ef99c93cfbd4d8ea",
+      "record": "DPD-ZT8YY7",
+      "revision": 53,
+      "writer": {
+        "at": "2026-11-30T20:58:39+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L12",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:1ee71455397e140f88107ee52dd26893d65eb52c901fcb8600f542727b1e1f42",
+      "record": "DPD-ZT8YY7",
+      "revision": 57,
+      "writer": {
+        "at": "2026-12-01T04:24:35+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L12",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:4bf41a97dadd0b65accffb4b20656afb5a0e93fe4791c70acd5fb4a25ba00c14",
+      "record": "DPD-ZT8YY7",
+      "revision": 58,
+      "writer": {
+        "at": "2026-12-01T05:22:49+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L12",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:4cce7f20340eb5cfe00e2023bb7347b95030fdaed6676e50fa3dc79ae9464161",
+      "record": "WKN-0S6PHD",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-30T14:50:24+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L12",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    }
+  ]
+}

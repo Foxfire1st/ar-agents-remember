@@ -29,6 +29,9 @@ not a fresh Curator execution.
 
 
 
+
+Refusal cases assert the typed task-document refusal through `task_doc_refusal_test_support.refused` and `refusal_message` (code `task-doc-refused`), following DEP-L5's answered-refusal boundary.
+
 ## Evidence
 
 

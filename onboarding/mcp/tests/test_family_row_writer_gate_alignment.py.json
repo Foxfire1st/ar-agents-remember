@@ -192,10 +192,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c658644ba7700943a75d14888fcf4cb02bc12f05",
-            "content": "sha256:cab312f6422cf123ffbb2e40a5b8333b68fe65e307f177b3db43fd00d92c3286",
+            "blob": "921f22d8a8e37a90f900ea002ac286a2fe9fa506",
+            "content": "sha256:5f08c2505a9ba886737a12eeb1f2238cace440c2d92872d72c48c2af63c60d7a",
             "locator": {
-              "kind": "file"
+              "end": 197,
+              "kind": "line_range",
+              "start": 197
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -203,8 +205,8 @@
         },
         {
           "anchor": {
-            "blob": "64ae366e1471c03714198fdecd1a133098cde0bf",
-            "content": "sha256:f68f7d53fe791bc491447d010b7317616487b2f12123f8b8b6e251a57a20519b",
+            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "content": "sha256:5e91092cbb30a1af028c25327b44888f6bd866e06815363201102be1ab3ac3a5",
             "locator": {
               "kind": "file"
             },

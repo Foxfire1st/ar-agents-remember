@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "ef7dc020a0f59ab6de5933396d1e59cf3f279ff6",
-    "commit": "a6c9551c2c9be9248932706713431743eedc3dce",
+    "codeTree": "6c94e6c8ef7bc9b8610d7c27d6312e87a31d9ed5",
+    "commit": "a6c9551c249d3def3a45771be071aada259c200e",
     "role": "curator",
-    "statement": "Fourth DEP master sync at code tree ef7dc020 on a6c9551c: Re-confirmed docs/design/python-pytest-bootstrap.md at the merged DEP master-sync tree b8c3ef31 (DEP master over main 6aee068c). Audited docs/design/python-pytest-bootstrap.md whole at this leaf's candidate: its budgets, commands, certification and isolation statements remain accurate because the page fixes no coverage core; its pyproject.toml whole-file link and [tool.coverage.run] anchor were re-recorded at the new bytes. Re-read the pytest bootstrap design note against BUG-L69 tree a979bcb2 (code 970acd0c, synced with L76 and L78; this leaf's diff is the one reviewed at 834a7f2a, and the document itself is unchanged by L76 and L78): its budget, selection, worker and lane sections still hold; pyproject.toml only adds tmp_path_retention_policy and conftest.py only adds the per-test data-home and module-folder fixtures, which the note does not describe. L78 added one unit-regression module to the lane catalog; the note's account of the integration lanes and the bootstrap still holds, as L78 confirmed. Re-read the pytest bootstrap design note against freeze 6, code tree 5b28e4d8: its isolation section holds, since conftest removes inherited credentials and live-provider opt-ins, AR_LIVE_PASEO_HOST included, and the live-host lane opts in on its command line; its budget, selection and lane sections still hold, its integration tests being the two lanes conftest skips before import, while the provider-conformance live module, which the note does not describe, is integration-marked by its own pytestmark.",
-    "task": "261125-DEP-L16",
+    "statement": "Re-confirmed docs/design/python-pytest-bootstrap.md at the final L12/DEP master-sync pair (code tree 6c94e6c8 on a6c9551c). The fourth DEP master sync from main (3560186a) and the L12 sync left the document statements true; its stands_on links resolve at this final tree.",
+    "task": "261125-DEP-L12",
     "uncommitted": true
   },
   "document": "docs/design/python-pytest-bootstrap.md",
@@ -17,11 +17,11 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 57,
+  "revision": 58,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "b5a6a6dfb18df0c427e523da758129d5bd75b2a0",
+      "blob": "7934c9cd19f302ad0af1d715a57bb2707e4ce8b1",
       "kind": "file",
       "path": "pyproject.toml"
     },
@@ -89,5 +89,19 @@
       },
       "kind": "anchor"
     }
-  ]
+  ],
+  "writer": {
+    "at": "2026-12-01T05:22:49+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L12",
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "role": "curator",
+    "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
 }

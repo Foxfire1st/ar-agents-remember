@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "a449006453aa3f03806efc553240200f6daa7482",
-    "commit": "757ddbffc0020237d662492f47e4986585e8667f",
+    "codeTree": "d46421b06cd326d9b371d2f3c029771fe6b42fdf",
+    "commit": "4ab5e9732c9be9248932706713431743eedc3dce",
     "role": "curator",
-    "statement": "Audited docs/architecture.md at this leaf's candidate: the first Bootstrap start, made from the dashboard launcher, writes the host block; the architecture claims remain accurate.",
-    "task": "261130-FEA-L1",
+    "statement": "Re-read docs/architecture.md at the final L12/L16 sync pair (code tree d46421b0 on 4ab5e973): its statements remain true after the L18-plus-L12 re-lock, profile regeneration and DEP-L5 test-side refusal repins; its stands_on links resolve at the new tree.",
+    "task": "261125-DEP-L12",
     "uncommitted": true
   },
   "document": "docs/architecture.md",
@@ -17,16 +17,16 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 36,
+  "revision": 37,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "a78c5cbc4186f45b1736dc3dc2b431b1df996348",
+      "blob": "3b633f3c26957d56a13eaf1e26e6cf40f7eac483",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     },
     {
-      "blob": "ddf1bf7088639211a53bc33d73caa92d7c5d1964",
+      "blob": "ac27878f66809b38af1b0024e578929952f086fd",
       "kind": "file",
       "path": "mcp/src/agents_remember/mcp/server.py"
     },
@@ -101,7 +101,7 @@
       "path": "mcp/src/agents_remember/serving/server_registry.py"
     },
     {
-      "blob": "0f06668f2c9a22f3921a749b5d11880fdbdf3118",
+      "blob": "e496667bc8c44cc62fe612d6ec8962b452bb0545",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/tool_answer_log.py"
     },
@@ -170,8 +170,8 @@
     },
     {
       "anchor": {
-        "blob": "ddf1bf7088639211a53bc33d73caa92d7c5d1964",
-        "content": "sha256:6450559436c42e2ff12c1fbb64a0c34374a0d285fc85bf155b1ef533b86a900f",
+        "blob": "ac27878f66809b38af1b0024e578929952f086fd",
+        "content": "sha256:6fc4757d8136596a0efeb08bb9ce45db58fe71b8337d280c804e53af0670d040",
         "locator": {
           "kind": "symbol",
           "name": "call_tool"
@@ -230,8 +230,8 @@
     },
     {
       "anchor": {
-        "blob": "ddf1bf7088639211a53bc33d73caa92d7c5d1964",
-        "content": "sha256:6450559436c42e2ff12c1fbb64a0c34374a0d285fc85bf155b1ef533b86a900f",
+        "blob": "ac27878f66809b38af1b0024e578929952f086fd",
+        "content": "sha256:6fc4757d8136596a0efeb08bb9ce45db58fe71b8337d280c804e53af0670d040",
         "locator": {
           "kind": "symbol",
           "name": "AgentsRememberMCP.call_tool"
@@ -242,8 +242,8 @@
     },
     {
       "anchor": {
-        "blob": "ddf1bf7088639211a53bc33d73caa92d7c5d1964",
-        "content": "sha256:cacaa21aa7a6bca41c790ff2933137d389c9101e1b339df9e88cdc5bf94a782f",
+        "blob": "ac27878f66809b38af1b0024e578929952f086fd",
+        "content": "sha256:e76204e842ef58a2a4c5637bcd33380e0a6abc09045a4af8f080a3db14a73c60",
         "locator": {
           "kind": "symbol",
           "name": "AgentsRememberMCP._execute_tool_call"
@@ -295,15 +295,15 @@
     }
   ],
   "writer": {
-    "at": "2026-11-30T22:26:17+01:00",
+    "at": "2026-12-01T04:24:35+01:00",
     "by": "agent",
     "effort": "unknown",
     "harness": "hermes",
-    "leaf": "261130-FEA-L1",
+    "leaf": "261125-DEP-L12",
     "model": "opencode-go:deepseek-v4.1-flash",
     "role": "curator",
-    "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
-    "task": "261130-FEA",
+    "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
+    "task": "261125-DEP",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"
     }

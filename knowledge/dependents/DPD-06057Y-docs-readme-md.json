@@ -1,11 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "7f958d524ac1f26a61fe12c983763dac7323f183",
-    "commit": "37fb79c3280f10ce9a49b5a696d473a5bd8a3ee5",
+    "codeTree": "d46421b06cd326d9b371d2f3c029771fe6b42fdf",
+    "commit": "4ab5e9732c9be9248932706713431743eedc3dce",
     "role": "curator",
-    "statement": "Re-confirmed docs/README.md at the merged DEP master-sync tree 7f958d52 (DEP master over FEA-L1): the dependency-policy link, the four dashboard-first install steps and the Bootstrap start wording stand, and the document's other links and statements remain accurate.",
-    "task": "261125-DEP-L16",
-    "uncommitted": false
+    "statement": "Re-read docs/README.md at the final L12/L16 sync pair (code tree d46421b0 on 4ab5e973): its statements remain true after the L18-plus-L12 re-lock, profile regeneration and DEP-L5 test-side refusal repins; its stands_on links resolve at the new tree.",
+    "task": "261125-DEP-L12",
+    "uncommitted": true
   },
   "document": "docs/README.md",
   "id": "DPD-06057Y",
@@ -17,11 +17,11 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 20,
+  "revision": 21,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "3031d7375138a639cb806dee896556e7e8d12b14",
+      "blob": "3b633f3c26957d56a13eaf1e26e6cf40f7eac483",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     },
@@ -47,14 +47,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-01T01:41:43+01:00",
+    "at": "2026-12-01T04:24:35+01:00",
     "by": "agent",
-    "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-17",
     "effort": "unknown",
     "harness": "hermes",
+    "leaf": "261125-DEP-L12",
     "model": "opencode-go:deepseek-v4.1-flash",
     "role": "curator",
-    "seat": "4ee62efa-f33d-400f-85e6-bc9ca24e68e7",
+    "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
     "task": "261125-DEP",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"

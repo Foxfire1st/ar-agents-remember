@@ -1,11 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "b8c3ef31118385afb8b744d7f6d137aec3a1ed8c",
-    "commit": "3ecbb52312193fcb4b253afa3d6b315aa823d4de",
+    "codeTree": "d46421b06cd326d9b371d2f3c029771fe6b42fdf",
+    "commit": "4ab5e9732c9be9248932706713431743eedc3dce",
     "role": "curator",
-    "statement": "Re-confirmed mcp/README.md at the merged DEP master-sync tree b8c3ef31 (DEP master over main 6aee068c). Re-confirmed mcp/README.md at the merged DEP master-sync tree 7f958d52 (DEP master over FEA-L1): the README describes install, commands and the tool surface, starts roles from the dashboard with the bound task server, and names no dependency declaration or exact pin. Re-read mcp/README.md at the leaf 77 candidate after sync 3: its only claim about docs/reference/mcp-tools.md is that the page describes each tool in sections named for the README's tool groups; L77 changed only the page's answer-bound sentence and its turn-end section, so the claim and the rest of the README still hold.",
-    "task": "261125-DEP-L16",
-    "uncommitted": false
+    "statement": "Re-read mcp/README.md at the final L12/L16 sync pair (code tree d46421b0 on 4ab5e973): its statements remain true after the L18-plus-L12 re-lock, profile regeneration and DEP-L5 test-side refusal repins; its stands_on links resolve at the new tree.",
+    "task": "261125-DEP-L12",
+    "uncommitted": true
   },
   "document": "mcp/README.md",
   "id": "DPD-Q4APMS",
@@ -17,11 +17,11 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 39,
+  "revision": 40,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "3031d7375138a639cb806dee896556e7e8d12b14",
+      "blob": "3b633f3c26957d56a13eaf1e26e6cf40f7eac483",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     },
@@ -62,21 +62,17 @@
     }
   ],
   "writer": {
-    "at": "2026-12-01T02:31:30+01:00",
+    "at": "2026-12-01T04:24:35+01:00",
     "by": "agent",
-    "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-18",
     "effort": "unknown",
-    "harness": "unknown",
-    "model": "unknown",
-    "role": "unknown",
-    "seat": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L12",
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "role": "curator",
+    "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
     "task": "261125-DEP",
     "unknown": {
-      "effort": "no launch receipt of the caller was found",
-      "harness": "no launch receipt of the caller was found",
-      "model": "no launch receipt of the caller was found",
-      "role": "the write request named no caller",
-      "seat": "the write request named no caller"
+      "effort": "the launch receipt does not hold the effort"
     }
   }
 }

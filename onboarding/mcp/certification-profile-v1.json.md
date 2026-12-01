@@ -28,7 +28,7 @@ The Dagger emission/export owners retain real files and exact output captures on
 
 ### Conventions
 
-Treat the JSON as canonical profile data. Refresh profile, runtime and selector digests from their actual owners after semantic source changes. The selector's configuration digest is the repository-input declaration's own `ownership_configuration_digest()`, so a declaration change renews it and admission refuses a selector digest that differs from the computed authority. Coverage and production CRAP observations are diagnostic under current repository policy; profile digests are not metric pass claims. Each rail's `lockDigest` is the content digest over both lock files (`dashboard/package-lock.json` and `mcp/uv.lock` together), each rail's `toolchainDigest` is an opaque declared identity that changes when the toolchain changes, and the outer `profileDigest` binds the canonical profile. No product code derives `lockDigest` or `toolchainDigest`; a lock or toolchain change updates them by hand from their owners, and `test_the_profile_rail_lock_digests_track_both_runtime_lockfiles` fails when any rail's declared `lockDigest` no longer equals the content digest over the two lock files. `profileDigest` is different: the canonical profile owner derives it with `repository_profile_digest` and admission refuses a declared value that differs from the canonical content.
+Treat the JSON as canonical profile data. Refresh profile, runtime and selector digests from their actual owners after semantic source changes. The selector's configuration digest is the repository-input declaration's own `ownership_configuration_digest()`, so a declaration change renews it and admission refuses a selector digest that differs from the computed authority. Coverage and production CRAP observations are diagnostic under current repository policy; profile digests are not metric pass claims. Each rail's `lockDigest` is the content digest over both lock files (`dashboard/package-lock.json` and `mcp/uv.lock` together), each rail's `toolchainDigest` is an opaque declared identity that changes when the toolchain changes, and the outer `profileDigest` binds the canonical profile. No product code derives or checks `lockDigest` or `toolchainDigest`; a lock or toolchain change updates those two by hand from their owners, while `test_the_profile_rail_lock_digests_track_both_runtime_lockfiles` recomputes all 28 `lockDigest` values from the two lock files and fails on drift [9]. `profileDigest` is different: the canonical profile owner derives it with `repository_profile_digest` and admission refuses a declared value that differs from the canonical content.
 
 ### Invariants And Boundaries
 
@@ -68,8 +68,6 @@ The exact source declarations below establish the current behavior; this invento
 
 - Full/targeted/local selections and explicit applicability. [5]
 - Current source-owned selector configuration digest [6]
-
-- A test holds every rail's declared lock digest to the content digest over both runtime lock files. [9]
 
 ### Cross-Repo References
 

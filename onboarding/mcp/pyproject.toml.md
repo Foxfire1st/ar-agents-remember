@@ -27,7 +27,7 @@ The package builds with `setuptools`, publishes as `agents-remember-mcp`, uses
 `mcp/README.md` as its package README, and supports exactly the Python 3.14 minor line
 (`>=3.14,<3.15`).
 Runtime dependencies include `mcp` (`>=2.3.0,<3`), `pydantic`, `tiktoken`, `fastapi` (built-in
-`fastapi.sse`), `uvicorn`, and `websockets`: Pydantic owns public response validation,
+`fastapi.sse`), `uvicorn`, and `websockets` (`>=17,<18`): Pydantic owns public response validation,
 tiktoken backs response token accounting, and FastAPI/uvicorn serve the local dashboard. `watchfiles` (`>=1.1,<2`) is the native filesystem watcher behind the dashboard's
 change-driven projection pacing (`serving/change_watcher.py`); the serving layer degrades
 loudly to interval-driven full refreshes when it is missing, so the dependency is core for

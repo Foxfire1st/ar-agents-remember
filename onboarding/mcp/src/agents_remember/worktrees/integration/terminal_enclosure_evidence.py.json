@@ -107,12 +107,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "139e788dbd8dcb39da0498d136bf9d05282d5b02",
+            "blob": "b70cc9401b6b20af009a977de30937b69f4a8a67",
             "content": "sha256:984f76532126014277aa153d1352ea5f7ec4d3eb9efe1af5f24b02feb17a3dfb",
             "locator": {
-              "end": 545,
+              "end": 564,
               "kind": "line_range",
-              "start": 526
+              "start": 545
             },
             "path": "mcp/tests/test_standalone_master_retirement.py"
           },

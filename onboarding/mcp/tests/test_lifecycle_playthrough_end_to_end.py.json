@@ -24,12 +24,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "41486591667ddb4309bd74ac80383e8f847da1b4",
+            "blob": "921f22d8a8e37a90f900ea002ac286a2fe9fa506",
             "content": "sha256:3f17c68b87da9a54236a67e164417ad77654c0d41cf5971ab5a019216a302e49",
             "locator": {
-              "end": 789,
+              "end": 791,
               "kind": "line_range",
-              "start": 789
+              "start": 791
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -42,7 +42,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b5a6a6dfb18df0c427e523da758129d5bd75b2a0",
+            "blob": "7934c9cd19f302ad0af1d715a57bb2707e4ce8b1",
             "content": "sha256:78ac6b541627510e77069ecad30b3e04b06d47ffee54cd49d93f4e602f6dc780",
             "locator": {
               "end": 377,
@@ -60,12 +60,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "41486591667ddb4309bd74ac80383e8f847da1b4",
+            "blob": "921f22d8a8e37a90f900ea002ac286a2fe9fa506",
             "content": "sha256:3f17c68b87da9a54236a67e164417ad77654c0d41cf5971ab5a019216a302e49",
             "locator": {
-              "end": 789,
+              "end": 791,
               "kind": "line_range",
-              "start": 789
+              "start": 791
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -78,7 +78,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b5a6a6dfb18df0c427e523da758129d5bd75b2a0",
+            "blob": "7934c9cd19f302ad0af1d715a57bb2707e4ce8b1",
             "content": "sha256:78ac6b541627510e77069ecad30b3e04b06d47ffee54cd49d93f4e602f6dc780",
             "locator": {
               "end": 377,
@@ -181,8 +181,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "64ae366e1471c03714198fdecd1a133098cde0bf",
-            "content": "sha256:f68f7d53fe791bc491447d010b7317616487b2f12123f8b8b6e251a57a20519b",
+            "blob": "c369e488210e838bb8c9e6bfdabe7d7c45f54a81",
+            "content": "sha256:5e91092cbb30a1af028c25327b44888f6bd866e06815363201102be1ab3ac3a5",
             "locator": {
               "kind": "file"
             },

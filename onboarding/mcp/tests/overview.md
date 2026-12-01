@@ -569,7 +569,7 @@ The recorded-base suite tests inheritance across an untrailed memory merge, exac
 
 - The literal PUBLIC_TOOLS tuple in models/tools/public_roster.py contains 44 names, including explainer_control and citation_note_revision. The separate conformance test source pins ROSTER_SIZE = 44, TOOL_MODULE_COUNT = 14 and TOOL_HANDLER_COUNT = 46. A literal roster and source pins are distinct from a fresh collection or execution result. [1807]
 
-- Transport cases preserve per-call context and write ordering. [1810]
+- Transport cases preserve per-call context and write ordering; concurrent reads assert L5's one-TextContent compact-JSON wire contract. [1810]
 
 - Preview cases preserve synchronous semantics without writes. [1811]
 

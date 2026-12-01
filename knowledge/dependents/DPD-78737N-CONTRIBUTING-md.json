@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "ef7dc020a0f59ab6de5933396d1e59cf3f279ff6",
-    "commit": "a6c9551c2c9be9248932706713431743eedc3dce",
+    "codeTree": "6c94e6c8ef7bc9b8610d7c27d6312e87a31d9ed5",
+    "commit": "a6c9551c249d3def3a45771be071aada259c200e",
     "role": "curator",
-    "statement": "Fourth DEP master sync at code tree ef7dc020 on a6c9551c: Re-confirmed CONTRIBUTING.md at the L16 synced candidate on the merged DEP master tip: its worktree, closeout and checking instructions stand; the manifest now carries motion ^14.14.0, jsdom ^31.0.1, vitest ^5.1.2 and the six in-range refreshes, and every recorded link resolves at this candidate. Re-read CONTRIBUTING.md against BUG-L69 increment 2 (freeze 6, code tree 5b28e4d8): the run environment passage holds, because conftest now strips AR_LIVE_PASEO_HOST with the other live opt-ins and the named harness credentials such as CLAUDE_CODE_OAUTH_TOKEN and the live-host lane opts in only with the command-line option --live-paseo-host; the seven-lane list, the integration-marker sentence (the provider-conformance live module carries the marker through its own pytestmark) and the two catalog descriptions still hold.",
-    "task": "261125-DEP-L16",
+    "statement": "Re-confirmed CONTRIBUTING.md at the final L12/DEP master-sync pair (code tree 6c94e6c8 on a6c9551c). The fourth DEP master sync from main (3560186a) and the L12 sync left the document statements true; its stands_on links resolve at this final tree.",
+    "task": "261125-DEP-L12",
     "uncommitted": true
   },
   "document": "CONTRIBUTING.md",
@@ -17,11 +17,11 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 51,
+  "revision": 52,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "b5a6a6dfb18df0c427e523da758129d5bd75b2a0",
+      "blob": "7934c9cd19f302ad0af1d715a57bb2707e4ce8b1",
       "kind": "file",
       "path": "pyproject.toml"
     },
@@ -76,7 +76,7 @@
       "path": ".dagger/src/agents_remember_quality/main.py"
     },
     {
-      "blob": "cfe5171cf61ecc409aa4ad7893c776aeee2ec826",
+      "blob": "33bb6a4331a933a40ad2b7303600d79576d432d1",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -210,5 +210,19 @@
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/modules/quality/execution/sandbox.py"
     }
-  ]
+  ],
+  "writer": {
+    "at": "2026-12-01T05:22:49+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L12",
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "role": "curator",
+    "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
 }

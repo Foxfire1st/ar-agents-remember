@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "55ff3b59f17db77ad24377046ba6df3b9f80c3ef",
+        "blob": "37769bf4735fae9d511425c931d76be899080a9a",
         "content": "sha256:a9e5a6f6494328d7ccae71bf060ee488d1557ff8578092f9dae9981487fb2942",
         "locator": {
           "end": 7,
@@ -22,8 +22,8 @@
     },
     {
       "anchor": {
-        "blob": "55ff3b59f17db77ad24377046ba6df3b9f80c3ef",
-        "content": "sha256:f517f7540e1802c0e8b8e8665ecf12a829ac177dba070524b34306f57a85f18a",
+        "blob": "37769bf4735fae9d511425c931d76be899080a9a",
+        "content": "sha256:c3cac5a3dea814f9588ab3e04bb290c96f0a7b7edf6e75efbd40df8b45781248",
         "locator": {
           "kind": "file"
         }
@@ -34,13 +34,13 @@
         "handoffEntry": "dep-l11-pinning-policy",
         "leaf": "261125-DEP-L11"
       },
-      "rationale": "Records the exact resolved builds, including the single `apsw` and `ruff` resolutions the ranges admit.",
+      "rationale": "Records the exact resolved builds, including the single `apsw`, `ruff` and `websockets` resolutions the ranges admit.",
       "role": "propagation-persistence"
     },
     {
       "anchor": {
-        "blob": "55ff3b59f17db77ad24377046ba6df3b9f80c3ef",
-        "content": "sha256:f517f7540e1802c0e8b8e8665ecf12a829ac177dba070524b34306f57a85f18a",
+        "blob": "37769bf4735fae9d511425c931d76be899080a9a",
+        "content": "sha256:c3cac5a3dea814f9588ab3e04bb290c96f0a7b7edf6e75efbd40df8b45781248",
         "locator": {
           "kind": "file"
         }
@@ -56,8 +56,8 @@
     },
     {
       "anchor": {
-        "blob": "55ff3b59f17db77ad24377046ba6df3b9f80c3ef",
-        "content": "sha256:f517f7540e1802c0e8b8e8665ecf12a829ac177dba070524b34306f57a85f18a",
+        "blob": "37769bf4735fae9d511425c931d76be899080a9a",
+        "content": "sha256:c3cac5a3dea814f9588ab3e04bb290c96f0a7b7edf6e75efbd40df8b45781248",
         "locator": {
           "kind": "file"
         }
@@ -78,7 +78,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "55ff3b59f17db77ad24377046ba6df3b9f80c3ef",
+            "blob": "37769bf4735fae9d511425c931d76be899080a9a",
             "content": "sha256:a5e9e10114a21243e4658daac6c41a27bb55f4298326e95724f037b42f8d3a6a",
             "locator": {
               "end": 20,
