@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Re-opening the entire Git code tree per anchor link triggered hundreds of redundant git ls-tree subprocesses and multi-second latency regressions in impact and dependent reads, and is guarded by deterministic spy tests."
+  },
+  "applicability": "Every dependent_list, dependent_state, dependent_detail, and weakness_list read observing recorded code anchors.",
+  "conditions": [
+    "selection.code_tree is opened at most once per dependent_list or weakness_list call and reused through _Observe.code and _anchor_observation.",
+    "In full mode, _anchor_at reuses the already-opened handle when the requested revision equals opened.tree.tree or selected_commit and opens only historical commit trees.",
+    "When selection.code_tree is None or unreadable, observation preserves unverifiable status and reason without refusing the read."
+  ],
+  "exclusions": [
+    "Historical commit trees opened by _anchor_at during full-mode moving-commit attribution.",
+    "Cross-call or process-global caching outside OBSERVATIONS in observe.py."
+  ],
+  "id": "INV-AZM0WS",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_knowledge_read_fast_dependent.py::test_a_compact_dependent_list_opens_the_selected_tree_once; mcp/tests/test_knowledge_read_fast_dependent.py::test_a_full_dependent_read_opens_the_selected_tree_once; mcp/tests/test_knowledge_read_fast_dependent.py::test_a_weakness_list_opens_the_selected_tree_once_and_filters_before_observing; freeze report role-reports/worker/20133563-9e2c-4f15-afbc-7003f61fe681/role-launch/261130-FEA-L2-worker-20133563-9e2c-4f15-afbc-7003f61fe681-A2.md (tree 86b1ddacae128a49463c92349b6d26ed5d70c702)"
+      ],
+      "path": "curator-handoff-261130-FEA-L2.json"
+    },
+    "handoffEntry": "FEA-R02@v1 item 2",
+    "leaf": "261130-FEA-L2",
+    "task": "261130-FEA"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Every dependent_list, dependent_state, dependent_detail and weakness_list read observes recorded anchors through the read's own OpenedCodeTree, opened at most once per call, while a None or unreadable selection tree still answers unverifiable with the same reason.",
+  "supersedes": [],
+  "title": "Dependent and weakness reads reuse one OpenedCodeTree per call",
+  "writer": {
+    "at": "2026-12-01T14:46:34+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261130-FEA-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "86a5a3a0-b176-407a-ad18-94a22d4aedee",
+    "task": "261130-FEA"
+  }
+}

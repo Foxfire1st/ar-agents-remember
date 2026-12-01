@@ -1,0 +1,321 @@
+{
+  "path": "mcp/tests/test_knowledge_read_fast_dependent.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "1b6abb028385e9a80e6fc57eaf637c46296ee997",
+        "content": "sha256:788ad5e9d2fd9cc4e0fe9a736a4ca18cf22271f6a36da3e311ae195bb6cc26e7",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_weakness_list_opens_the_selected_tree_once_and_filters_before_observing"
+        }
+      },
+      "facet": "weakness_list opens selection.code_tree once across unfiltered and path-scoped reads.",
+      "id": "PRF-2QQYD0",
+      "invariant": "INV-AZM0WS",
+      "origin": {
+        "handoffEntry": "FEA-R02@v1 item 2",
+        "leaf": "261130-FEA-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "1b6abb028385e9a80e6fc57eaf637c46296ee997",
+        "content": "sha256:169de45114f30d831bbde6f08a631e8be7b0920ba2bcd24f2e36c3e4c7c41172",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_compact_dependent_list_opens_the_selected_tree_once"
+        }
+      },
+      "facet": "Compact dependent_list opens selection.code_tree exactly once across all nine fixture dependent states.",
+      "id": "PRF-44NYSQ",
+      "invariant": "INV-AZM0WS",
+      "origin": {
+        "handoffEntry": "FEA-R02@v1 item 2",
+        "leaf": "261130-FEA-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "1b6abb028385e9a80e6fc57eaf637c46296ee997",
+        "content": "sha256:8525ef861804f7e9ee406f9f8836ef31f3826479f1bc77bc578f802eef50cd54",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_an_impact_scope_evaluates_only_matching_dependents"
+        }
+      },
+      "facet": "_scope_dependents evaluates dependent_state only for path-or-record union matches in document/id order and returns [] on an empty scope with zero evaluations.",
+      "id": "PRF-6DRDDY",
+      "invariant": "INV-SDDMXE",
+      "origin": {
+        "handoffEntry": "FEA-R02@v1 item 4",
+        "leaf": "261130-FEA-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "1b6abb028385e9a80e6fc57eaf637c46296ee997",
+        "content": "sha256:a7e9835945d0ca49e3d75c9c23b601381230a1fe0c65a0734c974007ff2a9199",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_an_unconfirmed_file_link_is_stale_without_a_version_read"
+        }
+      },
+      "facet": "A changed file link without exact confirmation tree provenance returns stale with zero _product_version calls.",
+      "id": "PRF-9ZDYV2",
+      "invariant": "INV-TQBGPP",
+      "origin": {
+        "handoffEntry": "FEA-R02@v1 item 3",
+        "leaf": "261130-FEA-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "1b6abb028385e9a80e6fc57eaf637c46296ee997",
+        "content": "sha256:e6d409b428ce872d9e3e83f2899e272e38520d5c765aa1206f2e735001b3c23b",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_selected_commit_is_read_once_for_two_stale_files"
+        }
+      },
+      "facet": "_selected_commit runs once across multiple stale file links in one dependent_list call.",
+      "id": "PRF-BE9JKB",
+      "invariant": "INV-TQBGPP",
+      "origin": {
+        "handoffEntry": "FEA-R02@v1 item 3",
+        "leaf": "261130-FEA-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "1b6abb028385e9a80e6fc57eaf637c46296ee997",
+        "content": "sha256:788ad5e9d2fd9cc4e0fe9a736a4ca18cf22271f6a36da3e311ae195bb6cc26e7",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_weakness_list_opens_the_selected_tree_once_and_filters_before_observing"
+        }
+      },
+      "facet": "WeaknessRead(paths=(STABLE,)) observes only the matching weakness anchor and skips unrelated open weaknesses.",
+      "id": "PRF-GS5NXQ",
+      "invariant": "INV-SDDMXE",
+      "origin": {
+        "handoffEntry": "FEA-R02@v1 item 4",
+        "leaf": "261130-FEA-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "1b6abb028385e9a80e6fc57eaf637c46296ee997",
+        "content": "sha256:0aeaaa659e149c1922d2f72cf3ae24ff99fc07cb7fb6020b44b7c9be980b99e0",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_compact_rows_are_identical_with_and_without_moving_commit_history"
+        }
+      },
+      "facet": "Shared per-call caching preserves exact dependent state, stalenessState, and compact row output across every link kind.",
+      "id": "PRF-KPDPZ2",
+      "invariant": "INV-TQBGPP",
+      "origin": {
+        "handoffEntry": "FEA-R02@v1 item 3",
+        "leaf": "261130-FEA-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "1b6abb028385e9a80e6fc57eaf637c46296ee997",
+        "content": "sha256:11efc8c191e39caa37be3b283bc5076d696f1a49129a302f859f4820abcce680",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_full_dependent_read_opens_the_selected_tree_once"
+        }
+      },
+      "facet": "Full dependent_list opens selection.code_tree once while historical commit opens still attribute stale anchors to the selected commit.",
+      "id": "PRF-RS6SM8",
+      "invariant": "INV-AZM0WS",
+      "origin": {
+        "handoffEntry": "FEA-R02@v1 item 2",
+        "leaf": "261130-FEA-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "1b6abb028385e9a80e6fc57eaf637c46296ee997",
+        "content": "sha256:a9c397081d06c308320d64308afc2a4e13a6b31a4b4b44f7577a7053ea090c55",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_current_file_links_read_no_product_version_and_a_version_only_change_does"
+        }
+      },
+      "facet": "Unchanged file links trigger zero _product_version calls while a version-only file change still reads product versions and stays current.",
+      "id": "PRF-S51J13",
+      "invariant": "INV-TQBGPP",
+      "origin": {
+        "handoffEntry": "FEA-R02@v1 item 3",
+        "leaf": "261130-FEA-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "1b6abb028385e9a80e6fc57eaf637c46296ee997",
+        "content": "sha256:8ad8439a53b26daa0f263ad331ede1aae04b1daf42c59814793709c8bf402fb3",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_compact_dependent_read_runs_no_code_history_walks"
+        }
+      },
+      "facet": "dependent_list with include_moving_commit=False runs zero git log calls even with stale links while default full mode runs the history walk.",
+      "id": "PRF-X8X0QA",
+      "invariant": "INV-DGH0R7",
+      "origin": {
+        "handoffEntry": "FEA-R02@v1 item 5",
+        "leaf": "261130-FEA-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "1b6abb028385e9a80e6fc57eaf637c46296ee997",
+        "content": "sha256:0aeaaa659e149c1922d2f72cf3ae24ff99fc07cb7fb6020b44b7c9be980b99e0",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_compact_rows_are_identical_with_and_without_moving_commit_history"
+        }
+      },
+      "facet": "compact_dependent_rows output and derived dependent states are identical with include_moving_commit True or False.",
+      "id": "PRF-YGPT2G",
+      "invariant": "INV-DGH0R7",
+      "origin": {
+        "handoffEntry": "FEA-R02@v1 item 5",
+        "leaf": "261130-FEA-L2"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Fixture world builds all nine dependent states and two open weaknesses across a v1-to-v2 Git pair.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "1b6abb028385e9a80e6fc57eaf637c46296ee997",
+            "content": "sha256:e06de74b20a94f51e73bac5d9336d6fca8b8c08016cf95712c51ec449ea53ff3",
+            "locator": {
+              "kind": "symbol",
+              "name": "_world"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "Tree-open, weakness-pre-filter, and unconfirmed-file version-skip spy assertions guard the single-open and provenance contracts.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "1b6abb028385e9a80e6fc57eaf637c46296ee997",
+            "content": "sha256:169de45114f30d831bbde6f08a631e8be7b0920ba2bcd24f2e36c3e4c7c41172",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_compact_dependent_list_opens_the_selected_tree_once"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "1b6abb028385e9a80e6fc57eaf637c46296ee997",
+            "content": "sha256:11efc8c191e39caa37be3b283bc5076d696f1a49129a302f859f4820abcce680",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_full_dependent_read_opens_the_selected_tree_once"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "1b6abb028385e9a80e6fc57eaf637c46296ee997",
+            "content": "sha256:a7e9835945d0ca49e3d75c9c23b601381230a1fe0c65a0734c974007ff2a9199",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_an_unconfirmed_file_link_is_stale_without_a_version_read"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "1b6abb028385e9a80e6fc57eaf637c46296ee997",
+            "content": "sha256:788ad5e9d2fd9cc4e0fe9a736a4ca18cf22271f6a36da3e311ae195bb6cc26e7",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_weakness_list_opens_the_selected_tree_once_and_filters_before_observing"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "Compact-parity, impact union-scope, zero-git-log, lazy-version, and single-selected-commit tests guard caching and history-walk opt-out.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "1b6abb028385e9a80e6fc57eaf637c46296ee997",
+            "content": "sha256:0aeaaa659e149c1922d2f72cf3ae24ff99fc07cb7fb6020b44b7c9be980b99e0",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_compact_rows_are_identical_with_and_without_moving_commit_history"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "1b6abb028385e9a80e6fc57eaf637c46296ee997",
+            "content": "sha256:8525ef861804f7e9ee406f9f8836ef31f3826479f1bc77bc578f802eef50cd54",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_an_impact_scope_evaluates_only_matching_dependents"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "1b6abb028385e9a80e6fc57eaf637c46296ee997",
+            "content": "sha256:8ad8439a53b26daa0f263ad331ede1aae04b1daf42c59814793709c8bf402fb3",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_compact_dependent_read_runs_no_code_history_walks"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "1b6abb028385e9a80e6fc57eaf637c46296ee997",
+            "content": "sha256:a9c397081d06c308320d64308afc2a4e13a6b31a4b4b44f7577a7053ea090c55",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_current_file_links_read_no_product_version_and_a_version_only_change_does"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "1b6abb028385e9a80e6fc57eaf637c46296ee997",
+            "content": "sha256:e6d409b428ce872d9e3e83f2899e272e38520d5c765aa1206f2e735001b3c23b",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_selected_commit_is_read_once_for_two_stale_files"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

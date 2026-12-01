@@ -15,10 +15,11 @@ Implements `knowledge_read(view="impact")` to return a deduplicated, family-grou
 - In non-compact mode, every out-of-scope live family member is emitted as a paginatable `_RuleUnit(is_sibling=True)` formatted as `<id>: <title> [paths]` (up to `_SIBLING_FILE_CAP = 3` files), avoiding inline truncation across large families while keeping each page's `familySiblings` a plain list within `_MAX_ITEMS_PER_PAGE = 20`.
 - Paginates inside `DEFAULT_IMPACT_BUDGET_TOKENS = 3150` (staying under the 3,500-token envelope target), reports `counts.totalPages` and a `compact=true` hint on multi-page non-compact views, and attaches open weaknesses and compact dependents on page 0.
 - Non-compact mode trims statements at 80 words; `compact=True` emits one line per rule and omits family `guarantee` and `familySiblings`.
+- `_scope_weaknesses` pre-filters open weaknesses by `scope_set` via `WeaknessRead(paths=...)` when `folder` is `None`, avoiding anchor observation on unrelated weaknesses; `_scope_dependents` returns `[]` immediately when both `scope_paths` and `matched_invs` are empty and otherwise runs one union-filtered `dependent_list` call with `DependentRead(code_path=..., stands_on_records=..., include_moving_commit=False)` before `compact_dependent_rows`.
 
 ## Relationships
 
-- Called by `mcp/src/agents_remember/mcp/tools/knowledge_queries.py` (`ImpactQuery`, `impact_view`); tested in `mcp/tests/test_kno_r07_knowledge_queries.py`.
+- Called by `mcp/src/agents_remember/application/knowledge_queries.py` (`ImpactQuery`, `impact_view`); tested in `mcp/tests/test_kno_r07_knowledge_queries.py` and `mcp/tests/test_knowledge_read_fast_dependent.py`.
 - Depends on `application/knowledge_query_formatting.py`, `application/file_briefs/titles.py::rule_title`, `application/knowledge_reader/marks.py`, `application/knowledge_reader/marks_compact.py::compact_dependent_rows`, `application/knowledge_reader/paths.py::states_at`, and `application/knowledge_reader/selection.py::ReaderSelection`.
 
 ## Evidence
@@ -26,4 +27,6 @@ Implements `knowledge_read(view="impact")` to return a deduplicated, family-grou
 - `impact_view` validates scope and cursor, loads live invariants/families/currentness, and paginates within `DEFAULT_IMPACT_BUDGET_TOKENS` (`3150`). [1]
 - `_render_impact_page` separates rule and sibling counts, attaches page-0 weaknesses/dependents, and emits multi-page `compact=true` hints. [2]
 - `_build_rule_units` orders families/rules deterministically and appends out-of-scope family siblings as paginatable units. [3]
-- `_scope_dependents` gathers file-matched and invariant-standing dependents and projects them via `compact_dependent_rows`. [4]
+
+- `_scope_dependents` guards an empty scope, runs one union-filtered `dependent_list` call with `include_moving_commit=False`, and projects rows via `compact_dependent_rows`. [4]
+- `_scope_weaknesses` pre-filters open weaknesses by `scope_set` through `WeaknessRead(paths=...)` when `folder` is `None`. [5]

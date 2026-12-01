@@ -109,12 +109,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7fd8d8711249af360b180fcac924679aadc00c25",
+            "blob": "c06b3375026762061b0ac065c0f5e2a174238c63",
             "content": "sha256:e256d7c25d8782b5e9aee7a939653e2ccce1f48590f985f3b14706228aa3855d",
             "locator": {
-              "end": 609,
+              "end": 610,
               "kind": "line_range",
-              "start": 609
+              "start": 610
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },

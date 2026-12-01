@@ -893,7 +893,7 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/application/review
 - The inherited row owner authors explicit no-invariant dispositions. [332]
 - **Retained historical source account — superseded by the current route account:** The findings over one recomputed worklist. [364]
 
-- Complete whole-file dependent version tokens are compared using exact confirmation and selected-tree project versions; unchanged other bytes and prefix identity are preserved, without claiming semantic package ownership for identical dependency tokens. \[522] [522]
+- Complete whole-file dependent version tokens are compared using exact confirmation and selected-tree project versions; unchanged other bytes and prefix identity are preserved, without claiming semantic package ownership for identical dependency tokens. [522]
 
 - The write route resolves the caller outside the handoff and supplies the owner-specific stamp. [539]
 
