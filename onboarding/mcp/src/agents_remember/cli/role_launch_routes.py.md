@@ -36,6 +36,8 @@ Dashboard leaf Revive uses the shared grant-aware scope verifier before native b
 
 The options and dispatch endpoints share a `launcher_catalog_question` context. `_bind_options_endpoint` runs `alias_response(body, _role_launch_options_endpoint(config, body))` inside `serving.read_disconnect.read_while_connected(http_request, ...)` so a disconnected client stops pending bridge calls and receives HTTP 499 without passing an empty 499 body through `alias_response`. Options checks the dispatch lock before host access; requests without a provider/model pair return catalogue metadata and receipt data, paired requests read features for that pair, and `GET /api/role-launch/saved-catalog` reads the durable snapshot without querying Paseo.
 
+A Bootstrap options request whose bridge reports `RUNTIME_NOT_CONFIGURED` or `BRIDGE_UNAVAILABLE`, or whose successful answer holds no real catalog, runs the cold first-run provision under the dispatch lock and then re-reads the launcher catalog. `_cold_bootstrap_catalog` retries the real read until the answer names agents and an available default, up to 120 seconds, and answers `coldStart` with the one-step detail. Every other role and every other bridge failure keeps its ordinary refusal.
+
 Route registration mounts `/api/role-launch/progress/{request_id}`, `register_document_chat_route`, and `POST /api/role-launch/document-chats/tree` (`register_document_chat_tree_route`), claiming progress notices on dispatch and reclaiming them in `finally`, with the dispatch answer carrying `enclosurePreparation`. Investigator dispatch uses the existing selection admission lock; options expose per-request executions and omitted display rows for selected tasks.
 
 The dispatch endpoint takes `_DISPATCH_LOCK` first, runs `role_launch_admission.admit` and `prepare_first_run_for` inside the lock, binds `with_caller_harness` after preparation, preserves completed stages on `refuse_after_preparation`, and records `firstRun` on the starting receipt. Missing-copy warnings and bridge status mapping live in `cli.role_launch_request_rules`.
@@ -43,6 +45,7 @@ The dispatch endpoint takes `_DISPATCH_LOCK` first, runs `role_launch_admission.
 ## Evidence
 
 - Before workspace-open and agent-create, the observer sees the starting receipt, its saved agent ID and the stored artifact. [5]
+
 - Interrupts between receipt and call and checks retry retains one agent identity. [6]
 
 - Changes task/capsule/prompt inputs and verifies repeat returns or replays saved receipt without new preparation. [7]
@@ -51,8 +54,10 @@ The dispatch endpoint takes `_DISPATCH_LOCK` first, runs `role_launch_admission.
 - Changed/missing saved scope refuses with both pairs, no bridge/write/enclosure creation. [11]
 - The existing route delegates preparation/reconciliation to the new owner. [16]
 - Occupancy receives the step-up marker and actual predecessor facts. [17]
+
 - The launch-warning builder puts missing requirement filenames before the step-up notice. [19]
 - The dispatch endpoint that admits, prepares, binds and refuses in one locked order. [20]
+
 - Cold preparation runs under the dispatch lock, and a later refusal keeps the preparation it made. [21]
 
 - The route registrar mounts the saved catalogue, frame, options, dispatch, result and progress endpoints alongside the document-chat and report readers. [1]
@@ -64,11 +69,14 @@ The dispatch endpoint takes `_DISPATCH_LOCK` first, runs `role_launch_admission.
 - Checks path, bytes, digest, read-only mode, exact reuse and conflicting-content refusal. [9]
 - Checks size limit and refuses links without changing their target. [10]
 - The route registrar mounts the document-chat tree beside the selected read and report routes. The tree handler uses one live-agent census for its receipt-derived answer. [14]
+
 - The starting receipt carries task-copy metadata and warns of missing requirement copies ahead of step-up advice; later canonical task publication refreshes copies; the start answer projects identity and handover addresses while whole `role_start` can carry `productMessage`. [15]
 
 - Frozen takeover and requested reason are recorded before the host call. [18]
 
+
 - The Manager records an Architect address when available; an Orchestrator starter's parent receipt determines whether the address can be recorded; launch proceeds on lookup/write failure. [22]
 - The launcher invokes the notice owner after a successful dispatch response. [28]
+
 
 - The starting receipt retains the workspace brief advisory in preparation, and the role start answer can carry it in the warning. [29]

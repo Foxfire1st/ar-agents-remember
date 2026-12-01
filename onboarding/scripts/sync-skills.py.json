@@ -279,27 +279,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c83ccfb416cc0fac4eeea3355022aa20f9dc61c6",
-            "content": "sha256:3f0713854f31cdc421c0f9550cf8d3446a991eab438a1c4bf21839bbead0d457",
+            "blob": "212f988e5638960b9061d674e63be12b27d324ab",
+            "content": "sha256:7154835c9a7497fa7c41c9bb084bcf73ac5cf4ffba6a7bb1703f296bb22adf2d",
             "locator": {
-              "end": 95,
-              "kind": "line_range",
-              "start": 90
-            },
-            "path": "AGENTS.md"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "c83ccfb416cc0fac4eeea3355022aa20f9dc61c6",
-            "content": "sha256:9f5369d8614add9b34ea19cece84e51352e77df97169e4f0ef466fb03f74fa8e",
-            "locator": {
-              "end": 117,
-              "kind": "line_range",
-              "start": 114
-            },
-            "path": "AGENTS.md"
+              "kind": "file"
+            }
           },
           "kind": "code"
         }

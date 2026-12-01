@@ -51,31 +51,17 @@
       ]
     },
     "4": {
-      "note": "An installer failure reports the files already written, an occupied file returns a refusal with its partial effects, and a partial tree removal names the deleted child.",
+      "note": "An installer failure reports the files already written, an occupied file returns a refusal with its partial effects, and a partial tree removal names the deleted child.\n\nAnchor: test_installer_failure_reports_the_files_already_written",
       "targets": [
         {
           "anchor": {
-            "blob": "d6c0ae916100f439f62d8cf495f81de8c6c65f65",
-            "content": "sha256:6dae9c147f4c374b0c50dfb6a21e11936dbf894f04db150c6f6419d4fb9e721f",
+            "blob": "bc3f62710c46db1aeae9f598a54323cc0e5c078a",
+            "content": "sha256:1f4792da16cfb39e304d91796f52e3614a502be1f3956f6e76ebd90d3abcdb95",
             "locator": {
-              "kind": "symbol",
-              "name": "test_installer_failure_reports_the_files_already_written"
-            },
-            "path": "mcp/tests/test_mik_r196_bootstrap_delivery.py"
+              "kind": "file"
+            }
           },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "d6c0ae916100f439f62d8cf495f81de8c6c65f65",
-            "content": "sha256:045a515341c35833753d2b5580123f57bc06a21f69535c8f1b793e31ec45a2bb",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_a_partial_tree_removal_names_the_deleted_child"
-            },
-            "path": "mcp/tests/test_mik_r196_bootstrap_delivery.py"
-          },
-          "kind": "test"
+          "kind": "code"
         }
       ]
     }

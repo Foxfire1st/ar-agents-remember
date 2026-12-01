@@ -23,6 +23,18 @@
     },
     {
       "condition": {
+        "file": "docs/dashboard.md"
+      },
+      "createdAt": "2026-11-30T21:26:22.859297Z",
+      "createdByLeaf": "261130-FEA-L1",
+      "fileBlob": "c5062b0248ab581f56391b390ea9a4bb245bd5bd",
+      "id": "DFR-E7A46E",
+      "owner": "261112-BUG",
+      "passage": "docs/dashboard.md lines 256-262 (Chats frame timeout and first-visit 20 s recovery)",
+      "reason": "This leaf changed the watched document only outside the deferred passage; re-defer it onto this leaf's candidate blob."
+    },
+    {
+      "condition": {
         "file": "docs/dashboard.md",
         "note": "Update docs/dashboard.md line 131 to note that the Agent selector omits role-start-refused providers such as native antigravity."
       },
@@ -33,6 +45,18 @@
       "owner": "261112-BUG",
       "passage": "docs/dashboard.md line 131 ('then every harness that the host knows')",
       "reason": "This leaf edited the watched document elsewhere (the declared-wait wording), not the deferred passage; the passage still stands and the deferral is re-deferred at the new blob."
+    },
+    {
+      "condition": {
+        "file": "docs/dashboard.md"
+      },
+      "createdAt": "2026-11-30T21:26:22.859129Z",
+      "createdByLeaf": "261130-FEA-L1",
+      "fileBlob": "c5062b0248ab581f56391b390ea9a4bb245bd5bd",
+      "id": "DFR-MJEX9H",
+      "owner": "261112-BUG",
+      "passage": "docs/dashboard.md line 131 ('then every harness that the host knows')",
+      "reason": "This leaf changed the watched document only outside the deferred passage; re-defer it onto this leaf's candidate blob."
     }
   ],
   "document": "docs/dashboard.md",
@@ -466,23 +490,5 @@
       },
       "kind": "anchor"
     }
-  ],
-  "writer": {
-    "at": "2026-11-30T21:54:08+01:00",
-    "by": "agent",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "261112-BUG-L76",
-    "model": "unknown",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "261112-BUG",
-    "unknown": {
-      "effort": "no launch receipt of the caller was found",
-      "harness": "no launch receipt of the caller was found",
-      "model": "no launch receipt of the caller was found",
-      "role": "this tool server was not launched for an agent",
-      "seat": "this tool server was not launched for an agent"
-    }
-  }
+  ]
 }

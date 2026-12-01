@@ -21,16 +21,14 @@
   ],
   "references": {
     "2": {
-      "note": "The packaged audit map records current source ranges and content digests for shared instruction units.\n\nAnchor: \"units\"",
+      "note": "The packaged audit map records current source ranges and content digests for shared instruction units.",
       "targets": [
         {
           "anchor": {
-            "blob": "6aa395a509ca9625c7a44148d4e58e4758bec174",
-            "content": "sha256:21a2865bbfc3ccf7ec19a8a754a0b1e763a4894ece1a5a49e1005c1cf43135b1",
+            "blob": "4254647999ad3a088e90551312c2459830d440bc",
+            "content": "sha256:864be1b27c52061303755940855b66444c7b5a94d7350f77c748042747134ab8",
             "locator": {
-              "end": 4966,
-              "kind": "line_range",
-              "start": 4951
+              "kind": "file"
             }
           },
           "kind": "code"

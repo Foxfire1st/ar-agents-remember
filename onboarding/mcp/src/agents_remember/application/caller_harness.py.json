@@ -52,18 +52,17 @@
       ]
     },
     "4": {
-      "note": "A model-only bootstrap call is served on the calling chat's own harness, and a provider the bound harness does not offer is refused before a seat exists.",
+      "note": "A caller that names its harness is served on that harness at its default model and effort; a provider the bound harness does not offer is refused before a seat exists.",
       "targets": [
         {
           "anchor": {
-            "blob": "d6c0ae916100f439f62d8cf495f81de8c6c65f65",
-            "content": "sha256:8f4d5dc8ecad59350b1ae8c913671857ea4507e587bf168da472c9deb9ffb131",
+            "blob": "54ec9f04b391dfafa4822a69b41c26fcf760201e",
+            "content": "sha256:0d9ccadf1c9f6162df696de9b027541e179535fd76e26b6db0ef87d431046d4c",
             "locator": {
               "kind": "file"
-            },
-            "path": "mcp/tests/test_mik_r196_bootstrap_delivery.py"
+            }
           },
-          "kind": "test"
+          "kind": "code"
         }
       ]
     }

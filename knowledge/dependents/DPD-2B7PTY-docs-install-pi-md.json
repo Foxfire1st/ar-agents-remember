@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "d35efbe2f746a2455624c834e9fc56d8b8229750",
-    "commit": "22bbb3620d00ff4c820d7b89ea1709c4fa2030bb",
+    "codeTree": "a449006453aa3f03806efc553240200f6daa7482",
+    "commit": "757ddbffc0020237d662492f47e4986585e8667f",
     "role": "curator",
-    "statement": "Audited docs/install/pi.md against DEP-R05a@v1 candidate d35efbe2f746: Pi MCP installation guidance remains accurate.",
-    "task": "261125-DEP-L5",
+    "statement": "Audited docs/install/pi.md at this leaf's candidate: the page starts from the dashboard launcher and no longer registers the tool server in a harness; its provider guidance remains accurate.",
+    "task": "261130-FEA-L1",
     "uncommitted": true
   },
   "document": "docs/install/pi.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 12,
+  "revision": 13,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -31,7 +31,7 @@
       "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
     },
     {
-      "blob": "210872f08a0a898df592f68e2330120a451b3ea5",
+      "blob": "3abae7da8a54e80f11d628e0e357640a6b9ce4a0",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_request_rules.py"
     },
@@ -46,7 +46,7 @@
       "path": "mcp/src/agents_remember/application/agent_binding.py"
     },
     {
-      "blob": "411af9bcc0ee7e14580f70910fd96aec495deefc",
+      "blob": "01be7c6240c30a85839123e84e39656b517eff10",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_start_answer.py"
     },
@@ -67,14 +67,17 @@
     }
   ],
   "writer": {
-    "at": "2026-11-28T13:45:45+01:00",
+    "at": "2026-11-30T22:26:17+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261125-DEP-L5",
-    "model": "gemini-4-neon-high",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261130-FEA-L1",
+    "model": "opencode-go:deepseek-v4.1-flash",
     "role": "curator",
-    "seat": "1345d655-dba6-5cae-8bd2-12bc88257e85",
-    "task": "261125-DEP"
+    "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+    "task": "261130-FEA",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
   }
 }

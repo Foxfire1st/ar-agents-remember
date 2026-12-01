@@ -2,7 +2,7 @@
 
 ## Purpose
 
-The started response can carry the real enclosure's file-brief advisory alongside any earlier startup warning.
+The started response can carry the real enclosure's file-brief advisory alongside any earlier startup warning, and a seat whose receipt records a possible second copy carries the receipt-derived warning that the user's registered server is not needed.
 
 
 Build the role-start tool’s internal answer from its exact durable receipt. The start answer names the complete hand-over's path beside the text artifact's.
@@ -23,6 +23,7 @@ This answer builder does not publish role facts: the obsolete post-answer plugin
 
 
 
+
 - Receipt identity, status, disclosure and conditional remedy all derive from saved state. [1]
 
 
@@ -30,6 +31,7 @@ This answer builder does not publish role facts: the obsolete post-answer plugin
 
 - Registered tool test source requires same-request recovery text. [3]
 - Ordinary rejection retains new-request advice. [4]
+
 
 
 
@@ -52,6 +54,7 @@ For Bootstrap the answer independently adds the dashboard address result and the
 
 
 
+
 - The receipt-derived answer that adds the continuation for the free agent. [6]
 
 
@@ -66,6 +69,8 @@ For Bootstrap the answer independently adds the dashboard address result and the
 
 
 
+
 - Dashboard publication requires the owner/origin result; host chat independently derives its route from embed, reported server id and receipt agent id without an HTTP chat-page probe. [8]
+
 
 - A bootstrap start answers with its seat and the place it is continued, and a dashboard that does not answer is reported instead of published. [7]

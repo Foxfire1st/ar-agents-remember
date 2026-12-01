@@ -615,25 +615,10 @@
         {
           "anchor": {
             "blob": "e323af67d2e727ace06153d4365d98193d75eb44",
-            "content": "sha256:d34f79333165b56c5c3a6e5d47de1e853dd1a3f72a2aa9a2f5724b8e45745592",
+            "content": "sha256:c6942970364040dcedba7f6b46d6d0ad69244cf2c17826cabddc39c2d745456a",
             "locator": {
-              "end": 599,
-              "kind": "line_range",
-              "start": 535
+              "kind": "file"
             }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "fdfe00e4159d2c80677bfa363263e414f93827e3",
-            "content": "sha256:c2c351ee65b4c89f84a4ae83a1a7909911c43bdd9d2c693d59aa4d2da387cfb5",
-            "locator": {
-              "end": 37,
-              "kind": "line_range",
-              "start": 23
-            },
-            "path": "mcp/src/agents_remember/models/role_launcher.py"
           },
           "kind": "code"
         }

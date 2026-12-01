@@ -10,16 +10,15 @@
   "deferrals": [
     {
       "condition": {
-        "file": "docs/features.md",
-        "note": "Re-deferred until the Features-level exception ceiling is documented or its paragraph changes."
+        "file": "docs/features.md"
       },
-      "createdAt": "2026-11-30T05:31:51.022485Z",
-      "createdByLeaf": "261128-LRL-L7",
-      "fileBlob": "5febdecbe99c90b7051375c74b5d5f6848552b71",
-      "id": "DFR-68B74D",
+      "createdAt": "2026-11-30T23:13:32.069978Z",
+      "createdByLeaf": "261130-FEA-L1",
+      "fileBlob": "b3949efa1e38353d2a1e78b8a0a1dca8d4021f5a",
+      "id": "DFR-8P3E7A",
       "owner": "261112-KNO",
       "passage": "docs/features.md lines 421-423: the 4,000-token knowledge_read exception ceiling remains unstated in the public tool contract narrative.",
-      "reason": "The Features-level knowledge_read exception ceiling of 4,000 tokens is unchanged; LRL-R07 changed the knowledge-index paragraph above it, so the deferral moves to the new document blob."
+      "reason": "The line sync moved docs/features.md; re-defer the known passage onto the current candidate blob without editing it. The prior task's confirmation stands."
     }
   ],
   "document": "docs/features.md",
@@ -32,7 +31,7 @@
     "leaf": "260928-MIK-L188",
     "task": "260928-MIK"
   },
-  "revision": 44,
+  "revision": 46,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -315,15 +314,15 @@
     }
   ],
   "writer": {
-    "at": "2026-11-30T06:31:49+01:00",
+    "at": "2026-12-01T00:13:30+01:00",
     "by": "agent",
     "effort": "unknown",
     "harness": "hermes",
-    "leaf": "261128-LRL-L7",
-    "model": "deepseek:deepseek-flash",
+    "leaf": "261130-FEA-L1",
+    "model": "opencode-go:deepseek-v4.1-flash",
     "role": "curator",
-    "seat": "29cba5fa-0b5a-55b7-bbb5-a9394b841b61",
-    "task": "261128-LRL",
+    "seat": "b53eb1fd-a9e5-4799-b90b-95cb3d71fb90",
+    "task": "261130-FEA",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"
     }

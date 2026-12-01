@@ -24,6 +24,7 @@ The helper selects the exact provider. Codex gets the ordered roster from `role_
 
 - Ordinary and explainer creates use the same policy. The explainer supplies its additional tools. [2]
 
+
 - The receipt describes the lifetime of the grant. The Codex guide explains when the seat needs replacing. [3]
 
 - `provider_starts_tool_server_at_create` returns `True` for every non-empty provider except lazy `claude` and native `antigravity` (D890), gating eager binding confirmation fail-closed (`BUG-R51@v1`). [4]

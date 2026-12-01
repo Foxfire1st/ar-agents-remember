@@ -4,8 +4,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "31501ff29c4aa9f156fb2187c93ce7401f4fdb2a",
-        "content": "sha256:c3a66e4689cfebaf00db5d8992bc622e70c428b23569f9a095b1895b8ade3a9c",
+        "blob": "07d02575edccfd72cf447b3de11c54abfe891124",
+        "content": "sha256:5fbfafc90685395071954f802ed36740e6b84bb8678ae4738630b7ca9809f739",
         "locator": {
           "end": 232,
           "kind": "line_range",
@@ -23,7 +23,7 @@
     },
     {
       "anchor": {
-        "blob": "31501ff29c4aa9f156fb2187c93ce7401f4fdb2a",
+        "blob": "07d02575edccfd72cf447b3de11c54abfe891124",
         "content": "sha256:c66af9c85cd326f4a585ffaf27da472e2b8490f9b8ccc51ed0f0e125ca59bfbd",
         "locator": {
           "kind": "symbol",
@@ -41,7 +41,7 @@
     },
     {
       "anchor": {
-        "blob": "31501ff29c4aa9f156fb2187c93ce7401f4fdb2a",
+        "blob": "07d02575edccfd72cf447b3de11c54abfe891124",
         "content": "sha256:18ab34d71474cc78cf90e8f289f15c2e7ccb4ca736bf2c8b24c9bb8b8d8fe9fa",
         "locator": {
           "kind": "symbol",
@@ -59,7 +59,7 @@
     },
     {
       "anchor": {
-        "blob": "31501ff29c4aa9f156fb2187c93ce7401f4fdb2a",
+        "blob": "07d02575edccfd72cf447b3de11c54abfe891124",
         "content": "sha256:18ab34d71474cc78cf90e8f289f15c2e7ccb4ca736bf2c8b24c9bb8b8d8fe9fa",
         "locator": {
           "kind": "symbol",
@@ -77,7 +77,7 @@
     },
     {
       "anchor": {
-        "blob": "31501ff29c4aa9f156fb2187c93ce7401f4fdb2a",
+        "blob": "07d02575edccfd72cf447b3de11c54abfe891124",
         "content": "sha256:e5a6159e125ad5f9700f3da219ee09af0124bd46de52a42b4596f168edf5216d",
         "locator": {
           "kind": "symbol",
@@ -95,7 +95,7 @@
     },
     {
       "anchor": {
-        "blob": "31501ff29c4aa9f156fb2187c93ce7401f4fdb2a",
+        "blob": "07d02575edccfd72cf447b3de11c54abfe891124",
         "content": "sha256:18ab34d71474cc78cf90e8f289f15c2e7ccb4ca736bf2c8b24c9bb8b8d8fe9fa",
         "locator": {
           "kind": "symbol",
@@ -113,7 +113,7 @@
     },
     {
       "anchor": {
-        "blob": "31501ff29c4aa9f156fb2187c93ce7401f4fdb2a",
+        "blob": "07d02575edccfd72cf447b3de11c54abfe891124",
         "content": "sha256:fc2a1a7ef4a0889005c2cab69753b8915b5b64a9d172c1e25bc308028591a225",
         "locator": {
           "kind": "symbol",
@@ -131,7 +131,7 @@
     },
     {
       "anchor": {
-        "blob": "31501ff29c4aa9f156fb2187c93ce7401f4fdb2a",
+        "blob": "07d02575edccfd72cf447b3de11c54abfe891124",
         "content": "sha256:408d7429c0dba3dcf38a21e1424f50f1ef65d4e65dd81640d19aafa84649be53",
         "locator": {
           "kind": "symbol",
@@ -149,8 +149,26 @@
     },
     {
       "anchor": {
-        "blob": "31501ff29c4aa9f156fb2187c93ce7401f4fdb2a",
-        "content": "sha256:5acfd6829c72f987a8f798237a607dbf56674cd94bf19bba18e6a5e79093a776",
+        "blob": "07d02575edccfd72cf447b3de11c54abfe891124",
+        "content": "sha256:39401e2077f381808a7059ad984d75fe2c16a6a369b86b4ae27fa5459f5bfb0b",
+        "locator": {
+          "kind": "symbol",
+          "name": "_cold_bootstrap_catalog"
+        }
+      },
+      "id": "RLZ-NV8TQE",
+      "invariant": "INV-XY3SMD",
+      "origin": {
+        "handoffEntry": "E-COLD",
+        "leaf": "261130-FEA-L1"
+      },
+      "rationale": "The options route provisions only for Bootstrap and reads the real catalog afterwards.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "07d02575edccfd72cf447b3de11c54abfe891124",
+        "content": "sha256:23dfc85e2f7fc848978ecc39e7ca0d9c9b4941c8a09a38afcdea1d5a0abf40ce",
         "locator": {
           "kind": "file"
         }
@@ -166,7 +184,7 @@
     },
     {
       "anchor": {
-        "blob": "31501ff29c4aa9f156fb2187c93ce7401f4fdb2a",
+        "blob": "07d02575edccfd72cf447b3de11c54abfe891124",
         "content": "sha256:add318f5f52459454ace603b7301aeecf2076960e72cbde7ce198c17d4c4fc7a",
         "locator": {
           "kind": "symbol",
@@ -184,7 +202,7 @@
     },
     {
       "anchor": {
-        "blob": "31501ff29c4aa9f156fb2187c93ce7401f4fdb2a",
+        "blob": "07d02575edccfd72cf447b3de11c54abfe891124",
         "content": "sha256:4c24f13a69cee68fbd2c1dde8d15129b0122f9473303ec967c7745d772f6758b",
         "locator": {
           "kind": "symbol",
@@ -202,7 +220,7 @@
     },
     {
       "anchor": {
-        "blob": "31501ff29c4aa9f156fb2187c93ce7401f4fdb2a",
+        "blob": "07d02575edccfd72cf447b3de11c54abfe891124",
         "content": "sha256:18ab34d71474cc78cf90e8f289f15c2e7ccb4ca736bf2c8b24c9bb8b8d8fe9fa",
         "locator": {
           "kind": "symbol",
@@ -220,7 +238,7 @@
     },
     {
       "anchor": {
-        "blob": "31501ff29c4aa9f156fb2187c93ce7401f4fdb2a",
+        "blob": "07d02575edccfd72cf447b3de11c54abfe891124",
         "content": "sha256:8c83d02a661f8baef0a21913522f22a75806dcdec82e8958500fa64d354f04a3",
         "locator": {
           "kind": "symbol",
@@ -238,7 +256,7 @@
     },
     {
       "anchor": {
-        "blob": "31501ff29c4aa9f156fb2187c93ce7401f4fdb2a",
+        "blob": "07d02575edccfd72cf447b3de11c54abfe891124",
         "content": "sha256:18ab34d71474cc78cf90e8f289f15c2e7ccb4ca736bf2c8b24c9bb8b8d8fe9fa",
         "locator": {
           "kind": "symbol",
@@ -256,7 +274,25 @@
     },
     {
       "anchor": {
-        "blob": "31501ff29c4aa9f156fb2187c93ce7401f4fdb2a",
+        "blob": "07d02575edccfd72cf447b3de11c54abfe891124",
+        "content": "sha256:e523df7801459099bed9e6166958afacdcc53c20649021471d2259b5e48f09a4",
+        "locator": {
+          "kind": "symbol",
+          "name": "_bootstrap_catalog_needs_host"
+        }
+      },
+      "id": "RLZ-YBP2J4",
+      "invariant": "INV-XY3SMD",
+      "origin": {
+        "handoffEntry": "E-COLD",
+        "leaf": "261130-FEA-L1"
+      },
+      "rationale": "Only an absent or unreachable runtime, or a soft empty catalog, enters the cold path.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "07d02575edccfd72cf447b3de11c54abfe891124",
         "content": "sha256:0636edf8e6465c15d879610abecfdcfb17e17f2594f190fe301796449584919a",
         "locator": {
           "kind": "symbol",
@@ -279,7 +315,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "31501ff29c4aa9f156fb2187c93ce7401f4fdb2a",
+            "blob": "07d02575edccfd72cf447b3de11c54abfe891124",
             "content": "sha256:fc2a1a7ef4a0889005c2cab69753b8915b5b64a9d172c1e25bc308028591a225",
             "locator": {
               "kind": "symbol",
@@ -330,7 +366,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "31501ff29c4aa9f156fb2187c93ce7401f4fdb2a",
+            "blob": "07d02575edccfd72cf447b3de11c54abfe891124",
             "content": "sha256:fc2a1a7ef4a0889005c2cab69753b8915b5b64a9d172c1e25bc308028591a225",
             "locator": {
               "kind": "symbol",
@@ -355,82 +391,15 @@
       ]
     },
     "15": {
-      "note": "The starting receipt carries task-copy metadata and warns of missing requirement copies, putting the missing filenames ahead of step-up advice. Later canonical task publication refreshes the copies when the files exist. The start answers with the projected identity and handover addresses; for a directly started Reviewer or Curator the whole `role_start` result can also carry the product start-message result (`productMessage`), which the compact answer projection does not keep.",
+      "note": "The starting receipt carries task-copy metadata and warns of missing requirement copies ahead of step-up advice; later canonical task publication refreshes copies; the start answer projects identity and handover addresses while whole `role_start` can carry `productMessage`.",
       "targets": [
         {
           "anchor": {
-            "blob": "31501ff29c4aa9f156fb2187c93ce7401f4fdb2a",
-            "content": "sha256:e4ba963441aeb04ea41a164c58a588c87d7b486d7ca0fd422c5aa8d8f02b3e86",
+            "blob": "07d02575edccfd72cf447b3de11c54abfe891124",
+            "content": "sha256:23dfc85e2f7fc848978ecc39e7ca0d9c9b4941c8a09a38afcdea1d5a0abf40ce",
             "locator": {
-              "end": 595,
-              "kind": "line_range",
-              "start": 570
+              "kind": "file"
             }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "210872f08a0a898df592f68e2330120a451b3ea5",
-            "content": "sha256:b32995aafbb8bc8d800d958b09d2c247f3f3dbd21205dd4a19555053503feece",
-            "locator": {
-              "end": 57,
-              "kind": "line_range",
-              "start": 36
-            },
-            "path": "mcp/src/agents_remember/cli/role_launch_request_rules.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "3cdbb47739fd9663671343886ca7985545584789",
-            "content": "sha256:bdc42b04fafb5eca8730bfbab6c5244294c0ad7c9fbb67c2bb456c6ac3509294",
-            "locator": {
-              "end": 186,
-              "kind": "line_range",
-              "start": 176
-            },
-            "path": "mcp/src/agents_remember/application/task_docs/task_doc_publication.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "411af9bcc0ee7e14580f70910fd96aec495deefc",
-            "content": "sha256:d13929ac0e04ae0f1dcbe290515f6291112a0d3bb8248ff9b92eca7261da0939",
-            "locator": {
-              "end": 93,
-              "kind": "line_range",
-              "start": 64
-            },
-            "path": "mcp/src/agents_remember/cli/role_start_answer.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "db98b24ece4db859be7ae59e4702eb4aacbc9f9e",
-            "content": "sha256:7b333b378a876d7d31a639417ee9e0bd1307a7960ea6f796ae4faf8a59e088c2",
-            "locator": {
-              "end": 140,
-              "kind": "line_range",
-              "start": 128
-            },
-            "path": "mcp/src/agents_remember/cli/paseo_role_start.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "db98b24ece4db859be7ae59e4702eb4aacbc9f9e",
-            "content": "sha256:97edf8baa55a0bc6ced1a095d16ddb6f54df877a79677ec3f72679cce84f5720",
-            "locator": {
-              "end": 326,
-              "kind": "line_range",
-              "start": 316
-            },
-            "path": "mcp/src/agents_remember/cli/paseo_role_start.py"
           },
           "kind": "code"
         }
@@ -441,7 +410,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "31501ff29c4aa9f156fb2187c93ce7401f4fdb2a",
+            "blob": "07d02575edccfd72cf447b3de11c54abfe891124",
             "content": "sha256:e5a6159e125ad5f9700f3da219ee09af0124bd46de52a42b4596f168edf5216d",
             "locator": {
               "kind": "symbol",
@@ -457,7 +426,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "31501ff29c4aa9f156fb2187c93ce7401f4fdb2a",
+            "blob": "07d02575edccfd72cf447b3de11c54abfe891124",
             "content": "sha256:de581ef4da625e4f6867fa2525c309ad0371fccedcf1af7e5e44c6a4af768d65",
             "locator": {
               "kind": "symbol",
@@ -473,7 +442,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "31501ff29c4aa9f156fb2187c93ce7401f4fdb2a",
+            "blob": "07d02575edccfd72cf447b3de11c54abfe891124",
             "content": "sha256:18ab34d71474cc78cf90e8f289f15c2e7ccb4ca736bf2c8b24c9bb8b8d8fe9fa",
             "locator": {
               "kind": "symbol",
@@ -485,17 +454,15 @@
       ]
     },
     "19": {
-      "note": "The launch-warning builder puts missing requirement filenames before the step-up notice.",
+      "note": "The launch-warning builder puts missing requirement filenames before the step-up notice.\n\nAnchor: missing_copies_receipt_warning",
       "targets": [
         {
           "anchor": {
-            "blob": "210872f08a0a898df592f68e2330120a451b3ea5",
-            "content": "sha256:b32995aafbb8bc8d800d958b09d2c247f3f3dbd21205dd4a19555053503feece",
+            "blob": "07d02575edccfd72cf447b3de11c54abfe891124",
+            "content": "sha256:23dfc85e2f7fc848978ecc39e7ca0d9c9b4941c8a09a38afcdea1d5a0abf40ce",
             "locator": {
-              "kind": "symbol",
-              "name": "missing_copies_receipt_warning"
-            },
-            "path": "mcp/src/agents_remember/cli/role_launch_request_rules.py"
+              "kind": "file"
+            }
           },
           "kind": "code"
         }
@@ -506,7 +473,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "31501ff29c4aa9f156fb2187c93ce7401f4fdb2a",
+            "blob": "07d02575edccfd72cf447b3de11c54abfe891124",
             "content": "sha256:e5a6159e125ad5f9700f3da219ee09af0124bd46de52a42b4596f168edf5216d",
             "locator": {
               "kind": "symbol",
@@ -522,7 +489,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "31501ff29c4aa9f156fb2187c93ce7401f4fdb2a",
+            "blob": "07d02575edccfd72cf447b3de11c54abfe891124",
             "content": "sha256:add318f5f52459454ace603b7301aeecf2076960e72cbde7ce198c17d4c4fc7a",
             "locator": {
               "kind": "symbol",
@@ -534,56 +501,29 @@
       ]
     },
     "21": {
-      "note": "Cold preparation runs under the dispatch lock, and a later refusal keeps the preparation it made.",
+      "note": "Cold preparation runs under the dispatch lock, and a later refusal keeps the preparation it made.\n\nAnchor: test_cold_preparation_runs_under_the_dispatch_lock",
       "targets": [
         {
           "anchor": {
-            "blob": "7071dd68e67297b53af58d1e428319abd6759723",
-            "content": "sha256:60969d3d60298fedac3872d1622c00a8ea0d34d0bd0aff305b3fb05e7ca7c69a",
+            "blob": "07d02575edccfd72cf447b3de11c54abfe891124",
+            "content": "sha256:23dfc85e2f7fc848978ecc39e7ca0d9c9b4941c8a09a38afcdea1d5a0abf40ce",
             "locator": {
-              "kind": "symbol",
-              "name": "test_cold_preparation_runs_under_the_dispatch_lock"
-            },
-            "path": "mcp/tests/test_mik_r196_l188_preparation_order.py"
+              "kind": "file"
+            }
           },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "d6c0ae916100f439f62d8cf495f81de8c6c65f65",
-            "content": "sha256:fceed4850dd859ea53eadf40d38e152060ad31aafd8be2a22dd3e83fcd57822e",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_a_later_http_refusal_keeps_successful_preparation_effects"
-            },
-            "path": "mcp/tests/test_mik_r196_bootstrap_delivery.py"
-          },
-          "kind": "test"
+          "kind": "code"
         }
       ]
     },
     "22": {
-      "note": "The Manager records an Architect address when available; an Orchestrator starter's parent receipt determines whether the address can be recorded; launch proceeds on lookup/write failure.",
+      "note": "The Manager records an Architect address when available; an Orchestrator starter's parent receipt determines whether the address can be recorded; launch proceeds on lookup/write failure.\n\nAnchor: remember_master_architect",
       "targets": [
         {
           "anchor": {
-            "blob": "31501ff29c4aa9f156fb2187c93ce7401f4fdb2a",
-            "content": "sha256:c66af9c85cd326f4a585ffaf27da472e2b8490f9b8ccc51ed0f0e125ca59bfbd",
+            "blob": "07d02575edccfd72cf447b3de11c54abfe891124",
+            "content": "sha256:23dfc85e2f7fc848978ecc39e7ca0d9c9b4941c8a09a38afcdea1d5a0abf40ce",
             "locator": {
-              "kind": "symbol",
-              "name": "remember_master_architect"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "31501ff29c4aa9f156fb2187c93ce7401f4fdb2a",
-            "content": "sha256:9da86ec6f57f01b56123c567c641a9054f0a635ec916a587d14d2b9a197e014d",
-            "locator": {
-              "end": 620,
-              "kind": "line_range",
-              "start": 618
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -595,7 +535,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "31501ff29c4aa9f156fb2187c93ce7401f4fdb2a",
+            "blob": "07d02575edccfd72cf447b3de11c54abfe891124",
             "content": "sha256:f076572f04f0e9c03fa24b3fafdef6e5316cb3bc46928c311f8c1005b8bee60c",
             "locator": {
               "kind": "symbol",
@@ -620,42 +560,15 @@
       ]
     },
     "29": {
-      "note": "The starting receipt retains the workspace brief advisory in preparation, and the role start answer can carry it in the warning.",
+      "note": "The starting receipt retains the workspace brief advisory in preparation, and the role start answer can carry it in the warning.\n\nAnchor: _launch_prepared_role_session",
       "targets": [
         {
           "anchor": {
-            "blob": "31501ff29c4aa9f156fb2187c93ce7401f4fdb2a",
-            "content": "sha256:18ab34d71474cc78cf90e8f289f15c2e7ccb4ca736bf2c8b24c9bb8b8d8fe9fa",
+            "blob": "07d02575edccfd72cf447b3de11c54abfe891124",
+            "content": "sha256:23dfc85e2f7fc848978ecc39e7ca0d9c9b4941c8a09a38afcdea1d5a0abf40ce",
             "locator": {
-              "kind": "symbol",
-              "name": "_launch_prepared_role_session"
+              "kind": "file"
             }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "411af9bcc0ee7e14580f70910fd96aec495deefc",
-            "content": "sha256:afc2147580de5d2f54a238e574759913a6f82af4d65ac5477dd89a9c7a798212",
-            "locator": {
-              "end": 93,
-              "kind": "line_range",
-              "start": 83
-            },
-            "path": "mcp/src/agents_remember/cli/role_start_answer.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "411af9bcc0ee7e14580f70910fd96aec495deefc",
-            "content": "sha256:a1f5acc67f955b3b61d80b068621a0983d38a6e2a8da57986cf56323f5c93ded",
-            "locator": {
-              "end": 139,
-              "kind": "line_range",
-              "start": 132
-            },
-            "path": "mcp/src/agents_remember/cli/role_start_answer.py"
           },
           "kind": "code"
         }
@@ -666,7 +579,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "31501ff29c4aa9f156fb2187c93ce7401f4fdb2a",
+            "blob": "07d02575edccfd72cf447b3de11c54abfe891124",
             "content": "sha256:18ab34d71474cc78cf90e8f289f15c2e7ccb4ca736bf2c8b24c9bb8b8d8fe9fa",
             "locator": {
               "kind": "symbol",
@@ -682,7 +595,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "31501ff29c4aa9f156fb2187c93ce7401f4fdb2a",
+            "blob": "07d02575edccfd72cf447b3de11c54abfe891124",
             "content": "sha256:4c24f13a69cee68fbd2c1dde8d15129b0122f9473303ec967c7745d772f6758b",
             "locator": {
               "kind": "symbol",
@@ -738,18 +651,17 @@
       ]
     },
     "6": {
-      "note": "Interrupts between receipt and call and checks retry retains one agent identity.\n\nAnchor: `test_a_repeated_request_converges_on_the_same_agent`",
+      "note": "Interrupts between receipt and call and checks retry retains one agent identity.",
       "targets": [
         {
           "anchor": {
-            "blob": "18d5b47231d708714a1a5efc755a1da8b429adc6",
-            "content": "sha256:f469113a526e48c009a128e927b1554b523899c3110771134c19dbec65ce8087",
+            "blob": "07d02575edccfd72cf447b3de11c54abfe891124",
+            "content": "sha256:23dfc85e2f7fc848978ecc39e7ca0d9c9b4941c8a09a38afcdea1d5a0abf40ce",
             "locator": {
               "kind": "file"
-            },
-            "path": "mcp/tests/test_paseo_launch_outcomes.py"
+            }
           },
-          "kind": "test"
+          "kind": "code"
         }
       ]
     },
@@ -775,7 +687,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "18d5b47231d708714a1a5efc755a1da8b429adc6",
+            "blob": "eff016123ac58929580514f41b0c22206efd4bbb",
             "content": "sha256:fad350e8510ef3d5275abfc15b970aba77dd3c03af6992e7609b01205cb07d4a",
             "locator": {
               "kind": "symbol",

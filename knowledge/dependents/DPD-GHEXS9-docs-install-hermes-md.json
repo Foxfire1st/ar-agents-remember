@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "0d19dcb23d68dc256b4498c7c10d3ff349e754db",
-    "commit": "80509423928c40f2605d5c142e397082d274201d",
+    "codeTree": "a449006453aa3f03806efc553240200f6daa7482",
+    "commit": "757ddbffc0020237d662492f47e4986585e8667f",
     "role": "curator",
-    "statement": "Verified docs/install/hermes.md at the leaf 76 candidate: its wait passage still describes the first check truthfully and does not contradict the three-check cap; it does not name the cap, which is incomplete, not false.",
-    "task": "261112-BUG-L76",
+    "statement": "Audited docs/install/hermes.md at this leaf's candidate: the Hermes page starts from the dashboard launcher and no longer registers the tool server.",
+    "task": "261130-FEA-L1",
     "uncommitted": true
   },
   "document": "docs/install/hermes.md",
@@ -26,7 +26,7 @@
       "path": "mcp/src/agents_remember/kernel/primitives/paseo_runtime_settings.py"
     },
     {
-      "blob": "0eaef8fb2966ce40738225cccbbb3814c89da5c5",
+      "blob": "e26559f9b9f90de45e6883302abde5e9a41d00bd",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/primitives/fresh_host.py"
     },
@@ -36,12 +36,12 @@
       "path": "mcp/src/agents_remember/serving/paseo/paseo_provision.py"
     },
     {
-      "blob": "210872f08a0a898df592f68e2330120a451b3ea5",
+      "blob": "3abae7da8a54e80f11d628e0e357640a6b9ce4a0",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_request_rules.py"
     },
     {
-      "blob": "31501ff29c4aa9f156fb2187c93ce7401f4fdb2a",
+      "blob": "07d02575edccfd72cf447b3de11c54abfe891124",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
     },
@@ -91,7 +91,7 @@
       "path": "mcp/pyproject.toml"
     },
     {
-      "blob": "3a1b6d46dd7b24932261c9e3853e780acadb1f42",
+      "blob": "5af0810d48c7081071943b58140287ce1a2dc662",
       "kind": "file",
       "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/background_wait.ts"
     },
@@ -101,32 +101,14 @@
       "path": "mcp/src/agents_remember/application/landing_answer_shapes.py"
     },
     {
-      "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+      "blob": "c2c9b4346f852ba071706f09c32a57bc41fb72e8",
       "kind": "file",
       "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
     },
     {
-      "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
+      "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
     }
-  ],
-  "writer": {
-    "at": "2026-11-30T22:44:21+01:00",
-    "by": "agent",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "261112-BUG-L76",
-    "model": "unknown",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "261112-BUG",
-    "unknown": {
-      "effort": "no launch receipt of the caller was found",
-      "harness": "no launch receipt of the caller was found",
-      "model": "no launch receipt of the caller was found",
-      "role": "this tool server was not launched for an agent",
-      "seat": "this tool server was not launched for an agent"
-    }
-  }
+  ]
 }

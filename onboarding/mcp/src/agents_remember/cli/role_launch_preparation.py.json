@@ -4,7 +4,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
+        "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
         "content": "sha256:e7bbcf50e1749fb9bcd4c8359275d441474aa9cb723bb3f2101c1584430fb062",
         "locator": {
           "kind": "symbol",
@@ -22,7 +22,7 @@
     },
     {
       "anchor": {
-        "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
+        "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
         "content": "sha256:fde47895d944fa9f28411af0ed8ef6ec0fe2b050cfd0c702d39c97d704d3ac79",
         "locator": {
           "kind": "symbol",
@@ -40,8 +40,8 @@
     },
     {
       "anchor": {
-        "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
-        "content": "sha256:cf82360facb4158bf314dff7157656fa762324895c9c3775ac6b12000e20ead2",
+        "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
+        "content": "sha256:473f935a64d954058d1d87e34b8f7a21e30bc767b8a48078c01b5a2d67e4d588",
         "locator": {
           "kind": "symbol",
           "name": "prepare_role_handover"
@@ -58,7 +58,7 @@
     },
     {
       "anchor": {
-        "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
+        "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
         "content": "sha256:d87d600071dd6abdda9f0f685185b4b5c8579084116d3375a362fecd58331a1b",
         "locator": {
           "kind": "symbol",
@@ -76,8 +76,8 @@
     },
     {
       "anchor": {
-        "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
-        "content": "sha256:e9b58e74003083a2bdd9efc3a0030c38451d52edfe70282c586f43791acca085",
+        "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
+        "content": "sha256:c2904ca8f8d27f220db1e963ffbc06f9b51cb7e991f4e4e3182eacfff921b0dc",
         "locator": {
           "kind": "symbol",
           "name": "_compile_handover"
@@ -94,7 +94,7 @@
     },
     {
       "anchor": {
-        "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
+        "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
         "content": "sha256:d978199794e7d4da26ff9f5485d80bc07bebf8ca36115cb94b84d03f7587add1",
         "locator": {
           "kind": "symbol",
@@ -112,8 +112,8 @@
     },
     {
       "anchor": {
-        "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
-        "content": "sha256:e9b58e74003083a2bdd9efc3a0030c38451d52edfe70282c586f43791acca085",
+        "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
+        "content": "sha256:c2904ca8f8d27f220db1e963ffbc06f9b51cb7e991f4e4e3182eacfff921b0dc",
         "locator": {
           "kind": "symbol",
           "name": "_compile_handover"
@@ -130,8 +130,8 @@
     },
     {
       "anchor": {
-        "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
-        "content": "sha256:e9b58e74003083a2bdd9efc3a0030c38451d52edfe70282c586f43791acca085",
+        "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
+        "content": "sha256:c2904ca8f8d27f220db1e963ffbc06f9b51cb7e991f4e4e3182eacfff921b0dc",
         "locator": {
           "kind": "symbol",
           "name": "_compile_handover"
@@ -148,7 +148,7 @@
     },
     {
       "anchor": {
-        "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
+        "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
         "content": "sha256:fde47895d944fa9f28411af0ed8ef6ec0fe2b050cfd0c702d39c97d704d3ac79",
         "locator": {
           "kind": "symbol",
@@ -166,8 +166,8 @@
     },
     {
       "anchor": {
-        "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
-        "content": "sha256:cf82360facb4158bf314dff7157656fa762324895c9c3775ac6b12000e20ead2",
+        "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
+        "content": "sha256:473f935a64d954058d1d87e34b8f7a21e30bc767b8a48078c01b5a2d67e4d588",
         "locator": {
           "kind": "symbol",
           "name": "prepare_role_handover"
@@ -184,8 +184,8 @@
     },
     {
       "anchor": {
-        "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
-        "content": "sha256:cf82360facb4158bf314dff7157656fa762324895c9c3775ac6b12000e20ead2",
+        "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
+        "content": "sha256:473f935a64d954058d1d87e34b8f7a21e30bc767b8a48078c01b5a2d67e4d588",
         "locator": {
           "kind": "symbol",
           "name": "prepare_role_handover"
@@ -202,7 +202,7 @@
     },
     {
       "anchor": {
-        "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
+        "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
         "content": "sha256:9410e1c9479a7f918a8df62ee08bd267c31f1f65bcc56f4551c3816fde8d0174",
         "locator": {
           "kind": "symbol",
@@ -220,7 +220,7 @@
     },
     {
       "anchor": {
-        "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
+        "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
         "content": "sha256:ae9169abae6738fc9a561547d75cdeb72f64e1473ecaf76aed6a1ac03b18a254",
         "locator": {
           "kind": "symbol",
@@ -238,7 +238,7 @@
     },
     {
       "anchor": {
-        "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
+        "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
         "content": "sha256:d978199794e7d4da26ff9f5485d80bc07bebf8ca36115cb94b84d03f7587add1",
         "locator": {
           "kind": "symbol",
@@ -256,8 +256,8 @@
     },
     {
       "anchor": {
-        "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
-        "content": "sha256:cf82360facb4158bf314dff7157656fa762324895c9c3775ac6b12000e20ead2",
+        "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
+        "content": "sha256:473f935a64d954058d1d87e34b8f7a21e30bc767b8a48078c01b5a2d67e4d588",
         "locator": {
           "kind": "symbol",
           "name": "prepare_role_handover"
@@ -274,7 +274,7 @@
     },
     {
       "anchor": {
-        "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
+        "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
         "content": "sha256:ad12b44aa8d3cf322c080cbac6c1ca03847216bf2dc5936bb9d47489caaf37e6",
         "locator": {
           "kind": "symbol",
@@ -292,7 +292,7 @@
     },
     {
       "anchor": {
-        "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
+        "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
         "content": "sha256:d6bee5d8e2ab2748115514e0f60af6b4be865d324bd52a5754df3646272561e7",
         "locator": {
           "kind": "symbol",
@@ -310,7 +310,7 @@
     },
     {
       "anchor": {
-        "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
+        "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
         "content": "sha256:5e5430e36b61196467b614c0fd413bde32b78ef6de480fea36c5113b711a5667",
         "locator": {
           "kind": "symbol",
@@ -328,12 +328,12 @@
     },
     {
       "anchor": {
-        "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
+        "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
         "content": "sha256:b87b6ecc7d7e28f1b9c34f446df57cb88dc7385093c958c95d89e1c88af1b2d0",
         "locator": {
-          "end": 230,
+          "end": 228,
           "kind": "line_range",
-          "start": 230
+          "start": 228
         }
       },
       "id": "RLZ-HZ21DS",
@@ -347,7 +347,7 @@
     },
     {
       "anchor": {
-        "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
+        "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
         "content": "sha256:a22825664b51defd28eec8a582fb0e965eb88368f049472166db4e2d8324a82b",
         "locator": {
           "kind": "symbol",
@@ -365,8 +365,8 @@
     },
     {
       "anchor": {
-        "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
-        "content": "sha256:e9b58e74003083a2bdd9efc3a0030c38451d52edfe70282c586f43791acca085",
+        "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
+        "content": "sha256:c2904ca8f8d27f220db1e963ffbc06f9b51cb7e991f4e4e3182eacfff921b0dc",
         "locator": {
           "kind": "symbol",
           "name": "_compile_handover"
@@ -383,7 +383,7 @@
     },
     {
       "anchor": {
-        "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
+        "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
         "content": "sha256:5542a0b02a9c96defbdc4ac031b211ac4bd0575f874106446feb8d999cd2505c",
         "locator": {
           "kind": "symbol",
@@ -401,7 +401,7 @@
     },
     {
       "anchor": {
-        "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
+        "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
         "content": "sha256:fde47895d944fa9f28411af0ed8ef6ec0fe2b050cfd0c702d39c97d704d3ac79",
         "locator": {
           "kind": "symbol",
@@ -419,8 +419,8 @@
     },
     {
       "anchor": {
-        "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
-        "content": "sha256:51addfa878d5c10db93a4b8ce845b75c8f76ba00c291d93a7c33445a971b0411",
+        "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
+        "content": "sha256:838806de747edaf9adb56014b787a22d8b9eae4581996012f239466fe5219186",
         "locator": {
           "kind": "file"
         }
@@ -436,8 +436,8 @@
     },
     {
       "anchor": {
-        "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
-        "content": "sha256:e9b58e74003083a2bdd9efc3a0030c38451d52edfe70282c586f43791acca085",
+        "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
+        "content": "sha256:c2904ca8f8d27f220db1e963ffbc06f9b51cb7e991f4e4e3182eacfff921b0dc",
         "locator": {
           "kind": "symbol",
           "name": "_compile_handover"
@@ -454,8 +454,8 @@
     },
     {
       "anchor": {
-        "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
-        "content": "sha256:db06e400a6daf483d3384241587779fe2bf2a6c647584088ed59376447ddb473",
+        "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
+        "content": "sha256:15d4698585ad486bc6f67e1d3eaef89d41d18586f25e60e2a91ed211b0c4c47c",
         "locator": {
           "kind": "symbol",
           "name": "_owner_relation"
@@ -472,7 +472,7 @@
     },
     {
       "anchor": {
-        "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
+        "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
         "content": "sha256:9410e1c9479a7f918a8df62ee08bd267c31f1f65bcc56f4551c3816fde8d0174",
         "locator": {
           "kind": "symbol",
@@ -490,7 +490,7 @@
     },
     {
       "anchor": {
-        "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
+        "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
         "content": "sha256:751ebdd2bb0924968d8aff5a78584efa9df7a085c8c82c6213460c60ec874fb1",
         "locator": {
           "kind": "symbol",
@@ -509,15 +509,14 @@
   ],
   "references": {
     "1": {
-      "note": "The shared preparer resolves launch choices before workspace preparation, then compiles the bound task readers and handover.",
+      "note": "The shared preparer resolves launch choices before workspace preparation, then compiles the bound task readers and handover.\n\nAnchor: prepare_role_handover",
       "targets": [
         {
           "anchor": {
-            "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
-            "content": "sha256:cf82360facb4158bf314dff7157656fa762324895c9c3775ac6b12000e20ead2",
+            "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
+            "content": "sha256:838806de747edaf9adb56014b787a22d8b9eae4581996012f239466fe5219186",
             "locator": {
-              "kind": "symbol",
-              "name": "prepare_role_handover"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -525,15 +524,14 @@
       ]
     },
     "10": {
-      "note": "`_compile_handover` compiles instructions, names canonical task and copied documents, records starter and leaf peers through bound role addresses, and populates `host.developerQuestionRoute`.",
+      "note": "`_compile_handover` compiles instructions, names canonical task and copied documents, records starter and leaf peers through bound role addresses, and populates `host.developerQuestionRoute`.\n\nAnchor: _compile_handover",
       "targets": [
         {
           "anchor": {
-            "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
-            "content": "sha256:e9b58e74003083a2bdd9efc3a0030c38451d52edfe70282c586f43791acca085",
+            "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
+            "content": "sha256:838806de747edaf9adb56014b787a22d8b9eae4581996012f239466fe5219186",
             "locator": {
-              "kind": "symbol",
-              "name": "_compile_handover"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -541,15 +539,14 @@
       ]
     },
     "11": {
-      "note": "Selection validation and the native Antigravity refusal run before workspace and enclosure preparation.",
+      "note": "Selection validation and the native Antigravity refusal run before workspace and enclosure preparation.\n\nAnchor: prepare_role_handover",
       "targets": [
         {
           "anchor": {
-            "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
-            "content": "sha256:cf82360facb4158bf314dff7157656fa762324895c9c3775ac6b12000e20ead2",
+            "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
+            "content": "sha256:838806de747edaf9adb56014b787a22d8b9eae4581996012f239466fe5219186",
             "locator": {
-              "kind": "symbol",
-              "name": "prepare_role_handover"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -561,7 +558,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
+            "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
             "content": "sha256:d6bee5d8e2ab2748115514e0f60af6b4be865d324bd52a5754df3646272561e7",
             "locator": {
               "kind": "symbol",
@@ -573,41 +570,15 @@
       ]
     },
     "13": {
-      "note": "`_compose_compact_instructions` resolves the durable corpus root, calls `compose_launch_instructions(..., compact_links=True)`, emits JSON-quoted `Link roots:`, and includes the instruction digest in the immutable message binding.",
+      "note": "`_compose_compact_instructions` resolves the durable corpus root, calls `compose_launch_instructions(..., compact_links=True)`, emits JSON-quoted `Link roots:`, and includes the instruction digest in the immutable message binding.\n\nAnchor: _compose_compact_instructions",
       "targets": [
         {
           "anchor": {
-            "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
-            "content": "sha256:f0fea7616dfd1fc56f8790def83c1495e0669bf6b15137d2570ea89006b95fc0",
+            "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
+            "content": "sha256:838806de747edaf9adb56014b787a22d8b9eae4581996012f239466fe5219186",
             "locator": {
-              "kind": "symbol",
-              "name": "_compose_compact_instructions"
+              "kind": "file"
             }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
-            "content": "sha256:15d46a6814d7914f5bc559f6fd258f1d3e67158cba1fa52b6a39dc27aaf80733",
-            "locator": {
-              "end": 682,
-              "kind": "line_range",
-              "start": 666
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "f21de0b64f65351d006b9584d9505233c87cecac",
-            "content": "sha256:d9c3eee4a7c2b6fcb19706828dbc8d20f80a70dd8b9cbf91cb60eefe233bdc33",
-            "locator": {
-              "end": 127,
-              "kind": "line_range",
-              "start": 78
-            },
-            "path": "mcp/src/agents_remember/cli/role_instruction_details.py"
           },
           "kind": "code"
         }
@@ -648,7 +619,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
+            "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
             "content": "sha256:3659b72c794c6b815c9ac13e15521ab1e2633ecc9027473c16887d8ec9fb59cb",
             "locator": {
               "kind": "symbol",
@@ -664,7 +635,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
+            "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
             "content": "sha256:5e5430e36b61196467b614c0fd413bde32b78ef6de480fea36c5113b711a5667",
             "locator": {
               "kind": "symbol",
@@ -680,7 +651,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
+            "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
             "content": "sha256:fde47895d944fa9f28411af0ed8ef6ec0fe2b050cfd0c702d39c97d704d3ac79",
             "locator": {
               "kind": "symbol",
@@ -696,7 +667,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
+            "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
             "content": "sha256:327c2ecef707377b3d1753bab2d319f8df963473f4c308575a916c6f9c33c75b",
             "locator": {
               "kind": "symbol",
@@ -708,27 +679,14 @@
       ]
     },
     "21": {
-      "note": "`_assembled_brief` compacts `shared_block` `skill://` URIs via `compact_skill_uri_links` and passes `link_roots` and condensed `_AR_TOOL_SERVER_USAGE*` into `BriefParts`.",
+      "note": "`_assembled_brief` compacts `shared_block` `skill://` URIs via `compact_skill_uri_links` and passes `link_roots` and condensed `_AR_TOOL_SERVER_USAGE*` into `BriefParts`.\n\nAnchor: _assembled_brief",
       "targets": [
         {
           "anchor": {
-            "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
-            "content": "sha256:ecdb41dd706f756f348c934160969989fd62a3f3a2100364a3655df1bb56e918",
+            "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
+            "content": "sha256:838806de747edaf9adb56014b787a22d8b9eae4581996012f239466fe5219186",
             "locator": {
-              "kind": "symbol",
-              "name": "_assembled_brief"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
-            "content": "sha256:0d6489a9022b7f06f541fc2a02c07fd82762ff555725f607929c47d757b6a92b",
-            "locator": {
-              "end": 144,
-              "kind": "line_range",
-              "start": 119
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -754,28 +712,14 @@
       ]
     },
     "4": {
-      "note": "The parented handover values: `ownerRelation` from `_owner_relation`, `developerQuestions` from `_developer_questions` (with parented Orchestrator/Manager reporting-recipient routing and verified `owning_architect_id` direct skeletons), and compact structured `host.developerQuestionRoute` (`parent` vs `own-chat`).",
+      "note": "The parented handover values: `ownerRelation` from `_owner_relation` (with verified `owning_architect_id` direct skeletons), `developerQuestions` from `_developer_questions`, and compact structured `host.developerQuestionRoute` (`parent` vs `own-chat`).",
       "targets": [
         {
           "anchor": {
-            "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
-            "content": "sha256:988f678f4f6ecab32b811cbbdf8fa96959851eddd08b7695626abe9d348966d4",
+            "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
+            "content": "sha256:838806de747edaf9adb56014b787a22d8b9eae4581996012f239466fe5219186",
             "locator": {
-              "end": 1051,
-              "kind": "line_range",
-              "start": 943
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
-            "content": "sha256:b618515131ca0b96fa12b0d3a442c98e758d026376d3fa7a023b053245501711",
-            "locator": {
-              "end": 755,
-              "kind": "line_range",
-              "start": 748
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -841,7 +785,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
+            "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
             "content": "sha256:5e5430e36b61196467b614c0fd413bde32b78ef6de480fea36c5113b711a5667",
             "locator": {
               "kind": "symbol",
@@ -857,7 +801,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e8e97391b7e868f7ff7b992d2c0bc6bb8ecd437e",
+            "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
             "content": "sha256:9410e1c9479a7f918a8df62ee08bd267c31f1f65bcc56f4551c3816fde8d0174",
             "locator": {
               "kind": "symbol",

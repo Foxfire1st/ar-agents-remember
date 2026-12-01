@@ -22,6 +22,7 @@ Both directions link the `Tool log` entry of `docs/concepts.md`, which says how 
 
 ## Evidence
 
+
 - A sync caller who stopped waiting finds the outcome in the tool log and the current state through worktree_status. [1]
 - A closeout caller who stopped waiting finds the outcome in the tool log. [2]
 

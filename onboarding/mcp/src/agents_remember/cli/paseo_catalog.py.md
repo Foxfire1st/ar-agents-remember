@@ -45,6 +45,7 @@ Explicit provider refresh, host-profile discovery, per-choice provider/model bin
 
 
 
+
 - The metadata reader shares its answer within an operation. Start validation memoizes selected-pair answers. The direct model-options branch queries its supplied pair and the pane keeps its answer. [1]
 
 
@@ -77,4 +78,5 @@ Explicit provider refresh, host-profile discovery, per-choice provider/model bin
 - The explainer's settings role supplies the choices, host profile, settings sources and field origins to the common resolver. [10]
 
 - The mode follows launcher, applicable host profile and matching settings-row precedence. The create request includes a mode only when resolution supplies one. [11]
+
 - The digest excludes an empty feature override map. [12]

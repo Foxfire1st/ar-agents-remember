@@ -54,6 +54,7 @@ An exact task-bound Investigator request is read only when explicitly selected w
 Records are grouped one block per role, newest first, and `_role_records` reads a taskless role through its own receipts. `_PAGE_SIZE` bounds the ordinary role-record scan to three host reads per page, not the records it may step over: a page that already answered a role steps past that role's older records without asking the host again, and `nextOffset` continues from the record the walk stopped on. The separately appended explainer lookup may make one additional host read after that ordinary scan; it is not counted by `_PAGE_SIZE`. A document-free selection lists the architect and the free agent, and a selection that names the free agent lists that role alone, so a bootstrap seat behind architect records is reached instead of being answered with the architect's seat.
 
 - The end of a role's block, which a continuation resumes after. [8]
+
 - A bootstrap seat behind architect records is reached across pages, and naming the free agent answers with its own seat. [9]
 
 

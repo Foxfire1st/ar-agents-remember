@@ -5,14 +5,16 @@
     ],
     "justification": "Assuming every provider suppresses the ambient server would let an agent call the wrong product installation."
   },
-  "applicability": "Role agents started through pinned Paseo0.11.1, by the per-launch exclusion record.",
+  "applicability": "A role seat started through the host, judged from the launch receipt's second-copy facts.",
   "conditions": [
-    "Claude applies the exact other-product tool exclusion.",
-    "Codex, Hermes/ACP and Pi retain the explicitly ruled per-provider exception and truthfully report the other copy."
+    "The warning follows what the launch handed the host, never the harness name.",
+    "The warning says the registration is not needed and should be removed; no start is refused.",
+    "An ACP instruction that gives the session the request's servers alone, or the host's exclusion record, keeps the copy out and leaves no warning.",
+    "A receipt with no task server carries no second copy and no warning."
   ],
   "exclusions": [
     "Agents not started by the product.",
-    "A future host/provider mechanism requires fresh source proof and native-record qualification."
+    "A future host or provider mechanism requires fresh source proof."
   ],
   "id": "INV-EMEW6K",
   "origin": {
@@ -26,27 +28,23 @@
     "leaf": "260928-MIK-L113",
     "task": "260928-MIK"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "A Claude role agent started through the host does not carry the tools of the server `agents-remember`; a Codex, Hermes or Pi role agent carries them where its own configuration names that server, and the start says so.",
+  "statement": "A role seat started with a task server carries the receipt-derived warning that it may also load the AR tool server registered in the user's harness, unless the launch's exclusion record or ACP instruction keeps that copy out; a seat with no task server carries no warning.",
   "supersedes": [],
+  "title": "Second-copy warning follows the launch receipt",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
+    "at": "2026-11-30T22:11:46+01:00",
+    "by": "agent",
     "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "260928-MIK-L113",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "260928-MIK",
+    "harness": "hermes",
+    "leaf": "261130-FEA-L1",
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "role": "curator",
+    "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
+    "task": "261130-FEA",
     "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
+      "effort": "the launch receipt does not hold the effort"
     }
   }
 }

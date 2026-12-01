@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "210872f08a0a898df592f68e2330120a451b3ea5",
-        "content": "sha256:b32995aafbb8bc8d800d958b09d2c247f3f3dbd21205dd4a19555053503feece",
+        "blob": "3abae7da8a54e80f11d628e0e357640a6b9ce4a0",
+        "content": "sha256:df9d4d040c3a7e59918032c7182b5e28184a0cfbddba1f5f612011a063f7b890",
         "locator": {
           "kind": "symbol",
           "name": "missing_copies_receipt_warning"
@@ -18,19 +18,35 @@
       },
       "rationale": "Builds the missing-copy sentence ahead of the step-up text, before other producers append notices.",
       "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "3abae7da8a54e80f11d628e0e357640a6b9ce4a0",
+        "content": "sha256:5d16342aed6fcaa3876dc361801983cb94818840f2ba335cfa59a8a413ea05d6",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-STD30X",
+      "invariant": "INV-85VB61",
+      "origin": {
+        "handoffEntry": "E-85VB61",
+        "leaf": "261130-FEA-L1"
+      },
+      "rationale": "A start names its caller harness only when the call carries it; no start fabricates one.",
+      "role": "support"
     }
   ],
   "references": {
     "1": {
-      "note": "The free seat bound to the caller's harness, or refused with the list the host runs.",
+      "note": "The free seat bound to the caller's harness, or refused with the list the host runs.\n\nAnchor: with_caller_harness",
       "targets": [
         {
           "anchor": {
-            "blob": "210872f08a0a898df592f68e2330120a451b3ea5",
-            "content": "sha256:6d5b6e5692c764792426f3fb13ad35c0cd9a5a8adb1c6ef8cf677be48ad72703",
+            "blob": "3abae7da8a54e80f11d628e0e357640a6b9ce4a0",
+            "content": "sha256:5d16342aed6fcaa3876dc361801983cb94818840f2ba335cfa59a8a413ea05d6",
             "locator": {
-              "kind": "symbol",
-              "name": "with_caller_harness"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -38,15 +54,14 @@
       ]
     },
     "2": {
-      "note": "The missing-copy receipt warning puts the filenames before a step-up notice.",
+      "note": "The missing-copy receipt warning puts the filenames before a step-up notice.\n\nAnchor: missing_copies_receipt_warning",
       "targets": [
         {
           "anchor": {
-            "blob": "210872f08a0a898df592f68e2330120a451b3ea5",
-            "content": "sha256:b32995aafbb8bc8d800d958b09d2c247f3f3dbd21205dd4a19555053503feece",
+            "blob": "3abae7da8a54e80f11d628e0e357640a6b9ce4a0",
+            "content": "sha256:5d16342aed6fcaa3876dc361801983cb94818840f2ba335cfa59a8a413ea05d6",
             "locator": {
-              "kind": "symbol",
-              "name": "missing_copies_receipt_warning"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -75,7 +90,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "210872f08a0a898df592f68e2330120a451b3ea5",
+            "blob": "3abae7da8a54e80f11d628e0e357640a6b9ce4a0",
             "content": "sha256:40b9b78a5d624b34e69c7053ecc525efc5c313167f38d9dac20a56bfc5682e88",
             "locator": {
               "kind": "symbol",

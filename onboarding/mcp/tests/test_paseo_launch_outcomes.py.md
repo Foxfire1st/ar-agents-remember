@@ -25,7 +25,9 @@ A new start asks catalog metadata before the retained holder/refusal, archive or
 ### Repo-Internal References
 
 
+
 - The bridge outcome is stored in the receipt. Timeout without a usable answer leaves the tested launch retryable. [1]
+
 
 
 

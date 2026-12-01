@@ -444,42 +444,15 @@
       ]
     },
     "6": {
-      "note": "Held-seat opening checks frozen details and restores or verifies recorded handover/opening artifact files before composing its message.",
+      "note": "Held-seat opening checks frozen details and restores or verifies recorded handover/opening artifact files before composing its message.\n\nAnchor: open_held_seat",
       "targets": [
         {
           "anchor": {
-            "blob": "d145d8cfb06deeacd49b8570c2988aab4293ade0",
-            "content": "sha256:aadcceff67b7b600b19f575d97b0632b6013e9e3d592a25cfc2556ef9245fc1a",
+            "blob": "3da084c86a95d69ed7378d2fc831ebefe2b66cee",
+            "content": "sha256:1efd6d5502c7302f00647ef0c6fcf9b2e8c6d7a6d14ed3576f03d7a9bcbd0e70",
             "locator": {
-              "kind": "symbol",
-              "name": "open_held_seat"
-            },
-            "path": "mcp/src/agents_remember/cli/role_held_opening.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "110905c498c836b76b43e94314dcb569d93e3749",
-            "content": "sha256:f5c487e735e506bf84e89636232d3d09d9c4fa9b21c675b058a268d843496cac",
-            "locator": {
-              "kind": "symbol",
-              "name": "_restore_launch_handover"
-            },
-            "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "4a2b44cfec79480593fdbf45c5a08f224c4fb1db",
-            "content": "sha256:abd8c0d78cf3351ec9fe33a1534c8c74cca60ddb5846be05b19c2e1bc17637d4",
-            "locator": {
-              "end": 100,
-              "kind": "line_range",
-              "start": 54
-            },
-            "path": "mcp/src/agents_remember/cli/role_handover_restore.py"
+              "kind": "file"
+            }
           },
           "kind": "code"
         }

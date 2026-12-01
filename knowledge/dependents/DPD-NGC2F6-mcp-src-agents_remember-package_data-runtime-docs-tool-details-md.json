@@ -10,16 +10,15 @@
   "deferrals": [
     {
       "condition": {
-        "file": "mcp/src/agents_remember/package_data/runtime/docs/tool-details.md",
-        "note": "Update Option C deferred-held-seat wording when this standing doc is next edited."
+        "file": "mcp/src/agents_remember/package_data/runtime/docs/tool-details.md"
       },
-      "createdAt": "2026-11-28T12:45:48.644689Z",
-      "createdByLeaf": "261125-DEP-L5",
-      "fileBlob": "8e5bcccd11db4589ffcdabaa3c9bc264604ad662",
-      "id": "DFR-DX51NC",
+      "createdAt": "2026-11-30T23:13:32.097784Z",
+      "createdByLeaf": "261130-FEA-L1",
+      "fileBlob": "cbc263b0439afd80137561729486b72af55fb240",
+      "id": "DFR-RXEH97",
       "owner": "261112-BUG",
       "passage": "package_data/runtime/docs/tool-details.md role_start_set ('each exists on the host') and retire_child (omits host-free retirement of uncreated deferred held seats)",
-      "reason": "DEP-R05a@v1 refreshed the packaged parity copy via renew-instructions.py for Wave 1a without editing the unrelated BUG-R58@v2 Option C role_start_set/retire_child passage; re-deferred onto the updated blob without lifting."
+      "reason": "The line sync moved the packaged runtime docs/tool-details.md; re-defer the known passage onto the current candidate blob without editing it. The prior task's confirmation stands."
     }
   ],
   "document": "mcp/src/agents_remember/package_data/runtime/docs/tool-details.md",
@@ -32,7 +31,7 @@
     "leaf": "260928-MIK-L188",
     "task": "260928-MIK"
   },
-  "revision": 27,
+  "revision": 29,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -254,14 +253,17 @@
     }
   ],
   "writer": {
-    "at": "2026-11-28T13:45:45+01:00",
+    "at": "2026-12-01T00:13:30+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261125-DEP-L5",
-    "model": "gemini-4-neon-high",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261130-FEA-L1",
+    "model": "opencode-go:deepseek-v4.1-flash",
     "role": "curator",
-    "seat": "1345d655-dba6-5cae-8bd2-12bc88257e85",
-    "task": "261125-DEP"
+    "seat": "b53eb1fd-a9e5-4799-b90b-95cb3d71fb90",
+    "task": "261130-FEA",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
   }
 }

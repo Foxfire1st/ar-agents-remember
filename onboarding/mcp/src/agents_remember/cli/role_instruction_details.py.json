@@ -189,54 +189,15 @@
       ]
     },
     "4": {
-      "note": "Held-seat opening and receipt restoration invoke `validate_instruction_detail_artifacts` before sending the opening message.",
+      "note": "Held-seat opening and receipt restoration invoke `validate_instruction_detail_artifacts` before sending the opening message.\n\nAnchor: validate_instruction_detail_artifacts",
       "targets": [
         {
           "anchor": {
             "blob": "f21de0b64f65351d006b9584d9505233c87cecac",
-            "content": "sha256:013fd35cb59b3e2dfca99d5eed0a2db2ae42048952a03b6a87761f58fbdd9087",
+            "content": "sha256:d7c20ee35b7b54334a802563fc2b98b5cb3ea16cbae6f18f21f18acfdfe280d2",
             "locator": {
-              "kind": "symbol",
-              "name": "validate_instruction_detail_artifacts"
+              "kind": "file"
             }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "f21de0b64f65351d006b9584d9505233c87cecac",
-            "content": "sha256:7acffd7f428605465f88b4fa07aac406f5338a1989072bf5079fc9392efa539f",
-            "locator": {
-              "end": 120,
-              "kind": "line_range",
-              "start": 1
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "d145d8cfb06deeacd49b8570c2988aab4293ade0",
-            "content": "sha256:aadcceff67b7b600b19f575d97b0632b6013e9e3d592a25cfc2556ef9245fc1a",
-            "locator": {
-              "end": 156,
-              "kind": "line_range",
-              "start": 81
-            },
-            "path": "mcp/src/agents_remember/cli/role_held_opening.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "110905c498c836b76b43e94314dcb569d93e3749",
-            "content": "sha256:975bf551020986cc43d25d404430decac7c53e0f109b2017f663c934ea701f2b",
-            "locator": {
-              "end": 270,
-              "kind": "line_range",
-              "start": 252
-            },
-            "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
           },
           "kind": "code"
         }

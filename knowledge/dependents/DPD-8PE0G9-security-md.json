@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "a979bcb27f70afc1850bcca83e4b029b7dae6687",
-    "commit": "970acd0c27cf03760dac70ee1ed426acbea0d1e4",
+    "codeTree": "a449006453aa3f03806efc553240200f6daa7482",
+    "commit": "757ddbffc0020237d662492f47e4986585e8667f",
     "role": "curator",
-    "statement": "Re-read SECURITY.md against BUG-L69 tree a979bcb2 (code 970acd0c, synced with L76 and L78; this leaf's diff is the one reviewed at 834a7f2a, and the document itself is unchanged by L76 and L78): app.py only installs the change-set read pool teardown after the serving lifespan; the write guards and other security boundaries the document states are unchanged.",
-    "task": "261112-BUG-L69",
+    "statement": "Audited SECURITY.md at this leaf's candidate: the security guidance now names each seat's own tool server and the dashboard status line; the security claims remain accurate.",
+    "task": "261130-FEA-L1",
     "uncommitted": true
   },
   "document": "SECURITY.md",
@@ -26,7 +26,7 @@
       "path": "mcp/src/agents_remember/serving/write_guard.py"
     },
     {
-      "blob": "c0bda114f95657268a5d8cbd7d7e890caa10bd2f",
+      "blob": "f80913c6c0c03f887222d9ae1b8fb523f2d2844f",
       "kind": "file",
       "path": "mcp/src/agents_remember/serving/app.py"
     },
@@ -71,7 +71,7 @@
       "path": "mcp/src/agents_remember/kernel/primitives/paseo_runtime_settings.py"
     },
     {
-      "blob": "0eaef8fb2966ce40738225cccbbb3814c89da5c5",
+      "blob": "e26559f9b9f90de45e6883302abde5e9a41d00bd",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/primitives/fresh_host.py"
     },
@@ -101,7 +101,7 @@
       "path": "mcp/src/agents_remember/serving/daemon.py"
     },
     {
-      "blob": "411af9bcc0ee7e14580f70910fd96aec495deefc",
+      "blob": "01be7c6240c30a85839123e84e39656b517eff10",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_start_answer.py"
     },
@@ -115,16 +115,5 @@
       "kind": "file",
       "path": "mcp/src/agents_remember/package_data/paseo_host/package-lock.json"
     }
-  ],
-  "writer": {
-    "at": "2026-12-01T00:22:12+01:00",
-    "by": "agent",
-    "effort": "high",
-    "harness": "claude",
-    "leaf": "261112-BUG-L69",
-    "model": "claude-opus-5-5",
-    "role": "curator",
-    "seat": "5897bb45-9262-4404-a9e8-5a099f4cf721",
-    "task": "261112-BUG"
-  }
+  ]
 }

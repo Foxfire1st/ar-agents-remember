@@ -1,0 +1,20 @@
+{
+  "closed": true,
+  "crossing": "261130_SMALL-FEATURES-crossing-1",
+  "rows": [],
+  "schema": "ar-history/v1",
+  "sharedRevisions": [
+    {
+      "record": "DPD-23C91T",
+      "revision": 16
+    },
+    {
+      "record": "DPD-B540GW",
+      "revision": 22
+    },
+    {
+      "record": "DPD-GHEXS9",
+      "revision": 20
+    }
+  ]
+}

@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "bff3c15830a05b69518a8db034d1d3d63552e622",
+        "blob": "f748afaf70f91c14f2d6c5b60c0053ba2febe49f",
         "content": "sha256:1911844f02a36e3381d79d55b11396a775826d85e5843b9331a99f3741ec4ae0",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "bff3c15830a05b69518a8db034d1d3d63552e622",
+        "blob": "f748afaf70f91c14f2d6c5b60c0053ba2febe49f",
         "content": "sha256:0b021e7da41ace1c736b0cb73cfec469754f62cf0a3f613e75c166f1874f19bb",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,58 @@
     },
     {
       "anchor": {
-        "blob": "bff3c15830a05b69518a8db034d1d3d63552e622",
+        "blob": "f748afaf70f91c14f2d6c5b60c0053ba2febe49f",
+        "content": "sha256:13321d2363fbc965c53413a3b1cd614d63300d2ba221fd42994782eb084bb359",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_another_role_still_refuses_a_missing_host"
+        }
+      },
+      "facet": "another role still refuses a missing host",
+      "id": "PRF-B57W5Z",
+      "invariant": "INV-XY3SMD",
+      "origin": {
+        "handoffEntry": "E-COLD",
+        "leaf": "261130-FEA-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "f748afaf70f91c14f2d6c5b60c0053ba2febe49f",
+        "content": "sha256:a3d4073aab7cac972a149b94c1b7036a38292ebd8279b08d62bec98e0e9944b5",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_block_present_soft_catalog_installs_the_host_then_reads_choices"
+        }
+      },
+      "facet": "a present block with a soft empty catalog runs the provision and reads choices",
+      "id": "PRF-BTFMS2",
+      "invariant": "INV-XY3SMD",
+      "origin": {
+        "handoffEntry": "E-COLD",
+        "leaf": "261130-FEA-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "f748afaf70f91c14f2d6c5b60c0053ba2febe49f",
+        "content": "sha256:da2a7723e798d171e337e29a48f341f5c86ff71435196b7438a28f0a8f0a0dd1",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_hostless_launcher_installs_the_host_then_reads_real_options"
+        }
+      },
+      "facet": "a hostless Bootstrap launcher view provisions the host and then answers with real options",
+      "id": "PRF-MQN5AY",
+      "invariant": "INV-XY3SMD",
+      "origin": {
+        "handoffEntry": "E-COLD",
+        "leaf": "261130-FEA-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "f748afaf70f91c14f2d6c5b60c0053ba2febe49f",
         "content": "sha256:375dbb4be44bd89559127b936311b0a3afcd51d6947c1eeee2d524cef8bb81c4",
         "locator": {
           "kind": "symbol",
@@ -54,7 +105,7 @@
     },
     {
       "anchor": {
-        "blob": "bff3c15830a05b69518a8db034d1d3d63552e622",
+        "blob": "f748afaf70f91c14f2d6c5b60c0053ba2febe49f",
         "content": "sha256:4315aae4a095813c7d635d1e2b2bd13a773af4a2844fa3f49d000840f9699892",
         "locator": {
           "kind": "symbol",
@@ -71,7 +122,24 @@
     },
     {
       "anchor": {
-        "blob": "bff3c15830a05b69518a8db034d1d3d63552e622",
+        "blob": "f748afaf70f91c14f2d6c5b60c0053ba2febe49f",
+        "content": "sha256:c1795eca154ae28712669c7fdb3448e18fa6ad0183a98667819fe67eb0aae70d",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_selected_cold_payload_reaches_the_start"
+        }
+      },
+      "facet": "a selected cold payload reaches the start",
+      "id": "PRF-T47EN6",
+      "invariant": "INV-XY3SMD",
+      "origin": {
+        "handoffEntry": "E-COLD",
+        "leaf": "261130-FEA-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "f748afaf70f91c14f2d6c5b60c0053ba2febe49f",
         "content": "sha256:4315aae4a095813c7d635d1e2b2bd13a773af4a2844fa3f49d000840f9699892",
         "locator": {
           "kind": "symbol",
@@ -88,7 +156,7 @@
     },
     {
       "anchor": {
-        "blob": "bff3c15830a05b69518a8db034d1d3d63552e622",
+        "blob": "f748afaf70f91c14f2d6c5b60c0053ba2febe49f",
         "content": "sha256:f0b678ec6715bebca7c3fba3505e55ac6ff89be14fd46a444a19d2a72651e2e9",
         "locator": {
           "kind": "symbol",
@@ -102,6 +170,23 @@
         "handoffEntry": "RSM-R01-A2",
         "leaf": "261112-RSM-L1"
       }
+    },
+    {
+      "anchor": {
+        "blob": "f748afaf70f91c14f2d6c5b60c0053ba2febe49f",
+        "content": "sha256:8a4f9ce03c3456447977788d7c65c796ffeecf3a716efd92056e589aaef36fb1",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_real_bridge_failure_is_not_turned_into_a_cold_install"
+        }
+      },
+      "facet": "a real bridge failure is refused instead of becoming an install",
+      "id": "PRF-YRSDBT",
+      "invariant": "INV-XY3SMD",
+      "origin": {
+        "handoffEntry": "E-COLD",
+        "leaf": "261130-FEA-L1"
+      }
     }
   ],
   "realizes": [],
@@ -111,60 +196,10 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bff3c15830a05b69518a8db034d1d3d63552e622",
-            "content": "sha256:7a9ab1a969e5825cd62bfe61224067b56a062c72c26c3325a2f9f24755b7d181",
+            "blob": "f748afaf70f91c14f2d6c5b60c0053ba2febe49f",
+            "content": "sha256:ef17aa2285ab7007e1f3771e43f56748e8c58ae0962b0536bffdf7e3de5c2ab4",
             "locator": {
-              "end": 97,
-              "kind": "line_range",
-              "start": 72
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "bff3c15830a05b69518a8db034d1d3d63552e622",
-            "content": "sha256:5267ef09aac1370e64f16d74c7ba379b015a6b1edbf6d4f1b297d8d7e70bd5f1",
-            "locator": {
-              "end": 274,
-              "kind": "line_range",
-              "start": 100
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "bff3c15830a05b69518a8db034d1d3d63552e622",
-            "content": "sha256:d601db190d49b018715c50f7c4db1120990a73d7801d908f4bfe8976f063d536",
-            "locator": {
-              "end": 415,
-              "kind": "line_range",
-              "start": 277
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "bff3c15830a05b69518a8db034d1d3d63552e622",
-            "content": "sha256:ee6dad4d54578f164a10ac79951e06d1f1f4af2b08ece3827d1519fc69c9456b",
-            "locator": {
-              "end": 436,
-              "kind": "line_range",
-              "start": 420
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "bff3c15830a05b69518a8db034d1d3d63552e622",
-            "content": "sha256:35455352f4fc4f34b2943da7c550c933dc6572bd1d8ef5bd8982c5f693f578a4",
-            "locator": {
-              "end": 606,
-              "kind": "line_range",
-              "start": 439
+              "kind": "file"
             }
           },
           "kind": "test"

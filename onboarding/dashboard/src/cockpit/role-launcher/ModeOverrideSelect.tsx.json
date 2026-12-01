@@ -23,13 +23,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "532cb568b8b42c4f4519a1d95ae9949991b4d47a",
-            "content": "sha256:45e6b45f00be2920dd47f3e59b44b5b155fa5d044b34d2ac3b8c2b9f79161961",
+            "blob": "25bf36570c564790806ae653e4f1cbfa0d958e5d",
+            "content": "sha256:72ce2ffc7c12f2430b3a0713dccfee314945cd5ae25cdd3514efe1a25b61a1c5",
             "locator": {
-              "kind": "symbol",
-              "name": "roleAgentOverrideFor"
-            },
-            "path": "dashboard/src/cockpit/roleLaunchModel.ts"
+              "kind": "file"
+            }
           },
           "kind": "code"
         }

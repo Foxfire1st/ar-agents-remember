@@ -1,14 +1,50 @@
 {
   "path": "mcp/src/agents_remember/kernel/primitives/fresh_host.py",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "e26559f9b9f90de45e6883302abde5e9a41d00bd",
+        "content": "sha256:7f2b5de3c830fe52e4b1932b5bfed2d81b8553b7ba980d3140fe1f71553dbf2c",
+        "locator": {
+          "kind": "symbol",
+          "name": "_installed_providers"
+        }
+      },
+      "id": "RLZ-5YYGE7",
+      "invariant": "INV-XY3SMD",
+      "origin": {
+        "handoffEntry": "E-COLD",
+        "leaf": "261130-FEA-L1"
+      },
+      "rationale": "The fresh block names only providers whose ACP command is installed.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "e26559f9b9f90de45e6883302abde5e9a41d00bd",
+        "content": "sha256:7528715116a4fb1568c2a5c20691ba4f7e4ea2452bb733439fb19a5d87f50853",
+        "locator": {
+          "kind": "symbol",
+          "name": "fresh_host_block"
+        }
+      },
+      "id": "RLZ-YP7V2S",
+      "invariant": "INV-XY3SMD",
+      "origin": {
+        "handoffEntry": "E-COLD",
+        "leaf": "261130-FEA-L1"
+      },
+      "rationale": "The block carries the installed providers and the listen and embed values.",
+      "role": "primary-authority"
+    }
+  ],
   "references": {
     "1": {
-      "note": "The five-key block built from the XDG homes, the default listen address and the dashboard origins.",
       "targets": [
         {
           "anchor": {
-            "blob": "0eaef8fb2966ce40738225cccbbb3814c89da5c5",
-            "content": "sha256:78180989561acac0d64631f2d3766ea0661355ee738075a3766a8f600eae127c",
+            "blob": "e26559f9b9f90de45e6883302abde5e9a41d00bd",
+            "content": "sha256:8f079e2576e9683fcc649aa855a09869d7eb79a2e15e8a0b894707e87425c841",
             "locator": {
               "kind": "file"
             }

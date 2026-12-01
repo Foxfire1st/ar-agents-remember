@@ -24,4 +24,5 @@ Reference inventory of the directories and files Agents Remember creates or mana
 
 - Host-home files under `<home>/agents-remember/` include `role-agents.json`, `host-activity.json`, `provider-limits.json`, and its sibling sidecar `provider-limit-suppressions.json`. [5]
 
+
 - Per-role scratch and report folders (including `role-launch/` nested `<stem>.details/` and offload sidecars), `/var/tmp/agents-remember/` outside scratch, `~/.local/state/agents-remember/grammars` (`AR_LANGUAGE_CACHE`), and handover-locator paths. [3]
