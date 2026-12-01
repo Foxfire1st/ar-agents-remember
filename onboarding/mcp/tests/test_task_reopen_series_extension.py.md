@@ -143,11 +143,11 @@ with a 1000/250 screen before that raise, and a matching 3000/600 pair after it;
 interface rather than literal-only source syntax addressed the named-constant reader defect.
 That dated account is not a general guarantee for every later raise or landing order.
 
-With the current ruled constants 10,000/2,000, the agreement method compares the declaration tuple
+With the current ruled constants 10,500/2,000, the agreement method compares the declaration tuple
 lexicographically with that ruled tuple. At or above it, the screen must equal the declaration.
 Below it, the screen must equal the fixed 1000/250 legacy pair and differ from the declaration.
 A synchronized 4000/1000 or 3000/600 pair thus enters the legacy branch and fails; the method does
-not accept every intermediate matched pair. The separate ruling method unconditionally requires exactly 10,000/2,000 and fails a below-ruling declaration; the obsolete pending-owner skip is removed. It does not qualify the agreement method. These are current assertion boundaries, not
+not accept every intermediate matched pair. The separate ruling method unconditionally requires exactly 10,500/2,000 and fails a below-ruling declaration; the obsolete pending-owner skip is removed. It does not qualify the agreement method. These are current assertion boundaries, not
 proof of arbitrary mixed-state publication or a whole-suite compatibility claim. [17] [18] [19]
 
 ### Conventions
@@ -175,7 +175,7 @@ proof of arbitrary mixed-state publication or a whole-suite compatibility claim.
   check is what makes that true for this module. Deleting the check, or skipping it together with the
   route, is outside what any in-repo case can prevent and is recorded as such rather than presented
   as proof.
-- The two budget figures inside the module — the ruled 10,000/2,000 constants and the pre-raise 1000/250
+- The two budget figures inside the module — the ruled 10,500/2,000 constants and the pre-raise 1000/250
   pair — are **this module's declared inputs and the ruling's values**, never a second copy of the
   repository's ceilings: the ceilings themselves are read from `pyproject.toml` at run time. Do not
   restate either pair here; read them there.
@@ -238,7 +238,7 @@ No cross-repository claim is made.
 
 - The current agreement method asserts screen equals declaration at or above the ruled tuple; below it asserts the fixed 1000/250 screen and inequality. Its original L7 landing-order account is historical, not generic later-raise compatibility.  Anchor: `SeriesExtensionRouteTests.test_the_budget_screen_and_the_declaration_agree_in_either_landing_order` [17]
 
-- The current ruling screen unconditionally requires exactly 10000 unit and 2000 integration selected cases; it no longer skips a below-ruling declaration. [18]
+- The current ruling screen unconditionally requires exactly 10500 unit and 2000 integration selected cases; it no longer skips a below-ruling declaration. [18]
 
 - The screen's proved pair is read from the `parametrize` marks the screen runs with, so literals and named constants resolve alike. [19]
 
@@ -270,4 +270,4 @@ No cross-repository claim is made.
 
 - The integration lane in `mcp/tests/test-evidence-lanes.toml` lists `mcp/tests/test_task_reopen_series_extension.py`, and its nine-step route case still runs the whole route in order. [26]
 
-- The ruled constants and current declaration are 10000 unit and 2000 integration; the independent agreement method retains its fixed 1000/250 lower-rail fixture branch. [25]
+- The ruled constants and current declaration are 10500 unit and 2000 integration; the independent agreement method retains its fixed 1000/250 lower-rail fixture branch. [25]

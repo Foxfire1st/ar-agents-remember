@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "94f115b3692a1d775ccb4c815b452961df1606b9",
-    "commit": "2a7ee4d8a89ae6015421b5995d00a97fc8d7de66",
+    "codeTree": "ddc0b0f2151bdab3e15b79aeae7f31f6915a3ddc",
+    "commit": "66a84d133dec7bee21303761ddc69ed02f5678a9",
     "role": "curator",
-    "statement": "docs/reference/mcp-tools.md holds at code 2a7ee4d8 with this leaf's change (tree 94f115b3): its turn-end section names the same ends as the plug-in's parent-line rule and its answer bound names knowledge_read's 5,000 tokens, as 261112-BUG-L77 confirmed; server_info's row describes main's compact runningServers summary (count, stale count, roles, newest five, full list in the call's record) with the serving way, and the -32001, -32002 and -32003 answers match the forwarder's own error frames.",
-    "task": "261112-BUG-L14",
+    "statement": "docs/reference/mcp-tools.md holds unchanged at code 66a84d133 with L69 increment 3 freeze 4 (tree ddc0b0f2): tool_response.py changed only redundant enclosure_path comparison before dropping duplicate next.args (leaving top-level nextArgs intact), and paseo_launch.py changed only recovery_note measurement, leaving build_launch_call, tool_server_definition and documented MCP tool contracts unchanged.",
+    "task": "261112-BUG-L69",
     "uncommitted": true
   },
   "document": "docs/reference/mcp-tools.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L204",
     "task": "260928-MIK"
   },
-  "revision": 41,
+  "revision": 42,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -278,7 +278,7 @@
       "path": "mcp/src/agents_remember/worktrees/integration/master_review_gate.py"
     },
     {
-      "blob": "44965514704f09508b78c29839ced880346b1479",
+      "blob": "36aa5989757fc8517b3ab2ffb08bee770dd0154a",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/tool_response.py"
     },
@@ -462,7 +462,7 @@
     },
     {
       "anchor": {
-        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+        "blob": "4dade2744f8eff0fe6d83992ce09640b887399c6",
         "content": "sha256:dc8d3435354a13b5726e7fce39e7cd546d827ec13f8820633739f55fdf4a8749",
         "locator": {
           "kind": "symbol",
@@ -475,7 +475,7 @@
     },
     {
       "anchor": {
-        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+        "blob": "4dade2744f8eff0fe6d83992ce09640b887399c6",
         "content": "sha256:bf0a4d22030f487d0430719370535a0a1d9b7be7ef9010e43c123be3b2f0f1ca",
         "locator": {
           "kind": "symbol",
@@ -567,14 +567,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-01T04:46:27+01:00",
+    "at": "2026-12-01T12:11:07+01:00",
     "by": "agent",
     "effort": "high",
-    "harness": "claude",
-    "leaf": "261112-BUG-L14",
-    "model": "claude-opus-5-5",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L69",
+    "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "seat": "8c4a1d3e-6b29-4f71-a3e8-120111560001",
     "task": "261112-BUG"
   }
 }

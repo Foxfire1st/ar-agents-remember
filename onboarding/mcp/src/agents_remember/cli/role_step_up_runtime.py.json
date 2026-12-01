@@ -159,14 +159,15 @@
       ]
     },
     "7": {
-      "note": "Test source exercises bounded partial inventory without blocking later seat start.\n\nAnchor: `test_hung_git_is_reaped_under_start_lock_with_durable_partial_recovery`",
+      "note": "Test source exercises bounded partial inventory without blocking later seat start.",
       "targets": [
         {
           "anchor": {
-            "blob": "43773442dc036099b1e1b09e474d46b04e6b0be7",
-            "content": "sha256:03a51349cabeb5907792b2ffbfd8fc0c9514b8ca9ac643338a54fbd914ca7495",
+            "blob": "03b023c457aea8c2019797296cfe30c99711f8cf",
+            "content": "sha256:6870e73174b4b30fab5423ef36fc6751dc7e316f4092e812059a82a9fd4a2059",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_hung_git_is_reaped_under_start_lock_with_durable_partial_recovery"
             },
             "path": "mcp/tests/test_step_up_recovery.py"
           },
@@ -174,11 +175,10 @@
         },
         {
           "anchor": {
-            "blob": "43773442dc036099b1e1b09e474d46b04e6b0be7",
-            "content": "sha256:6870e73174b4b30fab5423ef36fc6751dc7e316f4092e812059a82a9fd4a2059",
+            "blob": "03b023c457aea8c2019797296cfe30c99711f8cf",
+            "content": "sha256:934f417bc28b92a352f689cbaa33f34598c9190ec1ccd168ca059c7eea714086",
             "locator": {
-              "kind": "symbol",
-              "name": "test_hung_git_is_reaped_under_start_lock_with_durable_partial_recovery"
+              "kind": "file"
             },
             "path": "mcp/tests/test_step_up_recovery.py"
           },

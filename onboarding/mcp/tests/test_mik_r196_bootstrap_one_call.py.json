@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "2b5a1b0cda1b430e64756ce5aaa3403ba1edcadd",
+        "blob": "00c9f324ec195c52bd7e5ff494b8a8e15a38afc2",
         "content": "sha256:726eca0a2eedab6f9784e2c2d0ef0bca7da79d3dd1369ec234710e993d6677f4",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "2b5a1b0cda1b430e64756ce5aaa3403ba1edcadd",
+        "blob": "00c9f324ec195c52bd7e5ff494b8a8e15a38afc2",
         "content": "sha256:b2cb082cd1c397c7167fc80221058d3c535ab06ad08f6934d5e789b5f75795dc",
         "locator": {
           "kind": "symbol",
@@ -29,23 +29,6 @@
       },
       "facet": "A client that names no harness maps to nothing rather than to the first offered provider.",
       "id": "PRF-TM76CY",
-      "invariant": "INV-RNPZRD",
-      "origin": {
-        "handoffEntry": "L188-B09",
-        "leaf": "260928-MIK-L188"
-      }
-    },
-    {
-      "anchor": {
-        "blob": "2b5a1b0cda1b430e64756ce5aaa3403ba1edcadd",
-        "content": "sha256:cd7a16323f92584da8e2d0d1497e7048d56237f96acc67955f7e784e87f65ff0",
-        "locator": {
-          "kind": "symbol",
-          "name": "test_bootstrap_overrides_are_validated_before_dispatch_when_a_host_is_configured"
-        }
-      },
-      "facet": "An override naming a harness the host cannot offer is refused before dispatch.",
-      "id": "PRF-WPYP8D",
       "invariant": "INV-RNPZRD",
       "origin": {
         "handoffEntry": "L188-B09",
@@ -60,8 +43,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2b5a1b0cda1b430e64756ce5aaa3403ba1edcadd",
-            "content": "sha256:4b9204069357a57011dc6356408867f88803bc0b78d85ea1d8b54c92e6fa1055",
+            "blob": "00c9f324ec195c52bd7e5ff494b8a8e15a38afc2",
+            "content": "sha256:20bc965a391ba08f6e7d6d25c9c0cf59e03ca90909f61f164774495c10edf093",
             "locator": {
               "kind": "file"
             }

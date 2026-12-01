@@ -21,12 +21,14 @@ The receipt's `toolServer` record (`applied_to_agent`) names in `plannedServing`
 
 ## Recovery note bound
 
-`recovery_note` composes the role, the task references and one `Assignment file: <locator> (SHA-256 <digest>).` line. The path it names is the launch's bounded locator — the product-owned directory alias of the report folder — so the note's length does not grow with the folder the hand-over lives in. Task references are shortened, least specific first, before the note would cross `RECOVERY_NOTE_LIMIT` (600 characters); the locator and the digest stay whole. A note that still cannot fit is refused before the agent starts, and the refusal names the task references and the locator as the cause while saying that the folder is not one.
+`recovery_note` composes the role, the task references and one `Assignment file: <locator> (SHA-256 <digest>).` line. The path it names is the launch's absolute bounded locator — the product-owned directory alias of the report folder — so the note's length does not grow with the folder the hand-over lives in. Both the reference-fitting budget and the `RECOVERY_NOTE_LIMIT` (600 characters) check use `_measured(text, _home_part(locator))`, which counts the locator's `Path.home()` prefix as one character (as if spelled `~`) while any locator outside `Path.home()` counts whole; the written note still names the absolute locator and SHA-256 byte for byte. Task references are shortened, least specific first, before the measured note would cross 600 characters; the locator and the digest stay whole. A note that still cannot fit by that measure is refused before the agent starts, and the refusal names the task references and the locator as the cause while stating that the home folder is counted as one and the folder is not the cause.
 
 ### Source and authority bounds
 
 - The repeatable call binds the selected provider, session choices, workspace and configured tool-server identity. [10]
-- The recovery note keeps its complete locator and digest within the 600-character bound. [11]
+
+- The recovery note keeps its complete absolute locator and digest within the 600-character bound measured with the locator's home-folder prefix counted as one character. [11]
+
 - The launch record keeps server-exclusion metadata. The outbound agent payload applies it and marks saved native Antigravity calls existing-only. [12]
 
 Source inspection supplies no new test, native-host, whole-build, landing or memory acceptance. Retained internal services and historical fixtures do not re-advertise deleted MCP tools. Numbered references retain historical custody and may include disclosed inherited stale targets; currentness or proof truth is not inferred from them.
@@ -87,7 +89,7 @@ The launch outcome carries `workspace_preparation` (`created`, `found` or `opene
 
 
 
-- `LaunchOutcome` carries `binding_confirmation` and `effective_launch_call`, `LaunchExecutionPolicy` configures `create` vs `open-held` confirmation, and `run_launch_call` delegates post-`before_create` execution to `role_launch_confirmation.execute_confirmed_launch`. \[13] [13]
+- `LaunchOutcome` carries `binding_confirmation` and `effective_launch_call`, `LaunchExecutionPolicy` configures `create` vs `open-held` confirmation, and `run_launch_call` delegates post-`before_create` execution to `role_launch_confirmation.execute_confirmed_launch`. [13]
 
 - The definition runs this build's forwarder isolated with the seat id and the settings file, and keeps the source path variable, carried variables and binding in its environment. [14]
 - A receipt's applied tool server names the plan that `planned_serving` reads from the applied command, with `UNKNOWN_COMMAND_REASON` beside `unknown`, beside the command and environment; a provider without a tool server gets `applied: false` and no plan. [15]

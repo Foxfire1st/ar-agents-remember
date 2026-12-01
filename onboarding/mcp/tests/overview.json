@@ -8,12 +8,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b520c3a78cd4ab7c42e14e4dffdf122a1c563315",
+            "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
             "content": "sha256:002c95e9664b637b3ae9616eda783b0f69e2004e6b7eb5c068d564f4a966e355",
             "locator": {
-              "end": 381,
+              "end": 382,
               "kind": "line_range",
-              "start": 378
+              "start": 379
             },
             "path": "pyproject.toml"
           },
@@ -4776,8 +4776,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3c6e0239bfeaad43239f0725759b605a205ed12e",
-            "content": "sha256:90329b2fbca51ed4d927deda8f373c4a35b82e1b2df24b952d8d7ac92c8f07fa",
+            "blob": "8de363d3a88644e3581bff2145e9a4281ad2cbe8",
+            "content": "sha256:3b5effc5323ead6491f8aed14da41b120c01b13a40dcd5df80f694b90effe379",
             "locator": {
               "kind": "file"
             },
@@ -5698,7 +5698,7 @@
       ]
     },
     "1714": {
-      "note": "Reconsideration cases assert successor suppression, a still-open changed target without a successor and an unchanged base item despite an unrelated candidate decision. Pytest declares limits of 10,000 unit and 2,000 integration cases, enforced after collection.",
+      "note": "Reconsideration cases assert successor suppression, a still-open changed target without a successor and an unchanged base item despite an unrelated candidate decision. Pytest declares limits of 10,500 unit and 2,000 integration cases, enforced after collection.",
       "targets": [
         {
           "anchor": {
@@ -5715,12 +5715,12 @@
         },
         {
           "anchor": {
-            "blob": "b520c3a78cd4ab7c42e14e4dffdf122a1c563315",
-            "content": "sha256:a45f05c153d1b724bd7bfe5527b5534499d94b58cd5742e0a22db07b37cb65f7",
+            "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+            "content": "sha256:a102998a3a76d30d885d0cf359922bd1f635d7bbe47cf4c40250f8a4759778ff",
             "locator": {
-              "end": 371,
+              "end": 372,
               "kind": "line_range",
-              "start": 370
+              "start": 371
             },
             "path": "pyproject.toml"
           },
@@ -5775,10 +5775,10 @@
         },
         {
           "anchor": {
-            "blob": "b520c3a78cd4ab7c42e14e4dffdf122a1c563315",
-            "content": "sha256:d54efa326c1d4128e0c15e19ae1c2e3f9fb44b9af2c0cfbcfa5bca0306be0494",
+            "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+            "content": "sha256:0bd0f3d6a71fdd8b4ce74486bd0c22733bef639726d70570a07d6ccb9ed041b0",
             "locator": {
-              "end": 371,
+              "end": 372,
               "kind": "line_range",
               "start": 357
             },
@@ -5814,12 +5814,12 @@
         },
         {
           "anchor": {
-            "blob": "b520c3a78cd4ab7c42e14e4dffdf122a1c563315",
+            "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
             "content": "sha256:726c2da9bfddd07a5a8133463a6c918ba867479c2e4c48a5d88d64de85eba3eb",
             "locator": {
-              "end": 392,
+              "end": 393,
               "kind": "line_range",
-              "start": 374
+              "start": 375
             },
             "path": "pyproject.toml"
           },
@@ -6273,7 +6273,7 @@
         },
         {
           "anchor": {
-            "blob": "fbef0b9b6cd2d6311f5c7fb61e8cd20c61e15a28",
+            "blob": "65f7445e6486f06279804365f2a8ea4953f136db",
             "content": "sha256:d7c90b2151927e837d31116751beefbefa8cfaf30e31b20619daaf2ddc54246c",
             "locator": {
               "end": 271,
@@ -6871,14 +6871,14 @@
       ]
     },
     "1768": {
-      "note": "The current collected-case declarations are 10,000 unit and 2,000 integration; neither source assertions nor declarations establish execution.",
+      "note": "The current collected-case declarations are 10,500 unit and 2,000 integration; neither source assertions nor declarations establish execution.",
       "targets": [
         {
           "anchor": {
-            "blob": "b520c3a78cd4ab7c42e14e4dffdf122a1c563315",
-            "content": "sha256:d54efa326c1d4128e0c15e19ae1c2e3f9fb44b9af2c0cfbcfa5bca0306be0494",
+            "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+            "content": "sha256:0bd0f3d6a71fdd8b4ce74486bd0c22733bef639726d70570a07d6ccb9ed041b0",
             "locator": {
-              "end": 371,
+              "end": 372,
               "kind": "line_range",
               "start": 357
             },
@@ -8407,16 +8407,16 @@
       ]
     },
     "1814": {
-      "note": "The current root and testing design agree on 10000 unit and 2000 integration selected cases; the named tests retain their independent source assertions. Target: mcp/tests/test_landing_report.py.",
+      "note": "The current root and testing design agree on 10500 unit and 2000 integration selected cases; the named tests retain their independent source assertions. Target: mcp/tests/test_landing_report.py.",
       "targets": [
         {
           "anchor": {
-            "blob": "b520c3a78cd4ab7c42e14e4dffdf122a1c563315",
-            "content": "sha256:a45f05c153d1b724bd7bfe5527b5534499d94b58cd5742e0a22db07b37cb65f7",
+            "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+            "content": "sha256:a102998a3a76d30d885d0cf359922bd1f635d7bbe47cf4c40250f8a4759778ff",
             "locator": {
-              "end": 371,
+              "end": 372,
               "kind": "line_range",
-              "start": 370
+              "start": 371
             },
             "path": "pyproject.toml"
           },
@@ -8424,8 +8424,8 @@
         },
         {
           "anchor": {
-            "blob": "3c6e0239bfeaad43239f0725759b605a205ed12e",
-            "content": "sha256:5cc762b4d189331c5ded06ea6a39b7807b870900c2568f4f91a9e5adec263710",
+            "blob": "8de363d3a88644e3581bff2145e9a4281ad2cbe8",
+            "content": "sha256:82516a36fb1b2a1e6111709887a8d78f0917e65e9a98b1dad63e96bdc53a85e0",
             "locator": {
               "end": 23,
               "kind": "line_range",
@@ -8449,16 +8449,16 @@
       ]
     },
     "1815": {
-      "note": "The current root and testing design agree on 10000 unit and 2000 integration selected cases; the named tests retain their independent source assertions. Target: mcp/tests/test_landing_report.py.",
+      "note": "The current root and testing design agree on 10500 unit and 2000 integration selected cases; the named tests retain their independent source assertions. Target: mcp/tests/test_landing_report.py.",
       "targets": [
         {
           "anchor": {
-            "blob": "b520c3a78cd4ab7c42e14e4dffdf122a1c563315",
-            "content": "sha256:a45f05c153d1b724bd7bfe5527b5534499d94b58cd5742e0a22db07b37cb65f7",
+            "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+            "content": "sha256:a102998a3a76d30d885d0cf359922bd1f635d7bbe47cf4c40250f8a4759778ff",
             "locator": {
-              "end": 371,
+              "end": 372,
               "kind": "line_range",
-              "start": 370
+              "start": 371
             },
             "path": "pyproject.toml"
           },
@@ -8466,8 +8466,8 @@
         },
         {
           "anchor": {
-            "blob": "3c6e0239bfeaad43239f0725759b605a205ed12e",
-            "content": "sha256:5cc762b4d189331c5ded06ea6a39b7807b870900c2568f4f91a9e5adec263710",
+            "blob": "8de363d3a88644e3581bff2145e9a4281ad2cbe8",
+            "content": "sha256:82516a36fb1b2a1e6111709887a8d78f0917e65e9a98b1dad63e96bdc53a85e0",
             "locator": {
               "end": 23,
               "kind": "line_range",
@@ -8491,16 +8491,16 @@
       ]
     },
     "1816": {
-      "note": "The current root and testing design agree on 10000 unit and 2000 integration selected cases; the named tests retain their independent source assertions. Target: docs/design/python-pytest-bootstrap.md.",
+      "note": "The current root and testing design agree on 10500 unit and 2000 integration selected cases; the named tests retain their independent source assertions. Target: docs/design/python-pytest-bootstrap.md.",
       "targets": [
         {
           "anchor": {
-            "blob": "b520c3a78cd4ab7c42e14e4dffdf122a1c563315",
-            "content": "sha256:a45f05c153d1b724bd7bfe5527b5534499d94b58cd5742e0a22db07b37cb65f7",
+            "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+            "content": "sha256:a102998a3a76d30d885d0cf359922bd1f635d7bbe47cf4c40250f8a4759778ff",
             "locator": {
-              "end": 371,
+              "end": 372,
               "kind": "line_range",
-              "start": 370
+              "start": 371
             },
             "path": "pyproject.toml"
           },
@@ -8521,8 +8521,8 @@
         },
         {
           "anchor": {
-            "blob": "3c6e0239bfeaad43239f0725759b605a205ed12e",
-            "content": "sha256:90329b2fbca51ed4d927deda8f373c4a35b82e1b2df24b952d8d7ac92c8f07fa",
+            "blob": "8de363d3a88644e3581bff2145e9a4281ad2cbe8",
+            "content": "sha256:3b5effc5323ead6491f8aed14da41b120c01b13a40dcd5df80f694b90effe379",
             "locator": {
               "kind": "file"
             },
@@ -8533,7 +8533,7 @@
       ]
     },
     "1817": {
-      "note": "Current targets retain the landing-report regression cases. These targets contain current source rather than an archive. The host-test policy is the design note's Python test policy. The root declaration is 10000 unit and 2000 integration cases. The root classifies scripts/agent_evals as verification. Target: mcp/tests/test_landing_report.py.",
+      "note": "Current targets retain the landing-report regression cases. These targets contain current source rather than an archive. The host-test policy is the design note's Python test policy. The root declaration is 10500 unit and 2000 integration cases. The root classifies scripts/agent_evals as verification. Target: mcp/tests/test_landing_report.py.",
       "targets": [
         {
           "anchor": {
@@ -8549,7 +8549,7 @@
       ]
     },
     "1818": {
-      "note": "Current targets retain the landing-report regression cases. These targets contain current source rather than an archive. The host-test policy is the design note's Python test policy. The root declaration is 10000 unit and 2000 integration cases. The root classifies scripts/agent_evals as verification. Target: docs/design/python-pytest-bootstrap.md.",
+      "note": "Current targets retain the landing-report regression cases. These targets contain current source rather than an archive. The host-test policy is the design note's Python test policy. The root declaration is 10500 unit and 2000 integration cases. The root classifies scripts/agent_evals as verification. Target: docs/design/python-pytest-bootstrap.md.",
       "targets": [
         {
           "anchor": {
@@ -8565,7 +8565,7 @@
       ]
     },
     "1819": {
-      "note": "Current targets retain the landing-report regression cases. These targets contain current source rather than an archive. The host-test policy is the design note's Python test policy. The root declaration is 10000 unit and 2000 integration cases. The root classifies scripts/agent_evals as verification.",
+      "note": "Current targets retain the landing-report regression cases. These targets contain current source rather than an archive. The host-test policy is the design note's Python test policy. The root declaration is 10500 unit and 2000 integration cases. The root classifies scripts/agent_evals as verification.",
       "targets": [
         {
           "anchor": {
@@ -8581,7 +8581,7 @@
       ]
     },
     "1820": {
-      "note": "Current targets retain the landing-report regression cases. These targets contain current source rather than an archive. The host-test policy is the design note's Python test policy. The root declaration is 10000 unit and 2000 integration cases. The root classifies scripts/agent_evals as verification.",
+      "note": "Current targets retain the landing-report regression cases. These targets contain current source rather than an archive. The host-test policy is the design note's Python test policy. The root declaration is 10500 unit and 2000 integration cases. The root classifies scripts/agent_evals as verification.",
       "targets": [
         {
           "anchor": {
@@ -8629,7 +8629,7 @@
       ]
     },
     "1824": {
-      "note": "Current targets retain the landing-report regression cases. These targets contain current source rather than an archive. The host-test policy is the design note's Python test policy. The root declaration is 10000 unit and 2000 integration cases. The root classifies scripts/agent_evals as verification. Target: mcp/tests/test_landing_report.py.",
+      "note": "Current targets retain the landing-report regression cases. These targets contain current source rather than an archive. The host-test policy is the design note's Python test policy. The root declaration is 10500 unit and 2000 integration cases. The root classifies scripts/agent_evals as verification. Target: mcp/tests/test_landing_report.py.",
       "targets": [
         {
           "anchor": {
@@ -8645,7 +8645,7 @@
       ]
     },
     "1825": {
-      "note": "Current targets retain the landing-report regression cases. These targets contain current source rather than an archive. The host-test policy is the design note's Python test policy. The root declaration is 10000 unit and 2000 integration cases. The root classifies scripts/agent_evals as verification. Target: docs/design/python-pytest-bootstrap.md.",
+      "note": "Current targets retain the landing-report regression cases. These targets contain current source rather than an archive. The host-test policy is the design note's Python test policy. The root declaration is 10500 unit and 2000 integration cases. The root classifies scripts/agent_evals as verification. Target: docs/design/python-pytest-bootstrap.md.",
       "targets": [
         {
           "anchor": {
@@ -8661,7 +8661,7 @@
       ]
     },
     "1826": {
-      "note": "Current targets retain the landing-report regression cases. These targets contain current source rather than an archive. The host-test policy is the design note's Python test policy. The root declaration is 10000 unit and 2000 integration cases. The root classifies scripts/agent_evals as verification.",
+      "note": "Current targets retain the landing-report regression cases. These targets contain current source rather than an archive. The host-test policy is the design note's Python test policy. The root declaration is 10500 unit and 2000 integration cases. The root classifies scripts/agent_evals as verification.",
       "targets": [
         {
           "anchor": {
@@ -8677,7 +8677,7 @@
       ]
     },
     "1827": {
-      "note": "Current targets retain the landing-report regression cases. These targets contain current source rather than an archive. The host-test policy is the design note's Python test policy. The root declaration is 10000 unit and 2000 integration cases. The root classifies scripts/agent_evals as verification.",
+      "note": "Current targets retain the landing-report regression cases. These targets contain current source rather than an archive. The host-test policy is the design note's Python test policy. The root declaration is 10500 unit and 2000 integration cases. The root classifies scripts/agent_evals as verification.",
       "targets": [
         {
           "anchor": {
@@ -8693,12 +8693,12 @@
       ]
     },
     "1828": {
-      "note": "Source cases separate named renames, copies, Git metadata, full-removal threshold and proven/unproven absence. These are source assertions and policy declarations, not execution evidence. The current test and support own the case/fixture logic. The design note declares 10,000 unit and 2,000 integration cases. The current configuration declares the same pair. Target: mcp/tests/test_landing_report.py.",
+      "note": "Source cases separate named renames, copies, Git metadata, full-removal threshold and proven/unproven absence. These are source assertions and policy declarations, not execution evidence. The current test and support own the case/fixture logic. The design note declares 10,500 unit and 2,000 integration cases. The current configuration declares the same pair. Target: mcp/tests/test_landing_report.py.",
       "targets": [
         {
           "anchor": {
-            "blob": "3c6e0239bfeaad43239f0725759b605a205ed12e",
-            "content": "sha256:5cc762b4d189331c5ded06ea6a39b7807b870900c2568f4f91a9e5adec263710",
+            "blob": "8de363d3a88644e3581bff2145e9a4281ad2cbe8",
+            "content": "sha256:82516a36fb1b2a1e6111709887a8d78f0917e65e9a98b1dad63e96bdc53a85e0",
             "locator": {
               "end": 23,
               "kind": "line_range",
@@ -8710,12 +8710,12 @@
         },
         {
           "anchor": {
-            "blob": "b520c3a78cd4ab7c42e14e4dffdf122a1c563315",
-            "content": "sha256:a45f05c153d1b724bd7bfe5527b5534499d94b58cd5742e0a22db07b37cb65f7",
+            "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+            "content": "sha256:a102998a3a76d30d885d0cf359922bd1f635d7bbe47cf4c40250f8a4759778ff",
             "locator": {
-              "end": 371,
+              "end": 372,
               "kind": "line_range",
-              "start": 370
+              "start": 371
             },
             "path": "pyproject.toml"
           },
@@ -8746,7 +8746,7 @@
       ]
     },
     "1829": {
-      "note": "Source cases separate named renames, copies, Git metadata, full-removal threshold and proven/unproven absence. These are source assertions and policy declarations, not execution evidence. The current test and support own the case/fixture logic. The design note declares 10,000 unit and 2,000 integration cases. The current configuration declares the same pair. Target: mcp/tests/landing_report_test_support.py.",
+      "note": "Source cases separate named renames, copies, Git metadata, full-removal threshold and proven/unproven absence. These are source assertions and policy declarations, not execution evidence. The current test and support own the case/fixture logic. The design note declares 10,500 unit and 2,000 integration cases. The current configuration declares the same pair. Target: mcp/tests/landing_report_test_support.py.",
       "targets": [
         {
           "anchor": {
@@ -8776,8 +8776,8 @@
         },
         {
           "anchor": {
-            "blob": "3c6e0239bfeaad43239f0725759b605a205ed12e",
-            "content": "sha256:5cc762b4d189331c5ded06ea6a39b7807b870900c2568f4f91a9e5adec263710",
+            "blob": "8de363d3a88644e3581bff2145e9a4281ad2cbe8",
+            "content": "sha256:82516a36fb1b2a1e6111709887a8d78f0917e65e9a98b1dad63e96bdc53a85e0",
             "locator": {
               "end": 23,
               "kind": "line_range",
@@ -8789,12 +8789,12 @@
         },
         {
           "anchor": {
-            "blob": "b520c3a78cd4ab7c42e14e4dffdf122a1c563315",
-            "content": "sha256:a45f05c153d1b724bd7bfe5527b5534499d94b58cd5742e0a22db07b37cb65f7",
+            "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+            "content": "sha256:a102998a3a76d30d885d0cf359922bd1f635d7bbe47cf4c40250f8a4759778ff",
             "locator": {
-              "end": 371,
+              "end": 372,
               "kind": "line_range",
-              "start": 370
+              "start": 371
             },
             "path": "pyproject.toml"
           },
@@ -8814,7 +8814,7 @@
       ]
     },
     "1830": {
-      "note": "Source cases separate named renames, copies, Git metadata, full-removal threshold and proven/unproven absence. These are source assertions and policy declarations, not execution evidence. The current test and support own the case/fixture logic. The design note declares 10,000 unit and 2,000 integration cases. The current configuration declares the same pair. Target: docs/design/python-pytest-bootstrap.md.",
+      "note": "Source cases separate named renames, copies, Git metadata, full-removal threshold and proven/unproven absence. These are source assertions and policy declarations, not execution evidence. The current test and support own the case/fixture logic. The design note declares 10,500 unit and 2,000 integration cases. The current configuration declares the same pair. Target: docs/design/python-pytest-bootstrap.md.",
       "targets": [
         {
           "anchor": {
@@ -8870,12 +8870,12 @@
         },
         {
           "anchor": {
-            "blob": "b520c3a78cd4ab7c42e14e4dffdf122a1c563315",
-            "content": "sha256:a45f05c153d1b724bd7bfe5527b5534499d94b58cd5742e0a22db07b37cb65f7",
+            "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+            "content": "sha256:a102998a3a76d30d885d0cf359922bd1f635d7bbe47cf4c40250f8a4759778ff",
             "locator": {
-              "end": 371,
+              "end": 372,
               "kind": "line_range",
-              "start": 370
+              "start": 371
             },
             "path": "pyproject.toml"
           },
@@ -8883,8 +8883,8 @@
         },
         {
           "anchor": {
-            "blob": "3c6e0239bfeaad43239f0725759b605a205ed12e",
-            "content": "sha256:90329b2fbca51ed4d927deda8f373c4a35b82e1b2df24b952d8d7ac92c8f07fa",
+            "blob": "8de363d3a88644e3581bff2145e9a4281ad2cbe8",
+            "content": "sha256:3b5effc5323ead6491f8aed14da41b120c01b13a40dcd5df80f694b90effe379",
             "locator": {
               "kind": "file"
             },
@@ -8895,7 +8895,7 @@
       ]
     },
     "1831": {
-      "note": "Source cases separate named renames, copies, Git metadata, full-removal threshold and proven/unproven absence. These are source assertions and policy declarations, not execution evidence. The current test and support own the case/fixture logic. The design note declares 10,000 unit and 2,000 integration cases. The current configuration declares the same pair.",
+      "note": "Source cases separate named renames, copies, Git metadata, full-removal threshold and proven/unproven absence. These are source assertions and policy declarations, not execution evidence. The current test and support own the case/fixture logic. The design note declares 10,500 unit and 2,000 integration cases. The current configuration declares the same pair.",
       "targets": [
         {
           "anchor": {
@@ -8949,8 +8949,8 @@
         },
         {
           "anchor": {
-            "blob": "3c6e0239bfeaad43239f0725759b605a205ed12e",
-            "content": "sha256:5cc762b4d189331c5ded06ea6a39b7807b870900c2568f4f91a9e5adec263710",
+            "blob": "8de363d3a88644e3581bff2145e9a4281ad2cbe8",
+            "content": "sha256:82516a36fb1b2a1e6111709887a8d78f0917e65e9a98b1dad63e96bdc53a85e0",
             "locator": {
               "end": 23,
               "kind": "line_range",
@@ -8962,8 +8962,8 @@
         },
         {
           "anchor": {
-            "blob": "b520c3a78cd4ab7c42e14e4dffdf122a1c563315",
-            "content": "sha256:3711458572df1e9658270d26db0cf50a1656b27b3a33e7e04698ba33401ecb81",
+            "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+            "content": "sha256:36d1d318eaa9a2af84c2f9e47728b03d520df730dc6332ecaab2619f69b8bc06",
             "locator": {
               "kind": "file"
             },
@@ -10656,14 +10656,14 @@
       ]
     },
     "2": {
-      "note": "The current repository-root collected-case declarations are 10,000 unit and 2,000 integration.",
+      "note": "The current repository-root collected-case declarations are 10,500 unit and 2,000 integration.",
       "targets": [
         {
           "anchor": {
-            "blob": "b520c3a78cd4ab7c42e14e4dffdf122a1c563315",
-            "content": "sha256:d54efa326c1d4128e0c15e19ae1c2e3f9fb44b9af2c0cfbcfa5bca0306be0494",
+            "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+            "content": "sha256:0bd0f3d6a71fdd8b4ce74486bd0c22733bef639726d70570a07d6ccb9ed041b0",
             "locator": {
-              "end": 371,
+              "end": 372,
               "kind": "line_range",
               "start": 357
             },
@@ -10696,7 +10696,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fbef0b9b6cd2d6311f5c7fb61e8cd20c61e15a28",
+            "blob": "65f7445e6486f06279804365f2a8ea4953f136db",
             "content": "sha256:6fc93a7fe72a0335c1f59afd0abccf398fbde89e905d8beac29f11b8e0dc9721",
             "locator": {
               "end": 517,
@@ -10709,7 +10709,7 @@
         },
         {
           "anchor": {
-            "blob": "fbef0b9b6cd2d6311f5c7fb61e8cd20c61e15a28",
+            "blob": "65f7445e6486f06279804365f2a8ea4953f136db",
             "content": "sha256:0a5160ca9ebeb61bdc94f39b22a3a7f9491dd0f4dbc7ea59c3254602fabb0634",
             "locator": {
               "end": 594,

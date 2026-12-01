@@ -8,7 +8,7 @@ This card describes source assertions only; verification metadata remains closeo
 
 ## Current owners and assertion bounds
 
-The main module retains `WorkflowChainTests`; its world, walk, classifier and declaration pins moved to `workflow_chain_guidance_test_support.py`. Current source captions name the present owners; explicitly historical line captions and measurements below retain their recorded source epoch. The current own-address case checks each present truthy path and requires at least as many checks as observed hops. The sibling case requires a raw hint, rejects the sibling only for present paths, and checks public membership only when a top-level next tool exists. Callability claims stay bounded to the observed reachable hops and producers. Extraction does not widen them to every channel or every possible state.
+The main module retains `WorkflowChainTests`; its world, walk, classifier and declaration pins moved to `workflow_chain_guidance_test_support.py`. Current source captions name the present owners; explicitly historical line captions and measurements below retain their recorded source epoch. The current own-address case checks each present truthy path against this task's contract and requires per hop that every hop publishing a next step (`nextTool` or `next.tool`) names its contract on at least one channel. The sibling case requires a raw hint, rejects the sibling only for present paths, and checks public membership only when a top-level next tool exists. Callability claims stay bounded to the observed reachable hops and producers. Extraction does not widen them to every channel or every possible state.
 
 ## Purpose
 
@@ -48,7 +48,7 @@ The shared disposable world drives registered operations and contract-addressed 
   guidance rather than asserting it beside it: a named move must be the next hop or occur later
   in the remaining chain when the workflow interleaves a step; the case bounds its derivation (`forward >= 4`, `holds >= 1`).
 - **The two guidance channels.** Top-level nextAction/nextTool/nextArgs come from the response's own contract; nextStep/compact next comes from that addressed target path and is filtered by bound_next_step. The observation translates compact next back into its hint model. The fixture examines both channels in the addressed response. The top-level operational move can remain when the overlay is withheld.
-- **The address guard and sibling premise.** The fixture starts a sibling and verifies its enclosure exists. It opens a separate in-memory MCP connection for a dry-run finalization addressed to the target contract and computes raw guidance for that target. The sibling case requires `hop.raw_next` to be non-null. For each emitted channel it checks only present, truthy `contract_path`, `enclosure_path`, `contractPath` or `enclosurePath` values and asserts that none names the sibling. If `hop.top_next_tool is not None`, it also asserts that tool belongs to `PUBLIC_TOOLS`. It does not require an operational tool to exist, a path on every channel, or a present path to name this task; the separate own-task channel case supplies the positive address pin over the observed chain hops. That case checks each present address against the own contract and requires at least as many checked address values as hops, not a nonempty address on every individual channel. The old assertion that unguarded ambient guidance names the sibling is retired, not current coverage.
+- **The address guard and sibling premise.** The fixture starts a sibling and verifies its enclosure exists. It opens a separate in-memory MCP connection for a dry-run finalization addressed to the target contract and computes raw guidance for that target. The sibling case requires `hop.raw_next` to be non-null. For each emitted channel it checks only present, truthy `contract_path`, `enclosure_path`, `contractPath` or `enclosurePath` values and asserts that none names the sibling. If `hop.top_next_tool is not None`, it also asserts that tool belongs to `PUBLIC_TOOLS`. It does not require an operational tool to exist, a path on every channel, or a present path to name this task; the separate own-task channel case supplies the positive address pin over the observed chain hops. That case checks each present address against the own contract and requires per hop that every hop publishing a next step (`nextTool` or `next.tool`) names its contract on at least one channel, rather than an aggregate count over the walk. The old assertion that unguarded ambient guidance names the sibling is retired, not current coverage.
 - **The derived callability population** (`WorkflowChainObservation.callability_population`, `mcp/tests/workflow_chain_guidance_test_support.py:999-1014`; `WorkflowChainObservation._as_given_call`,
   `mcp/tests/workflow_chain_guidance_test_support.py:662-682`; `classify_call`, `mcp/tests/workflow_chain_guidance_test_support.py:190-204`; `missing_required_args`, `mcp/tests/workflow_chain_guidance_test_support.py:227-235`;
   `GUIDANCE_STEPS_MISSING_REQUIRED_ARGS`, `mcp/tests/workflow_chain_guidance_test_support.py:118-120`;
@@ -443,7 +443,7 @@ No repository or external-system boundary is proved by this module.
 
 - The order, asserted against what the run actually did rather than stated beside it. [24]
 - A named forward move must be the next hop or a later remaining hop when interleaved; forward/hold lower bounds are asserted. [25]
-- The separate own-task case checks each present address value against the own contract and requires checked >= observed hops; it does not require an address on each individual channel. [26]
+- The separate own-task case checks each present address value against the own contract and requires every hop publishing a next step to name its contract on at least one channel. [26]
 
 - Sibling fixtures must exist and the raw hint must be non-null before present address values are checked not to name the sibling; PUBLIC_TOOLS membership is conditional on top_next_tool. [27]
 - The derived population, asserted equal to the pin over both channels. [28]
@@ -473,7 +473,7 @@ No repository or external-system boundary is proved by this module.
 
 ## Current source evidence
 
-- Own/sibling checks apply to present truthy path channels, with conditional public-tool membership and observed-hop bounds. [55]
+- Own/sibling checks apply to present truthy path channels, with conditional public-tool membership and per-hop contract-naming assertions for hops that publish a next step. [55]
 
 - The walk initially calls with prepared arguments. A non-answer leads to one retry with available values for fields reported missing. [56]
 

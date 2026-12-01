@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Realized across tool_response.py (_without_repeated_enclosure / complete_tool_response) and landing_answer_shapes.py (_strip_redundant_answer_addresses) and guarded by WorkflowChainTests; without ignoring the redundant enclosure_path, worktree_closeout_apply overflows its 600-token bound at normal enclosure depths and loses its next step."
+  },
+  "applicability": "Every MCP tool answer completed through complete_tool_response that carries both top-level nextArgs and a derived next.args dictionary.",
+  "conditions": [
+    "When next.args carries an enclosure_path byte-equal to its contract_path, that duplicate enclosure_path is ignored when comparing next.args against nextArgs, matching landing_answer_shapes._strip_redundant_answer_addresses.",
+    "When the stripped next.args equals top-level nextArgs, next.args is dropped so the contract path is not repeated while top-level nextTool and nextArgs remain actionable."
+  ],
+  "exclusions": [
+    "Tools whose derived next.args differs from top-level nextArgs after stripping a repeated enclosure_path, which keep next.args.",
+    "Answers whose enclosure_path differs from contract_path."
+  ],
+  "id": "INV-MNRPTE",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "scratch/worker/1b9511a9-82d1-403b-84dc-f2b87a0cec71/redgreen2/{red-160,green-160,green-200,green-240}.log; /var/tmp/agents-remember/ar-29beae39532f/lanes/proto-closeout-*.jsonl, hops-{base,proto}.json"
+      ],
+      "path": "261112-BUG-L69-curator-increment3-p1"
+    },
+    "handoffEntry": "BUG-R72@v1 amendment 5 (SHA-256 f0d48245) rule 1 / closeout next step keeps its address once",
+    "leaf": "261112-BUG-L69",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "A tool answer's derived next step drops its arguments when they repeat the top-level nextArgs, counting an enclosure_path that repeats contract_path byte for byte as the same address, so worktree_closeout_apply names its next call's contract once (top-level nextTool/nextArgs) and fits its 600-token bound at long enclosure paths without losing the next step.",
+  "supersedes": [],
+  "title": "Derived next.args drops when it repeats nextArgs up to enclosure_path",
+  "writer": {
+    "at": "2026-12-01T12:11:07+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L69",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "8c4a1d3e-6b29-4f71-a3e8-120111560001",
+    "task": "261112-BUG"
+  }
+}

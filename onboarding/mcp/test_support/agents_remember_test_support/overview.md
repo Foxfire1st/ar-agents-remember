@@ -54,7 +54,7 @@ Repository-owned design descriptions live in `docs/design/python-evidence-system
 - Production coverage is diagnostic and CRAP20 is a review trigger. Lint, typing, structural rules, real test failures and malformed diagnostic inputs remain enforcing.
 - The retired causal/retry route-evidence and route-measurement machinery must not be restored as a duplicate measurement path, and removed tests must not be treated as current protection.
 
-Case budgets belong to the root `pyproject.toml` rather than this overview or a test-local default. Its current declarations at `pyproject.toml:370-371` are `unit_case_budget = 10000` and `integration_case_budget = 2000`; the unit ceiling has been raised three times since D226's 4000 — to 5000, to 6000 by L54 and to 10000 by L193's D460 — and the unit ceiling remains 10000 and D579 raises integration to 2000; guard behavior is unchanged. Readers must re-read that owner when the limits change.
+Case budgets belong to the root `pyproject.toml` rather than this overview or a test-local default. Its current declarations at `pyproject.toml:371-372` are `unit_case_budget = 10500` and `integration_case_budget = 2000`; the unit ceiling has been raised four times since D226's 4000 — to 5000, to 6000 by L54, to 10000 by L193's D460, and to 10500 on 2026-12-01 — and integration remains 2000 from D579; guard behavior is unchanged. Readers must re-read that owner when the limits change.
 
 ## File-Level Onboarding Map
 
@@ -72,7 +72,7 @@ Retained earlier citation wording, outside its current number: - Root configurat
 
 ## Evidence
 
-- The root declares 10000 unit and 2000 integration selected cases. The current integration raise preserves marker classification and both over-budget refusal directions. [3]
+- The root declares 10500 unit and 2000 integration selected cases. The current pair preserves marker classification and both over-budget refusal directions. [3]
 - The adapter rederives the selector and compares each executable path population exactly. [1]
 
 
@@ -107,12 +107,10 @@ Retained earlier citation wording, outside its current number: - Root configurat
 
 - Case budgets are root declarations rather than overview-owned constants. [17]
 
-
 - Dagger owns the retained build and retry cache bindings. [18]
 
-
-
 - Certifying pytest startup requires admission before preparing candidate state and loading the certifying plugin. [5]
-- The dated raise states the headroom, measured scenario costs and preserved refusal directions. [19]
+
+- The dated raise block states the headroom, measured scenario costs, preserved refusal directions and the 2026-12-01 unit raise to 10500. [19]
 
 - The adapter sorts comparison paths as POSIX strings without discarding duplicate entries. [2]

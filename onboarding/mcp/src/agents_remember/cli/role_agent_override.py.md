@@ -6,16 +6,14 @@
 
 ## Purpose
 
-Decide the launch override one start hands to the selection owner, and bind a model-only free-agent choice to the caller's own harness.
+Decide the launch override one start hands to the selection owner; also retains the free-agent model-only caller-harness binding helper, which is now unreachable through `role_start`.
 
 ## Code Commentary
 
-`agent_override` keeps the agent, model, effort and feature values a call names. A model or an effort given without the agent it belongs to is refused for every role but the free agent, whose provider is the calling chat's own harness: its override therefore carries no agent id, and the binding supplies the provider the model is validated against. `bound_to_caller_harness` runs on the start path before dispatch prepares anything: it preserves an explicit agent, binds a model- or effort-only choice through the caller-harness owner, and validates the resulting selection against the configured host's catalog, returning the refusal's own sentence so the launch refuses under it. A cold root is the one case it cannot decide — the providers a host offers exist only once it runs — so there the binding and the model check stay where the launch makes them, after preparation, and the first-run report names what that preparation already did.
+`agent_override` keeps the agent, model, effort and feature values a call names. A model or an effort given without the agent it belongs to is refused for every role other than the free agent (`bootstrap`). `bound_to_caller_harness` is still called on the start path before dispatch prepares anything (`paseo_role_start.py:281`), but returns at once unless `request.role` is `bootstrap` (`role_agent_override.py:77-84`). `MAY_START` names no `bootstrap`, and since the dashboard-only Bootstrap start (`bdcd9ade0`, `INV-85VB61`) an unbound caller is refused, so this free-agent model-only override branch is unreachable through `role_start` (tracked as Issues row 806), has no test now (its stale test in `test_mik_r196_bootstrap_one_call.py` was removed), and its rule `INV-RNPZRD` is retired. When directly invoked for `bootstrap` on a configured host, the retained code preserves an explicit agent, binds a model- or effort-only choice through the caller-harness owner, and validates against the host's catalog (leaving cold-root validation until after preparation).
 
 ## Evidence
 
 - The override rule, with the free agent alone admitting a model or effort without an agent. [1]
 - The pre-dispatch binding and validation on a configured host. [2]
 - Every other role still refuses a model given without its agent. [3]
-
-- Bootstrap overrides are validated before dispatch when a host is configured. [4]
