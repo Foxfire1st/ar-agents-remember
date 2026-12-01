@@ -20,7 +20,7 @@
     }
   ],
   "consequences": [
-    "A server whose Python matches the installed build reports current even when its served instruction text is older; reconnecting loads the new text.",
+    "A server whose Python matches the installed build reports current even when the instruction text it serves is older: a Markdown-only install changes neither the build's digest nor a seat server's socket name. A server that starts after the install builds its skill catalog from the installed text, as an own server does when its harness starts it again on a reconnect, and as a forwarder's fallback does. A seat-served thread that reconnects joins the seat's running server of the same Python build, which keeps the catalog it built at its start, so the seat's threads get the new text only after that server has ended: once the whole seat has been idle for its idle time (30 s with no session and no running work), or when it is ended by SIGTERM. Until then the catalog refuses each skill resource whose file changed since the catalog was built.",
     "The separate catalog refusal of resources changed since catalog construction stays the protection for served bytes."
   ],
   "context": "After an install a running MCP server or dashboard keeps the build it loaded. The loaded-versus-installed comparison needs a population to digest. One draft widened it from the Python code to every resource the server serves or compiles, so that a change of role or operation Markdown alone would mark a running installed server stale and make it refuse publications.",
@@ -30,13 +30,13 @@
     {
       "relation": "constrains",
       "target": {
-        "blob": "0a98d07922b6fc1d752ba17136ea7a1634652373",
-        "content": "sha256:29d066a4fa51853d90b9d76b61e391ad6bb832eb997b57147da52424a9808943",
+        "blob": "2207e4775192f0df73a77fc9f1a96a2d06c2f2ef",
+        "content": "sha256:8ea260803c6d78217e2707edcfb388eb37f2097b339dda7e3a375e84b0328727",
         "locator": {
           "kind": "symbol",
           "name": "runtime_source_digest"
         },
-        "path": "mcp/src/agents_remember/serving/build_info.py"
+        "path": "mcp/src/agents_remember/kernel/source_digest.py"
       }
     },
     {
@@ -59,13 +59,13 @@
       "alternative": 1,
       "relation": "reconsider_on",
       "target": {
-        "blob": "0a98d07922b6fc1d752ba17136ea7a1634652373",
-        "content": "sha256:29d066a4fa51853d90b9d76b61e391ad6bb832eb997b57147da52424a9808943",
+        "blob": "2207e4775192f0df73a77fc9f1a96a2d06c2f2ef",
+        "content": "sha256:8ea260803c6d78217e2707edcfb388eb37f2097b339dda7e3a375e84b0328727",
         "locator": {
           "kind": "symbol",
           "name": "runtime_source_digest"
         },
-        "path": "mcp/src/agents_remember/serving/build_info.py"
+        "path": "mcp/src/agents_remember/kernel/source_digest.py"
       }
     }
   ],
@@ -80,27 +80,19 @@
     "leaf": "260928-MIK-L84",
     "task": "260928-MIK"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-decision/v1",
   "status": "active",
   "supersedes": [],
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "260928-MIK-L84",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "260928-MIK",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-12-01T04:46:27+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
   }
 }

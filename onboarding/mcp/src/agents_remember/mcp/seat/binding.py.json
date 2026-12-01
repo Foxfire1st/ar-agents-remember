@@ -1,0 +1,290 @@
+{
+  "path": "mcp/src/agents_remember/mcp/seat/binding.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "3582ce1a1113bb114c2e64ecf901f2ce3a6d4274",
+        "content": "sha256:6efa55c3adcfd1b5690f673104ff9d05804f4f69f8290a8591d8a6fc63b105e3",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-2F157W",
+      "invariant": "INV-GVKHPX",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 1, the forwarder's imports",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Imports only `atexit`, `contextlib`, `json`, `os`, `time` and `typing`, and no `threading`, so the forwarder can load it by path to write its own binding record after a seat server has greeted it.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "3582ce1a1113bb114c2e64ecf901f2ce3a6d4274",
+        "content": "sha256:14d0aa685bb8f84dd4a44f9db8baefe9353bdbee2b42a7c9daf36016db0f6fb1",
+        "locator": {
+          "kind": "symbol",
+          "name": "BindingRegistration"
+        }
+      },
+      "id": "RLZ-VYKJC1",
+      "invariant": "INV-S2G66K",
+      "origin": {
+        "handoffEntry": "bab8f008 (c) 1, the forwarder's binding record",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Writes the forwarder's record by a temporary file and a rename, refreshes it, and removes it at exit and on request, with the standard library only.",
+      "role": "propagation-persistence"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "The module states its purpose, the record's path and content, and its standard-library-only and no-threading rule.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3582ce1a1113bb114c2e64ecf901f2ce3a6d4274",
+            "content": "sha256:c917d4f6677ef670569bf83932db04eac0c5d2b0b4bcbbb54e31faec22ace267",
+            "locator": {
+              "end": 10,
+              "kind": "line_range",
+              "start": 1
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "10": {
+      "note": "The reader reclaims records of dead processes.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ca79c2d48e88c3b6e571cc44f03efcda94c01050",
+            "content": "sha256:7441e288564e2b557a11abd72140a6298143722ae6c5c1f334fccd715605f44b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_read_binding_record"
+            },
+            "path": "mcp/src/agents_remember/serving/server_bindings.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ca79c2d48e88c3b6e571cc44f03efcda94c01050",
+            "content": "sha256:292a0e35a633607c5997c07b22188627a6a9e185dc1c37ae6757c3b0218f6003",
+            "locator": {
+              "kind": "symbol",
+              "name": "live_server_bindings"
+            },
+            "path": "mcp/src/agents_remember/serving/server_bindings.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "11": {
+      "note": "Launch confirmation rests only on records that are not detached.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f5f04c0366a1785dccd507682e2f74178f69f23e",
+            "content": "sha256:8c10dd29f8eba070f2bcfa294de0e000f0d5f56e6196711d7ebb4ed1a37abdb0",
+            "locator": {
+              "kind": "symbol",
+              "name": "_attached"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "12": {
+      "note": "Tests pin writing, refreshing and cleaning the record, and that a forwarder that falls back has written none.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+            "content": "sha256:e5ae7fe09f5d9e314adc898741dc68db6ec12207913a765e3e2c12ff3657a81d",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_forwarder_binding_registration_writes_refreshes_and_cleans"
+            },
+            "path": "mcp/tests/test_seat_forwarder_parts.py"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+            "content": "sha256:2991873a58a790eae03f93fe9a12d12b5ee53c5cb33bf20385e61c5815827b10",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_forwarder_that_falls_back_has_written_no_binding_record"
+            },
+            "path": "mcp/tests/test_seat_forwarder_parts.py"
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "Parents and start times are read from `/proc/<pid>/stat`; ancestry stops at the limit, pid 1 or a repeat, with only `os.getppid()` where `/proc` is absent.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3582ce1a1113bb114c2e64ecf901f2ce3a6d4274",
+            "content": "sha256:2f8ebd20c1f8bbef1205ec8283c4b3239740bdaddb9aa62bb87c1bc713ed757e",
+            "locator": {
+              "kind": "symbol",
+              "name": "_process_ancestors"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3582ce1a1113bb114c2e64ecf901f2ce3a6d4274",
+            "content": "sha256:59e3bde3c09dba6246ba89c4fc87e84ab0560613643a1733328da325ea793d54",
+            "locator": {
+              "kind": "symbol",
+              "name": "_read_stat_fields"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "The record is written through a temporary file and `os.replace`; a failed write removes the temporary file and raises.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3582ce1a1113bb114c2e64ecf901f2ce3a6d4274",
+            "content": "sha256:6ea1403a1796fe9bbf2c7a010652d68a0def242bbd7ffe91e1187a5d4b2ef1b8",
+            "locator": {
+              "kind": "symbol",
+              "name": "_atomic_write"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "A summary is accepted only with both paths and a known binding state.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3582ce1a1113bb114c2e64ecf901f2ce3a6d4274",
+            "content": "sha256:1d875e5db3d5b7ec7dd1093e9ec2fc75ec5691b810078f5788af2b715eb1599e",
+            "locator": {
+              "kind": "symbol",
+              "name": "_valid_info"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "The record has the record's fields and no `detached` field.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3582ce1a1113bb114c2e64ecf901f2ce3a6d4274",
+            "content": "sha256:02bd03d4d564ff63bc01716470cc2c02ffb360662bee12e8827c89bbe3715aa0",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_record"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "6": {
+      "note": "The record shape forbids extra fields and defaults `detached` to false.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ca79c2d48e88c3b6e571cc44f03efcda94c01050",
+            "content": "sha256:478d6ab328ecda90b4e6e645e1383bdd3c2b3e58060a09e7e876287aed36f388",
+            "locator": {
+              "kind": "symbol",
+              "name": "ServerBindingRecord"
+            },
+            "path": "mcp/src/agents_remember/serving/server_bindings.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "7": {
+      "note": "Refresh writes the record, or moves it to another folder after removing the old file, keeps the last record when a write to the same path fails, and registers the exit cleanup once; cleanup is idempotent.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3582ce1a1113bb114c2e64ecf901f2ce3a6d4274",
+            "content": "sha256:14d0aa685bb8f84dd4a44f9db8baefe9353bdbee2b42a7c9daf36016db0f6fb1",
+            "locator": {
+              "kind": "symbol",
+              "name": "BindingRegistration"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "8": {
+      "note": "The forwarder writes the record only after a greeted server and removes it when the session ends; a reopened session refreshes it.\n\nAnchor: `Session._reopen`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:96e71fac273fef1baaa1b48d634bff02e96622cf8a59e9ec1e6e76d9c7a28fd1",
+            "locator": {
+              "kind": "symbol",
+              "name": "main"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat/forwarder.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:c5fa6b5c527bdfe819c0f235ff2dbc445b9787a0ea5a77a7f589e51bec63ede3",
+            "locator": {
+              "end": 564,
+              "kind": "line_range",
+              "start": 538
+            },
+            "path": "mcp/src/agents_remember/mcp/seat/forwarder.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "9": {
+      "note": "The seat server puts a bounded binding summary into its greeting.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+            "content": "sha256:84db007a659c5f47687f2a13e7e5dafbfac328edfd21ddceb3f468592720dc28",
+            "locator": {
+              "kind": "symbol",
+              "name": "_greeting_binding_info"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat_server.py"
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

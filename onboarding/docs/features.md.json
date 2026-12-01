@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "f3b457162d4ecacafbcf859a70fef94391adfbee",
-        "content": "sha256:45c411d428ebcc96ddbd8c96a9fbe10c3858386db2d8198ffcdecce08ddba44a",
+        "blob": "c119ed994abe20f14d7f4bcc2d54b4c64899fe85",
+        "content": "sha256:7cafc799ac0d64827025489727f248320d08fa779c79b96998986015d797a528",
         "locator": {
           "kind": "file"
         }
@@ -20,8 +20,8 @@
     },
     {
       "anchor": {
-        "blob": "f3b457162d4ecacafbcf859a70fef94391adfbee",
-        "content": "sha256:45c411d428ebcc96ddbd8c96a9fbe10c3858386db2d8198ffcdecce08ddba44a",
+        "blob": "c119ed994abe20f14d7f4bcc2d54b4c64899fe85",
+        "content": "sha256:7cafc799ac0d64827025489727f248320d08fa779c79b96998986015d797a528",
         "locator": {
           "kind": "file"
         }
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "f3b457162d4ecacafbcf859a70fef94391adfbee",
+        "blob": "c119ed994abe20f14d7f4bcc2d54b4c64899fe85",
         "content": "sha256:0fde5d8cd47bb2f1a93883513895d6a7ab6904057288c608518251d63519c7c5",
         "locator": {
           "end": 216,
@@ -61,7 +61,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f3b457162d4ecacafbcf859a70fef94391adfbee",
+            "blob": "c119ed994abe20f14d7f4bcc2d54b4c64899fe85",
             "content": "sha256:32bd683b79bd3d985b6ef714cea04413011a5e3542163bcc91fb0c831910fa70",
             "locator": {
               "end": 162,
@@ -78,7 +78,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f3b457162d4ecacafbcf859a70fef94391adfbee",
+            "blob": "c119ed994abe20f14d7f4bcc2d54b4c64899fe85",
             "content": "sha256:bcd0a08b6c2ebad0e436568688b458f40dce65d52dcf9ceb9a1724b72c40b107",
             "locator": {
               "end": 225,
@@ -91,12 +91,12 @@
       ]
     },
     "3": {
-      "note": "MCP tool server read-only versus mutating trust boundaries, role-scoped allowlists, fail-closed bindings, lossless schema compaction, Poka-Yoke refusal pointers, answer token bounds, and tool-log locations.",
+      "note": "MCP tool server read-only versus mutating trust boundaries, role-scoped allowlists, fail-closed bindings, lossless schema compaction, Poka-Yoke refusal pointers, answer token bounds, and tool-log locations.\n\nAnchor: \"docs/features.md\"",
       "targets": [
         {
           "anchor": {
-            "blob": "f3b457162d4ecacafbcf859a70fef94391adfbee",
-            "content": "sha256:45c411d428ebcc96ddbd8c96a9fbe10c3858386db2d8198ffcdecce08ddba44a",
+            "blob": "c119ed994abe20f14d7f4bcc2d54b4c64899fe85",
+            "content": "sha256:7cafc799ac0d64827025489727f248320d08fa779c79b96998986015d797a528",
             "locator": {
               "kind": "file"
             }

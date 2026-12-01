@@ -169,8 +169,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7493f28d33ce50d14808835aa679a7bc92f53748",
-            "content": "sha256:001cd7d69182254696cb3e8e76df5e5d3e62b13cab291082f3200eaf4f9394eb",
+            "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
+            "content": "sha256:bb56293e3793f1cf45a0ba488eaceb9a0e72ca4abf282b52b001abb6dcb245ef",
             "locator": {
               "kind": "symbol",
               "name": "PROCESS_MUTABLE_STATES"
@@ -364,16 +364,16 @@
       ]
     },
     "26": {
-      "note": "The closed process registry gives _LEGACY_GATE_DELEGATION_WARNED the default _clear reset between test modules when its owner is already loaded.",
+      "note": "The closed process registry gives _LEGACY_GATE_DELEGATION_WARNED the default _clear reset between test modules when its owner is already loaded.\n\nAnchor: `_LEGACY_GATE_DELEGATION_WARNED`",
       "targets": [
         {
           "anchor": {
-            "blob": "7493f28d33ce50d14808835aa679a7bc92f53748",
+            "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
             "content": "sha256:160292d7e4c42d854fe0ec5cfa5a617f4f20673493f839da4b8dabfa25fdec6c",
             "locator": {
-              "end": 282,
+              "end": 308,
               "kind": "line_range",
-              "start": 278
+              "start": 304
             },
             "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
           },
@@ -382,16 +382,16 @@
       ]
     },
     "27": {
-      "note": "The closeout digest-file stats, lifecycle location cache and process-owned lifecycle operation-record memo use ordinary _clear resets between test modules.",
+      "note": "The closeout digest-file stats, lifecycle location cache and process-owned lifecycle operation-record memo use ordinary _clear resets between test modules.\n\nAnchor: `_digest_file_stats`; `_location_cache`",
       "targets": [
         {
           "anchor": {
-            "blob": "7493f28d33ce50d14808835aa679a7bc92f53748",
+            "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
             "content": "sha256:b22de22be79a13546d249e67b5de979ef176fc6d9cb061cbee98ef62c40ffdad",
             "locator": {
-              "end": 435,
+              "end": 473,
               "kind": "line_range",
-              "start": 431
+              "start": 469
             },
             "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
           },
@@ -399,12 +399,12 @@
         },
         {
           "anchor": {
-            "blob": "7493f28d33ce50d14808835aa679a7bc92f53748",
+            "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
             "content": "sha256:870b458e5b8c769edd514627c968c6a5289200ab58d444152ebb2f4cc9e0629f",
             "locator": {
-              "end": 471,
+              "end": 509,
               "kind": "line_range",
-              "start": 462
+              "start": 500
             },
             "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
           },
@@ -417,8 +417,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7493f28d33ce50d14808835aa679a7bc92f53748",
-            "content": "sha256:001cd7d69182254696cb3e8e76df5e5d3e62b13cab291082f3200eaf4f9394eb",
+            "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
+            "content": "sha256:bb56293e3793f1cf45a0ba488eaceb9a0e72ca4abf282b52b001abb6dcb245ef",
             "locator": {
               "kind": "symbol",
               "name": "PROCESS_MUTABLE_STATES"
@@ -430,16 +430,16 @@
       ]
     },
     "29": {
-      "note": "The collection register and explicit kernel service-holder reset are separate module-isolation paths. The collection register includes the explainer and watcher collections.\n\nAnchor: `reset_process_state_at_module_boundaries`",
+      "note": "The collection register and explicit kernel service-holder reset are separate module-isolation paths. The collection register includes the explainer and watcher collections.\n\nAnchor: `_IN_FLIGHT_SENDS`; `_WATCHES`",
       "targets": [
         {
           "anchor": {
-            "blob": "7493f28d33ce50d14808835aa679a7bc92f53748",
+            "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
             "content": "sha256:19c6e6c7e29f33c8d15fab937469b8310dcf0edb768fd10fdefd8da3d56f5884",
             "locator": {
-              "end": 233,
+              "end": 259,
               "kind": "line_range",
-              "start": 210
+              "start": 236
             },
             "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
           },
@@ -447,12 +447,12 @@
         },
         {
           "anchor": {
-            "blob": "7493f28d33ce50d14808835aa679a7bc92f53748",
+            "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
             "content": "sha256:a29c11eb2f4bbfd563f3f47e204c9476a2f69c46715c5414b189234884110a20",
             "locator": {
-              "end": 404,
+              "end": 442,
               "kind": "line_range",
-              "start": 400
+              "start": 438
             },
             "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
           },
@@ -757,6 +757,48 @@
               "start": 462
             },
             "path": "mcp/test_support/agents_remember_test_support/testing/capsule_audience_fixtures.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "43": {
+      "note": "The register prunes the seat forwarder's handed-over children with one non-blocking wait each and declares the default serving way again.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
+            "content": "sha256:9e8d79cb5c41698e2d07de2222f1acea06881bb5c6ae34d802b64f9e53e47ac2",
+            "locator": {
+              "kind": "symbol",
+              "name": "_reap_handed_over"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
+            "content": "sha256:99b67901b2de2ec7b7cb2ac3e22cde59e244bb06863550b65fa0ea0e210af9d6",
+            "locator": {
+              "kind": "symbol",
+              "name": "_declare_default_serving_way"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
+            "content": "sha256:ec19772bf8d7129883d686dcbe9e7c91fb68eef0ca01c27fd99b213095b956a8",
+            "locator": {
+              "end": 325,
+              "kind": "line_range",
+              "start": 314
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
           },
           "kind": "code"
         }

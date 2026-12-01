@@ -39,8 +39,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ddf1bf7088639211a53bc33d73caa92d7c5d1964",
-            "content": "sha256:cacaa21aa7a6bca41c790ff2933137d389c9101e1b339df9e88cdc5bf94a782f",
+            "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
+            "content": "sha256:c22e58fc6e4f274dd9b4cfec0e6e07e344d658f2ae6f4cf82beb099366b677f0",
             "locator": {
               "kind": "symbol",
               "name": "_execute_tool_call"

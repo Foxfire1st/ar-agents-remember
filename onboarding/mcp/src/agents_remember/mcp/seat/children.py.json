@@ -1,0 +1,415 @@
+{
+  "path": "mcp/src/agents_remember/mcp/seat/children.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "3a006bdd2b29f570aa9ee214c643c076bd143695",
+        "content": "sha256:7993f0a50259e6e65f79a15620f5dc403812f3e1b3a42accd4efa1ae764937b8",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-CYME4Y",
+      "invariant": "INV-GVKHPX",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 1, the forwarder's imports",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Imports only `contextlib`, `os`, `select`, `signal` and `time`, so the forwarder can load its children's handling by path.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "3a006bdd2b29f570aa9ee214c643c076bd143695",
+        "content": "sha256:f3683ecc25a3a39cbe7dec15954b8fa80d790886e9f957b859fb1d4d530cc507",
+        "locator": {
+          "kind": "symbol",
+          "name": "read_identity"
+        }
+      },
+      "id": "RLZ-JA05AK",
+      "invariant": "INV-X5YYNC",
+      "origin": {
+        "handoffEntry": "2026-11-23T02:17:08Z (1)",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Reads the build's identity in a double-forked reader and reads its answer only for the time left; at the deadline it ends the reader through the pidfd taken as its id arrived, without waiting for it (no signal where no pidfd was taken) and raises `NotRead`, so neither the fallback nor a call's attempt waits for the read.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "3a006bdd2b29f570aa9ee214c643c076bd143695",
+        "content": "sha256:7ad6fbf94c36ec7c5ed35d8f3db3ce3b92d86b9aa64ccaa74657c726a4329e19",
+        "locator": {
+          "kind": "symbol",
+          "name": "_run_middle"
+        }
+      },
+      "id": "RLZ-Z5FNFF",
+      "invariant": "INV-N2WNZM",
+      "origin": {
+        "handoffEntry": "2026-11-23T18:56:21Z",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Puts the null device on the intermediate's standard input, output and error before it starts the reader, which has them so before it reads: no stuck reader holds the harness's pipes.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "The module states that no child is waited for past the deadline, the one leftover at the fallback's exec, the grandchild reader, the pidfd-only signal and the no-thread rule.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3a006bdd2b29f570aa9ee214c643c076bd143695",
+            "content": "sha256:a0c30e5491e6d99820f46d3588d06e74cf0744a75905cc646afe1a33a8a59668",
+            "locator": {
+              "end": 16,
+              "kind": "line_range",
+              "start": 1
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "10": {
+      "note": "Inherited descriptors above 2 are closed from the system's listing, and a missing listing is a refusal.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3a006bdd2b29f570aa9ee214c643c076bd143695",
+            "content": "sha256:7127c383cd7171977ebfb464e4be47d0cf6c7c1d56bdaf02429e37411584d880",
+            "locator": {
+              "kind": "symbol",
+              "name": "_close_inherited"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "11": {
+      "note": "The intermediate nulls its streams, closes what it inherited, forks the reader, answers its id and waits for the byte; the reader answers its identity, `none` or `late`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3a006bdd2b29f570aa9ee214c643c076bd143695",
+            "content": "sha256:7ad6fbf94c36ec7c5ed35d8f3db3ce3b92d86b9aa64ccaa74657c726a4329e19",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_middle"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3a006bdd2b29f570aa9ee214c643c076bd143695",
+            "content": "sha256:c57d965a30b1cac739add056c7c0583ed12f22b5dd563616d2eace2b0e139578",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_reader"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "12": {
+      "note": "The forwarder reads the identity through this module and turns `NotRead` into `NoServer`.\n\nAnchor: `Seat.locate`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:89127c018d2e52905cc92e4a33228ab369a29ae4b5f0928c8076cb1caf8f14ce",
+            "locator": {
+              "end": 128,
+              "kind": "line_range",
+              "start": 106
+            },
+            "path": "mcp/src/agents_remember/mcp/seat/forwarder.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "13": {
+      "note": "The test support registers the handed-over set with its reset.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
+            "content": "sha256:9e8d79cb5c41698e2d07de2222f1acea06881bb5c6ae34d802b64f9e53e47ac2",
+            "locator": {
+              "kind": "symbol",
+              "name": "_reap_handed_over"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
+            "content": "sha256:af3e4f99ff49ff82417cb9eedb04c6fc64f4076c682b9ebccdacd3adce92fe67",
+            "locator": {
+              "end": 319,
+              "kind": "line_range",
+              "start": 314
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "14": {
+      "note": "Tests pin a late or never-ending read, the reader's descriptors, the pidfd-only signal and the reaping of each child.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ba8fad756e39cdf7de24a0fbe96cb5784fe830d9",
+            "content": "sha256:369046de756d090ce86f61c19ef1a8396ff2cd54d4d481708d73ee43cf33af30",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_build_read_that_ends_late_or_never_is_not_waited_for"
+            },
+            "path": "mcp/tests/test_seat_identity_reader.py"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "ba8fad756e39cdf7de24a0fbe96cb5784fe830d9",
+            "content": "sha256:994ab7a29d239fb45773658079164c2f0983d5d4221b55ae28b2f7d1a4e01e40",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_pidfd_not_proven_to_name_the_reader_is_not_kept_and_nothing_is_signalled"
+            },
+            "path": "mcp/tests/test_seat_identity_reader.py"
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "The slice, the descriptor listings, the kill margin, the handed-over set and the inherited SIGCHLD setting are module state.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3a006bdd2b29f570aa9ee214c643c076bd143695",
+            "content": "sha256:9a36e70bb021aafe14aae1c72d538445cb046ef1572df05bf6674caeda2b11c0",
+            "locator": {
+              "kind": "symbol",
+              "name": "SLICE_SECONDS"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3a006bdd2b29f570aa9ee214c643c076bd143695",
+            "content": "sha256:0b7cae918e9ada7354360381d77be54d1d66435a65ad78ad108ba1beec29476a",
+            "locator": {
+              "kind": "symbol",
+              "name": "DESCRIPTOR_LISTINGS"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3a006bdd2b29f570aa9ee214c643c076bd143695",
+            "content": "sha256:f6990b3354f0ce2bdc5fbf394d393328ace48d20f8ba5a5269928fb51b6088bc",
+            "locator": {
+              "kind": "symbol",
+              "name": "KILL_SECONDS"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3a006bdd2b29f570aa9ee214c643c076bd143695",
+            "content": "sha256:5989b0b2aeaf8d6b1027041ffa7e20f941924fd0eeb9cb4bf4fad707aa1ccb71",
+            "locator": {
+              "kind": "symbol",
+              "name": "_handed_over"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "The descriptor limit is bounded.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3a006bdd2b29f570aa9ee214c643c076bd143695",
+            "content": "sha256:4abbdfc72a92c42b43cfba818f540eaf18cc41580a2f283ac9b83f8233cb65db",
+            "locator": {
+              "kind": "symbol",
+              "name": "descriptor_limit"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "Entry sets SIGCHLD to its default and notes the inherited one; the exit path sweeps and restores it.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3a006bdd2b29f570aa9ee214c643c076bd143695",
+            "content": "sha256:407bb2c3de18dd7b31efe5688703ec5987dd54115941ecd56d869dac675d1be4",
+            "locator": {
+              "kind": "symbol",
+              "name": "own_children"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3a006bdd2b29f570aa9ee214c643c076bd143695",
+            "content": "sha256:3d73be070212764174cdcf9f8ef95fc5c346fe8067ff6736b7204995ea7a9460",
+            "locator": {
+              "kind": "symbol",
+              "name": "leave_children"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "A child is polled without blocking, killed once before the deadline and handed over at it; handed-over children are reaped by the SIGCHLD sweep without a signal.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3a006bdd2b29f570aa9ee214c643c076bd143695",
+            "content": "sha256:6691131fb0e2df1aaedf0b0d22295d432d35e794ad27af2982df2def18c699fa",
+            "locator": {
+              "kind": "symbol",
+              "name": "reap"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3a006bdd2b29f570aa9ee214c643c076bd143695",
+            "content": "sha256:37e79d0bda554624c429d28b4a663ddf6f8ea2be95d06103688d70a5cc86b5b8",
+            "locator": {
+              "kind": "symbol",
+              "name": "_hand_over"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3a006bdd2b29f570aa9ee214c643c076bd143695",
+            "content": "sha256:6de902d3a889b754d5ddbbbfc0ca8cccd2e6099dea7f2fcf6f519f7825d6ac9a",
+            "locator": {
+              "kind": "symbol",
+              "name": "_sweep"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "6": {
+      "note": "The read forks an intermediate, waits for the reader's id, keeps a proven pidfd, releases and reaps the intermediate, and signals only through the pidfd at the deadline.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3a006bdd2b29f570aa9ee214c643c076bd143695",
+            "content": "sha256:f3683ecc25a3a39cbe7dec15954b8fa80d790886e9f957b859fb1d4d530cc507",
+            "locator": {
+              "kind": "symbol",
+              "name": "read_identity"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "7": {
+      "note": "The answer is read in slices until a word, the pipe's end or the deadline.\n\nAnchor: `_Answer.until`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3a006bdd2b29f570aa9ee214c643c076bd143695",
+            "content": "sha256:d72595ceadc7c519916fc00a1a94d754c2b05b41f53515c8c073111d1c3e7c6e",
+            "locator": {
+              "end": 203,
+              "kind": "line_range",
+              "start": 175
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "8": {
+      "note": "A pidfd is kept only when `/proc` names the intermediate as parent and the process still runs.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3a006bdd2b29f570aa9ee214c643c076bd143695",
+            "content": "sha256:05f6238fcdf326233093a8c7d642beb3750d61951927593486b64c2a419fbf4b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_pidfd_of"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3a006bdd2b29f570aa9ee214c643c076bd143695",
+            "content": "sha256:b6d9e3befd4f93e89e40bbd44f9fab87d0dfe4787e4d6811d8cd899af4093245",
+            "locator": {
+              "kind": "symbol",
+              "name": "_parent_of"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "9": {
+      "note": "The intermediate gets its byte and is reaped by the deadline; the answer is turned into an identity or `NotRead`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3a006bdd2b29f570aa9ee214c643c076bd143695",
+            "content": "sha256:e8871ee4d1e99f743b7459989766d3f006b13bf13e58f1b2c5e50ea00b2808b7",
+            "locator": {
+              "kind": "symbol",
+              "name": "_release"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3a006bdd2b29f570aa9ee214c643c076bd143695",
+            "content": "sha256:68c0f8949f63a2a6756d6751be56838631a3d1930837a4715b9c9f22053fdc94",
+            "locator": {
+              "kind": "symbol",
+              "name": "_identity_in"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

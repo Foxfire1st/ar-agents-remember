@@ -1,7 +1,7 @@
 {
   "anchor": {
-    "blob": "6b6b5bcc16b8e1f874cae855057079820f53ebaa",
-    "content": "sha256:f32b3efd549abba25e43f589dbe8caee9271856970d93a4f7c8b13bf0067a57a",
+    "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
+    "content": "sha256:3af7c47d0b4a3b09847a34836b9af65fb7ebe5e0e57bd8cd987ea8390dc31003",
     "locator": {
       "kind": "file"
     },
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 5,
+  "revision": 6,
   "schema": "ar-weakness/v1",
   "seen": {
     "role": "worker",
@@ -26,21 +26,14 @@
   "state": "open",
   "statement": "The start of the explainer hands the host no rule that keeps the user's own tool server out, unlike role_start; an explainer on Claude Code loaded the machine's installed tool server and made one call to it.",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "260928-MIK",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-11-30T21:56:49+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
   }
 }

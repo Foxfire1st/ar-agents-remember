@@ -1,0 +1,358 @@
+{
+  "path": "mcp/src/agents_remember/mcp/serving_way.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "73e1f1a835a97a801b6579185f927a4250d5df69",
+        "content": "sha256:120795503c0c40228cd76d540acf0a16452baa2171f01a3bee9f4b3914413ea9",
+        "locator": {
+          "kind": "symbol",
+          "name": "registry_role"
+        }
+      },
+      "id": "RLZ-1VWB9X",
+      "invariant": "INV-KK7SWT",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 9, server_info and the list of running servers",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Maps the declared way to the role under which the process is listed: `mcp`, `mcp-seat` or `mcp-fallback`.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "73e1f1a835a97a801b6579185f927a4250d5df69",
+        "content": "sha256:b4dab543e213e098ae21381df7d71eb31064e63992cbfaf670d4d928da2cf5c8",
+        "locator": {
+          "kind": "symbol",
+          "name": "ServingWay"
+        }
+      },
+      "id": "RLZ-25XFFK",
+      "invariant": "INV-VC01NK",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 11",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Gives every process the way `own server` until it declares another, so a plain server reports and registers as before.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "73e1f1a835a97a801b6579185f927a4250d5df69",
+        "content": "sha256:3096303825d7bd32d545efb135ad7dea56776e543b7f23fa828ac52049ecd0de",
+        "locator": {
+          "kind": "symbol",
+          "name": "serving_way_payload"
+        }
+      },
+      "id": "RLZ-H10X1V",
+      "invariant": "INV-MP02G2",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 5, the reason",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Builds the `serving` field from the declared way: `pid`, `way`, and the reason, socket and session count that apply to it.",
+      "role": "presentation"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "The module names the three ways and states that the process declares its way once before it serves.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "73e1f1a835a97a801b6579185f927a4250d5df69",
+            "content": "sha256:552c96b2dce9006d5abfe51396965480afc0f6e705ee3bdd294c52480450e8ad",
+            "locator": {
+              "end": 12,
+              "kind": "line_range",
+              "start": 1
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "10": {
+      "note": "The stale-build refusal advises a seat server's thread to reconnect or reload the seat.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8da598ea3b622a7f2e7c2879a644547165a4eabd",
+            "content": "sha256:3ff589402a9748a1d7306cae9ceb5ae4b37e2e39435f0b193fa33ccaadc07747",
+            "locator": {
+              "kind": "symbol",
+              "name": "stale_build_refusal"
+            },
+            "path": "mcp/src/agents_remember/mcp/build_staleness.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "11": {
+      "note": "The test support resets the declared way between test modules.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
+            "content": "sha256:99b67901b2de2ec7b7cb2ac3e22cde59e244bb06863550b65fa0ea0e210af9d6",
+            "locator": {
+              "kind": "symbol",
+              "name": "_declare_default_serving_way"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9766b392254a21e6f99cc164418e8f7772e5750b",
+            "content": "sha256:0f1e29d36f73b72013d3bbcd573b60475e7eb6a85d4dc820e187e20d194d1134",
+            "locator": {
+              "end": 325,
+              "kind": "line_range",
+              "start": 320
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "12": {
+      "note": "The forwarder loads five files by path, none of them this module, and cuts a fallback's reason to its own `REASON_CHARACTERS` of 400 before it passes the reason on.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:1063de7b6feb779a91b0d97fc02f614b61b9716b00a9d4d9cf2aa77241cba592",
+            "locator": {
+              "kind": "symbol",
+              "name": "REASON_CHARACTERS"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat/forwarder.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:64415c664b30ed9e57aaec51ad7e7586a10f64fca88d1861a77c4c80e9de311e",
+            "locator": {
+              "kind": "symbol",
+              "name": "fall_back"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat/forwarder.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:3a9ae342701ce050f76a4d04a631966d41371408a28afd4cff9486043130bc10",
+            "locator": {
+              "end": 50,
+              "kind": "line_range",
+              "start": 46
+            },
+            "path": "mcp/src/agents_remember/mcp/seat/forwarder.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Each way maps to a registry role, and the reason bound is 400 characters.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "73e1f1a835a97a801b6579185f927a4250d5df69",
+            "content": "sha256:cc7d965b1d52ae1d2853a0c1067260f869968aba1db74056ef115628e909ff8c",
+            "locator": {
+              "kind": "symbol",
+              "name": "REGISTRY_ROLES"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "73e1f1a835a97a801b6579185f927a4250d5df69",
+            "content": "sha256:1063de7b6feb779a91b0d97fc02f614b61b9716b00a9d4d9cf2aa77241cba592",
+            "locator": {
+              "kind": "symbol",
+              "name": "REASON_CHARACTERS"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "The way value carries a reason, a socket and a session counter, and the process default is the own-server way.\n\nAnchor: `_declared`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "73e1f1a835a97a801b6579185f927a4250d5df69",
+            "content": "sha256:b4dab543e213e098ae21381df7d71eb31064e63992cbfaf670d4d928da2cf5c8",
+            "locator": {
+              "kind": "symbol",
+              "name": "ServingWay"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "73e1f1a835a97a801b6579185f927a4250d5df69",
+            "content": "sha256:386b9322c8cfc21d2c941698e594dc484eeaba05d1c4f57dec9694188d170d17",
+            "locator": {
+              "end": 51,
+              "kind": "line_range",
+              "start": 51
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "One writer and one reader hold the declared way; the registry role follows it.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "73e1f1a835a97a801b6579185f927a4250d5df69",
+            "content": "sha256:62fdd3376d64e191ce99381c1404b5d01bf78d743712e391946c11ffbe0855d1",
+            "locator": {
+              "kind": "symbol",
+              "name": "declare_serving_way"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "73e1f1a835a97a801b6579185f927a4250d5df69",
+            "content": "sha256:120795503c0c40228cd76d540acf0a16452baa2171f01a3bee9f4b3914413ea9",
+            "locator": {
+              "kind": "symbol",
+              "name": "registry_role"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "The payload gives way, pid, reason, socket and the live session count.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "73e1f1a835a97a801b6579185f927a4250d5df69",
+            "content": "sha256:3096303825d7bd32d545efb135ad7dea56776e543b7f23fa828ac52049ecd0de",
+            "locator": {
+              "kind": "symbol",
+              "name": "serving_way_payload"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "6": {
+      "note": "The way names, the three roles and the payload's shape are defined in the models.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f4d6d6f8c5f67265ac95a022b61b1f9c78be545a",
+            "content": "sha256:8b14bb8c44fbc42d8a4fd8024e1384a89cd7ab72603531ff4aea137198728107",
+            "locator": {
+              "kind": "symbol",
+              "name": "ServingWayPayload"
+            },
+            "path": "mcp/src/agents_remember/models/core.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f4d6d6f8c5f67265ac95a022b61b1f9c78be545a",
+            "content": "sha256:ccbb38ec23fe3e8e139e903cfa26b20bca2fd2463c3d9548c13d4796a893754f",
+            "locator": {
+              "kind": "symbol",
+              "name": "ROLE_SEAT_SERVER"
+            },
+            "path": "mcp/src/agents_remember/models/core.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "7": {
+      "note": "The plain server declares a fallback from its hidden option and registers under the declared role.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
+            "content": "sha256:d7b2502ac42a992b50a0876c71cad65ac4eabfdf971806c67ab93d73a5a0941b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_declare_fallback"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
+            "content": "sha256:5a70eb248e7820b1a6d522d85274913c07f1fb0f50d6a1bbf8fa8163c6fd2501",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_server"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "8": {
+      "note": "A seat server declares its way with socket and session count.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+            "content": "sha256:e876b77fc9399a8123766c94d5b035dffad167d25c29572b8ae5b8c296dd6a23",
+            "locator": {
+              "kind": "symbol",
+              "name": "_serve"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat_server.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "9": {
+      "note": "Every `server_info` answer carries the `serving` field.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "106ff84b2ee4e38d557e9ec6470199afc8822dc9",
+            "content": "sha256:5ad6064d4d161101dd9479535925254e15c5c6219137db5ffa842a6258798291",
+            "locator": {
+              "kind": "symbol",
+              "name": "server_info_payload"
+            },
+            "path": "mcp/src/agents_remember/mcp/tools/core.py"
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

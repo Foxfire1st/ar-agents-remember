@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "a449006453aa3f03806efc553240200f6daa7482",
-    "commit": "757ddbffc0020237d662492f47e4986585e8667f",
+    "codeTree": "94f115b3692a1d775ccb4c815b452961df1606b9",
+    "commit": "2a7ee4d8a89ae6015421b5995d00a97fc8d7de66",
     "role": "curator",
-    "statement": "Audited docs/reference/runtime-layout.md at this leaf's candidate: the layout still describes the same files, and the first host block is now attributed to the Bootstrap start.",
-    "task": "261130-FEA-L1",
+    "statement": "docs/reference/runtime-layout.md holds at code 2a7ee4d8 with this leaf's change (tree 94f115b3): it attributes the host block to the first Bootstrap start, as 261130-FEA-L1 confirmed, and seat-serving.jsonl, the detached binding record of a seat server and the forwarder's own record, the stale seat-server remedy and every file of the socket folder match the code that writes them.",
+    "task": "261112-BUG-L14",
     "uncommitted": true
   },
   "document": "docs/reference/runtime-layout.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 20,
+  "revision": 21,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -86,7 +86,7 @@
       "path": "mcp/src/agents_remember/benchmarks/runner_modules/workspace.py"
     },
     {
-      "blob": "1163730323bb54006aede86eb251a53e97a8ecc5",
+      "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
       "kind": "file",
       "path": "mcp/src/agents_remember/serving/build_currentness.py"
     },
@@ -145,20 +145,225 @@
       "blob": "32df1de5d5f62dedd027b42ba665f93ab5a36bd6",
       "kind": "file",
       "path": "mcp/src/agents_remember/memory_quality/style/citations/language_cache.py"
+    },
+    {
+      "anchor": {
+        "blob": "a9c6302fb43aa8731a15993cd5a7b456fbc6e0eb",
+        "content": "sha256:e5e18b330064cd23afb7b2b7e1fb5cd27325781ee20e34de04b85a9977df5e96",
+        "locator": {
+          "kind": "symbol",
+          "name": "record_seat_serving"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat_serving_record.py"
+      },
+      "heading": "The coordination root",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "a9c6302fb43aa8731a15993cd5a7b456fbc6e0eb",
+        "content": "sha256:afd6b661588a9ce971ff342c6ce87de056e81c0b47198a2e3d2e3112d3321bef",
+        "locator": {
+          "kind": "symbol",
+          "name": "KEPT_LINES"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat_serving_record.py"
+      },
+      "heading": "The coordination root",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
+        "content": "sha256:086a5f47f45d023905aaeabf49d2317f4602af5b73f3870cbc36b2b91150ad99",
+        "locator": {
+          "kind": "symbol",
+          "name": "_REMEDIES"
+        },
+        "path": "mcp/src/agents_remember/serving/build_currentness.py"
+      },
+      "heading": "What `runtime_install` writes, removes and leaves",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+        "content": "sha256:7d29983eb0be0083aec6fe3051acd5d1199012885099b8d7c49f0bb54cb7e4a1",
+        "locator": {
+          "kind": "symbol",
+          "name": "socket_folder"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/place.py"
+      },
+      "heading": "The socket folder of the seat servers",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+        "content": "sha256:e9b1ccb49e51582fa55eddaa76c2187d8f9fe10c16f375330abe3afe22fd3e23",
+        "locator": {
+          "kind": "symbol",
+          "name": "folder_candidates"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/place.py"
+      },
+      "heading": "The socket folder of the seat servers",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+        "content": "sha256:51d3c2c4f5577d1f1f855574fac6ee8968cfd014d42df06f55c52f6e2b756223",
+        "locator": {
+          "kind": "symbol",
+          "name": "socket_path"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/place.py"
+      },
+      "heading": "The socket folder of the seat servers",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+        "content": "sha256:70885692f4176ee267f31186e4fb9d447b6ef37d40ca0308b8bd156eec6d6558",
+        "locator": {
+          "kind": "symbol",
+          "name": "seat_key"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/place.py"
+      },
+      "heading": "The socket folder of the seat servers",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+        "content": "sha256:987511fa7a06c89c5e9b61aaccfcb100eb86c72dc3a3550bf027cbb611be558b",
+        "locator": {
+          "kind": "symbol",
+          "name": "build_key"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/place.py"
+      },
+      "heading": "The socket folder of the seat servers",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "73a78f541223156c93b82a3cb96cb9ad6f5e7a3b",
+        "content": "sha256:7d5b607878770d63e1fef338c968f41c966873fb11d1aaee1a13518e6f9ef876",
+        "locator": {
+          "kind": "symbol",
+          "name": "publish"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/serve.py"
+      },
+      "heading": "The socket folder of the seat servers",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "73a78f541223156c93b82a3cb96cb9ad6f5e7a3b",
+        "content": "sha256:53ae9e73e08af1fbab84acc1e69debac416a32d348b0d7dfb1861f41794fdc10",
+        "locator": {
+          "kind": "symbol",
+          "name": "Published.leave"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/serve.py"
+      },
+      "heading": "The socket folder of the seat servers",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "73a78f541223156c93b82a3cb96cb9ad6f5e7a3b",
+        "content": "sha256:253c0ed92662a9aeb4ba648d284ad02e74f3613105bcc19fe416ab6ed9aa20a3",
+        "locator": {
+          "kind": "symbol",
+          "name": "Published.remove_log"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/serve.py"
+      },
+      "heading": "The socket folder of the seat servers",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+        "content": "sha256:16d68317c9774141a0eb13caec9f9590dc558c5587f9c4822276fedc142e3612",
+        "locator": {
+          "kind": "symbol",
+          "name": "_bound_log"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat_server.py"
+      },
+      "heading": "The socket folder of the seat servers",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+        "content": "sha256:52e903f60f7c8ebf59918c67c1828a99c7c31e56b549bdf080e4da895fdff616",
+        "locator": {
+          "kind": "symbol",
+          "name": "open_lock"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/place.py"
+      },
+      "heading": "The socket folder of the seat servers",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+        "content": "sha256:73dccdc2894a95155502ddf4a21338f08e468d8a49d381fdd9bd4dc00d6db0c9",
+        "locator": {
+          "kind": "symbol",
+          "name": "keep_tail"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/place.py"
+      },
+      "heading": "The socket folder of the seat servers",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+        "content": "sha256:9788cdb26f227e996b6223b6728e6a26a1c6a4fb67c0f274491c655b22824c57",
+        "locator": {
+          "kind": "symbol",
+          "name": "sweep"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/place.py"
+      },
+      "heading": "The socket folder of the seat servers",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+        "content": "sha256:914815890319c1f2684536a74fa6faf4dc6b12c1bbe62f1d7d1736ef52090adf",
+        "locator": {
+          "kind": "symbol",
+          "name": "other_folder"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/place.py"
+      },
+      "heading": "The socket folder of the seat servers",
+      "kind": "anchor"
     }
   ],
   "writer": {
-    "at": "2026-11-30T22:26:17+01:00",
+    "at": "2026-12-01T04:46:27+01:00",
     "by": "agent",
-    "effort": "unknown",
-    "harness": "hermes",
-    "leaf": "261130-FEA-L1",
-    "model": "opencode-go:deepseek-v4.1-flash",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
     "role": "curator",
-    "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
-    "task": "261130-FEA",
-    "unknown": {
-      "effort": "the launch receipt does not hold the effort"
-    }
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
   }
 }

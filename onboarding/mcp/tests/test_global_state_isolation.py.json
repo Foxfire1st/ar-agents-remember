@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "b93b10d016051e8c4751a37a691a0581be2bd7c4",
+        "blob": "103477404f6c9c43191a259e1d5beb974a93ec71",
         "content": "sha256:3f266394d747702cf5fca9a16837a3bd874dfdc8772be3c7aea06f6c9d3ff525",
         "locator": {
           "kind": "symbol",
@@ -26,8 +26,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b93b10d016051e8c4751a37a691a0581be2bd7c4",
-            "content": "sha256:321672cc59f350d2dc471e4de17cdd48a782af9b0b9f0f413a9cd117d4ea008b",
+            "blob": "103477404f6c9c43191a259e1d5beb974a93ec71",
+            "content": "sha256:1467dc0b0ecdd9a2f64824c2fe0cd26e3a03f866a5aac4b1fba2b75aa54a42ac",
             "locator": {
               "kind": "file"
             }
@@ -41,8 +41,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b93b10d016051e8c4751a37a691a0581be2bd7c4",
-            "content": "sha256:321672cc59f350d2dc471e4de17cdd48a782af9b0b9f0f413a9cd117d4ea008b",
+            "blob": "103477404f6c9c43191a259e1d5beb974a93ec71",
+            "content": "sha256:1467dc0b0ecdd9a2f64824c2fe0cd26e3a03f866a5aac4b1fba2b75aa54a42ac",
             "locator": {
               "kind": "file"
             }
@@ -56,7 +56,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b93b10d016051e8c4751a37a691a0581be2bd7c4",
+            "blob": "103477404f6c9c43191a259e1d5beb974a93ec71",
             "content": "sha256:b3a7b23a9d262802fb2c300d441ec0fb5b1e1606eb79d80ab83fc9f16c2ce008",
             "locator": {
               "kind": "symbol",
@@ -72,7 +72,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b93b10d016051e8c4751a37a691a0581be2bd7c4",
+            "blob": "103477404f6c9c43191a259e1d5beb974a93ec71",
             "content": "sha256:3f266394d747702cf5fca9a16837a3bd874dfdc8772be3c7aea06f6c9d3ff525",
             "locator": {
               "kind": "symbol",
@@ -88,10 +88,96 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b93b10d016051e8c4751a37a691a0581be2bd7c4",
-            "content": "sha256:321672cc59f350d2dc471e4de17cdd48a782af9b0b9f0f413a9cd117d4ea008b",
+            "blob": "103477404f6c9c43191a259e1d5beb974a93ec71",
+            "content": "sha256:1467dc0b0ecdd9a2f64824c2fe0cd26e3a03f866a5aac4b1fba2b75aa54a42ac",
             "locator": {
               "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "6": {
+      "note": "The handed-over-children row is checked with exact non-blocking child waits: the reaped child and an id that is not this process's child leave, and the pending child stays in the same set.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "103477404f6c9c43191a259e1d5beb974a93ec71",
+            "content": "sha256:b6d01a5bb2098fb565addc127c837a6973405f538a70f3d813695fefb8530de8",
+            "locator": {
+              "kind": "symbol",
+              "name": "_ExactChildWaits"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "103477404f6c9c43191a259e1d5beb974a93ec71",
+            "content": "sha256:170c31b1dbbf14f090653bfdfd783ba36498e616dd997237aa4a3cf8f78a79ed",
+            "locator": {
+              "kind": "symbol",
+              "name": "_assert_handed_over_cleanup"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "7": {
+      "note": "The serving-way row replaces a declared seat server way with a fresh default way.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "103477404f6c9c43191a259e1d5beb974a93ec71",
+            "content": "sha256:5e9d3116bba699186e792dd4f122b5d0624da95aeee8786c54770a2bb6686236",
+            "locator": {
+              "kind": "symbol",
+              "name": "_assert_serving_way_cleanup"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "8": {
+      "note": "The reset-row proof patches the register's `os` with the exact child waits while every loaded reset row runs.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "103477404f6c9c43191a259e1d5beb974a93ec71",
+            "content": "sha256:c2ac0bb8c5f5796a984079e8f107e1bac55d4ef4d6d5e6d2e5a2ebe75541efea",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_every_reset_row_runs_its_declared_cleanup_for_a_loaded_owner"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "9": {
+      "note": "The background-pool row makes one draining shutdown call and clears the executor.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "103477404f6c9c43191a259e1d5beb974a93ec71",
+            "content": "sha256:fc5d49599fdfec7764a64fda79d2657dca19b7a28618ff84f1e5909b760244de",
+            "locator": {
+              "kind": "symbol",
+              "name": "_owned_background_pool"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "103477404f6c9c43191a259e1d5beb974a93ec71",
+            "content": "sha256:ed27185ecfb755d0f3d6b7c962941893fa3dfadf5a2765e829fdf52d1a75923c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_assert_cleanup"
             }
           },
           "kind": "test"

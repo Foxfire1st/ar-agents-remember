@@ -3,7 +3,24 @@
   "proves": [
     {
       "anchor": {
-        "blob": "b2e6064586904f430fbe530dd7f0ba4e7d6e2a42",
+        "blob": "65fedb9ad16580fb969412a06c95d0d0d580d715",
+        "content": "sha256:6bf0f4fead7963c2f486e14a5453b4fc90f01b67e0dbacffb0e992e4c7a1af61",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_detached_binding_record_serialization_keeps_plain_json_compatible"
+        }
+      },
+      "facet": "A plain record's JSON has no detached key and reads back detached false; a detached record writes and reads back detached true.",
+      "id": "PRF-9T6HAM",
+      "invariant": "INV-BT54AJ",
+      "origin": {
+        "handoffEntry": "bab8f008 (c) 2, detached seat-server binding records",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "65fedb9ad16580fb969412a06c95d0d0d580d715",
         "content": "sha256:666056fc18e76f02ddc99040f14196fc971315c58ed6078986417543f88bea55",
         "locator": {
           "kind": "symbol",
@@ -20,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "b2e6064586904f430fbe530dd7f0ba4e7d6e2a42",
+        "blob": "65fedb9ad16580fb969412a06c95d0d0d580d715",
         "content": "sha256:6a84bddb7b84d88c9e83a61a988ccbeabfb7a4931e8956d4d46a781f82258c0e",
         "locator": {
           "kind": "symbol",
@@ -37,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "b2e6064586904f430fbe530dd7f0ba4e7d6e2a42",
+        "blob": "65fedb9ad16580fb969412a06c95d0d0d580d715",
         "content": "sha256:e6530dc03cd7aba18c5d9b64c780937ed4355103ae78f270e7487cb79101c92f",
         "locator": {
           "kind": "symbol",
@@ -54,7 +71,24 @@
     },
     {
       "anchor": {
-        "blob": "b2e6064586904f430fbe530dd7f0ba4e7d6e2a42",
+        "blob": "65fedb9ad16580fb969412a06c95d0d0d580d715",
+        "content": "sha256:9a206bbf0d2ae27173692d99bb23cd0425852b2a1830fa0f3780f88ac54f42e7",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_harness_root_pids_excludes_seat_forwarder_and_detached_serve_processes"
+        }
+      },
+      "facet": "With the product's own command lines, a forwarder whose parent lacks the seat's variable and seat servers under PID 1 and under a subreaper are left out of the harness roots, and each becomes a root when its marker is taken away.",
+      "id": "PRF-RZZBJH",
+      "invariant": "INV-ET2ZX0",
+      "origin": {
+        "handoffEntry": "bab8f008 (a), harness roots exclude the product's tool-server processes",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "65fedb9ad16580fb969412a06c95d0d0d580d715",
         "content": "sha256:70d900a5b404681059c74aa791621fe8424194f2078dcc56b7a4881082e117d9",
         "locator": {
           "kind": "symbol",
@@ -77,7 +111,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b2e6064586904f430fbe530dd7f0ba4e7d6e2a42",
+            "blob": "65fedb9ad16580fb969412a06c95d0d0d580d715",
             "content": "sha256:6a84bddb7b84d88c9e83a61a988ccbeabfb7a4931e8956d4d46a781f82258c0e",
             "locator": {
               "kind": "symbol",
@@ -93,7 +127,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b2e6064586904f430fbe530dd7f0ba4e7d6e2a42",
+            "blob": "65fedb9ad16580fb969412a06c95d0d0d580d715",
             "content": "sha256:666056fc18e76f02ddc99040f14196fc971315c58ed6078986417543f88bea55",
             "locator": {
               "kind": "symbol",
@@ -104,7 +138,7 @@
         },
         {
           "anchor": {
-            "blob": "b2e6064586904f430fbe530dd7f0ba4e7d6e2a42",
+            "blob": "65fedb9ad16580fb969412a06c95d0d0d580d715",
             "content": "sha256:92962ab1766a4a8de0f35e2946162e72a456c857155e96b28d0044972169b112",
             "locator": {
               "kind": "symbol",
@@ -115,7 +149,7 @@
         },
         {
           "anchor": {
-            "blob": "b2e6064586904f430fbe530dd7f0ba4e7d6e2a42",
+            "blob": "65fedb9ad16580fb969412a06c95d0d0d580d715",
             "content": "sha256:e6530dc03cd7aba18c5d9b64c780937ed4355103ae78f270e7487cb79101c92f",
             "locator": {
               "kind": "symbol",
@@ -131,7 +165,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b2e6064586904f430fbe530dd7f0ba4e7d6e2a42",
+            "blob": "65fedb9ad16580fb969412a06c95d0d0d580d715",
             "content": "sha256:70d900a5b404681059c74aa791621fe8424194f2078dcc56b7a4881082e117d9",
             "locator": {
               "kind": "symbol",
@@ -142,7 +176,7 @@
         },
         {
           "anchor": {
-            "blob": "b2e6064586904f430fbe530dd7f0ba4e7d6e2a42",
+            "blob": "65fedb9ad16580fb969412a06c95d0d0d580d715",
             "content": "sha256:d3bdaed122f6414ac6dc1cc3f01094c2cea0888b64028e78edba3aebef552ab7",
             "locator": {
               "kind": "symbol",
@@ -158,7 +192,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b2e6064586904f430fbe530dd7f0ba4e7d6e2a42",
+            "blob": "65fedb9ad16580fb969412a06c95d0d0d580d715",
             "content": "sha256:8fb9e9f4c70a7475727c146246c443301878d8ee829a66a2731e26b550e0a873",
             "locator": {
               "kind": "symbol",
@@ -169,11 +203,43 @@
         },
         {
           "anchor": {
-            "blob": "b2e6064586904f430fbe530dd7f0ba4e7d6e2a42",
+            "blob": "65fedb9ad16580fb969412a06c95d0d0d580d715",
             "content": "sha256:26a5b4eaeedccd47c5afd9da3ce90ec0f909357ad65308f262c3956b49227162",
             "locator": {
               "kind": "symbol",
               "name": "test_harness_root_pids_absent_proc_and_synthetic_proc_filtering"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "5": {
+      "note": "The forwarder and the detached seat servers, reparented to PID 1 or a `systemd --user` subreaper, are left out of the harness roots by their markers, and each would be a root without its marker.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "65fedb9ad16580fb969412a06c95d0d0d580d715",
+            "content": "sha256:9a206bbf0d2ae27173692d99bb23cd0425852b2a1830fa0f3780f88ac54f42e7",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_harness_root_pids_excludes_seat_forwarder_and_detached_serve_processes"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "6": {
+      "note": "A plain record leaves out `detached` and a seat server's record says `detached: true`, and each reads back with that value.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "65fedb9ad16580fb969412a06c95d0d0d580d715",
+            "content": "sha256:6bf0f4fead7963c2f486e14a5453b4fc90f01b67e0dbacffb0e992e4c7a1af61",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_detached_binding_record_serialization_keeps_plain_json_compatible"
             }
           },
           "kind": "test"

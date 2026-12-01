@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "043f2fa321fe1807f65cb76d2a49e23887f3e9be",
+        "blob": "81ec61e238a2e8e9d9b7fb98fa85bba3068040a4",
         "content": "sha256:79eed616551e01614386dbb8a4a520173c0ab497f4b90b1c5e4fde40c80be8ea",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "043f2fa321fe1807f65cb76d2a49e23887f3e9be",
+        "blob": "81ec61e238a2e8e9d9b7fb98fa85bba3068040a4",
         "content": "sha256:a1728df0ad659922a6e83babf6b38fba339cd29a309fd3d3aa0393ed8fe9d173",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,24 @@
     },
     {
       "anchor": {
-        "blob": "043f2fa321fe1807f65cb76d2a49e23887f3e9be",
+        "blob": "81ec61e238a2e8e9d9b7fb98fa85bba3068040a4",
+        "content": "sha256:a010c53b4ec1dd4dfa0e12c77d956cb616e177a248164672e45e4b0925a0ba5e",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_seat_is_created_with_the_capsule_and_no_first_prompt"
+        }
+      },
+      "facet": "A created explainer seat's provenance names the forwarder command.",
+      "id": "PRF-H9YSAK",
+      "invariant": "INV-2CGGW5",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 9, the receipts",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "81ec61e238a2e8e9d9b7fb98fa85bba3068040a4",
         "content": "sha256:c0814aa6b2dc5cd9069d375e1720e3ae9953b5a7158eb7e97189aacec73b3467",
         "locator": {
           "kind": "symbol",
@@ -54,7 +71,24 @@
     },
     {
       "anchor": {
-        "blob": "043f2fa321fe1807f65cb76d2a49e23887f3e9be",
+        "blob": "81ec61e238a2e8e9d9b7fb98fa85bba3068040a4",
+        "content": "sha256:a010c53b4ec1dd4dfa0e12c77d956cb616e177a248164672e45e4b0925a0ba5e",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_seat_is_created_with_the_capsule_and_no_first_prompt"
+        }
+      },
+      "facet": "The created explainer seat's definition runs this build's forwarder with `-I -S` and `--seat` set to the explainer's own agent id.",
+      "id": "PRF-KWN9TQ",
+      "invariant": "INV-VXWT7K",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 10, the explainer seat",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "81ec61e238a2e8e9d9b7fb98fa85bba3068040a4",
         "content": "sha256:54ad25438155a8811374bf50638a5b9b379b41f033598f1478465f876bc15b60",
         "locator": {
           "kind": "symbol",
@@ -71,7 +105,7 @@
     },
     {
       "anchor": {
-        "blob": "043f2fa321fe1807f65cb76d2a49e23887f3e9be",
+        "blob": "81ec61e238a2e8e9d9b7fb98fa85bba3068040a4",
         "content": "sha256:2a32a67a97dd5f10e473502120eae9ff52e9ccf4141eb253969f2dda96487d48",
         "locator": {
           "kind": "symbol",
@@ -88,7 +122,7 @@
     },
     {
       "anchor": {
-        "blob": "043f2fa321fe1807f65cb76d2a49e23887f3e9be",
+        "blob": "81ec61e238a2e8e9d9b7fb98fa85bba3068040a4",
         "content": "sha256:fc46c2a1810f4dcca0f8e000760e7ddd8a3c98eb48a69a3876d424e237e4a069",
         "locator": {
           "kind": "symbol",
@@ -105,7 +139,7 @@
     },
     {
       "anchor": {
-        "blob": "043f2fa321fe1807f65cb76d2a49e23887f3e9be",
+        "blob": "81ec61e238a2e8e9d9b7fb98fa85bba3068040a4",
         "content": "sha256:6ca1b39639c53c08ffa3877f362265824430318f6ef79c1cee2378483d333005",
         "locator": {
           "kind": "symbol",
@@ -128,12 +162,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "043f2fa321fe1807f65cb76d2a49e23887f3e9be",
-            "content": "sha256:806c45493bacbf420bba47f97bf25cb6003d7906be4a9a94fbf2a6ec1b2895c9",
+            "blob": "81ec61e238a2e8e9d9b7fb98fa85bba3068040a4",
+            "content": "sha256:a010c53b4ec1dd4dfa0e12c77d956cb616e177a248164672e45e4b0925a0ba5e",
             "locator": {
-              "end": 239,
-              "kind": "line_range",
-              "start": 196
+              "kind": "symbol",
+              "name": "test_the_seat_is_created_with_the_capsule_and_no_first_prompt"
             }
           },
           "kind": "test"
@@ -145,12 +178,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "043f2fa321fe1807f65cb76d2a49e23887f3e9be",
-            "content": "sha256:f8946e6b5d4c1f9500e0e367e3127eb1b79af72d81d49acb669eb914b6de309b",
+            "blob": "81ec61e238a2e8e9d9b7fb98fa85bba3068040a4",
+            "content": "sha256:fc46c2a1810f4dcca0f8e000760e7ddd8a3c98eb48a69a3876d424e237e4a069",
             "locator": {
-              "end": 542,
-              "kind": "line_range",
-              "start": 497
+              "kind": "symbol",
+              "name": "test_the_explainer_records_a_differing_host_mode_apart_from_the_request"
             }
           },
           "kind": "test"
@@ -162,12 +194,28 @@
       "targets": [
         {
           "anchor": {
-            "blob": "043f2fa321fe1807f65cb76d2a49e23887f3e9be",
+            "blob": "81ec61e238a2e8e9d9b7fb98fa85bba3068040a4",
             "content": "sha256:79eed616551e01614386dbb8a4a520173c0ab497f4b90b1c5e4fde40c80be8ea",
             "locator": {
-              "end": 585,
+              "kind": "symbol",
+              "name": "test_the_explainer_records_an_absent_host_mode_as_absent"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "12": {
+      "note": "The created seat's tool server is this build's forwarder with the seat's agent id as `--seat`, and its provenance names that command and `plannedServing` `seat server`.\n\nAnchor: `forwarder_file`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "81ec61e238a2e8e9d9b7fb98fa85bba3068040a4",
+            "content": "sha256:342b12181a3765fe5ac5ecbb594574e042ec78ee37f6a3e6365de965bddc351c",
+            "locator": {
+              "end": 246,
               "kind": "line_range",
-              "start": 543
+              "start": 235
             }
           },
           "kind": "test"
@@ -179,7 +227,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "043f2fa321fe1807f65cb76d2a49e23887f3e9be",
+            "blob": "81ec61e238a2e8e9d9b7fb98fa85bba3068040a4",
             "content": "sha256:2a32a67a97dd5f10e473502120eae9ff52e9ccf4141eb253969f2dda96487d48",
             "locator": {
               "kind": "symbol",
@@ -195,12 +243,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "043f2fa321fe1807f65cb76d2a49e23887f3e9be",
-            "content": "sha256:3a0c86d2bcf485900c7b00d80913123a80335e48a10af80758165d2dde7e0063",
+            "blob": "81ec61e238a2e8e9d9b7fb98fa85bba3068040a4",
+            "content": "sha256:a03f74b56879a35cf511b8a80d63349b4b54ff9560dcaf72c51ffbf55f5ed1a3",
             "locator": {
-              "end": 495,
-              "kind": "line_range",
-              "start": 430
+              "kind": "symbol",
+              "name": "test_the_settings_role_owns_the_seats_model_effort_and_mode"
             }
           },
           "kind": "test"
@@ -212,12 +259,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "043f2fa321fe1807f65cb76d2a49e23887f3e9be",
+            "blob": "81ec61e238a2e8e9d9b7fb98fa85bba3068040a4",
             "content": "sha256:a1728df0ad659922a6e83babf6b38fba339cd29a309fd3d3aa0393ed8fe9d173",
             "locator": {
-              "end": 1135,
-              "kind": "line_range",
-              "start": 1057
+              "kind": "symbol",
+              "name": "test_a_cancel_targets_the_exact_seat_and_request_and_closes_the_pending_decision"
             }
           },
           "kind": "test"
@@ -229,7 +275,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "043f2fa321fe1807f65cb76d2a49e23887f3e9be",
+            "blob": "81ec61e238a2e8e9d9b7fb98fa85bba3068040a4",
             "content": "sha256:54ad25438155a8811374bf50638a5b9b379b41f033598f1478465f876bc15b60",
             "locator": {
               "kind": "symbol",
@@ -245,12 +291,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "043f2fa321fe1807f65cb76d2a49e23887f3e9be",
-            "content": "sha256:ad3a4a473312f82d01d5ac34e89dbf810b07c52ccf0ff9fac9b1e9ca612c2fd1",
+            "blob": "81ec61e238a2e8e9d9b7fb98fa85bba3068040a4",
+            "content": "sha256:c0814aa6b2dc5cd9069d375e1720e3ae9953b5a7158eb7e97189aacec73b3467",
             "locator": {
-              "end": 279,
-              "kind": "line_range",
-              "start": 242
+              "kind": "symbol",
+              "name": "test_the_policy_is_a_task_agents_with_the_four_tools_granted"
             }
           },
           "kind": "test"
@@ -262,7 +307,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "043f2fa321fe1807f65cb76d2a49e23887f3e9be",
+            "blob": "81ec61e238a2e8e9d9b7fb98fa85bba3068040a4",
             "content": "sha256:5589a062a0131069d27a1db2b7237611c1b4fb83ea41289d1ab023986803ff38",
             "locator": {
               "kind": "symbol",

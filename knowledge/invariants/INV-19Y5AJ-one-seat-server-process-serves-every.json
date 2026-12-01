@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Realized in the seat server's accept loop and framing and in the server's session and dispatch; it prevents writers of two sessions of one seat from running at the same moment, and prevents the socket from refusing a frame the plain server accepts."
+  },
+  "applicability": "Every connection a seat server accepts on its socket from a forwarder of its protocol.",
+  "conditions": [
+    "The connection's peer has sent the forwarder's hello."
+  ],
+  "exclusions": [
+    "Threads served by a fallback, whose full server has its own instance and lock.",
+    "Writers in other processes, such as a seat server of another build, which this lock does not order."
+  ],
+  "id": "INV-19Y5AJ",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_seat_server_sessions.py::SeatServerSessionTests::test_writers_of_two_sessions_share_the_lock_and_run_one_at_a_time; mcp/tests/test_seat_forwarder_processes.py::test_twenty_threads_that_start_at_once_share_one_server; mcp/tests/test_seat_server_sessions.py::SeatFrameTests::test_the_seats_socket_hands_the_session_what_plain_stdio_hands_it"
+      ],
+      "path": "l14-v2-curation"
+    },
+    "handoffEntry": "BUG-R14@v2 rule 3, one instance",
+    "leaf": "261112-BUG-L14",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "One seat server process serves every connection of its seat with one server instance, one tool session per connection, so the lock that keeps heavy writers one at a time is shared by all sessions of the seat. Each session reads its frames as the plain server reads its standard input: a whole line of any length, decoded as UTF-8 with what is not UTF-8 replaced.",
+  "supersedes": [],
+  "title": "One seat server serves all its seat's sessions on one shared instance",
+  "writer": {
+    "at": "2026-11-30T21:56:49+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Realized across mcp/seat_server.py, mcp/seat/wire.py, mcp/seat/binding.py, mcp/seat/forwarder.py, mcp/server.py and serving/server_bindings.py, and proved by unit, real-process and confirmation tests."
+  },
+  "applicability": "Every seat forwarder that joined a greeted seat server, and every reader of the runtime server-bindings folder.",
+  "conditions": [
+    "The greeting carries the seat server's binding summary: bindingsDir, configPath, bindingState, binding and unreadableReason; a summary without a bindings folder, a settings path or a known state writes nothing.",
+    "The record is written through a temporary file and a rename, refreshed when the session is opened again on a new server, and removed at the forwarder's exit."
+  ],
+  "exclusions": [
+    "A forwarder that falls back before any server greeted it, which writes no record."
+  ],
+  "id": "INV-S2G66K",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_seat_forwarder_parts.py::test_forwarder_binding_registration_writes_refreshes_and_cleans and ::test_a_forwarder_that_falls_back_has_written_no_binding_record (V2-F21 (2): the forwarder's real `main` reaches the fallback with no record written); mcp/tests/test_seat_forwarder_processes.py::test_forwarder_writes_refreshes_and_cleans_binding_record_while_seat_server_marks_detached; mcp/tests/test_launch_seat_server_records.py::TestSeatServerRecords::test_under_roots_detached_records_neither_confirm_nor_count_against_the_seat; live: sandbox757/out/cand/s2/s2.log on F1's tree (bindingConfirmation confirmed through the forwarder record, ancestryChecked true; after the close 9 forwarder records of dead PIDs remained on disk, which live_server_bindings unlinks at its next read)"
+      ],
+      "path": "l14-v2-curation"
+    },
+    "handoffEntry": "bab8f008 (c) 1, the forwarder's binding record",
+    "leaf": "261112-BUG-L14",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "A forwarder takes its seat server's authoritative binding from the greeting and keeps a binding record of its own process, written atomically once a server has greeted it, refreshed when it reopens its session and removed at its exit, so an eager harness's launch is confirmed through the forwarder that the harness started, and a forwarder that falls back, before any server greeted it, has written none; a record left by a forwarder that died is reclaimed by the next reader.",
+  "supersedes": [],
+  "title": "A forwarder keeps a binding record of its own once a seat server greets it",
+  "writer": {
+    "at": "2026-11-30T21:56:49+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
+  }
+}

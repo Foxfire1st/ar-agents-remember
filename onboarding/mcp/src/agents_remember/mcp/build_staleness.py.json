@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "adde5b12a26cb698ccc28c146c1e2bbca612f6fd",
+        "blob": "8da598ea3b622a7f2e7c2879a644547165a4eabd",
         "content": "sha256:358dd07b38962dc95adfc4fc78cd01fc547a12b1d6a3893d54e8281327b8fbc8",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,26 @@
     },
     {
       "anchor": {
-        "blob": "adde5b12a26cb698ccc28c146c1e2bbca612f6fd",
-        "content": "sha256:8be226ecb0c5145c171a2bb83df9d9e3e3b9478277662b37a062534bdc6972c0",
+        "blob": "8da598ea3b622a7f2e7c2879a644547165a4eabd",
+        "content": "sha256:3ff589402a9748a1d7306cae9ceb5ae4b37e2e39435f0b193fa33ccaadc07747",
+        "locator": {
+          "kind": "symbol",
+          "name": "stale_build_refusal"
+        }
+      },
+      "id": "RLZ-MCHDDW",
+      "invariant": "INV-DGTQG6",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 9, the advice to reconnect",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Names the reconnect advice in the refusal of a publishing call when the answering process is a seat server.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "8da598ea3b622a7f2e7c2879a644547165a4eabd",
+        "content": "sha256:3ff589402a9748a1d7306cae9ceb5ae4b37e2e39435f0b193fa33ccaadc07747",
         "locator": {
           "kind": "symbol",
           "name": "stale_build_refusal"
@@ -34,7 +52,7 @@
         "handoffEntry": "MIK-R84@v5 retained v1 rule2 as amended v2/v4",
         "leaf": "260928-MIK-L84"
       },
-      "rationale": "Reports loaded and installed digests plus the restart/reconnect remedy in the refused tool answer.",
+      "rationale": "Reports the loaded and installed digests and the remedy of the process's serving way in the refused tool answer: reconnect the thread or reload the seat on a seat server, restart or reconnect the server otherwise.",
       "role": "unclassified"
     }
   ],
@@ -44,7 +62,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "adde5b12a26cb698ccc28c146c1e2bbca612f6fd",
+            "blob": "8da598ea3b622a7f2e7c2879a644547165a4eabd",
             "content": "sha256:b88ae66acb83e5d5789bcd9cb3c1f4530adffb626106ac55cc54dfc78a2234b9",
             "locator": {
               "kind": "symbol",
@@ -73,17 +91,46 @@
         }
       ]
     },
+    "11": {
+      "note": "A seat server's refusal tells the caller to reconnect the tool server in this thread or reload the seat; every other process's refusal tells it to restart or reconnect this MCP server.\n\nAnchor: `declared_serving_way`; `SEAT_SERVER`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8da598ea3b622a7f2e7c2879a644547165a4eabd",
+            "content": "sha256:aca3caa1814e3e349af2a281b47cadfe7803c39c483dee19f9dc094696a645dd",
+            "locator": {
+              "end": 68,
+              "kind": "line_range",
+              "start": 62
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "8da598ea3b622a7f2e7c2879a644547165a4eabd",
+            "content": "sha256:d43fd2a6fe6d586d97eb4254e341671d85cee04deca1b982ea8aa76c31f58180",
+            "locator": {
+              "end": 78,
+              "kind": "line_range",
+              "start": 74
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
     "2": {
       "note": "An explicit dry run is never a stale-build write.\n\nAnchor: `dry_run`",
       "targets": [
         {
           "anchor": {
-            "blob": "adde5b12a26cb698ccc28c146c1e2bbca612f6fd",
+            "blob": "8da598ea3b622a7f2e7c2879a644547165a4eabd",
             "content": "sha256:7d4e66e2a3ee54bf52ad1d80c48eb58e6344850e10da7f848b689e44d66d9a7c",
             "locator": {
-              "end": 37,
+              "end": 39,
               "kind": "line_range",
-              "start": 36
+              "start": 38
             }
           },
           "kind": "code"
@@ -95,12 +142,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "adde5b12a26cb698ccc28c146c1e2bbca612f6fd",
+            "blob": "8da598ea3b622a7f2e7c2879a644547165a4eabd",
             "content": "sha256:7c4550a3dc84aa4cfb9c8c53543c3e38b6ff035a7d61d37502b56416bd85d4d5",
             "locator": {
-              "end": 39,
+              "end": 41,
               "kind": "line_range",
-              "start": 38
+              "start": 40
             }
           },
           "kind": "code"
@@ -112,12 +159,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "adde5b12a26cb698ccc28c146c1e2bbca612f6fd",
+            "blob": "8da598ea3b622a7f2e7c2879a644547165a4eabd",
             "content": "sha256:fa73c532d16376056360989a1c1db633fc945039fc7207b5cc0f541d35f2f26e",
             "locator": {
-              "end": 41,
+              "end": 43,
               "kind": "line_range",
-              "start": 40
+              "start": 42
             }
           },
           "kind": "code"
@@ -129,12 +176,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "adde5b12a26cb698ccc28c146c1e2bbca612f6fd",
+            "blob": "8da598ea3b622a7f2e7c2879a644547165a4eabd",
             "content": "sha256:6fe7d5a84e0dc67205399f50250c2920362652434005b6b71b32e47946a261fe",
             "locator": {
-              "end": 44,
+              "end": 46,
               "kind": "line_range",
-              "start": 42
+              "start": 44
             }
           },
           "kind": "code"
@@ -146,12 +193,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "adde5b12a26cb698ccc28c146c1e2bbca612f6fd",
+            "blob": "8da598ea3b622a7f2e7c2879a644547165a4eabd",
             "content": "sha256:cb4ec89a2fdddada4276fc27e12343807d35470cced26241ff2752533b9b3125",
             "locator": {
-              "end": 52,
+              "end": 54,
               "kind": "line_range",
-              "start": 45
+              "start": 47
             }
           },
           "kind": "code"
@@ -163,12 +210,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "adde5b12a26cb698ccc28c146c1e2bbca612f6fd",
-            "content": "sha256:8be226ecb0c5145c171a2bb83df9d9e3e3b9478277662b37a062534bdc6972c0",
+            "blob": "8da598ea3b622a7f2e7c2879a644547165a4eabd",
+            "content": "sha256:3ff589402a9748a1d7306cae9ceb5ae4b37e2e39435f0b193fa33ccaadc07747",
             "locator": {
-              "end": 72,
+              "end": 81,
               "kind": "line_range",
-              "start": 56
+              "start": 58
             }
           },
           "kind": "code"
@@ -192,8 +239,8 @@
         },
         {
           "anchor": {
-            "blob": "ddf1bf7088639211a53bc33d73caa92d7c5d1964",
-            "content": "sha256:cacaa21aa7a6bca41c790ff2933137d389c9101e1b339df9e88cdc5bf94a782f",
+            "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
+            "content": "sha256:c22e58fc6e4f274dd9b4cfec0e6e07e344d658f2ae6f4cf82beb099366b677f0",
             "locator": {
               "kind": "symbol",
               "name": "_execute_tool_call"

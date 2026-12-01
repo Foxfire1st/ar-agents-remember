@@ -114,12 +114,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "043f2fa321fe1807f65cb76d2a49e23887f3e9be",
+            "blob": "81ec61e238a2e8e9d9b7fb98fa85bba3068040a4",
             "content": "sha256:5589a062a0131069d27a1db2b7237611c1b4fb83ea41289d1ab023986803ff38",
             "locator": {
-              "end": 342,
+              "end": 349,
               "kind": "line_range",
-              "start": 308
+              "start": 315
             },
             "path": "mcp/tests/test_explainer_host.py"
           },

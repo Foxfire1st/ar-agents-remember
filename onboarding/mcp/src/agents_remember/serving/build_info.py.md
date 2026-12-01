@@ -85,8 +85,8 @@ package-root identity; failure remains omission, never a crash.
 
 ### 260731-EFA-L3 — Both Probes Run On The One Git Runner
 
-This module no longer spawns git itself. cit:([`_git_short_head`], mcp/src/agents_remember/serving/build_info.py:104-118) and `_git_worktree_dirty`
-cit:(["def _git_worktree_dirty("], mcp/src/agents_remember/serving/build_info.py:121-121) each call `run_git` from `agents_remember.kernel.git_command` — the package's single
+This module spawns no git process itself. cit:([`_git_short_head`], mcp/src/agents_remember/serving/build_info.py:76-90) and `_git_worktree_dirty`
+cit:(["def _git_worktree_dirty("], mcp/src/agents_remember/serving/build_info.py:93-93) each call `run_git` from `agents_remember.kernel.git_command` — the package's single
 runner — with the module's own bound:
 
 ```python
@@ -130,9 +130,19 @@ the MCP stdio protocol pipes), and every exception still suppressed to the hones
 
 Resolution combines package version, path-stable Python-source digest, exact interpreter and
 package root, best-effort checkout commit, boot time, and the optional packaged dashboard
-fingerprint into one immutable process stamp. The digest hashes sorted relative `.py` paths and
-bytes while excluding `__pycache__`, so relocating identical source does not change identity and
-changing source does.
+fingerprint into one immutable process stamp. The digest is `runtime_source_digest`, defined in
+`kernel/source_digest.py` and imported here. It hashes a fixed domain prefix and then, for each
+`.py` file in sorted relative-path order, the relative path, the file's length and its bytes. It
+excludes `__pycache__`, does not follow a link to a folder, and gives no digest when no file is found
+or a read fails. So relocating identical source does not change identity and changing source does.
+`resolve_serving_build` calls it without a deadline.
+
+The build identity rule exists once, in that kernel module. The seat forwarder loads the same
+module by its path and computes the identity with it, so a forwarder and a server that read the
+same package name the same build. Other modules import `runtime_source_digest` from this
+module: `serving/build_currentness.py` for the installed digest, and the review prewarm,
+review-side build and reviewer worklist child processes to check that they imported the build the
+process that started them names.
 
 ### Conventions
 
@@ -185,6 +195,11 @@ No relevant external or domain documentation was found for this repository-local
 
 
 - The shared Git runner applies caller-selected bounds and isolated repository environment; both probes here pass their 2s bound as `GitRunnerOptions(timeout=...)`. [10]
+- The stamp's `sourceDigest` is computed by `runtime_source_digest`, imported from the kernel module. [11]
+- The kernel function hashes a domain prefix, then each sorted relative `.py` path, its length and its bytes. It skips `__pycache__` and linked folders and returns no digest for an empty tree or a failed read. [12]
+- The kernel module is the one place of the identity rule, shared by the serving stamp and the seat forwarder. [13]
+- The forwarder loads the kernel module by its path and computes the build identity with it. [14]
+- Other modules import `runtime_source_digest` from this module; the review child processes compare it with the build their starter names. [15]
 
 
 

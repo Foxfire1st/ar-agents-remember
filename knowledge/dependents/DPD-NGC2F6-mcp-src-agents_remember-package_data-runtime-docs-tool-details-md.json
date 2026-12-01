@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "d35efbe2f746a2455624c834e9fc56d8b8229750",
-    "commit": "22bbb3620d00ff4c820d7b89ea1709c4fa2030bb",
+    "codeTree": "94f115b3692a1d775ccb4c815b452961df1606b9",
+    "commit": "2a7ee4d8a89ae6015421b5995d00a97fc8d7de66",
     "role": "curator",
-    "statement": "Audited packaged runtime docs/tool-details.md parity copy at DEP-R05a@v1 candidate d35efbe2f746: matches canonical docs/tool-details.md byte-for-byte after renew-instructions.py; pre-existing Option C held-seat deferral re-deferred onto the new blob.",
-    "task": "261125-DEP-L5",
+    "statement": "The packaged copy of tool-details.md is byte-identical to docs/tool-details.md at code 2a7ee4d8 with this leaf's change (tree 94f115b3) and holds for the same reasons.",
+    "task": "261112-BUG-L14",
     "uncommitted": true
   },
   "deferrals": [
@@ -12,13 +12,13 @@
       "condition": {
         "file": "mcp/src/agents_remember/package_data/runtime/docs/tool-details.md"
       },
-      "createdAt": "2026-11-30T23:13:32.097784Z",
-      "createdByLeaf": "261130-FEA-L1",
-      "fileBlob": "cbc263b0439afd80137561729486b72af55fb240",
-      "id": "DFR-RXEH97",
+      "createdAt": "2026-12-01T03:09:17.686250Z",
+      "createdByLeaf": "261112-BUG-L14",
+      "fileBlob": "fd25cf8a4550f4809eb749187e5660f0c33f81cc",
+      "id": "DFR-QS3CT7",
       "owner": "261112-BUG",
-      "passage": "package_data/runtime/docs/tool-details.md role_start_set ('each exists on the host') and retire_child (omits host-free retirement of uncreated deferred held seats)",
-      "reason": "The line sync moved the packaged runtime docs/tool-details.md; re-defer the known passage onto the current candidate blob without editing it. The prior task's confirmation stands."
+      "passage": "package_data/runtime/docs/tool-details.md role_start_set (lines 499-501: 'each exists on the host') and retire_child (lines 455-480: omits host-free retirement of uncreated deferred held seats)",
+      "reason": "BUG-R14@v2 changes this document for the per-seat tool server only and leaves the deferred passage unedited, so the deferral is re-deferred onto the final candidate's blob without lifting, condition and owner unchanged (Manager ruling for 261112-BUG-L14, 2026-11-30); the passage's line numbers are corrected to the final candidate."
     }
   ],
   "document": "mcp/src/agents_remember/package_data/runtime/docs/tool-details.md",
@@ -31,7 +31,7 @@
     "leaf": "260928-MIK-L188",
     "task": "260928-MIK"
   },
-  "revision": 29,
+  "revision": 30,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -69,12 +69,12 @@
       "revision": 2
     },
     {
-      "blob": "8e5bcccd11db4589ffcdabaa3c9bc264604ad662",
+      "blob": "fd25cf8a4550f4809eb749187e5660f0c33f81cc",
       "kind": "file",
       "path": "docs/tool-details.md"
     },
     {
-      "blob": "63f22fc7b74c34650580e3b87b93c0f953a195b6",
+      "blob": "106ff84b2ee4e38d557e9ec6470199afc8822dc9",
       "kind": "file",
       "path": "mcp/src/agents_remember/mcp/tools/core.py"
     },
@@ -104,7 +104,7 @@
       "path": "mcp/src/agents_remember/serving/server_registry.py"
     },
     {
-      "blob": "adde5b12a26cb698ccc28c146c1e2bbca612f6fd",
+      "blob": "8da598ea3b622a7f2e7c2879a644547165a4eabd",
       "kind": "file",
       "path": "mcp/src/agents_remember/mcp/build_staleness.py"
     },
@@ -154,17 +154,17 @@
       "path": "mcp/src/agents_remember/kernel/primitives/checkout_coordination.py"
     },
     {
-      "blob": "ddf1bf7088639211a53bc33d73caa92d7c5d1964",
+      "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
       "kind": "file",
       "path": "mcp/src/agents_remember/mcp/server.py"
     },
     {
-      "blob": "0a98d07922b6fc1d752ba17136ea7a1634652373",
+      "blob": "32924bf2df1c67028a252a4b35cee5d06de3dc85",
       "kind": "file",
       "path": "mcp/src/agents_remember/serving/build_info.py"
     },
     {
-      "blob": "a12015160bf05d691718b844b7b8ba9ac9b8ddc3",
+      "blob": "08be9aee7a4de5928ecbdb3981be37f593077b45",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/memory_quality/runs.py"
     },
@@ -190,8 +190,8 @@
     },
     {
       "anchor": {
-        "blob": "3f98b8e6d698ba4d1ac8e4ba3a6850e6959016dc",
-        "content": "sha256:5e934e7c35e4b849bc5713c201ec85cee9227fc4aff9ce16b0331e69779ca539",
+        "blob": "4a489f5f5900c3f9d07dbf14ea57ceeffc661b03",
+        "content": "sha256:3355bfab08070c52ee3c793e9bb853f7d24f700aba2b6a856e60b98bc583869a",
         "locator": {
           "kind": "symbol",
           "name": "KnowledgeIndexCache"
@@ -222,6 +222,7 @@
         },
         "path": "mcp/src/agents_remember/application/runtime/install.py"
       },
+      "heading": "`runtime_install`",
       "kind": "anchor"
     },
     {
@@ -250,20 +251,134 @@
       "blob": "17cdf340ee66cdd49834beb352cc6d9c3098bf2b",
       "kind": "file",
       "path": "mcp/src/agents_remember/models/tools/tool_answer.py"
+    },
+    {
+      "anchor": {
+        "blob": "73e1f1a835a97a801b6579185f927a4250d5df69",
+        "content": "sha256:3096303825d7bd32d545efb135ad7dea56776e543b7f23fa828ac52049ecd0de",
+        "locator": {
+          "kind": "symbol",
+          "name": "serving_way_payload"
+        },
+        "path": "mcp/src/agents_remember/mcp/serving_way.py"
+      },
+      "heading": "`server_info`",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "f4d6d6f8c5f67265ac95a022b61b1f9c78be545a",
+        "content": "sha256:8b14bb8c44fbc42d8a4fd8024e1384a89cd7ab72603531ff4aea137198728107",
+        "locator": {
+          "kind": "symbol",
+          "name": "ServingWayPayload"
+        },
+        "path": "mcp/src/agents_remember/models/core.py"
+      },
+      "heading": "`server_info`",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "73e1f1a835a97a801b6579185f927a4250d5df69",
+        "content": "sha256:1063de7b6feb779a91b0d97fc02f614b61b9716b00a9d4d9cf2aa77241cba592",
+        "locator": {
+          "kind": "symbol",
+          "name": "REASON_CHARACTERS"
+        },
+        "path": "mcp/src/agents_remember/mcp/serving_way.py"
+      },
+      "heading": "`server_info`",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "73e1f1a835a97a801b6579185f927a4250d5df69",
+        "content": "sha256:cc7d965b1d52ae1d2853a0c1067260f869968aba1db74056ef115628e909ff8c",
+        "locator": {
+          "kind": "symbol",
+          "name": "REGISTRY_ROLES"
+        },
+        "path": "mcp/src/agents_remember/mcp/serving_way.py"
+      },
+      "heading": "`server_info`",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "106ff84b2ee4e38d557e9ec6470199afc8822dc9",
+        "content": "sha256:415c61193cf1cf45cc52bc171bf9d218df6ea78e94b30a82710dfcff41cd3aea",
+        "locator": {
+          "kind": "symbol",
+          "name": "_compact_running_servers"
+        },
+        "path": "mcp/src/agents_remember/mcp/tools/core.py"
+      },
+      "heading": "`server_info`",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "f4d6d6f8c5f67265ac95a022b61b1f9c78be545a",
+        "content": "sha256:c466c0f0dd34043d06a6009ccfacc7ed094dc0b9120d1ef82d8f13103b2e98fa",
+        "locator": {
+          "kind": "symbol",
+          "name": "ServerInfoResponse"
+        },
+        "path": "mcp/src/agents_remember/models/core.py"
+      },
+      "heading": "`server_info`",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "8da598ea3b622a7f2e7c2879a644547165a4eabd",
+        "content": "sha256:3ff589402a9748a1d7306cae9ceb5ae4b37e2e39435f0b193fa33ccaadc07747",
+        "locator": {
+          "kind": "symbol",
+          "name": "stale_build_refusal"
+        },
+        "path": "mcp/src/agents_remember/mcp/build_staleness.py"
+      },
+      "heading": "`server_info`",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
+        "content": "sha256:086a5f47f45d023905aaeabf49d2317f4602af5b73f3870cbc36b2b91150ad99",
+        "locator": {
+          "kind": "symbol",
+          "name": "_REMEDIES"
+        },
+        "path": "mcp/src/agents_remember/serving/build_currentness.py"
+      },
+      "heading": "`server_info`",
+      "kind": "anchor"
+    },
+    {
+      "anchor": {
+        "blob": "106ff84b2ee4e38d557e9ec6470199afc8822dc9",
+        "content": "sha256:ccb1a50d0b7983628c66fd427f5d9f0701a9664a77ada821e881806b7698ce0b",
+        "locator": {
+          "kind": "symbol",
+          "name": "_server_info_answer"
+        },
+        "path": "mcp/src/agents_remember/mcp/tools/core.py"
+      },
+      "heading": "`server_info`",
+      "kind": "anchor"
     }
   ],
   "writer": {
-    "at": "2026-12-01T00:13:30+01:00",
+    "at": "2026-12-01T04:46:27+01:00",
     "by": "agent",
-    "effort": "unknown",
-    "harness": "hermes",
-    "leaf": "261130-FEA-L1",
-    "model": "opencode-go:deepseek-v4.1-flash",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
     "role": "curator",
-    "seat": "b53eb1fd-a9e5-4799-b90b-95cb3d71fb90",
-    "task": "261130-FEA",
-    "unknown": {
-      "effort": "the launch receipt does not hold the effort"
-    }
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
   }
 }

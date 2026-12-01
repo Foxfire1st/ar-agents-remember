@@ -1,0 +1,634 @@
+{
+  "path": "mcp/src/agents_remember/mcp/seat/place.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+        "content": "sha256:987511fa7a06c89c5e9b61aaccfcb100eb86c72dc3a3550bf027cbb611be558b",
+        "locator": {
+          "kind": "symbol",
+          "name": "build_key"
+        }
+      },
+      "id": "RLZ-05DFC0",
+      "invariant": "INV-RAA1VA",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 7, the socket's name",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Takes the first 12 digits of the source digest, so another build gets another name with the same seat part.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+        "content": "sha256:30695c650df925223472dc459fc7bb8681c576c2172aba411e974e84bd81fbc6",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-25BQ80",
+      "invariant": "INV-GVKHPX",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 1, the forwarder's imports",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Imports only standard-library modules, so the forwarder and the server's entry file can load it by its path to name the socket's place.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+        "content": "sha256:9788cdb26f227e996b6223b6728e6a26a1c6a4fb67c0f274491c655b22824c57",
+        "locator": {
+          "kind": "symbol",
+          "name": "sweep"
+        }
+      },
+      "id": "RLZ-64G12X",
+      "invariant": "INV-X5YYNC",
+      "origin": {
+        "handoffEntry": "2026-11-23T02:17:08Z (1)",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Stops the sweep at the deadline; each probe waits at most `PROBE_SECONDS` and the time left.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+        "content": "sha256:9788cdb26f227e996b6223b6728e6a26a1c6a4fb67c0f274491c655b22824c57",
+        "locator": {
+          "kind": "symbol",
+          "name": "sweep"
+        }
+      },
+      "id": "RLZ-66BPHF",
+      "invariant": "INV-JSBGXW",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 3, the files on disk",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Under the folder's lock removes refusing sockets with their logs, and `.tmp` sockets and logs without a socket once they are older than `STALE_SECONDS`, and keeps a live or starting server's files; it ends at the start's deadline with what it has done.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+        "content": "sha256:73dccdc2894a95155502ddf4a21338f08e468d8a49d381fdd9bd4dc00d6db0c9",
+        "locator": {
+          "kind": "symbol",
+          "name": "keep_tail"
+        }
+      },
+      "id": "RLZ-7M6CR5",
+      "invariant": "INV-JSBGXW",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 3, the files on disk",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Appends at most `CRASH_TAIL_BYTES` of a removed log to `crashes.log` and keeps that file's last `CRASH_LOG_BYTES`.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+        "content": "sha256:e9b1ccb49e51582fa55eddaa76c2187d8f9fe10c16f375330abe3afe22fd3e23",
+        "locator": {
+          "kind": "symbol",
+          "name": "folder_candidates"
+        }
+      },
+      "id": "RLZ-7N3D9M",
+      "invariant": "INV-FJ1BZ2",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 7",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Names the two places from the uid alone.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+        "content": "sha256:813f3e25ed52b5c2536b3360d85863c03f9da43353f5813c5a5df2aca1de862a",
+        "locator": {
+          "kind": "symbol",
+          "name": "ended_log_path"
+        }
+      },
+      "id": "RLZ-8ERPAV",
+      "invariant": "INV-0HBDV3",
+      "origin": {
+        "handoffEntry": "2026-11-23T04:17:48Z (2)",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Names the ended log `<seat>.<build>.<pid>.log`.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+        "content": "sha256:7d29983eb0be0083aec6fe3051acd5d1199012885099b8d7c49f0bb54cb7e4a1",
+        "locator": {
+          "kind": "symbol",
+          "name": "socket_folder"
+        }
+      },
+      "id": "RLZ-E5N65K",
+      "invariant": "INV-85BP34",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 6",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Creates the folder with mode 0700 and refuses with `NoSocketFolder` a folder that is a link or a file, belongs to another uid or has any group or other permission bit.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+        "content": "sha256:75530ddfe6f17fc264d79a1e2f741a1fc81e487278d20c5bf6ab219e990be96a",
+        "locator": {
+          "kind": "symbol",
+          "name": "_sweep_socket"
+        }
+      },
+      "id": "RLZ-GJB8D3",
+      "invariant": "INV-W0SB05",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 2",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Removes a socket file and its log only when a connection to it is refused, which shows that no live server is behind it; `sweep` gives each probe at most `PROBE_SECONDS` and none after the start's deadline.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+        "content": "sha256:cb9f41dfdcdda39e9499c3f564e8806aefa214dfb2de88b6d0691536b89ef891",
+        "locator": {
+          "kind": "symbol",
+          "name": "runtime_parent"
+        }
+      },
+      "id": "RLZ-HPBBY2",
+      "invariant": "INV-FJ1BZ2",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 7",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Names `/run/user/<uid>` from the uid alone and never from `XDG_RUNTIME_DIR`.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+        "content": "sha256:52e903f60f7c8ebf59918c67c1828a99c7c31e56b549bdf080e4da895fdff616",
+        "locator": {
+          "kind": "symbol",
+          "name": "open_lock"
+        }
+      },
+      "id": "RLZ-JG4BH5",
+      "invariant": "INV-85BP34",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 6",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Creates the folder's lock file with mode 0600.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+        "content": "sha256:7d29983eb0be0083aec6fe3051acd5d1199012885099b8d7c49f0bb54cb7e4a1",
+        "locator": {
+          "kind": "symbol",
+          "name": "socket_folder"
+        }
+      },
+      "id": "RLZ-NZRFHF",
+      "invariant": "INV-FJ1BZ2",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 7",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Takes the uid from `os.getuid()` and chooses the first place only when its parent is a real folder that belongs to that uid.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+        "content": "sha256:15b6b897c27b6cb2285fd5fa09a578cadf1dba768bb20f24c9b5c1f3639f4369",
+        "locator": {
+          "kind": "symbol",
+          "name": "_sweep_log"
+        }
+      },
+      "id": "RLZ-SX54PN",
+      "invariant": "INV-0HBDV3",
+      "origin": {
+        "handoffEntry": "2026-11-23T04:17:48Z (2)",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Removes a log without a socket only once it is older than `STALE_SECONDS`, so the log of a server that is starting or ending stays.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+        "content": "sha256:70885692f4176ee267f31186e4fb9d447b6ef37d40ca0308b8bd156eec6d6558",
+        "locator": {
+          "kind": "symbol",
+          "name": "seat_key"
+        }
+      },
+      "id": "RLZ-T6TASH",
+      "invariant": "INV-RAA1VA",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 7, the socket's name",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Takes 20 hexadecimal digits of the SHA-256 of the agent id and the absolute settings path, so the seat's part has a fixed length and differs for another seat or settings file.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+        "content": "sha256:51d3c2c4f5577d1f1f855574fac6ee8968cfd014d42df06f55c52f6e2b756223",
+        "locator": {
+          "kind": "symbol",
+          "name": "socket_path"
+        }
+      },
+      "id": "RLZ-VBBQZ6",
+      "invariant": "INV-RAA1VA",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 7, the socket's name",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Joins the folder, the seat's part and the build's part, and refuses a path longer than `SOCKET_PATH_LIMIT` (103 bytes).",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+        "content": "sha256:914815890319c1f2684536a74fa6faf4dc6b12c1bbe62f1d7d1736ef52090adf",
+        "locator": {
+          "kind": "symbol",
+          "name": "other_folder"
+        }
+      },
+      "id": "RLZ-VRT5BE",
+      "invariant": "INV-A5WT5A",
+      "origin": {
+        "handoffEntry": "2026-11-23T15:47:52Z (1)",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Names the other place only when it already holds a folder of this user alone; it is looked in and never created.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "The module states the two places, the uid source, the absence of environment variables, the name's parts and the sweep.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+            "content": "sha256:3eecf9ef91c1bc76085c0fa68e2302e9504539618d5bca7b8a05a626045a20d0",
+            "locator": {
+              "end": 16,
+              "kind": "line_range",
+              "start": 1
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "10": {
+      "note": "The sweep removes refusing sockets with their logs, and old temporary sockets and orphan logs, within the deadline.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+            "content": "sha256:9788cdb26f227e996b6223b6728e6a26a1c6a4fb67c0f274491c655b22824c57",
+            "locator": {
+              "kind": "symbol",
+              "name": "sweep"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+            "content": "sha256:75530ddfe6f17fc264d79a1e2f741a1fc81e487278d20c5bf6ab219e990be96a",
+            "locator": {
+              "kind": "symbol",
+              "name": "_sweep_socket"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "11": {
+      "note": "Tests pin the uid-only places, the refused folders, the short path and distinct sockets for two seats, settings files and builds.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+            "content": "sha256:6a39e6849c1aa43f995fda9604e878f3604e998c336aa32682f780d5d2725df0",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_two_places_come_from_the_uid_and_from_nothing_else"
+            },
+            "path": "mcp/tests/test_seat_forwarder_parts.py"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+            "content": "sha256:1680d84933c93d3f7dcc61b52cf877d4270ad9ccfd719259d436fc6e071a42ae",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_folder_that_is_not_the_users_alone_is_refused"
+            },
+            "path": "mcp/tests/test_seat_forwarder_parts.py"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+            "content": "sha256:6d30a876657b60b2b9df44b7b0976829cf6f96a1f00ebc1fa11fd8c9e36398e6",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_path_is_short_whatever_the_seat_the_settings_file_and_the_uid_are"
+            },
+            "path": "mcp/tests/test_seat_forwarder_parts.py"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+            "content": "sha256:79201a865c1e6a8770a0f9af2b64d7597fa6c3759402bf5215b1acd784852903",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_two_seats_two_settings_files_and_two_builds_never_share_a_socket"
+            },
+            "path": "mcp/tests/test_seat_forwarder_parts.py"
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "12": {
+      "note": "The security notes and the host guide name the two places for users.\n\nAnchor: \"A seat server listens for your user only.\"; \"Where it listens.\"",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b45ccbc5caaa7406fff92b9dfb702931e2114c4f",
+            "content": "sha256:b1fdbbb9999e30dc4449683a735b7ebb90faaab9e90f78cb869c706d1794bd24",
+            "locator": {
+              "end": 59,
+              "kind": "line_range",
+              "start": 53
+            },
+            "path": "SECURITY.md"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "92d66d103c5ea915238eb0f36c91fbcb9fa792a2",
+            "content": "sha256:348fadea3439ab3f96dd374d23bb7cbd546d7dcef0e0ff8875a00afab2fe6502",
+            "locator": {
+              "end": 381,
+              "kind": "line_range",
+              "start": 373
+            },
+            "path": "docs/host.md"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "13": {
+      "note": "A test pins that a sweep removes what dead servers left and keeps what live and starting servers use.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5043902ca98cbc7200b3f33fc1403f6cabbbd4c4",
+            "content": "sha256:989ecd30bd84e17fc1c995aa47d8ecaaa221f61b5ed797f16774dc986e983c36",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_sweep_removes_what_dead_servers_left_and_keeps_what_live_and_starting_ones_use"
+            },
+            "path": "mcp/tests/test_seat_folder_bounds.py"
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "The path limit, the modes, the digit counts, the suffixes, the lock and crash-log names, the stale age, the crash-log bounds and the probe time are constants.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+            "content": "sha256:f02b82e4b355aa30070c671faa2c5a236b24a691f31febf24a6577dbc492adcc",
+            "locator": {
+              "kind": "symbol",
+              "name": "SOCKET_PATH_LIMIT"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+            "content": "sha256:a20a2f6da4e30cbe8f673f9c58121611e383e18deff1bce3f5884bc4fafac87f",
+            "locator": {
+              "kind": "symbol",
+              "name": "STALE_SECONDS"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "The two places are named from the uid alone.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+            "content": "sha256:e9b1ccb49e51582fa55eddaa76c2187d8f9fe10c16f375330abe3afe22fd3e23",
+            "locator": {
+              "kind": "symbol",
+              "name": "folder_candidates"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+            "content": "sha256:cb9f41dfdcdda39e9499c3f564e8806aefa214dfb2de88b6d0691536b89ef891",
+            "locator": {
+              "kind": "symbol",
+              "name": "runtime_parent"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "The folder is chosen by the runtime parent's ownership, created with mode 0700, and refused when it is not a private folder of the user.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+            "content": "sha256:7d29983eb0be0083aec6fe3051acd5d1199012885099b8d7c49f0bb54cb7e4a1",
+            "locator": {
+              "kind": "symbol",
+              "name": "socket_folder"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "The other place is only looked in, and only when it is a private folder of the user.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+            "content": "sha256:914815890319c1f2684536a74fa6faf4dc6b12c1bbe62f1d7d1736ef52090adf",
+            "locator": {
+              "kind": "symbol",
+              "name": "other_folder"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+            "content": "sha256:3160d48119cb0c78db34f7304473b1a7052b3108ff239ecbe801fd9e39fdd996",
+            "locator": {
+              "kind": "symbol",
+              "name": "_private_folder"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "6": {
+      "note": "The seat's part hashes the agent id and the absolute settings path; the build's part is 12 digits of the digest; a path over the limit is refused.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+            "content": "sha256:70885692f4176ee267f31186e4fb9d447b6ef37d40ca0308b8bd156eec6d6558",
+            "locator": {
+              "kind": "symbol",
+              "name": "seat_key"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+            "content": "sha256:51d3c2c4f5577d1f1f855574fac6ee8968cfd014d42df06f55c52f6e2b756223",
+            "locator": {
+              "kind": "symbol",
+              "name": "socket_path"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "7": {
+      "note": "The log, temporary and ended-log names derive from the socket path and the pid.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+            "content": "sha256:61947c3b781e4d7dfa8b5b591c7da3589cb7cccbc7c628eb2a164db8fd72bfc8",
+            "locator": {
+              "kind": "symbol",
+              "name": "log_path"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+            "content": "sha256:813f3e25ed52b5c2536b3360d85863c03f9da43353f5813c5a5df2aca1de862a",
+            "locator": {
+              "kind": "symbol",
+              "name": "ended_log_path"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "8": {
+      "note": "The lock file is opened with mode 0600 and taken with a non-blocking exclusive `flock`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+            "content": "sha256:52e903f60f7c8ebf59918c67c1828a99c7c31e56b549bdf080e4da895fdff616",
+            "locator": {
+              "kind": "symbol",
+              "name": "open_lock"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+            "content": "sha256:30d882b73ad488550ab6e7bdc4687e6eb69d2cfa30a5bdc4489ccdbdeca74166",
+            "locator": {
+              "kind": "symbol",
+              "name": "try_lock"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "9": {
+      "note": "The crash log receives a bounded tail of a dead server's log and is cut to its last 256 KiB.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+            "content": "sha256:73dccdc2894a95155502ddf4a21338f08e468d8a49d381fdd9bd4dc00d6db0c9",
+            "locator": {
+              "kind": "symbol",
+              "name": "keep_tail"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

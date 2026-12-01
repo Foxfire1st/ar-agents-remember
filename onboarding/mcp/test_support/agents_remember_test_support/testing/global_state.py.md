@@ -28,6 +28,8 @@ The closed register includes `agents_remember.kernel.primitives.runtime_config._
 
 The reset register also includes measured answer-folder budgets, suspended held-message sweep walks, message-stem counters, atomic-write temporary paths, the installed tool-event writer, `serving.background_accounting._BackgroundPool.executor` (drained under `_BACKGROUND_POOL_LOCK` and cleared by `_reset_background_pool`), `serving.projections.host_activity` `_ENDINGS` and `_ROLE_RECORDS`, and `application.role_capsules.wire_budget._wire_encoding` (`@lru_cache`, cleared via `_clear_cache` between test modules). It also forgets `memory.knowledge_index.parse_cache._RESOLVED_CLASSES`, the record classes a preceding module's pickle payloads resolved, so a later module's parse decision cannot depend on import order. It also forgets `application.review_prewarm._PREWARM`, the landing prewarm worker a preceding module's landing request made; the module's own `reset_landed_base_prewarm` closes that worker's thread and child, so the register row only drops the reference. It also forgets `kernel.read_cancellation.PAGE_READS` held page opens and active read counts and `serving.review_open_observation.OPEN_OBSERVATIONS` open observations, page streams and the bound opened callback. Sweep walks and the writer delegate cleanup to their owning resetters rather than merely clearing a wrapper mapping.
 
+The register also forgets the seat forwarder's handed-over children, `mcp.seat.children._handed_over`. `_reap_handed_over` makes one `waitpid` with `WNOHANG` per id: a child that has ended is reaped and leaves the set, an id that is no child of this process (`ChildProcessError`) leaves it too, and a child that is still running stays in the same set for the module's own deferred reap. The resetter waits for nothing and signals nothing. The register also declares `mcp.serving_way._declared` again as the default serving way, a full server on its own streams, through `_declare_default_serving_way`, so a module that declared a seat server or a fallback does not set the serving way of a later module.
+
 Cleanup follows the resource owner: wait for quality workers under their lock before clearing runs;
 terminate and reap this process's tracked children; clear caches,
 services and lock bookkeeping; undo installed wrappers together with their installation guards.
@@ -58,7 +60,6 @@ whose contract deliberately sets process state.
 - Process snapshot and restore use one typed state owner. [2]
 
 - The closed register gives each registered process state one treatment and a reason, including `highlights_service`, `language_cache`, `language_catalog`, `language_scanner`, and `tags_engine` caches. [3]
-
 - The register also forgets `PAGE_READS` held opens and `OPEN_OBSERVATIONS` page streams between test modules. [14]
 
 - Resetting loaded owners delegates sweep cleanup and tool-writer cleanup to their resetters. [8]
@@ -66,3 +67,5 @@ whose contract deliberately sets process state.
 - The closeout digest-file stats, lifecycle location cache and process-owned lifecycle operation-record memo use ordinary _clear resets between test modules. [10]
 - The reset register discards loaded master-architect host adapters, Explainer send and build ledgers, and per-root move watches between test modules. [11]
 - The reset register clears `canvas.kit_references._js_language` with `_clear_cache` between test modules to forget loaded JavaScript grammar memoization. [13]
+- The handed-over-children resetter reaps without blocking, drops ended children and ids that are no longer this process's children, and keeps a running child; the serving-way resetter declares the default way again. [15]
+- The register rows name `mcp.seat.children._handed_over` and `mcp.serving_way._declared` with those resetters. [16]

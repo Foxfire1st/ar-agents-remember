@@ -38,6 +38,10 @@ test_sync_reapply_merge.py is declared once in unit-regression; lane membership 
 
 - The hook-prerequisite and cancelled-tool-log modules are declared in integration. [874]
 
+## Seat tool-server module registration
+
+`test_explainer_seat_tool_server.py` (line 182), `test_launch_seat_server_records.py` (line 346), `test_seat_folder_bounds.py`, `test_seat_forwarder_parts.py` and `test_seat_identity_reader.py` (lines 607-609) are each declared once in `unit-regression`. `test_seat_forwarder_fallback.py`, `test_seat_forwarder_processes.py` and `test_seat_server_sessions.py` (lines 827-829) are each declared once in `integration`, beside `test_paseo_tool_server_start.py` (line 807). The integration members start real forwarder and seat server processes, or run the seat server on a real socket. Membership selects evidence and claims no execution result.
+
 ## Code Commentary
 
 The unit-regression lane selects `test_file_briefs.py`, `test_moment_composer.py`, `test_product_start_messages.py` and `test_writer_rule_titles.py`. The integration lane selects `test_checkpoint_memory_ignore.py` and `test_worktree_file_briefs.py`. The unit-regression lane selects `test_recorded_leaf_memory_base.py`. Its source registration names the selected module.
@@ -288,3 +292,5 @@ Membership selects evidence without proving invocation.
 - The parsed catalog declares each module path once across the seven lanes. [938]
 
 - Lane lists retain one path per module, with the worktree-environment guard `test_worktree_own_environment.py` registered in unit-regression. [941]
+- Five seat tool-server modules are declared once in `unit-regression`. [942]
+- Three seat tool-server modules are declared once in `integration`, beside the tool-server start module. [943]

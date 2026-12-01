@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "cf422366508fd6db7e4e1ac77d83841ae03e2a1b",
-    "commit": "e3019ececa3c81066c9c39e396a39a757b68f103",
+    "codeTree": "94f115b3692a1d775ccb4c815b452961df1606b9",
+    "commit": "2a7ee4d8a89ae6015421b5995d00a97fc8d7de66",
     "role": "curator",
-    "statement": "Re-read docs/install/hermes.md at the leaf 77 candidate: its held-message and helper-wait passages do not describe the parent's turn-end line, and nothing in them is contradicted by the narrowed line. Re-read after sync 3 on master e3019ece: 261130-FEA's changes to the page (starts from the dashboard only, one tool server bound to each start, no harness registration) describe no turn-end line and contradict none of the statements above.",
-    "task": "261112-BUG-L77",
+    "statement": "docs/install/hermes.md stands unchanged by this leaf at code 2a7ee4d8 (tree 94f115b3) and holds: its held-message and helper-wait passages do not contradict the parent's turn-end line, as 261112-BUG-L77 confirmed; the page starts from the dashboard launcher and registers no tool server in Hermes, as 261130-FEA-L1 confirmed; the seat lists the tools once under its bound agents-remember-task, and the start's warning about a registration an older installation left is unchanged by the forwarder definition this leaf hands the seat.",
+    "task": "261112-BUG-L14",
     "uncommitted": true
   },
   "document": "docs/install/hermes.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 21,
+  "revision": 22,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -56,7 +56,7 @@
       "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
     },
     {
-      "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
+      "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_launch.py"
     },
@@ -66,7 +66,7 @@
       "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
     },
     {
-      "blob": "fe2f215b9c6a5d603b281c6640c8840b3706516e",
+      "blob": "51b75126ab44256c8947678d15c058a9888ba764",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_bridge.mjs"
     },
@@ -112,14 +112,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-01T01:15:50+01:00",
+    "at": "2026-12-01T04:46:27+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "claude",
-    "leaf": "261112-BUG-L77",
+    "leaf": "261112-BUG-L14",
     "model": "claude-opus-5-5",
     "role": "curator",
-    "seat": "8f9dc7e2-bc48-460d-95be-b540ce8d7ed2",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
     "task": "261112-BUG"
   }
 }

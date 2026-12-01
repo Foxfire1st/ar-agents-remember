@@ -1777,16 +1777,16 @@
       ]
     },
     "229": {
-      "note": "The repeatable saved launch call contains the agent identity, workspace, first-message state, parent identity and configured task tool-server binding.",
+      "note": "The repeatable saved launch call contains the agent identity, workspace, first-message state, parent identity and configured task tool-server binding.\n\nAnchor: \"agentId\"",
       "targets": [
         {
           "anchor": {
-            "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
+            "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
             "content": "sha256:dc8d3435354a13b5726e7fce39e7cd546d827ec13f8820633739f55fdf4a8749",
             "locator": {
-              "end": 480,
+              "end": 523,
               "kind": "line_range",
-              "start": 416
+              "start": 459
             },
             "path": "mcp/src/agents_remember/cli/paseo_launch.py"
           },
@@ -3036,12 +3036,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
+            "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
             "content": "sha256:9456e110b70c734f9124a6d082ca53fe8afb43343d4611e7d47484115835cf8c",
             "locator": {
-              "end": 121,
+              "end": 131,
               "kind": "line_range",
-              "start": 102
+              "start": 112
             },
             "path": "mcp/src/agents_remember/cli/paseo_launch.py"
           },
@@ -3049,12 +3049,12 @@
         },
         {
           "anchor": {
-            "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
+            "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
             "content": "sha256:dc8d3435354a13b5726e7fce39e7cd546d827ec13f8820633739f55fdf4a8749",
             "locator": {
-              "end": 480,
+              "end": 523,
               "kind": "line_range",
-              "start": 416
+              "start": 459
             },
             "path": "mcp/src/agents_remember/cli/paseo_launch.py"
           },
@@ -3062,12 +3062,12 @@
         },
         {
           "anchor": {
-            "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
+            "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
             "content": "sha256:7fe9f47637dc74c2f9eb2bf08459170749a826fbcdea86824b20421693fccff8",
             "locator": {
-              "end": 709,
+              "end": 761,
               "kind": "line_range",
-              "start": 627
+              "start": 679
             },
             "path": "mcp/src/agents_remember/cli/paseo_launch.py"
           },
@@ -3173,7 +3173,7 @@
       ]
     },
     "310": {
-      "note": "The bridge's internal daemon client and its first-message delivery, and the two chat routes over them: the tree's preloaded live-agent answer and the single-document read that corrects it.",
+      "note": "The bridge's internal daemon client and its first-message delivery, and the two chat routes over them: the tree's preloaded live-agent answer and the single-document read that corrects it.\n\nAnchor: \"agents-live\"",
       "targets": [
         {
           "anchor": {
@@ -3190,7 +3190,7 @@
         },
         {
           "anchor": {
-            "blob": "fe2f215b9c6a5d603b281c6640c8840b3706516e",
+            "blob": "51b75126ab44256c8947678d15c058a9888ba764",
             "content": "sha256:44a4a3c46c23bb58709ed5a5622cc1fd4d8a18c4400f8d5214151d68a146c18d",
             "locator": {
               "end": 252,
@@ -3203,12 +3203,12 @@
         },
         {
           "anchor": {
-            "blob": "fe2f215b9c6a5d603b281c6640c8840b3706516e",
+            "blob": "51b75126ab44256c8947678d15c058a9888ba764",
             "content": "sha256:f3934786bc2aa73ea0f877a636640e2bdd73297b7d9c02aa46f373af420bd23d",
             "locator": {
-              "end": 764,
+              "end": 770,
               "kind": "line_range",
-              "start": 734
+              "start": 740
             },
             "path": "mcp/src/agents_remember/cli/paseo_bridge.mjs"
           },
@@ -4175,12 +4175,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fe2f215b9c6a5d603b281c6640c8840b3706516e",
+            "blob": "51b75126ab44256c8947678d15c058a9888ba764",
             "content": "sha256:c968c1884cff2af1a86b7b33d364870c7af2cc16de93126ea32c6bee30f4b8f2",
             "locator": {
-              "end": 1201,
+              "end": 1207,
               "kind": "line_range",
-              "start": 1140
+              "start": 1146
             },
             "path": "mcp/src/agents_remember/cli/paseo_bridge.mjs"
           },
@@ -4188,12 +4188,12 @@
         },
         {
           "anchor": {
-            "blob": "fe2f215b9c6a5d603b281c6640c8840b3706516e",
+            "blob": "51b75126ab44256c8947678d15c058a9888ba764",
             "content": "sha256:14a3c70b338ddd80b68af4f59bec9ef9c5cc6d9b2408feb2ae6ed36e86d8ed28",
             "locator": {
-              "end": 1230,
+              "end": 1236,
               "kind": "line_range",
-              "start": 1169
+              "start": 1175
             },
             "path": "mcp/src/agents_remember/cli/paseo_bridge.mjs"
           },
@@ -4592,6 +4592,18 @@
       "targets": [
         {
           "anchor": {
+            "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+            "content": "sha256:bf0a4d22030f487d0430719370535a0a1d9b7be7ef9010e43c123be3b2f0f1ca",
+            "locator": {
+              "kind": "symbol",
+              "name": "tool_server_definition"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
             "blob": "ea8c1fca374aaf29d5335c8ed2c8495ccb953aa7",
             "content": "sha256:5f7c9d17adadfe666d3d58a2b7e94135b19d134901b48e1439ab5efbc18f77a1",
             "locator": {
@@ -4600,19 +4612,6 @@
               "start": 1
             },
             "path": "mcp/src/agents_remember/cli/paseo_runtime.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
-            "content": "sha256:bb5f95ed4aa40134659f1b481854cfdb2c08726f5de6f52d4bf1c4b03b5eb3dc",
-            "locator": {
-              "end": 258,
-              "kind": "line_range",
-              "start": 231
-            },
-            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
           },
           "kind": "code"
         },
@@ -4862,12 +4861,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6b6b5bcc16b8e1f874cae855057079820f53ebaa",
-            "content": "sha256:28471640ada6b28f6a3292dd603b9fb61a278e3dd72bc50847fdc7105d7747df",
+            "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
+            "content": "sha256:65949a1a6d5d65163994074257af6760247c2a87b3cfd968866d029642218bf5",
             "locator": {
-              "end": 407,
+              "end": 467,
               "kind": "line_range",
-              "start": 371
+              "start": 431
             },
             "path": "mcp/src/agents_remember/cli/paseo_explainer_host.py"
           },
@@ -4875,12 +4874,12 @@
         },
         {
           "anchor": {
-            "blob": "6b6b5bcc16b8e1f874cae855057079820f53ebaa",
+            "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
             "content": "sha256:f1639f770e5c8cbec134bf9d6db3d25b1c96daaa6b392f2ecee21034490c4c83",
             "locator": {
-              "end": 459,
+              "end": 519,
               "kind": "line_range",
-              "start": 440
+              "start": 500
             },
             "path": "mcp/src/agents_remember/cli/paseo_explainer_host.py"
           },
@@ -4888,12 +4887,12 @@
         },
         {
           "anchor": {
-            "blob": "6b6b5bcc16b8e1f874cae855057079820f53ebaa",
+            "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
             "content": "sha256:2f8117f76864f49eb9d93afb08c82d48a5d908bfcee7db3e5035808f2a01add8",
             "locator": {
-              "end": 551,
+              "end": 646,
               "kind": "line_range",
-              "start": 529
+              "start": 624
             },
             "path": "mcp/src/agents_remember/cli/paseo_explainer_host.py"
           },
@@ -5153,8 +5152,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1163730323bb54006aede86eb251a53e97a8ecc5",
-            "content": "sha256:ad29bddfed7c93af39c1532a2ee5739fa5ba872b055db1c55fcc1bcc39f218e1",
+            "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
+            "content": "sha256:05d096e1b1a9d2b1c23c930da33fd5d4332ca1c3fddfd3cccfaef7745f443609",
             "locator": {
               "kind": "symbol",
               "name": "build_currentness"
@@ -5170,7 +5169,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "adde5b12a26cb698ccc28c146c1e2bbca612f6fd",
+            "blob": "8da598ea3b622a7f2e7c2879a644547165a4eabd",
             "content": "sha256:358dd07b38962dc95adfc4fc78cd01fc547a12b1d6a3893d54e8281327b8fbc8",
             "locator": {
               "kind": "symbol",
@@ -5347,7 +5346,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ddf1bf7088639211a53bc33d73caa92d7c5d1964",
+            "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
             "content": "sha256:0e6725422a3eeea913b4bcd5b3deadefa0ea96e4ce447473d731c92ff3196b21",
             "locator": {
               "kind": "symbol",
@@ -5359,7 +5358,7 @@
         },
         {
           "anchor": {
-            "blob": "ddf1bf7088639211a53bc33d73caa92d7c5d1964",
+            "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
             "content": "sha256:6fdb4fe2cd91d73de74c322372caa7e23da088785e7ce2dab6f3265e5216b2e0",
             "locator": {
               "kind": "symbol",
@@ -5371,7 +5370,7 @@
         },
         {
           "anchor": {
-            "blob": "ddf1bf7088639211a53bc33d73caa92d7c5d1964",
+            "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
             "content": "sha256:e22854763582c42f1554890b37300e774a7d7a18074c9c9a3e70fa4eb2d39b69",
             "locator": {
               "kind": "symbol",
@@ -5401,16 +5400,16 @@
       ]
     },
     "407": {
-      "note": "Fresh create checks the reported provider and requested model, effort and features. Create and adoption record the normalized host mode alongside the request.",
+      "note": "Fresh create checks the reported provider and requested model, effort and features. Create and adoption record the normalized host mode alongside the request.\n\nAnchor: \"runtimeInfo\"",
       "targets": [
         {
           "anchor": {
-            "blob": "6b6b5bcc16b8e1f874cae855057079820f53ebaa",
+            "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
             "content": "sha256:302cd79c82905900f3d5925ff76910de4abad71c85332a6926da2859ccfe0e1f",
             "locator": {
-              "end": 195,
+              "end": 202,
               "kind": "line_range",
-              "start": 177
+              "start": 184
             },
             "path": "mcp/src/agents_remember/cli/paseo_explainer_host.py"
           },
@@ -5418,12 +5417,12 @@
         },
         {
           "anchor": {
-            "blob": "6b6b5bcc16b8e1f874cae855057079820f53ebaa",
+            "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
             "content": "sha256:5c8c243063cb2dc15c5655d6a185aca67db52b81183407f90b1984ff9ce0bb12",
             "locator": {
-              "end": 275,
+              "end": 282,
               "kind": "line_range",
-              "start": 227
+              "start": 234
             },
             "path": "mcp/src/agents_remember/cli/paseo_explainer_host.py"
           },
@@ -5431,12 +5430,12 @@
         },
         {
           "anchor": {
-            "blob": "6b6b5bcc16b8e1f874cae855057079820f53ebaa",
+            "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
             "content": "sha256:7fd6fcc3f35c8c7624b210b36258e3b2f1abfd9722ef4f07d682ce4926491fe1",
             "locator": {
-              "end": 469,
+              "end": 529,
               "kind": "line_range",
-              "start": 456
+              "start": 516
             },
             "path": "mcp/src/agents_remember/cli/paseo_explainer_host.py"
           },
@@ -5444,12 +5443,12 @@
         },
         {
           "anchor": {
-            "blob": "6b6b5bcc16b8e1f874cae855057079820f53ebaa",
+            "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
             "content": "sha256:79e195a96f3e9e2eaf5b37174386757137637c8785fa01fba3da498de0e982ae",
             "locator": {
-              "end": 516,
+              "end": 576,
               "kind": "line_range",
-              "start": 503
+              "start": 563
             },
             "path": "mcp/src/agents_remember/cli/paseo_explainer_host.py"
           },
@@ -5651,8 +5650,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ddf1bf7088639211a53bc33d73caa92d7c5d1964",
-            "content": "sha256:c4ff886996d234e64584c43dbfa4043fa2f196ebb93f59432e0f2cf07736ed51",
+            "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
+            "content": "sha256:db2a8fb96dca312c196848e953d14a43306f8c9737b5731d794f137057b84b27",
             "locator": {
               "kind": "symbol",
               "name": "_register_process_binding"
@@ -5663,8 +5662,8 @@
         },
         {
           "anchor": {
-            "blob": "42e2cf05d7801962fc50e09223d6e66c11a8d71b",
-            "content": "sha256:7e9a2921f4c248c88d77f0595cb35f8839fe2be450a3c6b1a2d92257c13a80df",
+            "blob": "ca79c2d48e88c3b6e571cc44f03efcda94c01050",
+            "content": "sha256:5b74c494fc8bd53b97e45ed7b8c5fd1f41e25c983bf3304e90631f82a0f65c34",
             "locator": {
               "kind": "file"
             },
@@ -5675,12 +5674,12 @@
       ]
     },
     "427": {
-      "note": "Eager-provider binding confirmation, single retry with fresh `agentId`, `skipToolServerWait` send, `open-held` re-confirmation, and receipt-apply helpers live in `role_launch_confirmation.py` and its launch callers. \\[427]",
+      "note": "Eager-provider binding confirmation, single retry with fresh `agentId`, `skipToolServerWait` send, `open-held` re-confirmation, and receipt-apply helpers live in `role_launch_confirmation.py` and its launch callers; deferred held-seat reservation (`role_deferred_held.py`) and create-on-first-message opening (`role_held_opening.py`) defer host creation until first `role_message` and return the live `recipientAgentId` and `bindingConfirmation`.\n\nAnchor: \"mcp/src/agents_remember/cli/role_launch_confirmation.py\"; \"mcp/src/agents_remember/cli/paseo_launch.py\"",
       "targets": [
         {
           "anchor": {
-            "blob": "e02211b949e24615e4fb520eea4058620cc27c20",
-            "content": "sha256:abcd813c8795bc0f96a3b3e87ff1ae55ebc1c811dfb07117e7065425d47fc741",
+            "blob": "f5f04c0366a1785dccd507682e2f74178f69f23e",
+            "content": "sha256:a6e3e281ef86a8edf1fcba4f9126002c920f4dd9a0712e11dfd89e43597d4881",
             "locator": {
               "kind": "file"
             },
@@ -5690,8 +5689,8 @@
         },
         {
           "anchor": {
-            "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
-            "content": "sha256:ce91d15f428c893c8331e6fe963ba4cf8a277783be36f85032ffdacd4e4f3d74",
+            "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+            "content": "sha256:5520d20e590b94a184d6ceee22f2c3587616c0d8363f72c0a9b2ecbde0d8c2fa",
             "locator": {
               "kind": "file"
             },
@@ -5757,7 +5756,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ddf1bf7088639211a53bc33d73caa92d7c5d1964",
+            "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
             "content": "sha256:4c924bbd4ae6635383a1026cf74562a28a9fbda7589dd61dd3ae0c6d3034fadb",
             "locator": {
               "kind": "symbol",
@@ -5813,6 +5812,202 @@
         }
       ]
     },
+    "432": {
+      "note": "A seat server registers once as `mcp-seat` and writes a detached binding record, and removes both when serving returns.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+            "content": "sha256:8ae490f53237e3588b74bbdca8bf4ccd6548b43d69b2256a5ab230154466e33d",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_seat_server"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat_server.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "433": {
+      "note": "A forwarder writes its own binding record from the greeted server's summary, and launch confirmation rests only on records that are not detached.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3582ce1a1113bb114c2e64ecf901f2ce3a6d4274",
+            "content": "sha256:14d0aa685bb8f84dd4a44f9db8baefe9353bdbee2b42a7c9daf36016db0f6fb1",
+            "locator": {
+              "kind": "symbol",
+              "name": "BindingRegistration"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat/binding.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f5f04c0366a1785dccd507682e2f74178f69f23e",
+            "content": "sha256:8c10dd29f8eba070f2bcfa294de0e000f0d5f56e6196711d7ebb4ed1a37abdb0",
+            "locator": {
+              "kind": "symbol",
+              "name": "_attached"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "434": {
+      "note": "Every provider that takes a tool server gets one stdio definition that runs the forwarder by its path with `-I -S`, `--seat` and `--config`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+            "content": "sha256:bf0a4d22030f487d0430719370535a0a1d9b7be7ef9010e43c123be3b2f0f1ca",
+            "locator": {
+              "kind": "symbol",
+              "name": "tool_server_definition"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+            "content": "sha256:341936375ec570d34356178b872880d84b052f58349188f42fc6354aeea3b16e",
+            "locator": {
+              "kind": "symbol",
+              "name": "forwarder_file"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "435": {
+      "note": "The forwarder imports only the standard library, loads five product files by path and starts no thread.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:37b710e334101457d659c533dfc051ab5923532d0c503d92ec5a31b9206e6301",
+            "locator": {
+              "kind": "symbol",
+              "name": "_load"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat/forwarder.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "436": {
+      "note": "A seat whose runtime folder goes has two servers until the first has ended.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+            "content": "sha256:7d29983eb0be0083aec6fe3051acd5d1199012885099b8d7c49f0bb54cb7e4a1",
+            "locator": {
+              "kind": "symbol",
+              "name": "socket_folder"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat/place.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "437": {
+      "note": "The socket folder is one of two uid-named private places, with folder mode 0700, and the socket's name joins the seat's hash and the build's digest.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+            "content": "sha256:7d29983eb0be0083aec6fe3051acd5d1199012885099b8d7c49f0bb54cb7e4a1",
+            "locator": {
+              "kind": "symbol",
+              "name": "socket_folder"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat/place.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+            "content": "sha256:51d3c2c4f5577d1f1f855574fac6ee8968cfd014d42df06f55c52f6e2b756223",
+            "locator": {
+              "kind": "symbol",
+              "name": "socket_path"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat/place.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "438": {
+      "note": "The server's entry binds a Unix socket with mode 0600 and puts it in place only after it listens, before it loads the product.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "73a78f541223156c93b82a3cb96cb9ad6f5e7a3b",
+            "content": "sha256:7d5b607878770d63e1fef338c968f41c966873fb11d1aaee1a13518e6f9ef876",
+            "locator": {
+              "kind": "symbol",
+              "name": "publish"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat/serve.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "73a78f541223156c93b82a3cb96cb9ad6f5e7a3b",
+            "content": "sha256:5ade365dd9b459537a2a14dfccee22e293ab21badb49acaae0415600855b8589",
+            "locator": {
+              "kind": "symbol",
+              "name": "main"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat/serve.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "439": {
+      "note": "The forwarder starts the server under the folder's lock through a starter that leaves at once, so the server is detached from the harness.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:a773f58cbd5598ba791005af4cecdafd5834b9211f89ea3ceaea187b714e5423",
+            "locator": {
+              "kind": "symbol",
+              "name": "start_server"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat/forwarder.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:ef4982ed3909ef36cc3d5f6fc213646a12e40220a219edbfb971efb5fd662673",
+            "locator": {
+              "kind": "symbol",
+              "name": "spawn"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat/forwarder.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
     "44": {
       "note": "**Retained historical source account — superseded by the current route account:** A path seed of the published-intent block is read as a leaf.\n\nAnchor: `prepare_leaf`",
       "targets": [
@@ -5825,6 +6020,408 @@
               "name": "_tree_page_block"
             },
             "path": "mcp/src/agents_remember/application/published_intent.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "440": {
+      "note": "One seat server serves each connection as a session on one instance and ends itself after its idle time by its normal exit path.\n\nAnchor: `SeatActivity.idle_for`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+            "content": "sha256:e876b77fc9399a8123766c94d5b035dffad167d25c29572b8ae5b8c296dd6a23",
+            "locator": {
+              "kind": "symbol",
+              "name": "_serve"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat_server.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+            "content": "sha256:5cd813c24a701ef62001d31525ccc7d8d75dcae1b580e0d60f13cbf9bb67ffb5",
+            "locator": {
+              "end": 170,
+              "kind": "line_range",
+              "start": 141
+            },
+            "path": "mcp/src/agents_remember/mcp/seat_server.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "441": {
+      "note": "Sessions on given streams run through a public low-level server that delegates to the one instance.\n\nAnchor: `AgentsRememberMCP.run_session`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6ae7d8e391d6ddad42d53cf14ed3fc3c454734a5",
+            "content": "sha256:b60aa5e10ea61b60a1ef033ebd1be1c3879cc9cc4920ec0c4895f999996b44fc",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_session_server"
+            },
+            "path": "mcp/src/agents_remember/mcp/session_runner.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
+            "content": "sha256:88e0dccc2af935ef446d768507131de8a0f56bbb1091b2230b85241414d9d804",
+            "locator": {
+              "end": 207,
+              "kind": "line_range",
+              "start": 196
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "442": {
+      "note": "A lost server is replaced at once when a call waits and otherwise at the next call; a call in flight gets an error that its outcome is not known, and a call that the lost server never got goes to the new one.\n\nAnchor: `lost`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:d2d0dbcf01452d1db628031eb7cba2c04aa150ae31b6fc4340cd3a8903b9246e",
+            "locator": {
+              "kind": "symbol",
+              "name": "_waiting"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat/forwarder.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:5cac7da84918a1e39b7ee6c7d2dab7e2524e24ac2bca4e55d3fec23ff77e0c07",
+            "locator": {
+              "end": 623,
+              "kind": "line_range",
+              "start": 598
+            },
+            "path": "mcp/src/agents_remember/mcp/seat/forwarder.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "443": {
+      "note": "The forwarder's deadline is 14.5 s inside the 15 s bound, and its fallback execs the plain server with the reason or ends with code 1.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:76e0889b5a6c37e767b27b51ca6ae99be723fcf50115b1a9378fdf1369472482",
+            "locator": {
+              "kind": "symbol",
+              "name": "DEADLINE_SECONDS"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat/forwarder.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:64415c664b30ed9e57aaec51ad7e7586a10f64fca88d1861a77c4c80e9de311e",
+            "locator": {
+              "kind": "symbol",
+              "name": "fall_back"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat/forwarder.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "444": {
+      "note": "The plain server requires only `--config`; its hidden fallback options declare the fallback way and record the reason.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
+            "content": "sha256:5ab8e91c41508e7c4ac8ab3b6e28b9d4194c1010812003ceb3551cebf723f99e",
+            "locator": {
+              "kind": "symbol",
+              "name": "main"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
+            "content": "sha256:d7b2502ac42a992b50a0876c71cad65ac4eabfdf971806c67ab93d73a5a0941b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_declare_fallback"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "445": {
+      "note": "The declared way maps to `mcp`, `mcp-seat` or `mcp-fallback` and gives `server_info` its `serving` field.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "73e1f1a835a97a801b6579185f927a4250d5df69",
+            "content": "sha256:120795503c0c40228cd76d540acf0a16452baa2171f01a3bee9f4b3914413ea9",
+            "locator": {
+              "kind": "symbol",
+              "name": "registry_role"
+            },
+            "path": "mcp/src/agents_remember/mcp/serving_way.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "73e1f1a835a97a801b6579185f927a4250d5df69",
+            "content": "sha256:3096303825d7bd32d545efb135ad7dea56776e543b7f23fa828ac52049ecd0de",
+            "locator": {
+              "kind": "symbol",
+              "name": "serving_way_payload"
+            },
+            "path": "mcp/src/agents_remember/mcp/serving_way.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "446": {
+      "note": "Every `server_info` answer carries the `serving` field.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "106ff84b2ee4e38d557e9ec6470199afc8822dc9",
+            "content": "sha256:5ad6064d4d161101dd9479535925254e15c5c6219137db5ffa842a6258798291",
+            "locator": {
+              "kind": "symbol",
+              "name": "server_info_payload"
+            },
+            "path": "mcp/src/agents_remember/mcp/tools/core.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "447": {
+      "note": "Fallbacks and rejoined threads add one line each to `logs/seat-serving.jsonl`, which keeps its newest 500 lines.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "a9c6302fb43aa8731a15993cd5a7b456fbc6e0eb",
+            "content": "sha256:e5e18b330064cd23afb7b2b7e1fb5cd27325781ee20e34de04b85a9977df5e96",
+            "locator": {
+              "kind": "symbol",
+              "name": "record_seat_serving"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat_serving_record.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "a9c6302fb43aa8731a15993cd5a7b456fbc6e0eb",
+            "content": "sha256:6b9c4a089e52a1ea5755157a931e4571ae5a82461921d32509a66a33195d2544",
+            "locator": {
+              "kind": "symbol",
+              "name": "seat_serving_file"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat_serving_record.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "a9c6302fb43aa8731a15993cd5a7b456fbc6e0eb",
+            "content": "sha256:afd6b661588a9ce971ff342c6ce87de056e81c0b47198a2e3d2e3112d3321bef",
+            "locator": {
+              "kind": "symbol",
+              "name": "KEPT_LINES"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat_serving_record.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
+            "content": "sha256:d7b2502ac42a992b50a0876c71cad65ac4eabfdf971806c67ab93d73a5a0941b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_declare_fallback"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+            "content": "sha256:2a3c34ebf0df95b8f30c65e3fff16eda0c3e43d037f994c34f61741a8f349dcf",
+            "locator": {
+              "kind": "symbol",
+              "name": "_note_rejoined"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat_server.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+            "content": "sha256:7fca49929b823bb39826d9e7854399300b3bcd4b070bde6dffd13dded9830d2f",
+            "locator": {
+              "end": 288,
+              "kind": "line_range",
+              "start": 277
+            },
+            "path": "mcp/src/agents_remember/mcp/seat_server.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "448": {
+      "note": "From outside, the explainer's Retire and the reclaim of an old explainer seat end every process that carries the seat's markers, which its seat server inherits through the forwarder, and the sandbox's `stop` ends the sandbox's proven seat servers.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "2ae0638d1795363f3720d48ac449c9f2df179c09",
+            "content": "sha256:7621da33b055ec6082c970076b55f89edd52ccef4ca6296a3b966900e116cf76",
+            "locator": {
+              "kind": "symbol",
+              "name": "end_processes"
+            },
+            "path": "mcp/src/agents_remember/canvas/explainer_state.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "5b1738c086693bc7df299c48692b82bb3c07b680",
+            "content": "sha256:1b5cd04aafffc95bbf2206bc82fb00f8c2402a1a6e2a391e35b463200a36e38d",
+            "locator": {
+              "kind": "symbol",
+              "name": "settle_retire"
+            },
+            "path": "mcp/src/agents_remember/canvas/explainer_workspace.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ed247cdb9c51911cd9ceef881176719bb4a4a7a5",
+            "content": "sha256:7e782e5f5d95000e232dcf5c53788873471313c92f22bf01b98671eb713bb813",
+            "locator": {
+              "kind": "symbol",
+              "name": "_reclaim_old_seat"
+            },
+            "path": "mcp/src/agents_remember/canvas/explainer_service.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
+            "content": "sha256:c7a6dde00df7e3e295aa2c9cb7679c67d075358b17f44fee6333c2cc42969260",
+            "locator": {
+              "kind": "symbol",
+              "name": "_launch_env"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_explainer_host.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:ef4982ed3909ef36cc3d5f6fc213646a12e40220a219edbfb971efb5fd662673",
+            "locator": {
+              "kind": "symbol",
+              "name": "spawn"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat/forwarder.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "c559ade315dcfaaafb535386300f527d0b0376ec",
+            "content": "sha256:8f3f6e0a5870320261c305ceb7d507177fc1b8629a280924f568cb2d604f6a5b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_stop_seat_servers"
+            },
+            "path": "scripts/pnt_sandbox/commands.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "449": {
+      "note": "A receipt's plan is read from the applied command; a retried launch rewrites the binding variable and `--seat`; the bridge's pause is 5000 ms unless `skipToolServerWait`; a stale seat server asks for a reconnect or a reload.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+            "content": "sha256:48948bccd36f8e9187fcfecbf4a6a122bef0bd005a7a59336c66aa4819c16c32",
+            "locator": {
+              "kind": "symbol",
+              "name": "applied_to_agent"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f5f04c0366a1785dccd507682e2f74178f69f23e",
+            "content": "sha256:41ecad646d5753ff354ea57ddc83bc19c83af4f58c409233731d80786fe999e9",
+            "locator": {
+              "kind": "symbol",
+              "name": "_retry_launch_call"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "51b75126ab44256c8947678d15c058a9888ba764",
+            "content": "sha256:27bffef2eaa1de77cecad3fd3c4151503330f62f351f9016b9d1a517a3b38dd1",
+            "locator": {
+              "kind": "symbol",
+              "name": "TOOL_SERVER_START_MS"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_bridge.mjs"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "8da598ea3b622a7f2e7c2879a644547165a4eabd",
+            "content": "sha256:3ff589402a9748a1d7306cae9ceb5ae4b37e2e39435f0b193fa33ccaadc07747",
+            "locator": {
+              "kind": "symbol",
+              "name": "stale_build_refusal"
+            },
+            "path": "mcp/src/agents_remember/mcp/build_staleness.py"
           },
           "kind": "code"
         }

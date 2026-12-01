@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "a449006453aa3f03806efc553240200f6daa7482",
-    "commit": "757ddbffc0020237d662492f47e4986585e8667f",
+    "codeTree": "94f115b3692a1d775ccb4c815b452961df1606b9",
+    "commit": "2a7ee4d8a89ae6015421b5995d00a97fc8d7de66",
     "role": "curator",
-    "statement": "Audited docs/reference/skills.md at this leaf's candidate: the skills reference now describes the launcher's dashboard start and the Bootstrap free agent.",
-    "task": "261130-FEA-L1",
+    "statement": "docs/reference/skills.md stands unchanged by this leaf at code 2a7ee4d8 (tree 94f115b3) and holds: the dashboard's role launcher starts Bootstrap with no tool call and no skill read, as 261130-FEA-L1 confirmed, and the skill's resource address and the path of the SKILL.md file it names are unchanged; this leaf changed one sentence of SKILL.md (line 20, now saying that the launch gave the agent its `agents-remember-task` server) and its packaged copy, and the page states nothing about that sentence.",
+    "task": "261112-BUG-L14",
     "uncommitted": true
   },
   "document": "docs/reference/skills.md",
@@ -17,11 +17,11 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 12,
+  "revision": 13,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "44016dc9a9474a64e3eb33a2b6270c65e4d14c00",
+      "blob": "059b6588fe9f5b3296cdcdf131a59e92578d01f2",
       "kind": "file",
       "path": "skills/l-01-agent-lifecycles/SKILL.md"
     },
@@ -72,17 +72,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-30T22:26:17+01:00",
+    "at": "2026-12-01T04:46:27+01:00",
     "by": "agent",
-    "effort": "unknown",
-    "harness": "hermes",
-    "leaf": "261130-FEA-L1",
-    "model": "opencode-go:deepseek-v4.1-flash",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
     "role": "curator",
-    "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
-    "task": "261130-FEA",
-    "unknown": {
-      "effort": "the launch receipt does not hold the effort"
-    }
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
   }
 }

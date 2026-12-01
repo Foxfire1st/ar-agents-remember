@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "5b28e4d8e5ab8236460d5d01968ad3d8abd73193",
-    "commit": "6aee068cc5edc9a01d71298dd164bd78801191f5",
+    "codeTree": "94f115b3692a1d775ccb4c815b452961df1606b9",
+    "commit": "2a7ee4d8a89ae6015421b5995d00a97fc8d7de66",
     "role": "curator",
-    "statement": "Re-read the pytest bootstrap design note against freeze 6, code tree 5b28e4d8: its isolation section holds, since conftest removes inherited credentials and live-provider opt-ins, AR_LIVE_PASEO_HOST included, and the live-host lane opts in on its command line; its budget, selection and lane sections still hold, its integration tests being the two lanes conftest skips before import, while the provider-conformance live module, which the note does not describe, is integration-marked by its own pytestmark.",
-    "task": "261112-BUG-L69",
+    "statement": "docs/design/python-pytest-bootstrap.md stands unchanged at code 2a7ee4d8 (tree 94f115b3) and still holds: its budget, selection, worker and lane sections, as leaves 69 and 78 confirmed, and its isolation section, as leaf 69 confirmed at its increment 2, where conftest removes inherited credentials and live-provider opt-ins, AR_LIVE_PASEO_HOST included; and its account of the integration lanes, the stress-durability lane and the Coverage startup configuration for Python child processes after this leaf's additions to the lane catalog.",
+    "task": "261112-BUG-L14",
     "uncommitted": true
   },
   "document": "docs/design/python-pytest-bootstrap.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 56,
+  "revision": 57,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -31,7 +31,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "41486591667ddb4309bd74ac80383e8f847da1b4",
+      "blob": "7fd8d8711249af360b180fcac924679aadc00c25",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -75,6 +75,7 @@
         },
         "path": "mcp/tests/mcp_memory_bounded_fixture.py"
       },
+      "heading": "Certification",
       "kind": "anchor"
     },
     {
@@ -87,6 +88,7 @@
         },
         "path": "mcp/tests/mcp_memory_bounded_stdio_support.py"
       },
+      "heading": "Certification",
       "kind": "anchor"
     },
     {
@@ -99,19 +101,21 @@
         },
         "path": "mcp/tests/mcp_memory_bounded_stdio_support.py"
       },
+      "heading": "Certification",
       "kind": "anchor"
     },
     {
       "anchor": {
-        "blob": "41486591667ddb4309bd74ac80383e8f847da1b4",
+        "blob": "7fd8d8711249af360b180fcac924679aadc00c25",
         "content": "sha256:d9b7e0188bd0ee0c0269b7c93f6679bcd732b61c41bd52a399aa6d82b50f5ff1",
         "locator": {
-          "end": 883,
+          "end": 891,
           "kind": "line_range",
-          "start": 881
+          "start": 889
         },
         "path": "mcp/tests/test-evidence-lanes.toml"
       },
+      "heading": "Commands",
       "kind": "anchor"
     },
     {
@@ -125,18 +129,19 @@
         },
         "path": "pyproject.toml"
       },
+      "heading": "Certification",
       "kind": "anchor"
     }
   ],
   "writer": {
-    "at": "2026-12-01T04:05:38+01:00",
+    "at": "2026-12-01T04:46:27+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "claude",
-    "leaf": "261112-BUG-L69",
+    "leaf": "261112-BUG-L14",
     "model": "claude-opus-5-5",
     "role": "curator",
-    "seat": "a4354dbd-fd58-4f43-be35-d67006aad81f",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
     "task": "261112-BUG"
   }
 }

@@ -1,0 +1,225 @@
+{
+  "path": "mcp/tests/test_explainer_seat_tool_server.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "8dfecaceb68a563f44f1f5a3ae950f4d5aae8820",
+        "content": "sha256:f3d13f9ed98d5793e931acf89a29d3811bef66c3354d83ae49acef8473e27b41",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_an_adopted_seat_records_the_tool_server_its_creation_recorded_and_no_other"
+        }
+      },
+      "facet": "An adopted explainer seat records the command of its own creation record, and without one `unknown` with its reason and the requested command under `requestedCommand`.",
+      "id": "PRF-9MJDD5",
+      "invariant": "INV-2CGGW5",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 9, the receipts",
+        "leaf": "261112-BUG-L14"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "A record written before a thread runs names a plan, and an adopted seat takes the command from its own creation provenance.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8dfecaceb68a563f44f1f5a3ae950f4d5aae8820",
+            "content": "sha256:44a7fcad85cf5ec23ffa87370383068871c35db70f1842cfe207b3b64bfd9a36",
+            "locator": {
+              "end": 6,
+              "kind": "line_range",
+              "start": 1
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "An adopted seat's provenance names the command its creation recorded and maps the plain command to `own server`, the forwarder to `seat server` and another command to `unknown`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8dfecaceb68a563f44f1f5a3ae950f4d5aae8820",
+            "content": "sha256:f3d13f9ed98d5793e931acf89a29d3811bef66c3354d83ae49acef8473e27b41",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_an_adopted_seat_records_the_tool_server_its_creation_recorded_and_no_other"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "Without a creation record the plan is `unknown` with a reason, and this call's forwarder command is kept apart as `requestedCommand`.\n\nAnchor: \"no provenance of the seat's creation\"",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8dfecaceb68a563f44f1f5a3ae950f4d5aae8820",
+            "content": "sha256:127c1ed36a6c78fc3966c86d34e3956a6999d1e81ea15abfc5d9b4e865ff35d4",
+            "locator": {
+              "end": 84,
+              "kind": "line_range",
+              "start": 72
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "A seat cancelled or resumed first by a fresh host still returns and writes the creation record's command and plan.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8dfecaceb68a563f44f1f5a3ae950f4d5aae8820",
+            "content": "sha256:0addb12e66a4a18e3524928612baecf34ebf7bd5598f8e00494ad013058a30d5",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_seat_held_after_a_cancel_or_resume_keeps_its_creations_command"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "5": {
+      "note": "The file is a `unit-regression` member.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7fd8d8711249af360b180fcac924679aadc00c25",
+            "content": "sha256:320dc9022d89940c97290b4aeffde4f9763ed9b4ee7b5493ba217311082c94e7",
+            "locator": {
+              "end": 182,
+              "kind": "line_range",
+              "start": 182
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "6": {
+      "note": "The explainer host takes a held seat's command from the creation record it holds, else from the one on disk, and reads the plan from that command alone.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
+            "content": "sha256:260837ac5e3ae1d76783b51768ff4569586aab8aa1e8241f1057e45b25650a36",
+            "locator": {
+              "kind": "symbol",
+              "name": "_held_tool_server"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_explainer_host.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+            "content": "sha256:6f76cd29ed2b559521ec5897324c5c6f1c0e46d07017c9179db89446174fc0aa",
+            "locator": {
+              "kind": "symbol",
+              "name": "planned_serving"
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_launch.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "7": {
+      "note": "The record-present cases and the cancel-or-resume case write a creation record before the call, and the case without one writes none.\n\nAnchor: `PROVENANCE_FILE`; \"No record of the seat's creation\"",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8dfecaceb68a563f44f1f5a3ae950f4d5aae8820",
+            "content": "sha256:a12fdbd637b69139988535d14847e5714e827131e76016170c0dc46e5bf0fc9c",
+            "locator": {
+              "end": 54,
+              "kind": "line_range",
+              "start": 50
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "8dfecaceb68a563f44f1f5a3ae950f4d5aae8820",
+            "content": "sha256:425a3c6a98aae63b8a41ff0f871ac56428f022bc15980faf84af38eb2f2b8bbe",
+            "locator": {
+              "end": 79,
+              "kind": "line_range",
+              "start": 72
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "8dfecaceb68a563f44f1f5a3ae950f4d5aae8820",
+            "content": "sha256:cb5dc6731cb908e376fd58d622f11db25f49dce81bd7127867cc35034c8c3767",
+            "locator": {
+              "end": 118,
+              "kind": "line_range",
+              "start": 115
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "8": {
+      "note": "The forwarder case's record states `plannedServing` `seat server` beside the forwarder command, and no case records a plan that differs from its command's.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8dfecaceb68a563f44f1f5a3ae950f4d5aae8820",
+            "content": "sha256:e27fbeaccd43c78bcca0d8800692823b581dacfb037122805e64bcabe0401f0c",
+            "locator": {
+              "kind": "symbol",
+              "name": "created"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "9": {
+      "note": "`test_explainer_host.py` adopts a seat the host already held and asserts the provenance's `adopted` and, for a seat on another provider, `adoptedProvider`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "81ec61e238a2e8e9d9b7fb98fa85bba3068040a4",
+            "content": "sha256:491f24cd885bca52e259d2014d13588a2d3c985b127b850f668d90ddc0d10766",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_retry_adopts_the_seat_the_failed_attempt_left_behind"
+            },
+            "path": "mcp/tests/test_explainer_host.py"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "81ec61e238a2e8e9d9b7fb98fa85bba3068040a4",
+            "content": "sha256:a1298e9b573aa53ab429aa04793f53ad826c9ee11cff8b2ec88b5c068ca03427",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_seat_on_another_provider_is_adopted_and_that_provider_is_recorded"
+            },
+            "path": "mcp/tests/test_explainer_host.py"
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

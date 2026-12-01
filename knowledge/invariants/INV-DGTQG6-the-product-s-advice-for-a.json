@@ -1,0 +1,44 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Realized in the inventory's remedies and in the publication refusal; it prevents a user from trying to restart a shared server that nobody starts by hand and that ends by itself."
+  },
+  "applicability": "The remedy of a stale `mcp-seat` entry in the running-servers inventory, and the stale-build refusal of a publishing call that a seat server answers.",
+  "conditions": [
+    "The inspected record's role is `mcp-seat`, or the answering process declared the way `seat server`."
+  ],
+  "exclusions": [
+    "Other tool-server roles and the dashboard, which keep their restart advice."
+  ],
+  "id": "INV-DGTQG6",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_build_currentness.py::test_inventory_identifies_stale_servers_and_role_specific_remedies; mcp/tests/test_seat_forwarder_processes.py::test_a_thread_started_after_a_build_change_gets_a_server_of_the_new_build"
+      ],
+      "path": "l14-v2-curation"
+    },
+    "handoffEntry": "BUG-R14@v2 rule 9, the advice to reconnect",
+    "leaf": "261112-BUG-L14",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The product's advice for a stale seat server, in the `currentness.remedy` of its entry in the running-servers inventory and in the stale-build refusal that a seat server gives, is to reconnect the tool server in the seat's threads or to reload the seat, and never to restart that server.",
+  "supersedes": [],
+  "title": "A stale seat server is to be reconnected or the seat reloaded, not restarted",
+  "writer": {
+    "at": "2026-11-30T21:56:49+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
+  }
+}

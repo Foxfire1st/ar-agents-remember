@@ -1,0 +1,259 @@
+{
+  "path": "mcp/src/agents_remember/kernel/source_digest.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "2207e4775192f0df73a77fc9f1a96a2d06c2f2ef",
+        "content": "sha256:295ed58f5321da5bb92039db062e76f4091bbf471aea7344fb92b94c7452827c",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-JT9RWP",
+      "invariant": "INV-GVKHPX",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 1, the forwarder's imports",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Imports only `os`, `time` and a SHA-256 constructor (the interpreter's built-in `_sha2`, else `hashlib`), so the forwarder can compute the build's identity by path without the product.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "2207e4775192f0df73a77fc9f1a96a2d06c2f2ef",
+        "content": "sha256:8ea260803c6d78217e2707edcfb388eb37f2097b339dda7e3a375e84b0328727",
+        "locator": {
+          "kind": "symbol",
+          "name": "runtime_source_digest"
+        }
+      },
+      "id": "RLZ-TF2TM3",
+      "invariant": "INV-H8XBMZ",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 8, one digest rule",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Hashes the sorted relative paths and the bytes of the package's Python files, without `__pycache__`, under a domain prefix; it uses `_sha2` when present and `hashlib.sha256` otherwise, and with a deadline raises `TimeOver` before the next file once it has passed.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "2207e4775192f0df73a77fc9f1a96a2d06c2f2ef",
+        "content": "sha256:8ea260803c6d78217e2707edcfb388eb37f2097b339dda7e3a375e84b0328727",
+        "locator": {
+          "kind": "symbol",
+          "name": "runtime_source_digest"
+        }
+      },
+      "id": "RLZ-ZP80X8",
+      "invariant": "INV-X5YYNC",
+      "origin": {
+        "handoffEntry": "2026-11-23T02:17:08Z (1)",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Looks at the deadline before each file and once more after the last (`_in_time`). It runs in the forwarder's reader process: a read that ends after the deadline answers `late`, and the forwarder does not wait for its answer past the deadline in any case.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "The module states that this is the one build-identity rule, shared by the serving stamp and the forwarder, and that it uses `os` alone for the forwarder's memory.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "2207e4775192f0df73a77fc9f1a96a2d06c2f2ef",
+            "content": "sha256:3deb4ee9db9c903a52b05295c5700f44345c6a3ad616d35800ab0510e0e412e8",
+            "locator": {
+              "end": 10,
+              "kind": "line_range",
+              "start": 1
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "SHA-256 comes from `_sha2`, with `hashlib.sha256` where that module is missing.\n\nAnchor: `sha256`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "2207e4775192f0df73a77fc9f1a96a2d06c2f2ef",
+            "content": "sha256:f7c4364fe8d15e30416ae758dd2538bffa0c46550b2cc75770a6f35deda2ad5b",
+            "locator": {
+              "end": 18,
+              "kind": "line_range",
+              "start": 15
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "The walk lists `.py` files with `os.scandir`, does not follow folder links and skips folders it cannot list.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "2207e4775192f0df73a77fc9f1a96a2d06c2f2ef",
+            "content": "sha256:f3e6eed0706a95f9c248fa43866b0ed6cac9e40969820a44fcc6e5a7c7d0dfb8",
+            "locator": {
+              "kind": "symbol",
+              "name": "_python_files"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "A passed deadline raises `TimeOver`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "2207e4775192f0df73a77fc9f1a96a2d06c2f2ef",
+            "content": "sha256:be74b706305cfefe909fb40b3e306a5c67e52df36011ccd320d64b4afe2e66da",
+            "locator": {
+              "kind": "symbol",
+              "name": "_in_time"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "2207e4775192f0df73a77fc9f1a96a2d06c2f2ef",
+            "content": "sha256:76bdd419f20488667fa9a2a06b9bad68c9a1dc0f8473dc93a9c46980f6bfb5e4",
+            "locator": {
+              "kind": "symbol",
+              "name": "TimeOver"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "The digest hashes the domain prefix and, per sorted file, path, length and bytes; it excludes `__pycache__`, gives `None` for no files or an `OSError`, and looks at the deadline before each file and after the last.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "2207e4775192f0df73a77fc9f1a96a2d06c2f2ef",
+            "content": "sha256:8ea260803c6d78217e2707edcfb388eb37f2097b339dda7e3a375e84b0328727",
+            "locator": {
+              "kind": "symbol",
+              "name": "runtime_source_digest"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "2207e4775192f0df73a77fc9f1a96a2d06c2f2ef",
+            "content": "sha256:965ff56782c94a8cb3a41234e63270ecc4475b1207c8bfb70f0e269fa521baef",
+            "locator": {
+              "kind": "symbol",
+              "name": "_DOMAIN"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "6": {
+      "note": "The serving build stamp imports this function and records its result as the process's source digest.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "32924bf2df1c67028a252a4b35cee5d06de3dc85",
+            "content": "sha256:10c2b424212d46e536299c0ff613ae2dd198d5dcbeb281d8df0ff940a893fdeb",
+            "locator": {
+              "kind": "symbol",
+              "name": "resolve_serving_build"
+            },
+            "path": "mcp/src/agents_remember/serving/build_info.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "32924bf2df1c67028a252a4b35cee5d06de3dc85",
+            "content": "sha256:89f624379ef414bf46b4bf1692dda7a3548e4ee6aaa08b45973efe1bfa87f04a",
+            "locator": {
+              "end": 35,
+              "kind": "line_range",
+              "start": 35
+            },
+            "path": "mcp/src/agents_remember/serving/build_info.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "7": {
+      "note": "Build currentness reads the package's present digest through `build_info.runtime_source_digest`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
+            "content": "sha256:1f36cf4a1dfa2aa56a945bd87801a53f9e21a37d3159a5d5de2d3781ffc52ec7",
+            "locator": {
+              "kind": "symbol",
+              "name": "_digest"
+            },
+            "path": "mcp/src/agents_remember/serving/build_currentness.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "8": {
+      "note": "The forwarder loads this file by its path and reads the identity through the build reader with its deadline.\n\nAnchor: `Seat.locate`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:37b710e334101457d659c533dfc051ab5923532d0c503d92ec5a31b9206e6301",
+            "locator": {
+              "kind": "symbol",
+              "name": "_load"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat/forwarder.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:89127c018d2e52905cc92e4a33228ab369a29ae4b5f0928c8076cb1caf8f14ce",
+            "locator": {
+              "end": 128,
+              "kind": "line_range",
+              "start": 106
+            },
+            "path": "mcp/src/agents_remember/mcp/seat/forwarder.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "9": {
+      "note": "A test pins one value with and without `_sha2` and asserts that the serving stamp uses the same function object.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+            "content": "sha256:e890bbc3da9d0d3bfc1b19ba6fa7bacd33d991d8b474e762feb7c0e07d19a878",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_build_identity_is_one_rule_with_or_without_the_built_in_hash_module"
+            },
+            "path": "mcp/tests/test_seat_forwarder_parts.py"
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

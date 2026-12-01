@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Realized in serving/server_bindings.py, mcp/server.py and cli/role_launch_confirmation.py, and proved by the serialisation test and the three confirmation tests, each of which fails when a detached predicate is taken away."
+  },
+  "applicability": "Every binding record written by serving/server_bindings.py::register_server_binding or by mcp/seat/binding.py::BindingRegistration, and every eager-harness launch confirmation and held-seat open that reads those records (cli/role_launch_confirmation.py).",
+  "conditions": [
+    "A seat server registers its binding with detached true; a plain server and a forwarder write records without the field.",
+    "Confirmation reads the records under harness roots, without harness roots, and without /proc."
+  ],
+  "exclusions": [
+    "The legacy runtime/servers records, which carry no detached field."
+  ],
+  "id": "INV-BT54AJ",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_server_bindings.py::test_detached_binding_record_serialization_keeps_plain_json_compatible; mcp/tests/test_launch_seat_server_records.py::TestSeatServerRecords::test_under_roots_detached_records_neither_confirm_nor_count_against_the_seat, ::test_without_roots_the_seat_waits_for_its_forwarder_and_checks_the_forwarders_parent and ::test_without_proc_the_seat_waits_for_its_forwarder_and_confirms_on_it (V2-F18 and V2-F19 (4), (5): each record has a process of its own, so each detached predicate and the attached preference fail the tests when taken away); live: sandbox757/out/cand/s2/s2.log on F1's tree (two concurrent Codex seats confirmed, retried false, no multiple-bound-servers)"
+      ],
+      "path": "l14-v2-curation"
+    },
+    "handoffEntry": "bab8f008 (c) 2, detached seat-server binding records",
+    "leaf": "261112-BUG-L14",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "A seat server's binding record says `detached: true` and a plain server's record leaves the field out, so its JSON is byte-for-byte as before. Launch confirmation rests a seat only on an attached record, the forwarder's or that of a server the harness runs itself, under harness roots, without them and without `/proc`: the seat server's detached record alone keeps the seat waiting, and a detached record of another seat neither refuses the seat under its harness nor counts as a sibling of the forwarder's parent, while another seat's attached record there still refuses it.",
+  "supersedes": [],
+  "title": "Launch confirmation rests a seat only on attached binding records",
+  "writer": {
+    "at": "2026-11-30T22:31:43+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
+  }
+}

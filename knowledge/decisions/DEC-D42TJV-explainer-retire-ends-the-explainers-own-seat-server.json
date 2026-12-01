@@ -1,0 +1,116 @@
+{
+  "admission": {
+    "criteria": [
+      "real_alternatives",
+      "constrains_future_work"
+    ],
+    "justification": "Leaving the explainer's seat server to its idle rule was weighed and rejected because it would serve a deleted workspace, and the reading binds every later change to who may end a seat server."
+  },
+  "alternatives": [
+    {
+      "option": "Retire and the reclaim of an old explainer seat end every process that carries the explainer's markers, the explainer's own seat server among them; rule 3 is read with this one exception, for these two operations and for that server only.",
+      "reason": "Rule 3 forbids product machinery that manages seat servers (a hook, a stop helper, a stored address, a cleaning process). Retire is none of these: it is the explainer's own ending of all its processes, which another requirement guarantees, it finds them by the launch's variables and not by an address, and it deletes the workspace the server serves.",
+      "status": "chosen"
+    },
+    {
+      "option": "Leave the explainer's seat server out of Retire and the reclaim, so that it ends by its own idle rule.",
+      "reason": "It would keep a server alive for 30 to 40 seconds on a workspace that has just been deleted and would weaken the guarantee that Retire ends every process of the explainer.",
+      "reconsider_when": "Retire no longer deletes the workspace that the explainer's seat server serves, or the explainer's requirement no longer promises that Retire ends every process of the explainer.",
+      "status": "rejected"
+    }
+  ],
+  "consequences": [
+    "No code under canvas/ changes for this: end_processes ends the explainer's seat server as one of the processes that carry its markers.",
+    "Apart from the sandbox tool, which owns its sandbox and may end its servers by rule 10, no other caller may stop or signal a seat server.",
+    "The explainer guide says that the explainer's seat server is among the processes Retire ends."
+  ],
+  "context": "The one-tool-server-per-seat requirement (rule 3) says that the product never stops or signals a seat server. The explainer's Retire and the reclaim of an old explainer seat end every process that carries the explainer's launch markers, and the explainer's seat server carries them, because it gets the environment of the tool-server definition that started its forwarder.",
+  "decider": "The Architect's reading of rule 3 (task decision log, 2026-11-23T12:47:08Z, option A), left to the developer to strike.",
+  "id": "DEC-D42TJV",
+  "links": [
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "2ae0638d1795363f3720d48ac449c9f2df179c09",
+        "content": "sha256:7621da33b055ec6082c970076b55f89edd52ccef4ca6296a3b966900e116cf76",
+        "locator": {
+          "kind": "symbol",
+          "name": "end_processes"
+        },
+        "path": "mcp/src/agents_remember/canvas/explainer_state.py"
+      }
+    },
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "5b1738c086693bc7df299c48692b82bb3c07b680",
+        "content": "sha256:1b5cd04aafffc95bbf2206bc82fb00f8c2402a1a6e2a391e35b463200a36e38d",
+        "locator": {
+          "kind": "symbol",
+          "name": "settle_retire"
+        },
+        "path": "mcp/src/agents_remember/canvas/explainer_workspace.py"
+      }
+    },
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "ed247cdb9c51911cd9ceef881176719bb4a4a7a5",
+        "content": "sha256:7e782e5f5d95000e232dcf5c53788873471313c92f22bf01b98671eb713bb813",
+        "locator": {
+          "kind": "symbol",
+          "name": "_reclaim_old_seat"
+        },
+        "path": "mcp/src/agents_remember/canvas/explainer_service.py"
+      }
+    },
+    {
+      "relation": "explains",
+      "target": {
+        "id": "BUG-R14",
+        "packet": "requirements/BUG-R14-v2-one-tool-server-per-seat.md",
+        "task": {
+          "path": "261112_bug-fixes-and-issue-tracking",
+          "repository": "agents-remember"
+        },
+        "version": "v2"
+      }
+    },
+    {
+      "alternative": 1,
+      "relation": "reconsider_on",
+      "target": {
+        "blob": "5b1738c086693bc7df299c48692b82bb3c07b680",
+        "content": "sha256:1b5cd04aafffc95bbf2206bc82fb00f8c2402a1a6e2a391e35b463200a36e38d",
+        "locator": {
+          "kind": "symbol",
+          "name": "settle_retire"
+        },
+        "path": "mcp/src/agents_remember/canvas/explainer_workspace.py"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "path": "l14-v2-curation"
+    },
+    "handoffEntry": "2026-11-23T12:47:08Z",
+    "leaf": "261112-BUG-L14",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-decision/v1",
+  "status": "active",
+  "supersedes": [],
+  "writer": {
+    "at": "2026-11-30T21:56:49+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
+  }
+}

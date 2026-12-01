@@ -3,7 +3,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "13082cee3de98b41089657c30ec713c5b5d80885",
+        "blob": "7faade6c8571e1bf201657a6a30bc0d3921b3182",
+        "content": "sha256:70ca8a5522a76811feea32a40fc624da93cf0bce6bfe1801e3ed0a4fd4889a12",
+        "locator": {
+          "kind": "symbol",
+          "name": "unix_listeners"
+        }
+      },
+      "id": "RLZ-2NB29Y",
+      "invariant": "INV-10EV37",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 10, the sandbox",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Names the bound paths of the listening Unix sockets a process holds, from `/proc/net/unix` and its descriptors.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "7faade6c8571e1bf201657a6a30bc0d3921b3182",
         "content": "sha256:8728c00fed511ea5569798c4d2eed2a7807b24bdab44a624efc5fd9ffab281fd",
         "locator": {
           "kind": "symbol",
@@ -21,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "13082cee3de98b41089657c30ec713c5b5d80885",
+        "blob": "7faade6c8571e1bf201657a6a30bc0d3921b3182",
         "content": "sha256:ba3f044676b86c32c8f275eae8b1981b971e19febd970591b8b9b992539225cc",
         "locator": {
           "kind": "symbol",
@@ -44,10 +62,37 @@
       "targets": [
         {
           "anchor": {
-            "blob": "13082cee3de98b41089657c30ec713c5b5d80885",
-            "content": "sha256:5003107de5ffeb7400cfbe44d225f7f1512ffbcdbcac163a0826ed68b79d5e30",
+            "blob": "7faade6c8571e1bf201657a6a30bc0d3921b3182",
+            "content": "sha256:8ca9ada372879ce265e6e52e0114d1b47a9a9d2f53f43f42213901feeab904ec",
             "locator": {
               "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "A listening Unix socket is told by the `__SO_ACCEPTCON` flag in `/proc/net/unix`, and its bound name is matched to the process's descriptors; either table being unreadable gives an empty set.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7faade6c8571e1bf201657a6a30bc0d3921b3182",
+            "content": "sha256:70ca8a5522a76811feea32a40fc624da93cf0bce6bfe1801e3ed0a4fd4889a12",
+            "locator": {
+              "kind": "symbol",
+              "name": "unix_listeners"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "7faade6c8571e1bf201657a6a30bc0d3921b3182",
+            "content": "sha256:843ff1e5d6def17361a5157ab3c2ded5c89a8d024fd5da5756b6a00644b27eda",
+            "locator": {
+              "kind": "symbol",
+              "name": "_UNIX_LISTENING"
             }
           },
           "kind": "code"
