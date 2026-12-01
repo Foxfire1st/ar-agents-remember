@@ -356,12 +356,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b520c3a78cd4ab7c42e14e4dffdf122a1c563315",
+            "blob": "b5a6a6dfb18df0c427e523da758129d5bd75b2a0",
             "content": "sha256:d54efa326c1d4128e0c15e19ae1c2e3f9fb44b9af2c0cfbcfa5bca0306be0494",
             "locator": {
-              "end": 371,
+              "end": 377,
               "kind": "line_range",
-              "start": 357
+              "start": 363
             },
             "path": "pyproject.toml"
           },
@@ -374,12 +374,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "634e12133ddab010c1d81bec2cfe78ee82326179",
+            "blob": "c658644ba7700943a75d14888fcf4cb02bc12f05",
             "content": "sha256:c0cd8eca27466406884f41e852fd512a37d268491102bd1e4be5f86357445538",
             "locator": {
-              "end": 837,
+              "end": 839,
               "kind": "line_range",
-              "start": 837
+              "start": 839
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },

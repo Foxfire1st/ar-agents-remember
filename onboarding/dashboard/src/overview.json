@@ -112,7 +112,7 @@
       ]
     },
     "103": {
-      "note": "Dashboard typechecking runs on TypeScript 7; linting runs on oxlint; the compiler-API tests read the unstable surface through the single seam; setup.ts implements CSSOM CSS.escape, covered by cssEscape.test.ts.",
+      "note": "Dashboard typechecking runs on TypeScript 7 (`tsc -b`, explicit `\"types\": [\"node\"]`), linting runs on `oxlint` (`dashboard/.oxlintrc.json`), three compiler-API test files use the allowlisted `typescript-compiler-api` (`npm:typescript@^6.0.3`) alias, and `setup.ts` implements CSSOM `CSS.escape` covered by `cssEscape.test.ts`.",
       "targets": [
         {
           "anchor": {
@@ -129,15 +129,67 @@
         {
           "anchor": {
             "blob": "9e9ca68b1cc6b6036b04c4de53a36e959468f917",
-            "content": "sha256:bcf6aade7d2b28041758d82405023f05b9915219c8c83d65f612ed69be993b79",
+            "content": "sha256:45a87e7b8eedb91ebf6e57f18adf1948b040bae19dc8b598054cf3f7d2c639f5",
             "locator": {
-              "end": 165,
+              "end": 40,
               "kind": "line_range",
-              "start": 123
+              "start": 1
             },
             "path": "dashboard/src/test/setup.ts"
           },
           "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "681868bc0c46162dbd53800fb0495ee3fe9820fc",
+            "content": "sha256:2ca6f773ed38c61cc901628e59836f89a588c17b98c99498b0740e228c943124",
+            "locator": {
+              "end": 14,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "dashboard/package.json"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "681868bc0c46162dbd53800fb0495ee3fe9820fc",
+            "content": "sha256:03fc371df2e29f6dfb325f9ecbd62ae4eb8e227b9f6ece3c8da14c6dcbb76906",
+            "locator": {
+              "end": 61,
+              "kind": "line_range",
+              "start": 58
+            },
+            "path": "dashboard/package.json"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ed59621ee175228b3b6d723677965d7535d9d1b8",
+            "content": "sha256:8b19009d8fea4b0fc81fc1d3cd98ce5c8b253898cbf7ddbf613a0672b50ec8e8",
+            "locator": {
+              "end": 110,
+              "kind": "line_range",
+              "start": 100
+            },
+            "path": "dashboard/.oxlintrc.json"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ed59621ee175228b3b6d723677965d7535d9d1b8",
+            "content": "sha256:e7f6996e3b15dfb43863001c72d3a539de70e38e2a9ed20de591104a82864f66",
+            "locator": {
+              "end": 473,
+              "kind": "line_range",
+              "start": 472
+            },
+            "path": "dashboard/.oxlintrc.json"
+          },
+          "kind": "code"
         },
         {
           "anchor": {
@@ -167,7 +219,20 @@
         },
         {
           "anchor": {
-            "blob": "de887fef64730c6d2d99672a4a7ca2a9c1bc1535",
+            "blob": "9e9ca68b1cc6b6036b04c4de53a36e959468f917",
+            "content": "sha256:bcf6aade7d2b28041758d82405023f05b9915219c8c83d65f612ed69be993b79",
+            "locator": {
+              "end": 165,
+              "kind": "line_range",
+              "start": 123
+            },
+            "path": "dashboard/src/test/setup.ts"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "681868bc0c46162dbd53800fb0495ee3fe9820fc",
             "content": "sha256:c0c84d318bb6857a60843ead3d2dca64f4bf60b22c7ef9203b714fdab52f6426",
             "locator": {
               "end": 62,
@@ -175,19 +240,6 @@
               "start": 58
             },
             "path": "dashboard/package.json"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "ed59621ee175228b3b6d723677965d7535d9d1b8",
-            "content": "sha256:8b19009d8fea4b0fc81fc1d3cd98ce5c8b253898cbf7ddbf613a0672b50ec8e8",
-            "locator": {
-              "end": 110,
-              "kind": "line_range",
-              "start": 100
-            },
-            "path": "dashboard/.oxlintrc.json"
           },
           "kind": "code"
         },
@@ -206,8 +258,56 @@
       ]
     },
     "11": {
-      "note": "Fixture-honesty sweep, its five rules, its scanned roots, and the unmarked-module blind spot.",
+      "note": "Fixture-honesty sweep, its five rules, its scanned roots, and the unmarked-module blind spot. The third anchor is the guard header's own question, quoted as it is written; this row previously carried a paraphrase that occurs in no file.",
       "targets": [
+        {
+          "anchor": {
+            "blob": "8c7fdcd4a86228219ba86e14bb16588b3149b02e",
+            "content": "sha256:c0270aa988851216c53920eb498d9fb6d83d690de71e86cf7be91e94bdcbdc03",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/test/wireFixtureGuard.ts"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "8c7fdcd4a86228219ba86e14bb16588b3149b02e",
+            "content": "sha256:f21d8eb560fed0eee217854d3ff81ab2adfb0c8f56cd97417016d5f8cb0d1806",
+            "locator": {
+              "end": 3,
+              "kind": "line_range",
+              "start": 2
+            },
+            "path": "dashboard/src/test/wireFixtureGuard.ts"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "8c7fdcd4a86228219ba86e14bb16588b3149b02e",
+            "content": "sha256:87d9afb339b8148bd37f0e4ad0ab30a715763943d6df7e1aa4ffe338220f0d18",
+            "locator": {
+              "end": 57,
+              "kind": "line_range",
+              "start": 57
+            },
+            "path": "dashboard/src/test/wireFixtureGuard.ts"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "8c7fdcd4a86228219ba86e14bb16588b3149b02e",
+            "content": "sha256:c0270aa988851216c53920eb498d9fb6d83d690de71e86cf7be91e94bdcbdc03",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/test/wireFixtureGuard.ts"
+          },
+          "kind": "test"
+        },
         {
           "anchor": {
             "blob": "8c7fdcd4a86228219ba86e14bb16588b3149b02e",
@@ -317,6 +417,19 @@
     "16": {
       "note": "The generated lifecycle mirror carries the cursor beside coherent identity and version fields.  Anchor: \"export interface LifecycleOperationProjection {\"",
       "targets": [
+        {
+          "anchor": {
+            "blob": "294cebd2400db3b904f1717094a2b9ba6dcab8d5",
+            "content": "sha256:1e8dcd4d0de939997e84b63be374b12baa726481047761a5f27a26e693697fb1",
+            "locator": {
+              "end": 341,
+              "kind": "line_range",
+              "start": 286
+            },
+            "path": "dashboard/src/types/projection.ts"
+          },
+          "kind": "code"
+        },
         {
           "anchor": {
             "blob": "294cebd2400db3b904f1717094a2b9ba6dcab8d5",
@@ -877,6 +990,19 @@
         {
           "anchor": {
             "blob": "3a0f7e17199c4c1c09f40f420d48f59eb22fcbe2",
+            "content": "sha256:18d3971c47efa3f35e3b376d52f488e933714be78ed85155bbc21f613279fe0e",
+            "locator": {
+              "end": 29,
+              "kind": "line_range",
+              "start": 25
+            },
+            "path": "dashboard/vitest.config.ts"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3a0f7e17199c4c1c09f40f420d48f59eb22fcbe2",
             "content": "sha256:1d2f0ae0df146a6748a70aefe73f92099e6296d604e1582240c2784159727905",
             "locator": {
               "end": 30,
@@ -892,6 +1018,19 @@
     "39": {
       "note": "Bounded source guard scans dashboard test and support files.\n\nAnchor: `the dashboard suite does not depend on machine load`",
       "targets": [
+        {
+          "anchor": {
+            "blob": "b6e79bb85afd61a3a554983840dc0fd6f0ea7895",
+            "content": "sha256:14f4ae9e65512fd17bbff76f78e318de569fcd63e3cd9781776bbc1394268d28",
+            "locator": {
+              "end": 237,
+              "kind": "line_range",
+              "start": 212
+            },
+            "path": "dashboard/src/test/loadIndependence.test.ts"
+          },
+          "kind": "test"
+        },
         {
           "anchor": {
             "blob": "b6e79bb85afd61a3a554983840dc0fd6f0ea7895",
@@ -1309,8 +1448,34 @@
       ]
     },
     "56": {
-      "note": "Wire discovery and fixture scope retain named blind spots.",
+      "note": "Wire discovery and fixture scope retain named blind spots",
       "targets": [
+        {
+          "anchor": {
+            "blob": "8c7fdcd4a86228219ba86e14bb16588b3149b02e",
+            "content": "sha256:228b40a1b4a26175d5b50622f2b437b9c8fce369ea8db5aee02d6b75175c21ac",
+            "locator": {
+              "end": 73,
+              "kind": "line_range",
+              "start": 22
+            },
+            "path": "dashboard/src/test/wireFixtureGuard.ts"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "8c7fdcd4a86228219ba86e14bb16588b3149b02e",
+            "content": "sha256:183b71980d621f3113fb518ec33ce6d50cdc73a9ba69913f89ed4dc4b0e4e3af",
+            "locator": {
+              "end": 136,
+              "kind": "line_range",
+              "start": 105
+            },
+            "path": "dashboard/src/test/wireFixtureGuard.ts"
+          },
+          "kind": "test"
+        },
         {
           "anchor": {
             "blob": "8c7fdcd4a86228219ba86e14bb16588b3149b02e",
@@ -1721,6 +1886,19 @@
             "locator": {
               "kind": "symbol",
               "name": "_place_listed_child"
+            },
+            "path": "mcp/src/agents_remember/observer/task_entries.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "404cb39598712d9d598318bb486bad17c7f604a4",
+            "content": "sha256:ee9a7b94ba0aa56862d632811a4d0b128aa495307d53aec69f208cb1afadc314",
+            "locator": {
+              "end": 506,
+              "kind": "line_range",
+              "start": 430
             },
             "path": "mcp/src/agents_remember/observer/task_entries.py"
           },

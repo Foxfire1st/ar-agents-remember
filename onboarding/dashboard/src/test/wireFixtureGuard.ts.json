@@ -5,9 +5,11 @@
     {
       "anchor": {
         "blob": "8c7fdcd4a86228219ba86e14bb16588b3149b02e",
-        "content": "sha256:c0270aa988851216c53920eb498d9fb6d83d690de71e86cf7be91e94bdcbdc03",
+        "content": "sha256:b5d31bca8038c11bad0dec3d08787ca98e53b1b02e3c52ee29493e162849509c",
         "locator": {
-          "kind": "file"
+          "end": 76,
+          "kind": "line_range",
+          "start": 75
         }
       },
       "id": "RLZ-XRC3C6",
@@ -16,7 +18,7 @@
         "handoffEntry": "DEP-R06@v1 §3 (TypeScript 7.0.2 + Option B compiler-API alias)",
         "leaf": "261125-DEP-L6"
       },
-      "rationale": "The guard opens one session through src/test/compilerProgram.ts and reads the AST, checker and kinds from it; it imports no compiler package.",
+      "rationale": "Imports the TypeScript 6.0.3 JS compiler API through the allowlisted typescript-compiler-api alias until TypeScript 7's programmatic API leaves unstable/.",
       "role": "support"
     }
   ],

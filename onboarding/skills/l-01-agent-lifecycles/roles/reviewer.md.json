@@ -290,12 +290,10 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
-            "content": "sha256:ae423ef5ce24589e728f42b66130667ec40ca5e7a77bf293c4b408ad49958594",
+            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
+            "content": "sha256:25383de5856874f0bc7e95989899281214d9f000a249f7e8b56e1df7df71e02e",
             "locator": {
-              "end": 21,
-              "kind": "line_range",
-              "start": 21
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -367,24 +365,10 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
-            "content": "sha256:5e4ac8388e78e8ac4ccfd74f7320b5dda34cdf453f7087a23f49f3ddd9ded1b2",
+            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
+            "content": "sha256:25383de5856874f0bc7e95989899281214d9f000a249f7e8b56e1df7df71e02e",
             "locator": {
-              "end": 21,
-              "kind": "line_range",
-              "start": 17
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
-            "content": "sha256:3e8818385f268753c9b20f68d4df069d91eef0021d6c4d15706f15b07f693dd4",
-            "locator": {
-              "end": 34,
-              "kind": "line_range",
-              "start": 34
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -451,12 +435,10 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
-            "content": "sha256:ae423ef5ce24589e728f42b66130667ec40ca5e7a77bf293c4b408ad49958594",
+            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
+            "content": "sha256:25383de5856874f0bc7e95989899281214d9f000a249f7e8b56e1df7df71e02e",
             "locator": {
-              "end": 21,
-              "kind": "line_range",
-              "start": 21
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -469,11 +451,9 @@
         {
           "anchor": {
             "blob": "a1f679d7e4a74886a85d0cceb49f427a011ae40a",
-            "content": "sha256:9d2c5ff396c5da2871681d8892da67c88dbbf87ab266cba100d4fc5be5523374",
+            "content": "sha256:ba4a13841a23d297cc8d32f1ca51ce110f724b7dcdd866e5b53da78eacb0508f",
             "locator": {
-              "end": 14,
-              "kind": "line_range",
-              "start": 14
+              "kind": "file"
             },
             "path": "skills/l-01-agent-lifecycles/operations/review.md"
           },
@@ -481,24 +461,10 @@
         },
         {
           "anchor": {
-            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
-            "content": "sha256:3e12c7d43375ba9757309ac36904327785ada260ce384ef203b97c0ea55366e1",
+            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
+            "content": "sha256:25383de5856874f0bc7e95989899281214d9f000a249f7e8b56e1df7df71e02e",
             "locator": {
-              "end": 21,
-              "kind": "line_range",
-              "start": 19
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
-            "content": "sha256:3dbf395d87e12a9b9c3809a8f906e57a2309f72d2b155ef839453316d606f9f1",
-            "locator": {
-              "end": 35,
-              "kind": "line_range",
-              "start": 35
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -667,24 +633,10 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
-            "content": "sha256:ae423ef5ce24589e728f42b66130667ec40ca5e7a77bf293c4b408ad49958594",
+            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
+            "content": "sha256:25383de5856874f0bc7e95989899281214d9f000a249f7e8b56e1df7df71e02e",
             "locator": {
-              "end": 21,
-              "kind": "line_range",
-              "start": 21
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
-            "content": "sha256:3dbf395d87e12a9b9c3809a8f906e57a2309f72d2b155ef839453316d606f9f1",
-            "locator": {
-              "end": 35,
-              "kind": "line_range",
-              "start": 35
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -692,11 +644,9 @@
         {
           "anchor": {
             "blob": "a1f679d7e4a74886a85d0cceb49f427a011ae40a",
-            "content": "sha256:f365fa2b998a370dbe27c259ddbc109672edee5c5e7b9bd0630c56989ecd15e0",
+            "content": "sha256:ba4a13841a23d297cc8d32f1ca51ce110f724b7dcdd866e5b53da78eacb0508f",
             "locator": {
-              "end": 26,
-              "kind": "line_range",
-              "start": 21
+              "kind": "file"
             },
             "path": "skills/l-01-agent-lifecycles/operations/review.md"
           },
@@ -782,24 +732,10 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
-            "content": "sha256:ae423ef5ce24589e728f42b66130667ec40ca5e7a77bf293c4b408ad49958594",
+            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
+            "content": "sha256:25383de5856874f0bc7e95989899281214d9f000a249f7e8b56e1df7df71e02e",
             "locator": {
-              "end": 21,
-              "kind": "line_range",
-              "start": 21
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
-            "content": "sha256:ea0fe48290b138f15f34b2663888b5395e0436081f248382377e82120c685db6",
-            "locator": {
-              "end": 27,
-              "kind": "line_range",
-              "start": 27
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -807,11 +743,9 @@
         {
           "anchor": {
             "blob": "a1f679d7e4a74886a85d0cceb49f427a011ae40a",
-            "content": "sha256:9d2c5ff396c5da2871681d8892da67c88dbbf87ab266cba100d4fc5be5523374",
+            "content": "sha256:ba4a13841a23d297cc8d32f1ca51ce110f724b7dcdd866e5b53da78eacb0508f",
             "locator": {
-              "end": 14,
-              "kind": "line_range",
-              "start": 14
+              "kind": "file"
             },
             "path": "skills/l-01-agent-lifecycles/operations/review.md"
           },
@@ -820,24 +754,9 @@
         {
           "anchor": {
             "blob": "b47080ef700a024673e2fa745ce4495f344b2581",
-            "content": "sha256:34c8280b28a6ac4528110c65a902e8b7165c0868cad71985df97dd77b0c8dd7c",
+            "content": "sha256:0e8f110659e7c79f656f0efc4dc2df26b49dc311ce17ee40f6a003bcc46a8c6e",
             "locator": {
-              "end": 17,
-              "kind": "line_range",
-              "start": 15
-            },
-            "path": "skills/l-01-agent-lifecycles/reference/review/rounds-and-late-findings.md"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "b47080ef700a024673e2fa745ce4495f344b2581",
-            "content": "sha256:b28f4b66e0a42cc880b4c772e5a80d6784b2b3b217787f5ee7e90f3886eca394",
-            "locator": {
-              "end": 61,
-              "kind": "line_range",
-              "start": 55
+              "kind": "file"
             },
             "path": "skills/l-01-agent-lifecycles/reference/review/rounds-and-late-findings.md"
           },

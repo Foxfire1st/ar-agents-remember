@@ -1,0 +1,50 @@
+{
+  "anchor": {
+    "blob": "bb47ea538620d0f317230286f117e861235f7fc8",
+    "content": "sha256:15ff18ed053a6311809208a3acc646a974175c25b13f5f4dd8a7a2ced2a41ec3",
+    "locator": {
+      "kind": "symbol",
+      "name": "PY_BEFORE"
+    },
+    "path": "dashboard/src/panels/file-viewer/serverHighlights.test.tsx"
+  },
+  "id": "WKN-WZTTM1",
+  "kind": "debt",
+  "measurement": {
+    "commit": "2f4ecc18bbfca1421ed6153c46c87b04dbab59b4",
+    "date": "2026-11-30",
+    "how": "npm run build (Panda 1.12.3 sheet:process), reproduced on the pristine 2f4ecc18b base",
+    "number": 1,
+    "unit": "non-fatal log line"
+  },
+  "origin": {
+    "handoff": {
+      "path": "261125-DEP-L16-curator.json"
+    },
+    "handoffEntry": "261125-DEP-L16 W-PANDA-FIXTURE-LOG",
+    "leaf": "261125-DEP-L16",
+    "task": "261125-DEP"
+  },
+  "revision": 1,
+  "schema": "ar-weakness/v1",
+  "seen": {
+    "role": "worker",
+    "task": "261125-DEP-L16"
+  },
+  "state": "open",
+  "statement": "Panda 1.12.3 extracts the PY_BEFORE Python fixture as a content utility during the dashboard build and logs a non-fatal sheet:process error on every run; the build still exits 0.",
+  "writer": {
+    "at": "2026-11-30T14:19:58+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L16",
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "role": "curator",
+    "seat": "4ee62efa-f33d-400f-85e6-bc9ca24e68e7",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

@@ -1,11 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "b8c3ef31118385afb8b744d7f6d137aec3a1ed8c",
+    "codeTree": "aea8ce7cb386c38125e7ff0f8e4c7f05ec4c6741",
     "commit": "3ecbb52312193fcb4b253afa3d6b315aa823d4de",
     "role": "curator",
-    "statement": "Re-confirmed CONTRIBUTING.md at the merged DEP master-sync tree b8c3ef31 (DEP master over main 6aee068c). Re-confirmed CONTRIBUTING.md at candidate aa6179f2 on base b2d437d0 (DEP-R22@v1): its statement that mcp/certification-profile-v1.json names four certification gates in a fixed order still holds after the main merge; the gate list is unchanged and the profile regeneration was a no-op (profileDigest bc10ae05), and every recorded link resolves at the new tree. Re-read CONTRIBUTING.md against BUG-L69 tree a979bcb2 (code 970acd0c, synced with L76 and L78; this leaf's diff is the one reviewed at 834a7f2a, and the document itself is unchanged by L76 and L78): its pytest settings list and its per-run environment (own home with configuration, data and cache folders, no user Git configuration, no inherited credentials) still hold after the retention policy in pyproject.toml and the per-test data-home and module-folder fixtures in conftest.py; nothing it states changed. L78's stash-ownership change, which this tree includes, leaves it true as L78 confirmed: its catalog descriptions and its sync-commit and Commit-Check-Pass passages still match, and the isolation recovery it does not describe takes back only its own entry.",
+    "statement": "Re-confirmed CONTRIBUTING.md at the L16 synced candidate on the merged DEP master tip: its worktree, closeout and checking instructions stand; the manifest now carries motion ^14.14.0, jsdom ^31.0.1, vitest ^5.1.2 and the six in-range refreshes, and every recorded link resolves at this candidate.",
     "task": "261125-DEP-L16",
-    "uncommitted": false
+    "uncommitted": true
   },
   "document": "CONTRIBUTING.md",
   "id": "DPD-78737N",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 49,
+  "revision": 50,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -76,7 +76,7 @@
       "path": ".dagger/src/agents_remember_quality/main.py"
     },
     {
-      "blob": "190b7d582a725e8e76a6540a5680aaebc673b3ef",
+      "blob": "cfe5171cf61ecc409aa4ad7893c776aeee2ec826",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -116,7 +116,7 @@
       "path": "scripts/test-under-load.sh"
     },
     {
-      "blob": "de887fef64730c6d2d99672a4a7ca2a9c1bc1535",
+      "blob": "681868bc0c46162dbd53800fb0495ee3fe9820fc",
       "kind": "file",
       "path": "dashboard/package.json"
     },
@@ -212,21 +212,17 @@
     }
   ],
   "writer": {
-    "at": "2026-12-01T02:31:30+01:00",
+    "at": "2026-12-01T03:17:53+01:00",
     "by": "agent",
-    "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-18",
     "effort": "unknown",
-    "harness": "unknown",
-    "model": "unknown",
-    "role": "unknown",
-    "seat": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L16",
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "role": "curator",
+    "seat": "35c6fc21-2388-44bf-ac0a-2e3c27fd38ea",
     "task": "261125-DEP",
     "unknown": {
-      "effort": "no launch receipt of the caller was found",
-      "harness": "no launch receipt of the caller was found",
-      "model": "no launch receipt of the caller was found",
-      "role": "the write request named no caller",
-      "seat": "the write request named no caller"
+      "effort": "the launch receipt does not hold the effort"
     }
   }
 }

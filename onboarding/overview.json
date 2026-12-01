@@ -374,7 +374,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b520c3a78cd4ab7c42e14e4dffdf122a1c563315",
+            "blob": "b5a6a6dfb18df0c427e523da758129d5bd75b2a0",
             "content": "sha256:90847aaa9f7b2bb210eccc1b78f3fe7a2e1e7d70ebfe59bb019d5d8f805ff611",
             "locator": {
               "end": 41,
@@ -871,12 +871,10 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cdb1cc9694ace3b805dda92637bead3d015f32dd",
-            "content": "sha256:ae423ef5ce24589e728f42b66130667ec40ca5e7a77bf293c4b408ad49958594",
+            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
+            "content": "sha256:25383de5856874f0bc7e95989899281214d9f000a249f7e8b56e1df7df71e02e",
             "locator": {
-              "end": 21,
-              "kind": "line_range",
-              "start": 21
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/reviewer.md"
           },
@@ -4312,12 +4310,12 @@
         },
         {
           "anchor": {
-            "blob": "b520c3a78cd4ab7c42e14e4dffdf122a1c563315",
+            "blob": "b5a6a6dfb18df0c427e523da758129d5bd75b2a0",
             "content": "sha256:a45f05c153d1b724bd7bfe5527b5534499d94b58cd5742e0a22db07b37cb65f7",
             "locator": {
-              "end": 371,
+              "end": 377,
               "kind": "line_range",
-              "start": 370
+              "start": 376
             },
             "path": "pyproject.toml"
           },
@@ -4999,12 +4997,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b520c3a78cd4ab7c42e14e4dffdf122a1c563315",
+            "blob": "b5a6a6dfb18df0c427e523da758129d5bd75b2a0",
             "content": "sha256:a45f05c153d1b724bd7bfe5527b5534499d94b58cd5742e0a22db07b37cb65f7",
             "locator": {
-              "end": 371,
+              "end": 377,
               "kind": "line_range",
-              "start": 370
+              "start": 376
             },
             "path": "pyproject.toml"
           },

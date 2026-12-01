@@ -1,9 +1,10 @@
 {
   "path": "dashboard/package.json",
+  "proves": [],
   "realizes": [
     {
       "anchor": {
-        "blob": "de887fef64730c6d2d99672a4a7ca2a9c1bc1535",
+        "blob": "681868bc0c46162dbd53800fb0495ee3fe9820fc",
         "content": "sha256:ed9d4ac2f4dc69d90c3f0ca23ca818cd902b84d180adc5ed9038f2a157179b4c",
         "locator": {
           "end": 10,
@@ -22,7 +23,7 @@
     },
     {
       "anchor": {
-        "blob": "de887fef64730c6d2d99672a4a7ca2a9c1bc1535",
+        "blob": "681868bc0c46162dbd53800fb0495ee3fe9820fc",
         "content": "sha256:2ca6f773ed38c61cc901628e59836f89a588c17b98c99498b0740e228c943124",
         "locator": {
           "end": 14,
@@ -41,8 +42,8 @@
     },
     {
       "anchor": {
-        "blob": "de887fef64730c6d2d99672a4a7ca2a9c1bc1535",
-        "content": "sha256:44a2c9f8a175a5865f6a202e471e6cef7e0aedb13f2df88cef490ff108e61348",
+        "blob": "681868bc0c46162dbd53800fb0495ee3fe9820fc",
+        "content": "sha256:b519ba97050c2ffd798b866f55815bc0d529ee19c098fc7782a9113e556e3cbb",
         "locator": {
           "kind": "file"
         }
@@ -58,10 +59,12 @@
     },
     {
       "anchor": {
-        "blob": "de887fef64730c6d2d99672a4a7ca2a9c1bc1535",
-        "content": "sha256:44a2c9f8a175a5865f6a202e471e6cef7e0aedb13f2df88cef490ff108e61348",
+        "blob": "681868bc0c46162dbd53800fb0495ee3fe9820fc",
+        "content": "sha256:68b32729828448014def6c8925e02d9f0aa565f2883b5103a83df81c6407792e",
         "locator": {
-          "kind": "file"
+          "end": 64,
+          "kind": "line_range",
+          "start": 44
         }
       },
       "id": "RLZ-HDYGR9",
@@ -70,13 +73,13 @@
         "handoffEntry": "DEP-R06@v1 §3 (TS 7 + Option B) post-sync reattach",
         "leaf": "261125-DEP-L6"
       },
-      "rationale": "The manifest declares TypeScript 7 and no compiler-API alias; the compiler-API tests read its unstable surface through src/test/compilerProgram.ts.",
+      "rationale": "Upgrades typescript to ^7.0.2 for tsc -b/typecheck/build and declares typescript-compiler-api aliased to npm:typescript@^6.0.3 (newest release line still shipping lib/typescript.js).",
       "role": "primary-authority"
     },
     {
       "anchor": {
-        "blob": "de887fef64730c6d2d99672a4a7ca2a9c1bc1535",
-        "content": "sha256:e53c5ec3d5e6ceac8272ec7db629792e4745009c8eb980ba23b60d8f312128e1",
+        "blob": "681868bc0c46162dbd53800fb0495ee3fe9820fc",
+        "content": "sha256:48c2a523d0a46fe9f303d14ed57211140fec5169f3c817e72d0e8de3384a6cbf",
         "locator": {
           "end": 62,
           "kind": "line_range",
@@ -99,7 +102,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "de887fef64730c6d2d99672a4a7ca2a9c1bc1535",
+            "blob": "681868bc0c46162dbd53800fb0495ee3fe9820fc",
             "content": "sha256:82650815407469c0cbeee5919694ec239fb2a7f649a08198ac8a1e55d2e804d1",
             "locator": {
               "end": 48,
@@ -112,12 +115,22 @@
       ]
     },
     "2": {
-      "note": "The manifest separates dashboard dependencies, development dependencies and executable scripts.",
+      "note": "The manifest separates dashboard dependencies (without `@codemirror/lang-*` packs), development dependencies and executable scripts.\n\nAnchor: `devDependencies`",
       "targets": [
         {
           "anchor": {
-            "blob": "de887fef64730c6d2d99672a4a7ca2a9c1bc1535",
-            "content": "sha256:6552cdde082370bc22f9f49b2c48223835eab22e70cd7f12605b2ba61124c2a0",
+            "blob": "681868bc0c46162dbd53800fb0495ee3fe9820fc",
+            "content": "sha256:b519ba97050c2ffd798b866f55815bc0d529ee19c098fc7782a9113e556e3cbb",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "681868bc0c46162dbd53800fb0495ee3fe9820fc",
+            "content": "sha256:37f0df0581611c6fd8b8abbf450437552f2f54044c8dceea54a6b24d55403f26",
             "locator": {
               "end": 63,
               "kind": "line_range",
@@ -129,11 +142,48 @@
       ]
     },
     "3": {
-      "note": "Linting delegates to `oxlint .`; typechecking and build run `tsc -b` on `typescript`, and the compiler-API tests read its unstable surface through the single `src/test/compilerProgram.ts` seam.",
+      "note": "Linting delegates to `oxlint .`; typechecking and build run `tsc -b` on `typescript`, while `typescript-compiler-api` aliases `npm:typescript@^6.0.3` under `.oxlintrc.json`'s three-file restriction.\n\nAnchor: `typescript-compiler-api`",
       "targets": [
         {
           "anchor": {
-            "blob": "de887fef64730c6d2d99672a4a7ca2a9c1bc1535",
+            "blob": "681868bc0c46162dbd53800fb0495ee3fe9820fc",
+            "content": "sha256:2ca6f773ed38c61cc901628e59836f89a588c17b98c99498b0740e228c943124",
+            "locator": {
+              "end": 14,
+              "kind": "line_range",
+              "start": 10
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "681868bc0c46162dbd53800fb0495ee3fe9820fc",
+            "content": "sha256:03fc371df2e29f6dfb325f9ecbd62ae4eb8e227b9f6ece3c8da14c6dcbb76906",
+            "locator": {
+              "end": 61,
+              "kind": "line_range",
+              "start": 58
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ed59621ee175228b3b6d723677965d7535d9d1b8",
+            "content": "sha256:8b19009d8fea4b0fc81fc1d3cd98ce5c8b253898cbf7ddbf613a0672b50ec8e8",
+            "locator": {
+              "end": 110,
+              "kind": "line_range",
+              "start": 100
+            },
+            "path": "dashboard/.oxlintrc.json"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "681868bc0c46162dbd53800fb0495ee3fe9820fc",
             "content": "sha256:ec644c1c889f0e657d06d3f3fc4d68bcbe3dd575ceb1b25fb5c265ce0f4eb2e7",
             "locator": {
               "end": 14,
@@ -146,11 +196,23 @@
       ]
     },
     "4": {
-      "note": "The manifest declares `@pandacss/dev` and both default Panda presets at `^2.6.0`.",
+      "note": "The manifest declares `@pandacss/dev` and both default Panda presets at `^2.6.0`.\n\nAnchor: `@pandacss/dev`",
       "targets": [
         {
           "anchor": {
-            "blob": "de887fef64730c6d2d99672a4a7ca2a9c1bc1535",
+            "blob": "681868bc0c46162dbd53800fb0495ee3fe9820fc",
+            "content": "sha256:6d329b47dcd36174ecd64f019c8e4924e150fb0b655a6a9494ece755b9c01db9",
+            "locator": {
+              "end": 47,
+              "kind": "line_range",
+              "start": 45
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "681868bc0c46162dbd53800fb0495ee3fe9820fc",
             "content": "sha256:89caaa9a4ca90074bfe4c9237a9dd73bcf103a3d107c8c8bcceccedea1ec1fdc",
             "locator": {
               "end": 48,
@@ -163,11 +225,11 @@
       ]
     },
     "5": {
-      "note": "All Panda code-generation scripts pass `--clean`; `prepare` uses `--log-level silent`.",
+      "note": "All three Panda code-generation scripts pass `--clean`; `prepare` uses `--log-level silent`.\n\nAnchor: `codegen`",
       "targets": [
         {
           "anchor": {
-            "blob": "de887fef64730c6d2d99672a4a7ca2a9c1bc1535",
+            "blob": "681868bc0c46162dbd53800fb0495ee3fe9820fc",
             "content": "sha256:ed9d4ac2f4dc69d90c3f0ca23ca818cd902b84d180adc5ed9038f2a157179b4c",
             "locator": {
               "end": 10,
@@ -184,7 +246,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "de887fef64730c6d2d99672a4a7ca2a9c1bc1535",
+            "blob": "681868bc0c46162dbd53800fb0495ee3fe9820fc",
             "content": "sha256:c682cae0049ce38d5d079e9d0f2f07cfdf7e81e864d27bb591121a54a6330051",
             "locator": {
               "end": 63,

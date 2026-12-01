@@ -1,0 +1,858 @@
+{
+  "closed": true,
+  "leaf": "261125-DEP-L16",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-01T03:28:30+01:00",
+      "by": "agent",
+      "effort": "unknown",
+      "harness": "hermes",
+      "leaf": "261125-DEP-L16",
+      "model": "opencode-go:deepseek-v4.1-flash",
+      "role": "curator",
+      "seat": "35c6fc21-2388-44bf-ac0a-2e3c27fd38ea",
+      "task": "261125-DEP",
+      "unknown": {
+        "effort": "the launch receipt does not hold the effort"
+      }
+    },
+    "reviewer": {
+      "at": "2026-12-01T03:28:30+01:00",
+      "by": "agent",
+      "effort": "unknown",
+      "harness": "hermes",
+      "leaf": "261125-DEP-L16",
+      "model": "opencode-go:deepseek-v4.1-flash",
+      "role": "reviewer",
+      "seat": "760346cc-3996-4030-adee-3baf657ac1ab",
+      "task": "261125-DEP",
+      "unknown": {
+        "effort": "the launch receipt does not hold the effort"
+      }
+    },
+    "round": 7,
+    "tree": "f2ddf330bf6731b9bdeff6dc597099cdfd6e336b",
+    "verdictRef": "notes/reports/reviewer/760346cc-3996-4030-adee-3baf657ac1ab/261125-DEP-L16-sync-delta-third-master.md"
+  },
+  "rows": [
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "681868bc0c46162dbd53800fb0495ee3fe9820fc",
+            "content": "sha256:68b32729828448014def6c8925e02d9f0aa565f2883b5103a83df81c6407792e",
+            "locator": {
+              "end": 64,
+              "kind": "line_range",
+              "start": 44
+            },
+            "path": "dashboard/package.json"
+          },
+          "before": {
+            "blob": "de887fef64730c6d2d99672a4a7ca2a9c1bc1535",
+            "content": "sha256:44a2c9f8a175a5865f6a202e471e6cef7e0aedb13f2df88cef490ff108e61348",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/package.json"
+          },
+          "id": "RLZ-HDYGR9"
+        },
+        {
+          "after": {
+            "blob": "8c7fdcd4a86228219ba86e14bb16588b3149b02e",
+            "content": "sha256:b5d31bca8038c11bad0dec3d08787ca98e53b1b02e3c52ee29493e162849509c",
+            "locator": {
+              "end": 76,
+              "kind": "line_range",
+              "start": 75
+            },
+            "path": "dashboard/src/test/wireFixtureGuard.ts"
+          },
+          "before": {
+            "blob": "8c7fdcd4a86228219ba86e14bb16588b3149b02e",
+            "content": "sha256:c0270aa988851216c53920eb498d9fb6d83d690de71e86cf7be91e94bdcbdc03",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/test/wireFixtureGuard.ts"
+          },
+          "id": "RLZ-XRC3C6"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-279R6S",
+      "items": [
+        "sha256:4a071d780358c4fd91b5af1090e4cdf3926e632c5cdc19e1702bb61befaa8146"
+      ],
+      "reason": "The L16 motion/jsdom moves and the wire fixture guard alias lines changed the entries the TypeScript 7 statement cites; the statement holds and both entries are re-anchored at the synced tree.",
+      "revision": 2,
+      "subject": "INV-C9JJFK"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "cfe5171cf61ecc409aa4ad7893c776aeee2ec826",
+            "content": "sha256:3df8500aece9881c488f645603b3912926d0bd747ca6e644414a4183141f3fcc",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "190b7d582a725e8e76a6540a5680aaebc673b3ef",
+            "content": "sha256:f56d6af4fc631937a91e182dbad06917d412a17cb113e9b507377246ee10ec7b",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-5KKG1K"
+        },
+        {
+          "after": {
+            "blob": "cfe5171cf61ecc409aa4ad7893c776aeee2ec826",
+            "content": "sha256:030bb51bd3daee18426cf077221dce3eb9e75e4fa369893fba181d457580fd58",
+            "locator": {
+              "end": 587,
+              "kind": "line_range",
+              "start": 587
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "190b7d582a725e8e76a6540a5680aaebc673b3ef",
+            "content": "sha256:992899f0afb73fe33d373ba00e3f50b6e3ded078c7eb1298b8bf1ab0770c0f8b",
+            "locator": {
+              "end": 587,
+              "kind": "line_range",
+              "start": 587
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-Z74C0T"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-2DKXRH",
+      "items": [
+        "sha256:92860a95cd07632c2d83996964ed298fa25a6e94f2fb53e353a16a384d7f5dc8"
+      ],
+      "reason": "The L16's profile regeneration renews the two-lock digests the invariant governs; the rule holds and its two entries are re-anchored at the synced profile 709490c9 and the dependency-refresh test.",
+      "revision": 1,
+      "subject": "INV-JFXH4G"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-5D1YF8",
+      "items": [
+        "sha256:b785886aa88295a4cbfef6ef276604026136b328cee68476227813aea0e1cafb"
+      ],
+      "reason": "The overview describes the certification profile's role; the digest renewal changes no counted statement.",
+      "sources": [
+        {
+          "blob": "cfe5171cf61ecc409aa4ad7893c776aeee2ec826",
+          "path": "mcp/certification-profile-v1.json"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a54aa8a2f30a22785420514e7cfd82be4f81b833",
+            "content": "sha256:87289a81b5183d4b2f0bc66decb687918460a8df21386239f13497f36415bbc8",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_module_and_profile_playwright_carriers_agree"
+            },
+            "path": "mcp/tests/test_dependency_refresh_automation.py"
+          },
+          "before": {
+            "blob": "a54aa8a2f30a22785420514e7cfd82be4f81b833",
+            "content": "sha256:87289a81b5183d4b2f0bc66decb687918460a8df21386239f13497f36415bbc8",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_module_and_profile_playwright_carriers_agree"
+            },
+            "path": "mcp/tests/test_dependency_refresh_automation.py"
+          },
+          "id": "PRF-89B3RX"
+        },
+        {
+          "after": {
+            "blob": "a54aa8a2f30a22785420514e7cfd82be4f81b833",
+            "content": "sha256:780125c8c63c705567db8747d521dbbcf6960fd57998fc994c3521419205f5eb",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_profile_playwright_image_tracks_the_dashboard_lockfile"
+            },
+            "path": "mcp/tests/test_dependency_refresh_automation.py"
+          },
+          "before": {
+            "blob": "a54aa8a2f30a22785420514e7cfd82be4f81b833",
+            "content": "sha256:780125c8c63c705567db8747d521dbbcf6960fd57998fc994c3521419205f5eb",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_profile_playwright_image_tracks_the_dashboard_lockfile"
+            },
+            "path": "mcp/tests/test_dependency_refresh_automation.py"
+          },
+          "id": "PRF-D1Y3FK"
+        },
+        {
+          "after": {
+            "blob": "a54aa8a2f30a22785420514e7cfd82be4f81b833",
+            "content": "sha256:f62d4b4702c5633936ccab31c4c952802e72d41a94673e973ddd190122660022",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_profile_rail_lock_digests_track_both_runtime_lockfiles"
+            },
+            "path": "mcp/tests/test_dependency_refresh_automation.py"
+          },
+          "before": {
+            "blob": "a54aa8a2f30a22785420514e7cfd82be4f81b833",
+            "content": "sha256:f62d4b4702c5633936ccab31c4c952802e72d41a94673e973ddd190122660022",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_profile_rail_lock_digests_track_both_runtime_lockfiles"
+            },
+            "path": "mcp/tests/test_dependency_refresh_automation.py"
+          },
+          "id": "PRF-E4FC7T"
+        },
+        {
+          "after": {
+            "blob": "cfe5171cf61ecc409aa4ad7893c776aeee2ec826",
+            "content": "sha256:b9de8600bcffe5999ffc21f443bf406aa7f4933bcb725810b17500a45b3f2911",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "190b7d582a725e8e76a6540a5680aaebc673b3ef",
+            "content": "sha256:faf063be7e640d87d32b5c128ab116e844beb90bdc4cec3654e2243d63c20d70",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-KGQVY0"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-9JF3NR",
+      "items": [
+        "sha256:9a096f3d4d87896cdb208629a6792d06034d5ccbd0945eaf8af1a577004cc61c"
+      ],
+      "reason": "The L16's profile regeneration renews the lock digests the Dagger/profile statement cites; the Dagger image tag and the profile digest rule hold and the entries are re-anchored at the synced profile.",
+      "revision": 1,
+      "subject": "INV-EKZD14"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7VGMWY",
+          "revision": 2
+        },
+        {
+          "id": "INV-XG226D",
+          "revision": 2
+        },
+        {
+          "id": "INV-XWNDYE",
+          "revision": 1
+        },
+        {
+          "id": "INV-Y2SXDZ",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-BP8HQ9",
+      "items": [
+        "sha256:a49254079e560ebd680fcf353c703a8e389cc74f14f486cdd8dd45adbd994fcf"
+      ],
+      "reason": "The leaf changes dashboard dependencies and certification digests; the four examined members' Python-runtime statements are untouched and no member record changes.",
+      "revision": 3,
+      "subject": "FAM-Z69A94"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "681868bc0c46162dbd53800fb0495ee3fe9820fc",
+            "content": "sha256:b519ba97050c2ffd798b866f55815bc0d529ee19c098fc7782a9113e556e3cbb",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/package.json"
+          },
+          "before": {
+            "blob": "de887fef64730c6d2d99672a4a7ca2a9c1bc1535",
+            "content": "sha256:44a2c9f8a175a5865f6a202e471e6cef7e0aedb13f2df88cef490ff108e61348",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/package.json"
+          },
+          "id": "RLZ-DQ09BN"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-EFFP58",
+      "items": [
+        "sha256:e8608ba347e7651c7ca15291dc02fa18c1af22150f13fe507973966df5d0fb6a"
+      ],
+      "reason": "The dashboard manifest moves the motion range from ^12.0.0 to ^14.14.0 at dashboard/package.json:32 (major 12→14) and the lock resolves motion 14.14.0; the declaration stays a caret range, so the invariant's statement and its whole-file entry anchor stand.",
+      "revision": 1,
+      "subject": "INV-41H1CS"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "cfe5171cf61ecc409aa4ad7893c776aeee2ec826",
+            "content": "sha256:b9de8600bcffe5999ffc21f443bf406aa7f4933bcb725810b17500a45b3f2911",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "190b7d582a725e8e76a6540a5680aaebc673b3ef",
+            "content": "sha256:faf063be7e640d87d32b5c128ab116e844beb90bdc4cec3654e2243d63c20d70",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-SM460F"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-FPRBR4",
+      "items": [
+        "sha256:0b0e98e6f5abb5ccf8ae0459a25961b3895d8b21c7099d09683a2988e059dab8"
+      ],
+      "reason": "The profile's profileDigest and every Node runtimeInputs lockDigest are renewed against dashboard/package-lock.json; no rail list or lane catalog membership changed, so the entry is re-anchored at the candidate.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "adb5254d182ccd9df32af97c59a841e086bd46c6",
+            "content": "sha256:8c13924584697e32a406063ed0aa6b3b43fcf54787b555d5d51974621fa86d79",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/package-lock.json"
+          },
+          "before": {
+            "blob": "5be4a0043a9133dbd4ef49eb9eef1c3addce1568",
+            "content": "sha256:ee8f1ffbbd6ac4c6566b4b5e94a2d65117792c92a7a6a05475d6f7c17fbfd0bb",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/package-lock.json"
+          },
+          "id": "RLZ-CG0XZ9"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-FSPE96",
+      "items": [
+        "sha256:4f68e8515de258b4becd7f9d5e9cc4b4b1064f7e73549cb6c7ece1c3a5e970c9"
+      ],
+      "reason": "The L16's own motion/jsdom lock move changes the entries the excluded-family statement cites; the L22/L23 exclusion for their refresh holds and the entry is re-anchored at the synced lock.",
+      "revision": 1,
+      "subject": "INV-XHJ6ZG"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "cfe5171cf61ecc409aa4ad7893c776aeee2ec826",
+            "content": "sha256:b9de8600bcffe5999ffc21f443bf406aa7f4933bcb725810b17500a45b3f2911",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "190b7d582a725e8e76a6540a5680aaebc673b3ef",
+            "content": "sha256:faf063be7e640d87d32b5c128ab116e844beb90bdc4cec3654e2243d63c20d70",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-VY12CQ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-J3QG44",
+      "items": [
+        "sha256:624a9555a5a711d41cffbfa76f353aea4ac5ffc6ccaa29c1e868c60dbfadc9c4"
+      ],
+      "reason": "The certification profile's profileDigest and Node lockDigest values are renewed against the source lock; the Pyrefly rail declarations the invariant states are untouched, so the entry is re-anchored at the candidate.",
+      "revision": 1,
+      "subject": "INV-8B9XTK"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "cfe5171cf61ecc409aa4ad7893c776aeee2ec826",
+            "content": "sha256:b9de8600bcffe5999ffc21f443bf406aa7f4933bcb725810b17500a45b3f2911",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "190b7d582a725e8e76a6540a5680aaebc673b3ef",
+            "content": "sha256:faf063be7e640d87d32b5c128ab116e844beb90bdc4cec3654e2243d63c20d70",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-8ZDDHS"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-M8EDB0",
+      "items": [
+        "sha256:20716a14d60e7d32c0f8cb5ed18c680f9e0e72ef63edb02617bfca55d649172f"
+      ],
+      "reason": "The profile's Node runtime inputs carry the renewed lock digest; the Python 3.14 minor, uv-base link and pidfd checks the invariant states are untouched, so the entry is re-anchored at the candidate.",
+      "revision": 2,
+      "subject": "INV-Y2SXDZ"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-RCZ41P",
+      "items": [
+        "sha256:e7f4648ff0958ef013fc1860a47f404d6be16840d46e84971b0c6798f31614e2"
+      ],
+      "reason": "Withdrew the 261125-DEP-L16 confirmation the crossing-17 resolution had put on the deferred docs/getting-started.md record without editing the document: the standing ruling carries DPD-MQCJK4 deferred under DFR-78YMFH and DFR-8X9PRF, and the pre-L16 KNO-L5 confirmation and its links stand.",
+      "revision": 25,
+      "subject": "DPD-MQCJK4"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-RSPDNW",
+      "items": [
+        "sha256:2273b0c0f1672771f68c2e0c043887fe74a1b8a6ca7a2180de0798c2c5d026f6"
+      ],
+      "reason": "The profile's digest values are renewed; the card records the declaration's shape and digest fields, and the candidate has no counted change to its Markdown or sidecar reference set.",
+      "sources": [
+        {
+          "blob": "cfe5171cf61ecc409aa4ad7893c776aeee2ec826",
+          "path": "mcp/certification-profile-v1.json"
+        }
+      ],
+      "subject": "onboarding:mcp/certification-profile-v1.json"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-RT7DNJ",
+      "items": [],
+      "reason": "The lock now carries the L22/L23 six in-range refreshes plus L16's motion/jsdom/vitest move; the card states the exact-build role and the weekly refresh, and the lock's job is unchanged.",
+      "sources": [
+        {
+          "blob": "adb5254d182ccd9df32af97c59a841e086bd46c6",
+          "path": "dashboard/package-lock.json"
+        }
+      ],
+      "subject": "onboarding:dashboard/package-lock.json"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-V2B3XK",
+      "items": [],
+      "reason": "Re-confirmed CONTRIBUTING.md at L16's synced candidate over the third DEP master sync (code 3ecbb523): the master sync's b8c3ef31 confirmation had no L16 change, and L16's manifest move leaves the document's worktree, closeout and checking instructions accurate.",
+      "revision": 50,
+      "subject": "DPD-78737N"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "adb5254d182ccd9df32af97c59a841e086bd46c6",
+            "content": "sha256:8c13924584697e32a406063ed0aa6b3b43fcf54787b555d5d51974621fa86d79",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/package-lock.json"
+          },
+          "before": {
+            "blob": "5be4a0043a9133dbd4ef49eb9eef1c3addce1568",
+            "content": "sha256:ee8f1ffbbd6ac4c6566b4b5e94a2d65117792c92a7a6a05475d6f7c17fbfd0bb",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/package-lock.json"
+          },
+          "id": "RLZ-5ZX6RJ"
+        },
+        {
+          "after": {
+            "blob": "681868bc0c46162dbd53800fb0495ee3fe9820fc",
+            "content": "sha256:48c2a523d0a46fe9f303d14ed57211140fec5169f3c817e72d0e8de3384a6cbf",
+            "locator": {
+              "end": 62,
+              "kind": "line_range",
+              "start": 26
+            },
+            "path": "dashboard/package.json"
+          },
+          "before": {
+            "blob": "de887fef64730c6d2d99672a4a7ca2a9c1bc1535",
+            "content": "sha256:e53c5ec3d5e6ceac8272ec7db629792e4745009c8eb980ba23b60d8f312128e1",
+            "locator": {
+              "end": 62,
+              "kind": "line_range",
+              "start": 26
+            },
+            "path": "dashboard/package.json"
+          },
+          "id": "RLZ-SKKZSS"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-W3T3AZ",
+      "items": [
+        "sha256:f095915ec713d1c8c1cf556e735bade9d066e5b7afc768f7d1f8e25f385a2e2b"
+      ],
+      "reason": "The L16's motion/jsdom/vitest lines sit inside the cited package.json range while the six named refreshes keep their declared caret ranges; the entry is re-anchored at the synced code.",
+      "revision": 1,
+      "subject": "INV-GNEXD9"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "cfe5171cf61ecc409aa4ad7893c776aeee2ec826",
+            "content": "sha256:3df8500aece9881c488f645603b3912926d0bd747ca6e644414a4183141f3fcc",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "190b7d582a725e8e76a6540a5680aaebc673b3ef",
+            "content": "sha256:f56d6af4fc631937a91e182dbad06917d412a17cb113e9b507377246ee10ec7b",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-DWBCCP"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-XBHVZA",
+      "items": [
+        "sha256:f8cb6e2227b20fde9b0bd9286b1110258cd7b2283cfa0a498f29420a2817f7cd"
+      ],
+      "reason": "Only the profileDigest value at mcp/certification-profile-v1.json:112 changed; the declared test-consumer set the invariant asserts is untouched, so the entry is re-anchored at the candidate.",
+      "revision": 2,
+      "subject": "INV-FRMTDQ"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-ZC1YMY",
+      "items": [
+        "sha256:324d7c51cca8434aa3e854aee8c63c0131646f32042376dd5c57829dcaa5f9f0"
+      ],
+      "reason": "The repository overview describes the dependency and certification rails; the lock's resolved motion version changes no counted statement.",
+      "sources": [
+        {
+          "blob": "adb5254d182ccd9df32af97c59a841e086bd46c6",
+          "path": "dashboard/package-lock.json"
+        },
+        {
+          "blob": "681868bc0c46162dbd53800fb0495ee3fe9820fc",
+          "path": "dashboard/package.json"
+        }
+      ],
+      "subject": "onboarding:overview"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-ZF7NYM",
+      "items": [],
+      "reason": "Re-confirmed docs/reference/repository-certification-profile.md at L16's synced candidate over the third DEP master sync (code 3ecbb523): the master sync's b8c3ef31 confirmation had no L16 change, and the regenerated profileDigest 5486f279… and rail lockDigest d79800ae… still fit the field forms the page states.",
+      "revision": 23,
+      "subject": "DPD-FR0VZP"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:a574266ed7730b9d33bbda7c2299b6050868ed6e0bb972801fad6ed9681801fd",
+      "record": "DPD-78737N",
+      "revision": 44,
+      "writer": {
+        "at": "2026-11-30T14:19:58+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L16",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "4ee62efa-f33d-400f-85e6-bc9ca24e68e7",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:7ce9634fee39b840a9eda15a63ea9358261954df58e9c8cfbc03d4bd108ca611",
+      "record": "DPD-78737N",
+      "revision": 45,
+      "writer": {
+        "at": "2026-11-30T15:27:24+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L16",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "4ee62efa-f33d-400f-85e6-bc9ca24e68e7",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:24acf649566424a0ce45db66434380d4028646e0af1664900f35307b6abceb5d",
+      "record": "DPD-78737N",
+      "revision": 47,
+      "writer": {
+        "at": "2026-11-30T20:37:59+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L16",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "4ee62efa-f33d-400f-85e6-bc9ca24e68e7",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:6dc0312c901cedb3786f73723e87843d78d9868a2915a5c468f6c08ca42027e6",
+      "record": "DPD-78737N",
+      "revision": 48,
+      "writer": {
+        "at": "2026-11-30T21:50:03+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L16",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "4ee62efa-f33d-400f-85e6-bc9ca24e68e7",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:9fc2605bf6365afa1ff51c8274953c19ce935d642b28d02c1b77f20bbf544fcb",
+      "record": "DPD-78737N",
+      "revision": 49,
+      "writer": {
+        "at": "2026-12-01T01:51:11+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L16",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "4ee62efa-f33d-400f-85e6-bc9ca24e68e7",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:110933a6a6886b830305590c946f7ee7cdeead2a788177e2333d1e6e62a7a3ca",
+      "record": "DPD-78737N",
+      "revision": 50,
+      "writer": {
+        "at": "2026-12-01T03:17:53+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L16",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "35c6fc21-2388-44bf-ac0a-2e3c27fd38ea",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:369883a430ac96cbdbfebd4126612578ef38bcac6362b101974fd88754b157b2",
+      "record": "DPD-FR0VZP",
+      "revision": 18,
+      "writer": {
+        "at": "2026-11-30T19:30:03+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L16",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "4ee62efa-f33d-400f-85e6-bc9ca24e68e7",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:936319f232fab9208f1b3d97e283d4f93654a6db86d76f27a584bd76a226bede",
+      "record": "DPD-FR0VZP",
+      "revision": 19,
+      "writer": {
+        "at": "2026-11-30T20:37:59+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L16",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "4ee62efa-f33d-400f-85e6-bc9ca24e68e7",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:4b428fdbf6253fcbc1b8cf8478f794f173e4aa29360ffba52738a7227d486fa3",
+      "record": "DPD-FR0VZP",
+      "revision": 20,
+      "writer": {
+        "at": "2026-11-30T21:50:03+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L16",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "4ee62efa-f33d-400f-85e6-bc9ca24e68e7",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:141eead0cff7ff3f402b85485e1c76d659a4ff6dc5f7b34064d06bd6c583504b",
+      "record": "DPD-FR0VZP",
+      "revision": 21,
+      "writer": {
+        "at": "2026-12-01T01:03:31+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L16",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "4ee62efa-f33d-400f-85e6-bc9ca24e68e7",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:7e1bc376a3a39e9a1fa16cbd829c9a93412a170ade5a31b17b38e51f01561f82",
+      "record": "DPD-FR0VZP",
+      "revision": 22,
+      "writer": {
+        "at": "2026-12-01T01:51:11+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L16",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "4ee62efa-f33d-400f-85e6-bc9ca24e68e7",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:ce4a70baf2b8f0f06d1dce1c2117d5518291963bb5b9fafa75d18bcf79634c1c",
+      "record": "DPD-FR0VZP",
+      "revision": 23,
+      "writer": {
+        "at": "2026-12-01T03:17:53+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L16",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "35c6fc21-2388-44bf-ac0a-2e3c27fd38ea",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:20536a926dace46b66b0a7b759a0a0327ac6054f65aba8f0d0a910b395126187",
+      "record": "WKN-WZTTM1",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-30T14:19:58+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L16",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "4ee62efa-f33d-400f-85e6-bc9ca24e68e7",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    }
+  ]
+}

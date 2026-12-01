@@ -126,20 +126,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "88b855378779a840fd37fb636ca8f0bca6b88b63",
-            "content": "sha256:512c34a35694e5c81599f0816969b891017ce763004eb7c45150b650da143fa9",
-            "locator": {
-              "end": 6286,
-              "kind": "line_range",
-              "start": 6186
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "88b855378779a840fd37fb636ca8f0bca6b88b63",
-            "content": "sha256:8030b231319f3d74b07bdb3aa4084ab9dabd6a4645b3a97f59170c18fc8a00e5",
+            "blob": "5c595a8b6dedb92f1140d6b0b9866c8ac88fb66e",
+            "content": "sha256:b437ae73b5f0bc82cd97d623868818aa6a9c8f4ada098fa361f78a6fa95c3ca0",
             "locator": {
               "kind": "file"
             }

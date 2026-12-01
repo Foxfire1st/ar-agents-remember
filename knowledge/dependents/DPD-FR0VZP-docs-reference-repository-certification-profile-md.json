@@ -1,11 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "b8c3ef31118385afb8b744d7f6d137aec3a1ed8c",
+    "codeTree": "aea8ce7cb386c38125e7ff0f8e4c7f05ec4c6741",
     "commit": "3ecbb52312193fcb4b253afa3d6b315aa823d4de",
     "role": "curator",
-    "statement": "Re-confirmed docs/reference/repository-certification-profile.md at the merged DEP master-sync tree b8c3ef31 (DEP master over main 6aee068c). Re-confirmed docs/reference/repository-certification-profile.md at the merged DEP master-sync tree 7f958d52 (DEP master over FEA-L1): the profile format, authoring route, statuses and closeout behaviour are unchanged, the selection and rail semantics stand, and the profile regeneration was a no-op. Re-read docs/reference/repository-certification-profile.md at the leaf 77 candidate against its two changed stood-on files: errors.py gained IndexBudgetError and certification-profile-v1.json dropped the Codex read-only probe rail with a new profileDigest; the page describes the profile schema, gates, rail classes and digest procedure, names neither, and still holds. Re-read after sync 3 on master e3019ece: 261130-FEA left the page unchanged.",
+    "statement": "Re-confirmed docs/reference/repository-certification-profile.md at the L16 synced candidate (the candidate carrying L16's profile change): its field table still describes profileDigest, runtimeInputs.lockDigest and configurationDigest as the profile declares them, and the regenerated values (profileDigest 5486f279…, rail lockDigest d79800ae…) fit those forms.",
     "task": "261125-DEP-L16",
-    "uncommitted": false
+    "uncommitted": true
   },
   "document": "docs/reference/repository-certification-profile.md",
   "id": "DPD-FR0VZP",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 22,
+  "revision": 23,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -96,7 +96,7 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "190b7d582a725e8e76a6540a5680aaebc673b3ef",
+      "blob": "cfe5171cf61ecc409aa4ad7893c776aeee2ec826",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -134,21 +134,17 @@
     }
   ],
   "writer": {
-    "at": "2026-12-01T02:31:30+01:00",
+    "at": "2026-12-01T03:17:53+01:00",
     "by": "agent",
-    "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-18",
     "effort": "unknown",
-    "harness": "unknown",
-    "model": "unknown",
-    "role": "unknown",
-    "seat": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L16",
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "role": "curator",
+    "seat": "35c6fc21-2388-44bf-ac0a-2e3c27fd38ea",
     "task": "261125-DEP",
     "unknown": {
-      "effort": "no launch receipt of the caller was found",
-      "harness": "no launch receipt of the caller was found",
-      "model": "no launch receipt of the caller was found",
-      "role": "the write request named no caller",
-      "seat": "the write request named no caller"
+      "effort": "the launch receipt does not hold the effort"
     }
   }
 }
