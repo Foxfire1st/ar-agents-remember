@@ -7,6 +7,21 @@
     "task": "261125-DEP-L3",
     "uncommitted": false
   },
+  "deferrals": [
+    {
+      "condition": {
+        "file": "docs/install/README.md",
+        "note": "Retire this dependent record once a ruling says how a record named by older history rows leaves the tree, or re-point it if the page returns."
+      },
+      "createdAt": "2026-12-01T00:31:48.707693Z",
+      "createdByLeaf": "261112-BUG-L77",
+      "fileBlob": "a2abf4825f14447af6db4fa80c1c1ed7e47736c5",
+      "id": "DFR-THFSZY",
+      "owner": "261112-BUG",
+      "passage": "The whole page: docs/install/openclaw.md no longer exists at the candidate; 261130-FEA-L1 (bdcd9ade0) deleted it when every seat began to start from the dashboard.",
+      "reason": "The record cannot be confirmed (its document is gone) and cannot be removed here: removal makes the history rows of earlier leaves that name it (261112-BUG-L10, L18, L19 and others) name no record, which the landing route refuses (R09). Marked for the Manager and the Architect to rule how the record is retired."
+    }
+  ],
   "document": "docs/install/openclaw.md",
   "id": "DPD-6528VF",
   "origin": {
@@ -17,7 +32,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 15,
+  "revision": 16,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -57,14 +72,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-27T22:47:55+01:00",
+    "at": "2026-12-01T01:31:46+01:00",
     "by": "agent",
-    "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-7",
     "effort": "high",
-    "harness": "antigravity-acp",
-    "model": "gemini-4-neon-high",
-    "role": "manager",
-    "seat": "4ad83c44-87fc-4054-bfb6-96cbac35e909",
-    "task": "261125-DEP"
+    "harness": "claude",
+    "leaf": "261112-BUG-L77",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "8f9dc7e2-bc48-460d-95be-b540ce8d7ed2",
+    "task": "261112-BUG"
   }
 }

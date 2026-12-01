@@ -123,62 +123,13 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cb6055b074ff090db41960cb498070113888327f",
-            "content": "sha256:bb1442bcdea7e06112ff533a2dd2cf16612ed39935e6c571a3f2398500dfa970",
-            "locator": {
-              "kind": "symbol",
-              "name": "extractIdentityMismatchLine"
-            },
-            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/identity_mismatch.ts"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "cb6055b074ff090db41960cb498070113888327f",
-            "content": "sha256:bfcfad766734371ecd75b013c43ca447880464c115ba918085cea4847a9fde8e",
-            "locator": {
-              "kind": "symbol",
-              "name": "composeIdentityMismatchParentLine"
-            },
-            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/identity_mismatch.ts"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
-            "content": "sha256:ce5016141fb93abf90289258fa14d8f4bf76ff519130b05d2123f11cf470bf18",
+            "blob": "8bb66d64687e9b95372e22b9ce82035120634e1f",
+            "content": "sha256:bba3b39f5251b15bb670d979b61c4688206e0f8d40d99bf1687117acce6a18c6",
             "locator": {
               "kind": "symbol",
               "name": "noteTurnEnded"
             },
             "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
-            "content": "sha256:b0311a1352568da9ececf304d7462eff728e55056b39c28362a0486e1ce2880d",
-            "locator": {
-              "kind": "symbol",
-              "name": "noteParentLine"
-            },
-            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "cb6055b074ff090db41960cb498070113888327f",
-            "content": "sha256:9c96af2d4571d5385cbfb1242d057ad34e098a82b6e9f55e2fc88b4c1b304f80",
-            "locator": {
-              "end": 18,
-              "kind": "line_range",
-              "start": 15
-            },
-            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/identity_mismatch.ts"
           },
           "kind": "code"
         }
@@ -320,12 +271,12 @@
         },
         {
           "anchor": {
-            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
+            "blob": "8bb66d64687e9b95372e22b9ce82035120634e1f",
             "content": "sha256:f398551e0b60aa224a1d5ba84482bc93af74e39c65a541bf971f2a6db206062c",
             "locator": {
-              "end": 1506,
+              "end": 1511,
               "kind": "line_range",
-              "start": 1495
+              "start": 1500
             },
             "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
           },

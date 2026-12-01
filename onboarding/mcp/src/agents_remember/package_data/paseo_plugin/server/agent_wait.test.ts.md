@@ -10,7 +10,7 @@ Host-free cases for the declared-wait cap and for the wait on another agent, dri
 
 ## Code Commentary
 
-The cap cases are parameterised over `subagent` and `background`: a re-declared wait is checked three times, then not again, and the parent gets one counted line; a separate case returns the run to zero on an external message, a hand-off and an undeclared end, and another clears it on close. The agent-wait cases cover a wait on the Manager after its `role_message`: no check is armed, the host-activity signal shows the seat waiting on it and the next turn opened by its message continues; a wait the seat asked nothing gives the parent one line per open wait; one `role_message` or non-refused `role_start` in any turn of the open wait covers the wait; a message from the awaited agent ends the wait on it, so a re-wait needs a new request; the seat's own child and `developer` need no request; and a name that resolves to no agent gives the line saying so. The combined case keeps the helper checks, capped, while the agent wait stays open. The final case pins the grammar: a role or an agent id is a name, while `SUBAGENTS`, `BACKGROUND` and other words are none.
+The cap cases are parameterised over `subagent` and `background`: a re-declared wait is checked three times, then not again, and the parent gets one counted line; a separate case returns the run to zero on an external message, a hand-off and an undeclared end, and another clears it on close. The agent-wait cases cover a wait on the Manager after its `role_message`: no check is armed, the hand-off writes a `left-alone` row with `parentLine: "none"`, the host-activity signal shows the seat waiting on it and the next turn opened by its message continues; a wait the seat asked nothing gives the parent one line per open wait; one `role_message` or non-refused `role_start` in any turn of the open wait covers the wait; a message from the awaited agent ends the wait on it, so a re-wait needs a new request; the seat's own child and `developer` need no request; and a name that resolves to no agent gives the line saying so. The combined case keeps the helper checks, capped, while the agent wait stays open. The final case pins the grammar: a role or an agent id is a name, while `SUBAGENTS`, `BACKGROUND` and other words are none.
 
 ## Relationships
 
@@ -20,7 +20,7 @@ The cases drive `noteTurnEnded`, `createTurnEndedTracker`, the recording `sendPa
 
 - A re-declared helper or background wait is checked three times and then gets no further check, with one counted parent line. [1]
 - The run of answered checks returns to zero on an external message, a hand-off and an undeclared end, and close clears it. [2]
-- A wait on the Manager after its request is not checked, shows as waiting and wakes on its message. [3]
+- A wait on the Manager after its request is not checked, shows as waiting and wakes on its message, and the turn's hand-off writes its no-line row. [3]
 - A wait on an agent asked nothing gives the parent one line per open wait, and one request covers the whole wait. [4]
 - A message from the awaited agent ends the wait on it, and a re-wait needs a new request; the seat's own child and the developer are exempt. [5]
 - A combined helper and agent wait keeps its checks, capped, while the agent wait stays open. [6]

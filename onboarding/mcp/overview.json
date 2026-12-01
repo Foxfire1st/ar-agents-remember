@@ -5702,40 +5702,17 @@
       ]
     },
     "428": {
-      "note": "Opening brief identity self-check and Paseo plugin `IDENTITY MISMATCH:` turn-end interception forward the verbatim mismatch line directly to the parent without waking the seat. [428]",
+      "note": "Opening brief identity self-check and Paseo plugin `IDENTITY MISMATCH:` turn-end interception forward the verbatim mismatch line directly to the parent without waking the seat.",
       "targets": [
         {
           "anchor": {
-            "blob": "28fb6a7749826667746d5afc8fd80c0cd7ae3338",
-            "content": "sha256:26aa64613d7dbe6f92ad3f3f232a03335abf21895b01ea6259cab1d0032fbc46",
+            "blob": "8bb66d64687e9b95372e22b9ce82035120634e1f",
+            "content": "sha256:bba3b39f5251b15bb670d979b61c4688206e0f8d40d99bf1687117acce6a18c6",
             "locator": {
-              "end": 2721,
-              "kind": "line_range",
-              "start": 2563
+              "kind": "symbol",
+              "name": "noteTurnEnded"
             },
             "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "62d50f1ffe4dc49949fef12de8be2ee6275ec28d",
-            "content": "sha256:7acff34407a927a358240bbc657b1568a4a839122bf9c9e72859bb7d475e1ca8",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/cli/role_brief_message.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "cb6055b074ff090db41960cb498070113888327f",
-            "content": "sha256:5118cf72fd6930015385ff8c3dafcd696238176062c4b261f57c5c6454081336",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/identity_mismatch.ts"
           },
           "kind": "code"
         }

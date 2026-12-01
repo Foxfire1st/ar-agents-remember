@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "a449006453aa3f03806efc553240200f6daa7482",
-    "commit": "757ddbffc0020237d662492f47e4986585e8667f",
+    "codeTree": "cf422366508fd6db7e4e1ac77d83841ae03e2a1b",
+    "commit": "e3019ececa3c81066c9c39e396a39a757b68f103",
     "role": "curator",
-    "statement": "Audited SECURITY.md at this leaf's candidate: the security guidance now names each seat's own tool server and the dashboard status line; the security claims remain accurate.",
-    "task": "261130-FEA-L1",
+    "statement": "Re-read SECURITY.md at the leaf 77 candidate after sync 3 against its one changed stood-on file: serving/app.py now installs a changeset shutdown hook at app creation. The page's statements on the dashboard, host and tool server addresses, loopback binding and the dashboard's missing login name none of this and still hold.",
+    "task": "261112-BUG-L77",
     "uncommitted": true
   },
   "document": "SECURITY.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 24,
+  "revision": 25,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -26,7 +26,7 @@
       "path": "mcp/src/agents_remember/serving/write_guard.py"
     },
     {
-      "blob": "f80913c6c0c03f887222d9ae1b8fb523f2d2844f",
+      "blob": "c0bda114f95657268a5d8cbd7d7e890caa10bd2f",
       "kind": "file",
       "path": "mcp/src/agents_remember/serving/app.py"
     },
@@ -115,5 +115,16 @@
       "kind": "file",
       "path": "mcp/src/agents_remember/package_data/paseo_host/package-lock.json"
     }
-  ]
+  ],
+  "writer": {
+    "at": "2026-12-01T01:31:46+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L77",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "8f9dc7e2-bc48-460d-95be-b540ce8d7ed2",
+    "task": "261112-BUG"
+  }
 }

@@ -24,27 +24,20 @@
     "leaf": "260928-MIK-L60",
     "task": "260928-MIK"
   },
-  "revision": 3,
+  "revision": 4,
   "schema": "ar-invariant/v1",
-  "statement": "A turn end with a line starting `WAITING FOR BACKGROUND:` declares a process wait. The declaration instructions ask for each process, its PID or log, and its expected end. A declaration alone adds no silent-end count and sends no ordinary parent line; a capped end gives the parent one counted line. A same-turn handoff keeps the ordinary parent rules. A still-current declaration may arm one check after the handoff path returns. The default is three minutes and a declared delay is clamped to 1–30 minutes. One check can ask about both an open helper and background declaration. A later end that omits the background declaration, close or archive ends that wait.",
+  "statement": "A turn end with a line starting `WAITING FOR BACKGROUND:` declares a process wait. The declaration instructions ask for each process, its PID or log, and its expected end. A declaration alone adds no silent-end count and sends no ordinary parent line; a capped end gives the parent one counted line, and a declaring turn that did not complete gives it the line. A same-turn hand-off in a completed turn whose declaration carries no capped or unrequested mark gives the parent no line and writes a row saying so. A still-current declaration may arm one check after the handoff path returns. The default is three minutes and a declared delay is clamped to 1–30 minutes. One check can ask about both an open helper and background declaration. A later end that omits the background declaration, close or archive ends that wait.",
   "supersedes": [],
   "title": "Declared helper and background wait checks and their cap",
   "writer": {
-    "at": "2026-11-30T22:44:21+01:00",
+    "at": "2026-12-01T01:44:24+01:00",
     "by": "agent",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "261112-BUG-L76",
-    "model": "unknown",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "261112-BUG",
-    "unknown": {
-      "effort": "no launch receipt of the caller was found",
-      "harness": "no launch receipt of the caller was found",
-      "model": "no launch receipt of the caller was found",
-      "role": "this tool server was not launched for an agent",
-      "seat": "this tool server was not launched for an agent"
-    }
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L77",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "8f9dc7e2-bc48-460d-95be-b540ce8d7ed2",
+    "task": "261112-BUG"
   }
 }
