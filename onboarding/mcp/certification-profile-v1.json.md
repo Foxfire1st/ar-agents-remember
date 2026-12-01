@@ -18,7 +18,7 @@ The profile declares no provider-runtime integration rail. `rails` declares each
 
 `closeout-full` and `closeout-targeted` declare all four code gates. `local-targeted` declares Gate 4 not applicable. Each rail binds identity, prerequisites, observed evidence, required-on-pass artifacts, runtime and execution policy. Selector configuration and executor runtime digests are recomputed from their actual owners; the outer profile digest binds the canonical profile.
 
-The publication inventory is finite: 45 declared paths, including 29 stable `rail-evidence/` capture paths. No ambient-role-chat or teardown-process-cleanliness rail or artifact is declared. Captures use `application/octet-stream` because an exact bounded byte tail may begin within a UTF-8 sequence. A rail's `requiredOnPass` artifact obligation remains distinct from an optional path's publication allowance. Exporting a result payload does not excuse absent evidence bytes.
+The publication inventory is finite: 44 declared paths, including 28 stable `rail-evidence/` capture paths. The retired Codex probe rail and its `rail-evidence/` capture are absent, while its optional `codex-probe.json` publication path (Gate 4, not required) remains declared with no rail or result decoder referencing it. No ambient-role-chat or teardown-process-cleanliness rail or artifact is declared. Captures use `application/octet-stream` because an exact bounded byte tail may begin within a UTF-8 sequence. A rail's `requiredOnPass` artifact obligation remains distinct from an optional path's publication allowance. Exporting a result payload does not excuse absent evidence bytes.
 
 Dashboard browser execution writes its configured Playwright JSON result with line and JSON reporters, and dashboard coverage keeps the stable `dashboard-coverage.json` export. No ambient summary, replication records, source-selection artifact or `teardown-proof.json` is declared.
 
@@ -28,7 +28,7 @@ The Dagger emission/export owners retain real files and exact output captures on
 
 ### Conventions
 
-Treat the JSON as canonical profile data. Refresh profile, runtime and selector digests from their actual owners after semantic source changes. Coverage and production CRAP observations are diagnostic under current repository policy; profile digests are not metric pass claims. Each rail's `lockDigest` is the content digest over both lock files (`dashboard/package-lock.json` and `mcp/uv.lock` together), each rail's `toolchainDigest` is an opaque declared identity that changes when the toolchain changes, and the outer `profileDigest` binds the canonical profile. No product code derives or checks `lockDigest` or `toolchainDigest`; a lock or toolchain change updates those two by hand from their owners. `profileDigest` is different: the canonical profile owner derives it with `repository_profile_digest` and admission refuses a declared value that differs from the canonical content.
+Treat the JSON as canonical profile data. Refresh profile, runtime and selector digests from their actual owners after semantic source changes. The selector's configuration digest is the repository-input declaration's own `ownership_configuration_digest()`, so a declaration change renews it and admission refuses a selector digest that differs from the computed authority. Coverage and production CRAP observations are diagnostic under current repository policy; profile digests are not metric pass claims. Each rail's `lockDigest` is the content digest over both lock files (`dashboard/package-lock.json` and `mcp/uv.lock` together), each rail's `toolchainDigest` is an opaque declared identity that changes when the toolchain changes, and the outer `profileDigest` binds the canonical profile. No product code derives or checks `lockDigest` or `toolchainDigest`; a lock or toolchain change updates those two by hand from their owners, while `test_the_profile_rail_lock_digests_track_both_runtime_lockfiles` recomputes all 28 `lockDigest` values from the two lock files and fails on drift [9]. `profileDigest` is different: the canonical profile owner derives it with `repository_profile_digest` and admission refuses a declared value that differs from the canonical content.
 
 ### Invariants And Boundaries
 
@@ -60,12 +60,15 @@ The exact source declarations below establish the current behavior; this invento
 
 - Bounded dependency reconstruction environments [1]
 
-
 - Pinned Dagger execution adapter and actual runtime digest. [2]
-- The declaration carries its own canonical profile digest. [3]
-- 44 report paths include 28 rail-evidence captures; ambient and teardown publications are removed. [4]
-- Full/targeted/local selections and explicit applicability. [5]
 
+
+- The declaration carries its own canonical profile digest. [3]
+
+
+- 44 report paths include 28 rail-evidence captures; the retired Codex probe rail and its rail-evidence capture are gone, its optional codex-probe.json path remains declared, and no ambient or teardown publication exists. [4]
+
+- Full/targeted/local selections and explicit applicability. [5]
 - Current source-owned selector configuration digest [6]
 
 ### Cross-Repo References

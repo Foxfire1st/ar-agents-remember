@@ -1,0 +1,978 @@
+{
+  "closed": true,
+  "leaf": "261125-DEP-L13",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-11-30T16:18:22+01:00",
+      "by": "agent",
+      "effort": "unknown",
+      "harness": "hermes",
+      "leaf": "261125-DEP-L13",
+      "model": "opencode-go:deepseek-v4.1-flash",
+      "role": "curator",
+      "seat": "6cab59e4-ec38-47a9-9c44-bad035b7c979",
+      "task": "261125-DEP",
+      "unknown": {
+        "effort": "the launch receipt does not hold the effort"
+      }
+    },
+    "reviewer": {
+      "at": "2026-11-30T16:18:22+01:00",
+      "by": "agent",
+      "effort": "unknown",
+      "harness": "hermes",
+      "leaf": "261125-DEP-L13",
+      "model": "opencode-go:deepseek-v4.1-flash",
+      "role": "reviewer",
+      "seat": "97d247c8-4a38-4464-ae11-5a787f9bfbf5",
+      "task": "261125-DEP",
+      "unknown": {
+        "effort": "the launch receipt does not hold the effort"
+      }
+    },
+    "round": 3,
+    "tree": "8f00d202f14735fe02eb528fba4c9ab924f4c287",
+    "verdictRef": "notes/reports/reviewer/97d247c8-4a38-4464-ae11-5a787f9bfbf5/261125-DEP-L13-memory-verdict-r3.md"
+  },
+  "rows": [
+    {
+      "disposition": "no_impact",
+      "id": "ROW-27VDN0",
+      "items": [
+        "sha256:7088c69f32bee765aba1b314527fdb9ae988408a56f2d1d590f3f2f3d72126bb"
+      ],
+      "reason": "The route overview names the packaged catalog and queries but no runtime version; the counted language populations are unchanged.",
+      "sources": [
+        {
+          "blob": "1b0786d400a87f92b574a7ea298374fd61f4f764",
+          "path": "mcp/certification-profile-v1.json"
+        },
+        {
+          "blob": "71f3fa632b212f576aea9a43c9822e259965297a",
+          "path": "mcp/pyproject.toml"
+        },
+        {
+          "blob": "ec62aaa3f6ed28b2cc9fb1ebbe9fbfad4cf1a690",
+          "path": "mcp/src/agents_remember/package_data/citations/language_catalog.lock.json"
+        },
+        {
+          "blob": "35f399fad4a0a7dc17607c867085ec24e29f00f7",
+          "path": "mcp/uv.lock"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1b0786d400a87f92b574a7ea298374fd61f4f764",
+            "content": "sha256:0e082b762453a19ab43c938ebfccb48bc43b3b19ab75fa86257753d72bbf2229",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "cd7f6708ec970dbebddc32d7ec96643bd469bfaf",
+            "content": "sha256:9b4e5fd273f1255419c396186692cb9c75622cf43bd5576129fd58d1d9138472",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-8ZDDHS"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-2NH6AB",
+      "items": [
+        "sha256:103cd068890f46855e1b5bbdadbbf2c4162cd8f8cb24223db171b96e1b841f22"
+      ],
+      "reason": "The runtime checker and hook rule is unchanged; the certification-profile realization anchor is renewed for the regenerated profile digests.",
+      "revision": 2,
+      "subject": "INV-Y2SXDZ"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-559QV5",
+          "revision": 1
+        },
+        {
+          "id": "INV-5FFC2H",
+          "revision": 1
+        },
+        {
+          "id": "INV-AVRNNJ",
+          "revision": 1
+        },
+        {
+          "id": "INV-EW1ST5",
+          "revision": 1
+        },
+        {
+          "id": "INV-KJDERT",
+          "revision": 1
+        },
+        {
+          "id": "INV-KQ8BKK",
+          "revision": 1
+        },
+        {
+          "id": "INV-MMN8G0",
+          "revision": 1
+        },
+        {
+          "id": "INV-TFPK5R",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZYP9YD",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-3STTSH",
+      "items": [
+        "sha256:787fa072651c0d31c720da8340e2ea008b969ee67b4bc2add786efd94ee7e14d"
+      ],
+      "reason": "Every member was examined at its current revision; the joint guarantee of one hash-pinned catalog, one lazy cache and one declarative LanguageSet seam is unchanged, and no route moves.",
+      "revision": 3,
+      "subject": "FAM-CSVQBJ"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "56cc18d7ae73b2a5c173b862b6f2f8d08145406c",
+            "content": "sha256:a18c6a1a74a44b25625fd44c1401fa7209110b39ab864ffe38cb2e4f71afbd27",
+            "locator": {
+              "end": 4549,
+              "kind": "line_range",
+              "start": 4549
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "3d3437c37f30d948a692ebc9810e9c4f1695d716",
+            "content": "sha256:0619c308bf7e3693bf4e089706e2a4e4e9afbb4bc5265d6af206f1913cb75c7f",
+            "locator": {
+              "end": 4549,
+              "kind": "line_range",
+              "start": 4549
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-A31DQW"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-5Q1GGY",
+      "items": [
+        "sha256:a85827bd6f63621d5dd1b679a97d4efcba8d07b3de16d3fba9e500601a352261"
+      ],
+      "reason": "The version-attribution rule is unchanged; its evidence-lifecycle realization anchor is renewed on the synced pair (code tree cc4e2cf2).",
+      "revision": 3,
+      "subject": "INV-0TCWT9"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7VGMWY",
+          "revision": 2
+        },
+        {
+          "id": "INV-XG226D",
+          "revision": 2
+        },
+        {
+          "id": "INV-XWNDYE",
+          "revision": 1
+        },
+        {
+          "id": "INV-Y2SXDZ",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-6JQ81P",
+      "items": [
+        "sha256:a49254079e560ebd680fcf353c703a8e389cc74f14f486cdd8dd45adbd994fcf"
+      ],
+      "reason": "Every member was examined at its current revision; the one-stated-Python-runtime guarantee is unchanged, and the root route stays.",
+      "revision": 3,
+      "subject": "FAM-Z69A94"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "56cc18d7ae73b2a5c173b862b6f2f8d08145406c",
+            "content": "sha256:c456b8e995ba6a78fb7785eb24242c31887d4a3b1511a1eb0cf4c5bba8136f3a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "3d3437c37f30d948a692ebc9810e9c4f1695d716",
+            "content": "sha256:a3e3cf321fbcc7f99eec47103709023618c173427c56505273c9b00c896fe840",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-8RHQED"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-ATS461",
+      "items": [
+        "sha256:46e57eebd860a854a48750f3ffd0ff0c64ea22be8b0df6461182720c8fc6e19c"
+      ],
+      "reason": "The evidence-catalog consumer rule is unchanged; its evidence-lifecycle realization anchor is renewed on the synced pair (code tree cc4e2cf2).",
+      "revision": 3,
+      "subject": "INV-H1BCMX"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "94c84753480b41e36d3a79c301abb52d78b11422",
+            "content": "sha256:f7f526ee2d98d8a5bb3e4014494755c9e48dbed164fab6c03e99180b2e06c55f",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_dependency_purity_pyproject_uv_lock_and_zero_hardcoded_language_lists"
+            },
+            "path": "mcp/tests/test_language_catalog_and_lazy_cache.py"
+          },
+          "before": {
+            "blob": "d6f288434f6eea3283b79236b831a66da28bf650",
+            "content": "sha256:84660cbffb89327cb7b97af224871a1d148bd371eb74cefcecf214609e8779b5",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_dependency_purity_pyproject_uv_lock_and_zero_hardcoded_language_lists"
+            },
+            "path": "mcp/tests/test_language_catalog_and_lazy_cache.py"
+          },
+          "id": "PRF-N8NPN9"
+        },
+        {
+          "after": {
+            "blob": "ec62aaa3f6ed28b2cc9fb1ebbe9fbfad4cf1a690",
+            "content": "sha256:6027532db62cec65e9208e8b98c2186fb982f146314ff6017096a6347ada3a10",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/citations/language_catalog.lock.json"
+          },
+          "before": {
+            "blob": "ce880c37f7f779c36a9be9aff41640f801e5e359",
+            "content": "sha256:ceae79326d52c6a7b990e1c88d65cde233d3822094db1454e345e39d5d15e898",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/citations/language_catalog.lock.json"
+          },
+          "id": "RLZ-5932S0"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-AYC5CC",
+      "items": [
+        "sha256:ba8ac4831ce0d639302e057c4be09b3c68cf2a87d5c9b021cd3d8833b74f5e5f"
+      ],
+      "reason": "The 15-pilot and 56-language-pack populations are unchanged; the catalog-lock and purity-test anchors are renewed.",
+      "revision": 1,
+      "subject": "INV-TFPK5R"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-CNXPDJ",
+      "items": [
+        "sha256:aeede30b4120df67e9978f0ad86acea97109b5ac86d3a1d3253c9e27d45bbbc1"
+      ],
+      "reason": "The extractor-version sentence now says tree-sitter=0.27.0, matching the renewed assertion.",
+      "sources": [
+        {
+          "blob": "9db088d9d7ec58e13e249c42a22ffbd64f6b7ea8",
+          "path": "mcp/tests/test_language_set_and_tags_engine.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_language_set_and_tags_engine.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "56cc18d7ae73b2a5c173b862b6f2f8d08145406c",
+            "content": "sha256:c456b8e995ba6a78fb7785eb24242c31887d4a3b1511a1eb0cf4c5bba8136f3a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "3d3437c37f30d948a692ebc9810e9c4f1695d716",
+            "content": "sha256:a3e3cf321fbcc7f99eec47103709023618c173427c56505273c9b00c896fe840",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-H44S0N"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-CSH2JZ",
+      "items": [
+        "sha256:b9ff3a0a3467524f7d955a9d2551e6a3b7d679b9fafbb032ebdc5b7ff70f2214"
+      ],
+      "reason": "The outside-scratch-root rule is unchanged; its evidence-lifecycle realization anchor is renewed on the synced pair (code tree cc4e2cf2).",
+      "revision": 1,
+      "subject": "INV-T8672G"
+    },
+    {
+      "because": [
+        {
+          "id": "DEP-R12",
+          "packet": "requirements/DEP-R12-v1-13-tree-sitter-0-27.md",
+          "task": {
+            "path": "261125_dependencies-brought-current",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "covers": [],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-D4XWAQ",
+      "items": [],
+      "reason": "The statement and first condition now name the 0.27.0 pin.",
+      "revision": 3,
+      "subject": "INV-QQ8TQ7"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-DF6H5B",
+      "items": [
+        "sha256:4ec753298bca6434f2ee9100ea227883cafb8eabee35f815cb7ff6d8a4992350"
+      ],
+      "reason": "The overview's catalog and lane counts remain 124 artifacts, 18 contracts and 871 selected modules; the two test modules it names keep their unchanged descriptions.",
+      "sources": [
+        {
+          "blob": "94c84753480b41e36d3a79c301abb52d78b11422",
+          "path": "mcp/tests/test_language_catalog_and_lazy_cache.py"
+        },
+        {
+          "blob": "9db088d9d7ec58e13e249c42a22ffbd64f6b7ea8",
+          "path": "mcp/tests/test_language_set_and_tags_engine.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "9db088d9d7ec58e13e249c42a22ffbd64f6b7ea8",
+            "content": "sha256:bc425ed41efd05d9a1a233f7e56308eeda3bdb4cd41f96b3e8d8a885c68303d7",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_language_set_derives_extractor_version_and_isolates_caches"
+            },
+            "path": "mcp/tests/test_language_set_and_tags_engine.py"
+          },
+          "before": {
+            "blob": "3bcf61065b321f937b927f8332b5e2ec0ac2fd07",
+            "content": "sha256:2eba54eac478ab9bdb53a04759957812ea188fe9a806fb5ff5fb820a66eb664a",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_language_set_derives_extractor_version_and_isolates_caches"
+            },
+            "path": "mcp/tests/test_language_set_and_tags_engine.py"
+          },
+          "id": "PRF-34323P"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-DQJAK0",
+      "items": [
+        "sha256:959ffae4b3c889b8915d0e06f48ee91271153758a09b455f81239e5baa61169a"
+      ],
+      "reason": "The LanguageSet seam, its derivation inputs and its cache-key isolation are unchanged; the extractor identity now carries the renewed runtime version, and the isolation proof anchor is renewed.",
+      "revision": 1,
+      "subject": "INV-KQ8BKK"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1b0786d400a87f92b574a7ea298374fd61f4f764",
+            "content": "sha256:eb9a1081ff6706f23bbc326bbe2b93906eb5a8b2dbc13675aebb254946881333",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "cd7f6708ec970dbebddc32d7ec96643bd469bfaf",
+            "content": "sha256:ce28840a007a9b63d1444ca8bfcc5f556d6bb16188560a8e9e73e86a97a4824f",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-DWBCCP"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-ECF5YH",
+      "items": [
+        "sha256:09295e77068f03ece6608371bcc74a58cdd7dd4c135c501d9d66b09bc7194cf2"
+      ],
+      "reason": "The consumer set is unchanged; the profile realization anchor is renewed for the regenerated canonical digest.",
+      "revision": 2,
+      "subject": "INV-FRMTDQ"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-EE5KM7",
+      "items": [
+        "sha256:1d999169f89fdb7fe62842486ba2728619b51181eeb492a1c727f3851384ea9d"
+      ],
+      "reason": "The commentary and evidence item now name the 0.27.0 treeSitter version the lock declares.",
+      "sources": [
+        {
+          "blob": "ec62aaa3f6ed28b2cc9fb1ebbe9fbfad4cf1a690",
+          "path": "mcp/src/agents_remember/package_data/citations/language_catalog.lock.json"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/citations/language_catalog.lock.json"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "71f3fa632b212f576aea9a43c9822e259965297a",
+            "content": "sha256:43ee2419a20366378119bbb92be055f542d97467514ab01557bf1ac87d37f42e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "1268afe99afbaf53d80c81aa434c3132f94db172",
+            "content": "sha256:e3e5c8a753917fae22268b050a0d8d7b33bb01a68168fd7f74ad70793f05ced9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-1NCXPM"
+        },
+        {
+          "after": {
+            "blob": "35f399fad4a0a7dc17607c867085ec24e29f00f7",
+            "content": "sha256:935073e1361a6a47d683e23c5058de969263442d5647ff88a47138d10e70875d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "8dfd309500914613785638d49cd6674c3dc7d4ed",
+            "content": "sha256:50911116a899e94a11889b77e01c258cdf682ede2fa11d09c726f73fba91e70b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-XQXATE"
+        },
+        {
+          "after": {
+            "blob": "35f399fad4a0a7dc17607c867085ec24e29f00f7",
+            "content": "sha256:935073e1361a6a47d683e23c5058de969263442d5647ff88a47138d10e70875d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "8dfd309500914613785638d49cd6674c3dc7d4ed",
+            "content": "sha256:50911116a899e94a11889b77e01c258cdf682ede2fa11d09c726f73fba91e70b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-XXV97Y"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-GYTK14",
+      "items": [
+        "sha256:4e20eef613833d43b98d6b2c48a99cc5c908f556241dec8cc7d212c299688861"
+      ],
+      "reason": "The mcp floor and its resolved lock entry are untouched by the runtime upgrade; the three realization file anchors are renewed at the candidate.",
+      "revision": 2,
+      "subject": "INV-DY0898"
+    },
+    {
+      "because": [
+        {
+          "id": "DEP-R12",
+          "packet": "requirements/DEP-R12-v1-13-tree-sitter-0-27.md",
+          "task": {
+            "path": "261125_dependencies-brought-current",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "71f3fa632b212f576aea9a43c9822e259965297a",
+            "content": "sha256:98f6f4d19596b08a18e51648dea3529e4fb6d2593ce78287a757fad3d15d3c25",
+            "locator": {
+              "end": 42,
+              "kind": "line_range",
+              "start": 37
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "1268afe99afbaf53d80c81aa434c3132f94db172",
+            "content": "sha256:8e2af88b1be99765f0ff3eb6846d3ba1f83c2ebf7c02d7def44d75948c5f3dc3",
+            "locator": {
+              "end": 42,
+              "kind": "line_range",
+              "start": 37
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-KPC3PQ"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-H8MST2",
+      "items": [
+        "sha256:8901609b343851d1e8ecf0ddb2e217fbce955036e0a29ca749a3c82123fd6d27"
+      ],
+      "reason": "The first condition now names the current 0.27 line; the pyproject realization is re-anchored at the candidate tree.",
+      "revision": 2,
+      "subject": "INV-CSJ1ZD"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "35f399fad4a0a7dc17607c867085ec24e29f00f7",
+            "content": "sha256:935073e1361a6a47d683e23c5058de969263442d5647ff88a47138d10e70875d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "8dfd309500914613785638d49cd6674c3dc7d4ed",
+            "content": "sha256:50911116a899e94a11889b77e01c258cdf682ede2fa11d09c726f73fba91e70b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-D34EAS"
+        },
+        {
+          "after": {
+            "blob": "71f3fa632b212f576aea9a43c9822e259965297a",
+            "content": "sha256:43ee2419a20366378119bbb92be055f542d97467514ab01557bf1ac87d37f42e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "1268afe99afbaf53d80c81aa434c3132f94db172",
+            "content": "sha256:e3e5c8a753917fae22268b050a0d8d7b33bb01a68168fd7f74ad70793f05ced9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-K7SH9W"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-J50CHG",
+      "items": [
+        "sha256:51127a1ed865f2b9e5981b14cfe0b8a9bc5e7b457ba522a3f49dea07b1ca105c"
+      ],
+      "reason": "The declared tree-sitter constraint remains a range (now the 0.27 line) and the lock holds the exact 0.27.0 build; the range policy and weekly-refresh rule are unchanged, and both realization file anchors are renewed.",
+      "revision": 1,
+      "subject": "INV-41H1CS"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-M51Z6F",
+      "items": [
+        "sha256:2273b0c0f1672771f68c2e0c043887fe74a1b8a6ca7a2180de0798c2c5d026f6"
+      ],
+      "reason": "The card describes the canonical-digest rule without a literal digest; the regenerated profile and lock digests are mechanical consequences of the candidate locks.",
+      "sources": [
+        {
+          "blob": "1b0786d400a87f92b574a7ea298374fd61f4f764",
+          "path": "mcp/certification-profile-v1.json"
+        }
+      ],
+      "subject": "onboarding:mcp/certification-profile-v1.json"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "56cc18d7ae73b2a5c173b862b6f2f8d08145406c",
+            "content": "sha256:c456b8e995ba6a78fb7785eb24242c31887d4a3b1511a1eb0cf4c5bba8136f3a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "3d3437c37f30d948a692ebc9810e9c4f1695d716",
+            "content": "sha256:a3e3cf321fbcc7f99eec47103709023618c173427c56505273c9b00c896fe840",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-GEMVNE"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-NFGX9J",
+      "items": [
+        "sha256:43fd66c8c1ea8de1e24ff967ba552e4698b3cd533f49d39c21e4429ca9e5ba3d"
+      ],
+      "reason": "The silent turn-end rule is unchanged; its evidence-lifecycle realization anchor is renewed on the synced pair (code tree cc4e2cf2).",
+      "revision": 10,
+      "subject": "INV-1ZKP4R"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "71f3fa632b212f576aea9a43c9822e259965297a",
+            "content": "sha256:d5699362f6436265914b48540cb4d8517ea2cc4f6208e62ff6abbf43f094ac12",
+            "locator": {
+              "end": 42,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "1268afe99afbaf53d80c81aa434c3132f94db172",
+            "content": "sha256:64ba975f19263b7e6c20ac973ed9d05e25031a8d18514f9dc376ba9d9b506c14",
+            "locator": {
+              "end": 42,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-K062EX"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-PHYSVX",
+      "items": [
+        "sha256:6c3bef93ea07d12afc5495dc10ca89510177d2534c03f8c83ef0963c9a84ee67"
+      ],
+      "reason": "The Pyrefly configuration is untouched; the pyproject realization anchor is renewed at the candidate.",
+      "revision": 1,
+      "subject": "INV-Y212FN"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-RMCEW9",
+      "items": [
+        "sha256:c4d8c502312e5af037e0940d6c5e74bb91137d3de52e92de9e22bea55b616b41"
+      ],
+      "reason": "The card describes the purity and lazy-cache checks that are unchanged; the version assertion it does not quote moved to the current catalog pin.",
+      "sources": [
+        {
+          "blob": "94c84753480b41e36d3a79c301abb52d78b11422",
+          "path": "mcp/tests/test_language_catalog_and_lazy_cache.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_language_catalog_and_lazy_cache.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "57beb379563436d5f4e8097507c912b3da6e7723",
+            "content": "sha256:644c8e53db867fd69359c466c02ee22eb216312a0a5e4516ce85c7a68d199c01",
+            "locator": {
+              "kind": "symbol",
+              "name": "worktree_sync_tool"
+            },
+            "path": "mcp/src/agents_remember/application/worktree_tools.py"
+          },
+          "before": {
+            "blob": "68d93ce2c9d614ee8de561c18def9f4a61b797b2",
+            "content": "sha256:dbb1647026df85a91309b56ca3e076a14929ef298647d97757fc004d9b0ffae8",
+            "locator": {
+              "kind": "symbol",
+              "name": "worktree_sync_tool"
+            },
+            "path": "mcp/src/agents_remember/application/worktree_tools.py"
+          },
+          "id": "RLZ-N0H3XM"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-T8XTHJ",
+      "items": [
+        "sha256:21ebbdb76e072c37f1feaa27bf2b80d18a17a606f2ecf2651eacef5ad4474725"
+      ],
+      "reason": "The repository-default sync rule is unchanged; its worktree_tools realization anchor is renewed on the synced pair (code tree cc4e2cf2).",
+      "revision": 1,
+      "subject": "INV-STH8F0"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-T9979E",
+      "items": [
+        "sha256:b037e62d4a75ba33350adc80019815c62116948aaccdb5a8a94709273169a4f3"
+      ],
+      "reason": "The parser-runtime paragraph now states the declared >=0.27,<0.28 tree-sitter range and the 0.27.0 lock resolution instead of the retired 0.26.1 pin.",
+      "sources": [
+        {
+          "blob": "71f3fa632b212f576aea9a43c9822e259965297a",
+          "path": "mcp/pyproject.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/pyproject.toml"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1b0786d400a87f92b574a7ea298374fd61f4f764",
+            "content": "sha256:0e082b762453a19ab43c938ebfccb48bc43b3b19ab75fa86257753d72bbf2229",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "cd7f6708ec970dbebddc32d7ec96643bd469bfaf",
+            "content": "sha256:9b4e5fd273f1255419c396186692cb9c75622cf43bd5576129fd58d1d9138472",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-SM460F"
+        },
+        {
+          "after": {
+            "blob": "b1d736f3341546b9a362329e20a3b85477d3b614",
+            "content": "sha256:0f67428e6bd2e1012060b6cbc7398bb46330c796a2671ab749924b78841a8fb3",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "74a0d5cada2818b5d0464dbd8856979e2809aeff",
+            "content": "sha256:9016de6d905449e1b81f5115673bf1555995337d4ac5b00f5eeb024379b0d1ce",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-XQXYDT"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-TPWCWH",
+      "items": [
+        "sha256:a0b4d4849d355e32110b446c57b837a5e3a7edc9385e5b2ccba53f8feb3a6fc2",
+        "sha256:d2d3e442caade401c8bbc7d7e61d853182ab1fdabdcedd9bd9a25da1f5102340"
+      ],
+      "reason": "The surviving-operation and digest-renewal rule is unchanged; the regenerated profile digests are measured consequences, and both realization anchors are renewed.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1b0786d400a87f92b574a7ea298374fd61f4f764",
+            "content": "sha256:0e082b762453a19ab43c938ebfccb48bc43b3b19ab75fa86257753d72bbf2229",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "cd7f6708ec970dbebddc32d7ec96643bd469bfaf",
+            "content": "sha256:9b4e5fd273f1255419c396186692cb9c75622cf43bd5576129fd58d1d9138472",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-VY12CQ"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-TSMX9S",
+      "items": [
+        "sha256:235e72faef9142f1bd5d525ed91503def4c7f9e948296ab7a19d8488b34676a9"
+      ],
+      "reason": "The Pyrefly execution and documentation rule is untouched; the certification-profile realization anchor is renewed for the regenerated profile digests.",
+      "revision": 1,
+      "subject": "INV-8B9XTK"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "9db088d9d7ec58e13e249c42a22ffbd64f6b7ea8",
+            "content": "sha256:d1af72ddbc3747f8d937fbb0eab7f3d58d52744c36cdb9472c13f7aacddb678d",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_lean_suffix_is_permanently_reserved_from_tree_sitter_providers"
+            },
+            "path": "mcp/tests/test_language_set_and_tags_engine.py"
+          },
+          "before": {
+            "blob": "3bcf61065b321f937b927f8332b5e2ec0ac2fd07",
+            "content": "sha256:343d1736eac3d872956b7cef84b52826ed85794fb43645ff18a3c1cdbf6ad6d5",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_lean_suffix_is_permanently_reserved_from_tree_sitter_providers"
+            },
+            "path": "mcp/tests/test_language_set_and_tags_engine.py"
+          },
+          "id": "PRF-1SWE9J"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-V6RYSK",
+      "items": [
+        "sha256:ab25b0dc8d9577dcd834ce7bb8f5f41fad9889b6325b5f95b52a5d6282d53379"
+      ],
+      "reason": "The declarative tags engine and the permanent Lean reservation are unchanged; the reservation proof anchor is renewed.",
+      "revision": 1,
+      "subject": "INV-ZYP9YD"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "94c84753480b41e36d3a79c301abb52d78b11422",
+            "content": "sha256:f7f526ee2d98d8a5bb3e4014494755c9e48dbed164fab6c03e99180b2e06c55f",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_dependency_purity_pyproject_uv_lock_and_zero_hardcoded_language_lists"
+            },
+            "path": "mcp/tests/test_language_catalog_and_lazy_cache.py"
+          },
+          "before": {
+            "blob": "d6f288434f6eea3283b79236b831a66da28bf650",
+            "content": "sha256:84660cbffb89327cb7b97af224871a1d148bd371eb74cefcecf214609e8779b5",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_dependency_purity_pyproject_uv_lock_and_zero_hardcoded_language_lists"
+            },
+            "path": "mcp/tests/test_language_catalog_and_lazy_cache.py"
+          },
+          "id": "PRF-5ECHC0"
+        },
+        {
+          "after": {
+            "blob": "ec62aaa3f6ed28b2cc9fb1ebbe9fbfad4cf1a690",
+            "content": "sha256:6027532db62cec65e9208e8b98c2186fb982f146314ff6017096a6347ada3a10",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/citations/language_catalog.lock.json"
+          },
+          "before": {
+            "blob": "ce880c37f7f779c36a9be9aff41640f801e5e359",
+            "content": "sha256:ceae79326d52c6a7b990e1c88d65cde233d3822094db1454e345e39d5d15e898",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/citations/language_catalog.lock.json"
+          },
+          "id": "RLZ-SY26S8"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-Z4JYKG",
+      "items": [
+        "sha256:18d9aa7fe30a41e4a6bba6082e56ddc733d260eba8f0da1ea5e7eff0c5826bc5"
+      ],
+      "reason": "The shipped language table, its suffixes and its artifact digests are unchanged; the catalog-lock and purity-test anchors are renewed.",
+      "revision": 1,
+      "subject": "INV-559QV5"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:f09e9a5761346da0674343f7529a0a99e9fbb4bd8045da94fe610b24676094d9",
+      "record": "INV-CSJ1ZD",
+      "revision": 2,
+      "writer": {
+        "at": "2026-11-30T14:09:37+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L13",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "6cab59e4-ec38-47a9-9c44-bad035b7c979",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:8596e4240d1dd788d0edc76b4bb4c1cde98208f88200583ddb92f5293e1dc421",
+      "record": "INV-QQ8TQ7",
+      "revision": 3,
+      "writer": {
+        "at": "2026-11-30T14:09:37+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L13",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "6cab59e4-ec38-47a9-9c44-bad035b7c979",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    }
+  ]
+}

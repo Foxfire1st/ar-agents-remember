@@ -265,7 +265,7 @@ Historical entry construction used review:{historical:true} for a closed leaf; t
 
 
 
-- A list problem and selected-file problem have distinct display owners rather than silently leaving a stale successful pane. Anchor: `ChangeSetWorkspace` `ChangeSetMainPane` [86]
+- A list problem and selected-file problem have distinct display owners rather than silently leaving a stale successful pane. [86]
 
 
 - The partner predicate excludes slash-suffixed overview/entities and .index bases, but root onboarding/overview.md strips to bare overview and can produce an affordance. Target existence/read success is not established; this predicate already exists at both actual BASE operands. [88]

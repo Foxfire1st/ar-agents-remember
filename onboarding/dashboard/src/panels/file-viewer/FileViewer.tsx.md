@@ -32,7 +32,7 @@ The toolbar contains the shared Explorer sidebar toggle, Back and Forward, repos
 
 Panda `css`/`cva` from `../../../styled-system/css` (relative import; no path alias). React Aria `Select`
 owns dropdown behaviour, Panda owns looks; `react-resizable-panels` owns the split (sizes persisted by
-`autoSaveId`). Each `FileTree` is given `key={`${repo}:${scope}:side`}` so a repo/scope change **remounts**
+`useDefaultLayout`). Each `FileTree` is given `key={`${repo}:${scope}:side`}` so a repo/scope change **remounts**
 the tree (a clean re-root). `data-testid="file-viewer"`.
 
 ### Invariants And Boundaries
@@ -42,7 +42,7 @@ sidecar, reverse opens a partner code file or renders a partnerless overview's o
 only when the body is unavailable). Split/single mode is persisted outside history entries; a code entry keeps its own Rendered/Source choice. The page is kept mounted (hidden) by `Cockpit` across tab
 switches and is full-bleed (drops the rails), like the Engine Room / Topology / Chats views.
 
-`useSidebar("files", "left")` remembers Explorer visibility separately from the split/single flag. Shared hidden panel and handle props keep both trees mounted while removing the sidebar from layout and keyboard reach. The toolbar toggle remains outside it. While active, `usePublishPageRepository("File Viewer", repo || null, active)` names this page’s repository for taskless tray messages. DualPane receives the same repository and combines it with the selected file’s scope/path for its line gutter.
+`useSidebar("files", "left")` remembers Explorer visibility separately from the split/single flag. The shared panel props keep both trees mounted while collapsing the explorer panel to its zero collapsed size and removing it from keyboard reach; the shared layout hook treats a separator drag past the collapse threshold as the same hide. The toolbar toggle remains outside it. While active, `usePublishPageRepository("File Viewer", repo || null, active)` names this page’s repository for taskless tray messages. DualPane receives the same repository and combines it with the selected file’s scope/path for its line gutter.
 
 New repository Markdown entries start rendered. The header offers Rendered and Source for the current Markdown entry. Back and Forward restore the selected entry and its saved scroll position, including zero. A first-arrival heading anchor is used only when no position is saved. Opening a file after Back discards the forward branch. Old text bodies can be released over the 8 MiB UTF-8 body budget without removing navigable entries; the current body stays retained and released entries reload when revisited.
 
@@ -75,7 +75,7 @@ memoized between meaningful `active` transitions.
 
 
 
-- The Explorer remains mounted when hidden; its external toggle and code target stay in the page. Anchor: "{/* MIK-R89 v2 rule 8: the explorer's shared toggle, first on the line above it. */}" [10]
+- The Explorer remains mounted when hidden; its external toggle and code target stay in the page. [10]
 
 
 

@@ -1,0 +1,277 @@
+{
+  "path": "mcp/tests/test_tool_progress.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "1f48694064449b83596fe57f738577b57a1f48e4",
+        "content": "sha256:a2facb1a125c3592dfabc452caf3f5adf52015c743d2603cedef8ec892d4cfc5",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_cancelling_the_call_still_drains_the_reporter"
+        }
+      },
+      "facet": "Cancelling the call still drains the reporter.",
+      "id": "PRF-4B5A00",
+      "invariant": "INV-Z1KBDN",
+      "origin": {
+        "handoffEntry": "DEP-R05b@v1 progress-advisory",
+        "leaf": "261125-DEP-L10"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "1f48694064449b83596fe57f738577b57a1f48e4",
+        "content": "sha256:16da3ae364ad826ee40a365cf52e884e95d0e1ed6714e813a381ed362e5bfc7a",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_phase_rows_hold_only_name_and_duration"
+        }
+      },
+      "facet": "Phase rows hold only the name and duration.",
+      "id": "PRF-62VE1T",
+      "invariant": "INV-MJD5ND",
+      "origin": {
+        "handoffEntry": "DEP-R05b@v1 phase-timings-in-log",
+        "leaf": "261125-DEP-L10"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "1f48694064449b83596fe57f738577b57a1f48e4",
+        "content": "sha256:87452935c1f091bbebd52736241674b5788ad30d2bda32d8899941784c5ae47b",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_failing_server_progress_delivery_never_aborts_the_call"
+        }
+      },
+      "facet": "A failing server progress delivery never aborts the call.",
+      "id": "PRF-679HKN",
+      "invariant": "INV-Z1KBDN",
+      "origin": {
+        "handoffEntry": "DEP-R05b@v1 progress-advisory",
+        "leaf": "261125-DEP-L10"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "1f48694064449b83596fe57f738577b57a1f48e4",
+        "content": "sha256:a72ccd90c4e8598740027a5431e89fc3e67452b7ce078205346d98fa3b09c023",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_scope_heartbeats_the_current_phase_and_unbinds_on_exit"
+        }
+      },
+      "facet": "The scope heartbeats the current phase and unbinds on exit.",
+      "id": "PRF-A6VMFX",
+      "invariant": "INV-Z1KBDN",
+      "origin": {
+        "handoffEntry": "DEP-R05b@v1 progress-advisory",
+        "leaf": "261125-DEP-L10"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "1f48694064449b83596fe57f738577b57a1f48e4",
+        "content": "sha256:6361b6d1d2d239033e4725c693881e6e1420d31a041c866a7d4d0ae86c70f963",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_role_launch_notices_become_phases_and_timings"
+        }
+      },
+      "facet": "Role-launch notices become phases and log timings.",
+      "id": "PRF-BV6M6N",
+      "invariant": "INV-MJD5ND",
+      "origin": {
+        "handoffEntry": "DEP-R05b@v1 phase-timings-in-log",
+        "leaf": "261125-DEP-L10"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "1f48694064449b83596fe57f738577b57a1f48e4",
+        "content": "sha256:034f010cd975888f1b781650a90932084232e7457e23facdb461a149c08b6677",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_live_closeout_preview_reports_its_phases"
+        }
+      },
+      "facet": "A live closeout preview reports its phases.",
+      "id": "PRF-C0XEX4",
+      "invariant": "INV-Z1KBDN",
+      "origin": {
+        "handoffEntry": "DEP-R05b@v1 progress-advisory",
+        "leaf": "261125-DEP-L10"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "1f48694064449b83596fe57f738577b57a1f48e4",
+        "content": "sha256:4db3ffdfdca08320b753339e768b0923cb2009074302d91d7e2468442b580ab4",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_existing_operation_progress_callbacks_share_the_phase_collector"
+        }
+      },
+      "facet": "Existing operation progress callbacks share the phase collector.",
+      "id": "PRF-E2YG8M",
+      "invariant": "INV-Z1KBDN",
+      "origin": {
+        "handoffEntry": "DEP-R05b@v1 progress-advisory",
+        "leaf": "261125-DEP-L10"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "1f48694064449b83596fe57f738577b57a1f48e4",
+        "content": "sha256:b14aadf798675b9af7d3188c35cadadd67ded29a2cc8a441d73be9ff9c4f871b",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_phased_call_reports_monotonic_progress_outside_the_answer"
+        }
+      },
+      "facet": "A phased call reports monotonic progress outside its answer.",
+      "id": "PRF-NM40WJ",
+      "invariant": "INV-Z1KBDN",
+      "origin": {
+        "handoffEntry": "DEP-R05b@v1 progress-advisory",
+        "leaf": "261125-DEP-L10"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "1f48694064449b83596fe57f738577b57a1f48e4",
+        "content": "sha256:8ab0b72372994f4b01e4a75c8f4fb53c082be27d64cf97de4858342a6ede8a91",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_real_stdio_session_sends_progress_frames_only_with_a_token"
+        }
+      },
+      "facet": "A real stdio session sends progress frames only with a token.",
+      "id": "PRF-Q8S5JA",
+      "invariant": "INV-Z1KBDN",
+      "origin": {
+        "handoffEntry": "DEP-R05b@v1 progress-advisory",
+        "leaf": "261125-DEP-L10"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "1f48694064449b83596fe57f738577b57a1f48e4",
+        "content": "sha256:ddd643f1c9b1da756347711d86e8eb0fd7b2c74b78c549d49fe60641e1c7025c",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_real_stdio_session_reports_the_write_lock_wait"
+        }
+      },
+      "facet": "A real stdio session reports the write-lock wait.",
+      "id": "PRF-QVMPYP",
+      "invariant": "INV-Z1KBDN",
+      "origin": {
+        "handoffEntry": "DEP-R05b@v1 progress-advisory",
+        "leaf": "261125-DEP-L10"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "1f48694064449b83596fe57f738577b57a1f48e4",
+        "content": "sha256:4ce04a2d1dff49efacd8959468b1c54ca1d3ad3ea8410ea7054a4913cd948d3f",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_live_worktree_sync_reports_its_phases_and_logs_their_durations"
+        }
+      },
+      "facet": "A live worktree sync reports its phases and logs their durations.",
+      "id": "PRF-R9K0HG",
+      "invariant": "INV-MJD5ND",
+      "origin": {
+        "handoffEntry": "DEP-R05b@v1 phase-timings-in-log",
+        "leaf": "261125-DEP-L10"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "1f48694064449b83596fe57f738577b57a1f48e4",
+        "content": "sha256:85cd0e3681b62153a4ab6fac6bc2576f862e0f8df87a5d685067a2e35576ab3f",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_failing_client_callback_never_aborts_the_call"
+        }
+      },
+      "facet": "A failing client callback leaves the call's answer intact.",
+      "id": "PRF-WHJPKM",
+      "invariant": "INV-Z1KBDN",
+      "origin": {
+        "handoffEntry": "DEP-R05b@v1 progress-advisory",
+        "leaf": "261125-DEP-L10"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "A real stdio session emits progress frames only when the client supplied a progress token.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "1f48694064449b83596fe57f738577b57a1f48e4",
+            "content": "sha256:8ab0b72372994f4b01e4a75c8f4fb53c082be27d64cf97de4858342a6ede8a91",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_real_stdio_session_sends_progress_frames_only_with_a_token"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "Cancelling the call still drains the reporter before the call returns.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "1f48694064449b83596fe57f738577b57a1f48e4",
+            "content": "sha256:a2facb1a125c3592dfabc452caf3f5adf52015c743d2603cedef8ec892d4cfc5",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_cancelling_the_call_still_drains_the_reporter"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "A live sync reports its phases and writes their durations to the daily log, outside the inline answer.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "1f48694064449b83596fe57f738577b57a1f48e4",
+            "content": "sha256:4ce04a2d1dff49efacd8959468b1c54ca1d3ad3ea8410ea7054a4913cd948d3f",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_live_worktree_sync_reports_its_phases_and_logs_their_durations"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "The scope heartbeats the current phase and unbinds the sender on exit.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "1f48694064449b83596fe57f738577b57a1f48e4",
+            "content": "sha256:a72ccd90c4e8598740027a5431e89fc3e67452b7ce078205346d98fa3b09c023",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_scope_heartbeats_the_current_phase_and_unbinds_on_exit"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

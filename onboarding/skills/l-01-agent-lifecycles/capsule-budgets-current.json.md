@@ -30,6 +30,7 @@ not the active renewal or a new source measurement.
 - Generated measurements cover current capsules, declared details and the shared digest without individual item limits. [2]
 
 
+
 - Generated approved source sizes record the Manager brief at 1,542 words and its exact source SHA-256; current generated measurements include ordinary linked templates. [3]
 
 - Authored role, detail and digest ceilings are separate from generated measurements. [4]

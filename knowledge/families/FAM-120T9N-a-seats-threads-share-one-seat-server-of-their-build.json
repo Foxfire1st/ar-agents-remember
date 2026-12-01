@@ -46,27 +46,31 @@
     "leaf": "261112-BUG-L14",
     "task": "261112-BUG"
   },
-  "revision": 1,
+  "revision": 2,
   "routes": [
-    "mcp/src/agents_remember/mcp",
+    "mcp/src/agents_remember/application",
+    "mcp/src/agents_remember/canvas",
     "mcp/src/agents_remember/cli",
     "mcp/src/agents_remember/kernel",
-    "mcp/src/agents_remember/serving",
+    "mcp/src/agents_remember/mcp",
     "mcp/src/agents_remember/models",
-    "mcp/src/agents_remember/application",
+    "mcp/src/agents_remember/serving",
     "skills/l-01-agent-lifecycles"
   ],
   "schema": "ar-family/v1",
   "title": "A seat's threads share one seat server of their build",
   "writer": {
-    "at": "2026-12-01T00:40:13+01:00",
+    "at": "2026-12-01T12:49:28+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "claude",
-    "leaf": "261112-BUG-L14",
-    "model": "claude-opus-5-5",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L25",
+    "model": "opencode-go:deepseek-v4.1-flash",
     "role": "curator",
-    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
-    "task": "261112-BUG"
+    "seat": "16161359-23ca-4cdb-b152-fe8ac6cf40f7",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
   }
 }

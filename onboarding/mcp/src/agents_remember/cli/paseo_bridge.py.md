@@ -58,7 +58,6 @@ directly before falling back to a standalone bridge call outside the scope.
 - Checks absent settings or home server-id start no process. [5]
 
 
-- Exercises different/missing connected server identity and named refusal with reconnect disabled. [6]
 
 
 ## The Node a bridge call runs on
@@ -68,12 +67,13 @@ The bridge runs its script on a Node named by full path, never on `node` from `P
 After the bridge answers, the call reads the owned host's process. When that host runs on another Node than this build's, the reply carries `node`, `nodeExecutable`, `restartRequired: ["node"]` and the terminal provision `restartRemedy` beside the answer; it is not a refusal. A host that exits or cannot be read after answering leaves the reply unchanged.
 
 - The bridge launch runs the packaged script on the communication Node, maps a missing Node to `node_not_installed`, and adds the host's restart reason and remedy to an answered reply. [7]
-- The communication Node is the product Node, else the proven running host's Node, else `node_not_installed`. [10]
 
-- The configured-runtime requirement the bridge enforces before any process starts. [8]
 
 ## The host block is read from the authority settings file
 
 `require_bridge_runtime` names `authority_settings_path(config.config_path)` in its refusal, because the `paseoRuntime` block belongs to the MCP settings file the tool server was started with rather than to a coordination-root file. Reading the block per use is unchanged: a block a cold first run just established is visible to the next call without a restart.
 
+- Exercises different/missing connected server identity and named refusal with reconnect disabled. [6]
+- The configured-runtime requirement the bridge enforces before any process starts. [8]
 - The configured-runtime read and the authority path its refusal names. [9]
+- The communication Node is the product Node, else the proven running host's Node, else `node_not_installed`. [10]

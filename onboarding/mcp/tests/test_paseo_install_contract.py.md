@@ -28,7 +28,6 @@ answer. Failure composition, provision-once, idempotence and reload-without-stop
 
 
 
-- The one-provision call-time read case. [1]
 
 
 
@@ -38,7 +37,6 @@ answer. Failure composition, provision-once, idempotence and reload-without-stop
 
 
 
-- The build-pin-wins case. [3]
 
 - The preview-equals-real helper: no file or host mutation, then the same ordered actions as the real provision [4]
 - First-install preview lists settings, destinations, plugin and start; a repeat lists nothing [5]
@@ -47,3 +45,6 @@ answer. Failure composition, provision-once, idempotence and reload-without-stop
 - A restart-only setting is named as deferred without promised actions [8]
 - Stopped-host recovery, stale-record and install-leftover cleanup previews match [9]
 - Node acquisition and Node leftover cleanup previews match, with the daemon untouched [10]
+
+- The one-provision call-time read case. [1]
+- The build-pin-wins case. [3]

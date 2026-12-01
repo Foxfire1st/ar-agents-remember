@@ -1,0 +1,128 @@
+{
+  "path": "mcp/src/agents_remember/cli/explainer_seat_launch.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "a50e963ace68eb95413b5a1ff686bfbd5a5a9a35",
+        "content": "sha256:83a2d6b44d703cc8d45b0ea19344fb576dc9eddf37beb509533e5623a130ec58",
+        "locator": {
+          "kind": "symbol",
+          "name": "_ExplainerServerBinding"
+        }
+      },
+      "id": "RLZ-2P2X19",
+      "invariant": "INV-VXWT7K",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 10, the explainer seat",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Supplies the explainer seat's agent id as the seat identity, with its launch environment, because the explainer has no binding of the ordinary kind.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "a50e963ace68eb95413b5a1ff686bfbd5a5a9a35",
+        "content": "sha256:78a3d24fe6ad4db095798cdc8250395fd7d0737a5be3a9b798be5a235e13ff9f",
+        "locator": {
+          "kind": "symbol",
+          "name": "browser_module"
+        }
+      },
+      "id": "RLZ-8WGPVN",
+      "invariant": "INV-J3FBTV",
+      "origin": {
+        "handoffEntry": "L1-B06",
+        "leaf": "261112-BUG-L1"
+      },
+      "rationale": "It answers a user's AR_PLAYWRIGHT before any module this installation holds and hands that module to the seat's launch environment, so a seat's render uses the module the user named.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "a50e963ace68eb95413b5a1ff686bfbd5a5a9a35",
+        "content": "sha256:36c6b7685725796c97e8ad6e3b3d9bf5d9297c7a9b4e2eca7c228bc0815603ae",
+        "locator": {
+          "kind": "symbol",
+          "name": "_held_tool_server"
+        }
+      },
+      "id": "RLZ-KT3SB1",
+      "invariant": "INV-2CGGW5",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 9, the receipts",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Takes the command from the seat's own creation provenance and its plan from `planned_serving`; without that record writes `unknown`, its reason, and the requested command under `requestedCommand`, never as the seat's.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "a50e963ace68eb95413b5a1ff686bfbd5a5a9a35",
+        "content": "sha256:2a1fe5c1b09577c16024cfae4efca66397fd7572a8947c9bd94611c995673cf5",
+        "locator": {
+          "kind": "symbol",
+          "name": "launch_environment"
+        }
+      },
+      "id": "RLZ-R7S86E",
+      "invariant": "INV-48203N",
+      "origin": {
+        "handoffEntry": "L183-CUR-ET01-bound-explainer-roster",
+        "leaf": "260928-MIK-L183"
+      },
+      "rationale": "Produces both launch identity words and refuses empty supplied words.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "The launch environment carries the markers and refuses an empty launch value.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "a50e963ace68eb95413b5a1ff686bfbd5a5a9a35",
+            "content": "sha256:2a1fe5c1b09577c16024cfae4efca66397fd7572a8947c9bd94611c995673cf5",
+            "locator": {
+              "kind": "symbol",
+              "name": "launch_environment"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "The browser module is supplied only when the installation can find one.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "a50e963ace68eb95413b5a1ff686bfbd5a5a9a35",
+            "content": "sha256:78a3d24fe6ad4db095798cdc8250395fd7d0737a5be3a9b798be5a235e13ff9f",
+            "locator": {
+              "kind": "symbol",
+              "name": "browser_module"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "The supply answers the host adapter with the AR half of the launch.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "a50e963ace68eb95413b5a1ff686bfbd5a5a9a35",
+            "content": "sha256:d638bede9394386490bb0b905229b20cafa5c46e32adffe111b2c42394f7ebef",
+            "locator": {
+              "kind": "symbol",
+              "name": "explainer_seat_supply"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

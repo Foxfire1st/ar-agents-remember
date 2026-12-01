@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "ddc0b0f2151bdab3e15b79aeae7f31f6915a3ddc",
-    "commit": "66a84d133dec7bee21303761ddc69ed02f5678a9",
+    "codeTree": "acc5f98311c4f60d3f7a116c0d5455b6b56a8d6a",
+    "commit": "1c534bfcaa02b3e347d05f03e1ad98219196cef2",
     "role": "curator",
-    "statement": "docs/install/claude-code.md holds unchanged at code 66a84d133 with L69 increment 3 freeze 4 (tree ddc0b0f2): paseo_launch.py changed only recovery_note measurement (_home_part, _measured), leaving Claude Code setup and denied-tool guidance unchanged.",
-    "task": "261112-BUG-L69",
+    "statement": "Audited docs/install/claude-code.md at 3.2.0 candidate tree acc5f983: four install steps, claude provider, permission modes, mcp__agents-remember denied rule, and model_not_offered behavior remain accurate.",
+    "task": "261125-DEP-L32",
     "uncommitted": true
   },
   "document": "docs/install/claude-code.md",
@@ -17,26 +17,26 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 21,
+  "revision": 22,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "e46f280c0ee70f5f2fdce299c6493e9280827c3a",
+      "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
     },
     {
-      "blob": "4dade2744f8eff0fe6d83992ce09640b887399c6",
+      "blob": "1c30aea13e0415dfc2b45df665c9ac64149e1b76",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_launch.py"
     },
     {
-      "blob": "5598442d7754f520edb9f950f12afd0bd77e86c2",
+      "blob": "9b7ddb0eb7faaeab33c88812d585d8c4afe8a317",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/agent_binding.py"
     },
     {
-      "blob": "3abae7da8a54e80f11d628e0e357640a6b9ce4a0",
+      "blob": "0985e1115e5363b3c042bf20f3829846947bf78d",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_request_rules.py"
     },
@@ -46,7 +46,7 @@
       "path": "mcp/src/agents_remember/application/caller_harness.py"
     },
     {
-      "blob": "ecd1e409ff24a3f0cb1d8385a08193d0bcb1cfab",
+      "blob": "5bb31ecafb0c8f7416b18b423f5c9981faf7d2ac",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/_agentic_settings_core.py"
     },
@@ -66,7 +66,7 @@
       "path": "mcp/src/agents_remember/models/skill_resources.py"
     },
     {
-      "blob": "c4e5e32f70f7671f6d19a149f38772b186940c56",
+      "blob": "bbd484fddec2ec6555ae41cc438b6d3963ccd70d",
       "kind": "file",
       "path": "mcp/src/agents_remember/serving/paseo/paseo_daemon_config.py"
     },
@@ -76,20 +76,30 @@
       "path": "mcp/src/agents_remember/application/landing_answer_shapes.py"
     },
     {
-      "blob": "f2e856666e5497e396216ee7aba16ef6c53f2770",
+      "blob": "905074fc6e222aab3530595b2780978366a3a177",
       "kind": "file",
-      "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/protocol/dist/provider-manifest.js"
+      "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/protocol/dist/provider-manifest.js"
+    },
+    {
+      "blob": "793fb486660e158a1e889c23b0ca1cb1f8576501",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/cli/paseo_catalog_reader.py"
+    },
+    {
+      "blob": "3756dbd3b09d2fff092bf7cd77eda93c8fffd698",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/models/role_launch.py"
     }
   ],
   "writer": {
-    "at": "2026-12-01T12:11:07+01:00",
+    "at": "2026-12-01T17:36:58+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L69",
+    "leaf": "261125-DEP-L32",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "8c4a1d3e-6b29-4f71-a3e8-120111560001",
-    "task": "261112-BUG"
+    "seat": "9a8b7c6d-1234-4e5f-8a9b-120117110004",
+    "task": "261125-DEP"
   }
 }

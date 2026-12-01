@@ -69,7 +69,6 @@ None known.
 
 ## Evidence
 
-- Repository reader and retained input aggregate omit sidecar staleness and carry route coverage plus ledgers. [6]
 
 
 ### Docs References
@@ -101,10 +100,12 @@ A failed input pass sets `_task_refresh_pending`; the next read heals every non-
 Proof is gated per kind: `permissions_complete`, `held_complete`, and `_host_activity.known` for stalls. An incomplete kind contributes no observation at all, so `AttentionDismissalStore.reconcile` keeps its records; and an id this same pass still publishes is never reported healthy, so a live cause is acknowledged out of sight and not out of existence.
 
 
-Retired at the fifth freeze d59c3493: mcp/src/agents_remember/serving/projector.py:137-435 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit f3115ce8603f83b7b5cbd82aa402f66ec1d8a29d. Retired means the anchor no longer stands, not that the cited subject was deleted. [2]
+Retired at the fifth freeze d59c3493: mcp/src/agents_remember/serving/projector.py:137-435 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit f3115ce8603f83b7b5cbd82aa402f66ec1d8a29d. Retired means the anchor no longer stands, not that the cited subject was deleted.
 
 - Retired at the fifth freeze d59c3493: mcp/src/agents_remember/serving/projector.py::Projector - the bytes it recorded now occur 4 times in the file, so no single home can be named and it is not given to the likelier one. Retired means the anchor no longer stands, not that the cited subject was deleted.
 
 - The serialized worker maps watcher wakes to refresh kinds.
 
-Retired at the fifth freeze d59c3493: mcp/src/agents_remember/serving/projector.py:137-435 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit f3115ce8603f83b7b5cbd82aa402f66ec1d8a29d. Retired means the anchor no longer stands, not that the cited subject was deleted [2]
+Retired at the fifth freeze d59c3493: mcp/src/agents_remember/serving/projector.py:137-435 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit f3115ce8603f83b7b5cbd82aa402f66ec1d8a29d. Retired means the anchor no longer stands, not that the cited subject was deleted.
+
+- Repository reader and retained input aggregate omit sidecar staleness and carry route coverage plus ledgers. [6]

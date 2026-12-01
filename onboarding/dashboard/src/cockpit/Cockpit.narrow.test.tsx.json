@@ -3,8 +3,8 @@
   "proves": [
     {
       "anchor": {
-        "blob": "c1c5d7aea51b5efe72dea5df3ae49b1639434a85",
-        "content": "sha256:c5c6b1581aab0a21dd8046f76c5f3cfc86463b3a1d6598dddf0e23d0489dc15c",
+        "blob": "ec971e7d7068bac45a5648b4b1d0c29157a1d9b1",
+        "content": "sha256:a7fa824103c7978f73829388b90817152588af8856a9ba602954ebe01c197d0f",
         "locator": {
           "kind": "symbol",
           "name": "stacks Operations at 40rem without gutters and restores the stored rail widths above it"
@@ -26,8 +26,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c1c5d7aea51b5efe72dea5df3ae49b1639434a85",
-            "content": "sha256:e96b453029644d71e9ec1cc97f32c0cfc422860bb7a63e1aab251202f2b791ee",
+            "blob": "ec971e7d7068bac45a5648b4b1d0c29157a1d9b1",
+            "content": "sha256:fd662603d28ebc7ca96b74bbc0281ec70c31dfe2233a8c96bae6be2942cfe5e3",
             "locator": {
               "end": 38,
               "kind": "line_range",

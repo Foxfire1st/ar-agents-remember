@@ -18,7 +18,7 @@ The following distinct accounts are retained from memory base `81cfe4a8`. Dates,
 
 ### Addressless-carrier correction and citation custody
 
-> - **The stated reach: the one carrier that declares no address — `TaskDocResponse` — has its hint WITHHELD, asserted against the model's own fields. `260918-TSIP-L10` renamed this case because it asserted the opposite until that leaf; the row is corrected with it.** [Past-epoch source caption, detached from live reference 11. Recorded citation custody: mcp/tests/test_next_step_address_binding.py blob d1d22b20b04b8f4ae8fe80c1bbeb5e5d125616c9 (available); mcp/src/agents_remember/models/task_doc.py blob e7d80ed372402d196e9af03c6aa40d32a018d7e2 (available); historical event commit not identified. No historical event or intent inferred.]
+> - **The stated reach: the one carrier that declares no address — `TaskDocResponse` — has its hint WITHHELD, asserted against the model's own fields. `260918-TSIP-L10` renamed this case because it asserted the opposite until that leaf; the row is corrected with it.** [Past-epoch source caption, detached from live reference 11. Recorded citation custody: mcp/tests/test_next_step_address_binding.py; mcp/src/agents_remember/models/task_doc.py; historical event commit not identified. No historical event or intent inferred.]
 
 The current source docstring independently records the L10 correction. The two available blobs are retained citation custody, not newly inferred event commits, execution or acceptance. The repeated standalone custody line in the base adds no distinct fact beyond this complete caption.
 

@@ -3,7 +3,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "a4f07bffe14341a99eb320bdf2a28ac21454914a",
+        "blob": "96cca80f6952e25677774d05e11c4271824ed470",
+        "content": "sha256:950f64894e0c809fdf6a0991805ca51340e60200acb7433fac7321622273d620",
+        "locator": {
+          "kind": "symbol",
+          "name": "ReaderDocument"
+        }
+      },
+      "id": "RLZ-3HEPVA",
+      "invariant": "INV-7WZB6F",
+      "origin": {
+        "handoffEntry": "DEP-R13@v1 §2",
+        "leaf": "261125-DEP-L14"
+      },
+      "rationale": "ReaderDocument owns the nested document/aside group, so the v4 API applies a second time inside the reader, not only at its outer edge.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "96cca80f6952e25677774d05e11c4271824ed470",
         "content": "sha256:8c5a8b8358d36b143cfdc6bd660a11c69dfbd914437d4ce02b5cb4416504bcd9",
         "locator": {
           "kind": "symbol",
@@ -21,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "a4f07bffe14341a99eb320bdf2a28ac21454914a",
+        "blob": "96cca80f6952e25677774d05e11c4271824ed470",
         "content": "sha256:f07ba411128550531d953d5945a702e3ef1151efa896e1558cd8f5bcee7ed84f",
         "locator": {
           "kind": "symbol",
@@ -39,8 +57,8 @@
     },
     {
       "anchor": {
-        "blob": "a4f07bffe14341a99eb320bdf2a28ac21454914a",
-        "content": "sha256:9f7d70a012886623f6f19abb1cbf39a131685cb17e63b54f0d93c41fb6974e8f",
+        "blob": "96cca80f6952e25677774d05e11c4271824ed470",
+        "content": "sha256:950f64894e0c809fdf6a0991805ca51340e60200acb7433fac7321622273d620",
         "locator": {
           "kind": "symbol",
           "name": "ReaderDocument"
@@ -57,8 +75,8 @@
     },
     {
       "anchor": {
-        "blob": "a4f07bffe14341a99eb320bdf2a28ac21454914a",
-        "content": "sha256:3e9bb9bcb30ab2cd4dacad822ff1d85f5501fe8891cc0310ce83070eb2124bb8",
+        "blob": "96cca80f6952e25677774d05e11c4271824ed470",
+        "content": "sha256:06f00df488e412356186830ebd592ed7d953a5952a948f4c2ae6feab37ee7670",
         "locator": {
           "kind": "symbol",
           "name": "ReaderTree"
@@ -75,7 +93,43 @@
     },
     {
       "anchor": {
-        "blob": "a4f07bffe14341a99eb320bdf2a28ac21454914a",
+        "blob": "96cca80f6952e25677774d05e11c4271824ed470",
+        "content": "sha256:21c1a2bfb0bc27dca58095aa92a11ab274e7b0c7cadd41fb99f5fb039af5e5cf",
+        "locator": {
+          "kind": "symbol",
+          "name": "KnowledgeReader"
+        }
+      },
+      "id": "RLZ-EHBGXW",
+      "invariant": "INV-G4CKZ7",
+      "origin": {
+        "handoffEntry": "L14-R1-F1",
+        "leaf": "261125-DEP-L14"
+      },
+      "rationale": "The outer Knowledge group passes its ref and the tree sidebar's setter; the tree panel is rendered by a child, so its open state and setter are owned at this level.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "96cca80f6952e25677774d05e11c4271824ed470",
+        "content": "sha256:950f64894e0c809fdf6a0991805ca51340e60200acb7433fac7321622273d620",
+        "locator": {
+          "kind": "symbol",
+          "name": "ReaderDocument"
+        }
+      },
+      "id": "RLZ-GRDF6R",
+      "invariant": "INV-G4CKZ7",
+      "origin": {
+        "handoffEntry": "L14-R1-F1",
+        "leaf": "261125-DEP-L14"
+      },
+      "rationale": "The inner document group passes its ref and the aside sidebar's setter, carrying the drag-hide behavior to the outline/citation aside.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "96cca80f6952e25677774d05e11c4271824ed470",
         "content": "sha256:8c5a8b8358d36b143cfdc6bd660a11c69dfbd914437d4ce02b5cb4416504bcd9",
         "locator": {
           "kind": "symbol",
@@ -93,8 +147,8 @@
     },
     {
       "anchor": {
-        "blob": "a4f07bffe14341a99eb320bdf2a28ac21454914a",
-        "content": "sha256:9f7d70a012886623f6f19abb1cbf39a131685cb17e63b54f0d93c41fb6974e8f",
+        "blob": "96cca80f6952e25677774d05e11c4271824ed470",
+        "content": "sha256:950f64894e0c809fdf6a0991805ca51340e60200acb7433fac7321622273d620",
         "locator": {
           "kind": "symbol",
           "name": "ReaderDocument"
@@ -111,8 +165,8 @@
     },
     {
       "anchor": {
-        "blob": "a4f07bffe14341a99eb320bdf2a28ac21454914a",
-        "content": "sha256:3aa6db4cd6a2cc983b5cd349f24fe8057be5938d493ab217deb2323944d0842b",
+        "blob": "96cca80f6952e25677774d05e11c4271824ed470",
+        "content": "sha256:21c1a2bfb0bc27dca58095aa92a11ab274e7b0c7cadd41fb99f5fb039af5e5cf",
         "locator": {
           "kind": "symbol",
           "name": "KnowledgeReader"
@@ -129,7 +183,7 @@
     },
     {
       "anchor": {
-        "blob": "a4f07bffe14341a99eb320bdf2a28ac21454914a",
+        "blob": "96cca80f6952e25677774d05e11c4271824ed470",
         "content": "sha256:501a689b00155ee81f79e3329cc3f85e8383092c650e910f01e3bd13e2fd5be3",
         "locator": {
           "kind": "symbol",
@@ -147,8 +201,26 @@
     },
     {
       "anchor": {
-        "blob": "a4f07bffe14341a99eb320bdf2a28ac21454914a",
-        "content": "sha256:3aa6db4cd6a2cc983b5cd349f24fe8057be5938d493ab217deb2323944d0842b",
+        "blob": "96cca80f6952e25677774d05e11c4271824ed470",
+        "content": "sha256:21c1a2bfb0bc27dca58095aa92a11ab274e7b0c7cadd41fb99f5fb039af5e5cf",
+        "locator": {
+          "kind": "symbol",
+          "name": "KnowledgeReader"
+        }
+      },
+      "id": "RLZ-S7C3BS",
+      "invariant": "INV-7WZB6F",
+      "origin": {
+        "handoffEntry": "DEP-R13@v1 §2",
+        "leaf": "261125-DEP-L14"
+      },
+      "rationale": "The outer reader function owns the tree group and passes the tree panel contract into the child that renders the panel, which is what keeps the collapse effect ordered after the group's own effects.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "96cca80f6952e25677774d05e11c4271824ed470",
+        "content": "sha256:21c1a2bfb0bc27dca58095aa92a11ab274e7b0c7cadd41fb99f5fb039af5e5cf",
         "locator": {
           "kind": "symbol",
           "name": "KnowledgeReader"
@@ -165,8 +237,8 @@
     },
     {
       "anchor": {
-        "blob": "a4f07bffe14341a99eb320bdf2a28ac21454914a",
-        "content": "sha256:3aa6db4cd6a2cc983b5cd349f24fe8057be5938d493ab217deb2323944d0842b",
+        "blob": "96cca80f6952e25677774d05e11c4271824ed470",
+        "content": "sha256:21c1a2bfb0bc27dca58095aa92a11ab274e7b0c7cadd41fb99f5fb039af5e5cf",
         "locator": {
           "kind": "symbol",
           "name": "KnowledgeReader"
@@ -183,7 +255,7 @@
     },
     {
       "anchor": {
-        "blob": "a4f07bffe14341a99eb320bdf2a28ac21454914a",
+        "blob": "96cca80f6952e25677774d05e11c4271824ed470",
         "content": "sha256:416ed283ec762019ac71404ff63e72642cbcafda009bfb2b712b9930eede9615",
         "locator": {
           "kind": "symbol",
@@ -201,7 +273,7 @@
     },
     {
       "anchor": {
-        "blob": "a4f07bffe14341a99eb320bdf2a28ac21454914a",
+        "blob": "96cca80f6952e25677774d05e11c4271824ed470",
         "content": "sha256:6ef28c9497c306ba623dd0e7cdfe531615b35ccb6b3ab92c009fa77f2f136125",
         "locator": {
           "kind": "symbol",
@@ -219,8 +291,8 @@
     },
     {
       "anchor": {
-        "blob": "a4f07bffe14341a99eb320bdf2a28ac21454914a",
-        "content": "sha256:9676193343370b4215759daea5747771b3c32453012630ba636c39c67938cf16",
+        "blob": "96cca80f6952e25677774d05e11c4271824ed470",
+        "content": "sha256:120dbc0d292408f44dafd2953b378ca2928e3f6ae14762242974581ec5667e97",
         "locator": {
           "kind": "file"
         }
@@ -237,16 +309,16 @@
   ],
   "references": {
     "12": {
-      "note": "The full-width shell with a resizable tree, document and aside.\n\nAnchor: \"export const KnowledgeReader = memo(function KnowledgeReader({\"",
+      "note": "The full-width shell with a resizable tree, document and aside.",
       "targets": [
         {
           "anchor": {
-            "blob": "a4f07bffe14341a99eb320bdf2a28ac21454914a",
-            "content": "sha256:4181b00f705471cd14a5b459d25bf25d6ef1b22285c399a9570a5b1111ee7eea",
+            "blob": "96cca80f6952e25677774d05e11c4271824ed470",
+            "content": "sha256:8d4293012b48ef34ee43d4a72ead0dc99e6c6bcb7a1eda5787437d2c154fe35e",
             "locator": {
-              "end": 300,
+              "end": 302,
               "kind": "line_range",
-              "start": 227
+              "start": 229
             }
           },
           "kind": "code"
@@ -274,12 +346,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a4f07bffe14341a99eb320bdf2a28ac21454914a",
+            "blob": "96cca80f6952e25677774d05e11c4271824ed470",
             "content": "sha256:0bfaca229b9c369bc830b1abaad6876fa5d1246ee25e8f51f51dbb1f7c73f642",
             "locator": {
-              "end": 180,
+              "end": 182,
               "kind": "line_range",
-              "start": 162
+              "start": 164
             }
           },
           "kind": "code"
@@ -291,12 +363,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a4f07bffe14341a99eb320bdf2a28ac21454914a",
+            "blob": "96cca80f6952e25677774d05e11c4271824ed470",
             "content": "sha256:43d6b34ea632e987c2f7ca5070cdf996ec7a8ad0637c26b8ca874efcd6413695",
             "locator": {
-              "end": 416,
+              "end": 426,
               "kind": "line_range",
-              "start": 377
+              "start": 387
             }
           },
           "kind": "code"
@@ -304,16 +376,16 @@
       ]
     },
     "16": {
-      "note": "The outline and cited code share the aside.\n\nAnchor: \"function ReaderDocument(\"",
+      "note": "The outline and cited code share the aside.",
       "targets": [
         {
           "anchor": {
-            "blob": "a4f07bffe14341a99eb320bdf2a28ac21454914a",
-            "content": "sha256:9f7d70a012886623f6f19abb1cbf39a131685cb17e63b54f0d93c41fb6974e8f",
+            "blob": "96cca80f6952e25677774d05e11c4271824ed470",
+            "content": "sha256:a7a973430d39b2d70e1f044261b4462fefbe5a328f3eeaac19e590b2f74984c0",
             "locator": {
-              "end": 517,
+              "end": 527,
               "kind": "line_range",
-              "start": 461
+              "start": 471
             }
           },
           "kind": "code"
@@ -388,12 +460,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a4f07bffe14341a99eb320bdf2a28ac21454914a",
+            "blob": "96cca80f6952e25677774d05e11c4271824ed470",
             "content": "sha256:a29895eafd44de9cc46a4d57740ab33d42b81291152bc77741192193e6382853",
             "locator": {
-              "end": 355,
+              "end": 363,
               "kind": "line_range",
-              "start": 341
+              "start": 349
             }
           },
           "kind": "code"
@@ -401,16 +473,16 @@
       ]
     },
     "21": {
-      "note": "The tree and its handle receive the shared hidden-panel properties without unmounting KnowledgeTree.\n\nAnchor: \"function ReaderTree(\"",
+      "note": "The tree and its handle receive the shared hidden-panel properties without unmounting KnowledgeTree.",
       "targets": [
         {
           "anchor": {
-            "blob": "a4f07bffe14341a99eb320bdf2a28ac21454914a",
-            "content": "sha256:417651d576bcf06cd99067bcfe6285d5982203eb88f362f4abc09e5f531c7a41",
+            "blob": "96cca80f6952e25677774d05e11c4271824ed470",
+            "content": "sha256:0162e1cdf78b851fce454262825a59248f1ef357749addde59e451d04668aed6",
             "locator": {
-              "end": 376,
+              "end": 384,
               "kind": "line_range",
-              "start": 356
+              "start": 364
             }
           },
           "kind": "code"
@@ -422,12 +494,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a4f07bffe14341a99eb320bdf2a28ac21454914a",
+            "blob": "96cca80f6952e25677774d05e11c4271824ed470",
             "content": "sha256:4c290370b3d23d576499a7c9e2564caaf3f3139cc827f3ecdd2d8c82d61ef630",
             "locator": {
-              "end": 460,
+              "end": 470,
               "kind": "line_range",
-              "start": 438
+              "start": 448
             }
           },
           "kind": "code"
@@ -439,12 +511,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a4f07bffe14341a99eb320bdf2a28ac21454914a",
+            "blob": "96cca80f6952e25677774d05e11c4271824ed470",
             "content": "sha256:a4183fc605b8a5caf7c07f50b798a06dd10c787647a6c9f3a8afce9dea52008e",
             "locator": {
-              "end": 99,
+              "end": 101,
               "kind": "line_range",
-              "start": 87
+              "start": 89
             }
           },
           "kind": "code"

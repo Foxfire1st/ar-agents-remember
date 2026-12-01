@@ -84,12 +84,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1316a26cfc00ccbab56538b3777d3221ccd9bcf8",
+            "blob": "750f1f6c4dd89688cf818b3712be14e01294450d",
             "content": "sha256:965bfa6060b8167ce989db7d431a3b2b9ba136b474976e62d3ef8ea6696619a9",
             "locator": {
-              "end": 264,
+              "end": 267,
               "kind": "line_range",
-              "start": 264
+              "start": 267
             },
             "path": "mcp/src/agents_remember/serving/_app_common.py"
           },
@@ -102,12 +102,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c0bda114f95657268a5d8cbd7d7e890caa10bd2f",
+            "blob": "487f9afa871958242080a39090bd721e91189b70",
             "content": "sha256:12fb0a4620ed8c4684fef5acac66645bf959928ec37e03767772e8b033eff0f6",
             "locator": {
-              "end": 188,
+              "end": 195,
               "kind": "line_range",
-              "start": 188
+              "start": 195
             },
             "path": "mcp/src/agents_remember/serving/app.py"
           },
@@ -115,12 +115,12 @@
         },
         {
           "anchor": {
-            "blob": "c0bda114f95657268a5d8cbd7d7e890caa10bd2f",
+            "blob": "487f9afa871958242080a39090bd721e91189b70",
             "content": "sha256:9f9aa33d54ef0b0e89d87e0f1358270f73c8eea4a796023b80278d4d40bcd026",
             "locator": {
-              "end": 243,
+              "end": 250,
               "kind": "line_range",
-              "start": 243
+              "start": 250
             },
             "path": "mcp/src/agents_remember/serving/app.py"
           },

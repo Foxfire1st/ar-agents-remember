@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "94f115b3692a1d775ccb4c815b452961df1606b9",
-    "commit": "2a7ee4d8a89ae6015421b5995d00a97fc8d7de66",
+    "codeTree": "acc5f98311c4f60d3f7a116c0d5455b6b56a8d6a",
+    "commit": "1c534bfcaa02b3e347d05f03e1ad98219196cef2",
     "role": "curator",
-    "statement": "SECURITY.md holds at code 2a7ee4d8 with this leaf's change (tree 94f115b3): its statements on the dashboard, host and tool server addresses, loopback binding and the dashboard's missing login hold, as 261112-BUG-L77 confirmed; a role start hands the seat its own tool server and the dashboard's status line names its build, as 261130-FEA-L1 confirmed; a role agent's seat server listens only on a mode-0600 Unix socket in a mode-0700 folder of the user that no environment variable moves, and a forwarder refuses a folder of another user, one open to others or a link and then serves its thread itself.",
-    "task": "261112-BUG-L14",
+    "statement": "Audited SECURITY.md at 3.2.0 candidate tree acc5f983: local loopback defaults, Host/Origin/Sec-Fetch-Site/embed refusals, Unix socket permissions, local Paseo settings, download hash checks, and disclosure scope remain accurate.",
+    "task": "261125-DEP-L32",
     "uncommitted": true
   },
   "document": "SECURITY.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 26,
+  "revision": 29,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -26,22 +26,22 @@
       "path": "mcp/src/agents_remember/serving/write_guard.py"
     },
     {
-      "blob": "c0bda114f95657268a5d8cbd7d7e890caa10bd2f",
+      "blob": "487f9afa871958242080a39090bd721e91189b70",
       "kind": "file",
       "path": "mcp/src/agents_remember/serving/app.py"
     },
     {
-      "blob": "f8539861d43158f3b4eb9f0be9cd5e950fef2d98",
+      "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/dashboard.py"
     },
     {
-      "blob": "418b476b368ff00c4acc18cdc93c9edbbb325edf",
+      "blob": "737839dfc3287a600ee5a18fba53627cb093b54b",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_frame.py"
     },
     {
-      "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
+      "blob": "624533d5e0f037c18aa1a6e81f22fd4e0044c31b",
       "kind": "file",
       "path": "mcp/src/agents_remember/mcp/server.py"
     },
@@ -51,32 +51,32 @@
       "path": "mcp/src/agents_remember/mcp/tools/core.py"
     },
     {
-      "blob": "c4e5e32f70f7671f6d19a149f38772b186940c56",
+      "blob": "bbd484fddec2ec6555ae41cc438b6d3963ccd70d",
       "kind": "file",
       "path": "mcp/src/agents_remember/serving/paseo/paseo_daemon_config.py"
     },
     {
-      "blob": "3dcea459e6d09537cb45d687d719f677526cdbb4",
+      "blob": "204f160ae6ec4e1b12c157f91a74b58b2a31f22d",
       "kind": "file",
       "path": "mcp/src/agents_remember/serving/paseo/paseo_install.py"
     },
     {
-      "blob": "8c04ba51e28132e2c051c120ed038b9f096cb595",
+      "blob": "3cc0eece95ee72883f240e32c025ea76312e8b6c",
       "kind": "file",
       "path": "mcp/src/agents_remember/serving/paseo/paseo_node.py"
     },
     {
-      "blob": "17c7b4ba661d205be5d116ff99a93f0f19f34d39",
+      "blob": "392f298e9d5b7c6799e880cb12c200f7816d8497",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/primitives/paseo_runtime_settings.py"
     },
     {
-      "blob": "e26559f9b9f90de45e6883302abde5e9a41d00bd",
+      "blob": "9d8650eab22665d39720f527702afa275a623377",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/primitives/fresh_host.py"
     },
     {
-      "blob": "a78c5cbc4186f45b1736dc3dc2b431b1df996348",
+      "blob": "14db55321eb23b546b23e668f79ba74553650fb1",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     },
@@ -91,33 +91,33 @@
       "path": "mcp/src/agents_remember/serving/paseo/paseo_harness_homes.py"
     },
     {
-      "blob": "9bb03aa95076ae8db462dd46dd333917f6aa58c9",
+      "blob": "aab5998712e2a54c8ebba5b71cfb88208b4f4661",
       "kind": "file",
       "path": "mcp/src/agents_remember/serving/paseo/paseo_install_plan.py"
     },
     {
-      "blob": "9403a71011ae2e3b32c3e09d71b7141fa4b93ebe",
+      "blob": "8bc9c7bfb03a673538915a0d08d53a2e8f53fd1d",
       "kind": "file",
       "path": "mcp/src/agents_remember/serving/daemon.py"
     },
     {
-      "blob": "01be7c6240c30a85839123e84e39656b517eff10",
+      "blob": "1b06337204545826149db7d82f1f245a0f6230f6",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_start_answer.py"
     },
     {
-      "blob": "9125b43d7f08f23eb26bcfe0b5cf989ea3592615",
+      "blob": "e551a012cf52c6e0d40aec9fd3069d59a6c345ef",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_first_run.py"
     },
     {
-      "blob": "35f29aba0e4b605f09b297b0774caa5bc705842e",
+      "blob": "8de36ffc09afbdb02e4e434e63bf0d2e80d04775",
       "kind": "file",
       "path": "mcp/src/agents_remember/package_data/paseo_host/package-lock.json"
     },
     {
       "anchor": {
-        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+        "blob": "1c30aea13e0415dfc2b45df665c9ac64149e1b76",
         "content": "sha256:bf0a4d22030f487d0430719370535a0a1d9b7be7ef9010e43c123be3b2f0f1ca",
         "locator": {
           "kind": "symbol",
@@ -208,14 +208,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-01T04:46:27+01:00",
+    "at": "2026-12-01T17:36:58+01:00",
     "by": "agent",
     "effort": "high",
-    "harness": "claude",
-    "leaf": "261112-BUG-L14",
-    "model": "claude-opus-5-5",
+    "harness": "antigravity-acp",
+    "leaf": "261125-DEP-L32",
+    "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
-    "task": "261112-BUG"
+    "seat": "9a8b7c6d-1234-4e5f-8a9b-120117110004",
+    "task": "261125-DEP"
   }
 }

@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "e26559f9b9f90de45e6883302abde5e9a41d00bd",
+        "blob": "9d8650eab22665d39720f527702afa275a623377",
         "content": "sha256:7f2b5de3c830fe52e4b1932b5bfed2d81b8553b7ba980d3140fe1f71553dbf2c",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "e26559f9b9f90de45e6883302abde5e9a41d00bd",
-        "content": "sha256:7528715116a4fb1568c2a5c20691ba4f7e4ea2452bb733439fb19a5d87f50853",
+        "blob": "9d8650eab22665d39720f527702afa275a623377",
+        "content": "sha256:5d00b6909507c73badd71e20b40702a765055fc2cb6ede86b214f90de23cc12c",
         "locator": {
           "kind": "symbol",
           "name": "fresh_host_block"
@@ -40,13 +40,16 @@
   ],
   "references": {
     "1": {
+      "note": "The five-key block built from the XDG homes, the default listen address and the dashboard origins.",
       "targets": [
         {
           "anchor": {
-            "blob": "e26559f9b9f90de45e6883302abde5e9a41d00bd",
-            "content": "sha256:8f079e2576e9683fcc649aa855a09869d7eb79a2e15e8a0b894707e87425c841",
+            "blob": "9d8650eab22665d39720f527702afa275a623377",
+            "content": "sha256:eb14d9ccee823bc21f424041043477e0195f787fbe8c1a803203b1fcc2a711ee",
             "locator": {
-              "kind": "file"
+              "end": 46,
+              "kind": "line_range",
+              "start": 1
             }
           },
           "kind": "code"
@@ -58,7 +61,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "00c9f324ec195c52bd7e5ff494b8a8e15a38afc2",
+            "blob": "51c9a4cd53d73d6f93b54318b05f4bb86a4317d6",
             "content": "sha256:4f1236db4ec8cc0fa1a40bce59cf50a05dddaad69fd3bf6899f363e89b3dc743",
             "locator": {
               "kind": "symbol",
@@ -70,7 +73,7 @@
         },
         {
           "anchor": {
-            "blob": "00c9f324ec195c52bd7e5ff494b8a8e15a38afc2",
+            "blob": "51c9a4cd53d73d6f93b54318b05f4bb86a4317d6",
             "content": "sha256:3cbfff89ae3fe86db4ccdd11b563690d7aefb0dc1b4cfe0a2e70138c23473aa1",
             "locator": {
               "kind": "symbol",

@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "26dcce17a3c64c18fe86c72366bf2522c16cc810",
+        "blob": "0d2354c606f3274acf29b3ef4f7363db1d0da990",
         "content": "sha256:055476941e360a611e75be9449fe29c11740aa259b2215c2509c5dc5860937d6",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "26dcce17a3c64c18fe86c72366bf2522c16cc810",
-        "content": "sha256:d2b412f783a3eb2aae2d4b3c4b25beba3e6c97d44167bacad421eb9a4f826730",
+        "blob": "0d2354c606f3274acf29b3ef4f7363db1d0da990",
+        "content": "sha256:cfd642d8a9804c29a2627c286c7b992a763483614e531e01053ea727e828c83a",
         "locator": {
           "kind": "symbol",
           "name": "_observe"
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "26dcce17a3c64c18fe86c72366bf2522c16cc810",
+        "blob": "0d2354c606f3274acf29b3ef4f7363db1d0da990",
         "content": "sha256:768cc2660ac745053d44771d1d99dabf17e347f92695d1084c458b362a9ef534",
         "locator": {
           "kind": "symbol",
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "26dcce17a3c64c18fe86c72366bf2522c16cc810",
+        "blob": "0d2354c606f3274acf29b3ef4f7363db1d0da990",
         "content": "sha256:0336c6625a9e4aa695cf0a76334c482aa418972a7ecf5ef31bb67e45fb800895",
         "locator": {
           "kind": "symbol",
@@ -75,12 +75,12 @@
     },
     {
       "anchor": {
-        "blob": "26dcce17a3c64c18fe86c72366bf2522c16cc810",
+        "blob": "0d2354c606f3274acf29b3ef4f7363db1d0da990",
         "content": "sha256:bad28799800c15fa650b9422dd21c26ced9f9ae1ea0f16df00041c0a6cfd8cfa",
         "locator": {
-          "end": 174,
+          "end": 162,
           "kind": "line_range",
-          "start": 172
+          "start": 160
         }
       },
       "id": "RLZ-YTA0RW",
@@ -99,7 +99,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "26dcce17a3c64c18fe86c72366bf2522c16cc810",
+            "blob": "0d2354c606f3274acf29b3ef4f7363db1d0da990",
             "content": "sha256:0336c6625a9e4aa695cf0a76334c482aa418972a7ecf5ef31bb67e45fb800895",
             "locator": {
               "kind": "symbol",
@@ -110,12 +110,12 @@
         },
         {
           "anchor": {
-            "blob": "26dcce17a3c64c18fe86c72366bf2522c16cc810",
+            "blob": "0d2354c606f3274acf29b3ef4f7363db1d0da990",
             "content": "sha256:83c97eaf0fadd7fc69bda7f061ed63f74f79307947f8e0123aabbd9cf410f217",
             "locator": {
-              "end": 79,
+              "end": 67,
               "kind": "line_range",
-              "start": 66
+              "start": 54
             }
           },
           "kind": "code"
@@ -127,7 +127,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "26dcce17a3c64c18fe86c72366bf2522c16cc810",
+            "blob": "0d2354c606f3274acf29b3ef4f7363db1d0da990",
             "content": "sha256:055476941e360a611e75be9449fe29c11740aa259b2215c2509c5dc5860937d6",
             "locator": {
               "kind": "symbol",
@@ -143,7 +143,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "26dcce17a3c64c18fe86c72366bf2522c16cc810",
+            "blob": "0d2354c606f3274acf29b3ef4f7363db1d0da990",
             "content": "sha256:6d8163cec7a8ef94cb559e1f8ef6e031741eb976fb558acb2f3d51b8651a1f2a",
             "locator": {
               "kind": "symbol",
@@ -159,7 +159,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "26dcce17a3c64c18fe86c72366bf2522c16cc810",
+            "blob": "0d2354c606f3274acf29b3ef4f7363db1d0da990",
             "content": "sha256:768cc2660ac745053d44771d1d99dabf17e347f92695d1084c458b362a9ef534",
             "locator": {
               "kind": "symbol",
@@ -175,7 +175,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "26dcce17a3c64c18fe86c72366bf2522c16cc810",
+            "blob": "0d2354c606f3274acf29b3ef4f7363db1d0da990",
             "content": "sha256:7b320d6a1acff10e85883e981504da50cf56972908202b2ecd50324fd2f46cb1",
             "locator": {
               "kind": "symbol",
@@ -187,12 +187,12 @@
       ]
     },
     "6": {
-      "note": "The observation reports the owned host's inherited harness homes.\n\nAnchor: `harness_home_status`",
+      "note": "The observation reports the owned host's inherited harness homes.",
       "targets": [
         {
           "anchor": {
-            "blob": "26dcce17a3c64c18fe86c72366bf2522c16cc810",
-            "content": "sha256:d2b412f783a3eb2aae2d4b3c4b25beba3e6c97d44167bacad421eb9a4f826730",
+            "blob": "0d2354c606f3274acf29b3ef4f7363db1d0da990",
+            "content": "sha256:222ce04aa94666ff7f5c0d1c90af803d13eaeb098d10e1be076473db83fa4016",
             "locator": {
               "end": 154,
               "kind": "line_range",

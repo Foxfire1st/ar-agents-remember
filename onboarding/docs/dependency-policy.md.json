@@ -1,0 +1,62 @@
+{
+  "path": "docs/dependency-policy.md",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "2097b0f3ada48e7250a4f29e07d95df5f20f1642",
+        "content": "sha256:19cc92333ba57042e0eacee240e9a3896c9a3a8f68203286af1147a8be89585b",
+        "locator": {
+          "end": 104,
+          "kind": "line_range",
+          "start": 100
+        }
+      },
+      "id": "RLZ-9FNXPA",
+      "invariant": "INV-7XXFM7",
+      "origin": {
+        "handoffEntry": "DEP-R21@v1 §Doctrine — policy and canvas-kit docs state the mechanism and measured bytes",
+        "leaf": "261125-DEP-L22"
+      },
+      "rationale": "Names the --check command as the proof that the derived lock equals the dashboard lock's resolution.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "2097b0f3ada48e7250a4f29e07d95df5f20f1642",
+        "content": "sha256:1921744ca8536345510c9ffdc95b8fc593de9c7b2b3a4aa50e62927c8fcb8d48",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-JB61KG",
+      "invariant": "INV-41H1CS",
+      "origin": {
+        "handoffEntry": "dep-l11-pinning-policy",
+        "leaf": "261125-DEP-L11"
+      },
+      "rationale": "States the range rule, the documented exact exceptions and the two refresh paths this invariant holds.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "2097b0f3ada48e7250a4f29e07d95df5f20f1642",
+        "content": "sha256:80ce2d8e79991886721333f5c603feac730c7fa5aabf9ede9859f7f2b8e2c443",
+        "locator": {
+          "end": 74,
+          "kind": "line_range",
+          "start": 48
+        }
+      },
+      "id": "RLZ-PT8XR4",
+      "invariant": "INV-7XXFM7",
+      "origin": {
+        "handoffEntry": "DEP-R21@v1 §Doctrine — policy and canvas-kit docs state the mechanism and measured bytes",
+        "leaf": "261125-DEP-L22"
+      },
+      "rationale": "States the Dagger image carrier rule and the explainer-browser single-source mechanism the change realizes.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {},
+  "schema": "ar-onboarding-file/v1"
+}

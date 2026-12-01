@@ -225,7 +225,7 @@
       ]
     },
     "8": {
-      "note": "The generated size record holds the current curation capsule (411 Curator, 722 Manager) and judgment detail (355) measurements.",
+      "note": "The generated size record holds the current curation capsule (411 Curator, 722 Manager) and judgment detail (355) measurements.\n\nAnchor: \"curator/curation\": 411",
       "targets": [
         {
           "anchor": {
@@ -235,6 +235,16 @@
               "end": 6244,
               "kind": "line_range",
               "start": 6200
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "eb4bd9d45de56fc73607f6cccbee5d42969e2924",
+            "content": "sha256:78c1a32f1d7c4525fd2ee8a0654a1642a9dfdb95da3d28dde8eeefc6634249e3",
+            "locator": {
+              "kind": "file"
             }
           },
           "kind": "code"

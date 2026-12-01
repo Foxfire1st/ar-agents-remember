@@ -1,0 +1,48 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Tool progress crosses the application ledger, the MCP adapter, the dispatch wrapper and the worktree and role-launch callers, and the named tests prove sender-failure containment, heartbeat and cancellation draining, and the write-lock wait phase."
+  },
+  "applicability": "Every tool call that announces a named progress phase.",
+  "conditions": [
+    "Phase announcements are advisory: sender failure, heartbeat, or cancellation leaves the call's answer unchanged.",
+    "The MCP adapter sends frames only when the caller supplied a progress token; without one the call still collects durations."
+  ],
+  "exclusions": [
+    "Code outside a tool-call scope is a no-op and reports nothing."
+  ],
+  "id": "INV-Z1KBDN",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "DEP-R05b-v1 and the leaf route verdict; the progress tests prove sender-failure containment, heartbeat, cancellation draining and the write-lock wait."
+      ],
+      "path": "261125-DEP-L10-curator-handoff.json"
+    },
+    "handoffEntry": "DEP-R05b@v1 progress-advisory",
+    "leaf": "261125-DEP-L10",
+    "task": "261125-DEP"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "A tool call reports its named progress phases through the call's progress channel, and no failing sender, heartbeat, or cancellation changes the call's answer.",
+  "supersedes": [],
+  "title": "Tool progress is advisory and phase-scoped",
+  "writer": {
+    "at": "2026-11-28T19:25:55+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L10",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "0f531ec6-2e46-4ecf-8d7a-c0dbdd164d49",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

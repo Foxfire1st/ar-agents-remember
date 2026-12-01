@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "6975c6185be276d4ac2117cafe7a04fc8aa8f1cf",
+        "blob": "ce8700ed5679c364ec295eebdfaeda84682c1c97",
         "content": "sha256:77053a016f603ebce6181e2efc00072dfd737aced2cf4f490c7b2e929fc8c0c4",
         "locator": {
           "kind": "symbol",
@@ -26,8 +26,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6975c6185be276d4ac2117cafe7a04fc8aa8f1cf",
-            "content": "sha256:8feb204d2eb10a2ddcc2d22d85d39e46b99c69076fe4b52adf9d5e131df5212c",
+            "blob": "ce8700ed5679c364ec295eebdfaeda84682c1c97",
+            "content": "sha256:c0a4710d2cd4e25e948cc292bb5f1ced55bc5087192c1e501cdf37dc8b7aa92a",
             "locator": {
               "end": 21,
               "kind": "line_range",
@@ -38,7 +38,7 @@
         },
         {
           "anchor": {
-            "blob": "6975c6185be276d4ac2117cafe7a04fc8aa8f1cf",
+            "blob": "ce8700ed5679c364ec295eebdfaeda84682c1c97",
             "content": "sha256:77053a016f603ebce6181e2efc00072dfd737aced2cf4f490c7b2e929fc8c0c4",
             "locator": {
               "end": 98,
@@ -55,7 +55,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6975c6185be276d4ac2117cafe7a04fc8aa8f1cf",
+            "blob": "ce8700ed5679c364ec295eebdfaeda84682c1c97",
             "content": "sha256:a4a687fce08805ef3116ba96321c35862751f59ea54f17a64bdcdb0f5e533515",
             "locator": {
               "end": 297,
@@ -98,8 +98,8 @@
         },
         {
           "anchor": {
-            "blob": "6975c6185be276d4ac2117cafe7a04fc8aa8f1cf",
-            "content": "sha256:b06490210db58fbec5aa7bfd7da5405a9f0cd7e969abab111edaf6c6dadb6bd1",
+            "blob": "ce8700ed5679c364ec295eebdfaeda84682c1c97",
+            "content": "sha256:72ef5c0178e83c1f0ccf60942780a4862192a8888b69ba4a66649340e6dbb97a",
             "locator": {
               "end": 233,
               "kind": "line_range",
@@ -115,13 +115,29 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6975c6185be276d4ac2117cafe7a04fc8aa8f1cf",
-            "content": "sha256:7586511e45d9344f94a387dd0ceccdb0e861199c9f8e63f1988aefe43d15d770",
+            "blob": "233b5db3fa101e2b093211f613b276b891d33e26",
+            "content": "sha256:7d0f645f26b6595281c23af993c551d2ec6a21393ae2afe3c72c9eeb4d247ff1",
             "locator": {
-              "kind": "file"
-            }
+              "end": 772,
+              "kind": "line_range",
+              "start": 760
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
           },
-          "kind": "test"
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "bbb12d34a5ef4aaed3993881dd4f8f537cc9c7e8",
+            "content": "sha256:9e111273a2125c450572f7e8b5763e2a455205cc2566c29a2e94a64f6abb87e2",
+            "locator": {
+              "end": 113,
+              "kind": "line_range",
+              "start": 74
+            },
+            "path": "mcp/src/agents_remember/observer/acp_providers.py"
+          },
+          "kind": "code"
         }
       ]
     },

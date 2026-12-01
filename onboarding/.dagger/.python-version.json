@@ -1,0 +1,24 @@
+{
+  "path": ".dagger/.python-version",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "6324d401a069f4020efcf0ff07442724b52f47c2",
+        "content": "sha256:a876e0b10411037a012498b9fe18d9bc1df32ed8b722a13564dc944ddcfd9135",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-ZYJ8PW",
+      "invariant": "INV-41H1CS",
+      "origin": {
+        "handoffEntry": "dep-l11-pinning-policy",
+        "leaf": "261125-DEP-L11"
+      },
+      "rationale": "Names the Dagger module's Python minor line (`3.14`), not an exact patch.",
+      "role": "support"
+    }
+  ],
+  "references": {},
+  "schema": "ar-onboarding-file/v1"
+}

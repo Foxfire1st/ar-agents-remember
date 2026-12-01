@@ -24,11 +24,11 @@ The compact role_message description stays within 600 characters and states the 
 ## Evidence
 ### Repo-Internal References
 
-- The handover names the tool server, its two tools and the host, and tells a parentless role it needs none. [Past-epoch source caption, detached from live reference 1. Recorded citation custody: mcp/tests/test_role_instruction_wording_handover.py blob d26f7a71fe3a996c2c34acccc3af29f5d88d16a3 (available); historical event commit not identified. No historical event or intent inferred.]
+- The handover names the tool server, its two tools and the host, and tells a parentless role it needs none. [Past-epoch source caption, detached from live reference 1. Recorded citation custody: mcp/tests/test_role_instruction_wording_handover.py; historical event commit not identified. No historical event or intent inferred.]
 
 Current source: The handover test asserts Paseo and agents-remember-task host fields, the role_start/role_message tool names, scoped reader-discovery instructions and held/permission wording. The parentless control requires no invented parent; a started role records its actual starter and role/task return address.
 
-- No first message and none of the three tool descriptions names a forbidden host string. [Past-epoch source caption, detached from live reference 2. Recorded citation custody: mcp/tests/test_role_instruction_wording_handover.py blob d26f7a71fe3a996c2c34acccc3af29f5d88d16a3 (available); historical event commit not identified. No historical event or intent inferred.]
+- No first message and none of the three tool descriptions names a forbidden host string. [Past-epoch source caption, detached from live reference 2. Recorded citation custody: mcp/tests/test_role_instruction_wording_handover.py; historical event commit not identified. No historical event or intent inferred.]
 
 Current source: The first-message control rejects forbidden host strings across generated role prompts. The description control checks three role-agent tool descriptions—role_start, role_message and role_start_set—and separately checks user_settings_init; no stored description or first-message assertion proves host delivery.
 

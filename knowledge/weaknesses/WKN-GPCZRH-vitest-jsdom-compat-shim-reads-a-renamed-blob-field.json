@@ -1,0 +1,44 @@
+{
+  "anchor": {
+    "blob": "9e9ca68b1cc6b6036b04c4de53a36e959468f917",
+    "content": "sha256:a13cda8f25dd8f9733bdc6b81a0bcaf35178e841e55411fd490f53aae733a767",
+    "locator": {
+      "end": 32,
+      "kind": "line_range",
+      "start": 27
+    },
+    "path": "dashboard/src/test/setup.ts"
+  },
+  "id": "WKN-GPCZRH",
+  "kind": "debt",
+  "origin": {
+    "handoff": {
+      "path": "261125-DEP-L18-curator-knowledge-handoff.json"
+    },
+    "handoffEntry": "w18",
+    "leaf": "261125-DEP-L18",
+    "task": "261125-DEP"
+  },
+  "revision": 1,
+  "schema": "ar-weakness/v1",
+  "seen": {
+    "role": "worker",
+    "task": "261125-DEP-L18"
+  },
+  "state": "open",
+  "statement": "The dashboard test bootstrap must override URL.createObjectURL because Vitest 4.1.12's jsdom compatibility shim reads jsdom's private _buffer field, which jsdom 31 renamed, so the override is a temporary workaround until the Vitest major upgrade.",
+  "writer": {
+    "at": "2026-11-30T14:39:00+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L18",
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "role": "curator",
+    "seat": "685f60ff-2cb3-4185-a7a5-d8fcf777122a",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

@@ -138,7 +138,6 @@ No meaningful cross-repo references found.
 - The `confine_rel` realpath confinement this module reuses for reads. [2]
 
 
-- `McpRuntimeConfig` and `path_is_relative_to` provide configuration and path confinement. [4]
 
 
 
@@ -171,3 +170,5 @@ No meaningful cross-repo references found.
 - A readable-but-unsearchable folder answers present with no children since failed entry stats are skipped; EACCES from the folder open or listing itself propagates (searchable-unreadable and neither keep baseline 500). [18]
 
 - The shared `SCOPED_READ_RESPONSES` refusal-table declaration. [17]
+
+- `McpRuntimeConfig` and `path_is_relative_to` provide configuration and path confinement. [4]

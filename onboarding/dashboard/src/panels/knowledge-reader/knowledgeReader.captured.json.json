@@ -105,12 +105,12 @@
       ]
     },
     "7": {
-      "note": "The test that reads it.\n\nAnchor: `captured`",
+      "note": "The test that reads it.",
       "targets": [
         {
           "anchor": {
-            "blob": "15e507a03300de2994d51d3c9ef5f0c0f92757e2",
-            "content": "sha256:7e5f5382edf3b6093e6d6a282c15b2858a653702572ed29b7e8f38010b446185",
+            "blob": "be92273878df8ba77be43d2864ffe934d9e5e04c",
+            "content": "sha256:4488201e00a78303f1e17255e8ce16d9b4a7899919fad7e78177ef6c0989c2a1",
             "locator": {
               "kind": "file"
             },

@@ -37,7 +37,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "17c7b4ba661d205be5d116ff99a93f0f19f34d39",
+            "blob": "392f298e9d5b7c6799e880cb12c200f7816d8497",
             "content": "sha256:3125f6c5c96edaeb59ff9f4ce68d7c584bcc3714d07dd8ce8d58a73d6c0128cd",
             "locator": {
               "kind": "symbol",
@@ -172,16 +172,14 @@
       ]
     },
     "15": {
-      "note": "Packaged host pins, Linux x86_64 Node selection and the user-settings location supply shared host primitives.\n\nAnchor: `mcp/src/agents_remember/kernel/primitives/paseo_host_contract.py`; `mcp/src/agents_remember/kernel/primitives/paseo_node_paths.py`; `mcp/src/agents_remember/kernel/primitives/user_settings_location.py`",
+      "note": "Packaged host pins, Linux x86_64 Node selection and the user-settings location supply shared host primitives.",
       "targets": [
         {
           "anchor": {
-            "blob": "2ee3d7909dc133f2a57b937b1d990d109de4bcbd",
-            "content": "sha256:5c128394ca96d491a6e888891f19a436262e2933cc3023aaa3db098841d83dd5",
+            "blob": "25e161e23d33b12122c835a78279b436a3a98d49",
+            "content": "sha256:5248ac79f4067734dadbfd4d13655e268b76fe7b26cd8b8bff074e724f695480",
             "locator": {
-              "end": 12,
-              "kind": "line_range",
-              "start": 1
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/kernel/primitives/paseo_host_contract.py"
           },
@@ -189,12 +187,10 @@
         },
         {
           "anchor": {
-            "blob": "80bad09d63104a1029e6f580b1122a747f58a7bf",
-            "content": "sha256:fe600cb7ef3c4954de35b149342bfa412aad97db5a5742c98823c7d5c6a27005",
+            "blob": "88b327f5cc98a1df738770ed4e51a50ef5243e10",
+            "content": "sha256:ade975346444c7279a2d157331c59cc8d10ae470472c694d84a1aa419c4d5a2d",
             "locator": {
-              "end": 71,
-              "kind": "line_range",
-              "start": 1
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/kernel/primitives/paseo_node_paths.py"
           },
@@ -205,9 +201,7 @@
             "blob": "dda14b3df58e377daa2411ff9b168ecb1ad261e1",
             "content": "sha256:66ac6af76a4f5215d782d29dc6ed66a55100a9d176750240a3e4ac61131e7430",
             "locator": {
-              "end": 46,
-              "kind": "line_range",
-              "start": 1
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/kernel/primitives/user_settings_location.py"
           },
@@ -238,8 +232,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4dade2744f8eff0fe6d83992ce09640b887399c6",
-            "content": "sha256:dc8d3435354a13b5726e7fce39e7cd546d827ec13f8820633739f55fdf4a8749",
+            "blob": "1c30aea13e0415dfc2b45df665c9ac64149e1b76",
+            "content": "sha256:fee6656df9e4e98d498871d7686652fb88b3fdfdcb3293c02ccadfd3bb122dab",
             "locator": {
               "end": 541,
               "kind": "line_range",
@@ -251,8 +245,8 @@
         },
         {
           "anchor": {
-            "blob": "4dade2744f8eff0fe6d83992ce09640b887399c6",
-            "content": "sha256:7fe9f47637dc74c2f9eb2bf08459170749a826fbcdea86824b20421693fccff8",
+            "blob": "1c30aea13e0415dfc2b45df665c9ac64149e1b76",
+            "content": "sha256:18beaa19a70ae19359336fc397f1820656826124e146277ed0f93d6176d3ed02",
             "locator": {
               "end": 779,
               "kind": "line_range",
@@ -264,12 +258,12 @@
         },
         {
           "anchor": {
-            "blob": "e46f280c0ee70f5f2fdce299c6493e9280827c3a",
+            "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
             "content": "sha256:9cf4969d72e6b64d7baa6fd0fa8a90b07965987e21e11e707f22bfdd4532121d",
             "locator": {
-              "end": 372,
+              "end": 322,
               "kind": "line_range",
-              "start": 356
+              "start": 306
             },
             "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
           },
@@ -277,12 +271,12 @@
         },
         {
           "anchor": {
-            "blob": "e46f280c0ee70f5f2fdce299c6493e9280827c3a",
+            "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
             "content": "sha256:97504366f9da7c1af4b264edb05eef9a592df204edfeb099162bb6467753cb62",
             "locator": {
-              "end": 561,
+              "end": 511,
               "kind": "line_range",
-              "start": 539
+              "start": 489
             },
             "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
           },
@@ -290,12 +284,12 @@
         },
         {
           "anchor": {
-            "blob": "e46f280c0ee70f5f2fdce299c6493e9280827c3a",
+            "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
             "content": "sha256:88f7cc7c5c0980e5901b6360a5674bb0e1f091c49587c406e9afca984eed093d",
             "locator": {
-              "end": 736,
+              "end": 686,
               "kind": "line_range",
-              "start": 694
+              "start": 644
             },
             "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
           },
@@ -303,12 +297,12 @@
         },
         {
           "anchor": {
-            "blob": "e46f280c0ee70f5f2fdce299c6493e9280827c3a",
+            "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
             "content": "sha256:98995d13e12caa2233c05fbc2a282a604e44aaab99876d4258742e2854b16dc4",
             "locator": {
-              "end": 879,
+              "end": 829,
               "kind": "line_range",
-              "start": 860
+              "start": 810
             },
             "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
           },
@@ -321,12 +315,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
+            "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
             "content": "sha256:9b1043eb9ddc361e83419d937ebf4504b960d59a7b835f21dc9caeabd0be26db",
             "locator": {
-              "end": 331,
+              "end": 334,
               "kind": "line_range",
-              "start": 307
+              "start": 310
             },
             "path": "mcp/src/agents_remember/kernel/primitives/runtime_config.py"
           },
@@ -365,7 +359,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
+            "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
             "content": "sha256:17df0168b2b2c27531815ef332663c3cdb976e99e2beb68e1bc34bf630fc3f7f",
             "locator": {
               "kind": "symbol",
@@ -377,7 +371,7 @@
         },
         {
           "anchor": {
-            "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
+            "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
             "content": "sha256:25d7d994183475d3a17a6be7254c44b7d3acf67e8d14343a10070e1a1b5b8061",
             "locator": {
               "kind": "symbol",
@@ -389,7 +383,7 @@
         },
         {
           "anchor": {
-            "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
+            "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
             "content": "sha256:dafd46150e303b52c0cda58d91488aff001a34d20d1fc49d0ff843161c527e54",
             "locator": {
               "kind": "symbol",
@@ -401,12 +395,12 @@
         },
         {
           "anchor": {
-            "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
+            "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
             "content": "sha256:45a7301add57769e2f7cda7664dce6fdcfe5f0b2dc2add24c8d48c87a2d79963",
             "locator": {
-              "end": 490,
+              "end": 493,
               "kind": "line_range",
-              "start": 476
+              "start": 479
             },
             "path": "mcp/src/agents_remember/kernel/primitives/runtime_config.py"
           },
@@ -462,7 +456,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f5e98565595261000309d4af6931b1bd494a558b",
+            "blob": "28cf21f0e2d6e32fe9aab4d6e90a4a0e07653a78",
             "content": "sha256:8b5ff8f9f66b69de9ac42443a04b79192ac20f26109b76cc6cd87808ae77adf5",
             "locator": {
               "kind": "symbol",
@@ -479,7 +473,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "17c7b4ba661d205be5d116ff99a93f0f19f34d39",
+            "blob": "392f298e9d5b7c6799e880cb12c200f7816d8497",
             "content": "sha256:e09c864664a80dd3c43a30c28d705d90e2de5f7edfe22f97fd507ed2769fbffe",
             "locator": {
               "kind": "symbol",
@@ -492,12 +486,12 @@
       ]
     },
     "22": {
-      "note": "-",
+      "note": "The five-key host block a cold settings file receives.\n\nAnchor: `fresh_host_block`",
       "targets": [
         {
           "anchor": {
-            "blob": "e26559f9b9f90de45e6883302abde5e9a41d00bd",
-            "content": "sha256:8f079e2576e9683fcc649aa855a09869d7eb79a2e15e8a0b894707e87425c841",
+            "blob": "9d8650eab22665d39720f527702afa275a623377",
+            "content": "sha256:88b9d486d06a7395b4b7a2571c01b9dbbfb376fb922974cfc2680f0febf7dbda",
             "locator": {
               "kind": "file"
             },
@@ -512,8 +506,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f6d8ba4a5d9aef47b779c83d06493e8f96e8eabb",
-            "content": "sha256:f21da01aef0b6a2e1ad5fd37b70429fcc35858213b2bba8a0d24ff144cff7e63",
+            "blob": "ac1c9da34301ee364f372f2d0ff332a5201cbc8b",
+            "content": "sha256:e88dcfe7a7ca265955812625747a8a968ffd8b798ad32681aa1e5a4c6b7121fe",
             "locator": {
               "kind": "file"
             },
@@ -562,8 +556,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e26559f9b9f90de45e6883302abde5e9a41d00bd",
-            "content": "sha256:8f079e2576e9683fcc649aa855a09869d7eb79a2e15e8a0b894707e87425c841",
+            "blob": "9d8650eab22665d39720f527702afa275a623377",
+            "content": "sha256:88b9d486d06a7395b4b7a2571c01b9dbbfb376fb922974cfc2680f0febf7dbda",
             "locator": {
               "kind": "file"
             },
@@ -592,12 +586,11 @@
       ]
     },
     "4": {
-      "note": "Anchor: `mcp/src/agents_remember/kernel/primitives/paseo_runtime_settings.py`",
       "targets": [
         {
           "anchor": {
-            "blob": "17c7b4ba661d205be5d116ff99a93f0f19f34d39",
-            "content": "sha256:a9aada22fb5a2b55c87d71ecaf62c6ca6cd1f76f9717fe01580d750fc10ba7a4",
+            "blob": "392f298e9d5b7c6799e880cb12c200f7816d8497",
+            "content": "sha256:06069e21a76039ed0a1ed4f3d8238cdfe402f07657b36b6378b8cefecc0f5e94",
             "locator": {
               "kind": "file"
             },
@@ -608,12 +601,12 @@
       ]
     },
     "5": {
-      "note": "Runtime configuration owns repository/profile parsing and reads shared host authority per use.\n\nAnchor: `McpRuntimeConfig`, `config_from_mapping`, `load_paseo_runtime_settings`",
+      "note": "Runtime configuration owns repository/profile parsing and reads shared host authority per use.",
       "targets": [
         {
           "anchor": {
-            "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
-            "content": "sha256:be673a5da0e4ef82c7af127236f0f481f21f6c61f6ada887bde59f396d2d909b",
+            "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
+            "content": "sha256:787701d6d5831d941dce41aea0f15f7a9c1cc1e9599cfb8f3c3822fcf64d92fe",
             "locator": {
               "kind": "file"
             },
@@ -628,7 +621,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ecd1e409ff24a3f0cb1d8385a08193d0bcb1cfab",
+            "blob": "5bb31ecafb0c8f7416b18b423f5c9981faf7d2ac",
             "content": "sha256:97f46650bf0348f518a96b02412c347fc410dccba07ecf16b861b4ee2296fd24",
             "locator": {
               "kind": "symbol",
@@ -662,22 +655,10 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f5e98565595261000309d4af6931b1bd494a558b",
-            "content": "sha256:6e66c6a6fc0331c7d2cda8334a9c9a331e39d6425882035cea80deb4967893ab",
+            "blob": "28cf21f0e2d6e32fe9aab4d6e90a4a0e07653a78",
+            "content": "sha256:2e410c4b07e4fcec6af65a8b0c582885a83ed5988811409fdcc6ce3597872ee9",
             "locator": {
               "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/kernel/primitives/paseo_authority.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "f5e98565595261000309d4af6931b1bd494a558b",
-            "content": "sha256:74e3852e55b91ab7fbf8dde243da165660d8d747d4452c86c2d4f237e8863ee0",
-            "locator": {
-              "kind": "symbol",
-              "name": "load_authority_paseo_runtime"
             },
             "path": "mcp/src/agents_remember/kernel/primitives/paseo_authority.py"
           },
@@ -690,7 +671,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "39638c80596020e507e49021c3300935b8be9281",
+            "blob": "101ed81eda81e6d56cb4e3bc3d2d4ec5d80642d2",
             "content": "sha256:db2be433384e17f373255c0b619ddd896b6ce114371547a3993aa20bdb242596",
             "locator": {
               "kind": "symbol",
@@ -702,12 +683,12 @@
         },
         {
           "anchor": {
-            "blob": "39638c80596020e507e49021c3300935b8be9281",
+            "blob": "101ed81eda81e6d56cb4e3bc3d2d4ec5d80642d2",
             "content": "sha256:9355dd879889d6edb099718cb3a080fd530372f73be27d14b0cd707857b23e71",
             "locator": {
-              "end": 26,
+              "end": 27,
               "kind": "line_range",
-              "start": 13
+              "start": 14
             },
             "path": "mcp/src/agents_remember/kernel/primitives/host_environment.py"
           },

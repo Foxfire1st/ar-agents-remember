@@ -3,7 +3,26 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+        "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
+        "content": "sha256:3f606a5b53ed762c017c9de24101741c18ffa31307374c105cb2fb50f903d77b",
+        "locator": {
+          "end": 115,
+          "kind": "line_range",
+          "start": 110
+        }
+      },
+      "id": "RLZ-2D8QH0",
+      "invariant": "INV-VGWQF7",
+      "origin": {
+        "handoffEntry": "DEP-R27@v1 §1",
+        "leaf": "261125-DEP-L28"
+      },
+      "rationale": "The [tool.coverage.run] selection is the single place that decides which Coverage.py core every pytest evidence run uses; the comment records the version-dependent sysmon failure and the chosen core.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
         "content": "sha256:008118c11012ad848e7e7939f0b59c1cfc5f6506296e15c5ccd9d151dff13c44",
         "locator": {
           "end": 63,
@@ -39,7 +58,7 @@
     },
     {
       "anchor": {
-        "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+        "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
         "content": "sha256:9c98c2a1a32b5b7e8126acbe8e95104fc3d6a70961930e6721469aa23f06f6fc",
         "locator": {
           "end": 102,
@@ -58,7 +77,7 @@
     },
     {
       "anchor": {
-        "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+        "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
         "content": "sha256:93d34e96490d4e9d8dde4d690e35d76d047ddf18232fa4ec484e3112a53547f1",
         "locator": {
           "end": 63,
@@ -77,12 +96,12 @@
     },
     {
       "anchor": {
-        "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+        "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
         "content": "sha256:78ac6b541627510e77069ecad30b3e04b06d47ffee54cd49d93f4e602f6dc780",
         "locator": {
-          "end": 372,
+          "end": 378,
           "kind": "line_range",
-          "start": 372
+          "start": 378
         }
       },
       "id": "RLZ-WMQ90H",
@@ -96,12 +115,12 @@
     },
     {
       "anchor": {
-        "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+        "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
         "content": "sha256:91e08aa19b66e6c5c64c425501446b15aa33a726752164dae11c31db1ff5904e",
         "locator": {
-          "end": 408,
+          "end": 414,
           "kind": "line_range",
-          "start": 403
+          "start": 409
         }
       },
       "id": "RLZ-XDDMZZ",
@@ -115,12 +134,12 @@
     },
     {
       "anchor": {
-        "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+        "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
         "content": "sha256:7b7a4ab943cd2f619257337ef90a4d21458611132e4053079a038590171c7843",
         "locator": {
-          "end": 371,
+          "end": 377,
           "kind": "line_range",
-          "start": 371
+          "start": 377
         }
       },
       "id": "RLZ-YH43T3",
@@ -134,7 +153,7 @@
     },
     {
       "anchor": {
-        "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+        "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
         "content": "sha256:168478cc5c8cf55e8a986fda39158b85568d38aab21c78de2db09f49aefb6611",
         "locator": {
           "end": 102,
@@ -158,7 +177,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
             "content": "sha256:3f785072c8662339c2ce7645dfdaa60c854a628ac37c2c86b1e0efa4ab3e7162",
             "locator": {
               "end": 42,
@@ -175,48 +194,48 @@
       "targets": [
         {
           "anchor": {
-            "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
             "content": "sha256:8676e641465a6551e9e9cffd7faa1e6a42f9b724809813c903d7edcb52f3006f",
             "locator": {
-              "end": 158,
+              "end": 164,
               "kind": "line_range",
-              "start": 158
+              "start": 164
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
             "content": "sha256:81b16cca85b0b25e4e7e136558f566f01f0171aafbc8a615cab157dbcc6ef180",
             "locator": {
-              "end": 287,
+              "end": 293,
               "kind": "line_range",
-              "start": 287
+              "start": 293
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
             "content": "sha256:24329980c91722cff083957188e3f6e6de6c7f24a81a62f06db77bd5fafa166d",
             "locator": {
-              "end": 336,
+              "end": 342,
               "kind": "line_range",
-              "start": 315
+              "start": 321
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
             "content": "sha256:951c55bc824107375d1fc88ec4ce01b536ab8f80c5ffac0a359d4895b3d0a645",
             "locator": {
-              "end": 410,
+              "end": 416,
               "kind": "line_range",
-              "start": 397
+              "start": 403
             }
           },
           "kind": "code"
@@ -228,12 +247,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
             "content": "sha256:a102998a3a76d30d885d0cf359922bd1f635d7bbe47cf4c40250f8a4759778ff",
             "locator": {
-              "end": 372,
+              "end": 378,
               "kind": "line_range",
-              "start": 371
+              "start": 377
             }
           },
           "kind": "code"
@@ -245,12 +264,29 @@
       "targets": [
         {
           "anchor": {
-            "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
             "content": "sha256:0bd0f3d6a71fdd8b4ce74486bd0c22733bef639726d70570a07d6ccb9ed041b0",
             "locator": {
-              "end": 372,
+              "end": 378,
               "kind": "line_range",
-              "start": 357
+              "start": 363
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "15": {
+      "note": "The coverage core is declared `ctrace` so pytest-cov can switch dynamic per-test contexts on CPython 3.14.\n\nAnchor: \"ctrace\"",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
+            "content": "sha256:3f606a5b53ed762c017c9de24101741c18ffa31307374c105cb2fb50f903d77b",
+            "locator": {
+              "end": 115,
+              "kind": "line_range",
+              "start": 110
             }
           },
           "kind": "code"
@@ -262,7 +298,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
             "content": "sha256:9c98c2a1a32b5b7e8126acbe8e95104fc3d6a70961930e6721469aa23f06f6fc",
             "locator": {
               "end": 102,
@@ -275,14 +311,14 @@
       ]
     },
     "3": {
-      "note": "Coverage retains branch and Python-subprocess measurement and the file-size detector remains armed. Product roots name mcp/src/agents_remember; verification roots explicitly include .dagger/src/agents_remember_quality, mcp/test_support/agents_remember_test_support and scripts/agent_evals. These declarations classify operational ownership, not whether a package is installed.\n\nAnchor: Current declared source extent",
+      "note": "Coverage retains branch and Python-subprocess measurement and the file-size detector remains armed. Product roots name mcp/src/agents_remember; verification roots explicitly include .dagger/src/agents_remember_quality, mcp/test_support/agents_remember_test_support and scripts/agent_evals. These declarations classify operational ownership, not whether a package is installed.",
       "targets": [
         {
           "anchor": {
-            "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
-            "content": "sha256:0b7752e4ab285b8c7ade467fb41317d79db47b5b60bd546f4a38f1032a5c6a53",
+            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
+            "content": "sha256:d459f453522304e399e1c2a0362e772aa1cb7318ccc4be26c2c5a077fc108f74",
             "locator": {
-              "end": 125,
+              "end": 131,
               "kind": "line_range",
               "start": 104
             }
@@ -296,12 +332,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
             "content": "sha256:1f442416c90f39b61a1a4bb12cf74370eb23b32e31060fec454ec836aa198973",
             "locator": {
-              "end": 156,
+              "end": 162,
               "kind": "line_range",
-              "start": 127
+              "start": 133
             }
           },
           "kind": "code"
@@ -313,12 +349,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
             "content": "sha256:8676e641465a6551e9e9cffd7faa1e6a42f9b724809813c903d7edcb52f3006f",
             "locator": {
-              "end": 158,
+              "end": 164,
               "kind": "line_range",
-              "start": 158
+              "start": 164
             }
           },
           "kind": "code"
@@ -330,12 +366,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
             "content": "sha256:1ccda8581a0b5754474ee9d2859cf75df3bd2f124b33718a33474fdf61471350",
             "locator": {
-              "end": 372,
+              "end": 378,
               "kind": "line_range",
-              "start": 158
+              "start": 164
             }
           },
           "kind": "code"
@@ -347,12 +383,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
             "content": "sha256:3c474735527fc75e1b5d70fe5af5f6575b5f9ed4cfce0e11f930dd6eeb1978d8",
             "locator": {
-              "end": 239,
+              "end": 245,
               "kind": "line_range",
-              "start": 225
+              "start": 231
             }
           },
           "kind": "code"
@@ -364,12 +400,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
             "content": "sha256:48767497e5fb0fa14513f5c759a89e3fd2492913705a6b01f3e3304c6e9f352f",
             "locator": {
-              "end": 280,
+              "end": 286,
               "kind": "line_range",
-              "start": 252
+              "start": 258
             }
           },
           "kind": "code"
@@ -377,16 +413,16 @@
       ]
     },
     "9": {
-      "note": "Warning exceptions and current evidence markers; the anchor is one of the three third-party exceptions the setting carries, because the setting name itself occurs three times in the file (twice inside the comments explaining it) and cannot anchor a unique claim.\n\nAnchor: \"ignore::starlette.exceptions.StarletteDeprecationWarning\"",
+      "note": "Warning exceptions and current evidence markers; the anchor is the measured third-party exception the setting carries, because the setting name itself occurs repeatedly in the file and cannot anchor a unique claim.\n\nAnchor: \"ignore::starlette.exceptions.StarletteDeprecationWarning\"",
       "targets": [
         {
           "anchor": {
-            "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
             "content": "sha256:d5bb04ae02b170c0f8e9b8906f1cc58f832a292ddc281709514a9062a0f86314",
             "locator": {
-              "end": 430,
+              "end": 435,
               "kind": "line_range",
-              "start": 430
+              "start": 435
             }
           },
           "kind": "code"

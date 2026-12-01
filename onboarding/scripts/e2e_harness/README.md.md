@@ -49,7 +49,7 @@ never presented as a production runtime setting.
 ### Invariants And Boundaries
 
 - Production starters retain their release-updating `uvx ... @latest` behavior.
-- Codex 0.151.0 is the acceptance pin, not a production starter pin.
+- Codex 0.172.0 is the acceptance pin, not a production starter pin. [9]
 - The clean room is credential-free and network-bounded despite the inner client's permissive MCP
   approval settings.
 - Both modes use the same entry point, two fresh replications, and zero retries.

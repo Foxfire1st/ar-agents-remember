@@ -56,7 +56,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6df6e0cf48ee268de5c0430493cbc7140c3cb710",
+            "blob": "2eee6986c5a34763ce76f5d3ad29faf51e44a6dd",
             "content": "sha256:6b60d43c9ef5c7c9675d1b65bbc5b3b96af08cd1f6b69c9126f03b1a2022d010",
             "locator": {
               "end": 112,
@@ -69,7 +69,7 @@
         },
         {
           "anchor": {
-            "blob": "6df6e0cf48ee268de5c0430493cbc7140c3cb710",
+            "blob": "2eee6986c5a34763ce76f5d3ad29faf51e44a6dd",
             "content": "sha256:fb800266240f36af9f14de537ed4d581198f01f8f68c8fb12005119ee5900e72",
             "locator": {
               "end": 124,
@@ -82,10 +82,12 @@
         },
         {
           "anchor": {
-            "blob": "6df6e0cf48ee268de5c0430493cbc7140c3cb710",
-            "content": "sha256:5cc4ac26ec10697a68a4f432988ff720a331dbf67fb4520670e42f9993b0364c",
+            "blob": "2eee6986c5a34763ce76f5d3ad29faf51e44a6dd",
+            "content": "sha256:9aa4449c2c8ca54c38c3dfcfe20f7df795b7ca76c2717306a302dfa877c404ac",
             "locator": {
-              "kind": "file"
+              "end": 778,
+              "kind": "line_range",
+              "start": 1
             },
             "path": "mcp/src/agents_remember/errors.py"
           },
@@ -110,12 +112,12 @@
         },
         {
           "anchor": {
-            "blob": "f6f47b83263ab2c783225817007eceb7643da777",
+            "blob": "2a4e8e8700474b80f8c460eec22b1a0d2fe06107",
             "content": "sha256:2dffae2dd58de1d79830df8af91378faef2f6a23496c66e989f1635367aff401",
             "locator": {
-              "end": 262,
+              "end": 265,
               "kind": "line_range",
-              "start": 255
+              "start": 258
             },
             "path": "scripts/pnt_sandbox/build_roots.py"
           },

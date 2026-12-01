@@ -159,24 +159,12 @@
       ]
     },
     "7": {
-      "note": "Test source exercises bounded partial inventory without blocking later seat start.",
+      "note": "Test source exercises bounded partial inventory without blocking later seat start.\n\nAnchor: `test_hung_git_is_reaped_under_start_lock_with_durable_partial_recovery`",
       "targets": [
         {
           "anchor": {
-            "blob": "03b023c457aea8c2019797296cfe30c99711f8cf",
-            "content": "sha256:6870e73174b4b30fab5423ef36fc6751dc7e316f4092e812059a82a9fd4a2059",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_hung_git_is_reaped_under_start_lock_with_durable_partial_recovery"
-            },
-            "path": "mcp/tests/test_step_up_recovery.py"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "03b023c457aea8c2019797296cfe30c99711f8cf",
-            "content": "sha256:934f417bc28b92a352f689cbaa33f34598c9190ec1ccd168ca059c7eea714086",
+            "blob": "ab6db740139511d16dc6e33dcf320c7f505d9895",
+            "content": "sha256:1ba63c977ae057259d421bc22633723a7afcbca7e336eeaa185a2b0096e01f37",
             "locator": {
               "kind": "file"
             },

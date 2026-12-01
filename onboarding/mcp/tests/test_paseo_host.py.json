@@ -1,0 +1,140 @@
+{
+  "path": "mcp/tests/test_paseo_host.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "712f663c9f22291269576421a5f0a76b3ddc6a87",
+        "content": "sha256:9270402525df4b3fd460bfcde83c3c625dd5856db40ebbc4905e3a0250d695ba",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_an_unbound_process_is_refused_by_name_and_a_binding_resolves_once"
+        }
+      },
+      "facet": "An unbound port raises the named neutral refusal.",
+      "id": "PRF-3SYTY7",
+      "invariant": "INV-A5SQPQ",
+      "origin": {
+        "handoffEntry": "DEP-R24@v2 neutral failure bases",
+        "leaf": "261125-DEP-L25"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "712f663c9f22291269576421a5f0a76b3ddc6a87",
+        "content": "sha256:9270402525df4b3fd460bfcde83c3c625dd5856db40ebbc4905e3a0250d695ba",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_an_unbound_process_is_refused_by_name_and_a_binding_resolves_once"
+        }
+      },
+      "facet": "An unbound process is refused by name and a binding resolves once.",
+      "id": "PRF-5RYBKH",
+      "invariant": "INV-7W8HBG",
+      "origin": {
+        "handoffEntry": "DEP-R24@v2 §Objective",
+        "leaf": "261125-DEP-L25"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "712f663c9f22291269576421a5f0a76b3ddc6a87",
+        "content": "sha256:61674b2234384f1a7e1bdcb8765825fc249092bd65a32c74e66c1ee0c7e17782",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_seat_read_goes_through_the_native_binding_current_at_call_time"
+        }
+      },
+      "facet": "A seat read goes through the native binding current at call time.",
+      "id": "PRF-E7MCK9",
+      "invariant": "INV-7W8HBG",
+      "origin": {
+        "handoffEntry": "DEP-R24@v2 §Objective",
+        "leaf": "261125-DEP-L25"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "The adapter offers every operation of the port.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "712f663c9f22291269576421a5f0a76b3ddc6a87",
+            "content": "sha256:bf1c484600b38c342bc50a454b21248320bee042032ecc52f4d3d131f4e1518b",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_adapter_offers_every_operation_of_the_port"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "An archive answer keeps the facts the host stated.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "712f663c9f22291269576421a5f0a76b3ddc6a87",
+            "content": "sha256:672fdb05deabd199ceeeff74a2839026e9b00ee59c43121c8b5e28d48377213b",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_an_archive_answer_keeps_each_fact_the_host_stated"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "An archive refusal carries the host's own reason.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "712f663c9f22291269576421a5f0a76b3ddc6a87",
+            "content": "sha256:e9113aa84780024fd44e784acbf0799fd9d7ceed6fe4fb9918c4014e86816a15",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_an_archive_refusal_carries_the_hosts_own_reason"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "A seat read uses the native binding current at call time.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "712f663c9f22291269576421a5f0a76b3ddc6a87",
+            "content": "sha256:61674b2234384f1a7e1bdcb8765825fc249092bd65a32c74e66c1ee0c7e17782",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_seat_read_goes_through_the_native_binding_current_at_call_time"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "5": {
+      "note": "An unbound process is refused by name and a binding resolves once.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "712f663c9f22291269576421a5f0a76b3ddc6a87",
+            "content": "sha256:9270402525df4b3fd460bfcde83c3c625dd5856db40ebbc4905e3a0250d695ba",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_an_unbound_process_is_refused_by_name_and_a_binding_resolves_once"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

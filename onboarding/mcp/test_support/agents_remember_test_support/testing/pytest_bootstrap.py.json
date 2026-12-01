@@ -4,8 +4,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "3e7ce2d88be1b2bb346d42f401f765ad254b0098",
-        "content": "sha256:0de235338cb6d6e8480c77b395ce13f6b50373cb937da6e18e84a9b4030bb9e1",
+        "blob": "c2c5833dd0ed7733f80afbab88be4f0998a810a2",
+        "content": "sha256:74813842d31f4a26d37ef5e2d8df224290054472c9a6a7bf59ddc4f8f6ba2319",
         "locator": {
           "kind": "symbol",
           "name": "pytest_configure"
@@ -22,8 +22,8 @@
     },
     {
       "anchor": {
-        "blob": "3e7ce2d88be1b2bb346d42f401f765ad254b0098",
-        "content": "sha256:ac95057457dcb222f5dfdfa2229cedbea82c0456fb3cda4410340e909b15c3f6",
+        "blob": "c2c5833dd0ed7733f80afbab88be4f0998a810a2",
+        "content": "sha256:ea34244e99defb0d5e2c5d025f311f01f34f179c6684f2d9622b2950ca20cbd9",
         "locator": {
           "kind": "symbol",
           "name": "reset_process_state_at_module_boundaries"
@@ -45,7 +45,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3e7ce2d88be1b2bb346d42f401f765ad254b0098",
+            "blob": "c2c5833dd0ed7733f80afbab88be4f0998a810a2",
             "content": "sha256:d6a03e501e3158ecad679d3399a15e478f6445ccb3bb7c7b7d51285cc4ad7516",
             "locator": {
               "kind": "symbol",
@@ -56,7 +56,7 @@
         },
         {
           "anchor": {
-            "blob": "3e7ce2d88be1b2bb346d42f401f765ad254b0098",
+            "blob": "c2c5833dd0ed7733f80afbab88be4f0998a810a2",
             "content": "sha256:4373829e34c7085b32f70678c4dc4ab31cf2f9624fcddefdf4ee64e369df496c",
             "locator": {
               "kind": "symbol",
@@ -67,7 +67,7 @@
         },
         {
           "anchor": {
-            "blob": "3e7ce2d88be1b2bb346d42f401f765ad254b0098",
+            "blob": "c2c5833dd0ed7733f80afbab88be4f0998a810a2",
             "content": "sha256:1433d3e95c559105b6a2550e9ed61e1b43df56b37160ac36a78db80cab716333",
             "locator": {
               "kind": "symbol",
@@ -79,15 +79,14 @@
       ]
     },
     "2": {
-      "note": "The module fixture resets already-loaded registered owners before and after each test module.",
+      "note": "The module fixture resets already-loaded registered owners before and after each test module.\n\nAnchor: `reset_process_state_at_module_boundaries`",
       "targets": [
         {
           "anchor": {
-            "blob": "3e7ce2d88be1b2bb346d42f401f765ad254b0098",
-            "content": "sha256:ac95057457dcb222f5dfdfa2229cedbea82c0456fb3cda4410340e909b15c3f6",
+            "blob": "c2c5833dd0ed7733f80afbab88be4f0998a810a2",
+            "content": "sha256:2e29553e53a97f3070d878cf8a4a573a050b283ba2fb0169d5cd602f93b93cc0",
             "locator": {
-              "kind": "symbol",
-              "name": "reset_process_state_at_module_boundaries"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -99,7 +98,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3e7ce2d88be1b2bb346d42f401f765ad254b0098",
+            "blob": "c2c5833dd0ed7733f80afbab88be4f0998a810a2",
             "content": "sha256:4373829e34c7085b32f70678c4dc4ab31cf2f9624fcddefdf4ee64e369df496c",
             "locator": {
               "kind": "symbol",
@@ -111,15 +110,14 @@
       ]
     },
     "4": {
-      "note": "The module-boundary fixture resets the worktree service holder as well as the closed mutable-state register, before the module and in its `finally` cleanup. The holder is one object rather than a module-level collection the syntactic scanner discovers; an earlier module's server supplier cannot serve the next module's worktree operation.",
+      "note": "The module-boundary fixture resets the worktree service holder as well as the closed mutable-state register, before the module and in its `finally` cleanup. The holder is one object rather than a module-level collection the syntactic scanner discovers; an earlier module's server supplier cannot serve the next module's worktree operation.\n\nAnchor: `reset_process_state_at_module_boundaries`",
       "targets": [
         {
           "anchor": {
-            "blob": "3e7ce2d88be1b2bb346d42f401f765ad254b0098",
-            "content": "sha256:ac95057457dcb222f5dfdfa2229cedbea82c0456fb3cda4410340e909b15c3f6",
+            "blob": "c2c5833dd0ed7733f80afbab88be4f0998a810a2",
+            "content": "sha256:2e29553e53a97f3070d878cf8a4a573a050b283ba2fb0169d5cd602f93b93cc0",
             "locator": {
-              "kind": "symbol",
-              "name": "reset_process_state_at_module_boundaries"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -127,15 +125,14 @@
       ]
     },
     "5": {
-      "note": "Both asyncio aliases use the shared test loop factory until pytest cleanup.",
+      "note": "Both asyncio aliases use the shared test loop factory until pytest cleanup.\n\nAnchor: `pytest_configure`",
       "targets": [
         {
           "anchor": {
-            "blob": "3e7ce2d88be1b2bb346d42f401f765ad254b0098",
-            "content": "sha256:0de235338cb6d6e8480c77b395ce13f6b50373cb937da6e18e84a9b4030bb9e1",
+            "blob": "c2c5833dd0ed7733f80afbab88be4f0998a810a2",
+            "content": "sha256:2e29553e53a97f3070d878cf8a4a573a050b283ba2fb0169d5cd602f93b93cc0",
             "locator": {
-              "kind": "symbol",
-              "name": "pytest_configure"
+              "kind": "file"
             }
           },
           "kind": "code"

@@ -1,0 +1,90 @@
+{
+  "path": "mcp/src/agents_remember/cli/paseo_host.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "008b4488eb079f4265a3413a86e85053b51eed40",
+        "content": "sha256:088baf0f93dd5f863fc6889bf9d24ff4d4027e5340855dc0179bbf0457566a77",
+        "locator": {
+          "kind": "symbol",
+          "name": "PaseoHost"
+        }
+      },
+      "id": "RLZ-B6DBYE",
+      "invariant": "INV-7W8HBG",
+      "origin": {
+        "handoffEntry": "DEP-R24@v2 §Objective",
+        "leaf": "261125-DEP-L25"
+      },
+      "rationale": "Answers every port operation with the Paseo bridge.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "The adapter class answers the port's operations.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "008b4488eb079f4265a3413a86e85053b51eed40",
+            "content": "sha256:088baf0f93dd5f863fc6889bf9d24ff4d4027e5340855dc0179bbf0457566a77",
+            "locator": {
+              "kind": "symbol",
+              "name": "PaseoHost"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Launch runs through the native launch call.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "008b4488eb079f4265a3413a86e85053b51eed40",
+            "content": "sha256:a5570c228261b50a8e8b733a481f3ebd18865b15aead6a8d78f615e3136be6ea",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_launch"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "Catalogue reads go through the catalogue reader.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "008b4488eb079f4265a3413a86e85053b51eed40",
+            "content": "sha256:01de5da5c3bee30f8d7f20e7720c33740fa432879dedf53f1281c9b8ee16abfe",
+            "locator": {
+              "kind": "symbol",
+              "name": "read_catalog"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "An unanswered send is an unreadable delivery, not an exception.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "008b4488eb079f4265a3413a86e85053b51eed40",
+            "content": "sha256:a5cefdb4d5b426ccb16c8ecac3f051312f5ca88a25a468fc860a6b80a9ecf39a",
+            "locator": {
+              "kind": "symbol",
+              "name": "_message_delivery"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

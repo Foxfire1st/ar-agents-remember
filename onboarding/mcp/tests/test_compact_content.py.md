@@ -12,7 +12,6 @@
 
 ## Evidence
 
-- `create_server()` constructs `AgentsRememberMCP` with `build_skills_extension()`, `preserve_handshake_extensions`, and `enforce_read_only_marks=True`, and dispatches tool results through registration-time `wrap_registered_tool` (`build_call_tool_result` and `build_early_refusal_result`). [2]
 
 - MCP settings fixtures come from `test_config.py`. [3]
 
@@ -41,3 +40,5 @@ Historical 1.x cases (`test_install_is_idempotent`, `test_non_json_text_blocks_p
 - Direct CallToolResult construction and compact single-line UTF-8 JSON serialization live in mcp/tool_results.py (build_call_tool_result, compact_content_blocks, build_early_refusal_result). [1]
 
 - Role wire-byte parity, merged server_info ToolAnnotations, unmutated stored tool schemas, and repository-wide private MCP SDK access AST guard live in CompactToolResultWireTests. [4]
+
+- `create_server()` constructs `AgentsRememberMCP` with `build_skills_extension()`, `preserve_handshake_extensions`, and `enforce_read_only_marks=True`, and dispatches tool results through registration-time `wrap_registered_tool` (`build_call_tool_result` and `build_early_refusal_result`). [2]

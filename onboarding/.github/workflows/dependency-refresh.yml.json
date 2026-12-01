@@ -1,0 +1,43 @@
+{
+  "path": ".github/workflows/dependency-refresh.yml",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "010efb283ed8558c5ad869857e752d763aa2d7c5",
+        "content": "sha256:8c30f9e8bb4b276d2ff1a61b0e5921339a4ba591eba97fe37e648414069b2661",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-HQ6RFP",
+      "invariant": "INV-41H1CS",
+      "origin": {
+        "handoffEntry": "dep-l11-pinning-policy",
+        "leaf": "261125-DEP-L11"
+      },
+      "rationale": "Runs the weekly fallback refresh inside the declared ranges, opens one pull request, skips while a dependency pull request is open and scans the locks.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "010efb283ed8558c5ad869857e752d763aa2d7c5",
+        "content": "sha256:f5c4a3c3cf0547f8357575ad1b8443b86262095172e03d39c8be88fd7eeef45e",
+        "locator": {
+          "end": 98,
+          "kind": "line_range",
+          "start": 80
+        }
+      },
+      "id": "RLZ-NA4Y3G",
+      "invariant": "INV-7509VZ",
+      "origin": {
+        "handoffEntry": "DEP-R21@v1 §Checks — hook check and guard tests fail on a stale carrier",
+        "leaf": "261125-DEP-L22"
+      },
+      "rationale": "Regenerates the derived lock after the dashboard refresh and includes it in the no-change check and the commit.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {},
+  "schema": "ar-onboarding-file/v1"
+}

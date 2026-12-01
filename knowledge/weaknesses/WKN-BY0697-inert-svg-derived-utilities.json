@@ -1,0 +1,43 @@
+{
+  "anchor": {
+    "blob": "20ebb84787f6b5ab1be931ed6560c0e33431166b",
+    "content": "sha256:98598c934f80c1305d7d7d1680010aaca0134918246c4aed9fe3d2c98ac8ffde",
+    "locator": {
+      "kind": "symbol",
+      "name": "LandingFlows"
+    },
+    "path": "dashboard/src/panels/engine-room/conduits.tsx"
+  },
+  "id": "WKN-BY0697",
+  "kind": "debt",
+  "origin": {
+    "handoff": {
+      "path": "261125-DEP-L15-curator-ac8926a9"
+    },
+    "handoffEntry": "261125-DEP-L15 W-SVG-UTILITIES",
+    "leaf": "261125-DEP-L15",
+    "task": "261125-DEP"
+  },
+  "revision": 1,
+  "schema": "ar-weakness/v1",
+  "seen": {
+    "role": "worker",
+    "task": "261125-DEP-L15"
+  },
+  "state": "open",
+  "statement": "Panda 2 resolves COL_MAIN_CX into the LandingFlow d={…} template and emits inert utilities (.d_M365_100_L_365_250, .translate-x_365) that add invalid declarations to the dashboard stylesheet; no element can carry those class names, so they change nothing visually.",
+  "writer": {
+    "at": "2026-11-30T10:02:08+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L15",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "ac8926a9-61dd-491b-9b6d-d2b1b55b84c2",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

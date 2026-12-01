@@ -4,8 +4,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "85b48c98ae065332522bd95d96c036effedf0d6c",
-        "content": "sha256:836ec813a206794d67df289bb17481bbdb3f482aeaf7d22b82e3871f1c7cc29f",
+        "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
+        "content": "sha256:128a8e69511553c6697798f681669afa61210c7a76cd3e405cadf04c33757a65",
         "locator": {
           "kind": "symbol",
           "name": "_held_delivery_tick"
@@ -22,8 +22,8 @@
     },
     {
       "anchor": {
-        "blob": "85b48c98ae065332522bd95d96c036effedf0d6c",
-        "content": "sha256:d103f78490028d5071df7d816b91d3cfe4c93b2e23629d060f9e60b345a6be34",
+        "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
+        "content": "sha256:f329c5916aefcec8442985e4c684a8c4935b0bc9695f72c594dcd8f283b2dc06",
         "locator": {
           "kind": "symbol",
           "name": "_held_delivery_loop"
@@ -40,8 +40,8 @@
     },
     {
       "anchor": {
-        "blob": "85b48c98ae065332522bd95d96c036effedf0d6c",
-        "content": "sha256:836ec813a206794d67df289bb17481bbdb3f482aeaf7d22b82e3871f1c7cc29f",
+        "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
+        "content": "sha256:128a8e69511553c6697798f681669afa61210c7a76cd3e405cadf04c33757a65",
         "locator": {
           "kind": "symbol",
           "name": "_held_delivery_tick"
@@ -58,7 +58,26 @@
     },
     {
       "anchor": {
-        "blob": "85b48c98ae065332522bd95d96c036effedf0d6c",
+        "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
+        "content": "sha256:8fb78ff2833af9ed23f3c3c93abd4227256a9ba525b7ad3152aae6c11ac48ae4",
+        "locator": {
+          "end": 200,
+          "kind": "line_range",
+          "start": 190
+        }
+      },
+      "id": "RLZ-7CD3ZX",
+      "invariant": "INV-310NFF",
+      "origin": {
+        "handoffEntry": "DEP-R24@v2 Required work 5",
+        "leaf": "261125-DEP-L25"
+      },
+      "rationale": "The tick asks the injected host for turn ends and usage reads.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
         "content": "sha256:2078006d528ed120367cdbaff430b3c8a884c697282d74206e04d1568c35b858",
         "locator": {
           "kind": "symbol",
@@ -76,8 +95,8 @@
     },
     {
       "anchor": {
-        "blob": "85b48c98ae065332522bd95d96c036effedf0d6c",
-        "content": "sha256:ed41dc8eebedcf51ad1aaa024b8b5b15793d7abe996122a6cefed666ae97639b",
+        "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
+        "content": "sha256:34c808a52bdac1b4a612108ef100839a1df569d836394767d29b285f13fa0203",
         "locator": {
           "kind": "file"
         }
@@ -93,12 +112,12 @@
     },
     {
       "anchor": {
-        "blob": "85b48c98ae065332522bd95d96c036effedf0d6c",
+        "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
         "content": "sha256:5fd69cb92db813c555b7a72d66ab63a32b59440624cd02bf26cef7eac6bc59b9",
         "locator": {
-          "end": 554,
+          "end": 557,
           "kind": "line_range",
-          "start": 536
+          "start": 539
         }
       },
       "id": "RLZ-9KM829",
@@ -112,8 +131,8 @@
     },
     {
       "anchor": {
-        "blob": "85b48c98ae065332522bd95d96c036effedf0d6c",
-        "content": "sha256:836ec813a206794d67df289bb17481bbdb3f482aeaf7d22b82e3871f1c7cc29f",
+        "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
+        "content": "sha256:128a8e69511553c6697798f681669afa61210c7a76cd3e405cadf04c33757a65",
         "locator": {
           "kind": "symbol",
           "name": "_held_delivery_tick"
@@ -130,8 +149,8 @@
     },
     {
       "anchor": {
-        "blob": "85b48c98ae065332522bd95d96c036effedf0d6c",
-        "content": "sha256:d103f78490028d5071df7d816b91d3cfe4c93b2e23629d060f9e60b345a6be34",
+        "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
+        "content": "sha256:f329c5916aefcec8442985e4c684a8c4935b0bc9695f72c594dcd8f283b2dc06",
         "locator": {
           "kind": "symbol",
           "name": "_held_delivery_loop"
@@ -148,8 +167,8 @@
     },
     {
       "anchor": {
-        "blob": "85b48c98ae065332522bd95d96c036effedf0d6c",
-        "content": "sha256:836ec813a206794d67df289bb17481bbdb3f482aeaf7d22b82e3871f1c7cc29f",
+        "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
+        "content": "sha256:128a8e69511553c6697798f681669afa61210c7a76cd3e405cadf04c33757a65",
         "locator": {
           "kind": "symbol",
           "name": "_held_delivery_tick"
@@ -166,8 +185,8 @@
     },
     {
       "anchor": {
-        "blob": "85b48c98ae065332522bd95d96c036effedf0d6c",
-        "content": "sha256:ed41dc8eebedcf51ad1aaa024b8b5b15793d7abe996122a6cefed666ae97639b",
+        "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
+        "content": "sha256:34c808a52bdac1b4a612108ef100839a1df569d836394767d29b285f13fa0203",
         "locator": {
           "kind": "file"
         }
@@ -188,7 +207,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "85b48c98ae065332522bd95d96c036effedf0d6c",
+            "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
             "content": "sha256:864e390c10f98eead1f7dc0962c0f5717b9f0258e66b99b4004b2e87425894bd",
             "locator": {
               "end": 78,
@@ -218,7 +237,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "85b48c98ae065332522bd95d96c036effedf0d6c",
+            "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
             "content": "sha256:864e390c10f98eead1f7dc0962c0f5717b9f0258e66b99b4004b2e87425894bd",
             "locator": {
               "end": 78,
@@ -248,7 +267,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "85b48c98ae065332522bd95d96c036effedf0d6c",
+            "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
             "content": "sha256:2078006d528ed120367cdbaff430b3c8a884c697282d74206e04d1568c35b858",
             "locator": {
               "end": 102,
@@ -265,7 +284,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "85b48c98ae065332522bd95d96c036effedf0d6c",
+            "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
             "content": "sha256:5cafd1dbd1e8b89d1c41bf624f33a333c1277f69d76f47c848926863fc3941dd",
             "locator": {
               "end": 28,
@@ -277,7 +296,7 @@
         },
         {
           "anchor": {
-            "blob": "85b48c98ae065332522bd95d96c036effedf0d6c",
+            "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
             "content": "sha256:2078006d528ed120367cdbaff430b3c8a884c697282d74206e04d1568c35b858",
             "locator": {
               "end": 102,
@@ -290,26 +309,14 @@
       ]
     },
     "29": {
-      "note": "Held-delivery collaborators keep usage-read-before-delivery ordering, then trigger moved comparison after ended-seat delivery. The dedicated watcher task joins the owned shutdown task list.\n\nAnchor: `_held_delivery_tick`, `move_watch_task`",
+      "note": "Held-delivery collaborators keep usage-read-before-delivery ordering, then trigger moved comparison after ended-seat delivery. The dedicated watcher task joins the owned shutdown task list.\n\nAnchor: `_held_delivery_tick`; `move_watch_task`",
       "targets": [
         {
           "anchor": {
-            "blob": "85b48c98ae065332522bd95d96c036effedf0d6c",
-            "content": "sha256:836ec813a206794d67df289bb17481bbdb3f482aeaf7d22b82e3871f1c7cc29f",
+            "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
+            "content": "sha256:34c808a52bdac1b4a612108ef100839a1df569d836394767d29b285f13fa0203",
             "locator": {
-              "kind": "symbol",
-              "name": "_held_delivery_tick"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "85b48c98ae065332522bd95d96c036effedf0d6c",
-            "content": "sha256:b3911d0d280404b8ce7782248ae9d25cb9de11163eee3363e84c501733a1a45e",
-            "locator": {
-              "kind": "symbol",
-              "name": "move_watch_task"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -321,12 +328,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "85b48c98ae065332522bd95d96c036effedf0d6c",
+            "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
             "content": "sha256:6cc4d66f598e4b31771bb7990fdcba539784e7849268aa6bdd052f6c1bc6ab7e",
             "locator": {
-              "end": 415,
+              "end": 418,
               "kind": "line_range",
-              "start": 400
+              "start": 403
             }
           },
           "kind": "code"

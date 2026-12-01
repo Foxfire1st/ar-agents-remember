@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations"
+    ],
+    "justification": "The image tag stands in the Dagger quality module and the matching image and lock digests stand in the certification profile, so the rule is realized in both files."
+  },
+  "applicability": "The quality module's Playwright image and the certification profile's runtime inputs.",
+  "conditions": [
+    "The dashboard lock resolves the Playwright version the image tag names.",
+    "The profile's lockDigest values are recomputed from the moved lock bytes and profileDigest from the canonical content."
+  ],
+  "exclusions": [
+    "Pyrefly and the other exact tool pins keep their own change line."
+  ],
+  "id": "INV-EKZD14",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "round-3-evidence.tar.gz: focused-tests.log (the three profile/digest tests). reviewer R3 verdict records declared == computed profileDigest e80d1b7a… through the product model."
+      ],
+      "path": "handoff-entries-r3b-2.json"
+    },
+    "handoffEntry": "DEP-R21@v1 §Dagger carrier — image tag and profile digest follow the lock",
+    "leaf": "261125-DEP-L22",
+    "task": "261125-DEP"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The Dagger Playwright image tag and the certification profile's lock digests are verified against the dashboard lock, and the profile digest is recomputed for the moved lock bytes.",
+  "supersedes": [],
+  "title": "The Dagger image tag and profile lock digests follow the dashboard lock",
+  "writer": {
+    "at": "2026-11-30T16:01:19+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L22",
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "role": "curator",
+    "seat": "82e2effc-6d37-47ff-8c71-7825076594f8",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

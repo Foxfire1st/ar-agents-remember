@@ -27,7 +27,7 @@ The package builds with `setuptools`, publishes as `agents-remember-mcp`, uses
 `mcp/README.md` as its package README, and supports exactly the Python 3.14 minor line
 (`>=3.14,<3.15`).
 Runtime dependencies include `mcp` (`>=2.3.0,<3`), `pydantic`, `tiktoken`, `fastapi` (built-in
-`fastapi.sse`), `uvicorn`, and `websockets`: Pydantic owns public response validation,
+`fastapi.sse`), `uvicorn`, and `websockets` (`>=17,<18`): Pydantic owns public response validation,
 tiktoken backs response token accounting, and FastAPI/uvicorn serve the local dashboard. `watchfiles` (`>=1.1,<2`) is the native filesystem watcher behind the dashboard's
 change-driven projection pacing (`serving/change_watcher.py`); the serving layer degrades
 loudly to interval-driven full refreshes when it is missing, so the dependency is core for
@@ -35,9 +35,9 @@ adaptive behaviour, not for the daemon to run at all. The webstack is a **core**
 extra) so `agents-remember dashboard` works on a plain install. Development-only
 quality tools live under the `dev` optional dependency group: Coverage.py, httpx
 (the FastAPI `TestClient` backend), pytest, pytest-cov, pytest-xdist, Pyrefly (`>=1.5.0,<2`), Radon, and Ruff.
-Ruff is an exact 0.16.1 pin, so a worktree and a package-dev
-environment enforce the same stable rule set instead of interpreting the same configuration under
-different Ruff releases.
+Ruff declares the range `>=0.17.6,<0.18`, so a worktree and a package-dev
+environment resolve the same minor line from the lock and a patch release inside it needs no
+declaration change.
 The xdist range is deliberately bounded to major version 3 because root pytest `addopts` owns
 `-n=4`; the dependency supplies that executor while the root configuration governs raw and
 wrapped pytest uniformly.
@@ -100,29 +100,31 @@ the source rather than being repeated here; it is the same string
 
 ### Parser Runtime Pin And External Grammar Catalog
 
-Core dependencies pin only `tree-sitter==0.26.1`; no `tree-sitter-*` language grammar wheel is declared in `mcp/pyproject.toml` or `mcp/uv.lock`. All language grammar wheels (and `tree-sitter-language-pack` wheels) are pinned with per-platform URLs and SHA-256 digests in `mcp/src/agents_remember/package_data/citations/language_catalog.lock.json` and installed lazily on demand into the external language cache (`AR_LANGUAGE_CACHE` or `${XDG_STATE_HOME:-~/.local/state}/agents-remember/grammars`) without mutating the MCP venv.
+Core dependencies declare only the `tree-sitter` runtime at the 0.27 line (`>=0.27,<0.28`, with the lock resolving 0.27.0); no `tree-sitter-*` language grammar wheel is declared in `mcp/pyproject.toml` or `mcp/uv.lock`. All language grammar wheels (and `tree-sitter-language-pack` wheels) are pinned with per-platform URLs and SHA-256 digests in `mcp/src/agents_remember/package_data/citations/language_catalog.lock.json` and installed lazily on demand into the external language cache (`AR_LANGUAGE_CACHE` or `${XDG_STATE_HOME:-~/.local/state}/agents-remember/grammars`) without mutating the MCP venv.
 
 ### The SQLite Binding Is A Binary Wheel With A Build-Time Capability
 
-`apsw==3.53.4.0` is the repository's binary-wheel SQLite binding for the derived knowledge index.
-Three facts justify the exact pin:
+`apsw` declares the range `>=3.53.4.0,<4`: the repository's binary-wheel SQLite binding for the
+derived knowledge index, admitted across the project's 3.x line while the lock resolves one release.
+Three facts justify that declaration:
 
 1. **Why APSW at all.** The index is built and queried through APSW (index build, query and projection
    modules); this surface does not use the standard library's `sqlite3` binding.
-2. **Why the pin is exact, not a range.** The index's schema relies on build-time SQLite
-   features (STRICT tables, deferrable foreign keys, `RAISE(ABORT)` triggers, recursive CTEs), so the capability belongs to the specific wheel rather than to the APSW project version line. An exact
-   pin names the wheel version whose required features must be checked on each supported platform,
-   rather than assuming that another resolution has them.
-3. **What was actually proven, and what was not.** The leaf's spike installed the pinned release from a prebuilt
+2. **Why the constraint stops at the 3.x boundary.** The index's schema relies on build-time SQLite
+   features (STRICT tables, deferrable foreign keys, `RAISE(ABORT)` triggers, recursive CTEs), so the capability belongs to each resolved wheel rather than to the APSW project version line. The range admits
+   later 3.x releases, every resolved wheel has to be proven on each supported platform, and a move
+   to the next major line stays a deliberate declaration change.
+3. **What was actually proven, and what was not.** The leaf's spike installed the resolved release from a prebuilt
    `cp313` manylinux x86_64 wheel (no compiler, no source build, no fallback) and exercised one-row
    changeset attach/diff/apply, an aborting conflict, a consistent WAL-inclusive backup and the leaf's DDL; the
-   lock now resolves the pin to `cp314` wheels after the Python 3.14 move. macOS
+   lock now resolves the range to `cp314` wheels after the Python 3.14 move. macOS
    wheels exist in the lock (x86_64 and arm64) but **no macOS host executed the spike**, so the macOS
    classifier's support claim remains an unresolved acceptance item for the owning seat — it is disclosed rather
    than narrowed silently.
 
-The pin is recorded in two places that must agree: `dependencies` here and the single
-`apsw` entry in `mcp/uv.lock`. The in-file comment above the entry is the durable record of the reason, so a
+The constraint is recorded in two places that must agree: the dependency line here and the editable
+distribution's `requires-dist` specifier in `mcp/uv.lock`; the lock's single resolved `apsw` package
+entry stays exact. The in-file comment above the entry is the durable record of the reason, so a
 later reader does not have to reconstruct it from a report.
 
 ### Invariants And Boundaries
@@ -166,19 +168,21 @@ later reader does not have to reconstruct it from a report.
 - Public response contracts depend on Pydantic and token accounting depends on tiktoken. [3]
 
 - The declared `mcp` dependency requires `>=2.3.0,<3` so installs carry `MCPServer.remove_tool` and the 2.x SEP-2133 `Extension` API while staying below `mcp` 3. [22]
-
-- The derived knowledge index uses an exact-pinned SQLite binding, with its schema-feature reason recorded inline above the entry. [4]
-
-- The locked resolution carries the pin as a direct requirement plus the platform wheel set the exact pin selects. [6]
+- The derived knowledge index declares its SQLite binding as a 3.x range, with its schema-feature reason recorded inline above the entry. [4]
+- The lock's editable distribution records the same range as a direct requirement and resolves one exact `apsw` release with its platform wheels. [6]
 
 - Production complexity scoring loads Radon and refuses when its development dependency is unavailable. [7]
 - The MCP console entry point resolves through `agents_remember.mcp.__main__`. [8]
+
 
 - MCP server payloads report `SERVER_VERSION`, resolved by the kernel helper from installed package metadata with the source-checkout release fallback. [9]
 
 
 
+
+
 - The package README documents the installable MCP command and setup-oriented tool surface for PyPI/package readers: the What you need, Install steps, Start and stop the dashboard and the host, Tools, and More sections. [10]
+
 
 
 - `runtime_install` reconciles packaged runtime docs and runtime assets into a coordinator; skills remain served from the package. [11]
@@ -195,6 +199,11 @@ later reader does not have to reconstruct it from a report.
 
 - Package data declares the general package-data tree and the canvas Markdown and JavaScript resources. Tests pin the general and Markdown patterns and check the generated capability copy against the source. [18]
 
-- The editable locked distribution records version 3.1.1. [19]
-- The package metadata declares version 3.1.1. [20]
-- The runtime reads package metadata and uses version 3.1.1 in an uninstalled checkout. [21]
+
+- The editable locked distribution records version 3.2.0. [19]
+
+
+- The package metadata declares version 3.2.0. [20]
+
+
+- The runtime reads package metadata and uses version 3.2.0 in an uninstalled checkout. [21]

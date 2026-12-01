@@ -1,0 +1,208 @@
+{
+  "attempt": 2,
+  "closed": true,
+  "leaf": "261125-DEP-L11",
+  "rows": [
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "be2f723338b8e84844d9e966c3d42f3df4b89148",
+            "content": "sha256:090d66b97cf8b5e0f91a8d440bf2de071d1c31f2e773095a5623769d22234f6c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "f73735bea917e96b9b5cc762dbf04109a6fd4715",
+            "content": "sha256:201776107b419205bdccae70cba28319b7e3eeaed354ae1009109c832b2c7be1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-VY12CQ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-ANY8WX",
+      "items": [],
+      "reason": "BUG-R66 refreshed the certification profile; the whole-file realization was re-anchored at the re-synced candidate bytes without a meaning change.",
+      "revision": 1,
+      "subject": "INV-8B9XTK"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-BZD1YX",
+      "items": [
+        "sha256:a0ffa3907953e1a0298ac9dd18658f0801c9caeee0563a2b7489681acef7baa9"
+      ],
+      "reason": "Audited docs/reference/repository-certification-profile.md at the re-synced candidate: the page states the profile's format and run rules and names no rail inventory or publication count, so the retired Codex probe rail leaves it accurate; the profile link was re-recorded at the new bytes.",
+      "revision": 14,
+      "subject": "DPD-FR0VZP"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "be2f723338b8e84844d9e966c3d42f3df4b89148",
+            "content": "sha256:090d66b97cf8b5e0f91a8d440bf2de071d1c31f2e773095a5623769d22234f6c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "f73735bea917e96b9b5cc762dbf04109a6fd4715",
+            "content": "sha256:201776107b419205bdccae70cba28319b7e3eeaed354ae1009109c832b2c7be1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-8ZDDHS"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-CB6WX7",
+      "items": [],
+      "reason": "BUG-R66 refreshed the certification profile (selector digest, retired Codex probe rail); the whole-file realization was re-anchored at the re-synced candidate bytes without a meaning change.",
+      "revision": 2,
+      "subject": "INV-Y2SXDZ"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "be2f723338b8e84844d9e966c3d42f3df4b89148",
+            "content": "sha256:090d66b97cf8b5e0f91a8d440bf2de071d1c31f2e773095a5623769d22234f6c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "f73735bea917e96b9b5cc762dbf04109a6fd4715",
+            "content": "sha256:201776107b419205bdccae70cba28319b7e3eeaed354ae1009109c832b2c7be1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-SM460F"
+        },
+        {
+          "after": {
+            "blob": "6c4f036e7da4e5257653267aee29dfaa156c2fa7",
+            "content": "sha256:f203d0145adcdee3b60c772c5abbecea6f9aa155674e000a17164f3e2db2782e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "6c4f036e7da4e5257653267aee29dfaa156c2fa7",
+            "content": "sha256:f203d0145adcdee3b60c772c5abbecea6f9aa155674e000a17164f3e2db2782e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-XQXYDT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-JT4AG0",
+      "items": [
+        "sha256:8330c2486b2a32c360f899d5ddd36b988fd35c7de670fce2e7f4681b3e5b4bd7",
+        "sha256:d201c30921e31af0bd60af06b4eae9b67d2e55c71818754cb6e1cceb801ba881"
+      ],
+      "reason": "The lane catalog's dependency-refresh registration and the certification profile (BUG-R66 digest refresh and retired Codex probe rail) were re-anchored at the re-synced candidate bytes without a meaning change to the invariant that tests and certification match the surviving operations.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-RF2Y30",
+      "items": [
+        "sha256:377cf2189c5bf6c49701857c569ea0d38d0cd711962b1524aba8816820a0878f",
+        "sha256:813195215bdb18f813f1df7e5024c26a17577b99127d2dab74960ad1062fa17b"
+      ],
+      "reason": "Audited CONTRIBUTING.md at the re-synced candidate: BUG-R66 retired the dead Codex probe rail and refreshed the profile digest, which leaves its certification pointer, development setup and pull-request procedure accurate; the profile link was re-recorded at the new bytes.",
+      "revision": 36,
+      "subject": "DPD-78737N"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7VGMWY",
+          "revision": 2
+        },
+        {
+          "id": "INV-XG226D",
+          "revision": 2
+        },
+        {
+          "id": "INV-XWNDYE",
+          "revision": 1
+        },
+        {
+          "id": "INV-Y2SXDZ",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-V6WJCM",
+      "items": [
+        "sha256:a49254079e560ebd680fcf353c703a8e389cc74f14f486cdd8dd45adbd994fcf"
+      ],
+      "reason": "Examined all four members on the re-synced candidate: BUG-R66 moved the certification-profile bytes under INV-Y2SXDZ's realization and the leaf's own registrations moved INV-BXWQRD's, but no member's obligation or the family's one-Python-runtime guarantee changes, and the remaining members' realizations stand at the candidate.",
+      "revision": 3,
+      "subject": "FAM-Z69A94"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:301bb1f99ccb444c11ca2d22374519ad549cbf72e0d3009ee03f2f8a190081f4",
+      "record": "DPD-78737N",
+      "revision": 36,
+      "writer": {
+        "at": "2026-11-28T20:20:22+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L11",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "91a534d3-6811-4d17-bf67-de435db0e303",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:326f73dd611a1f4c2b617d33c508b12980600043a349dc28ffb270a4177a5d2d",
+      "record": "DPD-FR0VZP",
+      "revision": 14,
+      "writer": {
+        "at": "2026-11-28T20:20:22+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L11",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "91a534d3-6811-4d17-bf67-de435db0e303",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    }
+  ]
+}

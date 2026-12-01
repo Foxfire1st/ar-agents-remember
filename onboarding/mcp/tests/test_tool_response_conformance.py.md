@@ -140,7 +140,7 @@ Retained account from memory base `81cfe4a8`, 98–108:
 
 Retained account from memory base `81cfe4a8`, 158–158:
 
-> - Current literal source populations are 44 roster names, 14 adapter modules and 46 handlers, while strict/flexible sets remain derived. Anchor: `ROSTER_SIZE`, `TOOL_MODULE_COUNT`, `TOOL_HANDLER_COUNT` [Past-epoch source caption, detached from live reference 22. Recorded citation custody: mcp/tests/test_tool_response_conformance.py blob f59be949fc3fa155da0ce68d6c8301c02ac3e624 (available); historical event commit not identified. No historical event or intent inferred.]
+> - Current literal source populations are 44 roster names, 14 adapter modules and 46 handlers, while strict/flexible sets remain derived. Anchor: `ROSTER_SIZE`, `TOOL_MODULE_COUNT`, `TOOL_HANDLER_COUNT` [Past-epoch source caption, detached from live reference 22. Recorded citation custody: mcp/tests/test_tool_response_conformance.py; historical event commit not identified. No historical event or intent inferred.]
 
 ## Retained Full-Card Audit Context
 

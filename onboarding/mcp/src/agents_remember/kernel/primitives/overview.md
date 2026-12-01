@@ -212,7 +212,6 @@ None.
 
 [5] mcp/src/agents_remember/kernel/primitives/runtime_config.py — code file
 
-- Runtime configuration owns repository/profile parsing and reads shared host authority per use. [5]
 
 [6] mcp/src/agents_remember/kernel/_agentic_settings_core.py — lines 435-464
 
@@ -226,7 +225,6 @@ None.
 
 [8] mcp/src/agents_remember/kernel/primitives/paseo_authority.py — symbol load_authority_paseo_runtime
 
-- The authority reader reads the block of the MCP settings file on each use. [8]
 
 [9] mcp/src/agents_remember/kernel/primitives/host_environment.py — symbol host_environment; mcp/src/agents_remember/kernel/primitives/host_environment.py — lines 13-26
 
@@ -256,13 +254,11 @@ None.
 
 [15] mcp/src/agents_remember/kernel/primitives/paseo_host_contract.py — lines 1-12; mcp/src/agents_remember/kernel/primitives/paseo_node_paths.py — lines 1-71; mcp/src/agents_remember/kernel/primitives/user_settings_location.py — lines 1-46
 
-- Packaged host pins, Linux x86_64 Node selection and the user-settings location supply shared host primitives. [15]
 
 [16] mcp/src/agents_remember/worktrees/integration/configured_contract_authority.py — lines 1-258
 
 - Configured-contract authority checks repository identities, memory mode and canonical task/enclosure paths at its mutation boundary. [16]
 
-- Native launch construction and replay belong to the CLI launch owner. Catalog selection refuses unsupported model, effort and feature values when the corresponding fresh or saved offering is known. An unanswered catalog part leaves the corresponding configured choice unchecked. The host decides which permission mode it applies. [17]
 
 [18] mcp/src/agents_remember/kernel/primitives/runtime_config.py — lines 417-441; mcp/src/agents_remember/worktrees/modules/quality/certification_records.py — lines 192-235; mcp/src/agents_remember/worktrees/modules/quality/gate.py — lines 248-364
 
@@ -286,7 +282,16 @@ None.
 
 - \[22] mcp/src/agents_remember/kernel/primitives/fresh_host.py — symbol fresh_host_block [26]
 
-- Control vocabulary is a zero-internal-import owner of receipt/store/log names and bridge outcome bytes shared by execution, application, explainer and serving seams. [23]
 
 - The MCP settings file sits beside the user's role settings file [24]
 - Command-line discovery selects the MCP settings file from the user config directory [25]
+
+- [4]
+- Runtime configuration owns repository/profile parsing and reads shared host authority per use. [5]
+- The authority reader reads the block of the MCP settings file on each use. [8]
+- Native launch construction and replay belong to the CLI launch owner. Catalog selection refuses unsupported model, effort and feature values when the corresponding fresh or saved offering is known. An unanswered catalog part leaves the corresponding configured choice unchecked. The host decides which permission mode it applies. [17]
+- Control vocabulary is a zero-internal-import owner of receipt/store/log names and bridge outcome bytes shared by execution, application, explainer and serving seams. [23]
+
+- Packaged host pins, Linux x86_64 Node selection and the user-settings location supply shared host primitives. [15]
+
+- The five-key host block a cold settings file receives. [22]

@@ -56,16 +56,16 @@
       ]
     },
     "10": {
-      "note": "The dependency classifier lists this module among the consumers of the certification profile.",
+      "note": "The dependency classifier lists this module among the consumers of the certification profile.\n\nAnchor: \"mcp/tests/test_automatic_post_integration_cleanup.py\"",
       "targets": [
         {
           "anchor": {
-            "blob": "f5ea4e136bb12030eceeb84d259e12378adc54a4",
-            "content": "sha256:90621bc78fcd8a839e131d3db1f8e181cf2decb1bca587c9593cbcc97d614548",
+            "blob": "7e4d5f2ab56addb7d5706d7f0d7d51bd701358cf",
+            "content": "sha256:7563e9fddebd3b6233c4bff75d8bbaf9be3e65bf0f01dd625cbb0983ed38b2a3",
             "locator": {
-              "end": 76,
+              "end": 79,
               "kind": "line_range",
-              "start": 67
+              "start": 79
             },
             "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
           },
@@ -159,7 +159,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "68d93ce2c9d614ee8de561c18def9f4a61b797b2",
+            "blob": "57beb379563436d5f4e8097507c912b3da6e7723",
             "content": "sha256:2168526df675af4e03f114b9201b7219844679cab9a794f483c8a74e89c80131",
             "locator": {
               "kind": "symbol",

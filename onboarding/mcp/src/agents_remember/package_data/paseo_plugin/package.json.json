@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "0704eb9c287da1f9cbd98611dbfbfabf4b580117",
-        "content": "sha256:c061a2f2d93a5a80e2a4c5789449140d5d684a437545097a4631fa4e6a82833d",
+        "blob": "af6e39517eef2df0d9a106ba3d763fa0338d755e",
+        "content": "sha256:b1b3b965c8d2db76051645ed198551e0f50535fb16d52f800d8971506d58f5bb",
         "locator": {
           "end": 18,
           "kind": "line_range",
@@ -22,8 +22,8 @@
     },
     {
       "anchor": {
-        "blob": "0704eb9c287da1f9cbd98611dbfbfabf4b580117",
-        "content": "sha256:af2e3af0ccd2b08e4c04fe361347fcaccb50c7b864488ff3b29eaa6ba61e149b",
+        "blob": "af6e39517eef2df0d9a106ba3d763fa0338d755e",
+        "content": "sha256:3b33f45b194e28484dc6150eead6241cffbb11c6db8aa31bf10ab4137d7e617b",
         "locator": {
           "end": 19,
           "kind": "line_range",
@@ -38,16 +38,33 @@
       },
       "rationale": "Declares the exact development SDK version examined by package inspection.",
       "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "af6e39517eef2df0d9a106ba3d763fa0338d755e",
+        "content": "sha256:481e3be9a70850b8d49a03be2354f39d4ff0238342446bde7b9046f17d491388",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-98MEQ1",
+      "invariant": "INV-41H1CS",
+      "origin": {
+        "handoffEntry": "dep-l11-pinning-policy",
+        "leaf": "261125-DEP-L11"
+      },
+      "rationale": "Declares the plugin's caret ranges for `react` and `react-native` while the host SDK stays a documented exact pin.",
+      "role": "primary-authority"
     }
   ],
   "references": {
     "1": {
-      "note": "The plugin's development SDK `@getpaseo/plugin` is pinned to 0.16.2.",
+      "note": "The plugin's development SDK `@getpaseo/plugin` is pinned to 0.17.4.",
       "targets": [
         {
           "anchor": {
-            "blob": "0704eb9c287da1f9cbd98611dbfbfabf4b580117",
-            "content": "sha256:af2e3af0ccd2b08e4c04fe361347fcaccb50c7b864488ff3b29eaa6ba61e149b",
+            "blob": "af6e39517eef2df0d9a106ba3d763fa0338d755e",
+            "content": "sha256:3b33f45b194e28484dc6150eead6241cffbb11c6db8aa31bf10ab4137d7e617b",
             "locator": {
               "end": 19,
               "kind": "line_range",
@@ -63,7 +80,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0704eb9c287da1f9cbd98611dbfbfabf4b580117",
+            "blob": "af6e39517eef2df0d9a106ba3d763fa0338d755e",
             "content": "sha256:3e76fb0ec26c7120083452690d5918eddfc05f3fdcbce465e30f5aa6ff31e8bf",
             "locator": {
               "end": 16,

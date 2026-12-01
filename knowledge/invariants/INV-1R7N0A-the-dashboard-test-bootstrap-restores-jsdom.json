@@ -1,0 +1,48 @@
+{
+  "admission": {
+    "criteria": [
+      "prevents_costly_mistake"
+    ],
+    "justification": "Node 25 and later define localStorage and sessionStorage on globalThis as accessors that return undefined, and Vitest's jsdom environment copies a window key only when the name is absent; on Node 26 the storages never arrive and every dashboard test that reads or clears storage fails, as the clean-room trial logged 774 failures across 102 test files."
+  },
+  "applicability": "Dashboard Vitest runs under the jsdom environment on Node versions that define global localStorage or sessionStorage.",
+  "conditions": [
+    "Vitest's jsdom environment exposes its window as globalThis.jsdom before setup files run.",
+    "The shared setup file is loaded through vitest.config.ts setupFiles before any test module imports."
+  ],
+  "exclusions": [
+    "Node versions that do not define the storage globals, where the jsdom window keys arrive normally.",
+    "Browser or other non-jsdom test environments, where the block is inert."
+  ],
+  "id": "INV-1R7N0A",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "node v26.13.1 full dashboard suite on the candidate: 303 files / 2,549 tests passed; mcr.microsoft.com/playwright:v1.65.1-noble@sha256:1507cbfc550a63a6b7396791ca4f00df17beb56342d2447b3f106c306f525579 full suite result in the L28 worker report"
+      ],
+      "path": "261125-DEP-L28-curator-knowledge-handoff"
+    },
+    "handoffEntry": "DEP-R27@v1 §2",
+    "leaf": "261125-DEP-L28",
+    "task": "261125-DEP"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The dashboard test bootstrap restores jsdom's own localStorage and sessionStorage onto the test global when Node defines shadowing accessors, so the jsdom environment's storage is available to test modules.",
+  "supersedes": [],
+  "title": "Dashboard test bootstrap restores jsdom Storage",
+  "writer": {
+    "at": "2026-11-28T22:22:58+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L28",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "877a97c6-63fb-4d05-a636-08222feaedf4",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "88bde14b46d513d6afca8f2c70463a7c9d2f4d9f",
+        "blob": "583740f0dd312b342f41927384a27defe9aafe68",
         "content": "sha256:ce996142045de09a494d15a34fa1ce5023f9da881d75d5bdfbccbb3b44edcc18",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "88bde14b46d513d6afca8f2c70463a7c9d2f4d9f",
+        "blob": "583740f0dd312b342f41927384a27defe9aafe68",
         "content": "sha256:8156314f578e4c0bb708e0f9fd0fb7e02c8b6687f1812efe170ada3a3b70c5a3",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "88bde14b46d513d6afca8f2c70463a7c9d2f4d9f",
+        "blob": "583740f0dd312b342f41927384a27defe9aafe68",
         "content": "sha256:d27c7499761839ee5863174ceb725d9741ba4603068225302640916ccc7e89e1",
         "locator": {
           "kind": "symbol",
@@ -54,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "88bde14b46d513d6afca8f2c70463a7c9d2f4d9f",
+        "blob": "583740f0dd312b342f41927384a27defe9aafe68",
         "content": "sha256:dfc1542e58ce804a1a233d959e240230834baf1b34b54a660080424853997443",
         "locator": {
           "kind": "symbol",
@@ -71,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "88bde14b46d513d6afca8f2c70463a7c9d2f4d9f",
+        "blob": "583740f0dd312b342f41927384a27defe9aafe68",
         "content": "sha256:6d36d01de0d92bfd22bebb24ffd9218d9cdfeb022f82b09f2b042207bdd83598",
         "locator": {
           "kind": "symbol",
@@ -88,7 +88,7 @@
     },
     {
       "anchor": {
-        "blob": "88bde14b46d513d6afca8f2c70463a7c9d2f4d9f",
+        "blob": "583740f0dd312b342f41927384a27defe9aafe68",
         "content": "sha256:80fd4593d6b4774cb6ced5cb68a2d61e0137883031fd3830d469f6da544a8f3f",
         "locator": {
           "kind": "symbol",
@@ -105,7 +105,7 @@
     },
     {
       "anchor": {
-        "blob": "88bde14b46d513d6afca8f2c70463a7c9d2f4d9f",
+        "blob": "583740f0dd312b342f41927384a27defe9aafe68",
         "content": "sha256:d0d618b475e5242a09baededc2036860ee611a83d7c8f71e87601bbece6b95a4",
         "locator": {
           "kind": "symbol",
@@ -124,14 +124,14 @@
   "realizes": [],
   "references": {
     "4": {
-      "note": "Status facts, stable chip/control slots, generation notice and subject-failure separation.\n\nAnchor: \"describe('the status chip (rule 6)', () => {\"",
+      "note": "Status facts, stable chip/control slots, generation notice and subject-failure separation.",
       "targets": [
         {
           "anchor": {
-            "blob": "88bde14b46d513d6afca8f2c70463a7c9d2f4d9f",
-            "content": "sha256:3484e2f2ded7221e480a64c7e48994031ca1a8a4774b67b196b1bdc5cad948c6",
+            "blob": "583740f0dd312b342f41927384a27defe9aafe68",
+            "content": "sha256:15c404ef55d648d4cf1bf83af112f5268a85064762278307e1c5e702af359e7e",
             "locator": {
-              "end": 444,
+              "end": 447,
               "kind": "line_range",
               "start": 82
             }
@@ -141,14 +141,14 @@
       ]
     },
     "5": {
-      "note": "Older-number reads, code-context persistence and the mocked content-width threshold.\n\nAnchor: \"describe('the comparison selector (rule 10)', () => {\"",
+      "note": "Older-number reads, code-context persistence and the mocked content-width threshold.",
       "targets": [
         {
           "anchor": {
-            "blob": "88bde14b46d513d6afca8f2c70463a7c9d2f4d9f",
-            "content": "sha256:ea2fe93c123d7456ce3e887cea103b314c690cad2d430d342f40456a7b2eb231",
+            "blob": "583740f0dd312b342f41927384a27defe9aafe68",
+            "content": "sha256:f663c0010d7d2217679223fdd36c7c7fd2fc88ad11a19455af13090804354866",
             "locator": {
-              "end": 444,
+              "end": 447,
               "kind": "line_range",
               "start": 234
             }
@@ -162,12 +162,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "88bde14b46d513d6afca8f2c70463a7c9d2f4d9f",
+            "blob": "583740f0dd312b342f41927384a27defe9aafe68",
             "content": "sha256:27e3df7a2f0d13c3dc826b8792cff315b352bc7b2fc2293511a7f82cf3985f70",
             "locator": {
-              "end": 444,
+              "end": 447,
               "kind": "line_range",
-              "start": 376
+              "start": 379
             }
           },
           "kind": "test"

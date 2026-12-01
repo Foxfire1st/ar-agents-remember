@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "ddc0b0f2151bdab3e15b79aeae7f31f6915a3ddc",
-    "commit": "66a84d133dec7bee21303761ddc69ed02f5678a9",
+    "codeTree": "acc5f98311c4f60d3f7a116c0d5455b6b56a8d6a",
+    "commit": "1c534bfcaa02b3e347d05f03e1ad98219196cef2",
     "role": "curator",
-    "statement": "docs/host.md holds unchanged at code 66a84d133 with L69 increment 3 freeze 4 (tree ddc0b0f2): paseo_launch.py changed only recovery_note measurement (_home_part, _measured); tool_server_definition, planned_serving and the shifted exclusion_applied_agent/agent_create_input lines (603-623) are byte-identical.",
-    "task": "261112-BUG-L69",
+    "statement": "Audited docs/host.md at 3.2.0 candidate tree acc5f983 and re-pointed its three Paseo ACP fixture links from paseo-0-16 to paseo-0-17: Paseo 0.17.4 acp-agent still maps stdio mcpServers via normalizeMcpServers to newSession, and host install, status, stop/provision, restart reasons, paseoRuntime block, seat server, and plugin documentation remain accurate.",
+    "task": "261125-DEP-L32",
     "uncommitted": true
   },
   "document": "docs/host.md",
@@ -17,46 +17,46 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 32,
+  "revision": 34,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "17c7b4ba661d205be5d116ff99a93f0f19f34d39",
+      "blob": "392f298e9d5b7c6799e880cb12c200f7816d8497",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/primitives/paseo_runtime_settings.py"
     },
     {
-      "blob": "e26559f9b9f90de45e6883302abde5e9a41d00bd",
+      "blob": "9d8650eab22665d39720f527702afa275a623377",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/primitives/fresh_host.py"
     },
     {
-      "blob": "f5e98565595261000309d4af6931b1bd494a558b",
+      "blob": "28cf21f0e2d6e32fe9aab4d6e90a4a0e07653a78",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/primitives/paseo_authority.py"
     },
     {
-      "blob": "80bad09d63104a1029e6f580b1122a747f58a7bf",
+      "blob": "88b327f5cc98a1df738770ed4e51a50ef5243e10",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/primitives/paseo_node_paths.py"
     },
     {
-      "blob": "527bea1216f068c31565a638ad3b095eadbcc37a",
+      "blob": "eb5983354e4cc979ee394bc90bde3357fc06a3d7",
       "kind": "file",
       "path": "mcp/src/agents_remember/serving/paseo/paseo_provision.py"
     },
     {
-      "blob": "b6516602f16e02b7a9853f9b6f00d79a5625e8ae",
+      "blob": "1345ae2f96734ea0ff26a9c72bcfab530ad0a6ce",
       "kind": "file",
       "path": "mcp/src/agents_remember/serving/paseo/paseo_run.py"
     },
     {
-      "blob": "3dcea459e6d09537cb45d687d719f677526cdbb4",
+      "blob": "204f160ae6ec4e1b12c157f91a74b58b2a31f22d",
       "kind": "file",
       "path": "mcp/src/agents_remember/serving/paseo/paseo_install.py"
     },
     {
-      "blob": "26dcce17a3c64c18fe86c72366bf2522c16cc810",
+      "blob": "0d2354c606f3274acf29b3ef4f7363db1d0da990",
       "kind": "file",
       "path": "mcp/src/agents_remember/serving/paseo/paseo_start.py"
     },
@@ -66,7 +66,7 @@
       "path": "mcp/src/agents_remember/serving/paseo/paseo_daemon.py"
     },
     {
-      "blob": "c4e5e32f70f7671f6d19a149f38772b186940c56",
+      "blob": "bbd484fddec2ec6555ae41cc438b6d3963ccd70d",
       "kind": "file",
       "path": "mcp/src/agents_remember/serving/paseo/paseo_daemon_config.py"
     },
@@ -76,7 +76,7 @@
       "path": "mcp/src/agents_remember/serving/paseo/paseo_harness_homes.py"
     },
     {
-      "blob": "d564766a2112b76c74a5277a83fdcec6409845b1",
+      "blob": "394d479142fdaa5d8c201c64c3e355d02bc7966c",
       "kind": "file",
       "path": "mcp/src/agents_remember/package_data/paseo_host/contract.json"
     },
@@ -86,22 +86,22 @@
       "path": "mcp/src/agents_remember/package_data/host-harness-homes.json"
     },
     {
-      "blob": "4dade2744f8eff0fe6d83992ce09640b887399c6",
+      "blob": "1c30aea13e0415dfc2b45df665c9ac64149e1b76",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_launch.py"
     },
     {
-      "blob": "e46f280c0ee70f5f2fdce299c6493e9280827c3a",
+      "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
     },
     {
-      "blob": "418b476b368ff00c4acc18cdc93c9edbbb325edf",
+      "blob": "737839dfc3287a600ee5a18fba53627cb093b54b",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_frame.py"
     },
     {
-      "blob": "f8539861d43158f3b4eb9f0be9cd5e950fef2d98",
+      "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/dashboard.py"
     },
@@ -116,7 +116,7 @@
       "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/hierarchy.ts"
     },
     {
-      "blob": "24e8d0fea6b826394b656b7aa5bce3993d5eabbe",
+      "blob": "39d02729309e8ab8ecbe092e9bb7b4497870aa63",
       "kind": "file",
       "path": "mcp/src/agents_remember/package_data/paseo_plugin/client/selection.ts"
     },
@@ -126,7 +126,7 @@
       "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_log.ts"
     },
     {
-      "blob": "5598442d7754f520edb9f950f12afd0bd77e86c2",
+      "blob": "9b7ddb0eb7faaeab33c88812d585d8c4afe8a317",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/agent_binding.py"
     },
@@ -141,7 +141,7 @@
       "path": "mcp/src/agents_remember/serving/paseo/paseo_settings.py"
     },
     {
-      "blob": "51b75126ab44256c8947678d15c058a9888ba764",
+      "blob": "1423e4ad7a129c82003753d64cf980681fe89525",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_bridge.mjs"
     },
@@ -167,8 +167,8 @@
     },
     {
       "anchor": {
-        "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
-        "content": "sha256:818dc762739b1f13a4aa31512a62a0e2fc55b6191b3fc77b4019bbfcc74ff38a",
+        "blob": "a94fd176a0dc6b132c2e3d0e27951820141dc694",
+        "content": "sha256:ce863eb6ac2b43a1de152b67d01b28c3aae5e10c0bf529d6a4b4d64c86d72564",
         "locator": {
           "end": 232,
           "kind": "line_range",
@@ -180,8 +180,8 @@
     },
     {
       "anchor": {
-        "blob": "4dade2744f8eff0fe6d83992ce09640b887399c6",
-        "content": "sha256:f7fe5f733af7cdd899cc88665fb4b49b9e5a432c578048b6f350e3b85e4bfa2c",
+        "blob": "1c30aea13e0415dfc2b45df665c9ac64149e1b76",
+        "content": "sha256:feaef2abe7d22b9286687d75a1c9be6ff9cc5892048e69339076b38c8351c82c",
         "locator": {
           "end": 623,
           "kind": "line_range",
@@ -193,7 +193,7 @@
     },
     {
       "anchor": {
-        "blob": "51b75126ab44256c8947678d15c058a9888ba764",
+        "blob": "1423e4ad7a129c82003753d64cf980681fe89525",
         "content": "sha256:91acdcf384530ac62b5c1ad7c896aa02d31a72df6a1c43f751e8011a4febfdf3",
         "locator": {
           "end": 688,
@@ -207,44 +207,44 @@
     {
       "anchor": {
         "blob": "9a8be2d7a128c8ec0502d5bbc7f1415844c4f258",
-        "content": "sha256:9039079a9c18657697b69de3637560bb35c8c8f73193d15822a63caeefc6a660",
+        "content": "sha256:249ca9c7ce803ed438dbb083a6f3a3ee592d99331e692b85d7e22c1bdcf7b647",
         "locator": {
-          "end": 1220,
+          "end": 1226,
           "kind": "line_range",
-          "start": 1211
+          "start": 1217
         },
-        "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/acp-agent.js"
+        "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/acp-agent.js"
       },
       "kind": "anchor"
     },
     {
       "anchor": {
         "blob": "9a8be2d7a128c8ec0502d5bbc7f1415844c4f258",
-        "content": "sha256:640558fa0d2bc53d72071b9bb2ea627b20f2fb921c3042c3017ee114aafb0c6d",
+        "content": "sha256:a62aa33d5bd43ea33d28178e877692d66a9a5240d4caa8c5c506ea3d90f64d5b",
         "locator": {
-          "end": 2226,
+          "end": 2227,
           "kind": "line_range",
-          "start": 2223
+          "start": 2224
         },
-        "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/acp-agent.js"
+        "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/acp-agent.js"
       },
       "kind": "anchor"
     },
     {
       "anchor": {
         "blob": "9a8be2d7a128c8ec0502d5bbc7f1415844c4f258",
-        "content": "sha256:2d7b2dfed964d4a5971c6a426572fcffe2cdb2ef3077814cddc991c173974df9",
+        "content": "sha256:d1ef527da47864aa1a8cda067358201d3f8f41e8cbe9aee9209672b7e5641460",
         "locator": {
-          "end": 2798,
+          "end": 2799,
           "kind": "line_range",
           "start": 2784
         },
-        "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/acp-agent.js"
+        "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/acp-agent.js"
       },
       "kind": "anchor"
     },
     {
-      "blob": "16250406ac4e1e246f17713ee131ee995b443880",
+      "blob": "e15eba1b6285d227b794928015dbc77fea14e2a8",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/runtime/install.py"
     },
@@ -259,7 +259,7 @@
       "path": "scripts/bootstrap-mcp-venv.sh"
     },
     {
-      "blob": "a78c5cbc4186f45b1736dc3dc2b431b1df996348",
+      "blob": "14db55321eb23b546b23e668f79ba74553650fb1",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     },
@@ -278,7 +278,7 @@
     },
     {
       "anchor": {
-        "blob": "4dade2744f8eff0fe6d83992ce09640b887399c6",
+        "blob": "1c30aea13e0415dfc2b45df665c9ac64149e1b76",
         "content": "sha256:bf0a4d22030f487d0430719370535a0a1d9b7be7ef9010e43c123be3b2f0f1ca",
         "locator": {
           "kind": "symbol",
@@ -291,13 +291,13 @@
     },
     {
       "anchor": {
-        "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
+        "blob": "a50e963ace68eb95413b5a1ff686bfbd5a5a9a35",
         "content": "sha256:83a2d6b44d703cc8d45b0ea19344fb576dc9eddf37beb509533e5623a130ec58",
         "locator": {
           "kind": "symbol",
           "name": "_ExplainerServerBinding"
         },
-        "path": "mcp/src/agents_remember/cli/paseo_explainer_host.py"
+        "path": "mcp/src/agents_remember/cli/explainer_seat_launch.py"
       },
       "heading": "The tool server of a role agent",
       "kind": "anchor"
@@ -317,7 +317,7 @@
     },
     {
       "anchor": {
-        "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
+        "blob": "624533d5e0f037c18aa1a6e81f22fd4e0044c31b",
         "content": "sha256:72d85e00289e88237fe2a4195f5fcca9711a2ca7cc64a58389a9e3c586e34725",
         "locator": {
           "kind": "symbol",
@@ -500,7 +500,7 @@
     },
     {
       "anchor": {
-        "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
+        "blob": "624533d5e0f037c18aa1a6e81f22fd4e0044c31b",
         "content": "sha256:d7b2502ac42a992b50a0876c71cad65ac4eabfdf971806c67ab93d73a5a0941b",
         "locator": {
           "kind": "symbol",
@@ -552,7 +552,7 @@
     },
     {
       "anchor": {
-        "blob": "4dade2744f8eff0fe6d83992ce09640b887399c6",
+        "blob": "1c30aea13e0415dfc2b45df665c9ac64149e1b76",
         "content": "sha256:6f76cd29ed2b559521ec5897324c5c6f1c0e46d07017c9179db89446174fc0aa",
         "locator": {
           "kind": "symbol",
@@ -565,20 +565,20 @@
     },
     {
       "anchor": {
-        "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
-        "content": "sha256:260837ac5e3ae1d76783b51768ff4569586aab8aa1e8241f1057e45b25650a36",
+        "blob": "a50e963ace68eb95413b5a1ff686bfbd5a5a9a35",
+        "content": "sha256:36c6b7685725796c97e8ad6e3b3d9bf5d9297c7a9b4e2eca7c228bc0815603ae",
         "locator": {
           "kind": "symbol",
-          "name": "PaseoExplainerHost._held_tool_server"
+          "name": "_held_tool_server"
         },
-        "path": "mcp/src/agents_remember/cli/paseo_explainer_host.py"
+        "path": "mcp/src/agents_remember/cli/explainer_seat_launch.py"
       },
       "heading": "The tool server of a role agent",
       "kind": "anchor"
     },
     {
       "anchor": {
-        "blob": "e46f280c0ee70f5f2fdce299c6493e9280827c3a",
+        "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
         "content": "sha256:21f0800be2a7997db8296707a004b040b28dba444cb781207687a04bf3ee2259",
         "locator": {
           "kind": "symbol",
@@ -617,14 +617,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-01T12:11:07+01:00",
+    "at": "2026-12-01T17:36:58+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L69",
+    "leaf": "261125-DEP-L32",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "8c4a1d3e-6b29-4f71-a3e8-120111560001",
-    "task": "261112-BUG"
+    "seat": "9a8b7c6d-1234-4e5f-8a9b-120117110004",
+    "task": "261125-DEP"
   }
 }

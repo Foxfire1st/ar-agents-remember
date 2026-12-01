@@ -124,12 +124,12 @@
         },
         {
           "anchor": {
-            "blob": "7441ab31d2dbb655e2be4d5a04571166c9ee1a2a",
+            "blob": "84dd3119803c989dc967aa9e288a854859f9951c",
             "content": "sha256:dd1393684ef6a05d51a14c7db6c8acdfe5f659df2223a30cc691fdd06949b13b",
             "locator": {
-              "end": 287,
+              "end": 284,
               "kind": "line_range",
-              "start": 269
+              "start": 266
             },
             "path": "mcp/src/agents_remember/serving/projections/projection_inputs.py"
           },
@@ -168,12 +168,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "46ddab7108c481e5f7516f270db8ed27e640c225",
+            "blob": "887896fd89177feed573e5f35c9bdbd66a4e9a65",
             "content": "sha256:9e3ca36b4187af178d2fded4adb76671a227dfa6242fbcdbda5a78bf94efc337",
             "locator": {
-              "end": 461,
+              "end": 467,
               "kind": "line_range",
-              "start": 438
+              "start": 444
             },
             "path": "mcp/src/agents_remember/serving/projector.py"
           },
@@ -238,7 +238,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7441ab31d2dbb655e2be4d5a04571166c9ee1a2a",
+            "blob": "84dd3119803c989dc967aa9e288a854859f9951c",
             "content": "sha256:c45e7a0608de050654ad6d540056877975d60d1e6253c034b5f642c5a0d49f43",
             "locator": {
               "kind": "symbol",
@@ -250,7 +250,7 @@
         },
         {
           "anchor": {
-            "blob": "7441ab31d2dbb655e2be4d5a04571166c9ee1a2a",
+            "blob": "84dd3119803c989dc967aa9e288a854859f9951c",
             "content": "sha256:c45e7a0608de050654ad6d540056877975d60d1e6253c034b5f642c5a0d49f43",
             "locator": {
               "kind": "symbol",
@@ -267,7 +267,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7441ab31d2dbb655e2be4d5a04571166c9ee1a2a",
+            "blob": "84dd3119803c989dc967aa9e288a854859f9951c",
             "content": "sha256:5a60ab73ccef7d9232887bbb84293b43cb48302b60f3c3927b9e22d954144b37",
             "locator": {
               "kind": "symbol",
@@ -279,7 +279,7 @@
         },
         {
           "anchor": {
-            "blob": "7441ab31d2dbb655e2be4d5a04571166c9ee1a2a",
+            "blob": "84dd3119803c989dc967aa9e288a854859f9951c",
             "content": "sha256:5a60ab73ccef7d9232887bbb84293b43cb48302b60f3c3927b9e22d954144b37",
             "locator": {
               "kind": "symbol",
@@ -292,25 +292,12 @@
       ]
     },
     "19": {
-      "note": "Startup and explicit host-domain invalidations trigger host intake; ordinary full healing excludes that domain.\n\nAnchor: \"self._host_activity_started\"",
+      "note": "Startup and explicit host-domain invalidations trigger host intake; ordinary full healing excludes that domain.",
       "targets": [
         {
           "anchor": {
-            "blob": "7441ab31d2dbb655e2be4d5a04571166c9ee1a2a",
-            "content": "sha256:aaec3e5e3a6a192b4348b930347fd109138915a5f8fa8ae3a46005e9877b8b18",
-            "locator": {
-              "end": 420,
-              "kind": "line_range",
-              "start": 418
-            },
-            "path": "mcp/src/agents_remember/serving/projections/projection_inputs.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "7441ab31d2dbb655e2be4d5a04571166c9ee1a2a",
-            "content": "sha256:aaec3e5e3a6a192b4348b930347fd109138915a5f8fa8ae3a46005e9877b8b18",
+            "blob": "84dd3119803c989dc967aa9e288a854859f9951c",
+            "content": "sha256:9003d49e9471f57d4734ad86ccf03be7047b2ef0db3d1dbc2fdd4c2a6f1ae756",
             "locator": {
               "end": 420,
               "kind": "line_range",
@@ -502,12 +489,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7441ab31d2dbb655e2be4d5a04571166c9ee1a2a",
+            "blob": "84dd3119803c989dc967aa9e288a854859f9951c",
             "content": "sha256:7d8adfdb6418d0e64ef6c45a1c0fa71e0041a5e39dbd50db4efeb581d800baf0",
             "locator": {
-              "end": 383,
+              "end": 378,
               "kind": "line_range",
-              "start": 358
+              "start": 353
             },
             "path": "mcp/src/agents_remember/serving/projections/projection_inputs.py"
           },
@@ -515,12 +502,12 @@
         },
         {
           "anchor": {
-            "blob": "7441ab31d2dbb655e2be4d5a04571166c9ee1a2a",
+            "blob": "84dd3119803c989dc967aa9e288a854859f9951c",
             "content": "sha256:8ea3a4195058770b535a3919a609c3cd3a136803f2f890bb57769d3c453cad0d",
             "locator": {
-              "end": 652,
+              "end": 650,
               "kind": "line_range",
-              "start": 531
+              "start": 529
             },
             "path": "mcp/src/agents_remember/serving/projections/projection_inputs.py"
           },
@@ -541,12 +528,12 @@
         },
         {
           "anchor": {
-            "blob": "7441ab31d2dbb655e2be4d5a04571166c9ee1a2a",
+            "blob": "84dd3119803c989dc967aa9e288a854859f9951c",
             "content": "sha256:7d8adfdb6418d0e64ef6c45a1c0fa71e0041a5e39dbd50db4efeb581d800baf0",
             "locator": {
-              "end": 383,
+              "end": 378,
               "kind": "line_range",
-              "start": 358
+              "start": 353
             },
             "path": "mcp/src/agents_remember/serving/projections/projection_inputs.py"
           },
@@ -554,12 +541,12 @@
         },
         {
           "anchor": {
-            "blob": "7441ab31d2dbb655e2be4d5a04571166c9ee1a2a",
+            "blob": "84dd3119803c989dc967aa9e288a854859f9951c",
             "content": "sha256:8ea3a4195058770b535a3919a609c3cd3a136803f2f890bb57769d3c453cad0d",
             "locator": {
-              "end": 652,
+              "end": 650,
               "kind": "line_range",
-              "start": 531
+              "start": 529
             },
             "path": "mcp/src/agents_remember/serving/projections/projection_inputs.py"
           },
@@ -653,12 +640,12 @@
         },
         {
           "anchor": {
-            "blob": "7441ab31d2dbb655e2be4d5a04571166c9ee1a2a",
+            "blob": "84dd3119803c989dc967aa9e288a854859f9951c",
             "content": "sha256:e0b4c08185b3078698f81fe0dffb76c403d1be2e2549968dfc47c4e16367135e",
             "locator": {
-              "end": 282,
+              "end": 279,
               "kind": "line_range",
-              "start": 264
+              "start": 261
             },
             "path": "mcp/src/agents_remember/serving/projections/projection_inputs.py"
           },

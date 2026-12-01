@@ -18,6 +18,9 @@ Refusals of the retire operation: each names its file or its action, and the act
 
 `_carry_out_removals` performs the named edits and repeats the request. The cases cover unreadable canonical proof objects, an unreadable master document, a direct document with a malformed list field, a request addressed to an unreadable document, an unreadable task folder, an unreadable deep copy that does not stop a retirement, a master put back without a typed row, a lone master's record, several commanding sprints, an entry that names two masters, a refused first phase that leaves no directory, two retirement records, a row number already in use, and a folder recorded at both places.
 
+
+Refusal cases assert the typed task-document refusal through `task_doc_refusal_test_support.refused` and `refusal_message` (code `task-doc-refused`), following DEP-L5's answered-refusal boundary.
+
 ## Evidence
 
 - A refused first phase of a master that no sprint commands leaves no directory it made for the record. [1]

@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "a9cc8c3ab3b6876b11c29e76c95d88f208033efa",
-        "content": "sha256:4b2ff029dbe84a8127629b3ce18652fb6d526138664af7c0e9232fc8781845dc",
+        "blob": "3e098f1e9e95953b8dfe75c57cff317130ba0dc1",
+        "content": "sha256:53ef10da62b3e53d3e8de76baf8b2c8f700a38c932eefa291141739f5ef22cb1",
         "locator": {
           "kind": "symbol",
           "name": "kit_assets"
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "a9cc8c3ab3b6876b11c29e76c95d88f208033efa",
+        "blob": "3e098f1e9e95953b8dfe75c57cff317130ba0dc1",
         "content": "sha256:c041438adae169d63deae4ac82f6b0f34d3a7e7d562b276e1658821e7eb72853",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "a9cc8c3ab3b6876b11c29e76c95d88f208033efa",
+        "blob": "3e098f1e9e95953b8dfe75c57cff317130ba0dc1",
         "content": "sha256:cb1e6be36806efede9f6294c292ff40479b457f4eab0b572b5bb3db7af1f3117",
         "locator": {
           "kind": "symbol",
@@ -57,7 +57,26 @@
     },
     {
       "anchor": {
-        "blob": "a9cc8c3ab3b6876b11c29e76c95d88f208033efa",
+        "blob": "3e098f1e9e95953b8dfe75c57cff317130ba0dc1",
+        "content": "sha256:657ff0e879ef8f66b8489c14e6dfa991ab6304a89899e760be07d730fff0c176",
+        "locator": {
+          "end": 88,
+          "kind": "line_range",
+          "start": 79
+        }
+      },
+      "id": "RLZ-9SY877",
+      "invariant": "INV-J9TQRV",
+      "origin": {
+        "handoffEntry": "DEP-R21@v1 §Vendored kit — Shiki 4.6.0 rebuilt in place",
+        "leaf": "261125-DEP-L22"
+      },
+      "rationale": "Reads and shape-checks the manifest before any kit file is served, so a drifted entry or digest fails the load rather than the page.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "3e098f1e9e95953b8dfe75c57cff317130ba0dc1",
         "content": "sha256:8e67a24b2d96eb5ed1fb54524b1814e76a3d2c5bdcd83763fd28d3107e5f067f",
         "locator": {
           "kind": "symbol",
@@ -75,7 +94,7 @@
     },
     {
       "anchor": {
-        "blob": "a9cc8c3ab3b6876b11c29e76c95d88f208033efa",
+        "blob": "3e098f1e9e95953b8dfe75c57cff317130ba0dc1",
         "content": "sha256:cb1e6be36806efede9f6294c292ff40479b457f4eab0b572b5bb3db7af1f3117",
         "locator": {
           "kind": "symbol",
@@ -93,8 +112,8 @@
     },
     {
       "anchor": {
-        "blob": "a9cc8c3ab3b6876b11c29e76c95d88f208033efa",
-        "content": "sha256:4b2ff029dbe84a8127629b3ce18652fb6d526138664af7c0e9232fc8781845dc",
+        "blob": "3e098f1e9e95953b8dfe75c57cff317130ba0dc1",
+        "content": "sha256:53ef10da62b3e53d3e8de76baf8b2c8f700a38c932eefa291141739f5ef22cb1",
         "locator": {
           "kind": "symbol",
           "name": "kit_assets"
@@ -111,8 +130,8 @@
     },
     {
       "anchor": {
-        "blob": "a9cc8c3ab3b6876b11c29e76c95d88f208033efa",
-        "content": "sha256:e23c0aea0172bd27f4c4a021707556a15305de56c647363f9b2d40862b7ded6b",
+        "blob": "3e098f1e9e95953b8dfe75c57cff317130ba0dc1",
+        "content": "sha256:e67f9e54a6bf663c623440b4ff8ed64a59dec2066d6493085e03d0fe03e0b3ad",
         "locator": {
           "kind": "symbol",
           "name": "kit_manifest"
@@ -129,7 +148,7 @@
     },
     {
       "anchor": {
-        "blob": "a9cc8c3ab3b6876b11c29e76c95d88f208033efa",
+        "blob": "3e098f1e9e95953b8dfe75c57cff317130ba0dc1",
         "content": "sha256:cb1e6be36806efede9f6294c292ff40479b457f4eab0b572b5bb3db7af1f3117",
         "locator": {
           "kind": "symbol",
@@ -147,8 +166,8 @@
     },
     {
       "anchor": {
-        "blob": "a9cc8c3ab3b6876b11c29e76c95d88f208033efa",
-        "content": "sha256:4b2ff029dbe84a8127629b3ce18652fb6d526138664af7c0e9232fc8781845dc",
+        "blob": "3e098f1e9e95953b8dfe75c57cff317130ba0dc1",
+        "content": "sha256:53ef10da62b3e53d3e8de76baf8b2c8f700a38c932eefa291141739f5ef22cb1",
         "locator": {
           "kind": "symbol",
           "name": "kit_assets"
@@ -165,8 +184,8 @@
     },
     {
       "anchor": {
-        "blob": "a9cc8c3ab3b6876b11c29e76c95d88f208033efa",
-        "content": "sha256:4b2ff029dbe84a8127629b3ce18652fb6d526138664af7c0e9232fc8781845dc",
+        "blob": "3e098f1e9e95953b8dfe75c57cff317130ba0dc1",
+        "content": "sha256:53ef10da62b3e53d3e8de76baf8b2c8f700a38c932eefa291141739f5ef22cb1",
         "locator": {
           "kind": "symbol",
           "name": "kit_assets"
@@ -188,8 +207,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a9cc8c3ab3b6876b11c29e76c95d88f208033efa",
-            "content": "sha256:e23c0aea0172bd27f4c4a021707556a15305de56c647363f9b2d40862b7ded6b",
+            "blob": "3e098f1e9e95953b8dfe75c57cff317130ba0dc1",
+            "content": "sha256:e67f9e54a6bf663c623440b4ff8ed64a59dec2066d6493085e03d0fe03e0b3ad",
             "locator": {
               "kind": "symbol",
               "name": "kit_manifest"
@@ -204,8 +223,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a9cc8c3ab3b6876b11c29e76c95d88f208033efa",
-            "content": "sha256:4b2ff029dbe84a8127629b3ce18652fb6d526138664af7c0e9232fc8781845dc",
+            "blob": "3e098f1e9e95953b8dfe75c57cff317130ba0dc1",
+            "content": "sha256:53ef10da62b3e53d3e8de76baf8b2c8f700a38c932eefa291141739f5ef22cb1",
             "locator": {
               "kind": "symbol",
               "name": "kit_assets"
@@ -220,8 +239,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a9cc8c3ab3b6876b11c29e76c95d88f208033efa",
-            "content": "sha256:c3c8f710b81e3c2beba24e668f0ca954666d9b1d39b37151d2320888c5698252",
+            "blob": "3e098f1e9e95953b8dfe75c57cff317130ba0dc1",
+            "content": "sha256:e04c54e4a6fb6d479bbfe798a2456317393dc2229af1ee494cb91745615afed5",
             "locator": {
               "kind": "file"
             }

@@ -432,16 +432,5 @@
       },
       "kind": "anchor"
     }
-  ],
-  "writer": {
-    "at": "2026-12-01T14:46:34+01:00",
-    "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261130-FEA-L2",
-    "model": "gemini-4-neon-high",
-    "role": "curator",
-    "seat": "86a5a3a0-b176-407a-ad18-94a22d4aedee",
-    "task": "261130-FEA"
-  }
+  ]
 }

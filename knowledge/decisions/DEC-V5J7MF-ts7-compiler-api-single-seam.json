@@ -1,0 +1,75 @@
+{
+  "admission": {
+    "criteria": [
+      "real_alternatives",
+      "constrains_future_work"
+    ],
+    "justification": "The leaf weighs keeping the TypeScript 6 test alias against porting the three tests onto TypeScript 7's unstable surface through one seam, and the choice binds every future compiler-API test import."
+  },
+  "alternatives": [
+    {
+      "option": "Port the three dashboard compiler-API tests onto TypeScript 7's unstable programmatic surface through one seam module (dashboard/src/test/compilerProgram.ts) and retire the typescript-compiler-api alias.",
+      "reason": "One module owns the unstable imports, so a TypeScript upgrade edits one file; the alias and its lint exception disappear; the focused guard, override and scanner suites pass at 1c1ab153.",
+      "status": "chosen"
+    },
+    {
+      "option": "Keep TypeScript 7 for product compilation and the typescript-compiler-api alias (npm:typescript@^6.0.3) restricted to the three test files while the TypeScript 7 programmatic API stays unstable.",
+      "reason": "The port now fits behind one seam, and maintaining a second compiler build for tests costs more than the seam does.",
+      "reconsider_when": "If TypeScript 7's unstable surface cannot carry the three tests or the seam needs a second importer.",
+      "status": "rejected"
+    }
+  ],
+  "consequences": [
+    "Dashboard type-checking and builds stay on TypeScript 7; all compiler access in dashboard tests goes through dashboard/src/test/compilerProgram.ts.",
+    "The manifest, the lock and the lint configuration no longer admit typescript-compiler-api; compilerApiAlias.test.ts fails if any of them returns.",
+    "A future TypeScript upgrade edits the seam, not the three tests."
+  ],
+  "context": "TypeScript 7 removed the in-process JavaScript compiler API from the top-level package and exposes programmatic access only under typescript/unstable/*. Three dashboard tests need AST and checker access; the earlier decision kept a TypeScript 6 alias to avoid porting them.",
+  "decider": "Architect task DEP-R22@v1 (leaf 261125-DEP-L23)",
+  "id": "DEC-V5J7MF",
+  "links": [
+    {
+      "relation": "explains",
+      "target": "INV-C9JJFK"
+    },
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "771f7d92ccdafc11e415c959496adf01d775a9d4",
+        "content": "sha256:9c81804590a00ce223e7103dc430f043d3fc195fffafef57431012cc64485ecb",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "dashboard/src/test/compilerProgram.ts"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "path": "261125-DEP-L23-curator.json"
+    },
+    "handoffEntry": "dec-ts7-seam",
+    "leaf": "261125-DEP-L23",
+    "task": "261125-DEP"
+  },
+  "revision": 1,
+  "schema": "ar-decision/v1",
+  "status": "active",
+  "supersedes": [
+    "DEC-62VR5G"
+  ],
+  "writer": {
+    "at": "2026-11-30T16:12:22+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L23",
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "role": "curator",
+    "seat": "434fca73-7b56-45c0-80f7-70abd0e94374",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

@@ -45,13 +45,13 @@
     {
       "relation": "constrains",
       "target": {
-        "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
-        "content": "sha256:260837ac5e3ae1d76783b51768ff4569586aab8aa1e8241f1057e45b25650a36",
+        "blob": "a50e963ace68eb95413b5a1ff686bfbd5a5a9a35",
+        "content": "sha256:36c6b7685725796c97e8ad6e3b3d9bf5d9297c7a9b4e2eca7c228bc0815603ae",
         "locator": {
           "kind": "symbol",
-          "name": "PaseoExplainerHost._held_tool_server"
+          "name": "_held_tool_server"
         },
-        "path": "mcp/src/agents_remember/cli/paseo_explainer_host.py"
+        "path": "mcp/src/agents_remember/cli/explainer_seat_launch.py"
       }
     },
     {
@@ -75,19 +75,22 @@
     "leaf": "261112-BUG-L14",
     "task": "261112-BUG"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-decision/v1",
   "status": "active",
   "supersedes": [],
   "writer": {
-    "at": "2026-12-01T00:40:13+01:00",
+    "at": "2026-12-01T12:35:04+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "claude",
-    "leaf": "261112-BUG-L14",
-    "model": "claude-opus-5-5",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L25",
+    "model": "opencode-go:deepseek-v4.1-flash",
     "role": "curator",
-    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
-    "task": "261112-BUG"
+    "seat": "16161359-23ca-4cdb-b152-fe8ac6cf40f7",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
   }
 }

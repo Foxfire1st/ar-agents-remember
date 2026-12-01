@@ -134,12 +134,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "68d93ce2c9d614ee8de561c18def9f4a61b797b2",
-            "content": "sha256:350d0d6985d73d679254b267097841715e6a0c2f6c0b8280e9721b5c1d70eb2b",
+            "blob": "57beb379563436d5f4e8097507c912b3da6e7723",
+            "content": "sha256:644c8e53db867fd69359c466c02ee22eb216312a0a5e4516ce85c7a68d199c01",
             "locator": {
-              "end": 313,
-              "kind": "line_range",
-              "start": 309
+              "kind": "symbol",
+              "name": "worktree_sync_tool"
             },
             "path": "mcp/src/agents_remember/application/worktree_tools.py"
           },

@@ -3,8 +3,8 @@
   "proves": [
     {
       "anchor": {
-        "blob": "fe68b211f2b2c344ebb1bbd9664c0ba30428df9e",
-        "content": "sha256:7d53b9c3fbfd37ad99415f8c6d0cc8527bbf6c3cf9cb17eb808d479c86af4970",
+        "blob": "614dec3742efd0b320099adfee779f4b7b955934",
+        "content": "sha256:1e3309875861d90371757b51a79f56ef6bbf7bee62204682bbc9993589242800",
         "locator": {
           "kind": "symbol",
           "name": "test_a_due_provider_clear_releases_held_work_without_a_turn_end"
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "fe68b211f2b2c344ebb1bbd9664c0ba30428df9e",
+        "blob": "614dec3742efd0b320099adfee779f4b7b955934",
         "content": "sha256:4d36a38104535747f47a85fe10bfdfed983c20ec2ec7f8818776fe8564f2e44a",
         "locator": {
           "kind": "symbol",
@@ -37,8 +37,8 @@
     },
     {
       "anchor": {
-        "blob": "fe68b211f2b2c344ebb1bbd9664c0ba30428df9e",
-        "content": "sha256:671c9151df61521e15578a1b699585057ae696693424b8509bb000cf45778f56",
+        "blob": "614dec3742efd0b320099adfee779f4b7b955934",
+        "content": "sha256:0b2c17eca2391313170168246e64cec21ba7e0517643b049d5fec077bb9a365b",
         "locator": {
           "kind": "symbol",
           "name": "test_due_report_without_a_registered_seat_logs_once_per_period"
@@ -54,8 +54,8 @@
     },
     {
       "anchor": {
-        "blob": "fe68b211f2b2c344ebb1bbd9664c0ba30428df9e",
-        "content": "sha256:9507957a0c32e489038c9b77a095bf656d69803e4468b4e409e5f8276b5d5a95",
+        "blob": "614dec3742efd0b320099adfee779f4b7b955934",
+        "content": "sha256:a1ded97c5e6e9894a24fae8a1d4af8b3f7d401ee79f9f5a08ec5bf39d95dd257",
         "locator": {
           "kind": "symbol",
           "name": "test_a_failed_periodic_read_retains_the_fact_and_mapping"
@@ -71,8 +71,8 @@
     },
     {
       "anchor": {
-        "blob": "fe68b211f2b2c344ebb1bbd9664c0ba30428df9e",
-        "content": "sha256:a9602491353dd2f90c539ce14160ae8a72cee86fabe1be0dc4138bfa630b6049",
+        "blob": "614dec3742efd0b320099adfee779f4b7b955934",
+        "content": "sha256:16ed458fe1a5ad5f99a4ef14040c809525c23fe0dceb948edc05d93e701c25b2",
         "locator": {
           "kind": "symbol",
           "name": "test_two_due_reports_and_a_stamped_end_share_one_usage_batch"
@@ -90,8 +90,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "fe68b211f2b2c344ebb1bbd9664c0ba30428df9e",
-        "content": "sha256:bc4a5ee0293180f3fa9d1e4939ba0435195ccc569d80f7b137c018121cfcaf6e",
+        "blob": "614dec3742efd0b320099adfee779f4b7b955934",
+        "content": "sha256:2dedcec74ed06841a60bc4024d9099455dcc8582a7a2247154c1bfa3b5778289",
         "locator": {
           "kind": "file"
         }

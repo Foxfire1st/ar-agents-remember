@@ -1,0 +1,49 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations"
+    ],
+    "justification": "Six dashboard files carry the one v4 panel contract: the File Viewer group and its DualPane, the change-set workspace, and the Knowledge tree, document and notes groups. Changing the component names, the size form or the layout hook in one of them without the others breaks that page's split."
+  },
+  "applicability": "Every dashboard panel group rendered with react-resizable-panels: the File Viewer outer group, its DualPane, the change-set workspace, the Knowledge tree group and its document group, and the notes rail group.",
+  "conditions": [
+    "Each group renders the v4 Group, Panel and Separator components and names its orientation.",
+    "Panel sizes are percentages of their group.",
+    "Each group persists its own layout through useDefaultLayout with onlySaveAfterUserInteractions; a user separator drag is persisted and restored on the next mount."
+  ],
+  "exclusions": [
+    "Sidebar visibility and the drag-to-hide reconciliation, which the shared toggle records own.",
+    "A visual redesign or a numeric width policy beyond the percentage form."
+  ],
+  "id": "INV-7WZB6F",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "Focused Vitest 17 files / 166 tests; real-browser splits verified for File Viewer, change-set, Knowledge and notes; role-reports/worker/74fc1f5d-8fc0-5f3f-b9fe-a24955e01696/role-launch/expanded-evidence-A2.md#real-browser-evidence"
+      ],
+      "path": "261125-DEP-L14-curator-pass-1"
+    },
+    "handoffEntry": "DEP-R13@v1 §2",
+    "leaf": "261125-DEP-L14",
+    "task": "261125-DEP"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Every dashboard panel group renders through the v4 Group/Panel/Separator components with orientation and percentage sizes, and a user separator drag is persisted and restored.",
+  "supersedes": [],
+  "title": "Dashboard panel groups use the react-resizable-panels v4 contract",
+  "writer": {
+    "at": "2026-11-29T14:18:31+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L14",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "364fa7f8-447b-587c-be17-0fe67556476b",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

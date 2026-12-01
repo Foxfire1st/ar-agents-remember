@@ -116,36 +116,19 @@
         {
           "anchor": {
             "blob": "71deb153ab6a3e0cfbd99be6c23ec127f12d2bf2",
-            "content": "sha256:02feb35c1294317d50604efd642515477bc0a270513f09507d7ad8034b71224b",
+            "content": "sha256:08e867468f7046e6162e8636fd4a289b83d7ad4f4e323b8b8625abd2a1862105",
             "locator": {
-              "end": 150,
-              "kind": "line_range",
-              "start": 104
+              "kind": "file"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "d6c1e1c987e94ba2e07c90e56183a129fc848e18",
-            "content": "sha256:6acfaafe853ee3d7d11f041812ad78f55a3946405d31d84f5cca8d1db65194a8",
+            "blob": "69ea0bde5e999474770d3f140a2db859c7bfcfb6",
+            "content": "sha256:45c398f0a31c06b04d04e6cb5121c1010bda690dcfeac91d7bcc9ea6f347ed63",
             "locator": {
-              "end": 104,
-              "kind": "line_range",
-              "start": 96
-            },
-            "path": "mcp/src/agents_remember/cli/role_registry_recovery.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "d6c1e1c987e94ba2e07c90e56183a129fc848e18",
-            "content": "sha256:0a0d26b83e510678ae21568ddb1986bc2bd1366f33591e830c31a4288e0245d9",
-            "locator": {
-              "end": 181,
-              "kind": "line_range",
-              "start": 174
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/cli/role_registry_recovery.py"
           },

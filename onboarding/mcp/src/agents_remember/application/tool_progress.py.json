@@ -1,0 +1,120 @@
+{
+  "path": "mcp/src/agents_remember/application/tool_progress.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "998a11024e7943a83d3bc6828594576c5dfeb374",
+        "content": "sha256:81290a3b896257b9c1632162c3337c631dc9ad76c823c598cf9b58513f34cc1e",
+        "locator": {
+          "kind": "symbol",
+          "name": "CallProgress"
+        }
+      },
+      "id": "RLZ-6V62KT",
+      "invariant": "INV-Z1KBDN",
+      "origin": {
+        "handoffEntry": "DEP-R05b@v1 progress-advisory",
+        "leaf": "261125-DEP-L10"
+      },
+      "rationale": "Owns the per-call phase ledger: named scopes open and close under one lock, keep start order, and expose the completed durations.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "998a11024e7943a83d3bc6828594576c5dfeb374",
+        "content": "sha256:93b6697181f8e340ed34e54680b5039cf55a215a8d38a34cc55391972b68ef39",
+        "locator": {
+          "kind": "symbol",
+          "name": "report_tool_progress"
+        }
+      },
+      "id": "RLZ-9FES5Z",
+      "invariant": "INV-Z1KBDN",
+      "origin": {
+        "handoffEntry": "DEP-R05b@v1 progress-advisory",
+        "leaf": "261125-DEP-L10"
+      },
+      "rationale": "Delivers each announcement through the bound sender and contains every sender failure, so progress never reaches the caller's answer.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "The per-call collector records named phase scopes and their elapsed milliseconds in start order.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "998a11024e7943a83d3bc6828594576c5dfeb374",
+            "content": "sha256:81290a3b896257b9c1632162c3337c631dc9ad76c823c598cf9b58513f34cc1e",
+            "locator": {
+              "kind": "symbol",
+              "name": "CallProgress"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "998a11024e7943a83d3bc6828594576c5dfeb374",
+            "content": "sha256:7ed51c605eb9fab13bd85e6bb832c46acea0f5a0957491eb76efb0d9e0d703fb",
+            "locator": {
+              "end": 92,
+              "kind": "line_range",
+              "start": 29
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "Phase announcements are a no-op without a bound sender, and a sender failure never escapes.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "998a11024e7943a83d3bc6828594576c5dfeb374",
+            "content": "sha256:93b6697181f8e340ed34e54680b5039cf55a215a8d38a34cc55391972b68ef39",
+            "locator": {
+              "kind": "symbol",
+              "name": "report_tool_progress"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "The context manager and transition helpers are the application-facing phase API.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "998a11024e7943a83d3bc6828594576c5dfeb374",
+            "content": "sha256:f46011058268f58d2aaa4e94d78b4b1a7f3ddf5ce3542412e67673bf57f5fb2c",
+            "locator": {
+              "kind": "symbol",
+              "name": "phase"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "The collector and sender live in context variables, so a copied worker context shares them.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "998a11024e7943a83d3bc6828594576c5dfeb374",
+            "content": "sha256:f1eb7e4627220b9146cb4858bb48080cdee626748af63bca744610ac67ea0695",
+            "locator": {
+              "kind": "symbol",
+              "name": "_SENDER"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -124,15 +124,12 @@ No configured live documentation source was available for this pass.
 
 ### Repo-Internal References
 
-- The module's statement of every target's identity source, the trust line, the confinement and the accepted window. [1]
 
 - The report file, the reason, and the two tables that make a file a knowledge dataset. [2]
 
-- The report, and holding a generation's pin and snapshots with the reason. [3]
 
 - The composition-bound port implementation. [4]
 
-- The whole hook: review refs by directory name, own retained-code refs, generations, copies, the report. [5]
 
 - Receipt writes refuse paths outside the task. [6]
 
@@ -166,6 +163,10 @@ No cross-repo boundary is crossed by this file.
 - Code-pin history is persisted before releasing the retained pin. [18]
 - Verified snapshot unlink precedes snapshot history, leaving a static failure window. [19]
 
-- The current implementation adds the environment and explainer-artifact classes, pending-retirement preservation and explicit explainer-root confinement. [21]
 
 - Retired at the fifth freeze d59c3493: mcp/src/agents_remember/application/review_artifact_cleanup.py::_delete_frames - the bytes it recorded now occur 2 times in the file, so no single home can be named and it is not given to the likelier one. Retired means the anchor no longer stands, not that the cited subject was deleted.
+
+- The module's statement of every target's identity source, the trust line, the confinement and the accepted window. [1]
+- The report, and holding a generation's pin and snapshots with the reason. [3]
+- The whole hook: review refs by directory name, own retained-code refs, generations, copies, the report. [5]
+- The current implementation adds the environment and explainer-artifact classes, pending-retirement preservation and explicit explainer-root confinement. [21]

@@ -3,7 +3,26 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "eb15c8f953dacb85aa2b7a13e76144c934012484",
+        "blob": "20078f241e9ec6ea02bb21b906856194ebd021cd",
+        "content": "sha256:b71c4873180a0a4b9c4e86169b0f1280978a3c06041f20bd6eacac9ef0c8b1bc",
+        "locator": {
+          "end": 91,
+          "kind": "line_range",
+          "start": 60
+        }
+      },
+      "id": "RLZ-4KCX7M",
+      "invariant": "INV-8SQBRK",
+      "origin": {
+        "handoffEntry": "DEP-R21@v1 RULE 4 — Playwright version from the dashboard lock",
+        "leaf": "261125-DEP-L22"
+      },
+      "rationale": "Defines the package name and generated-lock path, derives PLAYWRIGHT_VERSION at import, and refuses a missing, unreadable or versionless lock with the remedy.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "20078f241e9ec6ea02bb21b906856194ebd021cd",
         "content": "sha256:3a5f86705e1c150d5e01f1954d43d82c4f5e24102cb336eb501443758c442ed6",
         "locator": {
           "kind": "symbol",
@@ -21,8 +40,8 @@
     },
     {
       "anchor": {
-        "blob": "eb15c8f953dacb85aa2b7a13e76144c934012484",
-        "content": "sha256:9475a4654574104d3c9dd1c00970a25ef120a7575736f616e76af52c67c97cf5",
+        "blob": "20078f241e9ec6ea02bb21b906856194ebd021cd",
+        "content": "sha256:b863ec187de327c6839316e12411875b42efdd9d3a2b24410880d3ec5777f72c",
         "locator": {
           "kind": "symbol",
           "name": "run_bounded"
@@ -39,7 +58,7 @@
     },
     {
       "anchor": {
-        "blob": "eb15c8f953dacb85aa2b7a13e76144c934012484",
+        "blob": "20078f241e9ec6ea02bb21b906856194ebd021cd",
         "content": "sha256:23afc4198ab9c4c91be9cb0cb51f084c072bfde09d08a731d332feb33914d482",
         "locator": {
           "kind": "symbol",
@@ -57,7 +76,7 @@
     },
     {
       "anchor": {
-        "blob": "eb15c8f953dacb85aa2b7a13e76144c934012484",
+        "blob": "20078f241e9ec6ea02bb21b906856194ebd021cd",
         "content": "sha256:8ba37e124a9dda0b7ff3b5c8d5c2452400b850ae740c925dfd1da6a0cf566f18",
         "locator": {
           "kind": "symbol",
@@ -75,8 +94,8 @@
     },
     {
       "anchor": {
-        "blob": "eb15c8f953dacb85aa2b7a13e76144c934012484",
-        "content": "sha256:c9918bbb2b4f371ee2e295df581f362b6e18a4ab351f4047d7b8918cc7aca4d2",
+        "blob": "20078f241e9ec6ea02bb21b906856194ebd021cd",
+        "content": "sha256:f84e5d2aad249dc83a6caf432aa0ff845156b2a506de4fefe64ce93cc4b95d7a",
         "locator": {
           "kind": "symbol",
           "name": "PLAYWRIGHT_VERSION"
@@ -88,7 +107,7 @@
         "handoffEntry": "L1-B05",
         "leaf": "261112-BUG-L1"
       },
-      "rationale": "the version the fetch pins and the checkout pins, so both name one pair",
+      "rationale": "the version the fetch pins is read from the generated lock that carries the checkout's pin, so both name one pair",
       "role": "primary-authority"
     }
   ],
@@ -98,7 +117,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "eb15c8f953dacb85aa2b7a13e76144c934012484",
+            "blob": "20078f241e9ec6ea02bb21b906856194ebd021cd",
             "content": "sha256:5956f23e99efca1890ad3b186aa9e92e191e3e8519023928769f40fbdca25aa2",
             "locator": {
               "kind": "symbol",
@@ -114,7 +133,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "eb15c8f953dacb85aa2b7a13e76144c934012484",
+            "blob": "20078f241e9ec6ea02bb21b906856194ebd021cd",
             "content": "sha256:f881223e0f8a1a84c0b07ed3f0aa3593b1f704806b3415814f38fd3509820628",
             "locator": {
               "kind": "symbol",
@@ -126,15 +145,14 @@
       ]
     },
     "3": {
-      "note": "The fetch runs the product's own Node and npm and refuses by name when that Node is not installed.",
+      "note": "The fetch runs the product's own Node and npm and refuses by name when that Node is not installed.\n\nAnchor: `_product_runtime`",
       "targets": [
         {
           "anchor": {
-            "blob": "eb15c8f953dacb85aa2b7a13e76144c934012484",
-            "content": "sha256:ba6b620e1e0b2180592798c5e5d3108ef36dbef6dc0b747277ea3dae73565a50",
+            "blob": "20078f241e9ec6ea02bb21b906856194ebd021cd",
+            "content": "sha256:9e75496c406c3ac227b88ed75ed9c7f7223a3b4cbcaf421c573e5f0887ae4404",
             "locator": {
-              "kind": "symbol",
-              "name": "_product_runtime"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -146,12 +164,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "eb15c8f953dacb85aa2b7a13e76144c934012484",
+            "blob": "20078f241e9ec6ea02bb21b906856194ebd021cd",
             "content": "sha256:27aa487d106d2285d823c65e7b55d18bfcaa7b1e06cb48a1dbdcddae599f0e85",
             "locator": {
-              "end": 459,
+              "end": 487,
               "kind": "line_range",
-              "start": 450
+              "start": 478
             }
           },
           "kind": "code"
@@ -163,7 +181,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "eb15c8f953dacb85aa2b7a13e76144c934012484",
+            "blob": "20078f241e9ec6ea02bb21b906856194ebd021cd",
             "content": "sha256:8ba37e124a9dda0b7ff3b5c8d5c2452400b850ae740c925dfd1da6a0cf566f18",
             "locator": {
               "kind": "symbol",
@@ -175,12 +193,12 @@
       ]
     },
     "6": {
-      "note": "One Playwright version is the pin the checkout lock and the fetch share.",
+      "note": "One Playwright version is the pin the checkout lock and the fetch share: the generated lock carries it and the module reads it.",
       "targets": [
         {
           "anchor": {
-            "blob": "eb15c8f953dacb85aa2b7a13e76144c934012484",
-            "content": "sha256:c9918bbb2b4f371ee2e295df581f362b6e18a4ab351f4047d7b8918cc7aca4d2",
+            "blob": "20078f241e9ec6ea02bb21b906856194ebd021cd",
+            "content": "sha256:f84e5d2aad249dc83a6caf432aa0ff845156b2a506de4fefe64ce93cc4b95d7a",
             "locator": {
               "kind": "symbol",
               "name": "PLAYWRIGHT_VERSION"
@@ -191,16 +209,46 @@
       ]
     },
     "7": {
-      "note": "The fetch's child runs bounded in the canvas tier, and a missing or timed-out child is an answer.",
+      "note": "The fetch's child runs bounded in the canvas tier, and a missing or timed-out child is an answer.\n\nAnchor: `run_bounded`",
       "targets": [
         {
           "anchor": {
-            "blob": "eb15c8f953dacb85aa2b7a13e76144c934012484",
-            "content": "sha256:9475a4654574104d3c9dd1c00970a25ef120a7575736f616e76af52c67c97cf5",
+            "blob": "20078f241e9ec6ea02bb21b906856194ebd021cd",
+            "content": "sha256:9e75496c406c3ac227b88ed75ed9c7f7223a3b4cbcaf421c573e5f0887ae4404",
             "locator": {
-              "kind": "symbol",
-              "name": "run_bounded"
+              "kind": "file"
             }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "8": {
+      "note": "The carrier guard and the fast hook's generated-lock check enforce the one source.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c945c8986765eafcfc1bac4ad827601f038a2673",
+            "content": "sha256:9b007f80038b63bb92d287e4ac1705665919970ff417e5f0f7ce94e22acdd36c",
+            "locator": {
+              "end": 305,
+              "kind": "line_range",
+              "start": 242
+            },
+            "path": "mcp/tests/test_agents_remember_quality.py"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "83630576dc31af97ed2ad92b73336ea24b484717",
+            "content": "sha256:29935965fe7cb8aeeb45d80156c3abb2dc2597082d66f14064f81085bc69db50",
+            "locator": {
+              "end": 214,
+              "kind": "line_range",
+              "start": 214
+            },
+            "path": ".githooks/_gate.sh"
           },
           "kind": "code"
         }

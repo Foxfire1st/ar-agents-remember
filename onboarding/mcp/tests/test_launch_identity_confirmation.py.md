@@ -32,7 +32,9 @@ Unittest suite verifying launch-time binding confirmation, single retry under th
 
 - Absent `/proc` confirms by identity only (`proc-unavailable`) and lazy `claude` skips Step 2 confirmation in one `agent-create` call. [3]
 
-- Held seats create and confirm on first message (or re-confirm legacy pre-created seats) with `skipToolServerWait=True`, return live `recipientAgentId` and `bindingConfirmation` (including on single retry and skipped confirmation), and archive both on double failure. [4]
 - Real `paseo_bridge.mjs` skips `TOOL_SERVER_START_MS` when `skipToolServerWait=True`, and `role_message` and `sender_line` derive sender strictly from `AgentBinding`. [5]
 
 - A held seat whose receipt an earlier build saved with the plain module or a foreign command, and no plan, reopens on a retried confirmation, and its receipt then names that command with `plannedServing` `own server`, or `unknown` with `UNKNOWN_COMMAND_REASON`. [9]
+
+- Foreign binding on attempt 1 archives attempt 1 and retries once under the same `requestId` (`:retry-1`); double failure refuses HTTP 502 with zero live seats. [1]
+- Held seats create and confirm on first message (or re-confirm legacy pre-created seats) with `skipToolServerWait=True`, return live `recipientAgentId` and `bindingConfirmation` (including on single retry and skipped confirmation), and archive both on double failure. [4]

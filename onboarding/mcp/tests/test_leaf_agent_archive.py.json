@@ -3,8 +3,8 @@
   "proves": [
     {
       "anchor": {
-        "blob": "d45481196970c14ff574fd9178480857b289aa6e",
-        "content": "sha256:c2006597e56dbf6313127b89ab413861c216466a8038e8439a958072b4b80fea",
+        "blob": "91cb81c561e1be11203564103c28a1cb1f1f8607",
+        "content": "sha256:e0a65c749b298b6ad30c9bea2899f7d71d0843e065e05b0faa4b8582640bf13e",
         "locator": {
           "kind": "symbol",
           "name": "LeafAgentArchiveTests.test_cleanup_blocks_on_owed_in_group_seat"
@@ -20,8 +20,8 @@
     },
     {
       "anchor": {
-        "blob": "d45481196970c14ff574fd9178480857b289aa6e",
-        "content": "sha256:0bcc778792cd16dd2251fb29ae28cc8bcbe4f559357fdb7d21f7344706eda4b7",
+        "blob": "91cb81c561e1be11203564103c28a1cb1f1f8607",
+        "content": "sha256:5ff887bda2efce0e0355743c8bee9c0d98ddcdf03f28864a2a2cb3127f3643fc",
         "locator": {
           "kind": "symbol",
           "name": "test_stale_publication_keeps_archive_and_only_exact_leaf_mark_refuses"
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "d45481196970c14ff574fd9178480857b289aa6e",
+        "blob": "91cb81c561e1be11203564103c28a1cb1f1f8607",
         "content": "sha256:03ae80f4d0130180ac0d422b7e0c82d4c906a2915bc90ae984f3c9727b52a806",
         "locator": {
           "kind": "symbol",
@@ -54,8 +54,8 @@
     },
     {
       "anchor": {
-        "blob": "d45481196970c14ff574fd9178480857b289aa6e",
-        "content": "sha256:2901bb886fe0d0199f2237eec1e56a468ab9c46906c634b49cb5869916cfd9ff",
+        "blob": "91cb81c561e1be11203564103c28a1cb1f1f8607",
+        "content": "sha256:41c9f2a57491e5e32e8c88898e9f9bc16918f46178ac02c1be9d719a2fcaefa6",
         "locator": {
           "kind": "symbol",
           "name": "test_debt_write_failure_recovers_from_terminal_truth_after_restart"
@@ -71,8 +71,8 @@
     },
     {
       "anchor": {
-        "blob": "d45481196970c14ff574fd9178480857b289aa6e",
-        "content": "sha256:ac69d4d1986a4994607373a71b844487bdf4454beb310733145069edfa15ca81",
+        "blob": "91cb81c561e1be11203564103c28a1cb1f1f8607",
+        "content": "sha256:52df2d7c18423df3b7dad62f64131399e68fe01bc84a53d3e42e401a94925de0",
         "locator": {
           "kind": "symbol",
           "name": "test_repeated_finalize_reports_archive_outcomes_without_changing_task_again"
@@ -88,8 +88,8 @@
     },
     {
       "anchor": {
-        "blob": "d45481196970c14ff574fd9178480857b289aa6e",
-        "content": "sha256:b0130c48fddbfe3e1e7ecb1282c5f4538457f6608479a33755a8e613746769cf",
+        "blob": "91cb81c561e1be11203564103c28a1cb1f1f8607",
+        "content": "sha256:90b3703de4536d29fb26e517758f05ac04fa9576ff7b0964db781efd4b0eac22",
         "locator": {
           "kind": "symbol",
           "name": "test_marked_same_request_replay_refuses_without_creation_and_keeps_debt"
@@ -105,8 +105,8 @@
     },
     {
       "anchor": {
-        "blob": "d45481196970c14ff574fd9178480857b289aa6e",
-        "content": "sha256:4d609813914fdfa84a594e30d39df37ae2ab2a76a117c6465347018347e10808",
+        "blob": "91cb81c561e1be11203564103c28a1cb1f1f8607",
+        "content": "sha256:39415e7bf4b1d036ba5c38822dbb9a6bbe984e63c2ed6bd132960de478045cf6",
         "locator": {
           "kind": "symbol",
           "name": "test_current_history_retry_and_other_selections_preserve_every_artifact"
@@ -122,7 +122,7 @@
     },
     {
       "anchor": {
-        "blob": "d45481196970c14ff574fd9178480857b289aa6e",
+        "blob": "91cb81c561e1be11203564103c28a1cb1f1f8607",
         "content": "sha256:5d1dbbfb6b7267c32509550fd1de7d2aa75443b7f008cf391a4607c75ab3ae61",
         "locator": {
           "kind": "symbol",
@@ -139,8 +139,8 @@
     },
     {
       "anchor": {
-        "blob": "d45481196970c14ff574fd9178480857b289aa6e",
-        "content": "sha256:8e153538962107e06018680998f683661070ac76e15b5a6e1edd4cb76adc84d6",
+        "blob": "91cb81c561e1be11203564103c28a1cb1f1f8607",
+        "content": "sha256:23ca13c0f5455deb4fea220df30ffdd67e697b6251a176bd9efed95c255f63b8",
         "locator": {
           "kind": "symbol",
           "name": "test_empty_unreadable_and_conflicting_records_are_named_without_host_calls"
@@ -156,7 +156,7 @@
     },
     {
       "anchor": {
-        "blob": "d45481196970c14ff574fd9178480857b289aa6e",
+        "blob": "91cb81c561e1be11203564103c28a1cb1f1f8607",
         "content": "sha256:18d2ce8a3fcb641a2a66fd339db8f4ab84ad824861caefdbd6341035b82ca697",
         "locator": {
           "kind": "symbol",
@@ -173,7 +173,7 @@
     },
     {
       "anchor": {
-        "blob": "d45481196970c14ff574fd9178480857b289aa6e",
+        "blob": "91cb81c561e1be11203564103c28a1cb1f1f8607",
         "content": "sha256:18d2ce8a3fcb641a2a66fd339db8f4ab84ad824861caefdbd6341035b82ca697",
         "locator": {
           "kind": "symbol",
@@ -190,8 +190,8 @@
     },
     {
       "anchor": {
-        "blob": "d45481196970c14ff574fd9178480857b289aa6e",
-        "content": "sha256:8e153538962107e06018680998f683661070ac76e15b5a6e1edd4cb76adc84d6",
+        "blob": "91cb81c561e1be11203564103c28a1cb1f1f8607",
+        "content": "sha256:23ca13c0f5455deb4fea220df30ffdd67e697b6251a176bd9efed95c255f63b8",
         "locator": {
           "kind": "symbol",
           "name": "test_empty_unreadable_and_conflicting_records_are_named_without_host_calls"
@@ -207,7 +207,7 @@
     },
     {
       "anchor": {
-        "blob": "d45481196970c14ff574fd9178480857b289aa6e",
+        "blob": "91cb81c561e1be11203564103c28a1cb1f1f8607",
         "content": "sha256:4333de86cf9693058c2657998fbee708304fc3c97a1be2b42faf3ea31d5897e8",
         "locator": {
           "kind": "symbol",
@@ -224,8 +224,8 @@
     },
     {
       "anchor": {
-        "blob": "d45481196970c14ff574fd9178480857b289aa6e",
-        "content": "sha256:cee50f53233cb103ee53b83c0907fa26698eab2368d32191a50e0c89dc60331f",
+        "blob": "91cb81c561e1be11203564103c28a1cb1f1f8607",
+        "content": "sha256:319bc4f8dd1fc0c40be087e2896cb65e61931604deaedb701b040f322fb4d6f4",
         "locator": {
           "kind": "symbol",
           "name": "test_terminal_mark_covers_other_prepared_roles_before_host_calls"
@@ -241,7 +241,7 @@
     },
     {
       "anchor": {
-        "blob": "d45481196970c14ff574fd9178480857b289aa6e",
+        "blob": "91cb81c561e1be11203564103c28a1cb1f1f8607",
         "content": "sha256:d90f35bd5cdd3d75b73f82f2fbe97a1659ab14058d57c11913767035712c5c5f",
         "locator": {
           "kind": "symbol",
@@ -258,8 +258,8 @@
     },
     {
       "anchor": {
-        "blob": "d45481196970c14ff574fd9178480857b289aa6e",
-        "content": "sha256:4d609813914fdfa84a594e30d39df37ae2ab2a76a117c6465347018347e10808",
+        "blob": "91cb81c561e1be11203564103c28a1cb1f1f8607",
+        "content": "sha256:39415e7bf4b1d036ba5c38822dbb9a6bbe984e63c2ed6bd132960de478045cf6",
         "locator": {
           "kind": "symbol",
           "name": "test_current_history_retry_and_other_selections_preserve_every_artifact"
@@ -275,8 +275,8 @@
     },
     {
       "anchor": {
-        "blob": "d45481196970c14ff574fd9178480857b289aa6e",
-        "content": "sha256:0bcc778792cd16dd2251fb29ae28cc8bcbe4f559357fdb7d21f7344706eda4b7",
+        "blob": "91cb81c561e1be11203564103c28a1cb1f1f8607",
+        "content": "sha256:5ff887bda2efce0e0355743c8bee9c0d98ddcdf03f28864a2a2cb3127f3643fc",
         "locator": {
           "kind": "symbol",
           "name": "test_stale_publication_keeps_archive_and_only_exact_leaf_mark_refuses"
@@ -292,7 +292,7 @@
     },
     {
       "anchor": {
-        "blob": "d45481196970c14ff574fd9178480857b289aa6e",
+        "blob": "91cb81c561e1be11203564103c28a1cb1f1f8607",
         "content": "sha256:5d1dbbfb6b7267c32509550fd1de7d2aa75443b7f008cf391a4607c75ab3ae61",
         "locator": {
           "kind": "symbol",
@@ -309,8 +309,8 @@
     },
     {
       "anchor": {
-        "blob": "d45481196970c14ff574fd9178480857b289aa6e",
-        "content": "sha256:a880c0177a240d2896820f228da1fb7c994f78f6cff1e7cedad523c464e8a444",
+        "blob": "91cb81c561e1be11203564103c28a1cb1f1f8607",
+        "content": "sha256:301783698c35626928e794f2f907fafefca79d6cc18db8e8cf9a72d0ec821f90",
         "locator": {
           "kind": "symbol",
           "name": "test_the_dashboard_s_own_loop_archives_terminal_debt_without_a_person_calling_recovery"
@@ -326,8 +326,8 @@
     },
     {
       "anchor": {
-        "blob": "d45481196970c14ff574fd9178480857b289aa6e",
-        "content": "sha256:be1f8cd8a5ed11c91fe99e39ba7a0326e9520a488daa4bb66e8e3a0d45d93e20",
+        "blob": "91cb81c561e1be11203564103c28a1cb1f1f8607",
+        "content": "sha256:1d38d597a296ac630d034aab15b4e1b6b49186bfec78fedfa37010374ac32f64",
         "locator": {
           "kind": "symbol",
           "name": "test_host_budget_and_receipt_settlement_stay_bounded_at_two_scales"
@@ -343,8 +343,8 @@
     },
     {
       "anchor": {
-        "blob": "d45481196970c14ff574fd9178480857b289aa6e",
-        "content": "sha256:b0130c48fddbfe3e1e7ecb1282c5f4538457f6608479a33755a8e613746769cf",
+        "blob": "91cb81c561e1be11203564103c28a1cb1f1f8607",
+        "content": "sha256:90b3703de4536d29fb26e517758f05ac04fa9576ff7b0964db781efd4b0eac22",
         "locator": {
           "kind": "symbol",
           "name": "test_marked_same_request_replay_refuses_without_creation_and_keeps_debt"
@@ -360,8 +360,8 @@
     },
     {
       "anchor": {
-        "blob": "d45481196970c14ff574fd9178480857b289aa6e",
-        "content": "sha256:aefb84456fcb89d52f52aa0a2b6f1f255edee581fff37a129e9c4c5fe755d3c8",
+        "blob": "91cb81c561e1be11203564103c28a1cb1f1f8607",
+        "content": "sha256:b1e0599446957b0fa8efe5b833ab7490fe2cc097f6a48f888b82d55bedb95ac1",
         "locator": {
           "kind": "symbol",
           "name": "test_predecessor_debt_survives_host_failure_and_automatic_recovery_advances_it"
@@ -377,8 +377,8 @@
     },
     {
       "anchor": {
-        "blob": "d45481196970c14ff574fd9178480857b289aa6e",
-        "content": "sha256:f818a4e17b312da48ddb8bfe6db8e7be027a34a8b6a671e1be912ffe3d2b64e6",
+        "blob": "91cb81c561e1be11203564103c28a1cb1f1f8607",
+        "content": "sha256:c0526ab0d33179728acca8f8d7352a4478734141e3da57b5f75e0c2c76a0d4c4",
         "locator": {
           "kind": "symbol",
           "name": "LeafAgentArchiveTests.test_cleanup_preview_reports_persisted_archive_debt_without_writing"
@@ -394,8 +394,8 @@
     },
     {
       "anchor": {
-        "blob": "d45481196970c14ff574fd9178480857b289aa6e",
-        "content": "sha256:4d609813914fdfa84a594e30d39df37ae2ab2a76a117c6465347018347e10808",
+        "blob": "91cb81c561e1be11203564103c28a1cb1f1f8607",
+        "content": "sha256:39415e7bf4b1d036ba5c38822dbb9a6bbe984e63c2ed6bd132960de478045cf6",
         "locator": {
           "kind": "symbol",
           "name": "test_current_history_retry_and_other_selections_preserve_every_artifact"
@@ -417,7 +417,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d45481196970c14ff574fd9178480857b289aa6e",
+            "blob": "91cb81c561e1be11203564103c28a1cb1f1f8607",
             "content": "sha256:18d2ce8a3fcb641a2a66fd339db8f4ab84ad824861caefdbd6341035b82ca697",
             "locator": {
               "kind": "symbol",
@@ -429,15 +429,14 @@
       ]
     },
     "10": {
-      "note": "Host budget and receipt settlement stay bounded at two scales.",
+      "note": "Host budget and receipt settlement stay bounded at two scales.\n\nAnchor: `test_host_budget_and_receipt_settlement_stay_bounded_at_two_scales`",
       "targets": [
         {
           "anchor": {
-            "blob": "d45481196970c14ff574fd9178480857b289aa6e",
-            "content": "sha256:be1f8cd8a5ed11c91fe99e39ba7a0326e9520a488daa4bb66e8e3a0d45d93e20",
+            "blob": "91cb81c561e1be11203564103c28a1cb1f1f8607",
+            "content": "sha256:17ab6d480f07fffb796f832288446cad53b372eeed5e08a5a9c096157eff054f",
             "locator": {
-              "kind": "symbol",
-              "name": "test_host_budget_and_receipt_settlement_stay_bounded_at_two_scales"
+              "kind": "file"
             }
           },
           "kind": "test"
@@ -449,7 +448,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d45481196970c14ff574fd9178480857b289aa6e",
+            "blob": "91cb81c561e1be11203564103c28a1cb1f1f8607",
             "content": "sha256:79bbc786fb190c5a766e26a73f1a0d3f34583fa8ff0b96d36573f536c3c2c3e9",
             "locator": {
               "kind": "symbol",
@@ -465,7 +464,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d45481196970c14ff574fd9178480857b289aa6e",
+            "blob": "91cb81c561e1be11203564103c28a1cb1f1f8607",
             "content": "sha256:d4283f274198660d3720edde7a76e684c2c80d0941a458948ba4781ceed20c78",
             "locator": {
               "kind": "symbol",
@@ -477,15 +476,14 @@
       ]
     },
     "13": {
-      "note": "A repeated finalize reports outcomes without changing the task again.",
+      "note": "A repeated finalize reports outcomes without changing the task again.\n\nAnchor: `test_repeated_finalize_reports_archive_outcomes_without_changing_task_again`",
       "targets": [
         {
           "anchor": {
-            "blob": "d45481196970c14ff574fd9178480857b289aa6e",
-            "content": "sha256:ac69d4d1986a4994607373a71b844487bdf4454beb310733145069edfa15ca81",
+            "blob": "91cb81c561e1be11203564103c28a1cb1f1f8607",
+            "content": "sha256:17ab6d480f07fffb796f832288446cad53b372eeed5e08a5a9c096157eff054f",
             "locator": {
-              "kind": "symbol",
-              "name": "test_repeated_finalize_reports_archive_outcomes_without_changing_task_again"
+              "kind": "file"
             }
           },
           "kind": "test"
@@ -497,7 +495,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d45481196970c14ff574fd9178480857b289aa6e",
+            "blob": "91cb81c561e1be11203564103c28a1cb1f1f8607",
             "content": "sha256:5d1dbbfb6b7267c32509550fd1de7d2aa75443b7f008cf391a4607c75ab3ae61",
             "locator": {
               "kind": "symbol",
@@ -513,7 +511,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d45481196970c14ff574fd9178480857b289aa6e",
+            "blob": "91cb81c561e1be11203564103c28a1cb1f1f8607",
             "content": "sha256:543fb4aa5de77e5a8f8d0cf62dc0d18b01eaf13aa3077cfb8fcf8467bd4d6492",
             "locator": {
               "kind": "symbol",
@@ -525,15 +523,14 @@
       ]
     },
     "2": {
-      "note": "Same-request replay of a marked receipt refuses without creation and keeps debt.",
+      "note": "Same-request replay of a marked receipt refuses without creation and keeps debt.\n\nAnchor: `test_marked_same_request_replay_refuses_without_creation_and_keeps_debt`",
       "targets": [
         {
           "anchor": {
-            "blob": "d45481196970c14ff574fd9178480857b289aa6e",
-            "content": "sha256:b0130c48fddbfe3e1e7ecb1282c5f4538457f6608479a33755a8e613746769cf",
+            "blob": "91cb81c561e1be11203564103c28a1cb1f1f8607",
+            "content": "sha256:17ab6d480f07fffb796f832288446cad53b372eeed5e08a5a9c096157eff054f",
             "locator": {
-              "kind": "symbol",
-              "name": "test_marked_same_request_replay_refuses_without_creation_and_keeps_debt"
+              "kind": "file"
             }
           },
           "kind": "test"
@@ -541,15 +538,14 @@
       ]
     },
     "3": {
-      "note": "The mark covers other prepared roles before host calls.",
+      "note": "The mark covers other prepared roles before host calls.\n\nAnchor: `test_terminal_mark_covers_other_prepared_roles_before_host_calls`",
       "targets": [
         {
           "anchor": {
-            "blob": "d45481196970c14ff574fd9178480857b289aa6e",
-            "content": "sha256:cee50f53233cb103ee53b83c0907fa26698eab2368d32191a50e0c89dc60331f",
+            "blob": "91cb81c561e1be11203564103c28a1cb1f1f8607",
+            "content": "sha256:17ab6d480f07fffb796f832288446cad53b372eeed5e08a5a9c096157eff054f",
             "locator": {
-              "kind": "symbol",
-              "name": "test_terminal_mark_covers_other_prepared_roles_before_host_calls"
+              "kind": "file"
             }
           },
           "kind": "test"
@@ -557,15 +553,14 @@
       ]
     },
     "4": {
-      "note": "Stale publication keeps the archive and only the exact leaf mark refuses.",
+      "note": "Stale publication keeps the archive and only the exact leaf mark refuses.\n\nAnchor: `test_stale_publication_keeps_archive_and_only_exact_leaf_mark_refuses`",
       "targets": [
         {
           "anchor": {
-            "blob": "d45481196970c14ff574fd9178480857b289aa6e",
-            "content": "sha256:0bcc778792cd16dd2251fb29ae28cc8bcbe4f559357fdb7d21f7344706eda4b7",
+            "blob": "91cb81c561e1be11203564103c28a1cb1f1f8607",
+            "content": "sha256:17ab6d480f07fffb796f832288446cad53b372eeed5e08a5a9c096157eff054f",
             "locator": {
-              "kind": "symbol",
-              "name": "test_stale_publication_keeps_archive_and_only_exact_leaf_mark_refuses"
+              "kind": "file"
             }
           },
           "kind": "test"
@@ -577,8 +572,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d45481196970c14ff574fd9178480857b289aa6e",
-            "content": "sha256:637d59333fc50539b3eddb47e36522a7154178243706b5a568fb66e5ceddc813",
+            "blob": "91cb81c561e1be11203564103c28a1cb1f1f8607",
+            "content": "sha256:17ab6d480f07fffb796f832288446cad53b372eeed5e08a5a9c096157eff054f",
             "locator": {
               "kind": "file"
             }
@@ -588,15 +583,14 @@
       ]
     },
     "6": {
-      "note": "Predecessor debt survives host failure and automatic recovery advances it.",
+      "note": "Predecessor debt survives host failure and automatic recovery advances it.\n\nAnchor: `test_predecessor_debt_survives_host_failure_and_automatic_recovery_advances_it`",
       "targets": [
         {
           "anchor": {
-            "blob": "d45481196970c14ff574fd9178480857b289aa6e",
-            "content": "sha256:aefb84456fcb89d52f52aa0a2b6f1f255edee581fff37a129e9c4c5fe755d3c8",
+            "blob": "91cb81c561e1be11203564103c28a1cb1f1f8607",
+            "content": "sha256:17ab6d480f07fffb796f832288446cad53b372eeed5e08a5a9c096157eff054f",
             "locator": {
-              "kind": "symbol",
-              "name": "test_predecessor_debt_survives_host_failure_and_automatic_recovery_advances_it"
+              "kind": "file"
             }
           },
           "kind": "test"
@@ -604,15 +598,14 @@
       ]
     },
     "7": {
-      "note": "Debt-write failure recovers from terminal truth after restart.",
+      "note": "Debt-write failure recovers from terminal truth after restart.\n\nAnchor: `test_debt_write_failure_recovers_from_terminal_truth_after_restart`",
       "targets": [
         {
           "anchor": {
-            "blob": "d45481196970c14ff574fd9178480857b289aa6e",
-            "content": "sha256:2901bb886fe0d0199f2237eec1e56a468ab9c46906c634b49cb5869916cfd9ff",
+            "blob": "91cb81c561e1be11203564103c28a1cb1f1f8607",
+            "content": "sha256:17ab6d480f07fffb796f832288446cad53b372eeed5e08a5a9c096157eff054f",
             "locator": {
-              "kind": "symbol",
-              "name": "test_debt_write_failure_recovers_from_terminal_truth_after_restart"
+              "kind": "file"
             }
           },
           "kind": "test"
@@ -620,15 +613,14 @@
       ]
     },
     "9": {
-      "note": "Empty, unreadable and conflicting records are named without host calls.",
+      "note": "Empty, unreadable and conflicting records are named without host calls.\n\nAnchor: `test_empty_unreadable_and_conflicting_records_are_named_without_host_calls`",
       "targets": [
         {
           "anchor": {
-            "blob": "d45481196970c14ff574fd9178480857b289aa6e",
-            "content": "sha256:8e153538962107e06018680998f683661070ac76e15b5a6e1edd4cb76adc84d6",
+            "blob": "91cb81c561e1be11203564103c28a1cb1f1f8607",
+            "content": "sha256:17ab6d480f07fffb796f832288446cad53b372eeed5e08a5a9c096157eff054f",
             "locator": {
-              "kind": "symbol",
-              "name": "test_empty_unreadable_and_conflicting_records_are_named_without_host_calls"
+              "kind": "file"
             }
           },
           "kind": "test"

@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "bcb96be79bb6b68f1e7cafe941d81bf2955783ee",
+        "blob": "27a71cc7beb3388d1b3a07d10bbfe3808c511261",
         "content": "sha256:c50e6ad9d6abafbca82e122a75cd53f3b0208eaa22e9750a946846e2e2c9eef5",
         "locator": {
           "kind": "symbol",
@@ -26,8 +26,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bcb96be79bb6b68f1e7cafe941d81bf2955783ee",
-            "content": "sha256:6d13215652f1c7dd828fe0b1bf7c76f36fabc8fd9db4cb277599b7a939fb5b8e",
+            "blob": "27a71cc7beb3388d1b3a07d10bbfe3808c511261",
+            "content": "sha256:9b9ba067b4372ae549e74796afd3b9dec4f27208fd4a25fea28ab70be1baaf1e",
             "locator": {
               "kind": "file"
             }
@@ -41,7 +41,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bcb96be79bb6b68f1e7cafe941d81bf2955783ee",
+            "blob": "27a71cc7beb3388d1b3a07d10bbfe3808c511261",
             "content": "sha256:a3cec849b5909e31137cc9ea6a8600e17bb4cfa542270a131e0badccfaef9c98",
             "locator": {
               "kind": "symbol",
@@ -57,7 +57,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "bcb96be79bb6b68f1e7cafe941d81bf2955783ee",
+            "blob": "27a71cc7beb3388d1b3a07d10bbfe3808c511261",
             "content": "sha256:a52358c1eb5f1eb0bb3f703df8528674d1aef81ee3dfd65ffb0aae988ac97c8f",
             "locator": {
               "kind": "symbol",
@@ -68,7 +68,7 @@
         },
         {
           "anchor": {
-            "blob": "bcb96be79bb6b68f1e7cafe941d81bf2955783ee",
+            "blob": "27a71cc7beb3388d1b3a07d10bbfe3808c511261",
             "content": "sha256:4dd45df5da028cd97a01a59786efaa30137486b75c4346732e8bc5911efdbed7",
             "locator": {
               "kind": "symbol",
@@ -76,6 +76,21 @@
             }
           },
           "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "The PNT sandbox support picks free ports and runs real child processes for its test modules.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "27a71cc7beb3388d1b3a07d10bbfe3808c511261",
+            "content": "sha256:9b9ba067b4372ae549e74796afd3b9dec4f27208fd4a25fea28ab70be1baaf1e",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
         }
       ]
     }

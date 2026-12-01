@@ -1,0 +1,48 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "The phase rows cross the call context, the log record and the response finalizer, and the named tests hold the row shape and the live sync durations."
+  },
+  "applicability": "Every tool call whose progress completed at least one named phase.",
+  "conditions": [
+    "Rows are ordered by phase start and hold only the phase name and elapsed milliseconds.",
+    "A call with no completed phase omits the field."
+  ],
+  "exclusions": [
+    "The inline tool answer carries no phase field."
+  ],
+  "id": "INV-MJD5ND",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "DEP-R05b-v1 and the leaf route verdict; the named tests hold the row shape and the live sync durations."
+      ],
+      "path": "261125-DEP-L10-curator-handoff.json"
+    },
+    "handoffEntry": "DEP-R05b@v1 phase-timings-in-log",
+    "leaf": "261125-DEP-L10",
+    "task": "261125-DEP"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "A completed or failed tool call's log record carries the ordered duration of every progress phase the call completed.",
+  "supersedes": [],
+  "title": "The tool call log carries ordered phase durations",
+  "writer": {
+    "at": "2026-11-28T19:25:55+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L10",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "0f531ec6-2e46-4ecf-8d7a-c0dbdd164d49",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

@@ -6,7 +6,7 @@
 
 ## Purpose
 
-Exercises report-publication confinement: an exported artifact outside the declared profile inventory refuses, nested legacy-directory symlinks cannot remove external reports, and generation symlinks cannot substitute external evidence. Profile-bound fixtures establish the artifact authority; this file no longer proves the old runtime-digest mutation matrix.
+Exercises report-publication confinement: an exported artifact outside the declared profile inventory refuses, except the narrow Coverage parallel-worker housekeeping siblings of a declared `coverage.data` artifact; nested legacy-directory symlinks cannot remove external reports, and generation symlinks cannot substitute external evidence. Profile-bound fixtures establish the artifact authority; this file no longer proves the old runtime-digest mutation matrix.
 
 ## Code Commentary
 
@@ -14,7 +14,9 @@ Exercises report-publication confinement: an exported artifact outside the decla
 
 The current evidence boundary is the source-listed behavior below. Earlier coverage claims in
 history describe prior populations and must not be used to recreate removed tests or claim they
-still run. The retained behavior and its fixture limits, described above, govern this card.
+still run. The retained behavior and its fixture limits, described above, govern this card. The
+Coverage parallel-worker allowance is not a wildcard: a malformed sibling and any artifact above
+its declared ceiling still refuse, and a timed-out pipeline is annotated in the causal report.
 
 ### Conventions
 
@@ -49,6 +51,10 @@ to removed methods are superseded by this current inventory.
 - Export cannot publish an artifact outside the profile inventory [1]
 
 - Nested legacy directory symlink cannot delete external reports [2]
+- Coverage parallel worker siblings of a declared coverage.data artifact are housekeeping, not inventory. [4]
+- The Coverage worker allowance is not a wildcard; a malformed sibling still refuses. [5]
+- A coverage.data artifact above its declared ceiling is still refused. [6]
+- A timed-out pipeline is annotated in the causal report with its exit code and failed step. [7]
 
 - Generation symlink cannot substitute external evidence [3]
 

@@ -12,8 +12,9 @@ Set start publishes role facts for opened seats and reserves deferred held recei
 
 ## Evidence
 
-- Held opener restores missing role facts before native `agent-create` and leaves the other seat reserved. [4]
 - One Manager call opens Worker on the host and reserves Reviewer and Curator as deferred held seats. [1]
 - A partial creation completes with the same set identities and deferred held seats intact. [2]
 
 - A set does not enlarge the existing role may-start matrix. [3]
+
+- Held opener restores missing role facts before native `agent-create` and leaves the other seat reserved. [4]

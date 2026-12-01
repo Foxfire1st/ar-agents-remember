@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "94f115b3692a1d775ccb4c815b452961df1606b9",
-    "commit": "2a7ee4d8a89ae6015421b5995d00a97fc8d7de66",
+    "codeTree": "dc5eba2c4e61d015fcfdd144700700120090bb20",
+    "commit": "5671b85ed6cde77fc481d9d9551670e5f23e05de",
     "role": "curator",
-    "statement": "docs/design/canvas-host.md stands unchanged at code 2a7ee4d8 (tree 94f115b3) and still holds: the canvas host, presenter and explainer routes and their guards are unchanged, as leaf 69 confirmed, and the explainer host's refusals and the recorded mode it cites hold in cli/paseo_explainer_host.py; it does not describe the explainer's tool server or its provenance record.",
-    "task": "261112-BUG-L14",
+    "statement": "Audited docs/design/canvas-host.md at the L12+L25 final candidate (code 5391f9b7 on 7d7c27e1): the explainer-authoring, settings_role_launch and explainer-seat-config-unapplied sentences still hold at the files they name, and its links stay on the same paths.",
+    "task": "261125-DEP-L25",
     "uncommitted": true
   },
   "document": "docs/design/canvas-host.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 14,
+  "revision": 15,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -71,7 +71,7 @@
       "path": "mcp/src/agents_remember/canvas/explainer_server.py"
     },
     {
-      "blob": "c0bda114f95657268a5d8cbd7d7e890caa10bd2f",
+      "blob": "487f9afa871958242080a39090bd721e91189b70",
       "kind": "file",
       "path": "mcp/src/agents_remember/serving/app.py"
     },
@@ -91,7 +91,7 @@
       "path": "mcp/src/agents_remember/cli/role_instructions.py"
     },
     {
-      "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
+      "blob": "a86442222c52e13a0982174361dab1556d583ffb",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_explainer_host.py"
     },
@@ -161,14 +161,17 @@
     }
   ],
   "writer": {
-    "at": "2026-12-01T04:46:27+01:00",
+    "at": "2026-12-01T13:18:52+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "claude",
-    "leaf": "261112-BUG-L14",
-    "model": "claude-opus-5-5",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L25",
+    "model": "opencode-go:deepseek-v4.1-flash",
     "role": "curator",
-    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
-    "task": "261112-BUG"
+    "seat": "16161359-23ca-4cdb-b152-fe8ac6cf40f7",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
   }
 }

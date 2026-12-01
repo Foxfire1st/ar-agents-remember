@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "3fbc466472ad969f11c207a3a8a45ca5d36009ba",
+        "blob": "351522539a7cadfa392a9316316a9870d161d625",
         "content": "sha256:1722d22b7eb7a4230a1f1caa8a2bbd3670687b1fd0913477826a363fd35a1464",
         "locator": {
           "kind": "symbol",
@@ -26,7 +26,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3fbc466472ad969f11c207a3a8a45ca5d36009ba",
+            "blob": "351522539a7cadfa392a9316316a9870d161d625",
             "content": "sha256:1722d22b7eb7a4230a1f1caa8a2bbd3670687b1fd0913477826a363fd35a1464",
             "locator": {
               "kind": "symbol",
@@ -38,15 +38,14 @@
       ]
     },
     "2": {
-      "note": "The single-path cases as they apply to the host modules.",
+      "note": "The single-path cases as they apply to the host modules.\n\nAnchor: `SinglePathTests`",
       "targets": [
         {
           "anchor": {
-            "blob": "3fbc466472ad969f11c207a3a8a45ca5d36009ba",
-            "content": "sha256:acb0c31f779456b25c85824a41f9a43e8f7a2f5c3bfdb52407982d304df9ce70",
+            "blob": "351522539a7cadfa392a9316316a9870d161d625",
+            "content": "sha256:af6ab85ea59bb48a578dfee0e1d83c094bec4c02f515d3cc566d79b900460a42",
             "locator": {
-              "kind": "symbol",
-              "name": "SinglePathTests"
+              "kind": "file"
             }
           },
           "kind": "test"
@@ -58,7 +57,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "286a6494dee7744b5b24a35d60ca29984769f138",
+            "blob": "a956e84f5f54db3affbfed061123c50c45224066",
             "content": "sha256:c0f96035095a6cafee6a525b8304484c3630e793efab340e18e7eb22a34b7dd6",
             "locator": {
               "end": 59,
@@ -76,7 +75,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3fbc466472ad969f11c207a3a8a45ca5d36009ba",
+            "blob": "351522539a7cadfa392a9316316a9870d161d625",
             "content": "sha256:764777268f10706986680e8c2d1f7545ffc5ca250585083ddcb938adab188703",
             "locator": {
               "end": 264,

@@ -26,6 +26,16 @@
         {
           "anchor": {
             "blob": "09457d7c9f56df389c27f22b74a9a73c780e0ec9",
+            "content": "sha256:36ee70302dd7dbf2bfef315f94f19d561448163c5ffa384cbafa3cb2796eb02c",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "09457d7c9f56df389c27f22b74a9a73c780e0ec9",
             "content": "sha256:084a1a6a28a31bf73b4d81d7f67c88e32f0f8a1571740dd4a2c7698cb251107e",
             "locator": {
               "kind": "symbol",
@@ -66,16 +76,6 @@
             }
           },
           "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "09457d7c9f56df389c27f22b74a9a73c780e0ec9",
-            "content": "sha256:36ee70302dd7dbf2bfef315f94f19d561448163c5ffa384cbafa3cb2796eb02c",
-            "locator": {
-              "kind": "file"
-            }
-          },
-          "kind": "test"
         }
       ]
     },
@@ -84,7 +84,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c06b3375026762061b0ac065c0f5e2a174238c63",
+            "blob": "f4b279cc495902e20a30ab1ac548fcb9ff4ca37a",
             "content": "sha256:fab46d2a17b3a29cb28a509254c759df122390dcbb1ce6233793dbfcd0452542",
             "locator": {
               "end": 307,
@@ -244,10 +244,9 @@
         {
           "anchor": {
             "blob": "09457d7c9f56df389c27f22b74a9a73c780e0ec9",
-            "content": "sha256:96d2dbf8de41be2bf5cb1a98351412e40d2aba05e440c237ec3496588ffc260a",
+            "content": "sha256:36ee70302dd7dbf2bfef315f94f19d561448163c5ffa384cbafa3cb2796eb02c",
             "locator": {
-              "kind": "symbol",
-              "name": "test_the_conforming_example_returns_the_governing_family_of_an_unattributed_file"
+              "kind": "file"
             }
           },
           "kind": "test"
@@ -255,9 +254,10 @@
         {
           "anchor": {
             "blob": "09457d7c9f56df389c27f22b74a9a73c780e0ec9",
-            "content": "sha256:36ee70302dd7dbf2bfef315f94f19d561448163c5ffa384cbafa3cb2796eb02c",
+            "content": "sha256:96d2dbf8de41be2bf5cb1a98351412e40d2aba05e440c237ec3496588ffc260a",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_the_conforming_example_returns_the_governing_family_of_an_unattributed_file"
             }
           },
           "kind": "test"
@@ -267,6 +267,16 @@
     "8": {
       "note": "Expansion from a family seed, and its spellings.",
       "targets": [
+        {
+          "anchor": {
+            "blob": "09457d7c9f56df389c27f22b74a9a73c780e0ec9",
+            "content": "sha256:36ee70302dd7dbf2bfef315f94f19d561448163c5ffa384cbafa3cb2796eb02c",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        },
         {
           "anchor": {
             "blob": "09457d7c9f56df389c27f22b74a9a73c780e0ec9",
@@ -288,7 +298,12 @@
             }
           },
           "kind": "test"
-        },
+        }
+      ]
+    },
+    "9": {
+      "note": "The walk helper and the long fixture.",
+      "targets": [
         {
           "anchor": {
             "blob": "09457d7c9f56df389c27f22b74a9a73c780e0ec9",
@@ -298,12 +313,7 @@
             }
           },
           "kind": "test"
-        }
-      ]
-    },
-    "9": {
-      "note": "The walk helper and the long fixture.",
-      "targets": [
+        },
         {
           "anchor": {
             "blob": "09457d7c9f56df389c27f22b74a9a73c780e0ec9",
@@ -322,16 +332,6 @@
             "locator": {
               "kind": "symbol",
               "name": "long_tree"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "09457d7c9f56df389c27f22b74a9a73c780e0ec9",
-            "content": "sha256:36ee70302dd7dbf2bfef315f94f19d561448163c5ffa384cbafa3cb2796eb02c",
-            "locator": {
-              "kind": "file"
             }
           },
           "kind": "test"

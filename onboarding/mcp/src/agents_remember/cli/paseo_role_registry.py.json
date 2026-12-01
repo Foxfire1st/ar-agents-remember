@@ -1,0 +1,104 @@
+{
+  "path": "mcp/src/agents_remember/cli/paseo_role_registry.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "8397204b002ad22c1acb25687d5ec449c5e45187",
+        "content": "sha256:466fcdf3b1be46edc0165f6cb9d4255ed26c0063898990258bb3d4c55eecd856",
+        "locator": {
+          "kind": "symbol",
+          "name": "RoleRegistryActivityReader"
+        }
+      },
+      "id": "RLZ-HDNBXZ",
+      "invariant": "INV-MT07ZE",
+      "origin": {
+        "handoffEntry": "BUG-R20@v1 rule 2, 3, 5",
+        "leaf": "261112-BUG-L20"
+      },
+      "rationale": "An unqualified recovery does not invoke the snapshot that would wake another recovery. Independent host input can retry.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "8397204b002ad22c1acb25687d5ec449c5e45187",
+        "content": "sha256:0d5c26d7cfd49ba4cdd374f51fb909e3c64cfc913628da52345d623a24b5ba3e",
+        "locator": {
+          "kind": "symbol",
+          "name": "recover_role_registry"
+        }
+      },
+      "id": "RLZ-YK9MPP",
+      "invariant": "INV-MT07ZE",
+      "origin": {
+        "handoffEntry": "BUG-R20@v1 rule 2, 3, 5",
+        "leaf": "261112-BUG-L20"
+      },
+      "rationale": "The dashboard composes positive host history, eligible exact reads and one conditional receipt enumeration before applying the registry update.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "Recovery reads the host inventory and the plug-in registry, not AR receipts.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8397204b002ad22c1acb25687d5ec449c5e45187",
+            "content": "sha256:0d5c26d7cfd49ba4cdd374f51fb909e3c64cfc913628da52345d623a24b5ba3e",
+            "locator": {
+              "kind": "symbol",
+              "name": "recover_role_registry"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "The recovery result records the inventory and the changed rows.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8397204b002ad22c1acb25687d5ec449c5e45187",
+            "content": "sha256:a576d4a44e40da64198a58f25188989135a6ddf9c996401248ee35c81bc6de0b",
+            "locator": {
+              "kind": "symbol",
+              "name": "RegistryRecovery"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "8397204b002ad22c1acb25687d5ec449c5e45187",
+            "content": "sha256:43b30d849d5528d53d6932cfe28fb5e6224a98e40fe938435f86cf31c3a2562d",
+            "locator": {
+              "end": 70,
+              "kind": "line_range",
+              "start": 64
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "The activity reader adapts recovery to the projector's refresh.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8397204b002ad22c1acb25687d5ec449c5e45187",
+            "content": "sha256:466fcdf3b1be46edc0165f6cb9d4255ed26c0063898990258bb3d4c55eecd856",
+            "locator": {
+              "kind": "symbol",
+              "name": "RoleRegistryActivityReader"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

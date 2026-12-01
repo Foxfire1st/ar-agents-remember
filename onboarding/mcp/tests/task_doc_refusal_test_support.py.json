@@ -1,0 +1,23 @@
+{
+  "path": "mcp/tests/task_doc_refusal_test_support.py",
+  "proves": [],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Typed task-document refusals carry `ok: false`, a code/status, and a detail.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "2ac9b20a1f306b3d41d6e735ada9e9d3b84f3746",
+            "content": "sha256:5b2fab56ea504db83596933677dae3631264fd574856a8321172bc4afd467c75",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

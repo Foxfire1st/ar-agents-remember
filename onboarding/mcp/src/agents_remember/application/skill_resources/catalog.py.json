@@ -218,12 +218,12 @@
         },
         {
           "anchor": {
-            "blob": "b4d82be5a51b07c028d204dcf9b2512f77a40840",
+            "blob": "4ca03c0e8bc4ea930705a4633f4de06612a84cdf",
             "content": "sha256:547998cfaff795e86c9f2e2e3875d470ddc56280bd71591ff5304d6bfddf048d",
             "locator": {
-              "end": 463,
+              "end": 465,
               "kind": "line_range",
-              "start": 437
+              "start": 439
             },
             "path": "mcp/tests/test_capsule_serving_surface.py"
           },
@@ -231,12 +231,12 @@
         },
         {
           "anchor": {
-            "blob": "b4d82be5a51b07c028d204dcf9b2512f77a40840",
+            "blob": "4ca03c0e8bc4ea930705a4633f4de06612a84cdf",
             "content": "sha256:a93325d13b2b79be21da00cdf92251a99a5306c5430cfb4898da9b6681a8fe86",
             "locator": {
-              "end": 481,
+              "end": 483,
               "kind": "line_range",
-              "start": 466
+              "start": 468
             },
             "path": "mcp/tests/test_capsule_serving_surface.py"
           },
@@ -244,12 +244,12 @@
         },
         {
           "anchor": {
-            "blob": "b4d82be5a51b07c028d204dcf9b2512f77a40840",
+            "blob": "4ca03c0e8bc4ea930705a4633f4de06612a84cdf",
             "content": "sha256:b175fb6a2862de7ee5cc857bfda9588d95617311782fb2dd9914a9456440719a",
             "locator": {
-              "end": 653,
+              "end": 655,
               "kind": "line_range",
-              "start": 605
+              "start": 607
             },
             "path": "mcp/tests/test_capsule_serving_surface.py"
           },
@@ -275,12 +275,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b4d82be5a51b07c028d204dcf9b2512f77a40840",
-            "content": "sha256:b6b5711417740255d49b074adca36e64e425f1edc56878a929a68c270553ac4c",
+            "blob": "4ca03c0e8bc4ea930705a4633f4de06612a84cdf",
+            "content": "sha256:ca5717978c6309641bb54170c008c30b0f2ec063f1794d37d32a9eca40987832",
             "locator": {
-              "end": 417,
-              "kind": "line_range",
-              "start": 387
+              "kind": "symbol",
+              "name": "test_the_server_process_never_serves_a_file_outside_a_skill_directory"
             },
             "path": "mcp/tests/test_capsule_serving_surface.py"
           },

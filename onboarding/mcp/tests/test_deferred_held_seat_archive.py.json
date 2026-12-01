@@ -3,8 +3,8 @@
   "proves": [
     {
       "anchor": {
-        "blob": "0249f35bb35bd240905a01fb88ffe5d54b315395",
-        "content": "sha256:5b2066d6bc2f1dfbd74aec925a4e86a3effaedd2693129248dc75094cd23c83b",
+        "blob": "6f9bd5b7038ec0cbb2ccd704abcf86e959fa1b01",
+        "content": "sha256:34be8bfd3203c2e562da2715ae079348d2a98d9c8560bd1d2c558753274487e0",
         "locator": {
           "kind": "symbol",
           "name": "DeferredHeldSeatArchiveTests.test_entered_deferred_held_open_settles_through_host_and_reports_debt"
@@ -20,8 +20,8 @@
     },
     {
       "anchor": {
-        "blob": "0249f35bb35bd240905a01fb88ffe5d54b315395",
-        "content": "sha256:117b9b11a79c0496722b0aa284fb8966aedb9dd4588e5a82d9b9984368703e4e",
+        "blob": "6f9bd5b7038ec0cbb2ccd704abcf86e959fa1b01",
+        "content": "sha256:650e4460ca688a71e103c6103909da852e7548bae67f93df4db23e7d15dcc844",
         "locator": {
           "kind": "symbol",
           "name": "DeferredHeldSeatArchiveTests.test_deferred_held_seat_ends_without_host_on_finalize_cleanup_abandon_and_preview"
@@ -39,15 +39,14 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "`DeferredHeldSeatArchiveTests` verifies uncreated deferred held seats settle as `gone` with zero host calls across finalize/cleanup/abandon/preview, while `heldOpenPending=True` seats settle through the host (dry-run `agent-state` preview debt check and applied retry-once `agent-archive`, `agent-state`, `agent-archive` sequence) and record `owed` debt when unreachable.",
+      "note": "`DeferredHeldSeatArchiveTests` verifies uncreated deferred held seats settle as `gone` with zero host calls across finalize/cleanup/abandon/preview, while `heldOpenPending=True` seats settle through the host (dry-run `agent-state` preview debt check and applied retry-once `agent-archive`, `agent-state`, `agent-archive` sequence) and record `owed` debt when unreachable.\n\nAnchor: `DeferredHeldSeatArchiveTests`",
       "targets": [
         {
           "anchor": {
-            "blob": "0249f35bb35bd240905a01fb88ffe5d54b315395",
-            "content": "sha256:48fb58af4c2482b8bd385e5a337c852f5bdea326ab4e2d605ff823c8e46003fc",
+            "blob": "6f9bd5b7038ec0cbb2ccd704abcf86e959fa1b01",
+            "content": "sha256:2e1ab8af799b0f0d4731a741b1031f31e9aac712bb775ee4f26aa781463f4dce",
             "locator": {
-              "kind": "symbol",
-              "name": "DeferredHeldSeatArchiveTests"
+              "kind": "file"
             }
           },
           "kind": "test"

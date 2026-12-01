@@ -84,6 +84,11 @@ The role-message facade, native held ordering, recipient identity, parent contai
 
 - Exceeding 24 reads refuses and discloses list cut rather than selecting newest agent. [8]
 
+- Prepared launch and receipt-aware resume publish role facts before their host call. The answer builder projects the saved receipt. Best-effort publication establishes no plug-in consumption. [18]
+
+
+
+
 
 ## Preparation Answer
 
@@ -172,6 +177,8 @@ Architect, Orchestrator and Manager may start Investigator only within their adm
 
 - The start path's own override rule, now owned by the caller-harness module. [19]
 
+- The extracted answer owner derives second-copy status from the applied task-server flag and recorded exclusion. [16]
+- The start carries the client harness; configured-host choices are checked before dispatch, while a cold root defers binding and validation until after preparation. [20]
 
 
 

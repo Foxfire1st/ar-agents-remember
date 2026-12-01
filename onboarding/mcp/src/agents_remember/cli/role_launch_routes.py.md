@@ -48,7 +48,6 @@ The dispatch endpoint takes `_DISPATCH_LOCK` first, runs `role_launch_admission.
 
 - Interrupts between receipt and call and checks retry retains one agent identity. [6]
 
-- Changes task/capsule/prompt inputs and verifies repeat returns or replays saved receipt without new preparation. [7]
 
 - Races publication and checks one persisted winner; competing request cannot issue another launch. [8]
 - Changed/missing saved scope refuses with both pairs, no bridge/write/enclosure creation. [11]
@@ -80,3 +79,8 @@ The dispatch endpoint takes `_DISPATCH_LOCK` first, runs `role_launch_admission.
 
 
 - The starting receipt retains the workspace brief advisory in preparation, and the role start answer can carry it in the warning. [29]
+
+- Interrupts between receipt and call and checks retry retains one agent identity. [6]
+- Changes task/capsule/prompt inputs and verifies repeat returns or replays saved receipt without new preparation. [7]
+- The route registrar mounts the document-chat tree beside the selected read and report routes. The tree handler uses one live-agent census for its receipt-derived answer. [14]
+- The dispatch endpoint that admits, prepares, binds and refuses in one locked order. [20]

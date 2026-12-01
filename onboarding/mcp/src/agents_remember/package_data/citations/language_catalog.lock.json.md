@@ -10,7 +10,7 @@ Shipped lockfile (`ar-language-catalog/v1`) pinning the `tree-sitter` runtime ve
 
 ## Code Commentary
 
-This lockfile is the single source of truth for shipped citation language support. Top-level fields pin `schema` (`ar-language-catalog/v1`), `treeSitter` (`version: "0.26.1"`, `minAbi: 13`, `maxAbi: 15`), `reservedSuffixes` (`[".lean"]`), `ambiguousSuffixes` (including `.h`, `.m`, `.v`, `.scm`, etc.), and `languagePack` (pinned `tree-sitter-language-pack==0.13.0` wheel artifacts bundling offline ABI 13–15 bindings for Linux/macOS/Windows).
+This lockfile is the single source of truth for shipped citation language support. Top-level fields pin `schema` (`ar-language-catalog/v1`), `treeSitter` (`version: "0.27.0"`, `minAbi: 13`, `maxAbi: 15`), `reservedSuffixes` (`[".lean"]`), `ambiguousSuffixes` (including `.h`, `.m`, `.v`, `.scm`, etc.), and `languagePack` (pinned `tree-sitter-language-pack==0.13.0` wheel artifacts bundling offline ABI 13–15 bindings for Linux/macOS/Windows).
 
 Under `languages`, 76 admitted language entries — 19 `pypi_wheel` entries (`python`, `typescript`, `tsx`, `javascript`, plus the 15 core pilots `c`, `cpp`, `rust`, `zig`, `go`, `java`, `csharp`, `kotlin`, `swift`, `ruby`, `php`, `bash`, `elixir`, `sql`, `hcl`), 56 `language_pack` long-tail entries (53 `verified`, 3 `best_effort`: `nix`, `make`, `dockerfile`), and `builtin_lean` (`lean`) — declare their `providerKind`, unambiguous `suffixes`, optional `filenames`/`shebangs`, `wrappers`, `leadingWrappers`, `destructuring`, `qualifiers` (`separators`, optional `separatorKinds`), `guaranteeTier`, packaged `tagsQuery` / `testsQuery` paths with SHA-256 digests, and per-platform pinned wheel URLs and SHA-256 digests (for `pypi_wheel` entries). All 19 `pypi_wheel` entries also carry `highlightsQueries` (ordered `{path, sha256}` entries pointing to packaged `.scm` highlight queries).
 
@@ -22,4 +22,4 @@ Parsed and verified by `language_catalog.py`. Consumed by `language_cache.py` fo
 
 ## Evidence
 
-- The lockfile pins `schema` (`ar-language-catalog/v1`), `treeSitter` version `0.26.1` (`minAbi: 13`, `maxAbi: 15`), reserved `.lean`, ambiguous suffixes (including `.h`, `.m`, `.v`, `.scm`), `tree-sitter-language-pack==0.13.0` wheels, 76 uniform `languages` entries (19 `pypi_wheel` with `highlightsQueries`, 56 `language_pack`, and `builtin_lean`), 9 `highlightLanguages` (8 `language_pack` + `yaml` `display_only`), and `displaySuffixes` (`.pyi` -> `python`). [1]
+- The lockfile pins `schema` (`ar-language-catalog/v1`), `treeSitter` version `0.27.0` (`minAbi: 13`, `maxAbi: 15`), reserved `.lean`, ambiguous suffixes (including `.h`, `.m`, `.v`, `.scm`), `tree-sitter-language-pack==0.13.0` wheels, 76 uniform `languages` entries (19 `pypi_wheel` with `highlightsQueries`, 56 `language_pack`, and `builtin_lean`), 9 `highlightLanguages` (8 `language_pack` + `yaml` `display_only`), and `displaySuffixes` (`.pyi` -> `python`). [1]

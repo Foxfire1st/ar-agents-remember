@@ -316,12 +316,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "68d93ce2c9d614ee8de561c18def9f4a61b797b2",
+            "blob": "57beb379563436d5f4e8097507c912b3da6e7723",
             "content": "sha256:2168526df675af4e03f114b9201b7219844679cab9a794f483c8a74e89c80131",
             "locator": {
-              "end": 778,
+              "end": 783,
               "kind": "line_range",
-              "start": 758
+              "start": 763
             },
             "path": "mcp/src/agents_remember/application/worktree_tools.py"
           },
@@ -375,12 +375,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c06b3375026762061b0ac065c0f5e2a174238c63",
+            "blob": "f4b279cc495902e20a30ab1ac548fcb9ff4ca37a",
             "content": "sha256:06a67c632b602d07cfac5d4d9d68bc41b1ccc49755c8de3da23a46a236adaa70",
             "locator": {
-              "end": 849,
+              "end": 852,
               "kind": "line_range",
-              "start": 849
+              "start": 852
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -434,12 +434,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c06b3375026762061b0ac065c0f5e2a174238c63",
+            "blob": "f4b279cc495902e20a30ab1ac548fcb9ff4ca37a",
             "content": "sha256:06a67c632b602d07cfac5d4d9d68bc41b1ccc49755c8de3da23a46a236adaa70",
             "locator": {
-              "end": 849,
+              "end": 852,
               "kind": "line_range",
-              "start": 849
+              "start": 852
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -481,25 +481,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f5ea4e136bb12030eceeb84d259e12378adc54a4",
-            "content": "sha256:83d4754bdd27c3db9adeb00fe0bd52039df020676021b2ab568d544c71d623de",
-            "locator": {
-              "end": 142,
-              "kind": "line_range",
-              "start": 53
-            },
-            "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "f5ea4e136bb12030eceeb84d259e12378adc54a4",
+            "blob": "7e4d5f2ab56addb7d5706d7f0d7d51bd701358cf",
             "content": "sha256:9d09ab9899aa01dae2331e6de03728a08c81eb1ec8b7ff5b67f7e6d188480c27",
             "locator": {
-              "end": 555,
+              "end": 693,
               "kind": "line_range",
-              "start": 545
+              "start": 683
             },
             "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
           },
@@ -507,50 +494,19 @@
         },
         {
           "anchor": {
-            "blob": "c89c6c7188802505f9e62d8fc44b2c0087e1eeeb",
-            "content": "sha256:cb811e6269a7a76ca6fe3117bb3587779d79de5e058d8882fa96b86b58500fea",
+            "blob": "7e4d5f2ab56addb7d5706d7f0d7d51bd701358cf",
+            "content": "sha256:b95ebf4021963ec4365627c8cf35dae249c3014c51e18362dabf30ebaa933226",
             "locator": {
               "kind": "file"
             },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        }
-      ]
-    },
-    "31": {
-      "note": "Twelve exact artifact consumer lists in the lifecycle catalog name this module. The dependency-ownership reader consumes the catalog for selection.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "f5ea4e136bb12030eceeb84d259e12378adc54a4",
-            "content": "sha256:83d4754bdd27c3db9adeb00fe0bd52039df020676021b2ab568d544c71d623de",
-            "locator": {
-              "end": 142,
-              "kind": "line_range",
-              "start": 53
-            },
             "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "f5ea4e136bb12030eceeb84d259e12378adc54a4",
-            "content": "sha256:9d09ab9899aa01dae2331e6de03728a08c81eb1ec8b7ff5b67f7e6d188480c27",
-            "locator": {
-              "end": 555,
-              "kind": "line_range",
-              "start": 545
-            },
-            "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "c89c6c7188802505f9e62d8fc44b2c0087e1eeeb",
-            "content": "sha256:cb811e6269a7a76ca6fe3117bb3587779d79de5e058d8882fa96b86b58500fea",
+            "blob": "c12ef047b44431f4aae82a3c1521dbbe5eb5cccc",
+            "content": "sha256:9750616dc98bdf3fb74d16436462ed5e54026944f60e97108edbbde6af4c8f7b",
             "locator": {
               "kind": "file"
             },

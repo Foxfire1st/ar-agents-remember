@@ -53,13 +53,14 @@ A seat's forwarder that finds no seat server becomes this module's process with 
 
 `AgentsRememberMCP` subclasses `MCPServer` and overrides the public `add_tool`, `remove_tool`, `list_tools()`, and 3-argument `call_tool(name, arguments, context)` methods without provisional call middleware. `AgentsRememberMCP.list_tools` awaits `super().list_tools()`, applies `compact_tool_schema` to copied `MCPTool` instances when `_compact_listed_schemas` is enabled, schedules `start_after_discovery(config)` with the running loop’s `call_soon`, and returns that answer. The shared latch starts outside-scratch reconciliation once, including on a bare no-config server, and dashboard autostart only with config/settings. `call_tool` reaches that same latch as the fallback for a client that never lists, before entering `tool_call_context`. Calls to an explainer tool still present in `self._registered_tools` validate their launched seat before dispatch (returning a compact single-line UTF-8 JSON early refusal with `structured_content=None` via `tool_results.build_early_refusal_result`); a call to an explainer tool that role narrowing removed reaches `super().call_tool` and fails there as an unknown tool. `_dispatch_tool` delegates to `super().call_tool(name, arguments, context)` and maps `UnexpectedToolError` back to `ToolError` carrying the cause message so wire error texts stay intact. Tool argument admission belongs to each retained registered schema; the registration-time wrapper in `mcp/tool_wrapper.py` receives SDK-validated kwargs, checks stale-build refusals, offloads sync handlers under the write lock, and converts normal tool results through `tool_results.build_call_tool_result`.
 
+`call_tool` creates one `CallProgress` for the call and enters `tool_progress_scope` inside `request_memo_scope()` and before `_execute_tool_call`. The scope binds the reporter for the call's worker thread, sends each announced phase through the public `Context.report_progress` route with a monotonic counter and a ten-second keep-alive, contains delivery failures, and drains its consumer and heartbeat under a shield before the memo scope closes and the allocator trim runs. `_execute_tool_call` passes the same collector into `tool_call_context`, so the daily log line can carry the completed phases; a raised, failed or cancelled call logs the phases it completed.
+
 ### Stale installed builds refuse publication writes at dispatch
 
 Inside the tool-call context, a server with config reads its build currentness off the event loop (`build_currentness`, under its running-server role `registry_role()`) and carries that reading through the call with `tool_build_currentness`, so both the per-tool wrapper and the answer boundary can observe a stale installed build. Immediately before entering `tool_build_currentness`, `_execute_tool_call` awaits `_maybe_suppress_provider_limits(config)`, which offloads `suppress_provider_limits_for_live_tool_call(config, agent_id)` via `asyncio.to_thread` when both `config` and `_bound_agent_id` are present and catches any exception so suppression never breaks or delays an unbound call. A checkout build yields no reading unless inspection is asked for, and a bare no-config server reads nothing. When the reading is an installed build in state `stale`, `MCPServer.call_tool` validates arguments and invokes the registration-time wrapper (`tool_wrapper.wrap_registered_tool`), which normalizes validated `BaseModel` kwargs via `admitted_arguments` and, if `is_stale_build_write` names a publication write, builds `stale_build_refusal` (code `server-build-stale`, naming loaded/installed digests and the remedy for the process's way of serving) in a detached worker thread and returns `build_early_refusal_result` without running the handler. Reads, previews, unnamed tools, and current or unknown readings proceed to the wrapped handler.
 
 - `_execute_tool_call` reads `build_currentness`, runs `_maybe_suppress_provider_limits` off-loop inside `suppress(Exception)`, and dispatches under `tool_build_currentness`; `wrap_registered_tool` refuses stale installed publication writes before calling the handler. [13]
 
-- `_maybe_suppress_provider_limits` skips when `config` or `_bound_agent_id` is absent and runs `suppress_provider_limits_for_live_tool_call` via `asyncio.to_thread` inside `suppress(Exception)`. [21]
 - `_snapshot_bound_agent_id` reads `read_agent_binding()` once at server creation and returns `None` when unbound or malformed (`ValueError`). [22]
 
 - `run_server` registers both the running-server record under its way of serving's role (`mcp` or `mcp-fallback`) and the per-PID binding/ancestry record (`bound`, `unbound`, or `unreadable`) via `_register_process_binding` before serving, returns from the stdio run loop only after the in-flight call's handler completes, and runs both cleanups when serving ends. [14]
@@ -186,8 +187,6 @@ Potentially mutating synchronous calls hold one per-server lock (`_write_lock_fo
 
 - Current transport wiring retains boot-time caller identity and lazy worktree service construction. It schedules a shared post-discovery sweep/conditional-dashboard latch after producing the list answer, with first-call fallback; application initialization installs no ambient lifecycle.
 
-- `create_server` builds `AgentsRememberMCP` with `version=SERVER_VERSION`, `extensions=[build_skills_extension()]`, `middleware=[preserve_handshake_extensions(extensions)]`, `subscriptions=False`, and `enforce_read_only_marks=True`, snapshots `_bound_agent_id`, invokes the tool registrars, enables listing-time schema compaction (`_compact_server_tool_schemas`), and narrows to a bound role's allowlist. [1]
-- `create_server` wires registration-time read-only annotations (`enforce_read_only_marks=True`), listing-time schema compaction (`_compact_server_tool_schemas`), and role narrowing without mutating stored SDK tools. [7]
 - `_bound_role_tools` resolves the binding precedence, and `_scope_server_tools` iterates `registered_tool_names()` to remove tools outside the allowlist via public `remove_tool`, keeping survivors' order. [20]
 
 - The server keeps its declared extensions, and `run_session` runs one session on given streams through one lazily built session bridge. [23]
@@ -201,7 +200,15 @@ Potentially mutating synchronous calls hold one per-server lock (`_write_lock_fo
 
 ## Retirements
 
+
+
+
+- `call_tool` enters the progress scope inside the request memo scope and before dispatch, and the scope drains before the memo scope and allocator trim. [23]
+
+- `create_server` builds `AgentsRememberMCP` with `version=SERVER_VERSION`, `extensions=[build_skills_extension()]`, `middleware=[preserve_handshake_extensions(extensions)]`, `subscriptions=False`, and `enforce_read_only_marks=True`, snapshots `_bound_agent_id`, invokes the tool registrars, enables listing-time schema compaction (`_compact_server_tool_schemas`), and narrows to a bound role's allowlist. [1]
+- `create_server` wires registration-time read-only annotations (`enforce_read_only_marks=True`), listing-time schema compaction (`_compact_server_tool_schemas`), and role narrowing without mutating stored SDK tools. [7]
 - Initialization installs the worktree supplier and tool registrars, adds explainer tools for a bound launch, and narrows by role binding; `list_tools` schedules `start_after_discovery` after producing its answer, and `call_tool` uses the same latch as fallback. [9]
-
-
 - The dashboard declares its durable-store role on the reload-worker and foreground or daemon entry paths. [15]
+- `call_tool` enters the progress scope inside the request memo scope and before dispatch, and the scope drains before the memo scope and allocator trim. [31]
+
+- `_maybe_suppress_provider_limits` skips when `config` or `_bound_agent_id` is absent and runs `suppress_provider_limits_for_live_tool_call` via `asyncio.to_thread` inside `suppress(Exception)`. [21]

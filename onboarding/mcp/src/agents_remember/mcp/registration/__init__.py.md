@@ -20,7 +20,6 @@ Family modules own tool declarations. The package imports the registrars; `creat
 
 ## Evidence
 
-- `create_server` iterates the ordinary registrar tuple. [1]
 
 
 
@@ -33,3 +32,5 @@ Family modules own tool declarations. The package imports the registrars; `creat
 - The registration module leaves `SkillsExtension` assembly, application services, and process composition to `create_server`. [9]
 
 - Every launch registers the ordinary families; a valid explainer launch adds its four tools. [10]
+
+- `create_server` iterates the ordinary registrar tuple. [1]

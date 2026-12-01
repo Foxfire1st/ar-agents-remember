@@ -3,11 +3,10 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "ea6923d301abe7065f0cd1533c6a573153c2bf56",
-        "content": "sha256:bfb986f19d961531c930783cdf41fd740db301a58487b75e57db9ce99ff4d655",
+        "blob": "b6e79bb85afd61a3a554983840dc0fd6f0ea7895",
+        "content": "sha256:cfb32a5054a2c111436a33150c4a69f4b9d48d1f4daa5998b32c662ba3880634",
         "locator": {
-          "kind": "symbol",
-          "name": "scan"
+          "kind": "file"
         }
       },
       "id": "RLZ-K87BJE",
@@ -21,12 +20,10 @@
     },
     {
       "anchor": {
-        "blob": "ea6923d301abe7065f0cd1533c6a573153c2bf56",
-        "content": "sha256:b077477e73ccfdc158ffe80f5da2ff33da919e849a6ddb4834ab397c784b16a7",
+        "blob": "b6e79bb85afd61a3a554983840dc0fd6f0ea7895",
+        "content": "sha256:cfb32a5054a2c111436a33150c4a69f4b9d48d1f4daa5998b32c662ba3880634",
         "locator": {
-          "end": 13,
-          "kind": "line_range",
-          "start": 5
+          "kind": "file"
         }
       },
       "id": "RLZ-NDPZGY",
@@ -35,104 +32,107 @@
         "handoffEntry": "DEP-R06@v1 §3 (TypeScript 7.0.2 + Option B compiler-API alias)",
         "leaf": "261125-DEP-L6"
       },
-      "rationale": "Imports createSourceFile and AST helpers through the allowlisted typescript-compiler-api alias.",
+      "rationale": "The scanner parses literal data through the single compiler seam and imports no compiler package.",
       "role": "support"
     }
   ],
   "references": {
-    "1": {
+    "10": {
+      "note": "The parser is one virtual snippet opened through the TypeScript 7 seam and closed in `afterAll`.\n\nAnchor: `openCompilerProgram`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b6e79bb85afd61a3a554983840dc0fd6f0ea7895",
+            "content": "sha256:482f8bf63058744052221997d5a693d08a34c2bbe6c91c5592340ac9b6305b95",
+            "locator": {
+              "end": 20,
+              "kind": "line_range",
+              "start": 4
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "11": {
+      "note": "`parseSnippet` refreshes the session with the source under test.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b6e79bb85afd61a3a554983840dc0fd6f0ea7895",
+            "content": "sha256:0f8929879169e964ee555f499a49669aa6a3d7291dfd0e4cf4a39838e7cfa8d9",
+            "locator": {
+              "kind": "symbol",
+              "name": "parseSnippet"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "6": {
       "note": "Literal masking precedes comment and reason-marker recognition while preserving lines.",
       "targets": [
         {
           "anchor": {
-            "blob": "ea6923d301abe7065f0cd1533c6a573153c2bf56",
-            "content": "sha256:f9fc067fcee7d4d25d9e8baf1725bfb19da82fa9ccf8ff36ff814f054d70678b",
+            "blob": "b6e79bb85afd61a3a554983840dc0fd6f0ea7895",
+            "content": "sha256:3c2b762cac07a7014845a45e6d1f4039ef19811c56daad9baa393629133b8fb4",
             "locator": {
               "kind": "symbol",
-              "name": "maskData"
+              "name": "scan"
             }
           },
           "kind": "test"
         }
       ]
     },
-    "2": {
+    "7": {
       "note": "The scanner reports local bounds, nonzero sleeps and direct/assigned clock inequalities.",
       "targets": [
         {
           "anchor": {
-            "blob": "ea6923d301abe7065f0cd1533c6a573153c2bf56",
-            "content": "sha256:df90b3bcf4f2db026015f427307cbd8c4865f6539e2059c233442b649c7bdfb8",
+            "blob": "b6e79bb85afd61a3a554983840dc0fd6f0ea7895",
+            "content": "sha256:3c2b762cac07a7014845a45e6d1f4039ef19811c56daad9baa393629133b8fb4",
             "locator": {
               "kind": "symbol",
-              "name": "clockNames"
+              "name": "scan"
             }
           },
           "kind": "test"
         }
       ]
     },
-    "3": {
-      "note": "Synthetic positive and marker controls include multiline/exponent/literal-delimiter regressions.\n\nAnchor: `reports the sealed scanner refutation`",
+    "8": {
+      "note": "Synthetic positive and marker controls include multiline/exponent/literal-delimiter regressions.",
       "targets": [
         {
           "anchor": {
-            "blob": "ea6923d301abe7065f0cd1533c6a573153c2bf56",
-            "content": "sha256:0960984611fa3d48e5558d9761c64e1c16ae922650b4bb2b9025201382377623",
+            "blob": "b6e79bb85afd61a3a554983840dc0fd6f0ea7895",
+            "content": "sha256:aa56784aecd67734c227de29de5f69b0813e99f09f89250e5c8cc75ef3586581",
             "locator": {
-              "end": 195,
+              "end": 160,
               "kind": "line_range",
-              "start": 118
+              "start": 132
             }
           },
           "kind": "test"
         }
       ]
     },
-    "4": {
-      "note": "The actual dashboard test-support population is scanned and must return an empty worklist.\n\nAnchor: `the dashboard suite does not depend on machine load`",
+    "9": {
+      "note": "The actual dashboard test-support population is scanned and must return an empty worklist.",
       "targets": [
         {
           "anchor": {
-            "blob": "ea6923d301abe7065f0cd1533c6a573153c2bf56",
-            "content": "sha256:14f4ae9e65512fd17bbff76f78e318de569fcd63e3cd9781776bbc1394268d28",
+            "blob": "b6e79bb85afd61a3a554983840dc0fd6f0ea7895",
+            "content": "sha256:b08dd2f1c6d09937f46dfe96423fa7ac56ac8dc167a0e5bfe8716bf22cb13a8b",
             "locator": {
-              "end": 222,
+              "end": 175,
               "kind": "line_range",
-              "start": 197
+              "start": 160
             }
           },
           "kind": "test"
-        }
-      ]
-    },
-    "5": {
-      "note": "AST parser helpers are imported from `typescript-compiler-api` (`npm:typescript@^6.0.3`), allowlisted in `dashboard/.oxlintrc.json`.\n\nAnchor: `createSourceFile`",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "ea6923d301abe7065f0cd1533c6a573153c2bf56",
-            "content": "sha256:2ffe3c0847060462d68c3c21adbfe97676fc4349a7167293a1739dfd54ee516c",
-            "locator": {
-              "end": 12,
-              "kind": "line_range",
-              "start": 5
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "8cfbfe42cda23045025c901a5c99af2d5318b9f9",
-            "content": "sha256:b5730f1b942c95e37b2b9de8d59b5285b2e8c0736051ef839ad1b8426e81aec4",
-            "locator": {
-              "end": 481,
-              "kind": "line_range",
-              "start": 472
-            },
-            "path": "dashboard/.oxlintrc.json"
-          },
-          "kind": "code"
         }
       ]
     }

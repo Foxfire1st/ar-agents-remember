@@ -1,0 +1,1215 @@
+{
+  "closed": true,
+  "leaf": "261125-DEP-L23",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-01T00:18:53+01:00",
+      "by": "agent",
+      "effort": "unknown",
+      "harness": "hermes",
+      "leaf": "261125-DEP-L23",
+      "model": "opencode-go:deepseek-v4.1-flash",
+      "role": "curator",
+      "seat": "434fca73-7b56-45c0-80f7-70abd0e94374",
+      "task": "261125-DEP",
+      "unknown": {
+        "effort": "the launch receipt does not hold the effort"
+      }
+    },
+    "reviewer": {
+      "at": "2026-12-01T00:18:53+01:00",
+      "by": "agent",
+      "effort": "unknown",
+      "harness": "hermes",
+      "leaf": "261125-DEP-L23",
+      "model": "opencode-go:deepseek-v4.1-flash",
+      "role": "reviewer",
+      "seat": "6db2b04f-5998-487e-a6c5-74ec8a5c9bd7",
+      "task": "261125-DEP",
+      "unknown": {
+        "effort": "the launch receipt does not hold the effort"
+      }
+    },
+    "round": 5,
+    "tree": "202e7a043801204408898e8e5f1e796f7cd82e39",
+    "verdictRef": "notes/reports/reviewer/6db2b04f-5998-487e-a6c5-74ec8a5c9bd7/261125-DEP-L23-memory-verdict-r5.md"
+  },
+  "rows": [
+    {
+      "disposition": "updated",
+      "id": "ROW-2QVR65",
+      "items": [
+        "sha256:b9a224ede3fced37a0efeabf0827d99e7c848a495bbc5e96d5aa66caef70fb49"
+      ],
+      "reason": "New card for the reintroduction guard: manifest, lock and source checks plus the one-seam pin.",
+      "sources": [
+        {
+          "blob": "f8ef50803a37116e6798b93f72d2ac7ea699b043",
+          "path": "dashboard/src/test/compilerApiAlias.test.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/test/compilerApiAlias.test.ts"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-3R6GJJ",
+      "items": [
+        "sha256:2273b0c0f1672771f68c2e0c043887fe74a1b8a6ca7a2180de0798c2c5d026f6"
+      ],
+      "reason": "L22 sync, rule 2 re-anchor: the L23 row is re-recorded against the regenerated profile; its statement and entries are unchanged.",
+      "sources": [
+        {
+          "blob": "190b7d582a725e8e76a6540a5680aaebc673b3ef",
+          "path": "mcp/certification-profile-v1.json"
+        }
+      ],
+      "subject": "onboarding:mcp/certification-profile-v1.json"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-3WSEDY",
+      "items": [
+        "sha256:a15efbe56ded70fa2604a181ec87a132feb6364b5b61f677df93363abfab3c2e",
+        "sha256:4ade86e2f6f0d43e153fb9185411c2e5f0c2b3c305641013bfef968400da42e3"
+      ],
+      "reason": "The lockfile is generated; the L17/L23 sync rewrote the retired alias's resolved entries and the Vitest 5 and jsdom upgrades mechanically, and the lock card's refs are re-anchored at the candidate.",
+      "sources": [
+        {
+          "blob": "0284ac890c573d39ed2a02be422096b3f1d8fe8e",
+          "path": "dashboard/package-lock.json"
+        }
+      ],
+      "subject": "onboarding:dashboard/package-lock.json"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-3XX33R",
+      "items": [
+        "sha256:a15efbe56ded70fa2604a181ec87a132feb6364b5b61f677df93363abfab3c2e"
+      ],
+      "reason": "The deleted lockfile lines are the retired alias's resolved entries; npm rewrote the lock during the sync and the surviving resolution is mechanical, covered by INV-41H1CS's lock rule.",
+      "subject": "hunk:sha256:a15efbe56ded70fa2604a181ec87a132feb6364b5b61f677df93363abfab3c2e"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-4Z9Z3C",
+      "items": [
+        "sha256:b785886aa88295a4cbfef6ef276604026136b328cee68476227813aea0e1cafb"
+      ],
+      "reason": "L22 sync: the mcp overview row is re-recorded; its prose remains true and the profile link is re-anchored.",
+      "sources": [
+        {
+          "blob": "190b7d582a725e8e76a6540a5680aaebc673b3ef",
+          "path": "mcp/certification-profile-v1.json"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "f8ef50803a37116e6798b93f72d2ac7ea699b043",
+            "content": "sha256:b18b8caeb83d86a77eabb40356b0246954c994e465e160682c889236696eb32d",
+            "locator": {
+              "kind": "symbol",
+              "name": "the TypeScript 6 compiler-API alias stays retired > is imported by no dashboard source"
+            },
+            "path": "dashboard/src/test/compilerApiAlias.test.ts"
+          },
+          "before": "absent",
+          "id": "PRF-5W0231"
+        },
+        {
+          "after": {
+            "blob": "f8ef50803a37116e6798b93f72d2ac7ea699b043",
+            "content": "sha256:6893ca9c04bdaeb3a7000ecf4bf3236e7ab026388b12db74983980d806aff117",
+            "locator": {
+              "kind": "symbol",
+              "name": "the unstable compiler surface has exactly one seam > is reached only from the seam module"
+            },
+            "path": "dashboard/src/test/compilerApiAlias.test.ts"
+          },
+          "before": "absent",
+          "id": "PRF-7SHP6Q"
+        },
+        {
+          "after": {
+            "blob": "f8ef50803a37116e6798b93f72d2ac7ea699b043",
+            "content": "sha256:9196195fec7e23e4a241984fb2ee23483a1a980f2fae2d3140306321248f8211",
+            "locator": {
+              "kind": "symbol",
+              "name": "the TypeScript 6 compiler-API alias stays retired > is absent from package.json and the lock"
+            },
+            "path": "dashboard/src/test/compilerApiAlias.test.ts"
+          },
+          "before": "absent",
+          "id": "PRF-YBJBP4"
+        },
+        {
+          "after": {
+            "blob": "ed59621ee175228b3b6d723677965d7535d9d1b8",
+            "content": "sha256:b316f371dddfb1424efd5b7a67d056e004aa12f76ff4c0e614d53d160fc8c5cd",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/.oxlintrc.json"
+          },
+          "before": "absent",
+          "id": "RLZ-651WZV"
+        },
+        {
+          "after": {
+            "blob": "de887fef64730c6d2d99672a4a7ca2a9c1bc1535",
+            "content": "sha256:44a2c9f8a175a5865f6a202e471e6cef7e0aedb13f2df88cef490ff108e61348",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/package.json"
+          },
+          "before": {
+            "blob": "bf589d8858f08c89a19fd6268a971dbc5e69cfcf",
+            "content": "sha256:2cb1998a56e97b758dc3e75ca3d1b7bdf709889c38628df45742a75444ba586c",
+            "locator": {
+              "end": 64,
+              "kind": "line_range",
+              "start": 44
+            },
+            "path": "dashboard/package.json"
+          },
+          "id": "RLZ-HDYGR9"
+        },
+        {
+          "after": {
+            "blob": "b6e79bb85afd61a3a554983840dc0fd6f0ea7895",
+            "content": "sha256:cfb32a5054a2c111436a33150c4a69f4b9d48d1f4daa5998b32c662ba3880634",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/test/loadIndependence.test.ts"
+          },
+          "before": {
+            "blob": "ea6923d301abe7065f0cd1533c6a573153c2bf56",
+            "content": "sha256:b077477e73ccfdc158ffe80f5da2ff33da919e849a6ddb4834ab397c784b16a7",
+            "locator": {
+              "end": 13,
+              "kind": "line_range",
+              "start": 5
+            },
+            "path": "dashboard/src/test/loadIndependence.test.ts"
+          },
+          "id": "RLZ-NDPZGY"
+        },
+        {
+          "after": {
+            "blob": "f8ef50803a37116e6798b93f72d2ac7ea699b043",
+            "content": "sha256:64f1a5f4ed4852221f832a838d9d73504a9d9a3e2da4e728a913d69d4893080a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/test/compilerApiAlias.test.ts"
+          },
+          "before": "absent",
+          "id": "RLZ-RP9P6M"
+        },
+        {
+          "after": {
+            "blob": "771f7d92ccdafc11e415c959496adf01d775a9d4",
+            "content": "sha256:9c81804590a00ce223e7103dc430f043d3fc195fffafef57431012cc64485ecb",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/test/compilerProgram.ts"
+          },
+          "before": "absent",
+          "id": "RLZ-X5VWZB"
+        },
+        {
+          "after": {
+            "blob": "8c7fdcd4a86228219ba86e14bb16588b3149b02e",
+            "content": "sha256:c0270aa988851216c53920eb498d9fb6d83d690de71e86cf7be91e94bdcbdc03",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/test/wireFixtureGuard.ts"
+          },
+          "before": {
+            "blob": "96f3e45719d2bb6f9ddbcf020c9a2a362fbd4c5e",
+            "content": "sha256:20fd88405b65a81b2f441677a2c9f1f1fec8ded2e2d412ced86c6bd9c7a799f5",
+            "locator": {
+              "end": 76,
+              "kind": "line_range",
+              "start": 75
+            },
+            "path": "dashboard/src/test/wireFixtureGuard.ts"
+          },
+          "id": "RLZ-XRC3C6"
+        },
+        {
+          "after": {
+            "blob": "1ddd0906e956cd4a2f3c851f15db9687894414cc",
+            "content": "sha256:8ac773ef096c455a4df7cce530dbed1fd18cdb4a3e8871c326cf7751321f0654",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/test/fixtureOverrides.test.ts"
+          },
+          "before": {
+            "blob": "41ddb1d3c3074d19528a578314aad448414e6399",
+            "content": "sha256:e1003fa327c667d043d95be709b58cbb710e7fd8629e5edf72aee46eb337b5d5",
+            "locator": {
+              "end": 2,
+              "kind": "line_range",
+              "start": 1
+            },
+            "path": "dashboard/src/test/fixtureOverrides.test.ts"
+          },
+          "id": "RLZ-Y1ES3B"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "replace",
+      "id": "ROW-4ZNW0J",
+      "items": [
+        "sha256:bd57d11ce67590daf7fcd9700dd3fbaa4968c9f2c15b45fa4c01123c7af5b987"
+      ],
+      "reason": "The rule's mechanism changes from a TypeScript 6 compatibility alias to TypeScript 7's unstable surface behind one seam module. Product compilation stays on TypeScript 7; the three compiler-API tests open a CompilerProgram session from dashboard/src/test/compilerProgram.ts; the alias is absent from the manifest, the lock and every scanned source. Evidence (A-L23-C9): dashboard/src/test/compilerApiAlias.test.ts three cases plus the guard/override/scanner suites at code tree 1c1ab153; producer handoff-check clean.",
+      "revision": 2,
+      "subject": "INV-C9JJFK"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "de887fef64730c6d2d99672a4a7ca2a9c1bc1535",
+            "content": "sha256:44a2c9f8a175a5865f6a202e471e6cef7e0aedb13f2df88cef490ff108e61348",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/package.json"
+          },
+          "before": {
+            "blob": "bf589d8858f08c89a19fd6268a971dbc5e69cfcf",
+            "content": "sha256:37536dcdf9719ff07f0b9c4aed5326e42afdd143e51a03d2afd417309836b70c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/package.json"
+          },
+          "id": "RLZ-DQ09BN"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-5RPH17",
+      "items": [
+        "sha256:e3c356bba349364beddc0338f519c91dedc7cf1e9271d5478509e6b2350369f7"
+      ],
+      "reason": "The package manifest moved in this leaf; the range-and-lock guarantee is unchanged, so its manifest realization is re-anchored at the whole file.",
+      "revision": 1,
+      "subject": "INV-41H1CS"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-89PGQA",
+      "items": [
+        "sha256:ac8f66b7a510203ae8da18a8d25f02e81c5c00ed2a4c7e4457e570d818105fa1"
+      ],
+      "reason": "The card now describes the single compiler-program seam, the TypeScript 7 symbol-flag read, comment-trivia suppression and the retired alias; its stale program-construction and alias sections were replaced.",
+      "sources": [
+        {
+          "blob": "8c7fdcd4a86228219ba86e14bb16588b3149b02e",
+          "path": "dashboard/src/test/wireFixtureGuard.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/test/wireFixtureGuard.ts"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-8QJWR6",
+      "items": [
+        "sha256:02838028201ab6243d1d63890b0c8a782946cc350ec4ba834c5dd875a1b1b49d",
+        "sha256:28436a5816c8e4fea5ecf72b2a20eabcfc0c2d967bf97462a3ac5e0aaf17486e",
+        "sha256:7a7ad7925ed5ffaa0964d21138dad8161ed6a059e35d13d51f8b017e9fa95855",
+        "sha256:98dfbee008daca870d3155efcfbf503b57c5fd94983aa388a70ae3c57e0c85ef",
+        "sha256:ca3d5f00a0a6900020298ded10680e8180f834aed82b41dce652f043456c396b",
+        "sha256:db81851098a5b8180875ab1c7604dd9307428f1de27787c6d7c84a7e39bbdb62",
+        "sha256:e08326711f84c93c6bc0f2f396fc1a05e66abaad5a6a6ba6345f77bb6e917c55",
+        "sha256:e8cf4e11006cdedcf0e9196eee948744b58bc16a773b44df78ae9623015cacbe",
+        "sha256:eb6607956511b02f74b105e3341e861a5ee74b03a2c18096ea5432916297256b",
+        "sha256:f1cdccadb843f498d721907fc0dc5389d0b879aa01c490a554784234b30ebbb1"
+      ],
+      "reason": "The card now says both the real-tree and planted sessions come from the seam factory and are closed in afterAll.",
+      "sources": [
+        {
+          "blob": "6d7d48927cec4c9acf3442022a1cf1ba57698b09",
+          "path": "dashboard/src/test/wireFixtureGuard.test.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/test/wireFixtureGuard.test.ts"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-8X764V",
+      "items": [
+        "sha256:1d405ba7ca957fc4e54661c75e1e74da975e8ace114832e7299aa00b2aae6b5c"
+      ],
+      "reason": "The development-support paragraph and its evidence line now state the single seam and the retired alias instead of the TypeScript 6 alias allowlist.",
+      "sources": [
+        {
+          "blob": "f8ef50803a37116e6798b93f72d2ac7ea699b043",
+          "path": "dashboard/src/test/compilerApiAlias.test.ts"
+        },
+        {
+          "blob": "771f7d92ccdafc11e415c959496adf01d775a9d4",
+          "path": "dashboard/src/test/compilerProgram.ts"
+        },
+        {
+          "blob": "1ddd0906e956cd4a2f3c851f15db9687894414cc",
+          "path": "dashboard/src/test/fixtureOverrides.test.ts"
+        },
+        {
+          "blob": "b6e79bb85afd61a3a554983840dc0fd6f0ea7895",
+          "path": "dashboard/src/test/loadIndependence.test.ts"
+        },
+        {
+          "blob": "6d7d48927cec4c9acf3442022a1cf1ba57698b09",
+          "path": "dashboard/src/test/wireFixtureGuard.test.ts"
+        },
+        {
+          "blob": "8c7fdcd4a86228219ba86e14bb16588b3149b02e",
+          "path": "dashboard/src/test/wireFixtureGuard.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-BV991S",
+      "items": [
+        "sha256:2c23bd62be538290e184f16da339a3111b9fd0de1a270a9cf7da2fc9a4fa25de"
+      ],
+      "reason": "The deleted lines are the pre-port compiler-API import block in the guard; the module now reads a CompilerProgram session from the seam.",
+      "subject": "hunk:sha256:2c23bd62be538290e184f16da339a3111b9fd0de1a270a9cf7da2fc9a4fa25de"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "190b7d582a725e8e76a6540a5680aaebc673b3ef",
+            "content": "sha256:faf063be7e640d87d32b5c128ab116e844beb90bdc4cec3654e2243d63c20d70",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "519f771c5641f53166d6216714b448d1dc1c80a8",
+            "content": "sha256:219a8c4ff20f488b89bf86a3e49049e8bbefc004b2996355a1355e012bd2ec9c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-8ZDDHS"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-BXCDQY",
+      "items": [
+        "sha256:62c93610139f2878d403ac0744fcb97db7bc6e68cd8e7f0c6be48c3c680e9800"
+      ],
+      "reason": "L23 main-merge sync: the covered profile realization moved with the regenerated candidate (no-op); statement and revision unchanged.",
+      "revision": 2,
+      "subject": "INV-Y2SXDZ"
+    },
+    {
+      "disposition": "changed",
+      "effect": "retire",
+      "id": "ROW-C1ZS3V",
+      "items": [
+        "sha256:e354dc1d86fd34d48aa68231aef1544020965f6390a64d33e94e3603c3f26f0a"
+      ],
+      "reason": "The alias is retired: the three test files read TypeScript 7 through the single compiler seam, and the manifest, lock and lint configuration no longer admit the alias. The debt is closed.",
+      "revision": 2,
+      "subject": "WKN-FKPS7C"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-C5CGJC",
+      "items": [
+        "sha256:06edf4046655cd1302443b170905a83f6b116949241805bdd19652f41ad1ed1f"
+      ],
+      "reason": "The dependent record was re-read and re-confirmed at candidate aa6179f2 after the main merge.",
+      "revision": 48,
+      "subject": "DPD-78737N"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-CATH8B",
+      "items": [
+        "sha256:a84f3ea2dce7c9b333f6f25f79f4c480043980f84ee9a7b21b1ebbeb9d703314"
+      ],
+      "reason": "The dependent record was re-read and re-confirmed at candidate aa6179f2 after the main merge.",
+      "revision": 20,
+      "subject": "DPD-FR0VZP"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7VGMWY",
+          "revision": 2
+        },
+        {
+          "id": "INV-XG226D",
+          "revision": 2
+        },
+        {
+          "id": "INV-XWNDYE",
+          "revision": 1
+        },
+        {
+          "id": "INV-Y2SXDZ",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-CJAF7Y",
+      "items": [
+        "sha256:a49254079e560ebd680fcf353c703a8e389cc74f14f486cdd8dd45adbd994fcf"
+      ],
+      "reason": "All four members were examined at their current revisions; this leaf changes no Python runtime or uv guarantee.",
+      "revision": 3,
+      "subject": "FAM-Z69A94"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-G68V5H",
+      "items": [
+        "sha256:26240300f0ad03cf3251bcaaf6e6c2f0f8d2a59765eb8b18e7a89e9c8bd3bff4"
+      ],
+      "reason": "L22 sync: the root overview row is re-recorded after the dashboard files changed; its prose remains true.",
+      "sources": [
+        {
+          "blob": "ed59621ee175228b3b6d723677965d7535d9d1b8",
+          "path": "dashboard/.oxlintrc.json"
+        },
+        {
+          "blob": "5be4a0043a9133dbd4ef49eb9eef1c3addce1568",
+          "path": "dashboard/package-lock.json"
+        },
+        {
+          "blob": "de887fef64730c6d2d99672a4a7ca2a9c1bc1535",
+          "path": "dashboard/package.json"
+        }
+      ],
+      "subject": "onboarding:overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "190b7d582a725e8e76a6540a5680aaebc673b3ef",
+            "content": "sha256:faf063be7e640d87d32b5c128ab116e844beb90bdc4cec3654e2243d63c20d70",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "519f771c5641f53166d6216714b448d1dc1c80a8",
+            "content": "sha256:219a8c4ff20f488b89bf86a3e49049e8bbefc004b2996355a1355e012bd2ec9c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-VY12CQ"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-GRJYRS",
+      "items": [
+        "sha256:5ee2354580cb14dfb1684fd1cda66d2234ef9ecc46ccef7bac58daab0c47dfa1"
+      ],
+      "reason": "L23 main-merge sync: the covered profile realization moved with the regenerated candidate (no-op); statement and revision unchanged.",
+      "revision": 1,
+      "subject": "INV-8B9XTK"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-JS546C",
+      "items": [
+        "sha256:eb3711a711b1baa9cc1ab78d41a42c790722f987cc6d6d7075a9325c745fd223"
+      ],
+      "reason": "New card for the single seam: program construction, the virtual tree, the option set and the unstable imports.",
+      "sources": [
+        {
+          "blob": "771f7d92ccdafc11e415c959496adf01d775a9d4",
+          "path": "dashboard/src/test/compilerProgram.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/test/compilerProgram.ts"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-K27KSK",
+      "items": [
+        "sha256:dcb137702d4537b36cfc91ced4be7897216524100b847e4e5f1629095d274c59"
+      ],
+      "reason": "The card now describes the override probes reading semantic diagnostics from the seam session instead of the TypeScript 6 alias.",
+      "sources": [
+        {
+          "blob": "1ddd0906e956cd4a2f3c851f15db9687894414cc",
+          "path": "dashboard/src/test/fixtureOverrides.test.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/test/fixtureOverrides.test.ts"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-KCHN1R",
+      "items": [
+        "sha256:c8933b4a1cc823e427f1e08066e8f873a0377d705fa4a2daefbcf2cbeef7301c"
+      ],
+      "reason": "The load-independence scanner still flags the L86 vi.setConfig bounds; the observation stands and its recorded place follows the rewritten scanner file.",
+      "revision": 3,
+      "subject": "WKN-RJTFPF"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "190b7d582a725e8e76a6540a5680aaebc673b3ef",
+            "content": "sha256:f56d6af4fc631937a91e182dbad06917d412a17cb113e9b507377246ee10ec7b",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "519f771c5641f53166d6216714b448d1dc1c80a8",
+            "content": "sha256:afc6a0079bd4df976493ccac8e155f88d6a26c15e4b52c973c780c5e544ca458",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-5KKG1K"
+        },
+        {
+          "after": {
+            "blob": "190b7d582a725e8e76a6540a5680aaebc673b3ef",
+            "content": "sha256:992899f0afb73fe33d373ba00e3f50b6e3ded078c7eb1298b8bf1ab0770c0f8b",
+            "locator": {
+              "end": 587,
+              "kind": "line_range",
+              "start": 587
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "519f771c5641f53166d6216714b448d1dc1c80a8",
+            "content": "sha256:b870fa9cc59d10a3c5fe060155379bc8381970efa5d5968d8098d55280cadc4c",
+            "locator": {
+              "end": 587,
+              "kind": "line_range",
+              "start": 587
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-Z74C0T"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-MPAB40",
+      "items": [
+        "sha256:ccaa28acac6db382f4696f692190b2da720a478dfb3d077dac598e9d05a3e85e"
+      ],
+      "reason": "L23 main-merge sync: the covered profile realization moved with the regenerated candidate (no-op); statement and revision unchanged.",
+      "revision": 1,
+      "subject": "INV-JFXH4G"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "5be4a0043a9133dbd4ef49eb9eef1c3addce1568",
+            "content": "sha256:ee8f1ffbbd6ac4c6566b4b5e94a2d65117792c92a7a6a05475d6f7c17fbfd0bb",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/package-lock.json"
+          },
+          "before": {
+            "blob": "18a32147ca7d526d47991da5d46e7c7e02c87205",
+            "content": "sha256:c094b6d45e9beffed5871f1f2e1c9384fb1d9be006040caa57f49e621849546a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/package-lock.json"
+          },
+          "id": "RLZ-5ZX6RJ"
+        },
+        {
+          "after": {
+            "blob": "de887fef64730c6d2d99672a4a7ca2a9c1bc1535",
+            "content": "sha256:e53c5ec3d5e6ceac8272ec7db629792e4745009c8eb980ba23b60d8f312128e1",
+            "locator": {
+              "end": 62,
+              "kind": "line_range",
+              "start": 26
+            },
+            "path": "dashboard/package.json"
+          },
+          "before": {
+            "blob": "bf589d8858f08c89a19fd6268a971dbc5e69cfcf",
+            "content": "sha256:36400903e48105bb57a67e49e3534a984fafa30402b3b2cd6a2718dcb2149c9a",
+            "locator": {
+              "end": 62,
+              "kind": "line_range",
+              "start": 26
+            },
+            "path": "dashboard/package.json"
+          },
+          "id": "RLZ-SKKZSS"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-N2FE0C",
+      "items": [
+        "sha256:ef192f8d7de9b0eeccfad297af156e9dd8e83c39a04dae821d4ea90c570e8e01"
+      ],
+      "reason": "L22 sync: the dashboard declarations range and lock realization were re-anchored to the refreshed lock; statement and revision unchanged.",
+      "revision": 1,
+      "subject": "INV-GNEXD9"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b6e79bb85afd61a3a554983840dc0fd6f0ea7895",
+            "content": "sha256:cfb32a5054a2c111436a33150c4a69f4b9d48d1f4daa5998b32c662ba3880634",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/test/loadIndependence.test.ts"
+          },
+          "before": {
+            "blob": "ea6923d301abe7065f0cd1533c6a573153c2bf56",
+            "content": "sha256:bfb986f19d961531c930783cdf41fd740db301a58487b75e57db9ce99ff4d655",
+            "locator": {
+              "kind": "symbol",
+              "name": "scan"
+            },
+            "path": "dashboard/src/test/loadIndependence.test.ts"
+          },
+          "id": "RLZ-K87BJE"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-P0V5RN",
+      "items": [
+        "sha256:ee9914c7d29a521d897e5a3a4b91d8ef8609324ca81ff4ceabab50b76a8ad65d"
+      ],
+      "reason": "The load-independence scanner now parses literal data through the single compiler seam; its timing/state-class rejections and exemptions are unchanged, so the realization is re-anchored at the file.",
+      "revision": 1,
+      "subject": "INV-5VQQ6S"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "5be4a0043a9133dbd4ef49eb9eef1c3addce1568",
+            "content": "sha256:ee8f1ffbbd6ac4c6566b4b5e94a2d65117792c92a7a6a05475d6f7c17fbfd0bb",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/package-lock.json"
+          },
+          "before": {
+            "blob": "18a32147ca7d526d47991da5d46e7c7e02c87205",
+            "content": "sha256:c094b6d45e9beffed5871f1f2e1c9384fb1d9be006040caa57f49e621849546a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/package-lock.json"
+          },
+          "id": "RLZ-CG0XZ9"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-PKZ79V",
+      "items": [
+        "sha256:25fbe04e43f2eff297b0ab55d8a30a24dbd49f697decc56a94b2cb8ae2de0851"
+      ],
+      "reason": "L22 sync: the lock realization was re-anchored to the refreshed lock; statement and revision unchanged.",
+      "revision": 1,
+      "subject": "INV-XHJ6ZG"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "190b7d582a725e8e76a6540a5680aaebc673b3ef",
+            "content": "sha256:f56d6af4fc631937a91e182dbad06917d412a17cb113e9b507377246ee10ec7b",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "519f771c5641f53166d6216714b448d1dc1c80a8",
+            "content": "sha256:afc6a0079bd4df976493ccac8e155f88d6a26c15e4b52c973c780c5e544ca458",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-DWBCCP"
+        },
+        {
+          "after": {
+            "blob": "190b7d582a725e8e76a6540a5680aaebc673b3ef",
+            "content": "sha256:d22e3355f747aa5f94eb193735d9cc713b9ec82dcaf3d7fc7159f97de74a0f8e",
+            "locator": {
+              "end": 3183,
+              "kind": "line_range",
+              "start": 3183
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "519f771c5641f53166d6216714b448d1dc1c80a8",
+            "content": "sha256:d22e3355f747aa5f94eb193735d9cc713b9ec82dcaf3d7fc7159f97de74a0f8e",
+            "locator": {
+              "end": 3183,
+              "kind": "line_range",
+              "start": 3183
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-NWT7HW"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-R9FDQR",
+      "items": [
+        "sha256:99b8e8def72598151a4978d7aa01d41f069c5bda3f56bd26963b9f3e4814622a"
+      ],
+      "reason": "L23 main-merge sync: the covered profile realization moved with the regenerated candidate (no-op); statement and revision unchanged.",
+      "revision": 2,
+      "subject": "INV-FRMTDQ"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-SER8E5",
+      "items": [
+        "sha256:4ade86e2f6f0d43e153fb9185411c2e5f0c2b3c305641013bfef968400da42e3"
+      ],
+      "reason": "The deleted lockfile lines are the retired alias's resolved entries; npm rewrote the lock during the sync and the surviving resolution is mechanical, covered by INV-41H1CS's lock rule.",
+      "subject": "hunk:sha256:4ade86e2f6f0d43e153fb9185411c2e5f0c2b3c305641013bfef968400da42e3"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a54aa8a2f30a22785420514e7cfd82be4f81b833",
+            "content": "sha256:87289a81b5183d4b2f0bc66decb687918460a8df21386239f13497f36415bbc8",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_module_and_profile_playwright_carriers_agree"
+            },
+            "path": "mcp/tests/test_dependency_refresh_automation.py"
+          },
+          "before": {
+            "blob": "a54aa8a2f30a22785420514e7cfd82be4f81b833",
+            "content": "sha256:87289a81b5183d4b2f0bc66decb687918460a8df21386239f13497f36415bbc8",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_module_and_profile_playwright_carriers_agree"
+            },
+            "path": "mcp/tests/test_dependency_refresh_automation.py"
+          },
+          "id": "PRF-89B3RX"
+        },
+        {
+          "after": {
+            "blob": "a54aa8a2f30a22785420514e7cfd82be4f81b833",
+            "content": "sha256:780125c8c63c705567db8747d521dbbcf6960fd57998fc994c3521419205f5eb",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_profile_playwright_image_tracks_the_dashboard_lockfile"
+            },
+            "path": "mcp/tests/test_dependency_refresh_automation.py"
+          },
+          "before": {
+            "blob": "a54aa8a2f30a22785420514e7cfd82be4f81b833",
+            "content": "sha256:780125c8c63c705567db8747d521dbbcf6960fd57998fc994c3521419205f5eb",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_profile_playwright_image_tracks_the_dashboard_lockfile"
+            },
+            "path": "mcp/tests/test_dependency_refresh_automation.py"
+          },
+          "id": "PRF-D1Y3FK"
+        },
+        {
+          "after": {
+            "blob": "a54aa8a2f30a22785420514e7cfd82be4f81b833",
+            "content": "sha256:f62d4b4702c5633936ccab31c4c952802e72d41a94673e973ddd190122660022",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_profile_rail_lock_digests_track_both_runtime_lockfiles"
+            },
+            "path": "mcp/tests/test_dependency_refresh_automation.py"
+          },
+          "before": {
+            "blob": "a54aa8a2f30a22785420514e7cfd82be4f81b833",
+            "content": "sha256:f62d4b4702c5633936ccab31c4c952802e72d41a94673e973ddd190122660022",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_profile_rail_lock_digests_track_both_runtime_lockfiles"
+            },
+            "path": "mcp/tests/test_dependency_refresh_automation.py"
+          },
+          "id": "PRF-E4FC7T"
+        },
+        {
+          "after": {
+            "blob": "190b7d582a725e8e76a6540a5680aaebc673b3ef",
+            "content": "sha256:faf063be7e640d87d32b5c128ab116e844beb90bdc4cec3654e2243d63c20d70",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "519f771c5641f53166d6216714b448d1dc1c80a8",
+            "content": "sha256:219a8c4ff20f488b89bf86a3e49049e8bbefc004b2996355a1355e012bd2ec9c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-KGQVY0"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-SY4EC7",
+      "items": [
+        "sha256:d316cfa37c72c23dfbd61b0670f04bfa560990ec6dd53dea82d5e4e3f87ec861"
+      ],
+      "reason": "L22 sync: the invariant's profile and Python-test realizations moved with the regenerated candidate; statement and revision unchanged.",
+      "revision": 1,
+      "subject": "INV-EKZD14"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-48C3DS",
+          "revision": 1
+        },
+        {
+          "id": "INV-5VQQ6S",
+          "revision": 1
+        },
+        {
+          "id": "INV-WZAMFR",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-T3NMGC",
+      "items": [
+        "sha256:659c37badaa6b7ab0e36ed379318f822807e0e0f80d61f044910231a2c72c1b9"
+      ],
+      "reason": "All three members were examined at their current revisions; INV-5VQQ6S's realization moved to the rewritten scanner file without changing the family's guarantee.",
+      "revision": 2,
+      "subject": "FAM-98S8TF"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ed59621ee175228b3b6d723677965d7535d9d1b8",
+            "content": "sha256:b316f371dddfb1424efd5b7a67d056e004aa12f76ff4c0e614d53d160fc8c5cd",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/.oxlintrc.json"
+          },
+          "before": {
+            "blob": "8cfbfe42cda23045025c901a5c99af2d5318b9f9",
+            "content": "sha256:4255553124f5eb32950c5a0af53aaffea3596648e269efd87a5b6d088f9314c2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/.oxlintrc.json"
+          },
+          "id": "RLZ-6WHS2Q"
+        },
+        {
+          "after": {
+            "blob": "de887fef64730c6d2d99672a4a7ca2a9c1bc1535",
+            "content": "sha256:2ca6f773ed38c61cc901628e59836f89a588c17b98c99498b0740e228c943124",
+            "locator": {
+              "end": 14,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "dashboard/package.json"
+          },
+          "before": {
+            "blob": "bf589d8858f08c89a19fd6268a971dbc5e69cfcf",
+            "content": "sha256:2ca6f773ed38c61cc901628e59836f89a588c17b98c99498b0740e228c943124",
+            "locator": {
+              "end": 14,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "dashboard/package.json"
+          },
+          "id": "RLZ-8XXMGS"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-TA966D",
+      "items": [
+        "sha256:be5c90dedb4bcb5364453a00230b970ab848525cb3373f994e4c42e1d6f18d42"
+      ],
+      "reason": "The oxlint configuration still runs the same rule set over the dashboard; its restricted-import entry now bans the retired compiler alias, so the realization is re-anchored at the file.",
+      "revision": 1,
+      "subject": "INV-9Z6JJ0"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "190b7d582a725e8e76a6540a5680aaebc673b3ef",
+            "content": "sha256:faf063be7e640d87d32b5c128ab116e844beb90bdc4cec3654e2243d63c20d70",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "519f771c5641f53166d6216714b448d1dc1c80a8",
+            "content": "sha256:219a8c4ff20f488b89bf86a3e49049e8bbefc004b2996355a1355e012bd2ec9c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-SM460F"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-TRGGSQ",
+      "items": [
+        "sha256:d0367c65d5eb341bc2e62c2c16121ff2a6d4f375c93e0f3ffe463ee376a1dcb4"
+      ],
+      "reason": "L23 main-merge sync: the covered profile realization moved with the regenerated candidate (no-op); statement and revision unchanged.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-VRZFK9",
+      "items": [
+        "sha256:28436a5816c8e4fea5ecf72b2a20eabcfc0c2d967bf97462a3ac5e0aaf17486e"
+      ],
+      "reason": "The deleted lines are the pre-seam program construction and imports in the guard test; both sessions now come from compilerProgram.ts.",
+      "subject": "hunk:sha256:28436a5816c8e4fea5ecf72b2a20eabcfc0c2d967bf97462a3ac5e0aaf17486e"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-W2KJGC",
+      "items": [
+        "sha256:3f849878ad6b39978066bf197eb1b0bd95c7ee800b0bb67be6f921d856f8fd8b"
+      ],
+      "reason": "The card now describes the single virtual snippet opened through the seam factory and the unchanged scanner rules.",
+      "sources": [
+        {
+          "blob": "b6e79bb85afd61a3a554983840dc0fd6f0ea7895",
+          "path": "dashboard/src/test/loadIndependence.test.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/test/loadIndependence.test.ts"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-YRDQRS",
+      "items": [
+        "sha256:f1cdccadb843f498d721907fc0dc5389d0b879aa01c490a554784234b30ebbb1"
+      ],
+      "reason": "The deleted lines are the pre-seam program construction and imports in the guard test; both sessions now come from compilerProgram.ts.",
+      "subject": "hunk:sha256:f1cdccadb843f498d721907fc0dc5389d0b879aa01c490a554784234b30ebbb1"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:dbb25304d68bdb1c57041d6e2572171f90d81df030c5ee0ae9114e1bf13c8396",
+      "record": "DEC-V5J7MF",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-30T16:12:22+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L23",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "434fca73-7b56-45c0-80f7-70abd0e94374",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:42dfbdb36fe880107b38e2dc13723cf446fdb871aa6b77c5655518b0c47f20e9",
+      "record": "DPD-78737N",
+      "revision": 47,
+      "writer": {
+        "at": "2026-11-30T20:10:58+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L23",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "434fca73-7b56-45c0-80f7-70abd0e94374",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:ee25a61ad16447191b8daf30eb6b7be2ea285aee472947f1acd74d59a642224d",
+      "record": "DPD-78737N",
+      "revision": 48,
+      "writer": {
+        "at": "2026-12-01T00:05:13+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L23",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "434fca73-7b56-45c0-80f7-70abd0e94374",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:e80826a142834095e14e5cbc712c9c7561f8f1691e2d3fa3b461c23199b08dd8",
+      "record": "DPD-FR0VZP",
+      "revision": 19,
+      "writer": {
+        "at": "2026-11-30T20:10:58+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L23",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "434fca73-7b56-45c0-80f7-70abd0e94374",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:ad153edbeece0374ca056d9ed605d07265882c775b03a600922110f2b75fbb88",
+      "record": "DPD-FR0VZP",
+      "revision": 20,
+      "writer": {
+        "at": "2026-12-01T00:05:13+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L23",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "434fca73-7b56-45c0-80f7-70abd0e94374",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:d27540eae74101fab8b8b609a102bee2f1f8141258d9302f4145041b846d13b8",
+      "record": "INV-C9JJFK",
+      "revision": 2,
+      "writer": {
+        "at": "2026-11-30T16:12:22+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L23",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "434fca73-7b56-45c0-80f7-70abd0e94374",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:55f0e4e288bfc8b7ee3bafbfb1bd3f44136b3b4700282bd5409642ece4b7c008",
+      "record": "WKN-FKPS7C",
+      "revision": 2,
+      "writer": {
+        "at": "2026-11-30T16:12:22+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L23",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "434fca73-7b56-45c0-80f7-70abd0e94374",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:60a65f0a7770986207e1cc1a30a965c1381b99359446c871b6517e2c78b3849b",
+      "record": "WKN-RJTFPF",
+      "revision": 3,
+      "writer": {
+        "at": "2026-11-30T16:12:22+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L23",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "434fca73-7b56-45c0-80f7-70abd0e94374",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    }
+  ]
+}

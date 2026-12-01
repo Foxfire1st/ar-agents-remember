@@ -3,8 +3,8 @@
   "proves": [
     {
       "anchor": {
-        "blob": "e573596b767c5f72d5b171514b788d64106c8e58",
-        "content": "sha256:20f7cec41f22d1f5319d21b9e7e0cd591419144ff2aad7a1f9526894dba60836",
+        "blob": "050c9b56ec0d4d874877cac32558776def711d5f",
+        "content": "sha256:c465c1c62ea7c826910e57cbb1eda7be3cf41dd3e227f127043aaf75156af6db",
         "locator": {
           "kind": "symbol",
           "name": "ProductionOwnerClockTests.test_every_recurring_caller_attributes_each_stage_and_drains_repeated_cancel"
@@ -20,8 +20,8 @@
     },
     {
       "anchor": {
-        "blob": "e573596b767c5f72d5b171514b788d64106c8e58",
-        "content": "sha256:20f7cec41f22d1f5319d21b9e7e0cd591419144ff2aad7a1f9526894dba60836",
+        "blob": "050c9b56ec0d4d874877cac32558776def711d5f",
+        "content": "sha256:c465c1c62ea7c826910e57cbb1eda7be3cf41dd3e227f127043aaf75156af6db",
         "locator": {
           "kind": "symbol",
           "name": "ProductionOwnerClockTests.test_every_recurring_caller_attributes_each_stage_and_drains_repeated_cancel"
@@ -39,8 +39,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "e573596b767c5f72d5b171514b788d64106c8e58",
-        "content": "sha256:20f7cec41f22d1f5319d21b9e7e0cd591419144ff2aad7a1f9526894dba60836",
+        "blob": "050c9b56ec0d4d874877cac32558776def711d5f",
+        "content": "sha256:c465c1c62ea7c826910e57cbb1eda7be3cf41dd3e227f127043aaf75156af6db",
         "locator": {
           "kind": "symbol",
           "name": "ProductionOwnerClockTests.test_every_recurring_caller_attributes_each_stage_and_drains_repeated_cancel"
@@ -58,12 +58,12 @@
   ],
   "references": {
     "1": {
-      "note": "F01/F02: exact thread CPU through the actual recurring owner callers.\n\nAnchor: `ProductionOwnerClockTests.test_every_recurring_caller_attributes_each_stage_and_drains_repeated_cancel`",
+      "note": "F01/F02: exact thread CPU through the actual recurring owner callers.",
       "targets": [
         {
           "anchor": {
-            "blob": "e573596b767c5f72d5b171514b788d64106c8e58",
-            "content": "sha256:f91e90d9efe6754c772841c436c86ca4e798eecfb66a450076251cc812e335bb",
+            "blob": "050c9b56ec0d4d874877cac32558776def711d5f",
+            "content": "sha256:6850d72b89b834c9db100a54c88aa85fed6f9005cb8b3a34cefe027773988838",
             "locator": {
               "end": 232,
               "kind": "line_range",
@@ -75,12 +75,12 @@
       ]
     },
     "2": {
-      "note": "The controlled recurring-owner proof supplies the optional usage port\n\nAnchor: `ProductionOwnerClockTests.test_every_recurring_caller_attributes_each_stage_and_drains_repeated_cancel`",
+      "note": "The controlled recurring-owner proof supplies the optional usage port",
       "targets": [
         {
           "anchor": {
-            "blob": "e573596b767c5f72d5b171514b788d64106c8e58",
-            "content": "sha256:f91e90d9efe6754c772841c436c86ca4e798eecfb66a450076251cc812e335bb",
+            "blob": "050c9b56ec0d4d874877cac32558776def711d5f",
+            "content": "sha256:6850d72b89b834c9db100a54c88aa85fed6f9005cb8b3a34cefe027773988838",
             "locator": {
               "end": 232,
               "kind": "line_range",

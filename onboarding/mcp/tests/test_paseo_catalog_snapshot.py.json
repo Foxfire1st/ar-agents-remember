@@ -3,12 +3,12 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Unknown and saved responses preserve files, make no bridge call, invent no error and carry no start decision.\n\nAnchor: `SavedCatalogRouteTests.test_route_reads_only_and_never_decides_a_start`",
+      "note": "Unknown and saved responses preserve files, make no bridge call, invent no error and carry no start decision.",
       "targets": [
         {
           "anchor": {
-            "blob": "415e58b7f127ea2dd3e799207cf0db6c09ed1e78",
-            "content": "sha256:08b5b755fe20fe72edee6c0f4102423b73b0b1bf920cb412e3369fe964826871",
+            "blob": "d05d00dd214dc74be6f903ae782f6f62596701c1",
+            "content": "sha256:3cecf7a053423a9845a63073da3fc0af622d558b7c17edf454cd6b29b34b3990",
             "locator": {
               "end": 56,
               "kind": "line_range",

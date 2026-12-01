@@ -1,0 +1,499 @@
+{
+  "closed": true,
+  "leaf": "261125-DEP-L28",
+  "rows": [
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-06A3FD",
+      "items": [
+        "sha256:e6dcc291c507c97bc3e99eb05fc573f3ec148f7aa20e807651aba69468fc717f"
+      ],
+      "reason": "Re-confirmed CONTRIBUTING.md whole at the post-L10 merged candidate: its statements remain accurate with the ctrace coverage core, the jsdom Storage restore and the renewed certification-profile digests; the evidence-lane link that L10 changed was re-resolved at the new tree.",
+      "revision": 38,
+      "subject": "DPD-78737N"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-1AX2HS",
+      "items": [],
+      "reason": "Brought the card up to date for this candidate: the jsdom Storage restore is described beside the other bootstrap stubs, and its evidence line names the added block at lines 8-23.",
+      "sources": [
+        {
+          "blob": "0c6c1918d8c4dc55fdf23dc274050d9090e6ee94",
+          "path": "dashboard/src/test/setup.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/test/setup.ts"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ee49199c1174c8d285d33cebbe6375b2c87aef6c",
+            "content": "sha256:9c98c2a1a32b5b7e8126acbe8e95104fc3d6a70961930e6721469aa23f06f6fc",
+            "locator": {
+              "end": 102,
+              "kind": "line_range",
+              "start": 43
+            },
+            "path": "pyproject.toml"
+          },
+          "before": {
+            "blob": "12df9eb6ff6f77f6562e679634a7e61591789d15",
+            "content": "sha256:9c98c2a1a32b5b7e8126acbe8e95104fc3d6a70961930e6721469aa23f06f6fc",
+            "locator": {
+              "end": 102,
+              "kind": "line_range",
+              "start": 43
+            },
+            "path": "pyproject.toml"
+          },
+          "id": "RLZ-J8BDZ5"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-2TPNKP",
+      "items": [],
+      "reason": "Re-anchored the realization in the changed pyproject.toml file; the locator is unchanged and the recorded blob and content were re-recorded at the candidate.",
+      "revision": 1,
+      "subject": "INV-Y212FN"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ee49199c1174c8d285d33cebbe6375b2c87aef6c",
+            "content": "sha256:f8035ac778451023ba99425cd36bc190bd5aa15fd1e438a1777e534d07ff5933",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "pyproject.toml"
+          },
+          "before": {
+            "blob": "12df9eb6ff6f77f6562e679634a7e61591789d15",
+            "content": "sha256:f07a3ba9cee17b720f70bc5892678231981209f3fb15cc27dc7c73dcb244fd47",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "pyproject.toml"
+          },
+          "id": "RLZ-G47RTT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-2WEW7K",
+      "items": [],
+      "reason": "Re-anchored the whole-file realization in the changed pyproject.toml file; the locator is unchanged and the recorded blob and content were re-recorded at the candidate.",
+      "revision": 1,
+      "subject": "INV-PDCN3H"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-37JSGF",
+      "items": [
+        "sha256:85bcf8b23bf3e434aa456d4b1993e50e0f366cb03388e92eddf527fbf941a0c9"
+      ],
+      "reason": "Reviewed onboarding/overview.md against the candidate: it fixes no coverage core and its test-and-coverage statements remain true; the [tool.coverage.run] core selection is a file-level contract carried by the pyproject.toml card, so the repository overview needs no change.",
+      "sources": [
+        {
+          "blob": "ee49199c1174c8d285d33cebbe6375b2c87aef6c",
+          "path": "pyproject.toml"
+        }
+      ],
+      "subject": "onboarding:overview"
+    },
+    {
+      "considered": [
+        "FAM-QH2SJV",
+        "FAM-WDBEQS",
+        "FAM-98S8TF"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-3PMSV5",
+      "items": [],
+      "reason": "Examined FAM-QH2SJV, FAM-WDBEQS and FAM-98S8TF: none states a joint guarantee for which this coverage-core rule is needed, and the rule stays local to its file card.",
+      "revision": 1,
+      "subject": "membership:INV-VGWQF7"
+    },
+    {
+      "considered": [
+        "FAM-QH2SJV",
+        "FAM-WDBEQS",
+        "FAM-98S8TF"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-5629K2",
+      "items": [],
+      "reason": "Examined FAM-QH2SJV, FAM-WDBEQS and FAM-98S8TF: none states a joint guarantee for which this jsdom-storage rule is needed, and the rule stays local to its file card.",
+      "revision": 1,
+      "subject": "membership:INV-1R7N0A"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ee49199c1174c8d285d33cebbe6375b2c87aef6c",
+            "content": "sha256:168478cc5c8cf55e8a986fda39158b85568d38aab21c78de2db09f49aefb6611",
+            "locator": {
+              "end": 102,
+              "kind": "line_range",
+              "start": 77
+            },
+            "path": "pyproject.toml"
+          },
+          "before": {
+            "blob": "12df9eb6ff6f77f6562e679634a7e61591789d15",
+            "content": "sha256:168478cc5c8cf55e8a986fda39158b85568d38aab21c78de2db09f49aefb6611",
+            "locator": {
+              "end": 102,
+              "kind": "line_range",
+              "start": 77
+            },
+            "path": "pyproject.toml"
+          },
+          "id": "RLZ-ZNG478"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-6FTWT1",
+      "items": [],
+      "reason": "Re-anchored the realization in the changed pyproject.toml file; the locator is unchanged and the recorded blob and content were re-recorded at the candidate.",
+      "revision": 1,
+      "subject": "INV-R3NNHK"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-B893T6",
+      "items": [
+        "sha256:daba21d88ebe39e029725c30ae70527da0eb03ecb4d877f5cd5392eb8db841d7"
+      ],
+      "reason": "Reviewed onboarding/dashboard/src/overview.md against the candidate: its test-bootstrap sentence still describes the shared setup file and remains true; the new jsdom Storage restore is a file-level contract carried by the setup.ts card, so the route overview needs no change.",
+      "sources": [
+        {
+          "blob": "0c6c1918d8c4dc55fdf23dc274050d9090e6ee94",
+          "path": "dashboard/src/test/setup.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ee49199c1174c8d285d33cebbe6375b2c87aef6c",
+            "content": "sha256:008118c11012ad848e7e7939f0b59c1cfc5f6506296e15c5ccd9d151dff13c44",
+            "locator": {
+              "end": 63,
+              "kind": "line_range",
+              "start": 48
+            },
+            "path": "pyproject.toml"
+          },
+          "before": {
+            "blob": "12df9eb6ff6f77f6562e679634a7e61591789d15",
+            "content": "sha256:008118c11012ad848e7e7939f0b59c1cfc5f6506296e15c5ccd9d151dff13c44",
+            "locator": {
+              "end": 63,
+              "kind": "line_range",
+              "start": 48
+            },
+            "path": "pyproject.toml"
+          },
+          "id": "RLZ-5VS7K4"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-CFCYD2",
+      "items": [],
+      "reason": "Re-anchored the realization in the changed pyproject.toml file; the locator is unchanged and the recorded blob and content were re-recorded at the candidate.",
+      "revision": 2,
+      "subject": "INV-45HR10"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-DRYZXD",
+      "items": [],
+      "reason": "Brought the card up to date for this candidate: the [tool.coverage.run] core selection is described with its sysmon-context rationale, and the budget and dated-raise line references moved with the six added configuration lines.",
+      "sources": [
+        {
+          "blob": "ee49199c1174c8d285d33cebbe6375b2c87aef6c",
+          "path": "pyproject.toml"
+        }
+      ],
+      "subject": "onboarding:pyproject.toml"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ee49199c1174c8d285d33cebbe6375b2c87aef6c",
+            "content": "sha256:93d34e96490d4e9d8dde4d690e35d76d047ddf18232fa4ec484e3112a53547f1",
+            "locator": {
+              "end": 63,
+              "kind": "line_range",
+              "start": 43
+            },
+            "path": "pyproject.toml"
+          },
+          "before": {
+            "blob": "12df9eb6ff6f77f6562e679634a7e61591789d15",
+            "content": "sha256:93d34e96490d4e9d8dde4d690e35d76d047ddf18232fa4ec484e3112a53547f1",
+            "locator": {
+              "end": 63,
+              "kind": "line_range",
+              "start": 43
+            },
+            "path": "pyproject.toml"
+          },
+          "id": "RLZ-K8HAHJ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-F7F4YD",
+      "items": [],
+      "reason": "Re-anchored the realization in the changed pyproject.toml file; the locator is unchanged and the recorded blob and content were re-recorded at the candidate.",
+      "revision": 2,
+      "subject": "INV-EQMWCB"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ee49199c1174c8d285d33cebbe6375b2c87aef6c",
+            "content": "sha256:491f64c08426768394069607b3be0fb9b7d786a7920b9f6f8f01cd6b8d1cf425",
+            "locator": {
+              "end": 376,
+              "kind": "line_range",
+              "start": 376
+            },
+            "path": "pyproject.toml"
+          },
+          "before": {
+            "blob": "12df9eb6ff6f77f6562e679634a7e61591789d15",
+            "content": "sha256:491f64c08426768394069607b3be0fb9b7d786a7920b9f6f8f01cd6b8d1cf425",
+            "locator": {
+              "end": 370,
+              "kind": "line_range",
+              "start": 370
+            },
+            "path": "pyproject.toml"
+          },
+          "id": "RLZ-YH43T3"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-JEXGYW",
+      "items": [],
+      "reason": "Re-anchored the unit budget declaration after the six-line [tool.coverage.run] insertion moved its line from 370 to 376; the invariant's meaning is unchanged.",
+      "revision": 4,
+      "subject": "INV-Q2VTFP"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-R13ENZ",
+      "items": [],
+      "reason": "Audited docs/design/python-pytest-bootstrap.md whole at this leaf's candidate: its budgets, commands, certification and isolation statements remain accurate because the page fixes no coverage core; the pyproject.toml whole-file link and [tool.coverage.run] anchor were re-recorded at the new bytes.",
+      "revision": 52,
+      "subject": "DPD-ZT8YY7"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "0c6c1918d8c4dc55fdf23dc274050d9090e6ee94",
+            "content": "sha256:0b07744e37d697a262143bd871cea0c9ed00d1fa996a4398d06e344f613d193c",
+            "locator": {
+              "end": 25,
+              "kind": "line_range",
+              "start": 25
+            },
+            "path": "dashboard/src/test/setup.ts"
+          },
+          "before": {
+            "blob": "b97ed5dd5e1b25ed82fa8116e41bffee923e3e8f",
+            "content": "sha256:0b07744e37d697a262143bd871cea0c9ed00d1fa996a4398d06e344f613d193c",
+            "locator": {
+              "end": 8,
+              "kind": "line_range",
+              "start": 8
+            },
+            "path": "dashboard/src/test/setup.ts"
+          },
+          "id": "RLZ-SVAZ21"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-S8A1W8",
+      "items": [],
+      "reason": "Re-anchored the Testing Library hang guard after the 17-line Storage restore moved the configure call from line 8 to line 25; the invariant's meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-48C3DS"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ee49199c1174c8d285d33cebbe6375b2c87aef6c",
+            "content": "sha256:78ac6b541627510e77069ecad30b3e04b06d47ffee54cd49d93f4e602f6dc780",
+            "locator": {
+              "end": 377,
+              "kind": "line_range",
+              "start": 377
+            },
+            "path": "pyproject.toml"
+          },
+          "before": {
+            "blob": "12df9eb6ff6f77f6562e679634a7e61591789d15",
+            "content": "sha256:78ac6b541627510e77069ecad30b3e04b06d47ffee54cd49d93f4e602f6dc780",
+            "locator": {
+              "end": 371,
+              "kind": "line_range",
+              "start": 371
+            },
+            "path": "pyproject.toml"
+          },
+          "id": "RLZ-WMQ90H"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-SZ0PH5",
+      "items": [],
+      "reason": "Re-anchored the integration budget declaration after the six-line [tool.coverage.run] insertion moved its line from 371 to 377; the invariant's meaning is unchanged.",
+      "revision": 4,
+      "subject": "INV-3NAQA6"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "0c6c1918d8c4dc55fdf23dc274050d9090e6ee94",
+            "content": "sha256:e2aa8e45ba42a768fa88f4bfc95b960b4ce549553c3927bfb69fc1547c096beb",
+            "locator": {
+              "end": 161,
+              "kind": "line_range",
+              "start": 117
+            },
+            "path": "dashboard/src/test/setup.ts"
+          },
+          "before": {
+            "blob": "b97ed5dd5e1b25ed82fa8116e41bffee923e3e8f",
+            "content": "sha256:e2aa8e45ba42a768fa88f4bfc95b960b4ce549553c3927bfb69fc1547c096beb",
+            "locator": {
+              "end": 144,
+              "kind": "line_range",
+              "start": 100
+            },
+            "path": "dashboard/src/test/setup.ts"
+          },
+          "id": "RLZ-EW242Z"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-TM74G0",
+      "items": [],
+      "reason": "Re-anchored the CSS.escape block after the 17-line Storage restore moved it from lines 100-144 to 117-161; the invariant's meaning is unchanged.",
+      "revision": 1,
+      "subject": "INV-K5MG2M"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:b1c2efbde77bccaee78b8cf18bf86ad217904fe76b2c6f91191a7840dbf028c3",
+      "record": "DPD-78737N",
+      "revision": 37,
+      "writer": {
+        "at": "2026-11-28T22:22:58+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L28",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "877a97c6-63fb-4d05-a636-08222feaedf4",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:d6c9c3b47e8a9db1b605a6b9177e9594d3bc48d54084701f8f63bc9b6a22b9f4",
+      "record": "DPD-78737N",
+      "revision": 38,
+      "writer": {
+        "at": "2026-11-28T23:35:43+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L28",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "877a97c6-63fb-4d05-a636-08222feaedf4",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:cfab4965d021154fdd54bf43336d5e4347870e88d13bdb9ba1ea3cdaca768b9e",
+      "record": "DPD-ZT8YY7",
+      "revision": 52,
+      "writer": {
+        "at": "2026-11-28T22:22:58+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L28",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "877a97c6-63fb-4d05-a636-08222feaedf4",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:d71afd991457da47999db8611fc44d48300a331eee4e57e62817d6ed06022906",
+      "record": "INV-1R7N0A",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-28T22:22:58+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L28",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "877a97c6-63fb-4d05-a636-08222feaedf4",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:f86df868f1b6d7470a25e119e11f53f19fe7c2da8aa0dbf902f4181491b803a1",
+      "record": "INV-VGWQF7",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-28T22:22:58+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L28",
+        "model": "deepseek:deepseek-flash",
+        "role": "curator",
+        "seat": "877a97c6-63fb-4d05-a636-08222feaedf4",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    }
+  ]
+}

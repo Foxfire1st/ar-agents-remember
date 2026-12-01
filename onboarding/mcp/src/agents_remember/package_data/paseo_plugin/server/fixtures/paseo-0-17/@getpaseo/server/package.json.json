@@ -1,0 +1,42 @@
+{
+  "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/package.json",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "The fixture server manifest declares version 0.17.4.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "99b228d1a32fed3bc90f9127e098238431708fc3",
+            "content": "sha256:6d9320047b0b49d887622fc8173a14bff48104acf914880fc8e909931c34e792",
+            "locator": {
+              "end": 5,
+              "kind": "line_range",
+              "start": 1
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "The discovery case asserts the fixture version on the published verdict.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ce8700ed5679c364ec295eebdfaeda84682c1c97",
+            "content": "sha256:1d8643ee0255cf30cd73a5449c77e94a43dfe726443b2b88838373f902bc18ac",
+            "locator": {
+              "end": 220,
+              "kind": "line_range",
+              "start": 201
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/acp_providers.test.ts"
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

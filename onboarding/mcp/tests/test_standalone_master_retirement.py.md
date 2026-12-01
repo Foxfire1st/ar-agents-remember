@@ -61,6 +61,9 @@ open-work witness. The retirement refusal and its no-write assertions remain the
 
 
 
+
+Refusal cases assert the typed task-document refusal through `task_doc_refusal_test_support.refused` and `refusal_message` (code `task-doc-refused`), following DEP-L5's answered-refusal boundary.
+
 ## Evidence
 
 - Both legacy-named standalone/no-document skip cases now assert contract-bound-document/master-row refusal and unchanged world snapshots rather than successful finalization. [13]

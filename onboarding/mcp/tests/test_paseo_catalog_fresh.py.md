@@ -20,17 +20,8 @@ Successful provider/model inventories may retire parts they no longer name; fail
 
 ### Repo-Internal References
 
-- A later view asks again and displays the changed host answer. [1]
-- A new process recovers successful saved parts with their original read time. [2]
 - A failed part retains its saved value while independently successful parts become fresh. [3]
-- With neither fresh nor saved answers, configured values pass through unchecked. [4]
-- Host IDs and labels match without case, and distinct resolved tier IDs conflict. [5]
-- Nested operation scopes share one answer; another scope or later call asks again. [6]
 - Successful smaller or empty inventories reclaim retired parts; failures preserve them at both tested sizes. [7]
-- Start resolution asks metadata then only the final selected model’s features, sharing both inside the operation. [8]
-- An unavailable selected-feature answer uses saved data or passes the unknown value through. [9]
-- Saved reads neither query nor write; a start cannot treat that snapshot as its fresh answer. [10]
-- Concurrent processes retain their disjoint successful catalog parts. [11]
 
 ## Docs References
 
@@ -39,3 +30,13 @@ No domain-documentation source is configured for this repository.
 ## Cross-Repo References
 
 No external repository is cited by this file card.
+
+- A later view asks again and displays the changed host answer. [1]
+- A new process recovers successful saved parts with their original read time. [2]
+- With neither fresh nor saved answers, configured values pass through unchecked. [4]
+- Host IDs and labels match without case, and distinct resolved tier IDs conflict. [5]
+- Nested operation scopes share one answer; another scope or later call asks again. [6]
+- Start resolution asks metadata then only the final selected model’s features, sharing both inside the operation. [8]
+- An unavailable selected-feature answer uses saved data or passes the unknown value through. [9]
+- Saved reads neither query nor write; a start cannot treat that snapshot as its fresh answer. [10]
+- Concurrent processes retain their disjoint successful catalog parts. [11]

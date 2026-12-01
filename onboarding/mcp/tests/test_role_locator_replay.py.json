@@ -3,8 +3,8 @@
   "proves": [
     {
       "anchor": {
-        "blob": "ce85032f7b10fd549cfd6bcb2a9afe9883d12534",
-        "content": "sha256:b21bde3e5a89536a62cee51c71950fb731db6c32734da4bcdc90f5c66ae6c952",
+        "blob": "a71e077a3f0ec8e911e05bdcc0a6f0aff465d247",
+        "content": "sha256:da9e832b5a51b160bc239f482bd369ee41fda74e19559a53ac3224157db9d77f",
         "locator": {
           "kind": "symbol",
           "name": "test_detailed_receipt_rebuilds_only_its_lost_locator_before_host_replay"
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "ce85032f7b10fd549cfd6bcb2a9afe9883d12534",
+        "blob": "a71e077a3f0ec8e911e05bdcc0a6f0aff465d247",
         "content": "sha256:0b9ad793835fc73ea359add4213f9333197eea67b79a6becb240849277c5e60a",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "ce85032f7b10fd549cfd6bcb2a9afe9883d12534",
+        "blob": "a71e077a3f0ec8e911e05bdcc0a6f0aff465d247",
         "content": "sha256:d4caaf329a1176e355f292bbe3fa6ce8761fe16dee3a6a2adb9ffede51c6faf3",
         "locator": {
           "kind": "symbol",
@@ -56,15 +56,14 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "A persisted detailed receipt rebuilds only its lost locator before host replay, and the next replay reuses the same link.",
+      "note": "A persisted detailed receipt rebuilds only its lost locator before host replay, and the next replay reuses the same link.\n\nAnchor: `test_detailed_receipt_rebuilds_only_its_lost_locator_before_host_replay`",
       "targets": [
         {
           "anchor": {
-            "blob": "ce85032f7b10fd549cfd6bcb2a9afe9883d12534",
-            "content": "sha256:b21bde3e5a89536a62cee51c71950fb731db6c32734da4bcdc90f5c66ae6c952",
+            "blob": "a71e077a3f0ec8e911e05bdcc0a6f0aff465d247",
+            "content": "sha256:640ed0b74775546d29287bd1aaf393d630abdbb9498d52b4d5eed96584fc7000",
             "locator": {
-              "kind": "symbol",
-              "name": "test_detailed_receipt_rebuilds_only_its_lost_locator_before_host_replay"
+              "kind": "file"
             }
           },
           "kind": "test"
@@ -72,15 +71,14 @@
       ]
     },
     "2": {
-      "note": "The rebuilt locator opens the artifact's exact bytes, the saved opening reaches the host unchanged, and every frozen detail keeps its mode and identity.",
+      "note": "The rebuilt locator opens the artifact's exact bytes, the saved opening reaches the host unchanged, and every frozen detail keeps its mode and identity.\n\nAnchor: `test_detailed_receipt_rebuilds_only_its_lost_locator_before_host_replay`",
       "targets": [
         {
           "anchor": {
-            "blob": "ce85032f7b10fd549cfd6bcb2a9afe9883d12534",
-            "content": "sha256:b21bde3e5a89536a62cee51c71950fb731db6c32734da4bcdc90f5c66ae6c952",
+            "blob": "a71e077a3f0ec8e911e05bdcc0a6f0aff465d247",
+            "content": "sha256:640ed0b74775546d29287bd1aaf393d630abdbb9498d52b4d5eed96584fc7000",
             "locator": {
-              "kind": "symbol",
-              "name": "test_detailed_receipt_rebuilds_only_its_lost_locator_before_host_replay"
+              "kind": "file"
             }
           },
           "kind": "test"
@@ -88,15 +86,14 @@
       ]
     },
     "3": {
-      "note": "A locator that leads elsewhere refuses replay with a 409 before any host call, and an altered instruction detail is refused as not frozen.",
+      "note": "A locator that leads elsewhere refuses replay with a 409 before any host call, and an altered instruction detail is refused as not frozen.\n\nAnchor: `test_detailed_receipt_rebuilds_only_its_lost_locator_before_host_replay`",
       "targets": [
         {
           "anchor": {
-            "blob": "ce85032f7b10fd549cfd6bcb2a9afe9883d12534",
-            "content": "sha256:b21bde3e5a89536a62cee51c71950fb731db6c32734da4bcdc90f5c66ae6c952",
+            "blob": "a71e077a3f0ec8e911e05bdcc0a6f0aff465d247",
+            "content": "sha256:640ed0b74775546d29287bd1aaf393d630abdbb9498d52b4d5eed96584fc7000",
             "locator": {
-              "kind": "symbol",
-              "name": "test_detailed_receipt_rebuilds_only_its_lost_locator_before_host_replay"
+              "kind": "file"
             }
           },
           "kind": "test"
@@ -108,7 +105,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ce85032f7b10fd549cfd6bcb2a9afe9883d12534",
+            "blob": "a71e077a3f0ec8e911e05bdcc0a6f0aff465d247",
             "content": "sha256:d4caaf329a1176e355f292bbe3fa6ce8761fe16dee3a6a2adb9ffede51c6faf3",
             "locator": {
               "kind": "symbol",
@@ -124,7 +121,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ce85032f7b10fd549cfd6bcb2a9afe9883d12534",
+            "blob": "a71e077a3f0ec8e911e05bdcc0a6f0aff465d247",
             "content": "sha256:0b9ad793835fc73ea359add4213f9333197eea67b79a6becb240849277c5e60a",
             "locator": {
               "kind": "symbol",

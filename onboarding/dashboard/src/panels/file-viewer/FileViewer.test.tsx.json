@@ -76,12 +76,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "28cb6dd831efd6bab220c0265ac517df832899ae",
+            "blob": "8b6b47333c3cd9eee3d775cc310cd98e399bde6b",
             "content": "sha256:19ee0d8af025d32b429e569896bda8d79754035ae4339f671ec10f5d59d43bfa",
             "locator": {
-              "end": 674,
+              "end": 688,
               "kind": "line_range",
-              "start": 593
+              "start": 607
             },
             "path": "dashboard/src/panels/file-viewer/FileViewer.tsx"
           },

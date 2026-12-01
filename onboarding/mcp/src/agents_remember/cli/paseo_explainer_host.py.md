@@ -27,7 +27,6 @@ The seat's provenance records its `toolServer`. For a seat this call created, `_
 
 ## Evidence
 
-
 - Fresh create compares reported provider and verifies requested model, effort and features. Adoption reads state without that check. Resume verifies requested model and effort only when the reply includes an agent record. [2]
 - A send whose outcome was unknown is reconciled by message id before any resend [5]
 - Cancellation names the exact request and never archives or replaces the seat [6]

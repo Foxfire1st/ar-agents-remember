@@ -22,4 +22,5 @@ A dead pointer is never published as the address, and the detail always names bo
 
 - The address is answered only after the owner was asked and the origin answered. [1]
 - An unserved origin, a 503 page and a failed owner are reported as reasons, never published as an address. [2]
+
 - `chat_address_for` surfaces a real `ModuleNotFoundError` when lazy-importing `paseo_bridge` fails, and catches `PaseoBridgeFailure` from `bridge_call` as `chatAddressDetail` with `chatAddress: None`. [3]

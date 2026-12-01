@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "ddc0b0f2151bdab3e15b79aeae7f31f6915a3ddc",
-    "commit": "66a84d133dec7bee21303761ddc69ed02f5678a9",
+    "codeTree": "acc5f98311c4f60d3f7a116c0d5455b6b56a8d6a",
+    "commit": "1c534bfcaa02b3e347d05f03e1ad98219196cef2",
     "role": "curator",
-    "statement": "docs/install/hermes.md holds unchanged at code 66a84d133 with L69 increment 3 freeze 4 (tree ddc0b0f2): paseo_launch.py changed only recovery_note measurement (_home_part, _measured), leaving Hermes setup, held-message and tool-server guidance unchanged.",
-    "task": "261112-BUG-L69",
+    "statement": "Audited docs/install/hermes.md at 3.2.0 candidate tree acc5f983: ACP provider entry, permission mode precedence, command_allowlist, recipient-in-turn holds, WAITING FOR SUBAGENTS reminder, and harness notes remain accurate.",
+    "task": "261125-DEP-L32",
     "uncommitted": true
   },
   "document": "docs/install/hermes.md",
@@ -17,56 +17,56 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 23,
+  "revision": 26,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "17c7b4ba661d205be5d116ff99a93f0f19f34d39",
+      "blob": "392f298e9d5b7c6799e880cb12c200f7816d8497",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/primitives/paseo_runtime_settings.py"
     },
     {
-      "blob": "e26559f9b9f90de45e6883302abde5e9a41d00bd",
+      "blob": "9d8650eab22665d39720f527702afa275a623377",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/primitives/fresh_host.py"
     },
     {
-      "blob": "527bea1216f068c31565a638ad3b095eadbcc37a",
+      "blob": "eb5983354e4cc979ee394bc90bde3357fc06a3d7",
       "kind": "file",
       "path": "mcp/src/agents_remember/serving/paseo/paseo_provision.py"
     },
     {
-      "blob": "3abae7da8a54e80f11d628e0e357640a6b9ce4a0",
+      "blob": "0985e1115e5363b3c042bf20f3829846947bf78d",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_request_rules.py"
     },
     {
-      "blob": "07d02575edccfd72cf447b3de11c54abfe891124",
+      "blob": "233b5db3fa101e2b093211f613b276b891d33e26",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_routes.py"
     },
     {
-      "blob": "9125b43d7f08f23eb26bcfe0b5cf989ea3592615",
+      "blob": "e551a012cf52c6e0d40aec9fd3069d59a6c345ef",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_first_run.py"
     },
     {
-      "blob": "e46f280c0ee70f5f2fdce299c6493e9280827c3a",
+      "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
     },
     {
-      "blob": "4dade2744f8eff0fe6d83992ce09640b887399c6",
+      "blob": "1c30aea13e0415dfc2b45df665c9ac64149e1b76",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_launch.py"
     },
     {
-      "blob": "8a2e7bdd5741cfa0145d123c23599a5f9074ca14",
+      "blob": "b03f9a3ef9ff1aaf61924a49f634d0322abb1411",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
     },
     {
-      "blob": "51b75126ab44256c8947678d15c058a9888ba764",
+      "blob": "1423e4ad7a129c82003753d64cf980681fe89525",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_bridge.mjs"
     },
@@ -86,7 +86,7 @@
       "path": "skills/l-01-agent-lifecycles/roles/worker.md"
     },
     {
-      "blob": "a78c5cbc4186f45b1736dc3dc2b431b1df996348",
+      "blob": "14db55321eb23b546b23e668f79ba74553650fb1",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     },
@@ -106,20 +106,20 @@
       "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/turn_ended.ts"
     },
     {
-      "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
+      "blob": "a94fd176a0dc6b132c2e3d0e27951820141dc694",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
     }
   ],
   "writer": {
-    "at": "2026-12-01T12:11:07+01:00",
+    "at": "2026-12-01T17:36:58+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L69",
+    "leaf": "261125-DEP-L32",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "8c4a1d3e-6b29-4f71-a3e8-120111560001",
-    "task": "261112-BUG"
+    "seat": "9a8b7c6d-1234-4e5f-8a9b-120117110004",
+    "task": "261125-DEP"
   }
 }

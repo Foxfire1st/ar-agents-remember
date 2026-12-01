@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "eefc08a692c2da05d1ba130c37ee083aaff3703c",
+        "blob": "29e5396a7895f7f79d01cf32c14da448124395d2",
         "content": "sha256:fa82f32876c568f3bfdd572faf909406175c6919c256e3e450043c78f4712cfb",
         "locator": {
           "kind": "symbol",
@@ -26,7 +26,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "eefc08a692c2da05d1ba130c37ee083aaff3703c",
+            "blob": "29e5396a7895f7f79d01cf32c14da448124395d2",
             "content": "sha256:fa82f32876c568f3bfdd572faf909406175c6919c256e3e450043c78f4712cfb",
             "locator": {
               "kind": "symbol",
@@ -42,7 +42,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "eefc08a692c2da05d1ba130c37ee083aaff3703c",
+            "blob": "29e5396a7895f7f79d01cf32c14da448124395d2",
             "content": "sha256:161733e67f47726e5f994c65ba20e9e32bbc8128f157f822a0e4fb5e838c8076",
             "locator": {
               "kind": "symbol",
@@ -54,15 +54,14 @@
       ]
     },
     "3": {
-      "note": "`_prepared_launch_call` mints the agent ID and builds the serialized launch call payload via `build_launch_call(RoleLaunch(...))`.",
+      "note": "`_prepared_launch_call` mints the agent ID and builds the serialized launch call payload via `build_launch_call(RoleLaunch(...))`.\n\nAnchor: `_prepared_launch_call`",
       "targets": [
         {
           "anchor": {
-            "blob": "eefc08a692c2da05d1ba130c37ee083aaff3703c",
-            "content": "sha256:f557ee91c4b936bae4a5780cb0fd89c382f1c94741ee1e5176e1d4b33010ec89",
+            "blob": "29e5396a7895f7f79d01cf32c14da448124395d2",
+            "content": "sha256:30530c1bd5f73b86fb3838c17e31225e8e8b845693a80aa382b9e9e0e07da2c6",
             "locator": {
-              "kind": "symbol",
-              "name": "_prepared_launch_call"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -70,15 +69,14 @@
       ]
     },
     "4": {
-      "note": "`_launch_receipt` populates `RECEIPT_SCHEMA`, `heldStoreGeneration: 0`, `status: \"starting\"`, digests, `acpInstruction`, `replayRequest`, and conditional held-seat fields.",
+      "note": "`_launch_receipt` populates `RECEIPT_SCHEMA`, `heldStoreGeneration: 0`, `status: \"starting\"`, digests, `acpInstruction`, `replayRequest`, and conditional held-seat fields.\n\nAnchor: `_launch_receipt`",
       "targets": [
         {
           "anchor": {
-            "blob": "eefc08a692c2da05d1ba130c37ee083aaff3703c",
-            "content": "sha256:0184aa367c5fb8c6d43d4e6b2af0622fd3759145db9ecd06c6dcb6e2fa1753d2",
+            "blob": "29e5396a7895f7f79d01cf32c14da448124395d2",
+            "content": "sha256:30530c1bd5f73b86fb3838c17e31225e8e8b845693a80aa382b9e9e0e07da2c6",
             "locator": {
-              "kind": "symbol",
-              "name": "_launch_receipt"
+              "kind": "file"
             }
           },
           "kind": "code"

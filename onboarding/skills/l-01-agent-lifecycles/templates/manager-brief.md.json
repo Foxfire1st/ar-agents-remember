@@ -321,16 +321,14 @@
       ]
     },
     "7": {
-      "note": "The Curator owner requires the complete curation operation; optional full-quality/test requests do not waive it.",
+      "note": "The Curator owner requires the complete curation operation; optional full-quality/test requests do not waive it.\n\nAnchor: \"Adjudicate (accepted/rejected) attempt\"",
       "targets": [
         {
           "anchor": {
             "blob": "b70c5fe1d7f0f391c39b214abd60dba28cf727fe",
-            "content": "sha256:0151dbe4e99b26af416eb3ad36dc70fb596ca7dbc734d503e6eb1e3f6651d295",
+            "content": "sha256:f952694a48f1f289768b83d84fdbbacc1025fd0ffa1a8bc176583ba7e807a723",
             "locator": {
-              "end": 24,
-              "kind": "line_range",
-              "start": 24
+              "kind": "file"
             },
             "path": "skills/l-01-agent-lifecycles/operations/curation.md"
           },
@@ -339,11 +337,9 @@
         {
           "anchor": {
             "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
-            "content": "sha256:682e7f76e87c0d45e483c53b21ca74dbc2afdbdbf7246ab014ca776f48914820",
+            "content": "sha256:25383de5856874f0bc7e95989899281214d9f000a249f7e8b56e1df7df71e02e",
             "locator": {
-              "end": 21,
-              "kind": "line_range",
-              "start": 21
+              "kind": "file"
             },
             "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
           },

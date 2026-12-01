@@ -43,7 +43,9 @@ owners.
 `_publish_executor_outcome` publishes reports (`_publish_reports`), re-validates the
 generation manifest, decodes the authoritative terminal result through the declared
 `JsonExitStatusDecoder`, mints `CertifyingTestEvidence` only for a passed pipeline, and writes
-`quality-progress.json` status.
+`quality-progress.json` status. A pipeline that exits 124 writes the `timeout` phase and
+annotates the causal report with its exit code and failed step; it still mints no certifying
+evidence.
 
 `_publish_reports` writes one immutable generation directory and atomically advances the
 `quality-report-set.json` pointer: it validates the export inventory against the profile-declared
@@ -51,8 +53,10 @@ published artifacts (no unexpected names/directories/irregular entries, size lim
 each declared artifact), requires pass-only required publications, computes the generation digest
 from candidate tree + profile identity + files + dependencies, stages and validates the generation,
 prunes stale generations (protecting the prior live generation and every exact generation selected by a validated certificate journal), removes the legacy report
-projection, and only then writes the manifest. Publication and recovery share the strict
-`published_manifest.py` v3 reader.
+projection, and only then writes the manifest. Coverage parallel-worker siblings of a declared
+`coverage.data` artifact are excluded as runtime housekeeping before the inventory refusal; the
+allowance is narrow (three or four suffix tokens) and the declared size ceiling still applies.
+Publication and recovery share the strict `published_manifest.py` v3 reader.
 
 The existing report reader and historical pruner now live in `report_publication_paths.py`.
 `certification_evidence.protected_certificate_generations` validates selected rows against the existing content-addressed store before supplying their exact retention pins. Malformed selected authority or missing/irregular selected generation roots refuse publication before pruning or pointer replacement. Nested report bytes are reopened when a certificate is recorded or reused; obtaining pruning pins does not repeat that byte verification.
@@ -81,7 +85,9 @@ diff base, export root, and optional memory cap.
 - Reports are atomically replaced as one immutable generation, never accumulated per run; the
   manifest is schema `3.1` with profile identity and runtime authority fields (see `published_manifest.py`).
 - Only declared published artifacts may be exported; unexpected names/directories/irregular
-  entries and oversized artifacts fail closed.
+  entries and oversized artifacts fail closed. The sole exception is Coverage's own parallel-worker
+  sibling files of a declared `coverage.data` artifact, which are housekeeping: they are never
+  published, and a malformed sibling still fails.
 - A completed export may publish a failed pipeline generation for diagnostics; only a passed decoded pipeline mints certifying evidence, and `gate.py` refuses a pass without a published manifest.
 - Recovery callers pass one immutable manifest snapshot through every artifact lookup; a pointer
   rotation cannot mix generations.
@@ -111,6 +117,8 @@ None.
 - Exported decoder bytes determine the pipeline result and whether certifying evidence exists. [4]
 - Publish one immutable evidence generation, then atomically point readers at it. [5]
 - Export inventory validation checks the declared report members before publication. [6]
+- A timed-out pipeline is written as the timeout phase and annotated in the causal report, without certifying evidence. [12]
+- Coverage parallel-worker siblings of a declared coverage.data artifact are housekeeping, not exported inventory. [13]
 - Immutable generation identity includes the exported report inventory. [7]
 - Mint from one caller-held immutable generation snapshot. [8]
 - One serialized acceptance firewall shared by lifecycle consumers. [9]

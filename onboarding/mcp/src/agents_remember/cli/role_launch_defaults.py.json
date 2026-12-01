@@ -4,8 +4,26 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "66fb93ef27f70a6571c32983a0e1c591ce1bcfa2",
-        "content": "sha256:bcf5671c2d2610b8a9aad6b76987299682e89b492edbbc21db88863400fb178e",
+        "blob": "c2d971a768b5292a551f383c37214ca5b5bb31fb",
+        "content": "sha256:f51b595b9b5b85d3230fc78ef46cfc192683fbd56721e99473fceb3cca0b944a",
+        "locator": {
+          "kind": "symbol",
+          "name": "read_host_role"
+        }
+      },
+      "id": "RLZ-5HEV2A",
+      "invariant": "INV-VNT8DT",
+      "origin": {
+        "handoffEntry": "BUG-R34@v1 item 4",
+        "leaf": "261112-BUG-L34"
+      },
+      "rationale": "Profile resolution consumes the operation's answer with its timestamp.",
+      "role": "unclassified"
+    },
+    {
+      "anchor": {
+        "blob": "c2d971a768b5292a551f383c37214ca5b5bb31fb",
+        "content": "sha256:a5b3adeaf8778bc7c7a0f98ee3af010911d46c0950bb353369b89686d69ee0d0",
         "locator": {
           "kind": "file"
         }
@@ -21,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "66fb93ef27f70a6571c32983a0e1c591ce1bcfa2",
-        "content": "sha256:bcf5671c2d2610b8a9aad6b76987299682e89b492edbbc21db88863400fb178e",
+        "blob": "c2d971a768b5292a551f383c37214ca5b5bb31fb",
+        "content": "sha256:a5b3adeaf8778bc7c7a0f98ee3af010911d46c0950bb353369b89686d69ee0d0",
         "locator": {
           "kind": "file"
         }
@@ -39,23 +57,12 @@
   ],
   "references": {
     "1": {
-      "note": "Repository/altitude defaults and alternative projection are one per-use read.",
+      "note": "Repository/altitude defaults and alternative projection are one per-use read.\n\nAnchor: `role_defaults`",
       "targets": [
         {
           "anchor": {
-            "blob": "66fb93ef27f70a6571c32983a0e1c591ce1bcfa2",
-            "content": "sha256:82d709e0e67ee8055e9a4e24efaa9442836f3dbf97cdeefff4948afdb79df70b",
-            "locator": {
-              "kind": "symbol",
-              "name": "role_defaults"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "66fb93ef27f70a6571c32983a0e1c591ce1bcfa2",
-            "content": "sha256:bcf5671c2d2610b8a9aad6b76987299682e89b492edbbc21db88863400fb178e",
+            "blob": "c2d971a768b5292a551f383c37214ca5b5bb31fb",
+            "content": "sha256:a5b3adeaf8778bc7c7a0f98ee3af010911d46c0950bb353369b89686d69ee0d0",
             "locator": {
               "kind": "file"
             }
@@ -69,11 +76,13 @@
       "targets": [
         {
           "anchor": {
-            "blob": "66fb93ef27f70a6571c32983a0e1c591ce1bcfa2",
-            "content": "sha256:bcf5671c2d2610b8a9aad6b76987299682e89b492edbbc21db88863400fb178e",
+            "blob": "a94fd176a0dc6b132c2e3d0e27951820141dc694",
+            "content": "sha256:d6bee5d8e2ab2748115514e0f60af6b4be865d324bd52a5754df3646272561e7",
             "locator": {
-              "kind": "file"
-            }
+              "kind": "symbol",
+              "name": "_role_defaults"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
           },
           "kind": "code"
         }

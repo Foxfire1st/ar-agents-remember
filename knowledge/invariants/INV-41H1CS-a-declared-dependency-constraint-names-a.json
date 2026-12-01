@@ -1,0 +1,52 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "The rule is realized in five manifests and locks, the policy page and the two automation files, and eight cases in mcp/tests/test_dependency_refresh_automation.py fail when a declaration, the host-contract rule, the OSV pin or a Playwright carrier drifts from it."
+  },
+  "applicability": "Every dependency declaration and resolved lockfile of the repository, the policy page that states the rule, and the two automation paths that refresh the locks.",
+  "conditions": [
+    "Python dependencies name a line: `>=X.Y.Z,<X+1`, or `>=0.X.Y,<0.X+1` for a `0.x` package; a build backend uses `>=X,<X+1`.",
+    "npm dependencies use a caret (`^X.Y.Z`); a type-only package may use a tilde (`~X.Y.Z`) where the declaration deliberately follows one minor.",
+    "An exact version stands only in the documented exceptions: the Paseo host contract and plugin SDK, the Dagger engine line and Playwright image, `CODEX_VERSION`, the vendored vocabulary and kit hashes, the language-catalog lock, and the explainer `PLAYWRIGHT_VERSION` lockstep.",
+    "`mcp/uv.lock`, `dashboard/package-lock.json` and the Paseo host lock record exact resolved builds and are regenerated, never hand-edited.",
+    "Renovate groups non-major updates weekly, opens vulnerability fixes immediately, and keeps lockfile maintenance enabled while the host contract takes no ordinary version update; the fallback workflow refreshes the locks inside their ranges and skips while a dependency pull request is open."
+  ],
+  "exclusions": [
+    "A resolved lockfile version is evidence of a resolution, not a declared pin.",
+    "A version upgrade beyond relaxing a constraint belongs to its upgrade leaf; `261125-DEP-L20` owns the Dagger toolchain and `BUG-L33` the Python and uv pins."
+  ],
+  "id": "INV-41H1CS",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "DEP-R10@v1 (requirements/DEP-R10-v1-11-pinning-policy-and-lock-refresh-automation.md) required the range rule, the documented exact exceptions and the two refresh paths; the code review's third round accepted the F1-F8 repairs."
+      ],
+      "path": "handoff.json"
+    },
+    "handoffEntry": "dep-l11-pinning-policy",
+    "leaf": "261125-DEP-L11",
+    "task": "261125-DEP"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "A declared dependency constraint names a range — a major line `>=X.Y.Z,<X+1`, a `0.x` minor line `>=0.X.Y,<0.X+1`, or an npm caret — never a single patch version, and every exact version left in a declaration is one of the documented exceptions; the lockfiles hold exact resolved builds and are refreshed on a weekly schedule through the Renovate configuration or the documented fallback workflow, so a patch release arrives without a declaration change and a patch pin outside the exceptions fails a test.",
+  "supersedes": [],
+  "title": "Declared dependency constraints are ranges and the locks refresh weekly",
+  "writer": {
+    "at": "2026-11-28T19:03:30+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L11",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "91a534d3-6811-4d17-bf67-de435db0e303",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

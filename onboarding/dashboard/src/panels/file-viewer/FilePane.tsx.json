@@ -124,12 +124,12 @@
       ]
     },
     "15": {
-      "note": "The dual pane that mounts the same primitive on the code side.\n\nAnchor: `DualPane`",
+      "note": "The dual pane that mounts the same primitive on the code side.",
       "targets": [
         {
           "anchor": {
-            "blob": "8387c40917b39a00694dd9f3db7cc3377f15cd40",
-            "content": "sha256:f03eee077f2b29d4bfff066dca118109e29c47ef548a2ee9894a3c0a3f9ed68f",
+            "blob": "487b835ece2538dfb7cf2a5ba45816b7f82dd689",
+            "content": "sha256:86caa6c94139259d7cf563c3c959176c611d75f812aa1f15ad5fda8c0e782b1a",
             "locator": {
               "kind": "file"
             },

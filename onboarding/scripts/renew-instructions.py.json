@@ -59,12 +59,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "659a38ec04220822e81341aef0f77c0357f31b6e",
+            "blob": "83630576dc31af97ed2ad92b73336ea24b484717",
             "content": "sha256:e58af3797b578f908d94c631fe6777b9237bcc89dd6cc5ee8dd49c83e90e84d4",
             "locator": {
-              "end": 374,
+              "end": 375,
               "kind": "line_range",
-              "start": 371
+              "start": 372
             },
             "path": ".githooks/_gate.sh"
           },
@@ -136,12 +136,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "29cf47d7e274427824d534feb726f30d1c3099d0",
-            "content": "sha256:fcb57e07c69242e57cf402b54e7177fa03764b47fb25050ddb65e4d460be6816",
+            "blob": "c2627cd47a36240a0e5edd89ccceb161755d0d5c",
+            "content": "sha256:c2562d02499dd78554bc93ae2959260d4c9021af9f7dcf5c8e3fa9330f94b754",
             "locator": {
-              "end": 160,
+              "end": 169,
               "kind": "line_range",
-              "start": 129
+              "start": 137
             },
             "path": "CONTRIBUTING.md"
           },
@@ -169,10 +169,10 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7f55073105edc05eb33ac578c4cd3e424d384d1f",
-            "content": "sha256:d1cd85f8a5e5b1d5b950f4f1fbbd6c58c46bf02fb8cdfc4d4e99b1b8d75a1c2b",
+            "blob": "24126423fa473c8022b03910cf810a7612047434",
+            "content": "sha256:f327e98675b56e2c5ef8b3992b6f60b9ea894f33b7e35adc071d9c532a2cba1b",
             "locator": {
-              "end": 50,
+              "end": 51,
               "kind": "line_range",
               "start": 43
             },
@@ -187,8 +187,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "659a38ec04220822e81341aef0f77c0357f31b6e",
-            "content": "sha256:e76b38247a58a8949f9ec1d865953f4c5988b1c6e8970d3345a10c8ae2764201",
+            "blob": "83630576dc31af97ed2ad92b73336ea24b484717",
+            "content": "sha256:b2eb54070f13246819ef176dcfc845f3d6e00deabf1dbf5f6ddc98c46f2dead8",
             "locator": {
               "end": 217,
               "kind": "line_range",
@@ -205,12 +205,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "659a38ec04220822e81341aef0f77c0357f31b6e",
+            "blob": "83630576dc31af97ed2ad92b73336ea24b484717",
             "content": "sha256:f85db749af65577dfa4202a007c1f2fef02d16e3cceecd87151258c006608012",
             "locator": {
-              "end": 239,
+              "end": 240,
               "kind": "line_range",
-              "start": 228
+              "start": 229
             },
             "path": ".githooks/_gate.sh"
           },
@@ -223,8 +223,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "659a38ec04220822e81341aef0f77c0357f31b6e",
-            "content": "sha256:7ff55d586fdb51fc29b48518712d01a5a8491f80b5fa2a235a5dc92efddfa3b3",
+            "blob": "83630576dc31af97ed2ad92b73336ea24b484717",
+            "content": "sha256:30b15aca643c4cd8feb7227712ac35b3cdd13f82ee389cda4029a4de8063a0cc",
             "locator": {
               "end": 215,
               "kind": "line_range",

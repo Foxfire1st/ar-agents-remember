@@ -40,7 +40,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
+            "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
             "content": "sha256:0e8d453a3698e5f68d42d6918fea42f7de97de86fbc146fcb3f5db192d57301b",
             "locator": {
               "kind": "symbol",
@@ -57,7 +57,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
+            "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
             "content": "sha256:554b754d7d2ee15263ee44ffac071a628a785d7c1780d59fd7b8afad170df3e2",
             "locator": {
               "kind": "symbol",
@@ -74,7 +74,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
+            "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
             "content": "sha256:7963f2a1e72366f86f3f8ab4d71655c8e202a032a0a395fd1484789b9705a16e",
             "locator": {
               "kind": "symbol",
@@ -86,7 +86,7 @@
         },
         {
           "anchor": {
-            "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
+            "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
             "content": "sha256:c56ab3ab1a0bdf7e8b4a0d44faf2f541803bdf544715bae75a1658a79287bf48",
             "locator": {
               "kind": "symbol",
@@ -98,12 +98,12 @@
         },
         {
           "anchor": {
-            "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
+            "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
             "content": "sha256:45a7301add57769e2f7cda7664dce6fdcfe5f0b2dc2add24c8d48c87a2d79963",
             "locator": {
-              "end": 490,
+              "end": 493,
               "kind": "line_range",
-              "start": 476
+              "start": 479
             },
             "path": "mcp/src/agents_remember/kernel/primitives/runtime_config.py"
           },

@@ -3,8 +3,8 @@
   "proves": [
     {
       "anchor": {
-        "blob": "8720fcee92fb830936f762943f7ac20af2379c34",
-        "content": "sha256:f62556701cddc30ed1c4711c0f0b2e3c46f38c43c809b4bd3bb42ac50175706f",
+        "blob": "ec21ed63b9e05de52c3b91c04e5617b60cd90561",
+        "content": "sha256:5d6d75494a22083dcd6b9343211c38283d111122c8c73d05e21e070e46cb424b",
         "locator": {
           "kind": "symbol",
           "name": "test_an_unshipped_or_tampered_kit_file_is_refused_by_name"
@@ -20,8 +20,8 @@
     },
     {
       "anchor": {
-        "blob": "8720fcee92fb830936f762943f7ac20af2379c34",
-        "content": "sha256:f62556701cddc30ed1c4711c0f0b2e3c46f38c43c809b4bd3bb42ac50175706f",
+        "blob": "ec21ed63b9e05de52c3b91c04e5617b60cd90561",
+        "content": "sha256:5d6d75494a22083dcd6b9343211c38283d111122c8c73d05e21e070e46cb424b",
         "locator": {
           "kind": "symbol",
           "name": "test_an_unshipped_or_tampered_kit_file_is_refused_by_name"
@@ -37,8 +37,8 @@
     },
     {
       "anchor": {
-        "blob": "8720fcee92fb830936f762943f7ac20af2379c34",
-        "content": "sha256:f62556701cddc30ed1c4711c0f0b2e3c46f38c43c809b4bd3bb42ac50175706f",
+        "blob": "ec21ed63b9e05de52c3b91c04e5617b60cd90561",
+        "content": "sha256:5d6d75494a22083dcd6b9343211c38283d111122c8c73d05e21e070e46cb424b",
         "locator": {
           "kind": "symbol",
           "name": "test_an_unshipped_or_tampered_kit_file_is_refused_by_name"
@@ -54,8 +54,8 @@
     },
     {
       "anchor": {
-        "blob": "8720fcee92fb830936f762943f7ac20af2379c34",
-        "content": "sha256:f62556701cddc30ed1c4711c0f0b2e3c46f38c43c809b4bd3bb42ac50175706f",
+        "blob": "ec21ed63b9e05de52c3b91c04e5617b60cd90561",
+        "content": "sha256:5d6d75494a22083dcd6b9343211c38283d111122c8c73d05e21e070e46cb424b",
         "locator": {
           "kind": "symbol",
           "name": "test_an_unshipped_or_tampered_kit_file_is_refused_by_name"
@@ -77,8 +77,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8720fcee92fb830936f762943f7ac20af2379c34",
-            "content": "sha256:5298eb734fb29d018367114a460630272c187734bde11a92623079a5fb8f4f22",
+            "blob": "ec21ed63b9e05de52c3b91c04e5617b60cd90561",
+            "content": "sha256:2d23f272f065b95d2b1c14bd427b5f36949eaaa84c85eea739e82bdc27e7dd3d",
             "locator": {
               "kind": "symbol",
               "name": "test_a_named_kit_file_is_carried_under_its_contract_path"
@@ -93,8 +93,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8720fcee92fb830936f762943f7ac20af2379c34",
-            "content": "sha256:f62556701cddc30ed1c4711c0f0b2e3c46f38c43c809b4bd3bb42ac50175706f",
+            "blob": "ec21ed63b9e05de52c3b91c04e5617b60cd90561",
+            "content": "sha256:5d6d75494a22083dcd6b9343211c38283d111122c8c73d05e21e070e46cb424b",
             "locator": {
               "kind": "symbol",
               "name": "test_an_unshipped_or_tampered_kit_file_is_refused_by_name"
@@ -109,8 +109,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8720fcee92fb830936f762943f7ac20af2379c34",
-            "content": "sha256:e53fc5249053c6ff7e60113c921fe0a009e060227bcbd37ce6f48c8d2eb5ca38",
+            "blob": "ec21ed63b9e05de52c3b91c04e5617b60cd90561",
+            "content": "sha256:eafa0be2b3a5c813b51b2c830dd3c71ac779986be72e360605b7844e888a702a",
             "locator": {
               "kind": "symbol",
               "name": "test_a_page_that_carries_a_kit_file_is_ready_and_needs_no_network"

@@ -102,12 +102,12 @@
         },
         {
           "anchor": {
-            "blob": "ed247cdb9c51911cd9ceef881176719bb4a4a7a5",
+            "blob": "26d7f7d719e8fdc5a6eb94be2fb0d69fbb0ab2c3",
             "content": "sha256:ef6806ebf9a0fb855fbbbebea81358187711e56e287a2a216e02f292b6552db2",
             "locator": {
-              "end": 104,
+              "end": 105,
               "kind": "line_range",
-              "start": 97
+              "start": 98
             },
             "path": "mcp/src/agents_remember/canvas/explainer_service.py"
           },
@@ -115,12 +115,12 @@
         },
         {
           "anchor": {
-            "blob": "ed247cdb9c51911cd9ceef881176719bb4a4a7a5",
+            "blob": "26d7f7d719e8fdc5a6eb94be2fb0d69fbb0ab2c3",
             "content": "sha256:18f3f222dbbe9a7ecbe9dff12e8524755168d8a4163864f5d37caefd926c6605",
             "locator": {
-              "end": 837,
+              "end": 792,
               "kind": "line_range",
-              "start": 823
+              "start": 778
             },
             "path": "mcp/src/agents_remember/canvas/explainer_service.py"
           },
@@ -128,12 +128,12 @@
         },
         {
           "anchor": {
-            "blob": "ed247cdb9c51911cd9ceef881176719bb4a4a7a5",
+            "blob": "26d7f7d719e8fdc5a6eb94be2fb0d69fbb0ab2c3",
             "content": "sha256:50ad4ffac21441f7999d8390e6795a99c5c350550e3d320cae863f55552fcd7e",
             "locator": {
-              "end": 864,
+              "end": 819,
               "kind": "line_range",
-              "start": 859
+              "start": 814
             },
             "path": "mcp/src/agents_remember/canvas/explainer_service.py"
           },
@@ -158,7 +158,7 @@
         },
         {
           "anchor": {
-            "blob": "77095097fe2e98f2560ea8af062084be0fe6ec87",
+            "blob": "403c31e0e18e5368453363f01f801fd96bb89ea2",
             "content": "sha256:14777d65d3efbec89f6a15c64c766ccf4430f561b9e4466a95ab2e12f644fa7c",
             "locator": {
               "end": 879,

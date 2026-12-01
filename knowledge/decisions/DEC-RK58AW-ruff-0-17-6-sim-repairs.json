@@ -1,0 +1,163 @@
+{
+  "admission": {
+    "criteria": [
+      "real_alternatives",
+      "constrains_future_work"
+    ],
+    "justification": "Two alternatives were weighed: suppressing the eight findings with noqa or per-file ignores, and deferring them to a later leaf. The chosen repair keeps the sites honest without suppression debt, and the choice constrains every future edit of those eight sites."
+  },
+  "alternatives": [
+    {
+      "option": "Repair the eight SIM102/SIM117 findings at their sites as behavior-preserving combines of nested conditions and context managers, with no suppression.",
+      "reason": "The combines preserve the tested behavior, satisfy the upgraded Ruff instrument, and leave no suppression debt.",
+      "status": "chosen"
+    },
+    {
+      "option": "Suppress the eight findings with per-line noqa or per-file ignores.",
+      "reason": "Suppression would pass the instrument while leaving the readability pattern unchanged, and the ignores would outlive the upgrade.",
+      "reconsider_when": "If a site's behavior cannot be preserved by a combine and the linter's own exemption comments are the only faithful record.",
+      "status": "rejected"
+    },
+    {
+      "option": "Defer the eight sites to a later cleanup leaf.",
+      "reason": "Deferral would leave the declared Ruff floor unsatisfied on the upgraded lock, so the gate and the declaration would disagree.",
+      "reconsider_when": "If the upgrade can be admitted without running the upgraded instrument over these five files.",
+      "status": "rejected"
+    }
+  ],
+  "consequences": [
+    "The five files carry the combined forms; a later editor must keep the combines or replace them with another tested, unsuppressed form."
+  ],
+  "context": "The Ruff 0.17.6 upgrade newly reports eight SIM102/SIM117 findings in five files that the previous Ruff line accepted. The dependency refresh could not land with the gate failing.",
+  "decider": "Manager c6d822cb, ruling (a), 2026-11-30, issued after the plan GO",
+  "id": "DEC-RK58AW",
+  "links": [
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "37e461e727524d0f86434a482e3e23f342b11dd2",
+        "content": "sha256:ec411bf1dc6e9be1a1631d7865043a5b435a81ef0396824d66cdc62f1bcc006f",
+        "locator": {
+          "kind": "symbol",
+          "name": "_markdown_has_storage_selection"
+        },
+        "path": "mcp/src/agents_remember/memory/carryover_authority.py"
+      }
+    },
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "6ef2ca874ff6ceb651e1dc77fc544db77991a869",
+        "content": "sha256:e7aafc72c8e7ca5644c0dcf2c6c4f569f58b68e4c2f6359cf47f8b30977f664c",
+        "locator": {
+          "end": 464,
+          "kind": "line_range",
+          "start": 462
+        },
+        "path": "mcp/test_support/agents_remember_test_support/testing/instruction_consistency.py"
+      }
+    },
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "4ca03c0e8bc4ea930705a4633f4de06612a84cdf",
+        "content": "sha256:e46db12ea645171d55c1fc1287625ab880de0551b47f4f4b38f978ff2b0ef1d2",
+        "locator": {
+          "kind": "symbol",
+          "name": "_drive_exchange"
+        },
+        "path": "mcp/tests/test_capsule_serving_surface.py"
+      }
+    },
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "4ca03c0e8bc4ea930705a4633f4de06612a84cdf",
+        "content": "sha256:e5a1e1877b433784dba86ad5201be9f9bee4c2c0eea1d16abf21ff1a27d65ad0",
+        "locator": {
+          "end": 405,
+          "kind": "line_range",
+          "start": 402
+        },
+        "path": "mcp/tests/test_capsule_serving_surface.py"
+      }
+    },
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "1f48694064449b83596fe57f738577b57a1f48e4",
+        "content": "sha256:69c3570d0f6bf7ee2dc8a5bc585429929f0dd1718d89aa763b8222b9926f9cf8",
+        "locator": {
+          "end": 133,
+          "kind": "line_range",
+          "start": 133
+        },
+        "path": "mcp/tests/test_tool_progress.py"
+      }
+    },
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "1f48694064449b83596fe57f738577b57a1f48e4",
+        "content": "sha256:76fc17e5f424c891c535fc39ad98a478c67785c45d9afc2c2c0631716ff5631d",
+        "locator": {
+          "end": 154,
+          "kind": "line_range",
+          "start": 154
+        },
+        "path": "mcp/tests/test_tool_progress.py"
+      }
+    },
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "1f48694064449b83596fe57f738577b57a1f48e4",
+        "content": "sha256:30a45726ddbfcd6068aaf53a9d0dbaebc099499b8fe7b004ef067c5b797699ad",
+        "locator": {
+          "end": 182,
+          "kind": "line_range",
+          "start": 182
+        },
+        "path": "mcp/tests/test_tool_progress.py"
+      }
+    },
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "2d2d9628c1a624c07a1e8db21e45e3f91dd9ae30",
+        "content": "sha256:915c363cb1e19fa7cc10bee4ed1aeb23b434a7ef63a105097619aad15e9ca739",
+        "locator": {
+          "kind": "symbol",
+          "name": "_direct_user_settings_calls"
+        },
+        "path": "mcp/tests/test_user_settings_guard.py"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "path": "261125-DEP-L21-curator-record"
+    },
+    "handoffEntry": "Manager ruling (a) — Ruff 0.17.6 SIM repairs",
+    "leaf": "261125-DEP-L21",
+    "task": "261125-DEP"
+  },
+  "revision": 1,
+  "schema": "ar-decision/v1",
+  "status": "active",
+  "supersedes": [],
+  "writer": {
+    "at": "2026-11-30T15:02:05+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L21",
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "role": "curator",
+    "seat": "a6354070-d6d6-406c-abed-1343ff01365a",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

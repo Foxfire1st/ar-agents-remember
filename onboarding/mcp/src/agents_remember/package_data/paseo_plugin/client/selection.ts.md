@@ -6,7 +6,7 @@
 
 ## Purpose
 
-The pinned web DOM adapter emits the plural candidate set of visible selected native actor tabs.
+The unsupported web DOM adapter emits the plural candidate set of visible selected native actor tabs.
 
 ## Code Commentary
 
@@ -14,7 +14,7 @@ workspace-tab-agent_<id> plus aria-selected, positive bounds and checkVisibility
 
 ## Invariants And Boundaries
 
-This is one explicitly unsupported pinned DOM dependency; hidden caches, focus, color and URL cannot establish native selection. The fan-out adds no second identity parser and retains no earlier selection.
+This is one explicitly unsupported DOM dependency; hidden caches, focus, color and URL cannot establish native selection. The fan-out adds no second identity parser and retains no earlier selection.
 
 The adapter header attributes its tab markers to Paseo 0.16.2. That version attribution is not a compatibility promise for later releases or a claim that a recorded browser test exercised every selection path.
 
@@ -26,4 +26,4 @@ The current source and test assertions below establish the documented ownership;
 - Candidate identities come from selected tab markers with positive bounds and checkVisibility, not focus or URL. [2]
 - Unloaded, unknown and hidden DOM IDs are not published; plural visible IDs are intersected after load and recomputed on SDK removals, reconnect snapshots and teardown. [3]
 
-- The pinned selection adapter reads visible agent tabs through the release’s DOM markers. [4]
+- The 0.16.2 selection adapter reads visible agent tabs through the release’s DOM markers. [4]

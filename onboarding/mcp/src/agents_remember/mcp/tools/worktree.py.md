@@ -124,7 +124,7 @@ The source itself and its governing route are sufficient for this thin payload a
 
 - The pause payload builder forwards one contract path to the stop tool and owns no decision; it is the transport edge of the route that publishes nothing. [4]
 
-> Retained earlier citation wording: - **The paired resolution value this builder forwards, and the application entry point that unpacks it into the driver's two arguments.** [5]
+> Retained earlier citation wording: - **The paired resolution value this builder forwards, and the application entry point that unpacks it into the driver's two arguments.**
 
 ### Cross-Repo References
 
@@ -149,7 +149,7 @@ The current source seams include `worktree_start_payload`, `worktree_sync_payloa
 served were removed; this module exports no wait payload today and the name appears nowhere in the
 worktree payload surface. Recorded so the L15 paragraph above is not read as current.
 
-- **The current resolution value this builder forwards, and the application entry point that reads its action for the driver's resolution_action argument. The memory_sync_choice argument is passed independently.**  Anchor: `SyncResolutionInput` `worktree_sync_tool` [5]
+- **The current resolution value this builder forwards, and the application entry point that reads its action for the driver's resolution_action argument. The memory_sync_choice argument is passed independently.** [5]
 
 - Integration and closeout payloads forward contract, strategy, and preview choice without ledger intent, converting `SourceLineageRefusal`, `LandingCommitCheckRefusal`, and `CommitPublicationRefusal` into structured refusals at the MCP boundary. [1]
 - Start, sync, attach, pause, and status payload builders preserve typed application inputs, with `worktree_status_payload` converting `WorktreeTargetResolutionError` and `ValidationError` into structured refusals. [2]

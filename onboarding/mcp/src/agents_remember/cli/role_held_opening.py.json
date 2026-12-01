@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "d145d8cfb06deeacd49b8570c2988aab4293ade0",
+        "blob": "b5b5235d12dbdc210e3aa740d6d2024811899c63",
         "content": "sha256:aadcceff67b7b600b19f575d97b0632b6013e9e3d592a25cfc2556ef9245fc1a",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "d145d8cfb06deeacd49b8570c2988aab4293ade0",
-        "content": "sha256:7a424f13d610af5345c15b2cd0670b56f622d2f468f3bc2376aa650dd16c53fd",
+        "blob": "b5b5235d12dbdc210e3aa740d6d2024811899c63",
+        "content": "sha256:3d801a90f73e8a18b6177e979d6e36a90755e36b3a83f672fe62f6a60d63c95e",
         "locator": {
           "kind": "symbol",
           "name": "_run_held_open_call"
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "d145d8cfb06deeacd49b8570c2988aab4293ade0",
+        "blob": "b5b5235d12dbdc210e3aa740d6d2024811899c63",
         "content": "sha256:aadcceff67b7b600b19f575d97b0632b6013e9e3d592a25cfc2556ef9245fc1a",
         "locator": {
           "kind": "symbol",
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "d145d8cfb06deeacd49b8570c2988aab4293ade0",
+        "blob": "b5b5235d12dbdc210e3aa740d6d2024811899c63",
         "content": "sha256:aadcceff67b7b600b19f575d97b0632b6013e9e3d592a25cfc2556ef9245fc1a",
         "locator": {
           "kind": "symbol",
@@ -75,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "d145d8cfb06deeacd49b8570c2988aab4293ade0",
+        "blob": "b5b5235d12dbdc210e3aa740d6d2024811899c63",
         "content": "sha256:aadcceff67b7b600b19f575d97b0632b6013e9e3d592a25cfc2556ef9245fc1a",
         "locator": {
           "kind": "symbol",
@@ -94,15 +94,14 @@
   ],
   "references": {
     "1": {
-      "note": "`_run_held_open_call` fences leaf held-seat openings via `_leaf_before_create(..., opening_held=True)`, archives both original and retried IDs on concurrent close via `_refuse_closing_launch`, and clears `heldOpenPending` on completion.",
+      "note": "`_run_held_open_call` fences leaf held-seat openings via `_leaf_before_create(..., opening_held=True)`, archives both original and retried IDs on concurrent close via `_refuse_closing_launch`, and clears `heldOpenPending` on completion.\n\nAnchor: `_run_held_open_call`",
       "targets": [
         {
           "anchor": {
-            "blob": "d145d8cfb06deeacd49b8570c2988aab4293ade0",
-            "content": "sha256:7a424f13d610af5345c15b2cd0670b56f622d2f468f3bc2376aa650dd16c53fd",
+            "blob": "b5b5235d12dbdc210e3aa740d6d2024811899c63",
+            "content": "sha256:6bc8943b7c2034ea1977e54f6d8987d4c122ea22cb976c6fec7a3d141b004dd9",
             "locator": {
-              "kind": "symbol",
-              "name": "_run_held_open_call"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -114,7 +113,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d145d8cfb06deeacd49b8570c2988aab4293ade0",
+            "blob": "b5b5235d12dbdc210e3aa740d6d2024811899c63",
             "content": "sha256:aadcceff67b7b600b19f575d97b0632b6013e9e3d592a25cfc2556ef9245fc1a",
             "locator": {
               "kind": "symbol",

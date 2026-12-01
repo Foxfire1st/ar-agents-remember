@@ -17,7 +17,7 @@ Answer where a started seat is continued: the dashboard's own address once its o
 - The address is answered only after the origin answers with a page. [1]
 - A dashboard that does not answer, and an owner that raises, are reported rather than published. [2]
 - The owner's own report and the origin's own status decide the answer together. [3]
-- The chat route is built from the configured embed entry and answers a named reason when it cannot. [4]
 - The origin probe takes a status under 400 as served, not a TCP accept. [5]
 
+- The chat route is built from the configured embed entry and answers a named reason when it cannot. [4]
 - Lazy bridge import runs outside `except PaseoBridgeFailure` so import errors propagate directly while `PaseoBridgeFailure` reports `chatAddressDetail`. [6]

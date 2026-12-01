@@ -200,5 +200,6 @@ tick's own `stable` form as `_tick_stable` for the publication step, which uses 
 recomputing `stable_projection_state(current)`. One dump per tick replaces two. The tick's inputs,
 its write decision and the projection's content are unchanged.
 
-- All real tick outcomes reach completion only after actual work/drain. Anchor: `Projector._tick` [4]
 - The projector publishes one successful tick by computing events, committing stable/current authority, then notifying subscribers. Anchor: "def _publish_projection(" [1]
+
+- All real tick outcomes reach completion only after actual work/drain. Anchor: `Projector._tick` [4]

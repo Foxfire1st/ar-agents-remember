@@ -65,4 +65,4 @@ Scenario reset uses the canonical dashboard-store reset rather than a second res
 
 
 
-- The wave grid declares three columns and a single column at widths of 720px or less. Box titles and leaf lines use ellipsis. The dependency style recipe declares ready, waiting and cycle states. The dashboard manifest declares no @xyflow/react dependency. [2]
+- The wave grid declares three columns and a single column at widths of 720px or less. Box titles and leaf lines use ellipsis. The dependency style recipe declares ready, waiting and cycle states. The dashboard manifest declares no `@xyflow/react` dependency. [2]

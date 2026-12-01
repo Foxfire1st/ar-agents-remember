@@ -16,4 +16,4 @@ The manifest's `dependencies` names `@getpaseo/cli` at the contract's version; a
 ## Evidence
 
 
-- The manifest declares exactly one host dependency, `@getpaseo/cli` 0.16.2. [1]
+- The manifest declares exactly one host dependency, `@getpaseo/cli` 0.17.4. [1]

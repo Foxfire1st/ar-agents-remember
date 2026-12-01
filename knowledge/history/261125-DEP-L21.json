@@ -1,0 +1,800 @@
+{
+  "closed": true,
+  "leaf": "261125-DEP-L21",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-11-30T18:01:24+01:00",
+      "by": "agent",
+      "effort": "unknown",
+      "harness": "hermes",
+      "leaf": "261125-DEP-L21",
+      "model": "opencode-go:deepseek-v4.1-flash",
+      "role": "curator",
+      "seat": "a6354070-d6d6-406c-abed-1343ff01365a",
+      "task": "261125-DEP",
+      "unknown": {
+        "effort": "the launch receipt does not hold the effort"
+      }
+    },
+    "reviewer": {
+      "at": "2026-11-30T18:01:24+01:00",
+      "by": "agent",
+      "effort": "unknown",
+      "harness": "hermes",
+      "leaf": "261125-DEP-L21",
+      "model": "opencode-go:deepseek-v4.1-flash",
+      "role": "reviewer",
+      "seat": "dac576af-6b6a-4681-a85c-a9c81dc6f7c8",
+      "task": "261125-DEP",
+      "unknown": {
+        "effort": "the launch receipt does not hold the effort"
+      }
+    },
+    "round": 2,
+    "tree": "c61cee03f9d7c501ecb5a6ca8c31f5bb4c4c4ce6",
+    "verdictRef": "notes/reports/reviewer/dac576af-6b6a-4681-a85c-a9c81dc6f7c8/261125-DEP-L21-memory-verdict-r2.md"
+  },
+  "rows": [
+    {
+      "disposition": "updated",
+      "id": "ROW-14FWT7",
+      "items": [
+        "sha256:b037e62d4a75ba33350adc80019815c62116948aaccdb5a8a94709273169a4f3"
+      ],
+      "reason": "The Ruff floor sentence now names the proven 0.17.6 line that the declaration and lock carry.",
+      "sources": [
+        {
+          "blob": "3031d7375138a639cb806dee896556e7e8d12b14",
+          "path": "mcp/pyproject.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/pyproject.toml"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7VGMWY",
+          "revision": 2
+        },
+        {
+          "id": "INV-XG226D",
+          "revision": 2
+        },
+        {
+          "id": "INV-XWNDYE",
+          "revision": 1
+        },
+        {
+          "id": "INV-Y2SXDZ",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-1RVFTZ",
+      "items": [
+        "sha256:a49254079e560ebd680fcf353c703a8e389cc74f14f486cdd8dd45adbd994fcf"
+      ],
+      "reason": "The lock and profile-digest refresh leaves the uv-managed Python 3.14 / uv 0.13 runtime contract unchanged; every member was examined at its candidate revision.",
+      "revision": 3,
+      "subject": "FAM-Z69A94"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-2XFVPM",
+      "items": [
+        "sha256:4dccc66a5d7767345cc9f6504884c9a42912d6be884466249f671e57557ee990"
+      ],
+      "reason": "The testing-support overview's account remains true; no sentence became false.",
+      "sources": [
+        {
+          "blob": "6ef2ca874ff6ceb651e1dc77fc544db77991a869",
+          "path": "mcp/test_support/agents_remember_test_support/testing/instruction_consistency.py"
+        }
+      ],
+      "subject": "onboarding:mcp/test_support/agents_remember_test_support/testing/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1f48694064449b83596fe57f738577b57a1f48e4",
+            "content": "sha256:a2facb1a125c3592dfabc452caf3f5adf52015c743d2603cedef8ec892d4cfc5",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_cancelling_the_call_still_drains_the_reporter"
+            },
+            "path": "mcp/tests/test_tool_progress.py"
+          },
+          "before": {
+            "blob": "2d40fbf6233426f2fe4cc0b1738ce69d25422f75",
+            "content": "sha256:cb0c1d022d2a3cb3661316732cda6a208bca7677f9c3a236689e733960fe2929",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_cancelling_the_call_still_drains_the_reporter"
+            },
+            "path": "mcp/tests/test_tool_progress.py"
+          },
+          "id": "PRF-4B5A00"
+        },
+        {
+          "after": {
+            "blob": "1f48694064449b83596fe57f738577b57a1f48e4",
+            "content": "sha256:87452935c1f091bbebd52736241674b5788ad30d2bda32d8899941784c5ae47b",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_failing_server_progress_delivery_never_aborts_the_call"
+            },
+            "path": "mcp/tests/test_tool_progress.py"
+          },
+          "before": {
+            "blob": "2d40fbf6233426f2fe4cc0b1738ce69d25422f75",
+            "content": "sha256:e181994cee96ccb21e1b6b208d500910e0b7aa00e8ec8ca5b686fccbd9fb519c",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_failing_server_progress_delivery_never_aborts_the_call"
+            },
+            "path": "mcp/tests/test_tool_progress.py"
+          },
+          "id": "PRF-679HKN"
+        },
+        {
+          "after": {
+            "blob": "1f48694064449b83596fe57f738577b57a1f48e4",
+            "content": "sha256:a72ccd90c4e8598740027a5431e89fc3e67452b7ce078205346d98fa3b09c023",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_scope_heartbeats_the_current_phase_and_unbinds_on_exit"
+            },
+            "path": "mcp/tests/test_tool_progress.py"
+          },
+          "before": {
+            "blob": "2d40fbf6233426f2fe4cc0b1738ce69d25422f75",
+            "content": "sha256:ea735bd95ac087682765c39c471c97c2cf934e9a84bca2b9824af85d9d6b885d",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_scope_heartbeats_the_current_phase_and_unbinds_on_exit"
+            },
+            "path": "mcp/tests/test_tool_progress.py"
+          },
+          "id": "PRF-A6VMFX"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-3CPF83",
+      "items": [
+        "sha256:51302582ced1ed442e0279f8f70971cb05a3890bdcf11fc2b253441f0440d743"
+      ],
+      "reason": "The SIM117 collapses moved three proof anchors inside mcp/tests/test_tool_progress.py; the tests' names and demonstrated behavior are unchanged.",
+      "revision": 1,
+      "subject": "INV-Z1KBDN"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-3FKDRB",
+      "items": [
+        "sha256:8cd736e27710258247dc1586bd6252611eef4ad523620ce121a9eff8f89fc8db"
+      ],
+      "reason": "The evidence lines for the moved test cases and both catalogs were re-authored against the candidate.",
+      "sources": [
+        {
+          "blob": "4ca03c0e8bc4ea930705a4633f4de06612a84cdf",
+          "path": "mcp/tests/test_capsule_serving_surface.py"
+        },
+        {
+          "blob": "1f48694064449b83596fe57f738577b57a1f48e4",
+          "path": "mcp/tests/test_tool_progress.py"
+        },
+        {
+          "blob": "2d2d9628c1a624c07a1e8db21e45e3f91dd9ae30",
+          "path": "mcp/tests/test_user_settings_guard.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "06bd44820ef13fcc3fb06126ea50aeae3836e7fd",
+            "content": "sha256:c2058221e8d05c58d46048599a061cb97b4591aa1b11fad967485c78b4d42e04",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "1b0786d400a87f92b574a7ea298374fd61f4f764",
+            "content": "sha256:0e082b762453a19ab43c938ebfccb48bc43b3b19ab75fa86257753d72bbf2229",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-SM460F"
+        },
+        {
+          "after": {
+            "blob": "b1d736f3341546b9a362329e20a3b85477d3b614",
+            "content": "sha256:0f67428e6bd2e1012060b6cbc7398bb46330c796a2671ab749924b78841a8fb3",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "b1d736f3341546b9a362329e20a3b85477d3b614",
+            "content": "sha256:0f67428e6bd2e1012060b6cbc7398bb46330c796a2671ab749924b78841a8fb3",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-XQXYDT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-54Y8AZ",
+      "items": [
+        "sha256:da1a024425e9402dec7923e828d97b377e9802976a62b739a153a0f57e5ac3ff"
+      ],
+      "reason": "The L21 re-sync over L13 moved this row's covered anchors; it is named again so each covered entry carries the current 'after' anchor.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-5M55FH",
+      "items": [
+        "sha256:f639283905b4289e6b9272233f0bbf0849532cd4b2ca383db022bfa1734630f1"
+      ],
+      "reason": "The two proof evidence lines were re-authored against the moved test symbols.",
+      "sources": [
+        {
+          "blob": "1f48694064449b83596fe57f738577b57a1f48e4",
+          "path": "mcp/tests/test_tool_progress.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_tool_progress.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "55ff3b59f17db77ad24377046ba6df3b9f80c3ef",
+            "content": "sha256:f517f7540e1802c0e8b8e8665ecf12a829ac177dba070524b34306f57a85f18a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "35f399fad4a0a7dc17607c867085ec24e29f00f7",
+            "content": "sha256:935073e1361a6a47d683e23c5058de969263442d5647ff88a47138d10e70875d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-D34EAS"
+        },
+        {
+          "after": {
+            "blob": "3a0a78e6850badc18877a24c4a5b17812c4178dd",
+            "content": "sha256:9db14548e1bb5a830eed964fd6ee0f8aabdbb31b54cdd1a4cc2aae592235a5fc",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/dependency-policy.md"
+          },
+          "before": {
+            "blob": "f222f7c3b3eb81a9d66e5104f28cf1f322f5eb43",
+            "content": "sha256:079bd9f9ecb4d5bdc63d54b52aa178799e26fb91e4bd52f0e931ac2721337550",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/dependency-policy.md"
+          },
+          "id": "RLZ-JB61KG"
+        },
+        {
+          "after": {
+            "blob": "3031d7375138a639cb806dee896556e7e8d12b14",
+            "content": "sha256:379208880acc8a5f45f0e829207705e5b4b6b77ca26858a2b2264da127af24b5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "71f3fa632b212f576aea9a43c9822e259965297a",
+            "content": "sha256:43ee2419a20366378119bbb92be055f542d97467514ab01557bf1ac87d37f42e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-K7SH9W"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-5YTN74",
+      "items": [
+        "sha256:30d86f3ecbfddf1a12dcb72f730eb57e320f247b02c7e5da940375360f577e53"
+      ],
+      "reason": "The L21 re-sync over L13 moved this row's covered anchors; it is named again so each covered entry carries the current 'after' anchor.",
+      "revision": 1,
+      "subject": "INV-41H1CS"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "06bd44820ef13fcc3fb06126ea50aeae3836e7fd",
+            "content": "sha256:c2058221e8d05c58d46048599a061cb97b4591aa1b11fad967485c78b4d42e04",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "1b0786d400a87f92b574a7ea298374fd61f4f764",
+            "content": "sha256:0e082b762453a19ab43c938ebfccb48bc43b3b19ab75fa86257753d72bbf2229",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-8ZDDHS"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-7PP2XQ",
+      "items": [
+        "sha256:523217223d4a56bc2902874fae9c70ca297890ba3d3f94ec7ec2c0313a61a82e"
+      ],
+      "reason": "The L21 re-sync over L13 moved this row's covered anchors; it is named again so each covered entry carries the current 'after' anchor.",
+      "revision": 2,
+      "subject": "INV-Y2SXDZ"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-B2QRSG",
+      "items": [
+        "sha256:af07a3ef518c9604853606523ba12eec3dc349adcf952c15db135522e786def9"
+      ],
+      "reason": "L13 landed under the L21 pair; the dependent record was re-read and re-confirmed at the new code tree.",
+      "revision": 17,
+      "subject": "DPD-FR0VZP"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-C6PJPN",
+      "items": [
+        "sha256:8dda59839ea06e29eb0d37f3e028feff56144e7ea0e83cfdeae1e9a23fbe31f4"
+      ],
+      "reason": "The memory-area overview's account of carryover authority remains true; no sentence became false.",
+      "sources": [
+        {
+          "blob": "37e461e727524d0f86434a482e3e23f342b11dd2",
+          "path": "mcp/src/agents_remember/memory/carryover_authority.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/memory/overview"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-D6ZB56",
+      "items": [],
+      "reason": "L13 landed under the L21 pair; the dependent record was re-read and re-confirmed at the new code tree.",
+      "revision": 22,
+      "subject": "DPD-TXRND9"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-GQE9Q2",
+      "items": [
+        "sha256:f1c613c2e1202635f9257a4ded9d9f6390f2b0d6271ce2edf9788fe73a8a2dad"
+      ],
+      "reason": "The overview's prose is unchanged at the pair; its two pyproject evidence anchors are mechanical re-anchors.",
+      "sources": [
+        {
+          "blob": "06bd44820ef13fcc3fb06126ea50aeae3836e7fd",
+          "path": "mcp/certification-profile-v1.json"
+        },
+        {
+          "blob": "3031d7375138a639cb806dee896556e7e8d12b14",
+          "path": "mcp/pyproject.toml"
+        },
+        {
+          "blob": "55ff3b59f17db77ad24377046ba6df3b9f80c3ef",
+          "path": "mcp/uv.lock"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "2d2d9628c1a624c07a1e8db21e45e3f91dd9ae30",
+            "content": "sha256:915c363cb1e19fa7cc10bee4ed1aeb23b434a7ef63a105097619aad15e9ca739",
+            "locator": {
+              "kind": "symbol",
+              "name": "_direct_user_settings_calls"
+            },
+            "path": "mcp/tests/test_user_settings_guard.py"
+          },
+          "before": {
+            "blob": "125dbd7bb494997b684f79d63415482ecbdab0f3",
+            "content": "sha256:4ce90af7b4d43ccfc6de8c35198f15778c02aa6f6bfc5082c789ce9cd1fb464d",
+            "locator": {
+              "kind": "symbol",
+              "name": "_direct_user_settings_calls"
+            },
+            "path": "mcp/tests/test_user_settings_guard.py"
+          },
+          "id": "RLZ-VGKH2N"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-HHEWXD",
+      "items": [
+        "sha256:fe9a211733b2aa936ac4721150b22b67b7b8141741cac345446a762addd63224"
+      ],
+      "reason": "The SIM102 collapse moved the syntactic-checker realization inside mcp/tests/test_user_settings_guard.py; the scanner's guarantee and its proofs are unchanged.",
+      "revision": 1,
+      "subject": "INV-W6WXHZ"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-KBV0B6",
+      "items": [
+        "sha256:521e772459ef7375b2821169ab0d97771d0a9926bb3cb64fdac2b639f19e77d6",
+        "sha256:a947e794b97529a7f82d87bda25162b10371c2d2e7e4adfb20b926c30f29230d"
+      ],
+      "reason": "The SIM102 collapse preserves the card's authority and parser-equivalence account; no sentence became false and no card change was needed.",
+      "sources": [
+        {
+          "blob": "37e461e727524d0f86434a482e3e23f342b11dd2",
+          "path": "mcp/src/agents_remember/memory/carryover_authority.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/memory/carryover_authority.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-KM6PE5",
+      "items": [
+        "sha256:3d27decc018ad8d20346279d091b48d75247a5dda9ec7cf9c6b326ad59b3f4ff"
+      ],
+      "reason": "The guard's contract and the scanner's recursive population are unchanged by the SIM102 collapse; no sentence became false.",
+      "sources": [
+        {
+          "blob": "2d2d9628c1a624c07a1e8db21e45e3f91dd9ae30",
+          "path": "mcp/tests/test_user_settings_guard.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_user_settings_guard.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "06bd44820ef13fcc3fb06126ea50aeae3836e7fd",
+            "content": "sha256:c2058221e8d05c58d46048599a061cb97b4591aa1b11fad967485c78b4d42e04",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "1b0786d400a87f92b574a7ea298374fd61f4f764",
+            "content": "sha256:0e082b762453a19ab43c938ebfccb48bc43b3b19ab75fa86257753d72bbf2229",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-VY12CQ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-PGQHBQ",
+      "items": [
+        "sha256:ec52ab1a56f80fd44666a474c930ecc129f6e20d9667c003c60e4bbb42b1be35"
+      ],
+      "reason": "The L21 re-sync over L13 moved this row's covered anchors; it is named again so each covered entry carries the current 'after' anchor.",
+      "revision": 1,
+      "subject": "INV-8B9XTK"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-QMAKNR",
+      "items": [
+        "sha256:5fc83718da5d6af231898ca310d86f7087b1342028f4086cb2fdc18849b6502e"
+      ],
+      "reason": "The repository overview's dependency-policy sentence remains true: declarations stay ranges, locks stay exact, and the two refresh paths are unchanged.",
+      "sources": [
+        {
+          "blob": "3a0a78e6850badc18877a24c4a5b17812c4178dd",
+          "path": "docs/dependency-policy.md"
+        }
+      ],
+      "subject": "onboarding:overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-RVZ8RA",
+      "items": [
+        "sha256:542f9b75c9cd77d23d388952391e5dede00e99a9f5dc77bb35598f0da1a589e0"
+      ],
+      "reason": "The SIM102 collapse combines two nested conditions in the absent-path walker with identical predicate order and no new obligation; the covered file already carries the instruction-consistency rule, and this behavior-preserving rewrite adds no invariant.",
+      "subject": "hunk:sha256:542f9b75c9cd77d23d388952391e5dede00e99a9f5dc77bb35598f0da1a589e0"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "06bd44820ef13fcc3fb06126ea50aeae3836e7fd",
+            "content": "sha256:ea43632dc4646999ef60b3c22c109b129e41855ac332a27545ec0977da9a06ae",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "1b0786d400a87f92b574a7ea298374fd61f4f764",
+            "content": "sha256:eb9a1081ff6706f23bbc326bbe2b93906eb5a8b2dbc13675aebb254946881333",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-DWBCCP"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-SVTWVN",
+      "items": [
+        "sha256:d0f7570bba34acb870ba14e1e32ce8e73c26d6642dd8cf4b2b851d6923e9df12"
+      ],
+      "reason": "The L21 re-sync over L13 moved this row's covered anchors; it is named again so each covered entry carries the current 'after' anchor.",
+      "revision": 2,
+      "subject": "INV-FRMTDQ"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-TF0Z0W",
+      "items": [],
+      "reason": "L13 landed under the L21 pair; the dependent record was re-read and re-confirmed at the new code tree.",
+      "revision": 45,
+      "subject": "DPD-78737N"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-GT2391",
+          "revision": 1
+        },
+        {
+          "id": "INV-P3ZYFW",
+          "revision": 2
+        },
+        {
+          "id": "INV-W6WXHZ",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-VS2W1D",
+      "items": [
+        "sha256:24648c6214f80a0f08eb1ff88c3c9c42478eb7ad78ace213e2345b1d3ee662a4"
+      ],
+      "reason": "The test-side SIM102 collapse changes no shared-support guarantee; every member was examined at its candidate revision and the family statement stands.",
+      "revision": 2,
+      "subject": "FAM-N1K4XP"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-WNYANF",
+      "items": [
+        "sha256:2273b0c0f1672771f68c2e0c043887fe74a1b8a6ca7a2180de0798c2c5d026f6"
+      ],
+      "reason": "The card's prose is unchanged; only its sidecar anchor for the profileDigest line moved with the L13/L21 pair.",
+      "sources": [
+        {
+          "blob": "06bd44820ef13fcc3fb06126ea50aeae3836e7fd",
+          "path": "mcp/certification-profile-v1.json"
+        }
+      ],
+      "subject": "onboarding:mcp/certification-profile-v1.json"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-XHA58J",
+      "items": [
+        "sha256:460da8d29b374483daac9c546bc2d56754bae844ad846c4446b42927a8de5cb7"
+      ],
+      "reason": "The SIM102 collapse preserves the instruction-consistency account; no sentence became false.",
+      "sources": [
+        {
+          "blob": "6ef2ca874ff6ceb651e1dc77fc544db77991a869",
+          "path": "mcp/test_support/agents_remember_test_support/testing/instruction_consistency.py"
+        }
+      ],
+      "subject": "onboarding:mcp/test_support/agents_remember_test_support/testing/instruction_consistency.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ZC4E5F",
+      "items": [
+        "sha256:43d5ccd27ca0cb97c7a8d5fc1788c072ac634916e2917b2f1d195b7106a1e229",
+        "sha256:a3579f554cd008a8c8064704467f5a910d4c4cd79f640a1193ea43e400eb41d7",
+        "sha256:e54715289e0b4510ddde6711e0847b712fa87f20a106338cd6bfe31822c26291"
+      ],
+      "reason": "The traversal-case evidence line was re-authored against the moved test symbol.",
+      "sources": [
+        {
+          "blob": "4ca03c0e8bc4ea930705a4633f4de06612a84cdf",
+          "path": "mcp/tests/test_capsule_serving_surface.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_capsule_serving_surface.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "3031d7375138a639cb806dee896556e7e8d12b14",
+            "content": "sha256:379208880acc8a5f45f0e829207705e5b4b6b77ca26858a2b2264da127af24b5",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "71f3fa632b212f576aea9a43c9822e259965297a",
+            "content": "sha256:43ee2419a20366378119bbb92be055f542d97467514ab01557bf1ac87d37f42e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-1NCXPM"
+        },
+        {
+          "after": {
+            "blob": "55ff3b59f17db77ad24377046ba6df3b9f80c3ef",
+            "content": "sha256:f517f7540e1802c0e8b8e8665ecf12a829ac177dba070524b34306f57a85f18a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "35f399fad4a0a7dc17607c867085ec24e29f00f7",
+            "content": "sha256:935073e1361a6a47d683e23c5058de969263442d5647ff88a47138d10e70875d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-XQXATE"
+        },
+        {
+          "after": {
+            "blob": "55ff3b59f17db77ad24377046ba6df3b9f80c3ef",
+            "content": "sha256:f517f7540e1802c0e8b8e8665ecf12a829ac177dba070524b34306f57a85f18a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "35f399fad4a0a7dc17607c867085ec24e29f00f7",
+            "content": "sha256:935073e1361a6a47d683e23c5058de969263442d5647ff88a47138d10e70875d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-XXV97Y"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-ZVC6TQ",
+      "items": [
+        "sha256:204f24eb0c1279466f97fa4462d08350f28e75f5f15f748694930a1f0320f305"
+      ],
+      "reason": "The L21 re-sync over L13 moved this row's covered anchors; it is named again so each covered entry carries the current 'after' anchor.",
+      "revision": 2,
+      "subject": "INV-DY0898"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:dd533dbcb3ce0fcbb6be1485d0eb60b872d04d9ae4b4344e27313b9c419d9e00",
+      "record": "DEC-RK58AW",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-30T15:02:05+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L21",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "a6354070-d6d6-406c-abed-1343ff01365a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:92106589020d2824ea5687983c27a80450b3b71ed05c1b0b51a710b7a5c21f85",
+      "record": "DPD-78737N",
+      "revision": 45,
+      "writer": {
+        "at": "2026-11-30T17:12:05+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L21",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "a6354070-d6d6-406c-abed-1343ff01365a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:f778ee669a40219ea4c0f3dfb68f61ba339abce80f96980b7edea55933247d54",
+      "record": "DPD-FR0VZP",
+      "revision": 17,
+      "writer": {
+        "at": "2026-11-30T17:12:05+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L21",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "a6354070-d6d6-406c-abed-1343ff01365a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:3a25e99f188e49e87302ed5602d8ce07749eb6a2110ade1f0aef4a3dded2496c",
+      "record": "DPD-TXRND9",
+      "revision": 22,
+      "writer": {
+        "at": "2026-11-30T17:12:05+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L21",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "a6354070-d6d6-406c-abed-1343ff01365a",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    }
+  ]
+}

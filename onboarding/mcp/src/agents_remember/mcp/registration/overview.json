@@ -54,7 +54,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
             "content": "sha256:3cf29d3ca7682b6651c5944ff70aa77ec90c7f2e16d6df26e1244a14174dd8c4",
             "locator": {
               "end": 38,
@@ -490,12 +490,12 @@
         },
         {
           "anchor": {
-            "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
+            "blob": "624533d5e0f037c18aa1a6e81f22fd4e0044c31b",
             "content": "sha256:e3d3fcd181e585833e827173e426754581e976d476c8b58b0b7514f3e8c1fb98",
             "locator": {
-              "end": 536,
+              "end": 559,
               "kind": "line_range",
-              "start": 528
+              "start": 551
             },
             "path": "mcp/src/agents_remember/mcp/server.py"
           },

@@ -31,7 +31,6 @@ The cancel case sends the exact seat ID and request ID through the bridge, obser
 
 
 
-- The launch environment carries the module the product fetched. [7]
 
 
 
@@ -41,17 +40,11 @@ The cancel case sends the exact seat ID and request ID through the bridge, obser
 
 - The fixture reads seat state from the host view and checks an initializing seat stays live and in turn with `turnActive` false. [4]
 
-
+- The case checks that the capsule is the seat's instructions and no first prompt is sent. [1]
 - The settings-selected model, effort and mode reach the create payload, and provenance keeps the reported mode. [5]
-
-
 - The cancellation fixture checks the exact seat and request, a stopped turn, no open decision and the retained mode. [6]
-
-
-
+- The launch environment carries the module the product fetched. [7]
 - The policy case asserts the exact Codex public roster and Claude server_info, each with the four tools on the bound explainer server. [8]
-
 - A host map with extra arguments and an unreadable daemon configuration still permits creating and sending to the seat. [9]
-
 - The explainer records a differing observed mode separately from the request. [10]
 - The explainer records the absence of an observed mode while retaining the requested mode. [11]

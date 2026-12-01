@@ -715,11 +715,14 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2d6a03291a0180acbf5af12f07a9f509d0238911",
-            "content": "sha256:5a5e53098014e5170f62df0ca79eaca23061351b65e39808f06446b334d9b166",
+            "blob": "40e851e84e877ec24e832e795f13900d2a6fbca9",
+            "content": "sha256:4c65f9367c3ab2d8fc040e28351cbf75ea9cd1c32c6f409db1ff0a52edf00a39",
             "locator": {
-              "kind": "file"
-            }
+              "end": 73,
+              "kind": "line_range",
+              "start": 24
+            },
+            "path": "mcp/src/agents_remember/cli/role_start_execution.py"
           },
           "kind": "code"
         }

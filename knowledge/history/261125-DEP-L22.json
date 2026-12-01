@@ -1,0 +1,3116 @@
+{
+  "closed": true,
+  "leaf": "261125-DEP-L22",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-11-30T22:21:02+01:00",
+      "by": "agent",
+      "effort": "unknown",
+      "harness": "hermes",
+      "leaf": "261125-DEP-L22",
+      "model": "opencode-go:deepseek-v4.1-flash",
+      "role": "curator",
+      "seat": "82e2effc-6d37-47ff-8c71-7825076594f8",
+      "task": "261125-DEP",
+      "unknown": {
+        "effort": "the launch receipt does not hold the effort"
+      }
+    },
+    "reviewer": {
+      "at": "2026-11-30T22:21:02+01:00",
+      "by": "agent",
+      "effort": "unknown",
+      "harness": "hermes",
+      "leaf": "261125-DEP-L22",
+      "model": "opencode-go:deepseek-v4.1-flash",
+      "role": "reviewer",
+      "seat": "06706e40-c8f3-47f6-b9cb-4728ea9ea603",
+      "task": "261125-DEP",
+      "unknown": {
+        "effort": "the launch receipt does not hold the effort"
+      }
+    },
+    "round": 2,
+    "tree": "567ee9446ecc6084a8147a26960d92469318e0e2",
+    "verdictRef": "notes/reports/reviewer/06706e40-c8f3-47f6-b9cb-4728ea9ea603/261125-DEP-L22-memory-verdict-r2.md"
+  },
+  "rows": [
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-0EYGJS",
+      "items": [
+        "sha256:1d24de13809dcf148d8cf3ef362fc7c23ae7fdd659bfc7c13cc74d01a2101c22",
+        "sha256:ec3566302dcdeb9f717b1a0da6fa5d8847e552f4ad198198b89947234642032a"
+      ],
+      "reason": "Re-confirmed at the synced candidate 1462bdf8; the page's explainer note now matches the lock-reading module.",
+      "revision": 6,
+      "subject": "DPD-QH1N0S"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-1DRH9H",
+      "items": [
+        "sha256:28e727bec355a56334f5a2986ef70bf351b6188d727ec5610f5ec859e5e3f4c8",
+        "sha256:a04029002cd115d0e8742d6923ea4097d4757f47ec5e5ede3a039bb39458df79"
+      ],
+      "reason": "The 4.5.0 dependency-notice card moved to the 4.6.0 directory; the same dependency notice ships with the 4.6.0 bundle.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/space-separated-tokens.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/space-separated-tokens.txt"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-25R977",
+      "items": [
+        "sha256:fd6cf49fd4c8927baf139058caf5aa6f67c9dd663211bd28827113c6fe6236d9"
+      ],
+      "reason": "The 4.6.0 kit licence card, moved from the 4.5.0 card; the manifest lists the file.",
+      "sources": [
+        {
+          "blob": "6a627184d44ec1995fc649fc5ca7d79ce2612e5a",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSE"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSE"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-267DXG",
+      "items": [
+        "sha256:517792eaa7eb364a6cfa468ae1e3da6c2b56c394fe3c8e57f172435f5dbd1585",
+        "sha256:c596c2d7fce8134f6827964d48eac815944ec2f29532400b90867a9412169fac"
+      ],
+      "reason": "The 4.5.0 dependency-notice card moved to the 4.6.0 directory; the same dependency notice ships with the 4.6.0 bundle.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/ccount.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/ccount.txt"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-2QDH4D",
+      "items": [
+        "sha256:14176231681677fc11289c7403c5d4b6082eb96d1fe8166654e7d87d472848f7"
+      ],
+      "reason": "Only the test module's kit path constants moved to 4.6.0; the motion and reduced-motion cases are unchanged.",
+      "sources": [
+        {
+          "blob": "ae897aafb14f8353591cbb2b3f0499ab02e055cc",
+          "path": "mcp/tests/test_canvas_motion.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_canvas_motion.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "010efb283ed8558c5ad869857e752d763aa2d7c5",
+            "content": "sha256:8c30f9e8bb4b276d2ff1a61b0e5921339a4ba591eba97fe37e648414069b2661",
+            "locator": {
+              "kind": "file"
+            },
+            "path": ".github/workflows/dependency-refresh.yml"
+          },
+          "before": {
+            "blob": "0d3648ff79b79d8c22cb1c3b372df5fd96c38ab2",
+            "content": "sha256:ec7e77d9674d7394c4f3cb5953f0715cd83a16e343cae31c2053c9e1544a7b41",
+            "locator": {
+              "kind": "file"
+            },
+            "path": ".github/workflows/dependency-refresh.yml"
+          },
+          "id": "RLZ-HQ6RFP"
+        },
+        {
+          "after": {
+            "blob": "2097b0f3ada48e7250a4f29e07d95df5f20f1642",
+            "content": "sha256:1921744ca8536345510c9ffdc95b8fc593de9c7b2b3a4aa50e62927c8fcb8d48",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/dependency-policy.md"
+          },
+          "before": {
+            "blob": "3a0a78e6850badc18877a24c4a5b17812c4178dd",
+            "content": "sha256:9db14548e1bb5a830eed964fd6ee0f8aabdbb31b54cdd1a4cc2aae592235a5fc",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/dependency-policy.md"
+          },
+          "id": "RLZ-JB61KG"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-2V0J2A",
+      "items": [
+        "sha256:119e07e18d2d3fee80589ef2339b1589dfeb873f5e3f6cd32d2c989240ea7045"
+      ],
+      "reason": "The fallback workflow now derives the explainer's generated Playwright lock and the policy page states that one source; the declared-range and documented-exception rule is unchanged, so both whole-file realizations re-anchor at the reviewed candidate.",
+      "revision": 1,
+      "subject": "INV-41H1CS"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-3DAXXX",
+      "items": [
+        "sha256:777fcf8bdf5938068dd0fbca6728fae2f75daa9b10933271b0ca2e879d70d773",
+        "sha256:c64509dd695072e84b2369d47ecb380fd5faec69417308512b70ef20fd39af4e"
+      ],
+      "reason": "The 4.5.0 dependency-notice card moved to the 4.6.0 directory; the same dependency notice ships with the 4.6.0 bundle.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/zwitch.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/zwitch.txt"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "519f771c5641f53166d6216714b448d1dc1c80a8",
+            "content": "sha256:afc6a0079bd4df976493ccac8e155f88d6a26c15e4b52c973c780c5e544ca458",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "1f9eab0bd48206a4615b4d2ee5267b32b2a487a9",
+            "content": "sha256:fd1d2e6b00c32e321c9518c23e4549a850a2ac0fb1d17aca2a320d9423adb2ba",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-5KKG1K"
+        },
+        {
+          "after": {
+            "blob": "519f771c5641f53166d6216714b448d1dc1c80a8",
+            "content": "sha256:b870fa9cc59d10a3c5fe060155379bc8381970efa5d5968d8098d55280cadc4c",
+            "locator": {
+              "end": 587,
+              "kind": "line_range",
+              "start": 587
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "1f9eab0bd48206a4615b4d2ee5267b32b2a487a9",
+            "content": "sha256:1422ba848b244ab47a3ef341e9b9b4e33c33269b23fb598571e2a9c49de14065",
+            "locator": {
+              "end": 587,
+              "kind": "line_range",
+              "start": 587
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-Z74C0T"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-3FZYHP",
+      "items": [
+        "sha256:b84cc1ab8c274fb68fe6d254f0d78c9a5629c3041ebd3e84fab9d1e084a1c15f"
+      ],
+      "reason": "The L17 profile/lock regeneration moved the profile's content lines and every rail digest; the invariant's conditions, its one-content digest claim and its proof test still hold, and both realizations (RLZ-5KKG1K, RLZ-Z74C0T) re-anchor at the new profile.",
+      "revision": 1,
+      "subject": "INV-JFXH4G"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-3G3NMA",
+      "items": [
+        "sha256:ca2dc29a47c29d906d78beabbfc9188ea174deed2fe54f885c9c2b2deaa94dfc"
+      ],
+      "reason": "Only the README's kit path and version references moved to 4.6.0; the four starters and their rules are unchanged.",
+      "sources": [
+        {
+          "blob": "92bd8990287fad87e35f6ee107d6e14081d0de7f",
+          "path": "mcp/src/agents_remember/package_data/canvas/starters/README.md"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/starters/README.md"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-3K5822",
+      "items": [
+        "sha256:5280ad9398b4c1cf1db76262019601fd0ef16dae53edf2aa6914e81f81e53c17",
+        "sha256:65fb9b64821c15c2d85ea283d17d849aa78df011f6cd7a7fd62e42482780d00a"
+      ],
+      "reason": "The 4.5.0 dependency-notice card moved to the 4.6.0 directory; the same dependency notice ships with the 4.6.0 bundle.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/hast-util-to-html.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/hast-util-to-html.txt"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-499EWD",
+      "items": [
+        "sha256:5d05ee022e5dfe66dbc0a4ab665aeb6b02818bb3e3f8df13bdefa8798b464741",
+        "sha256:ff69b3f2738f3081118eb6d6c0e797028ca30b6c05e5fcd1c1daa476db0ab1ba"
+      ],
+      "reason": "The 4.5.0 dependency-notice card moved to the 4.6.0 directory; the same dependency notice ships with the 4.6.0 bundle.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/stringify-entities.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/stringify-entities.txt"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-4NEBCS",
+      "items": [
+        "sha256:2273b0c0f1672771f68c2e0c043887fe74a1b8a6ca7a2180de0798c2c5d026f6"
+      ],
+      "reason": "The certification profile's rail lock digests were renewed for the regenerated locks; the card names no digest value and its format, guards and plan account remains true.",
+      "sources": [
+        {
+          "blob": "519f771c5641f53166d6216714b448d1dc1c80a8",
+          "path": "mcp/certification-profile-v1.json"
+        }
+      ],
+      "subject": "onboarding:mcp/certification-profile-v1.json"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-4WWSN5",
+      "items": [
+        "sha256:18e61807cc0aae9561464fd2a1cb9a4a8476fd565be3aa3cb34dbb3a11758ed0"
+      ],
+      "reason": "The 4.6.0 dependency-notice card, moved from the 4.5.0 card; the manifest lists the file and its notice.",
+      "sources": [
+        {
+          "blob": "5ae193c94d0ca44b222ff24d76eaf41709ce2b4f",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/@shikijs__vscode-textmate.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/@shikijs__vscode-textmate.txt"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-5BTRTB",
+      "items": [],
+      "reason": "The 4.6.0 dependency-notice card, moved from the 4.5.0 card; the manifest lists the file and its notice.",
+      "sources": [
+        {
+          "blob": "6a627184d44ec1995fc649fc5ca7d79ce2612e5a",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/@shikijs__core.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/@shikijs__core.txt"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-5NY01Z",
+      "items": [
+        "sha256:73b63491ac583e7d92fc5c87d54e33bc735c8aa4e04a92b1bfcc729dc62dbb18"
+      ],
+      "reason": "Reviewed the root overview against the seven changed root-governed files: its dependency-policy, hook and curation accounts remain accurate, and the generated Playwright lock is one more generated copy under the stated policy.",
+      "sources": [
+        {
+          "blob": "83630576dc31af97ed2ad92b73336ea24b484717",
+          "path": ".githooks/_gate.sh"
+        },
+        {
+          "blob": "010efb283ed8558c5ad869857e752d763aa2d7c5",
+          "path": ".github/workflows/dependency-refresh.yml"
+        },
+        {
+          "blob": "18a32147ca7d526d47991da5d46e7c7e02c87205",
+          "path": "dashboard/package-lock.json"
+        },
+        {
+          "blob": "2097b0f3ada48e7250a4f29e07d95df5f20f1642",
+          "path": "docs/dependency-policy.md"
+        },
+        {
+          "blob": "842dec311d9fc988c9f4bda0405d92bbd018bc48",
+          "path": "scripts/canvas-kit-page.mjs"
+        },
+        {
+          "blob": "1a222397a80057a1b1c739afa18c7217dc8770c8",
+          "path": "scripts/sync-playwright-version.py"
+        },
+        {
+          "blob": "ba492d61fec0b96a228e5f0f734f7d13ad8189fa",
+          "path": "system/defaults/examples/memory-repo/TECHNIQUES.md"
+        }
+      ],
+      "subject": "onboarding:overview"
+    },
+    {
+      "considered": [
+        "FAM-MS7NC5",
+        "FAM-1ZDJXHP4"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-5P5PXP",
+      "items": [],
+      "reason": "Examined FAM-MS7NC5 (comparison-scoped explainer authoring) and FAM-1ZDJXHP4 (generated artifacts are disposable projections): neither joint guarantee promises this dependency-refresh outcome, and grouping only by the dependency topic would not state a guarantee one member cannot. The invariant stands ungrouped.",
+      "revision": 1,
+      "subject": "membership:INV-J9TQRV"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-5X28FX",
+      "items": [
+        "sha256:dd1dea1666e1053d78415a9d403385109dcf977d2411a7e078c614803b699c8c"
+      ],
+      "reason": "Only the module docstrings' example kit paths moved from 4.5.0 to 4.6.0; the manifest, file and digest behavior is unchanged.",
+      "sources": [
+        {
+          "blob": "3e098f1e9e95953b8dfe75c57cff317130ba0dc1",
+          "path": "mcp/src/agents_remember/canvas/kit.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/canvas/kit.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ec21ed63b9e05de52c3b91c04e5617b60cd90561",
+            "content": "sha256:5d6d75494a22083dcd6b9343211c38283d111122c8c73d05e21e070e46cb424b",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_an_unshipped_or_tampered_kit_file_is_refused_by_name"
+            },
+            "path": "mcp/tests/test_canvas_kit_assets.py"
+          },
+          "before": {
+            "blob": "8720fcee92fb830936f762943f7ac20af2379c34",
+            "content": "sha256:f62556701cddc30ed1c4711c0f0b2e3c46f38c43c809b4bd3bb42ac50175706f",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_an_unshipped_or_tampered_kit_file_is_refused_by_name"
+            },
+            "path": "mcp/tests/test_canvas_kit_assets.py"
+          },
+          "id": "PRF-4NN9MS"
+        },
+        {
+          "after": {
+            "blob": "ec21ed63b9e05de52c3b91c04e5617b60cd90561",
+            "content": "sha256:5d6d75494a22083dcd6b9343211c38283d111122c8c73d05e21e070e46cb424b",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_an_unshipped_or_tampered_kit_file_is_refused_by_name"
+            },
+            "path": "mcp/tests/test_canvas_kit_assets.py"
+          },
+          "before": {
+            "blob": "8720fcee92fb830936f762943f7ac20af2379c34",
+            "content": "sha256:f62556701cddc30ed1c4711c0f0b2e3c46f38c43c809b4bd3bb42ac50175706f",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_an_unshipped_or_tampered_kit_file_is_refused_by_name"
+            },
+            "path": "mcp/tests/test_canvas_kit_assets.py"
+          },
+          "id": "PRF-6JQ7AQ"
+        },
+        {
+          "after": {
+            "blob": "ec21ed63b9e05de52c3b91c04e5617b60cd90561",
+            "content": "sha256:5d6d75494a22083dcd6b9343211c38283d111122c8c73d05e21e070e46cb424b",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_an_unshipped_or_tampered_kit_file_is_refused_by_name"
+            },
+            "path": "mcp/tests/test_canvas_kit_assets.py"
+          },
+          "before": {
+            "blob": "8720fcee92fb830936f762943f7ac20af2379c34",
+            "content": "sha256:f62556701cddc30ed1c4711c0f0b2e3c46f38c43c809b4bd3bb42ac50175706f",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_an_unshipped_or_tampered_kit_file_is_refused_by_name"
+            },
+            "path": "mcp/tests/test_canvas_kit_assets.py"
+          },
+          "id": "PRF-VDY0D1"
+        },
+        {
+          "after": {
+            "blob": "ec21ed63b9e05de52c3b91c04e5617b60cd90561",
+            "content": "sha256:5d6d75494a22083dcd6b9343211c38283d111122c8c73d05e21e070e46cb424b",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_an_unshipped_or_tampered_kit_file_is_refused_by_name"
+            },
+            "path": "mcp/tests/test_canvas_kit_assets.py"
+          },
+          "before": {
+            "blob": "8720fcee92fb830936f762943f7ac20af2379c34",
+            "content": "sha256:f62556701cddc30ed1c4711c0f0b2e3c46f38c43c809b4bd3bb42ac50175706f",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_an_unshipped_or_tampered_kit_file_is_refused_by_name"
+            },
+            "path": "mcp/tests/test_canvas_kit_assets.py"
+          },
+          "id": "PRF-ZB149G"
+        },
+        {
+          "after": {
+            "blob": "3e098f1e9e95953b8dfe75c57cff317130ba0dc1",
+            "content": "sha256:53ef10da62b3e53d3e8de76baf8b2c8f700a38c932eefa291141739f5ef22cb1",
+            "locator": {
+              "kind": "symbol",
+              "name": "kit_assets"
+            },
+            "path": "mcp/src/agents_remember/canvas/kit.py"
+          },
+          "before": {
+            "blob": "a9cc8c3ab3b6876b11c29e76c95d88f208033efa",
+            "content": "sha256:4b2ff029dbe84a8127629b3ce18652fb6d526138664af7c0e9232fc8781845dc",
+            "locator": {
+              "kind": "symbol",
+              "name": "kit_assets"
+            },
+            "path": "mcp/src/agents_remember/canvas/kit.py"
+          },
+          "id": "RLZ-67AZ49"
+        },
+        {
+          "after": {
+            "blob": "3e098f1e9e95953b8dfe75c57cff317130ba0dc1",
+            "content": "sha256:53ef10da62b3e53d3e8de76baf8b2c8f700a38c932eefa291141739f5ef22cb1",
+            "locator": {
+              "kind": "symbol",
+              "name": "kit_assets"
+            },
+            "path": "mcp/src/agents_remember/canvas/kit.py"
+          },
+          "before": {
+            "blob": "a9cc8c3ab3b6876b11c29e76c95d88f208033efa",
+            "content": "sha256:4b2ff029dbe84a8127629b3ce18652fb6d526138664af7c0e9232fc8781845dc",
+            "locator": {
+              "kind": "symbol",
+              "name": "kit_assets"
+            },
+            "path": "mcp/src/agents_remember/canvas/kit.py"
+          },
+          "id": "RLZ-QQ91Y5"
+        },
+        {
+          "after": {
+            "blob": "3e098f1e9e95953b8dfe75c57cff317130ba0dc1",
+            "content": "sha256:e67f9e54a6bf663c623440b4ff8ed64a59dec2066d6493085e03d0fe03e0b3ad",
+            "locator": {
+              "kind": "symbol",
+              "name": "kit_manifest"
+            },
+            "path": "mcp/src/agents_remember/canvas/kit.py"
+          },
+          "before": {
+            "blob": "a9cc8c3ab3b6876b11c29e76c95d88f208033efa",
+            "content": "sha256:e23c0aea0172bd27f4c4a021707556a15305de56c647363f9b2d40862b7ded6b",
+            "locator": {
+              "kind": "symbol",
+              "name": "kit_manifest"
+            },
+            "path": "mcp/src/agents_remember/canvas/kit.py"
+          },
+          "id": "RLZ-T8M0NS"
+        },
+        {
+          "after": {
+            "blob": "3e098f1e9e95953b8dfe75c57cff317130ba0dc1",
+            "content": "sha256:53ef10da62b3e53d3e8de76baf8b2c8f700a38c932eefa291141739f5ef22cb1",
+            "locator": {
+              "kind": "symbol",
+              "name": "kit_assets"
+            },
+            "path": "mcp/src/agents_remember/canvas/kit.py"
+          },
+          "before": {
+            "blob": "a9cc8c3ab3b6876b11c29e76c95d88f208033efa",
+            "content": "sha256:4b2ff029dbe84a8127629b3ce18652fb6d526138664af7c0e9232fc8781845dc",
+            "locator": {
+              "kind": "symbol",
+              "name": "kit_assets"
+            },
+            "path": "mcp/src/agents_remember/canvas/kit.py"
+          },
+          "id": "RLZ-ZCA4JP"
+        },
+        {
+          "after": {
+            "blob": "3e098f1e9e95953b8dfe75c57cff317130ba0dc1",
+            "content": "sha256:53ef10da62b3e53d3e8de76baf8b2c8f700a38c932eefa291141739f5ef22cb1",
+            "locator": {
+              "kind": "symbol",
+              "name": "kit_assets"
+            },
+            "path": "mcp/src/agents_remember/canvas/kit.py"
+          },
+          "before": {
+            "blob": "a9cc8c3ab3b6876b11c29e76c95d88f208033efa",
+            "content": "sha256:4b2ff029dbe84a8127629b3ce18652fb6d526138664af7c0e9232fc8781845dc",
+            "locator": {
+              "kind": "symbol",
+              "name": "kit_assets"
+            },
+            "path": "mcp/src/agents_remember/canvas/kit.py"
+          },
+          "id": "RLZ-ZS1JF8"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-636X3C",
+      "items": [
+        "sha256:c3f69ea3110b04c0aac6aa2f1eb569701e3fb73c031c98ffcb49c06f212cb4b0"
+      ],
+      "reason": "The kit now ships 4.6.0 bytes; the page-names-a-contract-path rule, the manifest size and digest verification and the refusal behavior are unchanged, so the kit realizations and their proofs re-anchor at the new bytes.",
+      "revision": 1,
+      "subject": "INV-R38XGA"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-65EKEB",
+      "items": [
+        "sha256:39409776560db02678208604ce7e04496af173826194c6bfca3ea45f0b345197",
+        "sha256:700e0b8560526f15cbf6a2c2fd44574bf9e4490e525cc2e05fa386c21e71fd39"
+      ],
+      "reason": "The 4.5.0 dependency-notice card moved to the 4.6.0 directory; the same dependency notice ships with the 4.6.0 bundle.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/@shikijs__langs.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/@shikijs__langs.txt"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-68YMRD",
+      "items": [
+        "sha256:2be72a2b74117e025e0901b9ad58beb69db44cf3b19c5c9e2a2f4813da5a72a0",
+        "sha256:844b4688016867a9a37f813416cab8254a7ee32d2198611e0acf6e50b6754a7f",
+        "sha256:f6292c38746cc9761b53ef8ffd950b5c88d61c48069f6315d69bb5a808c0c0dd"
+      ],
+      "reason": "Only the test module's kit path constants moved to 4.6.0; the prospective-load cases are unchanged.",
+      "sources": [
+        {
+          "blob": "be61f5d218ed8ae22b556b48c2e30bdc84107932",
+          "path": "mcp/tests/test_canvas_prospective.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_canvas_prospective.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-6WK97R",
+      "items": [
+        "sha256:25f08f2570a9eb776853c39b147732b0ae0cdae51279bc412358ca7bbb4703a4",
+        "sha256:8ce61eb062fd072d072a776a45d914809288015bd2dc7f92432297c876d28c31",
+        "sha256:cc6f342561005de23f2d8b0214c9df6272a38bf91e1d4180262bb9daa57266b0"
+      ],
+      "reason": "The runtime copy's example kit path moved to 4.6.0 and it remains byte-identical to the tree's example; the card's account is unchanged.",
+      "sources": [
+        {
+          "blob": "ba492d61fec0b96a228e5f0f734f7d13ad8189fa",
+          "path": "mcp/src/agents_remember/package_data/runtime/system/defaults/examples/memory-repo/TECHNIQUES.md"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/runtime/system/defaults/examples/memory-repo/TECHNIQUES.md"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-7H3GFW",
+      "items": [
+        "sha256:008c1985ee56669006dd0c06b55e4232537840f82bcc84ad5b0838a0add9a324",
+        "sha256:0ad636eb12b1aecc245448ce358178f951c6499b338e03520f67e869e6edfd97",
+        "sha256:11c2ab922776e4145363afdd0104b60ee8bb788edd0b8760fb36e3987233ddc8",
+        "sha256:14a17d782477ceb885f865ec7499848976ee6eadc7a92394a3e59a7aa156fbd3",
+        "sha256:394614c2348cd1349c7e8388ba9d28960017feb606f42a5eae629a1ed01b1df7",
+        "sha256:52fa03f4f79e8b088fa963ab320ced1e33a33a2e6a5d76774528db0738236e75",
+        "sha256:538facbd74537898cd941d4a4204ca16b1935604777991a6bf1bef1c84ec5faa",
+        "sha256:77742c4aaf6bd58fb1e4f0a3d23de9858252ad59e69d448ab6562f7979fb36bf",
+        "sha256:b9f97f63e89e6fc1759c7f6439460adc355db810d932b6440cbb9054f2387492",
+        "sha256:c2ef349cc7f935784e57aedfe91a7e97419bdecf5258aa01b8fe37d8658d4ed7",
+        "sha256:c91c5ad40fb8221f413ab6893d2c12f3dc11cf1b77be532468840dc13cfed1c0",
+        "sha256:d540b581e33a4c11df999131471a1c7413b6405efd24f88506f12790856bf8d8",
+        "sha256:dbbf4fb7e8907b964bee510d56c08a107717466820fc0e0115b58f4ca81fb11c",
+        "sha256:fbff4c38239da00647ea0c067687cb47ad95971ea55705c88ec2a6dcbb9819e6"
+      ],
+      "reason": "The manifest now lists the 4.6.0 files and bytes; the card's contract and verification account is unchanged.",
+      "sources": [
+        {
+          "blob": "261cc7ed3133fa82ebd4591ba4b521bbf6a4506f",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/manifest.json"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/manifest.json"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-836SZF",
+      "items": [
+        "sha256:7f326076319fb8412136f219a20872ecea3fe34f3fd4791fac3742ba128405fe"
+      ],
+      "reason": "The new script derives the generated lock from the dashboard lock and reports drift with --check; it writes generated data under the dependency policy, and the module card records the mechanism.",
+      "sources": [
+        {
+          "blob": "1a222397a80057a1b1c739afa18c7217dc8770c8",
+          "path": "scripts/sync-playwright-version.py"
+        }
+      ],
+      "subject": "onboarding:scripts/sync-playwright-version.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "83630576dc31af97ed2ad92b73336ea24b484717",
+            "content": "sha256:cd4f5dbd0961f315b0a3bd58e7d2b5c21a5deb8986e83a5a94399c9bcdab2e26",
+            "locator": {
+              "kind": "file"
+            },
+            "path": ".githooks/_gate.sh"
+          },
+          "before": {
+            "blob": "659a38ec04220822e81341aef0f77c0357f31b6e",
+            "content": "sha256:f7674b4fe43103b95cf411f865284f5965eedd08c7e1f27df565da65859493c9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": ".githooks/_gate.sh"
+          },
+          "id": "RLZ-TKDWW5"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-83PMMP",
+      "items": [
+        "sha256:c920ed963e70c258f177a40e5e55be32bcde1da162cf3873dfbd9e04909a6bfb"
+      ],
+      "reason": "The hook file gained the generated Playwright lock check; the stale-instruction report and its named command are unchanged.",
+      "revision": 1,
+      "subject": "INV-DHKR4G"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-872RVS",
+      "items": [],
+      "reason": "The 4.6.0 dependency-notice card, moved from the 4.5.0 card; the manifest lists the file and its notice.",
+      "sources": [
+        {
+          "blob": "6a627184d44ec1995fc649fc5ca7d79ce2612e5a",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/@shikijs__primitive.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/@shikijs__primitive.txt"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-87ECGC",
+      "items": [],
+      "reason": "The 4.6.0 dependency-notice card, moved from the 4.5.0 card; the manifest lists the file and its notice.",
+      "sources": [
+        {
+          "blob": "8fbc47ddb94772ef2ac610202672c565d9caa08e",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/stringify-entities.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/stringify-entities.txt"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "779deea7708158950ef3c3089f82b7766aa844db",
+            "content": "sha256:bf3d46c783f05d138d3f887d9408190d0cf4fc75c5f9236a190cd77c8004f083",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_js_extractor_handles_static_reexport_and_dynamic_imports_only"
+            },
+            "path": "mcp/tests/test_canvas_kit_references.py"
+          },
+          "before": {
+            "blob": "e793cfb55341ef9cbb47e15e681877390f4e24b9",
+            "content": "sha256:290d666ef9f6efaaa34fd3e7a835897b1201ab9809cfb3f76c7ced817773970b",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_js_extractor_handles_static_reexport_and_dynamic_imports_only"
+            },
+            "path": "mcp/tests/test_canvas_kit_references.py"
+          },
+          "id": "PRF-0ESRZ4"
+        },
+        {
+          "after": {
+            "blob": "171e8f97a83c589aad9d9db62f29d175e8427817",
+            "content": "sha256:a37ef1955fed915910232c51b5b02b1b89fdc20dd807a236f046992fb89e21c2",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_render_publishes_kit_by_reference_and_persists_inventory_sidecar"
+            },
+            "path": "mcp/tests/test_canvas_starters_exemplar.py"
+          },
+          "before": {
+            "blob": "7e7c6c474229bdaf8ec36896000452a46e7de8a0",
+            "content": "sha256:ec57c3202f8a84e4990a3e2e66b71312741074d463bf3beadc1c5e41d5a6fb6e",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_render_publishes_kit_by_reference_and_persists_inventory_sidecar"
+            },
+            "path": "mcp/tests/test_canvas_starters_exemplar.py"
+          },
+          "id": "PRF-39ZA5Q"
+        },
+        {
+          "after": {
+            "blob": "171e8f97a83c589aad9d9db62f29d175e8427817",
+            "content": "sha256:ce852a09446cca22429ecb202cb74a07c15c02f10fe81d4a26feb5f5d0f250f9",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_render_refuses_tampered_draft_kit_copy_with_outside_kit_guidance"
+            },
+            "path": "mcp/tests/test_canvas_starters_exemplar.py"
+          },
+          "before": {
+            "blob": "7e7c6c474229bdaf8ec36896000452a46e7de8a0",
+            "content": "sha256:175c01d196485542806a8d50a84c616a70db448a8284c40e4cab86d476cc6add",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_render_refuses_tampered_draft_kit_copy_with_outside_kit_guidance"
+            },
+            "path": "mcp/tests/test_canvas_starters_exemplar.py"
+          },
+          "id": "PRF-5YM21H"
+        },
+        {
+          "after": {
+            "blob": "779deea7708158950ef3c3089f82b7766aa844db",
+            "content": "sha256:38696312759c0b33bf49322a8edb0cf5826ce65cebdcc224f771418e46316824",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_resolve_and_carry_kit_assets_includes_notices_and_handles_unknown_cleanly"
+            },
+            "path": "mcp/tests/test_canvas_kit_references.py"
+          },
+          "before": {
+            "blob": "e793cfb55341ef9cbb47e15e681877390f4e24b9",
+            "content": "sha256:52edf0bc3cab795275a4a82c29312a6ab82da6923d3b44b881d233b1dc6a91e5",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_resolve_and_carry_kit_assets_includes_notices_and_handles_unknown_cleanly"
+            },
+            "path": "mcp/tests/test_canvas_kit_references.py"
+          },
+          "id": "PRF-6FGG7A"
+        },
+        {
+          "after": {
+            "blob": "779deea7708158950ef3c3089f82b7766aa844db",
+            "content": "sha256:a6ca51dbc0d004c3d70de2369d393d67e66e2a48a5e7501ef76a273fb2b25577",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_modified_or_custom_kit_file_in_draft_is_refused_with_outside_kit_remedy"
+            },
+            "path": "mcp/tests/test_canvas_kit_references.py"
+          },
+          "before": {
+            "blob": "e793cfb55341ef9cbb47e15e681877390f4e24b9",
+            "content": "sha256:2223ced68422e7de5aaecea8758ce3637219aa0e4a7701ebb4707b51e1cc13fb",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_modified_or_custom_kit_file_in_draft_is_refused_with_outside_kit_remedy"
+            },
+            "path": "mcp/tests/test_canvas_kit_references.py"
+          },
+          "id": "PRF-JPKP4X"
+        },
+        {
+          "after": {
+            "blob": "171e8f97a83c589aad9d9db62f29d175e8427817",
+            "content": "sha256:6533985ac84749a36faec0385f3e2423db2319ce6893f1bf23e82a8ff7c94e1d",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_render_carries_commented_dynamic_import_and_unspaced_css_import"
+            },
+            "path": "mcp/tests/test_canvas_starters_exemplar.py"
+          },
+          "before": {
+            "blob": "7e7c6c474229bdaf8ec36896000452a46e7de8a0",
+            "content": "sha256:3c09b7f1a3f295c65043092c630cdc0ee56320a7cc13c8974b052805942935b3",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_render_carries_commented_dynamic_import_and_unspaced_css_import"
+            },
+            "path": "mcp/tests/test_canvas_starters_exemplar.py"
+          },
+          "id": "PRF-M8TT93"
+        },
+        {
+          "after": {
+            "blob": "779deea7708158950ef3c3089f82b7766aa844db",
+            "content": "sha256:c5cee2b11d8d73358bd88b7aace409b24e8658a9b58e63a69d5f0e857dfdd04b",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_js_and_css_extractors_handle_commented_dynamic_imports_and_css_strings"
+            },
+            "path": "mcp/tests/test_canvas_kit_references.py"
+          },
+          "before": {
+            "blob": "e793cfb55341ef9cbb47e15e681877390f4e24b9",
+            "content": "sha256:2e7c275b9f00f3b82f559970dd1f423dd9db7ab0bca29ca6430a551c33106903",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_js_and_css_extractors_handle_commented_dynamic_imports_and_css_strings"
+            },
+            "path": "mcp/tests/test_canvas_kit_references.py"
+          },
+          "id": "PRF-YC1FT1"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-88D3E4",
+      "items": [
+        "sha256:5a2ec61f3a4363c1b2fe43464a926f32bee5483e020b3d5a7444de62d2f83972"
+      ],
+      "reason": "The seven proofs moved with the tests' 4.5.0 to 4.6.0 kit path and version constants; the kit-reference, staging and notice guarantees they prove are unchanged.",
+      "revision": 1,
+      "subject": "INV-ME5GYW"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-8F0AXS",
+      "items": [],
+      "reason": "The 4.6.0 dependency-notice card, moved from the 4.5.0 card; the manifest lists the file and its notice.",
+      "sources": [
+        {
+          "blob": "8d8660d36ef2eced1f9cce91e17ae0290261734c",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/space-separated-tokens.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/space-separated-tokens.txt"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "519f771c5641f53166d6216714b448d1dc1c80a8",
+            "content": "sha256:219a8c4ff20f488b89bf86a3e49049e8bbefc004b2996355a1355e012bd2ec9c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "1f9eab0bd48206a4615b4d2ee5267b32b2a487a9",
+            "content": "sha256:bbd33bf4250f0bfae23a09b3af39c8cc74abc3d7d119da39419877eb9c81c16d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-SM460F"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-8M1NQF",
+      "items": [
+        "sha256:1216262760b67b374ae78ef373c9c13ae1835a87e3e79265f52cd970cd5a354b"
+      ],
+      "reason": "The certification profile's rail digests were renewed for the refreshed locks; the surviving-operations claim and its realisation are unchanged.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-8NTTF4",
+      "items": [
+        "sha256:1248dc34213d1857bd65ad0c50b1959b55742abf6512f2904ad49c009110b429",
+        "sha256:cbfb332ec5c258553e64cd4129be2a87a21dfcbf769eb38c0b81c192f070c6b2"
+      ],
+      "reason": "The 4.5.0 dependency-notice card moved to the 4.6.0 directory; the same dependency notice ships with the 4.6.0 bundle.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/@shikijs__engine-javascript.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/@shikijs__engine-javascript.txt"
+    },
+    {
+      "considered": [
+        "FAM-MS7NC5",
+        "FAM-1ZDJXHP4"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-8XEVXF",
+      "items": [],
+      "reason": "Examined FAM-MS7NC5 (comparison-scoped explainer authoring) and FAM-1ZDJXHP4 (generated artifacts are disposable projections): neither joint guarantee promises this dependency-refresh outcome, and grouping only by the dependency topic would not state a guarantee one member cannot. The invariant stands ungrouped.",
+      "revision": 1,
+      "subject": "membership:INV-8SQBRK"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-8YW91G",
+      "items": [
+        "sha256:cf4fca4b2fab2f7cca96aaf783775f3ea8cac295753373e4472f70ca0a0c5c27",
+        "sha256:fe0cd69173588e6a09ad2d2e9ac9d01c0725e006de8637a8c03a59fa6c7f92a1"
+      ],
+      "reason": "The 4.5.0 dependency-notice card moved to the 4.6.0 directory; the same dependency notice ships with the 4.6.0 bundle.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/regex-utilities.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/regex-utilities.txt"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-9JB9RP",
+      "items": [
+        "sha256:160523b73fa6797e0e8deb337b2c88f3cf1f9132e9169c19cce694afb09cb16b",
+        "sha256:2fab37fc457f1074d7103559ee2c01a5f7e91cf77d2a9b98ec9c297583ae73dd"
+      ],
+      "reason": "The dashboard lock card's two realizes and five references were re-anchored to the regenerated lock at the synced candidate e817d141; the resolved-entry and range account is unchanged in substance.",
+      "sources": [
+        {
+          "blob": "18a32147ca7d526d47991da5d46e7c7e02c87205",
+          "path": "dashboard/package-lock.json"
+        }
+      ],
+      "subject": "onboarding:dashboard/package-lock.json"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-9N1DYZ",
+      "items": [],
+      "reason": "The 4.6.0 dependency-notice card, moved from the 4.5.0 card; the manifest lists the file and its notice.",
+      "sources": [
+        {
+          "blob": "6a627184d44ec1995fc649fc5ca7d79ce2612e5a",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/@shikijs__langs.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/@shikijs__langs.txt"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-9NNKV4",
+      "items": [
+        "sha256:2fab37fc457f1074d7103559ee2c01a5f7e91cf77d2a9b98ec9c297583ae73dd"
+      ],
+      "reason": "The second delete-only hunk in the dashboard lock is the same resolved-entry removal; no rule is added or narrowed.",
+      "subject": "hunk:sha256:2fab37fc457f1074d7103559ee2c01a5f7e91cf77d2a9b98ec9c297583ae73dd"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-9QWH1Y",
+      "items": [
+        "sha256:a3708ba873853026250e3fe07b05eab0d3d6198ef9a683d10f4295af84101195"
+      ],
+      "reason": "The import adds the existing error type used by the generated-lock refusal; it adds no boundary.",
+      "subject": "hunk:sha256:a3708ba873853026250e3fe07b05eab0d3d6198ef9a683d10f4295af84101195"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-A0F7BP",
+      "items": [
+        "sha256:682fd2142f060232006718e061c56bdbb879670147bd6964824a6d0f6aca43ba",
+        "sha256:b251d9aeba9709c7f397aafb7eefbd11fc7992de19a49cdb0dd5ac8a3c01024d"
+      ],
+      "reason": "The 4.5.0 dependency-notice card moved to the 4.6.0 directory; the same dependency notice ships with the 4.6.0 bundle.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/regex-recursion.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/regex-recursion.txt"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-AFDVPA",
+      "items": [
+        "sha256:77e0416d35ac6167ea9260a89651a56280d62b5f6ecb97658517f4cd673a1141"
+      ],
+      "reason": "The 4.6.0 dependency-notice card, moved from the 4.5.0 card; the manifest lists the file and its notice.",
+      "sources": [
+        {
+          "blob": "fd2b4d644176608bfa2eddadb5232586954d4f4a",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/oniguruma-parser.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/oniguruma-parser.txt"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-AGBH1A",
+      "items": [
+        "sha256:4e572fdacc5ac450a9c058d66da5a8c972ce7544b1dc8d107b99ea327de44c45",
+        "sha256:7f67025281a8e68f69b8982f429ea4fb9f7806d95b5682d9a41980f69cf47e86"
+      ],
+      "reason": "The 4.6.0 dependency-notice card, moved from the 4.5.0 card; the manifest lists the file and its notice.",
+      "sources": [
+        {
+          "blob": "8d8660d36ef2eced1f9cce91e17ae0290261734c",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/comma-separated-tokens.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/comma-separated-tokens.txt"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-AV1R2E",
+      "items": [
+        "sha256:0f4be708a239f3903e74e7e542f181a42bc3233cf2efbd54b09498e9046bc084",
+        "sha256:7b1f331b874e896135eeb7b7ca9683bea06c403e4b6f6ffc10853543ca8c2451",
+        "sha256:88de2a7bc4ef602b446030dcf91148e4c82ff373ad8e1db8e311ed593034c03d",
+        "sha256:8d3ecd672beacff3b5367910bb1cdc1d5277c71f3d97f1f737414ba7eb859325",
+        "sha256:c3143fa3113794c17df3d608388b1291f3c57f6c38a1e8212a95c36c4dc733bd"
+      ],
+      "reason": "Only the test module's kit path constants moved to 4.6.0; the refusal cases are unchanged.",
+      "sources": [
+        {
+          "blob": "ec21ed63b9e05de52c3b91c04e5617b60cd90561",
+          "path": "mcp/tests/test_canvas_kit_assets.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_canvas_kit_assets.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-B4C616",
+      "items": [
+        "sha256:1112e5b132526954b872f8371689775a880da9dc4e6c61253ad6d80cee30116f"
+      ],
+      "reason": "The 4.6.0 dependency-notice card, moved from the 4.5.0 card; the manifest lists the file and its notice.",
+      "sources": [
+        {
+          "blob": "922c269e2fb260df61224e395437ef3c73e3d67a",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/diff-match-patch-es.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/diff-match-patch-es.txt"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-B5JBRT",
+      "items": [
+        "sha256:3ec7668c755dc15d0a6bd9065048baa658b5ef783fbb2849320d76c9ec4c8859",
+        "sha256:a1993d281e0aa7d15bec023b8c4daf9dd8a41d61f073f0ac4d57c87d5be202ba"
+      ],
+      "reason": "The 4.5.0 dependency-notice card moved to the 4.6.0 directory; the same dependency notice ships with the 4.6.0 bundle.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/oniguruma-parser.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/oniguruma-parser.txt"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-BAMX04",
+      "items": [],
+      "reason": "The 4.6.0 dependency-notice card, moved from the 4.5.0 card; the manifest lists the file and its notice.",
+      "sources": [
+        {
+          "blob": "6a627184d44ec1995fc649fc5ca7d79ce2612e5a",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/@shikijs__themes.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/@shikijs__themes.txt"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-BFRPAF",
+      "items": [],
+      "reason": "The 4.6.0 dependency-notice card, moved from the 4.5.0 card; the manifest lists the file and its notice.",
+      "sources": [
+        {
+          "blob": "32e7a3d93ca5a2b8cce57405841a44e78f3fbb55",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/character-entities-html4.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/character-entities-html4.txt"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-BT0KR5",
+      "items": [
+        "sha256:6fdfab5bd87bdefb9add796b271050c076491e9ff36fadc7c4c92ce32596818a",
+        "sha256:ad806a98dd44472b5839c5c532adb91cbe9d94c3cef2116c369f7006de05cda5"
+      ],
+      "reason": "The 4.5.0 dependency-notice card moved to the 4.6.0 directory; the same dependency notice ships with the 4.6.0 bundle.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/@shikijs__primitive.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/@shikijs__primitive.txt"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-BTASAV",
+      "items": [
+        "sha256:31a7f01153f4554341225a3a9b1ab1a25c68e14ac379c61b96c8ec5716df4777",
+        "sha256:f9857a1b4ee670a5dac791f77fd7720e1e0b004e17b5af6dadec4b46a390c9a6"
+      ],
+      "reason": "The 4.6.0 dependency-notice card, moved from the 4.5.0 card; the manifest lists the file and its notice.",
+      "sources": [
+        {
+          "blob": "8fbc47ddb94772ef2ac610202672c565d9caa08e",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/property-information.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/property-information.txt"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-BWSVNT",
+      "items": [],
+      "reason": "The 4.6.0 dependency-notice card, moved from the 4.5.0 card; the manifest lists the file and its notice.",
+      "sources": [
+        {
+          "blob": "42eabea29129060cd33fcddc33cd890c5ac57900",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/regex.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/regex.txt"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-BX0A7B",
+      "items": [
+        "sha256:38c058e2bdcf5b338d1115686f02ee598ad9caffc17fb0e2bf47184eec7c30cc",
+        "sha256:805320e4be765f6d3fd93d15eaea71e8e3403ee4cff7a1d174004127bbc183e3"
+      ],
+      "reason": "The 4.5.0 dependency-notice card moved to the 4.6.0 directory; the same dependency notice ships with the 4.6.0 bundle.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/@shikijs__magic-move.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/@shikijs__magic-move.txt"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-C12C8C",
+      "items": [
+        "sha256:07d712cfa96a8c2eb8ad33c4b73e52640d74e3948b9f5b224ab69d5f15f5a6b9",
+        "sha256:7b8c32c8d981cc507c89c05e9df00a0444ccf2282336ecfe85a70b0c8aa203f3"
+      ],
+      "reason": "The 4.5.0 dependency-notice card moved to the 4.6.0 directory; the same dependency notice ships with the 4.6.0 bundle.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/oniguruma-to-es.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/oniguruma-to-es.txt"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "83630576dc31af97ed2ad92b73336ea24b484717",
+            "content": "sha256:cd4f5dbd0961f315b0a3bd58e7d2b5c21a5deb8986e83a5a94399c9bcdab2e26",
+            "locator": {
+              "kind": "file"
+            },
+            "path": ".githooks/_gate.sh"
+          },
+          "before": {
+            "blob": "659a38ec04220822e81341aef0f77c0357f31b6e",
+            "content": "sha256:f7674b4fe43103b95cf411f865284f5965eedd08c7e1f27df565da65859493c9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": ".githooks/_gate.sh"
+          },
+          "id": "RLZ-T3VYFT"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-CH7ARE",
+      "items": [
+        "sha256:95bb23310af8b41a944d29b9efafcb1943ead58615ae1176df365d79d38eb0d9"
+      ],
+      "reason": "The hook gained one generated-copy check for the explainer's Playwright lock; the described dispatch, scope-line, concurrency and cache behavior is unchanged.",
+      "revision": 3,
+      "subject": "INV-AFVK1G"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-CPTYYT",
+      "items": [
+        "sha256:123e439cb033826a08e6e4424e6281b395eb73f498c5d01778843fd5d1e432fa",
+        "sha256:2c5e80fd5a0b066002a47872e80343d758bca677adc05c6331975352173c5130",
+        "sha256:ab4a46131a6a8575641ce9901a20aab14089d8398cafc0fb9edf5bbbe4731e07",
+        "sha256:b01ce875266623c0dc235c8a449f8bf860f1cb4ebe155954001013b1563343bb"
+      ],
+      "reason": "Only the test module's kit path constants moved to 4.6.0; the starter and exemplar cases are unchanged.",
+      "sources": [
+        {
+          "blob": "171e8f97a83c589aad9d9db62f29d175e8427817",
+          "path": "mcp/tests/test_canvas_starters_exemplar.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_canvas_starters_exemplar.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-E0EZ3S",
+      "items": [
+        "sha256:2e9cdfa134405444eefabbd44ed5dd06ef40da96e211d46135ddc66251d81452",
+        "sha256:9365df394e3fd9999321722c0b384947146feb6ada8b073d9ec206e65549ce04"
+      ],
+      "reason": "The 4.5.0 dependency-notice card moved to the 4.6.0 directory; the same dependency notice ships with the 4.6.0 bundle.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/regex.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/regex.txt"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-E35881",
+      "items": [
+        "sha256:b9e4e0e5a973db9b1d7dbe5dc2906e949247cddd160f8d75f676f385a4cbab0f",
+        "sha256:c1c4998837a9ee3141caa1271a84380be6b58abf06cf2366b927d9fb4c3bf030"
+      ],
+      "reason": "The 4.5.0 dependency-notice card moved to the 4.6.0 directory; the same dependency notice ships with the 4.6.0 bundle.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/html-void-elements.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/html-void-elements.txt"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-E4S32T",
+      "items": [
+        "sha256:cd34fcad374041d78c8ee90c4a776296fb85a3c6b4351d89d6c84dcbfcbbaee3"
+      ],
+      "reason": "The 4.6.0 dependency-notice card, moved from the 4.5.0 card; the manifest lists the file and its notice.",
+      "sources": [
+        {
+          "blob": "bc8f165a62768a19de38901d81ac662c51ff29db",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/hast-util-to-html.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/hast-util-to-html.txt"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-E85WR5",
+      "items": [],
+      "reason": "The 4.6.0 dependency-notice card, moved from the 4.5.0 card; the manifest lists the file and its notice.",
+      "sources": [
+        {
+          "blob": "8d8660d36ef2eced1f9cce91e17ae0290261734c",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/hast-util-whitespace.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/hast-util-whitespace.txt"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-E8BZYD",
+      "items": [
+        "sha256:370ac8a3f1055d4ad3192276106bc9143af50389880963008cc4bf4682acc09e",
+        "sha256:7ef8b22399c639dc12cab89123feaf6780c49ba4f9cb2248756016a27a9078c2",
+        "sha256:fbe908b5301ebcddedf1ef7ba1e514ca239d60c30f5ab071b2540ee1d7ecc8ee"
+      ],
+      "reason": "Only the starter's kit path references and caption moved to 4.6.0; the starter behavior is unchanged.",
+      "sources": [
+        {
+          "blob": "1a235863c7cb7642a61e5b8d8f0ae99a063fbd10",
+          "path": "mcp/src/agents_remember/package_data/canvas/starters/shiki-magic-move/index.html"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/starters/shiki-magic-move/index.html"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-EJTPFE",
+      "items": [],
+      "reason": "The 4.6.0 dependency-notice card, moved from the 4.5.0 card; the manifest lists the file and its notice.",
+      "sources": [
+        {
+          "blob": "6a627184d44ec1995fc649fc5ca7d79ce2612e5a",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/@shikijs__types.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/@shikijs__types.txt"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-EY42NS",
+      "items": [
+        "sha256:381ee350134b0612599cb364e28efe448c91dda8f6f68f05b3c44ca4518b34f8"
+      ],
+      "reason": "The module docstring's example kit path moved from 4.5.0 to 4.6.0; the contract it illustrates is unchanged.",
+      "subject": "hunk:sha256:381ee350134b0612599cb364e28efe448c91dda8f6f68f05b3c44ca4518b34f8"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-FB65QM",
+      "items": [
+        "sha256:07f027aab4aa071d1501a9503f21b7a31c45f7458e4d8e33b8f62481ff18cd27",
+        "sha256:09521cbe7afbd0fee5ec55404baf24aafd399a39fca5383e405d3227f561c5ac",
+        "sha256:5ae218b22f819c7f65d823098ee1f1f938e6b87887fbfe71e92574f32d7a4700",
+        "sha256:5bdb7891bf994f57f95d37241dcc83da71a5cb04b0fa55598fa4b56505308deb",
+        "sha256:77437d122b3b9dec5c8f9b81f7ff709d046b44bb8c7cb9f8fa3e8f13cc7a72c1",
+        "sha256:845302121cc17a3bd9a44d9d894a26fb159d6f5c7b456ae6ea6e87a46b5b51b0",
+        "sha256:a97e072cc5f45bc38a76497e0614768e590d9be500900235713a97deb831c482",
+        "sha256:acd4d5fefd4ae40f8074c398a89ddb3b3c9f53474eefeec88c7a084cbc96c17b",
+        "sha256:dd22802e9213d421e5d519a9f305c475cd6563fb2c9396b28cec5cb9d824913d"
+      ],
+      "reason": "The card's carrier-guard sentence now names the dashboard lock's build, the generated lock and the module's no-version-literal rule.",
+      "sources": [
+        {
+          "blob": "c945c8986765eafcfc1bac4ad827601f038a2673",
+          "path": "mcp/tests/test_agents_remember_quality.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_agents_remember_quality.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4f4810a4a6f647918868f6d1c695842e341a696c",
+            "content": "sha256:c36afe18f3ebbf6b4872cb518857a706e783d6a7780eef6708094b7bf671e611",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_render_refuses_publish_when_kit_licence_notice_is_missing"
+            },
+            "path": "mcp/tests/test_explainer_staging_and_checks.py"
+          },
+          "before": {
+            "blob": "61d81649d25d30a9028cb3b189d785df5f7032c3",
+            "content": "sha256:b5b49b644b1d4652989623fb6a1dd9e96e8a9eae333ab5ce21b8d2dcd13d4bd1",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_render_refuses_publish_when_kit_licence_notice_is_missing"
+            },
+            "path": "mcp/tests/test_explainer_staging_and_checks.py"
+          },
+          "id": "PRF-R7S0CV"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-FFBEVH",
+      "items": [
+        "sha256:179a50e041e88513e516a11974828ec0471cd7f47d395dfa419209ee81330d74"
+      ],
+      "reason": "The proof moved with the test module's kit path constants; the missing-licence publish refusal is unchanged.",
+      "revision": 1,
+      "subject": "INV-QGP009"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-FK3ZQ1",
+      "items": [
+        "sha256:3243d16fd0183dd83254f92bdcb8958c64ffae5ba54c5b77c33e24b77f9e3eaf"
+      ],
+      "reason": "The 4.6.0 vendored bundle carries the upstream bytes the manifest verifies; no behavior rule lives in the bundle.",
+      "sources": [
+        {
+          "blob": "1b500f6400fe9b8ebd22a54961f37e51964f5bee",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/shiki-kit.js"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/shiki-kit.js"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-FMPYSB",
+      "items": [
+        "sha256:a436b4a42fcb1890d183beb9a6a654531cb0f1a41db08e895e3dd1c20427eb99",
+        "sha256:c79ed826192e1f1830e45934dad029cf5dbeb01289ebdc29f2d6aa0f8642324d"
+      ],
+      "reason": "Only the test module's kit path constants moved to 4.6.0; the staging and licence-check cases are unchanged.",
+      "sources": [
+        {
+          "blob": "4f4810a4a6f647918868f6d1c695842e341a696c",
+          "path": "mcp/tests/test_explainer_staging_and_checks.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_explainer_staging_and_checks.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-FWMQE3",
+      "items": [],
+      "reason": "The 4.6.0 dependency-notice card, moved from the 4.5.0 card; the manifest lists the file and its notice.",
+      "sources": [
+        {
+          "blob": "32e7a3d93ca5a2b8cce57405841a44e78f3fbb55",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/character-entities-legacy.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/character-entities-legacy.txt"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-FX88M8",
+      "items": [
+        "sha256:20c539b6909f00490e106ef1292627d519554e4ddb066959c043528ecc6b8bcb",
+        "sha256:4ba7f254fe076b093b187f2e85bd6840c67d96ef4c8af66b5f41fc78b11e9133",
+        "sha256:a077159b1ecfa3c9bbcef7dab96d33a7359d10c91c5154be2ad9a6b5c504a4e2",
+        "sha256:a27c5b2dd9b99ed400c7d894fe72f259a43c70b1b2f7bef0104631c887cd1f9c",
+        "sha256:d9b41798e0b966d759be1388868a33914d9551a60a0df185171414f544b66da4"
+      ],
+      "reason": "Only the test module's kit path constants moved to 4.6.0; the reference, staging and inventory cases are unchanged.",
+      "sources": [
+        {
+          "blob": "779deea7708158950ef3c3089f82b7766aa844db",
+          "path": "mcp/tests/test_canvas_kit_references.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_canvas_kit_references.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-FZBPZX",
+      "items": [
+        "sha256:e94aacc97c85c38f647c0a794ddb5f3196898eb73108b6742c1d1b6113414e61"
+      ],
+      "reason": "The synced base c98442e9 already carries DPD-FR0VZP at revision 19 and the candidate keeps 19, so the record takes the no_impact row; the repository certification profile document is unchanged and its restated profile anchors are current at e817d141.",
+      "revision": 19,
+      "subject": "DPD-FR0VZP"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-GDT4XZ",
+      "items": [
+        "sha256:24127e0036b67b760f1084547a6bdc9ab83fdb82514fc22bfa4799478279205c"
+      ],
+      "reason": "The second delete-only hunk in the dashboard lock is the same resolved-entry removal; no rule is added or narrowed.",
+      "subject": "hunk:sha256:24127e0036b67b760f1084547a6bdc9ab83fdb82514fc22bfa4799478279205c"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-GR3YPK",
+      "items": [
+        "sha256:c404f20e9eff1fb8fb89cc2909541e5407c0971f4b58d9e0a78e261aacb38087"
+      ],
+      "reason": "The 4.6.0 stylesheet card, moved from the 4.5.0 card; the manifest lists the file.",
+      "sources": [
+        {
+          "blob": "47c7cad70a67c04a0dd7604af992dcb1833d221e",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/magic-move.css"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/magic-move.css"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-HCD3QK",
+      "items": [
+        "sha256:082a494fa3f9c23ae6b369c7c24fc4af14b03878f92777d910929a857c4eecb3",
+        "sha256:8a89fd79b0cb77e786d713e5c485d7c75196cd72df68815f0f29decb2fa5e535"
+      ],
+      "reason": "The 4.5.0 dependency-notice card moved to the 4.6.0 directory; the same dependency notice ships with the 4.6.0 bundle.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/@shikijs__core.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/@shikijs__core.txt"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-HEXZT7",
+      "items": [
+        "sha256:14334be514cdd29feeb34fbc541a7e78bd08a6d7c8ff0daca27f9446ee4a1491"
+      ],
+      "reason": "The card's pin-equality sentence now includes the generated lock the module reads.",
+      "sources": [
+        {
+          "blob": "d7ccc4ea3aacad202d16bfe8335e298330c4e0df",
+          "path": "mcp/tests/test_explainer_browser.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_explainer_browser.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-HHJJZ1",
+      "items": [
+        "sha256:ab93f7d2f537d05d415d62672809bed2b652816e0895793f0b5f71f367f57bd9"
+      ],
+      "reason": "Only the proof fixture's Shiki import path moved to 4.6.0; the fixture's drawing code is unchanged.",
+      "sources": [
+        {
+          "blob": "842dec311d9fc988c9f4bda0405d92bbd018bc48",
+          "path": "scripts/canvas-kit-page.mjs"
+        }
+      ],
+      "subject": "onboarding:scripts/canvas-kit-page.mjs"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-HPBN4B",
+      "items": [
+        "sha256:25956a91470557089a791dac4cd54e1173b256e6eb96d43b67b041d7285b96ae",
+        "sha256:a1b7a08cd463a8bfd91800ee0dfddd4d28f4d9cbb2df57f940c44415de54ac33"
+      ],
+      "reason": "The 4.6.0 dependency-notice card, moved from the 4.5.0 card; the manifest lists the file and its notice.",
+      "sources": [
+        {
+          "blob": "32e7a3d93ca5a2b8cce57405841a44e78f3fbb55",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/ccount.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/ccount.txt"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-J548MP",
+      "items": [
+        "sha256:54a4850915bad4c445295bec6b6cf195e43aa7dd0a28d89fd8768bcc0e362e11",
+        "sha256:994698ef4c5252e2d20d60e3175119938eeb52ccc5e5a3a41a0e7545794f8efe"
+      ],
+      "reason": "The 4.5.0 dependency-notice card moved to the 4.6.0 directory; the same dependency notice ships with the 4.6.0 bundle.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/@shikijs__types.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/@shikijs__types.txt"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-JAKB3J",
+      "items": [
+        "sha256:30c0fbc6f9cccc5bf7c91db4a49b7843991b2a36da06376f7610a15333a623a1",
+        "sha256:91f7cb4f9fa461c3356c1056eaa277937ec42f214664ae594cc7f08ff795fc25"
+      ],
+      "reason": "The example table's kit path moved to 4.6.0 and the runtime copy follows it; the technique guidance is unchanged.",
+      "sources": [
+        {
+          "blob": "ba492d61fec0b96a228e5f0f734f7d13ad8189fa",
+          "path": "system/defaults/examples/memory-repo/TECHNIQUES.md"
+        }
+      ],
+      "subject": "onboarding:system/defaults/examples/memory-repo/TECHNIQUES.md"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-JPPABJ",
+      "items": [
+        "sha256:063e35a67d3bc5d9515734bba4c53361a868fa1ffcee88dfb10c9f05d132c232",
+        "sha256:14dd2c5c80177228a505a2e011ee24fb3c4578181cd53adad0b601dc938a24c8"
+      ],
+      "reason": "The 4.5.0 dependency-notice card moved to the 4.6.0 directory; the same dependency notice ships with the 4.6.0 bundle.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/character-entities-html4.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/character-entities-html4.txt"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "779deea7708158950ef3c3089f82b7766aa844db",
+            "content": "sha256:5285564deed3798f08feddb34a19bdd7beca44554cb6300af5f424db8f4778b7",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_workspace_copies_starters_and_exemplar_and_skips_kit_when_seeding_draft"
+            },
+            "path": "mcp/tests/test_canvas_kit_references.py"
+          },
+          "before": {
+            "blob": "e793cfb55341ef9cbb47e15e681877390f4e24b9",
+            "content": "sha256:b154267eb3be155dc547faba65a4cbd381ab0edd89c0fcfc52d631c838f900d4",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_workspace_copies_starters_and_exemplar_and_skips_kit_when_seeding_draft"
+            },
+            "path": "mcp/tests/test_canvas_kit_references.py"
+          },
+          "id": "PRF-P0SGCA"
+        },
+        {
+          "after": {
+            "blob": "92bd8990287fad87e35f6ee107d6e14081d0de7f",
+            "content": "sha256:381d6c35c7f3b393fc8992b5346badd5869b4208ae3124e4356ff3bac14e6bed",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/canvas/starters/README.md"
+          },
+          "before": {
+            "blob": "e261f84091db2b660e352198c902cc488745fb85",
+            "content": "sha256:c64b821765f22f82f376d641f9731fbf64c44d2041979e95ac1f1ef5495b8ace",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/canvas/starters/README.md"
+          },
+          "id": "RLZ-7T4FZ0"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-JX8S48",
+      "items": [
+        "sha256:11c4549369c353119c37a1382f036589939ac98e3e32345ffe594c9ac4c129f2"
+      ],
+      "reason": "The starters README's kit path and version references moved to 4.6.0; the four starters, their copy rule and the pinned kit are unchanged.",
+      "revision": 1,
+      "subject": "INV-V4YCC7"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-KEYJ2M",
+      "items": [
+        "sha256:1306188f78e81471ce8bb1203951a0cb89f7f0756e93ec68eaced5064166a82e"
+      ],
+      "reason": "Reviewed the route overview against explainer_browser.py and kit.py: its account of the first-page fetch and of pinned-kit references names no version, so it stays accurate.",
+      "sources": [
+        {
+          "blob": "db9a39f922b63c0d773edbbcb0797ad717f590e7",
+          "path": "mcp/src/agents_remember/canvas/explainer_browser.py"
+        },
+        {
+          "blob": "3e098f1e9e95953b8dfe75c57cff317130ba0dc1",
+          "path": "mcp/src/agents_remember/canvas/kit.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/canvas/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-KQ45J1",
+      "items": [
+        "sha256:1a6001aa9ecc243412cf6ccf4bbe8f954336a50989d635f0031c9da31dcc0369",
+        "sha256:bde42d8172f3d1207859c79094ad3626b4a8c8a8898ca23ca336a94a64610a37"
+      ],
+      "reason": "The 4.5.0 dependency-notice card moved to the 4.6.0 directory; the same dependency notice ships with the 4.6.0 bundle.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/@shikijs__themes.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/@shikijs__themes.txt"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-KRV4KG",
+      "items": [],
+      "reason": "The 4.6.0 dependency-notice card, moved from the 4.5.0 card; the manifest lists the file and its notice.",
+      "sources": [
+        {
+          "blob": "8d8660d36ef2eced1f9cce91e17ae0290261734c",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/zwitch.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/zwitch.txt"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-MG7XBH",
+      "items": [
+        "sha256:428f7d3256530a7c81290688072d8da1e1e5e839dcb2b40964c795d3149a8a43",
+        "sha256:d9ab277cab1cbbdff1c682d03898205807ee74bcd66307c262cd75a59075ddb6"
+      ],
+      "reason": "The 4.5.0 dependency-notice card moved to the 4.6.0 directory; the same dependency notice ships with the 4.6.0 bundle.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/property-information.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/property-information.txt"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-MQPQNW",
+      "items": [],
+      "reason": "The 4.6.0 dependency-notice card, moved from the 4.5.0 card; the manifest lists the file and its notice.",
+      "sources": [
+        {
+          "blob": "6a627184d44ec1995fc649fc5ca7d79ce2612e5a",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/@shikijs__engine-javascript.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/@shikijs__engine-javascript.txt"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-N0CNH4",
+      "items": [
+        "sha256:2d0d817d6f230c18a4cc9bf57a4d6b8b04fcaca8df5a2d0079440c94591d8a53"
+      ],
+      "reason": "The docstring's example kit path moved from 4.5.0 to 4.6.0; the manifest and digest contract it illustrates is unchanged.",
+      "subject": "hunk:sha256:2d0d817d6f230c18a4cc9bf57a4d6b8b04fcaca8df5a2d0079440c94591d8a53"
+    },
+    {
+      "considered": [
+        "FAM-MS7NC5",
+        "FAM-1ZDJXHP4"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-N548DG",
+      "items": [],
+      "reason": "Examined FAM-MS7NC5 (comparison-scoped explainer authoring) and FAM-1ZDJXHP4 (generated artifacts are disposable projections): neither joint guarantee promises this dependency-refresh outcome, and grouping only by the dependency topic would not state a guarantee one member cannot. The invariant stands ungrouped.",
+      "revision": 1,
+      "subject": "membership:INV-7XXFM7"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-NBJ7DG",
+      "items": [
+        "sha256:1133a6ee41dc082c368f753847df89f7e1f68195b4f2c2ef9bdb9e6bf861e42a",
+        "sha256:2d6ffdb099be13a5b5ddab2e0d0dc28634684320c2096b514f94eaadbb1cd397",
+        "sha256:71e616b8bab4b921cd834deb988851a95b4480e84be01ceb333791fe254e6cd2",
+        "sha256:9a822571895ab6ff5d77fc98973d5924fa63302978ee91e11f027c908333e55f",
+        "sha256:aa450233616ab91050b81d0ea593e85ad8aca5003c27f69e153f2bea8cab5e47",
+        "sha256:da5bedb08545a8e277a27e13a2f4b6804cbf3d906f688aee907510d24c096fe8"
+      ],
+      "reason": "Only the test module's kit path constants moved to 4.6.0; the digest-accounting cases are unchanged.",
+      "sources": [
+        {
+          "blob": "029465c7b221c0230a84ab7c6be21fabdddfa134",
+          "path": "mcp/tests/test_canvas_kit.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_canvas_kit.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-NH03S9",
+      "items": [
+        "sha256:37fcaff91ea1ab73b7826e6652f1c3d026aae7d84f0e583b1bb7ec267265e2ea"
+      ],
+      "reason": "The 4.6.0 dependency-notice card, moved from the 4.5.0 card; the manifest lists the file and its notice.",
+      "sources": [
+        {
+          "blob": "2790a22c98a9cb93bf3142315e31137aaf30ed89",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/regex-utilities.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/regex-utilities.txt"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-NJ4FPM",
+      "items": [
+        "sha256:1ff22f1de47dbbf169388367b13c211688d1ca6d52e81f1dafd1a1f0e3a6bf08"
+      ],
+      "reason": "Reviewed the route overview against the changed files under mcp/: its account of the canvas kit as manifest-verified product data, and of the dependency policy, names no version that moved, so it stays accurate.",
+      "sources": [
+        {
+          "blob": "519f771c5641f53166d6216714b448d1dc1c80a8",
+          "path": "mcp/certification-profile-v1.json"
+        },
+        {
+          "blob": "1010ac86c9d6fdcb10973cd7e8c63d5baf209c50",
+          "path": "mcp/src/agents_remember/package_data/canvas/exemplar/exemplar.js"
+        },
+        {
+          "blob": "bf6ac8422371629ef2bac9d10e884a71c8c71130",
+          "path": "mcp/src/agents_remember/package_data/canvas/exemplar/index.html"
+        },
+        {
+          "blob": "eeccc189d70b4ce6374c0efe2f101339241c770e",
+          "path": "mcp/src/agents_remember/package_data/canvas/explainer-browser.lock.json"
+        },
+        {
+          "blob": "261cc7ed3133fa82ebd4591ba4b521bbf6a4506f",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/manifest.json"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSE"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/@shikijs__core.txt"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/@shikijs__engine-javascript.txt"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/@shikijs__langs.txt"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/@shikijs__magic-move.txt"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/@shikijs__primitive.txt"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/@shikijs__themes.txt"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/@shikijs__types.txt"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/@shikijs__vscode-textmate.txt"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/ccount.txt"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/character-entities-html4.txt"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/character-entities-legacy.txt"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/comma-separated-tokens.txt"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/diff-match-patch-es.txt"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/hast-util-to-html.txt"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/hast-util-whitespace.txt"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/html-void-elements.txt"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/ohash.txt"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/oniguruma-parser.txt"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/oniguruma-to-es.txt"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/property-information.txt"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/regex-recursion.txt"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/regex-utilities.txt"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/regex.txt"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/space-separated-tokens.txt"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/stringify-entities.txt"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/zwitch.txt"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/magic-move.css"
+        },
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/shiki-kit.js"
+        },
+        {
+          "blob": "6a627184d44ec1995fc649fc5ca7d79ce2612e5a",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSE"
+        },
+        {
+          "blob": "6a627184d44ec1995fc649fc5ca7d79ce2612e5a",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/@shikijs__core.txt"
+        },
+        {
+          "blob": "6a627184d44ec1995fc649fc5ca7d79ce2612e5a",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/@shikijs__engine-javascript.txt"
+        },
+        {
+          "blob": "6a627184d44ec1995fc649fc5ca7d79ce2612e5a",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/@shikijs__langs.txt"
+        },
+        {
+          "blob": "6a627184d44ec1995fc649fc5ca7d79ce2612e5a",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/@shikijs__magic-move.txt"
+        },
+        {
+          "blob": "6a627184d44ec1995fc649fc5ca7d79ce2612e5a",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/@shikijs__primitive.txt"
+        },
+        {
+          "blob": "6a627184d44ec1995fc649fc5ca7d79ce2612e5a",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/@shikijs__themes.txt"
+        },
+        {
+          "blob": "6a627184d44ec1995fc649fc5ca7d79ce2612e5a",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/@shikijs__types.txt"
+        },
+        {
+          "blob": "5ae193c94d0ca44b222ff24d76eaf41709ce2b4f",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/@shikijs__vscode-textmate.txt"
+        },
+        {
+          "blob": "32e7a3d93ca5a2b8cce57405841a44e78f3fbb55",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/ccount.txt"
+        },
+        {
+          "blob": "32e7a3d93ca5a2b8cce57405841a44e78f3fbb55",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/character-entities-html4.txt"
+        },
+        {
+          "blob": "32e7a3d93ca5a2b8cce57405841a44e78f3fbb55",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/character-entities-legacy.txt"
+        },
+        {
+          "blob": "8d8660d36ef2eced1f9cce91e17ae0290261734c",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/comma-separated-tokens.txt"
+        },
+        {
+          "blob": "922c269e2fb260df61224e395437ef3c73e3d67a",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/diff-match-patch-es.txt"
+        },
+        {
+          "blob": "bc8f165a62768a19de38901d81ac662c51ff29db",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/hast-util-to-html.txt"
+        },
+        {
+          "blob": "8d8660d36ef2eced1f9cce91e17ae0290261734c",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/hast-util-whitespace.txt"
+        },
+        {
+          "blob": "8d8660d36ef2eced1f9cce91e17ae0290261734c",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/html-void-elements.txt"
+        },
+        {
+          "blob": "e739abce461d8b2899aaec6529a4af24a417e0fc",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/ohash.txt"
+        },
+        {
+          "blob": "fd2b4d644176608bfa2eddadb5232586954d4f4a",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/oniguruma-parser.txt"
+        },
+        {
+          "blob": "a4235b37d9b152a6e25d6c0f6a7db10348f8d2c4",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/oniguruma-to-es.txt"
+        },
+        {
+          "blob": "8fbc47ddb94772ef2ac610202672c565d9caa08e",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/property-information.txt"
+        },
+        {
+          "blob": "42eabea29129060cd33fcddc33cd890c5ac57900",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/regex-recursion.txt"
+        },
+        {
+          "blob": "2790a22c98a9cb93bf3142315e31137aaf30ed89",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/regex-utilities.txt"
+        },
+        {
+          "blob": "42eabea29129060cd33fcddc33cd890c5ac57900",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/regex.txt"
+        },
+        {
+          "blob": "8d8660d36ef2eced1f9cce91e17ae0290261734c",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/space-separated-tokens.txt"
+        },
+        {
+          "blob": "8fbc47ddb94772ef2ac610202672c565d9caa08e",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/stringify-entities.txt"
+        },
+        {
+          "blob": "8d8660d36ef2eced1f9cce91e17ae0290261734c",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/zwitch.txt"
+        },
+        {
+          "blob": "47c7cad70a67c04a0dd7604af992dcb1833d221e",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/magic-move.css"
+        },
+        {
+          "blob": "1b500f6400fe9b8ebd22a54961f37e51964f5bee",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/shiki-kit.js"
+        },
+        {
+          "blob": "92bd8990287fad87e35f6ee107d6e14081d0de7f",
+          "path": "mcp/src/agents_remember/package_data/canvas/starters/README.md"
+        },
+        {
+          "blob": "1a235863c7cb7642a61e5b8d8f0ae99a063fbd10",
+          "path": "mcp/src/agents_remember/package_data/canvas/starters/shiki-magic-move/index.html"
+        },
+        {
+          "blob": "ba492d61fec0b96a228e5f0f734f7d13ad8189fa",
+          "path": "mcp/src/agents_remember/package_data/runtime/system/defaults/examples/memory-repo/TECHNIQUES.md"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7VGMWY",
+          "revision": 2
+        },
+        {
+          "id": "INV-XG226D",
+          "revision": 2
+        },
+        {
+          "id": "INV-XWNDYE",
+          "revision": 1
+        },
+        {
+          "id": "INV-Y2SXDZ",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-NKA7S7",
+      "items": [
+        "sha256:a49254079e560ebd680fcf353c703a8e389cc74f14f486cdd8dd45adbd994fcf"
+      ],
+      "reason": "Examined all four members: only INV-Y2SXDZ's hook and profile anchors moved with the generated Playwright check and the renewed digests; the joint one-runtime guarantee and its root route are unchanged.",
+      "revision": 3,
+      "subject": "FAM-Z69A94"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-NVAK03",
+      "items": [
+        "sha256:3e43e65d48f9746ac2575f88b0dcf0bb9b8d59387918dfc213c428c557d36d07",
+        "sha256:866a21a971d2dc251ef26e3ffea63f861249279795f82a2f83e07b30e548f0ed"
+      ],
+      "reason": "The 4.5.0 dependency-notice card moved to the 4.6.0 directory; the same dependency notice ships with the 4.6.0 bundle.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/comma-separated-tokens.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/comma-separated-tokens.txt"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-NW2A8X",
+      "items": [],
+      "reason": "The 4.6.0 dependency-notice card, moved from the 4.5.0 card; the manifest lists the file and its notice.",
+      "sources": [
+        {
+          "blob": "6a627184d44ec1995fc649fc5ca7d79ce2612e5a",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/@shikijs__magic-move.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/@shikijs__magic-move.txt"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-P7RPM7",
+      "items": [
+        "sha256:6b995ecb516eee74fabf3b6e28c1ffb9c6ae06860659d3c78343779636400952"
+      ],
+      "reason": "Only the exemplar's Shiki import path moved from 4.5.0 to 4.6.0; the exemplar behavior is unchanged.",
+      "sources": [
+        {
+          "blob": "1010ac86c9d6fdcb10973cd7e8c63d5baf209c50",
+          "path": "mcp/src/agents_remember/package_data/canvas/exemplar/exemplar.js"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/exemplar/exemplar.js"
+    },
+    {
+      "considered": [
+        "FAM-MS7NC5",
+        "FAM-1ZDJXHP4"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-PW6RTW",
+      "items": [],
+      "reason": "Examined FAM-MS7NC5 (comparison-scoped explainer authoring) and FAM-1ZDJXHP4 (generated artifacts are disposable projections): neither joint guarantee promises this dependency-refresh outcome, and grouping only by the dependency topic would not state a guarantee one member cannot. The invariant stands ungrouped.",
+      "revision": 1,
+      "subject": "membership:INV-7509VZ"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "519f771c5641f53166d6216714b448d1dc1c80a8",
+            "content": "sha256:219a8c4ff20f488b89bf86a3e49049e8bbefc004b2996355a1355e012bd2ec9c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "1f9eab0bd48206a4615b4d2ee5267b32b2a487a9",
+            "content": "sha256:bbd33bf4250f0bfae23a09b3af39c8cc74abc3d7d119da39419877eb9c81c16d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-VY12CQ"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-PX6WM3",
+      "items": [
+        "sha256:92b8c98c82e0569a4d313f57065867d1c5af06ae7fe58af8810cb7fb0f76609f"
+      ],
+      "reason": "The certification profile's rail digests were renewed against the refreshed locks; the Pyrefly execution and documentation claim is unchanged, so the touched whole-file realization re-anchors.",
+      "revision": 1,
+      "subject": "INV-8B9XTK"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-Q7QZ6V",
+      "items": [
+        "sha256:84ff07c7875a5bb60d7c131b29ded1c08c0e67a0cfc03b0a2b63a504a8ec55d6",
+        "sha256:f124852be86b80ee8381b63af079bf446a4fada60f604e3dcefa12afc73e9564"
+      ],
+      "reason": "The 4.5.0 dependency-notice card moved to the 4.6.0 directory; the same dependency notice ships with the 4.6.0 bundle.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/ohash.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/ohash.txt"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-Q8NFMJ",
+      "items": [
+        "sha256:97ac6adf9c1707cd56a6d6250083a3b736c436ae1959c462e6d9bfebb7fef90a",
+        "sha256:bb43f9dd791d598fc6073acc3a44ea169d5c0adc18049b3c142509eb0d94d5e2"
+      ],
+      "reason": "The 4.5.0 dependency-notice card moved to the 4.6.0 directory; the same dependency notice ships with the 4.6.0 bundle.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/hast-util-whitespace.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/hast-util-whitespace.txt"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-QBBNXM",
+      "items": [
+        "sha256:ae9f543ff379ce34fd9b4881ec449371622f2c9993ab81a3ed269f516b6b2fd9",
+        "sha256:c960bf10646de793b29a7392a0b7e904a566ac51c234c68e7d16de9a09425b3f",
+        "sha256:dd2bc4f081f893d988b78640687cf912424f6da53eeabc4af1897d2886ebe0e9"
+      ],
+      "reason": "Only the exemplar's kit stylesheet and script references and their captions moved to 4.6.0; the exemplar behavior is unchanged.",
+      "sources": [
+        {
+          "blob": "bf6ac8422371629ef2bac9d10e884a71c8c71130",
+          "path": "mcp/src/agents_remember/package_data/canvas/exemplar/index.html"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/exemplar/index.html"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-QBSMP9",
+      "items": [
+        "sha256:38437a3e1241f0d90e4afde5d60491befab6212185cd44f787719dea7a1ba307",
+        "sha256:6face0c524e75d2b521b8c871aa61aca7abee746338724916f73c42c4301888b"
+      ],
+      "reason": "Only the test module's kit path constants moved to 4.6.0; the previous-host cases are unchanged.",
+      "sources": [
+        {
+          "blob": "c37ccec671f2b7c7e35738f28b65ee3a5515676b",
+          "path": "mcp/tests/test_previous_host_removed.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_previous_host_removed.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-QFJN2P",
+      "items": [
+        "sha256:9b2dfcf3be12917fc2549055ddf5819260a54e3257bf2f38f3ccdd955b536092",
+        "sha256:b445eb474493e66b38674265b710a3777771084ca27e458fe473d79331061dee"
+      ],
+      "reason": "The 4.5.0 dependency-notice card moved to the 4.6.0 directory; the same dependency notice ships with the 4.6.0 bundle.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/@shikijs__vscode-textmate.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/@shikijs__vscode-textmate.txt"
+    },
+    {
+      "considered": [
+        "FAM-MS7NC5",
+        "FAM-1ZDJXHP4"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-QQJJZT",
+      "items": [],
+      "reason": "Examined FAM-MS7NC5 (comparison-scoped explainer authoring) and FAM-1ZDJXHP4 (generated artifacts are disposable projections): neither joint guarantee promises this dependency-refresh outcome, and grouping only by the dependency topic would not state a guarantee one member cannot. The invariant stands ungrouped.",
+      "revision": 1,
+      "subject": "membership:INV-GNEXD9"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-QSJTHF",
+      "items": [
+        "sha256:d8e7d1ba5fd0880663baa2750cb035e816d7e60a0ab5958671281f8bb6e68544"
+      ],
+      "reason": "The 4.5.0 vendored bundle was replaced by the 4.6.0 bundle; a vendored bundle carries upstream bytes and no behavior rule of its own.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/shiki-kit.js"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/shiki-kit.js"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "171e8f97a83c589aad9d9db62f29d175e8427817",
+            "content": "sha256:8336b46f797704524c867885c1651780f5a5a4e7f2d7dc402f6a8017a95b842b",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_render_excludes_script_loaded_asset_and_flags_unreferenced_kit_copy"
+            },
+            "path": "mcp/tests/test_canvas_starters_exemplar.py"
+          },
+          "before": {
+            "blob": "7e7c6c474229bdaf8ec36896000452a46e7de8a0",
+            "content": "sha256:4739eb825c8c6250f7d8d4aff3fbc5fd8194c2f5ffed96263adf66dfa0c2489c",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_render_excludes_script_loaded_asset_and_flags_unreferenced_kit_copy"
+            },
+            "path": "mcp/tests/test_canvas_starters_exemplar.py"
+          },
+          "id": "PRF-4WSS7B"
+        },
+        {
+          "after": {
+            "blob": "779deea7708158950ef3c3089f82b7766aa844db",
+            "content": "sha256:6d9a41da0bbedae608a652c214fae54d5d4f25af9047dcee7656b244af0f39b6",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_inventory_helpers_and_summary_formatting"
+            },
+            "path": "mcp/tests/test_canvas_kit_references.py"
+          },
+          "before": {
+            "blob": "e793cfb55341ef9cbb47e15e681877390f4e24b9",
+            "content": "sha256:be8254180f349587828051afdafe0ad08b58ce6f95e643f7b4ba0092e6cbdae2",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_inventory_helpers_and_summary_formatting"
+            },
+            "path": "mcp/tests/test_canvas_kit_references.py"
+          },
+          "id": "PRF-5C02XC"
+        },
+        {
+          "after": {
+            "blob": "779deea7708158950ef3c3089f82b7766aa844db",
+            "content": "sha256:dcddf08256e599e4dd206788f6ae6fcb82936975d8a465190f63fae97c1b9c9b",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_dormant_unused_module_importing_kit_does_not_mark_library_used"
+            },
+            "path": "mcp/tests/test_canvas_kit_references.py"
+          },
+          "before": {
+            "blob": "e793cfb55341ef9cbb47e15e681877390f4e24b9",
+            "content": "sha256:26a078bc45047ee492cbbb2a85f728ba4249afb0a7d4845d7492c63715caf108",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_dormant_unused_module_importing_kit_does_not_mark_library_used"
+            },
+            "path": "mcp/tests/test_canvas_kit_references.py"
+          },
+          "id": "PRF-63DR57"
+        },
+        {
+          "after": {
+            "blob": "171e8f97a83c589aad9d9db62f29d175e8427817",
+            "content": "sha256:a37ef1955fed915910232c51b5b02b1b89fdc20dd807a236f046992fb89e21c2",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_render_publishes_kit_by_reference_and_persists_inventory_sidecar"
+            },
+            "path": "mcp/tests/test_canvas_starters_exemplar.py"
+          },
+          "before": {
+            "blob": "7e7c6c474229bdaf8ec36896000452a46e7de8a0",
+            "content": "sha256:ec57c3202f8a84e4990a3e2e66b71312741074d463bf3beadc1c5e41d5a6fb6e",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_render_publishes_kit_by_reference_and_persists_inventory_sidecar"
+            },
+            "path": "mcp/tests/test_canvas_starters_exemplar.py"
+          },
+          "id": "PRF-TRFASW"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-QSQJ7Q",
+      "items": [
+        "sha256:bc66268d1a67fda68e52535e7c804a8c57e2f34ce5fe0b9597861f31052d941b"
+      ],
+      "reason": "The four proofs moved with the tests' 4.5.0 to 4.6.0 kit path constants; the advisory inventory and sidecar behavior is unchanged.",
+      "revision": 1,
+      "subject": "INV-BFYNBN"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "83630576dc31af97ed2ad92b73336ea24b484717",
+            "content": "sha256:cd4f5dbd0961f315b0a3bd58e7d2b5c21a5deb8986e83a5a94399c9bcdab2e26",
+            "locator": {
+              "kind": "file"
+            },
+            "path": ".githooks/_gate.sh"
+          },
+          "before": {
+            "blob": "659a38ec04220822e81341aef0f77c0357f31b6e",
+            "content": "sha256:f7674b4fe43103b95cf411f865284f5965eedd08c7e1f27df565da65859493c9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": ".githooks/_gate.sh"
+          },
+          "id": "RLZ-8XKYCQ"
+        },
+        {
+          "after": {
+            "blob": "519f771c5641f53166d6216714b448d1dc1c80a8",
+            "content": "sha256:219a8c4ff20f488b89bf86a3e49049e8bbefc004b2996355a1355e012bd2ec9c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "1f9eab0bd48206a4615b4d2ee5267b32b2a487a9",
+            "content": "sha256:bbd33bf4250f0bfae23a09b3af39c8cc74abc3d7d119da39419877eb9c81c16d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-8ZDDHS"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-R6SQWQ",
+      "items": [
+        "sha256:fa841527ea4a86b5d646804e69c0517a7c80f41834c969710d2ea61c90cd03fd"
+      ],
+      "reason": "The hook and profile bytes moved with the new generated Playwright check and the renewed digests; the one stated and enforced Python runtime guarantee is unchanged.",
+      "revision": 2,
+      "subject": "INV-Y2SXDZ"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-RAC2T2",
+      "items": [
+        "sha256:160523b73fa6797e0e8deb337b2c88f3cf1f9132e9169c19cce694afb09cb16b"
+      ],
+      "reason": "The dashboard lock's delete-only hunk removes the resolved entries the refresh replaced; the six target ranges and the excluded families stay unchanged in substance.",
+      "subject": "hunk:sha256:160523b73fa6797e0e8deb337b2c88f3cf1f9132e9169c19cce694afb09cb16b"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-RK8W9S",
+      "items": [
+        "sha256:fec4400e7501849a5f096c9a6cc7dd669d5faf1af3b79c4ea793e249d894a8c4"
+      ],
+      "reason": "The 4.6.0 dependency-notice card, moved from the 4.5.0 card; the manifest lists the file and its notice.",
+      "sources": [
+        {
+          "blob": "a4235b37d9b152a6e25d6c0f6a7db10348f8d2c4",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/oniguruma-to-es.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/oniguruma-to-es.txt"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-RMJ90K",
+      "items": [
+        "sha256:a8f9280571ce9790fca20cb72b1ebcf7fa1a4e8a05660fba2eeec16d74b53588"
+      ],
+      "reason": "The 4.6.0 dependency-notice card, moved from the 4.5.0 card; the manifest lists the file and its notice.",
+      "sources": [
+        {
+          "blob": "e739abce461d8b2899aaec6529a4af24a417e0fc",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/ohash.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/ohash.txt"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-S2ESH0",
+      "items": [
+        "sha256:8f1696c30ef1f7140440be4dfc605cae26511ae163bb87e2d9933e7cbd425b4b",
+        "sha256:e4c346f78207eb263b533bce5a6ee66e0804348aea0493cdb656a1662661c509"
+      ],
+      "reason": "The 4.6.0 dependency-notice card, moved from the 4.5.0 card; the manifest lists the file and its notice.",
+      "sources": [
+        {
+          "blob": "42eabea29129060cd33fcddc33cd890c5ac57900",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/regex-recursion.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/regex-recursion.txt"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-SGAMX1",
+      "items": [
+        "sha256:e468bf2044062c7c25d8a0ed7e9606116958cac15b7bba1d197f13e42e429c7f"
+      ],
+      "reason": "The generated package-data lock now carries the dashboard lock's 1.65.1 Playwright version and names that source; it is generated data read by the module.",
+      "sources": [
+        {
+          "blob": "eeccc189d70b4ce6374c0efe2f101339241c770e",
+          "path": "mcp/src/agents_remember/package_data/canvas/explainer-browser.lock.json"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/explainer-browser.lock.json"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-T58TAS",
+      "items": [
+        "sha256:84f577afe59084c0e76100270221060e8d221917e09d13c8cf7736c5b29173fc",
+        "sha256:ee320d0905fed05ceb2918c01e139d5ff72378555fa6de556d2265c6d69cfe0a"
+      ],
+      "reason": "The 4.5.0 dependency-notice card moved to the 4.6.0 directory; the same dependency notice ships with the 4.6.0 bundle.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/character-entities-legacy.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/character-entities-legacy.txt"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-VCYSY9",
+      "items": [
+        "sha256:52a8bee81dd599a6b3a7ab8d678f3777e0b3af48a0edac4a3b8f8bb9713c4cf2"
+      ],
+      "reason": "The added standard-library import serves the generated-lock read; it adds no boundary.",
+      "subject": "hunk:sha256:52a8bee81dd599a6b3a7ab8d678f3777e0b3af48a0edac4a3b8f8bb9713c4cf2"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-VKZF51",
+      "items": [
+        "sha256:57ea718fcf6a5f01b5846de90e80490eaa284d4335c3c88d4725f10f0e9f236f"
+      ],
+      "reason": "The 4.5.0 kit licence card moved to the 4.6.0 kit directory; the same MIT text ships with the 4.6.0 bundle.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSE"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSE"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "d7ccc4ea3aacad202d16bfe8335e298330c4e0df",
+            "content": "sha256:50a208e6c71782d33833a9af035ecf8a0b22a3eace0714d3d6c1b54578652c6f",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_fetched_version_is_the_checkout_pin"
+            },
+            "path": "mcp/tests/test_explainer_browser.py"
+          },
+          "before": {
+            "blob": "f1a3e4a045707b8fdb8405e601b581a8f0d4d9d4",
+            "content": "sha256:967e33ea995737c7e7aecec13ca6d421cb74ddc7ebad4c8916a9b0a616f43584",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_fetched_version_is_the_checkout_pin"
+            },
+            "path": "mcp/tests/test_explainer_browser.py"
+          },
+          "id": "PRF-MGB8TR"
+        },
+        {
+          "after": {
+            "blob": "db9a39f922b63c0d773edbbcb0797ad717f590e7",
+            "content": "sha256:f84e5d2aad249dc83a6caf432aa0ff845156b2a506de4fefe64ce93cc4b95d7a",
+            "locator": {
+              "kind": "symbol",
+              "name": "PLAYWRIGHT_VERSION"
+            },
+            "path": "mcp/src/agents_remember/canvas/explainer_browser.py"
+          },
+          "before": {
+            "blob": "fb3bcd59955857162516e9b4202cf7d5a51f86e7",
+            "content": "sha256:47471b75817b7dd7560aea2680a7e4eb402d4074ec58bc5f149a8747a3c09d35",
+            "locator": {
+              "kind": "symbol",
+              "name": "PLAYWRIGHT_VERSION"
+            },
+            "path": "mcp/src/agents_remember/canvas/explainer_browser.py"
+          },
+          "id": "RLZ-ZE347S"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-VXDTNZ",
+      "items": [
+        "sha256:c84dba5ee122c9a9ce891e4661725479572b1d33e8168be018f26bc81129d692"
+      ],
+      "reason": "Playwright 1.65.1 with the chromium browser remains the pinned pair; the module reads that same version from the generated lock and the rewritten proof checks the dashboard lock, the generated lock and the module together, so the claim and its proof re-anchor without a change of meaning.",
+      "revision": 2,
+      "subject": "INV-4FR86X"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-W1BMDY",
+      "items": [
+        "sha256:586e8a26d2fa814ede732f138827a8cf0d811df9e20e6af9673d1b1aa0bd8f5a",
+        "sha256:f6f653d1ce783ad9b61168077585c4307ff3095000d2bab7031d99444c3fb9a1"
+      ],
+      "reason": "The 4.5.0 stylesheet card moved to the 4.6.0 kit directory; the same stylesheet ships with the 4.6.0 bundle.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/magic-move.css"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/magic-move.css"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "519f771c5641f53166d6216714b448d1dc1c80a8",
+            "content": "sha256:afc6a0079bd4df976493ccac8e155f88d6a26c15e4b52c973c780c5e544ca458",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "1f9eab0bd48206a4615b4d2ee5267b32b2a487a9",
+            "content": "sha256:fd1d2e6b00c32e321c9518c23e4549a850a2ac0fb1d17aca2a320d9423adb2ba",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-DWBCCP"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-WJ83J8",
+      "items": [
+        "sha256:4e8aa4d428af91108f56c81ec2d5531da12e364d2b723885a04feff6d7863fca"
+      ],
+      "reason": "The profile's declared-consumer lines moved with the renewed digests; the declared consumer set is unchanged.",
+      "revision": 2,
+      "subject": "INV-FRMTDQ"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-WYVMYM",
+      "items": [
+        "sha256:72e93d4a109db8e4eb0b41dd46ba40ed470557cba30d1c059a1139a734d54cc0",
+        "sha256:bd0c20c2bf9d6e9f1fd8e8a352581582250847889bfebb501b73445139376030"
+      ],
+      "reason": "The 4.5.0 dependency-notice card moved to the 4.6.0 directory; the same dependency notice ships with the 4.6.0 bundle.",
+      "sources": [
+        {
+          "blob": "absent",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/diff-match-patch-es.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.5.0/LICENSES/diff-match-patch-es.txt"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-XJ9AY0",
+      "items": [],
+      "reason": "The 4.6.0 dependency-notice card, moved from the 4.5.0 card; the manifest lists the file and its notice.",
+      "sources": [
+        {
+          "blob": "8d8660d36ef2eced1f9cce91e17ae0290261734c",
+          "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/html-void-elements.txt"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/LICENSES/html-void-elements.txt"
+    },
+    {
+      "considered": [
+        "FAM-MS7NC5",
+        "FAM-1ZDJXHP4"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-XJVRE2",
+      "items": [],
+      "reason": "Examined FAM-MS7NC5 (comparison-scoped explainer authoring) and FAM-1ZDJXHP4 (generated artifacts are disposable projections): neither joint guarantee promises this dependency-refresh outcome, and grouping only by the dependency topic would not state a guarantee one member cannot. The invariant stands ungrouped.",
+      "revision": 1,
+      "subject": "membership:INV-EKZD14"
+    },
+    {
+      "considered": [
+        "FAM-MS7NC5",
+        "FAM-1ZDJXHP4"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-XX61GQ",
+      "items": [],
+      "reason": "Examined FAM-MS7NC5 (comparison-scoped explainer authoring) and FAM-1ZDJXHP4 (generated artifacts are disposable projections): neither joint guarantee promises this dependency-refresh outcome, and grouping only by the dependency topic would not state a guarantee one member cannot. The invariant stands ungrouped.",
+      "revision": 1,
+      "subject": "membership:INV-XHJ6ZG"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-Y58KNC",
+      "items": [
+        "sha256:e768c2ee70afef32ec0442a6698b217a437819f2f3a3f231ab977476c2788d00"
+      ],
+      "reason": "The synced base c98442e9 already carries DPD-78737N at revision 47 and the candidate keeps 47, so the record takes the no_impact row; the CONTRIBUTING document is unchanged and its restated profile anchors are current at e817d141.",
+      "revision": 47,
+      "subject": "DPD-78737N"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-ZAA65X",
+      "items": [
+        "sha256:e29307ee4c4886c4032777870c7e791868dcf40c0adb1626f9eb800fe38d6cb8"
+      ],
+      "reason": "The release checklist's revision and links moved with the sync to 2a1b269a on base 1b445c41; re-confirmed at the final candidate.",
+      "revision": 17,
+      "subject": "DPD-0K35N0"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ZH9JT0",
+      "items": [
+        "sha256:70505ce1fe95789b8a4acd0c80d8540b6976acac0c20b70b7c8076ad62d0c18e"
+      ],
+      "reason": "The card now records the generated-lock mechanism and cites the carrier guard test and the fast hook's generated-lock check.",
+      "sources": [
+        {
+          "blob": "db9a39f922b63c0d773edbbcb0797ad717f590e7",
+          "path": "mcp/src/agents_remember/canvas/explainer_browser.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/canvas/explainer_browser.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-ZT1G5T",
+      "items": [
+        "sha256:7eaf888627601c0ca43c7b8f45a9046c8c3402bcd6ae27712a3e34d15735f8f5"
+      ],
+      "reason": "Reviewed the test-suite overview against the ten changed test modules: their kit path and version constants moved and two cards changed, but its case descriptions and rail counts remain accurate.",
+      "sources": [
+        {
+          "blob": "c945c8986765eafcfc1bac4ad827601f038a2673",
+          "path": "mcp/tests/test_agents_remember_quality.py"
+        },
+        {
+          "blob": "029465c7b221c0230a84ab7c6be21fabdddfa134",
+          "path": "mcp/tests/test_canvas_kit.py"
+        },
+        {
+          "blob": "ec21ed63b9e05de52c3b91c04e5617b60cd90561",
+          "path": "mcp/tests/test_canvas_kit_assets.py"
+        },
+        {
+          "blob": "779deea7708158950ef3c3089f82b7766aa844db",
+          "path": "mcp/tests/test_canvas_kit_references.py"
+        },
+        {
+          "blob": "ae897aafb14f8353591cbb2b3f0499ab02e055cc",
+          "path": "mcp/tests/test_canvas_motion.py"
+        },
+        {
+          "blob": "be61f5d218ed8ae22b556b48c2e30bdc84107932",
+          "path": "mcp/tests/test_canvas_prospective.py"
+        },
+        {
+          "blob": "171e8f97a83c589aad9d9db62f29d175e8427817",
+          "path": "mcp/tests/test_canvas_starters_exemplar.py"
+        },
+        {
+          "blob": "d7ccc4ea3aacad202d16bfe8335e298330c4e0df",
+          "path": "mcp/tests/test_explainer_browser.py"
+        },
+        {
+          "blob": "4f4810a4a6f647918868f6d1c695842e341a696c",
+          "path": "mcp/tests/test_explainer_staging_and_checks.py"
+        },
+        {
+          "blob": "c37ccec671f2b7c7e35738f28b65ee3a5515676b",
+          "path": "mcp/tests/test_previous_host_removed.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ae897aafb14f8353591cbb2b3f0499ab02e055cc",
+            "content": "sha256:da21042383fded4b7e2a1327e2c7397afe1237e7c61e5d193e88588a7efc4ee1",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_render_publishes_carried_shiki_magic_move_css_without_reduced_motion_rule"
+            },
+            "path": "mcp/tests/test_canvas_motion.py"
+          },
+          "before": {
+            "blob": "ac2c7659ca1186924cb54b5528106e5c29b01466",
+            "content": "sha256:339883683d8b3aecf6508d474a1b861774697b0f69ff6013622e95571ff0a670",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_render_publishes_carried_shiki_magic_move_css_without_reduced_motion_rule"
+            },
+            "path": "mcp/tests/test_canvas_motion.py"
+          },
+          "id": "PRF-2D5J1S"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-ZY2DPN",
+      "items": [
+        "sha256:adfca879428da79482c5a158c28b2e5844bed48300e438178dcb3c84fde4aab3"
+      ],
+      "reason": "The proof's lines moved with the test module's kit path constants; the no-reduced-motion and no-effects-flag guarantee is unchanged.",
+      "revision": 1,
+      "subject": "INV-9C8QB5"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:0d26599121d6c722fc14f547b2bb8e4a8d6469ca8bbb1175ad177170dd297ba5",
+      "record": "DPD-0K35N0",
+      "revision": 17,
+      "writer": {
+        "at": "2026-11-30T19:23:09+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L22",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "82e2effc-6d37-47ff-8c71-7825076594f8",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:201011718456e064605aef26af5e3933341c23a7f4fe8d3a081a3728e06a9b03",
+      "record": "DPD-78737N",
+      "revision": 44,
+      "writer": {
+        "at": "2026-11-30T15:06:55+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L22",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "82e2effc-6d37-47ff-8c71-7825076594f8",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:88f988ee69d65234133c5a0bdce33d6601dd1d8bed96f81a7bee7ae670745acb",
+      "record": "DPD-78737N",
+      "revision": 45,
+      "writer": {
+        "at": "2026-11-30T16:17:12+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L22",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "82e2effc-6d37-47ff-8c71-7825076594f8",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:a5186d843e1df2b9dc7ecdf8ff89a6a9c70c306a21f7609733ce8b2e5fd1cf17",
+      "record": "DPD-FR0VZP",
+      "revision": 16,
+      "writer": {
+        "at": "2026-11-30T15:06:55+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L22",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "82e2effc-6d37-47ff-8c71-7825076594f8",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:53c77c5a66a5f8682ff1d898fdf4597e17d5ed03187a12713fc3fa8d005c175d",
+      "record": "DPD-FR0VZP",
+      "revision": 17,
+      "writer": {
+        "at": "2026-11-30T16:17:12+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L22",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "82e2effc-6d37-47ff-8c71-7825076594f8",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:d6d2882e3df9d56f15e860ea8acd39e1cbbb13abc0db15fa994128b516bb98a7",
+      "record": "DPD-QH1N0S",
+      "revision": 6,
+      "writer": {
+        "at": "2026-11-30T16:17:12+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L22",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "82e2effc-6d37-47ff-8c71-7825076594f8",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:74953951a91b92dea5bb7dad091efddf31f7bcf8376b52ed38131682ea0535c0",
+      "record": "INV-7509VZ",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-30T16:01:19+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L22",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "82e2effc-6d37-47ff-8c71-7825076594f8",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:b42f2eeefd608d298d02d3a7e4467b712dc90a2b46dcf43ceff6633a71316357",
+      "record": "INV-7XXFM7",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-30T16:01:19+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L22",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "82e2effc-6d37-47ff-8c71-7825076594f8",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:698c9036f7132d88912740f1a20986af73ffdc6ba74c9120149305fa4f3da53d",
+      "record": "INV-8SQBRK",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-30T16:01:19+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L22",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "82e2effc-6d37-47ff-8c71-7825076594f8",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:ed7568c8e06a684af9652396d9f5b6d9b3c395ef512bc63a2e1b7b64d7ba8f4d",
+      "record": "INV-EKZD14",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-30T16:01:19+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L22",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "82e2effc-6d37-47ff-8c71-7825076594f8",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:dc453988fbba57fe6899a1d83034f356caa1ec5e3602ea4669c046c4168c2ca1",
+      "record": "INV-GNEXD9",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-30T16:01:19+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L22",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "82e2effc-6d37-47ff-8c71-7825076594f8",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:86ff8aa5620e67c812a32ec0e51954cc408f91e155fbbe940a05c8c38a3099a3",
+      "record": "INV-J9TQRV",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-30T16:01:19+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L22",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "82e2effc-6d37-47ff-8c71-7825076594f8",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:bce2eea23267a16652df2595b35cb3aa88bf05f842bcde75970067f4c9dd5f7a",
+      "record": "INV-XHJ6ZG",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-30T16:01:19+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L22",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "82e2effc-6d37-47ff-8c71-7825076594f8",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    }
+  ]
+}

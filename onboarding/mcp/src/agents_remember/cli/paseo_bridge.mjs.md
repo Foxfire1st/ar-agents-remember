@@ -62,7 +62,6 @@ The header documents `presenter-transcript` as a read of up to 200 timeline entr
 
 - `agent-cancel` acts on the identified agent and returns its re-read state. The state reports provider, last user-message time and last status. Absent active-turn state is null. [7]
 
-- `agentCreation` uses the selected settings role and supplies its applied options (plus `allowMissingParent` handling in `createAgent`). The bound tool server registers the general tools and four explainer tools, and checks the launched seat on calls to those four. [5]
 
 
 - The host-activity reconciliation opts into background agents and asks only open, unarchived AR role seats for subagents. [8]
@@ -75,7 +74,10 @@ The header documents `presenter-transcript` as a read of up to 200 timeline entr
 - The bridge dispatches role-registry to its dedicated history and exact-read helper. [10]
 
 
-
 - `agentCreation` validates the optional boolean `skipToolServerWait`, and `sendFirstMessage` waits `TOOL_SERVER_START_MS` (5000 ms) through `toolServerStart()` before the first message of an agent with tool servers unless `skipToolServerWait` is true; the constant's comment derives the value from the latest measured tool-list answer, 4.4 s, rounded up to the next second. [11]
 - Role launch confirmation skips confirmation for an `existingOnly` call, a call without the `agents-remember-task` server and a provider that does not start its tool server at creation (`claude`, `antigravity`); otherwise it sends the first message with `skipToolServerWait` set after a confirmed binding, on a created seat and on an opened held seat. [12]
 - `agent-send` waits `TOOL_SERVER_START_MS` before it reads the recipient when the payload sets `afterResume`; role messages and developer deliveries set it on the send after they resumed a closed session whose receipt records an applied tool server. [13]
+
+- `agentCreation` validates optional boolean `skipToolServerWait` and `sendFirstMessage` skips the 6 s `toolServerStart()` wait when `skipToolServerWait` is true. \[11] [11]
+
+- `agentCreation` uses the selected settings role and supplies its applied options (plus `allowMissingParent` handling in `createAgent`). The bound tool server registers the general tools and four explainer tools, and checks the launched seat on calls to those four. [5]

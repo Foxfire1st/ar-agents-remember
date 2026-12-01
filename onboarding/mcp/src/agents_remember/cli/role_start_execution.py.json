@@ -4,8 +4,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "5adf4518e53f5f3cc54dc2162303e5c4f8328247",
-        "content": "sha256:d093358c1dc78d11128582a08d297bfb5e3312514d9f9ada2812335f936e93c0",
+        "blob": "40e851e84e877ec24e832e795f13900d2a6fbca9",
+        "content": "sha256:b1498800b2102125f090e70da4f8abdf7375f8784f520b78af08cba1803643f2",
         "locator": {
           "kind": "symbol",
           "name": "start_execution"
@@ -27,8 +27,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5adf4518e53f5f3cc54dc2162303e5c4f8328247",
-            "content": "sha256:86889a6ee90c89c4bd6ea5f9f8e4d2cc2a71dbada8cff004b4aebbcc3a1ffad1",
+            "blob": "40e851e84e877ec24e832e795f13900d2a6fbca9",
+            "content": "sha256:e262548a6d07777c90ee44d269a0ac2fa4fd150f27a0ad0e4e5284ab5cfa98f7",
             "locator": {
               "kind": "file"
             }
@@ -72,15 +72,14 @@
       ]
     },
     "4": {
-      "note": "Canonical malformed review source test preserves task bytes and strict ordinary reads.",
+      "note": "Canonical malformed review source test preserves task bytes and strict ordinary reads.\n\nAnchor: `test_unreadable_review_launches_base_with_warning`",
       "targets": [
         {
           "anchor": {
-            "blob": "23172839ccb8409c0149f5e5d870c2145820206a",
-            "content": "sha256:056abeb8ad6c8099df0b9c9ac8dbed2134b9b4cce01593aa71d0de689c34b50d",
+            "blob": "60ebcf4382a97ab14887db042bc8c49f1387cca3",
+            "content": "sha256:7a250a4a3b4a440c57da7cdc7f4019d792ae6e3d0468f9267a289ff3b366582d",
             "locator": {
-              "kind": "symbol",
-              "name": "test_unreadable_review_launches_base_with_warning"
+              "kind": "file"
             },
             "path": "mcp/tests/test_role_step_up.py"
           },

@@ -1,0 +1,50 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "The obligation is realized in the port protocol and binding, the Paseo adapter, and the command-line, dashboard and MCP composition roots, and the unbound and single-resolution cases are proved by tests/test_paseo_host.py."
+  },
+  "applicability": "Every role, serving, Canvas and tool-server path that reaches the agent host, and every composition root that binds one.",
+  "conditions": [
+    "A composition root binds one PaseoHost supplier before the first host operation.",
+    "Each caller reads the operation through host_port() at its call site rather than importing or constructing the adapter.",
+    "A process that never reaches the host does not load the adapter."
+  ],
+  "exclusions": [
+    "Tests that construct the Paseo adapter directly to test its operations.",
+    "Host processes outside the product's process composition."
+  ],
+  "id": "INV-7W8HBG",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "symbol scan evidence/paseo-scan-now.txt (PASEO 0, BIND 3); ledger evidence/ledger.txt (181 applied, 19 named); role-reports/worker/fd3e1d29-f387-4e6d-b340-c8a9e3af6e92/role-launch/261125-DEP-L25-worker-fd3e1d29-f387-4e6d-b340-c8a9e3af6e92.md §Requirement Acceptance Envelope; Reviewer verdict role-reports/reviewer/fa71580a-88b3-446f-9084-dae5c73387ce/261125-DEP-L25-code-verdict-r1.md"
+      ],
+      "path": "261125-DEP-L25-curator-handoff.json"
+    },
+    "handoffEntry": "DEP-R24@v2 §Objective",
+    "leaf": "261125-DEP-L25",
+    "task": "261125-DEP"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Role, serving and tool-server code reaches the agent host only through the typed HostPort, and each composition root binds the Paseo adapter as the process's host.",
+  "supersedes": [],
+  "title": "Reach the agent host only through the bound host port",
+  "writer": {
+    "at": "2026-11-30T19:34:01+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L25",
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "role": "curator",
+    "seat": "92b24fa5-3153-47f7-904a-ebdace35d027",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

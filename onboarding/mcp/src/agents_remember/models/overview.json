@@ -3699,7 +3699,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "36aa5989757fc8517b3ab2ffb08bee770dd0154a",
+            "blob": "59f0950adc498d8c2077e66ba64365d719ee4a21",
             "content": "sha256:bf895a7868d9b4e1a21a419b242360e1159533d5437b36380fbea589b819b6d5",
             "locator": {
               "end": 417,
@@ -3712,7 +3712,7 @@
         },
         {
           "anchor": {
-            "blob": "36aa5989757fc8517b3ab2ffb08bee770dd0154a",
+            "blob": "59f0950adc498d8c2077e66ba64365d719ee4a21",
             "content": "sha256:a4d6c67f257c6781add73f46ff5d274a59a32c36cc47edb0e3c9d768c0a99f55",
             "locator": {
               "end": 487,
@@ -4188,7 +4188,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "36aa5989757fc8517b3ab2ffb08bee770dd0154a",
+            "blob": "59f0950adc498d8c2077e66ba64365d719ee4a21",
             "content": "sha256:60e27a120bfb8dc9f33714fb08d00eefa653f16db19cf2acb29230f633cf6a6c",
             "locator": {
               "end": 153,
@@ -4201,7 +4201,7 @@
         },
         {
           "anchor": {
-            "blob": "36aa5989757fc8517b3ab2ffb08bee770dd0154a",
+            "blob": "59f0950adc498d8c2077e66ba64365d719ee4a21",
             "content": "sha256:129afbc7db95453225dc24dc3d91b07668c255b319898fb911556658fe5c0777",
             "locator": {
               "end": 132,
@@ -4806,12 +4806,12 @@
         },
         {
           "anchor": {
-            "blob": "d0c799d457e8283e85b651daef02c380d0bd94d3",
+            "blob": "235dfefa0ddb7ef2edb7ef4fb245e7dc787a9e40",
             "content": "sha256:1eb8e1957f5909664f454c837caf8a859864958313ace8829f8d27b49f421736",
             "locator": {
-              "end": 267,
+              "end": 269,
               "kind": "line_range",
-              "start": 253
+              "start": 255
             },
             "path": "mcp/tests/test_paseo_catalog_r71.py"
           },
@@ -5039,6 +5039,22 @@
               "start": 215
             },
             "path": "mcp/src/agents_remember/models/tools/knowledge_responses.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "350": {
+      "note": "The host port model carries the seat host's address and port and their selection rules.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6c45fda2dc7d1ffddfd216919542a448a72d3261",
+            "content": "sha256:311ba9fd65e52e0a4726b14c77c816cc04baacb6bdd31925e8d6bfc3f33fd5ea",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/models/host/port.py"
           },
           "kind": "code"
         }

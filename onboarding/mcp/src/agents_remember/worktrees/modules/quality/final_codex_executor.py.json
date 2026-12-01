@@ -55,7 +55,7 @@
         },
         {
           "anchor": {
-            "blob": "0988ee6b13058fa73ce31467ccdca20cdecbf369",
+            "blob": "c55978d0c1f6ac3656af873596e343717d6127eb",
             "content": "sha256:bad48f940b4b1456a445eae1d86a69ea9661a884fb0a84812d08af4e2743e992",
             "locator": {
               "kind": "symbol",
@@ -72,8 +72,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0988ee6b13058fa73ce31467ccdca20cdecbf369",
-            "content": "sha256:0421d081a5525571bfd6f382b9516e68063abdba799b7af84fd2a39debcb4bb3",
+            "blob": "c55978d0c1f6ac3656af873596e343717d6127eb",
+            "content": "sha256:0eeb95118b6e388d735e0f4793f9af090adf40761d3a842b630a214c6c367b7b",
             "locator": {
               "kind": "file"
             },

@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "ddc0b0f2151bdab3e15b79aeae7f31f6915a3ddc",
-    "commit": "66a84d133dec7bee21303761ddc69ed02f5678a9",
+    "codeTree": "acc5f98311c4f60d3f7a116c0d5455b6b56a8d6a",
+    "commit": "1c534bfcaa02b3e347d05f03e1ad98219196cef2",
     "role": "curator",
-    "statement": "docs/install/codex.md holds unchanged at code 66a84d133 with L69 increment 3 freeze 4 (tree ddc0b0f2): paseo_launch.py changed only recovery_note measurement (_home_part, _measured), leaving tool_server_definition and Codex role-agent setup unchanged.",
-    "task": "261112-BUG-L69",
+    "statement": "Audited docs/install/codex.md at 3.2.0 candidate tree acc5f983 and re-pointed its three Paseo server fixture links from paseo-0-16 to paseo-0-17: toCodexMcpConfig still omits per-server timeout on stdio and HTTP/SSE transports, and install steps, startup allowlist, modes, and CODEX_HOME guidance remain accurate.",
+    "task": "261125-DEP-L32",
     "uncommitted": true
   },
   "document": "docs/install/codex.md",
@@ -17,16 +17,16 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 15,
+  "revision": 16,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "e46f280c0ee70f5f2fdce299c6493e9280827c3a",
+      "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
     },
     {
-      "blob": "4dade2744f8eff0fe6d83992ce09640b887399c6",
+      "blob": "1c30aea13e0415dfc2b45df665c9ac64149e1b76",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_launch.py"
     },
@@ -46,12 +46,12 @@
       "path": "mcp/src/agents_remember/serving/paseo/paseo_daemon.py"
     },
     {
-      "blob": "5598442d7754f520edb9f950f12afd0bd77e86c2",
+      "blob": "9b7ddb0eb7faaeab33c88812d585d8c4afe8a317",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/agent_binding.py"
     },
     {
-      "blob": "01be7c6240c30a85839123e84e39656b517eff10",
+      "blob": "1b06337204545826149db7d82f1f245a0f6230f6",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_start_answer.py"
     },
@@ -61,7 +61,7 @@
       "path": "mcp/src/agents_remember/models/role_agents.py"
     },
     {
-      "blob": "3abae7da8a54e80f11d628e0e357640a6b9ce4a0",
+      "blob": "0985e1115e5363b3c042bf20f3829846947bf78d",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_request_rules.py"
     },
@@ -76,48 +76,48 @@
       "path": "mcp/src/agents_remember/models/skill_resources.py"
     },
     {
-      "blob": "39638c80596020e507e49021c3300935b8be9281",
+      "blob": "101ed81eda81e6d56cb4e3bc3d2d4ec5d80642d2",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/primitives/host_environment.py"
     },
     {
       "anchor": {
-        "blob": "b33b0956cce071df6dbbad017f2532bc112d48a9",
+        "blob": "161489b35d1bb54f4231ec1e266779899f33d4f6",
         "content": "sha256:0a8fbaa5df76b8825763f4772bb89fb9f5c9309d9823b46e40ecf1be03e44a95",
         "locator": {
-          "end": 632,
+          "end": 637,
           "kind": "line_range",
-          "start": 625
+          "start": 630
         },
-        "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/codex-app-server-agent.js"
+        "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/codex-app-server-agent.js"
       },
       "heading": "What this harness needs",
       "kind": "anchor"
     },
     {
       "anchor": {
-        "blob": "b33b0956cce071df6dbbad017f2532bc112d48a9",
-        "content": "sha256:c364b21249c31b21535a0833d38d20711fd35b379f3f6a2d41c58ffe48b58a13",
+        "blob": "161489b35d1bb54f4231ec1e266779899f33d4f6",
+        "content": "sha256:21ed9bdd8be34b185ef7f141abab213c0619541a1b59f43c95f3c758fc787b3d",
         "locator": {
-          "end": 647,
+          "end": 653,
           "kind": "line_range",
-          "start": 633
+          "start": 638
         },
-        "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/codex-app-server-agent.js"
+        "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/codex-app-server-agent.js"
       },
       "heading": "What this harness needs",
       "kind": "anchor"
     },
     {
       "anchor": {
-        "blob": "b33b0956cce071df6dbbad017f2532bc112d48a9",
+        "blob": "161489b35d1bb54f4231ec1e266779899f33d4f6",
         "content": "sha256:5323aa8c2e43bb94dca037c3bc8628ef84a5c628f5daff4486169802519adaa5",
         "locator": {
-          "end": 4537,
+          "end": 4741,
           "kind": "line_range",
-          "start": 4532
+          "start": 4736
         },
-        "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/codex-app-server-agent.js"
+        "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/codex-app-server-agent.js"
       },
       "heading": "What this harness needs",
       "kind": "anchor"
@@ -149,54 +149,25 @@
       "kind": "anchor"
     },
     {
-      "anchor": {
-        "blob": "4dade2744f8eff0fe6d83992ce09640b887399c6",
-        "content": "sha256:bf0a4d22030f487d0430719370535a0a1d9b7be7ef9010e43c123be3b2f0f1ca",
-        "locator": {
-          "kind": "symbol",
-          "name": "tool_server_definition"
-        },
-        "path": "mcp/src/agents_remember/cli/paseo_launch.py"
-      },
-      "heading": "Role agents on this harness",
-      "kind": "anchor"
+      "blob": "793fb486660e158a1e889c23b0ca1cb1f8576501",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/cli/paseo_catalog_reader.py"
     },
     {
-      "anchor": {
-        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
-        "content": "sha256:a6a03977536311cd9dc47768835bfb7b172cd3f2959aee03cfbfd3e81d7e8b71",
-        "locator": {
-          "kind": "symbol",
-          "name": "open_link"
-        },
-        "path": "mcp/src/agents_remember/mcp/seat/forwarder.py"
-      },
-      "heading": "Role agents on this harness",
-      "kind": "anchor"
-    },
-    {
-      "anchor": {
-        "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
-        "content": "sha256:e876b77fc9399a8123766c94d5b035dffad167d25c29572b8ae5b8c296dd6a23",
-        "locator": {
-          "kind": "symbol",
-          "name": "_serve"
-        },
-        "path": "mcp/src/agents_remember/mcp/seat_server.py"
-      },
-      "heading": "Role agents on this harness",
-      "kind": "anchor"
+      "blob": "3756dbd3b09d2fff092bf7cd77eda93c8fffd698",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/models/role_launch.py"
     }
   ],
   "writer": {
-    "at": "2026-12-01T12:11:07+01:00",
+    "at": "2026-12-01T17:36:58+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L69",
+    "leaf": "261125-DEP-L32",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "8c4a1d3e-6b29-4f71-a3e8-120111560001",
-    "task": "261112-BUG"
+    "seat": "9a8b7c6d-1234-4e5f-8a9b-120117110004",
+    "task": "261125-DEP"
   }
 }
