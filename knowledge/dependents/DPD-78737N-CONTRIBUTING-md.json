@@ -210,19 +210,5 @@
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/modules/quality/execution/sandbox.py"
     }
-  ],
-  "writer": {
-    "at": "2026-12-01T07:36:16+01:00",
-    "by": "agent",
-    "effort": "unknown",
-    "harness": "hermes",
-    "leaf": "261125-DEP-L25",
-    "model": "opencode-go:deepseek-v4.1-flash",
-    "role": "curator",
-    "seat": "92b24fa5-3153-47f7-904a-ebdace35d027",
-    "task": "261125-DEP",
-    "unknown": {
-      "effort": "the launch receipt does not hold the effort"
-    }
-  }
+  ]
 }

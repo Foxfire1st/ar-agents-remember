@@ -186,7 +186,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f79576b70d994ff24cf78b1e132e64325dc9b123",
+            "blob": "bd8c5abf70114ad970ce567d8119f171d9b510c9",
             "content": "sha256:a5824e1c2ef143cdffea0f9bd5130b705f31e9c8752b1bd592b22b3cbc2798dc",
             "locator": {
               "kind": "symbol",
@@ -219,12 +219,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f79576b70d994ff24cf78b1e132e64325dc9b123",
+            "blob": "bd8c5abf70114ad970ce567d8119f171d9b510c9",
             "content": "sha256:8e7c9a32a5512b0e950e88d0ac614b3d937d29bf3f3cc3b73101b5107a856cba",
             "locator": {
-              "end": 1035,
+              "end": 1037,
               "kind": "line_range",
-              "start": 980
+              "start": 982
             },
             "path": "mcp/src/agents_remember/mcp/tools/knowledge.py"
           },
@@ -232,12 +232,12 @@
         },
         {
           "anchor": {
-            "blob": "f79576b70d994ff24cf78b1e132e64325dc9b123",
+            "blob": "bd8c5abf70114ad970ce567d8119f171d9b510c9",
             "content": "sha256:5cda69a9b9460268ec55dd98cec9a656d57179d1d5dd9788afebf5475bcabe89",
             "locator": {
-              "end": 1403,
+              "end": 1405,
               "kind": "line_range",
-              "start": 1347
+              "start": 1349
             },
             "path": "mcp/src/agents_remember/mcp/tools/knowledge.py"
           },
@@ -708,12 +708,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f79576b70d994ff24cf78b1e132e64325dc9b123",
+            "blob": "bd8c5abf70114ad970ce567d8119f171d9b510c9",
             "content": "sha256:5cda69a9b9460268ec55dd98cec9a656d57179d1d5dd9788afebf5475bcabe89",
             "locator": {
-              "end": 1403,
+              "end": 1405,
               "kind": "line_range",
-              "start": 1347
+              "start": 1349
             },
             "path": "mcp/src/agents_remember/mcp/tools/knowledge.py"
           },

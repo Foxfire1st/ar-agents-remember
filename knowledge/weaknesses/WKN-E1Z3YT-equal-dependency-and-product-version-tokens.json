@@ -1,7 +1,7 @@
 {
   "anchor": {
-    "blob": "c674bd7dceb3ce16fe7a6f5489f558bfb20e0180",
-    "content": "sha256:228a870087b3f0101fb8219154b6a52d7184e75d91279bcfe2416fefaf4b8ab1",
+    "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
+    "content": "sha256:238f35c9dbd70a3715bda4643328972dfd7dd21bf90f1b2b9d7882632eb155e4",
     "locator": {
       "kind": "symbol",
       "name": "_differs_only_by_the_product_version"
@@ -18,7 +18,7 @@
     "leaf": "261112-BUG-L3",
     "task": "261112-BUG"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-weakness/v1",
   "seen": {
     "role": "worker",
@@ -27,22 +27,14 @@
   "state": "open",
   "statement": "Text-only comparison cannot distinguish a dependency whose complete old and new version tokens equal the product's from an own-product version substitution.",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "261112-BUG-L3",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "261112-BUG",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-12-01T14:46:34+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261130-FEA-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "86a5a3a0-b176-407a-ad18-94a22d4aedee",
+    "task": "261130-FEA"
   }
 }

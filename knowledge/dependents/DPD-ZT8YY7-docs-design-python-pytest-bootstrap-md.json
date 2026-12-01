@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "ddc0b0f2151bdab3e15b79aeae7f31f6915a3ddc",
-    "commit": "66a84d133dec7bee21303761ddc69ed02f5678a9",
+    "codeTree": "fe2aa3fdbb5c206306e80a63a1da4b47c3c50d26",
+    "commit": "aa89d976734d177f8048b98b8bdbf73a008d4de2",
     "role": "curator",
-    "statement": "docs/design/python-pytest-bootstrap.md holds at code 66a84d133 with L69 increment 3 freeze 4 (tree ddc0b0f2): line 19 now states unit_case_budget = 10500 and integration_case_budget = 2000, matching pyproject.toml:371-372; its budgets, selection, worker, isolation and certification sections remain true.",
-    "task": "261112-BUG-L69",
+    "statement": "docs/design/python-pytest-bootstrap.md holds unchanged at synced candidate tree fe2aa3fd: test-evidence-lanes.toml only adds test_knowledge_read_fast_dependent.py to unit-regression (shifting the Commands anchor to lines 890-892), leaving all policy, budget, command, and isolation statements true.",
+    "task": "261130-FEA-L2",
     "uncommitted": true
   },
   "document": "docs/design/python-pytest-bootstrap.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 58,
+  "revision": 59,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -31,7 +31,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "7fd8d8711249af360b180fcac924679aadc00c25",
+      "blob": "c06b3375026762061b0ac065c0f5e2a174238c63",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -106,12 +106,12 @@
     },
     {
       "anchor": {
-        "blob": "7fd8d8711249af360b180fcac924679aadc00c25",
+        "blob": "c06b3375026762061b0ac065c0f5e2a174238c63",
         "content": "sha256:d9b7e0188bd0ee0c0269b7c93f6679bcd732b61c41bd52a399aa6d82b50f5ff1",
         "locator": {
-          "end": 891,
+          "end": 892,
           "kind": "line_range",
-          "start": 889
+          "start": 890
         },
         "path": "mcp/tests/test-evidence-lanes.toml"
       },
@@ -132,5 +132,16 @@
       "heading": "Certification",
       "kind": "anchor"
     }
-  ]
+  ],
+  "writer": {
+    "at": "2026-12-01T14:46:34+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261130-FEA-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "86a5a3a0-b176-407a-ad18-94a22d4aedee",
+    "task": "261130-FEA"
+  }
 }

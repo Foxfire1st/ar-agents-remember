@@ -8361,7 +8361,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e847930d44b35a21df3ab12eb97a23fce9ee5561",
+            "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
             "content": "sha256:d41c05d82a3804981d9934e356afa6fde2ce13dae7cad4e754e1cdec73da5925",
             "locator": {
               "kind": "symbol",
@@ -8707,12 +8707,12 @@
       ]
     },
     "522": {
-      "note": "Complete whole-file dependent version tokens are compared using exact confirmation and selected-tree project versions; unchanged other bytes and prefix identity are preserved, without claiming semantic package ownership for identical dependency tokens. [522]",
+      "note": "Complete whole-file dependent version tokens are compared using exact confirmation and selected-tree project versions; unchanged other bytes and prefix identity are preserved, without claiming semantic package ownership for identical dependency tokens.",
       "targets": [
         {
           "anchor": {
-            "blob": "e847930d44b35a21df3ab12eb97a23fce9ee5561",
-            "content": "sha256:cb767f23b97066600ba90a0dad41990438e0623df4144661f021b9bf32cce131",
+            "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
+            "content": "sha256:d44f3e4a9332580dccdf6b54a69b4ad49f469d117acf3c44a016018f4173643b",
             "locator": {
               "kind": "file"
             },

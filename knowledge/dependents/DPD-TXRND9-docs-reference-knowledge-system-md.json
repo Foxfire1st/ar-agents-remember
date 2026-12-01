@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "9be0627d0d308558ad57dd5a3ed88da8e014ff41",
-    "commit": "36aaf9900518e572e63d47a42cb2e659dba4d9e8",
+    "codeTree": "fe2aa3fdbb5c206306e80a63a1da4b47c3c50d26",
+    "commit": "aa89d976734d177f8048b98b8bdbf73a008d4de2",
     "role": "curator",
-    "statement": "Re-confirmed docs/reference/knowledge-system.md at the L21 re-synced pair (code 9be0627d on 36aaf990): its parse-store, blob-path-record-model, byte-bound, miss, reported-hits and reviewed-content claims still match the knowledge modules, and its language_catalog.lock.json link moved with L13's tree-sitter catalog refresh; the briefs-section gap recorded in WKN-97CD8S still stands.",
-    "task": "261125-DEP-L21",
+    "statement": "docs/reference/knowledge-system.md holds unchanged at synced candidate tree fe2aa3fd: marks.py reuses OpenedCodeTree, adds per-call lazy caching, pre-filters scopes, and skips compact moving-commit walks with 100% behavioral parity, leaving knowledge.py::_observe_source and all documented knowledge-system rules true.",
+    "task": "261130-FEA-L2",
     "uncommitted": true
   },
   "document": "docs/reference/knowledge-system.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 22,
+  "revision": 23,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -128,7 +128,7 @@
     },
     {
       "anchor": {
-        "blob": "f79576b70d994ff24cf78b1e132e64325dc9b123",
+        "blob": "bd8c5abf70114ad970ce567d8119f171d9b510c9",
         "content": "sha256:2ec8f3f4402f70629ceaa69f1c75b3d6d19beac1cb187289d850ab77a39851e3",
         "locator": {
           "kind": "symbol",
@@ -242,7 +242,7 @@
       "path": "skills/l-01-agent-lifecycles/templates/curator-handoff-ingestion.md"
     },
     {
-      "blob": "de70b768c3bed726da2c150d484c96d50649b388",
+      "blob": "549b8fb8bb147059d17a2589e49896c7cefad317",
       "kind": "file",
       "path": "skills/l-01-agent-lifecycles/reference/knowledge/serving-build.md"
     },
@@ -257,7 +257,7 @@
       "path": "mcp/src/agents_remember/application/knowledge_reader/weakness_closure.py"
     },
     {
-      "blob": "e847930d44b35a21df3ab12eb97a23fce9ee5561",
+      "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_reader/marks.py"
     },
@@ -276,6 +276,7 @@
         },
         "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
       },
+      "heading": "Derived index and reads",
       "kind": "anchor"
     },
     {
@@ -288,6 +289,7 @@
         },
         "path": "mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence_binding.py"
       },
+      "heading": "Worklist, validator and gate",
       "kind": "anchor"
     },
     {
@@ -390,7 +392,7 @@
       "path": "mcp/src/agents_remember/application/knowledge_gate/document_staleness.py"
     },
     {
-      "blob": "ec62aaa3f6ed28b2cc9fb1ebbe9fbfad4cf1a690",
+      "blob": "ce880c37f7f779c36a9be9aff41640f801e5e359",
       "kind": "file",
       "path": "mcp/src/agents_remember/package_data/citations/language_catalog.lock.json"
     },

@@ -3,7 +3,61 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "26b013d8ff23b788a244e3b9d77426404ca60241",
+        "blob": "9c69ff80b63175222a7347bf5c1cdd386db37791",
+        "content": "sha256:e382e419e5d6a949a0112a6e5c65122f57c6578c8ca24fd0d06a582c25ccb854",
+        "locator": {
+          "kind": "symbol",
+          "name": "_scope_weaknesses"
+        }
+      },
+      "id": "RLZ-B4ZYRV",
+      "invariant": "INV-SDDMXE",
+      "origin": {
+        "handoffEntry": "FEA-R02@v1 item 4",
+        "leaf": "261130-FEA-L2"
+      },
+      "rationale": "Passes the resolved scope paths into the weakness pre-filter when no folder scopes the read.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "9c69ff80b63175222a7347bf5c1cdd386db37791",
+        "content": "sha256:4df747760c168c6ace3abf9072de7c61249b76c7dc3e76fcbbb938b94577ae73",
+        "locator": {
+          "kind": "symbol",
+          "name": "_scope_dependents"
+        }
+      },
+      "id": "RLZ-MNSV6V",
+      "invariant": "INV-DGH0R7",
+      "origin": {
+        "handoffEntry": "FEA-R02@v1 item 5",
+        "leaf": "261130-FEA-L2"
+      },
+      "rationale": "Asks for the compact dependent projection without moving-commit history walks.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "9c69ff80b63175222a7347bf5c1cdd386db37791",
+        "content": "sha256:4df747760c168c6ace3abf9072de7c61249b76c7dc3e76fcbbb938b94577ae73",
+        "locator": {
+          "kind": "symbol",
+          "name": "_scope_dependents"
+        }
+      },
+      "id": "RLZ-QNJYSX",
+      "invariant": "INV-SDDMXE",
+      "origin": {
+        "handoffEntry": "FEA-R02@v1 item 4",
+        "leaf": "261130-FEA-L2"
+      },
+      "rationale": "Calls one filtered dependent_list and returns an empty list before any evaluation when both scopes are empty.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "9c69ff80b63175222a7347bf5c1cdd386db37791",
         "content": "sha256:cd6107dd343f95f106274cc0aaa1d2e1270554b35efed79c54d389729df93d05",
         "locator": {
           "kind": "symbol",
@@ -26,7 +80,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "26b013d8ff23b788a244e3b9d77426404ca60241",
+            "blob": "9c69ff80b63175222a7347bf5c1cdd386db37791",
             "content": "sha256:cd6107dd343f95f106274cc0aaa1d2e1270554b35efed79c54d389729df93d05",
             "locator": {
               "kind": "symbol",
@@ -42,7 +96,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "26b013d8ff23b788a244e3b9d77426404ca60241",
+            "blob": "9c69ff80b63175222a7347bf5c1cdd386db37791",
             "content": "sha256:d21d2654cbbd05ce5a0759913db760bad98d760cfbc31b120d52722af900f990",
             "locator": {
               "kind": "symbol",
@@ -58,7 +112,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "26b013d8ff23b788a244e3b9d77426404ca60241",
+            "blob": "9c69ff80b63175222a7347bf5c1cdd386db37791",
             "content": "sha256:5807fa3569225af0fb6ad2e3f05c2499de1cd21f19ff343be4f1814a4725125a",
             "locator": {
               "kind": "symbol",
@@ -70,15 +124,31 @@
       ]
     },
     "4": {
-      "note": "`_scope_dependents` gathers file-matched and invariant-standing dependents and projects them via `compact_dependent_rows`.",
+      "note": "`_scope_dependents` guards an empty scope, runs one union-filtered `dependent_list` call with `include_moving_commit=False`, and projects rows via `compact_dependent_rows`.",
       "targets": [
         {
           "anchor": {
-            "blob": "26b013d8ff23b788a244e3b9d77426404ca60241",
-            "content": "sha256:a8ce7fab4d1e75b5ccd557fb9d7c4cd2e15638f587bc0fb86325745789312c48",
+            "blob": "9c69ff80b63175222a7347bf5c1cdd386db37791",
+            "content": "sha256:4df747760c168c6ace3abf9072de7c61249b76c7dc3e76fcbbb938b94577ae73",
             "locator": {
               "kind": "symbol",
               "name": "_scope_dependents"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "`_scope_weaknesses` pre-filters open weaknesses by `scope_set` through `WeaknessRead(paths=...)` when `folder` is `None`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9c69ff80b63175222a7347bf5c1cdd386db37791",
+            "content": "sha256:e382e419e5d6a949a0112a6e5c65122f57c6578c8ca24fd0d06a582c25ccb854",
+            "locator": {
+              "kind": "symbol",
+              "name": "_scope_weaknesses"
             }
           },
           "kind": "code"
