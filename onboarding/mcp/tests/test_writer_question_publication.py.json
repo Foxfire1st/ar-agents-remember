@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "1aa13ba8dac0b381c2d832f0761d775cc5b2afcd",
+        "blob": "cd756dbe77fa919fb23997f8ccf019aa22819e7d",
         "content": "sha256:6b3bf10f5bc9776e8f17e1e9fd307aebcd91874548cc9cbafb2a604587973489",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,24 @@
     },
     {
       "anchor": {
-        "blob": "1aa13ba8dac0b381c2d832f0761d775cc5b2afcd",
+        "blob": "cd756dbe77fa919fb23997f8ccf019aa22819e7d",
+        "content": "sha256:fd9bb10066447e6451931f890d7c78d1e338e7b22009c7037c9978af708d8678",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_second_process_waits_through_first_process_rollback_then_publishes"
+        }
+      },
+      "facet": "Two forked processes on one task repository: B is refused A's flock from the other process and waits through A's failing copy refresh and rollback, reads the restored question list on entry and then publishes its question; A's nested publication in the same call refuses with task-document-publication-in-progress without entering a second transaction or changing the file, and A's publication-active token is reset afterwards.",
+      "id": "PRF-HQ97DG",
+      "invariant": "INV-X485SP",
+      "origin": {
+        "handoffEntry": "BUG-R72@v1 amendment 3 item 2 / X485SP",
+        "leaf": "261112-BUG-L69"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "cd756dbe77fa919fb23997f8ccf019aa22819e7d",
         "content": "sha256:9b6d5b7b337967617ca2ffa54d5cdcdc4183676b01a3d7de4f039d1925a29c96",
         "locator": {
           "kind": "symbol",
@@ -37,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "1aa13ba8dac0b381c2d832f0761d775cc5b2afcd",
+        "blob": "cd756dbe77fa919fb23997f8ccf019aa22819e7d",
         "content": "sha256:f271f7b3ab32895749a62c562717c8fe88f74c86d8b11583e7b22db1a9dbae40",
         "locator": {
           "kind": "symbol",
@@ -54,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "1aa13ba8dac0b381c2d832f0761d775cc5b2afcd",
+        "blob": "cd756dbe77fa919fb23997f8ccf019aa22819e7d",
         "content": "sha256:c021147776d8b50d43c43156f342b747f1f420241fb8dadcf840f481a84c17c9",
         "locator": {
           "kind": "symbol",
@@ -71,7 +88,7 @@
     },
     {
       "anchor": {
-        "blob": "1aa13ba8dac0b381c2d832f0761d775cc5b2afcd",
+        "blob": "cd756dbe77fa919fb23997f8ccf019aa22819e7d",
         "content": "sha256:0d82e9b03df3fb09289214a4f971a9ae766f9127ceab200787d1cc830eb31011",
         "locator": {
           "kind": "symbol",
@@ -94,7 +111,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1aa13ba8dac0b381c2d832f0761d775cc5b2afcd",
+            "blob": "cd756dbe77fa919fb23997f8ccf019aa22819e7d",
             "content": "sha256:f43842e42353be2c11c0b87901c224902054e2c0c9fdb885a20a07ca86ed58e9",
             "locator": {
               "kind": "symbol",
@@ -110,11 +127,43 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1aa13ba8dac0b381c2d832f0761d775cc5b2afcd",
+            "blob": "cd756dbe77fa919fb23997f8ccf019aa22819e7d",
             "content": "sha256:0d82e9b03df3fb09289214a4f971a9ae766f9127ceab200787d1cc830eb31011",
             "locator": {
               "kind": "symbol",
               "name": "test_loaded_settings_root_mismatch_refuses_raise_before_publication"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "Two forked processes on one task repository: B is excluded by A's lock, waits through A's failed refresh and rollback, reads the restored list and publishes; A's nested call refuses without a second transaction, and its token is reset.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "cd756dbe77fa919fb23997f8ccf019aa22819e7d",
+            "content": "sha256:fd9bb10066447e6451931f890d7c78d1e338e7b22009c7037c9978af708d8678",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_second_process_waits_through_first_process_rollback_then_publishes"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "The shared state of the two forked writers and the outcome files they leave.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "cd756dbe77fa919fb23997f8ccf019aa22819e7d",
+            "content": "sha256:c247a4d96810feeafc1c93e89eb62e040742ec0e38f5b71152e1673c0ad2c7f5",
+            "locator": {
+              "kind": "symbol",
+              "name": "_TwoProcessRun"
             }
           },
           "kind": "test"

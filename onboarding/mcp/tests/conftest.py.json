@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "7ba541e5fe2cce94d7fe7f45722aae6c0d3a0235",
+        "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
         "content": "sha256:9392681c953bac42fb44df39ae54c2d270371e4c328bd0e11e72a82af6da35ce",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "7ba541e5fe2cce94d7fe7f45722aae6c0d3a0235",
+        "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
         "content": "sha256:4b6630a829f00cbb2d79a4f1bc91f9eb2e61a56a77f4d933ecca34d89a3f6b9e",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "7ba541e5fe2cce94d7fe7f45722aae6c0d3a0235",
+        "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
         "content": "sha256:ee6f124a8665b090980a38b3f49843e9c37801611b7796d966354ab4af3e7119",
         "locator": {
           "kind": "symbol",
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "7ba541e5fe2cce94d7fe7f45722aae6c0d3a0235",
+        "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
         "content": "sha256:35e7bfcccbd13acb41a5a0e20411fa30d33a1be6e48f139eb3b2444702f31788",
         "locator": {
           "end": 57,
@@ -76,7 +76,7 @@
     },
     {
       "anchor": {
-        "blob": "7ba541e5fe2cce94d7fe7f45722aae6c0d3a0235",
+        "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
         "content": "sha256:1f78339b267dbf512433fc26e76bff3fb8440b7fbf624613bc473f67f87aaac5",
         "locator": {
           "kind": "symbol",
@@ -94,7 +94,7 @@
     },
     {
       "anchor": {
-        "blob": "7ba541e5fe2cce94d7fe7f45722aae6c0d3a0235",
+        "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
         "content": "sha256:768050c6c8a24d732cfd082b924de6d7c3d96a4f34448d9af26a57f5cf809123",
         "locator": {
           "kind": "symbol",
@@ -112,8 +112,8 @@
     },
     {
       "anchor": {
-        "blob": "7ba541e5fe2cce94d7fe7f45722aae6c0d3a0235",
-        "content": "sha256:0f5fc198b9ac48324950797aaeb825ff87e925f2bba524bba94fd9ed133067f9",
+        "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+        "content": "sha256:d114e302f55a5db6ac6c771a66752afd5e57d2f97517016636c7fe3179fac673",
         "locator": {
           "kind": "file"
         }
@@ -129,7 +129,25 @@
     },
     {
       "anchor": {
-        "blob": "7ba541e5fe2cce94d7fe7f45722aae6c0d3a0235",
+        "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+        "content": "sha256:4bb8964a6358c7b79f7a90de9993444f1f71565c51c227c9f492d2636be0d94b",
+        "locator": {
+          "kind": "symbol",
+          "name": "_strip_inherited_service_inputs"
+        }
+      },
+      "id": "RLZ-P4FHCT",
+      "invariant": "INV-121Q7W",
+      "origin": {
+        "handoffEntry": "L69-I2-C1-F1-live-opt-in",
+        "leaf": "261112-BUG-L69"
+      },
+      "rationale": "Removes inherited live opt-ins and credentials, AR_LIVE_PASEO_HOST among them, from the process environment at import, before any test is collected.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
         "content": "sha256:99469b50542a8925d77a5c8fa5db018ef021fcd6ca7c78de086f498b252fddbb",
         "locator": {
           "kind": "symbol",
@@ -147,7 +165,7 @@
     },
     {
       "anchor": {
-        "blob": "7ba541e5fe2cce94d7fe7f45722aae6c0d3a0235",
+        "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
         "content": "sha256:7716b0fc6f4492586181089d9da952259b1b4a1e6e0d7c8925f4f1b4ea477114",
         "locator": {
           "kind": "symbol",
@@ -162,6 +180,24 @@
       },
       "rationale": "The first read of the lane manifest in a test run raises a pytest usage error with the text of unreadable_catalog when the manifest cannot be read or parsed, so a test run shows the sentence and not a bare parser error.",
       "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+        "content": "sha256:c7d8f4406fe2def04179681a7b2c0b664152b3997d29df933bea8e870028838c",
+        "locator": {
+          "kind": "symbol",
+          "name": "pytest_addoption"
+        }
+      },
+      "id": "RLZ-VY03TT",
+      "invariant": "INV-121Q7W",
+      "origin": {
+        "handoffEntry": "L69-I2-C1-F1-live-opt-in",
+        "leaf": "261112-BUG-L69"
+      },
+      "rationale": "Registers --live-paseo-host, the command-line option that is the live-host lane's only opt-in.",
+      "role": "support"
     }
   ],
   "references": {
@@ -170,7 +206,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7ba541e5fe2cce94d7fe7f45722aae6c0d3a0235",
+            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
             "content": "sha256:2729620b8d53ef465294050c5f2e38382ba11614eaa743e3243a0a4c5a399262",
             "locator": {
               "kind": "symbol",
@@ -186,7 +222,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7ba541e5fe2cce94d7fe7f45722aae6c0d3a0235",
+            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
             "content": "sha256:2a2b5e86e74073160c61db344a3d6b0f2454bc3d75b3c4a3b47bf58000aeb26a",
             "locator": {
               "kind": "symbol",
@@ -202,7 +238,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7ba541e5fe2cce94d7fe7f45722aae6c0d3a0235",
+            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
             "content": "sha256:7716b0fc6f4492586181089d9da952259b1b4a1e6e0d7c8925f4f1b4ea477114",
             "locator": {
               "kind": "symbol",
@@ -235,7 +271,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7ba541e5fe2cce94d7fe7f45722aae6c0d3a0235",
+            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
             "content": "sha256:7716b0fc6f4492586181089d9da952259b1b4a1e6e0d7c8925f4f1b4ea477114",
             "locator": {
               "kind": "symbol",
@@ -251,7 +287,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7ba541e5fe2cce94d7fe7f45722aae6c0d3a0235",
+            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
             "content": "sha256:ae9093134d130c34a20652295246a8e21d03f68ed038e18dbad4769c68c37f9c",
             "locator": {
               "kind": "symbol",
@@ -267,7 +303,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7ba541e5fe2cce94d7fe7f45722aae6c0d3a0235",
+            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
             "content": "sha256:4b6630a829f00cbb2d79a4f1bc91f9eb2e61a56a77f4d933ecca34d89a3f6b9e",
             "locator": {
               "kind": "symbol",
@@ -283,12 +319,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7ba541e5fe2cce94d7fe7f45722aae6c0d3a0235",
-            "content": "sha256:adfc75bb3ddba3335d3a211dfe786dcbc27eaf6ca20cbf3a299b73a8b39a6269",
+            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+            "content": "sha256:4bb8964a6358c7b79f7a90de9993444f1f71565c51c227c9f492d2636be0d94b",
             "locator": {
-              "end": 94,
+              "end": 128,
               "kind": "line_range",
-              "start": 69
+              "start": 102
             }
           },
           "kind": "test"
@@ -300,7 +336,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7ba541e5fe2cce94d7fe7f45722aae6c0d3a0235",
+            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
             "content": "sha256:dfabba512af7646f9d773a90070b856af5e42bc9ca7e18086ff0d8779bc7e0a6",
             "locator": {
               "kind": "symbol",
@@ -311,12 +347,12 @@
         },
         {
           "anchor": {
-            "blob": "7ba541e5fe2cce94d7fe7f45722aae6c0d3a0235",
+            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
             "content": "sha256:391cc45c96b7bb40508304b19bb04bb2d83d754495553bf7bad0b91a75381362",
             "locator": {
-              "end": 335,
+              "end": 383,
               "kind": "line_range",
-              "start": 303
+              "start": 351
             }
           },
           "kind": "test"
@@ -328,8 +364,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7ba541e5fe2cce94d7fe7f45722aae6c0d3a0235",
-            "content": "sha256:b156dc6e6a844b2bef08609b65004b03cd8df71ad64f0f57aa27b4fbd77ba266",
+            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+            "content": "sha256:c7d8f4406fe2def04179681a7b2c0b664152b3997d29df933bea8e870028838c",
             "locator": {
               "kind": "symbol",
               "name": "pytest_addoption"
@@ -340,16 +376,48 @@
       ]
     },
     "20": {
-      "note": "Per-process fixture isolation, subprocess exception and coordination-root ownership at teardown. \\[20]",
+      "note": "Per-process fixture isolation, subprocess exception and coordination-root ownership at teardown.",
       "targets": [
         {
           "anchor": {
-            "blob": "7ba541e5fe2cce94d7fe7f45722aae6c0d3a0235",
+            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
             "content": "sha256:708eaa66fe096f688ed9fc5a9d65c2668880443e6308491fbe232d419bf522a0",
             "locator": {
-              "end": 172,
+              "end": 215,
               "kind": "line_range",
-              "start": 115
+              "start": 158
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "21": {
+      "note": "The live-host lane's opt-in is a registered command-line option.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+            "content": "sha256:c7d8f4406fe2def04179681a7b2c0b664152b3997d29df933bea8e870028838c",
+            "locator": {
+              "kind": "symbol",
+              "name": "pytest_addoption"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "22": {
+      "note": "The harness and cloud credentials the suffix rule misses, each removed by name.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+            "content": "sha256:7171243a6f2ffe461142bb7aa1384a6d7b4f1fac76d551b8dd9b7086496eed1e",
+            "locator": {
+              "kind": "symbol",
+              "name": "_HARNESS_CREDENTIALS"
             }
           },
           "kind": "test"
@@ -361,7 +429,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7ba541e5fe2cce94d7fe7f45722aae6c0d3a0235",
+            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
             "content": "sha256:f6cfa9c9114bb478696ea6932cf4cc88bd4f0ab3ab9a872d03ec0f6d0c2f4b3b",
             "locator": {
               "kind": "symbol",
@@ -377,7 +445,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7ba541e5fe2cce94d7fe7f45722aae6c0d3a0235",
+            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
             "content": "sha256:c5fd6518a2d5c334ecfc5e958e96bcde80ed2de7f5faca4a6c7538b5a3f98184",
             "locator": {
               "kind": "symbol",
@@ -393,7 +461,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7ba541e5fe2cce94d7fe7f45722aae6c0d3a0235",
+            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
             "content": "sha256:481fdab23f82ab9d11b96075a52668351ba4183e9b0124f8b6983da051ee5460",
             "locator": {
               "kind": "symbol",
@@ -409,12 +477,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7ba541e5fe2cce94d7fe7f45722aae6c0d3a0235",
+            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
             "content": "sha256:4b6630a829f00cbb2d79a4f1bc91f9eb2e61a56a77f4d933ecca34d89a3f6b9e",
             "locator": {
-              "end": 364,
+              "end": 412,
               "kind": "line_range",
-              "start": 351
+              "start": 399
             }
           },
           "kind": "test"
@@ -426,7 +494,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7ba541e5fe2cce94d7fe7f45722aae6c0d3a0235",
+            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
             "content": "sha256:1ec101db41c1ed8275c9f7d87ff545f27c3d845711c5fe2d43e5dd8dbfbeb08c",
             "locator": {
               "end": 60,
@@ -439,16 +507,15 @@
       ]
     },
     "9": {
-      "note": "The removal of inherited opt-ins and credentials.",
+      "note": "The removal of inherited opt-ins and credentials, including the live-host opt-in `AR_LIVE_PASEO_HOST`, by one function over any mutable mapping, applied to the process environment at import.",
       "targets": [
         {
           "anchor": {
-            "blob": "7ba541e5fe2cce94d7fe7f45722aae6c0d3a0235",
-            "content": "sha256:061a6b2181444b485651691474040eb265ec5737770be8a1a2149a5967eb2417",
+            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+            "content": "sha256:4bb8964a6358c7b79f7a90de9993444f1f71565c51c227c9f492d2636be0d94b",
             "locator": {
-              "end": 88,
-              "kind": "line_range",
-              "start": 68
+              "kind": "symbol",
+              "name": "_strip_inherited_service_inputs"
             }
           },
           "kind": "test"

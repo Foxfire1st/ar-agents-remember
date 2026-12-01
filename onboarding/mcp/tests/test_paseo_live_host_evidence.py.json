@@ -1,0 +1,159 @@
+{
+  "path": "mcp/tests/test_paseo_live_host_evidence.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "e37829bb78fc345f946692a116139d8ba313f970",
+        "content": "sha256:80d5f174a3d7449a26f755691b995293d88a0dfa57b11b905ea2beed70431b88",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_cancel_of_a_seat_the_host_does_not_have_is_request_uncertain"
+        }
+      },
+      "facet": "On Paseo 0.16.2, cancelling an agent id the host does not have answers the exact pair with turnStopped false and requestUncertain true.",
+      "id": "PRF-8X17V0",
+      "invariant": "INV-VCAQVB",
+      "origin": {
+        "handoffEntry": "BUG-R72@v1 amendment 3 item 2 / VCAQVB",
+        "leaf": "261112-BUG-L69"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "e37829bb78fc345f946692a116139d8ba313f970",
+        "content": "sha256:2c5efb0ffe316eb607eec6afb22cfaabbfa81588aef66d1708a0a9c4ce11d833",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_cancel_stops_the_exact_running_request_and_returns_the_host_after_state"
+        }
+      },
+      "facet": "On Paseo 0.16.2 with a running Claude turn inside a long tool call: PaseoExplainerHost.cancel returns the exact agent and request pair with requestUncertain false and the host's unarchived after-state, the turn stops well before its tool would have ended, and the seat keeps its id, provider, model, thinking option, title, labels, workspace and folder.",
+      "id": "PRF-JMFKXB",
+      "invariant": "INV-VCAQVB",
+      "origin": {
+        "handoffEntry": "BUG-R72@v1 amendment 3 item 2 / VCAQVB",
+        "leaf": "261112-BUG-L69"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "e37829bb78fc345f946692a116139d8ba313f970",
+        "content": "sha256:3914a380d163f899991a4be3dbe3a1e50a6b390398c300ad108cf9e099756446",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_hand_off_turn_is_read_through_refetch_and_a_later_turn_keeps_its_own_rows"
+        }
+      },
+      "facet": "On Paseo 0.16.2 with the packaged plugin loaded and real model turns: a worker turn whose only tool call is role_message is read through refetch and recorded left-alone with reason hand-off, and the same worker's next turn without a hand-off is recorded seat-message with reason no hand-off, so the rows keep their own turn id and the earlier hand-off does not answer for the later turn.",
+      "id": "PRF-VJ7R7A",
+      "invariant": "INV-HERZ7X",
+      "origin": {
+        "handoffEntry": "BUG-R72@v1 amendment 3 item 2 / HERZ7X",
+        "leaf": "261112-BUG-L69"
+      }
+    }
+  ],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "e37829bb78fc345f946692a116139d8ba313f970",
+        "content": "sha256:7b8c9ee645f6fa6304b2d1e0e4a172355bfae131ff10f707cfde753ae8eb3525",
+        "locator": {
+          "kind": "symbol",
+          "name": "world"
+        }
+      },
+      "id": "RLZ-HPWJ7H",
+      "invariant": "INV-121Q7W",
+      "origin": {
+        "handoffEntry": "L69-I2-C1-F1-live-opt-in",
+        "leaf": "261112-BUG-L69"
+      },
+      "rationale": "The module fixture calls require_live_opt_in before it opens, provisions or copies anything, so no live case starts a host without the option.",
+      "role": "support"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "The hand-off turn read through refetch and the later silent turn with its own rows.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e37829bb78fc345f946692a116139d8ba313f970",
+            "content": "sha256:3914a380d163f899991a4be3dbe3a1e50a6b390398c300ad108cf9e099756446",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_hand_off_turn_is_read_through_refetch_and_a_later_turn_keeps_its_own_rows"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "The cancel of a running Claude turn: exact pair, host after-state, early stop and kept launch choices.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e37829bb78fc345f946692a116139d8ba313f970",
+            "content": "sha256:2c5efb0ffe316eb607eec6afb22cfaabbfa81588aef66d1708a0a9c4ce11d833",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_cancel_stops_the_exact_running_request_and_returns_the_host_after_state"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "The cancel of a seat the host does not have.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e37829bb78fc345f946692a116139d8ba313f970",
+            "content": "sha256:80d5f174a3d7449a26f755691b995293d88a0dfa57b11b905ea2beed70431b88",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_cancel_of_a_seat_the_host_does_not_have_is_request_uncertain"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "One world per module, built only after the opt-in check and always stopped.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e37829bb78fc345f946692a116139d8ba313f970",
+            "content": "sha256:7b8c9ee645f6fa6304b2d1e0e4a172355bfae131ff10f707cfde753ae8eb3525",
+            "locator": {
+              "kind": "symbol",
+              "name": "world"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "5": {
+      "note": "The module carries the integration marker itself.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e37829bb78fc345f946692a116139d8ba313f970",
+            "content": "sha256:a489b1720e3bcf62ff7720724b4568ee454df671d6c80b3782c66f9732fd7b99",
+            "locator": {
+              "kind": "symbol",
+              "name": "pytestmark"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}
