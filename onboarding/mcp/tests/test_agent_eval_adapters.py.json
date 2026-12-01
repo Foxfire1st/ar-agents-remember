@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "fd31649de774f5e9402709806dc805c1abf5b852",
+        "blob": "19c579cbef6b5fb84210ba025e5a6bfd266c2161",
         "content": "sha256:9875907d0f01e9b4dfa42719a23592176e704cf1f4419ad701aa08542e51756a",
         "locator": {
           "kind": "symbol",
@@ -22,8 +22,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "fd31649de774f5e9402709806dc805c1abf5b852",
-        "content": "sha256:16dd98763251893d17c7ddc8d968757952e0cbdbb873a8561683c6172eeba301",
+        "blob": "19c579cbef6b5fb84210ba025e5a6bfd266c2161",
+        "content": "sha256:e25abd78e810e77a79d62383e977509b30ba2452bc2209742d9346d9291880e7",
         "locator": {
           "kind": "file"
         }
@@ -44,8 +44,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fd31649de774f5e9402709806dc805c1abf5b852",
-            "content": "sha256:16dd98763251893d17c7ddc8d968757952e0cbdbb873a8561683c6172eeba301",
+            "blob": "19c579cbef6b5fb84210ba025e5a6bfd266c2161",
+            "content": "sha256:e25abd78e810e77a79d62383e977509b30ba2452bc2209742d9346d9291880e7",
             "locator": {
               "kind": "file"
             }
@@ -59,7 +59,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fd31649de774f5e9402709806dc805c1abf5b852",
+            "blob": "19c579cbef6b5fb84210ba025e5a6bfd266c2161",
             "content": "sha256:b5fe6d8cb40ab73046b176ef848d4a370f85309e08b37b80bf01958debf1b49a",
             "locator": {
               "kind": "symbol",

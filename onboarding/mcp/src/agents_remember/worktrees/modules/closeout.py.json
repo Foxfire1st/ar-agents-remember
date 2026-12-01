@@ -959,12 +959,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0f06668f2c9a22f3921a749b5d11880fdbdf3118",
+            "blob": "e496667bc8c44cc62fe612d6ec8962b452bb0545",
             "content": "sha256:e7cc96f6a9d23307b431e91d1c33fd9e215b3cd906dbae97bd13762e2abc7674",
             "locator": {
-              "end": 1187,
+              "end": 1205,
               "kind": "line_range",
-              "start": 1136
+              "start": 1154
             },
             "path": "mcp/src/agents_remember/application/tool_answer_log.py"
           },
@@ -1151,7 +1151,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4dd235726b77709906f96a7bc0acb352398167b3",
+            "blob": "2b717e23df336f521477cfe6e2a022437210735c",
             "content": "sha256:19edd83cd339ae79dfda59760f928474d121cbe02b9ff9e75180dec801e67a6b",
             "locator": {
               "kind": "symbol",
@@ -1185,27 +1185,26 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4dd235726b77709906f96a7bc0acb352398167b3",
-            "content": "sha256:d9fc278e8180e73d2d1603f3a3af0f702c03c9035b6b3bfbc72765f2058bec4b",
+            "blob": "57beb379563436d5f4e8097507c912b3da6e7723",
+            "content": "sha256:b8a8778d3caef432665c4a0fb070d7b24f84bce5c07f21d24a998b6614dab78b",
             "locator": {
-              "end": 79,
-              "kind": "line_range",
-              "start": 78
+              "kind": "symbol",
+              "name": "_worktree_closeout"
             },
-            "path": "mcp/src/agents_remember/worktrees/modules/args.py"
+            "path": "mcp/src/agents_remember/application/worktree_tools.py"
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "68d93ce2c9d614ee8de561c18def9f4a61b797b2",
-            "content": "sha256:37ef2749cdb38c04077c62e1ed5b5ce8b3386a326765f2949c22a18c778792fd",
+            "blob": "2b717e23df336f521477cfe6e2a022437210735c",
+            "content": "sha256:5bb0507ef5963e3b3d1a182caa88771e6d181d6679dbedd81c79d5453fa3302a",
             "locator": {
-              "end": 848,
+              "end": 81,
               "kind": "line_range",
-              "start": 840
+              "start": 80
             },
-            "path": "mcp/src/agents_remember/application/worktree_tools.py"
+            "path": "mcp/src/agents_remember/worktrees/modules/args.py"
           },
           "kind": "code"
         }

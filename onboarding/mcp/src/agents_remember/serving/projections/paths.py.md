@@ -66,5 +66,4 @@ between the two sides (North-Star #5).
 - The serving module separately defines observer_logs_root, observer_root and drift_snapshot_dir; its single-owner docstring is not an importer inventory. [9]
 
 - The application startup writer installs workspace-river ToolEventWriter, using observer_root imported from the observer facade rather than this serving module.  Anchor: startup import and writer initialization [1]
-
 - `create_server` invokes the application startup owner; it does not install an ambient lifecycle. [6]

@@ -25,6 +25,8 @@ Memory curation review requires a full `memory_quality_check` (blocking on Curat
 
 The Reviewer opens briefs (`read_ar_files`), uses one `knowledge_read view=impact` sweep over `files=[changed…]` (compact default) rather than per-file `source_context` in the code lane alongside memory-lane `dependent(staleOnly=true)` and `search`/`records` for prior findings and rule text, carries the exact inline complete-diff rule (`inspect all changed/unattributed files`), checks card dates against commits, and preserves Curator producer fields.
 
+The first message emits no slash-adjacent action token that an automated extractor could read as an absolute path; the Reviewer/review wire prefix sits at 3,000 of 3,000 tokens, so later Reviewer prose must reclaim a token rather than raise the ceiling.
+
 ### Bound native review intake
 
 Review only the owner’s explicit assignment. Edit via `task_doc` and write reports under `notes/reports/` (AR tool server binding to `agents-remember-task` is declared once in `core/every-role.md`). Read only the documents required by the assigned seam and write only contained task-local report artifacts. Missing fields/capabilities are reported gaps, not permission to switch AR servers or retrieve unscoped material.

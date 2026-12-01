@@ -44,7 +44,8 @@ event had been written even when the write is counted as dropped.
 
 `complete_tool_response` finalizes through the answer choke (`models/tools/tool_answer`): the
 envelope count fields are stripped, over-bound answers leave as the measured short form, and the
-whole result is filed beside the daily log when detail recording succeeds. The guard uses the tool name and outcome to select approved typed fields from the validated whole result when cutting an over-bound answer. `_write_delivered_line` re-runs the guard after every
+whole result is filed beside the daily log when detail recording succeeds. It hands the call's
+collected phase rows to the record the daily log writes; the inline answer gains no phase field. The guard uses the tool name and outcome to select approved typed fields from the validated whole result when cutting an over-bound answer. `_write_delivered_line` re-runs the guard after every
 late line failure and keeps the 400-token short-form target once the answer is cut, retaining the exact recorded-result location and final cut hint when mandatory content cannot fit; the observer and the log
 line count the delivered answer, and `_canonical_json` is the canonical form used for whole-result
 byte accounting. After attaching a late `logError`, the writer refits a waited reply or invokes the tool-supplied fitter when present. It then moves an existing `cut` field to the end before re-guarding; a retained mapping keeps that order, and a rebuilt short form appends its hint last.
@@ -97,3 +98,5 @@ This module defines the top-level symbols cited below; each row points at the ex
 - The finalizer classifies the log outcome and hashes the whole serialized result before logging. [10]
 
 - A tool's optional fitter sees delivery metadata before the common guard and can fit again after an initial line-write error. [11]
+
+- Completion hands the call's collected phase rows to the log record; the inline answer gains no phase field. [13]

@@ -37,7 +37,6 @@ This module declares no memory-mode field. Runtime install may retain flexible p
 ### Repo-Internal References
 
 
-- Runtime install application entry point produces the installer response payload. [1]
 
 
 
@@ -52,3 +51,5 @@ This module declares no memory-mode field. Runtime install may retain flexible p
 - The live installation response is flexible and retains reportPath and host data. [4]
 
 - The install response carries the running-server inventory and the dashboard part. [5]
+
+- Runtime install application entry point produces the installer response payload. [1]

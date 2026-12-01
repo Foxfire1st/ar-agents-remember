@@ -1,0 +1,115 @@
+{
+  "path": "mcp/src/agents_remember/package_data/canvas/explainer-browser.lock.json",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "eeccc189d70b4ce6374c0efe2f101339241c770e",
+        "content": "sha256:e9d0abe4929dd7f8f3e1daf4cfa9849887f0ddf8bfff8d1c96bbeed953e75378",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-4KCX7N",
+      "invariant": "INV-8SQBRK",
+      "origin": {
+        "handoffEntry": "DEP-R21@v1 RULE 4 — Playwright version from the dashboard lock",
+        "leaf": "261125-DEP-L22"
+      },
+      "rationale": "the generated lock carries the version the module reads and the resolved URL and integrity the fetch uses",
+      "role": "propagation-persistence"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "The generated lock carries one Playwright version, its resolved URL and integrity.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "eeccc189d70b4ce6374c0efe2f101339241c770e",
+            "content": "sha256:e9d0abe4929dd7f8f3e1daf4cfa9849887f0ddf8bfff8d1c96bbeed953e75378",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "The sync script derives it from the dashboard lock and refuses disagreement.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "1a222397a80057a1b1c739afa18c7217dc8770c8",
+            "content": "sha256:a513a96208bf2fc63d49ce7b020ea208f3f31ab22ae4ddeb2d202f4a78f8d2bc",
+            "locator": {
+              "kind": "symbol",
+              "name": "generated_document"
+            },
+            "path": "scripts/sync-playwright-version.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "a1f844411cd64fa0e458f4c0fb1954053c26e864",
+            "content": "sha256:7589633a652815075ff00158c94134a4736f1f11e6e248639a80edeada99f04c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/package-lock.json"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "The module reads the version and carries no literal.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "20078f241e9ec6ea02bb21b906856194ebd021cd",
+            "content": "sha256:f84e5d2aad249dc83a6caf432aa0ff845156b2a506de4fefe64ce93cc4b95d7a",
+            "locator": {
+              "kind": "symbol",
+              "name": "PLAYWRIGHT_VERSION"
+            },
+            "path": "mcp/src/agents_remember/canvas/explainer_browser.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "The fast hook and guard test fail on a stale copy.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c945c8986765eafcfc1bac4ad827601f038a2673",
+            "content": "sha256:f9f15d84b02029c4b9fd96eabfb9ed08d02d6a78c7c73da09a64b4f8c7ea4a65",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_every_playwright_carrier_uses_the_locked_build"
+            },
+            "path": "mcp/tests/test_agents_remember_quality.py"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "83630576dc31af97ed2ad92b73336ea24b484717",
+            "content": "sha256:29935965fe7cb8aeeb45d80156c3abb2dc2597082d66f14064f81085bc69db50",
+            "locator": {
+              "end": 214,
+              "kind": "line_range",
+              "start": 214
+            },
+            "path": ".githooks/_gate.sh"
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

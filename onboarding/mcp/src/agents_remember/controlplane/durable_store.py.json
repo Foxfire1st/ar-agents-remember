@@ -65,12 +65,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fae50c110f9d016eaed38b6987bfd6d75f07626a",
+            "blob": "a924a0e1b3e80c66e02f4c12438a242dd7afac16",
             "content": "sha256:4f18fcd3127a8080ff85a59c6b36a5ef0cc3d9b23a1fa5be257fa2290db07030",
             "locator": {
-              "end": 200,
+              "end": 203,
               "kind": "line_range",
-              "start": 200
+              "start": 203
             },
             "path": "mcp/src/agents_remember/serving/change_watcher.py"
           },
@@ -78,12 +78,12 @@
         },
         {
           "anchor": {
-            "blob": "fae50c110f9d016eaed38b6987bfd6d75f07626a",
+            "blob": "a924a0e1b3e80c66e02f4c12438a242dd7afac16",
             "content": "sha256:d9ef3969e16b8aae5bc6fb18d935ab09f26ece5dab35aeeb5bb1301fffc39bbb",
             "locator": {
-              "end": 407,
+              "end": 418,
               "kind": "line_range",
-              "start": 378
+              "start": 389
             },
             "path": "mcp/src/agents_remember/serving/change_watcher.py"
           },
@@ -514,7 +514,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0988ee6b13058fa73ce31467ccdca20cdecbf369",
+            "blob": "c55978d0c1f6ac3656af873596e343717d6127eb",
             "content": "sha256:e1559ace39aa897386513e4fa11b0b38b52e80867efaafdd6111e9c718955ef9",
             "locator": {
               "kind": "symbol",

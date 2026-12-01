@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "8c04ba51e28132e2c051c120ed038b9f096cb595",
-        "content": "sha256:655cc4ba48eb5762242aa346d6db16f09c04d4322e1ed58238fb02b68c04669c",
+        "blob": "3cc0eece95ee72883f240e32c025ea76312e8b6c",
+        "content": "sha256:ebfde880079a2eb660a62406561bb98a02104aa9428d556ad1cf7fbdceae3853",
         "locator": {
           "kind": "symbol",
           "name": "ensure_node"
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "8c04ba51e28132e2c051c120ed038b9f096cb595",
-        "content": "sha256:f48f4945a3e2b3d4e1f2275c8fbca5d2e148c6cf571195facba9614ff3cb2579",
+        "blob": "3cc0eece95ee72883f240e32c025ea76312e8b6c",
+        "content": "sha256:86b90e1f71a5a11e3a3fa4a4c9d3a167aab9fa750c85be46dafd15ea736a58a6",
         "locator": {
           "kind": "symbol",
           "name": "node_status"
@@ -40,15 +40,14 @@
   ],
   "references": {
     "1": {
-      "note": "The acquisition entry point with exclusion and reclamation.",
+      "note": "The acquisition entry point with exclusion and reclamation.\n\nAnchor: `ensure_node`",
       "targets": [
         {
           "anchor": {
-            "blob": "8c04ba51e28132e2c051c120ed038b9f096cb595",
-            "content": "sha256:655cc4ba48eb5762242aa346d6db16f09c04d4322e1ed58238fb02b68c04669c",
+            "blob": "3cc0eece95ee72883f240e32c025ea76312e8b6c",
+            "content": "sha256:eea388f8f1a338ae887fe700b284fb3aecb3d3b44251c694b2dde79c93394ee9",
             "locator": {
-              "kind": "symbol",
-              "name": "ensure_node"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -60,7 +59,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8c04ba51e28132e2c051c120ed038b9f096cb595",
+            "blob": "3cc0eece95ee72883f240e32c025ea76312e8b6c",
             "content": "sha256:98fc0f63acc8d0573a3fa0fa93afd658bb43c3445441814bad97d2b504ef75aa",
             "locator": {
               "kind": "symbol",
@@ -76,7 +75,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8c04ba51e28132e2c051c120ed038b9f096cb595",
+            "blob": "3cc0eece95ee72883f240e32c025ea76312e8b6c",
             "content": "sha256:4e63b4cb67fa9cfcd3b4bbe61142ccc9ca4fef25161cd196e95ebb50a143c843",
             "locator": {
               "kind": "symbol",
@@ -88,15 +87,14 @@
       ]
     },
     "4": {
-      "note": "The shared read-only Node mismatch comparison.",
+      "note": "The shared read-only Node mismatch comparison.\n\nAnchor: `node_status`",
       "targets": [
         {
           "anchor": {
-            "blob": "8c04ba51e28132e2c051c120ed038b9f096cb595",
-            "content": "sha256:f48f4945a3e2b3d4e1f2275c8fbca5d2e148c6cf571195facba9614ff3cb2579",
+            "blob": "3cc0eece95ee72883f240e32c025ea76312e8b6c",
+            "content": "sha256:eea388f8f1a338ae887fe700b284fb3aecb3d3b44251c694b2dde79c93394ee9",
             "locator": {
-              "kind": "symbol",
-              "name": "node_status"
+              "kind": "file"
             }
           },
           "kind": "code"

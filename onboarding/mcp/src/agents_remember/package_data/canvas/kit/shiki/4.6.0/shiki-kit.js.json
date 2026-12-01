@@ -1,0 +1,24 @@
+{
+  "path": "mcp/src/agents_remember/package_data/canvas/kit/shiki/4.6.0/shiki-kit.js",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "1b500f6400fe9b8ebd22a54961f37e51964f5bee",
+        "content": "sha256:1ca9dca290d3ccffaa73d2857a17913f991d9c9f25fa717c7ead45b15ed4115e",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-1KERWB",
+      "invariant": "INV-J9TQRV",
+      "origin": {
+        "handoffEntry": "DEP-R21@v1 §Vendored kit — Shiki 4.6.0 rebuilt in place",
+        "leaf": "261125-DEP-L22"
+      },
+      "rationale": "Is the rebuilt browser bundle: 686,436 bytes, digest 1ca9dca2…, byte-identical to a fresh rebuild at esbuild 0.28.2 with the manifest recipe.",
+      "role": "propagation-persistence"
+    }
+  ],
+  "references": {},
+  "schema": "ar-onboarding-file/v1"
+}

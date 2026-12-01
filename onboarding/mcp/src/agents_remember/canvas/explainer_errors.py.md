@@ -18,6 +18,7 @@ This module bounds or names; it does not serve a page, publish a revision or rea
 
 ## Evidence
 
-- ExplainerRefused is the named refusal a caller can distinguish from a fault. [1]
 
 - ExplainerStateError names a durable-state failure separately from a refusal. [2]
+
+- ExplainerRefused is the named refusal a caller can distinguish from a fault. [1]

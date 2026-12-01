@@ -23,7 +23,7 @@ Start resolves the canonical task identity and branch plan through `startup/`, a
 
 `start_task_publication.py` now owns the shared task-fact publication: start promotes planning or an admitted abandoned successor to `inProgress`, while attach binds the enclosure without promoting stage. Exact existing facts make retries no-ops; dry-run publishes nothing. Master-series activation is composed through `startup/series_contract_activation.py`, whose task/parent preflight precedes bootstrap mutation and whose admitted result publishes its native stage. A terminal task's ordinary reopen/finalize authority is not replaced by start.
 
-Sync is contract-addressed and resumable. Preview skips fetch and delegates observation without publishing activation or journal residue. Apply refreshes upstream evidence, rereads the contract, refuses a changed contract, then delegates to the ordinary or selected atomic-series transaction. The inherited conflict contract retains code/memory resolution worktrees: continue validates the staged resolution, cancel restores only pinned operation-owned heads, and conflicts are not silently aborted.
+Sync is contract-addressed and resumable. Preview skips fetch and delegates observation without publishing activation or journal residue. Apply refreshes upstream evidence, rereads the contract, refuses a changed contract, then delegates to the ordinary or selected atomic-series transaction. The inherited conflict contract retains code/memory resolution worktrees: continue validates the staged resolution, cancel restores only pinned operation-owned heads, and conflicts are not silently aborted. Each facade and transaction step reports a named progress phase, and the daily tool log records the phase durations.
 
 > **Retained historical source account — superseded by the current route account:**
 > Closeout validates effective input, enclosure and branch authority, source lineage and exact candidate identity. A series cannot use closeout to create workbench code: it records already-landed clean code. A leaf's changed-path worklist includes working files and the unverified committed range so transported changes remain visible. Before publication, converted-memory candidate refusal prevents spending approval or committing code. Inside the publication owner, the contract and candidate are reread/reproved; approval is claimed or its journal-authorized claim is resumed, code is published, and `closeout_external.py` performs memory refresh and output. The response names its own `contractPath` and reports refresh paths using source identity or the regenerated document identity, with bounded nonblank samples.
@@ -236,7 +236,9 @@ These superseded descriptions retain their historical wording; the current accou
 
 - Retained reference account (no fresh execution or acceptance inferred): All runnable sibling rails retain observed terminal facts. [35]
 
+
 - Retained reference account (no fresh execution or acceptance inferred): Executed outcomes distinguish unavailable streams and retain exact bytes/files. [36]
+
 
 - Retained reference account (no fresh execution or acceptance inferred): Bound artifact metadata names actual observed producer bytes. [37]
 

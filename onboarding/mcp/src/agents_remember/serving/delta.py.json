@@ -106,12 +106,12 @@
         },
         {
           "anchor": {
-            "blob": "46ddab7108c481e5f7516f270db8ed27e640c225",
+            "blob": "887896fd89177feed573e5f35c9bdbd66a4e9a65",
             "content": "sha256:ba47a7c5399b7012e1a2bbf959243c7014d63882dbf53875c5a99d1e11c9d87a",
             "locator": {
-              "end": 161,
+              "end": 160,
               "kind": "line_range",
-              "start": 161
+              "start": 160
             },
             "path": "mcp/src/agents_remember/serving/projector.py"
           },
@@ -119,12 +119,12 @@
         },
         {
           "anchor": {
-            "blob": "46ddab7108c481e5f7516f270db8ed27e640c225",
+            "blob": "887896fd89177feed573e5f35c9bdbd66a4e9a65",
             "content": "sha256:1bc048a329b741374a79ec926485102fb060c79d82a6fcd448157d4bbafb4a3e",
             "locator": {
-              "end": 469,
+              "end": 475,
               "kind": "line_range",
-              "start": 469
+              "start": 475
             },
             "path": "mcp/src/agents_remember/serving/projector.py"
           },
@@ -132,12 +132,12 @@
         },
         {
           "anchor": {
-            "blob": "46ddab7108c481e5f7516f270db8ed27e640c225",
+            "blob": "887896fd89177feed573e5f35c9bdbd66a4e9a65",
             "content": "sha256:14602b382ca2a8bc280fa2fe5ee0736b592ae516090dc68fdf1c2449cef0e4f3",
             "locator": {
-              "end": 527,
+              "end": 533,
               "kind": "line_range",
-              "start": 527
+              "start": 533
             },
             "path": "mcp/src/agents_remember/serving/projector.py"
           },
@@ -169,12 +169,12 @@
         },
         {
           "anchor": {
-            "blob": "46ddab7108c481e5f7516f270db8ed27e640c225",
+            "blob": "887896fd89177feed573e5f35c9bdbd66a4e9a65",
             "content": "sha256:ba47a7c5399b7012e1a2bbf959243c7014d63882dbf53875c5a99d1e11c9d87a",
             "locator": {
-              "end": 161,
+              "end": 160,
               "kind": "line_range",
-              "start": 161
+              "start": 160
             },
             "path": "mcp/src/agents_remember/serving/projector.py"
           },
@@ -182,12 +182,12 @@
         },
         {
           "anchor": {
-            "blob": "46ddab7108c481e5f7516f270db8ed27e640c225",
+            "blob": "887896fd89177feed573e5f35c9bdbd66a4e9a65",
             "content": "sha256:1bc048a329b741374a79ec926485102fb060c79d82a6fcd448157d4bbafb4a3e",
             "locator": {
-              "end": 469,
+              "end": 475,
               "kind": "line_range",
-              "start": 469
+              "start": 475
             },
             "path": "mcp/src/agents_remember/serving/projector.py"
           },
@@ -195,12 +195,12 @@
         },
         {
           "anchor": {
-            "blob": "46ddab7108c481e5f7516f270db8ed27e640c225",
+            "blob": "887896fd89177feed573e5f35c9bdbd66a4e9a65",
             "content": "sha256:14602b382ca2a8bc280fa2fe5ee0736b592ae516090dc68fdf1c2449cef0e4f3",
             "locator": {
-              "end": 527,
+              "end": 533,
               "kind": "line_range",
-              "start": 527
+              "start": 533
             },
             "path": "mcp/src/agents_remember/serving/projector.py"
           },

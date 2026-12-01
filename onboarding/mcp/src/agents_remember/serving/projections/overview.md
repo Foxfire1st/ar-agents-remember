@@ -198,8 +198,9 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/serving/_app_route
 
 - Incremental task reprojection replaces the whole affected closure and drops newly unreadable/invalid sources. [18]
 
-- Startup and explicit host-domain invalidations trigger host intake; ordinary full healing excludes that domain. [19]
 
 - Requested bodies read only their named graph masters/declared children rather than enumerating the canonical corpus. [20]
 
 - Body generation tracks link/target identities and rejects unreadable or changing captured inputs. [21]
+
+- Startup and explicit host-domain invalidations trigger host intake; ordinary full healing excludes that domain. [19]

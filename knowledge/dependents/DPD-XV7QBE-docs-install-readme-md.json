@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "a449006453aa3f03806efc553240200f6daa7482",
-    "commit": "757ddbffc0020237d662492f47e4986585e8667f",
+    "codeTree": "acc5f98311c4f60d3f7a116c0d5455b6b56a8d6a",
+    "commit": "1c534bfcaa02b3e347d05f03e1ad98219196cef2",
     "role": "curator",
-    "statement": "Audited docs/install/README.md at this leaf's candidate: the install index now lists four steps and no harness registration.",
-    "task": "261130-FEA-L1",
+    "statement": "Audited docs/install/README.md at 3.2.0 candidate tree acc5f983: Linux/macOS/WSL platform notes, Python 3.14 (>=3.14,<3.15), Linux x86_64 host boundary, explainer browser fetch, install steps, and harness IDs remain accurate.",
+    "task": "261125-DEP-L32",
     "uncommitted": true
   },
   "document": "docs/install/README.md",
@@ -17,16 +17,16 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 18,
+  "revision": 21,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "a78c5cbc4186f45b1736dc3dc2b431b1df996348",
+      "blob": "14db55321eb23b546b23e668f79ba74553650fb1",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     },
     {
-      "blob": "f8539861d43158f3b4eb9f0be9cd5e950fef2d98",
+      "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/dashboard.py"
     },
@@ -36,7 +36,7 @@
       "path": "mcp/src/agents_remember/kernel/primitives/mcp_settings_location.py"
     },
     {
-      "blob": "08f73604be1d5983fb54570ca5a5850cbd5f5ff4",
+      "blob": "7aec14233d68aae37844e982b0e29cb3ac03b293",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_role_start.py"
     },
@@ -46,7 +46,7 @@
       "path": "skills/l-01-agent-lifecycles/operations/bootstrap.md"
     },
     {
-      "blob": "ecd1e409ff24a3f0cb1d8385a08193d0bcb1cfab",
+      "blob": "5bb31ecafb0c8f7416b18b423f5c9981faf7d2ac",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/_agentic_settings_core.py"
     },
@@ -61,28 +61,25 @@
       "path": "examples/mcp/settings.example.json"
     },
     {
-      "blob": "9125b43d7f08f23eb26bcfe0b5cf989ea3592615",
+      "blob": "e551a012cf52c6e0d40aec9fd3069d59a6c345ef",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_first_run.py"
     },
     {
-      "blob": "80bad09d63104a1029e6f580b1122a747f58a7bf",
+      "blob": "88b327f5cc98a1df738770ed4e51a50ef5243e10",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/primitives/paseo_node_paths.py"
     }
   ],
   "writer": {
-    "at": "2026-11-30T22:26:17+01:00",
+    "at": "2026-12-01T17:36:58+01:00",
     "by": "agent",
-    "effort": "unknown",
-    "harness": "hermes",
-    "leaf": "261130-FEA-L1",
-    "model": "opencode-go:deepseek-v4.1-flash",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261125-DEP-L32",
+    "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
-    "task": "261130-FEA",
-    "unknown": {
-      "effort": "the launch receipt does not hold the effort"
-    }
+    "seat": "9a8b7c6d-1234-4e5f-8a9b-120117110004",
+    "task": "261125-DEP"
   }
 }

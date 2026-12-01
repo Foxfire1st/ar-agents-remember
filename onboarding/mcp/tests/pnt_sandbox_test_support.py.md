@@ -8,7 +8,7 @@
 
 What the PNT sandbox test modules share: a sandbox directory, a directory that looks like a PNT build, real
 child processes and a fake for the operations that would build or start something. Ports are chosen and claimed
-per run, so two modules running at once do not collide.
+per run, so two modules running at once do not collide. The sandbox support picks free ports and runs real child processes for its test modules [4].
 
 ## Code Commentary
 

@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "8387c40917b39a00694dd9f3db7cc3377f15cd40",
+        "blob": "487b835ece2538dfb7cf2a5ba45816b7f82dd689",
         "content": "sha256:e743180e75a0cbcc4bbda584fbf1ad1401ee3bb70e3b35a5edc19f912e27db01",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "8387c40917b39a00694dd9f3db7cc3377f15cd40",
+        "blob": "487b835ece2538dfb7cf2a5ba45816b7f82dd689",
         "content": "sha256:e743180e75a0cbcc4bbda584fbf1ad1401ee3bb70e3b35a5edc19f912e27db01",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,25 @@
     },
     {
       "anchor": {
-        "blob": "8387c40917b39a00694dd9f3db7cc3377f15cd40",
+        "blob": "487b835ece2538dfb7cf2a5ba45816b7f82dd689",
+        "content": "sha256:de9f81bbc806e9f337841f3f0254095f03a410360731234dda121ddc5d5184e1",
+        "locator": {
+          "kind": "symbol",
+          "name": "DualPane"
+        }
+      },
+      "id": "RLZ-FE48TC",
+      "invariant": "INV-7WZB6F",
+      "origin": {
+        "handoffEntry": "DEP-R13@v1 §2",
+        "leaf": "261125-DEP-L14"
+      },
+      "rationale": "DualPane owns the code/sidecar group and its persisted split, so the v4 contract has to hold there independently of the outer group.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "487b835ece2538dfb7cf2a5ba45816b7f82dd689",
         "content": "sha256:82f0c3829c18556ba1b8301d22864507cc45957cb52c374801edf45ffe2b5991",
         "locator": {
           "kind": "symbol",
@@ -109,16 +127,16 @@
       ]
     },
     "4": {
-      "note": "FileViewer passes repository and paired view state into DualPane. Anchor: \"export const FileViewer = memo(FileViewerImpl);\"",
+      "note": "FileViewer passes repository and paired view state into DualPane.",
       "targets": [
         {
           "anchor": {
-            "blob": "28cb6dd831efd6bab220c0265ac517df832899ae",
-            "content": "sha256:d7c50d381b35988326346808b78ce96c2bd839243b83b878a520ff5ed1715b06",
+            "blob": "8b6b47333c3cd9eee3d775cc310cd98e399bde6b",
+            "content": "sha256:7133e5c3464981461b9fddbe25803bc89ede32c5483f908ed76f961de505b2ce",
             "locator": {
-              "end": 591,
+              "end": 597,
               "kind": "line_range",
-              "start": 538
+              "start": 544
             },
             "path": "dashboard/src/panels/file-viewer/FileViewer.tsx"
           },
@@ -126,12 +144,12 @@
         },
         {
           "anchor": {
-            "blob": "28cb6dd831efd6bab220c0265ac517df832899ae",
-            "content": "sha256:f49af51382a54364c94470208bc7541ac9a6bb5737cf05e2dadd1da0a9bde6c1",
+            "blob": "8b6b47333c3cd9eee3d775cc310cd98e399bde6b",
+            "content": "sha256:4e93637a44d4084723061d057d457f93446ab183fa558eec536e7052adef6177",
             "locator": {
-              "end": 666,
+              "end": 688,
               "kind": "line_range",
-              "start": 653
+              "start": 685
             },
             "path": "dashboard/src/panels/file-viewer/FileViewer.tsx"
           },
@@ -162,7 +180,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8387c40917b39a00694dd9f3db7cc3377f15cd40",
+            "blob": "487b835ece2538dfb7cf2a5ba45816b7f82dd689",
             "content": "sha256:e743180e75a0cbcc4bbda584fbf1ad1401ee3bb70e3b35a5edc19f912e27db01",
             "locator": {
               "end": 139,

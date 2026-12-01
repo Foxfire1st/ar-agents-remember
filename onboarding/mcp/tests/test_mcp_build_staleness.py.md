@@ -23,7 +23,8 @@ Two answer-shaping cases sit beside the gate: the stale annotation survives the 
 - Every task-document operation except `linkage_report` and dry runs is publication [4]
 - A runtime-install preview keeps every host action in its named log [5]
 - The stale annotation survives answer overflow [6]
-- Runtime install previews the dashboard without restarting it and reports a failed restart [7]
 - The publication predicate under test [8]
 
 - A stale refusal emits compact single-line JSON text without `structured_content` over the real MCP transport and the handler is not entered. [1]
+
+- Runtime install previews the dashboard without restarting it and reports a failed restart [7]

@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "b766ebc8a3e488cc4e4359ceebce8561044419cd",
+        "blob": "6f723c01fcca476a2007192e778d58d6c9f4fa02",
         "content": "sha256:45022fff795e572b3cfb49b5cfd4513fb4f877e7bea8145c52d17fe882b04e00",
         "locator": {
           "kind": "symbol",
@@ -20,8 +20,8 @@
     },
     {
       "anchor": {
-        "blob": "b766ebc8a3e488cc4e4359ceebce8561044419cd",
-        "content": "sha256:88d1ff2ddfa4ec077377a89faa145bf2a466f32ddb37ee525f0b07e92d8ea50f",
+        "blob": "6f723c01fcca476a2007192e778d58d6c9f4fa02",
+        "content": "sha256:b82bc17d1280913437438bce1ad781323ddef622748403b041c324ac659f04d5",
         "locator": {
           "kind": "symbol",
           "name": "TestDeferredHeldSeatRetirementAndClosing.test_d1046_site7_site8_and_closing_retry_race"
@@ -37,8 +37,8 @@
     },
     {
       "anchor": {
-        "blob": "b766ebc8a3e488cc4e4359ceebce8561044419cd",
-        "content": "sha256:d36baab1bb054c7eb6ad00f9ea5fb8e1b96a68913ca6fa8aee35bfc88c9e510b",
+        "blob": "6f723c01fcca476a2007192e778d58d6c9f4fa02",
+        "content": "sha256:5feb3818d68d5f7127aa8ca5ae68a69d0f41c414a6d413f8f5db6e214c8d6100",
         "locator": {
           "kind": "symbol",
           "name": "TestDeferredHeldSeatRetirementAndClosing.test_rule4_unentered_opening_meets_closing_mark_and_closing_during_retry_archives_orphan"
@@ -56,15 +56,14 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "`TestDeferredHeldSeatRetirementAndClosing` covers host-free retirement, D1046 Sites 7–8 (`_public_execution` and `_reconcile_agent`), unentered closing-mark refusal, and mid-BUG-R51-retry orphan archival.",
+      "note": "`TestDeferredHeldSeatRetirementAndClosing` covers host-free retirement, D1046 Sites 7–8 (`_public_execution` and `_reconcile_agent`), unentered closing-mark refusal, and mid-BUG-R51-retry orphan archival.\n\nAnchor: `TestDeferredHeldSeatRetirementAndClosing`",
       "targets": [
         {
           "anchor": {
-            "blob": "b766ebc8a3e488cc4e4359ceebce8561044419cd",
-            "content": "sha256:ae6e6de22885943447bf4b008e14a6a374d46378b1c92e54f23c16168f1612fd",
+            "blob": "6f723c01fcca476a2007192e778d58d6c9f4fa02",
+            "content": "sha256:5c4fd05d65afb029c1d5d09c17095ea5caba4b0442d1de73f2b3279cf54b598f",
             "locator": {
-              "kind": "symbol",
-              "name": "TestDeferredHeldSeatRetirementAndClosing"
+              "kind": "file"
             }
           },
           "kind": "test"

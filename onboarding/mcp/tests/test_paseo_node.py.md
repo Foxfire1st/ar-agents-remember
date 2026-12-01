@@ -17,8 +17,9 @@ The lock-expiration test observes the actual thread/flock holder before calling 
 ## Evidence
 
 - The digest refusal case. [1]
-- The whole placement case. [2]
 - The partial-read reclamation case. [3]
-- The empty-XDG case. [4]
 
 - The observed holder retains the lock until the expected semantic refusal. [5]
+
+- The whole placement case. [2]
+- The empty-XDG case. [4]

@@ -147,4 +147,4 @@ The notes client addresses the selected repository and master through same-origi
 
 
 
-- The shared notes-left state controls both the rail panel and its resize handle; the header toggle is rendered only when a rail exists. Anchor: "function ReaderLayout(" [11]
+- The shared notes-left state controls both the rail panel and its resize handle; the header toggle is rendered only when a rail exists. [11]

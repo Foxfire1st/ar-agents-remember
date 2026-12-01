@@ -46,4 +46,3 @@ Shared support for the tests that run the product's seat forwarder and seat serv
 - Cleanup kills every forwarder and seen server, closes the pipes last and removes both folders. [12]
 
 - The lifecycle catalog registers the file as permanent `seat-tool-server` support with five exact consumers. [13]
-

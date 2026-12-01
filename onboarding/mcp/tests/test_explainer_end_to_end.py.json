@@ -3,15 +3,14 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "The case `test_the_explainer_end_to_end_open_request_grade_retire` protects the whole open, request, grade, retire chain completing in one process.",
+      "note": "The case `test_the_explainer_end_to_end_open_request_grade_retire` protects the whole open, request, grade, retire chain completing in one process.\n\nAnchor: `test_the_explainer_end_to_end_open_request_grade_retire`",
       "targets": [
         {
           "anchor": {
-            "blob": "5ca26c3039db4e4895908639092b46b299f8d719",
-            "content": "sha256:a841878655cb5b9241573075b6acab3fe077d0b21450d5a3881f79cd105a99e0",
+            "blob": "e86774f0cd27a162d1c9ad326ec43514f9e8c775",
+            "content": "sha256:86db75de7498548343d9c6cc1646e4e823fd28e0d987956df9dbf31d1933c7fd",
             "locator": {
-              "kind": "symbol",
-              "name": "test_the_explainer_end_to_end_open_request_grade_retire"
+              "kind": "file"
             }
           },
           "kind": "test"

@@ -58,11 +58,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "aa67492c22dfb0af1fca1cc4c454ffcac086b375",
-            "content": "sha256:5a05f6b31875abe1934c090b056eeb77f20ab8524b4e6e96652cd580b019539b",
+            "blob": "a05dbee7722219c8d52b3ffd8ce2300e164ba57c",
+            "content": "sha256:8cde8efd909985405ef6b071f354434cba789699b1c0d1bc7c53f629c4474f4d",
             "locator": {
               "kind": "file"
-            }
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_outcome.py"
           },
           "kind": "code"
         }
@@ -73,8 +74,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "23172839ccb8409c0149f5e5d870c2145820206a",
-            "content": "sha256:0ca97e3fda5f08a9c54f2f90a90af3220bdcd473daa1932fd1faf8da5f1ed4bc",
+            "blob": "60ebcf4382a97ab14887db042bc8c49f1387cca3",
+            "content": "sha256:7a250a4a3b4a440c57da7cdc7f4019d792ae6e3d0468f9267a289ff3b366582d",
             "locator": {
               "kind": "file"
             },

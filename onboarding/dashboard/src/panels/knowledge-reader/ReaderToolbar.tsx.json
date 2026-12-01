@@ -216,16 +216,16 @@
       ]
     },
     "8": {
-      "note": "The parent’s single records acquisition feeds lookup and the Records loader.\n\nAnchor: KnowledgeReader, useKnowledgeLoader",
+      "note": "The parent’s single records acquisition feeds lookup and the Records loader.",
       "targets": [
         {
           "anchor": {
-            "blob": "a4f07bffe14341a99eb320bdf2a28ac21454914a",
-            "content": "sha256:20a230bc9ef376838caf15c2a0ca90fbe00012cbc9b6f82959ede26c793017c2",
+            "blob": "96cca80f6952e25677774d05e11c4271824ed470",
+            "content": "sha256:33699e9eefecb16f29ebb867b242cdf8d49e78a15c95dd0f39ffc3da146bef7a",
             "locator": {
-              "end": 281,
+              "end": 282,
               "kind": "line_range",
-              "start": 203
+              "start": 204
             },
             "path": "dashboard/src/panels/knowledge-reader/KnowledgeReader.tsx"
           },

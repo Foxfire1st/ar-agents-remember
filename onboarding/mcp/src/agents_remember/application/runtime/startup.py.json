@@ -4,7 +4,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "186284cc5a3f3e1d6a49a2378e0605ddfc5b1724",
+        "blob": "5e010b1a275f5417939d027d1f1ce7609cbf8f9d",
         "content": "sha256:54076b0052b91938de74c7c5d71ff7da3326f7cc729477cbb8e448e012d47aff",
         "locator": {
           "kind": "symbol",
@@ -22,7 +22,7 @@
     },
     {
       "anchor": {
-        "blob": "186284cc5a3f3e1d6a49a2378e0605ddfc5b1724",
+        "blob": "5e010b1a275f5417939d027d1f1ce7609cbf8f9d",
         "content": "sha256:a544e29f05ab792331f9fd6a4e4f7b44691c5ff9deeefa1186e8a6fec21039cf",
         "locator": {
           "kind": "symbol",
@@ -40,7 +40,7 @@
     },
     {
       "anchor": {
-        "blob": "186284cc5a3f3e1d6a49a2378e0605ddfc5b1724",
+        "blob": "5e010b1a275f5417939d027d1f1ce7609cbf8f9d",
         "content": "sha256:2ffb803c1fa60fbe5b634fe22da023a150409f46617f6c60ffe3345f553d154e",
         "locator": {
           "kind": "symbol",
@@ -58,8 +58,8 @@
     },
     {
       "anchor": {
-        "blob": "186284cc5a3f3e1d6a49a2378e0605ddfc5b1724",
-        "content": "sha256:3c50eca9ecb4285b8aae618987a0451c15475bfd0478c335fa60a636e8b48f9e",
+        "blob": "5e010b1a275f5417939d027d1f1ce7609cbf8f9d",
+        "content": "sha256:06f1dab853bae28e9cc33ea441c1e9cffa5bafb7731a805dea11f43916997495",
         "locator": {
           "kind": "file"
         }
@@ -75,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "186284cc5a3f3e1d6a49a2378e0605ddfc5b1724",
+        "blob": "5e010b1a275f5417939d027d1f1ce7609cbf8f9d",
         "content": "sha256:2ffb803c1fa60fbe5b634fe22da023a150409f46617f6c60ffe3345f553d154e",
         "locator": {
           "kind": "symbol",
@@ -93,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "186284cc5a3f3e1d6a49a2378e0605ddfc5b1724",
+        "blob": "5e010b1a275f5417939d027d1f1ce7609cbf8f9d",
         "content": "sha256:7d6413b974ffaaa66867a98586801f29c5fbcba435bbd22a31f932018258dbc1",
         "locator": {
           "kind": "symbol",
@@ -116,7 +116,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "186284cc5a3f3e1d6a49a2378e0605ddfc5b1724",
+            "blob": "5e010b1a275f5417939d027d1f1ce7609cbf8f9d",
             "content": "sha256:883820f44db3e589d0d39935430a9aeb1c38331b86496c2268875938ac2a1a85",
             "locator": {
               "kind": "symbol",
@@ -128,48 +128,24 @@
       ]
     },
     "2": {
-      "note": "Process preparation only declares ownership. A produced tools/list answer schedules the one joint post-discovery start; a first tool call is its fallback. The first attempt starts the sweep even without config and consumes the latch; dashboard supervision needs config and respects autoStart. The sweep runs in a child with MCP stdin disconnected, keeping the heavy worktree owner out of the serving process.",
+      "note": "Process preparation only declares ownership. A produced tools/list answer schedules the one joint post-discovery start; a first tool call is its fallback. The first attempt starts the sweep even without config and consumes the latch; dashboard supervision needs config and respects autoStart. The sweep runs in a child with MCP stdin disconnected, keeping the heavy worktree owner out of the serving process.\n\nAnchor: `list_tools`; `_execute_tool_call`",
       "targets": [
         {
           "anchor": {
-            "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
-            "content": "sha256:6c5b5c21c0c1c5feb48e9cb6dded1f1585e870a13d934cb6971fe09e7d6552a6",
-            "locator": {
-              "kind": "symbol",
-              "name": "list_tools"
-            },
-            "path": "mcp/src/agents_remember/mcp/server.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
-            "content": "sha256:c22e58fc6e4f274dd9b4cfec0e6e07e344d658f2ae6f4cf82beb099366b677f0",
-            "locator": {
-              "kind": "symbol",
-              "name": "_execute_tool_call"
-            },
-            "path": "mcp/src/agents_remember/mcp/server.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "186284cc5a3f3e1d6a49a2378e0605ddfc5b1724",
+            "blob": "5e010b1a275f5417939d027d1f1ce7609cbf8f9d",
             "content": "sha256:7d6413b974ffaaa66867a98586801f29c5fbcba435bbd22a31f932018258dbc1",
             "locator": {
-              "end": 91,
+              "end": 92,
               "kind": "line_range",
-              "start": 84
+              "start": 85
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "186284cc5a3f3e1d6a49a2378e0605ddfc5b1724",
-            "content": "sha256:776e89f50dd72e08a3143d5b08ea5cb7381bc51822b99a0e1a8daa4520d637de",
+            "blob": "5e010b1a275f5417939d027d1f1ce7609cbf8f9d",
+            "content": "sha256:e7b808b3449d32cd0a54c883d41b4e5726383b465f9f9a33b3c263371776810d",
             "locator": {
               "end": 207,
               "kind": "line_range",
@@ -180,49 +156,60 @@
         },
         {
           "anchor": {
-            "blob": "186284cc5a3f3e1d6a49a2378e0605ddfc5b1724",
+            "blob": "5e010b1a275f5417939d027d1f1ce7609cbf8f9d",
             "content": "sha256:40ec448338dfb2e5e1e077d5d721647b88ff6292ac0923d5491255976eaef55c",
             "locator": {
-              "end": 221,
+              "end": 231,
               "kind": "line_range",
-              "start": 213
+              "start": 223
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "186284cc5a3f3e1d6a49a2378e0605ddfc5b1724",
+            "blob": "5e010b1a275f5417939d027d1f1ce7609cbf8f9d",
             "content": "sha256:32a577c1d77189a630c481e5a894bdccfb10167c3658a92f4c08d997a03f5446",
             "locator": {
-              "end": 136,
+              "end": 137,
               "kind": "line_range",
-              "start": 113
+              "start": 114
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "186284cc5a3f3e1d6a49a2378e0605ddfc5b1724",
+            "blob": "5e010b1a275f5417939d027d1f1ce7609cbf8f9d",
             "content": "sha256:eb2ae5b4d45db284f33b3bdd77cc72dabe470351385c87f25455fd0f3a272c9f",
             "locator": {
-              "end": 110,
+              "end": 111,
               "kind": "line_range",
-              "start": 104
+              "start": 105
             }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "624533d5e0f037c18aa1a6e81f22fd4e0044c31b",
+            "content": "sha256:ccacc50abbe1b57cbe1d3863a3484daa9341adc3e83b47f276d75d9ff1db2d17",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
           },
           "kind": "code"
         }
       ]
     },
     "3": {
-      "note": "Tool-event startup retains boot-time caller identity through light constructors, with no constructor write or thread.\n\nAnchor: `build_tool_event_writer`, `ToolEventWriter.__init__`, `EventStore.__init__`",
+      "note": "Tool-event startup retains boot-time caller identity through light constructors, with no constructor write or thread.",
       "targets": [
         {
           "anchor": {
-            "blob": "186284cc5a3f3e1d6a49a2378e0605ddfc5b1724",
-            "content": "sha256:3c50eca9ecb4285b8aae618987a0451c15475bfd0478c335fa60a636e8b48f9e",
+            "blob": "5e010b1a275f5417939d027d1f1ce7609cbf8f9d",
+            "content": "sha256:06f1dab853bae28e9cc33ea441c1e9cffa5bafb7731a805dea11f43916997495",
             "locator": {
               "kind": "file"
             }

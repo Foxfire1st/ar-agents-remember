@@ -1,0 +1,58 @@
+{
+  "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/fixture.json",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "11e80239eb5dfa9eb8327c113b70f2bb5b54b5d0",
+        "content": "sha256:d827a6d07c771c62788dcfa62ffe85e941cafb0860950198478118c22e53e737",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-801NRJ",
+      "invariant": "INV-5JH1KE",
+      "origin": {
+        "handoffEntry": "DEP-R18@v1 §2 — ACP fixture renewed at 0.17.4",
+        "leaf": "261125-DEP-L19"
+      },
+      "rationale": "The manifest records the copied distribution, the four package versions and every copied path with its hash and size; the test asserts the tree equals this list.",
+      "role": "unclassified"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "The manifest names the source and version and lists each copied file with its size and digest.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "11e80239eb5dfa9eb8327c113b70f2bb5b54b5d0",
+            "content": "sha256:d827a6d07c771c62788dcfa62ffe85e941cafb0860950198478118c22e53e737",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "The fixture integrity case checks the version, file inventory, sizes and digests.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ce8700ed5679c364ec295eebdfaeda84682c1c97",
+            "content": "sha256:77053a016f603ebce6181e2efc00072dfd737aced2cf4f490c7b2e929fc8c0c4",
+            "locator": {
+              "end": 98,
+              "kind": "line_range",
+              "start": 76
+            },
+            "path": "mcp/src/agents_remember/package_data/paseo_plugin/server/acp_providers.test.ts"
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

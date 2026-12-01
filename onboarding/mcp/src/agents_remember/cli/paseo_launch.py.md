@@ -72,6 +72,8 @@ is archived and refused when the response returns. Ordinary launches without a m
 - The launch call preserves the selected provider, session choices, seat binding and first-message state for creation. [2]
 - The runtime opens the saved workspace, checks the leaf closing boundary, submits the saved agent call and classifies the reply. [3]
 - Checks interpreter, isolated forwarder invocation with the seat id, source path variable, selected settings and single canonical server definition. [6]
+
+- Checks interpreter, -P module invocation, source, selected settings and single canonical server definition. [6]
 - Starts generated stdio server and checks serving build package root and binding from selected source. [7]
 
 
@@ -97,3 +99,9 @@ The launch outcome carries `workspace_preparation` (`created`, `found` or `opene
 - `planned_serving` maps this product's forwarder file to `seat server`, the plain module to `own server` and every other command to `unknown`. [16]
 - The seat server's socket is named from the socket folder, the seat, the settings file and the loaded build identity. [17]
 - A launch's tool-server definition starts one server for two threads of the seat, which answers as `seat server` with the launch's binding. [18]
+
+- The launch call preserves the selected provider, session choices, seat binding and first-message state for creation. [2]
+- The runtime opens the saved workspace, checks the leaf closing boundary, submits the saved agent call and classifies the reply. [3]
+- The repeatable call binds the selected provider, session choices, workspace and configured tool-server identity. [10]
+- The launch record keeps server-exclusion metadata. The outbound agent payload applies it and marks saved native Antigravity calls existing-only. [12]
+- `LaunchOutcome` carries `binding_confirmation` and `effective_launch_call`, `LaunchExecutionPolicy` configures `create` vs `open-held` confirmation, and `run_launch_call` delegates post-`before_create` execution to `role_launch_confirmation.execute_confirmed_launch`. \ [13]

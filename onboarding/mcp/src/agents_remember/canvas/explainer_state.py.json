@@ -105,12 +105,12 @@
         },
         {
           "anchor": {
-            "blob": "a5ef51116eced20249c8e763ec01115b9e6e5d76",
+            "blob": "756809fa6581141c3d179f337cd0216784bbb7a7",
             "content": "sha256:35b2dd4b5f1ee1b046f2efb618403a430d3585a2e3ba169ed2dc8651192e023b",
             "locator": {
-              "end": 413,
+              "end": 419,
               "kind": "line_range",
-              "start": 406
+              "start": 412
             },
             "path": "mcp/src/agents_remember/canvas/explainer_paths.py"
           },
@@ -118,12 +118,12 @@
         },
         {
           "anchor": {
-            "blob": "a5ef51116eced20249c8e763ec01115b9e6e5d76",
+            "blob": "756809fa6581141c3d179f337cd0216784bbb7a7",
             "content": "sha256:a9b57917e1d385694fb1b4d9261534e7eb7766bda4c0e6a2701b1fea65ecb293",
             "locator": {
-              "end": 586,
+              "end": 592,
               "kind": "line_range",
-              "start": 564
+              "start": 570
             },
             "path": "mcp/src/agents_remember/canvas/explainer_paths.py"
           },

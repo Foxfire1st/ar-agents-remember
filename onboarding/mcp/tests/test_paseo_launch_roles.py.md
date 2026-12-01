@@ -26,22 +26,6 @@ Preparation happens in the child and the caller's lifecycle binding is not adopt
 
 - Architect, Orchestrator, Manager and Worker each get one agent in their own folder with title, labels and reachable paths. The fixture checks each complete Codex create input. [1]
 
-
-
-
-
-
-
 - The shared dispatch path prepares Worker and Reviewer in the existing child, and a refusing, failing or unfinished child refuses the launch. [2]
-
-
-
-
-
 - The launch-file census includes fixture task documents, published copies, and synthetic `coordination/runtime/server-bindings/fake-<agentId>.json` binding files. [3]
-
-
-
-
-
 - Sequential child preparation leaves the caller's binding environment exact. [4]

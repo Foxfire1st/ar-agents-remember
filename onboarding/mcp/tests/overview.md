@@ -61,6 +61,8 @@ L109 protection follows the naming owners: `test_read_ar_files` covers twenty st
 
 The conformance source declares ROSTER_SIZE = 44, TOOL_MODULE_COUNT = 14 and TOOL_HANDLER_COUNT = 46. Its structural tests compare registry and adapter populations in both directions, compare PUBLIC_TOOLS with the registered surface, reject duplicate roster entries and unadvertised registrations, and assert the roster count. These are source declarations and assertions, not a recorded test run or a measurement of the developer’s host. The lifecycle catalog rows are source declarations, not executions.
 
+`mcp/tests/test_dependency_refresh_automation.py` exercises the declared dependency policy against the manifests, `.github/renovate.json5`, the fallback workflow, the Dagger module and the certification profile, and is declared in `architecture-fitness`; `mcp/tests/test_tokens.py` exercises the response token-accounting engine and is declared in `unit-regression`. Both are exact consumers of the settings-guard and portable Node-lockfile artifact rows (source declarations, not execution).
+
 Landing cut/add observations are report-only; use the measurement owner and canonical Curator/Reviewer duties for independent memory judgment.
 
 Start with the operation or failure being protected and its retained module, rather than an old case count. Ordinary pytest selects units with four workers; integration selects the small real-boundary population, and combined selection observes both. Candidate commands use the code worktree's own environment as its repository tool notes prescribe; a run record names its interpreter. Focused file/node runs and serial debugging are useful development work without becoming certification.
@@ -569,7 +571,7 @@ The recorded-base suite tests inheritance across an untrailed memory merge, exac
 
 - The literal PUBLIC_TOOLS tuple in models/tools/public_roster.py contains 44 names, including explainer_control and citation_note_revision. The separate conformance test source pins ROSTER_SIZE = 44, TOOL_MODULE_COUNT = 14 and TOOL_HANDLER_COUNT = 46. A literal roster and source pins are distinct from a fresh collection or execution result. [1807]
 
-- Transport cases preserve per-call context and write ordering. [1810]
+- Transport cases preserve per-call context and write ordering; concurrent reads assert L5's one-TextContent compact-JSON wire contract. [1810]
 
 - Preview cases preserve synchronous semantics without writes. [1811]
 
@@ -643,7 +645,6 @@ The recorded-base suite tests inheritance across an untrailed memory merge, exac
 
 - The module docstring names the instruction-wording and ignored-environment duties. The four cases protect shipped instruction wording and ignored-environment accounting, with no lifecycle execution. [1708]
 
-- The install case checks an overflow answer and the uniquely filed reports for the first and updated calls, including host facts and redaction. It matches reportPath when supplied. [1701]
 
 Lane selection proves explicit source membership and refuses incomplete/stale catalogs. [1719]
 
@@ -663,7 +664,6 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 - The competing writer directly observes lease exclusion and uses the shared hang guard. [1774]
 
-- The native pidfd fixture asserts one exit invalidation with controlled process identity; this source is not a fresh native-host run. [1777]
 
 - The nested-dependency case compares on-demand body dependencies and bodyRevision with corpus projection for two addressed documents; not executed here. [1778]
 
@@ -711,7 +711,9 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 - The collected cases are counted against the two budgets. [6]
 - The collection hook loads the lane manifest and marks each item with its lane. [7]
 - The real catalogs load through both loaders. [11]
+
 - The current source test asserts that the catalog stays closed over the governed inventory and declares no unreferenced contract. [12]
+
 - The union merge attribute for both catalogs. [13]
 - Which files of this route are governed test artifacts. [15]
 
@@ -721,7 +723,6 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 - The previous-host removal guard. [19]
 - The bounded sandbox process cases. [20]
 
-- Launch cases cover refusals, unanswered catalogues, ACP task-server binding and the merge of feature values. [21]
 
 - At configuration, conftest reads integration and stress-durability file membership from the lane manifest. [22]
 - The lifecycle loader refuses a catalog that is not canonical or does not agree with the source tree. [24]
@@ -1038,10 +1039,8 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 - The running mismatched host requires a restart and is left untouched. [1702]
 
-- The node module. [1703]
 
 - The shared support guard refuses protected settings paths before returning a write path. [1709]
-- The world child proves its reviewed source and leaves the fake-account home empty on refusal; the scanner derives its support population recursively. [1710]
 - The comparison selector proof over recorded trees [1711]
 
 - Review outline and change classification share the RecordChanges definition for known facts. [1712]
@@ -1061,11 +1060,9 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 - The landing-report module (`mcp/tests/test_landing_report.py`) is selected in unit-regression; registration is not execution. [1722]
 
 - Settings refusal compares account home or earliest observed home before returning a write path. [1724]
-- The support scanner derives nested support and checks supported syntactic bypasses. [1725]
 - The retained production ref transaction checks protected heads, ancestry and exact landing output. [1728]
 - The bounded timing scanner reads its named support roots and excludes waits.py. [1730]
 
-- Launch, status and document-chat tests share the stateful launch fixture through their own test classes. [1732]
 
 - The module states that an addressed task body reads only the named documents and preserves the corpus projection. [1736]
 
@@ -1195,46 +1192,77 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 - The three live cases on Paseo 0.16.2. [1924]
 
 
+- The world child proves its reviewed source and leaves the fake-account home empty on refusal; the scanner derives its support population recursively. [1710]
+- The support scanner derives nested support and checks supported syntactic bypasses. [1725]
+- Launch cases cover refusals, unanswered catalogues, ACP task-server binding and the merge of feature values. [21]
+- The install case checks an overflow answer and the uniquely filed reports for the first and updated calls, including host facts and redaction. It matches reportPath when supplied. [1701]
+- The node module. [1703]
+- Launch, status and document-chat tests share the stateful launch fixture through their own test classes. [1732]
+- The native pidfd fixture asserts one exit invalidation with controlled process identity; this source is not a fresh native-host run. [1777]
+
 - `mcp/tests/test_family_row_writer_gate_alignment.py` exercises BUG-R57@v1 writer-gate family-row alignment (empty-family `examined` admission and departed-member base-revision fallback) and is registered in `unit-regression` and the lifecycle catalog's four consumer rows. [1901]
 
 
 - The current lifecycle catalog declares test_knowledge_leaf_read.py as an exact consumer of mcp/tests/_user_settings_guard.py, mcp/tests/anchor_fixture_models.py, mcp/tests/fixtures/repository_profiles/node/package-lock.json, mcp/tests/knowledge_index_test_support.py, mcp/tests/knowledge_rows_test_support.py. These current declarations establish no test execution or acceptance. The `anchor_fixture_models.py` artifact row declares `test_knowledge_leaf_read.py` as an exact consumer. The `fixtures/repository_profiles/node/package-lock.json` artifact row declares `test_knowledge_leaf_read.py` as an exact consumer. The `knowledge_index_test_support.py` artifact row declares `test_knowledge_leaf_read.py` as an exact consumer. The `knowledge_rows_test_support.py` artifact row declares `test_knowledge_leaf_read.py` as an exact consumer. [1902]
 
 
+
+
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. The lane catalog selects each module in exactly one of its seven lane identities. These source declarations establish no execution or passing result. [1903]
+
+
 
 
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. The lane catalog selects each module in exactly one of its seven lane identities. These source declarations establish no execution or passing result. [1904]
 
 
+
+
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. The lane catalog selects each module in exactly one of its seven lane identities. These source declarations establish no execution or passing result. [1905]
+
+
 
 
 - The evidence registry has twelve exact-consumer rows that name `mcp/tests/test_terminal_blocker_reasons.py`. [1906]
 
 
+
+
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. The lane catalog selects each module in exactly one of its seven lane identities. These source declarations establish no execution or passing result. [1907]
+
 
 
 - The lifecycle catalog declares test_landing_report.py among the consumers of _user_settings_guard.py, curator_coherence_test_support.py and the Node package-lock fixture; this named subset is not its whole declared artifact population. These are declarations and source assertions, not a fresh run. The `curator_coherence_test_support.py` artifact row declares `test_landing_report.py` as an exact consumer. The `fixtures/repository_profiles/node/package-lock.json` artifact row declares `test_landing_report.py` as an exact consumer. ENVELOPE_LOSING_RAISERS is empty. The sweep compares its observed error-arm population with that pin. No executable STATE_DEPENDENT_RAISERS or ambient lifecycle-state matrix remains in the sweep support. None remains in the entry-point world. None remains in the sweep module. lifecycle_finalize_task has an ordinary contract-addressed dry-run request in the main benign table. [1908]
 
 
+
 - The current lifecycle catalog declares test_landing_report.py as an exact consumer of mcp/tests/_user_settings_guard.py, mcp/tests/curator_coherence_test_support.py, mcp/tests/fixtures/repository_profiles/node/package-lock.json, mcp/tests/landing_report_test_support.py. These are source declarations, not invocation, code delivery or acceptance evidence. The `curator_coherence_test_support.py` artifact row declares `test_landing_report.py` as an exact consumer. The `fixtures/repository_profiles/node/package-lock.json` artifact row declares `test_landing_report.py` as an exact consumer. The `landing_report_test_support.py` artifact row declares `test_landing_report.py` as an exact consumer. [1909]
+
+
 
 
 - The after-discovery test source uses two fresh autoStart=true processes to assert one joint outside-scratch sweep and dashboard-supervision start across the event-loop scheduling and no-list first-call paths. The launchers and reconciliation seam are recorders. These declarations establish no new invocation or passing result. [1910]
 
 
+
+
 - `mcp/tests/test_githooks_l29_repairs.py` and `mcp/tests/test_sync_commit_check.py` are selected in `unit-regression` and declared as exact consumers in the evidence lifecycle catalog. [1911]
+
+
 
 
 - `mcp/tests/test_master_end_document_staleness.py` exercises BUG-R56@v1 master-end document staleness across real repositories and is registered in `unit-regression` and the lifecycle catalog's settings-guard and Node-lockfile consumer rows. [1912]
 
 
+
+
 - The current unit-regression lane selects test_knowledge_leaf_read.py. The current lifecycle catalog declares test_knowledge_leaf_read.py as an exact consumer of mcp/tests/_user_settings_guard.py, mcp/tests/anchor_fixture_models.py, mcp/tests/fixtures/repository_profiles/node/package-lock.json, mcp/tests/knowledge_index_test_support.py, mcp/tests/knowledge_rows_test_support.py. These current declarations establish no test execution or acceptance. The `anchor_fixture_models.py` artifact row declares `test_knowledge_leaf_read.py` as an exact consumer. The `fixtures/repository_profiles/node/package-lock.json` artifact row declares `test_knowledge_leaf_read.py` as an exact consumer. The `knowledge_index_test_support.py` artifact row declares `test_knowledge_leaf_read.py` as an exact consumer. The `knowledge_rows_test_support.py` artifact row declares `test_knowledge_leaf_read.py` as an exact consumer. [1921]
 
 
+
+
 - `mcp/tests/test_provider_limit_suppression.py` exercises BUG-R60@v1 window-scoped provider-limit suppression and is registered in `unit-regression` and the lifecycle catalog's three consumer rows. [1922]
+
 
 
 - The live-host world: pinned host and packaged plugin through the product's provision and stop, allowlisted environment and a guarded stop. [1923]

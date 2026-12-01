@@ -1,0 +1,84 @@
+{
+  "admission": {
+    "criteria": [
+      "real_alternatives"
+    ],
+    "justification": "The ruling weighs a real rejected design with its reason and the condition that would bring it back."
+  },
+  "alternatives": [
+    {
+      "option": "Move the whole runtime_lookup range, including the four provider-owned imports, to providers/paseo/settings/runtime_lookup.py in L31.",
+      "reason": "Moving the functions without their import block leaves kernel importing providers, so the range and its imports must move as one unit.",
+      "status": "chosen"
+    },
+    {
+      "option": "Move only the lookup function and leave the import block in the kernel until a later leaf.",
+      "reason": "The split leaves kernel-to-providers imports behind, which the package layering forbids, and creates a second later move.",
+      "reconsider_when": "Map v4 reassigns the range to a leaf that also removes the provider imports earlier, or the kernel stops owning the runtime lookup.",
+      "status": "rejected"
+    }
+  ],
+  "consequences": [
+    "L31 moves the lookup with its import block as one range.",
+    "No kernel module imports providers for the runtime lookup after the move."
+  ],
+  "context": "Map v4 assigns the host-authority lookup in kernel/primitives/runtime_config.py, with four provider-owned imports, to the L31 runtime_lookup range.",
+  "decider": "Reviewer L25-R1-K3, from map v4's runtime_lookup range",
+  "id": "DEC-CWM5XD",
+  "links": [
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
+        "content": "sha256:d34a339d80d51e928d525cabd81b4c8d7b2caa98246cf5103dd777668cf71ce1",
+        "locator": {
+          "kind": "symbol",
+          "name": "configured_paseo_runtime"
+        },
+        "path": "mcp/src/agents_remember/kernel/primitives/runtime_config.py"
+      }
+    },
+    {
+      "alternative": 1,
+      "relation": "reconsider_on",
+      "target": {
+        "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
+        "content": "sha256:d34a339d80d51e928d525cabd81b4c8d7b2caa98246cf5103dd777668cf71ce1",
+        "locator": {
+          "kind": "symbol",
+          "name": "configured_paseo_runtime"
+        },
+        "path": "mcp/src/agents_remember/kernel/primitives/runtime_config.py"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "role-reports/reviewer/fa71580a-88b3-446f-9084-dae5c73387ce/261125-DEP-L25-code-verdict-r1.md#notes"
+      ],
+      "path": "261125-DEP-L25-curator-handoff.json"
+    },
+    "handoffEntry": "L25-R1-K3",
+    "leaf": "261125-DEP-L25",
+    "task": "261125-DEP"
+  },
+  "revision": 1,
+  "schema": "ar-decision/v1",
+  "status": "active",
+  "supersedes": [],
+  "writer": {
+    "at": "2026-11-30T19:34:01+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L25",
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "role": "curator",
+    "seat": "92b24fa5-3153-47f7-904a-ebdace35d027",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

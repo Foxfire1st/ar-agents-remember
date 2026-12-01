@@ -1,11 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "97ae746841518096ec9b9e9df994f142ececd6dd",
-    "commit": "f5c8619dc316f4a0465f4e0a4706a1c5a893923e",
+    "codeTree": "97dcb8f7853face7b118dbe157c935b149d41e2f",
+    "commit": "268b5e2861c845d008efe7ab314f1b6fe8a4d0ed",
     "role": "curator",
-    "statement": "Resolved crossing-7 sync conflict for docs/install/cursor.md on merged code commit f5c8619dc316 (tree 97ae74684151): preserves independent confirmations from 261125-DEP-L3 (MCP 2.3.0 / public SDK wrapper) and 261112-BUG-L34 (main 882d41531b3d) with zero code overlap or contradiction.",
-    "task": "261125-DEP-L3",
-    "uncommitted": false
+    "statement": "Audited docs/install/cursor.md at the 97dcb8f7 candidate: its install steps read the host contract without naming a version and remain accurate at the 0.17.4 pin.",
+    "task": "261125-DEP-L19",
+    "uncommitted": true
   },
   "deferrals": [
     {
@@ -32,7 +32,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 16,
+  "revision": 18,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -66,20 +66,23 @@
       "path": "mcp/src/agents_remember/mcp/registration/role_agents.py"
     },
     {
-      "blob": "d564766a2112b76c74a5277a83fdcec6409845b1",
+      "blob": "b5381c76651c0f3ddc0c832efe989322e58f02dc",
       "kind": "file",
       "path": "mcp/src/agents_remember/package_data/paseo_host/contract.json"
     }
   ],
   "writer": {
-    "at": "2026-12-01T01:31:46+01:00",
+    "at": "2026-12-01T09:54:06+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "claude",
-    "leaf": "261112-BUG-L77",
-    "model": "claude-opus-5-5",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L25",
+    "model": "opencode-go:deepseek-v4.1-flash",
     "role": "curator",
-    "seat": "8f9dc7e2-bc48-460d-95be-b540ce8d7ed2",
-    "task": "261112-BUG"
+    "seat": "74036d4a-a811-4e30-9ef4-b79b74628600",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
   }
 }

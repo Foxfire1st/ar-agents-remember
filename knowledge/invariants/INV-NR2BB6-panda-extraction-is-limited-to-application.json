@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "prevents_costly_mistake"
+    ],
+    "justification": "Panda 2 resolves constants across files, so a change-set fixture's `{ content: PY_BEFORE }` became a `content_` declaration whose unquoted value made PostCSS refuse the whole stylesheet and failed `npm run build`; the exclusion prevents that build failure."
+  },
+  "applicability": "Style extraction for the dashboard's generated Panda stylesheet.",
+  "conditions": [
+    "`dashboard/panda.config.ts` excludes `./src/**/*.{test,spec}.{ts,tsx}` and `./src/test/**` from the extraction set."
+  ],
+  "exclusions": [
+    "Application source under `dashboard/src`, including a style object that a test imports from it.",
+    "A test that asserts generated classes; it needs no extraction of its own."
+  ],
+  "id": "INV-NR2BB6",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "261125-DEP-L15 worker report, Event E4: `npm run build` failed with `CssSyntaxError: [postcss] pandacss: <css input>:1778:24: Missed semicolon` from `.content_def_old_fn(): return \"a\"`; with the exclusion the same build passes and the stylesheet parses."
+      ],
+      "path": "261125-DEP-L15-curator-ac8926a9"
+    },
+    "handoffEntry": "261125-DEP-L15 §test-source exclusion",
+    "leaf": "261125-DEP-L15",
+    "task": "261125-DEP"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Panda extraction is limited to application source; test files and their fixtures are excluded because Panda 2 resolves cross-file constants and can read a fixture's data object as a style object, emitting a declaration the stylesheet parser refuses.",
+  "supersedes": [],
+  "title": "Panda extraction covers dashboard application source only",
+  "writer": {
+    "at": "2026-11-30T10:02:08+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L15",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "ac8926a9-61dd-491b-9b6d-d2b1b55b84c2",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

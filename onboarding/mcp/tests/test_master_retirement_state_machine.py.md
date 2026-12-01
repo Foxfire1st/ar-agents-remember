@@ -18,6 +18,9 @@ The retire operation as one state machine: every state is read from disk, never 
 
 `_kill` drives a death at each seam and `_refused_without_change` checks that a refusal changed nothing; `_damages` renders the four ways a sprint document can be made unreadable. The cases also cover a half-written sprint pair, a master attached again between attempts, a lone master a sprint commands now, a folder that never moves from under a sprint, a repeated request that writes no second record, a sprint that lost its last master, the restart notice, a dry run after a partial cleanup, and a missing master.
 
+
+Refusal cases assert the typed task-document refusal through `task_doc_refusal_test_support.refused` and `refusal_message` (code `task-doc-refused`), following DEP-L5's answered-refusal boundary.
+
 ## Evidence
 
 

@@ -58,11 +58,9 @@ The retained source anchors below support the fixture roles and assertion bounda
 - The default home and an explicit XDG config home share the user-settings folder; a relative one refuses. [8]
 - The install copies the old settings once and leaves old and harness folders untouched. [9]
 - A dry run creates no settings file or folder. [10]
-- A denied destination reports a permission remedy without widening permissions while the install completes. [11]
 - A destination created after the absence probe is refused and kept. [12]
 - A missing user config never falls back to a registration that names a valid explicit path. [13]
 - An interrupted copy removes only its own incomplete destination. [14]
-- Every settings-copy OS error is reported as permission or refused while the install completes. [15]
 - Every `--config` help of the umbrella parser is collected by subcommand. [16]
 
 
@@ -78,3 +76,6 @@ The retained source anchors below support the fixture roles and assertion bounda
 No cross-repository implementation evidence is required for these local test and fixture claims.
 
 Fixture repositories and protocol doubles do not establish a live external integration.
+
+- A denied destination reports a permission remedy without widening permissions while the install completes. [11]
+- Every settings-copy OS error is reported as permission or refused while the install completes. [15]

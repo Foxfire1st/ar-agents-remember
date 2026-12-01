@@ -71,8 +71,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a9cc8c3ab3b6876b11c29e76c95d88f208033efa",
-            "content": "sha256:3b4c043beafe51e705b153208ff72e8da1f0b073a1fa33d55b531341c54bda11",
+            "blob": "3e098f1e9e95953b8dfe75c57cff317130ba0dc1",
+            "content": "sha256:57210dab5cbba31ef7f2f0eea1482b7ebf714cbd3a08e34906d0f1201452fcb9",
             "locator": {
               "end": 189,
               "kind": "line_range",
@@ -136,12 +136,12 @@
         },
         {
           "anchor": {
-            "blob": "ed247cdb9c51911cd9ceef881176719bb4a4a7a5",
+            "blob": "26d7f7d719e8fdc5a6eb94be2fb0d69fbb0ab2c3",
             "content": "sha256:323b3b17b3236b3cf1aec0300351985f998f231c15cc65b63a23824a7aede4d5",
             "locator": {
-              "end": 879,
+              "end": 834,
               "kind": "line_range",
-              "start": 812
+              "start": 767
             },
             "path": "mcp/src/agents_remember/canvas/explainer_service.py"
           },
@@ -266,6 +266,22 @@
               "name": "_media_faults"
             },
             "path": "mcp/src/agents_remember/canvas/prospective.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "24": {
+      "note": "The explainer workspace provenance is read from the seat's own workspace under its agent id.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "756809fa6581141c3d179f337cd0216784bbb7a7",
+            "content": "sha256:ee54d522325d85e0f7b4bd34c76ba1a4bba9d180a2e2928620d6cad0a3b00b51",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/canvas/explainer_paths.py"
           },
           "kind": "code"
         }

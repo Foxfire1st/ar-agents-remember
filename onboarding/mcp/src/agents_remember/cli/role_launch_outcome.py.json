@@ -4,12 +4,12 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "5a1d8913cdeb457dd876691460d94bd0a683dbf1",
-        "content": "sha256:deec7c55a3c740540045f59d404a5587b6d96b8d1fcf752debfc43928d64541e",
+        "blob": "a05dbee7722219c8d52b3ffd8ce2300e164ba57c",
+        "content": "sha256:8b86c46311d11cc01d54b5f942829941adbed82edff860764726d7fc99eb0ece",
         "locator": {
-          "end": 98,
+          "end": 96,
           "kind": "line_range",
-          "start": 98
+          "start": 96
         }
       },
       "id": "RLZ-36FEFX",
@@ -23,7 +23,7 @@
     },
     {
       "anchor": {
-        "blob": "5a1d8913cdeb457dd876691460d94bd0a683dbf1",
+        "blob": "a05dbee7722219c8d52b3ffd8ce2300e164ba57c",
         "content": "sha256:84ddc66dac91fe1cf837d34a74dd21f6ba6b4d7845a2c0496d70a98def31426b",
         "locator": {
           "kind": "symbol",
@@ -41,8 +41,8 @@
     },
     {
       "anchor": {
-        "blob": "5a1d8913cdeb457dd876691460d94bd0a683dbf1",
-        "content": "sha256:fa28967c902869afdcf43800c14b9dfb2d13fcd734d398975c4ca890953289c1",
+        "blob": "a05dbee7722219c8d52b3ffd8ce2300e164ba57c",
+        "content": "sha256:55f161c43709caf99c380d66c33f32dfb789badfe497181aa72335aa541632ee",
         "locator": {
           "kind": "symbol",
           "name": "_apply_confirmation_fields"
@@ -59,7 +59,7 @@
     },
     {
       "anchor": {
-        "blob": "5a1d8913cdeb457dd876691460d94bd0a683dbf1",
+        "blob": "a05dbee7722219c8d52b3ffd8ce2300e164ba57c",
         "content": "sha256:84ddc66dac91fe1cf837d34a74dd21f6ba6b4d7845a2c0496d70a98def31426b",
         "locator": {
           "kind": "symbol",
@@ -77,8 +77,8 @@
     },
     {
       "anchor": {
-        "blob": "5a1d8913cdeb457dd876691460d94bd0a683dbf1",
-        "content": "sha256:810677752676f694684b07c7dc3df4836c4d62102c81aaf6a0411d11c1fe3669",
+        "blob": "a05dbee7722219c8d52b3ffd8ce2300e164ba57c",
+        "content": "sha256:6bf52ddbf932514063e54508eaa02fe3938502f94b46e8ee8279f8ec162ae9de",
         "locator": {
           "kind": "symbol",
           "name": "_refused_outcome"
@@ -100,8 +100,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5a1d8913cdeb457dd876691460d94bd0a683dbf1",
-            "content": "sha256:66bd074fd9db09a0fe25c037a51092a52c97fada3ef133d011009084082ca356",
+            "blob": "a05dbee7722219c8d52b3ffd8ce2300e164ba57c",
+            "content": "sha256:8cde8efd909985405ef6b071f354434cba789699b1c0d1bc7c53f629c4474f4d",
             "locator": {
               "kind": "file"
             }
@@ -115,8 +115,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5a1d8913cdeb457dd876691460d94bd0a683dbf1",
-            "content": "sha256:66bd074fd9db09a0fe25c037a51092a52c97fada3ef133d011009084082ca356",
+            "blob": "a05dbee7722219c8d52b3ffd8ce2300e164ba57c",
+            "content": "sha256:8cde8efd909985405ef6b071f354434cba789699b1c0d1bc7c53f629c4474f4d",
             "locator": {
               "kind": "file"
             }
@@ -130,11 +130,14 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5a1d8913cdeb457dd876691460d94bd0a683dbf1",
-            "content": "sha256:66bd074fd9db09a0fe25c037a51092a52c97fada3ef133d011009084082ca356",
+            "blob": "b2e7f2de83b6ac6024f99d0a3b33b5125fd7f211",
+            "content": "sha256:ab9c42e80326af74d5faae39e9843e5e0931b851f9f387546270f0dbd0bfe333",
             "locator": {
-              "kind": "file"
-            }
+              "end": 249,
+              "kind": "line_range",
+              "start": 149
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_receipts.py"
           },
           "kind": "code"
         }
@@ -145,7 +148,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "23172839ccb8409c0149f5e5d870c2145820206a",
+            "blob": "60ebcf4382a97ab14887db042bc8c49f1387cca3",
             "content": "sha256:fd2c5cf04335daed3a340cf6fba262fd1e8bb319e6196168572be09a80f5838c",
             "locator": {
               "kind": "symbol",

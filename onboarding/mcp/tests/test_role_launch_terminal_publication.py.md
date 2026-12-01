@@ -22,5 +22,6 @@ Integration test suite pinning that terminal `worktree_cleanup_tool` and concurr
 ## Evidence
 
 - `_RoleStartFixture.cleanup_before_receipt` invokes `worktree_cleanup_tool` before any receipt exists and asserts the worktree group is removed. [1]
-- Injecting terminal cleanup right after `prepare_role_handover` causes `_role_launch_dispatch_endpoint` to fail with HTTP 409 naming `"enclosure"` while keeping the retired group, receipt, and agents absent. [2]
 - Injecting terminal cleanup right after `role_launch_preparation._resolve_workspace` causes dispatch to fail with HTTP 409 without recreating the retired group before receipt creation. [3]
+
+- Injecting terminal cleanup right after `prepare_role_handover` causes `_role_launch_dispatch_endpoint` to fail with HTTP 409 naming `"enclosure"` while keeping the retired group, receipt, and agents absent. [2]

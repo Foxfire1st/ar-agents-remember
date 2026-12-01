@@ -24,12 +24,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6927644eebcde470ddba3f4056c3456e02d9ef16",
+            "blob": "f4b279cc495902e20a30ab1ac548fcb9ff4ca37a",
             "content": "sha256:3f17c68b87da9a54236a67e164417ad77654c0d41cf5971ab5a019216a302e49",
             "locator": {
-              "end": 796,
+              "end": 798,
               "kind": "line_range",
-              "start": 796
+              "start": 798
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -42,12 +42,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
             "content": "sha256:78ac6b541627510e77069ecad30b3e04b06d47ffee54cd49d93f4e602f6dc780",
             "locator": {
-              "end": 372,
+              "end": 378,
               "kind": "line_range",
-              "start": 372
+              "start": 378
             },
             "path": "pyproject.toml"
           },
@@ -60,12 +60,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6927644eebcde470ddba3f4056c3456e02d9ef16",
+            "blob": "f4b279cc495902e20a30ab1ac548fcb9ff4ca37a",
             "content": "sha256:3f17c68b87da9a54236a67e164417ad77654c0d41cf5971ab5a019216a302e49",
             "locator": {
-              "end": 796,
+              "end": 798,
               "kind": "line_range",
-              "start": 796
+              "start": 798
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -78,12 +78,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+            "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
             "content": "sha256:78ac6b541627510e77069ecad30b3e04b06d47ffee54cd49d93f4e602f6dc780",
             "locator": {
-              "end": 372,
+              "end": 378,
               "kind": "line_range",
-              "start": 372
+              "start": 378
             },
             "path": "pyproject.toml"
           },
@@ -108,12 +108,12 @@
         },
         {
           "anchor": {
-            "blob": "68d93ce2c9d614ee8de561c18def9f4a61b797b2",
+            "blob": "57beb379563436d5f4e8097507c912b3da6e7723",
             "content": "sha256:99b60ccfb9dc974c453576282bd0f5915fcafd5decd2148e81681e49c0b552cf",
             "locator": {
-              "end": 227,
+              "end": 228,
               "kind": "line_range",
-              "start": 195
+              "start": 196
             },
             "path": "mcp/src/agents_remember/application/worktree_tools.py"
           },
@@ -181,64 +181,10 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b09d3a444b3bd5d8a3b46bc6732fe03297f7015f",
-            "content": "sha256:3f17c68b87da9a54236a67e164417ad77654c0d41cf5971ab5a019216a302e49",
+            "blob": "c12ef047b44431f4aae82a3c1521dbbe5eb5cccc",
+            "content": "sha256:9750616dc98bdf3fb74d16436462ed5e54026944f60e97108edbbde6af4c8f7b",
             "locator": {
-              "end": 499,
-              "kind": "line_range",
-              "start": 499
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "b09d3a444b3bd5d8a3b46bc6732fe03297f7015f",
-            "content": "sha256:3f17c68b87da9a54236a67e164417ad77654c0d41cf5971ab5a019216a302e49",
-            "locator": {
-              "end": 1187,
-              "kind": "line_range",
-              "start": 1187
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "b09d3a444b3bd5d8a3b46bc6732fe03297f7015f",
-            "content": "sha256:3f17c68b87da9a54236a67e164417ad77654c0d41cf5971ab5a019216a302e49",
-            "locator": {
-              "end": 1375,
-              "kind": "line_range",
-              "start": 1375
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "b09d3a444b3bd5d8a3b46bc6732fe03297f7015f",
-            "content": "sha256:3f17c68b87da9a54236a67e164417ad77654c0d41cf5971ab5a019216a302e49",
-            "locator": {
-              "end": 3078,
-              "kind": "line_range",
-              "start": 3078
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "b09d3a444b3bd5d8a3b46bc6732fe03297f7015f",
-            "content": "sha256:3f17c68b87da9a54236a67e164417ad77654c0d41cf5971ab5a019216a302e49",
-            "locator": {
-              "end": 5485,
-              "kind": "line_range",
-              "start": 5485
+              "kind": "file"
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -338,12 +284,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "68d93ce2c9d614ee8de561c18def9f4a61b797b2",
+            "blob": "57beb379563436d5f4e8097507c912b3da6e7723",
             "content": "sha256:980429e4753b3c8bd7ecfdfe4ffadb167777df946b14c5ecfd9baab41af036ab",
             "locator": {
-              "end": 243,
+              "end": 244,
               "kind": "line_range",
-              "start": 233
+              "start": 234
             },
             "path": "mcp/src/agents_remember/application/worktree_tools.py"
           },
@@ -351,12 +297,12 @@
         },
         {
           "anchor": {
-            "blob": "68d93ce2c9d614ee8de561c18def9f4a61b797b2",
+            "blob": "57beb379563436d5f4e8097507c912b3da6e7723",
             "content": "sha256:58f4385dd8a54f1066b3f4c7c57e4760a04bccd63b0e08f67e823fca5a6697cc",
             "locator": {
-              "end": 368,
+              "end": 373,
               "kind": "line_range",
-              "start": 314
+              "start": 319
             },
             "path": "mcp/src/agents_remember/application/worktree_tools.py"
           },
@@ -364,12 +310,12 @@
         },
         {
           "anchor": {
-            "blob": "68d93ce2c9d614ee8de561c18def9f4a61b797b2",
+            "blob": "57beb379563436d5f4e8097507c912b3da6e7723",
             "content": "sha256:f524fb0a4af91d49a9f2a190ba0fbc7cbcf3c6240692cc4ebcf270a8453e274e",
             "locator": {
-              "end": 464,
+              "end": 469,
               "kind": "line_range",
-              "start": 435
+              "start": 440
             },
             "path": "mcp/src/agents_remember/application/worktree_tools.py"
           },
@@ -377,12 +323,12 @@
         },
         {
           "anchor": {
-            "blob": "68d93ce2c9d614ee8de561c18def9f4a61b797b2",
+            "blob": "57beb379563436d5f4e8097507c912b3da6e7723",
             "content": "sha256:5caa2fd4b80b799d259e220611950e40350c6c539473cca268e8ff9aa6bebc89",
             "locator": {
-              "end": 405,
+              "end": 410,
               "kind": "line_range",
-              "start": 405
+              "start": 410
             },
             "path": "mcp/src/agents_remember/application/worktree_tools.py"
           },

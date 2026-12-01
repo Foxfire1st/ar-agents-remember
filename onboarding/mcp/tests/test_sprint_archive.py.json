@@ -3,8 +3,8 @@
   "proves": [
     {
       "anchor": {
-        "blob": "a7314ab8cd11328b8d8cdfb8adac64ff2dc69e45",
-        "content": "sha256:a0b99326ca09662b74e9bd8fd1f3a06526d614e31a483b8cc4f1fef02fa985b3",
+        "blob": "9231d66c067923d0c15c9c3f733e7fbb142e4657",
+        "content": "sha256:d0613d5c6a50a1bdf1565bd6d5e8f741e37fd1f90ae2aac6da31859a3e4df920",
         "locator": {
           "kind": "symbol",
           "name": "test_archive_names_every_blocked_master_in_one_refusal"
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "a7314ab8cd11328b8d8cdfb8adac64ff2dc69e45",
+        "blob": "9231d66c067923d0c15c9c3f733e7fbb142e4657",
         "content": "sha256:fade65a4a652c6304e56c4301cafb0eebeeba96c6968e1b3f3c30d497cb1b1b4",
         "locator": {
           "kind": "symbol",
@@ -43,8 +43,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a7314ab8cd11328b8d8cdfb8adac64ff2dc69e45",
-            "content": "sha256:c56e9704d9002ca7517e003e4a56d9f0051a2e43a1b75071f17e792c324000a2",
+            "blob": "9231d66c067923d0c15c9c3f733e7fbb142e4657",
+            "content": "sha256:0452a2680e09538296b6b50641abfb63cecbf0374b49734344b54f78291cecd8",
             "locator": {
               "kind": "file"
             }

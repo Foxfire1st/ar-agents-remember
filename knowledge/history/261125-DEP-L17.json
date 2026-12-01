@@ -1,0 +1,765 @@
+{
+  "closed": true,
+  "leaf": "261125-DEP-L17",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-11-30T20:41:27+01:00",
+      "by": "agent",
+      "effort": "unknown",
+      "harness": "hermes",
+      "leaf": "261125-DEP-L17",
+      "model": "opencode-go:deepseek-v4.1-flash",
+      "role": "curator",
+      "seat": "50224e6d-41eb-4ad6-9147-fc25751f44de",
+      "task": "261125-DEP",
+      "unknown": {
+        "effort": "the launch receipt does not hold the effort"
+      }
+    },
+    "reviewer": {
+      "at": "2026-11-30T20:41:27+01:00",
+      "by": "agent",
+      "effort": "unknown",
+      "harness": "hermes",
+      "leaf": "261125-DEP-L17",
+      "model": "opencode-go:deepseek-v4.1-flash",
+      "role": "reviewer",
+      "seat": "b73a92e1-03f9-418d-aafc-b39f200759f2",
+      "task": "261125-DEP",
+      "unknown": {
+        "effort": "the launch receipt does not hold the effort"
+      }
+    },
+    "round": 5,
+    "tree": "31136ffaa37dee518a371c8e3a4e3427fb888e2f",
+    "verdictRef": "notes/reports/reviewer/b73a92e1-03f9-418d-aafc-b39f200759f2/261125-DEP-L17-memory-review-verdict-r1.md"
+  },
+  "rows": [
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "bf589d8858f08c89a19fd6268a971dbc5e69cfcf",
+            "content": "sha256:2cb1998a56e97b758dc3e75ca3d1b7bdf709889c38628df45742a75444ba586c",
+            "locator": {
+              "end": 64,
+              "kind": "line_range",
+              "start": 44
+            },
+            "path": "dashboard/package.json"
+          },
+          "before": {
+            "blob": "cd8ea7c586c2171c5001232acbb298c2ad792ecc",
+            "content": "sha256:895e7796d0a99ceedc40dd4f76bad51ad2e32173ef85e3f13be249813a111845",
+            "locator": {
+              "end": 64,
+              "kind": "line_range",
+              "start": 44
+            },
+            "path": "dashboard/package.json"
+          },
+          "id": "RLZ-HDYGR9"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-20F2XJ",
+      "items": [
+        "sha256:b089ee1bc04227dceeee1dd430064d84022c8ed061589d340e7d1218d6fe7294"
+      ],
+      "reason": "The TypeScript declarations, the project configs and the compiler-API restriction are unchanged; only the Vitest range moved inside the same devDependency block. Its lines 44-66 realization is re-anchored with its meaning preserved.",
+      "revision": 1,
+      "subject": "INV-C9JJFK"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "bf589d8858f08c89a19fd6268a971dbc5e69cfcf",
+            "content": "sha256:37536dcdf9719ff07f0b9c4aed5326e42afdd143e51a03d2afd417309836b70c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/package.json"
+          },
+          "before": {
+            "blob": "cd8ea7c586c2171c5001232acbb298c2ad792ecc",
+            "content": "sha256:5796ff0bc2aa97fb2d53fd5249cad8096c6826c5a9a9822643e36527e1233f7b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/package.json"
+          },
+          "id": "RLZ-DQ09BN"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-2K384Q",
+      "items": [
+        "sha256:e2c7769be766ae23f1f874ad48f0e2e7cf24288a1afbf9ecd461cb54c34dd17b"
+      ],
+      "reason": "Reviewed the dashboard manifest change: the moved declarations are the Vitest and coverage-provider ranges on the ^5.1.2 line, which the rule already requires to be ranges with the lock resolving exact builds. The rule's statement, scope and other realizations are unchanged, so its whole-file realization is re-anchored at the candidate with its meaning preserved.",
+      "revision": 1,
+      "subject": "INV-41H1CS"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1f9eab0bd48206a4615b4d2ee5267b32b2a487a9",
+            "content": "sha256:bbd33bf4250f0bfae23a09b3af39c8cc74abc3d7d119da39419877eb9c81c16d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "b47b1b1d1e594f4e4a965079cf3c7d56229b80a6",
+            "content": "sha256:efb15bc09fe9f6d269de5d8c6504fc4c6f5163d13361a9d7afe4895e3ee07ca1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-VY12CQ"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-3A44DC",
+      "items": [
+        "sha256:57c89b5564ea60f231df3fb725da961610c459085130f4f3856ff70b0515cb89"
+      ],
+      "reason": "The profile's python-typecheck rail and its adapter are unchanged; only the rail lock digests and profileDigest were renewed for the dashboard lock. Its whole-file realization is re-anchored with its meaning preserved.",
+      "revision": 1,
+      "subject": "INV-8B9XTK"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-4YC5GJ",
+      "items": [
+        "sha256:7846c3e02a475137c673efc2f55675067520a7c1c985c52965242fbbfa3bd5da"
+      ],
+      "reason": "Confirmed CONTRIBUTING.md at the merged tip (code tree 8b277fb2 on 20c9704e): its dashboard command table still names `npm --prefix dashboard test` for the Vitest unit and component tests, with the `oxlint` lint, TypeScript `tsc -b` typecheck, codegen and e2e rows unchanged after jsdom moved to 31.0.1 and the runner stayed at 5.1.2, and every recorded link resolves at the final tree.",
+      "revision": 47,
+      "subject": "DPD-78737N"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "3a0f7e17199c4c1c09f40f420d48f59eb22fcbe2",
+            "content": "sha256:aaa1dfa917c4234a4f9c3dc043fd5796f5984b60587253498340fceec3cbea99",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/vitest.config.ts"
+          },
+          "before": {
+            "blob": "dcecc21533705201fe205b8257be883a82699824",
+            "content": "sha256:2399dfd4e146e496e9d2fb3493c555ff7afb6fde62dda6623c0b81a31e9c91cd",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/vitest.config.ts"
+          },
+          "id": "RLZ-CNW3W7"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-5M4PQX",
+      "items": [
+        "sha256:aec0fa149132450e11837170206e1d0b6e4fb6530c03b5a4633a00de39399be7"
+      ],
+      "reason": "The candidate adds clearMocks: false beside the central test and hook guards; the rule governs the guards and the async-query waits, which the candidate leaves byte-identical. Its whole-file realization is re-anchored with its meaning preserved.",
+      "revision": 1,
+      "subject": "INV-48C3DS"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-64T4NE",
+      "items": [
+        "sha256:7ca19d98045c2778ecd3769e6d969eb057ff2b282d9aced38f24a0fcf2989909",
+        "sha256:813deb9d67b95dd8507c6b8a0f31b352285bc29d53ca9b4570356f6eedb1210d",
+        "sha256:c9a948d0b9016e0c4e9ee8370750c9f33453dff84c639de90e8801dfd4e19c5a",
+        "sha256:f92e78accb06488ba4f22171d4cde9f75b2f8b7d9847afa4202a3d5a6c59d822",
+        "sha256:171d7f3d1a1b38d831a97cf48a504a054cc26206a44ded034038923b08e32fce",
+        "sha256:78a52bcf6338465eb55a98f27caa7980b7bba4c507241ca75f92ae6acb76741c",
+        "sha256:076d2c1bc20d95e0e1827b241f41aaf4378777ff03978f9c8a32ae81129be9b7",
+        "sha256:cac46fe4189fe55f0766ff85d60ba4c01ddee382b991191e8df4e6062f08aa30",
+        "sha256:683ec0cda881ffde4ba899119e2010c0f02880ba47c5b181e306245926a50cfc",
+        "sha256:42fbce8d84e299b9de3bebb31de5680028247af2e67b53cccfc3e017a94fed77",
+        "sha256:cd34490ea3ff528d81f910c5c1e63e9d0b50cbdf745d757d1fec9d7e90ce4116",
+        "sha256:2a86eba978184080b016e3911fac122341daf3f72efa8428b2fd27f7a8c8ca38",
+        "sha256:74a318df9ed1bf8cb824accc889b23492fc7fb5f87318b121d71100cc80f2795",
+        "sha256:48045af9955e85cc3fba1207ad9f3e1663c05b995aca23cbef1468057cd9926e",
+        "sha256:3efe6b9f2f6dd8732ceccc77ad3b80a2094b2a57f882a5fbba505933761e963a",
+        "sha256:b5c905c345ecb6a9a6218f51d59ad53b98681c96a2484b4f432107899b4e0a83",
+        "sha256:55d569463368d4c70688baa44b24c0f6865ebeff2bf8671f8f48cb5710a241ab",
+        "sha256:191f79e7d49802d207b05394c3314c0008460ca712aacfd84359366c53d4c515",
+        "sha256:e620e6f63317a67d942d81a0edba201d9936fcd75ea10139f756e527ad748a67",
+        "sha256:10f57304268ccd9ce7ed61c59628169f1cfba8a630080ae3458d6db241f140c2",
+        "sha256:be2dd378aa65af71f34e99a5327156a92b31539b2538df3f31043f8448e2b56a",
+        "sha256:95aad90332337c6b66bc7cc570116fcb4587ce31305595099114346d0c9a5409",
+        "sha256:70b7fc8854643ddb75d0faad6973a2a236282dc85d6492d0a210a6e526dcebbc",
+        "sha256:20026ddfc35674b93d9ae9c365289f76c62be7686c50421e45a6b90c4473e6ed",
+        "sha256:94c727b329cec18e7100381212116cc192f41eec583cce370a5171dda22f115e",
+        "sha256:431aba8c18e2921a9f3d4e273eb2561f1b8158cd8f80a9e675aef9ac22f8712c",
+        "sha256:74eebe29adac4eade0d7b5064e1182aa67abc642f657bf1c71a786b2162f3621",
+        "sha256:9dad168762ae7b0d08747aa303368615cc99644d8d7c01b848ea3ae34c0b08d9",
+        "sha256:dcb90cb1269b337ef54317d64c6ccff057823466fef3d3764abcfd6494575a26",
+        "sha256:7ad626879ef6443178044689e73880dff8f77f99b7885154b53bd6b14f72e899",
+        "sha256:d61f98644ecc7cc3b0ae61ec624e04abd0c790b5b3e89972673ffe11d8d879ba",
+        "sha256:881b2fa6aa688ecf22e561441ae2a5210bb16844289a313b1a3f0f98f615829d",
+        "sha256:e329312afc36ee1c650aa2d6cb2a5c0e9d88847fbfd27000fddee8947733cb83",
+        "sha256:124b1e7862ec5e4c02262c5091ad022fd75419968a3bb2df58ccb7f3b3959e5e",
+        "sha256:163b85ce2547f1a1cce96f127d6c82717582894804c0982bfbb48666608a5948",
+        "sha256:b57c59ffce9458c3f8a595774c3e07b3667331dfa2b73296104fccda0f3b4af1",
+        "sha256:d6b9050e04e9fee7a2e88d4cd50bbbd4cf0b0274c4cf3b8f5cb812ae304ec18a",
+        "sha256:54585b3ba7f6eaf3d815395be7bfccd0575470523b6c03d641d24737f8517000",
+        "sha256:6821fbf16f55bfdeb1f8a98ead0f3f89074c07b50e213633b5b5f33cf9b4f01c",
+        "sha256:a000694dcf9c96ecd578ae28945eb7cf641992f5b810da190d5130f2526eaa73",
+        "sha256:f7735b69a6baecedebc8d40b501165a619bf8ae32843ffeb6619878b675b8b31",
+        "sha256:fb8e210f18a0ad31ea07688022df2e7e222794db85d716e54bbd368302071da3",
+        "sha256:ad39062d8206a95597362907d2c354742aaf3724f4d9fa0e221dcbfe1f60902c",
+        "sha256:e351c10da6cd7cd09bef0f6378a5992adf256256794e7d9a82a41fa6d960d280"
+      ],
+      "reason": "Machine-generated lockfile resolution churn rather than a knowledge claim: the Vitest 5.1.2 and coverage-v8 5.1.2 pins this leaf introduces, beside the jsdom 31.0.1 and dependency-set moves DEP-R17@v1 brought into the same file, with the transitive integrity hashes both moves rewrite. Every statement memory makes about resolved versions rests on INV-9NQY2D's realization of the manifest and its recorded evidence; nothing names these transitive pins, so the hunks alter no claim.",
+      "sources": [
+        {
+          "blob": "e2d8a865ccf6fcd6ca8cd2e711dff59b87ade345",
+          "path": "dashboard/package-lock.json"
+        }
+      ],
+      "subject": "onboarding:dashboard/package-lock.json"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-6D2DRB",
+      "items": [
+        "sha256:2273b0c0f1672771f68c2e0c043887fe74a1b8a6ca7a2180de0798c2c5d026f6"
+      ],
+      "reason": "The Conventions section now names test_the_profile_rail_lock_digests_track_both_runtime_lockfiles as the check that fails when a declared rail digest no longer equals the two-lock content digest, and evidence line [9] cites the test. Every other sentence was checked against the candidate and kept.",
+      "sources": [
+        {
+          "blob": "1f9eab0bd48206a4615b4d2ee5267b32b2a487a9",
+          "path": "mcp/certification-profile-v1.json"
+        }
+      ],
+      "subject": "onboarding:mcp/certification-profile-v1.json"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-BGEMC5",
+      "items": [],
+      "reason": "The Conventions section now states that clearMocks: false keeps Vitest 4's mock-history semantics, the include sentence drops its change story, and evidence line [6] cites the setting. The remaining sentences were checked against the candidate and kept.",
+      "sources": [
+        {
+          "blob": "3a0f7e17199c4c1c09f40f420d48f59eb22fcbe2",
+          "path": "dashboard/vitest.config.ts"
+        }
+      ],
+      "subject": "onboarding:dashboard/vitest.config.ts"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1f9eab0bd48206a4615b4d2ee5267b32b2a487a9",
+            "content": "sha256:bbd33bf4250f0bfae23a09b3af39c8cc74abc3d7d119da39419877eb9c81c16d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "b47b1b1d1e594f4e4a965079cf3c7d56229b80a6",
+            "content": "sha256:efb15bc09fe9f6d269de5d8c6504fc4c6f5163d13361a9d7afe4895e3ee07ca1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-SM460F"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-CN9013",
+      "items": [
+        "sha256:10ca0e8819ca8800c55f48d06da1cdddbb17f72307868fa4ad7e83c9820c2a75"
+      ],
+      "reason": "The shipped rail list still declares the same rails with no provider-runtime rail, and the profile's digests were renewed against the sources they measure as the rule requires. Its whole-file realization is re-anchored with its meaning preserved.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-DA3RCZ",
+      "items": [
+        "sha256:5c22776225d42499b09968446777b70928bed30634abb009cdbaa206b87e310e"
+      ],
+      "reason": "The same DEP-R17@v1 test-setup rewrite reaching a second test file; the test still asserts the task entry page renders its linked record, and no claim in this leaf's memory rests on these lines.",
+      "sources": [
+        {
+          "blob": "9f54b158001c5cd593317c5f7ef28abbf477af3c",
+          "path": "dashboard/src/panels/detail-panel/taskEntryPage.test.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/detail-panel/taskEntryPage.test.tsx"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-FNV31D",
+      "items": [],
+      "reason": "The card gained one Code Commentary bullet and evidence line [4]: the manifest declares the runner and coverage provider on the ^5.1.2 line, the lock resolves 5.1.2 for both, and vitest.config.ts pins clearMocks: false. Every earlier sentence was checked against the candidate and kept.",
+      "sources": [
+        {
+          "blob": "c02972f28e3d554d9e43d3335e63c630dfa978fe",
+          "path": "dashboard/package.json"
+        }
+      ],
+      "subject": "onboarding:dashboard/package.json"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-GAHC34",
+      "items": [
+        "sha256:b785886aa88295a4cbfef6ef276604026136b328cee68476227813aea0e1cafb"
+      ],
+      "reason": "Reviewed: the route overview describes the package's transport, owners and public surfaces and states no certification-profile digest or dashboard runner fact, so the candidate leaves it correct.",
+      "sources": [
+        {
+          "blob": "1f9eab0bd48206a4615b4d2ee5267b32b2a487a9",
+          "path": "mcp/certification-profile-v1.json"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7VGMWY",
+          "revision": 2
+        },
+        {
+          "id": "INV-XG226D",
+          "revision": 2
+        },
+        {
+          "id": "INV-XWNDYE",
+          "revision": 1
+        },
+        {
+          "id": "INV-Y2SXDZ",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-PAKRJY",
+      "items": [
+        "sha256:a49254079e560ebd680fcf353c703a8e389cc74f14f486cdd8dd45adbd994fcf"
+      ],
+      "reason": "Examined all four members at their current revisions. The profile's Python runtime contract and the renewed digests keep the family's single-runtime guarantee, and no member's meaning changed.",
+      "revision": 3,
+      "subject": "FAM-Z69A94"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-Q0RWF5",
+      "items": [
+        "sha256:80b539221e3e0f266d00024217ecc4c4ea4e74675e91bb4f21d501fa5afe154e"
+      ],
+      "reason": "Reviewed against the synced candidate: the root overview describes the repository's layers and where each route lives, none of which this leaf changes. Its three changed sources — dashboard/package.json, dashboard/package-lock.json and dashboard/vitest.config.ts — moved only inside the dashboard test toolchain (Vitest 5.1.2 with coverage 5.1.2, clearMocks kept, jsdom 31.0.1 pinned by DEP-R17@v1), and no sentence of the overview names a version, a runner or a lockfile.",
+      "sources": [
+        {
+          "blob": "e2d8a865ccf6fcd6ca8cd2e711dff59b87ade345",
+          "path": "dashboard/package-lock.json"
+        },
+        {
+          "blob": "bf589d8858f08c89a19fd6268a971dbc5e69cfcf",
+          "path": "dashboard/package.json"
+        },
+        {
+          "blob": "3a0f7e17199c4c1c09f40f420d48f59eb22fcbe2",
+          "path": "dashboard/vitest.config.ts"
+        }
+      ],
+      "subject": "onboarding:overview"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-QZ0DJB",
+      "items": [
+        "sha256:3acba7c498d63a77fd3f597ec60c0fb1b2494240d6140807446e7597c81f9888",
+        "sha256:28abc539caa14dd5b6de51c791eb51629367c2f4a47c33f9f7b1429d22c9a90c"
+      ],
+      "reason": "Test-only lines rewritten by DEP-R17@v1's dashboard test-setup work (its jsdom environment and setup wiring), not by this leaf: the test's subject — a review page reading its top line — is unchanged, and no rule, decision or weakness here cites these lines.",
+      "sources": [
+        {
+          "blob": "583740f0dd312b342f41927384a27defe9aafe68",
+          "path": "dashboard/src/panels/review/reading/ReviewPage.topLine.test.tsx"
+        }
+      ],
+      "subject": "onboarding:dashboard/src/panels/review/reading/ReviewPage.topLine.test.tsx"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1f9eab0bd48206a4615b4d2ee5267b32b2a487a9",
+            "content": "sha256:bbd33bf4250f0bfae23a09b3af39c8cc74abc3d7d119da39419877eb9c81c16d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "b47b1b1d1e594f4e4a965079cf3c7d56229b80a6",
+            "content": "sha256:efb15bc09fe9f6d269de5d8c6504fc4c6f5163d13361a9d7afe4895e3ee07ca1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-8ZDDHS"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-SERTQ8",
+      "items": [
+        "sha256:22311617aca957b6704ed99559ee118d1e79db61f4882d6ca0def4cc9c55ed10"
+      ],
+      "reason": "The profile's runtime and candidate-venv proof obligations and the Python rail identities are unchanged; the renewed adapter and profile digests follow the dashboard lock. Its whole-file realization is re-anchored with its meaning preserved.",
+      "revision": 2,
+      "subject": "INV-Y2SXDZ"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-48C3DS",
+          "revision": 1
+        },
+        {
+          "id": "INV-5VQQ6S",
+          "revision": 1
+        },
+        {
+          "id": "INV-WZAMFR",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-WEKGJS",
+      "items": [
+        "sha256:659c37badaa6b7ab0e36ed379318f822807e0e0f80d61f044910231a2c72c1b9"
+      ],
+      "reason": "Examined all three members at their current revisions. The candidate changes the dashboard test configuration only by adding clearMocks: false, and the family's hang-guard, source-scan and negative-assertion guarantees are untouched, so the family record and its two routes stand.",
+      "revision": 2,
+      "subject": "FAM-98S8TF"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-WFHWBE",
+      "items": [
+        "sha256:345bf637b6c97595f71646fd287ffe557b32d41b8e8e7e04cf196b5d89373c6b"
+      ],
+      "reason": "Confirmed docs/reference/repository-certification-profile.md at the merged tip (code tree 8b277fb2 on 20c9704e): its field table still describes `profileDigest`, `runtimeInputs.lockDigest` and `configurationDigest` as the profile declares them, and the merged values (`profileDigest 4fe4598a…`, rail `lockDigest 681bdc82…`) fit those documented forms.",
+      "revision": 19,
+      "subject": "DPD-FR0VZP"
+    },
+    {
+      "considered": [
+        "FAM-98S8TF",
+        "FAM-Z69A94"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-X0M0V9",
+      "items": [
+        "sha256:e97b6799b1cb78570fd5a6f5b6af1324b1fa52089d25b24e0886512a30dd62a0"
+      ],
+      "reason": "Examined the two families reached by this leaf; neither promises the certification profile's two-lock digest carrier, so the rule belongs to no family.",
+      "revision": 1,
+      "subject": "membership:INV-JFXH4G"
+    },
+    {
+      "considered": [
+        "FAM-98S8TF",
+        "FAM-Z69A94"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-XGY4CQ",
+      "items": [
+        "sha256:17d92c809ccda0b2171047a197ed07f95a4208c81383db393a1a8fee408cd2b5"
+      ],
+      "reason": "Examined the two families reached by this leaf; neither promises the dashboard's suite-wide mock-history semantics, so the rule belongs to no family.",
+      "revision": 1,
+      "subject": "membership:INV-9NQY2D"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1f9eab0bd48206a4615b4d2ee5267b32b2a487a9",
+            "content": "sha256:fd1d2e6b00c32e321c9518c23e4549a850a2ac0fb1d17aca2a320d9423adb2ba",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "b47b1b1d1e594f4e4a965079cf3c7d56229b80a6",
+            "content": "sha256:3dde1883b8e07d68948524a53031bd38fae0e84a0005dd6f527e802821660278",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-DWBCCP"
+        }
+      ],
+      "disposition": "no_impact",
+      "id": "ROW-Z57AH3",
+      "items": [
+        "sha256:9bcbb6b249c8242f1da63fbfa1af4c978bc4904218571e133cdc2b740eaf6d50"
+      ],
+      "reason": "The declared test consumers and the selector pin are unchanged; profileDigest was renewed by its canonical owner after the rail digests moved. The line-112 realization is re-anchored with its meaning preserved, and the line-3183 realization is untouched.",
+      "revision": 2,
+      "subject": "INV-FRMTDQ"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:2b9ceb7f0d4b40fcc02df31a05aa92e0e95dad038a835ef1dfbac791abd1ef09",
+      "record": "DEC-HZ3B1V",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-30T14:43:32+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L17",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "50224e6d-41eb-4ad6-9147-fc25751f44de",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:92611efadec5ced82207e5049b2c984d2d51fd6db9cd88da20a5f9a90cc6bf06",
+      "record": "DPD-78737N",
+      "revision": 44,
+      "writer": {
+        "at": "2026-11-30T14:43:32+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L17",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "50224e6d-41eb-4ad6-9147-fc25751f44de",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:86774122cc8947bb7d9ba78c7e1f6014516047dee0711f1a617fa0a5ccdaf374",
+      "record": "DPD-78737N",
+      "revision": 45,
+      "writer": {
+        "at": "2026-11-30T17:17:26+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L17",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "50224e6d-41eb-4ad6-9147-fc25751f44de",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:19a4aff7bc726dca0f95e81a40701c0390ab50ebb75f668785a0d9f8d09372d0",
+      "record": "DPD-78737N",
+      "revision": 46,
+      "writer": {
+        "at": "2026-11-30T18:21:37+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L17",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "50224e6d-41eb-4ad6-9147-fc25751f44de",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:37fa17b80aab27ed2033d7befc8b38d371fe5f566e6db7f08c30004e73768502",
+      "record": "DPD-78737N",
+      "revision": 47,
+      "writer": {
+        "at": "2026-11-30T19:59:45+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L17",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "50224e6d-41eb-4ad6-9147-fc25751f44de",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:86ab872699cb82d024fdf1fb807a62ad554116e2e81b892220a37b4b319200a6",
+      "record": "DPD-FR0VZP",
+      "revision": 16,
+      "writer": {
+        "at": "2026-11-30T14:43:32+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L17",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "50224e6d-41eb-4ad6-9147-fc25751f44de",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:4b003de78fba706888993266039eae4cf7500e2e2614b037716641e581f8991a",
+      "record": "DPD-FR0VZP",
+      "revision": 17,
+      "writer": {
+        "at": "2026-11-30T17:17:26+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L17",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "50224e6d-41eb-4ad6-9147-fc25751f44de",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:5f528486a4c2e1f1568435d4621c6b45c87b9514190ee372df64d7aa5b6e3e61",
+      "record": "DPD-FR0VZP",
+      "revision": 18,
+      "writer": {
+        "at": "2026-11-30T18:21:37+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L17",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "50224e6d-41eb-4ad6-9147-fc25751f44de",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:4b56c9ea0420ff4eef52eb1e55ca7549f07322375554fa2586800bbf08f239e3",
+      "record": "DPD-FR0VZP",
+      "revision": 19,
+      "writer": {
+        "at": "2026-11-30T19:59:45+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L17",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "50224e6d-41eb-4ad6-9147-fc25751f44de",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:5b8b13316f538d51b6fa893f8d35d6967fe519063f36789ba70ad84d92f0342e",
+      "record": "INV-9NQY2D",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-30T14:43:32+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L17",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "50224e6d-41eb-4ad6-9147-fc25751f44de",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:c45b1eab2f9185783924abfe11918968fe93148cd9c9bd60004a1e7a606f9111",
+      "record": "INV-JFXH4G",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-30T16:15:37+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L17",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "50224e6d-41eb-4ad6-9147-fc25751f44de",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:fb1bfd7aa1edde70be3252451cd6d81a05e64d47ec0a5cc2adc37783c1109a39",
+      "record": "WKN-24RZQ0",
+      "revision": 1,
+      "writer": {
+        "at": "2026-11-30T14:43:32+01:00",
+        "by": "agent",
+        "effort": "unknown",
+        "harness": "hermes",
+        "leaf": "261125-DEP-L17",
+        "model": "opencode-go:deepseek-v4.1-flash",
+        "role": "curator",
+        "seat": "50224e6d-41eb-4ad6-9147-fc25751f44de",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "the launch receipt does not hold the effort"
+        }
+      }
+    }
+  ]
+}

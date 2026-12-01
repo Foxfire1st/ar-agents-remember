@@ -14,7 +14,7 @@ The internal transport carries one normalized code/memory closeout input and the
 
 `WorktreeArgs` retains an optional `certification_profile: Path | None` for callers with an explicit profile reference. This field does not establish a worker or automatic certification step for ordinary closeout and integration.
 
-`WorktreeArgs` carries plane-owned operation identity, candidate-tree and progress fields. Direct landing can supply its generation and callback. Ordinary synchronous adapters leave the operation callback unset.
+`WorktreeArgs` carries plane-owned operation identity, candidate-tree and progress fields. Direct landing can supply its generation and callback. Ordinary synchronous adapters leave the operation callback unset. `report_operation_progress` transitions the current tool call's named phase as well as the plane-owned callback, so closeout, integration and direct-landing phase changes reach the call's progress and timing rows.
 
 The DTO carries no authored knowledge-reconciliation field (`knowledge_resolution` does not exist), and `sync_input_refusal` admits only `continue` or `cancel` as a resolution action.
 
@@ -120,6 +120,9 @@ The current source seams include `WorktreeArgs`, `report_operation_progress`. Th
 - Direct-landing arguments carry the optional journal callback. Ordinary operation arguments describe the synchronous tool call. [12]
 
 ## Current Landed Composition
+
+
+- `report_operation_progress` transitions the current tool call's named phase as well as the plane-owned callback. [18]
 
 The internal `integration_certification_owner` field carries the typed journal-owned integration certification continuation. It defaults to absent and is not a public authorization token; the integration owner validates its own authority.
 

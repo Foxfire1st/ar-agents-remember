@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "f6f47b83263ab2c783225817007eceb7643da777",
-        "content": "sha256:6001cad00c7ff82b6c623019070dd76b4788379d0c53ae4fe529bcb75e96fbe7",
+        "blob": "2a4e8e8700474b80f8c460eec22b1a0d2fe06107",
+        "content": "sha256:56cd7768d102c39bdc4343d457998c7ca8b49c74d605dc0d2e12ceb03560f4e7",
         "locator": {
           "kind": "symbol",
           "name": "resolve_roots"
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "f6f47b83263ab2c783225817007eceb7643da777",
-        "content": "sha256:6001cad00c7ff82b6c623019070dd76b4788379d0c53ae4fe529bcb75e96fbe7",
+        "blob": "2a4e8e8700474b80f8c460eec22b1a0d2fe06107",
+        "content": "sha256:56cd7768d102c39bdc4343d457998c7ca8b49c74d605dc0d2e12ceb03560f4e7",
         "locator": {
           "kind": "symbol",
           "name": "resolve_roots"
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "f6f47b83263ab2c783225817007eceb7643da777",
+        "blob": "2a4e8e8700474b80f8c460eec22b1a0d2fe06107",
         "content": "sha256:152e30aa8f0075ed3a4adf3ba3d433b405004ce99756cb1b0a5a5021c725891f",
         "locator": {
           "kind": "symbol",
@@ -58,12 +58,12 @@
   ],
   "references": {
     "1": {
-      "note": "The scoped current source carries the module/document behavior described above.\n\nAnchor: `resolve_roots`",
+      "note": "The scoped current source carries the module/document behavior described above.",
       "targets": [
         {
           "anchor": {
-            "blob": "f6f47b83263ab2c783225817007eceb7643da777",
-            "content": "sha256:6334366e5eecd631c7c18e96cf50d8e2e4e12afe5166fc3957bf3dfd87514870",
+            "blob": "2a4e8e8700474b80f8c460eec22b1a0d2fe06107",
+            "content": "sha256:e9398083d10a60abd664e0b5052369eae0bf2ea13deaa15fbc4dc3f5b2929e09",
             "locator": {
               "kind": "file"
             }
@@ -73,23 +73,12 @@
       ]
     },
     "2": {
-      "note": "The resolver with the product Node and cache roots.\n\nAnchor: `resolve_roots`, `Source`: `scripts/pnt_sandbox/build_roots.py` (symbol `resolve_roots`, lines `116-168`).",
+      "note": "The resolver with the product Node and cache roots.\n\nAnchor: `resolve_roots`",
       "targets": [
         {
           "anchor": {
-            "blob": "f6f47b83263ab2c783225817007eceb7643da777",
-            "content": "sha256:6001cad00c7ff82b6c623019070dd76b4788379d0c53ae4fe529bcb75e96fbe7",
-            "locator": {
-              "kind": "symbol",
-              "name": "resolve_roots"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "f6f47b83263ab2c783225817007eceb7643da777",
-            "content": "sha256:6334366e5eecd631c7c18e96cf50d8e2e4e12afe5166fc3957bf3dfd87514870",
+            "blob": "2a4e8e8700474b80f8c460eec22b1a0d2fe06107",
+            "content": "sha256:e9398083d10a60abd664e0b5052369eae0bf2ea13deaa15fbc4dc3f5b2929e09",
             "locator": {
               "kind": "file"
             }

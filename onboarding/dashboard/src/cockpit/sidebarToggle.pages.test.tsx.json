@@ -3,7 +3,24 @@
   "proves": [
     {
       "anchor": {
-        "blob": "95497dc9830b61a7d1e5d364e8cf7a9dec3978e1",
+        "blob": "41374cc8afa870a303583e94ef85847a83409a7f",
+        "content": "sha256:ac4c415adbf61c9b36699d8a878ddaadfa1bb363ee3d59ecb147be9a145310cf",
+        "locator": {
+          "kind": "symbol",
+          "name": "a sidebar drag that collapses the panel > is taken as the hide: state, aria and the remembered split agree"
+        }
+      },
+      "facet": "A user layout that collapses the panel closes the toggle, marks the panel aria-hidden and inert, restores the pre-drag split before re-collapsing and writes no layout key; showing it reopens.",
+      "id": "PRF-2V4Y7P",
+      "invariant": "INV-G4CKZ7",
+      "origin": {
+        "handoffEntry": "L14-R1-F1",
+        "leaf": "261125-DEP-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "41374cc8afa870a303583e94ef85847a83409a7f",
         "content": "sha256:53a1e79b724cfb7ccc5d5d11e978e6ce4f1f5d7ab7243455dd98b566e1ff53fd",
         "locator": {
           "kind": "symbol",
@@ -17,21 +34,73 @@
         "handoffEntry": "RP16",
         "leaf": "260928-MIK-L89"
       }
+    },
+    {
+      "anchor": {
+        "blob": "41374cc8afa870a303583e94ef85847a83409a7f",
+        "content": "sha256:53a1e79b724cfb7ccc5d5d11e978e6ce4f1f5d7ab7243455dd98b566e1ff53fd",
+        "locator": {
+          "kind": "symbol",
+          "name": "draws no toggle where a page has no sidebar: the notes reader without a rail"
+        }
+      },
+      "facet": "A notes reader without a rail draws no rail toggle.",
+      "id": "PRF-PTAPTK",
+      "invariant": "INV-8QBF57",
+      "origin": {
+        "handoffEntry": "DEP-R13@v1 §3",
+        "leaf": "261125-DEP-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "41374cc8afa870a303583e94ef85847a83409a7f",
+        "content": "sha256:f09a55704de8a1c83277762ba42e4d621e08647e516575341fee54c81bfcadc5",
+        "locator": {
+          "kind": "symbol",
+          "name": "a sidebar drag that collapses the panel > still saves an ordinary separator split"
+        }
+      },
+      "facet": "A user drag that stays above the collapse threshold leaves the toggle open and stores the dragged split.",
+      "id": "PRF-WQJCCW",
+      "invariant": "INV-G4CKZ7",
+      "origin": {
+        "handoffEntry": "L14-R1-F1",
+        "leaf": "261125-DEP-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "41374cc8afa870a303583e94ef85847a83409a7f",
+        "content": "sha256:d5c00e4b5090b2a8fb461ad472be9f1e300377b2c04f25dee871f422767e3633",
+        "locator": {
+          "end": 200,
+          "kind": "line_range",
+          "start": 171
+        }
+      },
+      "facet": "Each resizable page's sidebar hides to a zero-flex panel with its separator removed, keeps the toggle reachable outside it, gives the main column the width, stores the choice and restores it on a new mount.",
+      "id": "PRF-ZN1FP5",
+      "invariant": "INV-8QBF57",
+      "origin": {
+        "handoffEntry": "DEP-R13@v1 §3",
+        "leaf": "261125-DEP-L14"
+      }
     }
   ],
   "realizes": [],
   "references": {
     "1": {
-      "note": "Exact page-side population\n\nAnchor: \"const PAGES: PageWalk[] = [\"",
+      "note": "Exact page-side population",
       "targets": [
         {
           "anchor": {
-            "blob": "95497dc9830b61a7d1e5d364e8cf7a9dec3978e1",
-            "content": "sha256:5cde29b7bd225cbc8a7af9eaa974104d0d2949473efc06817a6255d069ecca83",
+            "blob": "41374cc8afa870a303583e94ef85847a83409a7f",
+            "content": "sha256:322a1ebd4a1e14325054803882febe5d91461f14df6f74d822c2f5df2f1e1fe4",
             "locator": {
-              "end": 143,
+              "end": 162,
               "kind": "line_range",
-              "start": 111
+              "start": 130
             }
           },
           "kind": "test"
@@ -39,16 +108,16 @@
       ]
     },
     "2": {
-      "note": "Hide/reachability/width/storage/remount contract\n\nAnchor: \"it.each(PAGES)('$name: hides, stays reachable, gives its width, is remembered', async (walk) => {\"",
+      "note": "Hide/reachability/width/storage/remount contract",
       "targets": [
         {
           "anchor": {
-            "blob": "95497dc9830b61a7d1e5d364e8cf7a9dec3978e1",
-            "content": "sha256:d0ee2d31f71192d7bc3482ac815a16b399b3e3d110f377490973609e020833b2",
+            "blob": "41374cc8afa870a303583e94ef85847a83409a7f",
+            "content": "sha256:c3e90daec7ea808088ac39ef4ea744b90b77c61b4baddb637ec8bd764ec7b39a",
             "locator": {
-              "end": 180,
+              "end": 199,
               "kind": "line_range",
-              "start": 151
+              "start": 170
             }
           },
           "kind": "test"
@@ -60,12 +129,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "95497dc9830b61a7d1e5d364e8cf7a9dec3978e1",
+            "blob": "41374cc8afa870a303583e94ef85847a83409a7f",
             "content": "sha256:53a1e79b724cfb7ccc5d5d11e978e6ce4f1f5d7ab7243455dd98b566e1ff53fd",
             "locator": {
-              "end": 188,
+              "end": 208,
               "kind": "line_range",
-              "start": 182
+              "start": 202
             }
           },
           "kind": "test"

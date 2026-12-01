@@ -1,0 +1,67 @@
+{
+  "closed": true,
+  "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-20",
+  "rows": [],
+  "schema": "ar-history/v1",
+  "sharedRevisions": [
+    {
+      "record": "DEC-VBM1RG",
+      "revision": 2
+    },
+    {
+      "record": "DPD-21GMJ5",
+      "revision": 16
+    },
+    {
+      "record": "DPD-3E9E2R",
+      "revision": 20
+    },
+    {
+      "record": "DPD-6528VF",
+      "revision": 16
+    },
+    {
+      "record": "DPD-86HJGF",
+      "revision": 37
+    },
+    {
+      "record": "DPD-GNFCSM",
+      "revision": 14
+    },
+    {
+      "record": "DPD-PMZ21Z",
+      "revision": 28
+    },
+    {
+      "record": "DPD-TXRND9",
+      "revision": 22
+    },
+    {
+      "record": "DPD-ZMQ523",
+      "revision": 41
+    },
+    {
+      "record": "INV-HERZ7X",
+      "revision": 3
+    }
+  ],
+  "written": [
+    {
+      "contentDigest": "sha256:c9dcf042bbd9e30f901054028cd6a24402cbe3a070236ad27920684c1a3947fd",
+      "record": "DEC-VBM1RG",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-01T08:48:07+01:00",
+        "by": "product",
+        "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-20",
+        "effort": "none",
+        "harness": "product",
+        "model": "none",
+        "operation": "crossing-merge",
+        "role": "product",
+        "seat": "product",
+        "task": "261125_DEPENDENCIES-BROUGHT-CURRENT"
+      }
+    }
+  ]
+}

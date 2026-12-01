@@ -5,7 +5,7 @@
 
 ## Purpose
 
-The note-only revision has a registered `CitationNoteRevisionResponse` carrying the selected card/reference, repairing leaf, preview/change state, target/reference counts and before/after digests. `tool_answer` gives it a 1,200-token shaped bound, and `public_roster` advertises its name. These declarations describe response and delivery contracts, not a performed write.
+The note-only revision has a registered `CitationNoteRevisionResponse` carrying the selected card/reference, repairing leaf, preview/change state, target/reference counts and before/after digests. `tool_answer` gives it a 1,200-token shaped bound, and `public_roster` advertises its name. These declarations describe response and delivery contracts, not a performed write. The host port model carries the seat host's address and port and their selection rules.
 
 Capsule operation selection now carries an explicit all/sections audience contract. Sections-mode validation examines the complete source before projecting common and addressed text. Declared step-detail references carry source, revision, bytes and named step separately from inline blocks; the selected-content seal does not change their original source revisions or tool grants.
 
@@ -220,6 +220,8 @@ The stored record's writer stamp is product metadata. Owner history carries revi
 ### Repo-Internal References
 
 - **Retained historical source account — superseded by the current route account:** Capsule skill references and semantic digest exclude diagnostic output. [309]
+
+- The host port model carries the seat host's address and port and their selection rules. [350]
 
 
 - Citation responses carry optional background identity. [338]

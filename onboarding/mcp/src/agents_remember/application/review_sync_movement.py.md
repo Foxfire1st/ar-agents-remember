@@ -125,7 +125,6 @@ movement is folded into the staleness the review publishes**, while an absence s
 
 
 
-- The sync tool's projection point, where the write half is attached after the Git work has finished. [25]
 
 
 
@@ -147,3 +146,6 @@ same repository and coordination-root boundary, and the relocation boundary that
 absolute task root is the one ICR-R12/R13 own for the generation record and ICR-R21 owns for the receipt.
 No cross-repo reference row is recorded here because no cited range proves a repository or external-system
 boundary.
+
+
+- The sync tool's projection point, where the write half is attached after the Git work has finished. [25]

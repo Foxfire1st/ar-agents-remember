@@ -1,0 +1,55 @@
+{
+  "path": "mcp/src/agents_remember/cli/paseo_catalog_reader.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "A fresh read keeps the saved answer for whatever the host did not answer.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "793fb486660e158a1e889c23b0ca1cb1f8576501",
+            "content": "sha256:3ecea42399a823de404aa98f30aee2213fb08843ca902ae1d326c7ee29057af9",
+            "locator": {
+              "kind": "symbol",
+              "name": "read_catalog"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "The saved answer is served without a bridge read.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "793fb486660e158a1e889c23b0ca1cb1f8576501",
+            "content": "sha256:89910127786d6cd32c04e66d3641234fc14fb8ea0f6e1ce1a172834e4c20960b",
+            "locator": {
+              "kind": "symbol",
+              "name": "read_saved_catalog"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "Role profiles come from the same operation's answer.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "793fb486660e158a1e889c23b0ca1cb1f8576501",
+            "content": "sha256:456090296ca12e2ee304d3fe710a455dc74378eefd3b9c59bca3725c89472323",
+            "locator": {
+              "kind": "symbol",
+              "name": "read_role_profiles"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

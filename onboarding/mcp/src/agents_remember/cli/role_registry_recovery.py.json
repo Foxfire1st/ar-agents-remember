@@ -1,54 +1,16 @@
 {
   "path": "mcp/src/agents_remember/cli/role_registry_recovery.py",
-  "realizes": [
-    {
-      "anchor": {
-        "blob": "d6c1e1c987e94ba2e07c90e56183a129fc848e18",
-        "content": "sha256:c4e7b434d65168237e397bc265bd8ca30407210caca93b148d53eacc80c1496f",
-        "locator": {
-          "kind": "symbol",
-          "name": "RoleRegistryActivityReader"
-        }
-      },
-      "id": "RLZ-HDNBXZ",
-      "invariant": "INV-MT07ZE",
-      "origin": {
-        "handoffEntry": "BUG-R20@v1 rule 2, 3, 5",
-        "leaf": "261112-BUG-L20"
-      },
-      "rationale": "An unqualified recovery does not invoke the snapshot that would wake another recovery. Independent host input can retry.",
-      "role": "enforcement"
-    },
-    {
-      "anchor": {
-        "blob": "d6c1e1c987e94ba2e07c90e56183a129fc848e18",
-        "content": "sha256:913ecbb9965cc8844da094c189e3a7d939ca4b221923a68318e986a6113ecddb",
-        "locator": {
-          "kind": "symbol",
-          "name": "recover_role_registry"
-        }
-      },
-      "id": "RLZ-YK9MPP",
-      "invariant": "INV-MT07ZE",
-      "origin": {
-        "handoffEntry": "BUG-R20@v1 rule 2, 3, 5",
-        "leaf": "261112-BUG-L20"
-      },
-      "rationale": "The dashboard composes positive host history, eligible exact reads and one conditional receipt enumeration before applying the registry update.",
-      "role": "primary-authority"
-    }
-  ],
+  "realizes": [],
   "references": {
     "1": {
-      "note": "Inventory admits receipt-backed recovery and requires usable exact evidence for reclamation.",
+      "note": "Inventory admits receipt-backed recovery and requires usable exact evidence for reclamation.\n\nAnchor: `recover_role_registry`",
       "targets": [
         {
           "anchor": {
-            "blob": "d6c1e1c987e94ba2e07c90e56183a129fc848e18",
-            "content": "sha256:913ecbb9965cc8844da094c189e3a7d939ca4b221923a68318e986a6113ecddb",
+            "blob": "69ea0bde5e999474770d3f140a2db859c7bfcfb6",
+            "content": "sha256:45c398f0a31c06b04d04e6cb5121c1010bda690dcfeac91d7bcc9ea6f347ed63",
             "locator": {
-              "kind": "symbol",
-              "name": "recover_role_registry"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -56,15 +18,14 @@
       ]
     },
     "2": {
-      "note": "A failed inventory qualification returns before a snapshot can publish the attempt's next input.",
+      "note": "A failed inventory qualification returns before a snapshot can publish the attempt's next input.\n\nAnchor: `RoleRegistryActivityReader`",
       "targets": [
         {
           "anchor": {
-            "blob": "d6c1e1c987e94ba2e07c90e56183a129fc848e18",
-            "content": "sha256:c4e7b434d65168237e397bc265bd8ca30407210caca93b148d53eacc80c1496f",
+            "blob": "69ea0bde5e999474770d3f140a2db859c7bfcfb6",
+            "content": "sha256:45c398f0a31c06b04d04e6cb5121c1010bda690dcfeac91d7bcc9ea6f347ed63",
             "locator": {
-              "kind": "symbol",
-              "name": "RoleRegistryActivityReader"
+              "kind": "file"
             }
           },
           "kind": "code"

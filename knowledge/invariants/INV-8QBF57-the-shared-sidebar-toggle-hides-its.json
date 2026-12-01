@@ -1,0 +1,51 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "A hide that leaves its mounted panel occupying layout or reachable strands a hidden pane's controls while the toggle reports it open. The page walk proves each resizable page's hide and reachability, and the notes-without-rail case proves the exception the rule keeps."
+  },
+  "applicability": "Every dashboard sidebar whose panel is mounted inside a resizable-panels group and hidden by the shared SidebarToggle: the Knowledge tree and aside, the File Viewer explorer, the change-set rail and the notes rail.",
+  "conditions": [
+    "The hidden panel stays mounted and collapses to its zero collapsed size in its group, so the main panel takes the released width.",
+    "A hidden panel is aria-hidden and inert and its separator is hidden and disabled, so nothing inside it stays reachable.",
+    "Showing the panel expands it again and restores the split the group had before the hide.",
+    "The hide rides the toggle's own per-page, per-side open state (cockpit.sidebar.<page>.<side>), so the panel and the control report one state."
+  ],
+  "exclusions": [
+    "Per-page and per-side visibility storage, and the review chat's closed-first exception (INV-PHBM6X).",
+    "A user separator drag across the collapse threshold, which the drag-hide record owns."
+  ],
+  "id": "INV-8QBF57",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "dashboard/src/cockpit/sidebarToggle.pages.test.tsx walk (8 cases) covers hide, toggle reachability, released width, stored state and reload; real-browser File Viewer 26/74 hide/show"
+      ],
+      "path": "261125-DEP-L14-curator-pass-1"
+    },
+    "handoffEntry": "DEP-R13@v1 §3",
+    "leaf": "261125-DEP-L14",
+    "task": "261125-DEP"
+  },
+  "revision": 2,
+  "schema": "ar-invariant/v1",
+  "statement": "The shared sidebar toggle hides its mounted panel in place — the main content takes the released width, the panel is aria-hidden and inert, and the toggle stays reachable — and showing restores the split.",
+  "supersedes": [],
+  "title": "The shared sidebar toggle hides its mounted panel in place",
+  "writer": {
+    "at": "2026-11-30T08:53:49+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L14",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "364fa7f8-447b-587c-be17-0fe67556476b",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

@@ -3,8 +3,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "8cfbfe42cda23045025c901a5c99af2d5318b9f9",
-        "content": "sha256:4255553124f5eb32950c5a0af53aaffea3596648e269efd87a5b6d088f9314c2",
+        "blob": "ed59621ee175228b3b6d723677965d7535d9d1b8",
+        "content": "sha256:b316f371dddfb1424efd5b7a67d056e004aa12f76ff4c0e614d53d160fc8c5cd",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-651WZV",
+      "invariant": "INV-C9JJFK",
+      "origin": {
+        "handoffEntry": "A-L23-C9",
+        "leaf": "261125-DEP-L23"
+      },
+      "rationale": "The restricted-import rule refuses the retired alias specifier for every linted dashboard file.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "ed59621ee175228b3b6d723677965d7535d9d1b8",
+        "content": "sha256:b316f371dddfb1424efd5b7a67d056e004aa12f76ff4c0e614d53d160fc8c5cd",
         "locator": {
           "kind": "file"
         }

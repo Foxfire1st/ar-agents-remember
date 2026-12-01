@@ -40,7 +40,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c4083e5b45f31a554b90363161810fe855741d5c",
+            "blob": "c65f0bdf48a35066b30989088a1e5496eca59546",
             "content": "sha256:42146cce5f9d3c1a8e570f8b81ec838edcd3380f1961b1c6102adddc0bc728c6",
             "locator": {
               "end": 172,
@@ -53,7 +53,7 @@
         },
         {
           "anchor": {
-            "blob": "c4083e5b45f31a554b90363161810fe855741d5c",
+            "blob": "c65f0bdf48a35066b30989088a1e5496eca59546",
             "content": "sha256:2390eb3bfb4a970fb8a3f7b637fb107cc128866f17f83f2a822ef51bde2e4e85",
             "locator": {
               "end": 293,
@@ -194,12 +194,12 @@
       ]
     },
     "9": {
-      "note": "ReaderLayout exposes the shared left toggle only for a present rail and applies the same visibility state to the panel and handle. Anchor: \"function ReaderLayout(\"",
+      "note": "ReaderLayout exposes the shared left toggle only for a present rail and applies the same visibility state to the panel and handle.",
       "targets": [
         {
           "anchor": {
-            "blob": "c4083e5b45f31a554b90363161810fe855741d5c",
-            "content": "sha256:f54e8e08220ef270cbbb28d53a16bc560235fc237c33418cbc1d29c14a3c21c0",
+            "blob": "c65f0bdf48a35066b30989088a1e5496eca59546",
+            "content": "sha256:867d957fce5e84213bd09bfb675c05b8fad8e48b6f6603b24743404bbedaaf87",
             "locator": {
               "end": 601,
               "kind": "line_range",

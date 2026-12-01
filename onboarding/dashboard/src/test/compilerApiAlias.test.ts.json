@@ -1,0 +1,194 @@
+{
+  "path": "dashboard/src/test/compilerApiAlias.test.ts",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "f8ef50803a37116e6798b93f72d2ac7ea699b043",
+        "content": "sha256:b18b8caeb83d86a77eabb40356b0246954c994e465e160682c889236696eb32d",
+        "locator": {
+          "kind": "symbol",
+          "name": "the TypeScript 6 compiler-API alias stays retired > is imported by no dashboard source"
+        }
+      },
+      "facet": "No scanned source imports the retired alias specifier.",
+      "id": "PRF-5W0231",
+      "invariant": "INV-C9JJFK",
+      "origin": {
+        "handoffEntry": "A-L23-C9",
+        "leaf": "261125-DEP-L23"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "f8ef50803a37116e6798b93f72d2ac7ea699b043",
+        "content": "sha256:6893ca9c04bdaeb3a7000ecf4bf3236e7ab026388b12db74983980d806aff117",
+        "locator": {
+          "kind": "symbol",
+          "name": "the unstable compiler surface has exactly one seam > is reached only from the seam module"
+        }
+      },
+      "facet": "Exactly one module, compilerProgram.ts, imports typescript/unstable/*.",
+      "id": "PRF-7SHP6Q",
+      "invariant": "INV-C9JJFK",
+      "origin": {
+        "handoffEntry": "A-L23-C9",
+        "leaf": "261125-DEP-L23"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "f8ef50803a37116e6798b93f72d2ac7ea699b043",
+        "content": "sha256:9196195fec7e23e4a241984fb2ee23483a1a980f2fae2d3140306321248f8211",
+        "locator": {
+          "kind": "symbol",
+          "name": "the TypeScript 6 compiler-API alias stays retired > is absent from package.json and the lock"
+        }
+      },
+      "facet": "The manifest and lock contain no alias entry.",
+      "id": "PRF-YBJBP4",
+      "invariant": "INV-C9JJFK",
+      "origin": {
+        "handoffEntry": "A-L23-C9",
+        "leaf": "261125-DEP-L23"
+      }
+    }
+  ],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "f8ef50803a37116e6798b93f72d2ac7ea699b043",
+        "content": "sha256:64f1a5f4ed4852221f832a838d9d73504a9d9a3e2da4e728a913d69d4893080a",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-RP9P6M",
+      "invariant": "INV-C9JJFK",
+      "origin": {
+        "handoffEntry": "A-L23-C9",
+        "leaf": "261125-DEP-L23"
+      },
+      "rationale": "Fails if the manifest, the lock or any scanned dashboard source admits the retired alias, or if a second module imports the unstable surface.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "The header states why the test exists beside the lint rule and why root config files are scanned.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f8ef50803a37116e6798b93f72d2ac7ea699b043",
+            "content": "sha256:6e69722f7a8a5bb790851bb9c46722e515a2cc563a693e52d0b6b8849e3dcf92",
+            "locator": {
+              "end": 17,
+              "kind": "line_range",
+              "start": 1
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "The scanned roots and root-script enumeration skip node_modules, dist and declaration files.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f8ef50803a37116e6798b93f72d2ac7ea699b043",
+            "content": "sha256:64edb85459de55f67c2b2b9e0373923470db837880c7e18b1f924ae401192341",
+            "locator": {
+              "kind": "symbol",
+              "name": "scannedSources"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "`importersOf` matches the whole quoted specifier after from/import/require.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f8ef50803a37116e6798b93f72d2ac7ea699b043",
+            "content": "sha256:7e823a1f975c0c25eebb831cb95f330999ff4c79767eeff70b4a14f186138b4f",
+            "locator": {
+              "kind": "symbol",
+              "name": "importersOf"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "`importersUnder` matches any specifier under `typescript/unstable/`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f8ef50803a37116e6798b93f72d2ac7ea699b043",
+            "content": "sha256:21ef8280f805ed1dca4dcfa854d0bdb231c7aa07522bd586db8723bcd8c2ede3",
+            "locator": {
+              "kind": "symbol",
+              "name": "importersUnder"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "5": {
+      "note": "The alias is absent from the manifest and the lock.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f8ef50803a37116e6798b93f72d2ac7ea699b043",
+            "content": "sha256:a30fc9483f3540e23e1be6f51015794dea4f25333e33e7b9432a9378394d0bd5",
+            "locator": {
+              "end": 83,
+              "kind": "line_range",
+              "start": 78
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "6": {
+      "note": "No scanned dashboard source imports the alias.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f8ef50803a37116e6798b93f72d2ac7ea699b043",
+            "content": "sha256:44659e2bfd59c8ab36e1b8cb9437afa517543bf878c734c1bffd3b88b7033320",
+            "locator": {
+              "end": 87,
+              "kind": "line_range",
+              "start": 84
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "7": {
+      "note": "Exactly one module imports the unstable surface, and it is the seam.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f8ef50803a37116e6798b93f72d2ac7ea699b043",
+            "content": "sha256:b849bc08a287ffde76adeecac022376700a91949e89b2e56ec309f063d5a3cea",
+            "locator": {
+              "end": 93,
+              "kind": "line_range",
+              "start": 89
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

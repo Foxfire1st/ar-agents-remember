@@ -6,7 +6,7 @@
 
 ## Purpose
 
-The canvas package owns the execution environment for a generated review page and the capability that authors one. It states a single isolation policy, creates host-owned sessions, speaks a closed message protocol, resolves evidence requests against an admitted revision, gates publication on a model-free load, serves a pinned offline kit, and keeps the presenter's attempts and publication confined. It does not own evidence admission (MIK-R102), durable revision lineage and reclamation (MIK-R103), or product assembly and comprehension examples (MIK-R106), and a generated page receives no dashboard, AR, local-service or credential authority.
+The canvas package owns the execution environment for a generated review page and the capability that authors one. It states a single isolation policy, creates host-owned sessions, speaks a closed message protocol, resolves evidence requests against an admitted revision, gates publication on a model-free load, serves a pinned offline kit, and keeps the presenter's attempts and publication confined. It does not own evidence admission (MIK-R102), durable revision lineage and reclamation (MIK-R103), or product assembly and comprehension examples (MIK-R106), and a generated page receives no dashboard, AR, local-service or credential authority. The explainer workspace's provenance is read from the seat's own workspace under its agent id.
 
 ## Hot Path Summary
 
@@ -91,6 +91,8 @@ Both static readiness (`readiness.py`) and the browser prospective load (`canvas
 - A request is debited from the session's rate before the caller parses it, so refusal work is bounded as well. [9]
 
 - The host resolves an evidence reference only against the revision's own admitted packet, or refuses it by name. [10]
+
+- The explainer workspace's provenance is read from the seat's own workspace under its agent id. [24]
 
 - Publication loads the exact prospective revision once without a model before any ready pointer moves. [12]
 

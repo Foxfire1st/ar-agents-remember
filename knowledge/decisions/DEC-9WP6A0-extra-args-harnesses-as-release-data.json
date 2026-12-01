@@ -1,0 +1,98 @@
+{
+  "admission": {
+    "criteria": [
+      "real_alternatives"
+    ],
+    "justification": "The ruling weighs a real rejected design with its reason and the condition that would bring it back."
+  },
+  "alternatives": [
+    {
+      "option": "Store extraArgsProviders in package_data/paseo_host/contract.json and read it in the kernel at settings load, failing a missing or malformed key with no default.",
+      "reason": "The list is a release fact about the shipped host contract; reading it where the node pin is read keeps one release-data home and fails loudly at load.",
+      "status": "chosen"
+    },
+    {
+      "option": "Keep the list as a module literal (EXTRA_ARGS_PROVIDER_IDS) in the kernel.",
+      "reason": "A module holding only the literal hides the name by placement and duplicates a release fact outside the host contract.",
+      "reconsider_when": "The host release contract stops carrying harness capabilities, or another release-data consumer makes a module literal the only place the list can be read.",
+      "status": "rejected"
+    }
+  ],
+  "consequences": [
+    "The kernel reads the list from the release contract at settings load.",
+    "A missing or malformed list fails the load instead of defaulting."
+  ],
+  "context": "The kernel owns the list of harnesses whose host takes extra command-line arguments, and the list must not hide a release fact in an arbitrary module.",
+  "decider": "Architect f8972358 concurring with the DEP Manager, R10 and its addendum",
+  "id": "DEC-9WP6A0",
+  "links": [
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "394d479142fdaa5d8c201c64c3e355d02bc7966c",
+        "content": "sha256:f86ee360b164e8a5f25e2461393a27189bce51f34d9b1a721f6d17bbd2050d4f",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/package_data/paseo_host/contract.json"
+      }
+    },
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "5bb31ecafb0c8f7416b18b423f5c9981faf7d2ac",
+        "content": "sha256:c07a38722994d695dfa0f05a5fdb5d943581e161dae97044a3f0afcf244fd883",
+        "locator": {
+          "kind": "symbol",
+          "name": "EXTRA_ARGS_HARNESSES"
+        },
+        "path": "mcp/src/agents_remember/kernel/_agentic_settings_core.py"
+      }
+    },
+    {
+      "relation": "explains",
+      "target": "INV-9DMNQS"
+    },
+    {
+      "alternative": 1,
+      "relation": "reconsider_on",
+      "target": {
+        "blob": "394d479142fdaa5d8c201c64c3e355d02bc7966c",
+        "content": "sha256:f86ee360b164e8a5f25e2461393a27189bce51f34d9b1a721f6d17bbd2050d4f",
+        "locator": {
+          "kind": "file"
+        },
+        "path": "mcp/src/agents_remember/package_data/paseo_host/contract.json"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "pytest tests/test_extra_harness_args.py tests/test_paseo_no_harness_name.py (+4 files): 181 passed; role-reports/worker/fd3e1d29-f387-4e6d-b340-c8a9e3af6e92/role-launch/261125-DEP-L25-worker-fd3e1d29-f387-4e6d-b340-c8a9e3af6e92.md §Worker edits this round"
+      ],
+      "path": "261125-DEP-L25-curator-handoff.json"
+    },
+    "handoffEntry": "PKG RULINGS R10 storage (B)",
+    "leaf": "261125-DEP-L25",
+    "task": "261125-DEP"
+  },
+  "revision": 1,
+  "schema": "ar-decision/v1",
+  "status": "active",
+  "supersedes": [],
+  "writer": {
+    "at": "2026-11-30T19:34:01+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L25",
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "role": "curator",
+    "seat": "92b24fa5-3153-47f7-904a-ebdace35d027",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

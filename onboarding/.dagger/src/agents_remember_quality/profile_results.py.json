@@ -1,0 +1,22 @@
+{
+  "path": ".dagger/src/agents_remember_quality/profile_results.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "The terminal result renderers extend observed run facts without inventing step outcomes.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "90715d500a632bde4ce79f916e0becd39576e5da",
+            "content": "sha256:1d1fb1be4fb800c47a955ad91d638155711812686396a4ac69c60cf22ca04ee1",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

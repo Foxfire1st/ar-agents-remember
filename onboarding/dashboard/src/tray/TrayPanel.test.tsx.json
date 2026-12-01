@@ -51,6 +51,23 @@
         "handoffEntry": "TRAY12",
         "leaf": "260928-MIK-L89"
       }
+    },
+    {
+      "anchor": {
+        "blob": "ae6a12860b5be5bb665cf5d1b8a5b41445843932",
+        "content": "sha256:d60bff65ec715a2ee4a6002e1617382758d5c335b3c01eff2a6834758a5e9554",
+        "locator": {
+          "kind": "symbol",
+          "name": "takes a pasted PNG as an image pick while it is open"
+        }
+      },
+      "facet": "A pasted PNG becomes an image pick under the jsdom environment, exercising the bootstrap's object-URL functions.",
+      "id": "PRF-ZNZV0P",
+      "invariant": "INV-Q3KBXN",
+      "origin": {
+        "handoffEntry": "DEP-R17@v1 §2 — jsdom 31 test bootstrap object URLs",
+        "leaf": "261125-DEP-L18"
+      }
     }
   ],
   "realizes": [],

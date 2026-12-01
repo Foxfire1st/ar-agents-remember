@@ -1,0 +1,80 @@
+{
+  "admission": {
+    "criteria": [
+      "real_alternatives",
+      "constrains_future_work"
+    ],
+    "justification": "Two real options were weighed — keep the old mock-history default or adopt the new one — and the choice binds every later change to the dashboard test configuration."
+  },
+  "alternatives": [
+    {
+      "option": "Declare clearMocks: false in dashboard/vitest.config.ts and keep Vitest 4's mock-history semantics.",
+      "reason": "The setting is the one suite-wide switch for mock history; keeping it false makes the runner move behavior-neutral for every existing test.",
+      "status": "chosen"
+    },
+    {
+      "option": "Accept Vitest 5's clearMocks: true default.",
+      "reason": "It would clear mock call history before every test and change what the existing suite observes, which is a test-behavior change inside a dependency-upgrade leaf.",
+      "reconsider_when": "Every dashboard test that depends on mock call history across tests declares its own clearing, so the suite no longer relies on the Vitest 4 default.",
+      "status": "rejected"
+    }
+  ],
+  "consequences": [
+    "Every dashboard test keeps Vitest 4's mock-history semantics.",
+    "A later removal or flip of the setting changes the mock behavior of the whole suite at once."
+  ],
+  "context": "DEP-R16@v1 moves the dashboard runner to the ^5.1.2 line. Vitest 5 changes clearMocks to default true, so it clears every mock's recorded calls before each test, where Vitest 4 kept that history unless a test asked. The 304-file, 2555-test dashboard suite was written and passing under the Vitest 4 default, and the requirement's non-goals keep test behavior out of the upgrade.",
+  "decider": "The leaf's implementation choice, recorded by the Worker in the DEP-R16@v1 attempt and accepted by the independent code Reviewer in the baseline verdict.",
+  "id": "DEC-HZ3B1V",
+  "links": [
+    {
+      "relation": "constrains",
+      "target": "INV-9NQY2D"
+    },
+    {
+      "relation": "constrains",
+      "target": "route:dashboard"
+    },
+    {
+      "relation": "motivated_change_to",
+      "target": {
+        "id": "DEP-R16",
+        "packet": "requirements/DEP-R16-v1-17-vitest-5.md",
+        "task": {
+          "path": "261125_dependencies-brought-current",
+          "repository": "agents-remember"
+        },
+        "version": "v1"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "Vitest 5.1.2 migration guide: clearMocks now defaults to true; the config keeps false with its reason (261125-DEP-L17 worker report §3); focused Vitest 34/34 and typecheck exit 0 on the frozen tree."
+      ],
+      "path": "handoff.json"
+    },
+    "handoffEntry": "261125-DEP-L17 §clearMocks kept-semantics",
+    "leaf": "261125-DEP-L17",
+    "task": "261125-DEP"
+  },
+  "revision": 1,
+  "schema": "ar-decision/v1",
+  "status": "active",
+  "supersedes": [],
+  "writer": {
+    "at": "2026-11-30T14:43:32+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L17",
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "role": "curator",
+    "seat": "50224e6d-41eb-4ad6-9147-fc25751f44de",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

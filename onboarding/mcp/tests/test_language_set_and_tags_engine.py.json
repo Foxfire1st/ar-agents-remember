@@ -3,8 +3,8 @@
   "proves": [
     {
       "anchor": {
-        "blob": "3bcf61065b321f937b927f8332b5e2ec0ac2fd07",
-        "content": "sha256:343d1736eac3d872956b7cef84b52826ed85794fb43645ff18a3c1cdbf6ad6d5",
+        "blob": "9db088d9d7ec58e13e249c42a22ffbd64f6b7ea8",
+        "content": "sha256:d1af72ddbc3747f8d937fbb0eab7f3d58d52744c36cdb9472c13f7aacddb678d",
         "locator": {
           "kind": "symbol",
           "name": "test_lean_suffix_is_permanently_reserved_from_tree_sitter_providers"
@@ -20,14 +20,14 @@
     },
     {
       "anchor": {
-        "blob": "3bcf61065b321f937b927f8332b5e2ec0ac2fd07",
-        "content": "sha256:2eba54eac478ab9bdb53a04759957812ea188fe9a806fb5ff5fb820a66eb664a",
+        "blob": "9db088d9d7ec58e13e249c42a22ffbd64f6b7ea8",
+        "content": "sha256:bc425ed41efd05d9a1a233f7e56308eeda3bdb4cd41f96b3e8d8a885c68303d7",
         "locator": {
           "kind": "symbol",
           "name": "test_language_set_derives_extractor_version_and_isolates_caches"
         }
       },
-      "facet": "Verifies extractor_version derivation from tree-sitter 0.26.1 and query digests, and isolates extents, observe, CodeSnapshot, CodeObjects, and read_anchors across default vs scoped LanguageSet.",
+      "facet": "Verifies extractor_version derivation from tree-sitter 0.27.0 and query digests, and isolates extents, observe, CodeSnapshot, CodeObjects, and read_anchors across default vs scoped LanguageSet.",
       "id": "PRF-34323P",
       "invariant": "INV-KQ8BKK",
       "origin": {
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "3bcf61065b321f937b927f8332b5e2ec0ac2fd07",
+        "blob": "9db088d9d7ec58e13e249c42a22ffbd64f6b7ea8",
         "content": "sha256:b0323973c97f76e3f3ed88c49a25eaa3f8bcc42e03aec3baa143423651c4e12e",
         "locator": {
           "kind": "symbol",
@@ -54,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "3bcf61065b321f937b927f8332b5e2ec0ac2fd07",
+        "blob": "9db088d9d7ec58e13e249c42a22ffbd64f6b7ea8",
         "content": "sha256:e85c79541e5fedd388d935fe1ec58bf1ff2b09eb8d748b791c7e5093fd63f0cf",
         "locator": {
           "kind": "symbol",
@@ -71,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "3bcf61065b321f937b927f8332b5e2ec0ac2fd07",
+        "blob": "9db088d9d7ec58e13e249c42a22ffbd64f6b7ea8",
         "content": "sha256:d80beb2d35fa6a065fc8a27142e5e2bd3a513643b67659f6dbebc3af2e411d4e",
         "locator": {
           "kind": "symbol",
@@ -94,8 +94,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3bcf61065b321f937b927f8332b5e2ec0ac2fd07",
-            "content": "sha256:343d1736eac3d872956b7cef84b52826ed85794fb43645ff18a3c1cdbf6ad6d5",
+            "blob": "9db088d9d7ec58e13e249c42a22ffbd64f6b7ea8",
+            "content": "sha256:d1af72ddbc3747f8d937fbb0eab7f3d58d52744c36cdb9472c13f7aacddb678d",
             "locator": {
               "kind": "symbol",
               "name": "test_lean_suffix_is_permanently_reserved_from_tree_sitter_providers"
@@ -110,8 +110,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3bcf61065b321f937b927f8332b5e2ec0ac2fd07",
-            "content": "sha256:2eba54eac478ab9bdb53a04759957812ea188fe9a806fb5ff5fb820a66eb664a",
+            "blob": "9db088d9d7ec58e13e249c42a22ffbd64f6b7ea8",
+            "content": "sha256:bc425ed41efd05d9a1a233f7e56308eeda3bdb4cd41f96b3e8d8a885c68303d7",
             "locator": {
               "kind": "symbol",
               "name": "test_language_set_derives_extractor_version_and_isolates_caches"
@@ -126,7 +126,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3bcf61065b321f937b927f8332b5e2ec0ac2fd07",
+            "blob": "9db088d9d7ec58e13e249c42a22ffbd64f6b7ea8",
             "content": "sha256:e85c79541e5fedd388d935fe1ec58bf1ff2b09eb8d748b791c7e5093fd63f0cf",
             "locator": {
               "kind": "symbol",
@@ -142,7 +142,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3bcf61065b321f937b927f8332b5e2ec0ac2fd07",
+            "blob": "9db088d9d7ec58e13e249c42a22ffbd64f6b7ea8",
             "content": "sha256:4ccf46246f49c2e1202994e779647fbe1cd11600440555389f6cabf62612108c",
             "locator": {
               "kind": "symbol",
@@ -158,7 +158,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3bcf61065b321f937b927f8332b5e2ec0ac2fd07",
+            "blob": "9db088d9d7ec58e13e249c42a22ffbd64f6b7ea8",
             "content": "sha256:d80beb2d35fa6a065fc8a27142e5e2bd3a513643b67659f6dbebc3af2e411d4e",
             "locator": {
               "kind": "symbol",
@@ -174,7 +174,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3bcf61065b321f937b927f8332b5e2ec0ac2fd07",
+            "blob": "9db088d9d7ec58e13e249c42a22ffbd64f6b7ea8",
             "content": "sha256:b0323973c97f76e3f3ed88c49a25eaa3f8bcc42e03aec3baa143423651c4e12e",
             "locator": {
               "kind": "symbol",

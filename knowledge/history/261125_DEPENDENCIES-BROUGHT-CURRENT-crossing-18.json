@@ -1,0 +1,329 @@
+{
+  "closed": true,
+  "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-18",
+  "rows": [],
+  "schema": "ar-history/v1",
+  "sharedRevisions": [
+    {
+      "record": "DPD-21GMJ5",
+      "revision": 16
+    },
+    {
+      "record": "DPD-633P3W",
+      "revision": 24
+    },
+    {
+      "record": "DPD-6528VF",
+      "revision": 16
+    },
+    {
+      "record": "DPD-9F0Q8G",
+      "revision": 11
+    },
+    {
+      "record": "DPD-GNFCSM",
+      "revision": 13
+    },
+    {
+      "record": "DPD-MQCJK4",
+      "revision": 24
+    },
+    {
+      "record": "DPD-Q4APMS",
+      "revision": 38
+    },
+    {
+      "record": "DPD-ZMQ523",
+      "revision": 39
+    }
+  ],
+  "written": [
+    {
+      "contentDigest": "sha256:54e4593ec52374d2b00ad34166f9254415f742ba8d51e66fb376348c0fab7fc7",
+      "record": "DPD-21GMJ5",
+      "revision": 16,
+      "writer": {
+        "at": "2026-12-01T02:03:32+01:00",
+        "by": "product",
+        "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-18",
+        "effort": "none",
+        "harness": "product",
+        "model": "none",
+        "operation": "crossing-merge",
+        "role": "product",
+        "seat": "product",
+        "task": "261125_DEPENDENCIES-BROUGHT-CURRENT"
+      }
+    },
+    {
+      "contentDigest": "sha256:53e77a5b485dbfa3aae63b90e12b587d80b139ef740ed94f69192fc56884f6f1",
+      "record": "DPD-633P3W",
+      "revision": 25,
+      "writer": {
+        "at": "2026-12-01T02:31:30+01:00",
+        "by": "agent",
+        "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-18",
+        "effort": "unknown",
+        "harness": "unknown",
+        "model": "unknown",
+        "role": "unknown",
+        "seat": "unknown",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "no launch receipt of the caller was found",
+          "harness": "no launch receipt of the caller was found",
+          "model": "no launch receipt of the caller was found",
+          "role": "the write request named no caller",
+          "seat": "the write request named no caller"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:969bc82d0d0a7d37d8cc128d54296f3e51e2fcd95580aaa30236b9bcbc1d97fa",
+      "record": "DPD-6528VF",
+      "revision": 16,
+      "writer": {
+        "at": "2026-12-01T02:03:32+01:00",
+        "by": "product",
+        "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-18",
+        "effort": "none",
+        "harness": "product",
+        "model": "none",
+        "operation": "crossing-merge",
+        "role": "product",
+        "seat": "product",
+        "task": "261125_DEPENDENCIES-BROUGHT-CURRENT"
+      }
+    },
+    {
+      "contentDigest": "sha256:85c9ed2838ebfba9c8e013757ad1850da13e13068e0db6edd2093f548a0fae1c",
+      "record": "DPD-78737N",
+      "revision": 49,
+      "writer": {
+        "at": "2026-12-01T02:31:30+01:00",
+        "by": "agent",
+        "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-18",
+        "effort": "unknown",
+        "harness": "unknown",
+        "model": "unknown",
+        "role": "unknown",
+        "seat": "unknown",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "no launch receipt of the caller was found",
+          "harness": "no launch receipt of the caller was found",
+          "model": "no launch receipt of the caller was found",
+          "role": "the write request named no caller",
+          "seat": "the write request named no caller"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:f850d284c48481802c04032af28111c7ba9cdd5cc2734338eab37866754bdce6",
+      "record": "DPD-8PE0G9",
+      "revision": 27,
+      "writer": {
+        "at": "2026-12-01T02:31:30+01:00",
+        "by": "agent",
+        "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-18",
+        "effort": "unknown",
+        "harness": "unknown",
+        "model": "unknown",
+        "role": "unknown",
+        "seat": "unknown",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "no launch receipt of the caller was found",
+          "harness": "no launch receipt of the caller was found",
+          "model": "no launch receipt of the caller was found",
+          "role": "the write request named no caller",
+          "seat": "the write request named no caller"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:9d183b4db249f4919069150ed89c85272dcfc86cf07992b4adb0eccd8380a252",
+      "record": "DPD-B540GW",
+      "revision": 26,
+      "writer": {
+        "at": "2026-12-01T02:31:30+01:00",
+        "by": "agent",
+        "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-18",
+        "effort": "unknown",
+        "harness": "unknown",
+        "model": "unknown",
+        "role": "unknown",
+        "seat": "unknown",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "no launch receipt of the caller was found",
+          "harness": "no launch receipt of the caller was found",
+          "model": "no launch receipt of the caller was found",
+          "role": "the write request named no caller",
+          "seat": "the write request named no caller"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:201b3808e20bf12c3e09dadd4b7581bebc7f4ffc8e549dce0743107a05321b58",
+      "record": "DPD-FR0VZP",
+      "revision": 22,
+      "writer": {
+        "at": "2026-12-01T02:31:30+01:00",
+        "by": "agent",
+        "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-18",
+        "effort": "unknown",
+        "harness": "unknown",
+        "model": "unknown",
+        "role": "unknown",
+        "seat": "unknown",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "no launch receipt of the caller was found",
+          "harness": "no launch receipt of the caller was found",
+          "model": "no launch receipt of the caller was found",
+          "role": "the write request named no caller",
+          "seat": "the write request named no caller"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:42400d8537b07a0cc9d03939cf5ee96f4553b22e430c97ae6d2e307b7ede39d1",
+      "record": "DPD-GHEXS9",
+      "revision": 24,
+      "writer": {
+        "at": "2026-12-01T02:31:30+01:00",
+        "by": "agent",
+        "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-18",
+        "effort": "unknown",
+        "harness": "unknown",
+        "model": "unknown",
+        "role": "unknown",
+        "seat": "unknown",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "no launch receipt of the caller was found",
+          "harness": "no launch receipt of the caller was found",
+          "model": "no launch receipt of the caller was found",
+          "role": "the write request named no caller",
+          "seat": "the write request named no caller"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:314183aed922019c3131bc79383dff3619dc992f8ff8935d274123e0949cae98",
+      "record": "DPD-GNFCSM",
+      "revision": 14,
+      "writer": {
+        "at": "2026-12-01T02:31:30+01:00",
+        "by": "agent",
+        "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-18",
+        "effort": "unknown",
+        "harness": "unknown",
+        "model": "unknown",
+        "role": "unknown",
+        "seat": "unknown",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "no launch receipt of the caller was found",
+          "harness": "no launch receipt of the caller was found",
+          "model": "no launch receipt of the caller was found",
+          "role": "the write request named no caller",
+          "seat": "the write request named no caller"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:647a669d623e4e4e3a411070ced2163f6944da4ed66511abfe0971e95bf3c033",
+      "record": "DPD-K2QMWQ",
+      "revision": 32,
+      "writer": {
+        "at": "2026-12-01T02:31:30+01:00",
+        "by": "agent",
+        "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-18",
+        "effort": "unknown",
+        "harness": "unknown",
+        "model": "unknown",
+        "role": "unknown",
+        "seat": "unknown",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "no launch receipt of the caller was found",
+          "harness": "no launch receipt of the caller was found",
+          "model": "no launch receipt of the caller was found",
+          "role": "the write request named no caller",
+          "seat": "the write request named no caller"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:2fcf85037b0e0f396e6ae5ea707b7ba8258ad3c562456e7bd19d833f019401bb",
+      "record": "DPD-Q4APMS",
+      "revision": 39,
+      "writer": {
+        "at": "2026-12-01T02:31:30+01:00",
+        "by": "agent",
+        "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-18",
+        "effort": "unknown",
+        "harness": "unknown",
+        "model": "unknown",
+        "role": "unknown",
+        "seat": "unknown",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "no launch receipt of the caller was found",
+          "harness": "no launch receipt of the caller was found",
+          "model": "no launch receipt of the caller was found",
+          "role": "the write request named no caller",
+          "seat": "the write request named no caller"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:aafa01cf51c5a004f733e85026830796790ab5425a812cbc3c21690c8823999f",
+      "record": "DPD-ZMQ523",
+      "revision": 40,
+      "writer": {
+        "at": "2026-12-01T02:31:30+01:00",
+        "by": "agent",
+        "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-18",
+        "effort": "unknown",
+        "harness": "unknown",
+        "model": "unknown",
+        "role": "unknown",
+        "seat": "unknown",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "no launch receipt of the caller was found",
+          "harness": "no launch receipt of the caller was found",
+          "model": "no launch receipt of the caller was found",
+          "role": "the write request named no caller",
+          "seat": "the write request named no caller"
+        }
+      }
+    },
+    {
+      "contentDigest": "sha256:29cdecdc052c677c3e41fa6c09a81bf6457a606de48d6a88a8917a0e6a004394",
+      "record": "DPD-ZT8YY7",
+      "revision": 56,
+      "writer": {
+        "at": "2026-12-01T02:31:30+01:00",
+        "by": "agent",
+        "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-18",
+        "effort": "unknown",
+        "harness": "unknown",
+        "model": "unknown",
+        "role": "unknown",
+        "seat": "unknown",
+        "task": "261125-DEP",
+        "unknown": {
+          "effort": "no launch receipt of the caller was found",
+          "harness": "no launch receipt of the caller was found",
+          "model": "no launch receipt of the caller was found",
+          "role": "the write request named no caller",
+          "seat": "the write request named no caller"
+        }
+      }
+    }
+  ]
+}

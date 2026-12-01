@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "894337341a71e224837a3c71a9c77a3e457f04fc",
+        "blob": "72612fec611a74fdc77119b3e4e7a46e9d3a1eae",
         "content": "sha256:3fc44a9a4769d0b10674ce6539134be17fd386b325029a62881fe8cf0f68c0b6",
         "locator": {
           "kind": "symbol",
@@ -22,15 +22,14 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Origin selection, unlisted-origin refusal, the named unavailable states, workspace-less availability, route header handling and origin normalisation are asserted in this file.",
+      "note": "Origin selection, unlisted-origin refusal, the named unavailable states, workspace-less availability, route header handling and origin normalisation are asserted in this file.\n\nAnchor: `PaseoFrameTests`",
       "targets": [
         {
           "anchor": {
-            "blob": "894337341a71e224837a3c71a9c77a3e457f04fc",
-            "content": "sha256:3dbdab462545330731f20e80c9aa0fb91a0b06f9210db57799b8b49390d3e0cf",
+            "blob": "72612fec611a74fdc77119b3e4e7a46e9d3a1eae",
+            "content": "sha256:503de4b6bdd62be06c425779ecb2d11683ab88e23c16b5f5aa82a2e2b072e32f",
             "locator": {
-              "kind": "symbol",
-              "name": "PaseoFrameTests"
+              "kind": "file"
             }
           },
           "kind": "test"
@@ -42,7 +41,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "894337341a71e224837a3c71a9c77a3e457f04fc",
+            "blob": "72612fec611a74fdc77119b3e4e7a46e9d3a1eae",
             "content": "sha256:3fc44a9a4769d0b10674ce6539134be17fd386b325029a62881fe8cf0f68c0b6",
             "locator": {
               "kind": "symbol",

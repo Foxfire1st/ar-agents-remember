@@ -5,9 +5,9 @@
     ],
     "justification": "Treating absent event history as an empty turn would lose hand-over evidence and could send a silent-turn wake for work that already handed over."
   },
-  "applicability": "Parent-wake handling for agent.turn.after on the product’s pinned Paseo 0.16.2 host.",
+  "applicability": "Parent-wake handling for agent.turn.after on the product’s pinned Paseo 0.17.4 host.",
   "conditions": [
-    "The 0.16.2 SDK event exposes agent identity, available turn identity and outcome. The server wire payload adds an empty timeline for compatibility.",
+    "The 0.17.4 SDK event exposes agent identity, available turn identity and outcome. The server wire payload adds an empty timeline for compatibility.",
     "The adapter requests the whole held timeline with direction tail and limit 0, restores each supplied row turn ID and passes null on a failed read."
   ],
   "exclusions": [
@@ -31,16 +31,5 @@
   "schema": "ar-invariant/v1",
   "statement": "The Paseo plugin reads the ended turn through context.paseo.agents.ref(id).timeline.refetch. The Paseo 0.16.2 SDK event exposes no turn history, and a refetched hand-over still counts for its own turn.",
   "supersedes": [],
-  "title": "The Paseo plugin reads an ended turn through timeline refetch",
-  "writer": {
-    "at": "2026-12-01T03:26:32+01:00",
-    "by": "agent",
-    "effort": "high",
-    "harness": "claude",
-    "leaf": "261112-BUG-L69",
-    "model": "claude-opus-5-5",
-    "role": "curator",
-    "seat": "a4354dbd-fd58-4f43-be35-d67006aad81f",
-    "task": "261112-BUG"
-  }
+  "title": "The Paseo plugin reads an ended turn through timeline refetch"
 }

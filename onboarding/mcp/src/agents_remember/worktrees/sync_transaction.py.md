@@ -12,15 +12,14 @@ Contract-addressed driver for resumable source synchronization.
 
 ### Logic
 
-Input validation and stable journal routing precede mutation. Only merge-memory/skip-memory, an omitted or `repository-default` sync source, and continue/cancel are admitted. Dirty moving candidates are parked/restored under their own recorded stash. [1] [2]
+Input validation and stable journal routing precede mutation. Only merge-memory/skip-memory, an omitted or `repository-default` sync source, and continue/cancel are admitted. Dirty moving candidates are parked/restored under their own recorded stash. [1] [2] The automatic driver reports its code-side run, memory-side run, memory knowledge validation and finalization as the `sync-code`, `sync-memory`, `sync-knowledge-validation` and `sync-finalize` progress phases.
 
-Code settles before memory; _paired_code supplies its result for structural memory merge and validation. _continue_resolution selects the retained side and finishes staged merge or parked reapply before automatic progress resumes. Journal merge/converted-fast-forward refusal violations (first 50 plus total). Merge repair revalidates; incoming-tree refusal names source repair, cancel and fresh sync. Memory completion clears refusal. [4] [6] [9]
+Code settles before memory; _paired_code supplies its result for structural memory merge and validation. _continue_resolution selects the retained side and finishes staged merge or parked reapply before automatic progress resumes. Journal merge/converted-fast-forward refusal violations (first 50 plus total). Merge repair revalidates; incoming-tree refusal names source repair, cancel and fresh sync. Memory completion clears refusal. [6]
 
 A retained merge reaches repository-hook diagnosis only after the commit command fails. A failed staged comparison keeps its Git diagnostic and returns `sync-resolution-incomplete`. If hook diagnosis itself fails, its distinct diagnostic is added to the original evidence.
 
 A continued code-side commit that reaches the commit-check bound, or whose hook changes a tracked file, is caught as a typed `BoundedSyncCommitError` and `_commit_check_stopped` answers `sync-commit-check-failed`. The summary names the limit, the retained hook log, the staged paths the check judged, the tracked files the hook changed and any surviving escaped PIDs, and offers `continue` or `cancel`; `HEAD`, `MERGE_HEAD` and the pinned index remain the merge's.
 
-Structural report paths survive retained conflicts/conversion. No canonical row conflict, accepted decision list or reconcile-cycling state is authored. [5]
 
 
 `sync_contract_under_authority` validates input choices and reads the enclosure-root journal. It
@@ -194,10 +193,13 @@ No external Domain Documentation entries are configured. Source and test asserti
 No additional configured cross-repository contract is asserted.
 
 - Retained merge classifies the hook only after a failed commit command and retains comparison diagnostics. [50]
-- Moving candidate park. [2]
+
+- Dirty moving candidates are parked and restored under their own recorded stash. [2]
 - The validator's refusal is mapped to its own state with a recovery line, on the automatic path and the retained-conflict continuation. [35]
 - The side run names the crossing owner (leaf or master, and the task ID) and journals the crossing report path. [36]
-- Validator refusal retains repair state. [4]
+- Validator refusal retains the repair state. [4]
 - The driver uses one paired-code/owner context for merge and resumed capture. [47]
-- Structural report journaling. [5]
-- Current continuation. [9]
+- Structural report paths survive retained conflicts/conversion. No canonical row conflict, accepted decision list or reconcile-cycling state is authored. [5]
+- `_continue_resolution` selects the retained side and finishes the staged merge or parked reapply before automatic progress resumes. [9]
+
+- The automatic driver reports its code side, memory side, memory knowledge validation and finalization as named progress phases. [53]

@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "f5004e3f8aab0d49d896e53f228f8c7dbf041656",
+        "blob": "52cf88ba68dd441c5c7c74ac87d38f72d1c45f31",
         "content": "sha256:b4267ce911a138f03c3f540ee01f084c86dc81aec962340389cdb47e13b16d96",
         "locator": {
           "kind": "symbol",
@@ -20,11 +20,11 @@
     },
     {
       "anchor": {
-        "blob": "f5004e3f8aab0d49d896e53f228f8c7dbf041656",
-        "content": "sha256:d7a8874b4dc33814a2657360146e1aef3c42c1a69c49a3689f9ea535d7f08034",
+        "blob": "52cf88ba68dd441c5c7c74ac87d38f72d1c45f31",
+        "content": "sha256:47b4aa2d898a690afcd4c86e241f71fc5aabb8eacab866914f5bbed093c31812",
         "locator": {
           "kind": "symbol",
-          "name": "test_chat_address_for_surfaces_bridge_import_error"
+          "name": "test_chat_address_for_surfaces_host_adapter_import_error"
         }
       },
       "facet": "A failed import of paseo_bridge raises ImportError directly instead of UnboundLocalError in the exception handler.",
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "f5004e3f8aab0d49d896e53f228f8c7dbf041656",
+        "blob": "52cf88ba68dd441c5c7c74ac87d38f72d1c45f31",
         "content": "sha256:4f07d132857c04fdfd47298f63897424297f5e1e482920bbe9a4efad50d5774b",
         "locator": {
           "kind": "symbol",
@@ -54,8 +54,8 @@
     },
     {
       "anchor": {
-        "blob": "f5004e3f8aab0d49d896e53f228f8c7dbf041656",
-        "content": "sha256:ab18b15b2fc7ed1adf152ddc1e8bb401afc763a4ae7270147f71d933d46085dd",
+        "blob": "52cf88ba68dd441c5c7c74ac87d38f72d1c45f31",
+        "content": "sha256:2290b3fdabe3972d65cf1bd186cd262548028cea3b2b50913a1e8bd313fa8f0f",
         "locator": {
           "kind": "symbol",
           "name": "test_chat_address_for_reports_bridge_failure_detail"
@@ -77,7 +77,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f5004e3f8aab0d49d896e53f228f8c7dbf041656",
+            "blob": "52cf88ba68dd441c5c7c74ac87d38f72d1c45f31",
             "content": "sha256:4f07d132857c04fdfd47298f63897424297f5e1e482920bbe9a4efad50d5774b",
             "locator": {
               "kind": "symbol",
@@ -93,7 +93,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f5004e3f8aab0d49d896e53f228f8c7dbf041656",
+            "blob": "52cf88ba68dd441c5c7c74ac87d38f72d1c45f31",
             "content": "sha256:b4267ce911a138f03c3f540ee01f084c86dc81aec962340389cdb47e13b16d96",
             "locator": {
               "kind": "symbol",
@@ -104,7 +104,7 @@
         },
         {
           "anchor": {
-            "blob": "f5004e3f8aab0d49d896e53f228f8c7dbf041656",
+            "blob": "52cf88ba68dd441c5c7c74ac87d38f72d1c45f31",
             "content": "sha256:c9c09f5154f0fdc02aff81c6f35970d2611c6c52099a0cf0dd623c70ca2f00d0",
             "locator": {
               "kind": "symbol",
@@ -115,7 +115,7 @@
         },
         {
           "anchor": {
-            "blob": "f5004e3f8aab0d49d896e53f228f8c7dbf041656",
+            "blob": "52cf88ba68dd441c5c7c74ac87d38f72d1c45f31",
             "content": "sha256:1770bf39edd600bfff39f5eeb746a95fade945cae1b4874c09cebec29fd036a4",
             "locator": {
               "kind": "symbol",
@@ -127,26 +127,14 @@
       ]
     },
     "3": {
-      "note": "`chat_address_for` surfaces a real `ModuleNotFoundError` when lazy-importing `paseo_bridge` fails, and catches `PaseoBridgeFailure` from `bridge_call` as `chatAddressDetail` with `chatAddress: None`.",
+      "note": "`chat_address_for` surfaces a real `ModuleNotFoundError` when lazy-importing `paseo_bridge` fails, and catches `PaseoBridgeFailure` from `bridge_call` as `chatAddressDetail` with `chatAddress: None`.\n\nAnchor: `test_chat_address_for_surfaces_bridge_import_error`; `test_chat_address_for_reports_bridge_failure_detail`",
       "targets": [
         {
           "anchor": {
-            "blob": "f5004e3f8aab0d49d896e53f228f8c7dbf041656",
-            "content": "sha256:d7a8874b4dc33814a2657360146e1aef3c42c1a69c49a3689f9ea535d7f08034",
+            "blob": "52cf88ba68dd441c5c7c74ac87d38f72d1c45f31",
+            "content": "sha256:db40b1c44cffd5f383d632aeaf85f20d8cc9995162fc1e433e59eeac8f08da0f",
             "locator": {
-              "kind": "symbol",
-              "name": "test_chat_address_for_surfaces_bridge_import_error"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "f5004e3f8aab0d49d896e53f228f8c7dbf041656",
-            "content": "sha256:ab18b15b2fc7ed1adf152ddc1e8bb401afc763a4ae7270147f71d933d46085dd",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_chat_address_for_reports_bridge_failure_detail"
+              "kind": "file"
             }
           },
           "kind": "test"

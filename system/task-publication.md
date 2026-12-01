@@ -203,6 +203,10 @@ the board item to `Done`, and update the master's delivered summary, its count a
 closes `completed` when its last leaf lands; a closed leaf or a summary never measures sprint completion
 on its own.
 
+**Master-to-`main` pull requests.** Every pull request that lands a master line onto `main` includes
+`Closes #<number>` in its body for each completed leaf issue that the merge lands on `main`, and omits
+`Closes` for any still-open multi-increment leaf until its final close condition is met.
+
 **Branch policy.** `main` is pull-request gated: never push to it directly. Ordinary work uses
 `feat/<slug>` or `fix/<slug>`; AR work uses the task lines `ar/<task id>`, a leaf in its worktree. Delete
 a head branch only when it is finished as a unit of work — a master's line only once that master is

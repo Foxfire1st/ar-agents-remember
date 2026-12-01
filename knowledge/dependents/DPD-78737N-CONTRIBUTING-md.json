@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "4df4d1089db984855b5545424079443788e54969",
-    "commit": "9d465fb438736deb20ca50a35be3fec482755025",
+    "codeTree": "1af3b5fc6bceecef7c85ff6948ed1f3bf46042a5",
+    "commit": "1c534bfcaa02b3e347d05f03e1ad98219196cef2",
     "role": "curator",
-    "statement": "CONTRIBUTING.md holds unchanged at candidate tree 4df4d108: mcp/tests/test-evidence-lanes.toml only adds mcp/tests/test_knowledge_read_defaults.py to unit-regression, leaving the seven lanes, budgets, hooks, and catalog procedures true.",
-    "task": "261112-BUG-L79",
+    "statement": "Audited CONTRIBUTING.md at 3.2.0 Freeze 3 tree 1af3b5fc (after Manager Path B M-2 edit): ## Generated copies now includes scripts/sync-playwright-version.py (explainer-browser.lock.json) and states all four pre-commit generated-copy checks matching .githooks/_gate.sh:212-221; repository map, Python 3.14 bootstrap, dashboard commands, pytest budgets, lanes, closeout/landing checks, and Dagger certification all hold.",
+    "task": "261125-DEP-L32",
     "uncommitted": true
   },
   "document": "CONTRIBUTING.md",
@@ -17,11 +17,11 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 43,
+  "revision": 54,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+      "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
       "kind": "file",
       "path": "pyproject.toml"
     },
@@ -46,7 +46,7 @@
       "path": "setup-hooks.sh"
     },
     {
-      "blob": "659a38ec04220822e81341aef0f77c0357f31b6e",
+      "blob": "83630576dc31af97ed2ad92b73336ea24b484717",
       "kind": "file",
       "path": ".githooks/_gate.sh"
     },
@@ -56,7 +56,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "6927644eebcde470ddba3f4056c3456e02d9ef16",
+      "blob": "f4b279cc495902e20a30ab1ac548fcb9ff4ca37a",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -71,12 +71,12 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "72fab32729140db99b44b8a4ae10e5bac1dc2660",
+      "blob": "c68db00bda00b3cbc716e32df91612b77984989d",
       "kind": "file",
       "path": ".dagger/src/agents_remember_quality/main.py"
     },
     {
-      "blob": "be2f723338b8e84844d9e966c3d42f3df4b89148",
+      "blob": "f370516b289af1087dec35c1fb50ef208fd94ae6",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -116,12 +116,12 @@
       "path": "scripts/test-under-load.sh"
     },
     {
-      "blob": "19a9318dc06a4d006000ca1613a11d647966e0ff",
+      "blob": "681868bc0c46162dbd53800fb0495ee3fe9820fc",
       "kind": "file",
       "path": "dashboard/package.json"
     },
     {
-      "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
+      "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/primitives/runtime_config.py"
     },
@@ -131,12 +131,12 @@
       "path": "mcp/src/agents_remember/kernel/primitives/checkout_coordination.py"
     },
     {
-      "blob": "0988ee6b13058fa73ce31467ccdca20cdecbf369",
+      "blob": "c55978d0c1f6ac3656af873596e343717d6127eb",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/modules/quality/dagger_authority.py"
     },
     {
-      "blob": "8634c5737fc80f98a695df3620a2c6910fb459f0",
+      "blob": "23967965354dc31075f60ca4f1d3988a190345c2",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/modules/quality/clean_executor.py"
     },
@@ -210,16 +210,5 @@
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/modules/quality/execution/sandbox.py"
     }
-  ],
-  "writer": {
-    "at": "2026-12-01T17:57:18+01:00",
-    "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L79",
-    "model": "gemini-4-neon-high",
-    "role": "curator",
-    "seat": "9e3c5a17-4b82-4f90-a6d1-120117300001",
-    "task": "261112-BUG"
-  }
+  ]
 }

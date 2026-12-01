@@ -7,7 +7,7 @@ The current source facts below replace the former operative inventory. The separ
 - Current start performs no provider setup and writes no provider lifecycle settings; `StartExecution` carries only `dry_run` and `lifecycle_finalize_task_tool` accepts no `teardown_providers` flag.
 - Worktree start/attach no longer adopt or switch an ambient lifecycle, and an already-bound session supplies no start refusal. lifecycleId remains stable contract/event-scope identity; native task-stage publication has its own owner.
 
-Ordinary closeout apply and integration enter their worktree owners synchronously and return the reached result. Worktree status reads retained operation rows. Only a direct-landing generation supports executable journal controls.
+Ordinary closeout apply and integration enter their worktree owners synchronously and return the reached result. Worktree status reads retained operation rows. Only a direct-landing generation supports executable journal controls. Sync admission, the sync tool call and its review rebinding, and closeout admission, input, transaction and receipt each run inside a named progress phase, so their durations reach the daily tool log.
 
 After a successful non-dry-run integration the tool also asks the process's review-prewarm worker for the master's next base index and discards the answer, so the landing's own result and duration never depend on the prewarm.
 
@@ -342,11 +342,9 @@ Certification refusals use the same projector when a `routeReview` finding is pr
 all original findings and gate-start facts. The catches remain narrow (`RouteReviewError` and
 `CertificationContractError`); no broad fallback or task-document mutation occurs in this adapter.
 
-- Closeout apply and integration call their synchronous transaction owners. The separate direct-landing recovery route retains the accepted generation. [1]
 
 - Public status observes the stable journal through the canonical locator and preserves it in the result. [2]
 
-- Public sync forwards typed memory choice, continue/cancel control and the repository-default source after configured-contract admission. [3]
 
 - The checkpoint landing entry point admits the contract and delegates the whole decision to the worktree layer. [4]
 
@@ -362,7 +360,6 @@ all original findings and gate-start facts. The catches remain narrow (`RouteRev
 
 
 
-- Route-review refusals are projected once with exact contract guidance through the shared route-review and certification-refusal owners. [9]
 
 
 
@@ -380,7 +377,6 @@ all original findings and gate-start facts. The catches remain narrow (`RouteRev
 - Worktree service behavior is owned by the worktree modules, which this manager module re-exports. [22]
 
 
-- **The sync measures its own rebinding after the Git transaction and its contract write, so no review obligation can gate or refuse a completed sync; what it measured is a carrying sync's own resolved pair, published additively on the result.** [23]
 
 ## Series-Contract Notes
 
@@ -512,3 +508,8 @@ field is additive: a caller that does not read it sees the sync result it always
 - The finalizer behind `lifecycle_finalize_task`: it refuses a disabled contract, answers the contract's readiness blockers, verifies cleanup, then reconciles the task documents and returns the finalized result.  Anchor: `finalize_result` [21]
 
 - Worktree response models define the public tool envelopes and context summary, including activation/admission fields and the checkpoint-landing envelope.  Anchor: `WorktreeSummary` `WorktreeCheckpointLandingResponse` [8]
+
+- Sync admission, the sync tool call and its review rebinding, and closeout admission, input, transaction and receipt run inside named progress phases. [27]
+
+
+- Closeout apply and integration call their synchronous transaction owners. The separate direct-landing recovery route retains the accepted generation. [1]

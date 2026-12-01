@@ -6,9 +6,9 @@
     ],
     "justification": "The four exact pin declarations must agree or provisioning and plugin typechecking can select different host releases. The native manifest independently declares the supported minimum."
   },
-  "applicability": "The packaged build selecting Paseo 0.16.2: release-owned host contract, reproducible host package tree and lock, plugin SDK dependency and host requirement.",
+  "applicability": "The packaged build selecting Paseo 0.17.4: release-owned host contract, reproducible host package tree and lock, plugin SDK dependency and host requirement.",
   "conditions": [
-    "The build selects the exact 0.16.2 host release; package declarations and the npm-written lock agree.",
+    "The build selects the exact 0.17.4 host release; package declarations and the npm-written lock agree.",
     "The plugin SDK pins the host release. The native plugin manifest states the minimum supported host as Paseo >=0.15.0."
   ],
   "exclusions": [
@@ -27,27 +27,23 @@
     "leaf": "260928-MIK-L123",
     "task": "260928-MIK"
   },
-  "revision": 4,
+  "revision": 5,
   "schema": "ar-invariant/v1",
-  "statement": "The bundled Paseo host contract, host manifest and complete npm lock pin @getpaseo/cli to 0.16.2. The plugin development SDK pins the same release and the plugin manifest requires Paseo >=0.15.0.",
+  "statement": "The bundled Paseo host contract, host manifest and complete npm lock pin @getpaseo/cli to 0.17.4. The plugin development SDK pins the same release and the plugin manifest requires Paseo >=0.15.0.",
   "supersedes": [],
+  "title": "The bundled Paseo host contract pins one release across its carriers",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
+    "at": "2026-11-29T14:18:46+01:00",
+    "by": "agent",
     "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "261112-BUG-L10",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "261112-BUG",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L19",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "93cb31b9-a78b-5573-a039-7bc33f30774a",
+    "task": "261125-DEP",
     "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
+      "effort": "the launch receipt does not hold the effort"
     }
   }
 }

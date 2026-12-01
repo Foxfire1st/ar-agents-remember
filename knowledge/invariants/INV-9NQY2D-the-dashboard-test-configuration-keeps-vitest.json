@@ -1,0 +1,48 @@
+{
+  "admission": {
+    "criteria": [
+      "prevents_costly_mistake"
+    ],
+    "justification": "Removing or flipping the setting re-admits Vitest 5's clearMocks default, which clears every mock's recorded calls before each test and would change the behavior of the whole dashboard suite at once, in tests that never mention the setting."
+  },
+  "applicability": "Every dashboard test file the shared Vitest configuration collects.",
+  "conditions": [
+    "The suite runs through dashboard/vitest.config.ts, which declares clearMocks: false.",
+    "Vitest 5 and later default clearMocks to true, clearing every mock's recorded calls before each test."
+  ],
+  "exclusions": [
+    "A test that declares its own mock clearing keeps that local choice.",
+    "The Playwright specs under dashboard/e2e/, which this configuration does not collect."
+  ],
+  "id": "INV-9NQY2D",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "Vitest 5.1.2 migration guide: clearMocks now defaults to true; the config keeps false with its reason (261125-DEP-L17 worker report §3); focused Vitest 34/34 and typecheck exit 0 on the frozen tree."
+      ],
+      "path": "handoff.json"
+    },
+    "handoffEntry": "261125-DEP-L17 §clearMocks kept-semantics",
+    "leaf": "261125-DEP-L17",
+    "task": "261125-DEP"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The dashboard test configuration keeps Vitest 4's mock-history semantics by declaring clearMocks: false, because Vitest 5 clears every mock's recorded calls before each test by default and this leaf upgrades the runner, not mock behavior.",
+  "supersedes": [],
+  "title": "Dashboard tests keep Vitest 4 mock-history semantics",
+  "writer": {
+    "at": "2026-11-30T14:43:32+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L17",
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "role": "curator",
+    "seat": "50224e6d-41eb-4ad6-9147-fc25751f44de",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

@@ -65,12 +65,12 @@
         },
         {
           "anchor": {
-            "blob": "90e8e5f30e2b11529dc15cae0f19b20a9cf4be1c",
+            "blob": "cd26be4c2f5e50f033e5b1fbf4eda53fe26c17e0",
             "content": "sha256:ff4b1d48aa95eab76de2c295dcd9d8caa79fd7e4543a9fb707bca5e7ada7961d",
             "locator": {
-              "end": 38,
+              "end": 48,
               "kind": "line_range",
-              "start": 32
+              "start": 42
             },
             "path": "dashboard/panda.config.ts"
           },

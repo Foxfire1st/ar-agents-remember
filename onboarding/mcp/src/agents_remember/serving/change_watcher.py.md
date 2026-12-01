@@ -179,7 +179,6 @@ The watch roots are derived from — and must stay in lock-step with — the rea
 `project_and_write`; the projector consumes the pacer; `create_app` decides when a watcher exists;
 the CLI/daemon own the `--heartbeat` knob's plumbing.
 
-- Projector wiring and fail-open watcher completion retain actual ownership. [7]
 
 - Derived suffix uses the same shared lock naming owner. [27]
 - Frontend advances volatile ages between heartbeat snapshots. [28]
@@ -211,7 +210,6 @@ all domains so correctness fails open to a full refresh.
 
 - The live-input model selects actual watcher participation. [8]
 
-- Dashboard reload entry carries the pacing configuration. [9]
 
 - Native registration is explicit and retains watcher lifecycle.  Anchor: `ProjectionInputWatcher._watch_once` [10]
 
@@ -224,7 +222,6 @@ all domains so correctness fails open to a full refresh.
 Retired at the fifth freeze d59c3493: mcp/src/agents_remember/serving/change_watcher.py:852-889 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit a66314c555d873dd01b4dbefbe18fb3f2ee44d4b; mcp/src/agents_remember/serving/change_watcher.py:891-951 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit 87992ce842079a7a4f161bd4bfcc4aed5307178b; mcp/src/agents_remember/serving/change_watcher.py:886-923 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit 5e34b4fe25c386dde75b04f6b63d3c64e62afe39; mcp/src/agents_remember/serving/change_watcher.py:925-985 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit a414bf4725215f2cf236d6d492bc070a973bce08. Retired means the anchor no longer stands, not that the cited subject was deleted [25]
 
 
-- The source records why recursive worktree watching would repeat scan cost, crash on permission-denied over daemon-unreadable worktree state, and react to WAL churn; admitted roots exclude that tree. [13]
 
 
 - Retired at the fifth freeze d59c3493: mcp/src/agents_remember/serving/change_watcher.py:234-280 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit a414bf4725215f2cf236d6d492bc070a973bce08; mcp/src/agents_remember/serving/change_watcher.py::ProjectionInputWatcher - the bytes it recorded now occur 2 times in the file, so no single home can be named and it is not given to the likelier one; mcp/src/agents_remember/serving/change_watcher.py::projection_input_roots - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit a414bf4725215f2cf236d6d492bc070a973bce08. Retired means the anchor no longer stands, not that the cited subject was deleted.
@@ -235,4 +232,7 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/serving/change_wat
 
 - Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:101-153 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit 20624f979e2b89067a3e42019c9611a8e18ff848. Retired means the anchor no longer stands, not that the cited subject was deleted.
 
+- Projector wiring and fail-open watcher completion retain actual ownership. [7]
+- Dashboard reload entry carries the pacing configuration. [9]
+- The source records why recursive worktree watching would repeat scan cost, crash on permission-denied over daemon-unreadable worktree state, and react to WAL churn; admitted roots exclude that tree. [13]
 - ProjectionInputWatcher watches planned projection-input roots and feeds accepted domain/path invalidations to ChangePacer; ChangePacer debounces and schedules change, heartbeat or full-refresh wakes. [26]

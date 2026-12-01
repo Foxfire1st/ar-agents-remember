@@ -59,7 +59,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8387c40917b39a00694dd9f3db7cc3377f15cd40",
+            "blob": "487b835ece2538dfb7cf2a5ba45816b7f82dd689",
             "content": "sha256:e743180e75a0cbcc4bbda584fbf1ad1401ee3bb70e3b35a5edc19f912e27db01",
             "locator": {
               "end": 139,
@@ -77,12 +77,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "28cb6dd831efd6bab220c0265ac517df832899ae",
+            "blob": "8b6b47333c3cd9eee3d775cc310cd98e399bde6b",
             "content": "sha256:26fb2fc5c00e3a80ea08e7b8dccbfc3a75c28131995fec6257b3b4b5ced954ab",
             "locator": {
-              "end": 602,
+              "end": 616,
               "kind": "line_range",
-              "start": 593
+              "start": 607
             },
             "path": "dashboard/src/panels/file-viewer/FileViewer.tsx"
           },
@@ -91,16 +91,16 @@
       ]
     },
     "14": {
-      "note": "The toolbar control remains outside the mounted hidden Explorer panel and handle. Anchor: `SidebarToggle`; `sidebarPanelProps`; `sidebarHandleProps`; `DualPane`",
+      "note": "The toolbar control remains outside the mounted hidden Explorer panel and handle.",
       "targets": [
         {
           "anchor": {
-            "blob": "28cb6dd831efd6bab220c0265ac517df832899ae",
-            "content": "sha256:7f8d0f52528f321d813a55098ac47a483e1d05312380722968b47970067d7dd5",
+            "blob": "8b6b47333c3cd9eee3d775cc310cd98e399bde6b",
+            "content": "sha256:01e55efd4cea6a3fda158906e162beb4361fd10bc8bd1d531cf377c14f12c306",
             "locator": {
-              "end": 535,
+              "end": 510,
               "kind": "line_range",
-              "start": 497
+              "start": 503
             },
             "path": "dashboard/src/panels/file-viewer/FileViewer.tsx"
           },
@@ -108,12 +108,12 @@
         },
         {
           "anchor": {
-            "blob": "28cb6dd831efd6bab220c0265ac517df832899ae",
-            "content": "sha256:8b692e82e751ac7e5dd948cf27c26864c77fcc5aebd6a68b0f2e321493e92f2a",
+            "blob": "8b6b47333c3cd9eee3d775cc310cd98e399bde6b",
+            "content": "sha256:3f4afbdb7b8e3c4cc4c82887db33d91dc402168527401bde55ff64941ccd00c7",
             "locator": {
-              "end": 589,
+              "end": 590,
               "kind": "line_range",
-              "start": 565
+              "start": 571
             },
             "path": "dashboard/src/panels/file-viewer/FileViewer.tsx"
           },

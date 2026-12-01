@@ -3,8 +3,8 @@
   "proves": [
     {
       "anchor": {
-        "blob": "8dfecaceb68a563f44f1f5a3ae950f4d5aae8820",
-        "content": "sha256:f3d13f9ed98d5793e931acf89a29d3811bef66c3354d83ae49acef8473e27b41",
+        "blob": "03d6c27cbf691eaa40dfb10f26971b8f1a7e603e",
+        "content": "sha256:d6d8fd1dc3285a7985adf4272b9716d1e29f242e96b2fbd9d26270431bdc9dfd",
         "locator": {
           "kind": "symbol",
           "name": "test_an_adopted_seat_records_the_tool_server_its_creation_recorded_and_no_other"
@@ -26,7 +26,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8dfecaceb68a563f44f1f5a3ae950f4d5aae8820",
+            "blob": "03d6c27cbf691eaa40dfb10f26971b8f1a7e603e",
             "content": "sha256:44a7fcad85cf5ec23ffa87370383068871c35db70f1842cfe207b3b64bfd9a36",
             "locator": {
               "end": 6,
@@ -43,8 +43,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8dfecaceb68a563f44f1f5a3ae950f4d5aae8820",
-            "content": "sha256:f3d13f9ed98d5793e931acf89a29d3811bef66c3354d83ae49acef8473e27b41",
+            "blob": "03d6c27cbf691eaa40dfb10f26971b8f1a7e603e",
+            "content": "sha256:d6d8fd1dc3285a7985adf4272b9716d1e29f242e96b2fbd9d26270431bdc9dfd",
             "locator": {
               "kind": "symbol",
               "name": "test_an_adopted_seat_records_the_tool_server_its_creation_recorded_and_no_other"
@@ -59,12 +59,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8dfecaceb68a563f44f1f5a3ae950f4d5aae8820",
+            "blob": "03d6c27cbf691eaa40dfb10f26971b8f1a7e603e",
             "content": "sha256:127c1ed36a6c78fc3966c86d34e3956a6999d1e81ea15abfc5d9b4e865ff35d4",
             "locator": {
-              "end": 84,
+              "end": 86,
               "kind": "line_range",
-              "start": 72
+              "start": 74
             }
           },
           "kind": "test"
@@ -76,8 +76,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8dfecaceb68a563f44f1f5a3ae950f4d5aae8820",
-            "content": "sha256:0addb12e66a4a18e3524928612baecf34ebf7bd5598f8e00494ad013058a30d5",
+            "blob": "03d6c27cbf691eaa40dfb10f26971b8f1a7e603e",
+            "content": "sha256:94d6e0a96f285392d736c293b906c862b14c50f614d21c06d70a2e1f9ec7671c",
             "locator": {
               "kind": "symbol",
               "name": "test_a_seat_held_after_a_cancel_or_resume_keeps_its_creations_command"
@@ -92,7 +92,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6927644eebcde470ddba3f4056c3456e02d9ef16",
+            "blob": "f4b279cc495902e20a30ab1ac548fcb9ff4ca37a",
             "content": "sha256:320dc9022d89940c97290b4aeffde4f9763ed9b4ee7b5493ba217311082c94e7",
             "locator": {
               "end": 182,
@@ -110,19 +110,19 @@
       "targets": [
         {
           "anchor": {
-            "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
-            "content": "sha256:260837ac5e3ae1d76783b51768ff4569586aab8aa1e8241f1057e45b25650a36",
+            "blob": "a50e963ace68eb95413b5a1ff686bfbd5a5a9a35",
+            "content": "sha256:36c6b7685725796c97e8ad6e3b3d9bf5d9297c7a9b4e2eca7c228bc0815603ae",
             "locator": {
               "kind": "symbol",
               "name": "_held_tool_server"
             },
-            "path": "mcp/src/agents_remember/cli/paseo_explainer_host.py"
+            "path": "mcp/src/agents_remember/cli/explainer_seat_launch.py"
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "4dade2744f8eff0fe6d83992ce09640b887399c6",
+            "blob": "1c30aea13e0415dfc2b45df665c9ac64149e1b76",
             "content": "sha256:6f76cd29ed2b559521ec5897324c5c6f1c0e46d07017c9179db89446174fc0aa",
             "locator": {
               "kind": "symbol",
@@ -139,8 +139,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8dfecaceb68a563f44f1f5a3ae950f4d5aae8820",
-            "content": "sha256:a12fdbd637b69139988535d14847e5714e827131e76016170c0dc46e5bf0fc9c",
+            "blob": "03d6c27cbf691eaa40dfb10f26971b8f1a7e603e",
+            "content": "sha256:fed5bca14b9a386daa8819b89156e651a28a0d777f10efc455792d88fe00bc2b",
             "locator": {
               "end": 54,
               "kind": "line_range",
@@ -151,20 +151,20 @@
         },
         {
           "anchor": {
-            "blob": "8dfecaceb68a563f44f1f5a3ae950f4d5aae8820",
+            "blob": "03d6c27cbf691eaa40dfb10f26971b8f1a7e603e",
             "content": "sha256:425a3c6a98aae63b8a41ff0f871ac56428f022bc15980faf84af38eb2f2b8bbe",
             "locator": {
-              "end": 79,
+              "end": 81,
               "kind": "line_range",
-              "start": 72
+              "start": 74
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "8dfecaceb68a563f44f1f5a3ae950f4d5aae8820",
-            "content": "sha256:cb5dc6731cb908e376fd58d622f11db25f49dce81bd7127867cc35034c8c3767",
+            "blob": "03d6c27cbf691eaa40dfb10f26971b8f1a7e603e",
+            "content": "sha256:f06f4d70ee27d11d88644232aed14e0800c13d77fea2113883a92aa8eae16935",
             "locator": {
               "end": 118,
               "kind": "line_range",
@@ -180,7 +180,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8dfecaceb68a563f44f1f5a3ae950f4d5aae8820",
+            "blob": "03d6c27cbf691eaa40dfb10f26971b8f1a7e603e",
             "content": "sha256:e27fbeaccd43c78bcca0d8800692823b581dacfb037122805e64bcabe0401f0c",
             "locator": {
               "kind": "symbol",
@@ -196,8 +196,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "81ec61e238a2e8e9d9b7fb98fa85bba3068040a4",
-            "content": "sha256:491f24cd885bca52e259d2014d13588a2d3c985b127b850f668d90ddc0d10766",
+            "blob": "835a059d42cee6017b3db077cc70c315316ba6a5",
+            "content": "sha256:4a0279cbdb27fe1fbee14fa635126e4d3dcdf58ce89885b66ec9b0bd6759f559",
             "locator": {
               "kind": "symbol",
               "name": "test_a_retry_adopts_the_seat_the_failed_attempt_left_behind"
@@ -208,8 +208,8 @@
         },
         {
           "anchor": {
-            "blob": "81ec61e238a2e8e9d9b7fb98fa85bba3068040a4",
-            "content": "sha256:a1298e9b573aa53ab429aa04793f53ad826c9ee11cff8b2ec88b5c068ca03427",
+            "blob": "835a059d42cee6017b3db077cc70c315316ba6a5",
+            "content": "sha256:953d33ce1cba6386e9ebe4c78f6f9ddb9248321a2177e20fdcbb8097051afa54",
             "locator": {
               "kind": "symbol",
               "name": "test_a_seat_on_another_provider_is_adopted_and_that_provider_is_recorded"

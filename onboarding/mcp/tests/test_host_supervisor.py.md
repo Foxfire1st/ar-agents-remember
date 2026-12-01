@@ -15,6 +15,7 @@ An unarmed subscription cannot certify old activity or call the snapshot bridge.
 ## Evidence
 
 - No subscription means unknown activity and no bridge call. [1]
+
 - A stale post-open identity refuses the subscription. [2]
 - Disposable native child exit emits one invalidation and disarms. [3]
 - Permission failure leaves a started but unarmed subscription, not the old proof. [4]

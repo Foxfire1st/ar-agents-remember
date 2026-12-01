@@ -69,15 +69,14 @@
       ]
     },
     "2": {
-      "note": "Pytest installs both factory aliases and registers their restoration during cleanup.",
+      "note": "Pytest installs both factory aliases and registers their restoration during cleanup.\n\nAnchor: `pytest_configure`",
       "targets": [
         {
           "anchor": {
-            "blob": "3e7ce2d88be1b2bb346d42f401f765ad254b0098",
-            "content": "sha256:0de235338cb6d6e8480c77b395ce13f6b50373cb937da6e18e84a9b4030bb9e1",
+            "blob": "c2c5833dd0ed7733f80afbab88be4f0998a810a2",
+            "content": "sha256:2e29553e53a97f3070d878cf8a4a573a050b283ba2fb0169d5cd602f93b93cc0",
             "locator": {
-              "kind": "symbol",
-              "name": "pytest_configure"
+              "kind": "file"
             },
             "path": "mcp/test_support/agents_remember_test_support/testing/pytest_bootstrap.py"
           },

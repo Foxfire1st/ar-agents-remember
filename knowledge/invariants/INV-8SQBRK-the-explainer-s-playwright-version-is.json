@@ -1,0 +1,48 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations"
+    ],
+    "justification": "The version is derived in scripts/sync-playwright-version.py, carried in the generated package-data lock and read at import in canvas/explainer_browser.py, so the rule is realized in three files."
+  },
+  "applicability": "The explainer's browser fetch and every task that changes the Playwright version.",
+  "conditions": [
+    "The generated package-data lock names playwright 1.65.1 from the dashboard lock's resolution.",
+    "The generated lock is current when the package is built."
+  ],
+  "exclusions": [
+    "A user-set AR_PLAYWRIGHT module still wins over the fetched Playwright.",
+    "The Dagger image tag and the certification profile carriers remain exact declarations compared by tests."
+  ],
+  "id": "INV-8SQBRK",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "round-3-evidence.tar.gz: focused-tests.log (test_every_playwright_carrier_uses_the_locked_build, test_the_fetched_version_is_the_checkout_pin); freeze-checks.log (generated-playwright-lock current). reviewer R1 verdict records the empty, corrupt and drifted lock probes refused."
+      ],
+      "path": "handoff-entries-r3b-2.json"
+    },
+    "handoffEntry": "DEP-R21@v1 RULE 4 — Playwright version from the dashboard lock",
+    "leaf": "261125-DEP-L22",
+    "task": "261125-DEP"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The explainer's Playwright version is read at import from a generated package-data lock derived from dashboard/package-lock.json, no version literal remains in the module, and the generator plus the fast hook carry that single source.",
+  "supersedes": [],
+  "title": "The explainer Playwright version has one source in the dashboard lock",
+  "writer": {
+    "at": "2026-11-30T16:01:19+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L22",
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "role": "curator",
+    "seat": "82e2effc-6d37-47ff-8c71-7825076594f8",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

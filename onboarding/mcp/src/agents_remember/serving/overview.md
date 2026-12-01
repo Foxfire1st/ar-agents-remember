@@ -346,7 +346,6 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/serving/review.py:
 
 - Serving shutdown calls it on a worker thread before the background tasks are cancelled. [91]
 
-- It supplies that owner's shutdown to the app. [93]
 
 - An enabled live leaf-wide tree read may start without a comparison number; focused card-entry reads require one. Absence of a number does not imply a dataset review. [96]
 
@@ -360,7 +359,6 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/serving/review.py:
 
 - The install host part. [106]
 
-- The host acquisition. [107]
 
 - App registers three intent handlers plus separate summary, tree and reader ports before static delivery.  Anchor: create_app [110]
 
@@ -402,7 +400,6 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/serving/review.py:
 
 - Summary ports and cache keys include exact optional comparison identity. [143]
 
-- Serving composition refuses retired canvas authoring before registration, composes explicit explainer ports and comparison-bound routes, and owns moved-notice stream/watch lifetime. The ordinary roster has 44 names, and a valid explainer binding adds four tools to that roster. [146]
 
 - The HTTP Build handler forwards the history that selects planned composition for a blank request. [147]
 
@@ -417,3 +414,8 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/serving/review.py:
 - A binding record carries `detached`, written only when true; the seat server registers its record as detached. [155]
 - The forwarder's standard-library mirror writes its own record from the seat server's greeting and its own ancestry. [156]
 - Harness root discovery leaves out processes whose command line names the plain server module, the seat forwarder or the seat server. [157]
+
+- It supplies that owner's shutdown to the app. [93]
+- The host acquisition. [107]
+- The injected canonical memory-root port is carried from collaborators into the shared serving runtime, not resolved from arbitrary client roots. [138]
+- Serving composition refuses retired canvas authoring before registration, composes explicit explainer ports and comparison-bound routes, and owns moved-notice stream/watch lifetime. The ordinary roster has 44 names, and a valid explainer binding adds four tools to that roster. [146]

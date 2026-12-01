@@ -27,26 +27,21 @@ missing globals. Grown in slice 5f S1 from an empty placeholder to carry those s
   when one is absent — `useShouldAnimate`/`shouldAnimate` call `matchMedia("(prefers-reduced-motion …)")`,
   which jsdom does not implement.
 - Defines a no-op `ResizeObserver` class when absent — React Aria components reference it.
+- Reinstalls jsdom's own `localStorage` and `sessionStorage` on the test global before any test module imports. Node 25 and later define both names on `globalThis` as accessors that return `undefined` without `--localstorage-file`, so Vitest's jsdom environment never copies them onto the test global; the block is inert outside the jsdom environment and reuses jsdom's `Storage` objects.
+- Replaces `URL.createObjectURL` and `URL.revokeObjectURL` with inert functions returning distinct `blob:jsdom/<n>` URLs. jsdom omits object URLs, and Vitest 4.1.12's jsdom compatibility shim reads a private Blob field that jsdom 31 renamed, so the shim's own function throws for a jsdom Blob; the tray's pasted-image thumbnail needs only a stable URL.
 - Defines an inert `Element.prototype.scrollIntoView` when absent — the readers and the reviewer call it
   on the element they bring into view; tests assert selection state, never scroll geometry.
-- Defines a guarded `globalThis.CSS.escape` stand-in (`escapeCssIdent`) when `CSS` or `CSS.escape` is absent, following CSSOM identifier serialization rules (replacing NULL with `\uFFFD`, hex-plus-space escaping ASCII controls, leading digits, and hyphen-followed-by-digit, escaping a standalone hyphen as `\-`, preserving non-ASCII/hyphen/underscore/ASCII-alphanumeric characters, and backslash-escaping other punctuation) — jsdom 25 omits `CSS.escape`, and React Aria calls it for meta-tag and collection lookups. `dashboard/src/test/cssEscape.test.ts` pins these serialization cases and `querySelector` attribute selectors.
+- Defines a guarded `globalThis.CSS.escape` stand-in (`escapeCssIdent`) when `CSS` or `CSS.escape` is absent, following CSSOM identifier serialization rules (replacing NULL with `\uFFFD`, hex-plus-space escaping ASCII controls, leading digits, and hyphen-followed-by-digit, escaping a standalone hyphen as `\-`, preserving non-ASCII/hyphen/underscore/ASCII-alphanumeric characters, and backslash-escaping other punctuation). jsdom 31 supplies `CSS.escape` natively, so the guard leaves that function in place under the pinned environment and `dashboard/src/test/cssEscape.test.ts` observes jsdom's implementation of the same serialization contract; the fallback covers environments that lack it.
 - Assigns inert SVG geometry stubs (`getBBox`/`getTotalLength`/`getPointAtLength`) across the SVG prototype
   chain (`SVGElement`/`SVGGraphicsElement`/`SVGGeometryElement`) — GSAP's DrawSVG/MotionPath (the engine-room
-  timeline, 05n) call these when the effects-on GSAP-gate test builds the context, and **jsdom omits them**
-  (it does not stub-them-to-throw — see the pinned citation in the next bullet). Note that in jsdom 25.0.1
-  `globalThis.SVGGeometryElement` is itself `undefined`, so the loop's `if (!proto) continue` skips that
-  third entry entirely: only `SVGElement.prototype` and `SVGGraphicsElement.prototype` actually receive stubs.
+  timeline, 05n) call these when the effects-on GSAP-gate test builds the context, and **jsdom omits them**. In jsdom 31.0.1 `globalThis.SVGGeometryElement` is still `undefined`, so the loop's `if (!proto) continue` skips that third entry entirely: only `SVGElement.prototype` and `SVGGraphicsElement.prototype` receive stubs.
 - The `matchMedia`/`ResizeObserver` stubs are guarded (`typeof … === "undefined"`/`!== "function"`) so they
   only fill genuine gaps; per-test code may still replace them (e.g. `useShouldAnimate.test` swaps in its own
   `matchMedia`). The SVG geometry stubs are assigned **unconditionally**, and their return values are inert
   and never asserted. The reason this file once gave for that asymmetry — "jsdom's `getBBox` throws rather
-  than being absent" — is **false**. Nothing throws: there is no method to throw. Pinned: **jsdom 25.0.1**
-  (`dashboard/package.json` declares `"jsdom": "^25.0.1"`). In jsdom's own source, `getBBox`,
-  `getTotalLength` and `getPointAtLength` appear **zero** times anywhere under `jsdom/lib/`;
-  `lib/jsdom/living/nodes/SVGGraphicsElement-impl.js:7` is the entire implementation
-  (`class SVGGraphicsElementImpl extends SVGElementImpl {}` — an empty body); and the interface registry at
-  `lib/jsdom/living/interfaces.js:114-120` exposes `SVGElement`/`SVGGraphicsElement`/`SVGSVGElement`/
-  `SVGTitleElement` with **no `SVGGeometryElement` entry**. Measured in a `new JSDOM(...)` window: all three
+  than being absent" — is **false**. Nothing throws: there is no method to throw. Pinned: **jsdom 31.0.1**
+  (`dashboard/package.json` declares `"jsdom": "^31.0.1"`). Measured in a `new JSDOM(...)` window at that
+  pin: all three
   methods are `typeof undefined` on `<svg>` and `<path>` instances *and* on `SVGElement.prototype` /
   `SVGGraphicsElement.prototype` (`"getBBox" in path` is `false`; no own property either);
   `window.SVGGeometryElement` and `window.SVGPathElement` are `undefined`; and `path.getBBox()` raises the
@@ -82,6 +77,8 @@ calls without relying on browser playback that jsdom does not implement.
 
 - Guarded `globalThis.CSS.escape` stand-in (`escapeCssIdent`) implements CSSOM identifier serialization omitted by jsdom 25 for React Aria lookups. [4]
 - Unit tests cover the `CSS.escape` stand-in's CSSOM rules and `querySelector` attribute-selector usage. [5]
+
+- The bootstrap restores jsdom's own `localStorage` and `sessionStorage` on the test global when Node's accessors shadow them, before any test module imports. [6]
 
 
 

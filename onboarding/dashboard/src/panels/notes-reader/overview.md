@@ -88,4 +88,4 @@ The current source-backed Notes Reader integration is recorded by the repository
 
 
 
-- ReaderLayout exposes the shared left toggle only for a present rail and applies the same visibility state to the panel and handle. Anchor: "function ReaderLayout(" [9]
+- ReaderLayout exposes the shared left toggle only for a present rail and applies the same visibility state to the panel and handle. [9]

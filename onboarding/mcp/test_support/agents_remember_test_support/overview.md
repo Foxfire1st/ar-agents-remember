@@ -76,7 +76,9 @@ Retained earlier citation wording, outside its current number: - Root configurat
 - The adapter rederives the selector and compares each executable path population exactly. [1]
 
 
+
 - Development dependencies and checkout import paths are distinct from installed product-package discovery. [4]
+
 
 
 - The package initializer exports no facade; the certifying plugin composes shared services and worktree-service fixtures. [6]

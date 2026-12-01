@@ -1,14 +1,34 @@
 {
   "path": "mcp/src/agents_remember/package_data/canvas/kit/manifest.json",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "261cc7ed3133fa82ebd4591ba4b521bbf6a4506f",
+        "content": "sha256:10c2f8e9d2f16df9bb4d9012b482eb243cad14d09baa668940001dc5cc1dd2f7",
+        "locator": {
+          "end": 14,
+          "kind": "line_range",
+          "start": 7
+        }
+      },
+      "id": "RLZ-T4YH6J",
+      "invariant": "INV-J9TQRV",
+      "origin": {
+        "handoffEntry": "DEP-R21@v1 §Vendored kit — Shiki 4.6.0 rebuilt in place",
+        "leaf": "261125-DEP-L22"
+      },
+      "rationale": "Names the shiki entry, its version 4.6.0, the entry file and the contract that admits only kit-relative paths.",
+      "role": "primary-authority"
+    }
+  ],
   "references": {
     "1": {
       "note": "The manifest names each pinned library with version, licence and files.\n\nAnchor: None",
       "targets": [
         {
           "anchor": {
-            "blob": "9d217a80cb64f25685e38564cd70599ff51b003f",
-            "content": "sha256:c57c53ea92762403cd0f69db0db8c35e2aceae2d7a4e80359e6c11f5d50ac012",
+            "blob": "261cc7ed3133fa82ebd4591ba4b521bbf6a4506f",
+            "content": "sha256:97c547a283f344f02a7cb9983e8dc2546ee17e8ae942a05e22c17b607c950278",
             "locator": {
               "kind": "file"
             }
@@ -22,8 +42,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9d217a80cb64f25685e38564cd70599ff51b003f",
-            "content": "sha256:c57c53ea92762403cd0f69db0db8c35e2aceae2d7a4e80359e6c11f5d50ac012",
+            "blob": "261cc7ed3133fa82ebd4591ba4b521bbf6a4506f",
+            "content": "sha256:97c547a283f344f02a7cb9983e8dc2546ee17e8ae942a05e22c17b607c950278",
             "locator": {
               "kind": "file"
             }

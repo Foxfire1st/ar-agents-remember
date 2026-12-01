@@ -129,6 +129,10 @@ Source declarations, mirrors and fixture assertions are not executed acceptance.
 
 The seven modules are each selected once in `unit-regression`, in the list's canonical order beside their neighbours: `test_curator_instruction_wording.py` after the curator-coherence modules, `test_memory_case_ranges.py` after `test_memory_branch_authority.py`, `test_reconsideration_recovery.py` and `test_reconsideration_repoint.py` after `test_reader_timeline_spill.py`, and `test_writer_case_proofs.py`, `test_writer_command_layouts.py` and `test_writer_command_raise.py` before `test_writer_correction_history.py`. Membership is the catalog's own selection, so it certifies no invocation, timing or pass.
 
+## Dependency-policy refresh registration
+
+`mcp/tests/test_dependency_refresh_automation.py` is selected once in `architecture-fitness`, beside the dependency ownership and evidence-lane modules. `mcp/tests/test_tokens.py` is selected once in `unit-regression`, in the list's canonical order beside `test_token_names.py`. Membership is the catalog's own selection, so it certifies no invocation, timing or pass.
+
 ## Publication-settings and merge-admission registration
 
 `test_landing_workflow_setting.py` and `test_publication_merge_admission.py` are each selected once in `unit-regression`, in the list's canonical order. The first covers the landing-workflow setting: the missing key that means `local`, the two implemented values, and the refusals for an explicit null, a non-string and an unknown name. The second covers the publication merge: ordered parents `(B, H)` with `H`'s tree, the shapes that are refused, and the unreadable authority, which grants nothing and does not raise. It does not cover the unreadable-tree refusal: the wrapper raises its own unreadable error when the merge's parents or tree cannot be read, and no case in this module proves that path. Membership is the catalog's own selection, so it certifies no invocation, timing or pass.
@@ -279,28 +283,37 @@ Membership selects evidence without proving invocation.
 
 - `mcp/tests/test_provider_limit_suppression.py` is registered once in `unit-regression`. [936]
 
-- `mcp/tests/test_review_open_stages.py` is registered once in `unit-regression`. [937]
+- `mcp/tests/test_provider_limit_suppression.py` is registered once in `unit-regression` at line 473 (716 unit-regression, 871 total). [936]
 
-- The provider-conformance lane selects only the live-host evidence module. [939]
-- The host-free live-host world module is selected in unit-regression. [940]
 
 
 - The current lane catalog retains host-module and other declared populations; lists select evidence and do not establish execution. [925]
 
 
+
+
 - The current lane catalog declares test populations; no invocation or pass is implied. [926]
+
+
 
 
 - The current lane catalog retains host-module and other declared populations; lists select evidence and do not establish execution. [927]
 
 
+
+
 - The seven lane identities remain declared; this is membership, not execution. [928]
+
+
 
 
 - The four DEP-R07 type-checker defect regression modules are declared once each in unit-regression in canonical order; membership selects evidence and certifies no invocation. [933]
 
 
+
+
 - The parsed catalog declares each module path once across the seven lanes. [938]
+
 
 
 - Lane lists retain one path per module, with the worktree-environment guard `test_worktree_own_environment.py` registered in unit-regression. [941]

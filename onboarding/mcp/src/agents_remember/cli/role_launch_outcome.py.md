@@ -52,3 +52,8 @@ Unanswered outcomes remain unknown with HTTP 202 and the exact saved-call identi
 
 
 - Test source checks rejected empty seat and successful same-ID retry. [4]
+
+- Created/held/unknown results preserve prior lifecycle semantics. [1]
+- The receipt owner records the task step-up decision before running the saved call and reconciles that decision after publishing the host outcome. [3]
+
+- An eligible settled empty step-up can be retried. An absent native Antigravity agent instead closes the request with HTTP 409 and ACP guidance. [2]

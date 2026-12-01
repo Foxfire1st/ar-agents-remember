@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "3f1ec695e5131272c4180270ee35efa6b5ff40fa",
-        "content": "sha256:53239494da66b4ef460dc4a4a4e13e8f370130c0a50808d331accb2f112b17c5",
+        "blob": "37ce638f6df58c732acbf1929b06c054e2b5104f",
+        "content": "sha256:0d083ae9a8d2e84628b5f0c0a031dac034736a4336b18727257054b59c5db0f8",
         "locator": {
           "kind": "symbol",
           "name": "chat_address_for"
@@ -26,7 +26,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f5004e3f8aab0d49d896e53f228f8c7dbf041656",
+            "blob": "52cf88ba68dd441c5c7c74ac87d38f72d1c45f31",
             "content": "sha256:4f07d132857c04fdfd47298f63897424297f5e1e482920bbe9a4efad50d5774b",
             "locator": {
               "kind": "symbol",
@@ -43,7 +43,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f5004e3f8aab0d49d896e53f228f8c7dbf041656",
+            "blob": "52cf88ba68dd441c5c7c74ac87d38f72d1c45f31",
             "content": "sha256:b4267ce911a138f03c3f540ee01f084c86dc81aec962340389cdb47e13b16d96",
             "locator": {
               "kind": "symbol",
@@ -55,7 +55,7 @@
         },
         {
           "anchor": {
-            "blob": "f5004e3f8aab0d49d896e53f228f8c7dbf041656",
+            "blob": "52cf88ba68dd441c5c7c74ac87d38f72d1c45f31",
             "content": "sha256:c9c09f5154f0fdc02aff81c6f35970d2611c6c52099a0cf0dd623c70ca2f00d0",
             "locator": {
               "kind": "symbol",
@@ -72,7 +72,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3f1ec695e5131272c4180270ee35efa6b5ff40fa",
+            "blob": "37ce638f6df58c732acbf1929b06c054e2b5104f",
             "content": "sha256:637fde14e767a78cb86fe2ce679d961415dda1a3f3e3f7fa821f305676d57911",
             "locator": {
               "kind": "symbol",
@@ -84,15 +84,14 @@
       ]
     },
     "4": {
-      "note": "The chat route is built from the configured embed entry and answers a named reason when it cannot.",
+      "note": "The chat route is built from the configured embed entry and answers a named reason when it cannot.\n\nAnchor: `chat_address`",
       "targets": [
         {
           "anchor": {
-            "blob": "3f1ec695e5131272c4180270ee35efa6b5ff40fa",
-            "content": "sha256:d10347e78c6ed9b24d5a5b243a9870849c1acd040f4a1ac8ca16af2a86516731",
+            "blob": "37ce638f6df58c732acbf1929b06c054e2b5104f",
+            "content": "sha256:92bff058a630341677275706998559e5ca27db4680a5017a76c1ab056414755e",
             "locator": {
-              "kind": "symbol",
-              "name": "chat_address"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -104,7 +103,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3f1ec695e5131272c4180270ee35efa6b5ff40fa",
+            "blob": "37ce638f6df58c732acbf1929b06c054e2b5104f",
             "content": "sha256:a216c49d03a6672ad57c1db84288cd330c5ad8cd2eba488ce4717e6e526742db",
             "locator": {
               "kind": "symbol",
@@ -116,38 +115,24 @@
       ]
     },
     "6": {
-      "note": "Lazy bridge import runs outside `except PaseoBridgeFailure` so import errors propagate directly while `PaseoBridgeFailure` reports `chatAddressDetail`.",
+      "note": "Lazy bridge import runs outside `except PaseoBridgeFailure` so import errors propagate directly while `PaseoBridgeFailure` reports `chatAddressDetail`.\n\nAnchor: `chat_address_for`; `test_chat_address_for_surfaces_bridge_import_error`; `test_chat_address_for_reports_bridge_failure_detail`",
       "targets": [
         {
           "anchor": {
-            "blob": "3f1ec695e5131272c4180270ee35efa6b5ff40fa",
-            "content": "sha256:53239494da66b4ef460dc4a4a4e13e8f370130c0a50808d331accb2f112b17c5",
+            "blob": "37ce638f6df58c732acbf1929b06c054e2b5104f",
+            "content": "sha256:92bff058a630341677275706998559e5ca27db4680a5017a76c1ab056414755e",
             "locator": {
-              "kind": "symbol",
-              "name": "chat_address_for"
+              "kind": "file"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "f5004e3f8aab0d49d896e53f228f8c7dbf041656",
-            "content": "sha256:d7a8874b4dc33814a2657360146e1aef3c42c1a69c49a3689f9ea535d7f08034",
+            "blob": "52cf88ba68dd441c5c7c74ac87d38f72d1c45f31",
+            "content": "sha256:db40b1c44cffd5f383d632aeaf85f20d8cc9995162fc1e433e59eeac8f08da0f",
             "locator": {
-              "kind": "symbol",
-              "name": "test_chat_address_for_surfaces_bridge_import_error"
-            },
-            "path": "mcp/tests/test_mik_r196_dashboard_address_truth.py"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "f5004e3f8aab0d49d896e53f228f8c7dbf041656",
-            "content": "sha256:ab18b15b2fc7ed1adf152ddc1e8bb401afc763a4ae7270147f71d933d46085dd",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_chat_address_for_reports_bridge_failure_detail"
+              "kind": "file"
             },
             "path": "mcp/tests/test_mik_r196_dashboard_address_truth.py"
           },

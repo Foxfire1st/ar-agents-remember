@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "0bab3e5070078a9c42079e5b7a0a3f9b7ad2a96c",
+        "blob": "cb5421cd34a1bbd33c859a72b0d6cf580f7be81e",
         "content": "sha256:d3a0ba48f9624728cc59399c5ea83e7a29bc9276cf32d1f7b6c1aea23bedf87e",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "0bab3e5070078a9c42079e5b7a0a3f9b7ad2a96c",
+        "blob": "cb5421cd34a1bbd33c859a72b0d6cf580f7be81e",
         "content": "sha256:35b66e9121f5448986cdcf7327d616b1d44ec4c09dad224e8782d9fd689d1458",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "0bab3e5070078a9c42079e5b7a0a3f9b7ad2a96c",
+        "blob": "cb5421cd34a1bbd33c859a72b0d6cf580f7be81e",
         "content": "sha256:8cbf026f4311418df168c7c0cc7f0b014f0e4b5389e8284ca990de79f2aad411",
         "locator": {
           "kind": "symbol",
@@ -62,12 +62,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0bab3e5070078a9c42079e5b7a0a3f9b7ad2a96c",
+            "blob": "cb5421cd34a1bbd33c859a72b0d6cf580f7be81e",
             "content": "sha256:8cbf026f4311418df168c7c0cc7f0b014f0e4b5389e8284ca990de79f2aad411",
             "locator": {
-              "end": 127,
+              "end": 124,
               "kind": "line_range",
-              "start": 109
+              "start": 106
             }
           },
           "kind": "code"
@@ -79,12 +79,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0bab3e5070078a9c42079e5b7a0a3f9b7ad2a96c",
+            "blob": "cb5421cd34a1bbd33c859a72b0d6cf580f7be81e",
             "content": "sha256:284f3251b7b42a7daae5c23d5c4e1837797a2c141d17c60547021551532a0036",
             "locator": {
-              "end": 149,
+              "end": 146,
               "kind": "line_range",
-              "start": 130
+              "start": 127
             }
           },
           "kind": "code"
@@ -96,12 +96,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0bab3e5070078a9c42079e5b7a0a3f9b7ad2a96c",
+            "blob": "cb5421cd34a1bbd33c859a72b0d6cf580f7be81e",
             "content": "sha256:35b66e9121f5448986cdcf7327d616b1d44ec4c09dad224e8782d9fd689d1458",
             "locator": {
-              "end": 479,
+              "end": 454,
               "kind": "line_range",
-              "start": 430
+              "start": 405
             }
           },
           "kind": "code"
@@ -113,12 +113,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0bab3e5070078a9c42079e5b7a0a3f9b7ad2a96c",
+            "blob": "cb5421cd34a1bbd33c859a72b0d6cf580f7be81e",
             "content": "sha256:d3a0ba48f9624728cc59399c5ea83e7a29bc9276cf32d1f7b6c1aea23bedf87e",
             "locator": {
-              "end": 509,
+              "end": 484,
               "kind": "line_range",
-              "start": 482
+              "start": 457
             }
           },
           "kind": "code"
@@ -130,12 +130,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0bab3e5070078a9c42079e5b7a0a3f9b7ad2a96c",
+            "blob": "cb5421cd34a1bbd33c859a72b0d6cf580f7be81e",
             "content": "sha256:680366a9a8d0fa1b9f94a6550478eca8677d3efa88d9cbbc46d7c72e04a15374",
             "locator": {
-              "end": 371,
+              "end": 346,
               "kind": "line_range",
-              "start": 362
+              "start": 337
             }
           },
           "kind": "code"
@@ -143,12 +143,12 @@
       ]
     },
     "6": {
-      "note": "A process with no bound host ports raises RuntimeError before a bridge send\n\nAnchor: `explainer_control_bridge_send`",
+      "note": "A process with no bound host ports raises RuntimeError before a bridge send",
       "targets": [
         {
           "anchor": {
-            "blob": "0bab3e5070078a9c42079e5b7a0a3f9b7ad2a96c",
-            "content": "sha256:0eddd688d4b035b803a4b8e2a32763bbd2f7183966c9f9d67cd1ad97ac79c009",
+            "blob": "cb5421cd34a1bbd33c859a72b0d6cf580f7be81e",
+            "content": "sha256:ca5adfa07a76e1c537a8757c2184f2721e49600b7a2fb73d0771c8785460eeb0",
             "locator": {
               "kind": "file"
             }

@@ -20,16 +20,14 @@
       ]
     },
     "10": {
-      "note": "Reviewer doctrine assigns the normal authoring full-MQC exception to the Curator, not a reviewer subset.",
+      "note": "Reviewer doctrine assigns the normal authoring full-MQC exception to the Curator, not a reviewer subset.\n\nAnchor: \"Adjudicate (accepted/rejected) attempt\"",
       "targets": [
         {
           "anchor": {
-            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
-            "content": "sha256:c80cf855ef1a729047f10eda66b436687c82f704512166987ac732533dabd18a",
+            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
+            "content": "sha256:25383de5856874f0bc7e95989899281214d9f000a249f7e8b56e1df7df71e02e",
             "locator": {
-              "end": 21,
-              "kind": "line_range",
-              "start": 21
+              "kind": "file"
             },
             "path": "skills/l-01-agent-lifecycles/roles/reviewer.md"
           },

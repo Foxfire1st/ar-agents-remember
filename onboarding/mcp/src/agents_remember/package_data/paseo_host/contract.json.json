@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "d564766a2112b76c74a5277a83fdcec6409845b1",
-        "content": "sha256:57c6957246b97dbc1ab522e6c7781e9237576da37b50f264b2ae75700f632c08",
+        "blob": "394d479142fdaa5d8c201c64c3e355d02bc7966c",
+        "content": "sha256:755e9f32a5c10ad035e48ecdab3fa55eaa6cd78001cbd087119dbeb6b05dba99",
         "locator": {
           "end": 3,
           "kind": "line_range",
@@ -22,8 +22,8 @@
     },
     {
       "anchor": {
-        "blob": "d564766a2112b76c74a5277a83fdcec6409845b1",
-        "content": "sha256:19f9e0eb406454cd2a2cd23b6a33c012b6ca0b9395305efeb2e0e5d4f1103304",
+        "blob": "394d479142fdaa5d8c201c64c3e355d02bc7966c",
+        "content": "sha256:f86ee360b164e8a5f25e2461393a27189bce51f34d9b1a721f6d17bbd2050d4f",
         "locator": {
           "kind": "file"
         }
@@ -40,12 +40,12 @@
   ],
   "references": {
     "1": {
-      "note": "The contract selects `@getpaseo/cli` 0.16.2 and Node 26.13.1 for linux-x64.",
+      "note": "The contract selects `@getpaseo/cli` 0.17.4 and Node 26.13.1 for linux-x64.",
       "targets": [
         {
           "anchor": {
-            "blob": "d564766a2112b76c74a5277a83fdcec6409845b1",
-            "content": "sha256:19f9e0eb406454cd2a2cd23b6a33c012b6ca0b9395305efeb2e0e5d4f1103304",
+            "blob": "394d479142fdaa5d8c201c64c3e355d02bc7966c",
+            "content": "sha256:d010baeb87c4649db08631f80a411007f3332e34d78875b07a8dccf8235ebd8e",
             "locator": {
               "end": 13,
               "kind": "line_range",
@@ -101,12 +101,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8c04ba51e28132e2c051c120ed038b9f096cb595",
+            "blob": "3cc0eece95ee72883f240e32c025ea76312e8b6c",
             "content": "sha256:205a49ffb20e01d09568c93ef412b0338b9d6af14b11ed98c163d6c636efe0a4",
             "locator": {
-              "end": 113,
+              "end": 114,
               "kind": "line_range",
-              "start": 97
+              "start": 98
             },
             "path": "mcp/src/agents_remember/serving/paseo/paseo_node.py"
           },

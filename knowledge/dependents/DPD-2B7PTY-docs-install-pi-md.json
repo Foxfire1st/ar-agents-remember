@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "a449006453aa3f03806efc553240200f6daa7482",
-    "commit": "757ddbffc0020237d662492f47e4986585e8667f",
+    "codeTree": "5391f9b7919d310ac72fba1eba397f48f28600eb",
+    "commit": "7d7c27e1f8d01a77d990fccc828acdcd566d4247",
     "role": "curator",
-    "statement": "Audited docs/install/pi.md at this leaf's candidate: the page starts from the dashboard launcher and no longer registers the tool server in a harness; its provider guidance remains accurate.",
-    "task": "261130-FEA-L1",
+    "statement": "Audited docs/install/pi.md at the L12+L25 final candidate (code 5391f9b7 on 7d7c27e1): the changed content still supports its Pi install and role-agent guidance; its links keep the old paths where the content stays and name the new port modules (paseo_catalog_reader.py) where the content moved.",
+    "task": "261125-DEP-L25",
     "uncommitted": true
   },
   "document": "docs/install/pi.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 13,
+  "revision": 15,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -26,12 +26,12 @@
       "path": "mcp/src/agents_remember/kernel/harnesses.py"
     },
     {
-      "blob": "e46f280c0ee70f5f2fdce299c6493e9280827c3a",
+      "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
     },
     {
-      "blob": "3abae7da8a54e80f11d628e0e357640a6b9ce4a0",
+      "blob": "0985e1115e5363b3c042bf20f3829846947bf78d",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_request_rules.py"
     },
@@ -41,12 +41,12 @@
       "path": "mcp/src/agents_remember/application/caller_harness.py"
     },
     {
-      "blob": "5598442d7754f520edb9f950f12afd0bd77e86c2",
+      "blob": "9b7ddb0eb7faaeab33c88812d585d8c4afe8a317",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/agent_binding.py"
     },
     {
-      "blob": "01be7c6240c30a85839123e84e39656b517eff10",
+      "blob": "1b06337204545826149db7d82f1f245a0f6230f6",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_start_answer.py"
     },
@@ -64,18 +64,23 @@
       "blob": "3d79c2cb1b0b4cee4c33d92d9aebef545b09fed7",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/landing_answer_shapes.py"
+    },
+    {
+      "blob": "793fb486660e158a1e889c23b0ca1cb1f8576501",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/cli/paseo_catalog_reader.py"
     }
   ],
   "writer": {
-    "at": "2026-11-30T22:26:17+01:00",
+    "at": "2026-12-01T07:36:16+01:00",
     "by": "agent",
     "effort": "unknown",
     "harness": "hermes",
-    "leaf": "261130-FEA-L1",
+    "leaf": "261125-DEP-L25",
     "model": "opencode-go:deepseek-v4.1-flash",
     "role": "curator",
-    "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
-    "task": "261130-FEA",
+    "seat": "92b24fa5-3153-47f7-904a-ebdace35d027",
+    "task": "261125-DEP",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"
     }

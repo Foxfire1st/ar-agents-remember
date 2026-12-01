@@ -433,15 +433,14 @@
       ]
     },
     "125": {
-      "note": "worktree_sync_tool admits its configured contract, delegates to the worktree manager and forwards resolution.action as resolution_action and resolution.source as sync_source.",
+      "note": "worktree_sync_tool admits its configured contract, delegates to the worktree manager and forwards resolution.action as resolution_action and resolution.source as sync_source.\n\nAnchor: `worktree_sync_tool`",
       "targets": [
         {
           "anchor": {
-            "blob": "68d93ce2c9d614ee8de561c18def9f4a61b797b2",
-            "content": "sha256:dbb1647026df85a91309b56ca3e076a14929ef298647d97757fc004d9b0ffae8",
+            "blob": "57beb379563436d5f4e8097507c912b3da6e7723",
+            "content": "sha256:dd1cc3279e998ff9a9c75746573506b29c9588c821bdf5e7441d6893e7386934",
             "locator": {
-              "kind": "symbol",
-              "name": "worktree_sync_tool"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/application/worktree_tools.py"
           },

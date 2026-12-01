@@ -1,0 +1,172 @@
+{
+  "path": "dashboard/src/test/compilerProgram.ts",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "771f7d92ccdafc11e415c959496adf01d775a9d4",
+        "content": "sha256:9c81804590a00ce223e7103dc430f043d3fc195fffafef57431012cc64485ecb",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-X5VWZB",
+      "invariant": "INV-C9JJFK",
+      "origin": {
+        "handoffEntry": "A-L23-C9",
+        "leaf": "261125-DEP-L23"
+      },
+      "rationale": "The one module that imports TypeScript 7's unstable compiler surface and opens the virtual program every compiler-API test reads.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "The header records the API-client model, the virtual-tree reason, the `undefined` fallback for the layered filesystem, and what the module does not do.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "771f7d92ccdafc11e415c959496adf01d775a9d4",
+            "content": "sha256:62efb9ebfd0879effeaa543053f0d128ad3b65e764ae908a77064f9bc7b9e49e",
+            "locator": {
+              "end": 24,
+              "kind": "line_range",
+              "start": 1
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "The unstable imports are concentrated in this module.\n\nAnchor: `API`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "771f7d92ccdafc11e415c959496adf01d775a9d4",
+            "content": "sha256:627dc6a2fbfd6ef4874051dd1186ac7535af4d8988dfc7b9d411133194549cbe",
+            "locator": {
+              "end": 34,
+              "kind": "line_range",
+              "start": 25
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "`dashboardRoot` resolves from the module URL rather than the process cwd.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "771f7d92ccdafc11e415c959496adf01d775a9d4",
+            "content": "sha256:0f739b8016ae26d271c256c04f071864002d49fd3e54305c0e61322aed55e02f",
+            "locator": {
+              "kind": "symbol",
+              "name": "dashboardRoot"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "`GUARD_COMPILER_OPTIONS` mirrors `tsconfig.app.json` and omits `exactOptionalPropertyTypes`; `lib` is given names because the server drops filename-form library entries.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "771f7d92ccdafc11e415c959496adf01d775a9d4",
+            "content": "sha256:a5466f79bf9a8a0ba43a6979e1b82efa6a261dd2dcdddf1ab96aa35bdf100794",
+            "locator": {
+              "kind": "symbol",
+              "name": "GUARD_COMPILER_OPTIONS"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "5": {
+      "note": "`layeredFileSystem` answers owned files from memory and `undefined` for the real tree.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "771f7d92ccdafc11e415c959496adf01d775a9d4",
+            "content": "sha256:5f7d6f6dca756aa076307e099608f81736718fc2ff4313e868897c36c76b763f",
+            "locator": {
+              "kind": "symbol",
+              "name": "layeredFileSystem"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "6": {
+      "note": "`openCompilerProgram` writes the virtual config, opens the snapshot, and returns the session.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "771f7d92ccdafc11e415c959496adf01d775a9d4",
+            "content": "sha256:7fdf1e470afd29652e241aa401872973b05e8f16b9e498907f1c9a8b811dfda9",
+            "locator": {
+              "kind": "symbol",
+              "name": "openCompilerProgram"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "7": {
+      "note": "`updateFile` re-snapshots the project and returns the refreshed program.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "771f7d92ccdafc11e415c959496adf01d775a9d4",
+            "content": "sha256:7fdf1e470afd29652e241aa401872973b05e8f16b9e498907f1c9a8b811dfda9",
+            "locator": {
+              "kind": "symbol",
+              "name": "openCompilerProgram"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "8": {
+      "note": "`declarationNode` resolves a TypeScript 7 handle only through the caller's predicate.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "771f7d92ccdafc11e415c959496adf01d775a9d4",
+            "content": "sha256:e3d8e03ae7355e3f31be3d1de75550329c1a498b7bf168aba524cdb4eb8ba050",
+            "locator": {
+              "kind": "symbol",
+              "name": "declarationNode"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "9": {
+      "note": "The types callers need are re-exported so no other module imports the unstable surface.\n\nAnchor: `Checker`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "771f7d92ccdafc11e415c959496adf01d775a9d4",
+            "content": "sha256:f3b0bd388c37cb5f66842dcbc02119e578ecf2aaf70a4a7b8175fd49be4e4353",
+            "locator": {
+              "end": 228,
+              "kind": "line_range",
+              "start": 214
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

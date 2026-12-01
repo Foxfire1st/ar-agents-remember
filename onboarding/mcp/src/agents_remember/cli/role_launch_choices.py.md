@@ -24,8 +24,4 @@ The former receipt-local observer is imported under its old private name, so exi
 
 
 - A created outcome invokes the imported receipt seam. [3]
-
-
-
-
 - Test source preserves requested default, observed model and same-request correction. [4]

@@ -4,8 +4,44 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "c4083e5b45f31a554b90363161810fe855741d5c",
-        "content": "sha256:f54e8e08220ef270cbbb28d53a16bc560235fc237c33418cbc1d29c14a3c21c0",
+        "blob": "c65f0bdf48a35066b30989088a1e5496eca59546",
+        "content": "sha256:c1dea32b0d5c3db158ac0b1984590b9193abf476b970fedd3c0f162ee616e2b0",
+        "locator": {
+          "kind": "symbol",
+          "name": "ReaderLayout"
+        }
+      },
+      "id": "RLZ-3QRFRJ",
+      "invariant": "INV-7WZB6F",
+      "origin": {
+        "handoffEntry": "DEP-R13@v1 §2",
+        "leaf": "261125-DEP-L14"
+      },
+      "rationale": "ReaderLayout owns the notes rail/main group and the optional rail panel, which is where the notes page keeps its split and its hide behavior.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "c65f0bdf48a35066b30989088a1e5496eca59546",
+        "content": "sha256:c1dea32b0d5c3db158ac0b1984590b9193abf476b970fedd3c0f162ee616e2b0",
+        "locator": {
+          "kind": "symbol",
+          "name": "ReaderLayout"
+        }
+      },
+      "id": "RLZ-7C89DR",
+      "invariant": "INV-G4CKZ7",
+      "origin": {
+        "handoffEntry": "L14-R1-F1",
+        "leaf": "261125-DEP-L14"
+      },
+      "rationale": "The notes reader group passes its ref and the rail setter, so a drag on the notes rail separator is the same hide as its toggle.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "c65f0bdf48a35066b30989088a1e5496eca59546",
+        "content": "sha256:c1dea32b0d5c3db158ac0b1984590b9193abf476b970fedd3c0f162ee616e2b0",
         "locator": {
           "kind": "symbol",
           "name": "ReaderLayout"
@@ -22,7 +58,7 @@
     },
     {
       "anchor": {
-        "blob": "c4083e5b45f31a554b90363161810fe855741d5c",
+        "blob": "c65f0bdf48a35066b30989088a1e5496eca59546",
         "content": "sha256:59cd5cd2fba59592665967dc457104ccf81f33854f7ccf82754d9a45cd0a187f",
         "locator": {
           "end": 329,
@@ -41,7 +77,7 @@
     },
     {
       "anchor": {
-        "blob": "c4083e5b45f31a554b90363161810fe855741d5c",
+        "blob": "c65f0bdf48a35066b30989088a1e5496eca59546",
         "content": "sha256:0872d49c4b03fc481083b3f6b703383c2312951cf441e20cfe22e70639d7cd81",
         "locator": {
           "kind": "symbol",
@@ -59,7 +95,7 @@
     },
     {
       "anchor": {
-        "blob": "c4083e5b45f31a554b90363161810fe855741d5c",
+        "blob": "c65f0bdf48a35066b30989088a1e5496eca59546",
         "content": "sha256:2390eb3bfb4a970fb8a3f7b637fb107cc128866f17f83f2a822ef51bde2e4e85",
         "locator": {
           "kind": "symbol",
@@ -77,7 +113,7 @@
     },
     {
       "anchor": {
-        "blob": "c4083e5b45f31a554b90363161810fe855741d5c",
+        "blob": "c65f0bdf48a35066b30989088a1e5496eca59546",
         "content": "sha256:3b9eb1e9ebc4afcc70cb9e2fb554ad37b5a9ce8c2616f22933bd31b0437bc352",
         "locator": {
           "kind": "symbol",
@@ -95,7 +131,7 @@
     },
     {
       "anchor": {
-        "blob": "c4083e5b45f31a554b90363161810fe855741d5c",
+        "blob": "c65f0bdf48a35066b30989088a1e5496eca59546",
         "content": "sha256:8f14819813039354dedaceac8745bfdf0708a201b9e82cfb4077980129de7fae",
         "locator": {
           "kind": "symbol",
@@ -113,7 +149,7 @@
     },
     {
       "anchor": {
-        "blob": "c4083e5b45f31a554b90363161810fe855741d5c",
+        "blob": "c65f0bdf48a35066b30989088a1e5496eca59546",
         "content": "sha256:016ca306847ee42c005234e3ce8edab2b4d2d087da80acf92c20b936452d31c8",
         "locator": {
           "kind": "symbol",
@@ -131,8 +167,8 @@
     },
     {
       "anchor": {
-        "blob": "c4083e5b45f31a554b90363161810fe855741d5c",
-        "content": "sha256:f54e8e08220ef270cbbb28d53a16bc560235fc237c33418cbc1d29c14a3c21c0",
+        "blob": "c65f0bdf48a35066b30989088a1e5496eca59546",
+        "content": "sha256:c1dea32b0d5c3db158ac0b1984590b9193abf476b970fedd3c0f162ee616e2b0",
         "locator": {
           "kind": "symbol",
           "name": "ReaderLayout"
@@ -149,7 +185,7 @@
     },
     {
       "anchor": {
-        "blob": "c4083e5b45f31a554b90363161810fe855741d5c",
+        "blob": "c65f0bdf48a35066b30989088a1e5496eca59546",
         "content": "sha256:705b2cffeb7744a6a1bfc01483dd597de62a64a2cea7abc3d20cf5703d6d4da6",
         "locator": {
           "kind": "symbol",
@@ -167,7 +203,7 @@
     },
     {
       "anchor": {
-        "blob": "c4083e5b45f31a554b90363161810fe855741d5c",
+        "blob": "c65f0bdf48a35066b30989088a1e5496eca59546",
         "content": "sha256:59cd5cd2fba59592665967dc457104ccf81f33854f7ccf82754d9a45cd0a187f",
         "locator": {
           "kind": "symbol",
@@ -190,7 +226,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c4083e5b45f31a554b90363161810fe855741d5c",
+            "blob": "c65f0bdf48a35066b30989088a1e5496eca59546",
             "content": "sha256:42146cce5f9d3c1a8e570f8b81ec838edcd3380f1961b1c6102adddc0bc728c6",
             "locator": {
               "end": 172,
@@ -202,7 +238,7 @@
         },
         {
           "anchor": {
-            "blob": "c4083e5b45f31a554b90363161810fe855741d5c",
+            "blob": "c65f0bdf48a35066b30989088a1e5496eca59546",
             "content": "sha256:2390eb3bfb4a970fb8a3f7b637fb107cc128866f17f83f2a822ef51bde2e4e85",
             "locator": {
               "end": 293,
@@ -219,7 +255,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c4083e5b45f31a554b90363161810fe855741d5c",
+            "blob": "c65f0bdf48a35066b30989088a1e5496eca59546",
             "content": "sha256:8ba65325b71a458146ea1157477baeb612bb5481340991e9419704026e68a73c",
             "locator": {
               "end": 435,
@@ -232,12 +268,12 @@
       ]
     },
     "11": {
-      "note": "The shared notes-left state controls both the rail panel and its resize handle; the header toggle is rendered only when a rail exists. Anchor: \"function ReaderLayout(\"",
+      "note": "The shared notes-left state controls both the rail panel and its resize handle; the header toggle is rendered only when a rail exists.",
       "targets": [
         {
           "anchor": {
-            "blob": "c4083e5b45f31a554b90363161810fe855741d5c",
-            "content": "sha256:f54e8e08220ef270cbbb28d53a16bc560235fc237c33418cbc1d29c14a3c21c0",
+            "blob": "c65f0bdf48a35066b30989088a1e5496eca59546",
+            "content": "sha256:867d957fce5e84213bd09bfb675c05b8fad8e48b6f6603b24743404bbedaaf87",
             "locator": {
               "end": 601,
               "kind": "line_range",
@@ -454,7 +490,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c4083e5b45f31a554b90363161810fe855741d5c",
+            "blob": "c65f0bdf48a35066b30989088a1e5496eca59546",
             "content": "sha256:59cd5cd2fba59592665967dc457104ccf81f33854f7ccf82754d9a45cd0a187f",
             "locator": {
               "end": 329,

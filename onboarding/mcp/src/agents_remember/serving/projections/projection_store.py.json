@@ -56,12 +56,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7441ab31d2dbb655e2be4d5a04571166c9ee1a2a",
+            "blob": "84dd3119803c989dc967aa9e288a854859f9951c",
             "content": "sha256:8e6754d4af49b0510d27b637b4bbd93d599ba4f4e241b712d16f693b77c6f1ba",
             "locator": {
-              "end": 695,
+              "end": 693,
               "kind": "line_range",
-              "start": 681
+              "start": 679
             },
             "path": "mcp/src/agents_remember/serving/projections/projection_inputs.py"
           },
@@ -82,12 +82,12 @@
         },
         {
           "anchor": {
-            "blob": "7441ab31d2dbb655e2be4d5a04571166c9ee1a2a",
+            "blob": "84dd3119803c989dc967aa9e288a854859f9951c",
             "content": "sha256:964cfb319d533a030399f793bf91afec60286d13053e8195fd187a95f2ae7cfd",
             "locator": {
-              "end": 745,
+              "end": 743,
               "kind": "line_range",
-              "start": 731
+              "start": 729
             },
             "path": "mcp/src/agents_remember/serving/projections/projection_inputs.py"
           },
@@ -111,8 +111,8 @@
         },
         {
           "anchor": {
-            "blob": "7441ab31d2dbb655e2be4d5a04571166c9ee1a2a",
-            "content": "sha256:6184881d3ef224de20764ed5dd58c33fc7e38d8bfa2363182a328f4739a17977",
+            "blob": "84dd3119803c989dc967aa9e288a854859f9951c",
+            "content": "sha256:1fbe3a6f804041a793e8a06cd0d8dc1dc7b9c2704518213275dc81c138aa47b5",
             "locator": {
               "kind": "file"
             },
@@ -133,15 +133,14 @@
       ]
     },
     "12": {
-      "note": "The input-state pass refreshes tasks, host activity, active enclosure engine facts, drift, start progress and workspace observations, then returns retained projection inputs; it performs no provider display-state refresh.",
+      "note": "The input-state pass refreshes tasks, host activity, active enclosure engine facts, drift, start progress and workspace observations, then returns retained projection inputs; it performs no provider display-state refresh.\n\nAnchor: `_read_inputs`",
       "targets": [
         {
           "anchor": {
-            "blob": "7441ab31d2dbb655e2be4d5a04571166c9ee1a2a",
-            "content": "sha256:33a8ec7128ebb85c6ef4b2b93a02d14c082aae7585ff40358797a710b4fb0126",
+            "blob": "84dd3119803c989dc967aa9e288a854859f9951c",
+            "content": "sha256:1fbe3a6f804041a793e8a06cd0d8dc1dc7b9c2704518213275dc81c138aa47b5",
             "locator": {
-              "kind": "symbol",
-              "name": "_read_inputs"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/serving/projections/projection_inputs.py"
           },
@@ -186,7 +185,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7441ab31d2dbb655e2be4d5a04571166c9ee1a2a",
+            "blob": "84dd3119803c989dc967aa9e288a854859f9951c",
             "content": "sha256:7d8adfdb6418d0e64ef6c45a1c0fa71e0041a5e39dbd50db4efeb581d800baf0",
             "locator": {
               "kind": "symbol",
@@ -236,7 +235,7 @@
         },
         {
           "anchor": {
-            "blob": "7441ab31d2dbb655e2be4d5a04571166c9ee1a2a",
+            "blob": "84dd3119803c989dc967aa9e288a854859f9951c",
             "content": "sha256:e95ca6ef4f2be52ec48402d13851e1fab71f1936509ae2d2f600bd963b24ffaa",
             "locator": {
               "kind": "symbol",
@@ -334,7 +333,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7441ab31d2dbb655e2be4d5a04571166c9ee1a2a",
+            "blob": "84dd3119803c989dc967aa9e288a854859f9951c",
             "content": "sha256:baaed6f6db2c9d37909ce87e1f577bce5bd956b34f99785d4857b557c8e76fdc",
             "locator": {
               "kind": "symbol",
@@ -346,12 +345,12 @@
         },
         {
           "anchor": {
-            "blob": "7441ab31d2dbb655e2be4d5a04571166c9ee1a2a",
+            "blob": "84dd3119803c989dc967aa9e288a854859f9951c",
             "content": "sha256:1b04ccb772e22dcc0a65a180419adc66fcffff700599bc52e6e8566cb4ed66eb",
             "locator": {
-              "end": 282,
+              "end": 279,
               "kind": "line_range",
-              "start": 274
+              "start": 271
             },
             "path": "mcp/src/agents_remember/serving/projections/projection_inputs.py"
           },
@@ -359,8 +358,8 @@
         },
         {
           "anchor": {
-            "blob": "7441ab31d2dbb655e2be4d5a04571166c9ee1a2a",
-            "content": "sha256:6184881d3ef224de20764ed5dd58c33fc7e38d8bfa2363182a328f4739a17977",
+            "blob": "84dd3119803c989dc967aa9e288a854859f9951c",
+            "content": "sha256:1fbe3a6f804041a793e8a06cd0d8dc1dc7b9c2704518213275dc81c138aa47b5",
             "locator": {
               "kind": "file"
             },
@@ -375,7 +374,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7441ab31d2dbb655e2be4d5a04571166c9ee1a2a",
+            "blob": "84dd3119803c989dc967aa9e288a854859f9951c",
             "content": "sha256:cbd8b127ee4fc7b32edb046d54507981d9836fb51f9d424c2992df0a9bf543cf",
             "locator": {
               "kind": "symbol",
@@ -387,12 +386,12 @@
         },
         {
           "anchor": {
-            "blob": "7441ab31d2dbb655e2be4d5a04571166c9ee1a2a",
+            "blob": "84dd3119803c989dc967aa9e288a854859f9951c",
             "content": "sha256:f4529841f775726975ad315439ef9bce2fe4bab20d4a4d6d71f2b4cd6b30b5b6",
             "locator": {
-              "end": 769,
+              "end": 767,
               "kind": "line_range",
-              "start": 744
+              "start": 742
             },
             "path": "mcp/src/agents_remember/serving/projections/projection_inputs.py"
           },
@@ -400,8 +399,8 @@
         },
         {
           "anchor": {
-            "blob": "7441ab31d2dbb655e2be4d5a04571166c9ee1a2a",
-            "content": "sha256:6184881d3ef224de20764ed5dd58c33fc7e38d8bfa2363182a328f4739a17977",
+            "blob": "84dd3119803c989dc967aa9e288a854859f9951c",
+            "content": "sha256:1fbe3a6f804041a793e8a06cd0d8dc1dc7b9c2704518213275dc81c138aa47b5",
             "locator": {
               "kind": "file"
             },
@@ -416,7 +415,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7441ab31d2dbb655e2be4d5a04571166c9ee1a2a",
+            "blob": "84dd3119803c989dc967aa9e288a854859f9951c",
             "content": "sha256:04ba87c2215930d6e8ccb37062b4e6d587bd52085416fcc597a8c9669ba63ec1",
             "locator": {
               "kind": "symbol",
@@ -429,24 +428,12 @@
       ]
     },
     "7": {
-      "note": "Input acquisition and reclamation belong to the worker-owned state.",
+      "note": "Input acquisition and reclamation belong to the worker-owned state.\n\nAnchor: `ProjectionInputState`",
       "targets": [
         {
           "anchor": {
-            "blob": "7441ab31d2dbb655e2be4d5a04571166c9ee1a2a",
-            "content": "sha256:1fe52595717e8bd3e11961014b84510794058fa1d6e99a7670a6934b268f4d22",
-            "locator": {
-              "kind": "symbol",
-              "name": "ProjectionInputState"
-            },
-            "path": "mcp/src/agents_remember/serving/projections/projection_inputs.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "7441ab31d2dbb655e2be4d5a04571166c9ee1a2a",
-            "content": "sha256:6184881d3ef224de20764ed5dd58c33fc7e38d8bfa2363182a328f4739a17977",
+            "blob": "84dd3119803c989dc967aa9e288a854859f9951c",
+            "content": "sha256:1fbe3a6f804041a793e8a06cd0d8dc1dc7b9c2704518213275dc81c138aa47b5",
             "locator": {
               "kind": "file"
             },
@@ -457,24 +444,12 @@
       ]
     },
     "8": {
-      "note": "The complete acquired input bundle is represented by `ProjectionInputs`.",
+      "note": "The complete acquired input bundle is represented by `ProjectionInputs`.\n\nAnchor: `ProjectionInputs`",
       "targets": [
         {
           "anchor": {
-            "blob": "7441ab31d2dbb655e2be4d5a04571166c9ee1a2a",
-            "content": "sha256:e95ca6ef4f2be52ec48402d13851e1fab71f1936509ae2d2f600bd963b24ffaa",
-            "locator": {
-              "kind": "symbol",
-              "name": "ProjectionInputs"
-            },
-            "path": "mcp/src/agents_remember/serving/projections/projection_inputs.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "7441ab31d2dbb655e2be4d5a04571166c9ee1a2a",
-            "content": "sha256:6184881d3ef224de20764ed5dd58c33fc7e38d8bfa2363182a328f4739a17977",
+            "blob": "84dd3119803c989dc967aa9e288a854859f9951c",
+            "content": "sha256:1fbe3a6f804041a793e8a06cd0d8dc1dc7b9c2704518213275dc81c138aa47b5",
             "locator": {
               "kind": "file"
             },

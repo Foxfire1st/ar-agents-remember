@@ -448,12 +448,12 @@
         },
         {
           "anchor": {
-            "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
+            "blob": "624533d5e0f037c18aa1a6e81f22fd4e0044c31b",
             "content": "sha256:b9ba5d6ad25727f1353e152a76e136365e35a117771f99e559317612065a4067",
             "locator": {
-              "end": 473,
+              "end": 482,
               "kind": "line_range",
-              "start": 425
+              "start": 434
             },
             "path": "mcp/src/agents_remember/mcp/server.py"
           },
@@ -461,8 +461,8 @@
         },
         {
           "anchor": {
-            "blob": "74905228bbdd3e04b458fe271763354a5dae1b35",
-            "content": "sha256:03dbb342180987ee125a44d0e67086f7fe2b2ed49d94a1cf53b371cd4397663e",
+            "blob": "fa6ce4022ab0fb7213d6278a443bc98689f60604",
+            "content": "sha256:198a709c9be07cdeaf16da320e916ed04fd6a4e1ba8873b4d7b7275920b18824",
             "locator": {
               "end": 238,
               "kind": "line_range",

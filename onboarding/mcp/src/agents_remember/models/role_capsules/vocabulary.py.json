@@ -181,12 +181,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ecd1e409ff24a3f0cb1d8385a08193d0bcb1cfab",
+            "blob": "5bb31ecafb0c8f7416b18b423f5c9981faf7d2ac",
             "content": "sha256:6ecd46478fd013e9c5cb52a3019a294c558eb70f77fb230218318f6e68120cbb",
             "locator": {
-              "end": 105,
+              "end": 104,
               "kind": "line_range",
-              "start": 90
+              "start": 89
             },
             "path": "mcp/src/agents_remember/kernel/_agentic_settings_core.py"
           },

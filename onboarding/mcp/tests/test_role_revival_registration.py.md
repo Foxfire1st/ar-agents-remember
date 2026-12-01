@@ -18,9 +18,5 @@ The fixture runs the real TypeScript HostActivityPublisher in a disposable Node 
 - Warmup registration before late listing preserves the same role facts. [2]
 - Explicit revive before late listing uses the same protection. [3]
 
-
 - Shared composition drives actual Node publisher, injected listings/resume and first-turn task activity. [4]
-
-
-
 - Dashboard startup restores a missing receipt-backed seat before each boot snapshot. [5]

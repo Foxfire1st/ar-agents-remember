@@ -1129,7 +1129,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4dade2744f8eff0fe6d83992ce09640b887399c6",
+            "blob": "1c30aea13e0415dfc2b45df665c9ac64149e1b76",
             "content": "sha256:bf0a4d22030f487d0430719370535a0a1d9b7be7ef9010e43c123be3b2f0f1ca",
             "locator": {
               "kind": "symbol",
@@ -1141,7 +1141,7 @@
         },
         {
           "anchor": {
-            "blob": "4dade2744f8eff0fe6d83992ce09640b887399c6",
+            "blob": "1c30aea13e0415dfc2b45df665c9ac64149e1b76",
             "content": "sha256:341936375ec570d34356178b872880d84b052f58349188f42fc6354aeea3b16e",
             "locator": {
               "kind": "symbol",
@@ -1158,20 +1158,20 @@
       "targets": [
         {
           "anchor": {
-            "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
+            "blob": "a50e963ace68eb95413b5a1ff686bfbd5a5a9a35",
             "content": "sha256:83a2d6b44d703cc8d45b0ea19344fb576dc9eddf37beb509533e5623a130ec58",
             "locator": {
               "kind": "symbol",
               "name": "_ExplainerServerBinding"
             },
-            "path": "mcp/src/agents_remember/cli/paseo_explainer_host.py"
+            "path": "mcp/src/agents_remember/cli/explainer_seat_launch.py"
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
-            "content": "sha256:b58014c898255be710ab4ab44c4acfe560a4841753ef2c0c2e6cc1f62cdbcc72",
+            "blob": "a86442222c52e13a0982174361dab1556d583ffb",
+            "content": "sha256:d66d185694d722b913aad50e5b17d1344258aac2361f1db2cf409fa4a117b5cd",
             "locator": {
               "end": 458,
               "kind": "line_range",
@@ -1200,7 +1200,7 @@
         },
         {
           "anchor": {
-            "blob": "f5f04c0366a1785dccd507682e2f74178f69f23e",
+            "blob": "784cc4499115da1ff54defd8d1eb4b739dbef59d",
             "content": "sha256:8c10dd29f8eba070f2bcfa294de0e000f0d5f56e6196711d7ebb4ed1a37abdb0",
             "locator": {
               "kind": "symbol",
@@ -1217,7 +1217,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
+            "blob": "624533d5e0f037c18aa1a6e81f22fd4e0044c31b",
             "content": "sha256:5ab8e91c41508e7c4ac8ab3b6e28b9d4194c1010812003ceb3551cebf723f99e",
             "locator": {
               "kind": "symbol",
@@ -1229,7 +1229,7 @@
         },
         {
           "anchor": {
-            "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
+            "blob": "624533d5e0f037c18aa1a6e81f22fd4e0044c31b",
             "content": "sha256:d7b2502ac42a992b50a0876c71cad65ac4eabfdf971806c67ab93d73a5a0941b",
             "locator": {
               "kind": "symbol",
@@ -1398,7 +1398,7 @@
         },
         {
           "anchor": {
-            "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
+            "blob": "624533d5e0f037c18aa1a6e81f22fd4e0044c31b",
             "content": "sha256:db2a8fb96dca312c196848e953d14a43306f8c9737b5731d794f137057b84b27",
             "locator": {
               "kind": "symbol",
@@ -1410,7 +1410,7 @@
         },
         {
           "anchor": {
-            "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
+            "blob": "624533d5e0f037c18aa1a6e81f22fd4e0044c31b",
             "content": "sha256:5a70eb248e7820b1a6d522d85274913c07f1fb0f50d6a1bbf8fa8163c6fd2501",
             "locator": {
               "kind": "symbol",

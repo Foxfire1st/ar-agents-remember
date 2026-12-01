@@ -3,8 +3,8 @@
   "proves": [
     {
       "anchor": {
-        "blob": "fa39b35f184012fe4b813d0665096e3e13ad8bed",
-        "content": "sha256:c2cd44e145d377e97fc6ad71594fc89a78657b98e3d54df2095fc036656ae94a",
+        "blob": "6ac597fea065561bff01d2c94bbb5465f0d846ca",
+        "content": "sha256:1455b20e119ab94546cacaf3ee7ec622ce77cd6c38393b06ff78d8ae67dd9c9c",
         "locator": {
           "kind": "symbol",
           "name": "test_cleanup_cannot_be_undone_by_a_prepared_role_start"
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "fa39b35f184012fe4b813d0665096e3e13ad8bed",
+        "blob": "6ac597fea065561bff01d2c94bbb5465f0d846ca",
         "content": "sha256:6cfe9792b5d5e48f70d5d851a595a617774396091d946f5c8f44471ed66f80a4",
         "locator": {
           "kind": "symbol",
@@ -43,7 +43,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fa39b35f184012fe4b813d0665096e3e13ad8bed",
+            "blob": "6ac597fea065561bff01d2c94bbb5465f0d846ca",
             "content": "sha256:8b2c63071daf4864c0f9b1a9e6fa04881249a10fe2812b3af9c5cabc2a2ea294",
             "locator": {
               "kind": "symbol",
@@ -55,15 +55,14 @@
       ]
     },
     "2": {
-      "note": "Injecting terminal cleanup right after `prepare_role_handover` causes `_role_launch_dispatch_endpoint` to fail with HTTP 409 naming `\"enclosure\"` while keeping the retired group, receipt, and agents absent.",
+      "note": "Injecting terminal cleanup right after `prepare_role_handover` causes `_role_launch_dispatch_endpoint` to fail with HTTP 409 naming `\"enclosure\"` while keeping the retired group, receipt, and agents absent.\n\nAnchor: `test_cleanup_cannot_be_undone_by_a_prepared_role_start`",
       "targets": [
         {
           "anchor": {
-            "blob": "fa39b35f184012fe4b813d0665096e3e13ad8bed",
-            "content": "sha256:c2cd44e145d377e97fc6ad71594fc89a78657b98e3d54df2095fc036656ae94a",
+            "blob": "6ac597fea065561bff01d2c94bbb5465f0d846ca",
+            "content": "sha256:adea80d566c407b47c3bd97b49e288909056c737b04abe85456cb7c6cf22ca59",
             "locator": {
-              "kind": "symbol",
-              "name": "test_cleanup_cannot_be_undone_by_a_prepared_role_start"
+              "kind": "file"
             }
           },
           "kind": "test"
@@ -75,7 +74,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fa39b35f184012fe4b813d0665096e3e13ad8bed",
+            "blob": "6ac597fea065561bff01d2c94bbb5465f0d846ca",
             "content": "sha256:6cfe9792b5d5e48f70d5d851a595a617774396091d946f5c8f44471ed66f80a4",
             "locator": {
               "kind": "symbol",

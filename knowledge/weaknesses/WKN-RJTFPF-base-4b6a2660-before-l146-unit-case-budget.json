@@ -1,7 +1,7 @@
 {
   "anchor": {
-    "blob": "ea6923d301abe7065f0cd1533c6a573153c2bf56",
-    "content": "sha256:a3f84422fb540da39afb5830d16b0d60e92501109e376afa3efd6d88dc05b982",
+    "blob": "b6e79bb85afd61a3a554983840dc0fd6f0ea7895",
+    "content": "sha256:cfb32a5054a2c111436a33150c4a69f4b9d48d1f4daa5998b32c662ba3880634",
     "locator": {
       "kind": "file"
     },
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L118",
     "task": "260928-MIK"
   },
-  "revision": 2,
+  "revision": 3,
   "schema": "ar-weakness/v1",
   "seen": {
     "role": "worker",
@@ -26,14 +26,17 @@
   "state": "open",
   "statement": "Base 4b6a2660 (before L146): unit-case budget 4000 exceeded (4323 cases; collection exit 4), and src/test/loadIndependence.test.ts flags vi.setConfig timeout in three ReviewSurface tests from L86 (23cb164f). Found by L127 Worker; not repaired by L127/L120. L146 raises the budget; the L86 flag stays for another date.",
   "writer": {
-    "at": "2026-11-26T00:38:22+01:00",
+    "at": "2026-11-30T16:12:22+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261125-DEP-L6",
-    "model": "gemini-4-neon-high",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L23",
+    "model": "opencode-go:deepseek-v4.1-flash",
     "role": "curator",
-    "seat": "b9fcdfbf-a6f2-4121-9f3e-fd22cce4c0be",
-    "task": "261125-DEP"
+    "seat": "434fca73-7b56-45c0-80f7-70abd0e94374",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
   }
 }

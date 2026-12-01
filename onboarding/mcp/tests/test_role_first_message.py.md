@@ -45,7 +45,7 @@ second path is caught by the same expectation.
 `composition_corpus` supplies real copied corpus and manifest bytes while leaving production admission and compilation intact. Declared every-role bytes reach both task-bound Worker and taskless Architect exactly once; an undeclared shared source emits no shared block. These are source assertions/support behavior, not a fresh invocation, host result or AR acceptance.
 
 ## Evidence
-- The main matrix derives its allowed start combinations from the code and checks the emitted messages. [Past-epoch source caption, detached from live reference 1. Recorded citation custody: mcp/tests/test_role_first_message.py blob cc2abd63701c52fbf53d57df04d23c5db4f4d05d (available); historical event commit not identified. No historical event or intent inferred.]
+- The main matrix derives its allowed start combinations from the code and checks the emitted messages. [Past-epoch source caption, detached from live reference 1. Recorded citation custody: mcp/tests/test_role_first_message.py; historical event commit not identified. No historical event or intent inferred.]
 
 Current source: FirstMessageMatrixTests derives its start cases from imported role, harness, parent, leaf and taskless tables and checks emitted or held-opening messages for parentless, parented, held-seat, set-start, successor, step-up and restored launches. Separate controls require an admitted shared block exactly once and no heading when the source is undeclared.
 

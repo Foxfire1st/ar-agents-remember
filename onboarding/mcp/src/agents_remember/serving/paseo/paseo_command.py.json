@@ -3,15 +3,14 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "The command boundary: the product environment for every call, the product Node for a host start or a staged install root, the communication Node for every other call.",
+      "note": "The command boundary: the product environment for every call, the product Node for a host start or a staged install root, the communication Node for every other call.\n\nAnchor: `PaseoCli`",
       "targets": [
         {
           "anchor": {
-            "blob": "b0b644e38df6cee1c62a56818b779a842b23e62e",
-            "content": "sha256:fe0e82d74cfabb87df06c1d9f3ac12888aed0366ac5c403624ccce4c11df19c7",
+            "blob": "ec93127132000c9dac546e7b567eed131dc05b38",
+            "content": "sha256:7fd29f1fbde9ff532d75c3704f3c0879d7f9cdd89326ac78f94634aef3245848",
             "locator": {
-              "kind": "symbol",
-              "name": "PaseoCli"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -23,8 +22,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6df6e0cf48ee268de5c0430493cbc7140c3cb710",
-            "content": "sha256:11142066d10a588715d80e9487d69f7495be79aba5644cb41370aeb7b90280d3",
+            "blob": "2eee6986c5a34763ce76f5d3ad29faf51e44a6dd",
+            "content": "sha256:54609bfdb73cad0c3e61847a9614f467890b6bd2f2b060afa04f574fc7b071d8",
             "locator": {
               "end": 705,
               "kind": "line_range",
@@ -41,12 +40,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b0b644e38df6cee1c62a56818b779a842b23e62e",
+            "blob": "ec93127132000c9dac546e7b567eed131dc05b38",
             "content": "sha256:124cefb58d98efeef944dc8398eae136dc4892101ee30172a8303e48eb58150d",
             "locator": {
-              "end": 115,
+              "end": 114,
               "kind": "line_range",
-              "start": 105
+              "start": 104
             }
           },
           "kind": "code"

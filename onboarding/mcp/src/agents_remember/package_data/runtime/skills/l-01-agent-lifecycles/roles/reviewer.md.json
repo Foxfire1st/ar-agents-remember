@@ -21,16 +21,14 @@
   ],
   "references": {
     "13": {
-      "note": "The Reviewer checks targeted tests, running full suites and drift reporting only on request or when listed under `## Final checks`.",
+      "note": "The Reviewer checks targeted tests, running full suites and drift reporting only on request or when listed under `## Final checks`.\n\nAnchor: \"Adjudicate (accepted/rejected) attempt\"",
       "targets": [
         {
           "anchor": {
-            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
-            "content": "sha256:c80cf855ef1a729047f10eda66b436687c82f704512166987ac732533dabd18a",
+            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
+            "content": "sha256:25383de5856874f0bc7e95989899281214d9f000a249f7e8b56e1df7df71e02e",
             "locator": {
-              "end": 21,
-              "kind": "line_range",
-              "start": 21
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -56,16 +54,14 @@
       ]
     },
     "16": {
-      "note": "Full suites and drift reporting run only on request or under `## Final checks`, while curation always requires full `memory_quality_check` (blocking on Curator-actionable findings).",
+      "note": "Full suites and drift reporting run only on request or under `## Final checks`, while curation always requires full `memory_quality_check` (blocking on Curator-actionable findings).\n\nAnchor: \"Adjudicate (accepted/rejected) attempt\"",
       "targets": [
         {
           "anchor": {
-            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
-            "content": "sha256:c80cf855ef1a729047f10eda66b436687c82f704512166987ac732533dabd18a",
+            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
+            "content": "sha256:25383de5856874f0bc7e95989899281214d9f000a249f7e8b56e1df7df71e02e",
             "locator": {
-              "end": 21,
-              "kind": "line_range",
-              "start": 21
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -119,52 +115,14 @@
       ]
     },
     "22": {
-      "note": "The Reviewer writes local report-folder verdicts (template for verdictRef), edits via `task_doc`, reads briefs via `read_ar_files` and `knowledge_read`, checks focused tests (full/drift on request or Final checks) plus full `memory_quality_check` curation evidence, and makes no gate decisions.",
+      "note": "The Reviewer writes local report-folder verdicts (template for verdictRef), edits via `task_doc`, reads briefs via `read_ar_files` and `knowledge_read`, checks focused tests (full/drift on request or Final checks) plus full `memory_quality_check` curation evidence, and makes no gate decisions.\n\nAnchor: \"Adjudicate (accepted/rejected) attempt\"",
       "targets": [
         {
           "anchor": {
-            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
-            "content": "sha256:e04c4a678d78b98573781230d6a31432868076b5814c78593c2aafda9fc89234",
+            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
+            "content": "sha256:25383de5856874f0bc7e95989899281214d9f000a249f7e8b56e1df7df71e02e",
             "locator": {
-              "end": 8,
-              "kind": "line_range",
-              "start": 8
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
-            "content": "sha256:0885b9b4f6b31329402f18aaa0e9c6d8f5ba2330639e791778d8394249ae5a94",
-            "locator": {
-              "end": 15,
-              "kind": "line_range",
-              "start": 15
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
-            "content": "sha256:c80cf855ef1a729047f10eda66b436687c82f704512166987ac732533dabd18a",
-            "locator": {
-              "end": 21,
-              "kind": "line_range",
-              "start": 21
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
-            "content": "sha256:fc72e534adf9e90c7dd26c389512e390c246cef2b36b5b042192db053871866c",
-            "locator": {
-              "end": 25,
-              "kind": "line_range",
-              "start": 25
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -206,16 +164,14 @@
       ]
     },
     "28": {
-      "note": "The Reviewer's permitted read and check surface and its prohibitions on implementing, recording task acceptance, starting roles, publishing Git, deciding gates and absorbing another seat's work.",
+      "note": "The Reviewer's permitted read and check surface and its prohibitions on implementing, recording task acceptance, starting roles, publishing Git, deciding gates and absorbing another seat's work.\n\nAnchor: \"Adjudicate (accepted/rejected) attempt\"",
       "targets": [
         {
           "anchor": {
-            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
-            "content": "sha256:b2f8a8bad8fb1cb7d6a07821716b00afa079740045562bed6c7d9fc5024bbf94",
+            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
+            "content": "sha256:25383de5856874f0bc7e95989899281214d9f000a249f7e8b56e1df7df71e02e",
             "locator": {
-              "end": 25,
-              "kind": "line_range",
-              "start": 21
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -257,12 +213,45 @@
       ]
     },
     "36": {
-      "note": "The role directs opening available saved briefs before its source work. Compact rows can give applicable card status and a brief pointer with saved freshness. Fuller replies can include rule text. `knowledge_read` retrieves text-bearing views (`impact`, `search`, `records`, and `dependent`) paired with the code tree.",
+      "note": "The role directs opening available saved briefs before its source work. Compact rows can give applicable card status and a brief pointer with saved freshness. Fuller replies can include rule text. `knowledge_read` retrieves text-bearing views (`impact`, `search`, `records`, and `dependent`) paired with the code tree.\n\nAnchor: \"Adjudicate (accepted/rejected) attempt\"",
       "targets": [
         {
           "anchor": {
-            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
-            "content": "sha256:0408094e521fc337742a73527f1be200aedd8f0c3a765c55de7c572bd0426b7f",
+            "blob": "d8dc851816bb59a2b83875750a85b09ae5d94e0a",
+            "content": "sha256:9ed1f75f7eddb604bd7984b66475ef70c533b07f859d77bb4e1ec2fee6d9934a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "27bf6c5fa9b27ac9eb9fdac78d13a4d107a2007f",
+            "content": "sha256:37c948d051b858512475fe0043221a562443d5bbbb28332ee770a410f4b9eb03",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/application/read_files_briefs.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b1c36e5ae6160b8579f2f1783a7ac45cdb961d74",
+            "content": "sha256:2569dc4523a3f11c9f4f9adfa80762f56f4e26dd028c18aec04578dda75390d1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/tool_answer_l109_cases.py"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
+            "content": "sha256:25383de5856874f0bc7e95989899281214d9f000a249f7e8b56e1df7df71e02e",
             "locator": {
               "kind": "file"
             }

@@ -19,7 +19,8 @@ Both scenarios enable autoStart, so this case supplies no bare-no-config or auto
 ## Evidence
 
 
-- The runner starts a fresh interpreter with checkout source and test support on its import path and inherited AR bindings removed. The child uses the shared test loop factory. The runner checks subprocess exit and reads its report under the shared hang guard. [2]
 
 
 - In the autoStart-enabled scenarios, the assertions and helper checks require zero/one sweep together with the once-only dashboard trigger at discovery/call boundaries. Dashboard/host launchers and reconciliation are recorders; no no-config, serialized-delivery, real-removal or installed-host outcome is asserted. [1]
+
+- The runner starts a fresh interpreter with checkout source and test support on its import path and inherited AR bindings removed. The child uses the shared test loop factory. The runner checks subprocess exit and reads its report under the shared hang guard. [2]

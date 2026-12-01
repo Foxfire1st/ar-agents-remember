@@ -3,15 +3,14 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "The case `test_the_native_turn_end_loop_runs_the_workers_turn_end_without_writes_or_messages` protects the native loop publishing a notice with no write, message or pin.",
+      "note": "The case `test_the_native_turn_end_loop_runs_the_workers_turn_end_without_writes_or_messages` protects the native loop publishing a notice with no write, message or pin.\n\nAnchor: `test_the_native_turn_end_loop_runs_the_workers_turn_end_without_writes_or_messages`",
       "targets": [
         {
           "anchor": {
-            "blob": "c8fdc137c4d07fc461bf136e3ed2822078b079c3",
-            "content": "sha256:9c2a7735a0d8de11d0b2f4243d4c5bc9ebd3348f9b18af8fa2ae0d6959ccfa45",
+            "blob": "5c1268386d786f2c572aae655de13ae159c56ffd",
+            "content": "sha256:6aa335f15ee20fab1f35b9bc9f5ec678c0e04406a956c5d18ef1bf1b21f0f3f2",
             "locator": {
-              "kind": "symbol",
-              "name": "test_the_native_turn_end_loop_runs_the_workers_turn_end_without_writes_or_messages"
+              "kind": "file"
             }
           },
           "kind": "test"
@@ -23,7 +22,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c8fdc137c4d07fc461bf136e3ed2822078b079c3",
+            "blob": "5c1268386d786f2c572aae655de13ae159c56ffd",
             "content": "sha256:c5845b283a53e5513ef59acd38e7bd161c1b6ee9ffc75b63b6332cdc95258308",
             "locator": {
               "kind": "symbol",
@@ -39,7 +38,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c8fdc137c4d07fc461bf136e3ed2822078b079c3",
+            "blob": "5c1268386d786f2c572aae655de13ae159c56ffd",
             "content": "sha256:fcb9656ae981313702784c1b68ad0b9556c2969eeb6e4969d928501951cbb7fc",
             "locator": {
               "kind": "symbol",

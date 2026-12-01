@@ -208,11 +208,11 @@
       ]
     },
     "4": {
-      "note": "MCP config defines repository memory roots.\n\nAnchor: `` `McpRuntimeConfig` `RepositoryScope` ``",
+      "note": "MCP config defines repository memory roots.",
       "targets": [
         {
           "anchor": {
-            "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
+            "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
             "content": "sha256:623455a6b5c1361ad50c867ba6d6866e3c38bfb5543c2b8f6f663c143f95d57a",
             "locator": {
               "end": 85,
@@ -225,8 +225,8 @@
         },
         {
           "anchor": {
-            "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
-            "content": "sha256:04846f79a6878d384539cd7bc920db8658f7dc3186b83e2a15536baad00e7238",
+            "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
+            "content": "sha256:f462232e882351a711590be063e3e416cb8613392966a23a08e0d24f2cfcad89",
             "locator": {
               "end": 194,
               "kind": "line_range",

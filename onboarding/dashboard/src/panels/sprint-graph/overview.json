@@ -4,16 +4,55 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "Wave grouping and segment/lump construction retain producer order; each box uses the qualified task entry for its task word and accessible name, independently of the dependency badge.\n\nAnchor: `SprintGraphView` `SprintGraphViewImpl` `GraphBox`",
+      "note": "The wave grid declares three columns and a single column at widths of 720px or less. Box titles and leaf lines use ellipsis. The dependency style recipe declares ready, waiting and cycle states. The dashboard manifest declares no @xyflow/react dependency.",
       "targets": [
         {
           "anchor": {
-            "blob": "5a995ff889391494f6d68d05f4de87e3777f7460",
-            "content": "sha256:6f5a5c01e4363b57960c454e49402ef105205a13722bb291b90115ddf378c1a3",
+            "blob": "4e9801e315eb3e0cb3f9d8873ee957b31c30c2b6",
+            "content": "sha256:93eae204ce5db4e5154a7b94dc696b2d4c30e6bd9f4e40c7afe63400ee2d16eb",
+            "locator": {
+              "end": 12,
+              "kind": "line_range",
+              "start": 3
+            },
+            "path": "dashboard/src/panels/sprint-graph/styles.ts"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "4e9801e315eb3e0cb3f9d8873ee957b31c30c2b6",
+            "content": "sha256:139f88066ebe875deefb420342041c05328f43e4c0b6474461369b430c48379f",
+            "locator": {
+              "end": 63,
+              "kind": "line_range",
+              "start": 35
+            },
+            "path": "dashboard/src/panels/sprint-graph/styles.ts"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "4e9801e315eb3e0cb3f9d8873ee957b31c30c2b6",
+            "content": "sha256:10dc453efabeb528f4a8d9925479396a059fdcd48d2f5da1cb632b0b88bb01c7",
+            "locator": {
+              "end": 87,
+              "kind": "line_range",
+              "start": 72
+            },
+            "path": "dashboard/src/panels/sprint-graph/styles.ts"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "681868bc0c46162dbd53800fb0495ee3fe9820fc",
+            "content": "sha256:b519ba97050c2ffd798b866f55815bc0d529ee19c098fc7782a9113e556e3cbb",
             "locator": {
               "kind": "file"
             },
-            "path": "dashboard/src/panels/sprint-graph/SprintGraphView.tsx"
+            "path": "dashboard/package.json"
           },
           "kind": "code"
         },
@@ -56,29 +95,15 @@
       ]
     },
     "2": {
-      "note": "The wave grid declares three columns and a single column at widths of 720px or less. Box titles and leaf lines use ellipsis. The dependency style recipe declares ready, waiting and cycle states. The dashboard manifest declares no @xyflow/react dependency.\n\nAnchor: line range",
+      "note": "The wave grid declares three columns and a single column at widths of 720px or less. Box titles and leaf lines use ellipsis. The dependency style recipe declares ready, waiting and cycle states. The dashboard manifest declares no `@xyflow/react` dependency.",
       "targets": [
         {
           "anchor": {
-            "blob": "19a9318dc06a4d006000ca1613a11d647966e0ff",
-            "content": "sha256:1b92c067bee2868301fe936d6c0f8938577df1b05568d12742d6022dfd7ad90f",
-            "locator": {
-              "end": 65,
-              "kind": "line_range",
-              "start": 23
-            },
-            "path": "dashboard/package.json"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
             "blob": "4e9801e315eb3e0cb3f9d8873ee957b31c30c2b6",
-            "content": "sha256:93eae204ce5db4e5154a7b94dc696b2d4c30e6bd9f4e40c7afe63400ee2d16eb",
+            "content": "sha256:a7c143c5403c829dcbcea7c2d72dba4c457a7fbb592b560a6fb03c100d53f3ca",
             "locator": {
-              "end": 12,
-              "kind": "line_range",
-              "start": 3
+              "kind": "symbol",
+              "name": "waveGridStyles"
             },
             "path": "dashboard/src/panels/sprint-graph/styles.ts"
           },
@@ -107,6 +132,17 @@
               "start": 72
             },
             "path": "dashboard/src/panels/sprint-graph/styles.ts"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "681868bc0c46162dbd53800fb0495ee3fe9820fc",
+            "content": "sha256:b519ba97050c2ffd798b866f55815bc0d529ee19c098fc7782a9113e556e3cbb",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/package.json"
           },
           "kind": "code"
         }
@@ -196,6 +232,32 @@
               "name": "build_execution_graph_view"
             },
             "path": "mcp/src/agents_remember/observer/projection_graph.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "294cebd2400db3b904f1717094a2b9ba6dcab8d5",
+            "content": "sha256:177fca6a059e1ee8b373f832a2725a9b97761ec3b03fa9bf5f72b9a8929f8619",
+            "locator": {
+              "end": 626,
+              "kind": "line_range",
+              "start": 592
+            },
+            "path": "dashboard/src/types/projection.ts"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "294cebd2400db3b904f1717094a2b9ba6dcab8d5",
+            "content": "sha256:30130bf59300f0b9bd54a089663da88bb8ef3c1a3f323e9b87903068f1c39041",
+            "locator": {
+              "end": 598,
+              "kind": "line_range",
+              "start": 564
+            },
+            "path": "dashboard/src/types/projection.ts"
           },
           "kind": "code"
         },

@@ -98,7 +98,7 @@ The File Viewer history keeps opened entries, Rendered/Source choices and scroll
 
 
 
-- The toolbar control remains outside the mounted hidden Explorer panel and handle. Anchor: `SidebarToggle`; `sidebarPanelProps`; `sidebarHandleProps`; `DualPane` [14]
+- The toolbar control remains outside the mounted hidden Explorer panel and handle. [14]
 
 
 - The bounded, passive hold released by the reader's pointer, key or wheel. [2]

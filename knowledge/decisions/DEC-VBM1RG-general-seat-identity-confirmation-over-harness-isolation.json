@@ -68,8 +68,8 @@
       "alternative": 1,
       "relation": "reconsider_on",
       "target": {
-        "blob": "40c750bb30a10ec4a3188c7e2bfb7c47aedba14a",
-        "content": "sha256:322029c3812ff412a14ee73ee254db39928fe0cfd1cf8fc8ece95b9c88dcd280",
+        "blob": "3542365c4ad20f28accb21f41236a90aa8b9dc25",
+        "content": "sha256:5c333f414295a0e651fc4c59c3af07e9de252b5b1c0310265008bfbf96b40679",
         "locator": {
           "kind": "symbol",
           "name": "execute_confirmed_launch"
@@ -86,19 +86,22 @@
     "leaf": "261112-BUG-L51",
     "task": "261112-BUG"
   },
-  "revision": 2,
+  "revision": 3,
   "schema": "ar-decision/v1",
   "status": "active",
   "supersedes": [],
   "writer": {
-    "at": "2026-12-01T03:36:56+01:00",
+    "at": "2026-11-30T19:34:01+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "claude",
-    "leaf": "261112-BUG-L14",
-    "model": "claude-opus-5-5",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L25",
+    "model": "opencode-go:deepseek-v4.1-flash",
     "role": "curator",
-    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
-    "task": "261112-BUG"
+    "seat": "92b24fa5-3153-47f7-904a-ebdace35d027",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
   }
 }

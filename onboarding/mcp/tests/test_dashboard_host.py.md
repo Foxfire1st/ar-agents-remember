@@ -59,13 +59,14 @@ depends on ordering waits on the real helper rather than sleeping.
 
 ## Evidence
 
-- Status, adoption and stop, and foreground, reload and simulation keep host ownership and dispatch. [5]
 
 - The 500-invariant head and the two-read parser exercise the configured and the default finite limits. [6]
 
-- The real background helper returns before its controlled host outcome, then logs it. [7]
 
 
 - A supervised child avoids a duplicate start, and a discovered settings path stays explicit in guidance. [8]
 
 - Both serve paths pass `dashboard_log_config()` and `access_log` to Uvicorn, and a piped child interpreter under `TZ=UTC+05` verifies pickleability, UTC ISO-8601 output across package, `uvicorn.error`, and `uvicorn.access` loggers, and unchanged `logging.Formatter.converter`. [9]
+
+- Status, adoption and stop, and foreground, reload and simulation keep host ownership and dispatch. [5]
+- The real background helper returns before its controlled host outcome, then logs it. [7]

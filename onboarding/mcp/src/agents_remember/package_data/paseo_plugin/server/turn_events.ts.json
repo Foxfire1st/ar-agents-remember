@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "099b1c7377936f9de6e000d4170f8127c4444258",
-        "content": "sha256:16c4fbca624f83d3a4d55e7ccb29f6d450957ba957e857cd24ae23b883e6ac5f",
+        "blob": "1420118cd9de70f669bd10d76b543873c2a854cc",
+        "content": "sha256:d5af98f8d88a032291d63d514857aa29a8c7f823c513b95da03c10d855d3ee95",
         "locator": {
           "kind": "symbol",
           "name": "readHostState"
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "099b1c7377936f9de6e000d4170f8127c4444258",
+        "blob": "1420118cd9de70f669bd10d76b543873c2a854cc",
         "content": "sha256:05a4d19b129290a19fa5447d3e70b29cba084690b816e892186a23d89427bc72",
         "locator": {
           "kind": "symbol",
@@ -39,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "099b1c7377936f9de6e000d4170f8127c4444258",
-        "content": "sha256:5d84bc8c98f333afbe2951168f2924a2d0614ce5e3b389313b2cc3f0e1729c2b",
+        "blob": "1420118cd9de70f669bd10d76b543873c2a854cc",
+        "content": "sha256:03fe8c6175045544f45b34cc7bc2ecabb767901fbc1d0af4220b0a851567cf5a",
         "locator": {
           "kind": "file"
         }
@@ -56,7 +56,7 @@
     },
     {
       "anchor": {
-        "blob": "099b1c7377936f9de6e000d4170f8127c4444258",
+        "blob": "1420118cd9de70f669bd10d76b543873c2a854cc",
         "content": "sha256:3a81f54404a2eb7a0d1f1c86bdd394d1be61542af325e73076ffeaba09f38421",
         "locator": {
           "kind": "symbol",
@@ -74,7 +74,7 @@
     },
     {
       "anchor": {
-        "blob": "099b1c7377936f9de6e000d4170f8127c4444258",
+        "blob": "1420118cd9de70f669bd10d76b543873c2a854cc",
         "content": "sha256:01e300a63fc3e5ec4598ed5b7d689328c394e9ae85f6ce753592536fdd55fc20",
         "locator": {
           "kind": "symbol",
@@ -92,7 +92,7 @@
     },
     {
       "anchor": {
-        "blob": "099b1c7377936f9de6e000d4170f8127c4444258",
+        "blob": "1420118cd9de70f669bd10d76b543873c2a854cc",
         "content": "sha256:05a4d19b129290a19fa5447d3e70b29cba084690b816e892186a23d89427bc72",
         "locator": {
           "kind": "symbol",
@@ -110,8 +110,8 @@
     },
     {
       "anchor": {
-        "blob": "099b1c7377936f9de6e000d4170f8127c4444258",
-        "content": "sha256:a2692d7d076ee9c56ebdd9313b5ea827f7ee2190451d845d4683776c4a1ad98a",
+        "blob": "1420118cd9de70f669bd10d76b543873c2a854cc",
+        "content": "sha256:0f01590cc9cf555ce3f3f009f8338a06e47749c2064ae1afd0386f3977ceb6a8",
         "locator": {
           "end": 124,
           "kind": "line_range",
@@ -129,7 +129,7 @@
     },
     {
       "anchor": {
-        "blob": "099b1c7377936f9de6e000d4170f8127c4444258",
+        "blob": "1420118cd9de70f669bd10d76b543873c2a854cc",
         "content": "sha256:05a4d19b129290a19fa5447d3e70b29cba084690b816e892186a23d89427bc72",
         "locator": {
           "kind": "symbol",
@@ -152,7 +152,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "099b1c7377936f9de6e000d4170f8127c4444258",
+            "blob": "1420118cd9de70f669bd10d76b543873c2a854cc",
             "content": "sha256:2e2a5653b7678a034932e70724c31d7b973ebeb62c0359dc7502d9ae93e7ddf6",
             "locator": {
               "end": 178,
@@ -164,7 +164,7 @@
         },
         {
           "anchor": {
-            "blob": "099b1c7377936f9de6e000d4170f8127c4444258",
+            "blob": "1420118cd9de70f669bd10d76b543873c2a854cc",
             "content": "sha256:757d015b1348dca123c53406a0657dc0518a1da4266c09c475bbc08f6055131f",
             "locator": {
               "end": 286,
@@ -177,22 +177,22 @@
       ]
     },
     "2": {
-      "note": "In the 0.16.2 distribution, `plugins/runtime.js` applies `wireEvent` at 375 and adds the empty compatibility timeline at 1152–1155. `plugins/plugin-process.js:535` passes the input to the hook.",
+      "note": "In the 0.17.4 distribution, `plugins/runtime.js` maps the turn-end event to an empty compatibility timeline at 1330–1332 and applies it at 442.",
       "targets": [
         {
           "document": {
-            "document": "https://registry.npmjs.org/@getpaseo/server/-/server-0.16.2.tgz"
+            "document": "https://registry.npmjs.org/@getpaseo/server/-/server-0.17.4.tgz"
           },
           "kind": "external"
         }
       ]
     },
     "3": {
-      "note": "The 0.16.2 SDK declares the turn-end event at `dist/server/lifecycle.d.ts:107–117` without timeline history.",
+      "note": "The 0.17.4 SDK declares the turn-end event at `dist/server/lifecycle.d.ts:111–122` without timeline history.",
       "targets": [
         {
           "document": {
-            "document": "https://registry.npmjs.org/@getpaseo/plugin/-/plugin-0.16.2.tgz"
+            "document": "https://registry.npmjs.org/@getpaseo/plugin/-/plugin-0.17.4.tgz"
           },
           "kind": "external"
         }
@@ -203,12 +203,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "099b1c7377936f9de6e000d4170f8127c4444258",
-            "content": "sha256:16c4fbca624f83d3a4d55e7ccb29f6d450957ba957e857cd24ae23b883e6ac5f",
+            "blob": "1420118cd9de70f669bd10d76b543873c2a854cc",
+            "content": "sha256:d5af98f8d88a032291d63d514857aa29a8c7f823c513b95da03c10d855d3ee95",
             "locator": {
-              "end": 140,
-              "kind": "line_range",
-              "start": 76
+              "kind": "symbol",
+              "name": "readHostState"
             }
           },
           "kind": "code"

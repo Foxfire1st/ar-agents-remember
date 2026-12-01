@@ -2027,7 +2027,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ad07331f0d9d2333c73512e63f1a13cf82ede0ce",
+            "blob": "df79ca5f2ffbd6591ccf8382d70532e547066d7f",
             "content": "sha256:9d00b42ff03814a0265506ada9cd649221a6bd56f766a599092320594c47d59f",
             "locator": {
               "end": 260,
@@ -2079,12 +2079,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a4f07bffe14341a99eb320bdf2a28ac21454914a",
+            "blob": "96cca80f6952e25677774d05e11c4271824ed470",
             "content": "sha256:5a5e0e903072994f510b114c542da97ffafb8c2e6d05b94737fc43189d883a1d",
             "locator": {
-              "end": 178,
+              "end": 180,
               "kind": "line_range",
-              "start": 162
+              "start": 164
             },
             "path": "dashboard/src/panels/knowledge-reader/KnowledgeReader.tsx"
           },
@@ -2092,12 +2092,12 @@
         },
         {
           "anchor": {
-            "blob": "a4f07bffe14341a99eb320bdf2a28ac21454914a",
+            "blob": "96cca80f6952e25677774d05e11c4271824ed470",
             "content": "sha256:d36d8d7e23873bec770345a588bcf9514b192f509a2763bddb4f559068bb6775",
             "locator": {
-              "end": 250,
+              "end": 252,
               "kind": "line_range",
-              "start": 234
+              "start": 236
             },
             "path": "dashboard/src/panels/knowledge-reader/KnowledgeReader.tsx"
           },
@@ -2105,12 +2105,12 @@
         },
         {
           "anchor": {
-            "blob": "a4f07bffe14341a99eb320bdf2a28ac21454914a",
+            "blob": "96cca80f6952e25677774d05e11c4271824ed470",
             "content": "sha256:6ca6b4911b0746e998f9fd54cc5a69ce200b8f2031fc9a6e601105f332eba506",
             "locator": {
-              "end": 386,
+              "end": 396,
               "kind": "line_range",
-              "start": 380
+              "start": 390
             },
             "path": "dashboard/src/panels/knowledge-reader/KnowledgeReader.tsx"
           },
@@ -3043,7 +3043,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a4f07bffe14341a99eb320bdf2a28ac21454914a",
+            "blob": "96cca80f6952e25677774d05e11c4271824ed470",
             "content": "sha256:8c5a8b8358d36b143cfdc6bd660a11c69dfbd914437d4ce02b5cb4416504bcd9",
             "locator": {
               "kind": "symbol",
@@ -3060,7 +3060,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a4f07bffe14341a99eb320bdf2a28ac21454914a",
+            "blob": "96cca80f6952e25677774d05e11c4271824ed470",
             "content": "sha256:501a689b00155ee81f79e3329cc3f85e8383092c650e910f01e3bd13e2fd5be3",
             "locator": {
               "kind": "symbol",
@@ -3077,7 +3077,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a4f07bffe14341a99eb320bdf2a28ac21454914a",
+            "blob": "96cca80f6952e25677774d05e11c4271824ed470",
             "content": "sha256:416ed283ec762019ac71404ff63e72642cbcafda009bfb2b712b9930eede9615",
             "locator": {
               "kind": "symbol",
@@ -3089,7 +3089,7 @@
         },
         {
           "anchor": {
-            "blob": "a4f07bffe14341a99eb320bdf2a28ac21454914a",
+            "blob": "96cca80f6952e25677774d05e11c4271824ed470",
             "content": "sha256:f07ba411128550531d953d5945a702e3ef1151efa896e1558cd8f5bcee7ed84f",
             "locator": {
               "kind": "symbol",
@@ -3102,28 +3102,16 @@
       ]
     },
     "224": {
-      "note": "The Knowledge toggles stay in the document column while the aside and its resize handle are hidden in place.\n\nAnchor: `sidebarHandleProps`; `sidebarPanelProps`",
+      "note": "The Knowledge toggles stay in the document column while the aside and its resize handle are hidden in place.",
       "targets": [
         {
           "anchor": {
-            "blob": "a4f07bffe14341a99eb320bdf2a28ac21454914a",
-            "content": "sha256:501a689b00155ee81f79e3329cc3f85e8383092c650e910f01e3bd13e2fd5be3",
+            "blob": "96cca80f6952e25677774d05e11c4271824ed470",
+            "content": "sha256:4ffcce983c84c2f808e1c91bfadb11b17d4b6624be50bb0878b387bea800d6b0",
             "locator": {
-              "kind": "symbol",
-              "name": "ReaderSidebarToggles"
-            },
-            "path": "dashboard/src/panels/knowledge-reader/KnowledgeReader.tsx"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "a4f07bffe14341a99eb320bdf2a28ac21454914a",
-            "content": "sha256:24ed24874e2e2f89d0127e11f7702aac6768fd60095bff0682493b2055dbb1ab",
-            "locator": {
-              "end": 515,
+              "end": 523,
               "kind": "line_range",
-              "start": 480
+              "start": 501
             },
             "path": "dashboard/src/panels/knowledge-reader/KnowledgeReader.tsx"
           },
@@ -3132,12 +3120,12 @@
       ]
     },
     "225": {
-      "note": "The mounted citation case checks recovery from a hidden aside while retaining the same prose node, scroll position and path address.\n\nAnchor: \"opens wide citations beside unchanged prose, and phone citations as a page with Browse navigation\"",
+      "note": "The mounted citation case checks recovery from a hidden aside while retaining the same prose node, scroll position and path address.",
       "targets": [
         {
           "anchor": {
-            "blob": "15e507a03300de2994d51d3c9ef5f0c0f92757e2",
-            "content": "sha256:6b6df921134cf9a495857cd2e79a5c282fae89e53ce6d87e898c4325ae79e819",
+            "blob": "be92273878df8ba77be43d2864ffe934d9e5e04c",
+            "content": "sha256:0a2f6643a9cbe254f503218ea5d3ad0d3389af851abc6167397cedf4744889f6",
             "locator": {
               "end": 596,
               "kind": "line_range",

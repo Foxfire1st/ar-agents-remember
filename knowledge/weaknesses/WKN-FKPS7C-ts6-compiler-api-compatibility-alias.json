@@ -1,11 +1,15 @@
 {
   "anchor": {
-    "blob": "96f3e45719d2bb6f9ddbcf020c9a2a362fbd4c5e",
-    "content": "sha256:40b406df04ff5e7176d0a5cb30b1edd8dd52b1914c4badc5db26bae017eb6b77",
+    "blob": "8c7fdcd4a86228219ba86e14bb16588b3149b02e",
+    "content": "sha256:c0270aa988851216c53920eb498d9fb6d83d690de71e86cf7be91e94bdcbdc03",
     "locator": {
       "kind": "file"
     },
     "path": "dashboard/src/test/wireFixtureGuard.ts"
+  },
+  "closed": {
+    "reason": "The three dashboard test files read TypeScript 7 through the single compiler seam; the alias and its lint exception are gone, so the debt no longer exists.",
+    "task": "261125-DEP-L23"
   },
   "id": "WKN-FKPS7C",
   "kind": "debt",
@@ -17,23 +21,26 @@
     "leaf": "261125-DEP-L6",
     "task": "261125-DEP"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-weakness/v1",
   "seen": {
     "role": "worker",
     "task": "261125-DEP-L6"
   },
-  "state": "open",
+  "state": "closed",
   "statement": "Three dashboard test files (wireFixtureGuard.ts, fixtureOverrides.test.ts, loadIndependence.test.ts) import the TypeScript 6.0.3 compatibility alias typescript-compiler-api because TypeScript 7.0.2 exposes programmatic compiler APIs only under typescript/unstable/*; port them and remove the alias and .oxlintrc.json override once TypeScript 7's programmatic API leaves unstable/.",
   "writer": {
-    "at": "2026-11-26T00:38:22+01:00",
+    "at": "2026-11-30T16:12:22+01:00",
     "by": "agent",
-    "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261125-DEP-L6",
-    "model": "gemini-4-neon-high",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L23",
+    "model": "opencode-go:deepseek-v4.1-flash",
     "role": "curator",
-    "seat": "b9fcdfbf-a6f2-4121-9f3e-fd22cce4c0be",
-    "task": "261125-DEP"
+    "seat": "434fca73-7b56-45c0-80f7-70abd0e94374",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
   }
 }

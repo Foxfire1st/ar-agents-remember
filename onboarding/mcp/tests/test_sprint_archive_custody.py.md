@@ -25,6 +25,9 @@ lists and repeat no-change facts there. The preview snapshot remains unchanged, 
 archive still proves every master file arrived. A direct call without the dispatch context
 cannot stand in for a file-backed public answer.
 
+
+Refusal cases assert the typed task-document refusal through `task_doc_refusal_test_support.refused` and `refusal_message` (code `task-doc-refused`), following DEP-L5's answered-refusal boundary.
+
 ## Evidence
 
 

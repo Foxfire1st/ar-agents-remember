@@ -186,26 +186,24 @@
   ],
   "references": {
     "10": {
-      "note": "The statement of what the runtime configuration supplies to this family — the workspace root a read falls back to as a **default repository**, never half of a resolution pair, and the coordination root under which a converted memory tree's derived index is cached — and the configuration type whose `workspace_root` is the first value.",
+      "note": "The statement of what the runtime configuration supplies to this family — the workspace root a read falls back to as a **default repository**, never half of a resolution pair, and the coordination root under which a converted memory tree's derived index is cached — and the configuration type whose `workspace_root` is the first value.\n\nAnchor: `register_knowledge_tools`; `McpRuntimeConfig`",
       "targets": [
         {
           "anchor": {
-            "blob": "71ca380365c0ed10a0ccced3fec298fedcdd99d6",
-            "content": "sha256:f11e58ea821e6720184e3bb473453cd052de565f5578e75c717551dc7820a53a",
+            "blob": "51eccae7827324b1bc2915c0eed4742f5dd0f773",
+            "content": "sha256:3496f21f8977d6ecf74fdbce0b0ae98b57534921327b12baa7de4cd8441f6152",
             "locator": {
-              "kind": "symbol",
-              "name": "register_knowledge_tools"
+              "kind": "file"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
-            "content": "sha256:f7e3a671dd74edaf4fb7458e477f6f647558535e95963c0686671d32dce9da45",
+            "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
+            "content": "sha256:787701d6d5831d941dce41aea0f15f7a9c1cc1e9599cfb8f3c3822fcf64d92fe",
             "locator": {
-              "kind": "symbol",
-              "name": "McpRuntimeConfig"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/kernel/primitives/runtime_config.py"
           },

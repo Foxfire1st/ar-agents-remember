@@ -1,0 +1,51 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "The reconciliation lives in the shared layout hook and every group call site passes its own ref and setter, so one page can drift. Left alone, a drag past the collapse threshold leaves a zero-width panel that reports itself open and stores 0/100 over the user's split; two focused cases pin the hide and the ordinary save."
+  },
+  "applicability": "Every collapsible dashboard sidebar panel whose group reports a user-interaction layout change: the File Viewer explorer, the change-set rail, the Knowledge tree and aside, and the notes rail.",
+  "conditions": [
+    "A user-interaction layout that leaves the sidebar collapsed closes the open state, so the toggle reports closed and the panel is aria-hidden and inert.",
+    "The layout from before the drag is restored and the panel collapses from it, so the remembered split is the pre-drag split.",
+    "The collapsed layout is never stored.",
+    "A drag that stops above the collapse threshold keeps the panel open and is saved as an ordinary split."
+  ],
+  "exclusions": [
+    "The toggle's own collapse and expand, and any layout change the user did not request.",
+    "The per-page visibility storage policy (INV-PHBM6X)."
+  ],
+  "id": "INV-G4CKZ7",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "Reviewer round 2 (fix-verification) on tree b73405338f7fc751b5a17c3aff332db71aa3a633: focused Vitest 17 files / 166 tests (164 existing + 2 added); Playwright pointer drags on the production hook and the real FileViewer give w=0, aria-hidden=true, inert=true, toggle aria-expanded=false and no react-resizable-panels layout key; a 40.6% split is kept across drag-hide, reload and show (468 px); a 12% drag clamps to minSize without hiding. Verdict: role-reports/reviewer/b5c456a8-a9a5-514a-8c66-b5463ec6454d/261125-DEP-L14-code-review-verdict.md#fix-verification--round-2--successor-freeze-a2"
+      ],
+      "path": "261125-DEP-L14-curator-pass-1"
+    },
+    "handoffEntry": "L14-R1-F1",
+    "leaf": "261125-DEP-L14",
+    "task": "261125-DEP"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "A sidebar panel collapsed by a separator drag is the shared toggle's hide: the sidebar reports closed, its panel is aria-hidden and inert, the pre-drag split is restored and kept, and no collapsed layout is stored.",
+  "supersedes": [],
+  "title": "A separator drag past the collapse threshold is the sidebar hide",
+  "writer": {
+    "at": "2026-11-29T14:18:31+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L14",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "364fa7f8-447b-587c-be17-0fe67556476b",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

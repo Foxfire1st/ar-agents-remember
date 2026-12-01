@@ -4,12 +4,10 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "41ddb1d3c3074d19528a578314aad448414e6399",
-        "content": "sha256:e1003fa327c667d043d95be709b58cbb710e7fd8629e5edf72aee46eb337b5d5",
+        "blob": "1ddd0906e956cd4a2f3c851f15db9687894414cc",
+        "content": "sha256:8ac773ef096c455a4df7cce530dbed1fd18cdb4a3e8871c326cf7751321f0654",
         "locator": {
-          "end": 2,
-          "kind": "line_range",
-          "start": 1
+          "kind": "file"
         }
       },
       "id": "RLZ-Y1ES3B",
@@ -18,285 +16,158 @@
         "handoffEntry": "DEP-R06@v1 §3 (TypeScript 7.0.2 + Option B compiler-API alias)",
         "leaf": "261125-DEP-L6"
       },
-      "rationale": "Imports flattenDiagnosticMessageText through the allowlisted typescript-compiler-api alias.",
+      "rationale": "The override probes open one compiler session through src/test/compilerProgram.ts and read semantic diagnostics from it; they import no compiler package.",
       "role": "support"
     }
   ],
   "references": {
-    "1": {
-      "note": "`ts.Program#getSemanticDiagnostics` and `ts.flattenDiagnosticMessageText` are the documented compiler-API surface these assertions read.",
+    "16": {
+      "note": "The header: what no guard rule can see, and why running over the flag-free program is the point.",
       "targets": [
         {
           "anchor": {
-            "blob": "41ddb1d3c3074d19528a578314aad448414e6399",
-            "content": "sha256:5e286e66701bd587b708f01893739a9cfcc99fe62e91f353a4796d0dc99b4655",
+            "blob": "1ddd0906e956cd4a2f3c851f15db9687894414cc",
+            "content": "sha256:fe4b5f7be2b0c861cef6c280d379609a6253bf6908c908b69795e2d537d5c765",
             "locator": {
-              "end": 83,
-              "kind": "line_range",
-              "start": 82
-            }
-          },
-          "kind": "test"
-        }
-      ]
-    },
-    "10": {
-      "note": "The builders whose parameters are being pinned: `projection`, `taskEntry`, `taskSummary`, `action` and `observerEvent`, each taking an `Overrides<O, Node>`.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "a129de9436ae3d8f076d34f4eabb33240781dedf",
-            "content": "sha256:ca949a7feaa7e40320e660e3b58629780946c36e8dab87a8d4b3ba5d0dc952ab",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "dashboard/src/test/fixtures/wire.ts"
-          },
-          "kind": "test"
-        }
-      ]
-    },
-    "12": {
-      "note": "The excess-property probe supplies undeclared refusedPolarity to taskEntry and createdAtButMisspelled to taskSummary. Its regression expects exactly two diagnostics, checks each offending name and requires the unknown-property message for both; lifecycle/taskDoc are not the builders used in this probe.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "41ddb1d3c3074d19528a578314aad448414e6399",
-            "content": "sha256:6b6515259ef6e880529387771cc66a706ad4fc286a537b39736106dc95220047",
-            "locator": {
-              "end": 46,
-              "kind": "line_range",
-              "start": 38
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "41ddb1d3c3074d19528a578314aad448414e6399",
-            "content": "sha256:9c0877c53e64ae6620ccd99197756efe3aa6fd71f8f0ac43864b968ef35ee32c",
-            "locator": {
-              "end": 107,
-              "kind": "line_range",
-              "start": 96
-            }
-          },
-          "kind": "test"
-        }
-      ]
-    },
-    "14": {
-      "note": "Probe imports resolve to retained wire builders; the enclosure.repoName replacement preserves the required-undefined control.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "41ddb1d3c3074d19528a578314aad448414e6399",
-            "content": "sha256:ee7b220dcc5bfddb42e482b629b320330b0cdff30354d5a2cc1693cd802f3c3d",
-            "locator": {
-              "kind": "symbol",
-              "name": "PROBE_FILES"
-            }
-          },
-          "kind": "test"
-        }
-      ]
-    },
-    "15": {
-      "note": "Imports `typescript-compiler-api` (`npm:typescript@^6.0.3`) under the three-file `eslint/no-restricted-imports` allowlist.\n\nAnchor: `typescript-compiler-api`",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "41ddb1d3c3074d19528a578314aad448414e6399",
-            "content": "sha256:25e84b1cd0a01f0e71536c08c4dbf0c2b2a67c18314023767aac1401e1d6c430",
-            "locator": {
-              "end": 1,
+              "end": 19,
               "kind": "line_range",
               "start": 1
             }
           },
           "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "8cfbfe42cda23045025c901a5c99af2d5318b9f9",
-            "content": "sha256:b5730f1b942c95e37b2b9de8d59b5285b2e8c0736051ef839ad1b8426e81aec4",
-            "locator": {
-              "end": 481,
-              "kind": "line_range",
-              "start": 472
-            },
-            "path": "dashboard/.oxlintrc.json"
-          },
-          "kind": "code"
         }
       ]
     },
-    "2": {
-      "note": "With `exactOptionalPropertyTypes` off, an optional property implicitly admits `undefined` — the rule that makes a bare `Partial<T>` override able to state that a required field is absent.\n\nAnchor: `exactOptionalPropertyTypes`",
+    "17": {
+      "note": "The probe opens one session over `src/__override_probe__` virtual files and closes it in `afterAll`.\n\nAnchor: `openCompilerProgram`",
       "targets": [
         {
           "anchor": {
-            "blob": "41ddb1d3c3074d19528a578314aad448414e6399",
-            "content": "sha256:53664f361037866ac39bc5d2343d194230bd87a7e5f2ca2200aa31dff112ffd3",
+            "blob": "1ddd0906e956cd4a2f3c851f15db9687894414cc",
+            "content": "sha256:11f19dd25d732c68c6ab23bed302e451bde6aea900b2b5d1d08a72d7cd26f125",
             "locator": {
-              "end": 15,
+              "end": 85,
               "kind": "line_range",
-              "start": 15
+              "start": 77
             }
           },
           "kind": "test"
         }
       ]
     },
-    "3": {
-      "note": "The header: what no guard rule can see, and why running over the guard's flag-free program is the point.",
+    "18": {
+      "note": "`diagnosticsFor` reads semantic diagnostics from the session's program.",
       "targets": [
         {
           "anchor": {
-            "blob": "41ddb1d3c3074d19528a578314aad448414e6399",
-            "content": "sha256:ee7b220dcc5bfddb42e482b629b320330b0cdff30354d5a2cc1693cd802f3c3d",
+            "blob": "1ddd0906e956cd4a2f3c851f15db9687894414cc",
+            "content": "sha256:f5f3ed2b06c0bc55cbd97aa8c58a63357636c858663f8afd08c21fcd55324028",
             "locator": {
               "kind": "symbol",
-              "name": "PROBE_FILES"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "96f3e45719d2bb6f9ddbcf020c9a2a362fbd4c5e",
-            "content": "sha256:0c1963e5cd5a238d452bac7b1ed7c6deadd83bafbf1164e771793307a2c6165b",
-            "locator": {
-              "kind": "symbol",
-              "name": "GUARD_COMPILER_OPTIONS"
-            },
-            "path": "dashboard/src/test/wireFixtureGuard.ts"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "41ddb1d3c3074d19528a578314aad448414e6399",
-            "content": "sha256:7f11ad71e955e6b804bee6f38ba11b5af8eabde845cce9a0e279110d9b37986e",
-            "locator": {
-              "end": 20,
-              "kind": "line_range",
-              "start": 7
+              "name": "diagnosticsFor"
             }
           },
           "kind": "test"
         }
       ]
     },
-    "4": {
-      "note": "The four impossible calls, the two excess-property calls, and the nine honest shapes.",
+    "19": {
+      "note": "The four impossible calls, the two excess-property calls, and the honest shapes.",
       "targets": [
         {
           "anchor": {
-            "blob": "41ddb1d3c3074d19528a578314aad448414e6399",
-            "content": "sha256:ee7b220dcc5bfddb42e482b629b320330b0cdff30354d5a2cc1693cd802f3c3d",
+            "blob": "1ddd0906e956cd4a2f3c851f15db9687894414cc",
+            "content": "sha256:3c9fa58bd14e78d881ea5f4c7f3e32023cd3fb2f5fbc815ed472a97fd4380d8c",
             "locator": {
-              "kind": "symbol",
-              "name": "PROBE_FILES"
+              "end": 76,
+              "kind": "line_range",
+              "start": 23
             }
           },
           "kind": "test"
         }
       ]
     },
-    "5": {
+    "20": {
       "note": "The three exact-count assertions and their message checks.",
       "targets": [
         {
           "anchor": {
-            "blob": "41ddb1d3c3074d19528a578314aad448414e6399",
-            "content": "sha256:5f75b8a2e310fc4f4df6c5b5a38f49bac5942524b071a8b8795d9e26e4312c84",
+            "blob": "1ddd0906e956cd4a2f3c851f15db9687894414cc",
+            "content": "sha256:74eb25fc6d906f2366a12bb7e8164d208d0a1810e7783dd5b912da735328153b",
             "locator": {
-              "end": 112,
+              "end": 118,
               "kind": "line_range",
-              "start": 86
+              "start": 93
             }
           },
           "kind": "test"
         }
       ]
     },
-    "6": {
+    "21": {
       "note": "The residue asserted as a known pass: a pre-widened `Partial<TaskEntry>` override still compiles.",
       "targets": [
         {
           "anchor": {
-            "blob": "41ddb1d3c3074d19528a578314aad448414e6399",
-            "content": "sha256:f7078c3fd8e02dea99d841ddc4806842fd5c4476b59e0a64e42518a714fb0bdc",
+            "blob": "1ddd0906e956cd4a2f3c851f15db9687894414cc",
+            "content": "sha256:3105eaefa28406869758ff303f0bec063e1f04b5834777959ea5af21d1ee51e7",
             "locator": {
-              "end": 69,
+              "end": 118,
               "kind": "line_range",
-              "start": 69
+              "start": 115
             }
           },
           "kind": "test"
         }
       ]
     },
-    "7": {
-      "note": "The constraint under test, and the three limits it documents.",
+    "22": {
+      "note": "`GUARD_COMPILER_OPTIONS` — the option set the probes borrow, which contains no `exactOptionalPropertyTypes` entry.",
       "targets": [
         {
           "anchor": {
-            "blob": "c1728908f2e1d3aa121a935b106bb55590cb0bbc",
-            "content": "sha256:6f0551e6feea6c5ac5293a4de3eb72fdfe92c5864c12eb7f96bba1c5da212696",
-            "locator": {
-              "kind": "symbol",
-              "name": "Overrides"
-            },
-            "path": "dashboard/src/test/fixtures/overrides.ts"
-          },
-          "kind": "test"
-        }
-      ]
-    },
-    "8": {
-      "note": "`buildProgramWithVirtualFiles` and `GUARD_COMPILER_OPTIONS` — the harness these probes borrow, whose option set is strict/bundler/`resolveJsonModule` and contains no `exactOptionalPropertyTypes` entry.\n\nAnchor: `buildProgramWithVirtualFiles`, `GUARD_COMPILER_OPTIONS`",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "96f3e45719d2bb6f9ddbcf020c9a2a362fbd4c5e",
-            "content": "sha256:8ecca33cdfb7e0b823d4923484faf52c8b455c7c8c5b93334df94dc82f59e9c0",
-            "locator": {
-              "kind": "symbol",
-              "name": "buildProgramWithVirtualFiles"
-            },
-            "path": "dashboard/src/test/wireFixtureGuard.ts"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "96f3e45719d2bb6f9ddbcf020c9a2a362fbd4c5e",
-            "content": "sha256:0c1963e5cd5a238d452bac7b1ed7c6deadd83bafbf1164e771793307a2c6165b",
+            "blob": "771f7d92ccdafc11e415c959496adf01d775a9d4",
+            "content": "sha256:a5466f79bf9a8a0ba43a6979e1b82efa6a261dd2dcdddf1ab96aa35bdf100794",
             "locator": {
               "kind": "symbol",
               "name": "GUARD_COMPILER_OPTIONS"
             },
+            "path": "dashboard/src/test/compilerProgram.ts"
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "23": {
+      "note": "The guard's own statement of the same hole — item 5, \"A value, not a name\" — which names this file as the answer.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8c7fdcd4a86228219ba86e14bb16588b3149b02e",
+            "content": "sha256:6c2e899f1dd1401fd8d98acd9d42c9ff2532d156649cb393c9c979640c54ed9c",
+            "locator": {
+              "end": 38,
+              "kind": "line_range",
+              "start": 1
+            },
             "path": "dashboard/src/test/wireFixtureGuard.ts"
           },
           "kind": "test"
         }
       ]
     },
-    "9": {
-      "note": "The guard's own statement of the same hole — item 5, \"A VALUE\" — which names this file as the answer.\n\nAnchor: \"A VALUE, NOT A NAME\"",
+    "24": {
+      "note": "The builders whose parameters are being pinned: `projection`, `taskEntry`, `taskSummary`, `action` and `observerEvent`.",
       "targets": [
         {
           "anchor": {
-            "blob": "96f3e45719d2bb6f9ddbcf020c9a2a362fbd4c5e",
-            "content": "sha256:4206c0342262e733e8536fb9178c1abbb78ef960c83d5ae9baf2e52d93604503",
+            "blob": "c1728908f2e1d3aa121a935b106bb55590cb0bbc",
+            "content": "sha256:bec694a187a7c744411f306e75532993362c05e89b41c87124debfc636b76358",
             "locator": {
-              "end": 73,
-              "kind": "line_range",
-              "start": 68
+              "kind": "file"
             },
-            "path": "dashboard/src/test/wireFixtureGuard.ts"
+            "path": "dashboard/src/test/fixtures/overrides.ts"
           },
           "kind": "test"
         }

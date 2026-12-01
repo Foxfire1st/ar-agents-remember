@@ -78,16 +78,15 @@
       ]
     },
     "5": {
-      "note": "The publisher supplies selected-certificate and prior-current protection before moving the pointer.\n\nAnchor: \"def _publish_reports(\"",
+      "note": "The publisher supplies selected-certificate and prior-current protection before moving the pointer.",
       "targets": [
         {
           "anchor": {
-            "blob": "8634c5737fc80f98a695df3620a2c6910fb459f0",
-            "content": "sha256:bc3e7d99b92081ccb191e3b3af26168576b775a1c1e8060b0a8a62a28e803a72",
+            "blob": "23967965354dc31075f60ca4f1d3988a190345c2",
+            "content": "sha256:aa815241a7b05f2fb4fbfe1e18c9f9b7fd6481cb6c3e984cbcc2700eb52445a4",
             "locator": {
-              "end": 545,
-              "kind": "line_range",
-              "start": 450
+              "kind": "symbol",
+              "name": "_publish_reports"
             },
             "path": "mcp/src/agents_remember/worktrees/modules/quality/clean_executor.py"
           },

@@ -114,7 +114,6 @@ when this run would have created the marker (nothing was written), and the case'
 - The marker case: only a new root is created in the text format. Anchor: `test_memory_init_creates_new_memory_in_the_text_format_only` [3]
 
 
-- MCP config defines repository memory roots. [4]
 
 
 - The branch resolution this file performs: explicit argument, code-repository branch, or a refusal. [5]
@@ -132,3 +131,5 @@ when this run would have created the marker (nothing was written), and the case'
 
 
 - The one git runner this module's `git init` goes through: `git_environment` strips `GIT_REPOSITORY_SELECTOR_ENV`, `GIT_LOCAL_TIMEOUT_SECONDS = 300` is the default bound, and `run_git` applies both. [9]
+
+- MCP config defines repository memory roots. [4]

@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "8f9bc2c24d7b679f25deffb740ca2965df933c37",
-        "content": "sha256:1ffa06b9b739a6a2016e2e62ec131d509bdd90ba980dd58abca3b7965267770c",
+        "blob": "3137b45ad950970f60b2495a6323a868f24e55f1",
+        "content": "sha256:31dc319b8e6c5ea8d89ac4e0d56b049f1265c1df2ab90297505052d51a126e0b",
         "locator": {
           "end": 7,
           "kind": "line_range",
@@ -22,7 +22,7 @@
     },
     {
       "anchor": {
-        "blob": "8f9bc2c24d7b679f25deffb740ca2965df933c37",
+        "blob": "3137b45ad950970f60b2495a6323a868f24e55f1",
         "content": "sha256:6482cf2320845c9faec45f6ebf5dc9d5d8e34cb6df521f5cdcaa1f484f9098d9",
         "locator": {
           "end": 43,
@@ -41,7 +41,7 @@
     },
     {
       "anchor": {
-        "blob": "8f9bc2c24d7b679f25deffb740ca2965df933c37",
+        "blob": "3137b45ad950970f60b2495a6323a868f24e55f1",
         "content": "sha256:dcfdf587dff67a56e5a8529786a589deb29aa6b5d1f0b342e17122417b9ea283",
         "locator": {
           "end": 96,
@@ -65,7 +65,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8f9bc2c24d7b679f25deffb740ca2965df933c37",
+            "blob": "3137b45ad950970f60b2495a6323a868f24e55f1",
             "content": "sha256:89ca2b671107da33d70a1214d576e719008cf92e3e9b9da985b899a554edfbda",
             "locator": {
               "kind": "symbol",
@@ -81,7 +81,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8f9bc2c24d7b679f25deffb740ca2965df933c37",
+            "blob": "3137b45ad950970f60b2495a6323a868f24e55f1",
             "content": "sha256:42a45851cdcf3a33159f8893529cf007484a7c01887e414fdd9e57b463b4859e",
             "locator": {
               "kind": "symbol",
@@ -93,12 +93,12 @@
       ]
     },
     "3": {
-      "note": "The 0.16.2 host's stop predicate checks boot identity first. The product separately verifies the recorded process's identity and home.",
+      "note": "The 0.17.4 host's stop predicate checks boot identity first. The product separately verifies the recorded process's identity and home.",
       "targets": [
         {
           "anchor": {
-            "blob": "8f9bc2c24d7b679f25deffb740ca2965df933c37",
-            "content": "sha256:67f2295be89bf66a5f887f2e4cd024efd6019b1017606a91a6150d32b991d67f",
+            "blob": "3137b45ad950970f60b2495a6323a868f24e55f1",
+            "content": "sha256:a3b65e4d3ec6f1d70e2dd2fa3ea8efcd6f412fa2e0eaadf3f9b4322489f1a6d6",
             "locator": {
               "end": 14,
               "kind": "line_range",
@@ -109,7 +109,7 @@
         },
         {
           "anchor": {
-            "blob": "8f9bc2c24d7b679f25deffb740ca2965df933c37",
+            "blob": "3137b45ad950970f60b2495a6323a868f24e55f1",
             "content": "sha256:89ca2b671107da33d70a1214d576e719008cf92e3e9b9da985b899a554edfbda",
             "locator": {
               "end": 124,
@@ -126,7 +126,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8f9bc2c24d7b679f25deffb740ca2965df933c37",
+            "blob": "3137b45ad950970f60b2495a6323a868f24e55f1",
             "content": "sha256:6482cf2320845c9faec45f6ebf5dc9d5d8e34cb6df521f5cdcaa1f484f9098d9",
             "locator": {
               "kind": "symbol",

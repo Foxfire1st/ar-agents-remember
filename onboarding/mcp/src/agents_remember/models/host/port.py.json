@@ -1,0 +1,173 @@
+{
+  "path": "mcp/src/agents_remember/models/host/port.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "6c45fda2dc7d1ffddfd216919542a448a72d3261",
+        "content": "sha256:760a7568d04c12c732d79a9f6d0abd44da93b9a434f1e37077bc04d64a3ea8fe",
+        "locator": {
+          "kind": "symbol",
+          "name": "host_port"
+        }
+      },
+      "id": "RLZ-4ZMA98",
+      "invariant": "INV-A5SQPQ",
+      "origin": {
+        "handoffEntry": "DEP-R24@v2 neutral failure bases",
+        "leaf": "261125-DEP-L25"
+      },
+      "rationale": "Raises HostPortUnbound when no binding exists.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "6c45fda2dc7d1ffddfd216919542a448a72d3261",
+        "content": "sha256:965277b221e0b448da640b57664415e66705db5bf9d37e6e598e6a952372389d",
+        "locator": {
+          "kind": "symbol",
+          "name": "bind_host_port"
+        }
+      },
+      "id": "RLZ-6GXQJZ",
+      "invariant": "INV-7W8HBG",
+      "origin": {
+        "handoffEntry": "DEP-R24@v2 §Objective",
+        "leaf": "261125-DEP-L25"
+      },
+      "rationale": "Binds one adapter supplier for the process and resolves it once.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "6c45fda2dc7d1ffddfd216919542a448a72d3261",
+        "content": "sha256:d408128c931a8c09b263e11bfe1889185203cb1ece287fa114a3f5e67da1abdb",
+        "locator": {
+          "kind": "symbol",
+          "name": "HostPort"
+        }
+      },
+      "id": "RLZ-8HBS94",
+      "invariant": "INV-7W8HBG",
+      "origin": {
+        "handoffEntry": "DEP-R24@v2 §Objective",
+        "leaf": "261125-DEP-L25"
+      },
+      "rationale": "Declares the operations every caller asks the host for.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "6c45fda2dc7d1ffddfd216919542a448a72d3261",
+        "content": "sha256:a961e7f7f5512667ae5a3eb5690b1a39faa397f19a3601c1cb637b383371e335",
+        "locator": {
+          "kind": "symbol",
+          "name": "LiveAgents"
+        }
+      },
+      "id": "RLZ-FHVRJZ",
+      "invariant": "INV-GD0F05",
+      "origin": {
+        "handoffEntry": "L140-R1-F04",
+        "leaf": "260928-MIK-L140"
+      },
+      "rationale": "Carries whether the listing ended to every reader of it.",
+      "role": "propagation-persistence"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "The protocol lists the host operations each composition asks for.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6c45fda2dc7d1ffddfd216919542a448a72d3261",
+            "content": "sha256:d408128c931a8c09b263e11bfe1889185203cb1ece287fa114a3f5e67da1abdb",
+            "locator": {
+              "kind": "symbol",
+              "name": "HostPort"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "One supplier is bound once and resolved at the first host operation.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6c45fda2dc7d1ffddfd216919542a448a72d3261",
+            "content": "sha256:965277b221e0b448da640b57664415e66705db5bf9d37e6e598e6a952372389d",
+            "locator": {
+              "kind": "symbol",
+              "name": "bind_host_port"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "An unbound process is refused by name.\n\nAnchor: `HostPortUnbound`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6c45fda2dc7d1ffddfd216919542a448a72d3261",
+            "content": "sha256:19af42be12f0c3550e70a28332ddb9c1b1507b1c5214289ed4da1da0cddcb7cf",
+            "locator": {
+              "end": 30,
+              "kind": "line_range",
+              "start": 19
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "The resolved adapter is cached for the process.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6c45fda2dc7d1ffddfd216919542a448a72d3261",
+            "content": "sha256:760a7568d04c12c732d79a9f6d0abd44da93b9a434f1e37077bc04d64a3ea8fe",
+            "locator": {
+              "kind": "symbol",
+              "name": "host_port"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "The one admitted seat start carries every value roles computed.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6c45fda2dc7d1ffddfd216919542a448a72d3261",
+            "content": "sha256:c4ad73dddbda8d463f66f454ee61a6d35999db18edbda6cacfb2fce1c3908945",
+            "locator": {
+              "kind": "symbol",
+              "name": "SeatLaunch"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6c45fda2dc7d1ffddfd216919542a448a72d3261",
+            "content": "sha256:d3a392eb078f5973e5b37788452b74ee3bcd4e7291710fe9522e6c99a317d7c1",
+            "locator": {
+              "end": 722,
+              "kind": "line_range",
+              "start": 694
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

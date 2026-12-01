@@ -1,0 +1,49 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test"
+    ],
+    "justification": "The two integration guards are the enforcement: a declared test that is absent or untracked, or any declared/observed drift in the profile, reddens the focused suite instead of silently narrowing the selected population."
+  },
+  "applicability": "The focused integration guards over the repository-input consumer declarations in mcp/tests/test_dependency_ownership_ast_helpers.py.",
+  "conditions": [
+    "Every declared consumer exists on disk and is in the ownership graph's tracked set.",
+    "The certification-profile selector resolves complete with no unresolved input.",
+    "A reintroduced absent declaration or an omitted observed consumer reddens the guard suite."
+  ],
+  "exclusions": [
+    "No change to the ownership oracle, the selector's refusal path or the declaration's data.",
+    "A guard does not certify the declaration's meaning beyond equality of declared and observed sets."
+  ],
+  "id": "INV-W6KWXS",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "Focused pytest on clean freeze tree 7b7f50ad: 70 passed, 11 subtests (scratch/worker/eb4c841c-2805-4005-bcb6-9284296feade/focused-tests-clean-freeze.log); guard failure proof red on reintroduced deleted test and on declared/observed drift, restored green (scratch/worker/eb4c841c-2805-4005-bcb6-9284296feade/guard-fail-before.log); reviewer verdict role-reports/reviewer/ef59a913-4de4-462f-bb77-815ff6df7354/261125-DEP-L26-code-review-verdict-r1.md"
+      ],
+      "path": "261125-DEP-L26-curator-ingest"
+    },
+    "handoffEntry": "DEP-R25@v1 item 2",
+    "leaf": "261125-DEP-L26",
+    "task": "261125-DEP"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Every declared test-consumer path exists and is tracked, and the certification-profile selector resolves with no unresolved input, so a reintroduced deleted test or any declared/observed drift reddens the focused suite.",
+  "supersedes": [],
+  "title": "Declared test consumers stay existent and the profile selector complete",
+  "writer": {
+    "at": "2026-11-28T21:23:28+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L26",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "19056bdc-10f5-4572-9528-47215995493d",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

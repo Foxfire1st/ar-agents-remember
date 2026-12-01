@@ -8,10 +8,10 @@
   "guarantee": "Canonical tree receipts and one explicitly complete-or-incomplete live-agent census supply preclick chat knowledge with fresh single-document correction. Per-document corruption, unreached agents and exceeded receipt limits remain unknown, not empty; receipt acquisition is path-deduplicated and request-local, and periodic preloading exists only while pane and tab are shown. Together these keep immediate steering truthful without unbounded receipt retention or unseen background census work.",
   "id": "FAM-M36XBW",
   "members": [
-    "INV-T3JTQ2",
     "INV-4BT846",
     "INV-5VK3JP",
     "INV-GD0F05",
+    "INV-T3JTQ2",
     "INV-ZB0WFP"
   ],
   "origin": {
@@ -22,30 +22,26 @@
     "leaf": "260928-MIK-L140",
     "task": "260928-MIK"
   },
-  "revision": 1,
+  "revision": 2,
   "routes": [
     "dashboard/src/cockpit/document-chat",
-    "mcp/src/agents_remember/cli"
+    "mcp/src/agents_remember/cli",
+    "mcp/src/agents_remember/models/host"
   ],
   "schema": "ar-family/v1",
   "title": "Bounded preclick knowledge never invents missing document chats",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
+    "at": "2026-11-30T19:34:01+01:00",
+    "by": "agent",
     "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "260928-MIK-L140",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "260928-MIK",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L25",
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "role": "curator",
+    "seat": "92b24fa5-3153-47f7-904a-ebdace35d027",
+    "task": "261125-DEP",
     "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
+      "effort": "the launch receipt does not hold the effort"
     }
   }
 }

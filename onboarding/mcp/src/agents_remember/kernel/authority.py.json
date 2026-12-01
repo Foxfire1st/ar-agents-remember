@@ -4,11 +4,11 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "`RepositoryScope`, `McpRuntimeConfig`, `allowed_repo_ids`, `coordination_root`, and `path_is_relative_to` are defined here.\n\nAnchor: `` `RepositoryScope` `McpRuntimeConfig` `allowed_repo_ids` `path_is_relative_to` ``",
+      "note": "`RepositoryScope`, `McpRuntimeConfig`, `allowed_repo_ids`, `coordination_root`, and `path_is_relative_to` are defined here.",
       "targets": [
         {
           "anchor": {
-            "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
+            "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
             "content": "sha256:623455a6b5c1361ad50c867ba6d6866e3c38bfb5543c2b8f6f663c143f95d57a",
             "locator": {
               "end": 85,
@@ -21,8 +21,8 @@
         },
         {
           "anchor": {
-            "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
-            "content": "sha256:04846f79a6878d384539cd7bc920db8658f7dc3186b83e2a15536baad00e7238",
+            "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
+            "content": "sha256:f462232e882351a711590be063e3e416cb8613392966a23a08e0d24f2cfcad89",
             "locator": {
               "end": 194,
               "kind": "line_range",
@@ -34,12 +34,12 @@
         },
         {
           "anchor": {
-            "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
+            "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
             "content": "sha256:034c7e359c605efda03d85d4b7bd1aded24ca7f3d65e4e37234ebb131288dffa",
             "locator": {
-              "end": 681,
+              "end": 684,
               "kind": "line_range",
-              "start": 676
+              "start": 679
             },
             "path": "mcp/src/agents_remember/kernel/primitives/runtime_config.py"
           },
@@ -52,7 +52,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6df6e0cf48ee268de5c0430493cbc7140c3cb710",
+            "blob": "2eee6986c5a34763ce76f5d3ad29faf51e44a6dd",
             "content": "sha256:6b60d43c9ef5c7c9675d1b65bbc5b3b96af08cd1f6b69c9126f03b1a2022d010",
             "locator": {
               "end": 112,
@@ -65,7 +65,7 @@
         },
         {
           "anchor": {
-            "blob": "6df6e0cf48ee268de5c0430493cbc7140c3cb710",
+            "blob": "2eee6986c5a34763ce76f5d3ad29faf51e44a6dd",
             "content": "sha256:fb800266240f36af9f14de537ed4d581198f01f8f68c8fb12005119ee5900e72",
             "locator": {
               "end": 124,
@@ -78,8 +78,8 @@
         },
         {
           "anchor": {
-            "blob": "6df6e0cf48ee268de5c0430493cbc7140c3cb710",
-            "content": "sha256:5cc4ac26ec10697a68a4f432988ff720a331dbf67fb4520670e42f9993b0364c",
+            "blob": "2eee6986c5a34763ce76f5d3ad29faf51e44a6dd",
+            "content": "sha256:9aa4449c2c8ca54c38c3dfcfe20f7df795b7ca76c2717306a302dfa877c404ac",
             "locator": {
               "kind": "file"
             },
@@ -94,12 +94,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "68d93ce2c9d614ee8de561c18def9f4a61b797b2",
+            "blob": "57beb379563436d5f4e8097507c912b3da6e7723",
             "content": "sha256:2c9ced29633d5fb8ea161464a02be557ce72a42d3598ae1894524c931c98f547",
             "locator": {
-              "end": 23,
+              "end": 24,
               "kind": "line_range",
-              "start": 23
+              "start": 24
             },
             "path": "mcp/src/agents_remember/application/worktree_tools.py"
           },

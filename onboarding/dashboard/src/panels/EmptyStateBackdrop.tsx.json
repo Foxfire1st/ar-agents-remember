@@ -79,12 +79,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8387c40917b39a00694dd9f3db7cc3377f15cd40",
+            "blob": "487b835ece2538dfb7cf2a5ba45816b7f82dd689",
             "content": "sha256:3033228b4bf23227ab68dfc8fd65e1d163f405b0feeddabde37d36da553edd10",
             "locator": {
-              "end": 195,
+              "end": 196,
               "kind": "line_range",
-              "start": 183
+              "start": 184
             },
             "path": "dashboard/src/panels/file-viewer/DualPane.tsx"
           },
@@ -97,7 +97,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ad07331f0d9d2333c73512e63f1a13cf82ede0ce",
+            "blob": "df79ca5f2ffbd6591ccf8382d70532e547066d7f",
             "content": "sha256:7663016eb3eb86b345a389a5b190f838f93816e6579f424cffe34d45094476b5",
             "locator": {
               "end": 404,

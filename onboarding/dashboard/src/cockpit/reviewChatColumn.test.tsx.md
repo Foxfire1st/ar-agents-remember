@@ -25,10 +25,8 @@ The tests deliberately replace ReviewSurface and stub HTTP/native messages; thei
 ## Evidence
 
 - Frame continuity and cold preload/task binding [1]
+- The retained shell cases cover pending and missing task identity without chat reads, a no-seat explainer placeholder without dispatch, unavailable host recovery and reload-closed behavior; they do not require a Worker default or a role launcher in the review column. [2]
 - Overlay/narrow placement and independent width persistence [3]
-
-Cold review still preloads the same frame without a seat/chat/warmup/dispatch read. Opening now reads the exact leaf explainer state and steers that retained frame to a-exp, with no Worker document-chat lookup. Pending or missing task identity makes no explainer-state request. A known no-seat answer draws explainer-placeholder rather than a role launcher. The existing page walk now permits one native open to select the explainer while asserting the same frame node and generation.
-
 - Cold review still preloads the same frame without a seat/chat/warmup/dispatch read. Opening now reads the exact leaf explainer state and steers that retained frame to a-exp, with no Worker document-chat lookup. Pending or missing task identity makes no explainer-state request. A known no-seat answer draws explainer-placeholder rather than a role launcher. The existing page walk now permits one native open to select the explainer while asserting the same frame node and generation. [4]
 
-- The retained shell cases cover pending and missing task identity without chat reads, a no-seat explainer placeholder without dispatch, unavailable host recovery and reload-closed behavior; they do not require a Worker default or a role launcher in the review column. [2]
+Cold review still preloads the same frame without a seat/chat/warmup/dispatch read. Opening now reads the exact leaf explainer state and steers that retained frame to a-exp, with no Worker document-chat lookup. Pending or missing task identity makes no explainer-state request. A known no-seat answer draws explainer-placeholder rather than a role launcher. The existing page walk now permits one native open to select the explainer while asserting the same frame node and generation.

@@ -134,12 +134,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4bd2e520db6c10ea7f07bb462e719d7067dad9b9",
+            "blob": "6d7d48927cec4c9acf3442022a1cf1ba57698b09",
             "content": "sha256:19ce2bbc6b38863728b1d9d5c3634cf4065296a982b4988bc428c9980485d82c",
             "locator": {
-              "end": 20,
+              "end": 18,
               "kind": "line_range",
-              "start": 20
+              "start": 18
             },
             "path": "dashboard/src/test/wireFixtureGuard.test.ts"
           },
@@ -147,12 +147,12 @@
         },
         {
           "anchor": {
-            "blob": "4bd2e520db6c10ea7f07bb462e719d7067dad9b9",
+            "blob": "6d7d48927cec4c9acf3442022a1cf1ba57698b09",
             "content": "sha256:ea1acfc19fc5f9efabd2579b0931bb02b2f813054f37dd37262c8a1fb1b7ef5a",
             "locator": {
-              "end": 40,
+              "end": 38,
               "kind": "line_range",
-              "start": 21
+              "start": 19
             },
             "path": "dashboard/src/test/wireFixtureGuard.test.ts"
           },
@@ -217,7 +217,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4bd2e520db6c10ea7f07bb462e719d7067dad9b9",
+            "blob": "6d7d48927cec4c9acf3442022a1cf1ba57698b09",
             "content": "sha256:da3c912f898893b9be554792bc94473ac9d2ce5842bd9f64fe2bdca1d27f6310",
             "locator": {
               "kind": "symbol",

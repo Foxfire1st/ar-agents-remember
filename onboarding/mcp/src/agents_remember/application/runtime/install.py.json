@@ -4,8 +4,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "16250406ac4e1e246f17713ee131ee995b443880",
-        "content": "sha256:22eddc56abc6bee2dc2ddfe967800e3fde68c261a4ed6d7ade10ef5ac92cf4f0",
+        "blob": "e15eba1b6285d227b794928015dbc77fea14e2a8",
+        "content": "sha256:84ceeaba936cbd0682744281731e2f9b5d9e459527a17e4776c4309c2b6f24a2",
         "locator": {
           "kind": "symbol",
           "name": "run_runtime_install"
@@ -22,8 +22,8 @@
     },
     {
       "anchor": {
-        "blob": "16250406ac4e1e246f17713ee131ee995b443880",
-        "content": "sha256:22eddc56abc6bee2dc2ddfe967800e3fde68c261a4ed6d7ade10ef5ac92cf4f0",
+        "blob": "e15eba1b6285d227b794928015dbc77fea14e2a8",
+        "content": "sha256:84ceeaba936cbd0682744281731e2f9b5d9e459527a17e4776c4309c2b6f24a2",
         "locator": {
           "kind": "symbol",
           "name": "run_runtime_install"
@@ -40,8 +40,8 @@
     },
     {
       "anchor": {
-        "blob": "16250406ac4e1e246f17713ee131ee995b443880",
-        "content": "sha256:22eddc56abc6bee2dc2ddfe967800e3fde68c261a4ed6d7ade10ef5ac92cf4f0",
+        "blob": "e15eba1b6285d227b794928015dbc77fea14e2a8",
+        "content": "sha256:84ceeaba936cbd0682744281731e2f9b5d9e459527a17e4776c4309c2b6f24a2",
         "locator": {
           "kind": "symbol",
           "name": "run_runtime_install"
@@ -58,8 +58,8 @@
     },
     {
       "anchor": {
-        "blob": "16250406ac4e1e246f17713ee131ee995b443880",
-        "content": "sha256:22eddc56abc6bee2dc2ddfe967800e3fde68c261a4ed6d7ade10ef5ac92cf4f0",
+        "blob": "e15eba1b6285d227b794928015dbc77fea14e2a8",
+        "content": "sha256:84ceeaba936cbd0682744281731e2f9b5d9e459527a17e4776c4309c2b6f24a2",
         "locator": {
           "kind": "symbol",
           "name": "run_runtime_install"
@@ -76,8 +76,8 @@
     },
     {
       "anchor": {
-        "blob": "16250406ac4e1e246f17713ee131ee995b443880",
-        "content": "sha256:22eddc56abc6bee2dc2ddfe967800e3fde68c261a4ed6d7ade10ef5ac92cf4f0",
+        "blob": "e15eba1b6285d227b794928015dbc77fea14e2a8",
+        "content": "sha256:84ceeaba936cbd0682744281731e2f9b5d9e459527a17e4776c4309c2b6f24a2",
         "locator": {
           "kind": "symbol",
           "name": "run_runtime_install"
@@ -94,8 +94,8 @@
     },
     {
       "anchor": {
-        "blob": "16250406ac4e1e246f17713ee131ee995b443880",
-        "content": "sha256:22eddc56abc6bee2dc2ddfe967800e3fde68c261a4ed6d7ade10ef5ac92cf4f0",
+        "blob": "e15eba1b6285d227b794928015dbc77fea14e2a8",
+        "content": "sha256:84ceeaba936cbd0682744281731e2f9b5d9e459527a17e4776c4309c2b6f24a2",
         "locator": {
           "kind": "symbol",
           "name": "run_runtime_install"
@@ -112,8 +112,8 @@
     },
     {
       "anchor": {
-        "blob": "16250406ac4e1e246f17713ee131ee995b443880",
-        "content": "sha256:22eddc56abc6bee2dc2ddfe967800e3fde68c261a4ed6d7ade10ef5ac92cf4f0",
+        "blob": "e15eba1b6285d227b794928015dbc77fea14e2a8",
+        "content": "sha256:84ceeaba936cbd0682744281731e2f9b5d9e459527a17e4776c4309c2b6f24a2",
         "locator": {
           "kind": "symbol",
           "name": "run_runtime_install"
@@ -197,15 +197,14 @@
       ]
     },
     "4": {
-      "note": "The application entry that composes the host step onto the lower service result, including the `ok` conjunction.",
+      "note": "The application entry that composes the host step onto the lower service result, including the `ok` conjunction.\n\nAnchor: `run_runtime_install`",
       "targets": [
         {
           "anchor": {
-            "blob": "16250406ac4e1e246f17713ee131ee995b443880",
-            "content": "sha256:22eddc56abc6bee2dc2ddfe967800e3fde68c261a4ed6d7ade10ef5ac92cf4f0",
+            "blob": "e15eba1b6285d227b794928015dbc77fea14e2a8",
+            "content": "sha256:f64485f99f0c7ac62416c23d9a10a493956e9b13583950b70a65e10301537712",
             "locator": {
-              "kind": "symbol",
-              "name": "run_runtime_install"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -213,15 +212,14 @@
       ]
     },
     "6": {
-      "note": "A dry run plans and an applied install refreshes a running dashboard; an observed dashboard's action is reported under `dashboard`, a `failed` or `lock-held` action fails `ok`, and the running servers are reported with their currentness.",
+      "note": "A dry run plans and an applied install refreshes a running dashboard; an observed dashboard's action is reported under `dashboard`, a `failed` or `lock-held` action fails `ok`, and the running servers are reported with their currentness.\n\nAnchor: `run_runtime_install`",
       "targets": [
         {
           "anchor": {
-            "blob": "16250406ac4e1e246f17713ee131ee995b443880",
-            "content": "sha256:22eddc56abc6bee2dc2ddfe967800e3fde68c261a4ed6d7ade10ef5ac92cf4f0",
+            "blob": "e15eba1b6285d227b794928015dbc77fea14e2a8",
+            "content": "sha256:f64485f99f0c7ac62416c23d9a10a493956e9b13583950b70a65e10301537712",
             "locator": {
-              "kind": "symbol",
-              "name": "run_runtime_install"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -233,7 +231,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9403a71011ae2e3b32c3e09d71b7141fa4b93ebe",
+            "blob": "8bc9c7bfb03a673538915a0d08d53a2e8f53fd1d",
             "content": "sha256:3626be9b6144440537caa5e6d1846d2792940d7360986ebc2e61c462622bef7f",
             "locator": {
               "kind": "symbol",
@@ -250,7 +248,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9403a71011ae2e3b32c3e09d71b7141fa4b93ebe",
+            "blob": "8bc9c7bfb03a673538915a0d08d53a2e8f53fd1d",
             "content": "sha256:d11569f7f23d98369ce0c93a36db86e9339992aa4d71183886e81abca672ebd4",
             "locator": {
               "kind": "symbol",

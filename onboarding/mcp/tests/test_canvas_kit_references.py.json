@@ -3,8 +3,8 @@
   "proves": [
     {
       "anchor": {
-        "blob": "e793cfb55341ef9cbb47e15e681877390f4e24b9",
-        "content": "sha256:290d666ef9f6efaaa34fd3e7a835897b1201ab9809cfb3f76c7ced817773970b",
+        "blob": "779deea7708158950ef3c3089f82b7766aa844db",
+        "content": "sha256:bf3d46c783f05d138d3f887d9408190d0cf4fc75c5f9236a190cd77c8004f083",
         "locator": {
           "kind": "symbol",
           "name": "test_js_extractor_handles_static_reexport_and_dynamic_imports_only"
@@ -20,8 +20,8 @@
     },
     {
       "anchor": {
-        "blob": "e793cfb55341ef9cbb47e15e681877390f4e24b9",
-        "content": "sha256:be8254180f349587828051afdafe0ad08b58ce6f95e643f7b4ba0092e6cbdae2",
+        "blob": "779deea7708158950ef3c3089f82b7766aa844db",
+        "content": "sha256:6d9a41da0bbedae608a652c214fae54d5d4f25af9047dcee7656b244af0f39b6",
         "locator": {
           "kind": "symbol",
           "name": "test_inventory_helpers_and_summary_formatting"
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "e793cfb55341ef9cbb47e15e681877390f4e24b9",
+        "blob": "779deea7708158950ef3c3089f82b7766aa844db",
         "content": "sha256:42f0e2baca54abae5d0e93b6752dd4743bd76b3fc86579ba55dd9b14cadd272c",
         "locator": {
           "kind": "symbol",
@@ -54,8 +54,8 @@
     },
     {
       "anchor": {
-        "blob": "e793cfb55341ef9cbb47e15e681877390f4e24b9",
-        "content": "sha256:26a078bc45047ee492cbbb2a85f728ba4249afb0a7d4845d7492c63715caf108",
+        "blob": "779deea7708158950ef3c3089f82b7766aa844db",
+        "content": "sha256:dcddf08256e599e4dd206788f6ae6fcb82936975d8a465190f63fae97c1b9c9b",
         "locator": {
           "kind": "symbol",
           "name": "test_dormant_unused_module_importing_kit_does_not_mark_library_used"
@@ -71,8 +71,8 @@
     },
     {
       "anchor": {
-        "blob": "e793cfb55341ef9cbb47e15e681877390f4e24b9",
-        "content": "sha256:52edf0bc3cab795275a4a82c29312a6ab82da6923d3b44b881d233b1dc6a91e5",
+        "blob": "779deea7708158950ef3c3089f82b7766aa844db",
+        "content": "sha256:38696312759c0b33bf49322a8edb0cf5826ce65cebdcc224f771418e46316824",
         "locator": {
           "kind": "symbol",
           "name": "test_resolve_and_carry_kit_assets_includes_notices_and_handles_unknown_cleanly"
@@ -88,7 +88,7 @@
     },
     {
       "anchor": {
-        "blob": "e793cfb55341ef9cbb47e15e681877390f4e24b9",
+        "blob": "779deea7708158950ef3c3089f82b7766aa844db",
         "content": "sha256:bc19e64fe78e748abb10715e3479a085ed53d999b133cd060c321b74dcfe6c60",
         "locator": {
           "kind": "symbol",
@@ -105,7 +105,7 @@
     },
     {
       "anchor": {
-        "blob": "e793cfb55341ef9cbb47e15e681877390f4e24b9",
+        "blob": "779deea7708158950ef3c3089f82b7766aa844db",
         "content": "sha256:b7e1a805e9f016176dce2b0cfc1e0f3a996b98937569bc05bf6e0e103009fee7",
         "locator": {
           "kind": "symbol",
@@ -122,7 +122,7 @@
     },
     {
       "anchor": {
-        "blob": "e793cfb55341ef9cbb47e15e681877390f4e24b9",
+        "blob": "779deea7708158950ef3c3089f82b7766aa844db",
         "content": "sha256:8d9270f73e95e7426a7308c0a1def0dca252f0fcab7dbd5c41123224b4790e0a",
         "locator": {
           "kind": "symbol",
@@ -139,8 +139,8 @@
     },
     {
       "anchor": {
-        "blob": "e793cfb55341ef9cbb47e15e681877390f4e24b9",
-        "content": "sha256:2223ced68422e7de5aaecea8758ce3637219aa0e4a7701ebb4707b51e1cc13fb",
+        "blob": "779deea7708158950ef3c3089f82b7766aa844db",
+        "content": "sha256:a6ca51dbc0d004c3d70de2369d393d67e66e2a48a5e7501ef76a273fb2b25577",
         "locator": {
           "kind": "symbol",
           "name": "test_modified_or_custom_kit_file_in_draft_is_refused_with_outside_kit_remedy"
@@ -156,8 +156,8 @@
     },
     {
       "anchor": {
-        "blob": "e793cfb55341ef9cbb47e15e681877390f4e24b9",
-        "content": "sha256:b154267eb3be155dc547faba65a4cbd381ab0edd89c0fcfc52d631c838f900d4",
+        "blob": "779deea7708158950ef3c3089f82b7766aa844db",
+        "content": "sha256:5285564deed3798f08feddb34a19bdd7beca44554cb6300af5f424db8f4778b7",
         "locator": {
           "kind": "symbol",
           "name": "test_workspace_copies_starters_and_exemplar_and_skips_kit_when_seeding_draft"
@@ -173,8 +173,8 @@
     },
     {
       "anchor": {
-        "blob": "e793cfb55341ef9cbb47e15e681877390f4e24b9",
-        "content": "sha256:2e7c275b9f00f3b82f559970dd1f423dd9db7ab0bca29ca6430a551c33106903",
+        "blob": "779deea7708158950ef3c3089f82b7766aa844db",
+        "content": "sha256:c5cee2b11d8d73358bd88b7aace409b24e8658a9b58e63a69d5f0e857dfdd04b",
         "locator": {
           "kind": "symbol",
           "name": "test_js_and_css_extractors_handle_commented_dynamic_imports_and_css_strings"
@@ -190,7 +190,7 @@
     },
     {
       "anchor": {
-        "blob": "e793cfb55341ef9cbb47e15e681877390f4e24b9",
+        "blob": "779deea7708158950ef3c3089f82b7766aa844db",
         "content": "sha256:fc30f9ca15dd4d48d8ed01eda42f6960196db78ae56dce4ebd8890af91a981fa",
         "locator": {
           "kind": "symbol",
@@ -213,8 +213,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e793cfb55341ef9cbb47e15e681877390f4e24b9",
-            "content": "sha256:686800339ae4f39660a350ce6364a3eafcc79944928fb4a0a7158d519414fb40",
+            "blob": "779deea7708158950ef3c3089f82b7766aa844db",
+            "content": "sha256:f6353d70cf21b25cf273c29e89415991e29e36b6a95d89e75e3b70e333e52bde",
             "locator": {
               "end": 236,
               "kind": "line_range",

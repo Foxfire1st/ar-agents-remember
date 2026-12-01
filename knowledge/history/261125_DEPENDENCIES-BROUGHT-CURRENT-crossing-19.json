@@ -1,0 +1,28 @@
+{
+  "closed": true,
+  "crossing": "261125_DEPENDENCIES-BROUGHT-CURRENT-crossing-19",
+  "rows": [],
+  "schema": "ar-history/v1",
+  "sharedRevisions": [
+    {
+      "record": "DPD-21GMJ5",
+      "revision": 16
+    },
+    {
+      "record": "DPD-6528VF",
+      "revision": 16
+    },
+    {
+      "record": "DPD-ZMQ523",
+      "revision": 40
+    },
+    {
+      "record": "DPD-ZT8YY7",
+      "revision": 56
+    },
+    {
+      "record": "INV-HERZ7X",
+      "revision": 3
+    }
+  ]
+}

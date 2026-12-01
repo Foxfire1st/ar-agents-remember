@@ -337,3 +337,5 @@ Current finalization does not append that exact decision; it stamps own `complet
 
 
 - The route-review record validates its typed dependency declaration and self-digest. [13]
+
+- Launch scope opts in to review-only tolerance and forwards the same request reason. [25]

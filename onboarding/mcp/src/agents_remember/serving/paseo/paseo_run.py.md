@@ -16,7 +16,8 @@ The provision context and the read-only admission for an install that must prese
 
 ## Evidence
 
-- The pre-write admission and its restart reasons. [1]
 - The irreversible-site guard for an install. [2]
 
 - The run context carries the operator's acceptance of a harness-home change. [3]
+
+- The pre-write admission and its restart reasons. [1]

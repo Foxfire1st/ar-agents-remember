@@ -55,8 +55,4 @@ The catalog cases distinguish successful empty listings from unanswered parts. M
 
 - Process-level refuse-before-spawn and single-target behaviour of `bridge_call`. [2]
 
-
-
-
-
 - The real-script fixture checks catalogue metadata and named failures. The payload cases check the provider option names consumed by the host. [3]

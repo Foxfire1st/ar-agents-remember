@@ -60,7 +60,6 @@ The following source-backed definitions and producer seams retain the broader re
 
 - **Retained historical source account — superseded by the current contract:** TaskDocResponse is a ToolResponse rather than a WorktreeCommandResponse and declares nextTool as str or None; the worktree roster validator does not govern this class.
 
-- worktree_sync_tool admits its configured contract, delegates to the worktree manager and forwards resolution.action as resolution_action and resolution.source as sync_source. [125]
 
 - **Retained historical source account — superseded by the current contract:** SourceLineageEdge, SourceLineageRecovery and SourceLineageProjection expose the typed source-lineage boundary. [126]
 
@@ -181,3 +180,6 @@ The following source-backed definitions and producer seams retain the broader re
 
 - TaskDocResponse permits omitted document identity for structured boundary refusals (ok=False with nonblank code). [124]
 - WorktreeStatusResponse carries the status operation literal, the complete lifecycle operation list and its count, and the sync projection. The saved result retains the full list. The compact answer keeps the count and gives a live sentence for a queued or running direct landing. [134]
+
+
+- worktree_sync_tool admits its configured contract, delegates to the worktree manager and forwards resolution.action as resolution_action and resolution.source as sync_source. [125]

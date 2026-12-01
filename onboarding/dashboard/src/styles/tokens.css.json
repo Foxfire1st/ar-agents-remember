@@ -3,16 +3,30 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "The Panda token mirror declares the podracer palette under `theme.extend.tokens.colors`, ported from the `:root` values in `styles/tokens.css`.",
+      "note": "The Panda token mirror declares the podracer palette under `theme.extend.tokens.colors`, ported from the `:root` values in `styles/tokens.css`.\n\nAnchor: `bgPanel`",
       "targets": [
         {
           "anchor": {
-            "blob": "90e8e5f30e2b11529dc15cae0f19b20a9cf4be1c",
-            "content": "sha256:e2c194906636fc2c6485462b545e839726dace1c3e909d739cb71b051f37a294",
+            "blob": "cd26be4c2f5e50f033e5b1fbf4eda53fe26c17e0",
+            "content": "sha256:2a0e3f660025b8412762a2d3f7ed20131bab139f5f8d988c42c5ffafdd2e2130",
             "locator": {
-              "kind": "file"
+              "end": 56,
+              "kind": "line_range",
+              "start": 36
             },
             "path": "dashboard/panda.config.ts"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "e3937980214959ecc1e7f07ca0e39bbdf9e91037",
+            "content": "sha256:db0efa1f45b5666ff082300c1fec2de3b26b5c00b716abe1ef45978c763596f9",
+            "locator": {
+              "end": 26,
+              "kind": "line_range",
+              "start": 5
+            }
           },
           "kind": "code"
         }
@@ -38,12 +52,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "90e8e5f30e2b11529dc15cae0f19b20a9cf4be1c",
+            "blob": "cd26be4c2f5e50f033e5b1fbf4eda53fe26c17e0",
             "content": "sha256:409182a1b20a24d474de8dba5f846fc9f5491e4b8fd2f2ccfd095637c0c8b463",
             "locator": {
-              "end": 46,
+              "end": 56,
               "kind": "line_range",
-              "start": 28
+              "start": 38
             },
             "path": "dashboard/panda.config.ts"
           },

@@ -11,8 +11,8 @@
 pane is filled by a faint, effects-gated **siege-tank boomerang backdrop** (`EmptyStateBackdrop`,
 `/assets/sc2-siege-tank-boomerang.mp4`) instead of per-side "select a file" placeholders. A **partnerless
 overview** (markdown with no code) renders its markdown **full-pane** so a route overview is readable even
-in single mode. A missing partner, an overview without a body and unsupported binary content use placeholders that occupy the pane. Split sizes persist via
-`react-resizable-panels`. The Change-Set Viewer shares the column layout pattern and FilePane, while composing its own ChangeSetPane.
+in single mode. A missing partner, an overview without a body and unsupported binary content use placeholders that occupy the pane. Split sizes persist through
+`useDefaultLayout` (`fileviewer.dualpane`, saving only after a user interaction). The Change-Set Viewer shares the column layout pattern and FilePane, while composing its own ChangeSetPane.
 
 ## Code Commentary
 
@@ -27,14 +27,14 @@ opacity={0.18}` (a brighter wash than the shared 0.14 default because the siege-
 (2) `overviewOnly = code === null && sidecar.state === "markdown"` — a partnerless overview. When
 `!split || overviewOnly` it renders a single fill div containing `overviewOnly ? <SidecarSide> :
 <CodeSide>` (so an overview opened from the onboarding tree shows its markdown full-pane even in single
-mode, where the sidecar side is otherwise never shown). Otherwise a horizontal `PanelGroup` (`autoSaveId
-"fileviewer.dualpane"`) with `CodeSide` (`defaultSize 62`) | a resize handle | `SidecarSide`
-(`defaultSize 38`).
+mode, where the sidecar side is otherwise never shown). Otherwise a horizontal `Group` (`useDefaultLayout`
+with id `fileviewer.dualpane`) with `CodeSide` (`defaultSize "62%"`) | a `Separator` | `SidecarSide`
+(`defaultSize "38%"`).
 
 ### Conventions
 
-Panda `css` from `../../../styled-system/css` (relative import). `Panel`/`PanelGroup`/`PanelResizeHandle`
-from `react-resizable-panels`. Test hooks: `data-testid` `dual-pane`, `sidecar-pane`, `pane-placeholder`.
+Panda `css` from `../../../styled-system/css` (relative import). `Group`/`Panel`/`Separator`
+from `react-resizable-panels`; sizes are percentages of the group. Test hooks: `data-testid` `dual-pane`, `sidecar-pane`, `pane-placeholder`.
 The sidecar pane is markdown via `grammar/Markdown`, never CodeMirror.
 
 ### Invariants And Boundaries
@@ -74,4 +74,4 @@ Without `repository`, CodeSide supplies no tray target. DualPane performs no JSO
 
 
 
-- FileViewer passes repository and paired view state into DualPane. Anchor: "export const FileViewer = memo(FileViewerImpl);" [4]
+- FileViewer passes repository and paired view state into DualPane. [4]

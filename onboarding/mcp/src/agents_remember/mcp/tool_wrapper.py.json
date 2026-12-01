@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "4a84d755788bed1d06b34566dbba423de0f16243",
+        "blob": "f1c2eb61e0318bb2a848df1b5f21920d8025e2a1",
         "content": "sha256:48c22a79603dc0f189ea2e04e1aa05ed09d6c892e9cc88c45ee316a3dc072ece",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,26 @@
     },
     {
       "anchor": {
-        "blob": "4a84d755788bed1d06b34566dbba423de0f16243",
-        "content": "sha256:e024abc5f7f04cf1b9cae7510ca0ee1e4ebd097257ca723e62344612eed16064",
+        "blob": "f1c2eb61e0318bb2a848df1b5f21920d8025e2a1",
+        "content": "sha256:82614c26eb7900ef5f2eb6bcd23f95cf6e25a92fb73b481da4e2bb4d426b24c6",
+        "locator": {
+          "kind": "symbol",
+          "name": "_run_sync_call"
+        }
+      },
+      "id": "RLZ-DFTH0K",
+      "invariant": "INV-Z1KBDN",
+      "origin": {
+        "handoffEntry": "DEP-R05b@v1 progress-advisory",
+        "leaf": "261125-DEP-L10"
+      },
+      "rationale": "Announces the write-lock wait as its own phase only while the lock is held, ending it on acquisition or cancellation.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "f1c2eb61e0318bb2a848df1b5f21920d8025e2a1",
+        "content": "sha256:82614c26eb7900ef5f2eb6bcd23f95cf6e25a92fb73b481da4e2bb4d426b24c6",
         "locator": {
           "kind": "symbol",
           "name": "_run_sync_call"
@@ -39,8 +57,8 @@
     },
     {
       "anchor": {
-        "blob": "4a84d755788bed1d06b34566dbba423de0f16243",
-        "content": "sha256:e024abc5f7f04cf1b9cae7510ca0ee1e4ebd097257ca723e62344612eed16064",
+        "blob": "f1c2eb61e0318bb2a848df1b5f21920d8025e2a1",
+        "content": "sha256:82614c26eb7900ef5f2eb6bcd23f95cf6e25a92fb73b481da4e2bb4d426b24c6",
         "locator": {
           "kind": "symbol",
           "name": "_run_sync_call"
@@ -62,7 +80,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4a84d755788bed1d06b34566dbba423de0f16243",
+            "blob": "f1c2eb61e0318bb2a848df1b5f21920d8025e2a1",
             "content": "sha256:ac34dd4ca56f5ec111b610e9e3b34cc5af928d05f1fe7cf07036a65225d6f163",
             "locator": {
               "kind": "symbol",
@@ -78,7 +96,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4a84d755788bed1d06b34566dbba423de0f16243",
+            "blob": "f1c2eb61e0318bb2a848df1b5f21920d8025e2a1",
             "content": "sha256:971bb99b7d58ea328d0168e8ec2bffe977081d08a44671c71004cb316bd25213",
             "locator": {
               "kind": "symbol",
@@ -94,7 +112,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4a84d755788bed1d06b34566dbba423de0f16243",
+            "blob": "f1c2eb61e0318bb2a848df1b5f21920d8025e2a1",
             "content": "sha256:ed60c7ef19be7ce6b27e4140671458c80f9886ee1478a76eeab16969c2396d65",
             "locator": {
               "kind": "symbol",
@@ -110,7 +128,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4a84d755788bed1d06b34566dbba423de0f16243",
+            "blob": "f1c2eb61e0318bb2a848df1b5f21920d8025e2a1",
             "content": "sha256:48c22a79603dc0f189ea2e04e1aa05ed09d6c892e9cc88c45ee316a3dc072ece",
             "locator": {
               "kind": "symbol",
@@ -126,8 +144,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4a84d755788bed1d06b34566dbba423de0f16243",
-            "content": "sha256:e024abc5f7f04cf1b9cae7510ca0ee1e4ebd097257ca723e62344612eed16064",
+            "blob": "f1c2eb61e0318bb2a848df1b5f21920d8025e2a1",
+            "content": "sha256:82614c26eb7900ef5f2eb6bcd23f95cf6e25a92fb73b481da4e2bb4d426b24c6",
             "locator": {
               "kind": "symbol",
               "name": "_run_sync_call"
@@ -142,13 +160,29 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
+            "blob": "624533d5e0f037c18aa1a6e81f22fd4e0044c31b",
             "content": "sha256:516a9fc46df9f3f41c79f380f44c579b314deba5f350e75fd7dd84803eb661d1",
             "locator": {
               "kind": "symbol",
               "name": "add_tool"
             },
             "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "8": {
+      "note": "A synchronous call opens a `waiting for write lock` phase only on a held lock, ends it on acquisition or cancellation, and then announces the running tool.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f1c2eb61e0318bb2a848df1b5f21920d8025e2a1",
+            "content": "sha256:82614c26eb7900ef5f2eb6bcd23f95cf6e25a92fb73b481da4e2bb4d426b24c6",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_sync_call"
+            }
           },
           "kind": "code"
         }

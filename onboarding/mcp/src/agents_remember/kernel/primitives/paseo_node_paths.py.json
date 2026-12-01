@@ -7,8 +7,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "80bad09d63104a1029e6f580b1122a747f58a7bf",
-            "content": "sha256:481c88c45a68d78523eed58d96fa8859ef7f0446bc950ebfc5e8c6cb9f12365b",
+            "blob": "88b327f5cc98a1df738770ed4e51a50ef5243e10",
+            "content": "sha256:49d1ee43e3d3dd24ac8c318bf905798084a64b4cd48ffd818465c22e441053f6",
             "locator": {
               "kind": "symbol",
               "name": "product_node"
@@ -18,12 +18,22 @@
         },
         {
           "anchor": {
-            "blob": "80bad09d63104a1029e6f580b1122a747f58a7bf",
-            "content": "sha256:3b4775c38b8f1046fb0dd2355050f189f97d77a6a1ab08dea7ec13c959bc0b4a",
+            "blob": "88b327f5cc98a1df738770ed4e51a50ef5243e10",
+            "content": "sha256:37541854270b7ebe49baee937c989f9bdba78f1c5006f44f0a762ef656d8ee6f",
             "locator": {
               "end": 55,
               "kind": "line_range",
               "start": 35
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "88b327f5cc98a1df738770ed4e51a50ef5243e10",
+            "content": "sha256:ade975346444c7279a2d157331c59cc8d10ae470472c694d84a1aa419c4d5a2d",
+            "locator": {
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -35,8 +45,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "80bad09d63104a1029e6f580b1122a747f58a7bf",
-            "content": "sha256:6864825bda8c3ad0c645317decb836c75375dbe4a0cf7e7eac46a5213210e9f0",
+            "blob": "88b327f5cc98a1df738770ed4e51a50ef5243e10",
+            "content": "sha256:8938a203720efb92d1d8f7b8e083697e326e264d7a23a8e9aab85e7dce443d36",
             "locator": {
               "kind": "symbol",
               "name": "xdg_home"
@@ -46,12 +56,22 @@
         },
         {
           "anchor": {
-            "blob": "80bad09d63104a1029e6f580b1122a747f58a7bf",
+            "blob": "88b327f5cc98a1df738770ed4e51a50ef5243e10",
             "content": "sha256:b779f07863101be7dfd40711deaccc1287f6205fb01d2cacf1002ca54d2bd58a",
             "locator": {
-              "end": 66,
+              "end": 75,
               "kind": "line_range",
-              "start": 58
+              "start": 67
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "88b327f5cc98a1df738770ed4e51a50ef5243e10",
+            "content": "sha256:ade975346444c7279a2d157331c59cc8d10ae470472c694d84a1aa419c4d5a2d",
+            "locator": {
+              "kind": "file"
             }
           },
           "kind": "code"

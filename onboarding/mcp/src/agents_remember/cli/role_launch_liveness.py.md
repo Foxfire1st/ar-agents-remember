@@ -30,18 +30,15 @@ No finished turn accepts AR work or frees a live leaf holder. Held-state persist
 ## Evidence
 
 
-- Execution refresh reads the recorded agent and applies its observation. A receipt without a confirmed host agent is projected without a host read. [1]
-
-
-
-
-- The current reading updates changed lifecycle fields or settles host-observed archives without overwriting `retiredBy` or pending `retireIntent`. An unreachable reading preserves the receipt and labels the response as last known. [2]
 
 
 
 
 
-- Revive republishes the recorded role binding and resumes only the same eligible closed host agent. A recorded refusal remains until that session is observed open. [3]
+
+
+
+
 
 
 
@@ -59,6 +56,11 @@ No finished turn accepts AR work or frees a live leaf holder. Held-state persist
 
 - Checks an idle finished native turn projects completed lifecycle status and its bounded last text; the test does not itself prove absence of every semantic/Git mutation. [10]
 
+- Revive republishes the recorded role binding and resumes only the same eligible closed host agent. A recorded refusal remains until that session is observed open. [3]
+
+
+
+
 
 
 ## Investigator scope and request identity
@@ -68,12 +70,10 @@ Selected-task Investigator starts reconcile their exact request instead of adopt
 
 
 
-- The current source implements this file’s stated Investigator and reconciliation boundaries, including zero-host-call occupancy and replacement for deferred held seats. [13]
 
 ## Refreshed current evidence
 
 
-- Changes task/capsule/prompt inputs and verifies repeat returns or replays saved receipt without new preparation. [4]
 
 
 
@@ -111,3 +111,11 @@ Custody: the preceding sentence is detached from live reference 12; original tar
 
 
 - The test joins the shipped Architect/review, Manager/coordination and Orchestrator/coordination source texts, checks their candidate-evidence and owner-acceptance clauses, and detects removal of Manager inspection. This checks that source composition’s wording; it runs no capsule admission/compilation and proves no runtime no-mutation property. [12]
+
+- Execution refresh reads the recorded agent and applies its observation. A receipt without a confirmed host agent is projected without a host read. [1]
+- The current reading updates changed lifecycle fields or settles host-observed archives without overwriting `retiredBy` or pending `retireIntent`. An unreachable reading preserves the receipt and labels the response as last known. [2]
+- Changes task/capsule/prompt inputs and verifies repeat returns or replays saved receipt without new preparation. [4]
+- The current source implements this file’s stated Investigator and reconciliation boundaries, including zero-host-call occupancy and replacement for deferred held seats. [13]
+- Digest-bound same-request replay reconciles decisions, restarts eligible non-explicitly-retired closed receipts, and reconciles empty successors. [14]
+- Ordinary leaf replacement uses caller scope (`retirement_scope_refusal`) while step-up keeps starter-only authority and unconditional idle/prompt/subagent checks; deferred held seats reconcile locally without host calls. [15]
+- The saved-call executor rechecks the named step-up predecessor before archiving it. A found, unarchived predecessor must be idle and prompt-free. [16]

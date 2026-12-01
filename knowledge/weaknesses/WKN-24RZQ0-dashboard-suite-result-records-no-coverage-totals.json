@@ -1,0 +1,51 @@
+{
+  "anchor": {
+    "blob": "798ea8871b9971fcc8ca0738b73d4f4958774084",
+    "content": "sha256:5ce0fe1609597674c838c3cd2f7882c753bc83a15e30a3583553daa467a6d1fe",
+    "locator": {
+      "end": 30,
+      "kind": "line_range",
+      "start": 17
+    },
+    "path": "dashboard/scripts/write-suite-result.mjs"
+  },
+  "id": "WKN-24RZQ0",
+  "kind": "debt",
+  "measurement": {
+    "commit": "2f4ecc18bbfca1421ed6153c46c87b04dbab59b4",
+    "date": "2026-11-30",
+    "how": "totals={} written by the real suite run in both vitest 4.1.12 and 5.1.2",
+    "number": 0,
+    "unit": "coverage totals recorded"
+  },
+  "origin": {
+    "handoff": {
+      "path": "handoff.json"
+    },
+    "handoffEntry": "L17-coverage-totals",
+    "leaf": "261125-DEP-L17",
+    "task": "261125-DEP"
+  },
+  "revision": 1,
+  "schema": "ar-weakness/v1",
+  "seen": {
+    "role": "worker",
+    "task": "261125_dependencies-brought-current/17_vitest-5.json"
+  },
+  "state": "open",
+  "statement": "write-suite-result.mjs reads coverage.total from the v8 istanbul map, a key istanbul never writes, so the dashboard-suite-result artifact's totals field is always an empty object and carries no coverage numbers.",
+  "writer": {
+    "at": "2026-11-30T14:43:32+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L17",
+    "model": "opencode-go:deepseek-v4.1-flash",
+    "role": "curator",
+    "seat": "50224e6d-41eb-4ad6-9147-fc25751f44de",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

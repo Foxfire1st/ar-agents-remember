@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "b6516602f16e02b7a9853f9b6f00d79a5625e8ae",
+        "blob": "1345ae2f96734ea0ff26a9c72bcfab530ad0a6ce",
         "content": "sha256:2e9412168285a4482054d119c5a686756cc175a0cc91128a04eb709711f2a99b",
         "locator": {
           "end": 47,
@@ -22,8 +22,8 @@
     },
     {
       "anchor": {
-        "blob": "b6516602f16e02b7a9853f9b6f00d79a5625e8ae",
-        "content": "sha256:b3755c26c13c6f8ce7b58a66c46c3ed405eb8856f94c83384ecba50059be2098",
+        "blob": "1345ae2f96734ea0ff26a9c72bcfab530ad0a6ce",
+        "content": "sha256:c2d2d8a85235f0a18e28828fc03d69b229546667068b9fe32e7e9bc49348d9e7",
         "locator": {
           "kind": "symbol",
           "name": "_check_install_restart"
@@ -40,8 +40,8 @@
     },
     {
       "anchor": {
-        "blob": "b6516602f16e02b7a9853f9b6f00d79a5625e8ae",
-        "content": "sha256:b3755c26c13c6f8ce7b58a66c46c3ed405eb8856f94c83384ecba50059be2098",
+        "blob": "1345ae2f96734ea0ff26a9c72bcfab530ad0a6ce",
+        "content": "sha256:c2d2d8a85235f0a18e28828fc03d69b229546667068b9fe32e7e9bc49348d9e7",
         "locator": {
           "kind": "symbol",
           "name": "_check_install_restart"
@@ -59,15 +59,14 @@
   ],
   "references": {
     "1": {
-      "note": "The pre-write admission and its restart reasons.",
+      "note": "The pre-write admission and its restart reasons.\n\nAnchor: `_check_install_restart`",
       "targets": [
         {
           "anchor": {
-            "blob": "b6516602f16e02b7a9853f9b6f00d79a5625e8ae",
-            "content": "sha256:b3755c26c13c6f8ce7b58a66c46c3ed405eb8856f94c83384ecba50059be2098",
+            "blob": "1345ae2f96734ea0ff26a9c72bcfab530ad0a6ce",
+            "content": "sha256:0faa0440dceb0a9271128991cbbe18d96a04877108ed72e7efb0158fae875faa",
             "locator": {
-              "kind": "symbol",
-              "name": "_check_install_restart"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -79,7 +78,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b6516602f16e02b7a9853f9b6f00d79a5625e8ae",
+            "blob": "1345ae2f96734ea0ff26a9c72bcfab530ad0a6ce",
             "content": "sha256:a198a9214c13de1a50ccd0c901388547ecc8a16592a663f496bb271bb2f12cdd",
             "locator": {
               "kind": "symbol",
@@ -95,7 +94,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b6516602f16e02b7a9853f9b6f00d79a5625e8ae",
+            "blob": "1345ae2f96734ea0ff26a9c72bcfab530ad0a6ce",
             "content": "sha256:2e9412168285a4482054d119c5a686756cc175a0cc91128a04eb709711f2a99b",
             "locator": {
               "kind": "symbol",

@@ -10,8 +10,8 @@
   "applicability": "The dashboard-owned Operations left/right rails; Knowledge tree and outline/citation aside where its responsive layout shows them; File Viewer explorer; change-set changed-file rail; Notes/requirements rail where present; and review tree/chat sidebars.",
   "conditions": [
     "The native SidebarToggle is named for its sidebar, exposes aria-expanded and stays outside the sidebar being hidden; a notes view without a rail draws no rail toggle.",
-    "Operations puts its left/right controls at the main-column edges and removes each hidden rail track from the grid. With no rail tracks the main uses minmax(0,1fr); otherwise it keeps its existing380px minimum. At40rem and narrower the shell is one column without overwriting the stored rail widths.",
-    "Notes/Knowledge hide their mounted resizable panel and its handle together; the panel leaves the row, becomes aria-hidden/inert, and the handle is disabled, so the main content takes the released width.",
+    "Operations puts its left/right controls at the main-column edges and removes each hidden rail track from the grid; the shell's railedColumns reads the stored opsLeft.open/opsRight.open and the rail widths, and the page walk asserts the exact columns. With no rail tracks the main uses minmax(0,1fr); otherwise it keeps its existing380px minimum. At40rem and narrower the shell is one column without overwriting the stored rail widths.",
+    "Notes/Knowledge hide their mounted resizable panel and its handle together; the panel collapses to its zero collapsed size, becomes aria-hidden/inert, and the handle is disabled, so the main content takes the released width.",
     "Knowledge hides its toggle line at40rem and narrower and its right toggle at70rem and narrower, preserving its existing responsive Browse/citation-page policy rather than showing a control for an absent beside-text pane. Opening a citation first opens a user-hidden aside.",
     "The review chat takes its current width only when open with grid placement; closed and overlay placement keep a zero chat track and the current14px/12px gutter. Below1440px the open column overlays the reader; at40rem and narrower the shell is one column and the chat is viewport-capped.",
     "An overlying review chat exposes its own shared close control at its edge because it may cover the reading column's toggle.",
@@ -42,27 +42,23 @@
     "leaf": "260928-MIK-L89",
     "task": "260928-MIK"
   },
-  "revision": 1,
+  "revision": 3,
   "schema": "ar-invariant/v1",
   "statement": "The admitted page sidebars use the shared toggle outside the panel they hide and release their sidebar track to the main content; the review chat occupies a track only when its open placement is in the grid.",
   "supersedes": [],
+  "title": "The admitted page sidebars use the shared toggle outside the panel they hide",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
+    "at": "2026-11-30T08:45:36+01:00",
+    "by": "agent",
     "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "260928-MIK-L89",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "260928-MIK",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L14",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "364fa7f8-447b-587c-be17-0fe67556476b",
+    "task": "261125-DEP",
     "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
+      "effort": "the launch receipt does not hold the effort"
     }
   }
 }

@@ -7,7 +7,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "329645d7b27976c98027e74ce0227ddcda1a15ff",
+            "blob": "e01704d3b0b24b56ce3ef92ebc4e5f90c0e74d5f",
             "content": "sha256:1d3a8596f407875eda4c2b9055f9e5e779bf2e5a30e3f1d92b60489cb2b2d920",
             "locator": {
               "end": 4,
@@ -24,7 +24,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "329645d7b27976c98027e74ce0227ddcda1a15ff",
+            "blob": "e01704d3b0b24b56ce3ef92ebc4e5f90c0e74d5f",
             "content": "sha256:c2b5bad4f649c59c5f96eb3ed278b1ff47bcb3740ead15ae3e51583bd850b0c8",
             "locator": {
               "kind": "symbol",
@@ -36,15 +36,14 @@
       ]
     },
     "3": {
-      "note": "The Manager is started publicly and its binding matches its receipt.",
+      "note": "The Manager is started publicly through the launcher dispatch route and its binding matches its receipt.\n\nAnchor: `_start_manager`",
       "targets": [
         {
           "anchor": {
-            "blob": "329645d7b27976c98027e74ce0227ddcda1a15ff",
-            "content": "sha256:d46f5c15a43d4a2e3b9878ff96ab9d1ccb3e15985453a8461012181f91b695d4",
+            "blob": "e01704d3b0b24b56ce3ef92ebc4e5f90c0e74d5f",
+            "content": "sha256:de6b532769bef626e276a7eb765f500c6b2fe6b7a6693419c58f6b0e5679298b",
             "locator": {
-              "kind": "symbol",
-              "name": "_start_manager"
+              "kind": "file"
             }
           },
           "kind": "test"
@@ -56,7 +55,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "329645d7b27976c98027e74ce0227ddcda1a15ff",
+            "blob": "e01704d3b0b24b56ce3ef92ebc4e5f90c0e74d5f",
             "content": "sha256:37b37a2bfaa3bd3d1db9753766b0acc54be2e0dce01b630ead84168d6778907f",
             "locator": {
               "kind": "symbol",
@@ -72,7 +71,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "329645d7b27976c98027e74ce0227ddcda1a15ff",
+            "blob": "e01704d3b0b24b56ce3ef92ebc4e5f90c0e74d5f",
             "content": "sha256:db9a5f162854f92aacfbc829824b8efab806882b3a2b64dc1e32c8ccd1013dac",
             "locator": {
               "kind": "symbol",

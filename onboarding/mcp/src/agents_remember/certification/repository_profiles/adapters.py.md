@@ -100,6 +100,8 @@ artifact. The old hardcoded result inventory it replaces was deleted in
 
 - The clean executor runs the admitted adapter against the exact candidate. [6]
 
+
 - The clean executor publishes the exported execution outcome. [7]
+
 - The configured result decoder determines the exported pipeline exit status. [8]
 - Render an exact journal selection after full original-object and artifact readback. [9]

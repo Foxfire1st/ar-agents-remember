@@ -97,8 +97,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4dade2744f8eff0fe6d83992ce09640b887399c6",
-            "content": "sha256:c70fe330d7e5e240c90e5e33e504814a8aa1e7a8383b5c7e76fdec94c8a060b4",
+            "blob": "1c30aea13e0415dfc2b45df665c9ac64149e1b76",
+            "content": "sha256:02fa3ba6017f8d6efffd74182d9e87a96bd0fde73b4bd7e8d22027b6c5aac9bc",
             "locator": {
               "end": 503,
               "kind": "line_range",
@@ -110,12 +110,12 @@
         },
         {
           "anchor": {
-            "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
-            "content": "sha256:31ccd4cbd1c53c5aa952efe9fdf34398d430fd493a8f39409c7c3fe8f191ee92",
+            "blob": "a86442222c52e13a0982174361dab1556d583ffb",
+            "content": "sha256:96cd01e2838bec3973a0bfb44a14b166c76cc5de174cef983007d4525970da56",
             "locator": {
-              "end": 473,
+              "end": 413,
               "kind": "line_range",
-              "start": 456
+              "start": 396
             },
             "path": "mcp/src/agents_remember/cli/paseo_explainer_host.py"
           },

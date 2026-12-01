@@ -4,12 +4,31 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "f8539861d43158f3b4eb9f0be9cd5e950fef2d98",
+        "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
+        "content": "sha256:7f9795c08a58dbc483d329ba03055d5ad9977924dabc8184f56fe59f6386e023",
+        "locator": {
+          "end": 726,
+          "kind": "line_range",
+          "start": 726
+        }
+      },
+      "id": "RLZ-218HC3",
+      "invariant": "INV-7W8HBG",
+      "origin": {
+        "handoffEntry": "DEP-R24@v2 §Objective",
+        "leaf": "261125-DEP-L25"
+      },
+      "rationale": "The dashboard composition root binds the adapter before serving.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
         "content": "sha256:35c7d85a100fc70bfe223393ba98313f517361ad5eeee3d5bd3844a75552d196",
         "locator": {
-          "end": 823,
+          "end": 834,
           "kind": "line_range",
-          "start": 821
+          "start": 832
         }
       },
       "id": "RLZ-4SKB8D",
@@ -23,7 +42,7 @@
     },
     {
       "anchor": {
-        "blob": "f8539861d43158f3b4eb9f0be9cd5e950fef2d98",
+        "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
         "content": "sha256:a7f0444539d054ffe7a5df3ba0979aaf81a45d9fec197dbc5b75e66166a50c65",
         "locator": {
           "kind": "symbol",
@@ -41,7 +60,7 @@
     },
     {
       "anchor": {
-        "blob": "f8539861d43158f3b4eb9f0be9cd5e950fef2d98",
+        "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
         "content": "sha256:546ea7474b3aabc5a306b727cd920bae7cbb8ade50f3933383bb467317127e93",
         "locator": {
           "kind": "symbol",
@@ -59,8 +78,8 @@
     },
     {
       "anchor": {
-        "blob": "f8539861d43158f3b4eb9f0be9cd5e950fef2d98",
-        "content": "sha256:7cf565448e269fb9fb9c3ef6ae61caaff0bce1f6f75cdc957996dcd37d13a259",
+        "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
+        "content": "sha256:c1521271aa21513e2c1a9e289011b93889531edabfa0e934609709d967b827d9",
         "locator": {
           "kind": "symbol",
           "name": "serving_collaborators"
@@ -77,12 +96,12 @@
     },
     {
       "anchor": {
-        "blob": "f8539861d43158f3b4eb9f0be9cd5e950fef2d98",
+        "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
         "content": "sha256:c95c3e91d64438425c730a0ed849858ecf0e1742975c22b815c1b9beea36bcc4",
         "locator": {
-          "end": 789,
+          "end": 799,
           "kind": "line_range",
-          "start": 787
+          "start": 797
         }
       },
       "id": "RLZ-AFAE3X",
@@ -96,8 +115,8 @@
     },
     {
       "anchor": {
-        "blob": "f8539861d43158f3b4eb9f0be9cd5e950fef2d98",
-        "content": "sha256:72d10771bf3fbfcabda535d73139b1f4485b07b1d78978a773fb52388b355727",
+        "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
+        "content": "sha256:255dfa4725767fd739c4f1ed4ec5c03e4b102fc8dd78f0a06e62d78e5c5a99c2",
         "locator": {
           "kind": "file"
         }
@@ -113,12 +132,12 @@
     },
     {
       "anchor": {
-        "blob": "f8539861d43158f3b4eb9f0be9cd5e950fef2d98",
+        "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
         "content": "sha256:c233018d6eb0b24616c32a67cf4ed520bfcb81313f598e4304bbedb695b0acae",
         "locator": {
-          "end": 330,
+          "end": 329,
           "kind": "line_range",
-          "start": 327
+          "start": 326
         }
       },
       "id": "RLZ-HM528R",
@@ -132,8 +151,8 @@
     },
     {
       "anchor": {
-        "blob": "f8539861d43158f3b4eb9f0be9cd5e950fef2d98",
-        "content": "sha256:72d10771bf3fbfcabda535d73139b1f4485b07b1d78978a773fb52388b355727",
+        "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
+        "content": "sha256:255dfa4725767fd739c4f1ed4ec5c03e4b102fc8dd78f0a06e62d78e5c5a99c2",
         "locator": {
           "kind": "file"
         }
@@ -149,7 +168,7 @@
     },
     {
       "anchor": {
-        "blob": "f8539861d43158f3b4eb9f0be9cd5e950fef2d98",
+        "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
         "content": "sha256:68c39032936acb084a7f7726584ae2c3e17bfd05ae0ded5595a3d98cefc55f4d",
         "locator": {
           "kind": "symbol",
@@ -167,7 +186,7 @@
     },
     {
       "anchor": {
-        "blob": "f8539861d43158f3b4eb9f0be9cd5e950fef2d98",
+        "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
         "content": "sha256:970f000f9538738a71d9798bbe4e298ae76b3ba189cdb226bda54ceac12cb5c3",
         "locator": {
           "kind": "symbol",
@@ -185,7 +204,7 @@
     },
     {
       "anchor": {
-        "blob": "f8539861d43158f3b4eb9f0be9cd5e950fef2d98",
+        "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
         "content": "sha256:eb6f401953d49f14f1c50c66561b40696f88a73c9a7dbf83581a4eef68dce241",
         "locator": {
           "kind": "symbol",
@@ -203,12 +222,12 @@
     },
     {
       "anchor": {
-        "blob": "f8539861d43158f3b4eb9f0be9cd5e950fef2d98",
-        "content": "sha256:95dbc1949c157a4444028c5488aebb0d40acbad37773f3bf3022ea859552c58d",
+        "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
+        "content": "sha256:8d66b5055a4f3bd0eeb942f0ec5344db643d55f008aefb038c41dbb08fa5c6d7",
         "locator": {
-          "end": 729,
+          "end": 739,
           "kind": "line_range",
-          "start": 695
+          "start": 704
         }
       },
       "id": "RLZ-V8EXDR",
@@ -222,8 +241,8 @@
     },
     {
       "anchor": {
-        "blob": "f8539861d43158f3b4eb9f0be9cd5e950fef2d98",
-        "content": "sha256:7cf565448e269fb9fb9c3ef6ae61caaff0bce1f6f75cdc957996dcd37d13a259",
+        "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
+        "content": "sha256:c1521271aa21513e2c1a9e289011b93889531edabfa0e934609709d967b827d9",
         "locator": {
           "kind": "symbol",
           "name": "serving_collaborators"
@@ -245,24 +264,24 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f8539861d43158f3b4eb9f0be9cd5e950fef2d98",
+            "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
             "content": "sha256:0646fa469573ee43c8513cae3562d1583576da52dc0603c63ac09499fcf165d4",
             "locator": {
-              "end": 88,
+              "end": 89,
               "kind": "line_range",
-              "start": 82
+              "start": 83
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "f8539861d43158f3b4eb9f0be9cd5e950fef2d98",
+            "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
             "content": "sha256:da448e8e235301bc52d4004a9bd1f379a175c63b8c18150f248b12d532eed742",
             "locator": {
-              "end": 92,
+              "end": 93,
               "kind": "line_range",
-              "start": 86
+              "start": 87
             }
           },
           "kind": "code"
@@ -274,24 +293,24 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f8539861d43158f3b4eb9f0be9cd5e950fef2d98",
+            "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
             "content": "sha256:970f000f9538738a71d9798bbe4e298ae76b3ba189cdb226bda54ceac12cb5c3",
             "locator": {
-              "end": 183,
+              "end": 184,
               "kind": "line_range",
-              "start": 149
+              "start": 150
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "f8539861d43158f3b4eb9f0be9cd5e950fef2d98",
+            "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
             "content": "sha256:970f000f9538738a71d9798bbe4e298ae76b3ba189cdb226bda54ceac12cb5c3",
             "locator": {
-              "end": 183,
+              "end": 184,
               "kind": "line_range",
-              "start": 149
+              "start": 150
             }
           },
           "kind": "code"
@@ -299,36 +318,12 @@
       ]
     },
     "68": {
-      "note": "Reload workers declare their own role and bind archive-aware services.\n\nAnchor: \"def _dev_app():\"",
+      "note": "Reload workers declare their own role and bind archive-aware services.",
       "targets": [
         {
           "anchor": {
-            "blob": "f8539861d43158f3b4eb9f0be9cd5e950fef2d98",
-            "content": "sha256:95dbc1949c157a4444028c5488aebb0d40acbad37773f3bf3022ea859552c58d",
-            "locator": {
-              "end": 729,
-              "kind": "line_range",
-              "start": 695
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "f8539861d43158f3b4eb9f0be9cd5e950fef2d98",
-            "content": "sha256:95dbc1949c157a4444028c5488aebb0d40acbad37773f3bf3022ea859552c58d",
-            "locator": {
-              "end": 729,
-              "kind": "line_range",
-              "start": 695
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "f8539861d43158f3b4eb9f0be9cd5e950fef2d98",
-            "content": "sha256:95dbc1949c157a4444028c5488aebb0d40acbad37773f3bf3022ea859552c58d",
+            "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
+            "content": "sha256:b75cc646f53bc1b2b24ca8a4f0ac2e42fb2a9c2dae2b3ca4de3906703f4fe627",
             "locator": {
               "end": 729,
               "kind": "line_range",
@@ -344,7 +339,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f8539861d43158f3b4eb9f0be9cd5e950fef2d98",
+            "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
             "content": "sha256:b9a6cc9215f7f9530085fb0b484040ee81cd65026bb45ee98b2aba277cb3a97e",
             "locator": {
               "kind": "symbol",
@@ -355,12 +350,12 @@
         },
         {
           "anchor": {
-            "blob": "f8539861d43158f3b4eb9f0be9cd5e950fef2d98",
+            "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
             "content": "sha256:35d482a97592d2b20a25f6bf7030845c233a4234aa54091fc2bbd68427eac336",
             "locator": {
-              "end": 854,
+              "end": 865,
               "kind": "line_range",
-              "start": 833
+              "start": 844
             }
           },
           "kind": "code"
@@ -372,36 +367,36 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f8539861d43158f3b4eb9f0be9cd5e950fef2d98",
+            "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
             "content": "sha256:eb6f401953d49f14f1c50c66561b40696f88a73c9a7dbf83581a4eef68dce241",
             "locator": {
-              "end": 892,
+              "end": 903,
               "kind": "line_range",
-              "start": 869
+              "start": 880
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "f8539861d43158f3b4eb9f0be9cd5e950fef2d98",
+            "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
             "content": "sha256:eb6f401953d49f14f1c50c66561b40696f88a73c9a7dbf83581a4eef68dce241",
             "locator": {
-              "end": 892,
+              "end": 903,
               "kind": "line_range",
-              "start": 869
+              "start": 880
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "f8539861d43158f3b4eb9f0be9cd5e950fef2d98",
+            "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
             "content": "sha256:eb6f401953d49f14f1c50c66561b40696f88a73c9a7dbf83581a4eef68dce241",
             "locator": {
-              "end": 892,
+              "end": 903,
               "kind": "line_range",
-              "start": 869
+              "start": 880
             }
           },
           "kind": "code"
@@ -413,7 +408,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f8539861d43158f3b4eb9f0be9cd5e950fef2d98",
+            "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
             "content": "sha256:f31095c7cabe1708f5e51a6406950dea50fd8f1d223da054b022c3e17b7c2ff9",
             "locator": {
               "kind": "symbol",
@@ -425,28 +420,28 @@
       ]
     },
     "72": {
-      "note": "The composition root wires PaseoExplainerHost, application ports and the master contract locator into serving. _master_contract uses the declared master series contract or existing canonical folder contract; no other line is borrowed. Anchor: `PaseoExplainerHost`",
+      "note": "The composition root binds the process agent host with `bind_host_port(PaseoHost)` and wires the `host_port()` explainer adapter, application ports and the master contract locator into serving. Anchor: `bind_host_port`\n\nAnchor: `bind_host_port`",
       "targets": [
         {
           "anchor": {
-            "blob": "f8539861d43158f3b4eb9f0be9cd5e950fef2d98",
-            "content": "sha256:0dd9b6ea64b223ed566e5378a99de293846851d0bb4951bc8a9bd07f851686e9",
+            "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
+            "content": "sha256:873e8bc849c9e3955dcd659020e097a02fa74ec8f765c6581697b241ab4ae611",
             "locator": {
-              "end": 449,
+              "end": 730,
               "kind": "line_range",
-              "start": 421
+              "start": 718
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "f8539861d43158f3b4eb9f0be9cd5e950fef2d98",
-            "content": "sha256:1bfea932bcfc74e5228473164f0d9dedb12faad2618245cd73b293a21cb69c57",
+            "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
+            "content": "sha256:e3a636dd28a57c95e78e2c65b8cc6137f62804c10176e03f16fba360cbed31a7",
             "locator": {
-              "end": 692,
+              "end": 435,
               "kind": "line_range",
-              "start": 665
+              "start": 421
             }
           },
           "kind": "code"
@@ -454,15 +449,14 @@
       ]
     },
     "73": {
-      "note": "The daemon, status and stop commands delegate to the dashboard daemon adapter with this module's host observe and host start.",
+      "note": "The daemon, status and stop commands delegate to the dashboard daemon adapter with this module's host observe and host start.\n\nAnchor: `_run_daemon_command`",
       "targets": [
         {
           "anchor": {
-            "blob": "f8539861d43158f3b4eb9f0be9cd5e950fef2d98",
-            "content": "sha256:16fc0e5557a56ebf9df5afb00a6cd1ff3bb2e7106fc8525c078c2a82924eb9a6",
+            "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
+            "content": "sha256:255dfa4725767fd739c4f1ed4ec5c03e4b102fc8dd78f0a06e62d78e5c5a99c2",
             "locator": {
-              "kind": "symbol",
-              "name": "_run_daemon_command"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -474,24 +468,20 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f8539861d43158f3b4eb9f0be9cd5e950fef2d98",
-            "content": "sha256:72e56f6146ce23d89ba451a93352c77b310cc6ae148cec638199c9cd7c02d2d7",
+            "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
+            "content": "sha256:255dfa4725767fd739c4f1ed4ec5c03e4b102fc8dd78f0a06e62d78e5c5a99c2",
             "locator": {
-              "end": 434,
-              "kind": "line_range",
-              "start": 421
+              "kind": "file"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "d6c1e1c987e94ba2e07c90e56183a129fc848e18",
-            "content": "sha256:83f42d82625703e578cbf9881a31615fd0dd3ae3455b027116e1e200c31134a5",
+            "blob": "69ea0bde5e999474770d3f140a2db859c7bfcfb6",
+            "content": "sha256:45c398f0a31c06b04d04e6cb5121c1010bda690dcfeac91d7bcc9ea6f347ed63",
             "locator": {
-              "end": 282,
-              "kind": "line_range",
-              "start": 248
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/cli/role_registry_recovery.py"
           },
@@ -504,7 +494,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f8539861d43158f3b4eb9f0be9cd5e950fef2d98",
+            "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
             "content": "sha256:546ea7474b3aabc5a306b727cd920bae7cbb8ade50f3933383bb467317127e93",
             "locator": {
               "kind": "symbol",
@@ -515,7 +505,7 @@
         },
         {
           "anchor": {
-            "blob": "f8539861d43158f3b4eb9f0be9cd5e950fef2d98",
+            "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
             "content": "sha256:a7f0444539d054ffe7a5df3ba0979aaf81a45d9fec197dbc5b75e66166a50c65",
             "locator": {
               "kind": "symbol",
@@ -526,7 +516,7 @@
         },
         {
           "anchor": {
-            "blob": "f8539861d43158f3b4eb9f0be9cd5e950fef2d98",
+            "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
             "content": "sha256:68c39032936acb084a7f7726584ae2c3e17bfd05ae0ded5595a3d98cefc55f4d",
             "locator": {
               "kind": "symbol",

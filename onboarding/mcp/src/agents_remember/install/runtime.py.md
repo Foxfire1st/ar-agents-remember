@@ -189,7 +189,6 @@ fields the entry point reads cannot drift apart.
 
 
 
-- The MCP application entry point forwards one typed request to the installer. [1]
 
 
 
@@ -208,11 +207,9 @@ fields the entry point reads cannot drift apart.
 
 `install_runtime_from_config` returns the earlier service result only; the host part is composed by the application entry `run_runtime_install`, which adds `result["host"]` and the `ok` conjunction after this function returns, then the dashboard ensure (a plan on a dry run) as `result["dashboard"]` when a dashboard answers on its port, and the running-server inventory as `result["runningServers"]`. This function's result has no host, dashboard or server field.
 
-- The application entry that composes the host step onto the lower service result. [11]
 
 
 
-- The application entry adds the dashboard ensure and the running-server inventory to the install result. Anchor: `server_inventory(config)` [21]
 
 
 
@@ -234,3 +231,7 @@ fields the entry point reads cannot drift apart.
 
 
 - The install pass that writes the scaffold and no skill tree. [18]
+
+- The MCP application entry point forwards one typed request to the installer. [1]
+- The application entry that composes the host step onto the lower service result. [11]
+- The application entry adds the dashboard ensure and the running-server inventory to the install result. Anchor: `server_inventory(config)` [21]

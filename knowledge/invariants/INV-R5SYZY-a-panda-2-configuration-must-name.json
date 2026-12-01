@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "prevents_costly_mistake"
+    ],
+    "justification": "The failure is silent: without the two presets Panda 2 keeps the built-in utilities and drops every preset condition and token, so `_hover`, `_focusVisible`, `_disabled` and `_selected` blocks emit no CSS and the compiled stylesheet looks valid while the interactive states are missing."
+  },
+  "applicability": "Every Panda code generation for the dashboard: the `codegen`, `prepare` and `build` npm scripts and any direct `panda codegen` run.",
+  "conditions": [
+    "`dashboard/panda.config.ts` names `@pandacss/preset-base` and `@pandacss/preset-panda` in `presets`."
+  ],
+  "exclusions": [
+    "The token and condition values the presets supply; this rule requires that the presets load, not that a value keeps one spelling."
+  ],
+  "id": "INV-R5SYZY",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "261125-DEP-L15 worker report, Events E2/E3: without the key `npx panda cssgen` reported 74 `unknown_condition` warnings, and `_hover` alone lost 59 rules; with the presets named, 0 unknown-condition warnings. 1,636 selectors on each side of the v1/v2 comparison."
+      ],
+      "path": "261125-DEP-L15-curator-ac8926a9"
+    },
+    "handoffEntry": "DEP-R14@v1 §Scope and required work / presets",
+    "leaf": "261125-DEP-L15",
+    "task": "261125-DEP"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "A Panda 2 configuration must name its preset packages explicitly: a config that names none keeps the compiler's built-in utilities but loses every preset condition and token, so _hover, _focusVisible, _disabled, _selected and the rest silently emit no CSS.",
+  "supersedes": [],
+  "title": "Panda 2 codegen names both presets explicitly",
+  "writer": {
+    "at": "2026-11-30T11:57:21+01:00",
+    "by": "agent",
+    "effort": "unknown",
+    "harness": "hermes",
+    "leaf": "261125-DEP-L15",
+    "model": "deepseek:deepseek-flash",
+    "role": "curator",
+    "seat": "ac8926a9-61dd-491b-9b6d-d2b1b55b84c2",
+    "task": "261125-DEP",
+    "unknown": {
+      "effort": "the launch receipt does not hold the effort"
+    }
+  }
+}

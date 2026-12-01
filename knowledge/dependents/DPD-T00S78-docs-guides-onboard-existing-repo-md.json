@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "a449006453aa3f03806efc553240200f6daa7482",
-    "commit": "757ddbffc0020237d662492f47e4986585e8667f",
+    "codeTree": "5391f9b7919d310ac72fba1eba397f48f28600eb",
+    "commit": "7d7c27e1f8d01a77d990fccc828acdcd566d4247",
     "role": "curator",
-    "statement": "Audited docs/guides/onboard-existing-repo.md at this leaf's candidate: the onboarding guide now starts Bootstrap from the dashboard launcher.",
-    "task": "261130-FEA-L1",
+    "statement": "Audited docs/guides/onboard-existing-repo.md at the L12+L25 final candidate (code 5391f9b7 on 7d7c27e1): the changed content still supports its five onboarding steps, and its links stay on the same paths.",
+    "task": "261125-DEP-L25",
     "uncommitted": true
   },
   "document": "docs/guides/onboard-existing-repo.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 7,
+  "revision": 8,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -46,7 +46,7 @@
       "path": "system/defaults/examples/memory-repo/settings.json"
     },
     {
-      "blob": "9125b43d7f08f23eb26bcfe0b5cf989ea3592615",
+      "blob": "e551a012cf52c6e0d40aec9fd3069d59a6c345ef",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_first_run.py"
     },
@@ -67,15 +67,15 @@
     }
   ],
   "writer": {
-    "at": "2026-11-30T22:26:17+01:00",
+    "at": "2026-12-01T07:36:16+01:00",
     "by": "agent",
     "effort": "unknown",
     "harness": "hermes",
-    "leaf": "261130-FEA-L1",
+    "leaf": "261125-DEP-L25",
     "model": "opencode-go:deepseek-v4.1-flash",
     "role": "curator",
-    "seat": "8c1ee8a0-1fa7-4633-828d-c6d390c9b28e",
-    "task": "261130-FEA",
+    "seat": "92b24fa5-3153-47f7-904a-ebdace35d027",
+    "task": "261125-DEP",
     "unknown": {
       "effort": "the launch receipt does not hold the effort"
     }

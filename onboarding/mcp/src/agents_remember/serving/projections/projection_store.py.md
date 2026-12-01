@@ -133,14 +133,11 @@ The recurring projection path uses projected status plus the latest landing snap
 - project_and_write drives the pure project_workspace assembler with retained structural and analytical inputs, including the task-entry join the input reader built for the pass. The assembler enriches enclosure actions, takes that join (it builds native task entries from task sources, host activity and the pass clock only when a caller supplies none), and returns their tasks/counts and unbound enclosures alongside retained attention/Engine Room analytics and metrics. Provider refresh and provider display inputs are absent. The pure enclosure-action helpers still gate integrate/cleanup by durable closeout/integration/cleanup facts; there is no project_lifecycle fold. [3]
 
 
-- The worker-owned state refreshes task inputs. [4]
-- The worker-owned state refreshes engine facts. [5]
 
 - The worker-owned state refreshes progress inputs. [6]
 
 
 
-- The input-state pass refreshes tasks, host activity, active enclosure engine facts, drift, start progress and workspace observations, then returns retained projection inputs; it performs no provider display-state refresh. [12]
 
 
 
@@ -169,16 +166,13 @@ The reducer and atomic-write boundary are unchanged; input acquisition and recla
 the state object. `state.read(...)` is called with a `ProjectionReaders(repo_surfaces=_gather_repo_surfaces_cached, landing_state=tick.landing_state)` and a
 `RefreshPass(now=moment, refresh=refresh or ProjectionRefresh.full())`.
 
-- Input acquisition and reclamation belong to the worker-owned state. [7]
 
-- The complete acquired input bundle is represented by `ProjectionInputs`. [8]
 
 Retired at the fifth freeze d59c3493: mcp/src/agents_remember/serving/projections/projection_inputs.py:161-298 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit 7bf564a663bb61f12844dee39538dd09a1633cdb. Retired means the anchor no longer stands, not that the cited subject was deleted [8]
 - `project_and_write` invokes the input state rather than owning those reads itself. [9]
 - On task-structure or drift invalidation, ProjectionInputState._refresh_drift passes its retained contracts and an actionable-drift observation to pruning before reading analytical snapshots. Pruning deletes valid branch-orphaned snapshots only with complete native branch/contract/snapshot proof; failure of that proof retains snapshots. A deleted checkout/worktree alone does not prove its branch is gone, and a valid changed occurrence remains visible even when a sibling read is incomplete. [10]
 
 
-- The shared contract snapshot is retained across unaffected ticks, built for full task refresh and updated for directed task refresh.  Anchor: "_contract_snapshot_cache = ContractSnapshotCache()"; "def build(self"; "contract_cache=_contract_snapshot_cache"; "self._contract_cache.build(" [11]
 
 
 ## 260928-MIK-L177 One Stable Dump Per Tick
@@ -192,3 +186,10 @@ that set it and is not part of the state a tick starts from; a tick that did not
 ## Retirements
 
 - Retired at the fifth freeze d59c3493: mcp/src/agents_remember/serving/projections/projection_inputs.py:161-298 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit 7bf564a663bb61f12844dee39538dd09a1633cdb. Retired means the anchor no longer stands, not that the cited subject was deleted.
+
+- The worker-owned state refreshes task inputs. [4]
+- The worker-owned state refreshes engine facts. [5]
+- Input acquisition and reclamation belong to the worker-owned state. [7]
+- The complete acquired input bundle is represented by `ProjectionInputs`. [8]
+- The shared contract snapshot is retained across unaffected ticks, built for full task refresh and updated for directed task refresh.  Anchor: "_contract_snapshot_cache = ContractSnapshotCache()"; "def build(self"; "contract_cache=_contract_snapshot_cache"; "self._contract_cache.build(" [11]
+- The input-state pass refreshes tasks, host activity, active enclosure engine facts, drift, start progress and workspace observations, then returns retained projection inputs; it performs no provider display-state refresh. [12]

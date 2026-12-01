@@ -34,6 +34,36 @@
         }
       ]
     },
+    "13": {
+      "note": "The shipped profile's selector configuration digest equals the ownership authority's computed digest.\n\nAnchor: `test_shipped_profile_selector_digest_matches_its_ownership_authority`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "01fc8d38f37fc631d529b7add375e95d9e64f8ff",
+            "content": "sha256:26016957affa1f7077c8314c508e3f5358c2fb316868ac98dff5bc089a5fb228",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "14": {
+      "note": "The targeted selection omits full-tree layering while the full selection keeps it in Gate 1.\n\nAnchor: `test_targeted_selection_omits_full_tree_layering_but_full_keeps_it`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "01fc8d38f37fc631d529b7add375e95d9e64f8ff",
+            "content": "sha256:26016957affa1f7077c8314c508e3f5358c2fb316868ac98dff5bc089a5fb228",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
     "2": {
       "note": "Profile edit changes profile and plan identity",
       "targets": [

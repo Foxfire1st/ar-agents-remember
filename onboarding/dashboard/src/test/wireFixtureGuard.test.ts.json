@@ -3,94 +3,29 @@
   "proves": [],
   "realizes": [],
   "references": {
-    "1": {
-      "note": "The framing and three responsibilities the mechanism cannot supply itself.\n\nAnchor: \"a test whose fixture is authored by the consumer cannot detect producer drift\"",
+    "26": {
+      "note": "The framing and three responsibilities the mechanism cannot supply itself.",
       "targets": [
         {
           "anchor": {
-            "blob": "4bd2e520db6c10ea7f07bb462e719d7067dad9b9",
-            "content": "sha256:16053c92f8380b4ed0cb75c194d15173264a16112e1284269646e1f9a3fd12ab",
+            "blob": "6d7d48927cec4c9acf3442022a1cf1ba57698b09",
+            "content": "sha256:fa902fa5282152a1609b43911365efc4dd1d180e4203c6bf462e88b24cc2f457",
             "locator": {
-              "end": 18,
+              "end": 24,
               "kind": "line_range",
-              "start": 18
+              "start": 7
             }
           },
           "kind": "test"
         }
       ]
     },
-    "10": {
-      "note": "The five-rule mechanism and discovered vocabulary.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "96f3e45719d2bb6f9ddbcf020c9a2a362fbd4c5e",
-            "content": "sha256:7af3dc70814d534f52c9a90d99ad84b3480187fb178b7432c1dad589e1bb8f2f",
-            "locator": {
-              "kind": "symbol",
-              "name": "wireTypeNames"
-            },
-            "path": "dashboard/src/test/wireFixtureGuard.ts"
-          },
-          "kind": "test"
-        }
-      ]
-    },
-    "11": {
-      "note": "The guard's documented uncovered-evasions section names `ElementAccessExpression`.\n\nAnchor: \"WHAT THIS DOES NOT COVER\"; \"ElementAccessExpression\"",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "96f3e45719d2bb6f9ddbcf020c9a2a362fbd4c5e",
-            "content": "sha256:af994e03936b14b21ced4609ea8f1d7b5177460e2a2b5c2d7632bd27104efcae",
-            "locator": {
-              "end": 39,
-              "kind": "line_range",
-              "start": 39
-            },
-            "path": "dashboard/src/test/wireFixtureGuard.ts"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "96f3e45719d2bb6f9ddbcf020c9a2a362fbd4c5e",
-            "content": "sha256:07e91ef16eef0599513f71f3de2a9e14340d6650bcec40fb235f84b748980133",
-            "locator": {
-              "end": 44,
-              "kind": "line_range",
-              "start": 44
-            },
-            "path": "dashboard/src/test/wireFixtureGuard.ts"
-          },
-          "kind": "test"
-        }
-      ]
-    },
-    "15": {
-      "note": "The sanctioned narrowing the registry names.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "390e10afba18e0b24c3be759f12f90011179665f",
-            "content": "sha256:12df43ff00e9127957d3b1b6424e4bd3dd39c9d43b08489a2906d08c6dee0cf7",
-            "locator": {
-              "kind": "symbol",
-              "name": "asServedProjection"
-            },
-            "path": "dashboard/src/test/servedProjection.ts"
-          },
-          "kind": "test"
-        }
-      ]
-    },
-    "2": {
+    "27": {
       "note": "The sanctioned-site registry separates retained decode sites, fixture narrowing, and compiler suppression.",
       "targets": [
         {
           "anchor": {
-            "blob": "4bd2e520db6c10ea7f07bb462e719d7067dad9b9",
+            "blob": "6d7d48927cec4c9acf3442022a1cf1ba57698b09",
             "content": "sha256:da3c912f898893b9be554792bc94473ac9d2ce5842bd9f64fe2bdca1d27f6310",
             "locator": {
               "kind": "symbol",
@@ -101,123 +36,64 @@
         }
       ]
     },
-    "21": {
-      "note": "The contract test suppresses the carried `refusedPolarity` property.\n\nAnchor: \"edge.refusedPolarity\"",
+    "28": {
+      "note": "The real-tree sweep opens one session from the dashboard root.\n\nAnchor: `openCompilerProgram`",
       "targets": [
         {
           "anchor": {
-            "blob": "70c4ec5dff6a0da6b4550d848c1983dd7fdadda0",
-            "content": "sha256:cc552e64d9835d5841f2d0a4c809bb4ae532b93f7c7b46d16da823968bb51597",
+            "blob": "6d7d48927cec4c9acf3442022a1cf1ba57698b09",
+            "content": "sha256:ab1d3fe630d5049a8eea579b50eb2fe43498a669b964497b7644081c8f84c9e0",
             "locator": {
-              "end": 634,
+              "end": 95,
               "kind": "line_range",
-              "start": 634
-            },
-            "path": "dashboard/src/test/contract.test.ts"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "70c4ec5dff6a0da6b4550d848c1983dd7fdadda0",
-            "content": "sha256:cc552e64d9835d5841f2d0a4c809bb4ae532b93f7c7b46d16da823968bb51597",
-            "locator": {
-              "end": 634,
-              "kind": "line_range",
-              "start": 634
-            },
-            "path": "dashboard/src/test/contract.test.ts"
-          },
-          "kind": "test"
-        }
-      ]
-    },
-    "25": {
-      "note": "The sweep is built from the in-repo dashboard root and scanned source files; nothing outside this repository is read.\n\nAnchor: `dashboardRoot`, `dashboardSourceFiles`",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "96f3e45719d2bb6f9ddbcf020c9a2a362fbd4c5e",
-            "content": "sha256:d93f1e46d9474e2664d0ff74b0cd8982658c23e4b6c794c373db50f8e00d44ab",
-            "locator": {
-              "kind": "symbol",
-              "name": "dashboardRoot"
-            },
-            "path": "dashboard/src/test/wireFixtureGuard.ts"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "96f3e45719d2bb6f9ddbcf020c9a2a362fbd4c5e",
-            "content": "sha256:fae2416913e7169a85f6166b5a097c5c51fb2b77965bd4adc3a6e7f794ca1943",
-            "locator": {
-              "kind": "symbol",
-              "name": "dashboardSourceFiles"
-            },
-            "path": "dashboard/src/test/wireFixtureGuard.ts"
-          },
-          "kind": "test"
-        }
-      ]
-    },
-    "3": {
-      "note": "The real-tree sweep derives its discovered vocabulary with `wireTypeNames(program, ROOT)`.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "4bd2e520db6c10ea7f07bb462e719d7067dad9b9",
-            "content": "sha256:f361358cf34b5ea79891cef1a9371928a9d955207dce0d01815b4830b1cfbc81",
-            "locator": {
-              "kind": "symbol",
-              "name": "vocabulary"
+              "start": 94
             }
           },
           "kind": "test"
         }
       ]
     },
-    "4": {
+    "29": {
       "note": "The vacuity suite's fixture-surface checks.",
       "targets": [
         {
           "anchor": {
-            "blob": "4bd2e520db6c10ea7f07bb462e719d7067dad9b9",
-            "content": "sha256:f9d2c04d8392b75bf6b6fd975b013471d78da87a660d55826b32d97958317314",
+            "blob": "6d7d48927cec4c9acf3442022a1cf1ba57698b09",
+            "content": "sha256:61ada77d62b0862578b8c2bee8409256ab190769f2d1e0c466bf1798047e93a9",
             "locator": {
-              "end": 259,
+              "end": 48,
               "kind": "line_range",
-              "start": 250
+              "start": 45
             }
           },
           "kind": "test"
         }
       ]
     },
-    "5": {
+    "30": {
       "note": "The reconciliation over the real tree.",
       "targets": [
         {
           "anchor": {
-            "blob": "4bd2e520db6c10ea7f07bb462e719d7067dad9b9",
-            "content": "sha256:c027e994d18fbf901b4c6318faf3a5a32bdf47ae3b0b0b4e89b2d3c8962d3573",
+            "blob": "6d7d48927cec4c9acf3442022a1cf1ba57698b09",
+            "content": "sha256:ca771fcd7e3625cd433e2e78f5639780f4072e4d5d055d6f30e1b51350b662b8",
             "locator": {
-              "end": 284,
+              "end": 165,
               "kind": "line_range",
-              "start": 262
+              "start": 155
             }
           },
           "kind": "test"
         }
       ]
     },
-    "6": {
-      "note": "The virtual planted modules and honest forms.\n\nAnchor: `PLANTED_FILES`, `Source`: `dashboard/src/test/wireFixtureGuard.test.ts:192-316`",
+    "31": {
+      "note": "The virtual planted modules and honest forms.",
       "targets": [
         {
           "anchor": {
-            "blob": "4bd2e520db6c10ea7f07bb462e719d7067dad9b9",
-            "content": "sha256:41da5f7ac574d5946583e4bf34265193f59dc4aef5c99c3569a656dd3ba34e26",
+            "blob": "6d7d48927cec4c9acf3442022a1cf1ba57698b09",
+            "content": "sha256:bd3eb057190ded48fe8170f42f3c654cbdb059488159011c85d7421f974da16d",
             "locator": {
               "kind": "symbol",
               "name": "PLANTED_FILES"
@@ -227,52 +103,103 @@
         }
       ]
     },
-    "7": {
+    "32": {
       "note": "Each rule shown biting, including cross-module and unresolved-name cases.",
       "targets": [
         {
           "anchor": {
-            "blob": "4bd2e520db6c10ea7f07bb462e719d7067dad9b9",
-            "content": "sha256:c90d73b850c625a1dab0eac5cee0a7b93f9d1707dc4d8fa86fbf88f2b1176ac2",
+            "blob": "6d7d48927cec4c9acf3442022a1cf1ba57698b09",
+            "content": "sha256:b2d883751e57e30fd5aea9a8f6121bf2f5d72c2728949ace749308e97196f2eb",
             "locator": {
-              "end": 443,
+              "end": 470,
               "kind": "line_range",
-              "start": 331
+              "start": 400
             }
           },
           "kind": "test"
         }
       ]
     },
-    "8": {
+    "33": {
       "note": "Zero findings on the honest forms.",
       "targets": [
         {
           "anchor": {
-            "blob": "4bd2e520db6c10ea7f07bb462e719d7067dad9b9",
+            "blob": "6d7d48927cec4c9acf3442022a1cf1ba57698b09",
             "content": "sha256:5124f65ebaeeab7af633cb70837a72d4c6a38867de241718eaf7c5e73f2d92bb",
             "locator": {
-              "end": 452,
+              "end": 470,
               "kind": "line_range",
-              "start": 445
+              "start": 463
             }
           },
           "kind": "test"
         }
       ]
     },
-    "9": {
+    "34": {
       "note": "The registry reconciliation unit cases.",
       "targets": [
         {
           "anchor": {
-            "blob": "4bd2e520db6c10ea7f07bb462e719d7067dad9b9",
+            "blob": "6d7d48927cec4c9acf3442022a1cf1ba57698b09",
             "content": "sha256:b69b3a519a95ce49481e35e962d28f88755bcf61d2967e9e047fc7fd20572d09",
             "locator": {
-              "end": 485,
+              "end": 524,
               "kind": "line_range",
-              "start": 454
+              "start": 493
             }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "35": {
+      "note": "The five-rule mechanism and discovered vocabulary.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8c7fdcd4a86228219ba86e14bb16588b3149b02e",
+            "content": "sha256:2627a14c25a7512320796660223a17e8ef9d324518ee5a300391cc677a4df5e8",
+            "locator": {
+              "kind": "symbol",
+              "name": "collectWireFixtureFindings"
+            },
+            "path": "dashboard/src/test/wireFixtureGuard.ts"
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "36": {
+      "note": "The guard's documented uncovered-evasions section names `ElementAccessExpression`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8c7fdcd4a86228219ba86e14bb16588b3149b02e",
+            "content": "sha256:6c2e899f1dd1401fd8d98acd9d42c9ff2532d156649cb393c9c979640c54ed9c",
+            "locator": {
+              "end": 38,
+              "kind": "line_range",
+              "start": 1
+            },
+            "path": "dashboard/src/test/wireFixtureGuard.ts"
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "37": {
+      "note": "The contract test suppresses the carried `refusedPolarity` property.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "70c4ec5dff6a0da6b4550d848c1983dd7fdadda0",
+            "content": "sha256:0bc84534473db82ee7163fb18199f28056ea308a9dd771a22ef7e28d4e64d416",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/src/test/contract.test.ts"
           },
           "kind": "test"
         }

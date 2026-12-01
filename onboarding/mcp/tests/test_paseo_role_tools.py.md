@@ -66,3 +66,4 @@ the CLI helpers directly, and use `paseo_role_tools_test_support` for the bridge
 - The controlled fixture patches the actual bridge, caller, recipient, held-store and retirement owners after extraction. The registry exposes role_start, role_start_set, user_settings_init and role_message; an unbound caller is refused before any selection is checked. [3]
 - A native binding refusal carries no redundant operation envelope. [4]
 - The role answer stays concise while a real `tool_call_context` supplies the dispatch log for detailed controls. [5]
+- The create observer sees the role, task and report registration under the dispatch lock before the host creates the agent. [6]

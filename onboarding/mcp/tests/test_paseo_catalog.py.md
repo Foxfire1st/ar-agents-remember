@@ -47,7 +47,4 @@ the bridge replies it needs, so no case reads another's saved catalog store.
 - The options route, fresh per-operation questions, saved and unknown catalog parts, refused defaults, distinct
   route errors, launch validation and service-tier handling are all asserted in this file. [1]
 
-
-
-
 - Route cases cover fresh metadata, selected-model reads, saved and unknown offerings, and launch validation. [1]

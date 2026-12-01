@@ -1,0 +1,92 @@
+{
+  "path": "mcp/tests/test_tokens.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "The approximate counter names itself inexact and counts compact JSON by the character formula.\n\nAnchor: `ApproximateTokenCounter`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3bbd32555033aaa72e7e0dab04422dd1dcc04762",
+            "content": "sha256:1aa0c2854576848da95bb16a259843f1394a11ad496b2f09453050317ab125ce",
+            "locator": {
+              "end": 45,
+              "kind": "line_range",
+              "start": 38
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "The default counter is the exact `o200k_base` encoding.\n\nAnchor: `DEFAULT_TOKEN_COUNTER`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3bbd32555033aaa72e7e0dab04422dd1dcc04762",
+            "content": "sha256:d5d01091eddff165412a2a98727b695288c11ef80cf43cc69a826d5f4b6f87cf",
+            "locator": {
+              "end": 51,
+              "kind": "line_range",
+              "start": 48
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "Finalizing stamps the tokenizer, the exactness flag and a positive count that equals the counter's own recount.\n\nAnchor: `finalize_payload_tokens`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3bbd32555033aaa72e7e0dab04422dd1dcc04762",
+            "content": "sha256:30c9f5ac27c11dde6457b399c5e0159bcd4a1d2dc9610644246d39dd4b393154",
+            "locator": {
+              "end": 62,
+              "kind": "line_range",
+              "start": 54
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "The approximate counter finalizes to the same fixpoint recount.\n\nAnchor: `finalize_payload_tokens`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3bbd32555033aaa72e7e0dab04422dd1dcc04762",
+            "content": "sha256:e0022d4b49971d345238fbb53c5c8724cd27b15c4041f08ef01bdd1b5b081207",
+            "locator": {
+              "end": 72,
+              "kind": "line_range",
+              "start": 65
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "5": {
+      "note": "A serialized modeled response carries the tokenizer name and the default counter's count.\n\nAnchor: `response_payload`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3bbd32555033aaa72e7e0dab04422dd1dcc04762",
+            "content": "sha256:5885a72bb01114bc3d0c5974791ec4e7a50684fca29e54acccd3b5edb4f6cc15",
+            "locator": {
+              "end": 83,
+              "kind": "line_range",
+              "start": 75
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

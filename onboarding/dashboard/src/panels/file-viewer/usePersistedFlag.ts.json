@@ -26,12 +26,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "28cb6dd831efd6bab220c0265ac517df832899ae",
+            "blob": "8b6b47333c3cd9eee3d775cc310cd98e399bde6b",
             "content": "sha256:8b8223bef67cbeeb2deb490495c6d66f27fad4019cd17b265db0d226a6b40a87",
             "locator": {
-              "end": 596,
+              "end": 610,
               "kind": "line_range",
-              "start": 596
+              "start": 610
             },
             "path": "dashboard/src/panels/file-viewer/FileViewer.tsx"
           },
@@ -39,12 +39,12 @@
         },
         {
           "anchor": {
-            "blob": "28cb6dd831efd6bab220c0265ac517df832899ae",
+            "blob": "8b6b47333c3cd9eee3d775cc310cd98e399bde6b",
             "content": "sha256:8038d0417e1dadb39414e388a2c9ccf78e928203408737ee7ece5033c8728c58",
             "locator": {
-              "end": 528,
+              "end": 534,
               "kind": "line_range",
-              "start": 523
+              "start": 529
             },
             "path": "dashboard/src/panels/file-viewer/FileViewer.tsx"
           },
@@ -52,12 +52,12 @@
         },
         {
           "anchor": {
-            "blob": "28cb6dd831efd6bab220c0265ac517df832899ae",
+            "blob": "8b6b47333c3cd9eee3d775cc310cd98e399bde6b",
             "content": "sha256:260b13f7d916e7f66e0dfec118c68279209f12a05d120f4d433014b831aebdd8",
             "locator": {
-              "end": 598,
+              "end": 612,
               "kind": "line_range",
-              "start": 593
+              "start": 607
             },
             "path": "dashboard/src/panels/file-viewer/FileViewer.tsx"
           },

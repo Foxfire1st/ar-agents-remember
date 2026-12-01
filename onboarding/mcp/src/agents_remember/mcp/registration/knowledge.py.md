@@ -131,7 +131,6 @@ No configured domain documentation could be checked.
 
 
 
-- The statement of what the runtime configuration supplies to this family — the workspace root a read falls back to as a **default repository**, never half of a resolution pair, and the coordination root under which a converted memory tree's derived index is cached — and the configuration type whose `workspace_root` is the first value. [10]
 
 
 
@@ -186,3 +185,5 @@ No meaningful cross-repo references found.
 - The registration keeps all eleven views (including `consolidation_proposal` with `masterId`), auto-paired code-tree arguments, `recordId`/`recordIds`, and both writer commands within the 500-character raw description ceiling (476 characters). [23]
 
 - The read response carries its projected view. The diff response names the report for changed files. The integrity response carries validation and the persisted worklist when the caller names a leaf. [20]
+
+- The statement of what the runtime configuration supplies to this family — the workspace root a read falls back to as a **default repository**, never half of a resolution pair, and the coordination root under which a converted memory tree's derived index is cached — and the configuration type whose `workspace_root` is the first value. [10]
