@@ -286,22 +286,34 @@ Membership selects evidence without proving invocation.
 - `mcp/tests/test_provider_limit_suppression.py` is registered once in `unit-regression` at line 473 (716 unit-regression, 871 total). [936]
 
 
+
 - The current lane catalog retains host-module and other declared populations; lists select evidence and do not establish execution. [925]
+
+
 
 
 - The current lane catalog declares test populations; no invocation or pass is implied. [926]
 
 
+
+
 - The current lane catalog retains host-module and other declared populations; lists select evidence and do not establish execution. [927]
+
+
 
 
 - The seven lane identities remain declared; this is membership, not execution. [928]
 
 
+
+
 - The four DEP-R07 type-checker defect regression modules are declared once each in unit-regression in canonical order; membership selects evidence and certifies no invocation. [933]
 
 
+
+
 - The parsed catalog declares each module path once across the seven lanes. [938]
+
 
 
 - Lane lists retain one path per module, with the worktree-environment guard `test_worktree_own_environment.py` registered in unit-regression. [941]

@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "d46421b06cd326d9b371d2f3c029771fe6b42fdf",
-    "commit": "4ab5e9732c9be9248932706713431743eedc3dce",
+    "codeTree": "acc5f98311c4f60d3f7a116c0d5455b6b56a8d6a",
+    "commit": "1c534bfcaa02b3e347d05f03e1ad98219196cef2",
     "role": "curator",
-    "statement": "Re-read docs/README.md at the final L12/L16 sync pair (code tree d46421b0 on 4ab5e973): its statements remain true after the L18-plus-L12 re-lock, profile regeneration and DEP-L5 test-side refusal repins; its stands_on links resolve at the new tree.",
-    "task": "261125-DEP-L12",
+    "statement": "Audited docs/README.md at 3.2.0 candidate tree acc5f983: the documentation index, install steps, harness pages, guides, reference, and contributor links remain accurate for 3.2.0.",
+    "task": "261125-DEP-L32",
     "uncommitted": true
   },
   "document": "docs/README.md",
@@ -17,16 +17,16 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 21,
+  "revision": 22,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "3b633f3c26957d56a13eaf1e26e6cf40f7eac483",
+      "blob": "14db55321eb23b546b23e668f79ba74553650fb1",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     },
     {
-      "blob": "f8539861d43158f3b4eb9f0be9cd5e950fef2d98",
+      "blob": "d6dd46c1975dfc1226ba23e635e51670a0e19b74",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/dashboard.py"
     },
@@ -36,7 +36,7 @@
       "path": "mcp/src/agents_remember/kernel/primitives/mcp_settings_location.py"
     },
     {
-      "blob": "08f73604be1d5983fb54570ca5a5850cbd5f5ff4",
+      "blob": "7aec14233d68aae37844e982b0e29cb3ac03b293",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_role_start.py"
     },
@@ -47,17 +47,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-01T04:24:35+01:00",
+    "at": "2026-12-01T17:36:58+01:00",
     "by": "agent",
-    "effort": "unknown",
-    "harness": "hermes",
-    "leaf": "261125-DEP-L12",
-    "model": "opencode-go:deepseek-v4.1-flash",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261125-DEP-L32",
+    "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "722396ce-78f0-4c41-b3ad-eb6299ffcd5a",
-    "task": "261125-DEP",
-    "unknown": {
-      "effort": "the launch receipt does not hold the effort"
-    }
+    "seat": "9a8b7c6d-1234-4e5f-8a9b-120117110004",
+    "task": "261125-DEP"
   }
 }

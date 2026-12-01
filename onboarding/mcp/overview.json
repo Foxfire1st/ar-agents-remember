@@ -782,22 +782,6 @@
         }
       ]
     },
-    "168": {
-      "note": "**Retained historical source account — superseded by the current route account:** The exact binary-wheel pin and the in-file reason tying it to the session build option.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "3b633f3c26957d56a13eaf1e26e6cf40f7eac483",
-            "content": "sha256:70003acce60b80beda7faad4072dd18ffe61c580d63437713bacf2bf7f2cf5b6",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/pyproject.toml"
-          },
-          "kind": "code"
-        }
-      ]
-    },
     "17": {
       "note": "**Retained historical source account — superseded by the current route account:** The reorder guard, registered on import.\n\nAnchor: `RECONSIDERATION_RULES`",
       "targets": [
@@ -4250,14 +4234,16 @@
       ]
     },
     "356": {
-      "note": "The derived knowledge index pins APSW exactly and names the build-time SQLite features its schema requires; knowledge remains text in Git.",
+      "note": "The derived knowledge index declares its SQLite binding (`apsw>=3.53.4.0,<4`) as a 3.x range and names the build-time SQLite features its schema requires; knowledge remains text in Git.",
       "targets": [
         {
           "anchor": {
-            "blob": "3b633f3c26957d56a13eaf1e26e6cf40f7eac483",
-            "content": "sha256:70003acce60b80beda7faad4072dd18ffe61c580d63437713bacf2bf7f2cf5b6",
+            "blob": "14db55321eb23b546b23e668f79ba74553650fb1",
+            "content": "sha256:3b05264c61e0963c6435de4b2d097372feb06bfc2632913c714f3d21f726fdb9",
             "locator": {
-              "kind": "file"
+              "end": 28,
+              "kind": "line_range",
+              "start": 22
             },
             "path": "mcp/pyproject.toml"
           },

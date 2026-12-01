@@ -107,7 +107,9 @@ protocol.
 
 - The `dashboard` settings key (`DashboardSettings`: autoStart, port) it consumes. [2]
 
+
 - The version comparator uses installed package metadata with the source-checkout release fallback. [4]
+
 
 
 - The endpoint carries the installed version and Python source digest. [7]

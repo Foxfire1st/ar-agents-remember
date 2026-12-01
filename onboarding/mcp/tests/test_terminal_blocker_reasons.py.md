@@ -10,7 +10,7 @@
 finalize blockage always names the component it stopped on and carries a non-empty reason, so a
 blockage an operator cannot read — and cannot tell apart from a spurious one — is impossible to emit.
 
-The cases are integration-lane members (`mcp/tests/test-evidence-lanes.toml:795`).
+The cases are integration-lane members (`mcp/tests/test-evidence-lanes.toml:852`).
 The complete lifecycle catalog declares this module as an exact consumer on **12**
 artifact rows. That dependency ownership and the ambient-role runner declaration
 are selection metadata, not execution evidence.
@@ -21,19 +21,19 @@ Abandon preview and real abandon now live in dedicated `test_abandon_removes_lef
 
 ### Logic
 
-Eight cases: three drive the whole public tools over leftover provider-runtime directories, two pin the blocker validator and `worktrees/modules/filesystem.py::remove_tree` directly, and three hold the drift-snapshot preview contract.
+Nine cases: three drive the whole public tools over leftover provider-runtime directories, two pin the blocker validator and `worktrees/modules/filesystem.py::remove_tree` directly, three hold the drift-snapshot preview contract, and one (`test_cleanup_preview_names_role_report_link_blocker`) pins symlinked role-report blocker naming on cleanup preview and apply.
 
 **The whole-tool boundary.** `_landed_leaf` (`:100-102`) uses the shared external-memory fixture to create real code and memory worktrees and commits
 and, with `publish_closeout_evidence=True`, write and reread a completed-closeout contract recording both commit IDs. `_landed_leaf_config` (`:105-116`) calls the integration application entry point with `strategy="ff-only"` and `dry_run=False` and asserts `integrated`. `_finalize` (`:125-129`) calls the finalization application entry point.
 
 - `test_cleanup_removes_leftover_provider_runtime_directory_directly` (`:132-160`): creates `<group>/provider-runtime`, runs `worktree_cleanup_tool(dry_run=True)` asserting `would-cleanup` and `directories.provider_runtime.would_remove=True` while leaving the directory on disk, then calls `_finalize` asserting `finalized`, `cleanup-completed`, directory and worktree group removed, contract `cleanup == "completed"`, and leaf document `Completed`.
 - `test_abandon_removes_leftover_provider_runtime_directory_directly` (`:163-200`): resets worktrees to source branches, creates `<group>/provider-runtime`, runs `worktree_abandon_tool(dry_run=True)` (`would-abandon`, `would_remove=True`, directory retained) and `worktree_abandon_tool(dry_run=False)` (`abandoned`, `removed=True`, directory and worktree group removed, contract `cleanup == "abandoned"`).
-- `test_an_unremovable_provider_runtime_directory_blocks_cleanup_with_its_reason` (`:203-234`): sets `chmod 0o500` on `<group>/provider-runtime`, calls `_finalize` asserting `cleanup-blocked`/`blocked`, `directories.provider_runtime.removed=False`, `reason` starting with `"permission denied"`, a blocker with `directory == "provider_runtime"` and permission-denied reason, leaf document not `Completed`, contract `cleanup == "pending"`, and directory still present.
+- `test_an_unremovable_provider_runtime_directory_blocks_cleanup_with_its_reason` (`:203-235`): sets `chmod 0o500` on `<group>/provider-runtime`, calls `_finalize` asserting `cleanup-blocked`/`blocked`, `directories.provider_runtime.removed=False`, `reason` starting with `"permission denied"`, a blocker with `directory == "provider_runtime"` and permission-denied reason, leaf document not `Completed`, contract `cleanup == "pending"`, and directory still present.
 
 **The two invariant owners directly.** These cases need no tool call.
 
-- `test_an_unnameable_blocker_reason_is_refused_at_its_own_source` (`:237-245`) asserts `_blocker({"directory": "provider_runtime"}, unnameable)` raises `RuntimeError` naming `provider_runtime` for `None`, `""`, `"   "` and `17`.
-- `test_remove_tree_answers_with_a_reason_whenever_it_reclaimed_nothing` (`:248-283`) exercises `worktrees/modules/filesystem.py::remove_tree` for `already-absent`, `dry_run=True` (`would_remove: True`), real removal (`removed: True`), and `chmod 0o500` (`removed: False`, reason starting with `"permission denied"`).
+- `test_an_unnameable_blocker_reason_is_refused_at_its_own_source` (`:238-246`) asserts `_blocker({"directory": "provider_runtime"}, unnameable)` raises `RuntimeError` naming `provider_runtime` for `None`, `""`, `"   "` and `17`.
+- `test_remove_tree_answers_with_a_reason_whenever_it_reclaimed_nothing` (`:249-284`) exercises `worktrees/modules/filesystem.py::remove_tree` for `already-absent`, `dry_run=True` (`would_remove: True`), real removal (`removed: True`), and `chmod 0o500` (`removed: False`, reason starting with `"permission denied"`).
 
 ### Conventions
 
@@ -94,7 +94,7 @@ Summary based on the earlier card account, base lines 32–105:
 
 Summary based on the earlier card account, base lines 182–186:
 
-> At the 260918-TSIP-L6 epoch, the card recorded three added drift-snapshot preview cases and growth from 361 to 480 lines. Those growth figures and that epoch’s lane coordinates are historical measurements. The current source inventory above, including its 486 lines and ten definitions, remains separate.
+> At the 260918-TSIP-L6 epoch, the card recorded three added drift-snapshot preview cases and growth from 361 to 480 lines. Those growth figures and that epoch’s lane coordinates are historical measurements. The current source inventory above remains separate.
 
 ## Evidence
 
@@ -142,18 +142,14 @@ The three whole-tool cases build disposable code and external memory Git reposit
 
 - The landing world each whole-tool case builds is a real temporary repository pair. [27]
 
-## Drift-Snapshot Preview Cases
+## Drift-Snapshot Preview And Role-Report Link Blocker Cases
 
-The module has **362 physical lines** and **eight source test definitions**. Its preview definitions are:
+The module has **393 physical lines** and **nine source test definitions**. Its drift-snapshot preview and symlinked role-report blocker definitions are:
 
-`test_a_drift_snapshot_preview_is_not_read_as_an_unreclaimed_result` (`:391-427`) drives the drift-snapshot expectation directly with `preview=True` and requires the entry to be pending rather than blocked; `test_a_real_reasonless_drift_snapshot_still_refuses_rather_than_passing_as_preview` (`:430-451`) preserves the real reasonless refusal; and `test_the_cleanup_preview_of_a_task_with_a_drift_snapshot_reports_no_blocker` (`:454-489`) drives the tool-level cleanup preview. These are static source-definition locations, not a fresh execution result.
+`test_a_drift_snapshot_preview_is_not_read_as_an_unreclaimed_result` (`:287-308`) drives the drift-snapshot expectation directly with `preview=True` and requires the entry to be pending rather than blocked; `test_a_real_reasonless_drift_snapshot_still_refuses_rather_than_passing_as_preview` (`:311-325`) preserves the real reasonless refusal; `test_the_cleanup_preview_of_a_task_with_a_drift_snapshot_reports_no_blocker` (`:328-363`) drives the tool-level cleanup preview; and `test_cleanup_preview_names_role_report_link_blocker` (`:366-393`) places a symlink inside `<worktree_group>/role-reports` pointing outside the task folder and asserts both `worktree_cleanup_tool(dry_run=True)` and `dry_run=False` return `ok=False` naming the symlink in `blockers` while leaving the symlink, code worktree, and `cleanup == "pending"` contract untouched. These are static source-definition locations, not a fresh execution result.
 
 - The integration lane selects mcp/tests/test_terminal_blocker_reasons.py. Execution evidence is recorded separately. [23]
 
 - The lane manifest declares test_terminal_blocker_reasons.py in integration. Membership selects evidence and establishes no invocation. [25]
 
-
 - Twelve exact artifact consumer lists in the lifecycle catalog name this module. The dependency-ownership reader consumes the catalog for selection. [28]
-
-
-- Twelve exact artifact consumer lists in the lifecycle catalog name this module. The dependency-ownership reader consumes the catalog for selection. [31]

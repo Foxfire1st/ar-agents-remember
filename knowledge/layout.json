@@ -742,6 +742,7 @@
       "knowledge/dependents/DPD-MQCJK4-docs-getting-started-md.json"
     ],
     "file:mcp/src/agents_remember/cli/explainer_seat_launch.py": [
+      "knowledge/dependents/DPD-K2QMWQ-docs-host-md.json",
       "knowledge/dependents/DPD-PMZ21Z-docs-guides-review-page-and-explainer-md.json"
     ],
     "file:mcp/src/agents_remember/cli/knowledge_index.py": [
@@ -779,7 +780,6 @@
     ],
     "file:mcp/src/agents_remember/cli/paseo_explainer_host.py": [
       "knowledge/dependents/DPD-7YCJ2B-docs-design-canvas-host-md.json",
-      "knowledge/dependents/DPD-K2QMWQ-docs-host-md.json",
       "knowledge/dependents/DPD-PMZ21Z-docs-guides-review-page-and-explainer-md.json"
     ],
     "file:mcp/src/agents_remember/cli/paseo_frame.py": [
@@ -806,6 +806,7 @@
       "knowledge/dependents/DPD-B540GW-docs-roles-md.json"
     ],
     "file:mcp/src/agents_remember/cli/paseo_role_registry.py": [
+      "knowledge/dependents/DPD-86HJGF-docs-architecture-md.json",
       "knowledge/dependents/DPD-B540GW-docs-roles-md.json"
     ],
     "file:mcp/src/agents_remember/cli/paseo_role_start.py": [
@@ -920,8 +921,7 @@
       "knowledge/dependents/DPD-X6G7K3-leaf-memory-tools-scope.json"
     ],
     "file:mcp/src/agents_remember/cli/role_registry_recovery.py": [
-      "knowledge/dependents/DPD-327MNX-docs-reference-runtime-layout-md.json",
-      "knowledge/dependents/DPD-86HJGF-docs-architecture-md.json"
+      "knowledge/dependents/DPD-327MNX-docs-reference-runtime-layout-md.json"
     ],
     "file:mcp/src/agents_remember/cli/role_retire.py": [
       "knowledge/dependents/DPD-10YCT2-docs-tool-details-md.json",
@@ -1700,14 +1700,14 @@
       "knowledge/dependents/DPD-B540GW-docs-roles-md.json",
       "knowledge/dependents/DPD-GHEXS9-docs-install-hermes-md.json"
     ],
-    "file:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/acp-agent.js": [
-      "knowledge/dependents/DPD-K2QMWQ-docs-host-md.json"
-    ],
-    "file:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-16/@getpaseo/server/dist/server/server/agent/providers/codex-app-server-agent.js": [
-      "knowledge/dependents/DPD-GNFCSM-docs-install-codex-md.json"
-    ],
     "file:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/protocol/dist/provider-manifest.js": [
       "knowledge/dependents/DPD-3E9E2R-docs-install-claude-code-md.json"
+    ],
+    "file:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/acp-agent.js": [
+      "knowledge/dependents/DPD-K2QMWQ-docs-host-md.json"
+    ],
+    "file:mcp/src/agents_remember/package_data/paseo_plugin/server/fixtures/paseo-0-17/@getpaseo/server/dist/server/server/agent/providers/codex-app-server-agent.js": [
+      "knowledge/dependents/DPD-GNFCSM-docs-install-codex-md.json"
     ],
     "file:mcp/src/agents_remember/package_data/paseo_plugin/server/host_activity.ts": [
       "knowledge/dependents/DPD-327MNX-docs-reference-runtime-layout-md.json",

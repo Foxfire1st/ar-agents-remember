@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "37769bf4735fae9d511425c931d76be899080a9a",
-        "content": "sha256:a9e5a6f6494328d7ccae71bf060ee488d1557ff8578092f9dae9981487fb2942",
+        "blob": "b0690ffc754996340acf060c259c430ceb8f0986",
+        "content": "sha256:e1a3468a9aabc645a9c2593d757f20e47fc88ad780fce6c00f68dd1c54b8534a",
         "locator": {
           "end": 7,
           "kind": "line_range",
@@ -22,8 +22,8 @@
     },
     {
       "anchor": {
-        "blob": "37769bf4735fae9d511425c931d76be899080a9a",
-        "content": "sha256:c3cac5a3dea814f9588ab3e04bb290c96f0a7b7edf6e75efbd40df8b45781248",
+        "blob": "b0690ffc754996340acf060c259c430ceb8f0986",
+        "content": "sha256:1d7b9c67438cd6b3cafd1f00d033b160a6ca4da6b73eaa09e76bb15f92c313e6",
         "locator": {
           "kind": "file"
         }
@@ -39,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "37769bf4735fae9d511425c931d76be899080a9a",
-        "content": "sha256:c3cac5a3dea814f9588ab3e04bb290c96f0a7b7edf6e75efbd40df8b45781248",
+        "blob": "b0690ffc754996340acf060c259c430ceb8f0986",
+        "content": "sha256:1d7b9c67438cd6b3cafd1f00d033b160a6ca4da6b73eaa09e76bb15f92c313e6",
         "locator": {
           "kind": "file"
         }
@@ -56,8 +56,8 @@
     },
     {
       "anchor": {
-        "blob": "37769bf4735fae9d511425c931d76be899080a9a",
-        "content": "sha256:c3cac5a3dea814f9588ab3e04bb290c96f0a7b7edf6e75efbd40df8b45781248",
+        "blob": "b0690ffc754996340acf060c259c430ceb8f0986",
+        "content": "sha256:1d7b9c67438cd6b3cafd1f00d033b160a6ca4da6b73eaa09e76bb15f92c313e6",
         "locator": {
           "kind": "file"
         }
@@ -74,12 +74,12 @@
   ],
   "references": {
     "2": {
-      "note": "The lock records the editable Agents Remember distribution, its Python requirement and its resolved dependencies.",
+      "note": "The lock records the editable Agents Remember distribution, its Python requirement and its resolved dependencies. Anchor: `[[package]]` / `name = \"agents-remember-mcp\"`",
       "targets": [
         {
           "anchor": {
-            "blob": "37769bf4735fae9d511425c931d76be899080a9a",
-            "content": "sha256:a5e9e10114a21243e4658daac6c41a27bb55f4298326e95724f037b42f8d3a6a",
+            "blob": "b0690ffc754996340acf060c259c430ceb8f0986",
+            "content": "sha256:f810ad0e3454c3e350240fd95d7ef6a16ffea6206ea3a25b572c768daf31f2a1",
             "locator": {
               "end": 20,
               "kind": "line_range",

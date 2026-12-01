@@ -16,6 +16,8 @@ The one generator of the explainer's Playwright package data: it derives the ver
 
 ## Evidence
 
+
 - The generator derives the document from the dashboard lock and refuses disagreement. [1]
+
 - `--check` reports a stale generated copy without writing. [2]
 - The fast hook runs the check. [3]

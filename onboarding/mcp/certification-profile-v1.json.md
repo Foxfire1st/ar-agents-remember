@@ -62,7 +62,9 @@ The exact source declarations below establish the current behavior; this invento
 
 - Pinned Dagger execution adapter and actual runtime digest. [2]
 
+
 - The declaration carries its own canonical profile digest. [3]
+
 
 - 44 report paths include 28 rail-evidence captures; the retired Codex probe rail and its rail-evidence capture are gone, its optional codex-probe.json path remains declared, and no ambient or teardown publication exists. [4]
 

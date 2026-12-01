@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "5391f9b7919d310ac72fba1eba397f48f28600eb",
-    "commit": "7d7c27e1f8d01a77d990fccc828acdcd566d4247",
+    "codeTree": "acc5f98311c4f60d3f7a116c0d5455b6b56a8d6a",
+    "commit": "1c534bfcaa02b3e347d05f03e1ad98219196cef2",
     "role": "curator",
-    "statement": "Audited docs/reference/repository-certification-profile.md at the L12+L25 final candidate (code 5391f9b7 on 7d7c27e1): its profileDigest, lockDigest and configurationDigest account still matches the merged profile, and its links stay on the same paths.",
-    "task": "261125-DEP-L25",
+    "statement": "Audited docs/reference/repository-certification-profile.md at 3.2.0 candidate tree acc5f983: L32 only regenerated the 28 lockDigest values and profileDigest in mcp/certification-profile-v1.json, leaving the schema, gate meanings, graph rules, and digest algorithm accurate.",
+    "task": "261125-DEP-L32",
     "uncommitted": true
   },
   "document": "docs/reference/repository-certification-profile.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 25,
+  "revision": 26,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -96,7 +96,7 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "33bb6a4331a933a40ad2b7303600d79576d432d1",
+      "blob": "f370516b289af1087dec35c1fb50ef208fd94ae6",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -128,23 +128,20 @@
       "path": ".dagger/src/agents_remember_quality/profile_execution.py"
     },
     {
-      "blob": "3b633f3c26957d56a13eaf1e26e6cf40f7eac483",
+      "blob": "14db55321eb23b546b23e668f79ba74553650fb1",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     }
   ],
   "writer": {
-    "at": "2026-12-01T07:36:16+01:00",
+    "at": "2026-12-01T17:36:58+01:00",
     "by": "agent",
-    "effort": "unknown",
-    "harness": "hermes",
-    "leaf": "261125-DEP-L25",
-    "model": "opencode-go:deepseek-v4.1-flash",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261125-DEP-L32",
+    "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "92b24fa5-3153-47f7-904a-ebdace35d027",
-    "task": "261125-DEP",
-    "unknown": {
-      "effort": "the launch receipt does not hold the effort"
-    }
+    "seat": "9a8b7c6d-1234-4e5f-8a9b-120117110004",
+    "task": "261125-DEP"
   }
 }

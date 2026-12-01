@@ -174,11 +174,15 @@ later reader does not have to reconstruct it from a report.
 - Production complexity scoring loads Radon and refuses when its development dependency is unavailable. [7]
 - The MCP console entry point resolves through `agents_remember.mcp.__main__`. [8]
 
+
 - MCP server payloads report `SERVER_VERSION`, resolved by the kernel helper from installed package metadata with the source-checkout release fallback. [9]
 
 
 
+
+
 - The package README documents the installable MCP command and setup-oriented tool surface for PyPI/package readers: the What you need, Install steps, Start and stop the dashboard and the host, Tools, and More sections. [10]
+
 
 
 - `runtime_install` reconciles packaged runtime docs and runtime assets into a coordinator; skills remain served from the package. [11]
@@ -195,6 +199,11 @@ later reader does not have to reconstruct it from a report.
 
 - Package data declares the general package-data tree and the canvas Markdown and JavaScript resources. Tests pin the general and Markdown patterns and check the generated capability copy against the source. [18]
 
-- The editable locked distribution records version 3.1.1. [19]
-- The package metadata declares version 3.1.1. [20]
-- The runtime reads package metadata and uses version 3.1.1 in an uninstalled checkout. [21]
+
+- The editable locked distribution records version 3.2.0. [19]
+
+
+- The package metadata declares version 3.2.0. [20]
+
+
+- The runtime reads package metadata and uses version 3.2.0 in an uninstalled checkout. [21]

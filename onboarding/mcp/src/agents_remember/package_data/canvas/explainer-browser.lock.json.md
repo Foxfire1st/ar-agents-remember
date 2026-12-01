@@ -17,6 +17,8 @@ The generated package data the canvas explainer reads for its Playwright version
 ## Evidence
 
 - The generated lock carries one Playwright version, its resolved URL and integrity. [1]
+
 - The sync script derives it from the dashboard lock and refuses disagreement. [2]
+
 - The module reads the version and carries no literal. [3]
 - The fast hook and guard test fail on a stale copy. [4]

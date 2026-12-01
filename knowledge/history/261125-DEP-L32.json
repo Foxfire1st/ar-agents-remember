@@ -1,0 +1,1330 @@
+{
+  "closed": true,
+  "leaf": "261125-DEP-L32",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-01T20:07:17+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261125-DEP-L32",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "9a8b7c6d-1234-4e5f-8a9b-120117110004",
+      "task": "261125-DEP"
+    },
+    "reviewer": {
+      "at": "2026-12-01T20:07:17+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261125-DEP-L32",
+      "model": "gemini-4-neon-high",
+      "role": "reviewer",
+      "seat": "9a8b7c6d-1234-4e5f-8a9b-120116540003",
+      "task": "261125-DEP"
+    },
+    "round": 2,
+    "tree": "5ab178ea8ef6142bd506ad69ac222b6dcd1b1adc",
+    "verdictRef": "notes/reports/reviewer/9a8b7c6d-1234-4e5f-8a9b-120116540003/261125-DEP-L32-memory-review-r1-verdict.md"
+  },
+  "rows": [
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "f370516b289af1087dec35c1fb50ef208fd94ae6",
+            "content": "sha256:8ded83c58d9336889a3aa99517214a6041a93b7cfd095a2fb0c7d191ea5f024e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "33bb6a4331a933a40ad2b7303600d79576d432d1",
+            "content": "sha256:91d051201816c461d0a96a40ab5ce6276e10bd58369b1c56e988788ca28831f9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-SM460F"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-0NTGD1",
+      "items": [
+        "sha256:b2b121435a7350b3a3fc81712c5913f4aabdd67f5db59129fa05ff5ebfdb51a5"
+      ],
+      "reason": "Regenerating lockDigest and profileDigest in mcp/certification-profile-v1.json kept the surviving rail and artifact declarations unchanged; re-anchored RLZ-SM460F.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-13ZQ8Z",
+      "items": [],
+      "reason": "Reviewed onboarding/mcp/tests/test_serving_watcher_death.py.md at Freeze 3 tree 1af3b5fc: FC-2 only updated the three projection_watch_plan fakes to accept and forward activity_location without altering any of the six fault arms or assertions; refreshed whole-file anchor [1].",
+      "sources": [
+        {
+          "blob": "0e64be6a4d79e8d3d3aeeddd0403905e2c72fb8c",
+          "path": "mcp/tests/test_serving_watcher_death.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_serving_watcher_death.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-283EHZ",
+      "items": [],
+      "reason": "Reviewed onboarding/CONTRIBUTING.md.md at Freeze 3 tree 1af3b5fc: card purpose and dependency-policy commentary hold after M-2 added the Playwright lock row; refreshed mechanical anchors [1] and [3].",
+      "sources": [
+        {
+          "blob": "c2627cd47a36240a0e5edd89ccceb161755d0d5c",
+          "path": "CONTRIBUTING.md"
+        }
+      ],
+      "subject": "onboarding:CONTRIBUTING.md"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "14db55321eb23b546b23e668f79ba74553650fb1",
+            "content": "sha256:3f8fdb8538e73b0eac551ee29a8e5a0713f989f9ea7c35bb114121a2c0f1b6e1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "3b633f3c26957d56a13eaf1e26e6cf40f7eac483",
+            "content": "sha256:70003acce60b80beda7faad4072dd18ffe61c580d63437713bacf2bf7f2cf5b6",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-1NCXPM"
+        },
+        {
+          "after": {
+            "blob": "b0690ffc754996340acf060c259c430ceb8f0986",
+            "content": "sha256:1d7b9c67438cd6b3cafd1f00d033b160a6ca4da6b73eaa09e76bb15f92c313e6",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "37769bf4735fae9d511425c931d76be899080a9a",
+            "content": "sha256:c3cac5a3dea814f9588ab3e04bb290c96f0a7b7edf6e75efbd40df8b45781248",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-XQXATE"
+        },
+        {
+          "after": {
+            "blob": "b0690ffc754996340acf060c259c430ceb8f0986",
+            "content": "sha256:1d7b9c67438cd6b3cafd1f00d033b160a6ca4da6b73eaa09e76bb15f92c313e6",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "37769bf4735fae9d511425c931d76be899080a9a",
+            "content": "sha256:c3cac5a3dea814f9588ab3e04bb290c96f0a7b7edf6e75efbd40df8b45781248",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-XXV97Y"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-2F4JFM",
+      "items": [
+        "sha256:9795642b38a85723b0e95cc96a670db89708b33425e51b35422f8cc40520ac53"
+      ],
+      "reason": "mcp/pyproject.toml kept mcp>=2.3.0,<3 and mcp/uv.lock kept mcp 2.3.0 across the 3.2.0 version bump and lock refresh; re-anchored RLZ-1NCXPM, RLZ-XQXATE, and RLZ-XXV97Y.",
+      "revision": 2,
+      "subject": "INV-DY0898"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "f370516b289af1087dec35c1fb50ef208fd94ae6",
+            "content": "sha256:8ded83c58d9336889a3aa99517214a6041a93b7cfd095a2fb0c7d191ea5f024e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "33bb6a4331a933a40ad2b7303600d79576d432d1",
+            "content": "sha256:91d051201816c461d0a96a40ab5ce6276e10bd58369b1c56e988788ca28831f9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-8ZDDHS"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-4XZ13X",
+      "items": [
+        "sha256:a4c14d821f93cd23688d16155c7de62051a6e0670afae888b30a28e498ea596b"
+      ],
+      "reason": "Regenerating lockDigest and profileDigest in mcp/certification-profile-v1.json preserved Python 3.14 runtime enforcement and uv minor-link verification unchanged; re-anchored RLZ-8ZDDHS.",
+      "revision": 2,
+      "subject": "INV-Y2SXDZ"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-5D8N6D",
+      "items": [
+        "sha256:8b6108016f53b5998209e898063d966111a98e5a2112a3b28638fcf63bfe1db9"
+      ],
+      "reason": "Audited README.md at 3.2.0 candidate tree acc5f983: the Status section now states version 3.2.0 and Python 3.14 matching mcp/pyproject.toml, version.py, and mcp/uv.lock with no release-candidate wording, and all links and install steps remain accurate.",
+      "revision": 29,
+      "subject": "DPD-CZBR1Q"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-64N13S",
+      "items": [],
+      "reason": "Audited mcp/README.md at 3.2.0 candidate tree acc5f983: package commands, Python 3.14 install steps, dashboard/host CLI, and the 44-tool roster across eight groups plus four explainer tools remain accurate.",
+      "revision": 41,
+      "subject": "DPD-Q4APMS"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-7RTYPP",
+      "items": [],
+      "reason": "Audited docs/install/README.md at 3.2.0 candidate tree acc5f983: Linux/macOS/WSL platform notes, Python 3.14 (>=3.14,<3.15), Linux x86_64 host boundary, explainer browser fetch, install steps, and harness IDs remain accurate.",
+      "revision": 21,
+      "subject": "DPD-XV7QBE"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-81H2HZ",
+      "items": [],
+      "reason": "Audited SECURITY.md at 3.2.0 candidate tree acc5f983: local loopback defaults, Host/Origin/Sec-Fetch-Site/embed refusals, Unix socket permissions, local Paseo settings, download hash checks, and disclosure scope remain accurate.",
+      "revision": 29,
+      "subject": "DPD-8PE0G9"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-851VYV",
+      "items": [],
+      "reason": "Reviewed onboarding/docs/llms.txt.md at Freeze 3 tree 1af3b5fc: card summary and complete-index statement hold after M-4 linked design/mcp-wave-2-roadmap.md; refreshed anchors [1]-[3].",
+      "sources": [
+        {
+          "blob": "e30536d05e42ef0249e26dcb0ca3fa41bc5a5ce7",
+          "path": "docs/llms.txt"
+        }
+      ],
+      "subject": "onboarding:docs/llms.txt"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "e30536d05e42ef0249e26dcb0ca3fa41bc5a5ce7",
+            "content": "sha256:7f5cec68033f55ce7d01f5acefb51fd257cea11d17d36f3e1172f80bf6b2370c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/llms.txt"
+          },
+          "before": {
+            "blob": "0fb76b0170194272b142100c8c8b2a6409dd8ea7",
+            "content": "sha256:98124fd30037fd900a4cada0a53ed104bf5b8e6b50b2e75604b0ccb5b866a2ce",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/llms.txt"
+          },
+          "id": "RLZ-PYN607"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-8NT4W6",
+      "items": [],
+      "reason": "Freeze 3 M-4 edit to docs/llms.txt:193-194 added the design/mcp-wave-2-roadmap.md contributor link without changing the 9-role, 10-operation, or consolidation surface documentation; re-anchored RLZ-PYN607.",
+      "revision": 1,
+      "subject": "INV-3ZXAD9"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-93ZVQC",
+      "items": [],
+      "reason": "Audited docs/install/claude-code.md at 3.2.0 candidate tree acc5f983: four install steps, claude provider, permission modes, mcp__agents-remember denied rule, and model_not_offered behavior remain accurate.",
+      "revision": 22,
+      "subject": "DPD-3E9E2R"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-A61ZDC",
+      "items": [],
+      "reason": "Reviewed onboarding/docs/release-checklist.md.md at Freeze 3 tree 1af3b5fc: card purpose and dependency-check commentary hold after M-3 added sync-playwright-version.py --check; refreshed mechanical anchors [1] and [2].",
+      "sources": [
+        {
+          "blob": "24126423fa473c8022b03910cf810a7612047434",
+          "path": "docs/release-checklist.md"
+        }
+      ],
+      "subject": "onboarding:docs/release-checklist.md"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-C12R11",
+      "items": [],
+      "reason": "Audited docs/reference/repository-certification-profile.md at 3.2.0 candidate tree acc5f983: L32 only regenerated the 28 lockDigest values and profileDigest in mcp/certification-profile-v1.json, leaving the schema, gate meanings, graph rules, and digest algorithm accurate.",
+      "revision": 26,
+      "subject": "DPD-FR0VZP"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a1f844411cd64fa0e458f4c0fb1954053c26e864",
+            "content": "sha256:7589633a652815075ff00158c94134a4736f1f11e6e248639a80edeada99f04c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/package-lock.json"
+          },
+          "before": {
+            "blob": "adb5254d182ccd9df32af97c59a841e086bd46c6",
+            "content": "sha256:8c13924584697e32a406063ed0aa6b3b43fcf54787b555d5d51974621fa86d79",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/package-lock.json"
+          },
+          "id": "RLZ-5ZX6RJ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-C1AFDA",
+      "items": [
+        "sha256:8a90969d582b4603564db00d0fc82554903e69a52bbf06ae9d03b2accf015dc5"
+      ],
+      "reason": "Dashboard lock refresh updated only oxlint 1.95.0->1.96.0 and five in-range transitives, leaving all six named dependencies (vite 8.4.0, @codemirror/view 6.44.2, @tanstack/react-virtual 3.14.31, @types/node 26.6.11, knip 6.49.0, tinykeys 4.0.1) and dashboard/package.json ranges unchanged; re-anchored RLZ-5ZX6RJ.",
+      "revision": 1,
+      "subject": "INV-GNEXD9"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a1f844411cd64fa0e458f4c0fb1954053c26e864",
+            "content": "sha256:7589633a652815075ff00158c94134a4736f1f11e6e248639a80edeada99f04c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/package-lock.json"
+          },
+          "before": {
+            "blob": "adb5254d182ccd9df32af97c59a841e086bd46c6",
+            "content": "sha256:8c13924584697e32a406063ed0aa6b3b43fcf54787b555d5d51974621fa86d79",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "dashboard/package-lock.json"
+          },
+          "id": "RLZ-CG0XZ9"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-CA00GA",
+      "items": [
+        "sha256:d9f0497a63e83b7a6da8b7fa4cd78c0bd37a6d473947abbf46fcbad10fc5a84c"
+      ],
+      "reason": "Dashboard lock refresh touched only oxlint 1.95.0->1.96.0 and hoisting/five transitives, keeping all excluded families (@pandacss/*, motion, vitest, @vitest/*, jsdom, typescript-compiler-api) unchanged; re-anchored RLZ-CG0XZ9.",
+      "revision": 1,
+      "subject": "INV-XHJ6ZG"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-E2XA0M",
+      "items": [
+        "sha256:e2fd6554c7848563004e6e367823881ffa129bca98bcb1f793cd69c1fbbfd7a1"
+      ],
+      "reason": "Reviewed onboarding/mcp/src/agents_remember/kernel/primitives/overview.md against candidate tree acc5f983: version-resolution prose is version-agnostic and remains accurate for 3.2.0.",
+      "sources": [
+        {
+          "blob": "704e2365b7fd6bcf7ec485326b55699cf695b2dd",
+          "path": "mcp/src/agents_remember/kernel/primitives/version.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/kernel/primitives/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "e30536d05e42ef0249e26dcb0ca3fa41bc5a5ce7",
+            "content": "sha256:7f5cec68033f55ce7d01f5acefb51fd257cea11d17d36f3e1172f80bf6b2370c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/llms.txt"
+          },
+          "before": {
+            "blob": "0fb76b0170194272b142100c8c8b2a6409dd8ea7",
+            "content": "sha256:98124fd30037fd900a4cada0a53ed104bf5b8e6b50b2e75604b0ccb5b866a2ce",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/llms.txt"
+          },
+          "id": "RLZ-DDS22S"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-EAJ3K4",
+      "items": [],
+      "reason": "Freeze 3 M-4 edit to docs/llms.txt:193-194 added the design/mcp-wave-2-roadmap.md contributor link without changing the 11 knowledge_read views or text-bearing reply summary; re-anchored RLZ-DDS22S.",
+      "revision": 1,
+      "subject": "INV-A3XH71"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7VGMWY",
+          "revision": 2
+        },
+        {
+          "id": "INV-XG226D",
+          "revision": 2
+        },
+        {
+          "id": "INV-XWNDYE",
+          "revision": 1
+        },
+        {
+          "id": "INV-Y2SXDZ",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-EE2MT2",
+      "items": [
+        "sha256:a49254079e560ebd680fcf353c703a8e389cc74f14f486cdd8dd45adbd994fcf"
+      ],
+      "reason": "Examined all four members of FAM-Z69A94 after mcp/pyproject.toml version bump and mcp/certification-profile-v1.json digest refresh: Python >=3.14,<3.15, uv 0.13 minor contract, runtime checks, and bootstrap migration remain unchanged.",
+      "revision": 3,
+      "subject": "FAM-Z69A94"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-F6KT7W",
+      "items": [
+        "sha256:2273b0c0f1672771f68c2e0c043887fe74a1b8a6ca7a2180de0798c2c5d026f6"
+      ],
+      "reason": "Reviewed onboarding/mcp/certification-profile-v1.json.md against candidate tree acc5f983: prose remains accurate because L32 only regenerated the 28 lockDigest values and profileDigest; refreshed mechanical whole-file anchor [3].",
+      "sources": [
+        {
+          "blob": "f370516b289af1087dec35c1fb50ef208fd94ae6",
+          "path": "mcp/certification-profile-v1.json"
+        }
+      ],
+      "subject": "onboarding:mcp/certification-profile-v1.json"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-HHAAG2",
+      "items": [
+        "sha256:ed17f55fb3507c6de9c3dcda55cc3583679bb79f3ede340b3e924003e9de5bbb"
+      ],
+      "reason": "Audited docs/llms.txt at 3.2.0 Freeze 3 tree 1af3b5fc (after Manager Path B M-4 edit): ## For contributors now links design/mcp-wave-2-roadmap.md so every page under docs/ is linked, and the product summary, 11 knowledge_read views, read_ar_files briefs, and Python 3.14 install steps all hold.",
+      "revision": 27,
+      "subject": "DPD-633P3W"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-JQ98WY",
+      "items": [
+        "sha256:3d284a83ec7f6fb3c85fb53bc8980f008728afdb86a647cb1ce65ca3d0219a2d"
+      ],
+      "reason": "Re-confirmed onboarding/mcp/tests/overview.md against Freeze 3 tree 1af3b5fc (covering test_git_hook_dashboard_prerequisites.py, test_l84_reviewer_criterion_delivery.py, and FC-2 test_serving_watcher_death.py): sync-7 duplicate [1922] and duplicate-target/stale-count artifacts are removed, catalog anchors are current, and overview prose holds across Freeze 3.",
+      "sources": [
+        {
+          "blob": "c65b2d0a04ac658cf011bc4e6dfba9ad54f7d9d7",
+          "path": "mcp/tests/test_git_hook_dashboard_prerequisites.py"
+        },
+        {
+          "blob": "e01704d3b0b24b56ce3ef92ebc4e5f90c0e74d5f",
+          "path": "mcp/tests/test_l84_reviewer_criterion_delivery.py"
+        },
+        {
+          "blob": "0e64be6a4d79e8d3d3aeeddd0403905e2c72fb8c",
+          "path": "mcp/tests/test_serving_watcher_death.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-K22ZFT",
+      "items": [],
+      "reason": "Audited docs/install/hermes.md at 3.2.0 candidate tree acc5f983: ACP provider entry, permission mode precedence, command_allowlist, recipient-in-turn holds, WAITING FOR SUBAGENTS reminder, and harness notes remain accurate.",
+      "revision": 26,
+      "subject": "DPD-GHEXS9"
+    },
+    {
+      "disposition": "changed",
+      "effect": "restore",
+      "id": "ROW-K28DPF",
+      "items": [],
+      "reason": "Audited docs/host.md at 3.2.0 candidate tree acc5f983 and re-pointed its three Paseo ACP fixture links from paseo-0-16 to paseo-0-17: Paseo 0.17.4 acp-agent still maps stdio mcpServers via normalizeMcpServers to newSession, and host install, status, stop/provision, restart reasons, paseoRuntime block, seat server, and plugin documentation remain accurate.",
+      "revision": 34,
+      "subject": "DPD-K2QMWQ"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-KETA0B",
+      "items": [
+        "sha256:780545b5bb02aac68a6c511d1b9812c1a58de3839de19322485c30fa464ef198"
+      ],
+      "reason": "Updated body prose from 3.1.1 to 3.2.0 and refreshed _resolve_server_version symbol anchors [1] and [2] against candidate tree acc5f983.",
+      "sources": [
+        {
+          "blob": "704e2365b7fd6bcf7ec485326b55699cf695b2dd",
+          "path": "mcp/src/agents_remember/kernel/primitives/version.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/kernel/primitives/version.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ca6dbcb1c1e4f46abcefa1446bbfac60722d79de",
+            "content": "sha256:af05fcdf0eb4cdb1305b8ccbb7cc48de016990f2e99959d07b6ca084d24e55bb",
+            "locator": {
+              "end": 187,
+              "kind": "line_range",
+              "start": 185
+            },
+            "path": "README.md"
+          },
+          "before": {
+            "blob": "8113647a8146491a24cca684fcf1002a4988d588",
+            "content": "sha256:caae7297568cd054f3221492bfcca1093c9af74bc31a92bc7b858bf0d91dbbb4",
+            "locator": {
+              "end": 187,
+              "kind": "line_range",
+              "start": 185
+            },
+            "path": "README.md"
+          },
+          "id": "RLZ-5R1WWT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-KGHDSD",
+      "items": [
+        "sha256:0400512a093324d6770ba04e3c0ab661a2cba7848da0044e0c1a39e90b8f88d8"
+      ],
+      "reason": "README.md Status line updated from 3.1.1 to 3.2.0 matching mcp/pyproject.toml with no release-candidate wording; re-anchored RLZ-5R1WWT.",
+      "revision": 4,
+      "subject": "INV-MG3HK1"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-M4W650",
+      "items": [],
+      "reason": "Updated Manager start prose and [3] anchor note to reflect Freeze 2 FC-1 repair (role_launch_routes._start_execution(self.config, manager_request) replacing removed unbound start_role), and refreshed all 5 anchors against Freeze 2 tree 15005ea2.",
+      "sources": [
+        {
+          "blob": "e01704d3b0b24b56ce3ef92ebc4e5f90c0e74d5f",
+          "path": "mcp/tests/test_l84_reviewer_criterion_delivery.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_l84_reviewer_criterion_delivery.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "f370516b289af1087dec35c1fb50ef208fd94ae6",
+            "content": "sha256:8ded83c58d9336889a3aa99517214a6041a93b7cfd095a2fb0c7d191ea5f024e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "33bb6a4331a933a40ad2b7303600d79576d432d1",
+            "content": "sha256:91d051201816c461d0a96a40ab5ce6276e10bd58369b1c56e988788ca28831f9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-VY12CQ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-N9XFBN",
+      "items": [
+        "sha256:97bcf8adcc86e900a20762cb17f64a822eda15328dfc870db8fd2bcd312681ab"
+      ],
+      "reason": "Regenerating lockDigest and profileDigest in mcp/certification-profile-v1.json kept the neutral python-typecheck Pyrefly rail unchanged; re-anchored RLZ-VY12CQ.",
+      "revision": 1,
+      "subject": "INV-8B9XTK"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b0690ffc754996340acf060c259c430ceb8f0986",
+            "content": "sha256:e1a3468a9aabc645a9c2593d757f20e47fc88ad780fce6c00f68dd1c54b8534a",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 5
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "37769bf4735fae9d511425c931d76be899080a9a",
+            "content": "sha256:a9e5a6f6494328d7ccae71bf060ee488d1557ff8578092f9dae9981487fb2942",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 5
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-7M3P2R"
+        },
+        {
+          "after": {
+            "blob": "14db55321eb23b546b23e668f79ba74553650fb1",
+            "content": "sha256:735126ea7041ee839de2498933854d51e9e3c902ce3a82ca50d782002e2798d4",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 6
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "3b633f3c26957d56a13eaf1e26e6cf40f7eac483",
+            "content": "sha256:47ac738df8028f046cfa20dd8506922a485a057f296d766241fe385c865deae1",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 6
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-A4TZZ0"
+        },
+        {
+          "after": {
+            "blob": "704e2365b7fd6bcf7ec485326b55699cf695b2dd",
+            "content": "sha256:dffae8b26fd6cbb724efe3322c0b0b7826d3e36d8c38298965a9ebf9a912cd88",
+            "locator": {
+              "kind": "symbol",
+              "name": "_resolve_server_version"
+            },
+            "path": "mcp/src/agents_remember/kernel/primitives/version.py"
+          },
+          "before": {
+            "blob": "75666896c9253c112c36592690f5521a934ca963",
+            "content": "sha256:ba802923fa3dd7700967d5eb644f020887841d152bb94d81496cb7f7d1762b26",
+            "locator": {
+              "kind": "symbol",
+              "name": "_resolve_server_version"
+            },
+            "path": "mcp/src/agents_remember/kernel/primitives/version.py"
+          },
+          "id": "RLZ-YGKGJR"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-NANJ8S",
+      "items": [
+        "sha256:cfe1764fd042966cb147a4104a4c8334a0b93e663e52c445b01fcd2eebe56c3a"
+      ],
+      "reason": "All three package identity carriers (mcp/pyproject.toml, version.py::_resolve_server_version, mcp/uv.lock) moved together from 3.1.1 to 3.2.0; re-anchored RLZ-A4TZZ0, RLZ-YGKGJR, and RLZ-7M3P2R.",
+      "revision": 4,
+      "subject": "INV-BQFZCR"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "f370516b289af1087dec35c1fb50ef208fd94ae6",
+            "content": "sha256:8ded83c58d9336889a3aa99517214a6041a93b7cfd095a2fb0c7d191ea5f024e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "33bb6a4331a933a40ad2b7303600d79576d432d1",
+            "content": "sha256:91d051201816c461d0a96a40ab5ce6276e10bd58369b1c56e988788ca28831f9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-KGQVY0"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-NFV39N",
+      "items": [
+        "sha256:984f5e9c52a0d1074b7ad142c46311ba1a758acb3b39fac29bb3ead217e6d74b"
+      ],
+      "reason": "Regenerated all 28 rail lockDigest values and profileDigest in mcp/certification-profile-v1.json over the refreshed dashboard/package-lock.json and mcp/uv.lock while keeping Playwright 1.65.1 aligned; re-anchored RLZ-KGQVY0.",
+      "revision": 1,
+      "subject": "INV-EKZD14"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-PABNZX",
+      "items": [
+        "sha256:bc6527909f950ce84672cd15d288204b01be66c13404057ebe4bc0453dd9e344"
+      ],
+      "reason": "Reviewed onboarding/overview.md at Freeze 3 tree 1af3b5fc (covering README.md, dashboard/package-lock.json, CONTRIBUTING.md, docs/release-checklist.md, and docs/llms.txt): overview prose remains accurate; refreshed CONTRIBUTING.md anchors [40], [279], [281], [287], and [369].",
+      "sources": [
+        {
+          "blob": "a1f844411cd64fa0e458f4c0fb1954053c26e864",
+          "path": "dashboard/package-lock.json"
+        }
+      ],
+      "subject": "onboarding:overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "24126423fa473c8022b03910cf810a7612047434",
+            "content": "sha256:0b8b8e362e357e8b215aca2b6b1ebb38af39e2d6dfe90f6dbb1e6280df8224e8",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/release-checklist.md"
+          },
+          "before": {
+            "blob": "b4a36f2fe3c4bf8dcdcdbfe0ca6a15205162e267",
+            "content": "sha256:f4640b2ad85826882e262f6a159090412cb777768e468f5deab23b62fa1efa53",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/release-checklist.md"
+          },
+          "id": "RLZ-Q12QM2"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-PT2KX3",
+      "items": [],
+      "reason": "Freeze 3 M-3 edit to docs/release-checklist.md:47 added sync-playwright-version.py --check while keeping the renew-instructions.py --check and instruction-renewal requirement intact; re-anchored RLZ-Q12QM2.",
+      "revision": 1,
+      "subject": "INV-J2CHWZ"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "f370516b289af1087dec35c1fb50ef208fd94ae6",
+            "content": "sha256:7653765406ec90604c7567925893170e0bf260ff7fd372122eee36af1f247a70",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "33bb6a4331a933a40ad2b7303600d79576d432d1",
+            "content": "sha256:0f88f3c63d823a071348794c8410e63c1ed07fc0129416065e44a8888e2ccab6",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-5KKG1K"
+        },
+        {
+          "after": {
+            "blob": "f370516b289af1087dec35c1fb50ef208fd94ae6",
+            "content": "sha256:9bd91b37e4b68510e0556d05737624139de10350ea6229fb47056df8c5dcf8ae",
+            "locator": {
+              "end": 587,
+              "kind": "line_range",
+              "start": 587
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "33bb6a4331a933a40ad2b7303600d79576d432d1",
+            "content": "sha256:6291337fe1b277d8931d9b78f47750be4fbc8ac2cf74032d9aa55e445ced171c",
+            "locator": {
+              "end": 587,
+              "kind": "line_range",
+              "start": 587
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-Z74C0T"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-R7MVQ5",
+      "items": [
+        "sha256:8f5d0f7a43b219f47d780054e15345b0dff4759369f0ff3281d3c94c3da53a8e"
+      ],
+      "reason": "Regenerated all 28 rail lockDigest values and profileDigest in mcp/certification-profile-v1.json over both updated runtime lockfiles; re-anchored RLZ-5KKG1K and RLZ-Z74C0T.",
+      "revision": 1,
+      "subject": "INV-JFXH4G"
+    },
+    {
+      "disposition": "changed",
+      "effect": "restore",
+      "id": "ROW-R9DDCF",
+      "items": [],
+      "reason": "Audited docs/architecture.md at 3.2.0 candidate tree acc5f983 and re-pointed its RoleRegistryActivityReader link to paseo_role_registry.py: package structure, seat server, schema compaction, dashboard, host, settings files, coordination/memory layouts, knowledge_read 11 views, AR_LANGUAGE_CACHE grammar downloads, and read-write boundaries remain accurate.",
+      "revision": 39,
+      "subject": "DPD-86HJGF"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-RFNR37",
+      "items": [
+        "sha256:445f82e7c087232ef0e6b3817c90ffbb3bcc2cd0f1cd22ea52f3096e4ab6fdbc"
+      ],
+      "reason": "Updated body prose and evidence [4] to describe all four generated-copy checks including generated-playwright-lock between generated-runtime and ruff, and refreshed the symbol anchor.",
+      "sources": [
+        {
+          "blob": "c65b2d0a04ac658cf011bc4e6dfba9ad54f7d9d7",
+          "path": "mcp/tests/test_git_hook_dashboard_prerequisites.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_git_hook_dashboard_prerequisites.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-1PBH5A",
+          "revision": 1
+        },
+        {
+          "id": "INV-3ZXAD9",
+          "revision": 1
+        },
+        {
+          "id": "INV-4R5HAZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-HD8CC1",
+          "revision": 1
+        },
+        {
+          "id": "INV-HE32N8",
+          "revision": 1
+        },
+        {
+          "id": "INV-HPD40B",
+          "revision": 1
+        },
+        {
+          "id": "INV-J4MDWS",
+          "revision": 1
+        },
+        {
+          "id": "INV-SAK9RR",
+          "revision": 1
+        },
+        {
+          "id": "INV-VETCYM",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-RQ07TG",
+      "items": [],
+      "reason": "Examined all 9 members of FAM-7ZPFMC (INV-SAK9RR, INV-HE32N8, INV-1PBH5A, INV-4R5HAZ, INV-VETCYM, INV-HD8CC1, INV-J4MDWS, INV-HPD40B, INV-3ZXAD9) at Freeze 3 tree 1af3b5fc: only INV-3ZXAD9 whole-file realization on docs/llms.txt moved from adding the design/mcp-wave-2-roadmap.md link at lines 193-194; no consolidation-role count, worklist, gate, proposal, standing, or UI contract changed.",
+      "revision": 1,
+      "subject": "FAM-7ZPFMC"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-S4SGFQ",
+      "items": [],
+      "reason": "Audited docs/README.md at 3.2.0 candidate tree acc5f983: the documentation index, install steps, harness pages, guides, reference, and contributor links remain accurate for 3.2.0.",
+      "revision": 22,
+      "subject": "DPD-06057Y"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-SBQ0GM",
+      "items": [
+        "sha256:a0a20eec3a0d9e579f9306e4532133ca56f37cf43d3d460e4a0832ce13a11221"
+      ],
+      "reason": "Audited docs/release-checklist.md at 3.2.0 Freeze 3 tree 1af3b5fc (after Manager Path B M-3 edit): ## Generated Copies now requires python3 scripts/sync-playwright-version.py --check alongside the three existing --check commands matching .githooks/_gate.sh:212-221; version carriers, dependency rules, Paseo 0.17.4/Node 26.13.1 host checklist, wheel build/install, public-docs check, and tag/publish steps all hold.",
+      "revision": 19,
+      "subject": "DPD-0K35N0"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "f370516b289af1087dec35c1fb50ef208fd94ae6",
+            "content": "sha256:7653765406ec90604c7567925893170e0bf260ff7fd372122eee36af1f247a70",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "before": {
+            "blob": "33bb6a4331a933a40ad2b7303600d79576d432d1",
+            "content": "sha256:0f88f3c63d823a071348794c8410e63c1ed07fc0129416065e44a8888e2ccab6",
+            "locator": {
+              "end": 112,
+              "kind": "line_range",
+              "start": 112
+            },
+            "path": "mcp/certification-profile-v1.json"
+          },
+          "id": "RLZ-DWBCCP"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-TPYAPT",
+      "items": [
+        "sha256:706606ff7b14c72e8fa57bcd191f9650ab4c7ef4f3ed18951e825f32a24ff740"
+      ],
+      "reason": "Regenerating lockDigest and profileDigest in mcp/certification-profile-v1.json did not alter its declared test consumer set; re-anchored RLZ-DWBCCP.",
+      "revision": 2,
+      "subject": "INV-FRMTDQ"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-W87DFN",
+      "items": [
+        "sha256:07e78f9ec4a941843b7d69e31ed7aa2448ec4bc164d2fa2c49b1a32a599a11e7"
+      ],
+      "reason": "Audited CONTRIBUTING.md at 3.2.0 Freeze 3 tree 1af3b5fc (after Manager Path B M-2 edit): ## Generated copies now includes scripts/sync-playwright-version.py (explainer-browser.lock.json) and states all four pre-commit generated-copy checks matching .githooks/_gate.sh:212-221; repository map, Python 3.14 bootstrap, dashboard commands, pytest budgets, lanes, closeout/landing checks, and Dagger certification all hold.",
+      "revision": 54,
+      "subject": "DPD-78737N"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c65b2d0a04ac658cf011bc4e6dfba9ad54f7d9d7",
+            "content": "sha256:bc06670b2eb08df2ba99b5c250b255c8570dbb49a99ff75a9e8f3f77f2fefd62",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_present_dependencies_keep_the_check_order"
+            },
+            "path": "mcp/tests/test_git_hook_dashboard_prerequisites.py"
+          },
+          "before": {
+            "blob": "1363226333173a12bfd9276f9cdd72ef62c42dec",
+            "content": "sha256:39c815de5930db6fd212aa14f51f640566354a303d9544e488342782e3b009d0",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_present_dependencies_keep_the_check_order"
+            },
+            "path": "mcp/tests/test_git_hook_dashboard_prerequisites.py"
+          },
+          "id": "PRF-T8CQ3B"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-WGGV9T",
+      "items": [
+        "sha256:0874e233464ad9e9757f056c63f72ea1cf293c37b11fc8b228e3e142c4f5d01d"
+      ],
+      "reason": "Repaired test_present_dependencies_keep_the_check_order to expect generated-playwright-lock between generated-runtime and ruff while preserving all exact-order and fail-fast prerequisite assertions; re-anchored PRF-T8CQ3B.",
+      "revision": 1,
+      "subject": "INV-H49FH8"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-XFXJY7",
+      "items": [
+        "sha256:b037e62d4a75ba33350adc80019815c62116948aaccdb5a8a94709273169a4f3"
+      ],
+      "reason": "Updated evidence bullets [19]-[21] from 3.1.1 to 3.2.0 and refreshed sidecar reference anchors [9], [10], [19]-[21] against candidate tree acc5f983.",
+      "sources": [
+        {
+          "blob": "14db55321eb23b546b23e668f79ba74553650fb1",
+          "path": "mcp/pyproject.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/pyproject.toml"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "b0690ffc754996340acf060c259c430ceb8f0986",
+            "content": "sha256:1d7b9c67438cd6b3cafd1f00d033b160a6ca4da6b73eaa09e76bb15f92c313e6",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "37769bf4735fae9d511425c931d76be899080a9a",
+            "content": "sha256:c3cac5a3dea814f9588ab3e04bb290c96f0a7b7edf6e75efbd40df8b45781248",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-D34EAS"
+        },
+        {
+          "after": {
+            "blob": "14db55321eb23b546b23e668f79ba74553650fb1",
+            "content": "sha256:3f8fdb8538e73b0eac551ee29a8e5a0713f989f9ea7c35bb114121a2c0f1b6e1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "3b633f3c26957d56a13eaf1e26e6cf40f7eac483",
+            "content": "sha256:70003acce60b80beda7faad4072dd18ffe61c580d63437713bacf2bf7f2cf5b6",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-K7SH9W"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-XPYYCJ",
+      "items": [
+        "sha256:8ceff4cd75272b263ebe4a437baf370bbcf79859f19ae6adae11bea5713a34ba"
+      ],
+      "reason": "Version bump 3.1.1->3.2.0 in mcp/pyproject.toml and pure-lock refresh in mcp/uv.lock preserved all declared dependency ranges and documented exceptions; re-anchored RLZ-K7SH9W and RLZ-D34EAS.",
+      "revision": 1,
+      "subject": "INV-41H1CS"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c2627cd47a36240a0e5edd89ccceb161755d0d5c",
+            "content": "sha256:723f0d7d8eaa7eaf111db591fd121c081269370bbabd07a6b7214268186e2e47",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "CONTRIBUTING.md"
+          },
+          "before": {
+            "blob": "29cf47d7e274427824d534feb726f30d1c3099d0",
+            "content": "sha256:a0108c6511a450fd97b6c8724aafa340a84a32c105fc35ea7e5c4583024cba79",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "CONTRIBUTING.md"
+          },
+          "id": "RLZ-FS0ZY3"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-XRPXD4",
+      "items": [],
+      "reason": "Freeze 3 M-2 edit to CONTRIBUTING.md:149-153 added the Playwright lock row and 4th pre-commit check without altering timing-sensitive test guidance; re-anchored RLZ-FS0ZY3.",
+      "revision": 1,
+      "subject": "INV-7AAS8F"
+    },
+    {
+      "disposition": "changed",
+      "effect": "restore",
+      "id": "ROW-Y1AG6T",
+      "items": [],
+      "reason": "Audited docs/install/codex.md at 3.2.0 candidate tree acc5f983 and re-pointed its three Paseo server fixture links from paseo-0-16 to paseo-0-17: toCodexMcpConfig still omits per-server timeout on stdio and HTTP/SSE transports, and install steps, startup allowlist, modes, and CODEX_HOME guidance remain accurate.",
+      "revision": 16,
+      "subject": "DPD-GNFCSM"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ZQDBB8",
+      "items": [
+        "sha256:f1c613c2e1202635f9257a4ded9d9f6390f2b0d6271ce2edf9788fe73a8a2dad"
+      ],
+      "reason": "Withdrew superseded historical APSW pin bullet [168] and corrected [356] to state the apsw>=3.53.4.0,<4 3.x range in mcp/pyproject.toml:22-28; all other mcp/overview.md prose remains accurate.",
+      "sources": [
+        {
+          "blob": "f370516b289af1087dec35c1fb50ef208fd94ae6",
+          "path": "mcp/certification-profile-v1.json"
+        },
+        {
+          "blob": "14db55321eb23b546b23e668f79ba74553650fb1",
+          "path": "mcp/pyproject.toml"
+        },
+        {
+          "blob": "b0690ffc754996340acf060c259c430ceb8f0986",
+          "path": "mcp/uv.lock"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:5e6511703d619aaa6122f5ff88e4325246655906c526f344962a6e86c4479db9",
+      "record": "DPD-06057Y",
+      "revision": 22,
+      "writer": {
+        "at": "2026-12-01T17:36:58+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261125-DEP-L32",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "9a8b7c6d-1234-4e5f-8a9b-120117110004",
+        "task": "261125-DEP"
+      }
+    },
+    {
+      "contentDigest": "sha256:5e73e4cf4bdcb04485194bbfd45b7cbd20c999f8363f9aedd42bb97bb66bb5ca",
+      "record": "DPD-0K35N0",
+      "revision": 19,
+      "writer": {
+        "at": "2026-12-01T19:42:02+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261125-DEP-L32",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "9a8b7c6d-1234-4e5f-8a9b-120117110004",
+        "task": "261125-DEP"
+      }
+    },
+    {
+      "contentDigest": "sha256:e574179c58c6e874b821541e808ac236137a5c9d193aea2fe248eff6e6a8cf90",
+      "record": "DPD-3E9E2R",
+      "revision": 22,
+      "writer": {
+        "at": "2026-12-01T17:36:58+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261125-DEP-L32",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "9a8b7c6d-1234-4e5f-8a9b-120117110004",
+        "task": "261125-DEP"
+      }
+    },
+    {
+      "contentDigest": "sha256:9c074b9be2c1578919fd06ac5c805b3216e04fc30fbef48d3a76e1b005489e52",
+      "record": "DPD-633P3W",
+      "revision": 27,
+      "writer": {
+        "at": "2026-12-01T19:42:02+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261125-DEP-L32",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "9a8b7c6d-1234-4e5f-8a9b-120117110004",
+        "task": "261125-DEP"
+      }
+    },
+    {
+      "contentDigest": "sha256:8cb190bd51181a1829cb7761e8587f0157bb5b74bb761d337136c5f15a25d419",
+      "record": "DPD-78737N",
+      "revision": 54,
+      "writer": {
+        "at": "2026-12-01T19:42:02+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261125-DEP-L32",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "9a8b7c6d-1234-4e5f-8a9b-120117110004",
+        "task": "261125-DEP"
+      }
+    },
+    {
+      "contentDigest": "sha256:864a0f5ae3a755721e83088e2576c3621429c3ab3ca6c80dc0de14f6da98a6a4",
+      "record": "DPD-86HJGF",
+      "revision": 39,
+      "writer": {
+        "at": "2026-12-01T17:36:58+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261125-DEP-L32",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "9a8b7c6d-1234-4e5f-8a9b-120117110004",
+        "task": "261125-DEP"
+      }
+    },
+    {
+      "contentDigest": "sha256:c26931d9d95f5530f0f50f4eb9ca721ae150766bfb6a030e1a8786cd8be1fd61",
+      "record": "DPD-8PE0G9",
+      "revision": 29,
+      "writer": {
+        "at": "2026-12-01T17:36:58+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261125-DEP-L32",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "9a8b7c6d-1234-4e5f-8a9b-120117110004",
+        "task": "261125-DEP"
+      }
+    },
+    {
+      "contentDigest": "sha256:b6a98c0933782434f6a66c25812b87cc3da6d6efbb759ec0fc7b68df9fd208ab",
+      "record": "DPD-CZBR1Q",
+      "revision": 29,
+      "writer": {
+        "at": "2026-12-01T17:36:58+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261125-DEP-L32",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "9a8b7c6d-1234-4e5f-8a9b-120117110004",
+        "task": "261125-DEP"
+      }
+    },
+    {
+      "contentDigest": "sha256:472d98547314b3349d9b16df0f20ab761dcfddb5e1e49c65d337d90957d523de",
+      "record": "DPD-FR0VZP",
+      "revision": 26,
+      "writer": {
+        "at": "2026-12-01T17:36:58+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261125-DEP-L32",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "9a8b7c6d-1234-4e5f-8a9b-120117110004",
+        "task": "261125-DEP"
+      }
+    },
+    {
+      "contentDigest": "sha256:201e739a14609245da56bde0f95dd490785537bc9f0c12926f583770c7b36ffc",
+      "record": "DPD-GHEXS9",
+      "revision": 26,
+      "writer": {
+        "at": "2026-12-01T17:36:58+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261125-DEP-L32",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "9a8b7c6d-1234-4e5f-8a9b-120117110004",
+        "task": "261125-DEP"
+      }
+    },
+    {
+      "contentDigest": "sha256:54c20dee497bedbded567ccb9cac390de3b427760e750a269b249762a2f7761d",
+      "record": "DPD-GNFCSM",
+      "revision": 16,
+      "writer": {
+        "at": "2026-12-01T17:36:58+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261125-DEP-L32",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "9a8b7c6d-1234-4e5f-8a9b-120117110004",
+        "task": "261125-DEP"
+      }
+    },
+    {
+      "contentDigest": "sha256:7e9f3d73c7a495c099cb280617d4259441999a6f46fd40652c5289b11f183c08",
+      "record": "DPD-K2QMWQ",
+      "revision": 34,
+      "writer": {
+        "at": "2026-12-01T17:36:58+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261125-DEP-L32",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "9a8b7c6d-1234-4e5f-8a9b-120117110004",
+        "task": "261125-DEP"
+      }
+    },
+    {
+      "contentDigest": "sha256:55709ec252ca6d09d39850abb256b2011ee1e6d80785f3f8fd260091238e9ea8",
+      "record": "DPD-Q4APMS",
+      "revision": 41,
+      "writer": {
+        "at": "2026-12-01T17:36:58+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261125-DEP-L32",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "9a8b7c6d-1234-4e5f-8a9b-120117110004",
+        "task": "261125-DEP"
+      }
+    },
+    {
+      "contentDigest": "sha256:ae2c3483faa645ad984dea610e6438dafdd3e96a7a80901a13c6f75338158d4e",
+      "record": "DPD-XV7QBE",
+      "revision": 21,
+      "writer": {
+        "at": "2026-12-01T17:36:58+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261125-DEP-L32",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "9a8b7c6d-1234-4e5f-8a9b-120117110004",
+        "task": "261125-DEP"
+      }
+    }
+  ]
+}

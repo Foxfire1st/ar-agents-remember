@@ -616,8 +616,9 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:2
 - **Retained historical source account — superseded by the current route account:** The one workspace rule and the selection that follows it. [273]
 - **Retained historical source account — superseded by the current route account:** D13's repair, on the registered operation's own resolution path. [162]
 - **Retained historical source account — superseded by the current route account:** The declared legacy exclusion, and the enumeration case that keeps a fourth launch point from appearing silently. [163]
-- **Retained historical source account — superseded by the current route account:** The exact binary-wheel pin and the in-file reason tying it to the session build option. [168]
-- The derived knowledge index pins APSW exactly and names the build-time SQLite features its schema requires; knowledge remains text in Git. [356]
+
+- The derived knowledge index declares its SQLite binding (`apsw>=3.53.4.0,<4`) as a 3.x range and names the build-time SQLite features its schema requires; knowledge remains text in Git. [356]
+
 - **Retained historical source account — superseded by the current route account:** The storage home and the one-way import direction, declared as charter wording only. [170]
 - **Retained historical source account — superseded by the current route account:** The storage package's own boundary statement. [171]
 - **Retained historical source account — superseded by the current route account:** The one canonical encoder, its policy and its duplicate-key-refusing decoder. [172]
