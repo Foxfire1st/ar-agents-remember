@@ -1,0 +1,202 @@
+{
+  "path": "mcp/tests/paseo_live_host.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "c420af111869d2cb5879661331ad6debefb5492b",
+        "content": "sha256:057fb425357e1faa1dcfd89cacdc9b59118c569c502a6750dd0837d67a615b3f",
+        "locator": {
+          "kind": "symbol",
+          "name": "require_live_opt_in"
+        }
+      },
+      "id": "RLZ-X73JA9",
+      "invariant": "INV-121Q7W",
+      "origin": {
+        "handoffEntry": "L69-I2-C1-F1-live-opt-in",
+        "leaf": "261112-BUG-L69"
+      },
+      "rationale": "Skips the live-host lane before any world is built unless the run's configuration has --live-paseo-host on.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "The lane's opt-in is the command-line option, read before the world is built.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c420af111869d2cb5879661331ad6debefb5492b",
+            "content": "sha256:057fb425357e1faa1dcfd89cacdc9b59118c569c502a6750dd0837d67a615b3f",
+            "locator": {
+              "kind": "symbol",
+              "name": "require_live_opt_in"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "10": {
+      "note": "A process id is checked again just before each signal.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c420af111869d2cb5879661331ad6debefb5492b",
+            "content": "sha256:1babffb3cb32f50b5dee0111a8c9a76ee088b60be7697a4335b49b3dffabd172",
+            "locator": {
+              "kind": "symbol",
+              "name": "_signal_if_still_naming"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "11": {
+      "note": "The stand-in tool server a seat hands off through.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c420af111869d2cb5879661331ad6debefb5492b",
+            "content": "sha256:ae1292c8d6dd56592911dc53c1fad6733fe706d9c84c4f12cb9b37ce4887f54b",
+            "locator": {
+              "kind": "symbol",
+              "name": "stub_server"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "The world's environment is an allowlist of the running process's variables plus the world's own folders.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c420af111869d2cb5879661331ad6debefb5492b",
+            "content": "sha256:686f09aadb778cb6f2184137f17ca9ad07e838cd1aea0a45b9ca4685067ae635",
+            "locator": {
+              "kind": "symbol",
+              "name": "_world_environment"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "The variables of the running process that the world keeps.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c420af111869d2cb5879661331ad6debefb5492b",
+            "content": "sha256:27055bf2481155b547a1707b8d33f0e2cc4f8cc883908e05c5ecc63a578e1fa2",
+            "locator": {
+              "kind": "symbol",
+              "name": "_KEPT_NAMES"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "A free port that is never a reserved default.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c420af111869d2cb5879661331ad6debefb5492b",
+            "content": "sha256:4592e3e8e6491a818b3ce2ec2b8e7cd9668cb1526737dfc808833b4503d67dc1",
+            "locator": {
+              "kind": "symbol",
+              "name": "free_port"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "5": {
+      "note": "The world's folders and the host settings block the product's parser accepts.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c420af111869d2cb5879661331ad6debefb5492b",
+            "content": "sha256:8b70628a1535997b40b68462f8b420788d9d4fea1963ae1d1705f4efa7e67770",
+            "locator": {
+              "kind": "symbol",
+              "name": "open_world"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "6": {
+      "note": "The login is copied only with at least an hour left, and only its expiry is read.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c420af111869d2cb5879661331ad6debefb5492b",
+            "content": "sha256:f6b5fe16f6ba4251b461bfcc928303b11487fc0c410478ec0706085b0d33d0a6",
+            "locator": {
+              "kind": "symbol",
+              "name": "copy_claude_credential"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "7": {
+      "note": "Host provision and stop run the checkout's own CLI on the world's settings and fail on a non-JSON or not-ok answer.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c420af111869d2cb5879661331ad6debefb5492b",
+            "content": "sha256:562abf77423324b2a6abe7e04c2c06cab34e062a33960cb42b131703d21a1b83",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_host_command"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "8": {
+      "note": "The stop always removes the login copy, scans for survivors, ends them and fails naming them.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c420af111869d2cb5879661331ad6debefb5492b",
+            "content": "sha256:a944e8aa0a2346a5dc114bd5c9e29ffe07b3a164847639fd0a8f912e26c60ade",
+            "locator": {
+              "kind": "symbol",
+              "name": "stop_world"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "9": {
+      "note": "Survivors are found through `/proc`, leaving out the caller's ancestors.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c420af111869d2cb5879661331ad6debefb5492b",
+            "content": "sha256:8aeffd12ee5ad6e7331c678aaa16de7250969b80f2610205a634e708299d9c54",
+            "locator": {
+              "kind": "symbol",
+              "name": "processes_naming"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -1,9 +1,9 @@
 {
   "confirmed": {
-    "codeTree": "a979bcb27f70afc1850bcca83e4b029b7dae6687",
-    "commit": "970acd0c27cf03760dac70ee1ed426acbea0d1e4",
+    "codeTree": "5b28e4d8e5ab8236460d5d01968ad3d8abd73193",
+    "commit": "6aee068cc5edc9a01d71298dd164bd78801191f5",
     "role": "curator",
-    "statement": "Re-read the pytest bootstrap design note against BUG-L69 tree a979bcb2 (code 970acd0c, synced with L76 and L78; this leaf's diff is the one reviewed at 834a7f2a, and the document itself is unchanged by L76 and L78): its budget, selection, worker and lane sections still hold; pyproject.toml only adds tmp_path_retention_policy and conftest.py only adds the per-test data-home and module-folder fixtures, which the note does not describe. L78 added one unit-regression module to the lane catalog; the note's account of the integration lanes and the bootstrap still holds, as L78 confirmed.",
+    "statement": "Re-read the pytest bootstrap design note against freeze 6, code tree 5b28e4d8: its isolation section holds, since conftest removes inherited credentials and live-provider opt-ins, AR_LIVE_PASEO_HOST included, and the live-host lane opts in on its command line; its budget, selection and lane sections still hold, its integration tests being the two lanes conftest skips before import, while the provider-conformance live module, which the note does not describe, is integration-marked by its own pytestmark.",
     "task": "261112-BUG-L69",
     "uncommitted": true
   },
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 55,
+  "revision": 56,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -26,12 +26,12 @@
       "path": "pyproject.toml"
     },
     {
-      "blob": "7ba541e5fe2cce94d7fe7f45722aae6c0d3a0235",
+      "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
       "kind": "file",
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "634e12133ddab010c1d81bec2cfe78ee82326179",
+      "blob": "41486591667ddb4309bd74ac80383e8f847da1b4",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -103,12 +103,12 @@
     },
     {
       "anchor": {
-        "blob": "634e12133ddab010c1d81bec2cfe78ee82326179",
+        "blob": "41486591667ddb4309bd74ac80383e8f847da1b4",
         "content": "sha256:d9b7e0188bd0ee0c0269b7c93f6679bcd732b61c41bd52a399aa6d82b50f5ff1",
         "locator": {
-          "end": 882,
+          "end": 883,
           "kind": "line_range",
-          "start": 880
+          "start": 881
         },
         "path": "mcp/tests/test-evidence-lanes.toml"
       },
@@ -129,14 +129,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-01T00:22:12+01:00",
+    "at": "2026-12-01T04:05:38+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "claude",
     "leaf": "261112-BUG-L69",
     "model": "claude-opus-5-5",
     "role": "curator",
-    "seat": "5897bb45-9262-4404-a9e8-5a099f4cf721",
+    "seat": "a4354dbd-fd58-4f43-be35-d67006aad81f",
     "task": "261112-BUG"
   }
 }

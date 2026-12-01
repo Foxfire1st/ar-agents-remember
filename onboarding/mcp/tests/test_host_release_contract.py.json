@@ -3,7 +3,24 @@
   "proves": [
     {
       "anchor": {
-        "blob": "f50bb8a3613032175dfbd4a66cd4e91f6f1c1b02",
+        "blob": "8661e75de6c38c8e0be777c89ae361830f7ec747",
+        "content": "sha256:cae0a20a11eb68589ff854a24d2bf73afc0039e7979f9eb7de53bf97010b32ab",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_plugin_pin_drift_fails_release_concordance"
+        }
+      },
+      "facet": "scripts/check-host-contract.py reports nothing on the shipped tree, so the contract, host manifest, lock root, the @getpaseo/cli lock entry and the plugin SDK pin agree; a copy whose plugin SDK names another release is refused.",
+      "id": "PRF-JF0APC",
+      "invariant": "INV-JS6GJ7",
+      "origin": {
+        "handoffEntry": "BUG-R72@v1 amendment 3 item 2 / JS6GJ7",
+        "leaf": "261112-BUG-L69"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "8661e75de6c38c8e0be777c89ae361830f7ec747",
         "content": "sha256:cae0a20a11eb68589ff854a24d2bf73afc0039e7979f9eb7de53bf97010b32ab",
         "locator": {
           "kind": "symbol",
@@ -17,6 +34,23 @@
         "handoffEntry": "MIK-R96@v1 §2",
         "leaf": "260928-MIK-L96"
       }
+    },
+    {
+      "anchor": {
+        "blob": "8661e75de6c38c8e0be777c89ae361830f7ec747",
+        "content": "sha256:9a69ade361540b4e014ed7d3220c80a06a1947e92638eab0f8fcf0422e3a0b5b",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_host_contract_manifest_lock_and_plugin_sdk_name_one_host_release"
+        }
+      },
+      "facet": "Reading the packaged files: the host contract names @getpaseo/cli, the host manifest's only dependency and the lock root's dependency are that package at the contract's version, every top-level node_modules/@getpaseo/* lock entry carries the same version, the plugin's @getpaseo/plugin development dependency equals it, and the plugin manifest's >= minimum admits it.",
+      "id": "PRF-ZY0HEY",
+      "invariant": "INV-JS6GJ7",
+      "origin": {
+        "handoffEntry": "BUG-R72@v1 amendment 3 item 2 / JS6GJ7",
+        "leaf": "261112-BUG-L69"
+      }
     }
   ],
   "realizes": [],
@@ -26,7 +60,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f50bb8a3613032175dfbd4a66cd4e91f6f1c1b02",
+            "blob": "8661e75de6c38c8e0be777c89ae361830f7ec747",
             "content": "sha256:cae0a20a11eb68589ff854a24d2bf73afc0039e7979f9eb7de53bf97010b32ab",
             "locator": {
               "kind": "symbol",
@@ -42,7 +76,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f50bb8a3613032175dfbd4a66cd4e91f6f1c1b02",
+            "blob": "8661e75de6c38c8e0be777c89ae361830f7ec747",
             "content": "sha256:ddba604a888f7451816b1701378764fd98be8fe06eaefae32c1684048ff5c5f3",
             "locator": {
               "kind": "symbol",
@@ -53,12 +87,12 @@
         },
         {
           "anchor": {
-            "blob": "f50bb8a3613032175dfbd4a66cd4e91f6f1c1b02",
+            "blob": "8661e75de6c38c8e0be777c89ae361830f7ec747",
             "content": "sha256:d8d159f3e0f9f92134223b1712c163176e210bb49370b1600873d10d34407b0a",
             "locator": {
-              "end": 83,
+              "end": 115,
               "kind": "line_range",
-              "start": 58
+              "start": 90
             }
           },
           "kind": "test"
@@ -70,11 +104,27 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f50bb8a3613032175dfbd4a66cd4e91f6f1c1b02",
+            "blob": "8661e75de6c38c8e0be777c89ae361830f7ec747",
             "content": "sha256:baf46569022e02c0c12a278b0f5efb7f0e0ebe322ead71b6dd9a5c4fc7a8ef9d",
             "locator": {
               "kind": "symbol",
               "name": "test_retired_selector_notice_once_on_each_public_command_and_dashboard_line"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "5": {
+      "note": "The packaged-files case: the host contract, host manifest, lock root and every top-level `@getpaseo` lock entry name one release, the plugin SDK pin equals it, and the plugin manifest's minimum admits it.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8661e75de6c38c8e0be777c89ae361830f7ec747",
+            "content": "sha256:9a69ade361540b4e014ed7d3220c80a06a1947e92638eab0f8fcf0422e3a0b5b",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_host_contract_manifest_lock_and_plugin_sdk_name_one_host_release"
             }
           },
           "kind": "test"

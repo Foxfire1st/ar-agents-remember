@@ -1,0 +1,90 @@
+{
+  "path": "mcp/tests/test_paseo_live_host_world.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "d403dab68ce83a4429da20de014c4e808d0f0fde",
+        "content": "sha256:f3d2ade306eee432bd1001bc6527ea122661ebf379977f540ca537bdb60086d0",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_an_exported_opt_in_variable_neither_survives_the_run_nor_opts_the_lane_in"
+        }
+      },
+      "facet": "conftest's strip removes AR_LIVE_PASEO_HOST, and each of the 23 harness and cloud credentials the suffix rule misses, from a plain mapping and keeps PATH; with the variable set again in the environment, require_live_opt_in still skips (naming --live-paseo-host) when the option is off and passes when it is on.",
+      "id": "PRF-G7M19M",
+      "invariant": "INV-121Q7W",
+      "origin": {
+        "handoffEntry": "L69-I2-C1-F1-live-opt-in",
+        "leaf": "261112-BUG-L69"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "An exported opt-in variable is stripped and does not opt the lane in; only the command-line option does.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d403dab68ce83a4429da20de014c4e808d0f0fde",
+            "content": "sha256:f3d2ade306eee432bd1001bc6527ea122661ebf379977f540ca537bdb60086d0",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_an_exported_opt_in_variable_neither_survives_the_run_nor_opts_the_lane_in"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "The world's environment keeps no runner session, login, key or selector, and its folders lie in the world.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d403dab68ce83a4429da20de014c4e808d0f0fde",
+            "content": "sha256:39e48de0442b5cfa9cc49573064f4f33e03e5ed56d1de3caa3274aa92731d038",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_world_keeps_no_session_login_or_selector_of_the_process_that_runs_it"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "A failed stop still ends and names the processes left in the world and removes the login copy.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d403dab68ce83a4429da20de014c4e808d0f0fde",
+            "content": "sha256:ceefee9ffa8d31682102c5be64f929f3190e2931513e6dc51dd4f008102b1071",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_failed_stop_still_ends_and_names_every_process_left_in_the_world"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "A failed removal of the login copy still ends and names the processes left in the world.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d403dab68ce83a4429da20de014c4e808d0f0fde",
+            "content": "sha256:2cb3e0d55fb99344e49334e942cedef817df8099134895c42e492b6be906d8d8",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_failed_credential_removal_still_ends_and_names_every_process_left_in_the_world"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}
