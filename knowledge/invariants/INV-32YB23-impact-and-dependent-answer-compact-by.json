@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Realized across application/knowledge_queries.py, mcp/tools/knowledge_views/marks_rows.py, and mcp/tools/knowledge_views/record_compact.py and proven by test_knowledge_read_defaults.py."
+  },
+  "applicability": "All knowledge_read view dispatchers reading ReadToolRequest.compact (impact, search, dependent, and record).",
+  "conditions": [
+    "ReadToolRequest.compact and knowledge_read compact accept bool | None = None.",
+    "effective_compact(view, compact) returns compact when explicitly supplied, True when None on impact or dependent, and False when None on all other views.",
+    "impact binds its continuation scope digest to the resolved effective compact boolean.",
+    "dependent passes include_moving_commit=not compact to DependentRead so compact reads skip moving-commit history walks while explicit compact=False preserves full attribution."
+  ],
+  "exclusions": [
+    "Unused duplicate copies in knowledge_views/record_views.py are out of scope (D167)."
+  ],
+  "id": "INV-32YB23",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_knowledge_read_defaults.py::test_impact_defaults_compact_and_explicit_false_returns_full_rows, ::test_dependent_defaults_compact_and_explicit_false_returns_full_rows; real tree: impact compact 1260 tokens, dependent(staleOnly=true) 1450 tokens / 19 rows with overflow=false"
+      ],
+      "path": "curation-handoff-run1.json"
+    },
+    "handoffEntry": "BUG-R79@v1 §3",
+    "leaf": "261112-BUG-L79",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "impact and dependent answer compact by default, an explicit compact=false returns the full shape, and the impact continuation digest binds the resolved boolean.",
+  "supersedes": [],
+  "title": "impact and dependent default to compact=true via shared effective_compact",
+  "writer": {
+    "at": "2026-12-01T17:57:18+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L79",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "9e3c5a17-4b82-4f90-a6d1-120117300001",
+    "task": "261112-BUG"
+  }
+}

@@ -222,9 +222,11 @@ The mounted `knowledge_read` registration describes the `writers` view as per-wr
 
 - Current composed PUBLIC_TOOLS declares 44 ordinary names; the 41-name predecessor membership is historical. This is source declaration only, not runtime advertisement or execution. [29]
 [2] mcp/src/agents_remember/mcp/registration/knowledge.py — lines 95-97
-[3] mcp/src/agents_remember/mcp/registration/knowledge.py — lines 90-99
-[4] mcp/src/agents_remember/mcp/registration/knowledge.py — lines 85-98
-[5] mcp/src/agents_remember/mcp/registration/knowledge.py — lines 89-91
+- `_register_knowledge_read` binds `knowledge_read` with `view` before optional `memoryRoot` and delegates to `tools.knowledge_read_payload`. [3]
+
+- `knowledge_read` accepts nullable `compact: bool | None = None` alongside its pairing and query selectors. [4]
+
+- `knowledge_read`'s docstring advertises all eleven views, compact defaults, optional `memoryRoot`, and both CLI writer commands within 500 characters. [5]
 
 - The integrity registrar mounts `knowledge_integrity_check` for converted-tree validation and leaf worklist reporting. [6]
 

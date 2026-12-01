@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "ddc0b0f2151bdab3e15b79aeae7f31f6915a3ddc",
-    "commit": "66a84d133dec7bee21303761ddc69ed02f5678a9",
+    "codeTree": "4df4d1089db984855b5545424079443788e54969",
+    "commit": "9d465fb438736deb20ca50a35be3fec482755025",
     "role": "curator",
-    "statement": "docs/design/python-pytest-bootstrap.md holds at code 66a84d133 with L69 increment 3 freeze 4 (tree ddc0b0f2): line 19 now states unit_case_budget = 10500 and integration_case_budget = 2000, matching pyproject.toml:371-372; its budgets, selection, worker, isolation and certification sections remain true.",
-    "task": "261112-BUG-L69",
+    "statement": "docs/design/python-pytest-bootstrap.md holds unchanged at candidate tree 4df4d108: test-evidence-lanes.toml only adds test_knowledge_read_defaults.py to unit-regression, shifting the Commands anchor to lines 891-893 while leaving all policy, budget, command, and isolation statements true.",
+    "task": "261112-BUG-L79",
     "uncommitted": true
   },
   "document": "docs/design/python-pytest-bootstrap.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 58,
+  "revision": 60,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -31,7 +31,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "7fd8d8711249af360b180fcac924679aadc00c25",
+      "blob": "6927644eebcde470ddba3f4056c3456e02d9ef16",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -106,12 +106,12 @@
     },
     {
       "anchor": {
-        "blob": "7fd8d8711249af360b180fcac924679aadc00c25",
+        "blob": "6927644eebcde470ddba3f4056c3456e02d9ef16",
         "content": "sha256:d9b7e0188bd0ee0c0269b7c93f6679bcd732b61c41bd52a399aa6d82b50f5ff1",
         "locator": {
-          "end": 891,
+          "end": 893,
           "kind": "line_range",
-          "start": 889
+          "start": 891
         },
         "path": "mcp/tests/test-evidence-lanes.toml"
       },
@@ -134,14 +134,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-01T12:11:07+01:00",
+    "at": "2026-12-01T18:31:48+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L69",
+    "leaf": "261112-BUG-L79",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "8c4a1d3e-6b29-4f71-a3e8-120111560001",
+    "seat": "9e3c5a17-4b82-4f90-a6d1-120117300001",
     "task": "261112-BUG"
   }
 }

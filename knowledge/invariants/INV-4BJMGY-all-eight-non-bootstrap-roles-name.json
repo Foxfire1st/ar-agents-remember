@@ -7,14 +7,14 @@
     ],
     "justification": "Spans twelve Tier-1 role and operation instruction files plus pointer-uniqueness enforcement; omitting tool-named knowledge_read view cues causes agents to skip text-bearing retrieval or overgrow compiled capsule and Turn-1 wire token ceilings."
   },
-  "applicability": "Canonical Tier-1 role and operation instruction capsules compiled for the eight non-Bootstrap roles (Architect, Orchestrator, Manager, Worker, Reviewer, Investigator, Curator, and Consolidator) and enforced by wire-budget and pointer-uniqueness tests.",
+  "applicability": "Tier-1 role capsules for Architect, Orchestrator, Manager, Worker, Reviewer, Investigator, Curator, and Consolidator.",
   "conditions": [
-    "Compiled capsules remain within all 37 COMPILED_CAPSULE_TOKEN_CEILINGS and role WIRE_TOKEN_CEILINGS.",
-    "Manager's Reference index routes to reference/knowledge/commands.md via the unique [`knowledge_read`] pointer label."
+    "Reviewer role text separates code-lane one knowledge_read view=impact sweep over changed files (compact default) from memory-lane dependent(staleOnly=true) rather than per-file source_context loops.",
+    "Curator role text cues batching up to 25 recordIds in records rather than one ID per call while preserving the pinned one-writer sentence.",
+    "All 37 compiled capsule ceilings and all wire token ceilings pass without raising any ceiling."
   ],
   "exclusions": [
-    "Bootstrap role, core/every-role.md, and shared operations/coordination.md remain untouched.",
-    "Packaged runtime copies are regenerated via scripts/renew-instructions.py rather than hand-edited."
+    "Bootstrap, core/every-role.md, and shared operations/coordination.md remain untouched."
   ],
   "id": "INV-4BJMGY",
   "origin": {
@@ -28,20 +28,20 @@
     "leaf": "261112-KNO-L14",
     "task": "261112-KNO"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "All eight non-Bootstrap roles name knowledge_read and their role-appropriate views (impact, search, records, and dependent(compact=true) triage where applicable) in Tier-1 capsules within all 37 compiled capsule ceilings and all wire token ceilings without touching Bootstrap, core/every-role.md, or shared operations/coordination.md.",
+  "statement": "All eight non-Bootstrap roles name knowledge_read and their role-appropriate views (including Reviewer's single code-lane impact sweep over changed files with compact default plus memory-lane dependent(staleOnly=true), and Curator's batched recordIds up to 25 in records) in Tier-1 capsules within all 37 compiled capsule ceilings and all wire token ceilings without touching Bootstrap, core/every-role.md, or shared operations/coordination.md.",
   "supersedes": [],
-  "title": "Tier-1 role capsules cue knowledge_read views within token ceilings",
+  "title": "Tier-1 role capsules cue knowledge_read views and batching within ceilings",
   "writer": {
-    "at": "2026-11-27T18:29:49+01:00",
+    "at": "2026-12-01T17:57:18+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-KNO-L14",
+    "leaf": "261112-BUG-L79",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "b3c99746-f800-5893-bdb3-233959f70423",
-    "task": "261112-KNO"
+    "seat": "9e3c5a17-4b82-4f90-a6d1-120117300001",
+    "task": "261112-BUG"
   }
 }

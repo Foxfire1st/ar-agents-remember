@@ -5,12 +5,14 @@
     ],
     "justification": "The derived v8 ix_fts index, minimal MCP registration and 5,000-token answer bound, and bounded impact/search/records/compact-dependent query builders jointly deliver complete drafting and verification retrieval without expanding the MCP tool roster or breaking token ceilings."
   },
-  "guarantee": "knowledge_read remains a single read-only MCP tool within role schema byte budgets and the 500-character raw description ceiling while serving deterministic Porter FTS5 live-record search, family-grouped impact, verbatim 20-record batch retrieval inside a 5,000-token bound with inline staleAnchors, and compact dependent rows backed by the derived v8 SQLite index.",
+  "guarantee": "knowledge_read remains a single read-only MCP tool within role schema byte budgets and the 500-character raw description ceiling (with optional memoryRoot via contractPath/repo_id) while serving deterministic Porter FTS5 live-record search, compact-by-default family-grouped impact and dependent views (preserving explicit compact=false for full shapes), verbatim 20-record batch retrieval inside a 5,000-token bound with inline staleAnchors, and bounded record(compact=true) projections strictly in the tool layer backed by the derived v8 SQLite index.",
   "id": "FAM-ZPQR9K",
   "members": [
     "INV-TT65V5",
     "INV-KTGZFV",
-    "INV-FM7P08"
+    "INV-FM7P08",
+    "INV-32YB23",
+    "INV-7VSV2E"
   ],
   "origin": {
     "handoff": {
@@ -20,24 +22,25 @@
     "leaf": "261112-KNO-L7",
     "task": "261112-KNO"
   },
-  "revision": 2,
+  "revision": 3,
   "routes": [
     "mcp/src/agents_remember/application",
     "mcp/src/agents_remember/mcp/registration",
+    "mcp/src/agents_remember/mcp/tools",
     "mcp/src/agents_remember/memory/knowledge_index",
     "mcp/src/agents_remember/models/tools"
   ],
   "schema": "ar-family/v1",
   "title": "Bounded drafting and verification queries on knowledge_read",
   "writer": {
-    "at": "2026-11-27T08:20:21+01:00",
+    "at": "2026-12-01T17:57:18+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L64",
+    "leaf": "261112-BUG-L79",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "f5500511-d459-5681-b091-6d0186621e40",
+    "seat": "9e3c5a17-4b82-4f90-a6d1-120117300001",
     "task": "261112-BUG"
   }
 }

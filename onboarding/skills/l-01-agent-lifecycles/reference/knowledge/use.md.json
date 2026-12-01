@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "d5a1d0937a7e21b6c28286535cf48625daaa195c",
+        "blob": "05e31e362a46956870b7d6a59eb7603c87cff391",
         "content": "sha256:b6c59a6eae3d3bbe1c83e40fba8fc2c26f4827f108e5491203c53cec52f4839d",
         "locator": {
           "end": 28,
@@ -22,8 +22,8 @@
     },
     {
       "anchor": {
-        "blob": "d5a1d0937a7e21b6c28286535cf48625daaa195c",
-        "content": "sha256:feb043b8a547edd5349bab15c7076b38ea26c959571946b9cb3f3e739768b453",
+        "blob": "05e31e362a46956870b7d6a59eb7603c87cff391",
+        "content": "sha256:f2927968374e7e03285a2aec85d63c03de5e23785a26c9a24c1649be4e40860c",
         "locator": {
           "kind": "file"
         }
@@ -34,12 +34,12 @@
         "handoffEntry": "KNO-R14@v1 R2",
         "leaf": "261112-KNO-L14"
       },
-      "rationale": "Provides the unified impact/search -> records -> dependent(compact=true) workflow, preserves INV-47NR7E brief guidance, and defines per-role boundaries for all eight non-Bootstrap roles.",
+      "rationale": "Documents optional memoryRoot, default compact=true on impact and dependent with explicit compact=false for full receipts/guarantees, bounded record(compact=true), single impact sweeps, and batched recordIds across all eight non-Bootstrap roles.",
       "role": "primary-authority"
     },
     {
       "anchor": {
-        "blob": "d5a1d0937a7e21b6c28286535cf48625daaa195c",
+        "blob": "05e31e362a46956870b7d6a59eb7603c87cff391",
         "content": "sha256:7432ba316cc012d7d4a181d0d8bff62a803dafce7ce5245d824cb0c13833286a",
         "locator": {
           "end": 7,
@@ -63,7 +63,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d5a1d0937a7e21b6c28286535cf48625daaa195c",
+            "blob": "05e31e362a46956870b7d6a59eb7603c87cff391",
             "content": "sha256:3b879a2b0c408e083de217ca7950b0c2a6d36c7d5c4926a70692ab11b441ba24",
             "locator": {
               "end": 9,
@@ -80,8 +80,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d5a1d0937a7e21b6c28286535cf48625daaa195c",
-            "content": "sha256:6b90ad192eab20bf91989ff1deab80e8d1910fc090d1c1e4fe5069178b5a3617",
+            "blob": "05e31e362a46956870b7d6a59eb7603c87cff391",
+            "content": "sha256:cff062fc1e2a156ccf1de4033a2b3a2a3ded379db63e3fcab3302b1d41cd006a",
             "locator": {
               "end": 28,
               "kind": "line_range",
@@ -97,7 +97,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d5a1d0937a7e21b6c28286535cf48625daaa195c",
+            "blob": "05e31e362a46956870b7d6a59eb7603c87cff391",
             "content": "sha256:2c76c3eef6ae563704aac4b0345e7779468e83acfc1fb8c307cc59f0c521040a",
             "locator": {
               "end": 28,
@@ -114,7 +114,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d5a1d0937a7e21b6c28286535cf48625daaa195c",
+            "blob": "05e31e362a46956870b7d6a59eb7603c87cff391",
             "content": "sha256:e07994749484189f4f01e220b70b550bf96f66dcd9e8b259ac974c628a4447da",
             "locator": {
               "end": 32,
@@ -131,8 +131,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d5a1d0937a7e21b6c28286535cf48625daaa195c",
-            "content": "sha256:7417f4a9b80b091d438ca16584e1390cfb902c72e3f8edb1ca24e645c20490c8",
+            "blob": "05e31e362a46956870b7d6a59eb7603c87cff391",
+            "content": "sha256:c05ca72ae534bd38879882e42d6b25eba27e49fbfd681e90261408aa1836496c",
             "locator": {
               "end": 70,
               "kind": "line_range",
@@ -148,7 +148,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "411d5fa8c340a2bf24f29f3049f3d3ef8e993345",
+            "blob": "05691afadd6cb2a866acaa6ec593edf376db07f1",
             "content": "sha256:3e8818385f268753c9b20f68d4df069d91eef0021d6c4d15706f15b07f693dd4",
             "locator": {
               "end": 34,
@@ -166,8 +166,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d5a1d0937a7e21b6c28286535cf48625daaa195c",
-            "content": "sha256:feb043b8a547edd5349bab15c7076b38ea26c959571946b9cb3f3e739768b453",
+            "blob": "05e31e362a46956870b7d6a59eb7603c87cff391",
+            "content": "sha256:f2927968374e7e03285a2aec85d63c03de5e23785a26c9a24c1649be4e40860c",
             "locator": {
               "kind": "file"
             }

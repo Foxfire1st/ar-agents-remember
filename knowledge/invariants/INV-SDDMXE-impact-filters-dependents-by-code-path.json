@@ -1,0 +1,48 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Realized across marks.py and knowledge_impact.py; an intersection filter or missing empty-scope guard would silently drop invariant-standing dependents or scan every repository dependent on an empty scope."
+  },
+  "applicability": "knowledge_impact._scope_dependents, knowledge_impact._scope_weaknesses, and scoped dependent_list and weakness_list reads.",
+  "conditions": [
+    "When both code_path and stands_on_records are supplied, _stands_on_scope matches any dependent standing on any path in code_path OR any record ID in stands_on_records before dependent_state runs.",
+    "_scope_dependents returns [] immediately without evaluating any dependent when both scope_paths and matched_invs are empty.",
+    "_scope_weaknesses passes WeaknessRead(paths=tuple(scope_set)) when folder is None so unrelated open weaknesses are never observed."
+  ],
+  "exclusions": [
+    "Folder-scoped weakness reads, which pass folder and leave WeaknessRead.paths as None.",
+    "Wire schema, ordering, or pagination counts of impact_view, which remain unchanged."
+  ],
+  "id": "INV-SDDMXE",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_knowledge_read_fast_dependent.py::test_an_impact_scope_evaluates_only_matching_dependents; mcp/tests/test_knowledge_read_fast_dependent.py::test_a_weakness_list_opens_the_selected_tree_once_and_filters_before_observing"
+      ],
+      "path": "curator-handoff-261130-FEA-L2.json"
+    },
+    "handoffEntry": "FEA-R02@v1 item 4",
+    "leaf": "261130-FEA-L2",
+    "task": "261130-FEA"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Impact filters dependents by code path OR matched record IDs in one pass before evaluating them, returns no dependents when both scopes are empty, and pre-filters weaknesses by the scope's code paths before observing their anchors.",
+  "supersedes": [],
+  "title": "Impact pre-filters dependents by path-or-record union and weaknesses by path",
+  "writer": {
+    "at": "2026-12-01T14:46:34+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261130-FEA-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "86a5a3a0-b176-407a-ad18-94a22d4aedee",
+    "task": "261130-FEA"
+  }
+}

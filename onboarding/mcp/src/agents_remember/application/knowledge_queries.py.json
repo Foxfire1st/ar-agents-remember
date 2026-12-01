@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "23b9654ac62eb6ccde4c7949ec4978e52afd6c9a",
+        "blob": "13c01eab142a77aa26002869c0e08781dbe2a7a8",
         "content": "sha256:6bcb77857b42795bade7031b0cf6a331e40e83a2c1bcfcb2c9348b70cc861d7e",
         "locator": {
           "kind": "symbol",
@@ -18,6 +18,24 @@
       },
       "rationale": "Pairs code trees automatically and dispatches impact, search, and records views inside knowledge_read with uniform continuation and refusal envelopes.",
       "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "13c01eab142a77aa26002869c0e08781dbe2a7a8",
+        "content": "sha256:d6505b7c30d7aafbae6b7c82b15490d68e76db0d2ac112c7ff5c7ea13e2f6da3",
+        "locator": {
+          "kind": "symbol",
+          "name": "_dispatch"
+        }
+      },
+      "id": "RLZ-WQ2NV2",
+      "invariant": "INV-32YB23",
+      "origin": {
+        "handoffEntry": "BUG-R79@v1 §3",
+        "leaf": "261112-BUG-L79"
+      },
+      "rationale": "It resolves effective_compact once for impact and search before the query runs, so an omitted value can never reach the impact view as false.",
+      "role": "unclassified"
     }
   ],
   "references": {
@@ -26,7 +44,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "23b9654ac62eb6ccde4c7949ec4978e52afd6c9a",
+            "blob": "13c01eab142a77aa26002869c0e08781dbe2a7a8",
             "content": "sha256:352529eee26f16f2212121df99c6d126b93240534313ca3258ae57136f063d9b",
             "locator": {
               "kind": "symbol",
@@ -42,7 +60,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "23b9654ac62eb6ccde4c7949ec4978e52afd6c9a",
+            "blob": "13c01eab142a77aa26002869c0e08781dbe2a7a8",
             "content": "sha256:6bcb77857b42795bade7031b0cf6a331e40e83a2c1bcfcb2c9348b70cc861d7e",
             "locator": {
               "kind": "symbol",
@@ -54,12 +72,12 @@
       ]
     },
     "3": {
-      "note": "`_dispatch` routes `impact`, `search`, and `records` requests to their application view functions.",
+      "note": "`_dispatch` resolves `effective_compact` once and routes `impact`, `search`, and `records` requests to their application view functions.",
       "targets": [
         {
           "anchor": {
-            "blob": "23b9654ac62eb6ccde4c7949ec4978e52afd6c9a",
-            "content": "sha256:a329801fb507ae7b63af33a0b45d2fb0f3bb19c618fadb51f92d2ec0a2b28bfd",
+            "blob": "13c01eab142a77aa26002869c0e08781dbe2a7a8",
+            "content": "sha256:d6505b7c30d7aafbae6b7c82b15490d68e76db0d2ac112c7ff5c7ea13e2f6da3",
             "locator": {
               "kind": "symbol",
               "name": "_dispatch"

@@ -143,12 +143,12 @@
       ]
     },
     "17": {
-      "note": "The lifecycle catalog lists this module as an exact consumer of `mcp/tests/_user_settings_guard.py` and `mcp/tests/fixtures/repository_profiles/node/package-lock.json`.\n\nAnchor: \"mcp/tests/evidence-lifecycle.toml\"",
+      "note": "The lifecycle catalog lists this module as an exact consumer of `mcp/tests/_user_settings_guard.py` and `mcp/tests/fixtures/repository_profiles/node/package-lock.json`.",
       "targets": [
         {
           "anchor": {
-            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
-            "content": "sha256:cf7fd50f7715c45552f94eacd04f2e837b9ec978ab79cd9ec1630a46075a82f0",
+            "blob": "b09d3a444b3bd5d8a3b46bc6732fe03297f7015f",
+            "content": "sha256:e110d2e598f38fe3b26dbd81e6801072a8a716142c21605ae9df5127a5eff735",
             "locator": {
               "kind": "file"
             },
