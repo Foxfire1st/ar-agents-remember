@@ -21,22 +21,18 @@ Names the publication tool calls that an MCP server running a stale installed bu
 
 Every other name — reads, previews, checkout work, host operations, messages and tool names this set does not list — returns `False`, so a newly added publication tool is not refused until it is named here.
 
-`stale_build_refusal(name, reading)` answers through `complete_tool_response` with `ok: false`, code `server-build-stale`, an error naming the loaded and installed digests and the remedy (restart or reconnect this MCP server, or restart the dashboard if it serves the call), and the reading as `buildCurrentness`. The answer boundary validates that payload against the shared `StaleBuildRefusalResponse` model instead of the tool's own response model, and keeps the whole stripped result as the answer.
+`stale_build_refusal(name, reading)` answers through `complete_tool_response` with `ok: false`, code `server-build-stale`, an error naming the loaded and installed digests and the remedy, and the reading as `buildCurrentness`. The remedy follows the process's declared way of serving: a seat server's error says to reconnect the tool server in this thread or reload the seat, because the seat's threads share that server and no one restarts it; every other process's error says to restart or reconnect this MCP server. Both errors add that the dashboard can be restarted if it serves the call. The answer boundary validates that payload against the shared `StaleBuildRefusalResponse` model instead of the tool's own response model, and keeps the whole stripped result as the answer.
 
 ## Evidence
 
 - The fixed publication-writer set. [1]
+- The per-tool registration wrapper consults this module only for a stale installed build, after argument validation. [8]
+- A `server-build-stale` payload validates against the shared refusal model. [9]
+- The answer boundary keeps the stripped whole result for a stale-build refusal. [10]
 - An explicit dry run is never a stale-build write. [2]
 - `knowledge_write` counts only with `commit` set to `True`. [3]
 - `citation_fix` counts unless it polls. [4]
 - `curator_coherence` counts only for the publish action. [5]
 - `task_doc` counts for every valid operation except the linkage report, imported lazily. [6]
 - The refusal answer carries code `server-build-stale`, both digests, the remedy and the reading. [7]
-
-- The per-tool registration wrapper consults this module only for a stale installed build, after argument validation. [8]
-
-
-- A `server-build-stale` payload validates against the shared refusal model. [9]
-
-
-- The answer boundary keeps the stripped whole result for a stale-build refusal. [10]
+- A seat server's refusal tells the caller to reconnect the tool server in this thread or reload the seat; every other process's refusal tells it to restart or reconnect this MCP server. [11]

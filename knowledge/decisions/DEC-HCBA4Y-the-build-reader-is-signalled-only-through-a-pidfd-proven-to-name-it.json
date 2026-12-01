@@ -1,0 +1,122 @@
+{
+  "admission": {
+    "criteria": [
+      "real_alternatives",
+      "constrains_future_work"
+    ],
+    "justification": "A start-time check before a raw signal and a start-time check after the pidfd were weighed against keeping the process between alive, and the chosen proof binds every later change to how the forwarder ends its reader."
+  },
+  "alternatives": [
+    {
+      "option": "Keep the process between alive, with the reader its unreaped child, until the forwarder has opened the reader's pidfd and checked through /proc that the reader is that process's child and still running, or has declined the pidfd; then the process between leaves on one byte, or on the end of its pipe, and is reaped by the deadline at the latest. Signal only through a pidfd proven this way; without one, send no signal.",
+      "reason": "While the process between lives and has not waited, the kernel keeps the reader's number, even for an ended reader, so a pidfd opened in that window names the reader; the proof needs no new channel, and its only cost is a process that lives a little longer within the start's deadline.",
+      "status": "chosen"
+    },
+    {
+      "option": "Record the reader's start time and compare it right before a signal sent by its number.",
+      "reason": "A comparison before a raw signal only narrows the race of a reused number; a pidfd removes it.",
+      "reconsider_when": "A declared platform has no pidfds and a stuck reader there must be ended at the deadline rather than left to end when its pipe closes.",
+      "status": "rejected"
+    },
+    {
+      "option": "Have the reader announce its start time with its number, and after opening the pidfd compare that start time and confirm through the handle that the process still lives.",
+      "reason": "Left to the Worker's choice among the sound ways; keeping the process between alive gives the same proof without a start time read from /proc and without a new field on the pipe.",
+      "reconsider_when": "The process between cannot be kept within the start's deadline, or it must leave at once after its fork.",
+      "status": "rejected"
+    }
+  ],
+  "consequences": [
+    "Where no pidfd is had (macOS, or a kernel that refuses one) or the proof fails, nothing is signalled and the start goes to the fallback or the call's error as for a timeout; the reader ends when it finds its pipe closed.",
+    "The process between waits on one thing only, the forwarder's byte or the end of that pipe, and holds no other descriptor. Still there just before the deadline, it is ended by its own number, which is safe because it is the forwarder's unreaped child, and reaped without a wait past the deadline (a child the kernel holds past it is the stated limit of the fallback decision).",
+    "The process between sets the end of children (SIGCHLD) to its default, so an inherited SIG_IGN does not let the kernel free the reader's number."
+  ],
+  "context": "At the deadline a stuck reader is ended. The reader is a grandchild that the double fork gives to init, which can reap it at any time, so its number can name another process by the time the forwarder signals.",
+  "decider": "The Architect (task decision log, 2026-11-23T21:01:51Z point 2, 2026-11-23T22:53:10Z and 2026-11-23T22:53:40Z, way (a)).",
+  "id": "DEC-HCBA4Y",
+  "links": [
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "3a006bdd2b29f570aa9ee214c643c076bd143695",
+        "content": "sha256:05f6238fcdf326233093a8c7d642beb3750d61951927593486b64c2a419fbf4b",
+        "locator": {
+          "kind": "symbol",
+          "name": "_pidfd_of"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/children.py"
+      }
+    },
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "3a006bdd2b29f570aa9ee214c643c076bd143695",
+        "content": "sha256:7ad6fbf94c36ec7c5ed35d8f3db3ce3b92d86b9aa64ccaa74657c726a4329e19",
+        "locator": {
+          "kind": "symbol",
+          "name": "_run_middle"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/children.py"
+      }
+    },
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "3a006bdd2b29f570aa9ee214c643c076bd143695",
+        "content": "sha256:e8871ee4d1e99f743b7459989766d3f006b13bf13e58f1b2c5e50ea00b2808b7",
+        "locator": {
+          "kind": "symbol",
+          "name": "_release"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/children.py"
+      }
+    },
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "3a006bdd2b29f570aa9ee214c643c076bd143695",
+        "content": "sha256:f3683ecc25a3a39cbe7dec15954b8fa80d790886e9f957b859fb1d4d530cc507",
+        "locator": {
+          "kind": "symbol",
+          "name": "read_identity"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/children.py"
+      }
+    },
+    {
+      "alternative": 2,
+      "relation": "reconsider_on",
+      "target": {
+        "blob": "3a006bdd2b29f570aa9ee214c643c076bd143695",
+        "content": "sha256:7ad6fbf94c36ec7c5ed35d8f3db3ce3b92d86b9aa64ccaa74657c726a4329e19",
+        "locator": {
+          "kind": "symbol",
+          "name": "_run_middle"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/children.py"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "path": "l14-v2-curation"
+    },
+    "handoffEntry": "2026-11-23T22:53:40Z",
+    "leaf": "261112-BUG-L14",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-decision/v1",
+  "status": "active",
+  "supersedes": [],
+  "writer": {
+    "at": "2026-11-30T21:56:49+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
+  }
+}

@@ -3,12 +3,12 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "43003d3d9f6a9a09ba27f67d9648594b5bcda182",
+        "blob": "92d66d103c5ea915238eb0f36c91fbcb9fa792a2",
         "content": "sha256:f8a25b7d9654be043a277deeec68c505e819b79869244af69727331d700d5984",
         "locator": {
-          "end": 300,
+          "end": 303,
           "kind": "line_range",
-          "start": 278
+          "start": 281
         }
       },
       "id": "RLZ-4HET4N",
@@ -23,12 +23,12 @@
   ],
   "references": {
     "1": {
-      "note": "The host guide states the native refusal, ACP route and the distinct installed witness.",
+      "note": "The host guide states the native refusal, ACP route and the distinct installed witness.\n\nAnchor: \"docs/host.md\"",
       "targets": [
         {
           "anchor": {
-            "blob": "43003d3d9f6a9a09ba27f67d9648594b5bcda182",
-            "content": "sha256:5c2476bc94fd9599ff12aad0857dc6054b611e0ca9cf01a653f9c75cf5a099cd",
+            "blob": "92d66d103c5ea915238eb0f36c91fbcb9fa792a2",
+            "content": "sha256:7549bc1372a1b68802e9d1f1b175c086d7b827e64f43a022ec9df818e962de12",
             "locator": {
               "kind": "file"
             }
@@ -42,7 +42,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fe2f215b9c6a5d603b281c6640c8840b3706516e",
+            "blob": "51b75126ab44256c8947678d15c058a9888ba764",
             "content": "sha256:e5b1da847d9c80c0dcc0020334fec52e23fd1d1050832cb448fd6c813a20eea2",
             "locator": {
               "kind": "symbol",

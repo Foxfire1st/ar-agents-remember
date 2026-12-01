@@ -1,0 +1,406 @@
+{
+  "path": "mcp/tests/test_seat_server_sessions.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "572593f8052c906dd57d4d932da2258bb454b0d7",
+        "content": "sha256:ec4fd6c9764fda52cfb0ed10e4529c6b1119b4a990b9cf1f1f3c405e49b46f00",
+        "locator": {
+          "kind": "symbol",
+          "name": "SeatServerSessionTests.test_peers_that_never_name_themselves_do_not_keep_the_server"
+        }
+      },
+      "facet": "Peers that connect without a hello do not keep the server alive.",
+      "id": "PRF-2NBTS5",
+      "invariant": "INV-YQV5CY",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 3, the idle end",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "572593f8052c906dd57d4d932da2258bb454b0d7",
+        "content": "sha256:bbff4e3f722ee649a4c429835f8a0a217d95f69e85924237fb57bf56208aff5c",
+        "locator": {
+          "kind": "symbol",
+          "name": "SeatServerLogTests.test_a_grown_error_log_is_cut_to_its_end_and_a_small_one_is_left"
+        }
+      },
+      "facet": "A server's error log above 1 MiB is cut to its last 64 KiB, and a smaller one is left as it is.",
+      "id": "PRF-51HKBA",
+      "invariant": "INV-JSBGXW",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 3, the files on disk",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "572593f8052c906dd57d4d932da2258bb454b0d7",
+        "content": "sha256:4962dd36bd63fe72eba8ecf070911e9a25040b0875517d121991c48747e476d4",
+        "locator": {
+          "kind": "symbol",
+          "name": "SeatServerSessionTests.test_an_ending_server_gives_up_its_socket_under_the_folders_lock"
+        }
+      },
+      "facet": "An ending server waits for a held folder lock and keeps its socket meanwhile, closes a thread that connects then without a greeting, gives up its socket once the lock is freed, and ends without the lock after END_LOCK_SECONDS when the holder never frees it.",
+      "id": "PRF-7FHJ4A",
+      "invariant": "INV-MMN8Z2",
+      "origin": {
+        "handoffEntry": "2026-11-23T04:17:48Z (1)",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "572593f8052c906dd57d4d932da2258bb454b0d7",
+        "content": "sha256:126e9d6e868d2c245ac3525143f1b9114a84ce8f32bafd0faa19cf9c7b6f1585",
+        "locator": {
+          "kind": "symbol",
+          "name": "SeatServerSessionTests.test_the_server_stays_while_a_call_of_a_session_that_left_still_runs"
+        }
+      },
+      "facet": "The server stays while a call of a session whose peer left still runs in its worker thread.",
+      "id": "PRF-D6XN8W",
+      "invariant": "INV-YQV5CY",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 3, the idle end",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "572593f8052c906dd57d4d932da2258bb454b0d7",
+        "content": "sha256:351f87bd2cb1ce74b9edbe6839000eada095bb3a98530d806793c249bd7bcb7b",
+        "locator": {
+          "kind": "symbol",
+          "name": "SeatIdleClockTests.test_a_whole_idle_time_lies_after_work_that_ended_between_two_looks"
+        }
+      },
+      "facet": "The idle time is counted from the first look that found the work ended, so a whole idle time lies after the work's end.",
+      "id": "PRF-FWAWRJ",
+      "invariant": "INV-YQV5CY",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 3, the idle end",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "572593f8052c906dd57d4d932da2258bb454b0d7",
+        "content": "sha256:b71d45f0cff1d2d964211d7d386621014c8a244365f92f96327eed3d4cf92538",
+        "locator": {
+          "kind": "symbol",
+          "name": "SeatFrameTests.test_the_seats_socket_hands_the_session_what_plain_stdio_hands_it"
+        }
+      },
+      "facet": "A frame on the seat's socket reaches the session as it does on plain standard input: a whole line of any length, with what is not UTF-8 replaced.",
+      "id": "PRF-G3759R",
+      "invariant": "INV-19Y5AJ",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 3, one instance",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "572593f8052c906dd57d4d932da2258bb454b0d7",
+        "content": "sha256:c761e6bc60e290bf79d6902d17f2f7dd0db5b052e97ae5d3d0ba3ca5915a99ad",
+        "locator": {
+          "kind": "symbol",
+          "name": "SeatServerSessionTests.test_the_server_stays_under_a_running_detached_run_and_ends_after_it"
+        }
+      },
+      "facet": "The server stays while a detached quality run is running and ends after it.",
+      "id": "PRF-NTAE3G",
+      "invariant": "INV-YQV5CY",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 3, the idle end",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "572593f8052c906dd57d4d932da2258bb454b0d7",
+        "content": "sha256:c0fa41cb102cf24e7dc0a84bf5017902e5752d5a65248052727d9643fefff260",
+        "locator": {
+          "kind": "symbol",
+          "name": "SeatServerSessionTests.test_writers_of_two_sessions_share_the_lock_and_run_one_at_a_time"
+        }
+      },
+      "facet": "Writing calls of two sessions on one seat server run one at a time under the shared lock.",
+      "id": "PRF-RMDTSH",
+      "invariant": "INV-19Y5AJ",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 3, one instance",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "572593f8052c906dd57d4d932da2258bb454b0d7",
+        "content": "sha256:525c620b2bd1954a8ba7dd8bf9091867429945de67391643e269b8169bfe3cc4",
+        "locator": {
+          "kind": "symbol",
+          "name": "SeatServerSessionTests.test_a_server_asked_to_end_hangs_up_while_a_call_of_the_session_still_runs"
+        }
+      },
+      "facet": "A server asked to end closes its open connections while a call still runs.",
+      "id": "PRF-S3G6NH",
+      "invariant": "INV-YQV5CY",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 3, the idle end",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "572593f8052c906dd57d4d932da2258bb454b0d7",
+        "content": "sha256:4962dd36bd63fe72eba8ecf070911e9a25040b0875517d121991c48747e476d4",
+        "locator": {
+          "kind": "symbol",
+          "name": "SeatServerSessionTests.test_an_ending_server_gives_up_its_socket_under_the_folders_lock"
+        }
+      },
+      "facet": "An ending server waits for a folder lock that a holder keeps and gives up its socket path only once the lock is freed; when the holder never frees it, the server gives up its path and ends without the lock after `END_LOCK_SECONDS`.",
+      "id": "PRF-Y3V6KN",
+      "invariant": "INV-VRRSAF",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 3, a connection while the server ends",
+        "leaf": "261112-BUG-L14"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "The server runs in process on a real socket with test tools, and the idle clock counts the wait for the first peer as work.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "572593f8052c906dd57d4d932da2258bb454b0d7",
+            "content": "sha256:285bd0e2e5f197c46f350021460b0f4e45e9d22d2d8277998de2d271ada0b38e",
+            "locator": {
+              "end": 8,
+              "kind": "line_range",
+              "start": 1
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "10": {
+      "note": "A whole idle time lies after work that ended between two looks.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "572593f8052c906dd57d4d932da2258bb454b0d7",
+            "content": "sha256:351f87bd2cb1ce74b9edbe6839000eada095bb3a98530d806793c249bd7bcb7b",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_whole_idle_time_lies_after_work_that_ended_between_two_looks"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "11": {
+      "note": "The seat socket hands the session what plain stdio hands it.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "572593f8052c906dd57d4d932da2258bb454b0d7",
+            "content": "sha256:b71d45f0cff1d2d964211d7d386621014c8a244365f92f96327eed3d4cf92538",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_seats_socket_hands_the_session_what_plain_stdio_hands_it"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "12": {
+      "note": "A grown error log is cut to its end and a small one is left.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "572593f8052c906dd57d4d932da2258bb454b0d7",
+            "content": "sha256:bbff4e3f722ee649a4c429835f8a0a217d95f69e85924237fb57bf56208aff5c",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_grown_error_log_is_cut_to_its_end_and_a_small_one_is_left"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "13": {
+      "note": "`run_session` serves the skills extension, resources and tool errors.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "572593f8052c906dd57d4d932da2258bb454b0d7",
+            "content": "sha256:d507efe5c8894e31b4dd7bf71d1bc4d7d2ce3213e1c9cec83d83bcd740e6ec32",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_run_session_serves_extensions_resources_and_tool_errors"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "14": {
+      "note": "The file is an `integration` member.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7fd8d8711249af360b180fcac924679aadc00c25",
+            "content": "sha256:50ae7854a0fa907a759bbaef730a017ef560578837dfd7821e341833d38f0ed6",
+            "locator": {
+              "end": 829,
+              "kind": "line_range",
+              "start": 829
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "A peer reads the greeting, sends the hello and opens a tool session.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "572593f8052c906dd57d4d932da2258bb454b0d7",
+            "content": "sha256:5ed514657914f50ddd96f266a93137c4f4b190bcc8a1c54331663d6fca104c22",
+            "locator": {
+              "kind": "symbol",
+              "name": "_Peer"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "The setup patches the detached-run check and installs a writer tool that waits for the case.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "572593f8052c906dd57d4d932da2258bb454b0d7",
+            "content": "sha256:816d625f8748506fba09fb60a7d344f7e93e6c7e7c046ae9449b21306df7622e",
+            "locator": {
+              "kind": "symbol",
+              "name": "asyncSetUp"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "Writers of two sessions share the lock and run one at a time.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "572593f8052c906dd57d4d932da2258bb454b0d7",
+            "content": "sha256:c0fa41cb102cf24e7dc0a84bf5017902e5752d5a65248052727d9643fefff260",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_writers_of_two_sessions_share_the_lock_and_run_one_at_a_time"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "5": {
+      "note": "The server stays while a call of a session that left still runs.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "572593f8052c906dd57d4d932da2258bb454b0d7",
+            "content": "sha256:126e9d6e868d2c245ac3525143f1b9114a84ce8f32bafd0faa19cf9c7b6f1585",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_server_stays_while_a_call_of_a_session_that_left_still_runs"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "6": {
+      "note": "A server asked to end hangs up at once and waits for the running call.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "572593f8052c906dd57d4d932da2258bb454b0d7",
+            "content": "sha256:525c620b2bd1954a8ba7dd8bf9091867429945de67391643e269b8169bfe3cc4",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_server_asked_to_end_hangs_up_while_a_call_of_the_session_still_runs"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "7": {
+      "note": "A running detached quality run keeps the server, and its unfetched result does not.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "572593f8052c906dd57d4d932da2258bb454b0d7",
+            "content": "sha256:c761e6bc60e290bf79d6902d17f2f7dd0db5b052e97ae5d3d0ba3ca5915a99ad",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_server_stays_under_a_running_detached_run_and_ends_after_it"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "8": {
+      "note": "Peers that never name themselves do not keep the server.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "572593f8052c906dd57d4d932da2258bb454b0d7",
+            "content": "sha256:ec4fd6c9764fda52cfb0ed10e4529c6b1119b4a990b9cf1f1f3c405e49b46f00",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_peers_that_never_name_themselves_do_not_keep_the_server"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "9": {
+      "note": "An ending server gives up its socket under the folder's lock and ends without it after `END_LOCK_SECONDS`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "572593f8052c906dd57d4d932da2258bb454b0d7",
+            "content": "sha256:4962dd36bd63fe72eba8ecf070911e9a25040b0875517d121991c48747e476d4",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_an_ending_server_gives_up_its_socket_under_the_folders_lock"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

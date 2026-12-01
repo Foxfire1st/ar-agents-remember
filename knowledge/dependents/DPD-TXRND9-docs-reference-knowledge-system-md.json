@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "a984937cc69ffe98b99e16153368d00cb55da34a",
-    "commit": "240837bff2cb0e7e55a2ff144963dfa7d316eba1",
+    "codeTree": "94f115b3692a1d775ccb4c815b452961df1606b9",
+    "commit": "2a7ee4d8a89ae6015421b5995d00a97fc8d7de66",
     "role": "curator",
-    "statement": "Re-read docs/reference/knowledge-system.md at LRL-R07: its derived-index section now states the parse store's file beside the indexes, its blob-path-record-model keys and byte-and-field verification, its own least-recently-used byte bound, the store-failure miss, the reported parse hits, misses and retained bytes, and the one-exchange reviewed-content proof read with its absent-blob and single-blob fallback answers; the briefs section still omits the `agents-remember memory-briefs` command, which WKN-97CD8S records.",
-    "task": "261128-LRL-L7",
+    "statement": "docs/reference/knowledge-system.md stands unchanged at the L14 candidate and still holds: it only points to the serving-build reference for binding a writing command to the serving build, which that reference still describes.",
+    "task": "261112-BUG-L14",
     "uncommitted": true
   },
   "document": "docs/reference/knowledge-system.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 21,
+  "revision": 22,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -242,7 +242,7 @@
       "path": "skills/l-01-agent-lifecycles/templates/curator-handoff-ingestion.md"
     },
     {
-      "blob": "de70b768c3bed726da2c150d484c96d50649b388",
+      "blob": "549b8fb8bb147059d17a2589e49896c7cefad317",
       "kind": "file",
       "path": "skills/l-01-agent-lifecycles/reference/knowledge/serving-build.md"
     },
@@ -276,6 +276,7 @@
         },
         "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
       },
+      "heading": "Derived index and reads",
       "kind": "anchor"
     },
     {
@@ -288,6 +289,7 @@
         },
         "path": "mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence_binding.py"
       },
+      "heading": "Worklist, validator and gate",
       "kind": "anchor"
     },
     {
@@ -432,17 +434,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-30T06:31:49+01:00",
+    "at": "2026-12-01T04:46:27+01:00",
     "by": "agent",
-    "effort": "unknown",
-    "harness": "hermes",
-    "leaf": "261128-LRL-L7",
-    "model": "deepseek:deepseek-flash",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
     "role": "curator",
-    "seat": "29cba5fa-0b5a-55b7-bbb5-a9394b841b61",
-    "task": "261128-LRL",
-    "unknown": {
-      "effort": "the launch receipt does not hold the effort"
-    }
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
   }
 }

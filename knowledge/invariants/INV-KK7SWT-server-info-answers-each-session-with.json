@@ -1,0 +1,44 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Realized in the role mapping, in both registrations and in the answer's model; it prevents a seat's one server or a thread's fallback from being listed as an ordinary server of one thread."
+  },
+  "applicability": "Every `server_info` answer and the list of running servers.",
+  "conditions": [
+    "A process registers under the role of its declared serving way: `mcp`, `mcp-seat` or `mcp-fallback`."
+  ],
+  "exclusions": [
+    "The shape of the inline `runningServers` summary, which the compact-summary rule governs."
+  ],
+  "id": "INV-KK7SWT",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_seat_forwarder_processes.py::test_twenty_threads_that_start_at_once_share_one_server; mcp/tests/test_seat_forwarder_fallback.py::test_a_folder_open_to_other_users_is_not_used_and_each_thread_falls_back; mcp/tests/test_seat_forwarder_processes.py::test_a_thread_started_after_a_build_change_gets_a_server_of_the_new_build; mcp/tests/test_build_currentness.py::test_server_info_keeps_its_bound_in_each_way_of_serving_with_real_long_paths; mcp/tests/test_paseo_tool_server_start.py::ToolServerStartTests::test_the_definition_starts_this_builds_tool_server_which_reports_source_and_binding"
+      ],
+      "path": "l14-v2-curation"
+    },
+    "handoffEntry": "BUG-R14@v2 rule 9, server_info and the list of running servers",
+    "leaf": "261112-BUG-L14",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "`server_info` answers each session with the transport `stdio`, the serving way and the serving process. The list of running servers holds one `mcp-seat` entry for each seat server that runs: one for each seat and build, and two of the same seat and build when a thread starts after the seat's runtime folder has gone, until the first of them idles out; and one `mcp-fallback` entry for each thread that fell back.",
+  "supersedes": [],
+  "title": "server_info and the server list show each seat server and fallback",
+  "writer": {
+    "at": "2026-12-01T03:36:56+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
+  }
+}

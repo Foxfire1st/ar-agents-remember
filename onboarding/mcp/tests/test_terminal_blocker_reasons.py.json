@@ -375,12 +375,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "41486591667ddb4309bd74ac80383e8f847da1b4",
+            "blob": "7fd8d8711249af360b180fcac924679aadc00c25",
             "content": "sha256:06a67c632b602d07cfac5d4d9d68bc41b1ccc49755c8de3da23a46a236adaa70",
             "locator": {
-              "end": 840,
+              "end": 848,
               "kind": "line_range",
-              "start": 840
+              "start": 848
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -434,12 +434,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "41486591667ddb4309bd74ac80383e8f847da1b4",
+            "blob": "7fd8d8711249af360b180fcac924679aadc00c25",
             "content": "sha256:06a67c632b602d07cfac5d4d9d68bc41b1ccc49755c8de3da23a46a236adaa70",
             "locator": {
-              "end": 840,
+              "end": 848,
               "kind": "line_range",
-              "start": 840
+              "start": 848
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -477,7 +477,7 @@
       ]
     },
     "28": {
-      "note": "Twelve exact artifact consumer lists in the lifecycle catalog name this module. The dependency-ownership reader consumes the catalog for selection.",
+      "note": "Twelve exact artifact consumer lists in the lifecycle catalog name this module. The dependency-ownership reader consumes the catalog for selection.\n\nAnchor: \"mcp/tests/evidence-lifecycle.toml\"",
       "targets": [
         {
           "anchor": {
@@ -507,8 +507,8 @@
         },
         {
           "anchor": {
-            "blob": "c49d6b2848bb94a0ca68ef00477dba1ed6fccc3c",
-            "content": "sha256:6383d18162001f8d4721e457cb68cae9ce87d02e9c90c38f75d5fda19d1bd4e8",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:cf7fd50f7715c45552f94eacd04f2e837b9ec978ab79cd9ec1630a46075a82f0",
             "locator": {
               "kind": "file"
             },
@@ -519,7 +519,7 @@
       ]
     },
     "31": {
-      "note": "Twelve exact artifact consumer lists in the lifecycle catalog name this module. The dependency-ownership reader consumes the catalog for selection.",
+      "note": "Twelve exact artifact consumer lists in the lifecycle catalog name this module. The dependency-ownership reader consumes the catalog for selection.\n\nAnchor: \"mcp/tests/evidence-lifecycle.toml\"",
       "targets": [
         {
           "anchor": {
@@ -549,8 +549,8 @@
         },
         {
           "anchor": {
-            "blob": "c49d6b2848bb94a0ca68ef00477dba1ed6fccc3c",
-            "content": "sha256:6383d18162001f8d4721e457cb68cae9ce87d02e9c90c38f75d5fda19d1bd4e8",
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:cf7fd50f7715c45552f94eacd04f2e837b9ec978ab79cd9ec1630a46075a82f0",
             "locator": {
               "kind": "file"
             },

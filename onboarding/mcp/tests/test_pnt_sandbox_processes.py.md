@@ -35,6 +35,8 @@ since the listing.
 - **Stop.** `test_stop_signals_only_the_process_start_recorded` signals only the recorded process, and
   `test_a_dashboard_the_record_does_not_name_is_reported_and_keeps_the_directory` reports an unnamed dashboard
   and keeps the directory.
+- **Seat servers.** `seat_server()` starts a real process with the command line a forwarder gives a seat server, on a stand-in entry (`SEAT_SERVER_STAND_IN`) that binds and listens on a short private socket path, or ignores `SIGTERM` (`deaf`), or has no socket (`silent`).
+  `test_stop_ends_the_seat_servers_of_this_sandbox_and_reset_deletes_under_none` shows that `stop` ends one and three seat servers of this sandbox's settings file, found by their command line and their listening socket with no record naming them, and leaves a seat server of another settings file and another program on this settings file running. A process that names the entry and this settings file without being shown a server, by another command shape or by having no socket, is not signalled: the stop fails, names it by its number and whole command line, and says to run `stop` again once it has ended. A server that ignores the request to end is killed once its grace time is over. A server still running after the stop fails the stop and `reset`, and nothing is deleted under it; the next `reset` ends it and deletes the sandbox.
 - **Identity and lock.** `test_one_directory_is_one_sandbox_however_it_is_spelled` and
   `test_the_lock_covers_a_build_and_a_provision_run_and_is_the_file_that_is_there` keep identity path-based and
   the lock the file that is there.
@@ -56,9 +58,9 @@ wrong pid is visible.
 
 
 - Start, stop, reset, the lock and the process records through the real tooling. [1]
-
-
 - The rebuild case over the sandbox layout. [2]
-
-
 - The deferred-install reporting case. [3]
+
+- The stand-in seat server listens on its socket, ignores the request to end, or has no socket, as the case says. [4]
+- A seat server is started with a forwarder's command line in a short private socket folder. [5]
+- `stop` ends this sandbox's seat servers, refuses unproven lookalikes by number and command line, kills a deaf server after its grace time, and `reset` deletes nothing under a server that is still running. [6]

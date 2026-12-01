@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Realized in mcp/seat/forwarder.py, mcp/seat/place.py, mcp/seat/children.py and kernel/source_digest.py, each of which stops its step at the deadline, and proved by the forwarder's timing tests."
+  },
+  "applicability": "Every seat forwarder (mcp/seat/forwarder.py): the order at a thread's start, and each call's one attempt to reach a server in mid-session.",
+  "conditions": [
+    "The time counts from the forwarder's start, and in mid-session from the attempt's start, before the build's identity is read again.",
+    "Every step that can wait gets only the time left: reading the build's identity, joining, the folder's lock, clearing dead sockets, starting a server, its greeting and the hello."
+  ],
+  "exclusions": [
+    "The full tool server's own start after the fallback's exec.",
+    "A forwarder in mid-session never falls back: an attempt that fails answers the call with an error."
+  ],
+  "id": "INV-X5YYNC",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_seat_forwarder_fallback.py::test_a_step_that_does_not_end_makes_the_thread_fall_back_when_its_time_is_over; mcp/tests/test_seat_forwarder_parts.py::test_every_step_of_a_threads_start_ends_at_its_one_deadline; mcp/tests/test_seat_forwarder_parts.py::test_a_calls_attempt_ends_at_its_deadline_counted_from_before_the_build_is_read; mcp/tests/test_seat_forwarder_parts.py::test_a_starter_that_does_not_leave_is_ended_at_the_deadline; mcp/tests/test_seat_forwarder_parts.py::test_a_hello_that_is_not_read_ends_the_start_at_its_deadline (the fallback at 15.0 s, not 15.05 s); mcp/tests/test_seat_forwarder_parts.py::test_a_calls_attempt_ends_at_its_deadline_when_the_new_server_takes_its_opening_late (the notice waits 0.25 s at 14.75 s, not 15 s; the call's error at 15 s); mcp/tests/test_seat_forwarder_parts.py::test_a_build_read_that_ends_after_the_deadline_is_not_waited_for_at_start_or_in_a_call (a read ending at 15.25 s on the reader's clock: the fallback and the call's error at 0.0 s on the forwarder's, nothing joined); mcp/tests/test_seat_identity_reader.py::test_a_build_read_that_ends_late_or_never_is_not_waited_for (a read held pending until the case releases it after the outcome, or never released, at start and in a call, real clock: the fallback or error at the deadline and not before, while the read has not returned; the reader ended, and what it would have read never answered, even once released; round 7, 2026-11-24T02:43:08Z); on the round-7 tree a786de284d35147c1fffa5c75b8cb26e30f16d86: freeze-checks-r6.sh with tag r7 (S/freeze/runs-r7/summary.txt, SHA-256 08938641…): the fast tier's steps, structural limits among them, and Pyright (0 errors) exit 0; the 18 touched test files 231 passed, 483 subtests passed; with mcp/tests/test_suite_load_independence.py, test_build_currentness.py and test_seat_server_sessions.py 42 passed (S/freeze/runs-r7/added.log, SHA-256 27d12044…); tree unchanged"
+      ],
+      "path": "l14-v2-curation"
+    },
+    "handoffEntry": "2026-11-23T02:17:08Z (1)",
+    "leaf": "261112-BUG-L14",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "A forwarder starts its fallback at the latest 15 s after its own start, whatever path the order took, with every step ending at that deadline, and in mid-session each attempt has the same 15 s.",
+  "supersedes": [],
+  "title": "A forwarder falls back within 15 s of its start; each call attempt has 15 s",
+  "writer": {
+    "at": "2026-11-30T21:56:49+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
+  }
+}

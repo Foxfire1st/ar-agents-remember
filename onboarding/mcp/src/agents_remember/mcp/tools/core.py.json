@@ -4,7 +4,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "63f22fc7b74c34650580e3b87b93c0f953a195b6",
+        "blob": "106ff84b2ee4e38d557e9ec6470199afc8822dc9",
         "content": "sha256:8d0ca78b17c63b5033d840e4816efee301566ae9fcdd7b1c9526d9c7a70a9b3a",
         "locator": {
           "kind": "symbol",
@@ -22,7 +22,7 @@
     },
     {
       "anchor": {
-        "blob": "63f22fc7b74c34650580e3b87b93c0f953a195b6",
+        "blob": "106ff84b2ee4e38d557e9ec6470199afc8822dc9",
         "content": "sha256:2b93be477e2c4ed21a42845ad2db6ef92e4c37079b88cabc156b233d44f33949",
         "locator": {
           "kind": "symbol",
@@ -40,8 +40,26 @@
     },
     {
       "anchor": {
-        "blob": "63f22fc7b74c34650580e3b87b93c0f953a195b6",
-        "content": "sha256:295938385cc39c4c1d31e00b8abb90d2cc862eee0a0109fae95eee11c9ed57f4",
+        "blob": "106ff84b2ee4e38d557e9ec6470199afc8822dc9",
+        "content": "sha256:5ad6064d4d161101dd9479535925254e15c5c6219137db5ffa842a6258798291",
+        "locator": {
+          "kind": "symbol",
+          "name": "server_info_payload"
+        }
+      },
+      "id": "RLZ-6CRK7R",
+      "invariant": "INV-A73MER",
+      "origin": {
+        "handoffEntry": "2026-11-30 sync onto 757ddbffc, server_info running servers",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Builds the whole result: the serving way of the answering process, the build currentness for its registry role, and every live running server from the inventory, which the call's detail record keeps whole.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "106ff84b2ee4e38d557e9ec6470199afc8822dc9",
+        "content": "sha256:5ad6064d4d161101dd9479535925254e15c5c6219137db5ffa842a6258798291",
         "locator": {
           "kind": "symbol",
           "name": "server_info_payload"
@@ -58,8 +76,8 @@
     },
     {
       "anchor": {
-        "blob": "63f22fc7b74c34650580e3b87b93c0f953a195b6",
-        "content": "sha256:295938385cc39c4c1d31e00b8abb90d2cc862eee0a0109fae95eee11c9ed57f4",
+        "blob": "106ff84b2ee4e38d557e9ec6470199afc8822dc9",
+        "content": "sha256:5ad6064d4d161101dd9479535925254e15c5c6219137db5ffa842a6258798291",
         "locator": {
           "kind": "symbol",
           "name": "server_info_payload"
@@ -76,7 +94,7 @@
     },
     {
       "anchor": {
-        "blob": "63f22fc7b74c34650580e3b87b93c0f953a195b6",
+        "blob": "106ff84b2ee4e38d557e9ec6470199afc8822dc9",
         "content": "sha256:ccb1a50d0b7983628c66fd427f5d9f0701a9664a77ada821e881806b7698ce0b",
         "locator": {
           "kind": "symbol",
@@ -94,7 +112,7 @@
     },
     {
       "anchor": {
-        "blob": "63f22fc7b74c34650580e3b87b93c0f953a195b6",
+        "blob": "106ff84b2ee4e38d557e9ec6470199afc8822dc9",
         "content": "sha256:415c61193cf1cf45cc52bc171bf9d218df6ea78e94b30a82710dfcff41cd3aea",
         "locator": {
           "kind": "symbol",
@@ -109,6 +127,60 @@
       },
       "rationale": "Builds the bounded count, staleCount, roles, and 5-entry recent summary from the full runningServers list.",
       "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "106ff84b2ee4e38d557e9ec6470199afc8822dc9",
+        "content": "sha256:ccb1a50d0b7983628c66fd427f5d9f0701a9664a77ada821e881806b7698ce0b",
+        "locator": {
+          "kind": "symbol",
+          "name": "_server_info_answer"
+        }
+      },
+      "id": "RLZ-NNS1D5",
+      "invariant": "INV-A73MER",
+      "origin": {
+        "handoffEntry": "2026-11-30 sync onto 757ddbffc, server_info running servers",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Projects the inline answer from the whole result and replaces its running-server list with the compact summary, so the answer's size does not grow with the number of running servers and no structured field is dropped for size.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "106ff84b2ee4e38d557e9ec6470199afc8822dc9",
+        "content": "sha256:5ad6064d4d161101dd9479535925254e15c5c6219137db5ffa842a6258798291",
+        "locator": {
+          "kind": "symbol",
+          "name": "server_info_payload"
+        }
+      },
+      "id": "RLZ-R8WNPQ",
+      "invariant": "INV-MP02G2",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 5, the reason",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Puts the `serving` field into every `server_info` answer, whatever the way of serving.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "106ff84b2ee4e38d557e9ec6470199afc8822dc9",
+        "content": "sha256:415c61193cf1cf45cc52bc171bf9d218df6ea78e94b30a82710dfcff41cd3aea",
+        "locator": {
+          "kind": "symbol",
+          "name": "_compact_running_servers"
+        }
+      },
+      "id": "RLZ-TEH1H2",
+      "invariant": "INV-A73MER",
+      "origin": {
+        "handoffEntry": "2026-11-30 sync onto 757ddbffc, server_info running servers",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Counts the running servers, the stale ones and the servers per role, and names the newest five, which is all of the list that the inline answer carries.",
+      "role": "support"
     }
   ],
   "references": {
@@ -117,8 +189,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "63f22fc7b74c34650580e3b87b93c0f953a195b6",
-            "content": "sha256:295938385cc39c4c1d31e00b8abb90d2cc862eee0a0109fae95eee11c9ed57f4",
+            "blob": "106ff84b2ee4e38d557e9ec6470199afc8822dc9",
+            "content": "sha256:5ad6064d4d161101dd9479535925254e15c5c6219137db5ffa842a6258798291",
             "locator": {
               "kind": "symbol",
               "name": "server_info_payload"
@@ -128,7 +200,7 @@
         },
         {
           "anchor": {
-            "blob": "63f22fc7b74c34650580e3b87b93c0f953a195b6",
+            "blob": "106ff84b2ee4e38d557e9ec6470199afc8822dc9",
             "content": "sha256:415c61193cf1cf45cc52bc171bf9d218df6ea78e94b30a82710dfcff41cd3aea",
             "locator": {
               "kind": "symbol",
@@ -144,7 +216,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "63f22fc7b74c34650580e3b87b93c0f953a195b6",
+            "blob": "106ff84b2ee4e38d557e9ec6470199afc8822dc9",
             "content": "sha256:415c61193cf1cf45cc52bc171bf9d218df6ea78e94b30a82710dfcff41cd3aea",
             "locator": {
               "kind": "symbol",
@@ -155,12 +227,211 @@
         }
       ]
     },
+    "11": {
+      "note": "`server_info_payload` adds `serving`, the answering process's way of serving with its process id, a fallback's reason or a seat server's socket and open sessions.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "73e1f1a835a97a801b6579185f927a4250d5df69",
+            "content": "sha256:3096303825d7bd32d545efb135ad7dea56776e543b7f23fa828ac52049ecd0de",
+            "locator": {
+              "kind": "symbol",
+              "name": "serving_way_payload"
+            },
+            "path": "mcp/src/agents_remember/mcp/serving_way.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "106ff84b2ee4e38d557e9ec6470199afc8822dc9",
+            "content": "sha256:88b525e0a552529597b20b55f0d0f35dd372cd1166d7850d8ae1b9605da8fc1d",
+            "locator": {
+              "end": 138,
+              "kind": "line_range",
+              "start": 138
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "12": {
+      "note": "The currentness reading is taken under this process's role in the running-server list, which follows its declared way of serving.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "73e1f1a835a97a801b6579185f927a4250d5df69",
+            "content": "sha256:120795503c0c40228cd76d540acf0a16452baa2171f01a3bee9f4b3914413ea9",
+            "locator": {
+              "kind": "symbol",
+              "name": "registry_role"
+            },
+            "path": "mcp/src/agents_remember/mcp/serving_way.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "106ff84b2ee4e38d557e9ec6470199afc8822dc9",
+            "content": "sha256:eb607e51048cda26f43cafe04f1a2b6beaa03919311210d24fdfce7f7dbb7bb0",
+            "locator": {
+              "end": 119,
+              "kind": "line_range",
+              "start": 119
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "73e1f1a835a97a801b6579185f927a4250d5df69",
+            "content": "sha256:cc7d965b1d52ae1d2853a0c1067260f869968aba1db74056ef115628e909ff8c",
+            "locator": {
+              "end": 37,
+              "kind": "line_range",
+              "start": 33
+            },
+            "path": "mcp/src/agents_remember/mcp/serving_way.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "13": {
+      "note": "The inline answer keeps every non-null field other than the envelope fields and replaces only `runningServers` with its compact summary.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "106ff84b2ee4e38d557e9ec6470199afc8822dc9",
+            "content": "sha256:ccb1a50d0b7983628c66fd427f5d9f0701a9664a77ada821e881806b7698ce0b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_server_info_answer"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "14": {
+      "note": "In each of the three ways of serving, the answer names its way and process, counts its own server under that way's role and lists it whole in the call's log.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "afe412ef9cff6f9f05ea24471910c0089237022d",
+            "content": "sha256:084e3feb78bf55efb2a47fdecd072057ee4aa185b7ea24f88ef3fcf361ad9cde",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_server_info_answer_counts_its_one_server_and_the_record_lists_it"
+            },
+            "path": "mcp/tests/test_build_currentness.py"
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "15": {
+      "note": "For a server started with an agent binding and with a currentness reading, the answer keeps `serving`, `buildCurrentness`, `runningServers`, `toolServer` and `agentBinding` in every way of serving.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "afe412ef9cff6f9f05ea24471910c0089237022d",
+            "content": "sha256:48e4f2ebea1baa7832c112a0152f9918138992bb2af2c82d4c6a7ad87b5b81ba",
+            "locator": {
+              "kind": "symbol",
+              "name": "ALWAYS_KEPT"
+            },
+            "path": "mcp/tests/test_build_currentness.py"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "afe412ef9cff6f9f05ea24471910c0089237022d",
+            "content": "sha256:a81d5b12395b0a7dc83756e92b56c26edc95f3af252980ff6fed233ff9b780dd",
+            "locator": {
+              "kind": "symbol",
+              "name": "_assert_bounded_answer"
+            },
+            "path": "mcp/tests/test_build_currentness.py"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "afe412ef9cff6f9f05ea24471910c0089237022d",
+            "content": "sha256:be0e602f9805192f5e6eef9480def6fe09fe1f69807e323a1ee3c3d15e0a3ef7",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_server_info_keeps_its_bound_in_each_way_of_serving_with_real_long_paths"
+            },
+            "path": "mcp/tests/test_build_currentness.py"
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "16": {
+      "note": "An own server and a fallback serve through `run_server` and a seat server through `run_seat_server`; both build the server with `create_server`, whose registered `server_info` calls this builder.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b13dda1561b88fab6c30d63cf713c8b157539580",
+            "content": "sha256:386cc863606c3916adacf065fefdcb20c4fc33191e5ad7494bd07a0894b8a8a6",
+            "locator": {
+              "kind": "symbol",
+              "name": "server_info"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/core.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
+            "content": "sha256:e22854763582c42f1554890b37300e774a7d7a18074c9c9a3e70fa4eb2d39b69",
+            "locator": {
+              "kind": "symbol",
+              "name": "create_server"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
+            "content": "sha256:5a70eb248e7820b1a6d522d85274913c07f1fb0f50d6a1bbf8fa8163c6fd2501",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_server"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+            "content": "sha256:cd2adfc55d59d9fd78fc74f13950608fa5767db40e31f8e79532fd138abe9e36",
+            "locator": {
+              "end": 459,
+              "kind": "line_range",
+              "start": 456
+            },
+            "path": "mcp/src/agents_remember/mcp/seat_server.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
     "2": {
       "note": "Frozen implementation of context_packet_payload supporting the stated file behavior.",
       "targets": [
         {
           "anchor": {
-            "blob": "63f22fc7b74c34650580e3b87b93c0f953a195b6",
+            "blob": "106ff84b2ee4e38d557e9ec6470199afc8822dc9",
             "content": "sha256:4ca9c7f33dd5b33e6e28cea6c6fda08205ba9cd7fc864963f5929beae3e6ee3b",
             "locator": {
               "kind": "symbol",
@@ -176,8 +447,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "63f22fc7b74c34650580e3b87b93c0f953a195b6",
-            "content": "sha256:295938385cc39c4c1d31e00b8abb90d2cc862eee0a0109fae95eee11c9ed57f4",
+            "blob": "106ff84b2ee4e38d557e9ec6470199afc8822dc9",
+            "content": "sha256:5ad6064d4d161101dd9479535925254e15c5c6219137db5ffa842a6258798291",
             "locator": {
               "kind": "symbol",
               "name": "server_info_payload"
@@ -192,12 +463,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "63f22fc7b74c34650580e3b87b93c0f953a195b6",
-            "content": "sha256:21dda8ff9f4e82e8b5ddd1e042abe0ec790a44f9211d15660bd83a5ef01e33fa",
+            "blob": "106ff84b2ee4e38d557e9ec6470199afc8822dc9",
+            "content": "sha256:eb607e51048cda26f43cafe04f1a2b6beaa03919311210d24fdfce7f7dbb7bb0",
             "locator": {
-              "end": 118,
+              "end": 119,
               "kind": "line_range",
-              "start": 118
+              "start": 119
             }
           },
           "kind": "code"

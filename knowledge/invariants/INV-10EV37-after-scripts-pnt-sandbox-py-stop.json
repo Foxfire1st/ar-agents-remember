@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Realized in the sandbox's process proof and in its stop and reset commands; it prevents a reset from deleting a sandbox under a live seat server and prevents a stop from signalling a process that is not the sandbox's own."
+  },
+  "applicability": "`scripts/pnt-sandbox.py stop` and `reset` on one sandbox, on Linux with a readable `/proc`.",
+  "conditions": [
+    "A process is proven by a command line of the exact shape a forwarder starts, on this sandbox's settings file, and by the listening socket it bound under its own process id."
+  ],
+  "exclusions": [
+    "Processes that name the server's entry and the settings file but are not proven, which are reported and never signalled.",
+    "Seat servers of other sandboxes or of the user's installation."
+  ],
+  "id": "INV-10EV37",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_pnt_sandbox_processes.py::StartAndStopTests::test_stop_ends_the_seat_servers_of_this_sandbox_and_reset_deletes_under_none; the subtests of the lookalikes in the same test: a command of another shape, another settings file, one that listens on no socket and one that is silent are never signalled; mcp/tests/test_pnt_sandbox_processes.py::StartAndStopTests::test_stop_ends_the_seat_servers_of_this_sandbox_and_reset_deletes_under_none checks the refusal's number, command line (`shlex.join`) and next step"
+      ],
+      "path": "l14-v2-curation"
+    },
+    "handoffEntry": "BUG-R14@v2 rule 10, the sandbox",
+    "leaf": "261112-BUG-L14",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "After `scripts/pnt-sandbox.py stop` returns 0, no seat server of that sandbox is alive; `stop` signals only a process proven to be one, by a command line of the exact shape a forwarder starts with this sandbox's settings file and by the seat socket it listens on, names every other process that names the server's entry and the settings file and then fails, and `reset` deletes the sandbox only after a stop that left none running.",
+  "supersedes": [],
+  "title": "Sandbox stop ends only proven seat servers and fails while any remains",
+  "writer": {
+    "at": "2026-11-30T21:56:49+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
+  }
+}

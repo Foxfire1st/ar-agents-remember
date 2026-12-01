@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Realized in mcp/seat/serve.py, which renames and removes the log, and in mcp/seat/place.py, which names the ended log and folds an old one into the crash log; two tests prove it."
+  },
+  "applicability": "The error log of every seat server in the socket folder, from the server's ending to the next sweep of that folder by a starting forwarder.",
+  "conditions": [
+    "The server comes to its own ending while its socket path still names its own socket.",
+    "A sweep folds a log that has no socket into crashes.log only once the log is older than STALE_SECONDS, so the log of a server that is starting or ending stays."
+  ],
+  "exclusions": [
+    "A server whose socket path no longer names its own socket renames and removes nothing.",
+    "A server that fails before its own ending keeps its log under the shared name, where the forwarder that started it reads the cause."
+  ],
+  "id": "INV-0HBDV3",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_seat_forwarder_parts.py::test_an_ending_server_gives_up_its_names_once_and_never_touches_the_next_servers; mcp/tests/test_seat_folder_bounds.py::test_a_sweep_removes_what_dead_servers_left_and_keeps_what_live_and_starting_ones_use"
+      ],
+      "path": "l14-v2-curation"
+    },
+    "handoffEntry": "2026-11-23T04:17:48Z (2)",
+    "leaf": "261112-BUG-L14",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "An ending seat server renames its log to `<seat>.<build>.<pid>.log` before it removes its socket's path and removes that file after an end without an error, and a server that fails on its way out leaves the file for a later start to fold into `crashes.log`.",
+  "supersedes": [],
+  "title": "An ending seat server renames its log before it gives up its socket",
+  "writer": {
+    "at": "2026-11-30T21:56:49+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
+  }
+}

@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "29817af9f5f6940ce1869fe8f36d37dfb2e0572d",
-        "content": "sha256:9ff3499373ba04800b2ba07674af6a25b630140104a92f6fa75ebacec028eac3",
+        "blob": "15731c9d89b37ee2be8cbd513ac3465784e2e4c1",
+        "content": "sha256:37a77d8a40d96afee021d0302f34ae2de057f33c8a5d361e70af15b21e9c3dea",
         "locator": {
           "kind": "file"
         }
@@ -20,8 +20,8 @@
     },
     {
       "anchor": {
-        "blob": "29817af9f5f6940ce1869fe8f36d37dfb2e0572d",
-        "content": "sha256:9ff3499373ba04800b2ba07674af6a25b630140104a92f6fa75ebacec028eac3",
+        "blob": "15731c9d89b37ee2be8cbd513ac3465784e2e4c1",
+        "content": "sha256:37a77d8a40d96afee021d0302f34ae2de057f33c8a5d361e70af15b21e9c3dea",
         "locator": {
           "kind": "file"
         }
@@ -37,12 +37,12 @@
     },
     {
       "anchor": {
-        "blob": "29817af9f5f6940ce1869fe8f36d37dfb2e0572d",
+        "blob": "15731c9d89b37ee2be8cbd513ac3465784e2e4c1",
         "content": "sha256:35d3c706696fea1f6081c522065b3652bc1d21024fcbffdb485e9213a6df76e2",
         "locator": {
-          "end": 166,
+          "end": 179,
           "kind": "line_range",
-          "start": 165
+          "start": 178
         }
       },
       "id": "RLZ-E6WS0R",
@@ -56,12 +56,12 @@
     },
     {
       "anchor": {
-        "blob": "29817af9f5f6940ce1869fe8f36d37dfb2e0572d",
-        "content": "sha256:ddbe4c41800cbbe166d5a4d1e67e8c1c7de6cc6126397d00529f8d8e8a732ceb",
+        "blob": "15731c9d89b37ee2be8cbd513ac3465784e2e4c1",
+        "content": "sha256:2e207676d79429a090aa13bd6562a98864e3309fafb17cabbf60f2bdadad7722",
         "locator": {
-          "end": 82,
+          "end": 93,
           "kind": "line_range",
-          "start": 47
+          "start": 48
         }
       },
       "id": "RLZ-N5VVKX",
@@ -80,8 +80,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "29817af9f5f6940ce1869fe8f36d37dfb2e0572d",
-            "content": "sha256:95f38cdc128c0860c8fa2eb1225cd7d0848fe349626b28754ce1948ef6c7354b",
+            "blob": "15731c9d89b37ee2be8cbd513ac3465784e2e4c1",
+            "content": "sha256:bd9cc49920f8fd7df553506585078036e6e66277139f51844f9ff1daa979f346",
             "locator": {
               "end": 55,
               "kind": "line_range",
@@ -93,12 +93,12 @@
       ]
     },
     "3": {
-      "note": "Per-role scratch and report folders (including `role-launch/` nested `<stem>.details/` and offload sidecars), `/var/tmp/agents-remember/` outside scratch, `~/.local/state/agents-remember/grammars` (`AR_LANGUAGE_CACHE`), and handover-locator paths.",
+      "note": "Per-role scratch and report folders (including `role-launch/` nested `<stem>.details/` and offload sidecars), `/var/tmp/agents-remember/` outside scratch, `~/.local/state/agents-remember/grammars` (`AR_LANGUAGE_CACHE`), and handover-locator paths.\n\nAnchor: \"docs/reference/runtime-layout.md\"",
       "targets": [
         {
           "anchor": {
-            "blob": "29817af9f5f6940ce1869fe8f36d37dfb2e0572d",
-            "content": "sha256:9ff3499373ba04800b2ba07674af6a25b630140104a92f6fa75ebacec028eac3",
+            "blob": "15731c9d89b37ee2be8cbd513ac3465784e2e4c1",
+            "content": "sha256:37a77d8a40d96afee021d0302f34ae2de057f33c8a5d361e70af15b21e9c3dea",
             "locator": {
               "kind": "file"
             }
@@ -112,12 +112,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "29817af9f5f6940ce1869fe8f36d37dfb2e0572d",
+            "blob": "15731c9d89b37ee2be8cbd513ac3465784e2e4c1",
             "content": "sha256:94406831926ad00d3a94b238e5fe25715d365cb6a190e1b91add0c034ed0e810",
             "locator": {
-              "end": 170,
+              "end": 183,
               "kind": "line_range",
-              "start": 153
+              "start": 166
             }
           },
           "kind": "code"

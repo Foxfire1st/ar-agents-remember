@@ -16,15 +16,22 @@ Build server information, scoped slim orientation and runtime-installation answe
 
 `server_info_payload` receives the boot-resolved serving build, reports `unusedSettingsKeys` and
 optional launch agentBinding/toolServer, and does not publish tools/reservedTools or remeasure the
-serving-build identity. It adds `buildCurrentness` — the loaded build compared with the Python files
-now at its package root, inspected for a checkout build too (`inspect_checkout=True`) and omitted
-when no reading exists — and `runningServers`, the live records of the running-server registry, each
+serving-build identity. It adds `serving`, the answering process and how it serves its harness
+(`serving_way_payload()`): `way` (`own server`, `seat server` or `fallback`), `pid`, and a
+fallback's `reason` or a seat server's `socket` and open `sessions`. It adds `buildCurrentness` — the
+loaded build compared with the Python files now at its package root, inspected for a checkout build
+too (`inspect_checkout=True`) under this process's own role in the running-server list
+(`registry_role()`, so a stale reading names that role's remedy) and omitted when no reading
+exists — and `runningServers`, the live records of the running-server registry, each
 with its own currentness, in the validated full payload and daily tool log. For the delivered inline
 answer, `_server_info_answer` strips envelope fields and replaces `runningServers` via
 `_compact_running_servers` with a fixed-size summary (`count`, `staleCount`, `roles` counts, and the
 `_SERVER_INFO_RECENT_SERVERS_MAX = 5` most recent entries carrying `pid`, `role`, `loadedDigest`,
-`startedAt`, and `state`), keeping `checkoutBinding`, `openUserSettings`, `buildCurrentness`, and
-`agentBinding` inline. `context_packet_payload` resolves the reader's exact task context
+`startedAt`, and `state`), keeping every other non-null field inline, including `checkoutBinding`,
+`openUserSettings`, `servingBuild`, `serving`, `buildCurrentness`, `toolServer` and `agentBinding`.
+An own server, a seat server and a fallback all answer through this builder, so `serving` and the
+compact `runningServers` summary are in the answer in every way of serving, and `agentBinding` is
+there whenever the answering process carries a readable binding. `context_packet_payload` resolves the reader's exact task context
 before calling the rich application builder, then applies `slim_context_packet` with the optional
 serving-build commit. Mounted answers carry roots, task, action lines and short build/pair values;
 the log preserves that delivered slim answer. Rich V2 is rebuilt through the internal/CLI/dashboard
@@ -49,8 +56,6 @@ The module holds no ping or skill-installation adapter and supplies no generic r
 - Current source excerpt `class ServerInfoResponse(ResponseModel):` identifies this section's adapter/control owner, not an executed success.
 
 - Current source excerpt `def runtime_install_payload(` identifies this section's adapter/control owner, not an executed success.
-
-- Current source excerpt `# Rule 2: a list with more entries is cut; the answer keeps the count, the` identifies this section's adapter/control owner, not an executed success.
 
 ## Invariants And Boundaries
 
@@ -82,8 +87,14 @@ validation and forwarding stay transport-thin.
 
 `server_info_payload` reports no harness skill root: no skill folder is resolved or installed, so there is no root to name, and `ServerInfoResponse` declares no such field. It reports the roots, allowed repo ids and unused settings keys.
 
-- `server_info` reports the process's build currentness, inspecting a checkout build too. [9]
-
 - `server_info_payload` validates the full server-info payload (including full `runningServers` for the daily log) and delivers a compact inline answer with `_compact_running_servers` counts and 5 recent entries. [1]
 - The server-info answer carries no harness skill root. [8]
 - `server_info` retains the full live running-server records in the validated payload and daily log while summarizing them inline via `_compact_running_servers`. [10]
+
+- `server_info` reports the process's build currentness, inspecting a checkout build too. [9]
+- `server_info_payload` adds `serving`, the answering process's way of serving with its process id, a fallback's reason or a seat server's socket and open sessions. [11]
+- The currentness reading is taken under this process's role in the running-server list, which follows its declared way of serving. [12]
+- The inline answer keeps every non-null field other than the envelope fields and replaces only `runningServers` with its compact summary. [13]
+- In each of the three ways of serving, the answer names its way and process, counts its own server under that way's role and lists it whole in the call's log. [14]
+- For a server started with an agent binding and with a currentness reading, the answer keeps `serving`, `buildCurrentness`, `runningServers`, `toolServer` and `agentBinding` in every way of serving. [15]
+- An own server and a fallback serve through `run_server` and a seat server through `run_seat_server`; both build the server with `create_server`, whose registered `server_info` calls this builder. [16]

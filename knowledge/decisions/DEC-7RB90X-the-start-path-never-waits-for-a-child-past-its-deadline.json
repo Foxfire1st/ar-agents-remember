@@ -1,0 +1,133 @@
+{
+  "admission": {
+    "criteria": [
+      "real_alternatives",
+      "constrains_future_work"
+    ],
+    "justification": "A blocking wait after the kill and a reaping thread per child were weighed, and the non-blocking hand-over binds every later change to how the forwarder ends its children."
+  },
+  "alternatives": [
+    {
+      "option": "Wait for each direct child with WNOHANG until the deadline, kill it once just before, and hand a child not yet gone to a non-blocking sweep that reaps it when the system reports the end of a child (SIGCHLD); never signal it again after the hand-over.",
+      "reason": "The start keeps its deadline and no zombie remains once the child has ended; the forwarder starts no thread for it.",
+      "status": "chosen"
+    },
+    {
+      "option": "After the kill, wait for the child with a blocking waitpid.",
+      "reason": "It brings a stuck read back onto the start path: a child whose end was delayed held the fallback or the call's error past 15 s.",
+      "reconsider_when": "Every direct child of the forwarder is certain to end at once on SIGKILL.",
+      "status": "rejected"
+    },
+    {
+      "option": "Hand each such child to a daemon thread that does a blocking waitpid on its exact number.",
+      "reason": "Admitted as an equal way, not taken: the forwarder runs without threads, so that a fork copies no lock another thread holds, and a test pins that it loads no thread.",
+      "reconsider_when": "The forwarder no longer forks after it may have handed a child over.",
+      "status": "rejected"
+    }
+  ],
+  "consequences": [
+    "The forwarder sets the end of children (SIGCHLD) to its default at its entry, so each child keeps its number until the forwarder reaps it, whatever the process that started the forwarder left.",
+    "The forwarder reaps every child it starts, so no zombie of its own remains once a child has exited, except at most one child per start that is still running when the fallback replaces the forwarder by an exec: that child stays with the fallback process until it ends."
+  ],
+  "context": "The forwarder's direct children, the starter of a seat server and the process between the forwarder and the build's reader, normally leave at once. Near the deadline one that is still there is killed; a child asleep in the kernel ends only when its call returns, so its end can come after the deadline.",
+  "decider": "The Architect (task decision log, 2026-11-23T23:54:54Z), with the entry setting approved at 2026-11-23T23:40:56Z.",
+  "id": "DEC-7RB90X",
+  "links": [
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "3a006bdd2b29f570aa9ee214c643c076bd143695",
+        "content": "sha256:6691131fb0e2df1aaedf0b0d22295d432d35e794ad27af2982df2def18c699fa",
+        "locator": {
+          "kind": "symbol",
+          "name": "reap"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/children.py"
+      }
+    },
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "3a006bdd2b29f570aa9ee214c643c076bd143695",
+        "content": "sha256:37e79d0bda554624c429d28b4a663ddf6f8ea2be95d06103688d70a5cc86b5b8",
+        "locator": {
+          "kind": "symbol",
+          "name": "_hand_over"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/children.py"
+      }
+    },
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "3a006bdd2b29f570aa9ee214c643c076bd143695",
+        "content": "sha256:6de902d3a889b754d5ddbbbfc0ca8cccd2e6099dea7f2fcf6f519f7825d6ac9a",
+        "locator": {
+          "kind": "symbol",
+          "name": "_sweep"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/children.py"
+      }
+    },
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "3a006bdd2b29f570aa9ee214c643c076bd143695",
+        "content": "sha256:407bb2c3de18dd7b31efe5688703ec5987dd54115941ecd56d869dac675d1be4",
+        "locator": {
+          "kind": "symbol",
+          "name": "own_children"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/children.py"
+      }
+    },
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:666419d2be56ee840a186cba0cff6edabcdd50bbbe7a3b6de145a68d1100f188",
+        "locator": {
+          "kind": "symbol",
+          "name": "reap_starter"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/forwarder.py"
+      }
+    },
+    {
+      "alternative": 1,
+      "relation": "reconsider_on",
+      "target": {
+        "blob": "3a006bdd2b29f570aa9ee214c643c076bd143695",
+        "content": "sha256:6691131fb0e2df1aaedf0b0d22295d432d35e794ad27af2982df2def18c699fa",
+        "locator": {
+          "kind": "symbol",
+          "name": "reap"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/children.py"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "path": "l14-v2-curation"
+    },
+    "handoffEntry": "2026-11-23T23:54:54Z",
+    "leaf": "261112-BUG-L14",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-decision/v1",
+  "status": "active",
+  "supersedes": [],
+  "writer": {
+    "at": "2026-11-30T22:31:43+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
+  }
+}

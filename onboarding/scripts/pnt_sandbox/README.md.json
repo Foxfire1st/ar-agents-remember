@@ -3,12 +3,12 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "83c7dab3f6d238e7ceb3e024effc14579fe238b3",
+        "blob": "e5c21d8b404773e206f9babc0c84ff2d283c97aa",
         "content": "sha256:c8105f64114ab88553302ff9a836331d80009398936f95673fbedfc91c4b8039",
         "locator": {
-          "end": 232,
+          "end": 259,
           "kind": "line_range",
-          "start": 202
+          "start": 229
         }
       },
       "id": "RLZ-G8F33S",
@@ -23,16 +23,14 @@
   ],
   "references": {
     "1": {
-      "note": "The scoped current source carries the module/document behavior described above.\n\nAnchor: `## The safety check` / `## Processes`",
+      "note": "The scoped current source carries the module/document behavior described above.",
       "targets": [
         {
           "anchor": {
-            "blob": "83c7dab3f6d238e7ceb3e024effc14579fe238b3",
-            "content": "sha256:a56a1d390c3b37753c1fcedd96c7c371c1929c8cf69c6c78b6617be63c21e3b1",
+            "blob": "e5c21d8b404773e206f9babc0c84ff2d283c97aa",
+            "content": "sha256:384ac98628f08b80662f4cbd675c71e9d3d7f092f13cc9162eab675c74a3825f",
             "locator": {
-              "end": 176,
-              "kind": "line_range",
-              "start": 130
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -44,24 +42,24 @@
       "targets": [
         {
           "anchor": {
-            "blob": "83c7dab3f6d238e7ceb3e024effc14579fe238b3",
+            "blob": "e5c21d8b404773e206f9babc0c84ff2d283c97aa",
             "content": "sha256:22e7d871976580f2e46edd6dbd900c895b4629a97d2a800918386777dc58f3c0",
             "locator": {
-              "end": 26,
+              "end": 27,
               "kind": "line_range",
-              "start": 21
+              "start": 22
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "83c7dab3f6d238e7ceb3e024effc14579fe238b3",
+            "blob": "e5c21d8b404773e206f9babc0c84ff2d283c97aa",
             "content": "sha256:0c5eb4f47b9ad586d5f4cf1147950b5f9d52f6dbae803cc7372c24e97e9c6a3c",
             "locator": {
-              "end": 301,
+              "end": 331,
               "kind": "line_range",
-              "start": 288
+              "start": 318
             }
           },
           "kind": "code"
@@ -73,12 +71,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "83c7dab3f6d238e7ceb3e024effc14579fe238b3",
+            "blob": "e5c21d8b404773e206f9babc0c84ff2d283c97aa",
             "content": "sha256:3b1e7af75ebb1c26c929f8c6131a824db5639fa789fccfeaf04e9b1f8dde5f6e",
             "locator": {
-              "end": 227,
+              "end": 254,
               "kind": "line_range",
-              "start": 202
+              "start": 229
             }
           },
           "kind": "code"

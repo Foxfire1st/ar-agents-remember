@@ -1,0 +1,43 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test"
+    ],
+    "justification": "Guarded by the explainer creation test; it prevents the explainer from sharing another seat's server or from running a server of another shape than the role seats."
+  },
+  "applicability": "Explainer seats that the explainer host creates.",
+  "conditions": [
+    "The explainer's agent id is the seat identity in `--seat`, with the explainer's launch environment."
+  ],
+  "exclusions": [
+    "An explainer seat the host already held, which keeps the definition its creation recorded."
+  ],
+  "id": "INV-VXWT7K",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_explainer_host.py::test_the_seat_is_created_with_the_capsule_and_no_first_prompt; the explainer's run on the real host is BUG-R14@v2 evidence item 8"
+      ],
+      "path": "l14-v2-curation"
+    },
+    "handoffEntry": "BUG-R14@v2 rule 10, the explainer seat",
+    "leaf": "261112-BUG-L14",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The explainer seat gets the same forwarder definition with its own agent id as `--seat`, so its tools answer from a seat server of its own.",
+  "supersedes": [],
+  "title": "The explainer seat gets the forwarder definition under its own agent id",
+  "writer": {
+    "at": "2026-11-30T21:56:49+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
+  }
+}

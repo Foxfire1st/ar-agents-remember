@@ -481,12 +481,12 @@
         },
         {
           "anchor": {
-            "blob": "b5e9d3bc7a9d4c59e301eb81b9ea1b5ddfd7d1eb",
+            "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
             "content": "sha256:b0aedec5125e7a9ab2a347fbf26618023f1a8302ba3b7c6b309cbd0a0747ac5e",
             "locator": {
-              "end": 450,
+              "end": 493,
               "kind": "line_range",
-              "start": 449
+              "start": 492
             },
             "path": "mcp/src/agents_remember/cli/paseo_launch.py"
           },

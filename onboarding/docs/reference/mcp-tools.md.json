@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "f2fdbfc906be8893883e40eb31ba12ec151a44a1",
+        "blob": "d8dc851816bb59a2b83875750a85b09ae5d94e0a",
         "content": "sha256:dcb8284fcc1232af8fd4ffcb07378fc99d243cff2c098333a64a2622d9037709",
         "locator": {
           "end": 357,
@@ -22,8 +22,8 @@
     },
     {
       "anchor": {
-        "blob": "f2fdbfc906be8893883e40eb31ba12ec151a44a1",
-        "content": "sha256:4f9dada415571fc426c4cb0cec38b3a0b0e316cfa18bcaa5d47351888a7e84bc",
+        "blob": "d8dc851816bb59a2b83875750a85b09ae5d94e0a",
+        "content": "sha256:9ed1f75f7eddb604bd7984b66475ef70c533b07f859d77bb4e1ec2fee6d9934a",
         "locator": {
           "kind": "file"
         }
@@ -39,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "f2fdbfc906be8893883e40eb31ba12ec151a44a1",
-        "content": "sha256:4f9dada415571fc426c4cb0cec38b3a0b0e316cfa18bcaa5d47351888a7e84bc",
+        "blob": "d8dc851816bb59a2b83875750a85b09ae5d94e0a",
+        "content": "sha256:9ed1f75f7eddb604bd7984b66475ef70c533b07f859d77bb4e1ec2fee6d9934a",
         "locator": {
           "kind": "file"
         }
@@ -56,7 +56,7 @@
     },
     {
       "anchor": {
-        "blob": "f2fdbfc906be8893883e40eb31ba12ec151a44a1",
+        "blob": "d8dc851816bb59a2b83875750a85b09ae5d94e0a",
         "content": "sha256:63be1c89f4385bcf2f194349fa7e779685da0d6b389989f136b055d0562444ed",
         "locator": {
           "end": 557,
@@ -75,8 +75,8 @@
     },
     {
       "anchor": {
-        "blob": "f2fdbfc906be8893883e40eb31ba12ec151a44a1",
-        "content": "sha256:4f9dada415571fc426c4cb0cec38b3a0b0e316cfa18bcaa5d47351888a7e84bc",
+        "blob": "d8dc851816bb59a2b83875750a85b09ae5d94e0a",
+        "content": "sha256:9ed1f75f7eddb604bd7984b66475ef70c533b07f859d77bb4e1ec2fee6d9934a",
         "locator": {
           "kind": "file"
         }
@@ -92,12 +92,12 @@
     },
     {
       "anchor": {
-        "blob": "f2fdbfc906be8893883e40eb31ba12ec151a44a1",
+        "blob": "d8dc851816bb59a2b83875750a85b09ae5d94e0a",
         "content": "sha256:59eeeec3502e8128a2c9a6f76d34e861adeb73a7678e98a73d353f1f55cca66b",
         "locator": {
-          "end": 830,
+          "end": 845,
           "kind": "line_range",
-          "start": 821
+          "start": 836
         }
       },
       "id": "RLZ-KPHK0W",
@@ -111,12 +111,12 @@
     },
     {
       "anchor": {
-        "blob": "f2fdbfc906be8893883e40eb31ba12ec151a44a1",
+        "blob": "d8dc851816bb59a2b83875750a85b09ae5d94e0a",
         "content": "sha256:563bbc6888dfa22df8038b24b75e806252388b5b4bffd7e0233b14be55694a0f",
         "locator": {
-          "end": 837,
+          "end": 852,
           "kind": "line_range",
-          "start": 830
+          "start": 845
         }
       },
       "id": "RLZ-MBHWX0",
@@ -130,7 +130,7 @@
     },
     {
       "anchor": {
-        "blob": "f2fdbfc906be8893883e40eb31ba12ec151a44a1",
+        "blob": "d8dc851816bb59a2b83875750a85b09ae5d94e0a",
         "content": "sha256:fcfd73061bba0b60faf21e2b9ad8478306844a0fd86cfa3d46e2e31d51ba12ee",
         "locator": {
           "end": 205,
@@ -149,7 +149,7 @@
     },
     {
       "anchor": {
-        "blob": "f2fdbfc906be8893883e40eb31ba12ec151a44a1",
+        "blob": "d8dc851816bb59a2b83875750a85b09ae5d94e0a",
         "content": "sha256:c7540979d3a62a3a624f13deb0b007ef6ba180b93b928c00f2fd5e0070564323",
         "locator": {
           "end": 426,
@@ -168,7 +168,7 @@
     },
     {
       "anchor": {
-        "blob": "f2fdbfc906be8893883e40eb31ba12ec151a44a1",
+        "blob": "d8dc851816bb59a2b83875750a85b09ae5d94e0a",
         "content": "sha256:0e7e68f341dd314364c32fd2ef4c5d6ba80ffdae6155d99d40f9774fba6f454f",
         "locator": {
           "end": 372,
@@ -188,12 +188,12 @@
   ],
   "references": {
     "1": {
-      "note": "A sync caller who stopped waiting finds the outcome in the tool log and the current state through worktree_status.",
+      "note": "A sync caller who stopped waiting finds the outcome in the tool log and the current state through worktree_status.\n\nAnchor: \"docs/reference/mcp-tools.md\"",
       "targets": [
         {
           "anchor": {
-            "blob": "f2fdbfc906be8893883e40eb31ba12ec151a44a1",
-            "content": "sha256:4f9dada415571fc426c4cb0cec38b3a0b0e316cfa18bcaa5d47351888a7e84bc",
+            "blob": "d8dc851816bb59a2b83875750a85b09ae5d94e0a",
+            "content": "sha256:9ed1f75f7eddb604bd7984b66475ef70c533b07f859d77bb4e1ec2fee6d9934a",
             "locator": {
               "kind": "file"
             }
@@ -203,12 +203,12 @@
       ]
     },
     "2": {
-      "note": "A closeout caller who stopped waiting finds the outcome in the tool log.",
+      "note": "A closeout caller who stopped waiting finds the outcome in the tool log.\n\nAnchor: \"docs/reference/mcp-tools.md\"",
       "targets": [
         {
           "anchor": {
-            "blob": "f2fdbfc906be8893883e40eb31ba12ec151a44a1",
-            "content": "sha256:4f9dada415571fc426c4cb0cec38b3a0b0e316cfa18bcaa5d47351888a7e84bc",
+            "blob": "d8dc851816bb59a2b83875750a85b09ae5d94e0a",
+            "content": "sha256:9ed1f75f7eddb604bd7984b66475ef70c533b07f859d77bb4e1ec2fee6d9934a",
             "locator": {
               "kind": "file"
             }
@@ -222,7 +222,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f2fdbfc906be8893883e40eb31ba12ec151a44a1",
+            "blob": "d8dc851816bb59a2b83875750a85b09ae5d94e0a",
             "content": "sha256:159c45ab606f6f2f3c0d84033fe40143b0458ddb2338d3160c7b8d126a6c063f",
             "locator": {
               "end": 10,

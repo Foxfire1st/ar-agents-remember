@@ -13,7 +13,11 @@ The native task-server environment carries the host AR_PLAYWRIGHT value when pre
 - serviceTier is projected into featureValues.service_tier.
 - Saved native Antigravity Retry uses a bridge-only existing-agent marker. The bridge can reconcile the exact recorded agent. A known absence returns the ACP-directed refusal before creation. The marker does not go to Paseo.
 
-For a provider that accepts MCP definitions, role creation attaches its own bound task server and asks the shared seat policy for that provider's startup grant. Codex gets the ordered tool allowlist of the seat's role on that server, the same list the task server advertises for that binding. Claude gets `server_info` for the session. The creation receipt's retained `assignmentReadGrant` field records the MCP preapprovals in the stored create call and describes their lifetime.
+For a provider that accepts MCP definitions, role creation attaches the seat's task-server definition, a forwarder bound to the seat, and asks the shared seat policy for that provider's startup grant.
+
+Every such provider gets one definition from `tool_server_definition`: this build's seat forwarder. Its command is the interpreter that runs the launch, run isolated (`-I -S`, so it reads no `PYTHON*` variable, no site packages and nothing from the agent's folder), on `<package>/mcp/seat/forwarder.py` (`forwarder_file`) with `--seat <agentId>` and `--config <settings file>`. The forwarder joins each thread of the seat to the seat's one tool server and starts that server when the seat has none. The server's socket is named from the seat id, the settings file and the build identity, so two seats never share a server. The definition's environment, with `PYTHONPATH` always set and the carried variables and binding, is for the server the forwarder starts.
+
+The receipt's `toolServer` record (`applied_to_agent`) names in `plannedServing` the plan of the command the call applies, read by `planned_serving`, and writes `plannedServingReason` (`UNKNOWN_COMMAND_REASON`) beside `unknown`. A provider that takes no tool server gets `applied: false` and no plan. A held seat that an earlier build queued opens with that build's command; when its opening retries, `apply_held_open_confirmation` rewrites the receipt from the call it opened with, so the receipt names the plan of that command. That is the plan, written before any thread has run; how each thread is served is read from its `server_info`, and a fallback's reason also from the seat-serving record. `planned_serving(command)` reads the plan from a recorded command alone: this product's forwarder file means `seat server`, the plain `-m agents_remember.mcp` module of an earlier definition means `own server`, and any other command is `unknown`. Codex gets the ordered tool allowlist of the seat's role on that server, the same list the task server advertises for that binding. Claude gets `server_info` for the session. The creation receipt's retained `assignmentReadGrant` field records the MCP preapprovals in the stored create call and describes their lifetime.
 
 ## Recovery note bound
 
@@ -22,9 +26,7 @@ For a provider that accepts MCP definitions, role creation attaches its own boun
 ### Source and authority bounds
 
 - The repeatable call binds the selected provider, session choices, workspace and configured tool-server identity. [10]
-
 - The recovery note keeps its complete locator and digest within the 600-character bound. [11]
-
 - The launch record keeps server-exclusion metadata. The outbound agent payload applies it and marks saved native Antigravity calls existing-only. [12]
 
 Source inspection supplies no new test, native-host, whole-build, landing or memory acceptance. Retained internal services and historical fixtures do not re-advertise deleted MCP tools. Numbered references retain historical custody and may include disclosed inherited stale targets; currentness or proof truth is not inferred from them.
@@ -66,11 +68,8 @@ is archived and refused when the response returns. Ordinary launches without a m
 - Frozen implementation of tool_server_definition supporting the stated file behavior. [1]
 
 - The launch call preserves the selected provider, session choices, seat binding and first-message state for creation. [2]
-
 - The runtime opens the saved workspace, checks the leaf closing boundary, submits the saved agent call and classifies the reply. [3]
-
-- Checks interpreter, -P module invocation, source, selected settings and single canonical server definition. [6]
-
+- Checks interpreter, isolated forwarder invocation with the seat id, source path variable, selected settings and single canonical server definition. [6]
 - Starts generated stdio server and checks serving build package root and binding from selected source. [7]
 
 
@@ -89,3 +88,10 @@ The launch outcome carries `workspace_preparation` (`created`, `found` or `opene
 
 
 - `LaunchOutcome` carries `binding_confirmation` and `effective_launch_call`, `LaunchExecutionPolicy` configures `create` vs `open-held` confirmation, and `run_launch_call` delegates post-`before_create` execution to `role_launch_confirmation.execute_confirmed_launch`. \[13] [13]
+
+- The definition runs this build's forwarder isolated with the seat id and the settings file, and keeps the source path variable, carried variables and binding in its environment. [14]
+- A receipt's applied tool server names the plan that `planned_serving` reads from the applied command, with `UNKNOWN_COMMAND_REASON` beside `unknown`, beside the command and environment; a provider without a tool server gets `applied: false` and no plan. [15]
+- A held seat's opening that retries rewrites its receipt through `applied_to_agent` from the call it opened with. [19]
+- `planned_serving` maps this product's forwarder file to `seat server`, the plain module to `own server` and every other command to `unknown`. [16]
+- The seat server's socket is named from the socket folder, the seat, the settings file and the loaded build identity. [17]
+- A launch's tool-server definition starts one server for two threads of the seat, which answers as `seat server` with the launch's binding. [18]

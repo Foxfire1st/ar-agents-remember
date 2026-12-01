@@ -1,0 +1,91 @@
+{
+  "admission": {
+    "criteria": [
+      "real_alternatives",
+      "constrains_future_work"
+    ],
+    "justification": "Writing the fallback wait into the instructions was weighed and rejected, and the choice governs later edits of the seat's tool-server text."
+  },
+  "alternatives": [
+    {
+      "option": "Keep the lifecycle skill's sentence, and the role handover's \"Retry once if agents-remember-task is missing\", as they are.",
+      "reason": "The sentence holds on the ordinary path, where seats normally are; the fallback path is a failure that server_info and the seat-serving record report.",
+      "status": "chosen"
+    },
+    {
+      "option": "Write the fallback path's wait, a bound in seconds, into the seat's instructions.",
+      "reason": "It would cost a fresh-reader test of the instructions and add a number that depends on a forwarder timeout, for a failure path that is reported elsewhere.",
+      "reconsider_when": "A seat is seen to report its task tools missing on the fallback path and that is recorded as an issue.",
+      "status": "rejected"
+    }
+  ],
+  "consequences": [
+    "No bound is written into the instructions and no fresh-reader run is made for this sentence.",
+    "A seat that reports its tools missing on the fallback path is recorded as an issue, and the sentence is looked at then."
+  ],
+  "context": "A seat's own instructions say that a tool server can take some seconds to appear and that the seat waits and looks once more before it reports the server missing. With a seat server, a first thread's tools come within the ordinary start time. On the fallback path a forwarder starts its own full server after up to 15 s and the tools come after about 20 s, so the second look can come too early.",
+  "decider": "The Architect (task decision log, 2026-11-23T12:48:23Z).",
+  "id": "DEC-6KZV5R",
+  "links": [
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "059b6588fe9f5b3296cdcdf131a59e92578d01f2",
+        "content": "sha256:6d1efbb6ab9e613d610d703b71c29b5d03d85d014848f96e02a316399505f788",
+        "locator": {
+          "end": 20,
+          "kind": "line_range",
+          "start": 20
+        },
+        "path": "skills/l-01-agent-lifecycles/SKILL.md"
+      }
+    },
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
+        "content": "sha256:e7bbcf50e1749fb9bcd4c8359275d441474aa9cb723bb3f2101c1584430fb062",
+        "locator": {
+          "kind": "symbol",
+          "name": "_AR_TOOL_SERVER_USAGE_TAIL"
+        },
+        "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
+      }
+    },
+    {
+      "relation": "explains",
+      "target": {
+        "id": "BUG-R14",
+        "packet": "requirements/BUG-R14-v2-one-tool-server-per-seat.md",
+        "task": {
+          "path": "261112_bug-fixes-and-issue-tracking",
+          "repository": "agents-remember"
+        },
+        "version": "v2"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "path": "l14-v2-curation"
+    },
+    "handoffEntry": "2026-11-23T12:48:23Z",
+    "leaf": "261112-BUG-L14",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-decision/v1",
+  "status": "active",
+  "supersedes": [],
+  "writer": {
+    "at": "2026-12-01T02:05:40+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
+  }
+}

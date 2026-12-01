@@ -25,9 +25,15 @@ Each admitted daemon worker starts in a fresh context. It opens its own request 
 the row back. `poll_quality_run` requires both configured repository and run id, returns a detached
 snapshot whose retained result is deep-copied, and maps wrong-repository lookup to the same absence as an unknown id.
 
+`running_quality_runs` counts the retained runs whose status is still `running`. A run's result
+lives only in this process, so a process that ends itself when it is idle must not end while such a
+run is still running. The seat's tool server asks this count before its idle ending. It looks this
+module up among the modules already loaded and does not import it, so a process that never loaded
+the module has started no run and does not load it for the check.
+
 ### Conventions
 
-- Module-level `_registry` plus one `threading.Lock`; admission, pruning, lookup, and settlement
+- Module-level `_registry` plus one `threading.Lock`; admission, pruning, lookup, counting and settlement
   mutate or inspect shared state under that lock.
 - Runtime store only: nothing here survives a process restart. The typed controller translates an
   absent snapshot into nondisclosing `run-not-found` guidance.
@@ -97,3 +103,6 @@ Citation previews use this same capacity-eight registry. The operation and froze
 - Admission reuses equivalent live work before terminal pruning and hard live-cap refusal. [2]
 
 - The worker stores a deep copy on completion. Polling returns a separate deep copy of the retained result. [7]
+- `running_quality_runs` counts, under the module lock, the retained runs whose status is `running`. [8]
+
+- The seat server does not end while a detached run of its process is running, and reads the count only when the runs module is already loaded. [9]

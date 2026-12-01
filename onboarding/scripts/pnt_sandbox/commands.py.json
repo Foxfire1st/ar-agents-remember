@@ -3,7 +3,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "d7237c91d9990996d9dcea6b89dc6153d6388220",
+        "blob": "c559ade315dcfaaafb535386300f527d0b0376ec",
+        "content": "sha256:c47b35ddfb908ec4256c51abfcded8cf646b9d816e0166761b8bdda2efb1a8a3",
+        "locator": {
+          "kind": "symbol",
+          "name": "reset"
+        }
+      },
+      "id": "RLZ-01P6QJ",
+      "invariant": "INV-10EV37",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 10, the sandbox",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Deletes the sandbox's directory only when the stop returned 0.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "c559ade315dcfaaafb535386300f527d0b0376ec",
         "content": "sha256:0ff36f0263392da3b9016521a6ec3b778f102e2ec8177b7cb060d263c653fb66",
         "locator": {
           "kind": "symbol",
@@ -21,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "d7237c91d9990996d9dcea6b89dc6153d6388220",
+        "blob": "c559ade315dcfaaafb535386300f527d0b0376ec",
         "content": "sha256:9bd305179cbc4954690221be8a56b3943dc255caccb7e2a8f0a86cc29d5f817a",
         "locator": {
           "kind": "symbol",
@@ -39,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "d7237c91d9990996d9dcea6b89dc6153d6388220",
+        "blob": "c559ade315dcfaaafb535386300f527d0b0376ec",
         "content": "sha256:5ea3782c22b4d0afb58a6a728a86a15f38900541bb86e702fd0ae7cdf557f802",
         "locator": {
           "kind": "symbol",
@@ -57,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "d7237c91d9990996d9dcea6b89dc6153d6388220",
+        "blob": "c559ade315dcfaaafb535386300f527d0b0376ec",
         "content": "sha256:a44b32ff7bd1c34eb843d8fcfb79d63b1a7becc70742a1f31b5d0967be09a795",
         "locator": {
           "kind": "symbol",
@@ -75,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "d7237c91d9990996d9dcea6b89dc6153d6388220",
+        "blob": "c559ade315dcfaaafb535386300f527d0b0376ec",
         "content": "sha256:9bd305179cbc4954690221be8a56b3943dc255caccb7e2a8f0a86cc29d5f817a",
         "locator": {
           "kind": "symbol",
@@ -93,7 +111,7 @@
     },
     {
       "anchor": {
-        "blob": "d7237c91d9990996d9dcea6b89dc6153d6388220",
+        "blob": "c559ade315dcfaaafb535386300f527d0b0376ec",
         "content": "sha256:2423981937c028f19f6f12e75a736559562d7e05b30b5b51da71b82b52a006fe",
         "locator": {
           "kind": "symbol",
@@ -111,7 +129,7 @@
     },
     {
       "anchor": {
-        "blob": "d7237c91d9990996d9dcea6b89dc6153d6388220",
+        "blob": "c559ade315dcfaaafb535386300f527d0b0376ec",
         "content": "sha256:8721148599740bb8624741af6f281c03cdeaf44f22b84dcc7c0932a1e0cbbb04",
         "locator": {
           "kind": "symbol",
@@ -129,7 +147,43 @@
     },
     {
       "anchor": {
-        "blob": "d7237c91d9990996d9dcea6b89dc6153d6388220",
+        "blob": "c559ade315dcfaaafb535386300f527d0b0376ec",
+        "content": "sha256:8f3f6e0a5870320261c305ceb7d507177fc1b8629a280924f568cb2d604f6a5b",
+        "locator": {
+          "kind": "symbol",
+          "name": "_stop_seat_servers"
+        }
+      },
+      "id": "RLZ-HF9Z3Z",
+      "invariant": "INV-10EV37",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 10, the sandbox",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Ends each proven server with SIGTERM, `SEAT_SERVER_GRACE_SECONDS` and then SIGKILL, never signals an unproven one, reads all processes again, and reports a survivor and every unproven process as a failure; the refusal for an unproven one names its number and its whole command line, what could not be proven and how to go on.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "c559ade315dcfaaafb535386300f527d0b0376ec",
+        "content": "sha256:7c06eb9a3ce01582e47d67f59f4270d6a4284e29d252824a1b3ad340d0aec00e",
+        "locator": {
+          "kind": "symbol",
+          "name": "stop"
+        }
+      },
+      "id": "RLZ-HZ3MZN",
+      "invariant": "INV-10EV37",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 10, the sandbox",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Ends the sandbox's seat servers (`_stop_seat_servers`) and returns 1 while any of them remains.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "c559ade315dcfaaafb535386300f527d0b0376ec",
         "content": "sha256:301b8d7d2c524d9e390f1f3da1f7341b68644009e47f9306a18dae19f6971dd8",
         "locator": {
           "kind": "symbol",
@@ -147,7 +201,25 @@
     },
     {
       "anchor": {
-        "blob": "d7237c91d9990996d9dcea6b89dc6153d6388220",
+        "blob": "c559ade315dcfaaafb535386300f527d0b0376ec",
+        "content": "sha256:772ecfe72f82681046f68f957ec9e2b9ee64947d82dbdc4ab4588b05d7baf968",
+        "locator": {
+          "kind": "symbol",
+          "name": "_stop"
+        }
+      },
+      "id": "RLZ-NB9VNP",
+      "invariant": "INV-10EV37",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 10, the sandbox",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Ends the sandbox's seat servers (`_stop_seat_servers`) after its dashboard, Paseo runtime and terminal multiplexer server, and returns 1 while any seat server remains, so the process record is kept.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "c559ade315dcfaaafb535386300f527d0b0376ec",
         "content": "sha256:a44b32ff7bd1c34eb843d8fcfb79d63b1a7becc70742a1f31b5d0967be09a795",
         "locator": {
           "kind": "symbol",
@@ -165,7 +237,7 @@
     },
     {
       "anchor": {
-        "blob": "d7237c91d9990996d9dcea6b89dc6153d6388220",
+        "blob": "c559ade315dcfaaafb535386300f527d0b0376ec",
         "content": "sha256:c47b35ddfb908ec4256c51abfcded8cf646b9d816e0166761b8bdda2efb1a8a3",
         "locator": {
           "kind": "symbol",
@@ -183,7 +255,7 @@
     },
     {
       "anchor": {
-        "blob": "d7237c91d9990996d9dcea6b89dc6153d6388220",
+        "blob": "c559ade315dcfaaafb535386300f527d0b0376ec",
         "content": "sha256:657ca498e75a03c54b7ab9f571f12056c2a1f6ddf5fb265e51f2cf02ed5caa3a",
         "locator": {
           "kind": "symbol",
@@ -201,7 +273,7 @@
     },
     {
       "anchor": {
-        "blob": "d7237c91d9990996d9dcea6b89dc6153d6388220",
+        "blob": "c559ade315dcfaaafb535386300f527d0b0376ec",
         "content": "sha256:9bd305179cbc4954690221be8a56b3943dc255caccb7e2a8f0a86cc29d5f817a",
         "locator": {
           "kind": "symbol",
@@ -219,7 +291,7 @@
     },
     {
       "anchor": {
-        "blob": "d7237c91d9990996d9dcea6b89dc6153d6388220",
+        "blob": "c559ade315dcfaaafb535386300f527d0b0376ec",
         "content": "sha256:efe6ae3a843384f1ed6c5301c04a4580ad58ca67a7ea64578a4978a01bee1058",
         "locator": {
           "kind": "symbol",
@@ -242,8 +314,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d7237c91d9990996d9dcea6b89dc6153d6388220",
-            "content": "sha256:00ae4f4bdd60e05c89cb6dcf1af88cd4e47af678da314869ab9d15959496de5a",
+            "blob": "c559ade315dcfaaafb535386300f527d0b0376ec",
+            "content": "sha256:546c8ed8c866506c1becbaca3ae96fad9d6cfaae1deb6711ad6c595dad79e39a",
             "locator": {
               "kind": "file"
             }
@@ -257,7 +329,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d7237c91d9990996d9dcea6b89dc6153d6388220",
+            "blob": "c559ade315dcfaaafb535386300f527d0b0376ec",
             "content": "sha256:9bd305179cbc4954690221be8a56b3943dc255caccb7e2a8f0a86cc29d5f817a",
             "locator": {
               "kind": "symbol",
@@ -265,15 +337,112 @@
             }
           },
           "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "The module states that `stop` signals only processes proven from `/proc` to be the sandbox's own, seat servers included, and that `reset` deletes nothing while a seat server or an unproven lookalike runs.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c559ade315dcfaaafb535386300f527d0b0376ec",
+            "content": "sha256:78d2d68b5228bca78ebcc6324e7cb4fb04f50d2c3a738a5a6e0d5fb313955949",
+            "locator": {
+              "end": 12,
+              "kind": "line_range",
+              "start": 1
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "A seat server gets 15 seconds of grace after `SIGTERM` and 5 more after `SIGKILL`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c559ade315dcfaaafb535386300f527d0b0376ec",
+            "content": "sha256:ef7e376d22c14ae0ba45d03b321bd3f76f413924325617a48d7f1ac2f6f02879",
+            "locator": {
+              "kind": "symbol",
+              "name": "SEAT_SERVER_GRACE_SECONDS"
+            }
+          },
+          "kind": "code"
         },
         {
           "anchor": {
-            "blob": "d7237c91d9990996d9dcea6b89dc6153d6388220",
-            "content": "sha256:0aa9802460c3914d2b3c71a23a55c9f5371f95d845463143f8ebead82a713831",
+            "blob": "c559ade315dcfaaafb535386300f527d0b0376ec",
+            "content": "sha256:020e32a1062f49f0a63f582372da7628b270735ee43dbea065e33cf6ec0299a2",
             "locator": {
-              "end": 268,
-              "kind": "line_range",
-              "start": 1
+              "kind": "symbol",
+              "name": "SEAT_SERVER_KILL_SECONDS"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "Only proven seat servers are signalled; all processes are read again, and a surviving server or an unproven lookalike is named and fails the stop, the lookalike with its process id, its whole command line and the next step.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c559ade315dcfaaafb535386300f527d0b0376ec",
+            "content": "sha256:8f3f6e0a5870320261c305ceb7d507177fc1b8629a280924f568cb2d604f6a5b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_stop_seat_servers"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "6": {
+      "note": "Each signal is sent only after the recorded identity is read again and still matches.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7faade6c8571e1bf201657a6a30bc0d3921b3182",
+            "content": "sha256:e77ddba5cade831c4bdd61698599cb807a3b83d0577e6ac37e6628fd46f30c8b",
+            "locator": {
+              "kind": "symbol",
+              "name": "terminate"
+            },
+            "path": "scripts/pnt_sandbox/procfs.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "7": {
+      "note": "Seat servers are stopped after the dashboard, the Paseo runtime and the tmux server, and a remaining one makes the stop return 1.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c559ade315dcfaaafb535386300f527d0b0376ec",
+            "content": "sha256:772ecfe72f82681046f68f957ec9e2b9ee64947d82dbdc4ab4588b05d7baf968",
+            "locator": {
+              "kind": "symbol",
+              "name": "_stop"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "8": {
+      "note": "Reset deletes the directory only when the stop returned 0.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c559ade315dcfaaafb535386300f527d0b0376ec",
+            "content": "sha256:c47b35ddfb908ec4256c51abfcded8cf646b9d816e0166761b8bdda2efb1a8a3",
+            "locator": {
+              "kind": "symbol",
+              "name": "reset"
             }
           },
           "kind": "code"

@@ -1,7 +1,26 @@
 {
   "path": "mcp/src/agents_remember/serving/build_info.py",
   "proves": [],
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "32924bf2df1c67028a252a4b35cee5d06de3dc85",
+        "content": "sha256:10c2b424212d46e536299c0ff613ae2dd198d5dcbeb281d8df0ff940a893fdeb",
+        "locator": {
+          "kind": "symbol",
+          "name": "resolve_serving_build"
+        }
+      },
+      "id": "RLZ-02P5RF",
+      "invariant": "INV-H8XBMZ",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 8, one digest rule",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Stamps the process's serving build with the same function, so a server and a forwarder that read one package name the same build.",
+      "role": "propagation-persistence"
+    }
+  ],
   "references": {
     "1": {
       "note": "Current HTTP state and SSE snapshot assembly add served_state_tail onto a copied projection body, with the wire checker allowing only that tail owner. Anchor: `served_state_tail`",
@@ -84,6 +103,221 @@
               "kind": "file"
             },
             "path": "mcp/src/agents_remember/kernel/git_command.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "11": {
+      "note": "The stamp's `sourceDigest` is computed by `runtime_source_digest`, imported from the kernel module.\n\nAnchor: `runtime_source_digest`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "32924bf2df1c67028a252a4b35cee5d06de3dc85",
+            "content": "sha256:89f624379ef414bf46b4bf1692dda7a3548e4ee6aaa08b45973efe1bfa87f04a",
+            "locator": {
+              "end": 35,
+              "kind": "line_range",
+              "start": 35
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "32924bf2df1c67028a252a4b35cee5d06de3dc85",
+            "content": "sha256:10c2b424212d46e536299c0ff613ae2dd198d5dcbeb281d8df0ff940a893fdeb",
+            "locator": {
+              "end": 147,
+              "kind": "line_range",
+              "start": 133
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "12": {
+      "note": "The kernel function hashes a domain prefix, then each sorted relative `.py` path, its length and its bytes. It skips `__pycache__` and linked folders and returns no digest for an empty tree or a failed read.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "2207e4775192f0df73a77fc9f1a96a2d06c2f2ef",
+            "content": "sha256:8ea260803c6d78217e2707edcfb388eb37f2097b339dda7e3a375e84b0328727",
+            "locator": {
+              "kind": "symbol",
+              "name": "runtime_source_digest"
+            },
+            "path": "mcp/src/agents_remember/kernel/source_digest.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "2207e4775192f0df73a77fc9f1a96a2d06c2f2ef",
+            "content": "sha256:f3e6eed0706a95f9c248fa43866b0ed6cac9e40969820a44fcc6e5a7c7d0dfb8",
+            "locator": {
+              "kind": "symbol",
+              "name": "_python_files"
+            },
+            "path": "mcp/src/agents_remember/kernel/source_digest.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "2207e4775192f0df73a77fc9f1a96a2d06c2f2ef",
+            "content": "sha256:4d5160c13f612ad45834b36c1957b191a5fe7e3ff3180aefb6b8ae89e7f7d4f2",
+            "locator": {
+              "end": 21,
+              "kind": "line_range",
+              "start": 20
+            },
+            "path": "mcp/src/agents_remember/kernel/source_digest.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "13": {
+      "note": "The kernel module is the one place of the identity rule, shared by the serving stamp and the seat forwarder.\n\nAnchor: \"The rule exists once, here.\"",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "2207e4775192f0df73a77fc9f1a96a2d06c2f2ef",
+            "content": "sha256:6c73d256e43f449048a7e20e2190eefe94bcc129bc5ab9a8ad69901077242f77",
+            "locator": {
+              "end": 9,
+              "kind": "line_range",
+              "start": 1
+            },
+            "path": "mcp/src/agents_remember/kernel/source_digest.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "14": {
+      "note": "The forwarder loads the kernel module by its path and computes the build identity with it.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:bafe01dfeaf32956d5de4c9fc341e74f67a9bb0a399a77defddd571fc4a8abf2",
+            "locator": {
+              "kind": "symbol",
+              "name": "source_digest"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat/forwarder.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:cda67da3f319574b6ca4bdd6bf255b9d2566f89db3c33cf7c69addd9c8c10f4e",
+            "locator": {
+              "end": 113,
+              "kind": "line_range",
+              "start": 106
+            },
+            "path": "mcp/src/agents_remember/mcp/seat/forwarder.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "15": {
+      "note": "Other modules import `runtime_source_digest` from this module; the review child processes compare it with the build their starter names.\n\nAnchor: `runtime_source_digest`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
+            "content": "sha256:8f5ef87a8df2649aa993700635c6265c31637f923e270a9425dfd3e6213059e3",
+            "locator": {
+              "end": 100,
+              "kind": "line_range",
+              "start": 100
+            },
+            "path": "mcp/src/agents_remember/serving/build_currentness.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "66cccc10319dd7e6069eb64e12e0e4c16d848c39",
+            "content": "sha256:cee7ac5530d15ee96c07b424a52f6e6dd5c3ecd2ea7b2fbcea52515433b934ce",
+            "locator": {
+              "end": 50,
+              "kind": "line_range",
+              "start": 50
+            },
+            "path": "mcp/src/agents_remember/application/review_prewarm.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "66cccc10319dd7e6069eb64e12e0e4c16d848c39",
+            "content": "sha256:4869cc3c842d319e2bb39e2ac232cddc19ec69daa640b74e38921bc1066cc43f",
+            "locator": {
+              "end": 445,
+              "kind": "line_range",
+              "start": 441
+            },
+            "path": "mcp/src/agents_remember/application/review_prewarm.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b00ecc7b1c91a389e626c1c325b40c64080c50a2",
+            "content": "sha256:cee7ac5530d15ee96c07b424a52f6e6dd5c3ecd2ea7b2fbcea52515433b934ce",
+            "locator": {
+              "end": 56,
+              "kind": "line_range",
+              "start": 56
+            },
+            "path": "mcp/src/agents_remember/application/review_side_build.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "b00ecc7b1c91a389e626c1c325b40c64080c50a2",
+            "content": "sha256:bf58a5b2235753a864353d97e3f59db13f57ea86ea0a7582519dc46630632a77",
+            "locator": {
+              "end": 238,
+              "kind": "line_range",
+              "start": 235
+            },
+            "path": "mcp/src/agents_remember/application/review_side_build.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "af91771f2da741416ddc97b2bbeb58fd09e63aeb",
+            "content": "sha256:cee7ac5530d15ee96c07b424a52f6e6dd5c3ecd2ea7b2fbcea52515433b934ce",
+            "locator": {
+              "end": 46,
+              "kind": "line_range",
+              "start": 46
+            },
+            "path": "mcp/src/agents_remember/application/reviewer_worklist_child.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "af91771f2da741416ddc97b2bbeb58fd09e63aeb",
+            "content": "sha256:6d98b0ceeae78ccbf866f1ff7e869a65eb586805f607f3cb543aebd2391e3bd3",
+            "locator": {
+              "end": 124,
+              "kind": "line_range",
+              "start": 118
+            },
+            "path": "mcp/src/agents_remember/application/reviewer_worklist_child.py"
           },
           "kind": "code"
         }
@@ -220,7 +454,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0a98d07922b6fc1d752ba17136ea7a1634652373",
+            "blob": "32924bf2df1c67028a252a4b35cee5d06de3dc85",
             "content": "sha256:1f90589baad869e97def5b1fd2c6ab2fb53c32076611fa8703ab83ecc96860fa",
             "locator": {
               "kind": "symbol",

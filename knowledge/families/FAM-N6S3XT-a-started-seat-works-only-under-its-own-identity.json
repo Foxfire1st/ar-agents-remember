@@ -12,7 +12,11 @@
     "INV-JV7S6Y",
     "INV-D5BANQ",
     "INV-VD1BVN",
-    "INV-BPDGMZ"
+    "INV-BPDGMZ",
+    "INV-ET2ZX0",
+    "INV-04TFQ6",
+    "INV-BT54AJ",
+    "INV-S2G66K"
   ],
   "origin": {
     "handoff": {
@@ -22,7 +26,7 @@
     "leaf": "261112-BUG-L51",
     "task": "261112-BUG"
   },
-  "revision": 2,
+  "revision": 3,
   "routes": [
     "docs/reference",
     "mcp/src/agents_remember/cli",
@@ -35,14 +39,14 @@
   "schema": "ar-family/v1",
   "title": "A started seat works only under its own identity",
   "writer": {
-    "at": "2026-11-27T02:48:12+01:00",
+    "at": "2026-11-30T21:56:49+01:00",
     "by": "agent",
     "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L58",
-    "model": "gemini-4-neon-high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
     "role": "curator",
-    "seat": "f05ca898-ff46-5ad7-b7cd-b46e4223b3e8",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
     "task": "261112-BUG"
   }
 }

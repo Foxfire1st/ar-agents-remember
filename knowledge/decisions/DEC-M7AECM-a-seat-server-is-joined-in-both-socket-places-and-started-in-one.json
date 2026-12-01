@@ -1,0 +1,110 @@
+{
+  "admission": {
+    "criteria": [
+      "real_alternatives",
+      "constrains_future_work"
+    ],
+    "justification": "A second lock with a standing folder under /tmp was weighed and rejected, and the choice binds how every later start chooses and locks its socket folder."
+  },
+  "alternatives": [
+    {
+      "option": "Look for the seat's socket in both places, the place rule 7 names first, and join whichever answers; start a server only in that place, under its folder's lock alone; create the folder under /tmp only when it is the place of the start. When the socket's place goes, the seat can have two servers for a time, each ending by its idle rule.",
+      "reason": "The least intrusive route that keeps one server per seat when the runtime folder appears; the remaining case gives one seat, for a short time, what it had before the seat server.",
+      "status": "chosen"
+    },
+    {
+      "option": "Add a second lock in the other place and keep a standing folder under /tmp for every installation, so that starts in both places are serialised.",
+      "reason": "Every installation would keep a folder under /tmp and every start would depend on that folder's ownership, also where the runtime folder is used. It would close only two starts of one seat within the instant the runtime folder appears, about once per boot, and would not remove the two servers when the runtime folder goes.",
+      "reconsider_when": "Two servers of one seat at the moment the runtime folder appears are seen to cause harm, or the second socket place under /tmp is dropped.",
+      "status": "rejected"
+    }
+  ],
+  "consequences": [
+    "The forwarder looks in the other place only when it already holds a folder of this user alone, and never creates it for a look.",
+    "The time with two servers is a stated limit in the host and runtime-layout documents and is shown by a test."
+  ],
+  "context": "The socket folder is /run/user/<uid>/agents-remember/ when the user's runtime folder /run/user/<uid> is a real folder that belongs to the user, and /tmp/agents-remember-<uid>/ otherwise. The runtime folder can appear or go while a seat runs, so a seat's server can stand in the place that a new thread would not choose.",
+  "decider": "The Architect (task decision log, 2026-11-23T15:47:52Z, routes (a) and (b) without (c)), confirmed by the developer (D916, recorded 2026-11-23T16:41:46Z).",
+  "id": "DEC-M7AECM",
+  "links": [
+    {
+      "relation": "explains",
+      "target": "INV-A5WT5A"
+    },
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+        "content": "sha256:7d29983eb0be0083aec6fe3051acd5d1199012885099b8d7c49f0bb54cb7e4a1",
+        "locator": {
+          "kind": "symbol",
+          "name": "socket_folder"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/place.py"
+      }
+    },
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+        "content": "sha256:a773f58cbd5598ba791005af4cecdafd5834b9211f89ea3ceaea187b714e5423",
+        "locator": {
+          "kind": "symbol",
+          "name": "start_server"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/forwarder.py"
+      }
+    },
+    {
+      "relation": "explains",
+      "target": {
+        "id": "BUG-R14",
+        "packet": "requirements/BUG-R14-v2-one-tool-server-per-seat.md",
+        "task": {
+          "path": "261112_bug-fixes-and-issue-tracking",
+          "repository": "agents-remember"
+        },
+        "version": "v2"
+      }
+    },
+    {
+      "alternative": 1,
+      "relation": "reconsider_on",
+      "target": {
+        "blob": "689d8436de1504f92f8a849a12fe668b9a226056",
+        "content": "sha256:e9b1ccb49e51582fa55eddaa76c2187d8f9fe10c16f375330abe3afe22fd3e23",
+        "locator": {
+          "kind": "symbol",
+          "name": "folder_candidates"
+        },
+        "path": "mcp/src/agents_remember/mcp/seat/place.py"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_seat_forwarder_processes.py::test_a_seat_keeps_its_one_server_when_the_runtime_folder_appears; mcp/tests/test_seat_forwarder_processes.py::test_a_seat_whose_runtime_folder_goes_has_two_servers_until_the_first_has_ended; docs/host.md and docs/reference/runtime-layout.md state the lookup and the limit"
+      ],
+      "path": "l14-v2-curation"
+    },
+    "handoffEntry": "2026-11-23T15:47:52Z (1)",
+    "leaf": "261112-BUG-L14",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-decision/v1",
+  "status": "active",
+  "supersedes": [],
+  "writer": {
+    "at": "2026-11-30T22:31:43+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
+  }
+}

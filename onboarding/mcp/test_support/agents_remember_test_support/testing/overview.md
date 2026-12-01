@@ -31,7 +31,7 @@ The closed product-process register now includes agents_remember.kernel.primitiv
 
 ## Construction And Operating Model
 
-The reset register names the process owners for TypeScript anchor inputs, compiled citation query caching (`tags_engine.compile_query`), and lifecycle journal records. Tests of native calls observe separate request scopes that clear their own state.
+The reset register names the process owners for TypeScript anchor inputs, compiled citation query caching (`tags_engine.compile_query`), lifecycle journal records, the seat forwarder's handed-over children and the declared serving way. Tests of native calls observe separate request scopes that clear their own state.
 
 Ordinary local pytest uses the reusable bootstrap. Pytest configuration installs the shared test loop factory for Runner and the public asyncio loop constructor. Cleanup restores both aliases. The factory caps idle selector waits at 50 milliseconds so a denied wake-up send cannot leave a queued callback waiting for a socket event. Test-authored dashboard and historical-review children use the same factory. Its random-order option defaults to no seed, so collection is shuffled only when a seed is supplied. Session isolation supplies a temporary cache location; autouse fixtures restore registered mutable mappings after each test and reset registered process state before and after each module. Certifying entry uses `prepare_certifying_pytest_bootstrap`, which obtains Dagger admission before its own candidate setup.
 
@@ -68,7 +68,7 @@ Fixture Git commands use a repository-local home and disable system configuratio
 ## Local Invariants And Boundaries
 
 - Ordinary pytest setup has no certifying or external-service authority. Dagger admission is mandatory at the certifying composition boundary; neither admission nor running the bootstrap alone establishes acceptance.
-- Restored mutable rows are repaired after each test before a detected leak fails the test. Reset rows are cleared at module boundaries, with registered cleanup routines finishing owned workers or resources where required. Constant-for-tests rows retain import-time and deferred registrations. Seeded ordering uses its own random generator and leaves the process-global generator untouched.
+- Restored mutable rows are repaired after each test before a detected leak fails the test. Reset rows are reset at module boundaries by their registered resetters, which clear, redeclare or prune the owned state and finish owned workers or resources where required; the seat forwarder's handed-over children are pruned without waiting or signalling, and a child still running stays with its owner's deferred reap. Constant-for-tests rows retain import-time and deferred registrations. Seeded ordering uses its own random generator and leaves the process-global generator untouched.
 - Dependency ownership is derived from source rather than lifecycle declarations. Lifecycle metadata describes governed artifacts and their ownership obligations; it does not establish completed curation, semantic acceptance or publication status.
 - The disposable facts store is intended not to replace source truth or hide a source error. The current reader rejects malformed or unusable entries, but a well-shaped cached entry is reused without comparison to newly parsed source. That limits the existing corruption guarantee: a well-shaped incorrect entry under the matching key is not detected by these predicates.
 - Lane membership and catalog coverage are exact: missing, stale or conflicting declarations produce findings. Lifecycle consumer lists must equal the derived consumer set.
@@ -132,8 +132,6 @@ The generated route index lists the source files of this route and their cards.
 
 
 - The process register declares separate reset, restored, constant-for-tests and quiescent treatments, including `tags_engine.compile_query`. Anchor: `PROCESS_MUTABLE_STATES` [19]
-
-
 - The process register retains closeout and worktree landing-chain cache resets. It omits the former ambient session and log owners. Anchor: `PROCESS_MUTABLE_STATES` [28]
 
 - The synchronization owner projects canonical skills to the sole declared package target, preserving every declared-copy check without harness mirrors. [14]
@@ -151,3 +149,5 @@ The generated route index lists the source files of this route and their cards.
 - The current role pointer fixtures bind compact role reference-index rows to `reference/knowledge/use.md` (with section fragments pinned in `ROLE_POINTER_QUALIFICATIONS` for architect and investigator). [42]
 
 - The deterministic Git hook fast tier invokes the lifecycle-catalog command; the targeted tier calls that same fast tier. [25]
+
+- The register prunes the seat forwarder's handed-over children with one non-blocking wait each and declares the default serving way again. [43]

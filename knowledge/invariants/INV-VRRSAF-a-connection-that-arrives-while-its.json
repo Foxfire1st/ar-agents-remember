@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Realized by the server's closing mark and its ending under the folder's lock and by the forwarder's new look before it sends; it prevents a thread's call from being lost in the moment its server ends."
+  },
+  "applicability": "Connections that reach a seat server after it decided to end.",
+  "conditions": [
+    "The forwarder has sent nothing on the connection when it is closed without a greeting.",
+    "The forwarder's attempt still has time before its deadline."
+  ],
+  "exclusions": [
+    "A call already sent to a server that then dies, which gets the in-flight error of the lost-server rule."
+  ],
+  "id": "INV-VRRSAF",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_seat_forwarder_processes.py::test_a_thread_that_arrives_while_the_server_ends_is_served_and_loses_nothing; mcp/tests/test_seat_server_sessions.py::SeatServerSessionTests::test_an_ending_server_gives_up_its_socket_under_the_folders_lock"
+      ],
+      "path": "l14-v2-curation"
+    },
+    "handoffEntry": "BUG-R14@v2 rule 3, a connection while the server ends",
+    "leaf": "261112-BUG-L14",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "A connection that arrives while its seat server is ending is closed without a greeting, and its forwarder takes the thread's calls to the next server, so the connection is served and loses nothing.",
+  "supersedes": [],
+  "title": "A connection that meets an ending seat server loses nothing",
+  "writer": {
+    "at": "2026-11-30T21:56:49+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
+  }
+}

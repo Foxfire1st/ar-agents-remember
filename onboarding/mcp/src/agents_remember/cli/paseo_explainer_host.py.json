@@ -3,7 +3,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "6b6b5bcc16b8e1f874cae855057079820f53ebaa",
+        "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
+        "content": "sha256:83a2d6b44d703cc8d45b0ea19344fb576dc9eddf37beb509533e5623a130ec58",
+        "locator": {
+          "kind": "symbol",
+          "name": "_ExplainerServerBinding"
+        }
+      },
+      "id": "RLZ-2P2X19",
+      "invariant": "INV-VXWT7K",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 10, the explainer seat",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Supplies the explainer seat's agent id as the seat identity, with its launch environment, because the explainer has no binding of the ordinary kind.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
         "content": "sha256:220875f72d3c367435b1df0822a586662d331203645ea3d40acabf2834efae48",
         "locator": {
           "kind": "symbol",
@@ -21,12 +39,12 @@
     },
     {
       "anchor": {
-        "blob": "6b6b5bcc16b8e1f874cae855057079820f53ebaa",
+        "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
         "content": "sha256:bd9a9067ec1d32c61534d59434c55857679350537c770e043ca9d800f3135548",
         "locator": {
-          "end": 275,
+          "end": 282,
           "kind": "line_range",
-          "start": 235
+          "start": 242
         }
       },
       "id": "RLZ-71TYHK",
@@ -40,7 +58,7 @@
     },
     {
       "anchor": {
-        "blob": "6b6b5bcc16b8e1f874cae855057079820f53ebaa",
+        "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
         "content": "sha256:78a3d24fe6ad4db095798cdc8250395fd7d0737a5be3a9b798be5a235e13ff9f",
         "locator": {
           "kind": "symbol",
@@ -58,7 +76,25 @@
     },
     {
       "anchor": {
-        "blob": "6b6b5bcc16b8e1f874cae855057079820f53ebaa",
+        "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
+        "content": "sha256:7613b8973ce4ab775f914864e4d6a81105898fd83b4520a612af31901a61fd8c",
+        "locator": {
+          "kind": "symbol",
+          "name": "_read_provenance"
+        }
+      },
+      "id": "RLZ-94C4NM",
+      "invariant": "INV-2CGGW5",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 9, the receipts",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Reads the provenance the seat's creation wrote in its workspace, only when it names this seat's agent id.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
         "content": "sha256:733986ba28b858e9075b59196dfee7fdc6bcd309a718d555767580717234fbf1",
         "locator": {
           "kind": "symbol",
@@ -76,12 +112,12 @@
     },
     {
       "anchor": {
-        "blob": "6b6b5bcc16b8e1f874cae855057079820f53ebaa",
-        "content": "sha256:647b65da0428af1b3a8b760afe2feaa6f64c90c7081739d17465b5e34a7125a4",
+        "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
+        "content": "sha256:52fa4a5f52520e19447f5761a694242e1e9c7d1cb971d8992a143fccc2c76720",
         "locator": {
-          "end": 527,
+          "end": 586,
           "kind": "line_range",
-          "start": 503
+          "start": 563
         }
       },
       "id": "RLZ-HR9YV3",
@@ -95,7 +131,25 @@
     },
     {
       "anchor": {
-        "blob": "6b6b5bcc16b8e1f874cae855057079820f53ebaa",
+        "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
+        "content": "sha256:260837ac5e3ae1d76783b51768ff4569586aab8aa1e8241f1057e45b25650a36",
+        "locator": {
+          "kind": "symbol",
+          "name": "PaseoExplainerHost._held_tool_server"
+        }
+      },
+      "id": "RLZ-KT3SB1",
+      "invariant": "INV-2CGGW5",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 9, the receipts",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Takes the command from the seat's own creation provenance and its plan from `planned_serving`; without that record writes `unknown`, its reason, and the requested command under `requestedCommand`, never as the seat's.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
         "content": "sha256:c7a6dde00df7e3e295aa2c9cb7679c67d075358b17f44fee6333c2cc42969260",
         "locator": {
           "kind": "symbol",
@@ -113,8 +167,44 @@
     },
     {
       "anchor": {
-        "blob": "6b6b5bcc16b8e1f874cae855057079820f53ebaa",
-        "content": "sha256:318dcb6f417dbc3a28c9abc6f6342c97457f07768d949e3bf7927acbc1d493b1",
+        "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
+        "content": "sha256:af78c5d44b279452d7d61cf930e3ba942909c3c68915045f77b3df84e502025c",
+        "locator": {
+          "kind": "symbol",
+          "name": "PaseoExplainerHost._record_seat"
+        }
+      },
+      "id": "RLZ-VMTSNP",
+      "invariant": "INV-2CGGW5",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 9, the receipts",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Writes the explainer seat's provenance: for a seat it created, `plannedServing` and the forwarder command; for a seat the host already held, what `_held_tool_server` finds.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
+        "content": "sha256:ec70d89159b04e49d184e1f58689eb3348971e86dd79d9a5b3264ed8620df43a",
+        "locator": {
+          "kind": "symbol",
+          "name": "PaseoExplainerHost.create_seat"
+        }
+      },
+      "id": "RLZ-VPMVY6",
+      "invariant": "INV-VXWT7K",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 10, the explainer seat",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Builds the explainer seat's definition with `tool_server_definition`, the builder of every role seat.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
+        "content": "sha256:ec70d89159b04e49d184e1f58689eb3348971e86dd79d9a5b3264ed8620df43a",
         "locator": {
           "kind": "symbol",
           "name": "PaseoExplainerHost.create_seat"
@@ -136,15 +226,165 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6b6b5bcc16b8e1f874cae855057079820f53ebaa",
-            "content": "sha256:986bd3ac0deb206f9c93f5031f4610705c02d677273cf2f8fdf98b9e0a304313",
+            "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
+            "content": "sha256:c7a6dde00df7e3e295aa2c9cb7679c67d075358b17f44fee6333c2cc42969260",
             "locator": {
-              "end": 158,
-              "kind": "line_range",
-              "start": 102
+              "kind": "symbol",
+              "name": "_launch_env"
             }
           },
           "kind": "code"
+        }
+      ]
+    },
+    "10": {
+      "note": "The explainer seat's definition is the role seats' forwarder definition, given the seat's agent id.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
+            "content": "sha256:83a2d6b44d703cc8d45b0ea19344fb576dc9eddf37beb509533e5623a130ec58",
+            "locator": {
+              "kind": "symbol",
+              "name": "_ExplainerServerBinding"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
+            "content": "sha256:4dde3e2dca75ca50300d05a64db0ddaafdda66169db9f535a704de1bf21b5f1d",
+            "locator": {
+              "end": 91,
+              "kind": "line_range",
+              "start": 79
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
+            "content": "sha256:b58014c898255be710ab4ab44c4acfe560a4841753ef2c0c2e6cc1f62cdbcc72",
+            "locator": {
+              "end": 458,
+              "kind": "line_range",
+              "start": 456
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "11": {
+      "note": "A created seat's provenance records its definition with `plannedServing` `seat server`; an adopted seat's record comes from `_held_tool_server`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
+            "content": "sha256:28e504458b3ba20ff7e3e2aa8e6682866bda84e225ed6c76e105934b75f1a27e",
+            "locator": {
+              "kind": "symbol",
+              "name": "_created_tool_server"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
+            "content": "sha256:af78c5d44b279452d7d61cf930e3ba942909c3c68915045f77b3df84e502025c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_record_seat"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "12": {
+      "note": "An adopted seat's command comes from the held record when it names one, else from the seat's provenance file for the same agent id; without either, the plan is `unknown` with its reason and the requested command apart.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
+            "content": "sha256:260837ac5e3ae1d76783b51768ff4569586aab8aa1e8241f1057e45b25650a36",
+            "locator": {
+              "kind": "symbol",
+              "name": "_held_tool_server"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
+            "content": "sha256:fdc3a2fa4e5126517c2bc4b3292791d20bbd1ec8e4beabc755751256fa7920cd",
+            "locator": {
+              "kind": "symbol",
+              "name": "_creation_tool_server"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
+            "content": "sha256:7613b8973ce4ab775f914864e4d6a81105898fd83b4520a612af31901a61fd8c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_read_provenance"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "13": {
+      "note": "The adopted-seat tests cover a recorded command of each plan, a missing record, and a seat held after a cancel or a resume.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8dfecaceb68a563f44f1f5a3ae950f4d5aae8820",
+            "content": "sha256:f3d13f9ed98d5793e931acf89a29d3811bef66c3354d83ae49acef8473e27b41",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_an_adopted_seat_records_the_tool_server_its_creation_recorded_and_no_other"
+            },
+            "path": "mcp/tests/test_explainer_seat_tool_server.py"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "8dfecaceb68a563f44f1f5a3ae950f4d5aae8820",
+            "content": "sha256:0addb12e66a4a18e3524928612baecf34ebf7bd5598f8e00494ad013058a30d5",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_seat_held_after_a_cancel_or_resume_keeps_its_creations_command"
+            },
+            "path": "mcp/tests/test_explainer_seat_tool_server.py"
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "14": {
+      "note": "A created seat's arguments are the forwarder isolated with `--seat <agent id>`, and its provenance names that command and the `seat server` plan.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "81ec61e238a2e8e9d9b7fb98fa85bba3068040a4",
+            "content": "sha256:a010c53b4ec1dd4dfa0e12c77d956cb616e177a248164672e45e4b0925a0ba5e",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_seat_is_created_with_the_capsule_and_no_first_prompt"
+            },
+            "path": "mcp/tests/test_explainer_host.py"
+          },
+          "kind": "test"
         }
       ]
     },
@@ -153,48 +393,46 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6b6b5bcc16b8e1f874cae855057079820f53ebaa",
+            "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
             "content": "sha256:5c8c243063cb2dc15c5655d6a185aca67db52b81183407f90b1984ff9ce0bb12",
             "locator": {
-              "end": 275,
-              "kind": "line_range",
-              "start": 227
+              "kind": "symbol",
+              "name": "_require_applied"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "6b6b5bcc16b8e1f874cae855057079820f53ebaa",
+            "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
             "content": "sha256:c04ea0130ede16d1a080b4a1adc4281926e123363fb71b42fde4b53c2db27c28",
             "locator": {
-              "end": 307,
-              "kind": "line_range",
-              "start": 290
+              "kind": "symbol",
+              "name": "_resume_payload"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "6b6b5bcc16b8e1f874cae855057079820f53ebaa",
+            "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
             "content": "sha256:7fd6fcc3f35c8c7624b210b36258e3b2f1abfd9722ef4f07d682ce4926491fe1",
             "locator": {
-              "end": 469,
+              "end": 529,
               "kind": "line_range",
-              "start": 456
+              "start": 516
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "6b6b5bcc16b8e1f874cae855057079820f53ebaa",
+            "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
             "content": "sha256:2c88830f18899f4ae91c162d53e3f059bace96169d39d403fbff0ecdfd076402",
             "locator": {
-              "end": 614,
+              "end": 709,
               "kind": "line_range",
-              "start": 598
+              "start": 693
             }
           },
           "kind": "code"
@@ -202,16 +440,28 @@
       ]
     },
     "4": {
-      "note": "Creation carries the capsule as instructions and grants each seat its provider's tools on its own server. Codex gets the public roster plus the four explainer additions. Claude gets server_info plus those additions.",
+      "note": "Creation carries the capsule as instructions and grants each seat its provider's tools on its own server. Codex gets the public roster plus the four explainer additions. Claude gets server_info plus those additions.\n\nAnchor: `tool_server_definition`",
       "targets": [
         {
           "anchor": {
-            "blob": "6b6b5bcc16b8e1f874cae855057079820f53ebaa",
-            "content": "sha256:6b54ec544c14038fd21f98385bfefc02f9fe45a8f3dc699530f5896e51c83931",
+            "blob": "81ec61e238a2e8e9d9b7fb98fa85bba3068040a4",
+            "content": "sha256:c0814aa6b2dc5cd9069d375e1720e3ae9953b5a7158eb7e97189aacec73b3467",
             "locator": {
-              "end": 413,
+              "kind": "symbol",
+              "name": "test_the_policy_is_a_task_agents_with_the_four_tools_granted"
+            },
+            "path": "mcp/tests/test_explainer_host.py"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
+            "content": "sha256:31ccd4cbd1c53c5aa952efe9fdf34398d430fd493a8f39409c7c3fe8f191ee92",
+            "locator": {
+              "end": 473,
               "kind": "line_range",
-              "start": 396
+              "start": 456
             }
           },
           "kind": "code"
@@ -228,33 +478,19 @@
             "path": "mcp/src/agents_remember/cli/paseo_seat_policy.py"
           },
           "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "043f2fa321fe1807f65cb76d2a49e23887f3e9be",
-            "content": "sha256:ad3a4a473312f82d01d5ac34e89dbf810b07c52ccf0ff9fac9b1e9ca612c2fd1",
-            "locator": {
-              "end": 279,
-              "kind": "line_range",
-              "start": 242
-            },
-            "path": "mcp/tests/test_explainer_host.py"
-          },
-          "kind": "test"
         }
       ]
     },
     "5": {
-      "note": "A send whose outcome was unknown is reconciled by message id before any resend\n\nAnchor: `def send(`",
+      "note": "A send whose outcome was unknown is reconciled by message id before any resend",
       "targets": [
         {
           "anchor": {
-            "blob": "6b6b5bcc16b8e1f874cae855057079820f53ebaa",
+            "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
             "content": "sha256:69b0d54a0b21f3527606b2b74e5d6ef3dea2989ff437457ae789416e23ef3a57",
             "locator": {
-              "end": 581,
-              "kind": "line_range",
-              "start": 529
+              "kind": "symbol",
+              "name": "send"
             }
           },
           "kind": "code"
@@ -262,16 +498,15 @@
       ]
     },
     "6": {
-      "note": "Cancellation names the exact request and never archives or replaces the seat\n\nAnchor: `def cancel(`",
+      "note": "Cancellation names the exact request and never archives or replaces the seat",
       "targets": [
         {
           "anchor": {
-            "blob": "6b6b5bcc16b8e1f874cae855057079820f53ebaa",
-            "content": "sha256:72064b7ca27f4e529838e3517499155069ca4734113076324f99efab9dc20207",
+            "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
+            "content": "sha256:733986ba28b858e9075b59196dfee7fdc6bcd309a718d555767580717234fbf1",
             "locator": {
-              "end": 724,
-              "kind": "line_range",
-              "start": 681
+              "kind": "symbol",
+              "name": "cancel"
             }
           },
           "kind": "code"
@@ -283,12 +518,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6b6b5bcc16b8e1f874cae855057079820f53ebaa",
+            "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
             "content": "sha256:022c973d77560c5931981af00d191175df3617f75062d7a4fb22f6dc24e7fd88",
             "locator": {
-              "end": 157,
+              "end": 164,
               "kind": "line_range",
-              "start": 147
+              "start": 154
             }
           },
           "kind": "code"
@@ -300,36 +535,35 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6b6b5bcc16b8e1f874cae855057079820f53ebaa",
-            "content": "sha256:302cd79c82905900f3d5925ff76910de4abad71c85332a6926da2859ccfe0e1f",
+            "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
+            "content": "sha256:3836a2ce048a7f1b95f9dff1979607fd634767a956d4ab4a95bdadf76bd98cb3",
             "locator": {
-              "end": 195,
-              "kind": "line_range",
-              "start": 177
+              "kind": "symbol",
+              "name": "_stated_agent_fields"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "6b6b5bcc16b8e1f874cae855057079820f53ebaa",
+            "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
             "content": "sha256:7fd6fcc3f35c8c7624b210b36258e3b2f1abfd9722ef4f07d682ce4926491fe1",
             "locator": {
-              "end": 469,
+              "end": 529,
               "kind": "line_range",
-              "start": 456
+              "start": 516
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "6b6b5bcc16b8e1f874cae855057079820f53ebaa",
+            "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
             "content": "sha256:79e195a96f3e9e2eaf5b37174386757137637c8785fa01fba3da498de0e982ae",
             "locator": {
-              "end": 516,
+              "end": 576,
               "kind": "line_range",
-              "start": 503
+              "start": 563
             }
           },
           "kind": "code"
@@ -341,24 +575,23 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6b6b5bcc16b8e1f874cae855057079820f53ebaa",
+            "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
             "content": "sha256:86c6bc031ed36c136188e1fdb65188a33132971230f9055802956a7ce9727a7c",
             "locator": {
-              "end": 329,
-              "kind": "line_range",
-              "start": 317
+              "kind": "symbol",
+              "name": "_merge_stated_launch"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "6b6b5bcc16b8e1f874cae855057079820f53ebaa",
+            "blob": "48fbe37bd917d61f353898a6b42c006c4a9e0638",
             "content": "sha256:2c88830f18899f4ae91c162d53e3f059bace96169d39d403fbff0ecdfd076402",
             "locator": {
-              "end": 614,
+              "end": 709,
               "kind": "line_range",
-              "start": 598
+              "start": 693
             }
           },
           "kind": "code"

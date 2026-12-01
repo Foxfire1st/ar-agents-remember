@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "0044bdca292e8e64b06aef66f791a00b7a982fec",
-    "commit": "17d808f3ce4cae0b192c731958c11539029ff627",
+    "codeTree": "94f115b3692a1d775ccb4c815b452961df1606b9",
+    "commit": "2a7ee4d8a89ae6015421b5995d00a97fc8d7de66",
     "role": "curator",
-    "statement": "Confirmed docs/release-checklist.md at code candidate tree 0044bdca292e (DEP-R08@v1): the Checks And Certification section accurately names Pyrefly in the deterministic Git hook and PR checks, while all release-tagging, version, and workflow procedures remain accurate.",
-    "task": "261125-DEP-L8",
+    "statement": "docs/release-checklist.md stands unchanged at the L14 candidate and still holds: its sandbox steps hold, and the sandbox README it relies on names the socket folder of the seats' tool servers, which lies outside the sandbox.",
+    "task": "261112-BUG-L14",
     "uncommitted": true
   },
   "document": "docs/release-checklist.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 14,
+  "revision": 15,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -121,7 +121,7 @@
       "path": "mcp/src/agents_remember/serving/paseo/paseo_daemon.py"
     },
     {
-      "blob": "83c7dab3f6d238e7ceb3e024effc14579fe238b3",
+      "blob": "e5c21d8b404773e206f9babc0c84ff2d283c97aa",
       "kind": "file",
       "path": "scripts/pnt_sandbox/README.md"
     },
@@ -142,14 +142,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-28T03:29:43+01:00",
+    "at": "2026-12-01T04:46:27+01:00",
     "by": "agent",
     "effort": "high",
-    "harness": "antigravity-acp",
-    "leaf": "261125-DEP-L8",
-    "model": "gemini-4-neon-high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
     "role": "curator",
-    "seat": "40e76d23-43e0-5148-8dbe-ec857dd4f623",
-    "task": "261125-DEP"
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
   }
 }

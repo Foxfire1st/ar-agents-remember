@@ -1,0 +1,364 @@
+{
+  "path": "mcp/src/agents_remember/mcp/seat/serve.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "73a78f541223156c93b82a3cb96cb9ad6f5e7a3b",
+        "content": "sha256:7d5b607878770d63e1fef338c968f41c966873fb11d1aaee1a13518e6f9ef876",
+        "locator": {
+          "kind": "symbol",
+          "name": "publish"
+        }
+      },
+      "id": "RLZ-2TBZ80",
+      "invariant": "INV-W0SB05",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 2",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Binds and listens under a name of the process's own and links the socket's path only after `listen`, so the path never names a live server that refuses, and of two servers started for one seat and build only the first link succeeds.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "73a78f541223156c93b82a3cb96cb9ad6f5e7a3b",
+        "content": "sha256:5ade365dd9b459537a2a14dfccee22e293ab21badb49acaae0415600855b8589",
+        "locator": {
+          "kind": "symbol",
+          "name": "main"
+        }
+      },
+      "id": "RLZ-8BAH5P",
+      "invariant": "INV-W0SB05",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 2",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Ends with code 0 when `publish` finds the path already taken, so the second of two started servers leaves without serving.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "73a78f541223156c93b82a3cb96cb9ad6f5e7a3b",
+        "content": "sha256:253c0ed92662a9aeb4ba648d284ad02e74f3613105bcc19fe416ab6ed9aa20a3",
+        "locator": {
+          "kind": "symbol",
+          "name": "Published.remove_log"
+        }
+      },
+      "id": "RLZ-9DWZ03",
+      "invariant": "INV-0HBDV3",
+      "origin": {
+        "handoffEntry": "2026-11-23T04:17:48Z (2)",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Removes the renamed log after an exit with code 0, which no other process names.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "73a78f541223156c93b82a3cb96cb9ad6f5e7a3b",
+        "content": "sha256:53ae9e73e08af1fbab84acc1e69debac416a32d348b0d7dfb1861f41794fdc10",
+        "locator": {
+          "kind": "symbol",
+          "name": "Published.leave"
+        }
+      },
+      "id": "RLZ-GN7AC2",
+      "invariant": "INV-YQV5CY",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 3, the idle end",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Gives up the socket's path at the server's ending, after it checked that the path still names this process's socket and moved the error log to a name of this process alone. Its caller holds the folder's lock when that lock is free within `END_LOCK_SECONDS`, and ends without it otherwise.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "73a78f541223156c93b82a3cb96cb9ad6f5e7a3b",
+        "content": "sha256:53ae9e73e08af1fbab84acc1e69debac416a32d348b0d7dfb1861f41794fdc10",
+        "locator": {
+          "kind": "symbol",
+          "name": "Published.leave"
+        }
+      },
+      "id": "RLZ-JAR3XW",
+      "invariant": "INV-0HBDV3",
+      "origin": {
+        "handoffEntry": "2026-11-23T04:17:48Z (2)",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Renames the log to the process's own name before it unlinks the path, once, so the next server of the seat gets a log of its own under the shared name.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "73a78f541223156c93b82a3cb96cb9ad6f5e7a3b",
+        "content": "sha256:7d5b607878770d63e1fef338c968f41c966873fb11d1aaee1a13518e6f9ef876",
+        "locator": {
+          "kind": "symbol",
+          "name": "publish"
+        }
+      },
+      "id": "RLZ-NE3QFB",
+      "invariant": "INV-85BP34",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 6",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Sets the umask around `bind`, so the socket file is created with mode 0600 and has no moment with a wider mode.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "73a78f541223156c93b82a3cb96cb9ad6f5e7a3b",
+        "content": "sha256:5ade365dd9b459537a2a14dfccee22e293ab21badb49acaae0415600855b8589",
+        "locator": {
+          "kind": "symbol",
+          "name": "main"
+        }
+      },
+      "id": "RLZ-SSJMXP",
+      "invariant": "INV-JSBGXW",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 3, the files on disk",
+        "leaf": "261112-BUG-L14"
+      },
+      "rationale": "Removes the server's renamed log after an exit with code 0, through `Published.remove_log`, so an ordinary ending leaves no file in the folder.",
+      "role": "propagation-persistence"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "The module states its usage, that the socket is taken before the product loads, and the link-after-listen rule.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "73a78f541223156c93b82a3cb96cb9ad6f5e7a3b",
+            "content": "sha256:3e24d78fd10a944ed32657a9c06eb03b91300a0cf2ec66d73eade7592a5df9ba",
+            "locator": {
+              "end": 13,
+              "kind": "line_range",
+              "start": 1
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "10": {
+      "note": "The seat server's ending tries for the folder's lock for at most `END_LOCK_SECONDS` and then calls `withdraw`, whether or not it got the lock.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+            "content": "sha256:80dcb66bb7e041d8404abfed746ddf616ec5f3135c6363c25419b192615d2395",
+            "locator": {
+              "kind": "symbol",
+              "name": "END_LOCK_SECONDS"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat_server.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+            "content": "sha256:e876b77fc9399a8123766c94d5b035dffad167d25c29572b8ae5b8c296dd6a23",
+            "locator": {
+              "kind": "symbol",
+              "name": "_serve"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat_server.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9b705bd253346c5a7be00242c6a8cffd598ac54d",
+            "content": "sha256:0d6c73547fdf4451a21ee48a890f3131d6ebb87c9e385a0c4a0b4e10b43de35a",
+            "locator": {
+              "kind": "symbol",
+              "name": "_folder_lock"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat_server.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "11": {
+      "note": "The starter closes the descriptors from 3 up to `children.descriptor_limit()` except the pipe's end.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:ef4982ed3909ef36cc3d5f6fc213646a12e40220a219edbfb971efb5fd662673",
+            "locator": {
+              "kind": "symbol",
+              "name": "spawn"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat/forwarder.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3a006bdd2b29f570aa9ee214c643c076bd143695",
+            "content": "sha256:4abbdfc72a92c42b43cfba818f540eaf18cc41580a2f283ac9b83f8233cb65db",
+            "locator": {
+              "kind": "symbol",
+              "name": "descriptor_limit"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat/children.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`place.py` is loaded by its file path.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "73a78f541223156c93b82a3cb96cb9ad6f5e7a3b",
+            "content": "sha256:18840e66aa2644d824465e1cad3997ca3f0ac2b2396d990f606fcb978d65aadc",
+            "locator": {
+              "kind": "symbol",
+              "name": "_load"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "The socket is bound under a pid-named temporary path with mode 0600, listens, and is linked into place; a taken path returns `None`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "73a78f541223156c93b82a3cb96cb9ad6f5e7a3b",
+            "content": "sha256:7d5b607878770d63e1fef338c968f41c966873fb11d1aaee1a13518e6f9ef876",
+            "locator": {
+              "kind": "symbol",
+              "name": "publish"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "The path and log are given up once, by identity, with the log renamed before the path goes; a failed server leaves its log; a clean end removes the renamed log.\n\nAnchor: `Published.leave`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "73a78f541223156c93b82a3cb96cb9ad6f5e7a3b",
+            "content": "sha256:2ef809cba0093b67d925869eae933bc2a18ef638fb65d5cc2e95ec7e85529f97",
+            "locator": {
+              "kind": "symbol",
+              "name": "Published"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "Options are read as pairs, and a missing or malformed one is refused.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "73a78f541223156c93b82a3cb96cb9ad6f5e7a3b",
+            "content": "sha256:e432ee1494bf444b653b2d2cfe2e705134af94f0ea1ebff8c5c16910be614563",
+            "locator": {
+              "kind": "symbol",
+              "name": "read_options"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "6": {
+      "note": "The entry publishes, ends with code 0 when another server holds the path, closes the alive pipe, imports the seat server, and removes the log after code 0.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "73a78f541223156c93b82a3cb96cb9ad6f5e7a3b",
+            "content": "sha256:5ade365dd9b459537a2a14dfccee22e293ab21badb49acaae0415600855b8589",
+            "locator": {
+              "kind": "symbol",
+              "name": "main"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "7": {
+      "note": "The forwarder builds this command and starts it through a detached starter.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:7a48a3edd214087194cd2b942ac90667b78460e9de9a23546953674461a3c499",
+            "locator": {
+              "kind": "symbol",
+              "name": "server_command"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat/forwarder.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:ef4982ed3909ef36cc3d5f6fc213646a12e40220a219edbfb971efb5fd662673",
+            "locator": {
+              "kind": "symbol",
+              "name": "spawn"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat/forwarder.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "8": {
+      "note": "The command-line markers include the forwarder's and this entry's file.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ca79c2d48e88c3b6e571cc44f03efcda94c01050",
+            "content": "sha256:249b0b3cf2220a2bdb9a5b28e182bca18615ece872829bb2745bbf90b7b43189",
+            "locator": {
+              "kind": "symbol",
+              "name": "_MCP_SERVER_CMDLINE_MARKERS"
+            },
+            "path": "mcp/src/agents_remember/serving/server_bindings.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "9": {
+      "note": "A test pins that an ending server gives up its names once and never touches the next server's.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+            "content": "sha256:9dce678a02f6d0732ec5345438d10fe287581a0759826de8a74d9ddcb60cf999",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_an_ending_server_gives_up_its_names_once_and_never_touches_the_next_servers"
+            },
+            "path": "mcp/tests/test_seat_forwarder_parts.py"
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Realized in the folder check, the socket's bind and the forwarder's refusal of a folder; it prevents another user from reaching a seat's tool server."
+  },
+  "applicability": "Every socket folder and seat socket a forwarder or seat server uses.",
+  "conditions": [
+    "The uid is the process's own.",
+    "The socket is bound under a mask that leaves only mode 0600."
+  ],
+  "exclusions": [
+    "Processes of the same user and root, which can connect; no secret and no refusal applies to them."
+  ],
+  "id": "INV-85BP34",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_seat_forwarder_parts.py::test_the_folder_is_the_first_place_where_the_runtime_folder_is_the_users; mcp/tests/test_seat_forwarder_parts.py::test_a_folder_that_is_not_the_users_alone_is_refused; mcp/tests/test_seat_forwarder_processes.py::test_a_server_asked_to_end_leaves_as_an_idle_one_does; mcp/tests/test_seat_forwarder_fallback.py::test_a_folder_open_to_other_users_is_not_used_and_each_thread_falls_back"
+      ],
+      "path": "l14-v2-curation"
+    },
+    "handoffEntry": "BUG-R14@v2 rule 6",
+    "leaf": "261112-BUG-L14",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "A seat server's socket has mode 0600 from the moment it is bound and lies in a folder of mode 0700 that belongs to the user, and a forwarder never uses a folder that belongs to another user, that other users can open or that is not a real folder.",
+  "supersedes": [],
+  "title": "A seat socket is 0600 in a 0700 folder that only its user may use",
+  "writer": {
+    "at": "2026-11-30T21:56:49+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
+  }
+}

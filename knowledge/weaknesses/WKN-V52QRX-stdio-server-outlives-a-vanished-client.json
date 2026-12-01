@@ -1,7 +1,7 @@
 {
   "anchor": {
-    "blob": "ddf1bf7088639211a53bc33d73caa92d7c5d1964",
-    "content": "sha256:86b6acf9df3d227afcb92bc0b2c9e3a4c526dae9a8e3b9815927fc78ab9f4ac3",
+    "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
+    "content": "sha256:5a70eb248e7820b1a6d522d85274913c07f1fb0f50d6a1bbf8fa8163c6fd2501",
     "locator": {
       "kind": "symbol",
       "name": "run_server"
@@ -34,7 +34,7 @@
     "leaf": "261112-BUG-L74",
     "task": "261112-BUG"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-weakness/v1",
   "seen": {
     "role": "worker",
@@ -43,21 +43,14 @@
   "state": "open",
   "statement": "A stdio tool server whose client closed stdin keeps working on the call in progress, so a client killed mid-call leaves the server alive for the rest of that call, holding its knowledge index.",
   "writer": {
-    "at": "2026-11-30T19:08:54+01:00",
+    "at": "2026-12-01T00:40:13+01:00",
     "by": "agent",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "261112-BUG-L74",
-    "model": "unknown",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "261112-BUG",
-    "unknown": {
-      "effort": "no launch receipt of the caller was found",
-      "harness": "no launch receipt of the caller was found",
-      "model": "no launch receipt of the caller was found",
-      "role": "this tool server was not launched for an agent",
-      "seat": "this tool server was not launched for an agent"
-    }
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
   }
 }

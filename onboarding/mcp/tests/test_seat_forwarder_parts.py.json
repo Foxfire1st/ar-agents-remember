@@ -1,0 +1,853 @@
+{
+  "path": "mcp/tests/test_seat_forwarder_parts.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+        "content": "sha256:2991873a58a790eae03f93fe9a12d12b5ee53c5cb33bf20385e61c5815827b10",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_forwarder_that_falls_back_has_written_no_binding_record"
+        }
+      },
+      "facet": "The forwarder's real main reaches the fallback with no binding record written.",
+      "id": "PRF-3JK2TW",
+      "invariant": "INV-S2G66K",
+      "origin": {
+        "handoffEntry": "bab8f008 (c) 1, the forwarder's binding record",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+        "content": "sha256:6a39e6849c1aa43f995fda9604e878f3604e998c336aa32682f780d5d2725df0",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_two_places_come_from_the_uid_and_from_nothing_else"
+        }
+      },
+      "facet": "The two places are named from the uid and from no environment variable.",
+      "id": "PRF-53S7F6",
+      "invariant": "INV-FJ1BZ2",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 7",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+        "content": "sha256:e5ae7fe09f5d9e314adc898741dc68db6ec12207913a765e3e2c12ff3657a81d",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_forwarder_binding_registration_writes_refreshes_and_cleans"
+        }
+      },
+      "facet": "The forwarder's registration writes its record from a greeting's summary, refreshes it and removes it.",
+      "id": "PRF-5A3YJE",
+      "invariant": "INV-S2G66K",
+      "origin": {
+        "handoffEntry": "bab8f008 (c) 1, the forwarder's binding record",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+        "content": "sha256:d4b527718a8740ca5d7a8893f5dea2a05fe4ec126545375516d6cce89c2f292e",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_an_opening_that_was_answered_with_an_error_is_not_sent_again"
+        }
+      },
+      "facet": "An opening that a lost server never answered is answered with -32001 when no new server can be reached, and the harness's next opening is the only frame queued for the new server: the opening already answered is not sent again.",
+      "id": "PRF-7XG7SH",
+      "invariant": "INV-QV56TX",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 4",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+        "content": "sha256:43de1dc9bb9e241e386033ba794494c1b0b16006baf09b92b3e2e45d6b60e1ef",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_hello_that_is_not_read_ends_the_start_at_its_deadline"
+        }
+      },
+      "facet": "A server that does not read the hello ends the start at its deadline, not later.",
+      "id": "PRF-83H5CD",
+      "invariant": "INV-X5YYNC",
+      "origin": {
+        "handoffEntry": "2026-11-23T02:17:08Z (1)",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+        "content": "sha256:9dce678a02f6d0732ec5345438d10fe287581a0759826de8a74d9ddcb60cf999",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_an_ending_server_gives_up_its_names_once_and_never_touches_the_next_servers"
+        }
+      },
+      "facet": "An ending server gives up its socket and log names once and never touches the next server's files.",
+      "id": "PRF-8GREMZ",
+      "invariant": "INV-JSBGXW",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 3, the files on disk",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+        "content": "sha256:2dfeee117d4a82e2dde1af41aeb917f7aaad334d304e67d02051450ac4806375",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_server_is_joined_only_when_its_greeting_names_this_threads_protocol_and_build"
+        }
+      },
+      "facet": "A server is joined only when its greeting names the thread's protocol and build.",
+      "id": "PRF-8JQZNR",
+      "invariant": "INV-V4BFZ8",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 8",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+        "content": "sha256:8d249b5fad5c7909a4d69f587aef11023feded9261c7b93e657dd093e1a24c04",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_opening_lines_are_read_back_and_anything_else_is_not_an_opening"
+        }
+      },
+      "facet": "A greeting reads back to its protocol, digest and pid, and a hello to its protocol, its opening and a lost build's digest; a greeting, a JSON-RPC frame, the hello word followed by text that is not JSON or by a JSON list, and an empty line are not taken for a hello.",
+      "id": "PRF-9567FT",
+      "invariant": "INV-V4BFZ8",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 8",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+        "content": "sha256:9613ed0ea8aafca1bbd65e8590a070a02958b53283f37602fd7a0f627a74c7d1",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_forwarder_loads_the_standard_library_and_five_files_by_path_and_no_thread"
+        }
+      },
+      "facet": "The forwarder's process imports only standard-library modules and no `threading`, and loads place, wire, children, binding and source_digest by file path.",
+      "id": "PRF-C6XTYJ",
+      "invariant": "INV-GVKHPX",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 1, the forwarder's imports",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+        "content": "sha256:9613ed0ea8aafca1bbd65e8590a070a02958b53283f37602fd7a0f627a74c7d1",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_forwarder_loads_the_standard_library_and_five_files_by_path_and_no_thread"
+        }
+      },
+      "facet": "The forwarder loads `kernel/source_digest.py` by its file path.",
+      "id": "PRF-D0DDHR",
+      "invariant": "INV-H8XBMZ",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 8, one digest rule",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+        "content": "sha256:64522e30ac775830b66aa55353ab33a3e8ee3f7061d8ddfecfee771e2f3cf28c",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_build_read_that_ends_after_the_deadline_is_not_waited_for_at_start_or_in_a_call"
+        }
+      },
+      "facet": "A read of the build's identity that ends after the deadline on the reader's clock is not waited for: with the forwarder's clock unmoved, the thread falls back and a call in mid-session is refused with -32002, both with the cause that the build's source was not read within the time, no server is joined, and the same read on its own raises `TimeOver`.",
+      "id": "PRF-D1Z3BT",
+      "invariant": "INV-X5YYNC",
+      "origin": {
+        "handoffEntry": "2026-11-23T02:17:08Z (1)",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+        "content": "sha256:b2b808c0234354e4be0c24809d48135c67cfde1c8ea66efe206e0d555481d77e",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_calls_attempt_ends_at_its_deadline_counted_from_before_the_build_is_read"
+        }
+      },
+      "facet": "A mid-session attempt's deadline counts from before the build's identity is read again.",
+      "id": "PRF-EVDHYJ",
+      "invariant": "INV-X5YYNC",
+      "origin": {
+        "handoffEntry": "2026-11-23T02:17:08Z (1)",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+        "content": "sha256:8cf339bcd7b21a4ebfd5896b2ce52f6a6d6c01196f97daf89715d99aeda010a4",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_seat_server_loads_for_its_start_what_a_plain_server_loads"
+        }
+      },
+      "facet": "A seat server's start loads exactly five product modules beyond what a plain server loads.",
+      "id": "PRF-FTKXGT",
+      "invariant": "INV-VC01NK",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 11",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+        "content": "sha256:c4a250859aa98060c09fbfe7fd0fb4e53047a1111c9b6a26a313d257d351119f",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_folder_is_the_first_place_where_the_runtime_folder_is_the_users"
+        }
+      },
+      "facet": "The first place is used where the runtime folder is the user's, the second otherwise.",
+      "id": "PRF-GY1GFJ",
+      "invariant": "INV-FJ1BZ2",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 7",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+        "content": "sha256:1680d84933c93d3f7dcc61b52cf877d4270ad9ccfd719259d436fc6e071a42ae",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_folder_that_is_not_the_users_alone_is_refused"
+        }
+      },
+      "facet": "A folder that is a link, belongs to another user or is open to others is refused.",
+      "id": "PRF-JDVYXS",
+      "invariant": "INV-85BP34",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 6",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+        "content": "sha256:6d30a876657b60b2b9df44b7b0976829cf6f96a1f00ebc1fa11fd8c9e36398e6",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_path_is_short_whatever_the_seat_the_settings_file_and_the_uid_are"
+        }
+      },
+      "facet": "The socket path stays within its bound for any seat, settings file and uid.",
+      "id": "PRF-JYHZP9",
+      "invariant": "INV-RAA1VA",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 7, the socket's name",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+        "content": "sha256:8bbbab70cda2c99a8998b18166fed8f0db365fa14bfff2ae5e31a5525e575de1",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_every_step_of_a_threads_start_ends_at_its_one_deadline"
+        }
+      },
+      "facet": "With thirty dead sockets that each make a probe wait, the sweep stops at the deadline, no server is started after it, and the fallback comes at DEADLINE_SECONDS with the time-over reason.",
+      "id": "PRF-KM83JW",
+      "invariant": "INV-X5YYNC",
+      "origin": {
+        "handoffEntry": "2026-11-23T02:17:08Z (1)",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+        "content": "sha256:9dce678a02f6d0732ec5345438d10fe287581a0759826de8a74d9ddcb60cf999",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_an_ending_server_gives_up_its_names_once_and_never_touches_the_next_servers"
+        }
+      },
+      "facet": "Leaving moves the log to the process's own name and frees the socket path and the shared log name for the next server, removes the renamed log after a clean end, and never touches the next server's socket or log; a failing server gives up its path and leaves the shared log.",
+      "id": "PRF-M7P74B",
+      "invariant": "INV-0HBDV3",
+      "origin": {
+        "handoffEntry": "2026-11-23T04:17:48Z (2)",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+        "content": "sha256:2b600f8895bb4966c3a5c89aec75b23c3cb8c6e9d1beac03b5d6498ee50e8aa2",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_starter_that_does_not_leave_is_ended_at_the_deadline"
+        }
+      },
+      "facet": "A starter child that does not leave is ended at the deadline and reaped off the start's path.",
+      "id": "PRF-N0Q1RZ",
+      "invariant": "INV-X5YYNC",
+      "origin": {
+        "handoffEntry": "2026-11-23T02:17:08Z (1)",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+        "content": "sha256:79201a865c1e6a8770a0f9af2b64d7597fa6c3759402bf5215b1acd784852903",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_two_seats_two_settings_files_and_two_builds_never_share_a_socket"
+        }
+      },
+      "facet": "Two seats, two settings files and two builds get different socket paths.",
+      "id": "PRF-PKEXF7",
+      "invariant": "INV-RAA1VA",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 7, the socket's name",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+        "content": "sha256:e890bbc3da9d0d3bfc1b19ba6fa7bacd33d991d8b474e762feb7c0e07d19a878",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_build_identity_is_one_rule_with_or_without_the_built_in_hash_module"
+        }
+      },
+      "facet": "The function gives the same value with the interpreter's built-in SHA-256 and with `hashlib`, and the serving build uses it.",
+      "id": "PRF-QXS2AM",
+      "invariant": "INV-H8XBMZ",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 8, one digest rule",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+        "content": "sha256:c4a250859aa98060c09fbfe7fd0fb4e53047a1111c9b6a26a313d257d351119f",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_folder_is_the_first_place_where_the_runtime_folder_is_the_users"
+        }
+      },
+      "facet": "The folder created in either place has mode 0700, and the first place is used only while the runtime folder is a real folder, not a link.",
+      "id": "PRF-V0E793",
+      "invariant": "INV-85BP34",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 6",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+        "content": "sha256:8bbbab70cda2c99a8998b18166fed8f0db365fa14bfff2ae5e31a5525e575de1",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_every_step_of_a_threads_start_ends_at_its_one_deadline"
+        }
+      },
+      "facet": "A thread's start whose sweep of dead sockets meets the deadline starts no server and falls back at `DEADLINE_SECONDS` with the time-over reason.",
+      "id": "PRF-VBYJFW",
+      "invariant": "INV-BSWZCR",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 5",
+        "leaf": "261112-BUG-L14"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+        "content": "sha256:2b600f8895bb4966c3a5c89aec75b23c3cb8c6e9d1beac03b5d6498ee50e8aa2",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_starter_that_does_not_leave_is_ended_at_the_deadline"
+        }
+      },
+      "facet": "A starter child that does not leave is ended at the deadline.",
+      "id": "PRF-Z4051F",
+      "invariant": "INV-BSWZCR",
+      "origin": {
+        "handoffEntry": "BUG-R14@v2 rule 5",
+        "leaf": "261112-BUG-L14"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "The two places come from the uid and no environment variable.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+            "content": "sha256:6a39e6849c1aa43f995fda9604e878f3604e998c336aa32682f780d5d2725df0",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_two_places_come_from_the_uid_and_from_nothing_else"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "10": {
+      "note": "An ending server gives up its names once and never touches the next server's.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+            "content": "sha256:9dce678a02f6d0732ec5345438d10fe287581a0759826de8a74d9ddcb60cf999",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_an_ending_server_gives_up_its_names_once_and_never_touches_the_next_servers"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "11": {
+      "note": "What waits for a harness that closes its side reaches it in whole frames, an answer the forwarder wrote itself is still written behind a slow harness, and a harness that reads nothing does not keep the session from ending.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+            "content": "sha256:4b15b4f2adbf3e9662b0a62aa4debdc5c28ebb6c8d2df8d355044d09ee58db4a",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_what_waits_for_the_harness_when_it_closes_its_side_reaches_it_in_whole_frames"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "12": {
+      "note": "An opening answered with an error is not sent again.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+            "content": "sha256:d4b527718a8740ca5d7a8893f5dea2a05fe4ec126545375516d6cce89c2f292e",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_an_opening_that_was_answered_with_an_error_is_not_sent_again"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "13": {
+      "note": "The stepped clock moves only when a step of the forwarder waits.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+            "content": "sha256:81cf1589b5b10fd1ff92f0adb558f32f2008d03cd76251b6994140bcaa816636",
+            "locator": {
+              "kind": "symbol",
+              "name": "_SteppedClock"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "14": {
+      "note": "A start's sweep stops at the deadline and the fallback comes at `DEADLINE_SECONDS`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+            "content": "sha256:8bbbab70cda2c99a8998b18166fed8f0db365fa14bfff2ae5e31a5525e575de1",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_every_step_of_a_threads_start_ends_at_its_one_deadline"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "15": {
+      "note": "A call's attempt is counted from before the build is read.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+            "content": "sha256:b2b808c0234354e4be0c24809d48135c67cfde1c8ea66efe206e0d555481d77e",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_calls_attempt_ends_at_its_deadline_counted_from_before_the_build_is_read"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "16": {
+      "note": "A starter that does not leave is ended at the deadline and reaped off the start's path.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+            "content": "sha256:2b600f8895bb4966c3a5c89aec75b23c3cb8c6e9d1beac03b5d6498ee50e8aa2",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_starter_that_does_not_leave_is_ended_at_the_deadline"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "17": {
+      "note": "A hello that is not read gets only the time left.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+            "content": "sha256:43de1dc9bb9e241e386033ba794494c1b0b16006baf09b92b3e2e45d6b60e1ef",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_hello_that_is_not_read_ends_the_start_at_its_deadline"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "18": {
+      "note": "A late opening answer leaves the initialized notice only the time left.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+            "content": "sha256:069f23efd30cca1d0b2236eec74a407f7b6e8723cce4733565b0c1c84a4e003c",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_calls_attempt_ends_at_its_deadline_when_the_new_server_takes_its_opening_late"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "19": {
+      "note": "A build read that ends after the deadline is not waited for.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+            "content": "sha256:64522e30ac775830b66aa55353ab33a3e8ee3f7061d8ddfecfee771e2f3cf28c",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_build_read_that_ends_after_the_deadline_is_not_waited_for_at_start_or_in_a_call"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "The first place is used only where the runtime folder is a real folder, and the folder is made with mode 0700.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+            "content": "sha256:c4a250859aa98060c09fbfe7fd0fb4e53047a1111c9b6a26a313d257d351119f",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_folder_is_the_first_place_where_the_runtime_folder_is_the_users"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "20": {
+      "note": "A server is joined only when its greeting names this thread's protocol and build.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+            "content": "sha256:2dfeee117d4a82e2dde1af41aeb917f7aaad334d304e67d02051450ac4806375",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_server_is_joined_only_when_its_greeting_names_this_threads_protocol_and_build"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "21": {
+      "note": "The forwarder's binding record is written, moved and removed.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+            "content": "sha256:e5ae7fe09f5d9e314adc898741dc68db6ec12207913a765e3e2c12ff3657a81d",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_forwarder_binding_registration_writes_refreshes_and_cleans"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "22": {
+      "note": "A forwarder that falls back has written no binding record.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+            "content": "sha256:2991873a58a790eae03f93fe9a12d12b5ee53c5cb33bf20385e61c5815827b10",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_forwarder_that_falls_back_has_written_no_binding_record"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "23": {
+      "note": "The file is a `unit-regression` member.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7fd8d8711249af360b180fcac924679aadc00c25",
+            "content": "sha256:92cb0effeb623c1a6be3537f11b422415ee5cdddd0cac2a1080ccac04fa39925",
+            "locator": {
+              "end": 608,
+              "kind": "line_range",
+              "start": 608
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "24": {
+      "note": "Cases run probe interpreters and a `sleep` starter, and the forwarder forks its build's reader in `Seat.locate`.\n\nAnchor: `subprocess`; `posix_spawn`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3a006bdd2b29f570aa9ee214c643c076bd143695",
+            "content": "sha256:f3683ecc25a3a39cbe7dec15954b8fa80d790886e9f957b859fb1d4d530cc507",
+            "locator": {
+              "kind": "symbol",
+              "name": "read_identity"
+            },
+            "path": "mcp/src/agents_remember/mcp/seat/children.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+            "content": "sha256:9e64a191bb5b7561d441343b31cf36859ce9eed3591f56b6a53ab913b3d9c955",
+            "locator": {
+              "end": 245,
+              "kind": "line_range",
+              "start": 239
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+            "content": "sha256:e99f03e9f5d694dc0b15a86e254b9a9392faf357057599c398f10979d100624b",
+            "locator": {
+              "end": 282,
+              "kind": "line_range",
+              "start": 280
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+            "content": "sha256:297eb678c7c89cc194b76c5a5342e6bb00b90c09292a68fa34fb92a9adbf66f6",
+            "locator": {
+              "end": 590,
+              "kind": "line_range",
+              "start": 585
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "9d0d3bd72a7b80dc27de686f117f6c0f3198e656",
+            "content": "sha256:da3bdd489b190c46ee5b1025c3a1734aefd984b0f41b7317bf62a73c7401b221",
+            "locator": {
+              "end": 116,
+              "kind": "line_range",
+              "start": 106
+            },
+            "path": "mcp/src/agents_remember/mcp/seat/forwarder.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "A folder open to other users, of another user, a link or a file is refused.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+            "content": "sha256:1680d84933c93d3f7dcc61b52cf877d4270ad9ccfd719259d436fc6e071a42ae",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_folder_that_is_not_the_users_alone_is_refused"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "A socket path is at most 75 bytes for any seat, settings file and uid, and its derived names follow it.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+            "content": "sha256:6d30a876657b60b2b9df44b7b0976829cf6f96a1f00ebc1fa11fd8c9e36398e6",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_path_is_short_whatever_the_seat_the_settings_file_and_the_uid_are"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "5": {
+      "note": "Two seats, two settings files and two builds never share a socket.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+            "content": "sha256:79201a865c1e6a8770a0f9af2b64d7597fa6c3759402bf5215b1acd784852903",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_two_seats_two_settings_files_and_two_builds_never_share_a_socket"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "6": {
+      "note": "The build's identity is one function with or without the built-in hash module.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+            "content": "sha256:e890bbc3da9d0d3bfc1b19ba6fa7bacd33d991d8b474e762feb7c0e07d19a878",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_build_identity_is_one_rule_with_or_without_the_built_in_hash_module"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "7": {
+      "note": "Openings read back to their fields, other lines are not taken for a hello, and the restarted error has code -32001.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+            "content": "sha256:8d249b5fad5c7909a4d69f587aef11023feded9261c7b93e657dd093e1a24c04",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_opening_lines_are_read_back_and_anything_else_is_not_an_opening"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "8": {
+      "note": "The forwarder loads the standard library, no `threading` and five product files by path.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+            "content": "sha256:9613ed0ea8aafca1bbd65e8590a070a02958b53283f37602fd7a0f627a74c7d1",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_forwarder_loads_the_standard_library_and_five_files_by_path_and_no_thread"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "9": {
+      "note": "A seat server loads five modules beyond a plain server at its start.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "451267ce0f5f4b596d8ad3284bcdf5c380a34f72",
+            "content": "sha256:8cf339bcd7b21a4ebfd5896b2ce52f6a6d6c01196f97daf89715d99aeda010a4",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_seat_server_loads_for_its_start_what_a_plain_server_loads"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "A proof entry names the test of the ending under the folder's lock, and the bound prevents a seat server from never ending because a stopped forwarder keeps that lock."
+  },
+  "applicability": "The ending of every seat server, in mcp/seat_server.py::_serve, after the server has begun to end by its idle rule or on SIGTERM.",
+  "conditions": [
+    "The lock is the socket folder's lock, which a forwarder holds while it clears dead sockets and starts a server in that folder.",
+    "The server asks for the lock only once it has begun to end, and tries it until END_LOCK_SECONDS (5 s) have passed."
+  ],
+  "exclusions": [
+    "A server that fails on its way out, which gives up its socket path through Published.fail without the lock.",
+    "Plain and fallback servers, which have no socket in the folder."
+  ],
+  "id": "INV-MMN8Z2",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_seat_server_sessions.py::SeatServerSessionTests::test_an_ending_server_gives_up_its_socket_under_the_folders_lock"
+      ],
+      "path": "l14-v2-curation"
+    },
+    "handoffEntry": "2026-11-23T04:17:48Z (1)",
+    "leaf": "261112-BUG-L14",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "A seat server takes the socket folder's lock for its ending, whether it ends after its idle time or on SIGTERM, and waits at most 5 s for it; when the lock is not free in that time it ends without it.",
+  "supersedes": [],
+  "title": "A seat server waits at most 5 s for the folder's lock when it ends",
+  "writer": {
+    "at": "2026-11-30T22:31:43+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "claude",
+    "leaf": "261112-BUG-L14",
+    "model": "claude-opus-5-5",
+    "role": "curator",
+    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "task": "261112-BUG"
+  }
+}
