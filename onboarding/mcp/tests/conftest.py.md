@@ -23,10 +23,23 @@ certifying services.
   `CODEX_HOME`; a private `TMUX_TMPDIR` scopes tmux to this pytest process. Git's global and
   system configuration are switched off. Subprocesses of a fixture
   therefore do not inherit the developer's setup.
-- Inherited opt-ins and credentials are removed from the environment: every name that starts with
-  `AR_RUN_`, `AR_SPAWN_` or `AR_HOSTED_`, every name that ends with `_API_KEY`, `_ACCESS_TOKEN` or
-  `_AUTH_TOKEN`, and a short list of named variables. A test that needs such an input builds its
-  own environment. Inherited `TMUX` and `TMUX_PANE` are removed so a fixture cannot attach through
+- Inherited opt-ins and credentials are removed from the environment by
+  `_strip_inherited_service_inputs(os.environ)`: every name that starts with `AR_RUN_`, `AR_SPAWN_`
+  or `AR_HOSTED_`, every name that ends with `_API_KEY`, `_ACCESS_TOKEN` or `_AUTH_TOKEN`, every
+  harness or cloud credential in `_HARNESS_CREDENTIALS`, and a short list of other named variables,
+  among them the live opt-ins `AR_CLAUDE_STREAM_SMOKE`,
+  `AR_CODEX_APP_SERVER_LIVE_SMOKE`, `AR_CODEX_APP_SERVER_LIVE_CONFORMANCE` and `AR_LIVE_PASEO_HOST`.
+  A test that needs such an input builds its own environment. The live-host lane opts in only with
+  the command-line option `--live-paseo-host`, which a run cannot inherit from its shell. The
+  function takes any mutable mapping, so `test_paseo_live_host_world.py` checks on a plain
+  dictionary that it removes `AR_LIVE_PASEO_HOST` and each of the names in `_HARNESS_CREDENTIALS`
+  and keeps `PATH`; it checks no other name.
+- `_HARNESS_CREDENTIALS` names, one by one, the credentials whose names the suffix rule misses:
+  the Claude Code login, refresh, session, bridge, trusted-device, messaging, client-key, artifacts,
+  memory, HFI and Slack tokens, `ANTHROPIC_IDENTITY_TOKEN`, the AWS keys and tokens a Bedrock harness
+  can run on, `GOOGLE_APPLICATION_CREDENTIALS`, the two GitHub Enterprise tokens and the two MCP
+  client secrets. Its comment says these are the names the pinned Paseo host's provider code and its
+  bundled Claude SDK read. Inherited `TMUX` and `TMUX_PANE` are removed so a fixture cannot attach through
   the developer's launcher state.
 - `pytest_plugins` registers three plugins: `pytest_bootstrap`, `evidence_lanes`, and
   `database_retirement_guard`. The second
@@ -39,7 +52,8 @@ certifying services.
 ### Hooks
 
 - `pytest_addoption` registers the two ini names `unit_case_budget` and `integration_case_budget`
-  without a default, and the option `--certify`. The budgets are declared once, in the
+  without a default, the option `--certify`, and the option `--live-paseo-host`, which
+  `paseo_live_host.require_live_opt_in` reads before the live-host lane builds its world. The budgets are declared once, in the
   repository-root `pyproject.toml` under `[tool.pytest.ini_options]`.
 - `pytest_configure` reads the `[files]` table of `mcp/tests/test-evidence-lanes.toml` and keeps
   the files of the `integration` and `stress-durability` lanes as the set of integration files.
@@ -72,6 +86,10 @@ certifying services.
   `worktree_services` unless the run uses `--certify`. A unit test asks for the fixture only when
   it needs that boundary.
 
+### Outside scratch isolation and ownership at teardown
+
+The session fixture gives code running in this pytest process an isolated outside scratch parent and restores the previous parent and socket limit at teardown. A product served in a subprocess does not load this fixture and can allocate under the normal product parent. Teardown examines both parents and removes only roots whose marker proves that their coordination root is this run's own temporary base or lies beneath it; roots owned by parallel workers remain.
+
 The module is a governed test artifact: `mcp/tests/evidence-lifecycle.toml` holds its row with the
 scope `all-tests`.
 
@@ -80,16 +98,9 @@ scope `all-tests`.
 - Automatic settings teardown derives through the single write guard and fails for a real-account refusal or a path outside the per-test/run-wide temporary roots; it never repairs or relaxes settings. [19]
 
 - The candidate's source and test-support roots come first on the import path. [1]
-- The two budget names are registered without a default, beside the certify option. [2]
 - Integration files are skipped before import in a run that excludes integration. [4]
 - The collected items are counted against the two budgets. [5]
 - The worktree services are bound and reset by a fixture. [6]
-
-> Retained earlier citation wording: - The environment is restored and the temporary directory removed. [7]
-
-> Retained earlier citation wording: - The isolated home directories and the switched-off Git configuration.
-
-> Retained earlier citation wording: - The removal of inherited opt-ins and credentials. [9]
 
 - The lane manifest is read once for the integration files, an unreadable manifest is explained, and certification asks for Dagger admission. [13]
 - The refusal text for a manifest that cannot be read or parsed. [14]
@@ -98,19 +109,18 @@ scope `all-tests`.
 - The pytest environment owns a private tmux directory. [16]
 
 - Environment, lease and temporary cleanup follow an attempted private-server kill even on failure. [17]
-- Inherited tmux launcher variables are scrubbed from the test environment. [18]
 
 - The three registered plugins and the comment on the Git checkout. [10]
 
-## Outside scratch isolation and ownership at teardown
-
-The session fixture gives code running in this pytest process an isolated outside scratch parent and restores the previous parent and socket limit at teardown. A product served in a subprocess does not load this fixture and can allocate under the normal product parent. Teardown examines both parents and removes only roots whose marker proves that their coordination root is this run's own temporary base or lies beneath it; roots owned by parallel workers remain. [20]
-
 - The environment is restored and the temporary directory removed.  Anchor: `pytest_unconfigure` [7]
-
 - The isolated home directories and the switched-off Git configuration. [8]
+- Per-process fixture isolation, subprocess exception and coordination-root ownership at teardown. [20]
 
-- The removal of inherited opt-ins and credentials. [9]
+- The live-host lane's opt-in is a registered command-line option. [21]
 
+- The two budget names are registered without a default, beside the certify option. [2]
 
-- Per-process fixture isolation, subprocess exception and coordination-root ownership at teardown. \[20] [20]
+- The harness and cloud credentials the suffix rule misses, each removed by name. [22]
+
+- The removal of inherited opt-ins and credentials, including the live-host opt-in `AR_LIVE_PASEO_HOST`, by one function over any mutable mapping, applied to the process environment at import. [9]
+- Inherited tmux launcher variables are scrubbed from the test environment. [18]

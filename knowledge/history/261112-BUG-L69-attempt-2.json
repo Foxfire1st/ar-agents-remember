@@ -1,0 +1,980 @@
+{
+  "attempt": 2,
+  "closed": true,
+  "leaf": "261112-BUG-L69",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-01T04:17:16+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "claude",
+      "leaf": "261112-BUG-L69",
+      "model": "claude-opus-5-5",
+      "role": "curator",
+      "seat": "a4354dbd-fd58-4f43-be35-d67006aad81f",
+      "task": "261112-BUG"
+    },
+    "reviewer": {
+      "at": "2026-12-01T04:17:16+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "claude",
+      "leaf": "261112-BUG-L69",
+      "model": "claude-opus-5-5",
+      "role": "reviewer",
+      "seat": "1614efac-ff7c-44af-9381-bb0a8ce874fb",
+      "task": "261112-BUG"
+    },
+    "round": 5,
+    "tree": "524d944edb578c266c692a3b9bf352a81ff8e531",
+    "verdictRef": "notes/reports/reviewer/1614efac-ff7c-44af-9381-bb0a8ce874fb/261112-BUG-L69-inc2-memory-verdict-r1.md"
+  },
+  "rows": [
+    {
+      "because": [
+        {
+          "id": "BUG-R72",
+          "packet": "requirements/BUG-R72-v1-inherited-base-debt-behavioral-repair.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "e37829bb78fc345f946692a116139d8ba313f970",
+            "content": "sha256:3914a380d163f899991a4be3dbe3a1e50a6b390398c300ad108cf9e099756446",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_hand_off_turn_is_read_through_refetch_and_a_later_turn_keeps_its_own_rows"
+            },
+            "path": "mcp/tests/test_paseo_live_host_evidence.py"
+          },
+          "before": "absent",
+          "id": "PRF-VJ7R7A"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-2M7M0M",
+      "items": [],
+      "reason": "The live lane proves the refetch read of a hand-off turn and turn-scoped rows on Paseo 0.16.2, which the statement now names; the exclusion that claimed no live load is replaced by what stays unproven: the failed-refetch branch is host-free only, and only Paseo 0.16.2 is proven live. Proof (b) is dropped by the Architect's ruling (decision log 2026-12-01T02:53:30+01:00). Evidence (BUG-R72@v1 amendment 3 item 2 / HERZ7X): mcp/tests/test_paseo_live_host_evidence.py::test_a_hand_off_turn_is_read_through_refetch_and_a_later_turn_keeps_its_own_rows; PYTHONPATH=mcp/test_support mcp/.venv/bin/python -m pytest -n0 -m integration --live-paseo-host mcp/tests/test_paseo_live_host_evidence.py; exclusion wording per the Architect's message notes/reports/paseo-native-executions/architect/messages/20261201T013519Z_architect-f8972358_to_manager-dbc2f08a.md as amended (proof (b) dropped)",
+      "revision": 3,
+      "subject": "INV-HERZ7X"
+    },
+    {
+      "disposition": "changed",
+      "effect": "restore",
+      "id": "ROW-4F98SM",
+      "items": [
+        "sha256:d04967769a8f1f95fa838a489d0422b4ab1235498b838d1a2936aff6fc091daf"
+      ],
+      "reason": "Re-read against this leaf's changes through freeze 6 and still true: the run keeps no live opt-in or credential from its shell, now with the named harness credentials too; its conftest link is re-recorded at the candidate.",
+      "revision": 39,
+      "subject": "DPD-78737N"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-4J2ETA",
+      "items": [
+        "sha256:61ea2f0483adbde7d9d158f677b00c638ab2d0723fcdb3c42196088f5883749a"
+      ],
+      "reason": "New card for the live-host world. Freeze 6: stop_world now runs each step whatever the one before did: a failed stop still removes the login copy and a failed removal still leads to the survivor scan and kill; the error names each failure. [8] re-authored.",
+      "sources": [
+        {
+          "blob": "c420af111869d2cb5879661331ad6debefb5492b",
+          "path": "mcp/tests/paseo_live_host.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/paseo_live_host.py"
+    },
+    {
+      "considered": [
+        "FAM-3FTGSA",
+        "FAM-23CS4N"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-5MA20D",
+      "items": [],
+      "reason": "FAM-3FTGSA isolates mutable owners and machine resources between test processes, and FAM-23CS4N guards settings mutation; neither guarantee is about keeping a run from contacting a live service, so the rule stands alone.",
+      "revision": 1,
+      "subject": "membership:INV-121Q7W"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+            "content": "sha256:4b6630a829f00cbb2d79a4f1bc91f9eb2e61a56a77f4d933ecca34d89a3f6b9e",
+            "locator": {
+              "kind": "symbol",
+              "name": "pytest_unconfigure"
+            },
+            "path": "mcp/tests/conftest.py"
+          },
+          "before": {
+            "blob": "7ba541e5fe2cce94d7fe7f45722aae6c0d3a0235",
+            "content": "sha256:4b6630a829f00cbb2d79a4f1bc91f9eb2e61a56a77f4d933ecca34d89a3f6b9e",
+            "locator": {
+              "kind": "symbol",
+              "name": "pytest_unconfigure"
+            },
+            "path": "mcp/tests/conftest.py"
+          },
+          "id": "RLZ-69RY4R"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-6JR62P",
+      "items": [],
+      "reason": "pytest_unconfigure is unchanged and still restores the environment and removes the temporary root; it moved only by this leaf's added conftest lines.",
+      "revision": 2,
+      "subject": "INV-KJN5GP"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-73KZMS",
+      "items": [
+        "sha256:24525506b5077231b959f58befd9a6c8e8199a2ce57c7e11076b7388e7149bb1"
+      ],
+      "reason": "The card describes the two live-host shared-support artifacts and their contract, and pins no catalog count any more: about forty count sentences, false since this leaf (19 contracts, 126 artifacts) and partly before it, are rewritten count-free.",
+      "sources": [
+        {
+          "blob": "c49d6b2848bb94a0ca68ef00477dba1ed6fccc3c",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/evidence-lifecycle.toml"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-7B7JW9",
+      "items": [
+        "sha256:8e46b8920913a7ea3cedcc64753a6f2a7a9a138f7860d9ebcb29460bd4818a5c"
+      ],
+      "reason": "The card describes the provider-conformance live module and the unit-regression world module, and its count and catalog line-number sentences, false since this leaf and partly before it, are rewritten count-free.",
+      "sources": [
+        {
+          "blob": "41486591667ddb4309bd74ac80383e8f847da1b4",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test-evidence-lanes.toml"
+    },
+    {
+      "disposition": "changed",
+      "effect": "restore",
+      "id": "ROW-8AE1RY",
+      "items": [],
+      "reason": "Re-read against this leaf's freeze-5 changes and still true; its links are re-recorded at the candidate. ",
+      "revision": 40,
+      "subject": "DPD-ZMQ523"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R72",
+          "packet": "requirements/BUG-R72-v1-inherited-base-debt-behavioral-repair.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "cd756dbe77fa919fb23997f8ccf019aa22819e7d",
+            "content": "sha256:fd9bb10066447e6451931f890d7c78d1e338e7b22009c7037c9978af708d8678",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_second_process_waits_through_first_process_rollback_then_publishes"
+            },
+            "path": "mcp/tests/test_writer_question_publication.py"
+          },
+          "before": "absent",
+          "id": "PRF-HQ97DG"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-BG88WH",
+      "items": [],
+      "reason": "The two-process test now proves the shared repository lock across real processes, so the exclusion that no concurrency test is claimed narrows to what stays unproven: a crash of the lock holder and writers on two different task repositories. Evidence (BUG-R72@v1 amendment 3 item 2 / X485SP): mcp/tests/test_writer_question_publication.py::test_second_process_waits_through_first_process_rollback_then_publishes; PYTHONPATH=mcp/test_support mcp/.venv/bin/python -m pytest -n 2 mcp/tests/test_writer_question_publication.py; Worker report role-reports/worker/be63420c-eb66-46ca-81ed-538bf4aef27e/role-launch/261112-BUG-L69-worker-be63420c-eb66-46ca-81ed-538bf4aef27e.md",
+      "revision": 2,
+      "subject": "INV-X485SP"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "8661e75de6c38c8e0be777c89ae361830f7ec747",
+            "content": "sha256:cae0a20a11eb68589ff854a24d2bf73afc0039e7979f9eb7de53bf97010b32ab",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_plugin_pin_drift_fails_release_concordance"
+            },
+            "path": "mcp/tests/test_host_release_contract.py"
+          },
+          "before": "absent",
+          "id": "PRF-JF0APC"
+        },
+        {
+          "after": {
+            "blob": "8661e75de6c38c8e0be777c89ae361830f7ec747",
+            "content": "sha256:9a69ade361540b4e014ed7d3220c80a06a1947e92638eab0f8fcf0422e3a0b5b",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_host_contract_manifest_lock_and_plugin_sdk_name_one_host_release"
+            },
+            "path": "mcp/tests/test_host_release_contract.py"
+          },
+          "before": "absent",
+          "id": "PRF-ZY0HEY"
+        }
+      ],
+      "disposition": "extended",
+      "id": "ROW-CX0EKV",
+      "items": [],
+      "reason": "Two proofs added, meaning unchanged: the packaged-files test is the rule's first recorded proof, and test_plugin_pin_drift_fails_release_concordance also proves it, because check-host-contract.py must report nothing on the shipped contract, manifest, lock root, CLI lock entry and plugin SDK pin. Evidence (BUG-R72@v1 amendment 3 item 2 / JS6GJ7): mcp/tests/test_host_release_contract.py::test_host_contract_manifest_lock_and_plugin_sdk_name_one_host_release; PYTHONPATH=mcp/test_support mcp/.venv/bin/python -m pytest -n 2 mcp/tests/test_host_release_contract.py",
+      "revision": 4,
+      "subject": "INV-JS6GJ7"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-EGXY2R",
+      "items": [
+        "sha256:6a8cbbc22663dd666e9b208c23428584e106ed261b16ba88d9d9f558d8a1e323",
+        "sha256:a762b8387e82bdb256021aba395b07375dabc3bdadb1a48b640cdb4b4bc83069",
+        "sha256:bbdc0c2e82a403cefa17a2c9800066ea1503a353d49ad322435116fea2492728",
+        "sha256:c0d792188619addc620d4212ab134e481ef2e8d157ab0006dca622464e7c12b0",
+        "sha256:c55db29d9cf79296133bf9e1e7b4bc583968fab995eb0258a4aaeead4e4aa651"
+      ],
+      "reason": "The card adds the two-process lock case and its boundary, and the prose that sat after the Evidence section moves into the body.",
+      "sources": [
+        {
+          "blob": "cd756dbe77fa919fb23997f8ccf019aa22819e7d",
+          "path": "mcp/tests/test_writer_question_publication.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_writer_question_publication.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c49d6b2848bb94a0ca68ef00477dba1ed6fccc3c",
+            "content": "sha256:6383d18162001f8d4721e457cb68cae9ce87d02e9c90c38f75d5fda19d1bd4e8",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "eb29f7df942fe23b41907bed80f8bb866ac91711",
+            "content": "sha256:6de1ebc75b638c4dbf2d2edf32432025ca55a2f38ac91f269e3ec4c96b268c5b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-8RHQED"
+        },
+        {
+          "after": {
+            "blob": "41486591667ddb4309bd74ac80383e8f847da1b4",
+            "content": "sha256:b32073bc7a87dfc77f699e19459006dbfbc0e1881b4b674295c12043ca8b5539",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "634e12133ddab010c1d81bec2cfe78ee82326179",
+            "content": "sha256:1a317a30c7aa523ea940db715045d5e404870cdaf895718af6acf5d513d9e1fa",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-MC12B0"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-EZMYQA",
+      "items": [
+        "sha256:0c9a403705b5551b0ccb248cb1694b02baf2d0273937c8a272c5782675287f1d"
+      ],
+      "reason": "The catalogs still declare artifact ownership and the exact consumers, with the two new artifacts, their contract and the derived consumers added; the whole-file anchors moved only.",
+      "revision": 3,
+      "subject": "INV-H1BCMX"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-G1A0G5",
+      "items": [
+        "sha256:a36ed23a4c240b64ac1808eda983cf61ff9b21ad41cc5c497ad6e6260af49b5c"
+      ],
+      "reason": "New card for the stand-in role tool server.",
+      "sources": [
+        {
+          "blob": "44f04fe250a894f232f6c639a3253d263abbdde4",
+          "path": "mcp/tests/live_host_role_stub.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/live_host_role_stub.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+            "content": "sha256:35e7bfcccbd13acb41a5a0e20411fa30d33a1be6e48f139eb3b2444702f31788",
+            "locator": {
+              "end": 57,
+              "kind": "line_range",
+              "start": 35
+            },
+            "path": "mcp/tests/conftest.py"
+          },
+          "before": {
+            "blob": "7ba541e5fe2cce94d7fe7f45722aae6c0d3a0235",
+            "content": "sha256:35e7bfcccbd13acb41a5a0e20411fa30d33a1be6e48f139eb3b2444702f31788",
+            "locator": {
+              "end": 57,
+              "kind": "line_range",
+              "start": 35
+            },
+            "path": "mcp/tests/conftest.py"
+          },
+          "id": "RLZ-88MZ91"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-HAKM8G",
+      "items": [],
+      "reason": "The anchored lines precede every line this leaf added to conftest and are unchanged; only the file's blob moved.",
+      "revision": 1,
+      "subject": "INV-CSJ1ZD"
+    },
+    {
+      "disposition": "changed",
+      "effect": "restore",
+      "id": "ROW-HTXH2Y",
+      "items": [
+        "sha256:eb3b59f2ee6f21312931048e87ea9157bf866c5cc83987790a6a430d14b84047"
+      ],
+      "reason": "Re-read against this leaf's changes through freeze 6 and still true: the isolation section's credential and opt-in removal holds, now with the named harness credentials too; its conftest link is re-recorded at the candidate.",
+      "revision": 56,
+      "subject": "DPD-ZT8YY7"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R72",
+          "packet": "requirements/BUG-R72-v1-inherited-base-debt-behavioral-repair.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "e37829bb78fc345f946692a116139d8ba313f970",
+            "content": "sha256:80d5f174a3d7449a26f755691b995293d88a0dfa57b11b905ea2beed70431b88",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_cancel_of_a_seat_the_host_does_not_have_is_request_uncertain"
+            },
+            "path": "mcp/tests/test_paseo_live_host_evidence.py"
+          },
+          "before": "absent",
+          "id": "PRF-8X17V0"
+        },
+        {
+          "after": {
+            "blob": "e37829bb78fc345f946692a116139d8ba313f970",
+            "content": "sha256:2c5efb0ffe316eb607eec6afb22cfaabbfa81588aef66d1708a0a9c4ce11d833",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_cancel_stops_the_exact_running_request_and_returns_the_host_after_state"
+            },
+            "path": "mcp/tests/test_paseo_live_host_evidence.py"
+          },
+          "before": "absent",
+          "id": "PRF-JMFKXB"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-KSWH3F",
+      "items": [],
+      "reason": "The two live cancel cases on Paseo 0.16.2 are proofs now; the exclusion that denied any live credit is replaced by what stays unproven: other providers' cancels and a cancel while a permission is pending. Evidence (BUG-R72@v1 amendment 3 item 2 / VCAQVB): mcp/tests/test_paseo_live_host_evidence.py::test_a_cancel_stops_the_exact_running_request_and_returns_the_host_after_state, ::test_a_cancel_of_a_seat_the_host_does_not_have_is_request_uncertain; PYTHONPATH=mcp/test_support mcp/.venv/bin/python -m pytest -n0 -m integration --live-paseo-host mcp/tests/test_paseo_live_host_evidence.py",
+      "revision": 2,
+      "subject": "INV-VCAQVB"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-PC6PG0",
+      "items": [
+        "sha256:e10f873b5149987adfe62899fc7dadfdff7807fc17e86faa33d181d1ace64a58"
+      ],
+      "reason": "New card for the live-host evidence lane.",
+      "sources": [
+        {
+          "blob": "e37829bb78fc345f946692a116139d8ba313f970",
+          "path": "mcp/tests/test_paseo_live_host_evidence.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_paseo_live_host_evidence.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-PGDBVV",
+      "items": [
+        "sha256:f11fe9769b99b7d317d708b160a959faced78d75d17f4daa5176eb4c275348c8"
+      ],
+      "reason": "New card for the host-free checks of the live-host world. Freeze 6: the opt-in case also strips each of the 23 named credentials; the new failed-removal case is described and cited as [4]; [1] re-authored.",
+      "sources": [
+        {
+          "blob": "d403dab68ce83a4429da20de014c4e808d0f0fde",
+          "path": "mcp/tests/test_paseo_live_host_world.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_paseo_live_host_world.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-QH2ANK",
+      "items": [
+        "sha256:25e6403f4f2de83354285e1631b12ff3780736037ce8c3c769a5ee208ffd828f"
+      ],
+      "reason": "The card names the strip function, the live opt-in AR_LIVE_PASEO_HOST it removes and the --live-paseo-host option; the trailing section and the retained duplicate citation lines are folded into the body, and [9], [18] are re-authored at the moved code. Freeze 6: the card names _HARNESS_CREDENTIALS and what it holds, the world test now checks each of its names, and [9] and [18] are re-authored at the moved strip; new citation [22] for the credential set.",
+      "sources": [
+        {
+          "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+          "path": "mcp/tests/conftest.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/conftest.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-R4GQ2C",
+      "items": [
+        "sha256:2eb7874ce56c09c853927fb6af5d739d44edbec5b9feda236397e5f3dc371ff6",
+        "sha256:5ed0a9982fbd4a389fb81e0d1355aec3c4fe8d91934f45c3f66059c9ae35064e",
+        "sha256:9ccdf6a6bb140c4af635450f4196f3025908b95e8ba78dc793a498fb9308d8dd"
+      ],
+      "reason": "The card adds the packaged-files one-release case and what the pin-drift case runs on the shipped tree.",
+      "sources": [
+        {
+          "blob": "8661e75de6c38c8e0be777c89ae361830f7ec747",
+          "path": "mcp/tests/test_host_release_contract.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_host_release_contract.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "41486591667ddb4309bd74ac80383e8f847da1b4",
+            "content": "sha256:b32073bc7a87dfc77f699e19459006dbfbc0e1881b4b674295c12043ca8b5539",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "634e12133ddab010c1d81bec2cfe78ee82326179",
+            "content": "sha256:1a317a30c7aa523ea940db715045d5e404870cdaf895718af6acf5d513d9e1fa",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BJ41EY"
+        },
+        {
+          "after": {
+            "blob": "c49d6b2848bb94a0ca68ef00477dba1ed6fccc3c",
+            "content": "sha256:6383d18162001f8d4721e457cb68cae9ce87d02e9c90c38f75d5fda19d1bd4e8",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "eb29f7df942fe23b41907bed80f8bb866ac91711",
+            "content": "sha256:6de1ebc75b638c4dbf2d2edf32432025ca55a2f38ac91f269e3ec4c96b268c5b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-H44S0N"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-R6TJB7",
+      "items": [
+        "sha256:1e068c4cd7ed1db4a16199c9981af366c6aef67d1e966211eadb9def7aeb1525"
+      ],
+      "reason": "Both catalogs still carry test_outside_scratch_root.py and test_worktree_start_preview.py; the whole-file anchors moved only because of this leaf's rows.",
+      "revision": 1,
+      "subject": "INV-T8672G"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R72",
+          "packet": "requirements/BUG-R72-v1-inherited-base-debt-behavioral-repair.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "d403dab68ce83a4429da20de014c4e808d0f0fde",
+            "content": "sha256:f3d2ade306eee432bd1001bc6527ea122661ebf379977f540ca537bdb60086d0",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_an_exported_opt_in_variable_neither_survives_the_run_nor_opts_the_lane_in"
+            },
+            "path": "mcp/tests/test_paseo_live_host_world.py"
+          },
+          "before": "absent",
+          "id": "PRF-G7M19M"
+        },
+        {
+          "after": {
+            "blob": "e37829bb78fc345f946692a116139d8ba313f970",
+            "content": "sha256:7b8c9ee645f6fa6304b2d1e0e4a172355bfae131ff10f707cfde753ae8eb3525",
+            "locator": {
+              "kind": "symbol",
+              "name": "world"
+            },
+            "path": "mcp/tests/test_paseo_live_host_evidence.py"
+          },
+          "before": "absent",
+          "id": "RLZ-HPWJ7H"
+        },
+        {
+          "after": {
+            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+            "content": "sha256:4bb8964a6358c7b79f7a90de9993444f1f71565c51c227c9f492d2636be0d94b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_strip_inherited_service_inputs"
+            },
+            "path": "mcp/tests/conftest.py"
+          },
+          "before": "absent",
+          "id": "RLZ-P4FHCT"
+        },
+        {
+          "after": {
+            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+            "content": "sha256:c7d8f4406fe2def04179681a7b2c0b664152b3997d29df933bea8e870028838c",
+            "locator": {
+              "kind": "symbol",
+              "name": "pytest_addoption"
+            },
+            "path": "mcp/tests/conftest.py"
+          },
+          "before": "absent",
+          "id": "RLZ-VY03TT"
+        },
+        {
+          "after": {
+            "blob": "c420af111869d2cb5879661331ad6debefb5492b",
+            "content": "sha256:057fb425357e1faa1dcfd89cacdc9b59118c569c502a6750dd0837d67a615b3f",
+            "locator": {
+              "kind": "symbol",
+              "name": "require_live_opt_in"
+            },
+            "path": "mcp/tests/paseo_live_host.py"
+          },
+          "before": "absent",
+          "id": "RLZ-X73JA9"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-R89TE1",
+      "items": [],
+      "reason": "Row 799: conftest now also strips 23 harness and cloud credentials that the suffix rule misses, each by name in _HARNESS_CREDENTIALS, and the world test checks each of them. The condition names the list, and the exclusion narrows to what stays unproven: that the stripped names cover every credential or opt-in a harness or service reads.",
+      "revision": 1,
+      "subject": "INV-121Q7W"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+            "content": "sha256:9392681c953bac42fb44df39ae54c2d270371e4c328bd0e11e72a82af6da35ce",
+            "locator": {
+              "kind": "symbol",
+              "name": "_TEMPORARY"
+            },
+            "path": "mcp/tests/conftest.py"
+          },
+          "before": {
+            "blob": "7ba541e5fe2cce94d7fe7f45722aae6c0d3a0235",
+            "content": "sha256:9392681c953bac42fb44df39ae54c2d270371e4c328bd0e11e72a82af6da35ce",
+            "locator": {
+              "kind": "symbol",
+              "name": "_TEMPORARY"
+            },
+            "path": "mcp/tests/conftest.py"
+          },
+          "id": "RLZ-0D1JZ0"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-RPDT3D",
+      "items": [],
+      "reason": "_TEMPORARY is unchanged; it moved only by this leaf's added conftest lines (the environment strip's live opt-in and named harness credentials, and the new option).",
+      "revision": 1,
+      "subject": "INV-7AAS8F"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+            "content": "sha256:ee6f124a8665b090980a38b3f49843e9c37801611b7796d966354ab4af3e7119",
+            "locator": {
+              "kind": "symbol",
+              "name": "_discard_owned"
+            },
+            "path": "mcp/tests/conftest.py"
+          },
+          "before": {
+            "blob": "7ba541e5fe2cce94d7fe7f45722aae6c0d3a0235",
+            "content": "sha256:ee6f124a8665b090980a38b3f49843e9c37801611b7796d966354ab4af3e7119",
+            "locator": {
+              "kind": "symbol",
+              "name": "_discard_owned"
+            },
+            "path": "mcp/tests/conftest.py"
+          },
+          "id": "RLZ-78DR39"
+        },
+        {
+          "after": {
+            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+            "content": "sha256:d114e302f55a5db6ac6c771a66752afd5e57d2f97517016636c7fe3179fac673",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/conftest.py"
+          },
+          "before": {
+            "blob": "7ba541e5fe2cce94d7fe7f45722aae6c0d3a0235",
+            "content": "sha256:0f5fc198b9ac48324950797aaeb825ff87e925f2bba524bba94fd9ed133067f9",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/conftest.py"
+          },
+          "id": "RLZ-KZ3BQD"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-S4YJ6G",
+      "items": [
+        "sha256:4367332b3ab376f789afdd0ee6f26e3718722030b02256c1fc3a4b60b2bfe244"
+      ],
+      "reason": "conftest still isolates the outside scratch parent per process and removes only roots its marker proves this run created; the file changed only in its environment strip (the live opt-in, then the named harness credentials of freeze 6) and a new option, so the anchors moved without a change of meaning.",
+      "revision": 1,
+      "subject": "INV-TMKNRV"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "41486591667ddb4309bd74ac80383e8f847da1b4",
+            "content": "sha256:b32073bc7a87dfc77f699e19459006dbfbc0e1881b4b674295c12043ca8b5539",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "634e12133ddab010c1d81bec2cfe78ee82326179",
+            "content": "sha256:1a317a30c7aa523ea940db715045d5e404870cdaf895718af6acf5d513d9e1fa",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BNMQ79"
+        },
+        {
+          "after": {
+            "blob": "c49d6b2848bb94a0ca68ef00477dba1ed6fccc3c",
+            "content": "sha256:6383d18162001f8d4721e457cb68cae9ce87d02e9c90c38f75d5fda19d1bd4e8",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "eb29f7df942fe23b41907bed80f8bb866ac91711",
+            "content": "sha256:6de1ebc75b638c4dbf2d2edf32432025ca55a2f38ac91f269e3ec4c96b268c5b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-GEMVNE"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-W8D1RY",
+      "items": [
+        "sha256:13489c042d2a0eae8fb66e468f8371c134f3ba6e26ebffe801ff4f0c04f8f1fe"
+      ],
+      "reason": "Both catalogs still list test_provider_limit_hold.py and test_held_delivery_tick_cost.py; the whole-file anchors moved only because this leaf added the live-host rows.",
+      "revision": 12,
+      "subject": "INV-1ZKP4R"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-XFZ996",
+      "items": [
+        "sha256:6142e332bb6638862628c21a575a10f900e850f8e4e8fc09e74daf2693ab5a2e"
+      ],
+      "reason": "The overview describes the live-host lane and the opt-in, and its count sentences (contracts, artifacts, module totals, lane sizes, catalog line numbers) are rewritten count-free. Freeze 6: the live-host paragraph adds that an exported harness credential does not survive conftest and that a failed login removal still ends the world's processes; [3], [1735], [1923] and [1925] re-authored.",
+      "sources": [
+        {
+          "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+          "path": "mcp/tests/conftest.py"
+        },
+        {
+          "blob": "c49d6b2848bb94a0ca68ef00477dba1ed6fccc3c",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        },
+        {
+          "blob": "44f04fe250a894f232f6c639a3253d263abbdde4",
+          "path": "mcp/tests/live_host_role_stub.py"
+        },
+        {
+          "blob": "c420af111869d2cb5879661331ad6debefb5492b",
+          "path": "mcp/tests/paseo_live_host.py"
+        },
+        {
+          "blob": "41486591667ddb4309bd74ac80383e8f847da1b4",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        },
+        {
+          "blob": "8661e75de6c38c8e0be777c89ae361830f7ec747",
+          "path": "mcp/tests/test_host_release_contract.py"
+        },
+        {
+          "blob": "e37829bb78fc345f946692a116139d8ba313f970",
+          "path": "mcp/tests/test_paseo_live_host_evidence.py"
+        },
+        {
+          "blob": "d403dab68ce83a4429da20de014c4e808d0f0fde",
+          "path": "mcp/tests/test_paseo_live_host_world.py"
+        },
+        {
+          "blob": "cd756dbe77fa919fb23997f8ccf019aa22819e7d",
+          "path": "mcp/tests/test_writer_question_publication.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "41486591667ddb4309bd74ac80383e8f847da1b4",
+            "content": "sha256:b32073bc7a87dfc77f699e19459006dbfbc0e1881b4b674295c12043ca8b5539",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "634e12133ddab010c1d81bec2cfe78ee82326179",
+            "content": "sha256:1a317a30c7aa523ea940db715045d5e404870cdaf895718af6acf5d513d9e1fa",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-XQXYDT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-Y8X4FF",
+      "items": [
+        "sha256:21a56dc17c00532a2e53f4c36e630f3020b640398580166961ffc6cb1e83a42e"
+      ],
+      "reason": "The lane catalog still lists only modules that exist on this tree, the two new live-host modules included; the whole-file anchor moved only because of this leaf's two lane lines.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4f150d0c3fd88ffd327a86e6146def5ddd924b6f",
+            "content": "sha256:7716b0fc6f4492586181089d9da952259b1b4a1e6e0d7c8925f4f1b4ea477114",
+            "locator": {
+              "kind": "symbol",
+              "name": "pytest_configure"
+            },
+            "path": "mcp/tests/conftest.py"
+          },
+          "before": {
+            "blob": "7ba541e5fe2cce94d7fe7f45722aae6c0d3a0235",
+            "content": "sha256:7716b0fc6f4492586181089d9da952259b1b4a1e6e0d7c8925f4f1b4ea477114",
+            "locator": {
+              "kind": "symbol",
+              "name": "pytest_configure"
+            },
+            "path": "mcp/tests/conftest.py"
+          },
+          "id": "RLZ-RY44MX"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-ZMBKC7",
+      "items": [],
+      "reason": "pytest_configure is unchanged; it moved only by this leaf's added conftest lines.",
+      "revision": 2,
+      "subject": "INV-K0CS85"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:3ea570924d7775f2f334a0d48f898e187ed94b1a47fe4c325d8b750988f3cb00",
+      "record": "DPD-78737N",
+      "revision": 39,
+      "writer": {
+        "at": "2026-12-01T04:05:38+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L69",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "a4354dbd-fd58-4f43-be35-d67006aad81f",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:dcb5b2c107100d6235856b1e2d9d4a1d9cee8dfac6983b8790f326dc0798266e",
+      "record": "DPD-ZMQ523",
+      "revision": 40,
+      "writer": {
+        "at": "2026-12-01T03:26:32+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L69",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "a4354dbd-fd58-4f43-be35-d67006aad81f",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:18d5e1139403b18bab15555f35f6f4eb2ba788c6e5ffa577e17fb48e18f03069",
+      "record": "DPD-ZT8YY7",
+      "revision": 56,
+      "writer": {
+        "at": "2026-12-01T04:05:38+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L69",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "a4354dbd-fd58-4f43-be35-d67006aad81f",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:9d303a516327988821240cb14b9748b840a76c1af09ce9346cb7feb9f03f850c",
+      "record": "INV-121Q7W",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-01T04:08:17+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L69",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "a4354dbd-fd58-4f43-be35-d67006aad81f",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:cf11b051780053810acc1df50d07709aa70f6a8a83aa7e7d9913f5f565f8dfcc",
+      "record": "INV-HERZ7X",
+      "revision": 3,
+      "writer": {
+        "at": "2026-12-01T03:26:32+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L69",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "a4354dbd-fd58-4f43-be35-d67006aad81f",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:a99a2918bfc685977ffc707846a284db4e51722ac2e0544afa807b4c8dd3bf60",
+      "record": "INV-VCAQVB",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-01T03:26:32+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L69",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "a4354dbd-fd58-4f43-be35-d67006aad81f",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:877f07b129fb5a951d8713dea0dad75eb3da0642e27fd0fc10ad74481d654da2",
+      "record": "INV-X485SP",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-01T03:26:32+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "claude",
+        "leaf": "261112-BUG-L69",
+        "model": "claude-opus-5-5",
+        "role": "curator",
+        "seat": "a4354dbd-fd58-4f43-be35-d67006aad81f",
+        "task": "261112-BUG"
+      }
+    }
+  ]
+}

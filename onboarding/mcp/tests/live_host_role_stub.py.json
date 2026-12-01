@@ -1,0 +1,55 @@
+{
+  "path": "mcp/tests/live_host_role_stub.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "The one offered tool and its input schema.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "44f04fe250a894f232f6c639a3253d263abbdde4",
+            "content": "sha256:f1bd8c8061f28b7ec1134a0f40384c4fe049b04c20b930bb7f19598d66de04e2",
+            "locator": {
+              "kind": "symbol",
+              "name": "_TOOL"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "The answers per method: the server name, the tool list, the recorded and accepted call, the error for an unknown method and no answer to a notification.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "44f04fe250a894f232f6c639a3253d263abbdde4",
+            "content": "sha256:b4bc9baa70a21649d31fc3b119df82b1158a30143b8600f02559ea23ba961a41",
+            "locator": {
+              "kind": "symbol",
+              "name": "_answer"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "The stdio loop that answers one JSON line at a time.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "44f04fe250a894f232f6c639a3253d263abbdde4",
+            "content": "sha256:a0bd65184d217cc56fac9e0a698db5be5701a1260fe4240c98d74cb56a297b05",
+            "locator": {
+              "kind": "symbol",
+              "name": "main"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}
