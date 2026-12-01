@@ -126,12 +126,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e847930d44b35a21df3ab12eb97a23fce9ee5561",
-            "content": "sha256:11dfb5b83ffca0d6a81454454e2b5fb17581d75518ba70bf0b1d5dc83ba92e41",
+            "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
+            "content": "sha256:08169f5309bdf6366493ec0c5195a9473a094be7643ef47c4f68a2b69a5e3a67",
             "locator": {
-              "end": 178,
-              "kind": "line_range",
-              "start": 138
+              "kind": "symbol",
+              "name": "weakness_list"
             },
             "path": "mcp/src/agents_remember/application/knowledge_reader/marks.py"
           },

@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "94f115b3692a1d775ccb4c815b452961df1606b9",
-    "commit": "2a7ee4d8a89ae6015421b5995d00a97fc8d7de66",
+    "codeTree": "fe2aa3fdbb5c206306e80a63a1da4b47c3c50d26",
+    "commit": "aa89d976734d177f8048b98b8bdbf73a008d4de2",
     "role": "curator",
-    "statement": "docs/design/python-evidence-system.md stands unchanged at code 2a7ee4d8 (tree 94f115b3) and still holds: the lane and lifecycle catalog roles, validation and consumer selection it states hold after the other leaves' additions, among them leaf 69 increment 2's provider-conformance live module and its two shared-support artifacts with their contract, as that leaf confirmed, and after this leaf's additions to both catalogs; it states no counts.",
-    "task": "261112-BUG-L14",
+    "statement": "docs/design/python-evidence-system.md holds unchanged at synced candidate tree fe2aa3fd: test-evidence-lanes.toml and evidence-lifecycle.toml only register test_knowledge_read_fast_dependent.py in unit-regression and as a consumer of two existing shared artifacts, leaving all lane, lifecycle, and validation rules true.",
+    "task": "261130-FEA-L2",
     "uncommitted": true
   },
   "document": "docs/design/python-evidence-system.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 41,
+  "revision": 42,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -66,12 +66,12 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "7fd8d8711249af360b180fcac924679aadc00c25",
+      "blob": "c06b3375026762061b0ac065c0f5e2a174238c63",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
     {
-      "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+      "blob": "c89c6c7188802505f9e62d8fc44b2c0087e1eeeb",
       "kind": "file",
       "path": "mcp/tests/evidence-lifecycle.toml"
     },
@@ -107,14 +107,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-01T04:46:27+01:00",
+    "at": "2026-12-01T14:46:34+01:00",
     "by": "agent",
     "effort": "high",
-    "harness": "claude",
-    "leaf": "261112-BUG-L14",
-    "model": "claude-opus-5-5",
+    "harness": "antigravity-acp",
+    "leaf": "261130-FEA-L2",
+    "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
-    "task": "261112-BUG"
+    "seat": "86a5a3a0-b176-407a-ad18-94a22d4aedee",
+    "task": "261130-FEA"
   }
 }

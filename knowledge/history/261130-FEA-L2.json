@@ -1,0 +1,1033 @@
+{
+  "closed": true,
+  "leaf": "261130-FEA-L2",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-01T15:32:24+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261130-FEA-L2",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "86a5a3a0-b176-407a-ad18-94a22d4aedee",
+      "task": "261130-FEA"
+    },
+    "reviewer": {
+      "at": "2026-12-01T15:32:24+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261130-FEA-L2",
+      "model": "gemini-4-neon-high",
+      "role": "reviewer",
+      "seat": "3e5d54d0-a41a-4446-baaa-432da1f53002",
+      "task": "261130-FEA"
+    },
+    "round": 1,
+    "tree": "d64117fe85ee292a7d996ff7fd5021b3f8b2c8c2",
+    "verdictRef": "notes/reports/reviewer/3e5d54d0-a41a-4446-baaa-432da1f53002/261130-FEA-L2-memory-review-round1-verdict.md"
+  },
+  "rows": [
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-074E3K",
+      "items": [
+        "sha256:5742bd7db527f8aeccca867488e7a89d33c11609c262474f7cebee58a4243586"
+      ],
+      "reason": "Adds optional cache parameter to private _anchor_moving_commit signature in marks.py to share per-call selected-commit lookup; internal helper plumbing.",
+      "subject": "hunk:sha256:5742bd7db527f8aeccca867488e7a89d33c11609c262474f7cebee58a4243586"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-0G7H92",
+      "items": [
+        "sha256:cb327b14d9ef611e4f1b71902212100ca94900b73c202aa1c4a6ac40363f8a62"
+      ],
+      "reason": "Short-circuits _anchor_at in marks.py to reuse opened without calling open_code_tree when revision matches opened.tree.tree or selected_commit; internal helper governed by item 2.",
+      "subject": "hunk:sha256:cb327b14d9ef611e4f1b71902212100ca94900b73c202aa1c4a6ac40363f8a62"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-0R85AC",
+      "items": [
+        "sha256:f0c0e2d5b2f257c09fe30ba3d140c1dc06761798a021a762f85370d3b036ac22"
+      ],
+      "reason": "Exports DependentRead and WeaknessRead in marks.py __all__; module export list carrying no separate invariant.",
+      "subject": "hunk:sha256:f0c0e2d5b2f257c09fe30ba3d140c1dc06761798a021a762f85370d3b036ac22"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-1F7BD4",
+      "items": [
+        "sha256:0b1d6e37a550be7d5059b34b61f714d5cfa9172f1867d2f4f435cb28654b4cc4"
+      ],
+      "reason": "Changes private _anchor_link_moved parameter from tree to opened: OpenedCodeTree in marks.py; internal signature forwarding governed by item 2.",
+      "subject": "hunk:sha256:0b1d6e37a550be7d5059b34b61f714d5cfa9172f1867d2f4f435cb28654b4cc4"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-1MS5XJ",
+      "items": [
+        "sha256:3418248def0877da4494b6be7a820305c21f4ea31ac4b188d5b60f61a6554b77"
+      ],
+      "reason": "Passes selected_commit=origin into _anchor_at for parent observation inside _anchor_moving_commit; internal helper call governed by item 2.",
+      "subject": "hunk:sha256:3418248def0877da4494b6be7a820305c21f4ea31ac4b188d5b60f61a6554b77"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-22W474",
+      "items": [
+        "sha256:10419cb87b5dab9ae5385f47599c0870f8c7e00d6b2a846e443b3da7e91f4c34"
+      ],
+      "reason": "Updated card commentary, fixed knowledge_queries.py caller path, refreshed _scope_dependents [4], and cited _scope_weaknesses [5] for single-pass union pre-filtering and compact opt-out.",
+      "sources": [
+        {
+          "blob": "9c69ff80b63175222a7347bf5c1cdd386db37791",
+          "path": "mcp/src/agents_remember/application/knowledge_impact.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_impact.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-2RZKQQ",
+      "items": [
+        "sha256:7ba31d0ee04f890128d17f3103bd2179142a3d025109f88bc0d2a5dfb8af7870"
+      ],
+      "reason": "Updated dependent commentary and re-authored reference [87] to document _marks_rows passing DependentRead(include_moving_commit=not request.compact).",
+      "sources": [
+        {
+          "blob": "bd8c5abf70114ad970ce567d8119f171d9b510c9",
+          "path": "mcp/src/agents_remember/mcp/tools/knowledge.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/mcp/tools/knowledge.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-5B3APY",
+      "items": [
+        "sha256:444cbca12ceb19bb644b035531bf2bc20dc75ecdc4d251b9f4fc405837095de4"
+      ],
+      "reason": "Import block in knowledge_impact.py adding DependentRead and WeaknessRead from marks.py; mechanical import wiring carrying no separate invariant.",
+      "subject": "hunk:sha256:444cbca12ceb19bb644b035531bf2bc20dc75ecdc4d251b9f4fc405837095de4"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-5K15K8",
+      "items": [
+        "sha256:cee0729d4a225252e64638e3dae33ced52186994d8e8cf3c387dc6e3a30778cc"
+      ],
+      "reason": "Passes opened into _anchor_observation inside private _anchor_link_moved in marks.py; internal call forwarding governed by item 2.",
+      "subject": "hunk:sha256:cee0729d4a225252e64638e3dae33ced52186994d8e8cf3c387dc6e3a30778cc"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c06b3375026762061b0ac065c0f5e2a174238c63",
+            "content": "sha256:3a95c43d2f3f1e1c18cff711f53bd0b2567c8091626a54b2cb5b4e11d9f8027b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "7fd8d8711249af360b180fcac924679aadc00c25",
+            "content": "sha256:7aee0543533030941fea0c58b974f7197906058b9afc00e3925d92e061d21d1e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BNMQ79"
+        },
+        {
+          "after": {
+            "blob": "c89c6c7188802505f9e62d8fc44b2c0087e1eeeb",
+            "content": "sha256:cb811e6269a7a76ca6fe3117bb3587779d79de5e058d8882fa96b86b58500fea",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:cf7fd50f7715c45552f94eacd04f2e837b9ec978ab79cd9ec1630a46075a82f0",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-GEMVNE"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-62MERW",
+      "items": [
+        "sha256:0c9262c75415e00a842e2ab1e5c7037c27fe0ffff100d24eae850715beb99881"
+      ],
+      "reason": "Whole-file anchors on test-evidence-lanes.toml and evidence-lifecycle.toml moved blobs only because test_knowledge_read_fast_dependent.py was added; silent role-agent turn-end notification and wake registrations are unchanged.",
+      "revision": 12,
+      "subject": "INV-1ZKP4R"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-6NCDPM",
+      "items": [
+        "sha256:64e129ea0b7c268534846ad3b7ba404fc6f012e007727062aaf243a46719ed3b"
+      ],
+      "reason": "Import line in mcp/tools/knowledge.py adding DependentRead from marks.py; mechanical import wiring carrying no separate invariant.",
+      "subject": "hunk:sha256:64e129ea0b7c268534846ad3b7ba404fc6f012e007727062aaf243a46719ed3b"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-A7YH7A",
+      "items": [
+        "sha256:142ee9df1fe379e172a91dd314c2db797560b9ef337f62934c6d96ae4dbdd617"
+      ],
+      "reason": "Confirmed docs/reference/knowledge-system.md holds unchanged at synced candidate tree fe2aa3fd after single-open tree reuse, per-call lazy caching, scope pre-filtering, and compact moving-commit opt-out in marks.py with full behavioral parity.",
+      "revision": 23,
+      "subject": "DPD-TXRND9"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-A9FBJQ",
+      "items": [
+        "sha256:0b7fd7809ff4ac9e3edeb3e7591741dea895567c1e153d95568d94389bac610f"
+      ],
+      "reason": "Reviewed mcp/tests overview; adding one unit-regression test module changes neither test-route architecture nor lane/lifecycle ownership rules (only TOML citation anchors refreshed).",
+      "sources": [
+        {
+          "blob": "c89c6c7188802505f9e62d8fc44b2c0087e1eeeb",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        },
+        {
+          "blob": "c06b3375026762061b0ac065c0f5e2a174238c63",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        },
+        {
+          "blob": "1b6abb028385e9a80e6fc57eaf637c46296ee997",
+          "path": "mcp/tests/test_knowledge_read_fast_dependent.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-ADXVQH",
+      "items": [
+        "sha256:399808e0074bb6427abe0618856b3e056394fe83084ecb6220f782852c4ab4b6"
+      ],
+      "reason": "Reviewed application overview; internal per-call caching, tree reuse, and pre-filtering inside marks.py and knowledge_impact.py preserve all route-level contracts and behavioral parity unchanged (only reference [522] anchor refreshed).",
+      "sources": [
+        {
+          "blob": "9c69ff80b63175222a7347bf5c1cdd386db37791",
+          "path": "mcp/src/agents_remember/application/knowledge_impact.py"
+        },
+        {
+          "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
+          "path": "mcp/src/agents_remember/application/knowledge_reader/marks.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c06b3375026762061b0ac065c0f5e2a174238c63",
+            "content": "sha256:3a95c43d2f3f1e1c18cff711f53bd0b2567c8091626a54b2cb5b4e11d9f8027b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "7fd8d8711249af360b180fcac924679aadc00c25",
+            "content": "sha256:7aee0543533030941fea0c58b974f7197906058b9afc00e3925d92e061d21d1e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-XQXYDT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-AEPRWN",
+      "items": [
+        "sha256:c95fe528b1ca82d3492a9d80cfa1453bf34b0ab2d233b0a67f87b50ed4ea63e8"
+      ],
+      "reason": "Whole-file anchor on test-evidence-lanes.toml moved blob after registering existing module test_knowledge_read_fast_dependent.py in unit-regression; lane catalog validity is unchanged.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ATDWRD",
+      "items": [
+        "sha256:79a53f6bc090deab358cdb820287f11b99ecb5edeed91c8d4055fc263bb652ce"
+      ],
+      "reason": "Private _bucket(cache, name) helper in marks.py initializes named sub-dicts inside the per-call cache; internal implementation helper governed by item 3's realizations.",
+      "subject": "hunk:sha256:79a53f6bc090deab358cdb820287f11b99ecb5edeed91c8d4055fc263bb652ce"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-DBN14V",
+      "items": [
+        "sha256:adf2bb92328032bfe42c11e2aef91a167e33ccc2299f11f67f2b15bf6448ca42"
+      ],
+      "reason": "Confirmed CONTRIBUTING.md holds unchanged at synced candidate tree fe2aa3fd after adding mcp/tests/test_knowledge_read_fast_dependent.py to unit-regression in mcp/tests/test-evidence-lanes.toml.",
+      "revision": 42,
+      "subject": "DPD-78737N"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-FARNJN",
+      "items": [
+        "sha256:db7980479cb72949a1afbd6c1cd076ffff1623ff2cace53e058c0a7eb603b9e5"
+      ],
+      "reason": "Confirmed docs/design/python-pytest-bootstrap.md holds unchanged at synced candidate tree fe2aa3fd after adding test_knowledge_read_fast_dependent.py to test-evidence-lanes.toml and re-anchoring the Commands link to lines 890-892.",
+      "revision": 59,
+      "subject": "DPD-ZT8YY7"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-H6DDJZ",
+      "items": [
+        "sha256:a229838240234ba06d630485b6f17ebfe026b48e13b42392d0e53325e632e5df"
+      ],
+      "reason": "Imports normalize_repo_path in marks.py for WeaknessRead.paths normalization; mechanical import wiring.",
+      "subject": "hunk:sha256:a229838240234ba06d630485b6f17ebfe026b48e13b42392d0e53325e632e5df"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-030V4M",
+          "revision": 1
+        },
+        {
+          "id": "INV-MHQBEE",
+          "revision": 1
+        },
+        {
+          "id": "INV-VGBBBK",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZK0X8M",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZZF7K5",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-HVX763",
+      "items": [
+        "sha256:9c968ba294d25c966eea8ee0d8dc198a988057518b549b86d79ee063caed1cdc"
+      ],
+      "reason": "Examined all five members; only INV-ZK0X8M's weakness_list anchor in marks.py moved for single-open tree reuse and WeaknessRead path filtering with unchanged closure_document delegation, so the family guarantee stands unchanged.",
+      "revision": 1,
+      "subject": "FAM-PBAB60"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-KRFP9P",
+      "items": [
+        "sha256:8e46b8920913a7ea3cedcc64753a6f2a7a9a138f7860d9ebcb29460bd4818a5c"
+      ],
+      "reason": "Documented test_knowledge_read_fast_dependent.py unit-regression registration and refreshed shifted TOML citation anchors.",
+      "sources": [
+        {
+          "blob": "c06b3375026762061b0ac065c0f5e2a174238c63",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test-evidence-lanes.toml"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-MNA4ZX",
+      "items": [
+        "sha256:c9cd6b8bc8ccc49575c375f294efe29b56b41702ff7685a9d3164ab4eeb74596"
+      ],
+      "reason": "Passes selected_commit=origin into _anchor_at for target observation inside _anchor_moving_commit so selection.code_tree is not reopened; internal helper call governed by item 2.",
+      "subject": "hunk:sha256:c9cd6b8bc8ccc49575c375f294efe29b56b41702ff7685a9d3164ab4eeb74596"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
+            "content": "sha256:08169f5309bdf6366493ec0c5195a9473a094be7643ef47c4f68a2b69a5e3a67",
+            "locator": {
+              "kind": "symbol",
+              "name": "weakness_list"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_reader/marks.py"
+          },
+          "before": {
+            "blob": "e847930d44b35a21df3ab12eb97a23fce9ee5561",
+            "content": "sha256:11dfb5b83ffca0d6a81454454e2b5fb17581d75518ba70bf0b1d5dc83ba92e41",
+            "locator": {
+              "kind": "symbol",
+              "name": "weakness_list"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_reader/marks.py"
+          },
+          "id": "RLZ-0S4MXV"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-MTFYPW",
+      "items": [
+        "sha256:4a329217c61ad7a9b20f080beb88b440710bd43db1a784d549585e1c5ea427f1"
+      ],
+      "reason": "weakness_list in marks.py now opens the selected code tree once and accepts WeaknessRead while delegating closed-weakness closure display to weakness_closure.closure_document identically.",
+      "revision": 1,
+      "subject": "INV-ZK0X8M"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-N8W70R",
+      "items": [
+        "sha256:beb52bc51b367cc4fdd6539c3731662375ed7bb1de179f8a84682291b9431963"
+      ],
+      "reason": "Adds optional read: DependentRead | None = None parameter to dependent_state signature in marks.py; thin forwarding into dependent_movement.",
+      "subject": "hunk:sha256:beb52bc51b367cc4fdd6539c3731662375ed7bb1de179f8a84682291b9431963"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-NMFZ4K",
+      "items": [
+        "sha256:5f9f918aeed49d0e1b713fe3c83ccc3c1cddd061fd1afb915f376f8cd13e1bf1"
+      ],
+      "reason": "Authored new file card and sidecar references for the deterministic unit-regression suite guarding single-open tree reuse, per-call caching, impact pre-filtering, and compact moving-commit parity.",
+      "sources": [
+        {
+          "blob": "1b6abb028385e9a80e6fc57eaf637c46296ee997",
+          "path": "mcp/tests/test_knowledge_read_fast_dependent.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_read_fast_dependent.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
+            "content": "sha256:853523b9f1977c1acb1c2329ad045e5cc8f23180fd2f63feb154866acfad5deb",
+            "locator": {
+              "kind": "symbol",
+              "name": "dependent_list"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_reader/marks.py"
+          },
+          "before": {
+            "blob": "e847930d44b35a21df3ab12eb97a23fce9ee5561",
+            "content": "sha256:ca86e1b7c0170d284a83beaf7ec095c449fe76fdc1e8b2cf7b98265a70b6633c",
+            "locator": {
+              "kind": "symbol",
+              "name": "dependent_list"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_reader/marks.py"
+          },
+          "id": "RLZ-TRFE8R"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-PJT619",
+      "items": [
+        "sha256:3d93f5d1cdc0363d95f5c41fe7c5910c2da7ed9b5dfe8ea45afebd904435ed6a"
+      ],
+      "reason": "dependent_list in marks.py now pre-filters via _stands_on_scope and shares a per-call cache while keeping deferred-dependent state, deferrals, stalenessState, and staleOnly=True visibility identical.",
+      "revision": 1,
+      "subject": "INV-MH7M10"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c06b3375026762061b0ac065c0f5e2a174238c63",
+            "content": "sha256:3a95c43d2f3f1e1c18cff711f53bd0b2567c8091626a54b2cb5b4e11d9f8027b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "7fd8d8711249af360b180fcac924679aadc00c25",
+            "content": "sha256:7aee0543533030941fea0c58b974f7197906058b9afc00e3925d92e061d21d1e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BJ41EY"
+        },
+        {
+          "after": {
+            "blob": "c89c6c7188802505f9e62d8fc44b2c0087e1eeeb",
+            "content": "sha256:cb811e6269a7a76ca6fe3117bb3587779d79de5e058d8882fa96b86b58500fea",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:cf7fd50f7715c45552f94eacd04f2e837b9ec978ab79cd9ec1630a46075a82f0",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-H44S0N"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-PXT84Y",
+      "items": [
+        "sha256:478f73a0dcc49eea860b6a0b91cfa96c106039beb7f4c2564a158ec9f63cbe67"
+      ],
+      "reason": "Whole-file anchors on test-evidence-lanes.toml and evidence-lifecycle.toml moved blobs after registering test_knowledge_read_fast_dependent.py; outside-scratch-root consumer and lane registrations are unchanged.",
+      "revision": 1,
+      "subject": "INV-T8672G"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-Q2AX2S",
+      "items": [
+        "sha256:11d4e4f4d191cdb09bfef6f0accf77dd6a433c848c551f864c7d30bf83538a74"
+      ],
+      "reason": "Confirmed docs/design/python-evidence-system.md holds unchanged at synced candidate tree fe2aa3fd after registering test_knowledge_read_fast_dependent.py in test-evidence-lanes.toml and on two existing shared artifact rows in evidence-lifecycle.toml.",
+      "revision": 42,
+      "subject": "DPD-ZMQ523"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-QDE16Y",
+      "items": [
+        "sha256:a5e168b10ff6cc28be8ccda13b234448b2eb02f8de1ab11c92069434724de4bb"
+      ],
+      "reason": "Drops unused Iterable import in marks.py after adopting typed tuple fields on DependentRead/WeaknessRead; mechanical import cleanup.",
+      "subject": "hunk:sha256:a5e168b10ff6cc28be8ccda13b234448b2eb02f8de1ab11c92069434724de4bb"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-QGY600",
+      "items": [
+        "sha256:867829f66212ac5d65d06d30bfd2723363001d2faf786c7f12ede0f6c6b7070b"
+      ],
+      "reason": "Updated card commentary, boundaries, and re-authored references [1]-[6] to document single OpenedCodeTree reuse, WeaknessRead/DependentRead, per-call lazy caching, _stands_on_scope union pre-filtering, and include_moving_commit.",
+      "sources": [
+        {
+          "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
+          "path": "mcp/src/agents_remember/application/knowledge_reader/marks.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_reader/marks.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
+            "content": "sha256:08169f5309bdf6366493ec0c5195a9473a094be7643ef47c4f68a2b69a5e3a67",
+            "locator": {
+              "kind": "symbol",
+              "name": "weakness_list"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_reader/marks.py"
+          },
+          "before": {
+            "blob": "e847930d44b35a21df3ab12eb97a23fce9ee5561",
+            "content": "sha256:11dfb5b83ffca0d6a81454454e2b5fb17581d75518ba70bf0b1d5dc83ba92e41",
+            "locator": {
+              "kind": "symbol",
+              "name": "weakness_list"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_reader/marks.py"
+          },
+          "id": "RLZ-59SFXK"
+        },
+        {
+          "after": {
+            "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
+            "content": "sha256:01994289bbe76eda8037fe696ea16cd4b3bf5d6d93c26b2c3438c4cf6b8e78b7",
+            "locator": {
+              "kind": "symbol",
+              "name": "dependent_movement"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_reader/marks.py"
+          },
+          "before": {
+            "blob": "e847930d44b35a21df3ab12eb97a23fce9ee5561",
+            "content": "sha256:792fa5695d27e868136d63a7ae3c3720df74f4bd02b3f24aa4e4ae245cda5946",
+            "locator": {
+              "kind": "symbol",
+              "name": "dependent_movement"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_reader/marks.py"
+          },
+          "id": "RLZ-QQHF89"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-QRZXP9",
+      "items": [
+        "sha256:bf1273da5ead9849fed9435790fd9ef3cea372668feba5ba27ecc9a59ba28025"
+      ],
+      "reason": "weakness_list and dependent_movement in marks.py now reuse one OpenedCodeTree per call, accept WeaknessRead/DependentRead options, and support include_moving_commit=False while preserving read-only observation, unverifiable degradation, and derived staleness semantics identically.",
+      "revision": 1,
+      "subject": "INV-HB6783"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-RRBMK7",
+      "items": [
+        "sha256:5435edbf3de0bf19a222446612cf72a24c64ef7ce27846d5dee570d7a58b114a"
+      ],
+      "reason": "Uses _selected_commit_of(opened, cache) inside private _anchor_moving_commit in marks.py; internal helper call governed by item 3.",
+      "subject": "hunk:sha256:5435edbf3de0bf19a222446612cf72a24c64ef7ce27846d5dee570d7a58b114a"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-SETSXJ",
+      "items": [
+        "sha256:fa513708053fd3a6089f2f1ef40974c560e8f5a1ac538ceef1672ccfc6acf1b9"
+      ],
+      "reason": "Passes selected_commit=origin into _anchor_at for commit observation inside _anchor_moving_commit; internal helper call governed by item 2.",
+      "subject": "hunk:sha256:fa513708053fd3a6089f2f1ef40974c560e8f5a1ac538ceef1672ccfc6acf1b9"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-SFW7M7",
+      "items": [
+        "sha256:4547977e5f39efec85c64c528699f785ef8fb70e99decd85eb73fe283e98bb7b"
+      ],
+      "reason": "Reviewed mcp/tools overview; the two-line compact include_moving_commit wiring in knowledge.py::_marks_rows preserves the wire schema, defaults, and full/compact contracts unchanged (only references [1], [5], [10] anchors refreshed).",
+      "sources": [
+        {
+          "blob": "bd8c5abf70114ad970ce567d8119f171d9b510c9",
+          "path": "mcp/src/agents_remember/mcp/tools/knowledge.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/mcp/tools/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-SKAJ2D",
+      "items": [
+        "sha256:cf8087930b13cd5f53071a4b88174d4ab2a4510143a530e987e6a22389150622"
+      ],
+      "reason": "Adds optional selected_commit parameter to private _anchor_at in marks.py so it can detect when revision matches the open selection tree; internal helper governed by item 2.",
+      "subject": "hunk:sha256:cf8087930b13cd5f53071a4b88174d4ab2a4510143a530e987e6a22389150622"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
+            "content": "sha256:b4220c025c9fc0d1b9843a68a32e9e298cf131a89ac69e600cdc06fc2aaa3d26",
+            "locator": {
+              "kind": "symbol",
+              "name": "_file_link_moved"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_reader/marks.py"
+          },
+          "before": {
+            "blob": "e847930d44b35a21df3ab12eb97a23fce9ee5561",
+            "content": "sha256:a616c17d3031ad81e3d91768798f72d42ca2e004b82c9a88729bc0b35f153751",
+            "locator": {
+              "kind": "symbol",
+              "name": "_file_link_moved"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_reader/marks.py"
+          },
+          "id": "RLZ-N6E2A8"
+        },
+        {
+          "after": {
+            "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
+            "content": "sha256:718d3404e7574d4bff268e5ea73a9776287589ad659a668fe447820a067a65a4",
+            "locator": {
+              "kind": "symbol",
+              "name": "_moved_link"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_reader/marks.py"
+          },
+          "before": {
+            "blob": "e847930d44b35a21df3ab12eb97a23fce9ee5561",
+            "content": "sha256:8a3046abb0ed41c597f8b76cc05a621af919dc4318c17b81ed3410e55c8996eb",
+            "locator": {
+              "kind": "symbol",
+              "name": "_moved_link"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_reader/marks.py"
+          },
+          "id": "RLZ-V7B0SZ"
+        },
+        {
+          "after": {
+            "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
+            "content": "sha256:238f35c9dbd70a3715bda4643328972dfd7dd21bf90f1b2b9d7882632eb155e4",
+            "locator": {
+              "kind": "symbol",
+              "name": "_differs_only_by_the_product_version"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_reader/marks.py"
+          },
+          "before": {
+            "blob": "e847930d44b35a21df3ab12eb97a23fce9ee5561",
+            "content": "sha256:228a870087b3f0101fb8219154b6a52d7184e75d91279bcfe2416fefaf4b8ab1",
+            "locator": {
+              "kind": "symbol",
+              "name": "_differs_only_by_the_product_version"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_reader/marks.py"
+          },
+          "id": "RLZ-WGYRVT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-SVVJEB",
+      "items": [
+        "sha256:907abed1ad9ee0d9ee2d1e95529b7da7cdbc5b22fa6ddbaea000344a60a48bcf"
+      ],
+      "reason": "_file_link_moved, _moved_link, and _differs_only_by_the_product_version in marks.py now read product versions lazily with per-call caching and skip version reads when blobs match or confirmation tree provenance is absent, preserving exact complete-token substitution semantics.",
+      "revision": 1,
+      "subject": "INV-VBGXFE"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-W6NZV5",
+      "items": [
+        "sha256:ca9b9ccbf75f8218eafd57fe71d8753309e99bce26ee491bb409fd08d02370b2"
+      ],
+      "reason": "Confirmed docs/reference/mcp-tools.md holds unchanged at synced candidate tree fe2aa3fd because marks.py and knowledge.py::_marks_rows preserve knowledge_read wire schema, defaults, full attribution, and compact projection contracts.",
+      "revision": 43,
+      "subject": "DPD-X6G7K3"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c89c6c7188802505f9e62d8fc44b2c0087e1eeeb",
+            "content": "sha256:cb811e6269a7a76ca6fe3117bb3587779d79de5e058d8882fa96b86b58500fea",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "62bba74c70a483ae6af6793d0ede64f185044cba",
+            "content": "sha256:cf7fd50f7715c45552f94eacd04f2e837b9ec978ab79cd9ec1630a46075a82f0",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-8RHQED"
+        },
+        {
+          "after": {
+            "blob": "c06b3375026762061b0ac065c0f5e2a174238c63",
+            "content": "sha256:3a95c43d2f3f1e1c18cff711f53bd0b2567c8091626a54b2cb5b4e11d9f8027b",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "7fd8d8711249af360b180fcac924679aadc00c25",
+            "content": "sha256:7aee0543533030941fea0c58b974f7197906058b9afc00e3925d92e061d21d1e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-MC12B0"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-WFC8N2",
+      "items": [
+        "sha256:73b1707a09c0a9da90d5ea0ddcc8f5a2cde09f80e0ea41c3b5889ca1e3692b3e"
+      ],
+      "reason": "Whole-file anchors on evidence-lifecycle.toml and test-evidence-lanes.toml moved blobs after canonical registration of test_knowledge_read_fast_dependent.py; exact unique consumer and lane catalog semantics are unchanged.",
+      "revision": 3,
+      "subject": "INV-H1BCMX"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-X5Y8KT",
+      "items": [
+        "sha256:24525506b5077231b959f58befd9a6c8e8199a2ce57c7e11076b7388e7149bb1"
+      ],
+      "reason": "Documented test_knowledge_read_fast_dependent.py exact consumer registration on _user_settings_guard.py and portable Node package-lock.json and refreshed shifted TOML citation anchors.",
+      "sources": [
+        {
+          "blob": "c89c6c7188802505f9e62d8fc44b2c0087e1eeeb",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/evidence-lifecycle.toml"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-XENR41",
+      "items": [
+        "sha256:62b1a71ca2c3ae9df04d147d8b645dfc68a59e61cddfec1b962940517cf77ecf"
+      ],
+      "reason": "Adds stdlib import json in marks.py for canonical anchor cache keys; mechanical import carrying no separate invariant.",
+      "subject": "hunk:sha256:62b1a71ca2c3ae9df04d147d8b645dfc68a59e61cddfec1b962940517cf77ecf"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-XTDP5M",
+      "items": [
+        "sha256:cfbfe698435a7837f4b482676f4485a824aca5b1589e98cdc94fd74ae47adedf"
+      ],
+      "reason": "Adds optional default-preserving confirmed_revision and include_moving_commit fields to private _Observe dataclass in marks.py; internal plumbing supporting items 3 and 5.",
+      "subject": "hunk:sha256:cfbfe698435a7837f4b482676f4485a824aca5b1589e98cdc94fd74ae47adedf"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-XWQ84Z",
+      "items": [
+        "sha256:4dfe1375fb178f7251a13f4c372b7b7c2326f18d557c5f21862ef16e7ac620c6"
+      ],
+      "reason": "Forwards read parameter from dependent_state to dependent_movement in marks.py; thin pass-through wiring.",
+      "subject": "hunk:sha256:4dfe1375fb178f7251a13f4c372b7b7c2326f18d557c5f21862ef16e7ac620c6"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-82NDFH",
+          "revision": 1
+        },
+        {
+          "id": "INV-8CNH3X",
+          "revision": 2
+        },
+        {
+          "id": "INV-MH7M10",
+          "revision": 1
+        },
+        {
+          "id": "INV-N6WPHK",
+          "revision": 1
+        },
+        {
+          "id": "INV-NW74GN",
+          "revision": 1
+        },
+        {
+          "id": "INV-Q2KM31",
+          "revision": 1
+        },
+        {
+          "id": "INV-XT13GK",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-Y55GTG",
+      "items": [
+        "sha256:cb398d22be792a7f7951d09b42413f80c9e09ba505ad7508258518b13f80291c"
+      ],
+      "reason": "Examined all seven members; only INV-MH7M10's dependent_list anchor in marks.py moved for per-call caching and pre-filtering with identical deferral projection and staleOnly=True semantics, so the family guarantee stands unchanged.",
+      "revision": 2,
+      "subject": "FAM-FQ8TF2"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:93ec3f7951950338d78435ce1f197e6da58ddba4fa1ccf40af3af33cb39f24b8",
+      "record": "DPD-78737N",
+      "revision": 42,
+      "writer": {
+        "at": "2026-12-01T14:46:34+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261130-FEA-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "86a5a3a0-b176-407a-ad18-94a22d4aedee",
+        "task": "261130-FEA"
+      }
+    },
+    {
+      "contentDigest": "sha256:e92b06cbf302e7a9d23ace97be94873beb4a703b16517be54a229082151bfe01",
+      "record": "DPD-TXRND9",
+      "revision": 23,
+      "writer": {
+        "at": "2026-12-01T14:46:34+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261130-FEA-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "86a5a3a0-b176-407a-ad18-94a22d4aedee",
+        "task": "261130-FEA"
+      }
+    },
+    {
+      "contentDigest": "sha256:3306f39c394d49d1bc170ef4bfd36ef06c7c20f039d989a35d30900307c7956f",
+      "record": "DPD-X6G7K3",
+      "revision": 43,
+      "writer": {
+        "at": "2026-12-01T14:46:34+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261130-FEA-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "86a5a3a0-b176-407a-ad18-94a22d4aedee",
+        "task": "261130-FEA"
+      }
+    },
+    {
+      "contentDigest": "sha256:b1595f11444a0409b94396e3a02c2f1e22e391cb3d7f0e8b8455910e229e2e50",
+      "record": "DPD-ZMQ523",
+      "revision": 42,
+      "writer": {
+        "at": "2026-12-01T14:46:34+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261130-FEA-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "86a5a3a0-b176-407a-ad18-94a22d4aedee",
+        "task": "261130-FEA"
+      }
+    },
+    {
+      "contentDigest": "sha256:780d4107097206eb0137e35dc2eeeed5a68252b86978a24bb4aab8b4feaf1bbd",
+      "record": "DPD-ZT8YY7",
+      "revision": 59,
+      "writer": {
+        "at": "2026-12-01T14:46:34+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261130-FEA-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "86a5a3a0-b176-407a-ad18-94a22d4aedee",
+        "task": "261130-FEA"
+      }
+    },
+    {
+      "contentDigest": "sha256:14841af4ca707394b465a3c030f40a537d5d9008626b490b0036bfdee3400ce6",
+      "record": "FAM-C20KNR",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-01T14:46:34+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261130-FEA-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "86a5a3a0-b176-407a-ad18-94a22d4aedee",
+        "task": "261130-FEA"
+      }
+    },
+    {
+      "contentDigest": "sha256:38a378e848d7aeeb5026cbec97b2615316aadaa5af5288cfa295983b0599d3ce",
+      "record": "INV-AZM0WS",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-01T14:46:34+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261130-FEA-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "86a5a3a0-b176-407a-ad18-94a22d4aedee",
+        "task": "261130-FEA"
+      }
+    },
+    {
+      "contentDigest": "sha256:36014dc8a2e2a3241d10885e738ca1b2a978b5e33daf65935121af58b51e1962",
+      "record": "INV-DGH0R7",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-01T14:46:34+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261130-FEA-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "86a5a3a0-b176-407a-ad18-94a22d4aedee",
+        "task": "261130-FEA"
+      }
+    },
+    {
+      "contentDigest": "sha256:897f9273d7e7840a211e5ac1506ba7b271f748e86502231efdda9e6ca618f0c8",
+      "record": "INV-SDDMXE",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-01T14:46:34+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261130-FEA-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "86a5a3a0-b176-407a-ad18-94a22d4aedee",
+        "task": "261130-FEA"
+      }
+    },
+    {
+      "contentDigest": "sha256:46d3d6f81b43b2b1dddada004a35f39633e9836ca1e98a8c82f90e373919b38d",
+      "record": "INV-TQBGPP",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-01T14:46:34+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261130-FEA-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "86a5a3a0-b176-407a-ad18-94a22d4aedee",
+        "task": "261130-FEA"
+      }
+    },
+    {
+      "contentDigest": "sha256:df0cbe59e9e8f3b1ce694cc61d31f8459f7674afb46ec754fa9e8eefdb8d4d2b",
+      "record": "WKN-E1Z3YT",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-01T14:46:34+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261130-FEA-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "86a5a3a0-b176-407a-ad18-94a22d4aedee",
+        "task": "261130-FEA"
+      }
+    }
+  ]
+}

@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "ddc0b0f2151bdab3e15b79aeae7f31f6915a3ddc",
-    "commit": "66a84d133dec7bee21303761ddc69ed02f5678a9",
+    "codeTree": "fe2aa3fdbb5c206306e80a63a1da4b47c3c50d26",
+    "commit": "aa89d976734d177f8048b98b8bdbf73a008d4de2",
     "role": "curator",
-    "statement": "docs/reference/mcp-tools.md holds unchanged at code 66a84d133 with L69 increment 3 freeze 4 (tree ddc0b0f2): tool_response.py changed only redundant enclosure_path comparison before dropping duplicate next.args (leaving top-level nextArgs intact), and paseo_launch.py changed only recovery_note measurement, leaving build_launch_call, tool_server_definition and documented MCP tool contracts unchanged.",
-    "task": "261112-BUG-L69",
+    "statement": "docs/reference/mcp-tools.md holds unchanged at synced candidate tree fe2aa3fd: marks.py and knowledge.py::_marks_rows preserve the exact knowledge_read wire schema, parameter defaults, full moving-commit attribution, and compact dependent projection contracts while knowledge.py::_refused_check is untouched.",
+    "task": "261130-FEA-L2",
     "uncommitted": true
   },
   "document": "docs/reference/mcp-tools.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L204",
     "task": "260928-MIK"
   },
-  "revision": 42,
+  "revision": 43,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -303,7 +303,7 @@
       "path": "mcp/src/agents_remember/application/knowledge_reader/weakness_closure.py"
     },
     {
-      "blob": "e847930d44b35a21df3ab12eb97a23fce9ee5561",
+      "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_reader/marks.py"
     },
@@ -336,7 +336,7 @@
     },
     {
       "anchor": {
-        "blob": "f79576b70d994ff24cf78b1e132e64325dc9b123",
+        "blob": "bd8c5abf70114ad970ce567d8119f171d9b510c9",
         "content": "sha256:3ebb97025105171a88b5a176c9a9d9e5317c5116b3bc90648c6a27d044a3dbe7",
         "locator": {
           "kind": "symbol",
@@ -567,14 +567,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-01T12:11:07+01:00",
+    "at": "2026-12-01T14:46:34+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L69",
+    "leaf": "261130-FEA-L2",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "8c4a1d3e-6b29-4f71-a3e8-120111560001",
-    "task": "261112-BUG"
+    "seat": "86a5a3a0-b176-407a-ad18-94a22d4aedee",
+    "task": "261130-FEA"
   }
 }
