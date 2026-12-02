@@ -120,7 +120,6 @@ No configured live documentation source was available for this pass.
 - Unmatched facts expose both invariant and family row effects and keep the declared subject/requirement-based identity [11]
 
 
-- Step 5 of the run: marks, items and the summary. [12]
 
 
 
@@ -148,3 +147,5 @@ These spans and input-card identities were independently rechecked after the sup
 - Unmatched declaration facts include nonempty effects for both family and invariant rows. [16]
 
 - Matching, marks, `subject_unknown`, the reordering and the four R1-F3 branches. [13]
+
+- Step 5 of the run: marks, items and the summary. [12]

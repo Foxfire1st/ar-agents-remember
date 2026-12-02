@@ -8,7 +8,7 @@
   },
   "applicability": "The seven public documentation files docs/reference/mcp-tools.md, docs/reference/knowledge-system.md, docs/features.md, docs/concepts.md, docs/FAQ.md, docs/llms.txt, and docs/architecture.md.",
   "conditions": [
-    "All eleven knowledge_read views and text-bearing records/impact/search responses are documented without pre-change returns-no-text or names-and-locations-only contradictions.",
+    "All twelve knowledge_read views (including curation_bundle) and text-bearing records/impact/search responses are documented without stale 11-view, returns-no-text, or names-and-locations-only contradictions.",
     "INV-47NR7E read_ar_files brief freshness guidance remains preserved."
   ],
   "exclusions": [
@@ -26,20 +26,20 @@
     "leaf": "261112-KNO-L14",
     "task": "261112-KNO"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "The seven public documentation files (docs/reference/mcp-tools.md, docs/reference/knowledge-system.md, docs/features.md, docs/concepts.md, docs/FAQ.md, docs/llms.txt, and docs/architecture.md) document all eleven knowledge_read views and text-bearing records/impact/search responses with zero remaining pre-change returns-no-text or names-and-locations-only contradictions.",
+  "statement": "The seven public documentation files (docs/reference/mcp-tools.md, docs/reference/knowledge-system.md, docs/features.md, docs/concepts.md, docs/FAQ.md, docs/llms.txt, and docs/architecture.md) document all twelve knowledge_read views (including curation_bundle) and text-bearing records/impact/search responses with zero remaining pre-change 11-view, returns-no-text, or names-and-locations-only contradictions.",
   "supersedes": [],
-  "title": "Public docs describe all eleven knowledge_read views and text-bearing replies",
+  "title": "Public docs describe all twelve knowledge_read views and text-bearing replies",
   "writer": {
-    "at": "2026-11-27T18:29:49+01:00",
+    "at": "2026-12-02T17:46:23+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-KNO-L14",
+    "leaf": "261130-FEA-L4",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "b3c99746-f800-5893-bdb3-233959f70423",
-    "task": "261112-KNO"
+    "seat": "e7a94c15-3b62-4e8d-9f04-2d51a8c3b719",
+    "task": "261130-FEA"
   }
 }

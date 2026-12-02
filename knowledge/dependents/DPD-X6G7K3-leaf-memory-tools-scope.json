@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "4df4d1089db984855b5545424079443788e54969",
-    "commit": "9d465fb438736deb20ca50a35be3fec482755025",
+    "codeTree": "22c1eee3f4abb43c540e718fbbb088d47a46e02a",
+    "commit": "6ac80c9f59ef296e6385a8fe49dcd5addace9c87",
     "role": "curator",
-    "statement": "docs/reference/mcp-tools.md was updated at candidate tree 4df4d108 to match mcp/registration/knowledge.py and knowledge_read_defaults.py: memoryRoot optional via repo_id/contractPath, compact=true defaults on impact and dependent with explicit compact=false for full guarantees/siblings/receipt rows, and record(compact=true) bounded inside the answer bound.",
-    "task": "261112-BUG-L79",
+    "statement": "Updated docs/reference/mcp-tools.md at candidate tree 22c1eee3 to document all 12 knowledge_read views including curation_bundle (contractPath, ar-curation-bundle/v1 pair, read-only behavior) while keeping optional memoryRoot, compact defaults, and record(compact=true) bounds accurate.",
+    "task": "261130-FEA-L4",
     "uncommitted": true
   },
   "document": "docs/reference/mcp-tools.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L204",
     "task": "260928-MIK"
   },
-  "revision": 44,
+  "revision": 45,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -78,7 +78,7 @@
       "path": "mcp/src/agents_remember/mcp/registration/explainer_tools.py"
     },
     {
-      "blob": "71ca380365c0ed10a0ccced3fec298fedcdd99d6",
+      "blob": "1c67c9636ce33ef2d2f6bc87673866cf0c5fe66d",
       "kind": "file",
       "path": "mcp/src/agents_remember/mcp/registration/knowledge.py"
     },
@@ -128,7 +128,7 @@
       "path": "mcp/src/agents_remember/mcp/read_only.py"
     },
     {
-      "blob": "08f73604be1d5983fb54570ca5a5850cbd5f5ff4",
+      "blob": "7aec14233d68aae37844e982b0e29cb3ac03b293",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_role_start.py"
     },
@@ -138,17 +138,17 @@
       "path": "mcp/src/agents_remember/application/role_launch_context.py"
     },
     {
-      "blob": "01be7c6240c30a85839123e84e39656b517eff10",
+      "blob": "1b06337204545826149db7d82f1f245a0f6230f6",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_start_answer.py"
     },
     {
-      "blob": "6675ae0efcc058995796a95178906cbaea7365e3",
+      "blob": "07f70b8384bea2223f8b39c68b5343ce25fcf33e",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_liveness.py"
     },
     {
-      "blob": "8a2e7bdd5741cfa0145d123c23599a5f9074ca14",
+      "blob": "b03f9a3ef9ff1aaf61924a49f634d0322abb1411",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
     },
@@ -198,7 +198,7 @@
       "path": "mcp/src/agents_remember/application/read_files.py"
     },
     {
-      "blob": "fb78e142d61cf5b5b5abb2cba8f6b442d16968b7",
+      "blob": "59c0dbb4903f0fb56e3d15e757e495466c698920",
       "kind": "file",
       "path": "mcp/src/agents_remember/mcp/tools/explainer_control.py"
     },
@@ -278,7 +278,7 @@
       "path": "mcp/src/agents_remember/worktrees/integration/master_review_gate.py"
     },
     {
-      "blob": "36aa5989757fc8517b3ab2ffb08bee770dd0154a",
+      "blob": "59f0950adc498d8c2077e66ba64365d719ee4a21",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/tool_response.py"
     },
@@ -336,7 +336,7 @@
     },
     {
       "anchor": {
-        "blob": "393c46a26ed9736d6b9fc66db9d80b3779c83f31",
+        "blob": "816e7969be98ba9bc751e28528ce8ce99cb48a00",
         "content": "sha256:3ebb97025105171a88b5a176c9a9d9e5317c5116b3bc90648c6a27d044a3dbe7",
         "locator": {
           "kind": "symbol",
@@ -360,7 +360,7 @@
     },
     {
       "anchor": {
-        "blob": "3abae7da8a54e80f11d628e0e357640a6b9ce4a0",
+        "blob": "0985e1115e5363b3c042bf20f3829846947bf78d",
         "content": "sha256:df9d4d040c3a7e59918032c7182b5e28184a0cfbddba1f5f612011a063f7b890",
         "locator": {
           "kind": "symbol",
@@ -395,7 +395,7 @@
       "kind": "anchor"
     },
     {
-      "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
+      "blob": "624533d5e0f037c18aa1a6e81f22fd4e0044c31b",
       "kind": "file",
       "path": "mcp/src/agents_remember/mcp/server.py"
     },
@@ -462,8 +462,8 @@
     },
     {
       "anchor": {
-        "blob": "4dade2744f8eff0fe6d83992ce09640b887399c6",
-        "content": "sha256:dc8d3435354a13b5726e7fce39e7cd546d827ec13f8820633739f55fdf4a8749",
+        "blob": "1c30aea13e0415dfc2b45df665c9ac64149e1b76",
+        "content": "sha256:dc95e96176f01e6bcada328216101bed75241c3e41d44ffe620a082e005b9b2d",
         "locator": {
           "kind": "symbol",
           "name": "build_launch_call"
@@ -475,7 +475,7 @@
     },
     {
       "anchor": {
-        "blob": "4dade2744f8eff0fe6d83992ce09640b887399c6",
+        "blob": "1c30aea13e0415dfc2b45df665c9ac64149e1b76",
         "content": "sha256:bf0a4d22030f487d0430719370535a0a1d9b7be7ef9010e43c123be3b2f0f1ca",
         "locator": {
           "kind": "symbol",
@@ -564,17 +564,22 @@
       },
       "heading": "The answer of a start",
       "kind": "anchor"
+    },
+    {
+      "blob": "d0c61ddd9fb9fb8e36e3adba18c60d261e5a48fe",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/view.py"
     }
   ],
   "writer": {
-    "at": "2026-12-01T17:57:18+01:00",
+    "at": "2026-12-02T17:46:23+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L79",
+    "leaf": "261130-FEA-L4",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "9e3c5a17-4b82-4f90-a6d1-120117300001",
-    "task": "261112-BUG"
+    "seat": "e7a94c15-3b62-4e8d-9f04-2d51a8c3b719",
+    "task": "261130-FEA"
   }
 }

@@ -251,7 +251,6 @@ Anchor: Build charter, `ParsedTree`, `_parse_knowledge_file`
 
 - Retained reference account (no fresh execution or acceptance inferred): **The expansion detail that states a partial observation's own limit instead of only counting the paths it could carry.** [98]
 
-- Retained reference account (no fresh execution or acceptance inferred): **The probe this route's expansion is reached through, now a one-line delegation to the review's own observation.** [99]
 
 - Retained reference account (no fresh execution or acceptance inferred): Source-path observation cases moved with meaning preserved. [100]
 
@@ -432,3 +431,5 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/application/knowle
 - Parser completeness is distinct from validator integrity and history files are retained by path. [151]
 
 - `state_conversion_only` defines the single canonical predicate for recognizing state-conversion-only record JSON diffs. [193]
+
+- Retained reference account (no fresh execution or acceptance inferred): **The probe this route's expansion is reached through, now a one-line delegation to the review's own observation.** [99]

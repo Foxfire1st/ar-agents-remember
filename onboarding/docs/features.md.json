@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "c119ed994abe20f14d7f4bcc2d54b4c64899fe85",
-        "content": "sha256:7cafc799ac0d64827025489727f248320d08fa779c79b96998986015d797a528",
+        "blob": "7d0147c5f1043bb128dab2526401d730fda3eeaa",
+        "content": "sha256:812654232a5bda0d5e3de009bb55acfe7d16444f9f1e9fcf4b3fb833c7298f8f",
         "locator": {
           "kind": "file"
         }
@@ -20,8 +20,8 @@
     },
     {
       "anchor": {
-        "blob": "c119ed994abe20f14d7f4bcc2d54b4c64899fe85",
-        "content": "sha256:7cafc799ac0d64827025489727f248320d08fa779c79b96998986015d797a528",
+        "blob": "7d0147c5f1043bb128dab2526401d730fda3eeaa",
+        "content": "sha256:812654232a5bda0d5e3de009bb55acfe7d16444f9f1e9fcf4b3fb833c7298f8f",
         "locator": {
           "kind": "file"
         }
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "c119ed994abe20f14d7f4bcc2d54b4c64899fe85",
+        "blob": "7d0147c5f1043bb128dab2526401d730fda3eeaa",
         "content": "sha256:0fde5d8cd47bb2f1a93883513895d6a7ab6904057288c608518251d63519c7c5",
         "locator": {
           "end": 216,
@@ -61,7 +61,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c119ed994abe20f14d7f4bcc2d54b4c64899fe85",
+            "blob": "7d0147c5f1043bb128dab2526401d730fda3eeaa",
             "content": "sha256:32bd683b79bd3d985b6ef714cea04413011a5e3542163bcc91fb0c831910fa70",
             "locator": {
               "end": 162,
@@ -74,12 +74,12 @@
       ]
     },
     "2": {
-      "note": "Knowledge retrieval routes with `read_ar_files` brief-to-compact row degradation and 11-view text-bearing `knowledge_read` (`impact`, `search`, `records`, and compact `dependent` triage).",
+      "note": "Knowledge retrieval routes with `read_ar_files` brief-to-compact row degradation and 12-view text-bearing `knowledge_read` (including `curation_bundle`, `impact`, `search`, `records`, and `dependent`).",
       "targets": [
         {
           "anchor": {
-            "blob": "c119ed994abe20f14d7f4bcc2d54b4c64899fe85",
-            "content": "sha256:bcd0a08b6c2ebad0e436568688b458f40dce65d52dcf9ceb9a1724b72c40b107",
+            "blob": "7d0147c5f1043bb128dab2526401d730fda3eeaa",
+            "content": "sha256:98a7f31bc09c9d7312ee78d4f5d36e78b2a23c8f3aa6ebca60e1df68ff290fda",
             "locator": {
               "end": 225,
               "kind": "line_range",
@@ -91,12 +91,12 @@
       ]
     },
     "3": {
-      "note": "MCP tool server read-only versus mutating trust boundaries, role-scoped allowlists, fail-closed bindings, lossless schema compaction, Poka-Yoke refusal pointers, answer token bounds, and tool-log locations.\n\nAnchor: \"docs/features.md\"",
+      "note": "MCP tool server read-only versus mutating trust boundaries, role-scoped allowlists, fail-closed bindings, lossless schema compaction, Poka-Yoke refusal pointers, answer token bounds, and tool-log locations.",
       "targets": [
         {
           "anchor": {
-            "blob": "c119ed994abe20f14d7f4bcc2d54b4c64899fe85",
-            "content": "sha256:7cafc799ac0d64827025489727f248320d08fa779c79b96998986015d797a528",
+            "blob": "7d0147c5f1043bb128dab2526401d730fda3eeaa",
+            "content": "sha256:812654232a5bda0d5e3de009bb55acfe7d16444f9f1e9fcf4b3fb833c7298f8f",
             "locator": {
               "kind": "file"
             }

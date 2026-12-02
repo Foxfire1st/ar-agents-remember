@@ -576,7 +576,6 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:2
 - **Retained historical source account — superseded by the current route account:** The `knowledge_read` surface, reached through the per-page extras since MIK-R02. [63]
 - **Retained historical source account — superseded by the current route account:** The published-intent surface. Anchor: `read_published_intent` `_TREE_SCOPE` [64]
 - The leaf imports the single recomputation owner from leaf_completion: it computes and persists the worklist, names Git failures as git and turns other failures into an incomplete result; leaf_worklist can receive the gate's exact candidate trees. [65]
-- **Retained historical source account — superseded by the current route account:** The CLI subcommand. [66]
 - **Retained historical source account — superseded by the current route account:** The two readings of proofs. [67]
 - **Retained historical source account — superseded by the current route account:** The package template copy's proof guidance. [68]
 - **Retained historical source account — superseded by the current route account:** The command converts, validates before writing, and commits nothing. [70]
@@ -854,7 +853,6 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:2
 - `register_server_binding` writes per-PID binding/ancestry records under `runtime/server-bindings/`, `live_server_bindings` reclaims dead/recycled records, and `harness_root_pids` locates root harness PIDs via `/proc`. [426]
 - Eager-provider binding confirmation, single retry with fresh `agentId`, `skipToolServerWait` send, `open-held` re-confirmation, and receipt-apply helpers live in `role_launch_confirmation.py` and its launch callers; deferred held-seat reservation (`role_deferred_held.py`) and create-on-first-message opening (`role_held_opening.py`) defer host creation until first `role_message` and return the live `recipientAgentId` and `bindingConfirmation`. [427]
 - Opening brief identity self-check and Paseo plugin `IDENTITY MISMATCH:` turn-end interception forward the verbatim mismatch line directly to the parent without waking the seat. [428]
-- The family-complete internal leaf selection accepts path and family seeds. The mounted reader's public leaf reply projects naming rows from the selection. [45]
 - Public closeout payload delegates the current task-bound request. [165]
 
 
@@ -878,3 +876,6 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:2
 - The declared way maps to `mcp`, `mcp-seat` or `mcp-fallback` and gives `server_info` its `serving` field. [445]
 - Every `server_info` answer carries the `serving` field. [446]
 - Fallbacks and rejoined threads add one line each to `logs/seat-serving.jsonl`, which keeps its newest 500 lines. [447]
+
+- The family-complete internal leaf selection accepts path and family seeds. The mounted reader's public leaf reply projects naming rows from the selection. [45]
+- **Retained historical source account — superseded by the current route account:** The CLI subcommand. [66]

@@ -96,7 +96,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2cd08b0df546e110caf90172c6c0c51bbae392ea",
+            "blob": "f7dd8c9dd0d18aa36423cb7ded24ec751dd41c81",
             "content": "sha256:2fa53d75d1a4d6ef8e4c45600fb5f9678bb7206ba3b69dd24ee8963593f7ebfd",
             "locator": {
               "end": 244,
@@ -391,12 +391,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6d7207b62870c112ca4f25941c37846c0152a38a",
+            "blob": "2c230ccf2dc82aedc6b3f69565a512ebbb2be9a6",
             "content": "sha256:8912f9f67746b904bd5a452b7503ed165cd7c2e8ac09e8ead7b4c1a83286919b",
             "locator": {
-              "end": 126,
+              "end": 155,
               "kind": "line_range",
-              "start": 102
+              "start": 131
             },
             "path": "mcp/src/agents_remember/application/knowledge_worklist/linkage.py"
           },

@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "cdf90e2dcf1740f5d915c212e7b629f58e366b8f",
-        "content": "sha256:a0749f08e37e7b29c93a83795436fb4707fd206a1df5266b7cbb7467b287591e",
+        "blob": "24ae253c2a38abf05c0d305d1b67a72ed974e207",
+        "content": "sha256:e9e50d6aaf33c3de6dffab1c4c8f0c1c5c4455667a5e350a6851faeb56e521db",
         "locator": {
           "kind": "symbol",
           "name": "git_rename_inference"
@@ -18,6 +18,24 @@
       },
       "rationale": "Passes the options to the rename detection over the two code trees.",
       "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "24ae253c2a38abf05c0d305d1b67a72ed974e207",
+        "content": "sha256:e9e50d6aaf33c3de6dffab1c4c8f0c1c5c4455667a5e350a6851faeb56e521db",
+        "locator": {
+          "kind": "symbol",
+          "name": "git_rename_inference"
+        }
+      },
+      "id": "RLZ-GH6P1S",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "fea-r04-curation-bundle",
+        "leaf": "261130-FEA-L4"
+      },
+      "rationale": "Accepts optional object_inputs so scratch-captured dirty worktrees are probed for renames through Git alternates without writing loose objects.",
+      "role": "support"
     }
   ],
   "references": {
@@ -26,7 +44,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cdf90e2dcf1740f5d915c212e7b629f58e366b8f",
+            "blob": "24ae253c2a38abf05c0d305d1b67a72ed974e207",
             "content": "sha256:5ec5aa8ad368632859e81573ef7b4f05cbcabf51a67eeb333fa2896dad6deb7f",
             "locator": {
               "kind": "symbol",
@@ -42,7 +60,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cdf90e2dcf1740f5d915c212e7b629f58e366b8f",
+            "blob": "24ae253c2a38abf05c0d305d1b67a72ed974e207",
             "content": "sha256:b8ff625360852394cfb2683045a386d054f709a63bb01bfa0c1841f134d0bb75",
             "locator": {
               "kind": "symbol",
@@ -54,15 +72,14 @@
       ]
     },
     "27": {
-      "note": "`git_rename_inference` implements the retained boundary described above.",
+      "note": "`git_rename_inference` implements the retained boundary described above.\n\nAnchor: `git_rename_inference`",
       "targets": [
         {
           "anchor": {
-            "blob": "cdf90e2dcf1740f5d915c212e7b629f58e366b8f",
-            "content": "sha256:a0749f08e37e7b29c93a83795436fb4707fd206a1df5266b7cbb7467b287591e",
+            "blob": "24ae253c2a38abf05c0d305d1b67a72ed974e207",
+            "content": "sha256:7a4e9317c8176e68b060d2368e00b6988326cfe6fb8cd63fccc1efab95bb9e12",
             "locator": {
-              "kind": "symbol",
-              "name": "git_rename_inference"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -70,15 +87,14 @@
       ]
     },
     "28": {
-      "note": "**The module's own statement of the two-tree measurement, the labelled value, and the rule that a rename is never proof that an invariant moved.**",
+      "note": "**The module's own statement of the two-tree measurement, the labelled value, and the rule that a rename is never proof that an invariant moved.**\n\nAnchor: `git_rename_inference`",
       "targets": [
         {
           "anchor": {
-            "blob": "cdf90e2dcf1740f5d915c212e7b629f58e366b8f",
-            "content": "sha256:a0749f08e37e7b29c93a83795436fb4707fd206a1df5266b7cbb7467b287591e",
+            "blob": "24ae253c2a38abf05c0d305d1b67a72ed974e207",
+            "content": "sha256:7a4e9317c8176e68b060d2368e00b6988326cfe6fb8cd63fccc1efab95bb9e12",
             "locator": {
-              "kind": "symbol",
-              "name": "git_rename_inference"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -90,7 +106,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cdf90e2dcf1740f5d915c212e7b629f58e366b8f",
+            "blob": "24ae253c2a38abf05c0d305d1b67a72ed974e207",
             "content": "sha256:b278472e1ffa4c08cc12872e753bfceb01645c2e47fc356f56180dbbcb9aa330",
             "locator": {
               "kind": "symbol",
@@ -106,7 +122,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cdf90e2dcf1740f5d915c212e7b629f58e366b8f",
+            "blob": "24ae253c2a38abf05c0d305d1b67a72ed974e207",
             "content": "sha256:16e822ceb1fbb10cfb10371634e079bbfba6e407e7f51e85266205133a46444a",
             "locator": {
               "kind": "symbol",
@@ -122,7 +138,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cdf90e2dcf1740f5d915c212e7b629f58e366b8f",
+            "blob": "24ae253c2a38abf05c0d305d1b67a72ed974e207",
             "content": "sha256:d7e7af91c170e42c930a589eefc3e581686a3a06f25f3e0bcc4d306670ee5fa0",
             "locator": {
               "kind": "symbol",
@@ -138,7 +154,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cdf90e2dcf1740f5d915c212e7b629f58e366b8f",
+            "blob": "24ae253c2a38abf05c0d305d1b67a72ed974e207",
             "content": "sha256:89781080a86ce4137d5b6d2cb9304d7c81916fc099143631e0af5abe90375611",
             "locator": {
               "kind": "symbol",
@@ -154,7 +170,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cdf90e2dcf1740f5d915c212e7b629f58e366b8f",
+            "blob": "24ae253c2a38abf05c0d305d1b67a72ed974e207",
             "content": "sha256:f15585de5194f0a9a850c2ec81842b6210f6e1c064247d429cc9bf7e65e8023e",
             "locator": {
               "kind": "symbol",
@@ -170,7 +186,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cdf90e2dcf1740f5d915c212e7b629f58e366b8f",
+            "blob": "24ae253c2a38abf05c0d305d1b67a72ed974e207",
             "content": "sha256:4e8818f35142541a1f85c7e80cd6c0e412109f69dfa88a8a6fb63e21a95788c3",
             "locator": {
               "kind": "symbol",
@@ -186,7 +202,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cdf90e2dcf1740f5d915c212e7b629f58e366b8f",
+            "blob": "24ae253c2a38abf05c0d305d1b67a72ed974e207",
             "content": "sha256:5ec5aa8ad368632859e81573ef7b4f05cbcabf51a67eeb333fa2896dad6deb7f",
             "locator": {
               "kind": "symbol",
@@ -202,7 +218,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cdf90e2dcf1740f5d915c212e7b629f58e366b8f",
+            "blob": "24ae253c2a38abf05c0d305d1b67a72ed974e207",
             "content": "sha256:b8ff625360852394cfb2683045a386d054f709a63bb01bfa0c1841f134d0bb75",
             "locator": {
               "kind": "symbol",
@@ -218,7 +234,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cdf90e2dcf1740f5d915c212e7b629f58e366b8f",
+            "blob": "24ae253c2a38abf05c0d305d1b67a72ed974e207",
             "content": "sha256:0d957117c538ebbfbf3330892183ceaaf575ffdc20e48cabd0436f440610c2ca",
             "locator": {
               "kind": "symbol",
@@ -234,7 +250,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cdf90e2dcf1740f5d915c212e7b629f58e366b8f",
+            "blob": "24ae253c2a38abf05c0d305d1b67a72ed974e207",
             "content": "sha256:8f324ddbb47ba32233599c7709770d012ac4d9d762dfcec03616945697730926",
             "locator": {
               "end": 6,
@@ -263,12 +279,12 @@
       ]
     },
     "40": {
-      "note": "The Git runner the measurement goes through.\n\nAnchor: `run_git`",
+      "note": "The Git runner the measurement goes through.",
       "targets": [
         {
           "anchor": {
-            "blob": "cdf90e2dcf1740f5d915c212e7b629f58e366b8f",
-            "content": "sha256:68509850bc09349a610a11d22cfb67056d9d999ad4c91b0f45e2722dfa70eacf",
+            "blob": "24ae253c2a38abf05c0d305d1b67a72ed974e207",
+            "content": "sha256:47d660cb66c69d83f3657832dc3fcf8e85bf9585511bd5a1568442ded197826c",
             "locator": {
               "end": 23,
               "kind": "line_range",

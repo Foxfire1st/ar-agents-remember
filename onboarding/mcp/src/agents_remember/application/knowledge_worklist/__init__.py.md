@@ -141,7 +141,6 @@ No configured live documentation source was available for this pass.
 
 - The re-exported public names. [12]
 
-- The run entry point it re-exports (since MIK-R09 a Git call that fails or times out makes the run `incomplete` naming `git`). [13]
 
 
 - On a memo miss the mandatory gate computes its exact candidate worklist through leaf_worklist. An unsuccessful Git read reports the git input. [14]
@@ -153,3 +152,5 @@ No configured live documentation source was available for this pass.
 No meaningful cross-repo references found: the module only re-exports its own package.
 
 No cross-repo boundary is crossed by this file.
+
+- The run entry point it re-exports (since MIK-R09 a Git call that fails or times out makes the run `incomplete` naming `git`). [13]

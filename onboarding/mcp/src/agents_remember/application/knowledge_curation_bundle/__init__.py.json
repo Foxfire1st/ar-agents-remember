@@ -1,0 +1,23 @@
+{
+  "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/__init__.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "The package re-exports the shared curation-bundle schema, builder, renderer, and route surface in `__all__`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5fa2454a8a5211a575fd84d56f784a55ff9e74e3",
+            "content": "sha256:ec35dd5d778f04342ad7beab0cc59901c32e7c529fb25cc824c3df159f29bafe",
+            "locator": {
+              "kind": "symbol",
+              "name": "__all__"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

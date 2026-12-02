@@ -243,10 +243,4 @@ No meaningful cross-repo references found.
 
 - The Reviewer marks review `done` via `task_doc(set_step)` only after the last round passes. [32]
 
-
-
-
-
-
-
 - The role directs opening available saved briefs before its source work. Compact rows can give applicable card status and a brief pointer with saved freshness. Fuller replies can include rule text. `knowledge_read` retrieves text-bearing views (`impact`, `search`, `records`, and `dependent`) paired with the code tree. [36]

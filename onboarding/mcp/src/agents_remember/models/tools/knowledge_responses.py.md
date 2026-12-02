@@ -210,7 +210,6 @@ No meaningful cross-repo references found.
 - The read model declares view and page plus optional memory-tree, proof, currentness, family and route fields. [13]
 - The read model declares view and page plus optional memory-tree, proof, currentness, family and route fields. [14]
 - The read model declares view and page plus optional memory-tree, proof, currentness, family and route fields. [17]
-- The read builder returns the reader-owned payload and read extras. [28]
 - The read model declares view and page plus optional memory-tree, proof, currentness, family and route fields. [34]
 - The optional `proofs` field on the read response sits beside `currentness`, `page`, `threshold`, `families`, and `routeChain`. [44]
 - The optional `currentness` field on the read response sits after `proofs` beside `page`, `threshold`, `families`, and `routeChain`. [45]
@@ -219,3 +218,5 @@ No meaningful cross-repo references found.
 - The read model declares completeness and continuation beside its memory-tree and index fields. [48]
 - Current candidate source supports the operative account; historical sections grant no current tool or execution acceptance. [54]
 - `KnowledgeWriteResponse` declares bounded problems, violations, notes, written, and removed lists alongside total counts (`violationCount`, `writtenCount`, `removedCount`), truncation flags, and the full report location. [55]
+
+- The read builder returns the reader-owned payload and read extras. [28]

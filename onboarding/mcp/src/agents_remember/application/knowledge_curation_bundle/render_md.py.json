@@ -1,0 +1,101 @@
+{
+  "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/render_md.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "6917ae8a69c515980ad0595a3b54416e8a83a6e8",
+        "content": "sha256:10dddbafa920817111182c9bb848b3b98cf5799b5c6a71f4f841161406a67e9c",
+        "locator": {
+          "kind": "symbol",
+          "name": "render_curation_bundle_markdown"
+        }
+      },
+      "id": "RLZ-6YXR6C",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "fea-r04-curation-bundle",
+        "leaf": "261130-FEA-L4"
+      },
+      "rationale": "Renders the deterministic Markdown companion with grouped obligations (identical clusters, uncovered, no_invariant, delete-only, unique-match moves, linked, remaining) and catalog appendix.",
+      "role": "presentation"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`render_curation_bundle_markdown` composes the header, summary table, grouped sections, and catalog appendix deterministically.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6917ae8a69c515980ad0595a3b54416e8a83a6e8",
+            "content": "sha256:10dddbafa920817111182c9bb848b3b98cf5799b5c6a71f4f841161406a67e9c",
+            "locator": {
+              "kind": "symbol",
+              "name": "render_curation_bundle_markdown"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`_grouped` routes `identicalGroupId` clusters ahead of singleton uncovered items and splits unique-match moved invariants from remaining linked items.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6917ae8a69c515980ad0595a3b54416e8a83a6e8",
+            "content": "sha256:51f2b19a7dba5e3056bfbb4ae8235324ab1acbed2486be0c94c226e049b36d4c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_grouped"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`_clusters` and `_moved_section` render identical-change clusters and unique-match moved invariants in deterministic order.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6917ae8a69c515980ad0595a3b54416e8a83a6e8",
+            "content": "sha256:4d0a860223c9a8f081386f75b709090b4d7669a912e4b094590779c1eb0466a0",
+            "locator": {
+              "kind": "symbol",
+              "name": "_clusters"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "6917ae8a69c515980ad0595a3b54416e8a83a6e8",
+            "content": "sha256:6211c560052b958e21fa74978e175336083293563fd55e0e2b2e28f0964aafe4",
+            "locator": {
+              "kind": "symbol",
+              "name": "_moved_section"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "`_hunk_block` reads `hunkSubject` or `subject` so linked and unexplained hunks both render their canonical subject.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "6917ae8a69c515980ad0595a3b54416e8a83a6e8",
+            "content": "sha256:80e2ede6ca13389dc166a4b85e1f5d1dd3c5a0797ab42821e971c1bc29e91e6a",
+            "locator": {
+              "kind": "symbol",
+              "name": "_hunk_block"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

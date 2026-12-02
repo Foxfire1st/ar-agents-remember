@@ -541,7 +541,7 @@
       ]
     },
     "3": {
-      "note": "The production observation the comparison's probe delegates to: two code trees addressed by object id and never by `HEAD`, reported as changed paths or as an observation this run could not make, and read by the review's own inventory too.\n\nAnchor: `git_tree_difference_probe` `tree_difference_observation` `source_tree_side`",
+      "note": "The production observation the comparison's probe delegates to: two code trees addressed by object id and never by `HEAD`, reported as changed paths or as an observation this run could not make, and read by the review's own inventory too.",
       "targets": [
         {
           "anchor": {
@@ -555,8 +555,8 @@
         },
         {
           "anchor": {
-            "blob": "d6843e1bf6a3ef5ef5b553a0ce18ee32f62ead1a",
-            "content": "sha256:567b5b2dc9dc02214743dc6ac9556bf82171e7d979ed3e824177aa0eaf431ce9",
+            "blob": "bf2f0a0f021bfc6b0516e2d32b6b9108de007f93",
+            "content": "sha256:55ab469e7f6f190ed2af380ea538c533fc25e152651672debfaeeaf24a3df9b2",
             "locator": {
               "kind": "file"
             },

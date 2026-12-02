@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "94f115b3692a1d775ccb4c815b452961df1606b9",
-    "commit": "2a7ee4d8a89ae6015421b5995d00a97fc8d7de66",
+    "codeTree": "22c1eee3f4abb43c540e718fbbb088d47a46e02a",
+    "commit": "6ac80c9f59ef296e6385a8fe49dcd5addace9c87",
     "role": "curator",
-    "statement": "docs/concepts.md holds at the L14 candidate: its Seat server, Forwarder and Thread entries match the forwarder's join-or-start order, the 30-second idle end, one seat server per serving build and the fallback at most 15 seconds after a forwarder's start.",
-    "task": "261112-BUG-L14",
+    "statement": "Updated docs/concepts.md line 463 at candidate tree 22c1eee3 to list all 12 knowledge_read views including curation_bundle; ### Held lines 715-721 remain untouched and DFR-WEWTMQ is re-deferred onto the candidate blob per Manager ruling (2026-12-02).",
+    "task": "261130-FEA-L4",
     "uncommitted": true
   },
   "deferrals": [
@@ -12,13 +12,13 @@
       "condition": {
         "file": "docs/concepts.md"
       },
-      "createdAt": "2026-12-01T01:39:06.251814Z",
-      "createdByLeaf": "261112-BUG-L14",
-      "fileBlob": "47e6c9d6a41cc0a7245aabc15e52d504562d95ae",
-      "id": "DFR-WEWTMQ",
+      "createdAt": "2026-12-02T16:55:10.267822Z",
+      "createdByLeaf": "261130-FEA-L4",
+      "fileBlob": "26384a35d805a28ee555f8156c738ee682611391",
+      "id": "DFR-XEE2X5",
       "owner": "261112-BUG",
       "passage": "docs/concepts.md ### Held lines 715-721: the held Option C wording still says the role agent 'exists in the host'.",
-      "reason": "BUG-R14@v2 changes this document for the per-seat tool server only and leaves the deferred passage unedited, so the deferral is re-deferred onto the final candidate's blob without lifting, condition and owner unchanged (Manager ruling for 261112-BUG-L14, 2026-11-30); the passage's line numbers are corrected to the final candidate."
+      "reason": "FEA-R04@v1 changes docs/concepts.md line 463 for the 12 knowledge_read views (adding curation_bundle) only and leaves the deferred ### Held passage (lines 715-721) unedited, so DFR-WEWTMQ is re-deferred onto candidate blob 26384a35d805a28ee555f8156c738ee682611391 without lifting, condition and owner unchanged (Manager ruling for 261130-FEA-L4, 2026-12-02, message 20261202T162755Z_manager-a3603970_to_curator-6c4fb40d.md)."
     }
   ],
   "document": "docs/concepts.md",
@@ -31,16 +31,16 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 43,
+  "revision": 44,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "a78c5cbc4186f45b1736dc3dc2b431b1df996348",
+      "blob": "14db55321eb23b546b23e668f79ba74553650fb1",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     },
     {
-      "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
+      "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/primitives/runtime_config.py"
     },
@@ -190,7 +190,7 @@
       "path": "mcp/src/agents_remember/kernel/harnesses.py"
     },
     {
-      "blob": "ecd1e409ff24a3f0cb1d8385a08193d0bcb1cfab",
+      "blob": "5bb31ecafb0c8f7416b18b423f5c9981faf7d2ac",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/_agentic_settings_core.py"
     },
@@ -200,12 +200,12 @@
       "path": "mcp/src/agents_remember/kernel/primitives/gate_policy.py"
     },
     {
-      "blob": "f6d8ba4a5d9aef47b779c83d06493e8f96e8eabb",
+      "blob": "ac1c9da34301ee364f372f2d0ff332a5201cbc8b",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/primitives/control_vocabulary.py"
     },
     {
-      "blob": "0f06668f2c9a22f3921a749b5d11880fdbdf3118",
+      "blob": "e496667bc8c44cc62fe612d6ec8962b452bb0545",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/tool_answer_log.py"
     },
@@ -235,17 +235,17 @@
       "path": "mcp/src/agents_remember/cli/paseo_runtime.py"
     },
     {
-      "blob": "e46f280c0ee70f5f2fdce299c6493e9280827c3a",
+      "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
     },
     {
-      "blob": "8a2e7bdd5741cfa0145d123c23599a5f9074ca14",
+      "blob": "b03f9a3ef9ff1aaf61924a49f634d0322abb1411",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_role_tools.py"
     },
     {
-      "blob": "9125b43d7f08f23eb26bcfe0b5cf989ea3592615",
+      "blob": "e551a012cf52c6e0d40aec9fd3069d59a6c345ef",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_first_run.py"
     },
@@ -280,7 +280,7 @@
       "path": "mcp/src/agents_remember/serving/paseo/paseo_daemon.py"
     },
     {
-      "blob": "c4e5e32f70f7671f6d19a149f38772b186940c56",
+      "blob": "bbd484fddec2ec6555ae41cc438b6d3963ccd70d",
       "kind": "file",
       "path": "mcp/src/agents_remember/serving/paseo/paseo_daemon_config.py"
     },
@@ -310,17 +310,17 @@
       "path": "mcp/src/agents_remember/worktrees/integration/lifecycle/lifecycle_enclosure_terminal.py"
     },
     {
-      "blob": "a9cc8c3ab3b6876b11c29e76c95d88f208033efa",
+      "blob": "3e098f1e9e95953b8dfe75c57cff317130ba0dc1",
       "kind": "file",
       "path": "mcp/src/agents_remember/canvas/kit.py"
     },
     {
-      "blob": "a5ef51116eced20249c8e763ec01115b9e6e5d76",
+      "blob": "756809fa6581141c3d179f337cd0216784bbb7a7",
       "kind": "file",
       "path": "mcp/src/agents_remember/canvas/explainer_paths.py"
     },
     {
-      "blob": "ed247cdb9c51911cd9ceef881176719bb4a4a7a5",
+      "blob": "26d7f7d719e8fdc5a6eb94be2fb0d69fbb0ab2c3",
       "kind": "file",
       "path": "mcp/src/agents_remember/canvas/explainer_service.py"
     },
@@ -390,7 +390,7 @@
       "path": "mcp/src/agents_remember/models/tools/tool_answer.py"
     },
     {
-      "blob": "44965514704f09508b78c29839ced880346b1479",
+      "blob": "59f0950adc498d8c2077e66ba64365d719ee4a21",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/tool_response.py"
     },
@@ -410,7 +410,7 @@
       "path": "mcp/src/agents_remember/certification/models.py"
     },
     {
-      "blob": "f00422a28439082d2b7c652601a8e24931781fc8",
+      "blob": "c28ec6cc17b1c60a2aded513c48504f69f91e11e",
       "kind": "file",
       "path": "mcp/src/agents_remember/certification/repository_profiles/models.py"
     },
@@ -453,7 +453,7 @@
     },
     {
       "anchor": {
-        "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
+        "blob": "624533d5e0f037c18aa1a6e81f22fd4e0044c31b",
         "content": "sha256:f399b92836a8c99c6001040ff99ac8146c3f7cf6d7eb4526c5996a6ffc97159a",
         "locator": {
           "kind": "symbol",
@@ -465,7 +465,7 @@
     },
     {
       "anchor": {
-        "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
+        "blob": "624533d5e0f037c18aa1a6e81f22fd4e0044c31b",
         "content": "sha256:bc5079ebff54878518d0de262728685e89d6d820723ee8478daa47377d0c274a",
         "locator": {
           "kind": "symbol",
@@ -482,7 +482,7 @@
     },
     {
       "anchor": {
-        "blob": "49d7e9ab88cdae44baf2b4aec5b5eb7850110c2c",
+        "blob": "1c30aea13e0415dfc2b45df665c9ac64149e1b76",
         "content": "sha256:bf0a4d22030f487d0430719370535a0a1d9b7be7ef9010e43c123be3b2f0f1ca",
         "locator": {
           "kind": "symbol",
@@ -651,7 +651,7 @@
     },
     {
       "anchor": {
-        "blob": "e46f280c0ee70f5f2fdce299c6493e9280827c3a",
+        "blob": "77d684c32800b9347c9e4090a02fbdeadd82f140",
         "content": "sha256:21f0800be2a7997db8296707a004b040b28dba444cb781207687a04bf3ee2259",
         "locator": {
           "kind": "symbol",
@@ -664,14 +664,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-01T04:46:27+01:00",
+    "at": "2026-12-02T17:55:08+01:00",
     "by": "agent",
     "effort": "high",
-    "harness": "claude",
-    "leaf": "261112-BUG-L14",
-    "model": "claude-opus-5-5",
+    "harness": "antigravity-acp",
+    "leaf": "261130-FEA-L4",
+    "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
-    "task": "261112-BUG"
+    "seat": "e7a94c15-3b62-4e8d-9f04-2d51a8c3b719",
+    "task": "261130-FEA"
   }
 }

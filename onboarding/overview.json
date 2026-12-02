@@ -165,12 +165,12 @@
         },
         {
           "anchor": {
-            "blob": "2c39cab20d4cd29defc1d2c9909c2aa8316c5208",
+            "blob": "5526dc0e62c9a29026f9ad3f9b96a9cba7fde297",
             "content": "sha256:e9c68c85d51f15af539883120fb1aa0e851df4b37046d63398a13c77df8c9b45",
             "locator": {
-              "end": 514,
+              "end": 556,
               "kind": "line_range",
-              "start": 495
+              "start": 537
             },
             "path": "mcp/src/agents_remember/application/knowledge_worklist/compute.py"
           },
@@ -1574,7 +1574,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c58db04ddb2ba5adce25d268a056af21e550bebd",
+            "blob": "c21a13ae60c8bc015fb2798135674dccb5f8c83b",
             "content": "sha256:0f4e00a1f99299f38bec9dc8bc2b9f58d765476cdef61c0d9e74481ff3a07093",
             "locator": {
               "end": 102,
@@ -1666,8 +1666,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "71ca380365c0ed10a0ccced3fec298fedcdd99d6",
-            "content": "sha256:ce19af296cf36e7cae5a26a43d0112cc59b4129e48a6dffe4f654463f1155286",
+            "blob": "1c67c9636ce33ef2d2f6bc87673866cf0c5fe66d",
+            "content": "sha256:c180087742463fc14222b10c73878ee46f3e03e9d159c0f31ae202811040937d",
             "locator": {
               "kind": "file"
             },
@@ -1886,7 +1886,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c58db04ddb2ba5adce25d268a056af21e550bebd",
+            "blob": "c21a13ae60c8bc015fb2798135674dccb5f8c83b",
             "content": "sha256:0f4e00a1f99299f38bec9dc8bc2b9f58d765476cdef61c0d9e74481ff3a07093",
             "locator": {
               "end": 102,
@@ -4936,7 +4936,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c41e6ccfaebe3f648ce14e8e4ffcfaef153fa139",
+            "blob": "33e13f7757d19696532a2aafbb6e0d4e5126f9ec",
             "content": "sha256:1556b38430b0b91643d0aca13936052e01cf50233bcb7f447833531577dd9011",
             "locator": {
               "end": 15,
@@ -4949,7 +4949,7 @@
         },
         {
           "anchor": {
-            "blob": "c41e6ccfaebe3f648ce14e8e4ffcfaef153fa139",
+            "blob": "33e13f7757d19696532a2aafbb6e0d4e5126f9ec",
             "content": "sha256:c50f9e867d6d8ecfd6d01aba46170a274d11249ebb6817911173b74efc6ebea7",
             "locator": {
               "end": 5111,
@@ -4962,7 +4962,7 @@
         },
         {
           "anchor": {
-            "blob": "c41e6ccfaebe3f648ce14e8e4ffcfaef153fa139",
+            "blob": "33e13f7757d19696532a2aafbb6e0d4e5126f9ec",
             "content": "sha256:64d7c18f32e28d717e83fb4725458739aa602cf372efabe5206861527a152c6e",
             "locator": {
               "end": 5398,
@@ -4975,7 +4975,7 @@
         },
         {
           "anchor": {
-            "blob": "c41e6ccfaebe3f648ce14e8e4ffcfaef153fa139",
+            "blob": "33e13f7757d19696532a2aafbb6e0d4e5126f9ec",
             "content": "sha256:b2be9a0963c3d515736b3fa6c6d0f7787c9991de763d98e82c80b1f1cae1bf90",
             "locator": {
               "end": 6178,
@@ -4988,12 +4988,12 @@
         },
         {
           "anchor": {
-            "blob": "c41e6ccfaebe3f648ce14e8e4ffcfaef153fa139",
-            "content": "sha256:531cba438baced6f576d1c078575e88ec277f51be6b3ffedec9d38989adf8e70",
+            "blob": "33e13f7757d19696532a2aafbb6e0d4e5126f9ec",
+            "content": "sha256:db2f6ed3c367200849216f93f2d788e77309542e9bcf7fc6da1eebf4d0fe51b4",
             "locator": {
-              "end": 6286,
+              "end": 6274,
               "kind": "line_range",
-              "start": 6186
+              "start": 6165
             },
             "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
           },
@@ -5335,7 +5335,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c58db04ddb2ba5adce25d268a056af21e550bebd",
+            "blob": "c21a13ae60c8bc015fb2798135674dccb5f8c83b",
             "content": "sha256:0f4e00a1f99299f38bec9dc8bc2b9f58d765476cdef61c0d9e74481ff3a07093",
             "locator": {
               "end": 102,

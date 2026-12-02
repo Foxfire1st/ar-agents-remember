@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "47e6c9d6a41cc0a7245aabc15e52d504562d95ae",
+        "blob": "26384a35d805a28ee555f8156c738ee682611391",
         "content": "sha256:300474691b7260131f6c019a5988045bc68fee8bc0552531fc64b0dfed20c2a2",
         "locator": {
           "end": 469,
@@ -22,7 +22,7 @@
     },
     {
       "anchor": {
-        "blob": "47e6c9d6a41cc0a7245aabc15e52d504562d95ae",
+        "blob": "26384a35d805a28ee555f8156c738ee682611391",
         "content": "sha256:2db133bc80fbbbe64238d764eb8b5fe39627e9b12ec714f523b1d5b4d1b7f33d",
         "locator": {
           "end": 253,
@@ -41,8 +41,8 @@
     },
     {
       "anchor": {
-        "blob": "47e6c9d6a41cc0a7245aabc15e52d504562d95ae",
-        "content": "sha256:7beec5dbf9747dc74e7c54001215ff927a2d2f2655c7767f40ab65e9b496ddf8",
+        "blob": "26384a35d805a28ee555f8156c738ee682611391",
+        "content": "sha256:5ef8cd8cc9974c66434651ab977b47b320cbed41bc97910252a3f3b0a86d2f98",
         "locator": {
           "kind": "file"
         }
@@ -59,12 +59,12 @@
   ],
   "references": {
     "1": {
-      "note": "The tool log entry names the daily file, the enclosure folder and the transcript root.\n\nAnchor: \"docs/concepts.md\"",
+      "note": "The tool log entry names the daily file, the enclosure folder and the transcript root.",
       "targets": [
         {
           "anchor": {
-            "blob": "47e6c9d6a41cc0a7245aabc15e52d504562d95ae",
-            "content": "sha256:7beec5dbf9747dc74e7c54001215ff927a2d2f2655c7767f40ab65e9b496ddf8",
+            "blob": "26384a35d805a28ee555f8156c738ee682611391",
+            "content": "sha256:5ef8cd8cc9974c66434651ab977b47b320cbed41bc97910252a3f3b0a86d2f98",
             "locator": {
               "kind": "file"
             }
@@ -74,12 +74,12 @@
       ]
     },
     "2": {
-      "note": "The entry names the raised and cancelled rows and their detail fields.\n\nAnchor: \"docs/concepts.md\"",
+      "note": "The entry names the raised and cancelled rows and their detail fields.",
       "targets": [
         {
           "anchor": {
-            "blob": "47e6c9d6a41cc0a7245aabc15e52d504562d95ae",
-            "content": "sha256:7beec5dbf9747dc74e7c54001215ff927a2d2f2655c7767f40ab65e9b496ddf8",
+            "blob": "26384a35d805a28ee555f8156c738ee682611391",
+            "content": "sha256:5ef8cd8cc9974c66434651ab977b47b320cbed41bc97910252a3f3b0a86d2f98",
             "locator": {
               "kind": "file"
             }

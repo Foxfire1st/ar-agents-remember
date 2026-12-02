@@ -27,7 +27,6 @@ not the active renewal or a new source measurement.
 ## Evidence
 
 
-- Generated measurements cover current capsules, declared details and the shared digest without individual item limits. [2]
 
 
 - Generated approved source sizes record the Manager brief at 1,560 words and its exact source SHA-256; current generated measurements include ordinary linked templates. [3]
@@ -46,3 +45,5 @@ not the active renewal or a new source measurement.
 
 
 - The generated size record holds the current curation capsule (423 Curator, 722 Manager) and judgment detail (355) measurements. [8]
+
+- Generated measurements cover current capsules, declared details and the shared digest without individual item limits. [2]

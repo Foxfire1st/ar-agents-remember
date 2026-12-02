@@ -8,7 +8,9 @@
 
 One worklist run. `compute_worklist(inputs)` takes the code trees B and C, the knowledge sides K_B and K_C,
 the maintenance-scope flag, the declared effects, the route coverage and the coordination root, and returns
-one `knowledge-worklist/v1` document. The run is a function of these inputs: equal inputs give equal items
+one `knowledge-worklist/v1` document. `compute_worklist_run(inputs)` returns `WorklistRun(document, hunks)`
+carrying per-hunk `LinkedHunk` intersections beside the identical worklist document so `application/knowledge_curation_bundle`
+reuses the single worklist run without recomputing hunks or changing `knowledge-worklist.json` bytes. The run is a function of these inputs: equal inputs give equal items
 and an equal digest. An input that cannot be read makes the document `incomplete`, naming the input, with
 no items.
 
@@ -217,22 +219,17 @@ is inferred from this source-only addition.
 - What one run reads. [34]
 
 - The one representation of unreadable input. [35]
-- The entry point and the three failures it turns into an incomplete document. [36]
-- The change inventory and the renames, each named when unavailable. [37]
 - Classification, knowledge changes, reached families and their members, once. [39]
 
 
-- A changed path's hunks with their linkage, or its file-level linkage. [40]
 
 
 
 
-- A hunk is linked by changed lines on their own side only. [41]
 
 
 
 
-- A non-text change is linked by a file-locator entry. [42]
 
 
 - A failed or timed-out Git call is the input named git. [43]
@@ -260,7 +257,6 @@ No configured live documentation source was available for this pass.
 - The run's inputs, with MIK-R10's route coverage and MIK-R14's coordination root last. [48]
 
 - The one representation of unreadable input. [49]
-- Inventory and renames; a partial inventory is incomplete, naming the paths. [50]
 
 - The document: the items of every step, one sort and the digest. 
 
@@ -270,7 +266,6 @@ No configured live documentation source was available for this pass.
 - The `touched_invariant` facts and identities. [55]
 
 
-- The `stale_invariant` item. [56]
 
 
 - The `reached_family` items and their member identities. [57]
@@ -281,19 +276,16 @@ No configured live documentation source was available for this pass.
 
 
 
-- A hunk links only through a side where it changes lines: a delete-only hunk only by a K_B range (L10 ruling Q2), an insertion-only hunk only by a K_C range (MIK-R09, the L10 N3 carry). [65]
 
 
 - A Git call that failed or timed out is `incomplete` naming `git` (MIK-R09). [66]
 - The insertion-only symmetry at the gate. [67]
 
 
-- Gate linkage, text and file level. [68]
 
 
 
 
-- The non-text predicate the gate and the lane share (MIK-L32). [69]
 
 
 - A body edit raises one invariant and its family and carries the rest of the file. [70]
@@ -317,29 +309,24 @@ No cross-repo boundary is crossed by this file.
 
 
 
-- Current orchestration includes link-target items, grouped-change facts and selective mechanical route context [38]
 
 
 
 
 
 
-- Planned reconciliation and the final combined-list marks, `planned_untouched`, sort and summary. [59]
 
 
 
 
-- Historical step 6 outline: route conditions of reached families and killed routes; current assembly also marks route items. [60]
 
 
 
 
-- Step 7: one linkage, marked unexplained items in the one sort, `changes` and `unexplained`. [62]
 
 
 
 
-- Step 8: the run's classifier bound once and reused; marked candidates join the one sort; the `reconsideration` key. [64]
 
 
 
@@ -358,14 +345,12 @@ These spans and input-card identities were independently rechecked after the sup
 
 
 
-- Current assembly includes removed-link-target items, equal-change groups and selected mechanical route context. [78]
 
 
 
 - Stale-entry facts preserve the optional unavailable recorded-blob reason. [79]
 
 
-- The extracted linkage owner keeps per-side changed-line intersection and file-locator nontext coverage. [80]
 
 
 - Retained persistent link targets surface removed route, path or symbol observations. [81]
@@ -374,24 +359,42 @@ These spans and input-card identities were independently rechecked after the sup
 
 
 
-- The orchestrator shares its actual classifier, exact pairing and candidate knowledge side with the active request-scoped classification owner before computing scope/linkage. [83]
 
 
 - The classification context clears classifier, candidate, pairing and path references on exit, including failures; no active context makes share_classifier inert. [84]
 
 
 
-- Step 7 in the docstring: the linkage marking, the delete-only rule and MIK-R10's items. Anchor: `_Run` [45]
 
 
 
 
-- The document: the items of every step, one sort and the digest. Anchor: `_Run` [51]
 
 
 
 
-- Step 8 in the docstring: MIK-R14's reconsideration candidates. Anchor: `_Run` [63]
 
 
 - Retired at the fifth freeze d59c3493: mcp/src/agents_remember/application/knowledge_worklist/route_context.py:71-117 - the region it cited is not in the file at the candidate and no re-point was possible; it was removed in commit 0b30d9358b6ef00be9af1bdeb6c22eb802bf8d1e; mcp/src/agents_remember/application/knowledge_worklist/route_context.py:70-116 - the region it cited is not in the file at the candidate and no re-point was possible; mcp/src/agents_remember/application/knowledge_worklist/compute.py::_Run - the bytes it recorded now occur 2 times in the file, so no single home can be named and it is not given to the likelier one. Retired means the anchor no longer stands, not that the cited subject was deleted.
+
+- The entry point and the three failures it turns into an incomplete document. [36]
+- The change inventory and the renames, each named when unavailable. [37]
+- Current orchestration includes link-target items, grouped-change facts and selective mechanical route context [38]
+- A changed path's hunks with their linkage, or its file-level linkage. [40]
+- A hunk is linked by changed lines on their own side only. [41]
+- A non-text change is linked by a file-locator entry. [42]
+- Step 7 in the docstring: the linkage marking, the delete-only rule and MIK-R10's items. Anchor: `_Run` [45]
+- Inventory and renames; a partial inventory is incomplete, naming the paths. [50]
+- The document: the items of every step, one sort and the digest. Anchor: `_Run` [51]
+- The `stale_invariant` item. [56]
+- Planned reconciliation and the final combined-list marks, `planned_untouched`, sort and summary. [59]
+- Historical step 6 outline: route conditions of reached families and killed routes; current assembly also marks route items. [60]
+- Step 7: one linkage, marked unexplained items in the one sort, `changes` and `unexplained`. [62]
+- Step 8 in the docstring: MIK-R14's reconsideration candidates. Anchor: `_Run` [63]
+- Step 8: the run's classifier bound once and reused; marked candidates join the one sort; the `reconsideration` key. [64]
+- A hunk links only through a side where it changes lines: a delete-only hunk only by a K_B range (L10 ruling Q2), an insertion-only hunk only by a K_C range (MIK-R09, the L10 N3 carry). [65]
+- Gate linkage, text and file level. [68]
+- The non-text predicate the gate and the lane share (MIK-L32). [69]
+- Current assembly includes removed-link-target items, equal-change groups and selected mechanical route context. [78]
+- The extracted linkage owner keeps per-side changed-line intersection and file-locator nontext coverage. [80]
+- The orchestrator shares its actual classifier, exact pairing and candidate knowledge side with the active request-scoped classification owner before computing scope/linkage. [83]

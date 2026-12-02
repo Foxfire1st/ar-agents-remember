@@ -464,7 +464,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "71ca380365c0ed10a0ccced3fec298fedcdd99d6",
+            "blob": "1c67c9636ce33ef2d2f6bc87673866cf0c5fe66d",
             "content": "sha256:f11e58ea821e6720184e3bb473453cd052de565f5578e75c717551dc7820a53a",
             "locator": {
               "end": 49,
@@ -2788,7 +2788,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2c39cab20d4cd29defc1d2c9909c2aa8316c5208",
+            "blob": "5526dc0e62c9a29026f9ad3f9b96a9cba7fde297",
             "content": "sha256:34251018de14885c370fffa99211c45c8c2ae9ce35251ab3eb6329fbbe5fb9ed",
             "locator": {
               "end": 32,
@@ -3142,12 +3142,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6d7207b62870c112ca4f25941c37846c0152a38a",
+            "blob": "2c230ccf2dc82aedc6b3f69565a512ebbb2be9a6",
             "content": "sha256:8912f9f67746b904bd5a452b7503ed165cd7c2e8ac09e8ead7b4c1a83286919b",
             "locator": {
-              "end": 126,
+              "end": 155,
               "kind": "line_range",
-              "start": 102
+              "start": 131
             },
             "path": "mcp/src/agents_remember/application/knowledge_worklist/linkage.py"
           },
@@ -6544,8 +6544,8 @@
         },
         {
           "anchor": {
-            "blob": "393c46a26ed9736d6b9fc66db9d80b3779c83f31",
-            "content": "sha256:ce7d8e863fb647350fa5ec745355b5674d131481a535e41689dccb0a690353b3",
+            "blob": "816e7969be98ba9bc751e28528ce8ce99cb48a00",
+            "content": "sha256:d697535a3c6ae8fc8e5b4f1302f9cde4820eaec1fc0b7b9b14d5b735b6e25a8c",
             "locator": {
               "kind": "file"
             },
@@ -6606,7 +6606,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2c39cab20d4cd29defc1d2c9909c2aa8316c5208",
+            "blob": "5526dc0e62c9a29026f9ad3f9b96a9cba7fde297",
             "content": "sha256:819d4ad74e6b71226fe3f393197fc02580e6a65b1b529af46a6679bf8904538b",
             "locator": {
               "kind": "symbol",
@@ -6923,7 +6923,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "393c46a26ed9736d6b9fc66db9d80b3779c83f31",
+            "blob": "816e7969be98ba9bc751e28528ce8ce99cb48a00",
             "content": "sha256:7fffdcb7bb12a477931fce751c44f0d545603e6735db5c1c9686e85f414e6491",
             "locator": {
               "kind": "symbol",
@@ -6956,7 +6956,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "79d594f19005ef10e2e3c9dd04a5e9553b687305",
+            "blob": "286123554d30644e94c3765490512c8a701fd5ed",
             "content": "sha256:ce681f4fd09d0de71efa95ae304fc495f8970483ed933c442157bd847e9e83a4",
             "locator": {
               "end": 201,
@@ -6983,15 +6983,14 @@
       ]
     },
     "66": {
-      "note": "**Retained historical source account — superseded by the current route account:** The CLI subcommand.\n\nAnchor: `leaf_worklist`",
+      "note": "**Retained historical source account — superseded by the current route account:** The CLI subcommand.\n\nAnchor: `run`",
       "targets": [
         {
           "anchor": {
-            "blob": "5d99232060bf4011483e80360016059bed9fa89a",
-            "content": "sha256:31905fd59298b90ebac1ff5f191f3073edd98d7138327751a3f6e7e367c477c0",
+            "blob": "3a2b1906f327d96434b20f6dcb13a485f45068c2",
+            "content": "sha256:0838bc70534e6e0b6df410b883db075dc6fd3b5858fef92f8cab350fcb559dcf",
             "locator": {
-              "kind": "symbol",
-              "name": "run"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/cli/knowledge_worklist.py"
           },

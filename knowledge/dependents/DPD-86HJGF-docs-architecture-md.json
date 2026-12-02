@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "acc5f98311c4f60d3f7a116c0d5455b6b56a8d6a",
-    "commit": "1c534bfcaa02b3e347d05f03e1ad98219196cef2",
+    "codeTree": "22c1eee3f4abb43c540e718fbbb088d47a46e02a",
+    "commit": "6ac80c9f59ef296e6385a8fe49dcd5addace9c87",
     "role": "curator",
-    "statement": "Audited docs/architecture.md at 3.2.0 candidate tree acc5f983 and re-pointed its RoleRegistryActivityReader link to paseo_role_registry.py: package structure, seat server, schema compaction, dashboard, host, settings files, coordination/memory layouts, knowledge_read 11 views, AR_LANGUAGE_CACHE grammar downloads, and read-write boundaries remain accurate.",
-    "task": "261125-DEP-L32",
+    "statement": "Updated docs/architecture.md at candidate tree 22c1eee3 to list all 12 knowledge_read views including curation_bundle while keeping package structure, seat server, schema compaction, dashboard, host, and read-write boundaries accurate.",
+    "task": "261130-FEA-L4",
     "uncommitted": true
   },
   "document": "docs/architecture.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 39,
+  "revision": 40,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -386,14 +386,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-01T17:36:58+01:00",
+    "at": "2026-12-02T17:46:23+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261125-DEP-L32",
+    "leaf": "261130-FEA-L4",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "9a8b7c6d-1234-4e5f-8a9b-120117110004",
-    "task": "261125-DEP"
+    "seat": "e7a94c15-3b62-4e8d-9f04-2d51a8c3b719",
+    "task": "261130-FEA"
   }
 }

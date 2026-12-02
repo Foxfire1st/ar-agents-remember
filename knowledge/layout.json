@@ -336,6 +336,10 @@
     "file:mcp/src/agents_remember/application/file_briefs/render_brief.py": [
       "knowledge/dependents/DPD-T00S78-docs-guides-onboard-existing-repo-md.json"
     ],
+    "file:mcp/src/agents_remember/application/knowledge_curation_bundle/view.py": [
+      "knowledge/dependents/DPD-TXRND9-docs-reference-knowledge-system-md.json",
+      "knowledge/dependents/DPD-X6G7K3-leaf-memory-tools-scope.json"
+    ],
     "file:mcp/src/agents_remember/application/knowledge_currentness/state.py": [
       "knowledge/dependents/DPD-EG5TYT-docs-features-md.json"
     ],
@@ -750,6 +754,9 @@
     ],
     "file:mcp/src/agents_remember/cli/knowledge_validate.py": [
       "knowledge/dependents/DPD-GRXQW5-docs-reference-drift-c02-md.json"
+    ],
+    "file:mcp/src/agents_remember/cli/knowledge_worklist.py": [
+      "knowledge/dependents/DPD-TXRND9-docs-reference-knowledge-system-md.json"
     ],
     "file:mcp/src/agents_remember/cli/paseo_bridge.mjs": [
       "knowledge/dependents/DPD-GHEXS9-docs-install-hermes-md.json",
