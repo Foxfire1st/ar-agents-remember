@@ -1,0 +1,1266 @@
+{
+  "closed": true,
+  "leaf": "261130-FEA-L5",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-02T23:36:06+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261130-FEA-L5",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "c5e91a40-2f8d-4b73-8a61-3c9e5d204b17",
+      "task": "261130-FEA"
+    },
+    "reviewer": {
+      "at": "2026-12-02T23:36:06+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261130-FEA-L5",
+      "model": "gemini-4-neon-high",
+      "role": "reviewer",
+      "seat": "d4f6a721-9b3e-4c85-a1d0-7e83c2b59416",
+      "task": "261130-FEA"
+    },
+    "round": 1,
+    "tree": "89b565f5bd3b33efb8ae6cfcf061c2ebbe871d9f",
+    "verdictRef": "notes/reports/reviewer/d4f6a721-9b3e-4c85-a1d0-7e83c2b59416/261130-FEA-L5-memory-review-r1-verdict.md"
+  },
+  "rows": [
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-1GV3NP",
+      "items": [
+        "sha256:f30646fbaa1616ed57d461521f122875289623cd67612d0c7cfed5991a10f296"
+      ],
+      "reason": "Extracts _actionable_anchor_lines helper formatting expanded anchor bullets with base->candidate spans (supporting _anchor_lines under INV-4JD2MT).",
+      "subject": "hunk:sha256:f30646fbaa1616ed57d461521f122875289623cd67612d0c7cfed5991a10f296"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "39c41c29aee31fc98a1056f2e462242a9c458dc4",
+            "content": "sha256:d762b682601e0683411ff6dada939e884ca08b32ac78c395d34c269fed1dfa34",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "f7dd8c9dd0d18aa36423cb7ded24ec751dd41c81",
+            "content": "sha256:00fecc8b36a666a4193d68b994fc0d6d1826734906fe2642e0a8f6d29f28988c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BJ41EY"
+        },
+        {
+          "after": {
+            "blob": "0c8fce316c08fcc1ebd7e6d195ee591e43870a8d",
+            "content": "sha256:5da9a1e3921d066adb969754b7eb772e63d886830b86b7be2edd0dffac7e3c15",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "91251246fa4d5d7bce3077ee188caeb9e33c907a",
+            "content": "sha256:ffc7224bbde888dd3e12e013dbd5aad1554f92841447ab4b1e1265437fe51efd",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-H44S0N"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-3Y5T3F",
+      "items": [
+        "sha256:ac2a17c12a9c9597858e4efd725590d3be55fe741970cdd70a43839e6799fb3c"
+      ],
+      "reason": "Outside scratch root tests test_outside_scratch_root.py and test_worktree_start_preview.py remain registered unchanged in both test catalogs; re-anchored RLZ-BJ41EY and RLZ-H44S0N.",
+      "revision": 1,
+      "subject": "INV-T8672G"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "39c41c29aee31fc98a1056f2e462242a9c458dc4",
+            "content": "sha256:d762b682601e0683411ff6dada939e884ca08b32ac78c395d34c269fed1dfa34",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "f7dd8c9dd0d18aa36423cb7ded24ec751dd41c81",
+            "content": "sha256:00fecc8b36a666a4193d68b994fc0d6d1826734906fe2642e0a8f6d29f28988c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-XQXYDT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-439WP3",
+      "items": [
+        "sha256:7b50d27fd749f45bf0923b68e26a9f0d6e19d95d7f337e1de5ad516e06ca7ef4"
+      ],
+      "reason": "test-evidence-lanes.toml lists only test modules existing on candidate tree ffc2ac51 (including new mcp/tests/test_knowledge_curation_bundle_markdown.py, verified by evidence_lifecycle PASS); re-anchored RLZ-XQXYDT.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-46BJ62",
+      "items": [
+        "sha256:7925e1d5c28ee67e4289ae91c54537d9b916bd350debbea0a59ba9bfcb49a709"
+      ],
+      "reason": "Delegates each record in _remaining_section to _file_block or _unexplained_block; internal presentation plumbing.",
+      "subject": "hunk:sha256:7925e1d5c28ee67e4289ae91c54537d9b916bd350debbea0a59ba9bfcb49a709"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-4QKR9G",
+      "items": [
+        "sha256:195d3c1a5babdeeea2c0d02b2d19358fbc780fff767e38704b5f88cf66cab6f2"
+      ],
+      "reason": "Starts _inline_invariant_prose helper formatting title, statement, applicability, conditions, and exclusions from invariantCatalog (INV-4JD2MT).",
+      "subject": "hunk:sha256:195d3c1a5babdeeea2c0d02b2d19358fbc780fff767e38704b5f88cf66cab6f2"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-6333TD",
+      "items": [
+        "sha256:17794883bb84f1a510f367f2cce3ebecc2b153048369ea57f143c711db2ee71f"
+      ],
+      "reason": "Reviewed mcp/tests/overview.md against the added unit-regression module test_knowledge_curation_bundle_markdown.py and catalog updates; suite-level overview prose remains accurate and stale/shifted anchors were refreshed.",
+      "sources": [
+        {
+          "blob": "0c8fce316c08fcc1ebd7e6d195ee591e43870a8d",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        },
+        {
+          "blob": "39c41c29aee31fc98a1056f2e462242a9c458dc4",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        },
+        {
+          "blob": "849f3852ba8a8d81dd71dbaf6efb5f86d038b480",
+          "path": "mcp/tests/test_knowledge_curation_bundle.py"
+        },
+        {
+          "blob": "1370d06356fb3ffba72886e010a6573058fea834",
+          "path": "mcp/tests/test_knowledge_curation_bundle_markdown.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-6A8D2V",
+      "items": [
+        "sha256:71c296fcb3373c9de77277256f17462a9290588da02ee6e06ebb5c16833e01ca"
+      ],
+      "reason": "Retains the Remaining unexplained hunks and non-text changes section heading in _remaining_section (INV-4JD2MT).",
+      "subject": "hunk:sha256:71c296fcb3373c9de77277256f17462a9290588da02ee6e06ebb5c16833e01ca"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-6CPQWP",
+      "items": [
+        "sha256:813305c4227a46c66450e82fa6669f6873e7a1372ee23e5d29f9036cb490c91e"
+      ],
+      "reason": "Delete-only removal of pre-refactor trailing block lines in _unexplained_block; remaining unexplained rendering is governed by INV-4JD2MT.",
+      "subject": "hunk:sha256:813305c4227a46c66450e82fa6669f6873e7a1372ee23e5d29f9036cb490c91e"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-6V5EWT",
+      "items": [
+        "sha256:c56f544f53e79bcc1ffceb9c5fc7a7ba3ac4b5dfc2d02fcd1c790f97b8c7484f"
+      ],
+      "reason": "Calls _clamp_markdown_diff inside _hunk_block and emits the clamp marker immediately after the closing diff fence (INV-4JD2MT).",
+      "subject": "hunk:sha256:c56f544f53e79bcc1ffceb9c5fc7a7ba3ac4b5dfc2d02fcd1c790f97b8c7484f"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "39c41c29aee31fc98a1056f2e462242a9c458dc4",
+            "content": "sha256:d762b682601e0683411ff6dada939e884ca08b32ac78c395d34c269fed1dfa34",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "f7dd8c9dd0d18aa36423cb7ded24ec751dd41c81",
+            "content": "sha256:00fecc8b36a666a4193d68b994fc0d6d1826734906fe2642e0a8f6d29f28988c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BNMQ79"
+        },
+        {
+          "after": {
+            "blob": "0c8fce316c08fcc1ebd7e6d195ee591e43870a8d",
+            "content": "sha256:5da9a1e3921d066adb969754b7eb772e63d886830b86b7be2edd0dffac7e3c15",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "91251246fa4d5d7bce3077ee188caeb9e33c907a",
+            "content": "sha256:ffc7224bbde888dd3e12e013dbd5aad1554f92841447ab4b1e1265437fe51efd",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-GEMVNE"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-7E9BTX",
+      "items": [
+        "sha256:1fbcd491a79c6c0e7462d929f41748e17d94c8d36aefc58597338ebc4daa54cb"
+      ],
+      "reason": "Silent turn-end notification tests test_provider_limit_hold.py and test_held_delivery_tick_cost.py remain registered unchanged in both test catalogs (only test_knowledge_curation_bundle_markdown.py was added); re-anchored RLZ-BNMQ79 and RLZ-GEMVNE.",
+      "revision": 12,
+      "subject": "INV-1ZKP4R"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-7ZAY91",
+      "items": [
+        "sha256:d7dd97e443b053967460271ae1adf1669fab33359c4404f633e4b8f6b25638d6"
+      ],
+      "reason": "Refactors _summary variable binding into a names tuple without altering summary table output.",
+      "subject": "hunk:sha256:d7dd97e443b053967460271ae1adf1669fab33359c4404f633e4b8f6b25638d6"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-8CDYMN",
+      "items": [
+        "sha256:8275f2555784ec4942e23a2677c7404d24ae212d59cd950d3dd15fb8a6b91479"
+      ],
+      "reason": "Replaces separate bucket list variables in _grouped with a buckets dict delegating to _unexplained_bucket; internal refactoring.",
+      "subject": "hunk:sha256:8275f2555784ec4942e23a2677c7404d24ae212d59cd950d3dd15fb8a6b91479"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-98XEJX",
+      "items": [
+        "sha256:3130487ff7dc25b2f7fa5f9c9d8a91b56b704a040e773ae3e08028284c142d0c"
+      ],
+      "reason": "Delegates _lines span formatting to _span_pair; local helper cleanup.",
+      "subject": "hunk:sha256:3130487ff7dc25b2f7fa5f9c9d8a91b56b704a040e773ae3e08028284c142d0c"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-AK0K7Y",
+      "items": [
+        "sha256:dccf67a51ed673d0916230646eb6014346f730b7a236e69644daabbab7eaa065"
+      ],
+      "reason": "Updates the module docstring of render_md.py to describe inline prose and the lossy-Markdown / lossless-JSON reading companion governed by INV-4JD2MT.",
+      "subject": "hunk:sha256:dccf67a51ed673d0916230646eb6014346f730b7a236e69644daabbab7eaa065"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-AKEBX3",
+      "items": [
+        "sha256:390cab7d23087ff0e4951541754253ed6f59fe0cdca7692685db73539433e91e"
+      ],
+      "reason": "Extracts _cluster_block (1 representative diff retaining all member IDs/subjects) and compacts _moved_section without diff fences; presentation helpers governed by INV-4JD2MT on render_curation_bundle_markdown and _is_pure_unique_match.",
+      "subject": "hunk:sha256:390cab7d23087ff0e4951541754253ed6f59fe0cdca7692685db73539433e91e"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-1PBH5A",
+          "revision": 1
+        },
+        {
+          "id": "INV-3ZXAD9",
+          "revision": 1
+        },
+        {
+          "id": "INV-4R5HAZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-HD8CC1",
+          "revision": 1
+        },
+        {
+          "id": "INV-HE32N8",
+          "revision": 1
+        },
+        {
+          "id": "INV-HPD40B",
+          "revision": 1
+        },
+        {
+          "id": "INV-J4MDWS",
+          "revision": 1
+        },
+        {
+          "id": "INV-SAK9RR",
+          "revision": 1
+        },
+        {
+          "id": "INV-VETCYM",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-AMHVMX",
+      "items": [
+        "sha256:0559dc92a09175fcefe5c9bfdeb75d5ce166219564c04136ada6ce0899da132e"
+      ],
+      "reason": "Examined all 9 members after disjoint curation_bundle prose edit in docs/reference/mcp-tools.md touched INV-3ZXAD9's whole-file anchor; the Consolidator role and memory-only consolidation pass lifecycle guarantee is unchanged.",
+      "revision": 1,
+      "subject": "FAM-7ZPFMC"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-BAACS0",
+      "items": [
+        "sha256:52cfa601ab699adaba0895026beaec339c569f3d0f3ef89eede8475baa70623c"
+      ],
+      "reason": "Tightens _records type guard to reject str/bytes sequences; defensive helper cleanup.",
+      "subject": "hunk:sha256:52cfa601ab699adaba0895026beaec339c569f3d0f3ef89eede8475baa70623c"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-C0RE0J",
+      "items": [
+        "sha256:715feed5f6113fa379908ff41b32a6fd203e551330ae485c197f08c5f94533c0"
+      ],
+      "reason": "Updated Purpose, Code Commentary, Relationships, and Evidence citations for the compact self-contained Markdown reading aid (inline prose, [<status>] badges, _is_pure_unique_match, render-order [Hk] dedup, passive anchor and mechanical section compaction, 4 KiB whole-line clamping, and full ID/subject retention).",
+      "sources": [
+        {
+          "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
+          "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/render_md.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_curation_bundle/render_md.py"
+    },
+    {
+      "because": [
+        {
+          "id": "FEA-R05",
+          "packet": "FEA-R05-v1-compact-curation-bundle-markdown-and-status",
+          "task": {
+            "path": "261130_small-features",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-C2K777",
+      "items": [
+        "sha256:d884164a1f39bf1cf06ee33ac9349838de4e9346b23a29fec192f3e01eb0e70e"
+      ],
+      "reason": "Verified docs/reference/knowledge-system.md at tree ffc2ac51 still does not name agents-remember memory-briefs; weakness remains open with its file anchor refreshed.",
+      "revision": 7,
+      "subject": "WKN-97CD8S"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-C5N192",
+      "items": [
+        "sha256:8b285d72442b6bbf38364ab982c020ddd210e21a118fbebfeb0a0e161aa092a7"
+      ],
+      "reason": "Adds small pure formatting helpers (_sorted_ids, _sorted_subjects, _backtick_list, _format_span, _format_span_list, _span_pair, _inline_text, _mapping) in render_md.py.",
+      "subject": "hunk:sha256:8b285d72442b6bbf38364ab982c020ddd210e21a118fbebfeb0a0e161aa092a7"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "0c8fce316c08fcc1ebd7e6d195ee591e43870a8d",
+            "content": "sha256:5da9a1e3921d066adb969754b7eb772e63d886830b86b7be2edd0dffac7e3c15",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "91251246fa4d5d7bce3077ee188caeb9e33c907a",
+            "content": "sha256:ffc7224bbde888dd3e12e013dbd5aad1554f92841447ab4b1e1265437fe51efd",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-8RHQED"
+        },
+        {
+          "after": {
+            "blob": "39c41c29aee31fc98a1056f2e462242a9c458dc4",
+            "content": "sha256:d762b682601e0683411ff6dada939e884ca08b32ac78c395d34c269fed1dfa34",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "f7dd8c9dd0d18aa36423cb7ded24ec751dd41c81",
+            "content": "sha256:00fecc8b36a666a4193d68b994fc0d6d1826734906fe2642e0a8f6d29f28988c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-MC12B0"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-C6VSM9",
+      "items": [
+        "sha256:f623c01494094eb2933c37010384abfab8a423fb9bc3f4533d582b64fa06a855"
+      ],
+      "reason": "Both evidence catalogs retain exact current unique registrations and passed evidence_lifecycle (128 governed artifacts) after registering test_knowledge_curation_bundle_markdown.py; re-anchored RLZ-8RHQED and RLZ-MC12B0.",
+      "revision": 3,
+      "subject": "INV-H1BCMX"
+    },
+    {
+      "because": [
+        {
+          "id": "FEA-R05",
+          "packet": "FEA-R05-v1-compact-curation-bundle-markdown-and-status",
+          "task": {
+            "path": "261130_small-features",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-CFZ2AM",
+      "items": [
+        "sha256:8f3663fd50ec34a708dd8a8ac6003338f41e022e20e655f184c141f1dca45afe"
+      ],
+      "reason": "Confirmed docs/reference/mcp-tools.md at candidate tree ffc2ac51 with updated curation_bundle candidate-first status and 4 KiB-clamped Markdown description and linked builder.py and render_md.py in stands_on.",
+      "revision": 46,
+      "subject": "DPD-X6G7K3"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "166fc64c8b23f923a2df3480a8e43f8a717f7c05",
+            "content": "sha256:b64982c4739c0b82d8e720336b9d0da9390cee4e9d17e4c83608ffc7804cc4be",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "before": {
+            "blob": "c21a13ae60c8bc015fb2798135674dccb5f8c83b",
+            "content": "sha256:9ee22df36d144edfa3d3fa4c20468ca48249e0ec060271a29b3893b13dbeff4a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "id": "RLZ-C1M5FZ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-CQB54K",
+      "items": [
+        "sha256:235f50a0ec29cba52d40093b94b2253ac1dbae463c922bd311b86108be34c87c"
+      ],
+      "reason": "9-role, 10-operation, and consolidation-surface prose in docs/reference/mcp-tools.md is unchanged (only curation_bundle lines 300-310 changed); re-anchored RLZ-C1M5FZ.",
+      "revision": 1,
+      "subject": "INV-3ZXAD9"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "166fc64c8b23f923a2df3480a8e43f8a717f7c05",
+            "content": "sha256:b64982c4739c0b82d8e720336b9d0da9390cee4e9d17e4c83608ffc7804cc4be",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "before": {
+            "blob": "c21a13ae60c8bc015fb2798135674dccb5f8c83b",
+            "content": "sha256:9ee22df36d144edfa3d3fa4c20468ca48249e0ec060271a29b3893b13dbeff4a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "id": "RLZ-7YMNE5"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-D6DBSH",
+      "items": [
+        "sha256:e46eea8bb19f74a684b7fb2d073cddfa90a82dc6f258355914200c39a55e083b"
+      ],
+      "reason": "Provider-limit recheck, window-scoped suppression, and early-release prose in docs/reference/mcp-tools.md is unchanged (only curation_bundle lines 300-310 changed); re-anchored RLZ-7YMNE5.",
+      "revision": 2,
+      "subject": "INV-6ZZXV3"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ETVDAR",
+      "items": [
+        "sha256:6118e9814050ed6b5b3503affea2079206675193dcdc969514cbb2eb4c94c3b8"
+      ],
+      "reason": "Returns list literal directly in _unexplained_block; formatting cleanup.",
+      "subject": "hunk:sha256:6118e9814050ed6b5b3503affea2079206675193dcdc969514cbb2eb4c94c3b8"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-F9XGEM",
+      "items": [
+        "sha256:94f625627379e8fe6b7473a1e4895870f02bd0f6278e31d826858e559d78385a",
+        "sha256:c9263cfed3defba0be84fcf951a12626c8bef679e8eb3f0093d8e21cbc4c66ab",
+        "sha256:ce0dcae9c9d33ee0a434fd1ad332e1dccb8ab2710e4d1e74cb4da785161ba77b",
+        "sha256:d2bb37a23141dc999a884038099d34574b5452c7f3063472a40aa9390e1b7195",
+        "sha256:fe8f435dbf04c96738bcb7a23889655f34d71be1df095617f0a8871aef25bff3"
+      ],
+      "reason": "Updated Code Commentary, Relationships, and Evidence to cover the new end-to-end catalog lifecycle status, inline prose, and Markdown-only 4 KiB clamping tests and cross-reference test_knowledge_curation_bundle_markdown.py.",
+      "sources": [
+        {
+          "blob": "849f3852ba8a8d81dd71dbaf6efb5f86d038b480",
+          "path": "mcp/tests/test_knowledge_curation_bundle.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_curation_bundle.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-GCPQW2",
+      "items": [
+        "sha256:33855234921295eaab9139f49c8e379fd458710dbebf20d578e6ef1fc4d1fe78"
+      ],
+      "reason": "Adds invariant_catalog parameter to internal _grouped dispatcher so inline invariant prose reaches moved and linked sections (governed by INV-4JD2MT).",
+      "subject": "hunk:sha256:33855234921295eaab9139f49c8e379fd458710dbebf20d578e6ef1fc4d1fe78"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-HPF30M",
+      "items": [
+        "sha256:013510202dd8c35203252444d5db085932f2e5742cb5a26e7b585928b090d524"
+      ],
+      "reason": "Adds invariant_catalog and registry parameters to internal _linked_section dispatcher (INV-4JD2MT).",
+      "subject": "hunk:sha256:013510202dd8c35203252444d5db085932f2e5742cb5a26e7b585928b090d524"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-HSTXMW",
+      "items": [
+        "sha256:a75e1b9347d0adf219e92ab9a413a4340274f5e80403a2e873310324fe07748e"
+      ],
+      "reason": "Updated the curation_bundle summary in application/overview.md to reflect candidate-first catalog lifecycle status on lossless JSON and the compact 4 KiB-clamped Markdown reading companion.",
+      "sources": [
+        {
+          "blob": "995647ce5b4f20c0d89a6012bf205094748524ef",
+          "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/builder.py"
+        },
+        {
+          "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
+          "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/render_md.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-J0NB0X",
+      "items": [
+        "sha256:25859b20a32d3fb7d9ebec88ceb65fe17fdb30d0814ee555e0696ad8c3386414"
+      ],
+      "reason": "Authored new test file card and Evidence citations for the 4 pure-unit compact curation_bundle Markdown rendering tests.",
+      "sources": [
+        {
+          "blob": "1370d06356fb3ffba72886e010a6573058fea834",
+          "path": "mcp/tests/test_knowledge_curation_bundle_markdown.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_knowledge_curation_bundle_markdown.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-JQP9DD",
+      "items": [
+        "sha256:fb858f2f26d8172b15e1eed0836a8d62aaaff0748ff764f070dc5435788edb6f"
+      ],
+      "reason": "Formats actionable anchor line prefix inside _actionable_anchor_lines; presentation helper supporting _anchor_lines (INV-4JD2MT).",
+      "subject": "hunk:sha256:fb858f2f26d8172b15e1eed0836a8d62aaaff0748ff764f070dc5435788edb6f"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-N9DDFR",
+      "items": [
+        "sha256:3329663466cfad893ab5c5a64b9184025a6601d4989289f80c92eea66d75f624"
+      ],
+      "reason": "Delegates remaining unexplained hunk block to _hunk_block so 4 KiB Markdown preview clamping applies uniformly (INV-4JD2MT).",
+      "subject": "hunk:sha256:3329663466cfad893ab5c5a64b9184025a6601d4989289f80c92eea66d75f624"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-2KVT5S",
+          "revision": 1
+        },
+        {
+          "id": "INV-2PVK9H",
+          "revision": 1
+        },
+        {
+          "id": "INV-41J2Q6",
+          "revision": 1
+        },
+        {
+          "id": "INV-6ZZXV3",
+          "revision": 2
+        },
+        {
+          "id": "INV-795NRN",
+          "revision": 2
+        },
+        {
+          "id": "INV-ESZKHN",
+          "revision": 1
+        },
+        {
+          "id": "INV-JDZG62",
+          "revision": 1
+        },
+        {
+          "id": "INV-KM9V3K",
+          "revision": 1
+        },
+        {
+          "id": "INV-SDEXYK",
+          "revision": 1
+        },
+        {
+          "id": "INV-VEGPXX",
+          "revision": 1
+        },
+        {
+          "id": "INV-XN49FH",
+          "revision": 1
+        },
+        {
+          "id": "INV-YEQENJ",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-NCNM7M",
+      "items": [
+        "sha256:ed0d776840c4b8f2629d92eb69ca318cc1f3354b465b09e8f8562ce94040d0e3"
+      ],
+      "reason": "Examined all 12 members after disjoint curation_bundle prose edit in docs/reference/mcp-tools.md touched INV-6ZZXV3's whole-file anchor; the early limit-reset and window-scoped suppression guarantee is unchanged.",
+      "revision": 2,
+      "subject": "FAM-FD58VB"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-P1R72E",
+      "items": [
+        "sha256:79727d467092817e9c874ba3f048ed9b64bfaa05ac58d692fdc8d62409c03e13"
+      ],
+      "reason": "Extracts _item_heading_and_prose helper emitting heading, [<status>] badge, worklistItemId, inline prose, and planning status (INV-4JD2MT).",
+      "subject": "hunk:sha256:79727d467092817e9c874ba3f048ed9b64bfaa05ac58d692fdc8d62409c03e13"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-P3G8XH",
+      "items": [
+        "sha256:dadd3a2728d231e2552d23a50cec69eb32d60b5dc27e43c1ee7753382017aa96"
+      ],
+      "reason": "Extracts pure _unexplained_bucket helper and expression return in _summary to keep cyclomatic complexity low; bucket precedence is governed by INV-4JD2MT on render_curation_bundle_markdown.",
+      "subject": "hunk:sha256:dadd3a2728d231e2552d23a50cec69eb32d60b5dc27e43c1ee7753382017aa96"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-PZTS7J",
+      "items": [
+        "sha256:db1c9899def5ddf50bf27ce8ddf6de76ce48dec776ad1b25b244c3c9db47ec12"
+      ],
+      "reason": "Wires _is_pure_unique_match, _PrintedHunkRegistry, and compact section renderers inside _grouped; orchestration plumbing governed by INV-4JD2MT.",
+      "subject": "hunk:sha256:db1c9899def5ddf50bf27ce8ddf6de76ce48dec776ad1b25b244c3c9db47ec12"
+    },
+    {
+      "because": [
+        {
+          "id": "FEA-R05",
+          "packet": "FEA-R05-v1-compact-curation-bundle-markdown-and-status",
+          "task": {
+            "path": "261130_small-features",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-QRDYQB",
+      "items": [
+        "sha256:a011a40ee9606711e828323c0970145c1fd4a0e93e1e59be01b9692063d185c4"
+      ],
+      "reason": "Confirmed docs/reference/knowledge-system.md at candidate tree ffc2ac51 with updated curation_bundle lossless-JSON / compact-Markdown description and linked builder.py and render_md.py in stands_on.",
+      "revision": 26,
+      "subject": "DPD-TXRND9"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-SJVR7C",
+      "items": [
+        "sha256:b6301c306b798d7421f81ae2b302a7a20cbd7ed7b1eab8b27eb6eceffcd062d3"
+      ],
+      "reason": "Imports record_status from models/knowledge_files/records.py in builder.py; import plumbing supporting INV-4JD2MT realized on _invariant_catalog and _family_catalog.",
+      "subject": "hunk:sha256:b6301c306b798d7421f81ae2b302a7a20cbd7ed7b1eab8b27eb6eceffcd062d3"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-T1GEQG",
+      "items": [
+        "sha256:e4507e590fe33e07d2fc75449b05e81ad0dac971456eb1ef6b10e1e56ae4b6fa"
+      ],
+      "reason": "Delete-only removal of the pre-FEA-R05 raw per-hunk loop in render_md.py replaced by _render_linked_hunks (realizing INV-4JD2MT).",
+      "subject": "hunk:sha256:e4507e590fe33e07d2fc75449b05e81ad0dac971456eb1ef6b10e1e56ae4b6fa"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-V4T37F",
+      "items": [
+        "sha256:84f2dde1f7b2a0600626aa9f2a0e64e121bf036db50851bad0199ff009390789"
+      ],
+      "reason": "Delete-only removal of raw diff rendering inside _moved_section; compact moved-invariant lines are governed by INV-4JD2MT on _is_pure_unique_match and render_curation_bundle_markdown.",
+      "subject": "hunk:sha256:84f2dde1f7b2a0600626aa9f2a0e64e121bf036db50851bad0199ff009390789"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-WE3CYZ",
+      "items": [
+        "sha256:e6e9da9ffaa8d81bb05b06b7b53cb037d26a6ca79be339e72cb00091ce9feca9"
+      ],
+      "reason": "Adds optional tag and spans_label keyword arguments to _hunk_block supporting [Hk] headings and collapsed within-item spans (INV-4JD2MT).",
+      "subject": "hunk:sha256:e6e9da9ffaa8d81bb05b06b7b53cb037d26a6ca79be339e72cb00091ce9feca9"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c6caa3d9ce561d0f0029e4ae08ffae1675c950a5",
+            "content": "sha256:7bccad15a086f436e3aca654b46e979e7661591508b6e2246a487d3a1bf13aad",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/knowledge-system.md"
+          },
+          "before": {
+            "blob": "073916f6441ceeff31cde86015cb35b4f3dad9a5",
+            "content": "sha256:bc05d3a34eaf231fd7ebfd4005953feb366122d2cb36db40360c0f724b65cf76",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/knowledge-system.md"
+          },
+          "id": "RLZ-TV09XR"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-WP79R3",
+      "items": [
+        "sha256:3a9de1cd2862d156dc4ff33c40db72a523935dc6d454c45cdecf8a15e243797b"
+      ],
+      "reason": "Multi-language anchor, AR_LANGUAGE_CACHE, and override prose in docs/reference/knowledge-system.md is unchanged (only curation_bundle lines 440-445 changed); re-anchored RLZ-TV09XR.",
+      "revision": 1,
+      "subject": "INV-0H5MHX"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-WRVHNR",
+      "items": [
+        "sha256:585435a25ecc15ddb62bd3d7e2d7126231f598995c3f1844fcc6136c30551e51"
+      ],
+      "reason": "Delegates linked item rendering in _linked_section to _item_heading_and_prose, _anchor_lines, and _render_linked_hunks (INV-4JD2MT).",
+      "subject": "hunk:sha256:585435a25ecc15ddb62bd3d7e2d7126231f598995c3f1844fcc6136c30551e51"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-X7PR3W",
+      "items": [
+        "sha256:f70e4c2aaac48a5d21bd287b90996a2fac65491ffc579b67154170e5fdbf34b2"
+      ],
+      "reason": "Adds small _status_badge and _hunk_subject formatting helpers used across headings and catalog appendix (INV-4JD2MT).",
+      "subject": "hunk:sha256:f70e4c2aaac48a5d21bd287b90996a2fac65491ffc579b67154170e5fdbf34b2"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-X8T5M8",
+      "items": [
+        "sha256:1efcc45982664c23dcab04ce1d20a66f05bee915d06ce6c6345f8f6011b963a4"
+      ],
+      "reason": "Adds imports, __all__ export DEFAULT_MAX_MD_HUNK_BYTES = 4096, internal constants, and the private _PrintedHunk/_PrintedHunkRegistry helper supporting render-order [Hk] tagging in _render_linked_hunks (INV-4JD2MT).",
+      "subject": "hunk:sha256:1efcc45982664c23dcab04ce1d20a66f05bee915d06ce6c6345f8f6011b963a4"
+    },
+    {
+      "because": [
+        {
+          "id": "FEA-R05",
+          "packet": "FEA-R05-v1-compact-curation-bundle-markdown-and-status",
+          "task": {
+            "path": "261130_small-features",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-Y25F3V",
+      "items": [],
+      "reason": "Confirmed mcp/README.md at candidate tree ffc2ac51 after docs/reference/mcp-tools.md changed only curation_bundle detail; the 44-tool roster across eight groups plus four explainer tools, install steps, and CLI commands remain accurate.",
+      "revision": 43,
+      "subject": "DPD-Q4APMS"
+    },
+    {
+      "because": [
+        {
+          "id": "FEA-R05",
+          "packet": "FEA-R05-v1-compact-curation-bundle-markdown-and-status",
+          "task": {
+            "path": "261130_small-features",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "849f3852ba8a8d81dd71dbaf6efb5f86d038b480",
+            "content": "sha256:73905ab27535c60ea65f6e0b6d441b689ad8966d794a7ded6cb9d65b4a6baf9a",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_catalog_status_is_candidate_first_strips_legacy_words_and_renders_inline_prose"
+            },
+            "path": "mcp/tests/test_knowledge_curation_bundle.py"
+          },
+          "before": "absent",
+          "id": "PRF-5NSPS8"
+        },
+        {
+          "after": {
+            "blob": "1370d06356fb3ffba72886e010a6573058fea834",
+            "content": "sha256:a943d632307b8ee6737212db613941f39bbc9ff47e51c3538e46468b2d13fa7e",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_unexplained_sections_identifier_completeness_and_markdown_clamping"
+            },
+            "path": "mcp/tests/test_knowledge_curation_bundle_markdown.py"
+          },
+          "before": "absent",
+          "id": "PRF-EB58JE"
+        },
+        {
+          "after": {
+            "blob": "1370d06356fb3ffba72886e010a6573058fea834",
+            "content": "sha256:fa82b03f2244afd9cf738f27e71e88ad09d43ee035b29183c1cf5f7471cb87d8",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_pure_unique_match_classification_and_compact_moved_section"
+            },
+            "path": "mcp/tests/test_knowledge_curation_bundle_markdown.py"
+          },
+          "before": "absent",
+          "id": "PRF-FWWEMH"
+        },
+        {
+          "after": {
+            "blob": "849f3852ba8a8d81dd71dbaf6efb5f86d038b480",
+            "content": "sha256:1d4d786613febe1fb3725f809d03177e9d76a85f155d53c6d0be247c2d3b0326",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_giant_hunk_clamps_in_markdown_only_with_recomputable_digest"
+            },
+            "path": "mcp/tests/test_knowledge_curation_bundle.py"
+          },
+          "before": "absent",
+          "id": "PRF-J3ZAFJ"
+        },
+        {
+          "after": {
+            "blob": "1370d06356fb3ffba72886e010a6573058fea834",
+            "content": "sha256:46a9e5af665c21a62a989f2995bb30a5be9dd77aa682d111260e57eda1eb31e6",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_markdown_supports_generic_status_badges_legacy_bundles_and_incomplete_state"
+            },
+            "path": "mcp/tests/test_knowledge_curation_bundle_markdown.py"
+          },
+          "before": "absent",
+          "id": "PRF-P7D5K5"
+        },
+        {
+          "after": {
+            "blob": "1370d06356fb3ffba72886e010a6573058fea834",
+            "content": "sha256:032117bd26d26ad3aad8731cb48ccc844a49d4185268cfcd398a77505716d146",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_render_order_hunk_dedup_span_wording_and_passive_anchor_collapse"
+            },
+            "path": "mcp/tests/test_knowledge_curation_bundle_markdown.py"
+          },
+          "before": "absent",
+          "id": "PRF-XCP176"
+        },
+        {
+          "after": {
+            "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
+            "content": "sha256:2f38b8492dc37b2cc49133e6de43f06085aa63159f5ea7e7c7aacf615ca2d73b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_is_pure_unique_match"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/render_md.py"
+          },
+          "before": "absent",
+          "id": "RLZ-2BJWSG"
+        },
+        {
+          "after": {
+            "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
+            "content": "sha256:15057533ccf3a6efbe16ce2027a930c2e51bb7d5e6607d83c1641ac78bbf79a1",
+            "locator": {
+              "kind": "symbol",
+              "name": "_uncovered_section"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/render_md.py"
+          },
+          "before": "absent",
+          "id": "RLZ-310APC"
+        },
+        {
+          "after": {
+            "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
+            "content": "sha256:0d41e8add932a5f9c489145fe9aa490afeceb30553cf141dc554bdb6e0f6b68c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_render_linked_hunks"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/render_md.py"
+          },
+          "before": "absent",
+          "id": "RLZ-60JGJJ"
+        },
+        {
+          "after": {
+            "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
+            "content": "sha256:b2e126f4df36074aa7802fb3d7333e990be88432786b7eb9c4c80f53c113a574",
+            "locator": {
+              "kind": "symbol",
+              "name": "render_curation_bundle_markdown"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/render_md.py"
+          },
+          "before": {
+            "blob": "6917ae8a69c515980ad0595a3b54416e8a83a6e8",
+            "content": "sha256:10dddbafa920817111182c9bb848b3b98cf5799b5c6a71f4f841161406a67e9c",
+            "locator": {
+              "kind": "symbol",
+              "name": "render_curation_bundle_markdown"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/render_md.py"
+          },
+          "id": "RLZ-6YXR6C"
+        },
+        {
+          "after": {
+            "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
+            "content": "sha256:6440f26d2fbbe2ce97e74c282e22b15e957ad530ad9f4b98ee5a3c6cc7ef82dd",
+            "locator": {
+              "kind": "symbol",
+              "name": "_backref_line"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/render_md.py"
+          },
+          "before": "absent",
+          "id": "RLZ-B7XC88"
+        },
+        {
+          "after": {
+            "blob": "995647ce5b4f20c0d89a6012bf205094748524ef",
+            "content": "sha256:89eee95761e59a08e10291ea707cbddd72f1d3983c5c9c74f936c557a81b7abd",
+            "locator": {
+              "kind": "symbol",
+              "name": "_family_catalog"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/builder.py"
+          },
+          "before": "absent",
+          "id": "RLZ-EEM7P0"
+        },
+        {
+          "after": {
+            "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
+            "content": "sha256:241b6ff3b5b228c1407520abaf74ff1e256433ed8091944ae6610952ef7f628c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_clamp_markdown_diff"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/render_md.py"
+          },
+          "before": "absent",
+          "id": "RLZ-JX4CYD"
+        },
+        {
+          "after": {
+            "blob": "995647ce5b4f20c0d89a6012bf205094748524ef",
+            "content": "sha256:1efb714415524dc15ac37cc51a0dfd6eff0e05f947659f5ea3d086fd60b5d0c9",
+            "locator": {
+              "kind": "symbol",
+              "name": "_invariant_catalog"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/builder.py"
+          },
+          "before": "absent",
+          "id": "RLZ-MGWEGN"
+        },
+        {
+          "after": {
+            "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
+            "content": "sha256:1478db1c8e9b12f93e1314c4918cc2fae0e1a8f239444c980096b5964ae2abef",
+            "locator": {
+              "kind": "symbol",
+              "name": "_catalog_appendix"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/render_md.py"
+          },
+          "before": "absent",
+          "id": "RLZ-YZ4JKQ"
+        },
+        {
+          "after": {
+            "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
+            "content": "sha256:4aaed9c0ac05d19a73959cc45bf290026a7918b28e507e5777dbb3adbcc4879a",
+            "locator": {
+              "kind": "symbol",
+              "name": "_anchor_lines"
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/render_md.py"
+          },
+          "before": "absent",
+          "id": "RLZ-ZDW7WJ"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-Y7R2MV",
+      "items": [
+        "sha256:49a3f9aaf864c4c08eef11c6385d772abd0905fbd0a43175408d5d4eb5670a7f"
+      ],
+      "reason": "Extended INV-4JD2MT per FEA-R05@v1 (D1142) to record candidate-first additive canonical lifecycle status (record_status(record) or None) on invariantCatalog and familyCatalog in lossless JSON, and the deterministic 4 KiB-clamped self-contained lossy Markdown reading aid retaining every worklistItemId and hunkSubject/subject; re-anchored RLZ-6YXR6C and attached new catalog/renderer realizations and 6 test proofs. Evidence (fea-r05-inv-4jd2mt): role-reports/worker/b2d85e14-9f61-4c2a-8e30-6a4f1b9c5128/role-launch/261130-FEA-L5-worker-curator-handoff-r1.json (handoff-check: clean); role-reports/reviewer/d4f6a721-9b3e-4c85-a1d0-7e83c2b59416/261130-FEA-L5-code-review-r1-verdict.md (code PASS on tree ffc2ac51c399); role-reports/worker/b2d85e14-9f61-4c2a-8e30-6a4f1b9c5128/role-launch/261130-FEA-L5-final-checks-r1.md (110 passed, 101 subtests passed)",
+      "revision": 2,
+      "subject": "INV-4JD2MT"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-YXHP17",
+      "items": [
+        "sha256:5e65e674931338c426db9e6cb3db471143813089309a2cdf4bb6bbee9d1a3743"
+      ],
+      "reason": "Updated Code Commentary and Evidence to document candidate-first canonical lifecycle status via record_status(record) or None in _invariant_catalog and _family_catalog while preserving lossless ar-curation-bundle/v1 JSON.",
+      "sources": [
+        {
+          "blob": "995647ce5b4f20c0d89a6012bf205094748524ef",
+          "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/builder.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/knowledge_curation_bundle/builder.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-Z8XY3E",
+      "items": [
+        "sha256:24525506b5077231b959f58befd9a6c8e8199a2ce57c7e11076b7388e7149bb1"
+      ],
+      "reason": "Reviewed evidence-lifecycle.toml.md; adding test_knowledge_curation_bundle_markdown.py as an exact consumer on _user_settings_guard.py and portable Node package-lock.json keeps 19 contracts and 128 artifacts unchanged; stale and shifted anchors refreshed.",
+      "sources": [
+        {
+          "blob": "0c8fce316c08fcc1ebd7e6d195ee591e43870a8d",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/evidence-lifecycle.toml"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-ZAHVCR",
+      "items": [
+        "sha256:8e46b8920913a7ea3cedcc64753a6f2a7a9a138f7860d9ebcb29460bd4818a5c"
+      ],
+      "reason": "Reviewed test-evidence-lanes.toml.md; registering test_knowledge_curation_bundle_markdown.py once in unit-regression leaves the 7-lane catalog contract unchanged; stale and shifted anchors refreshed.",
+      "sources": [
+        {
+          "blob": "39c41c29aee31fc98a1056f2e462242a9c458dc4",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test-evidence-lanes.toml"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "166fc64c8b23f923a2df3480a8e43f8a717f7c05",
+            "content": "sha256:b64982c4739c0b82d8e720336b9d0da9390cee4e9d17e4c83608ffc7804cc4be",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "before": {
+            "blob": "c21a13ae60c8bc015fb2798135674dccb5f8c83b",
+            "content": "sha256:9ee22df36d144edfa3d3fa4c20468ca48249e0ec060271a29b3893b13dbeff4a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "id": "RLZ-J6887M"
+        },
+        {
+          "after": {
+            "blob": "c6caa3d9ce561d0f0029e4ae08ffae1675c950a5",
+            "content": "sha256:7bccad15a086f436e3aca654b46e979e7661591508b6e2246a487d3a1bf13aad",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/knowledge-system.md"
+          },
+          "before": {
+            "blob": "073916f6441ceeff31cde86015cb35b4f3dad9a5",
+            "content": "sha256:bc05d3a34eaf231fd7ebfd4005953feb366122d2cb36db40360c0f724b65cf76",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/knowledge-system.md"
+          },
+          "id": "RLZ-QTWS6Q"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-ZDDDYE",
+      "items": [
+        "sha256:a5ae1f94523dae98cf3d4647b4a46f63d7e47e2b3b59c47ffaab41335464b94f"
+      ],
+      "reason": "All twelve knowledge_read views (including curation_bundle) and text-bearing replies remain documented without contradiction across docs/reference/mcp-tools.md and docs/reference/knowledge-system.md; re-anchored RLZ-J6887M and RLZ-QTWS6Q.",
+      "revision": 2,
+      "subject": "INV-A3XH71"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:cc8a2be820ffab9b7f504c0d41d0b41c6ae1be5eef99a5348a48a019fd21d38a",
+      "record": "DPD-Q4APMS",
+      "revision": 43,
+      "writer": {
+        "at": "2026-12-02T23:17:22+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261130-FEA-L5",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "c5e91a40-2f8d-4b73-8a61-3c9e5d204b17",
+        "task": "261130-FEA"
+      }
+    },
+    {
+      "contentDigest": "sha256:4de87f1b4af54ef6adb73b35e72f16d969ea78b5ec83b5d8434da17b5366c59c",
+      "record": "DPD-TXRND9",
+      "revision": 26,
+      "writer": {
+        "at": "2026-12-02T23:17:22+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261130-FEA-L5",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "c5e91a40-2f8d-4b73-8a61-3c9e5d204b17",
+        "task": "261130-FEA"
+      }
+    },
+    {
+      "contentDigest": "sha256:57986d24535983bab043732c61fdd1484ba73d784d31e2ad84791009cd99a6ef",
+      "record": "DPD-X6G7K3",
+      "revision": 46,
+      "writer": {
+        "at": "2026-12-02T23:17:22+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261130-FEA-L5",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "c5e91a40-2f8d-4b73-8a61-3c9e5d204b17",
+        "task": "261130-FEA"
+      }
+    },
+    {
+      "contentDigest": "sha256:242dc70e23371cac557183bf18456e4dd311a51b52343167804d0508031eb8da",
+      "record": "INV-4JD2MT",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-02T23:17:22+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261130-FEA-L5",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "c5e91a40-2f8d-4b73-8a61-3c9e5d204b17",
+        "task": "261130-FEA"
+      }
+    },
+    {
+      "contentDigest": "sha256:0e7908c47aecbba68c6cadb51720939af5bd67f24a79bc09f8437eeef013401b",
+      "record": "WKN-97CD8S",
+      "revision": 7,
+      "writer": {
+        "at": "2026-12-02T23:17:22+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261130-FEA-L5",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "c5e91a40-2f8d-4b73-8a61-3c9e5d204b17",
+        "task": "261130-FEA"
+      }
+    }
+  ]
+}
