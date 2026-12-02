@@ -363,12 +363,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f7dd8c9dd0d18aa36423cb7ded24ec751dd41c81",
+            "blob": "39c41c29aee31fc98a1056f2e462242a9c458dc4",
             "content": "sha256:be3624b9a56456ad2f4c1cb6f90e31aa332d75e5c7912ab6beb1f8017cdb4f2c",
             "locator": {
-              "end": 259,
+              "end": 260,
               "kind": "line_range",
-              "start": 259
+              "start": 260
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -381,12 +381,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f7dd8c9dd0d18aa36423cb7ded24ec751dd41c81",
+            "blob": "39c41c29aee31fc98a1056f2e462242a9c458dc4",
             "content": "sha256:be3624b9a56456ad2f4c1cb6f90e31aa332d75e5c7912ab6beb1f8017cdb4f2c",
             "locator": {
-              "end": 259,
+              "end": 260,
               "kind": "line_range",
-              "start": 259
+              "start": 260
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -394,7 +394,7 @@
         },
         {
           "anchor": {
-            "blob": "91251246fa4d5d7bce3077ee188caeb9e33c907a",
+            "blob": "0c8fce316c08fcc1ebd7e6d195ee591e43870a8d",
             "content": "sha256:2ce63aa8a66aeb5b7bafb88763c4755e77ee3136f99ed5fed179a35273205fd2",
             "locator": {
               "end": 65,
@@ -412,12 +412,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f7dd8c9dd0d18aa36423cb7ded24ec751dd41c81",
+            "blob": "39c41c29aee31fc98a1056f2e462242a9c458dc4",
             "content": "sha256:be3624b9a56456ad2f4c1cb6f90e31aa332d75e5c7912ab6beb1f8017cdb4f2c",
             "locator": {
-              "end": 259,
+              "end": 260,
               "kind": "line_range",
-              "start": 259
+              "start": 260
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -425,7 +425,7 @@
         },
         {
           "anchor": {
-            "blob": "91251246fa4d5d7bce3077ee188caeb9e33c907a",
+            "blob": "0c8fce316c08fcc1ebd7e6d195ee591e43870a8d",
             "content": "sha256:2ce63aa8a66aeb5b7bafb88763c4755e77ee3136f99ed5fed179a35273205fd2",
             "locator": {
               "end": 65,

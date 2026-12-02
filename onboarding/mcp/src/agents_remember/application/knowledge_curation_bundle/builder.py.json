@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "048aecd6fef919f64b4f51b37b8936c2cb57c907",
+        "blob": "995647ce5b4f20c0d89a6012bf205094748524ef",
         "content": "sha256:3665f44d2290e2be347b54cb337e9ff142c4384a29d71f5b3a887bd8e0e51cb2",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,25 @@
     },
     {
       "anchor": {
-        "blob": "048aecd6fef919f64b4f51b37b8936c2cb57c907",
+        "blob": "995647ce5b4f20c0d89a6012bf205094748524ef",
+        "content": "sha256:89eee95761e59a08e10291ea707cbddd72f1d3983c5c9c74f936c557a81b7abd",
+        "locator": {
+          "kind": "symbol",
+          "name": "_family_catalog"
+        }
+      },
+      "id": "RLZ-EEM7P0",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "fea-r05-inv-4jd2mt",
+        "leaf": "261130-FEA-L5"
+      },
+      "rationale": "Projects each family's candidate-first canonical lifecycle status via record_status(record) or None into familyCatalog while keeping curation-bundle.json lossless.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "995647ce5b4f20c0d89a6012bf205094748524ef",
         "content": "sha256:dae1614e7fb0946c10ae1870192a81d36b53d2c68d47c23aa34351abb840b1bb",
         "locator": {
           "kind": "symbol",
@@ -39,7 +57,25 @@
     },
     {
       "anchor": {
-        "blob": "048aecd6fef919f64b4f51b37b8936c2cb57c907",
+        "blob": "995647ce5b4f20c0d89a6012bf205094748524ef",
+        "content": "sha256:1efb714415524dc15ac37cc51a0dfd6eff0e05f947659f5ea3d086fd60b5d0c9",
+        "locator": {
+          "kind": "symbol",
+          "name": "_invariant_catalog"
+        }
+      },
+      "id": "RLZ-MGWEGN",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "fea-r05-inv-4jd2mt",
+        "leaf": "261130-FEA-L5"
+      },
+      "rationale": "Projects each invariant's candidate-first canonical lifecycle status via record_status(record) or None into invariantCatalog while keeping curation-bundle.json lossless.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "995647ce5b4f20c0d89a6012bf205094748524ef",
         "content": "sha256:cb09e85a72e40018af2f3ed858c00eece6c5a3748b070eb53330aeaf24d11df3",
         "locator": {
           "kind": "symbol",
@@ -57,7 +93,7 @@
     },
     {
       "anchor": {
-        "blob": "048aecd6fef919f64b4f51b37b8936c2cb57c907",
+        "blob": "995647ce5b4f20c0d89a6012bf205094748524ef",
         "content": "sha256:fed4101fc32efe621aa32da4872abec6fe85216bc26603d038002b03b9995e8a",
         "locator": {
           "kind": "symbol",
@@ -80,7 +116,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "048aecd6fef919f64b4f51b37b8936c2cb57c907",
+            "blob": "995647ce5b4f20c0d89a6012bf205094748524ef",
             "content": "sha256:fed4101fc32efe621aa32da4872abec6fe85216bc26603d038002b03b9995e8a",
             "locator": {
               "kind": "symbol",
@@ -96,7 +132,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "048aecd6fef919f64b4f51b37b8936c2cb57c907",
+            "blob": "995647ce5b4f20c0d89a6012bf205094748524ef",
             "content": "sha256:cb09e85a72e40018af2f3ed858c00eece6c5a3748b070eb53330aeaf24d11df3",
             "locator": {
               "kind": "symbol",
@@ -112,7 +148,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "048aecd6fef919f64b4f51b37b8936c2cb57c907",
+            "blob": "995647ce5b4f20c0d89a6012bf205094748524ef",
             "content": "sha256:3665f44d2290e2be347b54cb337e9ff142c4384a29d71f5b3a887bd8e0e51cb2",
             "locator": {
               "kind": "symbol",
@@ -128,7 +164,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "048aecd6fef919f64b4f51b37b8936c2cb57c907",
+            "blob": "995647ce5b4f20c0d89a6012bf205094748524ef",
             "content": "sha256:dae1614e7fb0946c10ae1870192a81d36b53d2c68d47c23aa34351abb840b1bb",
             "locator": {
               "kind": "symbol",
@@ -144,7 +180,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "048aecd6fef919f64b4f51b37b8936c2cb57c907",
+            "blob": "995647ce5b4f20c0d89a6012bf205094748524ef",
             "content": "sha256:5fe7df9d42e9d2679f2e919e2c9786a83e46487e617c80b2137520477d70f80d",
             "locator": {
               "kind": "symbol",
@@ -155,11 +191,38 @@
         },
         {
           "anchor": {
-            "blob": "048aecd6fef919f64b4f51b37b8936c2cb57c907",
+            "blob": "995647ce5b4f20c0d89a6012bf205094748524ef",
             "content": "sha256:fd57d4b6167176866ef0e1b0ae46ffa6340ff341a5eea0821f40408c47ae8041",
             "locator": {
               "kind": "symbol",
               "name": "_lines"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "6": {
+      "note": "`_invariant_catalog` and `_family_catalog` select candidate records first (falling back to base) and project candidate-first canonical lifecycle `\"status\": record_status(record) or None` into lossless JSON catalogs.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "995647ce5b4f20c0d89a6012bf205094748524ef",
+            "content": "sha256:1efb714415524dc15ac37cc51a0dfd6eff0e05f947659f5ea3d086fd60b5d0c9",
+            "locator": {
+              "kind": "symbol",
+              "name": "_invariant_catalog"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "995647ce5b4f20c0d89a6012bf205094748524ef",
+            "content": "sha256:89eee95761e59a08e10291ea707cbddd72f1d3983c5c9c74f936c557a81b7abd",
+            "locator": {
+              "kind": "symbol",
+              "name": "_family_catalog"
             }
           },
           "kind": "code"

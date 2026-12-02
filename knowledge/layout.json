@@ -336,6 +336,14 @@
     "file:mcp/src/agents_remember/application/file_briefs/render_brief.py": [
       "knowledge/dependents/DPD-T00S78-docs-guides-onboard-existing-repo-md.json"
     ],
+    "file:mcp/src/agents_remember/application/knowledge_curation_bundle/builder.py": [
+      "knowledge/dependents/DPD-TXRND9-docs-reference-knowledge-system-md.json",
+      "knowledge/dependents/DPD-X6G7K3-leaf-memory-tools-scope.json"
+    ],
+    "file:mcp/src/agents_remember/application/knowledge_curation_bundle/render_md.py": [
+      "knowledge/dependents/DPD-TXRND9-docs-reference-knowledge-system-md.json",
+      "knowledge/dependents/DPD-X6G7K3-leaf-memory-tools-scope.json"
+    ],
     "file:mcp/src/agents_remember/application/knowledge_curation_bundle/view.py": [
       "knowledge/dependents/DPD-TXRND9-docs-reference-knowledge-system-md.json",
       "knowledge/dependents/DPD-X6G7K3-leaf-memory-tools-scope.json"

@@ -1,11 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "f863eb80b46f66c5bea1b945a8d34776e2b43fa5",
-    "commit": "9a75a346ad299eaac0b7f3aef1fd3c1fc07d6698",
+    "codeTree": "ffc2ac51c399a3a472ad61d17408e31383da7148",
+    "commit": "b8c568711b892fb5627c486afe42362cb680589c",
     "role": "curator",
-    "statement": "Audited mcp/README.md at post-3.2.0 crossing-9 code 9a75a346a (tree f863eb80): docs/reference/mcp-tools.md updated knowledge_read argument defaults (optional memoryRoot, compact defaults, bounded record(compact=true)) without adding, removing, or renaming any MCP tool; package commands, Python 3.14 install steps, dashboard/host CLI, and the 44-tool roster across eight groups plus four explainer tools all hold.",
-    "task": "261112-BUG-L79",
-    "uncommitted": false
+    "statement": "Audited mcp/README.md at candidate tree ffc2ac51: docs/reference/mcp-tools.md only updated curation_bundle JSON/Markdown detail without adding, removing, or renaming any MCP tool; package commands, Python 3.14 install steps, dashboard/host CLI, and the 44-tool roster across eight groups plus four explainer tools all hold.",
+    "task": "261130-FEA-L5",
+    "uncommitted": true
   },
   "document": "mcp/README.md",
   "id": "DPD-Q4APMS",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 42,
+  "revision": 43,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -56,20 +56,20 @@
       "path": "mcp/src/agents_remember/mcp/registration/explainer_surface.py"
     },
     {
-      "blob": "c58db04ddb2ba5adce25d268a056af21e550bebd",
+      "blob": "166fc64c8b23f923a2df3480a8e43f8a717f7c05",
       "kind": "file",
       "path": "docs/reference/mcp-tools.md"
     }
   ],
   "writer": {
-    "at": "2026-12-01T22:17:36+01:00",
+    "at": "2026-12-02T23:17:22+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L79",
+    "leaf": "261130-FEA-L5",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "e4a7c291-6f3b-4d8e-a512-120120250001",
-    "task": "261112-BUG"
+    "seat": "c5e91a40-2f8d-4b73-8a61-3c9e5d204b17",
+    "task": "261130-FEA"
   }
 }

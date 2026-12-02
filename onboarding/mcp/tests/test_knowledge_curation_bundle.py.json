@@ -3,7 +3,24 @@
   "proves": [
     {
       "anchor": {
-        "blob": "10edda6d9893c5dab2d81cc5e64806764b1e79bb",
+        "blob": "849f3852ba8a8d81dd71dbaf6efb5f86d038b480",
+        "content": "sha256:73905ab27535c60ea65f6e0b6d441b689ad8966d794a7ded6cb9d65b4a6baf9a",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_catalog_status_is_candidate_first_strips_legacy_words_and_renders_inline_prose"
+        }
+      },
+      "facet": "Proves candidate-first lifecycle status overrides live/legacy base on invariants and families, strips proposed/accepted to None, and renders inline prose, [retired] badges, and family guarantees.",
+      "id": "PRF-5NSPS8",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "fea-r05-inv-4jd2mt",
+        "leaf": "261130-FEA-L5"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "849f3852ba8a8d81dd71dbaf6efb5f86d038b480",
         "content": "sha256:8422eefd416a09bc9f49ecbef73d3c9fb44b82fba12279846656c4d7a49cba53",
         "locator": {
           "kind": "symbol",
@@ -20,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "10edda6d9893c5dab2d81cc5e64806764b1e79bb",
+        "blob": "849f3852ba8a8d81dd71dbaf6efb5f86d038b480",
         "content": "sha256:375b082b36aa7887081af0806b650bc8713990c0d34206c167831b11413ad9d3",
         "locator": {
           "kind": "symbol",
@@ -37,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "10edda6d9893c5dab2d81cc5e64806764b1e79bb",
+        "blob": "849f3852ba8a8d81dd71dbaf6efb5f86d038b480",
         "content": "sha256:59a9e045cd9f8e471ebb99861951d2579705ab9e9e810ba938bedfe4d8b41e75",
         "locator": {
           "kind": "symbol",
@@ -54,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "10edda6d9893c5dab2d81cc5e64806764b1e79bb",
+        "blob": "849f3852ba8a8d81dd71dbaf6efb5f86d038b480",
         "content": "sha256:41a7dbb4d4ad3101370395507d651c6b20d5172b9bd8b8329391b87e128f0fbf",
         "locator": {
           "kind": "symbol",
@@ -71,7 +88,7 @@
     },
     {
       "anchor": {
-        "blob": "10edda6d9893c5dab2d81cc5e64806764b1e79bb",
+        "blob": "849f3852ba8a8d81dd71dbaf6efb5f86d038b480",
         "content": "sha256:758fc59eca85c2c4ee4492cdcb2d09f0b9a080cde8a98b07fc79579d2d2c3a1c",
         "locator": {
           "kind": "symbol",
@@ -88,7 +105,24 @@
     },
     {
       "anchor": {
-        "blob": "10edda6d9893c5dab2d81cc5e64806764b1e79bb",
+        "blob": "849f3852ba8a8d81dd71dbaf6efb5f86d038b480",
+        "content": "sha256:1d4d786613febe1fb3725f809d03177e9d76a85f155d53c6d0be247c2d3b0326",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_giant_hunk_clamps_in_markdown_only_with_recomputable_digest"
+        }
+      },
+      "facet": "Proves giant > 4 KiB hunks clamp only in Markdown with the exact clamp marker while JSON stays unclamped, byte-identical across runs, and bundleDigest-recomputable.",
+      "id": "PRF-J3ZAFJ",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "fea-r05-inv-4jd2mt",
+        "leaf": "261130-FEA-L5"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "849f3852ba8a8d81dd71dbaf6efb5f86d038b480",
         "content": "sha256:93b41cf1cd19d09efb19a72f1d9ad09134abd2acc3c9b63e3a394e6f44727bae",
         "locator": {
           "kind": "symbol",
@@ -105,7 +139,7 @@
     },
     {
       "anchor": {
-        "blob": "10edda6d9893c5dab2d81cc5e64806764b1e79bb",
+        "blob": "849f3852ba8a8d81dd71dbaf6efb5f86d038b480",
         "content": "sha256:758fc59eca85c2c4ee4492cdcb2d09f0b9a080cde8a98b07fc79579d2d2c3a1c",
         "locator": {
           "kind": "symbol",
@@ -122,7 +156,7 @@
     },
     {
       "anchor": {
-        "blob": "10edda6d9893c5dab2d81cc5e64806764b1e79bb",
+        "blob": "849f3852ba8a8d81dd71dbaf6efb5f86d038b480",
         "content": "sha256:4ec0739ea7cd62fde815d906e8ffd2d1abd4424e42c4e1cbf5c859278a28b813",
         "locator": {
           "kind": "symbol",
@@ -139,7 +173,7 @@
     },
     {
       "anchor": {
-        "blob": "10edda6d9893c5dab2d81cc5e64806764b1e79bb",
+        "blob": "849f3852ba8a8d81dd71dbaf6efb5f86d038b480",
         "content": "sha256:39f1e19ee385492987ce5075e0037c95b0bd9095655dfa1b4662fc3af8a67711",
         "locator": {
           "kind": "symbol",
@@ -162,7 +196,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "10edda6d9893c5dab2d81cc5e64806764b1e79bb",
+            "blob": "849f3852ba8a8d81dd71dbaf6efb5f86d038b480",
             "content": "sha256:59a9e045cd9f8e471ebb99861951d2579705ab9e9e810ba938bedfe4d8b41e75",
             "locator": {
               "kind": "symbol",
@@ -173,7 +207,7 @@
         },
         {
           "anchor": {
-            "blob": "10edda6d9893c5dab2d81cc5e64806764b1e79bb",
+            "blob": "849f3852ba8a8d81dd71dbaf6efb5f86d038b480",
             "content": "sha256:4ec0739ea7cd62fde815d906e8ffd2d1abd4424e42c4e1cbf5c859278a28b813",
             "locator": {
               "kind": "symbol",
@@ -184,7 +218,7 @@
         },
         {
           "anchor": {
-            "blob": "10edda6d9893c5dab2d81cc5e64806764b1e79bb",
+            "blob": "849f3852ba8a8d81dd71dbaf6efb5f86d038b480",
             "content": "sha256:8422eefd416a09bc9f49ecbef73d3c9fb44b82fba12279846656c4d7a49cba53",
             "locator": {
               "kind": "symbol",
@@ -200,7 +234,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "10edda6d9893c5dab2d81cc5e64806764b1e79bb",
+            "blob": "849f3852ba8a8d81dd71dbaf6efb5f86d038b480",
             "content": "sha256:758fc59eca85c2c4ee4492cdcb2d09f0b9a080cde8a98b07fc79579d2d2c3a1c",
             "locator": {
               "kind": "symbol",
@@ -216,7 +250,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "10edda6d9893c5dab2d81cc5e64806764b1e79bb",
+            "blob": "849f3852ba8a8d81dd71dbaf6efb5f86d038b480",
             "content": "sha256:015188b22f59e00eeb2a0a1b225a5353fb9ef2a0824bde95b7b46ab37fb3294e",
             "locator": {
               "kind": "symbol",
@@ -227,7 +261,7 @@
         },
         {
           "anchor": {
-            "blob": "10edda6d9893c5dab2d81cc5e64806764b1e79bb",
+            "blob": "849f3852ba8a8d81dd71dbaf6efb5f86d038b480",
             "content": "sha256:18378be194779094d512628b4b6e53a93a53fd4e471206c855b3ce5097b395d5",
             "locator": {
               "kind": "symbol",
@@ -238,7 +272,7 @@
         },
         {
           "anchor": {
-            "blob": "10edda6d9893c5dab2d81cc5e64806764b1e79bb",
+            "blob": "849f3852ba8a8d81dd71dbaf6efb5f86d038b480",
             "content": "sha256:93b41cf1cd19d09efb19a72f1d9ad09134abd2acc3c9b63e3a394e6f44727bae",
             "locator": {
               "kind": "symbol",
@@ -249,7 +283,7 @@
         },
         {
           "anchor": {
-            "blob": "10edda6d9893c5dab2d81cc5e64806764b1e79bb",
+            "blob": "849f3852ba8a8d81dd71dbaf6efb5f86d038b480",
             "content": "sha256:375b082b36aa7887081af0806b650bc8713990c0d34206c167831b11413ad9d3",
             "locator": {
               "kind": "symbol",
@@ -265,7 +299,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "10edda6d9893c5dab2d81cc5e64806764b1e79bb",
+            "blob": "849f3852ba8a8d81dd71dbaf6efb5f86d038b480",
             "content": "sha256:abcdc01e32d9d49f42424b4e44712d9b3245862c0f1d6f233cda47891410f4c2",
             "locator": {
               "kind": "symbol",
@@ -276,7 +310,7 @@
         },
         {
           "anchor": {
-            "blob": "10edda6d9893c5dab2d81cc5e64806764b1e79bb",
+            "blob": "849f3852ba8a8d81dd71dbaf6efb5f86d038b480",
             "content": "sha256:41a7dbb4d4ad3101370395507d651c6b20d5172b9bd8b8329391b87e128f0fbf",
             "locator": {
               "kind": "symbol",
@@ -287,7 +321,7 @@
         },
         {
           "anchor": {
-            "blob": "10edda6d9893c5dab2d81cc5e64806764b1e79bb",
+            "blob": "849f3852ba8a8d81dd71dbaf6efb5f86d038b480",
             "content": "sha256:39f1e19ee385492987ce5075e0037c95b0bd9095655dfa1b4662fc3af8a67711",
             "locator": {
               "kind": "symbol",
@@ -298,11 +332,38 @@
         },
         {
           "anchor": {
-            "blob": "10edda6d9893c5dab2d81cc5e64806764b1e79bb",
+            "blob": "849f3852ba8a8d81dd71dbaf6efb5f86d038b480",
             "content": "sha256:63b38884c2fb67ffbe10dc433970217887203d05e248e46000347c9b8400fdcc",
             "locator": {
               "kind": "symbol",
               "name": "test_the_cli_no_persist_leaves_the_enclosure_worklist_alone"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "5": {
+      "note": "Verifies candidate-first catalog lifecycle status (`retired` overriding live/accepted base, legacy `proposed`/`accepted` stripped to `None`), inline prose/badges, and giant-hunk Markdown-only 4 KiB clamping with unclamped JSON and recomputable `bundleDigest`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "849f3852ba8a8d81dd71dbaf6efb5f86d038b480",
+            "content": "sha256:73905ab27535c60ea65f6e0b6d441b689ad8966d794a7ded6cb9d65b4a6baf9a",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_catalog_status_is_candidate_first_strips_legacy_words_and_renders_inline_prose"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "849f3852ba8a8d81dd71dbaf6efb5f86d038b480",
+            "content": "sha256:1d4d786613febe1fb3725f809d03177e9d76a85f155d53c6d0be247c2d3b0326",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_giant_hunk_clamps_in_markdown_only_with_recomputable_digest"
             }
           },
           "kind": "test"
