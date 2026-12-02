@@ -27,20 +27,20 @@
     "leaf": "261112-KNO-L14",
     "task": "261112-KNO"
   },
-  "revision": 2,
+  "revision": 3,
   "schema": "ar-invariant/v1",
-  "statement": "Tier-2 knowledge references, plan-review criteria, curator family obligations, and brief/impact templates document all eleven knowledge_read views, optional memoryRoot (contractPath for leaf seats, repo_id for official trees), default compact=true on impact and dependent (explicit compact=false for full guarantees, familySiblings, or moved-link receipt rows), bounded record(compact=true), single impact sweeps, batched recordIds (up to 25), and role-scoped anti-overreach boundaries while preserving that retrieved claims never replace reading code or running tests.",
+  "statement": "Tier-2 knowledge references, plan-review criteria, curator family obligations, and brief/impact templates document the knowledge_read views (all twelve views including curation_bundle in commands.md, alongside use.md and the role templates), optional memoryRoot (contractPath for leaf seats, repo_id for official trees), default compact=true on impact and dependent (explicit compact=false for full guarantees, familySiblings, or moved-link receipt rows), bounded record(compact=true), single impact sweeps, batched recordIds (up to 25), and role-scoped anti-overreach boundaries while preserving that retrieved claims never replace reading code or running tests.",
   "supersedes": [],
   "title": "Tier-2 references and templates document knowledge_read defaults and views",
   "writer": {
-    "at": "2026-12-01T18:31:48+01:00",
+    "at": "2026-12-02T17:46:23+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L79",
+    "leaf": "261130-FEA-L4",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "9e3c5a17-4b82-4f90-a6d1-120117300001",
-    "task": "261112-BUG"
+    "seat": "e7a94c15-3b62-4e8d-9f04-2d51a8c3b719",
+    "task": "261130-FEA"
   }
 }

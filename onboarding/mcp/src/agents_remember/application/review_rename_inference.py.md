@@ -13,9 +13,9 @@ which recorded old path looks like the file that moved. It creates, moves and at
 
 ## Code Commentary
 
-- **The measurement.** `git_rename_inference(before, after)` runs `git diff` with `PARSED_DIFF_OPTIONS`
+- **The measurement.** `git_rename_inference(before, after, *, object_inputs=None)` runs `git diff` with `PARSED_DIFF_OPTIONS`
   (`--no-color`, `--no-ext-diff`, `--src-prefix=a/`, `--dst-prefix=b/`) and `--raw -z --find-renames` on
-  the two tree IDs, in the after side's repository. The explicit options keep the output in the format
+  the two tree IDs, in the after side's repository (passing optional `object_inputs` so scratch-captured dirty worktrees are probed read-only through Git alternates without writing `.git/objects`). The explicit options keep the output in the format
   `_rename_pairs` parses whatever the user's Git configuration sets for colour, external drivers and
   prefixes.
 - **Three answers.** `RenameObservations.available` separates a measurement from its absence. A side
@@ -103,7 +103,6 @@ None recorded.
 
 - `with_rename_inferences` implements the retained boundary described above. [25]
 - `_inference_for` implements the retained boundary described above. [26]
-- `git_rename_inference` implements the retained boundary described above. [27]
 
 ### Docs References
 
@@ -118,7 +117,6 @@ Every claim on this card is checkable in the uncommitted candidate: the module's
 twenty definitions, the Git runner it calls, the wire value it fills, the traversal that calls it last,
 and the cases that measure the three states.
 
-- **The module's own statement of the two-tree measurement, the labelled value, and the rule that a rename is never proof that an invariant moved.** [28]
 - The published surface: the command, the observation and sources values, the seam and the four functions. [29]
 - **The declared command with both bound tree objects substituted and never a branch, a working tree or `HEAD`.** [30]
 - The three stated reasons an inference was not measured, and the two Git status letters that carry two paths in the `-z` raw form. [31]
@@ -132,7 +130,6 @@ and the cases that measure the three states.
 
 - The traversal that calls this module last, after the movements exist. [39]
 
-- The Git runner the measurement goes through. [40]
 
 - The cases that measure the movement inference: a source rename is never a recorded movement and carries no inference, the same rename with no authored edge is a retraction and an addition, and a side that did not resolve exactly keeps its own state and reason. [41]
 
@@ -142,3 +139,7 @@ No cross-repository behavior is implemented in this file. It asks one repository
 question about two tree ids that belong to it.
 
 No applicable cross-repository source was found.
+
+- `git_rename_inference` implements the retained boundary described above. [27]
+- **The module's own statement of the two-tree measurement, the labelled value, and the rule that a rename is never proof that an invariant moved.** [28]
+- The Git runner the measurement goes through. [40]

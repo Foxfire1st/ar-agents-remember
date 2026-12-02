@@ -2838,7 +2838,7 @@
       ]
     },
     "99": {
-      "note": "Retained reference account (no fresh execution or acceptance inferred): **The probe this route's expansion is reached through, now a one-line delegation to the review's own observation.**\n\nAnchor: `git_tree_difference_probe` `tree_difference_observation`",
+      "note": "Retained reference account (no fresh execution or acceptance inferred): **The probe this route's expansion is reached through, now a one-line delegation to the review's own observation.**",
       "targets": [
         {
           "anchor": {
@@ -2853,8 +2853,8 @@
         },
         {
           "anchor": {
-            "blob": "d6843e1bf6a3ef5ef5b553a0ce18ee32f62ead1a",
-            "content": "sha256:567b5b2dc9dc02214743dc6ac9556bf82171e7d979ed3e824177aa0eaf431ce9",
+            "blob": "bf2f0a0f021bfc6b0516e2d32b6b9108de007f93",
+            "content": "sha256:55ab469e7f6f190ed2af380ea538c533fc25e152651672debfaeeaf24a3df9b2",
             "locator": {
               "kind": "file"
             },

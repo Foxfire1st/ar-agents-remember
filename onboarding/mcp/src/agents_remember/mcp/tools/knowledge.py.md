@@ -33,7 +33,7 @@ Integrity runs the knowledge validator and retains the latest leaf worklist and 
 
 ### Logic
 
-`knowledge_read_payload` refuses a view outside its eleven admitted views — `source_context`, `invariant`, `family`, `record`, `records`, `impact`, `search`, `weakness`, `dependent`, `writers`, `consolidation_proposal` — through `_refused_read(view, repositoryId, "unknown_view", ...)` rather than picking a default view (dispatching `writers` and `consolidation_proposal` through `knowledge_views/record_views.py`) (`review_matrix` and `curation_queue` left with the retired envelope tables, so they earn the unknown-view refusal); a read the seam refused is returned as its typed refusal rather than as an empty page.
+`knowledge_read_payload` refuses a view outside its twelve admitted views — `source_context`, `invariant`, `family`, `record`, `records`, `impact`, `search`, `weakness`, `dependent`, `writers`, `consolidation_proposal`, `curation_bundle` — through `_refused_read(view, repositoryId, "unknown_view", ...)` rather than picking a default view (dispatching `writers` and `consolidation_proposal` through `knowledge_views/record_views.py`, and dispatching `curation_bundle` first via `_bundle_read` before `resolve_memory_root` and `_select` — and through `_one_view` / `_curation_bundle_view` — so no derived SQLite index is built or cached and missing, unreadable, or non-leaf `contractPath` always refuses `invalid-input` even when `memoryRoot` is omitted) (`review_matrix` and `curation_queue` left with the retired envelope tables, so they earn the unknown-view refusal); a read the seam refused is returned as its typed refusal rather than as an empty page.
 
 **Code-tree resolution and automatic pairing.** Code-tree resolution is delegated to `application/knowledge_code_pairing` (`observe_code_source`, `resolve_paired_code_root`, `code_tree_of`, `NoCodeTreeError` aliased as `_NoCodeTreeError`, `ObservedCodeSource` aliased as `_ObservedSource`). `knowledge_read_payload` and `_read_result` accept `repositories`. For paged views, `_read_result` resolves `paired_code_root` via `resolve_paired_code_root`, observes the code source on fresh reads via `_observe_source`, and forwards `code_state`, captured working-tree `object_directory`, and `paired_code_root` into `open_read_context` and `TreeReadScope`. `_record_view` and `_marks_view` obtain their code tree through `_observed_source_or_none` -> `_code_tree_of`, auto-pairing when no explicit `codeTreeId` is given and degrading to `None`/unverifiable when no root resolves. A caller-named `repositoryRoot` that resolves no tree raises `_NoCodeTreeError` (`selected_input_unavailable`).
 
@@ -201,19 +201,20 @@ No cross-repository contract is established by this file.
 
 - The flat read request's optional source-path seed, beside the unnamed-by-default ordering MIK-R02 introduced. [76]
 
-- Admitted views include `records`, `impact`, and `search`; `knowledge_views/marks_rows.py::marks_rows` applies `folder` fallback, resolves `effective_compact`, passes `DependentRead(include_moving_commit=not compact)`, and projects compact dependent rows. [87]
 
 - The whole selected comparison is filed before the answer names both trees, counts and bounded decision records with their total; no carried comparison body. [2]
 
-- The public read projects names from its selected rich page; code-source observation and internally prepared proof/currentness extras remain distinct. [1]
 - The strict integrity model carries validator totals, bounded violations and the optional persisted leaf worklist, not a CODE/currentness verdict. [51]
 - The tool returns the latest persisted worklist summary inline while full items stay in the persisted file and daily log. [63]
-- A converted tree's read is handed to the paged tree read right after selection. [68]
-- A refused read states the threshold block beside its refusal code and detail; a page states the same block in its own answer. [70]
 - A named root that resolves no code tree is refused `selected_input_unavailable` naming the root. [72]
 - `_observe_source` / `observe_code_source` raises `NoCodeTreeError` for a caller-named root without a tree. [73]
-- The mounted reader dispatches `QUERY_VIEWS` (`records`, `impact`, `search`), writers aggregate, record, and mark views through `_one_view`. [79]
 - Code-tree observation and pairing resolve explicit or paired code roots (refusing a caller-named root without a tree) or leave the pair unrequested when no root resolves. [80]
 - Current candidate source supports the operative account; `_integrity_answer` delegates compact projection to `application/knowledge_integrity_answer.py::integrity_answer`. [82]
 - Cutover refusal helpers, worktree candidate capture and contract loading are imported at the operation branches that need them; existing legacy-format and root-selector refusals remain. [83]
 - The writer route publishes a full validated response via `write_answer` and a bounded inline answer via `compact_write_answer` (5-entry caps with total counts and report path). [86]
+
+- The public read projects names from its selected rich page; code-source observation and internally prepared proof/currentness extras remain distinct. [1]
+- A converted tree's read is handed to the paged tree read right after selection. [68]
+- A refused read states the threshold block beside its refusal code and detail; a page states the same block in its own answer. [70]
+- The mounted reader dispatches `BUNDLE_VIEW` (`curation_bundle`), `QUERY_VIEWS` (`records`, `impact`, `search`), writers aggregate, record, and mark views through `_one_view`. [79]
+- Admitted views include `records`, `impact`, `search`, and `curation_bundle`; `knowledge_views/marks_rows.py::marks_rows` applies `folder` filtering and compact dependent projection. [87]

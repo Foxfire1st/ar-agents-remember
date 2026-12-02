@@ -1,0 +1,171 @@
+{
+  "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/builder.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "048aecd6fef919f64b4f51b37b8936c2cb57c907",
+        "content": "sha256:3665f44d2290e2be347b54cb337e9ff142c4384a29d71f5b3a887bd8e0e51cb2",
+        "locator": {
+          "kind": "symbol",
+          "name": "_clamped"
+        }
+      },
+      "id": "RLZ-B1KX9Y",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "fea-r04-curation-bundle",
+        "leaf": "261130-FEA-L4"
+      },
+      "rationale": "Enforces max_bundle_bytes strictly by clamping diffText strings and returning None on metadata overflow so worklist records are never silently dropped.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "048aecd6fef919f64b4f51b37b8936c2cb57c907",
+        "content": "sha256:dae1614e7fb0946c10ae1870192a81d36b53d2c68d47c23aa34351abb840b1bb",
+        "locator": {
+          "kind": "symbol",
+          "name": "_DiffReader"
+        }
+      },
+      "id": "RLZ-GRKSC8",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "fea-r04-curation-bundle",
+        "leaf": "261130-FEA-L4"
+      },
+      "rationale": "Reads unified diff context derived from BLOB_DIFF_ARGS through object_inputs alternates and emits exact single-newline fallback diffs.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "048aecd6fef919f64b4f51b37b8936c2cb57c907",
+        "content": "sha256:cb09e85a72e40018af2f3ed858c00eece6c5a3748b070eb53330aeaf24d11df3",
+        "locator": {
+          "kind": "symbol",
+          "name": "_payload"
+        }
+      },
+      "id": "RLZ-NMFHZ7",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "fea-r04-curation-bundle",
+        "leaf": "261130-FEA-L4"
+      },
+      "rationale": "Projects one WorklistRun into normalized invariantCatalog/familyCatalog, 1:1 linkedItems with ordered hunks, and unexplainedHunks.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "048aecd6fef919f64b4f51b37b8936c2cb57c907",
+        "content": "sha256:fed4101fc32efe621aa32da4872abec6fe85216bc26603d038002b03b9995e8a",
+        "locator": {
+          "kind": "symbol",
+          "name": "build_curation_bundle"
+        }
+      },
+      "id": "RLZ-QNAM1A",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "fea-r04-curation-bundle",
+        "leaf": "261130-FEA-L4"
+      },
+      "rationale": "Owns the ar-curation-bundle/v1 build boundary, incomplete fallback on non-complete/unreadable/overflow runs, and non-self-referential bundleDigest hashing.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`build_curation_bundle` converts non-complete worklists, unreadable inputs, and metadata-cap overflow into explicit incomplete bundles and computes the non-self-referential `bundleDigest`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "048aecd6fef919f64b4f51b37b8936c2cb57c907",
+            "content": "sha256:fed4101fc32efe621aa32da4872abec6fe85216bc26603d038002b03b9995e8a",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_curation_bundle"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`_payload` builds normalized `invariantCatalog`/`familyCatalog`, 1:1 `linkedItems`, and `unexplainedHunks` from one `WorklistRun`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "048aecd6fef919f64b4f51b37b8936c2cb57c907",
+            "content": "sha256:cb09e85a72e40018af2f3ed858c00eece6c5a3748b070eb53330aeaf24d11df3",
+            "locator": {
+              "kind": "symbol",
+              "name": "_payload"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`_clamped` trims only `diffText` strings inside `max_bundle_bytes` and returns `None` when metadata alone exceeds the cap.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "048aecd6fef919f64b4f51b37b8936c2cb57c907",
+            "content": "sha256:3665f44d2290e2be347b54cb337e9ff142c4384a29d71f5b3a887bd8e0e51cb2",
+            "locator": {
+              "kind": "symbol",
+              "name": "_clamped"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "`_DiffReader` derives `git diff` flags from `BLOB_DIFF_ARGS`, forwards `object_inputs`, and renders exact single-newline fallback diffs.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "048aecd6fef919f64b4f51b37b8936c2cb57c907",
+            "content": "sha256:dae1614e7fb0946c10ae1870192a81d36b53d2c68d47c23aa34351abb840b1bb",
+            "locator": {
+              "kind": "symbol",
+              "name": "_DiffReader"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "`_contains` admits line-0 pure insertions against line-1 context blocks and `_lines` strips trailing line endings.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "048aecd6fef919f64b4f51b37b8936c2cb57c907",
+            "content": "sha256:5fe7df9d42e9d2679f2e919e2c9786a83e46487e617c80b2137520477d70f80d",
+            "locator": {
+              "kind": "symbol",
+              "name": "_contains"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "048aecd6fef919f64b4f51b37b8936c2cb57c907",
+            "content": "sha256:fd57d4b6167176866ef0e1b0ae46ffa6340ff341a5eea0821f40408c47ae8041",
+            "locator": {
+              "kind": "symbol",
+              "name": "_lines"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

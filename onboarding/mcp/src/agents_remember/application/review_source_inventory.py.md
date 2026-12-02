@@ -48,7 +48,7 @@ Source measurement combines raw metadata and numstat in one fixed NUL-safe Git c
 
 ### The measurement
 
-- `tree_difference_observation(before, after)` delegates one combined raw/numstat observation to `_measure_tree_difference`, with request-local memoization when `memo_tree_observations` is open.
+- `tree_difference_observation(before, after, *, object_inputs=None)` delegates one combined raw/numstat observation to `_measure_tree_difference`, with request-local memoization when `memo_tree_observations` is open (keyed including `object_inputs`); optional `object_inputs` passes a scratch capture's alternate object store (`GIT_ALTERNATE_OBJECT_DIRECTORIES`) so dirty worktrees are observed read-only with zero writes to `.git/objects`.
 - `_RAW_ARGS` aliases shared `TREE_DIFF_ARGS`: `diff`, `PARSED_DIFF_OPTIONS`, `--raw --numstat --no-abbrev -z --no-renames`. One command returns metadata/path and numstat records; renames remain deletion/addition and NUL delimiters preserve whole pathnames.
 - `_diff_records` parses both record kinds without assuming order. Invalid raw metadata/path/object-id data refuses the observation; malformed or incomplete numstat classification retains raw entries as partial with unknown numstat-derived content; mode-derived symlink/submodule kinds remain known. Empty output is a measured empty change set. The former separate `_NUMSTAT_ARGS`, `_raw_records` and `_content_classification` implementation is retired.
 - Each record becomes a `TreeChange` with a status (`added`, `deleted`, `modified`, `type_changed`, or
@@ -202,10 +202,8 @@ None recorded.
 ## Evidence
 
 
-- Historical _raw_records reference retained; the current mixed raw/numstat parser is _diff_records and validates metadata through _raw_record. [31]
 
 
-- Historical separate _content_classification reference retained; classification is now parsed with raw records inside _diff_records. [32]
 
 
 ### Docs References
@@ -252,10 +250,8 @@ No meaningful cross-repo references found.
 
 - The module docstring: measured from the pair, delimiter-safe, three separate facts, failure as a state. [27]
 
-- The current shared tuple combines raw metadata and numstat in one NUL-safe command, with parsed-diff options, --no-abbrev and no renames. [28]
 
 
-- One combined Git observation, unavailable/partial answers, and available-only request-local memoization. [29]
 
 - A path that cannot be carried as text. [30]
 - The content kind of one record. [33]
@@ -266,21 +262,18 @@ No meaningful cross-repo references found.
 
 
 
-- The retained parsed-diff test checks PARSED_DIFF_OPTIONS in the current combined _RAW_ARGS and prefix/colour/driver options in code.BLOB_DIFF_ARGS. The former separate raw/numstat tuple account is historical. [38]
 
 
 
 - The review body is identical under a hostile Git configuration. [39]
 - The published surface: the one reference constant, the probe, the inventory, the pane projection and the three limit helpers. [41]
 
-- One combined raw/numstat Git question with --no-abbrev, --no-renames and -z. [42]
 
 - The status vocabulary that names Git's letters and states `unknown` for a letter outside it, and the two modes that decide a path's kind before any byte is read. [43]
 - The stated reasons an inventory carries: an uncomparable pair, an output that is not the declared format, a tree without its root, an unclassified content, an unstated status and an unrepresentable name. [44]
 - The observation's own record: Git's two modes, the change letter, the raw path, and the two properties the mode answers (submodule, symlink) plus the one that separates "the bytes moved" from "only the permission word moved". [45]
 - **One bound endpoint as the observation's own side: an object id and the root it resolves in, travelling together or not at all.** [46]
 - **The declared limits: unavailable, partial, or neither — stated at the top level of the response because a limit a reader has to open a pane to find was not stated.** [47]
-- **The measurement itself: the two object ids, the delimiter-safe read, the content classification, the partition into carried and uncarried changes, and the unavailable answers that are never empty change sets.** [48]
 - **The non-UTF-8 boundary: the predicate that observes a surrogate-escaped byte and the exact byte form that carries the name instead of re-encoding it.** [49]
 - **The kind of one entry, decided by mode first and measurement second, and the reason an `unknown` is unknown.** [50]
 - **The command that reproduces the inventory, naming the two requested objects and never a branch, a working tree or `HEAD`.** [51]
@@ -301,3 +294,11 @@ No meaningful cross-repo references found.
 
 - The module declares pair-bound measurement, delimiter-safe addresses, separate status/mode/renderability, and explicit failed-measurement states; its source pane combines the inventory with attribution. [40]
 - **The wire value this module builds, with the count checked against the list and the unrepresentable rule enforced at construction.** Anchor: `ReviewSourceInventory` [58]
+
+- The current shared tuple combines raw metadata and numstat in one NUL-safe command, with parsed-diff options, --no-abbrev and no renames. [28]
+- One combined Git observation, unavailable/partial answers, and available-only request-local memoization. [29]
+- Historical _raw_records reference retained; the current mixed raw/numstat parser is _diff_records and validates metadata through _raw_record. [31]
+- Historical separate _content_classification reference retained; classification is now parsed with raw records inside _diff_records. [32]
+- The retained parsed-diff test checks PARSED_DIFF_OPTIONS in the current combined _RAW_ARGS and prefix/colour/driver options in code.BLOB_DIFF_ARGS. The former separate raw/numstat tuple account is historical. [38]
+- One combined raw/numstat Git question with --no-abbrev, --no-renames and -z. [42]
+- **The measurement itself: the two object ids, the delimiter-safe read, the content classification, the partition into carried and uncarried changes, and the unavailable answers that are never empty change sets.** [48]

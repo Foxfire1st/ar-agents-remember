@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "a984937cc69ffe98b99e16153368d00cb55da34a",
-    "commit": "240837bff2cb0e7e55a2ff144963dfa7d316eba1",
+    "codeTree": "22c1eee3f4abb43c540e718fbbb088d47a46e02a",
+    "commit": "6ac80c9f59ef296e6385a8fe49dcd5addace9c87",
     "role": "curator",
-    "statement": "Re-read docs/FAQ.md's memory-speed answer at LRL-R07: the knowledge index is still keyed by the index format and record-model revision and still reused across a code change, cards are still read by path, and the build now also reuses parsed documents without changing any statement the answer makes.",
-    "task": "261128-LRL-L7",
+    "statement": "Updated docs/FAQ.md at candidate tree 22c1eee3 to list all 12 knowledge_read views including curation_bundle while keeping memory-discovery and speed answers accurate.",
+    "task": "261130-FEA-L4",
     "uncommitted": true
   },
   "document": "docs/FAQ.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 18,
+  "revision": 19,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -119,17 +119,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-30T06:41:43+01:00",
+    "at": "2026-12-02T17:46:23+01:00",
     "by": "agent",
-    "effort": "unknown",
-    "harness": "hermes",
-    "leaf": "261128-LRL-L7",
-    "model": "deepseek:deepseek-flash",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261130-FEA-L4",
+    "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "29cba5fa-0b5a-55b7-bbb5-a9394b841b61",
-    "task": "261128-LRL",
-    "unknown": {
-      "effort": "the launch receipt does not hold the effort"
-    }
+    "seat": "e7a94c15-3b62-4e8d-9f04-2d51a8c3b719",
+    "task": "261130-FEA"
   }
 }

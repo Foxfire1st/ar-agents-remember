@@ -81,16 +81,16 @@
       ]
     },
     "13": {
-      "note": "The run entry point it re-exports (since MIK-R09 a Git call that fails or times out makes the run `incomplete` naming `git`).\n\nAnchor: \"def compute_worklist(\"",
+      "note": "The run entry point it re-exports (since MIK-R09 a Git call that fails or times out makes the run `incomplete` naming `git`).",
       "targets": [
         {
           "anchor": {
-            "blob": "2c39cab20d4cd29defc1d2c9909c2aa8316c5208",
-            "content": "sha256:fb3b20aa8774fb1145395bfad3294a0c90c036c27d964036c37807365e3e9bae",
+            "blob": "5526dc0e62c9a29026f9ad3f9b96a9cba7fde297",
+            "content": "sha256:35d590d8b1bd7adfd3e29b850d2d0354471b0f2a2938b78283550c4e931ab3c2",
             "locator": {
-              "end": 216,
+              "end": 252,
               "kind": "line_range",
-              "start": 204
+              "start": 223
             },
             "path": "mcp/src/agents_remember/application/knowledge_worklist/compute.py"
           },

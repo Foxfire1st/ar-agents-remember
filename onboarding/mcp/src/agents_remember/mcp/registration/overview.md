@@ -65,7 +65,7 @@ Memory quality receives one mode-discriminated request and dispatches sync/start
 
 The knowledge family selects converted memory roots rather than exposing database-path or caller-namespace inputs. Read receives the workspace default repository and coordination-root cache location separately; the caller's `repositoryRoot` is forwarded as supplied. Diff receives `coordination_root` for writing the full comparison report; integrity takes the server alone. The registered family contains no change or project tool. The family mounts four operations: read, diff, integrity and write. `knowledge_write` carries the command's leaf, crossing and wave target selection, takes server settings for a raise, plans by default and writes only with the explicit file-write flag, then returns the report or a refusal — the same plan, write, refusal and report behaviour as the command route, with its admission boundary and no Git commit.
 
-The read description advertises `Read memory. Views:` naming eleven views — `source_context`, `invariant`, `family`, `record`, `records`, `impact`, `search`, `weakness`, `dependent`, `writers`, and `consolidation_proposal` (`masterId`) — notes automatic code-tree pairing via `repo_id`/`contractPath`/`memoryRoot` with `repositoryRoot`/`codeTreeId` override, notes `recordId`/`recordIds` accept text IDs (`INV-`/`WKN-`/`DPD-`), names the CLI write commands (`agents-remember knowledge-ingest` and `agents-remember knowledge-bootstrap`), and points to `docs/reference/mcp-tools.md`. Stable ordering, paging, continuations, route-chain rows, and family-complete internal selection remain owned by the knowledge reader application layer.
+The read description advertises `Read memory. Views:` naming twelve views — `source_context`, `invariant`, `family`, `record`, `records`, `impact`, `search`, `weakness`, `dependent`, `writers`, `consolidation_proposal` (`masterId`), and `curation_bundle` (`contractPath`) — notes automatic code-tree pairing via `repo_id`/`contractPath`/`memoryRoot` with `repositoryRoot`/`codeTreeId` override, notes `recordId`/`recordIds` accept text IDs (`INV-`/`WKN-`/`DPD-`), names the CLI write commands (`agents-remember knowledge-ingest` and `agents-remember knowledge-bootstrap`), and points to `docs/reference/mcp-tools.md`. Stable ordering, paging, continuations, route-chain rows, and family-complete internal selection remain owned by the knowledge reader application layer.
 
 Integrity now accepts `memoryRoot`, `codeRoot`, `contractPath`, and `baseCommits`, constructing `IntegrityCheckRequest`. Its description names validator output and the leaf's latest change-to-knowledge worklist. The former `databasePath`/`repositoryId` and `runId`/`inputDigest` registration accounts no longer describe this wire signature.
 
@@ -222,11 +222,8 @@ The mounted `knowledge_read` registration describes the `writers` view as per-wr
 
 - Current composed PUBLIC_TOOLS declares 44 ordinary names; the 41-name predecessor membership is historical. This is source declaration only, not runtime advertisement or execution. [29]
 [2] mcp/src/agents_remember/mcp/registration/knowledge.py — lines 95-97
-- `_register_knowledge_read` binds `knowledge_read` with `view` before optional `memoryRoot` and delegates to `tools.knowledge_read_payload`. [3]
 
-- `knowledge_read` accepts nullable `compact: bool | None = None` alongside its pairing and query selectors. [4]
 
-- `knowledge_read`'s docstring advertises all eleven views, compact defaults, optional `memoryRoot`, and both CLI writer commands within 500 characters. [5]
 
 - The integrity registrar mounts `knowledge_integrity_check` for converted-tree validation and leaf worklist reporting. [6]
 
@@ -259,6 +256,10 @@ The mounted `knowledge_read` registration describes the `writers` view as per-wr
 
 
 
-- The mounted knowledge tool registrar delegates read, diff, integrity and writing to their distinct registrations. [22]
 
 - The ordered ordinary registrar tuple includes explainer control, and the same server adds the bound explainer surface only for a launch that bound it as an explainer seat. [41]
+
+- `_register_knowledge_read` binds `knowledge_read` with `view` before optional `memoryRoot` and delegates to `tools.knowledge_read_payload`. [3]
+- `knowledge_read` accepts nullable `compact: bool \| None = None` alongside its pairing and query selectors. [4]
+- `knowledge_read`'s docstring advertises all twelve views (including `curation_bundle`), compact defaults, optional `memoryRoot`, and both CLI writer commands inside the 500-character raw description ceiling. [5]
+- The mounted knowledge tool registrar delegates read, diff, integrity and writing to their distinct registrations. [22]

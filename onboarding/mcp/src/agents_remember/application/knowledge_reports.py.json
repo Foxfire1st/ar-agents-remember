@@ -1,18 +1,37 @@
 {
   "path": "mcp/src/agents_remember/application/knowledge_reports.py",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "d5fa5657254ff07aed5530578033aa8738c81f56",
+        "content": "sha256:a5dbe4fc7e2cfbc412c00b32553e613bae71b90d001d73cbfefe8f63b129b77e",
+        "locator": {
+          "kind": "symbol",
+          "name": "write_report_pair"
+        }
+      },
+      "id": "RLZ-3E08CH",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "fea-r04-curation-bundle",
+        "leaf": "261130-FEA-L4"
+      },
+      "rationale": "Publishes colon-free content-addressed <stem>-<16hex>.json/.md pairs with exact SHA-256 reuse, foreign 16-hex collision fallback to 64-hex, upfront combined budget admission, and atomic rollback cleanup.",
+      "role": "propagation-persistence"
+    }
+  ],
   "references": {
     "1": {
       "note": "Report placement resolves the caller bound contract or the admitted log root, not ambient-session adoption.\n\nAnchor: lines 51-95",
       "targets": [
         {
           "anchor": {
-            "blob": "f2b40e5cd780fb4c7b7e3f6cf3154a8eb39d882e",
+            "blob": "d5fa5657254ff07aed5530578033aa8738c81f56",
             "content": "sha256:2d82853f637ea66b649295b2eae4773d1984abfc734a9c4e829b50ce57215326",
             "locator": {
-              "end": 95,
+              "end": 103,
               "kind": "line_range",
-              "start": 51
+              "start": 59
             }
           },
           "kind": "code"
@@ -24,7 +43,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f2b40e5cd780fb4c7b7e3f6cf3154a8eb39d882e",
+            "blob": "d5fa5657254ff07aed5530578033aa8738c81f56",
             "content": "sha256:4698dd43e703cac86af1a8a11968830b42795212e117ffee85d1f54ac55d2c79",
             "locator": {
               "kind": "symbol",
@@ -40,11 +59,60 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f2b40e5cd780fb4c7b7e3f6cf3154a8eb39d882e",
+            "blob": "d5fa5657254ff07aed5530578033aa8738c81f56",
             "content": "sha256:552ccc9a2b1a369f02ad66989675e481c0151043c32e459fdcec7d97e58490e3",
             "locator": {
               "kind": "symbol",
               "name": "_admission"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "`write_report_pair` publishes colon-free content-addressed JSON/Markdown pairs with exact SHA-256 reuse, 16-hex foreign-collision fallback via `_short_taken`/`_markdown_names_other`, upfront combined budget admission (`_pair_admission`), and atomic rollback cleanup.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d5fa5657254ff07aed5530578033aa8738c81f56",
+            "content": "sha256:a5dbe4fc7e2cfbc412c00b32553e613bae71b90d001d73cbfefe8f63b129b77e",
+            "locator": {
+              "kind": "symbol",
+              "name": "write_report_pair"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "d5fa5657254ff07aed5530578033aa8738c81f56",
+            "content": "sha256:f97000db9d4cdbb35bee65afa1d67d96efd129805ae3daee3b9b9836fdae707d",
+            "locator": {
+              "kind": "symbol",
+              "name": "_short_taken"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "d5fa5657254ff07aed5530578033aa8738c81f56",
+            "content": "sha256:c5f8ab3e8ac9249442f30d468a540581a04d6ff9d55dac46e1deafd6fd3aeab7",
+            "locator": {
+              "kind": "symbol",
+              "name": "_markdown_names_other"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "d5fa5657254ff07aed5530578033aa8738c81f56",
+            "content": "sha256:e34dcb9f5352b8e1d49937074f216917202ab062a0dfe7fb49a77ee99188d873",
+            "locator": {
+              "kind": "symbol",
+              "name": "_pair_admission"
             }
           },
           "kind": "code"

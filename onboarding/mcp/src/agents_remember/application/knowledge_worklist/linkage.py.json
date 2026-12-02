@@ -1,14 +1,33 @@
 {
   "path": "mcp/src/agents_remember/application/knowledge_worklist/linkage.py",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "2c230ccf2dc82aedc6b3f69565a512ebbb2be9a6",
+        "content": "sha256:820c4e053a3eff235c57ae3bd20ab21b5b0985c2c003db95dcaacc397fb56771",
+        "locator": {
+          "kind": "symbol",
+          "name": "change_linkage_with_hunks"
+        }
+      },
+      "id": "RLZ-HN7JJ7",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "fea-r04-curation-bundle",
+        "leaf": "261130-FEA-L4"
+      },
+      "rationale": "Exposes per-hunk LinkedHunk intersections beside the unchanged change_linkage document without duplicating hunk math.",
+      "role": "support"
+    }
+  ],
   "references": {
     "1": {
       "note": "Measures whether changed files and actual changed hunk lines intersect recorded realization/proof ranges on their own comparison sides. A delete-only hunk cannot borrow a C span; an insertion-only hunk cannot borrow a B span. Non-text linkage requires whole-file coverage rather than any symbol at that path. Resolved recorded ranges are linkage observations, not an authored acceptance or invariant-effect judgment.",
       "targets": [
         {
           "anchor": {
-            "blob": "6d7207b62870c112ca4f25941c37846c0152a38a",
-            "content": "sha256:9e76e548410e6befe90255517394fca5b4e55df84d2660ef9927406e236234b3",
+            "blob": "2c230ccf2dc82aedc6b3f69565a512ebbb2be9a6",
+            "content": "sha256:3ce3c8eb7cbc83bba3a7a3707ed8945c59c025aff94ae9a2ba0d8fe68696da50",
             "locator": {
               "kind": "file"
             }
@@ -18,16 +37,16 @@
       ]
     },
     "2": {
-      "note": "A path’s computed placements and intersections are shared, while the worklist receives the same linked boolean.\n\nAnchor: `_Linkage._change`",
+      "note": "A path’s computed placements and intersections are shared, while the worklist receives the same linked boolean.",
       "targets": [
         {
           "anchor": {
-            "blob": "6d7207b62870c112ca4f25941c37846c0152a38a",
-            "content": "sha256:0fb01d1043a945f29f229f795c002a31f504583a6745d12db961ecb3280beb8a",
+            "blob": "2c230ccf2dc82aedc6b3f69565a512ebbb2be9a6",
+            "content": "sha256:b86c272fee6c4546ca2cb3ca6b791f8556e70b280e81602be06fbfe99e8197b6",
             "locator": {
-              "end": 65,
+              "end": 94,
               "kind": "line_range",
-              "start": 37
+              "start": 61
             }
           },
           "kind": "code"
@@ -39,11 +58,38 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6d7207b62870c112ca4f25941c37846c0152a38a",
+            "blob": "2c230ccf2dc82aedc6b3f69565a512ebbb2be9a6",
             "content": "sha256:8912f9f67746b904bd5a452b7503ed165cd7c2e8ac09e8ead7b4c1a83286919b",
             "locator": {
               "kind": "symbol",
               "name": "_classify_hunk"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "`change_linkage_with_hunks` returns per-hunk `LinkedHunk` intersections beside the unchanged `change_linkage` document.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "2c230ccf2dc82aedc6b3f69565a512ebbb2be9a6",
+            "content": "sha256:d3f4410debf589c4b2d8a767c320c61c22f3cc85849e7a10f08fed9e364d85a8",
+            "locator": {
+              "kind": "symbol",
+              "name": "LinkedHunk"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "2c230ccf2dc82aedc6b3f69565a512ebbb2be9a6",
+            "content": "sha256:820c4e053a3eff235c57ae3bd20ab21b5b0985c2c003db95dcaacc397fb56771",
+            "locator": {
+              "kind": "symbol",
+              "name": "change_linkage_with_hunks"
             }
           },
           "kind": "code"

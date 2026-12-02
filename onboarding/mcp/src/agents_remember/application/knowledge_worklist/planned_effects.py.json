@@ -90,16 +90,16 @@
       ]
     },
     "12": {
-      "note": "Step 5 of the run: marks, items and the summary.\n\nAnchor: `reconcile_planned_effects`; `plannedEffects`",
+      "note": "Step 5 of the run: marks, items and the summary.",
       "targets": [
         {
           "anchor": {
-            "blob": "2c39cab20d4cd29defc1d2c9909c2aa8316c5208",
+            "blob": "5526dc0e62c9a29026f9ad3f9b96a9cba7fde297",
             "content": "sha256:bc7530d259c8e27158086e8395c83f398aaf9c3dc2569ad4995f3c5a428785db",
             "locator": {
-              "end": 273,
+              "end": 310,
               "kind": "line_range",
-              "start": 271
+              "start": 308
             },
             "path": "mcp/src/agents_remember/application/knowledge_worklist/compute.py"
           },
@@ -107,12 +107,12 @@
         },
         {
           "anchor": {
-            "blob": "2c39cab20d4cd29defc1d2c9909c2aa8316c5208",
+            "blob": "5526dc0e62c9a29026f9ad3f9b96a9cba7fde297",
             "content": "sha256:6bc3601a3acc15488d835cf66bf0737e1f2564b23f64418cbc6aec5c7d045281",
             "locator": {
-              "end": 294,
+              "end": 333,
               "kind": "line_range",
-              "start": 293
+              "start": 332
             },
             "path": "mcp/src/agents_remember/application/knowledge_worklist/compute.py"
           },
@@ -120,12 +120,12 @@
         },
         {
           "anchor": {
-            "blob": "2c39cab20d4cd29defc1d2c9909c2aa8316c5208",
-            "content": "sha256:c712cb2a637c363c70718d77d6a753b1c303d0fb264ccdc7dd29f673a5b920fa",
+            "blob": "5526dc0e62c9a29026f9ad3f9b96a9cba7fde297",
+            "content": "sha256:ed847b9296ba6e853e462fb019fb44c0e70235c5c522d5fd47c5a5e0313eeaa9",
             "locator": {
-              "end": 336,
+              "end": 315,
               "kind": "line_range",
-              "start": 336
+              "start": 308
             },
             "path": "mcp/src/agents_remember/application/knowledge_worklist/compute.py"
           },

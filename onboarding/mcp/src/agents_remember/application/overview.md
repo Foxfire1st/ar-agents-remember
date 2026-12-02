@@ -38,7 +38,7 @@ A role launch resolves canonical sprint/master/leaf selections through task topo
 `read_files.py` composes the registered `read_ar_files` naming route: source existence, governing card location or no card, record-state counts and actionable IDs/kinds/states/card headings. A fuller answer can list governing overviews once and add bounded rule text and a brief pointer for eligible paths. If the minimum full rows exceed the answer budget, compact rows keep every path and its available brief pointer and freshness. The reader reports a missing, older or unrecognized saved brief without writing memory files. The next write covering the file or its folder renews a missing or older saved brief when the writer can refresh it. The source, card and overview bodies remain in their files. The reader uses no `published_intent`, session-delivery state or continuation. An unconverted tree is named as `memoryState="unconverted"` and supplies no card; source existence is independent of whether a governing card can be named.
 Source existence is checked before card lookup, so a source-absent row has no card, card-state counts or brief. The separate weakness and dependent-document counts can be returned before the existence check. `read_files_format` remains an internal format owner, not the retired body-serving response contract.
 
-The separate `knowledge_read` route selects text trees through derived indexes. Request-level defaults live in [`knowledge_read_defaults.py`](knowledge_read_defaults.py.md): `resolve_memory_root` resolves omitted `memoryRoot` (`memoryRoot` > `contractPath` > `repo_id`, refusing bare `repo_id` inside a leaf enclosure), `names_worktree_relative_locations` determines relative vs absolute row locations from the resolved root, and `effective_compact` defaults `impact` and `dependent` to `compact=True` while honoring explicit overrides. Its source-context path selections use family-complete selection and continuation machinery: entries at the path, their invariants, one expanded family hop, other families advertised without recursive expansion, and the governing route chain. A family seed expands that family directly. Currentness observes the code tree the read names; it does not replace that tree with working-tree bytes. A read with an explicit code tree observes that tree. A checkout read without one uses its commit when clean and holds a working-tree capture when dirty. The working-tree selector requests a capture directly.
+The separate `knowledge_read` route selects text trees through derived indexes. Request-level defaults live in [`knowledge_read_defaults.py`](knowledge_read_defaults.py.md): `resolve_memory_root` resolves omitted `memoryRoot` (`memoryRoot` > `contractPath` > `repo_id`, refusing bare `repo_id` inside a leaf enclosure), `names_worktree_relative_locations` determines relative vs absolute row locations from the resolved root, and `effective_compact` defaults `impact` and `dependent` to `compact=True` while honoring explicit overrides. Its source-context path selections use family-complete selection and continuation machinery: entries at the path, their invariants, one expanded family hop, other families advertised without recursive expansion, and the governing route chain. A family seed expands that family directly. Currentness observes the code tree the read names; it does not replace that tree with working-tree bytes. A read with an explicit code tree observes that tree. A checkout read without one uses its commit when clean and holds a working-tree capture when dirty. The working-tree selector requests a capture directly. The `curation_bundle` view (`knowledge_curation_bundle/{__init__,builder,render_md,view}.py`) bypasses derived-index selection and `resolve_memory_root`, captures dirty code worktrees read-only through `capture_worktree` + Git alternates (`object_inputs` threaded through `review_source_inventory.py` and `review_rename_inference.py`), reuses one `compute_worklist_run` + `_leaf_completed` (`worklist_onboarding` with `cache_directory=None` and `leaf_completion.py::settled_unexplained`) without writing `.git/objects`, `knowledge-worklist.json`, or `<coord>/runtime/`, and publishes a content-addressed `ar-curation-bundle/v1` JSON+Markdown pair via `knowledge_reports.py::write_report_pair` (shared with CLI `knowledge-worklist --bundle-dir`).
 
 The file writer reads a handoff, authors records/entries/history, mechanically carries surviving anchors and validates the whole output before writing. During a merge it validates against both merge parents, `HEAD` and `MERGE_HEAD`, each converted when the candidate needs it, and the memory-quality check reads the same bases through `knowledge_writer/base_side.py`. A proof may name a JavaScript or TypeScript case by its exact lines when no name reaches it, and a still_rejected reconsideration row may re-point a fired link to where its code now lives; the range is resolved in `knowledge_writer/case_proof.py`, the re-point in `knowledge_writer/repoint.py`, and the command's own raise refusal and its four fixed causes in `knowledge_write_command.py`. A `raise` the command cannot publish is refused whole and names the mounted `knowledge_write` with the absolute contract and hand-off paths. Onboarding rows receive candidate source sets and counted flags, and the writer compares cards against the readable recorded leaf memory base in the candidate's format. An unavailable recorded comparison uses a persisted count for the subject when present, then the operation base. Leaf worklist, trace and live review use the memory base recorded by the leaf contract, with ancestry established against the memory worktree's HEAD or the judged memory commit. Membership/no-family and decision/facet record rows use canonical subject aliases, stable rerun identities and candidate revisions; foreign-owner evidence survives reason-only rewrites without duplication. Family history rows delegate to `knowledge_writer/family_rows.py` using `reached_family` member facts from the persisted worklist: an empty or omitted `examined` list is admitted only when both the worklist item and the produced family record have no members (regardless of status), and a member absent from K_C resolves to its persisted base revision (`>= 1`) so writer admission matches `knowledge_gate`. New row kinds do not authorize unsupported producers. Registry-declared writer reports allow across-run repair and name the later refusing route. The existing overview-order/numbered-citation validation and task-owned reconsideration questions remain. File writing is explicit and is not Git acceptance.
 
@@ -137,7 +137,7 @@ Requirement endpoint resolution is reporting: unresolved links remain authored a
 
 ### Knowledge reads and currentness
 
-Public `knowledge_read` provides eleven views — `source_context`, `invariant`, `family`, `record`, `records`, `impact`, `search`, `weakness`, `dependent`, `writers` (including consolidation pass outcome columns), and `consolidation_proposal` (`masterId`). The first three use tree-bound paging. `weakness` and `dependent` list their record kinds with `rows:<n>` mark cursors; `record` is an unpaged projection selected by a `recordId` text identity (for example `INV-…` or `FAM-…`). The record view serves a bounded field, link-state and timeline projection with the record's location and no record prose; the paged views and the record view share one truth delegation, so the mounted answer and the dashboard record view cannot disagree about a link's state. Factored shared writer, report and code-observation owners keep their own guards: moving writer construction into the application module transfers no admission, refusal or report boundary to the mounted route. Removed review-matrix/curation-queue mechanisms and canonical supporting-record tables are not reintroduced by surviving read helpers. Derived-index storage has its own declared schema rather than a registry of openable canonical generations. Historical generation migration, mixed-generation comparison and portable export/import claims remain history.
+Public `knowledge_read` provides twelve views — `source_context`, `invariant`, `family`, `record`, `records`, `impact`, `search`, `weakness`, `dependent`, `writers` (including consolidation pass outcome columns), `consolidation_proposal` (`masterId`), and `curation_bundle` (`contractPath`). The first three use tree-bound paging. `weakness` and `dependent` list their record kinds with `rows:<n>` mark cursors; `record` is an unpaged projection selected by a `recordId` text identity (for example `INV-…` or `FAM-…`). The record view serves a bounded field, link-state and timeline projection with the record's location and no record prose; the paged views and the record view share one truth delegation, so the mounted answer and the dashboard record view cannot disagree about a link's state. Factored shared writer, report and code-observation owners keep their own guards: moving writer construction into the application module transfers no admission, refusal or report boundary to the mounted route. Removed review-matrix/curation-queue mechanisms and canonical supporting-record tables are not reintroduced by surviving read helpers. Derived-index storage has its own declared schema rather than a registry of openable canonical generations. Historical generation migration, mixed-generation comparison and portable export/import claims remain history.
 
 Record standing and source currentness answer different questions. The selected memory index supplies the derived `recordState` and writer of the shown revision. The selected code tree determines whether its attributed source evidence is current, stale or unverifiable. Compact tool rows use a role/model string. Dashboard record summaries carry the writer's role, harness and model. The `writers` view counts revisions by role, harness and model and retains the complete per-writer rows and contributing revision IDs in a caller-readable report. The tool answer keeps a bounded subset, totals and the report's path.
 
@@ -330,7 +330,6 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/application/review
 - **The acquisition owner: exact-path lookup, only `exact_recorded_blob` resolving, unread sides licensing nothing, R05's damage and empty-generation readers consumed.** [53]
 - **The task-context pair measurement and the receipt asked twice, so a record that breaks mid-read is stated, never raised.** [54]
 - **The comparison's reader over its own two open snapshots, and the adapter's verbatim carry.** [55]
-- The pane that reads the partition instead of recomputing it, with every count scoped or reasoned. [57] [420]
 - **The keystone record: the manifest, the layout under the one durable root, the deletion record, the re-derived id and the directory-name agreement.** [58]
 - **The two deletion owners differ in order: the code-pin release writes the history record before it deletes the retained object (`review_comparison_reclamation.py:103-119`), while the snapshot discard measures and removes the artifact during the deletion's construction and writes its record afterwards (`:196-208`); both carry the measured digest, and a refused verification removes nothing.** [64]
 - **The read-back: one state per channel (four of them since ICR-R21@v1), `unavailable_channels()`, and the live pin measurement leading the release history.** [65]
@@ -454,12 +453,10 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/application/review
 - A memory tree other than converted names no governing card. [243]
 
 - **The route's new owner of the source half: the inventory's own statement of why it is measured from the pair, why the Git interface is delimiter-safe, and why a failed measurement is a state rather than an empty list.** [244]
-- The one observation both the review's inventory and the comparison's expansion read, with the two Git questions it asks. [245] [432]
 - **The inventory value and the two honesty rules: the count is the list's own length, and a name that is not valid text is carried by its byte form in a measured, partial inventory.** [246]
 - **The source pane: the inventory first and unconditionally, then the comparison's own attribution facts carried verbatim or stated as not measured.** [247]
 - **The task-context entry: no comparison faked, the inventory rendered in all three states, the candidate re-checked before publication, and the reason it states — including an absent dataset half.** [249]
 - Current boundary: compose_review still measures the bound source pair and inventory before selector or knowledge-availability branching, independently of record selection. The old _review_matrix acquisition step alone is retired; no records page is composed from it. References and targets retained for custody. Historical account: **The composition that measures first and branches second, so no knowledge availability can remove a source change from the list.** [250]
-- **The comparison's expansion seam is now a delegation, so this route has one implementation of "what did these two trees change".** [252]
 - Direct policy discovery is separated from independent family composition. [254]
 - Both family sides use the existing family/head/roster owners. [255]
 - Ambiguity remains explicit rather than selecting a membership-bearing head. [256]
@@ -522,7 +519,6 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/application/review
 - The whole verified selection a page is cut from. [296]
 - The kind, registered on import. [298]
 - The reconciliation and its matching. [299]
-- Step 5 of the run. [300]
 
 
 - The kind, registered on import. [303]
@@ -582,7 +578,6 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/application/review
 - The gate's non-text linkage, unknown over a side not read whole (F3). [358]
 
 
-- The worklist and reviewer share `change_hunks` for text hunks and file-level changes. The worklist uses `non_text_linked` for file-level linkage. [360]
 
 
 
@@ -594,7 +589,6 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/application/review
 - The gate memo’s key binds the recorded memory base and the judged memory commit or observed leaf HEAD. Reuse rechecks the reads consumed by the verdict. [366]
 
 
-- The symmetric linkage. [369]
 
 
 - The facts computed once per read over the lane; a dataset review unchanged. [370]
@@ -740,7 +734,6 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/application/review
 - The historical ICR-L34 receipt/generation namespace account is superseded. Current review_namespace reads the derived KnowledgeIndex repository identity or keeps the requested repository; it does not consult receipt or baseline-generation files. Pair preflight remains its separate shared owner. [237]
 - **Historical source-bound reference account, not an operative override:** **The case module that measures this route's half of the change through the real resolution, the real capture, the real comparison and the served payload.** [238]
 - **Historical source-bound reference account, not an operative override:** **The route's new owner of the source half: the inventory's own statement of why it is measured from the pair, why the Git interface is delimiter-safe, and why a failed measurement is a state rather than an empty list.** [244]
-- **Historical source-bound reference account, not an operative override:** The one observation both the review's inventory and the comparison's expansion read, with the two Git questions it asks. [245]
 - **Historical source-bound reference account, not an operative override:** **The inventory value and the two honesty rules: the count is the list's own length, and a name that is not valid text is carried by its byte form in a measured, partial inventory.** [246]
 - **Historical source-bound reference account, not an operative override:** **The source pane: the inventory first and unconditionally, then the comparison's own attribution facts carried verbatim or stated as not measured.** [247]
 - **Historical source-bound reference account, not an operative override:** **The declaration of the inventory's own limit at the top level of the response.** [251]
@@ -754,7 +747,6 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/application/review
 - **Historical source-bound reference account, not an operative override:** Reopen from tree ids, naming every tree Git can no longer produce. [322]
 
 - **Historical source-bound reference account, not an operative override:** The live pair dispatches a converted leaf to trees. [325]
-- **Historical source-bound reference account, not an operative override:** The leaf route settles uncovered items and keeps needed rows. [330]
 
 - **Historical source-bound reference account, not an operative override:** History rows by the item's subject and its `facts.row`. Anchor: `_row_subjects` [342]
 
@@ -762,7 +754,6 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/application/review
 - **Historical source-bound reference account, not an operative override:** The entry's count on the summary. [362]
 
 
-- The leaf worklist accepts exact candidate trees. Direct landing supplies its own explicit sides to the same worklist composition. [368]
 
 
 - **Historical source-bound reference account, not an operative override:** The composition's one call. [373]
@@ -790,13 +781,11 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/application/review
 - **Historical source-bound reference account, not an operative override:** The leaf-wide parts: memo, one recorded computation, one more when an input moved, then the inputs_changing refusal; a process failure is refused and not kept. [409]
 
 - **Historical source-bound reference account, not an operative override:** A live comparison's worklist comes from the isolated computation over the captured trees. [410]
-- **Historical source-bound reference account, not an operative override:** The one observation both the review's inventory and the comparison's expansion read, with the two Git questions it asks. [432]
 
 - **Historical source-bound reference account, not an operative override:** The leaf-wide parts: memo, one recorded computation, one more when an input moved, then the inputs_changing refusal; a process failure is refused and not kept. [440]
 
 - **Historical source-bound reference account, not an operative override:** The adapter's re-export of the sibling surface, which is what keeps the dashboard CLI's import resolving. [450]
 - **Historical source-bound reference account, not an operative override:** The adapter's re-export of the sibling surface, which is what keeps the dashboard CLI's import resolving. [451]
-- **Historical source-bound reference account, not an operative override:** The one observation both the review's inventory and the comparison's expansion read, with the two Git questions it asks. [245] [432]
 - **Historical source-bound reference account, not an operative override:** The adapter's re-export of the sibling surface, which is what keeps the dashboard CLI's import resolving. [450] [451]
 
 
@@ -904,3 +893,14 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/application/review
 - `KnowledgeSide.record_file_changed` and the three worklist comparison sites (`knowledge_changes`, `_Evaluation._record_file_trigger`, `touched_record_items`) treat canonical state-conversion-only record JSON diffs as untouched while preserving move, sidecar, non-legacy status, writer, and formatting detection. [544]
 
 - Task application authoring is distinct from observation: removed get/read_steps return operation-removed and canonical-file guidance, while surviving linkage_report writes its facts report and delivers counts/location. Ordinary writes and review mutations have phrase/reviewState delivery separate from their whole identity, preview and synchronization records. The by-file input branch reads one absolute regular UTF-8 input once before checking its measured byte budget. Role launch preparation supplies the own leaf and declared requirements with explicit missingCopies; later publication refreshes that set transactionally. None of these adapters moves canonical task, approval, projection, observer or coherence authority. [487]
+
+- **The pane that reads the partition instead of recomputing it, with every count scoped or reasoned.** [57]
+- **Historical source-bound reference account, not an operative override:** The one observation both the review's inventory and the comparison's expansion read, with the two Git questions it asks. [245]
+- **The comparison's expansion seam is now a delegation, so this route has one implementation of "what did these two trees change".** [252]
+- Step 5 of the run. [300]
+- **Historical source-bound reference account, not an operative override:** The leaf route settles uncovered items and keeps needed rows. [330]
+- The worklist and reviewer share `change_hunks` for text hunks and file-level changes. The worklist uses `non_text_linked` for file-level linkage. [360]
+- The leaf worklist accepts exact candidate trees. Direct landing supplies its own explicit sides to the same worklist composition. [368]
+- The symmetric linkage. [369]
+- **The pane that reads the partition instead of recomputing it, with every count scoped or reasoned.** [420]
+- **Historical source-bound reference account, not an operative override:** The one observation both the review's inventory and the comparison's expansion read, with the two Git questions it asks. [432]

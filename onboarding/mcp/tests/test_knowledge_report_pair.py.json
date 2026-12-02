@@ -1,0 +1,187 @@
+{
+  "path": "mcp/tests/test_knowledge_report_pair.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "7132891443ee0de47a90808251c2a4bc4d635647",
+        "content": "sha256:aade763e709dc157755db627084eff2f241a45ecf77168e7524d8727402ee13e",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_failed_markdown_publish_leaves_no_pair_and_no_part"
+        }
+      },
+      "facet": "Demonstrates atomic rollback removes both published JSON and .part files when Markdown publish fails.",
+      "id": "PRF-3PMS36",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "fea-r04-curation-bundle",
+        "leaf": "261130-FEA-L4"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7132891443ee0de47a90808251c2a4bc4d635647",
+        "content": "sha256:f21d29314a5038bd623fb165752f1ad23e0b7f05e91fc4c02c02ed56f169d95e",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_an_over_budget_pair_is_refused_before_either_file_is_created"
+        }
+      },
+      "facet": "Demonstrates upfront combined json+md budget admission refuses report-unwritable before creating either file.",
+      "id": "PRF-D2DF1W",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "fea-r04-curation-bundle",
+        "leaf": "261130-FEA-L4"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7132891443ee0de47a90808251c2a4bc4d635647",
+        "content": "sha256:2f91f92e8e8b463ea4c3451a895e72ed3f5244fb02888ce27fe46bc625e7e51f",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_failed_json_publish_leaves_no_part"
+        }
+      },
+      "facet": "Demonstrates atomic rollback leaves no residual .part or sibling files when JSON publish fails.",
+      "id": "PRF-GPGVX7",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "fea-r04-curation-bundle",
+        "leaf": "261130-FEA-L4"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7132891443ee0de47a90808251c2a4bc4d635647",
+        "content": "sha256:5fffdff91aa0b534394a2badb76b0e6ce470c8eb1dbb885eb198198cbdf8b96b",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_partial_pair_missing_json_is_rebuilt_at_the_short_name"
+        }
+      },
+      "facet": "Demonstrates a partial pair missing JSON is rebuilt atomically in place at the 16-hex short name via stray Markdown digest inspection.",
+      "id": "PRF-Q5XSPP",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "fea-r04-curation-bundle",
+        "leaf": "261130-FEA-L4"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7132891443ee0de47a90808251c2a4bc4d635647",
+        "content": "sha256:e723abc6ec10aef34daf05a7de4509dab04610b1d585c5dca1fbb13ac2b1823b",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_16_hex_collision_falls_back_to_the_full_digest"
+        }
+      },
+      "facet": "Demonstrates a genuine foreign-digest 16-hex collision widens to the full 64-hex digest without overwriting the existing pair.",
+      "id": "PRF-Q78XKJ",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "fea-r04-curation-bundle",
+        "leaf": "261130-FEA-L4"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7132891443ee0de47a90808251c2a4bc4d635647",
+        "content": "sha256:1b67c7f17eb50cd58ffa4800fc96bd65ab424f47e4f647a116f6b679086f4850",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_pair_takes_a_colon_free_name_and_reuses_an_identical_pair"
+        }
+      },
+      "facet": "Demonstrates colon-free <stem>-<16hex>.json/.md naming and exact SHA-256 content-match reuse.",
+      "id": "PRF-Y5WG3V",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "fea-r04-curation-bundle",
+        "leaf": "261130-FEA-L4"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Verifies colon-free naming, exact SHA-256 reuse, stale-pair replacement, and upfront combined-budget refusal before file creation.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7132891443ee0de47a90808251c2a4bc4d635647",
+            "content": "sha256:1b67c7f17eb50cd58ffa4800fc96bd65ab424f47e4f647a116f6b679086f4850",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_pair_takes_a_colon_free_name_and_reuses_an_identical_pair"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "7132891443ee0de47a90808251c2a4bc4d635647",
+            "content": "sha256:f21d29314a5038bd623fb165752f1ad23e0b7f05e91fc4c02c02ed56f169d95e",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_an_over_budget_pair_is_refused_before_either_file_is_created"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "Verifies partial-pair rebuild at the 16-hex short name for missing JSON or Markdown, 16-hex foreign-digest collision widening to 64-hex, and atomic rollback on injected JSON or Markdown publish failure.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7132891443ee0de47a90808251c2a4bc4d635647",
+            "content": "sha256:5fffdff91aa0b534394a2badb76b0e6ce470c8eb1dbb885eb198198cbdf8b96b",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_partial_pair_missing_json_is_rebuilt_at_the_short_name"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "7132891443ee0de47a90808251c2a4bc4d635647",
+            "content": "sha256:e723abc6ec10aef34daf05a7de4509dab04610b1d585c5dca1fbb13ac2b1823b",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_16_hex_collision_falls_back_to_the_full_digest"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "7132891443ee0de47a90808251c2a4bc4d635647",
+            "content": "sha256:aade763e709dc157755db627084eff2f241a45ecf77168e7524d8727402ee13e",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_failed_markdown_publish_leaves_no_pair_and_no_part"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "7132891443ee0de47a90808251c2a4bc4d635647",
+            "content": "sha256:2f91f92e8e8b463ea4c3451a895e72ed3f5244fb02888ce27fe46bc625e7e51f",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_failed_json_publish_leaves_no_part"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

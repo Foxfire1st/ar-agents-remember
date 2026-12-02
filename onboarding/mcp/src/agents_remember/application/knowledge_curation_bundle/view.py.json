@@ -1,0 +1,148 @@
+{
+  "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/view.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "d0c61ddd9fb9fb8e36e3adba18c60d261e5a48fe",
+        "content": "sha256:09ee421d2c0fe2b95d130fbe7b751558282a6d8ee445c314d432995c6618fb8b",
+        "locator": {
+          "kind": "symbol",
+          "name": "build_for_request"
+        }
+      },
+      "id": "RLZ-HWG18Y",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "fea-r04-curation-bundle",
+        "leaf": "261130-FEA-L4"
+      },
+      "rationale": "Resolves leaf-contract or explicit sides with scratch capture_worktree and cache_directory=None, runs compute_worklist_run once, closes captures in finally, and never writes .git/objects, knowledge-worklist.json, or runtime cache.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "d0c61ddd9fb9fb8e36e3adba18c60d261e5a48fe",
+        "content": "sha256:8d25913ffb7e320f6e2cfc1eca3a18cdcc582c1735c13e98f10dfc940d96a6a1",
+        "locator": {
+          "kind": "symbol",
+          "name": "_leaf_completed"
+        }
+      },
+      "id": "RLZ-RAVK5V",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "fea-r04-curation-bundle",
+        "leaf": "261130-FEA-L4"
+      },
+      "rationale": "Composes worklist_onboarding (cache_directory=None, scratch-store code blobs) and settled_unexplained so leaf worklistDigest and persistedWorklistStatus agree 1:1 with leaf_worklist.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "d0c61ddd9fb9fb8e36e3adba18c60d261e5a48fe",
+        "content": "sha256:a8f6979f0823fe78841a51d3c4fde754399957f9b80747786bc24987a4078c7c",
+        "locator": {
+          "kind": "symbol",
+          "name": "run_curation_bundle_view"
+        }
+      },
+      "id": "RLZ-Y1XJZV",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "fea-r04-curation-bundle",
+        "leaf": "261130-FEA-L4"
+      },
+      "rationale": "Publishes the atomic JSON/Markdown pair under the resolved reports directory via write_report_pair and returns the bounded inline view payload.",
+      "role": "propagation-persistence"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`build_for_request` resolves sides, runs `compute_worklist_run` and `_leaf_completed`, checks persisted-worklist parity read-only, builds the bundle, and closes captures in `finally`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d0c61ddd9fb9fb8e36e3adba18c60d261e5a48fe",
+            "content": "sha256:09ee421d2c0fe2b95d130fbe7b751558282a6d8ee445c314d432995c6618fb8b",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_for_request"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`_leaf_completed` composes `worklist_onboarding` (`cache_directory=None`, scratch-store blobs) and `settled_unexplained` for 1:1 `leaf_worklist` digest parity.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d0c61ddd9fb9fb8e36e3adba18c60d261e5a48fe",
+            "content": "sha256:8d25913ffb7e320f6e2cfc1eca3a18cdcc582c1735c13e98f10dfc940d96a6a1",
+            "locator": {
+              "kind": "symbol",
+              "name": "_leaf_completed"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`run_curation_bundle_view` publishes via `write_report_pair` under the resolved reports directory and returns the bounded inline answer; `write_bundle_pair` writes the CLI `--bundle-dir` pair.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d0c61ddd9fb9fb8e36e3adba18c60d261e5a48fe",
+            "content": "sha256:a8f6979f0823fe78841a51d3c4fde754399957f9b80747786bc24987a4078c7c",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_curation_bundle_view"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "d0c61ddd9fb9fb8e36e3adba18c60d261e5a48fe",
+            "content": "sha256:01cb984c5cc235652dd4e181341d5287b8a20c31bdc7e82c6dfdb0bdfdefff43",
+            "locator": {
+              "kind": "symbol",
+              "name": "write_bundle_pair"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "`_contract_sides` validates leaf contracts and loads leaf effects, maintenance scope, consolidation list, and scratch capture; `_persisted_worklist` compares digests read-only.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d0c61ddd9fb9fb8e36e3adba18c60d261e5a48fe",
+            "content": "sha256:7161ea98533416c12572e911f35ee144e6f20f2f2ed1cdd0976f5c7a8888b0bf",
+            "locator": {
+              "kind": "symbol",
+              "name": "_contract_sides"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "d0c61ddd9fb9fb8e36e3adba18c60d261e5a48fe",
+            "content": "sha256:923def8f8eb2346cd9fc6d2cc3daa7c70e7f94d5b7568d8ca6f5100204b2d284",
+            "locator": {
+              "kind": "symbol",
+              "name": "_persisted_worklist"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -11,7 +11,7 @@
   "conditions": [
     "memoryRoot is optional when contractPath or repo_id names the memory tree; bare repo_id inside a leaf enclosure refuses selected_input_unavailable and omitting all three refuses invalid-input.",
     "compact accepts bool | None = None so impact and dependent default compact while explicit bool values win.",
-    "Raw knowledge_read docstring stays at or below 500 characters (491 chars) while preserving both writer CLI command names and docs/reference/mcp-tools.md, and all CAP-L4 role schema byte budgets pass."
+    "Raw knowledge_read docstring stays at or below 500 characters (468 chars, advertising all twelve views including curation_bundle (contractPath) with zero added parameters) while preserving both writer CLI command names and docs/reference/mcp-tools.md, and all CAP-L4 role schema byte budgets pass."
   ],
   "exclusions": [
     "No format, writeMd, or additional tool parameters are added; tool-answer ceiling stays at 5,000 tokens."
@@ -28,20 +28,20 @@
     "leaf": "261112-KNO-L7",
     "task": "261112-KNO"
   },
-  "revision": 3,
+  "revision": 4,
   "schema": "ar-invariant/v1",
   "statement": "knowledge_read remains one read-only MCP tool with minimal selector parameters (placing view before optional memoryRoot resolved from contractPath or repo_id, and nullable compact: bool | None = None alongside KNO-L5's masterId and KNO-R07's eight selectors with zero added parameters) within CAP-L4 role byte budgets and the 500-character raw description ceiling, with its tool-answer exception at 5,000 tokens.",
   "supersedes": [],
   "title": "knowledge_read keeps minimal selectors, optional memoryRoot, 500-char desc",
   "writer": {
-    "at": "2026-12-01T17:57:18+01:00",
+    "at": "2026-12-02T17:46:23+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L79",
+    "leaf": "261130-FEA-L4",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "9e3c5a17-4b82-4f90-a6d1-120117300001",
-    "task": "261112-BUG"
+    "seat": "e7a94c15-3b62-4e8d-9f04-2d51a8c3b719",
+    "task": "261130-FEA"
   }
 }

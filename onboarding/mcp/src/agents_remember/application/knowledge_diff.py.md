@@ -164,7 +164,6 @@ No configured domain documentation could be checked.
 - **The row-count measurement, and the one statement shape this module runs that changes nothing.** [1]
 - **The side resolver: the identity comes from the file, and the root/tree pair is supplied together or not at all.** [2]
 
-- The production observation the comparison's probe delegates to: two code trees addressed by object id and never by `HEAD`, reported as changed paths or as an observation this run could not make, and read by the review's own inventory too. [3]
 
 
 - **The one operation: the ordered sequence, the injectable probe default and the typed catch of selection/storage/SQLite/OS failures.** [4]
@@ -212,3 +211,5 @@ the module never consults a remote.
 No additional configured cross-repository evidence.
 
 - **The union comparison and the display builder this seam calls.** [17]
+
+- The production observation the comparison's probe delegates to: two code trees addressed by object id and never by `HEAD`, reported as changed paths or as an observation this run could not make, and read by the review's own inventory too. [3]

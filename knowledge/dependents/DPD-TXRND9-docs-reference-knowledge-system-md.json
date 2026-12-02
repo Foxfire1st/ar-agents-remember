@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "4df4d1089db984855b5545424079443788e54969",
-    "commit": "9d465fb438736deb20ca50a35be3fec482755025",
+    "codeTree": "22c1eee3f4abb43c540e718fbbb088d47a46e02a",
+    "commit": "6ac80c9f59ef296e6385a8fe49dcd5addace9c87",
     "role": "curator",
-    "statement": "docs/reference/knowledge-system.md holds unchanged at candidate tree 4df4d108: application/knowledge_gate/landing.py only added compact=false to the UNVERIFIABLE_AT_LANDING hint at line 182, leaving all gate, staleness, and prewarm contracts true.",
-    "task": "261112-BUG-L79",
+    "statement": "Updated docs/reference/knowledge-system.md at candidate tree 22c1eee3 to document all 12 knowledge_read views including curation_bundle and CLI knowledge-worklist --bundle-dir/--no-persist while keeping gate, staleness, and prewarm contracts accurate.",
+    "task": "261130-FEA-L4",
     "uncommitted": true
   },
   "document": "docs/reference/knowledge-system.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 24,
+  "revision": 25,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -128,7 +128,7 @@
     },
     {
       "anchor": {
-        "blob": "393c46a26ed9736d6b9fc66db9d80b3779c83f31",
+        "blob": "816e7969be98ba9bc751e28528ce8ce99cb48a00",
         "content": "sha256:2ec8f3f4402f70629ceaa69f1c75b3d6d19beac1cb187289d850ab77a39851e3",
         "locator": {
           "kind": "symbol",
@@ -392,7 +392,7 @@
       "path": "mcp/src/agents_remember/application/knowledge_gate/document_staleness.py"
     },
     {
-      "blob": "ce880c37f7f779c36a9be9aff41640f801e5e359",
+      "blob": "ec62aaa3f6ed28b2cc9fb1ebbe9fbfad4cf1a690",
       "kind": "file",
       "path": "mcp/src/agents_remember/package_data/citations/language_catalog.lock.json"
     },
@@ -431,17 +431,27 @@
         "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
       },
       "kind": "anchor"
+    },
+    {
+      "blob": "d0c61ddd9fb9fb8e36e3adba18c60d261e5a48fe",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/view.py"
+    },
+    {
+      "blob": "3a2b1906f327d96434b20f6dcb13a485f45068c2",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/cli/knowledge_worklist.py"
     }
   ],
   "writer": {
-    "at": "2026-12-01T17:57:18+01:00",
+    "at": "2026-12-02T17:46:23+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L79",
+    "leaf": "261130-FEA-L4",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "9e3c5a17-4b82-4f90-a6d1-120117300001",
-    "task": "261112-BUG"
+    "seat": "e7a94c15-3b62-4e8d-9f04-2d51a8c3b719",
+    "task": "261130-FEA"
   }
 }

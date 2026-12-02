@@ -708,7 +708,7 @@
       ]
     },
     "40": {
-      "note": "The knowledge read route binds the assigned memory tree with automatic code-tree pairing across 11 views, returns text-bearing `impact`, `search`, and `records` rows plus compact `dependent` triage, and reserves native file opens for source code, tests, briefs, and uncarried documents.",
+      "note": "The knowledge read route binds the assigned memory tree with automatic code-tree pairing across 12 views (including `curation_bundle` in `commands.md`), returns text-bearing `impact`, `search`, and `records` rows plus compact `dependent` triage, and reserves native file opens for source code, tests, briefs, and uncarried documents.",
       "targets": [
         {
           "anchor": {

@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "aa2add9df20369959e1db922c726d82f01698f62",
-        "content": "sha256:58e5b7a173331232b0e01387627015578c1f340b72cec7a4c5a31162869d56e3",
+        "blob": "b900c6c37a0d723025f1c03904f7205117266190",
+        "content": "sha256:54d97a11c9134dd803cff413e84290ae977c78c0d5c5bb63349e515f970fad44",
         "locator": {
           "kind": "file"
         }
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "aa2add9df20369959e1db922c726d82f01698f62",
+        "blob": "b900c6c37a0d723025f1c03904f7205117266190",
         "content": "sha256:59e8b174b18d57cc153ef83030d81a402067726189bdcb210a664f2f29bd615e",
         "locator": {
           "end": 41,
@@ -40,12 +40,12 @@
   ],
   "references": {
     "1": {
-      "note": "Deterministic mirrored-path card lookup, bounded `read_ar_files` brief/compact row degradation, and 11-view text-bearing `knowledge_read` (`impact`, `search`, `records`, and compact `dependent` triage).",
+      "note": "Deterministic mirrored-path card lookup, bounded `read_ar_files` brief/compact row degradation, and 12-view text-bearing `knowledge_read` (including `curation_bundle`, `impact`, `search`, `records`, and compact `dependent` triage).",
       "targets": [
         {
           "anchor": {
-            "blob": "aa2add9df20369959e1db922c726d82f01698f62",
-            "content": "sha256:8f41be96437e5ec9a09b2df00a572f75404dd7a4c438493302cbc569b83fe728",
+            "blob": "b900c6c37a0d723025f1c03904f7205117266190",
+            "content": "sha256:c746a1e477153065d62718f3736f212f1dcdbaac198b334b45eafa33aaffd325",
             "locator": {
               "end": 49,
               "kind": "line_range",
@@ -61,7 +61,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "aa2add9df20369959e1db922c726d82f01698f62",
+            "blob": "b900c6c37a0d723025f1c03904f7205117266190",
             "content": "sha256:167bd538b709724d2d471d6663d0794948de9661d87246f0c6f1276c6c6b621b",
             "locator": {
               "end": 88,
@@ -78,7 +78,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "aa2add9df20369959e1db922c726d82f01698f62",
+            "blob": "b900c6c37a0d723025f1c03904f7205117266190",
             "content": "sha256:946d6089867f7b5fe0acc9d3512555d32765b8640402305fc2cbced816a21471",
             "locator": {
               "end": 176,

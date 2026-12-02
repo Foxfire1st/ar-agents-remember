@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Realized across the shared curation-bundle package, worklist linkage/compute/leaf-completion hooks, read-only Git alternate probes, atomic pair writer, MCP router, and CLI adapter, and guarded by 32 focused contract, pair-writer, failure-injection, and dirty-worktree read-only invariance tests."
+  },
+  "applicability": "Mounted MCP knowledge_read(view='curation_bundle', contractPath=...) and CLI knowledge-worklist --bundle-dir / --no-persist across leaf-contract and explicit four-side bundle requests.",
+  "conditions": [
+    "Mounted curation_bundle dispatches before resolve_memory_root and derived-index selection (_select), refusing missing or non-leaf contractPath as invalid-input even without memoryRoot.",
+    "Dirty code worktrees are captured into scratch storage via capture_worktree and read through Git alternates (object_inputs), dirty memory worktrees use directory_snapshot, and unconverted bases and leaf onboarding trace pass cache_directory=None.",
+    "Whole-bundle byte caps clamp only diffText strings (truncated=true, truncationReason='diff_text_clamped') without dropping worklist records; metadata overflow or unreadable comparison inputs emit state='incomplete' with explicit incomplete[].",
+    "write_report_pair publishes <stem>-<16hex>.json/.md (widening to 64-hex only on a genuine foreign-digest collision), reuses pairs only on exact SHA-256 content match, checks combined json+md size plus margin upfront before creating .part files, and removes partial or sibling files on publish failure."
+  ],
+  "exclusions": [
+    "Does not add a new MCP tool (PUBLIC_TOOLS stays 44), a new knowledge_read parameter, a SQLite index schema bump, or semantic curation verdicts."
+  ],
+  "id": "INV-4JD2MT",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "role-reports/worker/82a06783-15bc-4a4b-bfc5-114772828015/role-launch/261130-FEA-L4-producer-list.json; role-reports/reviewer/c8e41b2a-7d39-4f16-a502-9b14e6c0d318/261130-FEA-L4-code-review-r1-verdict.md; mcp/tests/test_knowledge_curation_bundle.py; mcp/tests/test_knowledge_report_pair.py"
+      ],
+      "path": "261130-FEA-L4-curation-handoff"
+    },
+    "handoffEntry": "fea-r04-curation-bundle",
+    "leaf": "261130-FEA-L4",
+    "task": "261130-FEA"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "knowledge_read(view='curation_bundle', contractPath=...) and CLI knowledge-worklist --bundle-dir share one read-only builder that runs the leaf worklist once (with leaf completion parity), projects normalized invariantCatalog/familyCatalog and 1:1 linkedItems/unexplainedHunks (clamping only diffText under byte caps and emitting explicit incomplete on unreadable inputs or metadata overflow), publishes a content-addressed colon-free JSON/Markdown pair via write_report_pair with upfront combined-budget admission and atomic rollback cleanup, and writes zero bytes to .git/objects, worktrees, knowledge-worklist.json, or runtime cache.",
+  "supersedes": [],
+  "title": "curation_bundle emits deterministic read-only ar-curation-bundle/v1 pairs",
+  "writer": {
+    "at": "2026-12-02T17:46:23+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261130-FEA-L4",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "e7a94c15-3b62-4e8d-9f04-2d51a8c3b719",
+    "task": "261130-FEA"
+  }
+}

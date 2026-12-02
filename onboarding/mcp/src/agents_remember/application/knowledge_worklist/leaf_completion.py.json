@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "79d594f19005ef10e2e3c9dd04a5e9553b687305",
+        "blob": "286123554d30644e94c3765490512c8a701fd5ed",
         "content": "sha256:27911db64e7ffa910da7f2c935f32d0f795e6f626f30f6613eb95ef854e25054",
         "locator": {
           "kind": "symbol",
@@ -18,6 +18,24 @@
       },
       "rationale": "Supplies the recorded base to the onboarding trace comparison while reading candidate bytes from the selected directory.",
       "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "286123554d30644e94c3765490512c8a701fd5ed",
+        "content": "sha256:c901622997c71530949e7e56dff1bfb8f9c7c7da4af7d5b3a1d9c28cee8ed5c4",
+        "locator": {
+          "kind": "symbol",
+          "name": "settled_unexplained"
+        }
+      },
+      "id": "RLZ-BGHPAJ",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "fea-r04-curation-bundle",
+        "leaf": "261130-FEA-L4"
+      },
+      "rationale": "Exports the shared MIK-R10 uncovered-item settlement and digest recomputation helper consumed by both worklist_over and curation_bundle's _leaf_completed.",
+      "role": "support"
     }
   ],
   "references": {
@@ -26,10 +44,26 @@
       "targets": [
         {
           "anchor": {
-            "blob": "79d594f19005ef10e2e3c9dd04a5e9553b687305",
-            "content": "sha256:ec18dd36d77868cd46f55f802ad6b6b9482d0c9ae42f25657b76912c3812a763",
+            "blob": "286123554d30644e94c3765490512c8a701fd5ed",
+            "content": "sha256:39d9c71f6e2273972f74bf8503096e054710528373feb4528e239aac2182103e",
             "locator": {
               "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`settled_unexplained` exports the shared MIK-R10 uncovered-item settlement and digest recomputation helper used by both `worklist_over` and `knowledge_curation_bundle/view.py`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "286123554d30644e94c3765490512c8a701fd5ed",
+            "content": "sha256:c901622997c71530949e7e56dff1bfb8f9c7c7da4af7d5b3a1d9c28cee8ed5c4",
+            "locator": {
+              "kind": "symbol",
+              "name": "settled_unexplained"
             }
           },
           "kind": "code"

@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "1af3b5fc6bceecef7c85ff6948ed1f3bf46042a5",
-    "commit": "1c534bfcaa02b3e347d05f03e1ad98219196cef2",
+    "codeTree": "22c1eee3f4abb43c540e718fbbb088d47a46e02a",
+    "commit": "6ac80c9f59ef296e6385a8fe49dcd5addace9c87",
     "role": "curator",
-    "statement": "Audited docs/llms.txt at 3.2.0 Freeze 3 tree 1af3b5fc (after Manager Path B M-4 edit): ## For contributors now links design/mcp-wave-2-roadmap.md so every page under docs/ is linked, and the product summary, 11 knowledge_read views, read_ar_files briefs, and Python 3.14 install steps all hold.",
-    "task": "261125-DEP-L32",
+    "statement": "Updated docs/llms.txt at candidate tree 22c1eee3 to list all 12 knowledge_read views including curation_bundle while keeping product summary, read_ar_files briefs, and install steps accurate.",
+    "task": "261130-FEA-L4",
     "uncommitted": true
   },
   "document": "docs/llms.txt",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L188",
     "task": "260928-MIK"
   },
-  "revision": 27,
+  "revision": 28,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -69,14 +69,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-01T19:42:02+01:00",
+    "at": "2026-12-02T17:46:23+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261125-DEP-L32",
+    "leaf": "261130-FEA-L4",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "9a8b7c6d-1234-4e5f-8a9b-120117110004",
-    "task": "261125-DEP"
+    "seat": "e7a94c15-3b62-4e8d-9f04-2d51a8c3b719",
+    "task": "261130-FEA"
   }
 }

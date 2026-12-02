@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "4df4d1089db984855b5545424079443788e54969",
-    "commit": "9d465fb438736deb20ca50a35be3fec482755025",
+    "codeTree": "22c1eee3f4abb43c540e718fbbb088d47a46e02a",
+    "commit": "6ac80c9f59ef296e6385a8fe49dcd5addace9c87",
     "role": "curator",
-    "statement": "docs/features.md holds unchanged at candidate tree 4df4d108: roles/reviewer.md only refined its knowledge_read impact/dependent cue, leaving all 11 views, compact dependent triage, role overview, and tool-server descriptions in docs/features.md accurate.",
-    "task": "261112-BUG-L79",
+    "statement": "Updated docs/features.md at candidate tree 22c1eee3 to list all 12 knowledge_read views including curation_bundle while keeping compact dependent triage, role overview, and tool-server descriptions accurate.",
+    "task": "261130-FEA-L4",
     "uncommitted": true
   },
   "document": "docs/features.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L188",
     "task": "260928-MIK"
   },
-  "revision": 49,
+  "revision": 50,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -63,7 +63,7 @@
       "path": "mcp/src/agents_remember/models/tools/tool_answer.py"
     },
     {
-      "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
+      "blob": "624533d5e0f037c18aa1a6e81f22fd4e0044c31b",
       "kind": "file",
       "path": "mcp/src/agents_remember/mcp/server.py"
     },
@@ -188,12 +188,12 @@
       "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
     },
     {
-      "blob": "0f06668f2c9a22f3921a749b5d11880fdbdf3118",
+      "blob": "e496667bc8c44cc62fe612d6ec8962b452bb0545",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/tool_answer_log.py"
     },
     {
-      "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
+      "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/primitives/runtime_config.py"
     },
@@ -218,7 +218,7 @@
       "path": "mcp/src/agents_remember/memory/carryover_evidence.py"
     },
     {
-      "blob": "08f73604be1d5983fb54570ca5a5850cbd5f5ff4",
+      "blob": "7aec14233d68aae37844e982b0e29cb3ac03b293",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_role_start.py"
     },
@@ -234,7 +234,7 @@
     },
     {
       "anchor": {
-        "blob": "68d93ce2c9d614ee8de561c18def9f4a61b797b2",
+        "blob": "57beb379563436d5f4e8097507c912b3da6e7723",
         "content": "sha256:cf58cc0256d90a4890876d33d0545cbeb4029c462716d4ae6b2fa17c35424e5a",
         "locator": {
           "kind": "symbol",
@@ -246,7 +246,7 @@
     },
     {
       "anchor": {
-        "blob": "68d93ce2c9d614ee8de561c18def9f4a61b797b2",
+        "blob": "57beb379563436d5f4e8097507c912b3da6e7723",
         "content": "sha256:8d9b7756752afe3b86a03c7da12f68b940095da81db8f72e616435ab54e06ebc",
         "locator": {
           "kind": "symbol",
@@ -262,12 +262,12 @@
       "path": "mcp/src/agents_remember/worktrees/direct_landing.py"
     },
     {
-      "blob": "28cb6dd831efd6bab220c0265ac517df832899ae",
+      "blob": "8b6b47333c3cd9eee3d775cc310cd98e399bde6b",
       "kind": "file",
       "path": "dashboard/src/panels/file-viewer/FileViewer.tsx"
     },
     {
-      "blob": "8387c40917b39a00694dd9f3db7cc3377f15cd40",
+      "blob": "487b835ece2538dfb7cf2a5ba45816b7f82dd689",
       "kind": "file",
       "path": "dashboard/src/panels/file-viewer/DualPane.tsx"
     },
@@ -294,20 +294,20 @@
       "path": "mcp/src/agents_remember/canvas/review-presenter.md"
     },
     {
-      "blob": "ce880c37f7f779c36a9be9aff41640f801e5e359",
+      "blob": "ec62aaa3f6ed28b2cc9fb1ebbe9fbfad4cf1a690",
       "kind": "file",
       "path": "mcp/src/agents_remember/package_data/citations/language_catalog.lock.json"
     }
   ],
   "writer": {
-    "at": "2026-12-01T17:57:18+01:00",
+    "at": "2026-12-02T17:46:23+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L79",
+    "leaf": "261130-FEA-L4",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "9e3c5a17-4b82-4f90-a6d1-120117300001",
-    "task": "261112-BUG"
+    "seat": "e7a94c15-3b62-4e8d-9f04-2d51a8c3b719",
+    "task": "261130-FEA"
   }
 }

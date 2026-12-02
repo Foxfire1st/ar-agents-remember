@@ -1,16 +1,35 @@
 {
   "path": "mcp/src/agents_remember/cli/knowledge_worklist.py",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "3a2b1906f327d96434b20f6dcb13a485f45068c2",
+        "content": "sha256:69a7ccbc93cc2ec752a330f4fb4915015e3d5ea72ccf9567bd79b6fb541b1f55",
+        "locator": {
+          "kind": "symbol",
+          "name": "_bundle"
+        }
+      },
+      "id": "RLZ-YC9C4N",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "fea-r04-curation-bundle",
+        "leaf": "261130-FEA-L4"
+      },
+      "rationale": "Wires CLI --bundle-dir (for both --contract and four-side --code-worktree modes) to the shared build_for_request and write_bundle_pair without persisting knowledge-worklist.json or writing .git/objects.",
+      "role": "propagation-persistence"
+    }
+  ],
   "references": {
     "1": {
       "note": "Contract mode uses both recorded bases and persists beside the leaf contract. Explicit mode compares the four named sides and writes only a named output. Both print JSON; exit statuses distinguish complete, incomplete and nonapplicable comparisons.",
       "targets": [
         {
           "anchor": {
-            "blob": "5d99232060bf4011483e80360016059bed9fa89a",
-            "content": "sha256:4c17c33430508c78a7e1a925cf242e12fcef3ea7724d4f8faefb61a9341ceabb",
+            "blob": "3a2b1906f327d96434b20f6dcb13a485f45068c2",
+            "content": "sha256:8244ace3de6c4748cd6d2e5be6e43be96add49dd84dac3bbefcb1223a6a6b99f",
             "locator": {
-              "end": 17,
+              "end": 24,
               "kind": "line_range",
               "start": 1
             }
@@ -20,15 +39,14 @@
       ]
     },
     "2": {
-      "note": "The arguments.",
+      "note": "The arguments.\n\nAnchor: `add_arguments`",
       "targets": [
         {
           "anchor": {
-            "blob": "5d99232060bf4011483e80360016059bed9fa89a",
-            "content": "sha256:cb169c72feaa37e308ec849c2c4fae3a548d7cc0a038d93dbb71e848be4f9c78",
+            "blob": "3a2b1906f327d96434b20f6dcb13a485f45068c2",
+            "content": "sha256:0838bc70534e6e0b6df410b883db075dc6fd3b5858fef92f8cab350fcb559dcf",
             "locator": {
-              "kind": "symbol",
-              "name": "add_arguments"
+              "kind": "file"
             }
           },
           "kind": "code"
@@ -40,7 +58,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5d99232060bf4011483e80360016059bed9fa89a",
+            "blob": "3a2b1906f327d96434b20f6dcb13a485f45068c2",
             "content": "sha256:d4f54dc8008b285ae05cfc7860016174e02788e275bc255899979b976e8f8008",
             "locator": {
               "kind": "symbol",
@@ -56,7 +74,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5d99232060bf4011483e80360016059bed9fa89a",
+            "blob": "3a2b1906f327d96434b20f6dcb13a485f45068c2",
             "content": "sha256:7384fda70a121a1f713351d73fed7287d5f8e8193978f8b4844f6c043e294f20",
             "locator": {
               "end": 8,
@@ -68,24 +86,24 @@
         },
         {
           "anchor": {
-            "blob": "5d99232060bf4011483e80360016059bed9fa89a",
+            "blob": "3a2b1906f327d96434b20f6dcb13a485f45068c2",
             "content": "sha256:c16ca13c32b9b61774b47f3b9dd71403cc12a0f975d01e0abfe1ffe382d42fe5",
             "locator": {
-              "end": 60,
+              "end": 73,
               "kind": "line_range",
-              "start": 56
+              "start": 69
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "5d99232060bf4011483e80360016059bed9fa89a",
+            "blob": "3a2b1906f327d96434b20f6dcb13a485f45068c2",
             "content": "sha256:cff05fda093f70e53fc6d8e5b07161800e184ce55dc71c3c006e58b9aac600fd",
             "locator": {
-              "end": 95,
+              "end": 118,
               "kind": "line_range",
-              "start": 95
+              "start": 118
             }
           },
           "kind": "code"
@@ -93,15 +111,14 @@
       ]
     },
     "5": {
-      "note": "The run and its exit status.\n\nAnchor: `leaf_worklist`",
+      "note": "The run and its exit status.\n\nAnchor: `run`",
       "targets": [
         {
           "anchor": {
-            "blob": "5d99232060bf4011483e80360016059bed9fa89a",
-            "content": "sha256:31905fd59298b90ebac1ff5f191f3073edd98d7138327751a3f6e7e367c477c0",
+            "blob": "3a2b1906f327d96434b20f6dcb13a485f45068c2",
+            "content": "sha256:0838bc70534e6e0b6df410b883db075dc6fd3b5858fef92f8cab350fcb559dcf",
             "locator": {
-              "kind": "symbol",
-              "name": "run"
+              "kind": "file"
             }
           },
           "kind": "code"
