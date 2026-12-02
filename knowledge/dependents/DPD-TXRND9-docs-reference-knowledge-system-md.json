@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "22c1eee3f4abb43c540e718fbbb088d47a46e02a",
-    "commit": "6ac80c9f59ef296e6385a8fe49dcd5addace9c87",
+    "codeTree": "ffc2ac51c399a3a472ad61d17408e31383da7148",
+    "commit": "b8c568711b892fb5627c486afe42362cb680589c",
     "role": "curator",
-    "statement": "Updated docs/reference/knowledge-system.md at candidate tree 22c1eee3 to document all 12 knowledge_read views including curation_bundle and CLI knowledge-worklist --bundle-dir/--no-persist while keeping gate, staleness, and prewarm contracts accurate.",
-    "task": "261130-FEA-L4",
+    "statement": "Updated docs/reference/knowledge-system.md at candidate tree ffc2ac51 to clarify candidate-first catalog prose and lifecycle status on the lossless curation_bundle JSON alongside the compact self-contained Markdown reading companion retaining every worklistItemId and hunkSubject (check-public-docs: 54 documents, 0 findings).",
+    "task": "261130-FEA-L5",
     "uncommitted": true
   },
   "document": "docs/reference/knowledge-system.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 25,
+  "revision": 26,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -441,17 +441,27 @@
       "blob": "3a2b1906f327d96434b20f6dcb13a485f45068c2",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/knowledge_worklist.py"
+    },
+    {
+      "blob": "995647ce5b4f20c0d89a6012bf205094748524ef",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/builder.py"
+    },
+    {
+      "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/render_md.py"
     }
   ],
   "writer": {
-    "at": "2026-12-02T17:46:23+01:00",
+    "at": "2026-12-02T23:17:22+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261130-FEA-L4",
+    "leaf": "261130-FEA-L5",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "e7a94c15-3b62-4e8d-9f04-2d51a8c3b719",
+    "seat": "c5e91a40-2f8d-4b73-8a61-3c9e5d204b17",
     "task": "261130-FEA"
   }
 }

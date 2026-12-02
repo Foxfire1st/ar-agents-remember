@@ -1,11 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "f863eb80b46f66c5bea1b945a8d34776e2b43fa5",
-    "commit": "9a75a346ad299eaac0b7f3aef1fd3c1fc07d6698",
+    "codeTree": "a495389f4bdd824491fc9e798c39a53e24a06f12",
+    "commit": "b8c568711b892fb5627c486afe42362cb680589c",
     "role": "curator",
-    "statement": "Audited docs/roles.md at post-3.2.0 crossing-9 code 9a75a346a (tree f863eb80): skills/l-01-agent-lifecycles/roles/curator.md and roles/reviewer.md only refined knowledge_read query cues (batching recordIds up to 25 and preferring one impact(files=[...]) call over per-file source_context); the nine-role table, launcher/start selection, task order, consolidation, Tier-1/Tier-2 capsule delivery, file locations, role_message/waits, turn-end, and retire_child rules all hold.",
-    "task": "261112-BUG-L79",
-    "uncommitted": false
+    "statement": "Updated and audited docs/roles.md at Freeze 2 tree a495389f4bdd: documented eager-harness and open-held server-binding confirmation, single retry and zero-live-seats archiving, and ancestrySkippedReason=external-mcp-spawner alongside proc-unavailable while keeping the nine-role table, launcher/start selection, and messaging/wait rules accurate.",
+    "task": "261112-BUG-L80",
+    "uncommitted": true
   },
   "document": "docs/roles.md",
   "id": "DPD-B540GW",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 28,
+  "revision": 29,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -179,17 +179,27 @@
       "blob": "8397204b002ad22c1acb25687d5ec449c5e45187",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_role_registry.py"
+    },
+    {
+      "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+    },
+    {
+      "blob": "988b130f20c93c786f007aafeb04e61c2ab81345",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/serving/server_bindings.py"
     }
   ],
   "writer": {
-    "at": "2026-12-01T22:17:36+01:00",
+    "at": "2026-12-02T23:45:01+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L79",
+    "leaf": "261112-BUG-L80",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "e4a7c291-6f3b-4d8e-a512-120120250001",
+    "seat": "b7f2c918-3e64-4d52-a190-120222270001",
     "task": "261112-BUG"
   }
 }

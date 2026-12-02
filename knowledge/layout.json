@@ -336,6 +336,14 @@
     "file:mcp/src/agents_remember/application/file_briefs/render_brief.py": [
       "knowledge/dependents/DPD-T00S78-docs-guides-onboard-existing-repo-md.json"
     ],
+    "file:mcp/src/agents_remember/application/knowledge_curation_bundle/builder.py": [
+      "knowledge/dependents/DPD-TXRND9-docs-reference-knowledge-system-md.json",
+      "knowledge/dependents/DPD-X6G7K3-leaf-memory-tools-scope.json"
+    ],
+    "file:mcp/src/agents_remember/application/knowledge_curation_bundle/render_md.py": [
+      "knowledge/dependents/DPD-TXRND9-docs-reference-knowledge-system-md.json",
+      "knowledge/dependents/DPD-X6G7K3-leaf-memory-tools-scope.json"
+    ],
     "file:mcp/src/agents_remember/application/knowledge_curation_bundle/view.py": [
       "knowledge/dependents/DPD-TXRND9-docs-reference-knowledge-system-md.json",
       "knowledge/dependents/DPD-X6G7K3-leaf-memory-tools-scope.json"
@@ -872,6 +880,11 @@
     ],
     "file:mcp/src/agents_remember/cli/role_launch_admission.py": [
       "knowledge/dependents/DPD-W0T9V9-l188-docs-reference-settings-json-md.json"
+    ],
+    "file:mcp/src/agents_remember/cli/role_launch_confirmation.py": [
+      "knowledge/dependents/DPD-B540GW-docs-roles-md.json",
+      "knowledge/dependents/DPD-GHEXS9-docs-install-hermes-md.json",
+      "knowledge/dependents/DPD-X6G7K3-leaf-memory-tools-scope.json"
     ],
     "file:mcp/src/agents_remember/cli/role_launch_defaults.py": [
       "knowledge/dependents/DPD-PYMM5P-docs-reference-harnesses-md.json",
@@ -1830,6 +1843,11 @@
     ],
     "file:mcp/src/agents_remember/serving/projections/snapshots_impl/_closeout_queue.py": [
       "knowledge/dependents/DPD-23C91T-docs-dashboard-md.json"
+    ],
+    "file:mcp/src/agents_remember/serving/server_bindings.py": [
+      "knowledge/dependents/DPD-B540GW-docs-roles-md.json",
+      "knowledge/dependents/DPD-GHEXS9-docs-install-hermes-md.json",
+      "knowledge/dependents/DPD-X6G7K3-leaf-memory-tools-scope.json"
     ],
     "file:mcp/src/agents_remember/serving/server_registry.py": [
       "knowledge/dependents/DPD-10YCT2-docs-tool-details-md.json",

@@ -3,8 +3,62 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "6917ae8a69c515980ad0595a3b54416e8a83a6e8",
-        "content": "sha256:10dddbafa920817111182c9bb848b3b98cf5799b5c6a71f4f841161406a67e9c",
+        "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
+        "content": "sha256:2f38b8492dc37b2cc49133e6de43f06085aa63159f5ea7e7c7aacf615ca2d73b",
+        "locator": {
+          "kind": "symbol",
+          "name": "_is_pure_unique_match"
+        }
+      },
+      "id": "RLZ-2BJWSG",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "fea-r05-inv-4jd2mt",
+        "leaf": "261130-FEA-L5"
+      },
+      "rationale": "Restricts Moved invariants (unique match) strictly to non-stale items with at least one uniqueMatch, zero touched or stale_at_base anchors, and only passive carried/untouched non-uniqueMatch anchors.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
+        "content": "sha256:15057533ccf3a6efbe16ce2027a930c2e51bb7d5e6607d83c1641ac78bbf79a1",
+        "locator": {
+          "kind": "symbol",
+          "name": "_uncovered_section"
+        }
+      },
+      "id": "RLZ-310APC",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "fea-r05-inv-4jd2mt",
+        "leaf": "261130-FEA-L5"
+      },
+      "rationale": "Compacts uncovered changes into a pipe-escaped per-file table with +/- counts, spans, all sorted worklistItemIds and subjects, JSON pointer, and zero diff fences.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
+        "content": "sha256:0d41e8add932a5f9c489145fe9aa490afeceb30553cf141dc554bdb6e0f6b68c",
+        "locator": {
+          "kind": "symbol",
+          "name": "_render_linked_hunks"
+        }
+      },
+      "id": "RLZ-60JGJJ",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "fea-r05-inv-4jd2mt",
+        "leaf": "261130-FEA-L5"
+      },
+      "rationale": "Collapses repeated hunkSubjects within one linked item and assigns render-order [Hk] tags strictly on printed fences with truthful back-references.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
+        "content": "sha256:b2e126f4df36074aa7802fb3d7333e990be88432786b7eb9c4c80f53c113a574",
         "locator": {
           "kind": "symbol",
           "name": "render_curation_bundle_markdown"
@@ -16,18 +70,90 @@
         "handoffEntry": "fea-r04-curation-bundle",
         "leaf": "261130-FEA-L4"
       },
-      "rationale": "Renders the deterministic Markdown companion with grouped obligations (identical clusters, uncovered, no_invariant, delete-only, unique-match moves, linked, remaining) and catalog appendix.",
+      "rationale": "Renders the deterministic, self-contained, lossy Markdown reading companion (inline invariant prose, family guarantees, generic [<status>] badges, compact uncovered/no_invariant/deleteOnly/cluster/pure-moved sections, render-order [Hk] dedup, and 4 KiB diff clamping) while preserving every worklistItemId and hunkSubject/subject from the lossless JSON.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
+        "content": "sha256:6440f26d2fbbe2ce97e74c282e22b15e957ad530ad9f4b98ee5a3c6cc7ef82dd",
+        "locator": {
+          "kind": "symbol",
+          "name": "_backref_line"
+        }
+      },
+      "id": "RLZ-B7XC88",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "fea-r05-inv-4jd2mt",
+        "leaf": "261130-FEA-L5"
+      },
+      "rationale": "Distinguishes identical-span same-diff back-references from different-span same-changed-lines back-references pointing to JSON context.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
+        "content": "sha256:241b6ff3b5b228c1407520abaf74ff1e256433ed8091944ae6610952ef7f628c",
+        "locator": {
+          "kind": "symbol",
+          "name": "_clamp_markdown_diff"
+        }
+      },
+      "id": "RLZ-JX4CYD",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "fea-r05-inv-4jd2mt",
+        "leaf": "261130-FEA-L5"
+      },
+      "rationale": "Clamps any printed Markdown diff preview exceeding DEFAULT_MAX_MD_HUNK_BYTES (4096 UTF-8 bytes) on whole-line or UTF-8-safe boundaries with an explicit subject/size marker while leaving JSON unclamped.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
+        "content": "sha256:1478db1c8e9b12f93e1314c4918cc2fae0e1a8f239444c980096b5964ae2abef",
+        "locator": {
+          "kind": "symbol",
+          "name": "_catalog_appendix"
+        }
+      },
+      "id": "RLZ-YZ4JKQ",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "fea-r05-inv-4jd2mt",
+        "leaf": "261130-FEA-L5"
+      },
+      "rationale": "Renders catalog invariants and families with generic non-empty [<status>] badges and concise family guarantees while tolerating legacy bundles lacking status.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
+        "content": "sha256:4aaed9c0ac05d19a73959cc45bf290026a7918b28e507e5777dbb3adbcc4879a",
+        "locator": {
+          "kind": "symbol",
+          "name": "_anchor_lines"
+        }
+      },
+      "id": "RLZ-ZDW7WJ",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "fea-r05-inv-4jd2mt",
+        "leaf": "261130-FEA-L5"
+      },
+      "rationale": "Keeps actionable anchors expanded while collapsing passive carried/untouched anchors without uniqueMatch/renamedTo onto one summary line.",
       "role": "presentation"
     }
   ],
   "references": {
     "1": {
-      "note": "`render_curation_bundle_markdown` composes the header, summary table, grouped sections, and catalog appendix deterministically.",
+      "note": "`render_curation_bundle_markdown` composes the header, summary table, grouped sections, and catalog appendix deterministically over `ar-curation-bundle/v1` payloads.",
       "targets": [
         {
           "anchor": {
-            "blob": "6917ae8a69c515980ad0595a3b54416e8a83a6e8",
-            "content": "sha256:10dddbafa920817111182c9bb848b3b98cf5799b5c6a71f4f841161406a67e9c",
+            "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
+            "content": "sha256:b2e126f4df36074aa7802fb3d7333e990be88432786b7eb9c4c80f53c113a574",
             "locator": {
               "kind": "symbol",
               "name": "render_curation_bundle_markdown"
@@ -38,15 +164,37 @@
       ]
     },
     "2": {
-      "note": "`_grouped` routes `identicalGroupId` clusters ahead of singleton uncovered items and splits unique-match moved invariants from remaining linked items.",
+      "note": "`_grouped` and `_unexplained_bucket` route `identicalGroupId` clusters ahead of singleton uncovered items and partition linked items via `_is_pure_unique_match` with a render-order `_PrintedHunkRegistry`.",
       "targets": [
         {
           "anchor": {
-            "blob": "6917ae8a69c515980ad0595a3b54416e8a83a6e8",
-            "content": "sha256:51f2b19a7dba5e3056bfbb4ae8235324ab1acbed2486be0c94c226e049b36d4c",
+            "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
+            "content": "sha256:cfdfd0d26a92125c7fe753ebf36e6030dcefd02f5610597366ab5dadf8439587",
             "locator": {
               "kind": "symbol",
               "name": "_grouped"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
+            "content": "sha256:f03c473805bfda7210798c2052ac00ff77d9a9181848cf259def62da4a757395",
+            "locator": {
+              "kind": "symbol",
+              "name": "_unexplained_bucket"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
+            "content": "sha256:2f38b8492dc37b2cc49133e6de43f06085aa63159f5ea7e7c7aacf615ca2d73b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_is_pure_unique_match"
             }
           },
           "kind": "code"
@@ -54,12 +202,12 @@
       ]
     },
     "3": {
-      "note": "`_clusters` and `_moved_section` render identical-change clusters and unique-match moved invariants in deterministic order.",
+      "note": "`_clusters` / `_cluster_block` emit one representative diff per identical-change group and `_moved_section` renders compact pure unique-match items without diff fences or `[Hk]` registration.",
       "targets": [
         {
           "anchor": {
-            "blob": "6917ae8a69c515980ad0595a3b54416e8a83a6e8",
-            "content": "sha256:4d0a860223c9a8f081386f75b709090b4d7669a912e4b094590779c1eb0466a0",
+            "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
+            "content": "sha256:238f56509e4b91d7e6878e1bb76d8bb4ec1b7200b247b7caafdee7cdc3ba2458",
             "locator": {
               "kind": "symbol",
               "name": "_clusters"
@@ -69,8 +217,19 @@
         },
         {
           "anchor": {
-            "blob": "6917ae8a69c515980ad0595a3b54416e8a83a6e8",
-            "content": "sha256:6211c560052b958e21fa74978e175336083293563fd55e0e2b2e28f0964aafe4",
+            "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
+            "content": "sha256:dfe397b805bc8ea5a8916ec77f723bd615ebf3433de370c42d3ac195d36e06ef",
+            "locator": {
+              "kind": "symbol",
+              "name": "_cluster_block"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
+            "content": "sha256:d5bea51b0111b001d7dbb73e539e70cb853969d2d7cf56bb7bbb762d735821fc",
             "locator": {
               "kind": "symbol",
               "name": "_moved_section"
@@ -81,15 +240,135 @@
       ]
     },
     "4": {
-      "note": "`_hunk_block` reads `hunkSubject` or `subject` so linked and unexplained hunks both render their canonical subject.",
+      "note": "`_hunk_block` and `_clamp_markdown_diff` read `hunkSubject` or `subject` and clamp printed diff fences at `DEFAULT_MAX_MD_HUNK_BYTES = 4096` UTF-8 bytes on whole-line or UTF-8-safe boundaries with an explicit subject/size marker.",
       "targets": [
         {
           "anchor": {
-            "blob": "6917ae8a69c515980ad0595a3b54416e8a83a6e8",
-            "content": "sha256:80e2ede6ca13389dc166a4b85e1f5d1dd3c5a0797ab42821e971c1bc29e91e6a",
+            "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
+            "content": "sha256:a7426ddcb02bddcf945c41a44692a908a53da4bb167161ed6995b961b8a4b8c5",
             "locator": {
               "kind": "symbol",
               "name": "_hunk_block"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
+            "content": "sha256:241b6ff3b5b228c1407520abaf74ff1e256433ed8091944ae6610952ef7f628c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_clamp_markdown_diff"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
+            "content": "sha256:dbb244f88aa11cbe150c4ae9fe2da0812ab5563f955c7453ec59d9339147a9f2",
+            "locator": {
+              "kind": "symbol",
+              "name": "DEFAULT_MAX_MD_HUNK_BYTES"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "`_uncovered_section` and `_compact_unexplained_section` compact uncovered, `no_invariant`-only, and `deleteOnly` items without diff fences while preserving every `worklistItemId` and `subject`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
+            "content": "sha256:15057533ccf3a6efbe16ce2027a930c2e51bb7d5e6607d83c1641ac78bbf79a1",
+            "locator": {
+              "kind": "symbol",
+              "name": "_uncovered_section"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
+            "content": "sha256:80f71a4aae25330814d36a70f6acf6827bde375745d407b1d06621b60ae9944e",
+            "locator": {
+              "kind": "symbol",
+              "name": "_compact_unexplained_section"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "6": {
+      "note": "`_inline_invariant_prose`, `_anchor_lines`, `_render_linked_hunks`, `_backref_line`, and `_catalog_appendix` inline invariant prose and family guarantees, emit generic `[<status>]` badges, collapse passive anchors, and deduplicate linked diffs in render order with truthful span wording.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
+            "content": "sha256:f6ee6cd3746f86f73571fb3c88e0dded7c622e3223b71307eeecf1b6afdacae9",
+            "locator": {
+              "kind": "symbol",
+              "name": "_inline_invariant_prose"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
+            "content": "sha256:4aaed9c0ac05d19a73959cc45bf290026a7918b28e507e5777dbb3adbcc4879a",
+            "locator": {
+              "kind": "symbol",
+              "name": "_anchor_lines"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
+            "content": "sha256:0d41e8add932a5f9c489145fe9aa490afeceb30553cf141dc554bdb6e0f6b68c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_render_linked_hunks"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
+            "content": "sha256:6440f26d2fbbe2ce97e74c282e22b15e957ad530ad9f4b98ee5a3c6cc7ef82dd",
+            "locator": {
+              "kind": "symbol",
+              "name": "_backref_line"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
+            "content": "sha256:1478db1c8e9b12f93e1314c4918cc2fae0e1a8f239444c980096b5964ae2abef",
+            "locator": {
+              "kind": "symbol",
+              "name": "_catalog_appendix"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
+            "content": "sha256:fc445c064d1ba9a44002e00a8e8a3f1cad8692a667a5c4740e81de1967f00aee",
+            "locator": {
+              "kind": "symbol",
+              "name": "_status_badge"
             }
           },
           "kind": "code"
