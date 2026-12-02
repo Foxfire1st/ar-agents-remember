@@ -3,7 +3,41 @@
   "proves": [
     {
       "anchor": {
-        "blob": "0363c06f71a2f3e0b3febd1ad50fd762b20a306f",
+        "blob": "1266ae5dad18334fbf38258eaca6dc155cace9c5",
+        "content": "sha256:71382cb571c314a8b3fd4a1096e7913738f349e8b3b3881bce26061469de1607",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestExternalSpawnerConfirmation.test_external_spawner_refuses_recycled_parent_and_unreadable_same_uid_ancestor"
+        }
+      },
+      "facet": "Proves external-spawner confirmation refuses recycled direct parentPid and unreadable same-UID ancestor environ as unreadable-binding while skipping non-same-UID unreadable ancestors.",
+      "id": "PRF-0V3ZPZ",
+      "invariant": "INV-JV7S6Y",
+      "origin": {
+        "handoffEntry": "L80-inv-jv7s6y-update",
+        "leaf": "261112-BUG-L80"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "1266ae5dad18334fbf38258eaca6dc155cace9c5",
+        "content": "sha256:c6172e840094abeaed523ccea4621c7307e3d8db0c0e27d0ebe1dcf4c416bde6",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestExternalSpawnerConfirmation.test_external_spawner_confirms_single_and_two_concurrent_seats_under_shared_daemon"
+        }
+      },
+      "facet": "Proves single and two concurrent seats under a shared seat-neutral external daemon confirm immediately with ancestrySkippedReason=external-mcp-spawner while detached records alone stay pending.",
+      "id": "PRF-1710NK",
+      "invariant": "INV-JV7S6Y",
+      "origin": {
+        "handoffEntry": "L80-inv-jv7s6y-update",
+        "leaf": "261112-BUG-L80"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "1266ae5dad18334fbf38258eaca6dc155cace9c5",
         "content": "sha256:91e65ef019479c096f8b58389467671021b89b11685ace6c96dffb790f54cade",
         "locator": {
           "kind": "symbol",
@@ -20,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "0363c06f71a2f3e0b3febd1ad50fd762b20a306f",
+        "blob": "1266ae5dad18334fbf38258eaca6dc155cace9c5",
         "content": "sha256:86954f92cb0e44d6a2f7748cbfb76a9920f26948420f603a5f1d3fe84c9839fd",
         "locator": {
           "kind": "symbol",
@@ -37,7 +71,24 @@
     },
     {
       "anchor": {
-        "blob": "0363c06f71a2f3e0b3febd1ad50fd762b20a306f",
+        "blob": "1266ae5dad18334fbf38258eaca6dc155cace9c5",
+        "content": "sha256:c0670b571ebb4184fced7433712070901155ad17181515cfb24bafce812a82ec",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestExternalSpawnerConfirmation.test_direct_harness_foreign_and_unreadable_take_precedence_over_external_match"
+        }
+      },
+      "facet": "Proves direct-harness foreign and unreadable bindings still refuse immediately even when a matching external record exists.",
+      "id": "PRF-8CQTMA",
+      "invariant": "INV-JV7S6Y",
+      "origin": {
+        "handoffEntry": "L80-inv-jv7s6y-update",
+        "leaf": "261112-BUG-L80"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "1266ae5dad18334fbf38258eaca6dc155cace9c5",
         "content": "sha256:7331f6e94e448ffc583653439c5b7a5d3a810c8fd7ef672b3b8a606f83a31991",
         "locator": {
           "kind": "symbol",
@@ -54,7 +105,41 @@
     },
     {
       "anchor": {
-        "blob": "0363c06f71a2f3e0b3febd1ad50fd762b20a306f",
+        "blob": "1266ae5dad18334fbf38258eaca6dc155cace9c5",
+        "content": "sha256:9bed59c1292f54763e93b751373fd2006107efef3d330fbb66bdf7f75be1126f",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestExternalSpawnerConfirmation.test_transient_empty_roots_defers_sibling_refusal_until_roots_appear_or_deadline"
+        }
+      },
+      "facet": "Proves tick-1 roots==[] sibling conflict stays pending and confirms via external-mcp-spawner when viewer root appears on tick 2, while persistent roots==[] refuses multiple-bound-servers at deadline.",
+      "id": "PRF-G85ENJ",
+      "invariant": "INV-JV7S6Y",
+      "origin": {
+        "handoffEntry": "L80-inv-jv7s6y-update",
+        "leaf": "261112-BUG-L80"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "1266ae5dad18334fbf38258eaca6dc155cace9c5",
+        "content": "sha256:679862559db4e00af247b41e153f8b77635b5a859cd06d485700ca912f65f276",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestExternalSpawnerConfirmation.test_external_spawner_exact_one_uniqueness_refuses_immediately"
+        }
+      },
+      "facet": "Proves two live attached servers matching the same seat under an external spawner refuse immediately with multiple-bound-servers.",
+      "id": "PRF-JT2T4A",
+      "invariant": "INV-JV7S6Y",
+      "origin": {
+        "handoffEntry": "L80-inv-jv7s6y-update",
+        "leaf": "261112-BUG-L80"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "1266ae5dad18334fbf38258eaca6dc155cace9c5",
         "content": "sha256:2ab2e47eb4bbcbc3e5629aa7f26cf9696e4444516a1075945ce70719137d70ed",
         "locator": {
           "kind": "symbol",
@@ -71,7 +156,7 @@
     },
     {
       "anchor": {
-        "blob": "0363c06f71a2f3e0b3febd1ad50fd762b20a306f",
+        "blob": "1266ae5dad18334fbf38258eaca6dc155cace9c5",
         "content": "sha256:2ab2e47eb4bbcbc3e5629aa7f26cf9696e4444516a1075945ce70719137d70ed",
         "locator": {
           "kind": "symbol",
@@ -85,6 +170,23 @@
         "handoffEntry": "bab8f008 (c) 1, the forwarder's binding record",
         "leaf": "261112-BUG-L14"
       }
+    },
+    {
+      "anchor": {
+        "blob": "1266ae5dad18334fbf38258eaca6dc155cace9c5",
+        "content": "sha256:0b515fa3a7cae575c872475b866abe261f3b15584ab140c8d7db01ef40e07e28",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestExternalSpawnerConfirmation.test_external_spawner_foreign_ancestor_retries_once_then_archives_both"
+        }
+      },
+      "facet": "Proves foreign-seat PASEO_AGENT_ID ancestor refuses with foreign-binding (ancestryChecked=True), retries once, and archives both attempts leaving zero live seats.",
+      "id": "PRF-S40ENX",
+      "invariant": "INV-JV7S6Y",
+      "origin": {
+        "handoffEntry": "L80-inv-jv7s6y-update",
+        "leaf": "261112-BUG-L80"
+      }
     }
   ],
   "realizes": [],
@@ -94,7 +196,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0363c06f71a2f3e0b3febd1ad50fd762b20a306f",
+            "blob": "1266ae5dad18334fbf38258eaca6dc155cace9c5",
             "content": "sha256:2263a88114b900837be1cdf84f5e4a7203ac4b8dbd837660158314d19114d8e4",
             "locator": {
               "kind": "symbol",
@@ -110,7 +212,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0363c06f71a2f3e0b3febd1ad50fd762b20a306f",
+            "blob": "1266ae5dad18334fbf38258eaca6dc155cace9c5",
             "content": "sha256:86954f92cb0e44d6a2f7748cbfb76a9920f26948420f603a5f1d3fe84c9839fd",
             "locator": {
               "kind": "symbol",
@@ -126,7 +228,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0363c06f71a2f3e0b3febd1ad50fd762b20a306f",
+            "blob": "1266ae5dad18334fbf38258eaca6dc155cace9c5",
             "content": "sha256:2ab2e47eb4bbcbc3e5629aa7f26cf9696e4444516a1075945ce70719137d70ed",
             "locator": {
               "kind": "symbol",
@@ -142,7 +244,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0363c06f71a2f3e0b3febd1ad50fd762b20a306f",
+            "blob": "1266ae5dad18334fbf38258eaca6dc155cace9c5",
             "content": "sha256:7331f6e94e448ffc583653439c5b7a5d3a810c8fd7ef672b3b8a606f83a31991",
             "locator": {
               "kind": "symbol",
@@ -158,7 +260,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0363c06f71a2f3e0b3febd1ad50fd762b20a306f",
+            "blob": "1266ae5dad18334fbf38258eaca6dc155cace9c5",
             "content": "sha256:91e65ef019479c096f8b58389467671021b89b11685ace6c96dffb790f54cade",
             "locator": {
               "kind": "symbol",
@@ -174,7 +276,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
+            "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
             "content": "sha256:734e67a89c506664865ea717321dcf2ab194cc6a478255eb76f90045aae714b7",
             "locator": {
               "kind": "symbol",
@@ -199,6 +301,22 @@
               "start": 351
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "8": {
+      "note": "`TestExternalSpawnerConfirmation` verifies single and two concurrent seats under a shared seat-neutral daemon, detached exclusion, exact-1 uniqueness, direct-harness precedence, recycled-parent and same-UID ancestor readability guards, transient `roots == []` deferral vs deadline refusal, and foreign-ancestor retry/archive-both behavior.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "1266ae5dad18334fbf38258eaca6dc155cace9c5",
+            "content": "sha256:24410d5bd94f0dc6cffa582a48c13f49513c941008a739fc2712408d1f8ae5bd",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestExternalSpawnerConfirmation"
+            }
           },
           "kind": "test"
         }

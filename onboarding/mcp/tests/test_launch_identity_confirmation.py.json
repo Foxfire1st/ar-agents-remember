@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
+        "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
         "content": "sha256:b3abc7cde873284822f4960af79c105794aea858f4768bcad460b4b29d58326d",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
+        "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
         "content": "sha256:d261edb9e59c2b79cf168075d714ea8fa292ab911f2da81beee7f0af3632ea45",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
+        "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
         "content": "sha256:db6c5f786f081df38c1c644faeb54a76f5a6678dc6b732f094ab03fce390b4f7",
         "locator": {
           "kind": "symbol",
@@ -54,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
+        "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
         "content": "sha256:6f1a486fd9f3e6c7c2f5aa9278476b10a684880d1a1388a03222a8b458274f5e",
         "locator": {
           "kind": "symbol",
@@ -71,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
+        "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
         "content": "sha256:a10f35afdc7f18c4e382c96c828b5de597b7467abcafcaa47602b84dfb04b7ca",
         "locator": {
           "kind": "symbol",
@@ -88,7 +88,7 @@
     },
     {
       "anchor": {
-        "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
+        "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
         "content": "sha256:23e8c25c00f9b85edb6e5838f31fc350b3b5bde98e55e7354332f1145aae189d",
         "locator": {
           "kind": "symbol",
@@ -105,7 +105,7 @@
     },
     {
       "anchor": {
-        "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
+        "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
         "content": "sha256:acb32dc98357deb699fe1d693c2bdb403f07460e9864d5873b47e1f49e0fef83",
         "locator": {
           "kind": "symbol",
@@ -122,7 +122,7 @@
     },
     {
       "anchor": {
-        "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
+        "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
         "content": "sha256:0fa989ccb6d20d62d902111c3139284320fde252b51bad7f807e0e815c98bd6d",
         "locator": {
           "kind": "symbol",
@@ -139,7 +139,24 @@
     },
     {
       "anchor": {
-        "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
+        "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
+        "content": "sha256:cdee692b8e1241b73ef94b23cc9cc676091dbaba6478f43465c76d2cc7040f2b",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestTimeoutAndMultipleServers.test_two_bound_servers_sharing_parent_pid_without_harness_root_refuse_at_deadline"
+        }
+      },
+      "facet": "Proves persistent roots==[] with sibling servers sharing parentPid fails closed with multiple-bound-servers and foreign_agent_ids at the poll deadline.",
+      "id": "PRF-QVC6Y0",
+      "invariant": "INV-JV7S6Y",
+      "origin": {
+        "handoffEntry": "L80-inv-jv7s6y-update",
+        "leaf": "261112-BUG-L80"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
         "content": "sha256:10e7d6727f90c3f3411f0591e2b06ff57d097f779b4efcef8d41b7bdbe5906b3",
         "locator": {
           "kind": "symbol",
@@ -156,7 +173,7 @@
     },
     {
       "anchor": {
-        "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
+        "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
         "content": "sha256:acb32dc98357deb699fe1d693c2bdb403f07460e9864d5873b47e1f49e0fef83",
         "locator": {
           "kind": "symbol",
@@ -173,7 +190,7 @@
     },
     {
       "anchor": {
-        "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
+        "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
         "content": "sha256:e91bac5d08450e4c704672e394624586b86bc7d099ac29cb4bf5e924e9f6f6de",
         "locator": {
           "kind": "symbol",
@@ -190,7 +207,7 @@
     },
     {
       "anchor": {
-        "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
+        "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
         "content": "sha256:7f91eaca222cb4746030c357d794394e992209cd382a860af00f96ec32c8f654",
         "locator": {
           "kind": "symbol",
@@ -207,7 +224,7 @@
     },
     {
       "anchor": {
-        "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
+        "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
         "content": "sha256:1077ebec37653d8f6b1d8965f7953b67672a802f8e82ed9343eed8dbdd4e68c8",
         "locator": {
           "kind": "symbol",
@@ -221,6 +238,23 @@
         "handoffEntry": "BUG-R51@v1 §2",
         "leaf": "261112-BUG-L51"
       }
+    },
+    {
+      "anchor": {
+        "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
+        "content": "sha256:fcc8df07bd4b50ab3111e848d99931bc7130bc7dee87c56b47af7f9b000d4c81",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestHeldSeatReconfirmation.test_open_held_external_spawner_confirms_and_retries_on_foreign_or_missing_binding"
+        }
+      },
+      "facet": "Proves legacy open-held seats confirm cleanly via external-mcp-spawner on a seat-neutral daemon and retry cleanly when attempt 1 descends from a foreign-seat daemon.",
+      "id": "PRF-Y6CKJ9",
+      "invariant": "INV-JV7S6Y",
+      "origin": {
+        "handoffEntry": "L80-inv-jv7s6y-update",
+        "leaf": "261112-BUG-L80"
+      }
     }
   ],
   "realizes": [],
@@ -230,8 +264,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
-            "content": "sha256:e0224bb76d7d5b599eda49800afbbbff1e0932ab1f19ea9714e76d4fe64dbed5",
+            "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
+            "content": "sha256:21bd551090e0df9fcab72f6fac32fd5687f736f63013cd5b9b128056fe404b39",
             "locator": {
               "kind": "file"
             }
@@ -241,15 +275,14 @@
       ]
     },
     "2": {
-      "note": "Missing registration retries once then refuses; duplicate bound servers (under harness root or shared parent PID) and unreadable servers refuse immediately while unbound servers pass.",
+      "note": "Missing registration retries once then refuses; duplicate bound servers under one harness root and unreadable servers refuse immediately, sibling servers sharing `parentPid` with `roots == []` refuse at deadline, and unbound servers pass.\n\nAnchor: `TestTimeoutAndMultipleServers`",
       "targets": [
         {
           "anchor": {
-            "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
-            "content": "sha256:6af1b06aee6443d8ac4d1c0b63b309b60375cd5b7804874355fa1280dcabd2f6",
+            "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
+            "content": "sha256:21bd551090e0df9fcab72f6fac32fd5687f736f63013cd5b9b128056fe404b39",
             "locator": {
-              "kind": "symbol",
-              "name": "TestTimeoutAndMultipleServers"
+              "kind": "file"
             }
           },
           "kind": "test"
@@ -261,7 +294,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
+            "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
             "content": "sha256:a3cc4fbf35de8b13d24895509295af98264c6705b6e1cfccd679f9dd8d4d0e89",
             "locator": {
               "kind": "symbol",
@@ -273,12 +306,12 @@
       ]
     },
     "4": {
-      "note": "Held seats create and confirm on first message (or re-confirm legacy pre-created seats) with `skipToolServerWait=True`, return live `recipientAgentId` and `bindingConfirmation` (including on single retry and skipped confirmation), and archive both on double failure.\n\nAnchor: `TestHeldSeatReconfirmation`",
+      "note": "Held seats create and confirm on first message (or re-confirm legacy pre-created seats, including external-spawner `open-held` confirmation and foreign-ancestor retry) with `skipToolServerWait=True`, return live `recipientAgentId` and `bindingConfirmation`, and archive both on double failure.\n\nAnchor: `TestHeldSeatReconfirmation`",
       "targets": [
         {
           "anchor": {
-            "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
-            "content": "sha256:e0224bb76d7d5b599eda49800afbbbff1e0932ab1f19ea9714e76d4fe64dbed5",
+            "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
+            "content": "sha256:21bd551090e0df9fcab72f6fac32fd5687f736f63013cd5b9b128056fe404b39",
             "locator": {
               "kind": "file"
             }
@@ -292,7 +325,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
+            "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
             "content": "sha256:63ede3fb8e90606a46a7c7a55958fbd4d480bba642e3d2bb3f03b25d6d801f7d",
             "locator": {
               "kind": "symbol",
@@ -303,7 +336,7 @@
         },
         {
           "anchor": {
-            "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
+            "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
             "content": "sha256:c49e7709fc0d14ffcd2335a615d33d0a362ddb9071039a17df0292ddd4a6aacc",
             "locator": {
               "kind": "symbol",
@@ -319,7 +352,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
+            "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
             "content": "sha256:acb32dc98357deb699fe1d693c2bdb403f07460e9864d5873b47e1f49e0fef83",
             "locator": {
               "kind": "symbol",
@@ -335,7 +368,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
+            "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
             "content": "sha256:734e67a89c506664865ea717321dcf2ab194cc6a478255eb76f90045aae714b7",
             "locator": {
               "kind": "symbol",
@@ -351,40 +384,37 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e8d52a350838e382389ef90cd0ad34bbd2c3044e",
-            "content": "sha256:22897d4095dea782ba9c05f0237637f01d7f96aad1bf2e20782dda825b9a2a7b",
+            "blob": "1423e4ad7a129c82003753d64cf980681fe89525",
+            "content": "sha256:27bffef2eaa1de77cecad3fd3c4151503330f62f351f9016b9d1a517a3b38dd1",
             "locator": {
               "kind": "symbol",
               "name": "TOOL_SERVER_START_MS"
             },
-            "path": "mcp/tests/test_paseo_bridge_agents.py"
+            "path": "mcp/src/agents_remember/cli/paseo_bridge.mjs"
           },
-          "kind": "test"
+          "kind": "code"
         },
         {
           "anchor": {
-            "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
+            "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
             "content": "sha256:b3abc7cde873284822f4960af79c105794aea858f4768bcad460b4b29d58326d",
             "locator": {
-              "end": 732,
-              "kind": "line_range",
-              "start": 704
+              "kind": "symbol",
+              "name": "test_bridge_skips_6s_wait_when_skip_tool_server_wait_is_true"
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "1423e4ad7a129c82003753d64cf980681fe89525",
-            "content": "sha256:27bffef2eaa1de77cecad3fd3c4151503330f62f351f9016b9d1a517a3b38dd1",
+            "blob": "e8d52a350838e382389ef90cd0ad34bbd2c3044e",
+            "content": "sha256:d3d085462ba3fb5580e8dadd8ce989dc16c0e50e6e0df1f85158c3c60b8ff9e8",
             "locator": {
-              "end": 343,
-              "kind": "line_range",
-              "start": 343
+              "kind": "file"
             },
-            "path": "mcp/src/agents_remember/cli/paseo_bridge.mjs"
+            "path": "mcp/tests/test_paseo_bridge_agents.py"
           },
-          "kind": "code"
+          "kind": "test"
         }
       ]
     },
@@ -393,7 +423,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
+            "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
             "content": "sha256:14a263bd4fd2d3b96d1a1dea96fcee0a729ffbb9759ef2d2bd0f4029af765cbf",
             "locator": {
               "kind": "symbol",
@@ -404,7 +434,7 @@
         },
         {
           "anchor": {
-            "blob": "92663084940c3e99c3ae0d9724262f6bdd6aa2b4",
+            "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
             "content": "sha256:9c9bfe21db522ee91d4e433b1133ad8570278fc0576236d0e969c4b629b8c6ff",
             "locator": {
               "kind": "symbol",

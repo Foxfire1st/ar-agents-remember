@@ -16,6 +16,8 @@ The knowledge section documents all 12 `knowledge_read` views (`source_context`,
 
 The `role_message` held-delivery section documents that provider-limited holds with a known reset time publish to the durable reset index and wake through an independent 16-worker reset scheduler delivering within roughly 30 seconds for up to roughly 300 due recipients (and at roughly 11 recipients per second beyond that host-bridge ceiling), separate from the 512-entry / 24-hour held-receipt queue.
 
+The `### The answer of a start` section documents eager-harness and legacy `open-held` server-binding confirmation (`bindingConfirmation` on start receipts and held-seat opening answers): direct-harness servers confirm under the harness subtree (`ancestryChecked: true`), seat-neutral external daemons confirm on exact-1 live attached match with a PID-reuse-safe same-UID fail-closed foreign-ancestor check (`ancestryChecked: false`, `ancestrySkippedReason: "external-mcp-spawner"`), and hosts without `/proc` confirm by `(agentId, requestId)` (`ancestrySkippedReason: "proc-unavailable"`).
+
 ## Relationships
 
 Both directions link the `Tool log` entry of `docs/concepts.md`, which says how a cancelled request is logged.
@@ -28,3 +30,4 @@ Both directions link the `Tool log` entry of `docs/concepts.md`, which says how 
 
 - A sync caller who stopped waiting finds the outcome in the tool log and the current state through worktree_status. [1]
 - A closeout caller who stopped waiting finds the outcome in the tool log. [2]
+- The answer-of-a-start section documents eager-harness and `open-held` `bindingConfirmation` across direct-harness (`ancestryChecked: true`), external-daemon (`ancestrySkippedReason: "external-mcp-spawner"`), and `/proc`-absent (`ancestrySkippedReason: "proc-unavailable"`) paths. [6]

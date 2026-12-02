@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "ffc2ac51c399a3a472ad61d17408e31383da7148",
-    "commit": "b8c568711b892fb5627c486afe42362cb680589c",
+    "codeTree": "26ef2605c4fd9c6d5253965aac2bd9e8d6adc65f",
+    "commit": "1e01b7e9a14c76706d7d1236595fd1b67b310b4f",
     "role": "curator",
-    "statement": "Updated docs/reference/mcp-tools.md at candidate tree ffc2ac51 to document candidate-first catalog lifecycle status on lossless curation_bundle JSON and the compact deterministic 4 KiB-clamped Markdown reading aid retaining every worklistItemId and hunkSubject/subject (check-public-docs: 54 documents, 0 findings).",
-    "task": "261130-FEA-L5",
+    "statement": "Updated and audited docs/reference/mcp-tools.md at synced tree 26ef2605c4fd (base 1e01b7e9a14c): preserves 261130-FEA-L5 candidate-first curation_bundle JSON/4 KiB Markdown aid and adds 261112-BUG-L80 eager-harness and open-held bindingConfirmation (direct-harness ancestryChecked=true, external-daemon exact-1 + PID-reuse-safe foreign-ancestor guard with ancestrySkippedReason=external-mcp-spawner, and /proc-absent proc-unavailable) while keeping all 12 knowledge_read views and existing tool contracts accurate.",
+    "task": "261112-BUG-L80",
     "uncommitted": true
   },
   "document": "docs/reference/mcp-tools.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L204",
     "task": "260928-MIK"
   },
-  "revision": 46,
+  "revision": 47,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -579,17 +579,27 @@
       "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/render_md.py"
+    },
+    {
+      "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+    },
+    {
+      "blob": "988b130f20c93c786f007aafeb04e61c2ab81345",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/serving/server_bindings.py"
     }
   ],
   "writer": {
-    "at": "2026-12-02T23:17:22+01:00",
+    "at": "2026-12-03T00:19:45+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261130-FEA-L5",
+    "leaf": "261112-BUG-L80",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "c5e91a40-2f8d-4b73-8a61-3c9e5d204b17",
-    "task": "261130-FEA"
+    "seat": "b7f2c918-3e64-4d52-a190-120222270001",
+    "task": "261112-BUG"
   }
 }

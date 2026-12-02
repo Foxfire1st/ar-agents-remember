@@ -3,9 +3,9 @@
     "criteria": [
       "joint_guarantee"
     ],
-    "justification": "No single layer guarantees seat identity alone: server registration without launch confirmation cannot block a misbound start, launch confirmation without brief self-check cannot catch post-start harness revival or lazy harnesses, brief self-check without zero-wake turn-end pass-through would be nudged back into work by silent-end wakes, and unspoofable sender attribution preserves trustworthy cross-seat evidence."
+    "justification": "No single layer guarantees seat identity alone: server registration without launch confirmation cannot block a misbound start, launch confirmation (direct-harness or external-spawner exact-1 plus foreign-ancestor guard) without brief self-check cannot catch post-start harness revival or lazy harnesses, brief self-check without zero-wake turn-end pass-through would be nudged back into work by silent-end wakes, and unspoofable sender attribution preserves trustworthy cross-seat evidence."
   },
-  "guarantee": "A seat started by the product does work only under its own bound tool-server identity: each MCP server publishes its binding and process ancestry in a peer registry without altering legacy server inventory; eager launches and held-seat opens (including deferred held seats created on first role_message and legacy pre-created held seats) confirm one exclusive matching server under the seat's harness before sending the first message, retrying once on failure and refusing with zero live seats, and every opened held-seat role_message answer names the live execution.agentId as recipientAgentId and carries bindingConfirmation; every opening brief requires a first-action server_info self-check and silent termination with an IDENTITY MISMATCH: line on mismatch; the turn-end plug-in delivers that line verbatim to the parent with zero wakes so the parent archives, audits writes, and replaces the seat; and role_message derives sender attribution exclusively from the calling server's bound environment.",
+  "guarantee": "A seat started by the product does work only under its own bound tool-server identity: each MCP server publishes its binding and process ancestry in a peer registry without altering legacy server inventory; eager launches and held-seat opens (including deferred held seats created on first role_message and legacy pre-created held seats) confirm one exclusive live attached matching server before sending the first message—enforcing direct-harness /proc ancestry first whenever attached bindings run under harness_root_pids, or (when a seat-neutral external daemon spawns forwarders outside the harness subtree) confirming on an exact-1 live attached match after a PID-reuse-safe same-UID fail-closed foreign-ancestor check (ancestrySkippedReason=external-mcp-spawner) and deferring transient roots==[] sibling refusals until the poll deadline—retrying once on failure and refusing with zero live seats, and every opened held-seat role_message answer names the live execution.agentId as recipientAgentId and carries bindingConfirmation; every opening brief requires a first-action server_info self-check and silent termination with an IDENTITY MISMATCH: line on mismatch; the turn-end plug-in delivers that line verbatim to the parent with zero wakes so the parent archives, audits writes, and replaces the seat; and role_message derives sender attribution exclusively from the calling server's bound environment.",
   "id": "FAM-N6S3XT",
   "members": [
     "INV-5MFB9S",
@@ -26,7 +26,7 @@
     "leaf": "261112-BUG-L51",
     "task": "261112-BUG"
   },
-  "revision": 3,
+  "revision": 4,
   "routes": [
     "docs/reference",
     "mcp/src/agents_remember/cli",
@@ -39,14 +39,14 @@
   "schema": "ar-family/v1",
   "title": "A started seat works only under its own identity",
   "writer": {
-    "at": "2026-11-30T21:56:49+01:00",
+    "at": "2026-12-02T23:45:01+01:00",
     "by": "agent",
     "effort": "high",
-    "harness": "claude",
-    "leaf": "261112-BUG-L14",
-    "model": "claude-opus-5-5",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L80",
+    "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "seat": "b7f2c918-3e64-4d52-a190-120222270001",
     "task": "261112-BUG"
   }
 }

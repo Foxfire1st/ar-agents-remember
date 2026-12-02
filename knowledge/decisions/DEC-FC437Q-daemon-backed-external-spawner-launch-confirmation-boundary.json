@@ -1,0 +1,140 @@
+{
+  "admission": {
+    "criteria": [
+      "real_alternatives",
+      "constrains_future_work"
+    ],
+    "justification": "Strict under-harness ancestry, a Hermes-specific bypass, and TOOL_SERVER_NAME renaming (Option B2) were explicitly weighed against harness-agnostic external-spawner confirmation (Option A1 + Option B1) in Council review and D1144, and the resulting confirmation boundary constrains all future daemon-backed harness launches and seat-identity audits."
+  },
+  "alternatives": [
+    {
+      "option": "Option A1 + Option B1 (harness-agnostic external-spawner confirmation and stable TOOL_SERVER_NAME): keep direct-harness checks first whenever any attached bound or unreadable record runs under harness_root_pids; when under is empty, confirm externally only on an exact-1 live attached bound record matching (agentId, requestId) after a PID-reuse-safe same-UID fail-closed foreign-ancestor check (ancestryChecked=false, ancestrySkippedReason=external-mcp-spawner in create and open-held modes), defer transient roots==[] sibling refusal until poll deadline, keep TOOL_SERVER_NAME=agents-remember-task, and rely on the opening-brief server_info self-check and IDENTITY MISMATCH: (INV-VD1BVN) to guard cross-seat runtime revival or misrouting.",
+      "reason": "Preserves DEC-VBM1RG's zero-hardcoded-harness discipline and full BUG-L50 direct-harness protection while unblocking daemon-backed ACP harnesses (including 2+ concurrent seats under a seat-neutral daemon) with immediate exact-1, foreign-ancestor, and unreadable-same-UID fail-closed guards.",
+      "status": "chosen"
+    },
+    {
+      "option": "Keep strict under-harness /proc ancestry mandatory for every eager harness or add a Hermes-specific harness bypass.",
+      "reason": "Keeping strict under-harness ancestry mandatory breaks every daemon-backed ACP harness such as Hermes v0.23.6 at launch (HTTP 502), while a Hermes-specific branch violates DEC-VBM1RG (D1014) and leaves other daemon-backed harnesses unsupported.",
+      "reconsider_when": "Daemon-backed harnesses spawn MCP forwarders inside the per-seat harness process subtree again or provide verifiable per-seat daemon process isolation, OR live incidents show cross-seat misbinding bypassing the foreign-ancestor and opening-brief server_info guards.",
+      "status": "rejected"
+    },
+    {
+      "option": "Option B2: rename TOOL_SERVER_NAME from agents-remember-task to a shorter server name so every AR tool stays within Hermes v0.23.6's 64-character wire-name budget without hash clamping.",
+      "reason": "Option B1 keeps TOOL_SERVER_NAME=agents-remember-task stable across INV-XJJ3NX, paseo_bridge.mjs, turn_ended.ts, server_info, and role briefs; all four core coordination tools (role_message, role_start, task_doc, server_info) stay <=64 chars unclamped and all 12 clamped tools (>21 chars) keep distinct leading action descriptions.",
+      "reconsider_when": "Hermes seats repeatedly mispick hash-shortened >64-character tools such as worktree_closeout_preview vs worktree_closeout_apply (sharing the worktree_clo visible prefix) during live runs despite distinct leading descriptions.",
+      "status": "deferred"
+    }
+  ],
+  "consequences": [
+    "When a harness spawns MCP outside its own process tree, launch confirmation degrades from 'one exclusive bound server under the seat's harness with zero foreign/unreadable bindings' to 'exactly one live attached server matching (agentId, requestId) plus zero foreign-seat PASEO_AGENT_ID ancestors', disclosed via ancestryChecked=false and ancestrySkippedReason=external-mcp-spawner.",
+    "Direct-harness protection (BUG-L50) and detached-record exclusion (INV-BT54AJ) remain unchanged whenever any attached bound or unreadable record runs under harness_root_pids.",
+    "Operators on non-systemd hosts must pre-start or supervise the external daemon (such as hermes-gateway) outside any Paseo seat; an unmanaged daemon auto-spawned inside a seat inherits PASEO_AGENT_ID and causes later seats to refuse immediately with foreign-binding.",
+    "Transient roots==[] ticks with sibling forwarders sharing a daemon parent defer multiple-bound-servers until harness_root_pids appears, while persistent roots==[] still fails closed at the 5.0 s poll deadline.",
+    "Cross-seat runtime revival or misrouting outside the launch ancestor chain stays guarded by the opening-brief server_info self-check and zero-wake IDENTITY MISMATCH: pass-through (INV-VD1BVN)."
+  ],
+  "context": "In Hermes v0.23.6, hermes acp became a thin viewer communicating over ~/.hermes/gateway.sock with a persistent user-level hermes-gateway daemon that spawns each seat's agents-remember-task forwarder outside the viewer's /proc subtree (issue row 817). Strict under-harness /proc ancestry timed out for 5,000 ms on both attempts and refused every Hermes v0.23.6 seat with HTTP 502 binding-not-registered.",
+  "decider": "Developer D1144 (unanimous Council AGREE by Riemann 98c9ab3e and Opus 13432227), translated into BUG-R80@v1 by Lead Project Architect cb520b1d (2026-12-02).",
+  "id": "DEC-FC437Q",
+  "links": [
+    {
+      "relation": "explains",
+      "target": "FAM-N6S3XT"
+    },
+    {
+      "relation": "constrains",
+      "target": "INV-JV7S6Y"
+    },
+    {
+      "relation": "constrains",
+      "target": "INV-BT54AJ"
+    },
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
+        "content": "sha256:67dd05c3d8f0c37aa4d2410e6dd170b4b0d0155c8441b9c7e7620350f4263d2a",
+        "locator": {
+          "kind": "symbol",
+          "name": "_evaluate_external_spawner"
+        },
+        "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+      }
+    },
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "988b130f20c93c786f007aafeb04e61c2ab81345",
+        "content": "sha256:88b13c488ba16db291432c163d5a07ea3b5659fa57274f3da259b0e03420d905",
+        "locator": {
+          "kind": "symbol",
+          "name": "check_record_ancestors_for_foreign_seat"
+        },
+        "path": "mcp/src/agents_remember/serving/server_bindings.py"
+      }
+    },
+    {
+      "relation": "motivated_change_to",
+      "target": {
+        "id": "BUG-R80",
+        "packet": "requirements/BUG-R80-v1-daemon-backed-mcp-launch-confirmation-and-hermes-v023-compatibility.md",
+        "task": {
+          "path": "261112_bug-fixes-and-issue-tracking",
+          "repository": "agents-remember"
+        },
+        "version": "v1"
+      }
+    },
+    {
+      "alternative": 1,
+      "relation": "reconsider_on",
+      "target": {
+        "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
+        "content": "sha256:67dd05c3d8f0c37aa4d2410e6dd170b4b0d0155c8441b9c7e7620350f4263d2a",
+        "locator": {
+          "kind": "symbol",
+          "name": "_evaluate_external_spawner"
+        },
+        "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+      }
+    },
+    {
+      "alternative": 2,
+      "relation": "reconsider_on",
+      "target": {
+        "blob": "9eb703a26e7cba45ce4e01ce588799da1b073070",
+        "content": "sha256:6adc3b2f6c948a2eefe60c3bdeebb60621937f7e20e41b9552141461bbf07d23",
+        "locator": {
+          "kind": "symbol",
+          "name": "ToolDescriptionBoundsTests.test_hermes_64_char_wire_clamping_keeps_core_tools_unclamped_and_descriptions_distinct"
+        },
+        "path": "mcp/tests/test_tool_descriptions.py"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "Developer ruling D1144 / BUG-R80@v1 (SHA-256 a8377225c00eadc928c0f1b3b9fa84064c46a0920726ebc0de50eb5cd3643331); unanimous Council AGREE (Riemann 98c9ab3e, Opus 13432227); Code Round 2 PASS on Freeze 2 tree a495389f4bdd824491fc9e798c39a53e24a06f12."
+      ],
+      "path": "L80-curator-ingest.json"
+    },
+    "handoffEntry": "BUG-R80@v1 D1144",
+    "leaf": "261112-BUG-L80",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-decision/v1",
+  "status": "active",
+  "supersedes": [],
+  "writer": {
+    "at": "2026-12-02T23:45:01+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L80",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "b7f2c918-3e64-4d52-a190-120222270001",
+    "task": "261112-BUG"
+  }
+}
