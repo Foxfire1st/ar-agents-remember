@@ -1,0 +1,1208 @@
+{
+  "closed": true,
+  "leaf": "261130-FEA-L7",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-03T18:48:28+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261130-FEA-L7",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "3f6b8e14-2c9a-4d75-b013-9e4a1f6c8207",
+      "task": "261130-FEA"
+    },
+    "reviewer": {
+      "at": "2026-12-03T18:48:28+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261130-FEA-L7",
+      "model": "gemini-4-neon-high",
+      "role": "reviewer",
+      "seat": "9a7e4b21-6c5d-4f83-a014-3e9b7c2d5861",
+      "task": "261130-FEA"
+    },
+    "round": 2,
+    "tree": "ed0384f5ef3a2922499e15c747a8a3425c64d107",
+    "verdictRef": "notes/reports/reviewer/9a7e4b21-6c5d-4f83-a014-3e9b7c2d5861/261130-FEA-L7-memory-review-verdict-round2.md"
+  },
+  "rows": [
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "9987f5301a31a8e672bed2ff071fdd6063a857fe",
+            "content": "sha256:7315453720faf222b49437f71c3181aee0f189e60ba4cb5f6753707a414e25f7",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "before": {
+            "blob": "33e13f7757d19696532a2aafbb6e0d4e5126f9ec",
+            "content": "sha256:6c67a4fe57a43cd0a9913396df579324673d0663c2022473f6f05cdb2cdefcf8",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "id": "RLZ-RHRQZQ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-3JQ8NH",
+      "items": [
+        "sha256:620c6734780e803f737190bdcf9da1d67bf6c362a31ba6c1f4f47ee9a6936b69"
+      ],
+      "reason": "scripts/renew-instructions.py regenerated capsule-budgets-current.json measurements and source SHA-256s for the six updated Curator skill files without modifying authored COMPILED_CAPSULE_TOKEN_CEILINGS in wire_budget.py; re-anchored RLZ-RHRQZQ with unchanged meaning.",
+      "revision": 3,
+      "subject": "INV-4HZG3V"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-6BZV2T",
+      "items": [
+        "sha256:6337f5917f5b9558cb24f13573ca515ade74919408f2ffbfcd8059c84c419b92"
+      ],
+      "reason": "Updated Code Commentary and reference [30] from impact/search/records to curation_bundle/search/records and refreshed stale references [1], [7], [17], [18], and [30].",
+      "sources": [
+        {
+          "blob": "cba8539a0dbb2133130cda9e6c2e5a2432cfe68f",
+          "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/roles/curator.md"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "cba8539a0dbb2133130cda9e6c2e5a2432cfe68f",
+            "content": "sha256:a9d945f4ee14eb49027aeb98c7215c518c77266a0aefaa0a4810248d4ea268df",
+            "locator": {
+              "end": 10,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "before": {
+            "blob": "1a3e08c9f5ded6b814edde8eb689a72f0e55c0ea",
+            "content": "sha256:1087c80929a8bcb419b7c48bec215cec53965618ffbb59da918ef351045cc2ea",
+            "locator": {
+              "end": 10,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "id": "RLZ-N4VK1C"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-6V48AZ",
+      "items": [
+        "sha256:b90cf9ae9d771ce44ed2080a6a60c2c0a7876141d83555f1e468178102ae1122"
+      ],
+      "reason": "roles/curator.md:10 still starts with 'Leaf task doc only.' and prescribes no removed tool or session route; re-anchored RLZ-N4VK1C with unchanged meaning.",
+      "revision": 3,
+      "subject": "INV-CQCPAD"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-7SARPM",
+          "revision": 1
+        },
+        {
+          "id": "INV-7XBR6C",
+          "revision": 2
+        },
+        {
+          "id": "INV-85VB61",
+          "revision": 3
+        },
+        {
+          "id": "INV-8PK7FQ",
+          "revision": 1
+        },
+        {
+          "id": "INV-CQCPAD",
+          "revision": 3
+        },
+        {
+          "id": "INV-MM4B51",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-75DA3F",
+      "items": [
+        "sha256:95e92a35e1027927da4c226dc893f3fb45d68efc311ffd20c4064afecc17c39a"
+      ],
+      "reason": "Examined all six members of FAM-CR0HHJ after re-anchoring INV-CQCPAD (RLZ-N4VK1C on roles/curator.md:10); single host-plane boundaries, removed-part prohibitions, and leaf-only Curator starts are unchanged.",
+      "revision": 4,
+      "subject": "FAM-CR0HHJ"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-899MTN",
+      "items": [
+        "sha256:17249f26dd489dc33e891827e8aed292db6cc0aff8ec31e6422fc1933770f23e"
+      ],
+      "reason": "Reviewed mcp/overview.md; regenerating the seven packaged runtime skill mirror files under package_data/runtime/skills/ changes no MCP package architecture or ownership prose, and stale blob anchors were refreshed.",
+      "sources": [
+        {
+          "blob": "9987f5301a31a8e672bed2ff071fdd6063a857fe",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+        },
+        {
+          "blob": "ac25d65e1ba48e2e230d20f38f7a4ff20cbd6356",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/operations/curation.md"
+        },
+        {
+          "blob": "22ecc64eab4e47edcf582e8bc910cbfad5fc03a4",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/reference/curator/worklist.md"
+        },
+        {
+          "blob": "4f3988964ee1ae2d4a8f808df5ef96bbf8f535e5",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/reference/knowledge/commands.md"
+        },
+        {
+          "blob": "8fc05acf67cdecae61c6da1ca4957ebc7d5a6b62",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/reference/knowledge/use.md"
+        },
+        {
+          "blob": "cba8539a0dbb2133130cda9e6c2e5a2432cfe68f",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/curator.md"
+        },
+        {
+          "blob": "acaf14f617b1e1b8ad826f5171710e92a3582003",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/templates/curator-brief.md"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-63Z0MN",
+          "revision": 4
+        },
+        {
+          "id": "INV-NNQR91",
+          "revision": 3
+        }
+      ],
+      "id": "ROW-9NA1Z6",
+      "items": [
+        "sha256:b4dfa7ecf96d730f9a2f2aa0cb139e4e33f371034d0dc889e118b27ffb8f54e9"
+      ],
+      "reason": "Examined both members of FAM-GDXSJG after re-anchoring INV-NNQR91 across canonical and packaged roles/curator.md and operations/curation.md; canonical skills/ authoring and single packaged runtime copy propagation via scripts/renew-instructions.py remain intact.",
+      "revision": 8,
+      "subject": "FAM-GDXSJG"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-A1DQAK",
+      "items": [
+        "sha256:e76dda330738b5e1b6951f1b2e99c4eda21d4935604f17554e9121c05dc4abdb"
+      ],
+      "reason": "Reviewed mcp/tests/overview.md; adding test_curator_instructions_default_to_curation_bundle_within_ceilings to existing test_curator_instruction_wording_delivery.py changes no suite-level layout or lane catalog ownership.",
+      "sources": [
+        {
+          "blob": "e746d650f5929cefb74715d19a1da4ec41305532",
+          "path": "mcp/tests/test_curator_instruction_wording_delivery.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-AAVVGY",
+      "items": [
+        "sha256:e06cbc8112ed61168e803cafbc51b55d7663ed3c4926dfae60aa55aa2d837d6e"
+      ],
+      "reason": "Tightens wording in the runtime_install row of commands.md (line 80) to hold the 2,750-word detail ceiling without changing dry_run:true, scaffold preservation, or absent-destination settings-copy semantics.",
+      "subject": "hunk:sha256:e06cbc8112ed61168e803cafbc51b55d7663ed3c4926dfae60aa55aa2d837d6e"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-47NR7E",
+          "revision": 1
+        },
+        {
+          "id": "INV-8F4C0F",
+          "revision": 1
+        },
+        {
+          "id": "INV-9Z6T69",
+          "revision": 1
+        },
+        {
+          "id": "INV-M36NT5",
+          "revision": 1
+        },
+        {
+          "id": "INV-T50898",
+          "revision": 1
+        },
+        {
+          "id": "INV-XXG2W0",
+          "revision": 2
+        },
+        {
+          "id": "INV-ZYKN6P",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-AWQKAT",
+      "items": [
+        "sha256:e6763c4640c9e8257c7938aef9c1d9c8acddcdfc007b5a5f88523755ce57b0e3"
+      ],
+      "reason": "Examined all seven members of FAM-0TR1G5 after re-anchoring INV-47NR7E (RLZ-97786Q on roles/curator.md:10 and stale-at-base RLZ-PW1SD4 on tool_response.py::complete_tool_response); file-brief assembly, freshness notices, landing refreshes, CLI memory-briefs, and role start notices are unchanged.",
+      "revision": 2,
+      "subject": "FAM-0TR1G5"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-B5M3DK",
+      "items": [
+        "sha256:8a8eee85dcdb21610a664c920dbdf5cb3bd09c92be29028c870c10080fdfbef2"
+      ],
+      "reason": "Updated Code Commentary and references [2] and [5] to document view=curation_bundle as Curator's default leaf intake (markdownReport first, lossless report JSON fallback for >4096 B clamped diffs, no Git/SQLite mutation) and narrow Curator view=impact strictly to fallbacks; refreshed stale references [2], [3], [4], [5], and [8].",
+      "sources": [
+        {
+          "blob": "8fc05acf67cdecae61c6da1ca4957ebc7d5a6b62",
+          "path": "skills/l-01-agent-lifecycles/reference/knowledge/use.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/reference/knowledge/use.md"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "ac25d65e1ba48e2e230d20f38f7a4ff20cbd6356",
+            "content": "sha256:54ebec4f4c24f2266ab34159f3deef99b0111f75e48563ebaf211c0fcfe66fcd",
+            "locator": {
+              "end": 12,
+              "kind": "line_range",
+              "start": 12
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/curation.md"
+          },
+          "before": {
+            "blob": "b70c5fe1d7f0f391c39b214abd60dba28cf727fe",
+            "content": "sha256:172c37b340867d7da6edbc6e59d25f33cd710a2120092bae7e46cd02a311993c",
+            "locator": {
+              "end": 12,
+              "kind": "line_range",
+              "start": 12
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/curation.md"
+          },
+          "id": "RLZ-X79EQQ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-CC90PT",
+      "items": [
+        "sha256:4910a2b77c29504e9808968c1e7608c84828ab75d27d45a480d802ac95266b40"
+      ],
+      "reason": "operations/curation.md:12 still requires verifying writer outputs resolve in workspace.memoryRoot and reading worktree_status/worklist/knowledge_read/knowledge_diff before semantic changes; only the view cue changed from impact to curation_bundle, leaving forwarder launch definition semantics unchanged. Re-anchored RLZ-X79EQQ.",
+      "revision": 2,
+      "subject": "INV-C8SVFY"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "9987f5301a31a8e672bed2ff071fdd6063a857fe",
+            "content": "sha256:7315453720faf222b49437f71c3181aee0f189e60ba4cb5f6753707a414e25f7",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "before": {
+            "blob": "33e13f7757d19696532a2aafbb6e0d4e5126f9ec",
+            "content": "sha256:6c67a4fe57a43cd0a9913396df579324673d0663c2022473f6f05cdb2cdefcf8",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "id": "RLZ-9J6CEC"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-FCS4YW",
+      "items": [
+        "sha256:b651bd74c5463903e19bbe92f25a403105799157268c00fd07b3f6f0d7a26247"
+      ],
+      "reason": "scripts/renew-instructions.py regenerated the packaged runtime copy of capsule-budgets-current.json byte-for-byte from skills/l-01-agent-lifecycles/capsule-budgets-current.json via the single renewal entry point; re-anchored RLZ-9J6CEC with unchanged meaning.",
+      "revision": 1,
+      "subject": "INV-EHJV8E"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "cba8539a0dbb2133130cda9e6c2e5a2432cfe68f",
+            "content": "sha256:7ddd56a84c161c0f8d55bbb22e54c17e94ef223d3a0460a5a85d76ed3e069934",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "before": {
+            "blob": "1a3e08c9f5ded6b814edde8eb689a72f0e55c0ea",
+            "content": "sha256:bde3efa92fffa459985bb257fa260bbf83f0e52b00217dd77211b9e8188c7227",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "id": "RLZ-ZN9615"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-FFV30C",
+      "items": [
+        "sha256:72197ee8dff5587895ac602bb1847d29a7c444babcfc9eb4360cbf2ce1077a08"
+      ],
+      "reason": "Every tool-involving sentence and pointer in roles/curator.md still names its AR tool (read_ar_files, context_packet, knowledge_read, knowledge_write, task_doc) after swapping impact to curation_bundle on line 10; re-anchored RLZ-ZN9615 with unchanged meaning.",
+      "revision": 1,
+      "subject": "INV-GWA6VR"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-FMVHV9",
+      "items": [
+        "sha256:2bc7975f16191a908ae9825d96c28a86ea1938643295ae1b7006a4471aecd06e"
+      ],
+      "reason": "Condenses the start-leaf-enclosure and agents-remember-mcp paragraph in commands.md (lines 56-61 -> line 56) to hold the 2,750-word detail ceiling while preserving the exact command invocation, stdin contract, and boundary.",
+      "subject": "hunk:sha256:2bc7975f16191a908ae9825d96c28a86ea1938643295ae1b7006a4471aecd06e"
+    },
+    {
+      "because": [
+        {
+          "id": "FEA-R07",
+          "packet": "FEA-R07-v1-curator-curation-bundle-default-instructions",
+          "task": {
+            "path": "261130_small-features",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-G864MN",
+      "items": [],
+      "reason": "Audited docs/roles.md against candidate tree 04500231012a after roles/curator.md changed impact/search/records to curation_bundle/search/records; docs/roles.md contains no stale wording and remains accurate unchanged, with its stands_on blob for roles/curator.md refreshed.",
+      "revision": 30,
+      "subject": "DPD-B540GW"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-GRMZ27",
+      "items": [
+        "sha256:af079044cbf6d78c682896fa954d36e25c94cfc5a630ef5a0870d44e8b7055e5",
+        "sha256:ef8b5774b6e4a7ed77e5bae419e07c016514faa052b7162ecfe626b1fe97c2a1"
+      ],
+      "reason": "Updated Code Commentary and reference [3] to cover the new test_curator_instructions_default_to_curation_bundle_within_ceilings test method asserting Tier-1/Tier-2 curation_bundle defaults within ceilings.",
+      "sources": [
+        {
+          "blob": "e746d650f5929cefb74715d19a1da4ec41305532",
+          "path": "mcp/tests/test_curator_instruction_wording_delivery.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_curator_instruction_wording_delivery.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-KFF68X",
+      "items": [
+        "sha256:4fc7fdcbb9311065481b1e791da4b3cac21861713447c9e6e7c9c48f3eaf654b"
+      ],
+      "reason": "Updated Code Commentary ## Knowledge reads summary to lead with direct Curator-invoked view=curation_bundle (markdownReport/report), preserve search/records/dependent(staleOnly=true), and narrow impact to fallback only; refreshed stale references [4], [6], [8], and [9].",
+      "sources": [
+        {
+          "blob": "acaf14f617b1e1b8ad826f5171710e92a3582003",
+          "path": "skills/l-01-agent-lifecycles/templates/curator-brief.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/templates/curator-brief.md"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-KQT77C",
+      "items": [
+        "sha256:bfd83063899a528c186fd728b4a703dbb0041b7c194e5d82c9681be50062516f"
+      ],
+      "reason": "Tightens the single-sentence planning note below the Knowledge and memory CLI table in commands.md (line 39) to save words within the 2,750-word ceiling without changing planning or write-authority rules.",
+      "subject": "hunk:sha256:bfd83063899a528c186fd728b4a703dbb0041b7c194e5d82c9681be50062516f"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "cba8539a0dbb2133130cda9e6c2e5a2432cfe68f",
+            "content": "sha256:d384ad762b6549cf6b203cbfe6c8103d143c49f25575013f0cbd8fa9ece35997",
+            "locator": {
+              "end": 15,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "before": {
+            "blob": "1a3e08c9f5ded6b814edde8eb689a72f0e55c0ea",
+            "content": "sha256:fc3f9242b8a5dae16a76f95c267f654ee12ef4a02813b0d9641300f62a1744d6",
+            "locator": {
+              "end": 15,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "id": "RLZ-0GEXHP"
+        },
+        {
+          "after": {
+            "blob": "cba8539a0dbb2133130cda9e6c2e5a2432cfe68f",
+            "content": "sha256:7ddd56a84c161c0f8d55bbb22e54c17e94ef223d3a0460a5a85d76ed3e069934",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "before": {
+            "blob": "1a3e08c9f5ded6b814edde8eb689a72f0e55c0ea",
+            "content": "sha256:bde3efa92fffa459985bb257fa260bbf83f0e52b00217dd77211b9e8188c7227",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "id": "RLZ-EK6J3B"
+        },
+        {
+          "after": {
+            "blob": "ac25d65e1ba48e2e230d20f38f7a4ff20cbd6356",
+            "content": "sha256:1a4b2a640a7cb51982db0eeecab16d9bb65b31745980be6ec90c120cc338f690",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/operations/curation.md"
+          },
+          "before": {
+            "blob": "b70c5fe1d7f0f391c39b214abd60dba28cf727fe",
+            "content": "sha256:f952694a48f1f289768b83d84fdbbacc1025fd0ffa1a8bc176583ba7e807a723",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/operations/curation.md"
+          },
+          "id": "RLZ-JSEK7Q"
+        },
+        {
+          "after": {
+            "blob": "ac25d65e1ba48e2e230d20f38f7a4ff20cbd6356",
+            "content": "sha256:7ca6eac50c122be44214ce57c94838a22cf3f2314f5433f24a054f0d8e279eca",
+            "locator": {
+              "end": 19,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/curation.md"
+          },
+          "before": {
+            "blob": "b70c5fe1d7f0f391c39b214abd60dba28cf727fe",
+            "content": "sha256:fc8ed87eb9b6ec26781c3eb6ab8a5d14e7b9cf37d679a8a43adeaae8e68200a4",
+            "locator": {
+              "end": 19,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/curation.md"
+          },
+          "id": "RLZ-VXHQMN"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-M9SKBR",
+      "items": [
+        "sha256:9c98059bb3d0ebabfad456079c13804f45173f9a1d92b929f712ffa03c7803ad"
+      ],
+      "reason": "Canonical Curator role and curation operation texts were authored in skills/l-01-agent-lifecycles/ and propagated identically to mcp/src/agents_remember/package_data/runtime/skills/ via scripts/renew-instructions.py without hand-editing package copies or adding harness mirrors; re-anchored all four realizations with unchanged meaning.",
+      "revision": 3,
+      "subject": "INV-NNQR91"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "9987f5301a31a8e672bed2ff071fdd6063a857fe",
+            "content": "sha256:7315453720faf222b49437f71c3181aee0f189e60ba4cb5f6753707a414e25f7",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "before": {
+            "blob": "33e13f7757d19696532a2aafbb6e0d4e5126f9ec",
+            "content": "sha256:6c67a4fe57a43cd0a9913396df579324673d0663c2022473f6f05cdb2cdefcf8",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "id": "RLZ-9FX5WR"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-NZD3FA",
+      "items": [
+        "sha256:b6ab0d96d36a92f3c5ef762af80f3bc6bdc1a8d859d2924820c3f68f49c05aed"
+      ],
+      "reason": "capsule-budgets-current.json holds fresh regenerated measurements and source identities under existing COMPILED_CAPSULE_TOKEN_CEILINGS (curator/curation 1,502/2,000 tokens; commands.md 2,686/2,750 words) with historical registries untouched; re-anchored RLZ-9FX5WR with unchanged meaning.",
+      "revision": 7,
+      "subject": "INV-Y6GVZ7"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "cba8539a0dbb2133130cda9e6c2e5a2432cfe68f",
+            "content": "sha256:a9d945f4ee14eb49027aeb98c7215c518c77266a0aefaa0a4810248d4ea268df",
+            "locator": {
+              "end": 10,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "before": {
+            "blob": "1a3e08c9f5ded6b814edde8eb689a72f0e55c0ea",
+            "content": "sha256:1087c80929a8bcb419b7c48bec215cec53965618ffbb59da918ef351045cc2ea",
+            "locator": {
+              "end": 10,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "id": "RLZ-97786Q"
+        },
+        {
+          "after": {
+            "blob": "59f0950adc498d8c2077e66ba64365d719ee4a21",
+            "content": "sha256:121cd42a6a7e6a96fd64fb7cad0a658baaac4a4fbd70eca3a75450add635058d",
+            "locator": {
+              "kind": "symbol",
+              "name": "complete_tool_response"
+            },
+            "path": "mcp/src/agents_remember/application/tool_response.py"
+          },
+          "before": {
+            "blob": "36aa5989757fc8517b3ab2ffb08bee770dd0154a",
+            "content": "sha256:88b3e5a4d2e2dfb629e41babb8b58341f82ddbd0033efc4a738ac18d97015af5",
+            "locator": {
+              "kind": "symbol",
+              "name": "complete_tool_response"
+            },
+            "path": "mcp/src/agents_remember/application/tool_response.py"
+          },
+          "id": "RLZ-PW1SD4"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-QHPTKG",
+      "items": [
+        "sha256:068045876bf55e188157bffffcfe01059fa99a4fdfd532abe5bbfd7c9ec80ef7",
+        "sha256:0b650de4516a8e8963e687149cb81f5258303f832fc1dc973bb3965902d77c15"
+      ],
+      "reason": "roles/curator.md:10 still directs opening briefs via read_ar_files/context_packet (task_context) and calling knowledge_read (workspace.memoryRoot) unchanged, and tool_response.py::complete_tool_response still runs optional fit_reply with delivery metadata before _apply_answer_guard and _write_delivered_line (stale at base); re-anchored both RLZ-97786Q and RLZ-PW1SD4 with unchanged meaning.",
+      "revision": 1,
+      "subject": "INV-47NR7E"
+    },
+    {
+      "because": [
+        {
+          "id": "FEA-R07",
+          "packet": "FEA-R07-v1-curator-curation-bundle-default-instructions",
+          "task": {
+            "path": "261130_small-features",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "e746d650f5929cefb74715d19a1da4ec41305532",
+            "content": "sha256:f6d4375fa6920f9ca049392e161a33a2824d7fa3b8a16d473fb77c650b04bd9e",
+            "locator": {
+              "kind": "symbol",
+              "name": "CuratorInstructionWordingDeliveryTests.test_curator_instructions_default_to_curation_bundle_within_ceilings"
+            },
+            "path": "mcp/tests/test_curator_instruction_wording_delivery.py"
+          },
+          "before": "absent",
+          "id": "PRF-62QRSV"
+        },
+        {
+          "after": {
+            "blob": "4f3988964ee1ae2d4a8f808df5ef96bbf8f535e5",
+            "content": "sha256:aecfeacb36689c40fce09872ae7679fd46155899b7447b419ab360dee1721d12",
+            "locator": {
+              "end": 34,
+              "kind": "line_range",
+              "start": 34
+            },
+            "path": "skills/l-01-agent-lifecycles/reference/knowledge/commands.md"
+          },
+          "before": "absent",
+          "id": "RLZ-KGM34V"
+        },
+        {
+          "after": {
+            "blob": "acaf14f617b1e1b8ad826f5171710e92a3582003",
+            "content": "sha256:609a8395103481ab35f49480a1ddbd417ef4afd14cd5c6ba9dabfcf2e97394e2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/templates/curator-brief.md"
+          },
+          "before": {
+            "blob": "c6ff7162f4f13e25d7c4b6523c5ba37b6095a8de",
+            "content": "sha256:f52f9600966474ab1e37e4f56d4c29b6f2f3cfb19731dca2f416afd46e42ce1c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/templates/curator-brief.md"
+          },
+          "id": "RLZ-KTTWAB"
+        },
+        {
+          "after": {
+            "blob": "22ecc64eab4e47edcf582e8bc910cbfad5fc03a4",
+            "content": "sha256:70d18a4f4b1b89dcdc872c26b26c0bc8881ca9f88bb0e698ae3228673edd75eb",
+            "locator": {
+              "end": 17,
+              "kind": "line_range",
+              "start": 17
+            },
+            "path": "skills/l-01-agent-lifecycles/reference/curator/worklist.md"
+          },
+          "before": "absent",
+          "id": "RLZ-MWBKQQ"
+        },
+        {
+          "after": {
+            "blob": "4f3988964ee1ae2d4a8f808df5ef96bbf8f535e5",
+            "content": "sha256:01672c4036312597b72549075720e9e652d243209b4885fe2c215c098ead9334",
+            "locator": {
+              "end": 65,
+              "kind": "line_range",
+              "start": 58
+            },
+            "path": "skills/l-01-agent-lifecycles/reference/knowledge/commands.md"
+          },
+          "before": {
+            "blob": "ecb8871960ca0fd059a7585556c4aac1b985f971",
+            "content": "sha256:2defab6ec1c13d1c153a49f27e5e09ad801ba49cca73c4db6993ca68e875221c",
+            "locator": {
+              "end": 70,
+              "kind": "line_range",
+              "start": 63
+            },
+            "path": "skills/l-01-agent-lifecycles/reference/knowledge/commands.md"
+          },
+          "id": "RLZ-MXJ1QP"
+        },
+        {
+          "after": {
+            "blob": "8fc05acf67cdecae61c6da1ca4957ebc7d5a6b62",
+            "content": "sha256:51d9e610546ac2e20221b41f61731c97e4ab61629f373931d4d2bd5bc8ca364e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/reference/knowledge/use.md"
+          },
+          "before": {
+            "blob": "05e31e362a46956870b7d6a59eb7603c87cff391",
+            "content": "sha256:f2927968374e7e03285a2aec85d63c03de5e23785a26c9a24c1649be4e40860c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/reference/knowledge/use.md"
+          },
+          "id": "RLZ-PBWG69"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-RYG2ET",
+      "items": [
+        "sha256:c0304e2eaefbb635aad4efc94d44ea76624772fac69b2406b0eca6e3e5bfa1df"
+      ],
+      "reason": "Updated INV-YSQJ5K to reflect Tier-2 Curator surfaces (templates/curator-brief.md, reference/knowledge/use.md, reference/knowledge/commands.md at 2,686/2,750 words, and reference/curator/worklist.md) leading leaf curation with Curator-invoked view=curation_bundle (markdownReport/report), distinguishing CLI --bundle-dir fixed curation-bundle.{json,md} (--no-persist), preserving search/records/dependent(staleOnly=true) and knowledge_diff/integrity/quality checks, and restricting impact to narrow fallbacks; re-anchored RLZ-KTTWAB/RLZ-MXJ1QP/RLZ-PBWG69, attached commands.md:34 and worklist.md:17, and linked proof test_curator_instructions_default_to_curation_bundle_within_ceilings. Evidence (fea-r07-inv-ysqj5k): FEA-R07@v1 §3-4 verified by Worker A1 and Reviewer R1 PASS (role-reports/reviewer/9a7e4b21-6c5d-4f83-a014-3e9b7c2d5861/261130-FEA-L7-code-review-verdict-round1.md) on templates/curator-brief.md:75-83, reference/knowledge/use.md:17,67, reference/knowledge/commands.md:34,65 (2,686/2,750 words), and reference/curator/worklist.md:17; scripts/renew-instructions.py --check current; 259 focused pytest cases passed.",
+      "revision": 4,
+      "subject": "INV-YSQJ5K"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ST5VQV",
+      "items": [
+        "sha256:56cdd927f1b8c0fc3c09b5af3fef354a52992c13567026b0ec7c037130737112",
+        "sha256:a8c72743948c3cb8e64c773bc11c383e96d7ff52591e6ee2b922163e46018c67"
+      ],
+      "reason": "Updated Code Commentary and reference [2] to document the leaf-intake pointer to knowledge_read(view=curation_bundle, contractPath=...) (markdownReport first, lossless report JSON fallback, matching worklistDigest 1:1); refreshed stale references [2] and [3].",
+      "sources": [
+        {
+          "blob": "22ecc64eab4e47edcf582e8bc910cbfad5fc03a4",
+          "path": "skills/l-01-agent-lifecycles/reference/curator/worklist.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/reference/curator/worklist.md"
+    },
+    {
+      "because": [
+        {
+          "id": "FEA-R07",
+          "packet": "FEA-R07-v1-curator-curation-bundle-default-instructions",
+          "task": {
+            "path": "261130_small-features",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "e746d650f5929cefb74715d19a1da4ec41305532",
+            "content": "sha256:f6d4375fa6920f9ca049392e161a33a2824d7fa3b8a16d473fb77c650b04bd9e",
+            "locator": {
+              "kind": "symbol",
+              "name": "CuratorInstructionWordingDeliveryTests.test_curator_instructions_default_to_curation_bundle_within_ceilings"
+            },
+            "path": "mcp/tests/test_curator_instruction_wording_delivery.py"
+          },
+          "before": "absent",
+          "id": "PRF-G66B4F"
+        },
+        {
+          "after": {
+            "blob": "ac25d65e1ba48e2e230d20f38f7a4ff20cbd6356",
+            "content": "sha256:54ebec4f4c24f2266ab34159f3deef99b0111f75e48563ebaf211c0fcfe66fcd",
+            "locator": {
+              "end": 12,
+              "kind": "line_range",
+              "start": 12
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/curation.md"
+          },
+          "before": {
+            "blob": "b70c5fe1d7f0f391c39b214abd60dba28cf727fe",
+            "content": "sha256:172c37b340867d7da6edbc6e59d25f33cd710a2120092bae7e46cd02a311993c",
+            "locator": {
+              "end": 12,
+              "kind": "line_range",
+              "start": 12
+            },
+            "path": "skills/l-01-agent-lifecycles/operations/curation.md"
+          },
+          "id": "RLZ-9PXCC1"
+        },
+        {
+          "after": {
+            "blob": "cba8539a0dbb2133130cda9e6c2e5a2432cfe68f",
+            "content": "sha256:a9d945f4ee14eb49027aeb98c7215c518c77266a0aefaa0a4810248d4ea268df",
+            "locator": {
+              "end": 10,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "before": {
+            "blob": "1a3e08c9f5ded6b814edde8eb689a72f0e55c0ea",
+            "content": "sha256:1087c80929a8bcb419b7c48bec215cec53965618ffbb59da918ef351045cc2ea",
+            "locator": {
+              "end": 10,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "id": "RLZ-ZJ0ARC"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-T00ZMQ",
+      "items": [
+        "sha256:a455f287d4c1002cb4acfdb2e428ad85090859213197781c3828bd2246006e1f"
+      ],
+      "reason": "Updated INV-4BJMGY to reflect Curator Tier-1 capsules (roles/curator.md:10 and operations/curation.md:12) defaulting to knowledge_read curation_bundle/search/records without Tier-1 impact while keeping batched recordIds (up to 25), all pinned clauses, and all 37 compiled and wire token ceilings untouched; refreshed RLZ-9PXCC1 and RLZ-ZJ0ARC rationales/anchors and linked proof test_curator_instructions_default_to_curation_bundle_within_ceilings. Evidence (fea-r07-inv-4bjmgy): FEA-R07@v1 §2 verified by Worker A1 and Reviewer R1 PASS (role-reports/reviewer/9a7e4b21-6c5d-4f83-a014-3e9b7c2d5861/261130-FEA-L7-code-review-verdict-round1.md) on roles/curator.md:10 and operations/curation.md:12; curator/curation 1,502/2,000 compiled tokens (3,100 wire ceiling), 259 focused pytest cases passed including test_curator_instructions_default_to_curation_bundle_within_ceilings.",
+      "revision": 3,
+      "subject": "INV-4BJMGY"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-THEWSP",
+      "items": [
+        "sha256:66f4e522e077de8505861cdad3ee0336515bad50a5882eba650cf26aef021b44"
+      ],
+      "reason": "Updated reference [40] to note curation_bundle as Curator's default leaf intake returning markdownReport/report in use.md and commands.md and refreshed stale references [27], [36], [40], [54], and [82].",
+      "sources": [
+        {
+          "blob": "9987f5301a31a8e672bed2ff071fdd6063a857fe",
+          "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+        },
+        {
+          "blob": "ac25d65e1ba48e2e230d20f38f7a4ff20cbd6356",
+          "path": "skills/l-01-agent-lifecycles/operations/curation.md"
+        },
+        {
+          "blob": "22ecc64eab4e47edcf582e8bc910cbfad5fc03a4",
+          "path": "skills/l-01-agent-lifecycles/reference/curator/worklist.md"
+        },
+        {
+          "blob": "4f3988964ee1ae2d4a8f808df5ef96bbf8f535e5",
+          "path": "skills/l-01-agent-lifecycles/reference/knowledge/commands.md"
+        },
+        {
+          "blob": "8fc05acf67cdecae61c6da1ca4957ebc7d5a6b62",
+          "path": "skills/l-01-agent-lifecycles/reference/knowledge/use.md"
+        },
+        {
+          "blob": "acaf14f617b1e1b8ad826f5171710e92a3582003",
+          "path": "skills/l-01-agent-lifecycles/templates/curator-brief.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-VAQBGX",
+      "items": [
+        "sha256:f352030d1280d5b7962ece1766f23fcea69054f8ea9480b2dd2025c388d2a42e"
+      ],
+      "reason": "Tightens the asynchronous polling sentence in commands.md (line 99) to hold the 2,750-word detail ceiling while retaining completion, candidate identity, repo, contract, run ID, and next-arguments requirements.",
+      "subject": "hunk:sha256:f352030d1280d5b7962ece1766f23fcea69054f8ea9480b2dd2025c388d2a42e"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-VYGP45",
+      "items": [
+        "sha256:eaa84475644f8464896e95438ebbb086dc909d79ac5613d76ae4928804efc301"
+      ],
+      "reason": "Reviewed capsule-budgets-current.json.md; scripts/renew-instructions.py refreshed measurements for the six edited Curator skill files (none of the hardcoded capsule/detail word counts in the card changed) with zero ceiling raises, and stale reference [2] was refreshed.",
+      "sources": [
+        {
+          "blob": "9987f5301a31a8e672bed2ff071fdd6063a857fe",
+          "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-WHGPM1",
+      "items": [
+        "sha256:3b088bce1096c3b1f6f688111286884671d360d0631d1b4bda9b2325e2b57b92"
+      ],
+      "reason": "Updated Hot Path Summary to note Curator's curation_bundle leaf-intake default (markdownReport/report) alongside the role-appropriate knowledge_read views and refreshed stale references [8], [9], [12], [24], [29], and [39].",
+      "sources": [
+        {
+          "blob": "cba8539a0dbb2133130cda9e6c2e5a2432cfe68f",
+          "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/roles/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-WVBZBN",
+      "items": [
+        "sha256:44650067f7b21b4fd7ee5539a62df8103bf4e5583c340cbf12b63df718f1275f"
+      ],
+      "reason": "Tightens wording in the provider-limits suppress and unsuppress rows of commands.md (lines 52-53) to hold the 2,750-word detail ceiling while preserving all flags (--report, --window, --agent) and semantics.",
+      "subject": "hunk:sha256:44650067f7b21b4fd7ee5539a62df8103bf4e5583c340cbf12b63df718f1275f"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-WWT09W",
+      "items": [
+        "sha256:04e347618020e9316442266a9960ab22129baed3fa9189e1cc1b7cccf82cbfdc"
+      ],
+      "reason": "Tightens the paseo provision row in commands.md (line 47, 'daemon configuration' -> 'daemon config') to hold the 2,750-word detail ceiling without changing behavior or flags.",
+      "subject": "hunk:sha256:04e347618020e9316442266a9960ab22129baed3fa9189e1cc1b7cccf82cbfdc"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-0HBDV3",
+          "revision": 1
+        },
+        {
+          "id": "INV-19Y5AJ",
+          "revision": 1
+        },
+        {
+          "id": "INV-2CGGW5",
+          "revision": 1
+        },
+        {
+          "id": "INV-4ZDDA6",
+          "revision": 1
+        },
+        {
+          "id": "INV-85BP34",
+          "revision": 1
+        },
+        {
+          "id": "INV-A5WT5A",
+          "revision": 1
+        },
+        {
+          "id": "INV-BSWZCR",
+          "revision": 1
+        },
+        {
+          "id": "INV-C8SVFY",
+          "revision": 2
+        },
+        {
+          "id": "INV-FJ1BZ2",
+          "revision": 1
+        },
+        {
+          "id": "INV-GVKHPX",
+          "revision": 1
+        },
+        {
+          "id": "INV-H8XBMZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-JSBGXW",
+          "revision": 1
+        },
+        {
+          "id": "INV-KK7SWT",
+          "revision": 1
+        },
+        {
+          "id": "INV-MH04VZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-MMN8Z2",
+          "revision": 1
+        },
+        {
+          "id": "INV-MP02G2",
+          "revision": 1
+        },
+        {
+          "id": "INV-N2WNZM",
+          "revision": 1
+        },
+        {
+          "id": "INV-NZ0Z70",
+          "revision": 1
+        },
+        {
+          "id": "INV-QJANTP",
+          "revision": 1
+        },
+        {
+          "id": "INV-QV56TX",
+          "revision": 1
+        },
+        {
+          "id": "INV-R6C4VE",
+          "revision": 1
+        },
+        {
+          "id": "INV-RAA1VA",
+          "revision": 1
+        },
+        {
+          "id": "INV-TNKAMP",
+          "revision": 1
+        },
+        {
+          "id": "INV-V4BFZ8",
+          "revision": 1
+        },
+        {
+          "id": "INV-VRRSAF",
+          "revision": 1
+        },
+        {
+          "id": "INV-VXWT7K",
+          "revision": 1
+        },
+        {
+          "id": "INV-W0SB05",
+          "revision": 1
+        },
+        {
+          "id": "INV-X5YYNC",
+          "revision": 1
+        },
+        {
+          "id": "INV-YQV5CY",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-XV8X30",
+      "items": [
+        "sha256:9636edc82ac4c98a15a716ba18dba8b9bed40530338e19be76664fa67d295373"
+      ],
+      "reason": "Examined all 29 members of FAM-120T9N after re-anchoring INV-C8SVFY (RLZ-X79EQQ on operations/curation.md:12); changing the Curator Tier-1 view cue from impact to curation_bundle does not affect seat-server sharing, forwarder launch definitions, fallback, or protocol recovery.",
+      "revision": 2,
+      "subject": "FAM-120T9N"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-YKDT5W",
+      "items": [
+        "sha256:d30c72c0993f17dc788049592f82e4d9f0b882fb86860b7613b16ceb6cdc420b"
+      ],
+      "reason": "Updated Code Commentary from impact/search/records to curation_bundle/search/records and refreshed stale reference [4].",
+      "sources": [
+        {
+          "blob": "ac25d65e1ba48e2e230d20f38f7a4ff20cbd6356",
+          "path": "skills/l-01-agent-lifecycles/operations/curation.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/operations/curation.md"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-Z09VEY",
+      "items": [
+        "sha256:18a3aab04b2e1b1d8f4ab41e5b8e7b96179f0e5e65fdee5f1f14e124ffc07cec"
+      ],
+      "reason": "Tightens wording in the knowledge-bootstrap and knowledge-format rows of commands.md (lines 30-31) to hold the 2,750-word detail ceiling without changing any command flag, caller, procedure link, or meaning.",
+      "subject": "hunk:sha256:18a3aab04b2e1b1d8f4ab41e5b8e7b96179f0e5e65fdee5f1f14e124ffc07cec"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "cba8539a0dbb2133130cda9e6c2e5a2432cfe68f",
+            "content": "sha256:a9d945f4ee14eb49027aeb98c7215c518c77266a0aefaa0a4810248d4ea268df",
+            "locator": {
+              "end": 10,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "before": {
+            "blob": "1a3e08c9f5ded6b814edde8eb689a72f0e55c0ea",
+            "content": "sha256:1087c80929a8bcb419b7c48bec215cec53965618ffbb59da918ef351045cc2ea",
+            "locator": {
+              "end": 10,
+              "kind": "line_range",
+              "start": 10
+            },
+            "path": "skills/l-01-agent-lifecycles/roles/curator.md"
+          },
+          "id": "RLZ-PFT43W"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-Z5G9A9",
+      "items": [
+        "sha256:058329242b13fd633793eaca3bfe8dd9d1bdbdda7223879e437f680972655a4c"
+      ],
+      "reason": "roles/curator.md:10 still scopes read_ar_files and context_packet with task_context and leaf contract without caller-selected roots; re-anchored RLZ-PFT43W with unchanged meaning.",
+      "revision": 2,
+      "subject": "INV-K6Q2R4"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ZY19FB",
+      "items": [
+        "sha256:e2f90a2489e248e6000525d9c0f262a4f2b2f4d97c762fa0c981dd22296b307f"
+      ],
+      "reason": "Updated Code Commentary and references [2] and [3] to document knowledge-worklist --bundle-dir/--no-persist (fixed curation-bundle.{json,md}) and Curator leaf intake starting with knowledge_read curation_bundle (markdownReport/report); refreshed stale references [2], [3], [4], [5], [6], and [7].",
+      "sources": [
+        {
+          "blob": "4f3988964ee1ae2d4a8f808df5ef96bbf8f535e5",
+          "path": "skills/l-01-agent-lifecycles/reference/knowledge/commands.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/reference/knowledge/commands.md"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:954e5db24b8a70eb718554c6edaf6a896d8eb60beea93aeef0765e03ea511d3d",
+      "record": "DPD-B540GW",
+      "revision": 30,
+      "writer": {
+        "at": "2026-12-03T17:59:38+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261130-FEA-L7",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "3f6b8e14-2c9a-4d75-b013-9e4a1f6c8207",
+        "task": "261130-FEA"
+      }
+    },
+    {
+      "contentDigest": "sha256:52b002d2203f35dc3431c4687baf97406d1b0250f2349fde341f5a34f2bfa5d0",
+      "record": "INV-4BJMGY",
+      "revision": 3,
+      "writer": {
+        "at": "2026-12-03T17:59:38+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261130-FEA-L7",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "3f6b8e14-2c9a-4d75-b013-9e4a1f6c8207",
+        "task": "261130-FEA"
+      }
+    },
+    {
+      "contentDigest": "sha256:9d8c1d454b9746477fe9901fb564c4bd5840fe476ada976e6eecbdc6c79b67df",
+      "record": "INV-YSQJ5K",
+      "revision": 4,
+      "writer": {
+        "at": "2026-12-03T17:59:38+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261130-FEA-L7",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "3f6b8e14-2c9a-4d75-b013-9e4a1f6c8207",
+        "task": "261130-FEA"
+      }
+    }
+  ]
+}

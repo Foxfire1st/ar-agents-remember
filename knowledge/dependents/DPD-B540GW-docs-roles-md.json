@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "a495389f4bdd824491fc9e798c39a53e24a06f12",
-    "commit": "b8c568711b892fb5627c486afe42362cb680589c",
+    "codeTree": "04500231012a41c320cb5c1bfd85697dcfbfd072",
+    "commit": "153a8172378644da4b89d22da623be66977c8db2",
     "role": "curator",
-    "statement": "Updated and audited docs/roles.md at Freeze 2 tree a495389f4bdd: documented eager-harness and open-held server-binding confirmation, single retry and zero-live-seats archiving, and ancestrySkippedReason=external-mcp-spawner alongside proc-unavailable while keeping the nine-role table, launcher/start selection, and messaging/wait rules accurate.",
-    "task": "261112-BUG-L80",
+    "statement": "Audited docs/roles.md against candidate tree 04500231012a after updating skills/l-01-agent-lifecycles/roles/curator.md to default to knowledge_read curation_bundle/search/records: docs/roles.md describes the nine roles, launcher, coordination, task order, consolidation, investigator, helpers, handover/start, enclosure layout, messaging, questions, turn ends, declared waits, and seat retirement without referencing impact/search/records or curation_bundle, so its prose remains accurate unchanged.",
+    "task": "261130-FEA-L7",
     "uncommitted": true
   },
   "document": "docs/roles.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 29,
+  "revision": 30,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -116,7 +116,7 @@
       "path": "skills/l-01-agent-lifecycles/roles/bootstrap.md"
     },
     {
-      "blob": "1a3e08c9f5ded6b814edde8eb689a72f0e55c0ea",
+      "blob": "cba8539a0dbb2133130cda9e6c2e5a2432cfe68f",
       "kind": "file",
       "path": "skills/l-01-agent-lifecycles/roles/curator.md"
     },
@@ -192,14 +192,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-02T23:45:01+01:00",
+    "at": "2026-12-03T17:59:38+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L80",
+    "leaf": "261130-FEA-L7",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "b7f2c918-3e64-4d52-a190-120222270001",
-    "task": "261112-BUG"
+    "seat": "3f6b8e14-2c9a-4d75-b013-9e4a1f6c8207",
+    "task": "261130-FEA"
   }
 }

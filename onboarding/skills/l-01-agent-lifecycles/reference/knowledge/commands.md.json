@@ -3,12 +3,12 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "ecb8871960ca0fd059a7585556c4aac1b985f971",
+        "blob": "4f3988964ee1ae2d4a8f808df5ef96bbf8f535e5",
         "content": "sha256:76cff30584bfa738d4420a7990db3973b6b6396afec98358cd09c4ad38ed1510",
         "locator": {
-          "end": 84,
+          "end": 79,
           "kind": "line_range",
-          "start": 84
+          "start": 79
         }
       },
       "id": "RLZ-59FG0Y",
@@ -22,7 +22,7 @@
     },
     {
       "anchor": {
-        "blob": "ecb8871960ca0fd059a7585556c4aac1b985f971",
+        "blob": "4f3988964ee1ae2d4a8f808df5ef96bbf8f535e5",
         "content": "sha256:bb44bf43a448c2aa01568d1fcfba52052aeaa0d64c23517434e0c2ace4dfea2d",
         "locator": {
           "end": 36,
@@ -41,7 +41,7 @@
     },
     {
       "anchor": {
-        "blob": "ecb8871960ca0fd059a7585556c4aac1b985f971",
+        "blob": "4f3988964ee1ae2d4a8f808df5ef96bbf8f535e5",
         "content": "sha256:2545f4afd1342b36e468538939400a02c0aeef5e5be04014fecd045af0c38c03",
         "locator": {
           "end": 17,
@@ -60,12 +60,12 @@
     },
     {
       "anchor": {
-        "blob": "ecb8871960ca0fd059a7585556c4aac1b985f971",
+        "blob": "4f3988964ee1ae2d4a8f808df5ef96bbf8f535e5",
         "content": "sha256:3588289e4f62a9f22d76c4fb72ba738526f8e6616745d0fef25808c7c438075a",
         "locator": {
-          "end": 86,
+          "end": 81,
           "kind": "line_range",
-          "start": 86
+          "start": 81
         }
       },
       "id": "RLZ-D7DJK9",
@@ -79,12 +79,31 @@
     },
     {
       "anchor": {
-        "blob": "ecb8871960ca0fd059a7585556c4aac1b985f971",
-        "content": "sha256:2defab6ec1c13d1c153a49f27e5e09ad801ba49cca73c4db6993ca68e875221c",
+        "blob": "4f3988964ee1ae2d4a8f808df5ef96bbf8f535e5",
+        "content": "sha256:aecfeacb36689c40fce09872ae7679fd46155899b7447b419ab360dee1721d12",
         "locator": {
-          "end": 70,
+          "end": 34,
           "kind": "line_range",
-          "start": 63
+          "start": 34
+        }
+      },
+      "id": "RLZ-KGM34V",
+      "invariant": "INV-YSQJ5K",
+      "origin": {
+        "handoffEntry": "fea-r07-inv-ysqj5k",
+        "leaf": "261130-FEA-L7"
+      },
+      "rationale": "Documents public CLI knowledge-worklist --no-persist and --bundle-dir <dir> writing fixed curation-bundle.{json,md} without persisting the worklist or caching.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "4f3988964ee1ae2d4a8f808df5ef96bbf8f535e5",
+        "content": "sha256:01672c4036312597b72549075720e9e652d243209b4885fe2c215c098ead9334",
+        "locator": {
+          "end": 65,
+          "kind": "line_range",
+          "start": 58
         }
       },
       "id": "RLZ-MXJ1QP",
@@ -93,17 +112,17 @@
         "handoffEntry": "KNO-R14@v1 R2",
         "leaf": "261112-KNO-L14"
       },
-      "rationale": "Documents all eleven knowledge_read views, text-bearing records/impact/search, dependent(compact=true), auto-pairing, and text IDs.",
+      "rationale": "Documents all twelve knowledge_read views including curation_bundle returning markdownReport/report without indexing, Curator leaf intake starting with curation_bundle, text-bearing records/impact/search, dependent(compact=true), auto-pairing, and text IDs within the 2,750-word ceiling.",
       "role": "primary-authority"
     },
     {
       "anchor": {
-        "blob": "ecb8871960ca0fd059a7585556c4aac1b985f971",
+        "blob": "4f3988964ee1ae2d4a8f808df5ef96bbf8f535e5",
         "content": "sha256:76cff30584bfa738d4420a7990db3973b6b6396afec98358cd09c4ad38ed1510",
         "locator": {
-          "end": 84,
+          "end": 79,
           "kind": "line_range",
-          "start": 84
+          "start": 79
         }
       },
       "id": "RLZ-YK10GS",
@@ -122,7 +141,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ecb8871960ca0fd059a7585556c4aac1b985f971",
+            "blob": "4f3988964ee1ae2d4a8f808df5ef96bbf8f535e5",
             "content": "sha256:d05f6d65122c2249237e5fc674daae70b3c4f338dff54402944185304925982f",
             "locator": {
               "end": 17,
@@ -135,14 +154,14 @@
       ]
     },
     "2": {
-      "note": "The public CLI tables give each subcommand's effect, caller and example (including `memory-briefs` and `provider-limits`), and name the internal dispatcher branch.\n\nAnchor: `agents-remember-mcp`",
+      "note": "The public CLI tables give each subcommand's effect, caller and example (including `knowledge-worklist --bundle-dir`/`--no-persist`, `memory-briefs`, and `provider-limits`), and name the internal dispatcher branch.\n\nAnchor: `agents-remember-mcp`",
       "targets": [
         {
           "anchor": {
-            "blob": "ecb8871960ca0fd059a7585556c4aac1b985f971",
-            "content": "sha256:55f00e672db4d3eb4a8d4632596f51b668dfbd6e8a5816df3efcb5dbaea57e89",
+            "blob": "4f3988964ee1ae2d4a8f808df5ef96bbf8f535e5",
+            "content": "sha256:1ff8b6ed5c1e58593d99f83b3f31dc0e812de717ee7712f5f718801a0717e7f6",
             "locator": {
-              "end": 61,
+              "end": 56,
               "kind": "line_range",
               "start": 19
             }
@@ -152,16 +171,16 @@
       ]
     },
     "3": {
-      "note": "The knowledge and workflow tool tables keep write effects, previews and role gates.",
+      "note": "The knowledge and workflow tool tables keep write effects, previews and role gates, documenting `knowledge_read` `curation_bundle` (`markdownReport`/`report`) for Curator leaf intake.",
       "targets": [
         {
           "anchor": {
-            "blob": "ecb8871960ca0fd059a7585556c4aac1b985f971",
-            "content": "sha256:e023c03a9910ee6b07fbfcf4bb6c64e08f086da2e445ec4a15e6e14d10a05ec1",
+            "blob": "4f3988964ee1ae2d4a8f808df5ef96bbf8f535e5",
+            "content": "sha256:e106c410db4036ec9e4cd6831a87754d0227a1c40ba58cfaf4e731069bd6c265",
             "locator": {
-              "end": 98,
+              "end": 93,
               "kind": "line_range",
-              "start": 63
+              "start": 58
             }
           },
           "kind": "code"
@@ -173,12 +192,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ecb8871960ca0fd059a7585556c4aac1b985f971",
-            "content": "sha256:b32a08a410949625ea303e0ce48e6326a7b8604d9d279a749f2190cd8002983e",
+            "blob": "4f3988964ee1ae2d4a8f808df5ef96bbf8f535e5",
+            "content": "sha256:e8bb51b4344bd4907dee10a451655eb5bcd517153e4323d3f606650da2e4111b",
             "locator": {
-              "end": 104,
+              "end": 99,
               "kind": "line_range",
-              "start": 100
+              "start": 95
             }
           },
           "kind": "code"
@@ -190,12 +209,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ecb8871960ca0fd059a7585556c4aac1b985f971",
+            "blob": "4f3988964ee1ae2d4a8f808df5ef96bbf8f535e5",
             "content": "sha256:bb266f36b658e27a3101d6972d80a5fc056074f7f35d7729e4bdf8f698552b30",
             "locator": {
-              "end": 133,
+              "end": 128,
               "kind": "line_range",
-              "start": 106
+              "start": 101
             }
           },
           "kind": "code"
@@ -207,12 +226,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ecb8871960ca0fd059a7585556c4aac1b985f971",
+            "blob": "4f3988964ee1ae2d4a8f808df5ef96bbf8f535e5",
             "content": "sha256:2e3205e5c7c758ecb4aaae3e66cbbe544da52cfece19a57cbc6d73224f3cf892",
             "locator": {
-              "end": 141,
+              "end": 136,
               "kind": "line_range",
-              "start": 135
+              "start": 130
             }
           },
           "kind": "code"
@@ -224,8 +243,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ecb8871960ca0fd059a7585556c4aac1b985f971",
-            "content": "sha256:7fc0ccb39d1f7bfe4e148978526b7f711c1abff72efe19902f9a23d50bf8a7c6",
+            "blob": "4f3988964ee1ae2d4a8f808df5ef96bbf8f535e5",
+            "content": "sha256:06b20d3d6568e7ccf4bbfc95c826e3de2e26a1c1296fd082cb8e1fae73ebfecb",
             "locator": {
               "kind": "file"
             }

@@ -378,7 +378,7 @@ Knowledge curation authors the obligation and its scoped judgment. The product s
 - The bootstrap operation's completion facts carry the knowledge foundation's recorded identity, or the named state showing it is not recorded. [33]
 
 
-- The knowledge read route binds the assigned memory tree with automatic code-tree pairing across 12 views (including `curation_bundle` in `commands.md`), returns text-bearing `impact`, `search`, and `records` rows plus compact `dependent` triage, and reserves native file opens for source code, tests, briefs, and uncarried documents. [40]
+- The knowledge read route binds the assigned memory tree with automatic code-tree pairing across 12 views (including `curation_bundle` as Curator's default leaf intake returning `markdownReport`/`report` in `use.md` and `commands.md`), returns text-bearing `impact`, `search`, and `records` rows plus compact `dependent` triage, and reserves native file opens for source code, tests, briefs, and uncarried documents. [40]
 
 
 - The shared acceptance frame defines the builder's mandatory acceptance block for its one primary requirement revision. [48]

@@ -23,7 +23,7 @@ The Curator owns one selected leaf’s intent/onboarding/knowledge coherence pas
 
 ## Current Contract
 
-The Curator opens each current saved brief when present before checking code and memory. Use the touched-rule file if the start notice names one. `read_ar_files` can report paths and saved freshness, with rule text where it fits. `knowledge_read` (`impact`/`search`/`records`; `workspace.memoryRoot`) retrieves text-bearing rules, families, and search hits before authoring.
+The Curator opens each current saved brief when present before checking code and memory. Use the touched-rule file if the start notice names one. `read_ar_files` can report paths and saved freshness, with rule text where it fits. `knowledge_read` (`curation_bundle`/`search`/`records`; `workspace.memoryRoot`) retrieves the prepared leaf bundle and text-bearing rules, families, and search hits before authoring.
 
 
 Read the bound task files with the harness’s own file tools. Edit canonical task documents through task_doc first; only its covered correct-write refusal admits the logged recovery. Rendered copies remain generated and are never parsed back. Use actual bound schemas and immutable baseline/candidate knowledge. Missing field/capability is a named blocker. Knowledge/onboarding outputs stay inside the selected memory root; evidence and working files stay in task/scratch custody. Another installation’s writer cannot substitute for the admitted source-bound command.
@@ -188,4 +188,4 @@ Read authoring at Curation workflow 1: Reconcile, and card formats/citations at 
 
 
 
-- The role directs opening available saved briefs before its source work. Compact rows can give applicable card status and a brief pointer with saved freshness. Fuller replies can include rule text. `knowledge_read` retrieves text-bearing views (`impact`, `search`, `records`, and `dependent`) paired with the code tree. [17]
+- The role directs opening available saved briefs before its source work. Compact rows can give applicable card status and a brief pointer with saved freshness. Fuller replies can include rule text. `knowledge_read` defaults to `curation_bundle`/`search`/`records` before authoring and batches up to 25 `recordIds` in `records`. [17]

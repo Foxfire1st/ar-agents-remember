@@ -18,7 +18,7 @@ The Curator seat opens only on a leaf task document. Repository foundation is re
 
 `roles/curator.md` is a concise Tier-1 role manual (32 lines) stating Curator's leaf-only start, contract-scoped MCP and brief-opening rules, `ar:needs producer-list` intake contracts, producer-field preservation, single-writer (`knowledge_write` or serving-build CLI `--commit`/`commit: true`) and product-owned state boundaries, 3-repair stop, and `task_doc(set_step)` completion rule. Detailed procedures sit behind its `## Reference index` table: `reference/knowledge/{use,commands,serving-build}.md`, `templates/curator-handoff-ingestion.md`, `reference/curator/{intent-reconciliation,worklist,knowledge-ingest,publication-report,family-obligations,change-routing,encountered-records,current-prose-and-history,card-sentence-decisions,card-formats-and-citations,governing-sources,coherence-judgments,memory-handover,exceptions-and-recovery,repository-foundation}.md`, `reference/writing/technical-english-profile.md`, `reference/message-handover.md`, `reference/worker/sync-and-repairs.md#synchronize-the-leaf`, `reference/sandbox-actors.md`, and `operations/orientation.md#ask-for-a-developer-decision`.
 
-The Curator opens briefs via `read_ar_files`/`context_packet` (`task_context`) and calls `knowledge_read` (`workspace.memoryRoot`), using `knowledge_read` `impact`/`search`/`records` before authoring and batching `recordIds` (up to 25) in `records` rather than calling one ID per call. MCP calls are scoped with the leaf contract (else refresh blocks start), check `onboardingRoot`, and preview with `dry_run=true`.
+The Curator opens briefs via `read_ar_files`/`context_packet` (`task_context`) and calls `knowledge_read` (`workspace.memoryRoot`), using `knowledge_read` `curation_bundle`/`search`/`records` before authoring and batching `recordIds` (up to 25) in `records` rather than calling one ID per call. MCP calls are scoped with the leaf contract (else refresh blocks start), check `onboardingRoot`, and preview with `dry_run=true`.
 
 Producer fields remain owned by their producer (no re-judge); Curator owns Curator fields (initialized `null`) and requires a passing `handoff-check`. `knowledge_write` / serving-build CLI (`commit: true` / `--commit`) writes `onboarding/` and `knowledge/` files in the leaf memory worktree without a Git commit; derived indexes are never edited by hand. Falsified claims are withdrawn; discoveries use `capture-candidate`, never current intent. Product sets status (`retired` to retire; decisions keep their own status). One Curator writer lane owns placement, admission, meaning, checks, and handover with no helper writers.
 
@@ -90,11 +90,6 @@ The role's authoring routes name the mounted `knowledge_write` beside the servin
 
 
 - Current Curator intake requires candidate-bound producer data and a passing handoff-check for the freeze, links intent-reconciliation and knowledge-ingest details, keeps one writer, marks only its completed own step, stops after three failed repairs on one item, and relies on operations/curation.md (full checks and OM-2 fact-check), reference/curator/exceptions-and-recovery.md (bounded named encountered-memory repairs and owner routing) and core/every-role.md (scoped covered-write recovery). The family-obligations detail attributes prepared-context unattributed code locations to their family or reports why not, and the change-routing detail retires deleted or renamed source cards while repairing every reference to them. [17]
-
-
-
-
-
 - Before ingest, earlier subject rows are read and invariant disposition meanings stay distinct from family/onboarding schemas, alongside the Curator's candidate-bound intake, single-writer, own-step, three-repair stop and linked detail rules. [18]
 
 
@@ -188,4 +183,4 @@ The role's authoring routes name the mounted `knowledge_write` beside the servin
 
 
 
-- The role directs opening available saved briefs before its source work. Compact rows can give applicable card status and a brief pointer with saved freshness. Fuller replies can include rule text. `knowledge_read` retrieves text-bearing views (`impact`, `search`, `records`, and `dependent`) paired with the code tree. [30]
+- The role directs opening available saved briefs before its source work. Compact rows can give applicable card status and a brief pointer with saved freshness. Fuller replies can include rule text. `knowledge_read` defaults to `curation_bundle`/`search`/`records` before authoring and batches up to 25 `recordIds` in `records`. [30]

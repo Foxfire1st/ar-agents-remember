@@ -135,12 +135,12 @@
         },
         {
           "anchor": {
-            "blob": "ecb8871960ca0fd059a7585556c4aac1b985f971",
+            "blob": "4f3988964ee1ae2d4a8f808df5ef96bbf8f535e5",
             "content": "sha256:677b08a743ccc029a935bfddeea1563408ab3ee04ae20644e5bece03ac5c0b63",
             "locator": {
-              "end": 92,
+              "end": 87,
               "kind": "line_range",
-              "start": 92
+              "start": 87
             },
             "path": "skills/l-01-agent-lifecycles/reference/knowledge/commands.md"
           },

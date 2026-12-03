@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "c6ff7162f4f13e25d7c4b6523c5ba37b6095a8de",
-        "content": "sha256:f52f9600966474ab1e37e4f56d4c29b6f2f3cfb19731dca2f416afd46e42ce1c",
+        "blob": "acaf14f617b1e1b8ad826f5171710e92a3582003",
+        "content": "sha256:609a8395103481ab35f49480a1ddbd417ef4afd14cd5c6ba9dabfcf2e97394e2",
         "locator": {
           "kind": "file"
         }
@@ -15,12 +15,12 @@
         "handoffEntry": "KNO-R14@v1 R2",
         "leaf": "261112-KNO-L14"
       },
-      "rationale": "Guides Curator pre-authoring impact/search/records reads (batching up to 25 recordIds), optional memoryRoot via contractPath, record(compact=true), and compact/full dependent triage at zero compiled tokens.",
+      "rationale": "Leads Curator ## Knowledge reads with direct Curator-invoked view=curation_bundle (contractPath, markdownReport first, lossless report JSON fallback), preserves search, batched records (up to 25), and dependent(staleOnly=true)/compact=false, and narrows impact strictly to fallback cases at zero compiled tokens.",
       "role": "support"
     },
     {
       "anchor": {
-        "blob": "c6ff7162f4f13e25d7c4b6523c5ba37b6095a8de",
+        "blob": "acaf14f617b1e1b8ad826f5171710e92a3582003",
         "content": "sha256:a9cc054045ce2b6e563e5d0cdb0a3b69ad437194db8050b9e64c91f2c203e769",
         "locator": {
           "end": 7,
@@ -44,7 +44,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c6ff7162f4f13e25d7c4b6523c5ba37b6095a8de",
+            "blob": "acaf14f617b1e1b8ad826f5171710e92a3582003",
             "content": "sha256:0fed124787b464b5f4c3984d3b43df8d1d4b967b257b5b6827b4b6d4fc19d426",
             "locator": {
               "end": 26,
@@ -61,7 +61,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c6ff7162f4f13e25d7c4b6523c5ba37b6095a8de",
+            "blob": "acaf14f617b1e1b8ad826f5171710e92a3582003",
             "content": "sha256:99e9cbb30a6ebd267b967a1a1397e1d48dbe372c9dbb51c477ae4422f94059fa",
             "locator": {
               "end": 46,
@@ -78,7 +78,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c6ff7162f4f13e25d7c4b6523c5ba37b6095a8de",
+            "blob": "acaf14f617b1e1b8ad826f5171710e92a3582003",
             "content": "sha256:99efeef097ed851e947c87ad6ebf51165a79502cbb68f4eb871118c9c363d456",
             "locator": {
               "end": 52,
@@ -108,12 +108,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c6ff7162f4f13e25d7c4b6523c5ba37b6095a8de",
+            "blob": "acaf14f617b1e1b8ad826f5171710e92a3582003",
             "content": "sha256:aacf0991998b2c8811344631dc87e6a19ebd1d852b5dac869c78b1a173be89e5",
             "locator": {
-              "end": 102,
+              "end": 103,
               "kind": "line_range",
-              "start": 102
+              "start": 103
             }
           },
           "kind": "code"
@@ -125,7 +125,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c6ff7162f4f13e25d7c4b6523c5ba37b6095a8de",
+            "blob": "acaf14f617b1e1b8ad826f5171710e92a3582003",
             "content": "sha256:b514bbe54a22731fed54089bd621397ad7a5d6a71149c1f3fec8089a91997a70",
             "locator": {
               "end": 52,
@@ -137,12 +137,12 @@
         },
         {
           "anchor": {
-            "blob": "c6ff7162f4f13e25d7c4b6523c5ba37b6095a8de",
+            "blob": "acaf14f617b1e1b8ad826f5171710e92a3582003",
             "content": "sha256:7db3a86216dfc3044c1331dfa819f2b9624e7c98c4dec079c616f21b61518ca1",
             "locator": {
-              "end": 114,
+              "end": 115,
               "kind": "line_range",
-              "start": 92
+              "start": 93
             }
           },
           "kind": "code"
@@ -167,7 +167,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c6ff7162f4f13e25d7c4b6523c5ba37b6095a8de",
+            "blob": "acaf14f617b1e1b8ad826f5171710e92a3582003",
             "content": "sha256:1b40c16b07ee55973992efb6de3ca04482528cd312c7d1400902a0f75a0816a1",
             "locator": {
               "end": 7,
@@ -184,10 +184,10 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c6ff7162f4f13e25d7c4b6523c5ba37b6095a8de",
-            "content": "sha256:f52f9600966474ab1e37e4f56d4c29b6f2f3cfb19731dca2f416afd46e42ce1c",
+            "blob": "acaf14f617b1e1b8ad826f5171710e92a3582003",
+            "content": "sha256:609a8395103481ab35f49480a1ddbd417ef4afd14cd5c6ba9dabfcf2e97394e2",
             "locator": {
-              "end": 114,
+              "end": 115,
               "kind": "line_range",
               "start": 1
             }
@@ -201,12 +201,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c6ff7162f4f13e25d7c4b6523c5ba37b6095a8de",
+            "blob": "acaf14f617b1e1b8ad826f5171710e92a3582003",
             "content": "sha256:87d53a02d3bcbe04e34eae5c3008d654039218e7f6dc746cd1c5a8748fa15e05",
             "locator": {
-              "end": 110,
+              "end": 111,
               "kind": "line_range",
-              "start": 98
+              "start": 99
             }
           },
           "kind": "code"
