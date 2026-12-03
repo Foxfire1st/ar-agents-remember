@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "44637f9a3b494fae464d67dedb04915ffc18676f",
-    "commit": "43e41d7816daa189343b00da94f61909b345fc97",
+    "codeTree": "d4f8ac0eaff3662d55d20f56f43f70b761891d37",
+    "commit": "4290b36ccba7f6c3591010935b72577cb114927e",
     "role": "curator",
-    "statement": "Updated and audited docs/install/hermes.md at Freeze 2 tree 44637f9a3b49: documented Hermes v0.23.6 post-discovery forwarder disconnect after session.create and create-mode 1.0-second settled detached seat-server confirmation (ancestryChecked=false, ancestrySkippedReason=external-mcp-spawner-detached-seat) alongside existing seat-neutral hermes-gateway, mode full-access, version pinning, 64-char clamped tools, and tool_timeout=30 guidance (scripts/check-public-docs.py 54 docs 0 findings).",
-    "task": "261112-BUG-L81",
+    "statement": "Updated and audited docs/install/hermes.md at candidate tree d4f8ac0eaff3: documented systemd --user capability-protected same-UID ancestor skipping (EACCES with permitted capabilities exceeding reader CapEff) and bindingConfirmation.skippedAncestors disclosure ([{pid, reason: 'capability-protected'}]) while keeping all other unreadable same-UID ancestors fail-closed with unreadable-binding, alongside existing seat-neutral hermes-gateway, detached settle, mode full-access, version pinning, and 64-char clamped tool guidance (scripts/check-public-docs.py 54 docs 0 findings).",
+    "task": "261112-BUG-L82",
     "uncommitted": true
   },
   "document": "docs/install/hermes.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 28,
+  "revision": 29,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -111,25 +111,25 @@
       "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
     },
     {
-      "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+      "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
     },
     {
-      "blob": "988b130f20c93c786f007aafeb04e61c2ab81345",
+      "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
       "kind": "file",
       "path": "mcp/src/agents_remember/serving/server_bindings.py"
     }
   ],
   "writer": {
-    "at": "2026-12-03T16:53:35+01:00",
+    "at": "2026-12-04T00:06:59+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L81",
+    "leaf": "261112-BUG-L82",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "d7a4c902-3f68-4e94-9c57-120315280001",
+    "seat": "a6e9d634-7c01-4b27-9f80-120322540001",
     "task": "261112-BUG"
   }
 }

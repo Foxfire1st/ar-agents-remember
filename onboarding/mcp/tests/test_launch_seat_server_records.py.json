@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+        "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
         "content": "sha256:71382cb571c314a8b3fd4a1096e7913738f349e8b3b3881bce26061469de1607",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+        "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
         "content": "sha256:c6172e840094abeaed523ccea4621c7307e3d8db0c0e27d0ebe1dcf4c416bde6",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+        "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
         "content": "sha256:91e65ef019479c096f8b58389467671021b89b11685ace6c96dffb790f54cade",
         "locator": {
           "kind": "symbol",
@@ -54,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+        "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
         "content": "sha256:2bc62f636e47872bf75a00f8e8bc921b9a6e5e58415d98dbc716b85454f512f4",
         "locator": {
           "kind": "symbol",
@@ -71,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+        "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
         "content": "sha256:ac54ebe25434f1e423e92a97799d44bf93b7c81f3d59bee4852bd11507d843f5",
         "locator": {
           "kind": "symbol",
@@ -88,7 +88,7 @@
     },
     {
       "anchor": {
-        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+        "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
         "content": "sha256:37f375332f480ba9c35ad2e9bb4ad10999e9c416ad52ac7ffefc77fae153100d",
         "locator": {
           "kind": "symbol",
@@ -105,7 +105,7 @@
     },
     {
       "anchor": {
-        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+        "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
         "content": "sha256:86954f92cb0e44d6a2f7748cbfb76a9920f26948420f603a5f1d3fe84c9839fd",
         "locator": {
           "kind": "symbol",
@@ -122,7 +122,7 @@
     },
     {
       "anchor": {
-        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+        "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
         "content": "sha256:2bc62f636e47872bf75a00f8e8bc921b9a6e5e58415d98dbc716b85454f512f4",
         "locator": {
           "kind": "symbol",
@@ -139,7 +139,7 @@
     },
     {
       "anchor": {
-        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+        "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
         "content": "sha256:c0670b571ebb4184fced7433712070901155ad17181515cfb24bafce812a82ec",
         "locator": {
           "kind": "symbol",
@@ -156,7 +156,7 @@
     },
     {
       "anchor": {
-        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+        "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
         "content": "sha256:55242f5b1abaa60f085d94d702bbc5791c87f4a678e57dd767d8a9de6634c340",
         "locator": {
           "kind": "symbol",
@@ -173,7 +173,7 @@
     },
     {
       "anchor": {
-        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+        "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
         "content": "sha256:7331f6e94e448ffc583653439c5b7a5d3a810c8fd7ef672b3b8a606f83a31991",
         "locator": {
           "kind": "symbol",
@@ -190,7 +190,7 @@
     },
     {
       "anchor": {
-        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+        "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
         "content": "sha256:9bed59c1292f54763e93b751373fd2006107efef3d330fbb66bdf7f75be1126f",
         "locator": {
           "kind": "symbol",
@@ -207,7 +207,7 @@
     },
     {
       "anchor": {
-        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+        "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
         "content": "sha256:66aefd825d3ef73162ee3cd5ca035b2a30d871f6b8ec8617e6d4e83bf7161463",
         "locator": {
           "kind": "symbol",
@@ -224,7 +224,7 @@
     },
     {
       "anchor": {
-        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+        "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
         "content": "sha256:66aefd825d3ef73162ee3cd5ca035b2a30d871f6b8ec8617e6d4e83bf7161463",
         "locator": {
           "kind": "symbol",
@@ -241,7 +241,7 @@
     },
     {
       "anchor": {
-        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+        "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
         "content": "sha256:679862559db4e00af247b41e153f8b77635b5a859cd06d485700ca912f65f276",
         "locator": {
           "kind": "symbol",
@@ -258,7 +258,24 @@
     },
     {
       "anchor": {
-        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+        "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
+        "content": "sha256:be3ac55d8d40d26fd7ae7c3dbf0d29d1ad79ce479ffb88e4e1ac44e3e40c37e0",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestCapabilityProtectedAncestors.test_capability_protected_refusals_and_foreign_above_or_below"
+        }
+      },
+      "facet": "Proves zero/subset CapPrm, malformed status, and non-PermissionError OSError refuse with unreadable-binding while foreign PASEO_AGENT_ID above or below a capability-protected ancestor refuses immediately with foreign-binding and preserved skipped_ancestors.",
+      "id": "PRF-KCMCQ0",
+      "invariant": "INV-JV7S6Y",
+      "origin": {
+        "handoffEntry": "L82-inv-jv7s6y-update",
+        "leaf": "261112-BUG-L82"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
         "content": "sha256:2ab2e47eb4bbcbc3e5629aa7f26cf9696e4444516a1075945ce70719137d70ed",
         "locator": {
           "kind": "symbol",
@@ -275,7 +292,7 @@
     },
     {
       "anchor": {
-        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+        "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
         "content": "sha256:2ab2e47eb4bbcbc3e5629aa7f26cf9696e4444516a1075945ce70719137d70ed",
         "locator": {
           "kind": "symbol",
@@ -292,7 +309,7 @@
     },
     {
       "anchor": {
-        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+        "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
         "content": "sha256:e385e333aa3128db69683ddc3d8a776867d7810c2888e21e12f770c1ba7654fa",
         "locator": {
           "kind": "symbol",
@@ -309,7 +326,7 @@
     },
     {
       "anchor": {
-        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+        "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
         "content": "sha256:55242f5b1abaa60f085d94d702bbc5791c87f4a678e57dd767d8a9de6634c340",
         "locator": {
           "kind": "symbol",
@@ -326,7 +343,7 @@
     },
     {
       "anchor": {
-        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+        "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
         "content": "sha256:14a775cadcc0f377ed5ba698b8b88f943aafc7e64e2a0d56315a1cc66ece84ad",
         "locator": {
           "kind": "symbol",
@@ -343,7 +360,7 @@
     },
     {
       "anchor": {
-        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+        "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
         "content": "sha256:e385e333aa3128db69683ddc3d8a776867d7810c2888e21e12f770c1ba7654fa",
         "locator": {
           "kind": "symbol",
@@ -360,7 +377,7 @@
     },
     {
       "anchor": {
-        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+        "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
         "content": "sha256:0b515fa3a7cae575c872475b866abe261f3b15584ab140c8d7db01ef40e07e28",
         "locator": {
           "kind": "symbol",
@@ -377,7 +394,7 @@
     },
     {
       "anchor": {
-        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+        "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
         "content": "sha256:14a775cadcc0f377ed5ba698b8b88f943aafc7e64e2a0d56315a1cc66ece84ad",
         "locator": {
           "kind": "symbol",
@@ -394,7 +411,7 @@
     },
     {
       "anchor": {
-        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+        "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
         "content": "sha256:164e54d0be98d88ca3969867cbe2a05d13ddb151486c9fd0a8438e41c685b675",
         "locator": {
           "kind": "symbol",
@@ -411,7 +428,7 @@
     },
     {
       "anchor": {
-        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+        "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
         "content": "sha256:ac54ebe25434f1e423e92a97799d44bf93b7c81f3d59bee4852bd11507d843f5",
         "locator": {
           "kind": "symbol",
@@ -428,7 +445,7 @@
     },
     {
       "anchor": {
-        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+        "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
         "content": "sha256:37f375332f480ba9c35ad2e9bb4ad10999e9c416ad52ac7ffefc77fae153100d",
         "locator": {
           "kind": "symbol",
@@ -445,7 +462,7 @@
     },
     {
       "anchor": {
-        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+        "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
         "content": "sha256:164e54d0be98d88ca3969867cbe2a05d13ddb151486c9fd0a8438e41c685b675",
         "locator": {
           "kind": "symbol",
@@ -459,6 +476,23 @@
         "handoffEntry": "L81-inv-bt54aj-update",
         "leaf": "261112-BUG-L81"
       }
+    },
+    {
+      "anchor": {
+        "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
+        "content": "sha256:bd7bee347e78d81ead0ce9a0d957af97d334938430a1d15118883e5b0ea945c5",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestCapabilityProtectedAncestors.test_attached_and_detached_confirm_across_capability_protected_deeper_and_direct_parent"
+        }
+      },
+      "facet": "Proves both attached (external-mcp-spawner) and create-mode detached-settle (external-mcp-spawner-detached-seat) confirmation succeed across capability-protected deeper and direct-parent ancestors with skipped_ancestors recorded.",
+      "id": "PRF-ZWZM5W",
+      "invariant": "INV-JV7S6Y",
+      "origin": {
+        "handoffEntry": "L82-inv-jv7s6y-update",
+        "leaf": "261112-BUG-L82"
+      }
     }
   ],
   "realizes": [],
@@ -468,11 +502,27 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+            "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
             "content": "sha256:2263a88114b900837be1cdf84f5e4a7203ac4b8dbd837660158314d19114d8e4",
             "locator": {
               "kind": "symbol",
               "name": "_live_pids"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "10": {
+      "note": "`TestCapabilityProtectedAncestors` verifies attached and create-mode detached external-spawner confirmation across deeper and direct-parent capability-protected same-UID ancestors (populating `skipped_ancestors`) plus fail-closed `unreadable-binding` and `foreign-binding` neighbor refusals.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
+            "content": "sha256:d58e515375d90a34285333dcde12b346b662ee0f3dc1565baafe3abfe527bc59",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestCapabilityProtectedAncestors"
             }
           },
           "kind": "test"
@@ -484,7 +534,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+            "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
             "content": "sha256:86954f92cb0e44d6a2f7748cbfb76a9920f26948420f603a5f1d3fe84c9839fd",
             "locator": {
               "kind": "symbol",
@@ -500,7 +550,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+            "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
             "content": "sha256:2ab2e47eb4bbcbc3e5629aa7f26cf9696e4444516a1075945ce70719137d70ed",
             "locator": {
               "kind": "symbol",
@@ -516,7 +566,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+            "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
             "content": "sha256:7331f6e94e448ffc583653439c5b7a5d3a810c8fd7ef672b3b8a606f83a31991",
             "locator": {
               "kind": "symbol",
@@ -532,7 +582,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+            "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
             "content": "sha256:91e65ef019479c096f8b58389467671021b89b11685ace6c96dffb790f54cade",
             "locator": {
               "kind": "symbol",
@@ -548,7 +598,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
+            "blob": "67f32db60a6a34871a7f2822cb75efc02c95d851",
             "content": "sha256:734e67a89c506664865ea717321dcf2ab194cc6a478255eb76f90045aae714b7",
             "locator": {
               "kind": "symbol",
@@ -583,7 +633,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+            "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
             "content": "sha256:24410d5bd94f0dc6cffa582a48c13f49513c941008a739fc2712408d1f8ae5bd",
             "locator": {
               "kind": "symbol",
@@ -599,7 +649,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+            "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
             "content": "sha256:3e356e4906489459c4cd1d4f920b2f2ac54ce7db9952575d1a6ab670a0041823",
             "locator": {
               "kind": "symbol",
@@ -610,7 +660,7 @@
         },
         {
           "anchor": {
-            "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+            "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
             "content": "sha256:360d601cfdadfa7648c28211b3aac4104f355f968f3e39e36462815f3bd272a8",
             "locator": {
               "kind": "symbol",

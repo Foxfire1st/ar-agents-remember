@@ -1,11 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "1281fdfe9da48a2fb29cdc43df793d6a79d10bcf",
-    "commit": "117799487cc5598a76b50fa6c277711e24ecc559",
+    "codeTree": "d4f8ac0eaff3662d55d20f56f43f70b761891d37",
+    "commit": "4290b36ccba7f6c3591010935b72577cb114927e",
     "role": "curator",
-    "statement": "Merged BUG-L81 (docs/roles.md updated for create-mode detached seat-server confirmation) and FEA-L7 (skills/l-01-agent-lifecycles/roles/curator.md updated to default to curation_bundle) at merged code tree 1281fdfe9da4: both stands_on blobs current and docs/roles.md accurate.",
-    "task": "261130-FEA-L7",
-    "uncommitted": false
+    "statement": "Updated and audited docs/roles.md at candidate tree d4f8ac0eaff3: documented capability-protected same-UID ancestor skipping and bindingConfirmation.skippedAncestors disclosure (reason: 'capability-protected', omitted when empty) for supervised external daemons while preserving unchanged unreadable-binding refusals and existing role/launch documentation (scripts/check-public-docs.py 54 docs 0 findings).",
+    "task": "261112-BUG-L82",
+    "uncommitted": true
   },
   "document": "docs/roles.md",
   "id": "DPD-B540GW",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 31,
+  "revision": 32,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -181,25 +181,25 @@
       "path": "mcp/src/agents_remember/cli/paseo_role_registry.py"
     },
     {
-      "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+      "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
     },
     {
-      "blob": "988b130f20c93c786f007aafeb04e61c2ab81345",
+      "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
       "kind": "file",
       "path": "mcp/src/agents_remember/serving/server_bindings.py"
     }
   ],
   "writer": {
-    "at": "2026-12-03T17:59:38+01:00",
+    "at": "2026-12-04T00:06:59+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261130-FEA-L7",
+    "leaf": "261112-BUG-L82",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "3f6b8e14-2c9a-4d75-b013-9e4a1f6c8207",
-    "task": "261130-FEA"
+    "seat": "a6e9d634-7c01-4b27-9f80-120322540001",
+    "task": "261112-BUG"
   }
 }

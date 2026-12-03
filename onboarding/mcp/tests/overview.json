@@ -10431,7 +10431,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+            "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
             "content": "sha256:2ab2e47eb4bbcbc3e5629aa7f26cf9696e4444516a1075945ce70719137d70ed",
             "locator": {
               "kind": "symbol",
@@ -10443,7 +10443,7 @@
         },
         {
           "anchor": {
-            "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+            "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
             "content": "sha256:3e356e4906489459c4cd1d4f920b2f2ac54ce7db9952575d1a6ab670a0041823",
             "locator": {
               "kind": "symbol",
@@ -10455,12 +10455,12 @@
         },
         {
           "anchor": {
-            "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+            "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
             "content": "sha256:640d23cb907cfa619f2c217fde073ff14f0735d5e11c0ccb140b719d293cdd39",
             "locator": {
-              "end": 220,
+              "end": 222,
               "kind": "line_range",
-              "start": 138
+              "start": 140
             },
             "path": "mcp/tests/test_launch_seat_server_records.py"
           },

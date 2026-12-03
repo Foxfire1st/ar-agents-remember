@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
+        "blob": "67f32db60a6a34871a7f2822cb75efc02c95d851",
         "content": "sha256:b3abc7cde873284822f4960af79c105794aea858f4768bcad460b4b29d58326d",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
+        "blob": "67f32db60a6a34871a7f2822cb75efc02c95d851",
         "content": "sha256:d261edb9e59c2b79cf168075d714ea8fa292ab911f2da81beee7f0af3632ea45",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
+        "blob": "67f32db60a6a34871a7f2822cb75efc02c95d851",
         "content": "sha256:db6c5f786f081df38c1c644faeb54a76f5a6678dc6b732f094ab03fce390b4f7",
         "locator": {
           "kind": "symbol",
@@ -54,7 +54,41 @@
     },
     {
       "anchor": {
-        "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
+        "blob": "67f32db60a6a34871a7f2822cb75efc02c95d851",
+        "content": "sha256:24fdf228c633678ca03b8f9fe091ed286372d7c2cba3b80dd49b3aea2df9ed99",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestSkippedAncestorsReceiptDisclosure.test_attached_and_detached_receipts_disclose_skipped_ancestors_and_omit_when_empty"
+        }
+      },
+      "facet": "Proves execute_confirmed_launch serializes bindingConfirmation.skippedAncestors on attached and detached external-spawner receipts when non-empty and omits skippedAncestors completely on direct-harness receipts.",
+      "id": "PRF-AK9GHQ",
+      "invariant": "INV-JV7S6Y",
+      "origin": {
+        "handoffEntry": "L82-inv-jv7s6y-update",
+        "leaf": "261112-BUG-L82"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "67f32db60a6a34871a7f2822cb75efc02c95d851",
+        "content": "sha256:6770829907c7bccc6ef1b9112b926b4e6a88dd9b6dcdb401d7691ab52ed31190",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestSkippedAncestorsReceiptDisclosure.test_foreign_binding_refusal_receipt_preserves_skipped_ancestors"
+        }
+      },
+      "facet": "Proves foreign-binding refusal receipts preserve skippedAncestors when a capability-protected ancestor was skipped alongside a foreign ancestor.",
+      "id": "PRF-DR5BHQ",
+      "invariant": "INV-JV7S6Y",
+      "origin": {
+        "handoffEntry": "L82-inv-jv7s6y-update",
+        "leaf": "261112-BUG-L82"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "67f32db60a6a34871a7f2822cb75efc02c95d851",
         "content": "sha256:6f1a486fd9f3e6c7c2f5aa9278476b10a684880d1a1388a03222a8b458274f5e",
         "locator": {
           "kind": "symbol",
@@ -71,7 +105,7 @@
     },
     {
       "anchor": {
-        "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
+        "blob": "67f32db60a6a34871a7f2822cb75efc02c95d851",
         "content": "sha256:a10f35afdc7f18c4e382c96c828b5de597b7467abcafcaa47602b84dfb04b7ca",
         "locator": {
           "kind": "symbol",
@@ -88,7 +122,7 @@
     },
     {
       "anchor": {
-        "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
+        "blob": "67f32db60a6a34871a7f2822cb75efc02c95d851",
         "content": "sha256:23e8c25c00f9b85edb6e5838f31fc350b3b5bde98e55e7354332f1145aae189d",
         "locator": {
           "kind": "symbol",
@@ -105,7 +139,7 @@
     },
     {
       "anchor": {
-        "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
+        "blob": "67f32db60a6a34871a7f2822cb75efc02c95d851",
         "content": "sha256:acb32dc98357deb699fe1d693c2bdb403f07460e9864d5873b47e1f49e0fef83",
         "locator": {
           "kind": "symbol",
@@ -122,7 +156,7 @@
     },
     {
       "anchor": {
-        "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
+        "blob": "67f32db60a6a34871a7f2822cb75efc02c95d851",
         "content": "sha256:0fa989ccb6d20d62d902111c3139284320fde252b51bad7f807e0e815c98bd6d",
         "locator": {
           "kind": "symbol",
@@ -139,7 +173,7 @@
     },
     {
       "anchor": {
-        "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
+        "blob": "67f32db60a6a34871a7f2822cb75efc02c95d851",
         "content": "sha256:cdee692b8e1241b73ef94b23cc9cc676091dbaba6478f43465c76d2cc7040f2b",
         "locator": {
           "kind": "symbol",
@@ -156,7 +190,7 @@
     },
     {
       "anchor": {
-        "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
+        "blob": "67f32db60a6a34871a7f2822cb75efc02c95d851",
         "content": "sha256:10e7d6727f90c3f3411f0591e2b06ff57d097f779b4efcef8d41b7bdbe5906b3",
         "locator": {
           "kind": "symbol",
@@ -173,7 +207,7 @@
     },
     {
       "anchor": {
-        "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
+        "blob": "67f32db60a6a34871a7f2822cb75efc02c95d851",
         "content": "sha256:acb32dc98357deb699fe1d693c2bdb403f07460e9864d5873b47e1f49e0fef83",
         "locator": {
           "kind": "symbol",
@@ -190,7 +224,7 @@
     },
     {
       "anchor": {
-        "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
+        "blob": "67f32db60a6a34871a7f2822cb75efc02c95d851",
         "content": "sha256:e91bac5d08450e4c704672e394624586b86bc7d099ac29cb4bf5e924e9f6f6de",
         "locator": {
           "kind": "symbol",
@@ -207,7 +241,7 @@
     },
     {
       "anchor": {
-        "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
+        "blob": "67f32db60a6a34871a7f2822cb75efc02c95d851",
         "content": "sha256:7f91eaca222cb4746030c357d794394e992209cd382a860af00f96ec32c8f654",
         "locator": {
           "kind": "symbol",
@@ -224,7 +258,7 @@
     },
     {
       "anchor": {
-        "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
+        "blob": "67f32db60a6a34871a7f2822cb75efc02c95d851",
         "content": "sha256:1077ebec37653d8f6b1d8965f7953b67672a802f8e82ed9343eed8dbdd4e68c8",
         "locator": {
           "kind": "symbol",
@@ -241,7 +275,7 @@
     },
     {
       "anchor": {
-        "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
+        "blob": "67f32db60a6a34871a7f2822cb75efc02c95d851",
         "content": "sha256:fcc8df07bd4b50ab3111e848d99931bc7130bc7dee87c56b47af7f9b000d4c81",
         "locator": {
           "kind": "symbol",
@@ -264,10 +298,26 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
-            "content": "sha256:21bd551090e0df9fcab72f6fac32fd5687f736f63013cd5b9b128056fe404b39",
+            "blob": "67f32db60a6a34871a7f2822cb75efc02c95d851",
+            "content": "sha256:23470808ba3a934be5a3c0ea555b40811fd3bdca6e1be910b8485d1133eec918",
             "locator": {
               "kind": "file"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "10": {
+      "note": "Receipt disclosure tests verify `bindingConfirmation.skippedAncestors` on attached and detached external-spawner confirmations and `foreign-binding` refusal receipts, and omit `skippedAncestors` on direct-harness receipts when empty.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "67f32db60a6a34871a7f2822cb75efc02c95d851",
+            "content": "sha256:81ae9a851b467af918d56c4cc5af0bf965c5d498cdf9bc55b4c8c223f254952d",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestSkippedAncestorsReceiptDisclosure"
             }
           },
           "kind": "test"
@@ -279,8 +329,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
-            "content": "sha256:21bd551090e0df9fcab72f6fac32fd5687f736f63013cd5b9b128056fe404b39",
+            "blob": "67f32db60a6a34871a7f2822cb75efc02c95d851",
+            "content": "sha256:23470808ba3a934be5a3c0ea555b40811fd3bdca6e1be910b8485d1133eec918",
             "locator": {
               "kind": "file"
             }
@@ -294,7 +344,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
+            "blob": "67f32db60a6a34871a7f2822cb75efc02c95d851",
             "content": "sha256:a3cc4fbf35de8b13d24895509295af98264c6705b6e1cfccd679f9dd8d4d0e89",
             "locator": {
               "kind": "symbol",
@@ -310,8 +360,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
-            "content": "sha256:21bd551090e0df9fcab72f6fac32fd5687f736f63013cd5b9b128056fe404b39",
+            "blob": "67f32db60a6a34871a7f2822cb75efc02c95d851",
+            "content": "sha256:23470808ba3a934be5a3c0ea555b40811fd3bdca6e1be910b8485d1133eec918",
             "locator": {
               "kind": "file"
             }
@@ -325,7 +375,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
+            "blob": "67f32db60a6a34871a7f2822cb75efc02c95d851",
             "content": "sha256:63ede3fb8e90606a46a7c7a55958fbd4d480bba642e3d2bb3f03b25d6d801f7d",
             "locator": {
               "kind": "symbol",
@@ -336,7 +386,7 @@
         },
         {
           "anchor": {
-            "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
+            "blob": "67f32db60a6a34871a7f2822cb75efc02c95d851",
             "content": "sha256:c49e7709fc0d14ffcd2335a615d33d0a362ddb9071039a17df0292ddd4a6aacc",
             "locator": {
               "kind": "symbol",
@@ -352,7 +402,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
+            "blob": "67f32db60a6a34871a7f2822cb75efc02c95d851",
             "content": "sha256:acb32dc98357deb699fe1d693c2bdb403f07460e9864d5873b47e1f49e0fef83",
             "locator": {
               "kind": "symbol",
@@ -368,7 +418,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
+            "blob": "67f32db60a6a34871a7f2822cb75efc02c95d851",
             "content": "sha256:734e67a89c506664865ea717321dcf2ab194cc6a478255eb76f90045aae714b7",
             "locator": {
               "kind": "symbol",
@@ -396,7 +446,7 @@
         },
         {
           "anchor": {
-            "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
+            "blob": "67f32db60a6a34871a7f2822cb75efc02c95d851",
             "content": "sha256:b3abc7cde873284822f4960af79c105794aea858f4768bcad460b4b29d58326d",
             "locator": {
               "kind": "symbol",
@@ -423,7 +473,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
+            "blob": "67f32db60a6a34871a7f2822cb75efc02c95d851",
             "content": "sha256:14a263bd4fd2d3b96d1a1dea96fcee0a729ffbb9759ef2d2bd0f4029af765cbf",
             "locator": {
               "kind": "symbol",
@@ -434,7 +484,7 @@
         },
         {
           "anchor": {
-            "blob": "d8f29a0f45d246b39e7f3e4e03e66428beec90a4",
+            "blob": "67f32db60a6a34871a7f2822cb75efc02c95d851",
             "content": "sha256:9c9bfe21db522ee91d4e433b1133ad8570278fc0576236d0e969c4b629b8c6ff",
             "locator": {
               "kind": "symbol",
