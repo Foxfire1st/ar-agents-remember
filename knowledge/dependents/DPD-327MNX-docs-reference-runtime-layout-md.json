@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "94f115b3692a1d775ccb4c815b452961df1606b9",
-    "commit": "2a7ee4d8a89ae6015421b5995d00a97fc8d7de66",
+    "codeTree": "44637f9a3b494fae464d67dedb04915ffc18676f",
+    "commit": "43e41d7816daa189343b00da94f61909b345fc97",
     "role": "curator",
-    "statement": "docs/reference/runtime-layout.md holds at code 2a7ee4d8 with this leaf's change (tree 94f115b3): it attributes the host block to the first Bootstrap start, as 261130-FEA-L1 confirmed, and seat-serving.jsonl, the detached binding record of a seat server and the forwarder's own record, the stale seat-server remedy and every file of the socket folder match the code that writes them.",
-    "task": "261112-BUG-L14",
+    "statement": "Audited entire docs/reference/runtime-layout.md (lines 1-281) at Freeze 2 tree 44637f9a3b49: updated ### Server binding records (lines 87-99, F-1 repair) to preserve direct-harness, open-held, empty-roots, no-/proc, under-roots, and other-seat detached exclusions while documenting create-mode 1.0-second settled outside-roots detached seat-server confirmation and exact-1 / foreign-ancestor / unreadable-ancestor refusals; verified all 5 previously moved stands_on files (_app_lifespan.py, role_launch_preparation.py, daemon.py, role_registry_recovery.py::registration_facts, host_activity.ts::HostActivityPublisher) still match the documented layout and added role_launch_confirmation.py to stands_on.",
+    "task": "261112-BUG-L81",
     "uncommitted": true
   },
   "document": "docs/reference/runtime-layout.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 21,
+  "revision": 22,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -31,12 +31,12 @@
       "path": "mcp/src/agents_remember/install/mcp_settings.py"
     },
     {
-      "blob": "85b48c98ae065332522bd95d96c036effedf0d6c",
+      "blob": "628365ea8616b58219848d8887e84edca9d8ddfb",
       "kind": "file",
       "path": "mcp/src/agents_remember/serving/_app_lifespan.py"
     },
     {
-      "blob": "66555fe7acbbc1b0b32e7992d95708fa62587d86",
+      "blob": "a94fd176a0dc6b132c2e3d0e27951820141dc694",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_preparation.py"
     },
@@ -66,7 +66,7 @@
       "path": "mcp/src/agents_remember/serving/server_registry.py"
     },
     {
-      "blob": "9403a71011ae2e3b32c3e09d71b7141fa4b93ebe",
+      "blob": "8bc9c7bfb03a673538915a0d08d53a2e8f53fd1d",
       "kind": "file",
       "path": "mcp/src/agents_remember/serving/daemon.py"
     },
@@ -114,11 +114,11 @@
     },
     {
       "anchor": {
-        "blob": "d6c1e1c987e94ba2e07c90e56183a129fc848e18",
-        "content": "sha256:913ecbb9965cc8844da094c189e3a7d939ca4b221923a68318e986a6113ecddb",
+        "blob": "69ea0bde5e999474770d3f140a2db859c7bfcfb6",
+        "content": "sha256:218969c7d396f01a1a62100433669467423db84be689a08fda57b8750483b2ae",
         "locator": {
           "kind": "symbol",
-          "name": "recover_role_registry"
+          "name": "registration_facts"
         },
         "path": "mcp/src/agents_remember/cli/role_registry_recovery.py"
       },
@@ -126,8 +126,8 @@
     },
     {
       "anchor": {
-        "blob": "534586931977668702d528b74d51d09f2a58a834",
-        "content": "sha256:10a92f0a201b4854214ea31c7c93d2959aa3617fb87e38a05d4a1e1fe08d45e9",
+        "blob": "a36ea8bd5b93d00dbca3c2ba06b48f5678c0c0a0",
+        "content": "sha256:5ce2d2caeb25113cc9fd41645639d1731dc49ea0db56d0ae7b099c7fc76bd951",
         "locator": {
           "kind": "symbol",
           "name": "HostActivityPublisher"
@@ -353,17 +353,22 @@
       },
       "heading": "The socket folder of the seat servers",
       "kind": "anchor"
+    },
+    {
+      "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
     }
   ],
   "writer": {
-    "at": "2026-12-01T04:46:27+01:00",
+    "at": "2026-12-03T16:53:35+01:00",
     "by": "agent",
     "effort": "high",
-    "harness": "claude",
-    "leaf": "261112-BUG-L14",
-    "model": "claude-opus-5-5",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L81",
+    "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "seat": "d7a4c902-3f68-4e94-9c57-120315280001",
     "task": "261112-BUG"
   }
 }
