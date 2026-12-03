@@ -8,7 +8,7 @@ Architect owns the developer conversation, requirement meaning and semantic plan
 
 ## Hot Path Summary
 
-The Worker, Reviewer, Curator, Consolidator and Investigator retrieve briefs for their relevant files (`read_ar_files`). Fuller replies can include rule text; compact rows can retain a pointer even when the saved brief is missing; open the current saved brief when present. All eight non-Bootstrap roles use `knowledge_read` with role-appropriate views (`impact`, `search`, `records`, and `dependent(staleOnly=true, compact=true)` triage where applicable; full `dependent` rows where an evidence receipt requires them) alongside their own file tools for source code, tests, briefs, and uncarried documents.
+The Worker, Reviewer, Curator, Consolidator and Investigator retrieve briefs for their relevant files (`read_ar_files`). Fuller replies can include rule text; compact rows can retain a pointer even when the saved brief is missing; open the current saved brief when present. All eight non-Bootstrap roles use `knowledge_read` with role-appropriate views (including Curator's `curation_bundle` leaf-intake default returning `markdownReport`/`report`, alongside `impact`, `search`, `records`, and `dependent(staleOnly=true, compact=true)` triage where applicable; full `dependent` rows where an evidence receipt requires them) alongside their own file tools for source code, tests, briefs, and uncarried documents.
 
 Worker and Bootstrap intake now obtain naming/orientation and open source/card/overview files natively; this changes reading, not grants, scratch placement, CODE/MEMORY ownership, question provenance or peer handover. Curator family authoring follows its operation and the family-obligations detail.
 

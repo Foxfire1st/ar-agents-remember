@@ -23,17 +23,17 @@ tables. `application/memory_tools` routes `citation_check` and `citation_fix` he
   - `stale:unresolved` if a symbol no longer binds uniquely (`located`, through `extents.qualified_spans`)
     or a range falls outside the file;
   - `stale:path-absent` if the file is gone.
-- `check_references(memory_root, code_root)` walks every sidecar with `references` (`_sidecars`, skipping
+- `check_references(memory_root, code_root)` enters `grammars.repository_language_set_scope(code_root)` and `extents.definition_scope()` once per call with a strictly call-local `_WorkingFiles` cache (lazily caching per-path bytes, `git_blob_id`, `blob_lines`, and `extents.definitions` with zero cross-call retention), and walks every sidecar with `references` (`_sidecars`, skipping
   `*.index.json`) and every `code` or `test` target (`_anchor_targets`; a file sidecar's own path fills an
   anchor without one). Non-current targets are report-only. Uncertain Lean scope has its own `unverifiable` state and line-range remedy. Stale anchors name the onboarding gate as their refresh route. The result is
   `ok` with `findingCount: 0`, and the counts are by state.
+- `_locate`, `located`, and `refreshed_anchor` accept optional keyword-only `lines` and `bound` (defaulting to `None`) to reuse pre-split lines (`range_from_lines`) and pre-resolved symbol definitions while keeping backward-compatible defaults; internal `_ResolvedSource`, `_refresh_resolved`, and `_refresh_target` reuse precomputed blobs, lines, and definitions during refreshes.
 - `sidecarCount` counts successfully inspected sidecars with nonempty reference maps, including
   sidecars with only non-code targets. `states` counts the observed code and test targets by state.
   The checker skips empty maps. JSON parse and reference inspection failures appear separately in
   `unreadableSidecars`, and those sidecars contribute to neither count. Each count describes only
   the population it measures.
-- `fix_references(memory_root, code_root, *, dry_run)` refreshes anchors through `refreshed_anchor`
-  and `_refresh_document`. It re-records a changed blob when the existing locator finds the recorded
+- `fix_references(memory_root, code_root, *, dry_run)` enters `grammars.repository_language_set_scope(code_root)` and `extents.definition_scope()` once per call with a call-local read-only `_WorkingFiles` cache over `code_root` and refreshes anchors through `_refresh_document`, `_refresh_target`, and `_refresh_resolved` (the same rule exposed by `refreshed_anchor`). It re-records a changed blob when the existing locator finds the recorded
   bytes. If a line range moved, it re-records the lines and blob when exactly one range of the
   original length matches those bytes. It preserves notes and target lists. The working-tree check
   can report a repairable move as stale at its old lines. The strict paired-tree census identifies
@@ -83,11 +83,10 @@ No configured live documentation source was available for this pass.
 The format test, the anchor states, the check and the fixer.
 
 - A tree is converted exactly when it has the layout marker. [1]
-- The located bytes of a file, symbol or range locator. [2]
-- The working-tree citation check reports an uncertain Lean key as unverifiable before considering an equal blob. [3]
+- The located bytes of a file, symbol or range locator, accepting optional pre-split `lines` and pre-resolved `bound`. [2]
+- The working-tree citation check reports an uncertain Lean key as unverifiable before considering an equal blob and reuses per-call `_WorkingFiles` caches. [3]
+- The fixer refreshes a changed blob when the locator still resolves to the recorded bytes and re-records a moved range when exactly one range of the original length matches those bytes, reusing precomputed `_ResolvedSource` inputs; cases that remain unresolved after mechanical repair, including uncertain Lean scope, require Curator judgment. [5]
 
-
-- The fixer refreshes a changed blob when the locator still resolves to the recorded bytes. It re-records a moved range when exactly one range of the original length matches those bytes. Cases that remain unresolved after mechanical repair, including uncertain Lean scope, require Curator judgment. [5]
 
 
 
@@ -95,12 +94,9 @@ The format test, the anchor states, the check and the fixer.
 - References are checked, and only mechanical moves are fixed. Anchor: `test_references_are_checked_and_only_mechanical_moves_are_fixed` [6]
 
 
-- The mechanical fixer scopes one sidecar, names unreadable sidecars, and skips the explicit authoring-refused exclusion set before refresh or write. [7]
+- The mechanical fixer enters `repository_language_set_scope` and `extents.definition_scope()`, scopes one sidecar, names unreadable sidecars, and skips the explicit authoring-refused exclusion set before refresh or write. [7]
+- Only sidecars holding references are counted or observed within a single `repository_language_set_scope` and `extents.definition_scope()`; empty maps are skipped, malformed ones unreadable. [11]
 
-
-
-
-- Only sidecars holding references are counted or observed; empty maps are skipped, malformed ones unreadable. [11]
 
 
 - The named-document test checks that each fix lists only that card’s stale references. The compact reply delivers the first ten status rows with full counts and the detailed result retains the complete lists. [10]

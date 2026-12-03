@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Proved by exhaustive edge-case parity tests; splitting on CR, VT, FF, or decoding UTF-8 would shift line counts and corrupt anchor content SHA-256 hashes across every validator and writer."
+  },
+  "applicability": "Splitting raw blob bytes into one-based inclusive lines for anchor content identity in anchor_content.blob_lines.",
+  "conditions": [
+    "blob_lines splits bytes strictly on b'\\n' via data.split(b'\\n') and restores the trailing b'\\n' on every terminated line while dropping the trailing empty element after a final b'\\n'.",
+    "Empty bytes return an empty list and unterminated final lines retain no synthetic newline.",
+    "Embedded CR, CRLF, VT, FF, NEL, and non-UTF-8 raw bytes remain intact without decoding or newline normalization."
+  ],
+  "exclusions": [
+    "UTF-8 text line splitting for syntax extraction remains owned by extents.source_lines rather than anchor_content.blob_lines."
+  ],
+  "id": "INV-4ZZKD3",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_fast_reference_anchor_validation.py::test_blob_lines_matches_reference_rejoin_across_edge_cases"
+      ],
+      "path": "curated-handoff.json"
+    },
+    "handoffEntry": "FEA-R06@v1 §4",
+    "leaf": "261130-FEA-L6",
+    "task": "261130-FEA"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "anchor_content.blob_lines splits raw bytes strictly on LF via data.split(b'\\n') without UTF-8 decoding, producing byte-for-byte identical lines and terminators across empty, CRLF, lone-CR, vertical-tab, form-feed, no-trailing-newline, and non-UTF-8 inputs.",
+  "supersedes": [],
+  "title": "LF-only byte splitting in blob_lines preserves raw terminators without decoding",
+  "writer": {
+    "at": "2026-12-03T16:40:34+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261130-FEA-L6",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "7d2b5f81-4e6c-4a93-8b10-2c9d4e7f6135",
+    "task": "261130-FEA"
+  }
+}

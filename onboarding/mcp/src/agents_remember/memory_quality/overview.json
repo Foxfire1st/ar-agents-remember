@@ -1240,14 +1240,15 @@
       ]
     },
     "74": {
-      "note": "Retained reference account (no fresh execution or acceptance inferred): The re-recording scoped to one sidecar. Anchor: `fix_references`",
+      "note": "The re-recording scoped to one sidecar.",
       "targets": [
         {
           "anchor": {
-            "blob": "493c84d2081ef9d3875abc7dcb3b2bfa89697409",
-            "content": "sha256:34129f78a83030265b5bc28b4d74065b85514fdae9241ccb9f83492310b73e3e",
+            "blob": "1560b69f6d3f105a05e77f5fb1d7e0924fc19ddb",
+            "content": "sha256:0cae0501bf752d453e5c915ef97bcd83b54d91d630a7afd89e4ece24de902930",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "fix_references"
             },
             "path": "mcp/src/agents_remember/memory_quality/reference_state.py"
           },
@@ -1324,12 +1325,12 @@
       ]
     },
     "79": {
-      "note": "Retained reference account (no fresh execution or acceptance inferred): Mechanical refresh skips sidecars refused by citation authoring before refresh/write.",
+      "note": "Mechanical refresh skips sidecars refused by citation authoring before refresh/write.",
       "targets": [
         {
           "anchor": {
-            "blob": "493c84d2081ef9d3875abc7dcb3b2bfa89697409",
-            "content": "sha256:6a333ba109eb8640f9bdc0d9d3ebe9632565700c92fbca86e1d7b271e660f3c0",
+            "blob": "1560b69f6d3f105a05e77f5fb1d7e0924fc19ddb",
+            "content": "sha256:0cae0501bf752d453e5c915ef97bcd83b54d91d630a7afd89e4ece24de902930",
             "locator": {
               "kind": "symbol",
               "name": "fix_references"
@@ -1634,12 +1635,12 @@
       ]
     },
     "87": {
-      "note": "The retained `check_references` helper reports mechanical currentness. Full converted quality and publication separately refuse stale reference anchors through R198. Scoped fixing excludes refused sidecars before refresh/write, after parsing. Anchor: `anchor_state`, `check_references`, `fix_references`",
+      "note": "The retained `check_references` helper reports mechanical currentness. Full converted quality and publication separately refuse stale reference anchors through R198. Scoped fixing excludes refused sidecars before refresh/write, after parsing.",
       "targets": [
         {
           "anchor": {
-            "blob": "493c84d2081ef9d3875abc7dcb3b2bfa89697409",
-            "content": "sha256:f98b639faf9af2bd6b8bcc593729a46563ee400c52f809e5a49d83423b41470c",
+            "blob": "1560b69f6d3f105a05e77f5fb1d7e0924fc19ddb",
+            "content": "sha256:46bac87f739688368a2f7985a43217466026d8add0b3fe17f803f2fb1f4d88ec",
             "locator": {
               "kind": "symbol",
               "name": "anchor_state"
@@ -1650,8 +1651,8 @@
         },
         {
           "anchor": {
-            "blob": "493c84d2081ef9d3875abc7dcb3b2bfa89697409",
-            "content": "sha256:981cb1b8c1c59c302393b0a2f45d6dffa2a50357ada803cf7ac4f4317b6714f5",
+            "blob": "1560b69f6d3f105a05e77f5fb1d7e0924fc19ddb",
+            "content": "sha256:f11f0637eb3f90effe98578ebbd6f7f1ac7562b288c51a6a3dbd6c3ead72c754",
             "locator": {
               "kind": "symbol",
               "name": "check_references"
@@ -1662,8 +1663,8 @@
         },
         {
           "anchor": {
-            "blob": "493c84d2081ef9d3875abc7dcb3b2bfa89697409",
-            "content": "sha256:6a333ba109eb8640f9bdc0d9d3ebe9632565700c92fbca86e1d7b271e660f3c0",
+            "blob": "1560b69f6d3f105a05e77f5fb1d7e0924fc19ddb",
+            "content": "sha256:0cae0501bf752d453e5c915ef97bcd83b54d91d630a7afd89e4ece24de902930",
             "locator": {
               "kind": "symbol",
               "name": "fix_references"

@@ -1,13 +1,33 @@
 {
   "path": "skills/l-01-agent-lifecycles/reference/curator/worklist.md",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "22ecc64eab4e47edcf582e8bc910cbfad5fc03a4",
+        "content": "sha256:70d18a4f4b1b89dcdc872c26b26c0bc8881ca9f88bb0e698ae3228673edd75eb",
+        "locator": {
+          "end": 17,
+          "kind": "line_range",
+          "start": 17
+        }
+      },
+      "id": "RLZ-MWBKQQ",
+      "invariant": "INV-YSQJ5K",
+      "origin": {
+        "handoffEntry": "fea-r07-inv-ysqj5k",
+        "leaf": "261130-FEA-L7"
+      },
+      "rationale": "Directs Curators at leaf intake to knowledge_read(view=\"curation_bundle\", contractPath=...) (markdownReport first, lossless report JSON fallback) matching worklistDigest 1:1 without mutating .git/objects or persisting the worklist file.",
+      "role": "support"
+    }
+  ],
   "references": {
     "1": {
       "note": "Row, reconsideration, invariant-entry and rationale-correction procedures are reached through the hand-off templates.",
       "targets": [
         {
           "anchor": {
-            "blob": "a8e6b9bc811a52dc9daf5b4c250c9ac9e8f93f9f",
+            "blob": "22ecc64eab4e47edcf582e8bc910cbfad5fc03a4",
             "content": "sha256:2731f068fdfda56ac33362b74d2ebdc6886a1376688b9d1e47bc1047a7ad1be1",
             "locator": {
               "end": 13,
@@ -20,14 +40,14 @@
       ]
     },
     "2": {
-      "note": "The worklist block summarizes the computed worklist and is not a verdict; an absent block is not a pass.\n\nAnchor: `knowledgeWorklist`",
+      "note": "Leaf intake starts with `knowledge_read(view=\"curation_bundle\", contractPath=...)` (`markdownReport` first, lossless `report` JSON fallback) matching `worklistDigest` 1:1; `knowledgeWorklist` summarizes the computed worklist and is not a verdict, and an absent block is not a pass.\n\nAnchor: `knowledgeWorklist`",
       "targets": [
         {
           "anchor": {
-            "blob": "a8e6b9bc811a52dc9daf5b4c250c9ac9e8f93f9f",
-            "content": "sha256:a6a8325892ced8a76847ff6839f63a38e67cf50b49c3e73c1869fd1c02477257",
+            "blob": "22ecc64eab4e47edcf582e8bc910cbfad5fc03a4",
+            "content": "sha256:b9b19e357a3f49a91b3908d84f44fccc787b77c90304298e3586fd263e3090c0",
             "locator": {
-              "end": 26,
+              "end": 28,
               "kind": "line_range",
               "start": 15
             }
@@ -41,12 +61,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a8e6b9bc811a52dc9daf5b4c250c9ac9e8f93f9f",
+            "blob": "22ecc64eab4e47edcf582e8bc910cbfad5fc03a4",
             "content": "sha256:ed52e6d93f0857f68a7b475a88cc103dc7f6651fa64075267e34acb24c28a6cb",
             "locator": {
-              "end": 46,
+              "end": 48,
               "kind": "line_range",
-              "start": 28
+              "start": 30
             }
           },
           "kind": "code"

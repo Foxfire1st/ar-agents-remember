@@ -10,7 +10,7 @@ Manage the external pinned tree-sitter grammar cache outside the MCP virtual env
 
 ## Code Commentary
 
-`resolve_language_cache_root` resolves the grammar cache directory from `AR_LANGUAGE_CACHE` when set, falling back to `${XDG_STATE_HOME:-~/.local/state}/agents-remember/grammars` (never writing into the MCP venv `site-packages`). `select_platform_wheel` picks the matching pinned wheel for the running Python/ABI/platform via `packaging.tags.sys_tags()`.
+`resolve_language_cache_root` resolves the grammar cache directory from `AR_LANGUAGE_CACHE` when set, falling back to `${XDG_STATE_HOME:-~/.local/state}/agents-remember/grammars` (never writing into the MCP venv `site-packages`) without caching across environment changes. `select_platform_wheel` delegates sequence inputs as immutable `tuple[WheelArtifact, ...]` to `@cache`-memoized `_select_platform_wheel_cached`, backed by `@cache` `_supported_platform_tags()`, so `packaging.tags.sys_tags()` is scanned at most once per process while preserving wheel priority ranking and `InvalidWheelFilename` handling.
 
 `warm_catalog_language` and `ensure_catalog_language` install pinned `pypi_wheel` and `language_pack` (`tree-sitter-language-pack`) wheels into versioned cache directories keyed by provider identity and digest. `_install_pinned_wheel` acquires an `fcntl.flock` lock (`_cache_entry_lock`), re-checks the installed `.ar-grammar-receipt.json` (`_receipt_matches`), downloads the wheel bytes to a temporary file via `default_wheel_downloader` (or an injected downloader), verifies the exact SHA-256 digest before extracting, rejects path-traversal zip members in `_safe_extract_zip`, and swaps the extracted directory into place atomically (`_extract_wheel_atomically`). Any hash mismatch or download failure leaves no partial directory or corrupt receipt behind and raises `GrammarUnavailableError`.
 
@@ -22,7 +22,8 @@ Manage the external pinned tree-sitter grammar cache outside the MCP virtual env
 
 ## Evidence
 
-- `resolve_language_cache_root` and `select_platform_wheel` resolve the external cache location (`AR_LANGUAGE_CACHE` or `${XDG_STATE_HOME:-~/.local/state}/agents-remember/grammars`) and match pinned wheels to the running platform tags. [1]
+- `resolve_language_cache_root` resolves the external cache location dynamically from `AR_LANGUAGE_CACHE` or `${XDG_STATE_HOME:-~/.local/state}/agents-remember/grammars`, while `select_platform_wheel` delegates to `@cache`-memoized `_select_platform_wheel_cached(tuple[WheelArtifact, ...])` and `_supported_platform_tags()` so `sys_tags()` runs at most once per process. [1]
+
 - `warm_catalog_language` and `ensure_catalog_language` install pinned wheels on demand and cache loaded `tree_sitter.Language` objects in memory. [2]
 - `load_custom_library_language` and `_construct_and_verify_abi` load local shared libraries via `ctypes.CDLL`, wrap the pointer in a PyCapsule, retain the DLL handle, and enforce catalog ABI bounds. [3]
 - `_install_pinned_wheel`, `_extract_wheel_atomically`, and `_safe_extract_zip` serialize installs with `flock`, verify SHA-256 digests before extraction, block zip path traversal, and publish receipts atomically. [4]

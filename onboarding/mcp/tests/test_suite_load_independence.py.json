@@ -44,6 +44,23 @@
           "name": "test_product_process_state_has_an_exact_register"
         }
       },
+      "facet": "Proves PROCESS_MUTABLE_STATES registers both _supported_platform_tags and _select_platform_wheel_cached in the closed mutable process-state census.",
+      "id": "PRF-DY0P23",
+      "invariant": "INV-9DNP9J",
+      "origin": {
+        "handoffEntry": "FEA-R06@v1 §2",
+        "leaf": "261130-FEA-L6"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "f40a3a8a81aedab18a40612b4b76c14ee44e0a88",
+        "content": "sha256:6e02ec73f045ffee4a37f453b73d798e0f46159bb89986e6ea37f6da4002e018",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_product_process_state_has_an_exact_register"
+        }
+      },
       "facet": "The discovered mutable-state population equals the authored treatment register.",
       "id": "PRF-G0D88M",
       "invariant": "INV-KE2ZHT",

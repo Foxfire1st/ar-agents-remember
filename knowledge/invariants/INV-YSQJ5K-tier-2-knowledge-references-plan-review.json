@@ -7,9 +7,10 @@
     ],
     "justification": "Spans seven Tier-2 reference, criteria, and template files; contradictory pre-L7 names-only instructions cause agents to manually open record JSONs or skip compact dependent triage and anti-overreach boundaries."
   },
-  "applicability": "Tier-2 knowledge references (commands.md, use.md), plan-review criteria, curator family-obligations detail, and impact/manager/curator brief templates.",
+  "applicability": "Tier-2 knowledge references (commands.md, use.md), curator worklist detail (worklist.md), plan-review criteria, curator family-obligations detail, and impact/manager/curator brief templates.",
   "conditions": [
-    "Manager, Curator, and Consolidator sections in use.md consistently name dependent(staleOnly=true) for compact closeout triage and compact=false for full moved-link and unverifiable receipt rows.",
+    "Curator intake surfaces (templates/curator-brief.md, reference/knowledge/use.md, reference/knowledge/commands.md, reference/curator/worklist.md) lead leaf curation with Curator-invoked knowledge_read(view=curation_bundle, contractPath=...) naming exact MCP fields markdownReport and report, distinguish CLI --bundle-dir fixed curation-bundle.{json,md} (--no-persist), preserve search, batched records (up to 25), and knowledge_diff/integrity/quality checks, and narrow impact strictly to fallbacks.",
+    "Manager, Curator, and Consolidator sections in use.md consistently name dependent(staleOnly=true) for compact closeout triage and compact=false for full moved-link and unverifiable receipt rows (noting curation_bundle does not evaluate standing dependents).",
     "Template and reference wording remains within existing detail word ceilings (<= 2,750 words) and propagates cleanly via scripts/renew-instructions.py."
   ],
   "exclusions": [
@@ -27,20 +28,20 @@
     "leaf": "261112-KNO-L14",
     "task": "261112-KNO"
   },
-  "revision": 3,
+  "revision": 4,
   "schema": "ar-invariant/v1",
-  "statement": "Tier-2 knowledge references, plan-review criteria, curator family obligations, and brief/impact templates document the knowledge_read views (all twelve views including curation_bundle in commands.md, alongside use.md and the role templates), optional memoryRoot (contractPath for leaf seats, repo_id for official trees), default compact=true on impact and dependent (explicit compact=false for full guarantees, familySiblings, or moved-link receipt rows), bounded record(compact=true), single impact sweeps, batched recordIds (up to 25), and role-scoped anti-overreach boundaries while preserving that retrieved claims never replace reading code or running tests.",
+  "statement": "Tier-2 knowledge references, plan-review criteria, curator family obligations, worklist reference, and brief/impact templates document the knowledge_read views (all twelve views including Curator's default view=curation_bundle with contractPath returning markdownReport first and lossless report JSON fallback for >4096 B clamped diffs, while narrowing Curator view=impact to fallbacks and documenting CLI knowledge-worklist --bundle-dir/--no-persist), optional memoryRoot (contractPath for leaf seats, repo_id for official trees), default compact=true on impact and dependent (explicit compact=false for full guarantees, familySiblings, or moved-link receipt rows), bounded record(compact=true), single impact sweeps, batched recordIds (up to 25), and role-scoped anti-overreach boundaries while preserving that retrieved claims never replace reading code or running tests.",
   "supersedes": [],
   "title": "Tier-2 references and templates document knowledge_read defaults and views",
   "writer": {
-    "at": "2026-12-02T17:46:23+01:00",
+    "at": "2026-12-03T17:59:38+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261130-FEA-L4",
+    "leaf": "261130-FEA-L7",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "e7a94c15-3b62-4e8d-9f04-2d51a8c3b719",
+    "seat": "3f6b8e14-2c9a-4d75-b013-9e4a1f6c8207",
     "task": "261130-FEA"
   }
 }

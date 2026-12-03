@@ -16,7 +16,7 @@ this module hashes it).
 
 ### Logic
 
-- `blob_lines` returns byte lines ending only at LF. Its `bytes.splitlines(keepends=True)` step also separates lone CR; the implementation rejoins fragments until LF, preserving every original CR/LF terminator and an unterminated final line. Unlike `str.splitlines`, that bytes method does not split VT, FF or NEL; no text decoding or newline normalization occurs.
+- `blob_lines` returns byte lines ending only at LF (`b"\n"`) via `data.split(b"\n")` and trailing-LF restoration (dropping the trailing empty split element when `data` ends with `b"\n"`), preserving every original CR, CRLF, VT, FF, NEL, and unterminated final line without text decoding or newline normalization.
 - `line_count` counts lines: a final newline ends the last line rather than opening one.
 - `range_bytes` raises `RangeOutsideBlobError` for a zero start, an inverted range, or lines the blob does
   not hold.
@@ -54,7 +54,8 @@ No configured live documentation source was available for this pass.
 The definition and its pins.
 
 - The content prefix. [1]
-- Lines end at `\n` only. [2]
+- `blob_lines` splits raw bytes strictly on `\n` via `data.split(b"\n")` and restores trailing `\n` without decoding or splitting on CR, VT, FF, or NEL. [2]
+
 
 - Byte-input range selection delegates to the reusable split-line helper, preserving one-based inclusive bounds and refusal text. [3]
 

@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "6ab59bcfe206b710044ff478c9b3c3bd53a1f2b5",
+        "blob": "abe3b0c3236396d2dc755b812f1bad5e07417c67",
         "content": "sha256:47be086f6bdf2221dc2fa358a6c491caab4644a33ae9b8d72d8acf9acffb5029",
         "locator": {
           "kind": "symbol",
@@ -18,6 +18,24 @@
       },
       "rationale": "The inclusive range helper joins already split unmodified byte lines and preserves invalid-range refusal and exact original line terminators.",
       "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "abe3b0c3236396d2dc755b812f1bad5e07417c67",
+        "content": "sha256:79f48de835853b386be5195348b26c5153e546562dc93befe91c323cd89195ea",
+        "locator": {
+          "kind": "symbol",
+          "name": "blob_lines"
+        }
+      },
+      "id": "RLZ-KYYX0Z",
+      "invariant": "INV-4ZZKD3",
+      "origin": {
+        "handoffEntry": "FEA-R06@v1 §4",
+        "leaf": "261130-FEA-L6"
+      },
+      "rationale": "Replaces the Python splitlines+rejoin loop with C-speed LF-only bytes splitting and exact newline restoration.",
+      "role": "primary-authority"
     }
   ],
   "references": {
@@ -26,7 +44,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6ab59bcfe206b710044ff478c9b3c3bd53a1f2b5",
+            "blob": "abe3b0c3236396d2dc755b812f1bad5e07417c67",
             "content": "sha256:e2229ddc48d18c2493c977ebf1435739caf15faa33566812b24e440b3648e990",
             "locator": {
               "kind": "symbol",
@@ -38,12 +56,12 @@
       ]
     },
     "2": {
-      "note": "Lines end at `\\n` only.",
+      "note": "`blob_lines` splits raw bytes strictly on `\\n` via `data.split(b\"\\n\")` and restores trailing `\\n` without decoding or splitting on CR, VT, FF, or NEL.",
       "targets": [
         {
           "anchor": {
-            "blob": "6ab59bcfe206b710044ff478c9b3c3bd53a1f2b5",
-            "content": "sha256:50b6f19ef4488ef9bb1169c2100c2aab4239ba1a0c78e306f79881c7ea895ae0",
+            "blob": "abe3b0c3236396d2dc755b812f1bad5e07417c67",
+            "content": "sha256:79f48de835853b386be5195348b26c5153e546562dc93befe91c323cd89195ea",
             "locator": {
               "kind": "symbol",
               "name": "blob_lines"
@@ -58,7 +76,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6ab59bcfe206b710044ff478c9b3c3bd53a1f2b5",
+            "blob": "abe3b0c3236396d2dc755b812f1bad5e07417c67",
             "content": "sha256:f2d3cefd868db997c60180d639e7b4cfa1043f1713de0aa03d07dd67a4614242",
             "locator": {
               "kind": "symbol",
@@ -69,7 +87,7 @@
         },
         {
           "anchor": {
-            "blob": "6ab59bcfe206b710044ff478c9b3c3bd53a1f2b5",
+            "blob": "abe3b0c3236396d2dc755b812f1bad5e07417c67",
             "content": "sha256:47be086f6bdf2221dc2fa358a6c491caab4644a33ae9b8d72d8acf9acffb5029",
             "locator": {
               "kind": "symbol",
@@ -85,7 +103,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6ab59bcfe206b710044ff478c9b3c3bd53a1f2b5",
+            "blob": "abe3b0c3236396d2dc755b812f1bad5e07417c67",
             "content": "sha256:42002f6ab9b9208963081163ebd96fdae9decf7573a0ab3b3580daf1b259f239",
             "locator": {
               "kind": "symbol",

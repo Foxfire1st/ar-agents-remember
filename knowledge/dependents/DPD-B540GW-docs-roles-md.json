@@ -1,11 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "44637f9a3b494fae464d67dedb04915ffc18676f",
-    "commit": "43e41d7816daa189343b00da94f61909b345fc97",
+    "codeTree": "1281fdfe9da48a2fb29cdc43df793d6a79d10bcf",
+    "commit": "117799487cc5598a76b50fa6c277711e24ecc559",
     "role": "curator",
-    "statement": "Updated and audited docs/roles.md at Freeze 2 tree 44637f9a3b49: added create-mode 1.0-second settled detached seat-server confirmation (ancestrySkippedReason=external-mcp-spawner-detached-seat) alongside external-mcp-spawner and proc-unavailable while keeping the nine-role table, launcher/start selection, and messaging/wait rules accurate (scripts/check-public-docs.py 54 docs 0 findings).",
-    "task": "261112-BUG-L81",
-    "uncommitted": true
+    "statement": "Merged BUG-L81 (docs/roles.md updated for create-mode detached seat-server confirmation) and FEA-L7 (skills/l-01-agent-lifecycles/roles/curator.md updated to default to curation_bundle) at merged code tree 1281fdfe9da4: both stands_on blobs current and docs/roles.md accurate.",
+    "task": "261130-FEA-L7",
+    "uncommitted": false
   },
   "document": "docs/roles.md",
   "id": "DPD-B540GW",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 30,
+  "revision": 31,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -116,7 +116,7 @@
       "path": "skills/l-01-agent-lifecycles/roles/bootstrap.md"
     },
     {
-      "blob": "1a3e08c9f5ded6b814edde8eb689a72f0e55c0ea",
+      "blob": "cba8539a0dbb2133130cda9e6c2e5a2432cfe68f",
       "kind": "file",
       "path": "skills/l-01-agent-lifecycles/roles/curator.md"
     },
@@ -192,14 +192,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-03T16:53:35+01:00",
+    "at": "2026-12-03T17:59:38+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L81",
+    "leaf": "261130-FEA-L7",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "d7a4c902-3f68-4e94-9c57-120315280001",
-    "task": "261112-BUG"
+    "seat": "3f6b8e14-2c9a-4d75-b013-9e4a1f6c8207",
+    "task": "261130-FEA"
   }
 }

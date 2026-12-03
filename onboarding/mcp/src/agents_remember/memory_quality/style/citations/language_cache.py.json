@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "32df1de5d5f62dedd027b42ba665f93ab5a36bd6",
+        "blob": "f3d5e50ad56c47028c065a33219490e6e93ab0db",
         "content": "sha256:65effee3f874e1191e411d1b4435c033236fdf432da91cd5d9c8fd9b6714af25",
         "locator": {
           "kind": "symbol",
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "32df1de5d5f62dedd027b42ba665f93ab5a36bd6",
+        "blob": "f3d5e50ad56c47028c065a33219490e6e93ab0db",
         "content": "sha256:ee050cac2ba36a5dbe8174ea658d4d2ea7a5d048318a93fc5faa337795368a1f",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,43 @@
     },
     {
       "anchor": {
-        "blob": "32df1de5d5f62dedd027b42ba665f93ab5a36bd6",
+        "blob": "f3d5e50ad56c47028c065a33219490e6e93ab0db",
+        "content": "sha256:01a91b4ee4bb349fae7a42669eb0f6cb062189e45468b7420004ebf05ff0933e",
+        "locator": {
+          "kind": "symbol",
+          "name": "_select_platform_wheel_cached"
+        }
+      },
+      "id": "RLZ-5N6455",
+      "invariant": "INV-9DNP9J",
+      "origin": {
+        "handoffEntry": "FEA-R06@v1 §2",
+        "leaf": "261130-FEA-L6"
+      },
+      "rationale": "Memoizes wheel priority ranking keyed strictly on immutable tuple[WheelArtifact, ...] while ignoring invalid wheel filenames.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "f3d5e50ad56c47028c065a33219490e6e93ab0db",
+        "content": "sha256:94e94f1877a29425ae3c7eae6b475b6608bf93a9fdcfc6561e0476ab79a4a85b",
+        "locator": {
+          "kind": "symbol",
+          "name": "_supported_platform_tags"
+        }
+      },
+      "id": "RLZ-JKMGER",
+      "invariant": "INV-9DNP9J",
+      "origin": {
+        "handoffEntry": "FEA-R06@v1 §2",
+        "leaf": "261130-FEA-L6"
+      },
+      "rationale": "Memoizes the priority mapping of packaging.tags.sys_tags() once per process so repeated grammar loads do not rescan ELF/glibc platform tags.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "f3d5e50ad56c47028c065a33219490e6e93ab0db",
         "content": "sha256:75ef5d48bd9e457ada60d10a7d127eb39cb64f595f919e2413a60a56cc3d8568",
         "locator": {
           "kind": "symbol",
@@ -54,15 +90,33 @@
       },
       "rationale": "Loads local compiled tree-sitter shared libraries via ctypes and PyCapsule, verifying ABI 13-15 compatibility and reporting machine-local provisioning requirements on absence.",
       "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "f3d5e50ad56c47028c065a33219490e6e93ab0db",
+        "content": "sha256:2d87860ce71e46234b14e8d46c1c82cc29620dcb54711c33612bd563bc63431a",
+        "locator": {
+          "kind": "symbol",
+          "name": "select_platform_wheel"
+        }
+      },
+      "id": "RLZ-ZSVV72",
+      "invariant": "INV-9DNP9J",
+      "origin": {
+        "handoffEntry": "FEA-R06@v1 §2",
+        "leaf": "261130-FEA-L6"
+      },
+      "rationale": "Delegates sequence inputs as immutable tuple[WheelArtifact, ...] to _select_platform_wheel_cached while preserving the public signature.",
+      "role": "enforcement"
     }
   ],
   "references": {
     "1": {
-      "note": "`resolve_language_cache_root` and `select_platform_wheel` resolve the external cache location (`AR_LANGUAGE_CACHE` or `${XDG_STATE_HOME:-~/.local/state}/agents-remember/grammars`) and match pinned wheels to the running platform tags.",
+      "note": "`resolve_language_cache_root` resolves the external cache location dynamically from `AR_LANGUAGE_CACHE` or `${XDG_STATE_HOME:-~/.local/state}/agents-remember/grammars`, while `select_platform_wheel` delegates to `@cache`-memoized `_select_platform_wheel_cached(tuple[WheelArtifact, ...])` and `_supported_platform_tags()` so `sys_tags()` runs at most once per process.",
       "targets": [
         {
           "anchor": {
-            "blob": "32df1de5d5f62dedd027b42ba665f93ab5a36bd6",
+            "blob": "f3d5e50ad56c47028c065a33219490e6e93ab0db",
             "content": "sha256:1e6a00d52262831ab4f2cf665da01cdbeef175aa4bdceae32a95df4276a1521b",
             "locator": {
               "kind": "symbol",
@@ -73,8 +127,30 @@
         },
         {
           "anchor": {
-            "blob": "32df1de5d5f62dedd027b42ba665f93ab5a36bd6",
-            "content": "sha256:543fff6ab9a1aa66bc8477849c5abd80326c22c9ce40500282dbf456d081ace1",
+            "blob": "f3d5e50ad56c47028c065a33219490e6e93ab0db",
+            "content": "sha256:94e94f1877a29425ae3c7eae6b475b6608bf93a9fdcfc6561e0476ab79a4a85b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_supported_platform_tags"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f3d5e50ad56c47028c065a33219490e6e93ab0db",
+            "content": "sha256:01a91b4ee4bb349fae7a42669eb0f6cb062189e45468b7420004ebf05ff0933e",
+            "locator": {
+              "kind": "symbol",
+              "name": "_select_platform_wheel_cached"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f3d5e50ad56c47028c065a33219490e6e93ab0db",
+            "content": "sha256:2d87860ce71e46234b14e8d46c1c82cc29620dcb54711c33612bd563bc63431a",
             "locator": {
               "kind": "symbol",
               "name": "select_platform_wheel"
@@ -89,7 +165,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "32df1de5d5f62dedd027b42ba665f93ab5a36bd6",
+            "blob": "f3d5e50ad56c47028c065a33219490e6e93ab0db",
             "content": "sha256:e57c76da962126bb57ae7ab3c22a655686252e727c1d112793d261d9cad531e2",
             "locator": {
               "kind": "symbol",
@@ -100,7 +176,7 @@
         },
         {
           "anchor": {
-            "blob": "32df1de5d5f62dedd027b42ba665f93ab5a36bd6",
+            "blob": "f3d5e50ad56c47028c065a33219490e6e93ab0db",
             "content": "sha256:65effee3f874e1191e411d1b4435c033236fdf432da91cd5d9c8fd9b6714af25",
             "locator": {
               "kind": "symbol",
@@ -116,7 +192,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "32df1de5d5f62dedd027b42ba665f93ab5a36bd6",
+            "blob": "f3d5e50ad56c47028c065a33219490e6e93ab0db",
             "content": "sha256:75ef5d48bd9e457ada60d10a7d127eb39cb64f595f919e2413a60a56cc3d8568",
             "locator": {
               "kind": "symbol",
@@ -127,7 +203,7 @@
         },
         {
           "anchor": {
-            "blob": "32df1de5d5f62dedd027b42ba665f93ab5a36bd6",
+            "blob": "f3d5e50ad56c47028c065a33219490e6e93ab0db",
             "content": "sha256:5cb148ac505318adbf51b60e8bab1334544a98a8e1c35dc4448faa37fc891edc",
             "locator": {
               "kind": "symbol",
@@ -143,7 +219,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "32df1de5d5f62dedd027b42ba665f93ab5a36bd6",
+            "blob": "f3d5e50ad56c47028c065a33219490e6e93ab0db",
             "content": "sha256:07cd5f8fdad35d0dd9a7eab35ffeaea39597a45c8a1c53e3725741dc86ceef05",
             "locator": {
               "kind": "symbol",
@@ -154,7 +230,7 @@
         },
         {
           "anchor": {
-            "blob": "32df1de5d5f62dedd027b42ba665f93ab5a36bd6",
+            "blob": "f3d5e50ad56c47028c065a33219490e6e93ab0db",
             "content": "sha256:7ca73c713f613f69d12451dd3ccec8c3b2040190208fa025074df7fa26185e7f",
             "locator": {
               "kind": "symbol",
@@ -165,7 +241,7 @@
         },
         {
           "anchor": {
-            "blob": "32df1de5d5f62dedd027b42ba665f93ab5a36bd6",
+            "blob": "f3d5e50ad56c47028c065a33219490e6e93ab0db",
             "content": "sha256:1db795245f7c0be4b5e131f8177d7c568615d0b0f674127ab8c1f699a9fefb3a",
             "locator": {
               "kind": "symbol",
@@ -181,7 +257,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "32df1de5d5f62dedd027b42ba665f93ab5a36bd6",
+            "blob": "f3d5e50ad56c47028c065a33219490e6e93ab0db",
             "content": "sha256:246747ff277108d31e84de15b8f4b65edc4144d0830ee6d1b4c1dff3201260c3",
             "locator": {
               "kind": "symbol",
@@ -192,7 +268,7 @@
         },
         {
           "anchor": {
-            "blob": "32df1de5d5f62dedd027b42ba665f93ab5a36bd6",
+            "blob": "f3d5e50ad56c47028c065a33219490e6e93ab0db",
             "content": "sha256:ee050cac2ba36a5dbe8174ea658d4d2ea7a5d048318a93fc5faa337795368a1f",
             "locator": {
               "kind": "symbol",
@@ -203,7 +279,7 @@
         },
         {
           "anchor": {
-            "blob": "32df1de5d5f62dedd027b42ba665f93ab5a36bd6",
+            "blob": "f3d5e50ad56c47028c065a33219490e6e93ab0db",
             "content": "sha256:1001cc0e389e192bf6d46cdf87024f15132042b2e32f9a9fdb77b3f13a37b3b1",
             "locator": {
               "kind": "symbol",

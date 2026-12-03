@@ -12,14 +12,14 @@
 
 ### Logic
 
-- `observe(sidecar, field, target, path, source)` classifies one anchor. An absent path is `stale:path-absent`. Located bytes equal to the recorded content with an equal blob are `current`; the same bytes with a moved blob are `stale:blob`, whose repair is the blob alone. Otherwise the shipped fixer's own `refreshed_anchor` decides: if it re-records the anchor, the state is `moved:range`; if it refuses, `_judged` names what is left for judgment.
-- `_judged` and `_judged_range` keep the judgment cases distinct: a whole-file anchor whose content changed, a locator the paired tree cannot resolve (`stale:unresolved`), changed content that still resolves, more than one identical same-length range (`stale:ambiguous`, up to five starts named), and a range with exactly one identical match whose blob already matches — the fixer refreshes no such anchor, so the census reports `stale:content` and says to re-record it from the source read.
+- `observe(sidecar, field, target, path, source)` classifies one anchor via a call-local `_ObservedFileCache`, `grammars.repository_language_set_scope(_repo_root_of(source))`, and `_observe_readable`. An absent path is `stale:path-absent`, and a `SourceFileUnavailableError` is `not-indexed`. Full `located(...)` and `actual_content == recorded_content` verification always runs even when `actual == recorded`: located bytes equal to the recorded content with an equal blob are `current`; the same bytes with a moved blob are `stale:blob`, whose repair is the blob alone. Otherwise `_refresh_resolved` (the shipped fixer's rule, reusing precomputed blob, lines, and definitions via `_ResolvedSource`) decides: if it re-records the anchor, the state is `moved:range`; if it refuses, `_judged` names what is left for judgment.
+- `_judged`, `_judged_range`, and `_range_matches` accept optional pre-split `lines` to avoid re-splitting while keeping the judgment cases distinct: a whole-file anchor whose content changed, a locator the paired tree cannot resolve (`stale:unresolved`), changed content that still resolves, more than one identical same-length range (`stale:ambiguous`, up to five starts named), and a range with exactly one identical match whose blob already matches — the fixer refreshes no such anchor, so the census reports `stale:content` and says to re-record it from the source read.
 - `AnchorObservation` carries the sidecar, field, kind, path, rendered locator, the recorded and actual blob and content, the state, the repair and the reason; `to_document` renders the row the census and the bounded answer carry.
 - `census(tree, source)` counts the observations into `states` and `repairs`, per-sidecar rows, per-source-route totals, and splits the affected sidecars into `documents` (repairable) and `judgmentDocuments`. `ok` holds only when no input is invalid and every observation is current; `debtCount` is the remainder of the denominator.
 - `_source_route` takes a target's first path segment as its route, so `routes` accounts every route's targets by state and reconciles to the denominator.
 - `_documents` and `_card_names` name the affected sidecars by their onboarding-relative card. A sidecar without a card cannot be named by a citation work order, which takes cards, so it is appended after the cards rather than dropped, and the curator chooses its route instead of assuming one.
 - `unreadable_sidecars` names onboarding `*.json` files the product parser cannot read as sidecars; `rejected_sidecars` names readable files the tree parser refused because their location contradicts their own declaration, compared by physical path so an accepted sidecar declaring that path cannot hide the refused one (L191-A3-02). Both are reported, and either one makes the census incomplete.
-- `observations_of` takes already-parsed sidecars, so a validator route parses the knowledge tree once instead of once per rule; it prefetches the distinct paths from the code tree before observing. `observations` parses the tree itself, through `_sidecars`, which keeps file and route sidecars only.
+- `observations_of` takes already-parsed sidecars, so a validator route parses the knowledge tree once instead of once per rule; it prefetches the distinct paths from the code tree once, enters `grammars.repository_language_set_scope(_repo_root_of(source))` and `extents.definition_scope()` once per traversal, and creates a strictly per-call local `_ObservedFileCache` that lazily caches per-path reads (preserving `SourceFileUnavailableError` and `None`), `git_blob_id`, `blob_lines`, and `extents.definitions` (only when `grammars.grammar_of(path)` is not `None`) with zero cross-call retention. `observations` parses the tree itself, through `_sidecars`, which keeps file and route sidecars only.
 - `_parse_tree` and `_parse_document` import the validator's parser lazily: the validator package imports this module's rule module, so a module-scope import of its submodules would be a cycle.
 - `census_for_memory` is the directory run: one converted memory directory against one code directory, through `knowledge_tree_from_directory` and `CodeDirectory`, with the memory path as the census's memory label.
 
@@ -47,20 +47,22 @@ None recorded.
 
 
 
+
 - The census schema tag and the rule id the validator registers. [2]
 - A locator is rendered as one comparable line for the three locator kinds. [3]
-- Every start whose same-length lines carry the recorded content. [4]
+- Every start whose same-length lines carry the recorded content, accepting optional pre-split `lines`. [4]
+- One anchor's state at one pair, and what closes it, decided through the shipped fixer's rule while always verifying located content even on a matching blob. [5]
 
-
-- One anchor's state at one pair, and what closes it, decided through the shipped fixer's function. Anchor: `observe` [5]
 
 
 
 - The observation record, its `current` test and the row projection. [6]
 - The judgment states the shipped repair rule refuses. [7]
 - A range's judgment: ambiguous, one identical match the fixer will not refresh, or no identical range. [8]
+
 - Every code or test target of one sidecar, with its `references.N.targets.I` field. [9]
-- Already-parsed sidecars are observed, and the distinct paths are prefetched once. [10]
+- `observations_of` prefetches distinct paths once, enters `repository_language_set_scope` and `extents.definition_scope()` once per traversal, and shares per-file read, blob, split-line, and definition caches strictly within that call via `_ObservedFileCache`. [10]
+
 - Only file and route sidecars are observed. [11]
 - The onboarding sidecars the product parser cannot read. [12]
 - The readable sidecars the tree parser refused for their location, compared by physical path. [13]
@@ -81,4 +83,4 @@ None recorded.
 
 A source read that raises `SourceFileUnavailableError` produces a `not-indexed` observation with the exact reason and no invented actual blob or content. A genuinely absent path remains `stale:path-absent`. Readable ignored or binary content still reaches ordinary content verification.
 
-- Unavailable source and an absent path have distinct observations. [28]
+- Unavailable source and an absent path have distinct observations (`not-indexed` vs `stale:path-absent`), preserved across all anchors sharing the path in `_ObservedFileCache`. [28]

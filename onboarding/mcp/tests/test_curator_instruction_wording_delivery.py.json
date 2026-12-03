@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "64355fed355055fd3553cae6847c4e1964d55719",
+        "blob": "5e7f4fcdc8bce04ee280ff9239ab6749ae5a59c2",
         "content": "sha256:2784247703adc1e43cba86b6ac1f4f9a4319aaf49d06b318f6c2465ae04c16ba",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,41 @@
     },
     {
       "anchor": {
-        "blob": "64355fed355055fd3553cae6847c4e1964d55719",
+        "blob": "5e7f4fcdc8bce04ee280ff9239ab6749ae5a59c2",
+        "content": "sha256:de97c6c1c8b5bf8b8b77af8f321440d8b13795f834fb8b4a6a0d085e10b1537f",
+        "locator": {
+          "kind": "symbol",
+          "name": "CuratorInstructionWordingDeliveryTests.test_curator_instructions_default_to_curation_bundle_within_ceilings"
+        }
+      },
+      "facet": "Asserts curator-brief.md, use.md, commands.md, and worklist.md lead Curator intake with view=curation_bundle (markdownReport/report, no markdownPath/jsonPath), preserve dependent(staleOnly=true), narrow impact to fallbacks, document CLI --bundle-dir/--no-persist, and hold commands.md <= 2,750 words.",
+      "id": "PRF-62QRSV",
+      "invariant": "INV-YSQJ5K",
+      "origin": {
+        "handoffEntry": "fea-r07-inv-ysqj5k",
+        "leaf": "261130-FEA-L7"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "5e7f4fcdc8bce04ee280ff9239ab6749ae5a59c2",
+        "content": "sha256:de97c6c1c8b5bf8b8b77af8f321440d8b13795f834fb8b4a6a0d085e10b1537f",
+        "locator": {
+          "kind": "symbol",
+          "name": "CuratorInstructionWordingDeliveryTests.test_curator_instructions_default_to_curation_bundle_within_ceilings"
+        }
+      },
+      "facet": "Asserts canonical roles/curator.md, operations/curation.md, and the compiled curator/curation capsule cue knowledge_read curation_bundle/search/records without impact/search/records and preserve batched recordIds (up to 25) within ceilings.",
+      "id": "PRF-G66B4F",
+      "invariant": "INV-4BJMGY",
+      "origin": {
+        "handoffEntry": "fea-r07-inv-4bjmgy",
+        "leaf": "261130-FEA-L7"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "5e7f4fcdc8bce04ee280ff9239ab6749ae5a59c2",
         "content": "sha256:856ee056a8c25c910e47eccc52712f698feb0a24edf428ab02c57ea1e06d0886",
         "locator": {
           "kind": "symbol",
@@ -37,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "64355fed355055fd3553cae6847c4e1964d55719",
+        "blob": "5e7f4fcdc8bce04ee280ff9239ab6749ae5a59c2",
         "content": "sha256:856ee056a8c25c910e47eccc52712f698feb0a24edf428ab02c57ea1e06d0886",
         "locator": {
           "kind": "symbol",
@@ -60,7 +94,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "64355fed355055fd3553cae6847c4e1964d55719",
+            "blob": "5e7f4fcdc8bce04ee280ff9239ab6749ae5a59c2",
             "content": "sha256:89722bf5c2571a258603dda9a9f229ea6c318771d732aa42c96d7a2698c1464a",
             "locator": {
               "kind": "symbol",
@@ -76,7 +110,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "64355fed355055fd3553cae6847c4e1964d55719",
+            "blob": "5e7f4fcdc8bce04ee280ff9239ab6749ae5a59c2",
             "content": "sha256:ad23eafda28ab2967b950e6c7d85a9d8f5cfb518d932b63e976cf6cdbdfc1367",
             "locator": {
               "kind": "symbol",
@@ -87,7 +121,7 @@
         },
         {
           "anchor": {
-            "blob": "64355fed355055fd3553cae6847c4e1964d55719",
+            "blob": "5e7f4fcdc8bce04ee280ff9239ab6749ae5a59c2",
             "content": "sha256:b8281d6c10abe49ebedc9ad4cb128f0b199fd774ea49d6314fe45639f5cf6cdf",
             "locator": {
               "kind": "symbol",
@@ -99,12 +133,12 @@
       ]
     },
     "3": {
-      "note": "`CuratorInstructionWordingDeliveryTests` pins the 8 failed scenario steps, Reviewer intake wait, refused-write ladder, manifest role descriptions/tools, and `knowledge-ingest` CLI admission.",
+      "note": "`CuratorInstructionWordingDeliveryTests` pins the 8 failed scenario steps, Reviewer intake wait, refused-write ladder, manifest role descriptions/tools, `knowledge-ingest` CLI admission, and Curator `curation_bundle` default plus restored `commands.md` `knowledge-worklist`/`runtime_install` wording within ceilings.",
       "targets": [
         {
           "anchor": {
-            "blob": "64355fed355055fd3553cae6847c4e1964d55719",
-            "content": "sha256:5121cd2348a7ee11d27ea592621e08cfb30b0f455fbb02fa303fb9713787a0db",
+            "blob": "5e7f4fcdc8bce04ee280ff9239ab6749ae5a59c2",
+            "content": "sha256:12a3e2bb79b11d1968afe0b6323e4d3eaa75b9c4b309aa0605906aba25ec551a",
             "locator": {
               "kind": "symbol",
               "name": "CuratorInstructionWordingDeliveryTests"
