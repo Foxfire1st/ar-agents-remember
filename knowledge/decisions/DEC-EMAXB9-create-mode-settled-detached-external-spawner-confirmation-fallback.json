@@ -1,0 +1,117 @@
+{
+  "admission": {
+    "criteria": [
+      "real_alternatives",
+      "constrains_future_work"
+    ],
+    "justification": "Developer ruling D1148 explicitly weighed the harness-agnostic create-only 1.0 s settled detached external fallback against keeping attached-only confirmation or adding a Hermes bypass / relaxing detached exclusion globally, constraining all future launch-confirmation and detached-record rules."
+  },
+  "alternatives": [
+    {
+      "option": "Option 1 (create-only, outside-roots, 1.0 s settled detached seat-server confirmation fallback): keep direct-harness checks first and attached external-spawner confirmation second; only when roots is non-empty, under is empty, attached matching is empty, and allow_detached_external is True (set solely by execute_confirmed_launch for mode=='create'), evaluate live detached matching records strictly outside harness roots (not _under_roots): refuse >=2 immediately with multiple-bound-servers, run check_record_ancestors_for_foreign_seat immediately (failing closed on foreign PASEO_AGENT_ID or unreadable same-UID ancestor), and wait for continuous persistence across DETACHED_SEAT_SETTLE_S (1.0 s) before confirming with ancestryChecked=false and ancestrySkippedReason=external-mcp-spawner-detached-seat.",
+      "reason": "On mode=create, agentId was freshly minted milliseconds ago, so an exact-1 live detached seat server outside harness roots carrying (agentId, requestId) proves the harness started our forwarder during tool discovery even after tearing it down; the 1.0 s settle window, create-only gate, and outside-roots exclusion preserve direct-harness BUG-L50 protection, open-held safety, and INV-BT54AJ without adding any Hermes-specific branch (DEC-VBM1RG).",
+      "status": "chosen"
+    },
+    {
+      "option": "Keep launch confirmation strictly attached-only for every harness, or add a Hermes-specific confirmation bypass / drop detached-record exclusion globally.",
+      "reason": "Keeping confirmation strictly attached-only breaks every Hermes v0.23.6 create launch with 5 s timeouts, a Hermes-specific branch violates DEC-VBM1RG (D1014), and dropping detached exclusion globally would allow direct harnesses or open-held seats to confirm prematurely on a seat server before their forwarder registers under harness roots.",
+      "reconsider_when": "Discovery-then-disconnect harnesses like Hermes keep their forwarder attached through session creation or expose verifiable per-seat daemon ancestry, OR live incidents show premature confirmation or cross-seat misbinding bypassing the 1.0 s settle window, foreign-ancestor guard, and server_info self-check.",
+      "status": "rejected"
+    }
+  ],
+  "consequences": [
+    "Discovery-then-disconnect external MCP spawners (such as Hermes v0.23.6) confirm create launches cleanly in one attempt after DETACHED_SEAT_SETTLE_S (1.0 s) with ancestryChecked=false and ancestrySkippedReason=external-mcp-spawner-detached-seat.",
+    "Direct-harness launches (antigravity-acp, codex, opencode, pi) and long-lived external forwarders still win immediately on their attached forwarder before 1.0 s elapses, keeping BUG-L50 direct-harness checks and foreign-binding refusals intact.",
+    "Legacy open-held re-confirmation, detached records under harness roots, roots==[], roots is None, and other-seat detached records stay strictly attached-only under INV-BT54AJ.",
+    "Launch receipts disclose external-mcp-spawner-detached-seat distinctly from external-mcp-spawner and proc-unavailable, while serve.py's 30 s idle TTL and forwarder.py's binding protocol remain unchanged (INV-S2G66K)."
+  ],
+  "context": "After 261112-BUG-L80 added harness-agnostic external-spawner confirmation for attached forwarders, Hermes v0.23.6 still failed create launches with binding-not-registered (5,004 ms) because gateway/session_local_mcp.py:213-217 runs bind_editor_mcp() inside with _borrowed(...) before hermes acp subscribes to the session and immediately disconnects the short-lived discovery forwarder ~2.3 s before createAgent returns, leaving only the freshly minted seat's detached seat server (serve.py, detached=true) live outside harness_root_pids until Turn 1 (issue row 818).",
+  "decider": "Developer D1148 (peer-verified by Peer Architect 9bec7b58), translated into BUG-R81@v1 by Lead Project Architect cb520b1d (2026-12-03).",
+  "id": "DEC-EMAXB9",
+  "links": [
+    {
+      "relation": "explains",
+      "target": "FAM-N6S3XT"
+    },
+    {
+      "relation": "constrains",
+      "target": "INV-BT54AJ"
+    },
+    {
+      "relation": "constrains",
+      "target": "INV-JV7S6Y"
+    },
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "content": "sha256:18b9441f7bc9bde50d702af7658140c385daa171709278b981e259bb4741979c",
+        "locator": {
+          "kind": "symbol",
+          "name": "_evaluate_external_spawner"
+        },
+        "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+      }
+    },
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "content": "sha256:a5b5753e3326af1b1a8b276eff725ec029ad8bc5c39bc04853e578383a51bf63",
+        "locator": {
+          "kind": "symbol",
+          "name": "_confirm_single_external"
+        },
+        "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+      }
+    },
+    {
+      "relation": "motivated_change_to",
+      "target": {
+        "id": "BUG-R81",
+        "packet": "requirements/BUG-R81-v1-external-spawner-detached-seat-confirmation.md",
+        "task": {
+          "path": "261112_bug-fixes-and-issue-tracking",
+          "repository": "agents-remember"
+        },
+        "version": "v1"
+      }
+    },
+    {
+      "alternative": 1,
+      "relation": "reconsider_on",
+      "target": {
+        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "content": "sha256:a5b5753e3326af1b1a8b276eff725ec029ad8bc5c39bc04853e578383a51bf63",
+        "locator": {
+          "kind": "symbol",
+          "name": "_confirm_single_external"
+        },
+        "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "path": "L81-curator-ingest.json"
+    },
+    "handoffEntry": "L81-dec-d1148-detached-external-fallback",
+    "leaf": "261112-BUG-L81",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-decision/v1",
+  "status": "active",
+  "supersedes": [],
+  "writer": {
+    "at": "2026-12-03T16:53:35+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L81",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "d7a4c902-3f68-4e94-9c57-120315280001",
+    "task": "261112-BUG"
+  }
+}

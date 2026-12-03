@@ -10427,15 +10427,40 @@
       ]
     },
     "1929": {
-      "note": "A launch confirms on the forwarder's attached record, and a detached seat-server record neither confirms nor refuses a seat.",
+      "note": "Under harness roots, `open-held`, empty roots, and without `/proc`, a launch confirms on the forwarder's attached record and detached records under roots or of other seats neither confirm nor refuse; in create mode with non-empty roots and no attached record, `TestDetachedExternalSpawnerConfirmation` proves exact-1 outside-roots detached confirmation after a 1.0 s settle window (`external-mcp-spawner-detached-seat`).",
       "targets": [
         {
           "anchor": {
-            "blob": "1266ae5dad18334fbf38258eaca6dc155cace9c5",
+            "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
             "content": "sha256:2ab2e47eb4bbcbc3e5629aa7f26cf9696e4444516a1075945ce70719137d70ed",
             "locator": {
               "kind": "symbol",
               "name": "test_under_roots_detached_records_neither_confirm_nor_count_against_the_seat"
+            },
+            "path": "mcp/tests/test_launch_seat_server_records.py"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+            "content": "sha256:3e356e4906489459c4cd1d4f920b2f2ac54ce7db9952575d1a6ab670a0041823",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestDetachedExternalSpawnerConfirmation"
+            },
+            "path": "mcp/tests/test_launch_seat_server_records.py"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+            "content": "sha256:640d23cb907cfa619f2c217fde073ff14f0735d5e11c0ccb140b719d293cdd39",
+            "locator": {
+              "end": 220,
+              "kind": "line_range",
+              "start": 138
             },
             "path": "mcp/tests/test_launch_seat_server_records.py"
           },

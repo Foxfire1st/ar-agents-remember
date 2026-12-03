@@ -68,7 +68,7 @@ The forwarder loads `place.py` (socket folder, name, lock and sweep), `wire.py` 
 - A forwarder that falls back execs the plain server in its own process, and that server's `run_server` writes the process's binding record. [28]
 - The launch definition runs this file by its path with `-I -S`, `--seat` and `--config`. [20]
 - The explainer seat's definition comes from the same builder with the explainer's agent id. [21]
-- The product's tool-server markers include this file, and launch confirmation rests only on records that are not detached. [22]
+- The product's tool-server markers include this file; launch confirmation requires attached records under harness roots, on `open-held`, without roots, and without `/proc`, falling back to a 1.0-second settled detached seat server outside roots only in create mode. [22]
 - The plain server's hidden options declare the fallback and record its reason. [23]
 - A test pins the standard-library imports, the five by-path files and the absence of `threading`. [24]
 - Tests pin that every step of a start and of a call's attempt ends at the one deadline. [25]

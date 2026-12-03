@@ -1184,7 +1184,7 @@
       ]
     },
     "22": {
-      "note": "The product's tool-server markers include this file, and launch confirmation rests only on records that are not detached.",
+      "note": "The product's tool-server markers include this file; launch confirmation requires attached records under harness roots, on `open-held`, without roots, and without `/proc`, falling back to a 1.0-second settled detached seat server outside roots only in create mode.",
       "targets": [
         {
           "anchor": {
@@ -1200,11 +1200,23 @@
         },
         {
           "anchor": {
-            "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
             "content": "sha256:8c10dd29f8eba070f2bcfa294de0e000f0d5f56e6196711d7ebb4ed1a37abdb0",
             "locator": {
               "kind": "symbol",
               "name": "_attached"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "content": "sha256:18b9441f7bc9bde50d702af7658140c385daa171709278b981e259bb4741979c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_evaluate_external_spawner"
             },
             "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
           },
