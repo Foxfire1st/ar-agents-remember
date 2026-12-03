@@ -1,0 +1,324 @@
+{
+  "attempt": 2,
+  "closed": true,
+  "leaf": "261130-FEA-L7",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-03T19:56:51+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261130-FEA-L7",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "7c4e1a90-5b2d-4f86-9a31-6e8b2c4d7503",
+      "task": "261130-FEA"
+    },
+    "reviewer": {
+      "at": "2026-12-03T19:56:51+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261130-FEA-L7",
+      "model": "gemini-4-neon-high",
+      "role": "reviewer",
+      "seat": "1d8f3a62-9b4c-4e15-a270-8c5e3b1d9042",
+      "task": "261130-FEA"
+    },
+    "round": 3,
+    "tree": "b38c4cac40c40a952d568e052e2d67fa5948cc68",
+    "verdictRef": "notes/reports/reviewer/1d8f3a62-9b4c-4e15-a270-8c5e3b1d9042/261130-FEA-L7-memory-review-verdict-round3.md"
+  },
+  "rows": [
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "5e7f4fcdc8bce04ee280ff9239ab6749ae5a59c2",
+            "content": "sha256:de97c6c1c8b5bf8b8b77af8f321440d8b13795f834fb8b4a6a0d085e10b1537f",
+            "locator": {
+              "kind": "symbol",
+              "name": "CuratorInstructionWordingDeliveryTests.test_curator_instructions_default_to_curation_bundle_within_ceilings"
+            },
+            "path": "mcp/tests/test_curator_instruction_wording_delivery.py"
+          },
+          "before": {
+            "blob": "e746d650f5929cefb74715d19a1da4ec41305532",
+            "content": "sha256:f6d4375fa6920f9ca049392e161a33a2824d7fa3b8a16d473fb77c650b04bd9e",
+            "locator": {
+              "kind": "symbol",
+              "name": "CuratorInstructionWordingDeliveryTests.test_curator_instructions_default_to_curation_bundle_within_ceilings"
+            },
+            "path": "mcp/tests/test_curator_instruction_wording_delivery.py"
+          },
+          "id": "PRF-G66B4F"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-1GZ5RP",
+      "items": [
+        "sha256:7a5cc0373fe7176c5a7375c5bfcf6f63eb917f603d91b41f211b35f4d7094d69"
+      ],
+      "reason": "Re-anchored proof PRF-G66B4F in test_curator_instruction_wording_delivery.py::CuratorInstructionWordingDeliveryTests.test_curator_instructions_default_to_curation_bundle_within_ceilings after D1151 Council F1 added regression assertions pinning restored commands.md knowledge-worklist and runtime_install clauses; Tier-1 role capsules and INV-4BJMGY meaning are unchanged.",
+      "revision": 3,
+      "subject": "INV-4BJMGY"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-1J6KN9",
+      "items": [
+        "sha256:02599480b9c9c00f0d089acad0662699bf0ceef2863a6b928ce81ff05aa09478"
+      ],
+      "reason": "Reviewed mcp/overview.md; regenerating the two packaged runtime skill copies under package_data/runtime/skills/l-01-agent-lifecycles/ (reference/knowledge/commands.md and capsule-budgets-current.json) changes no MCP package architecture or ownership prose.",
+      "sources": [
+        {
+          "blob": "2469bf55427e907a077f0174b86506fd8976a364",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+        },
+        {
+          "blob": "cba2fea99628874905b37bf887d19f9678bc0110",
+          "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/reference/knowledge/commands.md"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-27VBVM",
+      "items": [
+        "sha256:eaa84475644f8464896e95438ebbb086dc909d79ac5613d76ae4928804efc301"
+      ],
+      "reason": "Reviewed skills/l-01-agent-lifecycles/capsule-budgets-current.json.md; every cited capsule, template, and ceiling measurement remains accurate after commands.md grew from 2,686 to 2,705/2,750 words, and stale references [1], [2], [3], [4], [8], and [11] were re-anchored without changing Markdown prose.",
+      "sources": [
+        {
+          "blob": "2469bf55427e907a077f0174b86506fd8976a364",
+          "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-46F4QW",
+      "items": [
+        "sha256:e2f90a2489e248e6000525d9c0f262a4f2b2f4d97c762fa0c981dd22296b307f"
+      ],
+      "reason": "Updated Code Commentary and re-authored references [2], [3], and [7] (plus refreshed stale-blob references [1], [4], [5], and [6]) to reflect restored D1151 Council F1 knowledge-worklist (B/C, K_B/K_C, captured objects/cache, --contract worklist persistence unless --no-persist) and runtime_install (optional host-step provisioning and deferred needed restarts) clauses.",
+      "sources": [
+        {
+          "blob": "cba2fea99628874905b37bf887d19f9678bc0110",
+          "path": "skills/l-01-agent-lifecycles/reference/knowledge/commands.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/reference/knowledge/commands.md"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-85SFPM",
+      "items": [
+        "sha256:e76dda330738b5e1b6951f1b2e99c4eda21d4935604f17554e9121c05dc4abdb"
+      ],
+      "reason": "Reviewed mcp/tests/overview.md; adding four F1 assertion tuples inside existing test_curator_instruction_wording_delivery.py::test_curator_instructions_default_to_curation_bundle_within_ceilings changes no suite-level layout or lane catalog ownership.",
+      "sources": [
+        {
+          "blob": "5e7f4fcdc8bce04ee280ff9239ab6749ae5a59c2",
+          "path": "mcp/tests/test_curator_instruction_wording_delivery.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "2469bf55427e907a077f0174b86506fd8976a364",
+            "content": "sha256:e998e3ffaea88575e0cf23a24906cb1565ec26d48b32c37e4e9c8e6db956e695",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "before": {
+            "blob": "9987f5301a31a8e672bed2ff071fdd6063a857fe",
+            "content": "sha256:7315453720faf222b49437f71c3181aee0f189e60ba4cb5f6753707a414e25f7",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "id": "RLZ-9J6CEC"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-8SWB6N",
+      "items": [
+        "sha256:148083849b823657325517ac8defe5503f6ea47e657d20fa94baeb44db0d6e3e"
+      ],
+      "reason": "scripts/renew-instructions.py regenerated the packaged runtime copy of capsule-budgets-current.json byte-for-byte from skills/l-01-agent-lifecycles/capsule-budgets-current.json via the single renewal entry point; re-anchored RLZ-9J6CEC with unchanged meaning.",
+      "revision": 1,
+      "subject": "INV-EHJV8E"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-DE37GN",
+      "items": [
+        "sha256:f8e9a2c28dffb0116778c2945aea49a9bfbff437e17d7e495f968663f212952a"
+      ],
+      "reason": "Restores D1151 Council F1 modal precision ('the host step can provision configured runtime/plugin assets and defers needed restarts') on the runtime_install row of skills/l-01-agent-lifecycles/reference/knowledge/commands.md (line 80) while holding commands.md at 2,705/2,750 words; introduces no new repository invariant (existing runtime_install behavior invariants INV-WK67MP, INV-GAZREV, INV-FM3V0M, INV-EQH5X6 remain anchored in product code and tests).",
+      "subject": "hunk:sha256:f8e9a2c28dffb0116778c2945aea49a9bfbff437e17d7e495f968663f212952a"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "2469bf55427e907a077f0174b86506fd8976a364",
+            "content": "sha256:e998e3ffaea88575e0cf23a24906cb1565ec26d48b32c37e4e9c8e6db956e695",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "before": {
+            "blob": "9987f5301a31a8e672bed2ff071fdd6063a857fe",
+            "content": "sha256:7315453720faf222b49437f71c3181aee0f189e60ba4cb5f6753707a414e25f7",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "id": "RLZ-RHRQZQ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-DJN3XF",
+      "items": [
+        "sha256:9f922814843b4e384dcf572883e4902b6cef9725f6d8a88b4dd4ba0d2ad73c47"
+      ],
+      "reason": "scripts/renew-instructions.py regenerated capsule-budgets-current.json measurements and source SHA-256 for reference/knowledge/commands.md (2,686 -> 2,705 words) without modifying authored COMPILED_CAPSULE_TOKEN_CEILINGS in wire_budget.py; re-anchored RLZ-RHRQZQ with unchanged meaning.",
+      "revision": 3,
+      "subject": "INV-4HZG3V"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "5e7f4fcdc8bce04ee280ff9239ab6749ae5a59c2",
+            "content": "sha256:de97c6c1c8b5bf8b8b77af8f321440d8b13795f834fb8b4a6a0d085e10b1537f",
+            "locator": {
+              "kind": "symbol",
+              "name": "CuratorInstructionWordingDeliveryTests.test_curator_instructions_default_to_curation_bundle_within_ceilings"
+            },
+            "path": "mcp/tests/test_curator_instruction_wording_delivery.py"
+          },
+          "before": {
+            "blob": "e746d650f5929cefb74715d19a1da4ec41305532",
+            "content": "sha256:f6d4375fa6920f9ca049392e161a33a2824d7fa3b8a16d473fb77c650b04bd9e",
+            "locator": {
+              "kind": "symbol",
+              "name": "CuratorInstructionWordingDeliveryTests.test_curator_instructions_default_to_curation_bundle_within_ceilings"
+            },
+            "path": "mcp/tests/test_curator_instruction_wording_delivery.py"
+          },
+          "id": "PRF-62QRSV"
+        },
+        {
+          "after": {
+            "blob": "cba2fea99628874905b37bf887d19f9678bc0110",
+            "content": "sha256:9526846b129e509c6ad5afe839cd6958acbee30140f77fa9b933b4b9d120ada2",
+            "locator": {
+              "end": 34,
+              "kind": "line_range",
+              "start": 34
+            },
+            "path": "skills/l-01-agent-lifecycles/reference/knowledge/commands.md"
+          },
+          "before": {
+            "blob": "4f3988964ee1ae2d4a8f808df5ef96bbf8f535e5",
+            "content": "sha256:aecfeacb36689c40fce09872ae7679fd46155899b7447b419ab360dee1721d12",
+            "locator": {
+              "end": 34,
+              "kind": "line_range",
+              "start": 34
+            },
+            "path": "skills/l-01-agent-lifecycles/reference/knowledge/commands.md"
+          },
+          "id": "RLZ-KGM34V"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-FCJ9T1",
+      "items": [
+        "sha256:951a4755d8a14be62bb52532215098f19fb05054fb2855cec96e696488e7c571"
+      ],
+      "reason": "Restored D1151 Council F1 factual clauses on skills/l-01-agent-lifecycles/reference/knowledge/commands.md:34 (B/C, K_B/K_C, captured objects/cache, and --contract default persistence unless --no-persist) while holding commands.md at 2,705/2,750 words and pinning those clauses in PRF-62QRSV; re-anchored RLZ-KGM34V (with refreshed rationale) and PRF-62QRSV with INV-YSQJ5K meaning unchanged.",
+      "revision": 4,
+      "subject": "INV-YSQJ5K"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-JB0GFN",
+      "items": [
+        "sha256:3922018725d0d8f13348e4152b4b2eb8313fdc6e9f2b653559823d914cfcad8a"
+      ],
+      "reason": "Reviewed skills/l-01-agent-lifecycles/overview.md; restoring two factual clauses in reference/knowledge/commands.md and regenerating capsule-budgets-current.json measurements changes no area-level responsibility, workflow, or ceiling prose.",
+      "sources": [
+        {
+          "blob": "2469bf55427e907a077f0174b86506fd8976a364",
+          "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+        },
+        {
+          "blob": "cba2fea99628874905b37bf887d19f9678bc0110",
+          "path": "skills/l-01-agent-lifecycles/reference/knowledge/commands.md"
+        }
+      ],
+      "subject": "onboarding:skills/l-01-agent-lifecycles/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "2469bf55427e907a077f0174b86506fd8976a364",
+            "content": "sha256:e998e3ffaea88575e0cf23a24906cb1565ec26d48b32c37e4e9c8e6db956e695",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "before": {
+            "blob": "9987f5301a31a8e672bed2ff071fdd6063a857fe",
+            "content": "sha256:7315453720faf222b49437f71c3181aee0f189e60ba4cb5f6753707a414e25f7",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "skills/l-01-agent-lifecycles/capsule-budgets-current.json"
+          },
+          "id": "RLZ-9FX5WR"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-MSNB3X",
+      "items": [
+        "sha256:d93b8c93a6c520498cfaf2180898bdb6b676b7a739dad441f8c4035d1580c58a"
+      ],
+      "reason": "capsule-budgets-current.json holds fresh regenerated measurements and source identities under existing COMPILED_CAPSULE_TOKEN_CEILINGS (commands.md 2,705/2,750 words) with historical registries untouched; re-anchored RLZ-9FX5WR with unchanged meaning.",
+      "revision": 7,
+      "subject": "INV-Y6GVZ7"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-PQEN9P",
+      "items": [
+        "sha256:ef8b5774b6e4a7ed77e5bae419e07c016514faa052b7162ecfe626b1fe97c2a1"
+      ],
+      "reason": "Updated Code Commentary and re-authored reference [3] (plus refreshed stale-blob references [1] and [2]) to cover the D1151 Council F1 regression assertions pinning restored commands.md knowledge-worklist and runtime_install clauses inside test_curator_instructions_default_to_curation_bundle_within_ceilings.",
+      "sources": [
+        {
+          "blob": "5e7f4fcdc8bce04ee280ff9239ab6749ae5a59c2",
+          "path": "mcp/tests/test_curator_instruction_wording_delivery.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_curator_instruction_wording_delivery.py"
+    }
+  ],
+  "schema": "ar-history/v1"
+}

@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "4f3988964ee1ae2d4a8f808df5ef96bbf8f535e5",
+        "blob": "cba2fea99628874905b37bf887d19f9678bc0110",
         "content": "sha256:76cff30584bfa738d4420a7990db3973b6b6396afec98358cd09c4ad38ed1510",
         "locator": {
           "end": 79,
@@ -22,7 +22,7 @@
     },
     {
       "anchor": {
-        "blob": "4f3988964ee1ae2d4a8f808df5ef96bbf8f535e5",
+        "blob": "cba2fea99628874905b37bf887d19f9678bc0110",
         "content": "sha256:bb44bf43a448c2aa01568d1fcfba52052aeaa0d64c23517434e0c2ace4dfea2d",
         "locator": {
           "end": 36,
@@ -41,7 +41,7 @@
     },
     {
       "anchor": {
-        "blob": "4f3988964ee1ae2d4a8f808df5ef96bbf8f535e5",
+        "blob": "cba2fea99628874905b37bf887d19f9678bc0110",
         "content": "sha256:2545f4afd1342b36e468538939400a02c0aeef5e5be04014fecd045af0c38c03",
         "locator": {
           "end": 17,
@@ -60,7 +60,7 @@
     },
     {
       "anchor": {
-        "blob": "4f3988964ee1ae2d4a8f808df5ef96bbf8f535e5",
+        "blob": "cba2fea99628874905b37bf887d19f9678bc0110",
         "content": "sha256:3588289e4f62a9f22d76c4fb72ba738526f8e6616745d0fef25808c7c438075a",
         "locator": {
           "end": 81,
@@ -79,8 +79,8 @@
     },
     {
       "anchor": {
-        "blob": "4f3988964ee1ae2d4a8f808df5ef96bbf8f535e5",
-        "content": "sha256:aecfeacb36689c40fce09872ae7679fd46155899b7447b419ab360dee1721d12",
+        "blob": "cba2fea99628874905b37bf887d19f9678bc0110",
+        "content": "sha256:9526846b129e509c6ad5afe839cd6958acbee30140f77fa9b933b4b9d120ada2",
         "locator": {
           "end": 34,
           "kind": "line_range",
@@ -93,12 +93,12 @@
         "handoffEntry": "fea-r07-inv-ysqj5k",
         "leaf": "261130-FEA-L7"
       },
-      "rationale": "Documents public CLI knowledge-worklist --no-persist and --bundle-dir <dir> writing fixed curation-bundle.{json,md} without persisting the worklist or caching.",
+      "rationale": "Documents public CLI knowledge-worklist over a contract or base/candidate code trees (B/C) and paired memory trees (K_B/K_C), noting captured objects/cache writes, --contract worklist persistence unless --no-persist is set, and --bundle-dir <dir> writing fixed curation-bundle.{json,md} (implying --no-persist, no cache).",
       "role": "primary-authority"
     },
     {
       "anchor": {
-        "blob": "4f3988964ee1ae2d4a8f808df5ef96bbf8f535e5",
+        "blob": "cba2fea99628874905b37bf887d19f9678bc0110",
         "content": "sha256:01672c4036312597b72549075720e9e652d243209b4885fe2c215c098ead9334",
         "locator": {
           "end": 65,
@@ -117,7 +117,7 @@
     },
     {
       "anchor": {
-        "blob": "4f3988964ee1ae2d4a8f808df5ef96bbf8f535e5",
+        "blob": "cba2fea99628874905b37bf887d19f9678bc0110",
         "content": "sha256:76cff30584bfa738d4420a7990db3973b6b6396afec98358cd09c4ad38ed1510",
         "locator": {
           "end": 79,
@@ -141,7 +141,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4f3988964ee1ae2d4a8f808df5ef96bbf8f535e5",
+            "blob": "cba2fea99628874905b37bf887d19f9678bc0110",
             "content": "sha256:d05f6d65122c2249237e5fc674daae70b3c4f338dff54402944185304925982f",
             "locator": {
               "end": 17,
@@ -154,12 +154,12 @@
       ]
     },
     "2": {
-      "note": "The public CLI tables give each subcommand's effect, caller and example (including `knowledge-worklist --bundle-dir`/`--no-persist`, `memory-briefs`, and `provider-limits`), and name the internal dispatcher branch.\n\nAnchor: `agents-remember-mcp`",
+      "note": "The public CLI tables give each subcommand's effect, caller and example (including `knowledge-worklist` over `B`/`C` and `K_B`/`K_C`, captured objects/cache, `--contract` persistence unless `--no-persist`, `--bundle-dir` fixed `curation-bundle.{json,md}`, `memory-briefs`, and `provider-limits`), and name the internal dispatcher branch.\n\nAnchor: `agents-remember-mcp`",
       "targets": [
         {
           "anchor": {
-            "blob": "4f3988964ee1ae2d4a8f808df5ef96bbf8f535e5",
-            "content": "sha256:1ff8b6ed5c1e58593d99f83b3f31dc0e812de717ee7712f5f718801a0717e7f6",
+            "blob": "cba2fea99628874905b37bf887d19f9678bc0110",
+            "content": "sha256:7163fc2eb1da6d8be67a257b15b8bc2f452fbb2f83943b79ba41687a6b36fd69",
             "locator": {
               "end": 56,
               "kind": "line_range",
@@ -171,12 +171,12 @@
       ]
     },
     "3": {
-      "note": "The knowledge and workflow tool tables keep write effects, previews and role gates, documenting `knowledge_read` `curation_bundle` (`markdownReport`/`report`) for Curator leaf intake.",
+      "note": "The knowledge and workflow tool tables keep write effects, previews and role gates, documenting `knowledge_read` `curation_bundle` (`markdownReport`/`report`) for Curator leaf intake and `runtime_install` optional host-step provisioning with deferred needed restarts.",
       "targets": [
         {
           "anchor": {
-            "blob": "4f3988964ee1ae2d4a8f808df5ef96bbf8f535e5",
-            "content": "sha256:e106c410db4036ec9e4cd6831a87754d0227a1c40ba58cfaf4e731069bd6c265",
+            "blob": "cba2fea99628874905b37bf887d19f9678bc0110",
+            "content": "sha256:28d38c0b79a2a720766f7819379722d942ac22eb61b5af2d6f620e66a88b27f1",
             "locator": {
               "end": 93,
               "kind": "line_range",
@@ -192,7 +192,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4f3988964ee1ae2d4a8f808df5ef96bbf8f535e5",
+            "blob": "cba2fea99628874905b37bf887d19f9678bc0110",
             "content": "sha256:e8bb51b4344bd4907dee10a451655eb5bcd517153e4323d3f606650da2e4111b",
             "locator": {
               "end": 99,
@@ -209,7 +209,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4f3988964ee1ae2d4a8f808df5ef96bbf8f535e5",
+            "blob": "cba2fea99628874905b37bf887d19f9678bc0110",
             "content": "sha256:bb266f36b658e27a3101d6972d80a5fc056074f7f35d7729e4bdf8f698552b30",
             "locator": {
               "end": 128,
@@ -226,7 +226,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4f3988964ee1ae2d4a8f808df5ef96bbf8f535e5",
+            "blob": "cba2fea99628874905b37bf887d19f9678bc0110",
             "content": "sha256:2e3205e5c7c758ecb4aaae3e66cbbe544da52cfece19a57cbc6d73224f3cf892",
             "locator": {
               "end": 136,
@@ -243,8 +243,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4f3988964ee1ae2d4a8f808df5ef96bbf8f535e5",
-            "content": "sha256:06b20d3d6568e7ccf4bbfc95c826e3de2e26a1c1296fd082cb8e1fae73ebfecb",
+            "blob": "cba2fea99628874905b37bf887d19f9678bc0110",
+            "content": "sha256:735b05995fabeb8650902be7d868a43271d246213ceea537e8f6f0ea915dc93c",
             "locator": {
               "kind": "file"
             }
