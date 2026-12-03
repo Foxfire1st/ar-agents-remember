@@ -1,0 +1,1310 @@
+{
+  "closed": true,
+  "leaf": "261112-BUG-L82",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-04T00:25:08+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261112-BUG-L82",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "a6e9d634-7c01-4b27-9f80-120322540001",
+      "task": "261112-BUG"
+    },
+    "reviewer": {
+      "at": "2026-12-04T00:25:08+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261112-BUG-L82",
+      "model": "gemini-4-neon-high",
+      "role": "reviewer",
+      "seat": "f4d8c523-6b90-4a16-8e79-120322440001",
+      "task": "261112-BUG"
+    },
+    "round": 1,
+    "tree": "3cc43cdfe684e692cfbc7aa60935b4fda7ca1ddb",
+    "verdictRef": "notes/reports/reviewer/f4d8c523-6b90-4a16-8e79-120322440001/role-launch/261112-BUG-L82-memory-review-verdict-round-1.md"
+  },
+  "rows": [
+    {
+      "disposition": "updated",
+      "id": "ROW-03CD6Y",
+      "items": [
+        "sha256:85757d685d6d5b0b2205a09a72baa18916e983cbbb016ee6c8689b1313e47eb8"
+      ],
+      "reason": "Updated seat-identity suite summary in Purpose to document capability-protected same-UID ancestor skip/refusal and skippedAncestors receipt disclosure tests.",
+      "sources": [
+        {
+          "blob": "67f32db60a6a34871a7f2822cb75efc02c95d851",
+          "path": "mcp/tests/test_launch_identity_confirmation.py"
+        },
+        {
+          "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
+          "path": "mcp/tests/test_launch_seat_server_records.py"
+        },
+        {
+          "blob": "3f50e8e65160d9586877c5e1fe8b3b2a838b97a0",
+          "path": "mcp/tests/test_server_bindings.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "e4a5acbd39e664592ed32ce48aaa8d81ffa37119",
+            "content": "sha256:b13ec3df406d73076754f28227f623881f849a02336367e43a6c590f064d893a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/roles.md"
+          },
+          "before": {
+            "blob": "bb1073ec2c84b85f930e0f754bd6a0d87da2179d",
+            "content": "sha256:016675582ddcd0dc10d4cc590a4c1f310091eff353840598fe83b698c7e9f991",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/roles.md"
+          },
+          "id": "RLZ-25YEF1"
+        },
+        {
+          "after": {
+            "blob": "246a4af2ced1abbfc718cf502510b494caf0b008",
+            "content": "sha256:3f33ed76b6708f66d7cdce84fce0515e777552b8ba4fd8f0a15ca185bd6e136a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "before": {
+            "blob": "9e9f67987cd6833051c4f29de1882b894d90269f",
+            "content": "sha256:61fd4b1281c2d342639233185d52b5c0027c7aa2d22e93de242f2adca930a572",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "id": "RLZ-C1M5FZ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-216R8J",
+      "items": [
+        "sha256:2fafb08ab733a3372157408e2718fec9d18e3604ed781350c829ea1d3496afb0"
+      ],
+      "reason": "docs/roles.md and docs/reference/mcp-tools.md updated external-spawner ancestor skipping prose without altering the 9-role, 10-operation, or consolidation surface declarations; re-anchored whole-file RLZ-25YEF1 and RLZ-C1M5FZ.",
+      "revision": 1,
+      "subject": "INV-3ZXAD9"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-2V765P",
+      "items": [
+        "sha256:1cf25ab262406205ea5ffecf1ad820e8d92d1e03c4894201d182f7a99950c5b9"
+      ],
+      "reason": "Updated card Purpose, Code Commentary, and Evidence [10] to document CAPABILITY_PROTECTED_SKIP_REASON, AncestorBindingCheck.skipped_ancestors, strict-hex CapPrm/CapEff parsing, post-status process_start re-check, and fail-closed refusals.",
+      "sources": [
+        {
+          "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
+          "path": "mcp/src/agents_remember/serving/server_bindings.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/serving/server_bindings.py"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R82",
+          "packet": "requirements/BUG-R82-v1-capability-protected-ancestor-launch-confirmation.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-5QAGVD",
+      "items": [],
+      "reason": "Audited mcp/README.md (lines 1-126) at candidate tree d4f8ac0eaff3 against updated stands_on target docs/reference/mcp-tools.md; no MCP tools were added, removed, or renamed and all commands, install steps, and 44+4 tool roster entries remain accurate.",
+      "revision": 46,
+      "subject": "DPD-Q4APMS"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R82",
+          "packet": "requirements/BUG-R82-v1-capability-protected-ancestor-launch-confirmation.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-60JW6C",
+      "items": [],
+      "reason": "Added Developer ruling D1156 (BUG-R82@v1) consequence documenting capability-protected same-UID ancestor skipping and skippedAncestors disclosure across external-spawner confirmation, and re-anchored check_record_ancestors_for_foreign_seat at candidate tree d4f8ac0eaff3.",
+      "revision": 3,
+      "subject": "DEC-FC437Q"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-6ASMPH",
+      "items": [
+        "sha256:4fb99b6c57228b51215a6df9f6e9a6894894ef0e9cced25e25908c54ff640773",
+        "sha256:7a9adab802453db422323232081df44d95d67064ca84a520f9e50c7ce578e572",
+        "sha256:88c2489efdf925ce605c072c7c0db8a6dabbc13310802057ed9cd39035552b38",
+        "sha256:f910ed4942ce6d48d1a5b55edb319c01f2022d0560813671c88e7c623d248587"
+      ],
+      "reason": "Updated card Code Commentary and Evidence [9] to document TestCapabilityProtectedAncestors (attached and detached confirmation across deeper and direct-parent capability-protected ancestors, fail-closed refusals, and foreign neighbors).",
+      "sources": [
+        {
+          "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
+          "path": "mcp/tests/test_launch_seat_server_records.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_launch_seat_server_records.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "bf44e51bd85a2ec280ae59036e62c87d64d19263",
+            "content": "sha256:a88053bb00e868fad2aa3f2f32b7d46491317cff6e824d5fe13cf170ac173c34",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/runtime-layout.md"
+          },
+          "before": {
+            "blob": "aefff7528735bd0d5ea1f57a1d11c2536817e79e",
+            "content": "sha256:10d97195a55df836f22862a20ed83d9333b575419405f1a3db88203f3e12253e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/runtime-layout.md"
+          },
+          "id": "RLZ-6K9201"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-6B1TB0",
+      "items": [
+        "sha256:a6ae58b2f2bec5f25aef89d9749c33c077c66249e8800dc99cde5a866c5a752b"
+      ],
+      "reason": "docs/reference/runtime-layout.md updated ### Server binding records without altering the ~/.local/state/agents-remember/grammars (AR_LANGUAGE_CACHE) entry at line 232; re-anchored whole-file RLZ-6K9201.",
+      "revision": 1,
+      "subject": "INV-0H5MHX"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-2KVT5S",
+          "revision": 1
+        },
+        {
+          "id": "INV-2PVK9H",
+          "revision": 1
+        },
+        {
+          "id": "INV-41J2Q6",
+          "revision": 1
+        },
+        {
+          "id": "INV-6ZZXV3",
+          "revision": 2
+        },
+        {
+          "id": "INV-795NRN",
+          "revision": 2
+        },
+        {
+          "id": "INV-ESZKHN",
+          "revision": 1
+        },
+        {
+          "id": "INV-JDZG62",
+          "revision": 1
+        },
+        {
+          "id": "INV-KM9V3K",
+          "revision": 1
+        },
+        {
+          "id": "INV-SDEXYK",
+          "revision": 1
+        },
+        {
+          "id": "INV-VEGPXX",
+          "revision": 1
+        },
+        {
+          "id": "INV-XN49FH",
+          "revision": 1
+        },
+        {
+          "id": "INV-YEQENJ",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-AS4YM0",
+      "items": [
+        "sha256:ed0d776840c4b8f2629d92eb69ca318cc1f3354b465b09e8f8562ce94040d0e3"
+      ],
+      "reason": "Examined all 12 members after re-anchoring INV-6ZZXV3 (RLZ-7YMNE5, RLZ-AHFJXT); no provider-limit suppression, recheck, or early-release behavior changed, so the family guarantee and routes remain unchanged.",
+      "revision": 2,
+      "subject": "FAM-FD58VB"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
+            "content": "sha256:760f9b92780e0ecb60d61528dd1dc01749e0e832200fafb8fc6be7f591ec4800",
+            "locator": {
+              "kind": "symbol",
+              "name": "_evaluate_without_roots"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "before": {
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "content": "sha256:aad2df3e5a4dfeb60a75655624e2bd989611230e17316fe6b9de6954d23fbd73",
+            "locator": {
+              "kind": "symbol",
+              "name": "_evaluate_without_roots"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "id": "RLZ-G65852"
+        },
+        {
+          "after": {
+            "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
+            "content": "sha256:5a567756a9879ccaf50a0d4c2b6c649e326b59a0e4ed8ea3968e7fbf63522aa0",
+            "locator": {
+              "kind": "symbol",
+              "name": "_evaluate_under_roots"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "before": {
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "content": "sha256:55e717bef3c2ebfb74a8e17c44a7109fa776ef2d58cf80e3fac7dd120d63b310",
+            "locator": {
+              "kind": "symbol",
+              "name": "_evaluate_under_roots"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "id": "RLZ-TNCXZV"
+        },
+        {
+          "after": {
+            "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
+            "content": "sha256:4419dffecf7afc2a78f7e8d76e2f4e796ff0f0391494ca4a8e739d09a260d07e",
+            "locator": {
+              "kind": "symbol",
+              "name": "_evaluate_snapshot"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "before": {
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "content": "sha256:95244fea5a4a78fba942d165a3e645d3765d2540b5a851d0c3e397de4e7bd469",
+            "locator": {
+              "kind": "symbol",
+              "name": "_evaluate_snapshot"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "id": "RLZ-XVCP23"
+        },
+        {
+          "after": {
+            "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
+            "content": "sha256:646120c182c8527dc6ed040b68044431117ab4f04e60d9e9ecdea9cab33365e5",
+            "locator": {
+              "kind": "symbol",
+              "name": "_confirm_single_external"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "before": {
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "content": "sha256:a5b5753e3326af1b1a8b276eff725ec029ad8bc5c39bc04853e578383a51bf63",
+            "locator": {
+              "kind": "symbol",
+              "name": "_confirm_single_external"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "id": "RLZ-ZS6QZE"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-D3KZA1",
+      "items": [
+        "sha256:2f103586d17817f9c22a7bdfd7114e34152eaa5845b39621e5dd8277c7866963"
+      ],
+      "reason": "Detached seat-record exclusions and create-mode 1.0 s outside-roots settle rules are unchanged; _confirm_single_external, _evaluate_under_roots, _evaluate_without_roots, and _evaluate_snapshot changed only to plumb skipped_ancestors and drop the redundant ancestry_checked parameter on _confirmed. Re-anchored all 4 touched realizations.",
+      "revision": 2,
+      "subject": "INV-BT54AJ"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R82",
+          "packet": "requirements/BUG-R82-v1-capability-protected-ancestor-launch-confirmation.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-DHC9CB",
+      "items": [],
+      "reason": "Added Developer ruling D1156 (BUG-R82@v1) consequence documenting capability-protected same-UID ancestor skipping (including direct parentPid user subreapers on detached seat servers) and skippedAncestors disclosure, and re-anchored _confirm_single_external after confirming rejected alternative 1 remains rejected.",
+      "revision": 2,
+      "subject": "DEC-EMAXB9"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R82",
+          "packet": "requirements/BUG-R82-v1-capability-protected-ancestor-launch-confirmation.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-HEVRJW",
+      "items": [
+        "sha256:86fb7504d8293d46bdf0c0789316cfba2c622cfa688eea1b65b298c4a8802039"
+      ],
+      "reason": "Confirmed docs/reference/mcp-tools.md at candidate tree d4f8ac0eaff3 after documenting capability-protected same-UID ancestor skipping and bindingConfirmation.skippedAncestors disclosure in ### The answer of a start with 0 check-public-docs findings.",
+      "revision": 49,
+      "subject": "DPD-X6G7K3"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-HN49R6",
+      "items": [
+        "sha256:4baabc9413aae30cf385aba6361fd306e8b08dba3b568dfd671a332672f97a23"
+      ],
+      "reason": "Delete-only hunk removing the redundant explicit ancestry_checked keyword argument on _confirmed in role_launch_confirmation.py because ancestry_checked is now derived directly from skipped_reason is None.",
+      "subject": "hunk:sha256:4baabc9413aae30cf385aba6361fd306e8b08dba3b568dfd671a332672f97a23"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-JZD2BP",
+      "items": [
+        "sha256:181937fe00d721c1e358fe6675c9b4f0f1ad9b1ed2121180d8bc1f852b628ab6"
+      ],
+      "reason": "Updated server_bindings summary in Running Processes And Build Currentness to document capability-protected same-UID ancestor skipping into skipped_ancestors while keeping all other unreadable same-UID ancestors and foreign PASEO_AGENT_ID fail-closed.",
+      "sources": [
+        {
+          "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
+          "path": "mcp/src/agents_remember/serving/server_bindings.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/serving/overview"
+    },
+    {
+      "disposition": "still_rejected",
+      "id": "ROW-KCHX05",
+      "items": [
+        "sha256:e9bc8684e0210ceae556eae47a86928f9823d1df13544f6b9c3d28bb7f40bc0f"
+      ],
+      "reason": "Rejected alternative 1 (keeping launch confirmation strictly attached-only or adding a Hermes-specific bypass / dropping detached exclusion globally) remains rejected: _confirm_single_external changed only to forward skipped_ancestors from the host-neutral capability-protected same-UID ancestor check (D1156 / BUG-R82@v1), preserving the create-only outside-roots 1.0 s settled detached fallback, INV-BT54AJ, and DEC-VBM1RG.",
+      "subject": "reconsider:DEC-EMAXB9#1"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "246a4af2ced1abbfc718cf502510b494caf0b008",
+            "content": "sha256:3f33ed76b6708f66d7cdce84fce0515e777552b8ba4fd8f0a15ca185bd6e136a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "before": {
+            "blob": "9e9f67987cd6833051c4f29de1882b894d90269f",
+            "content": "sha256:61fd4b1281c2d342639233185d52b5c0027c7aa2d22e93de242f2adca930a572",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "id": "RLZ-J6887M"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-M419YW",
+      "items": [
+        "sha256:3e64ae4417dd984917a994b077a74d9e75a65e9866508326ab392627b3f068b8"
+      ],
+      "reason": "docs/reference/mcp-tools.md updated ### The answer of a start without altering any of the 12 knowledge_read views or text-bearing reply declarations; re-anchored whole-file RLZ-J6887M.",
+      "revision": 2,
+      "subject": "INV-A3XH71"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "examined": [
+        {
+          "id": "INV-04TFQ6",
+          "revision": 1
+        },
+        {
+          "id": "INV-5MFB9S",
+          "revision": 2
+        },
+        {
+          "id": "INV-BPDGMZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-BT54AJ",
+          "revision": 2
+        },
+        {
+          "id": "INV-D5BANQ",
+          "revision": 1
+        },
+        {
+          "id": "INV-ET2ZX0",
+          "revision": 1
+        },
+        {
+          "id": "INV-JV7S6Y",
+          "revision": 6
+        },
+        {
+          "id": "INV-S2G66K",
+          "revision": 1
+        },
+        {
+          "id": "INV-VD1BVN",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-MK0HSB",
+      "items": [
+        "sha256:cdbd901b5f1f447f6622e017acd4143e35686f1dd7144cca873b98fe95e5069f"
+      ],
+      "reason": "Examined all 9 members after revising INV-JV7S6Y (r6) and re-anchoring INV-BT54AJ (r2) and INV-5MFB9S (r2); updated the family guarantee per BUG-R82@v1 and D1156 (alongside new decision L82-dec-d1156-capability-protected-ancestor-skip and consequence updates on DEC-FC437Q/DEC-EMAXB9) to document capability-protected same-UID ancestor skipping and bindingConfirmation.skippedAncestors disclosure while keeping all other unreadable same-UID ancestors and foreign PASEO_AGENT_ID ancestors fail-closed. Routes unchanged (all realizations lie under existing serving and cli routes).",
+      "revision": 6,
+      "subject": "FAM-N6S3XT"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "246a4af2ced1abbfc718cf502510b494caf0b008",
+            "content": "sha256:3f33ed76b6708f66d7cdce84fce0515e777552b8ba4fd8f0a15ca185bd6e136a",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "before": {
+            "blob": "9e9f67987cd6833051c4f29de1882b894d90269f",
+            "content": "sha256:61fd4b1281c2d342639233185d52b5c0027c7aa2d22e93de242f2adca930a572",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "id": "RLZ-7YMNE5"
+        },
+        {
+          "after": {
+            "blob": "bf44e51bd85a2ec280ae59036e62c87d64d19263",
+            "content": "sha256:a88053bb00e868fad2aa3f2f32b7d46491317cff6e824d5fe13cf170ac173c34",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/runtime-layout.md"
+          },
+          "before": {
+            "blob": "aefff7528735bd0d5ea1f57a1d11c2536817e79e",
+            "content": "sha256:10d97195a55df836f22862a20ed83d9333b575419405f1a3db88203f3e12253e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/runtime-layout.md"
+          },
+          "id": "RLZ-AHFJXT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-P20RZM",
+      "items": [
+        "sha256:cb6237261c7cdf1b2208c4a765781533aea1fe135a1066b27097144a73c6e597"
+      ],
+      "reason": "docs/reference/mcp-tools.md and docs/reference/runtime-layout.md updated launch confirmation prose without altering provider-limit recheck, window-scoped suppression, or early-release documentation; re-anchored whole-file RLZ-7YMNE5 and RLZ-AHFJXT.",
+      "revision": 2,
+      "subject": "INV-6ZZXV3"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R82",
+          "packet": "requirements/BUG-R82-v1-capability-protected-ancestor-launch-confirmation.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-PHA8N4",
+      "items": [
+        "sha256:d484eb02f7957a856b8622ed4135a6570b41c3ce765b0b17c8a6d7e7c96f6963"
+      ],
+      "reason": "Confirmed docs/reference/runtime-layout.md (lines 1-288) at candidate tree d4f8ac0eaff3 after updating ### Server binding records for capability-protected same-UID ancestor skipping, auditing line 232 (AR_LANGUAGE_CACHE) against moved language_cache.py (commit 153a8172), and adding server_bindings.py to stands_on.",
+      "revision": 23,
+      "subject": "DPD-327MNX"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-1PBH5A",
+          "revision": 1
+        },
+        {
+          "id": "INV-3ZXAD9",
+          "revision": 1
+        },
+        {
+          "id": "INV-4R5HAZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-HD8CC1",
+          "revision": 1
+        },
+        {
+          "id": "INV-HE32N8",
+          "revision": 1
+        },
+        {
+          "id": "INV-HPD40B",
+          "revision": 1
+        },
+        {
+          "id": "INV-J4MDWS",
+          "revision": 1
+        },
+        {
+          "id": "INV-SAK9RR",
+          "revision": 1
+        },
+        {
+          "id": "INV-VETCYM",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-PKVTSH",
+      "items": [
+        "sha256:0559dc92a09175fcefe5c9bfdeb75d5ce166219564c04136ada6ce0899da132e"
+      ],
+      "reason": "Examined all 9 members after re-anchoring INV-3ZXAD9 (RLZ-25YEF1, RLZ-C1M5FZ); no consolidator role, worklist, standing, or consolidation-pass behavior changed, so the family guarantee and routes remain unchanged.",
+      "revision": 1,
+      "subject": "FAM-7ZPFMC"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "bf44e51bd85a2ec280ae59036e62c87d64d19263",
+            "content": "sha256:60220a1d2848b8aa69bd65ff647101a07b06fc03265180c23243593cc8329f1c",
+            "locator": {
+              "end": 107,
+              "kind": "line_range",
+              "start": 48
+            },
+            "path": "docs/reference/runtime-layout.md"
+          },
+          "before": {
+            "blob": "aefff7528735bd0d5ea1f57a1d11c2536817e79e",
+            "content": "sha256:cf1585c174c9650243e2c516a1a7318690333883b7b88a48ba3f9111abfdd10a",
+            "locator": {
+              "end": 100,
+              "kind": "line_range",
+              "start": 48
+            },
+            "path": "docs/reference/runtime-layout.md"
+          },
+          "id": "RLZ-N5VVKX"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-QV5PZE",
+      "items": [
+        "sha256:bda23682b242676c0c9d00e38a17ec409aaad225560a039065044587662d4024"
+      ],
+      "reason": "docs/reference/runtime-layout.md expanded ### Server binding records by 7 lines (lines 96-107) for capability-protected same-UID ancestor skipping without altering the peer runtime/server-bindings/<pid>.json schema, legacy runtime/servers inventory preservation, or cleanup/reclamation semantics; re-anchored RLZ-N5VVKX to lines 48-107.",
+      "revision": 2,
+      "subject": "INV-5MFB9S"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R82",
+          "packet": "requirements/BUG-R82-v1-capability-protected-ancestor-launch-confirmation.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-RMDDR0",
+      "items": [
+        "sha256:3cf50f02b3a99ad1e54613510f5364d036c0ece7eabd9a78c1dbf0a8bef0fdea"
+      ],
+      "reason": "Confirmed docs/roles.md at candidate tree d4f8ac0eaff3 after documenting capability-protected same-UID ancestor skipping and skippedAncestors disclosure for supervised external daemons with 0 check-public-docs findings.",
+      "revision": 32,
+      "subject": "DPD-B540GW"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-RZEPF7",
+      "items": [
+        "sha256:09bec994e72fa76d73f022911bd4aac8d3bb9db3fa812688903f4544c05e1aac",
+        "sha256:0e481874b61b159b5d591583613148ea2758c6a932246ffcf510549fc142b87a",
+        "sha256:ff1794367deebb859f1d81edc56b304b578389bdac4e7b4dba7f9894ec175175"
+      ],
+      "reason": "Updated card Code Commentary (7 classes, 19 test methods) to document TestSkippedAncestorsReceiptDisclosure (skippedAncestors disclosure on attached/detached and foreign-binding refusal receipts, omission on direct-harness receipts).",
+      "sources": [
+        {
+          "blob": "67f32db60a6a34871a7f2822cb75efc02c95d851",
+          "path": "mcp/tests/test_launch_identity_confirmation.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_launch_identity_confirmation.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-TGA5RE",
+      "items": [
+        "sha256:d072ceb36b0de66457526f4c5039f661da0119a28e30481d42633c10e04068c4"
+      ],
+      "reason": "Updated server_bindings / launch-confirmation summary in Construction And Ownership to document capability-protected same-UID ancestor skipping and skippedAncestors disclosure.",
+      "sources": [
+        {
+          "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
+          "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-TX7K20",
+      "items": [
+        "sha256:1a5e6593a63a6e2ada7476c680b5e79ef132466c5ab810777b15f99dfed3b605"
+      ],
+      "reason": "Updated card Purpose, Code Commentary, and Evidence [2] to document skipped_ancestors plumbing through _check_external_ancestors, _confirm_single_external, _confirmed, and omit-when-empty bindingConfirmation.skippedAncestors serialization in _confirmation_record.",
+      "sources": [
+        {
+          "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
+          "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_launch_confirmation.py"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R82",
+          "packet": "requirements/BUG-R82-v1-capability-protected-ancestor-launch-confirmation.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-V778RB",
+      "items": [
+        "sha256:19ef39f0420b3348509953f64780b797eedf9717e468365a02530dfbbf451f6b"
+      ],
+      "reason": "Confirmed docs/install/hermes.md at candidate tree d4f8ac0eaff3 after documenting systemd --user capability-protected same-UID ancestor skipping and skippedAncestors receipt disclosure with 0 check-public-docs findings.",
+      "revision": 29,
+      "subject": "DPD-GHEXS9"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-YMZNS4",
+      "items": [
+        "sha256:04af6d72aad41eb6555f21a1ce6d9c59dd86ff593bfdb2d4884fdc10ff3baba9",
+        "sha256:25c74500cad6a51ea6cc94f83b5cccfca5a93a28547034a16b1a3a1f279f1687",
+        "sha256:2b0e7a3cb1cd14e4a1bef26943949e47c5b9d779b37e234687390750763d6d1a"
+      ],
+      "reason": "Updated card Purpose, Code Commentary (14 pytest functions), and Evidence [7] for the 3 new capability-protected skip, fail-closed, and mid-check recycle/foreign-neighbor tests.",
+      "sources": [
+        {
+          "blob": "3f50e8e65160d9586877c5e1fe8b3b2a838b97a0",
+          "path": "mcp/tests/test_server_bindings.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_server_bindings.py"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R82",
+          "packet": "requirements/BUG-R82-v1-capability-protected-ancestor-launch-confirmation.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "3f50e8e65160d9586877c5e1fe8b3b2a838b97a0",
+            "content": "sha256:6f4c9cfd72c7365acfdde1f0213d7324729d8a8452e91ce4550d03a41c0d9cad",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_check_record_ancestors_fails_closed_on_midcheck_recycle_and_foreign_neighbors"
+            },
+            "path": "mcp/tests/test_server_bindings.py"
+          },
+          "before": "absent",
+          "id": "PRF-4SC2T5"
+        },
+        {
+          "after": {
+            "blob": "67f32db60a6a34871a7f2822cb75efc02c95d851",
+            "content": "sha256:24fdf228c633678ca03b8f9fe091ed286372d7c2cba3b80dd49b3aea2df9ed99",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestSkippedAncestorsReceiptDisclosure.test_attached_and_detached_receipts_disclose_skipped_ancestors_and_omit_when_empty"
+            },
+            "path": "mcp/tests/test_launch_identity_confirmation.py"
+          },
+          "before": "absent",
+          "id": "PRF-AK9GHQ"
+        },
+        {
+          "after": {
+            "blob": "67f32db60a6a34871a7f2822cb75efc02c95d851",
+            "content": "sha256:6770829907c7bccc6ef1b9112b926b4e6a88dd9b6dcdb401d7691ab52ed31190",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestSkippedAncestorsReceiptDisclosure.test_foreign_binding_refusal_receipt_preserves_skipped_ancestors"
+            },
+            "path": "mcp/tests/test_launch_identity_confirmation.py"
+          },
+          "before": "absent",
+          "id": "PRF-DR5BHQ"
+        },
+        {
+          "after": {
+            "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
+            "content": "sha256:be3ac55d8d40d26fd7ae7c3dbf0d29d1ad79ce479ffb88e4e1ac44e3e40c37e0",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestCapabilityProtectedAncestors.test_capability_protected_refusals_and_foreign_above_or_below"
+            },
+            "path": "mcp/tests/test_launch_seat_server_records.py"
+          },
+          "before": "absent",
+          "id": "PRF-KCMCQ0"
+        },
+        {
+          "after": {
+            "blob": "3f50e8e65160d9586877c5e1fe8b3b2a838b97a0",
+            "content": "sha256:0465f4a934877e156201fcb583b72d0d32c6edf6f71635cb03e2c5a1f64704f2",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_check_record_ancestors_skips_capability_protected_same_uid_direct_and_deeper"
+            },
+            "path": "mcp/tests/test_server_bindings.py"
+          },
+          "before": "absent",
+          "id": "PRF-KEWY0G"
+        },
+        {
+          "after": {
+            "blob": "3f50e8e65160d9586877c5e1fe8b3b2a838b97a0",
+            "content": "sha256:20ad30bea7b5c18360c5c6a7286bcae76c4efe7694a4a6b7d3abb930771dc4a1",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_check_record_ancestors_fails_closed_on_zero_subset_malformed_and_non_eacces"
+            },
+            "path": "mcp/tests/test_server_bindings.py"
+          },
+          "before": "absent",
+          "id": "PRF-X4T4ZY"
+        },
+        {
+          "after": {
+            "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
+            "content": "sha256:bd7bee347e78d81ead0ce9a0d957af97d334938430a1d15118883e5b0ea945c5",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestCapabilityProtectedAncestors.test_attached_and_detached_confirm_across_capability_protected_deeper_and_direct_parent"
+            },
+            "path": "mcp/tests/test_launch_seat_server_records.py"
+          },
+          "before": "absent",
+          "id": "PRF-ZWZM5W"
+        },
+        {
+          "after": {
+            "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
+            "content": "sha256:673b6a67cf58e6455272c7742a2fe8940277e17ff8e7d99412d3d1fa813e1ffe",
+            "locator": {
+              "kind": "symbol",
+              "name": "_parse_status_cap_hex"
+            },
+            "path": "mcp/src/agents_remember/serving/server_bindings.py"
+          },
+          "before": "absent",
+          "id": "RLZ-34X25Y"
+        },
+        {
+          "after": {
+            "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
+            "content": "sha256:67ffc987d28499e55544a608119441e6d7accb75e46c8bd2e29213f5badf123f",
+            "locator": {
+              "kind": "symbol",
+              "name": "_inspect_recorded_ancestor"
+            },
+            "path": "mcp/src/agents_remember/serving/server_bindings.py"
+          },
+          "before": "absent",
+          "id": "RLZ-370WBS"
+        },
+        {
+          "after": {
+            "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
+            "content": "sha256:ca34f711e57088edc123002ac43b6cf2cbcd52771131dc9226263ce8c8d47f9f",
+            "locator": {
+              "kind": "symbol",
+              "name": "BindingConfirmationResult"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "before": "absent",
+          "id": "RLZ-44YSMZ"
+        },
+        {
+          "after": {
+            "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
+            "content": "sha256:a2e17e492d2ac5124c6d3d94535ce483a38952f533e08d2502cfae6c55eb895f",
+            "locator": {
+              "kind": "symbol",
+              "name": "CAPABILITY_PROTECTED_SKIP_REASON"
+            },
+            "path": "mcp/src/agents_remember/serving/server_bindings.py"
+          },
+          "before": "absent",
+          "id": "RLZ-6DWA7D"
+        },
+        {
+          "after": {
+            "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
+            "content": "sha256:46bb6923639c36ff48ba83772192b46a5a5ad48573235c6aea65c005b3543461",
+            "locator": {
+              "kind": "symbol",
+              "name": "_confirmation_record"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "before": "absent",
+          "id": "RLZ-6W8R5F"
+        },
+        {
+          "after": {
+            "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
+            "content": "sha256:646120c182c8527dc6ed040b68044431117ab4f04e60d9e9ecdea9cab33365e5",
+            "locator": {
+              "kind": "symbol",
+              "name": "_confirm_single_external"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "before": {
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "content": "sha256:a5b5753e3326af1b1a8b276eff725ec029ad8bc5c39bc04853e578383a51bf63",
+            "locator": {
+              "kind": "symbol",
+              "name": "_confirm_single_external"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "id": "RLZ-7577BJ"
+        },
+        {
+          "after": {
+            "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
+            "content": "sha256:7aff7f22614cf5935035380a7989641b2ea1742da0ab03048fa6640ada64d7e4",
+            "locator": {
+              "kind": "symbol",
+              "name": "_confirmed"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "before": "absent",
+          "id": "RLZ-816E9A"
+        },
+        {
+          "after": {
+            "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
+            "content": "sha256:39e4d995a8c97a05ddedbf8abce2cfbda90a16510fa058475b62c1740abecfb4",
+            "locator": {
+              "kind": "symbol",
+              "name": "check_record_ancestors_for_foreign_seat"
+            },
+            "path": "mcp/src/agents_remember/serving/server_bindings.py"
+          },
+          "before": {
+            "blob": "988b130f20c93c786f007aafeb04e61c2ab81345",
+            "content": "sha256:88b13c488ba16db291432c163d5a07ea3b5659fa57274f3da259b0e03420d905",
+            "locator": {
+              "kind": "symbol",
+              "name": "check_record_ancestors_for_foreign_seat"
+            },
+            "path": "mcp/src/agents_remember/serving/server_bindings.py"
+          },
+          "id": "RLZ-A1T6SE"
+        },
+        {
+          "after": {
+            "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
+            "content": "sha256:d372b8d2ea8a9813d2345f1280de7eec5bdc93e45bb594247e36dcf6dd796e43",
+            "locator": {
+              "kind": "symbol",
+              "name": "_classify_eacces_ancestor"
+            },
+            "path": "mcp/src/agents_remember/serving/server_bindings.py"
+          },
+          "before": "absent",
+          "id": "RLZ-HM59PP"
+        },
+        {
+          "after": {
+            "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
+            "content": "sha256:d75078cbb9b7eeae0c7e9d6b2cf328c2d3b16d5370952e3ecb71f8e2681e72a2",
+            "locator": {
+              "kind": "symbol",
+              "name": "_check_external_ancestors"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "before": {
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "content": "sha256:3d7924d3b08b12ade49429193e6b3be218e1a23432c17d9e648c649127c924e5",
+            "locator": {
+              "kind": "symbol",
+              "name": "_check_external_ancestors"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "id": "RLZ-JG6KC7"
+        },
+        {
+          "after": {
+            "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
+            "content": "sha256:760f9b92780e0ecb60d61528dd1dc01749e0e832200fafb8fc6be7f591ec4800",
+            "locator": {
+              "kind": "symbol",
+              "name": "_evaluate_without_roots"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "before": {
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "content": "sha256:aad2df3e5a4dfeb60a75655624e2bd989611230e17316fe6b9de6954d23fbd73",
+            "locator": {
+              "kind": "symbol",
+              "name": "_evaluate_without_roots"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "id": "RLZ-JYAD5S"
+        },
+        {
+          "after": {
+            "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
+            "content": "sha256:5a567756a9879ccaf50a0d4c2b6c649e326b59a0e4ed8ea3968e7fbf63522aa0",
+            "locator": {
+              "kind": "symbol",
+              "name": "_evaluate_under_roots"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "before": {
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "content": "sha256:55e717bef3c2ebfb74a8e17c44a7109fa776ef2d58cf80e3fac7dd120d63b310",
+            "locator": {
+              "kind": "symbol",
+              "name": "_evaluate_under_roots"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "id": "RLZ-MENBNF"
+        },
+        {
+          "after": {
+            "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
+            "content": "sha256:248709a8131f1cbf040acb78f1d70acd6f6c6f237347d4bb2095f540151532ac",
+            "locator": {
+              "kind": "symbol",
+              "name": "_process_permitted_caps"
+            },
+            "path": "mcp/src/agents_remember/serving/server_bindings.py"
+          },
+          "before": "absent",
+          "id": "RLZ-NTND8F"
+        },
+        {
+          "after": {
+            "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
+            "content": "sha256:8b281ae9db1660879751e0fcd71f5a83fd527fefc7127135bc77a000e863e95b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_reader_effective_caps"
+            },
+            "path": "mcp/src/agents_remember/serving/server_bindings.py"
+          },
+          "before": "absent",
+          "id": "RLZ-R1ST3N"
+        },
+        {
+          "after": {
+            "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
+            "content": "sha256:d850cb04e0f501ecedecd0b8785216b195cf3e3b1c6a70a70f78a76ff6935405",
+            "locator": {
+              "kind": "symbol",
+              "name": "AncestorBindingCheck"
+            },
+            "path": "mcp/src/agents_remember/serving/server_bindings.py"
+          },
+          "before": "absent",
+          "id": "RLZ-ZDKVRF"
+        },
+        {
+          "after": {
+            "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
+            "content": "sha256:b8e205e240e1d6f084352e3f4f6f80e6a592dc2dd28c35de4c079467982b9c9c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_read_ancestor_env_outcome"
+            },
+            "path": "mcp/src/agents_remember/serving/server_bindings.py"
+          },
+          "before": "absent",
+          "id": "RLZ-ZQPCMN"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "weaken",
+      "id": "ROW-ZVAWSX",
+      "items": [
+        "sha256:2823e111f7bbbc50b40d47828b7cefe8e1d9a6e4d192af233bd789245901d733"
+      ],
+      "reason": "Per BUG-R82@v1 and Developer ruling D1156, narrowed external-spawner same-UID fail-closed refusal solely for capability-protected same-UID ancestors (uniformly across direct parentPid and deeper ancestors after the unchanged pre-environ recycled-parent guard) whose /proc/<pid>/environ raises PermissionError while strict-hex CapPrm exceeds reader CapEff and processStart remains unchanged after reading status, adding explicit bindingConfirmation.skippedAncestors disclosure (omitted when empty) while keeping all other unreadable same-UID ancestors and foreign PASEO_AGENT_ID ancestors fail-closed. Evidence (L82-inv-jv7s6y-update): Reviewer Code Round 1 PASS on candidate tree d4f8ac0eaff3662d55d20f56f43f70b761891d37 (79 passed across focused and sibling confirmation suites; check-public-docs.py 54 docs 0 findings; handoff-check clean on Worker producer list SHA-256 3f2725296351f908310fa5712f431f3256a6a0cb716d4155dc9f23d23268cd57); BUG-R82@v1 & D1156.",
+      "revision": 6,
+      "subject": "INV-JV7S6Y"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:bec3dfab98f63b54398c53ad5a7333f6db62b1821f34e1fcf17cb594d5683514",
+      "record": "DEC-0VSH71",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-04T00:06:59+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L82",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "a6e9d634-7c01-4b27-9f80-120322540001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:58f6f40bc0f3e70e6229c85912276518df527a0268b8bb8aa6dcd41dc20cd3b0",
+      "record": "DEC-EMAXB9",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-04T00:06:59+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L82",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "a6e9d634-7c01-4b27-9f80-120322540001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:8b1709ccc8363899b7380c2400f08df6a64315679cc8d50cdcda0c2ad98d3c25",
+      "record": "DEC-FC437Q",
+      "revision": 3,
+      "writer": {
+        "at": "2026-12-04T00:06:59+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L82",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "a6e9d634-7c01-4b27-9f80-120322540001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:73eef4dae2f9b44d5166d2a95d6bf99f7d66b8db9056666628bc1ee11bd4cbe3",
+      "record": "DPD-327MNX",
+      "revision": 23,
+      "writer": {
+        "at": "2026-12-04T00:06:59+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L82",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "a6e9d634-7c01-4b27-9f80-120322540001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:92b78b72eb680fe3390db12b74b9b9c14896136d6f76c2dc64dc01d96419c66b",
+      "record": "DPD-B540GW",
+      "revision": 32,
+      "writer": {
+        "at": "2026-12-04T00:06:59+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L82",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "a6e9d634-7c01-4b27-9f80-120322540001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:39a5bcfa2a18f93f35ae42197daef5db0faa063020a502bec9f44e1b7ad9f658",
+      "record": "DPD-GHEXS9",
+      "revision": 29,
+      "writer": {
+        "at": "2026-12-04T00:06:59+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L82",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "a6e9d634-7c01-4b27-9f80-120322540001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:3eedafda7e079e60c688f6e60c05e675ede9ba6fc80cf515338f695cae2be629",
+      "record": "DPD-Q4APMS",
+      "revision": 46,
+      "writer": {
+        "at": "2026-12-04T00:06:59+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L82",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "a6e9d634-7c01-4b27-9f80-120322540001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:e7d9d4c1e9c0e2dfb8a77e62f3b71cc5a4b6805f190da37f80628a3981ab9d1d",
+      "record": "DPD-X6G7K3",
+      "revision": 49,
+      "writer": {
+        "at": "2026-12-04T00:06:59+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L82",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "a6e9d634-7c01-4b27-9f80-120322540001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:f7888f80885131c7e07576d70f2d1aa677a18f241b974549a0ed1a59e3d5b653",
+      "record": "FAM-N6S3XT",
+      "revision": 6,
+      "writer": {
+        "at": "2026-12-04T00:06:59+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L82",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "a6e9d634-7c01-4b27-9f80-120322540001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:5f040d481a70c9a9e2ecabb616cb1207c1138a19908a493dcb1025a331154e96",
+      "record": "INV-JV7S6Y",
+      "revision": 6,
+      "writer": {
+        "at": "2026-12-04T00:06:59+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L82",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "a6e9d634-7c01-4b27-9f80-120322540001",
+        "task": "261112-BUG"
+      }
+    }
+  ]
+}

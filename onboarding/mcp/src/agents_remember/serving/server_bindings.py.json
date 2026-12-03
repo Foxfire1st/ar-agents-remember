@@ -3,7 +3,61 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "988b130f20c93c786f007aafeb04e61c2ab81345",
+        "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
+        "content": "sha256:673b6a67cf58e6455272c7742a2fe8940277e17ff8e7d99412d3d1fa813e1ffe",
+        "locator": {
+          "kind": "symbol",
+          "name": "_parse_status_cap_hex"
+        }
+      },
+      "id": "RLZ-34X25Y",
+      "invariant": "INV-JV7S6Y",
+      "origin": {
+        "handoffEntry": "L82-inv-jv7s6y-update",
+        "leaf": "261112-BUG-L82"
+      },
+      "rationale": "Parses CapPrm and CapEff fields from procfs status strictly as hexadecimal digits, failing closed on missing, duplicate, or malformed values.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
+        "content": "sha256:67ffc987d28499e55544a608119441e6d7accb75e46c8bd2e29213f5badf123f",
+        "locator": {
+          "kind": "symbol",
+          "name": "_inspect_recorded_ancestor"
+        }
+      },
+      "id": "RLZ-370WBS",
+      "invariant": "INV-JV7S6Y",
+      "origin": {
+        "handoffEntry": "L82-inv-jv7s6y-update",
+        "leaf": "261112-BUG-L82"
+      },
+      "rationale": "Applies the unchanged pre-environ PID-reuse guard and same-UID filter first, then delegates PermissionError classification uniformly across direct parentPid and deeper ancestors.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
+        "content": "sha256:a2e17e492d2ac5124c6d3d94535ce483a38952f533e08d2502cfae6c55eb895f",
+        "locator": {
+          "kind": "symbol",
+          "name": "CAPABILITY_PROTECTED_SKIP_REASON"
+        }
+      },
+      "id": "RLZ-6DWA7D",
+      "invariant": "INV-JV7S6Y",
+      "origin": {
+        "handoffEntry": "L82-inv-jv7s6y-update",
+        "leaf": "261112-BUG-L82"
+      },
+      "rationale": "Defines the host-neutral capability-protected skip reason constant disclosed on skipped_ancestors and bindingConfirmation.skippedAncestors.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
         "content": "sha256:249b0b3cf2220a2bdb9a5b28e182bca18615ece872829bb2745bbf90b7b43189",
         "locator": {
           "kind": "symbol",
@@ -21,8 +75,8 @@
     },
     {
       "anchor": {
-        "blob": "988b130f20c93c786f007aafeb04e61c2ab81345",
-        "content": "sha256:88b13c488ba16db291432c163d5a07ea3b5659fa57274f3da259b0e03420d905",
+        "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
+        "content": "sha256:39e4d995a8c97a05ddedbf8abce2cfbda90a16510fa058475b62c1740abecfb4",
         "locator": {
           "kind": "symbol",
           "name": "check_record_ancestors_for_foreign_seat"
@@ -34,12 +88,12 @@
         "handoffEntry": "L80-inv-jv7s6y-update",
         "leaf": "261112-BUG-L80"
       },
-      "rationale": "Walks a binding record's recorded parentPid and ancestors with a live processStart PID-reuse check before reading environ, skips non-same-UID system ancestors, fails closed on unreadable same-UID ancestor environ or recycled direct parentPid, and flags any ancestor carrying a foreign PASEO_AGENT_ID.",
+      "rationale": "Walks a binding record's recorded parentPid and ancestors with a live processStart PID-reuse check before reading environ, skips non-same-UID ancestors silently, skips capability-protected same-UID ancestors (EACCES with strict-hex (CapPrm & ~CapEff) != 0 and unchanged post-status processStart) into skipped_ancestors, fails closed on all other unreadable same-UID ancestors or recycled direct parentPid, and flags any ancestor carrying a foreign PASEO_AGENT_ID.",
       "role": "primary-authority"
     },
     {
       "anchor": {
-        "blob": "988b130f20c93c786f007aafeb04e61c2ab81345",
+        "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
         "content": "sha256:9d1c84697305307af5e026a3bda1861ff92c14b5903d29cb40f6c6027d16e7c9",
         "locator": {
           "kind": "symbol",
@@ -57,7 +111,25 @@
     },
     {
       "anchor": {
-        "blob": "988b130f20c93c786f007aafeb04e61c2ab81345",
+        "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
+        "content": "sha256:d372b8d2ea8a9813d2345f1280de7eec5bdc93e45bb594247e36dcf6dd796e43",
+        "locator": {
+          "kind": "symbol",
+          "name": "_classify_eacces_ancestor"
+        }
+      },
+      "id": "RLZ-HM59PP",
+      "invariant": "INV-JV7S6Y",
+      "origin": {
+        "handoffEntry": "L82-inv-jv7s6y-update",
+        "leaf": "261112-BUG-L82"
+      },
+      "rationale": "Enforces the capability-protected skip boundary on PermissionError: reads CapPrm, re-checks process_start against live_start to block mid-check PID recycling, tests (target_cap_prm & ~reader_cap_eff) != 0, and fails closed otherwise.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
         "content": "sha256:eb113e375610a883305bb06c84cada77eb7aa29ca1867cb3add8db15d797ecf8",
         "locator": {
           "kind": "symbol",
@@ -75,7 +147,7 @@
     },
     {
       "anchor": {
-        "blob": "988b130f20c93c786f007aafeb04e61c2ab81345",
+        "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
         "content": "sha256:eb9d04c86fbc133bb97794ba019a9cfa5a9ccf36d21e3439864d7d151495eed3",
         "locator": {
           "kind": "symbol",
@@ -93,7 +165,25 @@
     },
     {
       "anchor": {
-        "blob": "988b130f20c93c786f007aafeb04e61c2ab81345",
+        "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
+        "content": "sha256:248709a8131f1cbf040acb78f1d70acd6f6c6f237347d4bb2095f540151532ac",
+        "locator": {
+          "kind": "symbol",
+          "name": "_process_permitted_caps"
+        }
+      },
+      "id": "RLZ-NTND8F",
+      "invariant": "INV-JV7S6Y",
+      "origin": {
+        "handoffEntry": "L82-inv-jv7s6y-update",
+        "leaf": "261112-BUG-L82"
+      },
+      "rationale": "Reads /proc/<pid>/status CapPrm and returns None on any OSError or parse failure so unreadable status fails closed.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
         "content": "sha256:eb9d04c86fbc133bb97794ba019a9cfa5a9ccf36d21e3439864d7d151495eed3",
         "locator": {
           "kind": "symbol",
@@ -111,7 +201,7 @@
     },
     {
       "anchor": {
-        "blob": "988b130f20c93c786f007aafeb04e61c2ab81345",
+        "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
         "content": "sha256:478d6ab328ecda90b4e6e645e1383bdd3c2b3e58060a09e7e876287aed36f388",
         "locator": {
           "kind": "symbol",
@@ -129,7 +219,25 @@
     },
     {
       "anchor": {
-        "blob": "988b130f20c93c786f007aafeb04e61c2ab81345",
+        "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
+        "content": "sha256:8b281ae9db1660879751e0fcd71f5a83fd527fefc7127135bc77a000e863e95b",
+        "locator": {
+          "kind": "symbol",
+          "name": "_reader_effective_caps"
+        }
+      },
+      "id": "RLZ-R1ST3N",
+      "invariant": "INV-JV7S6Y",
+      "origin": {
+        "handoffEntry": "L82-inv-jv7s6y-update",
+        "leaf": "261112-BUG-L82"
+      },
+      "rationale": "Reads PROC_ROOT/self/status CapEff with a clean 0 fallback only on FileNotFoundError and fail-closed None on other OSError or malformed values.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
         "content": "sha256:eb113e375610a883305bb06c84cada77eb7aa29ca1867cb3add8db15d797ecf8",
         "locator": {
           "kind": "symbol",
@@ -147,7 +255,7 @@
     },
     {
       "anchor": {
-        "blob": "988b130f20c93c786f007aafeb04e61c2ab81345",
+        "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
         "content": "sha256:292a0e35a633607c5997c07b22188627a6a9e185dc1c37ae6757c3b0218f6003",
         "locator": {
           "kind": "symbol",
@@ -165,7 +273,7 @@
     },
     {
       "anchor": {
-        "blob": "988b130f20c93c786f007aafeb04e61c2ab81345",
+        "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
         "content": "sha256:292a0e35a633607c5997c07b22188627a6a9e185dc1c37ae6757c3b0218f6003",
         "locator": {
           "kind": "symbol",
@@ -180,6 +288,42 @@
       },
       "rationale": "Reclaims the record of a forwarder that died without its exit path.",
       "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
+        "content": "sha256:d850cb04e0f501ecedecd0b8785216b195cf3e3b1c6a70a70f78a76ff6935405",
+        "locator": {
+          "kind": "symbol",
+          "name": "AncestorBindingCheck"
+        }
+      },
+      "id": "RLZ-ZDKVRF",
+      "invariant": "INV-JV7S6Y",
+      "origin": {
+        "handoffEntry": "L82-inv-jv7s6y-update",
+        "leaf": "261112-BUG-L82"
+      },
+      "rationale": "Declares skipped_ancestors alongside foreign_ancestors and unreadable_reason so capability-protected skips travel cleanly to confirmation results and receipts.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
+        "content": "sha256:b8e205e240e1d6f084352e3f4f6f80e6a592dc2dd28c35de4c079467982b9c9c",
+        "locator": {
+          "kind": "symbol",
+          "name": "_read_ancestor_env_outcome"
+        }
+      },
+      "id": "RLZ-ZQPCMN",
+      "invariant": "INV-JV7S6Y",
+      "origin": {
+        "handoffEntry": "L82-inv-jv7s6y-update",
+        "leaf": "261112-BUG-L82"
+      },
+      "rationale": "Routes PermissionError on same-UID /proc/<pid>/environ to _classify_eacces_ancestor while keeping non-PermissionError OSError fail-closed and extracting foreign PASEO_AGENT_ID on readable environ.",
+      "role": "enforcement"
     }
   ],
   "references": {
@@ -188,7 +332,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "988b130f20c93c786f007aafeb04e61c2ab81345",
+            "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
             "content": "sha256:f0202f8f0f30be95b5e24847ac21f8c9e2e3d8f22e5e8d8906a9ad20e4b009d4",
             "locator": {
               "kind": "symbol",
@@ -199,7 +343,7 @@
         },
         {
           "anchor": {
-            "blob": "988b130f20c93c786f007aafeb04e61c2ab81345",
+            "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
             "content": "sha256:bbeaef67f3cf1e02560f1b14eef53040b128cae58a50a88f16f53377f6a7ffdb",
             "locator": {
               "kind": "symbol",
@@ -210,7 +354,7 @@
         },
         {
           "anchor": {
-            "blob": "988b130f20c93c786f007aafeb04e61c2ab81345",
+            "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
             "content": "sha256:478d6ab328ecda90b4e6e645e1383bdd3c2b3e58060a09e7e876287aed36f388",
             "locator": {
               "kind": "symbol",
@@ -222,12 +366,12 @@
       ]
     },
     "10": {
-      "note": "Foreign-ancestor inspection checks live `process_start` before `/proc/<pid>/environ`, refuses recycled direct parents and unreadable same-UID ancestor environments, skips non-same-UID ancestors, and flags foreign `PASEO_AGENT_ID` entries.",
+      "note": "Foreign-ancestor inspection checks live `process_start` before `/proc/<pid>/environ`, skips capability-protected same-UID ancestors (`EACCES` with `(CapPrm & ~CapEff) != 0` and unchanged post-`status` `process_start`) as `(pid, \"capability-protected\")` in `skipped_ancestors`, refuses recycled direct parents and all other unreadable same-UID ancestors, skips non-same-UID ancestors, and flags foreign `PASEO_AGENT_ID` entries.",
       "targets": [
         {
           "anchor": {
-            "blob": "988b130f20c93c786f007aafeb04e61c2ab81345",
-            "content": "sha256:18dd928f8d329647b8873d3cbc29f9bd7015d544efdb1c6664ea40c8273778f4",
+            "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
+            "content": "sha256:d850cb04e0f501ecedecd0b8785216b195cf3e3b1c6a70a70f78a76ff6935405",
             "locator": {
               "kind": "symbol",
               "name": "AncestorBindingCheck"
@@ -237,8 +381,19 @@
         },
         {
           "anchor": {
-            "blob": "988b130f20c93c786f007aafeb04e61c2ab81345",
-            "content": "sha256:88b13c488ba16db291432c163d5a07ea3b5659fa57274f3da259b0e03420d905",
+            "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
+            "content": "sha256:d372b8d2ea8a9813d2345f1280de7eec5bdc93e45bb594247e36dcf6dd796e43",
+            "locator": {
+              "kind": "symbol",
+              "name": "_classify_eacces_ancestor"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
+            "content": "sha256:39e4d995a8c97a05ddedbf8abce2cfbda90a16510fa058475b62c1740abecfb4",
             "locator": {
               "kind": "symbol",
               "name": "check_record_ancestors_for_foreign_seat"
@@ -253,7 +408,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "988b130f20c93c786f007aafeb04e61c2ab81345",
+            "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
             "content": "sha256:6a66c50ba2398680a26075efbfd5f44dbd7c44fe5d844bcd040ca2b1020fb390",
             "locator": {
               "kind": "symbol",
@@ -264,7 +419,7 @@
         },
         {
           "anchor": {
-            "blob": "988b130f20c93c786f007aafeb04e61c2ab81345",
+            "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
             "content": "sha256:7bde0d7b39be3928349091cafeb6b67bf4ca704dceebb4c9bd3845cb85b27b52",
             "locator": {
               "kind": "symbol",
@@ -275,7 +430,7 @@
         },
         {
           "anchor": {
-            "blob": "988b130f20c93c786f007aafeb04e61c2ab81345",
+            "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
             "content": "sha256:c9697951917bb25dac9c4ca17e6e36786243ef753676187257bb6102652d3994",
             "locator": {
               "kind": "symbol",
@@ -286,7 +441,7 @@
         },
         {
           "anchor": {
-            "blob": "988b130f20c93c786f007aafeb04e61c2ab81345",
+            "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
             "content": "sha256:63876aadbad2661ca87fdc4bfc5f8c0b7eb451ef8457553175acf236e8350c8d",
             "locator": {
               "kind": "symbol",
@@ -302,7 +457,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "988b130f20c93c786f007aafeb04e61c2ab81345",
+            "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
             "content": "sha256:673a4e06a5dd7f369161bfed60730fa2a362a2df7fc24030e92fc358b70b4759",
             "locator": {
               "kind": "symbol",
@@ -313,7 +468,7 @@
         },
         {
           "anchor": {
-            "blob": "988b130f20c93c786f007aafeb04e61c2ab81345",
+            "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
             "content": "sha256:33db78a9eb5676a7c2f86fe2136e7eb874fda0c7736c94cd168365c8a79f9f87",
             "locator": {
               "kind": "symbol",
@@ -324,7 +479,7 @@
         },
         {
           "anchor": {
-            "blob": "988b130f20c93c786f007aafeb04e61c2ab81345",
+            "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
             "content": "sha256:eb113e375610a883305bb06c84cada77eb7aa29ca1867cb3add8db15d797ecf8",
             "locator": {
               "kind": "symbol",
@@ -340,7 +495,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "988b130f20c93c786f007aafeb04e61c2ab81345",
+            "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
             "content": "sha256:adbe43e79000b57a8ad4607107a4b883ee04bb6ddc532a14db16fc380e53addb",
             "locator": {
               "kind": "symbol",
@@ -351,7 +506,7 @@
         },
         {
           "anchor": {
-            "blob": "988b130f20c93c786f007aafeb04e61c2ab81345",
+            "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
             "content": "sha256:7441e288564e2b557a11abd72140a6298143722ae6c5c1f334fccd715605f44b",
             "locator": {
               "kind": "symbol",
@@ -362,7 +517,7 @@
         },
         {
           "anchor": {
-            "blob": "988b130f20c93c786f007aafeb04e61c2ab81345",
+            "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
             "content": "sha256:292a0e35a633607c5997c07b22188627a6a9e185dc1c37ae6757c3b0218f6003",
             "locator": {
               "kind": "symbol",
@@ -378,7 +533,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "988b130f20c93c786f007aafeb04e61c2ab81345",
+            "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
             "content": "sha256:eb9d04c86fbc133bb97794ba019a9cfa5a9ccf36d21e3439864d7d151495eed3",
             "locator": {
               "kind": "symbol",
@@ -389,7 +544,7 @@
         },
         {
           "anchor": {
-            "blob": "988b130f20c93c786f007aafeb04e61c2ab81345",
+            "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
             "content": "sha256:9d1c84697305307af5e026a3bda1861ff92c14b5903d29cb40f6c6027d16e7c9",
             "locator": {
               "kind": "symbol",
@@ -400,7 +555,7 @@
         },
         {
           "anchor": {
-            "blob": "988b130f20c93c786f007aafeb04e61c2ab81345",
+            "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
             "content": "sha256:249b0b3cf2220a2bdb9a5b28e182bca18615ece872829bb2745bbf90b7b43189",
             "locator": {
               "kind": "symbol",
@@ -416,7 +571,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "988b130f20c93c786f007aafeb04e61c2ab81345",
+            "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
             "content": "sha256:478d6ab328ecda90b4e6e645e1383bdd3c2b3e58060a09e7e876287aed36f388",
             "locator": {
               "kind": "symbol",
@@ -427,7 +582,7 @@
         },
         {
           "anchor": {
-            "blob": "988b130f20c93c786f007aafeb04e61c2ab81345",
+            "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
             "content": "sha256:eb113e375610a883305bb06c84cada77eb7aa29ca1867cb3add8db15d797ecf8",
             "locator": {
               "kind": "symbol",
@@ -443,7 +598,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "988b130f20c93c786f007aafeb04e61c2ab81345",
+            "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
             "content": "sha256:249b0b3cf2220a2bdb9a5b28e182bca18615ece872829bb2745bbf90b7b43189",
             "locator": {
               "kind": "symbol",
@@ -454,7 +609,7 @@
         },
         {
           "anchor": {
-            "blob": "988b130f20c93c786f007aafeb04e61c2ab81345",
+            "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
             "content": "sha256:9d1c84697305307af5e026a3bda1861ff92c14b5903d29cb40f6c6027d16e7c9",
             "locator": {
               "kind": "symbol",

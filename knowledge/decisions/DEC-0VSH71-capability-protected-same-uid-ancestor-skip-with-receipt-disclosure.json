@@ -1,0 +1,113 @@
+{
+  "admission": {
+    "criteria": [
+      "real_alternatives",
+      "constrains_future_work"
+    ],
+    "justification": "Developer ruling D1156 explicitly weighed capability-protected same-UID skipping with receipt disclosure against blanket EACCES skipping, subreaper walk truncation, and hardcoded systemd allowlists, constraining all future ancestor-verification and launch-receipt changes."
+  },
+  "alternatives": [
+    {
+      "option": "Option A (capability-protected same-UID ancestor skip with 4 Architect tightenings): across all entries in _recorded_lineage(record) including direct parentPid after the unchanged pre-environ recycled-parent check, skip a same-UID ancestor whose /proc/<pid>/environ raises PermissionError only when strict-hex /proc/<pid>/status CapPrm satisfies (target_cap_prm & ~reader_cap_eff) != 0 (reading reader CapEff from PROC_ROOT/self/status with 0 fallback only when absent) and process_start(pid) still equals live_start after reading status; disclose skipped ancestors on bindingConfirmation.skippedAncestors as [{pid, reason: 'capability-protected'}] only when non-empty (no new ancestrySkippedReason) and keep every other unreadable case and foreign PASEO_AGENT_ID fail-closed with zero hardcoded harness/process/PID constants.",
+      "reason": "Unblocks systemd-supervised external daemons across attached and detached confirmation while keeping capability-free daemons strictly env-read, blocking TOCTOU PID-recycle spoofing, preserving DEC-VBM1RG host-neutrality, and explicitly disclosing every skipped ancestor on the launch receipt.",
+      "status": "chosen"
+    },
+    {
+      "option": "Option B / Option D / hardcoded allowlist: stop the ancestor walk at PID 1 or subreapers, skip all same-UID EACCES errors unconditionally, or allowlist systemd/hermes by name or PID.",
+      "reason": "Blanket EACCES skipping (Option D) weakens fail-closed protection under hidepid or non-privileged unreadable same-UID ancestors, stopping at subreapers (Option B) can miss readable foreign ancestors or skip capability-free subreapers, and hardcoded systemd/hermes/PID checks violate DEC-VBM1RG.",
+      "reconsider_when": "Linux procfs hides /proc/<pid>/status from same-UID readers for standard user-session supervisors, OR live incidents show a capability-protected same-UID supervisor propagating foreign PASEO_AGENT_ID to child daemons bypassing the foreign-ancestor and opening-brief server_info guards.",
+      "status": "rejected"
+    }
+  ],
+  "consequences": [
+    "External-spawner confirmation (attached external-mcp-spawner and create-mode detached external-mcp-spawner-detached-seat) confirms cleanly under capability-bearing user supervisors such as systemd --user (CAP_WAKE_ALARM) and records bindingConfirmation.skippedAncestors when non-empty.",
+    "Direct-harness confirmation under harness_root_pids (ancestryChecked=True) and non-systemd external-spawner receipts omit skippedAncestors completely for byte-compatibility.",
+    "Zero/subset CapPrm, unreadable/missing/malformed/duplicate status, non-PermissionError OSError, pre-environ or mid-check PID recycling, and foreign PASEO_AGENT_ID above or below a capability-protected ancestor continue to fail closed.",
+    "Stage-2 Architect/Operator live Hermes v0.23.6 verification under systemd-supervised hermes-gateway.service (1 Worker + 2 concurrent seats) remains a mandatory pre-tag gate before mcp-v3.3.0."
+  ],
+  "context": "After BUG-L81 landed (4290b36cc), live Hermes v0.23.6 seats launched under systemd-supervised hermes-gateway.service failed launch confirmation with unreadable-binding because systemd --user (same UID) holds CAP_WAKE_ALARM (CapPrm=0x800000000) while agents-remember holds CapEff=0, causing Linux ptrace_may_access to deny /proc/<pid>/environ with EACCES even though /proc/<pid>/status stays readable (issue row 819).",
+  "decider": "Developer D1156, translated into BUG-R82@v1 by Lead Project Architect cb520b1d (2026-12-03).",
+  "id": "DEC-0VSH71",
+  "links": [
+    {
+      "relation": "explains",
+      "target": "FAM-N6S3XT"
+    },
+    {
+      "relation": "constrains",
+      "target": "INV-JV7S6Y"
+    },
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
+        "content": "sha256:d372b8d2ea8a9813d2345f1280de7eec5bdc93e45bb594247e36dcf6dd796e43",
+        "locator": {
+          "kind": "symbol",
+          "name": "_classify_eacces_ancestor"
+        },
+        "path": "mcp/src/agents_remember/serving/server_bindings.py"
+      }
+    },
+    {
+      "relation": "constrains",
+      "target": {
+        "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
+        "content": "sha256:46bb6923639c36ff48ba83772192b46a5a5ad48573235c6aea65c005b3543461",
+        "locator": {
+          "kind": "symbol",
+          "name": "_confirmation_record"
+        },
+        "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+      }
+    },
+    {
+      "relation": "motivated_change_to",
+      "target": {
+        "id": "BUG-R82",
+        "packet": "requirements/BUG-R82-v1-capability-protected-ancestor-launch-confirmation.md",
+        "task": {
+          "path": "261112_bug-fixes-and-issue-tracking",
+          "repository": "agents-remember"
+        },
+        "version": "v1"
+      }
+    },
+    {
+      "alternative": 1,
+      "relation": "reconsider_on",
+      "target": {
+        "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
+        "content": "sha256:d372b8d2ea8a9813d2345f1280de7eec5bdc93e45bb594247e36dcf6dd796e43",
+        "locator": {
+          "kind": "symbol",
+          "name": "_classify_eacces_ancestor"
+        },
+        "path": "mcp/src/agents_remember/serving/server_bindings.py"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "path": "L82-curator-ingest.json"
+    },
+    "handoffEntry": "L82-dec-d1156-capability-protected-ancestor-skip",
+    "leaf": "261112-BUG-L82",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-decision/v1",
+  "status": "active",
+  "supersedes": [],
+  "writer": {
+    "at": "2026-12-04T00:06:59+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L82",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "a6e9d634-7c01-4b27-9f80-120322540001",
+    "task": "261112-BUG"
+  }
+}

@@ -5725,7 +5725,7 @@
       ]
     },
     "426": {
-      "note": "`register_server_binding` writes per-PID binding/ancestry records under `runtime/server-bindings/`, `live_server_bindings` reclaims dead/recycled records, `harness_root_pids` locates root harness PIDs via `/proc`, and `check_record_ancestors_for_foreign_seat` inspects recorded ancestors with PID-reuse and same-UID fail-closed guards.\n\nAnchor: `_register_process_binding`",
+      "note": "`register_server_binding` writes per-PID binding/ancestry records under `runtime/server-bindings/`, `live_server_bindings` reclaims dead/recycled records, `harness_root_pids` locates root harness PIDs via `/proc`, and `check_record_ancestors_for_foreign_seat` inspects recorded ancestors with PID-reuse, capability-protected same-UID skip (`skipped_ancestors`), and fail-closed guards.\n\nAnchor: `_register_process_binding`",
       "targets": [
         {
           "anchor": {
@@ -5740,8 +5740,8 @@
         },
         {
           "anchor": {
-            "blob": "988b130f20c93c786f007aafeb04e61c2ab81345",
-            "content": "sha256:ba7010eaee627d8317382a10891e55b5bbb226ce01f22cc5106bffc32d389447",
+            "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
+            "content": "sha256:3a6a4764e5e32222dfa0e1a8cfbc5264fab20d664f3daad12369c39cdc7b11ef",
             "locator": {
               "kind": "file"
             },
@@ -5752,12 +5752,12 @@
       ]
     },
     "427": {
-      "note": "Eager-provider binding confirmation (direct-harness precedence, external-spawner exact-1 + foreign-ancestor guard with `external-mcp-spawner`, create-mode 1.0 s settled outside-roots detached seat-server fallback with `external-mcp-spawner-detached-seat`, transient `roots == []` sibling deferral), single retry with fresh `agentId`, `skipToolServerWait` send, `open-held` attached-only re-confirmation, and receipt-apply helpers live in `role_launch_confirmation.py` and its launch callers; deferred held-seat reservation (`role_deferred_held.py`) and create-on-first-message opening (`role_held_opening.py`) defer host creation until first `role_message` and return the live `recipientAgentId` and `bindingConfirmation`.",
+      "note": "Eager-provider binding confirmation (direct-harness precedence, external-spawner exact-1 + foreign-ancestor guard with `external-mcp-spawner`, create-mode 1.0 s settled outside-roots detached seat-server fallback with `external-mcp-spawner-detached-seat`, `skippedAncestors` receipt disclosure when non-empty, transient `roots == []` sibling deferral), single retry with fresh `agentId`, `skipToolServerWait` send, `open-held` attached-only re-confirmation, and receipt-apply helpers live in `role_launch_confirmation.py` and its launch callers; deferred held-seat reservation (`role_deferred_held.py`) and create-on-first-message opening (`role_held_opening.py`) defer host creation until first `role_message` and return the live `recipientAgentId` and `bindingConfirmation`.",
       "targets": [
         {
           "anchor": {
-            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
-            "content": "sha256:985d84d4919e74eddc7033489a2c6ff14493acd9e1270ddcb291766be1a3e1db",
+            "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
+            "content": "sha256:30050c65e1ce1df9b1613dd8b01e8cbb311662a1865dcdb8ba9980c796e3ed18",
             "locator": {
               "kind": "file"
             },
@@ -5946,7 +5946,7 @@
         },
         {
           "anchor": {
-            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
             "content": "sha256:8c10dd29f8eba070f2bcfa294de0e000f0d5f56e6196711d7ebb4ed1a37abdb0",
             "locator": {
               "kind": "symbol",
@@ -5958,7 +5958,7 @@
         },
         {
           "anchor": {
-            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
             "content": "sha256:18b9441f7bc9bde50d702af7658140c385daa171709278b981e259bb4741979c",
             "locator": {
               "kind": "symbol",
@@ -6516,7 +6516,7 @@
         },
         {
           "anchor": {
-            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
             "content": "sha256:41ecad646d5753ff354ea57ddc83bc19c83af4f58c409233731d80786fe999e9",
             "locator": {
               "kind": "symbol",

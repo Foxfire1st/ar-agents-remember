@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
         "content": "sha256:db9aa48bb77bfcdabea86208e36b556f4209118da4d06e34afbd586af56cdf27",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,44 @@
     },
     {
       "anchor": {
-        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
-        "content": "sha256:a5b5753e3326af1b1a8b276eff725ec029ad8bc5c39bc04853e578383a51bf63",
+        "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
+        "content": "sha256:ca34f711e57088edc123002ac43b6cf2cbcd52771131dc9226263ce8c8d47f9f",
+        "locator": {
+          "kind": "symbol",
+          "name": "BindingConfirmationResult"
+        }
+      },
+      "id": "RLZ-44YSMZ",
+      "invariant": "INV-JV7S6Y",
+      "origin": {
+        "handoffEntry": "L82-inv-jv7s6y-update",
+        "leaf": "261112-BUG-L82"
+      },
+      "rationale": "Carries skipped_ancestors on launch confirmation results while leaving direct-harness defaults empty.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
+        "content": "sha256:46bb6923639c36ff48ba83772192b46a5a5ad48573235c6aea65c005b3543461",
+        "locator": {
+          "kind": "symbol",
+          "name": "_confirmation_record"
+        }
+      },
+      "id": "RLZ-6W8R5F",
+      "invariant": "INV-JV7S6Y",
+      "origin": {
+        "handoffEntry": "L82-inv-jv7s6y-update",
+        "leaf": "261112-BUG-L82"
+      },
+      "rationale": "Serializes bindingConfirmation.skippedAncestors as [{pid, reason}] only when non-empty, omitting the key when empty so direct-harness and non-systemd receipts remain byte-compatible.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
+        "content": "sha256:646120c182c8527dc6ed040b68044431117ab4f04e60d9e9ecdea9cab33365e5",
         "locator": {
           "kind": "symbol",
           "name": "_confirm_single_external"
@@ -34,12 +70,30 @@
         "handoffEntry": "L81-inv-jv7s6y-update",
         "leaf": "261112-BUG-L81"
       },
-      "rationale": "Applies exact-1 uniqueness, immediate ancestor validation, and detached settling to confirm external-mcp-spawner or external-mcp-spawner-detached-seat.",
+      "rationale": "Applies exact-1 uniqueness, immediate ancestor validation (forwarding skipped_ancestors), and detached settling to confirm external-mcp-spawner or external-mcp-spawner-detached-seat.",
       "role": "enforcement"
     },
     {
       "anchor": {
-        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
+        "content": "sha256:7aff7f22614cf5935035380a7989641b2ea1742da0ab03048fa6640ada64d7e4",
+        "locator": {
+          "kind": "symbol",
+          "name": "_confirmed"
+        }
+      },
+      "id": "RLZ-816E9A",
+      "invariant": "INV-JV7S6Y",
+      "origin": {
+        "handoffEntry": "L82-inv-jv7s6y-update",
+        "leaf": "261112-BUG-L82"
+      },
+      "rationale": "Builds confirmed BindingConfirmationResult deriving ancestry_checked from skipped_reason is None and forwarding skipped_ancestors.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
         "content": "sha256:8c10dd29f8eba070f2bcfa294de0e000f0d5f56e6196711d7ebb4ed1a37abdb0",
         "locator": {
           "kind": "symbol",
@@ -57,7 +111,7 @@
     },
     {
       "anchor": {
-        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
         "content": "sha256:c4861bdc3dc550ae5886d1eef66344b52c411b735233dbb26e296c9ea8498e36",
         "locator": {
           "kind": "symbol",
@@ -75,7 +129,7 @@
     },
     {
       "anchor": {
-        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
         "content": "sha256:46de6f48f9736ddcef210aa9826163872a54ed7a3fa39d94d38c6021f31d1de1",
         "locator": {
           "kind": "symbol",
@@ -93,7 +147,7 @@
     },
     {
       "anchor": {
-        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
         "content": "sha256:c802b0e987d7cd8f29260a9221a979ad5676ef6f55da87fd8b0fa04a97bda913",
         "locator": {
           "kind": "symbol",
@@ -111,7 +165,7 @@
     },
     {
       "anchor": {
-        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
         "content": "sha256:32d3cfe45f3e686887420c3d1c12238ee92357fcd5a908991130c9e2682a3b5c",
         "locator": {
           "kind": "symbol",
@@ -129,7 +183,7 @@
     },
     {
       "anchor": {
-        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
         "content": "sha256:4dccf319c2cfe7cf1d976df6a0a0e66ad9a8aa147cd318c8421822defe86d03a",
         "locator": {
           "kind": "symbol",
@@ -147,7 +201,7 @@
     },
     {
       "anchor": {
-        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
         "content": "sha256:6ccf109c5f90ed4185adccf5ff4aeacb63ee21ecc432ef63b288304c0cb93008",
         "locator": {
           "kind": "symbol",
@@ -165,8 +219,8 @@
     },
     {
       "anchor": {
-        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
-        "content": "sha256:aad2df3e5a4dfeb60a75655624e2bd989611230e17316fe6b9de6954d23fbd73",
+        "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
+        "content": "sha256:760f9b92780e0ecb60d61528dd1dc01749e0e832200fafb8fc6be7f591ec4800",
         "locator": {
           "kind": "symbol",
           "name": "_evaluate_without_roots"
@@ -183,7 +237,7 @@
     },
     {
       "anchor": {
-        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
         "content": "sha256:18b9441f7bc9bde50d702af7658140c385daa171709278b981e259bb4741979c",
         "locator": {
           "kind": "symbol",
@@ -201,8 +255,8 @@
     },
     {
       "anchor": {
-        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
-        "content": "sha256:3d7924d3b08b12ade49429193e6b3be218e1a23432c17d9e648c649127c924e5",
+        "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
+        "content": "sha256:d75078cbb9b7eeae0c7e9d6b2cf328c2d3b16d5370952e3ecb71f8e2681e72a2",
         "locator": {
           "kind": "symbol",
           "name": "_check_external_ancestors"
@@ -214,13 +268,13 @@
         "handoffEntry": "L81-inv-jv7s6y-update",
         "leaf": "261112-BUG-L81"
       },
-      "rationale": "Runs check_record_ancestors_for_foreign_seat for both attached and detached external matches, failing closed immediately on foreign PASEO_AGENT_ID or unreadable same-UID ancestors.",
+      "rationale": "Runs check_record_ancestors_for_foreign_seat for both attached and detached external matches, returning (failure, skipped_ancestors) so capability-protected skips are preserved on both confirmed and foreign-binding/unreadable-binding refusal paths.",
       "role": "enforcement"
     },
     {
       "anchor": {
-        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
-        "content": "sha256:aad2df3e5a4dfeb60a75655624e2bd989611230e17316fe6b9de6954d23fbd73",
+        "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
+        "content": "sha256:760f9b92780e0ecb60d61528dd1dc01749e0e832200fafb8fc6be7f591ec4800",
         "locator": {
           "kind": "symbol",
           "name": "_evaluate_without_roots"
@@ -237,7 +291,7 @@
     },
     {
       "anchor": {
-        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
         "content": "sha256:c802b0e987d7cd8f29260a9221a979ad5676ef6f55da87fd8b0fa04a97bda913",
         "locator": {
           "kind": "symbol",
@@ -255,7 +309,7 @@
     },
     {
       "anchor": {
-        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
         "content": "sha256:41ecad646d5753ff354ea57ddc83bc19c83af4f58c409233731d80786fe999e9",
         "locator": {
           "kind": "symbol",
@@ -273,7 +327,7 @@
     },
     {
       "anchor": {
-        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
         "content": "sha256:165b5bca4924339283d321fbc12a38dd38035fee79817670375987d3874f100c",
         "locator": {
           "kind": "symbol",
@@ -291,7 +345,7 @@
     },
     {
       "anchor": {
-        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
         "content": "sha256:32d3cfe45f3e686887420c3d1c12238ee92357fcd5a908991130c9e2682a3b5c",
         "locator": {
           "kind": "symbol",
@@ -309,7 +363,7 @@
     },
     {
       "anchor": {
-        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
         "content": "sha256:55522bfc9eddfbf4c76d0f3001f07edc19a785adb328b98ef890cf968e8c508c",
         "locator": {
           "kind": "symbol",
@@ -327,7 +381,7 @@
     },
     {
       "anchor": {
-        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
         "content": "sha256:18b9441f7bc9bde50d702af7658140c385daa171709278b981e259bb4741979c",
         "locator": {
           "kind": "symbol",
@@ -345,8 +399,8 @@
     },
     {
       "anchor": {
-        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
-        "content": "sha256:55e717bef3c2ebfb74a8e17c44a7109fa776ef2d58cf80e3fac7dd120d63b310",
+        "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
+        "content": "sha256:5a567756a9879ccaf50a0d4c2b6c649e326b59a0e4ed8ea3968e7fbf63522aa0",
         "locator": {
           "kind": "symbol",
           "name": "_evaluate_under_roots"
@@ -363,7 +417,7 @@
     },
     {
       "anchor": {
-        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
         "content": "sha256:db9aa48bb77bfcdabea86208e36b556f4209118da4d06e34afbd586af56cdf27",
         "locator": {
           "kind": "symbol",
@@ -381,8 +435,8 @@
     },
     {
       "anchor": {
-        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
-        "content": "sha256:55e717bef3c2ebfb74a8e17c44a7109fa776ef2d58cf80e3fac7dd120d63b310",
+        "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
+        "content": "sha256:5a567756a9879ccaf50a0d4c2b6c649e326b59a0e4ed8ea3968e7fbf63522aa0",
         "locator": {
           "kind": "symbol",
           "name": "_evaluate_under_roots"
@@ -399,8 +453,8 @@
     },
     {
       "anchor": {
-        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
-        "content": "sha256:95244fea5a4a78fba942d165a3e645d3765d2540b5a851d0c3e397de4e7bd469",
+        "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
+        "content": "sha256:4419dffecf7afc2a78f7e8d76e2f4e796ff0f0391494ca4a8e739d09a260d07e",
         "locator": {
           "kind": "symbol",
           "name": "_evaluate_snapshot"
@@ -417,7 +471,7 @@
     },
     {
       "anchor": {
-        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
         "content": "sha256:165b5bca4924339283d321fbc12a38dd38035fee79817670375987d3874f100c",
         "locator": {
           "kind": "symbol",
@@ -435,8 +489,8 @@
     },
     {
       "anchor": {
-        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
-        "content": "sha256:a5b5753e3326af1b1a8b276eff725ec029ad8bc5c39bc04853e578383a51bf63",
+        "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
+        "content": "sha256:646120c182c8527dc6ed040b68044431117ab4f04e60d9e9ecdea9cab33365e5",
         "locator": {
           "kind": "symbol",
           "name": "_confirm_single_external"
@@ -453,7 +507,7 @@
     },
     {
       "anchor": {
-        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
         "content": "sha256:4dccf319c2cfe7cf1d976df6a0a0e66ad9a8aa147cd318c8421822defe86d03a",
         "locator": {
           "kind": "symbol",
@@ -487,8 +541,8 @@
         },
         {
           "anchor": {
-            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
-            "content": "sha256:985d84d4919e74eddc7033489a2c6ff14493acd9e1270ddcb291766be1a3e1db",
+            "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
+            "content": "sha256:30050c65e1ce1df9b1613dd8b01e8cbb311662a1865dcdb8ba9980c796e3ed18",
             "locator": {
               "kind": "file"
             }
@@ -502,7 +556,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
             "content": "sha256:4dccf319c2cfe7cf1d976df6a0a0e66ad9a8aa147cd318c8421822defe86d03a",
             "locator": {
               "kind": "symbol",
@@ -514,12 +568,12 @@
       ]
     },
     "2": {
-      "note": "Snapshot evaluation enforces direct-harness ancestry first, delegates empty `under` to `_evaluate_external_spawner` (preferring exact-1 attached external matches with `external-mcp-spawner`, and in create mode settling exact-1 outside-roots detached seat servers across `DETACHED_SEAT_SETTLE_S` after `_check_external_ancestors` with `external-mcp-spawner-detached-seat`), defers sibling `multiple-bound-servers` while `roots == []` until poll deadline, permits unbound servers, and handles `/proc`-absent fallbacks.\n\nAnchor: `_DetachedSettleState`; `_check_external_ancestors`; `_confirm_single_external`; `_evaluate_external_spawner`; `_evaluate_under_roots`; `_evaluate_without_roots`; `_evaluate_snapshot`; `confirm_seat_binding`",
+      "note": "Snapshot evaluation enforces direct-harness ancestry first, delegates empty `under` to `_evaluate_external_spawner` (preferring exact-1 attached external matches with `external-mcp-spawner`, and in create mode settling exact-1 outside-roots detached seat servers across `DETACHED_SEAT_SETTLE_S` after `_check_external_ancestors` with `external-mcp-spawner-detached-seat`, carrying `skipped_ancestors` onto confirmed/failure results and serializing `skippedAncestors` only when non-empty), defers sibling `multiple-bound-servers` while `roots == []` until poll deadline, permits unbound servers, and handles `/proc`-absent fallbacks.\n\nAnchor: `_DetachedSettleState`; `_check_external_ancestors`; `_confirm_single_external`; `_evaluate_external_spawner`; `_evaluate_under_roots`; `_evaluate_without_roots`; `_evaluate_snapshot`; `confirm_seat_binding`",
       "targets": [
         {
           "anchor": {
-            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
-            "content": "sha256:985d84d4919e74eddc7033489a2c6ff14493acd9e1270ddcb291766be1a3e1db",
+            "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
+            "content": "sha256:30050c65e1ce1df9b1613dd8b01e8cbb311662a1865dcdb8ba9980c796e3ed18",
             "locator": {
               "kind": "file"
             }
@@ -533,8 +587,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
-            "content": "sha256:985d84d4919e74eddc7033489a2c6ff14493acd9e1270ddcb291766be1a3e1db",
+            "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
+            "content": "sha256:30050c65e1ce1df9b1613dd8b01e8cbb311662a1865dcdb8ba9980c796e3ed18",
             "locator": {
               "kind": "file"
             }
@@ -548,8 +602,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
-            "content": "sha256:985d84d4919e74eddc7033489a2c6ff14493acd9e1270ddcb291766be1a3e1db",
+            "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
+            "content": "sha256:30050c65e1ce1df9b1613dd8b01e8cbb311662a1865dcdb8ba9980c796e3ed18",
             "locator": {
               "kind": "file"
             }
@@ -563,8 +617,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
-            "content": "sha256:985d84d4919e74eddc7033489a2c6ff14493acd9e1270ddcb291766be1a3e1db",
+            "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
+            "content": "sha256:30050c65e1ce1df9b1613dd8b01e8cbb311662a1865dcdb8ba9980c796e3ed18",
             "locator": {
               "kind": "file"
             }
@@ -578,7 +632,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
             "content": "sha256:8c10dd29f8eba070f2bcfa294de0e000f0d5f56e6196711d7ebb4ed1a37abdb0",
             "locator": {
               "kind": "symbol",
@@ -589,8 +643,8 @@
         },
         {
           "anchor": {
-            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
-            "content": "sha256:95244fea5a4a78fba942d165a3e645d3765d2540b5a851d0c3e397de4e7bd469",
+            "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
+            "content": "sha256:4419dffecf7afc2a78f7e8d76e2f4e796ff0f0391494ca4a8e739d09a260d07e",
             "locator": {
               "kind": "symbol",
               "name": "_evaluate_snapshot"
@@ -605,8 +659,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
-            "content": "sha256:985d84d4919e74eddc7033489a2c6ff14493acd9e1270ddcb291766be1a3e1db",
+            "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
+            "content": "sha256:30050c65e1ce1df9b1613dd8b01e8cbb311662a1865dcdb8ba9980c796e3ed18",
             "locator": {
               "kind": "file"
             }
@@ -620,7 +674,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
             "content": "sha256:55522bfc9eddfbf4c76d0f3001f07edc19a785adb328b98ef890cf968e8c508c",
             "locator": {
               "kind": "symbol",
@@ -631,7 +685,7 @@
         },
         {
           "anchor": {
-            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
             "content": "sha256:41ecad646d5753ff354ea57ddc83bc19c83af4f58c409233731d80786fe999e9",
             "locator": {
               "kind": "symbol",
@@ -647,7 +701,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+            "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
             "content": "sha256:6b604b0c03aa90765f02bb41a65c115a268a78130c3689c788ca6b8e3b964471",
             "locator": {
               "kind": "symbol",
@@ -659,7 +713,7 @@
         },
         {
           "anchor": {
-            "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+            "blob": "42ae2dfa68f7635714728abcf61dbb6ab4974c7e",
             "content": "sha256:3e356e4906489459c4cd1d4f920b2f2ac54ce7db9952575d1a6ab670a0041823",
             "locator": {
               "kind": "symbol",
