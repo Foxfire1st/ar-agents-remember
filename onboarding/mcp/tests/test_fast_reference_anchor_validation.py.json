@@ -1,0 +1,205 @@
+{
+  "path": "mcp/tests/test_fast_reference_anchor_validation.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "ce12d67ecc7a92cd5982c05128c6efc5a11bc947",
+        "content": "sha256:8e0a94bd95d277c681c29214b88efeb8362adb48a2f4a33862f40a78179fc507",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_blob_lines_matches_reference_rejoin_across_edge_cases"
+        }
+      },
+      "facet": "Proves blob_lines matches the reference LF-only splitlines+rejoin output byte-for-byte across empty, LF, CRLF, lone CR, VT, FF, NEL, missing trailing newline, and non-UTF-8 payloads.",
+      "id": "PRF-03E1Q6",
+      "invariant": "INV-4ZZKD3",
+      "origin": {
+        "handoffEntry": "FEA-R06@v1 §4",
+        "leaf": "261130-FEA-L6"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "ce12d67ecc7a92cd5982c05128c6efc5a11bc947",
+        "content": "sha256:11e35695996a6996714fe7fd26a5c030d6cc6fc0479dbd0d29bd9ac0eed50074",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_observations_of_preserves_unavailable_absent_and_unsupported_grammar_paths"
+        }
+      },
+      "facet": "Proves _ObservedFileCache caches SourceFileUnavailableError and absent reads once per path, preserves not-indexed and stale:path-absent across shared anchors, and skips extents.definitions on unsupported grammars.",
+      "id": "PRF-1VFQDP",
+      "invariant": "INV-RDJYQR",
+      "origin": {
+        "handoffEntry": "FEA-R06@v1 §3",
+        "leaf": "261130-FEA-L6"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "ce12d67ecc7a92cd5982c05128c6efc5a11bc947",
+        "content": "sha256:13994240d3727227c4d4114ad34cccaf8cddcc8a1a72afefe1c9a188d5076b82",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_observations_of_bounds_per_file_work_and_scope_entries_across_anchor_counts"
+        }
+      },
+      "facet": "Proves observations_of enters repository_language_set_scope once and computes git_blob_id, blob_lines, and extents.definitions at most once per unique file across scaling anchor counts while still refusing same-blob wrong-content anchors.",
+      "id": "PRF-2RSK33",
+      "invariant": "INV-RDJYQR",
+      "origin": {
+        "handoffEntry": "FEA-R06@v1 §3",
+        "leaf": "261130-FEA-L6"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "ce12d67ecc7a92cd5982c05128c6efc5a11bc947",
+        "content": "sha256:f48f17c846b09fa9bfdffe5b936ac5dc2262989cf4f0d7e0534bfe7b6e561677",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_select_platform_wheel_memoizes_sys_tags_and_reacts_to_inputs"
+        }
+      },
+      "facet": "Proves select_platform_wheel scans sys_tags() at most once across repeated and distinct wheel tuples, skips invalid wheel filenames, and keeps resolve_language_cache_root dynamic across AR_LANGUAGE_CACHE changes.",
+      "id": "PRF-G1HWWN",
+      "invariant": "INV-9DNP9J",
+      "origin": {
+        "handoffEntry": "FEA-R06@v1 §2",
+        "leaf": "261130-FEA-L6"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "ce12d67ecc7a92cd5982c05128c6efc5a11bc947",
+        "content": "sha256:c82fec8048ae23bc0e1f99e110f09c6a9619f49b93cb433ed3696ef1bd32a447",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_repeated_calls_stay_independent_across_mutations_and_reuse_within_call"
+        }
+      },
+      "facet": "Proves repeated check_references and fix_references calls reuse definitions within one traversal, reflect between-call file mutations immediately, clear extents._definitions_in_call, and preserve default vs explicit lines/bound parity.",
+      "id": "PRF-Z5TEGP",
+      "invariant": "INV-RDJYQR",
+      "origin": {
+        "handoffEntry": "FEA-R06@v1 §3",
+        "leaf": "261130-FEA-L6"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`blob_lines` matches the reference LF-only splitlines+rejoin behavior byte-for-byte across empty, CR, CRLF, VT, FF, NEL, missing-newline, and non-UTF-8 inputs.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ce12d67ecc7a92cd5982c05128c6efc5a11bc947",
+            "content": "sha256:8e0a94bd95d277c681c29214b88efeb8362adb48a2f4a33862f40a78179fc507",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_blob_lines_matches_reference_rejoin_across_edge_cases"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "`select_platform_wheel` invokes `sys_tags()` at most once across repeated and distinct wheel tuples, ignores invalid wheel names, and leaves `resolve_language_cache_root` dynamic across `AR_LANGUAGE_CACHE` overrides.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ce12d67ecc7a92cd5982c05128c6efc5a11bc947",
+            "content": "sha256:f48f17c846b09fa9bfdffe5b936ac5dc2262989cf4f0d7e0534bfe7b6e561677",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_select_platform_wheel_memoizes_sys_tags_and_reacts_to_inputs"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "`observations_of` bounds `git_blob_id`, `blob_lines`, `extents.definitions`, and `repository_language_set_scope` to one call per unique file across scaling anchor counts while still refusing same-blob wrong-content anchors and clearing `_definitions_in_call`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ce12d67ecc7a92cd5982c05128c6efc5a11bc947",
+            "content": "sha256:13994240d3727227c4d4114ad34cccaf8cddcc8a1a72afefe1c9a188d5076b82",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_observations_of_bounds_per_file_work_and_scope_entries_across_anchor_counts"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "`observations_of` caches per-path `SourceFileUnavailableError` (`not-indexed`) and absent (`stale:path-absent`) reads once and skips `extents.definitions` on unsupported-grammar symbol anchors.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ce12d67ecc7a92cd5982c05128c6efc5a11bc947",
+            "content": "sha256:11e35695996a6996714fe7fd26a5c030d6cc6fc0479dbd0d29bd9ac0eed50074",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_observations_of_preserves_unavailable_absent_and_unsupported_grammar_paths"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "5": {
+      "note": "Repeated `check_references` and `fix_references` calls stay independent across file mutations while reusing definitions within one call and preserving default vs explicit `lines`/`bound` parity in `located` and `refreshed_anchor`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ce12d67ecc7a92cd5982c05128c6efc5a11bc947",
+            "content": "sha256:c82fec8048ae23bc0e1f99e110f09c6a9619f49b93cb433ed3696ef1bd32a447",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_repeated_calls_stay_independent_across_mutations_and_reuse_within_call"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "6": {
+      "note": "Registered in the `unit-regression` lane of `test-evidence-lanes.toml` and in the `evidence-lifecycle.toml` consumer catalog.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "content": "sha256:03960988c9ef6749f40a667e748180ad7c58fc120d4ebb26658f62ab0f3017d2",
+            "locator": {
+              "end": 199,
+              "kind": "line_range",
+              "start": 199
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "content": "sha256:03960988c9ef6749f40a667e748180ad7c58fc120d4ebb26658f62ab0f3017d2",
+            "locator": {
+              "end": 325,
+              "kind": "line_range",
+              "start": 325
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

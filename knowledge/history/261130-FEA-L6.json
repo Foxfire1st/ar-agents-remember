@@ -1,0 +1,1033 @@
+{
+  "closed": true,
+  "leaf": "261130-FEA-L6",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-03T17:11:58+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261130-FEA-L6",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "7d2b5f81-4e6c-4a93-8b10-2c9d4e7f6135",
+      "task": "261130-FEA"
+    },
+    "reviewer": {
+      "at": "2026-12-03T17:11:58+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261130-FEA-L6",
+      "model": "gemini-4-neon-high",
+      "role": "reviewer",
+      "seat": "4c9e2f10-7a3b-4d68-9e12-5b8a3f7d2041",
+      "task": "261130-FEA"
+    },
+    "round": 1,
+    "tree": "db5c5bac6f3df987ab20a91f807a624e9a6c873d",
+    "verdictRef": "notes/reports/reviewer/4c9e2f10-7a3b-4d68-9e12-5b8a3f7d2041/role-launch/261130-FEA-L6-reviewer-4c9e2f10-7a3b-4d68-9e12-5b8a3f7d2041.memory-review-r1-verdict.md"
+  },
+  "rows": [
+    {
+      "considered": [
+        "FAM-04M3Z0",
+        "FAM-CSVQBJ",
+        "FAM-VDDPC6"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-0NBQVT",
+      "items": [],
+      "reason": "Per-call local reference-anchor traversal caching stands beside ungrouped INV-033XSD, INV-BTF5NF, and INV-2NCG51 rather than changing Lean identity, language catalog, or first-baseline family guarantees.",
+      "revision": 1,
+      "subject": "membership:INV-RDJYQR"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-0T4FRH",
+      "items": [
+        "sha256:6f917861a0ebe85f90f30498b9070df96701b123ed87f08b72a3b07f04dcba75"
+      ],
+      "reason": "Updated Code Commentary and re-authored references [1], [4], [5], [7], [8], [10], [28] for single-scope observations_of, call-local _ObservedFileCache, mandatory same-blob content checks, and optional pre-split lines plumbing.",
+      "sources": [
+        {
+          "blob": "02d6f12811f799b0e6d899e163dcda301cd9118b",
+          "path": "mcp/src/agents_remember/memory_quality/reference_anchors.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/memory_quality/reference_anchors.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1560b69f6d3f105a05e77f5fb1d7e0924fc19ddb",
+            "content": "sha256:0cae0501bf752d453e5c915ef97bcd83b54d91d630a7afd89e4ece24de902930",
+            "locator": {
+              "kind": "symbol",
+              "name": "fix_references"
+            },
+            "path": "mcp/src/agents_remember/memory_quality/reference_state.py"
+          },
+          "before": {
+            "blob": "493c84d2081ef9d3875abc7dcb3b2bfa89697409",
+            "content": "sha256:6a333ba109eb8640f9bdc0d9d3ebe9632565700c92fbca86e1d7b271e660f3c0",
+            "locator": {
+              "kind": "symbol",
+              "name": "fix_references"
+            },
+            "path": "mcp/src/agents_remember/memory_quality/reference_state.py"
+          },
+          "id": "RLZ-3XM7BA"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-14GXXA",
+      "items": [
+        "sha256:8db15fd9020f055c1337c481f99586bc0b591010a21cfd6b289bb65d0858d79a"
+      ],
+      "reason": "Re-anchored reference_state.fix_references after entering extents.definition_scope() and adding _WorkingFiles lazy caching; pre-baseline admission and exclude-set preservation are unchanged.",
+      "revision": 1,
+      "subject": "INV-13QTT2"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "content": "sha256:a5d1e3863ae2d3e83d449e57d629c0f61740bd4c4984c142f425d46eddebe18d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "39c41c29aee31fc98a1056f2e462242a9c458dc4",
+            "content": "sha256:d762b682601e0683411ff6dada939e884ca08b32ac78c395d34c269fed1dfa34",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BJ41EY"
+        },
+        {
+          "after": {
+            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "content": "sha256:dba17879bdea5d568ae989b7ec6ffb25185507427b9149774f9ad14af31d4e04",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "0c8fce316c08fcc1ebd7e6d195ee591e43870a8d",
+            "content": "sha256:5da9a1e3921d066adb969754b7eb772e63d886830b86b7be2edd0dffac7e3c15",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-H44S0N"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-1JD81P",
+      "items": [
+        "sha256:3e93196e2555e51a27256979b3b622d21dca4e2fc718bf35e4a82b29299c5f5c"
+      ],
+      "reason": "Re-anchored test-evidence-lanes.toml and evidence-lifecycle.toml after registering test_fast_reference_anchor_validation.py; outside-scratch-root registrations are unchanged.",
+      "revision": 1,
+      "subject": "INV-T8672G"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-226RSP",
+      "items": [
+        "sha256:cb55abd7e1905c519f057c96fb9f11feb3f298c562c656008e9639645c29abfe"
+      ],
+      "reason": "Optional keyword-only lines parameter on private helpers _judged and _judged_range in reference_anchors.py.",
+      "subject": "hunk:sha256:cb55abd7e1905c519f057c96fb9f11feb3f298c562c656008e9639645c29abfe"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-0KYRK9",
+          "revision": 1
+        },
+        {
+          "id": "INV-CK3F9Z",
+          "revision": 1
+        },
+        {
+          "id": "INV-WZ8R0Q",
+          "revision": 1
+        },
+        {
+          "id": "INV-XA55TP",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-3V0ZJA",
+      "items": [
+        "sha256:f084c2c5affb11eb5e0e4fd5a2c553d6b428de2cad8cbcf89d2eba53a519adc0"
+      ],
+      "reason": "Examined all four Lean symbol-anchoring members after re-anchoring INV-0KYRK9 (anchor_state) and INV-CK3F9Z (_locate); Lean declaration identity and uncertain-scope handling are unchanged.",
+      "revision": 1,
+      "subject": "FAM-04M3Z0"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-3WVA5R",
+      "items": [
+        "sha256:0caaf391a94dbe6e5702dd0b6fbdb6a4abd481cc05871ac93d34a1b67c771ad5"
+      ],
+      "reason": "Import-only additions (_ResolvedSource, _refresh_resolved, extents) in reference_anchors.py supporting per-call anchor resolution.",
+      "subject": "hunk:sha256:0caaf391a94dbe6e5702dd0b6fbdb6a4abd481cc05871ac93d34a1b67c771ad5"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "content": "sha256:dba17879bdea5d568ae989b7ec6ffb25185507427b9149774f9ad14af31d4e04",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "0c8fce316c08fcc1ebd7e6d195ee591e43870a8d",
+            "content": "sha256:5da9a1e3921d066adb969754b7eb772e63d886830b86b7be2edd0dffac7e3c15",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-8RHQED"
+        },
+        {
+          "after": {
+            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "content": "sha256:a5d1e3863ae2d3e83d449e57d629c0f61740bd4c4984c142f425d46eddebe18d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "39c41c29aee31fc98a1056f2e462242a9c458dc4",
+            "content": "sha256:d762b682601e0683411ff6dada939e884ca08b32ac78c395d34c269fed1dfa34",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-MC12B0"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-4EB8YW",
+      "items": [
+        "sha256:f9650514369a0c89ec1ec9c637d0ee825bdbee257e8d51e3b12075209a208bd9"
+      ],
+      "reason": "Re-anchored evidence-lifecycle.toml and test-evidence-lanes.toml after canonical registration of test_fast_reference_anchor_validation.py via evidence_lifecycle --write; exact consumer and lane invariants hold.",
+      "revision": 3,
+      "subject": "INV-H1BCMX"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-4F17RT",
+      "items": [
+        "sha256:7c79a4912b58851b3e7f9c7db211298b6541e11899126e026274fea8aa56b111"
+      ],
+      "reason": "Internal split_lines fallback inside _range_matches reusing supplied lines when provided.",
+      "subject": "hunk:sha256:7c79a4912b58851b3e7f9c7db211298b6541e11899126e026274fea8aa56b111"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1560b69f6d3f105a05e77f5fb1d7e0924fc19ddb",
+            "content": "sha256:f11f0637eb3f90effe98578ebbd6f7f1ac7562b288c51a6a3dbd6c3ead72c754",
+            "locator": {
+              "kind": "symbol",
+              "name": "check_references"
+            },
+            "path": "mcp/src/agents_remember/memory_quality/reference_state.py"
+          },
+          "before": {
+            "blob": "493c84d2081ef9d3875abc7dcb3b2bfa89697409",
+            "content": "sha256:981cb1b8c1c59c302393b0a2f45d6dffa2a50357ada803cf7ac4f4317b6714f5",
+            "locator": {
+              "kind": "symbol",
+              "name": "check_references"
+            },
+            "path": "mcp/src/agents_remember/memory_quality/reference_state.py"
+          },
+          "id": "RLZ-EYY1X8"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-4H8XS2",
+      "items": [
+        "sha256:6ffdf6cd88e5c285243d2b88cf84e1c75dd14bcfda3d98579f044f60dc69371c"
+      ],
+      "reason": "Re-anchored reference_state.check_references after entering extents.definition_scope() alongside repository_language_set_scope; local languages.json override and custom library binding semantics are unchanged.",
+      "revision": 1,
+      "subject": "INV-EW1ST5"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4e8fb790b318f14daecde8424b095e76f20b7a1f",
+            "content": "sha256:069d861c3a6a2d806010f4b708ed2e8c4d3662c397677ca8fa91f272853afd1d",
+            "locator": {
+              "kind": "symbol",
+              "name": "PROCESS_MUTABLE_STATES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "before": {
+            "blob": "f8f13457c81cb340a06923a4eec94eef20d84b76",
+            "content": "sha256:d4321833afba54a740aee3c34c41c455b2d4cabd29ee169323446caf00346465",
+            "locator": {
+              "kind": "symbol",
+              "name": "PROCESS_MUTABLE_STATES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "id": "RLZ-1563PY"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-5T1YR5",
+      "items": [
+        "sha256:f96ae1087ae0d5303ae1b399b70f6bf152e606ac85ee109a0b290877e951b3d1"
+      ],
+      "reason": "Re-anchored global_state.PROCESS_MUTABLE_STATES after registering _supported_platform_tags and _select_platform_wheel_cached with _clear_cache; the closed process-state census stays exact.",
+      "revision": 2,
+      "subject": "INV-KE2ZHT"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-6PYNQA",
+      "items": [
+        "sha256:cfaabc171a7c77f4c7d58cdc3064a9215cb676efcb3aedf9908eec90505ad6b7"
+      ],
+      "reason": "Added test_fast_reference_anchor_validation.py to reference-anchor coverage summary and re-authored 13 stale catalog references.",
+      "sources": [
+        {
+          "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        },
+        {
+          "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        },
+        {
+          "blob": "ce12d67ecc7a92cd5982c05128c6efc5a11bc947",
+          "path": "mcp/tests/test_fast_reference_anchor_validation.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-6PZ85J",
+      "items": [
+        "sha256:ce72172fb2c115fd7099a74176faed647cba1a7dc2d8a5519f04a2823bd17234"
+      ],
+      "reason": "Variable rename from lines to split_lines inside _range_matches loop expression.",
+      "subject": "hunk:sha256:ce72172fb2c115fd7099a74176faed647cba1a7dc2d8a5519f04a2823bd17234"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-73HA1C",
+      "items": [
+        "sha256:be28d7bd15544bcc3582b258b44744f78fccc8bc9dc61e680dd3aa682cf1681d"
+      ],
+      "reason": "Added language_cache._select_platform_wheel_cached and _supported_platform_tags to Code Commentary, deduplicated repeated [3]/[14] evidence lines, and re-authored references [3] and [14].",
+      "sources": [
+        {
+          "blob": "4e8fb790b318f14daecde8424b095e76f20b7a1f",
+          "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+        }
+      ],
+      "subject": "onboarding:mcp/test_support/agents_remember_test_support/testing/global_state.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-78KKVH",
+      "items": [
+        "sha256:24525506b5077231b959f58befd9a6c8e8199a2ce57c7e11076b7388e7149bb1"
+      ],
+      "reason": "Recorded test_fast_reference_anchor_validation.py consumer registrations across 12 existing support/fixture rows and re-authored 63 stale whole-file and shifted line-range references.",
+      "sources": [
+        {
+          "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/evidence-lifecycle.toml"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-80H1S5",
+      "items": [
+        "sha256:0661b2f302d9a73b3dacc182a0df51c29442661e6a59297f49c7db3008890791"
+      ],
+      "reason": "Updated Code Commentary and re-authored references [2], [3], [5], [7], [9], [11] for extents.definition_scope(), call-local _WorkingFiles caching, optional lines/bound kwargs, and _ResolvedSource/_refresh_resolved.",
+      "sources": [
+        {
+          "blob": "1560b69f6d3f105a05e77f5fb1d7e0924fc19ddb",
+          "path": "mcp/src/agents_remember/memory_quality/reference_state.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/memory_quality/reference_state.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-83N2ZY",
+      "items": [
+        "sha256:3eb64515e78584ac3ed0a669cce6e8956d7c64ba4c6d088136bf770cf9bed407"
+      ],
+      "reason": "Updated Hot Path Summary and Invariants And Boundaries for language_cache platform-tag memoization and single-scope per-call anchor caches, and re-authored references [74], [79], [87].",
+      "sources": [
+        {
+          "blob": "02d6f12811f799b0e6d899e163dcda301cd9118b",
+          "path": "mcp/src/agents_remember/memory_quality/reference_anchors.py"
+        },
+        {
+          "blob": "1560b69f6d3f105a05e77f5fb1d7e0924fc19ddb",
+          "path": "mcp/src/agents_remember/memory_quality/reference_state.py"
+        },
+        {
+          "blob": "f3d5e50ad56c47028c065a33219490e6e93ab0db",
+          "path": "mcp/src/agents_remember/memory_quality/style/citations/language_cache.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/memory_quality/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-8RE23Q",
+      "items": [
+        "sha256:cf18d75733b93672e9e06c20fca21bd55776eecebe943e2ccbc2dd5dc55e818e"
+      ],
+      "reason": "Import-only typing addition (Sequence from collections.abc) in reference_anchors.py.",
+      "subject": "hunk:sha256:cf18d75733b93672e9e06c20fca21bd55776eecebe943e2ccbc2dd5dc55e818e"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-5YPFVJ",
+          "revision": 4
+        },
+        {
+          "id": "INV-KE2ZHT",
+          "revision": 2
+        },
+        {
+          "id": "INV-KJN5GP",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-9QNJH1",
+      "items": [
+        "sha256:a17458178fa776633f5cfdd5c23d35e50721e6c04675a22cc927ff831237d185"
+      ],
+      "reason": "Examined all three Python test-isolation members after re-anchoring INV-KE2ZHT (PROCESS_MUTABLE_STATES); the two new language_cache @cache helpers are registered with _clear_cache and family guarantee is unchanged.",
+      "revision": 5,
+      "subject": "FAM-3FTGSA"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-AGP4XF",
+      "items": [
+        "sha256:8e46b8920913a7ea3cedcc64753a6f2a7a9a138f7860d9ebcb29460bd4818a5c"
+      ],
+      "reason": "Recorded test_fast_reference_anchor_validation.py in the unit-regression lane summary and re-authored 6 stale whole-file references.",
+      "sources": [
+        {
+          "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test-evidence-lanes.toml"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-APY551",
+      "items": [
+        "sha256:9b90e05b3edee0b216edc7f536a7bac8a3d4241959e53771278ac448de76e842"
+      ],
+      "reason": "Updated Code Commentary and re-authored reference [1] to document @cache _supported_platform_tags and _select_platform_wheel_cached(tuple[WheelArtifact, ...]) alongside dynamic resolve_language_cache_root.",
+      "sources": [
+        {
+          "blob": "f3d5e50ad56c47028c065a33219490e6e93ab0db",
+          "path": "mcp/src/agents_remember/memory_quality/style/citations/language_cache.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/memory_quality/style/citations/language_cache.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4e8fb790b318f14daecde8424b095e76f20b7a1f",
+            "content": "sha256:069d861c3a6a2d806010f4b708ed2e8c4d3662c397677ca8fa91f272853afd1d",
+            "locator": {
+              "kind": "symbol",
+              "name": "PROCESS_MUTABLE_STATES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "before": {
+            "blob": "f8f13457c81cb340a06923a4eec94eef20d84b76",
+            "content": "sha256:d4321833afba54a740aee3c34c41c455b2d4cabd29ee169323446caf00346465",
+            "locator": {
+              "kind": "symbol",
+              "name": "PROCESS_MUTABLE_STATES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "id": "RLZ-FXCVRG"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-BD8Y4P",
+      "items": [
+        "sha256:793543e1e0b3b3f73ade833990abf6431a762c09df1a08a0b1861282cfeff72f"
+      ],
+      "reason": "Re-anchored global_state.PROCESS_MUTABLE_STATES after registering the two new language_cache @cache helpers; zero tree-sitter-* venv dependency and AR_LANGUAGE_CACHE pre-warm guarantees are unchanged.",
+      "revision": 2,
+      "subject": "INV-CSJ1ZD"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1560b69f6d3f105a05e77f5fb1d7e0924fc19ddb",
+            "content": "sha256:46bac87f739688368a2f7985a43217466026d8add0b3fe17f803f2fb1f4d88ec",
+            "locator": {
+              "kind": "symbol",
+              "name": "anchor_state"
+            },
+            "path": "mcp/src/agents_remember/memory_quality/reference_state.py"
+          },
+          "before": {
+            "blob": "493c84d2081ef9d3875abc7dcb3b2bfa89697409",
+            "content": "sha256:f98b639faf9af2bd6b8bcc593729a46563ee400c52f809e5a49d83423b41470c",
+            "locator": {
+              "kind": "symbol",
+              "name": "anchor_state"
+            },
+            "path": "mcp/src/agents_remember/memory_quality/reference_state.py"
+          },
+          "id": "RLZ-B3KDP5"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-CCA8QF",
+      "items": [
+        "sha256:0d385c6cdc12a5f90c569c6b6b58fbf5c376d0191ef315b4ba21eb84b1d7f348"
+      ],
+      "reason": "Re-anchored reference_state.anchor_state after threading call-local _WorkingFiles lines/definitions; uncertain Lean scope is still checked before same-blob short-circuiting.",
+      "revision": 1,
+      "subject": "INV-0KYRK9"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-CFQ1GN",
+      "items": [
+        "sha256:a4a7be8b45b4799598f7f6e6c6003e8115c0b621d0957d41f1a92481d11e0406"
+      ],
+      "reason": "Updated Construction And Operating Model for the two new language_cache reset rows, deduplicated repeated [19]/[28] lines, and re-authored references [19] and [28].",
+      "sources": [
+        {
+          "blob": "4e8fb790b318f14daecde8424b095e76f20b7a1f",
+          "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+        }
+      ],
+      "subject": "onboarding:mcp/test_support/agents_remember_test_support/testing/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-D1ASZW",
+      "items": [
+        "sha256:6570b4a5536b2cd130b0dc3a1fae5311b605c47d16d6773b9864a188c126a3c1"
+      ],
+      "reason": "Forwarding optional lines=lines from _judged to _judged_range.",
+      "subject": "hunk:sha256:6570b4a5536b2cd130b0dc3a1fae5311b605c47d16d6773b9864a188c126a3c1"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-13QTT2",
+          "revision": 1
+        },
+        {
+          "id": "INV-4XD2ZF",
+          "revision": 3
+        },
+        {
+          "id": "INV-DE9ZZF",
+          "revision": 3
+        },
+        {
+          "id": "INV-QR6DSA",
+          "revision": 2
+        },
+        {
+          "id": "INV-TJADR1",
+          "revision": 4
+        }
+      ],
+      "id": "ROW-D7JQBS",
+      "items": [
+        "sha256:0b62a3833b6982c2020680de33e2c02646ef7892845b44727232f7ca24ed1218"
+      ],
+      "reason": "Examined all five first-baseline members after re-anchoring INV-13QTT2 (fix_references); pre-baseline admission and exclude-set refusal preservation are unchanged.",
+      "revision": 4,
+      "subject": "FAM-VDDPC6"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-559QV5",
+          "revision": 1
+        },
+        {
+          "id": "INV-5FFC2H",
+          "revision": 1
+        },
+        {
+          "id": "INV-AVRNNJ",
+          "revision": 1
+        },
+        {
+          "id": "INV-EW1ST5",
+          "revision": 1
+        },
+        {
+          "id": "INV-KJDERT",
+          "revision": 1
+        },
+        {
+          "id": "INV-KQ8BKK",
+          "revision": 1
+        },
+        {
+          "id": "INV-MMN8G0",
+          "revision": 1
+        },
+        {
+          "id": "INV-TFPK5R",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZYP9YD",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-DE5SKP",
+      "items": [
+        "sha256:787fa072651c0d31c720da8340e2ea008b969ee67b4bc2add786efd94ee7e14d"
+      ],
+      "reason": "Examined all nine language-catalog/LanguageSet members after re-anchoring INV-EW1ST5 and INV-KQ8BKK; memoizing platform-tag/wheel selection preserves dynamic AR_LANGUAGE_CACHE and languages.json override reactivity.",
+      "revision": 3,
+      "subject": "FAM-CSVQBJ"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "02d6f12811f799b0e6d899e163dcda301cd9118b",
+            "content": "sha256:d3e44103853583929dff674ac82d281fa723d7b8d633dcb9ae5ae829c6f9bc38",
+            "locator": {
+              "kind": "symbol",
+              "name": "observe"
+            },
+            "path": "mcp/src/agents_remember/memory_quality/reference_anchors.py"
+          },
+          "before": {
+            "blob": "8893dece04922f14cfcbbf99ed77b1cf5e47d0ed",
+            "content": "sha256:6ae3e977a4bc23918a11f3b7c5eb95cbaabdb40ec260ad41551e23935aee6002",
+            "locator": {
+              "kind": "symbol",
+              "name": "observe"
+            },
+            "path": "mcp/src/agents_remember/memory_quality/reference_anchors.py"
+          },
+          "id": "RLZ-Q4HG5W"
+        },
+        {
+          "after": {
+            "blob": "1560b69f6d3f105a05e77f5fb1d7e0924fc19ddb",
+            "content": "sha256:3e8ac925d1132db702fe763f8163f391d743bc62f0beb4b6b54e2afd8a13b851",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/memory_quality/reference_state.py"
+          },
+          "before": {
+            "blob": "493c84d2081ef9d3875abc7dcb3b2bfa89697409",
+            "content": "sha256:34129f78a83030265b5bc28b4d74065b85514fdae9241ccb9f83492310b73e3e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/src/agents_remember/memory_quality/reference_state.py"
+          },
+          "id": "RLZ-Z15J3Z"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-GVGT0C",
+      "items": [
+        "sha256:9ef40e9ef92dd3a5e97761821d0e47cd1fe1ba999d3ef6f8bf7605066305a167"
+      ],
+      "reason": "Re-anchored observe and reference_state.py after adding call-local _ObservedFileCache and _WorkingFiles; _observe_readable still verifies actual_content == recorded_content even when actual == recorded, preserving exact refusal semantics.",
+      "revision": 1,
+      "subject": "INV-033XSD"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "1560b69f6d3f105a05e77f5fb1d7e0924fc19ddb",
+            "content": "sha256:8b571324b18b23af92cb1ffdd4aebacba16dac29ca58ac4ae713c033c290c85f",
+            "locator": {
+              "kind": "symbol",
+              "name": "_locate"
+            },
+            "path": "mcp/src/agents_remember/memory_quality/reference_state.py"
+          },
+          "before": {
+            "blob": "493c84d2081ef9d3875abc7dcb3b2bfa89697409",
+            "content": "sha256:31222f497445e19f666cdd45ee545298c1ca442a542f08a59807a1b58b5a08c1",
+            "locator": {
+              "kind": "symbol",
+              "name": "_locate"
+            },
+            "path": "mcp/src/agents_remember/memory_quality/reference_state.py"
+          },
+          "id": "RLZ-B0W6E2"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-J93TVN",
+      "items": [
+        "sha256:ee1e772c902c44d7916902c05d5990cc5e5aa7d9b5af59e7af5eee173bb8314f"
+      ],
+      "reason": "Re-anchored reference_state._locate after adding optional keyword-only lines and bound parameters; Lean symbol resolution and default lookup behavior are unchanged.",
+      "revision": 1,
+      "subject": "INV-CK3F9Z"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4e8fb790b318f14daecde8424b095e76f20b7a1f",
+            "content": "sha256:069d861c3a6a2d806010f4b708ed2e8c4d3662c397677ca8fa91f272853afd1d",
+            "locator": {
+              "kind": "symbol",
+              "name": "PROCESS_MUTABLE_STATES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "before": {
+            "blob": "f8f13457c81cb340a06923a4eec94eef20d84b76",
+            "content": "sha256:d4321833afba54a740aee3c34c41c455b2d4cabd29ee169323446caf00346465",
+            "locator": {
+              "kind": "symbol",
+              "name": "PROCESS_MUTABLE_STATES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "id": "RLZ-CSYDPS"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-JEBNAZ",
+      "items": [
+        "sha256:622e453d4a0fea0ee08408e56987fd84138f71abf83c85b89783067fff4a30fb"
+      ],
+      "reason": "Re-anchored global_state.PROCESS_MUTABLE_STATES after adding the two language_cache reset rows; LanguageSet extractor versioning and tags_engine.compile_query isolation are unchanged.",
+      "revision": 1,
+      "subject": "INV-KQ8BKK"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-KNE91R",
+      "items": [
+        "sha256:8cc5b56de19da6c70b403fdad111f269d61f4f8f8b8386a96c67b29a56336e33"
+      ],
+      "reason": "Created file card and authored 6 sidecar references covering all 5 deterministic test functions and catalog registrations for the newly added test module.",
+      "sources": [
+        {
+          "blob": "ce12d67ecc7a92cd5982c05128c6efc5a11bc947",
+          "path": "mcp/tests/test_fast_reference_anchor_validation.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_fast_reference_anchor_validation.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "4e8fb790b318f14daecde8424b095e76f20b7a1f",
+            "content": "sha256:069d861c3a6a2d806010f4b708ed2e8c4d3662c397677ca8fa91f272853afd1d",
+            "locator": {
+              "kind": "symbol",
+              "name": "PROCESS_MUTABLE_STATES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "before": {
+            "blob": "f8f13457c81cb340a06923a4eec94eef20d84b76",
+            "content": "sha256:d4321833afba54a740aee3c34c41c455b2d4cabd29ee169323446caf00346465",
+            "locator": {
+              "kind": "symbol",
+              "name": "PROCESS_MUTABLE_STATES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "id": "RLZ-C7MAGV"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-N8A6EN",
+      "items": [
+        "sha256:72530b6cbfdb83e73782194dce56a97212acd48f7c16a99e3bb2ec56eb9faccf"
+      ],
+      "reason": "Re-anchored global_state.PROCESS_MUTABLE_STATES after adding language_cache._supported_platform_tags and _select_platform_wheel_cached reset rows; PAGE_READS and OPEN_OBSERVATIONS reset behavior is unchanged.",
+      "revision": 1,
+      "subject": "INV-7AAS8F"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-NM05Z6",
+      "items": [
+        "sha256:ae65127baad10e4364ebd0fe95ea005d093ccde7cf2ffc92e237585d0a41bc3b"
+      ],
+      "reason": "Forwarding optional lines=lines from _judged_range to _range_matches.",
+      "subject": "hunk:sha256:ae65127baad10e4364ebd0fe95ea005d093ccde7cf2ffc92e237585d0a41bc3b"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "content": "sha256:a5d1e3863ae2d3e83d449e57d629c0f61740bd4c4984c142f425d46eddebe18d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "39c41c29aee31fc98a1056f2e462242a9c458dc4",
+            "content": "sha256:d762b682601e0683411ff6dada939e884ca08b32ac78c395d34c269fed1dfa34",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BNMQ79"
+        },
+        {
+          "after": {
+            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "content": "sha256:dba17879bdea5d568ae989b7ec6ffb25185507427b9149774f9ad14af31d4e04",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "0c8fce316c08fcc1ebd7e6d195ee591e43870a8d",
+            "content": "sha256:5da9a1e3921d066adb969754b7eb772e63d886830b86b7be2edd0dffac7e3c15",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-GEMVNE"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-NZ6E3K",
+      "items": [
+        "sha256:c38fdf14fbe51aa4fa18ab6678d1479b4dc0afaff19bc5cecd99bc66b67dfaa8"
+      ],
+      "reason": "Re-anchored whole-file catalog realizations after registering test_fast_reference_anchor_validation.py in test-evidence-lanes.toml and evidence-lifecycle.toml; silent-end and wake registrations are unchanged.",
+      "revision": 12,
+      "subject": "INV-1ZKP4R"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-QP5DEZ",
+      "items": [
+        "sha256:0600fe1cdd8f6c763c3f65178a7f4739064e3a3d6fe2dff049e1f3b3224585f2"
+      ],
+      "reason": "Optional keyword-only lines parameter on private helper _range_matches in reference_anchors.py; no separate invariant beyond the traversal caching invariant.",
+      "subject": "hunk:sha256:0600fe1cdd8f6c763c3f65178a7f4739064e3a3d6fe2dff049e1f3b3224585f2"
+    },
+    {
+      "considered": [],
+      "disposition": "no_family",
+      "id": "ROW-TE2NZC",
+      "items": [],
+      "reason": "LF-only byte splitting in anchor_content.blob_lines stands alongside ungrouped INV-V2QBEP with no applicable family.",
+      "revision": 1,
+      "subject": "membership:INV-4ZZKD3"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-W83ERX",
+      "items": [
+        "sha256:77543c0e128d32721258bfb0fbbdb822fb8a6643cf715e607ac31eb8526cdb02"
+      ],
+      "reason": "Corrected Code Commentary and re-authored reference [2] to reflect C-speed data.split(b'\\n') LF-only splitting replacing the removed splitlines+rejoin loop.",
+      "sources": [
+        {
+          "blob": "abe3b0c3236396d2dc755b812f1bad5e07417c67",
+          "path": "mcp/src/agents_remember/models/knowledge_files/anchor_content.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/models/knowledge_files/anchor_content.py"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-YRQC2V",
+      "items": [
+        "sha256:94565e4c20694d1a3c0200bcca1f968aa1c1f1aff03512b41729241c18760d1a"
+      ],
+      "reason": "Import-only type annotation update (Tag alongside sys_tags from packaging.tags) in language_cache.py.",
+      "subject": "hunk:sha256:94565e4c20694d1a3c0200bcca1f968aa1c1f1aff03512b41729241c18760d1a"
+    },
+    {
+      "considered": [
+        "FAM-CSVQBJ",
+        "FAM-3FTGSA"
+      ],
+      "disposition": "no_family",
+      "id": "ROW-YVWBDN",
+      "items": [],
+      "reason": "Platform-tag/wheel memoization with PROCESS_MUTABLE_STATES registration is a self-contained performance and isolation invariant that does not alter the joint guarantees of FAM-CSVQBJ or FAM-3FTGSA.",
+      "revision": 1,
+      "subject": "membership:INV-9DNP9J"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-Z265D8",
+      "items": [
+        "sha256:5cdf7da6b0e9100097754336a32e8f67facec37b399751febf75926e86aeaa80"
+      ],
+      "reason": "Reviewed models/overview.md against anchor_content.py; its anchor-content LF-only byte-splitting statement remains accurate verbatim.",
+      "sources": [
+        {
+          "blob": "abe3b0c3236396d2dc755b812f1bad5e07417c67",
+          "path": "mcp/src/agents_remember/models/knowledge_files/anchor_content.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/models/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "content": "sha256:a5d1e3863ae2d3e83d449e57d629c0f61740bd4c4984c142f425d46eddebe18d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "39c41c29aee31fc98a1056f2e462242a9c458dc4",
+            "content": "sha256:d762b682601e0683411ff6dada939e884ca08b32ac78c395d34c269fed1dfa34",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-XQXYDT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-ZA5DTE",
+      "items": [
+        "sha256:2cf5618b6faeeccdc2363157b420c76da0bb2c0666eb940d2360310f65b12d43"
+      ],
+      "reason": "Re-anchored test-evidence-lanes.toml after adding test_fast_reference_anchor_validation.py to unit-regression; surviving lane definitions are unchanged.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-ZTX8VP",
+      "items": [
+        "sha256:11c362809dc73eab342f138c60e011b96b9cdbd50119864fbc1d5429f847210d"
+      ],
+      "reason": "Import-only addition (from functools import cache) in language_cache.py supporting _supported_platform_tags and _select_platform_wheel_cached.",
+      "subject": "hunk:sha256:11c362809dc73eab342f138c60e011b96b9cdbd50119864fbc1d5429f847210d"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:3f1ef2b7c5e87531f1f7083e20a394a6900be8255482a2da726790aeb9427d20",
+      "record": "INV-4ZZKD3",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-03T16:40:34+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261130-FEA-L6",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "7d2b5f81-4e6c-4a93-8b10-2c9d4e7f6135",
+        "task": "261130-FEA"
+      }
+    },
+    {
+      "contentDigest": "sha256:73f7539f34c8f32cf1419c7e9cee6a0e3c4ea3d1c64b0f01d119e5f0e0c9e81a",
+      "record": "INV-9DNP9J",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-03T16:40:34+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261130-FEA-L6",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "7d2b5f81-4e6c-4a93-8b10-2c9d4e7f6135",
+        "task": "261130-FEA"
+      }
+    },
+    {
+      "contentDigest": "sha256:91a4a59d3f5e915bf254b063d6923360204635aef40d68e90db07cf394ac47df",
+      "record": "INV-RDJYQR",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-03T16:40:34+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261130-FEA-L6",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "7d2b5f81-4e6c-4a93-8b10-2c9d4e7f6135",
+        "task": "261130-FEA"
+      }
+    }
+  ]
+}

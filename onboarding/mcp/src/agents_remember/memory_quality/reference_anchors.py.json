@@ -3,8 +3,62 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "8893dece04922f14cfcbbf99ed77b1cf5e47d0ed",
-        "content": "sha256:6ae3e977a4bc23918a11f3b7c5eb95cbaabdb40ec260ad41551e23935aee6002",
+        "blob": "02d6f12811f799b0e6d899e163dcda301cd9118b",
+        "content": "sha256:78085e003240a6fec65e4ab1c24982cec1ad4bacdfe6414f2db5b580a743a80e",
+        "locator": {
+          "kind": "symbol",
+          "name": "_ObservedFileCache"
+        }
+      },
+      "id": "RLZ-6AAJXY",
+      "invariant": "INV-RDJYQR",
+      "origin": {
+        "handoffEntry": "FEA-R06@v1 §3",
+        "leaf": "261130-FEA-L6"
+      },
+      "rationale": "Lazily caches per-path read results (including SourceFileUnavailableError and None), git_blob_id, blob_lines, and extents.definitions strictly within one traversal.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "02d6f12811f799b0e6d899e163dcda301cd9118b",
+        "content": "sha256:aea86ca97aef8d3406e5796200cf3e36ebf14d3241b388fc019192dd81d706ee",
+        "locator": {
+          "kind": "symbol",
+          "name": "_observe_readable"
+        }
+      },
+      "id": "RLZ-CK6W0Y",
+      "invariant": "INV-RDJYQR",
+      "origin": {
+        "handoffEntry": "FEA-R06@v1 §3",
+        "leaf": "261130-FEA-L6"
+      },
+      "rationale": "Reuses cached blob, lines, and definitions for each anchor while always verifying located actual_content == recorded_content even when actual == recorded.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "02d6f12811f799b0e6d899e163dcda301cd9118b",
+        "content": "sha256:f2c0a97ca63fbb091018b704605d2ffd56ff0a208ddcf98897cbae0cf5da2882",
+        "locator": {
+          "kind": "symbol",
+          "name": "observations_of"
+        }
+      },
+      "id": "RLZ-FQQXZE",
+      "invariant": "INV-RDJYQR",
+      "origin": {
+        "handoffEntry": "FEA-R06@v1 §3",
+        "leaf": "261130-FEA-L6"
+      },
+      "rationale": "Enters repository_language_set_scope and extents.definition_scope() once per traversal and scopes a local _ObservedFileCache to the single call.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "02d6f12811f799b0e6d899e163dcda301cd9118b",
+        "content": "sha256:d3e44103853583929dff674ac82d281fa723d7b8d633dcb9ae5ae829c6f9bc38",
         "locator": {
           "kind": "symbol",
           "name": "observe"
@@ -21,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "8893dece04922f14cfcbbf99ed77b1cf5e47d0ed",
+        "blob": "02d6f12811f799b0e6d899e163dcda301cd9118b",
         "content": "sha256:6ce12a4e21da23e557d322ed638c724a1734cfdf4ce4eddcb9fdb439c53ed089",
         "locator": {
           "kind": "symbol",
@@ -44,8 +98,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8893dece04922f14cfcbbf99ed77b1cf5e47d0ed",
-            "content": "sha256:8b5c371e5dbaf780ffd40034b51676aabfeaf55ea2354514805cde8296a5be22",
+            "blob": "02d6f12811f799b0e6d899e163dcda301cd9118b",
+            "content": "sha256:4f1c5e526b2a914d86fb0c1f36fab9436dc67f9202ad892a2a4421af64471665",
             "locator": {
               "kind": "file"
             }
@@ -55,15 +109,26 @@
       ]
     },
     "10": {
-      "note": "Already-parsed sidecars are observed, and the distinct paths are prefetched once.",
+      "note": "`observations_of` prefetches distinct paths once, enters `repository_language_set_scope` and `extents.definition_scope()` once per traversal, and shares per-file read, blob, split-line, and definition caches strictly within that call via `_ObservedFileCache`.",
       "targets": [
         {
           "anchor": {
-            "blob": "8893dece04922f14cfcbbf99ed77b1cf5e47d0ed",
-            "content": "sha256:26ceed3838e1431853300000774efc6a5c725a1d07f7d2a3fabf846ccca698fd",
+            "blob": "02d6f12811f799b0e6d899e163dcda301cd9118b",
+            "content": "sha256:f2c0a97ca63fbb091018b704605d2ffd56ff0a208ddcf98897cbae0cf5da2882",
             "locator": {
               "kind": "symbol",
               "name": "observations_of"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "02d6f12811f799b0e6d899e163dcda301cd9118b",
+            "content": "sha256:78085e003240a6fec65e4ab1c24982cec1ad4bacdfe6414f2db5b580a743a80e",
+            "locator": {
+              "kind": "symbol",
+              "name": "_ObservedFileCache"
             }
           },
           "kind": "code"
@@ -75,7 +140,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8893dece04922f14cfcbbf99ed77b1cf5e47d0ed",
+            "blob": "02d6f12811f799b0e6d899e163dcda301cd9118b",
             "content": "sha256:9aed28b2606fa904294e49503b35bec8d5ab89eb6a5b8f1ff7429c25f33bbc95",
             "locator": {
               "kind": "symbol",
@@ -91,7 +156,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8893dece04922f14cfcbbf99ed77b1cf5e47d0ed",
+            "blob": "02d6f12811f799b0e6d899e163dcda301cd9118b",
             "content": "sha256:5147b19386d762ac5c7fdfbe8b4f44715cd1092458c99417e312f7141349a327",
             "locator": {
               "kind": "symbol",
@@ -107,7 +172,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8893dece04922f14cfcbbf99ed77b1cf5e47d0ed",
+            "blob": "02d6f12811f799b0e6d899e163dcda301cd9118b",
             "content": "sha256:21bf5a8f67bf0b1f1adaa8486e302b27bb3d2ad2f6b6913e82ccd2f8eb3f7aaa",
             "locator": {
               "kind": "symbol",
@@ -123,7 +188,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8893dece04922f14cfcbbf99ed77b1cf5e47d0ed",
+            "blob": "02d6f12811f799b0e6d899e163dcda301cd9118b",
             "content": "sha256:3de639e615d75ff623c8e79cef03a90237d193cc9cdf01b0f40c26866f09ba1a",
             "locator": {
               "kind": "symbol",
@@ -139,12 +204,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8893dece04922f14cfcbbf99ed77b1cf5e47d0ed",
+            "blob": "02d6f12811f799b0e6d899e163dcda301cd9118b",
             "content": "sha256:6ce12a4e21da23e557d322ed638c724a1734cfdf4ce4eddcb9fdb439c53ed089",
             "locator": {
-              "end": 462,
+              "end": 550,
               "kind": "line_range",
-              "start": 418
+              "start": 506
             }
           },
           "kind": "code"
@@ -156,7 +221,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8893dece04922f14cfcbbf99ed77b1cf5e47d0ed",
+            "blob": "02d6f12811f799b0e6d899e163dcda301cd9118b",
             "content": "sha256:6e791f9c7cac1b7ed0d0413baa5a4a0aa056c8643e09a3e2917e7b0f68bca3ca",
             "locator": {
               "kind": "symbol",
@@ -172,7 +237,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8893dece04922f14cfcbbf99ed77b1cf5e47d0ed",
+            "blob": "02d6f12811f799b0e6d899e163dcda301cd9118b",
             "content": "sha256:d416f27ba61e415d8acf3b07cc6a2a45e07f51edea32265d97203d649e79b1fb",
             "locator": {
               "kind": "symbol",
@@ -188,7 +253,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8893dece04922f14cfcbbf99ed77b1cf5e47d0ed",
+            "blob": "02d6f12811f799b0e6d899e163dcda301cd9118b",
             "content": "sha256:4ef86feb302460109e7f31897ec26cd44d9f4c9c546a2998047185bcd4924c0d",
             "locator": {
               "kind": "symbol",
@@ -204,7 +269,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8893dece04922f14cfcbbf99ed77b1cf5e47d0ed",
+            "blob": "02d6f12811f799b0e6d899e163dcda301cd9118b",
             "content": "sha256:d23dafdc2926f2781ed9caf6a52e6f627c6054173fd06a3cfec667774655f024",
             "locator": {
               "kind": "symbol",
@@ -220,7 +285,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8893dece04922f14cfcbbf99ed77b1cf5e47d0ed",
+            "blob": "02d6f12811f799b0e6d899e163dcda301cd9118b",
             "content": "sha256:2589ad76e2c0cc9b9865f388dbe91ebc337093eaaebf418692b9df2820d7e40f",
             "locator": {
               "kind": "symbol",
@@ -368,15 +433,37 @@
       ]
     },
     "28": {
-      "note": "Unavailable source and an absent path have distinct observations.",
+      "note": "Unavailable source and an absent path have distinct observations (`not-indexed` vs `stale:path-absent`), preserved across all anchors sharing the path in `_ObservedFileCache`.",
       "targets": [
         {
           "anchor": {
-            "blob": "8893dece04922f14cfcbbf99ed77b1cf5e47d0ed",
-            "content": "sha256:6ae3e977a4bc23918a11f3b7c5eb95cbaabdb40ec260ad41551e23935aee6002",
+            "blob": "02d6f12811f799b0e6d899e163dcda301cd9118b",
+            "content": "sha256:d3e44103853583929dff674ac82d281fa723d7b8d633dcb9ae5ae829c6f9bc38",
             "locator": {
               "kind": "symbol",
               "name": "observe"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "02d6f12811f799b0e6d899e163dcda301cd9118b",
+            "content": "sha256:291b021241e89eb450bd66bf6bfa0b8cc4fd8f07ff79049ae56585726a45b3e6",
+            "locator": {
+              "kind": "symbol",
+              "name": "_observe_entry"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "02d6f12811f799b0e6d899e163dcda301cd9118b",
+            "content": "sha256:78085e003240a6fec65e4ab1c24982cec1ad4bacdfe6414f2db5b580a743a80e",
+            "locator": {
+              "kind": "symbol",
+              "name": "_ObservedFileCache"
             }
           },
           "kind": "code"
@@ -388,7 +475,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8893dece04922f14cfcbbf99ed77b1cf5e47d0ed",
+            "blob": "02d6f12811f799b0e6d899e163dcda301cd9118b",
             "content": "sha256:2a7d7add4aa608b6412186893e24a0f9c9932d0853c3ead9c96ce44361d594b5",
             "locator": {
               "kind": "symbol",
@@ -400,12 +487,12 @@
       ]
     },
     "4": {
-      "note": "Every start whose same-length lines carry the recorded content.",
+      "note": "Every start whose same-length lines carry the recorded content, accepting optional pre-split `lines`.",
       "targets": [
         {
           "anchor": {
-            "blob": "8893dece04922f14cfcbbf99ed77b1cf5e47d0ed",
-            "content": "sha256:8056641d7f44f844c8344282bca62ebc4c54ba018fe0ca50e8f11dc4b729eb91",
+            "blob": "02d6f12811f799b0e6d899e163dcda301cd9118b",
+            "content": "sha256:465ce3f92777ced96b66919ccbb491024a4f3687a4e6a54a5a471880af5594f1",
             "locator": {
               "kind": "symbol",
               "name": "_range_matches"
@@ -416,14 +503,26 @@
       ]
     },
     "5": {
-      "note": "One anchor's state at one pair, and what closes it, decided through the shipped fixer's function. Anchor: `observe`",
+      "note": "One anchor's state at one pair, and what closes it, decided through the shipped fixer's rule while always verifying located content even on a matching blob.",
       "targets": [
         {
           "anchor": {
-            "blob": "8893dece04922f14cfcbbf99ed77b1cf5e47d0ed",
-            "content": "sha256:8b5c371e5dbaf780ffd40034b51676aabfeaf55ea2354514805cde8296a5be22",
+            "blob": "02d6f12811f799b0e6d899e163dcda301cd9118b",
+            "content": "sha256:d3e44103853583929dff674ac82d281fa723d7b8d633dcb9ae5ae829c6f9bc38",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "observe"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "02d6f12811f799b0e6d899e163dcda301cd9118b",
+            "content": "sha256:aea86ca97aef8d3406e5796200cf3e36ebf14d3241b388fc019192dd81d706ee",
+            "locator": {
+              "kind": "symbol",
+              "name": "_observe_readable"
             }
           },
           "kind": "code"
@@ -435,7 +534,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8893dece04922f14cfcbbf99ed77b1cf5e47d0ed",
+            "blob": "02d6f12811f799b0e6d899e163dcda301cd9118b",
             "content": "sha256:9d597826e9d4f381921728012cdaba95ac89e8d61c480795f07f2d633abea7bb",
             "locator": {
               "kind": "symbol",
@@ -451,8 +550,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8893dece04922f14cfcbbf99ed77b1cf5e47d0ed",
-            "content": "sha256:57572c9d8535ad6ff5119073f7553f6776e83486dff2dd6757834500f54252b5",
+            "blob": "02d6f12811f799b0e6d899e163dcda301cd9118b",
+            "content": "sha256:e244b496315178f42452299822ce842f4d3b893719780864ee7a01f04ad3fc20",
             "locator": {
               "kind": "symbol",
               "name": "_judged"
@@ -467,8 +566,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8893dece04922f14cfcbbf99ed77b1cf5e47d0ed",
-            "content": "sha256:983f7cf3b3e9e2452c4be4593d440a806330268c191996efe7921f261c7e17b1",
+            "blob": "02d6f12811f799b0e6d899e163dcda301cd9118b",
+            "content": "sha256:68f0b260dffc2707de9360303b9fda95a12b7379ca5ad0304d24f5f35cc43c2e",
             "locator": {
               "kind": "symbol",
               "name": "_judged_range"
@@ -483,7 +582,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8893dece04922f14cfcbbf99ed77b1cf5e47d0ed",
+            "blob": "02d6f12811f799b0e6d899e163dcda301cd9118b",
             "content": "sha256:80f33f53202918b3c9ffb936ed91dc0ee9e9e43265b4274fd3dc4b27bc6c3ef8",
             "locator": {
               "kind": "symbol",

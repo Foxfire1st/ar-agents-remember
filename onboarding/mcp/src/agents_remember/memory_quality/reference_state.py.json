@@ -4,8 +4,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "493c84d2081ef9d3875abc7dcb3b2bfa89697409",
-        "content": "sha256:6a333ba109eb8640f9bdc0d9d3ebe9632565700c92fbca86e1d7b271e660f3c0",
+        "blob": "1560b69f6d3f105a05e77f5fb1d7e0924fc19ddb",
+        "content": "sha256:0cae0501bf752d453e5c915ef97bcd83b54d91d630a7afd89e4ece24de902930",
         "locator": {
           "kind": "symbol",
           "name": "fix_references"
@@ -22,8 +22,62 @@
     },
     {
       "anchor": {
-        "blob": "493c84d2081ef9d3875abc7dcb3b2bfa89697409",
-        "content": "sha256:31222f497445e19f666cdd45ee545298c1ca442a542f08a59807a1b58b5a08c1",
+        "blob": "1560b69f6d3f105a05e77f5fb1d7e0924fc19ddb",
+        "content": "sha256:f11f0637eb3f90effe98578ebbd6f7f1ac7562b288c51a6a3dbd6c3ead72c754",
+        "locator": {
+          "kind": "symbol",
+          "name": "check_references"
+        }
+      },
+      "id": "RLZ-5ZX3N3",
+      "invariant": "INV-RDJYQR",
+      "origin": {
+        "handoffEntry": "FEA-R06@v1 §3",
+        "leaf": "261130-FEA-L6"
+      },
+      "rationale": "Enters extents.definition_scope() alongside repository_language_set_scope and threads _WorkingFiles caches through anchor_state.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "1560b69f6d3f105a05e77f5fb1d7e0924fc19ddb",
+        "content": "sha256:0cae0501bf752d453e5c915ef97bcd83b54d91d630a7afd89e4ece24de902930",
+        "locator": {
+          "kind": "symbol",
+          "name": "fix_references"
+        }
+      },
+      "id": "RLZ-6JPTTJ",
+      "invariant": "INV-RDJYQR",
+      "origin": {
+        "handoffEntry": "FEA-R06@v1 §3",
+        "leaf": "261130-FEA-L6"
+      },
+      "rationale": "Enters extents.definition_scope() alongside repository_language_set_scope and threads _WorkingFiles caches through _refresh_document.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "1560b69f6d3f105a05e77f5fb1d7e0924fc19ddb",
+        "content": "sha256:8b571324b18b23af92cb1ffdd4aebacba16dac29ca58ac4ae713c033c290c85f",
+        "locator": {
+          "kind": "symbol",
+          "name": "_locate"
+        }
+      },
+      "id": "RLZ-AXZ7M8",
+      "invariant": "INV-RDJYQR",
+      "origin": {
+        "handoffEntry": "FEA-R06@v1 §3",
+        "leaf": "261130-FEA-L6"
+      },
+      "rationale": "Accepts optional keyword-only lines and bound so callers can reuse pre-split lines and pre-resolved definitions without changing default behavior.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "1560b69f6d3f105a05e77f5fb1d7e0924fc19ddb",
+        "content": "sha256:8b571324b18b23af92cb1ffdd4aebacba16dac29ca58ac4ae713c033c290c85f",
         "locator": {
           "kind": "symbol",
           "name": "_locate"
@@ -40,8 +94,8 @@
     },
     {
       "anchor": {
-        "blob": "493c84d2081ef9d3875abc7dcb3b2bfa89697409",
-        "content": "sha256:f98b639faf9af2bd6b8bcc593729a46563ee400c52f809e5a49d83423b41470c",
+        "blob": "1560b69f6d3f105a05e77f5fb1d7e0924fc19ddb",
+        "content": "sha256:46bac87f739688368a2f7985a43217466026d8add0b3fe17f803f2fb1f4d88ec",
         "locator": {
           "kind": "symbol",
           "name": "anchor_state"
@@ -58,8 +112,8 @@
     },
     {
       "anchor": {
-        "blob": "493c84d2081ef9d3875abc7dcb3b2bfa89697409",
-        "content": "sha256:981cb1b8c1c59c302393b0a2f45d6dffa2a50357ada803cf7ac4f4317b6714f5",
+        "blob": "1560b69f6d3f105a05e77f5fb1d7e0924fc19ddb",
+        "content": "sha256:f11f0637eb3f90effe98578ebbd6f7f1ac7562b288c51a6a3dbd6c3ead72c754",
         "locator": {
           "kind": "symbol",
           "name": "check_references"
@@ -76,8 +130,44 @@
     },
     {
       "anchor": {
-        "blob": "493c84d2081ef9d3875abc7dcb3b2bfa89697409",
-        "content": "sha256:34129f78a83030265b5bc28b4d74065b85514fdae9241ccb9f83492310b73e3e",
+        "blob": "1560b69f6d3f105a05e77f5fb1d7e0924fc19ddb",
+        "content": "sha256:d91e14d11b5f7f2ec17c618dc9b0612ac02b7d2ced412eb591b30dbeb62f3121",
+        "locator": {
+          "kind": "symbol",
+          "name": "refreshed_anchor"
+        }
+      },
+      "id": "RLZ-R04VRA",
+      "invariant": "INV-RDJYQR",
+      "origin": {
+        "handoffEntry": "FEA-R06@v1 §3",
+        "leaf": "261130-FEA-L6"
+      },
+      "rationale": "Accepts optional keyword-only lines and bound and delegates to _refresh_resolved so moved-anchor evaluation reuses precomputed file inputs.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "1560b69f6d3f105a05e77f5fb1d7e0924fc19ddb",
+        "content": "sha256:d1b0e70a5065db59b0b478f73117ddc3259e8e09acce5a5f82a6f27a2db9c171",
+        "locator": {
+          "kind": "symbol",
+          "name": "_WorkingFiles"
+        }
+      },
+      "id": "RLZ-RAQ8ZX",
+      "invariant": "INV-RDJYQR",
+      "origin": {
+        "handoffEntry": "FEA-R06@v1 §3",
+        "leaf": "261130-FEA-L6"
+      },
+      "rationale": "Lazily caches per-path bytes, git_blob_id, blob_lines, and extents.definitions for the lifetime of one check_references or fix_references call.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "1560b69f6d3f105a05e77f5fb1d7e0924fc19ddb",
+        "content": "sha256:3e8ac925d1132db702fe763f8163f391d743bc62f0beb4b6b54e2afd8a13b851",
         "locator": {
           "kind": "file"
         }
@@ -98,7 +188,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "493c84d2081ef9d3875abc7dcb3b2bfa89697409",
+            "blob": "1560b69f6d3f105a05e77f5fb1d7e0924fc19ddb",
             "content": "sha256:5222022946ed0872ef074f7f24e823e660c3d191c7983b3bdcd3731db2da5b2f",
             "locator": {
               "kind": "symbol",
@@ -128,15 +218,26 @@
       ]
     },
     "11": {
-      "note": "Only sidecars holding references are counted or observed; empty maps are skipped, malformed ones unreadable.",
+      "note": "Only sidecars holding references are counted or observed within a single `repository_language_set_scope` and `extents.definition_scope()`; empty maps are skipped, malformed ones unreadable.",
       "targets": [
         {
           "anchor": {
-            "blob": "493c84d2081ef9d3875abc7dcb3b2bfa89697409",
-            "content": "sha256:981cb1b8c1c59c302393b0a2f45d6dffa2a50357ada803cf7ac4f4317b6714f5",
+            "blob": "1560b69f6d3f105a05e77f5fb1d7e0924fc19ddb",
+            "content": "sha256:f11f0637eb3f90effe98578ebbd6f7f1ac7562b288c51a6a3dbd6c3ead72c754",
             "locator": {
               "kind": "symbol",
               "name": "check_references"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "1560b69f6d3f105a05e77f5fb1d7e0924fc19ddb",
+            "content": "sha256:07a0bef1bc7377859aacb0aef7f7b38f3f96e55066de087d91841260ec44257f",
+            "locator": {
+              "kind": "symbol",
+              "name": "_sidecars"
             }
           },
           "kind": "code"
@@ -144,15 +245,26 @@
       ]
     },
     "2": {
-      "note": "The located bytes of a file, symbol or range locator.",
+      "note": "The located bytes of a file, symbol or range locator, accepting optional pre-split `lines` and pre-resolved `bound`.",
       "targets": [
         {
           "anchor": {
-            "blob": "493c84d2081ef9d3875abc7dcb3b2bfa89697409",
-            "content": "sha256:442660e594b462e1378d62bfd905740e26733b576b88d2f83d3d4e515ecc7cf2",
+            "blob": "1560b69f6d3f105a05e77f5fb1d7e0924fc19ddb",
+            "content": "sha256:f67be46ce9636e9d000f97424d2162b8577c9646953141c643d9e13bbcca53d7",
             "locator": {
               "kind": "symbol",
               "name": "located"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "1560b69f6d3f105a05e77f5fb1d7e0924fc19ddb",
+            "content": "sha256:8b571324b18b23af92cb1ffdd4aebacba16dac29ca58ac4ae713c033c290c85f",
+            "locator": {
+              "kind": "symbol",
+              "name": "_locate"
             }
           },
           "kind": "code"
@@ -160,12 +272,12 @@
       ]
     },
     "3": {
-      "note": "The working-tree citation check reports an uncertain Lean key as unverifiable before considering an equal blob.",
+      "note": "The working-tree citation check reports an uncertain Lean key as unverifiable before considering an equal blob and reuses per-call `_WorkingFiles` caches.",
       "targets": [
         {
           "anchor": {
-            "blob": "493c84d2081ef9d3875abc7dcb3b2bfa89697409",
-            "content": "sha256:f98b639faf9af2bd6b8bcc593729a46563ee400c52f809e5a49d83423b41470c",
+            "blob": "1560b69f6d3f105a05e77f5fb1d7e0924fc19ddb",
+            "content": "sha256:46bac87f739688368a2f7985a43217466026d8add0b3fe17f803f2fb1f4d88ec",
             "locator": {
               "kind": "symbol",
               "name": "anchor_state"
@@ -175,11 +287,11 @@
         },
         {
           "anchor": {
-            "blob": "493c84d2081ef9d3875abc7dcb3b2bfa89697409",
-            "content": "sha256:6d63bbaf8d5a866d9817c9baf298afafcd70c7f6920a11b44db26bd6e70d3554",
+            "blob": "1560b69f6d3f105a05e77f5fb1d7e0924fc19ddb",
+            "content": "sha256:d1b0e70a5065db59b0b478f73117ddc3259e8e09acce5a5f82a6f27a2db9c171",
             "locator": {
               "kind": "symbol",
-              "name": "git_blob_id"
+              "name": "_WorkingFiles"
             }
           },
           "kind": "code"
@@ -204,14 +316,37 @@
       ]
     },
     "5": {
-      "note": "The fixer refreshes a changed blob when the locator still resolves to the recorded bytes. It re-records a moved range when exactly one range of the original length matches those bytes. Cases that remain unresolved after mechanical repair, including uncertain Lean scope, require Curator judgment.",
+      "note": "The fixer refreshes a changed blob when the locator still resolves to the recorded bytes and re-records a moved range when exactly one range of the original length matches those bytes, reusing precomputed `_ResolvedSource` inputs; cases that remain unresolved after mechanical repair, including uncertain Lean scope, require Curator judgment.",
       "targets": [
         {
           "anchor": {
-            "blob": "493c84d2081ef9d3875abc7dcb3b2bfa89697409",
-            "content": "sha256:34129f78a83030265b5bc28b4d74065b85514fdae9241ccb9f83492310b73e3e",
+            "blob": "1560b69f6d3f105a05e77f5fb1d7e0924fc19ddb",
+            "content": "sha256:d91e14d11b5f7f2ec17c618dc9b0612ac02b7d2ced412eb591b30dbeb62f3121",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "refreshed_anchor"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "1560b69f6d3f105a05e77f5fb1d7e0924fc19ddb",
+            "content": "sha256:10bff5a3a6df2a56eea11e5837c1e572918fbc0a54b51943893a7b106bc878dd",
+            "locator": {
+              "kind": "symbol",
+              "name": "_refresh_resolved"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "1560b69f6d3f105a05e77f5fb1d7e0924fc19ddb",
+            "content": "sha256:dde8b969475af0da687c8ab5c191604bdf0fbb7bc5bba0241845760f5c6ec6c9",
+            "locator": {
+              "kind": "symbol",
+              "name": "_refresh_document"
             }
           },
           "kind": "code"
@@ -237,12 +372,12 @@
       ]
     },
     "7": {
-      "note": "The mechanical fixer scopes one sidecar, names unreadable sidecars, and skips the explicit authoring-refused exclusion set before refresh or write.",
+      "note": "The mechanical fixer enters `repository_language_set_scope` and `extents.definition_scope()`, scopes one sidecar, names unreadable sidecars, and skips the explicit authoring-refused exclusion set before refresh or write.",
       "targets": [
         {
           "anchor": {
-            "blob": "493c84d2081ef9d3875abc7dcb3b2bfa89697409",
-            "content": "sha256:6a333ba109eb8640f9bdc0d9d3ebe9632565700c92fbca86e1d7b271e660f3c0",
+            "blob": "1560b69f6d3f105a05e77f5fb1d7e0924fc19ddb",
+            "content": "sha256:0cae0501bf752d453e5c915ef97bcd83b54d91d630a7afd89e4ece24de902930",
             "locator": {
               "kind": "symbol",
               "name": "fix_references"
@@ -257,7 +392,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "493c84d2081ef9d3875abc7dcb3b2bfa89697409",
+            "blob": "1560b69f6d3f105a05e77f5fb1d7e0924fc19ddb",
             "content": "sha256:07a0bef1bc7377859aacb0aef7f7b38f3f96e55066de087d91841260ec44257f",
             "locator": {
               "kind": "symbol",
@@ -273,8 +408,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "493c84d2081ef9d3875abc7dcb3b2bfa89697409",
-            "content": "sha256:981cb1b8c1c59c302393b0a2f45d6dffa2a50357ada803cf7ac4f4317b6714f5",
+            "blob": "1560b69f6d3f105a05e77f5fb1d7e0924fc19ddb",
+            "content": "sha256:f11f0637eb3f90effe98578ebbd6f7f1ac7562b288c51a6a3dbd6c3ead72c754",
             "locator": {
               "kind": "symbol",
               "name": "check_references"

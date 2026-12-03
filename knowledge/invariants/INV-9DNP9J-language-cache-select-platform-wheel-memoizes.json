@@ -1,0 +1,49 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Realized across language_cache.py and global_state.py and proved by deterministic call-count and process-state census tests; keying wheel selection on mutable lists or omitting process-state reset would serve stale wheels across overrides or leak cache state between test modules."
+  },
+  "applicability": "Platform wheel selection and cache-root resolution in language_cache.py and process-state test cleanup in global_state.py.",
+  "conditions": [
+    "packaging.tags.sys_tags() priority mapping is memoized once per process in _supported_platform_tags() and reused by _select_platform_wheel_cached(tuple[WheelArtifact, ...]).",
+    "select_platform_wheel converts sequence inputs to immutable tuple[WheelArtifact, ...] keys while skipping invalid wheel filenames and never keying on object identity.",
+    "Both memoized helpers are registered in PROCESS_MUTABLE_STATES with _clear_cache for module-boundary test isolation.",
+    "resolve_language_cache_root stays dynamic across AR_LANGUAGE_CACHE and XDG_STATE_HOME changes."
+  ],
+  "exclusions": [
+    "Local custom shared-library loading bypasses PyPI wheel selection.",
+    "Compiled tree-sitter query caching stays owned by tags_engine.compile_query rather than language_set.py."
+  ],
+  "id": "INV-9DNP9J",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_fast_reference_anchor_validation.py::test_select_platform_wheel_memoizes_sys_tags_and_reacts_to_inputs"
+      ],
+      "path": "curated-handoff.json"
+    },
+    "handoffEntry": "FEA-R06@v1 §2",
+    "leaf": "261130-FEA-L6",
+    "task": "261130-FEA"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "language_cache.select_platform_wheel memoizes packaging.tags.sys_tags() once per process via @cache helpers keyed on immutable tuple[WheelArtifact, ...] and registered in PROCESS_MUTABLE_STATES, while resolve_language_cache_root stays dynamic across AR_LANGUAGE_CACHE changes.",
+  "supersedes": [],
+  "title": "Memoized platform wheel selection with dynamic cache root and test reset",
+  "writer": {
+    "at": "2026-12-03T16:40:34+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261130-FEA-L6",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "7d2b5f81-4e6c-4a93-8b10-2c9d4e7f6135",
+    "task": "261130-FEA"
+  }
+}

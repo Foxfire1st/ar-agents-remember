@@ -1,0 +1,49 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Realized across reference_anchors.py and reference_state.py and proved by call-count, error-preservation, and repeated-mutation tests; retaining cross-call caches would mask file mutations across checks, and short-circuiting content verification on matching blobs would admit corrupt anchors."
+  },
+  "applicability": "Whole-tree reference-anchor observation in reference_anchors.observations_of and sidecar checking/fixing in reference_state.check_references and fix_references.",
+  "conditions": [
+    "observations_of, check_references, and fix_references enter repository_language_set_scope and extents.definition_scope() once per traversal and clear call-local caches on exit.",
+    "Per-path reads (including SourceFileUnavailableError and absent None results), git_blob_id, blob_lines, and extents.definitions are computed lazily at most once per unique path within a single traversal.",
+    "_observe_readable always resolves located bytes and verifies actual_content == recorded_content even when actual_blob equals recorded_blob.",
+    "_locate, located, and refreshed_anchor accept optional keyword-only lines and bound while preserving backward-compatible defaults."
+  ],
+  "exclusions": [
+    "No process-global or cross-call file, blob, split-line, or definition cache is retained in reference_anchors.py or reference_state.py.",
+    "Single-anchor observe() retains its five-argument public signature with a call-local cache."
+  ],
+  "id": "INV-RDJYQR",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_fast_reference_anchor_validation.py::test_observations_of_bounds_per_file_work_and_scope_entries_across_anchor_counts"
+      ],
+      "path": "curated-handoff.json"
+    },
+    "handoffEntry": "FEA-R06@v1 §3",
+    "leaf": "261130-FEA-L6",
+    "task": "261130-FEA"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "reference_anchors.observations_of, reference_state.check_references, and reference_state.fix_references enter repository_language_set_scope and extents.definition_scope() once per traversal and reuse strictly per-call local read, blob-id, split-line, and symbol-definition caches while keeping full actual_content == recorded_content verification on same-blob anchors and repeated-call independence.",
+  "supersedes": [],
+  "title": "Per-call local anchor caches keep content verification and call independence",
+  "writer": {
+    "at": "2026-12-03T16:40:34+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261130-FEA-L6",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "7d2b5f81-4e6c-4a93-8b10-2c9d4e7f6135",
+    "task": "261130-FEA"
+  }
+}

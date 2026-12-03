@@ -11,7 +11,7 @@ and restores. Lives in test support so production plugins do not import test hel
 
 ## Code Commentary
 
-The grammar-parser (`canvas.kit_references._js_language`, `memory_quality.style.citations.grammars._process_typescript_anchor_identifier`, `memory_quality.style.citations.highlights_service._VERIFIED_BUNDLES`, `memory_quality.style.citations.highlights_service._COMPILED_BUNDLES`, `memory_quality.style.citations.highlights_service._HIGHLIGHT_CACHE`, `memory_quality.style.citations.highlights_service._HIGHLIGHT_CACHE_STATS`, `memory_quality.style.citations.language_cache._CUSTOM_DLL_HANDLES`, `memory_quality.style.citations.language_cache._LOADED_LANGUAGES`, `memory_quality.style.citations.language_catalog.load_language_catalog`, `memory_quality.style.citations.language_scanner._REPO_LANGUAGE_SETS`, and `memory_quality.style.citations.tags_engine.compile_query`) and lifecycle-cache reset entries name process-owned caches cleared between test modules via `_clear_cache` or `_clear`. Request scopes clear their own owner maps when they leave.
+The grammar-parser (`canvas.kit_references._js_language`, `memory_quality.style.citations.grammars._process_typescript_anchor_identifier`, `memory_quality.style.citations.highlights_service._VERIFIED_BUNDLES`, `memory_quality.style.citations.highlights_service._COMPILED_BUNDLES`, `memory_quality.style.citations.highlights_service._HIGHLIGHT_CACHE`, `memory_quality.style.citations.highlights_service._HIGHLIGHT_CACHE_STATS`, `memory_quality.style.citations.language_cache._CUSTOM_DLL_HANDLES`, `memory_quality.style.citations.language_cache._LOADED_LANGUAGES`, `memory_quality.style.citations.language_cache._select_platform_wheel_cached`, `memory_quality.style.citations.language_cache._supported_platform_tags`, `memory_quality.style.citations.language_catalog.load_language_catalog`, `memory_quality.style.citations.language_scanner._REPO_LANGUAGE_SETS`, and `memory_quality.style.citations.tags_engine.compile_query`) and lifecycle-cache reset entries name process-owned caches cleared between test modules via `_clear_cache` or `_clear`. Request scopes clear their own owner maps when they leave.
 
 `PROCESS_MUTABLE_STATES` is a closed register of syntactically discovered product process state.
 Each row names its owner, treatment and reason. The four treatments are `restored`, `reset`, `constant for tests` and `quiescent`. The knowledge-index `_builds` dictionary and `_active_temps` set use `quiescent`. The cache owns their cleanup. The in-process thread success and failure tests check both collections for the fixture directory after the threads finish.
@@ -59,7 +59,7 @@ whose contract deliberately sets process state.
 
 - Process snapshot and restore use one typed state owner. [2]
 
-- The closed register gives each registered process state one treatment and a reason, including `highlights_service`, `language_cache`, `language_catalog`, `language_scanner`, and `tags_engine` caches. [3]
+- The closed register gives each registered process state one treatment and a reason, including `highlights_service`, `language_cache` (`_CUSTOM_DLL_HANDLES`, `_LOADED_LANGUAGES`, `_select_platform_wheel_cached`, `_supported_platform_tags`), `language_catalog`, `language_scanner`, and `tags_engine` caches. [3]
 - The register also forgets `PAGE_READS` held opens and `OPEN_OBSERVATIONS` page streams between test modules. [14]
 
 - Resetting loaded owners delegates sweep cleanup and tool-writer cleanup to their resetters. [8]
@@ -69,6 +69,3 @@ whose contract deliberately sets process state.
 - The reset register clears `canvas.kit_references._js_language` with `_clear_cache` between test modules to forget loaded JavaScript grammar memoization. [13]
 - The handed-over-children resetter reaps without blocking, drops ended children and ids that are no longer this process's children, and keeps a running child; the serving-way resetter declares the default way again. [15]
 - The register rows name `mcp.seat.children._handed_over` and `mcp.serving_way._declared` with those resetters. [16]
-
-- The closed register gives each registered process state one treatment and a reason, including `highlights_service`, `language_cache`, `language_catalog`, `language_scanner`, and `tags_engine` caches. [3]
-- The register also forgets `PAGE_READS` held opens and `OPEN_OBSERVATIONS` page streams between test modules. [14]
