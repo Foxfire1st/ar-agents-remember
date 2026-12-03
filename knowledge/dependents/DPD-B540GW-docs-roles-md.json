@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "a495389f4bdd824491fc9e798c39a53e24a06f12",
-    "commit": "b8c568711b892fb5627c486afe42362cb680589c",
+    "codeTree": "44637f9a3b494fae464d67dedb04915ffc18676f",
+    "commit": "43e41d7816daa189343b00da94f61909b345fc97",
     "role": "curator",
-    "statement": "Updated and audited docs/roles.md at Freeze 2 tree a495389f4bdd: documented eager-harness and open-held server-binding confirmation, single retry and zero-live-seats archiving, and ancestrySkippedReason=external-mcp-spawner alongside proc-unavailable while keeping the nine-role table, launcher/start selection, and messaging/wait rules accurate.",
-    "task": "261112-BUG-L80",
+    "statement": "Updated and audited docs/roles.md at Freeze 2 tree 44637f9a3b49: added create-mode 1.0-second settled detached seat-server confirmation (ancestrySkippedReason=external-mcp-spawner-detached-seat) alongside external-mcp-spawner and proc-unavailable while keeping the nine-role table, launcher/start selection, and messaging/wait rules accurate (scripts/check-public-docs.py 54 docs 0 findings).",
+    "task": "261112-BUG-L81",
     "uncommitted": true
   },
   "document": "docs/roles.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 29,
+  "revision": 30,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -181,7 +181,7 @@
       "path": "mcp/src/agents_remember/cli/paseo_role_registry.py"
     },
     {
-      "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
+      "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
     },
@@ -192,14 +192,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-02T23:45:01+01:00",
+    "at": "2026-12-03T16:53:35+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L80",
+    "leaf": "261112-BUG-L81",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "b7f2c918-3e64-4d52-a190-120222270001",
+    "seat": "d7a4c902-3f68-4e94-9c57-120315280001",
     "task": "261112-BUG"
   }
 }

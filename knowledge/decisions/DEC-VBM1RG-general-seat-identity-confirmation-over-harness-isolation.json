@@ -68,8 +68,8 @@
       "alternative": 1,
       "relation": "reconsider_on",
       "target": {
-        "blob": "3542365c4ad20f28accb21f41236a90aa8b9dc25",
-        "content": "sha256:5c333f414295a0e651fc4c59c3af07e9de252b5b1c0310265008bfbf96b40679",
+        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "content": "sha256:4dccf319c2cfe7cf1d976df6a0a0e66ad9a8aa147cd318c8421822defe86d03a",
         "locator": {
           "kind": "symbol",
           "name": "execute_confirmed_launch"
@@ -86,22 +86,19 @@
     "leaf": "261112-BUG-L51",
     "task": "261112-BUG"
   },
-  "revision": 3,
+  "revision": 4,
   "schema": "ar-decision/v1",
   "status": "active",
   "supersedes": [],
   "writer": {
-    "at": "2026-11-30T19:34:01+01:00",
+    "at": "2026-12-03T16:53:35+01:00",
     "by": "agent",
-    "effort": "unknown",
-    "harness": "hermes",
-    "leaf": "261125-DEP-L25",
-    "model": "opencode-go:deepseek-v4.1-flash",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L81",
+    "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "92b24fa5-3153-47f7-904a-ebdace35d027",
-    "task": "261125-DEP",
-    "unknown": {
-      "effort": "the launch receipt does not hold the effort"
-    }
+    "seat": "d7a4c902-3f68-4e94-9c57-120315280001",
+    "task": "261112-BUG"
   }
 }

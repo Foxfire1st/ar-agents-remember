@@ -3,7 +3,43 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
+        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "content": "sha256:db9aa48bb77bfcdabea86208e36b556f4209118da4d06e34afbd586af56cdf27",
+        "locator": {
+          "kind": "symbol",
+          "name": "DETACHED_SEAT_SETTLE_S"
+        }
+      },
+      "id": "RLZ-0WRTRX",
+      "invariant": "INV-JV7S6Y",
+      "origin": {
+        "handoffEntry": "L81-inv-jv7s6y-update",
+        "leaf": "261112-BUG-L81"
+      },
+      "rationale": "Defines the 1.0-second settle window required before create-mode detached external-spawner confirmation succeeds.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "content": "sha256:a5b5753e3326af1b1a8b276eff725ec029ad8bc5c39bc04853e578383a51bf63",
+        "locator": {
+          "kind": "symbol",
+          "name": "_confirm_single_external"
+        }
+      },
+      "id": "RLZ-7577BJ",
+      "invariant": "INV-JV7S6Y",
+      "origin": {
+        "handoffEntry": "L81-inv-jv7s6y-update",
+        "leaf": "261112-BUG-L81"
+      },
+      "rationale": "Applies exact-1 uniqueness, immediate ancestor validation, and detached settling to confirm external-mcp-spawner or external-mcp-spawner-detached-seat.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
         "content": "sha256:8c10dd29f8eba070f2bcfa294de0e000f0d5f56e6196711d7ebb4ed1a37abdb0",
         "locator": {
           "kind": "symbol",
@@ -21,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
+        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
         "content": "sha256:c4861bdc3dc550ae5886d1eef66344b52c411b735233dbb26e296c9ea8498e36",
         "locator": {
           "kind": "symbol",
@@ -39,8 +75,26 @@
     },
     {
       "anchor": {
-        "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
-        "content": "sha256:c02aae52c08a3f4c124b3410f876497aadd9a73d4f838aef8741ae1a73b3d5ee",
+        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "content": "sha256:46de6f48f9736ddcef210aa9826163872a54ed7a3fa39d94d38c6021f31d1de1",
+        "locator": {
+          "kind": "symbol",
+          "name": "_SnapshotContext"
+        }
+      },
+      "id": "RLZ-B56BER",
+      "invariant": "INV-BT54AJ",
+      "origin": {
+        "handoffEntry": "L81-inv-bt54aj-update",
+        "leaf": "261112-BUG-L81"
+      },
+      "rationale": "Carries per-tick detached settle state into snapshot evaluation and resets it whenever direct-harness, attached-external, empty-roots, or no-/proc paths take over.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "content": "sha256:c802b0e987d7cd8f29260a9221a979ad5676ef6f55da87fd8b0fa04a97bda913",
         "locator": {
           "kind": "symbol",
           "name": "confirm_seat_binding"
@@ -52,13 +106,67 @@
         "handoffEntry": "BUG-R51@v1 §2",
         "leaf": "261112-BUG-L51"
       },
-      "rationale": "Polls live server bindings and harness roots, retaining any pending deferred multiple-bound-servers refusal from _evaluate_without_roots while roots==[] and surfacing it at the poll deadline if roots stays empty.",
+      "rationale": "Polls live server bindings and harness roots with opt-in allow_detached_external (default False) and detached_settle_s (default DETACHED_SEAT_SETTLE_S=1.0), retaining any pending deferred multiple-bound-servers refusal from _evaluate_without_roots while roots==[] and surfacing it at the poll deadline.",
       "role": "enforcement"
     },
     {
       "anchor": {
-        "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
-        "content": "sha256:d81c424c948b4e655402add64e5af14c68c888612c827ca22452a6ab9b3c09ea",
+        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "content": "sha256:32d3cfe45f3e686887420c3d1c12238ee92357fcd5a908991130c9e2682a3b5c",
+        "locator": {
+          "kind": "symbol",
+          "name": "_create_confirm_and_send"
+        }
+      },
+      "id": "RLZ-DPMSNR",
+      "invariant": "INV-JV7S6Y",
+      "origin": {
+        "handoffEntry": "L81-inv-jv7s6y-update",
+        "leaf": "261112-BUG-L81"
+      },
+      "rationale": "Passes ctx.allow_detached_external into confirm_seat_binding during create-mode confirmation and single retry.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "content": "sha256:4dccf319c2cfe7cf1d976df6a0a0e66ad9a8aa147cd318c8421822defe86d03a",
+        "locator": {
+          "kind": "symbol",
+          "name": "execute_confirmed_launch"
+        }
+      },
+      "id": "RLZ-EKK0CR",
+      "invariant": "INV-BT54AJ",
+      "origin": {
+        "handoffEntry": "L81-inv-bt54aj-update",
+        "leaf": "261112-BUG-L81"
+      },
+      "rationale": "Sets allow_detached_external=True solely when request.execution.mode == 'create' and keeps open-held attached-only.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "content": "sha256:6ccf109c5f90ed4185adccf5ff4aeacb63ee21ecc432ef63b288304c0cb93008",
+        "locator": {
+          "kind": "symbol",
+          "name": "_AttemptContext"
+        }
+      },
+      "id": "RLZ-FTZ5EQ",
+      "invariant": "INV-BT54AJ",
+      "origin": {
+        "handoffEntry": "L81-inv-bt54aj-update",
+        "leaf": "261112-BUG-L81"
+      },
+      "rationale": "Carries allow_detached_external (default False) from execute_confirmed_launch into _create_confirm_and_send so only mode=create opts into the detached fallback.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "content": "sha256:aad2df3e5a4dfeb60a75655624e2bd989611230e17316fe6b9de6954d23fbd73",
         "locator": {
           "kind": "symbol",
           "name": "_evaluate_without_roots"
@@ -75,8 +183,8 @@
     },
     {
       "anchor": {
-        "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
-        "content": "sha256:67dd05c3d8f0c37aa4d2410e6dd170b4b0d0155c8441b9c7e7620350f4263d2a",
+        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "content": "sha256:18b9441f7bc9bde50d702af7658140c385daa171709278b981e259bb4741979c",
         "locator": {
           "kind": "symbol",
           "name": "_evaluate_external_spawner"
@@ -88,13 +196,31 @@
         "handoffEntry": "L80-inv-jv7s6y-update",
         "leaf": "261112-BUG-L80"
       },
-      "rationale": "Enforces exact-1 attached matching uniqueness, invokes check_record_ancestors_for_foreign_seat for immediate foreign-binding or unreadable-binding refusal, and confirms with ancestryChecked=False and ancestrySkippedReason=external-mcp-spawner when clear.",
+      "rationale": "Prefers exact-1 live attached matching records outside harness roots (external-mcp-spawner), and when none exist and detached settling is enabled (create mode only), falls back to live detached matching records strictly outside roots (external-mcp-spawner-detached-seat) through _confirm_single_external.",
       "role": "enforcement"
     },
     {
       "anchor": {
-        "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
-        "content": "sha256:d81c424c948b4e655402add64e5af14c68c888612c827ca22452a6ab9b3c09ea",
+        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "content": "sha256:3d7924d3b08b12ade49429193e6b3be218e1a23432c17d9e648c649127c924e5",
+        "locator": {
+          "kind": "symbol",
+          "name": "_check_external_ancestors"
+        }
+      },
+      "id": "RLZ-JG6KC7",
+      "invariant": "INV-JV7S6Y",
+      "origin": {
+        "handoffEntry": "L81-inv-jv7s6y-update",
+        "leaf": "261112-BUG-L81"
+      },
+      "rationale": "Runs check_record_ancestors_for_foreign_seat for both attached and detached external matches, failing closed immediately on foreign PASEO_AGENT_ID or unreadable same-UID ancestors.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "content": "sha256:aad2df3e5a4dfeb60a75655624e2bd989611230e17316fe6b9de6954d23fbd73",
         "locator": {
           "kind": "symbol",
           "name": "_evaluate_without_roots"
@@ -111,7 +237,25 @@
     },
     {
       "anchor": {
-        "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
+        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "content": "sha256:c802b0e987d7cd8f29260a9221a979ad5676ef6f55da87fd8b0fa04a97bda913",
+        "locator": {
+          "kind": "symbol",
+          "name": "confirm_seat_binding"
+        }
+      },
+      "id": "RLZ-K472KM",
+      "invariant": "INV-BT54AJ",
+      "origin": {
+        "handoffEntry": "L81-inv-bt54aj-update",
+        "leaf": "261112-BUG-L81"
+      },
+      "rationale": "Keeps allow_detached_external default False and threads _DetachedSettleState across poll ticks.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
         "content": "sha256:41ecad646d5753ff354ea57ddc83bc19c83af4f58c409233731d80786fe999e9",
         "locator": {
           "kind": "symbol",
@@ -129,7 +273,43 @@
     },
     {
       "anchor": {
-        "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
+        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "content": "sha256:165b5bca4924339283d321fbc12a38dd38035fee79817670375987d3874f100c",
+        "locator": {
+          "kind": "symbol",
+          "name": "_DetachedSettleState"
+        }
+      },
+      "id": "RLZ-KDSRYP",
+      "invariant": "INV-JV7S6Y",
+      "origin": {
+        "handoffEntry": "L81-inv-jv7s6y-update",
+        "leaf": "261112-BUG-L81"
+      },
+      "rationale": "Enforces continuous persistence of the matched detached seat server across poll ticks and resets on disappearance or candidate change.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "content": "sha256:32d3cfe45f3e686887420c3d1c12238ee92357fcd5a908991130c9e2682a3b5c",
+        "locator": {
+          "kind": "symbol",
+          "name": "_create_confirm_and_send"
+        }
+      },
+      "id": "RLZ-KK108J",
+      "invariant": "INV-BT54AJ",
+      "origin": {
+        "handoffEntry": "L81-inv-bt54aj-update",
+        "leaf": "261112-BUG-L81"
+      },
+      "rationale": "Forwards ctx.allow_detached_external into confirm_seat_binding for create-mode attempts and retries.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
         "content": "sha256:55522bfc9eddfbf4c76d0f3001f07edc19a785adb328b98ef890cf968e8c508c",
         "locator": {
           "kind": "symbol",
@@ -147,8 +327,26 @@
     },
     {
       "anchor": {
-        "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
-        "content": "sha256:16cb69b56a243e05c88dee6da3f6e4be2bb947970c8df1a6a746cc860fecb501",
+        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "content": "sha256:18b9441f7bc9bde50d702af7658140c385daa171709278b981e259bb4741979c",
+        "locator": {
+          "kind": "symbol",
+          "name": "_evaluate_external_spawner"
+        }
+      },
+      "id": "RLZ-M5BHM3",
+      "invariant": "INV-BT54AJ",
+      "origin": {
+        "handoffEntry": "L81-inv-bt54aj-update",
+        "leaf": "261112-BUG-L81"
+      },
+      "rationale": "Prefers attached external records first and evaluates detached matching records strictly outside harness roots (not _under_roots) only when detached settling is enabled.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "content": "sha256:55e717bef3c2ebfb74a8e17c44a7109fa776ef2d58cf80e3fac7dd120d63b310",
         "locator": {
           "kind": "symbol",
           "name": "_evaluate_under_roots"
@@ -160,13 +358,31 @@
         "handoffEntry": "L80-inv-jv7s6y-update",
         "leaf": "261112-BUG-L80"
       },
-      "rationale": "Preserves direct-harness checks whenever attached bound or unreadable records exist under harness_root_pids and delegates to _evaluate_external_spawner only when under is empty.",
+      "rationale": "Preserves direct-harness checks whenever attached bound or unreadable records exist under harness_root_pids (resetting detached settling) and delegates to _evaluate_external_spawner only when under is empty.",
       "role": "enforcement"
     },
     {
       "anchor": {
-        "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
-        "content": "sha256:16cb69b56a243e05c88dee6da3f6e4be2bb947970c8df1a6a746cc860fecb501",
+        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "content": "sha256:db9aa48bb77bfcdabea86208e36b556f4209118da4d06e34afbd586af56cdf27",
+        "locator": {
+          "kind": "symbol",
+          "name": "DETACHED_SEAT_SETTLE_S"
+        }
+      },
+      "id": "RLZ-R8WD7C",
+      "invariant": "INV-BT54AJ",
+      "origin": {
+        "handoffEntry": "L81-inv-bt54aj-update",
+        "leaf": "261112-BUG-L81"
+      },
+      "rationale": "Defines the 1.0-second continuous-persistence settle window before a create-mode detached external seat server can confirm.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "content": "sha256:55e717bef3c2ebfb74a8e17c44a7109fa776ef2d58cf80e3fac7dd120d63b310",
         "locator": {
           "kind": "symbol",
           "name": "_evaluate_under_roots"
@@ -178,13 +394,13 @@
         "handoffEntry": "bab8f008 (c) 2, detached seat-server binding records",
         "leaf": "261112-BUG-L14"
       },
-      "rationale": "Requires a non-detached record when it confirms under the harness roots.",
+      "rationale": "Requires a non-detached record when confirming under harness roots and resets detached settling when under is non-empty.",
       "role": "enforcement"
     },
     {
       "anchor": {
-        "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
-        "content": "sha256:b9d6b66c59ba89720659e7ca3274750b643c019c97ff9e75da802b470d86b973",
+        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "content": "sha256:95244fea5a4a78fba942d165a3e645d3765d2540b5a851d0c3e397de4e7bd469",
         "locator": {
           "kind": "symbol",
           "name": "_evaluate_snapshot"
@@ -196,13 +412,49 @@
         "handoffEntry": "bab8f008 (c) 2, detached seat-server binding records",
         "leaf": "261112-BUG-L14"
       },
-      "rationale": "Where no process table can be read, confirms the seat only on a non-detached record of it; a detached record never confirms.",
+      "rationale": "Restricts detached external fallback to non-empty roots; without /proc or with roots==[], resets detached settling and confirms only on a non-detached record.",
       "role": "enforcement"
     },
     {
       "anchor": {
-        "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
-        "content": "sha256:5c333f414295a0e651fc4c59c3af07e9de252b5b1c0310265008bfbf96b40679",
+        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "content": "sha256:165b5bca4924339283d321fbc12a38dd38035fee79817670375987d3874f100c",
+        "locator": {
+          "kind": "symbol",
+          "name": "_DetachedSettleState"
+        }
+      },
+      "id": "RLZ-Y45THZ",
+      "invariant": "INV-BT54AJ",
+      "origin": {
+        "handoffEntry": "L81-inv-bt54aj-update",
+        "leaf": "261112-BUG-L81"
+      },
+      "rationale": "Tracks continuous persistence of one detached external seat server by (pid, processStart) across poll ticks and resets whenever the candidate disappears or changes.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "content": "sha256:a5b5753e3326af1b1a8b276eff725ec029ad8bc5c39bc04853e578383a51bf63",
+        "locator": {
+          "kind": "symbol",
+          "name": "_confirm_single_external"
+        }
+      },
+      "id": "RLZ-ZS6QZE",
+      "invariant": "INV-BT54AJ",
+      "origin": {
+        "handoffEntry": "L81-inv-bt54aj-update",
+        "leaf": "261112-BUG-L81"
+      },
+      "rationale": "Enforces exact-1 uniqueness, immediate foreign/unreadable ancestor refusal, and the detached settle window before confirming external-mcp-spawner-detached-seat.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "content": "sha256:4dccf319c2cfe7cf1d976df6a0a0e66ad9a8aa147cd318c8421822defe86d03a",
         "locator": {
           "kind": "symbol",
           "name": "execute_confirmed_launch"
@@ -214,13 +466,13 @@
         "handoffEntry": "BUG-R51@v1 §2",
         "leaf": "261112-BUG-L51"
       },
-      "rationale": "Implements the three-step eager launch (create without prompt, confirm binding, send prompt with skipToolServerWait), held-seat open re-confirmation, single automatic retry under the same requestId, and double-failure refusal with zero live seats.",
+      "rationale": "Implements three-step eager launch (setting allow_detached_external=True solely for mode='create'), attached-only open-held re-confirmation (allow_detached_external=False), single automatic retry under the same requestId, and double-failure refusal with zero live seats.",
       "role": "primary-authority"
     }
   ],
   "references": {
     "1": {
-      "note": "Polling defaults (5 s / 0.1 s), refusal code, and `confirmation_skip_reason` (gating `existingOnly` reconciles, absent task tool server, and `provider_starts_tool_server_at_create` fail-closed eager classification) govern Step 2 gating.\n\nAnchor: `confirmation_skip_reason`",
+      "note": "Polling defaults (5 s / 0.1 s), detached settle window (`DETACHED_SEAT_SETTLE_S = 1.0`), refusal code, and `confirmation_skip_reason` (gating `existingOnly` reconciles, absent task tool server, and `provider_starts_tool_server_at_create` fail-closed eager classification) govern Step 2 gating.\n\nAnchor: `confirmation_skip_reason`",
       "targets": [
         {
           "anchor": {
@@ -235,8 +487,8 @@
         },
         {
           "anchor": {
-            "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
-            "content": "sha256:0b889d1eec6d5c2c9494600b981dfdd94fa97034bd577877f93dc4c0a66a6fb0",
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "content": "sha256:985d84d4919e74eddc7033489a2c6ff14493acd9e1270ddcb291766be1a3e1db",
             "locator": {
               "kind": "file"
             }
@@ -250,8 +502,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
-            "content": "sha256:5c333f414295a0e651fc4c59c3af07e9de252b5b1c0310265008bfbf96b40679",
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "content": "sha256:4dccf319c2cfe7cf1d976df6a0a0e66ad9a8aa147cd318c8421822defe86d03a",
             "locator": {
               "kind": "symbol",
               "name": "execute_confirmed_launch"
@@ -262,12 +514,12 @@
       ]
     },
     "2": {
-      "note": "Snapshot evaluation enforces direct-harness ancestry first, delegates empty `under` to `_evaluate_external_spawner` (exact-1 live attached match + PID-reuse-safe foreign-ancestor check recording `external-mcp-spawner`), defers sibling `multiple-bound-servers` while `roots == []` until poll deadline, permits unbound servers, and handles `/proc`-absent fallbacks.\n\nAnchor: `_under_roots`; `_evaluate_external_spawner`; `_evaluate_under_roots`; `_evaluate_without_roots`; `_evaluate_snapshot`; `_timeout_result`; `confirm_seat_binding`",
+      "note": "Snapshot evaluation enforces direct-harness ancestry first, delegates empty `under` to `_evaluate_external_spawner` (preferring exact-1 attached external matches with `external-mcp-spawner`, and in create mode settling exact-1 outside-roots detached seat servers across `DETACHED_SEAT_SETTLE_S` after `_check_external_ancestors` with `external-mcp-spawner-detached-seat`), defers sibling `multiple-bound-servers` while `roots == []` until poll deadline, permits unbound servers, and handles `/proc`-absent fallbacks.\n\nAnchor: `_DetachedSettleState`; `_check_external_ancestors`; `_confirm_single_external`; `_evaluate_external_spawner`; `_evaluate_under_roots`; `_evaluate_without_roots`; `_evaluate_snapshot`; `confirm_seat_binding`",
       "targets": [
         {
           "anchor": {
-            "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
-            "content": "sha256:0b889d1eec6d5c2c9494600b981dfdd94fa97034bd577877f93dc4c0a66a6fb0",
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "content": "sha256:985d84d4919e74eddc7033489a2c6ff14493acd9e1270ddcb291766be1a3e1db",
             "locator": {
               "kind": "file"
             }
@@ -277,12 +529,12 @@
       ]
     },
     "3": {
-      "note": "Single retry clones the call with a fresh `agentId`, same `requestId`, and `:retry-1` / `:open-retry-1` idempotency key, archives failed attempts, and refuses with zero live seats on double failure.\n\nAnchor: `_retry_launch_call`; `_confirmation_record`; `_refusal_message`; `_archive_attempt`; `_create_confirm_and_send`; `_retry_after_failure`",
+      "note": "Single retry clones the call with a fresh `agentId`, same `requestId`, and `:retry-1` / `:open-retry-1` idempotency key, archives failed attempts, passes `allow_detached_external` through `_create_confirm_and_send`, and refuses with zero live seats on double failure.\n\nAnchor: `_retry_launch_call`; `_confirmation_record`; `_refusal_message`; `_archive_attempt`; `_create_confirm_and_send`; `_retry_after_failure`",
       "targets": [
         {
           "anchor": {
-            "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
-            "content": "sha256:0b889d1eec6d5c2c9494600b981dfdd94fa97034bd577877f93dc4c0a66a6fb0",
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "content": "sha256:985d84d4919e74eddc7033489a2c6ff14493acd9e1270ddcb291766be1a3e1db",
             "locator": {
               "kind": "file"
             }
@@ -292,12 +544,12 @@
       ]
     },
     "4": {
-      "note": "Main launch entry executes the skip path, `open-held` re-confirmation with `skipToolServerWait=True`, or three-step create-confirm-send.\n\nAnchor: `execute_confirmed_launch`",
+      "note": "Main launch entry executes the skip path, `open-held` re-confirmation (`allow_detached_external=False`) with `skipToolServerWait=True`, or three-step create-confirm-send (`allow_detached_external=True`).\n\nAnchor: `execute_confirmed_launch`",
       "targets": [
         {
           "anchor": {
-            "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
-            "content": "sha256:0b889d1eec6d5c2c9494600b981dfdd94fa97034bd577877f93dc4c0a66a6fb0",
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "content": "sha256:985d84d4919e74eddc7033489a2c6ff14493acd9e1270ddcb291766be1a3e1db",
             "locator": {
               "kind": "file"
             }
@@ -311,8 +563,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
-            "content": "sha256:0b889d1eec6d5c2c9494600b981dfdd94fa97034bd577877f93dc4c0a66a6fb0",
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "content": "sha256:985d84d4919e74eddc7033489a2c6ff14493acd9e1270ddcb291766be1a3e1db",
             "locator": {
               "kind": "file"
             }
@@ -322,11 +574,11 @@
       ]
     },
     "6": {
-      "note": "Confirmation rests only on non-detached records; with no harness root found or without `/proc`, the seat stays pending until such a record matches it.",
+      "note": "Under `roots is None` (`/proc` absent) and `roots == []`, confirmation rests strictly on non-detached records (`_attached`), resets detached settle state, and stays pending until an attached record matches.",
       "targets": [
         {
           "anchor": {
-            "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
             "content": "sha256:8c10dd29f8eba070f2bcfa294de0e000f0d5f56e6196711d7ebb4ed1a37abdb0",
             "locator": {
               "kind": "symbol",
@@ -337,8 +589,8 @@
         },
         {
           "anchor": {
-            "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
-            "content": "sha256:b9d6b66c59ba89720659e7ca3274750b643c019c97ff9e75da802b470d86b973",
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "content": "sha256:95244fea5a4a78fba942d165a3e645d3765d2540b5a851d0c3e397de4e7bd469",
             "locator": {
               "kind": "symbol",
               "name": "_evaluate_snapshot"
@@ -349,12 +601,12 @@
       ]
     },
     "7": {
-      "note": "Under harness roots, external spawners, and among siblings of a matched record, detached records neither confirm the seat nor count against it.\n\nAnchor: `_evaluate_under_roots`; `_evaluate_external_spawner`; `_evaluate_without_roots`",
+      "note": "Detached records under harness roots, of other seats, on `open-held`, without harness roots, or without `/proc` neither confirm nor count against the seat; only create-mode outside-roots detached records enter the 1.0 s settle fallback in `_evaluate_external_spawner`.\n\nAnchor: `_evaluate_under_roots`; `_evaluate_external_spawner`; `_confirm_single_external`; `_evaluate_without_roots`",
       "targets": [
         {
           "anchor": {
-            "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
-            "content": "sha256:0b889d1eec6d5c2c9494600b981dfdd94fa97034bd577877f93dc4c0a66a6fb0",
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "content": "sha256:985d84d4919e74eddc7033489a2c6ff14493acd9e1270ddcb291766be1a3e1db",
             "locator": {
               "kind": "file"
             }
@@ -368,7 +620,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
             "content": "sha256:55522bfc9eddfbf4c76d0f3001f07edc19a785adb328b98ef890cf968e8c508c",
             "locator": {
               "kind": "symbol",
@@ -379,7 +631,7 @@
         },
         {
           "anchor": {
-            "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
             "content": "sha256:41ecad646d5753ff354ea57ddc83bc19c83af4f58c409233731d80786fe999e9",
             "locator": {
               "kind": "symbol",
@@ -391,15 +643,27 @@
       ]
     },
     "9": {
-      "note": "The seat-server record tests cover the `--seat` rewrite and detached records with harness roots, without harness roots and without `/proc`.",
+      "note": "The seat-server record tests cover the `--seat` rewrite, detached exclusion across roots/no-roots/no-`/proc`, attached external-spawner confirmation, and create-mode settled detached external-spawner confirmation (`TestDetachedExternalSpawnerConfirmation`).",
       "targets": [
         {
           "anchor": {
-            "blob": "1266ae5dad18334fbf38258eaca6dc155cace9c5",
+            "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
             "content": "sha256:6b604b0c03aa90765f02bb41a65c115a268a78130c3689c788ca6b8e3b964471",
             "locator": {
               "kind": "symbol",
               "name": "TestSeatServerRecords"
+            },
+            "path": "mcp/tests/test_launch_seat_server_records.py"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+            "content": "sha256:3e356e4906489459c4cd1d4f920b2f2ac54ce7db9952575d1a6ab670a0041823",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestDetachedExternalSpawnerConfirmation"
             },
             "path": "mcp/tests/test_launch_seat_server_records.py"
           },

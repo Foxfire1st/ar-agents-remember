@@ -18,7 +18,7 @@ Writes, refreshes and removes a forwarder's own server-binding record, `<binding
 
 ## Relationships
 
-`mcp/seat/forwarder.py::main` creates one `BindingRegistration` and writes the record only after `open_link` has returned a greeted server, so a forwarder that falls back has written none. It removes the record in a `finally` when the session ends. `Session._reopen` refreshes the record with the new server's summary after a lost server. The summary comes from `mcp/seat_server.py::_greeting_binding_info`, which reads the server's binding once through `_process_binding_snapshot` and bounds the unreadable reason to 400 characters. `mcp/seat/wire.py::greeting` carries the summary. `serving/server_bindings.py::live_server_bindings` reads every record and removes those of dead processes. Launch confirmation (`cli/role_launch_confirmation.py::_attached`) rests only on records that are not detached, which for a seat means the forwarder's record.
+`mcp/seat/forwarder.py::main` creates one `BindingRegistration` and writes the record only after `open_link` has returned a greeted server, so a forwarder that falls back has written none. It removes the record in a `finally` when the session ends. `Session._reopen` refreshes the record with the new server's summary after a lost server. The summary comes from `mcp/seat_server.py::_greeting_binding_info`, which reads the server's binding once through `_process_binding_snapshot` and bounds the unreadable reason to 400 characters. `mcp/seat/wire.py::greeting` carries the summary. `serving/server_bindings.py::live_server_bindings` reads every record and removes those of dead processes. Launch confirmation (`cli/role_launch_confirmation.py::_attached`) requires attached records under harness roots, on `open-held`, without harness roots, and without `/proc` (which for a seat means the forwarder's record), and only in create mode with non-empty roots and zero attached records falls back to an exact-1 live detached seat server outside harness roots after a 1.0-second settle window (`_evaluate_external_spawner`).
 
 ## Evidence
 
@@ -32,5 +32,5 @@ Writes, refreshes and removes a forwarder's own server-binding record, `<binding
 - The forwarder writes the record only after a greeted server and removes it when the session ends; a reopened session refreshes it. [8]
 - The seat server puts a bounded binding summary into its greeting. [9]
 - The reader reclaims records of dead processes. [10]
-- Launch confirmation rests only on records that are not detached. [11]
+- Launch confirmation requires attached records under harness roots, on `open-held`, without harness roots, and without `/proc`, falling back to an exact-1 live detached seat server outside roots only in create mode after a 1.0-second settle window. [11]
 - Tests pin writing, refreshing and cleaning the record, and that a forwarder that falls back has written none. [12]
