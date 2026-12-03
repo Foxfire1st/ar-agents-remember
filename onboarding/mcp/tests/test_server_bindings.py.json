@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "65fedb9ad16580fb969412a06c95d0d0d580d715",
+        "blob": "1030ad9125e7e1df96acf94aa83877243664920f",
         "content": "sha256:6bf0f4fead7963c2f486e14a5453b4fc90f01b67e0dbacffb0e992e4c7a1af61",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "65fedb9ad16580fb969412a06c95d0d0d580d715",
+        "blob": "1030ad9125e7e1df96acf94aa83877243664920f",
         "content": "sha256:666056fc18e76f02ddc99040f14196fc971315c58ed6078986417543f88bea55",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,24 @@
     },
     {
       "anchor": {
-        "blob": "65fedb9ad16580fb969412a06c95d0d0d580d715",
+        "blob": "1030ad9125e7e1df96acf94aa83877243664920f",
+        "content": "sha256:5358def0e211487a139303f7a1ddddc76f1216271f3a5a16e6acf6ea506a753d",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_check_record_ancestors_for_foreign_seat_handles_neutral_foreign_pid_reuse_and_uid_rules"
+        }
+      },
+      "facet": "Proves check_record_ancestors_for_foreign_seat skips non-same-UID unreadable ancestors, fails closed on same-UID unreadable environ and recycled direct parentPid, guards recycled deeper ancestors against PID reuse, and flags foreign PASEO_AGENT_ID ancestors.",
+      "id": "PRF-HC0RRM",
+      "invariant": "INV-JV7S6Y",
+      "origin": {
+        "handoffEntry": "L80-inv-jv7s6y-update",
+        "leaf": "261112-BUG-L80"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "1030ad9125e7e1df96acf94aa83877243664920f",
         "content": "sha256:6a84bddb7b84d88c9e83a61a988ccbeabfb7a4931e8956d4d46a781f82258c0e",
         "locator": {
           "kind": "symbol",
@@ -54,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "65fedb9ad16580fb969412a06c95d0d0d580d715",
+        "blob": "1030ad9125e7e1df96acf94aa83877243664920f",
         "content": "sha256:e6530dc03cd7aba18c5d9b64c780937ed4355103ae78f270e7487cb79101c92f",
         "locator": {
           "kind": "symbol",
@@ -71,7 +88,7 @@
     },
     {
       "anchor": {
-        "blob": "65fedb9ad16580fb969412a06c95d0d0d580d715",
+        "blob": "1030ad9125e7e1df96acf94aa83877243664920f",
         "content": "sha256:9a206bbf0d2ae27173692d99bb23cd0425852b2a1830fa0f3780f88ac54f42e7",
         "locator": {
           "kind": "symbol",
@@ -88,7 +105,7 @@
     },
     {
       "anchor": {
-        "blob": "65fedb9ad16580fb969412a06c95d0d0d580d715",
+        "blob": "1030ad9125e7e1df96acf94aa83877243664920f",
         "content": "sha256:70d900a5b404681059c74aa791621fe8424194f2078dcc56b7a4881082e117d9",
         "locator": {
           "kind": "symbol",
@@ -111,7 +128,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "65fedb9ad16580fb969412a06c95d0d0d580d715",
+            "blob": "1030ad9125e7e1df96acf94aa83877243664920f",
             "content": "sha256:6a84bddb7b84d88c9e83a61a988ccbeabfb7a4931e8956d4d46a781f82258c0e",
             "locator": {
               "kind": "symbol",
@@ -127,7 +144,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "65fedb9ad16580fb969412a06c95d0d0d580d715",
+            "blob": "1030ad9125e7e1df96acf94aa83877243664920f",
             "content": "sha256:666056fc18e76f02ddc99040f14196fc971315c58ed6078986417543f88bea55",
             "locator": {
               "kind": "symbol",
@@ -138,7 +155,7 @@
         },
         {
           "anchor": {
-            "blob": "65fedb9ad16580fb969412a06c95d0d0d580d715",
+            "blob": "1030ad9125e7e1df96acf94aa83877243664920f",
             "content": "sha256:92962ab1766a4a8de0f35e2946162e72a456c857155e96b28d0044972169b112",
             "locator": {
               "kind": "symbol",
@@ -149,7 +166,7 @@
         },
         {
           "anchor": {
-            "blob": "65fedb9ad16580fb969412a06c95d0d0d580d715",
+            "blob": "1030ad9125e7e1df96acf94aa83877243664920f",
             "content": "sha256:e6530dc03cd7aba18c5d9b64c780937ed4355103ae78f270e7487cb79101c92f",
             "locator": {
               "kind": "symbol",
@@ -165,7 +182,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "65fedb9ad16580fb969412a06c95d0d0d580d715",
+            "blob": "1030ad9125e7e1df96acf94aa83877243664920f",
             "content": "sha256:70d900a5b404681059c74aa791621fe8424194f2078dcc56b7a4881082e117d9",
             "locator": {
               "kind": "symbol",
@@ -176,7 +193,7 @@
         },
         {
           "anchor": {
-            "blob": "65fedb9ad16580fb969412a06c95d0d0d580d715",
+            "blob": "1030ad9125e7e1df96acf94aa83877243664920f",
             "content": "sha256:d3bdaed122f6414ac6dc1cc3f01094c2cea0888b64028e78edba3aebef552ab7",
             "locator": {
               "kind": "symbol",
@@ -192,7 +209,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "65fedb9ad16580fb969412a06c95d0d0d580d715",
+            "blob": "1030ad9125e7e1df96acf94aa83877243664920f",
             "content": "sha256:8fb9e9f4c70a7475727c146246c443301878d8ee829a66a2731e26b550e0a873",
             "locator": {
               "kind": "symbol",
@@ -203,7 +220,7 @@
         },
         {
           "anchor": {
-            "blob": "65fedb9ad16580fb969412a06c95d0d0d580d715",
+            "blob": "1030ad9125e7e1df96acf94aa83877243664920f",
             "content": "sha256:26a5b4eaeedccd47c5afd9da3ce90ec0f909357ad65308f262c3956b49227162",
             "locator": {
               "kind": "symbol",
@@ -219,7 +236,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "65fedb9ad16580fb969412a06c95d0d0d580d715",
+            "blob": "1030ad9125e7e1df96acf94aa83877243664920f",
             "content": "sha256:9a206bbf0d2ae27173692d99bb23cd0425852b2a1830fa0f3780f88ac54f42e7",
             "locator": {
               "kind": "symbol",
@@ -235,11 +252,27 @@
       "targets": [
         {
           "anchor": {
-            "blob": "65fedb9ad16580fb969412a06c95d0d0d580d715",
+            "blob": "1030ad9125e7e1df96acf94aa83877243664920f",
             "content": "sha256:6bf0f4fead7963c2f486e14a5453b4fc90f01b67e0dbacffb0e992e4c7a1af61",
             "locator": {
               "kind": "symbol",
               "name": "test_detached_binding_record_serialization_keeps_plain_json_compatible"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "7": {
+      "note": "Foreign-ancestor unit test covers seat-neutral daemons, non-same-UID skipping vs same-UID fail-closed unreadable `environ`, deeper foreign `PASEO_AGENT_ID`, recycled deeper-ancestor PID-reuse guard, and recycled direct-parent refusal.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "1030ad9125e7e1df96acf94aa83877243664920f",
+            "content": "sha256:5358def0e211487a139303f7a1ddddc76f1216271f3a5a16e6acf6ea506a753d",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_check_record_ancestors_for_foreign_seat_handles_neutral_foreign_pid_reuse_and_uid_rules"
             }
           },
           "kind": "test"

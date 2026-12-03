@@ -14,10 +14,11 @@ Close cancels the seat's own deferred work. A close during an active turn-end re
 
 The early-clear controls publish a `clearedSeats` marker before, during and after send-back and parent-flush registration, and assert one shared snapshot, one ordered parent pass, the post-publication application of a clear sampled before the last limited read, and the drop of a seat that left the role record.
 
-- The suite holds each early-clear registration point and the single ordered parent pass. [2]
+The Hermes `v0.23.6` wire-name case (`Hermes v0.23.6 editor_agents_remember_task_<8hex> wire names are recognised`) exercises `mcp__editor_agents_remember_task_<8hex>__` bare, `tool_call:`-prefixed, and preview-suffixed titles across `recogniseArTool`, `turnHasHandoff`, `turnHasReturnToParent` (`role_message`, `task_doc`), and awaited-agent `role_start` (with a positive control confirming `WAITING FOR reviewer` notifies the parent when `role_start` is absent).
 
 ## Evidence
 
-
-
 - The host-free suite retains suppression/deferral/retry/restart controls and adds actual parent-wake registration against a mock registry with explicit steer sends. [1]
+
+- The suite holds each early-clear registration point and the single ordered parent pass. [2]
+- Hermes `v0.23.6` `mcp__editor_agents_remember_task_<8hex>__*` wire names are recognised for `role_message`, `task_doc`, and awaited-agent `role_start` (with positive control). [3]

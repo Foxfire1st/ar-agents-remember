@@ -5725,15 +5725,14 @@
       ]
     },
     "426": {
-      "note": "`register_server_binding` writes per-PID binding/ancestry records under `runtime/server-bindings/`, `live_server_bindings` reclaims dead/recycled records, and `harness_root_pids` locates root harness PIDs via `/proc`.",
+      "note": "`register_server_binding` writes per-PID binding/ancestry records under `runtime/server-bindings/`, `live_server_bindings` reclaims dead/recycled records, `harness_root_pids` locates root harness PIDs via `/proc`, and `check_record_ancestors_for_foreign_seat` inspects recorded ancestors with PID-reuse and same-UID fail-closed guards.\n\nAnchor: `_register_process_binding`",
       "targets": [
         {
           "anchor": {
             "blob": "624533d5e0f037c18aa1a6e81f22fd4e0044c31b",
-            "content": "sha256:db2a8fb96dca312c196848e953d14a43306f8c9737b5731d794f137057b84b27",
+            "content": "sha256:ccacc50abbe1b57cbe1d3863a3484daa9341adc3e83b47f276d75d9ff1db2d17",
             "locator": {
-              "kind": "symbol",
-              "name": "_register_process_binding"
+              "kind": "file"
             },
             "path": "mcp/src/agents_remember/mcp/server.py"
           },
@@ -5741,8 +5740,8 @@
         },
         {
           "anchor": {
-            "blob": "ca79c2d48e88c3b6e571cc44f03efcda94c01050",
-            "content": "sha256:5b74c494fc8bd53b97e45ed7b8c5fd1f41e25c983bf3304e90631f82a0f65c34",
+            "blob": "988b130f20c93c786f007aafeb04e61c2ab81345",
+            "content": "sha256:ba7010eaee627d8317382a10891e55b5bbb226ce01f22cc5106bffc32d389447",
             "locator": {
               "kind": "file"
             },
@@ -5753,12 +5752,12 @@
       ]
     },
     "427": {
-      "note": "Eager-provider binding confirmation, single retry with fresh `agentId`, `skipToolServerWait` send, `open-held` re-confirmation, and receipt-apply helpers live in `role_launch_confirmation.py` and its launch callers; deferred held-seat reservation (`role_deferred_held.py`) and create-on-first-message opening (`role_held_opening.py`) defer host creation until first `role_message` and return the live `recipientAgentId` and `bindingConfirmation`.\n\nAnchor: \"mcp/src/agents_remember/cli/role_launch_confirmation.py\"; \"mcp/src/agents_remember/cli/paseo_launch.py\"",
+      "note": "Eager-provider binding confirmation (direct-harness precedence, external-spawner exact-1 + foreign-ancestor guard with `external-mcp-spawner`, transient `roots == []` sibling deferral), single retry with fresh `agentId`, `skipToolServerWait` send, `open-held` re-confirmation, and receipt-apply helpers live in `role_launch_confirmation.py` and its launch callers; deferred held-seat reservation (`role_deferred_held.py`) and create-on-first-message opening (`role_held_opening.py`) defer host creation until first `role_message` and return the live `recipientAgentId` and `bindingConfirmation`.",
       "targets": [
         {
           "anchor": {
-            "blob": "784cc4499115da1ff54defd8d1eb4b739dbef59d",
-            "content": "sha256:f5a6a317c23e9b30bc8c562aeaff9634fa3adc7075d6af93b8e54268fc981889",
+            "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
+            "content": "sha256:0b889d1eec6d5c2c9494600b981dfdd94fa97034bd577877f93dc4c0a66a6fb0",
             "locator": {
               "kind": "file"
             },
@@ -5947,7 +5946,7 @@
         },
         {
           "anchor": {
-            "blob": "784cc4499115da1ff54defd8d1eb4b739dbef59d",
+            "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
             "content": "sha256:8c10dd29f8eba070f2bcfa294de0e000f0d5f56e6196711d7ebb4ed1a37abdb0",
             "locator": {
               "kind": "symbol",
@@ -6492,7 +6491,7 @@
         },
         {
           "anchor": {
-            "blob": "784cc4499115da1ff54defd8d1eb4b739dbef59d",
+            "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
             "content": "sha256:41ecad646d5753ff354ea57ddc83bc19c83af4f58c409233731d80786fe999e9",
             "locator": {
               "kind": "symbol",

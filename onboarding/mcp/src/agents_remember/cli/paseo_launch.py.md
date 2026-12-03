@@ -104,4 +104,3 @@ The launch outcome carries `workspace_preparation` (`created`, `found` or `opene
 - The runtime opens the saved workspace, checks the leaf closing boundary, submits the saved agent call and classifies the reply. [3]
 - The repeatable call binds the selected provider, session choices, workspace and configured tool-server identity. [10]
 - The launch record keeps server-exclusion metadata. The outbound agent payload applies it and marks saved native Antigravity calls existing-only. [12]
-- `LaunchOutcome` carries `binding_confirmation` and `effective_launch_call`, `LaunchExecutionPolicy` configures `create` vs `open-held` confirmation, and `run_launch_call` delegates post-`before_create` execution to `role_launch_confirmation.execute_confirmed_launch`. \ [13]

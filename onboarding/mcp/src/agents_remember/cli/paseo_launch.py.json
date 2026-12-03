@@ -719,7 +719,7 @@
       ]
     },
     "13": {
-      "note": "`LaunchOutcome` carries `binding_confirmation` and `effective_launch_call`, `LaunchExecutionPolicy` configures `create` vs `open-held` confirmation, and `run_launch_call` delegates post-`before_create` execution to `role_launch_confirmation.execute_confirmed_launch`. \\[13]\n\nAnchor: \"mcp/src/agents_remember/cli/paseo_launch.py\"; \"mcp/src/agents_remember/cli/role_launch_confirmation.py\"",
+      "note": "`LaunchOutcome` carries `binding_confirmation` and `effective_launch_call`, `LaunchExecutionPolicy` configures `create` vs `open-held` confirmation, and `run_launch_call` delegates post-`before_create` execution to `role_launch_confirmation.execute_confirmed_launch`.",
       "targets": [
         {
           "anchor": {
@@ -733,8 +733,8 @@
         },
         {
           "anchor": {
-            "blob": "784cc4499115da1ff54defd8d1eb4b739dbef59d",
-            "content": "sha256:f5a6a317c23e9b30bc8c562aeaff9634fa3adc7075d6af93b8e54268fc981889",
+            "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
+            "content": "sha256:0b889d1eec6d5c2c9494600b981dfdd94fa97034bd577877f93dc4c0a66a6fb0",
             "locator": {
               "kind": "file"
             },
@@ -853,7 +853,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "784cc4499115da1ff54defd8d1eb4b739dbef59d",
+            "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
             "content": "sha256:e7264d305794837329bef18b64510f95023c427fdc3cef153416a8240b35827d",
             "locator": {
               "kind": "symbol",
