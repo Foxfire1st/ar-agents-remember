@@ -9,14 +9,14 @@
   },
   "applicability": "Every eager-harness role launch and every deferred or legacy held-seat open executed through Paseo launch confirmation.",
   "conditions": [
-    "Launch (and deferred held-seat open in mode=create) creates the seat without its first prompt, polls live server bindings for up to 5.0 seconds to verify one exclusive live attached bound server matching (agentId, requestId) before delivering the first message with skipToolServerWait=true; legacy pre-created held seats re-confirm in mode=open-held before sending.",
+    "Launch (and deferred held-seat open in mode=create) creates the seat without its first prompt, polls live server bindings for up to 5.0 seconds to verify one exclusive live bound server matching (agentId, requestId) before delivering the first message with skipToolServerWait=true; legacy pre-created held seats re-confirm in mode=open-held on attached records only before sending.",
     "Whenever any non-detached bound or unreadable record runs under harness_root_pids, direct-harness checks take precedence unchanged and fail immediately on unreadable, foreign, or multiple bound servers, confirming own bindings with ancestryChecked=true.",
-    "When no non-detached record runs under harness_root_pids (daemon-backed external spawner, harness-agnostically with zero hardcoded harness names), confirmation requires an exact-1 live attached bound record matching (agentId, requestId) (immediately refusing >=2 with multiple-bound-servers) and a PID-reuse-safe ancestor check in serving/server_bindings.py (live processStart matched before reading /proc/<pid>/environ, skipping non-same-UID system ancestors, failing closed on unreadable same-UID ancestor environ or recycled direct parentPid, and refusing immediately with foreign-binding and ancestryChecked=true on any foreign PASEO_AGENT_ID), confirming with ancestryChecked=false and ancestrySkippedReason=external-mcp-spawner.",
+    "When no non-detached record runs under harness_root_pids (daemon-backed external spawner, harness-agnostically with zero hardcoded harness names), live attached matching records win first (exact-1 uniqueness, immediately refusing >=2 with multiple-bound-servers, plus PID-reuse-safe same-UID fail-closed ancestor check in serving/server_bindings.py refusing foreign-binding or unreadable-binding immediately, confirming with ancestryChecked=false and ancestrySkippedReason=external-mcp-spawner); only when zero attached matches exist and allow_detached_external=True (mode=create only), confirmation evaluates live detached matching records strictly outside harness_root_pids with the same exact-1 and foreign-ancestor guards and requires continuous persistence across DETACHED_SEAT_SETTLE_S (1.0 s) before confirming with ancestryChecked=false and ancestrySkippedReason=external-mcp-spawner-detached-seat.",
     "When /proc is available and harness_root_pids is transiently empty (roots==[]), sibling bound records sharing match.parentPid defer multiple-bound-servers as pending so a subsequent tick with non-empty roots hands off to _evaluate_under_roots, while persistent roots==[] still fails closed with multiple-bound-servers at the poll deadline.",
     "On confirmation failure, launch archives the failed seat and retries once under the same requestId with a freshly minted agentId; a second failure archives both seats and refuses leaving zero live seats.",
     "Every held-seat opening role_message answer populates recipientAgentId from drain execution.agentId (including after a single retry) and carries drain bindingConfirmation on RoleMessageResponse.",
-    "When /proc is unavailable, confirmation verifies (agentId, requestId) without process ancestry and records ancestrySkippedReason=proc-unavailable in the receipt.",
-    "A binding record counts only when it is not detached: a seat server's detached record neither confirms the seat nor is counted in the check of other bindings beside it."
+    "When /proc is unavailable, confirmation verifies (agentId, requestId) on attached records without process ancestry and records ancestrySkippedReason=proc-unavailable in the receipt.",
+    "Detached records under harness roots, of other seats, on open-held, with roots==[], or with roots is None neither confirm the seat nor count against it."
   ],
   "exclusions": [
     "Non-eager harnesses that start tool servers lazily only on the first turn skip pre-prompt confirmation and keep the legacy bridge startup path while still carrying skipped bindingConfirmation and live recipientAgentId on held-seat open.",
@@ -35,20 +35,20 @@
     "leaf": "261112-BUG-L51",
     "task": "261112-BUG"
   },
-  "revision": 4,
+  "revision": 5,
   "schema": "ar-invariant/v1",
-  "statement": "Every eager-harness role launch and held-seat open confirms that a live attached agents-remember-task server carrying the seat's exact agentId and requestId is exclusively bound before delivering the first message—enforcing direct-harness /proc ancestry first whenever any attached bound or unreadable record runs under harness_root_pids, and otherwise (for daemon-backed external spawners) requiring an exact-1 live attached matching record whose recorded ancestors pass a PID-reuse-safe same-UID fail-closed foreign PASEO_AGENT_ID check (recording ancestryChecked=false and ancestrySkippedReason=external-mcp-spawner), while deferring transient roots==[] sibling multiple-bound-servers refusals until the poll deadline—retries once under the same requestId with a freshly minted agentId on failure, and otherwise archives both attempts and refuses leaving zero live seats; deferred held seats defer creation until first role_message (opening in create mode while legacy pre-created held seats re-confirm in open-held mode), and every opened held-seat role_message answer names the live execution.agentId as recipientAgentId and carries bindingConfirmation on RoleMessageResponse; fail-closed eager classification treats every non-empty provider except lazy claude and native antigravity (D890) as eager.",
+  "statement": "Every eager-harness role launch and held-seat open confirms that a live agents-remember-task server carrying the seat's exact agentId and requestId is exclusively bound before delivering the first message—enforcing direct-harness /proc ancestry first whenever any attached bound or unreadable record runs under harness_root_pids, otherwise (for daemon-backed external spawners) preferring an exact-1 live attached matching record whose recorded ancestors pass a PID-reuse-safe same-UID fail-closed foreign PASEO_AGENT_ID check (ancestryChecked=false, ancestrySkippedReason=external-mcp-spawner), and in create mode only (allow_detached_external=true, never open-held, under-roots, roots==[], or roots is None) falling back when zero attached matches exist to an exact-1 live detached seat server strictly outside harness_root_pids that passes the same foreign-ancestor check and persists continuously for DETACHED_SEAT_SETTLE_S (1.0 s) (ancestryChecked=false, ancestrySkippedReason=external-mcp-spawner-detached-seat), while deferring transient roots==[] sibling multiple-bound-servers refusals until the poll deadline—retries once under the same requestId with a freshly minted agentId on failure, and otherwise archives both attempts and refuses leaving zero live seats; deferred held seats defer creation until first role_message (opening in create mode while legacy pre-created held seats re-confirm in open-held mode), and every opened held-seat role_message answer names the live execution.agentId as recipientAgentId and carries bindingConfirmation on RoleMessageResponse; fail-closed eager classification treats every non-empty provider except lazy claude and native antigravity (D890) as eager.",
   "supersedes": [],
   "title": "Eager launch and held-seat open confirm exclusive seat binding",
   "writer": {
-    "at": "2026-12-02T23:45:01+01:00",
+    "at": "2026-12-03T16:53:35+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L80",
+    "leaf": "261112-BUG-L81",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "b7f2c918-3e64-4d52-a190-120222270001",
+    "seat": "d7a4c902-3f68-4e94-9c57-120315280001",
     "task": "261112-BUG"
   }
 }

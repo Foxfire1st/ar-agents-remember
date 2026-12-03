@@ -9,7 +9,8 @@
   "applicability": "Every binding record written by serving/server_bindings.py::register_server_binding or by mcp/seat/binding.py::BindingRegistration, and every eager-harness launch confirmation and held-seat open that reads those records (cli/role_launch_confirmation.py).",
   "conditions": [
     "A seat server registers its binding with detached true; a plain server and a forwarder write records without the field.",
-    "Confirmation reads the records under harness roots, without harness roots, and without /proc."
+    "Under harness roots, on legacy open-held re-confirmation, without harness roots (roots==[]), and without /proc (roots is None), confirmation rests solely on attached records; detached records under harness roots or of other seats neither confirm nor refuse.",
+    "Only in create mode (allow_detached_external=True) with non-empty roots and no attached bound/unreadable record under roots or matching externally does confirmation evaluate detached matching records strictly outside roots: exact-1 uniqueness, immediate check_record_ancestors_for_foreign_seat validation, and continuous persistence across DETACHED_SEAT_SETTLE_S (1.0 s) before confirming with ancestryChecked=false and ancestrySkippedReason=external-mcp-spawner-detached-seat."
   ],
   "exclusions": [
     "The legacy runtime/servers records, which carry no detached field."
@@ -26,20 +27,20 @@
     "leaf": "261112-BUG-L14",
     "task": "261112-BUG"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "A seat server's binding record says `detached: true` and a plain server's record leaves the field out, so its JSON is byte-for-byte as before. Launch confirmation rests a seat only on an attached record, the forwarder's or that of a server the harness runs itself, under harness roots, without them and without `/proc`: the seat server's detached record alone keeps the seat waiting, and a detached record of another seat neither refuses the seat under its harness nor counts as a sibling of the forwarder's parent, while another seat's attached record there still refuses it.",
+  "statement": "A seat server's binding record says `detached: true` and a plain server's record leaves the field out, so its JSON is byte-for-byte as before. Under direct harness roots, on legacy `open-held` re-confirmation, without harness roots (`roots == []`), and without `/proc` (`roots is None`), launch confirmation rests a seat only on an attached record (the forwarder's or that of a server the harness runs itself): detached records under harness roots or belonging to other seats neither confirm the seat nor count against it as foreign or sibling bindings, while another seat's attached record still refuses it. Only on seat creation (`mode=\"create\"`, `allow_detached_external=True`) with non-empty harness roots and zero attached bound or unreadable records under roots or matching the seat externally, confirmation falls back to live detached matching records strictly outside harness roots: `>= 2` refuses immediately with `multiple-bound-servers`, a foreign `PASEO_AGENT_ID` or unreadable same-UID ancestor refuses immediately (`foreign-binding` / `unreadable-binding`), and an exact-1 clear record confirms only after continuous persistence for `DETACHED_SEAT_SETTLE_S` (1.0 s, resetting if it disappears or an attached/under-roots record arrives first), recording `ancestryChecked=false` and `ancestrySkippedReason=external-mcp-spawner-detached-seat`.",
   "supersedes": [],
-  "title": "Launch confirmation rests a seat only on attached binding records",
+  "title": "Detached seat records excluded except create-mode external settle",
   "writer": {
-    "at": "2026-11-30T22:31:43+01:00",
+    "at": "2026-12-03T16:53:35+01:00",
     "by": "agent",
     "effort": "high",
-    "harness": "claude",
-    "leaf": "261112-BUG-L14",
-    "model": "claude-opus-5-5",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L81",
+    "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "seat": "d7a4c902-3f68-4e94-9c57-120315280001",
     "task": "261112-BUG"
   }
 }

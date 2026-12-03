@@ -495,7 +495,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
             "content": "sha256:b82d8eaf4c45edb9e03e6a3ae4fde698bf93ba659ea9b5b86e900e3271491db2",
             "locator": {
               "kind": "symbol",
@@ -519,8 +519,8 @@
         },
         {
           "anchor": {
-            "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
-            "content": "sha256:0c927175e730ac97d4962a658437aafadfe717f518240c5c36fb3845a8b08e7e",
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "content": "sha256:32d3cfe45f3e686887420c3d1c12238ee92357fcd5a908991130c9e2682a3b5c",
             "locator": {
               "kind": "symbol",
               "name": "_create_confirm_and_send"
@@ -531,8 +531,8 @@
         },
         {
           "anchor": {
-            "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
-            "content": "sha256:5c333f414295a0e651fc4c59c3af07e9de252b5b1c0310265008bfbf96b40679",
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "content": "sha256:4dccf319c2cfe7cf1d976df6a0a0e66ad9a8aa147cd318c8421822defe86d03a",
             "locator": {
               "kind": "symbol",
               "name": "execute_confirmed_launch"
@@ -543,7 +543,20 @@
         },
         {
           "anchor": {
-            "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
+            "blob": "446a7390fb949b8ceb2c55aa03a886a15ba6601d",
+            "content": "sha256:c88baacabdbd2d1c43b2d46b882f5637149e48a471b84581d9f0fd70e3673ffa",
+            "locator": {
+              "end": 60,
+              "kind": "line_range",
+              "start": 1
+            },
+            "path": "mcp/src/agents_remember/cli/paseo_seat_policy.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
             "content": "sha256:a5fd1311e0f294f797b57af05b0d7bb004f0813cafb3c96fe4e20445f84abb6d",
             "locator": {
               "end": 11,

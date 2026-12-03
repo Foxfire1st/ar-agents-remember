@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "26ef2605c4fd9c6d5253965aac2bd9e8d6adc65f",
-    "commit": "1e01b7e9a14c76706d7d1236595fd1b67b310b4f",
+    "codeTree": "44637f9a3b494fae464d67dedb04915ffc18676f",
+    "commit": "43e41d7816daa189343b00da94f61909b345fc97",
     "role": "curator",
-    "statement": "Updated and audited docs/reference/mcp-tools.md at synced tree 26ef2605c4fd (base 1e01b7e9a14c): preserves 261130-FEA-L5 candidate-first curation_bundle JSON/4 KiB Markdown aid and adds 261112-BUG-L80 eager-harness and open-held bindingConfirmation (direct-harness ancestryChecked=true, external-daemon exact-1 + PID-reuse-safe foreign-ancestor guard with ancestrySkippedReason=external-mcp-spawner, and /proc-absent proc-unavailable) while keeping all 12 knowledge_read views and existing tool contracts accurate.",
-    "task": "261112-BUG-L80",
+    "statement": "Updated and audited docs/reference/mcp-tools.md at Freeze 2 tree 44637f9a3b49: added create-mode (never legacy open-held) 1.0-second settled detached seat-server confirmation (ancestryChecked=false, ancestrySkippedReason=external-mcp-spawner-detached-seat) alongside direct-harness, external-mcp-spawner, and proc-unavailable in ### The answer of a start while preserving all 12 knowledge_read views and existing tool contracts (scripts/check-public-docs.py 54 docs 0 findings).",
+    "task": "261112-BUG-L81",
     "uncommitted": true
   },
   "document": "docs/reference/mcp-tools.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L204",
     "task": "260928-MIK"
   },
-  "revision": 47,
+  "revision": 48,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -581,7 +581,7 @@
       "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/render_md.py"
     },
     {
-      "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
+      "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
     },
@@ -592,14 +592,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-03T00:19:45+01:00",
+    "at": "2026-12-03T16:53:35+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L80",
+    "leaf": "261112-BUG-L81",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "b7f2c918-3e64-4d52-a190-120222270001",
+    "seat": "d7a4c902-3f68-4e94-9c57-120315280001",
     "task": "261112-BUG"
   }
 }

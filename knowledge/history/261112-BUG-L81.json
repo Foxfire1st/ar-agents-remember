@@ -1,0 +1,1400 @@
+{
+  "closed": true,
+  "leaf": "261112-BUG-L81",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-03T17:19:07+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261112-BUG-L81",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "d7a4c902-3f68-4e94-9c57-120315280001",
+      "task": "261112-BUG"
+    },
+    "reviewer": {
+      "at": "2026-12-03T17:19:07+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261112-BUG-L81",
+      "model": "gemini-4-neon-high",
+      "role": "reviewer",
+      "seat": "c5f2a891-1e57-4d83-8b46-120315070001",
+      "task": "261112-BUG"
+    },
+    "round": 1,
+    "tree": "c5145e88b090f97819c9cd86b5f0e8b1226a977d",
+    "verdictRef": "notes/reports/reviewer/c5f2a891-1e57-4d83-8b46-120315070001/261112-BUG-L81-memory-review-verdict.md"
+  },
+  "rows": [
+    {
+      "because": [
+        {
+          "id": "BUG-R81",
+          "packet": "requirements/BUG-R81-v1-external-spawner-detached-seat-confirmation.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+            "content": "sha256:2bc62f636e47872bf75a00f8e8bc921b9a6e5e58415d98dbc716b85454f512f4",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestDetachedExternalSpawnerConfirmation.test_attached_forwarder_under_roots_wins_before_settle_window"
+            },
+            "path": "mcp/tests/test_launch_seat_server_records.py"
+          },
+          "before": "absent",
+          "id": "PRF-3R67FW"
+        },
+        {
+          "after": {
+            "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+            "content": "sha256:ac54ebe25434f1e423e92a97799d44bf93b7c81f3d59bee4852bd11507d843f5",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestDetachedExternalSpawnerConfirmation.test_open_held_mode_never_confirms_on_detached_record_and_retries_once"
+            },
+            "path": "mcp/tests/test_launch_seat_server_records.py"
+          },
+          "before": "absent",
+          "id": "PRF-448Q9H"
+        },
+        {
+          "after": {
+            "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+            "content": "sha256:66aefd825d3ef73162ee3cd5ca035b2a30d871f6b8ec8617e6d4e83bf7161463",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestDetachedExternalSpawnerConfirmation.test_disappearing_detached_server_resets_settle_timer_and_times_out"
+            },
+            "path": "mcp/tests/test_launch_seat_server_records.py"
+          },
+          "before": "absent",
+          "id": "PRF-HEFRVY"
+        },
+        {
+          "after": {
+            "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+            "content": "sha256:e385e333aa3128db69683ddc3d8a776867d7810c2888e21e12f770c1ba7654fa",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestDetachedExternalSpawnerConfirmation.test_detached_external_fallback_confirms_after_settle_window"
+            },
+            "path": "mcp/tests/test_launch_seat_server_records.py"
+          },
+          "before": "absent",
+          "id": "PRF-QDMQBT"
+        },
+        {
+          "after": {
+            "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+            "content": "sha256:55242f5b1abaa60f085d94d702bbc5791c87f4a678e57dd767d8a9de6634c340",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestDetachedExternalSpawnerConfirmation.test_execute_confirmed_launch_create_confirms_detached_external_in_one_attempt"
+            },
+            "path": "mcp/tests/test_launch_seat_server_records.py"
+          },
+          "before": "absent",
+          "id": "PRF-QFYW44"
+        },
+        {
+          "after": {
+            "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+            "content": "sha256:14a775cadcc0f377ed5ba698b8b88f943aafc7e64e2a0d56315a1cc66ece84ad",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestDetachedExternalSpawnerConfirmation.test_detached_fallback_uniqueness_foreign_ancestor_and_exclusions"
+            },
+            "path": "mcp/tests/test_launch_seat_server_records.py"
+          },
+          "before": "absent",
+          "id": "PRF-QZ8HPP"
+        },
+        {
+          "after": {
+            "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+            "content": "sha256:164e54d0be98d88ca3969867cbe2a05d13ddb151486c9fd0a8438e41c685b675",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestDetachedExternalSpawnerConfirmation.test_attached_external_forwarder_wins_before_settle_window"
+            },
+            "path": "mcp/tests/test_launch_seat_server_records.py"
+          },
+          "before": "absent",
+          "id": "PRF-VPRJFE"
+        },
+        {
+          "after": {
+            "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+            "content": "sha256:37f375332f480ba9c35ad2e9bb4ad10999e9c416ad52ac7ffefc77fae153100d",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestDetachedExternalSpawnerConfirmation.test_direct_harness_foreign_binding_during_settle_window_refuses_immediately"
+            },
+            "path": "mcp/tests/test_launch_seat_server_records.py"
+          },
+          "before": "absent",
+          "id": "PRF-X4W8BJ"
+        },
+        {
+          "after": {
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "content": "sha256:db9aa48bb77bfcdabea86208e36b556f4209118da4d06e34afbd586af56cdf27",
+            "locator": {
+              "kind": "symbol",
+              "name": "DETACHED_SEAT_SETTLE_S"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "before": "absent",
+          "id": "RLZ-0WRTRX"
+        },
+        {
+          "after": {
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "content": "sha256:a5b5753e3326af1b1a8b276eff725ec029ad8bc5c39bc04853e578383a51bf63",
+            "locator": {
+              "kind": "symbol",
+              "name": "_confirm_single_external"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "before": "absent",
+          "id": "RLZ-7577BJ"
+        },
+        {
+          "after": {
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "content": "sha256:c802b0e987d7cd8f29260a9221a979ad5676ef6f55da87fd8b0fa04a97bda913",
+            "locator": {
+              "kind": "symbol",
+              "name": "confirm_seat_binding"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "before": {
+            "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
+            "content": "sha256:c02aae52c08a3f4c124b3410f876497aadd9a73d4f838aef8741ae1a73b3d5ee",
+            "locator": {
+              "kind": "symbol",
+              "name": "confirm_seat_binding"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "id": "RLZ-BTD7P2"
+        },
+        {
+          "after": {
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "content": "sha256:32d3cfe45f3e686887420c3d1c12238ee92357fcd5a908991130c9e2682a3b5c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_create_confirm_and_send"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "before": "absent",
+          "id": "RLZ-DPMSNR"
+        },
+        {
+          "after": {
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "content": "sha256:18b9441f7bc9bde50d702af7658140c385daa171709278b981e259bb4741979c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_evaluate_external_spawner"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "before": {
+            "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
+            "content": "sha256:67dd05c3d8f0c37aa4d2410e6dd170b4b0d0155c8441b9c7e7620350f4263d2a",
+            "locator": {
+              "kind": "symbol",
+              "name": "_evaluate_external_spawner"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "id": "RLZ-G7FEDK"
+        },
+        {
+          "after": {
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "content": "sha256:3d7924d3b08b12ade49429193e6b3be218e1a23432c17d9e648c649127c924e5",
+            "locator": {
+              "kind": "symbol",
+              "name": "_check_external_ancestors"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "before": "absent",
+          "id": "RLZ-JG6KC7"
+        },
+        {
+          "after": {
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "content": "sha256:aad2df3e5a4dfeb60a75655624e2bd989611230e17316fe6b9de6954d23fbd73",
+            "locator": {
+              "kind": "symbol",
+              "name": "_evaluate_without_roots"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "before": {
+            "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
+            "content": "sha256:d81c424c948b4e655402add64e5af14c68c888612c827ca22452a6ab9b3c09ea",
+            "locator": {
+              "kind": "symbol",
+              "name": "_evaluate_without_roots"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "id": "RLZ-JYAD5S"
+        },
+        {
+          "after": {
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "content": "sha256:165b5bca4924339283d321fbc12a38dd38035fee79817670375987d3874f100c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_DetachedSettleState"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "before": "absent",
+          "id": "RLZ-KDSRYP"
+        },
+        {
+          "after": {
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "content": "sha256:55e717bef3c2ebfb74a8e17c44a7109fa776ef2d58cf80e3fac7dd120d63b310",
+            "locator": {
+              "kind": "symbol",
+              "name": "_evaluate_under_roots"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "before": {
+            "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
+            "content": "sha256:16cb69b56a243e05c88dee6da3f6e4be2bb947970c8df1a6a746cc860fecb501",
+            "locator": {
+              "kind": "symbol",
+              "name": "_evaluate_under_roots"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "id": "RLZ-MENBNF"
+        },
+        {
+          "after": {
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "content": "sha256:4dccf319c2cfe7cf1d976df6a0a0e66ad9a8aa147cd318c8421822defe86d03a",
+            "locator": {
+              "kind": "symbol",
+              "name": "execute_confirmed_launch"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "before": {
+            "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
+            "content": "sha256:5c333f414295a0e651fc4c59c3af07e9de252b5b1c0310265008bfbf96b40679",
+            "locator": {
+              "kind": "symbol",
+              "name": "execute_confirmed_launch"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "id": "RLZ-ZT7VE1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-039HPC",
+      "items": [
+        "sha256:52b1677b77b7efcae72fbf05be7fa1fee4897fa22bfbf867aa5ad6a7c078dd1c"
+      ],
+      "reason": "Per BUG-R81@v1 and D1148, extended external-spawner launch confirmation in create mode (allow_detached_external=True, never open-held) so discovery-then-disconnect external spawners settle on an exact-1 live detached seat server strictly outside harness roots after DETACHED_SEAT_SETTLE_S (1.0 s) continuous persistence and immediate check_record_ancestors_for_foreign_seat validation (ancestryChecked=false, ancestrySkippedReason=external-mcp-spawner-detached-seat), while keeping direct-harness precedence, attached external forwarder precedence, open-held attached-only checks, and transient roots==[] deferral intact. Evidence (L81-inv-jv7s6y-update): Reviewer Code Round 2 PASS on Freeze 2 tree 44637f9a3b494fae464d67dedb04915ffc18676f (51 passed, 2 subtests passed across confirmation suites; scripts/check-public-docs.py 54 documents 0 findings); BUG-R81@v1 §2 & D1148.",
+      "revision": 5,
+      "subject": "INV-JV7S6Y"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "examined": [
+        {
+          "id": "INV-04TFQ6",
+          "revision": 1
+        },
+        {
+          "id": "INV-5MFB9S",
+          "revision": 2
+        },
+        {
+          "id": "INV-BPDGMZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-BT54AJ",
+          "revision": 2
+        },
+        {
+          "id": "INV-D5BANQ",
+          "revision": 1
+        },
+        {
+          "id": "INV-ET2ZX0",
+          "revision": 1
+        },
+        {
+          "id": "INV-JV7S6Y",
+          "revision": 5
+        },
+        {
+          "id": "INV-S2G66K",
+          "revision": 1
+        },
+        {
+          "id": "INV-VD1BVN",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-3WKADQ",
+      "items": [
+        "sha256:f73c50b7d4bdb0f919372f7fa01c9b1ec467f283845abb0ed8f2f3fce96c78a3"
+      ],
+      "reason": "Examined all 9 members after updating INV-BT54AJ (r2), updating INV-JV7S6Y (r5), and re-anchoring INV-5MFB9S (r2); updated the family guarantee per BUG-R81@v1 and D1148 (beside new decision L81-dec-d1148-detached-external-fallback) to include create-mode 1.0 s settled outside-roots detached external-spawner confirmation (ancestrySkippedReason=external-mcp-spawner-detached-seat) while preserving direct-harness precedence, open-held attached-only checks, server_info self-check, IDENTITY MISMATCH: pass-through, and bound sender attribution. Routes unchanged (all new realizations lie under existing cli route).",
+      "revision": 5,
+      "subject": "FAM-N6S3XT"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-514268",
+      "items": [
+        "sha256:db6f0b12756a44b4ce37250f14a54da41d9f82432bebc6912896b729974a0b68"
+      ],
+      "reason": "Updated seat-identity suite summary and re-authored reference [1929] to cover TestDetachedExternalSpawnerConfirmation alongside unchanged detached exclusions.",
+      "sources": [
+        {
+          "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+          "path": "mcp/tests/test_launch_seat_server_records.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "9e9f67987cd6833051c4f29de1882b894d90269f",
+            "content": "sha256:61fd4b1281c2d342639233185d52b5c0027c7aa2d22e93de242f2adca930a572",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "before": {
+            "blob": "e98f577d6f9167038fe6d4e8a6c0c48e5589a82a",
+            "content": "sha256:e624fc4491cb2fdffefdacfa95c5f7dd098e178c91e749d07eebf96bdc050a9d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "id": "RLZ-J6887M"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-719HQV",
+      "items": [
+        "sha256:e5ec8412fe2dc1a47a300a8ec1b5b0e128d488fa750399c867d218806d87c0da"
+      ],
+      "reason": "docs/reference/mcp-tools.md added external-mcp-spawner-detached-seat in ### The answer of a start without altering any of the 12 knowledge_read views or text-bearing reply declarations; re-anchored RLZ-J6887M.",
+      "revision": 2,
+      "subject": "INV-A3XH71"
+    },
+    {
+      "disposition": "still_rejected",
+      "id": "ROW-7KENR4",
+      "items": [
+        "sha256:463a5bef36e9c3a8766c4ae2310e308f3137fb01cea591392152771485bcd2bc"
+      ],
+      "reason": "Rejected alternative 1 (harness-specific per-seat data-folder isolation or harness-only launch workarounds) remains rejected: execute_confirmed_launch stays 100% harness-agnostic (zero hardcoded harness checks) and resolves Hermes v0.23.6's post-discovery forwarder disconnect through general create-mode detached external-spawner settling (D1148).",
+      "subject": "reconsider:DEC-VBM1RG#1"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R81",
+          "packet": "requirements/BUG-R81-v1-external-spawner-detached-seat-confirmation.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-8K55C0",
+      "items": [
+        "sha256:34f3d324ce1b44545d6c2bc0898abadd90fde00b4bb3db15808cd6a9e70ae343"
+      ],
+      "reason": "Confirmed docs/reference/runtime-layout.md (lines 1-281) at Freeze 2 tree 44637f9a3b49 after repairing ### Server binding records (F-1) for create-mode detached fallback and verifying all 5 previously moved stands_on files (updating recover_role_registry -> registration_facts and adding role_launch_confirmation.py).",
+      "revision": 22,
+      "subject": "DPD-327MNX"
+    },
+    {
+      "disposition": "still_rejected",
+      "id": "ROW-8STBR5",
+      "items": [
+        "sha256:86a10ba5765e24139c30f4c2f82233b296c2293d8ce89590cf3657aa85cd58b2"
+      ],
+      "reason": "Rejected alternative 1 (keeping strict under-harness /proc ancestry mandatory or adding a Hermes-specific bypass) still fails: Hermes v0.23.6 continues to spawn MCP outside hermes acp's subtree and now also tears down its short-lived discovery forwarder before createAgent returns, while a Hermes-specific branch still violates DEC-VBM1RG. Developer D1148 instead extended _evaluate_external_spawner harness-agnostically with the create-mode 1.0 s settled detached fallback (recorded in L81-dec-d1148-detached-external-fallback).",
+      "subject": "reconsider:DEC-FC437Q#1"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "aefff7528735bd0d5ea1f57a1d11c2536817e79e",
+            "content": "sha256:cf1585c174c9650243e2c516a1a7318690333883b7b88a48ba3f9111abfdd10a",
+            "locator": {
+              "end": 100,
+              "kind": "line_range",
+              "start": 48
+            },
+            "path": "docs/reference/runtime-layout.md"
+          },
+          "before": {
+            "blob": "15731c9d89b37ee2be8cbd513ac3465784e2e4c1",
+            "content": "sha256:2e207676d79429a090aa13bd6562a98864e3309fafb17cabbf60f2bdadad7722",
+            "locator": {
+              "end": 93,
+              "kind": "line_range",
+              "start": 48
+            },
+            "path": "docs/reference/runtime-layout.md"
+          },
+          "id": "RLZ-N5VVKX"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-9AHXP7",
+      "items": [
+        "sha256:c055da49bcb25bd40104a9def6b5a561678ead9126d56172cdfe0368163d7864"
+      ],
+      "reason": "docs/reference/runtime-layout.md updated ### Server binding records (lines 89-99) for create-mode settled detached external-spawner confirmation without altering the peer runtime/server-bindings/<pid>.json schema, legacy runtime/servers inventory preservation, or cleanup/reclamation semantics; re-anchored RLZ-N5VVKX to lines 48-100.",
+      "revision": 2,
+      "subject": "INV-5MFB9S"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R81",
+          "packet": "requirements/BUG-R81-v1-external-spawner-detached-seat-confirmation.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-F0WFA3",
+      "items": [
+        "sha256:b162352f19eb38f127a975a00b6b2b5dff603a26cdd13c05e6286349d09193f6"
+      ],
+      "reason": "Confirmed docs/roles.md at Freeze 2 tree 44637f9a3b49 after listing external-mcp-spawner-detached-seat alongside external-mcp-spawner and proc-unavailable.",
+      "revision": 30,
+      "subject": "DPD-B540GW"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "9e9f67987cd6833051c4f29de1882b894d90269f",
+            "content": "sha256:61fd4b1281c2d342639233185d52b5c0027c7aa2d22e93de242f2adca930a572",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "before": {
+            "blob": "e98f577d6f9167038fe6d4e8a6c0c48e5589a82a",
+            "content": "sha256:e624fc4491cb2fdffefdacfa95c5f7dd098e178c91e749d07eebf96bdc050a9d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "id": "RLZ-7YMNE5"
+        },
+        {
+          "after": {
+            "blob": "aefff7528735bd0d5ea1f57a1d11c2536817e79e",
+            "content": "sha256:10d97195a55df836f22862a20ed83d9333b575419405f1a3db88203f3e12253e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/runtime-layout.md"
+          },
+          "before": {
+            "blob": "15731c9d89b37ee2be8cbd513ac3465784e2e4c1",
+            "content": "sha256:37a77d8a40d96afee021d0302f34ae2de057f33c8a5d361e70af15b21e9c3dea",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/runtime-layout.md"
+          },
+          "id": "RLZ-AHFJXT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-F72CB0",
+      "items": [
+        "sha256:3ebd15284c4aaa7655c6d40708a67c507f42304c28ada8e7da920a4f16f5e1f9"
+      ],
+      "reason": "docs/reference/mcp-tools.md and docs/reference/runtime-layout.md updated launch binding confirmation prose without altering provider-limit recheck, window-scoped suppression, or early-release documentation; re-anchored RLZ-7YMNE5 and RLZ-AHFJXT.",
+      "revision": 2,
+      "subject": "INV-6ZZXV3"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R81",
+          "packet": "requirements/BUG-R81-v1-external-spawner-detached-seat-confirmation.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-FWREP8",
+      "items": [],
+      "reason": "Refreshed DEC-FC437Q's _evaluate_external_spawner reconsideration anchor at Freeze 2 tree 44637f9a3b49 after confirming rejected alternative 1 remains rejected under D1148 / BUG-R81@v1.",
+      "revision": 2,
+      "subject": "DEC-FC437Q"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-2KVT5S",
+          "revision": 1
+        },
+        {
+          "id": "INV-2PVK9H",
+          "revision": 1
+        },
+        {
+          "id": "INV-41J2Q6",
+          "revision": 1
+        },
+        {
+          "id": "INV-6ZZXV3",
+          "revision": 2
+        },
+        {
+          "id": "INV-795NRN",
+          "revision": 2
+        },
+        {
+          "id": "INV-ESZKHN",
+          "revision": 1
+        },
+        {
+          "id": "INV-JDZG62",
+          "revision": 1
+        },
+        {
+          "id": "INV-KM9V3K",
+          "revision": 1
+        },
+        {
+          "id": "INV-SDEXYK",
+          "revision": 1
+        },
+        {
+          "id": "INV-VEGPXX",
+          "revision": 1
+        },
+        {
+          "id": "INV-XN49FH",
+          "revision": 1
+        },
+        {
+          "id": "INV-YEQENJ",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-G8V1QR",
+      "items": [
+        "sha256:ed0d776840c4b8f2629d92eb69ca318cc1f3354b465b09e8f8562ce94040d0e3"
+      ],
+      "reason": "Examined all 12 members after re-anchoring INV-6ZZXV3 (RLZ-7YMNE5, RLZ-AHFJXT); no provider-limit suppression, recheck, or early-release behavior changed, so the family guarantee and routes remain unchanged.",
+      "revision": 2,
+      "subject": "FAM-FD58VB"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R81",
+          "packet": "requirements/BUG-R81-v1-external-spawner-detached-seat-confirmation.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+            "content": "sha256:37f375332f480ba9c35ad2e9bb4ad10999e9c416ad52ac7ffefc77fae153100d",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestDetachedExternalSpawnerConfirmation.test_direct_harness_foreign_binding_during_settle_window_refuses_immediately"
+            },
+            "path": "mcp/tests/test_launch_seat_server_records.py"
+          },
+          "before": "absent",
+          "id": "PRF-4A52WE"
+        },
+        {
+          "after": {
+            "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+            "content": "sha256:2bc62f636e47872bf75a00f8e8bc921b9a6e5e58415d98dbc716b85454f512f4",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestDetachedExternalSpawnerConfirmation.test_attached_forwarder_under_roots_wins_before_settle_window"
+            },
+            "path": "mcp/tests/test_launch_seat_server_records.py"
+          },
+          "before": "absent",
+          "id": "PRF-5M8Y65"
+        },
+        {
+          "after": {
+            "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+            "content": "sha256:55242f5b1abaa60f085d94d702bbc5791c87f4a678e57dd767d8a9de6634c340",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestDetachedExternalSpawnerConfirmation.test_execute_confirmed_launch_create_confirms_detached_external_in_one_attempt"
+            },
+            "path": "mcp/tests/test_launch_seat_server_records.py"
+          },
+          "before": "absent",
+          "id": "PRF-9KAZE7"
+        },
+        {
+          "after": {
+            "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+            "content": "sha256:66aefd825d3ef73162ee3cd5ca035b2a30d871f6b8ec8617e6d4e83bf7161463",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestDetachedExternalSpawnerConfirmation.test_disappearing_detached_server_resets_settle_timer_and_times_out"
+            },
+            "path": "mcp/tests/test_launch_seat_server_records.py"
+          },
+          "before": "absent",
+          "id": "PRF-HBXB49"
+        },
+        {
+          "after": {
+            "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+            "content": "sha256:e385e333aa3128db69683ddc3d8a776867d7810c2888e21e12f770c1ba7654fa",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestDetachedExternalSpawnerConfirmation.test_detached_external_fallback_confirms_after_settle_window"
+            },
+            "path": "mcp/tests/test_launch_seat_server_records.py"
+          },
+          "before": "absent",
+          "id": "PRF-RD3S0B"
+        },
+        {
+          "after": {
+            "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+            "content": "sha256:14a775cadcc0f377ed5ba698b8b88f943aafc7e64e2a0d56315a1cc66ece84ad",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestDetachedExternalSpawnerConfirmation.test_detached_fallback_uniqueness_foreign_ancestor_and_exclusions"
+            },
+            "path": "mcp/tests/test_launch_seat_server_records.py"
+          },
+          "before": "absent",
+          "id": "PRF-TVC9V9"
+        },
+        {
+          "after": {
+            "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+            "content": "sha256:ac54ebe25434f1e423e92a97799d44bf93b7c81f3d59bee4852bd11507d843f5",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestDetachedExternalSpawnerConfirmation.test_open_held_mode_never_confirms_on_detached_record_and_retries_once"
+            },
+            "path": "mcp/tests/test_launch_seat_server_records.py"
+          },
+          "before": "absent",
+          "id": "PRF-WRZGSG"
+        },
+        {
+          "after": {
+            "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+            "content": "sha256:164e54d0be98d88ca3969867cbe2a05d13ddb151486c9fd0a8438e41c685b675",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestDetachedExternalSpawnerConfirmation.test_attached_external_forwarder_wins_before_settle_window"
+            },
+            "path": "mcp/tests/test_launch_seat_server_records.py"
+          },
+          "before": "absent",
+          "id": "PRF-YJ3333"
+        },
+        {
+          "after": {
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "content": "sha256:46de6f48f9736ddcef210aa9826163872a54ed7a3fa39d94d38c6021f31d1de1",
+            "locator": {
+              "kind": "symbol",
+              "name": "_SnapshotContext"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "before": "absent",
+          "id": "RLZ-B56BER"
+        },
+        {
+          "after": {
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "content": "sha256:4dccf319c2cfe7cf1d976df6a0a0e66ad9a8aa147cd318c8421822defe86d03a",
+            "locator": {
+              "kind": "symbol",
+              "name": "execute_confirmed_launch"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "before": "absent",
+          "id": "RLZ-EKK0CR"
+        },
+        {
+          "after": {
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "content": "sha256:6ccf109c5f90ed4185adccf5ff4aeacb63ee21ecc432ef63b288304c0cb93008",
+            "locator": {
+              "kind": "symbol",
+              "name": "_AttemptContext"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "before": "absent",
+          "id": "RLZ-FTZ5EQ"
+        },
+        {
+          "after": {
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "content": "sha256:aad2df3e5a4dfeb60a75655624e2bd989611230e17316fe6b9de6954d23fbd73",
+            "locator": {
+              "kind": "symbol",
+              "name": "_evaluate_without_roots"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "before": {
+            "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
+            "content": "sha256:d81c424c948b4e655402add64e5af14c68c888612c827ca22452a6ab9b3c09ea",
+            "locator": {
+              "kind": "symbol",
+              "name": "_evaluate_without_roots"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "id": "RLZ-G65852"
+        },
+        {
+          "after": {
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "content": "sha256:c802b0e987d7cd8f29260a9221a979ad5676ef6f55da87fd8b0fa04a97bda913",
+            "locator": {
+              "kind": "symbol",
+              "name": "confirm_seat_binding"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "before": "absent",
+          "id": "RLZ-K472KM"
+        },
+        {
+          "after": {
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "content": "sha256:32d3cfe45f3e686887420c3d1c12238ee92357fcd5a908991130c9e2682a3b5c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_create_confirm_and_send"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "before": "absent",
+          "id": "RLZ-KK108J"
+        },
+        {
+          "after": {
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "content": "sha256:18b9441f7bc9bde50d702af7658140c385daa171709278b981e259bb4741979c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_evaluate_external_spawner"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "before": "absent",
+          "id": "RLZ-M5BHM3"
+        },
+        {
+          "after": {
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "content": "sha256:db9aa48bb77bfcdabea86208e36b556f4209118da4d06e34afbd586af56cdf27",
+            "locator": {
+              "kind": "symbol",
+              "name": "DETACHED_SEAT_SETTLE_S"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "before": "absent",
+          "id": "RLZ-R8WD7C"
+        },
+        {
+          "after": {
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "content": "sha256:55e717bef3c2ebfb74a8e17c44a7109fa776ef2d58cf80e3fac7dd120d63b310",
+            "locator": {
+              "kind": "symbol",
+              "name": "_evaluate_under_roots"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "before": {
+            "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
+            "content": "sha256:16cb69b56a243e05c88dee6da3f6e4be2bb947970c8df1a6a746cc860fecb501",
+            "locator": {
+              "kind": "symbol",
+              "name": "_evaluate_under_roots"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "id": "RLZ-TNCXZV"
+        },
+        {
+          "after": {
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "content": "sha256:95244fea5a4a78fba942d165a3e645d3765d2540b5a851d0c3e397de4e7bd469",
+            "locator": {
+              "kind": "symbol",
+              "name": "_evaluate_snapshot"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "before": {
+            "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
+            "content": "sha256:b9d6b66c59ba89720659e7ca3274750b643c019c97ff9e75da802b470d86b973",
+            "locator": {
+              "kind": "symbol",
+              "name": "_evaluate_snapshot"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "id": "RLZ-XVCP23"
+        },
+        {
+          "after": {
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "content": "sha256:165b5bca4924339283d321fbc12a38dd38035fee79817670375987d3874f100c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_DetachedSettleState"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "before": "absent",
+          "id": "RLZ-Y45THZ"
+        },
+        {
+          "after": {
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "content": "sha256:a5b5753e3326af1b1a8b276eff725ec029ad8bc5c39bc04853e578383a51bf63",
+            "locator": {
+              "kind": "symbol",
+              "name": "_confirm_single_external"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "before": "absent",
+          "id": "RLZ-ZS6QZE"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "weaken",
+      "id": "ROW-J00E5D",
+      "items": [
+        "sha256:c6b631e555e6eca560bba93feced24272ccd139f654c7b657c3e74794d173909"
+      ],
+      "reason": "Per BUG-R81@v1 and D1148, narrowed INV-BT54AJ's unconditional detached-record exclusion solely for create mode (allow_detached_external=True) with non-empty harness roots and zero attached bound/unreadable records under roots or matching externally: exact-1 live detached seat server strictly outside harness roots confirms after DETACHED_SEAT_SETTLE_S (1.0 s) continuous persistence and check_record_ancestors_for_foreign_seat validation (ancestryChecked=false, ancestrySkippedReason=external-mcp-spawner-detached-seat), while >=2 or foreign/unreadable ancestors refuse immediately. Direct-harness, open-held, under-roots, roots==[], roots is None, and other-seat detached exclusions remain completely intact. Evidence (L81-inv-bt54aj-update): Reviewer Code Round 2 PASS on Freeze 2 tree 44637f9a3b494fae464d67dedb04915ffc18676f (51 passed, 2 subtests passed across confirmation suites; scripts/check-public-docs.py 54 documents 0 findings); BUG-R81@v1 §2 & D1148.",
+      "revision": 2,
+      "subject": "INV-BT54AJ"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R81",
+          "packet": "requirements/BUG-R81-v1-external-spawner-detached-seat-confirmation.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-JRSKDK",
+      "items": [
+        "sha256:6e8e0d9f6dfdf0cc9bf1804b0549d57eec21e9a2a31faa512943d56e18f7fe52"
+      ],
+      "reason": "Confirmed docs/install/hermes.md at Freeze 2 tree 44637f9a3b49 after adding Hermes v0.23.6 post-discovery forwarder disconnect and create-mode 1.0-second settled detached seat-server confirmation (external-mcp-spawner-detached-seat).",
+      "revision": 28,
+      "subject": "DPD-GHEXS9"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-1PBH5A",
+          "revision": 1
+        },
+        {
+          "id": "INV-3ZXAD9",
+          "revision": 1
+        },
+        {
+          "id": "INV-4R5HAZ",
+          "revision": 1
+        },
+        {
+          "id": "INV-HD8CC1",
+          "revision": 1
+        },
+        {
+          "id": "INV-HE32N8",
+          "revision": 1
+        },
+        {
+          "id": "INV-HPD40B",
+          "revision": 1
+        },
+        {
+          "id": "INV-J4MDWS",
+          "revision": 1
+        },
+        {
+          "id": "INV-SAK9RR",
+          "revision": 1
+        },
+        {
+          "id": "INV-VETCYM",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-MN2BAM",
+      "items": [
+        "sha256:0559dc92a09175fcefe5c9bfdeb75d5ce166219564c04136ada6ce0899da132e"
+      ],
+      "reason": "Examined all 9 members after re-anchoring INV-3ZXAD9 (RLZ-25YEF1, RLZ-C1M5FZ); no consolidator lifecycle code, task-doc, or census rule changed, so the family guarantee and routes remain unchanged.",
+      "revision": 1,
+      "subject": "FAM-7ZPFMC"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R81",
+          "packet": "requirements/BUG-R81-v1-external-spawner-detached-seat-confirmation.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-Q2F3F7",
+      "items": [
+        "sha256:790c6c3cb84a0b64fb8dcf6783ecb8d48e745ccf32da804a4c20a5ac950bfc4d"
+      ],
+      "reason": "Confirmed docs/reference/mcp-tools.md at Freeze 2 tree 44637f9a3b49 after listing external-mcp-spawner-detached-seat alongside external-mcp-spawner and proc-unavailable in ### The answer of a start.",
+      "revision": 48,
+      "subject": "DPD-X6G7K3"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-QC6HCX",
+      "items": [
+        "sha256:d072ceb36b0de66457526f4c5039f661da0119a28e30481d42633c10e04068c4"
+      ],
+      "reason": "Updated server-bindings and role_launch_confirmation overview prose for create-mode 1.0 s settled outside-roots detached external-spawner confirmation and re-authored references [427] and [433].",
+      "sources": [
+        {
+          "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+          "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-SSM4JA",
+      "items": [
+        "sha256:1a5e6593a63a6e2ada7476c680b5e79ef132466c5ab810777b15f99dfed3b605"
+      ],
+      "reason": "Documented DETACHED_SEAT_SETTLE_S=1.0, _DetachedSettleState, _SnapshotContext, _AttemptContext.allow_detached_external, _check_external_ancestors, _confirm_single_external, create-only allow_detached_external gating, and re-authored references [1]-[7], [9], and [10].",
+      "sources": [
+        {
+          "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+          "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/cli/role_launch_confirmation.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "aefff7528735bd0d5ea1f57a1d11c2536817e79e",
+            "content": "sha256:10d97195a55df836f22862a20ed83d9333b575419405f1a3db88203f3e12253e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/runtime-layout.md"
+          },
+          "before": {
+            "blob": "15731c9d89b37ee2be8cbd513ac3465784e2e4c1",
+            "content": "sha256:37a77d8a40d96afee021d0302f34ae2de057f33c8a5d361e70af15b21e9c3dea",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/runtime-layout.md"
+          },
+          "id": "RLZ-6K9201"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-TVMRPK",
+      "items": [
+        "sha256:67c33130eab181cdfe1df2135afc9f9a99f3c4e95d045cef36471c874f691cca"
+      ],
+      "reason": "docs/reference/runtime-layout.md updated only lines 89-99 (### Server binding records, F-1); ~/.local/state/agents-remember/grammars (AR_LANGUAGE_CACHE) and multi-language anchor documentation is unchanged; re-anchored RLZ-6K9201.",
+      "revision": 1,
+      "subject": "INV-0H5MHX"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R81",
+          "packet": "requirements/BUG-R81-v1-external-spawner-detached-seat-confirmation.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-VZ0HTJ",
+      "items": [],
+      "reason": "Audited entire mcp/README.md (lines 1-126) at Freeze 2 tree 44637f9a3b49 against updated stands_on target docs/reference/mcp-tools.md; tool roster, commands, and forwarder summary all hold.",
+      "revision": 45,
+      "subject": "DPD-Q4APMS"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-WQJPAT",
+      "items": [
+        "sha256:2093adc3619c24249499e239d126e4910102c9935eed74cd55c4b3b432c83642",
+        "sha256:4fb99b6c57228b51215a6df9f6e9a6894894ef0e9cced25e25908c54ff640773",
+        "sha256:d92ff38ce0e5669b222288f1f2c55b59051b07dd49ae57dc89b763095e60a6ef"
+      ],
+      "reason": "Documented and cited TestDetachedExternalSpawnerConfirmation (8 scenarios) and _OpenHeldSeatsStub, updated Purpose for create-mode detached fallback alongside unchanged exclusions, and refreshed sidecar anchors.",
+      "sources": [
+        {
+          "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+          "path": "mcp/tests/test_launch_seat_server_records.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_launch_seat_server_records.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "bb1073ec2c84b85f930e0f754bd6a0d87da2179d",
+            "content": "sha256:016675582ddcd0dc10d4cc590a4c1f310091eff353840598fe83b698c7e9f991",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/roles.md"
+          },
+          "before": {
+            "blob": "f451b21d4bcaa2fe7c96694f88733f56733f2c0d",
+            "content": "sha256:82404b25dc93796a1c478ebc19aa0a7b461c72fdc20c6fcd56d0db762e3498a7",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/roles.md"
+          },
+          "id": "RLZ-25YEF1"
+        },
+        {
+          "after": {
+            "blob": "9e9f67987cd6833051c4f29de1882b894d90269f",
+            "content": "sha256:61fd4b1281c2d342639233185d52b5c0027c7aa2d22e93de242f2adca930a572",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "before": {
+            "blob": "e98f577d6f9167038fe6d4e8a6c0c48e5589a82a",
+            "content": "sha256:e624fc4491cb2fdffefdacfa95c5f7dd098e178c91e749d07eebf96bdc050a9d",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "docs/reference/mcp-tools.md"
+          },
+          "id": "RLZ-C1M5FZ"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-XD681X",
+      "items": [
+        "sha256:495b1268a6b711e667b3016c56e83dabf63d9f07cf96131be73def1f3d5b42c3"
+      ],
+      "reason": "docs/roles.md and docs/reference/mcp-tools.md added create-mode external-mcp-spawner-detached-seat confirmation text without altering the 9-role, 10-operation, or consolidation surface declarations; re-anchored RLZ-25YEF1 and RLZ-C1M5FZ.",
+      "revision": 1,
+      "subject": "INV-3ZXAD9"
+    },
+    {
+      "because": [
+        {
+          "id": "BUG-R81",
+          "packet": "requirements/BUG-R81-v1-external-spawner-detached-seat-confirmation.md",
+          "task": {
+            "path": "261112_bug-fixes-and-issue-tracking",
+            "repository": "agents-remember"
+          },
+          "version": "v1"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-Z0PFFY",
+      "items": [],
+      "reason": "Refreshed DEC-VBM1RG's execute_confirmed_launch reconsideration anchor at Freeze 2 tree 44637f9a3b49 after confirming rejected alternative 1 remains rejected under D1148 / BUG-R81@v1.",
+      "revision": 4,
+      "subject": "DEC-VBM1RG"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:2601a2d52dfb7208bd4e69914ae76ca33db4334fe10d35c3c4e5cc446e14fcf8",
+      "record": "DEC-EMAXB9",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-03T16:53:35+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L81",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "d7a4c902-3f68-4e94-9c57-120315280001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:919084c1615d7695dbf6a96da7329da120558d3c3a59cac811229bd97217ffb6",
+      "record": "DEC-FC437Q",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-03T16:53:35+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L81",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "d7a4c902-3f68-4e94-9c57-120315280001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:5dd6c76f89fc180d2981478fc6e8a1331409fa551fca3431f221ecbfbde87641",
+      "record": "DEC-VBM1RG",
+      "revision": 4,
+      "writer": {
+        "at": "2026-12-03T16:53:35+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L81",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "d7a4c902-3f68-4e94-9c57-120315280001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:9964f3f73d72fb905775646a933daa3e692593432fae5e547aa05e4a0faf2054",
+      "record": "DPD-327MNX",
+      "revision": 22,
+      "writer": {
+        "at": "2026-12-03T16:53:35+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L81",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "d7a4c902-3f68-4e94-9c57-120315280001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:b504a8bfaf3dfc41be3722824e7f45730a5fe29cb2d804f502fafbe104093949",
+      "record": "DPD-B540GW",
+      "revision": 30,
+      "writer": {
+        "at": "2026-12-03T16:53:35+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L81",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "d7a4c902-3f68-4e94-9c57-120315280001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:116986c3093956150ade4138a28080170c73b104f4e62ac97f8d81af5e4fc770",
+      "record": "DPD-GHEXS9",
+      "revision": 28,
+      "writer": {
+        "at": "2026-12-03T16:53:35+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L81",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "d7a4c902-3f68-4e94-9c57-120315280001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:633233611dcffbca022c5b4c713c5a00e107392d73a6910e1b87fca9d642e924",
+      "record": "DPD-Q4APMS",
+      "revision": 45,
+      "writer": {
+        "at": "2026-12-03T16:53:35+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L81",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "d7a4c902-3f68-4e94-9c57-120315280001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:3d142cd966256030f3cc26e7d8dbe7c8d637b4a047ab54c393e53fccd74b01af",
+      "record": "DPD-X6G7K3",
+      "revision": 48,
+      "writer": {
+        "at": "2026-12-03T16:53:35+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L81",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "d7a4c902-3f68-4e94-9c57-120315280001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:b8be7c71bf3700992f153a2dad0e26fc98c3cff82532f6f5fe4531714ad8061f",
+      "record": "FAM-N6S3XT",
+      "revision": 5,
+      "writer": {
+        "at": "2026-12-03T16:53:35+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L81",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "d7a4c902-3f68-4e94-9c57-120315280001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:2fe095d263ee6fe894d041623ae7086a73df7ed48cc1c83fa9373885ff843808",
+      "record": "INV-BT54AJ",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-03T16:53:35+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L81",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "d7a4c902-3f68-4e94-9c57-120315280001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:26b7d778181e1dba6f527cb1c8ce700f33d29dc2a458bd1c64b189e13259bac5",
+      "record": "INV-JV7S6Y",
+      "revision": 5,
+      "writer": {
+        "at": "2026-12-03T16:53:35+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L81",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "d7a4c902-3f68-4e94-9c57-120315280001",
+        "task": "261112-BUG"
+      }
+    }
+  ]
+}

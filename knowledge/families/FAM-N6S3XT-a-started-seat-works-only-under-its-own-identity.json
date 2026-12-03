@@ -3,9 +3,9 @@
     "criteria": [
       "joint_guarantee"
     ],
-    "justification": "No single layer guarantees seat identity alone: server registration without launch confirmation cannot block a misbound start, launch confirmation (direct-harness or external-spawner exact-1 plus foreign-ancestor guard) without brief self-check cannot catch post-start harness revival or lazy harnesses, brief self-check without zero-wake turn-end pass-through would be nudged back into work by silent-end wakes, and unspoofable sender attribution preserves trustworthy cross-seat evidence."
+    "justification": "No single layer guarantees seat identity alone: server registration without launch confirmation cannot block a misbound start, launch confirmation (direct-harness, external-spawner exact-1 attached, or create-mode 1.0 s settled outside-roots detached seat server plus foreign-ancestor guard) without brief self-check cannot catch post-start harness revival or lazy harnesses, brief self-check without zero-wake turn-end pass-through would be nudged back into work by silent-end wakes, and unspoofable sender attribution preserves trustworthy cross-seat evidence."
   },
-  "guarantee": "A seat started by the product does work only under its own bound tool-server identity: each MCP server publishes its binding and process ancestry in a peer registry without altering legacy server inventory; eager launches and held-seat opens (including deferred held seats created on first role_message and legacy pre-created held seats) confirm one exclusive live attached matching server before sending the first message—enforcing direct-harness /proc ancestry first whenever attached bindings run under harness_root_pids, or (when a seat-neutral external daemon spawns forwarders outside the harness subtree) confirming on an exact-1 live attached match after a PID-reuse-safe same-UID fail-closed foreign-ancestor check (ancestrySkippedReason=external-mcp-spawner) and deferring transient roots==[] sibling refusals until the poll deadline—retrying once on failure and refusing with zero live seats, and every opened held-seat role_message answer names the live execution.agentId as recipientAgentId and carries bindingConfirmation; every opening brief requires a first-action server_info self-check and silent termination with an IDENTITY MISMATCH: line on mismatch; the turn-end plug-in delivers that line verbatim to the parent with zero wakes so the parent archives, audits writes, and replaces the seat; and role_message derives sender attribution exclusively from the calling server's bound environment.",
+  "guarantee": "A seat started by the product does work only under its own bound tool-server identity: each MCP server publishes its binding and process ancestry in a peer registry without altering legacy server inventory; eager launches and held-seat opens (including deferred held seats created on first role_message and legacy pre-created held seats) confirm one exclusive live matching server before sending the first message—enforcing direct-harness /proc ancestry first whenever attached bindings run under harness_root_pids, otherwise (when a seat-neutral external daemon spawns forwarders outside the harness subtree) preferring an exact-1 live attached match after a PID-reuse-safe same-UID fail-closed foreign-ancestor check (ancestrySkippedReason=external-mcp-spawner), and in create mode only (never open-held, under-roots, roots==[], or roots is None) settling when zero attached matches exist on an exact-1 live detached seat server strictly outside harness_root_pids after 1.0 s continuous persistence and the same foreign-ancestor check (ancestrySkippedReason=external-mcp-spawner-detached-seat), while deferring transient roots==[] sibling refusals until the poll deadline—retrying once on failure and refusing with zero live seats, and every opened held-seat role_message answer names the live execution.agentId as recipientAgentId and carries bindingConfirmation; every opening brief requires a first-action server_info self-check and silent termination with an IDENTITY MISMATCH: line on mismatch; the turn-end plug-in delivers that line verbatim to the parent with zero wakes so the parent archives, audits writes, and replaces the seat; and role_message derives sender attribution exclusively from the calling server's bound environment.",
   "id": "FAM-N6S3XT",
   "members": [
     "INV-5MFB9S",
@@ -26,7 +26,7 @@
     "leaf": "261112-BUG-L51",
     "task": "261112-BUG"
   },
-  "revision": 4,
+  "revision": 5,
   "routes": [
     "docs/reference",
     "mcp/src/agents_remember/cli",
@@ -39,14 +39,14 @@
   "schema": "ar-family/v1",
   "title": "A started seat works only under its own identity",
   "writer": {
-    "at": "2026-12-02T23:45:01+01:00",
+    "at": "2026-12-03T16:53:35+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L80",
+    "leaf": "261112-BUG-L81",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "b7f2c918-3e64-4d52-a190-120222270001",
+    "seat": "d7a4c902-3f68-4e94-9c57-120315280001",
     "task": "261112-BUG"
   }
 }

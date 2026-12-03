@@ -88,8 +88,8 @@
       "alternative": 1,
       "relation": "reconsider_on",
       "target": {
-        "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
-        "content": "sha256:67dd05c3d8f0c37aa4d2410e6dd170b4b0d0155c8441b9c7e7620350f4263d2a",
+        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "content": "sha256:18b9441f7bc9bde50d702af7658140c385daa171709278b981e259bb4741979c",
         "locator": {
           "kind": "symbol",
           "name": "_evaluate_external_spawner"
@@ -122,19 +122,19 @@
     "leaf": "261112-BUG-L80",
     "task": "261112-BUG"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-decision/v1",
   "status": "active",
   "supersedes": [],
   "writer": {
-    "at": "2026-12-02T23:45:01+01:00",
+    "at": "2026-12-03T16:53:35+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L80",
+    "leaf": "261112-BUG-L81",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "b7f2c918-3e64-4d52-a190-120222270001",
+    "seat": "d7a4c902-3f68-4e94-9c57-120315280001",
     "task": "261112-BUG"
   }
 }

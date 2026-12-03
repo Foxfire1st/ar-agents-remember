@@ -5752,12 +5752,12 @@
       ]
     },
     "427": {
-      "note": "Eager-provider binding confirmation (direct-harness precedence, external-spawner exact-1 + foreign-ancestor guard with `external-mcp-spawner`, transient `roots == []` sibling deferral), single retry with fresh `agentId`, `skipToolServerWait` send, `open-held` re-confirmation, and receipt-apply helpers live in `role_launch_confirmation.py` and its launch callers; deferred held-seat reservation (`role_deferred_held.py`) and create-on-first-message opening (`role_held_opening.py`) defer host creation until first `role_message` and return the live `recipientAgentId` and `bindingConfirmation`.",
+      "note": "Eager-provider binding confirmation (direct-harness precedence, external-spawner exact-1 + foreign-ancestor guard with `external-mcp-spawner`, create-mode 1.0 s settled outside-roots detached seat-server fallback with `external-mcp-spawner-detached-seat`, transient `roots == []` sibling deferral), single retry with fresh `agentId`, `skipToolServerWait` send, `open-held` attached-only re-confirmation, and receipt-apply helpers live in `role_launch_confirmation.py` and its launch callers; deferred held-seat reservation (`role_deferred_held.py`) and create-on-first-message opening (`role_held_opening.py`) defer host creation until first `role_message` and return the live `recipientAgentId` and `bindingConfirmation`.",
       "targets": [
         {
           "anchor": {
-            "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
-            "content": "sha256:0b889d1eec6d5c2c9494600b981dfdd94fa97034bd577877f93dc4c0a66a6fb0",
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "content": "sha256:985d84d4919e74eddc7033489a2c6ff14493acd9e1270ddcb291766be1a3e1db",
             "locator": {
               "kind": "file"
             },
@@ -5930,7 +5930,7 @@
       ]
     },
     "433": {
-      "note": "A forwarder writes its own binding record from the greeted server's summary, and launch confirmation rests only on records that are not detached.",
+      "note": "A forwarder writes its own binding record from the greeted server's summary; launch confirmation requires attached records under harness roots, on `open-held`, without roots, and without `/proc`, and only falls back in create mode to a 1.0 s settled detached seat server outside harness roots.",
       "targets": [
         {
           "anchor": {
@@ -5946,13 +5946,38 @@
         },
         {
           "anchor": {
-            "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
             "content": "sha256:8c10dd29f8eba070f2bcfa294de0e000f0d5f56e6196711d7ebb4ed1a37abdb0",
             "locator": {
               "kind": "symbol",
               "name": "_attached"
             },
             "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+            "content": "sha256:18b9441f7bc9bde50d702af7658140c385daa171709278b981e259bb4741979c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_evaluate_external_spawner"
+            },
+            "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "3582ce1a1113bb114c2e64ecf901f2ce3a6d4274",
+            "content": "sha256:3447b3cf5f1bfe0bed41bc5c3f786de0e99072c8e2fd034d512c54f08475502b",
+            "locator": {
+              "end": 109,
+              "kind": "line_range",
+              "start": 42
+            },
+            "path": "mcp/src/agents_remember/mcp/seat/binding.py"
           },
           "kind": "code"
         }
@@ -6491,7 +6516,7 @@
         },
         {
           "anchor": {
-            "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
+            "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
             "content": "sha256:41ecad646d5753ff354ea57ddc83bc19c83af4f58c409233731d80786fe999e9",
             "locator": {
               "kind": "symbol",

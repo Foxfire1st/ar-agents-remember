@@ -1,11 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "04500231012a41c320cb5c1bfd85697dcfbfd072",
-    "commit": "153a8172378644da4b89d22da623be66977c8db2",
+    "codeTree": "1281fdfe9da48a2fb29cdc43df793d6a79d10bcf",
+    "commit": "117799487cc5598a76b50fa6c277711e24ecc559",
     "role": "curator",
-    "statement": "Audited docs/roles.md against candidate tree 04500231012a after updating skills/l-01-agent-lifecycles/roles/curator.md to default to knowledge_read curation_bundle/search/records: docs/roles.md describes the nine roles, launcher, coordination, task order, consolidation, investigator, helpers, handover/start, enclosure layout, messaging, questions, turn ends, declared waits, and seat retirement without referencing impact/search/records or curation_bundle, so its prose remains accurate unchanged.",
+    "statement": "Merged BUG-L81 (docs/roles.md updated for create-mode detached seat-server confirmation) and FEA-L7 (skills/l-01-agent-lifecycles/roles/curator.md updated to default to curation_bundle) at merged code tree 1281fdfe9da4: both stands_on blobs current and docs/roles.md accurate.",
     "task": "261130-FEA-L7",
-    "uncommitted": true
+    "uncommitted": false
   },
   "document": "docs/roles.md",
   "id": "DPD-B540GW",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 30,
+  "revision": 31,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -181,7 +181,7 @@
       "path": "mcp/src/agents_remember/cli/paseo_role_registry.py"
     },
     {
-      "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
+      "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
     },

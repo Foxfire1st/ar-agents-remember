@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "1266ae5dad18334fbf38258eaca6dc155cace9c5",
+        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
         "content": "sha256:71382cb571c314a8b3fd4a1096e7913738f349e8b3b3881bce26061469de1607",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "1266ae5dad18334fbf38258eaca6dc155cace9c5",
+        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
         "content": "sha256:c6172e840094abeaed523ccea4621c7307e3d8db0c0e27d0ebe1dcf4c416bde6",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "1266ae5dad18334fbf38258eaca6dc155cace9c5",
+        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
         "content": "sha256:91e65ef019479c096f8b58389467671021b89b11685ace6c96dffb790f54cade",
         "locator": {
           "kind": "symbol",
@@ -54,7 +54,58 @@
     },
     {
       "anchor": {
-        "blob": "1266ae5dad18334fbf38258eaca6dc155cace9c5",
+        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+        "content": "sha256:2bc62f636e47872bf75a00f8e8bc921b9a6e5e58415d98dbc716b85454f512f4",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestDetachedExternalSpawnerConfirmation.test_attached_forwarder_under_roots_wins_before_settle_window"
+        }
+      },
+      "facet": "Proves direct-harness attached forwarder precedence over detached seat servers before the settle window elapses.",
+      "id": "PRF-3R67FW",
+      "invariant": "INV-JV7S6Y",
+      "origin": {
+        "handoffEntry": "L81-inv-jv7s6y-update",
+        "leaf": "261112-BUG-L81"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+        "content": "sha256:ac54ebe25434f1e423e92a97799d44bf93b7c81f3d59bee4852bd11507d843f5",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestDetachedExternalSpawnerConfirmation.test_open_held_mode_never_confirms_on_detached_record_and_retries_once"
+        }
+      },
+      "facet": "Proves legacy open-held re-confirmation keeps allow_detached_external=False, refuses detached-only records, retries once, and archives both attempts.",
+      "id": "PRF-448Q9H",
+      "invariant": "INV-JV7S6Y",
+      "origin": {
+        "handoffEntry": "L81-inv-jv7s6y-update",
+        "leaf": "261112-BUG-L81"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+        "content": "sha256:37f375332f480ba9c35ad2e9bb4ad10999e9c416ad52ac7ffefc77fae153100d",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestDetachedExternalSpawnerConfirmation.test_direct_harness_foreign_binding_during_settle_window_refuses_immediately"
+        }
+      },
+      "facet": "Proves a foreign attached binding arriving under harness roots during the detached settle window immediately refuses with foreign-binding.",
+      "id": "PRF-4A52WE",
+      "invariant": "INV-BT54AJ",
+      "origin": {
+        "handoffEntry": "L81-inv-bt54aj-update",
+        "leaf": "261112-BUG-L81"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
         "content": "sha256:86954f92cb0e44d6a2f7748cbfb76a9920f26948420f603a5f1d3fe84c9839fd",
         "locator": {
           "kind": "symbol",
@@ -71,7 +122,24 @@
     },
     {
       "anchor": {
-        "blob": "1266ae5dad18334fbf38258eaca6dc155cace9c5",
+        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+        "content": "sha256:2bc62f636e47872bf75a00f8e8bc921b9a6e5e58415d98dbc716b85454f512f4",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestDetachedExternalSpawnerConfirmation.test_attached_forwarder_under_roots_wins_before_settle_window"
+        }
+      },
+      "facet": "Proves a direct-harness attached forwarder arriving before the settle window elapses wins immediately with ancestry_checked=True rather than confirming on the detached seat server.",
+      "id": "PRF-5M8Y65",
+      "invariant": "INV-BT54AJ",
+      "origin": {
+        "handoffEntry": "L81-inv-bt54aj-update",
+        "leaf": "261112-BUG-L81"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
         "content": "sha256:c0670b571ebb4184fced7433712070901155ad17181515cfb24bafce812a82ec",
         "locator": {
           "kind": "symbol",
@@ -88,7 +156,24 @@
     },
     {
       "anchor": {
-        "blob": "1266ae5dad18334fbf38258eaca6dc155cace9c5",
+        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+        "content": "sha256:55242f5b1abaa60f085d94d702bbc5791c87f4a678e57dd767d8a9de6634c340",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestDetachedExternalSpawnerConfirmation.test_execute_confirmed_launch_create_confirms_detached_external_in_one_attempt"
+        }
+      },
+      "facet": "Proves execute_confirmed_launch in mode=create confirms a simulated discovery-then-disconnect external spawner on its detached seat server in one attempt with ancestrySkippedReason=external-mcp-spawner-detached-seat.",
+      "id": "PRF-9KAZE7",
+      "invariant": "INV-BT54AJ",
+      "origin": {
+        "handoffEntry": "L81-inv-bt54aj-update",
+        "leaf": "261112-BUG-L81"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
         "content": "sha256:7331f6e94e448ffc583653439c5b7a5d3a810c8fd7ef672b3b8a606f83a31991",
         "locator": {
           "kind": "symbol",
@@ -105,7 +190,7 @@
     },
     {
       "anchor": {
-        "blob": "1266ae5dad18334fbf38258eaca6dc155cace9c5",
+        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
         "content": "sha256:9bed59c1292f54763e93b751373fd2006107efef3d330fbb66bdf7f75be1126f",
         "locator": {
           "kind": "symbol",
@@ -122,7 +207,41 @@
     },
     {
       "anchor": {
-        "blob": "1266ae5dad18334fbf38258eaca6dc155cace9c5",
+        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+        "content": "sha256:66aefd825d3ef73162ee3cd5ca035b2a30d871f6b8ec8617e6d4e83bf7161463",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestDetachedExternalSpawnerConfirmation.test_disappearing_detached_server_resets_settle_timer_and_times_out"
+        }
+      },
+      "facet": "Proves a detached seat server that disappears before DETACHED_SEAT_SETTLE_S resets the continuous-persistence timer and fails binding-not-registered.",
+      "id": "PRF-HBXB49",
+      "invariant": "INV-BT54AJ",
+      "origin": {
+        "handoffEntry": "L81-inv-bt54aj-update",
+        "leaf": "261112-BUG-L81"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+        "content": "sha256:66aefd825d3ef73162ee3cd5ca035b2a30d871f6b8ec8617e6d4e83bf7161463",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestDetachedExternalSpawnerConfirmation.test_disappearing_detached_server_resets_settle_timer_and_times_out"
+        }
+      },
+      "facet": "Proves continuous persistence across DETACHED_SEAT_SETTLE_S is required and disappearance resets the settle clock so dead detached servers fail binding-not-registered.",
+      "id": "PRF-HEFRVY",
+      "invariant": "INV-JV7S6Y",
+      "origin": {
+        "handoffEntry": "L81-inv-jv7s6y-update",
+        "leaf": "261112-BUG-L81"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
         "content": "sha256:679862559db4e00af247b41e153f8b77635b5a859cd06d485700ca912f65f276",
         "locator": {
           "kind": "symbol",
@@ -139,7 +258,7 @@
     },
     {
       "anchor": {
-        "blob": "1266ae5dad18334fbf38258eaca6dc155cace9c5",
+        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
         "content": "sha256:2ab2e47eb4bbcbc3e5629aa7f26cf9696e4444516a1075945ce70719137d70ed",
         "locator": {
           "kind": "symbol",
@@ -156,7 +275,7 @@
     },
     {
       "anchor": {
-        "blob": "1266ae5dad18334fbf38258eaca6dc155cace9c5",
+        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
         "content": "sha256:2ab2e47eb4bbcbc3e5629aa7f26cf9696e4444516a1075945ce70719137d70ed",
         "locator": {
           "kind": "symbol",
@@ -173,7 +292,75 @@
     },
     {
       "anchor": {
-        "blob": "1266ae5dad18334fbf38258eaca6dc155cace9c5",
+        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+        "content": "sha256:e385e333aa3128db69683ddc3d8a776867d7810c2888e21e12f770c1ba7654fa",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestDetachedExternalSpawnerConfirmation.test_detached_external_fallback_confirms_after_settle_window"
+        }
+      },
+      "facet": "Proves create-mode eager launch confirmation settles on an exact-1 live detached seat server outside harness roots after DETACHED_SEAT_SETTLE_S with ancestrySkippedReason=external-mcp-spawner-detached-seat.",
+      "id": "PRF-QDMQBT",
+      "invariant": "INV-JV7S6Y",
+      "origin": {
+        "handoffEntry": "L81-inv-jv7s6y-update",
+        "leaf": "261112-BUG-L81"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+        "content": "sha256:55242f5b1abaa60f085d94d702bbc5791c87f4a678e57dd767d8a9de6634c340",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestDetachedExternalSpawnerConfirmation.test_execute_confirmed_launch_create_confirms_detached_external_in_one_attempt"
+        }
+      },
+      "facet": "Proves end-to-end execute_confirmed_launch (mode=create) emits bindingConfirmation with ancestrySkippedReason=external-mcp-spawner-detached-seat without retrying.",
+      "id": "PRF-QFYW44",
+      "invariant": "INV-JV7S6Y",
+      "origin": {
+        "handoffEntry": "L81-inv-jv7s6y-update",
+        "leaf": "261112-BUG-L81"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+        "content": "sha256:14a775cadcc0f377ed5ba698b8b88f943aafc7e64e2a0d56315a1cc66ece84ad",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestDetachedExternalSpawnerConfirmation.test_detached_fallback_uniqueness_foreign_ancestor_and_exclusions"
+        }
+      },
+      "facet": "Proves immediate multiple-bound-servers, foreign-binding, and unreadable-binding refusals plus under-roots/empty-roots/no-/proc exclusions on the detached external fallback.",
+      "id": "PRF-QZ8HPP",
+      "invariant": "INV-JV7S6Y",
+      "origin": {
+        "handoffEntry": "L81-inv-jv7s6y-update",
+        "leaf": "261112-BUG-L81"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+        "content": "sha256:e385e333aa3128db69683ddc3d8a776867d7810c2888e21e12f770c1ba7654fa",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestDetachedExternalSpawnerConfirmation.test_detached_external_fallback_confirms_after_settle_window"
+        }
+      },
+      "facet": "Proves exact-1 live detached seat server strictly outside harness roots confirms after DETACHED_SEAT_SETTLE_S with ancestrySkippedReason=external-mcp-spawner-detached-seat while another seat's detached record is ignored.",
+      "id": "PRF-RD3S0B",
+      "invariant": "INV-BT54AJ",
+      "origin": {
+        "handoffEntry": "L81-inv-bt54aj-update",
+        "leaf": "261112-BUG-L81"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
         "content": "sha256:0b515fa3a7cae575c872475b866abe261f3b15584ab140c8d7db01ef40e07e28",
         "locator": {
           "kind": "symbol",
@@ -187,6 +374,91 @@
         "handoffEntry": "L80-inv-jv7s6y-update",
         "leaf": "261112-BUG-L80"
       }
+    },
+    {
+      "anchor": {
+        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+        "content": "sha256:14a775cadcc0f377ed5ba698b8b88f943aafc7e64e2a0d56315a1cc66ece84ad",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestDetachedExternalSpawnerConfirmation.test_detached_fallback_uniqueness_foreign_ancestor_and_exclusions"
+        }
+      },
+      "facet": "Proves >=2 detached matches refuse multiple-bound-servers immediately, foreign PASEO_AGENT_ID or recycled parentPid ancestors refuse immediately, and under-roots, roots==[], and roots is None detached records never confirm.",
+      "id": "PRF-TVC9V9",
+      "invariant": "INV-BT54AJ",
+      "origin": {
+        "handoffEntry": "L81-inv-bt54aj-update",
+        "leaf": "261112-BUG-L81"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+        "content": "sha256:164e54d0be98d88ca3969867cbe2a05d13ddb151486c9fd0a8438e41c685b675",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestDetachedExternalSpawnerConfirmation.test_attached_external_forwarder_wins_before_settle_window"
+        }
+      },
+      "facet": "Proves attached external forwarder precedence over detached seat servers before the settle window elapses.",
+      "id": "PRF-VPRJFE",
+      "invariant": "INV-JV7S6Y",
+      "origin": {
+        "handoffEntry": "L81-inv-jv7s6y-update",
+        "leaf": "261112-BUG-L81"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+        "content": "sha256:ac54ebe25434f1e423e92a97799d44bf93b7c81f3d59bee4852bd11507d843f5",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestDetachedExternalSpawnerConfirmation.test_open_held_mode_never_confirms_on_detached_record_and_retries_once"
+        }
+      },
+      "facet": "Proves mode=open-held and default confirm_seat_binding (allow_detached_external=False) never confirm on a detached record and retry once before refusing.",
+      "id": "PRF-WRZGSG",
+      "invariant": "INV-BT54AJ",
+      "origin": {
+        "handoffEntry": "L81-inv-bt54aj-update",
+        "leaf": "261112-BUG-L81"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+        "content": "sha256:37f375332f480ba9c35ad2e9bb4ad10999e9c416ad52ac7ffefc77fae153100d",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestDetachedExternalSpawnerConfirmation.test_direct_harness_foreign_binding_during_settle_window_refuses_immediately"
+        }
+      },
+      "facet": "Proves direct-harness foreign attached binding immediately refuses foreign-binding even while a detached seat server is settling.",
+      "id": "PRF-X4W8BJ",
+      "invariant": "INV-JV7S6Y",
+      "origin": {
+        "handoffEntry": "L81-inv-jv7s6y-update",
+        "leaf": "261112-BUG-L81"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+        "content": "sha256:164e54d0be98d88ca3969867cbe2a05d13ddb151486c9fd0a8438e41c685b675",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestDetachedExternalSpawnerConfirmation.test_attached_external_forwarder_wins_before_settle_window"
+        }
+      },
+      "facet": "Proves an external attached forwarder arriving before the settle window elapses wins immediately with ancestry_skipped_reason=external-mcp-spawner rather than confirming on the detached seat server.",
+      "id": "PRF-YJ3333",
+      "invariant": "INV-BT54AJ",
+      "origin": {
+        "handoffEntry": "L81-inv-bt54aj-update",
+        "leaf": "261112-BUG-L81"
+      }
     }
   ],
   "realizes": [],
@@ -196,7 +468,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1266ae5dad18334fbf38258eaca6dc155cace9c5",
+            "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
             "content": "sha256:2263a88114b900837be1cdf84f5e4a7203ac4b8dbd837660158314d19114d8e4",
             "locator": {
               "kind": "symbol",
@@ -212,7 +484,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1266ae5dad18334fbf38258eaca6dc155cace9c5",
+            "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
             "content": "sha256:86954f92cb0e44d6a2f7748cbfb76a9920f26948420f603a5f1d3fe84c9839fd",
             "locator": {
               "kind": "symbol",
@@ -228,7 +500,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1266ae5dad18334fbf38258eaca6dc155cace9c5",
+            "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
             "content": "sha256:2ab2e47eb4bbcbc3e5629aa7f26cf9696e4444516a1075945ce70719137d70ed",
             "locator": {
               "kind": "symbol",
@@ -244,7 +516,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1266ae5dad18334fbf38258eaca6dc155cace9c5",
+            "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
             "content": "sha256:7331f6e94e448ffc583653439c5b7a5d3a810c8fd7ef672b3b8a606f83a31991",
             "locator": {
               "kind": "symbol",
@@ -260,7 +532,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1266ae5dad18334fbf38258eaca6dc155cace9c5",
+            "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
             "content": "sha256:91e65ef019479c096f8b58389467671021b89b11685ace6c96dffb790f54cade",
             "locator": {
               "kind": "symbol",
@@ -311,11 +583,38 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1266ae5dad18334fbf38258eaca6dc155cace9c5",
+            "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
             "content": "sha256:24410d5bd94f0dc6cffa582a48c13f49513c941008a739fc2712408d1f8ae5bd",
             "locator": {
               "kind": "symbol",
               "name": "TestExternalSpawnerConfirmation"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "9": {
+      "note": "`TestDetachedExternalSpawnerConfirmation` (with `_OpenHeldSeatsStub`) verifies the 8 create-mode detached external-spawner scenarios: post-settle confirmation (`external-mcp-spawner-detached-seat`), under-roots and external attached forwarders winning before settle, immediate direct-harness foreign refusal during settle, timer reset on disappearance, `open-held` refusal and single retry, exact-1 uniqueness / foreign-ancestor / recycled-parent refusals and under-roots/empty-roots/no-`/proc` exclusions, and end-to-end one-attempt `execute_confirmed_launch` confirmation.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+            "content": "sha256:3e356e4906489459c4cd1d4f920b2f2ac54ce7db9952575d1a6ab670a0041823",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestDetachedExternalSpawnerConfirmation"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "4a1fccc35045912200f5a97da634c208ba3cd342",
+            "content": "sha256:360d601cfdadfa7648c28211b3aac4104f355f968f3e39e36462815f3bd272a8",
+            "locator": {
+              "kind": "symbol",
+              "name": "_OpenHeldSeatsStub"
             }
           },
           "kind": "test"
