@@ -1,0 +1,128 @@
+{
+  "path": "mcp/src/agents_remember/application/citation_fix_converted.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "e48b44fd50ad07d49e10dda57086bb4d06440db6",
+        "content": "sha256:ff2053ad34a3730fe33e5a280dee5ad5bb6955667853895afe238448e24d31ec",
+        "locator": {
+          "kind": "symbol",
+          "name": "citation_fix_status"
+        }
+      },
+      "id": "RLZ-GH6AH9",
+      "invariant": "INV-1V9ARB",
+      "origin": {
+        "handoffEntry": "L56-CUR-final-facet-INV-1V9ARB",
+        "leaf": "260928-MIK-L56"
+      },
+      "rationale": "citation_fix_status (extracted from application/memory_tools.py::_citation_fix_status) summarizes full citation_fix whole-population counts (documentCount, rewrittenCount, staleCount, unreadableCount, refusedCount).",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "e48b44fd50ad07d49e10dda57086bb4d06440db6",
+        "content": "sha256:d03d4c736101238910528038e70bfa073bfcfb596179db1b4d83782540ecd57d",
+        "locator": {
+          "kind": "symbol",
+          "name": "converted_citation_fix"
+        }
+      },
+      "id": "RLZ-R231V4",
+      "invariant": "INV-RDJYQR",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-RDJYQR",
+        "leaf": "261204-CUR-L1"
+      },
+      "rationale": "Enters nested per-call grammar, definition, authoring_code_scope, and working_files_scope around whole-tree and batched documents=[...] runs.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "e48b44fd50ad07d49e10dda57086bb4d06440db6",
+        "content": "sha256:dd885bbb1f80765a1302360db086ab4671a1520994c3f0aaf0d260019051f3db",
+        "locator": {
+          "kind": "symbol",
+          "name": "citation_fix_document_count"
+        }
+      },
+      "id": "RLZ-W1CX9R",
+      "invariant": "INV-S4WA6F",
+      "origin": {
+        "handoffEntry": "BUG-R24@v1 rule 3 bulk readers",
+        "leaf": "261112-BUG-L24"
+      },
+      "rationale": "citation_fix_document_count (extracted from memory_tools.py::_citation_fix_document_count) counts onboarding cards using memory-relative paths under is_excluded_from_knowledge.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "e48b44fd50ad07d49e10dda57086bb4d06440db6",
+        "content": "sha256:d03d4c736101238910528038e70bfa073bfcfb596179db1b4d83782540ecd57d",
+        "locator": {
+          "kind": "symbol",
+          "name": "converted_citation_fix"
+        }
+      },
+      "id": "RLZ-YMYFAJ",
+      "invariant": "INV-VH0QZ1",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-VH0QZ1",
+        "leaf": "261204-CUR-L1"
+      },
+      "rationale": "Executes the per-card singleton citation_fix loop with ValueError refusal isolation inside shared per-call scopes for whole-tree and deduplicated documents=[...] runs.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`converted_citation_fix` shares one per-call grammar, definition, authoring, and working-files scope across single-document and deduplicated batched `documents=[...]` runs with per-card `ValueError` refusal isolation.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e48b44fd50ad07d49e10dda57086bb4d06440db6",
+            "content": "sha256:d03d4c736101238910528038e70bfa073bfcfb596179db1b4d83782540ecd57d",
+            "locator": {
+              "kind": "symbol",
+              "name": "converted_citation_fix"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`_converted_single_citation_fix` runs `card_authoring.author_card_references` followed by `reference_state.fix_references` while excluding refused card sidecars.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e48b44fd50ad07d49e10dda57086bb4d06440db6",
+            "content": "sha256:5341d23a5b03cdaf667bbe234478e3c94a2691baa313b75ef28be5ff47e59ab9",
+            "locator": {
+              "kind": "symbol",
+              "name": "_converted_single_citation_fix"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`citation_fix_document_count` and `citation_fix_status` compute covered onboarding document counts and summary counters (`rewrittenCount`, `staleCount`, `unreadableCount`, `refusedCount`).",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e48b44fd50ad07d49e10dda57086bb4d06440db6",
+            "content": "sha256:ff2053ad34a3730fe33e5a280dee5ad5bb6955667853895afe238448e24d31ec",
+            "locator": {
+              "kind": "symbol",
+              "name": "citation_fix_status"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

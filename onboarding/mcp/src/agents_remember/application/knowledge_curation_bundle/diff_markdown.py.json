@@ -1,0 +1,198 @@
+{
+  "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/diff_markdown.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "c11e63c4d193f110f07528f75ac17762c367f5c4",
+        "content": "sha256:e8713ee867e458bf6f4e57567d92ccf8c3522ba426911574121161bc8be5d35c",
+        "locator": {
+          "kind": "symbol",
+          "name": "render_linked_hunks"
+        }
+      },
+      "id": "RLZ-60JGJJ",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "fea-r05-inv-4jd2mt",
+        "leaf": "261130-FEA-L5"
+      },
+      "rationale": "render_linked_hunks (extracted from render_md.py::_render_linked_hunks) deduplicates linked diff fences in render order by hunkSubject and unified-context BlockKey with split-block and backref coalescing.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "c11e63c4d193f110f07528f75ac17762c367f5c4",
+        "content": "sha256:c1fcb9f85ba0640e1dc36d0c1ba4f2e39f556570575c868d056d36a109f4a364",
+        "locator": {
+          "kind": "symbol",
+          "name": "formatted_read_bytes"
+        }
+      },
+      "id": "RLZ-AEQ46B",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-4JD2MT",
+        "leaf": "261204-CUR-L1"
+      },
+      "rationale": "Measures exact UTF-8 bytes plus NNN: line-number prefixes used by read tools against TARGET_SINGLE_READ_MD_BYTES (45,000 B).",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "c11e63c4d193f110f07528f75ac17762c367f5c4",
+        "content": "sha256:9cfb1df3095627a2a79cd0430413d6d74e687ae45b2018fc5ebad07c1f976949",
+        "locator": {
+          "kind": "symbol",
+          "name": "backref_line"
+        }
+      },
+      "id": "RLZ-B7XC88",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "fea-r05-inv-4jd2mt",
+        "leaf": "261130-FEA-L5"
+      },
+      "rationale": "backref_line (extracted from render_md.py::_backref_line) emits truthful unified-block, exact-span, or changed-lines back-reference lines referencing printed [Hk] fences.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "c11e63c4d193f110f07528f75ac17762c367f5c4",
+        "content": "sha256:2888378901f111b2094c09f2c4db4cb9f403ad9d0de4adc0ade22c6af5e3658e",
+        "locator": {
+          "kind": "symbol",
+          "name": "block_key_of"
+        }
+      },
+      "id": "RLZ-BX16RG",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-4JD2MT",
+        "leaf": "261204-CUR-L1"
+      },
+      "rationale": "Computes canonical (path, normalized_block_header, diffText) keys so nearby hunks sharing a unified-3 block deduplicate cleanly.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "c11e63c4d193f110f07528f75ac17762c367f5c4",
+        "content": "sha256:fa24f6ff3eb847011fc25be8be10379846101b6f88ca3c86b14873d9c392e4c0",
+        "locator": {
+          "kind": "symbol",
+          "name": "PrintedHunkRegistry"
+        }
+      },
+      "id": "RLZ-CPCSR9",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-4JD2MT",
+        "leaf": "261204-CUR-L1"
+      },
+      "rationale": "Tracks printed [Hk] fences across linked, cluster, and unexplained sections by hunkSubject and canonical unified-context BlockKey.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "c11e63c4d193f110f07528f75ac17762c367f5c4",
+        "content": "sha256:e9a8a6baf7865f76e4b527ed3cc67bdf9df9cb366b7ab79bce74a1a572ddf18c",
+        "locator": {
+          "kind": "symbol",
+          "name": "clamp_markdown_diff"
+        }
+      },
+      "id": "RLZ-JX4CYD",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "fea-r05-inv-4jd2mt",
+        "leaf": "261130-FEA-L5"
+      },
+      "rationale": "clamp_markdown_diff (extracted from render_md.py::_clamp_markdown_diff) clamps printed Markdown diff previews on whole-line UTF-8 boundaries under the active adaptive/whole-file cap.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "c11e63c4d193f110f07528f75ac17762c367f5c4",
+        "content": "sha256:41753a737844a97a36aff3e0382aa8cc8a66ff22c3ef567e4be321f90e02fa93",
+        "locator": {
+          "kind": "symbol",
+          "name": "select_adaptive_markdown"
+        }
+      },
+      "id": "RLZ-QM5W75",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-4JD2MT",
+        "leaf": "261204-CUR-L1"
+      },
+      "rationale": "Binary-searches normal hunk caps in [MIN_ADAPTIVE_MD_HUNK_BYTES=1200, DEFAULT_MAX_MD_HUNK_BYTES=4096] against formatted_read_bytes.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`PrintedHunkRegistry` assigns `[Hk]` tags only on printed fences and looks up duplicates by `hunkSubject` and canonical unified-context `BlockKey`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c11e63c4d193f110f07528f75ac17762c367f5c4",
+            "content": "sha256:fa24f6ff3eb847011fc25be8be10379846101b6f88ca3c86b14873d9c392e4c0",
+            "locator": {
+              "kind": "symbol",
+              "name": "PrintedHunkRegistry"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`render_linked_hunks` and `backref_line` collapse repeated subjects, split mixed blocks, coalesce identical-block back-references, and emit truthful span/block deduplication wording.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c11e63c4d193f110f07528f75ac17762c367f5c4",
+            "content": "sha256:e8713ee867e458bf6f4e57567d92ccf8c3522ba426911574121161bc8be5d35c",
+            "locator": {
+              "kind": "symbol",
+              "name": "render_linked_hunks"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`hunk_block` and `clamp_markdown_diff` format human-readable `path` + span diff fences and clamp previews on whole-line UTF-8 boundaries with explicit clamp markers.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c11e63c4d193f110f07528f75ac17762c367f5c4",
+            "content": "sha256:e9a8a6baf7865f76e4b527ed3cc67bdf9df9cb366b7ab79bce74a1a572ddf18c",
+            "locator": {
+              "kind": "symbol",
+              "name": "clamp_markdown_diff"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "`formatted_read_bytes` and `select_adaptive_markdown` measure read-tool line-numbered byte size and binary-search `[MIN_ADAPTIVE_MD_HUNK_BYTES, DEFAULT_MAX_MD_HUNK_BYTES]` to fit `TARGET_SINGLE_READ_MD_BYTES`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c11e63c4d193f110f07528f75ac17762c367f5c4",
+            "content": "sha256:41753a737844a97a36aff3e0382aa8cc8a66ff22c3ef567e4be321f90e02fa93",
+            "locator": {
+              "kind": "symbol",
+              "name": "select_adaptive_markdown"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

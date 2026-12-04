@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "995647ce5b4f20c0d89a6012bf205094748524ef",
+        "blob": "f1edde6a88e56724e7d6d45da2957e0872ebcc4b",
         "content": "sha256:3665f44d2290e2be347b54cb337e9ff142c4384a29d71f5b3a887bd8e0e51cb2",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "995647ce5b4f20c0d89a6012bf205094748524ef",
-        "content": "sha256:89eee95761e59a08e10291ea707cbddd72f1d3983c5c9c74f936c557a81b7abd",
+        "blob": "f1edde6a88e56724e7d6d45da2957e0872ebcc4b",
+        "content": "sha256:e23175b6f45d719a7bdcadc58cbe5154a94f080097fdb6594669c5f60f1e7a13",
         "locator": {
           "kind": "symbol",
           "name": "_family_catalog"
@@ -39,26 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "995647ce5b4f20c0d89a6012bf205094748524ef",
-        "content": "sha256:dae1614e7fb0946c10ae1870192a81d36b53d2c68d47c23aa34351abb840b1bb",
-        "locator": {
-          "kind": "symbol",
-          "name": "_DiffReader"
-        }
-      },
-      "id": "RLZ-GRKSC8",
-      "invariant": "INV-4JD2MT",
-      "origin": {
-        "handoffEntry": "fea-r04-curation-bundle",
-        "leaf": "261130-FEA-L4"
-      },
-      "rationale": "Reads unified diff context derived from BLOB_DIFF_ARGS through object_inputs alternates and emits exact single-newline fallback diffs.",
-      "role": "support"
-    },
-    {
-      "anchor": {
-        "blob": "995647ce5b4f20c0d89a6012bf205094748524ef",
-        "content": "sha256:1efb714415524dc15ac37cc51a0dfd6eff0e05f947659f5ea3d086fd60b5d0c9",
+        "blob": "f1edde6a88e56724e7d6d45da2957e0872ebcc4b",
+        "content": "sha256:2dc2d5a9ac05038538ce65bf4d055667816ccbad548411d33752d1cff3d838b6",
         "locator": {
           "kind": "symbol",
           "name": "_invariant_catalog"
@@ -75,8 +57,8 @@
     },
     {
       "anchor": {
-        "blob": "995647ce5b4f20c0d89a6012bf205094748524ef",
-        "content": "sha256:cb09e85a72e40018af2f3ed858c00eece6c5a3748b070eb53330aeaf24d11df3",
+        "blob": "f1edde6a88e56724e7d6d45da2957e0872ebcc4b",
+        "content": "sha256:699c3108b3c8209ae33cd9064fba81950a9acd9a53032d2dea1e1cca27ce2169",
         "locator": {
           "kind": "symbol",
           "name": "_payload"
@@ -93,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "995647ce5b4f20c0d89a6012bf205094748524ef",
+        "blob": "f1edde6a88e56724e7d6d45da2957e0872ebcc4b",
         "content": "sha256:fed4101fc32efe621aa32da4872abec6fe85216bc26603d038002b03b9995e8a",
         "locator": {
           "kind": "symbol",
@@ -116,7 +98,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "995647ce5b4f20c0d89a6012bf205094748524ef",
+            "blob": "f1edde6a88e56724e7d6d45da2957e0872ebcc4b",
             "content": "sha256:fed4101fc32efe621aa32da4872abec6fe85216bc26603d038002b03b9995e8a",
             "locator": {
               "kind": "symbol",
@@ -124,19 +106,43 @@
             }
           },
           "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f1edde6a88e56724e7d6d45da2957e0872ebcc4b",
+            "content": "sha256:d8dbff1a0d7d3eb5724b5a8b777080c9bd6ffc8804a4fcc42aa568938f4a7f3b",
+            "locator": {
+              "end": 127,
+              "kind": "line_range",
+              "start": 72
+            }
+          },
+          "kind": "code"
         }
       ]
     },
     "2": {
-      "note": "`_payload` builds normalized `invariantCatalog`/`familyCatalog`, 1:1 `linkedItems`, and `unexplainedHunks` from one `WorklistRun`.",
+      "note": "`_payload` builds normalized `invariantCatalog`/`familyCatalog`, 1:1 `linkedItems`, `unexplainedHunks`, and the separate `obligations` projection from one `WorklistRun`.",
       "targets": [
         {
           "anchor": {
-            "blob": "995647ce5b4f20c0d89a6012bf205094748524ef",
-            "content": "sha256:cb09e85a72e40018af2f3ed858c00eece6c5a3748b070eb53330aeaf24d11df3",
+            "blob": "f1edde6a88e56724e7d6d45da2957e0872ebcc4b",
+            "content": "sha256:699c3108b3c8209ae33cd9064fba81950a9acd9a53032d2dea1e1cca27ce2169",
             "locator": {
               "kind": "symbol",
               "name": "_payload"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f1edde6a88e56724e7d6d45da2957e0872ebcc4b",
+            "content": "sha256:7022c12d0e6b1fbc046ec2292f578caa13f153a3ff316db8e39ba6f25a1ed2f0",
+            "locator": {
+              "end": 191,
+              "kind": "line_range",
+              "start": 130
             }
           },
           "kind": "code"
@@ -148,7 +154,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "995647ce5b4f20c0d89a6012bf205094748524ef",
+            "blob": "f1edde6a88e56724e7d6d45da2957e0872ebcc4b",
             "content": "sha256:3665f44d2290e2be347b54cb337e9ff142c4384a29d71f5b3a887bd8e0e51cb2",
             "locator": {
               "kind": "symbol",
@@ -156,46 +162,15 @@
             }
           },
           "kind": "code"
-        }
-      ]
-    },
-    "4": {
-      "note": "`_DiffReader` derives `git diff` flags from `BLOB_DIFF_ARGS`, forwards `object_inputs`, and renders exact single-newline fallback diffs.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "995647ce5b4f20c0d89a6012bf205094748524ef",
-            "content": "sha256:dae1614e7fb0946c10ae1870192a81d36b53d2c68d47c23aa34351abb840b1bb",
-            "locator": {
-              "kind": "symbol",
-              "name": "_DiffReader"
-            }
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "5": {
-      "note": "`_contains` admits line-0 pure insertions against line-1 context blocks and `_lines` strips trailing line endings.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "995647ce5b4f20c0d89a6012bf205094748524ef",
-            "content": "sha256:5fe7df9d42e9d2679f2e919e2c9786a83e46487e617c80b2137520477d70f80d",
-            "locator": {
-              "kind": "symbol",
-              "name": "_contains"
-            }
-          },
-          "kind": "code"
         },
         {
           "anchor": {
-            "blob": "995647ce5b4f20c0d89a6012bf205094748524ef",
-            "content": "sha256:fd57d4b6167176866ef0e1b0ae46ffa6340ff341a5eea0821f40408c47ae8041",
+            "blob": "f1edde6a88e56724e7d6d45da2957e0872ebcc4b",
+            "content": "sha256:75e149440004c4e36739d3a389aafc869ae01068fcf00274671089d156e33393",
             "locator": {
-              "kind": "symbol",
-              "name": "_lines"
+              "end": 427,
+              "kind": "line_range",
+              "start": 390
             }
           },
           "kind": "code"
@@ -203,12 +178,12 @@
       ]
     },
     "6": {
-      "note": "`_invariant_catalog` and `_family_catalog` select candidate records first (falling back to base) and project candidate-first canonical lifecycle `\"status\": record_status(record) or None` into lossless JSON catalogs.",
+      "note": "`_invariant_catalog` and `_family_catalog` select candidate records first (falling back to base) and project candidate-first canonical lifecycle `\"status\": record_status(record) or None` and exact `recordPath` into lossless JSON catalogs.",
       "targets": [
         {
           "anchor": {
-            "blob": "995647ce5b4f20c0d89a6012bf205094748524ef",
-            "content": "sha256:1efb714415524dc15ac37cc51a0dfd6eff0e05f947659f5ea3d086fd60b5d0c9",
+            "blob": "f1edde6a88e56724e7d6d45da2957e0872ebcc4b",
+            "content": "sha256:2dc2d5a9ac05038538ce65bf4d055667816ccbad548411d33752d1cff3d838b6",
             "locator": {
               "kind": "symbol",
               "name": "_invariant_catalog"
@@ -218,11 +193,23 @@
         },
         {
           "anchor": {
-            "blob": "995647ce5b4f20c0d89a6012bf205094748524ef",
-            "content": "sha256:89eee95761e59a08e10291ea707cbddd72f1d3983c5c9c74f936c557a81b7abd",
+            "blob": "f1edde6a88e56724e7d6d45da2957e0872ebcc4b",
+            "content": "sha256:e23175b6f45d719a7bdcadc58cbe5154a94f080097fdb6594669c5f60f1e7a13",
             "locator": {
               "kind": "symbol",
               "name": "_family_catalog"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f1edde6a88e56724e7d6d45da2957e0872ebcc4b",
+            "content": "sha256:8f174beb13a63dbd583c1a12672b50ca6c3223ff3b2b8bd17eec9cebe3f48bfe",
+            "locator": {
+              "end": 262,
+              "kind": "line_range",
+              "start": 194
             }
           },
           "kind": "code"

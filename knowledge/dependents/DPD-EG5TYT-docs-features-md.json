@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "22c1eee3f4abb43c540e718fbbb088d47a46e02a",
-    "commit": "6ac80c9f59ef296e6385a8fe49dcd5addace9c87",
+    "codeTree": "c27ebe074b794ab3899515045c38faa7ff5e3931",
+    "commit": "95bc4d0b3fba51b0896a45520f86e286228fc3df",
     "role": "curator",
-    "statement": "Updated docs/features.md at candidate tree 22c1eee3 to list all 12 knowledge_read views including curation_bundle while keeping compact dependent triage, role overview, and tool-server descriptions accurate.",
-    "task": "261130-FEA-L4",
+    "statement": "Confirmed docs/features.md at candidate tree c27ebe074b79: call-scoped citation_fix delegation and reference_anchors/reference_state reuse preserve all feature claims in docs/features.md.",
+    "task": "261204-CUR-L1",
     "uncommitted": true
   },
   "document": "docs/features.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L188",
     "task": "260928-MIK"
   },
-  "revision": 50,
+  "revision": 51,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -143,12 +143,12 @@
       "path": "mcp/src/agents_remember/observer/native_attention.py"
     },
     {
-      "blob": "8893dece04922f14cfcbbf99ed77b1cf5e47d0ed",
+      "blob": "00340219cfdc78de67f0fe6df0dd537ba42305de",
       "kind": "file",
       "path": "mcp/src/agents_remember/memory_quality/reference_anchors.py"
     },
     {
-      "blob": "493c84d2081ef9d3875abc7dcb3b2bfa89697409",
+      "blob": "ef16dc6d33fbd01110fc3119df49b8709c2cbb5a",
       "kind": "file",
       "path": "mcp/src/agents_remember/memory_quality/reference_state.py"
     },
@@ -163,7 +163,7 @@
       "path": "mcp/src/agents_remember/application/knowledge_currentness/state.py"
     },
     {
-      "blob": "e19e9c32dd2b8baa9cd36a765da35da1951e217e",
+      "blob": "6df0389c7b3410f6306ee387c202f329fe14574c",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/memory_tools.py"
     },
@@ -300,14 +300,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-02T17:46:23+01:00",
+    "at": "2026-12-04T14:38:07+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261130-FEA-L4",
+    "leaf": "261204-CUR-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "e7a94c15-3b62-4e8d-9f04-2d51a8c3b719",
-    "task": "261130-FEA"
+    "seat": "12041356-0003-4000-8000-261204000003",
+    "task": "261204-CUR"
   }
 }

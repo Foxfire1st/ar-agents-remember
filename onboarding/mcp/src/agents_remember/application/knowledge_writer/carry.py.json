@@ -105,12 +105,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e96a62d1b4bf82f69de846091aa53d2edc8974bd",
+            "blob": "868c6c6c157e1a9ea249766adb0cf5a917137fad",
             "content": "sha256:3f87edf8c07c7b3127661d4099c999ef868b78f14488f3ead434784fb55c0931",
             "locator": {
-              "end": 175,
+              "end": 180,
               "kind": "line_range",
-              "start": 173
+              "start": 178
             },
             "path": "mcp/src/agents_remember/application/knowledge_writer/writer.py"
           },

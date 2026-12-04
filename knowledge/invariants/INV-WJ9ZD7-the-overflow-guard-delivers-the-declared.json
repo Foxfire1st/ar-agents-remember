@@ -8,8 +8,8 @@
   },
   "applicability": "Short-form delivery by the shared answer guard for a declared tool and wire Boolean outcome.",
   "conditions": [
-    "The guard reads declared fields from the validated whole result.",
-    "A declared value is eligible when present with its expected type.",
+    "The guard reads declared fields from the validated whole result via _DECLARED_FIELDS, covering worktree_record_landing (ok=True), knowledge_write (ok=True: state, counts, reportPath, problemCount, violationCount), and memory_quality_check (ok=True/False: status, nextAction on False, checklistStatus, qualityChecklistStatus, closeoutReady, curatorActionableCount, knowledgeGate.state, knowledgeWorklist.state, reportPath).",
+    "A declared value is eligible when present with its expected type (including strict type(value) is int for curatorActionableCount and isinstance(value, bool) for closeoutReady), and _OUTCOME_AND_ACTION_FIELDS includes 'status' so leading status/nextAction precede the locator.",
     "The guard reserves the location or no-file outcome and the final hint before fitting declared values."
   ],
   "exclusions": [
@@ -28,27 +28,20 @@
     "leaf": "261112-BUG-L17",
     "task": "261112-BUG"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "The shared overflow guard puts fitting declared outcomes and next actions before the exact recorded locator when available. It keeps any reported log error. Without a recorded locator it sets resultKept to false and ends with a no-file hint. For each eligible field it reserves a fitting whole value or named omission before considering the next field.",
+  "statement": "The shared overflow guard puts fitting declared outcomes and next actions before the exact recorded locator when available (including landing outcomes, knowledge_write ok=True, and memory_quality_check ok=True/False with leading status). It keeps any reported log error. Without a recorded locator it sets resultKept to false and ends with a no-file hint. For each eligible field it reserves a fitting whole value or named omission before considering the next field.",
   "supersedes": [],
+  "title": "The shared overflow guard puts fitting declared outcomes and actions first",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "261112-BUG-L17",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "261112-BUG",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-12-04T14:38:07+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261204-CUR-L1",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "12041356-0003-4000-8000-261204000003",
+    "task": "261204-CUR"
   }
 }

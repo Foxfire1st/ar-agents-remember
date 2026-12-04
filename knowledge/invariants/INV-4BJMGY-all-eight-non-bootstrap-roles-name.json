@@ -10,7 +10,7 @@
   "applicability": "Tier-1 role capsules for Architect, Orchestrator, Manager, Worker, Reviewer, Investigator, Curator, and Consolidator.",
   "conditions": [
     "Reviewer role text separates code-lane one knowledge_read view=impact sweep over changed files (compact default) from memory-lane dependent(staleOnly=true) rather than per-file source_context loops.",
-    "Curator Tier-1 role and curation-operation text cues knowledge_read curation_bundle/search/records (dropping impact from Tier-1) and batching up to 25 recordIds in records rather than one ID per call while preserving the pinned scope, writer, and closeout clauses.",
+    "Curator Tier-1 role and curation-operation text cues knowledge_read curation_bundle/search/records (dropping impact from Tier-1), batching up to 25 recordIds in records, skipping intake memory_quality_check unless curation_bundle fails, and relying on knowledge_write worklist resolution (repairing a refused worklist before ingest) while preserving pinned scope, writer, and closeout clauses.",
     "All 37 compiled capsule ceilings and all wire token ceilings pass without raising any ceiling."
   ],
   "exclusions": [
@@ -28,20 +28,20 @@
     "leaf": "261112-KNO-L14",
     "task": "261112-KNO"
   },
-  "revision": 3,
+  "revision": 4,
   "schema": "ar-invariant/v1",
-  "statement": "All eight non-Bootstrap roles name knowledge_read and their role-appropriate views (including Reviewer's single code-lane impact sweep over changed files with compact default plus memory-lane dependent(staleOnly=true), and Curator's curation_bundle/search/records default without Tier-1 impact plus batched recordIds up to 25 in records) in Tier-1 capsules within all 37 compiled capsule ceilings and all wire token ceilings without touching Bootstrap, core/every-role.md, or shared operations/coordination.md.",
+  "statement": "All eight non-Bootstrap roles name knowledge_read and their role-appropriate views (including Reviewer's single code-lane impact sweep over changed files with compact default plus memory-lane dependent(staleOnly=true), and Curator's curation_bundle/search/records default without Tier-1 impact, batched recordIds up to 25 in records, skip-intake MQC unless bundle fails, and on-demand knowledge_write worklist resolution) in Tier-1 capsules within all 37 compiled capsule ceilings and all wire token ceilings without touching Bootstrap, core/every-role.md, or shared operations/coordination.md.",
   "supersedes": [],
   "title": "Tier-1 role capsules cue knowledge_read views and batching within ceilings",
   "writer": {
-    "at": "2026-12-03T17:59:38+01:00",
+    "at": "2026-12-04T14:38:07+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261130-FEA-L7",
+    "leaf": "261204-CUR-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "3f6b8e14-2c9a-4d75-b013-9e4a1f6c8207",
-    "task": "261130-FEA"
+    "seat": "12041356-0003-4000-8000-261204000003",
+    "task": "261204-CUR"
   }
 }

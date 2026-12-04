@@ -12,7 +12,7 @@ Currentness comes from anchors instead, so the integrity slot runs the knowledge
 stale-reference report. `memory_quality/check.run_memory_quality_check` dispatches here when the tree
 holds `knowledge/layout.json`.
 
-`converted_knowledge_check` accepts optional `dependent_scope` and appends `collect_dependent_report_only_findings(...)` to `reportOnlyFindings` in task checks without altering `ok` or `findingCount`.
+`converted_knowledge_check` accepts optional `dependent_scope` (appending `collect_dependent_report_only_findings(...)` to `reportOnlyFindings` in task checks without altering `ok` or `findingCount`) and optional per-call `shared_parses: CallParsePool | None = None` (defaulting to a fresh call-local `CallParsePool()`). It passes that pool into `validate_tree` and records the parsed candidate tree via `pool.record_working_candidate(memory_root, tree, candidate_parsed)` so downstream `without_proof` in the same quality call reuses the parsed working candidate without opening SQLite.
 
 ## Code Commentary
 
@@ -82,7 +82,9 @@ The converted validator/reference result and its dispatch boundary.
 
 
 
+
 - The runner's dispatch to this module. [4]
+
 
 
 
@@ -106,7 +108,9 @@ No cross-repo boundary is crossed by this file.
 
 
 
+
 - The validator's refusals are findings, and a stale reference anchor is one of them; only its reports stay report-only. [3]
+
 
 
 
@@ -116,10 +120,15 @@ No cross-repo boundary is crossed by this file.
 
 When full quality supplies `QualitySourceFiles`, both validation and the reference census read through it. The result adds source listing counts and skipped reasons in `sourceFiles`, and per-reference ignored/binary reasons in `referenceSourceNotes`. Readable excluded files retain verification without a remark; source notes do not turn readable citations into refusing findings.
 
+
 - Reader selection preserves direct Path callers and the supplied full-quality reader. [9]
 
 
+
+
 - The check takes the base port and reports an unbuildable base as a finding.  Anchor: `converted_knowledge_check` [7]
+
+
 
 
 - An unbuildable base withholds base-dependent refusals; measurable states keep reporting.  Anchor: `converted_knowledge_check` [8]

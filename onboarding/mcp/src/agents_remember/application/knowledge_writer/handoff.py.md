@@ -55,7 +55,7 @@ checks the document's own shape and collects every problem, so one refusal names
 - `"handoff:<key>"` names the record the same document authors under that key wherever an ID is
   expected; `_require_distinct_handles` refuses two items sharing a handle.
 - Python evidence names a test in the two MIK-R28 forms read by `tests_named_in`: a test ID
-  `path::name` (`path::Class::method` is the symbol `Class.method`, `_TEST_ID`), or a path plus symbol,
+  `path::name` (`path::Class::method` is the symbol `Class.method`, `TEST_ID`), or a path plus symbol,
   the pytest selection `path -k name` (`_SELECTED_TEST`). A test module named with neither becomes a
   `TestFileMention`, which the writer reports `unresolvable`. `EntryRequest.cited_tests` delegates to
   `tests_named_in` for the report. Evidence also recognizes JavaScript/TypeScript
@@ -188,7 +188,9 @@ read_handoff_shapes uses the same entry, record and history decoders as full wri
 ## Evidence
 
 - Entry status refuses typed revision state through the shared input guard. [35]
+
 - Record fields refuse supplied identity, revision, writer metadata and typed revision state before authoring. [36]
+
 - The four state words receive a refusal that identifies the product's ownership of derived state. [37]
 
 ### Docs References
@@ -232,7 +234,7 @@ Finding: Read the three sections, collecting every problem.
 
 Anchor:
 
-Source: mcp/src/agents_remember/application/knowledge_writer/handoff.py:318-321; mcp/src/agents_remember/application/knowledge_writer/handoff.py:334-371
+Source: mcp/src/agents_remember/application/knowledge_writer/handoff.py:268-281; mcp/src/agents_remember/application/knowledge_writer/handoff.py:284-321
 - A ruling no record names is refused, and so are proofs on it. [13]
 - Locators in the file form: symbol, line range, whole file. [14]
 - Targets through the shipped realization rules. [15]
@@ -287,10 +289,12 @@ Finding: The entry reader validates replace_evidence as a boolean before constru
 
 Anchor:
 
-Source: mcp/src/agents_remember/application/knowledge_writer/handoff.py:642-674
+Source: mcp/src/agents_remember/application/knowledge_writer/handoff.py:585-619
+
 
 
 - History item parsing uses read_row_items and attaches its refusals to the specific row and subject. [28]
+
 
 
 
@@ -303,7 +307,7 @@ No cross-repo boundary is crossed by this file.
 
 ## Current account — the range test reference and the repoint row key
 
-A proof's `test` may now be `{path, locator: {kind: "line_range", start, end}}`, read into `TestRangeReference`; any other locator kind is refused with the form to write. A row may carry `repoint`, read into `RepointRequest` items: the 0-based linked position, the path and the locator, with a duplicate link refused as a shape problem. Both are shape only: the writer decides whether the range is one case and whether the re-point is admitted.
+A proof's `test` may now be `{path, locator: {kind: "line_range", start, end}}`, read into `TestRangeReference`; any other locator kind is refused with the form to write. String test references retain strict `TEST_ID` matching in `_written_test_reference`, delegating invalid spellings to `handoff_test_names.not_a_test_reference` (which explains the `<path>::<Class>::<method>` spelling). A row may carry `repoint`, read into `RepointRequest` items: the 0-based linked position, the path and the locator, with a duplicate link refused as a shape problem. Both are shape only: the writer decides whether the range is one case and whether the re-point is admitted.
 
 - A test reference may name a case by its lines, and only a line-range locator says where a case sits. [29]
 
@@ -324,14 +328,20 @@ Source: mcp/src/agents_remember/application/knowledge_writer/handoff.py
 - The two test forms and the bare test module, read in order and once each. [11]
 
 - Full writer intake requires scope, admission, a verbatim statement and a title for a new invariant. [17]
+
 - Record intake checks the kind and fields, refuses writer-owned fields and validates the invariant title. [18]
+
+
 
 
 - History input refuses caller-owned id/revision/sources and malformed considered examinations; the empty list remains intentional. [19]
 
 
 
+
+
 - The row keys and the request field a planned row's `ref` travels in. [20]
+
 
 
 - A `repoint` row item names one fired link's position, the path and the locator, and is refused if it renames a link. [30]

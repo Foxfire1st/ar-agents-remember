@@ -23,7 +23,14 @@ Registered in `mcp/tests/test-evidence-lanes.toml` (`unit-regression`) and `mcp/
 
 ## Evidence
 
+
 - Verifies generic non-empty `[<status>]` badges on invariants and families, pre-status legacy bundle tolerance, inline conditions/exclusions/guarantees, and `incomplete` state rendering. [1]
+
+
 - Verifies `_is_pure_unique_match` disqualifiers and compact `Moved invariants (unique match)` rendering without diff fences or `[Hk]` registration. [2]
+
+
 - Verifies render-order `[Hk]` diff deduplication, exact-span vs changed-lines back-reference wording, within-item span collapse, and passive anchor collapsing. [3]
-- Verifies uncovered tables, compact `no_invariant`/delete-only/cluster sections, retained remaining diffs, UTF-8-safe 4 KiB clamping, and 100% `worklistItemId`/`hunkSubject` preservation. [4]
+
+
+- Verifies uncovered tables, compact `no_invariant`/delete-only/cluster sections, retained remaining diffs, UTF-8-safe 4 KiB clamping, preservation of writer-actionable IDs (linked `worklistItemId` and covered `rowSubject` `hunk:<worklistItemId>`) in Markdown, and stripping of raw `hunkSubject` hashes and cluster `worklistItemIds`/`subjects` from Markdown. [4]

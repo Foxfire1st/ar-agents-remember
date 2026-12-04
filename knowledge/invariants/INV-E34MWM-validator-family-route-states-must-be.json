@@ -5,15 +5,15 @@
     ],
     "justification": "Recomputing family states independently risks inconsistent per-run reasoning and multiplies identical tree work; stale cutover or fresh-index prose can misdirect an author into believing a real guarded writer inert or choosing a false snapshot owner. The shared context and named cleanup preserve one checkable per-run interpretation."
   },
-  "applicability": "One knowledge-validator invocation over its own parsed candidate and the specifically named obsolete helpers/descriptions of MIK-R54 rule12.",
+  "applicability": "One knowledge-validator invocation over its parsed candidate and the specifically named obsolete helpers/descriptions of MIK-R54 rule12.",
   "conditions": [
-    "One ValidationContext is shared by every registered rule of that validation; its cached route_families derives family states once from that parsed tree.",
-    "Route rules consume the shared result rather than each recomputing the same candidate family states.",
+    "validate_tree delegates to context_builder.py::build_validation_context to populate frozen ValidationArtifacts (route_families, census_findings_by_rule, and candidate-gated base artifacts) once per validation.",
+    "ValidationContext.route_families reads context.artifacts.route_families (recomputing only on bare ValidationContext with artifacts=None) and rules_census._rule_check reads context.artifacts.census_findings_by_rule with zero module-global _FINDINGS cache.",
     "The named uncalled decisions.content_problems helper and false pre-cutover/fresh-index current-behavior descriptions are not retained as operative claims."
   ],
   "exclusions": [
-    "The cache is per validation context, not a process-global mutable-tree or cross-candidate memo and not a measured runtime bound.",
-    "Cleanup concerns the packet-named leftovers, not a claim that every inherited obsolete statement anywhere has been found; retained explicitly historical evidence is not deleted."
+    "ValidationArtifacts is per validation context, not a process-global mutable-tree or cross-candidate memo and not a measured runtime bound.",
+    "Cleanup concerns the packet-named leftovers; retained explicitly historical evidence is not deleted."
   ],
   "id": "INV-E34MWM",
   "origin": {
@@ -29,27 +29,20 @@
     "leaf": "260928-MIK-L54",
     "task": "260928-MIK"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "Validator family-route states must be computed once per validation and the named dead code and stale cutover descriptions must not survive as current behavior claims.",
+  "statement": "validate_tree constructs one immutable ValidationContext with upfront ValidationArtifacts (build_validation_context) computing family-route states and census findings once per validation without any module-global census memo, and the named dead code and stale cutover descriptions do not survive as current behavior claims.",
   "supersedes": [],
+  "title": "Validator artifacts compute family-route and census states once per validation",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "260928-MIK-L54",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "260928-MIK",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-12-04T14:38:07+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261204-CUR-L1",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "12041356-0003-4000-8000-261204000003",
+    "task": "261204-CUR"
   }
 }

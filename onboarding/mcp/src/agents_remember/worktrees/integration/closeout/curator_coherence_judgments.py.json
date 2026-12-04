@@ -106,8 +106,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f9803f99ec17984b37829a2d4af77fd2a521764a",
-            "content": "sha256:94a463dec1d3656f96c82e8488484c140b7605c0496bdcdc3613af08dfcdd303",
+            "blob": "05e26638bc1b5d283cc5d9dcdaa5d744605c1d82",
+            "content": "sha256:36cc2664bff7a0ca09701f352c768822cc4dec03782971c1e9e8b6d016de2f10",
             "locator": {
               "kind": "symbol",
               "name": "resolve_curator_evidence_ref"

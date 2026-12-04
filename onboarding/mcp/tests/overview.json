@@ -78,12 +78,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:84e8e28085d7272fb6fef7819b97de4ff4cd019c2c583473b34aa596236c154c",
             "locator": {
-              "end": 525,
+              "end": 530,
               "kind": "line_range",
-              "start": 525
+              "start": 530
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -148,7 +148,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:2fa53d75d1a4d6ef8e4c45600fb5f9678bb7206ba3b69dd24ee8963593f7ebfd",
             "locator": {
               "end": 245,
@@ -246,12 +246,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:b0c27202ed59ec54a257432a16b62a693c98392521825624d61a89c55996e17c",
             "locator": {
-              "end": 581,
+              "end": 586,
               "kind": "line_range",
-              "start": 581
+              "start": 586
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -281,12 +281,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:b170672021e87a55cb733387c7330e6f1a1c68970520ee51d580f14a35fbc940",
             "locator": {
-              "end": 499,
+              "end": 504,
               "kind": "line_range",
-              "start": 499
+              "start": 504
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -351,12 +351,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:a76d28987255bc973fec0d29a9e3b41a0704330037508157d8de6058c414cd94",
             "locator": {
-              "end": 288,
+              "end": 291,
               "kind": "line_range",
-              "start": 288
+              "start": 291
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -503,12 +503,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:d23e1716307e9592d3a5ec1ca9f7c2495a349f8e5ca88d6c0026e6c2ad5c72a2",
             "locator": {
-              "end": 547,
+              "end": 552,
               "kind": "line_range",
-              "start": 547
+              "start": 552
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -556,12 +556,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:fde5414644db933687ef3dc92a72c705e41bb48100b4411cf4d910e62dc8d752",
             "locator": {
-              "end": 260,
+              "end": 263,
               "kind": "line_range",
-              "start": 260
+              "start": 263
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -659,12 +659,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:fa377eaa04ac949870887763adda65172a739965e8babc52a2d5204e9546d7f9",
             "locator": {
-              "end": 464,
+              "end": 469,
               "kind": "line_range",
-              "start": 464
+              "start": 469
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -677,12 +677,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:0fd2577dfe67d57a7a5e92c91462879a6140fcd001a05795c26a8556aab88bee",
             "locator": {
-              "end": 279,
+              "end": 282,
               "kind": "line_range",
-              "start": 279
+              "start": 282
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -695,12 +695,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:79a8d877ec357f8b310cb4b80ed0f26d2680b4f318fde7fab86362ba3b4ede36",
             "locator": {
-              "end": 418,
+              "end": 423,
               "kind": "line_range",
-              "start": 418
+              "start": 423
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -731,12 +731,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:ea533393f6ab58b54c02b6526a92b2a9d597d162f1fd77dbfe7a1fbceab5cbb8",
             "locator": {
-              "end": 257,
+              "end": 260,
               "kind": "line_range",
-              "start": 257
+              "start": 260
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -749,12 +749,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:f1eb15b922e2fc0f023cf3d20bc6030966d637f78693ee2f7948e9cc24017663",
             "locator": {
-              "end": 320,
+              "end": 323,
               "kind": "line_range",
-              "start": 320
+              "start": 323
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -767,12 +767,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:7e15c44fe5836f1b89733045a7059d363ccfc831483428ef81e6fa116380dc70",
             "locator": {
-              "end": 280,
+              "end": 283,
               "kind": "line_range",
-              "start": 280
+              "start": 283
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -801,7 +801,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:c1982547bb989f163509da14ecb063cbb188711a3d8cc19491c6f2ad577f669e",
             "locator": {
               "end": 247,
@@ -819,12 +819,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:48571c4607c20d2c7c557bf79d48716f204249e2a357ddc0848c501293890e83",
             "locator": {
-              "end": 322,
+              "end": 325,
               "kind": "line_range",
-              "start": 322
+              "start": 325
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -854,7 +854,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d37eaf26135da54294fadefaa7de3a34990565b1",
+            "blob": "c6b143276a9df82ec0aab45714128eab55efc168",
             "content": "sha256:b0402d12fa11b2494a47ed1d8bddb00b6102b4a458c0b79a7de420e2c0317bbb",
             "locator": {
               "kind": "symbol",
@@ -871,7 +871,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:d1c16f445e6a689901e9328ebcf230324dd61045cfd694e1f27ed85792cf760e",
             "locator": {
               "end": 243,
@@ -956,12 +956,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:dfc500f0819805ef61eb485f3aa5f595ede6b8819955c3a3006132dd559042d6",
             "locator": {
-              "end": 269,
+              "end": 272,
               "kind": "line_range",
-              "start": 269
+              "start": 272
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -1008,12 +1008,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:156bfdb40d96c68bc118d5fd94e58d4f3c9ed862f5d887f3ddbf93e92c3b504b",
             "locator": {
-              "end": 317,
+              "end": 320,
               "kind": "line_range",
-              "start": 317
+              "start": 320
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -1060,12 +1060,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:2625134fcfb83406e5b418d78ad93206a4edd00e8b5bd448da21ece7e92e0138",
             "locator": {
-              "end": 268,
+              "end": 271,
               "kind": "line_range",
-              "start": 268
+              "start": 271
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -1096,12 +1096,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:f5b00d251564d154c7eb7dd3bc8abd69a02828ecb60413351ebebf2ab0b4587a",
             "locator": {
-              "end": 265,
+              "end": 268,
               "kind": "line_range",
-              "start": 265
+              "start": 268
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -1229,12 +1229,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:d111436f816900c8ee32efc6a3864a3f484cae7befe34a1cffa55a4a39c318b2",
             "locator": {
-              "end": 297,
+              "end": 300,
               "kind": "line_range",
-              "start": 297
+              "start": 300
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -1279,12 +1279,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:e482c45e3d110a00982634d3608a4d43b38463d26bd5f3a5a4a7a06ab59ea07a",
             "locator": {
-              "end": 656,
+              "end": 661,
               "kind": "line_range",
-              "start": 656
+              "start": 661
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -1332,12 +1332,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:4b8e768a1795b2b9d2ef240da08f1b9455c19ac05ce7bbfce6d5d6b3c277f368",
             "locator": {
-              "end": 492,
+              "end": 497,
               "kind": "line_range",
-              "start": 492
+              "start": 497
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -1552,12 +1552,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:ca0181cb2687cc93f7d2ddab0b83e2d688779fdfad7c0f7e2aa50a3da01d612f",
             "locator": {
-              "end": 306,
+              "end": 309,
               "kind": "line_range",
-              "start": 306
+              "start": 309
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -1583,12 +1583,12 @@
         },
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:ca0181cb2687cc93f7d2ddab0b83e2d688779fdfad7c0f7e2aa50a3da01d612f",
             "locator": {
-              "end": 306,
+              "end": 309,
               "kind": "line_range",
-              "start": 306
+              "start": 309
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -2239,12 +2239,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:6c6eb717921aed553123e6ec0c05af608f1f0bb22e31ccf714a7e2642a3bd270",
             "locator": {
-              "end": 301,
+              "end": 304,
               "kind": "line_range",
-              "start": 301
+              "start": 304
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -2270,12 +2270,12 @@
         },
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:ca0181cb2687cc93f7d2ddab0b83e2d688779fdfad7c0f7e2aa50a3da01d612f",
             "locator": {
-              "end": 306,
+              "end": 309,
               "kind": "line_range",
-              "start": 306
+              "start": 309
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -2551,7 +2551,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:9d89ae673ca230b8f459a07683e4c73551e7256fe3d81e7baea4be088d79ff85",
             "locator": {
               "end": 89,
@@ -2600,12 +2600,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d592744457672d63c98c24155c44b0b334a464fc",
+            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
             "content": "sha256:d81b89961aa9f6111073416b7d9db6242c5d1caddb566ef889f16800de227eb4",
             "locator": {
-              "end": 1044,
+              "end": 1034,
               "kind": "line_range",
-              "start": 1008
+              "start": 998
             },
             "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
           },
@@ -2618,12 +2618,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:63f39e4cc10a91d0bd80100ec36751fc07420b6c5e350f2ac4a120e6707385e1",
             "locator": {
-              "end": 5601,
+              "end": 5639,
               "kind": "line_range",
-              "start": 5583
+              "start": 5621
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -2631,38 +2631,38 @@
         },
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:c15dc6029c05d6a630d18c3adc7b191b80c6d9847283a8eb6e8643928d901173",
-            "locator": {
-              "end": 5620,
-              "kind": "line_range",
-              "start": 5603
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
-            "content": "sha256:1c0d0af27056ed17cfea8ba77cb5c5a72e0e0dcb4167c41e9404b77b0ce92923",
-            "locator": {
-              "end": 5640,
-              "kind": "line_range",
-              "start": 5622
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
-            "content": "sha256:ffe09ef236cc70e1a86c3cb5cd9d8c935b3ec5a38f9cb98c0da7727fea7c4ce1",
             "locator": {
               "end": 5658,
               "kind": "line_range",
-              "start": 5642
+              "start": 5641
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "content": "sha256:1c0d0af27056ed17cfea8ba77cb5c5a72e0e0dcb4167c41e9404b77b0ce92923",
+            "locator": {
+              "end": 5678,
+              "kind": "line_range",
+              "start": 5660
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "content": "sha256:ffe09ef236cc70e1a86c3cb5cd9d8c935b3ec5a38f9cb98c0da7727fea7c4ce1",
+            "locator": {
+              "end": 5696,
+              "kind": "line_range",
+              "start": 5680
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -2675,12 +2675,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:63f39e4cc10a91d0bd80100ec36751fc07420b6c5e350f2ac4a120e6707385e1",
             "locator": {
-              "end": 5601,
+              "end": 5639,
               "kind": "line_range",
-              "start": 5583
+              "start": 5621
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -2688,38 +2688,38 @@
         },
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:c15dc6029c05d6a630d18c3adc7b191b80c6d9847283a8eb6e8643928d901173",
-            "locator": {
-              "end": 5620,
-              "kind": "line_range",
-              "start": 5603
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
-            "content": "sha256:1c0d0af27056ed17cfea8ba77cb5c5a72e0e0dcb4167c41e9404b77b0ce92923",
-            "locator": {
-              "end": 5640,
-              "kind": "line_range",
-              "start": 5622
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
-            "content": "sha256:ffe09ef236cc70e1a86c3cb5cd9d8c935b3ec5a38f9cb98c0da7727fea7c4ce1",
             "locator": {
               "end": 5658,
               "kind": "line_range",
-              "start": 5642
+              "start": 5641
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "content": "sha256:1c0d0af27056ed17cfea8ba77cb5c5a72e0e0dcb4167c41e9404b77b0ce92923",
+            "locator": {
+              "end": 5678,
+              "kind": "line_range",
+              "start": 5660
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "content": "sha256:ffe09ef236cc70e1a86c3cb5cd9d8c935b3ec5a38f9cb98c0da7727fea7c4ce1",
+            "locator": {
+              "end": 5696,
+              "kind": "line_range",
+              "start": 5680
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -2732,12 +2732,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:63f39e4cc10a91d0bd80100ec36751fc07420b6c5e350f2ac4a120e6707385e1",
             "locator": {
-              "end": 5601,
+              "end": 5639,
               "kind": "line_range",
-              "start": 5583
+              "start": 5621
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -2745,38 +2745,38 @@
         },
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:c15dc6029c05d6a630d18c3adc7b191b80c6d9847283a8eb6e8643928d901173",
-            "locator": {
-              "end": 5620,
-              "kind": "line_range",
-              "start": 5603
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
-            "content": "sha256:1c0d0af27056ed17cfea8ba77cb5c5a72e0e0dcb4167c41e9404b77b0ce92923",
-            "locator": {
-              "end": 5640,
-              "kind": "line_range",
-              "start": 5622
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
-            "content": "sha256:ffe09ef236cc70e1a86c3cb5cd9d8c935b3ec5a38f9cb98c0da7727fea7c4ce1",
             "locator": {
               "end": 5658,
               "kind": "line_range",
-              "start": 5642
+              "start": 5641
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "content": "sha256:1c0d0af27056ed17cfea8ba77cb5c5a72e0e0dcb4167c41e9404b77b0ce92923",
+            "locator": {
+              "end": 5678,
+              "kind": "line_range",
+              "start": 5660
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "content": "sha256:ffe09ef236cc70e1a86c3cb5cd9d8c935b3ec5a38f9cb98c0da7727fea7c4ce1",
+            "locator": {
+              "end": 5696,
+              "kind": "line_range",
+              "start": 5680
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -2789,12 +2789,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:63f39e4cc10a91d0bd80100ec36751fc07420b6c5e350f2ac4a120e6707385e1",
             "locator": {
-              "end": 5601,
+              "end": 5639,
               "kind": "line_range",
-              "start": 5583
+              "start": 5621
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -2802,38 +2802,38 @@
         },
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:c15dc6029c05d6a630d18c3adc7b191b80c6d9847283a8eb6e8643928d901173",
-            "locator": {
-              "end": 5620,
-              "kind": "line_range",
-              "start": 5603
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
-            "content": "sha256:1c0d0af27056ed17cfea8ba77cb5c5a72e0e0dcb4167c41e9404b77b0ce92923",
-            "locator": {
-              "end": 5640,
-              "kind": "line_range",
-              "start": 5622
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
-            "content": "sha256:ffe09ef236cc70e1a86c3cb5cd9d8c935b3ec5a38f9cb98c0da7727fea7c4ce1",
             "locator": {
               "end": 5658,
               "kind": "line_range",
-              "start": 5642
+              "start": 5641
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "content": "sha256:1c0d0af27056ed17cfea8ba77cb5c5a72e0e0dcb4167c41e9404b77b0ce92923",
+            "locator": {
+              "end": 5678,
+              "kind": "line_range",
+              "start": 5660
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "content": "sha256:ffe09ef236cc70e1a86c3cb5cd9d8c935b3ec5a38f9cb98c0da7727fea7c4ce1",
+            "locator": {
+              "end": 5696,
+              "kind": "line_range",
+              "start": 5680
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -2846,12 +2846,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:63f39e4cc10a91d0bd80100ec36751fc07420b6c5e350f2ac4a120e6707385e1",
             "locator": {
-              "end": 5601,
+              "end": 5639,
               "kind": "line_range",
-              "start": 5583
+              "start": 5621
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -2859,38 +2859,38 @@
         },
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:c15dc6029c05d6a630d18c3adc7b191b80c6d9847283a8eb6e8643928d901173",
-            "locator": {
-              "end": 5620,
-              "kind": "line_range",
-              "start": 5603
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
-            "content": "sha256:1c0d0af27056ed17cfea8ba77cb5c5a72e0e0dcb4167c41e9404b77b0ce92923",
-            "locator": {
-              "end": 5640,
-              "kind": "line_range",
-              "start": 5622
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
-            "content": "sha256:ffe09ef236cc70e1a86c3cb5cd9d8c935b3ec5a38f9cb98c0da7727fea7c4ce1",
             "locator": {
               "end": 5658,
               "kind": "line_range",
-              "start": 5642
+              "start": 5641
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "content": "sha256:1c0d0af27056ed17cfea8ba77cb5c5a72e0e0dcb4167c41e9404b77b0ce92923",
+            "locator": {
+              "end": 5678,
+              "kind": "line_range",
+              "start": 5660
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "content": "sha256:ffe09ef236cc70e1a86c3cb5cd9d8c935b3ec5a38f9cb98c0da7727fea7c4ce1",
+            "locator": {
+              "end": 5696,
+              "kind": "line_range",
+              "start": 5680
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -2903,12 +2903,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:63f39e4cc10a91d0bd80100ec36751fc07420b6c5e350f2ac4a120e6707385e1",
             "locator": {
-              "end": 5601,
+              "end": 5639,
               "kind": "line_range",
-              "start": 5583
+              "start": 5621
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -2916,38 +2916,38 @@
         },
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:c15dc6029c05d6a630d18c3adc7b191b80c6d9847283a8eb6e8643928d901173",
-            "locator": {
-              "end": 5620,
-              "kind": "line_range",
-              "start": 5603
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
-            "content": "sha256:1c0d0af27056ed17cfea8ba77cb5c5a72e0e0dcb4167c41e9404b77b0ce92923",
-            "locator": {
-              "end": 5640,
-              "kind": "line_range",
-              "start": 5622
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
-            "content": "sha256:ffe09ef236cc70e1a86c3cb5cd9d8c935b3ec5a38f9cb98c0da7727fea7c4ce1",
             "locator": {
               "end": 5658,
               "kind": "line_range",
-              "start": 5642
+              "start": 5641
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "content": "sha256:1c0d0af27056ed17cfea8ba77cb5c5a72e0e0dcb4167c41e9404b77b0ce92923",
+            "locator": {
+              "end": 5678,
+              "kind": "line_range",
+              "start": 5660
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "content": "sha256:ffe09ef236cc70e1a86c3cb5cd9d8c935b3ec5a38f9cb98c0da7727fea7c4ce1",
+            "locator": {
+              "end": 5696,
+              "kind": "line_range",
+              "start": 5680
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -2960,12 +2960,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:63f39e4cc10a91d0bd80100ec36751fc07420b6c5e350f2ac4a120e6707385e1",
             "locator": {
-              "end": 5601,
+              "end": 5639,
               "kind": "line_range",
-              "start": 5583
+              "start": 5621
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -2973,38 +2973,38 @@
         },
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:c15dc6029c05d6a630d18c3adc7b191b80c6d9847283a8eb6e8643928d901173",
-            "locator": {
-              "end": 5620,
-              "kind": "line_range",
-              "start": 5603
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
-            "content": "sha256:1c0d0af27056ed17cfea8ba77cb5c5a72e0e0dcb4167c41e9404b77b0ce92923",
-            "locator": {
-              "end": 5640,
-              "kind": "line_range",
-              "start": 5622
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
-            "content": "sha256:ffe09ef236cc70e1a86c3cb5cd9d8c935b3ec5a38f9cb98c0da7727fea7c4ce1",
             "locator": {
               "end": 5658,
               "kind": "line_range",
-              "start": 5642
+              "start": 5641
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "content": "sha256:1c0d0af27056ed17cfea8ba77cb5c5a72e0e0dcb4167c41e9404b77b0ce92923",
+            "locator": {
+              "end": 5678,
+              "kind": "line_range",
+              "start": 5660
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "content": "sha256:ffe09ef236cc70e1a86c3cb5cd9d8c935b3ec5a38f9cb98c0da7727fea7c4ce1",
+            "locator": {
+              "end": 5696,
+              "kind": "line_range",
+              "start": 5680
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -3017,12 +3017,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:63f39e4cc10a91d0bd80100ec36751fc07420b6c5e350f2ac4a120e6707385e1",
             "locator": {
-              "end": 5601,
+              "end": 5639,
               "kind": "line_range",
-              "start": 5583
+              "start": 5621
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -3030,38 +3030,38 @@
         },
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:c15dc6029c05d6a630d18c3adc7b191b80c6d9847283a8eb6e8643928d901173",
-            "locator": {
-              "end": 5620,
-              "kind": "line_range",
-              "start": 5603
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
-            "content": "sha256:1c0d0af27056ed17cfea8ba77cb5c5a72e0e0dcb4167c41e9404b77b0ce92923",
-            "locator": {
-              "end": 5640,
-              "kind": "line_range",
-              "start": 5622
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
-            "content": "sha256:ffe09ef236cc70e1a86c3cb5cd9d8c935b3ec5a38f9cb98c0da7727fea7c4ce1",
             "locator": {
               "end": 5658,
               "kind": "line_range",
-              "start": 5642
+              "start": 5641
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "content": "sha256:1c0d0af27056ed17cfea8ba77cb5c5a72e0e0dcb4167c41e9404b77b0ce92923",
+            "locator": {
+              "end": 5678,
+              "kind": "line_range",
+              "start": 5660
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "content": "sha256:ffe09ef236cc70e1a86c3cb5cd9d8c935b3ec5a38f9cb98c0da7727fea7c4ce1",
+            "locator": {
+              "end": 5696,
+              "kind": "line_range",
+              "start": 5680
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -3074,12 +3074,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:63f39e4cc10a91d0bd80100ec36751fc07420b6c5e350f2ac4a120e6707385e1",
             "locator": {
-              "end": 5601,
+              "end": 5639,
               "kind": "line_range",
-              "start": 5583
+              "start": 5621
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -3087,38 +3087,38 @@
         },
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:c15dc6029c05d6a630d18c3adc7b191b80c6d9847283a8eb6e8643928d901173",
-            "locator": {
-              "end": 5620,
-              "kind": "line_range",
-              "start": 5603
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
-            "content": "sha256:1c0d0af27056ed17cfea8ba77cb5c5a72e0e0dcb4167c41e9404b77b0ce92923",
-            "locator": {
-              "end": 5640,
-              "kind": "line_range",
-              "start": 5622
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
-            "content": "sha256:ffe09ef236cc70e1a86c3cb5cd9d8c935b3ec5a38f9cb98c0da7727fea7c4ce1",
             "locator": {
               "end": 5658,
               "kind": "line_range",
-              "start": 5642
+              "start": 5641
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "content": "sha256:1c0d0af27056ed17cfea8ba77cb5c5a72e0e0dcb4167c41e9404b77b0ce92923",
+            "locator": {
+              "end": 5678,
+              "kind": "line_range",
+              "start": 5660
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "content": "sha256:ffe09ef236cc70e1a86c3cb5cd9d8c935b3ec5a38f9cb98c0da7727fea7c4ce1",
+            "locator": {
+              "end": 5696,
+              "kind": "line_range",
+              "start": 5680
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -3165,12 +3165,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:a3fa438204b17a8b64a0b86164a7a25f6a235328ea23463b8d916a2467f03c65",
             "locator": {
-              "end": 374,
+              "end": 378,
               "kind": "line_range",
-              "start": 374
+              "start": 378
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -3236,12 +3236,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:9a354c88e3096b396fb6ee94791d558742c998408cebad9bcb34758c0ae5ce43",
             "locator": {
-              "end": 373,
+              "end": 377,
               "kind": "line_range",
-              "start": 373
+              "start": 377
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -3594,12 +3594,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:68c092443ee3e1c4e14e0fc76500eb64e4800b9832a41f06c21f9a3a61cc88e1",
             "locator": {
-              "end": 4856,
+              "end": 4894,
               "kind": "line_range",
-              "start": 4808
+              "start": 4846
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -3607,12 +3607,12 @@
         },
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:cb641267e11b8aec644ea6ca3e0ee68f833e7a2d4d2c480e3ee02aba12f59d59",
             "locator": {
-              "end": 5693,
+              "end": 5731,
               "kind": "line_range",
-              "start": 5690
+              "start": 5728
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -3625,12 +3625,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:e96a96cc68897cd2cf796e834f8ac55d5e09216383f9ae3be2059e57efbd1734",
             "locator": {
-              "end": 287,
+              "end": 290,
               "kind": "line_range",
-              "start": 287
+              "start": 290
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -3643,12 +3643,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:549ff0923d088319cd856602fcad863018f4360fff0a0059d53dcd18649b9846",
             "locator": {
-              "end": 797,
+              "end": 804,
               "kind": "line_range",
-              "start": 796
+              "start": 803
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -3661,12 +3661,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:68c092443ee3e1c4e14e0fc76500eb64e4800b9832a41f06c21f9a3a61cc88e1",
             "locator": {
-              "end": 4856,
+              "end": 4894,
               "kind": "line_range",
-              "start": 4808
+              "start": 4846
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -3674,12 +3674,12 @@
         },
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:cb641267e11b8aec644ea6ca3e0ee68f833e7a2d4d2c480e3ee02aba12f59d59",
             "locator": {
-              "end": 5693,
+              "end": 5731,
               "kind": "line_range",
-              "start": 5690
+              "start": 5728
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -3692,12 +3692,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:e96a96cc68897cd2cf796e834f8ac55d5e09216383f9ae3be2059e57efbd1734",
             "locator": {
-              "end": 287,
+              "end": 290,
               "kind": "line_range",
-              "start": 287
+              "start": 290
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -3842,12 +3842,12 @@
         },
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:c9ce566442cfa9700495a5a11ebac80005e6dedf537fbb2237bfb1cc28f4d5fe",
             "locator": {
-              "end": 1502,
+              "end": 1509,
               "kind": "line_range",
-              "start": 1489
+              "start": 1496
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -3855,12 +3855,12 @@
         },
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:2e75aecef7732387589ac0894f66fe040076563eefec8e87d1a4b653ba254593",
             "locator": {
-              "end": 5678,
+              "end": 5716,
               "kind": "line_range",
-              "start": 5675
+              "start": 5713
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -3885,12 +3885,12 @@
         },
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:c9ce566442cfa9700495a5a11ebac80005e6dedf537fbb2237bfb1cc28f4d5fe",
             "locator": {
-              "end": 1502,
+              "end": 1509,
               "kind": "line_range",
-              "start": 1489
+              "start": 1496
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -3898,12 +3898,12 @@
         },
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:2e75aecef7732387589ac0894f66fe040076563eefec8e87d1a4b653ba254593",
             "locator": {
-              "end": 5678,
+              "end": 5716,
               "kind": "line_range",
-              "start": 5675
+              "start": 5713
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -3964,7 +3964,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a2954294417e6bb9b24a36f5d824b64093280317",
+            "blob": "40ac36afbb974303b3ed20aebf30a82179e20995",
             "content": "sha256:7d67736ab681640b043a8e6c7f6e218b141d1863dc55d1995f7e6c4ab2791853",
             "locator": {
               "kind": "symbol",
@@ -3981,7 +3981,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a2954294417e6bb9b24a36f5d824b64093280317",
+            "blob": "40ac36afbb974303b3ed20aebf30a82179e20995",
             "content": "sha256:02f4c337fad1a1106fcfcf691fd5c643968601e98468721340bdd5afc857d415",
             "locator": {
               "kind": "symbol",
@@ -3998,8 +3998,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a2954294417e6bb9b24a36f5d824b64093280317",
-            "content": "sha256:f15707a0ccc732bc7a5045b2a72945caf4ac1477bcd2114bd1e279b7634530e4",
+            "blob": "40ac36afbb974303b3ed20aebf30a82179e20995",
+            "content": "sha256:07cf96838c0ce58edb89540630a2625d3497f6b9545c57f184f1c0ddb757157a",
             "locator": {
               "kind": "file"
             },
@@ -4014,8 +4014,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a2954294417e6bb9b24a36f5d824b64093280317",
-            "content": "sha256:f15707a0ccc732bc7a5045b2a72945caf4ac1477bcd2114bd1e279b7634530e4",
+            "blob": "40ac36afbb974303b3ed20aebf30a82179e20995",
+            "content": "sha256:07cf96838c0ce58edb89540630a2625d3497f6b9545c57f184f1c0ddb757157a",
             "locator": {
               "kind": "file"
             },
@@ -4030,7 +4030,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a2954294417e6bb9b24a36f5d824b64093280317",
+            "blob": "40ac36afbb974303b3ed20aebf30a82179e20995",
             "content": "sha256:a134bf1bc317b296e726f92b3bf52456ce8f3f9aee347817affc72fcdad98c4d",
             "locator": {
               "kind": "symbol",
@@ -4047,7 +4047,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a2954294417e6bb9b24a36f5d824b64093280317",
+            "blob": "40ac36afbb974303b3ed20aebf30a82179e20995",
             "content": "sha256:14ea410173dfa53b6a1340dedf99171f92985f6be48e9c36292c40371fdb5a99",
             "locator": {
               "kind": "symbol",
@@ -4064,7 +4064,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a2954294417e6bb9b24a36f5d824b64093280317",
+            "blob": "40ac36afbb974303b3ed20aebf30a82179e20995",
             "content": "sha256:53a4277ec61094a10193a07af475040e01c53e10fbc100087a42205422968a98",
             "locator": {
               "kind": "symbol",
@@ -4097,12 +4097,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:68c092443ee3e1c4e14e0fc76500eb64e4800b9832a41f06c21f9a3a61cc88e1",
             "locator": {
-              "end": 4856,
+              "end": 4894,
               "kind": "line_range",
-              "start": 4808
+              "start": 4846
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -4110,12 +4110,12 @@
         },
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:cb641267e11b8aec644ea6ca3e0ee68f833e7a2d4d2c480e3ee02aba12f59d59",
             "locator": {
-              "end": 5693,
+              "end": 5731,
               "kind": "line_range",
-              "start": 5690
+              "start": 5728
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -4128,12 +4128,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:549ff0923d088319cd856602fcad863018f4360fff0a0059d53dcd18649b9846",
             "locator": {
-              "end": 797,
+              "end": 804,
               "kind": "line_range",
-              "start": 796
+              "start": 803
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -4158,12 +4158,12 @@
         },
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:c9ce566442cfa9700495a5a11ebac80005e6dedf537fbb2237bfb1cc28f4d5fe",
             "locator": {
-              "end": 1502,
+              "end": 1509,
               "kind": "line_range",
-              "start": 1489
+              "start": 1496
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -4171,12 +4171,12 @@
         },
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:2e75aecef7732387589ac0894f66fe040076563eefec8e87d1a4b653ba254593",
             "locator": {
-              "end": 5678,
+              "end": 5716,
               "kind": "line_range",
-              "start": 5675
+              "start": 5713
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -4325,8 +4325,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a2954294417e6bb9b24a36f5d824b64093280317",
-            "content": "sha256:f15707a0ccc732bc7a5045b2a72945caf4ac1477bcd2114bd1e279b7634530e4",
+            "blob": "40ac36afbb974303b3ed20aebf30a82179e20995",
+            "content": "sha256:07cf96838c0ce58edb89540630a2625d3497f6b9545c57f184f1c0ddb757157a",
             "locator": {
               "kind": "file"
             },
@@ -4814,12 +4814,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:63f39e4cc10a91d0bd80100ec36751fc07420b6c5e350f2ac4a120e6707385e1",
             "locator": {
-              "end": 5601,
+              "end": 5639,
               "kind": "line_range",
-              "start": 5583
+              "start": 5621
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -4827,38 +4827,38 @@
         },
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:c15dc6029c05d6a630d18c3adc7b191b80c6d9847283a8eb6e8643928d901173",
-            "locator": {
-              "end": 5620,
-              "kind": "line_range",
-              "start": 5603
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
-            "content": "sha256:1c0d0af27056ed17cfea8ba77cb5c5a72e0e0dcb4167c41e9404b77b0ce92923",
-            "locator": {
-              "end": 5640,
-              "kind": "line_range",
-              "start": 5622
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
-            "content": "sha256:ffe09ef236cc70e1a86c3cb5cd9d8c935b3ec5a38f9cb98c0da7727fea7c4ce1",
             "locator": {
               "end": 5658,
               "kind": "line_range",
-              "start": 5642
+              "start": 5641
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "content": "sha256:1c0d0af27056ed17cfea8ba77cb5c5a72e0e0dcb4167c41e9404b77b0ce92923",
+            "locator": {
+              "end": 5678,
+              "kind": "line_range",
+              "start": 5660
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "content": "sha256:ffe09ef236cc70e1a86c3cb5cd9d8c935b3ec5a38f9cb98c0da7727fea7c4ce1",
+            "locator": {
+              "end": 5696,
+              "kind": "line_range",
+              "start": 5680
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -4871,12 +4871,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:63f39e4cc10a91d0bd80100ec36751fc07420b6c5e350f2ac4a120e6707385e1",
             "locator": {
-              "end": 5601,
+              "end": 5639,
               "kind": "line_range",
-              "start": 5583
+              "start": 5621
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -4884,38 +4884,38 @@
         },
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:c15dc6029c05d6a630d18c3adc7b191b80c6d9847283a8eb6e8643928d901173",
-            "locator": {
-              "end": 5620,
-              "kind": "line_range",
-              "start": 5603
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
-            "content": "sha256:1c0d0af27056ed17cfea8ba77cb5c5a72e0e0dcb4167c41e9404b77b0ce92923",
-            "locator": {
-              "end": 5640,
-              "kind": "line_range",
-              "start": 5622
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
-            "content": "sha256:ffe09ef236cc70e1a86c3cb5cd9d8c935b3ec5a38f9cb98c0da7727fea7c4ce1",
             "locator": {
               "end": 5658,
               "kind": "line_range",
-              "start": 5642
+              "start": 5641
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "content": "sha256:1c0d0af27056ed17cfea8ba77cb5c5a72e0e0dcb4167c41e9404b77b0ce92923",
+            "locator": {
+              "end": 5678,
+              "kind": "line_range",
+              "start": 5660
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "content": "sha256:ffe09ef236cc70e1a86c3cb5cd9d8c935b3ec5a38f9cb98c0da7727fea7c4ce1",
+            "locator": {
+              "end": 5696,
+              "kind": "line_range",
+              "start": 5680
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -4928,12 +4928,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:63f39e4cc10a91d0bd80100ec36751fc07420b6c5e350f2ac4a120e6707385e1",
             "locator": {
-              "end": 5601,
+              "end": 5639,
               "kind": "line_range",
-              "start": 5583
+              "start": 5621
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -4941,38 +4941,38 @@
         },
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:c15dc6029c05d6a630d18c3adc7b191b80c6d9847283a8eb6e8643928d901173",
-            "locator": {
-              "end": 5620,
-              "kind": "line_range",
-              "start": 5603
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
-            "content": "sha256:1c0d0af27056ed17cfea8ba77cb5c5a72e0e0dcb4167c41e9404b77b0ce92923",
-            "locator": {
-              "end": 5640,
-              "kind": "line_range",
-              "start": 5622
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
-            "content": "sha256:ffe09ef236cc70e1a86c3cb5cd9d8c935b3ec5a38f9cb98c0da7727fea7c4ce1",
             "locator": {
               "end": 5658,
               "kind": "line_range",
-              "start": 5642
+              "start": 5641
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "content": "sha256:1c0d0af27056ed17cfea8ba77cb5c5a72e0e0dcb4167c41e9404b77b0ce92923",
+            "locator": {
+              "end": 5678,
+              "kind": "line_range",
+              "start": 5660
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "content": "sha256:ffe09ef236cc70e1a86c3cb5cd9d8c935b3ec5a38f9cb98c0da7727fea7c4ce1",
+            "locator": {
+              "end": 5696,
+              "kind": "line_range",
+              "start": 5680
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -4985,12 +4985,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:63f39e4cc10a91d0bd80100ec36751fc07420b6c5e350f2ac4a120e6707385e1",
             "locator": {
-              "end": 5601,
+              "end": 5639,
               "kind": "line_range",
-              "start": 5583
+              "start": 5621
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -4998,38 +4998,38 @@
         },
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:c15dc6029c05d6a630d18c3adc7b191b80c6d9847283a8eb6e8643928d901173",
-            "locator": {
-              "end": 5620,
-              "kind": "line_range",
-              "start": 5603
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
-            "content": "sha256:1c0d0af27056ed17cfea8ba77cb5c5a72e0e0dcb4167c41e9404b77b0ce92923",
-            "locator": {
-              "end": 5640,
-              "kind": "line_range",
-              "start": 5622
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
-            "content": "sha256:ffe09ef236cc70e1a86c3cb5cd9d8c935b3ec5a38f9cb98c0da7727fea7c4ce1",
             "locator": {
               "end": 5658,
               "kind": "line_range",
-              "start": 5642
+              "start": 5641
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "content": "sha256:1c0d0af27056ed17cfea8ba77cb5c5a72e0e0dcb4167c41e9404b77b0ce92923",
+            "locator": {
+              "end": 5678,
+              "kind": "line_range",
+              "start": 5660
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "content": "sha256:ffe09ef236cc70e1a86c3cb5cd9d8c935b3ec5a38f9cb98c0da7727fea7c4ce1",
+            "locator": {
+              "end": 5696,
+              "kind": "line_range",
+              "start": 5680
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -5042,12 +5042,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:63f39e4cc10a91d0bd80100ec36751fc07420b6c5e350f2ac4a120e6707385e1",
             "locator": {
-              "end": 5601,
+              "end": 5639,
               "kind": "line_range",
-              "start": 5583
+              "start": 5621
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -5055,38 +5055,38 @@
         },
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:c15dc6029c05d6a630d18c3adc7b191b80c6d9847283a8eb6e8643928d901173",
-            "locator": {
-              "end": 5620,
-              "kind": "line_range",
-              "start": 5603
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
-            "content": "sha256:1c0d0af27056ed17cfea8ba77cb5c5a72e0e0dcb4167c41e9404b77b0ce92923",
-            "locator": {
-              "end": 5640,
-              "kind": "line_range",
-              "start": 5622
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
-            "content": "sha256:ffe09ef236cc70e1a86c3cb5cd9d8c935b3ec5a38f9cb98c0da7727fea7c4ce1",
             "locator": {
               "end": 5658,
               "kind": "line_range",
-              "start": 5642
+              "start": 5641
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "content": "sha256:1c0d0af27056ed17cfea8ba77cb5c5a72e0e0dcb4167c41e9404b77b0ce92923",
+            "locator": {
+              "end": 5678,
+              "kind": "line_range",
+              "start": 5660
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "content": "sha256:ffe09ef236cc70e1a86c3cb5cd9d8c935b3ec5a38f9cb98c0da7727fea7c4ce1",
+            "locator": {
+              "end": 5696,
+              "kind": "line_range",
+              "start": 5680
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -5099,12 +5099,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:63f39e4cc10a91d0bd80100ec36751fc07420b6c5e350f2ac4a120e6707385e1",
             "locator": {
-              "end": 5601,
+              "end": 5639,
               "kind": "line_range",
-              "start": 5583
+              "start": 5621
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -5112,38 +5112,38 @@
         },
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:c15dc6029c05d6a630d18c3adc7b191b80c6d9847283a8eb6e8643928d901173",
-            "locator": {
-              "end": 5620,
-              "kind": "line_range",
-              "start": 5603
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
-            "content": "sha256:1c0d0af27056ed17cfea8ba77cb5c5a72e0e0dcb4167c41e9404b77b0ce92923",
-            "locator": {
-              "end": 5640,
-              "kind": "line_range",
-              "start": 5622
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
-            "content": "sha256:ffe09ef236cc70e1a86c3cb5cd9d8c935b3ec5a38f9cb98c0da7727fea7c4ce1",
             "locator": {
               "end": 5658,
               "kind": "line_range",
-              "start": 5642
+              "start": 5641
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "content": "sha256:1c0d0af27056ed17cfea8ba77cb5c5a72e0e0dcb4167c41e9404b77b0ce92923",
+            "locator": {
+              "end": 5678,
+              "kind": "line_range",
+              "start": 5660
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "content": "sha256:ffe09ef236cc70e1a86c3cb5cd9d8c935b3ec5a38f9cb98c0da7727fea7c4ce1",
+            "locator": {
+              "end": 5696,
+              "kind": "line_range",
+              "start": 5680
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -5156,12 +5156,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:63f39e4cc10a91d0bd80100ec36751fc07420b6c5e350f2ac4a120e6707385e1",
             "locator": {
-              "end": 5601,
+              "end": 5639,
               "kind": "line_range",
-              "start": 5583
+              "start": 5621
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -5169,38 +5169,38 @@
         },
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:c15dc6029c05d6a630d18c3adc7b191b80c6d9847283a8eb6e8643928d901173",
-            "locator": {
-              "end": 5620,
-              "kind": "line_range",
-              "start": 5603
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
-            "content": "sha256:1c0d0af27056ed17cfea8ba77cb5c5a72e0e0dcb4167c41e9404b77b0ce92923",
-            "locator": {
-              "end": 5640,
-              "kind": "line_range",
-              "start": 5622
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
-            "content": "sha256:ffe09ef236cc70e1a86c3cb5cd9d8c935b3ec5a38f9cb98c0da7727fea7c4ce1",
             "locator": {
               "end": 5658,
               "kind": "line_range",
-              "start": 5642
+              "start": 5641
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "content": "sha256:1c0d0af27056ed17cfea8ba77cb5c5a72e0e0dcb4167c41e9404b77b0ce92923",
+            "locator": {
+              "end": 5678,
+              "kind": "line_range",
+              "start": 5660
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "content": "sha256:ffe09ef236cc70e1a86c3cb5cd9d8c935b3ec5a38f9cb98c0da7727fea7c4ce1",
+            "locator": {
+              "end": 5696,
+              "kind": "line_range",
+              "start": 5680
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -5213,12 +5213,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:63f39e4cc10a91d0bd80100ec36751fc07420b6c5e350f2ac4a120e6707385e1",
             "locator": {
-              "end": 5601,
+              "end": 5639,
               "kind": "line_range",
-              "start": 5583
+              "start": 5621
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -5226,38 +5226,38 @@
         },
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:c15dc6029c05d6a630d18c3adc7b191b80c6d9847283a8eb6e8643928d901173",
-            "locator": {
-              "end": 5620,
-              "kind": "line_range",
-              "start": 5603
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
-            "content": "sha256:1c0d0af27056ed17cfea8ba77cb5c5a72e0e0dcb4167c41e9404b77b0ce92923",
-            "locator": {
-              "end": 5640,
-              "kind": "line_range",
-              "start": 5622
-            },
-            "path": "mcp/tests/evidence-lifecycle.toml"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
-            "content": "sha256:ffe09ef236cc70e1a86c3cb5cd9d8c935b3ec5a38f9cb98c0da7727fea7c4ce1",
             "locator": {
               "end": 5658,
               "kind": "line_range",
-              "start": 5642
+              "start": 5641
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "content": "sha256:1c0d0af27056ed17cfea8ba77cb5c5a72e0e0dcb4167c41e9404b77b0ce92923",
+            "locator": {
+              "end": 5678,
+              "kind": "line_range",
+              "start": 5660
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "content": "sha256:ffe09ef236cc70e1a86c3cb5cd9d8c935b3ec5a38f9cb98c0da7727fea7c4ce1",
+            "locator": {
+              "end": 5696,
+              "kind": "line_range",
+              "start": 5680
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -5270,12 +5270,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:a3fa438204b17a8b64a0b86164a7a25f6a235328ea23463b8d916a2467f03c65",
             "locator": {
-              "end": 374,
+              "end": 378,
               "kind": "line_range",
-              "start": 374
+              "start": 378
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -5306,12 +5306,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:9a354c88e3096b396fb6ee94791d558742c998408cebad9bcb34758c0ae5ce43",
             "locator": {
-              "end": 373,
+              "end": 377,
               "kind": "line_range",
-              "start": 373
+              "start": 377
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -6072,12 +6072,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:0ad21d8c7d96c6493747fec887732eb1bec64be6826941a492ac53af37be8ced",
             "locator": {
-              "end": 343,
+              "end": 346,
               "kind": "line_range",
-              "start": 343
+              "start": 346
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -9534,12 +9534,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:2d6f10803117579a5fb6930374dd5f128a493774819420425d3f15dd4bee9d5e",
             "locator": {
-              "end": 792,
+              "end": 799,
               "kind": "line_range",
-              "start": 792
+              "start": 799
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -9547,12 +9547,12 @@
         },
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:482f2972f26755feb0eb651e3486641a97780b9cf184b405bf5f8b8586c317e5",
             "locator": {
-              "end": 808,
+              "end": 815,
               "kind": "line_range",
-              "start": 808
+              "start": 815
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -9565,12 +9565,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:6409ad883f019b5a844dedb31c559bebbb7ef07e7037e3de3bbec09612cd2ea9",
             "locator": {
-              "end": 773,
+              "end": 780,
               "kind": "line_range",
-              "start": 773
+              "start": 780
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -9617,7 +9617,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:5f08c2505a9ba886737a12eeb1f2238cace440c2d92872d72c48c2af63c60d7a",
             "locator": {
               "end": 198,
@@ -9630,7 +9630,7 @@
         },
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:5f08c2505a9ba886737a12eeb1f2238cace440c2d92872d72c48c2af63c60d7a",
             "locator": {
               "end": 324,
@@ -9643,12 +9643,12 @@
         },
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:5f08c2505a9ba886737a12eeb1f2238cace440c2d92872d72c48c2af63c60d7a",
             "locator": {
-              "end": 2921,
+              "end": 2946,
               "kind": "line_range",
-              "start": 2921
+              "start": 2946
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -9656,12 +9656,12 @@
         },
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:5f08c2505a9ba886737a12eeb1f2238cace440c2d92872d72c48c2af63c60d7a",
             "locator": {
-              "end": 4239,
+              "end": 4273,
               "kind": "line_range",
-              "start": 4239
+              "start": 4273
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -9669,12 +9669,12 @@
         },
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:5f08c2505a9ba886737a12eeb1f2238cace440c2d92872d72c48c2af63c60d7a",
             "locator": {
-              "end": 5522,
+              "end": 5560,
               "kind": "line_range",
-              "start": 5522
+              "start": 5560
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -9698,8 +9698,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
-            "content": "sha256:dba17879bdea5d568ae989b7ec6ffb25185507427b9149774f9ad14af31d4e04",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "content": "sha256:042ac1c0ab05a1c0d4faad83afabf0ca7594c2c34f2be00a941cdd5d917bf9dc",
             "locator": {
               "kind": "file"
             },
@@ -9714,8 +9714,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
-            "content": "sha256:dba17879bdea5d568ae989b7ec6ffb25185507427b9149774f9ad14af31d4e04",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "content": "sha256:042ac1c0ab05a1c0d4faad83afabf0ca7594c2c34f2be00a941cdd5d917bf9dc",
             "locator": {
               "kind": "file"
             },
@@ -9725,8 +9725,8 @@
         },
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
-            "content": "sha256:a5d1e3863ae2d3e83d449e57d629c0f61740bd4c4984c142f425d46eddebe18d",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
+            "content": "sha256:87bd4349d98081a8ec3852b8328c01c4c170458729dc55aae5c81acea6de49f2",
             "locator": {
               "kind": "file"
             },
@@ -9741,8 +9741,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
-            "content": "sha256:dba17879bdea5d568ae989b7ec6ffb25185507427b9149774f9ad14af31d4e04",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "content": "sha256:042ac1c0ab05a1c0d4faad83afabf0ca7594c2c34f2be00a941cdd5d917bf9dc",
             "locator": {
               "kind": "file"
             },
@@ -9752,8 +9752,8 @@
         },
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
-            "content": "sha256:a5d1e3863ae2d3e83d449e57d629c0f61740bd4c4984c142f425d46eddebe18d",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
+            "content": "sha256:87bd4349d98081a8ec3852b8328c01c4c170458729dc55aae5c81acea6de49f2",
             "locator": {
               "kind": "file"
             },
@@ -9768,8 +9768,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
-            "content": "sha256:dba17879bdea5d568ae989b7ec6ffb25185507427b9149774f9ad14af31d4e04",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "content": "sha256:042ac1c0ab05a1c0d4faad83afabf0ca7594c2c34f2be00a941cdd5d917bf9dc",
             "locator": {
               "kind": "file"
             },
@@ -9779,8 +9779,8 @@
         },
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
-            "content": "sha256:a5d1e3863ae2d3e83d449e57d629c0f61740bd4c4984c142f425d46eddebe18d",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
+            "content": "sha256:87bd4349d98081a8ec3852b8328c01c4c170458729dc55aae5c81acea6de49f2",
             "locator": {
               "kind": "file"
             },
@@ -9795,8 +9795,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
-            "content": "sha256:dba17879bdea5d568ae989b7ec6ffb25185507427b9149774f9ad14af31d4e04",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "content": "sha256:042ac1c0ab05a1c0d4faad83afabf0ca7594c2c34f2be00a941cdd5d917bf9dc",
             "locator": {
               "kind": "file"
             },
@@ -9811,8 +9811,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
-            "content": "sha256:dba17879bdea5d568ae989b7ec6ffb25185507427b9149774f9ad14af31d4e04",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "content": "sha256:042ac1c0ab05a1c0d4faad83afabf0ca7594c2c34f2be00a941cdd5d917bf9dc",
             "locator": {
               "kind": "file"
             },
@@ -9822,8 +9822,8 @@
         },
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
-            "content": "sha256:a5d1e3863ae2d3e83d449e57d629c0f61740bd4c4984c142f425d46eddebe18d",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
+            "content": "sha256:87bd4349d98081a8ec3852b8328c01c4c170458729dc55aae5c81acea6de49f2",
             "locator": {
               "kind": "file"
             },
@@ -9838,12 +9838,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:10222c726850775c8f75bd3f68ece30f43b7d64e5d73211cecaefe6a5eeeb9ed",
             "locator": {
-              "end": 1290,
+              "end": 1297,
               "kind": "line_range",
-              "start": 1290
+              "start": 1297
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -9889,8 +9889,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
-            "content": "sha256:dba17879bdea5d568ae989b7ec6ffb25185507427b9149774f9ad14af31d4e04",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "content": "sha256:042ac1c0ab05a1c0d4faad83afabf0ca7594c2c34f2be00a941cdd5d917bf9dc",
             "locator": {
               "kind": "file"
             },
@@ -9957,8 +9957,8 @@
         },
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
-            "content": "sha256:dba17879bdea5d568ae989b7ec6ffb25185507427b9149774f9ad14af31d4e04",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "content": "sha256:042ac1c0ab05a1c0d4faad83afabf0ca7594c2c34f2be00a941cdd5d917bf9dc",
             "locator": {
               "kind": "file"
             },
@@ -9968,8 +9968,8 @@
         },
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
-            "content": "sha256:a5d1e3863ae2d3e83d449e57d629c0f61740bd4c4984c142f425d46eddebe18d",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
+            "content": "sha256:87bd4349d98081a8ec3852b8328c01c4c170458729dc55aae5c81acea6de49f2",
             "locator": {
               "kind": "file"
             },
@@ -9984,12 +9984,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:63df5efe530f10d35d7b0e920f01380b44c3db04a8e38a4b1532b669810b1c32",
             "locator": {
-              "end": 637,
+              "end": 642,
               "kind": "line_range",
-              "start": 637
+              "start": 642
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -9997,8 +9997,8 @@
         },
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
-            "content": "sha256:a5d1e3863ae2d3e83d449e57d629c0f61740bd4c4984c142f425d46eddebe18d",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
+            "content": "sha256:87bd4349d98081a8ec3852b8328c01c4c170458729dc55aae5c81acea6de49f2",
             "locator": {
               "kind": "file"
             },
@@ -10008,8 +10008,8 @@
         },
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
-            "content": "sha256:dba17879bdea5d568ae989b7ec6ffb25185507427b9149774f9ad14af31d4e04",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "content": "sha256:042ac1c0ab05a1c0d4faad83afabf0ca7594c2c34f2be00a941cdd5d917bf9dc",
             "locator": {
               "kind": "file"
             },
@@ -10024,12 +10024,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:a4df14dae656070debc77d3e942c30b386adc120d1a23b06db9a36f05f3aec96",
             "locator": {
-              "end": 366,
+              "end": 370,
               "kind": "line_range",
-              "start": 366
+              "start": 370
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -10037,12 +10037,12 @@
         },
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:a4df14dae656070debc77d3e942c30b386adc120d1a23b06db9a36f05f3aec96",
             "locator": {
-              "end": 510,
+              "end": 514,
               "kind": "line_range",
-              "start": 510
+              "start": 514
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -10050,12 +10050,12 @@
         },
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:a4df14dae656070debc77d3e942c30b386adc120d1a23b06db9a36f05f3aec96",
             "locator": {
-              "end": 3107,
+              "end": 3136,
               "kind": "line_range",
-              "start": 3107
+              "start": 3136
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -10131,12 +10131,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:6027af8247fcbbf12777fca8eae097ec0fc644ead20dc6255cbb7bb10446dd31",
             "locator": {
-              "end": 276,
+              "end": 279,
               "kind": "line_range",
-              "start": 276
+              "start": 279
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -10144,8 +10144,8 @@
         },
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
-            "content": "sha256:dba17879bdea5d568ae989b7ec6ffb25185507427b9149774f9ad14af31d4e04",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "content": "sha256:042ac1c0ab05a1c0d4faad83afabf0ca7594c2c34f2be00a941cdd5d917bf9dc",
             "locator": {
               "kind": "file"
             },
@@ -10160,12 +10160,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:9e9bfe02970066420a05cc2782937c2b6051ff5245de00653cc928d997519a61",
             "locator": {
-              "end": 483,
+              "end": 488,
               "kind": "line_range",
-              "start": 483
+              "start": 488
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -10173,12 +10173,12 @@
         },
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:9e9bfe02970066420a05cc2782937c2b6051ff5245de00653cc928d997519a61",
             "locator": {
-              "end": 645,
+              "end": 650,
               "kind": "line_range",
-              "start": 645
+              "start": 650
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -10186,12 +10186,12 @@
         },
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:9e9bfe02970066420a05cc2782937c2b6051ff5245de00653cc928d997519a61",
             "locator": {
-              "end": 3242,
+              "end": 3272,
               "kind": "line_range",
-              "start": 3242
+              "start": 3272
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -10199,12 +10199,12 @@
         },
         {
           "anchor": {
-            "blob": "18b7cd14bdc222d68bb8299ea4380cf059657482",
+            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
             "content": "sha256:9e9bfe02970066420a05cc2782937c2b6051ff5245de00653cc928d997519a61",
             "locator": {
-              "end": 4720,
+              "end": 4758,
               "kind": "line_range",
-              "start": 4720
+              "start": 4758
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },
@@ -10332,12 +10332,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:d697d3b583c80de450c12719882f168416c52dd554c8e876e9a93706fbf216a9",
             "locator": {
-              "end": 838,
+              "end": 845,
               "kind": "line_range",
-              "start": 836
+              "start": 843
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -10345,12 +10345,12 @@
         },
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:b978f0b835db8c9e614c91a0beb679f82ebf50980fea52f428a1412b3537b448",
             "locator": {
-              "end": 816,
+              "end": 823,
               "kind": "line_range",
-              "start": 816
+              "start": 823
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -10358,12 +10358,12 @@
         },
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:fb4279b46e9758022af3508f1bfe3f79aafeb4d23f09ba76da393fb7387bc7c7",
             "locator": {
-              "end": 616,
+              "end": 621,
               "kind": "line_range",
-              "start": 614
+              "start": 619
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -10371,7 +10371,7 @@
         },
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:320dc9022d89940c97290b4aeffde4f9763ed9b4ee7b5493ba217311082c94e7",
             "locator": {
               "end": 182,
@@ -10384,12 +10384,12 @@
         },
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:dba73c33b1ef97984d7eb42e60d0887a954f8bf16e203eaec7b55db7844a1f8a",
             "locator": {
-              "end": 352,
+              "end": 355,
               "kind": "line_range",
-              "start": 352
+              "start": 355
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },

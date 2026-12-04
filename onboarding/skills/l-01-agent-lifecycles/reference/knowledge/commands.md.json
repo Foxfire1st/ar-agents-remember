@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "cba2fea99628874905b37bf887d19f9678bc0110",
+        "blob": "c537dfc6231d84f6b3d24340f959571593f802fc",
         "content": "sha256:76cff30584bfa738d4420a7990db3973b6b6396afec98358cd09c4ad38ed1510",
         "locator": {
           "end": 79,
@@ -22,7 +22,7 @@
     },
     {
       "anchor": {
-        "blob": "cba2fea99628874905b37bf887d19f9678bc0110",
+        "blob": "c537dfc6231d84f6b3d24340f959571593f802fc",
         "content": "sha256:bb44bf43a448c2aa01568d1fcfba52052aeaa0d64c23517434e0c2ace4dfea2d",
         "locator": {
           "end": 36,
@@ -41,7 +41,7 @@
     },
     {
       "anchor": {
-        "blob": "cba2fea99628874905b37bf887d19f9678bc0110",
+        "blob": "c537dfc6231d84f6b3d24340f959571593f802fc",
         "content": "sha256:2545f4afd1342b36e468538939400a02c0aeef5e5be04014fecd045af0c38c03",
         "locator": {
           "end": 17,
@@ -60,7 +60,7 @@
     },
     {
       "anchor": {
-        "blob": "cba2fea99628874905b37bf887d19f9678bc0110",
+        "blob": "c537dfc6231d84f6b3d24340f959571593f802fc",
         "content": "sha256:3588289e4f62a9f22d76c4fb72ba738526f8e6616745d0fef25808c7c438075a",
         "locator": {
           "end": 81,
@@ -79,8 +79,8 @@
     },
     {
       "anchor": {
-        "blob": "cba2fea99628874905b37bf887d19f9678bc0110",
-        "content": "sha256:9526846b129e509c6ad5afe839cd6958acbee30140f77fa9b933b4b9d120ada2",
+        "blob": "c537dfc6231d84f6b3d24340f959571593f802fc",
+        "content": "sha256:45b505b53a32ee5530ce71b2bf039267248b23cec2475eedb89547c0b38a258c",
         "locator": {
           "end": 34,
           "kind": "line_range",
@@ -98,8 +98,8 @@
     },
     {
       "anchor": {
-        "blob": "cba2fea99628874905b37bf887d19f9678bc0110",
-        "content": "sha256:01672c4036312597b72549075720e9e652d243209b4885fe2c215c098ead9334",
+        "blob": "c537dfc6231d84f6b3d24340f959571593f802fc",
+        "content": "sha256:3d7818a51e905a12026b489b3527c55c9a796aa6ac3ed764144c5b3c34210cfc",
         "locator": {
           "end": 65,
           "kind": "line_range",
@@ -117,7 +117,7 @@
     },
     {
       "anchor": {
-        "blob": "cba2fea99628874905b37bf887d19f9678bc0110",
+        "blob": "c537dfc6231d84f6b3d24340f959571593f802fc",
         "content": "sha256:76cff30584bfa738d4420a7990db3973b6b6396afec98358cd09c4ad38ed1510",
         "locator": {
           "end": 79,
@@ -141,7 +141,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cba2fea99628874905b37bf887d19f9678bc0110",
+            "blob": "c537dfc6231d84f6b3d24340f959571593f802fc",
             "content": "sha256:d05f6d65122c2249237e5fc674daae70b3c4f338dff54402944185304925982f",
             "locator": {
               "end": 17,
@@ -154,12 +154,12 @@
       ]
     },
     "2": {
-      "note": "The public CLI tables give each subcommand's effect, caller and example (including `knowledge-worklist` over `B`/`C` and `K_B`/`K_C`, captured objects/cache, `--contract` persistence unless `--no-persist`, `--bundle-dir` fixed `curation-bundle.{json,md}`, `memory-briefs`, and `provider-limits`), and name the internal dispatcher branch.\n\nAnchor: `agents-remember-mcp`",
+      "note": "The public CLI tables give each subcommand's effect, caller and example (including `knowledge-worklist` over `B`/`C` and `K_B`/`K_C`, captured objects/cache, `--contract` persistence unless `--no-persist`, `--bundle-dir` fixed `curation-bundle.{json,md}`, `memory-briefs`, and `provider-limits`), and name the internal dispatcher branch.",
       "targets": [
         {
           "anchor": {
-            "blob": "cba2fea99628874905b37bf887d19f9678bc0110",
-            "content": "sha256:7163fc2eb1da6d8be67a257b15b8bc2f452fbb2f83943b79ba41687a6b36fd69",
+            "blob": "c537dfc6231d84f6b3d24340f959571593f802fc",
+            "content": "sha256:12456ad3b1a1dff9b4b16f215680c4e20e4f2dc899eed3826a1ddaf64f541e42",
             "locator": {
               "end": 56,
               "kind": "line_range",
@@ -175,8 +175,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cba2fea99628874905b37bf887d19f9678bc0110",
-            "content": "sha256:28d38c0b79a2a720766f7819379722d942ac22eb61b5af2d6f620e66a88b27f1",
+            "blob": "c537dfc6231d84f6b3d24340f959571593f802fc",
+            "content": "sha256:dfaf8fe70ce43adc387e9956dd79c934b84cb6fdc4820a9432a81b90369b9438",
             "locator": {
               "end": 93,
               "kind": "line_range",
@@ -192,7 +192,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cba2fea99628874905b37bf887d19f9678bc0110",
+            "blob": "c537dfc6231d84f6b3d24340f959571593f802fc",
             "content": "sha256:e8bb51b4344bd4907dee10a451655eb5bcd517153e4323d3f606650da2e4111b",
             "locator": {
               "end": 99,
@@ -209,8 +209,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cba2fea99628874905b37bf887d19f9678bc0110",
-            "content": "sha256:bb266f36b658e27a3101d6972d80a5fc056074f7f35d7729e4bdf8f698552b30",
+            "blob": "c537dfc6231d84f6b3d24340f959571593f802fc",
+            "content": "sha256:3ae3fdbcd27f3fe30663c279dd63b0b5a97c0d79f52c2324bc62cd803e063ef0",
             "locator": {
               "end": 128,
               "kind": "line_range",
@@ -226,7 +226,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cba2fea99628874905b37bf887d19f9678bc0110",
+            "blob": "c537dfc6231d84f6b3d24340f959571593f802fc",
             "content": "sha256:2e3205e5c7c758ecb4aaae3e66cbbe544da52cfece19a57cbc6d73224f3cf892",
             "locator": {
               "end": 136,
@@ -243,8 +243,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cba2fea99628874905b37bf887d19f9678bc0110",
-            "content": "sha256:735b05995fabeb8650902be7d868a43271d246213ceea537e8f6f0ea915dc93c",
+            "blob": "c537dfc6231d84f6b3d24340f959571593f802fc",
+            "content": "sha256:91fadee109622575a456a02882cbb7922bcb9414b8c9beb9cea8587620b9cccf",
             "locator": {
               "kind": "file"
             }

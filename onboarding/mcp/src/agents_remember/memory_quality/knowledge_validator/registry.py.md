@@ -18,7 +18,7 @@
 - `merge_reports`, subject to `merge_requires_carried` when set, reports at a sync merge (`is_sync_merge`: at least two comparison bases, no leaf publication) or explicit standalone conversion; ordinary publication/landing refuses. Its note names why deferral is needed and the next refusing publication/landing.
 - `migration_debt` reports base-carried findings only while migration is incomplete. New debt refuses immediately at ordinary routes, and all debt refuses once migration is complete. Explicit standalone conversion reports the debt it authors. `migration_state` unions census inventory/status routes with the candidate's actual onboarding routes, takes each route's latest status across censuses, and requires a nonempty population, no census problems, and every route `migrated` or `excluded`. Absent/bad censuses and new unmarked routes are not completion. `onboarding_routes` now comes directly from the lower `memory_quality/knowledge_census/files.py` reader, beside `read_censuses`, rather than from the Git census inventory. The actual-route union, latest status test, completion conditions and `closed_before` realization remain unchanged. Debt notes name the migration condition and remaining routes, rather than an unnamed permanent reporting exemption.
 - `ValidationContext` holds the candidate, its `ParsedTree`, the comparison `bases`, the paired `code` tree (or `None` for a standalone conversion), `conversion` and, since MIK-R09 (leaf 260928-MIK-L09), `leaf_publication` (default `False`): the commit publishes a leaf (its closeout, direct landing or recorded landing), so MIK-R09's history-row rule (`rules_history`) re-anchor-checks every history file not closed in a base, whatever its own `closed` flag (review R1 F1, ruling 2026-09-30T16:07:55). `record_ids` is every parsed record ID plus the IDs of unparsed record files.
-- `base_anchors` (cached) collects, from every base's leniently parsed sidecars, each realization/proof entry as `(entry ID, anchor key)` and each reference anchor target as `(sidecar path, anchor key)`. `anchor_key` serialises the anchor with its own path filled in from the sidecar, so an anchor that omits `path` compares equal to one that spells it.
+- `base_anchors` (computed from upfront `ValidationArtifacts` when supplied by `context_builder.py`, or derived via `base_anchors_from_sidecars` from every base's leniently parsed sidecars) collects each realization/proof entry as `(entry ID, anchor key)` and each reference anchor target as `(sidecar path, anchor key)`. `anchor_key` serialises the anchor with its own path filled in from the sidecar, so an anchor that omits `path` compares equal to one that spells it.
 - `sidecar_entries` returns a file sidecar's `realizes` and `proves` entries.
 - `ValidationContext.frozen` (L37, INV-MS9BMJ) holds the history files of the commit(s) the candidate sits on
   when they are not comparison bases: a leaf's base is its parent line's tip, so a leaf that continues after a
@@ -41,7 +41,7 @@
 
 The docstring's `.rules` reference is slightly stale (the modules are `rules_structure`/`rules_references`); harmless, noted for a later touch. `anchor_key` fills in the path itself, while L07's `history.sidecar_entry_anchors` does the same for entries (review R1 finding 8, info).
 
-`merge_requires_carried` defaults false; when true it narrows merge reporting to a finding with `carried=True`, preserving refusal of newly authored missing link targets. The shared cached `route_families` tuple belongs to this one parsed candidate/context and is read by every route rule; this is not a process-global candidate memo.
+`merge_requires_carried` defaults false; when true it narrows merge reporting to a finding with `carried=True`, preserving refusal of newly authored missing link targets. On frozen `ValidationContext`, `route_families` reads the upfront `ValidationArtifacts.route_families` tuple (or computes it on demand when `artifacts is None`) for this one parsed candidate/context; this is not a process-global candidate memo.
 
 ## Evidence
 
@@ -77,15 +77,24 @@ No cross-repo boundary is crossed by this file.
 - Current source delta inspected statically: Replace blanket reporting and stale writer inventory with named route/finding policy, migration completion and explicit conversion context. [10]
 - Each ID registers once; rules run in registration order. [2]
 - The refusing rules a writer reports instead; the docstring states the contract. [3]
+
 - The anchor comparison key and the base anchors. [5]
 
-- The shared context includes `is_sync_merge` and cached migration state over census and actual onboarding routes, beside candidate/bases/code/publication. [6]
+
+
+- The shared frozen `ValidationContext` includes `is_sync_merge`, `artifacts` (`ValidationArtifacts`), and `migration_state` over census and actual onboarding routes, beside candidate/bases/code/publication. [6]
+
 
 - The flag a leaf-publication commit sets (MIK-R09). [7]
 - Every registered check runs; per-finding report/refuse depends on sync-merge/standalone-conversion context or carried debt and migration completeness, never a blanket report-only registration. [8]
 
+
 - The context's frozen trees, and every tree whose closed history files are frozen. [9]
 
+
+
 - Migration completeness uses the lower census reader and the same actual-route/status union. [11]
+
+
 
 - Rule-local carried-only merge reporting and shared per-validation family states remain separate from writer reporting. [12]

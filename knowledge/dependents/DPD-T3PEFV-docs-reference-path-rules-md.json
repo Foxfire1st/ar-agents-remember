@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "6ed3e42315fdc9b59cfcc1e89ab5a1a7cad93223",
-    "commit": "8ccdd6fab4805894de5375e51c16ec3ff96628d2",
+    "codeTree": "c27ebe074b794ab3899515045c38faa7ff5e3931",
+    "commit": "95bc4d0b3fba51b0896a45520f86e286228fc3df",
     "role": "curator",
-    "statement": "Audited docs/reference/path-rules.md in full against L52 candidate 6ed3e423 (base 8ccdd6fa): path-rule keys, matching semantics, and memory_quality/controller.py consumers remain unchanged and accurate.",
-    "task": "261112-BUG-L52",
+    "statement": "Confirmed docs/reference/path-rules.md at candidate tree c27ebe074b79: controller.py CallParsePool and census_blocker_findings refactoring preserves path-rule census behavior.",
+    "task": "261204-CUR-L1",
     "uncommitted": true
   },
   "document": "docs/reference/path-rules.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 4,
+  "revision": 5,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -61,20 +61,20 @@
       "path": "mcp/src/agents_remember/kernel/route_index_census.py"
     },
     {
-      "blob": "d592744457672d63c98c24155c44b0b334a464fc",
+      "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
     }
   ],
   "writer": {
-    "at": "2026-11-26T07:36:37+01:00",
+    "at": "2026-12-04T14:38:07+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L52",
+    "leaf": "261204-CUR-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "f8054645-8916-50cc-9611-9d6416b71178",
-    "task": "261112-BUG"
+    "seat": "12041356-0003-4000-8000-261204000003",
+    "task": "261204-CUR"
   }
 }

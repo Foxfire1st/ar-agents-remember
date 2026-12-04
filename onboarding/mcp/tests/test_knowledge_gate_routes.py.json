@@ -174,7 +174,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "255aedff14033a59a3efacf0f35afacec2578d89",
+            "blob": "14367d61051a8906a2a36809209ec882f2b63489",
             "content": "sha256:a7ea456376914a23b14d158ee6841fc85d6b10f7b38cd8559caf2b1882a82706",
             "locator": {
               "kind": "symbol",
@@ -320,12 +320,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:ef900a5b38b3a4393ac60a6d42f336d540dcb806538d4acca19a65c9c1fc194c",
             "locator": {
-              "end": 267,
+              "end": 270,
               "kind": "line_range",
-              "start": 267
+              "start": 270
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },

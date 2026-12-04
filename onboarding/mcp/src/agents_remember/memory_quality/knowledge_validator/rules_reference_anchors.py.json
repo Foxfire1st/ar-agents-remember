@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "4ecac2ccfc1c08ab4ba8c88ea03d670a854ec344",
-        "content": "sha256:7c365c574e46283c6530d2ba2a2be94b440a7d5a0f997c0547e44391fce3c557",
+        "blob": "71b5486c84a7d4005a678411585de6db5a4c6432",
+        "content": "sha256:f4c507a5b9f85e756d4ca756906e3697c37c06cef48b881479e7e76055cfde6a",
         "locator": {
           "kind": "symbol",
           "name": "check_reference_anchors"
@@ -26,8 +26,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4ecac2ccfc1c08ab4ba8c88ea03d670a854ec344",
-            "content": "sha256:048c789458a0da079d6a83e799ac5faeac4404cc8d533fa5a08a70bf3b4940ae",
+            "blob": "71b5486c84a7d4005a678411585de6db5a4c6432",
+            "content": "sha256:cb265a379acda01b5842062b3b88dff64b2d99157d5dbc2f7e37e03fd056406b",
             "locator": {
               "kind": "file"
             }
@@ -41,12 +41,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4ecac2ccfc1c08ab4ba8c88ea03d670a854ec344",
+            "blob": "71b5486c84a7d4005a678411585de6db5a4c6432",
             "content": "sha256:e84a4a3ea85cef3f1e045f144c28333b1767456cb13acfb1f1556e60805a0474",
             "locator": {
-              "end": 72,
+              "end": 77,
               "kind": "line_range",
-              "start": 64
+              "start": 69
             }
           },
           "kind": "code"
@@ -58,12 +58,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4ecac2ccfc1c08ab4ba8c88ea03d670a854ec344",
+            "blob": "71b5486c84a7d4005a678411585de6db5a4c6432",
             "content": "sha256:e84a4a3ea85cef3f1e045f144c28333b1767456cb13acfb1f1556e60805a0474",
             "locator": {
-              "end": 72,
+              "end": 77,
               "kind": "line_range",
-              "start": 64
+              "start": 69
             }
           },
           "kind": "code"
@@ -143,7 +143,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4ecac2ccfc1c08ab4ba8c88ea03d670a854ec344",
+            "blob": "71b5486c84a7d4005a678411585de6db5a4c6432",
             "content": "sha256:c394213c47c0c0ef859145422b6be9cfffe8de05c9a4f5c8bf6378b1313d9fe8",
             "locator": {
               "kind": "symbol",
@@ -159,8 +159,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4ecac2ccfc1c08ab4ba8c88ea03d670a854ec344",
-            "content": "sha256:7c365c574e46283c6530d2ba2a2be94b440a7d5a0f997c0547e44391fce3c557",
+            "blob": "71b5486c84a7d4005a678411585de6db5a4c6432",
+            "content": "sha256:f4c507a5b9f85e756d4ca756906e3697c37c06cef48b881479e7e76055cfde6a",
             "locator": {
               "kind": "symbol",
               "name": "check_reference_anchors"
@@ -175,7 +175,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4ecac2ccfc1c08ab4ba8c88ea03d670a854ec344",
+            "blob": "71b5486c84a7d4005a678411585de6db5a4c6432",
             "content": "sha256:89c93cd8c2aa2a83661c5f36777fb310a88710b353f54e7bb1acd30c3c1c0c32",
             "locator": {
               "end": 54,
@@ -188,16 +188,16 @@
       ]
     },
     "5": {
-      "note": "Each non-current observation becomes a finding at its sidecar and its own target field.\n\nAnchor: `Finding`",
+      "note": "Each non-current observation becomes a finding at its sidecar and its own target field.",
       "targets": [
         {
           "anchor": {
-            "blob": "4ecac2ccfc1c08ab4ba8c88ea03d670a854ec344",
-            "content": "sha256:8ea9de2762f914afca81aebab719bda2aa9350ec3dd52a9e9822178166f1d3bd",
+            "blob": "71b5486c84a7d4005a678411585de6db5a4c6432",
+            "content": "sha256:5154d06b1eee3cdc72cbe50eb08c7b7a0960a827f1d83f64e7ef087ffadd4eeb",
             "locator": {
-              "end": 61,
+              "end": 66,
               "kind": "line_range",
-              "start": 55
+              "start": 60
             }
           },
           "kind": "code"
@@ -205,16 +205,16 @@
       ]
     },
     "6": {
-      "note": "The observations the check walks are the census module's, over sidecars this route already parsed.\n\nAnchor: `observations_of`",
+      "note": "The observations the check walks are the census module's, over sidecars this route already parsed.",
       "targets": [
         {
           "anchor": {
-            "blob": "4ecac2ccfc1c08ab4ba8c88ea03d670a854ec344",
-            "content": "sha256:0efd3e25f8a8535db9fea8ea7317df7df0558d1d13c44c6f619b1f5d2ff6e0e8",
+            "blob": "71b5486c84a7d4005a678411585de6db5a4c6432",
+            "content": "sha256:dbfcd5c728ed7ea7d92165270610528c2c259867bbf48e9932b2b19931037d59",
             "locator": {
-              "end": 56,
+              "end": 59,
               "kind": "line_range",
-              "start": 54
+              "start": 55
             }
           },
           "kind": "code"
@@ -226,12 +226,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4ecac2ccfc1c08ab4ba8c88ea03d670a854ec344",
+            "blob": "71b5486c84a7d4005a678411585de6db5a4c6432",
             "content": "sha256:823ab88184258ad3fc781d44549d06c4e5ffbc31e30d5095dcd9f16b182dd2c8",
             "locator": {
-              "end": 61,
+              "end": 66,
               "kind": "line_range",
-              "start": 59
+              "start": 64
             }
           },
           "kind": "code"
@@ -243,7 +243,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4ecac2ccfc1c08ab4ba8c88ea03d670a854ec344",
+            "blob": "71b5486c84a7d4005a678411585de6db5a4c6432",
             "content": "sha256:2c107dc5f2c9034a63708c3cb731a30f3e86fdba6cd3e7220368b979a2e2d05b",
             "locator": {
               "end": 37,
@@ -260,12 +260,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4ecac2ccfc1c08ab4ba8c88ea03d670a854ec344",
+            "blob": "71b5486c84a7d4005a678411585de6db5a4c6432",
             "content": "sha256:e84a4a3ea85cef3f1e045f144c28333b1767456cb13acfb1f1556e60805a0474",
             "locator": {
-              "end": 72,
+              "end": 77,
               "kind": "line_range",
-              "start": 64
+              "start": 69
             }
           },
           "kind": "code"

@@ -11,7 +11,7 @@
 
 ## Purpose
 
-Payload builders for four mounted knowledge operations over converted trees: read, diff, integrity check and write. The writer route shapes the validated full payload via `write_answer` and delivers a bounded inline answer via `compact_write_answer` (5-entry caps on problems, violations, notes, written, and removed with exact total counts, truncation flags, and the full report path).
+Payload builders for four mounted knowledge operations over converted trees: read, diff, integrity check and write. The writer route shapes the validated full payload via `write_answer` (attaching `recordsSummary` and `evidenceSummary` on `planned`/`written` runs) and delivers a bounded inline answer via `compact_write_answer` (`COMPACT_WRITE_LIST_MAX = 3`-entry caps on problems, violations, notes, written, and removed with exact total counts, truncation flags, grouped `problemsByField`/`violationsByRule`, adaptive refusal bounds, 140-char note shortening, `recordsSummary` capped at 15, `evidenceSummary`, and the full report path).
 
 ## Code Commentary
 
@@ -204,17 +204,31 @@ No cross-repository contract is established by this file.
 
 - The whole selected comparison is filed before the answer names both trees, counts and bounded decision records with their total; no carried comparison body. [2]
 
+
 - The strict integrity model carries validator totals, bounded violations and the optional persisted leaf worklist, not a CODE/currentness verdict. [51]
+
 - The tool returns the latest persisted worklist summary inline while full items stay in the persisted file and daily log. [63]
 - A named root that resolves no code tree is refused `selected_input_unavailable` naming the root. [72]
 - `_observe_source` / `observe_code_source` raises `NoCodeTreeError` for a caller-named root without a tree. [73]
 - Code-tree observation and pairing resolve explicit or paired code roots (refusing a caller-named root without a tree) or leave the pair unrequested when no root resolves. [80]
 - Current candidate source supports the operative account; `_integrity_answer` delegates compact projection to `application/knowledge_integrity_answer.py::integrity_answer`. [82]
+
 - Cutover refusal helpers, worktree candidate capture and contract loading are imported at the operation branches that need them; existing legacy-format and root-selector refusals remain. [83]
-- The writer route publishes a full validated response via `write_answer` and a bounded inline answer via `compact_write_answer` (5-entry caps with total counts and report path). [86]
+
+
+- The writer route publishes a full validated response via `write_answer` and a bounded inline answer via `compact_write_answer` (3-entry caps with total counts, grouped summaries, and report path). [86]
+
+
 
 - The public read projects names from its selected rich page; code-source observation and internally prepared proof/currentness extras remain distinct. [1]
+
+
 - A converted tree's read is handed to the paged tree read right after selection. [68]
+
+
 - A refused read states the threshold block beside its refusal code and detail; a page states the same block in its own answer. [70]
+
+
 - The mounted reader dispatches `BUNDLE_VIEW` (`curation_bundle`), `QUERY_VIEWS` (`records`, `impact`, `search`), writers aggregate, record, and mark views through `_one_view`. [79]
+
 - Admitted views include `records`, `impact`, `search`, and `curation_bundle`; `knowledge_views/marks_rows.py::marks_rows` applies `folder` filtering and compact dependent projection. [87]

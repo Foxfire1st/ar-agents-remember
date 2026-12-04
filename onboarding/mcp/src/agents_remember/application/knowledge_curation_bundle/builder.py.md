@@ -14,18 +14,15 @@ Projects one completed `WorklistRun` and its paired code/knowledge sides into a 
 
 `_clamped` enforces `max_bundle_bytes` strictly by clamping `diffText` strings on whole-line boundaries (`truncated: true`, `truncationReason: "diff_text_clamped"`, `diffTruncated: true` on clamped hunks) and returns `None` if zero-diff metadata alone exceeds the cap so items are never silently dropped. `bundleDigest` (`sha256:<64hex>`) is computed over canonical pre-insertion JSON (with `bundleDigest` omitted) and pre-insertion Markdown bytes, then inserted into the JSON and as the leading Markdown comment line so the digest is non-self-referential and recomputable.
 
-`_DiffReader` derives its `git diff` flags from `knowledge_worklist/code.py::BLOB_DIFF_ARGS` (replacing only `--unified=`), passes `code.objects.object_inputs` to read scratch captures without mutating `.git/objects`, memos diff blocks per `(path, base_blob, candidate_blob)`, strips trailing `\n`/`\r` in `_lines` so `_fallback` emits exact single-newline diffs for added/deleted/unblocked hunks, and admits line-0 pure insertions (`start - 1 <= inner_start <= start + count`) in `_contains` so top-of-file insertions keep context lines.
+Diff reading is delegated to `diff_reader.py::DiffReader` (which derives `git diff` flags from `BLOB_DIFF_ARGS`, forwards `object_inputs`, and computes canonical `diffBlockHeader` and exact single-newline fallback diffs), and non-core obligations projection (the 10 non-core worklist kinds, `R198.1` stale anchors, `DFR-*` deferrals, and `B..C`-touched stale `DPD-*` dependents) is delegated to `obligations.py::build_obligations` (degrading `obligations` alone on failure while keeping core `linkedItems`/`unexplainedHunks` complete).
 
 ## Relationships
 
-Consumes `WorklistRun` and `LinkedHunk` from `knowledge_worklist/compute.py` and `linkage.py`, delegates Markdown rendering to `render_md.py::render_curation_bundle_markdown`, and is invoked by `view.py::build_for_request`.
+Consumes `WorklistRun` and `LinkedHunk` from `knowledge_worklist/compute.py` and `linkage.py`, delegates diff reading to `diff_reader.py::DiffReader`, delegates non-core obligations to `obligations.py::build_obligations`, delegates Markdown rendering to `render_md.py::render_curation_bundle_markdown`, and is invoked by `view.py::build_for_request`.
 
 ## Evidence
 
 - `build_curation_bundle` converts non-complete worklists, unreadable inputs, and metadata-cap overflow into explicit incomplete bundles and computes the non-self-referential `bundleDigest`. [1]
-- `_payload` builds normalized `invariantCatalog`/`familyCatalog`, 1:1 `linkedItems`, and `unexplainedHunks` from one `WorklistRun`. [2]
+- `_payload` builds normalized `invariantCatalog`/`familyCatalog`, 1:1 `linkedItems`, `unexplainedHunks`, and the separate `obligations` projection from one `WorklistRun`. [2]
 - `_clamped` trims only `diffText` strings inside `max_bundle_bytes` and returns `None` when metadata alone exceeds the cap. [3]
-- `_DiffReader` derives `git diff` flags from `BLOB_DIFF_ARGS`, forwards `object_inputs`, and renders exact single-newline fallback diffs. [4]
-- `_contains` admits line-0 pure insertions against line-1 context blocks and `_lines` strips trailing line endings. [5]
-
-- `_invariant_catalog` and `_family_catalog` select candidate records first (falling back to base) and project candidate-first canonical lifecycle `"status": record_status(record) or None` into lossless JSON catalogs. [6]
+- `_invariant_catalog` and `_family_catalog` select candidate records first (falling back to base) and project candidate-first canonical lifecycle `"status": record_status(record) or None` and exact `recordPath` into lossless JSON catalogs. [6]

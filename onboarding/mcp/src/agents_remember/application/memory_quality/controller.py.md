@@ -45,20 +45,20 @@ name code/error and scoped recovery. Coherence takeover retains its own code/act
 task_doc for a missing parent, without changing the underlying readiness or repair predicates.
 
 CCR-R08 (260831-CCR-L08) adds the final full catalog seam: after the curator checklist is
-attached, `_attach_final_full_catalog` (1001-1037) projects the deterministic complete Gate-5
+attached, `_attach_final_full_catalog` (998-1034) projects the deterministic complete Gate-5
 catalog onto the full run result through `final_catalog_readiness` (the package-owned
 `ReadinessProjectionInput`), naming every item's typed status and the still-missing
 certification authorities without ever claiming certification eligibility; `_catalog_checks`
-(1040-1044) narrows the executed check payload for the projection. The projection requires the
+(1037-1041) narrows the executed check payload for the projection. The projection requires the
 exact pair identity and refuses otherwise.
 
 Under CCR-R03@v1 curator-report publication is bound to the exact working-tree candidate: before
 and after the primary scan, and again immediately before the checklist write, the controller
 captures both candidate trees with `worktree_candidate_tree` (through scratch indexes outside the
 repositories) and refuses `memory-quality-candidate-changed` if the code or memory candidate moved
-while quality was running cit:([`_curator_candidate_inputs`, `_require_same_curator_candidate`], mcp/src/agents_remember/application/memory_quality/controller.py:1047-1066; mcp/src/agents_remember/application/memory_quality/controller.py:1075-1105).
+while quality was running cit:([`_curator_candidate_inputs`, `_require_same_curator_candidate`], mcp/src/agents_remember/application/memory_quality/controller.py:1044-1063; mcp/src/agents_remember/application/memory_quality/controller.py:1072-1102).
 The checklist writer receives `code_candidate_tree` and `memory_candidate_tree` so the attestation
-can declare its exact pair/tree inputs cit:([`_execute_memory_quality`, "candidate_inputs=candidate_inputs", `_attach_curator_checklist`], mcp/src/agents_remember/application/memory_quality/controller.py:410-504; mcp/src/agents_remember/application/memory_quality/controller.py:599-751).
+can declare its exact pair/tree inputs cit:([`_execute_memory_quality`, "candidate_inputs=candidate_inputs", `_attach_curator_checklist`], mcp/src/agents_remember/application/memory_quality/controller.py:413-521; mcp/src/agents_remember/application/memory_quality/controller.py:623-775).
 
 Interactive quality execution resolves the exact scope before scanning and revalidates it after
 the scan and before publication. A full leaf run joins its checklist with the same
@@ -68,11 +68,10 @@ full catalog is a readiness projection, not final certification: this interactiv
 Gate 1–4 certificate prefix or affected-closure plan and explicitly reports those missing
 authorities. This permits preparatory memory work without claiming final acceptance.
 
-cit:([`_resolve_execution`], mcp/src/agents_remember/application/memory_quality/controller.py:359-380)
-cit:([`_execute_memory_quality`, "revalidate_memory_candidate_scope"], mcp/src/agents_remember/application/memory_quality/controller.py:410-504)
-cit:([`_attach_coherence_readiness`], mcp/src/agents_remember/application/memory_quality/controller.py:1151-1185)
-cit:([`_attach_coherence_readiness`], mcp/src/agents_remember/application/memory_quality/controller.py:1151-1185)
-cit:([`_attach_final_full_catalog`], mcp/src/agents_remember/application/memory_quality/controller.py:1001-1037)
+cit:([`_resolve_execution`], mcp/src/agents_remember/application/memory_quality/controller.py:362-383)
+cit:([`_execute_memory_quality`, "revalidate_memory_candidate_scope"], mcp/src/agents_remember/application/memory_quality/controller.py:413-521)
+cit:([`_attach_coherence_readiness`], mcp/src/agents_remember/application/memory_quality/controller.py:1148-1182)
+cit:([`_attach_final_full_catalog`], mcp/src/agents_remember/application/memory_quality/controller.py:998-1034)
 
 ### Invariants And Boundaries
 
@@ -279,8 +278,8 @@ The curator publication is one of MIK-R09's leaf routes. `_execute_memory_qualit
   same registry, so an `onboarding_trace` item MIK-R30 already reports under the same item ID, with its richer
   required action, is not counted again; and when the gate's worklist is itself incomplete, MIK-R30's unreadable-side
   finding is dropped because the gate already names it (`_onboarding_findings_beside`).
-- `_prepared_findings` (the census blockers as repair findings) was split out of `_attach_curator_checklist` to keep
-  it within the statement limit; its radon score fell from D 24 to D 21.
+- `census_blocker_findings` (imported from `knowledge_inputs.py`, replacing the former local `_prepared_findings` helper) formats the prepared memory census blockers as curator repair findings inside `_attach_curator_checklist`.
+- Route A per-call sharing (`CallParsePool` in `shared_parses.py`): `_execute_memory_quality` instantiates a strictly per-call `CallParsePool` shared across `evaluate_leaf_gate`, `converted_knowledge_check`, and `_without_proof` (`invariants_without_proof_from_parsed`), keeping both gate and converted-check verdicts independent with zero cross-call state.
 - **The memo.** A closeout validator using the same key can reuse the gate result when it fit the retention limits, was eligible for retention and its recorded reads still match.
 - **Historical pre-cutover behaviour:** with no gate and no worklist, neither `knowledgeGate` nor
   `knowledgeWorklist` appeared; this curation's recorded runs returned neither. MIK-R46 now refuses
@@ -376,7 +375,7 @@ notes/reports/260902-CCR-L03-worker-delivery.md).
 
 ## CCR-R08 Final Full Catalog Projection
 
-After a full leaf checklist is written, `_attach_final_full_catalog` (controller.py:1001-1037)
+After a full leaf checklist is written, `_attach_final_full_catalog` (controller.py:998-1034)
 projects the deterministic complete Gate-5 catalog onto the full run result: every standard
 checker, the missing-onboarding and stale-route-index counts, the affected-closure item
 (blocked until the plan digest is supplied), the coherence-record item (blocked without a
@@ -407,18 +406,18 @@ caller unchanged.
 Two changes reach this controller.
 
 **Every public entry point names the build that measured (item 26, D-33).** The three public functions
-are now thin wrappers rather than the bodies themselves: `_run_memory_quality_request` (`:162-172`),
-`_start_memory_quality_request` (`:175-213`) and `_poll_memory_quality_request` (`:216-289`) hold what
-the public names used to hold, and `run_memory_quality_request` (`:325-331`),
-`start_memory_quality_request` (`:334-340`) and `poll_memory_quality_request` (`:343-349`) return
-`_stamped(...)` over them. `_stamped` (`:313-322`) merges `measuring_build_stamp()` into the payload, so
+are now thin wrappers rather than the bodies themselves: `_run_memory_quality_request` (`:165-175`),
+`_start_memory_quality_request` (`:178-216`) and `_poll_memory_quality_request` (`:219-292`) hold what
+the public names used to hold, and `run_memory_quality_request` (`:328-334`),
+`start_memory_quality_request` (`:337-343`) and `poll_memory_quality_request` (`:346-352`) return
+`_stamped(...)` over them. `_stamped` (`:316-325`) merges `measuring_build_stamp()` into the payload, so
 a sync run, an async admission, a poll **and the refusal envelopes around them** all carry `servingBuild`.
 That placement is the requirement rather than a detail: the controller answers more than one shape, and a
 stamp added at one return site is a stamp missing from the others. A reader can then tell a count
 produced by the candidate's own code from one produced by the build the MCP surface happens to serve.
 
 **The closeout-owned rows a check publishes itself are collected (item 17 half (b), D-24/D-29).**
-`_checklist_finding_sets` (`:971-998`) replaces the direct `split_commit_owned_findings` call at the
+`_checklist_finding_sets` (`:968-995`) replaces the direct `split_commit_owned_findings` call at the
 checklist composition site in `_attach_curator_checklist`. It keeps that split's repairable/commit-owned division and
 additionally collects every `closeoutOwnedFindings` row the executed checks declared in
 `payload["checks"]`, in sorted check order. Those rows — the citation check's anchor-multiplicity class,
@@ -528,12 +527,17 @@ measured at all.
 
 
 
+
 - The refusal runs before any scan and returns a refused result naming the crossing sync.  Anchor: `_execute_memory_quality` `unconverted_line_refusal` [1]
 
 
 
 
+
+
 - The checklist receives the list (since MIK-R09 beside the mandatory gate's findings, which do count); `None` for an unconverted tree.  Anchor: `_attach_curator_checklist` [2]
+
+
 
 
 
@@ -547,7 +551,11 @@ measured at all.
 
 
 
+
+
 - The prepared inputs handed to the checklist.  Anchor: `_PreparedInputs` [4]
+
+
 
 
 
@@ -559,7 +567,10 @@ measured at all.
 
 
 
+
+
 - The checklist receives the current worklist and its path whether the gate computes or reuses the verdict. [6]
+
 
 
 
@@ -586,7 +597,10 @@ measured at all.
 
 
 
+
 - The run evaluates the gate and briefs it. [14]
+
+
 
 
 
@@ -595,7 +609,10 @@ measured at all.
 
 
 
+
+
 - The gate over the exact curator candidate; `None` where it does not apply. [16]
+
 
 
 
@@ -603,7 +620,8 @@ measured at all.
 
 
 
-- The census blockers, split out. [18]
+- The prepared memory census blockers are formatted as curator repair findings by `census_blocker_findings` (imported from `knowledge_inputs.py`) and appended in `_attach_curator_checklist`. [18]
+
 
 
 
@@ -612,11 +630,14 @@ measured at all.
 
 
 
+
 - Sync, start, and poll are separate typed request entry points with capacity and nondisclosing poll translations.  Anchor: `run_memory_quality_request`, `start_memory_quality_request`, `poll_memory_quality_request` [20]
 
 
 
+
 - Full leaf checks compose and atomically publish the curator checklist: the tail of `_execute_memory_quality` returns early for a run that publishes no checklist, and otherwise hands the payload to the checklist writer. [21]
+
 
 
 
@@ -629,7 +650,10 @@ measured at all.
 
 
 
+
 - Quality computation retains whole material beside its computed status.  Anchor: `_answered_quality_response` [24]
+
+
 
 
 
@@ -639,7 +663,10 @@ measured at all.
 
 
 
+
+
 - Unconverted quality refusal copies the projection's own keys into the whole result before scanning; converted repair, index and coherence readiness remains separately evaluated.  Anchor: `_execute_memory_quality` [26]
+
 
 
 
@@ -652,7 +679,9 @@ measured at all.
 
 
 
+
 - Full execution prepares route-index caches before checking, exposes the build summary and proof count, and hands prepared values to checklist composition. [30]
+
 
 
 

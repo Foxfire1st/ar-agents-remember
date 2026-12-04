@@ -464,7 +464,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1c67c9636ce33ef2d2f6bc87673866cf0c5fe66d",
+            "blob": "39f3030070061b253734e384e9cb313f8c6e08f8",
             "content": "sha256:f11e58ea821e6720184e3bb473453cd052de565f5578e75c717551dc7820a53a",
             "locator": {
               "end": 49,
@@ -579,8 +579,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d592744457672d63c98c24155c44b0b334a464fc",
-            "content": "sha256:9455fd4ce30abb77f0c92286086089293d32a82920b4ba876a127b310e7a76b6",
+            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "content": "sha256:a0cc21ed0505038e5f0d07884fe190d881cff41052d37c860d72c49d023792b2",
             "locator": {
               "kind": "file"
             },
@@ -595,7 +595,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d592744457672d63c98c24155c44b0b334a464fc",
+            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
             "content": "sha256:d81b89961aa9f6111073416b7d9db6242c5d1caddb566ef889f16800de227eb4",
             "locator": {
               "kind": "symbol",
@@ -2222,7 +2222,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f655ea6d341c11ff86687575b61d784c4dc6f362",
+            "blob": "e67958b20daedd710517f65fbc05b7fd73927f9b",
             "content": "sha256:a112b2c3820ab58c029bff65415f3dd36e0fdcb72fc9d69ca74a838382440604",
             "locator": {
               "kind": "symbol",
@@ -2239,7 +2239,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e96a62d1b4bf82f69de846091aa53d2edc8974bd",
+            "blob": "868c6c6c157e1a9ea249766adb0cf5a917137fad",
             "content": "sha256:ddc54a1d609b26aa73aab617bb80e631c4b24c0510c9aa059a1015bb8f084f8c",
             "locator": {
               "kind": "symbol",
@@ -2652,8 +2652,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ac25d65e1ba48e2e230d20f38f7a4ff20cbd6356",
-            "content": "sha256:0151dbe4e99b26af416eb3ad36dc70fb596ca7dbc734d503e6eb1e3f6651d295",
+            "blob": "183e8a73ca46ecc71a12e0176a7bb318d7efb9f0",
+            "content": "sha256:5d6c940c8baeb801aea32abf3fcb5070a4ff0b9e68d006b6d7712d56afba0181",
             "locator": {
               "end": 24,
               "kind": "line_range",
@@ -2691,12 +2691,12 @@
         },
         {
           "anchor": {
-            "blob": "57080f56377b14cb2671c45880d7cdfc464011c4",
+            "blob": "72fad5ad8140e0adc760eba5ac437f54aa9d7907",
             "content": "sha256:8231a631e68b412e798b03b24e7915a6b33ebada2442887e77644d07b14f53bd",
             "locator": {
-              "end": 240,
+              "end": 270,
               "kind": "line_range",
-              "start": 203
+              "start": 233
             },
             "path": "mcp/src/agents_remember/application/memory_quality/answer.py"
           },
@@ -2935,7 +2935,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d592744457672d63c98c24155c44b0b334a464fc",
+            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
             "content": "sha256:0c161eccbe0bd6e26018eb3d037bf32dc5e85f85f1361db82da57796944e207e",
             "locator": {
               "kind": "symbol",
@@ -2952,8 +2952,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4fe5043c0194f5b54235220b52efc192f85617a7",
-            "content": "sha256:067ab8a8ca9e3383a2c81592c90d0bb97dc556787c82f1288f1c8ebb39c2eda9",
+            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
+            "content": "sha256:4e21c23e6b7765bbf824e872f1e6d1f6ecb7b72ba0c01a80ae0e749d1ab1aef4",
             "locator": {
               "kind": "symbol",
               "name": "evaluate_leaf_gate"
@@ -3266,7 +3266,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "01afa70c008ae34ebf1f81b0ffab4bb47952036b",
+            "blob": "6b037549ad0e37bf1c7eb6255fbe0d616a7099c1",
             "content": "sha256:98140684ab120315f502842c9bd3eda8bcf9ae928ce9ee5278aea19b9990c15f",
             "locator": {
               "end": 405,
@@ -3279,7 +3279,7 @@
         },
         {
           "anchor": {
-            "blob": "01afa70c008ae34ebf1f81b0ffab4bb47952036b",
+            "blob": "6b037549ad0e37bf1c7eb6255fbe0d616a7099c1",
             "content": "sha256:420d64a1c4d95836582ea0d2b4c008c227a361917b3e2879fe89b28a56a32414",
             "locator": {
               "end": 626,
@@ -3311,16 +3311,16 @@
       ]
     },
     "315": {
-      "note": "The shared writer uses the contract's recorded memory base for card comparison and passes it with the contract-bound code worktree and persisted worklist. It supplies no card base if the recorded commit cannot be established.",
+      "note": "The shared writer uses the contract's recorded memory base for card comparison and passes it with the contract-bound code worktree and the on-demand resolved leaf worklist (`resolve_leaf_worklist`, which reads a current persisted worklist or computes it in memory without persisting). It supplies no card base if the recorded commit cannot be established.",
       "targets": [
         {
           "anchor": {
-            "blob": "f655ea6d341c11ff86687575b61d784c4dc6f362",
+            "blob": "e67958b20daedd710517f65fbc05b7fd73927f9b",
             "content": "sha256:ee024c46e11dd69a99ae879a6178508692907da75e6bea6bc285903adf52d5b2",
             "locator": {
-              "end": 289,
+              "end": 291,
               "kind": "line_range",
-              "start": 283
+              "start": 285
             },
             "path": "mcp/src/agents_remember/application/knowledge_write_route.py"
           },
@@ -3328,12 +3328,12 @@
         },
         {
           "anchor": {
-            "blob": "f655ea6d341c11ff86687575b61d784c4dc6f362",
-            "content": "sha256:5dc069776be3d234a5ba07458fcda83e9ddbb5da52db74734d52ca0fc89bbdb3",
+            "blob": "e67958b20daedd710517f65fbc05b7fd73927f9b",
+            "content": "sha256:90697ae8cc134437ffa87e2c250d3054797675cebf67b6b1d6d6b0c0a0eefd7c",
             "locator": {
-              "end": 368,
+              "end": 401,
               "kind": "line_range",
-              "start": 318
+              "start": 346
             },
             "path": "mcp/src/agents_remember/application/knowledge_write_route.py"
           },
@@ -4717,7 +4717,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f655ea6d341c11ff86687575b61d784c4dc6f362",
+            "blob": "e67958b20daedd710517f65fbc05b7fd73927f9b",
             "content": "sha256:a112b2c3820ab58c029bff65415f3dd36e0fdcb72fc9d69ca74a838382440604",
             "locator": {
               "kind": "symbol",
@@ -5642,12 +5642,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "580402ce29576bd8bb6d7ab25bf09159c0512eb9",
+            "blob": "0bd0d6d33936331c10113b5b70a0316631637054",
             "content": "sha256:2208746a1a33b3fdea0cb67417fbed8e562c0adf174452631e3fa247a61bcafc",
             "locator": {
-              "end": 203,
+              "end": 214,
               "kind": "line_range",
-              "start": 202
+              "start": 213
             },
             "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/rules_admission.py"
           },
@@ -5823,8 +5823,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fd25cf8a4550f4809eb749187e5660f0c33f81cc",
-            "content": "sha256:0a68b0bf034a9c6937a663e5ae96ec6e70907e4abde4a09914aa6b6a4a05376f",
+            "blob": "85d8b83e36d2aba7048366396e8ed106b5f2c93e",
+            "content": "sha256:46e3e4786b4527eb0c171bb1106b3729b770536b9c93b73a7a275e5df998fab1",
             "locator": {
               "kind": "file"
             },
@@ -6568,8 +6568,8 @@
         },
         {
           "anchor": {
-            "blob": "816e7969be98ba9bc751e28528ce8ce99cb48a00",
-            "content": "sha256:d697535a3c6ae8fc8e5b4f1302f9cde4820eaec1fc0b7b9b14d5b735b6e25a8c",
+            "blob": "4dfee5759c941babada0802c43e18614e706f32a",
+            "content": "sha256:feb4145c7ee6cdbfcbdf2c54321e0714a54453d66474b98cbd6561880c66f6d8",
             "locator": {
               "kind": "file"
             },
@@ -6647,7 +6647,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "580402ce29576bd8bb6d7ab25bf09159c0512eb9",
+            "blob": "0bd0d6d33936331c10113b5b70a0316631637054",
             "content": "sha256:685be5bc223b1cfeb78b0fb46e58fff95e4c815181d045b53bbf2f54342d7015",
             "locator": {
               "end": 37,
@@ -6705,12 +6705,12 @@
       ]
     },
     "50": {
-      "note": "The four registered admission rules.\n\nAnchor: `ADMISSION_RULES`",
+      "note": "The four registered admission rules.",
       "targets": [
         {
           "anchor": {
-            "blob": "580402ce29576bd8bb6d7ab25bf09159c0512eb9",
-            "content": "sha256:b861cad2faba52457bfa0d524e9caad4df16f8878f7bd30fc124b3950f778a0f",
+            "blob": "0bd0d6d33936331c10113b5b70a0316631637054",
+            "content": "sha256:bb8309f775df9520be7fba681a2101f1611f19151e55c353a62f5ad8ec58fcc7",
             "locator": {
               "kind": "file"
             },
@@ -6725,7 +6725,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "580402ce29576bd8bb6d7ab25bf09159c0512eb9",
+            "blob": "0bd0d6d33936331c10113b5b70a0316631637054",
             "content": "sha256:ea17ccdd0945abadf165282bdc72a4f0dfb830e132696250b0d74b9fb6f1da72",
             "locator": {
               "kind": "symbol",
@@ -6777,7 +6777,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "01afa70c008ae34ebf1f81b0ffab4bb47952036b",
+            "blob": "6b037549ad0e37bf1c7eb6255fbe0d616a7099c1",
             "content": "sha256:621bc2e6a508d74aa5f647066d6609eb5b704b98b1ae0c35578a234bf946e695",
             "locator": {
               "kind": "symbol",
@@ -6879,8 +6879,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "185655bf16efaefa78e88862f9d678fb588d498e",
-            "content": "sha256:e4b2b52902ae6568b9d905f19c89e908607f87999cbcda517fff72e944b1349f",
+            "blob": "8451c39cf05b0359dc20eb193413806de93653f3",
+            "content": "sha256:698f07253e2a9c0d594dfae2457b28cfae30a7110c376608e7b5a4a10135f198",
             "locator": {
               "kind": "file"
             },
@@ -6895,8 +6895,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d592744457672d63c98c24155c44b0b334a464fc",
-            "content": "sha256:9455fd4ce30abb77f0c92286086089293d32a82920b4ba876a127b310e7a76b6",
+            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
+            "content": "sha256:a0cc21ed0505038e5f0d07884fe190d881cff41052d37c860d72c49d023792b2",
             "locator": {
               "kind": "file"
             },
@@ -6911,12 +6911,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ebd9c7653054484424f0e2c8051ea300693daf93",
+            "blob": "b5f882f427589a9707167241ff2a15d56b7ce205",
             "content": "sha256:7ee2da3127a980defd0eff7f9137d74b8b4bbbd1949ecfcebf4c4c1000696a28",
             "locator": {
-              "end": 422,
+              "end": 457,
               "kind": "line_range",
-              "start": 416
+              "start": 451
             },
             "path": "mcp/src/agents_remember/application/knowledge_worklist/leaf.py"
           },
@@ -6947,7 +6947,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "816e7969be98ba9bc751e28528ce8ce99cb48a00",
+            "blob": "4dfee5759c941babada0802c43e18614e706f32a",
             "content": "sha256:7fffdcb7bb12a477931fce751c44f0d545603e6735db5c1c9686e85f414e6491",
             "locator": {
               "kind": "symbol",
@@ -6980,12 +6980,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "286123554d30644e94c3765490512c8a701fd5ed",
+            "blob": "a703a96aa325835064c0cedb52298bcaa2fcf01d",
             "content": "sha256:ce681f4fd09d0de71efa95ae304fc495f8970483ed933c442157bd847e9e83a4",
             "locator": {
-              "end": 201,
+              "end": 213,
               "kind": "line_range",
-              "start": 164
+              "start": 176
             },
             "path": "mcp/src/agents_remember/application/knowledge_worklist/leaf_completion.py"
           },
@@ -6993,12 +6993,12 @@
         },
         {
           "anchor": {
-            "blob": "ebd9c7653054484424f0e2c8051ea300693daf93",
+            "blob": "b5f882f427589a9707167241ff2a15d56b7ce205",
             "content": "sha256:de5f1accf54aee06c2ed765ab5a05273dddebce8973c798c3f8d32b3ec9f5db5",
             "locator": {
-              "end": 436,
+              "end": 471,
               "kind": "line_range",
-              "start": 425
+              "start": 460
             },
             "path": "mcp/src/agents_remember/application/knowledge_worklist/leaf.py"
           },
@@ -7007,12 +7007,12 @@
       ]
     },
     "66": {
-      "note": "**Retained historical source account — superseded by the current route account:** The CLI subcommand.\n\nAnchor: `run`",
+      "note": "**Retained historical source account — superseded by the current route account:** The CLI subcommand.",
       "targets": [
         {
           "anchor": {
-            "blob": "3a2b1906f327d96434b20f6dcb13a485f45068c2",
-            "content": "sha256:0838bc70534e6e0b6df410b883db075dc6fd3b5858fef92f8cab350fcb559dcf",
+            "blob": "abd56ff1b0bbd5429ef9f78d1d5c32451a4d3a27",
+            "content": "sha256:97cd344f19d42b6c31f34c24424242951f78e50312d434da1b2784252ae9001c",
             "locator": {
               "kind": "file"
             },
@@ -7027,7 +7027,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "95b575103e0f298cd05f6fb5267cb5a926002985",
+            "blob": "9263656abe29085377d6de1d58a3fe846b22ecb0",
             "content": "sha256:a93149acd13b28d7cc7269bf7f544c108ebe08ce280d1bf40c5793d63595321a",
             "locator": {
               "kind": "symbol",
@@ -7039,7 +7039,7 @@
         },
         {
           "anchor": {
-            "blob": "95b575103e0f298cd05f6fb5267cb5a926002985",
+            "blob": "9263656abe29085377d6de1d58a3fe846b22ecb0",
             "content": "sha256:8333fbf13d5462c4ac2852b0cd31fd32c954fec10fd08db8e7cc7d97e6202200",
             "locator": {
               "kind": "symbol",
@@ -7052,16 +7052,16 @@
       ]
     },
     "68": {
-      "note": "**Retained historical source account — superseded by the current route account:** The package template copy's proof guidance.\n\nAnchor: `A case that does not run proves nothing`",
+      "note": "**Retained historical source account — superseded by the current route account:** The package template copy's proof guidance (`proofs`, line-range case proofs, and `A case that does not run proves nothing`).",
       "targets": [
         {
           "anchor": {
-            "blob": "244b1e06ca7a6bf7b8e6ba91d37fe1fff6d48b17",
-            "content": "sha256:e8d4a28e6c3fbf9995a4547295f0e43b349db309ab92d30fc59dac8307765819",
+            "blob": "453ac8851a1f8d0c00049259553b1147d766bb18",
+            "content": "sha256:eafaede3fe676d388a1d1fcd20b69899f48a451e63e36a3dead0b089c87ff74a",
             "locator": {
-              "end": 245,
+              "end": 250,
               "kind": "line_range",
-              "start": 227
+              "start": 231
             },
             "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/templates/curator-handoff-ingestion.md"
           },
@@ -7254,7 +7254,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e96a62d1b4bf82f69de846091aa53d2edc8974bd",
+            "blob": "868c6c6c157e1a9ea249766adb0cf5a917137fad",
             "content": "sha256:ddc54a1d609b26aa73aab617bb80e631c4b24c0510c9aa059a1015bb8f084f8c",
             "locator": {
               "kind": "symbol",
@@ -7299,12 +7299,12 @@
       ]
     },
     "85": {
-      "note": "The seven route rules in the registry.\n\nAnchor: `ROUTE_RULES`",
+      "note": "The seven route rules in the registry.",
       "targets": [
         {
           "anchor": {
-            "blob": "9d0fd44f3dd129ddde8d51e1df229c8c44f0e57a",
-            "content": "sha256:ae9be8bfcb816227d42ccdf313e7ac0bafcf7b30f789e22d3a8e42ab4954a41d",
+            "blob": "8a169ed5c4fe039c399ff36710577c42c1e832b8",
+            "content": "sha256:6baf555d575c0dcb8c278d30f63821987eba8a876551ff751fe0df346cfb2d3d",
             "locator": {
               "kind": "file"
             },

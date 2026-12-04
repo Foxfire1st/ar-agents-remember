@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "acc5f98311c4f60d3f7a116c0d5455b6b56a8d6a",
-    "commit": "1c534bfcaa02b3e347d05f03e1ad98219196cef2",
+    "codeTree": "c27ebe074b794ab3899515045c38faa7ff5e3931",
+    "commit": "95bc4d0b3fba51b0896a45520f86e286228fc3df",
     "role": "curator",
-    "statement": "Audited README.md at 3.2.0 candidate tree acc5f983: the Status section now states version 3.2.0 and Python 3.14 matching mcp/pyproject.toml, version.py, and mcp/uv.lock with no release-candidate wording, and all links and install steps remain accurate.",
-    "task": "261125-DEP-L32",
+    "statement": "Confirmed README.md at candidate tree c27ebe074b79: per-call CallParsePool reuse in gate.py preserves the high-level knowledge-gate claims in README.md.",
+    "task": "261204-CUR-L1",
     "uncommitted": true
   },
   "document": "README.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 29,
+  "revision": 30,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -76,7 +76,7 @@
       "path": "dashboard/src/panels/knowledge-reader/PathViews.tsx"
     },
     {
-      "blob": "4fe5043c0194f5b54235220b52efc192f85617a7",
+      "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_gate/gate.py"
     },
@@ -87,14 +87,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-01T17:36:58+01:00",
+    "at": "2026-12-04T14:38:07+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261125-DEP-L32",
+    "leaf": "261204-CUR-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "9a8b7c6d-1234-4e5f-8a9b-120117110004",
-    "task": "261125-DEP"
+    "seat": "12041356-0003-4000-8000-261204000003",
+    "task": "261204-CUR"
   }
 }

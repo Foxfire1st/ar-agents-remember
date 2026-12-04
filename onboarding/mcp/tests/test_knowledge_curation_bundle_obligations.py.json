@@ -1,0 +1,107 @@
+{
+  "path": "mcp/tests/test_knowledge_curation_bundle_obligations.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "b317f3a28817dd1872c32bbfc0bacc4e1d7872b6",
+        "content": "sha256:acc43334da7c67e2816f961802737ecd422b84db4c11a4d5737f9ea76f6006f3",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_obligations_failure_degrades_cleanly_while_preserving_core_bundle"
+        }
+      },
+      "facet": "Obligations errors degrade only the obligations block while preserving complete core linkedItems and unexplainedHunks.",
+      "id": "PRF-B33ASD",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-4JD2MT",
+        "leaf": "261204-CUR-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "b317f3a28817dd1872c32bbfc0bacc4e1d7872b6",
+        "content": "sha256:0983c81a94334c737c345d2e53ca6bc1fcd6f582c6174bfacfe2b3e4dd4dfd70",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_obligations_surfaces_all_10_non_core_worklist_kinds_and_preserves_1_to_1"
+        }
+      },
+      "facet": "Separate obligations projection surfaces all 10 non-core worklist kinds while keeping linkedItems and unexplainedHunks 1:1.",
+      "id": "PRF-GW4XZE",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-4JD2MT",
+        "leaf": "261204-CUR-L1"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Verifies all 10 non-core worklist kinds render with exact `recordPath` and cues while keeping `linkedItems` and `unexplainedHunks` 1:1.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b317f3a28817dd1872c32bbfc0bacc4e1d7872b6",
+            "content": "sha256:0983c81a94334c737c345d2e53ca6bc1fcd6f582c6174bfacfe2b3e4dd4dfd70",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_obligations_surfaces_all_10_non_core_worklist_kinds_and_preserves_1_to_1"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "Proves `R198.1` dirty-worktree classification, touched vs unrelated `DPD-*` separation, zero `.git/objects` writes, zero `git log` calls, and byte-deterministic `bundleDigest`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b317f3a28817dd1872c32bbfc0bacc4e1d7872b6",
+            "content": "sha256:67bcbdf0f07fb3b6bf085d3ae7c8ae0d14df84e2024cf747d0ab9b4c8f180471",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_obligations_r198_1_dirty_worktree_and_touched_vs_unrelated_dependents"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "Verifies due file deferrals (`knowledge-deferral-due-file`) surface as blocking obligations on dirty worktrees alongside touched deferred dependents.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b317f3a28817dd1872c32bbfc0bacc4e1d7872b6",
+            "content": "sha256:07d0ead907c9a0d0faa159ce041f0e69faf03aa1c6c1715d7b09e5974721bada",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_obligations_surfaces_due_file_deferral_on_dirty_worktree"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "Proves obligations errors degrade only `obligations` (`incomplete: true`) while preserving complete core `linkedItems` and `unexplainedHunks`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "b317f3a28817dd1872c32bbfc0bacc4e1d7872b6",
+            "content": "sha256:acc43334da7c67e2816f961802737ecd422b84db4c11a4d5737f9ea76f6006f3",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_obligations_failure_degrades_cleanly_while_preserving_core_bundle"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -137,7 +137,6 @@ The operation and its stages.
 
 
 
-- After validation, a committing run submits raised questions before knowledge-file publication. A refused append prevents file publication. [28]
 
 
 - Committing question append returns published keys and refusals [6]
@@ -216,7 +215,9 @@ The current converted writer checks persisted leaf worklist shape and authored i
 
 
 
-- After validation, committing runs publish raised questions before knowledge files. [28]
+
+- After validation, committing runs publish raised questions before knowledge files; a refused append prevents file publication. [28]
+
 
 
 
@@ -227,14 +228,23 @@ The current converted writer checks persisted leaf worklist shape and authored i
 
 - The committing writer supplies the admitted owner to file publication. A leaf mutation that changes a record or onboarding bytes participates in the tracked brief ignore preparation. [47]
 
+
 - The operation reads and authors, carries entries, checks history, renders, validates the entire candidate and finishes or refuses. [3]
+
 
 - A leaf requires the persisted worklist before capture; question publication has its separate task-owner port [4]
 
+
 - The writer gives recorded card-comparison inputs to authoring and validates the produced tree against the operation’s bases. The report registry governs writer findings. A file publication refusal preserves question receipts and distinguishes verified restoration from incomplete or unverifiable rollback. [36]
+
+
 - The request carries a resolved caller stamp in addition to the hand-off and contract inputs. [44]
+
+
 - The writer passes the resolved stamp to virtual authoring before validation and file publication. [45]
 
+
 - The authoring operation assigns an unknown stamp with a reason when no caller was resolved. [46]
+
 
 - `write_knowledge` projects persisted `reached_family` member facts via `reached_family_facts(request.worklist)` into `Authoring.reached_family_members`. [48]

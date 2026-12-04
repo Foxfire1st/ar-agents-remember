@@ -5,12 +5,15 @@
     ],
     "justification": "Reusing completed validation instead of definitions would hide a later finding even when the parser optimization itself is correct."
   },
-  "applicability": "Validation, census and anchor observations that share definition extraction during one call.",
+  "applicability": "Validation, gate, converted-quality, census, and anchor-observation passes sharing definition extraction or CallParsePool artifacts during a single tool call.",
   "conditions": [
-    "Only parsed definitions and eligible test-case diagnostic trees are shared."
+    "Only parsed definitions, eligible test-case diagnostic trees, exact-files parsed knowledge trees (CallParsePool.parsed_tree), separate lenient base sidecars (CallParsePool.lenient_sidecars), and verified reference-anchor observations (CallParsePool.observations_for) are shared within one call; CallParsePool is instantiated per call and discarded on return.",
+    "Lenient base sidecars remain strictly separated from full parse_tree results so mislocated base sidecars are never dropped when checking carried anchors or unresolved targets.",
+    "Reference-anchor observations are reused across distinct CodeTree instances only after matching candidate.files, matching grammar extractor_version, and byte-probing every cited path (_probe_code_tree), recomputing any mismatched or unavailable sites (observe_sites_with_entries).",
+    "knowledgeGate (gate.py::validation_findings), converted_knowledge_check, and _without_proof each compute their own independent verdicts over their own bases, flags, and code trees using the shared pool while revalidating against mid-run candidate mutations."
   ],
   "exclusions": [
-    "Caching a completed validator, census, worklist or quality result as a substitute for its independent pass."
+    "Caching a completed validator, census, gate, worklist, or quality verdict as a substitute for its independent pass, or retaining any module-global/cross-call CallParsePool state (including inside GATE_MEMO)."
   ],
   "id": "INV-2NCG51",
   "origin": {
@@ -25,27 +28,20 @@
     "leaf": "261112-BUG-L9",
     "task": "261112-BUG"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "Repeated checks retain their independent validation and census passes while sharing source definitions inside their call.",
+  "statement": "Repeated checks within one call retain their independent validation, gate, quality, and census verdicts while sharing strictly per-call parsed source definitions, parsed knowledge trees, lenient base sidecars, and verified reference-anchor observations through a discarded-on-return CallParsePool with zero cross-call retention.",
   "supersedes": [],
+  "title": "Per-call CallParsePool sharing preserves independent check verdicts",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "261112-BUG-L9",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "261112-BUG",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-12-04T14:38:07+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261204-CUR-L1",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "12041356-0003-4000-8000-261204000003",
+    "task": "261204-CUR"
   }
 }

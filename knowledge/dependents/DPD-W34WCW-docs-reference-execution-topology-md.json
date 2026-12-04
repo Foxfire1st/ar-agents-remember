@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "d00ed4669a2867b786ae6a6d39c7620328120777",
-    "commit": "22bbb3620d00ff4c820d7b89ea1709c4fa2030bb",
+    "codeTree": "c27ebe074b794ab3899515045c38faa7ff5e3931",
+    "commit": "95bc4d0b3fba51b0896a45520f86e286228fc3df",
     "role": "curator",
-    "statement": "Re-confirmed docs/reference/execution-topology.md at DEP-R05a@v1 Freeze 3 candidate d00ed4669a28 after task_doc_tools.py._build_doc recognized master slug='task' file stems; execution-topology documentation remains accurate.",
-    "task": "261125-DEP-L5",
+    "statement": "Confirmed docs/reference/execution-topology.md at candidate tree c27ebe074b79: the (<task-slug>/<leaf>.json) hint appended to TaskDocumentRef ValueErrors preserves all execution-topology path rules.",
+    "task": "261204-CUR-L1",
     "uncommitted": true
   },
   "document": "docs/reference/execution-topology.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 8,
+  "revision": 9,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -66,7 +66,7 @@
       "path": "mcp/src/agents_remember/models/task_execution_edges.py"
     },
     {
-      "blob": "51df804526b093b0732b0df91f4d6c76d901809d",
+      "blob": "6fdefcb869925d1e07cf3e48e07966be8b55c640",
       "kind": "file",
       "path": "mcp/src/agents_remember/models/task_document_ref.py"
     },
@@ -107,14 +107,14 @@
     }
   ],
   "writer": {
-    "at": "2026-11-28T14:27:15+01:00",
+    "at": "2026-12-04T14:38:07+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261125-DEP-L5",
+    "leaf": "261204-CUR-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "1345d655-dba6-5cae-8bd2-12bc88257e85",
-    "task": "261125-DEP"
+    "seat": "12041356-0003-4000-8000-261204000003",
+    "task": "261204-CUR"
   }
 }

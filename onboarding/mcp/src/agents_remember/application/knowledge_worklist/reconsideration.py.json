@@ -430,12 +430,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4fe5043c0194f5b54235220b52efc192f85617a7",
+            "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
             "content": "sha256:d933a755a1153049feff1f7157f4afed912fe5f0ff83b43663061e60bc24506f",
             "locator": {
-              "end": 273,
+              "end": 275,
               "kind": "line_range",
-              "start": 254
+              "start": 256
             },
             "path": "mcp/src/agents_remember/application/knowledge_gate/gate.py"
           },

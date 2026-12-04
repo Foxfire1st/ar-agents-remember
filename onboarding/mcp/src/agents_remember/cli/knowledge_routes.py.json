@@ -115,12 +115,12 @@
         },
         {
           "anchor": {
-            "blob": "c0e6c270f37f8db079a3d634c5613fc7e0d79d98",
-            "content": "sha256:f9ba4b5c0d411e771e08790fa4a3ffb7311f6178ae66e221ac2d03665da88751",
+            "blob": "337454e4664b01812310d9475e599d40ead81a95",
+            "content": "sha256:84083895deb05949a43216fe0e804279afcf9e75911e34707ac1f531b1dc4f15",
             "locator": {
-              "end": 94,
+              "end": 119,
               "kind": "line_range",
-              "start": 90
+              "start": 114
             },
             "path": "mcp/src/agents_remember/application/knowledge_routes_report.py"
           },

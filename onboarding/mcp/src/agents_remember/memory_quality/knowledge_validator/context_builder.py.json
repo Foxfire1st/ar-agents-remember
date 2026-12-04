@@ -1,0 +1,108 @@
+{
+  "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/context_builder.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "4f8c338bb1fe7a63ad82e0c4a7a196be3b41c11b",
+        "content": "sha256:15f8986b2a630a41cd1b6f4f65e0919790c5e8026c292ce181ad9bd5d87adf6a",
+        "locator": {
+          "kind": "symbol",
+          "name": "build_validation_context"
+        }
+      },
+      "id": "RLZ-CWHVYR",
+      "invariant": "INV-E34MWM",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-E34MWM",
+        "leaf": "261204-CUR-L1"
+      },
+      "rationale": "Computes route_families and census_findings_by_rule once upfront into immutable ValidationArtifacts per validation.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "4f8c338bb1fe7a63ad82e0c4a7a196be3b41c11b",
+        "content": "sha256:15f8986b2a630a41cd1b6f4f65e0919790c5e8026c292ce181ad9bd5d87adf6a",
+        "locator": {
+          "kind": "symbol",
+          "name": "build_validation_context"
+        }
+      },
+      "id": "RLZ-PG2YQT",
+      "invariant": "INV-2NCG51",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-2NCG51",
+        "leaf": "261204-CUR-L1"
+      },
+      "rationale": "Builds frozen ValidationContext and upfront ValidationArtifacts from CallParsePool while gating full and lenient base parses on candidate predicates.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`build_validation_context` assembles frozen `ValidationContext` and `ValidationArtifacts` upfront, gating full and lenient base parses strictly on candidate-side predicates.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "4f8c338bb1fe7a63ad82e0c4a7a196be3b41c11b",
+            "content": "sha256:15f8986b2a630a41cd1b6f4f65e0919790c5e8026c292ce181ad9bd5d87adf6a",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_validation_context"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`_base_sidecars_without_markdown` reuses cached base trees when present and otherwise runs targeted per-path checks (`_collect_targeted_base_missing_md`) without parsing whole base trees.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "4f8c338bb1fe7a63ad82e0c4a7a196be3b41c11b",
+            "content": "sha256:e2a064796217586b4f9b92f2f63a087d2537e022428b5bbc63effd6127b74d49",
+            "locator": {
+              "kind": "symbol",
+              "name": "_base_sidecars_without_markdown"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`_census_findings_by_rule` runs `check_censuses` once upfront and groups findings by rule ID for `rules_census.py`, replacing module-global weakref caching.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "4f8c338bb1fe7a63ad82e0c4a7a196be3b41c11b",
+            "content": "sha256:28b39fa111b25d0babe382230de79b90536afa1d30bbc8780491f997d429ab22",
+            "locator": {
+              "kind": "symbol",
+              "name": "_census_findings_by_rule"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "`_build_absent_sidecar_anchors` and `_build_history_mismatches` derive carried-anchor and moved-history verdicts strictly from `lenient_bases`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "4f8c338bb1fe7a63ad82e0c4a7a196be3b41c11b",
+            "content": "sha256:7c5be45394f8d0ce3e8fd08ac39e3b4fc5867a31c6a0ac290fdc0281c8a9ded0",
+            "locator": {
+              "kind": "symbol",
+              "name": "_build_absent_sidecar_anchors"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

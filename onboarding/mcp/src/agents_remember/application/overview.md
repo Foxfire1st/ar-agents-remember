@@ -5,7 +5,7 @@
 
 ## Purpose
 
-Reference maintenance is composed here by `memory_tools`: `census_inputs` captures the paired bytes, and `census_artifacts` owns complete artifact addressing and reclamation. The note-revision entry changes one reference note under the leaf contract. Knowledge writing passes candidate code blobs and repository authority into validation, so the shared reference-anchor rule can judge the candidate bytes rather than only a path set. `knowledge_integrity_answer.py` (`integrity_answer`, `summarize_routes`, `summarize_worklist`), `knowledge_write_answer.py::compact_write_answer`, and `landing_answer_shapes.py::_bound_sync_resolution` project large integrity, write, and sync conflict lists into bounded inline answers while keeping full validated payloads in the daily tool log.
+Reference maintenance is composed here by `memory_tools` and `citation_fix_converted.py` (`converted_citation_fix`, entering shared per-call grammar, definition, authoring, and working-files scopes): `census_inputs` captures the paired bytes, and `census_artifacts` owns complete artifact addressing and reclamation. The note-revision entry changes one reference note under the leaf contract. Knowledge writing passes candidate code blobs and repository authority into validation, so the shared reference-anchor rule can judge the candidate bytes rather than only a path set. `tool_inline_summaries.py`, `citation_fix_answer.py`, `knowledge_integrity_answer.py` (`integrity_answer`, `summarize_routes`, `summarize_worklist`), `knowledge_write_answer.py::compact_write_answer`, `memory_quality/answer.py`, and `landing_answer_shapes.py::_bound_sync_resolution` project large citation, integrity, write, quality, and sync conflict lists into bounded inline answers while keeping full validated payloads in the daily tool log.
 
 `mcp/src/agents_remember/application/` composes operations from admitted runtime configuration, canonical task authority and typed requests. It connects source/onboarding reads, converted knowledge, memory quality, task authoring, role launch, structural coordination and worktree services without making transport adapters a second implementation of domain policy. A typed handle records an admission already established by an owner; constructing the handle does not confer authority.
 
@@ -38,9 +38,9 @@ A role launch resolves canonical sprint/master/leaf selections through task topo
 `read_files.py` composes the registered `read_ar_files` naming route: source existence, governing card location or no card, record-state counts and actionable IDs/kinds/states/card headings. A fuller answer can list governing overviews once and add bounded rule text and a brief pointer for eligible paths. If the minimum full rows exceed the answer budget, compact rows keep every path and its available brief pointer and freshness. The reader reports a missing, older or unrecognized saved brief without writing memory files. The next write covering the file or its folder renews a missing or older saved brief when the writer can refresh it. The source, card and overview bodies remain in their files. The reader uses no `published_intent`, session-delivery state or continuation. An unconverted tree is named as `memoryState="unconverted"` and supplies no card; source existence is independent of whether a governing card can be named.
 Source existence is checked before card lookup, so a source-absent row has no card, card-state counts or brief. The separate weakness and dependent-document counts can be returned before the existence check. `read_files_format` remains an internal format owner, not the retired body-serving response contract.
 
-The separate `knowledge_read` route selects text trees through derived indexes. Request-level defaults live in [`knowledge_read_defaults.py`](knowledge_read_defaults.py.md): `resolve_memory_root` resolves omitted `memoryRoot` (`memoryRoot` > `contractPath` > `repo_id`, refusing bare `repo_id` inside a leaf enclosure), `names_worktree_relative_locations` determines relative vs absolute row locations from the resolved root, and `effective_compact` defaults `impact` and `dependent` to `compact=True` while honoring explicit overrides. Its source-context path selections use family-complete selection and continuation machinery: entries at the path, their invariants, one expanded family hop, other families advertised without recursive expansion, and the governing route chain. A family seed expands that family directly. Currentness observes the code tree the read names; it does not replace that tree with working-tree bytes. A read with an explicit code tree observes that tree. A checkout read without one uses its commit when clean and holds a working-tree capture when dirty. The working-tree selector requests a capture directly. The `curation_bundle` view (`knowledge_curation_bundle/{__init__,builder,render_md,view}.py`) bypasses derived-index selection and `resolve_memory_root`, captures dirty code worktrees read-only through `capture_worktree` + Git alternates (`object_inputs` threaded through `review_source_inventory.py` and `review_rename_inference.py`), reuses one `compute_worklist_run` + `_leaf_completed` (`worklist_onboarding` with `cache_directory=None` and `leaf_completion.py::settled_unexplained`) without writing `.git/objects`, `knowledge-worklist.json`, or `<coord>/runtime/`, and publishes a content-addressed `ar-curation-bundle/v1` lossless JSON (with candidate-first catalog lifecycle `status`) plus compact, self-contained 4 KiB-clamped Markdown reading companion (preserving every `worklistItemId` and `hunkSubject`/`subject`) via `knowledge_reports.py::write_report_pair` (shared with CLI `knowledge-worklist --bundle-dir`).
+The separate `knowledge_read` route selects text trees through derived indexes. Request-level defaults live in [`knowledge_read_defaults.py`](knowledge_read_defaults.py.md): `resolve_memory_root` resolves omitted `memoryRoot` (`memoryRoot` > `contractPath` > `repo_id`, refusing bare `repo_id` inside a leaf enclosure), `names_worktree_relative_locations` determines relative vs absolute row locations from the resolved root, and `effective_compact` defaults `impact` and `dependent` to `compact=True` while honoring explicit overrides. Its source-context path selections use family-complete selection and continuation machinery: entries at the path, their invariants, one expanded family hop, other families advertised without recursive expansion, and the governing route chain. A family seed expands that family directly. Currentness observes the code tree the read names; it does not replace that tree with working-tree bytes. A read with an explicit code tree observes that tree. A checkout read without one uses its commit when clean and holds a working-tree capture when dirty. The working-tree selector requests a capture directly. The `curation_bundle` view (`knowledge_curation_bundle/{__init__,builder,diff_markdown,diff_reader,obligations,obligations_references,render_md,render_obligations_md,view}.py`) bypasses derived-index selection and `resolve_memory_root`, captures dirty code worktrees read-only through `capture_worktree` + Git alternates (`object_inputs` threaded through `review_source_inventory.py` and `review_rename_inference.py`), reuses one `compute_worklist_run` + `_leaf_completed` (`worklist_onboarding` with `cache_directory=None` and `leaf_completion.py::settled_unexplained`) without writing `.git/objects`, `knowledge-worklist.json`, or `<coord>/runtime/`, and publishes a content-addressed `ar-curation-bundle/v1` lossless JSON (with candidate-first catalog lifecycle `status` and a separate read-only `obligations` projection covering all 10 non-core worklist kinds, R198.1 stale anchors, deferrals, and touched stale dependents with zero SQLite) plus an adaptive Markdown reading companion (targeting `45,000` formatted bytes across `[1200, 4096]` B diff caps with `600 B` whole-file caps, `600`/`800 B` prose caps, `>400 B -> 240 B` family guarantee previews with `FAM-` pointers, stripped raw SHA-256 hash walls, and `obligationsSummary`/`formattedBytes`/`estimatedReads` in the inline answer) via `knowledge_reports.py::write_report_pair` (shared with CLI `knowledge-worklist --bundle-dir`).
 
-The file writer reads a handoff, authors records/entries/history, mechanically carries surviving anchors and validates the whole output before writing. During a merge it validates against both merge parents, `HEAD` and `MERGE_HEAD`, each converted when the candidate needs it, and the memory-quality check reads the same bases through `knowledge_writer/base_side.py`. A proof may name a JavaScript or TypeScript case by its exact lines when no name reaches it, and a still_rejected reconsideration row may re-point a fired link to where its code now lives; the range is resolved in `knowledge_writer/case_proof.py`, the re-point in `knowledge_writer/repoint.py`, and the command's own raise refusal and its four fixed causes in `knowledge_write_command.py`. A `raise` the command cannot publish is refused whole and names the mounted `knowledge_write` with the absolute contract and hand-off paths. Onboarding rows receive candidate source sets and counted flags, and the writer compares cards against the readable recorded leaf memory base in the candidate's format. An unavailable recorded comparison uses a persisted count for the subject when present, then the operation base. Leaf worklist, trace and live review use the memory base recorded by the leaf contract, with ancestry established against the memory worktree's HEAD or the judged memory commit. Membership/no-family and decision/facet record rows use canonical subject aliases, stable rerun identities and candidate revisions; foreign-owner evidence survives reason-only rewrites without duplication. Family history rows delegate to `knowledge_writer/family_rows.py` using `reached_family` member facts from the persisted worklist: an empty or omitted `examined` list is admitted only when both the worklist item and the produced family record have no members (regardless of status), and a member absent from K_C resolves to its persisted base revision (`>= 1`) so writer admission matches `knowledge_gate`. New row kinds do not authorize unsupported producers. Registry-declared writer reports allow across-run repair and name the later refusing route. The existing overview-order/numbered-citation validation and task-owned reconsideration questions remain. File writing is explicit and is not Git acceptance.
+The file writer reads a handoff, authors records/entries/history, mechanically carries surviving anchors and validates the whole output before writing. On the leaf route, `knowledge_writer/leaf_worklist_resolver.py` resolves the leaf worklist on demand (reusing a persisted `knowledge-worklist.json` only when current against live sides and task inputs, with fail-closed `K_B`-only fallback, and recomputing in memory with `persist=False` inside `capture_candidate_side()` without writing `knowledge-worklist.json`, while forwarding pre-parsed models into `write_knowledge`). During a merge it validates against both merge parents, `HEAD` and `MERGE_HEAD`, each converted when the candidate needs it, and the memory-quality check reads the same bases through `knowledge_writer/base_side.py`. A proof may name a JavaScript or TypeScript case by its exact lines when no name reaches it, and a still_rejected reconsideration row may re-point a fired link to where its code now lives; the range is resolved in `knowledge_writer/case_proof.py`, the re-point in `knowledge_writer/repoint.py`, and the command's own raise refusal and its four fixed causes in `knowledge_write_command.py`. A `raise` the command cannot publish is refused whole and names the mounted `knowledge_write` with the absolute contract and hand-off paths. Onboarding rows receive candidate source sets and counted flags, and the writer compares cards against the readable recorded leaf memory base in the candidate's format. An unavailable recorded comparison uses a persisted count for the subject when present, then the operation base. Leaf worklist, trace and live review use the memory base recorded by the leaf contract, with ancestry established against the memory worktree's HEAD or the judged memory commit. Membership/no-family and decision/facet record rows use canonical subject aliases, stable rerun identities and candidate revisions; foreign-owner evidence survives reason-only rewrites without duplication. Family history rows delegate to `knowledge_writer/family_rows.py` using `reached_family` member facts from the persisted worklist: an empty or omitted `examined` list is admitted only when both the worklist item and the produced family record have no members (regardless of status), and a member absent from K_C resolves to its persisted base revision (`>= 1`) so writer admission matches `knowledge_gate`. New row kinds do not authorize unsupported producers. Registry-declared writer reports allow across-run repair and name the later refusing route. The existing overview-order/numbered-citation validation and task-owned reconsideration questions remain. File writing is explicit and is not Git acceptance.
 
 A crossing writer reads the committed code snapshot of the series' code branch. That snapshot records the resolved commit ID that supplies the tree, so a dependent confirmation records the same commit it checked.
 
@@ -187,7 +187,7 @@ Authority remains canonical configuration/task/contract authority, not caller-se
 
 The inherited L74 read boundary covers read tools, dashboard GETs, status, previews and dry runs. It prohibits changes to local branches, HEAD, working-tree files, the real index, task documents and requirement packets. Named permissions are runtime cache files; recorded comparison reports/captured objects/review pins; closeout-preview enclosure worklists/quality reports/judged objects; the call-diagnostic records each completed call writes, namely the daily tool-answer line and detail files and the workspace River event; and explicitly requested configured-upstream freshness fetch effects inside Git state, including fetched objects, remote-tracking refs/reflogs, FETCH_HEAD, followed tags and Git housekeeping. No freshness argument means no fetch. Reading the running-server inventory (`server_info` and a `runtime_install` dry run) also removes the record files of dead server processes under the coordination root's `runtime/servers/`, because the server-record contract makes the next reader remove a dead process's record. Other refs/tags and unrelated directories are outside these permissions. Unrecorded captures use disposable storage; inability to preserve a reader owner's boundary refuses rather than choosing another write location. This is an inherited cross-owner contract, not a newly executed audit of all reads.
 
-Memory-quality checklist readiness is not code certification or a universal acceptance verdict. Diagnostic drift and without-proof rows do not become curator actionability. Governing-overview findings become repair findings only when their kind refuses — an advisory kind, the weakness kind included, is reported by the gate and blocks nothing (`knowledge_gate/gate.py:627-663`, `memory_quality/controller.py:781-802`) — while observations remain separate; the summary stays outside the closed certification-check catalog. Official and leaf comparison provenance cannot be interchanged. Converted commit validation/worklist gating is narrower and more specific than the withdrawn historical universal that ordinary transaction paths automatically run every suite, coherence check or independent review.
+Memory-quality checklist readiness is not code certification or a universal acceptance verdict. Diagnostic drift and without-proof rows do not become curator actionability. Governing-overview findings become repair findings only when their kind refuses — an advisory kind, the weakness kind included, is reported by the gate and blocks nothing (`knowledge_gate/gate.py:686-722`, `memory_quality/controller.py:778-800`) — while observations remain separate; the summary stays outside the closed certification-check catalog. Official and leaf comparison provenance cannot be interchanged. Converted commit validation/worklist gating is narrower and more specific than the withdrawn historical universal that ordinary transaction paths automatically run every suite, coherence check or independent review.
 
 Task authoring publishes canonical truth and invalidates semantic/readiness projections through its owners, without taking permission from activation or queue state. Per-contract activation, exact source synchronization and retained conflict recovery remain distinct from task prose. Structural dispatch keeps its seat transaction and correlation evidence inside admitted owners. Ordinary messaging is replacement-aware; the initial brief is the exact-pinned exception. Failed briefing permits retirement only when the matching generation is positively proved unbriefed; missing, unreadable or contradictory evidence refuses reconciliation. Pause is a stop-only operation; checkpoint is an explicitly chosen unfinished-line publication and does not retire completed seats. PR landing records remote-delivered commits through the shared landing writer and requires reachability; optional memory landing does not waive later carryover/cleanup checks. These inherited boundaries are preserved without claiming new execution evidence for every route.
 
@@ -483,7 +483,9 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/application/review
 - Another owner's origin is kept exactly; its evidence is queued for this owner's history row. [267]
 - Every row of the owner's history file is checked against the candidate. [268]
 - The format switch in the read tool. [269]
+
 - Citation checks report converted references. Citation fixes update converted references and can select a leaf card or card list. Both refuse unconverted memory. [270]
+
 
 
 - The composition binds the base converter and the crossing. [435]
@@ -495,7 +497,9 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/application/review
 
 - The two readings of proofs. [273]
 
-- The evidence parser's two forms and the bare test module. [274]
+
+- The evidence parser's two forms (`TestReference` and `TestFileMention`) and `tests_named_in` live in `handoff_test_names.py` and are re-exported/called by `handoff.py`. [274]
+
 
 - The bare test module is reported `unresolvable`. [275]
 - The package map. [277]
@@ -507,7 +511,9 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/application/review
 - The retained internal published-intent tree/block construction; it is not a published_intent field on the current registered read_ar_files naming response. [285]
 
 
+
 - The sides, refusing mixed formats. [287]
+
 - The cache path shared by the worklist and the gate. [290]
 - The paging package map and the seam for MIK-R01 and MIK-R05. [291]
 - The one declared threshold. [292]
@@ -581,7 +587,9 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/application/review
 
 
 
+
 - The gate over a leaf's exact candidate: probe, tip, memo, recorded evaluation. [363]
+
 
 - Rule 2's invariant and family rows. [365]
 
@@ -602,7 +610,9 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/application/review
 - Retained historical reference account — the mechanism described below is retired/superseded; references and targets are preserved for custody. Current boundary: Current knowledge_write_admission declares repository-bootstrap provenance only; the frozen database writer guard is retired. Historical account: The database writer's front door refuses a frozen or locked database. [376]
 - A seed the tree does not hold is refused. [377]
 - The history file an owner writes, with a reopened leaf's attempt. [378]
+
 - The gate reads the leaf's memory HEAD and keys its memo on it. [380]
+
 
 - An invariant the leaf changed is answered only by its changed row. [381]
 
@@ -826,17 +836,23 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/application/review
 
 - The current module constructs only the review read’s refusal and read-only submission states. `refused(repository_id, refusal_value)` returns a refused result carrying the supplied named refusal and no supplied payload. `submission(stale)` uses the caller’s boolean: `disabled_stale` asks for a new comparison; otherwise `unavailable` says the review is read-only and directs authoring through the existing writer with author/task/authority provenance. Both branches carry the existing proposed-disposition vocabulary. No record collections are composed here. Historical predecessor claim (superseded): **The record renderer, and the one reason it is a module: two compositions render the same records, so one copy is what keeps an unassessed collection reading identically in both.** [517]
 - A delete-only hunk is linked only by a K_B range (and, since MIK-R09, an insertion-only hunk only by a K_C range). Anchor: "def _linked("; "hunk.new_count > 0 and any(hits_new(hunk, span) for span in candidate_spans)" The Anchor caption above records the historical `_linked`/`candidate_spans` spelling. Current enforcement is `linkage._classify_hunk`: the before and after comprehensions require changed lines on their own side (`old_count > 0` with `hits_old`, and `new_count > 0` with `hits_new`). [518]
+
 - The typed quality controller owns sync/start/poll execution and checklist publication without changing verification metadata. [116]
+
 
 
 
 - The controller's recompute. [280]
 - The curator run's dispatch between the history-file gate and today's gate.  Anchor: `onboarding_trace_gate_for_context` [288]
 - The checklist keeps needed onboarding rows out of the unnecessary report. [331]
+
 - The curator publication counts each gate finding once. [367]
+
 - The memory-quality run refuses unconverted memory at both scopes. [379]
 - Canonical task/contract admission derives scoped reader roots; the admitted leaf base is resolved independently for landing observations and is passed by controller and drift adapter; the answer carries bounded cut/add rows without changing validator classification.  Anchor: `task_scoped_mcp_config_for_reader`, `leaf_base_request`, `leaf_base_port`, `_bounded_quality_response` [455]
+
 - **Retained historical source account — superseded by the current route account:** Quality owns a bounded status projection beside its full checklist and readiness controller. [479]
+
 - Candidate blob capture with named failure. [485]
 - Report placement resolves the bound canonical task only when it has exactly one matching leaf enclosure. [490]
 - The quality controller and worktree adapter bind an independent admitted landing base with bounded landing observations; scoped-reader roots separately derive from canonical leaf/enclosure admission. [498]
@@ -857,14 +873,18 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/application/review
 - evaluate_answer computes the named records' currentness and may raise CURRENTNESS_FAILURES; failure_document separately constructs the failure block with unverifiableReason. [284]
 
 
+
 - For a complete paired leaf worklist, the closeout gate checks changed paths with the master landing entry-currentness predicate. It compares the recorded code base directly with the candidate tree. [523]
+
 
 
 - The answer carries record standing independently of code currentness. [540]
 - The bounded writers view retains the report path and selection's counts. [541]
 
 
+
 - The writer validates before finishing and appends raised questions before it writes the knowledge files. [462]
+
 
 - Retained historical reference account — the mechanism described below is retired/superseded; references and targets are preserved for custody. Current boundary: Current knowledge store retains reads/index operations; canonical create_revision is retired. Historical account: The storage operation this seam delegates to. [133]
 - **Historical source-bound reference account, not an operative override:** The summary: preflight, both sides read, classification. [257]
@@ -877,16 +897,26 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/application/review
 - The reply fits bounded rule rows against final delivery metadata and can refit after a late log error. [542]
 
 
+
 - The writer reads and authors the handoff, checks history, renders changes, and validates the resulting candidate before it writes or refuses. [265]
+
+
 - The rule 9 refusal in the quality controller. [271]
+
+
 - The controller's informational input to the checklist. [276]
+
 - Planned history rows and their reference resolution moved to the inherited history-row owner. [302]
 - The inherited row owner authors explicit no-invariant dispositions. [332]
+
 - **Retained historical source account — superseded by the current route account:** The findings over one recomputed worklist. [364]
+
 
 - Complete whole-file dependent version tokens are compared using exact confirmation and selected-tree project versions; unchanged other bytes and prefix identity are preserved, without claiming semantic package ownership for identical dependency tokens. [522]
 
+
 - The write route resolves the caller outside the handoff and supplies the owner-specific stamp. [539]
+
 
 - `knowledge_gate/document_staleness.py` classifies incremental and master-end dependent-document staleness, attributing own-leaf debt, checking post-landing parent repairs, filtering tip-only unverifiable links, and rendering per-kind answers and refusal messages. [543]
 
@@ -900,7 +930,9 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/application/review
 - Step 5 of the run. [300]
 - **Historical source-bound reference account, not an operative override:** The leaf route settles uncovered items and keeps needed rows. [330]
 - The worklist and reviewer share `change_hunks` for text hunks and file-level changes. The worklist uses `non_text_linked` for file-level linkage. [360]
+
 - The leaf worklist accepts exact candidate trees. Direct landing supplies its own explicit sides to the same worklist composition. [368]
+
 - The symmetric linkage. [369]
 - **The pane that reads the partition instead of recomputing it, with every count scoped or reasoned.** [420]
 - **Historical source-bound reference account, not an operative override:** The one observation both the review's inventory and the comparison's expansion read, with the two Git questions it asks. [432]

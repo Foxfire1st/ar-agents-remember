@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "2469bf55427e907a077f0174b86506fd8976a364",
-        "content": "sha256:e998e3ffaea88575e0cf23a24906cb1565ec26d48b32c37e4e9c8e6db956e695",
+        "blob": "cb9547b7c4c1c985c28582f6b74daae06683095d",
+        "content": "sha256:6a46b1390899eb49a793e8f23f10ef65371f47b72da0b4209f31220a6790ab0d",
         "locator": {
           "kind": "file"
         }
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "2469bf55427e907a077f0174b86506fd8976a364",
+        "blob": "cb9547b7c4c1c985c28582f6b74daae06683095d",
         "content": "sha256:a0abc4ead569d8a67d67a8e01a8d07edd5dc33813d24be486be77735cda4a99a",
         "locator": {
           "end": 6163,
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "2469bf55427e907a077f0174b86506fd8976a364",
+        "blob": "cb9547b7c4c1c985c28582f6b74daae06683095d",
         "content": "sha256:86ffd298030ed1ed89b21939e6217dcec9fce742e95fc56ab8222d99068d4014",
         "locator": {
           "end": 5103,
@@ -58,8 +58,8 @@
     },
     {
       "anchor": {
-        "blob": "2469bf55427e907a077f0174b86506fd8976a364",
-        "content": "sha256:e998e3ffaea88575e0cf23a24906cb1565ec26d48b32c37e4e9c8e6db956e695",
+        "blob": "cb9547b7c4c1c985c28582f6b74daae06683095d",
+        "content": "sha256:6a46b1390899eb49a793e8f23f10ef65371f47b72da0b4209f31220a6790ab0d",
         "locator": {
           "kind": "file"
         }
@@ -80,7 +80,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2469bf55427e907a077f0174b86506fd8976a364",
+            "blob": "cb9547b7c4c1c985c28582f6b74daae06683095d",
             "content": "sha256:1556b38430b0b91643d0aca13936052e01cf50233bcb7f447833531577dd9011",
             "locator": {
               "end": 15,
@@ -92,7 +92,7 @@
         },
         {
           "anchor": {
-            "blob": "2469bf55427e907a077f0174b86506fd8976a364",
+            "blob": "cb9547b7c4c1c985c28582f6b74daae06683095d",
             "content": "sha256:e0384fd7a2fb1b964c2b6d2a3453d3456017a6a0751411176817ae3633b28718",
             "locator": {
               "end": 6163,
@@ -105,12 +105,12 @@
       ]
     },
     "11": {
-      "note": "The generated template measurement for `curator-handoff-ingestion.md` records 6,889 words and the current source digest.",
+      "note": "The generated template measurement for `curator-handoff-ingestion.md` records 7,409 words and the current source digest.",
       "targets": [
         {
           "anchor": {
-            "blob": "2469bf55427e907a077f0174b86506fd8976a364",
-            "content": "sha256:23ad49cb57e0865d9303685542438541f8b8e3934ed67448a2ad38e8e4f30301",
+            "blob": "cb9547b7c4c1c985c28582f6b74daae06683095d",
+            "content": "sha256:8c3d14a4266b0ce859fe39e3917e83e718ff8bc54e0d3a73fb10a309adb89176",
             "locator": {
               "end": 6684,
               "kind": "line_range",
@@ -126,8 +126,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2469bf55427e907a077f0174b86506fd8976a364",
-            "content": "sha256:e998e3ffaea88575e0cf23a24906cb1565ec26d48b32c37e4e9c8e6db956e695",
+            "blob": "cb9547b7c4c1c985c28582f6b74daae06683095d",
+            "content": "sha256:6a46b1390899eb49a793e8f23f10ef65371f47b72da0b4209f31220a6790ab0d",
             "locator": {
               "kind": "file"
             }
@@ -141,7 +141,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2469bf55427e907a077f0174b86506fd8976a364",
+            "blob": "cb9547b7c4c1c985c28582f6b74daae06683095d",
             "content": "sha256:0fa98a06714793d2e315c16897aecf4557049bf779d6c6d8a7b0c5a03b4b6a26",
             "locator": {
               "end": 6704,
@@ -158,7 +158,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2469bf55427e907a077f0174b86506fd8976a364",
+            "blob": "cb9547b7c4c1c985c28582f6b74daae06683095d",
             "content": "sha256:5c97589759a835246b0fc68a54782ba30cb81d1caa7f0e4d7e3549d59ee8a0a8",
             "locator": {
               "end": 6177,
@@ -225,12 +225,12 @@
       ]
     },
     "8": {
-      "note": "The generated size record holds the current curation capsule (423 Curator, 722 Manager) and judgment detail (355) measurements.",
+      "note": "The generated size record holds the current curation capsule (439 Curator, 727 Manager) and judgment detail (522) measurements.",
       "targets": [
         {
           "anchor": {
-            "blob": "2469bf55427e907a077f0174b86506fd8976a364",
-            "content": "sha256:84a662c0d2b3b6f51d243cbe57b706aafa265b8cb002e26a9be133536b040adf",
+            "blob": "cb9547b7c4c1c985c28582f6b74daae06683095d",
+            "content": "sha256:5a98e97fc79ab876a24e36fa3c5d8ce7f0efe8feb00929b687ff02daba88eeb5",
             "locator": {
               "end": 6244,
               "kind": "line_range",

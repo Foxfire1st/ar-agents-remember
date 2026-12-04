@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "f1db9013d3b32f0c5f6c9d09a40bb25bd933c580",
-        "content": "sha256:88c4af56bbce4bd02997e8300cce3cc57e8af79a03e728012b9d4bfa4c6a7e27",
+        "blob": "69327959e1091cf00ecec2f5aa2444513174880f",
+        "content": "sha256:d71db1130ed74bb9cc5b0690bedf266a03f627866315ab1391d8686cf9dfba54",
         "locator": {
           "kind": "symbol",
           "name": "collect_dependent_report_only_findings"
@@ -26,8 +26,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f1db9013d3b32f0c5f6c9d09a40bb25bd933c580",
-            "content": "sha256:88c4af56bbce4bd02997e8300cce3cc57e8af79a03e728012b9d4bfa4c6a7e27",
+            "blob": "69327959e1091cf00ecec2f5aa2444513174880f",
+            "content": "sha256:d71db1130ed74bb9cc5b0690bedf266a03f627866315ab1391d8686cf9dfba54",
             "locator": {
               "kind": "symbol",
               "name": "collect_dependent_report_only_findings"

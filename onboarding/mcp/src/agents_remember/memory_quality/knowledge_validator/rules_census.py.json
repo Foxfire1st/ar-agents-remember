@@ -1,41 +1,50 @@
 {
   "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/rules_census.py",
-  "realizes": [],
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "582f7f54c3c7ccd23c51cb207eca20084bb14950",
+        "content": "sha256:74079d54f2ac57a8140063ed0af2afcea3fc051d20e484b72ce0d0135bd9c2d4",
+        "locator": {
+          "kind": "symbol",
+          "name": "_rule_check"
+        }
+      },
+      "id": "RLZ-K9VNMH",
+      "invariant": "INV-E34MWM",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-E34MWM",
+        "leaf": "261204-CUR-L1"
+      },
+      "rationale": "Yields each census rule's findings from context.artifacts.census_findings_by_rule without any module-level _FINDINGS weakref cache.",
+      "role": "enforcement"
+    }
+  ],
   "references": {
     "1": {
-      "note": "One check per validation, cached by context identity with a weak reference.",
+      "note": "Upfront single-pass census evaluation runs once per validation in `_census_findings_by_rule` and stores grouped findings on `context.artifacts.census_findings_by_rule`; no module-level `_FINDINGS` cache exists.",
       "targets": [
         {
           "anchor": {
-            "blob": "45cac0c748878e06d01a7c85d469380570fd96bf",
-            "content": "sha256:0df1a72cb8352eb348781a720584501d3d025cdb06dab6c71e5a7b0615fef152",
+            "blob": "4f8c338bb1fe7a63ad82e0c4a7a196be3b41c11b",
+            "content": "sha256:28b39fa111b25d0babe382230de79b90536afa1d30bbc8780491f997d429ab22",
             "locator": {
               "kind": "symbol",
-              "name": "_FINDINGS"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "45cac0c748878e06d01a7c85d469380570fd96bf",
-            "content": "sha256:a8c938c94461d7af68bb6650b1caa28827b6a67307c3f2dc2b4e7b62ca20b4b4",
-            "locator": {
-              "kind": "symbol",
-              "name": "_findings"
-            }
+              "name": "_census_findings_by_rule"
+            },
+            "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/context_builder.py"
           },
           "kind": "code"
         }
       ]
     },
     "2": {
-      "note": "Each rule yields its own findings.",
+      "note": "`_rule_check` reads `context.artifacts.census_findings_by_rule` (falling back to `check_censuses` when `artifacts is None`) and yields only its own rule's findings.",
       "targets": [
         {
           "anchor": {
-            "blob": "45cac0c748878e06d01a7c85d469380570fd96bf",
-            "content": "sha256:d445053af59db6cd25a7a593279f723d3c8d30a477b15d0315c18727ce08f3f4",
+            "blob": "582f7f54c3c7ccd23c51cb207eca20084bb14950",
+            "content": "sha256:74079d54f2ac57a8140063ed0af2afcea3fc051d20e484b72ce0d0135bd9c2d4",
             "locator": {
               "kind": "symbol",
               "name": "_rule_check"
@@ -50,7 +59,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "45cac0c748878e06d01a7c85d469380570fd96bf",
+            "blob": "582f7f54c3c7ccd23c51cb207eca20084bb14950",
             "content": "sha256:a23beb3b20c893930918fb7cbe72d62c417911a737eca778df69fba75f24804d",
             "locator": {
               "kind": "symbol",
@@ -66,7 +75,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d37eaf26135da54294fadefaa7de3a34990565b1",
+            "blob": "c6b143276a9df82ec0aab45714128eab55efc168",
             "content": "sha256:4d0ea700d17407ae5fa57ad78e5ee70cb24b7ae64007c04be6cc304d1f1516bc",
             "locator": {
               "kind": "symbol",
@@ -79,12 +88,12 @@
       ]
     },
     "5": {
-      "note": "The cache keeps no tree after validation.\n\nAnchor: “test_the_census_rule_cache_keeps_no_tree_after_validation”",
+      "note": "`test_knowledge_census_files.py` verifies that no module-level `_FINDINGS` cache exists on `rules_census` and that census findings come from per-call `ValidationArtifacts`.",
       "targets": [
         {
           "anchor": {
-            "blob": "d37eaf26135da54294fadefaa7de3a34990565b1",
-            "content": "sha256:5a722ee9d9283ca134ba2c24ebef3ba918ecb5e1601595cd0fedaefe8cdfdb9f",
+            "blob": "c6b143276a9df82ec0aab45714128eab55efc168",
+            "content": "sha256:6965563000a576802b7ea6e02896dc6227e10c1c7f01fc23e0f148f299ad231e",
             "locator": {
               "kind": "symbol",
               "name": "test_the_census_rule_cache_keeps_no_tree_after_validation"

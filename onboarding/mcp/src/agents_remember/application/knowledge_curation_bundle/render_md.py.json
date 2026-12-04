@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
+        "blob": "711802a7015d1b557794b9bbd7c60f72a4d6fcac",
         "content": "sha256:2f38b8492dc37b2cc49133e6de43f06085aa63159f5ea7e7c7aacf615ca2d73b",
         "locator": {
           "kind": "symbol",
@@ -21,8 +21,8 @@
     },
     {
       "anchor": {
-        "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
-        "content": "sha256:15057533ccf3a6efbe16ce2027a930c2e51bb7d5e6607d83c1641ac78bbf79a1",
+        "blob": "711802a7015d1b557794b9bbd7c60f72a4d6fcac",
+        "content": "sha256:901748a10207ce71c97a354af1129585f02cdfdbf1628032dbb9c1433626297e",
         "locator": {
           "kind": "symbol",
           "name": "_uncovered_section"
@@ -39,26 +39,44 @@
     },
     {
       "anchor": {
-        "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
-        "content": "sha256:0d41e8add932a5f9c489145fe9aa490afeceb30553cf141dc554bdb6e0f6b68c",
+        "blob": "711802a7015d1b557794b9bbd7c60f72a4d6fcac",
+        "content": "sha256:a764bdfdb50120b29387cb064585676fe76f36ae204aa9b727d6268c8c696ba7",
         "locator": {
           "kind": "symbol",
-          "name": "_render_linked_hunks"
+          "name": "_cap_prose_value"
         }
       },
-      "id": "RLZ-60JGJJ",
+      "id": "RLZ-4RYQMV",
       "invariant": "INV-4JD2MT",
       "origin": {
-        "handoffEntry": "fea-r05-inv-4jd2mt",
-        "leaf": "261130-FEA-L5"
+        "handoffEntry": "CUR-L1-INV-4JD2MT",
+        "leaf": "261204-CUR-L1"
       },
-      "rationale": "Collapses repeated hunkSubjects within one linked item and assigns render-order [Hk] tags strictly on printed fences with truthful back-references.",
+      "rationale": "Truncates over-cap Markdown prose fields and >400 B family guarantees to bounded previews with callable record pointers.",
       "role": "presentation"
     },
     {
       "anchor": {
-        "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
-        "content": "sha256:b2e126f4df36074aa7802fb3d7333e990be88432786b7eb9c4c80f53c113a574",
+        "blob": "711802a7015d1b557794b9bbd7c60f72a4d6fcac",
+        "content": "sha256:65e83887a19924969415dd765492f5c339c26dadd1d7fc81f62baf98de11c733",
+        "locator": {
+          "kind": "symbol",
+          "name": "_inline_invariant_prose"
+        }
+      },
+      "id": "RLZ-6AWJ8D",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-4JD2MT",
+        "leaf": "261204-CUR-L1"
+      },
+      "rationale": "Inlines linked invariant prose with 800 B statement / 600 B field preview caps and callable knowledge_read(view='records') pointers.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "711802a7015d1b557794b9bbd7c60f72a4d6fcac",
+        "content": "sha256:5c0e4590b1b9ef34e15c5703a3622642335ff2bd71fe57a6434fa1df09b17f04",
         "locator": {
           "kind": "symbol",
           "name": "render_curation_bundle_markdown"
@@ -75,44 +93,8 @@
     },
     {
       "anchor": {
-        "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
-        "content": "sha256:6440f26d2fbbe2ce97e74c282e22b15e957ad530ad9f4b98ee5a3c6cc7ef82dd",
-        "locator": {
-          "kind": "symbol",
-          "name": "_backref_line"
-        }
-      },
-      "id": "RLZ-B7XC88",
-      "invariant": "INV-4JD2MT",
-      "origin": {
-        "handoffEntry": "fea-r05-inv-4jd2mt",
-        "leaf": "261130-FEA-L5"
-      },
-      "rationale": "Distinguishes identical-span same-diff back-references from different-span same-changed-lines back-references pointing to JSON context.",
-      "role": "presentation"
-    },
-    {
-      "anchor": {
-        "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
-        "content": "sha256:241b6ff3b5b228c1407520abaf74ff1e256433ed8091944ae6610952ef7f628c",
-        "locator": {
-          "kind": "symbol",
-          "name": "_clamp_markdown_diff"
-        }
-      },
-      "id": "RLZ-JX4CYD",
-      "invariant": "INV-4JD2MT",
-      "origin": {
-        "handoffEntry": "fea-r05-inv-4jd2mt",
-        "leaf": "261130-FEA-L5"
-      },
-      "rationale": "Clamps any printed Markdown diff preview exceeding DEFAULT_MAX_MD_HUNK_BYTES (4096 UTF-8 bytes) on whole-line or UTF-8-safe boundaries with an explicit subject/size marker while leaving JSON unclamped.",
-      "role": "enforcement"
-    },
-    {
-      "anchor": {
-        "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
-        "content": "sha256:1478db1c8e9b12f93e1314c4918cc2fae0e1a8f239444c980096b5964ae2abef",
+        "blob": "711802a7015d1b557794b9bbd7c60f72a4d6fcac",
+        "content": "sha256:ac7107355f3fa3dbcc5384bdf1d8c33ba661a4db5d33b039e0e29829688474e4",
         "locator": {
           "kind": "symbol",
           "name": "_catalog_appendix"
@@ -129,8 +111,8 @@
     },
     {
       "anchor": {
-        "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
-        "content": "sha256:4aaed9c0ac05d19a73959cc45bf290026a7918b28e507e5777dbb3adbcc4879a",
+        "blob": "711802a7015d1b557794b9bbd7c60f72a4d6fcac",
+        "content": "sha256:654b132380fcf625d6154008fc2ef3a9ff7de6b47a0bfa60b2174e794a3d9cb3",
         "locator": {
           "kind": "symbol",
           "name": "_anchor_lines"
@@ -144,19 +126,49 @@
       },
       "rationale": "Keeps actionable anchors expanded while collapsing passive carried/untouched anchors without uniqueMatch/renamedTo onto one summary line.",
       "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "711802a7015d1b557794b9bbd7c60f72a4d6fcac",
+        "content": "sha256:1792153b9186ab83336c038faa1fc82fbe10d95dca3fd3994495ad25ea9f96d1",
+        "locator": {
+          "kind": "symbol",
+          "name": "_oversized_summary_notice"
+        }
+      },
+      "id": "RLZ-ZQEDKD",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-4JD2MT",
+        "leaf": "261204-CUR-L1"
+      },
+      "rationale": "Emits the ## Summary single-read budget notice when even the 1200 B adaptive floor exceeds target_bytes.",
+      "role": "presentation"
     }
   ],
   "references": {
     "1": {
-      "note": "`render_curation_bundle_markdown` composes the header, summary table, grouped sections, and catalog appendix deterministically over `ar-curation-bundle/v1` payloads.",
+      "note": "`render_curation_bundle_markdown` composes the header, summary table (with oversized budget notice when needed), grouped sections, obligations, and catalog appendix deterministically with adaptive formatted-byte targeting.",
       "targets": [
         {
           "anchor": {
-            "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
-            "content": "sha256:b2e126f4df36074aa7802fb3d7333e990be88432786b7eb9c4c80f53c113a574",
+            "blob": "711802a7015d1b557794b9bbd7c60f72a4d6fcac",
+            "content": "sha256:5c0e4590b1b9ef34e15c5703a3622642335ff2bd71fe57a6434fa1df09b17f04",
             "locator": {
               "kind": "symbol",
               "name": "render_curation_bundle_markdown"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "711802a7015d1b557794b9bbd7c60f72a4d6fcac",
+            "content": "sha256:05ed96cf557c5df75034c79087eea88b8d5dc5373a681331ae3af989b08216c9",
+            "locator": {
+              "end": 122,
+              "kind": "line_range",
+              "start": 72
             }
           },
           "kind": "code"
@@ -164,12 +176,12 @@
       ]
     },
     "2": {
-      "note": "`_grouped` and `_unexplained_bucket` route `identicalGroupId` clusters ahead of singleton uncovered items and partition linked items via `_is_pure_unique_match` with a render-order `_PrintedHunkRegistry`.",
+      "note": "`_grouped` and `_unexplained_bucket` route `identicalGroupId` clusters ahead of singleton uncovered items and partition linked items via `_is_pure_unique_match` with a render-order `PrintedHunkRegistry`.",
       "targets": [
         {
           "anchor": {
-            "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
-            "content": "sha256:cfdfd0d26a92125c7fe753ebf36e6030dcefd02f5610597366ab5dadf8439587",
+            "blob": "711802a7015d1b557794b9bbd7c60f72a4d6fcac",
+            "content": "sha256:4eaa13a15e8914d1b42c85b45117769371af80a2fbd250bb5d82cbf80fe11044",
             "locator": {
               "kind": "symbol",
               "name": "_grouped"
@@ -179,7 +191,7 @@
         },
         {
           "anchor": {
-            "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
+            "blob": "711802a7015d1b557794b9bbd7c60f72a4d6fcac",
             "content": "sha256:f03c473805bfda7210798c2052ac00ff77d9a9181848cf259def62da4a757395",
             "locator": {
               "kind": "symbol",
@@ -190,7 +202,7 @@
         },
         {
           "anchor": {
-            "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
+            "blob": "711802a7015d1b557794b9bbd7c60f72a4d6fcac",
             "content": "sha256:2f38b8492dc37b2cc49133e6de43f06085aa63159f5ea7e7c7aacf615ca2d73b",
             "locator": {
               "kind": "symbol",
@@ -202,12 +214,12 @@
       ]
     },
     "3": {
-      "note": "`_clusters` / `_cluster_block` emit one representative diff per identical-change group and `_moved_section` renders compact pure unique-match items without diff fences or `[Hk]` registration.",
+      "note": "`_clusters` and `_cluster_block` emit one representative diff per identical-change group and `_moved_section` renders compact pure unique-match items without diff fences or `[Hk]` registration.",
       "targets": [
         {
           "anchor": {
-            "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
-            "content": "sha256:238f56509e4b91d7e6878e1bb76d8bb4ec1b7200b247b7caafdee7cdc3ba2458",
+            "blob": "711802a7015d1b557794b9bbd7c60f72a4d6fcac",
+            "content": "sha256:fcdf7162970f6755e665d95835c5d4cff12ae8f1bd20d996a5df1fe96a4da70d",
             "locator": {
               "kind": "symbol",
               "name": "_clusters"
@@ -217,8 +229,8 @@
         },
         {
           "anchor": {
-            "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
-            "content": "sha256:dfe397b805bc8ea5a8916ec77f723bd615ebf3433de370c42d3ac195d36e06ef",
+            "blob": "711802a7015d1b557794b9bbd7c60f72a4d6fcac",
+            "content": "sha256:47f926281c26cac49b1014168fd7dbdb62cd3aed9cd34c4eff1fe18598df2a6e",
             "locator": {
               "kind": "symbol",
               "name": "_cluster_block"
@@ -228,8 +240,8 @@
         },
         {
           "anchor": {
-            "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
-            "content": "sha256:d5bea51b0111b001d7dbb73e539e70cb853969d2d7cf56bb7bbb762d735821fc",
+            "blob": "711802a7015d1b557794b9bbd7c60f72a4d6fcac",
+            "content": "sha256:28ac0e6604d6f6d955891c983197a38c942eef54adadf25474a1dafca966822f",
             "locator": {
               "kind": "symbol",
               "name": "_moved_section"
@@ -240,77 +252,12 @@
       ]
     },
     "4": {
-      "note": "`_hunk_block` and `_clamp_markdown_diff` read `hunkSubject` or `subject` and clamp printed diff fences at `DEFAULT_MAX_MD_HUNK_BYTES = 4096` UTF-8 bytes on whole-line or UTF-8-safe boundaries with an explicit subject/size marker.",
+      "note": "`_inline_invariant_prose`, `_cap_prose_value`, and `_format_prose_list` cap verbose invariant prose at `600 B`/`800 B` with callable `knowledge_read(view=\"records\", ...)` pointers and flag whole-file-only items.",
       "targets": [
         {
           "anchor": {
-            "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
-            "content": "sha256:a7426ddcb02bddcf945c41a44692a908a53da4bb167161ed6995b961b8a4b8c5",
-            "locator": {
-              "kind": "symbol",
-              "name": "_hunk_block"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
-            "content": "sha256:241b6ff3b5b228c1407520abaf74ff1e256433ed8091944ae6610952ef7f628c",
-            "locator": {
-              "kind": "symbol",
-              "name": "_clamp_markdown_diff"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
-            "content": "sha256:dbb244f88aa11cbe150c4ae9fe2da0812ab5563f955c7453ec59d9339147a9f2",
-            "locator": {
-              "kind": "symbol",
-              "name": "DEFAULT_MAX_MD_HUNK_BYTES"
-            }
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "5": {
-      "note": "`_uncovered_section` and `_compact_unexplained_section` compact uncovered, `no_invariant`-only, and `deleteOnly` items without diff fences while preserving every `worklistItemId` and `subject`.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
-            "content": "sha256:15057533ccf3a6efbe16ce2027a930c2e51bb7d5e6607d83c1641ac78bbf79a1",
-            "locator": {
-              "kind": "symbol",
-              "name": "_uncovered_section"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
-            "content": "sha256:80f71a4aae25330814d36a70f6acf6827bde375745d407b1d06621b60ae9944e",
-            "locator": {
-              "kind": "symbol",
-              "name": "_compact_unexplained_section"
-            }
-          },
-          "kind": "code"
-        }
-      ]
-    },
-    "6": {
-      "note": "`_inline_invariant_prose`, `_anchor_lines`, `_render_linked_hunks`, `_backref_line`, and `_catalog_appendix` inline invariant prose and family guarantees, emit generic `[<status>]` badges, collapse passive anchors, and deduplicate linked diffs in render order with truthful span wording.",
-      "targets": [
-        {
-          "anchor": {
-            "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
-            "content": "sha256:f6ee6cd3746f86f73571fb3c88e0dded7c622e3223b71307eeecf1b6afdacae9",
+            "blob": "711802a7015d1b557794b9bbd7c60f72a4d6fcac",
+            "content": "sha256:65e83887a19924969415dd765492f5c339c26dadd1d7fc81f62baf98de11c733",
             "locator": {
               "kind": "symbol",
               "name": "_inline_invariant_prose"
@@ -320,8 +267,97 @@
         },
         {
           "anchor": {
-            "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
-            "content": "sha256:4aaed9c0ac05d19a73959cc45bf290026a7918b28e507e5777dbb3adbcc4879a",
+            "blob": "711802a7015d1b557794b9bbd7c60f72a4d6fcac",
+            "content": "sha256:a764bdfdb50120b29387cb064585676fe76f36ae204aa9b727d6268c8c696ba7",
+            "locator": {
+              "kind": "symbol",
+              "name": "_cap_prose_value"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "711802a7015d1b557794b9bbd7c60f72a4d6fcac",
+            "content": "sha256:9ec50f9be6653b7b6c590af01f5da94ffb62518bea6c6d0c481345b77cd6642b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_format_prose_list"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "5": {
+      "note": "`_uncovered_section` and `_compact_unexplained_section` compact uncovered, `no_invariant`-only, and `deleteOnly` items without diff fences while preserving `worklistItemId` and `rowSubject` without raw SHA-256 hash walls.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "711802a7015d1b557794b9bbd7c60f72a4d6fcac",
+            "content": "sha256:901748a10207ce71c97a354af1129585f02cdfdbf1628032dbb9c1433626297e",
+            "locator": {
+              "kind": "symbol",
+              "name": "_uncovered_section"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "711802a7015d1b557794b9bbd7c60f72a4d6fcac",
+            "content": "sha256:336e43eacf235be80e3ec083134d5005652e523ab0df209b6eb9275964679313",
+            "locator": {
+              "kind": "symbol",
+              "name": "_compact_unexplained_section"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "711802a7015d1b557794b9bbd7c60f72a4d6fcac",
+            "content": "sha256:4b1b995e26488079d8e5ecf0935d3e771156e5b8cf5ecea2c0c2e2aeca595063",
+            "locator": {
+              "end": 300,
+              "kind": "line_range",
+              "start": 275
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "711802a7015d1b557794b9bbd7c60f72a4d6fcac",
+            "content": "sha256:66561c7a428b33318d92b44e245f5a6336e303d03748886089e5f0bed45118eb",
+            "locator": {
+              "end": 390,
+              "kind": "line_range",
+              "start": 354
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "6": {
+      "note": "`_inline_invariant_prose`, `_anchor_lines`, `_catalog_appendix`, and `_status_badge` inline invariant prose, cap `>400 B` family guarantees to `240 B` + callable `FAM-` pointer, emit generic `[<status>]` badges, and collapse passive anchors.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "711802a7015d1b557794b9bbd7c60f72a4d6fcac",
+            "content": "sha256:65e83887a19924969415dd765492f5c339c26dadd1d7fc81f62baf98de11c733",
+            "locator": {
+              "kind": "symbol",
+              "name": "_inline_invariant_prose"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "711802a7015d1b557794b9bbd7c60f72a4d6fcac",
+            "content": "sha256:654b132380fcf625d6154008fc2ef3a9ff7de6b47a0bfa60b2174e794a3d9cb3",
             "locator": {
               "kind": "symbol",
               "name": "_anchor_lines"
@@ -331,30 +367,8 @@
         },
         {
           "anchor": {
-            "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
-            "content": "sha256:0d41e8add932a5f9c489145fe9aa490afeceb30553cf141dc554bdb6e0f6b68c",
-            "locator": {
-              "kind": "symbol",
-              "name": "_render_linked_hunks"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
-            "content": "sha256:6440f26d2fbbe2ce97e74c282e22b15e957ad530ad9f4b98ee5a3c6cc7ef82dd",
-            "locator": {
-              "kind": "symbol",
-              "name": "_backref_line"
-            }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
-            "content": "sha256:1478db1c8e9b12f93e1314c4918cc2fae0e1a8f239444c980096b5964ae2abef",
+            "blob": "711802a7015d1b557794b9bbd7c60f72a4d6fcac",
+            "content": "sha256:ac7107355f3fa3dbcc5384bdf1d8c33ba661a4db5d33b039e0e29829688474e4",
             "locator": {
               "kind": "symbol",
               "name": "_catalog_appendix"
@@ -364,7 +378,7 @@
         },
         {
           "anchor": {
-            "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
+            "blob": "711802a7015d1b557794b9bbd7c60f72a4d6fcac",
             "content": "sha256:fc445c064d1ba9a44002e00a8e8a3f1cad8692a667a5c4740e81de1967f00aee",
             "locator": {
               "kind": "symbol",

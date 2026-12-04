@@ -19,7 +19,7 @@ Landing cut/add observations are report-only; use the measurement owner and cano
 
 The runtime style registry now contains only document-shape checks for diff markers, entity-catalog alignment and tables. Its pre-refresh population is entity alignment; its post-refresh population is drift plus those style checks. Legacy Update History, citation range resolution and claim reopening were removed. The public controller refuses unconverted operational input before running the registry; declaration of phase lists does not imply automatic execution by ordinary closeout.
 
-On converted trees the drift slot runs `knowledge.converted`: the knowledge validator with refusing stale-reference findings and separate report-only landing observations. The three surviving document-shape checks run normally; no legacy not-applicable compatibility check remains. A supplied `KnowledgeBasePort` provides the comparison bases (`HEAD` first and, during a merge, `MERGE_HEAD` too) and their named failure. When that port fails, `R24.7-converted-base` refuses and base-dependent `R22.6-anchor-path` refusals are withheld while independently measurable references remain reported. Without a port, the helper attempts converted memory `HEAD` and returns no bases if it is unreadable or unconverted; these are distinct composition contracts, not a universal named-refusal promise.
+On converted trees the drift slot runs `knowledge.converted`: the knowledge validator with refusing stale-reference findings and separate report-only landing observations. `knowledge_validator/shared_parses.py` (`CallParsePool`, strictly per-call with zero cross-call retention) and `knowledge_validator/context_builder.py` (`build_validation_context`, constructing upfront `ValidationArtifacts` and eliminating the former module-global `rules_census._FINDINGS` memo) allow `converted_check.py`, `knowledge_gate/gate.py`, and `application/memory_quality/knowledge_inputs.py::without_proof` to share strict/lenient parses, the working candidate tree, and byte-verified cross-`CodeTree` reference-anchor observations within one quality call while preserving independent gate and converted-check verdicts. The three surviving document-shape checks run normally; no legacy not-applicable compatibility check remains. A supplied `KnowledgeBasePort` provides the comparison bases (`HEAD` first and, during a merge, `MERGE_HEAD` too) and their named failure. When that port fails, `R24.7-converted-base` refuses and base-dependent `R22.6-anchor-path` refusals are withheld while independently measurable references remain reported. Without a port, the helper attempts converted memory `HEAD` and returns no bases if it is unreadable or unconverted; these are distinct composition contracts, not a universal named-refusal promise.
 
 The application controller owns synchronous/start/poll transport and contract-scoped composition. Its completed whole result retains the computed finding populations; `application/memory_quality/answer.py` selects bounded blocking entries in repair, missing-onboarding and stale-index order. The controller computes that answer once and retains its status/recovery fields beside the whole result, keeping delivery sampling separate from full result retention. It revalidates scope before and after checking, binds the comparison-base port, checks candidate stability, and combines quality, missing onboarding, route-index alignment, governing-overview resolution and knowledge-gate findings. The full leaf-scoped run publishes one deterministic enclosure checklist and its structured attestation. Repository-only diagnostics do not establish candidate acceptance.
 
@@ -157,8 +157,12 @@ Custody: the preceding sentence(s) retain their original target blob(s) `6782d18
 - Retained reference account (no fresh execution or acceptance inferred): Memory candidate identity excludes consumer cache availability. [8]
 - Retained reference account (no fresh execution or acceptance inferred): Complete catalog items become deterministic memory-domain rails and a population-bound configuration digest. [15]
 - Core certificate issuance consumes an exact admitted result manifest and earlier-gate prefix and refuses non-green or diagnostic promotion; the interactive complete-catalog projection remains finalization-ineligible. [17]
+
 - Retained reference account (no fresh execution or acceptance inferred): The package's module map and public API. [30]
+
+
 - Retained reference account (no fresh execution or acceptance inferred): The single registry. [31]
+
 - Retained reference account (no fresh execution or acceptance inferred): The commit route's call, with no skip parameter. [32]
 - Retained reference account (no fresh execution or acceptance inferred): The Git adapter the worktree port binds to. [33]
 - Retained reference account (no fresh execution or acceptance inferred): One family's route state over its members' realizations. [35]
@@ -166,12 +170,18 @@ Custody: the preceding sentence(s) retain their original target blob(s) `6782d18
 - Retained reference account (no fresh execution or acceptance inferred): The nine census rules. [38]
 - Retained reference account (no fresh execution or acceptance inferred): The measures in Doc12's order. [39]
 - Retained reference account (no fresh execution or acceptance inferred): The registration with the validator. [40]
+
 - Retained reference account (no fresh execution or acceptance inferred): Stale references are report-only. [41]
+
+
 
 - The converted run's one validator and reference-state check, `knowledge.converted`. [42]
 
 
+
+
 - Retained reference account (no fresh execution or acceptance inferred): The runner's dispatch by format.  Anchor: `_converted_check` [43]
+
 
 - Retained reference account (no fresh execution or acceptance inferred): The commit route's optional base converter. [44]
 - Retained reference account (no fresh execution or acceptance inferred): The escaping rule on the validator's grammar. [45]
@@ -189,7 +199,9 @@ Custody: the preceding sentence(s) retain their original target blob(s) `6782d18
 - Retained reference account (no fresh execution or acceptance inferred): Moves followed from both sides by unique option text. [63]
 - Retained reference account (no fresh execution or acceptance inferred): The refusing guard, registered on import. [64]
 - Retained reference account (no fresh execution or acceptance inferred): A reconsideration item's facts. [65]
+
 - Retained reference account (no fresh execution or acceptance inferred): The files the re-anchor check reads. [66]
+
 - Retained reference account (no fresh execution or acceptance inferred): The registering import. [68]
 - Retained reference account (no fresh execution or acceptance inferred): The leaf-publication route of the adapter. [69]
 - Retained reference account (no fresh execution or acceptance inferred): The section's lead: the gate counts each open item. [70]
@@ -198,46 +210,70 @@ Custody: the preceding sentence(s) retain their original target blob(s) `6782d18
 
 - The converted check's bases: HEAD first and, during a merge, MERGE_HEAD too, each kept only when converted. [73]
 
+
 - The re-recording scoped to one sidecar. [74]
 
 
+
+
 - Retained reference account (no fresh execution or acceptance inferred): A history file closed in a base or a frozen commit is left out of the re-anchor check. [75]
+
 - Retained reference account (no fresh execution or acceptance inferred): A later row of another disposition that would replace the leaf's changed row is found. [76]
 - Retained reference account (no fresh execution or acceptance inferred): The drift item of a converted tree is the converted check's result. [77]
 - Adoption-only card discovery scans sorted onboarding Markdown, including dot-directory cards. It skips I/O read errors. Invalid UTF-8 raises a decoding error. [78]
 
+
 - Mechanical refresh skips sidecars refused by citation authoring before refresh/write. [79]
 
 
+
+
 - One registry includes the working-tree overview rules; applicable commit calls refuse failing reports without a subset parameter. [82]
+
+
 - Purpose heading, leaf/date heading and trailing citation rules refuse at leaf publication, with standalone-conversion exemptions. Their implementation is tracked in the frozen code tree. [83]
+
 - Governing resolution requires a metadata field, tests field/body independently, and observes missing body links. [85]
 - Retained reference account (no fresh execution or acceptance inferred): The shared drift model declares the vocabulary used by drift-check wire responses. [5]
 - Decision governs is a refusing rule. [58]
 - Converted summary names measured counts and unreadable sidecars; report/snapshot writes are conditional. [86]
 
+
 - The retained `check_references` helper reports mechanical currentness. Full converted quality and publication separately refuse stale reference anchors through R198. Scoped fixing excludes refused sidecars before refresh/write, after parsing. [87]
+
 
 
 - Family judgments newly published or edited require authored effect and their actual revision; exact historical rows are exempt. [88]
 - An explicit certificate requires a green certifying result bound to its admitted plan; core finalization authority requires exact green Gates 1–5 and current memory inputs. Readiness alone supplies no certificate. [92]
+
 - Overview-order rules activate at leaf publication, not conversion or ordinary adoption/census/writer validation. [94]
+
 - Named registry policy rather than unconditional report-only flags. [34]
 - Family writer deferral and named reporting boundaries. [36]
 - Admission findings use route and actual carried-state policy. [55]
+
 - Migration completeness covers candidate onboarding and census routes. [95]
+
 - Membership, record and onboarding fact rendering. [96]
 - Converted snapshot identity uses all stale findings rather than the sampled packet and is withheld for unreadable sidecars; legacy snapshots hash their complete actionable rows, independently of snapshot time. [97]
 
+
 - report-only landing measurement with separate read-summary scope [80]
+
 
 - The per-check reader bounds file reads, preserves citation verification and reports skipped sources. [98]
 
+
 - Named converted-base refusal depends on the supplied port; no-port HEAD reads can yield no bases; reported base failure withholds anchor-path refusals.  Anchor: `_comparison_bases` `converted_knowledge_check` [81]
+
+
 
 - Retained reference account (no fresh execution or acceptance inferred): The MCP application entry point builds drift context, including temporary leaf-base provenance, and calls the package runner.  Anchor: `run_memory_quality_request` `_execute_memory_quality` [1]
 
+
+
 - The memory registrar exposes `memory_quality_check` to agents and routes it to the start, poll or whole-run payload. Anchor: `memory_quality_check_payload` [2]
+
 
 - Retained reference account (no fresh execution or acceptance inferred): The application surface projects readiness with no affected-closure plan. [16]
 - Interactive catalog projection supplies no affected-closure plan and does not claim certification eligibility. [89]

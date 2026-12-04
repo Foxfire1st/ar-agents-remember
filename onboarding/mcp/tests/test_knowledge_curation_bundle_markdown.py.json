@@ -3,8 +3,8 @@
   "proves": [
     {
       "anchor": {
-        "blob": "1370d06356fb3ffba72886e010a6573058fea834",
-        "content": "sha256:a943d632307b8ee6737212db613941f39bbc9ff47e51c3538e46468b2d13fa7e",
+        "blob": "86d56bc1da4770d163a5d743937b513370399555",
+        "content": "sha256:7d27b3eda9bb6ed3d5fbecac03685670b1ef4002553e59fd15b962951fba90c2",
         "locator": {
           "kind": "symbol",
           "name": "test_unexplained_sections_identifier_completeness_and_markdown_clamping"
@@ -20,8 +20,8 @@
     },
     {
       "anchor": {
-        "blob": "1370d06356fb3ffba72886e010a6573058fea834",
-        "content": "sha256:fa82b03f2244afd9cf738f27e71e88ad09d43ee035b29183c1cf5f7471cb87d8",
+        "blob": "86d56bc1da4770d163a5d743937b513370399555",
+        "content": "sha256:ca8cb318deb434bb61974ce0a8d82252ef172a2d3a05844ee6a053a0a166cff1",
         "locator": {
           "kind": "symbol",
           "name": "test_pure_unique_match_classification_and_compact_moved_section"
@@ -37,8 +37,8 @@
     },
     {
       "anchor": {
-        "blob": "1370d06356fb3ffba72886e010a6573058fea834",
-        "content": "sha256:46a9e5af665c21a62a989f2995bb30a5be9dd77aa682d111260e57eda1eb31e6",
+        "blob": "86d56bc1da4770d163a5d743937b513370399555",
+        "content": "sha256:be497e893d6b7ff9a3366b3f9a373ebfa11ebecb559e7953288979f01bd232f1",
         "locator": {
           "kind": "symbol",
           "name": "test_markdown_supports_generic_status_badges_legacy_bundles_and_incomplete_state"
@@ -54,8 +54,8 @@
     },
     {
       "anchor": {
-        "blob": "1370d06356fb3ffba72886e010a6573058fea834",
-        "content": "sha256:032117bd26d26ad3aad8731cb48ccc844a49d4185268cfcd398a77505716d146",
+        "blob": "86d56bc1da4770d163a5d743937b513370399555",
+        "content": "sha256:a5489c3767ccf74ddf4137bec14e77bcafa96db227f0b0f3f6255fa8cdb83e70",
         "locator": {
           "kind": "symbol",
           "name": "test_render_order_hunk_dedup_span_wording_and_passive_anchor_collapse"
@@ -77,23 +77,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1370d06356fb3ffba72886e010a6573058fea834",
-            "content": "sha256:46a9e5af665c21a62a989f2995bb30a5be9dd77aa682d111260e57eda1eb31e6",
+            "blob": "86d56bc1da4770d163a5d743937b513370399555",
+            "content": "sha256:be497e893d6b7ff9a3366b3f9a373ebfa11ebecb559e7953288979f01bd232f1",
             "locator": {
               "kind": "symbol",
               "name": "test_markdown_supports_generic_status_badges_legacy_bundles_and_incomplete_state"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "1370d06356fb3ffba72886e010a6573058fea834",
-            "content": "sha256:e9bf8c06d48362942e41138703b51e2d857b33ed5b697b5d20dc9ddd3533f9f1",
-            "locator": {
-              "end": 127,
-              "kind": "line_range",
-              "start": 32
             }
           },
           "kind": "test"
@@ -105,23 +93,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1370d06356fb3ffba72886e010a6573058fea834",
-            "content": "sha256:fa82b03f2244afd9cf738f27e71e88ad09d43ee035b29183c1cf5f7471cb87d8",
+            "blob": "86d56bc1da4770d163a5d743937b513370399555",
+            "content": "sha256:ca8cb318deb434bb61974ce0a8d82252ef172a2d3a05844ee6a053a0a166cff1",
             "locator": {
               "kind": "symbol",
               "name": "test_pure_unique_match_classification_and_compact_moved_section"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "1370d06356fb3ffba72886e010a6573058fea834",
-            "content": "sha256:6fec29a403d186e3a2aa4bdfd332fa9aef760f05db2ad69c0c3e0b8b91adb99d",
-            "locator": {
-              "end": 273,
-              "kind": "line_range",
-              "start": 130
             }
           },
           "kind": "test"
@@ -133,23 +109,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1370d06356fb3ffba72886e010a6573058fea834",
-            "content": "sha256:032117bd26d26ad3aad8731cb48ccc844a49d4185268cfcd398a77505716d146",
+            "blob": "86d56bc1da4770d163a5d743937b513370399555",
+            "content": "sha256:a5489c3767ccf74ddf4137bec14e77bcafa96db227f0b0f3f6255fa8cdb83e70",
             "locator": {
               "kind": "symbol",
               "name": "test_render_order_hunk_dedup_span_wording_and_passive_anchor_collapse"
-            }
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "1370d06356fb3ffba72886e010a6573058fea834",
-            "content": "sha256:a987fb1d8f7ba5a9ad0136a5e96116db507aa5318d14933599ffa4c189964bfb",
-            "locator": {
-              "end": 384,
-              "kind": "line_range",
-              "start": 276
             }
           },
           "kind": "test"
@@ -157,12 +121,12 @@
       ]
     },
     "4": {
-      "note": "Verifies uncovered tables, compact `no_invariant`/delete-only/cluster sections, retained remaining diffs, UTF-8-safe 4 KiB clamping, and 100% `worklistItemId`/`hunkSubject` preservation.",
+      "note": "Verifies uncovered tables, compact `no_invariant`/delete-only/cluster sections, retained remaining diffs, UTF-8-safe 4 KiB clamping, preservation of writer-actionable IDs (linked `worklistItemId` and covered `rowSubject` `hunk:<worklistItemId>`) in Markdown, and stripping of raw `hunkSubject` hashes and cluster `worklistItemIds`/`subjects` from Markdown.",
       "targets": [
         {
           "anchor": {
-            "blob": "1370d06356fb3ffba72886e010a6573058fea834",
-            "content": "sha256:a943d632307b8ee6737212db613941f39bbc9ff47e51c3538e46468b2d13fa7e",
+            "blob": "86d56bc1da4770d163a5d743937b513370399555",
+            "content": "sha256:7d27b3eda9bb6ed3d5fbecac03685670b1ef4002553e59fd15b962951fba90c2",
             "locator": {
               "kind": "symbol",
               "name": "test_unexplained_sections_identifier_completeness_and_markdown_clamping"

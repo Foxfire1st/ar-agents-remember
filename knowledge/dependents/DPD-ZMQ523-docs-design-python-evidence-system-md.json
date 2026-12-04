@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "5391f9b7919d310ac72fba1eba397f48f28600eb",
-    "commit": "7d7c27e1f8d01a77d990fccc828acdcd566d4247",
+    "codeTree": "c27ebe074b794ab3899515045c38faa7ff5e3931",
+    "commit": "95bc4d0b3fba51b0896a45520f86e286228fc3df",
     "role": "curator",
-    "statement": "Re-read docs/design/python-evidence-system.md at the L12+L25 final candidate (code 5391f9b7 on 7d7c27e1): its lifecycle-catalog fields, canonical form, validation and consumer rules still hold; the catalog content changed with L12 (mcp/tests/evidence-lifecycle.toml) and the document states no counts.",
-    "task": "261125-DEP-L25",
+    "statement": "Confirmed docs/design/python-evidence-system.md at candidate tree c27ebe074b79: additive registration of 7 new test modules in test-evidence-lanes.toml and evidence-lifecycle.toml preserves all evidence-system design contracts.",
+    "task": "261204-CUR-L1",
     "uncommitted": true
   },
   "document": "docs/design/python-evidence-system.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 43,
+  "revision": 44,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -66,12 +66,12 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "9653353996cdf2d1066dc63eb796656a2a33c54e",
+      "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
     {
-      "blob": "c04486da6fc6c27a1cbbf68dc248d76ad5e1787c",
+      "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
       "kind": "file",
       "path": "mcp/tests/evidence-lifecycle.toml"
     },
@@ -105,5 +105,16 @@
       "kind": "file",
       "path": "mcp/test_support/agents_remember_test_support/testing/lane_manifest.py"
     }
-  ]
+  ],
+  "writer": {
+    "at": "2026-12-04T14:38:07+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261204-CUR-L1",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "12041356-0003-4000-8000-261204000003",
+    "task": "261204-CUR"
+  }
 }

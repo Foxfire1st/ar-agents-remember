@@ -84,12 +84,16 @@ No configured live documentation source was available for this pass.
 - The module docstring: the grammar, re-authoring by number, sidecar creation, and the refusals, two touching tables among them. [1]
 
 
+
 - The entry: author in memory first, then write the cards that passed. [2]
+
 - One card: its tables removed, its rows authored, a leftover line refused, unused references removed for the named card. [3]
 - A re-authoring is refused while another evidence line still cites its number. [5]
 - The sidecar a card without one gets. [6]
 
-- Converted citation fixing authors the references of the selected card. A document list applies that operation to each named card, and a call naming no document authors every converted card of the selected memory tree. [7]
+
+- Converted citation fixing authors the references of the selected card via `converted_citation_fix` (delegated from `_converted_citation_fix`). A document list applies that operation to each named card, and a call naming no document authors every converted card of the selected memory tree. [7]
+
 
 
 - Bulk enumeration visits Markdown under onboarding, including dot directories, and applies the shared predicate to memory-root-relative paths. An explicitly named Markdown card follows its own selection path. [11]

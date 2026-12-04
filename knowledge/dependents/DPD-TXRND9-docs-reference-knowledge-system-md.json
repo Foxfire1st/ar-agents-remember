@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "ffc2ac51c399a3a472ad61d17408e31383da7148",
-    "commit": "b8c568711b892fb5627c486afe42362cb680589c",
+    "codeTree": "c27ebe074b794ab3899515045c38faa7ff5e3931",
+    "commit": "95bc4d0b3fba51b0896a45520f86e286228fc3df",
     "role": "curator",
-    "statement": "Updated docs/reference/knowledge-system.md at candidate tree ffc2ac51 to clarify candidate-first catalog prose and lifecycle status on the lossless curation_bundle JSON alongside the compact self-contained Markdown reading companion retaining every worklistItemId and hunkSubject (check-public-docs: 54 documents, 0 findings).",
-    "task": "261130-FEA-L5",
+    "statement": "Confirmed docs/reference/knowledge-system.md at candidate tree c27ebe074b79: L441-447 accurately document curation_bundle recordPath, the separate zero-SQLite obligations projection (non-invariant worklist kinds, R198.1 stale anchors, deferrals, B..C-touched stale dependents), and compact companion Markdown with writer-actionable IDs (scripts/check-public-docs.py: 54 documents, 0 findings).",
+    "task": "261204-CUR-L1",
     "uncommitted": true
   },
   "document": "docs/reference/knowledge-system.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 26,
+  "revision": 27,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -26,7 +26,7 @@
       "path": "mcp/src/agents_remember/models/knowledge_files/records.py"
     },
     {
-      "blob": "01afa70c008ae34ebf1f81b0ffab4bb47952036b",
+      "blob": "6b037549ad0e37bf1c7eb6255fbe0d616a7099c1",
       "kind": "file",
       "path": "mcp/src/agents_remember/models/knowledge_files/history.py"
     },
@@ -53,22 +53,22 @@
       "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/rules_decisions.py"
     },
     {
-      "blob": "580402ce29576bd8bb6d7ab25bf09159c0512eb9",
+      "blob": "0bd0d6d33936331c10113b5b70a0316631637054",
       "kind": "file",
       "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/rules_admission.py"
     },
     {
-      "blob": "a3d1a4d8f96d65c2bf11589bb3fbd27db85d3909",
+      "blob": "b84c71d9e92e74c916d4509e07f6e7f9608a5c7a",
       "kind": "file",
       "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/rules_link_targets.py"
     },
     {
-      "blob": "9d0fd44f3dd129ddde8d51e1df229c8c44f0e57a",
+      "blob": "8a169ed5c4fe039c399ff36710577c42c1e832b8",
       "kind": "file",
       "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/rules_routes.py"
     },
     {
-      "blob": "5e3860fed52b7587de85e52671aaab2d6765ce8c",
+      "blob": "7ebf982caeadfbcdf89e876bb5c8ac6b1103e86b",
       "kind": "file",
       "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/rules_overviews.py"
     },
@@ -112,7 +112,7 @@
       "path": "mcp/src/agents_remember/application/knowledge_gate/predicates.py"
     },
     {
-      "blob": "08afb1ec4367946d30db1fd66bc3f5412e75e5d8",
+      "blob": "cdb62f2fa2af3cd915c48d34108d0a57b6d1bb98",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_gate/landing.py"
     },
@@ -128,7 +128,7 @@
     },
     {
       "anchor": {
-        "blob": "816e7969be98ba9bc751e28528ce8ce99cb48a00",
+        "blob": "4dfee5759c941babada0802c43e18614e706f32a",
         "content": "sha256:2ec8f3f4402f70629ceaa69f1c75b3d6d19beac1cb187289d850ab77a39851e3",
         "locator": {
           "kind": "symbol",
@@ -187,7 +187,7 @@
       "kind": "anchor"
     },
     {
-      "blob": "902b5496cac9635da19c498cabd8036b1ab9efe9",
+      "blob": "a45fb69b397b5447dfca9d053c692caa0171c70f",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_writer/handoff.py"
     },
@@ -227,7 +227,7 @@
       "path": "mcp/src/agents_remember/application/knowledge_write_command.py"
     },
     {
-      "blob": "e96a62d1b4bf82f69de846091aa53d2edc8974bd",
+      "blob": "868c6c6c157e1a9ea249766adb0cf5a917137fad",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_writer/writer.py"
     },
@@ -237,7 +237,7 @@
       "path": "dashboard/src/panels/review/MeaningEffects.tsx"
     },
     {
-      "blob": "244b1e06ca7a6bf7b8e6ba91d37fe1fff6d48b17",
+      "blob": "453ac8851a1f8d0c00049259553b1147d766bb18",
       "kind": "file",
       "path": "skills/l-01-agent-lifecycles/templates/curator-handoff-ingestion.md"
     },
@@ -276,7 +276,6 @@
         },
         "path": "mcp/src/agents_remember/memory/knowledge_index/cache.py"
       },
-      "heading": "Derived index and reads",
       "kind": "anchor"
     },
     {
@@ -289,11 +288,10 @@
         },
         "path": "mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence_binding.py"
       },
-      "heading": "Worklist, validator and gate",
       "kind": "anchor"
     },
     {
-      "blob": "ebd9c7653054484424f0e2c8051ea300693daf93",
+      "blob": "b5f882f427589a9707167241ff2a15d56b7ce205",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_worklist/leaf.py"
     },
@@ -433,35 +431,35 @@
       "kind": "anchor"
     },
     {
-      "blob": "d0c61ddd9fb9fb8e36e3adba18c60d261e5a48fe",
+      "blob": "72604c756200474cfd8736b0ca9bc9fd0c848971",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/view.py"
     },
     {
-      "blob": "3a2b1906f327d96434b20f6dcb13a485f45068c2",
+      "blob": "abd56ff1b0bbd5429ef9f78d1d5c32451a4d3a27",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/knowledge_worklist.py"
     },
     {
-      "blob": "995647ce5b4f20c0d89a6012bf205094748524ef",
+      "blob": "f1edde6a88e56724e7d6d45da2957e0872ebcc4b",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/builder.py"
     },
     {
-      "blob": "8f359c4092a94d1dd7f2d24e44d5aff8b2acd4fb",
+      "blob": "711802a7015d1b557794b9bbd7c60f72a4d6fcac",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/render_md.py"
     }
   ],
   "writer": {
-    "at": "2026-12-02T23:17:22+01:00",
+    "at": "2026-12-04T14:38:07+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261130-FEA-L5",
+    "leaf": "261204-CUR-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "c5e91a40-2f8d-4b73-8a61-3c9e5d204b17",
-    "task": "261130-FEA"
+    "seat": "12041356-0003-4000-8000-261204000003",
+    "task": "261204-CUR"
   }
 }

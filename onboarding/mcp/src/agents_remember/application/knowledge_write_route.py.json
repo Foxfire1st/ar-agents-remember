@@ -3,12 +3,30 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "f655ea6d341c11ff86687575b61d784c4dc6f362",
+        "blob": "e67958b20daedd710517f65fbc05b7fd73927f9b",
+        "content": "sha256:90697ae8cc134437ffa87e2c250d3054797675cebf67b6b1d6d6b0c0a0eefd7c",
+        "locator": {
+          "kind": "symbol",
+          "name": "leaf_write_report"
+        }
+      },
+      "id": "RLZ-5S6P2C",
+      "invariant": "INV-RGAKK1",
+      "origin": {
+        "handoffEntry": "CUR-L1-WORKLIST-RESOLVER",
+        "leaf": "261204-CUR-L1"
+      },
+      "rationale": "Calls resolve_leaf_worklist on leaf knowledge_write/knowledge-ingest runs, skips index_before_write only on dry-run, never persists worklists, and forwards captured code and preparsed_models.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "e67958b20daedd710517f65fbc05b7fd73927f9b",
         "content": "sha256:b4991ae5adb1ab25b1739551b453e6efcd9c1d410e5472b4a18fdf68b3c667d1",
         "locator": {
-          "end": 543,
+          "end": 576,
           "kind": "line_range",
-          "start": 516
+          "start": 549
         }
       },
       "id": "RLZ-696Y32",
@@ -22,7 +40,7 @@
     },
     {
       "anchor": {
-        "blob": "f655ea6d341c11ff86687575b61d784c4dc6f362",
+        "blob": "e67958b20daedd710517f65fbc05b7fd73927f9b",
         "content": "sha256:4d7d5d6899c727c333834e06537101c53d062c95287760df1f0db2de48725f97",
         "locator": {
           "kind": "symbol",
@@ -40,7 +58,7 @@
     },
     {
       "anchor": {
-        "blob": "f655ea6d341c11ff86687575b61d784c4dc6f362",
+        "blob": "e67958b20daedd710517f65fbc05b7fd73927f9b",
         "content": "sha256:2105ef345d9479c31408dee38a5ba1f1a03b627d81fdd3e6e7e8a00228bd4682",
         "locator": {
           "kind": "symbol",
@@ -58,7 +76,7 @@
     },
     {
       "anchor": {
-        "blob": "f655ea6d341c11ff86687575b61d784c4dc6f362",
+        "blob": "e67958b20daedd710517f65fbc05b7fd73927f9b",
         "content": "sha256:8acaf257337c68f74fb264fa9559d059455226ff859e264478413f15bb186012",
         "locator": {
           "kind": "symbol",
@@ -76,7 +94,7 @@
     },
     {
       "anchor": {
-        "blob": "f655ea6d341c11ff86687575b61d784c4dc6f362",
+        "blob": "e67958b20daedd710517f65fbc05b7fd73927f9b",
         "content": "sha256:ee024c46e11dd69a99ae879a6178508692907da75e6bea6bc285903adf52d5b2",
         "locator": {
           "kind": "symbol",
@@ -94,8 +112,8 @@
     },
     {
       "anchor": {
-        "blob": "f655ea6d341c11ff86687575b61d784c4dc6f362",
-        "content": "sha256:5dc069776be3d234a5ba07458fcda83e9ddbb5da52db74734d52ca0fc89bbdb3",
+        "blob": "e67958b20daedd710517f65fbc05b7fd73927f9b",
+        "content": "sha256:90697ae8cc134437ffa87e2c250d3054797675cebf67b6b1d6d6b0c0a0eefd7c",
         "locator": {
           "kind": "symbol",
           "name": "leaf_write_report"
@@ -112,7 +130,7 @@
     },
     {
       "anchor": {
-        "blob": "f655ea6d341c11ff86687575b61d784c4dc6f362",
+        "blob": "e67958b20daedd710517f65fbc05b7fd73927f9b",
         "content": "sha256:f2d33b0a8d65e2b5cb81516998f3280a3eb04dfa627971261b56bd36633d0f8f",
         "locator": {
           "kind": "symbol",
@@ -130,7 +148,7 @@
     },
     {
       "anchor": {
-        "blob": "f655ea6d341c11ff86687575b61d784c4dc6f362",
+        "blob": "e67958b20daedd710517f65fbc05b7fd73927f9b",
         "content": "sha256:4d7d5d6899c727c333834e06537101c53d062c95287760df1f0db2de48725f97",
         "locator": {
           "kind": "symbol",
@@ -145,6 +163,24 @@
       },
       "rationale": "The crossing route supplies a stamp resolved from its bound caller and coordination root.",
       "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "e67958b20daedd710517f65fbc05b7fd73927f9b",
+        "content": "sha256:4234caf7484658b3225c5d354f90e422ab19ed7444d7a911122c100f5ef5b114",
+        "locator": {
+          "kind": "symbol",
+          "name": "_preparsed_models_from_side"
+        }
+      },
+      "id": "RLZ-W7XR8S",
+      "invariant": "INV-RGAKK1",
+      "origin": {
+        "handoffEntry": "CUR-L1-WORKLIST-RESOLVER",
+        "leaf": "261204-CUR-L1"
+      },
+      "rationale": "Builds byte-keyed preparsed_models from the resolved candidate KnowledgeSide so write_knowledge avoids redundant JSON parsing while preserving canonical-format checks.",
+      "role": "support"
     }
   ],
   "references": {
@@ -153,7 +189,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f655ea6d341c11ff86687575b61d784c4dc6f362",
+            "blob": "e67958b20daedd710517f65fbc05b7fd73927f9b",
             "content": "sha256:2105ef345d9479c31408dee38a5ba1f1a03b627d81fdd3e6e7e8a00228bd4682",
             "locator": {
               "kind": "symbol",
@@ -169,7 +205,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f655ea6d341c11ff86687575b61d784c4dc6f362",
+            "blob": "e67958b20daedd710517f65fbc05b7fd73927f9b",
             "content": "sha256:8acaf257337c68f74fb264fa9559d059455226ff859e264478413f15bb186012",
             "locator": {
               "kind": "symbol",
@@ -185,7 +221,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f655ea6d341c11ff86687575b61d784c4dc6f362",
+            "blob": "e67958b20daedd710517f65fbc05b7fd73927f9b",
             "content": "sha256:4d7d5d6899c727c333834e06537101c53d062c95287760df1f0db2de48725f97",
             "locator": {
               "kind": "symbol",
@@ -201,7 +237,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f655ea6d341c11ff86687575b61d784c4dc6f362",
+            "blob": "e67958b20daedd710517f65fbc05b7fd73927f9b",
             "content": "sha256:b4991ae5adb1ab25b1739551b453e6efcd9c1d410e5472b4a18fdf68b3c667d1",
             "locator": {
               "kind": "symbol",
@@ -217,7 +253,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f655ea6d341c11ff86687575b61d784c4dc6f362",
+            "blob": "e67958b20daedd710517f65fbc05b7fd73927f9b",
             "content": "sha256:527288166ed1c5020d1ad088f369897f85d2525d2bb51e1d1b7e09d7e703ab81",
             "locator": {
               "kind": "symbol",
@@ -233,7 +269,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f655ea6d341c11ff86687575b61d784c4dc6f362",
+            "blob": "e67958b20daedd710517f65fbc05b7fd73927f9b",
             "content": "sha256:ae24b893172283fbc98e8fd3f76b9c9387a5d6f7c85b71a7f8cf3aa8e6ba3389",
             "locator": {
               "kind": "symbol",
@@ -249,8 +285,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f655ea6d341c11ff86687575b61d784c4dc6f362",
-            "content": "sha256:5dc069776be3d234a5ba07458fcda83e9ddbb5da52db74734d52ca0fc89bbdb3",
+            "blob": "e67958b20daedd710517f65fbc05b7fd73927f9b",
+            "content": "sha256:90697ae8cc134437ffa87e2c250d3054797675cebf67b6b1d6d6b0c0a0eefd7c",
             "locator": {
               "kind": "symbol",
               "name": "leaf_write_report"

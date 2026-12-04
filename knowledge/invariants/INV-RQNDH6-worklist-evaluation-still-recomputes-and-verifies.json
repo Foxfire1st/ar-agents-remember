@@ -5,13 +5,15 @@
     ],
     "justification": "Publication of a freshly recomputed leaf knowledge worklist. Losing this boundary would fabricate currentness, attribute another owner's work, hide an external change, or repeat an unsafe host/landing action rather than exposing the actual observation."
   },
-  "applicability": "Publication of a freshly recomputed leaf knowledge worklist.",
+  "applicability": "Recomputation, canonical persistence, and in-memory resolution of leaf knowledge worklists.",
   "conditions": [
-    "Byte-identical existing UTF-8 text is retained.",
-    "Missing, unreadable or different bytes are atomically replaced."
+    "Byte-identical existing UTF-8 text is retained when persist=True.",
+    "Missing, unreadable, or different bytes are atomically replaced by persist_worklist on canonical persistence routes (memory_quality_check and CLI knowledge-worklist).",
+    "persist=False never creates or modifies <enclosure>/knowledge-worklist.json.",
+    "Optional per-call capture_candidate_side() captures the parsed K_C KnowledgeSide strictly inside one call via ContextVar and resets on exit."
   ],
   "exclusions": [
-    "This does not skip evaluation/currentness or turn an old worklist into an accepted verdict."
+    "This does not skip evaluation/currentness or turn a stale persisted worklist into an accepted verdict."
   ],
   "id": "INV-RQNDH6",
   "origin": {
@@ -25,27 +27,20 @@
     "leaf": "260928-MIK-L81",
     "task": "260928-MIK"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "Worklist evaluation still recomputes and verifies currentness, while publication keeps an identical text file and atomically replaces missing, unreadable or different bytes.",
+  "statement": "Worklist evaluation still recomputes and verifies currentness; canonical persistence (memory_quality_check and agents-remember knowledge-worklist) keeps a byte-identical UTF-8 file and atomically replaces missing, unreadable, or different bytes via persist_worklist, while leaf_worklist(..., persist=False) supports strictly in-memory-only resolution (used by knowledge_write and knowledge-ingest) without writing <enclosure>/knowledge-worklist.json.",
   "supersedes": [],
+  "title": "Canonical worklist persistence stays atomic while writer resolves in memory",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "260928-MIK-L81",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "260928-MIK",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-12-04T14:38:07+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261204-CUR-L1",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "12041356-0003-4000-8000-261204000003",
+    "task": "261204-CUR"
   }
 }

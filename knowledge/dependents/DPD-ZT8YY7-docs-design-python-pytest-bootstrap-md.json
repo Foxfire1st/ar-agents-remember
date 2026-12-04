@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "4df4d1089db984855b5545424079443788e54969",
-    "commit": "9d465fb438736deb20ca50a35be3fec482755025",
+    "codeTree": "c27ebe074b794ab3899515045c38faa7ff5e3931",
+    "commit": "95bc4d0b3fba51b0896a45520f86e286228fc3df",
     "role": "curator",
-    "statement": "docs/design/python-pytest-bootstrap.md holds unchanged at candidate tree 4df4d108: test-evidence-lanes.toml only adds test_knowledge_read_defaults.py to unit-regression, shifting the Commands anchor to lines 891-893 while leaving all policy, budget, command, and isolation statements true.",
-    "task": "261112-BUG-L79",
+    "statement": "Confirmed docs/design/python-pytest-bootstrap.md at candidate tree c27ebe074b79: additive test-evidence-lanes.toml registrations preserve all lanes, budgets (10500/2000), and isolation rules; updated stands_on[12] line range 891-893 -> 906-908.",
+    "task": "261204-CUR-L1",
     "uncommitted": true
   },
   "document": "docs/design/python-pytest-bootstrap.md",
@@ -17,11 +17,11 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 60,
+  "revision": 61,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+      "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
       "kind": "file",
       "path": "pyproject.toml"
     },
@@ -31,12 +31,12 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "6927644eebcde470ddba3f4056c3456e02d9ef16",
+      "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
     {
-      "blob": "3e7ce2d88be1b2bb346d42f401f765ad254b0098",
+      "blob": "c2c5833dd0ed7733f80afbab88be4f0998a810a2",
       "kind": "file",
       "path": "mcp/test_support/agents_remember_test_support/testing/pytest_bootstrap.py"
     },
@@ -75,7 +75,6 @@
         },
         "path": "mcp/tests/mcp_memory_bounded_fixture.py"
       },
-      "heading": "Certification",
       "kind": "anchor"
     },
     {
@@ -88,7 +87,6 @@
         },
         "path": "mcp/tests/mcp_memory_bounded_stdio_support.py"
       },
-      "heading": "Certification",
       "kind": "anchor"
     },
     {
@@ -101,26 +99,24 @@
         },
         "path": "mcp/tests/mcp_memory_bounded_stdio_support.py"
       },
-      "heading": "Certification",
       "kind": "anchor"
     },
     {
       "anchor": {
-        "blob": "6927644eebcde470ddba3f4056c3456e02d9ef16",
+        "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
         "content": "sha256:d9b7e0188bd0ee0c0269b7c93f6679bcd732b61c41bd52a399aa6d82b50f5ff1",
         "locator": {
-          "end": 893,
+          "end": 908,
           "kind": "line_range",
-          "start": 891
+          "start": 906
         },
         "path": "mcp/tests/test-evidence-lanes.toml"
       },
-      "heading": "Commands",
       "kind": "anchor"
     },
     {
       "anchor": {
-        "blob": "783e5bb11fe92d43b7a7b4ee3f760d2d9c3e7026",
+        "blob": "beef626f9bbf38ed320b799bb54c343b86e4c39b",
         "content": "sha256:920f9c91a233b6fea2889eee929b0c3dcad1799a845c7874bd4a4cb04294cb0c",
         "locator": {
           "end": 109,
@@ -129,19 +125,18 @@
         },
         "path": "pyproject.toml"
       },
-      "heading": "Certification",
       "kind": "anchor"
     }
   ],
   "writer": {
-    "at": "2026-12-01T18:31:48+01:00",
+    "at": "2026-12-04T14:38:07+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L79",
+    "leaf": "261204-CUR-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "9e3c5a17-4b82-4f90-a6d1-120117300001",
-    "task": "261112-BUG"
+    "seat": "12041356-0003-4000-8000-261204000003",
+    "task": "261204-CUR"
   }
 }

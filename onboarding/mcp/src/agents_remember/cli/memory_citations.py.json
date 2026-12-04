@@ -113,12 +113,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e19e9c32dd2b8baa9cd36a765da35da1951e217e",
+            "blob": "6df0389c7b3410f6306ee387c202f329fe14574c",
             "content": "sha256:1d21952b311063e9cd16123903890775ed49fd77e3bd2000cb5c2e85ec34aeb3",
             "locator": {
-              "end": 117,
+              "end": 120,
               "kind": "line_range",
-              "start": 64
+              "start": 67
             },
             "path": "mcp/src/agents_remember/application/memory_tools.py"
           },
@@ -126,12 +126,12 @@
         },
         {
           "anchor": {
-            "blob": "e19e9c32dd2b8baa9cd36a765da35da1951e217e",
+            "blob": "6df0389c7b3410f6306ee387c202f329fe14574c",
             "content": "sha256:ebfc927001f17f75b88dfbd04affbee29237243e3579778a08094d524c717f0c",
             "locator": {
-              "end": 325,
+              "end": 328,
               "kind": "line_range",
-              "start": 300
+              "start": 303
             },
             "path": "mcp/src/agents_remember/application/memory_tools.py"
           },
@@ -139,12 +139,12 @@
         },
         {
           "anchor": {
-            "blob": "e19e9c32dd2b8baa9cd36a765da35da1951e217e",
-            "content": "sha256:a9ee9b55b6d8de98051f14785b1a8a531a67fb778ea0912bc9c6676d45feacff",
+            "blob": "6df0389c7b3410f6306ee387c202f329fe14574c",
+            "content": "sha256:68d85c06f2a12cd925835c94509acc6dcdc79913f1715bd02e3991822cace574",
             "locator": {
               "end": 544,
               "kind": "line_range",
-              "start": 502
+              "start": 505
             },
             "path": "mcp/src/agents_remember/application/memory_tools.py"
           },
@@ -190,7 +190,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e19e9c32dd2b8baa9cd36a765da35da1951e217e",
+            "blob": "6df0389c7b3410f6306ee387c202f329fe14574c",
             "content": "sha256:b9330db4676ef731cd95886e9ad74664f430ed48bd0b1054011157379721166f",
             "locator": {
               "kind": "symbol",
@@ -207,12 +207,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e19e9c32dd2b8baa9cd36a765da35da1951e217e",
+            "blob": "6df0389c7b3410f6306ee387c202f329fe14574c",
             "content": "sha256:0f0c734630b026feb275f60ff129107cdf091fad6ce837783b161ebe23950c10",
             "locator": {
-              "end": 75,
+              "end": 78,
               "kind": "line_range",
-              "start": 64
+              "start": 67
             },
             "path": "mcp/src/agents_remember/application/memory_tools.py"
           },

@@ -1,0 +1,126 @@
+{
+  "path": "mcp/src/agents_remember/application/citation_fix_answer.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "64d9486e8fbd35f7e00ed5eb33f543a7d585e518",
+        "content": "sha256:c9934b17d00a8257aa2ca16e5446cb61937867603c3887651e32f5b1f062e66c",
+        "locator": {
+          "kind": "symbol",
+          "name": "carry_legacy_refusal"
+        }
+      },
+      "id": "RLZ-CN0MBW",
+      "invariant": "INV-JT28KJ",
+      "origin": {
+        "handoffEntry": "L46-curator-unconditional-boundary",
+        "leaf": "260928-MIK-L46"
+      },
+      "rationale": "carry_legacy_refusal (extracted from mcp/tools/memory.py::_carry_legacy_refusal) preserves LEGACY_FORMAT_CODE and detail on the public citation_fix answer.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "64d9486e8fbd35f7e00ed5eb33f543a7d585e518",
+        "content": "sha256:c9934b17d00a8257aa2ca16e5446cb61937867603c3887651e32f5b1f062e66c",
+        "locator": {
+          "kind": "symbol",
+          "name": "carry_legacy_refusal"
+        }
+      },
+      "id": "RLZ-ECTGHA",
+      "invariant": "INV-990KQM",
+      "origin": {
+        "handoffEntry": "L183-deferred-discovery-implementation",
+        "leaf": "260928-MIK-L183"
+      },
+      "rationale": "carry_legacy_refusal (extracted from mcp/tools/memory.py::_carry_legacy_refusal) preserves lazy import_module lookup of cutover_lock.LEGACY_FORMAT_CODE.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "64d9486e8fbd35f7e00ed5eb33f543a7d585e518",
+        "content": "sha256:cdcf3d87ca2b9eead53866e2953b281aacacc3aab0c9e6d255471f2607122712",
+        "locator": {
+          "kind": "symbol",
+          "name": "citation_fix_answer"
+        }
+      },
+      "id": "RLZ-G52W6N",
+      "invariant": "INV-1V9ARB",
+      "origin": {
+        "handoffEntry": "L110-C-status",
+        "leaf": "260928-MIK-L110"
+      },
+      "rationale": "citation_fix_answer (extracted from mcp/tools/memory.py::_citation_fix_answer) projects the full citation_fix result into its bounded inline status answer with authoringSummary, rewrittenSidecarsSample, and judgmentByFile while keeping the full payload for logging.",
+      "role": "presentation"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`citation_fix_answer` projects status keys, omits `onboardingRoot` on success, attaches converted and judgment summaries, and caps failure work-order lists to `TOOL_ANSWER_STATUS_ENTRY_MAX`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "64d9486e8fbd35f7e00ed5eb33f543a7d585e518",
+            "content": "sha256:cdcf3d87ca2b9eead53866e2953b281aacacc3aab0c9e6d255471f2607122712",
+            "locator": {
+              "kind": "symbol",
+              "name": "citation_fix_answer"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`_attach_judgment_by_file` summarizes the full `stale` population into `judgmentByFile` using `CITATION_JUDGMENT_OK_MAX_FILES` on success or `CITATION_JUDGMENT_FAIL_MAX_FILES` on failure.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "64d9486e8fbd35f7e00ed5eb33f543a7d585e518",
+            "content": "sha256:9214dffc465a7ae7fb76659b274eb6a6dee56b129a739d39e9ecac8c1133405a",
+            "locator": {
+              "kind": "symbol",
+              "name": "_attach_judgment_by_file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`_attach_converted_summaries` attaches `authoringSummary` and bounded `rewrittenSidecarsSample` only for `converted`/`completed` runs.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "64d9486e8fbd35f7e00ed5eb33f543a7d585e518",
+            "content": "sha256:dce9349df14bea2ebaad7ba90fc0654b7b550c3773e614d4976e000bee2b451a",
+            "locator": {
+              "kind": "symbol",
+              "name": "_attach_converted_summaries"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "`carry_legacy_refusal` preserves the central `LEGACY_FORMAT_CODE` and `detail` on the public answer.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "64d9486e8fbd35f7e00ed5eb33f543a7d585e518",
+            "content": "sha256:c9934b17d00a8257aa2ca16e5446cb61937867603c3887651e32f5b1f062e66c",
+            "locator": {
+              "kind": "symbol",
+              "name": "carry_legacy_refusal"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

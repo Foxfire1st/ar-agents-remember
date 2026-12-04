@@ -171,8 +171,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "244b1e06ca7a6bf7b8e6ba91d37fe1fff6d48b17",
-            "content": "sha256:2b5403ef4ae4b18921f526b71fdeff98370b51c18afdb339da0294c2b7c38526",
+            "blob": "453ac8851a1f8d0c00049259553b1147d766bb18",
+            "content": "sha256:bd39855490383e326cb0c80d6ac11ebc54f01996b83d7ec51a47e06a56f9f076",
             "locator": {
               "kind": "file"
             },

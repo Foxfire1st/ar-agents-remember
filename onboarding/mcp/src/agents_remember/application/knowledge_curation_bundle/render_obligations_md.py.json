@@ -1,0 +1,90 @@
+{
+  "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/render_obligations_md.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "f33141e2239597f54cdab862099715b93fdd9d95",
+        "content": "sha256:51c7aefb6f5cc237369e884e9abd54d026bba2c599c522780c0695121ca25b26",
+        "locator": {
+          "kind": "symbol",
+          "name": "render_obligations_markdown"
+        }
+      },
+      "id": "RLZ-H6J2CX",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-4JD2MT",
+        "leaf": "261204-CUR-L1"
+      },
+      "rationale": "Renders bounded ## Obligations subsections (25-row caps, inline worklistItemId/recordPath, grouped numeric [refs ...] bullets).",
+      "role": "presentation"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`render_obligations_markdown` omits the section on empty or legacy bundles, emits a degraded-projection banner when `incomplete` is set, and composes the four obligation subsections.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f33141e2239597f54cdab862099715b93fdd9d95",
+            "content": "sha256:51c7aefb6f5cc237369e884e9abd54d026bba2c599c522780c0695121ca25b26",
+            "locator": {
+              "kind": "symbol",
+              "name": "render_obligations_markdown"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`_non_invariant_worklist_section` keeps every kind header while capping inline bullets at 25 rows with `recordPath`, `worklistItemId`, and kind-specific fact snippets.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f33141e2239597f54cdab862099715b93fdd9d95",
+            "content": "sha256:afd1d875596716c89f846ff9716e16abd1460867759e99998f05f3ccc0ed84dd",
+            "locator": {
+              "kind": "symbol",
+              "name": "_non_invariant_worklist_section"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`_reference_anchors_section`, `_judgment_sidecars_table`, and `_judgment_anchors_bullets` format repairable document lists, judgment-ref cells (with legacy fallback), and grouped `[refs ...]` bullets.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f33141e2239597f54cdab862099715b93fdd9d95",
+            "content": "sha256:fd23420915b1c29efe8ed1f765d2805c8385ccb9cde413d172a24c7daebb439e",
+            "locator": {
+              "kind": "symbol",
+              "name": "_reference_anchors_section"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "`_deferrals_section` and `_dependents_section` bound blocking deferrals and touched stale dependents at 25 rows while keeping warnings and unrelated stale dependents count-only.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f33141e2239597f54cdab862099715b93fdd9d95",
+            "content": "sha256:cba17892a9498ab54f93d21c0166a596b6753faae580f0db864fc75d425f4da5",
+            "locator": {
+              "kind": "symbol",
+              "name": "_dependents_section"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

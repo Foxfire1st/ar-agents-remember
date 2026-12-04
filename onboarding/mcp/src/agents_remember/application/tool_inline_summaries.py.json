@@ -1,0 +1,234 @@
+{
+  "path": "mcp/src/agents_remember/application/tool_inline_summaries.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "45f8e00ac5b1a568c11646207b7d625f3cbfa168",
+        "content": "sha256:9c7a1fa621ef8cd46326c152f167392fed51c063cf63a858890a6a3b3298d881",
+        "locator": {
+          "kind": "symbol",
+          "name": "summarize_citation_authoring"
+        }
+      },
+      "id": "RLZ-1PJ2XM",
+      "invariant": "INV-1V9ARB",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-1V9ARB",
+        "leaf": "261204-CUR-L1"
+      },
+      "rationale": "Projects converted citation_fix authoring counts into compact authoringSummary.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "45f8e00ac5b1a568c11646207b7d625f3cbfa168",
+        "content": "sha256:06c86f8ef56c4b8981e04fc8fcf890cf4a14d8ceb7a68e6f934f065b05dc0126",
+        "locator": {
+          "kind": "symbol",
+          "name": "summarize_citation_rewritten"
+        }
+      },
+      "id": "RLZ-DAQVJF",
+      "invariant": "INV-1V9ARB",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-1V9ARB",
+        "leaf": "261204-CUR-L1"
+      },
+      "rationale": "Projects up to 12 rewritten sidecars with rewrittenSidecarsTruncated flag for converted citation_fix answers.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "45f8e00ac5b1a568c11646207b7d625f3cbfa168",
+        "content": "sha256:68a5d3564c47bdaeaea866d6a52e219aaacf72f1d658c7149581b44ba7ce349b",
+        "locator": {
+          "kind": "symbol",
+          "name": "compact_write_notes"
+        }
+      },
+      "id": "RLZ-EBKP9J",
+      "invariant": "INV-Y64JQW",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-Y64JQW",
+        "leaf": "261204-CUR-L1"
+      },
+      "rationale": "Shortens inline writer notes to 140 chars while preserving at least one See skill:// pointer note verbatim.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "45f8e00ac5b1a568c11646207b7d625f3cbfa168",
+        "content": "sha256:0d47684f59289f53ba7e2d33f9f7817f70ec1dcfe389cdd3670df15eb4c42033",
+        "locator": {
+          "kind": "symbol",
+          "name": "summarize_quality_blocking"
+        }
+      },
+      "id": "RLZ-F3AW9R",
+      "invariant": "INV-1V9ARB",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-1V9ARB",
+        "leaf": "261204-CUR-L1"
+      },
+      "rationale": "Groups full memory_quality_check blocking findings by (check, code) with adaptive sample path and reason caps.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "45f8e00ac5b1a568c11646207b7d625f3cbfa168",
+        "content": "sha256:161c2676be9f4cc5d689e5ecfc2612c4f7f07aeee60a03c61b7d4f6f74332546",
+        "locator": {
+          "kind": "symbol",
+          "name": "summarize_write_violations"
+        }
+      },
+      "id": "RLZ-HKF9E4",
+      "invariant": "INV-Y64JQW",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-Y64JQW",
+        "leaf": "261204-CUR-L1"
+      },
+      "rationale": "Groups full knowledge_write validator violation populations by rule under adaptive 220/80-char inline caps.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "45f8e00ac5b1a568c11646207b7d625f3cbfa168",
+        "content": "sha256:43f47efaf10d9f165e4892cf977948cc64a4ae1cb169e7284c44d8f33646b6de",
+        "locator": {
+          "kind": "symbol",
+          "name": "summarize_write_problems"
+        }
+      },
+      "id": "RLZ-HQAX7X",
+      "invariant": "INV-Y64JQW",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-Y64JQW",
+        "leaf": "261204-CUR-L1"
+      },
+      "rationale": "Groups full knowledge_write problem populations by normalized field under adaptive 220/120-char inline caps.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "45f8e00ac5b1a568c11646207b7d625f3cbfa168",
+        "content": "sha256:712f524608be7e0f811a797b289d6bb5dabe026a3c83967439e4318e742098c9",
+        "locator": {
+          "kind": "symbol",
+          "name": "summarize_citation_judgment"
+        }
+      },
+      "id": "RLZ-RD2WZ3",
+      "invariant": "INV-1V9ARB",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-1V9ARB",
+        "leaf": "261204-CUR-L1"
+      },
+      "rationale": "Groups the full citation_fix stale population by sidecar with bounded file and numeric-ref lists.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "45f8e00ac5b1a568c11646207b7d625f3cbfa168",
+        "content": "sha256:0a4116023befe13aa9306ebea0dd5ca7979d9b10df79895f21e25b3195b241c1",
+        "locator": {
+          "kind": "symbol",
+          "name": "summarize_write_evidence"
+        }
+      },
+      "id": "RLZ-REHWMY",
+      "invariant": "INV-Y64JQW",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-Y64JQW",
+        "leaf": "261204-CUR-L1"
+      },
+      "rationale": "Summarizes proof_written, needs_facet, and unresolvable evidence counts with up to 5 missing samples.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "45f8e00ac5b1a568c11646207b7d625f3cbfa168",
+        "content": "sha256:b79b5f97512d57c177e36f41937cc8626d19d1df82ea821e7f8b336244ecc8ce",
+        "locator": {
+          "kind": "symbol",
+          "name": "summarize_write_records"
+        }
+      },
+      "id": "RLZ-SS4H58",
+      "invariant": "INV-Y64JQW",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-Y64JQW",
+        "leaf": "261204-CUR-L1"
+      },
+      "rationale": "Projects up to 15 written/planned records with truncation flag for compact inline answers.",
+      "role": "support"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`summarize_citation_judgment` groups the full stale citation population by sidecar path with bounded file and numeric-ref lists plus truncation flags.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "45f8e00ac5b1a568c11646207b7d625f3cbfa168",
+            "content": "sha256:712f524608be7e0f811a797b289d6bb5dabe026a3c83967439e4318e742098c9",
+            "locator": {
+              "kind": "symbol",
+              "name": "summarize_citation_judgment"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`summarize_write_problems`, `summarize_write_violations`, and `compact_write_notes` group write failures over the full population while keeping `See skill://` refusal pointers intact.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "45f8e00ac5b1a568c11646207b7d625f3cbfa168",
+            "content": "sha256:43f47efaf10d9f165e4892cf977948cc64a4ae1cb169e7284c44d8f33646b6de",
+            "locator": {
+              "kind": "symbol",
+              "name": "summarize_write_problems"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`enrich_validation_by_rule` and `compact_validation_violation` sort refusing rules first, attach sample paths, and compact messages without mutating source rows.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "45f8e00ac5b1a568c11646207b7d625f3cbfa168",
+            "content": "sha256:c3137e01a22272d382a7b0744c584f7aed4978bcecccfd198040e441aa2d4673",
+            "locator": {
+              "kind": "symbol",
+              "name": "enrich_validation_by_rule"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "`summarize_quality_blocking`, `summarize_write_records`, and `summarize_write_evidence` project full blocking, record, and evidence populations into bounded inline structures.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "45f8e00ac5b1a568c11646207b7d625f3cbfa168",
+            "content": "sha256:0d47684f59289f53ba7e2d33f9f7817f70ec1dcfe389cdd3670df15eb4c42033",
+            "locator": {
+              "kind": "symbol",
+              "name": "summarize_quality_blocking"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

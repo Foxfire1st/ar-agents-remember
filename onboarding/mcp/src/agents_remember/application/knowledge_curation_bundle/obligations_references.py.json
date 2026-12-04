@@ -1,0 +1,74 @@
+{
+  "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/obligations_references.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "3c18c31658f91615e9030268d145e4c919cac54e",
+        "content": "sha256:7619b7fe50e1ca387a094a5c308c672617d423762ad67089246f630b97809291",
+        "locator": {
+          "kind": "symbol",
+          "name": "collect_reference_anchors"
+        }
+      },
+      "id": "RLZ-N6BE6M",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-4JD2MT",
+        "leaf": "261204-CUR-L1"
+      },
+      "rationale": "Observes candidate sidecar reference anchors over scratch CodeTrees without mutating .git/objects, bounding judgmentAnchors at 20/sidecar and 200 total.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`_CodeTreesAdapter` provides a read-only `CodeTree` over `CodeTrees` scratch blobs while excluding symlinks and translating read failures cleanly.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3c18c31658f91615e9030268d145e4c919cac54e",
+            "content": "sha256:3cff31063badc8fe40f8392f9ea9774bfea98ed0bcae2c824a49ce42ba4325df",
+            "locator": {
+              "kind": "symbol",
+              "name": "_CodeTreesAdapter"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`collect_reference_anchors` observes sorted candidate file and route sidecars through `reference_anchors.observations_of` and aggregates repairable vs judgment counts.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3c18c31658f91615e9030268d145e4c919cac54e",
+            "content": "sha256:7619b7fe50e1ca387a094a5c308c672617d423762ad67089246f630b97809291",
+            "locator": {
+              "kind": "symbol",
+              "name": "collect_reference_anchors"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`_aggregate_reference_anchors` and `_sidecar_entry` preserve complete numerically sorted `judgmentRefs` while bounding emitted `judgmentAnchors` to `MAX_JUDGMENT_ANCHORS_PER_SIDECAR` (20) and `MAX_JUDGMENT_ANCHORS_TOTAL` (200).",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3c18c31658f91615e9030268d145e4c919cac54e",
+            "content": "sha256:75b6b5576ebc27359d771f5b07aa76d34cf2cb3c0067f8cc82f1edceb72ec09a",
+            "locator": {
+              "kind": "symbol",
+              "name": "_aggregate_reference_anchors"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

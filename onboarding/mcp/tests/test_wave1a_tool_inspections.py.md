@@ -22,6 +22,8 @@ Declared in `mcp/tests/test-evidence-lanes.toml` under `unit-regression` and lis
 
 ## Evidence
 
-- Compact projection tests cover `server_info` (128 servers), `knowledge_integrity_check` (115 routes and 50 worklist items), `worktree_sync` (60 conflict files, 400-token overflow vs 550-token bound), `knowledge_write` (5-entry caps and counts), compact early refusals, and the 5,000-token `knowledge_read` bound. [1]
+
+- Compact projection tests cover `server_info` (128 servers), `knowledge_integrity_check` (115 routes and 50 worklist items), `worktree_sync` (60 conflict files, 400-token overflow vs 550-token bound), `knowledge_write` (3-entry `COMPACT_WRITE_LIST_MAX` caps and counts), compact early refusals, and the 5,000-token `knowledge_read` bound. [1]
+
 - Schema, annotation, and probe tests verify generic dict tools omit `outputSchema` while `BaseModel` tools keep it, `read_only_annotations` merges hints with central `read_only_hint` precedence, and `stdio_probe` parses text JSON when `structured_content` is `None`. [2]
 - Target-guard and boundary-refusal tests verify omitted-slug and leaf-bound `slug="task"` refusals with zero `task.json` writes, atomic-master `record_route_review` preservation, `task_doc.create` slug/repo injection and mismatch refusals, and typed-error refusal conversion with unexpected exceptions re-raised. [3]

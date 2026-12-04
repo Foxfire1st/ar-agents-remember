@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "4e397f7c06899b30a36385d5950828ce17d69874",
-        "content": "sha256:3f6cb5ec00ac0dad2168452851bef9d5e00405c9157c953aba7c5090d65a29ec",
+        "blob": "bbe784c6d0e20328d38fb3ba89691e2e85107a6e",
+        "content": "sha256:23581a8c0926bd54ad56b8fe27012960e72d73a811904e88467a874108a6b519",
         "locator": {
           "kind": "symbol",
           "name": "compact_write_answer"
@@ -18,6 +18,24 @@
       },
       "rationale": "Caps violations, written, and removed lists to five entries with total counts and truncation flags for the inline knowledge_write answer.",
       "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "bbe784c6d0e20328d38fb3ba89691e2e85107a6e",
+        "content": "sha256:d0ea89c5fc2a980b55ecc60b8da1d4c76ea7a2f35ea98841a809ec9a2f51a7ea",
+        "locator": {
+          "kind": "symbol",
+          "name": "write_answer"
+        }
+      },
+      "id": "RLZ-RW01R6",
+      "invariant": "INV-Y64JQW",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-Y64JQW",
+        "leaf": "261204-CUR-L1"
+      },
+      "rationale": "Shapes full validated KnowledgeWriteResponse payloads including declared recordsSummary and evidenceSummary fields.",
+      "role": "enforcement"
     }
   ],
   "references": {
@@ -26,8 +44,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4e397f7c06899b30a36385d5950828ce17d69874",
-            "content": "sha256:8adc75dc97473cabd1be52e2e9ac0d36cd560c887550c9b2f8f65efe647b9ee6",
+            "blob": "bbe784c6d0e20328d38fb3ba89691e2e85107a6e",
+            "content": "sha256:d0ea89c5fc2a980b55ecc60b8da1d4c76ea7a2f35ea98841a809ec9a2f51a7ea",
             "locator": {
               "kind": "symbol",
               "name": "write_answer"
@@ -38,12 +56,12 @@
       ]
     },
     "2": {
-      "note": "`compact_write_answer` caps `problems`, `violations`, `notes`, `written`, and `removed` at `COMPACT_WRITE_LIST_MAX` (5) inline with total counts and truncation flags while stripping envelope fields.",
+      "note": "`compact_write_answer` caps `problems`, `violations`, `notes`, `written`, and `removed` at `COMPACT_WRITE_LIST_MAX` (3) inline with total counts, grouped summaries (`problemsByField`/`violationsByRule`), and truncation flags while stripping envelope fields.",
       "targets": [
         {
           "anchor": {
-            "blob": "4e397f7c06899b30a36385d5950828ce17d69874",
-            "content": "sha256:3f6cb5ec00ac0dad2168452851bef9d5e00405c9157c953aba7c5090d65a29ec",
+            "blob": "bbe784c6d0e20328d38fb3ba89691e2e85107a6e",
+            "content": "sha256:23581a8c0926bd54ad56b8fe27012960e72d73a811904e88467a874108a6b519",
             "locator": {
               "kind": "symbol",
               "name": "compact_write_answer"

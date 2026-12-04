@@ -1,11 +1,11 @@
 {
   "confirmed": {
-    "codeTree": "f863eb80b46f66c5bea1b945a8d34776e2b43fa5",
-    "commit": "9a75a346ad299eaac0b7f3aef1fd3c1fc07d6698",
+    "codeTree": "c27ebe074b794ab3899515045c38faa7ff5e3931",
+    "commit": "95bc4d0b3fba51b0896a45520f86e286228fc3df",
     "role": "curator",
-    "statement": "Audited CONTRIBUTING.md at post-3.2.0 crossing-9 code 9a75a346a (tree f863eb80): mcp/tests/test-evidence-lanes.toml only merged BUG-L79's test_knowledge_read_defaults.py into unit-regression alongside 3.2.0 entries; all seven lane names, canonical catalog rules, pyproject.toml budgets (10500/2000), generated-copy checks, hooks, closeout/landing checks, and Dagger certification statements hold.",
-    "task": "261112-BUG-L79",
-    "uncommitted": false
+    "statement": "Confirmed CONTRIBUTING.md at candidate tree c27ebe074b79: the 7 new unit-regression test modules in test-evidence-lanes.toml do not alter lane names or workflow documented in CONTRIBUTING.md.",
+    "task": "261204-CUR-L1",
+    "uncommitted": true
   },
   "document": "CONTRIBUTING.md",
   "id": "DPD-78737N",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 55,
+  "revision": 56,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -56,7 +56,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "2cd08b0df546e110caf90172c6c0c51bbae392ea",
+      "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -212,14 +212,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-01T22:17:36+01:00",
+    "at": "2026-12-04T14:38:07+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L79",
+    "leaf": "261204-CUR-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "e4a7c291-6f3b-4d8e-a512-120120250001",
-    "task": "261112-BUG"
+    "seat": "12041356-0003-4000-8000-261204000003",
+    "task": "261204-CUR"
   }
 }
