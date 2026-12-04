@@ -3,7 +3,24 @@
   "proves": [
     {
       "anchor": {
-        "blob": "1030ad9125e7e1df96acf94aa83877243664920f",
+        "blob": "3f50e8e65160d9586877c5e1fe8b3b2a838b97a0",
+        "content": "sha256:6f4c9cfd72c7365acfdde1f0213d7324729d8a8452e91ce4550d03a41c0d9cad",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_check_record_ancestors_fails_closed_on_midcheck_recycle_and_foreign_neighbors"
+        }
+      },
+      "facet": "Proves mid-check processStart recycling (direct parentPid and deeper ancestor) fails closed and readable foreign PASEO_AGENT_ID ancestors above or below a capability-protected ancestor still report foreign_ancestors while preserving skipped_ancestors.",
+      "id": "PRF-4SC2T5",
+      "invariant": "INV-JV7S6Y",
+      "origin": {
+        "handoffEntry": "L82-inv-jv7s6y-update",
+        "leaf": "261112-BUG-L82"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "3f50e8e65160d9586877c5e1fe8b3b2a838b97a0",
         "content": "sha256:6bf0f4fead7963c2f486e14a5453b4fc90f01b67e0dbacffb0e992e4c7a1af61",
         "locator": {
           "kind": "symbol",
@@ -20,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "1030ad9125e7e1df96acf94aa83877243664920f",
+        "blob": "3f50e8e65160d9586877c5e1fe8b3b2a838b97a0",
         "content": "sha256:666056fc18e76f02ddc99040f14196fc971315c58ed6078986417543f88bea55",
         "locator": {
           "kind": "symbol",
@@ -37,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "1030ad9125e7e1df96acf94aa83877243664920f",
+        "blob": "3f50e8e65160d9586877c5e1fe8b3b2a838b97a0",
         "content": "sha256:5358def0e211487a139303f7a1ddddc76f1216271f3a5a16e6acf6ea506a753d",
         "locator": {
           "kind": "symbol",
@@ -54,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "1030ad9125e7e1df96acf94aa83877243664920f",
+        "blob": "3f50e8e65160d9586877c5e1fe8b3b2a838b97a0",
         "content": "sha256:6a84bddb7b84d88c9e83a61a988ccbeabfb7a4931e8956d4d46a781f82258c0e",
         "locator": {
           "kind": "symbol",
@@ -71,7 +88,24 @@
     },
     {
       "anchor": {
-        "blob": "1030ad9125e7e1df96acf94aa83877243664920f",
+        "blob": "3f50e8e65160d9586877c5e1fe8b3b2a838b97a0",
+        "content": "sha256:0465f4a934877e156201fcb583b72d0d32c6edf6f71635cb03e2c5a1f64704f2",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_check_record_ancestors_skips_capability_protected_same_uid_direct_and_deeper"
+        }
+      },
+      "facet": "Proves check_record_ancestors_for_foreign_seat skips capability-protected same-UID ancestors on both deeper ancestors and direct parentPid (absent self/status fallback 0 and explicit CapEff) while keeping non-same-UID ancestors out of skipped_ancestors.",
+      "id": "PRF-KEWY0G",
+      "invariant": "INV-JV7S6Y",
+      "origin": {
+        "handoffEntry": "L82-inv-jv7s6y-update",
+        "leaf": "261112-BUG-L82"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "3f50e8e65160d9586877c5e1fe8b3b2a838b97a0",
         "content": "sha256:e6530dc03cd7aba18c5d9b64c780937ed4355103ae78f270e7487cb79101c92f",
         "locator": {
           "kind": "symbol",
@@ -88,7 +122,7 @@
     },
     {
       "anchor": {
-        "blob": "1030ad9125e7e1df96acf94aa83877243664920f",
+        "blob": "3f50e8e65160d9586877c5e1fe8b3b2a838b97a0",
         "content": "sha256:9a206bbf0d2ae27173692d99bb23cd0425852b2a1830fa0f3780f88ac54f42e7",
         "locator": {
           "kind": "symbol",
@@ -105,7 +139,7 @@
     },
     {
       "anchor": {
-        "blob": "1030ad9125e7e1df96acf94aa83877243664920f",
+        "blob": "3f50e8e65160d9586877c5e1fe8b3b2a838b97a0",
         "content": "sha256:70d900a5b404681059c74aa791621fe8424194f2078dcc56b7a4881082e117d9",
         "locator": {
           "kind": "symbol",
@@ -119,6 +153,23 @@
         "handoffEntry": "BUG-R51@v1 §1",
         "leaf": "261112-BUG-L51"
       }
+    },
+    {
+      "anchor": {
+        "blob": "3f50e8e65160d9586877c5e1fe8b3b2a838b97a0",
+        "content": "sha256:20ad30bea7b5c18360c5c6a7286bcae76c4efe7694a4a6b7d3abb930771dc4a1",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_check_record_ancestors_fails_closed_on_zero_subset_malformed_and_non_eacces"
+        }
+      },
+      "facet": "Proves CapPrm==0, subset CapPrm, unreadable/missing/malformed/duplicate CapPrm or malformed CapEff status, and non-PermissionError OSError all fail closed with unreadable_reason and empty skipped_ancestors.",
+      "id": "PRF-X4T4ZY",
+      "invariant": "INV-JV7S6Y",
+      "origin": {
+        "handoffEntry": "L82-inv-jv7s6y-update",
+        "leaf": "261112-BUG-L82"
+      }
     }
   ],
   "realizes": [],
@@ -128,7 +179,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1030ad9125e7e1df96acf94aa83877243664920f",
+            "blob": "3f50e8e65160d9586877c5e1fe8b3b2a838b97a0",
             "content": "sha256:6a84bddb7b84d88c9e83a61a988ccbeabfb7a4931e8956d4d46a781f82258c0e",
             "locator": {
               "kind": "symbol",
@@ -144,7 +195,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1030ad9125e7e1df96acf94aa83877243664920f",
+            "blob": "3f50e8e65160d9586877c5e1fe8b3b2a838b97a0",
             "content": "sha256:666056fc18e76f02ddc99040f14196fc971315c58ed6078986417543f88bea55",
             "locator": {
               "kind": "symbol",
@@ -155,7 +206,7 @@
         },
         {
           "anchor": {
-            "blob": "1030ad9125e7e1df96acf94aa83877243664920f",
+            "blob": "3f50e8e65160d9586877c5e1fe8b3b2a838b97a0",
             "content": "sha256:92962ab1766a4a8de0f35e2946162e72a456c857155e96b28d0044972169b112",
             "locator": {
               "kind": "symbol",
@@ -166,7 +217,7 @@
         },
         {
           "anchor": {
-            "blob": "1030ad9125e7e1df96acf94aa83877243664920f",
+            "blob": "3f50e8e65160d9586877c5e1fe8b3b2a838b97a0",
             "content": "sha256:e6530dc03cd7aba18c5d9b64c780937ed4355103ae78f270e7487cb79101c92f",
             "locator": {
               "kind": "symbol",
@@ -182,7 +233,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1030ad9125e7e1df96acf94aa83877243664920f",
+            "blob": "3f50e8e65160d9586877c5e1fe8b3b2a838b97a0",
             "content": "sha256:70d900a5b404681059c74aa791621fe8424194f2078dcc56b7a4881082e117d9",
             "locator": {
               "kind": "symbol",
@@ -193,7 +244,7 @@
         },
         {
           "anchor": {
-            "blob": "1030ad9125e7e1df96acf94aa83877243664920f",
+            "blob": "3f50e8e65160d9586877c5e1fe8b3b2a838b97a0",
             "content": "sha256:d3bdaed122f6414ac6dc1cc3f01094c2cea0888b64028e78edba3aebef552ab7",
             "locator": {
               "kind": "symbol",
@@ -209,7 +260,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1030ad9125e7e1df96acf94aa83877243664920f",
+            "blob": "3f50e8e65160d9586877c5e1fe8b3b2a838b97a0",
             "content": "sha256:8fb9e9f4c70a7475727c146246c443301878d8ee829a66a2731e26b550e0a873",
             "locator": {
               "kind": "symbol",
@@ -220,7 +271,7 @@
         },
         {
           "anchor": {
-            "blob": "1030ad9125e7e1df96acf94aa83877243664920f",
+            "blob": "3f50e8e65160d9586877c5e1fe8b3b2a838b97a0",
             "content": "sha256:26a5b4eaeedccd47c5afd9da3ce90ec0f909357ad65308f262c3956b49227162",
             "locator": {
               "kind": "symbol",
@@ -236,7 +287,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1030ad9125e7e1df96acf94aa83877243664920f",
+            "blob": "3f50e8e65160d9586877c5e1fe8b3b2a838b97a0",
             "content": "sha256:9a206bbf0d2ae27173692d99bb23cd0425852b2a1830fa0f3780f88ac54f42e7",
             "locator": {
               "kind": "symbol",
@@ -252,7 +303,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1030ad9125e7e1df96acf94aa83877243664920f",
+            "blob": "3f50e8e65160d9586877c5e1fe8b3b2a838b97a0",
             "content": "sha256:6bf0f4fead7963c2f486e14a5453b4fc90f01b67e0dbacffb0e992e4c7a1af61",
             "locator": {
               "kind": "symbol",
@@ -268,11 +319,49 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1030ad9125e7e1df96acf94aa83877243664920f",
+            "blob": "3f50e8e65160d9586877c5e1fe8b3b2a838b97a0",
             "content": "sha256:5358def0e211487a139303f7a1ddddc76f1216271f3a5a16e6acf6ea506a753d",
             "locator": {
               "kind": "symbol",
               "name": "test_check_record_ancestors_for_foreign_seat_handles_neutral_foreign_pid_reuse_and_uid_rules"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "8": {
+      "note": "Capability-protected same-UID ancestor tests cover direct-parent and deeper-ancestor skipping (`(CapPrm & ~CapEff) != 0`), fail-closed refusal on zero/subset/malformed `CapPrm` and non-`PermissionError` `OSError`, and mid-check PID recycling plus foreign `PASEO_AGENT_ID` neighbors above or below a skipped ancestor.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "3f50e8e65160d9586877c5e1fe8b3b2a838b97a0",
+            "content": "sha256:0465f4a934877e156201fcb583b72d0d32c6edf6f71635cb03e2c5a1f64704f2",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_check_record_ancestors_skips_capability_protected_same_uid_direct_and_deeper"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "3f50e8e65160d9586877c5e1fe8b3b2a838b97a0",
+            "content": "sha256:20ad30bea7b5c18360c5c6a7286bcae76c4efe7694a4a6b7d3abb930771dc4a1",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_check_record_ancestors_fails_closed_on_zero_subset_malformed_and_non_eacces"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "3f50e8e65160d9586877c5e1fe8b3b2a838b97a0",
+            "content": "sha256:6f4c9cfd72c7365acfdde1f0213d7324729d8a8452e91ce4550d03a41c0d9cad",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_check_record_ancestors_fails_closed_on_midcheck_recycle_and_foreign_neighbors"
             }
           },
           "kind": "test"

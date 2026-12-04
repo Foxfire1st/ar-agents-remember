@@ -23,7 +23,8 @@
     "Discovery-then-disconnect external MCP spawners (such as Hermes v0.23.6) confirm create launches cleanly in one attempt after DETACHED_SEAT_SETTLE_S (1.0 s) with ancestryChecked=false and ancestrySkippedReason=external-mcp-spawner-detached-seat.",
     "Direct-harness launches (antigravity-acp, codex, opencode, pi) and long-lived external forwarders still win immediately on their attached forwarder before 1.0 s elapses, keeping BUG-L50 direct-harness checks and foreign-binding refusals intact.",
     "Legacy open-held re-confirmation, detached records under harness roots, roots==[], roots is None, and other-seat detached records stay strictly attached-only under INV-BT54AJ.",
-    "Launch receipts disclose external-mcp-spawner-detached-seat distinctly from external-mcp-spawner and proc-unavailable, while serve.py's 30 s idle TTL and forwarder.py's binding protocol remain unchanged (INV-S2G66K)."
+    "Launch receipts disclose external-mcp-spawner-detached-seat distinctly from external-mcp-spawner and proc-unavailable, while serve.py's 30 s idle TTL and forwarder.py's binding protocol remain unchanged (INV-S2G66K).",
+    "Under Developer ruling D1156 (BUG-R82@v1), external-spawner confirmation across both attached and create-mode detached paths skips same-UID ancestors (including direct parentPid after the unchanged recycled-parent guard) whose /proc/<pid>/environ returns PermissionError (EACCES) only when strict-hex /proc/<pid>/status CapPrm holds capabilities absent from reader PROC_ROOT/self/status CapEff (0 fallback when absent) and processStart matches live_start after reading status, disclosing them on bindingConfirmation.skippedAncestors as [{pid, reason: 'capability-protected'}] (omitted when empty) while every other unreadable same-UID ancestor and every foreign PASEO_AGENT_ID ancestor continues to fail closed."
   ],
   "context": "After 261112-BUG-L80 added harness-agnostic external-spawner confirmation for attached forwarders, Hermes v0.23.6 still failed create launches with binding-not-registered (5,004 ms) because gateway/session_local_mcp.py:213-217 runs bind_editor_mcp() inside with _borrowed(...) before hermes acp subscribes to the session and immediately disconnects the short-lived discovery forwarder ~2.3 s before createAgent returns, leaving only the freshly minted seat's detached seat server (serve.py, detached=true) live outside harness_root_pids until Turn 1 (issue row 818).",
   "decider": "Developer D1148 (peer-verified by Peer Architect 9bec7b58), translated into BUG-R81@v1 by Lead Project Architect cb520b1d (2026-12-03).",
@@ -44,7 +45,7 @@
     {
       "relation": "constrains",
       "target": {
-        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
         "content": "sha256:18b9441f7bc9bde50d702af7658140c385daa171709278b981e259bb4741979c",
         "locator": {
           "kind": "symbol",
@@ -56,8 +57,8 @@
     {
       "relation": "constrains",
       "target": {
-        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
-        "content": "sha256:a5b5753e3326af1b1a8b276eff725ec029ad8bc5c39bc04853e578383a51bf63",
+        "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
+        "content": "sha256:646120c182c8527dc6ed040b68044431117ab4f04e60d9e9ecdea9cab33365e5",
         "locator": {
           "kind": "symbol",
           "name": "_confirm_single_external"
@@ -81,8 +82,8 @@
       "alternative": 1,
       "relation": "reconsider_on",
       "target": {
-        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
-        "content": "sha256:a5b5753e3326af1b1a8b276eff725ec029ad8bc5c39bc04853e578383a51bf63",
+        "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
+        "content": "sha256:646120c182c8527dc6ed040b68044431117ab4f04e60d9e9ecdea9cab33365e5",
         "locator": {
           "kind": "symbol",
           "name": "_confirm_single_external"
@@ -99,19 +100,19 @@
     "leaf": "261112-BUG-L81",
     "task": "261112-BUG"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-decision/v1",
   "status": "active",
   "supersedes": [],
   "writer": {
-    "at": "2026-12-03T16:53:35+01:00",
+    "at": "2026-12-04T00:06:59+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L81",
+    "leaf": "261112-BUG-L82",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "d7a4c902-3f68-4e94-9c57-120315280001",
+    "seat": "a6e9d634-7c01-4b27-9f80-120322540001",
     "task": "261112-BUG"
   }
 }

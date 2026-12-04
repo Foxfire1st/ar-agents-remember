@@ -748,12 +748,12 @@
       ]
     },
     "148": {
-      "note": "`ServerBindingRecord` schema, `register_server_binding` atomic write and idempotent cleanup, `live_server_bindings` liveness/PID-reuse reclamation, `harness_root_pids` procfs discovery, and `check_record_ancestors_for_foreign_seat` PID-reuse-safe foreign-ancestor inspection live in `serving/server_bindings.py`.",
+      "note": "`ServerBindingRecord` schema, `register_server_binding` atomic write and idempotent cleanup, `live_server_bindings` liveness/PID-reuse reclamation, `harness_root_pids` procfs discovery, and `check_record_ancestors_for_foreign_seat` PID-reuse-safe foreign-ancestor inspection (with capability-protected same-UID skipping and `skipped_ancestors`) live in `serving/server_bindings.py`.",
       "targets": [
         {
           "anchor": {
-            "blob": "988b130f20c93c786f007aafeb04e61c2ab81345",
-            "content": "sha256:ba7010eaee627d8317382a10891e55b5bbb226ce01f22cc5106bffc32d389447",
+            "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
+            "content": "sha256:3a6a4764e5e32222dfa0e1a8cfbc5264fab20d664f3daad12369c39cdc7b11ef",
             "locator": {
               "kind": "file"
             },
@@ -975,7 +975,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "988b130f20c93c786f007aafeb04e61c2ab81345",
+            "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
             "content": "sha256:478d6ab328ecda90b4e6e645e1383bdd3c2b3e58060a09e7e876287aed36f388",
             "locator": {
               "kind": "symbol",
@@ -987,7 +987,7 @@
         },
         {
           "anchor": {
-            "blob": "988b130f20c93c786f007aafeb04e61c2ab81345",
+            "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
             "content": "sha256:eb113e375610a883305bb06c84cada77eb7aa29ca1867cb3add8db15d797ecf8",
             "locator": {
               "kind": "symbol",
@@ -1047,7 +1047,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "988b130f20c93c786f007aafeb04e61c2ab81345",
+            "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
             "content": "sha256:249b0b3cf2220a2bdb9a5b28e182bca18615ece872829bb2745bbf90b7b43189",
             "locator": {
               "kind": "symbol",
@@ -1059,7 +1059,7 @@
         },
         {
           "anchor": {
-            "blob": "988b130f20c93c786f007aafeb04e61c2ab81345",
+            "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
             "content": "sha256:9d1c84697305307af5e026a3bda1861ff92c14b5903d29cb40f6c6027d16e7c9",
             "locator": {
               "kind": "symbol",

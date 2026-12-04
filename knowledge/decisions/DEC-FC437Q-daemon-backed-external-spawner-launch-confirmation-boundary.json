@@ -30,7 +30,8 @@
     "Direct-harness protection (BUG-L50) and detached-record exclusion (INV-BT54AJ) remain unchanged whenever any attached bound or unreadable record runs under harness_root_pids.",
     "Operators on non-systemd hosts must pre-start or supervise the external daemon (such as hermes-gateway) outside any Paseo seat; an unmanaged daemon auto-spawned inside a seat inherits PASEO_AGENT_ID and causes later seats to refuse immediately with foreign-binding.",
     "Transient roots==[] ticks with sibling forwarders sharing a daemon parent defer multiple-bound-servers until harness_root_pids appears, while persistent roots==[] still fails closed at the 5.0 s poll deadline.",
-    "Cross-seat runtime revival or misrouting outside the launch ancestor chain stays guarded by the opening-brief server_info self-check and zero-wake IDENTITY MISMATCH: pass-through (INV-VD1BVN)."
+    "Cross-seat runtime revival or misrouting outside the launch ancestor chain stays guarded by the opening-brief server_info self-check and zero-wake IDENTITY MISMATCH: pass-through (INV-VD1BVN).",
+    "Under Developer ruling D1156 (BUG-R82@v1), external-spawner confirmation across both attached and create-mode detached paths skips same-UID ancestors (including direct parentPid after the unchanged recycled-parent guard) whose /proc/<pid>/environ returns PermissionError (EACCES) only when strict-hex /proc/<pid>/status CapPrm holds capabilities absent from reader PROC_ROOT/self/status CapEff (0 fallback when absent) and processStart matches live_start after reading status, disclosing them on bindingConfirmation.skippedAncestors as [{pid, reason: 'capability-protected'}] (omitted when empty) while every other unreadable same-UID ancestor and every foreign PASEO_AGENT_ID ancestor continues to fail closed."
   ],
   "context": "In Hermes v0.23.6, hermes acp became a thin viewer communicating over ~/.hermes/gateway.sock with a persistent user-level hermes-gateway daemon that spawns each seat's agents-remember-task forwarder outside the viewer's /proc subtree (issue row 817). Strict under-harness /proc ancestry timed out for 5,000 ms on both attempts and refused every Hermes v0.23.6 seat with HTTP 502 binding-not-registered.",
   "decider": "Developer D1144 (unanimous Council AGREE by Riemann 98c9ab3e and Opus 13432227), translated into BUG-R80@v1 by Lead Project Architect cb520b1d (2026-12-02).",
@@ -51,8 +52,8 @@
     {
       "relation": "constrains",
       "target": {
-        "blob": "746a41198a5e06b1a6ebed814eb067a2a822a84c",
-        "content": "sha256:67dd05c3d8f0c37aa4d2410e6dd170b4b0d0155c8441b9c7e7620350f4263d2a",
+        "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
+        "content": "sha256:18b9441f7bc9bde50d702af7658140c385daa171709278b981e259bb4741979c",
         "locator": {
           "kind": "symbol",
           "name": "_evaluate_external_spawner"
@@ -63,8 +64,8 @@
     {
       "relation": "constrains",
       "target": {
-        "blob": "988b130f20c93c786f007aafeb04e61c2ab81345",
-        "content": "sha256:88b13c488ba16db291432c163d5a07ea3b5659fa57274f3da259b0e03420d905",
+        "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
+        "content": "sha256:39e4d995a8c97a05ddedbf8abce2cfbda90a16510fa058475b62c1740abecfb4",
         "locator": {
           "kind": "symbol",
           "name": "check_record_ancestors_for_foreign_seat"
@@ -88,7 +89,7 @@
       "alternative": 1,
       "relation": "reconsider_on",
       "target": {
-        "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+        "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
         "content": "sha256:18b9441f7bc9bde50d702af7658140c385daa171709278b981e259bb4741979c",
         "locator": {
           "kind": "symbol",
@@ -122,19 +123,19 @@
     "leaf": "261112-BUG-L80",
     "task": "261112-BUG"
   },
-  "revision": 2,
+  "revision": 3,
   "schema": "ar-decision/v1",
   "status": "active",
   "supersedes": [],
   "writer": {
-    "at": "2026-12-03T16:53:35+01:00",
+    "at": "2026-12-04T00:06:59+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L81",
+    "leaf": "261112-BUG-L82",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "d7a4c902-3f68-4e94-9c57-120315280001",
+    "seat": "a6e9d634-7c01-4b27-9f80-120322540001",
     "task": "261112-BUG"
   }
 }

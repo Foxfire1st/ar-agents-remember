@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "44637f9a3b494fae464d67dedb04915ffc18676f",
-    "commit": "43e41d7816daa189343b00da94f61909b345fc97",
+    "codeTree": "d4f8ac0eaff3662d55d20f56f43f70b761891d37",
+    "commit": "4290b36ccba7f6c3591010935b72577cb114927e",
     "role": "curator",
-    "statement": "Audited entire docs/reference/runtime-layout.md (lines 1-281) at Freeze 2 tree 44637f9a3b49: updated ### Server binding records (lines 87-99, F-1 repair) to preserve direct-harness, open-held, empty-roots, no-/proc, under-roots, and other-seat detached exclusions while documenting create-mode 1.0-second settled outside-roots detached seat-server confirmation and exact-1 / foreign-ancestor / unreadable-ancestor refusals; verified all 5 previously moved stands_on files (_app_lifespan.py, role_launch_preparation.py, daemon.py, role_registry_recovery.py::registration_facts, host_activity.ts::HostActivityPublisher) still match the documented layout and added role_launch_confirmation.py to stands_on.",
-    "task": "261112-BUG-L81",
+    "statement": "Audited entire docs/reference/runtime-layout.md (lines 1-288) at candidate tree d4f8ac0eaff3: updated ### Server binding records (lines 93-107) to document capability-protected same-UID ancestor skipping across attached and detached external-spawner paths (including direct parentPid user subreapers such as systemd --user holding CAP_WAKE_ALARM), bindingConfirmation.skippedAncestors disclosure (omitted when empty), and unchanged unreadable-binding refusals; audited line 232 (~/.local/state/agents-remember/grammars / AR_LANGUAGE_CACHE) against moved stands_on target language_cache.py (commit 153a8172) confirming the documented path is unchanged, and added server_bindings.py to stands_on (scripts/check-public-docs.py 54 docs 0 findings).",
+    "task": "261112-BUG-L82",
     "uncommitted": true
   },
   "document": "docs/reference/runtime-layout.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 22,
+  "revision": 23,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -142,7 +142,7 @@
       "path": "mcp/src/agents_remember/install/removed_stores.py"
     },
     {
-      "blob": "32df1de5d5f62dedd027b42ba665f93ab5a36bd6",
+      "blob": "f3d5e50ad56c47028c065a33219490e6e93ab0db",
       "kind": "file",
       "path": "mcp/src/agents_remember/memory_quality/style/citations/language_cache.py"
     },
@@ -355,20 +355,25 @@
       "kind": "anchor"
     },
     {
-      "blob": "31021b8cd25277faed549cbebd2df66cff0d21aa",
+      "blob": "8a3b309175515a8c7f34baba0df92772cef95a23",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_launch_confirmation.py"
+    },
+    {
+      "blob": "06eb200ae96cb51023b2687a63526f1863b81cb5",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/serving/server_bindings.py"
     }
   ],
   "writer": {
-    "at": "2026-12-03T16:53:35+01:00",
+    "at": "2026-12-04T00:06:59+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L81",
+    "leaf": "261112-BUG-L82",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "d7a4c902-3f68-4e94-9c57-120315280001",
+    "seat": "a6e9d634-7c01-4b27-9f80-120322540001",
     "task": "261112-BUG"
   }
 }
