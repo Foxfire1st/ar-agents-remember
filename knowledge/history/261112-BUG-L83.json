@@ -1,0 +1,360 @@
+{
+  "closed": true,
+  "leaf": "261112-BUG-L83",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-04T18:31:44+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261112-BUG-L83",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "c9a2f856-9e23-4d49-8b02-120417140001",
+      "task": "261112-BUG"
+    },
+    "reviewer": {
+      "at": "2026-12-04T18:31:44+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261112-BUG-L83",
+      "model": "gemini-4-neon-high",
+      "role": "reviewer",
+      "seat": "b8f1e745-8d12-4c38-9a91-120417070001",
+      "task": "261112-BUG"
+    },
+    "round": 1,
+    "tree": "a9238109cf1801756357f4286d4092ec066b7d62",
+    "verdictRef": "notes/reports/reviewer/b8f1e745-8d12-4c38-9a91-120417070001/role-launch/261112-BUG-L83-memory-review-r1-verdict.md"
+  },
+  "rows": [
+    {
+      "disposition": "no_impact",
+      "id": "ROW-226S2T",
+      "items": [
+        "sha256:e2fd6554c7848563004e6e367823881ffa129bca98bcb1f793cd69c1fbbfd7a1"
+      ],
+      "reason": "Reviewed onboarding/mcp/src/agents_remember/kernel/primitives/overview.md against 3.3.0 candidate tree b3a5a5ecda28: version-resolution prose is version-agnostic and remains accurate.",
+      "sources": [
+        {
+          "blob": "91329c12e63f02ddfa698b1733bc0b2a65fb7ea1",
+          "path": "mcp/src/agents_remember/kernel/primitives/version.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/kernel/primitives/overview"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-9S11SW",
+      "items": [
+        "sha256:5e93f461e0ad77686eaabd65cbaa1437dd09355486ef2461d5821b3728f7cefb"
+      ],
+      "reason": "Reviewed onboarding/mcp/overview.md against 3.3.0 candidate tree b3a5a5ecda28: package overview prose is version-agnostic and remains accurate; refreshed mechanical blob anchor in sidecar.",
+      "sources": [
+        {
+          "blob": "50c060c0be721b5d29e571dda8bcf1500f742087",
+          "path": "mcp/pyproject.toml"
+        },
+        {
+          "blob": "40e7f19ae9b6009494356a755998a8fcb61f8efe",
+          "path": "mcp/uv.lock"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-C1W7E3",
+      "items": [
+        "sha256:b037e62d4a75ba33350adc80019815c62116948aaccdb5a8a94709273169a4f3"
+      ],
+      "reason": "Updated evidence lines and sidecar reference notes [19]-[21] from 3.2.0 to 3.3.0 and refreshed all 12 stale anchors (7 mechanical blob, 5 judgment content) against 3.3.0 candidate tree b3a5a5ecda28.",
+      "sources": [
+        {
+          "blob": "50c060c0be721b5d29e571dda8bcf1500f742087",
+          "path": "mcp/pyproject.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/pyproject.toml"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "50c060c0be721b5d29e571dda8bcf1500f742087",
+            "content": "sha256:e7e016a34b35408376121119ea361fc1874b596479a2e41d906c652062d7434c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "14db55321eb23b546b23e668f79ba74553650fb1",
+            "content": "sha256:3f8fdb8538e73b0eac551ee29a8e5a0713f989f9ea7c35bb114121a2c0f1b6e1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-1NCXPM"
+        },
+        {
+          "after": {
+            "blob": "40e7f19ae9b6009494356a755998a8fcb61f8efe",
+            "content": "sha256:fbaeda6757056a55c8db25f262b5e090fd37a5988d6700003c61b521db1024a7",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "b0690ffc754996340acf060c259c430ceb8f0986",
+            "content": "sha256:1d7b9c67438cd6b3cafd1f00d033b160a6ca4da6b73eaa09e76bb15f92c313e6",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-XQXATE"
+        },
+        {
+          "after": {
+            "blob": "40e7f19ae9b6009494356a755998a8fcb61f8efe",
+            "content": "sha256:fbaeda6757056a55c8db25f262b5e090fd37a5988d6700003c61b521db1024a7",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "b0690ffc754996340acf060c259c430ceb8f0986",
+            "content": "sha256:1d7b9c67438cd6b3cafd1f00d033b160a6ca4da6b73eaa09e76bb15f92c313e6",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-XXV97Y"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-GV85XC",
+      "items": [
+        "sha256:c8387369d52f82306ddb25015e2c2c97a5c767f2fd5e0dfb8576197c67134860"
+      ],
+      "reason": "mcp/pyproject.toml kept mcp>=2.3.0,<3 and mcp/uv.lock kept mcp 2.3.0 across the 3.3.0 version bump and offline lock refresh; re-anchored RLZ-1NCXPM, RLZ-XQXATE, and RLZ-XXV97Y.",
+      "revision": 2,
+      "subject": "INV-DY0898"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "40e7f19ae9b6009494356a755998a8fcb61f8efe",
+            "content": "sha256:fbaeda6757056a55c8db25f262b5e090fd37a5988d6700003c61b521db1024a7",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "b0690ffc754996340acf060c259c430ceb8f0986",
+            "content": "sha256:1d7b9c67438cd6b3cafd1f00d033b160a6ca4da6b73eaa09e76bb15f92c313e6",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-D34EAS"
+        },
+        {
+          "after": {
+            "blob": "50c060c0be721b5d29e571dda8bcf1500f742087",
+            "content": "sha256:e7e016a34b35408376121119ea361fc1874b596479a2e41d906c652062d7434c",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "14db55321eb23b546b23e668f79ba74553650fb1",
+            "content": "sha256:3f8fdb8538e73b0eac551ee29a8e5a0713f989f9ea7c35bb114121a2c0f1b6e1",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-K7SH9W"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-HMFJJG",
+      "items": [
+        "sha256:d055c2dd3597f627f6e4ee71df78ad2f533fc444c93454425ee66fc08cc9e6a1"
+      ],
+      "reason": "mcp/pyproject.toml and mcp/uv.lock updated only the package version from 3.2.0 to 3.3.0 with zero dependency constraint or lock upgrades; re-anchored RLZ-K7SH9W and RLZ-D34EAS.",
+      "revision": 1,
+      "subject": "INV-41H1CS"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "40e7f19ae9b6009494356a755998a8fcb61f8efe",
+            "content": "sha256:f453df16883de0524b1ae01b2336c97befa601d6c366cc8a4ec1abe9198fdd9d",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 5
+            },
+            "path": "mcp/uv.lock"
+          },
+          "before": {
+            "blob": "b0690ffc754996340acf060c259c430ceb8f0986",
+            "content": "sha256:e1a3468a9aabc645a9c2593d757f20e47fc88ad780fce6c00f68dd1c54b8534a",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 5
+            },
+            "path": "mcp/uv.lock"
+          },
+          "id": "RLZ-7M3P2R"
+        },
+        {
+          "after": {
+            "blob": "50c060c0be721b5d29e571dda8bcf1500f742087",
+            "content": "sha256:c691b7d40c950615472115746fa69f0988098b9a8c82eaa85074c7efd26be435",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 6
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "before": {
+            "blob": "14db55321eb23b546b23e668f79ba74553650fb1",
+            "content": "sha256:735126ea7041ee839de2498933854d51e9e3c902ce3a82ca50d782002e2798d4",
+            "locator": {
+              "end": 7,
+              "kind": "line_range",
+              "start": 6
+            },
+            "path": "mcp/pyproject.toml"
+          },
+          "id": "RLZ-A4TZZ0"
+        },
+        {
+          "after": {
+            "blob": "91329c12e63f02ddfa698b1733bc0b2a65fb7ea1",
+            "content": "sha256:1b6f41769fab6c2bc083c732b3020596c8c3fec381c6f18f5c847660b6d72f93",
+            "locator": {
+              "kind": "symbol",
+              "name": "_resolve_server_version"
+            },
+            "path": "mcp/src/agents_remember/kernel/primitives/version.py"
+          },
+          "before": {
+            "blob": "704e2365b7fd6bcf7ec485326b55699cf695b2dd",
+            "content": "sha256:dffae8b26fd6cbb724efe3322c0b0b7826d3e36d8c38298965a9ebf9a912cd88",
+            "locator": {
+              "kind": "symbol",
+              "name": "_resolve_server_version"
+            },
+            "path": "mcp/src/agents_remember/kernel/primitives/version.py"
+          },
+          "id": "RLZ-YGKGJR"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-J2RTS0",
+      "items": [
+        "sha256:ad75fb8f65e9362b0d3fd9b5b48f70d7f461383cce5b7677f4fef9cc562a0aed"
+      ],
+      "reason": "All three package identity carriers (mcp/pyproject.toml, mcp/src/agents_remember/kernel/primitives/version.py::_resolve_server_version, mcp/uv.lock) moved together from 3.2.0 to 3.3.0; re-anchored RLZ-A4TZZ0, RLZ-YGKGJR, and RLZ-7M3P2R.",
+      "revision": 4,
+      "subject": "INV-BQFZCR"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "9f2ffbf9bfe72f45a5ebe2754046c7524b1c53fe",
+            "content": "sha256:eaaf05d70828bbe253eda5ef9db10a3b3d9115c796432398035f1918dbca23d6",
+            "locator": {
+              "end": 187,
+              "kind": "line_range",
+              "start": 185
+            },
+            "path": "README.md"
+          },
+          "before": {
+            "blob": "ca6dbcb1c1e4f46abcefa1446bbfac60722d79de",
+            "content": "sha256:af05fcdf0eb4cdb1305b8ccbb7cc48de016990f2e99959d07b6ca084d24e55bb",
+            "locator": {
+              "end": 187,
+              "kind": "line_range",
+              "start": 185
+            },
+            "path": "README.md"
+          },
+          "id": "RLZ-5R1WWT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-W1Z1QE",
+      "items": [
+        "sha256:bfd8fd9cc75b030149d9c7915c5bfe2e34aeed910aa453627bf60e3d6eba5f08"
+      ],
+      "reason": "README.md Status line updated from 3.2.0 to 3.3.0 matching mcp/pyproject.toml with no release-candidate wording; re-anchored RLZ-5R1WWT.",
+      "revision": 4,
+      "subject": "INV-MG3HK1"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-XP2PN5",
+      "items": [
+        "sha256:780545b5bb02aac68a6c511d1b9812c1a58de3839de19322485c30fa464ef198"
+      ],
+      "reason": "Updated body prose from 3.2.0 to 3.3.0 and refreshed _resolve_server_version symbol anchors [1] and [2] against 3.3.0 candidate tree b3a5a5ecda28.",
+      "sources": [
+        {
+          "blob": "91329c12e63f02ddfa698b1733bc0b2a65fb7ea1",
+          "path": "mcp/src/agents_remember/kernel/primitives/version.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/kernel/primitives/version.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-Y78QKM",
+      "items": [
+        "sha256:e29781539db0eb04e342ec729bec7452d24a1724bc94b86b2feea834bee5083d"
+      ],
+      "reason": "Audited README.md at 3.3.0 candidate tree b3a5a5ecda28: Status line updated from 3.2.0 to 3.3.0 matching mcp/pyproject.toml, version.py, and mcp/uv.lock; all links, install steps, and claims remain accurate.",
+      "revision": 31,
+      "subject": "DPD-CZBR1Q"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:12c80095d4e6bb3f62e543375e12e39918ef681f7473ae8cf1d66b0955eece5c",
+      "record": "DPD-CZBR1Q",
+      "revision": 31,
+      "writer": {
+        "at": "2026-12-04T18:22:11+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L83",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "c9a2f856-9e23-4d49-8b02-120417140001",
+        "task": "261112-BUG"
+      }
+    }
+  ]
+}
