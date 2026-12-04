@@ -1,0 +1,158 @@
+{
+  "path": "mcp/tests/test_knowledge_curation_bundle_adaptive.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "7ae4b1737101bc2e11e7fc30a0c06306aac2a97e",
+        "content": "sha256:8c57761355db93600d7e80d4817172181133e71b06b6100b4c5efffeadef72b1",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_leaf_bundle_reuses_sides_without_rereading_and_matches_leaf_worklist"
+        }
+      },
+      "facet": "_leaf_completed reuses preloaded sides via PreloadedTraceFiles without re-parsing and matches leaf_worklist digest 1:1.",
+      "id": "PRF-40A07X",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-4JD2MT",
+        "leaf": "261204-CUR-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7ae4b1737101bc2e11e7fc30a0c06306aac2a97e",
+        "content": "sha256:bc025d36f20cf8f1b249fe19908ac56e435506610410c135c9712adef60d31d1",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_obligations_worklist_item_ids_grouped_judgment_bullets_and_block_dedup"
+        }
+      },
+      "facet": "Obligations retain worklistItemId, group numeric [refs ...], split-block deduplicate [Hk] fences, and cap >400 B family guarantees to 240 B + FAM- pointer.",
+      "id": "PRF-4EE32G",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-4JD2MT",
+        "leaf": "261204-CUR-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7ae4b1737101bc2e11e7fc30a0c06306aac2a97e",
+        "content": "sha256:ea9f127c7d83fc8bceffd278dc364e7f3c38984126907667ffa80b1ec05afabb",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_curation_bundle_answer_reports_formatted_bytes_and_estimated_reads"
+        }
+      },
+      "facet": "run_curation_bundle_view reports exact formattedBytes and estimatedReads within the knowledge_read token bound.",
+      "id": "PRF-8Q4900",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-4JD2MT",
+        "leaf": "261204-CUR-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7ae4b1737101bc2e11e7fc30a0c06306aac2a97e",
+        "content": "sha256:4918583bd4a34f24587c53503ec0104a6a53f8b42a34167064029d7de360d2db",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_formatted_read_bytes_oversized_notice_and_single_read_fit"
+        }
+      },
+      "facet": "formatted_read_bytes accounts for NNN: prefixes, single-read fits omit the oversized notice, and oversized floor bundles emit the Summary notice.",
+      "id": "PRF-PV5TRD",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-4JD2MT",
+        "leaf": "261204-CUR-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7ae4b1737101bc2e11e7fc30a0c06306aac2a97e",
+        "content": "sha256:1c76c14545d0c6bcdf99cdd0a65bd9eb5e309e339062d0e988baf50bf60aeeaa",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_adaptive_clamping_scales_across_small_medium_and_large_bundles"
+        }
+      },
+      "facet": "Adaptive hunk clamping scales across small, medium, and 2x-large bundles while holding whole-file anchors at 600 B and never dropping below 1200 B.",
+      "id": "PRF-RJKYJ8",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-4JD2MT",
+        "leaf": "261204-CUR-L1"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Verifies adaptive hunk clamping across small, medium, and 2x-large bundles, determinism, whole-file 600 B clamping, and the 1200 B floor.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7ae4b1737101bc2e11e7fc30a0c06306aac2a97e",
+            "content": "sha256:1c76c14545d0c6bcdf99cdd0a65bd9eb5e309e339062d0e988baf50bf60aeeaa",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_adaptive_clamping_scales_across_small_medium_and_large_bundles"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "Verifies `formatted_read_bytes` accounting, single-read fit without oversized notice, and Summary budget notice when oversized bundles hold the 1200 B floor.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7ae4b1737101bc2e11e7fc30a0c06306aac2a97e",
+            "content": "sha256:4918583bd4a34f24587c53503ec0104a6a53f8b42a34167064029d7de360d2db",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_formatted_read_bytes_oversized_notice_and_single_read_fit"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "Verifies `worklistItemId` retention, grouped numeric `[refs ...]` bullets, split-block `[Hk]` deduplication, and `Catalog appendix` family guarantee capping.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7ae4b1737101bc2e11e7fc30a0c06306aac2a97e",
+            "content": "sha256:bc025d36f20cf8f1b249fe19908ac56e435506610410c135c9712adef60d31d1",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_obligations_worklist_item_ids_grouped_judgment_bullets_and_block_dedup"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "Verifies `build_for_request` reuses preloaded trace sides matching `leaf_worklist` and `run_curation_bundle_view` reports exact `formattedBytes` and `estimatedReads` within `knowledge_read` token bounds.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7ae4b1737101bc2e11e7fc30a0c06306aac2a97e",
+            "content": "sha256:ea9f127c7d83fc8bceffd278dc364e7f3c38984126907667ffa80b1ec05afabb",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_curation_bundle_answer_reports_formatted_bytes_and_estimated_reads"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

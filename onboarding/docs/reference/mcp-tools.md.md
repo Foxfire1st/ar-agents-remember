@@ -12,7 +12,7 @@ The reference of the tool server's tools. Each tool has one row, and the section
 
 The worktree section tells a caller whose client stopped waiting for a sync to look for the `worktree_sync` row in the tool log once the call has ended, and to read the sync's current state with `worktree_status`. The closeout section gives the same direction for a `worktree_closeout_apply` call whose wait ended first: the row and its detail record the outcome.
 
-The knowledge section documents all 12 `knowledge_read` views (`source_context`, `invariant`, `family`, `record`, `records`, `impact`, `search`, `weakness`, `dependent`, `writers`, `consolidation_proposal`, `curation_bundle`), optional `memoryRoot` (resolved from `repo_id` or `contractPath`) and automatic code-tree pairing (`contractPath`/`repo_id`/`memoryRoot`, overridden by `repositoryRoot`/`codeTreeId`), text IDs (`recordId`/`recordIds`), text-bearing `records`/`impact`/`search` responses, compact-by-default `impact` and `dependent` views (passing `compact=false` for full guarantees, `familySiblings`, or moved-link and unverifiable receipt rows), and bounded `record(compact=true)` inside the answer bound, while keeping retrieved claims subordinate to reading source code and running tests.
+The knowledge section documents all 12 `knowledge_read` views (`source_context`, `invariant`, `family`, `record`, `records`, `impact`, `search`, `weakness`, `dependent`, `writers`, `consolidation_proposal`, `curation_bundle`), optional `memoryRoot` (resolved from `repo_id` or `contractPath`) and automatic code-tree pairing (`contractPath`/`repo_id`/`memoryRoot`, overridden by `repositoryRoot`/`codeTreeId`), text IDs (`recordId`/`recordIds`, including `INV-`/`FAM-`/`WKN-`/`DPD-`), text-bearing `records`/`impact`/`search` responses, compact-by-default `impact` and `dependent` views (passing `compact=false` for full guarantees, `familySiblings`, or moved-link and unverifiable receipt rows), bounded `record(compact=true)` inside the answer bound, `curation_bundle` inline metadata (`obligationsSummary`, `formattedBytes`, `estimatedReads`, and `worklistDigest` parity with `agents-remember knowledge-worklist` and `knowledge_integrity_check`), and the authoritative `Declared fields` short-form table mirroring `tool_answer_short_fields._DECLARED_FIELDS` (including `knowledge_write` `true` and `memory_quality_check` `true`/`false`), while keeping retrieved claims subordinate to reading source code and running tests.
 
 The `role_message` held-delivery section documents that provider-limited holds with a known reset time publish to the durable reset index and wake through an independent 16-worker reset scheduler delivering within roughly 30 seconds for up to roughly 300 due recipients (and at roughly 11 recipients per second beyond that host-bridge ceiling), separate from the 512-entry / 24-hour held-receipt queue.
 
@@ -28,6 +28,10 @@ Both directions link the `Tool log` entry of `docs/concepts.md`, which says how 
 
 - The MCP reference groups tools and their main arguments; the mounted schema supplies the complete argument contract with lossless wire compaction, role-scoped allowlists, and fail-closed bindings. [5]
 
+
 - A sync caller who stopped waiting finds the outcome in the tool log and the current state through worktree_status. [1]
+
+
 - A closeout caller who stopped waiting finds the outcome in the tool log. [2]
+
 - The answer-of-a-start section documents eager-harness and `open-held` `bindingConfirmation` across direct-harness (`ancestryChecked: true`), external-daemon (`ancestrySkippedReason: "external-mcp-spawner"`), create-mode 1.0-second settled detached seat-server (`ancestrySkippedReason: "external-mcp-spawner-detached-seat"`), capability-protected same-UID ancestor skip disclosure (`skippedAncestors`, omitted when empty) vs fail-closed `unreadable-binding`, and `/proc`-absent (`ancestrySkippedReason: "proc-unavailable"`) paths. [6]

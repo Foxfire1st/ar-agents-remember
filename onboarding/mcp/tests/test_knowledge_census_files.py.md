@@ -72,6 +72,11 @@ No meaningful cross-repo references found: the cases build `tmp_path` repositori
 
 No cross-repo boundary is crossed by this file.
 
+
 - Pinned files and append-only statuses: complete migration leaves legacy-debt refusals; deleted/blocked status branches keep debt reportable. [3]
-- Stable claim fields: settlement removes the R20 finding but leaves LEGACY_COUNT refusing; cache release is asserted after a refusing report. [5]
-- Current source delta inspected statically: Distinguish census-local settlement/writer success from migration-complete debt refusal; cache is checked after refusal. [6]
+
+
+- Stable claim fields: settlement removes the R20 finding but leaves `LEGACY_COUNT` refusing; after a refusing report, `test_the_census_rule_cache_keeps_no_tree_after_validation` asserts `not hasattr(rules_census, "_FINDINGS")` (no module-level `_FINDINGS` cache exists). [5]
+
+
+- Current source delta inspected statically: Distinguish census-local settlement/writer success from migration-complete debt refusal; after a `LEGACY_COUNT` refusal, the test asserts `not hasattr(rules_census, "_FINDINGS")` (no module-level cache exists on `rules_census`). [6]

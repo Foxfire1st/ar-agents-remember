@@ -18,6 +18,8 @@ The handoff leaves revision standing and the current writer stamp to the product
 
 When both sides of a master merge changed a dependent, the Curator plans the resolution through `knowledge_write` with the master contract, open crossing identifier and authorization reference. The handoff names the existing dependent ID, resolved links and confirmation. The plan uses `commit: false` and the reviewed apply uses `commit: true`. The template lists both `dependent` and `weakness` among the accepted record kinds.
 
+For leaf runs, the template documents that `knowledge_write` and `knowledge-ingest` resolve `<enclosure>/knowledge-worklist.json` on demand (recomputing in memory when absent or stale while `memory_quality_check` and `agents-remember knowledge-worklist` own persistence, and refusing malformed worklist files until recomputed). Under `#### Dependent records and deferrals`, all four deferral keys (`defer`, `redefer`, `lift`, `resolveDeferrals`) live strictly inside `fields` (never top-level or raw `deferrals`), supporting both deferral-only writes and single atomic confirmation+deferral writes on edited tracked documents while refusing unedited confirmations with open deferrals. String proof targets use `<path>::<test_name>` or `<path>::<Class>::<method>`.
+
 The ingestion template also documents consolidation-pass authoring: `stands` and `unresolved` dispositions with `testsRun`/`testsNotRun`/`noProofRecorded` on invariant and family rows, `consolidationSubjects` stamped by the writer, and listed-target scope.
 
 ## Evidence
@@ -40,7 +42,9 @@ The ingestion template also documents consolidation-pass authoring: `stands` and
 - Knowledge records are one JSON file per record under the kind directory. [4]
 
 
+
 - The knowledge-ingest command and `knowledge_write` share the curator file writer and require the knowledge layout marker. [5]
+
 
 
 

@@ -1,0 +1,124 @@
+{
+  "path": "mcp/tests/test_knowledge_curation_bundle_compact.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "d640d54120fdd82a411bcc6392c0e42bb0c611d5",
+        "content": "sha256:8477b74352ffac148a4bcfd535d415c60765e7f08acd79592066944d5a5d01ed",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_verbose_prose_caps_conditions_exclusions_and_statement_with_pointer"
+        }
+      },
+      "facet": "Verbose linked invariant prose caps at 800 B/600 B with callable knowledge_read(view='records') pointers.",
+      "id": "PRF-JHHT28",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-4JD2MT",
+        "leaf": "261204-CUR-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "d640d54120fdd82a411bcc6392c0e42bb0c611d5",
+        "content": "sha256:dc8e54cc60e1a7ce0e24e882ff71aef87f16a5a990675b73966f99d64079f7d6",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_upstream_diff_reader_and_markdown_dedup_shared_unified3_block"
+        }
+      },
+      "facet": "DiffReader pairs nearby hunks with identical canonical diffBlockHeader so Markdown emits one fence plus back-reference.",
+      "id": "PRF-KF8VBC",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-4JD2MT",
+        "leaf": "261204-CUR-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "d640d54120fdd82a411bcc6392c0e42bb0c611d5",
+        "content": "sha256:e426bb4a3ce698282aa19fec37273a8c86dedbc4f944b737ce10de6a8f4739c5",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_cross_section_and_no_raw_sha256_in_markdown_while_json_lossless"
+        }
+      },
+      "facet": "Markdown strips raw 64-hex hunkSubject hash walls and deduplicates across sections while JSON stays lossless.",
+      "id": "PRF-VXTTYE",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-4JD2MT",
+        "leaf": "261204-CUR-L1"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Verifies 600 B/800 B prose capping with `knowledge_read(view=\"records\", ...)` pointers on verbose invariant fields.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d640d54120fdd82a411bcc6392c0e42bb0c611d5",
+            "content": "sha256:8477b74352ffac148a4bcfd535d415c60765e7f08acd79592066944d5a5d01ed",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_verbose_prose_caps_conditions_exclusions_and_statement_with_pointer"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "Verifies `[whole-file anchor]` badges on anchors and whole-file-only headings, whole-file detail pointers, and 600 B whole-file diff clamping.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d640d54120fdd82a411bcc6392c0e42bb0c611d5",
+            "content": "sha256:7bce3275709808f02146b22b2c59c0551cfd52b5814cf0e6d2f04db70ab11b5a",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_whole_file_anchor_badge_on_anchor_and_whole_file_only_heading"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "Proves upstream `DiffReader` emits identical `diffBlockHeader`/`diffText` for nearby zero-context hunks so Markdown prints one unified-3 fence with a back-reference.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d640d54120fdd82a411bcc6392c0e42bb0c611d5",
+            "content": "sha256:dc8e54cc60e1a7ce0e24e882ff71aef87f16a5a990675b73966f99d64079f7d6",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_upstream_diff_reader_and_markdown_dedup_shared_unified3_block"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "Verifies multi-span truthful back-reference wording, cross-section deduplication, legacy bundles without `diffBlockHeader`, and compact non-text file clusters.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d640d54120fdd82a411bcc6392c0e42bb0c611d5",
+            "content": "sha256:be2f5cb09d7a862ee1327d31d0e40a857ddb62c376dc8e7951b880cc1dd5c743",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_multi_span_group_cross_section_legacy_and_file_cluster"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

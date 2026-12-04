@@ -7,8 +7,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "51df804526b093b0732b0df91f4d6c76d901809d",
-            "content": "sha256:1dad9d119c4085695e3c5652424a79c0e462c19f7bdb8a59f388ec3da74139cb",
+            "blob": "6fdefcb869925d1e07cf3e48e07966be8b55c640",
+            "content": "sha256:7719ec46233fb8bb2b75096a9fb006ac3520c55044325f14131524b49641fb93",
             "locator": {
               "kind": "symbol",
               "name": "TaskDocumentRef"
@@ -18,7 +18,7 @@
         },
         {
           "anchor": {
-            "blob": "51df804526b093b0732b0df91f4d6c76d901809d",
+            "blob": "6fdefcb869925d1e07cf3e48e07966be8b55c640",
             "content": "sha256:74f674ce46bbd42d381cfd16b61f0989ee5b22f95c8df8253776c41be94980e6",
             "locator": {
               "end": 57,
@@ -30,8 +30,8 @@
         },
         {
           "anchor": {
-            "blob": "51df804526b093b0732b0df91f4d6c76d901809d",
-            "content": "sha256:ee8893d75473a9a15cc15df725ef0642a6be56f513b8f8ecb752a94e96a099ca",
+            "blob": "6fdefcb869925d1e07cf3e48e07966be8b55c640",
+            "content": "sha256:9bace49bcac95d3fe4bdfd98c2a11005de5a607c5c265c1e6100a0870a58bdb6",
             "locator": {
               "kind": "file"
             }
@@ -86,7 +86,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "51df804526b093b0732b0df91f4d6c76d901809d",
+            "blob": "6fdefcb869925d1e07cf3e48e07966be8b55c640",
             "content": "sha256:ba1e28fcf2c3f1f981c9ad9b647e449f8fe0c653cab14e2f2dafd4fa5062b3cb",
             "locator": {
               "kind": "symbol",
@@ -98,12 +98,12 @@
       ]
     },
     "4": {
-      "note": "Frozen implementation of TaskDocumentRef supporting the stated file behavior.\n\nAnchor: `TaskDocumentRef`",
+      "note": "Frozen implementation of TaskDocumentRef supporting the stated file behavior.",
       "targets": [
         {
           "anchor": {
-            "blob": "51df804526b093b0732b0df91f4d6c76d901809d",
-            "content": "sha256:ee8893d75473a9a15cc15df725ef0642a6be56f513b8f8ecb752a94e96a099ca",
+            "blob": "6fdefcb869925d1e07cf3e48e07966be8b55c640",
+            "content": "sha256:9bace49bcac95d3fe4bdfd98c2a11005de5a607c5c265c1e6100a0870a58bdb6",
             "locator": {
               "kind": "file"
             }

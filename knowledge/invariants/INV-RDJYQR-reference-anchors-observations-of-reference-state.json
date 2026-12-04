@@ -7,15 +7,15 @@
     ],
     "justification": "Realized across reference_anchors.py and reference_state.py and proved by call-count, error-preservation, and repeated-mutation tests; retaining cross-call caches would mask file mutations across checks, and short-circuiting content verification on matching blobs would admit corrupt anchors."
   },
-  "applicability": "Whole-tree reference-anchor observation in reference_anchors.observations_of and sidecar checking/fixing in reference_state.check_references and fix_references.",
+  "applicability": "Whole-tree and batched reference-anchor observation in reference_anchors.py, sidecar checking/fixing in reference_state.py, and card reference authoring in card_authoring.py.",
   "conditions": [
-    "observations_of, check_references, and fix_references enter repository_language_set_scope and extents.definition_scope() once per traversal and clear call-local caches on exit.",
-    "Per-path reads (including SourceFileUnavailableError and absent None results), git_blob_id, blob_lines, and extents.definitions are computed lazily at most once per unique path within a single traversal.",
-    "_observe_readable always resolves located bytes and verifies actual_content == recorded_content even when actual_blob equals recorded_blob.",
-    "_locate, located, and refreshed_anchor accept optional keyword-only lines and bound while preserving backward-compatible defaults."
+    "citation_fix_converted.converted_citation_fix enters repository_language_set_scope, language_set_scope, extents.definition_scope(), card_authoring.authoring_code_scope, and reference_state.working_files_scope for one tool call; working_files_scope binds _working_files_in_call and clears its four cache dicts (_cache, _blobs, _lines, _definitions) and resets the ContextVar in finally, while authoring_code_scope binds _authoring_code_in_call and resets the ContextVar in finally, reusing _WorkingFiles/_Code only for matching code_root.",
+    "Per-path reads (including SourceFileUnavailableError and absent None results), git_blob_id, blob_lines, and extents.definitions are computed lazily at most once per unique path within the active call scope.",
+    "_observe_readable always resolves located bytes and verifies actual_content == recorded_content even when actual_blob equals recorded_blob, including through observations_with_bytes, observe_sites_with_entries, and preloaded _ObservedFileCache.",
+    "fix_references runs _refresh_document(document, files, mutate=not dry_run) and computes remaining stale findings in the same single pass via _observe_stale(relative, document, files) rather than running a second full check_references traversal."
   ],
   "exclusions": [
-    "No process-global or cross-call file, blob, split-line, or definition cache is retained in reference_anchors.py or reference_state.py.",
+    "No process-global or cross-call file, blob, split-line, code-snapshot, or definition cache is retained in reference_anchors.py, reference_state.py, or card_authoring.py.",
     "Single-anchor observe() retains its five-argument public signature with a call-local cache."
   ],
   "id": "INV-RDJYQR",
@@ -30,20 +30,20 @@
     "leaf": "261130-FEA-L6",
     "task": "261130-FEA"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "reference_anchors.observations_of, reference_state.check_references, and reference_state.fix_references enter repository_language_set_scope and extents.definition_scope() once per traversal and reuse strictly per-call local read, blob-id, split-line, and symbol-definition caches while keeping full actual_content == recorded_content verification on same-blob anchors and repeated-call independence.",
+  "statement": "reference_anchors.observations_of (observations_with_bytes), reference_state.check_references, and reference_state.fix_references enter repository_language_set_scope and extents.definition_scope(), while citation_fix_converted.converted_citation_fix enters the shared per-call scopes (repository_language_set_scope, language_set_scope, extents.definition_scope(), card_authoring.authoring_code_scope, and reference_state.working_files_scope) across card_authoring.author_card_references and reference_state.fix_references; per-call caches are cleared/reset on scope exit (working_files_scope resets _working_files_in_call and clears its cache dicts in finally; authoring_code_scope resets _authoring_code_in_call in finally) with zero cross-call retention, preserving full actual_content == recorded_content verification on same-blob anchors and single-pass stale observation parity in fix_references.",
   "supersedes": [],
   "title": "Per-call local anchor caches keep content verification and call independence",
   "writer": {
-    "at": "2026-12-03T16:40:34+01:00",
+    "at": "2026-12-04T15:44:26+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261130-FEA-L6",
+    "leaf": "261204-CUR-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "7d2b5f81-4e6c-4a93-8b10-2c9d4e7f6135",
-    "task": "261130-FEA"
+    "seat": "12041356-0003-4000-8000-261204000003",
+    "task": "261204-CUR"
   }
 }

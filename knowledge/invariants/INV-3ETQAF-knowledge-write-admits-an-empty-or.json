@@ -6,15 +6,13 @@
     ],
     "justification": "Empty-family admission spans worklist extraction in writer.py, state propagation in authoring.py, dual-side emptiness validation in family_rows.py, and FamilyRow validation in authoring_rows.py, and only the focused writer-gate alignment tests distinguish dual-side emptiness from memory-HEAD or single-side checks."
   },
-  "applicability": "Family history rows authored through knowledge_write on converted memory",
+  "applicability": "Family history row validation in knowledge_writer/writer.py and knowledge_writer/family_rows.py for ordinary converted leaf writes.",
   "conditions": [
-    "The persisted leaf knowledge-worklist.json contains a reached_family item for the named family whose facts.members list is empty",
-    "The candidate family record after record writes in the same batch also has an empty members list",
-    "Family status (active or retired) is not used to gate empty-examined admission"
+    "The resolved leaf worklist (loaded on demand in memory by leaf_write_report via resolve_leaf_worklist or supplied explicitly to write_knowledge) contains a reached_family item whose base and candidate member lists are both empty.",
+    "Non-empty reached families still require every current member ID in examined, and direct write_knowledge calls with worklist=None or an unreadable persisted file still refuse."
   ],
   "exclusions": [
-    "Family rows without a persisted worklist or without a reached_family item for that family, which keep the existing refusal",
-    "Empty families that gain a member in the same handoff batch, which must examine that member"
+    "Direct write_knowledge calls without a worklist and non-empty reached families, which keep the existing refusal."
   ],
   "id": "INV-3ETQAF",
   "origin": {
@@ -29,20 +27,20 @@
     "leaf": "261112-BUG-L57",
     "task": "261112-BUG"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "knowledge_write admits an empty or omitted examined list on a family history row only when the persisted worklist's reached_family item for that family has an empty members list and the produced family record after the write also has no members, regardless of family status.",
+  "statement": "The knowledge writer admits an empty or omitted examined list on a family row only when the resolved leaf worklist's reached_family item reports an empty family on both the base and candidate memory sides, while still refusing empty examined lists for non-empty reached families and refusing direct write_knowledge calls lacking a resolved worklist.",
   "supersedes": [],
   "title": "Empty examined admitted only when reached family is empty at both sides",
   "writer": {
-    "at": "2026-11-26T21:29:18+01:00",
+    "at": "2026-12-04T14:38:07+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L57",
+    "leaf": "261204-CUR-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "1cf588d0-302b-5508-a4fc-37b605e5c4d1",
-    "task": "261112-BUG"
+    "seat": "12041356-0003-4000-8000-261204000003",
+    "task": "261204-CUR"
   }
 }

@@ -4,7 +4,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "d57c9db3b908f183237e31804d2c25ac7f3faa88",
+        "blob": "fc31fede1c40731e7bb05ab8404229647ea2a248",
         "content": "sha256:ac2f8dcdb39a2cef8baa253fc03db80774c199eb8036079ce22783c1214287ca",
         "locator": {
           "kind": "symbol",
@@ -22,7 +22,7 @@
     },
     {
       "anchor": {
-        "blob": "d57c9db3b908f183237e31804d2c25ac7f3faa88",
+        "blob": "fc31fede1c40731e7bb05ab8404229647ea2a248",
         "content": "sha256:62c1a50033b5de441daec0db1ebd868d41b9b026dc6a447afc0028966e5716f5",
         "locator": {
           "kind": "symbol",
@@ -37,6 +37,24 @@
       },
       "rationale": "Owns the note-only revision: it locates one reference by key, replaces its note, writes the sidecar and re-reads it to prove every target, anchor and other reference stayed unchanged.",
       "role": "unclassified"
+    },
+    {
+      "anchor": {
+        "blob": "fc31fede1c40731e7bb05ab8404229647ea2a248",
+        "content": "sha256:bfd94579ee75736ed876cd129416622d7775c5db152cdeca4c66d8a211b3190f",
+        "locator": {
+          "kind": "symbol",
+          "name": "authoring_code_scope"
+        }
+      },
+      "id": "RLZ-R8HJ0D",
+      "invariant": "INV-RDJYQR",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-RDJYQR",
+        "leaf": "261204-CUR-L1"
+      },
+      "rationale": "Call-scoped ContextVar manager sharing _Code across batched card_authoring traversals for matching code_root and resetting on exit.",
+      "role": "primary-authority"
     }
   ],
   "references": {
@@ -45,7 +63,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d57c9db3b908f183237e31804d2c25ac7f3faa88",
+            "blob": "fc31fede1c40731e7bb05ab8404229647ea2a248",
             "content": "sha256:1b10e8e484c7ab7f4cf9318f509ab899baee3e2121464936ffb2c721c78d8d7f",
             "locator": {
               "end": 40,
@@ -80,7 +98,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d57c9db3b908f183237e31804d2c25ac7f3faa88",
+            "blob": "fc31fede1c40731e7bb05ab8404229647ea2a248",
             "content": "sha256:ac2f8dcdb39a2cef8baa253fc03db80774c199eb8036079ce22783c1214287ca",
             "locator": {
               "kind": "symbol",
@@ -96,24 +114,24 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d57c9db3b908f183237e31804d2c25ac7f3faa88",
+            "blob": "fc31fede1c40731e7bb05ab8404229647ea2a248",
             "content": "sha256:ebe72fd903a85084a3498718717fbf90cc6ecc92ffcf5b7803bab6b1c2f96d21",
             "locator": {
-              "end": 111,
+              "end": 115,
               "kind": "line_range",
-              "start": 107
+              "start": 111
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "d57c9db3b908f183237e31804d2c25ac7f3faa88",
+            "blob": "fc31fede1c40731e7bb05ab8404229647ea2a248",
             "content": "sha256:e7a68952117962dcdd994bf3fd162c2d9e9d8b8d21444fd5a46a130f1256bdf4",
             "locator": {
-              "end": 241,
+              "end": 267,
               "kind": "line_range",
-              "start": 232
+              "start": 258
             }
           },
           "kind": "code"
@@ -138,8 +156,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d57c9db3b908f183237e31804d2c25ac7f3faa88",
-            "content": "sha256:9d3fbd5c0cfdfbead4c902953d9802b9d2dd4cfa712d461b3174a814aa78cb4c",
+            "blob": "fc31fede1c40731e7bb05ab8404229647ea2a248",
+            "content": "sha256:403297a52b3b3c13bcd8f2d0bbbd62272aaf1425ee21b297f10681044973d131",
             "locator": {
               "kind": "symbol",
               "name": "author_card_references"
@@ -154,7 +172,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d57c9db3b908f183237e31804d2c25ac7f3faa88",
+            "blob": "fc31fede1c40731e7bb05ab8404229647ea2a248",
             "content": "sha256:8daa6629906d4c216d6ce6135c557b82d9c064f4c8c0ef755fcd60cbf5d6777e",
             "locator": {
               "kind": "symbol",
@@ -170,36 +188,36 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d57c9db3b908f183237e31804d2c25ac7f3faa88",
+            "blob": "fc31fede1c40731e7bb05ab8404229647ea2a248",
             "content": "sha256:14d5f4ea97b2f8ed7170ff5549d33528e493359b93959273ce694e621b9fe148",
             "locator": {
-              "end": 270,
+              "end": 296,
               "kind": "line_range",
-              "start": 252
+              "start": 278
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "d57c9db3b908f183237e31804d2c25ac7f3faa88",
+            "blob": "fc31fede1c40731e7bb05ab8404229647ea2a248",
             "content": "sha256:ebe72fd903a85084a3498718717fbf90cc6ecc92ffcf5b7803bab6b1c2f96d21",
             "locator": {
-              "end": 111,
+              "end": 115,
               "kind": "line_range",
-              "start": 107
+              "start": 111
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "d57c9db3b908f183237e31804d2c25ac7f3faa88",
+            "blob": "fc31fede1c40731e7bb05ab8404229647ea2a248",
             "content": "sha256:e7a68952117962dcdd994bf3fd162c2d9e9d8b8d21444fd5a46a130f1256bdf4",
             "locator": {
-              "end": 241,
+              "end": 267,
               "kind": "line_range",
-              "start": 232
+              "start": 258
             }
           },
           "kind": "code"
@@ -224,7 +242,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d57c9db3b908f183237e31804d2c25ac7f3faa88",
+            "blob": "fc31fede1c40731e7bb05ab8404229647ea2a248",
             "content": "sha256:c8fb1829ffe2f8da2520f380d0fe0d9bd7c48974b7861e33b7cacc2444a4634c",
             "locator": {
               "kind": "symbol",
@@ -240,7 +258,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d57c9db3b908f183237e31804d2c25ac7f3faa88",
+            "blob": "fc31fede1c40731e7bb05ab8404229647ea2a248",
             "content": "sha256:3c14c12500a9f14b25be8fd9c376810b7d6716a252d633d9435d951122bdb7d3",
             "locator": {
               "kind": "symbol",
@@ -252,38 +270,24 @@
       ]
     },
     "7": {
-      "note": "Converted citation fixing authors the references of the selected card. A document list applies that operation to each named card, and a call naming no document authors every converted card of the selected memory tree.\n\nAnchor: “_converted_citation_fix”",
+      "note": "Converted citation fixing authors the references of the selected card via `converted_citation_fix` (delegated from `_converted_citation_fix`). A document list applies that operation to each named card, and a call naming no document authors every converted card of the selected memory tree.",
       "targets": [
         {
           "anchor": {
-            "blob": "e19e9c32dd2b8baa9cd36a765da35da1951e217e",
-            "content": "sha256:674f94931e095b19b536d547f440927333f4ee5e4cbc0c32a4a2ffe6c56fa024",
+            "blob": "e48b44fd50ad07d49e10dda57086bb4d06440db6",
+            "content": "sha256:d03d4c736101238910528038e70bfa073bfcfb596179db1b4d83782540ecd57d",
             "locator": {
-              "end": 654,
-              "kind": "line_range",
-              "start": 630
+              "kind": "symbol",
+              "name": "converted_citation_fix"
             },
-            "path": "mcp/src/agents_remember/application/memory_tools.py"
+            "path": "mcp/src/agents_remember/application/citation_fix_converted.py"
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "e19e9c32dd2b8baa9cd36a765da35da1951e217e",
-            "content": "sha256:5341d23a5b03cdaf667bbe234478e3c94a2691baa313b75ef28be5ff47e59ab9",
-            "locator": {
-              "end": 744,
-              "kind": "line_range",
-              "start": 729
-            },
-            "path": "mcp/src/agents_remember/application/memory_tools.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "e19e9c32dd2b8baa9cd36a765da35da1951e217e",
-            "content": "sha256:e07c88ae05c8a689fa70c027d0e146b9b069b245e945fc5195b544ad73dbe235",
+            "blob": "6df0389c7b3410f6306ee387c202f329fe14574c",
+            "content": "sha256:c5a480107afb2b9e4873990f9b7c8b13a18c7e7d8c02d30d13ee8a867fc8d96c",
             "locator": {
               "kind": "symbol",
               "name": "_converted_citation_fix"
@@ -299,7 +303,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d57c9db3b908f183237e31804d2c25ac7f3faa88",
+            "blob": "fc31fede1c40731e7bb05ab8404229647ea2a248",
             "content": "sha256:82dfd3e55eeae211238e5f46695e37de83130fee22142419132fb53db93f623e",
             "locator": {
               "kind": "symbol",
@@ -315,7 +319,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d57c9db3b908f183237e31804d2c25ac7f3faa88",
+            "blob": "fc31fede1c40731e7bb05ab8404229647ea2a248",
             "content": "sha256:380a00b881e365da16c6bbb64325b8c4cf6d9c8af01af937f0c085aca07c1914",
             "locator": {
               "kind": "symbol",

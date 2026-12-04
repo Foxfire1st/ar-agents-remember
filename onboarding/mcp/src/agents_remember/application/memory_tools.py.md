@@ -124,11 +124,15 @@ The references below bind the current carryover apply and citation selector impl
 
 - The carryover adapter forwards converted worktree import, derives ok from refused state and translates only the recognized legacy RuntimeError. [38]
 
+
 - Converted fixing authors selected cards then refreshes references, excluding authoring-refused sidecars. [39]
+
 
 - The document-only scope refuses conflicting, empty or oversized selections; only fix admits a multi-card list. [40]
 
+
 - The converted fixer and route-index apply retain ordinary leaf and measured pre-baseline admissions. [41]
+
 
 
 ### Docs References
@@ -167,7 +171,7 @@ caller from reimplementing the controller's failure vocabulary.
 
 ## KS-R23@v1 The Citation Responses Name Their Ruler
 
-KS-R23 introduced the serving-build stamp because the fixed MCP serving build can differ from the candidate under curation. That historical motivation does not make every current citation-fix result stamped. In this source, `citation_fix_tool` adds `measuring_build_stamp()` to the pre-baseline result and the unconverted-memory refusal. The converted-leaf branch instead returns `_citation_fix_result`, which adds failure recovery guidance but no serving-build stamp. Citation census and note revision retain their own explicit stamp calls.
+KS-R23 introduced the serving-build stamp because the fixed MCP serving build can differ from the candidate under curation. That historical motivation does not make every current citation-fix result stamped. In this source, `citation_fix_tool` adds `measuring_build_stamp()` to the pre-baseline result and the unconverted-memory refusal. The converted-leaf branch delegates to `application/citation_fix_converted.py::converted_citation_fix` and shapes the outcome via `citation_fix_converted.citation_fix_result`, which adds failure recovery guidance (`nextAction="citation_fix"`) without a serving-build stamp. Citation census and note revision retain their own explicit stamp calls.
 
 The ordinary leaf writer guard and measured pre-baseline admission remain. The old internal citation-migration entry point and `_citation_trees` are removed.
 
@@ -237,7 +241,9 @@ DEC-VMMJDN exception does not authorize any of these writes on unconverted memor
 
 - On a converted tree the citation check reports sidecar references instead of reading citation tables. [18]
 
+
 - The shared converted fixer authors references, then refreshes mechanical moves, excluding every authoring-refused sidecar; one named document scopes both stages. [19]
+
 
 - CitationOperationScope carries the named documents and validates their structural shape at construction. [21]
 
@@ -250,7 +256,9 @@ DEC-VMMJDN exception does not authorize any of these writes on unconverted memor
 - Citation scope accepts one document, or a finite document list for citation fixing only; conflicting selectors, empty or oversized lists, and lists outside citation fixing are rejected before tree resolution. [26]
 
 
+
 - Citation fixing and route-index apply use the ordinary leaf write guard or the measured converted pre-baseline admission. [27]
+
 
 - Frozen implementation of _refuse_official_memory supporting the stated file behavior. [28]
 - Frozen implementation of _leaf_memory_writer_scope supporting the stated file behavior. [29]
@@ -259,7 +267,9 @@ DEC-VMMJDN exception does not authorize any of these writes on unconverted memor
 
 
 
-- This application function selects pre-baseline admission or the ordinary leaf contract. Its pre-baseline and unconverted-refusal returns explicitly add measuring_build_stamp(); its converted-leaf return calls _citation_fix_result. [32]
+
+- This application function selects pre-baseline admission or the ordinary leaf contract. Its pre-baseline and unconverted-refusal returns explicitly add `measuring_build_stamp()`; its converted-leaf return calls `citation_fix_result`. [32]
+
 
 
 - Route-index apply uses the same pre-baseline admission; scoped operations still use the resolver-owned roots and storage. [33]
@@ -276,12 +286,17 @@ DEC-VMMJDN exception does not authorize any of these writes on unconverted memor
 
 - Typed quality execution and public run translation are owned by the controller. [5]
 
+
 - This controller function revalidates the scope, calls the scoped memory-quality check and composes its result. [16]
+
+
 
 
 - The controller attaches the curator checklist and enclosure-local worklist for the full scoped publication. [17]
 
+
 - Carryover options forward approval intent and explicit review selection without a commit subject. [37]
+
 
 
 

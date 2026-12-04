@@ -126,7 +126,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ac25d65e1ba48e2e230d20f38f7a4ff20cbd6356",
+            "blob": "183e8a73ca46ecc71a12e0176a7bb318d7efb9f0",
             "content": "sha256:7aa0552d7a4f8c22ec003d45f12351264c2e3fa288e2ee60e93fcb1931132c8f",
             "locator": {
               "end": 18,
@@ -140,12 +140,12 @@
       ]
     },
     "7": {
-      "note": "The curation owner runs changed sidecar/overview/entity checks, memory-worktree diff check, full memory quality and the Manager-leaf-closeout stale dependent-document read; every actionable finding is repaired or escalated with its returned code, conditional coherence is completed before closeout, and independent fact-checking checks every changed statement and history row.\n\nAnchor: `memory_quality_check`",
+      "note": "The curation owner runs changed sidecar/overview/entity checks, memory-worktree diff check, full memory quality and the Manager-leaf-closeout stale dependent-document read; every actionable finding is repaired or escalated with its returned code, conditional coherence is completed before closeout, and independent fact-checking checks every changed statement and history row.",
       "targets": [
         {
           "anchor": {
-            "blob": "ac25d65e1ba48e2e230d20f38f7a4ff20cbd6356",
-            "content": "sha256:9f85003c16774856b35a5b600421ef95069ad7e99375c72a9ac209049d418afd",
+            "blob": "183e8a73ca46ecc71a12e0176a7bb318d7efb9f0",
+            "content": "sha256:94c215efd27c4eb454dde4bb8a80c1f8f8b1c20d88d17ae46b5ef872fdf483cb",
             "locator": {
               "end": 30,
               "kind": "line_range",
@@ -175,7 +175,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ac25d65e1ba48e2e230d20f38f7a4ff20cbd6356",
+            "blob": "183e8a73ca46ecc71a12e0176a7bb318d7efb9f0",
             "content": "sha256:9a4ec3ce9f005aec1dae599bc93ce72b9ae5a3dd3c7c0229f14028adba1d0b36",
             "locator": {
               "end": 30,
@@ -193,7 +193,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ac25d65e1ba48e2e230d20f38f7a4ff20cbd6356",
+            "blob": "183e8a73ca46ecc71a12e0176a7bb318d7efb9f0",
             "content": "sha256:9a4ec3ce9f005aec1dae599bc93ce72b9ae5a3dd3c7c0229f14028adba1d0b36",
             "locator": {
               "end": 30,

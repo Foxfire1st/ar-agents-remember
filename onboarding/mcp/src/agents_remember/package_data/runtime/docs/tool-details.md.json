@@ -3,12 +3,12 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "fd25cf8a4550f4809eb749187e5660f0c33f81cc",
+        "blob": "85d8b83e36d2aba7048366396e8ed106b5f2c93e",
         "content": "sha256:d400404da687ed8a0daa082535ed4fbcfa32bf55f7fa24d921d9328c12b3699a",
         "locator": {
-          "end": 313,
+          "end": 315,
           "kind": "line_range",
-          "start": 306
+          "start": 308
         }
       },
       "id": "RLZ-55Y8YZ",
@@ -23,12 +23,12 @@
   ],
   "references": {
     "3": {
-      "note": "The served tool contract binds the master and any commanding sprint and names the caller's task document by role.\n\nAnchor: \"mcp/src/agents_remember/package_data/runtime/docs/tool-details.md\"",
+      "note": "The served tool contract binds the master and any commanding sprint and names the caller's task document by role.",
       "targets": [
         {
           "anchor": {
-            "blob": "fd25cf8a4550f4809eb749187e5660f0c33f81cc",
-            "content": "sha256:0a68b0bf034a9c6937a663e5ae96ec6e70907e4abde4a09914aa6b6a4a05376f",
+            "blob": "85d8b83e36d2aba7048366396e8ed106b5f2c93e",
+            "content": "sha256:46e3e4786b4527eb0c171bb1106b3729b770536b9c93b73a7a275e5df998fab1",
             "locator": {
               "kind": "file"
             }
@@ -38,12 +38,12 @@
       ]
     },
     "4": {
-      "note": "The canonical tool contract names the task's own document for a Curator or a Consolidator and the commanding sprint or standalone master for other authorized callers.\n\nAnchor: \"mcp/src/agents_remember/package_data/runtime/docs/tool-details.md\"",
+      "note": "The canonical tool contract names the task's own document for a Curator or a Consolidator and the commanding sprint or standalone master for other authorized callers.",
       "targets": [
         {
           "anchor": {
-            "blob": "fd25cf8a4550f4809eb749187e5660f0c33f81cc",
-            "content": "sha256:0a68b0bf034a9c6937a663e5ae96ec6e70907e4abde4a09914aa6b6a4a05376f",
+            "blob": "85d8b83e36d2aba7048366396e8ed106b5f2c93e",
+            "content": "sha256:46e3e4786b4527eb0c171bb1106b3729b770536b9c93b73a7a275e5df998fab1",
             "locator": {
               "kind": "file"
             }

@@ -161,12 +161,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "445e4a0267304605e94e9b6d9c73a03e14b0719f",
-            "content": "sha256:ca21a8e0f3b8eb348fd228b5ed0f7c24a7ccb623908ecae98c69414d0f2009b8",
+            "blob": "b66ccfac2cce4706bb88cff02ea1fb960a447795",
+            "content": "sha256:e02d1d874979dd409250ed93b2c7d81164dfe3cca61f5f4bca5d419d3bcc3a98",
             "locator": {
-              "end": 184,
+              "end": 238,
               "kind": "line_range",
-              "start": 83
+              "start": 87
             },
             "path": "mcp/src/agents_remember/memory_quality/converted_check.py"
           },

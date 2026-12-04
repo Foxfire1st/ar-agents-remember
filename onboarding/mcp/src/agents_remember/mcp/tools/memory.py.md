@@ -41,8 +41,7 @@ Previews and actual operations retain their separate authority and dry-run seman
 The citation-fix adapter forwards optional `contract_path` unchanged to the application owner.
 That owner admits the ordinary leaf route or measured pre-baseline route. The application
 result and full-detail log retain scalar `admission`; the ordinary citation status whitelist
-does not currently project it, and completion does not merge omitted fields back into the answer. The exact configured-contract-authority catch stays narrow. For a legacy-format refusal,
-`_carry_legacy_refusal` additionally carries the central `code` and conversion `detail` into the public answer: a whole-result log alone does not tell the caller how to recover. Ordinary failed converted fixes project stale, unreadable and authoring-refused entries only; the removed migration and old-format repair-list projections do not supply another repair route.
+does not currently project it, and completion does not merge omitted fields back into the answer. The exact configured-contract-authority catch stays narrow. Inline projection is delegated to `application/citation_fix_answer.py::citation_fix_answer` (aliased as `_citation_fix_answer`), where `carry_legacy_refusal` additionally carries the central `code` and conversion `detail` into the public answer: a whole-result log alone does not tell the caller how to recover. Ordinary failed converted fixes project stale, unreadable and authoring-refused entries only (plus converted `authoringSummary`/`rewrittenSidecarsSample` and `judgmentByFile`); the removed migration and old-format repair-list projections do not supply another repair route.
 
 
 - The retained citation-fix payload forwards the optional contract and translates only configured-contract authority mismatch.
@@ -87,7 +86,9 @@ The configured-contract-authority catch in the synchronous computation stays nar
 
 
 
+
 - Completed preview projections retain ordinary citation counts and failure work orders. [3]
+
 
 
 
@@ -167,14 +168,9 @@ canonical application owner now lives at `application.memory_quality.controller`
 package extraction only: sync/start/poll semantics and response finalization remain owned by that
 controller.
 
-## 260928-MIK-L37 The Converted Citation Fix Response Is Bounded
+## 260928-MIK-L37 Historical Bounded Citation Fix Note (Superseded by `citation_fix_answer`)
 
-`citation_fix_payload` passes the tool's result through `bounded_citation_fix`. For a converted tree's result
-(`status: "converted"`) every list is capped at `MAX_INLINE_CITATION_ITEMS` (50): `stale`, `rewrittenSidecars` and
-`unreadableSidecars`, and inside `authoring` `authoredCards`, `createdSidecars`, `unresolvedTargets` and `refused`
-(`_bounded_lists`). Each list gets `<name>Count` with the full number; `truncated` names the capped lists, and
-`truncatedNote` says how to get the rest: name one card, or run the command line's dry run. An unconverted tree's
-result is passed through unchanged, because its complete repair list is that fixer's contract.
+Historically (MIK-L37), `citation_fix_payload` used the local 50-entry `_bounded_citation_fix` / `_bounded_lists` helpers (`MAX_INLINE_CITATION_ITEMS = 50`). Those helpers remain defined in `mcp/tools/memory.py` as retained uncalled legacy helpers, superseded on the public delivery path by `application/citation_fix_answer.py::citation_fix_answer` (`TOOL_ANSWER_STATUS_ENTRY_MAX = 10` failure slices, converted `authoringSummary` and bounded `rewrittenSidecarsSample`, and `judgmentByFile`), while retaining the full application result for the daily tool log.
 
 
 - The bounded citation-fix helper caps a converted tree's lists and passes a legacy result through; the delivered answer is the capped status projection and the whole result is kept for the log.
@@ -196,8 +192,8 @@ sibling answer to the same condition carries. Every other error, an `AuthorityEr
 propagates unchanged: the entry point answers only the one condition the product knows how to
 name, and any other failure still raises and loses the envelope. `ENVELOPE_LOSING_RAISERS` stays
 empty because the sweep's probe meets only that condition. The refusal is built once, so the
-adapter cannot answer the same condition two ways; `citation_fix`'s answer still passes through
-`bounded_citation_fix`.
+adapter cannot answer the same condition two ways; `citation_fix`'s inline answer now passes through
+`application/citation_fix_answer.py::citation_fix_answer` (the retained `_bounded_citation_fix` helper is uncalled on the public delivery path).
 
 - The retained citation-fix adapter's configured-contract-authority refusal names the status and next action; the former MCP migration caller is retired.
 

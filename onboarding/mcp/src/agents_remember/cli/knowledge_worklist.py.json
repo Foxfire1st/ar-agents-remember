@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "3a2b1906f327d96434b20f6dcb13a485f45068c2",
+        "blob": "abd56ff1b0bbd5429ef9f78d1d5c32451a4d3a27",
         "content": "sha256:69a7ccbc93cc2ec752a330f4fb4915015e3d5ea72ccf9567bd79b6fb541b1f55",
         "locator": {
           "kind": "symbol",
@@ -26,8 +26,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3a2b1906f327d96434b20f6dcb13a485f45068c2",
-            "content": "sha256:8244ace3de6c4748cd6d2e5be6e43be96add49dd84dac3bbefcb1223a6a6b99f",
+            "blob": "abd56ff1b0bbd5429ef9f78d1d5c32451a4d3a27",
+            "content": "sha256:d880aeb7f46be331f0292d7845eda7d7e85f6eee558fdb5d5b89cebcaf18b097",
             "locator": {
               "end": 24,
               "kind": "line_range",
@@ -39,12 +39,12 @@
       ]
     },
     "2": {
-      "note": "The arguments.\n\nAnchor: `add_arguments`",
+      "note": "The arguments.",
       "targets": [
         {
           "anchor": {
-            "blob": "3a2b1906f327d96434b20f6dcb13a485f45068c2",
-            "content": "sha256:0838bc70534e6e0b6df410b883db075dc6fd3b5858fef92f8cab350fcb559dcf",
+            "blob": "abd56ff1b0bbd5429ef9f78d1d5c32451a4d3a27",
+            "content": "sha256:97cd344f19d42b6c31f34c24424242951f78e50312d434da1b2784252ae9001c",
             "locator": {
               "kind": "file"
             }
@@ -58,7 +58,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3a2b1906f327d96434b20f6dcb13a485f45068c2",
+            "blob": "abd56ff1b0bbd5429ef9f78d1d5c32451a4d3a27",
             "content": "sha256:d4f54dc8008b285ae05cfc7860016174e02788e275bc255899979b976e8f8008",
             "locator": {
               "kind": "symbol",
@@ -70,12 +70,12 @@
       ]
     },
     "4": {
-      "note": "The optional coordination root for requirement endpoints (MIK-R14), in the usage line, the parser and the sides.\n\nAnchor: \"[--coordination-root DIR]\"; \"\\\"--coordination-root\\\",\"; \"coordination_root=args.coordination_root\"",
+      "note": "The optional coordination root for requirement endpoints (MIK-R14), in the usage line, the parser and the sides.",
       "targets": [
         {
           "anchor": {
-            "blob": "3a2b1906f327d96434b20f6dcb13a485f45068c2",
-            "content": "sha256:7384fda70a121a1f713351d73fed7287d5f8e8193978f8b4844f6c043e294f20",
+            "blob": "abd56ff1b0bbd5429ef9f78d1d5c32451a4d3a27",
+            "content": "sha256:27542a0cb95462216ae28289ae2fa158b77c6d7f27974e4015d27754d5f071f2",
             "locator": {
               "end": 8,
               "kind": "line_range",
@@ -86,7 +86,7 @@
         },
         {
           "anchor": {
-            "blob": "3a2b1906f327d96434b20f6dcb13a485f45068c2",
+            "blob": "abd56ff1b0bbd5429ef9f78d1d5c32451a4d3a27",
             "content": "sha256:c16ca13c32b9b61774b47f3b9dd71403cc12a0f975d01e0abfe1ffe382d42fe5",
             "locator": {
               "end": 73,
@@ -98,12 +98,12 @@
         },
         {
           "anchor": {
-            "blob": "3a2b1906f327d96434b20f6dcb13a485f45068c2",
+            "blob": "abd56ff1b0bbd5429ef9f78d1d5c32451a4d3a27",
             "content": "sha256:cff05fda093f70e53fc6d8e5b07161800e184ce55dc71c3c006e58b9aac600fd",
             "locator": {
-              "end": 118,
+              "end": 124,
               "kind": "line_range",
-              "start": 118
+              "start": 124
             }
           },
           "kind": "code"
@@ -111,12 +111,12 @@
       ]
     },
     "5": {
-      "note": "The run and its exit status.\n\nAnchor: `run`",
+      "note": "The run and its exit status.",
       "targets": [
         {
           "anchor": {
-            "blob": "3a2b1906f327d96434b20f6dcb13a485f45068c2",
-            "content": "sha256:0838bc70534e6e0b6df410b883db075dc6fd3b5858fef92f8cab350fcb559dcf",
+            "blob": "abd56ff1b0bbd5429ef9f78d1d5c32451a4d3a27",
+            "content": "sha256:97cd344f19d42b6c31f34c24424242951f78e50312d434da1b2784252ae9001c",
             "locator": {
               "kind": "file"
             }

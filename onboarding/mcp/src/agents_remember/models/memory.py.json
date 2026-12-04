@@ -26,7 +26,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d592744457672d63c98c24155c44b0b334a464fc",
+            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
             "content": "sha256:b9c3b6fbb6f4b5ae523ee6888de143b18da1674d8d42ec868401b25daea26060",
             "locator": {
               "kind": "symbol",
@@ -38,7 +38,7 @@
         },
         {
           "anchor": {
-            "blob": "d592744457672d63c98c24155c44b0b334a464fc",
+            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
             "content": "sha256:d66282011e6104457e201a03a8626244577dc026812a91ef41972743328fa8d1",
             "locator": {
               "kind": "symbol",
@@ -50,7 +50,7 @@
         },
         {
           "anchor": {
-            "blob": "d592744457672d63c98c24155c44b0b334a464fc",
+            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
             "content": "sha256:daf3217ecae8b4eaad292db942e50c17acee95b05ae749a557801f04457bc3a2",
             "locator": {
               "kind": "symbol",
@@ -62,12 +62,12 @@
         },
         {
           "anchor": {
-            "blob": "d592744457672d63c98c24155c44b0b334a464fc",
+            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
             "content": "sha256:859092a84cc90e617f1aa354f948de9c8b7574016de937fbaedf26de3f050c22",
             "locator": {
-              "end": 329,
+              "end": 331,
               "kind": "line_range",
-              "start": 321
+              "start": 323
             },
             "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
           },
@@ -75,12 +75,12 @@
         },
         {
           "anchor": {
-            "blob": "d592744457672d63c98c24155c44b0b334a464fc",
+            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
             "content": "sha256:29dcfa5d07b87f17f15e90303d889e700849a94090bab97105f06c5acab94f70",
             "locator": {
-              "end": 338,
+              "end": 340,
               "kind": "line_range",
-              "start": 330
+              "start": 332
             },
             "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
           },
@@ -88,12 +88,12 @@
         },
         {
           "anchor": {
-            "blob": "d592744457672d63c98c24155c44b0b334a464fc",
+            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
             "content": "sha256:2381491880d675d8dd4d82dae3f0a85c07b093cbcb0c8d7fbcba954c6720e59a",
             "locator": {
-              "end": 347,
+              "end": 349,
               "kind": "line_range",
-              "start": 339
+              "start": 341
             },
             "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
           },
@@ -118,12 +118,12 @@
       ]
     },
     "2": {
-      "note": "Other memory MCP application entry points retain drift, citation, route-index, baseline, and carryover ownership; memory_init_tool is re-exported from memory_initialization.py.\n\nAnchor: “drift_check_tool”",
+      "note": "Other memory MCP application entry points retain drift, citation, route-index, baseline, and carryover ownership; memory_init_tool is re-exported from memory_initialization.py. Anchor: `drift_check_tool`",
       "targets": [
         {
           "anchor": {
-            "blob": "e19e9c32dd2b8baa9cd36a765da35da1951e217e",
-            "content": "sha256:0d2d7de2a46b62011cda2d14fdacb54c9e5e8b97dd1e1a78ff1d67e5b5655b04",
+            "blob": "6df0389c7b3410f6306ee387c202f329fe14574c",
+            "content": "sha256:a17ad784b8d911406f4dcc292a9cc53551c86f1daec6c87b75475716e4c926f6",
             "locator": {
               "kind": "file"
             },

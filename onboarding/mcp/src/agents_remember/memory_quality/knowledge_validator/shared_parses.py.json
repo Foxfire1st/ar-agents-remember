@@ -1,0 +1,74 @@
+{
+  "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/shared_parses.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "a68f86a1a782aa0bba01a7993a848bf848efc313",
+        "content": "sha256:77dce5ed6440a87322b26cca92e61ba3417c69e1e122abd4132a7e4682c044fa",
+        "locator": {
+          "kind": "symbol",
+          "name": "CallParsePool"
+        }
+      },
+      "id": "RLZ-9JGXBJ",
+      "invariant": "INV-2NCG51",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-2NCG51",
+        "leaf": "261204-CUR-L1"
+      },
+      "rationale": "Per-call pool sharing parsed trees, separate lenient base sidecars, working candidates, and byte-probed cross-CodeTree anchor observations without cross-call retention.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`CallParsePool` keeps strict `parsed_tree` and `lenient_sidecars` tables separate, records per-call `working_candidate` trees, and verifies cross-`CodeTree` anchor observation reuse.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "a68f86a1a782aa0bba01a7993a848bf848efc313",
+            "content": "sha256:77dce5ed6440a87322b26cca92e61ba3417c69e1e122abd4132a7e4682c044fa",
+            "locator": {
+              "kind": "symbol",
+              "name": "CallParsePool"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`_probe_code_tree` reads every cited path from the target `CodeTree`, capturing `SourceFileUnavailableError` and byte mismatches so only changed paths recompute.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "a68f86a1a782aa0bba01a7993a848bf848efc313",
+            "content": "sha256:9078391cea5e28b9db7f1be78bd1a549868e1c121d342f0463c2c0ccca2cdde1",
+            "locator": {
+              "kind": "symbol",
+              "name": "_probe_code_tree"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`_ObservedAnchors` pairs cached `AnchorObservation` tuples with `candidate_files`, `extractor_version`, and per-path `observed_bytes` for sound reuse checks.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "a68f86a1a782aa0bba01a7993a848bf848efc313",
+            "content": "sha256:fe1298b275615c0cd3ae789ca65bf89ac7262fce9302249dbac96864b4136636",
+            "locator": {
+              "kind": "symbol",
+              "name": "_ObservedAnchors"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

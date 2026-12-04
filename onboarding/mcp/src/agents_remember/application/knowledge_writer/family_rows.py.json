@@ -197,7 +197,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8619444bc5d35668016e653d1fd9caeffc01db67",
+            "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
             "content": "sha256:96d075953c0a2916155ee0f174469a093968d82b8e8a7fece8253cf93abac369",
             "locator": {
               "kind": "symbol",
@@ -209,8 +209,8 @@
         },
         {
           "anchor": {
-            "blob": "e96a62d1b4bf82f69de846091aa53d2edc8974bd",
-            "content": "sha256:c93e9f8e1226cebb4fdcb8667dc563ec54994545865fde21db88acc63d5a7aaf",
+            "blob": "868c6c6c157e1a9ea249766adb0cf5a917137fad",
+            "content": "sha256:c807295b1e87f26c14fd7b476ea0a86a62a575f9935653107939379c874554a4",
             "locator": {
               "kind": "symbol",
               "name": "write_knowledge"

@@ -76,8 +76,8 @@
       "alternative": 1,
       "relation": "reconsider_on",
       "target": {
-        "blob": "465db48b9ea2d0e270a7a0ea6c6d3b9e076b1de1",
-        "content": "sha256:f4f860816a824c1db200512883e43491eaf6681966dbf629c95c902825372052",
+        "blob": "e383714262cb000aae9e21cb9b8a72933f42f2fe",
+        "content": "sha256:9ebbdec95c7b0ae3809b0e7e685a9b9caa2ee91734ccf9893b53fea853d9e512",
         "locator": {
           "kind": "file"
         },
@@ -123,22 +123,19 @@
     "leaf": "260928-MIK-L59",
     "task": "260928-MIK"
   },
-  "revision": 13,
+  "revision": 14,
   "schema": "ar-decision/v1",
   "status": "active",
   "supersedes": [],
   "writer": {
-    "at": "2026-11-30T01:03:39+01:00",
+    "at": "2026-12-04T14:38:07+01:00",
     "by": "agent",
-    "effort": "unknown",
-    "harness": "hermes",
-    "leaf": "261128-LRL-L6",
-    "model": "deepseek:deepseek-flash",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261204-CUR-L1",
+    "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "45e84767-ad21-4f0c-86d1-8248bf1084b8",
-    "task": "261128-LRL",
-    "unknown": {
-      "effort": "the launch receipt does not hold the effort"
-    }
+    "seat": "12041356-0003-4000-8000-261204000003",
+    "task": "261204-CUR"
   }
 }

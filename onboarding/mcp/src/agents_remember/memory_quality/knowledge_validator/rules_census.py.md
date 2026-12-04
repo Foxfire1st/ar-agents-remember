@@ -15,11 +15,8 @@ imports it next to the other rule modules, so every place the validator runs (`v
 
 ### Logic
 
-- `_findings(context)` runs `check_censuses` once per validation over the candidate, the bases and the
-  validator's `record_ids`, and caches the findings; each registered rule (`_rule_check`) yields only its
-  own rule's findings as registry `Finding`s.
-- The cache is `_FINDINGS: dict[id(context), (weakref.ref(context), findings)]`, read with one `dict.get`,
-  and each entry is removed by `weakref.finalize` when its context is collected (review R1 finding 3).
+- Upfront single-pass census evaluation runs once per validation inside `context_builder.py::_census_findings_by_rule` and stores grouped findings on `context.artifacts.census_findings_by_rule`.
+- Each registered rule (`_rule_check`) reads `context.artifacts.census_findings_by_rule.get(rule_id, ())` when `context.artifacts` is populated, falling back to `check_censuses` only when `context.artifacts is None` (bare `ValidationContext` construction). No module-level `_FINDINGS` weakref cache exists.
 
 ### Conventions
 
@@ -27,8 +24,7 @@ imports it next to the other rule modules, so every place the validator runs (`v
 
 ### Invariants And Boundaries
 
-- The cache holds only findings, never a tree, so no tree outlives its validation.
-- A reused `id()` cannot hit a stale entry: the weak-reference identity check fails.
+- Census findings live strictly on the per-call frozen `ValidationContext.artifacts` with zero module-global or cross-call mutable state.
 
 ### Todos
 
@@ -48,16 +44,16 @@ No configured live documentation source was available for this pass.
 
 ### Repo-Internal References
 
-The cache and the registration.
+The upfront census artifacts and registration.
 
-- One check per validation, cached by context identity with a weak reference. [1]
-- Each rule yields its own findings. [2]
+- Upfront single-pass census evaluation runs once per validation in `_census_findings_by_rule` and stores grouped findings on `context.artifacts.census_findings_by_rule`; no module-level `_FINDINGS` cache exists. [1]
+- `_rule_check` reads `context.artifacts.census_findings_by_rule` (falling back to `check_censuses` when `artifacts is None`) and yields only its own rule's findings. [2]
+
 - The registration, one rule per census rule. [3]
 
 - The census rules are registered and refusing. [4]
 
-
-- The cache keeps no tree after validation. [5]
+- `test_knowledge_census_files.py` verifies that no module-level `_FINDINGS` cache exists on `rules_census` and that census findings come from per-call `ValidationArtifacts`. [5]
 
 
 ### Cross-Repo References

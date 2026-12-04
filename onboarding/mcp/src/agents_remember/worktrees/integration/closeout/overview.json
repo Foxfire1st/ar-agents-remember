@@ -124,8 +124,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c45550cd0f72a0dadab2cb947e05a6f6ce830b6e",
-            "content": "sha256:533b8b7d1221cb054d02c816c806974f5f951c45c3a73340befc38f496c4143d",
+            "blob": "efc71960471afd1edde992b471219657394fc651",
+            "content": "sha256:7f260c827dab5899b5ee03ebb6cf44b796ee7b611919a8744ef7e3d73df77fcc",
             "locator": {
               "kind": "file"
             },
@@ -166,7 +166,7 @@
         },
         {
           "anchor": {
-            "blob": "f9803f99ec17984b37829a2d4af77fd2a521764a",
+            "blob": "05e26638bc1b5d283cc5d9dcdaa5d744605c1d82",
             "content": "sha256:df0e03ef66b1da9148ea7063847a2e3c40e3c518f0417c5e7b1c4acc5ca32a14",
             "locator": {
               "end": 34,
@@ -254,12 +254,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d592744457672d63c98c24155c44b0b334a464fc",
+            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
             "content": "sha256:9b6b7ee6b87713f63d4da3ef60a5236fd59612fa7f09a3942367eeee6b039bf8",
             "locator": {
-              "end": 716,
+              "end": 733,
               "kind": "line_range",
-              "start": 708
+              "start": 725
             },
             "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
           },
@@ -267,12 +267,12 @@
         },
         {
           "anchor": {
-            "blob": "d592744457672d63c98c24155c44b0b334a464fc",
+            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
             "content": "sha256:84986dea920d27ff5e8cfc296e977cea5b92685c057771a8a7999d7e90ce4053",
             "locator": {
-              "end": 965,
+              "end": 955,
               "kind": "line_range",
-              "start": 902
+              "start": 892
             },
             "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
           },

@@ -1,0 +1,158 @@
+{
+  "path": "mcp/tests/test_mqc_route_a_parity.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "5019bb28c22a5c3f6f118342c773507d248889c9",
+        "content": "sha256:de5a0041a496c1a11d31166dbdf141e3e5a37815b3631485a1650dc946ab1c56",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_divergent_independent_verdicts_share_one_pool_without_conflation"
+        }
+      },
+      "facet": "Divergent LeafCommit gate and non-publication converted_check verdicts remain independent when sharing one CallParsePool.",
+      "id": "PRF-0AW3QK",
+      "invariant": "INV-2NCG51",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-2NCG51",
+        "leaf": "261204-CUR-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "5019bb28c22a5c3f6f118342c773507d248889c9",
+        "content": "sha256:7c0390d666420ad071038b610d14c6b3032d672955108d54043bd11e5ba29791",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_gate_memo_does_not_retain_pool_and_working_tree_divergence_re_parses"
+        }
+      },
+      "facet": "GATE_MEMO does not retain CallParsePool references and working-tree divergence triggers fresh parsing.",
+      "id": "PRF-8K0Y8Y",
+      "invariant": "INV-2NCG51",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-2NCG51",
+        "leaf": "261204-CUR-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "5019bb28c22a5c3f6f118342c773507d248889c9",
+        "content": "sha256:a12267f47edd0cea1c5a340b0fc397a713be4f0950243219aa36f13a754edd1c",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_shared_pool_route_a_gate_and_converted_check_parity"
+        }
+      },
+      "facet": "Shared CallParsePool yields byte-identical gate, net_stale_entries, converted_knowledge_check, and without_proof outputs with zero redundant parses.",
+      "id": "PRF-AS85W7",
+      "invariant": "INV-2NCG51",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-2NCG51",
+        "leaf": "261204-CUR-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "5019bb28c22a5c3f6f118342c773507d248889c9",
+        "content": "sha256:957be95804e2b7dd681aa9514f97bdb34311e332765b11d8034b33fa9a04daee",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_cross_code_tree_mik_r212_parity_and_unreadable_fast_path"
+        }
+      },
+      "facet": "Cross-CodeTree anchor observation reuse matches uncached MIK-R212 observations across gitignored, binary, oversized, symlink, and absent files.",
+      "id": "PRF-E41AYG",
+      "invariant": "INV-2NCG51",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-2NCG51",
+        "leaf": "261204-CUR-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "5019bb28c22a5c3f6f118342c773507d248889c9",
+        "content": "sha256:6575d12b38c02fff4240f378f61ecece74f728fbf53cfcf69e7a6b9d8aa39be1",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_mqc_publishing_candidate_guard_rejects_mid_run_mutation_before_without_proof"
+        }
+      },
+      "facet": "Publishing candidate guards reject mid-run memory mutations before _without_proof consumes the pool.",
+      "id": "PRF-F0KJPD",
+      "invariant": "INV-2NCG51",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-2NCG51",
+        "leaf": "261204-CUR-L1"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Proves `invariants_without_proof_from_parsed` matches SQLite `invariants_without_proof` across legacy statuses, corrupt/duplicate/mismatch/non-canonical files, and unconverted trees.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5019bb28c22a5c3f6f118342c773507d248889c9",
+            "content": "sha256:d3f4330c659007dd3c86abb37a0ac3e8c05640804ab80b8223e2f1045a584bba",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_invariants_without_proof_from_parsed_matches_sqlite_across_all_edge_cases"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "Verifies cross-`CodeTree` `observations_for` and `reference_anchors.census` parity across gitignored, binary, oversized, symlink, absent, and corrupt-sidecar cases.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5019bb28c22a5c3f6f118342c773507d248889c9",
+            "content": "sha256:957be95804e2b7dd681aa9514f97bdb34311e332765b11d8034b33fa9a04daee",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_cross_code_tree_mik_r212_parity_and_unreadable_fast_path"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "Proves shared `CallParsePool` gives byte-identical gate, `net_stale_entries`, `converted_knowledge_check`, and `without_proof` results with zero redundant parses or SQLite builds.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5019bb28c22a5c3f6f118342c773507d248889c9",
+            "content": "sha256:a12267f47edd0cea1c5a340b0fc397a713be4f0950243219aa36f13a754edd1c",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_shared_pool_route_a_gate_and_converted_check_parity"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "Verifies independent `LeafCommit` vs non-publication verdicts share a pool without conflation and publishing candidate guards refuse mid-run mutations before `_without_proof`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "5019bb28c22a5c3f6f118342c773507d248889c9",
+            "content": "sha256:6575d12b38c02fff4240f378f61ecece74f728fbf53cfcf69e7a6b9d8aa39be1",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_mqc_publishing_candidate_guard_rejects_mid_run_mutation_before_without_proof"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

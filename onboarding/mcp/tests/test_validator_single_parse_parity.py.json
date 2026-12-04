@@ -1,0 +1,71 @@
+{
+  "path": "mcp/tests/test_validator_single_parse_parity.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Proves `validate_tree` performs 1 candidate parse and 0 base parses on clean candidates and at most 1 full and 1 lenient parse per base when every base-dependent rule fires.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "a35a9cacdeb08ad1cc722330b896c216ad84733f",
+            "content": "sha256:074e1ad0b30470587a9aaa9cddfb4e5de15adaff2c15c47692814ce2b96a0d94",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_validate_tree_parse_count_bounds_on_clean_and_dirty_candidates"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "Proves mislocated base sidecars remain separate between `CallParsePool.parsed_tree` and `lenient_sidecars` across single-base and two-base merges.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "a35a9cacdeb08ad1cc722330b896c216ad84733f",
+            "content": "sha256:192adb2a84916bd02c1f9ee432ac5b9f68ce140933bc3307ac26e6e6472c3994",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_mislocated_base_sidecar_stays_separate_between_lenient_and_full_parse"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "Proves `knowledge_integrity_check` parses the memory tree once and matches CLI `routes_report` (plus non-Git `unavailable` suggestion state).",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "a35a9cacdeb08ad1cc722330b896c216ad84733f",
+            "content": "sha256:57d0b19c358113c3a8b481bed7a2f5c6b0e87de98dbc4a601d8588b8c01e3262",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_kic_single_parse_and_cli_routes_report_parity"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "Proves dirty two-base merge validation (sync, `leaf_publication=True`, and `LeafCommit`) matches unartifacted rule execution across all carried, new, and frozen rules.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "a35a9cacdeb08ad1cc722330b896c216ad84733f",
+            "content": "sha256:48d3e8e24ced0354576f06a213eca993aa88b8b11c7ad21e61879ee1d8473c3a",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_dirty_two_base_merge_matches_unartifacted_rule_execution"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

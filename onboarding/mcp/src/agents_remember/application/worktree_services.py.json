@@ -89,12 +89,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "286123554d30644e94c3765490512c8a701fd5ed",
+            "blob": "a703a96aa325835064c0cedb52298bcaa2fcf01d",
             "content": "sha256:1ff58e949ac75e1df0d582965ccbc0e88b80755391158cdf67fbacf2f6e31ff7",
             "locator": {
-              "end": 214,
+              "end": 226,
               "kind": "line_range",
-              "start": 205
+              "start": 217
             },
             "path": "mcp/src/agents_remember/application/knowledge_worklist/leaf_completion.py"
           },
@@ -243,12 +243,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "286123554d30644e94c3765490512c8a701fd5ed",
+            "blob": "a703a96aa325835064c0cedb52298bcaa2fcf01d",
             "content": "sha256:1ff58e949ac75e1df0d582965ccbc0e88b80755391158cdf67fbacf2f6e31ff7",
             "locator": {
-              "end": 214,
+              "end": 226,
               "kind": "line_range",
-              "start": 205
+              "start": 217
             },
             "path": "mcp/src/agents_remember/application/knowledge_worklist/leaf_completion.py"
           },

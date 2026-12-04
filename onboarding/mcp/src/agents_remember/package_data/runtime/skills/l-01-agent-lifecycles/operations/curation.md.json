@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "ac25d65e1ba48e2e230d20f38f7a4ff20cbd6356",
-        "content": "sha256:1a4b2a640a7cb51982db0eeecab16d9bb65b31745980be6ec90c120cc338f690",
+        "blob": "183e8a73ca46ecc71a12e0176a7bb318d7efb9f0",
+        "content": "sha256:0c8b62de0c78bbcc52f65615255a889f94e31bb476c0352ee8af35df9d8e124e",
         "locator": {
           "kind": "file"
         }
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "ac25d65e1ba48e2e230d20f38f7a4ff20cbd6356",
+        "blob": "183e8a73ca46ecc71a12e0176a7bb318d7efb9f0",
         "content": "sha256:de1372d7b5482f0ab0340e49130f58713c468baf6f7101a151adf96dc55aa208",
         "locator": {
           "end": 30,
@@ -62,7 +62,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ac25d65e1ba48e2e230d20f38f7a4ff20cbd6356",
+            "blob": "183e8a73ca46ecc71a12e0176a7bb318d7efb9f0",
             "content": "sha256:ca0a8ffcd1e71b7c1738e083a0af38ec825eb253b1098b9185bef29588888edc",
             "locator": {
               "end": 36,
@@ -111,12 +111,12 @@
       ]
     },
     "4": {
-      "note": "Curation requires the complete memory-quality operation, the Manager leaf closeout dependent-document read (`view=\"dependent\"`, `staleOnly=true`) recorded in the curation report, repair or blocked escalation of every Curator-actionable finding, and the independent fact-check before handover.\n\nAnchor: `memory_quality_check`",
+      "note": "Curation requires the complete memory-quality operation, the Manager leaf closeout dependent-document read (`view=\"dependent\"`, `staleOnly=true`) recorded in the curation report, repair or blocked escalation of every Curator-actionable finding, and the independent fact-check before handover.",
       "targets": [
         {
           "anchor": {
-            "blob": "ac25d65e1ba48e2e230d20f38f7a4ff20cbd6356",
-            "content": "sha256:0151dbe4e99b26af416eb3ad36dc70fb596ca7dbc734d503e6eb1e3f6651d295",
+            "blob": "183e8a73ca46ecc71a12e0176a7bb318d7efb9f0",
+            "content": "sha256:5d6c940c8baeb801aea32abf3fcb5070a4ff0b9e68d006b6d7712d56afba0181",
             "locator": {
               "end": 24,
               "kind": "line_range",
@@ -163,7 +163,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ac25d65e1ba48e2e230d20f38f7a4ff20cbd6356",
+            "blob": "183e8a73ca46ecc71a12e0176a7bb318d7efb9f0",
             "content": "sha256:ca0a8ffcd1e71b7c1738e083a0af38ec825eb253b1098b9185bef29588888edc",
             "locator": {
               "end": 36,
@@ -199,8 +199,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ac25d65e1ba48e2e230d20f38f7a4ff20cbd6356",
-            "content": "sha256:54ebec4f4c24f2266ab34159f3deef99b0111f75e48563ebaf211c0fcfe66fcd",
+            "blob": "183e8a73ca46ecc71a12e0176a7bb318d7efb9f0",
+            "content": "sha256:7086c05647fa173147448d6fc768794f4498d59ff6ba726c2611f0329afbcde8",
             "locator": {
               "end": 12,
               "kind": "line_range",
@@ -229,8 +229,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ac25d65e1ba48e2e230d20f38f7a4ff20cbd6356",
-            "content": "sha256:a0728e2cd4447da23459caac1580c874ddfc3c5f591013f67833c043db6310e0",
+            "blob": "183e8a73ca46ecc71a12e0176a7bb318d7efb9f0",
+            "content": "sha256:a98627e962b85bacfe96d4678ab9d9d74c0187c8f679c304df619210573138e0",
             "locator": {
               "end": 24,
               "kind": "line_range",

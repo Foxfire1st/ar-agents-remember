@@ -1,0 +1,126 @@
+{
+  "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/obligations.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "e5f67c23e353ae80171a012b7d92687a22612b14",
+        "content": "sha256:cdd8da8355bd7ca5ae27d66f44fdebc2860d81c8d0a40ceebd929c93bbdf5c5c",
+        "locator": {
+          "kind": "symbol",
+          "name": "build_obligations"
+        }
+      },
+      "id": "RLZ-6454H2",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-4JD2MT",
+        "leaf": "261204-CUR-L1"
+      },
+      "rationale": "Projects all 10 non-core worklist kinds, R198.1 anchors, DFR-* deferrals, and B..C-touched stale DPD-* dependents purely in memory with zero SQLite.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "e5f67c23e353ae80171a012b7d92687a22612b14",
+        "content": "sha256:e23a368f9c05ebb5a3930bedfefde018f3ca94124590e4989ae6fc214fb4b35d",
+        "locator": {
+          "kind": "symbol",
+          "name": "degraded_obligations"
+        }
+      },
+      "id": "RLZ-CJ97VV",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-4JD2MT",
+        "leaf": "261204-CUR-L1"
+      },
+      "rationale": "Degrades only the obligations projection on error while preserving complete core linkedItems and unexplainedHunks.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "e5f67c23e353ae80171a012b7d92687a22612b14",
+        "content": "sha256:bcb16370c170cba68cdcef0e22212c2d59841ce987eed2b26aeb13d51c773558",
+        "locator": {
+          "kind": "symbol",
+          "name": "obligation_mcp_summary"
+        }
+      },
+      "id": "RLZ-VKXE85",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-4JD2MT",
+        "leaf": "261204-CUR-L1"
+      },
+      "rationale": "Produces compact whole-population obligations counts for the bounded curation_bundle MCP inline answer.",
+      "role": "presentation"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`build_obligations` assembles non-core worklist items, `R198.1` reference anchors, `DFR-*` deferral findings, and touched vs unrelated stale dependents purely in memory without SQLite.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e5f67c23e353ae80171a012b7d92687a22612b14",
+            "content": "sha256:cdd8da8355bd7ca5ae27d66f44fdebc2860d81c8d0a40ceebd929c93bbdf5c5c",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_obligations"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`_non_core_worklist_items` projects every worklist item outside `CORE_PROJECTED_KINDS` with exact candidate-first `recordPath` and public `knowledge_write` action cues.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e5f67c23e353ae80171a012b7d92687a22612b14",
+            "content": "sha256:852ecb1b76f9080e4480fffa095d588dc6bea2d3bf2758a6ab3d114c2c4fd838",
+            "locator": {
+              "kind": "symbol",
+              "name": "_non_core_worklist_items"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`_deferrals` evaluates `deferral_gate_findings` over `GateContext`, converts `RUN_INCOMPLETE` to `CurationBundleUnreadable`, and partitions blocking vs warning deferral rows.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e5f67c23e353ae80171a012b7d92687a22612b14",
+            "content": "sha256:bf057b63df3a826b801ab70c1f690de639553e44d8e9d386ffa678dd7b561eac",
+            "locator": {
+              "kind": "symbol",
+              "name": "_deferrals"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "`_dependents` invokes `dependent_movement` with `include_moving_commit=False` to separate `B..C`-touched stale `DPD-*` records from count-only unrelated pre-existing stale dependents.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e5f67c23e353ae80171a012b7d92687a22612b14",
+            "content": "sha256:59b27181a02d2037c0aedde347d4c988f04197cfc7373bc57b1f16b1c531e145",
+            "locator": {
+              "kind": "symbol",
+              "name": "_dependents"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

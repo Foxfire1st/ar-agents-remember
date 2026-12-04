@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "ddc0b0f2151bdab3e15b79aeae7f31f6915a3ddc",
-    "commit": "66a84d133dec7bee21303761ddc69ed02f5678a9",
+    "codeTree": "c27ebe074b794ab3899515045c38faa7ff5e3931",
+    "commit": "95bc4d0b3fba51b0896a45520f86e286228fc3df",
     "role": "curator",
-    "statement": "docs/guides/refresh-stale-onboarding.md holds unchanged at code 66a84d133 with L69 increment 3 freeze 4 (tree ddc0b0f2): tool_response.py changed only _without_repeated_enclosure deduplication of next.args against nextArgs, leaving onboarding refresh guidance and tool surfaces unchanged.",
-    "task": "261112-BUG-L69",
+    "statement": "Confirmed docs/guides/refresh-stale-onboarding.md at candidate tree c27ebe074b79: per-call authoring_code_scope and CallParsePool reuse preserve all refresh-stale-onboarding states, caps, and workflows.",
+    "task": "261204-CUR-L1",
     "uncommitted": true
   },
   "document": "docs/guides/refresh-stale-onboarding.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 9,
+  "revision": 10,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -41,35 +41,35 @@
       "path": "mcp/src/agents_remember/mcp/registration/memory.py"
     },
     {
-      "blob": "d57c9db3b908f183237e31804d2c25ac7f3faa88",
+      "blob": "fc31fede1c40731e7bb05ab8404229647ea2a248",
       "kind": "file",
       "path": "mcp/src/agents_remember/memory/conversion/card_authoring.py"
     },
     {
-      "blob": "4ecac2ccfc1c08ab4ba8c88ea03d670a854ec344",
+      "blob": "71b5486c84a7d4005a678411585de6db5a4c6432",
       "kind": "file",
       "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/rules_reference_anchors.py"
     },
     {
-      "blob": "e19e9c32dd2b8baa9cd36a765da35da1951e217e",
+      "blob": "6df0389c7b3410f6306ee387c202f329fe14574c",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/memory_tools.py"
     },
     {
-      "blob": "36aa5989757fc8517b3ab2ffb08bee770dd0154a",
+      "blob": "59f0950adc498d8c2077e66ba64365d719ee4a21",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/tool_response.py"
     }
   ],
   "writer": {
-    "at": "2026-12-01T12:11:07+01:00",
+    "at": "2026-12-04T14:38:07+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L69",
+    "leaf": "261204-CUR-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "8c4a1d3e-6b29-4f71-a3e8-120111560001",
-    "task": "261112-BUG"
+    "seat": "12041356-0003-4000-8000-261204000003",
+    "task": "261204-CUR"
   }
 }

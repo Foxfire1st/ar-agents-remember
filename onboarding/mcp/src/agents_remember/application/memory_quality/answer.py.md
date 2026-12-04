@@ -17,7 +17,7 @@ Results that executed the converted drift slot additionally expose the whole cut
 - The converted answer carries complete landing counts and bounded slim first rows without narrowing retained results. [5]
 
 
-Sync and completed-poll answers carry outcome, counts by finding kind, ordered blocking work orders and locations. Blocking rows are selected from repair findings, missing cards and stale indexes in repair-loop order; reasons are shortened only in the answer, not in the retained whole result. Start/poll outcomes preserve running/refused/completed state and scope-bound follow-up arguments. A failed coherence takeover keeps its code and next action, including task_doc for a missing task parent. A missing report is disclosed rather than treated as absence of findings.
+Sync and completed-poll answers carry outcome, counts by finding kind, ordered blocking work orders and locations. Blocking rows are selected from repair findings, missing cards and stale indexes in repair-loop order; reasons are shortened only in the answer (`QUALITY_REASON_MAX_CHARS = 115`, tightening to `QUALITY_DENSE_REASON_MAX_CHARS = 40` when `blockingByRule` exceeds `_QUALITY_DENSE_RULE_THRESHOLD = 4` rules), not in the retained whole result. Completed answers also attach whole-population grouped `blockingByRule` (with `blockingByRuleTruncated` when capped, via `tool_inline_summaries.summarize_quality_blocking`), `knowledgeGateSummary`, and `knowledgeWorklistSummary` when present. Start/poll outcomes preserve running/refused/completed state and scope-bound follow-up arguments. A failed coherence takeover keeps its code and next action, including task_doc for a missing task parent. A missing report is disclosed rather than treated as absence of findings.
 
 ### Compact proof and route-index cache diagnostics
 
@@ -44,10 +44,14 @@ details remain outside this compact selection.
 No Domain Documentation sources are configured; the evidence below is repository implementation or test assertions, not a new execution attestation.
 
 
+
 - Completed results retain status, blocking totals and report locations. [1]
 
 
+
+
 - The bounded blocking list preserves repair-loop order and whole-population count. [2]
+
 
 - A taken-over failure retains its own code and recovery action. [3]
 

@@ -4,7 +4,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "ebd9c7653054484424f0e2c8051ea300693daf93",
+        "blob": "b5f882f427589a9707167241ff2a15d56b7ce205",
         "content": "sha256:0500dc13f37074273efde1a8520cc828ae32946eb7875039c2ef5974d41bd017",
         "locator": {
           "kind": "symbol",
@@ -22,7 +22,25 @@
     },
     {
       "anchor": {
-        "blob": "ebd9c7653054484424f0e2c8051ea300693daf93",
+        "blob": "b5f882f427589a9707167241ff2a15d56b7ce205",
+        "content": "sha256:ce14401647fdaaa37088812167db18942354eb167bbe5239ca11d204c5eaf56d",
+        "locator": {
+          "kind": "symbol",
+          "name": "capture_candidate_side"
+        }
+      },
+      "id": "RLZ-APZ6KV",
+      "invariant": "INV-RQNDH6",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-RQNDH6",
+        "leaf": "261204-CUR-L1"
+      },
+      "rationale": "Call-scoped ContextVar capturing the parsed candidate KnowledgeSide during in-memory leaf_worklist recomputation and resetting on exit.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "b5f882f427589a9707167241ff2a15d56b7ce205",
         "content": "sha256:7451fad2a7395cbb0945efec59e2915caa9d695b48c363d98ac7d3e0e4a580f9",
         "locator": {
           "kind": "symbol",
@@ -40,7 +58,25 @@
     },
     {
       "anchor": {
-        "blob": "ebd9c7653054484424f0e2c8051ea300693daf93",
+        "blob": "b5f882f427589a9707167241ff2a15d56b7ce205",
+        "content": "sha256:af82232ac87f7f0a60ae86b3826fafc37edd588ec2d7f309fc064797db20046d",
+        "locator": {
+          "kind": "symbol",
+          "name": "leaf_worklist"
+        }
+      },
+      "id": "RLZ-HWT5QT",
+      "invariant": "INV-RQNDH6",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-RQNDH6",
+        "leaf": "261204-CUR-L1"
+      },
+      "rationale": "Evaluates the leaf worklist and gates persist_worklist strictly on persist=True so knowledge_write can resolve in memory with persist=False.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "b5f882f427589a9707167241ff2a15d56b7ce205",
         "content": "sha256:af82232ac87f7f0a60ae86b3826fafc37edd588ec2d7f309fc064797db20046d",
         "locator": {
           "kind": "symbol",
@@ -58,7 +94,7 @@
     },
     {
       "anchor": {
-        "blob": "ebd9c7653054484424f0e2c8051ea300693daf93",
+        "blob": "b5f882f427589a9707167241ff2a15d56b7ce205",
         "content": "sha256:6bb8a685a706a74e25cc76afc492ee242d76d3cfdbe41034c433f6a249b2fc68",
         "locator": {
           "kind": "symbol",
@@ -76,7 +112,7 @@
     },
     {
       "anchor": {
-        "blob": "ebd9c7653054484424f0e2c8051ea300693daf93",
+        "blob": "b5f882f427589a9707167241ff2a15d56b7ce205",
         "content": "sha256:0ee1bff09f9c1ac4c9b2652292c4128c77e1f7a83c79f79156a8dadddb857c68",
         "locator": {
           "kind": "symbol",

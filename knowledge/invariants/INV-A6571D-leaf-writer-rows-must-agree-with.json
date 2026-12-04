@@ -5,16 +5,16 @@
     ],
     "justification": "Without the persisted-subject and same-run governing-row checks, a syntactically plausible row could hide a changed record or answer no real item while appearing published. The boundary prevents that costly false completion before output is written, while retaining the explicit non-leaf/raise exemptions."
   },
-  "applicability": "Ordinary converted-memory leaf Writer runs consuming the persisted leaf worklist before memory-file publication.",
+  "applicability": "Ordinary converted-memory leaf Writer runs consuming the resolved leaf worklist before memory-file publication.",
   "conditions": [
-    "A missing or unreadable consumed worklist shape refuses with the native compute/recompute remedy; wave and crossing owners do not acquire a leaf-worklist prerequisite.",
+    "At the low-level write_knowledge boundary, a missing (None) or unreadable worklist shape refuses with the native knowledge-worklist --contract compute/recompute remedy (while leaf_write_report resolves absent/stale worklists on demand in memory); wave and crossing owners do not acquire a leaf-worklist prerequisite.",
     "Non-raise still_rejected, planned and hunk rows must name actual worklist subjects; handle resolution and membership aliases use the native subject population.",
     "A record first authored by this leaf needs no unnecessary judgment when no item names it; raise rows remain exempt from these subject checks.",
     "Every matching touched/stale invariant comparison and guarantee-changed family item is tested by the shared governing-row predicates, without allowing an earlier item lacking comparison facts to hide a later violation."
   ],
   "exclusions": [
-    "This is the Writer boundary, not a claim that arbitrary caller data is cryptographically unforgeable or that this module recomputes the native worklist.",
-    "Admission still needs genuine owner-selected persisted inputs; semantic truth, task-question publication and the independent commit/gate checks keep their own owners."
+    "This is the low-level write_knowledge/worklist_checks boundary, not a claim that arbitrary caller data is cryptographically unforgeable; route-level on-demand worklist resolution lives in leaf_worklist_resolver.py.",
+    "Semantic truth, task-question publication and the independent commit/gate checks keep their own owners."
   ],
   "id": "INV-A6571D",
   "origin": {
@@ -30,27 +30,20 @@
     "leaf": "260928-MIK-L54",
     "task": "260928-MIK"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "Leaf Writer rows must agree with the genuine persisted worklist and governing changed-row predicates, while waves and crossing owners have no leaf-worklist prerequisite and raise needs no item.",
+  "statement": "Leaf Writer rows must agree with the resolved current leaf worklist and governing changed-row predicates, while waves and crossing owners have no leaf-worklist prerequisite and raise needs no item.",
   "supersedes": [],
+  "title": "Leaf Writer rows must agree with the resolved current leaf worklist",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "260928-MIK-L54",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "260928-MIK",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-12-04T14:38:07+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261204-CUR-L1",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "12041356-0003-4000-8000-261204000003",
+    "task": "261204-CUR"
   }
 }

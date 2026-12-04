@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "94f115b3692a1d775ccb4c815b452961df1606b9",
-    "commit": "2a7ee4d8a89ae6015421b5995d00a97fc8d7de66",
+    "codeTree": "c27ebe074b794ab3899515045c38faa7ff5e3931",
+    "commit": "95bc4d0b3fba51b0896a45520f86e286228fc3df",
     "role": "curator",
-    "statement": "docs/tool-details.md holds at code 2a7ee4d8 with this leaf's change (tree 94f115b3): server_info reports the serving way with pid, socket, sessions or reason, describes main's compact runningServers summary with the mcp-seat and mcp-fallback roles, one mcp-seat server for each build a seat's threads are served with and two of one build when a thread starts after /run/user/<uid> has gone, until the first of them has ended, and the stale refusal names the seat server's own remedy.",
-    "task": "261112-BUG-L14",
+    "statement": "Confirmed docs/tool-details.md at candidate tree c27ebe074b79: the curator_coherence section (L289-292) accurately documents the inline publish schema cue matching models/lifecycles/curator_coherence.py:473-478, and all other sections hold. Re-deferred DFR-5T4V7K onto candidate blob 85d8b83e with line numbers shifted +2 (retire_child L457-482, role_start_set L501-503; deferred passage unedited, owner and condition unchanged).",
+    "task": "261204-CUR-L1",
     "uncommitted": true
   },
   "deferrals": [
@@ -12,13 +12,13 @@
       "condition": {
         "file": "docs/tool-details.md"
       },
-      "createdAt": "2026-12-01T03:09:17.655939Z",
-      "createdByLeaf": "261112-BUG-L14",
-      "fileBlob": "fd25cf8a4550f4809eb749187e5660f0c33f81cc",
-      "id": "DFR-5T4V7K",
+      "createdAt": "2026-12-04T13:38:09.753483Z",
+      "createdByLeaf": "261204-CUR-L1",
+      "fileBlob": "85d8b83e36d2aba7048366396e8ed106b5f2c93e",
+      "id": "DFR-WP01CR",
       "owner": "261112-BUG",
-      "passage": "docs/tool-details.md role_start_set (lines 499-501: 'each exists on the host') and retire_child (lines 455-480: omits host-free retirement of uncreated deferred held seats)",
-      "reason": "BUG-R14@v2 changes this document for the per-seat tool server only and leaves the deferred passage unedited, so the deferral is re-deferred onto the final candidate's blob without lifting, condition and owner unchanged (Manager ruling for 261112-BUG-L14, 2026-11-30); the passage's line numbers are corrected to the final candidate."
+      "passage": "docs/tool-details.md role_start_set (lines 501-503: 'each exists on the host') and retire_child (lines 457-482: omits host-free retirement of uncreated deferred held seats)",
+      "reason": "261204-CUR-L1 updates docs/tool-details.md only for the curator_coherence inline schema cue (lines 289-292) and leaves the deferred role_start_set/retire_child passage unedited, so DFR-5T4V7K is re-deferred onto the candidate blob with line numbers updated +2 (501-503 and 457-482), condition and owner unchanged."
     }
   ],
   "document": "docs/tool-details.md",
@@ -31,12 +31,12 @@
     "leaf": "260928-MIK-L188",
     "task": "260928-MIK"
   },
-  "revision": 28,
+  "revision": 29,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
       "anchor": {
-        "blob": "9125b43d7f08f23eb26bcfe0b5cf989ea3592615",
+        "blob": "e551a012cf52c6e0d40aec9fd3069d59a6c345ef",
         "content": "sha256:4dfecd273e8b7851ec4b7d4cfa3656919408df3d0c9325d4769becf683f22684",
         "locator": {
           "kind": "symbol",
@@ -48,7 +48,7 @@
     },
     {
       "anchor": {
-        "blob": "f5e98565595261000309d4af6931b1bd494a558b",
+        "blob": "28cf21f0e2d6e32fe9aab4d6e90a4a0e07653a78",
         "content": "sha256:8b5ff8f9f66b69de9ac42443a04b79192ac20f26109b76cc6cd87808ae77adf5",
         "locator": {
           "kind": "symbol",
@@ -82,8 +82,8 @@
     },
     {
       "anchor": {
-        "blob": "445e4a0267304605e94e9b6d9c73a03e14b0719f",
-        "content": "sha256:d4b9634f7c5361600a7c8365370dba8f20e0c699c492f81d4939bb2c5a60e87b",
+        "blob": "b66ccfac2cce4706bb88cff02ea1fb960a447795",
+        "content": "sha256:e02d1d874979dd409250ed93b2c7d81164dfe3cca61f5f4bca5d419d3bcc3a98",
         "locator": {
           "kind": "symbol",
           "name": "converted_knowledge_check"
@@ -106,7 +106,7 @@
     },
     {
       "anchor": {
-        "blob": "cb8ee45e7466fe56ac665216c4b644b1068a9c12",
+        "blob": "624533d5e0f037c18aa1a6e81f22fd4e0044c31b",
         "content": "sha256:72d85e00289e88237fe2a4195f5fcca9711a2ca7cc64a58389a9e3c586e34725",
         "locator": {
           "kind": "symbol",
@@ -132,12 +132,12 @@
       "path": "mcp/src/agents_remember/install/experiment.py"
     },
     {
-      "blob": "16250406ac4e1e246f17713ee131ee995b443880",
+      "blob": "e15eba1b6285d227b794928015dbc77fea14e2a8",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/runtime/install.py"
     },
     {
-      "blob": "3dcea459e6d09537cb45d687d719f677526cdbb4",
+      "blob": "204f160ae6ec4e1b12c157f91a74b58b2a31f22d",
       "kind": "file",
       "path": "mcp/src/agents_remember/serving/paseo/paseo_install.py"
     },
@@ -157,7 +157,7 @@
       "path": "mcp/src/agents_remember/models/build_currentness.py"
     },
     {
-      "blob": "202716bcbed4aa3fbc0c68aaf788bc6aa97a5619",
+      "blob": "e1e0fcbb80ed85b257319f9029791ed8bc377daa",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/primitives/runtime_config.py"
     },
@@ -167,7 +167,7 @@
       "path": "mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence_publication.py"
     },
     {
-      "blob": "d592744457672d63c98c24155c44b0b334a464fc",
+      "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
     },
@@ -182,7 +182,7 @@
       "path": "mcp/src/agents_remember/mcp/registration/memory.py"
     },
     {
-      "blob": "3640f06ca7d01c9f029865c564706f5cf3978028",
+      "blob": "aa142da0e88c5456a2cd039acb330e40ac37884e",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/role_retire.py"
     },
@@ -207,7 +207,7 @@
       "path": "mcp/src/agents_remember/application/memory_quality/runs.py"
     },
     {
-      "blob": "c45550cd0f72a0dadab2cb947e05a6f6ce830b6e",
+      "blob": "efc71960471afd1edde992b471219657394fc651",
       "kind": "file",
       "path": "mcp/src/agents_remember/models/lifecycles/curator_coherence.py"
     },
@@ -247,20 +247,19 @@
     },
     {
       "anchor": {
-        "blob": "16250406ac4e1e246f17713ee131ee995b443880",
-        "content": "sha256:22eddc56abc6bee2dc2ddfe967800e3fde68c261a4ed6d7ade10ef5ac92cf4f0",
+        "blob": "e15eba1b6285d227b794928015dbc77fea14e2a8",
+        "content": "sha256:84ceeaba936cbd0682744281731e2f9b5d9e459527a17e4776c4309c2b6f24a2",
         "locator": {
           "kind": "symbol",
           "name": "run_runtime_install"
         },
         "path": "mcp/src/agents_remember/application/runtime/install.py"
       },
-      "heading": "`runtime_install`",
       "kind": "anchor"
     },
     {
       "anchor": {
-        "blob": "d30811c32e55ff7d5c224c5a243d2209fda3f504",
+        "blob": "4fe448bed0119bc40fdac6d4c595e532e8d35982",
         "content": "sha256:00294c702defca05fdd202e9abd2cf96671f06061401051b10084d0b527fc57e",
         "locator": {
           "kind": "symbol",
@@ -295,7 +294,6 @@
         },
         "path": "mcp/src/agents_remember/mcp/serving_way.py"
       },
-      "heading": "`server_info`",
       "kind": "anchor"
     },
     {
@@ -308,7 +306,6 @@
         },
         "path": "mcp/src/agents_remember/models/core.py"
       },
-      "heading": "`server_info`",
       "kind": "anchor"
     },
     {
@@ -321,7 +318,6 @@
         },
         "path": "mcp/src/agents_remember/mcp/serving_way.py"
       },
-      "heading": "`server_info`",
       "kind": "anchor"
     },
     {
@@ -334,7 +330,6 @@
         },
         "path": "mcp/src/agents_remember/mcp/serving_way.py"
       },
-      "heading": "`server_info`",
       "kind": "anchor"
     },
     {
@@ -347,7 +342,6 @@
         },
         "path": "mcp/src/agents_remember/mcp/tools/core.py"
       },
-      "heading": "`server_info`",
       "kind": "anchor"
     },
     {
@@ -360,7 +354,6 @@
         },
         "path": "mcp/src/agents_remember/models/core.py"
       },
-      "heading": "`server_info`",
       "kind": "anchor"
     },
     {
@@ -373,7 +366,6 @@
         },
         "path": "mcp/src/agents_remember/mcp/build_staleness.py"
       },
-      "heading": "`server_info`",
       "kind": "anchor"
     },
     {
@@ -386,7 +378,6 @@
         },
         "path": "mcp/src/agents_remember/serving/build_currentness.py"
       },
-      "heading": "`server_info`",
       "kind": "anchor"
     },
     {
@@ -399,19 +390,18 @@
         },
         "path": "mcp/src/agents_remember/mcp/tools/core.py"
       },
-      "heading": "`server_info`",
       "kind": "anchor"
     }
   ],
   "writer": {
-    "at": "2026-12-01T04:46:27+01:00",
+    "at": "2026-12-04T14:38:07+01:00",
     "by": "agent",
     "effort": "high",
-    "harness": "claude",
-    "leaf": "261112-BUG-L14",
-    "model": "claude-opus-5-5",
+    "harness": "antigravity-acp",
+    "leaf": "261204-CUR-L1",
+    "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
-    "task": "261112-BUG"
+    "seat": "12041356-0003-4000-8000-261204000003",
+    "task": "261204-CUR"
   }
 }

@@ -5,9 +5,9 @@
     ],
     "justification": "Prevent treating intentional Writer limits as unresolved defects or declaring the curation complete after editing instructions alone."
   },
-  "applicability": "Curator instructions and the L54 Writer-contract/by-design reconciliation boundary.",
+  "applicability": "Curator instructions and the L54/CUR-L1 Writer-contract/by-design reconciliation boundary.",
   "conditions": [
-    "The ordinary handoff requires the persisted leaf worklist, same-document attachment, truthful refusal reporting and current reconsideration recovery.",
+    "The ordinary handoff reference states on-demand in-memory leaf worklist resolution in knowledge_write/knowledge-ingest with fail-closed refusal on unreadable/malformed files, same-document attachment, truthful refusal reporting, strict <path>::<Class>::<method> proof spelling, fields-nested deferral keys, and current reconsideration recovery.",
     "Rejected simplifications are recorded as chosen current design plus actual rejected option/reason, not deferred defects; instruction publication alone does not finish decision reconciliation."
   ],
   "exclusions": [
@@ -25,27 +25,20 @@
     "leaf": "260928-MIK-L54",
     "task": "260928-MIK"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "Curator guidance must state the changed Writer contracts and curation must record each continuing by-design choice with the actual rejected alternative and its reason.",
+  "statement": "Curator guidance must state the changed Writer contracts (including on-demand in-memory leaf worklist resolution, fail-closed refusal on unreadable worklists, single-write combined dependent confirmation/deferral syntax, and strict proof spelling) and curation must record each continuing by-design choice with the actual rejected alternative and its reason.",
   "supersedes": [],
+  "title": "Curator guidance states current Writer contracts and by-design decision rules",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "260928-MIK-L54",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "260928-MIK",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-12-04T14:38:07+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261204-CUR-L1",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "12041356-0003-4000-8000-261204000003",
+    "task": "261204-CUR"
   }
 }

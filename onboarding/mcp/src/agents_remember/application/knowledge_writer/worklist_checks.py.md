@@ -45,7 +45,9 @@ The public writer gathers these problems after virtual authoring/carry/render ch
 
 No Domain Documentation entries are configured in `system/sources.md`. These are repository-local implementation and fixture facts; the governing requirement is MIK-R54@v1 rule1.
 
+
 - Missing or malformed consumed worklist shapes receive a named compute/recompute refusal. [1]
+
 
 - Item scalar types, actual integer base revisions and consumed collection shapes are checked without claiming full-schema validation. [2]
 
@@ -57,7 +59,10 @@ No Domain Documentation entries are configured in `system/sources.md`. These are
 - Every matching stale/touched/family item is examined until a genuine shared-predicate violation is found. [5]
 - The retained CLI fixture orders both stale/touched items and then reverses them; each refused disposition preserves both current memory bytes and the closed attempt. [7]
 - The family fixture requires refusal of no_impact and assigned judgments over a changed guarantee. [8]
-- A leaf without a persisted worklist is refused with memory_quality_check guidance. [9]
+
+- A leaf without a worklist passed to `write_knowledge` is refused with `agents-remember knowledge-worklist --contract <contract>` guidance. [9]
+
+
 
 
 

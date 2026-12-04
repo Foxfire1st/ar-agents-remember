@@ -3,12 +3,12 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "This document expands the short tool descriptions. It ships with the package for installation into the coordination root.\n\nAnchor: \"docs/tool-details.md\"",
+      "note": "This document expands the short tool descriptions. It ships with the package for installation into the coordination root.",
       "targets": [
         {
           "anchor": {
-            "blob": "fd25cf8a4550f4809eb749187e5660f0c33f81cc",
-            "content": "sha256:0a68b0bf034a9c6937a663e5ae96ec6e70907e4abde4a09914aa6b6a4a05376f",
+            "blob": "85d8b83e36d2aba7048366396e8ed106b5f2c93e",
+            "content": "sha256:46e3e4786b4527eb0c171bb1106b3729b770536b9c93b73a7a275e5df998fab1",
             "locator": {
               "kind": "file"
             }

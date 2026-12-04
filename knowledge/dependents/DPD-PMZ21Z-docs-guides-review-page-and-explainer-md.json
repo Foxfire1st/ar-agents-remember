@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "5391f9b7919d310ac72fba1eba397f48f28600eb",
-    "commit": "7d7c27e1f8d01a77d990fccc828acdcd566d4247",
+    "codeTree": "c27ebe074b794ab3899515045c38faa7ff5e3931",
+    "commit": "95bc4d0b3fba51b0896a45520f86e286228fc3df",
     "role": "curator",
-    "statement": "Audited docs/guides/review-page-and-explainer.md at the L12+L25 final candidate (code 5391f9b7 on 7d7c27e1): the changed content still supports its review-page, comparison and explainer instructions; its links keep the old paths where the content stays and name the new port modules (explainer_seat_launch.py, paseo_host.py, port.py, paseo_catalog_reader.py) where the content moved.",
-    "task": "261125-DEP-L25",
+    "statement": "Confirmed docs/guides/review-page-and-explainer.md at candidate tree c27ebe074b79: the frozen_history_violation byte-equality short-circuit in history.py preserves identical behavior.",
+    "task": "261204-CUR-L1",
     "uncommitted": true
   },
   "document": "docs/guides/review-page-and-explainer.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 29,
+  "revision": 30,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -136,7 +136,7 @@
       "path": "mcp/src/agents_remember/canvas/review-presenter.md"
     },
     {
-      "blob": "bd2dfd7dcbad90f17fc94ce9b337206962058ba8",
+      "blob": "a86442222c52e13a0982174361dab1556d583ffb",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_explainer_host.py"
     },
@@ -206,7 +206,7 @@
       "path": "mcp/src/agents_remember/application/master_architect_record.py"
     },
     {
-      "blob": "01afa70c008ae34ebf1f81b0ffab4bb47952036b",
+      "blob": "6b037549ad0e37bf1c7eb6255fbe0d616a7099c1",
       "kind": "file",
       "path": "mcp/src/agents_remember/models/knowledge_files/history.py"
     },
@@ -329,7 +329,7 @@
       "kind": "anchor"
     },
     {
-      "blob": "c05b83748f4d96746c197ea8f31fcd3e1f5abbd4",
+      "blob": "a50e963ace68eb95413b5a1ff686bfbd5a5a9a35",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/explainer_seat_launch.py"
     },
@@ -339,7 +339,7 @@
       "path": "mcp/src/agents_remember/cli/paseo_host.py"
     },
     {
-      "blob": "8f99f6e8ed58dcaae23bdd0dd2ed48b162a270cb",
+      "blob": "6c45fda2dc7d1ffddfd216919542a448a72d3261",
       "kind": "file",
       "path": "mcp/src/agents_remember/models/host/port.py"
     },
@@ -350,17 +350,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-01T07:36:16+01:00",
+    "at": "2026-12-04T14:38:07+01:00",
     "by": "agent",
-    "effort": "unknown",
-    "harness": "hermes",
-    "leaf": "261125-DEP-L25",
-    "model": "opencode-go:deepseek-v4.1-flash",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261204-CUR-L1",
+    "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "92b24fa5-3153-47f7-904a-ebdace35d027",
-    "task": "261125-DEP",
-    "unknown": {
-      "effort": "the launch receipt does not hold the effort"
-    }
+    "seat": "12041356-0003-4000-8000-261204000003",
+    "task": "261204-CUR"
   }
 }

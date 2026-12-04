@@ -62,12 +62,12 @@
         },
         {
           "anchor": {
-            "blob": "580402ce29576bd8bb6d7ab25bf09159c0512eb9",
+            "blob": "0bd0d6d33936331c10113b5b70a0316631637054",
             "content": "sha256:bb7b5d67655fe72501f6c4ff0e4a88dfe573980a732f79221d807d820b33d5e7",
             "locator": {
-              "end": 432,
+              "end": 451,
               "kind": "line_range",
-              "start": 426
+              "start": 445
             },
             "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/rules_admission.py"
           },
@@ -229,12 +229,12 @@
         },
         {
           "anchor": {
-            "blob": "580402ce29576bd8bb6d7ab25bf09159c0512eb9",
+            "blob": "0bd0d6d33936331c10113b5b70a0316631637054",
             "content": "sha256:bb7b5d67655fe72501f6c4ff0e4a88dfe573980a732f79221d807d820b33d5e7",
             "locator": {
-              "end": 432,
+              "end": 451,
               "kind": "line_range",
-              "start": 426
+              "start": 445
             },
             "path": "mcp/src/agents_remember/memory_quality/knowledge_validator/rules_admission.py"
           },

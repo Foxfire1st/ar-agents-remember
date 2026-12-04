@@ -1,0 +1,144 @@
+{
+  "path": "mcp/src/agents_remember/application/knowledge_writer/leaf_worklist_resolver.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "e0b4754bb3a5039e091e06f136d65fc8839d7859",
+        "content": "sha256:b3ddc13f4c616f31888fcbb0e11d2bb76fb816bc927789aec6830b0fb1dca186",
+        "locator": {
+          "kind": "symbol",
+          "name": "_recompute_stale"
+        }
+      },
+      "id": "RLZ-GF94GX",
+      "invariant": "INV-RGAKK1",
+      "origin": {
+        "handoffEntry": "CUR-L1-WORKLIST-RESOLVER",
+        "leaf": "261204-CUR-L1"
+      },
+      "rationale": "Recomputes stale worklists in memory inside capture_candidate_side() and gates K_B-only fallback through _only_missing_memory_base and _matches_without_memory_base.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "e0b4754bb3a5039e091e06f136d65fc8839d7859",
+        "content": "sha256:9374c1ca7581c60559667a482c80b20ec73f139609d6ffafb657336f3a605749",
+        "locator": {
+          "kind": "symbol",
+          "name": "_matches_without_memory_base"
+        }
+      },
+      "id": "RLZ-MCWPGN",
+      "invariant": "INV-RGAKK1",
+      "origin": {
+        "handoffEntry": "CUR-L1-WORKLIST-RESOLVER",
+        "leaf": "261204-CUR-L1"
+      },
+      "rationale": "Fail-closed fallback verifier confirming header/digest, B/C code pairing, live K_C, task inputs, and requirement endpoints when only K_B is unavailable.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "e0b4754bb3a5039e091e06f136d65fc8839d7859",
+        "content": "sha256:250a808b2dc3e104564af68ab98cafa4b5845bb20666ccae8da3f248bc5a9c5d",
+        "locator": {
+          "kind": "symbol",
+          "name": "resolve_leaf_worklist"
+        }
+      },
+      "id": "RLZ-PE2ZGS",
+      "invariant": "INV-RGAKK1",
+      "origin": {
+        "handoffEntry": "CUR-L1-WORKLIST-RESOLVER",
+        "leaf": "261204-CUR-L1"
+      },
+      "rationale": "Entry point executing two-stage currentness checks, absent/stale in-memory recomputation with persist=False, and fail-closed refusal on unreadable files.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "e0b4754bb3a5039e091e06f136d65fc8839d7859",
+        "content": "sha256:a505e7e03ff20fd96060ff057279542c48058a77afabeea65d3b6181a4364b2a",
+        "locator": {
+          "kind": "symbol",
+          "name": "_pre_code_checks_match"
+        }
+      },
+      "id": "RLZ-SX8H4D",
+      "invariant": "INV-RGAKK1",
+      "origin": {
+        "handoffEntry": "CUR-L1-WORKLIST-RESOLVER",
+        "leaf": "261204-CUR-L1"
+      },
+      "rationale": "Stage-1 gate verifying worklist header/digest, repositories, task inputs, requirement endpoints, B, K_B, and live K_C before capturing CodeSnapshot.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`resolve_leaf_worklist` performs Stage-1 pre-code currentness checks before capturing `CodeSnapshot`, reuses current persisted worklists, and recomputes absent or stale worklists in memory without persisting.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e0b4754bb3a5039e091e06f136d65fc8839d7859",
+            "content": "sha256:250a808b2dc3e104564af68ab98cafa4b5845bb20666ccae8da3f248bc5a9c5d",
+            "locator": {
+              "kind": "symbol",
+              "name": "resolve_leaf_worklist"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`_read_persisted_worklist` treats missing files as absent (`None`) while refusing unreadable, non-object, or shape-invalid persisted worklists fail-closed.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e0b4754bb3a5039e091e06f136d65fc8839d7859",
+            "content": "sha256:8dc0e7b430fc2580d7314e5b08f7b5c0cf1881c409bf0be8cb96e9b2d638f7b9",
+            "locator": {
+              "kind": "symbol",
+              "name": "_read_persisted_worklist"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`_recompute_stale` recomputes with `persist=False` inside `capture_candidate_side()` and retains a held worklist only on `K_B`-only incompleteness after `_matches_without_memory_base` passes.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e0b4754bb3a5039e091e06f136d65fc8839d7859",
+            "content": "sha256:b3ddc13f4c616f31888fcbb0e11d2bb76fb816bc927789aec6830b0fb1dca186",
+            "locator": {
+              "kind": "symbol",
+              "name": "_recompute_stale"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "`_pre_code_checks_match` and `_requirement_endpoints_match` verify header digest, bases, live `K_C`, planned effects, consolidation status, and requirement manifest approvals before code capture.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e0b4754bb3a5039e091e06f136d65fc8839d7859",
+            "content": "sha256:a505e7e03ff20fd96060ff057279542c48058a77afabeea65d3b6181a4364b2a",
+            "locator": {
+              "kind": "symbol",
+              "name": "_pre_code_checks_match"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

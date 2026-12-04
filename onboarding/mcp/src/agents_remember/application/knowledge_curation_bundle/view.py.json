@@ -3,8 +3,26 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "d0c61ddd9fb9fb8e36e3adba18c60d261e5a48fe",
-        "content": "sha256:09ee421d2c0fe2b95d130fbe7b751558282a6d8ee445c314d432995c6618fb8b",
+        "blob": "72604c756200474cfd8736b0ca9bc9fd0c848971",
+        "content": "sha256:e25b53c0de4cd6ade7be9d51de14b5f2a0d3b3741f277f118e304c98724a828f",
+        "locator": {
+          "kind": "symbol",
+          "name": "_answer"
+        }
+      },
+      "id": "RLZ-GPXMVN",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-4JD2MT",
+        "leaf": "261204-CUR-L1"
+      },
+      "rationale": "Builds the bounded curation_bundle MCP payload including obligationsSummary, formattedBytes, and estimatedReads.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "72604c756200474cfd8736b0ca9bc9fd0c848971",
+        "content": "sha256:56f6d28f2c9f7e6d55cba9d342dc47865a63166d212e2f38625c7217b00c0717",
         "locator": {
           "kind": "symbol",
           "name": "build_for_request"
@@ -21,8 +39,8 @@
     },
     {
       "anchor": {
-        "blob": "d0c61ddd9fb9fb8e36e3adba18c60d261e5a48fe",
-        "content": "sha256:8d25913ffb7e320f6e2cfc1eca3a18cdcc582c1735c13e98f10dfc940d96a6a1",
+        "blob": "72604c756200474cfd8736b0ca9bc9fd0c848971",
+        "content": "sha256:134bd41497288b41dd20d7b9439da862515bbaa9900ab2bda2ae9096b3ec4cdb",
         "locator": {
           "kind": "symbol",
           "name": "_leaf_completed"
@@ -39,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "d0c61ddd9fb9fb8e36e3adba18c60d261e5a48fe",
+        "blob": "72604c756200474cfd8736b0ca9bc9fd0c848971",
         "content": "sha256:a8f6979f0823fe78841a51d3c4fde754399957f9b80747786bc24987a4078c7c",
         "locator": {
           "kind": "symbol",
@@ -62,8 +80,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d0c61ddd9fb9fb8e36e3adba18c60d261e5a48fe",
-            "content": "sha256:09ee421d2c0fe2b95d130fbe7b751558282a6d8ee445c314d432995c6618fb8b",
+            "blob": "72604c756200474cfd8736b0ca9bc9fd0c848971",
+            "content": "sha256:56f6d28f2c9f7e6d55cba9d342dc47865a63166d212e2f38625c7217b00c0717",
             "locator": {
               "kind": "symbol",
               "name": "build_for_request"
@@ -78,8 +96,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d0c61ddd9fb9fb8e36e3adba18c60d261e5a48fe",
-            "content": "sha256:8d25913ffb7e320f6e2cfc1eca3a18cdcc582c1735c13e98f10dfc940d96a6a1",
+            "blob": "72604c756200474cfd8736b0ca9bc9fd0c848971",
+            "content": "sha256:134bd41497288b41dd20d7b9439da862515bbaa9900ab2bda2ae9096b3ec4cdb",
             "locator": {
               "kind": "symbol",
               "name": "_leaf_completed"
@@ -94,7 +112,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d0c61ddd9fb9fb8e36e3adba18c60d261e5a48fe",
+            "blob": "72604c756200474cfd8736b0ca9bc9fd0c848971",
             "content": "sha256:a8f6979f0823fe78841a51d3c4fde754399957f9b80747786bc24987a4078c7c",
             "locator": {
               "kind": "symbol",
@@ -105,7 +123,7 @@
         },
         {
           "anchor": {
-            "blob": "d0c61ddd9fb9fb8e36e3adba18c60d261e5a48fe",
+            "blob": "72604c756200474cfd8736b0ca9bc9fd0c848971",
             "content": "sha256:01cb984c5cc235652dd4e181341d5287b8a20c31bdc7e82c6dfdb0bdfdefff43",
             "locator": {
               "kind": "symbol",
@@ -121,7 +139,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d0c61ddd9fb9fb8e36e3adba18c60d261e5a48fe",
+            "blob": "72604c756200474cfd8736b0ca9bc9fd0c848971",
             "content": "sha256:7161ea98533416c12572e911f35ee144e6f20f2f2ed1cdd0976f5c7a8888b0bf",
             "locator": {
               "kind": "symbol",
@@ -132,7 +150,7 @@
         },
         {
           "anchor": {
-            "blob": "d0c61ddd9fb9fb8e36e3adba18c60d261e5a48fe",
+            "blob": "72604c756200474cfd8736b0ca9bc9fd0c848971",
             "content": "sha256:923def8f8eb2346cd9fc6d2cc3daa7c70e7f94d5b7568d8ca6f5100204b2d284",
             "locator": {
               "kind": "symbol",

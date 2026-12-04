@@ -1,0 +1,108 @@
+{
+  "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/diff_reader.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "47228700556a73559f28dbd33702fc31d014e5bd",
+        "content": "sha256:015afb1d2abde7425d58c4a08d764a031634ed8f8d37ff3410e621982e3f6141",
+        "locator": {
+          "kind": "symbol",
+          "name": "normalize_block_header"
+        }
+      },
+      "id": "RLZ-6QFQR1",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-4JD2MT",
+        "leaf": "261204-CUR-L1"
+      },
+      "rationale": "Canonicalizes unified diff @@ headers into explicit-count form for deterministic upstream block deduplication.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "47228700556a73559f28dbd33702fc31d014e5bd",
+        "content": "sha256:d08c26f4e4dd58017ea4c79096cd055d6107e19f392c6e5600223e15ad32a3f3",
+        "locator": {
+          "kind": "symbol",
+          "name": "DiffReader"
+        }
+      },
+      "id": "RLZ-GRKSC8",
+      "invariant": "INV-4JD2MT",
+      "origin": {
+        "handoffEntry": "fea-r04-curation-bundle",
+        "leaf": "261130-FEA-L4"
+      },
+      "rationale": "DiffReader (extracted from builder.py::_DiffReader) derives git diff flags from BLOB_DIFF_ARGS, forwards scratch object_inputs, resolves canonical diffBlockHeader, and emits exact single-newline fallback diffs.",
+      "role": "support"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`DiffReader` derives `git diff` flags from `BLOB_DIFF_ARGS`, forwards `object_inputs`, memos per-path diff blocks, resolves canonical `ResolvedDiff(text, block_header)`, and builds exact single-newline fallback diffs.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "47228700556a73559f28dbd33702fc31d014e5bd",
+            "content": "sha256:d08c26f4e4dd58017ea4c79096cd055d6107e19f392c6e5600223e15ad32a3f3",
+            "locator": {
+              "kind": "symbol",
+              "name": "DiffReader"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`normalize_block_header` parses `@@ -a[,b] +c[,d] @@` into explicit-count canonical form and `DiffBlock.covers` checks whether a context block encloses a zero-context hunk.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "47228700556a73559f28dbd33702fc31d014e5bd",
+            "content": "sha256:015afb1d2abde7425d58c4a08d764a031634ed8f8d37ff3410e621982e3f6141",
+            "locator": {
+              "kind": "symbol",
+              "name": "normalize_block_header"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`_contains` admits line-0 pure insertions against line-1 context blocks and `_lines` decodes blobs while stripping trailing `\\n`/`\\r`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "47228700556a73559f28dbd33702fc31d014e5bd",
+            "content": "sha256:573c4d4e8bc71bcd70a664602e5863378d202669c75bfb450abd8ffa825c0a9d",
+            "locator": {
+              "kind": "symbol",
+              "name": "_contains"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "4": {
+      "note": "`CurationBundleUnreadable` records the failing input name and detail so callers convert unreadable blobs or diffs into explicit incomplete bundles.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "47228700556a73559f28dbd33702fc31d014e5bd",
+            "content": "sha256:e37ffe60b4f6015123ebcbabf46f981da95bd9e8a93b3db6e791e2812431a951",
+            "locator": {
+              "kind": "symbol",
+              "name": "CurationBundleUnreadable"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

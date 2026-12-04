@@ -39,11 +39,16 @@ not the active renewal or a new source measurement.
 
 - Budget checks read current measurements and authored ceilings. [7]
 
-- The generated template measurement for `curator-handoff-ingestion.md` records 6,889 words and the current source digest. [11]
+
+- The generated template measurement for `curator-handoff-ingestion.md` records 7,409 words and the current source digest. [11]
+
 
 - The decision block retains authority and frozen historical registry and predecessor identities. [1]
 
 
-- The generated size record holds the current curation capsule (423 Curator, 722 Manager) and judgment detail (355) measurements. [8]
+
+- The generated size record holds the current curation capsule (439 Curator, 727 Manager) and judgment detail (522) measurements. [8]
+
+
 
 - Generated measurements cover current capsules, declared details and the shared digest without individual item limits. [2]

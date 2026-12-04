@@ -10,7 +10,7 @@ This module retains contract-to-four-side selection, marker applicability, recor
 
 This source-bound correction covers the described L54 seams only. Unrelated inherited prose and references below are preserved, not recertified; no installed behavior, test execution, permission, landing or MEMORY acceptance is inferred.
 
-Publication compares the newly evaluated document's exact serialized bytes to the existing file. Identical text retains the inode/timestamps; missing, unreadable or different bytes are atomically replaced. Evaluation and currency still run: publication reuse is not reuse of a verdict.
+Publication compares the newly evaluated document's exact serialized bytes to the existing file. Identical text retains the inode/timestamps; missing, unreadable or different bytes are atomically replaced. Evaluation and currency still run: publication reuse is not reuse of a verdict. `leaf_worklist(..., persist: bool = True)` writes `knowledge-worklist.json` only when `persist=True`, so `knowledge_write`'s on-demand resolver can recompute in memory (`persist=False`) while `memory_quality_check` and `agents-remember knowledge-worklist` remain the canonical persistence owners. The call-scoped `capture_candidate_side()` context manager (`_captured_candidate_side` ContextVar) lets an in-memory caller capture the already-parsed candidate `KnowledgeSide` from one recomputation without reparsing or retaining cross-call state.
 
 Recomputation remains imported from leaf_completion: computation failures become incomplete documents; persistence catches OSError and returns an absent output path, while other publication exceptions can propagate. The earlier blanket never-raises account is not the current boundary.
 

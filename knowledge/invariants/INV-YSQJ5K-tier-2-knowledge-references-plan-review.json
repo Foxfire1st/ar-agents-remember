@@ -9,8 +9,8 @@
   },
   "applicability": "Tier-2 knowledge references (commands.md, use.md), curator worklist detail (worklist.md), plan-review criteria, curator family-obligations detail, and impact/manager/curator brief templates.",
   "conditions": [
-    "Curator intake surfaces (templates/curator-brief.md, reference/knowledge/use.md, reference/knowledge/commands.md, reference/curator/worklist.md) lead leaf curation with Curator-invoked knowledge_read(view=curation_bundle, contractPath=...) naming exact MCP fields markdownReport and report, distinguish CLI --bundle-dir fixed curation-bundle.{json,md} (--no-persist), preserve search, batched records (up to 25), and knowledge_diff/integrity/quality checks, and narrow impact strictly to fallbacks.",
-    "Manager, Curator, and Consolidator sections in use.md consistently name dependent(staleOnly=true) for compact closeout triage and compact=false for full moved-link and unverifiable receipt rows (noting curation_bundle does not evaluate standing dependents).",
+    "Curator intake surfaces (templates/curator-brief.md, reference/knowledge/use.md, reference/knowledge/commands.md, reference/curator/worklist.md) lead leaf curation with Curator-invoked knowledge_read(view=curation_bundle, contractPath=...) naming markdownReport, report, ## Obligations, adaptive clamping (4096->1200 B / 45 KB formatted target / 600 B whole-file), skip-intake MQC unless bundle fails, closing full-MQC integrity coverage (reserving knowledge_integrity_check for routes or standalone checks and post-coherence closing MQC only), and CLI --bundle-dir/--no-persist while narrowing impact strictly to fallbacks.",
+    "Manager, Curator, and Consolidator sections in use.md consistently name dependent(staleOnly=true) for full-repository standing-dependent closeout triage and compact=false for full moved-link and unverifiable receipt rows alongside curation_bundle's B..C-touched stale dependent list.",
     "Template and reference wording remains within existing detail word ceilings (<= 2,750 words) and propagates cleanly via scripts/renew-instructions.py."
   ],
   "exclusions": [
@@ -28,20 +28,20 @@
     "leaf": "261112-KNO-L14",
     "task": "261112-KNO"
   },
-  "revision": 4,
+  "revision": 5,
   "schema": "ar-invariant/v1",
-  "statement": "Tier-2 knowledge references, plan-review criteria, curator family obligations, worklist reference, and brief/impact templates document the knowledge_read views (all twelve views including Curator's default view=curation_bundle with contractPath returning markdownReport first and lossless report JSON fallback for >4096 B clamped diffs, while narrowing Curator view=impact to fallbacks and documenting CLI knowledge-worklist --bundle-dir/--no-persist), optional memoryRoot (contractPath for leaf seats, repo_id for official trees), default compact=true on impact and dependent (explicit compact=false for full guarantees, familySiblings, or moved-link receipt rows), bounded record(compact=true), single impact sweeps, batched recordIds (up to 25), and role-scoped anti-overreach boundaries while preserving that retrieved claims never replace reading code or running tests.",
+  "statement": "Tier-2 knowledge references, plan-review criteria, curator family obligations, worklist reference, and brief/impact templates document the knowledge_read views (all twelve views including Curator's default view=curation_bundle with contractPath returning markdownReport first with adaptive 4096->1200 B clamping under the 45 KB formatted single-read target, 600 B whole-file cap, and ## Obligations surfacing non-invariant items, R198.1 stale anchors, deferrals, and B..C-touched stale dependents, plus lossless report JSON fallback, skip-intake MQC unless bundle fails, closing-MQC integrity coverage, and CLI knowledge-worklist --bundle-dir/--no-persist), optional memoryRoot, default compact=true on impact and dependent, bounded record(compact=true), single impact sweeps, batched recordIds (up to 25), and role-scoped anti-overreach boundaries while preserving that retrieved claims never replace reading code or running tests.",
   "supersedes": [],
   "title": "Tier-2 references and templates document knowledge_read defaults and views",
   "writer": {
-    "at": "2026-12-03T17:59:38+01:00",
+    "at": "2026-12-04T14:38:07+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261130-FEA-L7",
+    "leaf": "261204-CUR-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "3f6b8e14-2c9a-4d75-b013-9e4a1f6c8207",
-    "task": "261130-FEA"
+    "seat": "12041356-0003-4000-8000-261204000003",
+    "task": "261204-CUR"
   }
 }

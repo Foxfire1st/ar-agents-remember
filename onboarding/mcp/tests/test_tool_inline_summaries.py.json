@@ -1,0 +1,209 @@
+{
+  "path": "mcp/tests/test_tool_inline_summaries.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "2a8b1df801eb88a59d2557ef24bac820295b92d2",
+        "content": "sha256:5c72ab0990163cda9209ccf6a86c9da62d27cfb4fdbe249afec6b69774f2e4f7",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_memory_quality_check_overflow_short_form_keeps_declared_fields"
+        }
+      },
+      "facet": "Over-bound memory_quality_check answers preserve declared status, checklist, actionable, gate, worklist, and reportPath fields within TOOL_ANSWER_OVERFLOW_MAX_TOKENS.",
+      "id": "PRF-5W63C1",
+      "invariant": "INV-WJ9ZD7",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-WJ9ZD7",
+        "leaf": "261204-CUR-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "2a8b1df801eb88a59d2557ef24bac820295b92d2",
+        "content": "sha256:83750709f73aee090e41642ef27b66e99adf06344063004e5dba5b20c6110eb9",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_knowledge_write_answer_groups_problems_caps_inline_and_validates_strict_model"
+        }
+      },
+      "facet": "knowledge_write groups full problemsByField, caps inline lists at 3, preserves See skill:// notes, and validates against strict KnowledgeWriteResponse.",
+      "id": "PRF-BV84T7",
+      "invariant": "INV-Y64JQW",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-Y64JQW",
+        "leaf": "261204-CUR-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "2a8b1df801eb88a59d2557ef24bac820295b92d2",
+        "content": "sha256:dd9a11f3f7b4f7c2bb1dda717627328662af752d96ee9a0386203f972703dfe9",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_memory_quality_inline_gate_and_worklist_summaries_fit_bound"
+        }
+      },
+      "facet": "knowledgeGateSummary and knowledgeWorklistSummary appear on both passing and failing MQC inline answers within the 1,500-token bound.",
+      "id": "PRF-CDG7S2",
+      "invariant": "INV-1V9ARB",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-1V9ARB",
+        "leaf": "261204-CUR-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "2a8b1df801eb88a59d2557ef24bac820295b92d2",
+        "content": "sha256:eb88466c9ce53eaa07b55efa71d432576c75efae3738893fd40f6a939ece43c0",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_citation_fix_answer_attaches_judgment_by_file_on_ok_and_failure"
+        }
+      },
+      "facet": "citation_fix_answer attaches bounded judgmentByFile on both ok=True and ok=False while staying within bound_for('citation_fix').",
+      "id": "PRF-E2Q45G",
+      "invariant": "INV-1V9ARB",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-1V9ARB",
+        "leaf": "261204-CUR-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "2a8b1df801eb88a59d2557ef24bac820295b92d2",
+        "content": "sha256:cde767e6b6081fb57824d3b211207bc1df10e7a6421ba5aef95e5d24563af4a2",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_memory_quality_answer_maps_validator_rule_and_summarizes_full_blocking_population"
+        }
+      },
+      "facet": "memory_quality_check answer maps validator rules and summarizes the complete blocking population in blockingByRule.",
+      "id": "PRF-ENQGDF",
+      "invariant": "INV-1V9ARB",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-1V9ARB",
+        "leaf": "261204-CUR-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "2a8b1df801eb88a59d2557ef24bac820295b92d2",
+        "content": "sha256:bacb359aec4e986baf68d11ee46f66f65e22248ef665c15c17d3d384f5d081ff",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_knowledge_write_combined_8_problem_and_8_violation_groups_fits_budget"
+        }
+      },
+      "facet": "Worst-case 8 problem + 8 violation groups apply the 120/80 combined cap and stay within the 1,500-token bound.",
+      "id": "PRF-MD61K2",
+      "invariant": "INV-Y64JQW",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-Y64JQW",
+        "leaf": "261204-CUR-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "2a8b1df801eb88a59d2557ef24bac820295b92d2",
+        "content": "sha256:80007890f2bd3f356091eb20eb2204dba25a451e3000500153a2fa88a6c18e2c",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_citation_fix_answer_attaches_authoring_summary_and_rewritten_sample_on_converted"
+        }
+      },
+      "facet": "Converted citation_fix answers include authoringSummary and bounded rewrittenSidecarsSample without leaking full lists.",
+      "id": "PRF-RZAENS",
+      "invariant": "INV-1V9ARB",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-1V9ARB",
+        "leaf": "261204-CUR-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "2a8b1df801eb88a59d2557ef24bac820295b92d2",
+        "content": "sha256:bd0e03d7ec9643877deda7608ae9f5f39a3fa4f35a578afff32b250508ac7475",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_knowledge_write_unclipped_refusal_records_and_evidence_summaries_fit_bound"
+        }
+      },
+      "facet": "Single-side 220-char refusals and planned/written recordsSummary (15) + evidenceSummary stay within the 1,500-token bound.",
+      "id": "PRF-ZTWBRS",
+      "invariant": "INV-Y64JQW",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-Y64JQW",
+        "leaf": "261204-CUR-L1"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Verifies `citation_fix_answer` attaches bounded `judgmentByFile` on both `ok=True` and `ok=False`, omits it on clean runs, and stays within `bound_for(\"citation_fix\")`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "2a8b1df801eb88a59d2557ef24bac820295b92d2",
+            "content": "sha256:eb88466c9ce53eaa07b55efa71d432576c75efae3738893fd40f6a939ece43c0",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_citation_fix_answer_attaches_judgment_by_file_on_ok_and_failure"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "Verifies `knowledge_write` refusal grouping, strict `KnowledgeWriteResponse` validation, `See skill://` note retention, `recordsSummary`/`evidenceSummary`, and token-bound conformance.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "2a8b1df801eb88a59d2557ef24bac820295b92d2",
+            "content": "sha256:bd0e03d7ec9643877deda7608ae9f5f39a3fa4f35a578afff32b250508ac7475",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_knowledge_write_unclipped_refusal_records_and_evidence_summaries_fit_bound"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "Verifies `integrity_answer` sorts refusing rules ahead of report-only rules, attaches sample paths, compacts messages without mutating the lossless whole payload, and fits the token bound.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "2a8b1df801eb88a59d2557ef24bac820295b92d2",
+            "content": "sha256:377f1ecce3997d849851eb7dcfb5f3d2fd82e335ef4707ca2832bb951c14a943",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_knowledge_integrity_answer_enriches_by_rule_and_compacts_violations_without_mutating"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "Verifies `memory_quality_check` `blockingByRule`, gate/worklist summaries, and `complete_tool_response` overflow `short_form` preservation of declared outcome fields within `TOOL_ANSWER_OVERFLOW_MAX_TOKENS`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "2a8b1df801eb88a59d2557ef24bac820295b92d2",
+            "content": "sha256:5c72ab0990163cda9209ccf6a86c9da62d27cfb4fdbe249afec6b69774f2e4f7",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_memory_quality_check_overflow_short_form_keeps_declared_fields"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

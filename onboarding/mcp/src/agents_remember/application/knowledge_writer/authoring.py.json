@@ -525,12 +525,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8619444bc5d35668016e653d1fd9caeffc01db67",
+            "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
             "content": "sha256:a393d203a8604bc500306b6f1e6a345558f5195ee753171c8d83eae0c80203c6",
             "locator": {
-              "end": 1058,
+              "end": 1059,
               "kind": "line_range",
-              "start": 1035
+              "start": 1036
             },
             "path": "mcp/src/agents_remember/application/knowledge_writer/authoring_rows.py"
           },
@@ -538,12 +538,12 @@
         },
         {
           "anchor": {
-            "blob": "8619444bc5d35668016e653d1fd9caeffc01db67",
+            "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
             "content": "sha256:96d075953c0a2916155ee0f174469a093968d82b8e8a7fece8253cf93abac369",
             "locator": {
-              "end": 1068,
+              "end": 1069,
               "kind": "line_range",
-              "start": 1057
+              "start": 1058
             },
             "path": "mcp/src/agents_remember/application/knowledge_writer/authoring_rows.py"
           },
@@ -593,25 +593,12 @@
         },
         {
           "anchor": {
-            "blob": "8619444bc5d35668016e653d1fd9caeffc01db67",
+            "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
             "content": "sha256:fcdab3d118135e6affc8fc2928e02152ac9ffd84f16c1cb2d278bf368ee2ddd2",
-            "locator": {
-              "end": 390,
-              "kind": "line_range",
-              "start": 387
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_writer/authoring_rows.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "8619444bc5d35668016e653d1fd9caeffc01db67",
-            "content": "sha256:ac826aad197bd8c30e21c747b9b91cb941662eb2851a3012aac8ec7bfb7fd737",
             "locator": {
               "end": 391,
               "kind": "line_range",
-              "start": 391
+              "start": 388
             },
             "path": "mcp/src/agents_remember/application/knowledge_writer/authoring_rows.py"
           },
@@ -619,12 +606,25 @@
         },
         {
           "anchor": {
-            "blob": "8619444bc5d35668016e653d1fd9caeffc01db67",
+            "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
+            "content": "sha256:ac826aad197bd8c30e21c747b9b91cb941662eb2851a3012aac8ec7bfb7fd737",
+            "locator": {
+              "end": 392,
+              "kind": "line_range",
+              "start": 392
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_writer/authoring_rows.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
             "content": "sha256:ea8972baf54078883b35035d50e6930a0b8025d7c9f77f53b25407dcab79a82a",
             "locator": {
-              "end": 502,
+              "end": 503,
               "kind": "line_range",
-              "start": 474
+              "start": 475
             },
             "path": "mcp/src/agents_remember/application/knowledge_writer/authoring_rows.py"
           },
@@ -632,12 +632,12 @@
         },
         {
           "anchor": {
-            "blob": "8619444bc5d35668016e653d1fd9caeffc01db67",
+            "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
             "content": "sha256:301101d6e241cc5442f4cf8613a7bbea68c8a54a96db6e5e2ee83ae1bf89523d",
             "locator": {
-              "end": 242,
+              "end": 243,
               "kind": "line_range",
-              "start": 236
+              "start": 237
             },
             "path": "mcp/src/agents_remember/application/knowledge_writer/authoring_rows.py"
           },
@@ -645,12 +645,12 @@
         },
         {
           "anchor": {
-            "blob": "8619444bc5d35668016e653d1fd9caeffc01db67",
+            "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
             "content": "sha256:1fe9a871942bf023371cd910843be102113e8bc75638f1a980ec68e6cd969518",
             "locator": {
-              "end": 245,
+              "end": 246,
               "kind": "line_range",
-              "start": 243
+              "start": 244
             },
             "path": "mcp/src/agents_remember/application/knowledge_writer/authoring_rows.py"
           },

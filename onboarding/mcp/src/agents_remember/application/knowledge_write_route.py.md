@@ -2,7 +2,7 @@
 
 ## Governing Overview
 
-[application route overview](../overview.md)
+[application route overview](overview.md)
 
 ## Purpose
 
@@ -24,7 +24,7 @@ The leaf route establishes the contract's recorded memory base before passing it
   `leaf_owner` and `handoff_label` name the record's owner and the hand-off document for `origin`.
 - `leaf_write_report` assembles the leaf run: the converted check, the contract, the hand-off document
   (`read_handoff_document`), the leaf's decisions (`leaf_decisions` → `DecisionResolver`), the leaf's memory
-  base (`_leaf_memory_base`), the persisted worklist (`read_leaf_worklist`, `WORKLIST_FILE_NAME`) and, when a
+  base (`_leaf_memory_base`), on-demand leaf worklist resolution (`leaf_worklist_resolver.py::resolve_leaf_worklist`, which reuses a persisted `knowledge-worklist.json` only when current against live sides and task inputs — with fail-closed `K_B`-only fallback via `_only_missing_memory_base` / `_matches_without_memory_base` — and otherwise recomputes in memory with `persist=False` inside `capture_candidate_side()` without writing `knowledge-worklist.json`, forwarding pre-parsed models into `write_knowledge`) and, when a
   `raise` row needs one, the question port (`LeafQuestions`).
 - `LeafQuestions` publishes a raised question through `task_doc` with the settings the **caller** supplies —
   the command line's discovered settings or the mounted server's own — so a `raise` is never left without a
@@ -32,7 +32,7 @@ The leaf route establishes the contract's recorded memory base before passing it
 - `crossing_write_report` locates the open sync for the named crossing and appends rows to its open history file. It can resolve or reconfirm existing records. The writer refuses new records, handoff entries and rulings on this route. The settled code commit supplies both the snapshot and the writer's code base. A missing sync, a different crossing, an unfinished code side or a moved code branch refuses the write.
 - `wave_write_report(target, submission)` runs the taskless wave write.
 - Leaf, crossing and wave writes pass the resolved owner and one caller stamp to the writer. The stamp uses the runtime binding and launch receipt. Unresolved identity or a missing coordination root yields an unknown stamp with the reason.
-- The leaf route captures the prior occurrence index and passes the written and removed memory paths to brief regeneration after the report reaches `written`. The report notes the regeneration outcome. A brief-writing problem leaves the primary writer state intact.
+- On `commit=True` only (skipped on dry runs), the leaf route captures the prior occurrence index (`index_before_write`) and passes the written and removed memory paths to brief regeneration after the report reaches `written`. The report notes the regeneration outcome. A brief-writing problem leaves the primary writer state intact.
 - The writer itself is `application.knowledge_writer.write_knowledge`; this module holds no argument parser and
   prints nothing. A caller receives the `WriteReport`, or a string naming why the invocation is refused.
 
@@ -59,7 +59,9 @@ No additional work is asserted by this card.
 
 ## Evidence
 
+
 - Both entry points share leaf-write admission and pass the request's owner, question port and caller stamp to the writer. [3]
+
 
 - The caller stamp comes from the runtime binding and receipt, with a reason when the coordination root is missing. [10]
 

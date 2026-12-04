@@ -51,7 +51,7 @@ Converted knowledge is authored text: onboarding cards and sidecars plus records
 
 The retained published_intent block declares the 8,000 `tiktoken:o200k_base` threshold. Mounted `knowledge_read` legacy tree-view pages (`source_context`, `invariant`, `family`) instead cut their delivered naming projection against `TOOL_ANSWER_EXCEPTION_MAX_TOKENS` (4,000 tokens via `tree_read._delivered_bound()`) and `TOOL_ANSWER_LIST_MAX - 1`, reserving the header entry for leaf pages, while `bound_for("knowledge_read")` stays at 5,000 tokens for verbatim batch `records`; the internal threshold is not the public answer bound. Counts distinguish total, returned, and remaining selection. Continuations bind memory tree, seed, policy/order, and the code tree measured on the first page; mismatches require restarting the seed. Deferred seeds remain visible; an excessive queued tail is refused as `seed_queue_exceeded`. Internally, a single indivisible oversized row is returned whole with its explicit flag; the mounted `knowledge_read` answer adds no such exception, and its public answer guard replaces any over-bound answer with its short form. Currentness is measured against the selected code tree, never silently against HEAD: current, stale, unverifiable, and unrealized remain visible, and reads do not re-anchor or judge.
 
-For authoring, repository foundation is regular work in the real Architect task, through its contract-scoped `knowledge-ingest` or mounted `knowledge_write`; ordinary leaf and crossing admissions retain their own contract rules. Ordinary ingest requires a nonblank authorization reference. Planning reads, resolves, validates and reports without writing; `--commit` writes files, not Git history. The writer validates the resulting tree and owner history before publication, while registry-declared writer deferrals name their later refusing commit/landing route. For counted-card comparison, the leaf route supplies the contract’s recorded memory base (`K_B`). If the writer cannot read that base in the candidate’s format, it uses the persisted worklist’s counted-change flag for the subject, including `false`. It compares against the operation base when both the recorded base and the subject flag are unavailable. New onboarding, membership/no-family and decision/facet record judgments are distinct row domains with writer-owned source/revision fields; they do not license an unsupported producer. Authored realization rationale is required rather than manufactured. Mechanical carry supplies no semantic disposition. Crossing resolves existing conflicting records at one revision above the higher side rather than authoring new records.
+For authoring, repository foundation is regular work in the real Architect task, through its contract-scoped `knowledge-ingest` or mounted `knowledge_write`; ordinary leaf and crossing admissions retain their own contract rules. Ordinary ingest requires a nonblank authorization reference. Planning reads, resolves, validates and reports without writing; `--commit` writes files, not Git history. On the leaf route, `application/knowledge_writer/leaf_worklist_resolver.py` resolves the leaf worklist on demand (reusing a persisted `knowledge-worklist.json` only when current, with fail-closed `K_B`-only fallback, and otherwise recomputing in memory without writing `knowledge-worklist.json`), while `application/knowledge_curation_bundle/` pairs lossless JSON + zero-SQLite `obligations` with adaptive 45,000 B formatted-byte Markdown, `memory_quality/knowledge_validator/{shared_parses,context_builder}.py` provide strictly per-call `CallParsePool` and upfront `ValidationArtifacts` sharing across MQC Route A (with module-global `rules_census._FINDINGS` removed), and `application/{tool_inline_summaries,citation_fix_converted,citation_fix_answer}.py` own grouped inline projections and shared per-call citation scopes. The writer validates the resulting tree and owner history before publication, while registry-declared writer deferrals name their later refusing commit/landing route. For counted-card comparison, the leaf route supplies the contract’s recorded memory base (`K_B`). If the writer cannot read that base in the candidate’s format, it uses the persisted worklist’s counted-change flag for the subject, including `false`. It compares against the operation base when both the recorded base and the subject flag are unavailable. New onboarding, membership/no-family and decision/facet record judgments are distinct row domains with writer-owned source/revision fields; they do not license an unsupported producer. Authored realization rationale is required rather than manufactured. Mechanical carry supplies no semantic disposition. Crossing resolves existing conflicting records at one revision above the higher side rather than authoring new records.
 
 For leaf maintenance, the worklist compares exact B/K_B/C/K_C, task declarations and maintenance scope. It classifies entries and record changes, reaches families once, reconciles planned effects, checks routes, classifies unexplained changes and surfaces one-hop reconsideration. New or newly unlisted live invariants raise membership work; changed surviving base decisions/facets compare both JSON and retained unparsed Markdown. Only the leaf's own open raise with an otherwise status-only reconsideration mark is exempt. The final sorted/digested list includes the membership and touched-record kinds and subject-based planning marks on the kinds passed through planning. Unreadable input is named incomplete scope. Persisted worklists are projections. The mandatory gate uses a compatible observed verdict or recomputes it from the exact inputs.
 
@@ -523,7 +523,9 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:2
 - Explicit task preparation follows deterministic bounded archive successors and returns only a validated live workspace; folder opening stays separate. [323]
 - **Retained historical source account — superseded by the current route account:** The facts and where they come from. [1]
 - **Retained historical source account — superseded by the current route account:** Their vocabulary. [2]
+
 - **Retained historical source account — superseded by the current route account:** The gate over a leaf's exact candidate. Anchor: `evaluate_leaf_gate` `judge` [3]
+
 - **Retained historical source account — superseded by the current route account:** Each kind's own predicate, registered beside the kind. [4]
 - **Retained historical source account — superseded by the current route account:** The one rule, named for its three writers. [8]
 - **Retained historical source account — superseded by the current route account:** The finalizer dispatches a leaf with a named master to _named_parent and a leaf without that name to _folder_parent. [9]
@@ -560,7 +562,9 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:2
 - **Retained historical source account — superseded by the current route account:** The stored predicate for the gate. [47]
 - **Retained historical source account — superseded by the current route account:** Step 6 of the run. [48]
 - **Retained historical source account — superseded by the current route account:** The admission rule's module statement. [49]
+
 - The four registered admission rules. [50]
+
 - **Retained historical source account — superseded by the current route account:** The export test. [51]
 - **Retained historical source account — superseded by the current route account:** The reconciliation module statement. [52]
 - **Retained historical source account — superseded by the current route account:** The declaration on the task document. [53]
@@ -576,7 +580,9 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:2
 - **Retained historical source account — superseded by the current route account:** The published-intent surface. Anchor: `read_published_intent` `_TREE_SCOPE` [64]
 - The leaf imports the single recomputation owner from leaf_completion: it computes and persists the worklist, names Git failures as git and turns other failures into an incomplete result; leaf_worklist can receive the gate's exact candidate trees. [65]
 - **Retained historical source account — superseded by the current route account:** The two readings of proofs. [67]
-- **Retained historical source account — superseded by the current route account:** The package template copy's proof guidance. [68]
+
+- **Retained historical source account — superseded by the current route account:** The package template copy's proof guidance (`proofs`, line-range case proofs, and `A case that does not run proves nothing`). [68]
+
 - **Retained historical source account — superseded by the current route account:** The command converts, validates before writing, and commits nothing. [70]
 - **Retained historical source account — superseded by the current route account:** The pinned conversion-format version. [71]
 - **Retained historical source account — superseded by the current route account:** A raw three-way line merge that writes nothing. [72]
@@ -586,7 +592,9 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:2
 - **Retained historical source account — superseded by the current route account:** Inventory pins the baseline and writes through the census writer. [81]
 - **Retained historical source account — superseded by the current route account:** The writer refuses an unconverted memory tree. [82] [256]
 - **Retained historical source account — superseded by the current route account:** The command reads the families and prints them; it writes nothing. [84]
+
 - The seven route rules in the registry. [85]
+
 - **Retained historical source account — superseded by the current route account:** The command's report and exit statuses. [87]
 - **Retained historical source account — superseded by the current route account:** The one dataset resolution every knowledge read applies. Anchor: `select_knowledge_dataset` [88]
 - **Retained historical source account — superseded by the current route account:** The command's inputs, scope answer and exit statuses. [91]
@@ -748,7 +756,9 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:2
 - The task reopening tool on the registration surface. [378]
 - The packaged Worker role text delegates candidate setup to repository tool notes and records the interpreter each run used. [286]
 - Knowledge ingest is the contract-scoped converted file writer; unconverted memory is refused with conversion guidance, not a callable prior-task database publication route. [380]
+
 - `PUBLIC_TOOLS` is one literal tuple of 44 public names, including the native role, retirement and knowledge operations and excluding `dispatch_agent`. The landing-answer helper keeps cut and added counts and bounds inline rows; the Curator's curation operation requires an independent statement-by-statement fact-check before closeout. [288]
+
 - Non-author statement/diff/omission fact-check. [314]
 - The current literal roster has 44 names, including mounted knowledge_write, user_settings_init, explainer_control and citation_note_revision; preceding roster counts remain historical source epochs. Existing task/public-delivery and no-acceptance qualifications stand. [316]
 - Task stage is authored; only started tasks receive known bound host activity and contributing event time. [324]
@@ -832,7 +842,9 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:2
 - **Retained historical source account — superseded by the current route account:** Closeout invokes mandatory candidate gate before publication [296]
 - **Retained historical source account — superseded by the current route account:** The index format bump for the seal fix. [36]
 - The worktree layer checks whether the converted leaf gate applies and refuses an unbound gate. It passes the exact candidate trees and any judged memory commit to the gate. Closeout separately marks the owner's history closed. [5]
+
 - **Retained historical source account — superseded by the current route account:** The history-row rule over every file's subjects and the leaf's own file. [6]
+
 - **Retained historical source account — superseded by the current route account:** The new module's whole surface, and the rule that a side's state is read rather than inferred from an empty string. [122]
 - The bounded live-agent census requests background agents and reports completeness only when the host explicitly ends its listing. [406]
 
@@ -845,17 +857,25 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:2
 - Known offerings govern rejection of unsupported non-mode selections. Start-call feature authority is checked independently, and an unlisted mode passes to the host. [409]
 - `git_command_spec` supplies the sanctioned Git argv without spawning, and the shared commit-check runner owns the hook session and log. [424]
 - The continued sync commit and the landing share one bounded runner. [425]
+
 - **Retained historical source account — superseded by the current route account:** The memory-quality dispatch between the two gates. [60]
+
+
 - **Retained historical source account — superseded by the current route account:** Exact contract scope, full check and curator worklist publication. [152]
+
 - Source bindings, membership and record models. [313]
-- The shared writer uses the contract's recorded memory base for card comparison and passes it with the contract-bound code worktree and persisted worklist. It supplies no card base if the recorded commit cannot be established. [315]
+
+- The shared writer uses the contract's recorded memory base for card comparison and passes it with the contract-bound code worktree and the on-demand resolved leaf worklist (`resolve_leaf_worklist`, which reads a current persisted worklist or computes it in memory without persisting). It supplies no card base if the recorded commit cannot be established. [315]
+
 - `register_server_binding` writes per-PID binding/ancestry records under `runtime/server-bindings/`, `live_server_bindings` reclaims dead/recycled records, `harness_root_pids` locates root harness PIDs via `/proc`, and `check_record_ancestors_for_foreign_seat` inspects recorded ancestors with PID-reuse, capability-protected same-UID skip (`skipped_ancestors`), and fail-closed guards. [426]
 - Eager-provider binding confirmation (direct-harness precedence, external-spawner exact-1 + foreign-ancestor guard with `external-mcp-spawner`, create-mode 1.0 s settled outside-roots detached seat-server fallback with `external-mcp-spawner-detached-seat`, `skippedAncestors` receipt disclosure when non-empty, transient `roots == []` sibling deferral), single retry with fresh `agentId`, `skipToolServerWait` send, `open-held` attached-only re-confirmation, and receipt-apply helpers live in `role_launch_confirmation.py` and its launch callers; deferred held-seat reservation (`role_deferred_held.py`) and create-on-first-message opening (`role_held_opening.py`) defer host creation until first `role_message` and return the live `recipientAgentId` and `bindingConfirmation`. [427]
 - Opening brief identity self-check and Paseo plugin `IDENTITY MISMATCH:` turn-end interception forward the verbatim mismatch line directly to the parent without waking the seat. [428]
 - Public closeout payload delegates the current task-bound request. [165]
 
 
+
 - The runtime synchronizer declares two targets (benchmarks, system) without docs; retained packaged tool details do not add a third generator target. Target: mcp/src/agents_remember/package_data/runtime/docs/tool-details.md. [429]
+
 
 - A seat server registers once as `mcp-seat` and writes a detached binding record, and removes both when serving returns. [432]
 - A forwarder writes its own binding record from the greeted server's summary; launch confirmation requires attached records under harness roots, on `open-held`, without roots, and without `/proc`, and only falls back in create mode to a 1.0 s settled detached seat server outside harness roots. [433]
@@ -876,5 +896,8 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:2
 - Every `server_info` answer carries the `serving` field. [446]
 - Fallbacks and rejoined threads add one line each to `logs/seat-serving.jsonl`, which keeps its newest 500 lines. [447]
 
+
 - The family-complete internal leaf selection accepts path and family seeds. The mounted reader's public leaf reply projects naming rows from the selection. [45]
+
+
 - **Retained historical source account — superseded by the current route account:** The CLI subcommand. [66]

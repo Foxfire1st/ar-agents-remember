@@ -8,7 +8,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "37be36e451b42b1e43745ff62b81c66ce62b1f16",
+            "blob": "4d6f706519beb2bbea0ac87c86e196035dbe94b2",
             "content": "sha256:75b7ed5a92ef0d7e2459f3a00fa14949169a49c3e1bf392c7d74ddee506a6fe9",
             "locator": {
               "kind": "symbol",
@@ -24,24 +24,24 @@
       "targets": [
         {
           "anchor": {
-            "blob": "37be36e451b42b1e43745ff62b81c66ce62b1f16",
+            "blob": "4d6f706519beb2bbea0ac87c86e196035dbe94b2",
             "content": "sha256:6fbaad159f32a99c6342be17aac600f5ead8b60e4e95a5ed2b8a75a6199ce1ab",
             "locator": {
-              "end": 694,
+              "end": 730,
               "kind": "line_range",
-              "start": 660
+              "start": 696
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "37be36e451b42b1e43745ff62b81c66ce62b1f16",
+            "blob": "4d6f706519beb2bbea0ac87c86e196035dbe94b2",
             "content": "sha256:b37fc38f6781c23482b406ed9937d1ba437eccfaa0f07bac205d9c6ca554d7cf",
             "locator": {
-              "end": 774,
+              "end": 810,
               "kind": "line_range",
-              "start": 769
+              "start": 805
             }
           },
           "kind": "test"
@@ -53,12 +53,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "37be36e451b42b1e43745ff62b81c66ce62b1f16",
-            "content": "sha256:86b02a0d975b2beb25d693f43089629f19addcfdc8415e25f267b30d14e9988b",
+            "blob": "4d6f706519beb2bbea0ac87c86e196035dbe94b2",
+            "content": "sha256:373075016513481e8ce2d2584a3a4609fb86355eb663fc151cb8bb81418e07ca",
             "locator": {
-              "end": 345,
+              "end": 384,
               "kind": "line_range",
-              "start": 293
+              "start": 313
             }
           },
           "kind": "test"
@@ -70,7 +70,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "37be36e451b42b1e43745ff62b81c66ce62b1f16",
+            "blob": "4d6f706519beb2bbea0ac87c86e196035dbe94b2",
             "content": "sha256:7ffeea4af79244d4abd4126047905b151d77c78d3a01cacbd2dceb14e410f6a4",
             "locator": {
               "kind": "symbol",
@@ -86,7 +86,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "37be36e451b42b1e43745ff62b81c66ce62b1f16",
+            "blob": "4d6f706519beb2bbea0ac87c86e196035dbe94b2",
             "content": "sha256:2890ee446679ca00af8cddbe42d9881687d87e4a3f6717ed347b6f64f1d75c50",
             "locator": {
               "kind": "symbol",
@@ -102,12 +102,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "37be36e451b42b1e43745ff62b81c66ce62b1f16",
-            "content": "sha256:11ed08f4a2ccf007c475704172a73f8bf94f63e97c68ad8c47603e599b60d092",
+            "blob": "4d6f706519beb2bbea0ac87c86e196035dbe94b2",
+            "content": "sha256:9f769f0938e648be8b413cad73aa93e27cd49864cd4b0e1045eaaaef1e92a1db",
             "locator": {
-              "end": 185,
+              "end": 201,
               "kind": "line_range",
-              "start": 151
+              "start": 163
             }
           },
           "kind": "test"
@@ -119,12 +119,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "37be36e451b42b1e43745ff62b81c66ce62b1f16",
-            "content": "sha256:1b05e55e0cacfadd35cf493767894063c64096a5c2c469f219411c7a0ed5047e",
+            "blob": "4d6f706519beb2bbea0ac87c86e196035dbe94b2",
+            "content": "sha256:9d2c138fd159762c6b413e3ae7c5fa3c6ef693b6461b5c7abeae181854a3474a",
             "locator": {
-              "end": 218,
+              "end": 238,
               "kind": "line_range",
-              "start": 186
+              "start": 202
             }
           },
           "kind": "test"
@@ -136,12 +136,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "37be36e451b42b1e43745ff62b81c66ce62b1f16",
+            "blob": "4d6f706519beb2bbea0ac87c86e196035dbe94b2",
             "content": "sha256:fe4d7ce1d97feed420a8b4fe93210b6d8080f28605c4b0512a142dda433dc7b6",
             "locator": {
-              "end": 220,
+              "end": 240,
               "kind": "line_range",
-              "start": 219
+              "start": 239
             }
           },
           "kind": "test"
@@ -153,7 +153,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "37be36e451b42b1e43745ff62b81c66ce62b1f16",
+            "blob": "4d6f706519beb2bbea0ac87c86e196035dbe94b2",
             "content": "sha256:c1018018d08f4ed1d4f7d8cece51a36e4976944147233894cfd0eb08111b5a2b",
             "locator": {
               "kind": "symbol",
@@ -169,7 +169,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "37be36e451b42b1e43745ff62b81c66ce62b1f16",
+            "blob": "4d6f706519beb2bbea0ac87c86e196035dbe94b2",
             "content": "sha256:5832a9051cf6ae7ccbe366518cabeb9cbed14a53cb4ac3ac4633ad69e356fe0e",
             "locator": {
               "kind": "symbol",
@@ -181,16 +181,16 @@
       ]
     },
     "9": {
-      "note": "The quality row names informational proof coverage and actual cache-build/stale/error counters without changing its bound or production paths.",
+      "note": "The quality row names informational proof coverage and actual cache-build/stale/error counters without changing its bound or production paths — mcp/tests/tool_answer_l110_rows.py:158-234.",
       "targets": [
         {
           "anchor": {
-            "blob": "37be36e451b42b1e43745ff62b81c66ce62b1f16",
-            "content": "sha256:9d9ff04d28ed530e0a3c125dbce17bcba260bcc4e1a145510f5c1858f0720efa",
+            "blob": "4d6f706519beb2bbea0ac87c86e196035dbe94b2",
+            "content": "sha256:67afd5931b48d0548f0d9cedead7d8ad0d95d556b563a56f1f5702e3f4906f67",
             "locator": {
-              "end": 226,
+              "end": 240,
               "kind": "line_range",
-              "start": 150
+              "start": 163
             }
           },
           "kind": "test"

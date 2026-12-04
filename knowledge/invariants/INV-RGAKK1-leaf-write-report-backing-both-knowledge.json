@@ -1,0 +1,49 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Realized across leaf_worklist_resolver.py and knowledge_write_route.py and guarded by seven tests in test_leaf_worklist_on_demand.py; accepting a stale persisted worklist or overwriting an unreadable file silently drops open curation items or destroys diagnostic state."
+  },
+  "applicability": "Leaf knowledge_write and CLI knowledge-ingest invocations routed through application/knowledge_write_route.py::leaf_write_report.",
+  "conditions": [
+    "_read_persisted_worklist treats only FileNotFoundError as absent while refusing unreadable, invalid-JSON, non-object, or shape-invalid persisted files fail-closed with the knowledge-worklist --contract remedy without overwriting disk.",
+    "Stage 1 (_pre_code_checks_match) verifies header schema/state/owner/recomputed worklist_digest, repository paths, task inputs (maintenance scope, planned effects, forcing recompute on consolidation leaves), requirement endpoints, B commit/tree, K_B commit/tree, and live K_C before capturing CodeSnapshot; Stage 2 captures CodeSnapshot and verifies pairing.candidate.tree == snapshot.tree.",
+    "Absent or stale persisted worklists recompute via leaf_worklist(contract, persist=False) inside capture_candidate_side() without persisting knowledge-worklist.json on either dry-run or commit, forwarding the captured CodeSnapshot and byte-keyed preparsed_models to write_knowledge.",
+    "_recompute_stale fails closed on any recompute error or non-K_B incompleteness; _only_missing_memory_base admits retaining the held persisted file only when every incomplete[] entry has input=='K_B' and _matches_without_memory_base verifies header/digest, B/C code pairing, live K_C, task inputs, and requirement endpoints."
+  ],
+  "exclusions": [
+    "Canonical persistence of knowledge-worklist.json remains owned by memory_quality_check and agents-remember knowledge-worklist (INV-RQNDH6).",
+    "Does not apply to wave or crossing writes, and does not replace write_knowledge/worklist_checks.py row-agreement validation (INV-A6571D)."
+  ],
+  "id": "INV-RGAKK1",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "role-reports/worker/12040152-0001-4000-8000-261204000001/role-launch/261204-CUR-L1-worker-12040152-0001-4000-8000-261204000001.md; role-reports/reviewer/12041257-0002-4000-8000-261204000002/261204-CUR-L1-code-review-r2-verdict.md; mcp/tests/test_leaf_worklist_on_demand.py"
+      ],
+      "path": "261204-CUR-L1-pass2-complete.json"
+    },
+    "handoffEntry": "CUR-L1-WORKLIST-RESOLVER",
+    "leaf": "261204-CUR-L1",
+    "task": "261204-CUR"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "leaf_write_report (backing both knowledge_write and knowledge-ingest) reuses a persisted <enclosure>/knowledge-worklist.json only after two-stage currentness verification against header/digest, repositories, task inputs, requirement endpoints, code base B, recorded memory base K_B, live K_C, and captured code C; absent or stale persisted files trigger in-memory leaf_worklist(..., persist=False) recomputation without writing disk, unreadable or malformed persisted files refuse fail-closed, and a recompute failing solely on missing K_B falls back to the held persisted worklist only when every other live input matches.",
+  "supersedes": [],
+  "title": "knowledge_write resolves current leaf worklists in memory with K_B-only fallback",
+  "writer": {
+    "at": "2026-12-04T14:38:07+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261204-CUR-L1",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "12041356-0003-4000-8000-261204000003",
+    "task": "261204-CUR"
+  }
+}

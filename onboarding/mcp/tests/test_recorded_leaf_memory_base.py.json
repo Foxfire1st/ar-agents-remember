@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "92f210ce896f3d0228072730f4485d26eaf88854",
+        "blob": "8a43da5d7fcbc2659b397a5264b8c0c446e80a68",
         "content": "sha256:9f6384fb6500164c25423612c57b10429ce60a971a1b68390edc9b2a329e2878",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "92f210ce896f3d0228072730f4485d26eaf88854",
+        "blob": "8a43da5d7fcbc2659b397a5264b8c0c446e80a68",
         "content": "sha256:eb18f0005333137dc4bd3c1a3b1cfd15a558811627d706b55b735e4c2cf7d459",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "92f210ce896f3d0228072730f4485d26eaf88854",
+        "blob": "8a43da5d7fcbc2659b397a5264b8c0c446e80a68",
         "content": "sha256:63e56b15b5c822a77fe0c2ab4385f01ebd5d86704ddc299c83769b3b6bac3d44",
         "locator": {
           "kind": "symbol",
@@ -54,7 +54,7 @@
     },
     {
       "anchor": {
-        "blob": "92f210ce896f3d0228072730f4485d26eaf88854",
+        "blob": "8a43da5d7fcbc2659b397a5264b8c0c446e80a68",
         "content": "sha256:0e0b8cf4ae14c37af7274422739ba3336d3b85dd5e930a09640df564c6e86182",
         "locator": {
           "kind": "symbol",
@@ -71,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "92f210ce896f3d0228072730f4485d26eaf88854",
+        "blob": "8a43da5d7fcbc2659b397a5264b8c0c446e80a68",
         "content": "sha256:da0cf65026b006e6830142db849f05fd7c9b6bd906ab34783e5d44fb27104d1b",
         "locator": {
           "kind": "symbol",
@@ -88,7 +88,7 @@
     },
     {
       "anchor": {
-        "blob": "92f210ce896f3d0228072730f4485d26eaf88854",
+        "blob": "8a43da5d7fcbc2659b397a5264b8c0c446e80a68",
         "content": "sha256:0d99bb7f805bc262e862bb9808b3bef43196449f437fefc8869cda6ad2d962d7",
         "locator": {
           "kind": "symbol",
@@ -105,7 +105,7 @@
     },
     {
       "anchor": {
-        "blob": "92f210ce896f3d0228072730f4485d26eaf88854",
+        "blob": "8a43da5d7fcbc2659b397a5264b8c0c446e80a68",
         "content": "sha256:7ba1b862f73c4d963ca9068388c25275934f54a0f9e05280d0ab0ea3a710f67d",
         "locator": {
           "kind": "symbol",
@@ -122,7 +122,7 @@
     },
     {
       "anchor": {
-        "blob": "92f210ce896f3d0228072730f4485d26eaf88854",
+        "blob": "8a43da5d7fcbc2659b397a5264b8c0c446e80a68",
         "content": "sha256:6c17e2943f22637e2726cbc28dd0d3a5731b4f7cc6ef9533bcb13dfb9330e937",
         "locator": {
           "kind": "symbol",
@@ -139,7 +139,7 @@
     },
     {
       "anchor": {
-        "blob": "92f210ce896f3d0228072730f4485d26eaf88854",
+        "blob": "8a43da5d7fcbc2659b397a5264b8c0c446e80a68",
         "content": "sha256:ec9fb8cbd222bad6ec56f0c339ce708bce5cdd7cf1264251ffbad820dd0df639",
         "locator": {
           "kind": "symbol",
@@ -162,7 +162,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "92f210ce896f3d0228072730f4485d26eaf88854",
+            "blob": "8a43da5d7fcbc2659b397a5264b8c0c446e80a68",
             "content": "sha256:b8638ba1c4a1ede0578e2380ad7185e620a82317c8c479099c1fdc21312e71de",
             "locator": {
               "kind": "symbol",
@@ -178,7 +178,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "92f210ce896f3d0228072730f4485d26eaf88854",
+            "blob": "8a43da5d7fcbc2659b397a5264b8c0c446e80a68",
             "content": "sha256:ec9fb8cbd222bad6ec56f0c339ce708bce5cdd7cf1264251ffbad820dd0df639",
             "locator": {
               "kind": "symbol",
@@ -194,7 +194,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "92f210ce896f3d0228072730f4485d26eaf88854",
+            "blob": "8a43da5d7fcbc2659b397a5264b8c0c446e80a68",
             "content": "sha256:b1225d21638845efac874e0d50623face08e1fbff6d2af72b5bcd139ffe8c39a",
             "locator": {
               "kind": "symbol",
@@ -205,12 +205,12 @@
         },
         {
           "anchor": {
-            "blob": "92f210ce896f3d0228072730f4485d26eaf88854",
+            "blob": "8a43da5d7fcbc2659b397a5264b8c0c446e80a68",
             "content": "sha256:23183e33d341622ff34f0b97a2618189261f6e9cec534365e3acb61396952fe3",
             "locator": {
-              "end": 351,
+              "end": 404,
               "kind": "line_range",
-              "start": 301
+              "start": 354
             }
           },
           "kind": "test"
@@ -222,7 +222,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "92f210ce896f3d0228072730f4485d26eaf88854",
+            "blob": "8a43da5d7fcbc2659b397a5264b8c0c446e80a68",
             "content": "sha256:6c17e2943f22637e2726cbc28dd0d3a5731b4f7cc6ef9533bcb13dfb9330e937",
             "locator": {
               "kind": "symbol",

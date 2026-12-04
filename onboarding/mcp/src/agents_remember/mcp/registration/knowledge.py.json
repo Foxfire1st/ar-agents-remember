@@ -4,8 +4,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "1c67c9636ce33ef2d2f6bc87673866cf0c5fe66d",
-        "content": "sha256:56363585e4ff46916d03601c548119f575754028f421fa4fe6d15d6dd56de647",
+        "blob": "39f3030070061b253734e384e9cb313f8c6e08f8",
+        "content": "sha256:4b1a287cab1e804b67cc375601e4e00c0eaaa4c18eb6b578999faa0714f62f7d",
         "locator": {
           "kind": "symbol",
           "name": "_register_knowledge_read"
@@ -22,7 +22,7 @@
     },
     {
       "anchor": {
-        "blob": "1c67c9636ce33ef2d2f6bc87673866cf0c5fe66d",
+        "blob": "39f3030070061b253734e384e9cb313f8c6e08f8",
         "content": "sha256:0a3fb872d610cd5136cfe573d6064cf5b44f6ba185fe0b2f7a783f1af35c1ea5",
         "locator": {
           "kind": "symbol",
@@ -40,7 +40,7 @@
     },
     {
       "anchor": {
-        "blob": "1c67c9636ce33ef2d2f6bc87673866cf0c5fe66d",
+        "blob": "39f3030070061b253734e384e9cb313f8c6e08f8",
         "content": "sha256:8e0fb8eed75882f86a0d75a78ade00d2ac992507628b4bbe6a90982dd241335d",
         "locator": {
           "end": 82,
@@ -59,7 +59,7 @@
     },
     {
       "anchor": {
-        "blob": "1c67c9636ce33ef2d2f6bc87673866cf0c5fe66d",
+        "blob": "39f3030070061b253734e384e9cb313f8c6e08f8",
         "content": "sha256:6c47c5717f2fcc701d0fe68aa7a23acc893ed3ac03b981a876834095c845b59d",
         "locator": {
           "kind": "symbol",
@@ -77,8 +77,8 @@
     },
     {
       "anchor": {
-        "blob": "1c67c9636ce33ef2d2f6bc87673866cf0c5fe66d",
-        "content": "sha256:c180087742463fc14222b10c73878ee46f3e03e9d159c0f31ae202811040937d",
+        "blob": "39f3030070061b253734e384e9cb313f8c6e08f8",
+        "content": "sha256:6d6146a8141502a12c30c50d46c8257162f774aafe5599299e48eef1d74f663f",
         "locator": {
           "kind": "file"
         }
@@ -89,12 +89,12 @@
         "handoffEntry": "CAP-R04@v1 §3 description optimization",
         "leaf": "261124-CAP-L4"
       },
-      "rationale": "mcp/registration/knowledge.py keeps knowledge_read's raw description at 491 characters (within the 500-character ceiling) while naming all eleven views, optional memoryRoot via repo_id/contractPath, compact defaults on impact/dependent, compact record hint, both writer CLI commands, and docs/reference/mcp-tools.md.",
+      "rationale": "knowledge.py registers all four knowledge tools within 500 raw characters (knowledge_read at 473 chars advertising all twelve views including curation_bundle and INV-/FAM-/WKN-/DPD-).",
       "role": "presentation"
     },
     {
       "anchor": {
-        "blob": "1c67c9636ce33ef2d2f6bc87673866cf0c5fe66d",
+        "blob": "39f3030070061b253734e384e9cb313f8c6e08f8",
         "content": "sha256:ee9737faf7b9d564ec2d0453f8303a2445811a5386f82d0d0652690912c37482",
         "locator": {
           "kind": "symbol",
@@ -112,7 +112,7 @@
     },
     {
       "anchor": {
-        "blob": "1c67c9636ce33ef2d2f6bc87673866cf0c5fe66d",
+        "blob": "39f3030070061b253734e384e9cb313f8c6e08f8",
         "content": "sha256:f11e58ea821e6720184e3bb473453cd052de565f5578e75c717551dc7820a53a",
         "locator": {
           "kind": "symbol",
@@ -130,7 +130,7 @@
     },
     {
       "anchor": {
-        "blob": "1c67c9636ce33ef2d2f6bc87673866cf0c5fe66d",
+        "blob": "39f3030070061b253734e384e9cb313f8c6e08f8",
         "content": "sha256:f3078a4e98981f5d6e048c7f7fb374f92a598b01f561b1203460b72c8507ccf7",
         "locator": {
           "end": 33,
@@ -149,8 +149,8 @@
     },
     {
       "anchor": {
-        "blob": "1c67c9636ce33ef2d2f6bc87673866cf0c5fe66d",
-        "content": "sha256:56363585e4ff46916d03601c548119f575754028f421fa4fe6d15d6dd56de647",
+        "blob": "39f3030070061b253734e384e9cb313f8c6e08f8",
+        "content": "sha256:4b1a287cab1e804b67cc375601e4e00c0eaaa4c18eb6b578999faa0714f62f7d",
         "locator": {
           "kind": "symbol",
           "name": "_register_knowledge_read"
@@ -162,12 +162,12 @@
         "handoffEntry": "KNO-R07@v1 Rule 9",
         "leaf": "261112-KNO-L7"
       },
-      "rationale": "Exposes view before optional memoryRoot and nullable compact: bool | None = None alongside minimal read-only selector parameters, keeps raw description at 491 <= 500 chars, and forwards config.repositories.",
+      "rationale": "_register_knowledge_read binds view before optional memoryRoot and nullable compact with a 473-character raw docstring (<= 500) naming all twelve views and INV-/FAM-/WKN-/DPD- prefixes.",
       "role": "primary-authority"
     },
     {
       "anchor": {
-        "blob": "1c67c9636ce33ef2d2f6bc87673866cf0c5fe66d",
+        "blob": "39f3030070061b253734e384e9cb313f8c6e08f8",
         "content": "sha256:138cd8e93579c338e3eed8ff267eb6cc2f5c35c613ad49e12214c26bda94ae4c",
         "locator": {
           "kind": "symbol",
@@ -190,8 +190,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1c67c9636ce33ef2d2f6bc87673866cf0c5fe66d",
-            "content": "sha256:c180087742463fc14222b10c73878ee46f3e03e9d159c0f31ae202811040937d",
+            "blob": "39f3030070061b253734e384e9cb313f8c6e08f8",
+            "content": "sha256:6d6146a8141502a12c30c50d46c8257162f774aafe5599299e48eef1d74f663f",
             "locator": {
               "kind": "file"
             }
@@ -216,8 +216,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1c67c9636ce33ef2d2f6bc87673866cf0c5fe66d",
-            "content": "sha256:c180087742463fc14222b10c73878ee46f3e03e9d159c0f31ae202811040937d",
+            "blob": "39f3030070061b253734e384e9cb313f8c6e08f8",
+            "content": "sha256:6d6146a8141502a12c30c50d46c8257162f774aafe5599299e48eef1d74f663f",
             "locator": {
               "kind": "file"
             }
@@ -227,43 +227,16 @@
       ]
     },
     "12": {
-      "note": "The registered reader names all twelve views (`source_context`, `invariant`, `family`, `record`, `records`, `impact`, `search`, `weakness`, `dependent`, `writers`, `consolidation_proposal`, `curation_bundle`), optional `memoryRoot`, default compact `impact`/`dependent`, and both writer CLI commands within 468 raw characters.",
+      "note": "The registered reader names all twelve views (`source_context`, `invariant`, `family`, `record`, `records`, `impact`, `search`, `weakness`, `dependent`, `writers`, `consolidation_proposal`, `curation_bundle`), optional `memoryRoot`, default compact `impact`/`dependent`, and both writer CLI commands within 473 raw characters.",
       "targets": [
         {
           "anchor": {
-            "blob": "1c67c9636ce33ef2d2f6bc87673866cf0c5fe66d",
-            "content": "sha256:56363585e4ff46916d03601c548119f575754028f421fa4fe6d15d6dd56de647",
+            "blob": "39f3030070061b253734e384e9cb313f8c6e08f8",
+            "content": "sha256:4b1a287cab1e804b67cc375601e4e00c0eaaa4c18eb6b578999faa0714f62f7d",
             "locator": {
-              "end": 115,
-              "kind": "line_range",
-              "start": 52
+              "kind": "symbol",
+              "name": "_register_knowledge_read"
             }
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "a49d0282e8835261dbca4a2befaceccabc621cfd",
-            "content": "sha256:9668e7aee0a2ea4dc01c15eff907b83cc425ee0e127380d356899e04e4a99eb9",
-            "locator": {
-              "end": 130,
-              "kind": "line_range",
-              "start": 89
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_writers_view.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "a49d0282e8835261dbca4a2befaceccabc621cfd",
-            "content": "sha256:d7e476a537052e89f17ff7f266709ee32bea506d7abda05c7446b8122f859201",
-            "locator": {
-              "end": 161,
-              "kind": "line_range",
-              "start": 148
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_writers_view.py"
           },
           "kind": "code"
         }
@@ -274,8 +247,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1c67c9636ce33ef2d2f6bc87673866cf0c5fe66d",
-            "content": "sha256:c180087742463fc14222b10c73878ee46f3e03e9d159c0f31ae202811040937d",
+            "blob": "39f3030070061b253734e384e9cb313f8c6e08f8",
+            "content": "sha256:6d6146a8141502a12c30c50d46c8257162f774aafe5599299e48eef1d74f663f",
             "locator": {
               "kind": "file"
             }
@@ -289,7 +262,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1c67c9636ce33ef2d2f6bc87673866cf0c5fe66d",
+            "blob": "39f3030070061b253734e384e9cb313f8c6e08f8",
             "content": "sha256:b5dcd5dbf4a77fbdbafafdded9807398d79c6d942ec97bd613bfef9625ca03c0",
             "locator": {
               "end": 153,
@@ -301,12 +274,12 @@
         },
         {
           "anchor": {
-            "blob": "816e7969be98ba9bc751e28528ce8ce99cb48a00",
+            "blob": "4dfee5759c941babada0802c43e18614e706f32a",
             "content": "sha256:8e7c9a32a5512b0e950e88d0ac614b3d937d29bf3f3cc3b73101b5107a856cba",
             "locator": {
-              "end": 1104,
+              "end": 1101,
               "kind": "line_range",
-              "start": 1049
+              "start": 1046
             },
             "path": "mcp/src/agents_remember/mcp/tools/knowledge.py"
           },
@@ -319,7 +292,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1c67c9636ce33ef2d2f6bc87673866cf0c5fe66d",
+            "blob": "39f3030070061b253734e384e9cb313f8c6e08f8",
             "content": "sha256:6c47c5717f2fcc701d0fe68aa7a23acc893ed3ac03b981a876834095c845b59d",
             "locator": {
               "kind": "symbol",
@@ -330,7 +303,7 @@
         },
         {
           "anchor": {
-            "blob": "1c67c9636ce33ef2d2f6bc87673866cf0c5fe66d",
+            "blob": "39f3030070061b253734e384e9cb313f8c6e08f8",
             "content": "sha256:ca41bcf6c5f11213a3755188206a9451ae1ce6f5da15ebe32b2ec60b8fc3cb83",
             "locator": {
               "kind": "symbol",
@@ -346,7 +319,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1c67c9636ce33ef2d2f6bc87673866cf0c5fe66d",
+            "blob": "39f3030070061b253734e384e9cb313f8c6e08f8",
             "content": "sha256:564b77bf897a0fcfc7ac8e6003d362f252a9bc7c6306c2728e63de98058d4d41",
             "locator": {
               "end": 49,
@@ -493,7 +466,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "b50ce620820ea5867bfaa66e7ef1e8beb180debe",
+            "blob": "5025308c2ae42ca651b262f83a5af2ce709f4bc4",
             "content": "sha256:5e51f1856d20a49f6767ccc99dc8215c45e15b05919f1f30d7a3ae6bbfb8d376",
             "locator": {
               "end": 145,
@@ -506,7 +479,7 @@
         },
         {
           "anchor": {
-            "blob": "b50ce620820ea5867bfaa66e7ef1e8beb180debe",
+            "blob": "5025308c2ae42ca651b262f83a5af2ce709f4bc4",
             "content": "sha256:56378eecacf2289549c32aa3be01be39ff48699acd6d564caa98ce7f3a1f9f15",
             "locator": {
               "end": 181,
@@ -519,10 +492,10 @@
         },
         {
           "anchor": {
-            "blob": "b50ce620820ea5867bfaa66e7ef1e8beb180debe",
-            "content": "sha256:ff68ce0fc9bc2b83bb37171633d836ca0617299821e55922d8e477a2db9c0f3f",
+            "blob": "5025308c2ae42ca651b262f83a5af2ce709f4bc4",
+            "content": "sha256:091dd6769bd361be62b05193c7e2764dd92a2795301c9097a7f288a3a0dc2ed0",
             "locator": {
-              "end": 216,
+              "end": 217,
               "kind": "line_range",
               "start": 184
             },
@@ -532,8 +505,8 @@
         },
         {
           "anchor": {
-            "blob": "b50ce620820ea5867bfaa66e7ef1e8beb180debe",
-            "content": "sha256:204a40a179f5328b09421a99fc198d349c4b64df361b2c3b638cd18298e04c56",
+            "blob": "5025308c2ae42ca651b262f83a5af2ce709f4bc4",
+            "content": "sha256:61cce0fdbe3d44f150a99bf92981f03bc179d420e71359bf7a3e353bb428e12a",
             "locator": {
               "kind": "file"
             },
@@ -561,8 +534,8 @@
         },
         {
           "anchor": {
-            "blob": "1c67c9636ce33ef2d2f6bc87673866cf0c5fe66d",
-            "content": "sha256:c180087742463fc14222b10c73878ee46f3e03e9d159c0f31ae202811040937d",
+            "blob": "39f3030070061b253734e384e9cb313f8c6e08f8",
+            "content": "sha256:6d6146a8141502a12c30c50d46c8257162f774aafe5599299e48eef1d74f663f",
             "locator": {
               "kind": "file"
             }
@@ -576,8 +549,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1c67c9636ce33ef2d2f6bc87673866cf0c5fe66d",
-            "content": "sha256:c180087742463fc14222b10c73878ee46f3e03e9d159c0f31ae202811040937d",
+            "blob": "39f3030070061b253734e384e9cb313f8c6e08f8",
+            "content": "sha256:6d6146a8141502a12c30c50d46c8257162f774aafe5599299e48eef1d74f663f",
             "locator": {
               "kind": "file"
             }
@@ -591,7 +564,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1c67c9636ce33ef2d2f6bc87673866cf0c5fe66d",
+            "blob": "39f3030070061b253734e384e9cb313f8c6e08f8",
             "content": "sha256:2debcd7477c6ee981563c1dd83c016beac8952f0a496659d28156eb3a60c4857",
             "locator": {
               "end": 25,
@@ -603,7 +576,7 @@
         },
         {
           "anchor": {
-            "blob": "1c67c9636ce33ef2d2f6bc87673866cf0c5fe66d",
+            "blob": "39f3030070061b253734e384e9cb313f8c6e08f8",
             "content": "sha256:f11e58ea821e6720184e3bb473453cd052de565f5578e75c717551dc7820a53a",
             "locator": {
               "end": 49,

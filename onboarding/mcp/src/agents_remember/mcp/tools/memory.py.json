@@ -4,7 +4,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "24bff159b2050395f07c6fdb1507b922bea79ad0",
+        "blob": "9daa5f426283e6c62ba7c56811281c0a89b8e158",
         "content": "sha256:5aad99e6ca9de0e4f39431d106120972c20f02e56705d2290d7b43ecc939b5cc",
         "locator": {
           "kind": "symbol",
@@ -22,7 +22,7 @@
     },
     {
       "anchor": {
-        "blob": "24bff159b2050395f07c6fdb1507b922bea79ad0",
+        "blob": "9daa5f426283e6c62ba7c56811281c0a89b8e158",
         "content": "sha256:c6b72dfc1314f7fa35e91655e5e6845898d18e11ffb2d7a291f00627888efc68",
         "locator": {
           "kind": "symbol",
@@ -40,7 +40,7 @@
     },
     {
       "anchor": {
-        "blob": "24bff159b2050395f07c6fdb1507b922bea79ad0",
+        "blob": "9daa5f426283e6c62ba7c56811281c0a89b8e158",
         "content": "sha256:8512bf49ed060b04bc987a87a99f12c2e9bf03d022426c17124c865589a1f38c",
         "locator": {
           "kind": "symbol",
@@ -58,7 +58,7 @@
     },
     {
       "anchor": {
-        "blob": "24bff159b2050395f07c6fdb1507b922bea79ad0",
+        "blob": "9daa5f426283e6c62ba7c56811281c0a89b8e158",
         "content": "sha256:1d8e5e92f72c2130862a7d87c1e49c3cfb77726ab7baf772afb55740c8ab6189",
         "locator": {
           "kind": "symbol",
@@ -76,61 +76,7 @@
     },
     {
       "anchor": {
-        "blob": "24bff159b2050395f07c6fdb1507b922bea79ad0",
-        "content": "sha256:4f54e6f38987cf9270c2e363362117f4bcae7ae067096e41872b77e795ff4266",
-        "locator": {
-          "kind": "symbol",
-          "name": "_carry_legacy_refusal"
-        }
-      },
-      "id": "RLZ-CN0MBW",
-      "invariant": "INV-JT28KJ",
-      "origin": {
-        "handoffEntry": "L46-curator-unconditional-boundary",
-        "leaf": "260928-MIK-L46"
-      },
-      "rationale": "The public status projection preserves the central legacy code and conversion detail instead of leaving recovery only in a log.",
-      "role": "presentation"
-    },
-    {
-      "anchor": {
-        "blob": "24bff159b2050395f07c6fdb1507b922bea79ad0",
-        "content": "sha256:4f54e6f38987cf9270c2e363362117f4bcae7ae067096e41872b77e795ff4266",
-        "locator": {
-          "kind": "symbol",
-          "name": "_carry_legacy_refusal"
-        }
-      },
-      "id": "RLZ-ECTGHA",
-      "invariant": "INV-990KQM",
-      "origin": {
-        "handoffEntry": "L183-deferred-discovery-implementation",
-        "leaf": "260928-MIK-L183"
-      },
-      "rationale": "`_carry_legacy_refusal` at C still imports the cutover lock inside the function call that needs its code, so the legacy-format code is resolved at the carryover/refusal operation and the answer keeps the same full refusal and compact projection.",
-      "role": "enforcement"
-    },
-    {
-      "anchor": {
-        "blob": "24bff159b2050395f07c6fdb1507b922bea79ad0",
-        "content": "sha256:1ca4465e07f05b7ebbe57a96a0ed9dede4dd9b53cbac7a64f9a7aac664fdf710",
-        "locator": {
-          "kind": "symbol",
-          "name": "_citation_fix_answer"
-        }
-      },
-      "id": "RLZ-G52W6N",
-      "invariant": "INV-1V9ARB",
-      "origin": {
-        "handoffEntry": "L110-C-status",
-        "leaf": "260928-MIK-L110"
-      },
-      "rationale": "The citation status projection retains the synchronous result fields and completed preview repair details while the whole result is recorded separately.",
-      "role": "presentation"
-    },
-    {
-      "anchor": {
-        "blob": "24bff159b2050395f07c6fdb1507b922bea79ad0",
+        "blob": "9daa5f426283e6c62ba7c56811281c0a89b8e158",
         "content": "sha256:c6b72dfc1314f7fa35e91655e5e6845898d18e11ffb2d7a291f00627888efc68",
         "locator": {
           "kind": "symbol",
@@ -148,7 +94,7 @@
     },
     {
       "anchor": {
-        "blob": "24bff159b2050395f07c6fdb1507b922bea79ad0",
+        "blob": "9daa5f426283e6c62ba7c56811281c0a89b8e158",
         "content": "sha256:3dcddad935eda28d068e65014a7b2c9056140aba53823fd329a100ad867a9375",
         "locator": {
           "kind": "symbol",
@@ -166,12 +112,12 @@
     },
     {
       "anchor": {
-        "blob": "24bff159b2050395f07c6fdb1507b922bea79ad0",
+        "blob": "9daa5f426283e6c62ba7c56811281c0a89b8e158",
         "content": "sha256:7c23001311b7fb2a709788e53a1db173f981881e96fa4bdc440b5a38387a003b",
         "locator": {
-          "end": 496,
+          "end": 404,
           "kind": "line_range",
-          "start": 461
+          "start": 369
         }
       },
       "id": "RLZ-NKTNVE",
@@ -185,8 +131,8 @@
     },
     {
       "anchor": {
-        "blob": "24bff159b2050395f07c6fdb1507b922bea79ad0",
-        "content": "sha256:46e292d965f7d73261d3e5baab9b977c7a2f00a645edd58005fe2ec02620f133",
+        "blob": "9daa5f426283e6c62ba7c56811281c0a89b8e158",
+        "content": "sha256:9dfb66045dc59eafd4b5fee9b4a92fc47f1b798ca8af8b195a036b6fca40ea19",
         "locator": {
           "kind": "file"
         }
@@ -202,7 +148,7 @@
     },
     {
       "anchor": {
-        "blob": "24bff159b2050395f07c6fdb1507b922bea79ad0",
+        "blob": "9daa5f426283e6c62ba7c56811281c0a89b8e158",
         "content": "sha256:8512bf49ed060b04bc987a87a99f12c2e9bf03d022426c17124c865589a1f38c",
         "locator": {
           "kind": "symbol",
@@ -220,7 +166,7 @@
     },
     {
       "anchor": {
-        "blob": "24bff159b2050395f07c6fdb1507b922bea79ad0",
+        "blob": "9daa5f426283e6c62ba7c56811281c0a89b8e158",
         "content": "sha256:d3f622fc4d9f4c5ecba385b0dbf495db20bdefab71304abd6bbdb5033341f253",
         "locator": {
           "kind": "symbol",
@@ -243,7 +189,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "24bff159b2050395f07c6fdb1507b922bea79ad0",
+            "blob": "9daa5f426283e6c62ba7c56811281c0a89b8e158",
             "content": "sha256:1d8e5e92f72c2130862a7d87c1e49c3cfb77726ab7baf772afb55740c8ab6189",
             "locator": {
               "kind": "symbol",
@@ -259,7 +205,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "24bff159b2050395f07c6fdb1507b922bea79ad0",
+            "blob": "9daa5f426283e6c62ba7c56811281c0a89b8e158",
             "content": "sha256:96f11ef494b807389f2f26320f71b8489459f52c9b7d56bb1575859f9824ccfc",
             "locator": {
               "kind": "symbol",
@@ -275,12 +221,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "24bff159b2050395f07c6fdb1507b922bea79ad0",
-            "content": "sha256:1ca4465e07f05b7ebbe57a96a0ed9dede4dd9b53cbac7a64f9a7aac664fdf710",
+            "blob": "9daa5f426283e6c62ba7c56811281c0a89b8e158",
+            "content": "sha256:96f11ef494b807389f2f26320f71b8489459f52c9b7d56bb1575859f9824ccfc",
             "locator": {
-              "end": 360,
+              "end": 235,
               "kind": "line_range",
-              "start": 318
+              "start": 196
             }
           },
           "kind": "code"

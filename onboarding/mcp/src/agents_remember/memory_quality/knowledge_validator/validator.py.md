@@ -12,7 +12,7 @@
 
 ### Logic
 
-- `validate_tree(candidate, *, bases=(), code=None, conversion=False, leaf_publication=False)` builds `ValidationContext` with `parse_tree(candidate)` and collects every finding from every registered check. `_reports_at_route` stamps each `Violation.report_only` from its own route and finding, not the registration's legacy flag. `merge_reports` uses sync-merge or standalone-conversion context and, when `merge_requires_carried` is set, also requires the finding to be carried; `migration_debt` uses `Finding.carried` and migration completeness (standalone conversion reports debt it authors). At ordinary routes new debt refuses immediately; complete migration makes all debt refuse. Other rules refuse. The result is a sorted `ValidationReport`. `code` is required unless this is standalone conversion, which checks no anchor for path existence.
+- `validate_tree(candidate, *, bases=(), code=None, conversion=False, conversion_debt=False, leaf_publication=False, shared_parses=None)` builds `ValidationContext` through `context_builder.py::build_validation_context` (sharing strict/lenient parses and verified cross-`CodeTree` reference-anchor observations through an optional per-call `CallParsePool` and upfront `ValidationArtifacts`) and collects every finding from every registered check. `_reports_at_route` stamps each `Violation.report_only` from its own route and finding, not the registration's legacy flag. `merge_reports` uses sync-merge or standalone-conversion context and, when `merge_requires_carried` is set, also requires the finding to be carried; `migration_debt` uses `Finding.carried` and migration completeness (standalone conversion reports debt it authors). At ordinary routes new debt refuses immediately; complete migration makes all debt refuse. Other rules refuse. The result is a sorted `ValidationReport`. `code` is required unless this is standalone conversion, which checks no anchor for path existence.
 - `validation_applies(candidate, bases)` is true when the candidate or any base holds the layout marker.
 - **`leaf_publication` (MIK-R09, leaf 260928-MIK-L09).** `validate_tree` and `require_valid_commit` gained a defaulted `leaf_publication` keyword that they pass into the `ValidationContext`: a commit that publishes a leaf (closeout, direct landing, a leaf's recorded landing) then has MIK-R09's history-row rule read every history file not closed in a base, whatever its own `closed` flag (review R1 F1). Every other caller is unchanged.
 - `require_valid_commit(candidate, *, bases, code)` returns `None` when validation does not apply, the report when the candidate passes (report-only findings included), and raises `KnowledgeValidationError` naming every refusing violation otherwise.
@@ -37,7 +37,7 @@
 
 Commit callers must supply the comparison bases and paired code tree. Standalone conversion uses only its explicit API context, without bases, paired code or leaf publication. This boundary does not authorize a CLI skip flag, a report-only commit route or a production guard bypass.
 
-The registration imports include the separate `rules_link_targets` owner. A rule with `merge_requires_carried` reports at its merge/conversion route only when the finding is actually carried; other new failures remain refusing. All rules receive the same newly created `ValidationContext`, whose cached family-state tuple owns the once-per-validation reuse.
+The registration imports include the separate `rules_link_targets` owner. A rule with `merge_requires_carried` reports at its merge/conversion route only when the finding is actually carried; other new failures remain refusing. All rules receive the same newly created frozen `ValidationContext`, whose upfront `ValidationArtifacts` (built once by `context_builder.py::build_validation_context`) owns the once-per-validation family-state, base-anchor, migration-state, census-finding, and history-mismatch reuse without any process-global cache.
 
 ## Evidence
 
@@ -64,7 +64,9 @@ The three entry points.
 - The registering import of MIK-R09's history-row rules. [6]
 
 
+
 - A leaf publication, and the frozen history files of a `LeafCommit`, reach the context (MIK-R09). [7]
+
 
 
 - The registering import of MIK-R14's link guard. [8]
@@ -72,7 +74,9 @@ The three entry points.
 
 - A commit that publishes a leaf, with the history files of the commit it sits on. [10]
 
+
 - The frozen trees reach the validation context. [11]
+
 
 
 
@@ -85,16 +89,21 @@ No meaningful cross-repo references found: the validator reads one memory tree a
 
 No cross-repo boundary is crossed by this file.
 
+
 - Overview-order rules activate at leaf publication, not conversion or ordinary adoption/census/writer validation. [13]
 
 
+
+
 - The validator runs every registered check and computes each violation's report/refuse through `_reports_at_route`, using route and carried-debt context. [1]
+
 
 
 - An unconverted base is refused; standalone conversion checks no anchor path and cannot combine with comparison bases, paired code or leaf publication. [5]
 
 
 - Current source delta inspected statically: Compute per-finding route reporting, reject mixed conversion contexts and qualify fixture debt; retain applicability and LeafCommit scope. [14]
+
 
 
 - Carried-only reporting does not waive new targets and one validation context serves all registered checks. [15]

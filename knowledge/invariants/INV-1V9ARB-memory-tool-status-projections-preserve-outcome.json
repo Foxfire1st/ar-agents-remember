@@ -6,10 +6,10 @@
     ],
     "justification": "Separate application/transport owners enforce the guarantee and named executable assertion units guard its boundaries."
   },
-  "applicability": "Ordinary citation fix, memory quality, route refresh and knowledge integrity answers at the common delivery choke.",
+  "applicability": "Ordinary citation_fix, memory_quality_check, route_index_refresh, and knowledge_integrity_check answers at the common delivery choke.",
   "conditions": [
-    "The complete result remains distinct from the optional answer projection.",
-    "Failure recovery and truncation totals describe the complete selected populations.",
+    "The complete result remains distinct from the optional answer projection and is never mutated by inline message compaction.",
+    "Failure recovery, truncation totals, and grouped summaries (blockingByRule, judgmentByFile, authoringSummary, knowledgeGateSummary, knowledgeWorklistSummary, byRule) describe the complete selected populations before inline slicing.",
     "Existing report writers retain their own names/content; absent reports are not invented."
   ],
   "exclusions": [
@@ -30,27 +30,20 @@
     "leaf": "260928-MIK-L110",
     "task": "260928-MIK"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "Memory-tool status projections preserve outcome, whole-population counts, bounded actionable entries and available corpus locations while keeping the full result for logging; a failed quality takeover retains its owner code and recovery action.",
+  "statement": "Memory-tool status projections preserve outcome, whole-population counts, bounded actionable entries, grouped whole-population inline summaries (knowledgeGateSummary, knowledgeWorklistSummary, and blockingByRule on memory_quality_check; authoringSummary, rewrittenSidecarsSample, and judgmentByFile on citation_fix; refusing-first byRule on knowledge_integrity_check), and available corpus locations while keeping the full result lossless for daily logging; a failed quality takeover retains its owner code and recovery action.",
   "supersedes": [],
+  "title": "Memory-tool status projections preserve counts, grouped summaries, and full logs",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "260928-MIK-L110",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "260928-MIK",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-12-04T14:38:07+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261204-CUR-L1",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "12041356-0003-4000-8000-261204000003",
+    "task": "261204-CUR"
   }
 }

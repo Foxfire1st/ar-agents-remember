@@ -267,12 +267,12 @@
         },
         {
           "anchor": {
-            "blob": "24bff159b2050395f07c6fdb1507b922bea79ad0",
+            "blob": "9daa5f426283e6c62ba7c56811281c0a89b8e158",
             "content": "sha256:98272c5c05e19cd5164b40aedfb63272323a839c24d64ecc75b9dffa79d0aa15",
             "locator": {
-              "end": 233,
+              "end": 236,
               "kind": "line_range",
-              "start": 148
+              "start": 151
             },
             "path": "mcp/src/agents_remember/mcp/tools/memory.py"
           },
@@ -474,7 +474,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22e86e3c11e6e59ea86527d6ca7b92144d0f21f5",
+            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
             "content": "sha256:55aae7f94adeaee949444718419adb19e16cc7f7312f0ed50d8c4db0f98dc21f",
             "locator": {
               "end": 248,

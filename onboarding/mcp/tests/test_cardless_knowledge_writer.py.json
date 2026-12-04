@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "2fa825e55347df3039d8bf40bd62fc49c8d8696d",
+        "blob": "18eb981bf7d986d12c149e131763e9b3b97ab514",
         "content": "sha256:d0c2ad2aa7051e0320c14447ea4c06e59bead91a7ba4c01b77b7a32b4b1c9989",
         "locator": {
           "kind": "symbol",
@@ -26,7 +26,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2fa825e55347df3039d8bf40bd62fc49c8d8696d",
+            "blob": "18eb981bf7d986d12c149e131763e9b3b97ab514",
             "content": "sha256:6c4f69420699e373df3563e1d9d05d4203dfe1a5db1c4eb99f659d69ccf0f8f7",
             "locator": {
               "end": 70,
@@ -43,7 +43,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2fa825e55347df3039d8bf40bd62fc49c8d8696d",
+            "blob": "18eb981bf7d986d12c149e131763e9b3b97ab514",
             "content": "sha256:d0c2ad2aa7051e0320c14447ea4c06e59bead91a7ba4c01b77b7a32b4b1c9989",
             "locator": {
               "kind": "symbol",
@@ -59,7 +59,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2fa825e55347df3039d8bf40bd62fc49c8d8696d",
+            "blob": "18eb981bf7d986d12c149e131763e9b3b97ab514",
             "content": "sha256:d0c2ad2aa7051e0320c14447ea4c06e59bead91a7ba4c01b77b7a32b4b1c9989",
             "locator": {
               "kind": "symbol",
@@ -75,7 +75,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2fa825e55347df3039d8bf40bd62fc49c8d8696d",
+            "blob": "18eb981bf7d986d12c149e131763e9b3b97ab514",
             "content": "sha256:dfa2e2e87c2d4ecf267bdfe48747366856c67d82668b01ef1c4fc93a56a49d79",
             "locator": {
               "kind": "symbol",
@@ -87,15 +87,31 @@
       ]
     },
     "5": {
-      "note": "The cardless leaf still requires its persisted worklist.",
+      "note": "Without a persisted worklist, the cardless leaf recomputes it on demand in memory during both dry-run and commit without persisting `knowledge-worklist.json`.",
       "targets": [
         {
           "anchor": {
-            "blob": "2fa825e55347df3039d8bf40bd62fc49c8d8696d",
-            "content": "sha256:75b88474ade804fd07cb84fa67f1c939f42e28ea6174ed9448b2a1e214577523",
+            "blob": "18eb981bf7d986d12c149e131763e9b3b97ab514",
+            "content": "sha256:9e29e53174233b1df31cbd5b7c67a16ae287948d0e3fe946fe99abf2557edbcd",
             "locator": {
               "kind": "symbol",
-              "name": "test_a_cardless_leaf_still_requires_its_persisted_worklist"
+              "name": "test_a_cardless_leaf_recomputes_absent_worklist_on_demand"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "6": {
+      "note": "Replaying an unchanged history row skips `_fill_items` for exact byte idempotency while editing a row refreshes its matched worklist item IDs.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "18eb981bf7d986d12c149e131763e9b3b97ab514",
+            "content": "sha256:0e98d7b38dc32a70375c5e12076bd19de3abef422c2f34d84e42a5b40ac378e4",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_unchanged_replayed_row_skips_fill_items_while_edited_row_refreshes_items"
             }
           },
           "kind": "test"

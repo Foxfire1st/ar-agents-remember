@@ -1,0 +1,226 @@
+{
+  "path": "mcp/tests/test_leaf_worklist_on_demand.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "df681f49ee91b8fcd9f1af92623adcf61b7e4e10",
+        "content": "sha256:241dbb24748b3d2ce08f71bb61fef9e86ae576ac7112b59fa6edd08467a00662",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_stale_memory_edit_recomputes_and_cli_ingest_works_without_worklist"
+        }
+      },
+      "facet": "Memory-candidate drift invalidates the persisted worklist and CLI knowledge-ingest succeeds without an on-disk worklist.",
+      "id": "PRF-1PQ6RZ",
+      "invariant": "INV-RGAKK1",
+      "origin": {
+        "handoffEntry": "CUR-L1-WORKLIST-RESOLVER",
+        "leaf": "261204-CUR-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "df681f49ee91b8fcd9f1af92623adcf61b7e4e10",
+        "content": "sha256:176c65e988ce52ab980a08043de106b34e824dcdef7546d07b510863ec64ca98",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_tampered_items_digest_triggers_recompute_on_commit"
+        }
+      },
+      "facet": "Tampered persisted worklist items whose digest no longer matches are never trusted and trigger fresh recomputation.",
+      "id": "PRF-48PZ0W",
+      "invariant": "INV-RGAKK1",
+      "origin": {
+        "handoffEntry": "CUR-L1-WORKLIST-RESOLVER",
+        "leaf": "261204-CUR-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "df681f49ee91b8fcd9f1af92623adcf61b7e4e10",
+        "content": "sha256:b7ba516b46fddd3df6abba99e2d0cda1694841fc81f7c674a5c3e4db79b50ae0",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_stale_worklist_recomputes_on_demand_and_current_worklist_reuses_without_recompute"
+        }
+      },
+      "facet": "Current persisted worklist reuses with zero recomputes while dirty code edits trigger in-memory recomputation without overwriting disk.",
+      "id": "PRF-91JFVZ",
+      "invariant": "INV-RGAKK1",
+      "origin": {
+        "handoffEntry": "CUR-L1-WORKLIST-RESOLVER",
+        "leaf": "261204-CUR-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "df681f49ee91b8fcd9f1af92623adcf61b7e4e10",
+        "content": "sha256:bcefbe671fe36bfcef147e893a145e7c502e447bac33757f5e1d7e5ea54345d1",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_absent_worklist_recomputes_in_memory_without_persisting_on_commit"
+        }
+      },
+      "facet": "leaf_worklist(persist=False) resolves absent worklists in memory for knowledge_write without writing knowledge-worklist.json.",
+      "id": "PRF-G89SR7",
+      "invariant": "INV-RQNDH6",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-RQNDH6",
+        "leaf": "261204-CUR-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "df681f49ee91b8fcd9f1af92623adcf61b7e4e10",
+        "content": "sha256:bcefbe671fe36bfcef147e893a145e7c502e447bac33757f5e1d7e5ea54345d1",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_absent_worklist_recomputes_in_memory_without_persisting_on_commit"
+        }
+      },
+      "facet": "Absent worklist recomputes in memory across dry-run, refused commit, and valid commit without persisting knowledge-worklist.json.",
+      "id": "PRF-HGZ5JK",
+      "invariant": "INV-RGAKK1",
+      "origin": {
+        "handoffEntry": "CUR-L1-WORKLIST-RESOLVER",
+        "leaf": "261204-CUR-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "df681f49ee91b8fcd9f1af92623adcf61b7e4e10",
+        "content": "sha256:f3c0633bf346fe7e9ebe66a045a5a382e6191272847ceb8068bc2f611fcccc82",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_planned_effects_and_requirement_link_currentness_hit_and_miss"
+        }
+      },
+      "facet": "Changes to planned effects or requirement manifest approvals invalidate a persisted worklist and force recomputation.",
+      "id": "PRF-JB9Y8F",
+      "invariant": "INV-RGAKK1",
+      "origin": {
+        "handoffEntry": "CUR-L1-WORKLIST-RESOLVER",
+        "leaf": "261204-CUR-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "df681f49ee91b8fcd9f1af92623adcf61b7e4e10",
+        "content": "sha256:6fb6df996c06081743dbb80b7ca78c7718aae308adba5c7643ac9289f0d66e0e",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_recompute_stale_fails_closed_on_non_kb_error_and_retains_kb_only_fallback"
+        }
+      },
+      "facet": "Non-K_B errors and C/K_C drift fail closed while verified K_B-only incompleteness retains the held persisted worklist.",
+      "id": "PRF-PC432R",
+      "invariant": "INV-RGAKK1",
+      "origin": {
+        "handoffEntry": "CUR-L1-WORKLIST-RESOLVER",
+        "leaf": "261204-CUR-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "df681f49ee91b8fcd9f1af92623adcf61b7e4e10",
+        "content": "sha256:7188ebd3e8ec4a4d5f763055fd383c71f45eac227d35332961e6ca680410aebd",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_leaf_write_never_persists_worklist_and_skips_index_before_write_on_dry_run"
+        }
+      },
+      "facet": "knowledge_write never calls persist_worklist on dry-run or commit and skips index_before_write only on dry-run.",
+      "id": "PRF-S8HZZM",
+      "invariant": "INV-RQNDH6",
+      "origin": {
+        "handoffEntry": "CUR-L1-INV-RQNDH6",
+        "leaf": "261204-CUR-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "df681f49ee91b8fcd9f1af92623adcf61b7e4e10",
+        "content": "sha256:12146761dccba44d40efa0371678bf8fa166a7d50b5aa90d21a8a1b12f620d78",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_deferred_capture_and_preparsed_models_parity"
+        }
+      },
+      "facet": "Stage-1 stale K_C skips CodeSnapshot.capture and preparsed_models matches fresh parsing including canonical-format errors.",
+      "id": "PRF-TKV0DJ",
+      "invariant": "INV-RGAKK1",
+      "origin": {
+        "handoffEntry": "CUR-L1-WORKLIST-RESOLVER",
+        "leaf": "261204-CUR-L1"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Proves absent worklists recompute in memory for dry-run, refused commit, and valid commit without persisting `knowledge-worklist.json`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "df681f49ee91b8fcd9f1af92623adcf61b7e4e10",
+            "content": "sha256:bcefbe671fe36bfcef147e893a145e7c502e447bac33757f5e1d7e5ea54345d1",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_absent_worklist_recomputes_in_memory_without_persisting_on_commit"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "Proves current persisted worklists are reused with zero recomputes while dirty code edits trigger in-memory recomputation without mutating the stale file.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "df681f49ee91b8fcd9f1af92623adcf61b7e4e10",
+            "content": "sha256:b7ba516b46fddd3df6abba99e2d0cda1694841fc81f7c674a5c3e4db79b50ae0",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_stale_worklist_recomputes_on_demand_and_current_worklist_reuses_without_recompute"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "Verifies `_recompute_stale` fails closed on non-`K_B` errors or `C`/`K_C` drift and retains a held worklist only on verified `K_B`-only incompleteness.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "df681f49ee91b8fcd9f1af92623adcf61b7e4e10",
+            "content": "sha256:6fb6df996c06081743dbb80b7ca78c7718aae308adba5c7643ac9289f0d66e0e",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_recompute_stale_fails_closed_on_non_kb_error_and_retains_kb_only_fallback"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "Proves Stage-1 stale-`K_C` detection skips `CodeSnapshot.capture` and `parse_tree(..., preparsed_models=...)` matches fresh parsing including canonical-format errors.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "df681f49ee91b8fcd9f1af92623adcf61b7e4e10",
+            "content": "sha256:12146761dccba44d40efa0371678bf8fa166a7d50b5aa90d21a8a1b12f620d78",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_deferred_capture_and_preparsed_models_parity"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

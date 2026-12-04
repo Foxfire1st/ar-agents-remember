@@ -129,7 +129,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ebd9c7653054484424f0e2c8051ea300693daf93",
+            "blob": "b5f882f427589a9707167241ff2a15d56b7ce205",
             "content": "sha256:47d34ec02ba7efc6da6518bb94a9e1f563b607a6d9f65bc77b7f75f35d8ad15d",
             "locator": {
               "kind": "symbol",
@@ -141,12 +141,12 @@
         },
         {
           "anchor": {
-            "blob": "ebd9c7653054484424f0e2c8051ea300693daf93",
+            "blob": "b5f882f427589a9707167241ff2a15d56b7ce205",
             "content": "sha256:9288d7cfad8d974a86997e11ad38a36711719704df57881dabb0d879d89f7d43",
             "locator": {
-              "end": 354,
+              "end": 377,
               "kind": "line_range",
-              "start": 326
+              "start": 349
             },
             "path": "mcp/src/agents_remember/application/knowledge_worklist/leaf.py"
           },
@@ -238,12 +238,12 @@
       ]
     },
     "5": {
-      "note": "The gate reads its converted K_B through it.\n\nAnchor: `onboarding_trace_sides`",
+      "note": "The gate reads its converted K_B through it.",
       "targets": [
         {
           "anchor": {
-            "blob": "255aedff14033a59a3efacf0f35afacec2578d89",
-            "content": "sha256:7a4151aef2bc152e140033c8836aa7b4d889ddd8c9f5f5eb9b4f554c9c31b011",
+            "blob": "14367d61051a8906a2a36809209ec882f2b63489",
+            "content": "sha256:4e7a1dae857aebd71e98df76eaaefbd61b8b85d4f6da6f8a3802ce1ea4c56d98",
             "locator": {
               "kind": "file"
             },

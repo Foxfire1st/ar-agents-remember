@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "4df4d1089db984855b5545424079443788e54969",
-    "commit": "9d465fb438736deb20ca50a35be3fec482755025",
+    "codeTree": "c27ebe074b794ab3899515045c38faa7ff5e3931",
+    "commit": "95bc4d0b3fba51b0896a45520f86e286228fc3df",
     "role": "curator",
-    "statement": "docs/reference/worktrees-c09.md holds unchanged at candidate tree 4df4d108: application/knowledge_gate/landing.py only added compact=false to the UNVERIFIABLE_AT_LANDING hint at line 182, leaving all worktree transitions and staleDocuments contracts true.",
-    "task": "261112-BUG-L79",
+    "statement": "Confirmed docs/reference/worktrees-c09.md at candidate tree c27ebe074b79: per-call CallParsePool and pre-opened side reuse in gate.py/landing.py preserve all closeout and landing gate semantics documented here.",
+    "task": "261204-CUR-L1",
     "uncommitted": true
   },
   "document": "docs/reference/worktrees-c09.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 22,
+  "revision": 23,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -204,7 +204,7 @@
       "kind": "anchor"
     },
     {
-      "blob": "08afb1ec4367946d30db1fd66bc3f5412e75e5d8",
+      "blob": "cdb62f2fa2af3cd915c48d34108d0a57b6d1bb98",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_gate/landing.py"
     },
@@ -239,7 +239,7 @@
       "path": "skills/l-01-agent-lifecycles/operations/implementation.md"
     },
     {
-      "blob": "68d93ce2c9d614ee8de561c18def9f4a61b797b2",
+      "blob": "57beb379563436d5f4e8097507c912b3da6e7723",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/worktree_tools.py"
     },
@@ -279,7 +279,7 @@
       "path": "mcp/src/agents_remember/worktrees/modules/cleanup.py"
     },
     {
-      "blob": "4fe5043c0194f5b54235220b52efc192f85617a7",
+      "blob": "25f312ff0b410272b25e75ebf45d48a6d16f90a9",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_gate/gate.py"
     },
@@ -290,14 +290,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-01T17:57:18+01:00",
+    "at": "2026-12-04T14:38:07+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L79",
+    "leaf": "261204-CUR-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "9e3c5a17-4b82-4f90-a6d1-120117300001",
-    "task": "261112-BUG"
+    "seat": "12041356-0003-4000-8000-261204000003",
+    "task": "261204-CUR"
   }
 }

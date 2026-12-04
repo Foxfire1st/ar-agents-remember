@@ -23,7 +23,7 @@ tables. `application/memory_tools` routes `citation_check` and `citation_fix` he
   - `stale:unresolved` if a symbol no longer binds uniquely (`located`, through `extents.qualified_spans`)
     or a range falls outside the file;
   - `stale:path-absent` if the file is gone.
-- `check_references(memory_root, code_root)` enters `grammars.repository_language_set_scope(code_root)` and `extents.definition_scope()` once per call with a strictly call-local `_WorkingFiles` cache (lazily caching per-path bytes, `git_blob_id`, `blob_lines`, and `extents.definitions` with zero cross-call retention), and walks every sidecar with `references` (`_sidecars`, skipping
+- `check_references(memory_root, code_root, *, only=None)` enters `grammars.repository_language_set_scope(code_root)` and `extents.definition_scope()` and resolves `_WorkingFiles` via `_active_working_files(code_root)` (joining an active call-scoped `working_files_scope(code_root)` ContextVar `_working_files_in_call`, which clears `_cache`, `_blobs`, `_lines`, and `_definitions` and resets on exit with zero cross-call retention, or creating a call-local `_WorkingFiles`), and walks every sidecar with `references` (`_sidecars` / `_single_sidecar`, skipping
   `*.index.json`) and every `code` or `test` target (`_anchor_targets`; a file sidecar's own path fills an
   anchor without one). Non-current targets are report-only. Uncertain Lean scope has its own `unverifiable` state and line-range remedy. Stale anchors name the onboarding gate as their refresh route. The result is
   `ok` with `findingCount: 0`, and the counts are by state.
@@ -33,7 +33,7 @@ tables. `application/memory_tools` routes `citation_check` and `citation_fix` he
   The checker skips empty maps. JSON parse and reference inspection failures appear separately in
   `unreadableSidecars`, and those sidecars contribute to neither count. Each count describes only
   the population it measures.
-- `fix_references(memory_root, code_root, *, dry_run)` enters `grammars.repository_language_set_scope(code_root)` and `extents.definition_scope()` once per call with a call-local read-only `_WorkingFiles` cache over `code_root` and refreshes anchors through `_refresh_document`, `_refresh_target`, and `_refresh_resolved` (the same rule exposed by `refreshed_anchor`). It re-records a changed blob when the existing locator finds the recorded
+- `fix_references(memory_root, code_root, *, dry_run=False, only=None, exclude=())` enters `grammars.repository_language_set_scope(code_root)` and `extents.definition_scope()`, resolves `_WorkingFiles` via `_active_working_files(code_root)` (participating in `working_files_scope(code_root)` during batched `converted_citation_fix` runs), and refreshes anchors through `_refresh_document(document, files, mutate=not dry_run)`, `_refresh_target`, and `_refresh_resolved` (the same rule exposed by `refreshed_anchor`). It re-records a changed blob when the existing locator finds the recorded
   bytes. If a line range moved, it re-records the lines and blob when exactly one range of the
   original length matches those bytes. It preserves notes and target lists. The working-tree check
   can report a repairable move as stale at its old lines. The strict paired-tree census identifies
@@ -45,9 +45,10 @@ tables. `application/memory_tools` routes `citation_check` and `citation_fix` he
   sidecar that is not valid JSON in `unreadableSidecars` and skips it; a sidecar that is not shaped as one
   (`_MALFORMED`) is named the same way by `check_references` and `fix_references`. Neither raises on it: the
   knowledge validator refuses it by its own rule. An unreadable sidecar makes the fix not `ok`; the others are
-  still fixed. `check_references(memory_root, code_root, *, only=None)` takes the same `only`, and `fix_references`
-  passes it on, so with `only` the result's `stale` list holds that one document's stale references and nothing
-  else.
+  still fixed. Instead of invoking `check_references` for a second traversal, `fix_references` computes remaining
+  stale findings in the same single pass via `_observe_stale(relative, document, files)` (including for `only` via
+  `_single_sidecar` and excluded sidecars), so with `only` the result's `stale` list holds that one document's
+  stale references and nothing else.
 
 ### Conventions
 
@@ -85,7 +86,9 @@ The format test, the anchor states, the check and the fixer.
 - A tree is converted exactly when it has the layout marker. [1]
 - The located bytes of a file, symbol or range locator, accepting optional pre-split `lines` and pre-resolved `bound`. [2]
 - The working-tree citation check reports an uncertain Lean key as unverifiable before considering an equal blob and reuses per-call `_WorkingFiles` caches. [3]
+
 - The fixer refreshes a changed blob when the locator still resolves to the recorded bytes and re-records a moved range when exactly one range of the original length matches those bytes, reusing precomputed `_ResolvedSource` inputs; cases that remain unresolved after mechanical repair, including uncertain Lean scope, require Curator judgment. [5]
+
 
 
 
@@ -94,8 +97,12 @@ The format test, the anchor states, the check and the fixer.
 - References are checked, and only mechanical moves are fixed. Anchor: `test_references_are_checked_and_only_mechanical_moves_are_fixed` [6]
 
 
+
 - The mechanical fixer enters `repository_language_set_scope` and `extents.definition_scope()`, scopes one sidecar, names unreadable sidecars, and skips the explicit authoring-refused exclusion set before refresh or write. [7]
+
+
 - Only sidecars holding references are counted or observed within a single `repository_language_set_scope` and `extents.definition_scope()`; empty maps are skipped, malformed ones unreadable. [11]
+
 
 
 
@@ -108,8 +115,13 @@ No meaningful cross-repo references found: the file reads and writes only the me
 
 No cross-repo boundary is crossed by this file.
 
+
 - A stale reference is reported to the curator and refused at publication by the validator's anchor guard. [4]
 
+
+
 - A sidecar that is not valid JSON is named and skipped. [8]
+
+
 
 - The reference check scoped to one sidecar. [9]

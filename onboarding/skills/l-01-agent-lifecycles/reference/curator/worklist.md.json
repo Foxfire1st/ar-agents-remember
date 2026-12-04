@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "22ecc64eab4e47edcf582e8bc910cbfad5fc03a4",
-        "content": "sha256:70d18a4f4b1b89dcdc872c26b26c0bc8881ca9f88bb0e698ae3228673edd75eb",
+        "blob": "c45cd1839c4e9e966f9780a2c81364033d687c2a",
+        "content": "sha256:eb772c6146026e60c04f5acd64aa757dbce7efbe84e9dd4af600d4b363b3657f",
         "locator": {
           "end": 17,
           "kind": "line_range",
@@ -27,7 +27,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22ecc64eab4e47edcf582e8bc910cbfad5fc03a4",
+            "blob": "c45cd1839c4e9e966f9780a2c81364033d687c2a",
             "content": "sha256:2731f068fdfda56ac33362b74d2ebdc6886a1376688b9d1e47bc1047a7ad1be1",
             "locator": {
               "end": 13,
@@ -40,12 +40,12 @@
       ]
     },
     "2": {
-      "note": "Leaf intake starts with `knowledge_read(view=\"curation_bundle\", contractPath=...)` (`markdownReport` first, lossless `report` JSON fallback) matching `worklistDigest` 1:1; `knowledgeWorklist` summarizes the computed worklist and is not a verdict, and an absent block is not a pass.\n\nAnchor: `knowledgeWorklist`",
+      "note": "Leaf intake starts with `knowledge_read(view=\"curation_bundle\", contractPath=...)` (`markdownReport` first, lossless `report` JSON fallback) matching `worklistDigest` 1:1; `knowledgeWorklist` summarizes the computed worklist and is not a verdict, and an absent block is not a pass.",
       "targets": [
         {
           "anchor": {
-            "blob": "22ecc64eab4e47edcf582e8bc910cbfad5fc03a4",
-            "content": "sha256:b9b19e357a3f49a91b3908d84f44fccc787b77c90304298e3586fd263e3090c0",
+            "blob": "c45cd1839c4e9e966f9780a2c81364033d687c2a",
+            "content": "sha256:d2cb680f5a7ace6c74175f6b0836887d3a02622d9e4066b316ae7315a910a294",
             "locator": {
               "end": 28,
               "kind": "line_range",
@@ -61,7 +61,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "22ecc64eab4e47edcf582e8bc910cbfad5fc03a4",
+            "blob": "c45cd1839c4e9e966f9780a2c81364033d687c2a",
             "content": "sha256:ed52e6d93f0857f68a7b475a88cc103dc7f6651fa64075267e34acb24c28a6cb",
             "locator": {
               "end": 48,
@@ -78,7 +78,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "244b1e06ca7a6bf7b8e6ba91d37fe1fff6d48b17",
+            "blob": "453ac8851a1f8d0c00049259553b1147d766bb18",
             "content": "sha256:c9dff28f1fccfe45d8212e8fb2ea89204a74707e48e2c5d3f0ba8c9dbdca378e",
             "locator": {
               "end": 124,

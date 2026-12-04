@@ -11,7 +11,7 @@
     "Use the primary tool first and correct faulty input through the same tool.",
     "For a covered correct-input write refusal, retain the refusal, verify serving build/route/target/input class and try an honest admitted route.",
     "Only the same refused tool/input class permits open manual recovery after prior owner notice, with actual inputs/refusals/write/provenance, every working check and issue row retained; claim no tool receipt and the next Curator re-records.",
-    "Normal decisions/writes remain on the admitted serving build with task contract/list, persisted worklist and file-commit semantics."
+    "Normal decisions/writes remain on the admitted serving build with task contract/list, resolved leaf worklist and file-commit semantics."
   ],
   "exclusions": [
     "A missing or unadmitted writer capability.",
@@ -30,27 +30,20 @@
     "leaf": "260928-MIK-L186",
     "task": "260928-MIK"
   },
-  "revision": 4,
+  "revision": 5,
   "schema": "ar-invariant/v1",
   "statement": "The Curator's instructions require the mounted writer or admitted serving-build CLI for normal knowledge authoring and allow only disclosed same-tool/input-class recovery after a covered correct-input write refusal.",
   "supersedes": [],
+  "title": "Curator instructions bind normal authoring to mounted writer or serving CLI",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "260928-MIK-L204",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "260928-MIK",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-12-04T14:38:07+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261204-CUR-L1",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "12041356-0003-4000-8000-261204000003",
+    "task": "261204-CUR"
   }
 }

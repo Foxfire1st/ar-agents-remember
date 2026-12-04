@@ -4,7 +4,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "862a448853dbf44b7c23c6537711616d4b35af76",
+        "blob": "5d5b192e28e38416a1f0c8824f78880652607e1c",
         "content": "sha256:4380ec2959c2319a0a7fd7e3b0589bf8c8ec9ba8ce640c5f2485ceb10b068710",
         "locator": {
           "kind": "symbol",
@@ -22,8 +22,8 @@
     },
     {
       "anchor": {
-        "blob": "862a448853dbf44b7c23c6537711616d4b35af76",
-        "content": "sha256:c785dd5564fac750aaa590aece466d24d216bb4f6f2b5080260317e256d35d03",
+        "blob": "5d5b192e28e38416a1f0c8824f78880652607e1c",
+        "content": "sha256:04cd79ac67b518d8f85478e0719bea26536b0777e068056999fba198a4e3479c",
         "locator": {
           "kind": "symbol",
           "name": "worklist_problems"
@@ -40,7 +40,7 @@
     },
     {
       "anchor": {
-        "blob": "862a448853dbf44b7c23c6537711616d4b35af76",
+        "blob": "5d5b192e28e38416a1f0c8824f78880652607e1c",
         "content": "sha256:1205eb547720474a083ac0d512f5e58c732a504ef49a075749f5872c5f0d26ae",
         "locator": {
           "kind": "symbol",
@@ -58,7 +58,7 @@
     },
     {
       "anchor": {
-        "blob": "862a448853dbf44b7c23c6537711616d4b35af76",
+        "blob": "5d5b192e28e38416a1f0c8824f78880652607e1c",
         "content": "sha256:e70c613e7e41a705d16e10c769a9182c4a11f6ad0063ba77a0da4ba75a2f0407",
         "locator": {
           "kind": "symbol",
@@ -76,7 +76,7 @@
     },
     {
       "anchor": {
-        "blob": "862a448853dbf44b7c23c6537711616d4b35af76",
+        "blob": "5d5b192e28e38416a1f0c8824f78880652607e1c",
         "content": "sha256:fcdc15294058db7a1b5a94bb1707b39d91e6aca239750906067538ecd0a94903",
         "locator": {
           "kind": "symbol",
@@ -94,8 +94,8 @@
     },
     {
       "anchor": {
-        "blob": "862a448853dbf44b7c23c6537711616d4b35af76",
-        "content": "sha256:ecf4806c9b242eb716bd3ac9b6a7d1bbe4aa9b31d49750914261351b595d8b0e",
+        "blob": "5d5b192e28e38416a1f0c8824f78880652607e1c",
+        "content": "sha256:1d73d10f122e29975f7b8a162d0ecf7fa03b79ce25eecff8cb66673abb5b884e",
         "locator": {
           "kind": "symbol",
           "name": "worklist_shape_problem"
@@ -117,8 +117,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "862a448853dbf44b7c23c6537711616d4b35af76",
-            "content": "sha256:ecf4806c9b242eb716bd3ac9b6a7d1bbe4aa9b31d49750914261351b595d8b0e",
+            "blob": "5d5b192e28e38416a1f0c8824f78880652607e1c",
+            "content": "sha256:1d73d10f122e29975f7b8a162d0ecf7fa03b79ce25eecff8cb66673abb5b884e",
             "locator": {
               "kind": "symbol",
               "name": "worklist_shape_problem"
@@ -133,7 +133,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "862a448853dbf44b7c23c6537711616d4b35af76",
+            "blob": "5d5b192e28e38416a1f0c8824f78880652607e1c",
             "content": "sha256:fcdc15294058db7a1b5a94bb1707b39d91e6aca239750906067538ecd0a94903",
             "locator": {
               "kind": "symbol",
@@ -149,7 +149,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "862a448853dbf44b7c23c6537711616d4b35af76",
+            "blob": "5d5b192e28e38416a1f0c8824f78880652607e1c",
             "content": "sha256:e70c613e7e41a705d16e10c769a9182c4a11f6ad0063ba77a0da4ba75a2f0407",
             "locator": {
               "kind": "symbol",
@@ -165,7 +165,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "862a448853dbf44b7c23c6537711616d4b35af76",
+            "blob": "5d5b192e28e38416a1f0c8824f78880652607e1c",
             "content": "sha256:4380ec2959c2319a0a7fd7e3b0589bf8c8ec9ba8ce640c5f2485ceb10b068710",
             "locator": {
               "kind": "symbol",
@@ -176,7 +176,7 @@
         },
         {
           "anchor": {
-            "blob": "862a448853dbf44b7c23c6537711616d4b35af76",
+            "blob": "5d5b192e28e38416a1f0c8824f78880652607e1c",
             "content": "sha256:fcdc15294058db7a1b5a94bb1707b39d91e6aca239750906067538ecd0a94903",
             "locator": {
               "kind": "symbol",
@@ -192,7 +192,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "862a448853dbf44b7c23c6537711616d4b35af76",
+            "blob": "5d5b192e28e38416a1f0c8824f78880652607e1c",
             "content": "sha256:f311b7f3346d1e980728908c06c6b9dda2ad6592540273d1b0908d4b5b22817e",
             "locator": {
               "kind": "symbol",
@@ -208,7 +208,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "862a448853dbf44b7c23c6537711616d4b35af76",
+            "blob": "5d5b192e28e38416a1f0c8824f78880652607e1c",
             "content": "sha256:1205eb547720474a083ac0d512f5e58c732a504ef49a075749f5872c5f0d26ae",
             "locator": {
               "kind": "symbol",
@@ -224,8 +224,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e96a62d1b4bf82f69de846091aa53d2edc8974bd",
-            "content": "sha256:bb13b18f76b3875d4573a2bd79ee0a7ad8fe7ef731cb3f78133160d16bd73741",
+            "blob": "868c6c6c157e1a9ea249766adb0cf5a917137fad",
+            "content": "sha256:e7f8cb7288619aab93df2a226c420350714311ca1edbbe539be63468c828acdb",
             "locator": {
               "kind": "file"
             },
@@ -240,7 +240,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cbb61aa1ce2723ac32b3d0c4e66545281c74d698",
+            "blob": "903be388c5b5d43ac101068c2010597ee06713ed",
             "content": "sha256:1775065562b8d6fc23cedd76da7a4e95dd9e94ab2aeda1355276ff1a5449f0fa",
             "locator": {
               "kind": "symbol",
@@ -257,7 +257,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cbb61aa1ce2723ac32b3d0c4e66545281c74d698",
+            "blob": "903be388c5b5d43ac101068c2010597ee06713ed",
             "content": "sha256:8bfd1ef812435d01c8df456df50e7af5ef4e5490f127203802484879b8b30f07",
             "locator": {
               "kind": "symbol",
@@ -270,12 +270,12 @@
       ]
     },
     "9": {
-      "note": "A leaf without a persisted worklist is refused with memory_quality_check guidance.",
+      "note": "A leaf without a worklist passed to `write_knowledge` is refused with `agents-remember knowledge-worklist --contract <contract>` guidance.",
       "targets": [
         {
           "anchor": {
-            "blob": "efcb4035a030d70f17dd239206c420e275325530",
-            "content": "sha256:bb6a610e2f2d2f945db19077e1c88524085bcfe18e33ca6028b69d03e3cb9248",
+            "blob": "df5281cab30a4250900ff5a170bc3e5ecd1309e0",
+            "content": "sha256:dff837cc6af6dfdf94d45a1d05b71fd48112c36edb417df11584dee2cac398a1",
             "locator": {
               "kind": "symbol",
               "name": "test_leaf_without_worklist_is_told_to_compute_it"
