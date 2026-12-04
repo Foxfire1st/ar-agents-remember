@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "c27ebe074b794ab3899515045c38faa7ff5e3931",
-    "commit": "95bc4d0b3fba51b0896a45520f86e286228fc3df",
+    "codeTree": "b3a5a5ecda284da3f3263cc49f264eb9c23028dd",
+    "commit": "697dd7388469578e52440f565590e4877805b5ba",
     "role": "curator",
-    "statement": "Confirmed README.md at candidate tree c27ebe074b79: per-call CallParsePool reuse in gate.py preserves the high-level knowledge-gate claims in README.md.",
-    "task": "261204-CUR-L1",
+    "statement": "Audited README.md at 3.3.0 candidate tree b3a5a5ecda28: the Status section states version 3.3.0 and Python 3.14 matching mcp/pyproject.toml, version.py, and mcp/uv.lock with no release-candidate wording, and all links, badges, capabilities, and four install steps remain accurate.",
+    "task": "261112-BUG-L83",
     "uncommitted": true
   },
   "document": "README.md",
@@ -17,11 +17,11 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 30,
+  "revision": 31,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "14db55321eb23b546b23e668f79ba74553650fb1",
+      "blob": "50c060c0be721b5d29e571dda8bcf1500f742087",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     },
@@ -87,14 +87,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-04T14:38:07+01:00",
+    "at": "2026-12-04T18:22:11+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261204-CUR-L1",
+    "leaf": "261112-BUG-L83",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "12041356-0003-4000-8000-261204000003",
-    "task": "261204-CUR"
+    "seat": "c9a2f856-9e23-4d49-8b02-120417140001",
+    "task": "261112-BUG"
   }
 }
