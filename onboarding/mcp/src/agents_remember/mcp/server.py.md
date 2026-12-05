@@ -28,7 +28,7 @@ Starts the configured MCP application with the ordinary registration families, e
 
 ## Code Commentary
 
-A native invocation opens a lazy request memo and clears its shared owner map after all joined work exits. Both registered role-start workers retain that scope through cancellation while their thread drains. The native call then attempts allocator trim in a worker thread. Detached quality has its own computation scope.
+A native invocation opens a lazy request memo and clears its shared owner map after all joined work exits. Both registered role-start workers retain that scope through cancellation while their thread drains. The native call then attempts allocator trim in a worker thread, guarding the lazy `heap_diag` import with `suppress(ImportError)` so a stale tree where `heap_diag` moved or changed cannot fail post-call cleanup. Detached quality has its own computation scope.
 
 ### Logic
 
@@ -59,7 +59,7 @@ A seat's forwarder that finds no seat server becomes this module's process with 
 
 Inside the tool-call context, a server with config reads its build currentness off the event loop (`build_currentness`, under its running-server role `registry_role()`) and carries that reading through the call with `tool_build_currentness`, so both the per-tool wrapper and the answer boundary can observe a stale installed build. Immediately before entering `tool_build_currentness`, `_execute_tool_call` awaits `_maybe_suppress_provider_limits(config)`, which offloads `suppress_provider_limits_for_live_tool_call(config, agent_id)` via `asyncio.to_thread` when both `config` and `_bound_agent_id` are present and catches any exception so suppression never breaks or delays an unbound call. A checkout build yields no reading unless inspection is asked for, and a bare no-config server reads nothing. When the reading is an installed build in state `stale`, `MCPServer.call_tool` validates arguments and invokes the registration-time wrapper (`tool_wrapper.wrap_registered_tool`), which normalizes validated `BaseModel` kwargs via `admitted_arguments` and, if `is_stale_build_write` names a publication write, builds `stale_build_refusal` (code `server-build-stale`, naming loaded/installed digests and the remedy for the process's way of serving) in a detached worker thread and returns `build_early_refusal_result` without running the handler. Reads, previews, unnamed tools, and current or unknown readings proceed to the wrapped handler.
 
-- `_execute_tool_call` reads `build_currentness`, runs `_maybe_suppress_provider_limits` off-loop inside `suppress(Exception)`, and dispatches under `tool_build_currentness`; `wrap_registered_tool` refuses stale installed publication writes before calling the handler. [13]
+- `_execute_tool_call` reads `build_currentness`, runs `_maybe_suppress_provider_limits` off-loop inside `suppress(Exception)`, and dispatches under `tool_build_currentness`; `wrap_registered_tool` refuses stale installed publication writes before calling the handler and recovers stale mixed-version lazy-import failures. [13]
 
 - `_snapshot_bound_agent_id` reads `read_agent_binding()` once at server creation and returns `None` when unbound or malformed (`ValueError`). [22]
 
@@ -179,7 +179,7 @@ After the applicable explainer-tool seat checks, `_dispatch_tool` calls public `
 
 Potentially mutating synchronous calls hold one per-server lock (`_write_lock_for_call`) until their worker stops. Cancellation does not release it while the thread is alive, including repeated cancellation. A request cancelled while it still waits for the lock invokes `_log_write_lock_cancellation`, leaving a `cancelled` tool-log row that names the write lock. Centrally declared read-only calls and explicitly nonwriting modes (`tool_wrapper.nonwriting_call`) bypass the lock; the bypass is a dispatch policy, not host-wide purity or permission. A string-coercible false value does not satisfy the strict boolean checks.
 
-- `_dispatch_tool` delegates to public `super().call_tool` and maps `UnexpectedToolError` to `ToolError`, while registration-time `wrap_registered_tool` runs synchronous offload and compact `CallToolResult` conversion. [10]
+- `_dispatch_tool` delegates to public `super().call_tool` and maps `UnexpectedToolError` to `ToolError`, while registration-time `wrap_registered_tool` runs synchronous offload, stale-build checks, and compact `CallToolResult` conversion. [10]
 - Declared reads and explicit nonwriting modes bypass the synchronous write lock. [11]
 - Cancellation drains the worker before releasing its caller. [12]
 
@@ -208,7 +208,8 @@ Potentially mutating synchronous calls hold one per-server lock (`_write_lock_fo
 - `create_server` builds `AgentsRememberMCP` with `version=SERVER_VERSION`, `extensions=[build_skills_extension()]`, `middleware=[preserve_handshake_extensions(extensions)]`, `subscriptions=False`, and `enforce_read_only_marks=True`, snapshots `_bound_agent_id`, invokes the tool registrars, enables listing-time schema compaction (`_compact_server_tool_schemas`), and narrows to a bound role's allowlist. [1]
 - `create_server` wires registration-time read-only annotations (`enforce_read_only_marks=True`), listing-time schema compaction (`_compact_server_tool_schemas`), and role narrowing without mutating stored SDK tools. [7]
 - Initialization installs the worktree supplier and tool registrars, adds explainer tools for a bound launch, and narrows by role binding; `list_tools` schedules `start_after_discovery` after producing its answer, and `call_tool` uses the same latch as fallback. [9]
-- The dashboard declares its durable-store role on the reload-worker and foreground or daemon entry paths. [15]
-- `call_tool` enters the progress scope inside the request memo scope and before dispatch, and the scope drains before the memo scope and allocator trim. [31]
 
+- The dashboard declares its durable-store role on the reload-worker and foreground or daemon entry paths. [15]
+
+- `call_tool` enters the progress scope inside the request memo scope and before dispatch, drains before the memo scope and allocator trim, and guards the lazy `heap_diag` import with `suppress(ImportError)`. [31]
 - `_maybe_suppress_provider_limits` skips when `config` or `_bound_agent_id` is absent and runs `suppress_provider_limits_for_live_tool_call` via `asyncio.to_thread` inside `suppress(Exception)`. [21]

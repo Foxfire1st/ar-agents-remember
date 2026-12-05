@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "d4f8ac0eaff3662d55d20f56f43f70b761891d37",
-    "commit": "4290b36ccba7f6c3591010935b72577cb114927e",
+    "codeTree": "eee811c663923d17a5a1e39538cd2d1235618ab5",
+    "commit": "3843b411aee6a4249246c81ef1acb33fbb515ce4",
     "role": "curator",
-    "statement": "Audited entire docs/reference/runtime-layout.md (lines 1-288) at candidate tree d4f8ac0eaff3: updated ### Server binding records (lines 93-107) to document capability-protected same-UID ancestor skipping across attached and detached external-spawner paths (including direct parentPid user subreapers such as systemd --user holding CAP_WAKE_ALARM), bindingConfirmation.skippedAncestors disclosure (omitted when empty), and unchanged unreadable-binding refusals; audited line 232 (~/.local/state/agents-remember/grammars / AR_LANGUAGE_CACHE) against moved stands_on target language_cache.py (commit 153a8172) confirming the documented path is unchanged, and added server_bindings.py to stands_on (scripts/check-public-docs.py 54 docs 0 findings).",
-    "task": "261112-BUG-L82",
+    "statement": "Confirmed docs/reference/runtime-layout.md at candidate tree eee811c66392: adding refresh: bool = False to serving/build_currentness.py leaves all documented runtime paths, currentness states, and role remedies (lines 149-153) accurate.",
+    "task": "261112-BUG-L85",
     "uncommitted": true
   },
   "document": "docs/reference/runtime-layout.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 23,
+  "revision": 24,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -86,7 +86,7 @@
       "path": "mcp/src/agents_remember/benchmarks/runner_modules/workspace.py"
     },
     {
-      "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
+      "blob": "79406b738c67657f2764743afcbc06ea0dba3618",
       "kind": "file",
       "path": "mcp/src/agents_remember/serving/build_currentness.py"
     },
@@ -174,7 +174,7 @@
     },
     {
       "anchor": {
-        "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
+        "blob": "79406b738c67657f2764743afcbc06ea0dba3618",
         "content": "sha256:086a5f47f45d023905aaeabf49d2317f4602af5b73f3870cbc36b2b91150ad99",
         "locator": {
           "kind": "symbol",
@@ -366,14 +366,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-04T00:06:59+01:00",
+    "at": "2026-12-05T23:29:21+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L82",
+    "leaf": "261112-BUG-L85",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "a6e9d634-7c01-4b27-9f80-120322540001",
+    "seat": "d9e4c823-5f0a-4a21-9b6c-120522170001",
     "task": "261112-BUG"
   }
 }

@@ -7,13 +7,13 @@
     ],
     "justification": "Tests prove a Python change turns the installed build stale, Markdown does not and a checkout is compared only on request; without the comparison a server keeps publishing under the gates of the build it loaded before an install."
   },
-  "applicability": "Every MCP server and dashboard process that reports its build currentness.",
+  "applicability": "Every MCP server and dashboard process that reports its build currentness or checks staleness on lazy-import recovery.",
   "conditions": [
     "The digest covers the Python source files under the package root the process loaded.",
-    "The installed digest is read at most once per 30-second cache period and the first mismatch time is kept per loaded boot."
+    "Ordinary reads cache the installed digest for 30 seconds per package root and keep the first mismatch time per loaded boot; inspect_build(..., refresh=True) bypasses that cache, recomputes runtime_source_digest immediately, and updates the cached reading."
   ],
   "exclusions": [
-    "Ordinary calls of a process that runs from a source checkout, which carry no comparison unless a status request asks for one.",
+    "Ordinary calls of a process that runs from a source checkout, which carry no comparison unless status or lazy-import recovery asks for one.",
     "Package files other than Python, such as role and operation Markdown, which do not change the digest.",
     "An unknown package root or uncomputable digest, which reports unknown and refuses nothing."
   ],
@@ -29,27 +29,20 @@
     "leaf": "260928-MIK-L84",
     "task": "260928-MIK"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "Installed-server currentness compares its immutable loaded Python digest with the installed Python digest while ordinary checkout calls remain exempt unless status explicitly requests comparison.",
+  "statement": "Installed-server currentness compares its immutable loaded Python digest with the installed Python digest using a 30-second cache while ordinary checkout calls remain exempt unless status or lazy-import recovery explicitly requests comparison; inspect_build(..., refresh=True) bypasses and replaces the 30-second digest cache on demand.",
   "supersedes": [],
+  "title": "Build currentness compares Python digests with on-demand cache refresh",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "260928-MIK-L84",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "260928-MIK",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-12-05T23:29:21+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L85",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "d9e4c823-5f0a-4a21-9b6c-120522170001",
+    "task": "261112-BUG"
   }
 }

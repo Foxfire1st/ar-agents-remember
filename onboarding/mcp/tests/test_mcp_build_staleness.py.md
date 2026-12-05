@@ -6,13 +6,15 @@
 
 ## Purpose
 
-Proves that an installed MCP server whose loaded build is stale refuses the declared publication operations before their handler runs, while reads, messages, planning calls, dry runs and unknown tool names keep answering with the stale reading attached.
+Proves that an installed MCP server whose loaded build is stale refuses the declared publication operations before their handler runs while reads, messages, planning calls, dry runs and unknown tool names keep answering with the stale reading attached, and proves that mixed-version lazy-import failures (`ImportError` and `LazyToolLookupError`) on stale installed or checkout builds recover with structured non-publication `server-build-stale` refusals while non-stale errors and unrelated `AttributeError`s re-raise unmodified.
 
 ## Code Commentary
 
 The module patches `agents_remember.mcp.server.build_currentness` with a fixed `installed`/`stale` reading carrying two distinct digests, then calls tools registered on a real `AgentsRememberMCP` instance, once over the in-memory MCP client transport and otherwise through `call_tool`. A stale publication answers `ok: false` with code `server-build-stale`, both digests, the restart-or-reconnect remedy and the `buildCurrentness` payload, and the handler is never entered; the same call with `dry_run: true` enters the handler and carries the stale annotation. The publication set is checked from both sides through `is_stale_build_write`: `knowledge_write` counts only with `commit: true`, `curator_coherence` only for `action: publish`, `citation_fix` not in `poll` mode, and every `task_doc` operation except `linkage_report` and except a dry run. A non-publication call answers under a stale, absent or `unknown` reading, and only the stale reading adds the annotation.
 
 Two answer-shaping cases sit beside the gate: the stale annotation survives the overflow short form within a 400-token bound, and a `runtime_install` dry-run preview with 50 host actions keeps all of them in the call's named log rather than a `reportPath`. The last case shows `run_runtime_install` planning the dashboard with `plan_running_dashboard` on a dry run (never `ensure_running_dashboard`) and, on a real run, reporting a failed dashboard restart as `ok: false` with its detail and pid. Builds, installs and the dashboard are fakes; no live server restarts.
+
+`StaleImportRecoveryTests` exercises mixed-version lazy-import recovery through `AgentsRememberMCP.call_tool`: stale sync reads (for both standalone and `seat server` serving ways) and stale async reads, a lazy `task_doc_tools` import failure inside `is_stale_build_write`, typed `LazyToolLookupError(AttributeError)` from `registration/lazy.py` and its stale dispatch refusal, an editable checkout inside the 30 s digest cache window (where `build_currentness()` returns `None` and the cached reading still says `current`), unmodified re-raise for both failure types on `current` and `unknown` readings, unmodified re-raise of unrelated runtime `AttributeError` on a stale build, and `call_tool` `finally:` cleanup surviving a stale `heap_diag` `ImportError`.
 
 ## Evidence
 
@@ -28,3 +30,4 @@ Two answer-shaping cases sit beside the gate: the stale annotation survives the 
 - A stale refusal emits compact single-line JSON text without `structured_content` over the real MCP transport and the handler is not entered. [1]
 
 - Runtime install previews the dashboard without restarting it and reports a failed restart [7]
+- `StaleImportRecoveryTests` proves stale sync/async, pre-dispatch publication-check, `LazyToolLookupError`, and checkout-within-cache recovery return non-publication `server-build-stale` refusals while current/unknown failures and unrelated `AttributeError`s re-raise and `heap_diag` cleanup survives `ImportError`. [9]

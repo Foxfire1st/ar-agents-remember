@@ -8,14 +8,15 @@
     ],
     "justification": "Realized by the publication classifier, the server's dispatch check and the refusal builder; tests show every declared publication refused before its handler while reads, dry runs and messages still answer. It keeps an old build from landing work under gates the installed build changed."
   },
-  "applicability": "Tool calls to an MCP server whose installed build reads stale.",
+  "applicability": "Tool calls to an MCP server whose installed build reads stale, or any tool call hitting ImportError or LazyToolLookupError during pre-dispatch publication classification or sync/async handler execution.",
   "conditions": [
-    "The call is one of the declared publication operations and is not a dry run."
+    "Pre-dispatch refusal applies when the call is one of the declared publication operations and is not a dry run on a stale installed build.",
+    "Lazy-import recovery catches (ImportError, LazyToolLookupError) across is_stale_build_write and sync/async handler dispatch, reuses an active stale installed reading or calls inspect_build(..., refresh=True) off the event loop, and returns server-build-stale with non-publication wording only when reading.state == 'stale'."
   ],
   "exclusions": [
-    "Reads, dry runs, messages and planning calls, which answer with the stale annotation.",
-    "Processes running from a source checkout and builds whose currentness is unknown, which are never refused.",
-    "Tool names that are not declared publications."
+    "Ordinary reads, dry runs, messages and planning calls whose modules load cleanly, which answer with the stale annotation on stale installed builds.",
+    "Genuine ImportError or LazyToolLookupError when fresh disk inspection reads current or unknown, and unrelated runtime AttributeErrors, all of which re-raise unmodified.",
+    "Ordinary checkout calls without a lazy-import failure, and tool names that are not declared publications."
   ],
   "id": "INV-9SKGX1",
   "origin": {
@@ -31,27 +32,20 @@
     "leaf": "260928-MIK-L84",
     "task": "260928-MIK"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "A stale installed server refuses the declared non-dry-run publications before dispatch while reads, dry runs and messages remain available with currentness annotation.",
+  "statement": "A stale installed server refuses the declared non-dry-run publications before dispatch while reads, dry runs and messages remain available with currentness annotation; when any call fails during lazy module loading (ImportError or LazyToolLookupError) against Python files proven stale on disk — installed or checkout — dispatch returns a structured non-publication server-build-stale refusal with both digests and seat-aware guidance while re-raising non-stale failures and unrelated AttributeErrors unmodified.",
   "supersedes": [],
+  "title": "Stale servers refuse publications and recover stale lazy-import failures",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "260928-MIK-L84",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "260928-MIK",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-12-05T23:29:21+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L85",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "d9e4c823-5f0a-4a21-9b6c-120522170001",
+    "task": "261112-BUG"
   }
 }

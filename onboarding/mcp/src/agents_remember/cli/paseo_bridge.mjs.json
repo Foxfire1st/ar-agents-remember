@@ -700,14 +700,27 @@
       ]
     },
     "5": {
-      "note": "`agentCreation` uses the selected settings role and supplies its applied options (plus `allowMissingParent` handling in `createAgent`). The bound tool server registers the general tools and four explainer tools, and checks the launched seat on calls to those four.\n\nAnchor: `_explainer_seat_refusal`; `create_server`",
+      "note": "`agentCreation` uses the selected settings role and supplies its applied options (plus `allowMissingParent` handling in `createAgent`). The bound tool server registers the general tools and four explainer tools, and checks the launched seat on calls to those four.",
       "targets": [
         {
           "anchor": {
-            "blob": "624533d5e0f037c18aa1a6e81f22fd4e0044c31b",
-            "content": "sha256:ccacc50abbe1b57cbe1d3863a3484daa9341adc3e83b47f276d75d9ff1db2d17",
+            "blob": "2fbf00b7f8311d46580233d0910e28f7482bb21c",
+            "content": "sha256:6fdb4fe2cd91d73de74c322372caa7e23da088785e7ce2dab6f3265e5216b2e0",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "_explainer_seat_refusal"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "2fbf00b7f8311d46580233d0910e28f7482bb21c",
+            "content": "sha256:25ca62173ceec77b75fe2de928d50da9009745d3ca464af61d7c7bef49f93561",
+            "locator": {
+              "kind": "symbol",
+              "name": "create_server"
             },
             "path": "mcp/src/agents_remember/mcp/server.py"
           },

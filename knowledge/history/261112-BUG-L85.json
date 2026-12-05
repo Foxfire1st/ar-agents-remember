@@ -1,0 +1,1270 @@
+{
+  "closed": true,
+  "leaf": "261112-BUG-L85",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-05T23:39:27+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261112-BUG-L85",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "d9e4c823-5f0a-4a21-9b6c-120522170001",
+      "task": "261112-BUG"
+    },
+    "reviewer": {
+      "at": "2026-12-05T23:39:27+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261112-BUG-L85",
+      "model": "gemini-4-neon-high",
+      "role": "reviewer",
+      "seat": "c7a3b812-4e9d-4f10-8a5b-120522060001",
+      "task": "261112-BUG"
+    },
+    "round": 1,
+    "tree": "d42d20658d6c7c576fe9044fa1969d8292dd0bab",
+    "verdictRef": "notes/reports/reviewer/c7a3b812-4e9d-4f10-8a5b-120522060001/role-launch/261112-BUG-L85-memory-review-r1-verdict.md"
+  },
+  "rows": [
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-1Z3KJ8",
+      "items": [],
+      "reason": "Confirmed docs/reference/mcp-tools.md at candidate tree eee811c66392 after lazy.py and server.py updates; tool signatures and descriptions are unchanged.",
+      "revision": 52,
+      "subject": "DPD-X6G7K3"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-2755FW",
+      "items": [
+        "sha256:d9a40cc05d230e801c2b6f380d2dd0eefc1fc41cfc5616ae62d7e3d584bc4f5c",
+        "sha256:f80c3ce5f10b1a10630c9a15a518441d05a91feef615ff068c8af997570b0f16"
+      ],
+      "reason": "Updated Currentness commentary and added evidence for test_a_refreshed_reading_sees_a_change_inside_the_digest_cache_window.",
+      "sources": [
+        {
+          "blob": "22884040158416d4a8b6bb49f51fade7825f195b",
+          "path": "mcp/tests/test_build_currentness.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_build_currentness.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "80667037e4a86f7be902415f16346c74b20dd35b",
+            "content": "sha256:0c6204f2f1789e52164243879ea15d042d6ec046d554b93da63a523142e3bad6",
+            "locator": {
+              "kind": "symbol",
+              "name": "wrap_registered_tool"
+            },
+            "path": "mcp/src/agents_remember/mcp/tool_wrapper.py"
+          },
+          "before": {
+            "blob": "f1c2eb61e0318bb2a848df1b5f21920d8025e2a1",
+            "content": "sha256:48c22a79603dc0f189ea2e04e1aa05ed09d6c892e9cc88c45ee316a3dc072ece",
+            "locator": {
+              "kind": "symbol",
+              "name": "wrap_registered_tool"
+            },
+            "path": "mcp/src/agents_remember/mcp/tool_wrapper.py"
+          },
+          "id": "RLZ-7NBBQK"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-2FGQ8J",
+      "items": [
+        "sha256:b83bcf89bea6ebf8995dd159d74dfe303a0e77548e9b626f70b1ad4d024076ae"
+      ],
+      "reason": "Re-anchored RLZ-7NBBQK on mcp/tool_wrapper.py::wrap_registered_tool; lazy-import recovery adds no private MCP SDK access.",
+      "revision": 1,
+      "subject": "INV-RX14F5"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "2fbf00b7f8311d46580233d0910e28f7482bb21c",
+            "content": "sha256:f28312492b8c7c5c0affddf071de80e811d984ee90283b2a05e972483e1b2eae",
+            "locator": {
+              "kind": "symbol",
+              "name": "AgentsRememberMCP.call_tool"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "before": {
+            "blob": "624533d5e0f037c18aa1a6e81f22fd4e0044c31b",
+            "content": "sha256:6fc4757d8136596a0efeb08bb9ce45db58fe71b8337d280c804e53af0670d040",
+            "locator": {
+              "kind": "symbol",
+              "name": "AgentsRememberMCP.call_tool"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "id": "RLZ-60GHTP"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-4M5FVG",
+      "items": [
+        "sha256:920f552192ae45df763b123ffc9edfa4001ee77bae5508869427e4f04f56eb88"
+      ],
+      "reason": "Re-anchored RLZ-60GHTP on mcp/server.py::AgentsRememberMCP.call_tool; role-start worker drain before memo cleanup and trim is unchanged.",
+      "revision": 1,
+      "subject": "INV-V4WR2R"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-4QZPQ7",
+      "items": [
+        "sha256:362594e0d491e163a3b84680e77e03842236c3057cb4caacf45fa5d0c68c974f",
+        "sha256:4088692ab034c50debab5c03e7d62f10e14c4dde6b43bf58b3d623046ef4ef24",
+        "sha256:5651c6e4e7624ba659f7ac753ef6a7b5fd5e6976c6c9d56d7ef47f61145c096f",
+        "sha256:5d6bacba32bd77204ef91dc7cdcf3e4331384c25ae98a7b18488190d6e2c9b58",
+        "sha256:6d9403de37bf158def7cdb19a7a8098612c3aff3598603083e34d6b709abed7e",
+        "sha256:7f0334dfcb86f449907f91ae43e9d88662cd66982ca03bb467af10100bf29bc1",
+        "sha256:82719185384c81a43e25639cbf70dde75afb972ebc9c6130a0423a4beaed4700",
+        "sha256:c36b514388a7e89daade8ac37f8c49541f3d05c39c7c6c43c9250c93818d027e",
+        "sha256:c55a1d72837ada51c0a7c0f312b84d5433b1d23d6561a684dec90909d9406706",
+        "sha256:ce633b576d332efeaa1e296449255b881b18684307e9ff9bddf3df27647ab232"
+      ],
+      "reason": "Updated Purpose, added StaleImportRecoveryTests commentary and evidence, and refreshed [7].",
+      "sources": [
+        {
+          "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
+          "path": "mcp/tests/test_mcp_build_staleness.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_mcp_build_staleness.py"
+    },
+    {
+      "because": [
+        "DEC-CVBTHQ"
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
+            "content": "sha256:5ca93eeb2bc8d34324e9726c8b81631035bc250a429d1201dcd667100b0fdda6",
+            "locator": {
+              "kind": "symbol",
+              "name": "StaleImportRecoveryTests.test_a_current_or_unknown_reading_re_raises_the_failure_unmodified"
+            },
+            "path": "mcp/tests/test_mcp_build_staleness.py"
+          },
+          "before": "absent",
+          "id": "PRF-1G0WCZ"
+        },
+        {
+          "after": {
+            "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
+            "content": "sha256:534d60cbdea16e9206f315812856a7050166f7635bb49a055cba21aa5caa0bbc",
+            "locator": {
+              "kind": "symbol",
+              "name": "StaleImportRecoveryTests.test_an_unrelated_attribute_error_re_raises_on_a_stale_build"
+            },
+            "path": "mcp/tests/test_mcp_build_staleness.py"
+          },
+          "before": "absent",
+          "id": "PRF-8GZ0ZZ"
+        },
+        {
+          "after": {
+            "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
+            "content": "sha256:7acbe42ea2bc3add57509c1aea69d5ed3036409701a8475031b35fa19d865777",
+            "locator": {
+              "kind": "symbol",
+              "name": "StaleImportRecoveryTests.test_a_missing_payload_builder_is_a_typed_attribute_error"
+            },
+            "path": "mcp/tests/test_mcp_build_staleness.py"
+          },
+          "before": "absent",
+          "id": "PRF-GSBA0P"
+        },
+        {
+          "after": {
+            "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
+            "content": "sha256:8dd638d5957d2b92c18f4a07eca4b11052278e83bf60ddbb76e0a13878a2f99d",
+            "locator": {
+              "kind": "symbol",
+              "name": "StaleImportRecoveryTests.test_a_stale_async_read_is_answered_the_same_way"
+            },
+            "path": "mcp/tests/test_mcp_build_staleness.py"
+          },
+          "before": "absent",
+          "id": "PRF-JNRCBF"
+        },
+        {
+          "after": {
+            "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
+            "content": "sha256:a639d2f65e6c3592853adaaa350100eb5902e583ec1d0c4702cbbf281d8fdce6",
+            "locator": {
+              "kind": "symbol",
+              "name": "StaleImportRecoveryTests.test_a_stale_lazy_lookup_miss_is_answered_the_same_way"
+            },
+            "path": "mcp/tests/test_mcp_build_staleness.py"
+          },
+          "before": "absent",
+          "id": "PRF-QG1JKY"
+        },
+        {
+          "after": {
+            "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
+            "content": "sha256:fb074c3693976010517c4ea13ba6030459adee8d1f773466e3bdda760ac53b93",
+            "locator": {
+              "kind": "symbol",
+              "name": "StaleImportRecoveryTests.test_a_checkout_answers_the_refusal_inside_the_digest_cache_window"
+            },
+            "path": "mcp/tests/test_mcp_build_staleness.py"
+          },
+          "before": "absent",
+          "id": "PRF-R4CB2V"
+        },
+        {
+          "after": {
+            "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
+            "content": "sha256:25a949f61161d55a284c43297f6936db3edb001ce8e798443a86205de048eb12",
+            "locator": {
+              "kind": "symbol",
+              "name": "StaleImportRecoveryTests.test_a_publication_classified_before_its_owner_loads_is_answered_the_same_way"
+            },
+            "path": "mcp/tests/test_mcp_build_staleness.py"
+          },
+          "before": "absent",
+          "id": "PRF-WGRSM2"
+        },
+        {
+          "after": {
+            "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
+            "content": "sha256:247c5e21564fb799a7ec0cdfbbcde191792050008dc1cc6573faa42f682d7033",
+            "locator": {
+              "kind": "symbol",
+              "name": "StaleImportRecoveryTests.test_a_stale_read_names_the_import_failure_and_never_claims_a_publication"
+            },
+            "path": "mcp/tests/test_mcp_build_staleness.py"
+          },
+          "before": "absent",
+          "id": "PRF-XMK8PP"
+        },
+        {
+          "after": {
+            "blob": "df11b99d3870e8586912ca983b5583c1c81961a6",
+            "content": "sha256:a6446aa3603bc7ec242253aa00e433a3d9a23172c7bd1a3430bc76196ee7a3df",
+            "locator": {
+              "kind": "symbol",
+              "name": "stale_build_import_refusal_if_stale"
+            },
+            "path": "mcp/src/agents_remember/mcp/build_staleness.py"
+          },
+          "before": "absent",
+          "id": "RLZ-A1B3QD"
+        },
+        {
+          "after": {
+            "blob": "caa4dc4944a7a4197a01d07f8a062e4d7c20f1dd",
+            "content": "sha256:2607cdac3a453bd3ec8bb1ea2803878d8703a47eaa711bd71a1819e79e94fe3c",
+            "locator": {
+              "kind": "symbol",
+              "name": "LazyToolLookupError"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/lazy.py"
+          },
+          "before": "absent",
+          "id": "RLZ-AK39EE"
+        },
+        {
+          "after": {
+            "blob": "df11b99d3870e8586912ca983b5583c1c81961a6",
+            "content": "sha256:224b4a4d1f48c28437eacafa0f95ee2e074cb66b6e2ee9cf8baf61d8e1803ad9",
+            "locator": {
+              "kind": "symbol",
+              "name": "stale_build_import_refusal"
+            },
+            "path": "mcp/src/agents_remember/mcp/build_staleness.py"
+          },
+          "before": "absent",
+          "id": "RLZ-TCBND4"
+        },
+        {
+          "after": {
+            "blob": "df11b99d3870e8586912ca983b5583c1c81961a6",
+            "content": "sha256:84e891fa39159369f9a6870c21a25c180fe4ea415b0689a938e07bde01e721ad",
+            "locator": {
+              "kind": "symbol",
+              "name": "stale_build_refusal"
+            },
+            "path": "mcp/src/agents_remember/mcp/build_staleness.py"
+          },
+          "before": {
+            "blob": "8da598ea3b622a7f2e7c2879a644547165a4eabd",
+            "content": "sha256:3ff589402a9748a1d7306cae9ceb5ae4b37e2e39435f0b193fa33ccaadc07747",
+            "locator": {
+              "kind": "symbol",
+              "name": "stale_build_refusal"
+            },
+            "path": "mcp/src/agents_remember/mcp/build_staleness.py"
+          },
+          "id": "RLZ-W7MPN4"
+        },
+        {
+          "after": {
+            "blob": "80667037e4a86f7be902415f16346c74b20dd35b",
+            "content": "sha256:0c6204f2f1789e52164243879ea15d042d6ec046d554b93da63a523142e3bad6",
+            "locator": {
+              "kind": "symbol",
+              "name": "wrap_registered_tool"
+            },
+            "path": "mcp/src/agents_remember/mcp/tool_wrapper.py"
+          },
+          "before": "absent",
+          "id": "RLZ-YNB7WY"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-5RWF1F",
+      "items": [
+        "sha256:7300ede04006752ad5e51598cd3b734bf0830dced5ebb8677721091cfe6619a4"
+      ],
+      "reason": "Strengthened INV-9SKGX1 per BUG-R85@v1 to include structured non-publication server-build-stale recovery for mixed-version (ImportError, LazyToolLookupError) lazy-import failures on stale installed and checkout servers while re-raising non-stale errors and unrelated AttributeErrors; added realizations in build_staleness.py, tool_wrapper.py, and registration/lazy.py and 8 focused proofs in StaleImportRecoveryTests. Evidence (E-9SKGX1): BUG-R85@v1 items 2-4 and 7; Reviewer Round 1 code PASS verdict on candidate tree eee811c663923d17a5a1e39538cd2d1235618ab5 (38 focused tests and 54 subtests passed plus live legacy-mode Client wire probe).",
+      "revision": 2,
+      "subject": "INV-9SKGX1"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-897Z2A",
+      "items": [],
+      "reason": "Confirmed mcp/README.md at candidate tree eee811c66392 after server.py finally heap_diag guard; package README claims are unchanged.",
+      "revision": 49,
+      "subject": "DPD-Q4APMS"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-8VFEPT",
+      "items": [
+        "sha256:bd581ff29c428464645ea900bc31c4d26ca2adaf7bf3e99b05be250e1429c1aa"
+      ],
+      "reason": "Module-level import of registry_role in mcp/src/agents_remember/mcp/build_staleness.py supporting stale_build_import_refusal_if_stale (realized by INV-9SKGX1).",
+      "subject": "hunk:sha256:bd581ff29c428464645ea900bc31c4d26ca2adaf7bf3e99b05be250e1429c1aa"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-94XC9B",
+      "items": [
+        "sha256:173ca40946a88ea147a00b6d86a6df7c988abe130999d3595190b911be16a51a"
+      ],
+      "reason": "Updated commentary and evidence [2] to document LazyToolLookupError(AttributeError) raised when no submodule exports a builder.",
+      "sources": [
+        {
+          "blob": "caa4dc4944a7a4197a01d07f8a062e4d7c20f1dd",
+          "path": "mcp/src/agents_remember/mcp/registration/lazy.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/mcp/registration/lazy.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "2fbf00b7f8311d46580233d0910e28f7482bb21c",
+            "content": "sha256:baf6a6647d425043201a50f0aa83221a0e0870b539f7959e9f4266cb05d602b8",
+            "locator": {
+              "kind": "symbol",
+              "name": "AgentsRememberMCP"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "before": {
+            "blob": "624533d5e0f037c18aa1a6e81f22fd4e0044c31b",
+            "content": "sha256:c45635baf722dc12c95b6ee7c9f9913eb1690dc4cf9696d0043f6a8c3ae9f69c",
+            "locator": {
+              "kind": "symbol",
+              "name": "AgentsRememberMCP"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "id": "RLZ-7DM4BE"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-9893DT",
+      "items": [
+        "sha256:89751283789446392b253dfcf74426ee56c38087dabb12b7901214ee28216e37"
+      ],
+      "reason": "Re-anchored RLZ-7DM4BE on mcp/server.py::AgentsRememberMCP after guarding post-call heap_diag import with suppress(ImportError); public call_tool dispatch, offload, lock, scopes, and ToolError text are unchanged.",
+      "revision": 2,
+      "subject": "INV-H9Z24G"
+    },
+    {
+      "because": [
+        "DEC-CVBTHQ"
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "22884040158416d4a8b6bb49f51fade7825f195b",
+            "content": "sha256:185ad254d2afa119ccfd0228df51147ea68e7de2e5f2d2c8a055e8ac08b2ae8f",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_refreshed_reading_sees_a_change_inside_the_digest_cache_window"
+            },
+            "path": "mcp/tests/test_build_currentness.py"
+          },
+          "before": "absent",
+          "id": "PRF-HMDHM6"
+        },
+        {
+          "after": {
+            "blob": "79406b738c67657f2764743afcbc06ea0dba3618",
+            "content": "sha256:3a17dbbfe294606c54bde955434c26f2e826b1676458f96805ca2a679db6a309",
+            "locator": {
+              "kind": "symbol",
+              "name": "inspect_build"
+            },
+            "path": "mcp/src/agents_remember/serving/build_currentness.py"
+          },
+          "before": "absent",
+          "id": "RLZ-09655Y"
+        },
+        {
+          "after": {
+            "blob": "79406b738c67657f2764743afcbc06ea0dba3618",
+            "content": "sha256:ffe39917c36817c8859582ac5081e0707045d197eb0d2d953f8b0ea63580f9e5",
+            "locator": {
+              "kind": "symbol",
+              "name": "_BuildComparisons.inspect"
+            },
+            "path": "mcp/src/agents_remember/serving/build_currentness.py"
+          },
+          "before": {
+            "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
+            "content": "sha256:065c0aaa0402187bd74cf5a41fd4ee57b21afa075d831eb426686dd1f05f3ae8",
+            "locator": {
+              "kind": "symbol",
+              "name": "_BuildComparisons.inspect"
+            },
+            "path": "mcp/src/agents_remember/serving/build_currentness.py"
+          },
+          "id": "RLZ-SSYCQK"
+        },
+        {
+          "after": {
+            "blob": "79406b738c67657f2764743afcbc06ea0dba3618",
+            "content": "sha256:8734c2749aadcc4eaaf817d0089167e648473b168d159beb6437046555c7f41f",
+            "locator": {
+              "kind": "symbol",
+              "name": "_BuildComparisons._digest"
+            },
+            "path": "mcp/src/agents_remember/serving/build_currentness.py"
+          },
+          "before": "absent",
+          "id": "RLZ-TBTQ3J"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-A4WFZ3",
+      "items": [
+        "sha256:20ae9ab605548be9e760ba69d1885384dcec0a2dbbf18d51be4aed9bf82b7785"
+      ],
+      "reason": "Strengthened INV-HCG93S per BUG-R85@v1 to record on-demand inspect_build(..., refresh=True) cache bypass and replacement while keeping ordinary checkout calls exempt from steady-state hashing; added _BuildComparisons._digest and inspect_build realizations and refresh-cache proof. Evidence (E-HCG93S): BUG-R85@v1 item 1; Reviewer Round 1 code PASS verdict on candidate tree eee811c663923d17a5a1e39538cd2d1235618ab5.",
+      "revision": 2,
+      "subject": "INV-HCG93S"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-BPQ06N",
+      "items": [
+        "sha256:bad7eb05ec07bc83bf775550a7b7310fdd5a3d0f8e6e3a703c799260fe07bb02"
+      ],
+      "reason": "Module-level imports of stale_build_import_refusal_if_stale and LazyToolLookupError in mcp/src/agents_remember/mcp/tool_wrapper.py supporting wrap_registered_tool recovery (realized by INV-9SKGX1).",
+      "subject": "hunk:sha256:bad7eb05ec07bc83bf775550a7b7310fdd5a3d0f8e6e3a703c799260fe07bb02"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
+            "content": "sha256:c36002890e6766b672d7cfe6279b5fdafdb3161995ee5e1c98d10ff595709770",
+            "locator": {
+              "kind": "symbol",
+              "name": "StaleImportRecoveryTests.test_a_call_survives_a_stale_heap_diag_import_in_its_cleanup"
+            },
+            "path": "mcp/tests/test_mcp_build_staleness.py"
+          },
+          "before": "absent",
+          "id": "PRF-RB9WA4"
+        },
+        {
+          "after": {
+            "blob": "2fbf00b7f8311d46580233d0910e28f7482bb21c",
+            "content": "sha256:f28312492b8c7c5c0affddf071de80e811d984ee90283b2a05e972483e1b2eae",
+            "locator": {
+              "kind": "symbol",
+              "name": "AgentsRememberMCP.call_tool"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "before": {
+            "blob": "624533d5e0f037c18aa1a6e81f22fd4e0044c31b",
+            "content": "sha256:6fc4757d8136596a0efeb08bb9ce45db58fe71b8337d280c804e53af0670d040",
+            "locator": {
+              "kind": "symbol",
+              "name": "AgentsRememberMCP.call_tool"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "id": "RLZ-FKY2PR"
+        }
+      ],
+      "disposition": "extended",
+      "id": "ROW-BT5F93",
+      "items": [
+        "sha256:a820a6efc252711d7d746c36abadba66ee043eec80105f033ef746ec7f7f1261"
+      ],
+      "reason": "Re-anchored RLZ-FKY2PR on mcp/server.py::AgentsRememberMCP.call_tool after guarding post-call heap_diag import with suppress(ImportError) and attached proof test_a_call_survives_a_stale_heap_diag_import_in_its_cleanup; meaning unchanged (malloc_trim still runs when available). Evidence (E-JB9D62): BUG-R85@v1 item 5; Reviewer Round 1 code PASS verdict on candidate tree eee811c663923d17a5a1e39538cd2d1235618ab5.",
+      "revision": 1,
+      "subject": "INV-JB9D62"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-D8Q6VE",
+      "items": [
+        "sha256:09b1097ff182b98dcb5c86f5c8500268e99adfd9db7dad9b49318b08c6432b27"
+      ],
+      "reason": "Updated commentary, callers, and evidence for inspect_build(..., refresh=True) cache bypass and replacement.",
+      "sources": [
+        {
+          "blob": "79406b738c67657f2764743afcbc06ea0dba3618",
+          "path": "mcp/src/agents_remember/serving/build_currentness.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/serving/build_currentness.py"
+    },
+    {
+      "deferralIds": [
+        "DFR-42WWP7"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-ERXGXC",
+      "items": [
+        "sha256:72aa7d2bf7baa22cff6f1950935dd92d43e1072c43c3d2d50435bd34d1502c95"
+      ],
+      "reason": "Confirmed generated mirror package_data/runtime/docs/tool-details.md lines 87-94, added the four recovery symbol anchors, and re-deferred DFR-GQW0R6 onto the candidate blob with +9 shifted line numbers (530-532 and 486-511).",
+      "revision": 33,
+      "subject": "DPD-NGC2F6"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-H7NJWA",
+      "items": [
+        "sha256:465d17c11759c8d804441f4b5fd257d4416ef87fde93a6dfb9f8b3d8494df3fe"
+      ],
+      "reason": "Reviewed onboarding/mcp/tests/overview.md: no new test module or lane/evidence-catalog entry was added; focused tests belong in test_build_currentness.py.md and test_mcp_build_staleness.py.md.",
+      "sources": [
+        {
+          "blob": "22884040158416d4a8b6bb49f51fade7825f195b",
+          "path": "mcp/tests/test_build_currentness.py"
+        },
+        {
+          "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
+          "path": "mcp/tests/test_mcp_build_staleness.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-JBHZAJ",
+      "items": [
+        "sha256:16bfcdf6d00aa3926bc30407cdc48289869659368478ef3b4cfdd8a632a0522d"
+      ],
+      "reason": "Module docstring update in mcp/src/agents_remember/mcp/build_staleness.py summarizing the two refusal helpers; behavioral contract is realized by INV-9SKGX1 and INV-DGTQG6.",
+      "subject": "hunk:sha256:16bfcdf6d00aa3926bc30407cdc48289869659368478ef3b4cfdd8a632a0522d"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-JS8MXB",
+      "items": [],
+      "reason": "Confirmed SECURITY.md at candidate tree eee811c66392 after server.py finally heap_diag guard; security claims are unchanged.",
+      "revision": 30,
+      "subject": "DPD-8PE0G9"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-JY76Z7",
+      "items": [
+        "sha256:2c300f2e370138e48cad3309647f7f56d51dba4131ae7aabf1a51d675de68506"
+      ],
+      "reason": "Updated Construction And Ownership prose and refreshed six citation references to document on-demand refresh=True, wrap_registered_tool lazy-import recovery, and server.py finally heap_diag guard.",
+      "sources": [
+        {
+          "blob": "df11b99d3870e8586912ca983b5583c1c81961a6",
+          "path": "mcp/src/agents_remember/mcp/build_staleness.py"
+        },
+        {
+          "blob": "2fbf00b7f8311d46580233d0910e28f7482bb21c",
+          "path": "mcp/src/agents_remember/mcp/server.py"
+        },
+        {
+          "blob": "80667037e4a86f7be902415f16346c74b20dd35b",
+          "path": "mcp/src/agents_remember/mcp/tool_wrapper.py"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "2fbf00b7f8311d46580233d0910e28f7482bb21c",
+            "content": "sha256:f28312492b8c7c5c0affddf071de80e811d984ee90283b2a05e972483e1b2eae",
+            "locator": {
+              "kind": "symbol",
+              "name": "AgentsRememberMCP.call_tool"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "before": {
+            "blob": "624533d5e0f037c18aa1a6e81f22fd4e0044c31b",
+            "content": "sha256:6fc4757d8136596a0efeb08bb9ce45db58fe71b8337d280c804e53af0670d040",
+            "locator": {
+              "kind": "symbol",
+              "name": "AgentsRememberMCP.call_tool"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "id": "RLZ-CG6DV5"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-KJFCAX",
+      "items": [
+        "sha256:d60360c31583b777d10df96ffd8cccaea9e37300b13e45ebf98dad607047185a"
+      ],
+      "reason": "Re-anchored RLZ-CG6DV5 on mcp/server.py::AgentsRememberMCP.call_tool; request-owned computation scope cleanup still runs before finally heap_diag trim.",
+      "revision": 1,
+      "subject": "INV-HPHVCN"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-M39YY9",
+      "items": [],
+      "reason": "Confirmed docs/host.md at candidate tree eee811c66392 after build_currentness.py refresh parameter addition; seat-server reconnect advice is unchanged.",
+      "revision": 35,
+      "subject": "DPD-K2QMWQ"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-MXMTSK",
+      "items": [
+        "sha256:98206659ce8e014f23f911a15a61f2189b7cedc27a9b431ba43cc19f0511865d"
+      ],
+      "reason": "Module-level import of current_tool_build_currentness in mcp/src/agents_remember/mcp/build_staleness.py supporting stale_build_import_refusal_if_stale (realized by INV-9SKGX1).",
+      "subject": "hunk:sha256:98206659ce8e014f23f911a15a61f2189b7cedc27a9b431ba43cc19f0511865d"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-P4FY9G",
+      "items": [
+        "sha256:8ad8ef1c0059771180f6bd6ca95dcdcaf756d3e457cbdb970e4cd68605036dbf"
+      ],
+      "reason": "Module-level imports of serving.build_currentness and serving.build_info in mcp/src/agents_remember/mcp/build_staleness.py supporting stale_build_import_refusal_if_stale (realized by INV-9SKGX1).",
+      "subject": "hunk:sha256:8ad8ef1c0059771180f6bd6ca95dcdcaf756d3e457cbdb970e4cd68605036dbf"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-PNHY45",
+      "items": [],
+      "reason": "Confirmed docs/architecture.md at candidate tree eee811c66392 after server.py finally heap_diag guard and audited AR_LANGUAGE_CACHE description.",
+      "revision": 41,
+      "subject": "DPD-86HJGF"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-QJ20KN",
+      "items": [
+        "sha256:c4feac30681b837a895fd2948d8646f88c9cf834c1286c6b188ee3b700fa2aca"
+      ],
+      "reason": "Reviewed onboarding/mcp/src/agents_remember/mcp/registration/overview.md: lazy registration summary remains accurate; LazyToolLookupError belongs in lazy.py.md.",
+      "sources": [
+        {
+          "blob": "caa4dc4944a7a4197a01d07f8a062e4d7c20f1dd",
+          "path": "mcp/src/agents_remember/mcp/registration/lazy.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/mcp/registration/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-RBZVQ8",
+      "items": [
+        "sha256:327d93d389607f7932d77f6ce90df5ba699729d8b3a56c0b821b28450b0524e2"
+      ],
+      "reason": "Updated purpose, wrap_registered_tool steps, and evidence [4] for caught (ImportError, LazyToolLookupError) recovery across is_stale_build_write and sync/async dispatch.",
+      "sources": [
+        {
+          "blob": "80667037e4a86f7be902415f16346c74b20dd35b",
+          "path": "mcp/src/agents_remember/mcp/tool_wrapper.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/mcp/tool_wrapper.py"
+    },
+    {
+      "because": [
+        "DEC-CVBTHQ"
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
+            "content": "sha256:247c5e21564fb799a7ec0cdfbbcde191792050008dc1cc6573faa42f682d7033",
+            "locator": {
+              "kind": "symbol",
+              "name": "StaleImportRecoveryTests.test_a_stale_read_names_the_import_failure_and_never_claims_a_publication"
+            },
+            "path": "mcp/tests/test_mcp_build_staleness.py"
+          },
+          "before": "absent",
+          "id": "PRF-ZQCMY0"
+        },
+        {
+          "after": {
+            "blob": "df11b99d3870e8586912ca983b5583c1c81961a6",
+            "content": "sha256:bf8cdf0dbc8d99ab3db84b5647721e6761d267de14afefdfab3293c531c4ca68",
+            "locator": {
+              "kind": "symbol",
+              "name": "_onto_the_installed_build"
+            },
+            "path": "mcp/src/agents_remember/mcp/build_staleness.py"
+          },
+          "before": "absent",
+          "id": "RLZ-1MYRM8"
+        },
+        {
+          "after": {
+            "blob": "df11b99d3870e8586912ca983b5583c1c81961a6",
+            "content": "sha256:84e891fa39159369f9a6870c21a25c180fe4ea415b0689a938e07bde01e721ad",
+            "locator": {
+              "kind": "symbol",
+              "name": "stale_build_refusal"
+            },
+            "path": "mcp/src/agents_remember/mcp/build_staleness.py"
+          },
+          "before": {
+            "blob": "8da598ea3b622a7f2e7c2879a644547165a4eabd",
+            "content": "sha256:3ff589402a9748a1d7306cae9ceb5ae4b37e2e39435f0b193fa33ccaadc07747",
+            "locator": {
+              "kind": "symbol",
+              "name": "stale_build_refusal"
+            },
+            "path": "mcp/src/agents_remember/mcp/build_staleness.py"
+          },
+          "id": "RLZ-MCHDDW"
+        },
+        {
+          "after": {
+            "blob": "df11b99d3870e8586912ca983b5583c1c81961a6",
+            "content": "sha256:224b4a4d1f48c28437eacafa0f95ee2e074cb66b6e2ee9cf8baf61d8e1803ad9",
+            "locator": {
+              "kind": "symbol",
+              "name": "stale_build_import_refusal"
+            },
+            "path": "mcp/src/agents_remember/mcp/build_staleness.py"
+          },
+          "before": "absent",
+          "id": "RLZ-P04D7Z"
+        },
+        {
+          "after": {
+            "blob": "79406b738c67657f2764743afcbc06ea0dba3618",
+            "content": "sha256:ffe39917c36817c8859582ac5081e0707045d197eb0d2d953f8b0ea63580f9e5",
+            "locator": {
+              "kind": "symbol",
+              "name": "_BuildComparisons.inspect"
+            },
+            "path": "mcp/src/agents_remember/serving/build_currentness.py"
+          },
+          "before": {
+            "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
+            "content": "sha256:065c0aaa0402187bd74cf5a41fd4ee57b21afa075d831eb426686dd1f05f3ae8",
+            "locator": {
+              "kind": "symbol",
+              "name": "_BuildComparisons.inspect"
+            },
+            "path": "mcp/src/agents_remember/serving/build_currentness.py"
+          },
+          "id": "RLZ-WA6MYX"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-RHH5DB",
+      "items": [
+        "sha256:716f8d4cb3871c911d83c14c31f620cf2117a31bf93fe1cc899c64eccc279d01"
+      ],
+      "reason": "Clarified INV-DGTQG6 per BUG-R85@v1 to cover both publication and lazy-import server-build-stale refusals via the shared _onto_the_installed_build helper and stale_build_import_refusal, with seat-server import-refusal proof. Evidence (E-DGTQG6): BUG-R85@v1 item 3; Reviewer Round 1 code PASS verdict on candidate tree eee811c663923d17a5a1e39538cd2d1235618ab5.",
+      "revision": 2,
+      "subject": "INV-DGTQG6"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-141H2J",
+          "revision": 1
+        },
+        {
+          "id": "INV-HPHVCN",
+          "revision": 1
+        },
+        {
+          "id": "INV-JB9D62",
+          "revision": 1
+        },
+        {
+          "id": "INV-V4WR2R",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-RQK7R3",
+      "items": [
+        "sha256:a80bc15496cf07f252d29e3d28c68af4d04de4bb028fd86a266c2357b6307e5b"
+      ],
+      "reason": "Re-examined all 4 members after guarding the finally heap_diag import in AgentsRememberMCP.call_tool with suppress(ImportError); request observation lifetime, worker drain, and trim ordering are unchanged.",
+      "revision": 1,
+      "subject": "FAM-AHHW29"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-SNNRQK",
+      "items": [
+        "sha256:74198f92a64a99567d4a9faf8fdf8e01ac6a59b54a0d9e6cc952b260353117e5"
+      ],
+      "reason": "Updated Running Processes And Build Currentness prose and refreshed evidence references [146] and [149] for refresh=True and stale lazy-import recovery.",
+      "sources": [
+        {
+          "blob": "79406b738c67657f2764743afcbc06ea0dba3618",
+          "path": "mcp/src/agents_remember/serving/build_currentness.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/serving/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-SYJP13",
+      "items": [
+        "sha256:eb0fc89816b215eb1df1658407bf3092b7b41d3bbb11bc513cb1bdc05430de78"
+      ],
+      "reason": "Updated Code Commentary and evidence references for the suppress(ImportError) guard around post-call heap_diag trim in AgentsRememberMCP.call_tool.",
+      "sources": [
+        {
+          "blob": "2fbf00b7f8311d46580233d0910e28f7482bb21c",
+          "path": "mcp/src/agents_remember/mcp/server.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/mcp/server.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "strengthen",
+      "examined": [
+        {
+          "id": "INV-19ZN9E",
+          "revision": 1
+        },
+        {
+          "id": "INV-9SKGX1",
+          "revision": 2
+        },
+        {
+          "id": "INV-AN0K8G",
+          "revision": 1
+        },
+        {
+          "id": "INV-B6D2SA",
+          "revision": 1
+        },
+        {
+          "id": "INV-DGTQG6",
+          "revision": 2
+        },
+        {
+          "id": "INV-GJTCT9",
+          "revision": 1
+        },
+        {
+          "id": "INV-HCG93S",
+          "revision": 2
+        },
+        {
+          "id": "INV-PVW2XJ",
+          "revision": 2
+        },
+        {
+          "id": "INV-XX08QF",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-T6S2GK",
+      "items": [
+        "sha256:81c84b47770f31fb11f37579a4402addcd5121d5e2f619eb70e843c5de409071"
+      ],
+      "reason": "Re-examined all 9 members after INV-9SKGX1, INV-HCG93S, and INV-DGTQG6 updates under BUG-R85@v1 and strengthened the family guarantee to include non-publication server-build-stale recovery for mixed-version lazy-import failures on stale builds (including checkouts and inside the 30-second cache window); existing routes cover all realizations.",
+      "revision": 4,
+      "subject": "FAM-7EBNVZ"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-TE4YXY",
+      "items": [],
+      "reason": "Confirmed docs/reference/runtime-layout.md at candidate tree eee811c66392 after build_currentness.py refresh parameter addition; layout and remedy claims are unchanged.",
+      "revision": 24,
+      "subject": "DPD-327MNX"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-TGV0H4",
+      "items": [
+        "sha256:8a9b5730b44d90ba40532d608bf43f9cc4c0e0cfbbb528bdf6f74d6ad0ed272d"
+      ],
+      "reason": "Updated purpose, commentary, and evidence for _onto_the_installed_build, stale_build_import_refusal, and stale_build_import_refusal_if_stale.",
+      "sources": [
+        {
+          "blob": "df11b99d3870e8586912ca983b5583c1c81961a6",
+          "path": "mcp/src/agents_remember/mcp/build_staleness.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/mcp/build_staleness.py"
+    },
+    {
+      "deferralIds": [
+        "DFR-YT32FZ"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-WDFJTX",
+      "items": [
+        "sha256:0bd8dfd888798b64143563a1d8c45f2e5e57eae9a0b4ae547c6ac947205de192"
+      ],
+      "reason": "Confirmed docs/tool-details.md lines 87-94 for mixed-version lazy-import server-build-stale recovery, added the four recovery symbol anchors, and re-deferred DFR-BHC1KK onto the candidate blob with +9 shifted line numbers (530-532 and 486-511).",
+      "revision": 31,
+      "subject": "DPD-10YCT2"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "2fbf00b7f8311d46580233d0910e28f7482bb21c",
+            "content": "sha256:f28312492b8c7c5c0affddf071de80e811d984ee90283b2a05e972483e1b2eae",
+            "locator": {
+              "kind": "symbol",
+              "name": "AgentsRememberMCP.call_tool"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "before": {
+            "blob": "624533d5e0f037c18aa1a6e81f22fd4e0044c31b",
+            "content": "sha256:6fc4757d8136596a0efeb08bb9ce45db58fe71b8337d280c804e53af0670d040",
+            "locator": {
+              "kind": "symbol",
+              "name": "AgentsRememberMCP.call_tool"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "id": "RLZ-DT3TFP"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-X3J556",
+      "items": [
+        "sha256:722d6b7f57151b5ebf90473374e9e457d4254f25dbf5cdab4c030b450fb6b4f3"
+      ],
+      "reason": "Re-anchored RLZ-DT3TFP on mcp/server.py::AgentsRememberMCP.call_tool; advisory phase-scoped tool progress behavior is unchanged.",
+      "revision": 1,
+      "subject": "INV-Z1KBDN"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-XRBY3F",
+      "items": [],
+      "reason": "Confirmed docs/features.md at candidate tree eee811c66392 after server.py finally heap_diag guard; feature claims are unchanged.",
+      "revision": 52,
+      "subject": "DPD-EG5TYT"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "caa4dc4944a7a4197a01d07f8a062e4d7c20f1dd",
+            "content": "sha256:daeb8eb3764753fb57a33b8c5eab9e59c321aab33cd4ee4d848944655102c416",
+            "locator": {
+              "kind": "symbol",
+              "name": "_Tools"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/lazy.py"
+          },
+          "before": {
+            "blob": "8a44a33b7d21bf257d8af143ae86666f3177c995",
+            "content": "sha256:2fce46f1fe6c693f438b91d044e45eb2c851c216a12387361f332d4e9f3c46d4",
+            "locator": {
+              "kind": "symbol",
+              "name": "_Tools"
+            },
+            "path": "mcp/src/agents_remember/mcp/registration/lazy.py"
+          },
+          "id": "RLZ-HZ3RM2"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-ZBAE37",
+      "items": [
+        "sha256:1cdf4b6c5597a378fb407e32715fae131f20f3ad7cf4fac8fefd4e94aff95679"
+      ],
+      "reason": "Re-anchored RLZ-HZ3RM2 on registration/lazy.py::_Tools after _Tools.__getattr__ switched to raising LazyToolLookupError(AttributeError); lazy startup and zero forbidden startup modules remain intact.",
+      "revision": 1,
+      "subject": "INV-990KQM"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:222b6a8d8ec7ddd3f9c9e46ec47f238bb104085d95c8eddb40d9318f183d999a",
+      "record": "DEC-CVBTHQ",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-05T23:29:21+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L85",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "d9e4c823-5f0a-4a21-9b6c-120522170001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:7fdebbc0b8516d59ebd69614e04cde9243de8153bd65476f271a282ba51a28c8",
+      "record": "DPD-10YCT2",
+      "revision": 31,
+      "writer": {
+        "at": "2026-12-05T23:29:21+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L85",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "d9e4c823-5f0a-4a21-9b6c-120522170001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:d1d9841999295d73a1e815b489c46f6791b1de6843c76c51cca0f4a4a7f53010",
+      "record": "DPD-327MNX",
+      "revision": 24,
+      "writer": {
+        "at": "2026-12-05T23:29:21+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L85",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "d9e4c823-5f0a-4a21-9b6c-120522170001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:6309bc6a7fd44ca39915b933fb72767c25686f9bc9f53f8bd65d1cc9b730a806",
+      "record": "DPD-86HJGF",
+      "revision": 41,
+      "writer": {
+        "at": "2026-12-05T23:29:21+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L85",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "d9e4c823-5f0a-4a21-9b6c-120522170001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:275f5aaf9ba5b046e0ee5bd1ea6144548b87c3f4552393d1484e1e4b8f1ebb59",
+      "record": "DPD-8PE0G9",
+      "revision": 30,
+      "writer": {
+        "at": "2026-12-05T23:29:21+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L85",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "d9e4c823-5f0a-4a21-9b6c-120522170001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:d747a356043b24f3fac28453929a15881a0af7833064d74f41a4454db5104a6b",
+      "record": "DPD-EG5TYT",
+      "revision": 52,
+      "writer": {
+        "at": "2026-12-05T23:29:21+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L85",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "d9e4c823-5f0a-4a21-9b6c-120522170001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:83c7b2f279851bd132aebe73184e49a75d81d29aa74b26fa1ac591684cbd69ab",
+      "record": "DPD-K2QMWQ",
+      "revision": 35,
+      "writer": {
+        "at": "2026-12-05T23:29:21+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L85",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "d9e4c823-5f0a-4a21-9b6c-120522170001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:db02ae87c2783f5ba81cabdcce35b5efe7c0640b5ab26207cb5d81954a05bc4d",
+      "record": "DPD-NGC2F6",
+      "revision": 33,
+      "writer": {
+        "at": "2026-12-05T23:29:21+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L85",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "d9e4c823-5f0a-4a21-9b6c-120522170001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:c37641a23cb7abb086a6cee9b5fec29a35fc25b65c2b14c2576d01b86ee56164",
+      "record": "DPD-Q4APMS",
+      "revision": 49,
+      "writer": {
+        "at": "2026-12-05T23:29:21+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L85",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "d9e4c823-5f0a-4a21-9b6c-120522170001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:3d54e1a2f2dc56e588aa3e34d9bb0a9992e401a8f322449fb684cf682cd2e63c",
+      "record": "DPD-X6G7K3",
+      "revision": 52,
+      "writer": {
+        "at": "2026-12-05T23:29:21+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L85",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "d9e4c823-5f0a-4a21-9b6c-120522170001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:f32571fa79c98abaa21685a57511b154349c4e9126757eb7f31bce29740d3930",
+      "record": "FAM-7EBNVZ",
+      "revision": 4,
+      "writer": {
+        "at": "2026-12-05T23:29:21+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L85",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "d9e4c823-5f0a-4a21-9b6c-120522170001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:d4577d31c9847bc34ace1f21149f5978e71a2e6a053902f0766d00810595e8e1",
+      "record": "INV-9SKGX1",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-05T23:29:21+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L85",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "d9e4c823-5f0a-4a21-9b6c-120522170001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:3be28765e5595163652e8782ad738157ba11247b422ffb3ff406c64458472cbe",
+      "record": "INV-DGTQG6",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-05T23:29:21+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L85",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "d9e4c823-5f0a-4a21-9b6c-120522170001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:de65d3dde3d0adc5a0e3a50af8e681a553fdcb24d4927bf5ea9ba82cc0c04aeb",
+      "record": "INV-HCG93S",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-05T23:29:21+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L85",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "d9e4c823-5f0a-4a21-9b6c-120522170001",
+        "task": "261112-BUG"
+      }
+    }
+  ]
+}

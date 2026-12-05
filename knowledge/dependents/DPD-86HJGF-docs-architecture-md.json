@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "22c1eee3f4abb43c540e718fbbb088d47a46e02a",
-    "commit": "6ac80c9f59ef296e6385a8fe49dcd5addace9c87",
+    "codeTree": "eee811c663923d17a5a1e39538cd2d1235618ab5",
+    "commit": "3843b411aee6a4249246c81ef1acb33fbb515ce4",
     "role": "curator",
-    "statement": "Updated docs/architecture.md at candidate tree 22c1eee3 to list all 12 knowledge_read views including curation_bundle while keeping package structure, seat server, schema compaction, dashboard, host, and read-write boundaries accurate.",
-    "task": "261130-FEA-L4",
+    "statement": "Confirmed docs/architecture.md at candidate tree eee811c66392: guarding post-call heap_diag import in mcp/server.py::AgentsRememberMCP.call_tool leaves MCP dispatch architecture unchanged, and lines 311-314 accurately describe AR_LANGUAGE_CACHE grammar unpacking.",
+    "task": "261112-BUG-L85",
     "uncommitted": true
   },
   "document": "docs/architecture.md",
@@ -17,16 +17,16 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 40,
+  "revision": 41,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "14db55321eb23b546b23e668f79ba74553650fb1",
+      "blob": "64df65b78a76b3a932684a8a180a05511527a492",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     },
     {
-      "blob": "624533d5e0f037c18aa1a6e81f22fd4e0044c31b",
+      "blob": "2fbf00b7f8311d46580233d0910e28f7482bb21c",
       "kind": "file",
       "path": "mcp/src/agents_remember/mcp/server.py"
     },
@@ -170,8 +170,8 @@
     },
     {
       "anchor": {
-        "blob": "624533d5e0f037c18aa1a6e81f22fd4e0044c31b",
-        "content": "sha256:6fc4757d8136596a0efeb08bb9ce45db58fe71b8337d280c804e53af0670d040",
+        "blob": "2fbf00b7f8311d46580233d0910e28f7482bb21c",
+        "content": "sha256:f28312492b8c7c5c0affddf071de80e811d984ee90283b2a05e972483e1b2eae",
         "locator": {
           "kind": "symbol",
           "name": "call_tool"
@@ -230,8 +230,8 @@
     },
     {
       "anchor": {
-        "blob": "624533d5e0f037c18aa1a6e81f22fd4e0044c31b",
-        "content": "sha256:6fc4757d8136596a0efeb08bb9ce45db58fe71b8337d280c804e53af0670d040",
+        "blob": "2fbf00b7f8311d46580233d0910e28f7482bb21c",
+        "content": "sha256:f28312492b8c7c5c0affddf071de80e811d984ee90283b2a05e972483e1b2eae",
         "locator": {
           "kind": "symbol",
           "name": "AgentsRememberMCP.call_tool"
@@ -242,7 +242,7 @@
     },
     {
       "anchor": {
-        "blob": "624533d5e0f037c18aa1a6e81f22fd4e0044c31b",
+        "blob": "2fbf00b7f8311d46580233d0910e28f7482bb21c",
         "content": "sha256:d7539f867fd673402d0df19dac3ed4123cfd2dd1e5a68c02cb17778d7e3dc58b",
         "locator": {
           "kind": "symbol",
@@ -289,7 +289,7 @@
       "kind": "anchor"
     },
     {
-      "blob": "32df1de5d5f62dedd027b42ba665f93ab5a36bd6",
+      "blob": "f3d5e50ad56c47028c065a33219490e6e93ab0db",
       "kind": "file",
       "path": "mcp/src/agents_remember/memory_quality/style/citations/language_cache.py"
     },
@@ -386,14 +386,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-02T17:46:23+01:00",
+    "at": "2026-12-05T23:29:21+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261130-FEA-L4",
+    "leaf": "261112-BUG-L85",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "e7a94c15-3b62-4e8d-9f04-2d51a8c3b719",
-    "task": "261130-FEA"
+    "seat": "d9e4c823-5f0a-4a21-9b6c-120522170001",
+    "task": "261112-BUG"
   }
 }

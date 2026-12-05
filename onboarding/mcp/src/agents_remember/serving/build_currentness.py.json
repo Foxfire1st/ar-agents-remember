@@ -3,7 +3,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
+        "blob": "79406b738c67657f2764743afcbc06ea0dba3618",
+        "content": "sha256:3a17dbbfe294606c54bde955434c26f2e826b1676458f96805ca2a679db6a309",
+        "locator": {
+          "kind": "symbol",
+          "name": "inspect_build"
+        }
+      },
+      "id": "RLZ-09655Y",
+      "invariant": "INV-HCG93S",
+      "origin": {
+        "handoffEntry": "E-HCG93S",
+        "leaf": "261112-BUG-L85"
+      },
+      "rationale": "Exposes keyword-only refresh: bool = False to compare disk files fresh on demand without adding per-call hashing to ordinary checkout build_currentness() calls.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "79406b738c67657f2764743afcbc06ea0dba3618",
         "content": "sha256:086a5f47f45d023905aaeabf49d2317f4602af5b73f3870cbc36b2b91150ad99",
         "locator": {
           "kind": "symbol",
@@ -21,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
+        "blob": "79406b738c67657f2764743afcbc06ea0dba3618",
         "content": "sha256:05d096e1b1a9d2b1c23c930da33fd5d4332ca1c3fddfd3cccfaef7745f443609",
         "locator": {
           "kind": "symbol",
@@ -39,8 +57,8 @@
     },
     {
       "anchor": {
-        "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
-        "content": "sha256:065c0aaa0402187bd74cf5a41fd4ee57b21afa075d831eb426686dd1f05f3ae8",
+        "blob": "79406b738c67657f2764743afcbc06ea0dba3618",
+        "content": "sha256:ffe39917c36817c8859582ac5081e0707045d197eb0d2d953f8b0ea63580f9e5",
         "locator": {
           "kind": "symbol",
           "name": "_BuildComparisons.inspect"
@@ -57,8 +75,26 @@
     },
     {
       "anchor": {
-        "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
-        "content": "sha256:065c0aaa0402187bd74cf5a41fd4ee57b21afa075d831eb426686dd1f05f3ae8",
+        "blob": "79406b738c67657f2764743afcbc06ea0dba3618",
+        "content": "sha256:8734c2749aadcc4eaaf817d0089167e648473b168d159beb6437046555c7f41f",
+        "locator": {
+          "kind": "symbol",
+          "name": "_BuildComparisons._digest"
+        }
+      },
+      "id": "RLZ-TBTQ3J",
+      "invariant": "INV-HCG93S",
+      "origin": {
+        "handoffEntry": "E-HCG93S",
+        "leaf": "261112-BUG-L85"
+      },
+      "rationale": "Caches the package-root Python digest for DIGEST_CACHE_SECONDS (30 s) on ordinary reads and bypasses and replaces the cached reading when refresh=True.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "79406b738c67657f2764743afcbc06ea0dba3618",
+        "content": "sha256:ffe39917c36817c8859582ac5081e0707045d197eb0d2d953f8b0ea63580f9e5",
         "locator": {
           "kind": "symbol",
           "name": "_BuildComparisons.inspect"
@@ -76,12 +112,12 @@
   ],
   "references": {
     "1": {
-      "note": "Current, stale and unknown readings, the first-seen time and the role-specific remedy.",
+      "note": "Current, stale and unknown readings, the first-seen time, the role-specific remedy, and on-demand `refresh` forwarding.",
       "targets": [
         {
           "anchor": {
-            "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
-            "content": "sha256:065c0aaa0402187bd74cf5a41fd4ee57b21afa075d831eb426686dd1f05f3ae8",
+            "blob": "79406b738c67657f2764743afcbc06ea0dba3618",
+            "content": "sha256:ffe39917c36817c8859582ac5081e0707045d197eb0d2d953f8b0ea63580f9e5",
             "locator": {
               "kind": "symbol",
               "name": "inspect"
@@ -96,7 +132,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "afe412ef9cff6f9f05ea24471910c0089237022d",
+            "blob": "22884040158416d4a8b6bb49f51fade7825f195b",
             "content": "sha256:a867f3144ec0d479c09c573ba98024ecd96c4450300dd105e78b612d7775dbc5",
             "locator": {
               "kind": "symbol",
@@ -113,12 +149,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "624533d5e0f037c18aa1a6e81f22fd4e0044c31b",
+            "blob": "2fbf00b7f8311d46580233d0910e28f7482bb21c",
             "content": "sha256:756138814366f1b68c0bb98aea029feed1787f5b11fd55843d683180827b0703",
             "locator": {
-              "end": 263,
+              "end": 267,
               "kind": "line_range",
-              "start": 259
+              "start": 263
             },
             "path": "mcp/src/agents_remember/mcp/server.py"
           },
@@ -144,12 +180,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
+            "blob": "79406b738c67657f2764743afcbc06ea0dba3618",
             "content": "sha256:8f5ef87a8df2649aa993700635c6265c31637f923e270a9425dfd3e6213059e3",
             "locator": {
-              "end": 100,
+              "end": 102,
               "kind": "line_range",
-              "start": 100
+              "start": 102
             }
           },
           "kind": "code"
@@ -169,12 +205,28 @@
         }
       ]
     },
-    "2": {
-      "note": "The installed digest is cached for 30 s per package root.",
+    "13": {
+      "note": "`inspect_build` exposes `refresh: bool = False` to bypass the 30 s digest cache on demand.",
       "targets": [
         {
           "anchor": {
-            "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
+            "blob": "79406b738c67657f2764743afcbc06ea0dba3618",
+            "content": "sha256:3a17dbbfe294606c54bde955434c26f2e826b1676458f96805ca2a679db6a309",
+            "locator": {
+              "kind": "symbol",
+              "name": "inspect_build"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "The installed digest is cached for 30 s per package root unless `refresh=True` bypasses and replaces the cached reading.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "79406b738c67657f2764743afcbc06ea0dba3618",
             "content": "sha256:18906e2b1ee5c79100eb2936663099eaebb9b71325d6f218c9abb0a8654d7615",
             "locator": {
               "kind": "symbol",
@@ -185,8 +237,8 @@
         },
         {
           "anchor": {
-            "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
-            "content": "sha256:1f36cf4a1dfa2aa56a945bd87801a53f9e21a37d3159a5d5de2d3781ffc52ec7",
+            "blob": "79406b738c67657f2764743afcbc06ea0dba3618",
+            "content": "sha256:8734c2749aadcc4eaaf817d0089167e648473b168d159beb6437046555c7f41f",
             "locator": {
               "kind": "symbol",
               "name": "_digest"
@@ -201,7 +253,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
+            "blob": "79406b738c67657f2764743afcbc06ea0dba3618",
             "content": "sha256:5f55224d40a5e44bb0079fd8438da70e6271001975c6a81c414ec4894a7b65b4",
             "locator": {
               "kind": "symbol",
@@ -217,7 +269,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
+            "blob": "79406b738c67657f2764743afcbc06ea0dba3618",
             "content": "sha256:a016fd0635bfb5ac9ee1e8d0e439579203f0115ff3fcbad7df2d365f8c582e01",
             "locator": {
               "kind": "symbol",
@@ -233,7 +285,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
+            "blob": "79406b738c67657f2764743afcbc06ea0dba3618",
             "content": "sha256:05d096e1b1a9d2b1c23c930da33fd5d4332ca1c3fddfd3cccfaef7745f443609",
             "locator": {
               "kind": "symbol",
@@ -274,11 +326,11 @@
       ]
     },
     "7": {
-      "note": "The tool dispatcher reads build currentness and the registration wrapper refuses declared publication writes of an installed stale build.",
+      "note": "The tool dispatcher reads build currentness and the registration wrapper refuses declared publication writes of an installed stale build and stale mixed-version lazy-import failures.",
       "targets": [
         {
           "anchor": {
-            "blob": "624533d5e0f037c18aa1a6e81f22fd4e0044c31b",
+            "blob": "2fbf00b7f8311d46580233d0910e28f7482bb21c",
             "content": "sha256:d7539f867fd673402d0df19dac3ed4123cfd2dd1e5a68c02cb17778d7e3dc58b",
             "locator": {
               "kind": "symbol",
@@ -290,8 +342,8 @@
         },
         {
           "anchor": {
-            "blob": "f1c2eb61e0318bb2a848df1b5f21920d8025e2a1",
-            "content": "sha256:48c22a79603dc0f189ea2e04e1aa05ed09d6c892e9cc88c45ee316a3dc072ece",
+            "blob": "80667037e4a86f7be902415f16346c74b20dd35b",
+            "content": "sha256:0c6204f2f1789e52164243879ea15d042d6ec046d554b93da63a523142e3bad6",
             "locator": {
               "kind": "symbol",
               "name": "wrap_registered_tool"
@@ -324,7 +376,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
+            "blob": "79406b738c67657f2764743afcbc06ea0dba3618",
             "content": "sha256:086a5f47f45d023905aaeabf49d2317f4602af5b73f3870cbc36b2b91150ad99",
             "locator": {
               "kind": "symbol",
@@ -335,12 +387,12 @@
         },
         {
           "anchor": {
-            "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
+            "blob": "79406b738c67657f2764743afcbc06ea0dba3618",
             "content": "sha256:960e90099097e86948d6e6eb8996a40729d97b1c01dfb38e6ca68cd10441ed94",
             "locator": {
-              "end": 92,
+              "end": 94,
               "kind": "line_range",
-              "start": 92
+              "start": 94
             }
           },
           "kind": "code"

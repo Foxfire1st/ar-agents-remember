@@ -625,8 +625,20 @@
       ]
     },
     "146": {
-      "note": "Serving composition refuses retired canvas authoring before registration, composes explicit explainer ports and comparison-bound routes, and owns moved-notice stream/watch lifetime. The ordinary roster has 44 names, and a valid explainer binding adds four tools to that roster.\n\nAnchor: `create_server`",
+      "note": "Serving composition refuses retired canvas authoring before registration, composes explicit explainer ports and comparison-bound routes, and owns moved-notice stream/watch lifetime. The ordinary roster has 44 names, and a valid explainer binding adds four tools to that roster.",
       "targets": [
+        {
+          "anchor": {
+            "blob": "2fbf00b7f8311d46580233d0910e28f7482bb21c",
+            "content": "sha256:25ca62173ceec77b75fe2de928d50da9009745d3ca464af61d7c7bef49f93561",
+            "locator": {
+              "kind": "symbol",
+              "name": "create_server"
+            },
+            "path": "mcp/src/agents_remember/mcp/server.py"
+          },
+          "kind": "code"
+        },
         {
           "anchor": {
             "blob": "d0b0ddd9f150e32116b430ecc74907fcf68fee97",
@@ -689,17 +701,6 @@
               "start": 506
             },
             "path": "mcp/src/agents_remember/serving/_app_lifespan.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "624533d5e0f037c18aa1a6e81f22fd4e0044c31b",
-            "content": "sha256:ccacc50abbe1b57cbe1d3863a3484daa9341adc3e83b47f276d75d9ff1db2d17",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/mcp/server.py"
           },
           "kind": "code"
         },
@@ -780,27 +781,13 @@
         },
         {
           "anchor": {
-            "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
-            "content": "sha256:1f36cf4a1dfa2aa56a945bd87801a53f9e21a37d3159a5d5de2d3781ffc52ec7",
+            "blob": "79406b738c67657f2764743afcbc06ea0dba3618",
+            "content": "sha256:8734c2749aadcc4eaaf817d0089167e648473b168d159beb6437046555c7f41f",
             "locator": {
-              "end": 102,
-              "kind": "line_range",
-              "start": 95
+              "kind": "symbol",
+              "name": "_digest"
             },
             "path": "mcp/src/agents_remember/serving/build_currentness.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "32924bf2df1c67028a252a4b35cee5d06de3dc85",
-            "content": "sha256:89f624379ef414bf46b4bf1692dda7a3548e4ee6aaa08b45973efe1bfa87f04a",
-            "locator": {
-              "end": 35,
-              "kind": "line_range",
-              "start": 35
-            },
-            "path": "mcp/src/agents_remember/serving/build_info.py"
           },
           "kind": "code"
         },
@@ -814,6 +801,19 @@
               "start": 1
             },
             "path": "mcp/src/agents_remember/kernel/source_digest.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "32924bf2df1c67028a252a4b35cee5d06de3dc85",
+            "content": "sha256:89f624379ef414bf46b4bf1692dda7a3548e4ee6aaa08b45973efe1bfa87f04a",
+            "locator": {
+              "end": 35,
+              "kind": "line_range",
+              "start": 35
+            },
+            "path": "mcp/src/agents_remember/serving/build_info.py"
           },
           "kind": "code"
         }
@@ -854,7 +854,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
+            "blob": "79406b738c67657f2764743afcbc06ea0dba3618",
             "content": "sha256:086a5f47f45d023905aaeabf49d2317f4602af5b73f3870cbc36b2b91150ad99",
             "locator": {
               "kind": "symbol",
@@ -866,12 +866,12 @@
         },
         {
           "anchor": {
-            "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
+            "blob": "79406b738c67657f2764743afcbc06ea0dba3618",
             "content": "sha256:960e90099097e86948d6e6eb8996a40729d97b1c01dfb38e6ca68cd10441ed94",
             "locator": {
-              "end": 92,
+              "end": 94,
               "kind": "line_range",
-              "start": 92
+              "start": 94
             },
             "path": "mcp/src/agents_remember/serving/build_currentness.py"
           },
@@ -884,12 +884,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "624533d5e0f037c18aa1a6e81f22fd4e0044c31b",
+            "blob": "2fbf00b7f8311d46580233d0910e28f7482bb21c",
             "content": "sha256:756138814366f1b68c0bb98aea029feed1787f5b11fd55843d683180827b0703",
             "locator": {
-              "end": 263,
+              "end": 267,
               "kind": "line_range",
-              "start": 259
+              "start": 263
             },
             "path": "mcp/src/agents_remember/mcp/server.py"
           },
@@ -926,12 +926,12 @@
         },
         {
           "anchor": {
-            "blob": "624533d5e0f037c18aa1a6e81f22fd4e0044c31b",
+            "blob": "2fbf00b7f8311d46580233d0910e28f7482bb21c",
             "content": "sha256:a0c5e8eef1cfe7655e21bf8b6b3097e49adb725fb41f42a614e3651a6fee92fb",
             "locator": {
-              "end": 625,
+              "end": 629,
               "kind": "line_range",
-              "start": 624
+              "start": 628
             },
             "path": "mcp/src/agents_remember/mcp/server.py"
           },
