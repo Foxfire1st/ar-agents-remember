@@ -169,7 +169,7 @@ No configured domain documentation could be checked.
 - - The read adds `proofs` only for a converted memory tree's page, prepared once per page since MIK-R02. [57]
 - - A key mismatch joins the selection failures. [58]
 
-- - Invariant and family views of a tree carry their proofs; no pass or result key exists. [59]
+- Invariant and family views of a tree carry their proofs; no pass or result key exists. [59]
 
 - - The integrity check's request value. [60]
 

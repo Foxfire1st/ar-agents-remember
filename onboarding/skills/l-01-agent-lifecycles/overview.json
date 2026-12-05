@@ -2,16 +2,16 @@
   "path": "skills/l-01-agent-lifecycles",
   "references": {
     "1": {
-      "note": "The reconsideration-row subsection of the writer's input sections.\n\nAnchor: `reconsideration_candidate`",
+      "note": "The reconsideration-row subsection of the writer's input sections.",
       "targets": [
         {
           "anchor": {
-            "blob": "453ac8851a1f8d0c00049259553b1147d766bb18",
-            "content": "sha256:738dcc12afb5069d83bbaf654829369d67176c280f7cb145ed95dc6795d8e9b7",
+            "blob": "5f9134bb37ae6f49ec9cace92e53ea603df1ed4e",
+            "content": "sha256:f293456c78cf4b87b76d1b45f269000beb35487f8ec0562c14705751edd43d6e",
             "locator": {
-              "end": 565,
+              "end": 280,
               "kind": "line_range",
-              "start": 501
+              "start": 264
             },
             "path": "skills/l-01-agent-lifecycles/templates/curator-handoff-ingestion.md"
           },
@@ -20,16 +20,16 @@
       ]
     },
     "10": {
-      "note": "The onboarding-row history form in the writer's input sections.\n\nAnchor: `onboarding:overview`",
+      "note": "The onboarding-row history form in the writer's input sections.",
       "targets": [
         {
           "anchor": {
-            "blob": "453ac8851a1f8d0c00049259553b1147d766bb18",
-            "content": "sha256:97cc61f95d0183ade1819d4faf5f6bc08d3e8dc5d56e0aeae32704a32016c746",
+            "blob": "5f9134bb37ae6f49ec9cace92e53ea603df1ed4e",
+            "content": "sha256:b57d33bdd4250b4669c2f826e34433ac3149643171af515d2216bfe1a48cd399",
             "locator": {
-              "end": 451,
+              "end": 243,
               "kind": "line_range",
-              "start": 440
+              "start": 240
             },
             "path": "skills/l-01-agent-lifecycles/templates/curator-handoff-ingestion.md"
           },
@@ -38,16 +38,16 @@
       ]
     },
     "11": {
-      "note": "Both evidence forms, and the facet authored beside the statement draft.\n\nAnchor: `needs_facet`",
+      "note": "Both evidence forms, and the facet authored beside the statement draft.",
       "targets": [
         {
           "anchor": {
-            "blob": "453ac8851a1f8d0c00049259553b1147d766bb18",
-            "content": "sha256:df34f6c8d5d81c487d7fe0d88923a35dfa476050591a601c848e23cdf860a9ef",
+            "blob": "5f9134bb37ae6f49ec9cace92e53ea603df1ed4e",
+            "content": "sha256:9d2ea194ad0eb48229f4a6427c71c5c5f8d3754fd58b28fc8e9098fe6bc3c2c6",
             "locator": {
-              "end": 266,
+              "end": 157,
               "kind": "line_range",
-              "start": 260
+              "start": 154
             },
             "path": "skills/l-01-agent-lifecycles/templates/curator-handoff-ingestion.md"
           },
@@ -56,16 +56,16 @@
       ]
     },
     "12": {
-      "note": "The views, the informational list and the migration pass.\n\nAnchor: `knowledge_read`",
+      "note": "The views, the informational list and the migration pass.",
       "targets": [
         {
           "anchor": {
-            "blob": "453ac8851a1f8d0c00049259553b1147d766bb18",
-            "content": "sha256:651d5a58597c0461f4af65d5c51e243b7450e7dfda5d949266b2f1898b0cdc0b",
+            "blob": "5f9134bb37ae6f49ec9cace92e53ea603df1ed4e",
+            "content": "sha256:9a5ee386ba933fb2cbc6e2661e2e15b052f043343ef522826c76f1df51507c39",
             "locator": {
-              "end": 274,
+              "end": 158,
               "kind": "line_range",
-              "start": 268
+              "start": 158
             },
             "path": "skills/l-01-agent-lifecycles/templates/curator-handoff-ingestion.md"
           },
@@ -74,16 +74,16 @@
       ]
     },
     "13": {
-      "note": "The writer's input sections write a target's `incidental` role as `support`.\n\nAnchor: `incidental`",
+      "note": "The writer's input sections write a target's `incidental` role as `support`.",
       "targets": [
         {
           "anchor": {
-            "blob": "453ac8851a1f8d0c00049259553b1147d766bb18",
-            "content": "sha256:f50603ed8c15cd7f21dc4c019d29fa9e8b8ac173ef230b40a74ee8e334b1c658",
+            "blob": "5f9134bb37ae6f49ec9cace92e53ea603df1ed4e",
+            "content": "sha256:4e3a6fbfda71c3316420672887e7066cd535529ae6ea90040d6dceb0f24b810e",
             "locator": {
-              "end": 229,
+              "end": 150,
               "kind": "line_range",
-              "start": 228
+              "start": 150
             },
             "path": "skills/l-01-agent-lifecycles/templates/curator-handoff-ingestion.md"
           },
@@ -96,12 +96,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "453ac8851a1f8d0c00049259553b1147d766bb18",
-            "content": "sha256:82a5f8106678f3852a2282b1fc80959aa77fb0431fdf6ccd2ba82beee28caaa9",
+            "blob": "5f9134bb37ae6f49ec9cace92e53ea603df1ed4e",
+            "content": "sha256:31cd3806a59ad69b2ecbc189fda3da185ec12d194f13940d5d67882d5d04c62b",
             "locator": {
-              "end": 132,
+              "end": 117,
               "kind": "line_range",
-              "start": 103
+              "start": 106
             },
             "path": "skills/l-01-agent-lifecycles/templates/curator-handoff-ingestion.md"
           },
@@ -114,12 +114,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "453ac8851a1f8d0c00049259553b1147d766bb18",
-            "content": "sha256:7f67d3c5510f3e2703e0330a5f2f0bf198127702575f14c7a313d94cb1213ab5",
+            "blob": "5f9134bb37ae6f49ec9cace92e53ea603df1ed4e",
+            "content": "sha256:c11af2d70845ce61f222a78cebc50488f9f3e462f91aa6d2513d556da4c487f5",
             "locator": {
-              "end": 66,
+              "end": 104,
               "kind": "line_range",
-              "start": 64
+              "start": 96
             },
             "path": "skills/l-01-agent-lifecycles/templates/curator-handoff-ingestion.md"
           },
@@ -128,16 +128,16 @@
       ]
     },
     "16": {
-      "note": "`incidental` has no spelling in the file format.\n\nAnchor: `incidental`",
+      "note": "`incidental` has no spelling in the file format.",
       "targets": [
         {
           "anchor": {
-            "blob": "453ac8851a1f8d0c00049259553b1147d766bb18",
-            "content": "sha256:c8b94afc53a501a5dcda40aa62695d69e69dca3f5d76cc09d0b08e3370e3c825",
+            "blob": "5f9134bb37ae6f49ec9cace92e53ea603df1ed4e",
+            "content": "sha256:0cdd46a5a4957ca84b73eede469a71fb2ea965b733f59778ea1193d11dd13257",
             "locator": {
-              "end": 91,
+              "end": 102,
               "kind": "line_range",
-              "start": 89
+              "start": 102
             },
             "path": "skills/l-01-agent-lifecycles/templates/curator-handoff-ingestion.md"
           },
@@ -200,16 +200,16 @@
       ]
     },
     "2": {
-      "note": "The decision section's reorder refusal.\n\nAnchor: `reconsider_on`",
+      "note": "The decision section's reorder refusal.",
       "targets": [
         {
           "anchor": {
-            "blob": "453ac8851a1f8d0c00049259553b1147d766bb18",
-            "content": "sha256:a33ad250e5a93cd08005a63314140fbd0850b7d84bd6544215836d0382df3079",
+            "blob": "5f9134bb37ae6f49ec9cace92e53ea603df1ed4e",
+            "content": "sha256:c69b509531b33b32779467fe9fe258cb298dc03a08eb0013ebbf2636c048584a",
             "locator": {
-              "end": 745,
+              "end": 338,
               "kind": "line_range",
-              "start": 742
+              "start": 338
             },
             "path": "skills/l-01-agent-lifecycles/templates/curator-handoff-ingestion.md"
           },
@@ -222,7 +222,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6f5e1bb78325d52e5c92d05bd96a32881f08d60a",
+            "blob": "e320177c0bb18bfd40a8e84058030c68ef880a2d",
             "content": "sha256:ac22b53e275d878c2d4b733aa5c52129092dfb41d440fc7198b52082bce46312",
             "locator": {
               "end": 11,
@@ -252,16 +252,16 @@
       ]
     },
     "22": {
-      "note": "The writer section names knowledge-ingest or mounted knowledge_write under the task contract; when trusted CLI authority settings cannot publish a raise, the same hand-off goes through mounted knowledge_write with the declared arguments, preview and file-write word.",
+      "note": "The writer section names knowledge-ingest or mounted knowledge_write under the task contract; when trusted CLI authority settings cannot publish a raise, the same hand-off goes through mounted knowledge_write with absolute contractPath, absolute handoffPath, handoffName and authorizationRef (and direct commit: true when ready, reserving commit: false for exploratory checks).",
       "targets": [
         {
           "anchor": {
-            "blob": "453ac8851a1f8d0c00049259553b1147d766bb18",
-            "content": "sha256:b70a59a67ade34bf9787d3febd4a11de31c6d7e6fc9e57171f29cfb383ce33a2",
+            "blob": "5f9134bb37ae6f49ec9cace92e53ea603df1ed4e",
+            "content": "sha256:0a98c8e6e2f98e54f820e59ffd5aa265dfc56e0bbc46f145d6604ec5ea84056c",
             "locator": {
-              "end": 169,
+              "end": 130,
               "kind": "line_range",
-              "start": 162
+              "start": 122
             },
             "path": "skills/l-01-agent-lifecycles/templates/curator-handoff-ingestion.md"
           },
@@ -323,7 +323,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "183e8a73ca46ecc71a12e0176a7bb318d7efb9f0",
+            "blob": "1015af0828108cc7c47332b76833502ad3399dbb",
             "content": "sha256:81341d9014737b333aabfbe7a4ac723edb139336c62326f6d2af57a6fa6d1fb4",
             "locator": {
               "end": 7,
@@ -336,7 +336,7 @@
         },
         {
           "anchor": {
-            "blob": "183e8a73ca46ecc71a12e0176a7bb318d7efb9f0",
+            "blob": "1015af0828108cc7c47332b76833502ad3399dbb",
             "content": "sha256:0fbd2fb41e9a5ba9c604ae61fd9a24c9bba3c4de577130e7d4e7067d53ab2a92",
             "locator": {
               "end": 27,
@@ -444,16 +444,16 @@
       ]
     },
     "3": {
-      "note": "The no_invariant-row subsection of the writer's input sections.\n\nAnchor: `unexplained_hunk`",
+      "note": "The no_invariant-row subsection of the writer's input sections.",
       "targets": [
         {
           "anchor": {
-            "blob": "453ac8851a1f8d0c00049259553b1147d766bb18",
-            "content": "sha256:a2843c2e511dba543a0d77f749de654f6603ff9624a2a82d9e84c6cbad930819",
+            "blob": "5f9134bb37ae6f49ec9cace92e53ea603df1ed4e",
+            "content": "sha256:22645758c19092cd0318e4df56e7298e5b5eda2859b68eb535362fc57dd1d586",
             "locator": {
-              "end": 499,
+              "end": 263,
               "kind": "line_range",
-              "start": 489
+              "start": 260
             },
             "path": "skills/l-01-agent-lifecycles/templates/curator-handoff-ingestion.md"
           },
@@ -574,12 +574,12 @@
       ]
     },
     "35": {
-      "note": "The step-local ingest detail supplies the writer outputs, the serving-build binding and ingest-report pointers, and the plan-then-write invocation.",
+      "note": "The step-local ingest detail supplies the writer outputs, serving-build binding and ingest-report pointers, on-demand worklist resolution, and direct `commit: true` invocation (reserving `commit: false` for exploratory checks).",
       "targets": [
         {
           "anchor": {
-            "blob": "6f5e1bb78325d52e5c92d05bd96a32881f08d60a",
-            "content": "sha256:ae36b597ab0c70ae68c9f26a2284c9a2c9b246de106200d0a57791ea3be65ee9",
+            "blob": "e320177c0bb18bfd40a8e84058030c68ef880a2d",
+            "content": "sha256:3539d457507b55e6955ba3a05ec772c15d701ffe5a2958425e3718fca4254ecf",
             "locator": {
               "end": 17,
               "kind": "line_range",
@@ -596,8 +596,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "183e8a73ca46ecc71a12e0176a7bb318d7efb9f0",
-            "content": "sha256:3182d49bd3d50c08746c95fb54491524f638f7ff80a226b960d08b7008698db8",
+            "blob": "1015af0828108cc7c47332b76833502ad3399dbb",
+            "content": "sha256:03c79b4b8b5d60eca2b35dc689327c100a6881f7332d4ccca9e948fc46d9fafb",
             "locator": {
               "end": 27,
               "kind": "line_range",
@@ -690,16 +690,16 @@
       ]
     },
     "4": {
-      "note": "The decision-record section of the ingestion reference.\n\nAnchor: `under_reconsideration`",
+      "note": "The decision-record section of the ingestion reference.",
       "targets": [
         {
           "anchor": {
-            "blob": "453ac8851a1f8d0c00049259553b1147d766bb18",
-            "content": "sha256:f70a4edbd2ef2483d5a6967515fc1dced1349d59ea2dc34a75da65e8e17f17d1",
+            "blob": "5f9134bb37ae6f49ec9cace92e53ea603df1ed4e",
+            "content": "sha256:d102e02babd955aa5c368edbec8cc53f72d1ce9a5c3d013d189f06f32d7bb71a",
             "locator": {
-              "end": 761,
+              "end": 340,
               "kind": "line_range",
-              "start": 702
+              "start": 325
             },
             "path": "skills/l-01-agent-lifecycles/templates/curator-handoff-ingestion.md"
           },
@@ -712,7 +712,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8c74edeee1a8f54536a3bab81c75a762ccd098b7",
+            "blob": "68e68090a437d4b26e5f354994d53ee58bf4eeee",
             "content": "sha256:006f66f9e58d593de69bdc6939354cb4f6c08a65841b8865fcb6df895f1717bb",
             "locator": {
               "end": 29,
@@ -899,12 +899,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "453ac8851a1f8d0c00049259553b1147d766bb18",
-            "content": "sha256:2bd0edc2a7e38f1b0fb92d1cb74094de6018bfc11f1757237321586eb4d6155b",
+            "blob": "5f9134bb37ae6f49ec9cace92e53ea603df1ed4e",
+            "content": "sha256:cffe7360e69f89f17a2b076ff46ea08f0ffe772e6133e1a5c63a400553b1d57f",
             "locator": {
-              "end": 439,
+              "end": 239,
               "kind": "line_range",
-              "start": 348
+              "start": 204
             },
             "path": "skills/l-01-agent-lifecycles/templates/curator-handoff-ingestion.md"
           },
@@ -953,8 +953,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "183e8a73ca46ecc71a12e0176a7bb318d7efb9f0",
-            "content": "sha256:3182d49bd3d50c08746c95fb54491524f638f7ff80a226b960d08b7008698db8",
+            "blob": "1015af0828108cc7c47332b76833502ad3399dbb",
+            "content": "sha256:03c79b4b8b5d60eca2b35dc689327c100a6881f7332d4ccca9e948fc46d9fafb",
             "locator": {
               "end": 27,
               "kind": "line_range",
@@ -984,7 +984,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "183e8a73ca46ecc71a12e0176a7bb318d7efb9f0",
+            "blob": "1015af0828108cc7c47332b76833502ad3399dbb",
             "content": "sha256:94c215efd27c4eb454dde4bb8a80c1f8f8b1c20d88d17ae46b5ef872fdf483cb",
             "locator": {
               "end": 30,
@@ -1083,16 +1083,16 @@
       ]
     },
     "6": {
-      "note": "The admission section of the ingestion reference.\n\nAnchor: `joint_guarantee`",
+      "note": "The admission section of the ingestion reference.",
       "targets": [
         {
           "anchor": {
-            "blob": "453ac8851a1f8d0c00049259553b1147d766bb18",
-            "content": "sha256:7798c7dfae844b7d0f02528f6ab8f0a0911c42ae3c8adc1e8c829c2f1e95acdc",
+            "blob": "5f9134bb37ae6f49ec9cace92e53ea603df1ed4e",
+            "content": "sha256:1d7111eda1cea9da7166b497dbaf676058cc11c728c73f899fc2cd11ad59850c",
             "locator": {
-              "end": 678,
+              "end": 324,
               "kind": "line_range",
-              "start": 637
+              "start": 306
             },
             "path": "skills/l-01-agent-lifecycles/templates/curator-handoff-ingestion.md"
           },
@@ -1242,12 +1242,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "a45fb69b397b5447dfca9d053c692caa0171c70f",
+            "blob": "f71d6acba5c9dc99a377d0a7f598ec1d2d3182b8",
             "content": "sha256:5a5c4f47f8364e929f773c384fae0cc2ce8bc3c390fd6fabf3568e5b71a52a22",
             "locator": {
-              "end": 452,
+              "end": 457,
               "kind": "line_range",
-              "start": 419
+              "start": 424
             },
             "path": "mcp/src/agents_remember/application/knowledge_writer/handoff.py"
           },
@@ -1255,12 +1255,12 @@
         },
         {
           "anchor": {
-            "blob": "868c6c6c157e1a9ea249766adb0cf5a917137fad",
+            "blob": "75d9d88f6d887f6eb321c31cadd4aba2fa68a554",
             "content": "sha256:9b6d1a212554071ee118e57d287c7882ca8befc04490eaa4ff1595d943c8cf46",
             "locator": {
-              "end": 142,
+              "end": 145,
               "kind": "line_range",
-              "start": 139
+              "start": 142
             },
             "path": "mcp/src/agents_remember/application/knowledge_writer/writer.py"
           },
@@ -1269,16 +1269,16 @@
       ]
     },
     "68": {
-      "note": "Families use records and external documents use card references; the `family` and `external_sources` entry keys are not read.\n\nAnchor: `external_sources`",
+      "note": "Families use records and external documents use card references; the `family` and `external_sources` entry keys are not read.",
       "targets": [
         {
           "anchor": {
-            "blob": "453ac8851a1f8d0c00049259553b1147d766bb18",
-            "content": "sha256:24c00e8fe28ebcf62a8baffea7584aac58cd0c7dbcb3c1cdd0b7e3224d408a02",
+            "blob": "5f9134bb37ae6f49ec9cace92e53ea603df1ed4e",
+            "content": "sha256:8e7f974629e4a36acd2f7bec6031fd7d08c9d5aff2b7e0f72f124b033f6a62a9",
             "locator": {
-              "end": 62,
+              "end": 94,
               "kind": "line_range",
-              "start": 42
+              "start": 90
             },
             "path": "skills/l-01-agent-lifecycles/templates/curator-handoff-ingestion.md"
           },
@@ -1287,16 +1287,16 @@
       ]
     },
     "69": {
-      "note": "History preserves governing changed rows and replacement covers.\n\nAnchor: `touched_invariant`",
+      "note": "History preserves governing changed rows and replacement covers.",
       "targets": [
         {
           "anchor": {
-            "blob": "453ac8851a1f8d0c00049259553b1147d766bb18",
-            "content": "sha256:0a3f323f7cb770078212ac474df2d2828e66659abda10e0fb075116fa5a0da46",
+            "blob": "5f9134bb37ae6f49ec9cace92e53ea603df1ed4e",
+            "content": "sha256:9cc644861b5420ffd81bac53d56e7179879b2b120b1b336e5121873602d1d92b",
             "locator": {
-              "end": 410,
+              "end": 229,
               "kind": "line_range",
-              "start": 379
+              "start": 222
             },
             "path": "skills/l-01-agent-lifecycles/templates/curator-handoff-ingestion.md"
           },
@@ -1394,7 +1394,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "183e8a73ca46ecc71a12e0176a7bb318d7efb9f0",
+            "blob": "1015af0828108cc7c47332b76833502ad3399dbb",
             "content": "sha256:94c215efd27c4eb454dde4bb8a80c1f8f8b1c20d88d17ae46b5ef872fdf483cb",
             "locator": {
               "end": 30,
@@ -1408,16 +1408,16 @@
       ]
     },
     "75": {
-      "note": "Normal source-bound onboarding, membership and record judgments.\n\nAnchor: `no_family`",
+      "note": "Normal source-bound onboarding, membership and record judgments.",
       "targets": [
         {
           "anchor": {
-            "blob": "453ac8851a1f8d0c00049259553b1147d766bb18",
-            "content": "sha256:ef76a9d1279864c96925c50acd98028437cbb8bbd4d264212947ca4322268220",
+            "blob": "5f9134bb37ae6f49ec9cace92e53ea603df1ed4e",
+            "content": "sha256:3d35aff6b273a9a3cb807443ec2295a50e131bdf9e055fe62f621f5effe4bc05",
             "locator": {
-              "end": 472,
+              "end": 251,
               "kind": "line_range",
-              "start": 440
+              "start": 240
             },
             "path": "skills/l-01-agent-lifecycles/templates/curator-handoff-ingestion.md"
           },
@@ -1496,16 +1496,16 @@
       ]
     },
     "8": {
-      "note": "The planned-row history form in the writer's input sections.\n\nAnchor: `planned_untouched`",
+      "note": "The planned-row history form in the writer's input sections.",
       "targets": [
         {
           "anchor": {
-            "blob": "453ac8851a1f8d0c00049259553b1147d766bb18",
-            "content": "sha256:ead1e0462c9108cb77c73982c0deb764c7eb0880c987848bc2ab20529a72a552",
+            "blob": "5f9134bb37ae6f49ec9cace92e53ea603df1ed4e",
+            "content": "sha256:24c2a32c17bb138ffee6f4fcdf948158bff50bf95c60eb03cc78e3ad89cbb5fe",
             "locator": {
-              "end": 487,
+              "end": 259,
               "kind": "line_range",
-              "start": 474
+              "start": 252
             },
             "path": "skills/l-01-agent-lifecycles/templates/curator-handoff-ingestion.md"
           },
@@ -1580,8 +1580,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "183e8a73ca46ecc71a12e0176a7bb318d7efb9f0",
-            "content": "sha256:d1b6c3c68f7c28e227ba18f493c7df6ba3b257efe1dac1ff79661d518b57d34c",
+            "blob": "1015af0828108cc7c47332b76833502ad3399dbb",
+            "content": "sha256:3ed81e102ba2b5fc03973819bd9e29e78ec208187a8bcc078045236584796b78",
             "locator": {
               "end": 26,
               "kind": "line_range",
@@ -1971,12 +1971,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "453ac8851a1f8d0c00049259553b1147d766bb18",
-            "content": "sha256:08eb8804119cb7b0eb76a794cab39733a5f12ae3b095cded8f0d6e53a1c82c6f",
+            "blob": "5f9134bb37ae6f49ec9cace92e53ea603df1ed4e",
+            "content": "sha256:ac146e6ef1a7afaa9fa43aa674d5336a3e059e166d7a85ef8faed4aeab1bd4ce",
             "locator": {
-              "end": 160,
+              "end": 128,
               "kind": "line_range",
-              "start": 155
+              "start": 128
             },
             "path": "skills/l-01-agent-lifecycles/templates/curator-handoff-ingestion.md"
           },

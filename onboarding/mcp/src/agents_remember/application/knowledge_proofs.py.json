@@ -52,22 +52,11 @@
       ]
     },
     "11": {
-      "note": "Migrated evidence is listed, then a curator pass writes the proof and the list empties.\n\nAnchor: `test_migrated_evidence_is_listed_then_turned_into_a_proof_by_a_curator_pass`",
+      "note": "Migrated evidence is listed, then a curator pass writes the proof and the list empties.",
       "targets": [
         {
           "anchor": {
-            "blob": "0256098f652dc34be5986d7dcab77243a655f959",
-            "content": "sha256:ebb05908d076c74907bac8a22bfb3c2902b74eb2329c114409ae4e9ab1aba461",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/tests/test_knowledge_proofs.py"
-          },
-          "kind": "test"
-        },
-        {
-          "anchor": {
-            "blob": "0256098f652dc34be5986d7dcab77243a655f959",
+            "blob": "2f6ce576c1ec5c2295ee4eed759ad68e29117468",
             "content": "sha256:2ad896c89f900e65c36f4115a348f0fc0bc68410ffa14b847ca9ace63663669d",
             "locator": {
               "kind": "symbol",
@@ -76,18 +65,32 @@
             "path": "mcp/tests/test_knowledge_proofs.py"
           },
           "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "2f6ce576c1ec5c2295ee4eed759ad68e29117468",
+            "content": "sha256:33e54c89f5a54fc7fc6e4ab60bd8fda46b05dda1497ea7d3d2c98afb3e2e2051",
+            "locator": {
+              "end": 312,
+              "kind": "line_range",
+              "start": 1
+            },
+            "path": "mcp/tests/test_knowledge_proofs.py"
+          },
+          "kind": "test"
         }
       ]
     },
     "12": {
-      "note": "The cache is reused, and an unreadable cache is reported, not raised.\n\nAnchor: `test_the_list_reuses_the_cached_index_and_reports_an_unreadable_one`",
+      "note": "The cache is reused, and an unreadable cache is reported, not raised.",
       "targets": [
         {
           "anchor": {
-            "blob": "0256098f652dc34be5986d7dcab77243a655f959",
-            "content": "sha256:ebb05908d076c74907bac8a22bfb3c2902b74eb2329c114409ae4e9ab1aba461",
+            "blob": "2f6ce576c1ec5c2295ee4eed759ad68e29117468",
+            "content": "sha256:012da4baaaa18bd21045b5c96a299bd30671cec5316b01266d174e59bf6558ea",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_the_list_reuses_the_cached_index_and_reports_an_unreadable_one"
             },
             "path": "mcp/tests/test_knowledge_proofs.py"
           },
@@ -95,11 +98,12 @@
         },
         {
           "anchor": {
-            "blob": "0256098f652dc34be5986d7dcab77243a655f959",
-            "content": "sha256:012da4baaaa18bd21045b5c96a299bd30671cec5316b01266d174e59bf6558ea",
+            "blob": "2f6ce576c1ec5c2295ee4eed759ad68e29117468",
+            "content": "sha256:33e54c89f5a54fc7fc6e4ab60bd8fda46b05dda1497ea7d3d2c98afb3e2e2051",
             "locator": {
-              "kind": "symbol",
-              "name": "test_the_list_reuses_the_cached_index_and_reports_an_unreadable_one"
+              "end": 312,
+              "kind": "line_range",
+              "start": 1
             },
             "path": "mcp/tests/test_knowledge_proofs.py"
           },

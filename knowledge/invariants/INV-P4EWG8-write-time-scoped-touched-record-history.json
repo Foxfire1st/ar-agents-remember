@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans history_check.py, predicates.py, and writer.py and is guarded by base-record history enforcement and unreadable-side skip-note tests."
+  },
+  "applicability": "Leaf write_knowledge runs with a memory base updating existing base decision or non-dependent facet records under _SCOPED_TOUCHED_PREFIXES (TOUCHED_RECORD_PREFIXES minus DPD, excluding weaknesses).",
+  "conditions": [
+    "Write-time pre-check single-sources touched_records.py and predicates.expected_record_disposition (changed, retired, or no_impact).",
+    "If the scoped memory side cannot be parsed, a visible skip note is surfaced on WriteReport.notes."
+  ],
+  "exclusions": [
+    "All dependent (DPD-*) records, newly created records, weakness records, crossing runs, wave runs, and runs without a memory base."
+  ],
+  "id": "INV-P4EWG8",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_l2_it3_authoring_fixes.py::test_fix3_updated_base_decision_and_facet_require_history_row_while_new_and_weakness_do_not"
+      ],
+      "path": "261204-CUR-L2-curator-handoff.json"
+    },
+    "handoffEntry": "L2-W6",
+    "leaf": "261204-CUR-L2",
+    "task": "261204-CUR"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Write-time scoped touched_record history pre-check must single-source touched_records.py (excluding weaknesses) and predicates.expected_record_disposition to refuse updated base decision or facet records missing history[] with the exact required disposition, while emitting a visible report note if the scoped memory side is unreadable.",
+  "supersedes": [],
+  "title": "Write-time touched_record pre-check enforces base decision/facet history rows",
+  "writer": {
+    "at": "2026-12-05T07:14:10+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261204-CUR-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "720983f6-9a09-4c8c-bc1c-e7c03ce88f7c",
+    "task": "261204-CUR"
+  }
+}

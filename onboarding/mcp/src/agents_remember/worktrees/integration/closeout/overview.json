@@ -124,10 +124,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "efc71960471afd1edde992b471219657394fc651",
-            "content": "sha256:7f260c827dab5899b5ee03ebb6cf44b796ee7b611919a8744ef7e3d73df77fcc",
+            "blob": "523c0255f3e58ef5b975f3fc1eec5313fee75525",
+            "content": "sha256:9b670f417125ebf7e9de6068132c3197ba18166219ce420b3ebd07d311087258",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "publication_input_statement"
             },
             "path": "mcp/src/agents_remember/models/lifecycles/curator_coherence.py"
           },

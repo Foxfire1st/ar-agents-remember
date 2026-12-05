@@ -10,7 +10,7 @@ Verifies bounded inline summaries and overflow short-form contracts across `cita
 
 ## Code Commentary
 
-Covers `citation_fix_answer` `judgmentByFile` (on `ok=True` and `ok=False`), `authoringSummary`, and `rewrittenSidecarsSample`; `knowledge_write` problem/violation grouping, strict `KnowledgeWriteResponse` validation, worst-case 8+8 combined groups, unclipped 220-char single-side refusals, `recordsSummary`/`evidenceSummary`, and `short_form` overflow; `knowledge_integrity_answer` refusing-first `byRule` enrichment and non-mutating message compaction; and `memory_quality_check` `blockingByRule`, gate/worklist inline summaries, defensive type guards, and `complete_tool_response` overflow `short_form` preservation of declared outcome fields within `TOOL_ANSWER_OVERFLOW_MAX_TOKENS`.
+Covers `citation_fix_answer` `judgmentByFile` (on `ok=True` and `ok=False`), `authoringSummary`, and `rewrittenSidecarsSample`; `knowledge_write` problem/violation grouping, strict `KnowledgeWriteResponse` validation, worst-case 8+8 combined groups, unclipped 220-char single-side refusals, `recordsSummary`/`evidenceSummary` (including `entryId`, `nextAction`, and `test_knowledge_write_mik_r110_worst_case_200_char_evidence_and_problems_fits_bound` proving 200-char test spellings stay within the token bound), and `short_form` overflow; `knowledge_integrity_answer` refusing-first `byRule` enrichment and non-mutating message compaction; and `memory_quality_check` `blockingByRule`, gate/worklist inline summaries, defensive type guards, and `complete_tool_response` overflow `short_form` preservation of declared outcome fields within `TOOL_ANSWER_OVERFLOW_MAX_TOKENS`.
 
 ## Relationships
 
@@ -19,6 +19,8 @@ Registered in `mcp/tests/test-evidence-lanes.toml` (`unit-regression`) and `mcp/
 ## Evidence
 
 - Verifies `citation_fix_answer` attaches bounded `judgmentByFile` on both `ok=True` and `ok=False`, omits it on clean runs, and stays within `bound_for("citation_fix")`. [1]
-- Verifies `knowledge_write` refusal grouping, strict `KnowledgeWriteResponse` validation, `See skill://` note retention, `recordsSummary`/`evidenceSummary`, and token-bound conformance. [2]
+
+- Verifies knowledge_write refusal grouping, strict KnowledgeWriteResponse validation, See skill:// note retention, recordsSummary/evidenceSummary, and token-bound conformance. [2]
+
 - Verifies `integrity_answer` sorts refusing rules ahead of report-only rules, attaches sample paths, compacts messages without mutating the lossless whole payload, and fits the token bound. [3]
 - Verifies `memory_quality_check` `blockingByRule`, gate/worklist summaries, and `complete_tool_response` overflow `short_form` preservation of declared outcome fields within `TOOL_ANSWER_OVERFLOW_MAX_TOKENS`. [4]

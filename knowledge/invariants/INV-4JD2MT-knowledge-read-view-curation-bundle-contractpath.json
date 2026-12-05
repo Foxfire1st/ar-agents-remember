@@ -10,10 +10,10 @@
   "conditions": [
     "Mounted curation_bundle dispatches before resolve_memory_root and derived-index selection (_select), refusing missing or non-leaf contractPath as invalid-input even without memoryRoot.",
     "Dirty code worktrees are captured into scratch storage via capture_worktree and read through Git alternates (object_inputs), dirty memory worktrees use directory_snapshot, unconverted bases and leaf onboarding trace pass cache_directory=None, and _leaf_completed passes PreloadedTraceFiles to worklist_onboarding without re-parsing K_B/K_C.",
-    "invariantCatalog and familyCatalog select candidate records first (falling back to base), include exact recordPath and additive canonical lifecycle 'status': record_status(record) or None (stripping legacy proposed/accepted words), keep curation-bundle.json 100% lossless at 64 KiB per hunk under ar-curation-bundle/v1, and preserve 1:1 linkedItems/unexplainedHunks alongside the separate zero-SQLite obligations projection (degrading obligations alone via degraded_obligations on failure).",
+    "invariantCatalog and familyCatalog select candidate records first (falling back to base), include exact recordPath and additive canonical lifecycle 'status': record_status(record) or None (stripping legacy proposed/accepted words), keep curation-bundle.json 100% lossless at 64 KiB per hunk under ar-curation-bundle/v1, and preserve 1:1 linkedItems/unexplainedHunks alongside the separate zero-SQLite obligations projection (degrading obligations alone via degraded_obligations on failure), emitting JSON-only compact standsOnTargets on touchedStaleDependents and non-stale changed_document dependent items plus unresolvableLinks using shared marks.py reason constants.",
     "Whole-bundle byte caps clamp only diffText strings (truncated=true, truncationReason='diff_text_clamped') without dropping worklist records; metadata overflow or unreadable comparison inputs emit state='incomplete' with explicit incomplete[].",
     "curation-bundle.md targets TARGET_SINGLE_READ_MD_BYTES = 45,000 formatted bytes (measured by formatted_read_bytes including NNN: prefixes, derived from the 46,080 B smallest supported read cap, configurable via target_bytes) by binary-searching normal hunk caps from DEFAULT_MAX_MD_HUNK_BYTES = 4096 down to MIN_ADAPTIVE_MD_HUNK_BYTES = 1200 (appending an oversized ## Summary budget notice when even the floor exceeds target_bytes) while holding whole-file anchors at DEFAULT_MAX_MD_WHOLE_FILE_HUNK_BYTES = 600.",
-    "curation-bundle.md caps verbose linked invariant prose (800 B statement / 600 B applicability/conditions/exclusions) and >400 B Catalog appendix family guarantees (240 B preview + callable knowledge_read(view='records', recordIds=['FAM-...']) pointer), removes raw 64-hex hunkSubject hash walls while preserving writer-actionable worklistItemId and covered rowSubject, deduplicates fences across linked/cluster/remaining sections by hunkSubject and canonical unified-context BlockKey, and renders bounded ## Obligations tables (25-row caps, grouped numeric [refs ...] bullets).",
+    "curation-bundle.md caps verbose linked invariant prose (800 B statement / 600 B applicability/conditions/exclusions) and >400 B Catalog appendix family guarantees (240 B preview + callable knowledge_read(view='records', recordIds=['FAM-...']) pointer), removes raw 64-hex hunkSubject hash walls while preserving writer-actionable worklistItemId and covered rowSubject, deduplicates fences across linked/cluster/remaining sections by hunkSubject and canonical unified-context BlockKey, and renders bounded ## Obligations tables (25-row caps, grouped numeric [refs ...] bullets), omitting standsOnTargets from Markdown while rendering bounded Unresolvable at C prompts.",
     "view.py::_answer includes obligationsSummary, formattedBytes, and estimatedReads in the bounded MCP inline answer, and write_report_pair publishes <stem>-<16hex>.json/.md with upfront combined-budget admission and atomic rollback cleanup."
   ],
   "exclusions": [
@@ -31,20 +31,20 @@
     "leaf": "261130-FEA-L4",
     "task": "261130-FEA"
   },
-  "revision": 3,
+  "revision": 4,
   "schema": "ar-invariant/v1",
-  "statement": "knowledge_read(view='curation_bundle', contractPath=...) and CLI knowledge-worklist --bundle-dir share one read-only builder that runs the leaf worklist once (with leaf completion parity and preloaded trace-side reuse), projects lossless JSON with normalized candidate-first invariantCatalog/familyCatalog (with exact recordPath and canonical lifecycle status), 1:1 linkedItems/unexplainedHunks, and a separate zero-SQLite obligations projection (all 10 non-core worklist kinds, R198.1 stale sidecar reference anchors, DFR-* deferrals, and B..C-touched stale DPD-* dependents), renders a deterministic self-contained lossy Markdown reading companion targeting 45,000 formatted bytes (including NNN: line-number prefixes) via adaptive diff clamping (4096 B normal down to 1200 B floor with oversized Summary notice; 600 B whole-file cap), pointer-preserving prose and >400 B family guarantee caps (240 B preview + callable FAM- pointer), cross-section unified-block deduplication, and hash-wall removal while retaining writer-actionable IDs, reports obligationsSummary/formattedBytes/estimatedReads inline, publishes a content-addressed pair via write_report_pair, and writes zero bytes to .git/objects, worktrees, knowledge-worklist.json, or runtime cache.",
+  "statement": "knowledge_read(view='curation_bundle', contractPath=...) and CLI knowledge-worklist --bundle-dir share one read-only builder that runs the leaf worklist once (with leaf completion parity and preloaded trace-side reuse), projects lossless JSON with normalized candidate-first invariantCatalog/familyCatalog (with exact recordPath and canonical lifecycle status), 1:1 linkedItems/unexplainedHunks, and a separate zero-SQLite obligations projection (all 10 non-core worklist kinds, R198.1 stale sidecar reference anchors, DFR-* deferrals, and B..C-touched stale DPD-* dependents with JSON-only compact standsOnTargets and unresolvableLinks across all four unresolvable moved-link outcomes), renders a deterministic self-contained lossy Markdown reading companion targeting 45,000 formatted bytes (including NNN: line-number prefixes) via adaptive diff clamping (4096 B normal down to 1200 B floor with oversized Summary notice; 600 B whole-file cap), pointer-preserving prose and >400 B family guarantee caps (240 B preview + callable FAM- pointer), bounded unresolvable-link prompts without emitting standsOnTargets, cross-section unified-block deduplication, and hash-wall removal while retaining writer-actionable IDs, reports obligationsSummary/formattedBytes/estimatedReads inline, publishes a content-addressed pair via write_report_pair, and writes zero bytes to .git/objects, worktrees, knowledge-worklist.json, or runtime cache.",
   "supersedes": [],
   "title": "curation_bundle emits deterministic read-only ar-curation-bundle/v1 pairs",
   "writer": {
-    "at": "2026-12-04T14:38:07+01:00",
+    "at": "2026-12-05T06:46:48+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261204-CUR-L1",
+    "leaf": "261204-CUR-L2",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "12041356-0003-4000-8000-261204000003",
+    "seat": "720983f6-9a09-4c8c-bc1c-e7c03ce88f7c",
     "task": "261204-CUR"
   }
 }

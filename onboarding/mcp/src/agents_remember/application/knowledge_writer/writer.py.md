@@ -9,7 +9,7 @@
 **`write_knowledge(WriteRequest) -> WriteReport`: the curator writer's one operation.** It reads the hand-off document (`handoff.read_handoff`), loads the memory tree
 (`MemoryState.load`), captures the code candidate tree C (`CodeSnapshot.capture`), applies the document
 (`Authoring.run`), carries every `carried` entry forward at C (`carry_entries`), checks every row of the owner's history file (`owner_history_problems`), renders each
-touched document canonically and validates its model (`_render`), rebuilds the layout marker's dependent lookup, then runs the knowledge validator
+touched document canonically and validates its model (`_render`), runs the scoped fail-fast base-record history pre-check (`touched_record_history_problems`, folding its refusals into `problems` and appending any unreadable-side skip notes onto `WriteReport.notes`), rebuilds the layout marker's dependent lookup, then runs the knowledge validator
 (`validate_tree`) over the **whole resulting tree**, with the state's validation bases: the memory worktree's `HEAD`, or
 its conversion when `HEAD` is unconverted and the candidate is converted, and during a merge the incoming parent `MERGE_HEAD` converted the same way. Only then does it write, and only in a committing run.
 
@@ -43,8 +43,8 @@ A committing leaf forwards its admitted owner to file publication. When records 
   worklist (`read_leaf_worklist`) and a lazy `LeafQuestions` port (`application/knowledge_write_route.py`).
 - An unconverted memory tree is refused by name (`UNCONVERTED`, placed at `LAYOUT_MARKER_PATH`) before C is
   captured.
-- Problems from reading, authoring, the history check and rendering are all collected; any of them refuses
-  the operation before validation runs.
+- Problems from reading, authoring, the history check, rendering, and `touched_record_history_problems` are all collected; any of them refuses
+  the operation before validation runs, while any unreadable-side skip notes from `touched_record_history_problems` are appended to `WriteReport.notes`.
 - **Carry-forward.** After authoring and before the history check, every operation
   calls `carry.carry_entries(state, snapshot, owner)`: each `realizes` or `proves` entry whose file's blob
   moved at C while its anchored content is identical is re-recorded at C (`blob`, and a line range's lines),
@@ -143,6 +143,7 @@ The operation and its stages.
 
 
 - The carry-forward call and its report field. [29]
+
 - The carry itself. [8]
 
 
@@ -190,11 +191,6 @@ No cross-repo boundary is crossed by this file.
 The current converted writer checks persisted leaf worklist shape and authored item applicability, admits only resolvable newly changed task links when the root is supplied, and refuses a physically stored derived superseded decision. All knowledge-file publication remains after whole-tree validation. Task question publication is a separate durable effect, reported honestly on later refusal; file rollback is verified rather than presumed. These are source observations of the candidate, not self-use of its repaired writer or an executed fault-injection grade.
 
 
-- Worklist and changed-link admission precede validation and file publication. [37]
-
-
-
-
 - File publication reports actual restoration and already-published question recovery. [24]
 
 
@@ -224,7 +220,7 @@ The current converted writer checks persisted leaf worklist shape and authored i
 
 
 
-- Worklist and changed-link admission precede validation and file publication. [37]
+- The writer checks leaf worklist shape and resulting item applicability and refuses new or changed unresolved endpoints when the root is supplied. Those checks precede validation and file publication. [37]
 
 - The committing writer supplies the admitted owner to file publication. A leaf mutation that changes a record or onboarding bytes participates in the tracked brief ignore preparation. [47]
 
@@ -247,4 +243,4 @@ The current converted writer checks persisted leaf worklist shape and authored i
 - The authoring operation assigns an unknown stamp with a reason when no caller was resolved. [46]
 
 
-- `write_knowledge` projects persisted `reached_family` member facts via `reached_family_facts(request.worklist)` into `Authoring.reached_family_members`. [48]
+- write_knowledge projects persisted reached_family member facts via reached_family_facts(request.worklist) into Authoring.reached_family_members. [48]

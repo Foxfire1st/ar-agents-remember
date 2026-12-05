@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "ceb7522bd6fc0d82fd14dd7a603e3fd782707f36",
-        "content": "sha256:90315b3159f78f118136bd247d97897bb70f9b537e548f34876964fa185ae5a4",
+        "blob": "cdc74094b60631a81f5b65aa8e185831a3d6e315",
+        "content": "sha256:e601242265ed8646e42afc8e88559401e54f17cd8e26a42fc7bfd03e8f750424",
         "locator": {
           "kind": "file"
         }
@@ -20,8 +20,8 @@
     },
     {
       "anchor": {
-        "blob": "ceb7522bd6fc0d82fd14dd7a603e3fd782707f36",
-        "content": "sha256:0d5dafbb9b214c202750e04767225c6b49a55f4d5f693690a460aeb1e57f1bc0",
+        "blob": "cdc74094b60631a81f5b65aa8e185831a3d6e315",
+        "content": "sha256:ce910a70b047d5d9b170fad2ac1736508e3dc24ca3887481067ed895e537c233",
         "locator": {
           "kind": "symbol",
           "name": "record_row_open"
@@ -38,7 +38,25 @@
     },
     {
       "anchor": {
-        "blob": "ceb7522bd6fc0d82fd14dd7a603e3fd782707f36",
+        "blob": "cdc74094b60631a81f5b65aa8e185831a3d6e315",
+        "content": "sha256:c83ad0d08024bfeb31f22d5f8031807a94d267aec7c483ff3147ac2b7d754fef",
+        "locator": {
+          "kind": "symbol",
+          "name": "expected_record_disposition"
+        }
+      },
+      "id": "RLZ-CWEYC2",
+      "invariant": "INV-P4EWG8",
+      "origin": {
+        "handoffEntry": "L2-W6",
+        "leaf": "261204-CUR-L2"
+      },
+      "rationale": "Single-sources the exact required history disposition (changed, retired, or no_impact) shared by the memory quality gate and write-time history pre-check.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "cdc74094b60631a81f5b65aa8e185831a3d6e315",
         "content": "sha256:67532ca80eb06aeadd30e19a0d3dbbb44521b4d18dd257413b5c720368f97ecc",
         "locator": {
           "kind": "symbol",
@@ -56,7 +74,7 @@
     },
     {
       "anchor": {
-        "blob": "ceb7522bd6fc0d82fd14dd7a603e3fd782707f36",
+        "blob": "cdc74094b60631a81f5b65aa8e185831a3d6e315",
         "content": "sha256:67532ca80eb06aeadd30e19a0d3dbbb44521b4d18dd257413b5c720368f97ecc",
         "locator": {
           "kind": "symbol",
@@ -74,7 +92,7 @@
     },
     {
       "anchor": {
-        "blob": "ceb7522bd6fc0d82fd14dd7a603e3fd782707f36",
+        "blob": "cdc74094b60631a81f5b65aa8e185831a3d6e315",
         "content": "sha256:67532ca80eb06aeadd30e19a0d3dbbb44521b4d18dd257413b5c720368f97ecc",
         "locator": {
           "kind": "symbol",
@@ -92,7 +110,7 @@
     },
     {
       "anchor": {
-        "blob": "ceb7522bd6fc0d82fd14dd7a603e3fd782707f36",
+        "blob": "cdc74094b60631a81f5b65aa8e185831a3d6e315",
         "content": "sha256:645ad28dfc832dc12cd15d0f35a54af64ba73722273c56e8dc794990b6841cdb",
         "locator": {
           "kind": "symbol",
@@ -110,7 +128,7 @@
     },
     {
       "anchor": {
-        "blob": "ceb7522bd6fc0d82fd14dd7a603e3fd782707f36",
+        "blob": "cdc74094b60631a81f5b65aa8e185831a3d6e315",
         "content": "sha256:645ad28dfc832dc12cd15d0f35a54af64ba73722273c56e8dc794990b6841cdb",
         "locator": {
           "kind": "symbol",
@@ -133,12 +151,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ceb7522bd6fc0d82fd14dd7a603e3fd782707f36",
+            "blob": "cdc74094b60631a81f5b65aa8e185831a3d6e315",
             "content": "sha256:40c678f955ad5c1762658f12b4a669e7c4b2268f0ab0278136fe2864f4470fef",
             "locator": {
-              "end": 509,
+              "end": 510,
               "kind": "line_range",
-              "start": 423
+              "start": 424
             }
           },
           "kind": "code"
@@ -150,12 +168,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ceb7522bd6fc0d82fd14dd7a603e3fd782707f36",
+            "blob": "cdc74094b60631a81f5b65aa8e185831a3d6e315",
             "content": "sha256:63cdb302ff58c308d452322726f4e250fc8d5c27053e8585ddafcc930179f72a",
             "locator": {
-              "end": 531,
+              "end": 532,
               "kind": "line_range",
-              "start": 512
+              "start": 513
             }
           },
           "kind": "code"
@@ -167,12 +185,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ceb7522bd6fc0d82fd14dd7a603e3fd782707f36",
+            "blob": "cdc74094b60631a81f5b65aa8e185831a3d6e315",
             "content": "sha256:f92d78b5a6c3861cf3c1fec3f5863d0e7787b5da3378336713ef4a7890779920",
             "locator": {
-              "end": 553,
+              "end": 554,
               "kind": "line_range",
-              "start": 485
+              "start": 486
             }
           },
           "kind": "code"
@@ -184,12 +202,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ceb7522bd6fc0d82fd14dd7a603e3fd782707f36",
+            "blob": "cdc74094b60631a81f5b65aa8e185831a3d6e315",
             "content": "sha256:7c8613cc24e3b7e07aab8dc401fb937a57a2cffcf49b98c988c07310eb1be5cd",
             "locator": {
-              "end": 291,
+              "end": 292,
               "kind": "line_range",
-              "start": 263
+              "start": 264
             }
           },
           "kind": "code"
@@ -201,12 +219,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ceb7522bd6fc0d82fd14dd7a603e3fd782707f36",
+            "blob": "cdc74094b60631a81f5b65aa8e185831a3d6e315",
             "content": "sha256:c5717a8cc4c259cd4843ea995f5c26a3949b37995eda8137115985c6e624bb2a",
             "locator": {
-              "end": 626,
+              "end": 630,
               "kind": "line_range",
-              "start": 617
+              "start": 621
             }
           },
           "kind": "code"
@@ -218,12 +236,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ceb7522bd6fc0d82fd14dd7a603e3fd782707f36",
+            "blob": "cdc74094b60631a81f5b65aa8e185831a3d6e315",
             "content": "sha256:33306da2f8fbf8003c6a1b43b029cb098d81fba07a5e7cb92b3824a2bfd032a1",
             "locator": {
-              "end": 641,
+              "end": 645,
               "kind": "line_range",
-              "start": 629
+              "start": 633
             }
           },
           "kind": "code"
@@ -235,7 +253,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ceb7522bd6fc0d82fd14dd7a603e3fd782707f36",
+            "blob": "cdc74094b60631a81f5b65aa8e185831a3d6e315",
             "content": "sha256:ec086bd75bb8f2b5ad6108109f020c48937a76a137bf1ab8e87f254ea1f08dba",
             "locator": {
               "kind": "symbol",
@@ -251,7 +269,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ceb7522bd6fc0d82fd14dd7a603e3fd782707f36",
+            "blob": "cdc74094b60631a81f5b65aa8e185831a3d6e315",
             "content": "sha256:d9b18723f02dcc20979cb57bbd6e95ef7088676b8dc8103427288f671b3fc747",
             "locator": {
               "kind": "symbol",

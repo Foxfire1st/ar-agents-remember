@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "7e4d5f2ab56addb7d5706d7f0d7d51bd701358cf",
-        "content": "sha256:6d46ad15ac776593ed428840117fda401172672ec98fd1cc6dd4ed715bb68e7f",
+        "blob": "cae272c1a777ea531e91667371a9226b5145229c",
+        "content": "sha256:9665c96f9a76692b4ba8d4f5995a0201f38620445d76db8e3b444bdd76313c81",
         "locator": {
           "kind": "symbol",
           "name": "REPOSITORY_TEST_INPUT_CONSUMERS"
@@ -16,13 +16,31 @@
         "handoffEntry": "DEP-R25@v1 item 1/4",
         "leaf": "261125-DEP-L26"
       },
-      "rationale": "This table is the one place a repository-declared consumer set is stated, and its certification-profile value is now the source-observed set of 196 tests.",
+      "rationale": "This table is the one place a repository-declared consumer set is stated, and its certification-profile value matches the source-observed set (198 tests after adding mcp/tests/test_l2_it2_coherence.py).",
       "role": "primary-authority"
     },
     {
       "anchor": {
-        "blob": "dd378fb0c44e8f1686fec69573abcf7d95783a14",
-        "content": "sha256:f0a172ef74f4abababf541900029aa0eb8744ef24d1d38195f25a65ff293238c",
+        "blob": "cae272c1a777ea531e91667371a9226b5145229c",
+        "content": "sha256:9665c96f9a76692b4ba8d4f5995a0201f38620445d76db8e3b444bdd76313c81",
+        "locator": {
+          "kind": "symbol",
+          "name": "REPOSITORY_TEST_INPUT_CONSUMERS"
+        }
+      },
+      "id": "RLZ-JBJ4SQ",
+      "invariant": "INV-CNQYHW",
+      "origin": {
+        "handoffEntry": "L2-W8",
+        "leaf": "261204-CUR-L2"
+      },
+      "rationale": "Registers mcp/tests/test_l2_it2_coherence.py as an explicit CERTIFICATION_PROFILE_PATH consumer per INV-FRMTDQ.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "cae272c1a777ea531e91667371a9226b5145229c",
+        "content": "sha256:9665c96f9a76692b4ba8d4f5995a0201f38620445d76db8e3b444bdd76313c81",
         "locator": {
           "kind": "symbol",
           "name": "REPOSITORY_TEST_INPUT_CONSUMERS"
@@ -44,7 +62,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7e4d5f2ab56addb7d5706d7f0d7d51bd701358cf",
+            "blob": "cae272c1a777ea531e91667371a9226b5145229c",
             "content": "sha256:09c4ee4362647b98e1faa647e0adb1f25f18f7cc5edde728b02cc856a3607716",
             "locator": {
               "kind": "symbol",
@@ -60,7 +78,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7e4d5f2ab56addb7d5706d7f0d7d51bd701358cf",
+            "blob": "cae272c1a777ea531e91667371a9226b5145229c",
             "content": "sha256:4980187d983779be294e87db53a9dd3d4f2ce6459a32b2d9b541b7b52912740e",
             "locator": {
               "kind": "symbol",
@@ -76,12 +94,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7e4d5f2ab56addb7d5706d7f0d7d51bd701358cf",
+            "blob": "cae272c1a777ea531e91667371a9226b5145229c",
             "content": "sha256:8e4896bb264f5ef916243664350414fcfbb7b1c1d6071458a78e49b7e45fc4d4",
             "locator": {
-              "end": 443,
+              "end": 444,
               "kind": "line_range",
-              "start": 440
+              "start": 441
             }
           },
           "kind": "code"
@@ -93,7 +111,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7e4d5f2ab56addb7d5706d7f0d7d51bd701358cf",
+            "blob": "cae272c1a777ea531e91667371a9226b5145229c",
             "content": "sha256:20fad3c44b7d355b4ca354acac3801d7580599e9c82c345e9678a0fa1431ab94",
             "locator": {
               "kind": "symbol",
@@ -109,8 +127,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7e4d5f2ab56addb7d5706d7f0d7d51bd701358cf",
-            "content": "sha256:6d46ad15ac776593ed428840117fda401172672ec98fd1cc6dd4ed715bb68e7f",
+            "blob": "cae272c1a777ea531e91667371a9226b5145229c",
+            "content": "sha256:9665c96f9a76692b4ba8d4f5995a0201f38620445d76db8e3b444bdd76313c81",
             "locator": {
               "kind": "symbol",
               "name": "REPOSITORY_TEST_INPUT_CONSUMERS"

@@ -23,6 +23,7 @@ checks the document's own shape and collects every problem, so one refusal names
   becomes: `scope`, `admission` and `title` author a new invariant from the verbatim `statement`.
   The title is a one-line name of up to 80 characters. The invariant's `status` may be supplied to retire it. `invariant_id` updates a stored invariant and the title is optional on that update;
   `supersedes` takes `INV-…` IDs or entry IDs;
+  `keep` lists allowlisted base fields on existing `invariant_id` updates (parsed alongside full or partial `scope` and `statement` by `record_keep.read_entry_keep_and_scope` into `EntryRequest.keep` and `EntryRequest.scope_updates`);
   `proofs: [{test, facet}]` records curator-confirmed proofs; every `target` becomes a realization entry.
   `replace_evidence` is an optional boolean curator input, defaulting to false; malformed types
   add a named problem, and only the literal boolean true enables the request flag. Reading the flag
@@ -34,9 +35,9 @@ checks the document's own shape and collects every problem, so one refusal names
   refuses a ruling that no `records[]` item names in `entry` ("attach it to a record, or keep it
   task-local") and refuses `proofs` on it (architect ruling F2): nothing of an entry is ever dropped
   silently.
-- **Records** are `{key, kind, entry?, id?, slug?, fields, remove?}`; `kind` is one of the twelve record kinds of
+- **Records** are `{key, kind, entry?, id?, slug?, fields, keep?, remove?}`; `kind` is one of the twelve record kinds of
   `RECORD_PREFIXES`; the writer owns `id`, `schema`, `origin`, `revision` and `writer` (`WRITER_OWNED_FIELDS`)
-  and refuses them in `fields`. A new record needs a `slug`. A new invariant in `records` also needs a valid `fields.title`. `remove` is an optional boolean: it says the stored
+  and refuses them in `fields`. `_record` delegates `keep` and scope checks to `_check_record_fields` (`record_keep.read_record_keep_and_scope` and `stands_on_patch.stands_on_patch_problems`), carrying `keep` on `RecordRequest`. A new record needs a `slug`. A new invariant in `records` also needs a valid `fields.title`. `remove` is an optional boolean: it says the stored
   record leaves the tree, and the reader carries it to `RecordRequest.remove` without deciding whether that
   kind may go. Only a dependent record whose document the task deleted is removed here; a weakness is closed
   and every older kind is retired (MIK-R124 rule 5).
@@ -57,7 +58,8 @@ checks the document's own shape and collects every problem, so one refusal names
 - Python evidence names a test in the two MIK-R28 forms read by `tests_named_in`: a test ID
   `path::name` (`path::Class::method` is the symbol `Class.method`, `TEST_ID`), or a path plus symbol,
   the pytest selection `path -k name` (`_SELECTED_TEST`). A test module named with neither becomes a
-  `TestFileMention`, which the writer reports `unresolvable`. `EntryRequest.cited_tests` delegates to
+  `TestFileMention`, which the writer reports `unresolvable` unless `entry.proofs` already wrote at
+  least one case proof in that file (reconciled by `case_proof.cited_test`). `EntryRequest.cited_tests` delegates to
   `tests_named_in` for the report. Evidence also recognizes JavaScript/TypeScript
   `.test`/`.spec` paths followed by `::` and a JSON-double-quoted case title; the title is decoded,
   and invalid JSON matches are skipped. Non-Python titles keep their dots in `TestReference.spelling`.
@@ -289,7 +291,7 @@ Finding: The entry reader validates replace_evidence as a boolean before constru
 
 Anchor:
 
-Source: mcp/src/agents_remember/application/knowledge_writer/handoff.py:585-619
+Source: mcp/src/agents_remember/application/knowledge_writer/handoff.py:590-624
 
 
 
@@ -323,7 +325,7 @@ Source: mcp/src/agents_remember/application/knowledge_writer/handoff.py
 - Read the three sections, collecting every problem. [12]
 - The entry reader validates replace_evidence as a boolean before constructing the request, and only literal true sets its flag.
 
-- An entry and its curator keys; a ruling authors no invariant; the tests its evidence cites come from `tests_named_in`. [10]
+- An entry and its curator keys; a ruling authors no invariant; the tests its evidence cites come from tests_named_in. [10]
 
 - The two test forms and the bare test module, read in order and once each. [11]
 

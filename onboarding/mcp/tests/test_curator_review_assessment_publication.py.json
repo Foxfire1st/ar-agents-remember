@@ -8,12 +8,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
+            "blob": "505f613e0b0dc844a991abee4ca96fcdf8f64423",
             "content": "sha256:313ed0aea69f94d6889c191e0ef012ae79630aae743f75e7373d0b3122379659",
             "locator": {
-              "end": 751,
+              "end": 753,
               "kind": "line_range",
-              "start": 751
+              "start": 753
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -21,12 +21,12 @@
         },
         {
           "anchor": {
-            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
+            "blob": "505f613e0b0dc844a991abee4ca96fcdf8f64423",
             "content": "sha256:aabc5c086debafa2c1702a7567f12a34758356ba64e6e6ebcbedbfb78a2604b2",
             "locator": {
-              "end": 784,
+              "end": 786,
               "kind": "line_range",
-              "start": 784
+              "start": 786
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -39,12 +39,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
+            "blob": "505f613e0b0dc844a991abee4ca96fcdf8f64423",
             "content": "sha256:313ed0aea69f94d6889c191e0ef012ae79630aae743f75e7373d0b3122379659",
             "locator": {
-              "end": 751,
+              "end": 753,
               "kind": "line_range",
-              "start": 751
+              "start": 753
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -52,12 +52,12 @@
         },
         {
           "anchor": {
-            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
+            "blob": "505f613e0b0dc844a991abee4ca96fcdf8f64423",
             "content": "sha256:aabc5c086debafa2c1702a7567f12a34758356ba64e6e6ebcbedbfb78a2604b2",
             "locator": {
-              "end": 784,
+              "end": 786,
               "kind": "line_range",
-              "start": 784
+              "start": 786
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },
@@ -70,7 +70,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fa6129979a8e82276b5e6b9cb20a7f9ea4a48cba",
+            "blob": "3571d01b5bf85090467f77f217b2e87b5ece6289",
             "content": "sha256:a55a599b1c92a8e4c1ec967be5a2291299e44c18285855b7c3cc6bf5b984a9b9",
             "locator": {
               "kind": "symbol",
@@ -82,7 +82,7 @@
         },
         {
           "anchor": {
-            "blob": "fa6129979a8e82276b5e6b9cb20a7f9ea4a48cba",
+            "blob": "3571d01b5bf85090467f77f217b2e87b5ece6289",
             "content": "sha256:421f477ff7368bb7bb4f0fb49df1bc279818f14e55fcc06d36e177f27bdc0bd3",
             "locator": {
               "kind": "symbol",
@@ -106,7 +106,7 @@
         },
         {
           "anchor": {
-            "blob": "efc71960471afd1edde992b471219657394fc651",
+            "blob": "523c0255f3e58ef5b975f3fc1eec5313fee75525",
             "content": "sha256:69e80138b15eb74f18f6ed0414b87c54e0bd0699a0a2aa083ca272fa6a7849dd",
             "locator": {
               "end": 306,
@@ -173,15 +173,16 @@
       ]
     },
     "6": {
-      "note": "The record's `assessments` collection that the publish action accepts holds each assessment identity once, a rule kept separate from judgment-to-candidate coverage.\n\nAnchor: `CuratorCoherenceRecord._assessments_are_uniquely_identified`; `CuratorCoherenceRecord._judgments_cover_candidates_exactly`",
+      "note": "The record's assessments collection that the publish action accepts holds each assessment identity once, a rule kept separate from judgment-to-candidate coverage.",
       "targets": [
         {
           "anchor": {
-            "blob": "efc71960471afd1edde992b471219657394fc651",
-            "content": "sha256:d88ff6cfa7d8e4c8df6b7a72e9b6c9ba1856f3e0e86a26998308eb295bc08447",
+            "blob": "523c0255f3e58ef5b975f3fc1eec5313fee75525",
+            "content": "sha256:b5057e889eca88c3dbd9c59c938d6fbf88274ffcf70b97acb923c4db9990b9a4",
             "locator": {
-              "kind": "symbol",
-              "name": "CuratorCoherenceRequest"
+              "end": 612,
+              "kind": "line_range",
+              "start": 504
             },
             "path": "mcp/src/agents_remember/models/lifecycles/curator_coherence.py"
           },
@@ -189,7 +190,7 @@
         },
         {
           "anchor": {
-            "blob": "efc71960471afd1edde992b471219657394fc651",
+            "blob": "523c0255f3e58ef5b975f3fc1eec5313fee75525",
             "content": "sha256:d4074a2ac1c283b300c0607a91d34da832675ad68ee43ffe7272117814d6b99d",
             "locator": {
               "end": 322,
@@ -202,7 +203,7 @@
         },
         {
           "anchor": {
-            "blob": "efc71960471afd1edde992b471219657394fc651",
+            "blob": "523c0255f3e58ef5b975f3fc1eec5313fee75525",
             "content": "sha256:69e80138b15eb74f18f6ed0414b87c54e0bd0699a0a2aa083ca272fa6a7849dd",
             "locator": {
               "end": 306,
@@ -220,7 +221,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "blob": "02c39f0da59247d710e534ae2c7aaae70596c473",
             "content": "sha256:aabc5c086debafa2c1702a7567f12a34758356ba64e6e6ebcbedbfb78a2604b2",
             "locator": {
               "end": 254,
@@ -233,12 +234,12 @@
         },
         {
           "anchor": {
-            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "blob": "02c39f0da59247d710e534ae2c7aaae70596c473",
             "content": "sha256:10222c726850775c8f75bd3f68ece30f43b7d64e5d73211cecaefe6a5eeeb9ed",
             "locator": {
-              "end": 1297,
+              "end": 1300,
               "kind": "line_range",
-              "start": 1297
+              "start": 1300
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },

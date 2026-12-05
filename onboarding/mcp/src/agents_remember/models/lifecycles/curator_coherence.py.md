@@ -35,11 +35,11 @@ refuses by **naming** the member it is refusing on rather than by naming a categ
 refusal names the publication-only field it received.
 
 A `status` or `validate` answer for a leaf whose closeout completed reports `state="closed-out"` with
-the closeout's `codeCommit` and `memoryContentCommit`; the response declares both as optional
-hex commit fields.
+the closeout's `codeCommit` and `memoryContentCommit` (omitting `closeoutReady`); the response declares both as optional
+hex commit fields alongside `preparedBindingDigest: Digest | None` and `closeoutReady: bool | None`. `@model_validator` `_closeout_ready_requires_live_validation` forbids `closeoutReady=True` unless `ok` is true and `state in ("valid", "current")`.
 
 **The refusal is the whole diagnosis, because pydantic reports a model-level validator with
-`loc: ()`.** `_action_has_one_input_shape` requires **nine** non-null fields
+`loc: ()`.** `EXPECTED_PREPARED_BINDING_DIGEST_MEMBER` (`expected_prepared_binding_digest`) is kept outside the nine `PUBLICATION_MEMBERS` so callers omitting it preserve the exact nine-member refusal contract; when `expected_prepared_binding_digest` is supplied, `_required_publish_members` requires only `semantic_requirement_revision`, `delivery_attempt`, and `caller` (resolving the six `PREPARED_EXPECTED_MEMBERS` from the prepared artifact), while `_publication_inputs_supplied` refuses it on read actions and `publication_input_statement` names the shorthand. `_action_has_one_input_shape` enforces those required non-null fields
 for `publish`. Each entry is a `(request-field name, value)` pair, and the `publish`
 refusal appends `missing: <every absent field by request name>`; the sibling branch states
 `supplied: <what it received>` instead. The JSON schema
@@ -103,7 +103,7 @@ The lifecycle schema has no external authority.
 - **The refusal that names every missing publication member by request field name, in declaration order, and calls out a missing delivery identity.** [5]
 - **The sibling refusal that names the publication-only field a read action received.** [6]
 
-- **The statement of the complete publication input set, read from the declaration at call time.** [7]
+- The statement of the complete publication input set, read from the declaration at call time. [7]
 
 
 
@@ -211,5 +211,7 @@ closeout route).
 
 - The quality attestation validates exact candidate count and uniqueness. [1]
 - Immutable record validation enforces exact candidate-to-judgment coverage. [2]
-- **Which publication fields a request supplied, `judgments` included, and the validator that refuses on it.** [8]
+
+- Which publication fields a request supplied, judgments and expected_prepared_binding_digest included, and the validator that refuses on it. [8]
+
 - The R03 dependency vocabulary used by this record type. [9]

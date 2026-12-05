@@ -10,7 +10,7 @@ Verifies on-demand in-memory leaf worklist resolution for `knowledge_write` and 
 
 ## Code Commentary
 
-Proves absent, stale, and tampered worklists recompute in memory without mutating disk; current worklists reuse with zero `leaf_worklist` calls; dry-runs skip `index_before_write` while writes never call `persist_worklist`; strict `TEST_ID` rejects `Class.method` with explicit `<path>::<Class>::<method>` guidance; `planned_effects` and requirement manifest approvals invalidate stale worklists; non-`K_B` errors fail closed while `K_B`-only fallback requires `_matches_without_memory_base`; and Stage-1 stale-`K_C` checks skip `CodeSnapshot.capture` while `parse_tree(..., preparsed_models=...)` matches fresh parsing including canonical-format errors.
+Proves absent, stale, and tampered worklists recompute in memory without mutating disk; current worklists reuse with zero `leaf_worklist` calls; dry-runs skip `index_before_write` while writes never call `persist_worklist`; `test_parse_refused_commit_skips_worklist_and_index_and_validate_refusal_skips_questions` proves fail-fast parse refusals skip `resolve_leaf_worklist` and `index_before_write` and validation refusals publish zero questions; strict `TEST_ID` rejects `Class.method` with explicit `<path>::<Class>::<method>` guidance; `planned_effects` and requirement manifest approvals invalidate stale worklists; non-`K_B` errors fail closed while `K_B`-only fallback requires `_matches_without_memory_base`; and Stage-1 stale-`K_C` checks skip `CodeSnapshot.capture` while `parse_tree(..., preparsed_models=...)` matches fresh parsing including canonical-format errors.
 
 ## Relationships
 

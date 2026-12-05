@@ -35,6 +35,11 @@ than inside the editor.
   under its own reference, and a range proof lands only under the titles it pairs with. The first
   outcome recorded for a title stands, so a case proved twice is one result rather than the last
   writer's.
+- **`CLASS_TEST_DETAIL`**, **`_python_class_names`**, and **`cited_test(code, entry, test, proven) -> CitedTest | None`**
+  centralize test-evidence classification: `cited_test` suppresses a bare `TestFileMention` (returning `None`)
+  only when `proven` already wrote a proof in that file (otherwise reporting `unresolvable`), reports
+  `proof_written` when paired, and reports `needs_facet` with `CLASS_TEST_DETAIL` (`"names a class, not a test method"`)
+  and `<path>::<Class>::<method>` guidance when a Python reference resolves to a `ClassDef` rather than a test method.
 
 ### Conventions
 

@@ -338,18 +338,31 @@
       ]
     },
     "8": {
-      "note": "Converted target parsing collects the pure guard's named problems and the writer refuses the whole handoff before its physical write step. Anchor: `_targets` `write_knowledge`",
+      "note": "Converted target parsing collects the pure guard's named problems and the writer refuses the whole handoff before its physical write step.",
       "targets": [
         {
           "anchor": {
-            "blob": "a45fb69b397b5447dfca9d053c692caa0171c70f",
-            "content": "sha256:d22cf1354f7a35dc2648d127471af848efd91258b78d0a19b3f9f40db6fe21a0",
+            "blob": "f71d6acba5c9dc99a377d0a7f598ec1d2d3182b8",
+            "content": "sha256:5a5c4f47f8364e929f773c384fae0cc2ce8bc3c390fd6fabf3568e5b71a52a22",
             "locator": {
-              "end": 890,
+              "end": 457,
               "kind": "line_range",
-              "start": 1
+              "start": 424
             },
             "path": "mcp/src/agents_remember/application/knowledge_writer/handoff.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "75d9d88f6d887f6eb321c31cadd4aba2fa68a554",
+            "content": "sha256:46ab101810a44f89e90d826ddc908a99237b1472db3e4385b0a6d88653ca19f8",
+            "locator": {
+              "end": 262,
+              "kind": "line_range",
+              "start": 142
+            },
+            "path": "mcp/src/agents_remember/application/knowledge_writer/writer.py"
           },
           "kind": "code"
         }

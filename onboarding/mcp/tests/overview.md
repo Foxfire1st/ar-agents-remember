@@ -9,7 +9,7 @@
 
 Reference-anchor coverage is split among census classification and captured-input/artifact tests, shared-rule/readiness and pair-route tests, actual publication-owner tests, note-only revision tests, the separate baseline refusal/repaired-adoption case, and `test_fast_reference_anchor_validation.py` ([card](test_fast_reference_anchor_validation.py.md)), which covers LF-only `blob_lines` parity, `sys_tags()` memoization reactivity, per-call `observations_of`/`check_references`/`fix_references` call-count bounds, same-blob wrong-content refusal, and repeated-call independence. Existing conversion, link, trace and report-only suites expect anchor debt beside their original findings. Fixture code readers supply the pinned bytes named by fixture anchors. Lane and lifecycle catalogs select and own this evidence; declarations establish no test execution.
 
-Seven unit-regression curation and validation overhaul modules — `test_knowledge_curation_bundle_adaptive.py`, `test_knowledge_curation_bundle_compact.py`, `test_knowledge_curation_bundle_obligations.py`, `test_leaf_worklist_on_demand.py`, `test_mqc_route_a_parity.py`, `test_tool_inline_summaries.py`, and `test_validator_single_parse_parity.py` — cover adaptive 45,000 B formatted-byte Markdown targeting, compact hash-wall-free bundle rendering, zero-SQLite bundle obligations projection, on-demand in-memory leaf worklist resolution with fail-closed `K_B`-only fallback, MQC Route A `CallParsePool` verdict parity, grouped inline tool-answer summaries (`knowledge_write`, `memory_quality_check`, `citation_fix`, `knowledge_integrity_check`), and single-parse `ValidationArtifacts` parity; they are declared in `unit-regression` and `evidence-lifecycle.toml` (source declarations, not execution).
+Seven unit-regression curation and validation overhaul modules — `test_knowledge_curation_bundle_adaptive.py`, `test_knowledge_curation_bundle_compact.py`, `test_knowledge_curation_bundle_obligations.py`, `test_leaf_worklist_on_demand.py`, `test_mqc_route_a_parity.py`, `test_tool_inline_summaries.py`, and `test_validator_single_parse_parity.py` — cover adaptive 45,000 B formatted-byte Markdown targeting, compact hash-wall-free bundle rendering, zero-SQLite bundle obligations projection, on-demand in-memory leaf worklist resolution with fail-closed `K_B`-only fallback, MQC Route A `CallParsePool` verdict parity, grouped inline tool-answer summaries (`knowledge_write`, `memory_quality_check`, `citation_fix`, `knowledge_integrity_check`), and single-parse `ValidationArtifacts` parity; three additional single-seat curation speed modules — `test_l2_it2_writer_shorthand.py` (`unit-regression`), `test_l2_it3_authoring_fixes.py` (`unit-regression`), and `test_l2_it2_coherence.py` (`integration`) — cover explicit additive `keep`, two-step idempotent `stands_on_patch`, malformed-patch crash guards, `unresolvableLinks` and `file.blob` cascade suppression, write-time `touched_record` history pre-checks, and live `curator_coherence` `closeoutReady` plus `preparedBindingDigest` verification; they are declared in `test-evidence-lanes.toml` and `evidence-lifecycle.toml` (source declarations, not execution).
 
 `mcp/tests/` holds the package's Python behavioral tests, shared fixture and support modules, recordings and data, pytest composition, and two governed evidence catalogs. Its purpose is to preserve distinct user operations, consequential failures and regressions with the smallest maintainable protection. Module cards describe individual assertion sets; this overview explains composition, responsibility and authority across the route.
 
@@ -977,7 +977,7 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 - The positive control binds the declaration to the request model's own field order. [1631]
 
 
-- The prepare text is asserted from the real `_prepare` path. [1632]
+- The prepare text is asserted from the real _prepare path. [1632]
 
 - The sibling refusal names the supplied member for each read action. [1633]
 - The multi-field refusal names every supplied field in model order, `judgments` included. [1634]
@@ -1270,10 +1270,10 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 - `test_global_state_isolation.py` runs every loaded reset row, the seat's handed-over children (with exact non-blocking child waits) and the serving way included. [1926]
 
 
-- `mcp/tests/test_family_row_writer_gate_alignment.py` exercises BUG-R57@v1 writer-gate family-row alignment (empty-family `examined` admission and departed-member base-revision fallback) and is registered in `unit-regression` and the lifecycle catalog's four consumer rows. [1901]
+- mcp/tests/test_family_row_writer_gate_alignment.py exercises BUG-R57@v1 writer-gate family-row alignment (empty-family examined admission and departed-member base-revision fallback) and is registered in unit-regression and the lifecycle catalog's four consumer rows. [1901]
 
 
-- The current lifecycle catalog declares test_knowledge_leaf_read.py as an exact consumer of mcp/tests/_user_settings_guard.py, mcp/tests/anchor_fixture_models.py, mcp/tests/fixtures/repository_profiles/node/package-lock.json, mcp/tests/knowledge_index_test_support.py, mcp/tests/knowledge_rows_test_support.py. These current declarations establish no test execution or acceptance. The `anchor_fixture_models.py` artifact row declares `test_knowledge_leaf_read.py` as an exact consumer. The `fixtures/repository_profiles/node/package-lock.json` artifact row declares `test_knowledge_leaf_read.py` as an exact consumer. The `knowledge_index_test_support.py` artifact row declares `test_knowledge_leaf_read.py` as an exact consumer. The `knowledge_rows_test_support.py` artifact row declares `test_knowledge_leaf_read.py` as an exact consumer. [1902]
+- The current lifecycle catalog declares test_knowledge_leaf_read.py as an exact consumer of _user_settings_guard.py, anchor_fixture_models.py, fixtures/repository_profiles/node/package-lock.json, knowledge_index_test_support.py, and knowledge_rows_test_support.py. [1902]
 
 
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. The lane catalog selects each module in exactly one of its seven lane identities. These source declarations establish no execution or passing result. [1903]
@@ -1285,25 +1285,25 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. The lane catalog selects each module in exactly one of its seven lane identities. These source declarations establish no execution or passing result. [1905]
 
 
-- The evidence registry has twelve exact-consumer rows that name `mcp/tests/test_terminal_blocker_reasons.py`. [1906]
+- The evidence registry has twelve exact-consumer rows that name mcp/tests/test_terminal_blocker_reasons.py. [1906]
 
 
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. The lane catalog selects each module in exactly one of its seven lane identities. These source declarations establish no execution or passing result. [1907]
 
 
-- The current lifecycle catalog declares test_landing_report.py as an exact consumer of mcp/tests/_user_settings_guard.py, mcp/tests/curator_coherence_test_support.py, mcp/tests/fixtures/repository_profiles/node/package-lock.json, mcp/tests/landing_report_test_support.py. These are source declarations, not invocation, code delivery or acceptance evidence. The `curator_coherence_test_support.py` artifact row declares `test_landing_report.py` as an exact consumer. The `fixtures/repository_profiles/node/package-lock.json` artifact row declares `test_landing_report.py` as an exact consumer. The `landing_report_test_support.py` artifact row declares `test_landing_report.py` as an exact consumer. [1909]
+- The current lifecycle catalog declares test_landing_report.py as an exact consumer of _user_settings_guard.py, curator_coherence_test_support.py, fixtures/repository_profiles/node/package-lock.json, and landing_report_test_support.py. [1909]
 
 
-- The after-discovery test source uses two fresh autoStart=true processes to assert one joint outside-scratch sweep and dashboard-supervision start across the event-loop scheduling and no-list first-call paths. The launchers and reconciliation seam are recorders. These declarations establish no new invocation or passing result. [1910]
+- The after-discovery test source uses two fresh autoStart=true processes to assert one joint outside-scratch sweep and dashboard-supervision start across the event-loop scheduling and no-list first-call paths. [1910]
 
 
-- `mcp/tests/test_githooks_l29_repairs.py` and `mcp/tests/test_sync_commit_check.py` are selected in `unit-regression` and declared as exact consumers in the evidence lifecycle catalog. [1911]
+- mcp/tests/test_githooks_l29_repairs.py and mcp/tests/test_sync_commit_check.py are selected in unit-regression and declared as exact consumers in the evidence lifecycle catalog. [1911]
 
 
-- `mcp/tests/test_master_end_document_staleness.py` exercises BUG-R56@v1 master-end document staleness across real repositories and is registered in `unit-regression` and the lifecycle catalog's settings-guard and Node-lockfile consumer rows. [1912]
+- mcp/tests/test_master_end_document_staleness.py exercises BUG-R56@v1 master-end document staleness across real repositories and is registered in unit-regression and the lifecycle catalog's settings-guard and Node-lockfile consumer rows. [1912]
 
 
-- The current unit-regression lane selects test_knowledge_leaf_read.py. The current lifecycle catalog declares test_knowledge_leaf_read.py as an exact consumer of mcp/tests/_user_settings_guard.py, mcp/tests/anchor_fixture_models.py, mcp/tests/fixtures/repository_profiles/node/package-lock.json, mcp/tests/knowledge_index_test_support.py, mcp/tests/knowledge_rows_test_support.py. These current declarations establish no test execution or acceptance. The `anchor_fixture_models.py` artifact row declares `test_knowledge_leaf_read.py` as an exact consumer. The `fixtures/repository_profiles/node/package-lock.json` artifact row declares `test_knowledge_leaf_read.py` as an exact consumer. The `knowledge_index_test_support.py` artifact row declares `test_knowledge_leaf_read.py` as an exact consumer. The `knowledge_rows_test_support.py` artifact row declares `test_knowledge_leaf_read.py` as an exact consumer. [1921]
+- The current unit-regression lane selects test_knowledge_leaf_read.py and the lifecycle catalog declares it as an exact consumer of _user_settings_guard.py, anchor_fixture_models.py, fixtures/repository_profiles/node/package-lock.json, knowledge_index_test_support.py, and knowledge_rows_test_support.py. [1921]
 
 
-- `mcp/tests/test_provider_limit_suppression.py` exercises BUG-R60@v1 window-scoped provider-limit suppression and is registered in `unit-regression` and the lifecycle catalog's three consumer rows. [1922]
+- mcp/tests/test_provider_limit_suppression.py exercises BUG-R60@v1 window-scoped provider-limit suppression and is registered in unit-regression and the lifecycle catalog's three consumer rows. [1922]

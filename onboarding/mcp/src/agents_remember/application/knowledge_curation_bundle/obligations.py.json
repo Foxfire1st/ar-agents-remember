@@ -3,7 +3,43 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "e5f67c23e353ae80171a012b7d92687a22612b14",
+        "blob": "ab35852195852e65d24310f80b6f85cd42f2887d",
+        "content": "sha256:3fb033e4be3a95c380831965a8cf852d5ef26bb8317b156af3e1bf028b408234",
+        "locator": {
+          "kind": "symbol",
+          "name": "_is_unresolvable_moved_link"
+        }
+      },
+      "id": "RLZ-29HCQ0",
+      "invariant": "INV-Y5YGKD",
+      "origin": {
+        "handoffEntry": "L2-W5",
+        "leaf": "261204-CUR-L2"
+      },
+      "rationale": "Classifies moved dependent links across all four unresolvable outcomes using shared reason constants from marks.py.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "ab35852195852e65d24310f80b6f85cd42f2887d",
+        "content": "sha256:248f34902c549e19b75a2ca42eade73b8c5553c147d82fe06b6730e342bedd12",
+        "locator": {
+          "kind": "symbol",
+          "name": "_stands_on_targets"
+        }
+      },
+      "id": "RLZ-2VC8GC",
+      "invariant": "INV-Y5YGKD",
+      "origin": {
+        "handoffEntry": "L2-W5",
+        "leaf": "261204-CUR-L2"
+      },
+      "rationale": "Emits compact standsOnTargets descriptors in curation-bundle.json only so Curators can construct stands_on_patch without inflating Markdown.",
+      "role": "propagation-persistence"
+    },
+    {
+      "anchor": {
+        "blob": "ab35852195852e65d24310f80b6f85cd42f2887d",
         "content": "sha256:cdd8da8355bd7ca5ae27d66f44fdebc2860d81c8d0a40ceebd929c93bbdf5c5c",
         "locator": {
           "kind": "symbol",
@@ -21,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "e5f67c23e353ae80171a012b7d92687a22612b14",
+        "blob": "ab35852195852e65d24310f80b6f85cd42f2887d",
         "content": "sha256:e23a368f9c05ebb5a3930bedfefde018f3ca94124590e4989ae6fc214fb4b35d",
         "locator": {
           "kind": "symbol",
@@ -39,7 +75,7 @@
     },
     {
       "anchor": {
-        "blob": "e5f67c23e353ae80171a012b7d92687a22612b14",
+        "blob": "ab35852195852e65d24310f80b6f85cd42f2887d",
         "content": "sha256:bcb16370c170cba68cdcef0e22212c2d59841ce987eed2b26aeb13d51c773558",
         "locator": {
           "kind": "symbol",
@@ -62,7 +98,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e5f67c23e353ae80171a012b7d92687a22612b14",
+            "blob": "ab35852195852e65d24310f80b6f85cd42f2887d",
             "content": "sha256:cdd8da8355bd7ca5ae27d66f44fdebc2860d81c8d0a40ceebd929c93bbdf5c5c",
             "locator": {
               "kind": "symbol",
@@ -74,12 +110,12 @@
       ]
     },
     "2": {
-      "note": "`_non_core_worklist_items` projects every worklist item outside `CORE_PROJECTED_KINDS` with exact candidate-first `recordPath` and public `knowledge_write` action cues.",
+      "note": "_non_core_worklist_items projects every worklist item outside CORE_PROJECTED_KINDS with exact candidate-first recordPath and public knowledge_write action cues.",
       "targets": [
         {
           "anchor": {
-            "blob": "e5f67c23e353ae80171a012b7d92687a22612b14",
-            "content": "sha256:852ecb1b76f9080e4480fffa095d588dc6bea2d3bf2758a6ab3d114c2c4fd838",
+            "blob": "ab35852195852e65d24310f80b6f85cd42f2887d",
+            "content": "sha256:076503f1d38ff37dbc13768500b70aeef6700f2ab2ff46e8741853adefb1a967",
             "locator": {
               "kind": "symbol",
               "name": "_non_core_worklist_items"
@@ -94,7 +130,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e5f67c23e353ae80171a012b7d92687a22612b14",
+            "blob": "ab35852195852e65d24310f80b6f85cd42f2887d",
             "content": "sha256:bf057b63df3a826b801ab70c1f690de639553e44d8e9d386ffa678dd7b561eac",
             "locator": {
               "kind": "symbol",
@@ -110,7 +146,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e5f67c23e353ae80171a012b7d92687a22612b14",
+            "blob": "ab35852195852e65d24310f80b6f85cd42f2887d",
             "content": "sha256:59b27181a02d2037c0aedde347d4c988f04197cfc7373bc57b1f16b1c531e145",
             "locator": {
               "kind": "symbol",

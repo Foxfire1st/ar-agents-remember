@@ -422,11 +422,19 @@
     "file:mcp/src/agents_remember/application/knowledge_writer/reconsideration.py": [
       "knowledge/dependents/DPD-3P9XTZ-roadmap-md.json"
     ],
+    "file:mcp/src/agents_remember/application/knowledge_writer/record_keep.py": [
+      "knowledge/dependents/DPD-TXRND9-docs-reference-knowledge-system-md.json",
+      "knowledge/dependents/DPD-X6G7K3-leaf-memory-tools-scope.json"
+    ],
     "file:mcp/src/agents_remember/application/knowledge_writer/repoint.py": [
       "knowledge/dependents/DPD-TXRND9-docs-reference-knowledge-system-md.json"
     ],
     "file:mcp/src/agents_remember/application/knowledge_writer/report.py": [
       "knowledge/dependents/DPD-TXRND9-docs-reference-knowledge-system-md.json"
+    ],
+    "file:mcp/src/agents_remember/application/knowledge_writer/stands_on_patch.py": [
+      "knowledge/dependents/DPD-TXRND9-docs-reference-knowledge-system-md.json",
+      "knowledge/dependents/DPD-X6G7K3-leaf-memory-tools-scope.json"
     ],
     "file:mcp/src/agents_remember/application/knowledge_writer/weakness_authoring.py": [
       "knowledge/dependents/DPD-TXRND9-docs-reference-knowledge-system-md.json",
@@ -1908,6 +1916,11 @@
       "knowledge/dependents/DPD-GRXQW5-docs-reference-drift-c02-md.json",
       "knowledge/dependents/DPD-NGC2F6-mcp-src-agents_remember-package_data-runtime-docs-tool-details-md.json",
       "knowledge/dependents/DPD-TXRND9-docs-reference-knowledge-system-md.json"
+    ],
+    "file:mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence_prepared.py": [
+      "knowledge/dependents/DPD-10YCT2-docs-tool-details-md.json",
+      "knowledge/dependents/DPD-NGC2F6-mcp-src-agents_remember-package_data-runtime-docs-tool-details-md.json",
+      "knowledge/dependents/DPD-X6G7K3-leaf-memory-tools-scope.json"
     ],
     "file:mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence_publication.py": [
       "knowledge/dependents/DPD-10YCT2-docs-tool-details-md.json",

@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "e67958b20daedd710517f65fbc05b7fd73927f9b",
-        "content": "sha256:90697ae8cc134437ffa87e2c250d3054797675cebf67b6b1d6d6b0c0a0eefd7c",
+        "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
+        "content": "sha256:35ff3e3d5b94e10c0b04db7893f3f4239235faa3f4cfd304554e94d2f2f28156",
         "locator": {
           "kind": "symbol",
           "name": "leaf_write_report"
@@ -21,12 +21,12 @@
     },
     {
       "anchor": {
-        "blob": "e67958b20daedd710517f65fbc05b7fd73927f9b",
+        "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
         "content": "sha256:b4991ae5adb1ab25b1739551b453e6efcd9c1d410e5472b4a18fdf68b3c667d1",
         "locator": {
-          "end": 576,
+          "end": 599,
           "kind": "line_range",
-          "start": 549
+          "start": 572
         }
       },
       "id": "RLZ-696Y32",
@@ -40,7 +40,25 @@
     },
     {
       "anchor": {
-        "blob": "e67958b20daedd710517f65fbc05b7fd73927f9b",
+        "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
+        "content": "sha256:67eba40bb61c49dcb832aa309a240936983044aaabe75961c256134f623ff0f7",
+        "locator": {
+          "kind": "symbol",
+          "name": "_handoff_refusal"
+        }
+      },
+      "id": "RLZ-6MG6M2",
+      "invariant": "INV-EFJK6E",
+      "origin": {
+        "handoffEntry": "L2-W1",
+        "leaf": "261204-CUR-L2"
+      },
+      "rationale": "Builds the fast-fail refusal answer from handoff parse problems before any worklist or index work begins.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
         "content": "sha256:4d7d5d6899c727c333834e06537101c53d062c95287760df1f0db2de48725f97",
         "locator": {
           "kind": "symbol",
@@ -58,7 +76,7 @@
     },
     {
       "anchor": {
-        "blob": "e67958b20daedd710517f65fbc05b7fd73927f9b",
+        "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
         "content": "sha256:2105ef345d9479c31408dee38a5ba1f1a03b627d81fdd3e6e7e8a00228bd4682",
         "locator": {
           "kind": "symbol",
@@ -76,7 +94,25 @@
     },
     {
       "anchor": {
-        "blob": "e67958b20daedd710517f65fbc05b7fd73927f9b",
+        "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
+        "content": "sha256:35ff3e3d5b94e10c0b04db7893f3f4239235faa3f4cfd304554e94d2f2f28156",
+        "locator": {
+          "kind": "symbol",
+          "name": "leaf_write_report"
+        }
+      },
+      "id": "RLZ-DNVJFX",
+      "invariant": "INV-EFJK6E",
+      "origin": {
+        "handoffEntry": "L2-W1",
+        "leaf": "261204-CUR-L2"
+      },
+      "rationale": "Orders handoff parsing and _handoff_refusal ahead of resolve_leaf_worklist and index_before_write while keeping indexing in the route.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
         "content": "sha256:8acaf257337c68f74fb264fa9559d059455226ff859e264478413f15bb186012",
         "locator": {
           "kind": "symbol",
@@ -94,7 +130,7 @@
     },
     {
       "anchor": {
-        "blob": "e67958b20daedd710517f65fbc05b7fd73927f9b",
+        "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
         "content": "sha256:ee024c46e11dd69a99ae879a6178508692907da75e6bea6bc285903adf52d5b2",
         "locator": {
           "kind": "symbol",
@@ -112,8 +148,8 @@
     },
     {
       "anchor": {
-        "blob": "e67958b20daedd710517f65fbc05b7fd73927f9b",
-        "content": "sha256:90697ae8cc134437ffa87e2c250d3054797675cebf67b6b1d6d6b0c0a0eefd7c",
+        "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
+        "content": "sha256:35ff3e3d5b94e10c0b04db7893f3f4239235faa3f4cfd304554e94d2f2f28156",
         "locator": {
           "kind": "symbol",
           "name": "leaf_write_report"
@@ -130,7 +166,7 @@
     },
     {
       "anchor": {
-        "blob": "e67958b20daedd710517f65fbc05b7fd73927f9b",
+        "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
         "content": "sha256:f2d33b0a8d65e2b5cb81516998f3280a3eb04dfa627971261b56bd36633d0f8f",
         "locator": {
           "kind": "symbol",
@@ -148,7 +184,7 @@
     },
     {
       "anchor": {
-        "blob": "e67958b20daedd710517f65fbc05b7fd73927f9b",
+        "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
         "content": "sha256:4d7d5d6899c727c333834e06537101c53d062c95287760df1f0db2de48725f97",
         "locator": {
           "kind": "symbol",
@@ -166,7 +202,7 @@
     },
     {
       "anchor": {
-        "blob": "e67958b20daedd710517f65fbc05b7fd73927f9b",
+        "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
         "content": "sha256:4234caf7484658b3225c5d354f90e422ab19ed7444d7a911122c100f5ef5b114",
         "locator": {
           "kind": "symbol",
@@ -189,7 +225,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e67958b20daedd710517f65fbc05b7fd73927f9b",
+            "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
             "content": "sha256:2105ef345d9479c31408dee38a5ba1f1a03b627d81fdd3e6e7e8a00228bd4682",
             "locator": {
               "kind": "symbol",
@@ -205,7 +241,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e67958b20daedd710517f65fbc05b7fd73927f9b",
+            "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
             "content": "sha256:8acaf257337c68f74fb264fa9559d059455226ff859e264478413f15bb186012",
             "locator": {
               "kind": "symbol",
@@ -221,7 +257,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e67958b20daedd710517f65fbc05b7fd73927f9b",
+            "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
             "content": "sha256:4d7d5d6899c727c333834e06537101c53d062c95287760df1f0db2de48725f97",
             "locator": {
               "kind": "symbol",
@@ -237,7 +273,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e67958b20daedd710517f65fbc05b7fd73927f9b",
+            "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
             "content": "sha256:b4991ae5adb1ab25b1739551b453e6efcd9c1d410e5472b4a18fdf68b3c667d1",
             "locator": {
               "kind": "symbol",
@@ -253,7 +289,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e67958b20daedd710517f65fbc05b7fd73927f9b",
+            "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
             "content": "sha256:527288166ed1c5020d1ad088f369897f85d2525d2bb51e1d1b7e09d7e703ab81",
             "locator": {
               "kind": "symbol",
@@ -269,7 +305,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e67958b20daedd710517f65fbc05b7fd73927f9b",
+            "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
             "content": "sha256:ae24b893172283fbc98e8fd3f76b9c9387a5d6f7c85b71a7f8cf3aa8e6ba3389",
             "locator": {
               "kind": "symbol",
@@ -285,8 +321,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e67958b20daedd710517f65fbc05b7fd73927f9b",
-            "content": "sha256:90697ae8cc134437ffa87e2c250d3054797675cebf67b6b1d6d6b0c0a0eefd7c",
+            "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
+            "content": "sha256:35ff3e3d5b94e10c0b04db7893f3f4239235faa3f4cfd304554e94d2f2f28156",
             "locator": {
               "kind": "symbol",
               "name": "leaf_write_report"

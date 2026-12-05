@@ -45,12 +45,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
+            "blob": "02c39f0da59247d710e534ae2c7aaae70596c473",
             "content": "sha256:651ff1013c1fb2debd85ab7cc5f8e6bff10b6a8f5ed67276caaff243ee16aaf3",
             "locator": {
-              "end": 4522,
+              "end": 4533,
               "kind": "line_range",
-              "start": 4506
+              "start": 4517
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },

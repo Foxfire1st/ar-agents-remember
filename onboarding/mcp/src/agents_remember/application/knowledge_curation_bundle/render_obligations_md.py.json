@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "f33141e2239597f54cdab862099715b93fdd9d95",
+        "blob": "42926382c3f74f809c2c622d880ba326c666c1a6",
         "content": "sha256:51c7aefb6f5cc237369e884e9abd54d026bba2c599c522780c0695121ca25b26",
         "locator": {
           "kind": "symbol",
@@ -18,6 +18,24 @@
       },
       "rationale": "Renders bounded ## Obligations subsections (25-row caps, inline worklistItemId/recordPath, grouped numeric [refs ...] bullets).",
       "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "42926382c3f74f809c2c622d880ba326c666c1a6",
+        "content": "sha256:b0f503cd1a7547d887b92a3a1bdb14dd269783cdbd8da470d1f6595518eb46bf",
+        "locator": {
+          "kind": "symbol",
+          "name": "_unresolvable_links_line"
+        }
+      },
+      "id": "RLZ-KMSE08",
+      "invariant": "INV-Y5YGKD",
+      "origin": {
+        "handoffEntry": "L2-W5",
+        "leaf": "261204-CUR-L2"
+      },
+      "rationale": "Renders bounded unresolvable-link prompts in curation-bundle.md within the 45 KB Markdown cap.",
+      "role": "presentation"
     }
   ],
   "references": {
@@ -26,7 +44,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f33141e2239597f54cdab862099715b93fdd9d95",
+            "blob": "42926382c3f74f809c2c622d880ba326c666c1a6",
             "content": "sha256:51c7aefb6f5cc237369e884e9abd54d026bba2c599c522780c0695121ca25b26",
             "locator": {
               "kind": "symbol",
@@ -42,7 +60,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f33141e2239597f54cdab862099715b93fdd9d95",
+            "blob": "42926382c3f74f809c2c622d880ba326c666c1a6",
             "content": "sha256:afd1d875596716c89f846ff9716e16abd1460867759e99998f05f3ccc0ed84dd",
             "locator": {
               "kind": "symbol",
@@ -58,7 +76,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "f33141e2239597f54cdab862099715b93fdd9d95",
+            "blob": "42926382c3f74f809c2c622d880ba326c666c1a6",
             "content": "sha256:fd23420915b1c29efe8ed1f765d2805c8385ccb9cde413d172a24c7daebb439e",
             "locator": {
               "kind": "symbol",
@@ -70,12 +88,12 @@
       ]
     },
     "4": {
-      "note": "`_deferrals_section` and `_dependents_section` bound blocking deferrals and touched stale dependents at 25 rows while keeping warnings and unrelated stale dependents count-only.",
+      "note": "_deferrals_section and _dependents_section bound blocking deferrals and touched stale dependents at 25 rows while keeping warnings and unrelated stale dependents count-only.",
       "targets": [
         {
           "anchor": {
-            "blob": "f33141e2239597f54cdab862099715b93fdd9d95",
-            "content": "sha256:cba17892a9498ab54f93d21c0166a596b6753faae580f0db864fc75d425f4da5",
+            "blob": "42926382c3f74f809c2c622d880ba326c666c1a6",
+            "content": "sha256:296b1e4c4f40f6b9d32cbfb83f6860b7bac13f314b2a40d81af9edbf994e87a1",
             "locator": {
               "kind": "symbol",
               "name": "_dependents_section"

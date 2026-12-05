@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "c27ebe074b794ab3899515045c38faa7ff5e3931",
-    "commit": "95bc4d0b3fba51b0896a45520f86e286228fc3df",
+    "codeTree": "38983d51251fd07d4cc5dc2afc2113309fe515a8",
+    "commit": "0545a566e28f1cf201c891b936a2e725f857b813",
     "role": "curator",
-    "statement": "Confirmed docs/tool-details.md at candidate tree c27ebe074b79: the curator_coherence section (L289-292) accurately documents the inline publish schema cue matching models/lifecycles/curator_coherence.py:473-478, and all other sections hold. Re-deferred DFR-5T4V7K onto candidate blob 85d8b83e with line numbers shifted +2 (retire_child L457-482, role_start_set L501-503; deferred passage unedited, owner and condition unchanged).",
-    "task": "261204-CUR-L1",
+    "statement": "Confirmed docs/tool-details.md at candidate tree 38983d51251f: ## curator_coherence (L286-333) accurately documents preparedBindingDigest, expected_prepared_binding_digest fail-closed candidate verification, and closeoutReady: true on live valid/current responses, and all other sections hold. Re-deferred DFR-WP01CR onto candidate blob 3e6aaf00 with line numbers shifted +20 (retire_child L477-502, role_start_set L521-523; deferred passage unedited, owner and condition unchanged).",
+    "task": "261204-CUR-L2",
     "uncommitted": true
   },
   "deferrals": [
@@ -12,13 +12,13 @@
       "condition": {
         "file": "docs/tool-details.md"
       },
-      "createdAt": "2026-12-04T13:38:09.753483Z",
-      "createdByLeaf": "261204-CUR-L1",
-      "fileBlob": "85d8b83e36d2aba7048366396e8ed106b5f2c93e",
-      "id": "DFR-WP01CR",
+      "createdAt": "2026-12-05T05:46:51.555540Z",
+      "createdByLeaf": "261204-CUR-L2",
+      "fileBlob": "3e6aaf0094ebdadffa29d701dde6c45f78ad7565",
+      "id": "DFR-BHC1KK",
       "owner": "261112-BUG",
-      "passage": "docs/tool-details.md role_start_set (lines 501-503: 'each exists on the host') and retire_child (lines 457-482: omits host-free retirement of uncreated deferred held seats)",
-      "reason": "261204-CUR-L1 updates docs/tool-details.md only for the curator_coherence inline schema cue (lines 289-292) and leaves the deferred role_start_set/retire_child passage unedited, so DFR-5T4V7K is re-deferred onto the candidate blob with line numbers updated +2 (501-503 and 457-482), condition and owner unchanged."
+      "passage": "docs/tool-details.md role_start_set (lines 521-523: 'each exists on the host') and retire_child (lines 477-502: omits host-free retirement of uncreated deferred held seats)",
+      "reason": "261204-CUR-L2 updates docs/tool-details.md only in ## curator_coherence (lines 286-333 for preparedBindingDigest, expected_prepared_binding_digest, and closeoutReady: true) and leaves the deferred role_start_set/retire_child passage unedited, so DFR-WP01CR is re-deferred onto candidate blob 3e6aaf00 with line numbers updated +20 (521-523 and 477-502), condition and owner unchanged."
     }
   ],
   "document": "docs/tool-details.md",
@@ -31,7 +31,7 @@
     "leaf": "260928-MIK-L188",
     "task": "260928-MIK"
   },
-  "revision": 29,
+  "revision": 30,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -162,7 +162,7 @@
       "path": "mcp/src/agents_remember/kernel/primitives/runtime_config.py"
     },
     {
-      "blob": "fa6129979a8e82276b5e6b9cb20a7f9ea4a48cba",
+      "blob": "3571d01b5bf85090467f77f217b2e87b5ece6289",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence_publication.py"
     },
@@ -207,7 +207,7 @@
       "path": "mcp/src/agents_remember/application/memory_quality/runs.py"
     },
     {
-      "blob": "efc71960471afd1edde992b471219657394fc651",
+      "blob": "523c0255f3e58ef5b975f3fc1eec5313fee75525",
       "kind": "file",
       "path": "mcp/src/agents_remember/models/lifecycles/curator_coherence.py"
     },
@@ -391,17 +391,22 @@
         "path": "mcp/src/agents_remember/mcp/tools/core.py"
       },
       "kind": "anchor"
+    },
+    {
+      "blob": "dd5f6a24b362d23cde1a41d10bd88b272f53ef43",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence_prepared.py"
     }
   ],
   "writer": {
-    "at": "2026-12-04T14:38:07+01:00",
+    "at": "2026-12-05T06:46:48+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261204-CUR-L1",
+    "leaf": "261204-CUR-L2",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "12041356-0003-4000-8000-261204000003",
+    "seat": "720983f6-9a09-4c8c-bc1c-e7c03ce88f7c",
     "task": "261204-CUR"
   }
 }

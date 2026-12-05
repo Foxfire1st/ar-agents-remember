@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "c27ebe074b794ab3899515045c38faa7ff5e3931",
-    "commit": "95bc4d0b3fba51b0896a45520f86e286228fc3df",
+    "codeTree": "38983d51251fd07d4cc5dc2afc2113309fe515a8",
+    "commit": "0545a566e28f1cf201c891b936a2e725f857b813",
     "role": "curator",
-    "statement": "Confirmed docs/reference/drift-c02.md at candidate tree c27ebe074b79: per-call CallParsePool/working_files_scope reuse and the curator_coherence prepare schema cue preserve all drift, checklist, and coherence contracts.",
-    "task": "261204-CUR-L1",
+    "statement": "Confirmed docs/reference/drift-c02.md at candidate tree 38983d51251f: additive preparedBindingDigest/expected_prepared_binding_digest and closeoutReady=True on live valid/current curator_coherence responses preserve all documented drift, checklist, and coherence validation contracts.",
+    "task": "261204-CUR-L2",
     "uncommitted": true
   },
   "document": "docs/reference/drift-c02.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 6,
+  "revision": 7,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -144,7 +144,7 @@
       "kind": "anchor"
     },
     {
-      "blob": "efc71960471afd1edde992b471219657394fc651",
+      "blob": "523c0255f3e58ef5b975f3fc1eec5313fee75525",
       "kind": "file",
       "path": "mcp/src/agents_remember/models/lifecycles/curator_coherence.py"
     },
@@ -182,14 +182,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-04T14:38:07+01:00",
+    "at": "2026-12-05T06:46:48+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261204-CUR-L1",
+    "leaf": "261204-CUR-L2",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "12041356-0003-4000-8000-261204000003",
+    "seat": "720983f6-9a09-4c8c-bc1c-e7c03ce88f7c",
     "task": "261204-CUR"
   }
 }

@@ -1,0 +1,150 @@
+{
+  "path": "mcp/src/agents_remember/application/knowledge_writer/record_keep.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "980d86b45b1466135c06f17e990d1d708e1901c5",
+        "content": "sha256:c9ce48e1dae8996616324bbfb09a0b276231a7b54607a44931bd5a80397dc6db",
+        "locator": {
+          "kind": "symbol",
+          "name": "read_record_keep_and_scope"
+        }
+      },
+      "id": "RLZ-3RMW4M",
+      "invariant": "INV-GAJD3Y",
+      "origin": {
+        "handoffEntry": "L2-W4",
+        "leaf": "261204-CUR-L2"
+      },
+      "rationale": "Enforces the closed keep allowlist and rejects unkeepable fields or conflicting explicit-plus-kept keys at parse time.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "980d86b45b1466135c06f17e990d1d708e1901c5",
+        "content": "sha256:ad0d2dfeb38d7111e1ec63c0ed9ef286f70a6232eacfb21dd38d9b1074685b85",
+        "locator": {
+          "kind": "symbol",
+          "name": "assemble_record_document"
+        }
+      },
+      "id": "RLZ-84DRQT",
+      "invariant": "INV-GAJD3Y",
+      "origin": {
+        "handoffEntry": "L2-W4",
+        "leaf": "261204-CUR-L2"
+      },
+      "rationale": "Assembles the canonical updated record document from explicit fields and kept base fields while refusing retired base records without explicit status.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "980d86b45b1466135c06f17e990d1d708e1901c5",
+        "content": "sha256:665b4bf01cabfd5dc4031664e8ba33d4bab92bd2b70ba00bd42858b833966921",
+        "locator": {
+          "kind": "symbol",
+          "name": "apply_entry_fields"
+        }
+      },
+      "id": "RLZ-DKBDY8",
+      "invariant": "INV-GAJD3Y",
+      "origin": {
+        "handoffEntry": "L2-W4",
+        "leaf": "261204-CUR-L2"
+      },
+      "rationale": "Applies explicit additive keep on entries[] updates with closed allowlists and zero silent inheritance.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "980d86b45b1466135c06f17e990d1d708e1901c5",
+        "content": "sha256:a779396ed87254bc5b28f7018d0cb4629193697a3bddfc7f678d0a663005bb0a",
+        "locator": {
+          "kind": "symbol",
+          "name": "_account_for_base_fields"
+        }
+      },
+      "id": "RLZ-X16059",
+      "invariant": "INV-GAJD3Y",
+      "origin": {
+        "handoffEntry": "L2-W4",
+        "leaf": "261204-CUR-L2"
+      },
+      "rationale": "Refuses silently dropping any non-None optional keepable base field when updating an existing record with keep.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "Closed `KEEPABLE_FIELDS`/`UNKEEPABLE_FIELDS` allowlists and parse-time `keep` plus scope completeness validators for `records[]` and `entries[]`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "980d86b45b1466135c06f17e990d1d708e1901c5",
+            "content": "sha256:c9ce48e1dae8996616324bbfb09a0b276231a7b54607a44931bd5a80397dc6db",
+            "locator": {
+              "kind": "symbol",
+              "name": "read_record_keep_and_scope"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "980d86b45b1466135c06f17e990d1d708e1901c5",
+            "content": "sha256:b8895893a107b2e40adea1b0a4db50a298fe9775e3be9c07f8b97e32e56180a4",
+            "locator": {
+              "kind": "symbol",
+              "name": "read_entry_keep_and_scope"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`assemble_record_document` and `_account_for_base_fields` expand kept fields canonically, refuse retired base records without explicit `status`, and refuse silent drops of stored keepable base fields.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "980d86b45b1466135c06f17e990d1d708e1901c5",
+            "content": "sha256:ad0d2dfeb38d7111e1ec63c0ed9ef286f70a6232eacfb21dd38d9b1074685b85",
+            "locator": {
+              "kind": "symbol",
+              "name": "assemble_record_document"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "980d86b45b1466135c06f17e990d1d708e1901c5",
+            "content": "sha256:a779396ed87254bc5b28f7018d0cb4629193697a3bddfc7f678d0a663005bb0a",
+            "locator": {
+              "kind": "symbol",
+              "name": "_account_for_base_fields"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`apply_entry_fields` applies explicit entry fields and `keep` onto invariant updates without silent inheritance.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "980d86b45b1466135c06f17e990d1d708e1901c5",
+            "content": "sha256:665b4bf01cabfd5dc4031664e8ba33d4bab92bd2b70ba00bd42858b833966921",
+            "locator": {
+              "kind": "symbol",
+              "name": "apply_entry_fields"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -20,12 +20,12 @@ beside the record.
 
 After exact judgment admission and predecessor checks, `_publish` retains the original judgment bytes through the existing custody owner. Once the immutable record/projection and attestation copy exist, their shared generation integrity read must succeed before the stable canonical pointer is replaced. Alias, foreign-path or corrupt-evidence rejection leaves the prior canonical authority intact. Live source and original-input checks remain part of the CAS window.
 
-`prepare` writes the complete candidate set and its reading projection beside the enclosure reports,
-and answers with kind counts, digest and locations; it does not enumerate candidate material on
+`prepare` delegates envelope and canonical digest helpers to `curator_coherence_prepared.py`, writes the complete candidate set (carrying both `candidateSetDigest` and `preparedBindingDigest`) and its reading projection beside the enclosure reports,
+and answers with kind counts, `candidateSetDigest`, `preparedBindingDigest`, and locations; it does not enumerate candidate material on
 the wire. The prepared candidate JSON's `expected` object preserves optimistic-concurrency identities
 and the raw stable-authority predecessor digest. The prepare response and its full-result log
-retain counts, the candidate-set digest and file locations; they do not carry those expectation
-values. Read the prepared JSON before composing publication. Its publication statement is derived from the request model,
+retain counts, the candidate-set digest, `preparedBindingDigest`, and file locations; they do not carry those expectation
+values. Read the prepared JSON (or pass `expected_prepared_binding_digest` from `prepare`) before composing publication. Its publication statement is derived from the request model,
 not a second handwritten input list: it names the
 per-candidate judgments and every publication member, and marks the two members it does not derive
 (`semantic_requirement_revision`, `delivery_attempt`) as caller-supplied delivery identities. The text
@@ -36,8 +36,8 @@ collection inline as well as the file, including an empty list, refuses duplicat
 The file owner reads once under regular-file/byte bounds and validates the same models and collection
 limits; the exact file digest accompanies the result. Status projections leave full publication
 and validation material in detail, without changing generation integrity or CAS checks.
-`publish` validates caller-supplied expectations and exact judgments, then rereads the contract and rechecks predecessor, source identities and evidence bytes. It atomically installs a deterministic content-addressed record/report directory, optionally freezes the attempt pointer, rechecks currentness and generation integrity, and writes the stable authority last. This route takes no task publication lock or CAS mutex.
-Before closeout, `validate` delegates to the shared currentness validator. After completed closeout, status and validate with a retained authority instead return `closed-out`, its recorded code/memory commits and record digest, and compare nothing with the live tree: coherence is validated before closeout. Without an authority the ordinary `absent` path remains. This historical response is not current readiness or integration acceptance. Publication fingerprints contain all
+`publish` resolves optional `expected_prepared_binding_digest` via `curator_coherence_prepared.resolve_prepared_publish_request` (loading the prepared envelope, expanding the six `expected_*` headers, and enforcing agreement with any explicit headers), parses inline or file-sourced judgments via `_resolve_judgments_input`, validates caller-supplied expectations and exact judgments, re-verifies the live binding digest via `require_live_prepared_binding_digest`, and rereads the contract to recheck predecessor, source identities and evidence bytes. It atomically installs a deterministic content-addressed record/report directory, optionally freezes the attempt pointer, rechecks currentness and generation integrity, and writes the stable authority last. This route takes no task publication lock or CAS mutex.
+Before closeout, `validate` and `status` delegate to the shared currentness validator, and `_validated_payload` attaches `closeoutReady: True` strictly when live `state in ("valid", "current")` (with zero `memory_quality_check` caching). After completed closeout, status and validate with a retained authority instead return `closed-out` (omitting `closeoutReady`), its recorded code/memory commits and record digest, and compare nothing with the live tree: coherence is validated before closeout. Without an authority the ordinary `absent` path remains. This historical response is not current readiness or integration acceptance. Publication fingerprints contain all
 semantic input, so exact retries converge even after a crash left a generation but not the pointer.
 
 `curator_coherence_record_builder.build_curator_coherence_record` builds the immutable record's `curator-coherence/v1` dependency
@@ -91,10 +91,10 @@ The publication transaction is repository-owned.
 
 - The public action dispatcher keeps one tool surface. [1]
 
-- **The prepare response composes its summary from the request model's publication declaration, so it states every publication input.** [2]
+- The prepare response composes its summary from the request model's publication declaration, so it states every publication input. [2]
 
 
-- **The statement `prepare` carries, defined on the request-model route rather than here.** [3]
+- The statement prepare carries, defined on the request-model route rather than here. [3]
 
 
 
@@ -224,6 +224,8 @@ have read are still readable, and a second publication over unchanged bytes reus
 copy instead of rewriting it.
 
 - Publication rechecks contract, predecessor, candidates, attestation, topology, and evidence before selecting authority. [4]
+
 - Record construction binds the declared dependency set through the shared record and dependency builders. [7]
+
 - Full generation integrity is proved before canonical authority replacement. [8]
 - Optional file-sourced judgments retain exact-set, evidence and CAS validation. [10]

@@ -1,0 +1,71 @@
+{
+  "admission": {
+    "criteria": [
+      "real_alternatives",
+      "constrains_future_work"
+    ],
+    "justification": "Weighed binding curator_coherence(publish) shorthand to candidateSetDigest alone versus canonical preparedBindingDigest over all six expected_* headers plus candidates, directly constraining coherence publish authority."
+  },
+  "alternatives": [
+    {
+      "option": "Introduce preparedBindingDigest = sha256(canonical_json({expected, candidates})) and publish input expected_prepared_binding_digest verified three ways against envelope, live observation, and any explicit headers while keeping candidateSetDigest unchanged for display and explicit six-header callers 100% backward-compatible.",
+      "reason": "Cryptographically binds all six CAS headers and candidates without changing candidateSetDigest semantics or weakening publish authority.",
+      "status": "chosen"
+    },
+    {
+      "option": "Reuse expected_candidate_set_digest (candidateSetDigest) as the shorthand publish binding.",
+      "reason": "Permits stale P1->P2 digest replay whenever the candidate list is unchanged (such as zero-candidate leaves or memory edits that do not change the candidate set).",
+      "reconsider_when": "If candidateSetDigest itself is retired or redesigned to include all six CAS headers.",
+      "status": "rejected"
+    }
+  ],
+  "consequences": [
+    "curator_coherence_prepared.py computes and three-way verifies preparedBindingDigest.",
+    "CuratorCoherenceRequest accepts expected_prepared_binding_digest outside PUBLICATION_MEMBERS so explicit six-header refusals remain unchanged."
+  ],
+  "context": "Council cold inspection caught that candidateSetDigest hashes only candidate identities (pinned by test_curator_coherence_file_transport.py), allowing a stale P1 digest to bind to a later P2 prepare with identical candidates (including 0-candidate leaves).",
+  "decider": "4-Architect Cross-Family Council (2026-12-05T00:05:00Z, 261204-CUR-L2 Decision Log)",
+  "id": "DEC-PN744N",
+  "links": [
+    {
+      "relation": "explains",
+      "target": "INV-RZNMR7"
+    },
+    {
+      "alternative": 1,
+      "relation": "reconsider_on",
+      "target": {
+        "blob": "dd5f6a24b362d23cde1a41d10bd88b272f53ef43",
+        "content": "sha256:177dc7d694c2d4cffcd4d0d484061dc3eecaeb8ed883b9049ea467f29bd2f191",
+        "locator": {
+          "kind": "symbol",
+          "name": "prepared_binding_digest"
+        },
+        "path": "mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence_prepared.py"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "path": "261204-CUR-L2-curator-handoff.json"
+    },
+    "handoffEntry": "dec-prepared-binding-digest",
+    "leaf": "261204-CUR-L2",
+    "task": "261204-CUR"
+  },
+  "revision": 1,
+  "schema": "ar-decision/v1",
+  "status": "active",
+  "supersedes": [],
+  "writer": {
+    "at": "2026-12-05T06:46:48+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261204-CUR-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "720983f6-9a09-4c8c-bc1c-e7c03ce88f7c",
+    "task": "261204-CUR"
+  }
+}

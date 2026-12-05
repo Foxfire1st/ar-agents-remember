@@ -16,7 +16,7 @@ This source-bound correction covers the described L54 seams and the current row-
 
 The placement stamps each new or advanced revision with the resolved caller. The owner's writable history names that revision, the same stamp and its meaning digest in `written`. An unchanged rerun by the same writer preserves the existing stamp. A base-number placement keeps the base stamp or its absence. A rewritten record drops legacy stored state words; a decision may default to its lifecycle word `active`.
 
-An entry with a supplied title puts it in the invariant document. A title-only edit writes the supplied title at the same revision. An updated legacy invariant still lacking a title adds a note naming the rule and the title field.
+An entry with a supplied title puts it in the invariant document. A title-only edit writes the supplied title at the same revision. An updated legacy invariant still lacking a title adds a note naming the rule and the title field. Entry updates delegate explicit additive `keep` and scope application to `record_keep.apply_entry_fields` (`_invariant_document`), record writes assemble documents via `record_keep.assemble_record_document` (`_write_record`), and `_cited_test` delegates to `case_proof.cited_test` (suppressing bare `TestFileMention` noise when proofs already cover that file).
 
 ### Weakness and dependent records (MIK-R118, MIK-R124)
 
@@ -26,7 +26,7 @@ A weakness records the place its cause occurs. `_write_record` delegates its anc
 
 For a closed record, the helper checks a supplied commit against the code repository and requires its full commit identity. A newly authored closure without a commit names the running leaf, or the task of a non-leaf owner. An unchanged closure already stored on a closed record may remain when a later task edits other metadata. The `Closure` model separately requires a reason when the commit is absent.
 
-Dependent writes delegate to `author_dependent` in `deferrals.py`. A confirmation write checks that `document` is a tracked file at C and that no other dependent record names it, and that `stands_on` holds at least one link. Each link's recorded value is read at the task's tip: an anchor's `blob` and `content` from C, a whole file's `blob` from C, and a record link's stored revision from the candidate. `confirmed` is completed with this task's `task`, `role` and one-sentence `statement`, plus the code state the values were read from: `commit`, `codeTree` and `uncommitted`. No attribution is taken from the record being updated, so a second task never refreshes a document under the previous task's name, and a confirmation without its judgment is refused. Confirming a dependent (existing or newly created) with open deferrals is refused unless the leaf edited `document` (compared via `base_code_blobs`), naming every open deferral; edited confirmations may resolve selected deferrals via `resolveDeferrals`. A deferral-only write (`defer`, `redefer`, or `lift` on an existing dependent without `confirmed`, `stands_on`, or `document`) updates `deferrals` and advances `revision` while leaving `stands_on` and `confirmed` untouched, and `verify_lifted_deferral_rows` refuses any write that lifted a deferral without a `deferral_lifted` history row.
+Dependent writes expand optional `fields.stands_on_patch` via `stands_on_patch.expand_stands_on_patch` (passing both candidate and base dependent records for two-step rerun idempotency) before delegating to `author_dependent` in `deferrals.py`. A confirmation write checks that `document` is a tracked file at C and that no other dependent record names it, and that `stands_on` (or expanded `stands_on_patch`) holds at least one link. Each link's recorded value is read at the task's tip: an anchor's `blob` and `content` from C, a whole file's `blob` from C, and a record link's stored revision from the candidate; `_confirm_dependent` returns `False` when any link fails resolution so `_write_record` aborts placement and suppresses cascading `file.blob` schema errors. `confirmed` is completed with this task's `task`, `role` and one-sentence `statement`, plus the code state the values were read from: `commit`, `codeTree` and `uncommitted`. No attribution is taken from the record being updated, so a second task never refreshes a document under the previous task's name, and a confirmation without its judgment is refused. Confirming a dependent (existing or newly created) with open deferrals is refused unless the leaf edited `document` (compared via `base_code_blobs`), naming every open deferral; edited confirmations may resolve selected deferrals via `resolveDeferrals`. A deferral-only write (`defer`, `redefer`, or `lift` on an existing dependent without `confirmed`, `stands_on`, `stands_on_patch`, or `document`) updates `deferrals` and advances `revision` while leaving `stands_on` and `confirmed` untouched, and `verify_lifted_deferral_rows` refuses any write that lifted a deferral without a `deferral_lifted` history row.
 
 The named commit is the snapshot's own commit when the snapshot was taken at a committed state. A worktree capture names the root's `HEAD` and reports `uncommitted` when C is not that commit's tree; it invents no hash for code that no commit names.
 
@@ -383,6 +383,7 @@ The following complete predecessor retains useful explanations, old observations
 - A moved row relocates the entry; before and after name the old and new paths; a rerun is byte-identical.
 
 - The retired-attach guard, called before the record is placed. [17]
+
 - The refusal names the invariant and the alternatives.
 - The writer's refusals: absent and retired invariants, a blank reason, covers, another disposition. [21]
 - The port, the queued questions and the worklist's items. [22]
@@ -406,7 +407,7 @@ The following complete predecessor retains useful explanations, old observations
 
 - A rerun removes only this owner's unnamed entries. [36]
 
-- A named test yields a proof, awaits a curator facet, or is reported unresolvable. A bare test file needs a test name. [37]
+- A named test yields a proof, awaits a curator facet, or is reported unresolvable; a bare test file with no proof written in that file is reported unresolvable and needs a test name. [37]
 
 
 - The conforming example: decision, realization and proof, validated.
@@ -443,8 +444,11 @@ The following complete predecessor retains useful explanations, old observations
 - Entry authoring stores a supplied title and the placement adds a note for an updated rule still without a title. [69]
 
 - The writer assigns handles and restores refreshes before processing entries. It writes other records before dependents and then writes history rows. Unstored foreign evidence is a refusal. [30]
+
 - The writer merges fields and resolves links before placement. A decision defaults to the active lifecycle word when status is absent. [34]
+
 - Handle assignment and refresh restoration precede ordered entry processing, records and rows. [60]
+
 - The writer delegates the anchored place and closure checks to the weakness helper. A current closure without a commit records its reason and owning task. [62]
 
 - The writer's planned rows and every refusal. [11]

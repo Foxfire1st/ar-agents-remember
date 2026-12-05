@@ -206,12 +206,12 @@
         },
         {
           "anchor": {
-            "blob": "ceb7522bd6fc0d82fd14dd7a603e3fd782707f36",
+            "blob": "cdc74094b60631a81f5b65aa8e185831a3d6e315",
             "content": "sha256:20152df7ce4245153a0799242867d9f63e8d19e1406ec6edbc7b7c13a4b8025b",
             "locator": {
-              "end": 454,
+              "end": 455,
               "kind": "line_range",
-              "start": 452
+              "start": 453
             },
             "path": "mcp/src/agents_remember/application/knowledge_gate/predicates.py"
           },
@@ -395,12 +395,12 @@
         },
         {
           "anchor": {
-            "blob": "ceb7522bd6fc0d82fd14dd7a603e3fd782707f36",
+            "blob": "cdc74094b60631a81f5b65aa8e185831a3d6e315",
             "content": "sha256:20152df7ce4245153a0799242867d9f63e8d19e1406ec6edbc7b7c13a4b8025b",
             "locator": {
-              "end": 454,
+              "end": 455,
               "kind": "line_range",
-              "start": 452
+              "start": 453
             },
             "path": "mcp/src/agents_remember/application/knowledge_gate/predicates.py"
           },
@@ -489,12 +489,12 @@
         },
         {
           "anchor": {
-            "blob": "ceb7522bd6fc0d82fd14dd7a603e3fd782707f36",
+            "blob": "cdc74094b60631a81f5b65aa8e185831a3d6e315",
             "content": "sha256:20152df7ce4245153a0799242867d9f63e8d19e1406ec6edbc7b7c13a4b8025b",
             "locator": {
-              "end": 454,
+              "end": 455,
               "kind": "line_range",
-              "start": 452
+              "start": 453
             },
             "path": "mcp/src/agents_remember/application/knowledge_gate/predicates.py"
           },

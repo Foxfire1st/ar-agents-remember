@@ -11,7 +11,7 @@
   "conditions": [
     "worktree_sync conflict refusals cap resolution.files to five entries (_SYNC_RESOLUTION_FILES_MAX = 5) with fileCount and filesTruncated.",
     "knowledge_write caps inline problems, violations, notes, written, and removed to COMPACT_WRITE_LIST_MAX = 3 with exact whole-population counts and truncation flags, attaches grouped problemsByField and violationsByRule over full populations, widens single-side refusal caps to 220 chars (falling back to 120/80 when combined with records/evidence summaries or both sides present), and preserves at least one See skill:// note verbatim.",
-    "On planned and written runs, write_answer attaches recordsSummary and evidenceSummary (up to 5 missingSamples) via _attach_outcome_summaries and compact_write_answer preserves them while capping recordsSummary at 15 with recordsSummaryTruncated, all declared on strict KnowledgeWriteResponse and fitting within the 1,500-token bound."
+    "On planned and written runs, write_answer attaches recordsSummary and evidenceSummary (up to 5 missingSamples) via _attach_outcome_summaries and compact_write_answer preserves them while capping recordsSummary at 15 with recordsSummaryTruncated, all declared on strict KnowledgeWriteResponse and fitting within the 1,500-token bound, and evidenceSummary carries up to 5 missingSamples with entryId, test spelling up to WRITE_EVIDENCE_TEST_MAX_CHARS=200 chars, state, optional CLASS_TEST_DETAIL, and actionable nextAction."
   ],
   "exclusions": [
     "The full validated payloads retained in daily tool logs and full writer reports written to reportPath."
@@ -28,20 +28,20 @@
     "leaf": "261125-DEP-L5",
     "task": "261125-DEP"
   },
-  "revision": 2,
+  "revision": 3,
   "schema": "ar-invariant/v1",
-  "statement": "worktree_sync conflict refusals cap resolution.files to five entries with fileCount and filesTruncated while keeping nextTool, nextArgs, and cancelArgs intact, and knowledge_write caps problems, violations, notes, written, and removed to three entries (COMPACT_WRITE_LIST_MAX) with whole-population counts, truncation flags, grouped problemsByField/violationsByRule summaries, adaptive 220/120/80-char refusal bounds, 140-char note shortening preserving See skill:// pointers, and planned/written recordsSummary (cap 15) and evidenceSummary via the answer projection.",
+  "statement": "worktree_sync conflict refusals cap resolution.files to five entries with fileCount and filesTruncated while keeping nextTool, nextArgs, and cancelArgs intact, and knowledge_write caps problems, violations, notes, written, and removed to three entries (COMPACT_WRITE_LIST_MAX) with whole-population counts, truncation flags, grouped problemsByField/violationsByRule summaries, adaptive 220/120/80-char refusal bounds, 140-char note shortening preserving See skill:// pointers, and planned/written recordsSummary (cap 15) and actionable evidenceSummary (missingSamples with entryId, up to 200-char test spelling, and nextAction) via the answer projection.",
   "supersedes": [],
   "title": "worktree_sync caps files at 5; knowledge_write caps inline lists at 3",
   "writer": {
-    "at": "2026-12-04T15:00:46+01:00",
+    "at": "2026-12-05T06:46:48+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261204-CUR-L1",
+    "leaf": "261204-CUR-L2",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "12041356-0003-4000-8000-261204000003",
+    "seat": "720983f6-9a09-4c8c-bc1c-e7c03ce88f7c",
     "task": "261204-CUR"
   }
 }

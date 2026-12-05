@@ -47,4 +47,5 @@ Family status is not part of the check, so active and retired empty families are
 - `reached_family_facts` and `_base_revisions` extract empty-member status and integer `base >= 1` revisions from persisted `reached_family` worklist items. [1]
 - `build_family_row` and `_allows_empty_examined` run effect refusal first and admit empty or omitted `examined` only when both worklist `facts.members` and the produced family record have no members. [2]
 - `_resolve_examined` stamps candidate invariant revisions first, falls back to persisted worklist base revisions `>= 1` only when absent from `K_C`, and preserves the stored-invariant refusal otherwise. [3]
-- `HistoryRowAuthoring._family_row` delegates row construction to `build_family_row` and validates the built `FamilyRow`, while `write_knowledge` wires `reached_family_facts(request.worklist)` into `Authoring`. [4]
+
+- HistoryRowAuthoring._family_row delegates row construction to build_family_row and validates the built FamilyRow, while write_knowledge wires reached_family_facts(request.worklist) into Authoring. [4]

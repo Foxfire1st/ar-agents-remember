@@ -34,7 +34,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "efc71960471afd1edde992b471219657394fc651",
+            "blob": "523c0255f3e58ef5b975f3fc1eec5313fee75525",
             "content": "sha256:4676069cc230f2d693f3d2151b6f44515a5fb8acf09f1c4c70fd9aa076319157",
             "locator": {
               "kind": "symbol",
@@ -78,12 +78,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "0256098f652dc34be5986d7dcab77243a655f959",
+            "blob": "2f6ce576c1ec5c2295ee4eed759ad68e29117468",
             "content": "sha256:cc162acf98173fc3468f60f2cdc618d85d01b5ecd4304bf633a08ad91e6766cd",
             "locator": {
-              "end": 429,
+              "end": 500,
               "kind": "line_range",
-              "start": 399
+              "start": 470
             },
             "path": "mcp/tests/test_knowledge_proofs.py"
           },

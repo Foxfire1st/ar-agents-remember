@@ -26,14 +26,14 @@ This module originated in the L23 split and retains publication discoverability 
 (`mcp/src/agents_remember/models/lifecycles/curator_coherence.py:366-376`) is a tuple of nine
 `PublicationMember` records (`:349-360`) in the request model's own field order, carrying the
 `caller_supplied` flag on the first two. The validator refuses on it, `publication_refusal`
-(`:412-436`) names what is missing from it, and `publication_input_statement` (`:445-474`) is the
+(`:432-456`) names what is missing from it, and `publication_input_statement` (`:465-501`) is the
 text `prepare` renders — so a member added to the declaration needs no second edit anywhere, which
 is what one case measures rather than asserts.
 
-**`_PUBLICATION_INPUT_NAMES` (`:55-65`) and `_MEMBER_VALUES` (`:67-80`) are the module's own
-mirrors** of the declaration and of a request carrying every member. `_publication_request` (`:92-95`)
-composes the full request before overrides, `_refusal_message` (`:98-101`) returns
-`errors()[0]["msg"]` from `CuratorCoherenceRequest.model_validate`, and `_missing_detail` (`:104-108`)
+**`_PUBLICATION_INPUT_NAMES` (`:63-73`) and `_MEMBER_VALUES` (`:75-88`) are the module's own
+mirrors** of the declaration and of a request carrying every member. `_publication_request` (`:100-103`)
+composes the full request before overrides, `_refusal_message` (`:106-109`) returns
+`errors()[0]["msg"]` from `CuratorCoherenceRequest.model_validate`, and `_missing_detail` (`:112-116`)
 strips the shipped opening sentence — asserted present first, so a refusal that dropped it fails here
 rather than silently matching. The docstring on the first case records why the assertion reads the
 detail rather than whole-message substrings: the shipped opening sentence contains "caller" as prose
@@ -44,16 +44,16 @@ The eight source test definitions yield eighteen statically enumerated cases: si
 
 | Case | What it pins |
 | --- | --- |
-| `test_publish_refusal_names_the_one_missing_publication_member` (`:150-167`, 9 items) | each member omitted **alone** is named, and the two caller-supplied ones carry the extra sentence *"… is a caller-supplied delivery identity prepare does not derive -- supply it in the request."* |
-| `test_publish_refusal_without_any_member_names_all_nine_in_declaration_order` (`:170-180`) | all nine omitted: the detail is the declaration order plus the two-member callout — the case that fails if the order drifts |
-| `test_publish_with_every_publication_member_validates` (`:183-207`) | the positive control. Asserts the declaration equals the model's own field order (`declared == _PUBLICATION_INPUT_NAMES == model_order`) with the content members named from the module's own constants, so a field added to the model that is neither declared nor named in the exclusion set fails here |
-| `test_prepare_states_the_complete_publication_input_set` (`:210-223`) | the real `_prepare` text: the judgments phrase, all nine names in order, the delivery-identity callout, and `payload.get("semanticRequirementRevision")` and `payload.get("deliveryAttempt")` equal to `None` |
-| `test_a_member_added_to_the_declaration_reaches_both_messages` (`:226-246`) | the declaration is extended and a scratch request model declares the matching field; the new member reaches **both** the refusal and the `prepare` text with neither text edited |
-| `test_non_publish_actions_name_the_publication_member_they_received` (`:249-262`, 3 items) | `status`/`prepare`/`validate` refuse a publication-only field **by name** |
-| `test_non_publish_refusal_names_every_supplied_field_in_model_order` (`:265-279`) | several supplied fields are named in **model order**, `judgments` included |
-| `test_freeze_snapshot_keeps_its_own_named_refusal` (`:282-289`) | the freeze branch keeps the message it already had — the fix may not flatten a named refusal into the generic one |
+| `test_publish_refusal_names_the_one_missing_publication_member` (`:159-175`, 9 items) | each member omitted **alone** is named, and the two caller-supplied ones carry the extra sentence *"… is a caller-supplied delivery identity prepare does not derive -- supply it in the request."* |
+| `test_publish_refusal_without_any_member_names_all_nine_in_declaration_order` (`:178-188`) | all nine omitted: the detail is the declaration order plus the two-member callout — the case that fails if the order drifts |
+| `test_publish_with_every_publication_member_validates` (`:191-218`) | the positive control. Asserts the declaration equals the model's own field order (`declared == _PUBLICATION_INPUT_NAMES == model_order`) with the content members named from the module's own constants, so a field added to the model that is neither declared nor named in the exclusion set fails here |
+| `test_prepare_states_the_complete_publication_input_set` (`:221-234`) | the real `_prepare` text: the judgments phrase, all nine names in order, the delivery-identity callout, and `payload.get("semanticRequirementRevision")` and `payload.get("deliveryAttempt")` equal to `None` |
+| `test_a_member_added_to_the_declaration_reaches_both_messages` (`:237-257`) | the declaration is extended and a scratch request model declares the matching field; the new member reaches **both** the refusal and the `prepare` text with neither text edited |
+| `test_non_publish_actions_name_the_publication_member_they_received` (`:261-273`, 3 items) | `status`/`prepare`/`validate` refuse a publication-only field **by name** |
+| `test_non_publish_refusal_names_every_supplied_field_in_model_order` (`:276-290`) | several supplied fields are named in **model order**, `judgments` included |
+| `test_freeze_snapshot_keeps_its_own_named_refusal` (`:293-300`) | the freeze branch keeps the message it already had — the fix may not flatten a named refusal into the generic one |
 
-**`_prepared_payload` (`:111-147`) exercises the production response with fixture inputs.**
+**`_prepared_payload` (`:119-155`) exercises the production response with fixture inputs.**
 `mock.patch.multiple` replaces `observe_curator_coherence_source`,
 `current_curator_coherence_predecessor` and `curator_coherence_paths` in
 `curator_coherence_publication`, then calls the shipped `curator_coherence_action(contract,
@@ -64,9 +64,9 @@ case asserts is the one a caller receives — a change to the text is measured, 
 
 The module imports the production declaration rather than a copy (`PUBLICATION_MEMBERS`,
 `PublicationMember`, `publication_input_statement`, `JUDGMENTS_MEMBER`, `REVIEW_ASSESSMENTS_MEMBER`,
-`CuratorCoherenceRequest`), and reads `JUDGMENTS_FILE_MEMBER` through the imported `coherence_models` module. The three content-member names are used as constants so the exclusion
-set and the shape validator that refuses them cannot drift apart. `_CONTRACT_PATH` (`:52`) is a real
-enclosure-shaped path, and `_REFUSAL_PREFIX` (`:53`) is asserted before being stripped. The module
+`CuratorCoherenceRequest`), and reads `JUDGMENTS_FILE_MEMBER` and `EXPECTED_PREPARED_BINDING_DIGEST_MEMBER` through the imported `coherence_models` module. The four non-required publication-input exclusion names are used as constants so the exclusion
+set and the shape validator that refuses them cannot drift apart. `_CONTRACT_PATH` (`:60`) is a real
+enclosure-shaped path, and `_REFUSAL_PREFIX` (`:61`) is asserted before being stripped. The module
 carries **no `pytestmark`**. The former card recorded append-only registration at its earlier source epoch. Its direct imports include `agents_remember`
 models, `pydantic` and `pytest`; direct imports do not determine the complete governed
 consumer population. The merged `mcp/tests/evidence-lifecycle.toml` declares this module
@@ -108,16 +108,16 @@ No configured domain documentation could be checked.
 - **The one declaration: nine members in the request model's own order, the first two flagged caller-supplied.** [2]
 - The member record the declaration is built from. [3]
 
-- **The refusal that names the missing members, and the text `prepare` renders from the same declaration.** [4]
+- The refusal that names the missing members, and the text prepare renders from the same declaration. [4]
 
 
 - The request model whose field order the positive control compares against. [5]
 
 
-- Judgments, judgments_file and review_assessments are the three content exclusions in the positive model-order control, separate from the nine publication members. [6]
+- Judgments, review_assessments, judgments_file, and expected_prepared_binding_digest are the four non-required publication-input exclusions in the positive model-order control, separate from the nine publication members. [6]
 
 
-- The shipped action entry point, and the `prepare` branch whose text the cases read. [7]
+- The shipped action entry point, and the prepare branch whose text the cases read. [7]
 
 - The module's own mirrors of the declaration, of a full request, and the three helpers that turn a request into the refusal's detail. [8]
 
@@ -127,7 +127,7 @@ No configured domain documentation could be checked.
 
 - One member omitted alone, and all nine omitted, in declaration order. [10]
 
-- The positive control: the declaration is the model's own field order, with the content members named from the module's constants. [11]
+- The positive control: the declaration is the model's own field order, with the excluded publication inputs named from the module's constants. [11]
 
 
 
@@ -148,4 +148,4 @@ No meaningful cross-repo references found.
 
 - **The `prepare` case: all nine names in order, the judgments phrase, and `.get` returning `None` for both caller-supplied delivery identities.** [12]
 
-- The `unit-regression` lane selects `mcp/tests/test_curator_coherence_publication_discoverability.py` (`mcp/tests/test-evidence-lanes.toml:136`). [16]
+- The `unit-regression` lane selects `mcp/tests/test_curator_coherence_publication_discoverability.py` (`mcp/tests/test-evidence-lanes.toml:142`). [16]

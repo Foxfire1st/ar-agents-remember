@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans curator_coherence_prepared.py, curator_coherence_publication.py, and models/lifecycles/curator_coherence.py and is guarded by live closeoutReady and stale-digest drift tests."
+  },
+  "applicability": "curator_coherence prepare, publish, validate, and status actions across live leaf closeouts.",
+  "conditions": [
+    "closeoutReady: true is emitted strictly on live-validated validate/status(current) responses backed by require_current_curator_coherence with zero memory_quality_check caching (never on closed-out or absent states).",
+    "publish verifies expected_prepared_binding_digest three ways against the prepared envelope, live observation (all 6 headers plus candidates), and any explicit headers while remaining 100% backward-compatible with explicit six-header callers."
+  ],
+  "exclusions": [
+    "Completed post-closeout records, which return closed-out without closeoutReady."
+  ],
+  "id": "INV-RZNMR7",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_l2_it2_coherence.py::test_reprepare_after_memory_edit_refuses_stale_p1_binding_digest_with_identical_candidates"
+      ],
+      "path": "261204-CUR-L2-curator-handoff.json"
+    },
+    "handoffEntry": "L2-W7",
+    "leaf": "261204-CUR-L2",
+    "task": "261204-CUR"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "curator_coherence must emit closeoutReady: true strictly on live-validated validate and status responses backed by require_current_curator_coherence with zero memory_quality_check caching, and publish must verify expected_prepared_binding_digest against both the prepared envelope and live observation across all six binding headers and candidates while remaining backward-compatible with explicit six-header callers.",
+  "supersedes": [],
+  "title": "curator_coherence emits live closeoutReady and verifies preparedBindingDigest",
+  "writer": {
+    "at": "2026-12-05T06:46:48+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261204-CUR-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "720983f6-9a09-4c8c-bc1c-e7c03ce88f7c",
+    "task": "261204-CUR"
+  }
+}

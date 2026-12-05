@@ -193,15 +193,16 @@
       ]
     },
     "4": {
-      "note": "`HistoryRowAuthoring._family_row` delegates row construction to `build_family_row` and validates the built `FamilyRow`, while `write_knowledge` wires `reached_family_facts(request.worklist)` into `Authoring`.",
+      "note": "HistoryRowAuthoring._family_row delegates row construction to build_family_row and validates the built FamilyRow, while write_knowledge wires reached_family_facts(request.worklist) into Authoring.",
       "targets": [
         {
           "anchor": {
             "blob": "08670dc3fe7695e41507554cc1d9c312361427ca",
             "content": "sha256:96d075953c0a2916155ee0f174469a093968d82b8e8a7fece8253cf93abac369",
             "locator": {
-              "kind": "symbol",
-              "name": "_family_row"
+              "end": 1069,
+              "kind": "line_range",
+              "start": 1058
             },
             "path": "mcp/src/agents_remember/application/knowledge_writer/authoring_rows.py"
           },
@@ -209,11 +210,12 @@
         },
         {
           "anchor": {
-            "blob": "868c6c6c157e1a9ea249766adb0cf5a917137fad",
-            "content": "sha256:c807295b1e87f26c14fd7b476ea0a86a62a575f9935653107939379c874554a4",
+            "blob": "75d9d88f6d887f6eb321c31cadd4aba2fa68a554",
+            "content": "sha256:46ab101810a44f89e90d826ddc908a99237b1472db3e4385b0a6d88653ca19f8",
             "locator": {
-              "kind": "symbol",
-              "name": "write_knowledge"
+              "end": 262,
+              "kind": "line_range",
+              "start": 142
             },
             "path": "mcp/src/agents_remember/application/knowledge_writer/writer.py"
           },

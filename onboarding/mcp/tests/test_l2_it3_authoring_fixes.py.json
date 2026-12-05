@@ -1,0 +1,208 @@
+{
+  "path": "mcp/tests/test_l2_it3_authoring_fixes.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "7fdcb8092218bb83b74e727d52547d6e1b9ad35a",
+        "content": "sha256:fea921997f61bc7d51a08a81a1382dd687f249d58d266f94783ca92d79f484b5",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_fix3_updated_base_decision_and_facet_require_history_row_while_new_and_weakness_do_not"
+        }
+      },
+      "facet": "Proves updated base decisions and facets fail fast without matching history[] dispositions while new records and weaknesses stay exempt.",
+      "id": "PRF-0TJBSJ",
+      "invariant": "INV-P4EWG8",
+      "origin": {
+        "handoffEntry": "L2-W6",
+        "leaf": "261204-CUR-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7fdcb8092218bb83b74e727d52547d6e1b9ad35a",
+        "content": "sha256:57e4e70d2e7c16a1509f094284ae6de9b81269946ec74d9ce98bf7dbcbeab5aa",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_fix2_broken_symbol_link_emits_only_link_refusal_with_zero_blob_cascade"
+        }
+      },
+      "facet": "Proves broken dependent symbol links emit only the link-resolution refusal with zero cascading file.blob schema errors.",
+      "id": "PRF-44R1BS",
+      "invariant": "INV-Y5YGKD",
+      "origin": {
+        "handoffEntry": "L2-W5",
+        "leaf": "261204-CUR-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7fdcb8092218bb83b74e727d52547d6e1b9ad35a",
+        "content": "sha256:95c8fae2a195ce76ed33405cda4286ba93ee00d029bd4f4be83d66d32508537b",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_target_reusing_remove_and_update_rerun_idempotent_and_refuses_deleted_conflict"
+        }
+      },
+      "facet": "Proves target-reusing remove+update reruns idempotently while refusing conflicts against genuinely deleted targets.",
+      "id": "PRF-6RMGR4",
+      "invariant": "INV-59SMHC",
+      "origin": {
+        "handoffEntry": "L2-W3",
+        "leaf": "261204-CUR-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7fdcb8092218bb83b74e727d52547d6e1b9ad35a",
+        "content": "sha256:073e137d3766e9dbe99a9bfef1c7ffa3a49d8bdbf7260080ab5e8f7b7012a25e",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_malformed_stands_on_patch_shapes_refuse_without_uncaught_exceptions"
+        }
+      },
+      "facet": "Proves non-list remove/update/add and malformed update entries fail closed with structured writer problems across leaf, crossing, and wave routes.",
+      "id": "PRF-D01JRN",
+      "invariant": "INV-59SMHC",
+      "origin": {
+        "handoffEntry": "L2-W3",
+        "leaf": "261204-CUR-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7fdcb8092218bb83b74e727d52547d6e1b9ad35a",
+        "content": "sha256:bb71c7930d4936d3d4f02cabb98d8ce064f59bf1c4a37bb6d34d75dc27f39357",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_fix4_keep_retires_active_records_and_refuses_retired_base_without_explicit_status"
+        }
+      },
+      "facet": "Proves records[] + keep admits explicit retirement of active records and refuses updating retired base records without explicit status.",
+      "id": "PRF-MGPKRM",
+      "invariant": "INV-GAJD3Y",
+      "origin": {
+        "handoffEntry": "L2-W4",
+        "leaf": "261204-CUR-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7fdcb8092218bb83b74e727d52547d6e1b9ad35a",
+        "content": "sha256:2b2c4090ad5336a3084e5561618ec736d28713f00671beef3f9c818ccb311b76",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_fix3_unreadable_scoped_side_emits_visible_report_note"
+        }
+      },
+      "facet": "Proves an unreadable scoped memory side appends a visible skip note to WriteReport.notes instead of failing silently.",
+      "id": "PRF-MN6GA5",
+      "invariant": "INV-P4EWG8",
+      "origin": {
+        "handoffEntry": "L2-W6",
+        "leaf": "261204-CUR-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7fdcb8092218bb83b74e727d52547d6e1b9ad35a",
+        "content": "sha256:677085fd45445d4f1ad6915ba185332e338e30f8d9cc77bd3046dd4749111fd6",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_target_reusing_chained_updates_rerun_idempotent_and_refuses_conflicts"
+        }
+      },
+      "facet": "Proves chained target-reusing updates evaluate sink-first on idempotent fallback and refuse sibling collisions.",
+      "id": "PRF-ST0BA2",
+      "invariant": "INV-59SMHC",
+      "origin": {
+        "handoffEntry": "L2-W3",
+        "leaf": "261204-CUR-L2"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Proves target-reusing `remove`/`update` and chained `update` reruns are idempotent via base-validated sink-first fallback and refuse conflicts. [1]",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7fdcb8092218bb83b74e727d52547d6e1b9ad35a",
+            "content": "sha256:95c8fae2a195ce76ed33405cda4286ba93ee00d029bd4f4be83d66d32508537b",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_target_reusing_remove_and_update_rerun_idempotent_and_refuses_deleted_conflict"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "2": {
+      "note": "Proves malformed `stands_on_patch` shapes refuse fail-closed without uncaught exceptions across every route. [2]",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7fdcb8092218bb83b74e727d52547d6e1b9ad35a",
+            "content": "sha256:073e137d3766e9dbe99a9bfef1c7ffa3a49d8bdbf7260080ab5e8f7b7012a25e",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_malformed_stands_on_patch_shapes_refuse_without_uncaught_exceptions"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "3": {
+      "note": "Proves broken dependent symbol links emit only the link-resolution refusal with zero `file.blob` cascade. [3]",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7fdcb8092218bb83b74e727d52547d6e1b9ad35a",
+            "content": "sha256:57e4e70d2e7c16a1509f094284ae6de9b81269946ec74d9ce98bf7dbcbeab5aa",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_fix2_broken_symbol_link_emits_only_link_refusal_with_zero_blob_cascade"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "4": {
+      "note": "Proves updated base decisions and facets fail fast without matching history dispositions while new records and weaknesses remain exempt. [4]",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7fdcb8092218bb83b74e727d52547d6e1b9ad35a",
+            "content": "sha256:fea921997f61bc7d51a08a81a1382dd687f249d58d266f94783ca92d79f484b5",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_fix3_updated_base_decision_and_facet_require_history_row_while_new_and_weakness_do_not"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "5": {
+      "note": "Proves `records[] + keep` admits active-record retirement and refuses updating retired base records without explicit `status`. [5]",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7fdcb8092218bb83b74e727d52547d6e1b9ad35a",
+            "content": "sha256:bb71c7930d4936d3d4f02cabb98d8ce064f59bf1c4a37bb6d34d75dc27f39357",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_fix4_keep_retires_active_records_and_refuses_retired_base_without_explicit_status"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

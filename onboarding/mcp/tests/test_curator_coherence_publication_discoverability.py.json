@@ -8,7 +8,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "40ac36afbb974303b3ed20aebf30a82179e20995",
+            "blob": "61d17d8096f6f4d7c9383190aa069f3da708d7c5",
             "content": "sha256:0068fec1cc46f27e742bf5240be76ef22a58ea56c0684bb82f1643be155f3511",
             "locator": {
               "end": 14,
@@ -25,7 +25,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "40ac36afbb974303b3ed20aebf30a82179e20995",
+            "blob": "61d17d8096f6f4d7c9383190aa069f3da708d7c5",
             "content": "sha256:7d67736ab681640b043a8e6c7f6e218b141d1863dc55d1995f7e6c4ab2791853",
             "locator": {
               "kind": "symbol",
@@ -36,7 +36,7 @@
         },
         {
           "anchor": {
-            "blob": "40ac36afbb974303b3ed20aebf30a82179e20995",
+            "blob": "61d17d8096f6f4d7c9383190aa069f3da708d7c5",
             "content": "sha256:02f4c337fad1a1106fcfcf691fd5c643968601e98468721340bdd5afc857d415",
             "locator": {
               "kind": "symbol",
@@ -48,12 +48,12 @@
       ]
     },
     "11": {
-      "note": "The positive control: the declaration is the model's own field order, with the content members named from the module's constants.",
+      "note": "The positive control: the declaration is the model's own field order, with the excluded publication inputs named from the module's constants.",
       "targets": [
         {
           "anchor": {
-            "blob": "40ac36afbb974303b3ed20aebf30a82179e20995",
-            "content": "sha256:de66fb3aad504d237e9154200b01cf7150a1e147dfbe19e0791d90336e6600d2",
+            "blob": "61d17d8096f6f4d7c9383190aa069f3da708d7c5",
+            "content": "sha256:43714ac901448209fbe1f23f669de3e4b34ead7c986560b9bb1a8a1308b20af5",
             "locator": {
               "kind": "symbol",
               "name": "test_publish_with_every_publication_member_validates"
@@ -68,12 +68,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "40ac36afbb974303b3ed20aebf30a82179e20995",
+            "blob": "61d17d8096f6f4d7c9383190aa069f3da708d7c5",
             "content": "sha256:fadb953838f1434cf2023bbd2b3cb88a265fd5f63fed7e2ae36593bc641d5ca4",
             "locator": {
-              "end": 231,
+              "end": 234,
               "kind": "line_range",
-              "start": 218
+              "start": 221
             }
           },
           "kind": "test"
@@ -85,7 +85,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "40ac36afbb974303b3ed20aebf30a82179e20995",
+            "blob": "61d17d8096f6f4d7c9383190aa069f3da708d7c5",
             "content": "sha256:e965cb56d633e22037c41a625eac1e05f2fa035a1bde2e43a1c86a5fb47f960a",
             "locator": {
               "kind": "symbol",
@@ -101,7 +101,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "40ac36afbb974303b3ed20aebf30a82179e20995",
+            "blob": "61d17d8096f6f4d7c9383190aa069f3da708d7c5",
             "content": "sha256:a134bf1bc317b296e726f92b3bf52456ce8f3f9aee347817affc72fcdad98c4d",
             "locator": {
               "kind": "symbol",
@@ -112,7 +112,7 @@
         },
         {
           "anchor": {
-            "blob": "40ac36afbb974303b3ed20aebf30a82179e20995",
+            "blob": "61d17d8096f6f4d7c9383190aa069f3da708d7c5",
             "content": "sha256:14ea410173dfa53b6a1340dedf99171f92985f6be48e9c36292c40371fdb5a99",
             "locator": {
               "kind": "symbol",
@@ -123,7 +123,7 @@
         },
         {
           "anchor": {
-            "blob": "40ac36afbb974303b3ed20aebf30a82179e20995",
+            "blob": "61d17d8096f6f4d7c9383190aa069f3da708d7c5",
             "content": "sha256:53a4277ec61094a10193a07af475040e01c53e10fbc100087a42205422968a98",
             "locator": {
               "kind": "symbol",
@@ -139,7 +139,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
+            "blob": "505f613e0b0dc844a991abee4ca96fcdf8f64423",
             "content": "sha256:0060146bbb3b5c2baa12506a71304262d78a482eab41c6ba94c0e2a6d3c2b0b5",
             "locator": {
               "end": 142,
@@ -157,7 +157,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "efc71960471afd1edde992b471219657394fc651",
+            "blob": "523c0255f3e58ef5b975f3fc1eec5313fee75525",
             "content": "sha256:bb049a3555b26c9f959e9e5d3289d2e9c71f4641c68da2fb93ffe66838fd75a4",
             "locator": {
               "kind": "symbol",
@@ -174,7 +174,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "efc71960471afd1edde992b471219657394fc651",
+            "blob": "523c0255f3e58ef5b975f3fc1eec5313fee75525",
             "content": "sha256:bf16185fc4471584a353e4b3a235a287cb2d0263bc2baa66a1ca58efc8d703fb",
             "locator": {
               "kind": "symbol",
@@ -187,15 +187,16 @@
       ]
     },
     "4": {
-      "note": "**The refusal that names the missing members, and the text `prepare` renders from the same declaration.**",
+      "note": "The refusal that names the missing members, and the text prepare renders from the same declaration.",
       "targets": [
         {
           "anchor": {
-            "blob": "efc71960471afd1edde992b471219657394fc651",
+            "blob": "523c0255f3e58ef5b975f3fc1eec5313fee75525",
             "content": "sha256:1b0f109e9d0b9776c0155281ec86ef05d3ef91fdc74e82f1fb5e6f3552103747",
             "locator": {
-              "kind": "symbol",
-              "name": "publication_refusal"
+              "end": 456,
+              "kind": "line_range",
+              "start": 432
             },
             "path": "mcp/src/agents_remember/models/lifecycles/curator_coherence.py"
           },
@@ -203,11 +204,12 @@
         },
         {
           "anchor": {
-            "blob": "efc71960471afd1edde992b471219657394fc651",
-            "content": "sha256:9c30cc4862c8e98a6946b520a6fb1f1b7da55c8592c2f942887bbc47fc2dd91c",
+            "blob": "523c0255f3e58ef5b975f3fc1eec5313fee75525",
+            "content": "sha256:9b670f417125ebf7e9de6068132c3197ba18166219ce420b3ebd07d311087258",
             "locator": {
-              "kind": "symbol",
-              "name": "publication_input_statement"
+              "end": 501,
+              "kind": "line_range",
+              "start": 465
             },
             "path": "mcp/src/agents_remember/models/lifecycles/curator_coherence.py"
           },
@@ -220,8 +222,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "efc71960471afd1edde992b471219657394fc651",
-            "content": "sha256:d88ff6cfa7d8e4c8df6b7a72e9b6c9ba1856f3e0e86a26998308eb295bc08447",
+            "blob": "523c0255f3e58ef5b975f3fc1eec5313fee75525",
+            "content": "sha256:b5057e889eca88c3dbd9c59c938d6fbf88274ffcf70b97acb923c4db9990b9a4",
             "locator": {
               "kind": "symbol",
               "name": "CuratorCoherenceRequest"
@@ -233,15 +235,16 @@
       ]
     },
     "6": {
-      "note": "Judgments, judgments_file and review_assessments are the three content exclusions in the positive model-order control, separate from the nine publication members.",
+      "note": "Judgments, review_assessments, judgments_file, and expected_prepared_binding_digest are the four non-required publication-input exclusions in the positive model-order control, separate from the nine publication members.",
       "targets": [
         {
           "anchor": {
-            "blob": "efc71960471afd1edde992b471219657394fc651",
-            "content": "sha256:af60a6ce1dfc50cb92c1c204539dd5d79bc99578a2c899fa6352eb04cb86b226",
+            "blob": "523c0255f3e58ef5b975f3fc1eec5313fee75525",
+            "content": "sha256:7365b24ac506c064d95f6932b9da540b38b807e7d6cff54c8a583236ebf30f8e",
             "locator": {
-              "kind": "symbol",
-              "name": "JUDGMENTS_MEMBER"
+              "end": 402,
+              "kind": "line_range",
+              "start": 380
             },
             "path": "mcp/src/agents_remember/models/lifecycles/curator_coherence.py"
           },
@@ -249,35 +252,12 @@
         },
         {
           "anchor": {
-            "blob": "efc71960471afd1edde992b471219657394fc651",
-            "content": "sha256:59c16b6df5d83c57a79468a633418e0f52e03cc621e363c0da0aff81d98e38bc",
+            "blob": "61d17d8096f6f4d7c9383190aa069f3da708d7c5",
+            "content": "sha256:43714ac901448209fbe1f23f669de3e4b34ead7c986560b9bb1a8a1308b20af5",
             "locator": {
-              "kind": "symbol",
-              "name": "REVIEW_ASSESSMENTS_MEMBER"
-            },
-            "path": "mcp/src/agents_remember/models/lifecycles/curator_coherence.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "efc71960471afd1edde992b471219657394fc651",
-            "content": "sha256:d9bbdfa1a9dbe9941032210cc94cce66697dfd44384f2dea496c3ba14e4a0bec",
-            "locator": {
-              "kind": "symbol",
-              "name": "JUDGMENTS_FILE_MEMBER"
-            },
-            "path": "mcp/src/agents_remember/models/lifecycles/curator_coherence.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "40ac36afbb974303b3ed20aebf30a82179e20995",
-            "content": "sha256:de66fb3aad504d237e9154200b01cf7150a1e147dfbe19e0791d90336e6600d2",
-            "locator": {
-              "kind": "symbol",
-              "name": "test_publish_with_every_publication_member_validates"
+              "end": 218,
+              "kind": "line_range",
+              "start": 191
             }
           },
           "kind": "test"
@@ -285,15 +265,16 @@
       ]
     },
     "7": {
-      "note": "The shipped action entry point, and the `prepare` branch whose text the cases read.",
+      "note": "The shipped action entry point, and the prepare branch whose text the cases read.",
       "targets": [
         {
           "anchor": {
-            "blob": "fa6129979a8e82276b5e6b9cb20a7f9ea4a48cba",
+            "blob": "3571d01b5bf85090467f77f217b2e87b5ece6289",
             "content": "sha256:a55a599b1c92a8e4c1ec967be5a2291299e44c18285855b7c3cc6bf5b984a9b9",
             "locator": {
-              "kind": "symbol",
-              "name": "curator_coherence_action"
+              "end": 109,
+              "kind": "line_range",
+              "start": 99
             },
             "path": "mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence_publication.py"
           },
@@ -301,11 +282,12 @@
         },
         {
           "anchor": {
-            "blob": "fa6129979a8e82276b5e6b9cb20a7f9ea4a48cba",
-            "content": "sha256:23536224bcc5dc1d36955a44793da1c70344126e5a7f714f428ad67d6f3f2690",
+            "blob": "3571d01b5bf85090467f77f217b2e87b5ece6289",
+            "content": "sha256:927b9fe75cd4aca61f20997a865606ffdbc018c94c2499bdcf92e186c9f86d1a",
             "locator": {
-              "kind": "symbol",
-              "name": "_prepare"
+              "end": 181,
+              "kind": "line_range",
+              "start": 159
             },
             "path": "mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence_publication.py"
           },
@@ -318,7 +300,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "40ac36afbb974303b3ed20aebf30a82179e20995",
+            "blob": "61d17d8096f6f4d7c9383190aa069f3da708d7c5",
             "content": "sha256:b43a248bbb718086c38dc7c36625f5588234ff41a02ac92633ecf2d28c813603",
             "locator": {
               "kind": "symbol",
@@ -329,7 +311,7 @@
         },
         {
           "anchor": {
-            "blob": "40ac36afbb974303b3ed20aebf30a82179e20995",
+            "blob": "61d17d8096f6f4d7c9383190aa069f3da708d7c5",
             "content": "sha256:77355d25922d3b9e68b6ad5c28e5c9a081b627e79345b07a19c2a28641364940",
             "locator": {
               "kind": "symbol",
@@ -340,7 +322,7 @@
         },
         {
           "anchor": {
-            "blob": "40ac36afbb974303b3ed20aebf30a82179e20995",
+            "blob": "61d17d8096f6f4d7c9383190aa069f3da708d7c5",
             "content": "sha256:82927a0f505799190f80180f7aa3d37c3ead0581140a2228f12ee8b51af325e9",
             "locator": {
               "kind": "symbol",
@@ -351,7 +333,7 @@
         },
         {
           "anchor": {
-            "blob": "40ac36afbb974303b3ed20aebf30a82179e20995",
+            "blob": "61d17d8096f6f4d7c9383190aa069f3da708d7c5",
             "content": "sha256:febcdc7f377c1631789d19049890707d7e55b81662a49ede6e2b2eeb35cb6942",
             "locator": {
               "kind": "symbol",
@@ -362,7 +344,7 @@
         },
         {
           "anchor": {
-            "blob": "40ac36afbb974303b3ed20aebf30a82179e20995",
+            "blob": "61d17d8096f6f4d7c9383190aa069f3da708d7c5",
             "content": "sha256:bbed34f999f18d2c383ff749542f2efcfac70f15d56ed144cf1b6fe29ff8955c",
             "locator": {
               "kind": "symbol",
@@ -378,7 +360,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "40ac36afbb974303b3ed20aebf30a82179e20995",
+            "blob": "61d17d8096f6f4d7c9383190aa069f3da708d7c5",
             "content": "sha256:390087938587281992965c6d14609c17436d2ad9a5775b15c09dd753c5c78b5c",
             "locator": {
               "end": 155,
@@ -390,12 +372,12 @@
         },
         {
           "anchor": {
-            "blob": "fa6129979a8e82276b5e6b9cb20a7f9ea4a48cba",
-            "content": "sha256:23536224bcc5dc1d36955a44793da1c70344126e5a7f714f428ad67d6f3f2690",
+            "blob": "3571d01b5bf85090467f77f217b2e87b5ece6289",
+            "content": "sha256:927b9fe75cd4aca61f20997a865606ffdbc018c94c2499bdcf92e186c9f86d1a",
             "locator": {
-              "end": 179,
+              "end": 181,
               "kind": "line_range",
-              "start": 156
+              "start": 159
             },
             "path": "mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence_publication.py"
           },

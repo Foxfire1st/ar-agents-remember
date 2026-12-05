@@ -36,12 +36,12 @@
         },
         {
           "anchor": {
-            "blob": "868c6c6c157e1a9ea249766adb0cf5a917137fad",
-            "content": "sha256:c807295b1e87f26c14fd7b476ea0a86a62a575f9935653107939379c874554a4",
+            "blob": "75d9d88f6d887f6eb321c31cadd4aba2fa68a554",
+            "content": "sha256:46ab101810a44f89e90d826ddc908a99237b1472db3e4385b0a6d88653ca19f8",
             "locator": {
-              "end": 255,
+              "end": 262,
               "kind": "line_range",
-              "start": 139
+              "start": 142
             },
             "path": "mcp/src/agents_remember/application/knowledge_writer/writer.py"
           },

@@ -484,14 +484,16 @@
       ]
     },
     "26": {
-      "note": "The lane this module's contract suite is registered in, so the fail-closed manifest admits it. Source caption: \"mcp/tests/test_record_integrity.py\"",
+      "note": "The lane this module's contract suite is registered in, so the fail-closed manifest admits it.",
       "targets": [
         {
           "anchor": {
-            "blob": "5b684446612643eb4f668b1fda8a82ff5e10cf57",
-            "content": "sha256:87bd4349d98081a8ec3852b8328c01c4c170458729dc55aae5c81acea6de49f2",
+            "blob": "505f613e0b0dc844a991abee4ca96fcdf8f64423",
+            "content": "sha256:dd1150cac0a6e9fe146a70162940a8dfa3f1318cb72094a8f1f5af2e3294b878",
             "locator": {
-              "kind": "file"
+              "end": 900,
+              "kind": "line_range",
+              "start": 900
             },
             "path": "mcp/tests/test-evidence-lanes.toml"
           },

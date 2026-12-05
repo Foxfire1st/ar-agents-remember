@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans templates/curator-handoff-ingestion.md, public docs, dependency_ownership.py, and certification-profile-v1.json and is guarded by single-read budget and certification-profile consumer tests."
+  },
+  "applicability": "Curator handoff ingestion template, synchronized public docs (mcp-tools.md, knowledge-system.md), packaged skill copies, and certification-profile consumer registration.",
+  "conditions": [
+    "curator-handoff-ingestion.md stays <= 36 KiB raw and <= 42 KiB formatted with top-of-file JSON skeleton and direct commit: true guidance without raising Turn-1 capsule ceilings.",
+    "New certification-profile test consumers (test_l2_it2_coherence.py) are registered in REPOSITORY_TEST_INPUT_CONSUMERS with refreshed configurationDigest and profileDigest while leaving all 28 lockDigest values untouched."
+  ],
+  "exclusions": [
+    "Historical frozen capsule budget registries and unrelated public docs."
+  ],
+  "id": "INV-CNQYHW",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_handoff_check.py::test_curator_handoff_ingestion_single_read_budget_skeleton_and_commit_guidance"
+      ],
+      "path": "261204-CUR-L2-curator-handoff.json"
+    },
+    "handoffEntry": "L2-W8",
+    "leaf": "261204-CUR-L2",
+    "task": "261204-CUR"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Curator ingestion doctrine must stay within 36 KiB raw and 42 KiB formatted with direct commit: true guidance and synchronized public/packaged copies without bumping Turn-1 capsule budgets, and test_l2_it2_coherence.py must be registered in REPOSITORY_TEST_INPUT_CONSUMERS[CERTIFICATION_PROFILE_PATH] with refreshed canonical profile digests while leaving all 28 lockDigest values untouched.",
+  "supersedes": [],
+  "title": "Curator ingestion guide fits 36 KiB/42 KiB single-read budget and sync",
+  "writer": {
+    "at": "2026-12-05T06:46:48+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261204-CUR-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "720983f6-9a09-4c8c-bc1c-e7c03ce88f7c",
+    "task": "261204-CUR"
+  }
+}
