@@ -232,12 +232,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
+            "blob": "79406b738c67657f2764743afcbc06ea0dba3618",
             "content": "sha256:8f5ef87a8df2649aa993700635c6265c31637f923e270a9425dfd3e6213059e3",
             "locator": {
-              "end": 100,
+              "end": 102,
               "kind": "line_range",
-              "start": 100
+              "start": 102
             },
             "path": "mcp/src/agents_remember/serving/build_currentness.py"
           },

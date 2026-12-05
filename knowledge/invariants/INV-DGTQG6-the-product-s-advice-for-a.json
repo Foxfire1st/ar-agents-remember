@@ -6,7 +6,7 @@
     ],
     "justification": "Realized in the inventory's remedies and in the publication refusal; it prevents a user from trying to restart a shared server that nobody starts by hand and that ends by itself."
   },
-  "applicability": "The remedy of a stale `mcp-seat` entry in the running-servers inventory, and the stale-build refusal of a publishing call that a seat server answers.",
+  "applicability": "The remedy of a stale `mcp-seat` entry in the running-servers inventory, and both the publication and lazy-import stale-build refusals that a seat server answers.",
   "conditions": [
     "The inspected record's role is `mcp-seat`, or the answering process declared the way `seat server`."
   ],
@@ -25,20 +25,20 @@
     "leaf": "261112-BUG-L14",
     "task": "261112-BUG"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "The product's advice for a stale seat server, in the `currentness.remedy` of its entry in the running-servers inventory and in the stale-build refusal that a seat server gives, is to reconnect the tool server in the seat's threads or to reload the seat, and never to restart that server.",
+  "statement": "The product's advice for a stale seat server, in the `currentness.remedy` of its entry in the running-servers inventory and in every stale-build refusal that a seat server gives (publication and lazy-import recovery), is to reconnect the tool server in the seat's threads or to reload the seat, and never to restart that server.",
   "supersedes": [],
   "title": "A stale seat server is to be reconnected or the seat reloaded, not restarted",
   "writer": {
-    "at": "2026-11-30T21:56:49+01:00",
+    "at": "2026-12-05T23:29:21+01:00",
     "by": "agent",
     "effort": "high",
-    "harness": "claude",
-    "leaf": "261112-BUG-L14",
-    "model": "claude-opus-5-5",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L85",
+    "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "82a14f44-6dd3-40e2-b4e9-a9e5254b59e9",
+    "seat": "d9e4c823-5f0a-4a21-9b6c-120522170001",
     "task": "261112-BUG"
   }
 }

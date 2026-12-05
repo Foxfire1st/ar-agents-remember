@@ -3,7 +3,126 @@
   "proves": [
     {
       "anchor": {
-        "blob": "220dda6a492ededa0ef5775aeb59382bf189154f",
+        "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
+        "content": "sha256:5ca93eeb2bc8d34324e9726c8b81631035bc250a429d1201dcd667100b0fdda6",
+        "locator": {
+          "kind": "symbol",
+          "name": "StaleImportRecoveryTests.test_a_current_or_unknown_reading_re_raises_the_failure_unmodified"
+        }
+      },
+      "facet": "Both ImportError and LazyToolLookupError re-raise unmodified with original cause when fresh inspection reads current or unknown.",
+      "id": "PRF-1G0WCZ",
+      "invariant": "INV-9SKGX1",
+      "origin": {
+        "handoffEntry": "E-9SKGX1",
+        "leaf": "261112-BUG-L85"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
+        "content": "sha256:534d60cbdea16e9206f315812856a7050166f7635bb49a055cba21aa5caa0bbc",
+        "locator": {
+          "kind": "symbol",
+          "name": "StaleImportRecoveryTests.test_an_unrelated_attribute_error_re_raises_on_a_stale_build"
+        }
+      },
+      "facet": "An unrelated runtime AttributeError raised inside a handler re-raises unmodified even on a stale build.",
+      "id": "PRF-8GZ0ZZ",
+      "invariant": "INV-9SKGX1",
+      "origin": {
+        "handoffEntry": "E-9SKGX1",
+        "leaf": "261112-BUG-L85"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
+        "content": "sha256:7acbe42ea2bc3add57509c1aea69d5ed3036409701a8475031b35fa19d865777",
+        "locator": {
+          "kind": "symbol",
+          "name": "StaleImportRecoveryTests.test_a_missing_payload_builder_is_a_typed_attribute_error"
+        }
+      },
+      "facet": "Missing payload-builder lookup on registration.lazy.tools raises LazyToolLookupError, a subclass of AttributeError.",
+      "id": "PRF-GSBA0P",
+      "invariant": "INV-9SKGX1",
+      "origin": {
+        "handoffEntry": "E-9SKGX1",
+        "leaf": "261112-BUG-L85"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
+        "content": "sha256:8dd638d5957d2b92c18f4a07eca4b11052278e83bf60ddbb76e0a13878a2f99d",
+        "locator": {
+          "kind": "symbol",
+          "name": "StaleImportRecoveryTests.test_a_stale_async_read_is_answered_the_same_way"
+        }
+      },
+      "facet": "A stale async handler hitting ImportError returns the same structured non-publication server-build-stale refusal.",
+      "id": "PRF-JNRCBF",
+      "invariant": "INV-9SKGX1",
+      "origin": {
+        "handoffEntry": "E-9SKGX1",
+        "leaf": "261112-BUG-L85"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
+        "content": "sha256:a639d2f65e6c3592853adaaa350100eb5902e583ec1d0c4702cbbf281d8fdce6",
+        "locator": {
+          "kind": "symbol",
+          "name": "StaleImportRecoveryTests.test_a_stale_lazy_lookup_miss_is_answered_the_same_way"
+        }
+      },
+      "facet": "A stale LazyToolLookupError returns structured server-build-stale naming the lookup error.",
+      "id": "PRF-QG1JKY",
+      "invariant": "INV-9SKGX1",
+      "origin": {
+        "handoffEntry": "E-9SKGX1",
+        "leaf": "261112-BUG-L85"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
+        "content": "sha256:fb074c3693976010517c4ea13ba6030459adee8d1f773466e3bdda760ac53b93",
+        "locator": {
+          "kind": "symbol",
+          "name": "StaleImportRecoveryTests.test_a_checkout_answers_the_refusal_inside_the_digest_cache_window"
+        }
+      },
+      "facet": "An editable checkout with no dispatch reading and a cached current reading inside the 30 s cache window refreshes on disk and returns mode=checkout server-build-stale.",
+      "id": "PRF-R4CB2V",
+      "invariant": "INV-9SKGX1",
+      "origin": {
+        "handoffEntry": "E-9SKGX1",
+        "leaf": "261112-BUG-L85"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
+        "content": "sha256:c36002890e6766b672d7cfe6279b5fdafdb3161995ee5e1c98d10ff595709770",
+        "locator": {
+          "kind": "symbol",
+          "name": "StaleImportRecoveryTests.test_a_call_survives_a_stale_heap_diag_import_in_its_cleanup"
+        }
+      },
+      "facet": "Post-call finally cleanup survives an ImportError on heap_diag via suppress(ImportError) without masking the answered tool result.",
+      "id": "PRF-RB9WA4",
+      "invariant": "INV-JB9D62",
+      "origin": {
+        "handoffEntry": "E-JB9D62",
+        "leaf": "261112-BUG-L85"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
         "content": "sha256:53f8e5c5a3ea1816d04ecf8c834d814950d6c4e54a080c9d6f0ef6da02b8a71d",
         "locator": {
           "kind": "symbol",
@@ -20,7 +139,58 @@
     },
     {
       "anchor": {
-        "blob": "220dda6a492ededa0ef5775aeb59382bf189154f",
+        "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
+        "content": "sha256:25a949f61161d55a284c43297f6936db3edb001ce8e798443a86205de048eb12",
+        "locator": {
+          "kind": "symbol",
+          "name": "StaleImportRecoveryTests.test_a_publication_classified_before_its_owner_loads_is_answered_the_same_way"
+        }
+      },
+      "facet": "An ImportError inside is_stale_build_write lazy loading of task_doc_tools refuses with server-build-stale without entering the handler.",
+      "id": "PRF-WGRSM2",
+      "invariant": "INV-9SKGX1",
+      "origin": {
+        "handoffEntry": "E-9SKGX1",
+        "leaf": "261112-BUG-L85"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
+        "content": "sha256:247c5e21564fb799a7ec0cdfbbcde191792050008dc1cc6573faa42f682d7033",
+        "locator": {
+          "kind": "symbol",
+          "name": "StaleImportRecoveryTests.test_a_stale_read_names_the_import_failure_and_never_claims_a_publication"
+        }
+      },
+      "facet": "A stale sync read hitting ImportError returns is_error=False server-build-stale with both digests, error reason, non-publication wording, and serving-way guidance.",
+      "id": "PRF-XMK8PP",
+      "invariant": "INV-9SKGX1",
+      "origin": {
+        "handoffEntry": "E-9SKGX1",
+        "leaf": "261112-BUG-L85"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
+        "content": "sha256:247c5e21564fb799a7ec0cdfbbcde191792050008dc1cc6573faa42f682d7033",
+        "locator": {
+          "kind": "symbol",
+          "name": "StaleImportRecoveryTests.test_a_stale_read_names_the_import_failure_and_never_claims_a_publication"
+        }
+      },
+      "facet": "Verifies seat-server stale lazy-import refusal instructs reconnecting the tool server in the thread or reloading the seat, never restarting the seat server.",
+      "id": "PRF-ZQCMY0",
+      "invariant": "INV-DGTQG6",
+      "origin": {
+        "handoffEntry": "E-DGTQG6",
+        "leaf": "261112-BUG-L85"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
         "content": "sha256:6ecfe11406e7d09b2546af84258bd628c8f6be5f5a0e4ed83f8b595734aeb9a5",
         "locator": {
           "kind": "symbol",
@@ -43,7 +213,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "220dda6a492ededa0ef5775aeb59382bf189154f",
+            "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
             "content": "sha256:0902d9aa8dc284c7e5c6dcdbb76e0ca14d5f7804b6b23ddc2cb86a15b461515c",
             "locator": {
               "kind": "symbol",
@@ -54,12 +224,12 @@
         },
         {
           "anchor": {
-            "blob": "220dda6a492ededa0ef5775aeb59382bf189154f",
+            "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
             "content": "sha256:db805adb47082bf9d61b3390c00143f0e6185c055a4c36d982c2183ebcf4d637",
             "locator": {
-              "end": 120,
+              "end": 131,
               "kind": "line_range",
-              "start": 60
+              "start": 71
             }
           },
           "kind": "test"
@@ -71,7 +241,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "220dda6a492ededa0ef5775aeb59382bf189154f",
+            "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
             "content": "sha256:53f8e5c5a3ea1816d04ecf8c834d814950d6c4e54a080c9d6f0ef6da02b8a71d",
             "locator": {
               "kind": "symbol",
@@ -87,7 +257,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "220dda6a492ededa0ef5775aeb59382bf189154f",
+            "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
             "content": "sha256:6ecfe11406e7d09b2546af84258bd628c8f6be5f5a0e4ed83f8b595734aeb9a5",
             "locator": {
               "kind": "symbol",
@@ -103,7 +273,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "220dda6a492ededa0ef5775aeb59382bf189154f",
+            "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
             "content": "sha256:d6c9df896f44065ab2d4a207807dc9a889428baf081c53abcf6e4873281ce3c8",
             "locator": {
               "kind": "symbol",
@@ -119,7 +289,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "220dda6a492ededa0ef5775aeb59382bf189154f",
+            "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
             "content": "sha256:ff2fcc5e70afaf5a239fa58e9e3257401bd9f894de2ec91bc967713c8787297d",
             "locator": {
               "kind": "symbol",
@@ -135,7 +305,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "220dda6a492ededa0ef5775aeb59382bf189154f",
+            "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
             "content": "sha256:62f5a4c3f11c814bf74dfc9933d288d992b1ed8fa233dc31241930e434c433a9",
             "locator": {
               "kind": "symbol",
@@ -147,14 +317,15 @@
       ]
     },
     "7": {
-      "note": "Runtime install previews the dashboard without restarting it and reports a failed restart\n\nAnchor: `test_runtime_install_previews_dashboard_without_restarting_and_reports_failures`",
+      "note": "Runtime install previews the dashboard without restarting it and reports a failed restart",
       "targets": [
         {
           "anchor": {
-            "blob": "220dda6a492ededa0ef5775aeb59382bf189154f",
-            "content": "sha256:1c7255356bd962b8e30bcc4d8bcab83d0e4b0cc1f431113cd0880c8e14e9f804",
+            "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
+            "content": "sha256:acc2cd8aef43bee0bbfdd4f21cf6a1f8463ac188ce3c0e89043ddb236dd6f612",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_runtime_install_previews_dashboard_without_restarting_and_reports_failures"
             }
           },
           "kind": "test"
@@ -166,7 +337,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8da598ea3b622a7f2e7c2879a644547165a4eabd",
+            "blob": "df11b99d3870e8586912ca983b5583c1c81961a6",
             "content": "sha256:358dd07b38962dc95adfc4fc78cd01fc547a12b1d6a3893d54e8281327b8fbc8",
             "locator": {
               "kind": "symbol",
@@ -175,6 +346,22 @@
             "path": "mcp/src/agents_remember/mcp/build_staleness.py"
           },
           "kind": "code"
+        }
+      ]
+    },
+    "9": {
+      "note": "`StaleImportRecoveryTests` proves stale sync/async, pre-dispatch publication-check, `LazyToolLookupError`, and checkout-within-cache recovery return non-publication `server-build-stale` refusals while current/unknown failures and unrelated `AttributeError`s re-raise and `heap_diag` cleanup survives `ImportError`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
+            "content": "sha256:ba34c67a32ab415ff18b12a1c1a1abc17c9dcd90093cc1b4a0a6fad79a9b2f9d",
+            "locator": {
+              "kind": "symbol",
+              "name": "StaleImportRecoveryTests"
+            }
+          },
+          "kind": "test"
         }
       ]
     }

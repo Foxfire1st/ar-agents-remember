@@ -1,0 +1,96 @@
+{
+  "admission": {
+    "criteria": [
+      "real_alternatives",
+      "constrains_future_work"
+    ],
+    "justification": "Weighed three real architectural alternatives (dispatch-time stale import recovery vs eager boot preloading vs blanket stale read refusal) and constrains future MCP startup and staleness work to preserve INV-990KQM, INV-9SKGX1, and INV-HCG93S."
+  },
+  "alternatives": [
+    {
+      "option": "Catch (ImportError, LazyToolLookupError) in wrap_registered_tool across both is_stale_build_write and sync/async dispatch, verify staleness on disk with inspect_build(..., refresh=True) off the event loop, return a structured non-publication server-build-stale refusal when stale, guard finally heap_diag import with suppress(ImportError), and re-raise non-stale failures and unrelated AttributeErrors unmodified.",
+      "reason": "Eliminates cryptic mixed-version crashes across both installed servers and editable checkouts (including within the 30-second digest cache window) with zero boot-time overhead and zero per-call steady-state checkout hashing, while preserving INV-990KQM lazy startup and INV-9SKGX1 stale read availability.",
+      "status": "chosen"
+    },
+    {
+      "option": "Eagerly preload agents_remember.mcp.tools or FORBIDDEN_MODULES at MCP server boot time.",
+      "reason": "Violates INV-990KQM / MIK-R204 rules 1, 6, and 7 and test_server_startup_imports.py FORBIDDEN_MODULES, adding +1.32s to +2.18s cold-start latency.",
+      "reconsider_when": "MCP startup latency requirements and INV-990KQM are explicitly revised to allow eager loading of operation payload modules at server boot.",
+      "status": "rejected"
+    },
+    {
+      "option": "Refuse all tool calls (including reads, dry runs, server_info, and role_message) whenever a server is stale.",
+      "reason": "Violates INV-9SKGX1, which guarantees reads, dry runs, server_info, and role_message remain usable on stale servers when their modules load cleanly.",
+      "reconsider_when": "A developer ruling withdraws stale-server read and dry-run availability under INV-9SKGX1.",
+      "status": "rejected"
+    }
+  ],
+  "consequences": [
+    "Future lazy-loading changes must preserve zero forbidden boot-time imports (INV-990KQM) and zero steady-state per-call hashing on ordinary checkout calls (INV-HCG93S).",
+    "Lazy payload lookup misses use LazyToolLookupError(AttributeError) so dispatch never swallows unrelated runtime AttributeErrors.",
+    "Import-failure refusals must never claim a publication refusal ('before publishing changes'); they state that nothing was published or changed."
+  ],
+  "context": "Long-lived MCP servers booted on an editable checkout or in-place upgraded package defer importing tool payload builders until first call (INV-990KQM / MIK-R204). When newer Python files land on disk while the server is running, the first call to an unloaded read tool can import new module files against older already-loaded modules in sys.modules and crash with a raw ImportError or lazy lookup miss.",
+  "decider": "4/4 unanimous Cross-Family Council GO (6af5a181, 9bec7b58, cb0be993, cb520b1d) + Developer direct mandate recorded in BUG-R85@v1.",
+  "id": "DEC-CVBTHQ",
+  "links": [
+    {
+      "relation": "motivated_change_to",
+      "target": "INV-9SKGX1"
+    },
+    {
+      "relation": "motivated_change_to",
+      "target": "INV-HCG93S"
+    },
+    {
+      "relation": "motivated_change_to",
+      "target": "INV-DGTQG6"
+    },
+    {
+      "relation": "motivated_change_to",
+      "target": "FAM-7EBNVZ"
+    },
+    {
+      "relation": "constrains",
+      "target": "INV-990KQM"
+    },
+    {
+      "relation": "explains",
+      "target": {
+        "id": "BUG-R85",
+        "packet": "requirements/BUG-R85-v1-stale-mcp-mixed-version-import-recovery.md",
+        "task": {
+          "path": "261112_bug-fixes-and-issue-tracking",
+          "repository": "agents-remember"
+        },
+        "version": "v1"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "BUG-R85@v1 (4/4 unanimous Cross-Family Council GO + Developer direct mandate, SHA-256 c025544e955715fd806f3d703718d2902319444e9f21267dd69d3d97cc5cf25a); Reviewer Round 1 code PASS verdict at role-reports/reviewer/c7a3b812-4e9d-4f10-8a5b-120522060001/role-launch/261112-BUG-L85-reviewer-c7a3b812-4e9d-4f10-8a5b-120522060001.md on frozen candidate tree eee811c663923d17a5a1e39538cd2d1235618ab5."
+      ],
+      "path": "261112-BUG-L85-curation-handoff.json"
+    },
+    "handoffEntry": "E-DEC-STALE-IMPORT",
+    "leaf": "261112-BUG-L85",
+    "task": "261112-BUG"
+  },
+  "revision": 1,
+  "schema": "ar-decision/v1",
+  "status": "active",
+  "supersedes": [],
+  "writer": {
+    "at": "2026-12-05T23:29:21+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261112-BUG-L85",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "d9e4c823-5f0a-4a21-9b6c-120522170001",
+    "task": "261112-BUG"
+  }
+}

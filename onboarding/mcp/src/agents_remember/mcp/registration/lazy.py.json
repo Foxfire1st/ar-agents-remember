@@ -3,8 +3,26 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "8a44a33b7d21bf257d8af143ae86666f3177c995",
-        "content": "sha256:2fce46f1fe6c693f438b91d044e45eb2c851c216a12387361f332d4e9f3c46d4",
+        "blob": "caa4dc4944a7a4197a01d07f8a062e4d7c20f1dd",
+        "content": "sha256:2607cdac3a453bd3ec8bb1ea2803878d8703a47eaa711bd71a1819e79e94fe3c",
+        "locator": {
+          "kind": "symbol",
+          "name": "LazyToolLookupError"
+        }
+      },
+      "id": "RLZ-AK39EE",
+      "invariant": "INV-9SKGX1",
+      "origin": {
+        "handoffEntry": "E-9SKGX1",
+        "leaf": "261112-BUG-L85"
+      },
+      "rationale": "Types lazy payload-builder lookup misses as an AttributeError subclass so wrap_registered_tool recovers stale lookup misses without catching unrelated runtime AttributeErrors.",
+      "role": "support"
+    },
+    {
+      "anchor": {
+        "blob": "caa4dc4944a7a4197a01d07f8a062e4d7c20f1dd",
+        "content": "sha256:daeb8eb3764753fb57a33b8c5eab9e59c321aab33cd4ee4d848944655102c416",
         "locator": {
           "kind": "symbol",
           "name": "_Tools"
@@ -26,12 +44,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8a44a33b7d21bf257d8af143ae86666f3177c995",
+            "blob": "caa4dc4944a7a4197a01d07f8a062e4d7c20f1dd",
             "content": "sha256:fae5c474fc78a8b636bbfba48a55161d44ef4b8c5a9f7c62365ad692799e9ded",
             "locator": {
-              "end": 27,
+              "end": 36,
               "kind": "line_range",
-              "start": 13
+              "start": 22
             }
           },
           "kind": "code"
@@ -39,16 +57,26 @@
       ]
     },
     "2": {
-      "note": "A name the package does not carry is searched for in its own submodules, and the package's own error is re-raised when none has it\n\nAnchor: `for path in getattr(package, \"__path__\", [])`",
+      "note": "A name the package does not carry is searched for in its own submodules, and `LazyToolLookupError(AttributeError)` is raised when none has it.",
       "targets": [
         {
           "anchor": {
-            "blob": "8a44a33b7d21bf257d8af143ae86666f3177c995",
-            "content": "sha256:5463372b88ae0961ee93174d1f7f6c6047792786d14e613ca7c38824f0ba5192",
+            "blob": "caa4dc4944a7a4197a01d07f8a062e4d7c20f1dd",
+            "content": "sha256:2607cdac3a453bd3ec8bb1ea2803878d8703a47eaa711bd71a1819e79e94fe3c",
             "locator": {
-              "end": 36,
-              "kind": "line_range",
-              "start": 28
+              "kind": "symbol",
+              "name": "LazyToolLookupError"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "caa4dc4944a7a4197a01d07f8a062e4d7c20f1dd",
+            "content": "sha256:daeb8eb3764753fb57a33b8c5eab9e59c321aab33cd4ee4d848944655102c416",
+            "locator": {
+              "kind": "symbol",
+              "name": "_Tools"
             }
           },
           "kind": "code"
@@ -60,12 +88,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8a44a33b7d21bf257d8af143ae86666f3177c995",
+            "blob": "caa4dc4944a7a4197a01d07f8a062e4d7c20f1dd",
             "content": "sha256:4509826153a58a0a552042e01b7e953906267f658ce4ca9fd715b8aa9b82bd09",
             "locator": {
-              "end": 39,
+              "end": 50,
               "kind": "line_range",
-              "start": 39
+              "start": 50
             }
           },
           "kind": "code"

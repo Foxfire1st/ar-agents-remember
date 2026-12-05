@@ -6,7 +6,7 @@
 
 ## Purpose
 
-Names the publication tool calls that an MCP server running a stale installed build must refuse, and builds that refusal answer.
+Names the publication tool calls that an MCP server running a stale installed build must refuse, and builds both the pre-dispatch publication refusal and the mixed-version lazy-import recovery refusal.
 
 ## Code Commentary
 
@@ -21,12 +21,16 @@ Names the publication tool calls that an MCP server running a stale installed bu
 
 Every other name — reads, previews, checkout work, host operations, messages and tool names this set does not list — returns `False`, so a newly added publication tool is not refused until it is named here.
 
-`stale_build_refusal(name, reading)` answers through `complete_tool_response` with `ok: false`, code `server-build-stale`, an error naming the loaded and installed digests and the remedy, and the reading as `buildCurrentness`. The remedy follows the process's declared way of serving: a seat server's error says to reconnect the tool server in this thread or reload the seat, because the seat's threads share that server and no one restarts it; every other process's error says to restart or reconnect this MCP server. Both errors add that the dashboard can be restarted if it serves the call. The answer boundary validates that payload against the shared `StaleBuildRefusalResponse` model instead of the tool's own response model, and keeps the whole stripped result as the answer.
+`stale_build_refusal(name, reading)` answers through `complete_tool_response` with `ok: false`, code `server-build-stale`, an error naming the loaded and installed digests and the seat-aware remedy from `_onto_the_installed_build()`, and the reading as `buildCurrentness`. The remedy follows the process's declared way of serving: a seat server's error says `"Reconnect the tool server in this thread, or reload the seat"`, because the seat's threads share that server and no one restarts it; every other process's error says `"Restart or reconnect this MCP server"`. The publication refusal adds `"before publishing changes, or restart the dashboard if it serves this call."`.
+
+`stale_build_import_refusal(name, reading, error=None)` builds the same `server-build-stale` envelope via `complete_tool_response` for a call whose lazy module load failed after Python files changed on disk — naming both digests, the concise error (`<Type>: <message>` when given), accurate non-publication wording (`"Nothing was published or changed."`, never `"before publishing changes"`), and the same `_onto_the_installed_build()` reconnect/restart guidance. `stale_build_import_refusal_if_stale(name, error)` reuses `current_tool_build_currentness()` when a stale installed dispatch reading is already active and otherwise calls `build_currentness.inspect_build(build_info.process_serving_build(), role=registry_role(), refresh=True)` so editable checkouts and cached-current readings within the 30 s cache window are decided on current disk files; it returns `None` when `reading.state != "stale"` so genuine non-stale failures re-raise unmodified. The answer boundary validates both refusal payloads against the shared `StaleBuildRefusalResponse` model instead of the tool's own response model, and keeps the whole stripped result as the answer.
 
 ## Evidence
 
 - The fixed publication-writer set. [1]
-- The per-tool registration wrapper consults this module only for a stale installed build, after argument validation. [8]
+
+- The per-tool registration wrapper consults `is_stale_build_write` for stale installed builds and `stale_build_import_refusal_if_stale` on caught `(ImportError, LazyToolLookupError)` failures, after argument validation. [8]
+
 - A `server-build-stale` payload validates against the shared refusal model. [9]
 - The answer boundary keeps the stripped whole result for a stale-build refusal. [10]
 - An explicit dry run is never a stale-build write. [2]
@@ -34,5 +38,7 @@ Every other name — reads, previews, checkout work, host operations, messages a
 - `citation_fix` counts unless it polls. [4]
 - `curator_coherence` counts only for the publish action. [5]
 - `task_doc` counts for every valid operation except the linkage report, imported lazily. [6]
-- The refusal answer carries code `server-build-stale`, both digests, the remedy and the reading. [7]
-- A seat server's refusal tells the caller to reconnect the tool server in this thread or reload the seat; every other process's refusal tells it to restart or reconnect this MCP server. [11]
+
+- The publication refusal answer carries code `server-build-stale`, both digests, the remedy and the reading. [7]
+- A seat server's refusal tells the caller to reconnect the tool server in this thread or reload the seat; every other process's refusal tells it to restart or reconnect this MCP server via `_onto_the_installed_build`. [11]
+- `stale_build_import_refusal` and `stale_build_import_refusal_if_stale` refresh disk currentness when no stale installed reading is active, refuse stale lazy-import failures with non-publication wording and seat-aware guidance, and return `None` for non-stale readings. [12]

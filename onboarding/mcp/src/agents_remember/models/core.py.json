@@ -200,8 +200,8 @@
         },
         {
           "anchor": {
-            "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
-            "content": "sha256:245929d58c22e9b7db1165822a9f348c37d9531b26f25b8deee37a5cb522ebae",
+            "blob": "79406b738c67657f2764743afcbc06ea0dba3618",
+            "content": "sha256:3a17dbbfe294606c54bde955434c26f2e826b1676458f96805ca2a679db6a309",
             "locator": {
               "kind": "symbol",
               "name": "inspect_build"
@@ -212,7 +212,7 @@
         },
         {
           "anchor": {
-            "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
+            "blob": "79406b738c67657f2764743afcbc06ea0dba3618",
             "content": "sha256:086a5f47f45d023905aaeabf49d2317f4602af5b73f3870cbc36b2b91150ad99",
             "locator": {
               "kind": "symbol",
@@ -237,12 +237,12 @@
         },
         {
           "anchor": {
-            "blob": "4d09398c8524be6d589e286a32c6492d29876b9b",
+            "blob": "79406b738c67657f2764743afcbc06ea0dba3618",
             "content": "sha256:960e90099097e86948d6e6eb8996a40729d97b1c01dfb38e6ca68cd10441ed94",
             "locator": {
-              "end": 92,
+              "end": 94,
               "kind": "line_range",
-              "start": 92
+              "start": 94
             },
             "path": "mcp/src/agents_remember/serving/build_currentness.py"
           },

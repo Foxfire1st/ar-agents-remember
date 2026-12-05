@@ -521,12 +521,11 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8a44a33b7d21bf257d8af143ae86666f3177c995",
-            "content": "sha256:99ef1ebc33bef5537b26a50d7cf64faed500ead678c2f51b91d46681416fa034",
+            "blob": "caa4dc4944a7a4197a01d07f8a062e4d7c20f1dd",
+            "content": "sha256:daeb8eb3764753fb57a33b8c5eab9e59c321aab33cd4ee4d848944655102c416",
             "locator": {
-              "end": 39,
-              "kind": "line_range",
-              "start": 10
+              "kind": "symbol",
+              "name": "_Tools"
             },
             "path": "mcp/src/agents_remember/mcp/registration/lazy.py"
           },

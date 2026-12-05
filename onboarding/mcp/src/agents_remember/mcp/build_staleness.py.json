@@ -3,7 +3,43 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "8da598ea3b622a7f2e7c2879a644547165a4eabd",
+        "blob": "df11b99d3870e8586912ca983b5583c1c81961a6",
+        "content": "sha256:bf8cdf0dbc8d99ab3db84b5647721e6761d267de14afefdfab3293c531c4ca68",
+        "locator": {
+          "kind": "symbol",
+          "name": "_onto_the_installed_build"
+        }
+      },
+      "id": "RLZ-1MYRM8",
+      "invariant": "INV-DGTQG6",
+      "origin": {
+        "handoffEntry": "E-DGTQG6",
+        "leaf": "261112-BUG-L85"
+      },
+      "rationale": "Single source of truth for the reconnect/reload vs restart-or-reconnect guidance shared by both stale_build_refusal and stale_build_import_refusal.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "df11b99d3870e8586912ca983b5583c1c81961a6",
+        "content": "sha256:a6446aa3603bc7ec242253aa00e433a3d9a23172c7bd1a3430bc76196ee7a3df",
+        "locator": {
+          "kind": "symbol",
+          "name": "stale_build_import_refusal_if_stale"
+        }
+      },
+      "id": "RLZ-A1B3QD",
+      "invariant": "INV-9SKGX1",
+      "origin": {
+        "handoffEntry": "E-9SKGX1",
+        "leaf": "261112-BUG-L85"
+      },
+      "rationale": "Reuses an active stale installed reading or forces a fresh disk currentness inspection via inspect_build(..., refresh=True), returning a refusal only when state is stale and None otherwise.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "df11b99d3870e8586912ca983b5583c1c81961a6",
         "content": "sha256:358dd07b38962dc95adfc4fc78cd01fc547a12b1d6a3893d54e8281327b8fbc8",
         "locator": {
           "kind": "symbol",
@@ -21,8 +57,8 @@
     },
     {
       "anchor": {
-        "blob": "8da598ea3b622a7f2e7c2879a644547165a4eabd",
-        "content": "sha256:3ff589402a9748a1d7306cae9ceb5ae4b37e2e39435f0b193fa33ccaadc07747",
+        "blob": "df11b99d3870e8586912ca983b5583c1c81961a6",
+        "content": "sha256:84e891fa39159369f9a6870c21a25c180fe4ea415b0689a938e07bde01e721ad",
         "locator": {
           "kind": "symbol",
           "name": "stale_build_refusal"
@@ -39,8 +75,44 @@
     },
     {
       "anchor": {
-        "blob": "8da598ea3b622a7f2e7c2879a644547165a4eabd",
-        "content": "sha256:3ff589402a9748a1d7306cae9ceb5ae4b37e2e39435f0b193fa33ccaadc07747",
+        "blob": "df11b99d3870e8586912ca983b5583c1c81961a6",
+        "content": "sha256:224b4a4d1f48c28437eacafa0f95ee2e074cb66b6e2ee9cf8baf61d8e1803ad9",
+        "locator": {
+          "kind": "symbol",
+          "name": "stale_build_import_refusal"
+        }
+      },
+      "id": "RLZ-P04D7Z",
+      "invariant": "INV-DGTQG6",
+      "origin": {
+        "handoffEntry": "E-DGTQG6",
+        "leaf": "261112-BUG-L85"
+      },
+      "rationale": "Emits the seat-aware reconnect/reload guidance from _onto_the_installed_build on stale lazy-import refusals.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "df11b99d3870e8586912ca983b5583c1c81961a6",
+        "content": "sha256:224b4a4d1f48c28437eacafa0f95ee2e074cb66b6e2ee9cf8baf61d8e1803ad9",
+        "locator": {
+          "kind": "symbol",
+          "name": "stale_build_import_refusal"
+        }
+      },
+      "id": "RLZ-TCBND4",
+      "invariant": "INV-9SKGX1",
+      "origin": {
+        "handoffEntry": "E-9SKGX1",
+        "leaf": "261112-BUG-L85"
+      },
+      "rationale": "Builds the structured non-publication server-build-stale refusal with both digests, seat-aware guidance, non-publication wording, and concise import error reason.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "df11b99d3870e8586912ca983b5583c1c81961a6",
+        "content": "sha256:84e891fa39159369f9a6870c21a25c180fe4ea415b0689a938e07bde01e721ad",
         "locator": {
           "kind": "symbol",
           "name": "stale_build_refusal"
@@ -62,7 +134,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8da598ea3b622a7f2e7c2879a644547165a4eabd",
+            "blob": "df11b99d3870e8586912ca983b5583c1c81961a6",
             "content": "sha256:b88ae66acb83e5d5789bcd9cb3c1f4530adffb626106ac55cc54dfc78a2234b9",
             "locator": {
               "kind": "symbol",
@@ -92,28 +164,53 @@
       ]
     },
     "11": {
-      "note": "A seat server's refusal tells the caller to reconnect the tool server in this thread or reload the seat; every other process's refusal tells it to restart or reconnect this MCP server.\n\nAnchor: `declared_serving_way`; `SEAT_SERVER`",
+      "note": "A seat server's refusal tells the caller to reconnect the tool server in this thread or reload the seat; every other process's refusal tells it to restart or reconnect this MCP server via `_onto_the_installed_build`.",
       "targets": [
         {
           "anchor": {
-            "blob": "8da598ea3b622a7f2e7c2879a644547165a4eabd",
-            "content": "sha256:aca3caa1814e3e349af2a281b47cadfe7803c39c483dee19f9dc094696a645dd",
+            "blob": "df11b99d3870e8586912ca983b5583c1c81961a6",
+            "content": "sha256:bf8cdf0dbc8d99ab3db84b5647721e6761d267de14afefdfab3293c531c4ca68",
             "locator": {
-              "end": 68,
-              "kind": "line_range",
-              "start": 62
+              "kind": "symbol",
+              "name": "_onto_the_installed_build"
             }
           },
           "kind": "code"
         },
         {
           "anchor": {
-            "blob": "8da598ea3b622a7f2e7c2879a644547165a4eabd",
-            "content": "sha256:d43fd2a6fe6d586d97eb4254e341671d85cee04deca1b982ea8aa76c31f58180",
+            "blob": "df11b99d3870e8586912ca983b5583c1c81961a6",
+            "content": "sha256:84e891fa39159369f9a6870c21a25c180fe4ea415b0689a938e07bde01e721ad",
             "locator": {
-              "end": 78,
-              "kind": "line_range",
-              "start": 74
+              "kind": "symbol",
+              "name": "stale_build_refusal"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "12": {
+      "note": "`stale_build_import_refusal` and `stale_build_import_refusal_if_stale` refresh disk currentness when no stale installed reading is active, refuse stale lazy-import failures with non-publication wording and seat-aware guidance, and return `None` for non-stale readings.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "df11b99d3870e8586912ca983b5583c1c81961a6",
+            "content": "sha256:224b4a4d1f48c28437eacafa0f95ee2e074cb66b6e2ee9cf8baf61d8e1803ad9",
+            "locator": {
+              "kind": "symbol",
+              "name": "stale_build_import_refusal"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "df11b99d3870e8586912ca983b5583c1c81961a6",
+            "content": "sha256:a6446aa3603bc7ec242253aa00e433a3d9a23172c7bd1a3430bc76196ee7a3df",
+            "locator": {
+              "kind": "symbol",
+              "name": "stale_build_import_refusal_if_stale"
             }
           },
           "kind": "code"
@@ -125,12 +222,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8da598ea3b622a7f2e7c2879a644547165a4eabd",
+            "blob": "df11b99d3870e8586912ca983b5583c1c81961a6",
             "content": "sha256:7d4e66e2a3ee54bf52ad1d80c48eb58e6344850e10da7f848b689e44d66d9a7c",
             "locator": {
-              "end": 39,
+              "end": 42,
               "kind": "line_range",
-              "start": 38
+              "start": 41
             }
           },
           "kind": "code"
@@ -142,12 +239,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8da598ea3b622a7f2e7c2879a644547165a4eabd",
+            "blob": "df11b99d3870e8586912ca983b5583c1c81961a6",
             "content": "sha256:7c4550a3dc84aa4cfb9c8c53543c3e38b6ff035a7d61d37502b56416bd85d4d5",
             "locator": {
-              "end": 41,
+              "end": 44,
               "kind": "line_range",
-              "start": 40
+              "start": 43
             }
           },
           "kind": "code"
@@ -159,12 +256,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8da598ea3b622a7f2e7c2879a644547165a4eabd",
+            "blob": "df11b99d3870e8586912ca983b5583c1c81961a6",
             "content": "sha256:fa73c532d16376056360989a1c1db633fc945039fc7207b5cc0f541d35f2f26e",
             "locator": {
-              "end": 43,
+              "end": 46,
               "kind": "line_range",
-              "start": 42
+              "start": 45
             }
           },
           "kind": "code"
@@ -176,12 +273,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8da598ea3b622a7f2e7c2879a644547165a4eabd",
+            "blob": "df11b99d3870e8586912ca983b5583c1c81961a6",
             "content": "sha256:6fe7d5a84e0dc67205399f50250c2920362652434005b6b71b32e47946a261fe",
             "locator": {
-              "end": 46,
+              "end": 49,
               "kind": "line_range",
-              "start": 44
+              "start": 47
             }
           },
           "kind": "code"
@@ -193,12 +290,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8da598ea3b622a7f2e7c2879a644547165a4eabd",
+            "blob": "df11b99d3870e8586912ca983b5583c1c81961a6",
             "content": "sha256:cb4ec89a2fdddada4276fc27e12343807d35470cced26241ff2752533b9b3125",
             "locator": {
-              "end": 54,
+              "end": 57,
               "kind": "line_range",
-              "start": 47
+              "start": 50
             }
           },
           "kind": "code"
@@ -206,16 +303,15 @@
       ]
     },
     "7": {
-      "note": "The refusal answer carries code `server-build-stale`, both digests, the remedy and the reading.\n\nAnchor: `server-build-stale`",
+      "note": "The publication refusal answer carries code `server-build-stale`, both digests, the remedy and the reading.",
       "targets": [
         {
           "anchor": {
-            "blob": "8da598ea3b622a7f2e7c2879a644547165a4eabd",
-            "content": "sha256:3ff589402a9748a1d7306cae9ceb5ae4b37e2e39435f0b193fa33ccaadc07747",
+            "blob": "df11b99d3870e8586912ca983b5583c1c81961a6",
+            "content": "sha256:84e891fa39159369f9a6870c21a25c180fe4ea415b0689a938e07bde01e721ad",
             "locator": {
-              "end": 81,
-              "kind": "line_range",
-              "start": 58
+              "kind": "symbol",
+              "name": "stale_build_refusal"
             }
           },
           "kind": "code"
@@ -223,12 +319,12 @@
       ]
     },
     "8": {
-      "note": "The per-tool registration wrapper consults this module only for a stale installed build, after argument validation.",
+      "note": "The per-tool registration wrapper consults `is_stale_build_write` for stale installed builds and `stale_build_import_refusal_if_stale` on caught `(ImportError, LazyToolLookupError)` failures, after argument validation.",
       "targets": [
         {
           "anchor": {
-            "blob": "f1c2eb61e0318bb2a848df1b5f21920d8025e2a1",
-            "content": "sha256:48c22a79603dc0f189ea2e04e1aa05ed09d6c892e9cc88c45ee316a3dc072ece",
+            "blob": "80667037e4a86f7be902415f16346c74b20dd35b",
+            "content": "sha256:0c6204f2f1789e52164243879ea15d042d6ec046d554b93da63a523142e3bad6",
             "locator": {
               "kind": "symbol",
               "name": "wrap_registered_tool"
@@ -239,7 +335,7 @@
         },
         {
           "anchor": {
-            "blob": "624533d5e0f037c18aa1a6e81f22fd4e0044c31b",
+            "blob": "2fbf00b7f8311d46580233d0910e28f7482bb21c",
             "content": "sha256:d7539f867fd673402d0df19dac3ed4123cfd2dd1e5a68c02cb17778d7e3dc58b",
             "locator": {
               "kind": "symbol",

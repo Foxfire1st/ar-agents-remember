@@ -79,8 +79,20 @@
       "targets": [
         {
           "anchor": {
-            "blob": "8da598ea3b622a7f2e7c2879a644547165a4eabd",
-            "content": "sha256:3ff589402a9748a1d7306cae9ceb5ae4b37e2e39435f0b193fa33ccaadc07747",
+            "blob": "df11b99d3870e8586912ca983b5583c1c81961a6",
+            "content": "sha256:bf8cdf0dbc8d99ab3db84b5647721e6761d267de14afefdfab3293c531c4ca68",
+            "locator": {
+              "kind": "symbol",
+              "name": "_onto_the_installed_build"
+            },
+            "path": "mcp/src/agents_remember/mcp/build_staleness.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "df11b99d3870e8586912ca983b5583c1c81961a6",
+            "content": "sha256:84e891fa39159369f9a6870c21a25c180fe4ea415b0689a938e07bde01e721ad",
             "locator": {
               "kind": "symbol",
               "name": "stale_build_refusal"
@@ -295,7 +307,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "624533d5e0f037c18aa1a6e81f22fd4e0044c31b",
+            "blob": "2fbf00b7f8311d46580233d0910e28f7482bb21c",
             "content": "sha256:d7b2502ac42a992b50a0876c71cad65ac4eabfdf971806c67ab93d73a5a0941b",
             "locator": {
               "kind": "symbol",
@@ -307,7 +319,7 @@
         },
         {
           "anchor": {
-            "blob": "624533d5e0f037c18aa1a6e81f22fd4e0044c31b",
+            "blob": "2fbf00b7f8311d46580233d0910e28f7482bb21c",
             "content": "sha256:5a70eb248e7820b1a6d522d85274913c07f1fb0f50d6a1bbf8fa8163c6fd2501",
             "locator": {
               "kind": "symbol",

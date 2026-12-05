@@ -142,12 +142,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "624533d5e0f037c18aa1a6e81f22fd4e0044c31b",
+            "blob": "2fbf00b7f8311d46580233d0910e28f7482bb21c",
             "content": "sha256:292c435ffd64ea06fa1db6431391616501c3ee8852916d05fb2b6cebf4a0ae97",
             "locator": {
-              "end": 585,
+              "end": 589,
               "kind": "line_range",
-              "start": 574
+              "start": 578
             },
             "path": "mcp/src/agents_remember/mcp/server.py"
           },

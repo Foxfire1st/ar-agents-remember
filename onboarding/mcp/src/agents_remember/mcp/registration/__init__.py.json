@@ -4,14 +4,15 @@
   "realizes": [],
   "references": {
     "1": {
-      "note": "`create_server` iterates the ordinary registrar tuple.\n\nAnchor: `create_server`",
+      "note": "`create_server` iterates the ordinary registrar tuple.",
       "targets": [
         {
           "anchor": {
-            "blob": "624533d5e0f037c18aa1a6e81f22fd4e0044c31b",
-            "content": "sha256:ccacc50abbe1b57cbe1d3863a3484daa9341adc3e83b47f276d75d9ff1db2d17",
+            "blob": "2fbf00b7f8311d46580233d0910e28f7482bb21c",
+            "content": "sha256:25ca62173ceec77b75fe2de928d50da9009745d3ca464af61d7c7bef49f93561",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "create_server"
             },
             "path": "mcp/src/agents_remember/mcp/server.py"
           },
