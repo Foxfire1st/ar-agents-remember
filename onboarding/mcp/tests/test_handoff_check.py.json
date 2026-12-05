@@ -1,5 +1,24 @@
 {
   "path": "mcp/tests/test_handoff_check.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "0848bfdf8f192a961808a05b4bf741656d0d80b2",
+        "content": "sha256:1611d765a472a76a2db9f51f7d368fe0f55f34e04ed264d341ec166a404529a5",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_curator_handoff_ingestion_single_read_budget_skeleton_and_commit_guidance"
+        }
+      },
+      "facet": "Proves curator-handoff-ingestion.md stays <= 36 KiB raw and <= 42 KiB formatted with the top-of-file JSON skeleton and direct commit: true guidance.",
+      "id": "PRF-M95KDF",
+      "invariant": "INV-CNQYHW",
+      "origin": {
+        "handoffEntry": "L2-W8",
+        "leaf": "261204-CUR-L2"
+      }
+    }
+  ],
   "realizes": [],
   "references": {
     "1": {
@@ -7,7 +26,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "289f783d659c5db9f2e3e76e6a8dfefcfdbfd234",
+            "blob": "0848bfdf8f192a961808a05b4bf741656d0d80b2",
             "content": "sha256:ef9749d14c1d4e5e4a113324a7fad60bc2885a1c21d3631541ef2d1702b8656a",
             "locator": {
               "kind": "symbol",
@@ -23,12 +42,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "289f783d659c5db9f2e3e76e6a8dfefcfdbfd234",
+            "blob": "0848bfdf8f192a961808a05b4bf741656d0d80b2",
             "content": "sha256:1564d0f0f3b4d9c8809b4685e8756ff07bc7318599a751a2bf80d0e21d35ce3b",
             "locator": {
-              "end": 300,
+              "end": 307,
               "kind": "line_range",
-              "start": 250
+              "start": 257
             }
           },
           "kind": "test"
@@ -40,7 +59,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "289f783d659c5db9f2e3e76e6a8dfefcfdbfd234",
+            "blob": "0848bfdf8f192a961808a05b4bf741656d0d80b2",
             "content": "sha256:01ddf2d827a953b24847de4e7ce4a120f4944501b27564cd704b6b11214d4a68",
             "locator": {
               "kind": "symbol",

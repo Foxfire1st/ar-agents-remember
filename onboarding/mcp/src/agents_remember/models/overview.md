@@ -702,7 +702,7 @@ Curator coherence keeps semantic revision, attempt, immutable record, stable aut
 - RecordRow requires revision; effect and because keep their separate disposition-dependent and optional rules. [340]
 
 
-- **Retained historical source account — superseded by the current route account:** Curator coherence keeps semantic revision, attempt, immutable record, stable authority, snapshot, and action request identities separate and exact. [75]
+- Retained historical source account — superseded by the current route account: Curator coherence keeps semantic revision, attempt, immutable record, stable authority, snapshot, and action request identities separate and exact. [75]
 
 - The dashboard launcher carries modeId and role-start tool inputs omit mode. Permission-bearing start-call features still refuse. [341]
 

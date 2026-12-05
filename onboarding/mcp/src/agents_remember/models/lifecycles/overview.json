@@ -139,15 +139,16 @@
       ]
     },
     "14": {
-      "note": "Publication inputs, refusal text, record coverage and evidence custody have deciding predicates.\n\nAnchor: `CuratorCoherenceRequest._action_has_one_input_shape`; `CuratorCoherenceRecord._judgments_cover_candidates_exactly`",
+      "note": "Publication inputs, refusal text, record coverage and evidence custody have deciding predicates.",
       "targets": [
         {
           "anchor": {
-            "blob": "efc71960471afd1edde992b471219657394fc651",
+            "blob": "523c0255f3e58ef5b975f3fc1eec5313fee75525",
             "content": "sha256:1b0f109e9d0b9776c0155281ec86ef05d3ef91fdc74e82f1fb5e6f3552103747",
             "locator": {
-              "kind": "symbol",
-              "name": "publication_refusal"
+              "end": 456,
+              "kind": "line_range",
+              "start": 432
             },
             "path": "mcp/src/agents_remember/models/lifecycles/curator_coherence.py"
           },
@@ -155,24 +156,12 @@
         },
         {
           "anchor": {
-            "blob": "efc71960471afd1edde992b471219657394fc651",
+            "blob": "523c0255f3e58ef5b975f3fc1eec5313fee75525",
             "content": "sha256:f28f70cfd17ca791ca4d58f5139169884a61845842f7c08db66bfbeee7ac0794",
             "locator": {
-              "kind": "symbol",
-              "name": "CuratorCoherenceRecordedJudgment"
-            },
-            "path": "mcp/src/agents_remember/models/lifecycles/curator_coherence.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "efc71960471afd1edde992b471219657394fc651",
-            "content": "sha256:9af8b5e249af164d85c05628d2a0f81dd645d1f02668e3e1039b8f98241476a2",
-            "locator": {
-              "end": 577,
+              "end": 228,
               "kind": "line_range",
-              "start": 564
+              "start": 206
             },
             "path": "mcp/src/agents_remember/models/lifecycles/curator_coherence.py"
           },
@@ -180,7 +169,20 @@
         },
         {
           "anchor": {
-            "blob": "efc71960471afd1edde992b471219657394fc651",
+            "blob": "523c0255f3e58ef5b975f3fc1eec5313fee75525",
+            "content": "sha256:08acf136080c332ca8d8371e36c67a0334c011d869b3c3aa93d6d4921743313b",
+            "locator": {
+              "end": 612,
+              "kind": "line_range",
+              "start": 589
+            },
+            "path": "mcp/src/agents_remember/models/lifecycles/curator_coherence.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "523c0255f3e58ef5b975f3fc1eec5313fee75525",
             "content": "sha256:69e80138b15eb74f18f6ed0414b87c54e0bd0699a0a2aa083ca272fa6a7849dd",
             "locator": {
               "end": 306,
@@ -198,8 +200,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fa6129979a8e82276b5e6b9cb20a7f9ea4a48cba",
-            "content": "sha256:23536224bcc5dc1d36955a44793da1c70344126e5a7f714f428ad67d6f3f2690",
+            "blob": "3571d01b5bf85090467f77f217b2e87b5ece6289",
+            "content": "sha256:927b9fe75cd4aca61f20997a865606ffdbc018c94c2499bdcf92e186c9f86d1a",
             "locator": {
               "kind": "symbol",
               "name": "_prepare"
@@ -492,7 +494,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "efc71960471afd1edde992b471219657394fc651",
+            "blob": "523c0255f3e58ef5b975f3fc1eec5313fee75525",
             "content": "sha256:114474082c12efcd5ad324b6483bdbd8307fc8a80e96b25ac82bde7ad5a28951",
             "locator": {
               "kind": "symbol",
@@ -509,7 +511,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "efc71960471afd1edde992b471219657394fc651",
+            "blob": "523c0255f3e58ef5b975f3fc1eec5313fee75525",
             "content": "sha256:8e635700f6acec931de69f04ddafb50dc72fb6d74d6ebceadaa83e037128d5c0",
             "locator": {
               "kind": "symbol",

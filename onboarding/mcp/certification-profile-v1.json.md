@@ -69,6 +69,7 @@ The exact source declarations below establish the current behavior; this invento
 - 44 report paths include 28 rail-evidence captures; the retired Codex probe rail and its rail-evidence capture are gone, its optional codex-probe.json path remains declared, and no ambient or teardown publication exists. [4]
 
 - Full/targeted/local selections and explicit applicability. [5]
+
 - Current source-owned selector configuration digest [6]
 
 ### Cross-Repo References

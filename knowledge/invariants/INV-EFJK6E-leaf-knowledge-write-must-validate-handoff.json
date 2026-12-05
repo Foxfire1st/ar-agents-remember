@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Guarded by test_parse_refused_commit_skips_worklist_and_index_and_validate_refusal_skips_questions and prevents parse-invalid handoffs from incurring worklist/index overhead or reversing writer->file_briefs layering."
+  },
+  "applicability": "Leaf knowledge_write and CLI knowledge-ingest runs routed through knowledge_write_route.py::leaf_write_report.",
+  "conditions": [
+    "_handoff_refusal validates handoff shape before resolve_leaf_worklist and index_before_write.",
+    "index_before_write remains owned by the route layer without reversing writer->file_briefs layering."
+  ],
+  "exclusions": [
+    "Wave and crossing routes, which have no leaf worklist."
+  ],
+  "id": "INV-EFJK6E",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_leaf_worklist_on_demand.py::test_parse_refused_commit_skips_worklist_and_index_and_validate_refusal_skips_questions"
+      ],
+      "path": "261204-CUR-L2-curator-handoff.json"
+    },
+    "handoffEntry": "L2-W1",
+    "leaf": "261204-CUR-L2",
+    "task": "261204-CUR"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Leaf knowledge_write must validate handoff structure via _handoff_refusal before resolve_leaf_worklist or index_before_write runs, keeping index_before_write inside the route without reversing layering.",
+  "supersedes": [],
+  "title": "Leaf knowledge_write validates handoff structure before worklist or index",
+  "writer": {
+    "at": "2026-12-05T06:46:48+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261204-CUR-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "720983f6-9a09-4c8c-bc1c-e7c03ce88f7c",
+    "task": "261204-CUR"
+  }
+}

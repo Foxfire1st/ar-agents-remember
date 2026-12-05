@@ -409,12 +409,12 @@
         },
         {
           "anchor": {
-            "blob": "ceb7522bd6fc0d82fd14dd7a603e3fd782707f36",
-            "content": "sha256:f29abc65adc6897d368884b642b99ccdf5dd964dd3a1923daa8057b4083f9532",
+            "blob": "cdc74094b60631a81f5b65aa8e185831a3d6e315",
+            "content": "sha256:44ec00ebaa3b8f2684b999c637650e70140037e4390b9bceb4751ce16e6d6745",
             "locator": {
-              "end": 468,
+              "end": 470,
               "kind": "line_range",
-              "start": 444
+              "start": 445
             },
             "path": "mcp/src/agents_remember/application/knowledge_gate/predicates.py"
           },
@@ -423,33 +423,11 @@
         {
           "anchor": {
             "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
-            "content": "sha256:a9ce0154bceaa1f9de90686202afce80831ad1f1264b3a7a1e092b63474d9793",
+            "content": "sha256:004eaec241ee021d0254611ce7b670d4cc67d949a2eaee3e1d0a9d3539ba1722",
             "locator": {
-              "end": 876,
+              "end": 957,
               "kind": "line_range",
-              "start": 856
-            },
-            "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "ceb7522bd6fc0d82fd14dd7a603e3fd782707f36",
-            "content": "sha256:90315b3159f78f118136bd247d97897bb70f9b537e548f34876964fa185ae5a4",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_gate/predicates.py"
-          },
-          "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "3858d41f52cba49bb44b9c4dd882e7aa2236d905",
-            "content": "sha256:a0cc21ed0505038e5f0d07884fe190d881cff41052d37c860d72c49d023792b2",
-            "locator": {
-              "kind": "file"
+              "start": 946
             },
             "path": "mcp/src/agents_remember/application/memory_quality/controller.py"
           },

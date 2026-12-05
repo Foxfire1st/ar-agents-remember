@@ -3,8 +3,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "731e63357b77e1581da4fedd83edc6e417bef6c3",
-        "content": "sha256:11a2faadc91a26adaac01ec555d988513c91679f75b6e04cb15f513e559ad723",
+        "blob": "985e0b978a2fb0ad458540b2841fd2f0f72e8c97",
+        "content": "sha256:ffdfe1c78b0e60e800d852d70ba093c4b56a4e39b4f009959572ad256ef62d71",
+        "locator": {
+          "kind": "file"
+        }
+      },
+      "id": "RLZ-HX636Z",
+      "invariant": "INV-CNQYHW",
+      "origin": {
+        "handoffEntry": "L2-W8",
+        "leaf": "261204-CUR-L2"
+      },
+      "rationale": "Documents the single-seat curation workflow, stands_on_patch, explicit keep, touched_record write-time pre-check, and live-validated coherence closeoutReady semantics.",
+      "role": "presentation"
+    },
+    {
+      "anchor": {
+        "blob": "985e0b978a2fb0ad458540b2841fd2f0f72e8c97",
+        "content": "sha256:ffdfe1c78b0e60e800d852d70ba093c4b56a4e39b4f009959572ad256ef62d71",
         "locator": {
           "kind": "file"
         }
@@ -20,8 +37,8 @@
     },
     {
       "anchor": {
-        "blob": "731e63357b77e1581da4fedd83edc6e417bef6c3",
-        "content": "sha256:11a2faadc91a26adaac01ec555d988513c91679f75b6e04cb15f513e559ad723",
+        "blob": "985e0b978a2fb0ad458540b2841fd2f0f72e8c97",
+        "content": "sha256:ffdfe1c78b0e60e800d852d70ba093c4b56a4e39b4f009959572ad256ef62d71",
         "locator": {
           "kind": "file"
         }

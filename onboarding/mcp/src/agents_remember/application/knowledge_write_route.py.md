@@ -23,7 +23,7 @@ The leaf route establishes the contract's recorded memory base before passing it
 - `load_leaf_contract` reads the enclosure contract and answers the contract or a refusal string;
   `leaf_owner` and `handoff_label` name the record's owner and the hand-off document for `origin`.
 - `leaf_write_report` assembles the leaf run: the converted check, the contract, the hand-off document
-  (`read_handoff_document`), the leaf's decisions (`leaf_decisions` → `DecisionResolver`), the leaf's memory
+  (`read_handoff_document`), fail-fast parse validation via `_handoff_refusal` (calling `handoff.read_handoff` **before** `resolve_leaf_worklist` and `index_before_write` so parse refusals return immediately without worklist or index cost while keeping `index_before_write` in the route), the leaf's decisions (`leaf_decisions` → `DecisionResolver`), the leaf's memory
   base (`_leaf_memory_base`), on-demand leaf worklist resolution (`leaf_worklist_resolver.py::resolve_leaf_worklist`, which reuses a persisted `knowledge-worklist.json` only when current against live sides and task inputs — with fail-closed `K_B`-only fallback via `_only_missing_memory_base` / `_matches_without_memory_base` — and otherwise recomputes in memory with `persist=False` inside `capture_candidate_side()` without writing `knowledge-worklist.json`, forwarding pre-parsed models into `write_knowledge`) and, when a
   `raise` row needs one, the question port (`LeafQuestions`).
 - `LeafQuestions` publishes a raised question through `task_doc` with the settings the **caller** supplies —

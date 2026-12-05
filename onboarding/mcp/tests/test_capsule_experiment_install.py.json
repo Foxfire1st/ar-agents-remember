@@ -143,14 +143,29 @@
       ]
     },
     "17": {
-      "note": "The lifecycle catalog lists this module as an exact consumer of `mcp/tests/_user_settings_guard.py` and `mcp/tests/fixtures/repository_profiles/node/package-lock.json`.",
+      "note": "The lifecycle catalog lists this module as an exact consumer of mcp/tests/_user_settings_guard.py and mcp/tests/fixtures/repository_profiles/node/package-lock.json.",
       "targets": [
         {
           "anchor": {
-            "blob": "2740b0c3e4282ba58d45d54494f4761a43ff8bdd",
-            "content": "sha256:042ac1c0ab05a1c0d4faad83afabf0ca7594c2c34f2be00a941cdd5d917bf9dc",
+            "blob": "02c39f0da59247d710e534ae2c7aaae70596c473",
+            "content": "sha256:8aa653741ca100107c6ee856e46833701459dcda97c6c5b6c5f93627dc19024d",
             "locator": {
-              "kind": "file"
+              "end": 168,
+              "kind": "line_range",
+              "start": 168
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "02c39f0da59247d710e534ae2c7aaae70596c473",
+            "content": "sha256:8aa653741ca100107c6ee856e46833701459dcda97c6c5b6c5f93627dc19024d",
+            "locator": {
+              "end": 2796,
+              "kind": "line_range",
+              "start": 2796
             },
             "path": "mcp/tests/evidence-lifecycle.toml"
           },

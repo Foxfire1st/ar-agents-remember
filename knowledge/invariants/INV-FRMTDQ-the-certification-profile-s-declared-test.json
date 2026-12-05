@@ -27,23 +27,20 @@
     "leaf": "261125-DEP-L26",
     "task": "261125-DEP"
   },
-  "revision": 2,
+  "revision": 3,
   "schema": "ar-invariant/v1",
-  "statement": "The certification profile's declared test consumers are exactly the tests the source observes reading it (197 after the repair, once L10 added `mcp/tests/test_tool_progress.py` and the tip maintenance commit `9366a2c17` declared it), so the ownership graph resolves the declaration instead of refusing it as lifecycle-consumer-mismatch.",
+  "statement": "The certification profile's declared test consumers are exactly the tests the source observes reading it (198 after adding mcp/tests/test_l2_it2_coherence.py, with selectors[0].configurationDigest and profileDigest refreshed and all 28 lockDigest values preserved), so the ownership graph resolves the declaration instead of refusing it as lifecycle-consumer-mismatch.",
   "supersedes": [],
   "title": "Certification-profile consumers equal the source-observed set",
   "writer": {
-    "at": "2026-11-29T07:20:51+01:00",
+    "at": "2026-12-05T06:46:48+01:00",
     "by": "agent",
-    "effort": "unknown",
-    "harness": "hermes",
-    "leaf": "261125-DEP-L20",
-    "model": "deepseek:deepseek-flash",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261204-CUR-L2",
+    "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "1cd6cc6f-c4eb-43e4-8870-98d12d57fb61",
-    "task": "261125-DEP",
-    "unknown": {
-      "effort": "the launch receipt does not hold the effort"
-    }
+    "seat": "720983f6-9a09-4c8c-bc1c-e7c03ce88f7c",
+    "task": "261204-CUR"
   }
 }

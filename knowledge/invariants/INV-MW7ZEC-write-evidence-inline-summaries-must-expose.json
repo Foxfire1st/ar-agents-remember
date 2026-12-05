@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans tool_inline_summaries.py and knowledge_writer/case_proof.py and is guarded by worst-case MIK-R110 token-bound and bare-file proof reconciliation tests."
+  },
+  "applicability": "knowledge_write inline evidenceSummary projection and case_proof.py cited-test reconciliation.",
+  "conditions": [
+    "missingSamples carries entryId, full test spelling up to WRITE_EVIDENCE_TEST_MAX_CHARS=200 chars, and state alongside nextAction.",
+    "Bare TestFileMention suppression applies only when entry.proofs already proves at least one case in that file, never loosening proof_written counts."
+  ],
+  "exclusions": [
+    "Full writer reports written to disk, which retain raw evidence arrays."
+  ],
+  "id": "INV-MW7ZEC",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_tool_inline_summaries.py::test_knowledge_write_mik_r110_worst_case_200_char_evidence_and_problems_fits_bound"
+      ],
+      "path": "261204-CUR-L2-curator-handoff.json"
+    },
+    "handoffEntry": "L2-W2",
+    "leaf": "261204-CUR-L2",
+    "task": "261204-CUR"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Write-evidence inline summaries must expose actionable needs_facet samples with entryId, full test spelling up to 200 characters, and nextAction, while cited_test suppresses redundant bare file mentions only when entry proofs already cover cases in that file without loosening proof_written accounting.",
+  "supersedes": [],
+  "title": "Write-evidence summaries emit entryId/nextAction and reconcile bare mentions",
+  "writer": {
+    "at": "2026-12-05T06:46:48+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261204-CUR-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "720983f6-9a09-4c8c-bc1c-e7c03ce88f7c",
+    "task": "261204-CUR"
+  }
+}

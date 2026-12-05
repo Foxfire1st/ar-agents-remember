@@ -2222,7 +2222,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e67958b20daedd710517f65fbc05b7fd73927f9b",
+            "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
             "content": "sha256:a112b2c3820ab58c029bff65415f3dd36e0fdcb72fc9d69ca74a838382440604",
             "locator": {
               "kind": "symbol",
@@ -2239,7 +2239,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "868c6c6c157e1a9ea249766adb0cf5a917137fad",
+            "blob": "75d9d88f6d887f6eb321c31cadd4aba2fa68a554",
             "content": "sha256:ddc54a1d609b26aa73aab617bb80e631c4b24c0510c9aa059a1015bb8f084f8c",
             "locator": {
               "kind": "symbol",
@@ -2587,7 +2587,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3da926a9f016c622d4e9397a7fddb57437ef13e7",
+            "blob": "f2f85148262dd47f1308b35c5f2077180f405dec",
             "content": "sha256:96bc0c55d923fccac492c445b50588764bef6161f5e9ff78f1cf723a3c302e62",
             "locator": {
               "kind": "symbol",
@@ -2599,7 +2599,7 @@
         },
         {
           "anchor": {
-            "blob": "3da926a9f016c622d4e9397a7fddb57437ef13e7",
+            "blob": "f2f85148262dd47f1308b35c5f2077180f405dec",
             "content": "sha256:ce1a7e9d1de20f3e03a8e38b4cfc3e085db082b5646c9b81f638d73e52c12186",
             "locator": {
               "kind": "symbol",
@@ -2652,7 +2652,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "183e8a73ca46ecc71a12e0176a7bb318d7efb9f0",
+            "blob": "1015af0828108cc7c47332b76833502ad3399dbb",
             "content": "sha256:5d6c940c8baeb801aea32abf3fcb5070a4ff0b9e68d006b6d7712d56afba0181",
             "locator": {
               "end": 24,
@@ -3315,12 +3315,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e67958b20daedd710517f65fbc05b7fd73927f9b",
+            "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
             "content": "sha256:ee024c46e11dd69a99ae879a6178508692907da75e6bea6bc285903adf52d5b2",
             "locator": {
-              "end": 291,
+              "end": 292,
               "kind": "line_range",
-              "start": 285
+              "start": 286
             },
             "path": "mcp/src/agents_remember/application/knowledge_write_route.py"
           },
@@ -3328,12 +3328,12 @@
         },
         {
           "anchor": {
-            "blob": "e67958b20daedd710517f65fbc05b7fd73927f9b",
-            "content": "sha256:90697ae8cc134437ffa87e2c250d3054797675cebf67b6b1d6d6b0c0a0eefd7c",
+            "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
+            "content": "sha256:35ff3e3d5b94e10c0b04db7893f3f4239235faa3f4cfd304554e94d2f2f28156",
             "locator": {
-              "end": 401,
+              "end": 424,
               "kind": "line_range",
-              "start": 346
+              "start": 365
             },
             "path": "mcp/src/agents_remember/application/knowledge_write_route.py"
           },
@@ -4238,7 +4238,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "50c060c0be721b5d29e571dda8bcf1500f742087",
+            "blob": "64df65b78a76b3a932684a8a180a05511527a492",
             "content": "sha256:3b05264c61e0963c6435de4b2d097372feb06bfc2632913c714f3d21f726fdb9",
             "locator": {
               "end": 28,
@@ -4717,7 +4717,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e67958b20daedd710517f65fbc05b7fd73927f9b",
+            "blob": "dd6975f5ba1086803ed0c0f559cc44ff6de543cc",
             "content": "sha256:a112b2c3820ab58c029bff65415f3dd36e0fdcb72fc9d69ca74a838382440604",
             "locator": {
               "kind": "symbol",
@@ -4751,7 +4751,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3da926a9f016c622d4e9397a7fddb57437ef13e7",
+            "blob": "f2f85148262dd47f1308b35c5f2077180f405dec",
             "content": "sha256:83134ee5dc47b605c8a1ca03b4b36d2212655972487faec7b23598b73d442c88",
             "locator": {
               "kind": "symbol",
@@ -5227,12 +5227,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ceb7522bd6fc0d82fd14dd7a603e3fd782707f36",
+            "blob": "cdc74094b60631a81f5b65aa8e185831a3d6e315",
             "content": "sha256:e649894afd7b9e62df54a712b563d037ff37d821a56d18025254434e4d13f71b",
             "locator": {
-              "end": 354,
+              "end": 355,
               "kind": "line_range",
-              "start": 346
+              "start": 347
             },
             "path": "mcp/src/agents_remember/application/knowledge_gate/predicates.py"
           },
@@ -5823,8 +5823,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "85d8b83e36d2aba7048366396e8ed106b5f2c93e",
-            "content": "sha256:46e3e4786b4527eb0c171bb1106b3729b770536b9c93b73a7a275e5df998fab1",
+            "blob": "3e6aaf0094ebdadffa29d701dde6c45f78ad7565",
+            "content": "sha256:51262906814bfa0ef10ad8a057fc2225f6aa740b27a2effbc8375d0c163aea15",
             "locator": {
               "kind": "file"
             },
@@ -7052,16 +7052,16 @@
       ]
     },
     "68": {
-      "note": "**Retained historical source account — superseded by the current route account:** The package template copy's proof guidance (`proofs`, line-range case proofs, and `A case that does not run proves nothing`).",
+      "note": "**Retained historical source account — superseded by the current route account:** The package template copy's proof guidance (`proofs`, line-range case proofs, and the rule that cases that do not run prove nothing and refuse).",
       "targets": [
         {
           "anchor": {
-            "blob": "453ac8851a1f8d0c00049259553b1147d766bb18",
-            "content": "sha256:eafaede3fe676d388a1d1fcd20b69899f48a451e63e36a3dead0b089c87ff74a",
+            "blob": "5f9134bb37ae6f49ec9cace92e53ea603df1ed4e",
+            "content": "sha256:0ee60e3eeb4fdf59686da1133882e15127a526f58876bf27d1668254eb4774dd",
             "locator": {
-              "end": 250,
+              "end": 152,
               "kind": "line_range",
-              "start": 231
+              "start": 151
             },
             "path": "mcp/src/agents_remember/package_data/runtime/skills/l-01-agent-lifecycles/templates/curator-handoff-ingestion.md"
           },
@@ -7254,7 +7254,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "868c6c6c157e1a9ea249766adb0cf5a917137fad",
+            "blob": "75d9d88f6d887f6eb321c31cadd4aba2fa68a554",
             "content": "sha256:ddc54a1d609b26aa73aab617bb80e631c4b24c0510c9aa059a1015bb8f084f8c",
             "locator": {
               "kind": "symbol",

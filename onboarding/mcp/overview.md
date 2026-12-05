@@ -581,7 +581,7 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/cli/dashboard.py:2
 - The leaf imports the single recomputation owner from leaf_completion: it computes and persists the worklist, names Git failures as git and turns other failures into an incomplete result; leaf_worklist can receive the gate's exact candidate trees. [65]
 - **Retained historical source account — superseded by the current route account:** The two readings of proofs. [67]
 
-- **Retained historical source account — superseded by the current route account:** The package template copy's proof guidance (`proofs`, line-range case proofs, and `A case that does not run proves nothing`). [68]
+- **Retained historical source account — superseded by the current route account:** The package template copy's proof guidance (`proofs`, line-range case proofs, and the rule that cases that do not run prove nothing and refuse). [68]
 
 - **Retained historical source account — superseded by the current route account:** The command converts, validates before writing, and commits nothing. [70]
 - **Retained historical source account — superseded by the current route account:** The pinned conversion-format version. [71]

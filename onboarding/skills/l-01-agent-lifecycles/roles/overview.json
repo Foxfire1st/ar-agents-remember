@@ -183,12 +183,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "453ac8851a1f8d0c00049259553b1147d766bb18",
-            "content": "sha256:2cc04074e2b8b952374bfb92cc248bd6cd66ab87112c84d938b25a6132c3daa9",
+            "blob": "5f9134bb37ae6f49ec9cace92e53ea603df1ed4e",
+            "content": "sha256:da24b51537096b2c7c64a97f4a4b143a974e2d7ddf28c025060f6acbadcd9338",
             "locator": {
-              "end": 451,
+              "end": 242,
               "kind": "line_range",
-              "start": 442
+              "start": 242
             },
             "path": "skills/l-01-agent-lifecycles/templates/curator-handoff-ingestion.md"
           },
@@ -832,12 +832,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "453ac8851a1f8d0c00049259553b1147d766bb18",
-            "content": "sha256:1aad1cfc37677ed7d98de5a2e2ac19f6444b48502cb8edd3e69746d310379a71",
+            "blob": "5f9134bb37ae6f49ec9cace92e53ea603df1ed4e",
+            "content": "sha256:6ec612bdc03bfcf32160b496b7994eceabd969317c1d5939e87e0d1d512884da",
             "locator": {
-              "end": 42,
+              "end": 90,
               "kind": "line_range",
-              "start": 42
+              "start": 90
             },
             "path": "skills/l-01-agent-lifecycles/templates/curator-handoff-ingestion.md"
           },
@@ -845,12 +845,12 @@
         },
         {
           "anchor": {
-            "blob": "453ac8851a1f8d0c00049259553b1147d766bb18",
-            "content": "sha256:9e671c63acc84a0cca3f697ef47c62b5b1e52f85b34c3dcd9660088354f7386e",
+            "blob": "5f9134bb37ae6f49ec9cace92e53ea603df1ed4e",
+            "content": "sha256:52c3e2479951df28d70d5d303cd75fc8d0cab139b9778078477b4903aabdf296",
             "locator": {
-              "end": 62,
+              "end": 94,
               "kind": "line_range",
-              "start": 55
+              "start": 94
             },
             "path": "skills/l-01-agent-lifecycles/templates/curator-handoff-ingestion.md"
           },
@@ -876,8 +876,8 @@
         },
         {
           "anchor": {
-            "blob": "183e8a73ca46ecc71a12e0176a7bb318d7efb9f0",
-            "content": "sha256:3efb11749db78e787c079a20eaa95e3cbe349ffe36bfea36b84e1719aca5d39b",
+            "blob": "1015af0828108cc7c47332b76833502ad3399dbb",
+            "content": "sha256:286fc779a811b0378b356c6e112daa94e45a9c001d2054dfe8b938c53917642e",
             "locator": {
               "end": 30,
               "kind": "line_range",
@@ -907,7 +907,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6f5e1bb78325d52e5c92d05bd96a32881f08d60a",
+            "blob": "e320177c0bb18bfd40a8e84058030c68ef880a2d",
             "content": "sha256:ac22b53e275d878c2d4b733aa5c52129092dfb41d440fc7198b52082bce46312",
             "locator": {
               "end": 11,
@@ -1099,7 +1099,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "183e8a73ca46ecc71a12e0176a7bb318d7efb9f0",
+            "blob": "1015af0828108cc7c47332b76833502ad3399dbb",
             "content": "sha256:5d6c940c8baeb801aea32abf3fcb5070a4ff0b9e68d006b6d7712d56afba0181",
             "locator": {
               "end": 24,
@@ -1541,7 +1541,7 @@
         },
         {
           "anchor": {
-            "blob": "183e8a73ca46ecc71a12e0176a7bb318d7efb9f0",
+            "blob": "1015af0828108cc7c47332b76833502ad3399dbb",
             "content": "sha256:a9ac1770cddef11b9eb0e64f955ae8cd943b9323c1e9fdb7436d0d72132d4052",
             "locator": {
               "end": 24,
@@ -1694,8 +1694,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "183e8a73ca46ecc71a12e0176a7bb318d7efb9f0",
-            "content": "sha256:bc19b5c898f1ca2321a7d0470fc85a7400f77cc6e6c254b437107a0a94f05da3",
+            "blob": "1015af0828108cc7c47332b76833502ad3399dbb",
+            "content": "sha256:04a170135a2b29c49867e688bc4786a213454b01c7f2f4f12482758bf4cd359c",
             "locator": {
               "end": 19,
               "kind": "line_range",
@@ -1751,7 +1751,7 @@
         },
         {
           "anchor": {
-            "blob": "183e8a73ca46ecc71a12e0176a7bb318d7efb9f0",
+            "blob": "1015af0828108cc7c47332b76833502ad3399dbb",
             "content": "sha256:94c215efd27c4eb454dde4bb8a80c1f8f8b1c20d88d17ae46b5ef872fdf483cb",
             "locator": {
               "end": 30,

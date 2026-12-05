@@ -56,7 +56,7 @@ The attestation has optional `measuredReportSha256`; the record has optional `me
 
 Curator source candidates and judgments use the `(sourceFile, onboardingFile, classification)` identity. Record validation requires unique candidates, unique judgments and exact set equality. Requirement revision, delivery attempt, candidate trees, attestation digests, record digest and predecessor-authority digest remain separate cells.
 
-`PUBLICATION_MEMBERS` declares the nine non-null publication inputs in request order, including the semantic requirement revision, delivery attempt and expected task intent. `JUDGMENTS_MEMBER` names the separate judgment content input; review assessments are another optional content collection. The publish validator, missing-field refusal and prepare input statement consume the declaration. Non-publish actions refuse supplied publication-only fields, and `freeze_snapshot` has its own refusal. The current refusal says `missing ` followed by field names; it does not use the former prose's `missing:` spelling. Prepare's direct caller uses `publication_input_statement()`.
+`PUBLICATION_MEMBERS` declares the nine non-null publication inputs in request order, including the semantic requirement revision, delivery attempt and expected task intent. `EXPECTED_PREPARED_BINDING_DIGEST_MEMBER` (`expected_prepared_binding_digest`, kept outside `PUBLICATION_MEMBERS` so omitting it preserves the exact nine-member refusal) optionally substitutes for the six `PREPARED_EXPECTED_MEMBERS` headers on `publish` while remaining refused on read actions; `CuratorCoherenceResponse` adds optional `preparedBindingDigest` and `closeoutReady` (validated true only when `ok` and `state in ("valid", "current")`). `JUDGMENTS_MEMBER` names the separate judgment content input; review assessments are another optional content collection. The publish validator, missing-field refusal and prepare input statement consume the declaration. Non-publish actions refuse supplied publication-only fields, and `freeze_snapshot` has its own refusal. The current refusal says `missing ` followed by field names; it does not use the former prose's `missing:` spelling. Prepare's direct caller uses `publication_input_statement()`.
 
 Recorded judgments may additionally retain evidence custody. The serializer omits absent custody to preserve older record encoding, and supplied custody must retain the original evidence SHA. Caller judgment inputs have no replacement-custody field. `ValidatedCuratorCoherenceGeneration` represents integrity-checked durable content separately from a live authority pointer.
 
@@ -162,6 +162,7 @@ Read the focused model card, then its producer and consumer references. Use the 
 
 - Publication inputs, refusal text, record coverage and evidence custody have deciding predicates. [14]
 - Prepare consumes the shared publication input statement. [15]
+
 - The exact assessment dependency policy and record-to-assessment edge are separately constructed. [20]
 
 - The attestation optionally carries measuredReportSha256; its serializer omits the field when absent. [23]

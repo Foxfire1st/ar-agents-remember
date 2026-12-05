@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "c45cd1839c4e9e966f9780a2c81364033d687c2a",
-        "content": "sha256:eb772c6146026e60c04f5acd64aa757dbce7efbe84e9dd4af600d4b363b3657f",
+        "blob": "32ce21aefd25d9b383ed4cd5713fd9700930d783",
+        "content": "sha256:4091e57d5c05de86dc4a7d2bf361aba227ba83d5b4b4ea8c7e34063715c990e3",
         "locator": {
           "end": 17,
           "kind": "line_range",
@@ -27,7 +27,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c45cd1839c4e9e966f9780a2c81364033d687c2a",
+            "blob": "32ce21aefd25d9b383ed4cd5713fd9700930d783",
             "content": "sha256:2731f068fdfda56ac33362b74d2ebdc6886a1376688b9d1e47bc1047a7ad1be1",
             "locator": {
               "end": 13,
@@ -44,8 +44,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c45cd1839c4e9e966f9780a2c81364033d687c2a",
-            "content": "sha256:d2cb680f5a7ace6c74175f6b0836887d3a02622d9e4066b316ae7315a910a294",
+            "blob": "32ce21aefd25d9b383ed4cd5713fd9700930d783",
+            "content": "sha256:4ddd557306001793050cc72f265c74a171afa19d75f10bc6cc6e0d74ccb4f184",
             "locator": {
               "end": 28,
               "kind": "line_range",
@@ -61,7 +61,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "c45cd1839c4e9e966f9780a2c81364033d687c2a",
+            "blob": "32ce21aefd25d9b383ed4cd5713fd9700930d783",
             "content": "sha256:ed52e6d93f0857f68a7b475a88cc103dc7f6651fa64075267e34acb24c28a6cb",
             "locator": {
               "end": 48,
@@ -74,16 +74,16 @@
       ]
     },
     "4": {
-      "note": "The hand-off ingestion template links the response-block section.\n\nAnchor: `worklist.md#worklist-and-gate-response-blocks`",
+      "note": "The hand-off ingestion template links the response-block section.",
       "targets": [
         {
           "anchor": {
-            "blob": "453ac8851a1f8d0c00049259553b1147d766bb18",
-            "content": "sha256:c9dff28f1fccfe45d8212e8fb2ea89204a74707e48e2c5d3f0ba8c9dbdca378e",
+            "blob": "5f9134bb37ae6f49ec9cace92e53ea603df1ed4e",
+            "content": "sha256:69ae1c66a478a8a7f5e4d0e2e214bd368de8e24ba0bfdd4a5a3c9431b2bd7c4b",
             "locator": {
-              "end": 124,
+              "end": 114,
               "kind": "line_range",
-              "start": 124
+              "start": 114
             },
             "path": "skills/l-01-agent-lifecycles/templates/curator-handoff-ingestion.md"
           },

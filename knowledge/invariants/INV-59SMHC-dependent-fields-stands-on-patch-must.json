@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans stands_on_patch.py and authoring.py and is guarded by live tip re-capture, malformed-shape, and target-reusing idempotent rerun tests."
+  },
+  "applicability": "Existing dependent confirmation writes supplying fields.stands_on_patch across leaf, crossing, and wave writer routes.",
+  "conditions": [
+    "stands_on and stands_on_patch are mutually exclusive; new dependents require full stands_on.",
+    "Expansion strips carried blob, content, and revision fields before live tip-C re-capture, refuses malformed list/mapping shapes across all routes, and falls back to base-validated sink-first idempotent application on reruns while refusing sibling conflicts."
+  ],
+  "exclusions": [
+    "Deferral-only dependent writes, which omit stands_on and stands_on_patch."
+  ],
+  "id": "INV-59SMHC",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_l2_it3_authoring_fixes.py::test_target_reusing_chained_updates_rerun_idempotent_and_refuses_conflicts"
+      ],
+      "path": "261204-CUR-L2-curator-handoff.json"
+    },
+    "handoffEntry": "L2-W3",
+    "leaf": "261204-CUR-L2",
+    "task": "261204-CUR"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Dependent fields.stands_on_patch must expand deltas into clean targets re-captured live at the code candidate, fail closed on malformed non-list or non-mapping patch shapes across every writer route, and rerun idempotently via a base-validated sink-first fallback including target-reusing patches while refusing conflicts.",
+  "supersedes": [],
+  "title": "stands_on_patch expands live at tip C with idempotent sink-first reruns",
+  "writer": {
+    "at": "2026-12-05T06:46:48+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261204-CUR-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "720983f6-9a09-4c8c-bc1c-e7c03ce88f7c",
+    "task": "261204-CUR"
+  }
+}

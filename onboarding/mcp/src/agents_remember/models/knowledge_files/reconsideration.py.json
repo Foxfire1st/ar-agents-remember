@@ -181,12 +181,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ceb7522bd6fc0d82fd14dd7a603e3fd782707f36",
+            "blob": "cdc74094b60631a81f5b65aa8e185831a3d6e315",
             "content": "sha256:c5717a8cc4c259cd4843ea995f5c26a3949b37995eda8137115985c6e624bb2a",
             "locator": {
-              "end": 626,
+              "end": 630,
               "kind": "line_range",
-              "start": 617
+              "start": 621
             },
             "path": "mcp/src/agents_remember/application/knowledge_gate/predicates.py"
           },

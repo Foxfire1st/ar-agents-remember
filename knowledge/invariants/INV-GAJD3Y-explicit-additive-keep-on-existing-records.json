@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "guarded_by_test",
+      "prevents_costly_mistake"
+    ],
+    "justification": "Guarded by optional-field accounting and retired-record tests and prevents silent scope inheritance, accidental un-retirement, or silent field drops on keep-based updates."
+  },
+  "applicability": "Existing invariant and family updates using explicit additive keep: [...] in records[] or entries[] (with invariant_id).",
+  "conditions": [
+    "Only closed per-kind allowlisted authored fields may appear in keep; identity, lifecycle status, writer-owned fields, duplicates, empty lists, absent base fields, and explicit-plus-kept conflicts refuse.",
+    "Every non-None optional keepable base field on records[] must be kept or explicitly supplied, and retired base records refuse keep without explicit status."
+  ],
+  "exclusions": [
+    "New records and non-invariant/non-family record kinds, which refuse keep."
+  ],
+  "id": "INV-GAJD3Y",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_l2_it2_writer_shorthand.py::test_keep_records_refuses_dropping_optional_base_fields_and_preserves_empty_supersedes"
+      ],
+      "path": "261204-CUR-L2-curator-handoff.json"
+    },
+    "handoffEntry": "L2-W4",
+    "leaf": "261204-CUR-L2",
+    "task": "261204-CUR"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Explicit additive keep on existing records[] and entries[] updates must expand allowlisted base fields canonically, refuse unkeepable fields, refuse silent drops of non-None optional base fields, and refuse records[] + keep on retired base records without an explicit status.",
+  "supersedes": [],
+  "title": "Explicit additive keep expands allowlisted base fields fail-closed",
+  "writer": {
+    "at": "2026-12-05T06:46:48+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261204-CUR-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "720983f6-9a09-4c8c-bc1c-e7c03ce88f7c",
+    "task": "261204-CUR"
+  }
+}

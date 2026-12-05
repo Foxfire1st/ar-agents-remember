@@ -587,14 +587,28 @@
       ]
     },
     "51": {
-      "note": "A family whose members have no proof shows `[]`.\n\nAnchor: `test_a_family_whose_members_have_no_proof_shows_an_empty_list`",
+      "note": "A family whose members have no proof shows [].",
       "targets": [
         {
           "anchor": {
-            "blob": "0256098f652dc34be5986d7dcab77243a655f959",
-            "content": "sha256:ebb05908d076c74907bac8a22bfb3c2902b74eb2329c114409ae4e9ab1aba461",
+            "blob": "2f6ce576c1ec5c2295ee4eed759ad68e29117468",
+            "content": "sha256:cf29eef668463d8c3e86b18349bc5fb57bb6deee9dd2668e988d933b4f3acf3e",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_a_family_whose_members_have_no_proof_shows_an_empty_list"
+            },
+            "path": "mcp/tests/test_knowledge_proofs.py"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "2f6ce576c1ec5c2295ee4eed759ad68e29117468",
+            "content": "sha256:33e54c89f5a54fc7fc6e4ab60bd8fda46b05dda1497ea7d3d2c98afb3e2e2051",
+            "locator": {
+              "end": 312,
+              "kind": "line_range",
+              "start": 1
             },
             "path": "mcp/tests/test_knowledge_proofs.py"
           },

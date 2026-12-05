@@ -7,10 +7,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "85d8b83e36d2aba7048366396e8ed106b5f2c93e",
-            "content": "sha256:46e3e4786b4527eb0c171bb1106b3729b770536b9c93b73a7a275e5df998fab1",
+            "blob": "3e6aaf0094ebdadffa29d701dde6c45f78ad7565",
+            "content": "sha256:efad3157e24d3d8cc6d08afd7f3959c8cf76e00480b661b53ef465071d53e740",
             "locator": {
-              "kind": "file"
+              "end": 7,
+              "kind": "line_range",
+              "start": 3
             }
           },
           "kind": "code"

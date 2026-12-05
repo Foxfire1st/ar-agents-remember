@@ -35,6 +35,13 @@ architect ruling F1).** After all edits, `owner_history_problems` checks every r
   leaf's rows are checked in its latest attempt and its closed file is not a refusal reason. A `changed` row's
   revision counts from `_base_revision`: the higher merge side's revision while a merge leaves the record unmerged
   (MIK-R24 rule 8 step 4), else the base's. So the writer accepts a crossing's resolution at maximum plus one.
+- **Scoped touched-record pre-check.** `touched_record_history_problems(state, owner, rendered, records)` runs
+  fail-fast on leaf mutations of existing base records in `_SCOPED_TOUCHED_PREFIXES` (`TOUCHED_RECORD_PREFIXES`
+  minus `DPD`, naturally excluding `WKN`), builds minimal `_scoped_sides` from `_scoped_mutated_records` and
+  `_owner_history_files`, delegates item detection to `touched_records.touched_record_items` and gate admission
+  to `predicates.record_row_open`, and formats refusals with the exact required disposition from
+  `predicates.expected_record_disposition` (`_missing_touched_record_problem`). If `_scoped_sides` raises
+  `KnowledgeSideUnreadable`, it returns `([], [visible skip note])` so `memory_quality_check` still enforces.
 - **A `changed` row at an unchanged revision (L37, INV-XN0FG8).** `_earlier_attempts` reads the owner's earlier
   attempt files from the writer's base, latest first; these are the leaf's frozen files, and a wave or a crossing
   has none. `_restated_revision` returns the revision of the latest earlier row about the subject when that row is

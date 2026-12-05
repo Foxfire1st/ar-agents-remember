@@ -472,17 +472,6 @@
             "path": "mcp/src/agents_remember/application/knowledge_writer/refresh_restoration.py"
           },
           "kind": "code"
-        },
-        {
-          "anchor": {
-            "blob": "02cb2802c90296aeaff62e41a840fc14aa53f571",
-            "content": "sha256:7b88b1d1363a07cb7694c18dbaf02ce3189314f4a769fb9d99480effd497e777",
-            "locator": {
-              "kind": "file"
-            },
-            "path": "mcp/src/agents_remember/application/knowledge_writer/authoring.py"
-          },
-          "kind": "code"
         }
       ]
     },

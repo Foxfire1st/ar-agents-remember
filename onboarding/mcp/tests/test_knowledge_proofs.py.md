@@ -26,7 +26,7 @@ covered here: by architect ruling they belong to L08 and L03.
   file, a bare test module, helper modules that are never reported, and text with no test. A second case checks that a file
   named with a test anywhere in the evidence is not also reported bare, in both string orders.
 - **Rule 2, the writer.** Both forms become `PRF-` proofs with symbol anchors once `proofs` carries a
-  facet; an absent `-k` test and a bare file are `unresolvable`, and the rendered report says so. A proof
+  facet; an absent `-k` test and a bare file (with no proof written in that file) are `unresolvable`, and the rendered report says so, while `test_bare_file_mention_suppressed_when_file_has_proof_and_class_id_names_class` verifies that bare file mentions are suppressed once entry proofs cover that file and class-only Python test IDs report `CLASS_TEST_DETAIL` without loosening `proof_written` accounting. A proof
   waits for the curator's facet: no sidecar is written until it is authored, the report offers the
   statement as a draft, and a blank facet is refused and writes nothing.
 > - **Rule 4.** Converted invariant and family views name PRF-T3ST0K; the invariant view asserts its invariant ID, memory sidecar location, code file and symbol locator, and explicitly excludes facet and passed/status/result/satisfied keys. An unproven invariant and a family without proofs show an empty list. The current other-views case asserts no top-level proofs on source_context and an unknown_view refusal for curation_queue; it has no database parity fixture. [8] [9] [10]

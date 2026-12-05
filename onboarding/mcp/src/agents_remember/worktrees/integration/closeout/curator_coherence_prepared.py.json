@@ -1,0 +1,154 @@
+{
+  "path": "mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence_prepared.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "dd5f6a24b362d23cde1a41d10bd88b272f53ef43",
+        "content": "sha256:177dc7d694c2d4cffcd4d0d484061dc3eecaeb8ed883b9049ea467f29bd2f191",
+        "locator": {
+          "kind": "symbol",
+          "name": "prepared_binding_digest"
+        }
+      },
+      "id": "RLZ-57F956",
+      "invariant": "INV-RZNMR7",
+      "origin": {
+        "handoffEntry": "L2-W7",
+        "leaf": "261204-CUR-L2"
+      },
+      "rationale": "Computes the canonical SHA-256 digest binding all six expected_* headers together with the prepared candidate set.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "dd5f6a24b362d23cde1a41d10bd88b272f53ef43",
+        "content": "sha256:6980e5e1adf3024a071c79f496f4661072e92c0b9299e11c88c2d8e4e41fe0ac",
+        "locator": {
+          "kind": "symbol",
+          "name": "require_live_prepared_binding_digest"
+        }
+      },
+      "id": "RLZ-BH8AEN",
+      "invariant": "INV-RZNMR7",
+      "origin": {
+        "handoffEntry": "L2-W7",
+        "leaf": "261204-CUR-L2"
+      },
+      "rationale": "Recomputes the live preparedBindingDigest at publish time and fails closed on any drift across the six headers or candidates.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "dd5f6a24b362d23cde1a41d10bd88b272f53ef43",
+        "content": "sha256:05f4015efc61055e26339b3eac610887341a4f0dd41e9e6339611a1eb77dcf71",
+        "locator": {
+          "kind": "symbol",
+          "name": "resolve_prepared_publish_request"
+        }
+      },
+      "id": "RLZ-S5X6GA",
+      "invariant": "INV-RZNMR7",
+      "origin": {
+        "handoffEntry": "L2-W7",
+        "leaf": "261204-CUR-L2"
+      },
+      "rationale": "Resolves expected_prepared_binding_digest against the prepared artifact and enforces conflict checks with explicit headers.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`candidate_set_digest`, `prepared_expected_dict`, and `prepared_binding_digest` compute canonical candidate-only and six-binding-plus-candidate SHA-256 digests.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "dd5f6a24b362d23cde1a41d10bd88b272f53ef43",
+            "content": "sha256:81928bd3ca4feb8b79d7e613ecf5af83ab66f49b307de67b26cedfb6485c0138",
+            "locator": {
+              "kind": "symbol",
+              "name": "candidate_set_digest"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "dd5f6a24b362d23cde1a41d10bd88b272f53ef43",
+            "content": "sha256:d77a9efb96f2a9f6e1f4731d4de2f8699c589269ae80deea5e22ab43be44b5fd",
+            "locator": {
+              "kind": "symbol",
+              "name": "prepared_expected_dict"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "dd5f6a24b362d23cde1a41d10bd88b272f53ef43",
+            "content": "sha256:177dc7d694c2d4cffcd4d0d484061dc3eecaeb8ed883b9049ea467f29bd2f191",
+            "locator": {
+              "kind": "symbol",
+              "name": "prepared_binding_digest"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`resolve_prepared_publish_request`, `_load_prepared_envelope`, and `_require_explicit_headers_agree` enforce bounded regular-file reads, strict envelope and digest verification, and explicit-header conflict checks.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "dd5f6a24b362d23cde1a41d10bd88b272f53ef43",
+            "content": "sha256:05f4015efc61055e26339b3eac610887341a4f0dd41e9e6339611a1eb77dcf71",
+            "locator": {
+              "kind": "symbol",
+              "name": "resolve_prepared_publish_request"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "dd5f6a24b362d23cde1a41d10bd88b272f53ef43",
+            "content": "sha256:5e238f097cd277c0305c5db43f0388c0dbe167e9b298fe352828da3dcef10edb",
+            "locator": {
+              "kind": "symbol",
+              "name": "_load_prepared_envelope"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "dd5f6a24b362d23cde1a41d10bd88b272f53ef43",
+            "content": "sha256:db1c9c74e509e6756b5d1e3feb7cf8f8b785abfa1907360b47bcadfde4e77d8f",
+            "locator": {
+              "kind": "symbol",
+              "name": "_require_explicit_headers_agree"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`require_live_prepared_binding_digest` re-verifies the full binding digest against live observation before publication proceeds.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "dd5f6a24b362d23cde1a41d10bd88b272f53ef43",
+            "content": "sha256:6980e5e1adf3024a071c79f496f4661072e92c0b9299e11c88c2d8e4e41fe0ac",
+            "locator": {
+              "kind": "symbol",
+              "name": "require_live_prepared_binding_digest"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

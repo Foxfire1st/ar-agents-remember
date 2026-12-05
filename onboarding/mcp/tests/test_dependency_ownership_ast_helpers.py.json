@@ -61,6 +61,23 @@
           "name": "test_the_certification_profile_selector_resolves_every_observed_consumer"
         }
       },
+      "facet": "Proves the certification profile selector resolves all 198 observed test consumers including test_l2_it2_coherence.py with refreshed canonical digests.",
+      "id": "PRF-5EB2HS",
+      "invariant": "INV-CNQYHW",
+      "origin": {
+        "handoffEntry": "L2-W8",
+        "leaf": "261204-CUR-L2"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "628129e4327dd77c5f6a3b50bccbd6c97b61132b",
+        "content": "sha256:0c82090672cdb2965c86f7b83736668a5d3fd0204da2fb0a27dacf6a83c71705",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_certification_profile_selector_resolves_every_observed_consumer"
+        }
+      },
       "facet": "Fails with the rendered unresolved reasons when the profile selector cannot resolve every observed consumer, so any declared/observed drift reddens.",
       "id": "PRF-9TVEQ0",
       "invariant": "INV-W6KWXS",

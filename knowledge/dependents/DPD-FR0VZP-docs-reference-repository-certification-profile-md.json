@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "acc5f98311c4f60d3f7a116c0d5455b6b56a8d6a",
-    "commit": "1c534bfcaa02b3e347d05f03e1ad98219196cef2",
+    "codeTree": "38983d51251fd07d4cc5dc2afc2113309fe515a8",
+    "commit": "0545a566e28f1cf201c891b936a2e725f857b813",
     "role": "curator",
-    "statement": "Audited docs/reference/repository-certification-profile.md at 3.2.0 candidate tree acc5f983: L32 only regenerated the 28 lockDigest values and profileDigest in mcp/certification-profile-v1.json, leaving the schema, gate meanings, graph rules, and digest algorithm accurate.",
-    "task": "261125-DEP-L32",
+    "statement": "Confirmed docs/reference/repository-certification-profile.md at candidate tree 38983d51251f: L2 only regenerated profileDigest (L112) and one selector configurationDigest (L3183) in mcp/certification-profile-v1.json; schema, gate rules, and digest algorithm remain accurate.",
+    "task": "261204-CUR-L2",
     "uncommitted": true
   },
   "document": "docs/reference/repository-certification-profile.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 26,
+  "revision": 27,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -96,7 +96,7 @@
       "path": "mcp/test_support/agents_remember_test_support/code_quality/clean_room.py"
     },
     {
-      "blob": "f370516b289af1087dec35c1fb50ef208fd94ae6",
+      "blob": "be08cede93e809a60fc91c164f68a54a30a030dd",
       "kind": "file",
       "path": "mcp/certification-profile-v1.json"
     },
@@ -128,20 +128,20 @@
       "path": ".dagger/src/agents_remember_quality/profile_execution.py"
     },
     {
-      "blob": "14db55321eb23b546b23e668f79ba74553650fb1",
+      "blob": "50c060c0be721b5d29e571dda8bcf1500f742087",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     }
   ],
   "writer": {
-    "at": "2026-12-01T17:36:58+01:00",
+    "at": "2026-12-05T06:46:48+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261125-DEP-L32",
+    "leaf": "261204-CUR-L2",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "9a8b7c6d-1234-4e5f-8a9b-120117110004",
-    "task": "261125-DEP"
+    "seat": "720983f6-9a09-4c8c-bc1c-e7c03ce88f7c",
+    "task": "261204-CUR"
   }
 }

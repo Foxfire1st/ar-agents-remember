@@ -143,16 +143,16 @@
       ]
     },
     "16": {
-      "note": "The current action-shape validator checks the nine declared publish members and rejects publication-only inputs on read actions.",
+      "note": "The current action-shape validator checks the nine declared publish members (or the three non-expected_* members when expected_prepared_binding_digest is supplied) and rejects publication-only inputs on read actions.",
       "targets": [
         {
           "anchor": {
-            "blob": "efc71960471afd1edde992b471219657394fc651",
-            "content": "sha256:4b66f4952e681126ce86951860c82aa18551606c79e43c75ea2a9ed0fb387cc5",
+            "blob": "523c0255f3e58ef5b975f3fc1eec5313fee75525",
+            "content": "sha256:08acf136080c332ca8d8371e36c67a0334c011d869b3c3aa93d6d4921743313b",
             "locator": {
-              "end": 577,
+              "end": 612,
               "kind": "line_range",
-              "start": 563
+              "start": 589
             },
             "path": "mcp/src/agents_remember/models/lifecycles/curator_coherence.py"
           },
@@ -160,7 +160,7 @@
         },
         {
           "anchor": {
-            "blob": "efc71960471afd1edde992b471219657394fc651",
+            "blob": "523c0255f3e58ef5b975f3fc1eec5313fee75525",
             "content": "sha256:bb049a3555b26c9f959e9e5d3289d2e9c71f4641c68da2fb93ffe66838fd75a4",
             "locator": {
               "end": 376,

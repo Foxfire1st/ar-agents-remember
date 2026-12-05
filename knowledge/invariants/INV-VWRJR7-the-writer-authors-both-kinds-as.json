@@ -7,7 +7,7 @@
   },
   "applicability": "Every write of a weakness or a dependent through the leaf's admitted knowledge route.",
   "conditions": [
-    "The write runs against a resolved code tree; a confirmation write reads each stands_on link's value there and records the commit it read at.",
+    "The write runs against a resolved code tree; a confirmation write accepts stands_on or mutually exclusive stands_on_patch (expanded into clean targets with base-validated rerun idempotency before live tip re-capture), reads each link's value at C, records the commit, and suppresses cascading file.blob schema errors when link resolution fails.",
     "A deferral-only write on an existing dependent omits confirmed, stands_on and document, updates only deferrals (recording condition.file blobs at the task's tip), raises revision and leaves stands_on and confirmed untouched.",
     "Confirming a dependent with open deferrals is refused unless the same leaf edited the document; direct authoring of the deferrals field outside a crossing sync is refused."
   ],
@@ -27,20 +27,20 @@
     "leaf": "260928-MIK-L118",
     "task": "260928-MIK"
   },
-  "revision": 2,
+  "revision": 3,
   "schema": "ar-invariant/v1",
-  "statement": "The writer authors both kinds as it authors every record: a dependent confirmation reads each stands_on link value at the task's tip and refuses an unresolvable anchor or an unedited confirmation with open deferrals, while a deferral-only write (defer, redefer or lift on an existing dependent) updates deferrals and advances revision without touching stands_on or confirmed.",
+  "statement": "The writer authors both kinds as it authors every record: a dependent confirmation accepts stands_on or incremental stands_on_patch (expanded to clean targets with base-validated rerun idempotency), reads each link value live at the task's tip, refuses an unresolvable anchor without cascading blob schema errors or an unedited confirmation with open deferrals, while a deferral-only write (defer, redefer or lift on an existing dependent) updates deferrals and advances revision without touching stands_on or confirmed.",
   "supersedes": [],
   "title": "Dependent writes either confirm at tip or update deferrals without confirming",
   "writer": {
-    "at": "2026-11-26T07:36:37+01:00",
+    "at": "2026-12-05T06:46:48+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L52",
+    "leaf": "261204-CUR-L2",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "f8054645-8916-50cc-9611-9d6416b71178",
-    "task": "261112-BUG"
+    "seat": "720983f6-9a09-4c8c-bc1c-e7c03ce88f7c",
+    "task": "261204-CUR"
   }
 }

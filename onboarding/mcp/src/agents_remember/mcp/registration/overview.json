@@ -8,7 +8,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3da926a9f016c622d4e9397a7fddb57437ef13e7",
+            "blob": "f2f85148262dd47f1308b35c5f2077180f405dec",
             "content": "sha256:de5df3329e36596ea337b524294bf7c688692d7f345903ba3be15e1ecf15e733",
             "locator": {
               "kind": "symbol",
@@ -340,7 +340,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "3da926a9f016c622d4e9397a7fddb57437ef13e7",
+            "blob": "f2f85148262dd47f1308b35c5f2077180f405dec",
             "content": "sha256:adfa105be7c86e4b1b4391b65a61c2c954504c68e3b148d17caa407bba4ab236",
             "locator": {
               "kind": "symbol",
@@ -352,7 +352,7 @@
         },
         {
           "anchor": {
-            "blob": "3da926a9f016c622d4e9397a7fddb57437ef13e7",
+            "blob": "f2f85148262dd47f1308b35c5f2077180f405dec",
             "content": "sha256:ce1a7e9d1de20f3e03a8e38b4cfc3e085db082b5646c9b81f638d73e52c12186",
             "locator": {
               "kind": "symbol",
@@ -364,7 +364,7 @@
         },
         {
           "anchor": {
-            "blob": "3da926a9f016c622d4e9397a7fddb57437ef13e7",
+            "blob": "f2f85148262dd47f1308b35c5f2077180f405dec",
             "content": "sha256:977ad5f515623d643246fea2731b4e6f6d50c5dbef0bc74be772fe318bca710a",
             "locator": {
               "kind": "symbol",
@@ -377,7 +377,7 @@
       ]
     },
     "38": {
-      "note": "The current composed ordinary source has 44 public names, including the mounted user_settings_init, explainer_control and citation_note_revision. Family registrars keep their existing request/response/application owners while using compact descriptions and docs/reference/mcp-tools.md for the longer account. Task write operations accept forwarded fields_file/section_body_file inputs; removed reads guide canonical file reading. Sync accepts the exact continue/cancel action and the `repository-default` sync source, not a knowledge_resolution input; memory content resolution remains file-authored and staged under its transaction owner. Reachable task-state refusals and role outcomes are bounded answers, not new authority from a docstring or a finished tool turn.",
+      "note": "The current composed ordinary source has 44 public names, including the mounted user_settings_init, explainer_control and citation_note_revision. Family registrars keep their existing request/response/application owners while using compact descriptions and docs/reference/mcp-tools.md for the longer account. Task write operations accept forwarded fields_file/section_body_file inputs; removed reads guide canonical file reading. Sync accepts the exact continue/cancel action and the repository-default sync source, not a knowledge_resolution input; memory content resolution remains file-authored and staged under its transaction owner. Reachable task-state refusals and role outcomes are bounded answers, not new authority from a docstring or a finished tool turn.",
       "targets": [
         {
           "anchor": {
@@ -403,8 +403,8 @@
         },
         {
           "anchor": {
-            "blob": "3da926a9f016c622d4e9397a7fddb57437ef13e7",
-            "content": "sha256:3c7293ea8a0169b4b0303a35f93bf71cfbfe0c4746057789cd54df10b71895b8",
+            "blob": "f2f85148262dd47f1308b35c5f2077180f405dec",
+            "content": "sha256:c601ab5299c0f8f6b91de977bd69bb05eabd60a0fd03bdcf2e095cba1f931e4b",
             "locator": {
               "kind": "file"
             },

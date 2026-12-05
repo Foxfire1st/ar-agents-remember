@@ -1,0 +1,165 @@
+{
+  "path": "mcp/src/agents_remember/application/knowledge_writer/stands_on_patch.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "f0e0cf27344a28d068085c44203acd67caee7520",
+        "content": "sha256:6552680cd32fca515c04a7fbdfd1e21b6e168951fd2a118a615c8a969d2ff6e7",
+        "locator": {
+          "kind": "symbol",
+          "name": "_expand_idempotent_fallback"
+        }
+      },
+      "id": "RLZ-4MK615",
+      "invariant": "INV-59SMHC",
+      "origin": {
+        "handoffEntry": "L2-W3",
+        "leaf": "261204-CUR-L2"
+      },
+      "rationale": "Validates the patch strictly against the base dependent before applying idempotent sink-first expansion onto the current candidate.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "f0e0cf27344a28d068085c44203acd67caee7520",
+        "content": "sha256:a9aac09667715c776d336e7f46bdd97865f20e7efe3c785849eeb6cb75d0bb61",
+        "locator": {
+          "kind": "symbol",
+          "name": "_read_patch_list"
+        }
+      },
+      "id": "RLZ-R9JV8R",
+      "invariant": "INV-59SMHC",
+      "origin": {
+        "handoffEntry": "L2-W3",
+        "leaf": "261204-CUR-L2"
+      },
+      "rationale": "Guards remove, update, and add fields against non-list shapes so malformed patches fail closed with structured problems across leaf, crossing, and wave routes.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "f0e0cf27344a28d068085c44203acd67caee7520",
+        "content": "sha256:5959f4ac424befccf4e647b4fa179af13e97a4db0dbe332014109ef28a6cc4b2",
+        "locator": {
+          "kind": "symbol",
+          "name": "expand_stands_on_patch"
+        }
+      },
+      "id": "RLZ-XJM044",
+      "invariant": "INV-59SMHC",
+      "origin": {
+        "handoffEntry": "L2-W3",
+        "leaf": "261204-CUR-L2"
+      },
+      "rationale": "Entry point for two-step stands_on_patch expansion into clean descriptors stripped of carried blobs, content, and revisions before live tip re-capture.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`parse_patch_target` and `stands_on_patch_problems` strip carried recorded values and enforce parse-time `stands_on_patch` shape rules.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f0e0cf27344a28d068085c44203acd67caee7520",
+            "content": "sha256:bf1f9d29d5f71201509eafe1356530cd5ccfe05b2f6e45c944ab93fe83a4c485",
+            "locator": {
+              "kind": "symbol",
+              "name": "parse_patch_target"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f0e0cf27344a28d068085c44203acd67caee7520",
+            "content": "sha256:f07b6dc882de1ab3f502492e866d6043ab9516db23738124059bce05fa23a622",
+            "locator": {
+              "kind": "symbol",
+              "name": "stands_on_patch_problems"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`_read_patch_list`, `_PatchBatch._parse_update_item`, and `_run_batch` guard malformed patch shapes across all writer routes and detect ambiguous or duplicate targets.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f0e0cf27344a28d068085c44203acd67caee7520",
+            "content": "sha256:a9aac09667715c776d336e7f46bdd97865f20e7efe3c785849eeb6cb75d0bb61",
+            "locator": {
+              "kind": "symbol",
+              "name": "_read_patch_list"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f0e0cf27344a28d068085c44203acd67caee7520",
+            "content": "sha256:b7335f77dd253a3fdfcb62f1c8195131c600c5e02547720ccf2d579f52eb7744",
+            "locator": {
+              "kind": "symbol",
+              "name": "_run_batch"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f0e0cf27344a28d068085c44203acd67caee7520",
+            "content": "sha256:54f51325225df427b0816e47ee45fe16f16baaee3876e49d5645ee14702c03c5",
+            "locator": {
+              "kind": "symbol",
+              "name": "_PatchBatch"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "3": {
+      "note": "`expand_stands_on_patch`, `_expand_idempotent_fallback`, and `_order_updates_sink_first` implement the two-step base-validated sink-first rerun contract before live tip re-capture.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f0e0cf27344a28d068085c44203acd67caee7520",
+            "content": "sha256:5959f4ac424befccf4e647b4fa179af13e97a4db0dbe332014109ef28a6cc4b2",
+            "locator": {
+              "kind": "symbol",
+              "name": "expand_stands_on_patch"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f0e0cf27344a28d068085c44203acd67caee7520",
+            "content": "sha256:6552680cd32fca515c04a7fbdfd1e21b6e168951fd2a118a615c8a969d2ff6e7",
+            "locator": {
+              "kind": "symbol",
+              "name": "_expand_idempotent_fallback"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f0e0cf27344a28d068085c44203acd67caee7520",
+            "content": "sha256:cd9a3de49ae16c23da231d2a7d0683ce89d5717b2fbe36bf06ea8d5f969a3f9d",
+            "locator": {
+              "kind": "symbol",
+              "name": "_order_updates_sink_first"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

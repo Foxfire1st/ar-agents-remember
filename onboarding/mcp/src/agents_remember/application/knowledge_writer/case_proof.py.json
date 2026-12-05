@@ -3,7 +3,25 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "ae18db151c89dfa1ccf0a55abfb50b015ab4d98d",
+        "blob": "0262fe20cd821fe65cf378e51cf30767a89c1e6b",
+        "content": "sha256:a7c8154afadb54abf22efe0ff029c55952b9f484410896d0abcc4446e1986300",
+        "locator": {
+          "kind": "symbol",
+          "name": "cited_test"
+        }
+      },
+      "id": "RLZ-XNKE53",
+      "invariant": "INV-MW7ZEC",
+      "origin": {
+        "handoffEntry": "L2-W2",
+        "leaf": "261204-CUR-L2"
+      },
+      "rationale": "Reconciles bare TestFileMention entries against proven test files and reports class-qualified Python test detail while preserving strict proof_written accounting.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "0262fe20cd821fe65cf378e51cf30767a89c1e6b",
         "content": "sha256:82b49fd73b289ac731afbcd1742e9ef6bd7f3e94fa884df15fc531200620a410",
         "locator": {
           "kind": "symbol",
@@ -26,12 +44,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ae18db151c89dfa1ccf0a55abfb50b015ab4d98d",
+            "blob": "0262fe20cd821fe65cf378e51cf30767a89c1e6b",
             "content": "sha256:82b49fd73b289ac731afbcd1742e9ef6bd7f3e94fa884df15fc531200620a410",
             "locator": {
-              "end": 52,
+              "end": 61,
               "kind": "line_range",
-              "start": 34
+              "start": 43
             }
           },
           "kind": "code"
@@ -43,12 +61,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ae18db151c89dfa1ccf0a55abfb50b015ab4d98d",
+            "blob": "0262fe20cd821fe65cf378e51cf30767a89c1e6b",
             "content": "sha256:bfa57715a59293d187bd109ecd7482e0f745ec442c6366d4e00bd6c92a8c8472",
             "locator": {
-              "end": 47,
+              "end": 56,
               "kind": "line_range",
-              "start": 43
+              "start": 52
             }
           },
           "kind": "code"
@@ -60,12 +78,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ae18db151c89dfa1ccf0a55abfb50b015ab4d98d",
+            "blob": "0262fe20cd821fe65cf378e51cf30767a89c1e6b",
             "content": "sha256:5011ebaad7ead6a776eec7e2a13e97baf8038e652aa4abd7498d7f81e0d9e224",
             "locator": {
-              "end": 49,
+              "end": 58,
               "kind": "line_range",
-              "start": 39
+              "start": 48
             }
           },
           "kind": "code"
@@ -77,12 +95,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ae18db151c89dfa1ccf0a55abfb50b015ab4d98d",
+            "blob": "0262fe20cd821fe65cf378e51cf30767a89c1e6b",
             "content": "sha256:37bed07fc4b682170b58dd412f9d9bf3a58f057e75eeccacf67c4ea8b3f00df9",
             "locator": {
-              "end": 77,
+              "end": 86,
               "kind": "line_range",
-              "start": 70
+              "start": 79
             }
           },
           "kind": "code"
@@ -94,12 +112,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ae18db151c89dfa1ccf0a55abfb50b015ab4d98d",
+            "blob": "0262fe20cd821fe65cf378e51cf30767a89c1e6b",
             "content": "sha256:dda09cc84b9b6084fc322c07f699fd2e577ad8eeebff920f9c99ba992438c47b",
             "locator": {
-              "end": 98,
+              "end": 107,
               "kind": "line_range",
-              "start": 92
+              "start": 101
             }
           },
           "kind": "code"
@@ -111,12 +129,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ae18db151c89dfa1ccf0a55abfb50b015ab4d98d",
+            "blob": "0262fe20cd821fe65cf378e51cf30767a89c1e6b",
             "content": "sha256:96fe70ea981b18f6bdcabcc47d4a715bbe62d9fc8bbe710a651e1d96bdee5824",
             "locator": {
-              "end": 98,
+              "end": 107,
               "kind": "line_range",
-              "start": 98
+              "start": 107
             }
           },
           "kind": "code"

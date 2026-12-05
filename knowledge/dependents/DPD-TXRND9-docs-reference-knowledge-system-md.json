@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "c27ebe074b794ab3899515045c38faa7ff5e3931",
-    "commit": "95bc4d0b3fba51b0896a45520f86e286228fc3df",
+    "codeTree": "38983d51251fd07d4cc5dc2afc2113309fe515a8",
+    "commit": "0545a566e28f1cf201c891b936a2e725f857b813",
     "role": "curator",
-    "statement": "Confirmed docs/reference/knowledge-system.md at candidate tree c27ebe074b79: L441-447 accurately document curation_bundle recordPath, the separate zero-SQLite obligations projection (non-invariant worklist kinds, R198.1 stale anchors, deferrals, B..C-touched stale dependents), and compact companion Markdown with writer-actionable IDs (scripts/check-public-docs.py: 54 documents, 0 findings).",
-    "task": "261204-CUR-L1",
+    "statement": "Confirmed docs/reference/knowledge-system.md at candidate tree 38983d51251f: verified L443-449 (curation_bundle standsOnTargets, unresolvableLinks, Markdown cues), L512-516 (fail-fast handoff validation and scoped touched_record pre-check), and L534-544 (evidenceSummary missingSamples/nextAction, bare test-file suppression, stands_on_patch, and record/entry keep) against candidate code.",
+    "task": "261204-CUR-L2",
     "uncommitted": true
   },
   "document": "docs/reference/knowledge-system.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 27,
+  "revision": 28,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -107,7 +107,7 @@
       "path": "mcp/src/agents_remember/kernel/generated_copies.py"
     },
     {
-      "blob": "ceb7522bd6fc0d82fd14dd7a603e3fd782707f36",
+      "blob": "cdc74094b60631a81f5b65aa8e185831a3d6e315",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_gate/predicates.py"
     },
@@ -187,7 +187,7 @@
       "kind": "anchor"
     },
     {
-      "blob": "a45fb69b397b5447dfca9d053c692caa0171c70f",
+      "blob": "f71d6acba5c9dc99a377d0a7f598ec1d2d3182b8",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_writer/handoff.py"
     },
@@ -227,7 +227,7 @@
       "path": "mcp/src/agents_remember/application/knowledge_write_command.py"
     },
     {
-      "blob": "868c6c6c157e1a9ea249766adb0cf5a917137fad",
+      "blob": "75d9d88f6d887f6eb321c31cadd4aba2fa68a554",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_writer/writer.py"
     },
@@ -237,7 +237,7 @@
       "path": "dashboard/src/panels/review/MeaningEffects.tsx"
     },
     {
-      "blob": "453ac8851a1f8d0c00049259553b1147d766bb18",
+      "blob": "5f9134bb37ae6f49ec9cace92e53ea603df1ed4e",
       "kind": "file",
       "path": "skills/l-01-agent-lifecycles/templates/curator-handoff-ingestion.md"
     },
@@ -257,7 +257,7 @@
       "path": "mcp/src/agents_remember/application/knowledge_reader/weakness_closure.py"
     },
     {
-      "blob": "4540a30245f3a2f3fe808c1b0f8af32ba26dea45",
+      "blob": "2f220eb3aefc222634dc32f653a4086a149538d9",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_reader/marks.py"
     },
@@ -449,17 +449,27 @@
       "blob": "711802a7015d1b557794b9bbd7c60f72a4d6fcac",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/knowledge_curation_bundle/render_md.py"
+    },
+    {
+      "blob": "f0e0cf27344a28d068085c44203acd67caee7520",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/application/knowledge_writer/stands_on_patch.py"
+    },
+    {
+      "blob": "980d86b45b1466135c06f17e990d1d708e1901c5",
+      "kind": "file",
+      "path": "mcp/src/agents_remember/application/knowledge_writer/record_keep.py"
     }
   ],
   "writer": {
-    "at": "2026-12-04T14:38:07+01:00",
+    "at": "2026-12-05T06:46:48+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261204-CUR-L1",
+    "leaf": "261204-CUR-L2",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "12041356-0003-4000-8000-261204000003",
+    "seat": "720983f6-9a09-4c8c-bc1c-e7c03ce88f7c",
     "task": "261204-CUR"
   }
 }

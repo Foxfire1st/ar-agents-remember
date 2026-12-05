@@ -13,7 +13,7 @@ Implements dependent-record deferral authoring (`defer`, `redefer`, `lift`, `res
 ### Logic
 
 - Exports `DEFERRAL_OP_KEYS`, `DeferralRecordOps`, `is_deferral_only_fields`, `deferral_condition_files`, `author_dependent`, `apply_record_row_deferrals`, and `verify_lifted_deferral_rows`.
-- `author_dependent` strips operation keys from authored fields, refuses direct `deferrals` edits outside `crossing` sync resolution, and routes either to deferral-only updates on an existing dependent (`_author_deferral_only`) or to confirmation writes (`_author_confirmation`).
+- `is_deferral_only_fields` treats `_CONFIRMATION_FIELD_KEYS` (`confirmed`, `stands_on`, `stands_on_patch`, `document`) as confirmation keys. `author_dependent` strips operation keys from authored fields, refuses direct `deferrals` edits outside `crossing` sync resolution, routes either to deferral-only updates on an existing dependent (`_author_deferral_only`) or to confirmation writes (`_author_confirmation`), and returns `bool` (`False` when `authoring._confirm_dependent` fails link resolution so `_write_record` suppresses cascading schema errors).
 - Deferral-only updates preserve `stands_on` and `confirmed` unchanged, bump `revision`, and refuse `resolveDeferrals`.
 - Confirmation writes refuse combining `lift` with confirmation, support partial resolution via `resolveDeferrals`, and for non-crossing owners refuse confirming any dependent (existing or newly created) while open deferrals remain and `record.document` was not edited in the leaf, naming every open deferral's ID, owner, passage, and reason.
 - For crossing sync writes (`authoring.owner.kind == "crossing"`), `_author_confirmation` skips the leaf-only unedited-confirmation refusals, and `_start_batch` preserves `before["deferrals"]` when `"deferrals"` is omitted or delegates an explicit `"deferrals"` key to `_adopt_crossing_deferrals`, which clears on `None` or `[]`, refuses non-lists, and validates every entry via `DependentDeferral.model_validate` with unique IDs, accepting task-only deferrals and checking that `condition.file`, when present, exists in settled `authoring.code.blobs` while accepting earlier `fileBlob` values.
@@ -27,8 +27,8 @@ Implements dependent-record deferral authoring (`defer`, `redefer`, `lift`, `res
 
 ## Evidence
 
-- `author_dependent` refuses direct `deferrals` outside crossing syncs and dispatches deferral-only updates and confirmation writes. [1]
+- author_dependent refuses direct deferrals outside crossing syncs and dispatches deferral-only updates and confirmation writes. [1]
 
 - `apply_record_row_deferrals` and `verify_lifted_deferral_rows` enforce operation/row agreement and require `deferral_lifted` rows whenever a deferral is lifted. [2]
 
-- `_author_confirmation`, `_start_batch`, `_adopt_crossing_deferrals`, and `_validate_crossing_deferral` skip leaf-only unedited-confirmation refusals for crossing syncs, preserve omitted `before["deferrals"]`, clear on `None`/`[]`, and validate/adopt explicit `DependentDeferral` lists with unique IDs, accepting task-only deferrals and checking `condition.file` against settled code blobs when present. [3]
+- _author_confirmation, _start_batch, _adopt_crossing_deferrals, and _validate_crossing_deferral skip leaf-only unedited-confirmation refusals for crossing syncs, preserve omitted before["deferrals"], clear on None/[], and validate/adopt explicit DependentDeferral lists with unique IDs, accepting task-only deferrals and checking condition.file against settled code blobs when present. [3]

@@ -1,0 +1,45 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans marks.py, obligations.py, render_obligations_md.py, and deferrals.py and is guarded by shared-constant, unresolvable-link, and zero-blob-cascade tests."
+  },
+  "applicability": "curation_bundle obligations JSON/Markdown projections for dependents and dependent confirmation link-failure error reporting.",
+  "conditions": [
+    "standsOnTargets appears in curation-bundle.json only (never Markdown) to protect the 45 KB single-read cap.",
+    "All four unresolvable moved-link outcomes share reason constants from marks.py, and failed link capture in author_dependent returns False to suppress cascading schema errors."
+  ],
+  "exclusions": [
+    "Unrelated standing dependents outside the B..C touched set."
+  ],
+  "id": "INV-Y5YGKD",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_knowledge_curation_bundle_obligations.py::test_obligations_surfaces_unresolvable_links_without_double_subtracting"
+      ],
+      "path": "261204-CUR-L2-curator-handoff.json"
+    },
+    "handoffEntry": "L2-W5",
+    "leaf": "261204-CUR-L2",
+    "task": "261204-CUR"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Curation bundle obligations must expose compact standsOnTargets in JSON only and surface all four unresolvable moved-link outcomes using shared reason constants from marks.py within the 45 KB Markdown cap, while dependent authoring suppresses cascading blob errors when a link fails resolution.",
+  "supersedes": [],
+  "title": "Bundle surfaces JSON standsOnTargets and unresolvable links without cascade",
+  "writer": {
+    "at": "2026-12-05T06:46:48+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261204-CUR-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "720983f6-9a09-4c8c-bc1c-e7c03ce88f7c",
+    "task": "261204-CUR"
+  }
+}

@@ -5,10 +5,11 @@
     ],
     "justification": "Requiring authored applicability, conditions and exclusions prevents an invariant from being stored without semantic boundaries and later mistaken for a broader guarantee than its author established."
   },
-  "applicability": "Creation of invariant revisions from a curator handoff with one or more resolved targets.",
+  "applicability": "Creation and revision updates of invariants from a curator handoff (entries[] or records[]) with one or more resolved targets.",
   "conditions": [
-    "The curator supplies nonblank applicability and explicit lists of conditions and exclusions.",
-    "Scope validation runs before invariant identity allocation and writes, including preview."
+    "On new invariants, the curator supplies nonblank applicability and explicit lists of conditions and exclusions verbatim.",
+    "On existing invariant updates (entries[] with invariant_id or records[] with id), an explicit additive keep list over allowlisted scope/authored fields counts as a curator-authored decision and canonically expands base fields before validation, refusing unkeepable fields, explicit-plus-kept conflicts, empty/duplicate lists, missing base fields, silent drops of non-None optional base fields, or records[] + keep on retired base records without explicit status.",
+    "Scope and keep validation runs before invariant identity allocation and writes, including preview."
   ],
   "exclusions": [
     "This admission rule does not retroactively rewrite historical stored scope.",
@@ -21,27 +22,20 @@
     "legacyId": "178a2eef-acfa-4796-a96d-38fe6c5cf1ef",
     "task": "260921-ICR"
   },
-  "revision": 3,
+  "revision": 4,
   "schema": "ar-invariant/v1",
-  "statement": "An invariant ingested from a curator hand-off carries curator-authored semantic scope, and an unfilled scope refuses that entry before invariant writes.",
+  "statement": "An invariant ingested from a curator hand-off carries curator-authored semantic scope — supplied verbatim on new invariants, or explicitly preserved via an allowlisted keep list (with zero silent inheritance) on existing invariant updates — and an unfilled or conflicting scope refuses that entry before invariant writes.",
   "supersedes": [],
+  "title": "Curator handoffs require explicit scope or allowlisted keep on updates",
   "writer": {
-    "at": "2026-11-26T12:07:40+01:00",
-    "by": "conversion",
-    "effort": "unknown",
-    "harness": "unknown",
-    "leaf": "260928-MIK-L26",
-    "model": "unknown",
-    "operation": "state-conversion",
-    "role": "unknown",
-    "seat": "unknown",
-    "task": "260928-MIK",
-    "unknown": {
-      "effort": "not recorded before writers were stamped",
-      "harness": "not recorded before writers were stamped",
-      "model": "not recorded before writers were stamped",
-      "role": "not recorded before writers were stamped",
-      "seat": "not recorded before writers were stamped"
-    }
+    "at": "2026-12-05T06:46:48+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261204-CUR-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "720983f6-9a09-4c8c-bc1c-e7c03ce88f7c",
+    "task": "261204-CUR"
   }
 }

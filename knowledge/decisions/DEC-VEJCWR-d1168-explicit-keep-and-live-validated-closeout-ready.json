@@ -1,0 +1,99 @@
+{
+  "admission": {
+    "criteria": [
+      "real_alternatives",
+      "constrains_future_work"
+    ],
+    "justification": "Developer Governance Sign-Off D1168 weighed explicit additive keep against full scope restatement and live-validated closeoutReady against MQC caching, directly constraining INV-KBCKV7N1 r4 and Curator closeout flow."
+  },
+  "alternatives": [
+    {
+      "option": "Adopt Q1 Option B (explicit additive keep: [...] allowlist on existing invariant/family updates, revising INV-KBCKV7N1 r3 -> r4 with fail-closed canonical expansion and zero silent inheritance) and Q2 live-validated curator_coherence closeoutReady: true (backed by require_current_curator_coherence with zero memory_quality_check caching).",
+      "reason": "Cuts invariant update payload size by 59-70% without reintroducing silent field inheritance, and lets unchanged Curators stop cleanly after curator_coherence validate without weakening live gate authority or violating INV-2NCG51.",
+      "status": "chosen"
+    },
+    {
+      "option": "Retain INV-KBCKV7N1 r3 verbatim requiring full restatement of unchanged scope fields on every update, and keep requiring a second post-coherence memory_quality_check or cache MQC results.",
+      "reason": "Preserves avoidable output-token inflation and redundant 30-60s post-coherence MQC latency, while MQC caching would violate INV-2NCG51's uncached live-gate guarantee.",
+      "reconsider_when": "If explicit keep introduces silent scope drift in audits or live closeoutReady diverges from closeout gate verification.",
+      "status": "rejected"
+    }
+  ],
+  "consequences": [
+    "INV-KBCKV7N1 advances to revision 4; record_keep.py enforces closed allowlists and optional-field accounting.",
+    "curator_coherence validate/status(current) emits live closeoutReady: true; Tier-1/Tier-2 Curator docs instruct stopping at validate closeoutReady: true unless code/memory changed or coherence assessments need rendering."
+  ],
+  "context": "Single-seat Curator output-token and wall-clock profiling in 261204-CUR-L2 showed that restating unchanged semantic scope on existing invariant/family updates and re-running a second post-coherence memory_quality_check were major bottlenecks requiring Developer governance approval to revise INV-KBCKV7N1 (r3 -> r4) and Curator closeout stop rules.",
+  "decider": "Developer (Governance Sign-Off D1168, 2026-12-04)",
+  "id": "DEC-VEJCWR",
+  "links": [
+    {
+      "relation": "motivated_change_to",
+      "target": "INV-KBCKV7N1"
+    },
+    {
+      "relation": "motivated_change_to",
+      "target": "INV-YSQJ5K"
+    },
+    {
+      "relation": "explains",
+      "target": "INV-GAJD3Y"
+    },
+    {
+      "relation": "explains",
+      "target": "INV-RZNMR7"
+    },
+    {
+      "alternative": 1,
+      "relation": "reconsider_on",
+      "target": {
+        "blob": "980d86b45b1466135c06f17e990d1d708e1901c5",
+        "content": "sha256:ad0d2dfeb38d7111e1ec63c0ed9ef286f70a6232eacfb21dd38d9b1074685b85",
+        "locator": {
+          "kind": "symbol",
+          "name": "assemble_record_document"
+        },
+        "path": "mcp/src/agents_remember/application/knowledge_writer/record_keep.py"
+      }
+    },
+    {
+      "alternative": 1,
+      "relation": "reconsider_on",
+      "target": {
+        "blob": "3571d01b5bf85090467f77f217b2e87b5ece6289",
+        "content": "sha256:f0098bc5e8300eeaf595994080415ca7eca239806cff665ea661c10c94e18342",
+        "locator": {
+          "kind": "symbol",
+          "name": "_validated_payload"
+        },
+        "path": "mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence_publication.py"
+      }
+    }
+  ],
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_l2_it2_writer_shorthand.py::test_keep_invariant_records_byte_identical_and_no_silent_inheritance"
+      ],
+      "path": "261204-CUR-L2-curator-handoff.json"
+    },
+    "handoffEntry": "L2-W9",
+    "leaf": "261204-CUR-L2",
+    "task": "261204-CUR"
+  },
+  "revision": 1,
+  "schema": "ar-decision/v1",
+  "status": "active",
+  "supersedes": [],
+  "writer": {
+    "at": "2026-12-05T06:46:48+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261204-CUR-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "720983f6-9a09-4c8c-bc1c-e7c03ce88f7c",
+    "task": "261204-CUR"
+  }
+}

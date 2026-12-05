@@ -190,7 +190,7 @@ No meaningful cross-repo references found.
 - The optional `routeChain` field on the read model, for a path's refusal. [49]
 - The optional `families` field on the read model. [50]
 
-- A family whose members have no proof shows `[]`. [51]
+- A family whose members have no proof shows []. [51]
 
 - The builder that fills them. [52]
 

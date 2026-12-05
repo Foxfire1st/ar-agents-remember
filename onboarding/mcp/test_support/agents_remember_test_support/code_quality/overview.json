@@ -201,12 +201,12 @@
         },
         {
           "anchor": {
-            "blob": "7e4d5f2ab56addb7d5706d7f0d7d51bd701358cf",
+            "blob": "cae272c1a777ea531e91667371a9226b5145229c",
             "content": "sha256:9d09ab9899aa01dae2331e6de03728a08c81eb1ec8b7ff5b67f7e6d188480c27",
             "locator": {
-              "end": 693,
+              "end": 694,
               "kind": "line_range",
-              "start": 683
+              "start": 684
             },
             "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
           },
@@ -214,12 +214,12 @@
         },
         {
           "anchor": {
-            "blob": "7e4d5f2ab56addb7d5706d7f0d7d51bd701358cf",
+            "blob": "cae272c1a777ea531e91667371a9226b5145229c",
             "content": "sha256:e5c9620c73f693b131c938929b6eeacd1c6aaa1e2786d27d944afe1ff7ba3bcc",
             "locator": {
-              "end": 688,
+              "end": 689,
               "kind": "line_range",
-              "start": 678
+              "start": 679
             },
             "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
           },
@@ -323,12 +323,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7e4d5f2ab56addb7d5706d7f0d7d51bd701358cf",
+            "blob": "cae272c1a777ea531e91667371a9226b5145229c",
             "content": "sha256:d719d643c5363958e702bca7d9467773c0de1214568e25077ac36d9eef8c85ab",
             "locator": {
-              "end": 534,
+              "end": 535,
               "kind": "line_range",
-              "start": 488
+              "start": 489
             },
             "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
           },
@@ -336,12 +336,12 @@
         },
         {
           "anchor": {
-            "blob": "7e4d5f2ab56addb7d5706d7f0d7d51bd701358cf",
+            "blob": "cae272c1a777ea531e91667371a9226b5145229c",
             "content": "sha256:42bcba63b917a3d69eb12515418928dc9f2283bd4a80265e2a52d07e168ba939",
             "locator": {
-              "end": 636,
+              "end": 637,
               "kind": "line_range",
-              "start": 610
+              "start": 611
             },
             "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
           },
@@ -349,12 +349,12 @@
         },
         {
           "anchor": {
-            "blob": "7e4d5f2ab56addb7d5706d7f0d7d51bd701358cf",
+            "blob": "cae272c1a777ea531e91667371a9226b5145229c",
             "content": "sha256:f1e356b2057fff39f8274cdaf5e2e7a65264a98c3e79681f447fce1340906199",
             "locator": {
-              "end": 529,
+              "end": 530,
               "kind": "line_range",
-              "start": 483
+              "start": 484
             },
             "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
           },
@@ -362,12 +362,12 @@
         },
         {
           "anchor": {
-            "blob": "7e4d5f2ab56addb7d5706d7f0d7d51bd701358cf",
+            "blob": "cae272c1a777ea531e91667371a9226b5145229c",
             "content": "sha256:4e5e66a6c439182ba025f9382125b693b97fa420ac9b49f2a24263dc45bf9caf",
             "locator": {
-              "end": 631,
+              "end": 632,
               "kind": "line_range",
-              "start": 605
+              "start": 606
             },
             "path": "mcp/test_support/agents_remember_test_support/code_quality/dependency_ownership.py"
           },

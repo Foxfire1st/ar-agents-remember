@@ -6210,15 +6210,16 @@
       ]
     },
     "75": {
-      "note": "**Retained historical source account — superseded by the current route account:** Curator coherence keeps semantic revision, attempt, immutable record, stable authority, snapshot, and action request identities separate and exact.",
+      "note": "Retained historical source account — superseded by the current route account: Curator coherence keeps semantic revision, attempt, immutable record, stable authority, snapshot, and action request identities separate and exact.",
       "targets": [
         {
           "anchor": {
-            "blob": "efc71960471afd1edde992b471219657394fc651",
+            "blob": "523c0255f3e58ef5b975f3fc1eec5313fee75525",
             "content": "sha256:8e635700f6acec931de69f04ddafb50dc72fb6d74d6ebceadaa83e037128d5c0",
             "locator": {
-              "kind": "symbol",
-              "name": "CuratorCoherenceRecord"
+              "end": 322,
+              "kind": "line_range",
+              "start": 231
             },
             "path": "mcp/src/agents_remember/models/lifecycles/curator_coherence.py"
           },
@@ -6226,11 +6227,12 @@
         },
         {
           "anchor": {
-            "blob": "efc71960471afd1edde992b471219657394fc651",
+            "blob": "523c0255f3e58ef5b975f3fc1eec5313fee75525",
             "content": "sha256:3bfc47f63b97806c0500e09de59cfdc6cd1fdaeaa3b550a5f27fafda1623f905",
             "locator": {
-              "kind": "symbol",
-              "name": "CuratorCoherenceAuthority"
+              "end": 336,
+              "kind": "line_range",
+              "start": 325
             },
             "path": "mcp/src/agents_remember/models/lifecycles/curator_coherence.py"
           },
@@ -6238,11 +6240,12 @@
         },
         {
           "anchor": {
-            "blob": "efc71960471afd1edde992b471219657394fc651",
+            "blob": "523c0255f3e58ef5b975f3fc1eec5313fee75525",
             "content": "sha256:921f80e1754e70b892cb40d9cf7bc05294ba1f1e49315bcf0e25b4ceb324833a",
             "locator": {
-              "kind": "symbol",
-              "name": "CuratorCoherenceSnapshot"
+              "end": 345,
+              "kind": "line_range",
+              "start": 339
             },
             "path": "mcp/src/agents_remember/models/lifecycles/curator_coherence.py"
           },
@@ -6250,11 +6253,12 @@
         },
         {
           "anchor": {
-            "blob": "efc71960471afd1edde992b471219657394fc651",
-            "content": "sha256:d88ff6cfa7d8e4c8df6b7a72e9b6c9ba1856f3e0e86a26998308eb295bc08447",
+            "blob": "523c0255f3e58ef5b975f3fc1eec5313fee75525",
+            "content": "sha256:b5057e889eca88c3dbd9c59c938d6fbf88274ffcf70b97acb923c4db9990b9a4",
             "locator": {
-              "kind": "symbol",
-              "name": "CuratorCoherenceRequest"
+              "end": 612,
+              "kind": "line_range",
+              "start": 504
             },
             "path": "mcp/src/agents_remember/models/lifecycles/curator_coherence.py"
           },

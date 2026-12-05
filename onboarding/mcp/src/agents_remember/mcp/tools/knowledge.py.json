@@ -500,14 +500,28 @@
       ]
     },
     "4": {
-      "note": "Only admitted views carry proofs.\n\nAnchor: `test_the_other_views_carry_no_proofs`",
+      "note": "Only admitted views carry proofs.",
       "targets": [
         {
           "anchor": {
-            "blob": "0256098f652dc34be5986d7dcab77243a655f959",
-            "content": "sha256:ebb05908d076c74907bac8a22bfb3c2902b74eb2329c114409ae4e9ab1aba461",
+            "blob": "2f6ce576c1ec5c2295ee4eed759ad68e29117468",
+            "content": "sha256:bf601201a638f43fc473b5737fc3b4d238bf42d0c502ea93a42a5263f8606d3b",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_the_other_views_carry_no_proofs"
+            },
+            "path": "mcp/tests/test_knowledge_proofs.py"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "2f6ce576c1ec5c2295ee4eed759ad68e29117468",
+            "content": "sha256:33e54c89f5a54fc7fc6e4ab60bd8fda46b05dda1497ea7d3d2c98afb3e2e2051",
+            "locator": {
+              "end": 312,
+              "kind": "line_range",
+              "start": 1
             },
             "path": "mcp/tests/test_knowledge_proofs.py"
           },
@@ -594,14 +608,28 @@
       ]
     },
     "59": {
-      "note": "- Invariant and family views of a tree carry their proofs; no pass or result key exists.\n\nAnchor: `test_the_invariant_and_family_views_carry_their_proofs`",
+      "note": "Invariant and family views of a tree carry their proofs; no pass or result key exists.",
       "targets": [
         {
           "anchor": {
-            "blob": "0256098f652dc34be5986d7dcab77243a655f959",
-            "content": "sha256:ebb05908d076c74907bac8a22bfb3c2902b74eb2329c114409ae4e9ab1aba461",
+            "blob": "2f6ce576c1ec5c2295ee4eed759ad68e29117468",
+            "content": "sha256:c0f8cb3191bfe6feece8068f60bedf4084010e1b65a169b06d764e499b54c7a5",
             "locator": {
-              "kind": "file"
+              "kind": "symbol",
+              "name": "test_the_invariant_and_family_views_carry_their_proofs"
+            },
+            "path": "mcp/tests/test_knowledge_proofs.py"
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "2f6ce576c1ec5c2295ee4eed759ad68e29117468",
+            "content": "sha256:33e54c89f5a54fc7fc6e4ab60bd8fda46b05dda1497ea7d3d2c98afb3e2e2051",
+            "locator": {
+              "end": 312,
+              "kind": "line_range",
+              "start": 1
             },
             "path": "mcp/tests/test_knowledge_proofs.py"
           },

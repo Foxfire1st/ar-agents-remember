@@ -3,7 +3,7 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "6f5e1bb78325d52e5c92d05bd96a32881f08d60a",
+        "blob": "e320177c0bb18bfd40a8e84058030c68ef880a2d",
         "content": "sha256:e3bfaeb21b51b048ab12c962b509b43e65844b1225d913da94377881e25a5fd7",
         "locator": {
           "end": 11,
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "6f5e1bb78325d52e5c92d05bd96a32881f08d60a",
+        "blob": "e320177c0bb18bfd40a8e84058030c68ef880a2d",
         "content": "sha256:c6208edcec7dde297b1e7aaeceab4e2f157b02b6029d6426c42062b44aeca10b",
         "locator": {
           "end": 13,
@@ -45,7 +45,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "6f5e1bb78325d52e5c92d05bd96a32881f08d60a",
+            "blob": "e320177c0bb18bfd40a8e84058030c68ef880a2d",
             "content": "sha256:e3bfaeb21b51b048ab12c962b509b43e65844b1225d913da94377881e25a5fd7",
             "locator": {
               "end": 11,
@@ -58,12 +58,12 @@
       ]
     },
     "2": {
-      "note": "The writer owns sidecar JSON and the history file, after the serving-build binding.\n\nAnchor: `serving-build.md`",
+      "note": "The writer owns sidecar JSON and the history file, after the serving-build binding.",
       "targets": [
         {
           "anchor": {
-            "blob": "6f5e1bb78325d52e5c92d05bd96a32881f08d60a",
-            "content": "sha256:776283630fab47b97774510debc61cc4edefdfaf114f590e5d962bab4701162a",
+            "blob": "e320177c0bb18bfd40a8e84058030c68ef880a2d",
+            "content": "sha256:51f48fb8d235c7c18e8057d6e16f5bd68a96248c9322830642c75eca9ce6f347",
             "locator": {
               "end": 15,
               "kind": "line_range",
@@ -75,12 +75,12 @@
       ]
     },
     "3": {
-      "note": "Plan without commit until free of refusals, then write once; unchanged statements are quoted exactly.",
+      "note": "Call `knowledge_write` directly with `commit: true` when ready (atomic validation before file writes, reserving `commit: false` for exploratory checks); unchanged statements are quoted exactly.",
       "targets": [
         {
           "anchor": {
-            "blob": "6f5e1bb78325d52e5c92d05bd96a32881f08d60a",
-            "content": "sha256:dc83c6afd90033548ad3bbb93f858f2ce6f07210b574adb85ee9e4c1e0bd302a",
+            "blob": "e320177c0bb18bfd40a8e84058030c68ef880a2d",
+            "content": "sha256:e015383bcca3ac9d5bf5161dd15916943cddb4fa7f711130de7cc6062c047ae4",
             "locator": {
               "end": 19,
               "kind": "line_range",
