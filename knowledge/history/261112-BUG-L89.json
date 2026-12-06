@@ -1,0 +1,93 @@
+{
+  "closed": true,
+  "leaf": "261112-BUG-L89",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-06T04:16:38+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261112-BUG-L89",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "f8c2e601-3b8c-4c09-8d4e-120603040001",
+      "task": "261112-BUG"
+    },
+    "reviewer": {
+      "at": "2026-12-06T04:16:38+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261112-BUG-L89",
+      "model": "gemini-4-neon-high",
+      "role": "reviewer",
+      "seat": "e7b1d590-2a7b-4b98-9c3d-120602550001",
+      "task": "261112-BUG"
+    },
+    "round": 1,
+    "tree": "12ea2dc26fb64d043398bb4aa2fccb1697279c3b",
+    "verdictRef": "notes/reports/reviewer/e7b1d590-2a7b-4b98-9c3d-120602550001/role-launch/261112-BUG-L89-memory-r1-verdict.md"
+  },
+  "rows": [
+    {
+      "disposition": "no_impact",
+      "id": "ROW-FHARB9",
+      "items": [
+        "sha256:e137056c8e8df99cd97fb9cd2b2ee6297e04466a5eacc4650a1a70be08dedc24"
+      ],
+      "reason": "Reviewed mcp/tests/overview.md after test-helper alignment in tool_answer_l111_test_support.py and test_record_landing_stale_debt.py; overview prose and summary claims remain accurate unchanged, and reference [1842] anchors were mechanically refreshed to lines 128-210, 213-243, and 287-340.",
+      "sources": [
+        {
+          "blob": "18e9c90245654ab41d8518da749ca9eb6273a38c",
+          "path": "mcp/tests/test_record_landing_stale_debt.py"
+        },
+        {
+          "blob": "c987ed548b12ffac1ae1020896e80969f4a5a809",
+          "path": "mcp/tests/tool_answer_l111_test_support.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-GEB40B",
+      "items": [
+        "sha256:85a065cafaa9610051fa63161a0658042c89b806efd296b3a661488e78cfa87c"
+      ],
+      "reason": "Aligns the L111 test-helper assertion in assert_detail_holds_whole_result (expected['args'] = args) with existing production invariant INV-MNRPTE rev 2 (unconditional stripping of redundant enclosure_path equal to contract_path from delivered next.args) without introducing or changing any production invariant; Worker producer-list entry '261112-BUG-L89 requirement 1' is captured in card prose rather than minted as a duplicate test-helper invariant.",
+      "subject": "hunk:sha256:85a065cafaa9610051fa63161a0658042c89b806efd296b3a661488e78cfa87c"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-GJCE2M",
+      "items": [
+        "sha256:b267172a6ea282df19d29a98acd9056895778f38a08f80e71c094038b35af67a"
+      ],
+      "reason": "Updated card prose and reference [5] for assert_detail_holds_whole_result aligning retained expected['args'] with INV-MNRPTE rev 2 redundant enclosure_path stripping, updated RECORD_LANDING_REFUSAL_CODES line range (695-704), and refreshed all moved and stale-blob reference anchors.",
+      "sources": [
+        {
+          "blob": "c987ed548b12ffac1ae1020896e80969f4a5a809",
+          "path": "mcp/tests/tool_answer_l111_test_support.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/tool_answer_l111_test_support.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-VA88P5",
+      "items": [
+        "sha256:578d5e3a6245ee96a0b961f5d33b48df06b02341fe54958f575640963cdb877f",
+        "sha256:f9fbbfd507159462c8f40f71b2d8814de16f286b198b8f1af3cf18e63e01789d"
+      ],
+      "reason": "Updated card prose and reference [4] (lines 128-210) for _assert_delivered_landing_fields stripping redundant enclosure_path equal to contract_path before exact next.args equality under INV-MNRPTE rev 2, and refreshed all moved and stale-blob reference anchors.",
+      "sources": [
+        {
+          "blob": "18e9c90245654ab41d8518da749ca9eb6273a38c",
+          "path": "mcp/tests/test_record_landing_stale_debt.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_record_landing_stale_debt.py"
+    }
+  ],
+  "schema": "ar-history/v1"
+}
