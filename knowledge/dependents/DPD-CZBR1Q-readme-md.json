@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "29b58d1e51e057de5bffa1764679c195bbf5de33",
-    "commit": "0f4bba2f92ac7c8070f36d50b36b962b5e66e595",
+    "codeTree": "097a3b20f3a338b9c72c8f8cf03321a655d2af6e",
+    "commit": "0155c1637fbf4a101357552f18124ded76b8f183",
     "role": "curator",
-    "statement": "Audited README.md at 3.4.0 candidate tree 29b58d1e51e0: the Status section states version 3.4.0 and Python 3.14 matching mcp/pyproject.toml, version.py, and mcp/uv.lock with no release-candidate wording, and all links, badges, capabilities, and four install steps remain accurate.",
-    "task": "261204-CUR-L3",
+    "statement": "Audited README.md at 3.4.1 candidate tree 097a3b20f3a3: the Status section states version 3.4.1 and Python 3.14 matching mcp/pyproject.toml, version.py, and mcp/uv.lock with no release-candidate wording, and all links, badges, capabilities, and four install steps remain accurate.",
+    "task": "261112-BUG-L88",
     "uncommitted": true
   },
   "document": "README.md",
@@ -17,11 +17,11 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 32,
+  "revision": 33,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
-      "blob": "64df65b78a76b3a932684a8a180a05511527a492",
+      "blob": "fde2a5d097bb95c320142763ec2dcbe618f8c45e",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     },
@@ -87,14 +87,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-05T13:09:11+01:00",
+    "at": "2026-12-06T02:28:10+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261204-CUR-L3",
+    "leaf": "261112-BUG-L88",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26120504-0001-4000-8000-261204000003",
-    "task": "261204-CUR"
+    "seat": "d6a0c489-1f6a-4a87-8b2c-120601230001",
+    "task": "261112-BUG"
   }
 }
