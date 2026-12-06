@@ -22,7 +22,7 @@ After exact judgment admission and predecessor checks, `_publish` retains the or
 
 `prepare` delegates envelope and canonical digest helpers to `curator_coherence_prepared.py`, writes the complete candidate set (carrying both `candidateSetDigest` and `preparedBindingDigest`) and its reading projection beside the enclosure reports,
 and answers with kind counts, `candidateSetDigest`, `preparedBindingDigest`, and locations; it does not enumerate candidate material on
-the wire. The prepared candidate JSON's `expected` object preserves optimistic-concurrency identities
+the wire. Its summary refers callers to `candidatesPath` instead of repeating the absolute candidate JSON path inline, keeping deep-root answers within the 850-token bound while preserving `publication_input_statement()` unchanged. The prepared candidate JSON's `expected` object preserves optimistic-concurrency identities
 and the raw stable-authority predecessor digest. The prepare response and its full-result log
 retain counts, the candidate-set digest, `preparedBindingDigest`, and file locations; they do not carry those expectation
 values. Read the prepared JSON (or pass `expected_prepared_binding_digest` from `prepare`) before composing publication. Its publication statement is derived from the request model,
@@ -91,7 +91,7 @@ The publication transaction is repository-owned.
 
 - The public action dispatcher keeps one tool surface. [1]
 
-- The prepare response composes its summary from the request model's publication declaration, so it states every publication input. [2]
+- The prepare response composes its summary from the request model's publication declaration and refers callers to `candidatesPath` instead of repeating the absolute path inline. [2]
 
 
 - The statement prepare carries, defined on the request-model route rather than here. [3]

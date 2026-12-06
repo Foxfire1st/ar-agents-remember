@@ -1,0 +1,674 @@
+{
+  "closed": true,
+  "leaf": "261112-BUG-L86",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-06T01:13:50+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261112-BUG-L86",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "f2c6e045-7b2c-4c43-8d8e-120523540001",
+      "task": "261112-BUG"
+    },
+    "reviewer": {
+      "at": "2026-12-06T01:13:50+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261112-BUG-L86",
+      "model": "gemini-4-neon-high",
+      "role": "reviewer",
+      "seat": "e1b5d934-6a1b-4b32-9c7d-120523310001",
+      "task": "261112-BUG"
+    },
+    "round": 1,
+    "tree": "b9f81d35dcac4254e750a7acce2414a2298c4322",
+    "verdictRef": "notes/reports/reviewer/e1b5d934-6a1b-4b32-9c7d-120523310001/261112-BUG-L86-memory-review-r1-verdict.md"
+  },
+  "rows": [
+    {
+      "disposition": "updated",
+      "id": "ROW-462MS6",
+      "items": [
+        "sha256:1054ff850ac2aa43b35f4083d36ab8f97ab30041a537168d05b22b779518651e"
+      ],
+      "reason": "Updated card prose and citation [2] to document _prepare summary referral to candidatesPath without inline path duplication while keeping publication_input_statement() intact.",
+      "sources": [
+        {
+          "blob": "7879274023db7dd3cbb9dfd4b053c0e3ddb1592d",
+          "path": "mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence_publication.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence_publication.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-0VAC47",
+          "revision": 2
+        },
+        {
+          "id": "INV-180VCA",
+          "revision": 2
+        },
+        {
+          "id": "INV-1N75CV",
+          "revision": 1
+        },
+        {
+          "id": "INV-2N79MT",
+          "revision": 1
+        },
+        {
+          "id": "INV-ANKVYJ",
+          "revision": 1
+        },
+        {
+          "id": "INV-B7J1PZ",
+          "revision": 2
+        },
+        {
+          "id": "INV-CQSY2Z",
+          "revision": 3
+        },
+        {
+          "id": "INV-E8S0YF",
+          "revision": 1
+        },
+        {
+          "id": "INV-GWG9HD",
+          "revision": 1
+        },
+        {
+          "id": "INV-JRV850",
+          "revision": 1
+        },
+        {
+          "id": "INV-KJFNBQ",
+          "revision": 1
+        },
+        {
+          "id": "INV-MDE1ZN",
+          "revision": 1
+        },
+        {
+          "id": "INV-QN78E9",
+          "revision": 2
+        },
+        {
+          "id": "INV-RF4W8Q",
+          "revision": 1
+        },
+        {
+          "id": "INV-SYBT3F",
+          "revision": 2
+        },
+        {
+          "id": "INV-WJ9ZD7",
+          "revision": 3
+        },
+        {
+          "id": "INV-XJ7GV5",
+          "revision": 2
+        },
+        {
+          "id": "INV-Y3TD13",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-471R5X",
+      "items": [],
+      "reason": "Examined all 18 members after strengthening INV-WJ9ZD7 with curator_coherence declared overflow fields; family guarantee and routes remain unchanged.",
+      "revision": 4,
+      "subject": "FAM-8SX6BT"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a97ed8a50a246ded7bb066053e5517b9c9c2730c",
+            "content": "sha256:7a0e33f499eec56e7d548972993c06aa9a1cced2e57ace158d0da51f5d76ab30",
+            "locator": {
+              "kind": "symbol",
+              "name": "complete_tool_response"
+            },
+            "path": "mcp/src/agents_remember/application/tool_response.py"
+          },
+          "before": {
+            "blob": "59f0950adc498d8c2077e66ba64365d719ee4a21",
+            "content": "sha256:121cd42a6a7e6a96fd64fb7cad0a658baaac4a4fbd70eca3a75450add635058d",
+            "locator": {
+              "kind": "symbol",
+              "name": "complete_tool_response"
+            },
+            "path": "mcp/src/agents_remember/application/tool_response.py"
+          },
+          "id": "RLZ-REZN43"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-5EWF5T",
+      "items": [
+        "sha256:7ba348cfbb7a6a4fcaaec75d8605978d8edbe184e67aa493c5e77faa29312ded"
+      ],
+      "reason": "complete_tool_response changed only to strip duplicate enclosure_path from derived next.args; distinct whole-result logging and status-projection guarding remain unchanged, so RLZ-REZN43 is re-anchored at W2 tree d171d317ab22.",
+      "revision": 2,
+      "subject": "INV-1V9ARB"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "50022e17c8952d21958a5fefc7778c6fd2b95e7b",
+            "content": "sha256:03a5fd1ae4f47df1bde68e2f0e75c02cc85cac30aaa7743734a5a06387fcd6c0",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_deep_root_prepare_keeps_candidates_and_binding"
+            },
+            "path": "mcp/tests/test_tool_answer_rows_packaging.py"
+          },
+          "before": "absent",
+          "id": "PRF-376AWY"
+        },
+        {
+          "after": {
+            "blob": "fd5e20551878e6879499c95f830954e025243fc0",
+            "content": "sha256:d236e545e25288d12e7febc294f7f736a52bdcec42ef12352169a0503c24a4ae",
+            "locator": {
+              "end": 93,
+              "kind": "line_range",
+              "start": 76
+            },
+            "path": "mcp/src/agents_remember/models/tools/tool_answer_short_fields.py"
+          },
+          "before": {
+            "blob": "28b2083aaed7052541bd5c4ad1d27458a6f1c017",
+            "content": "sha256:d236e545e25288d12e7febc294f7f736a52bdcec42ef12352169a0503c24a4ae",
+            "locator": {
+              "end": 80,
+              "kind": "line_range",
+              "start": 63
+            },
+            "path": "mcp/src/agents_remember/models/tools/tool_answer_short_fields.py"
+          },
+          "id": "RLZ-00A3WC"
+        },
+        {
+          "after": {
+            "blob": "fd5e20551878e6879499c95f830954e025243fc0",
+            "content": "sha256:925ec79053b3a0b1e70e512080ed96f7b61abc12ed71f694fec3529f95373038",
+            "locator": {
+              "end": 149,
+              "kind": "line_range",
+              "start": 96
+            },
+            "path": "mcp/src/agents_remember/models/tools/tool_answer_short_fields.py"
+          },
+          "before": {
+            "blob": "28b2083aaed7052541bd5c4ad1d27458a6f1c017",
+            "content": "sha256:925ec79053b3a0b1e70e512080ed96f7b61abc12ed71f694fec3529f95373038",
+            "locator": {
+              "end": 136,
+              "kind": "line_range",
+              "start": 83
+            },
+            "path": "mcp/src/agents_remember/models/tools/tool_answer_short_fields.py"
+          },
+          "id": "RLZ-9M5PF9"
+        },
+        {
+          "after": {
+            "blob": "fd5e20551878e6879499c95f830954e025243fc0",
+            "content": "sha256:80967508baf07205df48d9cade5b0ccc5fc6d3247266817d94bedf4490b677c0",
+            "locator": {
+              "end": 56,
+              "kind": "line_range",
+              "start": 44
+            },
+            "path": "mcp/src/agents_remember/models/tools/tool_answer_short_fields.py"
+          },
+          "before": "absent",
+          "id": "RLZ-Q3MPJS"
+        },
+        {
+          "after": {
+            "blob": "fd5e20551878e6879499c95f830954e025243fc0",
+            "content": "sha256:1d86a1ccb1a261331eb9fb4f6c414a11c7dec1545c85c013e7bb806a17486da5",
+            "locator": {
+              "end": 64,
+              "kind": "line_range",
+              "start": 57
+            },
+            "path": "mcp/src/agents_remember/models/tools/tool_answer_short_fields.py"
+          },
+          "before": {
+            "blob": "28b2083aaed7052541bd5c4ad1d27458a6f1c017",
+            "content": "sha256:1d86a1ccb1a261331eb9fb4f6c414a11c7dec1545c85c013e7bb806a17486da5",
+            "locator": {
+              "end": 51,
+              "kind": "line_range",
+              "start": 44
+            },
+            "path": "mcp/src/agents_remember/models/tools/tool_answer_short_fields.py"
+          },
+          "id": "RLZ-QQJ83G"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-5TF5TC",
+      "items": [],
+      "reason": "Added curator_coherence (ok=True and ok=False) declared short-form fields to _DECLARED_FIELDS in tool_answer_short_fields.py (lines 44-56), re-anchored shifted existing line ranges (RLZ-QQJ83G, RLZ-00A3WC, RLZ-9M5PF9), and attached the 220-char-root proof test. Evidence (CUR-WJ9ZD7): role-reports/worker/12052311-0001-4000-8000-261112000086/role-launch/261112-BUG-L86-worker-12052311-0001-4000-8000-261112000086.md (W2, CODE Round 2 PASS); role-reports/reviewer/e1b5d934-6a1b-4b32-9c7d-120523310001/261112-BUG-L86-code-review-r1-verdict.md; producer entry L86-DECLARED-FIELDS.",
+      "revision": 3,
+      "subject": "INV-WJ9ZD7"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-739GG7",
+      "items": [
+        "sha256:854d8ef5b4b829f226cae6021951a8740d5226cdcc854be8169f726b8351df1d"
+      ],
+      "reason": "Updated card prose and citations for unconditional _without_repeated_enclosure stripping on derived next.args and re-anchored complete_tool_response reference [13].",
+      "sources": [
+        {
+          "blob": "a97ed8a50a246ded7bb066053e5517b9c9c2730c",
+          "path": "mcp/src/agents_remember/application/tool_response.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/tool_response.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-47NR7E",
+          "revision": 1
+        },
+        {
+          "id": "INV-8F4C0F",
+          "revision": 1
+        },
+        {
+          "id": "INV-9Z6T69",
+          "revision": 1
+        },
+        {
+          "id": "INV-M36NT5",
+          "revision": 1
+        },
+        {
+          "id": "INV-T50898",
+          "revision": 1
+        },
+        {
+          "id": "INV-XXG2W0",
+          "revision": 2
+        },
+        {
+          "id": "INV-ZYKN6P",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-7GSRHY",
+      "items": [
+        "sha256:e6763c4640c9e8257c7938aef9c1d9c8acddcdfc007b5a5f88523755ce57b0e3"
+      ],
+      "reason": "Examined all 7 members after re-anchoring INV-47NR7E in complete_tool_response; family guarantee and routes remain unchanged.",
+      "revision": 2,
+      "subject": "FAM-0TR1G5"
+    },
+    {
+      "deferralIds": [
+        "DFR-Q7PSPR"
+      ],
+      "disposition": "deferred",
+      "id": "ROW-7VRNP3",
+      "items": [],
+      "reason": "Deferred stale _DECLARED_FIELDS table (lines 49-59) in docs/reference/mcp-tools.md, which omits the new curator_coherence (ok=true/false) rows added in 261112-BUG-L86.",
+      "revision": 53,
+      "subject": "DPD-X6G7K3"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-7ZC8EZ",
+      "items": [
+        "sha256:c9f34f6523076050eaffeaa5e8e0ca9496366899ba5f095d1508ac63d12fb1c4"
+      ],
+      "reason": "Reviewed models/overview.md after tool_answer_short_fields.py edit; overview already delegates per-tool declarations to tool_answer_short_fields.py.md and only reference anchors [297] and [342] were refreshed with unchanged prose.",
+      "sources": [
+        {
+          "blob": "fd5e20551878e6879499c95f830954e025243fc0",
+          "path": "mcp/src/agents_remember/models/tools/tool_answer_short_fields.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/models/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "50022e17c8952d21958a5fefc7778c6fd2b95e7b",
+            "content": "sha256:03a5fd1ae4f47df1bde68e2f0e75c02cc85cac30aaa7743734a5a06387fcd6c0",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_deep_root_prepare_keeps_candidates_and_binding"
+            },
+            "path": "mcp/tests/test_tool_answer_rows_packaging.py"
+          },
+          "before": "absent",
+          "id": "PRF-K1HYVV"
+        },
+        {
+          "after": {
+            "blob": "a97ed8a50a246ded7bb066053e5517b9c9c2730c",
+            "content": "sha256:826e22499f414d1848bc46c4ecd8e54fc0d0ea2ad21826971f87f861b0b2e7fa",
+            "locator": {
+              "end": 487,
+              "kind": "line_range",
+              "start": 477
+            },
+            "path": "mcp/src/agents_remember/application/tool_response.py"
+          },
+          "before": "absent",
+          "id": "RLZ-C2X3K2"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-8285HD",
+      "items": [],
+      "reason": "complete_tool_response now applies _without_repeated_enclosure directly to next_value['args'] whenever derived next carries dict args, stripping duplicate enclosure_path before both comparison with nextArgs and delivery while keeping contract_path and repo_id intact. Evidence (CUR-MNRPTE): role-reports/worker/12052311-0001-4000-8000-261112000086/role-launch/261112-BUG-L86-worker-12052311-0001-4000-8000-261112000086.md (W2, CODE Round 2 PASS); role-reports/reviewer/e1b5d934-6a1b-4b32-9c7d-120523310001/261112-BUG-L86-code-review-r1-verdict.md; producer entry L86-NEXT-ARGS-STRIP.",
+      "revision": 2,
+      "subject": "INV-MNRPTE"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a97ed8a50a246ded7bb066053e5517b9c9c2730c",
+            "content": "sha256:7a0e33f499eec56e7d548972993c06aa9a1cced2e57ace158d0da51f5d76ab30",
+            "locator": {
+              "kind": "symbol",
+              "name": "complete_tool_response"
+            },
+            "path": "mcp/src/agents_remember/application/tool_response.py"
+          },
+          "before": {
+            "blob": "59f0950adc498d8c2077e66ba64365d719ee4a21",
+            "content": "sha256:121cd42a6a7e6a96fd64fb7cad0a658baaac4a4fbd70eca3a75450add635058d",
+            "locator": {
+              "kind": "symbol",
+              "name": "complete_tool_response"
+            },
+            "path": "mcp/src/agents_remember/application/tool_response.py"
+          },
+          "id": "RLZ-PW1SD4"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-BE0A87",
+      "items": [
+        "sha256:a0d5f73c462b059d745915f321e70bd42cfb8b5bfa3ea826f900f9775e6985cd"
+      ],
+      "reason": "complete_tool_response changed only to strip duplicate enclosure_path from derived next.args; tool-owned reply fitting before the guard remains unchanged, so RLZ-PW1SD4 is re-anchored at W2 tree d171d317ab22.",
+      "revision": 1,
+      "subject": "INV-47NR7E"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-1V9ARB",
+          "revision": 2
+        },
+        {
+          "id": "INV-701KQ9",
+          "revision": 1
+        },
+        {
+          "id": "INV-REPB8B",
+          "revision": 1
+        },
+        {
+          "id": "INV-VH0QZ1",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-BWM7SD",
+      "items": [
+        "sha256:c0261cee3f1a3f9902b3e16eb35bf2629143b475e5d9d9556bcb8f80c10d324e"
+      ],
+      "reason": "Examined all 4 members after re-anchoring INV-1V9ARB and extending INV-701KQ9 with _prepare and its deep-root proof; family guarantee and routes remain unchanged.",
+      "revision": 2,
+      "subject": "FAM-ZVFPWJ"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-E1SVQS",
+      "items": [
+        "sha256:17cf5fe1601b8eac6ce7de3186e823caeadc385f6aea386cf2fceb3a0f0b0f9f"
+      ],
+      "reason": "Updated card prose and citation [1] to document curator_coherence ok=True/False declared overflow fields while keeping TOOL_ANSWER_OVERFLOW_MAX_TOKENS=400.",
+      "sources": [
+        {
+          "blob": "fd5e20551878e6879499c95f830954e025243fc0",
+          "path": "mcp/src/agents_remember/models/tools/tool_answer_short_fields.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/models/tools/tool_answer_short_fields.py"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-GPE3HQ",
+      "items": [
+        "sha256:3e0d0bc562f4c289aa82737cfbaa5e4feb4e8f637889742f70bbd0276c390d6e"
+      ],
+      "reason": "Reviewed closeout/overview.md after _prepare summary deduplication; overview prose remains accurate unchanged.",
+      "sources": [
+        {
+          "blob": "7879274023db7dd3cbb9dfd4b053c0e3ddb1592d",
+          "path": "mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence_publication.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/worktrees/integration/closeout/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "50022e17c8952d21958a5fefc7778c6fd2b95e7b",
+            "content": "sha256:03a5fd1ae4f47df1bde68e2f0e75c02cc85cac30aaa7743734a5a06387fcd6c0",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_deep_root_prepare_keeps_candidates_and_binding"
+            },
+            "path": "mcp/tests/test_tool_answer_rows_packaging.py"
+          },
+          "before": "absent",
+          "id": "PRF-28C35W"
+        },
+        {
+          "after": {
+            "blob": "7879274023db7dd3cbb9dfd4b053c0e3ddb1592d",
+            "content": "sha256:86f748dfe985ee375700fa529a3f269f8be68035a3ecf4c6c622731fb3fec688",
+            "locator": {
+              "kind": "symbol",
+              "name": "_prepare"
+            },
+            "path": "mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence_publication.py"
+          },
+          "before": "absent",
+          "id": "RLZ-XHGQYN"
+        }
+      ],
+      "disposition": "extended",
+      "id": "ROW-HABY93",
+      "items": [],
+      "reason": "Confirmed INV-701KQ9 unchanged after _prepare summary path deduplication and attached _prepare realization plus the 220-character-root proof test. Evidence (CUR-701KQ9): role-reports/worker/12052311-0001-4000-8000-261112000086/role-launch/261112-BUG-L86-worker-12052311-0001-4000-8000-261112000086.md (W2, CODE Round 2 PASS); role-reports/reviewer/e1b5d934-6a1b-4b32-9c7d-120523310001/261112-BUG-L86-code-review-r1-verdict.md; producer entry L86-SUMMARY-DEDUPE.",
+      "revision": 1,
+      "subject": "INV-701KQ9"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-KWSZ0F",
+      "items": [
+        "sha256:14540a9bd5aa95d525c627efe5f5740de93b944fe7fa5608e0acc9b6ecbd1eba"
+      ],
+      "reason": "Reviewed application/overview.md after tool_response.py edit; overview prose remains accurate and only mechanical sidecar anchors were refreshed.",
+      "sources": [
+        {
+          "blob": "a97ed8a50a246ded7bb066053e5517b9c9c2730c",
+          "path": "mcp/src/agents_remember/application/tool_response.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/overview"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-QH9EAP",
+      "items": [
+        "sha256:b6c68bc6a2028506b02675ef4e02c5dd0d1d745d0aeb1ef4c5b2232e8c51642d"
+      ],
+      "reason": "Reviewed mcp/tests/overview.md after adding test_a_deep_root_prepare_keeps_candidates_and_binding to test_tool_answer_rows_packaging.py; overview prose remains accurate unchanged.",
+      "sources": [
+        {
+          "blob": "50022e17c8952d21958a5fefc7778c6fd2b95e7b",
+          "path": "mcp/tests/test_tool_answer_rows_packaging.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "a97ed8a50a246ded7bb066053e5517b9c9c2730c",
+            "content": "sha256:7a0e33f499eec56e7d548972993c06aa9a1cced2e57ace158d0da51f5d76ab30",
+            "locator": {
+              "kind": "symbol",
+              "name": "complete_tool_response"
+            },
+            "path": "mcp/src/agents_remember/application/tool_response.py"
+          },
+          "before": {
+            "blob": "8fe7764387ba89c594fb18a146c8cb2528bb00fb",
+            "content": "sha256:747e6cd713cf22be461bb47814c2cb294a4a55c41ff4208956ab657af4349192",
+            "locator": {
+              "kind": "symbol",
+              "name": "complete_tool_response"
+            },
+            "path": "mcp/src/agents_remember/application/tool_response.py"
+          },
+          "id": "RLZ-RY3WB4"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-SMGQZM",
+      "items": [
+        "sha256:e737f1aff279d59d1a66ecd48b71006796887cd3f7ce2b66cbe11293970d0f61"
+      ],
+      "reason": "complete_tool_response changed only to strip duplicate enclosure_path from derived next.args; phase_timings_ms logging and inline-answer omission remain unchanged, so RLZ-RY3WB4 is re-anchored at W2 tree d171d317ab22.",
+      "revision": 1,
+      "subject": "INV-MJD5ND"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-YG50S3",
+      "items": [],
+      "reason": "Confirmed docs/guides/refresh-stale-onboarding.md against W2 candidate tree d171d317ab22; tool_response.py next.args enclosure_path stripping leaves all guide statements accurate.",
+      "revision": 11,
+      "subject": "DPD-TCXJRQ"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-ZTR3XC",
+      "items": [
+        "sha256:0371f769768d8c3d8f9d7f0efbca8783f12e034f63f2dd14e4cb7f32367e5f41",
+        "sha256:bedfbdd7feef443ad50b4a27c4fd6893c563ce36b48840cabc0b53257f60793c",
+        "sha256:d25f5f44e00bfd5afa9c7a788b83eaeb31766c1caaa5f0d389077e33054d6aea",
+        "sha256:d5d628686ed5eeeebae12e7eb18926b2fc58367b21a0afb4ecc83fa1eb97c030",
+        "sha256:e868ed3a0c7919eb53135bf3561340049e7a1f4ee1962287ee83841d0c057cb1"
+      ],
+      "reason": "Updated card prose and added citation for test_a_deep_root_prepare_keeps_candidates_and_binding covering 220-char-root uncut prepare delivery and forced short_form() retention.",
+      "sources": [
+        {
+          "blob": "50022e17c8952d21958a5fefc7778c6fd2b95e7b",
+          "path": "mcp/tests/test_tool_answer_rows_packaging.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_tool_answer_rows_packaging.py"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:b61c8af0b876ecb0e366d6a7e3728e89ed4727c8a87575bfbd5e3b9d1914e722",
+      "record": "DPD-TCXJRQ",
+      "revision": 11,
+      "writer": {
+        "at": "2026-12-06T01:04:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L86",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "f2c6e045-7b2c-4c43-8d8e-120523540001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:b12f49cf69571183f3ddbd0e81ccd810fd563516d4258719c1c9f1e298b88199",
+      "record": "DPD-X6G7K3",
+      "revision": 53,
+      "writer": {
+        "at": "2026-12-06T01:04:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L86",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "f2c6e045-7b2c-4c43-8d8e-120523540001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:f664ed166e1a4dbe05999ffba165e66804fbe3d11c637b7f64c8499c77051a96",
+      "record": "INV-MNRPTE",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-06T01:04:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L86",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "f2c6e045-7b2c-4c43-8d8e-120523540001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:536542fb78d6bbc7d5b6011ab94d3a558a8be3a1cbba736981b40d0b6a4a702e",
+      "record": "INV-WJ9ZD7",
+      "revision": 3,
+      "writer": {
+        "at": "2026-12-06T01:04:04+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L86",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "f2c6e045-7b2c-4c43-8d8e-120523540001",
+        "task": "261112-BUG"
+      }
+    }
+  ]
+}

@@ -7,6 +7,20 @@
     "task": "261112-BUG-L85",
     "uncommitted": true
   },
+  "deferrals": [
+    {
+      "condition": {
+        "file": "docs/reference/mcp-tools.md"
+      },
+      "createdAt": "2026-12-06T00:04:06.969174Z",
+      "createdByLeaf": "261112-BUG-L86",
+      "fileBlob": "d0b8631c4767dc39bc91de9a15e935fb22210771",
+      "id": "DFR-Q7PSPR",
+      "owner": "261112-BUG",
+      "passage": "docs/reference/mcp-tools.md ## Tool answers _DECLARED_FIELDS table (lines 49-59): omits the new curator_coherence (ok=true and ok=false) declared short-form field rows added in 261112-BUG-L86.",
+      "reason": "261112-BUG-L86 scoped only Python source/test files with no public documentation edits, leaving the _DECLARED_FIELDS table in docs/reference/mcp-tools.md missing the two curator_coherence rows; deferred for the next task editing docs/reference/mcp-tools.md under 261112-BUG."
+    }
+  ],
   "document": "docs/reference/mcp-tools.md",
   "id": "DPD-X6G7K3",
   "origin": {
@@ -17,7 +31,7 @@
     "leaf": "260928-MIK-L204",
     "task": "260928-MIK"
   },
-  "revision": 52,
+  "revision": 53,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -596,14 +610,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-05T23:29:21+01:00",
+    "at": "2026-12-06T01:04:04+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L85",
+    "leaf": "261112-BUG-L86",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "d9e4c823-5f0a-4a21-9b6c-120522170001",
+    "seat": "f2c6e045-7b2c-4c43-8d8e-120523540001",
     "task": "261112-BUG"
   }
 }

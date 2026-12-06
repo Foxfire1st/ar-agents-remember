@@ -1,5 +1,58 @@
 {
   "path": "mcp/tests/test_tool_answer_rows_packaging.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "50022e17c8952d21958a5fefc7778c6fd2b95e7b",
+        "content": "sha256:03a5fd1ae4f47df1bde68e2f0e75c02cc85cac30aaa7743734a5a06387fcd6c0",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_deep_root_prepare_keeps_candidates_and_binding"
+        }
+      },
+      "facet": "At a 220-character root, curator_coherence(prepare) delivers uncut within 850 tokens with summary naming candidatesPath without repeating the absolute candidate JSON path.",
+      "id": "PRF-28C35W",
+      "invariant": "INV-701KQ9",
+      "origin": {
+        "handoffEntry": "CUR-701KQ9",
+        "leaf": "261112-BUG-L86"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "50022e17c8952d21958a5fefc7778c6fd2b95e7b",
+        "content": "sha256:03a5fd1ae4f47df1bde68e2f0e75c02cc85cac30aaa7743734a5a06387fcd6c0",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_deep_root_prepare_keeps_candidates_and_binding"
+        }
+      },
+      "facet": "Forced short_form() for curator_coherence(prepare) under the real ~220-character-root log retains candidatesPath and preparedBindingDigest within TOOL_ANSWER_OVERFLOW_MAX_TOKENS.",
+      "id": "PRF-376AWY",
+      "invariant": "INV-WJ9ZD7",
+      "origin": {
+        "handoffEntry": "CUR-WJ9ZD7",
+        "leaf": "261112-BUG-L86"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "50022e17c8952d21958a5fefc7778c6fd2b95e7b",
+        "content": "sha256:03a5fd1ae4f47df1bde68e2f0e75c02cc85cac30aaa7743734a5a06387fcd6c0",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_deep_root_prepare_keeps_candidates_and_binding"
+        }
+      },
+      "facet": "At a 220-character root, complete_tool_response delivers curator_coherence(prepare) uncut within 850 tokens with enclosure_path stripped from next.args and contract_path plus repo_id retained.",
+      "id": "PRF-K1HYVV",
+      "invariant": "INV-MNRPTE",
+      "origin": {
+        "handoffEntry": "CUR-MNRPTE",
+        "leaf": "261112-BUG-L86"
+      }
+    }
+  ],
   "realizes": [],
   "references": {
     "1": {
@@ -7,24 +60,40 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ab849ae2fa1f537ec1e3e20e595d75708fa1a262",
+            "blob": "50022e17c8952d21958a5fefc7778c6fd2b95e7b",
             "content": "sha256:ee3656b577ac3b41f1bfc9af88c88d654b4a5568766fa73131696d0ac9dd58bb",
             "locator": {
-              "end": 316,
+              "end": 326,
               "kind": "line_range",
-              "start": 300
+              "start": 310
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "ab849ae2fa1f537ec1e3e20e595d75708fa1a262",
+            "blob": "50022e17c8952d21958a5fefc7778c6fd2b95e7b",
             "content": "sha256:4f957a8eff636cfb62bdff3aa406edeef61e1118ffecfac3f9db21e7cc72fcec",
             "locator": {
-              "end": 316,
+              "end": 326,
               "kind": "line_range",
-              "start": 280
+              "start": 290
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
+    "10": {
+      "note": "The 220-character-root prepare regression asserts uncut delivery under the 850-token bound, summary referral to `candidatesPath` without path duplication, `next.args` without `enclosure_path` while preserving `contract_path` and `repo_id`, and forced `short_form()` retention of `candidatesPath` and `preparedBindingDigest` within 400 tokens under the real deep-root log path.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "50022e17c8952d21958a5fefc7778c6fd2b95e7b",
+            "content": "sha256:03a5fd1ae4f47df1bde68e2f0e75c02cc85cac30aaa7743734a5a06387fcd6c0",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_deep_root_prepare_keeps_candidates_and_binding"
             }
           },
           "kind": "test"
@@ -36,7 +105,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ab849ae2fa1f537ec1e3e20e595d75708fa1a262",
+            "blob": "50022e17c8952d21958a5fefc7778c6fd2b95e7b",
             "content": "sha256:162da5204e2b02dabbc9644da169776902466e0ccf2f775570cf33794fdb6fbf",
             "locator": {
               "kind": "symbol",
@@ -52,12 +121,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ab849ae2fa1f537ec1e3e20e595d75708fa1a262",
+            "blob": "50022e17c8952d21958a5fefc7778c6fd2b95e7b",
             "content": "sha256:9b2b057c28178dcd12876750465d3e1f5d1a492a1e2ace8c76bab9d413e4b42a",
             "locator": {
-              "end": 360,
+              "end": 370,
               "kind": "line_range",
-              "start": 319
+              "start": 329
             }
           },
           "kind": "test"
@@ -69,12 +138,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ab849ae2fa1f537ec1e3e20e595d75708fa1a262",
+            "blob": "50022e17c8952d21958a5fefc7778c6fd2b95e7b",
             "content": "sha256:b88f6cf3d8d559ff277f36eccd57dfa60a90296c15171510d58793a53218f69b",
             "locator": {
-              "end": 436,
+              "end": 446,
               "kind": "line_range",
-              "start": 363
+              "start": 373
             }
           },
           "kind": "test"
@@ -135,12 +204,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ab849ae2fa1f537ec1e3e20e595d75708fa1a262",
+            "blob": "50022e17c8952d21958a5fefc7778c6fd2b95e7b",
             "content": "sha256:ac72a16b665675f225524aa477bbb79a5a41543e4ad14a9a01f32906e1bbdc4a",
             "locator": {
-              "end": 64,
+              "end": 73,
               "kind": "line_range",
-              "start": 64
+              "start": 73
             }
           },
           "kind": "test"
@@ -165,12 +234,12 @@
         },
         {
           "anchor": {
-            "blob": "ab849ae2fa1f537ec1e3e20e595d75708fa1a262",
+            "blob": "50022e17c8952d21958a5fefc7778c6fd2b95e7b",
             "content": "sha256:94bc31cb7c66828818b280f25e9d9f8d8f1df8df43efe891a276b0b2481423ba",
             "locator": {
-              "end": 436,
+              "end": 446,
               "kind": "line_range",
-              "start": 365
+              "start": 375
             }
           },
           "kind": "test"
@@ -195,48 +264,48 @@
         },
         {
           "anchor": {
-            "blob": "ab849ae2fa1f537ec1e3e20e595d75708fa1a262",
+            "blob": "50022e17c8952d21958a5fefc7778c6fd2b95e7b",
             "content": "sha256:ef8e66298f1447304aebfe1c1a880847b237c7694659caad17d5c996049bdcc1",
             "locator": {
-              "end": 277,
+              "end": 287,
               "kind": "line_range",
-              "start": 251
+              "start": 261
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "ab849ae2fa1f537ec1e3e20e595d75708fa1a262",
+            "blob": "50022e17c8952d21958a5fefc7778c6fd2b95e7b",
             "content": "sha256:994828e6b5cba0519d2d0dacf4adf985a75cc482e233ef9c4b87ca257f5dcfba",
             "locator": {
-              "end": 298,
+              "end": 308,
               "kind": "line_range",
-              "start": 280
+              "start": 290
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "ab849ae2fa1f537ec1e3e20e595d75708fa1a262",
+            "blob": "50022e17c8952d21958a5fefc7778c6fd2b95e7b",
             "content": "sha256:9b2b057c28178dcd12876750465d3e1f5d1a492a1e2ace8c76bab9d413e4b42a",
             "locator": {
-              "end": 360,
+              "end": 370,
               "kind": "line_range",
-              "start": 319
+              "start": 329
             }
           },
           "kind": "test"
         },
         {
           "anchor": {
-            "blob": "ab849ae2fa1f537ec1e3e20e595d75708fa1a262",
+            "blob": "50022e17c8952d21958a5fefc7778c6fd2b95e7b",
             "content": "sha256:94bc31cb7c66828818b280f25e9d9f8d8f1df8df43efe891a276b0b2481423ba",
             "locator": {
-              "end": 436,
+              "end": 446,
               "kind": "line_range",
-              "start": 365
+              "start": 375
             }
           },
           "kind": "test"

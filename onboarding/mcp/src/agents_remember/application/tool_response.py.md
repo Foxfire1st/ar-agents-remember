@@ -15,8 +15,8 @@ Complete one tool result at the application boundary.
 Module-level surface:
 
 - `_attach_contract_guidance` — Attach a stale installed build's currentness reading; preserve explicit producer recovery; otherwise derive only exact-contract guidance and the two argument-bound preview stops.
-- `_without_repeated_enclosure` — Strip an `enclosure_path` that repeats `contract_path` byte for byte before comparing a derived `next.args` mapping with top-level `nextArgs`, following `landing_answer_shapes._strip_redundant_answer_addresses`.
-- `complete_tool_response` — Validate the whole result, shape or receive its status projection, deduplicate derived `next.args` against `nextArgs` through `_without_repeated_enclosure`, log, measure final delivery, and observe one application result.
+- `_without_repeated_enclosure` — Strip an `enclosure_path` that repeats `contract_path` byte for byte from a derived `next.args` mapping before comparing with top-level `nextArgs` or delivering `next`, following `landing_answer_shapes._strip_redundant_answer_addresses`.
+- `complete_tool_response` — Validate the whole result, shape or receive its status projection, strip any repeated `enclosure_path` from derived `next.args` via `_without_repeated_enclosure` before deduplicating against `nextArgs` or delivering `next`, log, measure final delivery, and observe one application result.
 
 The registered response model is selected and validated before final output. Contract-bounded operational hints,
 and the `buildCurrentness` reading of a call served by a stale installed build, are attached as model fields through the finalizer's enrichment callback;
@@ -100,3 +100,4 @@ This module defines the top-level symbols cited below; each row points at the ex
 - A tool's optional fitter sees delivery metadata before the common guard and can fit again after an initial line-write error. [11]
 
 - Completion hands the call's collected phase rows to the log record; the inline answer gains no phase field. [13]
+- Derived `next.args` strips a byte-equal `enclosure_path` before comparison with `nextArgs` and before delivery, preserving `contract_path` and `repo_id` when `next.args` is retained. [14]
