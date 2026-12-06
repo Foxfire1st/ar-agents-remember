@@ -11,7 +11,7 @@
   "applicability": "Tool calls to an MCP server whose installed build reads stale, or any tool call hitting ImportError or LazyToolLookupError during pre-dispatch publication classification or sync/async handler execution.",
   "conditions": [
     "Pre-dispatch refusal applies when the call is one of the declared publication operations and is not a dry run on a stale installed build.",
-    "Lazy-import recovery catches (ImportError, LazyToolLookupError) across is_stale_build_write and sync/async handler dispatch, reuses an active stale installed reading or calls inspect_build(..., refresh=True) off the event loop, and returns server-build-stale with non-publication wording only when reading.state == 'stale'."
+    "Lazy-import recovery catches (ImportError, LazyToolLookupError) across is_stale_build_write and sync/async handler dispatch, reuses an active stale installed reading or calls inspect_build(..., refresh=True) off the event loop, returns server-build-stale only when reading.state == 'stale', and passes no_side_effects=(not handler_entered) or isinstance(error, LazyToolLookupError) or nonwriting_call(...) into fail-safe no_side_effects: bool = False refusal builders so 'Nothing was published or changed' with retry advice is emitted only for the proven no-side-effects case and a partial-side-effects verify-and-reconcile warning is emitted otherwise."
   ],
   "exclusions": [
     "Ordinary reads, dry runs, messages and planning calls whose modules load cleanly, which answer with the stale annotation on stale installed builds.",
@@ -32,20 +32,20 @@
     "leaf": "260928-MIK-L84",
     "task": "260928-MIK"
   },
-  "revision": 2,
+  "revision": 3,
   "schema": "ar-invariant/v1",
-  "statement": "A stale installed server refuses the declared non-dry-run publications before dispatch while reads, dry runs and messages remain available with currentness annotation; when any call fails during lazy module loading (ImportError or LazyToolLookupError) against Python files proven stale on disk — installed or checkout — dispatch returns a structured non-publication server-build-stale refusal with both digests and seat-aware guidance while re-raising non-stale failures and unrelated AttributeErrors unmodified.",
+  "statement": "A stale installed server refuses the declared non-dry-run publications before dispatch while reads, dry runs and messages remain available with currentness annotation; when any call fails during lazy module loading (ImportError or LazyToolLookupError) against Python files proven stale on disk — installed or checkout — dispatch returns a structured server-build-stale refusal with both digests and seat-aware guidance, stating 'Nothing was published or changed' with retry advice only when no_side_effects=True (handler never entered, LazyToolLookupError, or nonwriting_call) and defaulting fail-safely to a partial-side-effects verify-and-reconcile warning when a mutating handler had already entered, while re-raising non-stale failures and unrelated AttributeErrors unmodified.",
   "supersedes": [],
   "title": "Stale servers refuse publications and recover stale lazy-import failures",
   "writer": {
-    "at": "2026-12-05T23:29:21+01:00",
+    "at": "2026-12-06T01:48:46+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L85",
+    "leaf": "261112-BUG-L87",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "d9e4c823-5f0a-4a21-9b6c-120522170001",
+    "seat": "b4e8a267-9d4e-4e65-8f0a-120600410001",
     "task": "261112-BUG"
   }
 }

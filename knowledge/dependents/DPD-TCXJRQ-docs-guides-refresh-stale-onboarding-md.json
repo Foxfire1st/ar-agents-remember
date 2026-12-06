@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "c27ebe074b794ab3899515045c38faa7ff5e3931",
-    "commit": "95bc4d0b3fba51b0896a45520f86e286228fc3df",
+    "codeTree": "d171d317ab22b27f5f45bdaea800502dc9664930",
+    "commit": "a10db57fa9b5f7aae53dd7097a8e6998279d19e4",
     "role": "curator",
-    "statement": "Confirmed docs/guides/refresh-stale-onboarding.md at candidate tree c27ebe074b79: per-call authoring_code_scope and CallParsePool reuse preserve all refresh-stale-onboarding states, caps, and workflows.",
-    "task": "261204-CUR-L1",
+    "statement": "Confirmed docs/guides/refresh-stale-onboarding.md at W2 candidate tree d171d317ab22: all drift-detection and card-refresh instructions remain accurate after tool_response.py strips duplicate enclosure_path from derived next.args.",
+    "task": "261112-BUG-L86",
     "uncommitted": true
   },
   "document": "docs/guides/refresh-stale-onboarding.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 10,
+  "revision": 11,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -56,20 +56,20 @@
       "path": "mcp/src/agents_remember/application/memory_tools.py"
     },
     {
-      "blob": "59f0950adc498d8c2077e66ba64365d719ee4a21",
+      "blob": "a97ed8a50a246ded7bb066053e5517b9c9c2730c",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/tool_response.py"
     }
   ],
   "writer": {
-    "at": "2026-12-04T14:38:07+01:00",
+    "at": "2026-12-06T01:04:04+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261204-CUR-L1",
+    "leaf": "261112-BUG-L86",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "12041356-0003-4000-8000-261204000003",
-    "task": "261204-CUR"
+    "seat": "f2c6e045-7b2c-4c43-8d8e-120523540001",
+    "task": "261112-BUG"
   }
 }

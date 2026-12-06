@@ -12,7 +12,7 @@
 
 The file uses only what GitHub keeps in a README: Markdown, `align` and `width` attributes, tables, folded blocks and pictures. Its one top heading holds the banner with the alternative text `Agents Remember`; the claim, the row of badges and the still picture are centered. Each badge links to what it shows, and so does each named link. Every picture has an alternative text.
 
-The four install steps stand under the heading `Install steps` and keep the number, order, titles and command lines of `docs/getting-started.md`. The section `Status` states the version of the package in this repository, `3.4.0`, which the release checklist names as the place of the version; the full stability promise is one folded block. Terms link to `docs/concepts.md` at their first use. Pictures and the video live under `docs/assets/`; no path under the removed top-level `assets/` folder remains.
+The four install steps stand under the heading `Install steps` and keep the number, order, titles and command lines of `docs/getting-started.md`. The section `Status` states the version of the package in this repository, `3.4.1`, which the release checklist names as the place of the version; the full stability promise is one folded block. Terms link to `docs/concepts.md` at their first use. Pictures and the video live under `docs/assets/`; no path under the removed top-level `assets/` folder remains.
 
 ## Boundaries
 
@@ -27,7 +27,7 @@ The four install steps stand under the heading `Install steps` and keep the numb
 
 
 - The four install steps keep the number, order, titles and command lines of the getting-started page. [3]
-- The Status section gives package version 3.4.0 and Python 3.14, then directs readers to the release notes before installation. [4]
+- The Status section gives package version 3.4.1 and Python 3.14, then directs readers to the release notes before installation. [4]
 
 
 - A file under docs/ that is no page is reached when the front page shows or links it by a relative path; a page stays out of this set. [5]

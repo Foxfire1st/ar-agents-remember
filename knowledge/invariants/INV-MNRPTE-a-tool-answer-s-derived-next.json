@@ -7,14 +7,14 @@
     ],
     "justification": "Realized across tool_response.py (_without_repeated_enclosure / complete_tool_response) and landing_answer_shapes.py (_strip_redundant_answer_addresses) and guarded by WorkflowChainTests; without ignoring the redundant enclosure_path, worktree_closeout_apply overflows its 600-token bound at normal enclosure depths and loses its next step."
   },
-  "applicability": "Every MCP tool answer completed through complete_tool_response that carries both top-level nextArgs and a derived next.args dictionary.",
+  "applicability": "Every MCP tool answer completed through complete_tool_response that carries a derived next.args dictionary (with or without top-level nextArgs).",
   "conditions": [
-    "When next.args carries an enclosure_path byte-equal to its contract_path, that duplicate enclosure_path is ignored when comparing next.args against nextArgs, matching landing_answer_shapes._strip_redundant_answer_addresses.",
-    "When the stripped next.args equals top-level nextArgs, next.args is dropped so the contract path is not repeated while top-level nextTool and nextArgs remain actionable."
+    "When next.args carries an enclosure_path byte-equal to its contract_path, complete_tool_response strips that duplicate enclosure_path from next.args before comparing with nextArgs or delivering next, matching landing_answer_shapes._strip_redundant_answer_addresses.",
+    "When the stripped next.args equals top-level nextArgs, next.args is dropped so the contract path is not repeated while top-level nextTool and nextArgs remain actionable; otherwise the stripped next.args is retained with contract_path and repo_id intact."
   ],
   "exclusions": [
-    "Tools whose derived next.args differs from top-level nextArgs after stripping a repeated enclosure_path, which keep next.args.",
-    "Answers whose enclosure_path differs from contract_path."
+    "Answers whose enclosure_path differs from contract_path.",
+    "Derived next steps that carry no args dictionary."
   ],
   "id": "INV-MNRPTE",
   "origin": {
@@ -28,20 +28,20 @@
     "leaf": "261112-BUG-L69",
     "task": "261112-BUG"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-invariant/v1",
-  "statement": "A tool answer's derived next step drops its arguments when they repeat the top-level nextArgs, counting an enclosure_path that repeats contract_path byte for byte as the same address, so worktree_closeout_apply names its next call's contract once (top-level nextTool/nextArgs) and fits its 600-token bound at long enclosure paths without losing the next step.",
+  "statement": "A tool answer's derived next step strips any enclosure_path that repeats contract_path byte for byte from next.args before both comparison against top-level nextArgs and delivery, and drops next.args when the stripped mapping repeats top-level nextArgs, so worktree_closeout_apply and curator_coherence(prepare) name the contract once without losing repo_id or overflowing their bounds at deep paths.",
   "supersedes": [],
   "title": "Derived next.args drops when it repeats nextArgs up to enclosure_path",
   "writer": {
-    "at": "2026-12-01T12:11:07+01:00",
+    "at": "2026-12-06T01:04:04+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L69",
+    "leaf": "261112-BUG-L86",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "8c4a1d3e-6b29-4f71-a3e8-120111560001",
+    "seat": "f2c6e045-7b2c-4c43-8d8e-120523540001",
     "task": "261112-BUG"
   }
 }

@@ -161,6 +161,7 @@ Read the focused model card, then its producer and consumer references. Use the 
 - Finalization declares terminal facts, cleanup/archive and activation facts; it declares neither edge proof nor completion-seat result sets.  Anchor: `LifecycleFinalizeTaskResponse` [2]
 
 - Publication inputs, refusal text, record coverage and evidence custody have deciding predicates. [14]
+
 - Prepare consumes the shared publication input statement. [15]
 
 - The exact assessment dependency policy and record-to-assessment edge are separately constructed. [20]

@@ -16,11 +16,11 @@ The closeout fixture includes the optional briefsProblem field as response-shape
 
 The location splitter recursively removes absolute-path string values from mappings, including mappings inside lists; a bare list string remains content. The target helper separately asserts location-free content tokens, at most two distinct location values, and the entire delivered answer against its unchanged bound. Paths are measured, not normalized into shorter roots.
 
-The delegating spy captures post-validation wholes at `finalize_tool_response` before projection, without replacing product behavior. Detail readback (`assert_detail_holds_whole_result`) compares the complete parsed mapping to that independent whole and enforces the existing detail-file byte budget; when checking derived `next`, it mirrors `tool_response._without_repeated_enclosure` by treating an `enclosure_path` equal to `contract_path` as the same address when comparing `next.args` with `nextArgs`; it does not assert raw JSON formatting equality or impose a delivered-token ceiling on the file. Deleting a dropped field or changing a retained value is tested by the consuming discriminator tests, not by executing this support file itself.
+The delegating spy captures post-validation wholes at `finalize_tool_response` before projection, without replacing product behavior. Detail readback (`assert_detail_holds_whole_result`) compares the complete parsed mapping to that independent whole and enforces the existing detail-file byte budget; when checking derived `next`, it mirrors `tool_response._without_repeated_enclosure` by stripping an `enclosure_path` equal to `contract_path` from `expected["args"]` before both the `nextArgs` deduplication check and exact equality on any retained `next.args`; it does not assert raw JSON formatting equality or impose a delivered-token ceiling on the file. Deleting a dropped field or changing a retained value is tested by the consuming discriminator tests, not by executing this support file itself.
 
 The task-document illustration includes `put_open_question` in `_L111_TASK_DOC_UPDATED`, with the synthetic text `put_open_question applied`. This is an operation-specific updated-answer example, not proof of task ownership, concurrent keyed publication or a live operation result.
 
-`RECORD_LANDING_REFUSAL_CODES` (lines 687-696) declares the six `worktree_record_landing` refusal codes (`commit-missing`, `landing-target-missing`, `commit-not-on-landing-target`, `legacy-format`, `knowledge-gate-refused`, and `contract-abandoned`), consumed by `test_standalone_master_pr_finalize.py` to check `CONTRACT_ABANDONED_CODE` registration and `is_valid_tool_code`.
+`RECORD_LANDING_REFUSAL_CODES` (lines 695-704) declares the six `worktree_record_landing` refusal codes (`commit-missing`, `landing-target-missing`, `commit-not-on-landing-target`, `legacy-format`, `knowledge-gate-refused`, and `contract-abandoned`), consumed by `test_standalone_master_pr_finalize.py` to check `CONTRACT_ABANDONED_CODE` registration and `is_valid_tool_code`.
 
 ## Evidence
 
@@ -31,7 +31,7 @@ The task-document illustration includes `put_open_question` in `_L111_TASK_DOC_U
 
 
 
-- Detail identity is complete parsed-mapping equality under the file's byte budget, mirroring the redundant `enclosure_path` rule for derived `next`. [5]
+- Detail identity is complete parsed-mapping equality under the file's byte budget, applying the stripped redundant `enclosure_path` mapping to retained and deduplicated derived `next.args`. [5]
 
 
 
