@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "eee811c663923d17a5a1e39538cd2d1235618ab5",
-    "commit": "3843b411aee6a4249246c81ef1acb33fbb515ce4",
+    "codeTree": "f9da20bf7330755f4187da1f6effe16c78eaceb7",
+    "commit": "ee483fa16eff9599bdc391f8b9a0eb14e3c33be7",
     "role": "curator",
-    "statement": "Confirmed docs/tool-details.md at candidate tree eee811c66392: lines 87-94 under ## server_info accurately document stale mixed-version lazy-import server-build-stale recovery (reads, dry runs, installed and checkout builds, fresh disk comparison bypassing the 30 s cache, non-publication wording, and seat-aware reconnect/restart advice); unrelated deferred role_start_set/retire_child passage remains unedited and is re-deferred with +9 shifted line numbers.",
-    "task": "261112-BUG-L85",
+    "statement": "Confirmed docs/tool-details.md at candidate tree f9da20bf7330: lines 87-102 under ## server_info accurately document stale lazy-import server-build-stale refusal wording, distinguishing pre-mutating-handler/read-only/lazy-lookup failures ('nothing was published or changed' + retry) from entered mutating handlers (possible partial side effects, verify and reconcile state before retrying after restart/reconnect); unrelated deferred role_start_set/retire_child passage remains unedited and is re-deferred onto the candidate blob with +8 shifted line numbers (538-540 and 494-519).",
+    "task": "261112-BUG-L87",
     "uncommitted": true
   },
   "deferrals": [
@@ -12,13 +12,13 @@
       "condition": {
         "file": "docs/tool-details.md"
       },
-      "createdAt": "2026-12-05T22:29:23.960445Z",
-      "createdByLeaf": "261112-BUG-L85",
-      "fileBlob": "cac7e6a28997fb446046e8e6985a113b34f1f37f",
-      "id": "DFR-YT32FZ",
+      "createdAt": "2026-12-06T00:48:48.793112Z",
+      "createdByLeaf": "261112-BUG-L87",
+      "fileBlob": "57855e5d4f056bdd1b2ada1ea46064fab063a68a",
+      "id": "DFR-V9CCXV",
       "owner": "261112-BUG",
-      "passage": "docs/tool-details.md role_start_set (lines 530-532: 'each exists on the host') and retire_child (lines 486-511: omits host-free retirement of uncreated deferred held seats)",
-      "reason": "261112-BUG-L85 updates docs/tool-details.md only in ## server_info (lines 87-94 for mixed-version lazy-import server-build-stale recovery) and leaves the deferred role_start_set/retire_child passage unedited, so DFR-BHC1KK is re-deferred onto the candidate blob with line numbers updated +9 (530-532 and 486-511), condition and owner unchanged."
+      "passage": "docs/tool-details.md role_start_set (lines 538-540: 'each exists on the host') and retire_child (lines 494-519: omits host-free retirement of uncreated deferred held seats)",
+      "reason": "261112-BUG-L87 updates docs/tool-details.md only in ## server_info (lines 87-102 for pre-mutating-handler vs entered-mutating-handler stale lazy-import refusal wording) and leaves the deferred role_start_set/retire_child passage unedited, so DFR-YT32FZ is re-deferred onto the candidate blob with line numbers updated +8 (538-540 and 494-519), condition and owner unchanged."
     }
   ],
   "document": "docs/tool-details.md",
@@ -31,7 +31,7 @@
     "leaf": "260928-MIK-L188",
     "task": "260928-MIK"
   },
-  "revision": 31,
+  "revision": 32,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -147,7 +147,7 @@
       "path": "mcp/src/agents_remember/serving/server_registry.py"
     },
     {
-      "blob": "df11b99d3870e8586912ca983b5583c1c81961a6",
+      "blob": "ea0661e49feeb898535dcfaa4f80374c8b1dea9c",
       "kind": "file",
       "path": "mcp/src/agents_remember/mcp/build_staleness.py"
     },
@@ -162,7 +162,7 @@
       "path": "mcp/src/agents_remember/kernel/primitives/runtime_config.py"
     },
     {
-      "blob": "3571d01b5bf85090467f77f217b2e87b5ece6289",
+      "blob": "7879274023db7dd3cbb9dfd4b053c0e3ddb1592d",
       "kind": "file",
       "path": "mcp/src/agents_remember/worktrees/integration/closeout/curator_coherence_publication.py"
     },
@@ -358,7 +358,7 @@
     },
     {
       "anchor": {
-        "blob": "df11b99d3870e8586912ca983b5583c1c81961a6",
+        "blob": "ea0661e49feeb898535dcfaa4f80374c8b1dea9c",
         "content": "sha256:84e891fa39159369f9a6870c21a25c180fe4ea415b0689a938e07bde01e721ad",
         "locator": {
           "kind": "symbol",
@@ -399,8 +399,8 @@
     },
     {
       "anchor": {
-        "blob": "df11b99d3870e8586912ca983b5583c1c81961a6",
-        "content": "sha256:224b4a4d1f48c28437eacafa0f95ee2e074cb66b6e2ee9cf8baf61d8e1803ad9",
+        "blob": "ea0661e49feeb898535dcfaa4f80374c8b1dea9c",
+        "content": "sha256:62e97831b16060fd83b33c002763e28d66d153093d596a7cf96065e7b5f16674",
         "locator": {
           "kind": "symbol",
           "name": "stale_build_import_refusal"
@@ -411,8 +411,8 @@
     },
     {
       "anchor": {
-        "blob": "df11b99d3870e8586912ca983b5583c1c81961a6",
-        "content": "sha256:a6446aa3603bc7ec242253aa00e433a3d9a23172c7bd1a3430bc76196ee7a3df",
+        "blob": "ea0661e49feeb898535dcfaa4f80374c8b1dea9c",
+        "content": "sha256:65ee1e373f136bd7d307da801349b9e0d23f4e76f4c66a8e29d8c880a876c08f",
         "locator": {
           "kind": "symbol",
           "name": "stale_build_import_refusal_if_stale"
@@ -423,8 +423,8 @@
     },
     {
       "anchor": {
-        "blob": "80667037e4a86f7be902415f16346c74b20dd35b",
-        "content": "sha256:0c6204f2f1789e52164243879ea15d042d6ec046d554b93da63a523142e3bad6",
+        "blob": "d82ea0691decc0e6bf92edf071efe28b54cbc927",
+        "content": "sha256:d725b4f39d48b333e819601865073f5cf6e1d7c65cde4744b34114735ae3ee8a",
         "locator": {
           "kind": "symbol",
           "name": "wrap_registered_tool"
@@ -447,14 +447,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-05T23:29:21+01:00",
+    "at": "2026-12-06T01:48:46+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L85",
+    "leaf": "261112-BUG-L87",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "d9e4c823-5f0a-4a21-9b6c-120522170001",
+    "seat": "b4e8a267-9d4e-4e65-8f0a-120600410001",
     "task": "261112-BUG"
   }
 }

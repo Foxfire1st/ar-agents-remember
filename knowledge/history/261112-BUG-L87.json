@@ -1,0 +1,567 @@
+{
+  "closed": true,
+  "leaf": "261112-BUG-L87",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-06T01:57:40+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261112-BUG-L87",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "b4e8a267-9d4e-4e65-8f0a-120600410001",
+      "task": "261112-BUG"
+    },
+    "reviewer": {
+      "at": "2026-12-06T01:57:40+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261112-BUG-L87",
+      "model": "gemini-4-neon-high",
+      "role": "reviewer",
+      "seat": "a3d7f156-8c3d-4d54-9e9f-120600340001",
+      "task": "261112-BUG"
+    },
+    "round": 1,
+    "tree": "c0d09aa26d85408802bd6fbd2c396f2dd50ac1c5",
+    "verdictRef": "notes/reports/reviewer/a3d7f156-8c3d-4d54-9e9f-120600340001/261112-BUG-L87-memory-baseline-verdict.md"
+  },
+  "rows": [
+    {
+      "disposition": "updated",
+      "id": "ROW-1TX664",
+      "items": [
+        "sha256:327d93d389607f7932d77f6ce90df5ba699729d8b3a56c0b821b28450b0524e2"
+      ],
+      "reason": "Updated tool_wrapper.py card commentary and re-authored ref 4 for handler_entered tracking (including sync enter_handler after write-lock wait) and no_side_effects forwarding.",
+      "sources": [
+        {
+          "blob": "d82ea0691decc0e6bf92edf071efe28b54cbc927",
+          "path": "mcp/src/agents_remember/mcp/tool_wrapper.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/mcp/tool_wrapper.py"
+    },
+    {
+      "because": [
+        "DEC-CVBTHQ"
+      ],
+      "covers": [
+        {
+          "after": {
+            "blob": "85a7c68a6d123b707216ea987f30b476caa9f805",
+            "content": "sha256:72709d9179cf814d6c26f1af2d22bd2f88c10d369ea945c4818dd2764bd39a93",
+            "locator": {
+              "kind": "symbol",
+              "name": "MCPBuildStalenessTests.test_an_import_refusal_without_a_cause_is_punctuated_and_warns_by_default"
+            },
+            "path": "mcp/tests/test_mcp_build_staleness.py"
+          },
+          "before": "absent",
+          "id": "PRF-12WGZH"
+        },
+        {
+          "after": {
+            "blob": "85a7c68a6d123b707216ea987f30b476caa9f805",
+            "content": "sha256:4b833bff96257bf13400c5cd20bddf09182bd8bf270b31e7fa6c6ff523347e1e",
+            "locator": {
+              "kind": "symbol",
+              "name": "StaleImportRecoveryTests.test_a_mutating_handler_that_started_on_a_stale_build_warns_before_retrying"
+            },
+            "path": "mcp/tests/test_mcp_build_staleness.py"
+          },
+          "before": "absent",
+          "id": "PRF-E1DXSD"
+        },
+        {
+          "after": {
+            "blob": "85a7c68a6d123b707216ea987f30b476caa9f805",
+            "content": "sha256:a29dda91099d9a7384573a45bd1be8a5954f6331260bd2560f93dde9cdb005ee",
+            "locator": {
+              "kind": "symbol",
+              "name": "StaleImportRecoveryTests.test_a_lazy_lookup_miss_on_a_mutating_tool_still_says_nothing_changed"
+            },
+            "path": "mcp/tests/test_mcp_build_staleness.py"
+          },
+          "before": "absent",
+          "id": "PRF-E1W1Z9"
+        },
+        {
+          "after": {
+            "blob": "85a7c68a6d123b707216ea987f30b476caa9f805",
+            "content": "sha256:77f1188710e28cd429324c8a7ea2befa82682d5bb8c024ec50e9116f8bf537cc",
+            "locator": {
+              "kind": "symbol",
+              "name": "StaleImportRecoveryTests.test_a_checkout_answers_the_refusal_inside_the_digest_cache_window"
+            },
+            "path": "mcp/tests/test_mcp_build_staleness.py"
+          },
+          "before": {
+            "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
+            "content": "sha256:fb074c3693976010517c4ea13ba6030459adee8d1f773466e3bdda760ac53b93",
+            "locator": {
+              "kind": "symbol",
+              "name": "StaleImportRecoveryTests.test_a_checkout_answers_the_refusal_inside_the_digest_cache_window"
+            },
+            "path": "mcp/tests/test_mcp_build_staleness.py"
+          },
+          "id": "PRF-R4CB2V"
+        },
+        {
+          "after": {
+            "blob": "85a7c68a6d123b707216ea987f30b476caa9f805",
+            "content": "sha256:edf3a8da5146cd3496dbbda2f4196286859051d1b18a2d33913fb797498914f3",
+            "locator": {
+              "kind": "symbol",
+              "name": "StaleImportRecoveryTests.test_a_mutating_handler_that_started_on_a_changed_checkout_warns_before_retrying"
+            },
+            "path": "mcp/tests/test_mcp_build_staleness.py"
+          },
+          "before": "absent",
+          "id": "PRF-W5QDGJ"
+        },
+        {
+          "after": {
+            "blob": "ea0661e49feeb898535dcfaa4f80374c8b1dea9c",
+            "content": "sha256:ae49b4fdd1d10d41176a968546ecc40df6c863146340e60d8994a8df6a478f0c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_import_refusal_advice"
+            },
+            "path": "mcp/src/agents_remember/mcp/build_staleness.py"
+          },
+          "before": "absent",
+          "id": "RLZ-0GQ5ZR"
+        },
+        {
+          "after": {
+            "blob": "ea0661e49feeb898535dcfaa4f80374c8b1dea9c",
+            "content": "sha256:65ee1e373f136bd7d307da801349b9e0d23f4e76f4c66a8e29d8c880a876c08f",
+            "locator": {
+              "kind": "symbol",
+              "name": "stale_build_import_refusal_if_stale"
+            },
+            "path": "mcp/src/agents_remember/mcp/build_staleness.py"
+          },
+          "before": {
+            "blob": "df11b99d3870e8586912ca983b5583c1c81961a6",
+            "content": "sha256:a6446aa3603bc7ec242253aa00e433a3d9a23172c7bd1a3430bc76196ee7a3df",
+            "locator": {
+              "kind": "symbol",
+              "name": "stale_build_import_refusal_if_stale"
+            },
+            "path": "mcp/src/agents_remember/mcp/build_staleness.py"
+          },
+          "id": "RLZ-A1B3QD"
+        },
+        {
+          "after": {
+            "blob": "ea0661e49feeb898535dcfaa4f80374c8b1dea9c",
+            "content": "sha256:732f3b895f47146b30dbdafdbf87dcc5bd37373bcc3991908c3ff81f6b67710c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_import_failure_cause"
+            },
+            "path": "mcp/src/agents_remember/mcp/build_staleness.py"
+          },
+          "before": "absent",
+          "id": "RLZ-H7TCB8"
+        },
+        {
+          "after": {
+            "blob": "ea0661e49feeb898535dcfaa4f80374c8b1dea9c",
+            "content": "sha256:62e97831b16060fd83b33c002763e28d66d153093d596a7cf96065e7b5f16674",
+            "locator": {
+              "kind": "symbol",
+              "name": "stale_build_import_refusal"
+            },
+            "path": "mcp/src/agents_remember/mcp/build_staleness.py"
+          },
+          "before": {
+            "blob": "df11b99d3870e8586912ca983b5583c1c81961a6",
+            "content": "sha256:224b4a4d1f48c28437eacafa0f95ee2e074cb66b6e2ee9cf8baf61d8e1803ad9",
+            "locator": {
+              "kind": "symbol",
+              "name": "stale_build_import_refusal"
+            },
+            "path": "mcp/src/agents_remember/mcp/build_staleness.py"
+          },
+          "id": "RLZ-TCBND4"
+        },
+        {
+          "after": {
+            "blob": "d82ea0691decc0e6bf92edf071efe28b54cbc927",
+            "content": "sha256:d725b4f39d48b333e819601865073f5cf6e1d7c65cde4744b34114735ae3ee8a",
+            "locator": {
+              "kind": "symbol",
+              "name": "wrap_registered_tool"
+            },
+            "path": "mcp/src/agents_remember/mcp/tool_wrapper.py"
+          },
+          "before": {
+            "blob": "80667037e4a86f7be902415f16346c74b20dd35b",
+            "content": "sha256:0c6204f2f1789e52164243879ea15d042d6ec046d554b93da63a523142e3bad6",
+            "locator": {
+              "kind": "symbol",
+              "name": "wrap_registered_tool"
+            },
+            "path": "mcp/src/agents_remember/mcp/tool_wrapper.py"
+          },
+          "id": "RLZ-YNB7WY"
+        }
+      ],
+      "disposition": "changed",
+      "effect": "strengthen",
+      "id": "ROW-2KEANY",
+      "items": [
+        "sha256:b70d7fe65bd992be9e4fb58a470016e0478561af3e266a751fbbce07fa7ead1b"
+      ],
+      "reason": "Strengthened INV-9SKGX1 per BUG-R87@v1 so stale lazy-import refusals emit 'Nothing was published or changed' with retry advice only when no_side_effects=True (handler never entered, LazyToolLookupError, or nonwriting_call), defaulting fail-safely to warning that partial side effects may have occurred and state must be verified and reconciled before retrying when a mutating handler had already entered; attached _import_failure_cause and _import_refusal_advice realizations and four focused proofs. Evidence (E-9SKGX1-L87): BUG-R87@v1 (Released 2026-12-06 under Developer mcp-v3.4.1 patch mandate + 4/4 Council consensus on Issues row 823, SHA-256 a7cc57d8da3a1547872052f4bab177286d466e0217d6febf301641da9f91bc9f); Reviewer Round 1 code PASS verdict at role-reports/reviewer/a3d7f156-8c3d-4d54-9e9f-120600340001/261112-BUG-L87-code-baseline-verdict.md on candidate tree f9da20bf7330755f4187da1f6effe16c78eaceb7 (42 passed, 60 subtests).",
+      "revision": 3,
+      "subject": "INV-9SKGX1"
+    },
+    {
+      "disposition": "no_invariant",
+      "id": "ROW-5E08HW",
+      "items": [
+        "sha256:c017b9df642430be00c08e56e73a7c3e0f943ae81035c7264eed567415e6975d"
+      ],
+      "reason": "Removed unused 'from functools import partial' import after replacing partial(fn, *args, **kwargs) with the local enter_handler closure inside wrap_registered_tool; import cleanup carries no separate invariant.",
+      "subject": "hunk:sha256:c017b9df642430be00c08e56e73a7c3e0f943ae81035c7264eed567415e6975d"
+    },
+    {
+      "deferralIds": [
+        "DFR-XP0M59"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-9AYBWX",
+      "items": [
+        "sha256:3f6c5595a3e7064042b40a01badacb277d0a1d2ab0231b2f0aa1332de6196da5"
+      ],
+      "reason": "Confirmed packaged runtime mirror mcp/src/agents_remember/package_data/runtime/docs/tool-details.md lines 87-102 (byte-identical to docs/tool-details.md via renew-instructions.py), re-captured stands_on links at candidate tree f9da20bf7330, and re-deferred DFR-42WWP7 onto the candidate blob with +8 shifted line numbers (538-540 and 494-519).",
+      "revision": 34,
+      "subject": "DPD-NGC2F6"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-G5N9C3",
+      "items": [
+        "sha256:1443e5cd8de1ffbde65d0225cf27a94b7f6f882a4bc40bac9bd940171098dbc3"
+      ],
+      "reason": "Updated MCP overview prose and re-authored refs 399 and 429 to document handler_entered/no_side_effects stale lazy-import refusal wording and refresh the regenerated packaged tool-details.md anchor.",
+      "sources": [
+        {
+          "blob": "ea0661e49feeb898535dcfaa4f80374c8b1dea9c",
+          "path": "mcp/src/agents_remember/mcp/build_staleness.py"
+        },
+        {
+          "blob": "d82ea0691decc0e6bf92edf071efe28b54cbc927",
+          "path": "mcp/src/agents_remember/mcp/tool_wrapper.py"
+        }
+      ],
+      "subject": "onboarding:mcp/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "d82ea0691decc0e6bf92edf071efe28b54cbc927",
+            "content": "sha256:d725b4f39d48b333e819601865073f5cf6e1d7c65cde4744b34114735ae3ee8a",
+            "locator": {
+              "kind": "symbol",
+              "name": "wrap_registered_tool"
+            },
+            "path": "mcp/src/agents_remember/mcp/tool_wrapper.py"
+          },
+          "before": {
+            "blob": "80667037e4a86f7be902415f16346c74b20dd35b",
+            "content": "sha256:0c6204f2f1789e52164243879ea15d042d6ec046d554b93da63a523142e3bad6",
+            "locator": {
+              "kind": "symbol",
+              "name": "wrap_registered_tool"
+            },
+            "path": "mcp/src/agents_remember/mcp/tool_wrapper.py"
+          },
+          "id": "RLZ-7NBBQK"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-GFSADB",
+      "items": [
+        "sha256:3d76429b7fda2674a550d0385569959db3297f185f4068e7ae2a3e0daf4545d2"
+      ],
+      "reason": "Re-anchored RLZ-7NBBQK on mcp/tool_wrapper.py::wrap_registered_tool; handler_entered tracking and no_side_effects forwarding add no private MCP SDK access.",
+      "revision": 1,
+      "subject": "INV-RX14F5"
+    },
+    {
+      "deferralIds": [
+        "DFR-V9CCXV"
+      ],
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-GQKC0H",
+      "items": [
+        "sha256:5cab186363b2459666414fa75fc5260eb6a79ad7c2cde8b55732d60a9812cb98"
+      ],
+      "reason": "Confirmed docs/tool-details.md lines 87-102 for pre-mutating-handler vs entered-mutating-handler stale lazy-import refusal wording, re-captured stands_on links at candidate tree f9da20bf7330, and re-deferred DFR-YT32FZ onto the candidate blob with +8 shifted line numbers (538-540 and 494-519).",
+      "revision": 32,
+      "subject": "DPD-10YCT2"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-P01E06",
+      "items": [
+        "sha256:08c1d9ad4ae6739461be9f4658832a8c6a710224e841c41e64c06b5bd512a779",
+        "sha256:13c02f0520a37a601c2e9d5c763d22518d3b344a531126b5118824a6af0431a8",
+        "sha256:4088692ab034c50debab5c03e7d62f10e14c4dde6b43bf58b3d623046ef4ef24",
+        "sha256:63ad2915376136ee59eece51ab6f76b455987aca889ac2e91a3c01bdb0c81531",
+        "sha256:75804c2bff70bb3b67f2b6d64636be2300747d7c2b3a2b390f5dc4da6cf24f2a",
+        "sha256:c4dad33f487775b771f61039e0f65c8b2e936d9c9a93cfcebf1b9889a06753aa",
+        "sha256:c570a6ac63f456fb6dd97ea24451616942795002df54ea225d1bf2d764231794",
+        "sha256:f96b1339aa77be2ea2b24c63efac2cdf87e7bf238bf59a9baa70b5ac0728922c"
+      ],
+      "reason": "Updated test_mcp_build_staleness.py card Purpose, Code Commentary, and evidence (ref 9 + new error=None default-warning evidence) for enforce_read_only_marks=True and entered-mutating vs pre-handler/read-only/lazy-lookup tests.",
+      "sources": [
+        {
+          "blob": "85a7c68a6d123b707216ea987f30b476caa9f805",
+          "path": "mcp/tests/test_mcp_build_staleness.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_mcp_build_staleness.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "85a7c68a6d123b707216ea987f30b476caa9f805",
+            "content": "sha256:4b833bff96257bf13400c5cd20bddf09182bd8bf270b31e7fa6c6ff523347e1e",
+            "locator": {
+              "kind": "symbol",
+              "name": "StaleImportRecoveryTests.test_a_mutating_handler_that_started_on_a_stale_build_warns_before_retrying"
+            },
+            "path": "mcp/tests/test_mcp_build_staleness.py"
+          },
+          "before": "absent",
+          "id": "PRF-THD7RV"
+        },
+        {
+          "after": {
+            "blob": "ea0661e49feeb898535dcfaa4f80374c8b1dea9c",
+            "content": "sha256:ae49b4fdd1d10d41176a968546ecc40df6c863146340e60d8994a8df6a478f0c",
+            "locator": {
+              "kind": "symbol",
+              "name": "_import_refusal_advice"
+            },
+            "path": "mcp/src/agents_remember/mcp/build_staleness.py"
+          },
+          "before": "absent",
+          "id": "RLZ-KKG0ZP"
+        },
+        {
+          "after": {
+            "blob": "ea0661e49feeb898535dcfaa4f80374c8b1dea9c",
+            "content": "sha256:62e97831b16060fd83b33c002763e28d66d153093d596a7cf96065e7b5f16674",
+            "locator": {
+              "kind": "symbol",
+              "name": "stale_build_import_refusal"
+            },
+            "path": "mcp/src/agents_remember/mcp/build_staleness.py"
+          },
+          "before": {
+            "blob": "df11b99d3870e8586912ca983b5583c1c81961a6",
+            "content": "sha256:224b4a4d1f48c28437eacafa0f95ee2e074cb66b6e2ee9cf8baf61d8e1803ad9",
+            "locator": {
+              "kind": "symbol",
+              "name": "stale_build_import_refusal"
+            },
+            "path": "mcp/src/agents_remember/mcp/build_staleness.py"
+          },
+          "id": "RLZ-P04D7Z"
+        }
+      ],
+      "disposition": "extended",
+      "id": "ROW-PVHGKB",
+      "items": [
+        "sha256:d56f3a619173d65d40b3b8ef47c4932be49deb6ce4dc0adf95b9190843161732"
+      ],
+      "reason": "Re-anchored RLZ-P04D7Z on stale_build_import_refusal, attached _import_refusal_advice realization, and added mutating seat-server lazy-import refusal proof; INV-DGTQG6 meaning is unchanged. Evidence (E-DGTQG6-L87): BUG-R87@v1 §2 & §4; Reviewer Round 1 code PASS verdict at role-reports/reviewer/a3d7f156-8c3d-4d54-9e9f-120600340001/261112-BUG-L87-code-baseline-verdict.md on candidate tree f9da20bf7330755f4187da1f6effe16c78eaceb7.",
+      "revision": 2,
+      "subject": "INV-DGTQG6"
+    },
+    {
+      "disposition": "changed",
+      "effect": "strengthen",
+      "examined": [
+        {
+          "id": "INV-19ZN9E",
+          "revision": 1
+        },
+        {
+          "id": "INV-9SKGX1",
+          "revision": 3
+        },
+        {
+          "id": "INV-AN0K8G",
+          "revision": 1
+        },
+        {
+          "id": "INV-B6D2SA",
+          "revision": 1
+        },
+        {
+          "id": "INV-DGTQG6",
+          "revision": 2
+        },
+        {
+          "id": "INV-GJTCT9",
+          "revision": 1
+        },
+        {
+          "id": "INV-HCG93S",
+          "revision": 2
+        },
+        {
+          "id": "INV-PVW2XJ",
+          "revision": 2
+        },
+        {
+          "id": "INV-XX08QF",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-T21KCH",
+      "items": [
+        "sha256:22fdc90532eba105f8c9939def44b4125dace6fa508b2343804dd5eb96c63eb6"
+      ],
+      "reason": "Re-examined all 9 members after INV-9SKGX1 (r3) and INV-DGTQG6 (r2) updates under BUG-R87@v1 and strengthened the family guarantee to distinguish pre-side-effect/non-writing stale lazy-import refusals ('Nothing was published or changed' + retry) from entered mutating handlers (fail-safe verify-and-reconcile warning); existing routes cover all realizations.",
+      "revision": 5,
+      "subject": "FAM-7EBNVZ"
+    },
+    {
+      "disposition": "no_impact",
+      "id": "ROW-T5XJQG",
+      "items": [
+        "sha256:51d9f38c9cf550ff27929117ea86a1e3075ff4702fc555b75aab0e9b2137050d"
+      ],
+      "reason": "Reviewed mcp/tests/overview.md: it does not describe test_mcp_build_staleness.py or stale-import refusal wording, so no overview edit is needed.",
+      "sources": [
+        {
+          "blob": "85a7c68a6d123b707216ea987f30b476caa9f805",
+          "path": "mcp/tests/test_mcp_build_staleness.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-VFBCC4",
+      "items": [
+        "sha256:8a9b5730b44d90ba40532d608bf43f9cc4c0e0cfbbb528bdf6f74d6ad0ed272d"
+      ],
+      "reason": "Updated build_staleness.py card commentary and re-authored refs 8 and 12 for keyword-only fail-safe no_side_effects, _import_failure_cause, and _import_refusal_advice.",
+      "sources": [
+        {
+          "blob": "ea0661e49feeb898535dcfaa4f80374c8b1dea9c",
+          "path": "mcp/src/agents_remember/mcp/build_staleness.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/mcp/build_staleness.py"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-YXV65E",
+      "items": [],
+      "reason": "Updated DEC-CVBTHQ consequence 3 and added BUG-R87@v1 explains link so import-failure refusals state 'Nothing was published or changed' with retry advice only when no_side_effects=True and warn fail-safely of possible partial side effects once a mutating handler entered.",
+      "revision": 2,
+      "subject": "DEC-CVBTHQ"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:cb9af1fac6e77a81be64079e07b082ef8bce1e20f8802b7ae476c165f5c6ca8c",
+      "record": "DEC-CVBTHQ",
+      "revision": 2,
+      "writer": {
+        "at": "2026-12-06T01:48:46+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L87",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "b4e8a267-9d4e-4e65-8f0a-120600410001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:923046836971aa29e9aa120b9ce1dbc0d16b4ca20d152b28af33889fbf51023c",
+      "record": "DPD-10YCT2",
+      "revision": 32,
+      "writer": {
+        "at": "2026-12-06T01:48:46+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L87",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "b4e8a267-9d4e-4e65-8f0a-120600410001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:d39a4888a1c3709b9bd487e5715e4df51bdc247421296b5b0a08f08eb50aa557",
+      "record": "DPD-NGC2F6",
+      "revision": 34,
+      "writer": {
+        "at": "2026-12-06T01:48:46+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L87",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "b4e8a267-9d4e-4e65-8f0a-120600410001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:0fe611d13be163431512ebc05fab1b0b271671b4a163f1502f4238a4da8e7ac1",
+      "record": "FAM-7EBNVZ",
+      "revision": 5,
+      "writer": {
+        "at": "2026-12-06T01:48:46+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L87",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "b4e8a267-9d4e-4e65-8f0a-120600410001",
+        "task": "261112-BUG"
+      }
+    },
+    {
+      "contentDigest": "sha256:e48b79143d02ea9b1dc319bdec60bda60f42c8924d11129adf426f297ca6f02c",
+      "record": "INV-9SKGX1",
+      "revision": 3,
+      "writer": {
+        "at": "2026-12-06T01:48:46+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261112-BUG-L87",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "b4e8a267-9d4e-4e65-8f0a-120600410001",
+        "task": "261112-BUG"
+      }
+    }
+  ]
+}

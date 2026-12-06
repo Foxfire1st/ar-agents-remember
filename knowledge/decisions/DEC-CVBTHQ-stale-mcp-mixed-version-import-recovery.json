@@ -28,10 +28,10 @@
   "consequences": [
     "Future lazy-loading changes must preserve zero forbidden boot-time imports (INV-990KQM) and zero steady-state per-call hashing on ordinary checkout calls (INV-HCG93S).",
     "Lazy payload lookup misses use LazyToolLookupError(AttributeError) so dispatch never swallows unrelated runtime AttributeErrors.",
-    "Import-failure refusals must never claim a publication refusal ('before publishing changes'); they state that nothing was published or changed."
+    "Import-failure refusals must never claim a publication refusal ('before publishing changes'); they state 'Nothing was published or changed' with retry advice only when no_side_effects=True (handler never entered, LazyToolLookupError, or nonwriting_call), and otherwise default fail-safely to warning that partial side effects may have occurred and state must be verified and reconciled before retrying."
   ],
   "context": "Long-lived MCP servers booted on an editable checkout or in-place upgraded package defer importing tool payload builders until first call (INV-990KQM / MIK-R204). When newer Python files land on disk while the server is running, the first call to an unloaded read tool can import new module files against older already-loaded modules in sys.modules and crash with a raw ImportError or lazy lookup miss.",
-  "decider": "4/4 unanimous Cross-Family Council GO (6af5a181, 9bec7b58, cb0be993, cb520b1d) + Developer direct mandate recorded in BUG-R85@v1.",
+  "decider": "4/4 unanimous Cross-Family Council GO (6af5a181, 9bec7b58, cb0be993, cb520b1d) + Developer direct mandate recorded in BUG-R85@v1 and amended by BUG-R87@v1.",
   "id": "DEC-CVBTHQ",
   "links": [
     {
@@ -65,6 +65,18 @@
         },
         "version": "v1"
       }
+    },
+    {
+      "relation": "explains",
+      "target": {
+        "id": "BUG-R87",
+        "packet": "requirements/BUG-R87-v1-stale-import-refusal-mutating-outcome-wording.md",
+        "task": {
+          "path": "261112_bug-fixes-and-issue-tracking",
+          "repository": "agents-remember"
+        },
+        "version": "v1"
+      }
     }
   ],
   "origin": {
@@ -78,19 +90,19 @@
     "leaf": "261112-BUG-L85",
     "task": "261112-BUG"
   },
-  "revision": 1,
+  "revision": 2,
   "schema": "ar-decision/v1",
   "status": "active",
   "supersedes": [],
   "writer": {
-    "at": "2026-12-05T23:29:21+01:00",
+    "at": "2026-12-06T01:48:46+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L85",
+    "leaf": "261112-BUG-L87",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "d9e4c823-5f0a-4a21-9b6c-120522170001",
+    "seat": "b4e8a267-9d4e-4e65-8f0a-120600410001",
     "task": "261112-BUG"
   }
 }

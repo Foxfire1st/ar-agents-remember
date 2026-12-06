@@ -5,7 +5,7 @@
     ],
     "justification": "The comparison, the publication refusal, the dashboard stamp, the server inventory, the dashboard replacement and its owner proof each cover one surface; only together do they keep an old build from working on unnoticed after an install."
   },
-  "guarantee": "After an install or source-file change, an MCP server or dashboard that still runs an older Python build than the files at its package root reports that it is stale, with both digests, the first time the difference was seen and its remedy, wherever it reports its build; it refuses every declared publication before the handler runs while reads, dry runs and messages still answer, and when any call fails during lazy module loading against files freshly verified stale on disk (including editable checkouts and within the 30-second cache window) it answers with a non-publication server-build-stale refusal and seat-aware reconnect/restart guidance; the install lists every live server with its state (removing dead records on apply and preserving dead records and shared stores on read-only dry-run preview); and the dashboard is replaced on a digest change by acting only on a process proven to be its own.",
+  "guarantee": "After an install or source-file change, an MCP server or dashboard that still runs an older Python build than the files at its package root reports that it is stale, with both digests, the first time the difference was seen and its remedy, wherever it reports its build; it refuses every declared publication before the handler runs while reads, dry runs and messages still answer, and when any call fails during lazy module loading against files freshly verified stale on disk (including editable checkouts and within the 30-second cache window) it answers with a server-build-stale refusal and seat-aware reconnect/restart guidance — stating that nothing was published or changed with retry advice only when the failure occurred before a mutating handler ran (pre-dispatch check, LazyToolLookupError, or non-writing call) and otherwise warning fail-safely to verify and reconcile possible partial side effects before retrying; the install lists every live server with its state (removing dead records on apply and preserving dead records and shared stores on read-only dry-run preview); and the dashboard is replaced on a digest change by acting only on a process proven to be its own.",
   "id": "FAM-7EBNVZ",
   "members": [
     "INV-HCG93S",
@@ -26,7 +26,7 @@
     "leaf": "260928-MIK-L84",
     "task": "260928-MIK"
   },
-  "revision": 4,
+  "revision": 5,
   "routes": [
     "mcp/src/agents_remember/serving",
     "mcp/src/agents_remember/mcp",
@@ -38,14 +38,14 @@
   "schema": "ar-family/v1",
   "title": "After an install an old running build knows it, says it and lands nothing",
   "writer": {
-    "at": "2026-12-05T23:29:21+01:00",
+    "at": "2026-12-06T01:48:46+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L85",
+    "leaf": "261112-BUG-L87",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "d9e4c823-5f0a-4a21-9b6c-120522170001",
+    "seat": "b4e8a267-9d4e-4e65-8f0a-120600410001",
     "task": "261112-BUG"
   }
 }

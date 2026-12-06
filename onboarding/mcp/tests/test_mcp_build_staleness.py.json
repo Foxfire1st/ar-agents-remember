@@ -3,7 +3,24 @@
   "proves": [
     {
       "anchor": {
-        "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
+        "blob": "85a7c68a6d123b707216ea987f30b476caa9f805",
+        "content": "sha256:72709d9179cf814d6c26f1af2d22bd2f88c10d369ea945c4818dd2764bd39a93",
+        "locator": {
+          "kind": "symbol",
+          "name": "MCPBuildStalenessTests.test_an_import_refusal_without_a_cause_is_punctuated_and_warns_by_default"
+        }
+      },
+      "facet": "Direct stale_build_import_refusal(..., error=None) closes cleanly ('loaded its build.') without a dangling colon and defaults fail-safely to the partial-side-effects warning (no_side_effects=False).",
+      "id": "PRF-12WGZH",
+      "invariant": "INV-9SKGX1",
+      "origin": {
+        "handoffEntry": "E-9SKGX1-L87",
+        "leaf": "261112-BUG-L87"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "85a7c68a6d123b707216ea987f30b476caa9f805",
         "content": "sha256:5ca93eeb2bc8d34324e9726c8b81631035bc250a429d1201dcd667100b0fdda6",
         "locator": {
           "kind": "symbol",
@@ -20,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
+        "blob": "85a7c68a6d123b707216ea987f30b476caa9f805",
         "content": "sha256:534d60cbdea16e9206f315812856a7050166f7635bb49a055cba21aa5caa0bbc",
         "locator": {
           "kind": "symbol",
@@ -37,7 +54,41 @@
     },
     {
       "anchor": {
-        "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
+        "blob": "85a7c68a6d123b707216ea987f30b476caa9f805",
+        "content": "sha256:4b833bff96257bf13400c5cd20bddf09182bd8bf270b31e7fa6c6ff523347e1e",
+        "locator": {
+          "kind": "symbol",
+          "name": "StaleImportRecoveryTests.test_a_mutating_handler_that_started_on_a_stale_build_warns_before_retrying"
+        }
+      },
+      "facet": "Sync and async mutating handlers (role_start) that enter before ImportError on a stale installed own or seat server warn of possible partial side effects and instruct verifying and reconciling state before retrying, without 'Nothing was published or changed', 'before publishing changes', or 'call the tool again'.",
+      "id": "PRF-E1DXSD",
+      "invariant": "INV-9SKGX1",
+      "origin": {
+        "handoffEntry": "E-9SKGX1-L87",
+        "leaf": "261112-BUG-L87"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "85a7c68a6d123b707216ea987f30b476caa9f805",
+        "content": "sha256:a29dda91099d9a7384573a45bd1be8a5954f6331260bd2560f93dde9cdb005ee",
+        "locator": {
+          "kind": "symbol",
+          "name": "StaleImportRecoveryTests.test_a_lazy_lookup_miss_on_a_mutating_tool_still_says_nothing_changed"
+        }
+      },
+      "facet": "A LazyToolLookupError on a mutating tool (role_start) retains 'Nothing was published or changed' and safe retry guidance because lookup misses precede handler side effects.",
+      "id": "PRF-E1W1Z9",
+      "invariant": "INV-9SKGX1",
+      "origin": {
+        "handoffEntry": "E-9SKGX1-L87",
+        "leaf": "261112-BUG-L87"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "85a7c68a6d123b707216ea987f30b476caa9f805",
         "content": "sha256:7acbe42ea2bc3add57509c1aea69d5ed3036409701a8475031b35fa19d865777",
         "locator": {
           "kind": "symbol",
@@ -54,7 +105,7 @@
     },
     {
       "anchor": {
-        "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
+        "blob": "85a7c68a6d123b707216ea987f30b476caa9f805",
         "content": "sha256:8dd638d5957d2b92c18f4a07eca4b11052278e83bf60ddbb76e0a13878a2f99d",
         "locator": {
           "kind": "symbol",
@@ -71,7 +122,7 @@
     },
     {
       "anchor": {
-        "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
+        "blob": "85a7c68a6d123b707216ea987f30b476caa9f805",
         "content": "sha256:a639d2f65e6c3592853adaaa350100eb5902e583ec1d0c4702cbbf281d8fdce6",
         "locator": {
           "kind": "symbol",
@@ -88,8 +139,8 @@
     },
     {
       "anchor": {
-        "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
-        "content": "sha256:fb074c3693976010517c4ea13ba6030459adee8d1f773466e3bdda760ac53b93",
+        "blob": "85a7c68a6d123b707216ea987f30b476caa9f805",
+        "content": "sha256:77f1188710e28cd429324c8a7ea2befa82682d5bb8c024ec50e9116f8bf537cc",
         "locator": {
           "kind": "symbol",
           "name": "StaleImportRecoveryTests.test_a_checkout_answers_the_refusal_inside_the_digest_cache_window"
@@ -105,7 +156,7 @@
     },
     {
       "anchor": {
-        "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
+        "blob": "85a7c68a6d123b707216ea987f30b476caa9f805",
         "content": "sha256:c36002890e6766b672d7cfe6279b5fdafdb3161995ee5e1c98d10ff595709770",
         "locator": {
           "kind": "symbol",
@@ -122,7 +173,7 @@
     },
     {
       "anchor": {
-        "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
+        "blob": "85a7c68a6d123b707216ea987f30b476caa9f805",
         "content": "sha256:53f8e5c5a3ea1816d04ecf8c834d814950d6c4e54a080c9d6f0ef6da02b8a71d",
         "locator": {
           "kind": "symbol",
@@ -139,7 +190,41 @@
     },
     {
       "anchor": {
-        "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
+        "blob": "85a7c68a6d123b707216ea987f30b476caa9f805",
+        "content": "sha256:4b833bff96257bf13400c5cd20bddf09182bd8bf270b31e7fa6c6ff523347e1e",
+        "locator": {
+          "kind": "symbol",
+          "name": "StaleImportRecoveryTests.test_a_mutating_handler_that_started_on_a_stale_build_warns_before_retrying"
+        }
+      },
+      "facet": "Verifies seat-server stale lazy-import refusals on entered sync and async mutating handlers instruct reconnecting the tool server in the thread or reloading the seat, never restarting the seat server.",
+      "id": "PRF-THD7RV",
+      "invariant": "INV-DGTQG6",
+      "origin": {
+        "handoffEntry": "E-DGTQG6-L87",
+        "leaf": "261112-BUG-L87"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "85a7c68a6d123b707216ea987f30b476caa9f805",
+        "content": "sha256:edf3a8da5146cd3496dbbda2f4196286859051d1b18a2d33913fb797498914f3",
+        "locator": {
+          "kind": "symbol",
+          "name": "StaleImportRecoveryTests.test_a_mutating_handler_that_started_on_a_changed_checkout_warns_before_retrying"
+        }
+      },
+      "facet": "Sync and async mutating handlers (role_start) that enter before ImportError on a changed editable checkout inside the 30 s digest cache window return mode=checkout server-build-stale with the partial-side-effects verify-and-reconcile warning.",
+      "id": "PRF-W5QDGJ",
+      "invariant": "INV-9SKGX1",
+      "origin": {
+        "handoffEntry": "E-9SKGX1-L87",
+        "leaf": "261112-BUG-L87"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "85a7c68a6d123b707216ea987f30b476caa9f805",
         "content": "sha256:25a949f61161d55a284c43297f6936db3edb001ce8e798443a86205de048eb12",
         "locator": {
           "kind": "symbol",
@@ -156,7 +241,7 @@
     },
     {
       "anchor": {
-        "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
+        "blob": "85a7c68a6d123b707216ea987f30b476caa9f805",
         "content": "sha256:247c5e21564fb799a7ec0cdfbbcde191792050008dc1cc6573faa42f682d7033",
         "locator": {
           "kind": "symbol",
@@ -173,7 +258,7 @@
     },
     {
       "anchor": {
-        "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
+        "blob": "85a7c68a6d123b707216ea987f30b476caa9f805",
         "content": "sha256:247c5e21564fb799a7ec0cdfbbcde191792050008dc1cc6573faa42f682d7033",
         "locator": {
           "kind": "symbol",
@@ -190,7 +275,7 @@
     },
     {
       "anchor": {
-        "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
+        "blob": "85a7c68a6d123b707216ea987f30b476caa9f805",
         "content": "sha256:6ecfe11406e7d09b2546af84258bd628c8f6be5f5a0e4ed83f8b595734aeb9a5",
         "locator": {
           "kind": "symbol",
@@ -213,7 +298,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
+            "blob": "85a7c68a6d123b707216ea987f30b476caa9f805",
             "content": "sha256:0902d9aa8dc284c7e5c6dcdbb76e0ca14d5f7804b6b23ddc2cb86a15b461515c",
             "locator": {
               "kind": "symbol",
@@ -224,7 +309,7 @@
         },
         {
           "anchor": {
-            "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
+            "blob": "85a7c68a6d123b707216ea987f30b476caa9f805",
             "content": "sha256:db805adb47082bf9d61b3390c00143f0e6185c055a4c36d982c2183ebcf4d637",
             "locator": {
               "end": 131,
@@ -236,12 +321,28 @@
         }
       ]
     },
+    "10": {
+      "note": "`test_an_import_refusal_without_a_cause_is_punctuated_and_warns_by_default` proves `stale_build_import_refusal(..., error=None)` closes cleanly without a dangling colon and defaults fail-safely to the partial-side-effects warning.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "85a7c68a6d123b707216ea987f30b476caa9f805",
+            "content": "sha256:72709d9179cf814d6c26f1af2d22bd2f88c10d369ea945c4818dd2764bd39a93",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_an_import_refusal_without_a_cause_is_punctuated_and_warns_by_default"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    },
     "2": {
       "note": "Every declared publication refuses before its handler with both digests and the remedy; its dry run answers",
       "targets": [
         {
           "anchor": {
-            "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
+            "blob": "85a7c68a6d123b707216ea987f30b476caa9f805",
             "content": "sha256:53f8e5c5a3ea1816d04ecf8c834d814950d6c4e54a080c9d6f0ef6da02b8a71d",
             "locator": {
               "kind": "symbol",
@@ -257,7 +358,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
+            "blob": "85a7c68a6d123b707216ea987f30b476caa9f805",
             "content": "sha256:6ecfe11406e7d09b2546af84258bd628c8f6be5f5a0e4ed83f8b595734aeb9a5",
             "locator": {
               "kind": "symbol",
@@ -273,7 +374,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
+            "blob": "85a7c68a6d123b707216ea987f30b476caa9f805",
             "content": "sha256:d6c9df896f44065ab2d4a207807dc9a889428baf081c53abcf6e4873281ce3c8",
             "locator": {
               "kind": "symbol",
@@ -289,7 +390,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
+            "blob": "85a7c68a6d123b707216ea987f30b476caa9f805",
             "content": "sha256:ff2fcc5e70afaf5a239fa58e9e3257401bd9f894de2ec91bc967713c8787297d",
             "locator": {
               "kind": "symbol",
@@ -305,7 +406,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
+            "blob": "85a7c68a6d123b707216ea987f30b476caa9f805",
             "content": "sha256:62f5a4c3f11c814bf74dfc9933d288d992b1ed8fa233dc31241930e434c433a9",
             "locator": {
               "kind": "symbol",
@@ -321,7 +422,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
+            "blob": "85a7c68a6d123b707216ea987f30b476caa9f805",
             "content": "sha256:acc2cd8aef43bee0bbfdd4f21cf6a1f8463ac188ce3c0e89043ddb236dd6f612",
             "locator": {
               "kind": "symbol",
@@ -337,7 +438,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "df11b99d3870e8586912ca983b5583c1c81961a6",
+            "blob": "ea0661e49feeb898535dcfaa4f80374c8b1dea9c",
             "content": "sha256:358dd07b38962dc95adfc4fc78cd01fc547a12b1d6a3893d54e8281327b8fbc8",
             "locator": {
               "kind": "symbol",
@@ -350,12 +451,12 @@
       ]
     },
     "9": {
-      "note": "`StaleImportRecoveryTests` proves stale sync/async, pre-dispatch publication-check, `LazyToolLookupError`, and checkout-within-cache recovery return non-publication `server-build-stale` refusals while current/unknown failures and unrelated `AttributeError`s re-raise and `heap_diag` cleanup survives `ImportError`.",
+      "note": "`StaleImportRecoveryTests` uses production read-only marks (`enforce_read_only_marks=True`) and proves stale pre-handler, `LazyToolLookupError` (read and mutating), and read-only failures emit `\"Nothing was published or changed\"` with retry advice while entered mutating handlers (sync/async, installed own/seat server and changed checkout) warn to verify and reconcile possible partial side effects, current/unknown failures and unrelated `AttributeError`s re-raise, and `heap_diag` cleanup survives `ImportError`.",
       "targets": [
         {
           "anchor": {
-            "blob": "d47e1ddc8d16384d43a9156b1c7f1ed04c2563b4",
-            "content": "sha256:ba34c67a32ab415ff18b12a1c1a1abc17c9dcd90093cc1b4a0a6fad79a9b2f9d",
+            "blob": "85a7c68a6d123b707216ea987f30b476caa9f805",
+            "content": "sha256:cc196e4f249c00b4b44d120e1b39e064e30c0ef63cb431b85bf8444722883fb0",
             "locator": {
               "kind": "symbol",
               "name": "StaleImportRecoveryTests"

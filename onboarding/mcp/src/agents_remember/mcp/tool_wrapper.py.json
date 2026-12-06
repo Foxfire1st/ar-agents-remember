@@ -3,8 +3,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "80667037e4a86f7be902415f16346c74b20dd35b",
-        "content": "sha256:0c6204f2f1789e52164243879ea15d042d6ec046d554b93da63a523142e3bad6",
+        "blob": "d82ea0691decc0e6bf92edf071efe28b54cbc927",
+        "content": "sha256:d725b4f39d48b333e819601865073f5cf6e1d7c65cde4744b34114735ae3ee8a",
         "locator": {
           "kind": "symbol",
           "name": "wrap_registered_tool"
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "80667037e4a86f7be902415f16346c74b20dd35b",
+        "blob": "d82ea0691decc0e6bf92edf071efe28b54cbc927",
         "content": "sha256:82614c26eb7900ef5f2eb6bcd23f95cf6e25a92fb73b481da4e2bb4d426b24c6",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,7 @@
     },
     {
       "anchor": {
-        "blob": "80667037e4a86f7be902415f16346c74b20dd35b",
+        "blob": "d82ea0691decc0e6bf92edf071efe28b54cbc927",
         "content": "sha256:82614c26eb7900ef5f2eb6bcd23f95cf6e25a92fb73b481da4e2bb4d426b24c6",
         "locator": {
           "kind": "symbol",
@@ -57,7 +57,7 @@
     },
     {
       "anchor": {
-        "blob": "80667037e4a86f7be902415f16346c74b20dd35b",
+        "blob": "d82ea0691decc0e6bf92edf071efe28b54cbc927",
         "content": "sha256:82614c26eb7900ef5f2eb6bcd23f95cf6e25a92fb73b481da4e2bb4d426b24c6",
         "locator": {
           "kind": "symbol",
@@ -75,8 +75,8 @@
     },
     {
       "anchor": {
-        "blob": "80667037e4a86f7be902415f16346c74b20dd35b",
-        "content": "sha256:0c6204f2f1789e52164243879ea15d042d6ec046d554b93da63a523142e3bad6",
+        "blob": "d82ea0691decc0e6bf92edf071efe28b54cbc927",
+        "content": "sha256:d725b4f39d48b333e819601865073f5cf6e1d7c65cde4744b34114735ae3ee8a",
         "locator": {
           "kind": "symbol",
           "name": "wrap_registered_tool"
@@ -88,7 +88,7 @@
         "handoffEntry": "E-9SKGX1",
         "leaf": "261112-BUG-L85"
       },
-      "rationale": "Enforces pre-dispatch stale publication refusal and wraps both is_stale_build_write and sync/async handler execution in except (ImportError, LazyToolLookupError) to recover stale mixed-version loads off the event loop while re-raising non-stale failures and unrelated AttributeErrors.",
+      "rationale": "Enforces pre-dispatch stale publication refusal, tracks handler_entered across sync (enter_handler) and async dispatch (excluding is_stale_build_write and write-lock wait), and on caught (ImportError, LazyToolLookupError) computes no_side_effects=(not handler_entered) or isinstance(error, LazyToolLookupError) or nonwriting_call(...) for stale_build_import_refusal_if_stale while re-raising non-stale failures and unrelated AttributeErrors.",
       "role": "enforcement"
     }
   ],
@@ -98,7 +98,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "80667037e4a86f7be902415f16346c74b20dd35b",
+            "blob": "d82ea0691decc0e6bf92edf071efe28b54cbc927",
             "content": "sha256:ac34dd4ca56f5ec111b610e9e3b34cc5af928d05f1fe7cf07036a65225d6f163",
             "locator": {
               "kind": "symbol",
@@ -114,7 +114,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "80667037e4a86f7be902415f16346c74b20dd35b",
+            "blob": "d82ea0691decc0e6bf92edf071efe28b54cbc927",
             "content": "sha256:971bb99b7d58ea328d0168e8ec2bffe977081d08a44671c71004cb316bd25213",
             "locator": {
               "kind": "symbol",
@@ -130,7 +130,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "80667037e4a86f7be902415f16346c74b20dd35b",
+            "blob": "d82ea0691decc0e6bf92edf071efe28b54cbc927",
             "content": "sha256:ed60c7ef19be7ce6b27e4140671458c80f9886ee1478a76eeab16969c2396d65",
             "locator": {
               "kind": "symbol",
@@ -142,12 +142,12 @@
       ]
     },
     "4": {
-      "note": "`wrap_registered_tool` checks stale-build publication refusal before execution, catches `(ImportError, LazyToolLookupError)` across both the publication check and sync/async dispatch to refuse stale mixed-version loads via `stale_build_import_refusal_if_stale` while re-raising non-stale failures and unrelated `AttributeError`s, and returns compact `CallToolResult` values.",
+      "note": "`wrap_registered_tool` checks stale-build publication refusal before execution, tracks `handler_entered` across sync (`enter_handler`) and async dispatch, catches `(ImportError, LazyToolLookupError)` across both the publication check and handler dispatch to call `stale_build_import_refusal_if_stale(..., no_side_effects=...)` while re-raising non-stale failures and unrelated `AttributeError`s, and returns compact `CallToolResult` values.",
       "targets": [
         {
           "anchor": {
-            "blob": "80667037e4a86f7be902415f16346c74b20dd35b",
-            "content": "sha256:0c6204f2f1789e52164243879ea15d042d6ec046d554b93da63a523142e3bad6",
+            "blob": "d82ea0691decc0e6bf92edf071efe28b54cbc927",
+            "content": "sha256:d725b4f39d48b333e819601865073f5cf6e1d7c65cde4744b34114735ae3ee8a",
             "locator": {
               "kind": "symbol",
               "name": "wrap_registered_tool"
@@ -162,7 +162,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "80667037e4a86f7be902415f16346c74b20dd35b",
+            "blob": "d82ea0691decc0e6bf92edf071efe28b54cbc927",
             "content": "sha256:82614c26eb7900ef5f2eb6bcd23f95cf6e25a92fb73b481da4e2bb4d426b24c6",
             "locator": {
               "kind": "symbol",
@@ -195,7 +195,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "80667037e4a86f7be902415f16346c74b20dd35b",
+            "blob": "d82ea0691decc0e6bf92edf071efe28b54cbc927",
             "content": "sha256:82614c26eb7900ef5f2eb6bcd23f95cf6e25a92fb73b481da4e2bb4d426b24c6",
             "locator": {
               "kind": "symbol",

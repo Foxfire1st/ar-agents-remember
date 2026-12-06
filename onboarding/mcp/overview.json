@@ -5193,7 +5193,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "df11b99d3870e8586912ca983b5583c1c81961a6",
+            "blob": "ea0661e49feeb898535dcfaa4f80374c8b1dea9c",
             "content": "sha256:358dd07b38962dc95adfc4fc78cd01fc547a12b1d6a3893d54e8281327b8fbc8",
             "locator": {
               "kind": "symbol",
@@ -5206,12 +5206,12 @@
       ]
     },
     "399": {
-      "note": "The stale-writer refusal runs before calling the registered tool handler, and caught `(ImportError, LazyToolLookupError)` failures return a non-publication `server-build-stale` refusal when current disk files prove the build stale.",
+      "note": "The stale-writer refusal runs before calling the registered tool handler, and caught `(ImportError, LazyToolLookupError)` failures pass `no_side_effects` (pre-handler, `LazyToolLookupError`, or `nonwriting_call`) to `stale_build_import_refusal_if_stale` so stale builds answer with `\"Nothing was published or changed\"` only when safe and otherwise warn to verify and reconcile possible partial side effects.",
       "targets": [
         {
           "anchor": {
-            "blob": "80667037e4a86f7be902415f16346c74b20dd35b",
-            "content": "sha256:0c6204f2f1789e52164243879ea15d042d6ec046d554b93da63a523142e3bad6",
+            "blob": "d82ea0691decc0e6bf92edf071efe28b54cbc927",
+            "content": "sha256:d725b4f39d48b333e819601865073f5cf6e1d7c65cde4744b34114735ae3ee8a",
             "locator": {
               "kind": "symbol",
               "name": "wrap_registered_tool"
@@ -5849,8 +5849,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "cac7e6a28997fb446046e8e6985a113b34f1f37f",
-            "content": "sha256:7af15c2a4f26721b1de77803f3b2651c2435462df5a662ff64831bc5080ee1be",
+            "blob": "57855e5d4f056bdd1b2ada1ea46064fab063a68a",
+            "content": "sha256:d4a43861a55378ad87429296614b3b6ba9c741f84137703e3f8b135f2537fdf9",
             "locator": {
               "kind": "file"
             },
@@ -6567,7 +6567,7 @@
         },
         {
           "anchor": {
-            "blob": "df11b99d3870e8586912ca983b5583c1c81961a6",
+            "blob": "ea0661e49feeb898535dcfaa4f80374c8b1dea9c",
             "content": "sha256:84e891fa39159369f9a6870c21a25c180fe4ea415b0689a938e07bde01e721ad",
             "locator": {
               "kind": "symbol",
