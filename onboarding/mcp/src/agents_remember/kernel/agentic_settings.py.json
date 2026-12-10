@@ -4,8 +4,8 @@
   "realizes": [
     {
       "anchor": {
-        "blob": "ea658dc71d32bc3e38d448dc67af8b4c42c14d04",
-        "content": "sha256:c5cef4bde0f9a3a15a012b37d9e8eb03e949e630f7189519e8ae5165eaca2d7c",
+        "blob": "e89bb24f32ac28b8241e194ad04dc5ed8dd8ffb3",
+        "content": "sha256:74a999c956568f17fdcf321fd5c72fea0a9043632e2d6b08809164d4cb6581b4",
         "locator": {
           "kind": "file"
         }
@@ -21,7 +21,7 @@
     },
     {
       "anchor": {
-        "blob": "ea658dc71d32bc3e38d448dc67af8b4c42c14d04",
+        "blob": "e89bb24f32ac28b8241e194ad04dc5ed8dd8ffb3",
         "content": "sha256:d709c4479088842b26eb621a81d5b87d5cbaaed0f4cbeb1813505a3c83b1ce59",
         "locator": {
           "kind": "symbol",
@@ -39,7 +39,25 @@
     },
     {
       "anchor": {
-        "blob": "ea658dc71d32bc3e38d448dc67af8b4c42c14d04",
+        "blob": "e89bb24f32ac28b8241e194ad04dc5ed8dd8ffb3",
+        "content": "sha256:b677dcc4fe86d0213b4e5a1e9647270030843896cb66cd195b2f4e6952736e0b",
+        "locator": {
+          "kind": "symbol",
+          "name": "_refuse_repository_role_authority"
+        }
+      },
+      "id": "RLZ-H6EECM",
+      "invariant": "INV-H2CWNN",
+      "origin": {
+        "handoffEntry": "261210-GCP-L1 / L1-R1-F08+F11",
+        "leaf": "261210-GCP-L1"
+      },
+      "rationale": "Refuses orchestration.curatorPipeline in repository-authored settings layers so only the user layer can direct pipeline endpoints, keys, and subscriptions.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "e89bb24f32ac28b8241e194ad04dc5ed8dd8ffb3",
         "content": "sha256:4c5220ce1159d02119e6b4cc4f52f67b92e0c81a41c786667cecb61be8636d80",
         "locator": {
           "kind": "symbol",
@@ -57,8 +75,8 @@
     },
     {
       "anchor": {
-        "blob": "ea658dc71d32bc3e38d448dc67af8b4c42c14d04",
-        "content": "sha256:da4b80edce2f3ae5e88149907346eb3f15d3cca0951e61b01edfc42e18d6c8e0",
+        "blob": "e89bb24f32ac28b8241e194ad04dc5ed8dd8ffb3",
+        "content": "sha256:b677dcc4fe86d0213b4e5a1e9647270030843896cb66cd195b2f4e6952736e0b",
         "locator": {
           "kind": "symbol",
           "name": "_refuse_repository_role_authority"
@@ -97,8 +115,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ea658dc71d32bc3e38d448dc67af8b4c42c14d04",
-            "content": "sha256:1f7d8cabdb66f9253762ba7529b1fae352e09021785e177ea484ca1762579593",
+            "blob": "e89bb24f32ac28b8241e194ad04dc5ed8dd8ffb3",
+            "content": "sha256:833dac15b9c2e137a8263beb2a2a62193b51da4cceec9705db33bb7e1ff2c2ce",
             "locator": {
               "kind": "symbol",
               "name": "_parse_orchestration"
@@ -113,7 +131,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ea658dc71d32bc3e38d448dc67af8b4c42c14d04",
+            "blob": "e89bb24f32ac28b8241e194ad04dc5ed8dd8ffb3",
             "content": "sha256:4c5220ce1159d02119e6b4cc4f52f67b92e0c81a41c786667cecb61be8636d80",
             "locator": {
               "kind": "symbol",
@@ -129,8 +147,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ea658dc71d32bc3e38d448dc67af8b4c42c14d04",
-            "content": "sha256:da4b80edce2f3ae5e88149907346eb3f15d3cca0951e61b01edfc42e18d6c8e0",
+            "blob": "e89bb24f32ac28b8241e194ad04dc5ed8dd8ffb3",
+            "content": "sha256:b677dcc4fe86d0213b4e5a1e9647270030843896cb66cd195b2f4e6952736e0b",
             "locator": {
               "kind": "symbol",
               "name": "_refuse_repository_role_authority"
@@ -145,7 +163,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ea658dc71d32bc3e38d448dc67af8b4c42c14d04",
+            "blob": "e89bb24f32ac28b8241e194ad04dc5ed8dd8ffb3",
             "content": "sha256:d709c4479088842b26eb621a81d5b87d5cbaaed0f4cbeb1813505a3c83b1ce59",
             "locator": {
               "kind": "symbol",
@@ -161,7 +179,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ea658dc71d32bc3e38d448dc67af8b4c42c14d04",
+            "blob": "e89bb24f32ac28b8241e194ad04dc5ed8dd8ffb3",
             "content": "sha256:11c25713eedfff4a37e06ce5cce7318f395e7d40b6cca3a796b8c0bc55e019ef",
             "locator": {
               "kind": "symbol",
@@ -177,7 +195,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ea658dc71d32bc3e38d448dc67af8b4c42c14d04",
+            "blob": "e89bb24f32ac28b8241e194ad04dc5ed8dd8ffb3",
             "content": "sha256:90e67f339d06a4509906d3a8949d1655eea987a519d61673979c752150005722",
             "locator": {
               "kind": "symbol",
@@ -193,8 +211,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "ea658dc71d32bc3e38d448dc67af8b4c42c14d04",
-            "content": "sha256:da4b80edce2f3ae5e88149907346eb3f15d3cca0951e61b01edfc42e18d6c8e0",
+            "blob": "e89bb24f32ac28b8241e194ad04dc5ed8dd8ffb3",
+            "content": "sha256:b677dcc4fe86d0213b4e5a1e9647270030843896cb66cd195b2f4e6952736e0b",
             "locator": {
               "kind": "symbol",
               "name": "_refuse_repository_role_authority"
@@ -226,7 +244,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5bb31ecafb0c8f7416b18b423f5c9981faf7d2ac",
+            "blob": "6ba6c37faa5d2a7804380148c4cf5a3d851febc2",
             "content": "sha256:78d7ff988ea8a2487021fd23b3ef8cb706b2be89621f6fb62ff36662ff84526a",
             "locator": {
               "kind": "symbol",
@@ -243,7 +261,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5bb31ecafb0c8f7416b18b423f5c9981faf7d2ac",
+            "blob": "6ba6c37faa5d2a7804380148c4cf5a3d851febc2",
             "content": "sha256:83dc3d5d9258c885b9054f7ede52253c2c01c2ef1894983e70bfcdbf5e12fda4",
             "locator": {
               "kind": "symbol",
@@ -260,8 +278,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "5bb31ecafb0c8f7416b18b423f5c9981faf7d2ac",
-            "content": "sha256:8d09c55e5167459bc8aef5151d880990c646d53dde6dcf15d98164c5fa070670",
+            "blob": "6ba6c37faa5d2a7804380148c4cf5a3d851febc2",
+            "content": "sha256:5da84ecd1b3846d63903741b136bc48f7c4183808c1ab56321d6f89a4a0c8b1e",
             "locator": {
               "kind": "symbol",
               "name": "AgenticSettings"

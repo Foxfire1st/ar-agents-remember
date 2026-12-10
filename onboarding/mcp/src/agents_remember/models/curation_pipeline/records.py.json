@@ -1,0 +1,56 @@
+{
+  "path": "mcp/src/agents_remember/models/curation_pipeline/records.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`DeterministicAlignmentRecord`, `QuoteDowngradeRecord`, `DroppedChunkError`, and `PipelineRunSummary` declare the immutable run-telemetry and degradation records.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "21fe7a6ba608819dccc4ef58db8cb4ab6f955b9b",
+            "content": "sha256:6123bdaab723bfa75e5b7aaa16f697902fe8a07e4285aeecf458c2f7c0a73dca",
+            "locator": {
+              "kind": "symbol",
+              "name": "DeterministicAlignmentRecord"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "21fe7a6ba608819dccc4ef58db8cb4ab6f955b9b",
+            "content": "sha256:a7a6066b424792177a5ce00a09d5e43b16b2e7ef07da76bcd17ebc57fd0b8519",
+            "locator": {
+              "kind": "symbol",
+              "name": "QuoteDowngradeRecord"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "21fe7a6ba608819dccc4ef58db8cb4ab6f955b9b",
+            "content": "sha256:3467a47e75a655cd2f158e83efd398f73b919bb2506423e98896938a90e7dfc4",
+            "locator": {
+              "kind": "symbol",
+              "name": "DroppedChunkError"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "21fe7a6ba608819dccc4ef58db8cb4ab6f955b9b",
+            "content": "sha256:2d4aee0862624e9b7654839a51684b914e5ba9a1811e648a59a1289e2329a593",
+            "locator": {
+              "kind": "symbol",
+              "name": "PipelineRunSummary"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

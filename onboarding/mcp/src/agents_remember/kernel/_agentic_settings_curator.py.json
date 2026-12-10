@@ -1,0 +1,64 @@
+{
+  "path": "mcp/src/agents_remember/kernel/_agentic_settings_curator.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "fec54d0de31162c360fdcf4e95c653a81832aab0",
+        "content": "sha256:74b2e219b5799f79ec7794fbfd6baac123b06f85ed6efe4929664b0533471790",
+        "locator": {
+          "kind": "symbol",
+          "name": "_optional_positive_number"
+        }
+      },
+      "id": "RLZ-QANVPZ",
+      "invariant": "INV-H2CWNN",
+      "origin": {
+        "handoffEntry": "261210-GCP-L1 / L1-R1-F08+F11",
+        "leaf": "261210-GCP-L1"
+      },
+      "rationale": "Refuses non-finite (NaN/Infinity) and non-positive timeoutSeconds so downstream wait loops remain strictly bounded.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`_parse_curator_pipeline` validates closed per-kind profile shapes, `defaultProfile` membership, identifier-only `apiKeyEnv`, and finite positive `timeoutSeconds`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "fec54d0de31162c360fdcf4e95c653a81832aab0",
+            "content": "sha256:37a542051054cc772afbd2e7670eacd9522841373cd23e283e775356f0e73cdf",
+            "locator": {
+              "kind": "symbol",
+              "name": "_parse_curator_pipeline"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "fec54d0de31162c360fdcf4e95c653a81832aab0",
+            "content": "sha256:74b2e219b5799f79ec7794fbfd6baac123b06f85ed6efe4929664b0533471790",
+            "locator": {
+              "kind": "symbol",
+              "name": "_optional_positive_number"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "fec54d0de31162c360fdcf4e95c653a81832aab0",
+            "content": "sha256:9de47ccca7814945435012f33ef2ae7dbc0a32e7b28b3fa1ff2a7e6ce40f3644",
+            "locator": {
+              "kind": "symbol",
+              "name": "_optional_api_key_env"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

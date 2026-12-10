@@ -18,6 +18,8 @@ Defines role defaults and LandingSettings.commit_check_timeout_seconds=900 with 
 
 `KNOWN_QUALITY_GATE_FIELDS` contains only `memoryCapBytes`, and `QualityGateSettings` carries only `memory_cap_bytes` -- executor identity belongs to the repository certification profile, not to agentic settings.
 
+`KNOWN_ORCHESTRATION_FIELDS` also admits `curatorPipeline` (user-layer only). This core module owns its single-statement default constants (`DEFAULT_HARNESS_OVERHEAD_TOKENS = 32_768`, `DEFAULT_MAX_TOKENS = 16_384`, `DEFAULT_TIMEOUT_SECONDS = 300.0`, imported by rank-2 `models.curation_pipeline.profiles` so the kernel never imports models), closed field vocabularies (`KNOWN_CURATOR_PIPELINE_FIELDS`, `KNOWN_CURATOR_PROFILE_FIELDS`), kernel-local frozen dataclasses (`CuratorProfileSettings`, `KernelCuratorPipelineSettings`), and `AgenticSettings.curator_pipeline`. `KNOWN_ROLE_KNOB_FIELDS` and `default_agentic_settings_seed()` stay untouched. `_require_string` rejects empty or whitespace-only strings (`not raw.strip()`).
+
 - `AgenticSettingsError`
 - `LoopComplexity`
 - `LoopDefaults`
@@ -107,7 +109,9 @@ The module's own top-level surface is listed in Code Commentary; no cross-file c
 
 
 
+
 - `AgenticSettings` is the merged, typed agentic settings value for one read (global <- local). [2]
+
 
 
 
@@ -131,3 +135,5 @@ The review budget uses the settings number `orchestration.loops.defaults.maxRoun
 
 
 - `CAPABILITY_IDS` names the non-seat capabilities that carry a launch block (`review-presenter`): their choices live under `orchestration.roles.<capability>` with the same per-field provenance and refusal rules as a seat, while the capsule, dispatch and level tables stay seat-only. [11]
+
+- Single-owned curated-pipeline default constants, closed profile vocabularies, and kernel-local `CuratorProfileSettings`/`KernelCuratorPipelineSettings` dataclasses hang off `AgenticSettings.curator_pipeline` without importing `models.curation_pipeline`. [15]

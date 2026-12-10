@@ -1,0 +1,64 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/backends/host_seat_scratch.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "553ad54635595bebf64dc7bfb48532fd0096aa70",
+        "content": "sha256:8618773243f06bd0dfcaa2133df93444fb421698233995860c87caf35b11533a",
+        "locator": {
+          "kind": "symbol",
+          "name": "create_scratch_root"
+        }
+      },
+      "id": "RLZ-31G0H6",
+      "invariant": "INV-ZKDE8P",
+      "origin": {
+        "handoffEntry": "261210-GCP-L1 / L1-R1-F04+F05",
+        "leaf": "261210-GCP-L1"
+      },
+      "rationale": "Resolves both the candidate parent and every forbidden root and refuses containment before creating any directory on disk.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`create_scratch_root` resolves candidate and forbidden roots and refuses containment before creating directories on disk.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "553ad54635595bebf64dc7bfb48532fd0096aa70",
+            "content": "sha256:8618773243f06bd0dfcaa2133df93444fb421698233995860c87caf35b11533a",
+            "locator": {
+              "kind": "symbol",
+              "name": "create_scratch_root"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "553ad54635595bebf64dc7bfb48532fd0096aa70",
+            "content": "sha256:13e1d700f10f429c4219f41ca89d2ae351bd344efa43aa16d7ee372906c9f71d",
+            "locator": {
+              "kind": "symbol",
+              "name": "write_prompt_file"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "553ad54635595bebf64dc7bfb48532fd0096aa70",
+            "content": "sha256:b5361a1e6fe584c9c9005fa04e519c7445742db9f59e9768ad46f9b310639908",
+            "locator": {
+              "kind": "symbol",
+              "name": "remove_scratch"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

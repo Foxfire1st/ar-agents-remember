@@ -1,0 +1,64 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/backends/openai_compat.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "add7fcba836bb900ea9e12555eaf697dd512b9b5",
+        "content": "sha256:8d0e55f5d2b0d1429a7c3d7200ef3ac7e7a36605670fa8550e0cd9bab88ac2aa",
+        "locator": {
+          "kind": "symbol",
+          "name": "OpenAICompatBackend._status_error"
+        }
+      },
+      "id": "RLZ-NRDBBZ",
+      "invariant": "INV-BP59VR",
+      "origin": {
+        "handoffEntry": "261210-GCP-L1 / L1-R1-F06+F07+F09",
+        "leaf": "261210-GCP-L1"
+      },
+      "rationale": "Redacts the API key from the full response body before truncating to 400 characters so secrets straddling the truncation boundary cannot leak.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`OpenAICompatBackend` sends 2-tier chat-completions payloads, redacts API keys before response truncation, converts `InvalidURL` and non-2xx responses into structured failures, and reads two-tier cache telemetry.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "add7fcba836bb900ea9e12555eaf697dd512b9b5",
+            "content": "sha256:b5eb4715e03224629e70f7cb7dce223947f736af3bc22fc2e7f3d3a9b3d55b44",
+            "locator": {
+              "kind": "symbol",
+              "name": "OpenAICompatBackend"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "add7fcba836bb900ea9e12555eaf697dd512b9b5",
+            "content": "sha256:8d0e55f5d2b0d1429a7c3d7200ef3ac7e7a36605670fa8550e0cd9bab88ac2aa",
+            "locator": {
+              "kind": "symbol",
+              "name": "_status_error"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "add7fcba836bb900ea9e12555eaf697dd512b9b5",
+            "content": "sha256:3b18f5318fa796937ea3e81085dbd6175bdeabb0c0c574ec3d3413e3e51a2761",
+            "locator": {
+              "kind": "symbol",
+              "name": "_cached_tokens"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

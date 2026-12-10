@@ -7,6 +7,21 @@
     "task": "261112-BUG-L82",
     "uncommitted": true
   },
+  "deferrals": [
+    {
+      "condition": {
+        "file": "docs/install/hermes.md",
+        "note": "Update docs/install/hermes.md lines 87-88 to distinguish permission/unknown featureValues (refused in repository settings) from NON_PERMISSION_FEATURES (service_tier, fast_mode), then confirm DPD-GHEXS9."
+      },
+      "createdAt": "2026-12-10T19:33:07.368500Z",
+      "createdByLeaf": "261210-GCP-L1",
+      "fileBlob": "002e940a0229493ed2da2e0e54eac3634f9517ce",
+      "id": "DFR-E4SNN8",
+      "owner": "261210-GCP-L1",
+      "passage": "docs/install/hermes.md lines 87-88 ('A repository's settings file that states mode or featureValues is refused' contradicts NON_PERMISSION_FEATURES = {'service_tier', 'fast_mode'} in _agentic_settings_core.py:297 and agentic_settings.py:404-413).",
+      "reason": "Pre-base contradiction identified during 261210-GCP-L1 Memory Review Round 1 (L1-M1-F01 / OM-6); 261210-GCP-L1 non-goals exclude public doc edits, so DPD-GHEXS9 cannot be confirmed unedited and is deferred until docs/install/hermes.md is updated."
+    }
+  ],
   "document": "docs/install/hermes.md",
   "id": "DPD-GHEXS9",
   "origin": {
@@ -17,7 +32,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 29,
+  "revision": 30,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -122,14 +137,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-04T00:06:59+01:00",
+    "at": "2026-12-10T20:33:04+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L82",
+    "leaf": "261210-GCP-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "a6e9d634-7c01-4b27-9f80-120322540001",
-    "task": "261112-BUG"
+    "seat": "26121003-0001-4000-8000-261210000001",
+    "task": "261210-GCP"
   }
 }

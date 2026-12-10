@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "22c1eee3f4abb43c540e718fbbb088d47a46e02a",
-    "commit": "6ac80c9f59ef296e6385a8fe49dcd5addace9c87",
+    "codeTree": "b0a9c5e709f72301b7bd2b72367514a94f1703b6",
+    "commit": "d3cbc73984dd7c1f0f887a17757877d652de64b8",
     "role": "curator",
-    "statement": "Updated docs/llms.txt at candidate tree 22c1eee3 to list all 12 knowledge_read views including curation_bundle while keeping product summary, read_ar_files briefs, and install steps accurate.",
-    "task": "261130-FEA-L4",
+    "statement": "Verified docs/llms.txt at candidate tree b0a9c5e7: L1 changes in mcp/pyproject.toml (httpx runtime promotion, user-layer-only orchestration.curatorPipeline, curated-seat serverExclusion gating, CurationBackendError, two new unit-regression tests, and refreshed certification lock digests) alter no documented claim on this page.",
+    "task": "261210-GCP-L1",
     "uncommitted": true
   },
   "document": "docs/llms.txt",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L188",
     "task": "260928-MIK"
   },
-  "revision": 28,
+  "revision": 29,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -33,7 +33,7 @@
       "kind": "anchor"
     },
     {
-      "blob": "14db55321eb23b546b23e668f79ba74553650fb1",
+      "blob": "8723fb2fab1d0368b370aeaa03d79b95d5eebc99",
       "kind": "file",
       "path": "mcp/pyproject.toml"
     },
@@ -69,14 +69,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-02T17:46:23+01:00",
+    "at": "2026-12-10T20:07:18+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261130-FEA-L4",
+    "leaf": "261210-GCP-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "e7a94c15-3b62-4e8d-9f04-2d51a8c3b719",
-    "task": "261130-FEA"
+    "seat": "26121003-0001-4000-8000-261210000001",
+    "task": "261210-GCP"
   }
 }

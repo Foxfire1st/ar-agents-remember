@@ -1,0 +1,24 @@
+{
+  "path": "mcp/src/agents_remember/models/curation_pipeline/kinds.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`BackendKind` and `StopReason` declare the closed backend and run-termination vocabularies.\n\nAnchor: `BackendKind`; `StopReason`",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "a5795c8c87df92ce83d9d974c11e5466d0af766f",
+            "content": "sha256:51c922122a907662df21e64183a71e06990ac8fb10d0a94768c243aac9c10dd8",
+            "locator": {
+              "end": 26,
+              "kind": "line_range",
+              "start": 12
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

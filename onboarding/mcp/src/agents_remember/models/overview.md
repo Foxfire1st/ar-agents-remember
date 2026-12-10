@@ -189,6 +189,10 @@ These retired source accounts preserve earlier intent only. Their former citatio
 
 `CitationFixResponse` adds optional run status and identity to the existing explicit citation count fields. The envelope distinguishes running/completed/failed background state from the repair result; it does not turn completed computation into clean memory or acceptance.
 
+## Curated-pipeline wire and telemetry models
+
+`models/curation_pipeline/` (rank 2) defines immutable frozen dataclasses and closed `Literal` vocabularies for the curated pipeline without importing services or backends: `BackendKind` (`"host_seat"`, `"openai_compatible"`) and `StopReason` in `kinds.py`; `HostSeatProfileConfig`, `OpenAICompatProfileConfig`, `CuratorPipelineProfile`, and `CuratorPipelineSettings` in `profiles.py` (importing the single-statement defaults `DEFAULT_HARNESS_OVERHEAD_TOKENS`, `DEFAULT_MAX_TOKENS`, and `DEFAULT_TIMEOUT_SECONDS` from `kernel._agentic_settings_core`); `LLMCallRequest` and `LLMCallResult` in `calls.py`; and `DeterministicAlignmentRecord`, `QuoteDowngradeRecord`, `DroppedChunkError`, and `PipelineRunSummary` in `records.py` (all re-exported by `models/curation_pipeline/__init__.py`).
+
 Historical citation receipt retained from reference 58 in the paired sidecar at memory base `81cfe4a89f5ffb222bd09640410d268d3fbef254`, detached from current reference 58: Retired at the fifth freeze d59c3493: mcp/src/agents_remember/models/knowledge/review_trees.py:321-321 - the bytes it recorded now occur 2 times in the file, so no single home can be named and it is not given to the likelier one. Retired means the anchor no longer stands, not that the cited subject was deleted. The current reference instead names `ReviewTreesResult.entries`; the old anchor failure does not retire that field.
 
 ## Retained Evidence Context
@@ -748,3 +752,5 @@ Curator coherence keeps semantic revision, attempt, immutable record, stable aut
 - `core.py` declares the closed serving-way names, the four running-server role constants and the strict serving-way payload. [347]
 - `ServerInfoResponse` declares the optional `serving` field, and `RunningServerPayload.role` is a plain string. [348]
 - The registry lists a live record whatever its role. [349]
+
+- `models/curation_pipeline/` defines closed `BackendKind`/`StopReason` vocabularies, profile configs importing single-owned kernel defaults, `LLMCallRequest`/`LLMCallResult`, and run telemetry records. [351]

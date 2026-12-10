@@ -1,0 +1,64 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/backends/json_extract.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "1c22b362535be10daf16f71395065a0f890c5b35",
+        "content": "sha256:be3f3a380831117c8f72d01987b43f2099f4cbec79c2f9e57b1211afcf538903",
+        "locator": {
+          "kind": "symbol",
+          "name": "extract_json"
+        }
+      },
+      "id": "RLZ-E3V3AC",
+      "invariant": "INV-BP59VR",
+      "origin": {
+        "handoffEntry": "261210-GCP-L1 / L1-R1-F06+F07+F09",
+        "leaf": "261210-GCP-L1"
+      },
+      "rationale": "Runs strict json.loads on unmodified text before benign repairs (including logged strip_think_block) so valid JSON containing <think> tags is never mutated.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`extract_json` attempts strict unmodified `json.loads` before logged benign pre-parses and emits exact ±80-character `JSONDecodeError` diagnostics.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "1c22b362535be10daf16f71395065a0f890c5b35",
+            "content": "sha256:be3f3a380831117c8f72d01987b43f2099f4cbec79c2f9e57b1211afcf538903",
+            "locator": {
+              "kind": "symbol",
+              "name": "extract_json"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "1c22b362535be10daf16f71395065a0f890c5b35",
+            "content": "sha256:5517efb3fce797c10ef404ce6890d36f1f6e894e8ca9ab0cb2d4f735246f7006",
+            "locator": {
+              "kind": "symbol",
+              "name": "_benign_candidates"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "1c22b362535be10daf16f71395065a0f890c5b35",
+            "content": "sha256:8986cfe31f4e12e543270de660a50eb575ceb0a5d7ecff7361584b55b5e0a322",
+            "locator": {
+              "kind": "symbol",
+              "name": "format_diagnostic"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

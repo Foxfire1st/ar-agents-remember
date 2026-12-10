@@ -1,0 +1,127 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/backends/host_seat.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "82ca3c5b0f3fce52a609e1ecb0feb9fce2f15242",
+        "content": "sha256:8061beb5c8acfcd94c01711a804efa5cf43a8079f1d5652baaf4397b60c650ef",
+        "locator": {
+          "kind": "symbol",
+          "name": "HostSeatBackend._launch"
+        }
+      },
+      "id": "RLZ-95ZTT2",
+      "invariant": "INV-H744ZT",
+      "origin": {
+        "handoffEntry": "261210-GCP-L1 / L1-R1-F02+F03+F10",
+        "leaf": "261210-GCP-L1"
+      },
+      "rationale": "Creates the curated seat with prompt=None so the first prompt travels via send_message and read_turn instead of the 3,000-code-point read_seat summary.",
+      "role": "primary-authority"
+    },
+    {
+      "anchor": {
+        "blob": "82ca3c5b0f3fce52a609e1ecb0feb9fce2f15242",
+        "content": "sha256:42b9c62738c8b8d6b2b78cdd37d12d78bd054afc73323882cb8434d730feb251",
+        "locator": {
+          "kind": "symbol",
+          "name": "HostSeatBackend._require_exclusion_cleared"
+        }
+      },
+      "id": "RLZ-MRVHZW",
+      "invariant": "INV-JD22A4",
+      "origin": {
+        "handoffEntry": "261210-GCP-L1 / L1-R1-F01",
+        "leaf": "261210-GCP-L1"
+      },
+      "rationale": "Fails closed before run_launch whenever the built launch call lacks a serverExclusion record accepted by keeps_tool_copy_out.",
+      "role": "enforcement"
+    },
+    {
+      "anchor": {
+        "blob": "82ca3c5b0f3fce52a609e1ecb0feb9fce2f15242",
+        "content": "sha256:5b70b5a5db8de6bb9dcffc263138492ac628dc22980e472492064e4ea7787f37",
+        "locator": {
+          "kind": "symbol",
+          "name": "HostSeatBackend._retire_seat"
+        }
+      },
+      "id": "RLZ-PDPGCT",
+      "invariant": "INV-ZKDE8P",
+      "origin": {
+        "handoffEntry": "261210-GCP-L1 / L1-R1-F04+F05",
+        "leaf": "261210-GCP-L1"
+      },
+      "rationale": "Archives the live seat and deletes its scratch folder together so slices never leak seats or prompt files across independent runs.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`HostSeatBackend` enforces `HostPort`-only access, idle `prompt=None` launch, verified `serverExclusion`, per-slice seat/scratch retirement, and host-neutral failure translation.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "82ca3c5b0f3fce52a609e1ecb0feb9fce2f15242",
+            "content": "sha256:5f61480b188d26f1cb826d90a5ecd82d9e73a1c61fc60828f2028f710f2def7c",
+            "locator": {
+              "kind": "symbol",
+              "name": "HostSeatBackend"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "82ca3c5b0f3fce52a609e1ecb0feb9fce2f15242",
+            "content": "sha256:8061beb5c8acfcd94c01711a804efa5cf43a8079f1d5652baaf4397b60c650ef",
+            "locator": {
+              "kind": "symbol",
+              "name": "_launch"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "82ca3c5b0f3fce52a609e1ecb0feb9fce2f15242",
+            "content": "sha256:42b9c62738c8b8d6b2b78cdd37d12d78bd054afc73323882cb8434d730feb251",
+            "locator": {
+              "kind": "symbol",
+              "name": "_require_exclusion_cleared"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "82ca3c5b0f3fce52a609e1ecb0feb9fce2f15242",
+            "content": "sha256:5b70b5a5db8de6bb9dcffc263138492ac628dc22980e472492064e4ea7787f37",
+            "locator": {
+              "kind": "symbol",
+              "name": "_retire_seat"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`_denied_tools` merges host denied rules with `agent_binding.other_product_rule()` deduplicated.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "82ca3c5b0f3fce52a609e1ecb0feb9fce2f15242",
+            "content": "sha256:3ec2b47d080ef1b84ff1077b5a10a3a8cc54629c04d7ed003b7f47ae65c4e285",
+            "locator": {
+              "kind": "symbol",
+              "name": "_denied_tools"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

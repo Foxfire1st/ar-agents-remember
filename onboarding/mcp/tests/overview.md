@@ -303,7 +303,7 @@ In `mcp/tests/evidence-lifecycle.toml`, the Node fixture lockfile artifact is de
 
 - The lane manifest declares `mcp/tests/test_fresh_user_harness.py` in `unit-regression`; the retired citation-index-resilience test is absent. Membership is selection only.
 
-Current declaration checked at `mcp/tests/test-evidence-lanes.toml:4-5` and `mcp/tests/test-evidence-lanes.toml:205` (`test_fresh_user_harness.py`); the retired test is absent from the parsed lane.
+Current declaration checked at `mcp/tests/test-evidence-lanes.toml:4-5` and `mcp/tests/test-evidence-lanes.toml:208` (`test_fresh_user_harness.py`); the retired test is absent from the parsed lane.
 
 - The lifecycle catalog declares `scripts/e2e_harness/fresh_user_fixture.py`, `scripts/e2e_harness/fresh_user_scenario.py` and `scripts/e2e_harness/run_fresh_user.py` as permanent `shared-support` artifacts with exact-source consumer lists and their respective `node:` replacement contracts; registration alone is not acceptance.
 
@@ -392,6 +392,8 @@ The lane manifest declares `test_review_side_build.py` in `unit-regression` and 
 `test_review_prewarm.py` is likewise selected once in `unit-regression` and is registered as an exact consumer on the same five lifecycle support/fixture rows. Its assertions cover the landing request naming and the helper's non-raising contract, the build-to-hit path with no base build span on the next open, the `present`, `budget`, `no-servable-build` and `no-next-leaf` skips, a failed build that leaves the next open building, one structured outcome line, and the child's own identity refusal with its measured elapsed time. The no-answer case drives a fake clock and every short wait uses `HANG_GUARD_SECONDS`, so the module compares no real elapsed time with a bound. These are declared assertions over fixture repositories and fake or real children; they certify no live host run.
 
 The instruction-renewal subprocess in AnswerAndTextTests uses sys.executable.
+
+`test_curation_pipeline_settings.py` and `test_curation_pipeline_backends.py` are registered in ascending order in `unit-regression` (`mcp/tests/test-evidence-lanes.toml`) and listed as exact consumers on the user-settings guard and portable Node-lockfile rows of `mcp/tests/evidence-lifecycle.toml`. Together they provide hermetic unit coverage of user-layer-only `orchestration.curatorPipeline` parsing/refusal, `HostSeatBackend` (real `PaseoHost().build_launch` exclusion checks for curated Claude seats, ordinary task-server-less Claude launches, and Codex refusal; Turn-1 `send_message` + `read_turn` tracking; permission/failure/uncertain-launch retirement; scratch-root confinement), `OpenAICompatBackend`, `extract_json`, `compute_verbatim_synth_cap`, and `factory.build_backend`.
 
 ## Retained Evidence Context
 
@@ -1270,40 +1272,68 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 - `test_global_state_isolation.py` runs every loaded reset row, the seat's handed-over children (with exact non-blocking child waits) and the serving way included. [1926]
 
 
+
 - mcp/tests/test_family_row_writer_gate_alignment.py exercises BUG-R57@v1 writer-gate family-row alignment (empty-family examined admission and departed-member base-revision fallback) and is registered in unit-regression and the lifecycle catalog's four consumer rows. [1901]
+
+
 
 
 - The current lifecycle catalog declares test_knowledge_leaf_read.py as an exact consumer of _user_settings_guard.py, anchor_fixture_models.py, fixtures/repository_profiles/node/package-lock.json, knowledge_index_test_support.py, and knowledge_rows_test_support.py. [1902]
 
 
+
+
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. The lane catalog selects each module in exactly one of its seven lane identities. These source declarations establish no execution or passing result. [1903]
+
+
 
 
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. The lane catalog selects each module in exactly one of its seven lane identities. These source declarations establish no execution or passing result. [1904]
 
 
+
+
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. The lane catalog selects each module in exactly one of its seven lane identities. These source declarations establish no execution or passing result. [1905]
+
+
 
 
 - The evidence registry has twelve exact-consumer rows that name mcp/tests/test_terminal_blocker_reasons.py. [1906]
 
 
+
+
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. The lane catalog selects each module in exactly one of its seven lane identities. These source declarations establish no execution or passing result. [1907]
+
+
 
 
 - The current lifecycle catalog declares test_landing_report.py as an exact consumer of _user_settings_guard.py, curator_coherence_test_support.py, fixtures/repository_profiles/node/package-lock.json, and landing_report_test_support.py. [1909]
 
 
+
+
 - The after-discovery test source uses two fresh autoStart=true processes to assert one joint outside-scratch sweep and dashboard-supervision start across the event-loop scheduling and no-list first-call paths. [1910]
+
+
 
 
 - mcp/tests/test_githooks_l29_repairs.py and mcp/tests/test_sync_commit_check.py are selected in unit-regression and declared as exact consumers in the evidence lifecycle catalog. [1911]
 
 
+
+
 - mcp/tests/test_master_end_document_staleness.py exercises BUG-R56@v1 master-end document staleness across real repositories and is registered in unit-regression and the lifecycle catalog's settings-guard and Node-lockfile consumer rows. [1912]
+
+
 
 
 - The current unit-regression lane selects test_knowledge_leaf_read.py and the lifecycle catalog declares it as an exact consumer of _user_settings_guard.py, anchor_fixture_models.py, fixtures/repository_profiles/node/package-lock.json, knowledge_index_test_support.py, and knowledge_rows_test_support.py. [1921]
 
 
+
+
 - mcp/tests/test_provider_limit_suppression.py exercises BUG-R60@v1 window-scoped provider-limit suppression and is registered in unit-regression and the lifecycle catalog's three consumer rows. [1922]
+
+
+- `test_curation_pipeline_backends.py` and `test_curation_pipeline_settings.py` are registered in `unit-regression` and declared as exact consumers in `evidence-lifecycle.toml`. [1930]

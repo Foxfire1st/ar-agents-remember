@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans agentic_settings.py, _agentic_settings_curator.py, and _agentic_settings_core.py, keeping repository layers from steering pipeline endpoints/keys and preventing NaN/Infinity timeouts or kernel->models layer violations."
+  },
+  "applicability": "Parsing and repository-layer validation of orchestration.curatorPipeline and its shared default constants.",
+  "conditions": [
+    "Repository-authored settings layers carrying curatorPipeline are refused by _refuse_repository_role_authority.",
+    "timeoutSeconds requires a finite positive number and required strings reject whitespace-only values.",
+    "DEFAULT_HARNESS_OVERHEAD_TOKENS, DEFAULT_MAX_TOKENS, and DEFAULT_TIMEOUT_SECONDS live once in kernel/_agentic_settings_core.py with zero kernel->models edges."
+  ],
+  "exclusions": [
+    "KNOWN_ROLE_KNOB_FIELDS and default_agentic_settings_seed(), which remain unchanged by orchestration.curatorPipeline."
+  ],
+  "id": "INV-H2CWNN",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "role-reports/reviewer/26121002-0001-4000-8000-261210000001/261210-GCP-L1-round-3-fix-verification-verdict.md"
+      ],
+      "path": "261210-GCP-L1-curation-handoff"
+    },
+    "handoffEntry": "261210-GCP-L1 / L1-R1-F08+F11",
+    "leaf": "261210-GCP-L1",
+    "task": "261210-GCP"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "orchestration.curatorPipeline is parsed user-layer-only in kernel with finite positive bounds, non-blank required strings, single-owned default constants in kernel/_agentic_settings_core.py, zero new kernel->models edges, and unmodified KNOWN_ROLE_KNOB_FIELDS and default_agentic_settings_seed().",
+  "supersedes": [],
+  "title": "orchestration.curatorPipeline is user-layer-only with single defaults",
+  "writer": {
+    "at": "2026-12-10T20:07:18+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261210-GCP-L1",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121003-0001-4000-8000-261210000001",
+    "task": "261210-GCP"
+  }
+}

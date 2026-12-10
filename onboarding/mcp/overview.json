@@ -1763,7 +1763,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1c30aea13e0415dfc2b45df665c9ac64149e1b76",
+            "blob": "ecf049ecd01b75e62ce0456f35ca452c96a455d6",
             "content": "sha256:fee6656df9e4e98d498871d7686652fb88b3fdfdcb3293c02ccadfd3bb122dab",
             "locator": {
               "end": 541,
@@ -2341,7 +2341,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2eee6986c5a34763ce76f5d3ad29faf51e44a6dd",
+            "blob": "64d6c9f6ec1b41c588b12b77329cacaa91830f52",
             "content": "sha256:8d2cdc2c8974142bc9972b5768feccd855dacd33a33b7ed6cc31a21a9fdaf4bd",
             "locator": {
               "kind": "symbol",
@@ -3019,7 +3019,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1c30aea13e0415dfc2b45df665c9ac64149e1b76",
+            "blob": "ecf049ecd01b75e62ce0456f35ca452c96a455d6",
             "content": "sha256:7e8c1e25beb88371fb7b473028da883b9d4842ca7912b0ceb1273d57b1329311",
             "locator": {
               "end": 131,
@@ -3032,7 +3032,7 @@
         },
         {
           "anchor": {
-            "blob": "1c30aea13e0415dfc2b45df665c9ac64149e1b76",
+            "blob": "ecf049ecd01b75e62ce0456f35ca452c96a455d6",
             "content": "sha256:fee6656df9e4e98d498871d7686652fb88b3fdfdcb3293c02ccadfd3bb122dab",
             "locator": {
               "end": 541,
@@ -3045,12 +3045,12 @@
         },
         {
           "anchor": {
-            "blob": "1c30aea13e0415dfc2b45df665c9ac64149e1b76",
+            "blob": "ecf049ecd01b75e62ce0456f35ca452c96a455d6",
             "content": "sha256:18beaa19a70ae19359336fc397f1820656826124e146277ed0f93d6176d3ed02",
             "locator": {
-              "end": 779,
+              "end": 781,
               "kind": "line_range",
-              "start": 697
+              "start": 699
             },
             "path": "mcp/src/agents_remember/cli/paseo_launch.py"
           },
@@ -4238,7 +4238,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fde2a5d097bb95c320142763ec2dcbe618f8c45e",
+            "blob": "8723fb2fab1d0368b370aeaa03d79b95d5eebc99",
             "content": "sha256:3b05264c61e0963c6435de4b2d097372feb06bfc2632913c714f3d21f726fdb9",
             "locator": {
               "end": 28,
@@ -4575,7 +4575,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1c30aea13e0415dfc2b45df665c9ac64149e1b76",
+            "blob": "ecf049ecd01b75e62ce0456f35ca452c96a455d6",
             "content": "sha256:bf0a4d22030f487d0430719370535a0a1d9b7be7ef9010e43c123be3b2f0f1ca",
             "locator": {
               "kind": "symbol",
@@ -4600,7 +4600,7 @@
         },
         {
           "anchor": {
-            "blob": "1c30aea13e0415dfc2b45df665c9ac64149e1b76",
+            "blob": "ecf049ecd01b75e62ce0456f35ca452c96a455d6",
             "content": "sha256:569b3fc95bef4c7460f98479b170814d3432d59ef20e21f97448ec77bccb1cbe",
             "locator": {
               "end": 235,
@@ -5524,12 +5524,12 @@
         },
         {
           "anchor": {
-            "blob": "ea658dc71d32bc3e38d448dc67af8b4c42c14d04",
+            "blob": "e89bb24f32ac28b8241e194ad04dc5ed8dd8ffb3",
             "content": "sha256:194d1b7b154648b320a7be0b7e0f5e63bfed7f43d41e01ee812d9781c1bb81fb",
             "locator": {
-              "end": 377,
+              "end": 382,
               "kind": "line_range",
-              "start": 356
+              "start": 361
             },
             "path": "mcp/src/agents_remember/kernel/agentic_settings.py"
           },
@@ -5793,8 +5793,8 @@
         },
         {
           "anchor": {
-            "blob": "1c30aea13e0415dfc2b45df665c9ac64149e1b76",
-            "content": "sha256:3352bb2342d657b16342bee5b7689a97d648c24fd63fcd9b65f1f42c7c0aefd4",
+            "blob": "ecf049ecd01b75e62ce0456f35ca452c96a455d6",
+            "content": "sha256:a1529d8f1d164b8a26f282e0f599c962cba844313b71367c6558c6a0bbf297c6",
             "locator": {
               "kind": "file"
             },
@@ -6015,7 +6015,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1c30aea13e0415dfc2b45df665c9ac64149e1b76",
+            "blob": "ecf049ecd01b75e62ce0456f35ca452c96a455d6",
             "content": "sha256:bf0a4d22030f487d0430719370535a0a1d9b7be7ef9010e43c123be3b2f0f1ca",
             "locator": {
               "kind": "symbol",
@@ -6027,7 +6027,7 @@
         },
         {
           "anchor": {
-            "blob": "1c30aea13e0415dfc2b45df665c9ac64149e1b76",
+            "blob": "ecf049ecd01b75e62ce0456f35ca452c96a455d6",
             "content": "sha256:341936375ec570d34356178b872880d84b052f58349188f42fc6354aeea3b16e",
             "locator": {
               "kind": "symbol",
@@ -6531,7 +6531,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "1c30aea13e0415dfc2b45df665c9ac64149e1b76",
+            "blob": "ecf049ecd01b75e62ce0456f35ca452c96a455d6",
             "content": "sha256:48948bccd36f8e9187fcfecbf4a6a122bef0bd005a7a59336c66aa4819c16c32",
             "locator": {
               "kind": "symbol",
@@ -6612,6 +6612,35 @@
               "kind": "file"
             },
             "path": "mcp/src/agents_remember/application/knowledge_names.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "450": {
+      "note": "`_parse_curator_pipeline` parses user-layer-only `orchestration.curatorPipeline` profiles with closed field sets, finite positive `timeoutSeconds`, env-var-only `apiKeyEnv`, and verified `defaultProfile` membership.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "fec54d0de31162c360fdcf4e95c653a81832aab0",
+            "content": "sha256:37a542051054cc772afbd2e7670eacd9522841373cd23e283e775356f0e73cdf",
+            "locator": {
+              "kind": "symbol",
+              "name": "_parse_curator_pipeline"
+            },
+            "path": "mcp/src/agents_remember/kernel/_agentic_settings_curator.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "fec54d0de31162c360fdcf4e95c653a81832aab0",
+            "content": "sha256:74b2e219b5799f79ec7794fbfd6baac123b06f85ed6efe4929664b0533471790",
+            "locator": {
+              "kind": "symbol",
+              "name": "_optional_positive_number"
+            },
+            "path": "mcp/src/agents_remember/kernel/_agentic_settings_curator.py"
           },
           "kind": "code"
         }

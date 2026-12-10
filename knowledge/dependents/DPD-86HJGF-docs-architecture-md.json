@@ -7,6 +7,21 @@
     "task": "261112-BUG-L85",
     "uncommitted": true
   },
+  "deferrals": [
+    {
+      "condition": {
+        "file": "docs/architecture.md",
+        "note": "Update docs/architecture.md lines 164-165 (include Consolidator among enclosure-creating leaf roles) and line 284 (reflect ROLE_TOOL_ALLOWLISTS granting knowledge_write to curator, consolidator, and manager), then confirm DPD-86HJGF."
+      },
+      "createdAt": "2026-12-10T19:33:07.343792Z",
+      "createdByLeaf": "261210-GCP-L1",
+      "fileBlob": "34b1dd3b89e7a83f2a6f2ae94b01f77bc3348fb7",
+      "id": "DFR-1T3CF3",
+      "owner": "261210-GCP-L1",
+      "passage": "docs/architecture.md lines 164-165 (enclosure-creating leaf roles omit Consolidator) and line 284 ('Only the Curator writes memory' contradicts ROLE_TOOL_ALLOWLISTS granting knowledge_write to consolidator and manager).",
+      "reason": "Pre-base contradictions identified during 261210-GCP-L1 Memory Review Round 1 (L1-M1-F01 / OM-6); 261210-GCP-L1 non-goals exclude public doc edits, so DPD-86HJGF cannot be confirmed unedited and is deferred until docs/architecture.md is updated."
+    }
+  ],
   "document": "docs/architecture.md",
   "id": "DPD-86HJGF",
   "origin": {
@@ -17,7 +32,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 41,
+  "revision": 42,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -386,14 +401,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-05T23:29:21+01:00",
+    "at": "2026-12-10T20:33:04+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L85",
+    "leaf": "261210-GCP-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "d9e4c823-5f0a-4a21-9b6c-120522170001",
-    "task": "261112-BUG"
+    "seat": "26121003-0001-4000-8000-261210000001",
+    "task": "261210-GCP"
   }
 }

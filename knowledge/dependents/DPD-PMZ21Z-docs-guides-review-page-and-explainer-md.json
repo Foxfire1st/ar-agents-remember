@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "c27ebe074b794ab3899515045c38faa7ff5e3931",
-    "commit": "95bc4d0b3fba51b0896a45520f86e286228fc3df",
+    "codeTree": "b0a9c5e709f72301b7bd2b72367514a94f1703b6",
+    "commit": "d3cbc73984dd7c1f0f887a17757877d652de64b8",
     "role": "curator",
-    "statement": "Confirmed docs/guides/review-page-and-explainer.md at candidate tree c27ebe074b79: the frozen_history_violation byte-equality short-circuit in history.py preserves identical behavior.",
-    "task": "261204-CUR-L1",
+    "statement": "Verified docs/guides/review-page-and-explainer.md at candidate tree b0a9c5e7: L1 changes in mcp/src/agents_remember/kernel/_agentic_settings_core.py, mcp/src/agents_remember/kernel/agentic_settings.py (httpx runtime promotion, user-layer-only orchestration.curatorPipeline, curated-seat serverExclusion gating, CurationBackendError, two new unit-regression tests, and refreshed certification lock digests) alter no documented claim on this page.",
+    "task": "261210-GCP-L1",
     "uncommitted": true
   },
   "document": "docs/guides/review-page-and-explainer.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 30,
+  "revision": 31,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -261,12 +261,12 @@
       "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
     },
     {
-      "blob": "ea658dc71d32bc3e38d448dc67af8b4c42c14d04",
+      "blob": "e89bb24f32ac28b8241e194ad04dc5ed8dd8ffb3",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/agentic_settings.py"
     },
     {
-      "blob": "5bb31ecafb0c8f7416b18b423f5c9981faf7d2ac",
+      "blob": "6ba6c37faa5d2a7804380148c4cf5a3d851febc2",
       "kind": "file",
       "path": "mcp/src/agents_remember/kernel/_agentic_settings_core.py"
     },
@@ -350,14 +350,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-04T14:38:07+01:00",
+    "at": "2026-12-10T20:07:18+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261204-CUR-L1",
+    "leaf": "261210-GCP-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "12041356-0003-4000-8000-261204000003",
-    "task": "261204-CUR"
+    "seat": "26121003-0001-4000-8000-261210000001",
+    "task": "261210-GCP"
   }
 }

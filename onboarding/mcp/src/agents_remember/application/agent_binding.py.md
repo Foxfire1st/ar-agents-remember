@@ -4,15 +4,15 @@
 
 - The binding validates minted UUIDs and each role class's task references, and emits seven binding variables.
 - A role that names a master accepts two reference shapes: the sprint with that master when a sprint commands it, and the master alone when it stands on its own. An investigator may name none, a sprint, a standalone master, or a sprint and master; a sprint-bound role such as the orchestrator keeps its one shape.
-- This file owns the per-launch host exclusion record and provider-option construction. On Paseo 0.17.4, a launch carrying the task server supplies the exact `mcp__agents-remember` disallowed-tools rule for Claude alone, merged with existing host deny rules; Codex, Hermes/ACP, Pi and unknown providers receive no verified exclusion. No user or folder configuration is rewritten.
+- This file owns the per-launch host exclusion record and provider-option construction. On Paseo 0.17.4, `launch_server_exclusion(provider, *, servers=(TOOL_SERVER_NAME,), denied_rules=())` supplies the exact `mcp__agents-remember` (`CLAUDE_OTHER_SERVER_RULE`) disallowed-tools rule and `serverExclusion` record for Claude when either `servers` is non-empty or `CLAUDE_OTHER_SERVER_RULE` is already listed in `denied_rules` (used by curated tool-less seats, while ordinary task-server-less Claude launches keep no exclusion record); Codex, Hermes/ACP, Pi and unknown providers receive no verified exclusion. `other_product_rule()` returns `CLAUDE_OTHER_SERVER_RULE` so callers do not name a harness directly. No user or folder configuration is rewritten.
 - Unknown harnesses have no verified exclusion; no user/folder configuration rewrite is authorized.
 - The `launch_server_exclusion` docstring names the only routes along which pinned Paseo 0.17.4 narrows a non-Claude harness's tools: `codex/options.js` and `codex-app-server-agent.js` for a server the same create request names, and `acp-agent.js` and `pi/agent.js`, where a session receives the request's servers and nothing else. Keeping the other server out of Codex, ACP or Pi needs an upstream host capability.
 
 ### Source and authority bounds
 
-- Source comparison: `mcp/src/agents_remember/application/agent_binding.py:40-114`.
-- Source comparison: `mcp/src/agents_remember/application/agent_binding.py:123-181`.
-- Source comparison: `mcp/src/agents_remember/application/agent_binding.py:187-268`.
+- Source comparison: `mcp/src/agents_remember/application/agent_binding.py:40-143`.
+- Source comparison: `mcp/src/agents_remember/application/agent_binding.py:145-201`.
+- Source comparison: `mcp/src/agents_remember/application/agent_binding.py:204-307`.
 
 ## Historical original card — preserved, not the current operative account
 
@@ -54,3 +54,5 @@ The earlier system-specialist spelling is normalized to Investigator on reads wh
 ## Refreshed current evidence
 
 </details>
+
+- `launch_server_exclusion` emits the Claude `serverExclusion` record when `servers` is non-empty or `CLAUDE_OTHER_SERVER_RULE` is in `denied_rules`, and `other_product_rule` exposes that rule without naming the harness. [7]

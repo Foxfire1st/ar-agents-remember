@@ -1,0 +1,239 @@
+{
+  "path": "mcp/tests/test_curation_pipeline_backends.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "7f782e917630cdb10d58398cad15f42c2b036ef8",
+        "content": "sha256:9337b58132e55dd041342cab9a9d01ba011e761a037388dfaab0e68e33ab0a19",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestHostSeat.test_a_permission_a_failed_turn_and_a_dead_seat_fail_closed"
+        }
+      },
+      "facet": "Proves fail-closed handling for permission state (with tool_calls_detected=True and finish_reason='permission_refused'), failed outcome, and unavailable-turn classification via read_seat for archived, unreachable, and error seats.",
+      "id": "PRF-0N5WN4",
+      "invariant": "INV-H744ZT",
+      "origin": {
+        "handoffEntry": "261210-GCP-L1 / L1-R1-F02+F03+F10",
+        "leaf": "261210-GCP-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7f782e917630cdb10d58398cad15f42c2b036ef8",
+        "content": "sha256:0efa8d36c0935941e7e19745bd2bbf39bdeb992f1b68428b9bc17db8b4eb1f0c",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestTokenGate.test_the_cap_follows_the_window_and_only_a_host_seat_pays_harness_overhead"
+        }
+      },
+      "facet": "Proves OpenAICompatBackend pays zero harness overhead, small windows clamp to available room, and HostSeatBackend deducts harness overhead.",
+      "id": "PRF-2M63KW",
+      "invariant": "INV-BP59VR",
+      "origin": {
+        "handoffEntry": "261210-GCP-L1 / L1-R1-F06+F07+F09",
+        "leaf": "261210-GCP-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7f782e917630cdb10d58398cad15f42c2b036ef8",
+        "content": "sha256:36c2475caec95b7c384761bae265c5d28067b8030a6be2c69c2028b94b01064e",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestHostSeat.test_a_distinct_slice_gets_a_fresh_seat_and_a_fresh_scratch_folder"
+        }
+      },
+      "facet": "Proves distinct slice_key retires the prior seat and removes its scratch folder before launching a new seat in a fresh folder.",
+      "id": "PRF-39MZ5G",
+      "invariant": "INV-ZKDE8P",
+      "origin": {
+        "handoffEntry": "261210-GCP-L1 / L1-R1-F04+F05",
+        "leaf": "261210-GCP-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7f782e917630cdb10d58398cad15f42c2b036ef8",
+        "content": "sha256:b1dc29ee58f1fc9fca04c40a9b9d8d7e97124a73064e155a53b939c534152c8d",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestHostSeat.test_a_reply_is_parsed_and_the_seat_is_archived_on_close"
+        }
+      },
+      "facet": "Proves scratch folder is empty, removed on close, and refused with CurationBackendError when inside a forbidden worktree root.",
+      "id": "PRF-63WN9X",
+      "invariant": "INV-ZKDE8P",
+      "origin": {
+        "handoffEntry": "261210-GCP-L1 / L1-R1-F04+F05",
+        "leaf": "261210-GCP-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7f782e917630cdb10d58398cad15f42c2b036ef8",
+        "content": "sha256:c3b97dcda184fc61d110539aef0db47e64a5fa5cdb046c192883343f4b8b260d",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestJsonExtract.test_strict_json_is_never_rewritten_and_think_inside_a_string_survives"
+        }
+      },
+      "facet": "Proves valid JSON containing <think>...</think> inside a string parses strictly with preparse_used=False and unmodified content.",
+      "id": "PRF-7QE1QF",
+      "invariant": "INV-BP59VR",
+      "origin": {
+        "handoffEntry": "261210-GCP-L1 / L1-R1-F06+F07+F09",
+        "leaf": "261210-GCP-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7f782e917630cdb10d58398cad15f42c2b036ef8",
+        "content": "sha256:ba4f0baa7ceecca9a488d84f23d76c2ca01d179dd6a8140e1ccf9c758497f540",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestOpenAICompat.test_the_key_is_never_printed_and_a_missing_one_fails_loud"
+        }
+      },
+      "facet": "Proves API key straddling char 400 is redacted before truncation, InvalidURL and 302 return structured LLMCallResult errors, and unset apiKeyEnv raises CurationBackendError.",
+      "id": "PRF-CRVBTQ",
+      "invariant": "INV-BP59VR",
+      "origin": {
+        "handoffEntry": "261210-GCP-L1 / L1-R1-F06+F07+F09",
+        "leaf": "261210-GCP-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7f782e917630cdb10d58398cad15f42c2b036ef8",
+        "content": "sha256:ecb2f4b757e1db0075b3b6044139bd324bc9ac21316235440b6a05b32700b6e1",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestHostSeat.test_the_launch_carries_the_real_exclusion_record_and_a_codex_seat_is_refused"
+        }
+      },
+      "facet": "Real PaseoHost.build_launch emits serverExclusion and disallowedTools for curated Claude seats, omits both for ordinary task-server-less Claude launches with host_denied_tools=('Bash',), and refuses Codex seats before run_launch.",
+      "id": "PRF-R2159D",
+      "invariant": "INV-JD22A4",
+      "origin": {
+        "handoffEntry": "261210-GCP-L1 / L1-R1-F01",
+        "leaf": "261210-GCP-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7f782e917630cdb10d58398cad15f42c2b036ef8",
+        "content": "sha256:fcc227415023ed5073472c136d6555ffbd96e49c15b35a3af1fa5f84eb2129f0",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestHostSeat.test_the_first_prompt_is_a_sent_turn_and_every_turn_reads_its_own_id"
+        }
+      },
+      "facet": "Proves prompt=None seat creation, Turn-1 delivery through send_message, bounded wait_ms slice, and running turn_id propagation into the follow-up read_turn query.",
+      "id": "PRF-RG2KJ7",
+      "invariant": "INV-H744ZT",
+      "origin": {
+        "handoffEntry": "261210-GCP-L1 / L1-R1-F02+F03+F10",
+        "leaf": "261210-GCP-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7f782e917630cdb10d58398cad15f42c2b036ef8",
+        "content": "sha256:c4d1adcec81cdf899f76dfaad8381e7054c4f121bc85cf77b1e5f5e9dfa7188a",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestHostSeat.test_an_exhausted_json_repair_retires_the_seat"
+        }
+      },
+      "facet": "Proves exhausted JSON repair archives the seat immediately before backend.close().",
+      "id": "PRF-T8FBS8",
+      "invariant": "INV-ZKDE8P",
+      "origin": {
+        "handoffEntry": "261210-GCP-L1 / L1-R1-F04+F05",
+        "leaf": "261210-GCP-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "7f782e917630cdb10d58398cad15f42c2b036ef8",
+        "content": "sha256:5e4ccdb3ab3c6d3b504735e4463f0c40e196f0b454aa8a29fd99a499634d9b57",
+        "locator": {
+          "kind": "symbol",
+          "name": "TestHostSeat.test_a_host_failure_and_an_uncertain_launch_archive_the_minted_id"
+        }
+      },
+      "facet": "Proves minted and lost agent IDs are archived on turn HostCallFailure, launch HostCallFailure, no-answer launch, refused launch with lost_agent_id, and KeyboardInterrupt.",
+      "id": "PRF-TR7V86",
+      "invariant": "INV-ZKDE8P",
+      "origin": {
+        "handoffEntry": "261210-GCP-L1 / L1-R1-F04+F05",
+        "leaf": "261210-GCP-L1"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Hermetic backend tests cover JSON extraction, token gating, OpenAI-compatible HTTP plugin, real `PaseoHost.build_launch` exclusion and fail-closed seat lifecycle, and factory construction.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "7f782e917630cdb10d58398cad15f42c2b036ef8",
+            "content": "sha256:fdabcf2a0a158574f6b9b3daa0fcaab69f986705072a70dcb84736215470e975",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestJsonExtract"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "7f782e917630cdb10d58398cad15f42c2b036ef8",
+            "content": "sha256:ca2919c1131275ce78d240e72aedd7042dae3976974499d747b2e1b7cc4476e3",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestTokenGate"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "7f782e917630cdb10d58398cad15f42c2b036ef8",
+            "content": "sha256:307e58d8bdff556d4f3a515a519e2e22860c0933b91846b2bee7404506646daa",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestOpenAICompat"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "7f782e917630cdb10d58398cad15f42c2b036ef8",
+            "content": "sha256:c58c14e9832eda45e0b3fee89b696608ae5301da2b96ae2333789eb6c70638bf",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestHostSeat"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "7f782e917630cdb10d58398cad15f42c2b036ef8",
+            "content": "sha256:052fce79832df9f2e764a1623ac7e777b2ff615622563edaaa808c819f2cacc1",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestFactory"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

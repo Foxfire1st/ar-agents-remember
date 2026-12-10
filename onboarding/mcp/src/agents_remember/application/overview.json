@@ -7213,8 +7213,8 @@
       "targets": [
         {
           "anchor": {
-            "blob": "9b7ddb0eb7faaeab33c88812d585d8c4afe8a317",
-            "content": "sha256:e5c762d5346dce2a32bc38a6c0254ed91cb8f4b8c57c4ae0eb54bfa8997ea41c",
+            "blob": "2ba0f15e4869ac3ee02671e1de42b8f24cba6f81",
+            "content": "sha256:968cbc352c9d5a532578b78a6c58b37ab205ec73e717982c07c852476e6b44c5",
             "locator": {
               "kind": "symbol",
               "name": "launch_server_exclusion"
@@ -9037,6 +9037,100 @@
         }
       ]
     },
+    "545": {
+      "note": "`HostSeatBackend` enforces `HostPort`-only access, verified `serverExclusion`, idle `prompt=None` launch, bounded `read_turn` slices via `await_turn`, resolved forbidden-root scratch confinement, and fail-closed seat/scratch retirement.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "82ca3c5b0f3fce52a609e1ecb0feb9fce2f15242",
+            "content": "sha256:5f61480b188d26f1cb826d90a5ecd82d9e73a1c61fc60828f2028f710f2def7c",
+            "locator": {
+              "kind": "symbol",
+              "name": "HostSeatBackend"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/backends/host_seat.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f45efc1d73e2ae2bbf7e8233a85d8728f34937d8",
+            "content": "sha256:ece8c5d605cebc41d3fb9a7af88615ed1bcd7c36d886c054d1cd09d3e5e27114",
+            "locator": {
+              "kind": "symbol",
+              "name": "await_turn"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/backends/host_seat_wait.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "553ad54635595bebf64dc7bfb48532fd0096aa70",
+            "content": "sha256:8618773243f06bd0dfcaa2133df93444fb421698233995860c87caf35b11533a",
+            "locator": {
+              "kind": "symbol",
+              "name": "create_scratch_root"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/backends/host_seat_scratch.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "546": {
+      "note": "`OpenAICompatBackend`, `extract_json`, `compute_verbatim_synth_cap`, and `build_backend` implement the local-AI HTTP plugin, strict-first JSON extraction, context-aware token cap, and profile-to-backend factory.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "add7fcba836bb900ea9e12555eaf697dd512b9b5",
+            "content": "sha256:b5eb4715e03224629e70f7cb7dce223947f736af3bc22fc2e7f3d3a9b3d55b44",
+            "locator": {
+              "kind": "symbol",
+              "name": "OpenAICompatBackend"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/backends/openai_compat.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "1c22b362535be10daf16f71395065a0f890c5b35",
+            "content": "sha256:be3f3a380831117c8f72d01987b43f2099f4cbec79c2f9e57b1211afcf538903",
+            "locator": {
+              "kind": "symbol",
+              "name": "extract_json"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/backends/json_extract.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "e58d594032db6d73746b0b1e1f8c64c500e26a2d",
+            "content": "sha256:191b41449f2ea6d5e2459bfd5308518d6bbbdcb9e02ad4a7abbb48915c8c6c14",
+            "locator": {
+              "kind": "symbol",
+              "name": "compute_verbatim_synth_cap"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/backends/token_gate.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "25cc3cc9d710fc58c2e0176c127c1978159d591f",
+            "content": "sha256:c6c31a930e07198a4214febfd83f75eb4535a555d38e51a84b95d09b0ff75199",
+            "locator": {
+              "kind": "symbol",
+              "name": "build_backend"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/backends/factory.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
     "55": {
       "note": "**The comparison's reader over its own two open snapshots, and the adapter's verbatim carry.**",
       "targets": [
@@ -9308,7 +9402,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "2eee6986c5a34763ce76f5d3ad29faf51e44a6dd",
+            "blob": "64d6c9f6ec1b41c588b12b77329cacaa91830f52",
             "content": "sha256:8d2cdc2c8974142bc9972b5768feccd855dacd33a33b7ed6cc31a21a9fdaf4bd",
             "locator": {
               "kind": "symbol",
@@ -9320,7 +9414,7 @@
         },
         {
           "anchor": {
-            "blob": "2eee6986c5a34763ce76f5d3ad29faf51e44a6dd",
+            "blob": "64d6c9f6ec1b41c588b12b77329cacaa91830f52",
             "content": "sha256:6f59dd1ce2de981f4831d18db96083f8b33665595c83a8a5042db183f0a47d72",
             "locator": {
               "kind": "symbol",

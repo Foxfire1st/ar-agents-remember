@@ -5060,6 +5060,84 @@
         }
       ]
     },
+    "351": {
+      "note": "`models/curation_pipeline/` defines closed `BackendKind`/`StopReason` vocabularies, profile configs importing single-owned kernel defaults, `LLMCallRequest`/`LLMCallResult`, and run telemetry records.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d461c44c655270825f7be7fcfcf0edd0c29c553b",
+            "content": "sha256:e99749bfef9e1d552bdf44fa0456e121239fbd15c96397e979a84ac455120918",
+            "locator": {
+              "kind": "symbol",
+              "name": "HostSeatProfileConfig"
+            },
+            "path": "mcp/src/agents_remember/models/curation_pipeline/profiles.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "d461c44c655270825f7be7fcfcf0edd0c29c553b",
+            "content": "sha256:c29b25f56e2a2fe13c5ebc0ee44ddb4c510ce79b9ed894aa3cca73ab4d692b33",
+            "locator": {
+              "kind": "symbol",
+              "name": "OpenAICompatProfileConfig"
+            },
+            "path": "mcp/src/agents_remember/models/curation_pipeline/profiles.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "59f93941295b6353406dd72121851898503dca56",
+            "content": "sha256:0da184e44b3d626508d3389ee31541c7af4434ad0ef6edc9f88f1fe5036d5c87",
+            "locator": {
+              "kind": "symbol",
+              "name": "LLMCallRequest"
+            },
+            "path": "mcp/src/agents_remember/models/curation_pipeline/calls.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "59f93941295b6353406dd72121851898503dca56",
+            "content": "sha256:3f95c8e01186d351478dcaa9296ebb850e28f2f505b899e466875942f9cf00bd",
+            "locator": {
+              "kind": "symbol",
+              "name": "LLMCallResult"
+            },
+            "path": "mcp/src/agents_remember/models/curation_pipeline/calls.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "21fe7a6ba608819dccc4ef58db8cb4ab6f955b9b",
+            "content": "sha256:2d4aee0862624e9b7654839a51684b914e5ba9a1811e648a59a1289e2329a593",
+            "locator": {
+              "kind": "symbol",
+              "name": "PipelineRunSummary"
+            },
+            "path": "mcp/src/agents_remember/models/curation_pipeline/records.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "a5795c8c87df92ce83d9d974c11e5466d0af766f",
+            "content": "sha256:51c922122a907662df21e64183a71e06990ac8fb10d0a94768c243aac9c10dd8",
+            "locator": {
+              "end": 26,
+              "kind": "line_range",
+              "start": 12
+            },
+            "path": "mcp/src/agents_remember/models/curation_pipeline/kinds.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
     "36": {
       "note": "The sync response's worklist summary.  Anchor: \"class WorktreeSyncResponse(WorktreeCommandResponse):\"; \"MIK-R08 rule 8: a completed sync recomputes the leaf's worklist\"",
       "targets": [

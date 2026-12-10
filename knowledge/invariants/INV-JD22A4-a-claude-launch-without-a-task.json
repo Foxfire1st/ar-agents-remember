@@ -1,0 +1,46 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test"
+    ],
+    "justification": "Spans agent_binding.py, paseo_launch.py, and host_seat.py, preventing curated tool-less seats from inheriting ambient AR tools and preventing ordinary task-server-less Claude launches from losing them."
+  },
+  "applicability": "Every Claude launch built through build_launch_call and every curated seat launch through HostSeatBackend.",
+  "conditions": [
+    "launch_server_exclusion emits the Claude serverExclusion record when provider == 'claude' and either servers is non-empty or CLAUDE_OTHER_SERVER_RULE is in denied_rules.",
+    "HostSeatBackend._require_exclusion_cleared refuses launch before run_launch unless serverExclusion is accepted by keeps_tool_copy_out."
+  ],
+  "exclusions": [
+    "Ordinary task-server-less Claude role launches whose denied_rules omit CLAUDE_OTHER_SERVER_RULE.",
+    "Non-Claude providers, for which launch_server_exclusion emits no serverExclusion and HostSeatBackend refuses launch."
+  ],
+  "id": "INV-JD22A4",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "role-reports/reviewer/26121002-0001-4000-8000-261210000001/261210-GCP-L1-round-3-fix-verification-verdict.md"
+      ],
+      "path": "261210-GCP-L1-curation-handoff"
+    },
+    "handoffEntry": "261210-GCP-L1 / L1-R1-F01",
+    "leaf": "261210-GCP-L1",
+    "task": "261210-GCP"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "A Claude launch without a task server receives a serverExclusion record and disallowedTools options only when its denied rules include CLAUDE_OTHER_SERVER_RULE, and HostSeatBackend refuses any launch whose serverExclusion does not keep the product tool copy out.",
+  "supersedes": [],
+  "title": "Curated Claude seats require serverExclusion; ordinary launches keep none",
+  "writer": {
+    "at": "2026-12-10T20:07:18+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261210-GCP-L1",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "26121003-0001-4000-8000-261210000001",
+    "task": "261210-GCP"
+  }
+}

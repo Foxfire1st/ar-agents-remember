@@ -1,0 +1,115 @@
+{
+  "path": "mcp/tests/test_curation_pipeline_settings.py",
+  "proves": [
+    {
+      "anchor": {
+        "blob": "d5fe69e83c37d98677152c1f0798bfc8c2f831a7",
+        "content": "sha256:ed5e849eeb15e4ee1cf4b66dcb0291161935675b963b2048e4438af6c5c7be2b",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_model_profiles_read_the_one_statement_of_the_defaults"
+        }
+      },
+      "facet": "Proves HostSeatProfileConfig and OpenAICompatProfileConfig inherit DEFAULT_HARNESS_OVERHEAD_TOKENS and DEFAULT_MAX_TOKENS from kernel/_agentic_settings_core.py.",
+      "id": "PRF-5J45QJ",
+      "invariant": "INV-H2CWNN",
+      "origin": {
+        "handoffEntry": "261210-GCP-L1 / L1-R1-F08+F11",
+        "leaf": "261210-GCP-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "d5fe69e83c37d98677152c1f0798bfc8c2f831a7",
+        "content": "sha256:cd8adccf98783f245331217478750765be01cc8094569772edd36ae192e91442",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_profile_refusal_names_its_cause"
+        }
+      },
+      "facet": "Proves refusal of unknown kind, unknown profile key, non-object extraBody, inline apiKeyEnv, NaN/Infinity timeoutSeconds, and blank required strings.",
+      "id": "PRF-95FGH2",
+      "invariant": "INV-H2CWNN",
+      "origin": {
+        "handoffEntry": "261210-GCP-L1 / L1-R1-F08+F11",
+        "leaf": "261210-GCP-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "d5fe69e83c37d98677152c1f0798bfc8c2f831a7",
+        "content": "sha256:1259c9d4828af9c4f103c8e9d71b6dcb7fd4c766e9f8f954d8da5d12e9db03eb",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_a_repository_authored_block_is_refused"
+        }
+      },
+      "facet": "Proves a repository-authored orchestration.curatorPipeline block is refused with AgenticSettingsError naming user-layer only.",
+      "id": "PRF-A71WAP",
+      "invariant": "INV-H2CWNN",
+      "origin": {
+        "handoffEntry": "261210-GCP-L1 / L1-R1-F08+F11",
+        "leaf": "261210-GCP-L1"
+      }
+    },
+    {
+      "anchor": {
+        "blob": "d5fe69e83c37d98677152c1f0798bfc8c2f831a7",
+        "content": "sha256:6728cf22f85449c50e953cc1519fc934522ff21594b460d87693bbe9dcca4579",
+        "locator": {
+          "kind": "symbol",
+          "name": "test_the_role_knobs_and_the_seed_stay_untouched"
+        }
+      },
+      "facet": "Proves KNOWN_ROLE_KNOB_FIELDS and default_agentic_settings_seed() remain unchanged while curatorPipeline is registered in KNOWN_ORCHESTRATION_FIELDS.",
+      "id": "PRF-TNKPFP",
+      "invariant": "INV-H2CWNN",
+      "origin": {
+        "handoffEntry": "261210-GCP-L1 / L1-R1-F08+F11",
+        "leaf": "261210-GCP-L1"
+      }
+    }
+  ],
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Hermetic tests verify user-layer-only parsing, repository refusal, NaN/Infinity and blank-string refusals, untouched role knobs/seed, and shared defaults.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d5fe69e83c37d98677152c1f0798bfc8c2f831a7",
+            "content": "sha256:1259c9d4828af9c4f103c8e9d71b6dcb7fd4c766e9f8f954d8da5d12e9db03eb",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_repository_authored_block_is_refused"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "d5fe69e83c37d98677152c1f0798bfc8c2f831a7",
+            "content": "sha256:cd8adccf98783f245331217478750765be01cc8094569772edd36ae192e91442",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_a_profile_refusal_names_its_cause"
+            }
+          },
+          "kind": "test"
+        },
+        {
+          "anchor": {
+            "blob": "d5fe69e83c37d98677152c1f0798bfc8c2f831a7",
+            "content": "sha256:6728cf22f85449c50e953cc1519fc934522ff21594b460d87693bbe9dcca4579",
+            "locator": {
+              "kind": "symbol",
+              "name": "test_the_role_knobs_and_the_seed_stay_untouched"
+            }
+          },
+          "kind": "test"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

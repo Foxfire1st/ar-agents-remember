@@ -67,7 +67,9 @@ repository-authority refusal skip them, and `unused_keys` reports them. Other un
 canonical role.
 
 - Origin attachment skips removed role rows in flat and per-level tables [12]
+
 - The repository-authority refusal skips removed role rows [13]
+
 
 
 Current _parse_harnesses returns built-in IDs plus settings-added IDs together with each harness's `extraArgs` entries, and validates the entry and key shape while parsing each harness's `extraArgs` records, which the loader stores as `harness_extra_args`; a role's own `extraArgs` is checked against its named harness and its capability before it is kept, so the return is the IDs, the entries and those records, not the IDs alone. Command/argv/effort vehicle fields are accepted-unused; no _HarnessEntry, _merged_harness or effort-session-template consumer is constructed here.
@@ -103,7 +105,9 @@ load_agentic_settings still resolves the single guarded user file plus optional 
 
 _step_up_row_origins records the alternative envelope and each authored field/feature with exact file/key/provider/model/rank. A changed alternative provider does not inherit the base model binding. _with_role_origins installs the envelope’s exact source/key into RoleStepUp for both flat and altitude rows.
 
-_refuse_repository_role_authority now rejects any stepUp key in flat or altitude repository role rows, alongside mode/notes and permission-bearing features. Optional alternatives are user-owned; a repository cannot silently author their permission or model-switch policy.
+_refuse_repository_role_authority now rejects any stepUp key in flat or altitude repository role rows, alongside mode/notes, permission-bearing features, and any `orchestration.curatorPipeline` block (user-layer only, so repositories cannot direct pipeline endpoints, API-key env vars, or harness subscriptions). Optional alternatives and curated-pipeline profiles are user-owned; a repository cannot silently author their policy.
+
+`_parse_orchestration` delegates `raw.get("curatorPipeline")` to `_parse_curator_pipeline` in `kernel._agentic_settings_curator`, and `__all__` re-exports `CuratorProfileSettings` and `KernelCuratorPipelineSettings`.
 
 Current settings retain shape-only dynamic catalog launch choices, active/unused vocabulary reporting, global-only gateDelegation, known-family null refusal, independent speed-feature/tier validation and canonical role alias handling. Legacy harness execution fields, role launchArgs/sessionCommands/promptKeywords and expectation/supervisor/notifier families are accepted-unused, not a second runner or active sweep configuration.
 
@@ -117,7 +121,9 @@ Absent input retains the typed defaults: all-human gate policy, maxRounds=5, rev
 - Exact envelope source/key survives typed projection. [3]
 - Field origins bind provider/model and authored alternative path. [4]
 
+
 - Repository alternatives are refused, including altitude rows; rows keyed by a removed role name are skipped. [5]
+
 
 - Test source names user-only refusal and repository file. [6]
 
@@ -127,14 +133,18 @@ Absent input retains the typed defaults: all-human gate policy, maxRounds=5, rev
 
 
 
+
 - Typed settings retain their independent defaults. [9]
+
 
 
 
 - Only effective IDs and accepted-unused execution keys remain. [10]
 
 
+
 - Merged parsing assembles settings and checks spawn IDs, not executable registry completeness. [11]
+
 
 
 ### Docs References

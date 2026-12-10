@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "acc5f98311c4f60d3f7a116c0d5455b6b56a8d6a",
-    "commit": "1c534bfcaa02b3e347d05f03e1ad98219196cef2",
+    "codeTree": "b0a9c5e709f72301b7bd2b72367514a94f1703b6",
+    "commit": "d3cbc73984dd7c1f0f887a17757877d652de64b8",
     "role": "curator",
-    "statement": "Audited docs/install/codex.md at 3.2.0 candidate tree acc5f983 and re-pointed its three Paseo server fixture links from paseo-0-16 to paseo-0-17: toCodexMcpConfig still omits per-server timeout on stdio and HTTP/SSE transports, and install steps, startup allowlist, modes, and CODEX_HOME guidance remain accurate.",
-    "task": "261125-DEP-L32",
+    "statement": "Verified docs/install/codex.md at candidate tree b0a9c5e7: L1 changes in mcp/src/agents_remember/application/agent_binding.py, mcp/src/agents_remember/cli/paseo_launch.py (httpx runtime promotion, user-layer-only orchestration.curatorPipeline, curated-seat serverExclusion gating, CurationBackendError, two new unit-regression tests, and refreshed certification lock digests) alter no documented claim on this page.",
+    "task": "261210-GCP-L1",
     "uncommitted": true
   },
   "document": "docs/install/codex.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 16,
+  "revision": 17,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -26,7 +26,7 @@
       "path": "mcp/src/agents_remember/cli/paseo_catalog.py"
     },
     {
-      "blob": "1c30aea13e0415dfc2b45df665c9ac64149e1b76",
+      "blob": "ecf049ecd01b75e62ce0456f35ca452c96a455d6",
       "kind": "file",
       "path": "mcp/src/agents_remember/cli/paseo_launch.py"
     },
@@ -46,7 +46,7 @@
       "path": "mcp/src/agents_remember/serving/paseo/paseo_daemon.py"
     },
     {
-      "blob": "9b7ddb0eb7faaeab33c88812d585d8c4afe8a317",
+      "blob": "2ba0f15e4869ac3ee02671e1de42b8f24cba6f81",
       "kind": "file",
       "path": "mcp/src/agents_remember/application/agent_binding.py"
     },
@@ -160,14 +160,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-01T17:36:58+01:00",
+    "at": "2026-12-10T20:07:18+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261125-DEP-L32",
+    "leaf": "261210-GCP-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "9a8b7c6d-1234-4e5f-8a9b-120117110004",
-    "task": "261125-DEP"
+    "seat": "26121003-0001-4000-8000-261210000001",
+    "task": "261210-GCP"
   }
 }

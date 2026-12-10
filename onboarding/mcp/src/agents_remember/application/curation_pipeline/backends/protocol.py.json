@@ -1,0 +1,23 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/backends/protocol.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`CurationModelBackend` defines `complete_json`, `verbatim_synth_cap`, `close`, and context-manager methods.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e0ef2b11c02ecbfc0d36372c96e0b8ffbd97d011",
+            "content": "sha256:b226777ffd1f3bcd13024be71272fa8bbf32a5138e3dd26e5abea0591eedfbd4",
+            "locator": {
+              "kind": "symbol",
+              "name": "CurationModelBackend"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

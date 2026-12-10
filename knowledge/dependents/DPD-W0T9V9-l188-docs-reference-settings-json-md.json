@@ -20,6 +20,19 @@
       "owner": "261112-KNO",
       "passage": "docs/reference/settings-json.md line 933 (Language Configuration custom table) and lines 947-955 (Bend2 example)",
       "reason": "BUG-R80@v1 + Architect M1514 (anchored in 261112-BUG-L80 Decision Log) edited only docs/reference/settings-json.md lines 573-576 (generic ACP auto_accept vs Hermes mode full-access) and left the deferred custom language table passage (line 933, lines 947-955) untouched, so DFR-VST56S is re-deferred onto candidate blob 85c0e1fd350e39d42a8f8adfd2933de838c14432 without lifting (owner 261112-KNO and condition unchanged)."
+    },
+    {
+      "condition": {
+        "file": "docs/reference/settings-json.md",
+        "note": "Document user-layer-only orchestration.curatorPipeline (defaultProfile and host_seat / openai_compatible profiles) in L3 public docs update."
+      },
+      "createdAt": "2026-12-10T19:07:22.676768Z",
+      "createdByLeaf": "261210-GCP-L1",
+      "fileBlob": "85c0e1fd350e39d42a8f8adfd2933de838c14432",
+      "id": "DFR-Z4KX3V",
+      "owner": "261210-GCP-L1",
+      "passage": "docs/reference/settings-json.md ## User settings file (lines 399-432): table of orchestration.* families omits user-layer-only orchestration.curatorPipeline added in 261210-GCP-L1.",
+      "reason": "261210-GCP-L1 non-goals explicitly assign public documentation updates (including orchestration.curatorPipeline) to L3; deferring the docs/reference/settings-json.md update until L3 edits the page."
     }
   ],
   "document": "docs/reference/settings-json.md",
@@ -32,7 +45,7 @@
     "leaf": "260928-MIK-L188",
     "task": "260928-MIK"
   },
-  "revision": 26,
+  "revision": 27,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -255,14 +268,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-02T23:45:01+01:00",
+    "at": "2026-12-10T20:07:18+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L80",
+    "leaf": "261210-GCP-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "b7f2c918-3e64-4d52-a190-120222270001",
-    "task": "261112-BUG"
+    "seat": "26121003-0001-4000-8000-261210000001",
+    "task": "261210-GCP"
   }
 }

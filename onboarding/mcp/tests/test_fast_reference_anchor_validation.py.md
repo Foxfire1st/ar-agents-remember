@@ -29,4 +29,5 @@ Registered in the `unit-regression` lane of `mcp/tests/test-evidence-lanes.toml`
 - `observations_of` bounds `git_blob_id`, `blob_lines`, `extents.definitions`, and `repository_language_set_scope` to one call per unique file across scaling anchor counts while still refusing same-blob wrong-content anchors and clearing `_definitions_in_call`. [3]
 - `observations_of` caches per-path `SourceFileUnavailableError` (`not-indexed`) and absent (`stale:path-absent`) reads once and skips `extents.definitions` on unsupported-grammar symbol anchors. [4]
 - Repeated `check_references` and `fix_references` calls stay independent across file mutations while reusing definitions within one call and preserving default vs explicit `lines`/`bound` parity in `located` and `refreshed_anchor`. [5]
+
 - Registered in the `unit-regression` lane of `test-evidence-lanes.toml` and in the `evidence-lifecycle.toml` consumer catalog. [6]

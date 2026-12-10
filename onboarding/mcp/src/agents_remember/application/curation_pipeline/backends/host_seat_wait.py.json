@@ -1,0 +1,75 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/backends/host_seat_wait.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "f45efc1d73e2ae2bbf7e8233a85d8728f34937d8",
+        "content": "sha256:ece8c5d605cebc41d3fb9a7af88615ed1bcd7c36d886c054d1cd09d3e5e27114",
+        "locator": {
+          "kind": "symbol",
+          "name": "await_turn"
+        }
+      },
+      "id": "RLZ-G1C54R",
+      "invariant": "INV-H744ZT",
+      "origin": {
+        "handoffEntry": "261210-GCP-L1 / L1-R1-F02+F03+F10",
+        "leaf": "261210-GCP-L1"
+      },
+      "rationale": "Waits on every sent turn in WAIT_SLICE_SECONDS=40 slices clamped to remaining deadline, propagates read.turn_id while running, fails closed on permission/truncation/failed/cancelled outcomes, and classifies unavailable seats from read_seat.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`await_turn` follows every sent turn in bounded 40-second `read_turn` slices, propagates `turn_id`, and fails closed on permission, failure, truncation, and unavailable-seat states.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f45efc1d73e2ae2bbf7e8233a85d8728f34937d8",
+            "content": "sha256:ece8c5d605cebc41d3fb9a7af88615ed1bcd7c36d886c054d1cd09d3e5e27114",
+            "locator": {
+              "kind": "symbol",
+              "name": "await_turn"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f45efc1d73e2ae2bbf7e8233a85d8728f34937d8",
+            "content": "sha256:a2985ed680a958a7357e681aa736ec59cccd9ba1d400b0d5b5a6ea62695e7e2d",
+            "locator": {
+              "kind": "symbol",
+              "name": "_ended"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f45efc1d73e2ae2bbf7e8233a85d8728f34937d8",
+            "content": "sha256:cda98dcf3953644197e73e964960a7ee095466c93d0a9f3083a3113187f6ac9b",
+            "locator": {
+              "kind": "symbol",
+              "name": "_unavailable"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f45efc1d73e2ae2bbf7e8233a85d8728f34937d8",
+            "content": "sha256:14f601f32f84d397c1aa1d2d6fedbcbee7df8fca1813cd34661b70c56a5607aa",
+            "locator": {
+              "kind": "symbol",
+              "name": "_failure_code"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

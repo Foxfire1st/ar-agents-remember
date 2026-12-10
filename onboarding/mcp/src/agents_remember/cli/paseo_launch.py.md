@@ -9,7 +9,7 @@ The native task-server environment carries the host AR_PLAYWRIGHT value when pre
 - Saved calls carry serverExclusion alongside agent/workspace.
 - A held `RoleLaunch` retains all resolved creation choices but omits `agent.prompt`; its compiled opening handover remains in the receipt for the first addressed work. An ordinary launch keeps `agent.prompt` in the saved call; for eager providers with a task tool server, `run_launch_call` creates the seat prompt-free first, confirms its bound server, and then sends the prompt with `skipToolServerWait=True`. This is product-held state, not a rewrite of the host’s idle state.
 - `LaunchExecutionPolicy` (`mode` `"create"` or `"open-held"`, plus optional `on_retry_agent` callback) configures `run_launch_call` after `before_create` and `role_launch_progress.starting()`: it delegates agent creation and held-seat opening to `role_launch_confirmation.execute_confirmed_launch`, and `LaunchOutcome` carries optional `binding_confirmation` and `effective_launch_call` fields when binding confirmation or a single retry ran.
-- agent_create_input removes only agents-remember from an eligible supplied MCP map and forwards the provider options already saved in the agent definition. The internal serverExclusion record is not a host payload key. build_launch_call writes the supported Claude providerOptions.disallowedTools rule beside the host's existing deny rules.
+- agent_create_input removes only agents-remember from an eligible supplied MCP map and forwards the provider options already saved in the agent definition. The internal serverExclusion record is not a host payload key. build_launch_call forwards `denied_rules=launch.host_denied_tools` into `launch_server_exclusion` and writes the supported Claude providerOptions.disallowedTools rule beside the host's existing deny rules.
 - serviceTier is projected into featureValues.service_tier.
 - Saved native Antigravity Retry uses a bridge-only existing-agent marker. The bridge can reconcile the exact recorded agent. A known absence returns the ACP-directed refusal before creation. The marker does not go to Paseo.
 
@@ -25,11 +25,7 @@ The receipt's `toolServer` record (`applied_to_agent`) names in `plannedServing`
 
 ### Source and authority bounds
 
-- The repeatable call binds the selected provider, session choices, workspace and configured tool-server identity. [10]
-
 - The recovery note keeps its complete absolute locator and digest within the 600-character bound measured with the locator's home-folder prefix counted as one character. [11]
-
-- The launch record keeps server-exclusion metadata. The outbound agent payload applies it and marks saved native Antigravity calls existing-only. [12]
 
 Source inspection supplies no new test, native-host, whole-build, landing or memory acceptance. Retained internal services and historical fixtures do not re-advertise deleted MCP tools. Numbered references retain historical custody and may include disclosed inherited stale targets; currentness or proof truth is not inferred from them.
 
@@ -69,7 +65,6 @@ is archived and refused when the response returns. Ordinary launches without a m
 
 - Frozen implementation of tool_server_definition supporting the stated file behavior. [1]
 
-- The launch call preserves the selected provider, session choices, seat binding and first-message state for creation. [2]
 - The runtime opens the saved workspace, checks the leaf closing boundary, submits the saved agent call and classifies the reply. [3]
 - Checks interpreter, isolated forwarder invocation with the seat id, source path variable, selected settings and single canonical server definition. [6]
 
@@ -91,7 +86,9 @@ The launch outcome carries `workspace_preparation` (`created`, `found` or `opene
 
 
 
+
 - `LaunchOutcome` carries `binding_confirmation` and `effective_launch_call`, `LaunchExecutionPolicy` configures `create` vs `open-held` confirmation, and `run_launch_call` delegates post-`before_create` execution to `role_launch_confirmation.execute_confirmed_launch`. [13]
+
 
 - The definition runs this build's forwarder isolated with the seat id and the settings file, and keeps the source path variable, carried variables and binding in its environment. [14]
 - A receipt's applied tool server names the plan that `planned_serving` reads from the applied command, with `UNKNOWN_COMMAND_REASON` beside `unknown`, beside the command and environment; a provider without a tool server gets `applied: false` and no plan. [15]
@@ -100,7 +97,11 @@ The launch outcome carries `workspace_preparation` (`created`, `found` or `opene
 - The seat server's socket is named from the socket folder, the seat, the settings file and the loaded build identity. [17]
 - A launch's tool-server definition starts one server for two threads of the seat, which answers as `seat server` with the launch's binding. [18]
 
+
 - The launch call preserves the selected provider, session choices, seat binding and first-message state for creation. [2]
+
 - The runtime opens the saved workspace, checks the leaf closing boundary, submits the saved agent call and classifies the reply. [3]
+
 - The repeatable call binds the selected provider, session choices, workspace and configured tool-server identity. [10]
+
 - The launch record keeps server-exclusion metadata. The outbound agent payload applies it and marks saved native Antigravity calls existing-only. [12]

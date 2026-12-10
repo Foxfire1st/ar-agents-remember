@@ -1,0 +1,53 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/backends/token_gate.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "e58d594032db6d73746b0b1e1f8c64c500e26a2d",
+        "content": "sha256:191b41449f2ea6d5e2459bfd5308518d6bbbdcb9e02ad4a7abbb48915c8c6c14",
+        "locator": {
+          "kind": "symbol",
+          "name": "compute_verbatim_synth_cap"
+        }
+      },
+      "id": "RLZ-8445HS",
+      "invariant": "INV-BP59VR",
+      "origin": {
+        "handoffEntry": "261210-GCP-L1 / L1-R1-F06+F07+F09",
+        "leaf": "261210-GCP-L1"
+      },
+      "rationale": "Defaults overhead_tokens to 0 so direct HTTP servers pay no harness overhead and clamps known windows smaller than the floor to available room.",
+      "role": "primary-authority"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`count_tokens` uses vendored `o200k_base` with a deterministic 4-char/token fallback, and `compute_verbatim_synth_cap` defaults overhead to 0 while bounding small known windows to available room.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e58d594032db6d73746b0b1e1f8c64c500e26a2d",
+            "content": "sha256:bd8e1367af79aa22c082cc3da85e9b6fb164eef4262a70ece919cf3774a662bd",
+            "locator": {
+              "kind": "symbol",
+              "name": "count_tokens"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "e58d594032db6d73746b0b1e1f8c64c500e26a2d",
+            "content": "sha256:191b41449f2ea6d5e2459bfd5308518d6bbbdcb9e02ad4a7abbb48915c8c6c14",
+            "locator": {
+              "kind": "symbol",
+              "name": "compute_verbatim_synth_cap"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

@@ -825,12 +825,12 @@
       "targets": [
         {
           "anchor": {
-            "blob": "fde2a5d097bb95c320142763ec2dcbe618f8c45e",
+            "blob": "8723fb2fab1d0368b370aeaa03d79b95d5eebc99",
             "content": "sha256:edb6bff1ed526ba161ebb0fa0a59c2187d3227224b9d99a2482ceeb369f708f9",
             "locator": {
-              "end": 35,
+              "end": 40,
               "kind": "line_range",
-              "start": 35
+              "start": 40
             },
             "path": "mcp/pyproject.toml"
           },

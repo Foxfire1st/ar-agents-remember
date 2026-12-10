@@ -245,6 +245,15 @@ The `memory_quality` application package shares its bounded run registry between
 
 The frame store accepts WebM and MP4 through the usual asset admission and publication path. It records their media types in the verified manifest.
 
+## Curated-pipeline model backends
+
+`application/curation_pipeline/backends/` provides the rank-21 stateless model-backend seam (`CurationModelBackend` in `protocol.py`) and its two implementations built by `factory.build_backend`:
+
+- `host_seat.py` (`HostSeatBackend`), `host_seat_wait.py` (`await_turn`, `WAIT_SLICE_SECONDS = 40`), and `host_seat_scratch.py` (`create_scratch_root`, `write_prompt_file`, `remove_scratch`): reach cloud subscriptions exclusively through `HostPort` (catching host-neutral `HOST_FAILURES`), launch seats idle (`prompt=None`, `tool_server=None`) in a resolved empty scratch folder outside forbidden workspace/coordination/transcript/repository/memory roots, refuse launches lacking a verified `serverExclusion` record (`_require_exclusion_cleared`), run every turn including Turn 1 via `send_message` + bounded `read_turn` slices (failing closed on `permission`, truncation, `failed`/`cancelled`, or unavailable-seat reads), hand off prompts exceeding `max_message_chars` via a single scratch file, default to a fresh seat per `slice_key` with retry-only reuse, and retire/archive seats and remove scratch folders on close, failures, uncertain launches, `BaseException`, and exhausted JSON retries.
+- `openai_compat.py` (`OpenAICompatBackend`): single local-AI HTTP plugin using `httpx.Client`, 2-tier prompt prefix layout (`shared_prefix` + `user_prompt`) and cache-token reading (`prompt_tokens_details.cached_tokens` / `timings.cache_n`), single `extra_body` pass-through where call core keys win, API-key redaction before 400-char response truncation, bounded transient retries (`429`/`5xx`/timeout), and structured `LLMCallResult` errors for `httpx.InvalidURL` and non-2xx responses.
+- `json_extract.py` (`extract_json`) runs strict `json.loads` unmodified before logged benign pre-parses (`strip_think_block`, `strip_markdown_fence`, `strip_surrounding_prose`, `strip_trailing_comma`) and emits exact line/column/±80-char `JSONDecodeError` diagnostics.
+- `token_gate.py` (`count_tokens`, `compute_verbatim_synth_cap`) uses vendored `tiktoken` (`o200k_base`) with a deterministic 4-char/token fallback and computes context-aware verbatim synthesis caps (`VERBATIM_SYNTH_FLOOR = 64_000`, `VERBATIM_SYNTH_CEILING = 160_000`), applying harness overhead only when passed by `HostSeatBackend` and bounding small windows to available room.
+
 ## Evidence
 
 - The one state function.
@@ -671,7 +680,9 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/application/review
 - **Retained historical source account — superseded by the current route account:** The port it satisfies. [261]
 
 
+
 - **Retained historical source account — superseded by the current route account:** Exclusion records do not establish bridge-host suppression. [457]
+
 - **Retained historical source account — superseded by the current route account:** Write admission now records repository-bootstrap only; the database enclosure adapter retired. [458]
 - **Retained historical source account — superseded by the current route account:** Legacy onboarding returns a named legacy knowledge block; converted references use sidecars. [488]
 - **Retained historical source account — superseded by the current route account:** Legacy onboarding returns a named legacy knowledge block; converted references use sidecars. [488]
@@ -937,3 +948,6 @@ Retired at the fifth freeze d59c3493: mcp/src/agents_remember/application/review
 - The symmetric linkage. [369]
 - **The pane that reads the partition instead of recomputing it, with every count scoped or reasoned.** [420]
 - **Historical source-bound reference account, not an operative override:** The one observation both the review's inventory and the comparison's expansion read, with the two Git questions it asks. [432]
+
+- `HostSeatBackend` enforces `HostPort`-only access, verified `serverExclusion`, idle `prompt=None` launch, bounded `read_turn` slices via `await_turn`, resolved forbidden-root scratch confinement, and fail-closed seat/scratch retirement. [545]
+- `OpenAICompatBackend`, `extract_json`, `compute_verbatim_synth_cap`, and `build_backend` implement the local-AI HTTP plugin, strict-first JSON extraction, context-aware token cap, and profile-to-backend factory. [546]

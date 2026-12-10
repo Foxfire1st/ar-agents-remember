@@ -1,0 +1,23 @@
+{
+  "path": "mcp/src/agents_remember/models/curation_pipeline/__init__.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Package facade re-exports all curated-pipeline wire/config/telemetry types and shared defaults in `__all__`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "147cce8d9deefdf1a29a0ccd907d9281c46b8bd8",
+            "content": "sha256:c04029c2b19adeae50d336ca5df8ba245674e5bb7966b2e20b50ba5d768991b9",
+            "locator": {
+              "kind": "symbol",
+              "name": "__all__"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

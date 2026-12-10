@@ -7,6 +7,21 @@
     "task": "261112-BUG-L85",
     "uncommitted": true
   },
+  "deferrals": [
+    {
+      "condition": {
+        "file": "docs/host.md",
+        "note": "Update docs/host.md lines 19-21 (cold provisioning runs on viewing Bootstrap options, not on pressing Start) and line 258 (paseoRuntime.providers auto-populates hermes when on PATH per fresh_host.py:27-60), then confirm DPD-K2QMWQ."
+      },
+      "createdAt": "2026-12-10T19:33:07.392396Z",
+      "createdByLeaf": "261210-GCP-L1",
+      "fileBlob": "92d66d103c5ea915238eb0f36c91fbcb9fa792a2",
+      "id": "DFR-EXHDF3",
+      "owner": "261210-GCP-L1",
+      "passage": "docs/host.md lines 19-21 (describes cold provisioning on pressing Start rather than viewing Bootstrap options per role_launch_cold.py:1-54) and line 258 (claims paseoRuntime.providers initializes to {} contradicting fresh_host.py:27-60 auto-populating hermes when on PATH).",
+      "reason": "Pre-base contradictions identified during 261210-GCP-L1 Memory Review Round 1 (L1-M1-F01 / OM-6); 261210-GCP-L1 non-goals exclude public doc edits, so DPD-K2QMWQ cannot be confirmed unedited and is deferred until docs/host.md is updated."
+    }
+  ],
   "document": "docs/host.md",
   "id": "DPD-K2QMWQ",
   "origin": {
@@ -17,7 +32,7 @@
     "leaf": "260928-MIK-L97",
     "task": "260928-MIK"
   },
-  "revision": 35,
+  "revision": 36,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -617,14 +632,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-05T23:29:21+01:00",
+    "at": "2026-12-10T20:33:04+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261112-BUG-L85",
+    "leaf": "261210-GCP-L1",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "d9e4c823-5f0a-4a21-9b6c-120522170001",
-    "task": "261112-BUG"
+    "seat": "26121003-0001-4000-8000-261210000001",
+    "task": "261210-GCP"
   }
 }

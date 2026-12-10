@@ -1,0 +1,45 @@
+{
+  "path": "mcp/src/agents_remember/models/curation_pipeline/profiles.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`HostSeatProfileConfig` and `OpenAICompatProfileConfig` separate backend-specific fields and import single-owned defaults from `kernel._agentic_settings_core`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d461c44c655270825f7be7fcfcf0edd0c29c553b",
+            "content": "sha256:e99749bfef9e1d552bdf44fa0456e121239fbd15c96397e979a84ac455120918",
+            "locator": {
+              "kind": "symbol",
+              "name": "HostSeatProfileConfig"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "d461c44c655270825f7be7fcfcf0edd0c29c553b",
+            "content": "sha256:c29b25f56e2a2fe13c5ebc0ee44ddb4c510ce79b9ed894aa3cca73ab4d692b33",
+            "locator": {
+              "kind": "symbol",
+              "name": "OpenAICompatProfileConfig"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "d461c44c655270825f7be7fcfcf0edd0c29c553b",
+            "content": "sha256:93adefe0de41a77419fe0f420281a3ab81d63ac54d3f999db1549b8389b9af6a",
+            "locator": {
+              "kind": "symbol",
+              "name": "CuratorPipelineSettings"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}
