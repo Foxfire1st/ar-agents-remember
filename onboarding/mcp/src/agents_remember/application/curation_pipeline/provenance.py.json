@@ -1,0 +1,39 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/provenance.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`ProvenanceLedger.verify_handoff_coverage` enforces logged call IDs and prompt digests for every non-deterministic handoff row.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ea007e7d7ab790403a5db59c20926737fa4443f3",
+            "content": "sha256:f4462a4ec4c929f9df2efb17255b33381b320485e898db2577f39954bc5a343b",
+            "locator": {
+              "kind": "symbol",
+              "name": "ProvenanceLedger"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`detect_unauthorized_disposition_flips` catches direct, whitespace-padded, and multi-round remove-then-reupsert disposition flips against tracked baselines.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ea007e7d7ab790403a5db59c20926737fa4443f3",
+            "content": "sha256:d47b6068045aab1c3829470f765eb3bca8871e91f34c1df6471a13a707dc8f6c",
+            "locator": {
+              "kind": "symbol",
+              "name": "detect_unauthorized_disposition_flips"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

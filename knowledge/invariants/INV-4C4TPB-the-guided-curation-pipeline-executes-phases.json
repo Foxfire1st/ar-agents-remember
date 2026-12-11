@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "family_guarantee"
+    ],
+    "justification": "Spans InProcessARBridge and run_curation_pipeline, is proven by real-contract integration and orchestrator tests, and anchors the guided-curation core family."
+  },
+  "applicability": "Every guided curation run invoked through run_curation_pipeline and InProcessARBridge in application/curation_pipeline/.",
+  "conditions": [
+    "InProcessARBridge delegates curation_bundle, citation_fix, route_index_refresh, knowledge_write, memory_quality_check, and curator_coherence (with exact lowercase caller.role='curator') directly in-process.",
+    "run_curation_pipeline removes stale handoff.json on run start and flushes llm_calls.jsonl and run_provenance.json (with toolStats.bridge) in a finally block even on HarnessAbort or unexpected exceptions.",
+    "All pipeline outputs are written strictly beneath caller-supplied absolute paths."
+  ],
+  "exclusions": [
+    "Runs with skip_phase4_5=True, which stop cleanly after Phase 3 before knowledge_write and Phase 5 gates while still flushing receipts."
+  ],
+  "id": "INV-4C4TPB",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_curation_pipeline_core.py::RealBridgeIntegrationTests::test_real_bridge_and_pipeline_run_against_a_real_contract + OrchestratorOutputTests (78 passed, 25 subtests passed on clean-copy tree 1d00ac57d621da7585aaeba427ab338f6a7408b8)"
+      ],
+      "path": "curator-handoff-l2.json"
+    },
+    "handoffEntry": "261210-GCP-L2/in-process-bridge-and-orchestrator",
+    "leaf": "261210-GCP-L2",
+    "task": "261210-GCP"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "The guided curation pipeline executes Phases 0-5 exclusively in-process through canonical AR application routes and writes only caller-supplied outputs, flushing receipts even on aborts or unexpected errors.",
+  "supersedes": [],
+  "title": "Guided curation runs Phases 0-5 in-process and always flushes receipts",
+  "writer": {
+    "at": "2026-12-11T00:45:24+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261210-GCP-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "03e51ac9-8a08-40f6-a1a5-a3fb5643e556",
+    "task": "261210-GCP"
+  }
+}

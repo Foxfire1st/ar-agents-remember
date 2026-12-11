@@ -1,0 +1,42 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/orchestrator.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "ae3aad26a634501c48bbb300e9ea6c1fb27b3896",
+        "content": "sha256:cc6dcd7397622016bec08ad0ae2e57005dcaa7207883d9ecf793bff748289e25",
+        "locator": {
+          "kind": "symbol",
+          "name": "run_curation_pipeline"
+        }
+      },
+      "id": "RLZ-HGVRGH",
+      "invariant": "INV-4C4TPB",
+      "origin": {
+        "handoffEntry": "261210-GCP-L2/in-process-bridge-and-orchestrator",
+        "leaf": "261210-GCP-L2"
+      },
+      "rationale": "run_curation_pipeline orders Phases 0-5, removes stale handoff.json on run start, flushes llm_calls.jsonl and run_provenance.json with bridge toolStats in a finally block, and passes cfg.llm.max_tokens to PipelineModelClient.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`run_curation_pipeline` removes stale `handoff.json`, executes Phases 0–5, and flushes `llm_calls.jsonl`, `run_provenance.json`, and `toolStats.bridge` in `finally`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "ae3aad26a634501c48bbb300e9ea6c1fb27b3896",
+            "content": "sha256:cc6dcd7397622016bec08ad0ae2e57005dcaa7207883d9ecf793bff748289e25",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_curation_pipeline"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

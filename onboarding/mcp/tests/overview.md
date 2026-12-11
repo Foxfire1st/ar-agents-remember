@@ -133,7 +133,7 @@ Registration intent is one lane entry for a new test module plus canonical consu
 
 ### Shared support, settings and candidate observations
 
-The live-host evidence lane is the one place where the suite runs a real Paseo host. `paseo_live_host.py` builds a disposable world: the build's pinned host (Paseo 0.16.2) with the packaged plugin, installed and started through the product's `paseo provision` and `paseo stop` on a free port, an allowlisted environment and a Claude login copied in only for the run. `live_host_role_stub.py` is the seat's stand-in `role_message` server. `test_paseo_live_host_evidence.py` (lane `provider-conformance`, marker `integration`, run only with `--live-paseo-host`) proves the plugin's refetch read of a hand-off turn, turn-scoped rows and the bridge cancel on that host. `test_paseo_live_host_world.py` (lane `unit-regression`) checks without a host that the world keeps no runner session, login or key, that an exported opt-in variable neither survives `conftest.py` nor opts the lane in, that an exported harness credential such as `CLAUDE_CODE_OAUTH_TOKEN` does not survive it either, and that a failed stop or a failed removal of the login copy still ends and names every process left in the world.
+The live-host evidence lane is the one place where the suite runs a real Paseo host. `paseo_live_host.py` builds a disposable world: the build's pinned host (Paseo 0.17.4) with the packaged plugin, installed and started through the product's `paseo provision` and `paseo stop` on a free port, an allowlisted environment and a Claude login copied in only for the run. `live_host_role_stub.py` is the seat's stand-in `role_message` server. `test_paseo_live_host_evidence.py` (lane `provider-conformance`, marker `integration`, run only with `--live-paseo-host`) proves the plugin's refetch read of a hand-off turn, turn-scoped rows and the bridge cancel on that host. `test_paseo_live_host_world.py` (lane `unit-regression`) checks without a host that the world keeps no runner session, login or key, that an exported opt-in variable neither survives `conftest.py` nor opts the lane in, that an exported harness credential such as `CLAUDE_CODE_OAUTH_TOKEN` does not survive it either, and that a failed stop or a failed removal of the login copy still ends and names every process left in the world.
 
 `_user_settings_guard.py` is the shared write-path owner. It derives the product candidate path and compares lexical/resolved identity with the account database's home-based real settings path. A match refuses before returning a path, with a temporary `XDG_CONFIG_HOME` remedy. When the database is unavailable, comparison uses the guard's earliest observed/import-time home; it cannot prove a process-start home mutated before import. The guard creates nothing itself. The world and Paseo helpers call it before settings-parent creation or mutation, including Paseo removal; no current structural-seat settings helper calls it. `EntryPointWorld` can already have constructed disposable fixture repositories before that refusal; the guarantee protects settings, not all world effects.
 
@@ -303,7 +303,7 @@ In `mcp/tests/evidence-lifecycle.toml`, the Node fixture lockfile artifact is de
 
 - The lane manifest declares `mcp/tests/test_fresh_user_harness.py` in `unit-regression`; the retired citation-index-resilience test is absent. Membership is selection only.
 
-Current declaration checked at `mcp/tests/test-evidence-lanes.toml:4-5` and `mcp/tests/test-evidence-lanes.toml:208` (`test_fresh_user_harness.py`); the retired test is absent from the parsed lane.
+Current declaration checked at `mcp/tests/test-evidence-lanes.toml:4-5` and `mcp/tests/test-evidence-lanes.toml:209` (`test_fresh_user_harness.py`); the retired test is absent from the parsed lane.
 
 - The lifecycle catalog declares `scripts/e2e_harness/fresh_user_fixture.py`, `scripts/e2e_harness/fresh_user_scenario.py` and `scripts/e2e_harness/run_fresh_user.py` as permanent `shared-support` artifacts with exact-source consumer lists and their respective `node:` replacement contracts; registration alone is not acceptance.
 
@@ -393,7 +393,7 @@ The lane manifest declares `test_review_side_build.py` in `unit-regression` and 
 
 The instruction-renewal subprocess in AnswerAndTextTests uses sys.executable.
 
-`test_curation_pipeline_settings.py` and `test_curation_pipeline_backends.py` are registered in ascending order in `unit-regression` (`mcp/tests/test-evidence-lanes.toml`) and listed as exact consumers on the user-settings guard and portable Node-lockfile rows of `mcp/tests/evidence-lifecycle.toml`. Together they provide hermetic unit coverage of user-layer-only `orchestration.curatorPipeline` parsing/refusal, `HostSeatBackend` (real `PaseoHost().build_launch` exclusion checks for curated Claude seats, ordinary task-server-less Claude launches, and Codex refusal; Turn-1 `send_message` + `read_turn` tracking; permission/failure/uncertain-launch retirement; scratch-root confinement), `OpenAICompatBackend`, `extract_json`, `compute_verbatim_synth_cap`, and `factory.build_backend`.
+`test_curation_pipeline_settings.py`, `test_curation_pipeline_backends.py`, and `test_curation_pipeline_core.py` are registered in ascending order in `unit-regression` (`mcp/tests/test-evidence-lanes.toml`); the settings and backends modules are listed as exact consumers on the user-settings guard and portable Node-lockfile rows of `mcp/tests/evidence-lifecycle.toml`, while `test_curation_pipeline_core.py` is listed on `_user_settings_guard.py`, `curator_coherence_test_support.py`, portable Node `package-lock.json`, and `writer_worklist_test_support.py`. Together they provide hermetic unit and temporary-worktree integration coverage of user-layer-only `orchestration.curatorPipeline` parsing/refusal, `HostSeatBackend` (real `PaseoHost().build_launch` exclusion checks for curated Claude seats, ordinary task-server-less Claude launches, and Codex refusal; Turn-1 `send_message` + `read_turn` tracking; permission/failure/uncertain-launch retirement; scratch-root confinement), `OpenAICompatBackend`, `extract_json`, `compute_verbatim_synth_cap`, `factory.build_backend`, and the AR-native 6-phase guided curation core (`InProcessARBridge`, `card_editor`, `card_slicer`, `assembler*`, `phases/phase0_prep..phase5_repair`, `orchestrator.run_curation_pipeline`).
 
 ## Retained Evidence Context
 
@@ -1199,7 +1199,7 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 - Registered preview preserves startup/Git state while checking call records. [1706]
 - The real paired-enclosure fixture initializes and verifies its empty repository lock before measuring refusal. [1773]
 
-- The three live cases on Paseo 0.16.2. [1924]
+- The three live cases on Paseo 0.17.4. [1924]
 
 
 - The world child proves its reviewed source and leaves the fake-account home empty on refusal; the scanner derives its support population recursively. [1710]
@@ -1278,7 +1278,9 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
 - The current lifecycle catalog declares test_knowledge_leaf_read.py as an exact consumer of _user_settings_guard.py, anchor_fixture_models.py, fixtures/repository_profiles/node/package-lock.json, knowledge_index_test_support.py, and knowledge_rows_test_support.py. [1902]
+
 
 
 
@@ -1288,7 +1290,9 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
 - The lifecycle catalog declares schema ar-test-evidence-lifecycle/v3. The lane catalog selects each module in exactly one of its seven lane identities. These source declarations establish no execution or passing result. [1904]
+
 
 
 
@@ -1298,7 +1302,9 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
 - The evidence registry has twelve exact-consumer rows that name mcp/tests/test_terminal_blocker_reasons.py. [1906]
+
 
 
 
@@ -1308,7 +1314,9 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
 - The current lifecycle catalog declares test_landing_report.py as an exact consumer of _user_settings_guard.py, curator_coherence_test_support.py, fixtures/repository_profiles/node/package-lock.json, and landing_report_test_support.py. [1909]
+
 
 
 
@@ -1318,7 +1326,9 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
 - mcp/tests/test_githooks_l29_repairs.py and mcp/tests/test_sync_commit_check.py are selected in unit-regression and declared as exact consumers in the evidence lifecycle catalog. [1911]
+
 
 
 
@@ -1328,7 +1338,9 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 
 
 
+
 - The current unit-regression lane selects test_knowledge_leaf_read.py and the lifecycle catalog declares it as an exact consumer of _user_settings_guard.py, anchor_fixture_models.py, fixtures/repository_profiles/node/package-lock.json, knowledge_index_test_support.py, and knowledge_rows_test_support.py. [1921]
+
 
 
 
@@ -1336,4 +1348,5 @@ Artifact discovery and exact consumer comparison have bounded source owners. [17
 - mcp/tests/test_provider_limit_suppression.py exercises BUG-R60@v1 window-scoped provider-limit suppression and is registered in unit-regression and the lifecycle catalog's three consumer rows. [1922]
 
 
-- `test_curation_pipeline_backends.py` and `test_curation_pipeline_settings.py` are registered in `unit-regression` and declared as exact consumers in `evidence-lifecycle.toml`. [1930]
+
+- `test_curation_pipeline_backends.py`, `test_curation_pipeline_core.py`, and `test_curation_pipeline_settings.py` are registered in `unit-regression` and declared as exact consumers in `evidence-lifecycle.toml`. [1930]

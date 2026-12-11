@@ -1,0 +1,49 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "family_guarantee"
+    ],
+    "justification": "Spans assembler_repair.py, phases/phase3_dependents.py, phases/phase4_alignments.py, and phases/phase2_map_reduce.py, is proven by hermetic tests, and enforces AR schema fidelity and flip-ban integrity."
+  },
+  "applicability": "Every Phase 2 knowledge judgment, Phase 3 dependent confirmation, Phase 4 handoff commit/alignment, and Phase 5 MQC/coherence repair in application/curation_pipeline/.",
+  "conditions": [
+    "apply_repair_patch_guarded snapshots baseline dispositions and rejects direct, whitespace-padded, or multi-round remove-then-reupsert silent disposition flips while returning requested fresh rejudgments.",
+    "sanitize_dependent_record strips writer-owned fields recursively and emits canonical AR stands_on_patch.remove target descriptors for unresolvable links.",
+    "align_kb_revision_kept_rows delegates kept-revision checks to AR's invariant_revision_violation, strips all clause meaning keys including supersedes, and backfills kept scope fields.",
+    "run_phase2b_map_reduce bounds oversized Phase 2b slices within compute_phase2b_verbatim_synth_cap and aborts fail-closed with SLICE_OVERFLOW if verbatim synthesis still exceeds budget."
+  ],
+  "exclusions": [
+    "Authorized disposition changes produced by a fresh Phase 2b rejudgment call logged via ProvenanceLedger.record_flip.",
+    "Deterministic alignment flips recorded by align_unreanchored_moved_rows (fresh_call_id='deterministic_alignment') and deterministic existing-family route extensions by sync_family_member_routes."
+  ],
+  "id": "INV-0GBWN7",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_curation_pipeline_core.py::RepairPatchTests + GuidedCurationClosureTests + Phase3DependentTests + FamilyRouteSyncTests + GateAndSanitizationTests"
+      ],
+      "path": "curator-handoff-l2.json"
+    },
+    "handoffEntry": "261210-GCP-L2/phase2-3-4-5-schema-and-flip-guards",
+    "leaf": "261210-GCP-L2",
+    "task": "261210-GCP"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Knowledge judgment, dependent confirmation, handoff assembly, and MQC/coherence repair enforce canonical AR effect/cover/stands_on_patch/admission schemas, verbatim quote grounding, multi-round disposition-flip blocking, and fresh rejudgment provenance.",
+  "supersedes": [],
+  "title": "Handoff assembly, dependents, and repair enforce AR schemas and flip bans",
+  "writer": {
+    "at": "2026-12-11T01:08:57+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261210-GCP-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "03e51ac9-8a08-40f6-a1a5-a3fb5643e556",
+    "task": "261210-GCP"
+  }
+}

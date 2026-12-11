@@ -9131,6 +9131,88 @@
         }
       ]
     },
+    "547": {
+      "note": "`InProcessARBridge` and `run_curation_pipeline` execute Phases 0–5 in-process over canonical AR routes, always flushing `llm_calls.jsonl` and `run_provenance.json` in `finally` and writing `handoff.json` when strict handoff validation succeeds (recording `handoffWriteError` otherwise).",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "a9953c19919757f784f84c4b2e40be98e24abfe1",
+            "content": "sha256:987e3a5247de6a09993ab9bcbaf0b14c3172807475278634582729a73cb2f7ed",
+            "locator": {
+              "kind": "symbol",
+              "name": "InProcessARBridge"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/ar_bridge.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "ae3aad26a634501c48bbb300e9ea6c1fb27b3896",
+            "content": "sha256:cc6dcd7397622016bec08ad0ae2e57005dcaa7207883d9ecf793bff748289e25",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_curation_pipeline"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/orchestrator.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "548": {
+      "note": "`card_editor`, `card_slicer`, `assembler_repair`, and `phases/phase1_cards..phase5_repair` delegate parsing/validation to AR's canonical rules and enforce cumulative chunk validation, quote grounding, multi-round flip blocking, canonical `stands_on_patch.remove`, and deterministic MQC sanitization.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "16af40beb158aeafeaa1c36d8c775df355ce7bbe",
+            "content": "sha256:436e885edc22408bedf1e7648229f826a4621e1d2bc71f3999d922be8cc711b5",
+            "locator": {
+              "kind": "symbol",
+              "name": "relocate_overview_r80_7_citations"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/card_editor.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f022493e04707408c0e6a8560bc21cf531da2e13",
+            "content": "sha256:252271f47487d5a3484d95c47eb755d6a3d3b9827134021cb4640fa915c9f6bc",
+            "locator": {
+              "kind": "symbol",
+              "name": "apply_repair_patch_guarded"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/assembler_repair.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "51259867109ce6c0bc2f13c7f49ef36e983d1164",
+            "content": "sha256:53a9c2ab76e1071f1076af30c7d0d57266ffa04765f3f9e70aa645ca5007074d",
+            "locator": {
+              "kind": "symbol",
+              "name": "align_kb_revision_kept_rows"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/phases/phase4_alignments.py"
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "aa380851991a87ff57788de8912a8f66e6cabc83",
+            "content": "sha256:78f859558b0d53cdac48d25c2d2c1e5b17411eed8c06c128f65e2821631adda7",
+            "locator": {
+              "kind": "symbol",
+              "name": "sanitize_mqc_value"
+            },
+            "path": "mcp/src/agents_remember/application/curation_pipeline/phases/phase5_repair.py"
+          },
+          "kind": "code"
+        }
+      ]
+    },
     "55": {
       "note": "**The comparison's reader over its own two open snapshots, and the adapter's verbatim carry.**",
       "targets": [

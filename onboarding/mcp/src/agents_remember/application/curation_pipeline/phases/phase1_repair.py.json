@@ -1,0 +1,45 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/phases/phase1_repair.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`pass2_citation_fix_and_repair`, `relocate_edited_overviews`, and `run_post_phase1_anchor_repair` close Phase 1 citation refusals, overview ordering, and residual judgment anchors.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "f0d48e0259854ac09823476e9ceb68a71dc2fbf7",
+            "content": "sha256:02d12dbd4bb279d53c3f4a64aaa84e1975708835631bb39dec55a769a6373760",
+            "locator": {
+              "kind": "symbol",
+              "name": "pass2_citation_fix_and_repair"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f0d48e0259854ac09823476e9ceb68a71dc2fbf7",
+            "content": "sha256:ced212c417bbdc0fd7c1635281097fc242de7dfc4e30e5ee571079e262af7063",
+            "locator": {
+              "kind": "symbol",
+              "name": "relocate_edited_overviews"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "f0d48e0259854ac09823476e9ceb68a71dc2fbf7",
+            "content": "sha256:ecab1e0788240dd92f4d10391c3b2a7d606c17a6590be6da6cf9aedbf8c06e1c",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_post_phase1_anchor_repair"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

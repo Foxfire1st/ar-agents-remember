@@ -1,0 +1,22 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/phases/__init__.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "Package marker for the six guided-curation phase modules.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "c9c6e81dea80cee63d3466a654b32e2455eb6a93",
+            "content": "sha256:96d119b3fb6b51c3e92c88b94c543ade9981233ddd6cda5616830f8ff04d01a8",
+            "locator": {
+              "kind": "file"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

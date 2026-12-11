@@ -1,0 +1,47 @@
+{
+  "admission": {
+    "criteria": [
+      "spans_locations",
+      "guarded_by_test",
+      "family_guarantee"
+    ],
+    "justification": "Spans card_editor.py, card_slicer.py, and phases/phase1_cards.py, is proven by CardEditorTests and GuidedCurationClosureTests, and prevents card-parser drift."
+  },
+  "applicability": "Every onboarding card edit, focused large-card slice, overview R80.7 citation relocation, and chunked Phase 1 review in application/curation_pipeline/.",
+  "conditions": [
+    "card_editor and card_slicer delegate heading, fence, marker, and table parsing to AR's rules_overviews.scan_overview, PURPOSE_HEADINGS, markers.find_markers, and tables.",
+    "relocate_overview_r80_7_citations deduplicates multi-marker lines and returns original text unchanged unless marker identity and R80.7 checks both pass.",
+    "_review_card_chunks validates each chunk against a cumulative copy of the full card, runs a single local retry plus fail-closed headerless 3-column table wrapping, and validates merged hunks against the full original card."
+  ],
+  "exclusions": [
+    "Mechanical citation anchor updates performed directly by AR's canonical citation_fix route."
+  ],
+  "id": "INV-YAWCR1",
+  "origin": {
+    "handoff": {
+      "evidence": [
+        "mcp/tests/test_curation_pipeline_core.py::CardEditorTests + GuidedCurationClosureTests::test_focused_large_card_view_and_cumulative_chunk_validation"
+      ],
+      "path": "curator-handoff-l2.json"
+    },
+    "handoffEntry": "261210-GCP-L2/card-editor-and-phase1-validation",
+    "leaf": "261210-GCP-L2",
+    "task": "261210-GCP"
+  },
+  "revision": 1,
+  "schema": "ar-invariant/v1",
+  "statement": "Card editing, slicing, and overview citation relocation delegate heading and marker scanning to AR's canonical overview and marker parsers and validate chunked card edits cumulatively against the full card.",
+  "supersedes": [],
+  "title": "Card editing, slicing, and chunk review delegate to AR parsers",
+  "writer": {
+    "at": "2026-12-11T00:45:24+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261210-GCP-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "03e51ac9-8a08-40f6-a1a5-a3fb5643e556",
+    "task": "261210-GCP"
+  }
+}

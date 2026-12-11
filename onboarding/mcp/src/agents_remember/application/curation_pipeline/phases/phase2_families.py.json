@@ -1,0 +1,45 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/phases/phase2_families.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`run_phase2c`, `run_phase2d`, and `run_phase2e` reconcile families, generic worklist items, and strictly residual uncovered/unassigned items.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "d111aa1f7fe93cb4fecb5f1d93c5a3911479c082",
+            "content": "sha256:58ea948533d6af9daae788714ab5a2ffcf939c8c55c2827856b25256bb8a90c7",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_phase2c"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "d111aa1f7fe93cb4fecb5f1d93c5a3911479c082",
+            "content": "sha256:00289274ed688813548dfb912912883791ad03ea7b639c1ef9f1ec72ae9ee1d7",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_phase2d"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "d111aa1f7fe93cb4fecb5f1d93c5a3911479c082",
+            "content": "sha256:b2f4240513b1604571c4355d179b2af32899b04b8f9e59471eacbb17c9b477b8",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_phase2e"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

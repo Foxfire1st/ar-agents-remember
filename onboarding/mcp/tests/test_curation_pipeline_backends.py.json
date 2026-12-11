@@ -3,7 +3,7 @@
   "proves": [
     {
       "anchor": {
-        "blob": "7f782e917630cdb10d58398cad15f42c2b036ef8",
+        "blob": "be010f3ee1c67c5affbc4215096150a6a6269e10",
         "content": "sha256:9337b58132e55dd041342cab9a9d01ba011e761a037388dfaab0e68e33ab0a19",
         "locator": {
           "kind": "symbol",
@@ -20,7 +20,7 @@
     },
     {
       "anchor": {
-        "blob": "7f782e917630cdb10d58398cad15f42c2b036ef8",
+        "blob": "be010f3ee1c67c5affbc4215096150a6a6269e10",
         "content": "sha256:0efa8d36c0935941e7e19745bd2bbf39bdeb992f1b68428b9bc17db8b4eb1f0c",
         "locator": {
           "kind": "symbol",
@@ -37,7 +37,7 @@
     },
     {
       "anchor": {
-        "blob": "7f782e917630cdb10d58398cad15f42c2b036ef8",
+        "blob": "be010f3ee1c67c5affbc4215096150a6a6269e10",
         "content": "sha256:36c2475caec95b7c384761bae265c5d28067b8030a6be2c69c2028b94b01064e",
         "locator": {
           "kind": "symbol",
@@ -54,8 +54,8 @@
     },
     {
       "anchor": {
-        "blob": "7f782e917630cdb10d58398cad15f42c2b036ef8",
-        "content": "sha256:b1dc29ee58f1fc9fca04c40a9b9d8d7e97124a73064e155a53b939c534152c8d",
+        "blob": "be010f3ee1c67c5affbc4215096150a6a6269e10",
+        "content": "sha256:14d0f0a528260acd67470c4a6fcfd6c14eb1054b1a8c66d7bab8eb83c724e786",
         "locator": {
           "kind": "symbol",
           "name": "TestHostSeat.test_a_reply_is_parsed_and_the_seat_is_archived_on_close"
@@ -71,7 +71,7 @@
     },
     {
       "anchor": {
-        "blob": "7f782e917630cdb10d58398cad15f42c2b036ef8",
+        "blob": "be010f3ee1c67c5affbc4215096150a6a6269e10",
         "content": "sha256:c3b97dcda184fc61d110539aef0db47e64a5fa5cdb046c192883343f4b8b260d",
         "locator": {
           "kind": "symbol",
@@ -88,7 +88,7 @@
     },
     {
       "anchor": {
-        "blob": "7f782e917630cdb10d58398cad15f42c2b036ef8",
+        "blob": "be010f3ee1c67c5affbc4215096150a6a6269e10",
         "content": "sha256:ba4f0baa7ceecca9a488d84f23d76c2ca01d179dd6a8140e1ccf9c758497f540",
         "locator": {
           "kind": "symbol",
@@ -105,8 +105,8 @@
     },
     {
       "anchor": {
-        "blob": "7f782e917630cdb10d58398cad15f42c2b036ef8",
-        "content": "sha256:ecb2f4b757e1db0075b3b6044139bd324bc9ac21316235440b6a05b32700b6e1",
+        "blob": "be010f3ee1c67c5affbc4215096150a6a6269e10",
+        "content": "sha256:9c86ce638020e6c1e47907608551472c7459f1eedda930e23596ce8993038d14",
         "locator": {
           "kind": "symbol",
           "name": "TestHostSeat.test_the_launch_carries_the_real_exclusion_record_and_a_codex_seat_is_refused"
@@ -122,8 +122,8 @@
     },
     {
       "anchor": {
-        "blob": "7f782e917630cdb10d58398cad15f42c2b036ef8",
-        "content": "sha256:fcc227415023ed5073472c136d6555ffbd96e49c15b35a3af1fa5f84eb2129f0",
+        "blob": "be010f3ee1c67c5affbc4215096150a6a6269e10",
+        "content": "sha256:b2da6db93c83d090037f01670deef53065e3f2d2770bf2564fae4054c5f658f4",
         "locator": {
           "kind": "symbol",
           "name": "TestHostSeat.test_the_first_prompt_is_a_sent_turn_and_every_turn_reads_its_own_id"
@@ -139,7 +139,7 @@
     },
     {
       "anchor": {
-        "blob": "7f782e917630cdb10d58398cad15f42c2b036ef8",
+        "blob": "be010f3ee1c67c5affbc4215096150a6a6269e10",
         "content": "sha256:c4d1adcec81cdf899f76dfaad8381e7054c4f121bc85cf77b1e5f5e9dfa7188a",
         "locator": {
           "kind": "symbol",
@@ -156,7 +156,7 @@
     },
     {
       "anchor": {
-        "blob": "7f782e917630cdb10d58398cad15f42c2b036ef8",
+        "blob": "be010f3ee1c67c5affbc4215096150a6a6269e10",
         "content": "sha256:5e4ccdb3ab3c6d3b504735e4463f0c40e196f0b454aa8a29fd99a499634d9b57",
         "locator": {
           "kind": "symbol",
@@ -179,7 +179,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "7f782e917630cdb10d58398cad15f42c2b036ef8",
+            "blob": "be010f3ee1c67c5affbc4215096150a6a6269e10",
             "content": "sha256:fdabcf2a0a158574f6b9b3daa0fcaab69f986705072a70dcb84736215470e975",
             "locator": {
               "kind": "symbol",
@@ -190,7 +190,7 @@
         },
         {
           "anchor": {
-            "blob": "7f782e917630cdb10d58398cad15f42c2b036ef8",
+            "blob": "be010f3ee1c67c5affbc4215096150a6a6269e10",
             "content": "sha256:ca2919c1131275ce78d240e72aedd7042dae3976974499d747b2e1b7cc4476e3",
             "locator": {
               "kind": "symbol",
@@ -201,7 +201,7 @@
         },
         {
           "anchor": {
-            "blob": "7f782e917630cdb10d58398cad15f42c2b036ef8",
+            "blob": "be010f3ee1c67c5affbc4215096150a6a6269e10",
             "content": "sha256:307e58d8bdff556d4f3a515a519e2e22860c0933b91846b2bee7404506646daa",
             "locator": {
               "kind": "symbol",
@@ -212,8 +212,8 @@
         },
         {
           "anchor": {
-            "blob": "7f782e917630cdb10d58398cad15f42c2b036ef8",
-            "content": "sha256:c58c14e9832eda45e0b3fee89b696608ae5301da2b96ae2333789eb6c70638bf",
+            "blob": "be010f3ee1c67c5affbc4215096150a6a6269e10",
+            "content": "sha256:3cfc072ad162074313f50a46940d917de8322f21445900076a0ecbc85763f2ef",
             "locator": {
               "kind": "symbol",
               "name": "TestHostSeat"
@@ -223,7 +223,7 @@
         },
         {
           "anchor": {
-            "blob": "7f782e917630cdb10d58398cad15f42c2b036ef8",
+            "blob": "be010f3ee1c67c5affbc4215096150a6a6269e10",
             "content": "sha256:052fce79832df9f2e764a1623ac7e777b2ff615622563edaaa808c819f2cacc1",
             "locator": {
               "kind": "symbol",

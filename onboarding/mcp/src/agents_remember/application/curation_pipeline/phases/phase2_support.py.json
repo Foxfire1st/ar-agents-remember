@@ -1,0 +1,45 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/phases/phase2_support.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`register_emitted`, `validate_quote_grounding`, `sanitize_keep_record`, and `split_hunks_realization_vs_proof` enforce provenance registration, verbatim quote verification, keep hygiene, and anchor-span hunk partitioning.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "23e588a2cdcd5617966462b1f461badf1c2ed001",
+            "content": "sha256:b02f2bdaf836c6f36b0ed6cd792d7cafee022fb384e0bb7f774dde7e3577a5d8",
+            "locator": {
+              "kind": "symbol",
+              "name": "register_emitted"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "23e588a2cdcd5617966462b1f461badf1c2ed001",
+            "content": "sha256:63820f4f4708c6840fd2c697ff5049b20cdcc27feb03bda9af7c168b90735040",
+            "locator": {
+              "kind": "symbol",
+              "name": "validate_quote_grounding"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "23e588a2cdcd5617966462b1f461badf1c2ed001",
+            "content": "sha256:4b274efdb8a8a260e389c12865c47eed4db47f98e768390709bf914a52181174",
+            "locator": {
+              "kind": "symbol",
+              "name": "split_hunks_realization_vs_proof"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

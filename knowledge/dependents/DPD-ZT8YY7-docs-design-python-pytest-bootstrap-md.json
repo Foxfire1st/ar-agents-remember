@@ -1,10 +1,10 @@
 {
   "confirmed": {
-    "codeTree": "b0a9c5e709f72301b7bd2b72367514a94f1703b6",
-    "commit": "d3cbc73984dd7c1f0f887a17757877d652de64b8",
+    "codeTree": "1d00ac57d621da7585aaeba427ab338f6a7408b8",
+    "commit": "6f905d49114f63e5fb8218618470a040288d1a90",
     "role": "curator",
-    "statement": "Verified docs/design/python-pytest-bootstrap.md at candidate tree b0a9c5e7: L1 changes in mcp/tests/test-evidence-lanes.toml (httpx runtime promotion, user-layer-only orchestration.curatorPipeline, curated-seat serverExclusion gating, CurationBackendError, two new unit-regression tests, and refreshed certification lock digests) alter no documented claim on this page.",
-    "task": "261210-GCP-L1",
+    "statement": "Verified docs/design/python-pytest-bootstrap.md at candidate tree 1d00ac57: adding mcp/tests/test_curation_pipeline_core.py to unit-regression in mcp/tests/test-evidence-lanes.toml (shifting lines 909-911 to 910-912) alters no documented claim on this page.",
+    "task": "261210-GCP-L2",
     "uncommitted": true
   },
   "document": "docs/design/python-pytest-bootstrap.md",
@@ -17,7 +17,7 @@
     "leaf": "260928-MIK-L202",
     "task": "260928-MIK"
   },
-  "revision": 63,
+  "revision": 64,
   "schema": "ar-dependent/v1",
   "stands_on": [
     {
@@ -31,7 +31,7 @@
       "path": "mcp/tests/conftest.py"
     },
     {
-      "blob": "7667061d04c4c319ffc2efd0274a307adde93165",
+      "blob": "3fb47d1253c2ad5bb4645d2ca8d7b58f5be4c746",
       "kind": "file",
       "path": "mcp/tests/test-evidence-lanes.toml"
     },
@@ -103,12 +103,12 @@
     },
     {
       "anchor": {
-        "blob": "7667061d04c4c319ffc2efd0274a307adde93165",
+        "blob": "3fb47d1253c2ad5bb4645d2ca8d7b58f5be4c746",
         "content": "sha256:33b6022c4f9a770ee4e7ca5d64def9ac71d341acc1b3e4f1d0e337b77ddc0472",
         "locator": {
-          "end": 911,
+          "end": 912,
           "kind": "line_range",
-          "start": 909
+          "start": 910
         },
         "path": "mcp/tests/test-evidence-lanes.toml"
       },
@@ -129,14 +129,14 @@
     }
   ],
   "writer": {
-    "at": "2026-12-10T20:07:18+01:00",
+    "at": "2026-12-11T00:45:24+01:00",
     "by": "agent",
     "effort": "high",
     "harness": "antigravity-acp",
-    "leaf": "261210-GCP-L1",
+    "leaf": "261210-GCP-L2",
     "model": "gemini-4-neon-high",
     "role": "curator",
-    "seat": "26121003-0001-4000-8000-261210000001",
+    "seat": "03e51ac9-8a08-40f6-a1a5-a3fb5643e556",
     "task": "261210-GCP"
   }
 }

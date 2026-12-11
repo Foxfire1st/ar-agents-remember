@@ -1,0 +1,80 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/card_editor.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "16af40beb158aeafeaa1c36d8c775df355ce7bbe",
+        "content": "sha256:436e885edc22408bedf1e7648229f826a4621e1d2bc71f3999d922be8cc711b5",
+        "locator": {
+          "kind": "symbol",
+          "name": "relocate_overview_r80_7_citations"
+        }
+      },
+      "id": "RLZ-PESTBB",
+      "invariant": "INV-YAWCR1",
+      "origin": {
+        "handoffEntry": "261210-GCP-L2/card-editor-and-phase1-validation",
+        "leaf": "261210-GCP-L2"
+      },
+      "rationale": "relocate_overview_r80_7_citations uses scan_overview and find_markers, deduplicates multi-marker lines, and returns the original text unchanged unless marker identity and R80.7 checks both pass.",
+      "role": "enforcement"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`extract_citation_markers`, `extract_headings`, `apply_targeted_hunks`, and `apply_full_card_write` enforce marker preservation and table validity using AR parsers.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "16af40beb158aeafeaa1c36d8c775df355ce7bbe",
+            "content": "sha256:1d3e6b9901f0ecead96d64bc955e4763b2cf4b497c079369990120815c0d0b38",
+            "locator": {
+              "kind": "symbol",
+              "name": "extract_citation_markers"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "16af40beb158aeafeaa1c36d8c775df355ce7bbe",
+            "content": "sha256:ad28bd2d80c9ae9a16039df2004e2be18dc5cac39aedbedece1e05da42eedfc2",
+            "locator": {
+              "kind": "symbol",
+              "name": "apply_targeted_hunks"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`check_overview_citations_at_end` and `relocate_overview_r80_7_citations` validate and relocate overview citations fail-closed using `scan_overview` and `find_markers`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "16af40beb158aeafeaa1c36d8c775df355ce7bbe",
+            "content": "sha256:b003682253cdb963068f70fa0f126cf3d65c46f3caaca61013e2cc62263bd039",
+            "locator": {
+              "kind": "symbol",
+              "name": "check_overview_citations_at_end"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "16af40beb158aeafeaa1c36d8c775df355ce7bbe",
+            "content": "sha256:436e885edc22408bedf1e7648229f826a4621e1d2bc71f3999d922be8cc711b5",
+            "locator": {
+              "kind": "symbol",
+              "name": "relocate_overview_r80_7_citations"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

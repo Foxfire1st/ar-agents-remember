@@ -1,0 +1,1445 @@
+{
+  "closed": true,
+  "leaf": "261210-GCP-L2",
+  "review": {
+    "handedOverBy": {
+      "at": "2026-12-11T01:14:53+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261210-GCP-L2",
+      "model": "gemini-4-neon-high",
+      "role": "curator",
+      "seat": "03e51ac9-8a08-40f6-a1a5-a3fb5643e556",
+      "task": "261210-GCP"
+    },
+    "reviewer": {
+      "at": "2026-12-11T01:14:53+01:00",
+      "by": "agent",
+      "effort": "high",
+      "harness": "antigravity-acp",
+      "leaf": "261210-GCP-L2",
+      "model": "gemini-4-neon-high",
+      "role": "reviewer",
+      "seat": "cf9fe37a-15b7-495c-8d3c-41af18858a44",
+      "task": "261210-GCP"
+    },
+    "round": 2,
+    "tree": "b33a1bdfe651028ad5a291cfccbcbce4cc094af1",
+    "verdictRef": "notes/reports/reviewer/cf9fe37a-15b7-495c-8d3c-41af18858a44/261210-GCP-L2-memory-review-r2-verdict.md"
+  },
+  "rows": [
+    {
+      "disposition": "updated",
+      "id": "ROW-068KHY",
+      "items": [
+        "sha256:2594e08d4a7c385ef36a74ef8911e1b6d7d7a5d57ebd95bb2143fcf6c165ec7d",
+        "sha256:901995240adcced5a90c691a2ebe9f63a6a990b2efe1f98ceb00f07c35500cbe"
+      ],
+      "reason": "Authored file card and verified sidecar citations for new 261210-GCP-L2 module mcp/src/agents_remember/application/curation_pipeline/phases/context.py.",
+      "sources": [
+        {
+          "blob": "0c88b59808e365124ef7683b713a404487af6e69",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/phases/context.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/phases/context.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-0S7ANQ",
+      "items": [
+        "sha256:96328f62e26b17d66f186ce07c08ad8ff8dcc499e4f40dfd615ba9d0bda016c1"
+      ],
+      "reason": "Authored file card and verified sidecar citations for new 261210-GCP-L2 module mcp/src/agents_remember/application/curation_pipeline/ar_bridge.py.",
+      "sources": [
+        {
+          "blob": "a9953c19919757f784f84c4b2e40be98e24abfe1",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/ar_bridge.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/ar_bridge.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "c2d1c925585c91e6d9d57d7736dad25397dde895",
+            "content": "sha256:23297f59039f62a0efd0b61e28e960e155d6a7c824e9b6f02347b1d3b5aa8c47",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "e3edcada43f4efc758b197aef806c090a3bd041c",
+            "content": "sha256:7b0a3af1165d1f97ab2c59aa968c9ee056c7a31382ebc68c49a115ba2878201e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-8RHQED"
+        },
+        {
+          "after": {
+            "blob": "3fb47d1253c2ad5bb4645d2ca8d7b58f5be4c746",
+            "content": "sha256:61ed2a5005e1bec327578da7620f5182c0305bab9d210e084710e735b5e00ea4",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "7667061d04c4c319ffc2efd0274a307adde93165",
+            "content": "sha256:a0b61bbb37cc006f25d09e2b26b4d27229a0d47a00f72bfed0f1b935e00b05e2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-MC12B0"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-0TTM5M",
+      "items": [
+        "sha256:05f2ad12abffbce250bc82beec995dc6a68313291652cd17c0c84564bc284be6"
+      ],
+      "reason": "Adding mcp/tests/test_curation_pipeline_core.py to unit-regression and its four source-derived evidence-lifecycle.toml consumer rows keeps both evidence catalogs exact and duplicate-free.",
+      "revision": 3,
+      "subject": "INV-H1BCMX"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-17HGRE",
+      "items": [
+        "sha256:f618b6a59e4fa5e7a842dbe19216f5fb8de67d4777b75f18b5611664e4f54101"
+      ],
+      "reason": "Authored file card and verified sidecar citations for new 261210-GCP-L2 module mcp/src/agents_remember/application/curation_pipeline/orchestrator.py.",
+      "sources": [
+        {
+          "blob": "ae3aad26a634501c48bbb300e9ea6c1fb27b3896",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/orchestrator.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/orchestrator.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-1C1BWQ",
+      "items": [
+        "sha256:432bac66de43b5e37e792278b6f1f502cda7aab850c139770c33ae05eca5d381",
+        "sha256:e62e49117e6087a83f773ad2612756e618b0d8fd16f03d7e74b611eb9321f86f"
+      ],
+      "reason": "Authored file card and verified sidecar citations for new 261210-GCP-L2 module mcp/src/agents_remember/application/curation_pipeline/phases/phase5_repair.py.",
+      "sources": [
+        {
+          "blob": "aa380851991a87ff57788de8912a8f66e6cabc83",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/phases/phase5_repair.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/phases/phase5_repair.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-1C7QPF",
+      "items": [
+        "sha256:4ea6218d23610496f8a56e93cafe04f01eaebcc74989b71a3732a97af59f0565"
+      ],
+      "reason": "Authored file card and verified sidecar citations for new 261210-GCP-L2 module mcp/src/agents_remember/application/curation_pipeline/phases/phase3_dependents.py.",
+      "sources": [
+        {
+          "blob": "c51fecf146d80a67e9bc29b2a6ac14a30517a99c",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/phases/phase3_dependents.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/phases/phase3_dependents.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-281VMM",
+      "items": [
+        "sha256:3d56a08de93b45ed9a902cb00749a08239a61ea2b131c19b4fa596a20bececcf"
+      ],
+      "reason": "Authored file card and verified sidecar citations for new 261210-GCP-L2 module mcp/src/agents_remember/application/curation_pipeline/card_editor.py.",
+      "sources": [
+        {
+          "blob": "16af40beb158aeafeaa1c36d8c775df355ce7bbe",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/card_editor.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/card_editor.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-2QDA6P",
+      "items": [
+        "sha256:2cf795bf57d362844fdb5e5526e34615a37618b42d35a171c830527cda287db1",
+        "sha256:3026e3b6e740ed5cbd0d7d3923ef4d27fb1a9f6abab9f0f9b0c9b09ecd7391e6",
+        "sha256:9c0c9cb1c28f3c573f4e859de03da39a5fc2b32ea54b3de0c0c7fd300eaedf6c"
+      ],
+      "reason": "Documented the '# load-independent' annotations on all five fake-clocked timeout_seconds=1.0 sites and refreshed citation [1].",
+      "sources": [
+        {
+          "blob": "be010f3ee1c67c5affbc4215096150a6a6269e10",
+          "path": "mcp/tests/test_curation_pipeline_backends.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_curation_pipeline_backends.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-3MRN5D",
+      "items": [
+        "sha256:28066f487dee0b0b28af640f4388375e17f60314389b0ee860d21b76e2a15d21",
+        "sha256:281f80dfca66c807a8336df32bc73701f814ac761a2f69092db9167cded7c915"
+      ],
+      "reason": "Authored file card and verified sidecar citations for new 261210-GCP-L2 module mcp/src/agents_remember/application/curation_pipeline/phases/phase5_gates.py.",
+      "sources": [
+        {
+          "blob": "875ad766fed0a1ac763e276d1341a8b422734e24",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/phases/phase5_gates.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/phases/phase5_gates.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-4G707P",
+      "items": [
+        "sha256:0cf5e05a2163babcb0da7dc5f3ee1c081958ed80e2ab00c7ee34b0758ce863b4",
+        "sha256:c1542295e8c2adb48e3bd11e81761d15db4db4da95fcb9363a2f39c49b196fb5"
+      ],
+      "reason": "Authored file card and verified sidecar citations for new 261210-GCP-L2 module mcp/src/agents_remember/application/curation_pipeline/assembler.py.",
+      "sources": [
+        {
+          "blob": "0f17ef3d3f6031ce2e75632529311d09ef373cd7",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/assembler.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/assembler.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-5YPFVJ",
+          "revision": 4
+        },
+        {
+          "id": "INV-KE2ZHT",
+          "revision": 2
+        },
+        {
+          "id": "INV-KJN5GP",
+          "revision": 2
+        }
+      ],
+      "id": "ROW-4M5Y4B",
+      "items": [
+        "sha256:a17458178fa776633f5cfdd5c23d35e50721e6c04675a22cc927ff831237d185"
+      ],
+      "reason": "Examined all 3 members after adding token_gate._encoding with _clear_cache to PROCESS_MUTABLE_STATES; process-state isolation and module-boundary reset guarantees hold unchanged.",
+      "revision": 5,
+      "subject": "FAM-3FTGSA"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "be010f3ee1c67c5affbc4215096150a6a6269e10",
+            "content": "sha256:b2da6db93c83d090037f01670deef53065e3f2d2770bf2564fae4054c5f658f4",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestHostSeat.test_the_first_prompt_is_a_sent_turn_and_every_turn_reads_its_own_id"
+            },
+            "path": "mcp/tests/test_curation_pipeline_backends.py"
+          },
+          "before": {
+            "blob": "7f782e917630cdb10d58398cad15f42c2b036ef8",
+            "content": "sha256:fcc227415023ed5073472c136d6555ffbd96e49c15b35a3af1fa5f84eb2129f0",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestHostSeat.test_the_first_prompt_is_a_sent_turn_and_every_turn_reads_its_own_id"
+            },
+            "path": "mcp/tests/test_curation_pipeline_backends.py"
+          },
+          "id": "PRF-RG2KJ7"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-5S2S85",
+      "items": [
+        "sha256:68ec301287ea2c77a5616a6f24a66248cfeca6c03bf8a81e846161cf9b2fa213"
+      ],
+      "reason": "Annotating timeout_seconds=1.0 with '# load-independent' in TestHostSeat.test_the_first_prompt_is_a_sent_turn_and_every_turn_reads_its_own_id changes no assertion or HostSeatBackend turn-loop behavior.",
+      "revision": 1,
+      "subject": "INV-H744ZT"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "3fb47d1253c2ad5bb4645d2ca8d7b58f5be4c746",
+            "content": "sha256:61ed2a5005e1bec327578da7620f5182c0305bab9d210e084710e735b5e00ea4",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "7667061d04c4c319ffc2efd0274a307adde93165",
+            "content": "sha256:a0b61bbb37cc006f25d09e2b26b4d27229a0d47a00f72bfed0f1b935e00b05e2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-XQXYDT"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-63ABEN",
+      "items": [
+        "sha256:cd589168ba99518243594b13757514dfc992bfab900fd769acc64f41dc4df0cc"
+      ],
+      "reason": "Adding existing module mcp/tests/test_curation_pipeline_core.py to unit-regression in test-evidence-lanes.toml preserves surviving-operation catalog matching.",
+      "revision": 1,
+      "subject": "INV-BXWQRD"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-63ANJV",
+      "items": [
+        "sha256:e0521ccc652f80f37f56b342da93b7b68102f01009a2ba3d18bf07080423bd7e",
+        "sha256:ebd64063c1bf742b6ca397aa8af29feb643828c690036abc1cc700f0b2d04896"
+      ],
+      "reason": "Authored file card and verified sidecar citations for new 261210-GCP-L2 module mcp/src/agents_remember/application/curation_pipeline/phases/__init__.py.",
+      "sources": [
+        {
+          "blob": "c9c6e81dea80cee63d3466a654b32e2455eb6a93",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/phases/__init__.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/phases/__init__.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-6C22EP",
+      "items": [
+        "sha256:a0429e0131c4c18e2f82e9db3eb04a6d74a8b93910b0182f2ca40d08535ce540",
+        "sha256:e0408636f3db2ec69ff0cb20049522b820c1381145b85d292f9862c8f6b48336"
+      ],
+      "reason": "Authored file card and verified sidecar citations for new 261210-GCP-L2 module mcp/src/agents_remember/application/curation_pipeline/model_calls.py.",
+      "sources": [
+        {
+          "blob": "e5a73fa0fd256996fbf6690dc27a3238593a6c55",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/model_calls.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/model_calls.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "08aa63efb3844fa25d22f654d288238ae87b97e4",
+            "content": "sha256:285f1622687818a4abeafe4d604d103bb7f71f4d5618ebbf0f0cf2d37d685688",
+            "locator": {
+              "kind": "symbol",
+              "name": "PROCESS_MUTABLE_STATES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "before": {
+            "blob": "e8dfa77e037c5de7a401c56057b70ea7a6c33f1b",
+            "content": "sha256:6c46ea2d05dd932509b4098ecf24a35ebee64928b33e752cd14fbacb53f3e0f2",
+            "locator": {
+              "kind": "symbol",
+              "name": "PROCESS_MUTABLE_STATES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "id": "RLZ-FXCVRG"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-6V6XSS",
+      "items": [
+        "sha256:9dc8ef66ccb7f44e2ae9a5222b6a2f6f31dd7b0a7513fbe1a73d06b861876774"
+      ],
+      "reason": "Registering token_gate._encoding in PROCESS_MUTABLE_STATES preserves zero tree-sitter-* venv dependencies and shared AR_LANGUAGE_CACHE pre-warm unchanged.",
+      "revision": 2,
+      "subject": "INV-CSJ1ZD"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-743SV9",
+      "items": [
+        "sha256:1dea039707876da01903d0c92a19195384c54b2af86c5921ea51617e9632438a",
+        "sha256:bec2cb6456cd80ede60dfa36a6fd7ae7a962b1ee33a2f8a2fbe63a4e0bbfde4d"
+      ],
+      "reason": "Authored file card and verified sidecar citations for new 261210-GCP-L2 module mcp/src/agents_remember/application/curation_pipeline/config.py.",
+      "sources": [
+        {
+          "blob": "6d8b209ce81d6d2e69552052ee2ad21333684d20",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/config.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/config.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-83C5H6",
+      "items": [
+        "sha256:6c34938f0a67760a149d1eb15cae10fab256eaf042ff328fb5d5a3351a579d27",
+        "sha256:ce9d9f4e5a438d5034d2058a1a45c62964053749700567445e3f5f0817269e47"
+      ],
+      "reason": "Authored file card and verified sidecar citations for new 261210-GCP-L2 module mcp/src/agents_remember/application/curation_pipeline/prompt_requests.py.",
+      "sources": [
+        {
+          "blob": "18be9d1df181b7930d5a32ed7a0879d707d28982",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/prompt_requests.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/prompt_requests.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "be010f3ee1c67c5affbc4215096150a6a6269e10",
+            "content": "sha256:14d0f0a528260acd67470c4a6fcfd6c14eb1054b1a8c66d7bab8eb83c724e786",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestHostSeat.test_a_reply_is_parsed_and_the_seat_is_archived_on_close"
+            },
+            "path": "mcp/tests/test_curation_pipeline_backends.py"
+          },
+          "before": {
+            "blob": "7f782e917630cdb10d58398cad15f42c2b036ef8",
+            "content": "sha256:b1dc29ee58f1fc9fca04c40a9b9d8d7e97124a73064e155a53b939c534152c8d",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestHostSeat.test_a_reply_is_parsed_and_the_seat_is_archived_on_close"
+            },
+            "path": "mcp/tests/test_curation_pipeline_backends.py"
+          },
+          "id": "PRF-63WN9X"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-8MMEZT",
+      "items": [
+        "sha256:89edee01aea3daf539055b6499fd3e6109566e384fdf0696d03207d2f53263a3"
+      ],
+      "reason": "Annotating timeout_seconds=1.0 with '# load-independent' in TestHostSeat.test_a_reply_is_parsed_and_the_seat_is_archived_on_close changes no assertion or HostSeatBackend seat/scratch retirement behavior.",
+      "revision": 1,
+      "subject": "INV-ZKDE8P"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-8XF8SC",
+      "items": [
+        "sha256:69a1cf1eaf1c10c885c6ab0751c23cc51f9013d2de98cb15b3a71e2af0f46335",
+        "sha256:fedbe4707bdfaa7b5e286cd03293af94815490d934d11c25986e9b966ebcbd96"
+      ],
+      "reason": "Authored file card and verified sidecar citations for new 261210-GCP-L2 module mcp/src/agents_remember/application/curation_pipeline/test_scan.py.",
+      "sources": [
+        {
+          "blob": "47251cd6b34429111a9257af3dbf8ccad812abd2",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/test_scan.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/test_scan.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-8ZERF0",
+      "items": [
+        "sha256:52341acffda9ce0e5966340f919808aa2ec8af079504332bcbbaad058d1021e0",
+        "sha256:a29db1723f87d4f3676a235b08aee629e631601e4ad7b6a23d5767184f787794"
+      ],
+      "reason": "Authored file card and verified sidecar citations for new 261210-GCP-L2 module mcp/src/agents_remember/application/curation_pipeline/phases/phase2_support.py.",
+      "sources": [
+        {
+          "blob": "23e588a2cdcd5617966462b1f461badf1c2ed001",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/phases/phase2_support.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/phases/phase2_support.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "08aa63efb3844fa25d22f654d288238ae87b97e4",
+            "content": "sha256:285f1622687818a4abeafe4d604d103bb7f71f4d5618ebbf0f0cf2d37d685688",
+            "locator": {
+              "kind": "symbol",
+              "name": "PROCESS_MUTABLE_STATES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "before": {
+            "blob": "e8dfa77e037c5de7a401c56057b70ea7a6c33f1b",
+            "content": "sha256:6c46ea2d05dd932509b4098ecf24a35ebee64928b33e752cd14fbacb53f3e0f2",
+            "locator": {
+              "kind": "symbol",
+              "name": "PROCESS_MUTABLE_STATES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "id": "RLZ-1M348V"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-9QSAB4",
+      "items": [
+        "sha256:bfd00e111da9740504270f7225d26b09ae9963dfca00d7aa563b78cf4db7f81d"
+      ],
+      "reason": "Registering token_gate._encoding in PROCESS_MUTABLE_STATES leaves memoized platform wheel selection and dynamic AR_LANGUAGE_CACHE behavior unchanged.",
+      "revision": 1,
+      "subject": "INV-9DNP9J"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-A18AMY",
+      "items": [
+        "sha256:9d423ac370a3508d3f9a429478e4049768c8285e162dd13de33496cd0be209ed"
+      ],
+      "reason": "Documented mcp/tests/test_curation_pipeline_core.py lane and lifecycle registrations and refreshed shifted catalog citations.",
+      "sources": [
+        {
+          "blob": "c2d1c925585c91e6d9d57d7736dad25397dde895",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        },
+        {
+          "blob": "3fb47d1253c2ad5bb4645d2ca8d7b58f5be4c746",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        },
+        {
+          "blob": "be010f3ee1c67c5affbc4215096150a6a6269e10",
+          "path": "mcp/tests/test_curation_pipeline_backends.py"
+        },
+        {
+          "blob": "95371418f81cf3338a49fe809780b2db88ffdac8",
+          "path": "mcp/tests/test_curation_pipeline_core.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-AKG0FD",
+      "items": [
+        "sha256:15f7c8d9f105c47f74f8590bef83a99903c367e1d6b6c526e353d2e6a0395ab1",
+        "sha256:f68aa94fcaa5ab60b920565ffed42726d429efebcdde7bc7dbe2d76ffe0f6f54"
+      ],
+      "reason": "Authored file card and verified sidecar citations for new 261210-GCP-L2 module mcp/src/agents_remember/application/curation_pipeline/phases/phase4_commit.py.",
+      "sources": [
+        {
+          "blob": "643ec9c28086d4447e67a3bfab2be393dd94574a",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/phases/phase4_commit.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/phases/phase4_commit.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-AZAXTD",
+      "items": [
+        "sha256:04c976adcc2cfd7488647e3751d10ae332740f5707684f89761e0522a9c6f2d0"
+      ],
+      "reason": "Authored file card and verified sidecar citations for new 261210-GCP-L2 module mcp/src/agents_remember/application/curation_pipeline/phases/phase1_cards.py.",
+      "sources": [
+        {
+          "blob": "384b42de44c0284d9dc5cc0de7bd1add7b1f2c55",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/phases/phase1_cards.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/phases/phase1_cards.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-BRNZMY",
+      "items": [
+        "sha256:75404075843ef7ed3ecfb4ab0a4322dea21f8382dd225545f48bbafd923468da",
+        "sha256:859456319fecf4773ed8d798b6e395ee08743e05347ca9986042cb22aeec5fac"
+      ],
+      "reason": "Authored file card and verified sidecar citations for new 261210-GCP-L2 module mcp/src/agents_remember/application/curation_pipeline/phases/phase1_repair.py.",
+      "sources": [
+        {
+          "blob": "f0d48e0259854ac09823476e9ceb68a71dc2fbf7",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/phases/phase1_repair.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/phases/phase1_repair.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-C68FE5",
+      "items": [
+        "sha256:3d23c40137b09178987513ef04d984c5bec8f3072c071e2f9eae0140804f6e62"
+      ],
+      "reason": "Authored file card and verified sidecar citations for new 261210-GCP-L2 module mcp/tests/test_curation_pipeline_core.py.",
+      "sources": [
+        {
+          "blob": "95371418f81cf3338a49fe809780b2db88ffdac8",
+          "path": "mcp/tests/test_curation_pipeline_core.py"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test_curation_pipeline_core.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-C6ZVRN",
+      "items": [
+        "sha256:4168da660f073989ae3c9f2aba4191a96fb4a6ea1f6260ab98dd1481fa06e76a",
+        "sha256:8cac4d714d05c9cb6ca227fd2701a60fb918605d1ee2171f9e3f3fa7d5094019"
+      ],
+      "reason": "Authored file card and verified sidecar citations for new 261210-GCP-L2 module mcp/src/agents_remember/application/curation_pipeline/phases/phase2_knowledge.py.",
+      "sources": [
+        {
+          "blob": "3587cf23ac8f44a9cbe71fddecb4bbd906f8398a",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/phases/phase2_knowledge.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/phases/phase2_knowledge.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-CCVEPG",
+      "items": [
+        "sha256:108f6f63311cc123a462bcf7e9e07c132b3b212765cb66c692987c096c237545",
+        "sha256:2d0aa6b130ec416c7f47814476239b1083839a28f37edf7603e9f559d29f4e6b"
+      ],
+      "reason": "Authored file card and verified sidecar citations for new 261210-GCP-L2 module mcp/src/agents_remember/application/curation_pipeline/phases/phase0_prep.py.",
+      "sources": [
+        {
+          "blob": "0f21502ee570579d09556ed7b20df58748f26bc7",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/phases/phase0_prep.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/phases/phase0_prep.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-EE33GV",
+      "items": [
+        "sha256:2614fd05e9b7ba73cd1c9caad66327589c83a75221aa5903c1b6429cb12d0d5a"
+      ],
+      "reason": "Authored file card and verified sidecar citations for new 261210-GCP-L2 module mcp/src/agents_remember/application/curation_pipeline/assembler_repair.py.",
+      "sources": [
+        {
+          "blob": "f022493e04707408c0e6a8560bc21cf531da2e13",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/assembler_repair.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/assembler_repair.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-EJ4VM9",
+      "items": [
+        "sha256:6e01a24f1ebf60204e7c91c7a29a89beb2b4cfe9da9517077d55d5009d615320",
+        "sha256:93699671085293cbd50f303107817ebcd8d55634784e6c1d9f9ab43e13012e5f"
+      ],
+      "reason": "Authored file card and verified sidecar citations for new 261210-GCP-L2 module mcp/src/agents_remember/application/curation_pipeline/assembler_families.py.",
+      "sources": [
+        {
+          "blob": "d11c114a90ba699e5902a5e34e9249be55547c3b",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/assembler_families.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/assembler_families.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-FX67B8",
+      "items": [
+        "sha256:092de74d1b807538533bf15787ce23d0432cba66c053b9ff3d07d854a478c3d5",
+        "sha256:c9bc9a7d859469f24240c89ccfd9bbdfa674b50be899df2fa7055c3a54aa98ac"
+      ],
+      "reason": "Authored file card and verified sidecar citations for new 261210-GCP-L2 module mcp/src/agents_remember/application/curation_pipeline/assembler_examined.py.",
+      "sources": [
+        {
+          "blob": "516cdf016f22e4f1fa827d1e55d400e07e9efc93",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/assembler_examined.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/assembler_examined.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-GJDGBQ",
+      "items": [
+        "sha256:a4a7be8b45b4799598f7f6e6c6003e8115c0b621d0957d41f1a92481d11e0406"
+      ],
+      "reason": "Documented token_gate._encoding alongside wire_budget._wire_encoding in the reset register summary and refreshed citations [19] and [28].",
+      "sources": [
+        {
+          "blob": "08aa63efb3844fa25d22f654d288238ae87b97e4",
+          "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+        }
+      ],
+      "subject": "onboarding:mcp/test_support/agents_remember_test_support/testing/overview"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "3fb47d1253c2ad5bb4645d2ca8d7b58f5be4c746",
+            "content": "sha256:61ed2a5005e1bec327578da7620f5182c0305bab9d210e084710e735b5e00ea4",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "7667061d04c4c319ffc2efd0274a307adde93165",
+            "content": "sha256:a0b61bbb37cc006f25d09e2b26b4d27229a0d47a00f72bfed0f1b935e00b05e2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BNMQ79"
+        },
+        {
+          "after": {
+            "blob": "c2d1c925585c91e6d9d57d7736dad25397dde895",
+            "content": "sha256:23297f59039f62a0efd0b61e28e960e155d6a7c824e9b6f02347b1d3b5aa8c47",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "e3edcada43f4efc758b197aef806c090a3bd041c",
+            "content": "sha256:7b0a3af1165d1f97ab2c59aa968c9ee056c7a31382ebc68c49a115ba2878201e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-GEMVNE"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-GR545Q",
+      "items": [
+        "sha256:6c8d4d22a2f36a803ccb800b727e0a591e332dc4d86b9655e36f94834eb48156"
+      ],
+      "reason": "Adding mcp/tests/test_curation_pipeline_core.py to unit-regression and four existing evidence-lifecycle.toml consumer rows leaves silent role-agent turn-end notification and wake policy unchanged.",
+      "revision": 12,
+      "subject": "INV-1ZKP4R"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "08aa63efb3844fa25d22f654d288238ae87b97e4",
+            "content": "sha256:285f1622687818a4abeafe4d604d103bb7f71f4d5618ebbf0f0cf2d37d685688",
+            "locator": {
+              "kind": "symbol",
+              "name": "PROCESS_MUTABLE_STATES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "before": {
+            "blob": "e8dfa77e037c5de7a401c56057b70ea7a6c33f1b",
+            "content": "sha256:6c46ea2d05dd932509b4098ecf24a35ebee64928b33e752cd14fbacb53f3e0f2",
+            "locator": {
+              "kind": "symbol",
+              "name": "PROCESS_MUTABLE_STATES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "id": "RLZ-1563PY"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-JETDTS",
+      "items": [
+        "sha256:dd519c47e936ce94fffda0fd76161e2df4eddd0f503181ee575fb30a31d1040e"
+      ],
+      "reason": "Registering application.curation_pipeline.backends.token_gate._encoding with _clear_cache in PROCESS_MUTABLE_STATES satisfies the closed source census rule without changing its meaning.",
+      "revision": 2,
+      "subject": "INV-KE2ZHT"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-KMFXP7",
+      "items": [
+        "sha256:0ca649d02c776f8e0ff1d0f11e6656f140face7ce9c6363df6039ad276481941",
+        "sha256:40c6b14547c06c3756d07db7907684a1db7bec1d4d322b0d8bafeb5114df8649"
+      ],
+      "reason": "Authored file card and verified sidecar citations for new 261210-GCP-L2 module mcp/src/agents_remember/application/curation_pipeline/handoff.py.",
+      "sources": [
+        {
+          "blob": "ccdfcabfad6201d6f0372f139c7495e3869e197e",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/handoff.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/handoff.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-M3YTPM",
+      "items": [
+        "sha256:9e4711cc518da197ee74d3be8a4a11ec1e7b6a62216d7270373c87f429fb2c8a",
+        "sha256:f2628f496f737a057fe531b3898ba25d84a118966da5f5151be3e14c3902a92d"
+      ],
+      "reason": "Authored file card and verified sidecar citations for new 261210-GCP-L2 module mcp/src/agents_remember/application/curation_pipeline/assembler_family_util.py.",
+      "sources": [
+        {
+          "blob": "aa980c7d3fddb626daefe7e63c1ecbb441c03c89",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/assembler_family_util.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/assembler_family_util.py"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-BP59VR",
+          "revision": 1
+        },
+        {
+          "id": "INV-H2CWNN",
+          "revision": 1
+        },
+        {
+          "id": "INV-H744ZT",
+          "revision": 1
+        },
+        {
+          "id": "INV-JD22A4",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZKDE8P",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-MK0P8G",
+      "items": [
+        "sha256:f73499e36da2867076068b0e4da7a7cca44af100c602e30b43d8df65f73162f0"
+      ],
+      "reason": "Examined all 5 members after adding '# load-independent' comments on five fake-clocked timeout_seconds=1.0 sites in test_curation_pipeline_backends.py; curated-pipeline backend fail-closed and user-authorized guarantees hold unchanged.",
+      "revision": 1,
+      "subject": "FAM-KF97NV"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-MP2EJP",
+      "items": [
+        "sha256:f1290af8d4660eedf3bf6a3b3a8eeed3faf8b4ddd1073832f3d3da810e8e52fc"
+      ],
+      "reason": "Authored file card and verified sidecar citations for new 261210-GCP-L2 module mcp/src/agents_remember/application/curation_pipeline/phases/phase4_alignments.py.",
+      "sources": [
+        {
+          "blob": "51259867109ce6c0bc2f13c7f49ef36e983d1164",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/phases/phase4_alignments.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/phases/phase4_alignments.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "08aa63efb3844fa25d22f654d288238ae87b97e4",
+            "content": "sha256:285f1622687818a4abeafe4d604d103bb7f71f4d5618ebbf0f0cf2d37d685688",
+            "locator": {
+              "kind": "symbol",
+              "name": "PROCESS_MUTABLE_STATES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "before": {
+            "blob": "e8dfa77e037c5de7a401c56057b70ea7a6c33f1b",
+            "content": "sha256:6c46ea2d05dd932509b4098ecf24a35ebee64928b33e752cd14fbacb53f3e0f2",
+            "locator": {
+              "kind": "symbol",
+              "name": "PROCESS_MUTABLE_STATES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "id": "RLZ-C7MAGV"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-N07K21",
+      "items": [
+        "sha256:364889bceac762ce5b1c9965a90e754c3496bfb8f6df3dafea3ca8d1017ea32a"
+      ],
+      "reason": "Registering application.curation_pipeline.backends.token_gate._encoding in PROCESS_MUTABLE_STATES preserves the timing- and setting-sensitive test isolation invariant unchanged.",
+      "revision": 1,
+      "subject": "INV-7AAS8F"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-N2MBPV",
+      "items": [],
+      "reason": "Re-confirmed unchanged docs/design/python-evidence-system.md against L2 candidate tree 1d00ac57 after test-evidence-lanes.toml and evidence-lifecycle.toml registered test_curation_pipeline_core.py without altering any documented claim on this page.",
+      "revision": 47,
+      "subject": "DPD-ZMQ523"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "08aa63efb3844fa25d22f654d288238ae87b97e4",
+            "content": "sha256:285f1622687818a4abeafe4d604d103bb7f71f4d5618ebbf0f0cf2d37d685688",
+            "locator": {
+              "kind": "symbol",
+              "name": "PROCESS_MUTABLE_STATES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "before": {
+            "blob": "e8dfa77e037c5de7a401c56057b70ea7a6c33f1b",
+            "content": "sha256:6c46ea2d05dd932509b4098ecf24a35ebee64928b33e752cd14fbacb53f3e0f2",
+            "locator": {
+              "kind": "symbol",
+              "name": "PROCESS_MUTABLE_STATES"
+            },
+            "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+          },
+          "id": "RLZ-CSYDPS"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-NQQHE2",
+      "items": [
+        "sha256:56a2fc00f1686ee4d576bb6d684a81c1744776d7399a87598ed5cf4dd7e8b174"
+      ],
+      "reason": "Registering token_gate._encoding in PROCESS_MUTABLE_STATES leaves LanguageSet resolution, EXTRACTOR_VERSION derivation, and tags_engine.compile_query cleanup unchanged.",
+      "revision": 1,
+      "subject": "INV-KQ8BKK"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-PMQ8MK",
+      "items": [
+        "sha256:8e46b8920913a7ea3cedcc64753a6f2a7a9a138f7860d9ebcb29460bd4818a5c"
+      ],
+      "reason": "Documented mcp/tests/test_curation_pipeline_core.py registration in unit-regression and refreshed catalog citations.",
+      "sources": [
+        {
+          "blob": "3fb47d1253c2ad5bb4645d2ca8d7b58f5be4c746",
+          "path": "mcp/tests/test-evidence-lanes.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/test-evidence-lanes.toml"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-PP68TC",
+      "items": [],
+      "reason": "Re-confirmed unchanged CONTRIBUTING.md against L2 candidate tree 1d00ac57 after mcp/tests/test-evidence-lanes.toml added test_curation_pipeline_core.py without altering any documented claim on this page.",
+      "revision": 59,
+      "subject": "DPD-78737N"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-PZG28X",
+      "items": [
+        "sha256:d2f42f382d4f312e58194818cc24188c8b2799546f55b3aedc2c7b6c2e74954b"
+      ],
+      "reason": "Authored file card and verified sidecar citations for new 261210-GCP-L2 module mcp/src/agents_remember/application/curation_pipeline/card_slicer.py.",
+      "sources": [
+        {
+          "blob": "1d8fd15400e2f785508aef27173aeec92f0ca26a",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/card_slicer.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/card_slicer.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-R0K389",
+      "items": [
+        "sha256:be28d7bd15544bcc3582b258b44744f78fccc8bc9dc61e680dd3aa682cf1681d"
+      ],
+      "reason": "Documented application.curation_pipeline.backends.token_gate._encoding in PROCESS_MUTABLE_STATES and refreshed citations [3] and [14].",
+      "sources": [
+        {
+          "blob": "08aa63efb3844fa25d22f654d288238ae87b97e4",
+          "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
+        }
+      ],
+      "subject": "onboarding:mcp/test_support/agents_remember_test_support/testing/global_state.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "be010f3ee1c67c5affbc4215096150a6a6269e10",
+            "content": "sha256:9c86ce638020e6c1e47907608551472c7459f1eedda930e23596ce8993038d14",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestHostSeat.test_the_launch_carries_the_real_exclusion_record_and_a_codex_seat_is_refused"
+            },
+            "path": "mcp/tests/test_curation_pipeline_backends.py"
+          },
+          "before": {
+            "blob": "7f782e917630cdb10d58398cad15f42c2b036ef8",
+            "content": "sha256:ecb2f4b757e1db0075b3b6044139bd324bc9ac21316235440b6a05b32700b6e1",
+            "locator": {
+              "kind": "symbol",
+              "name": "TestHostSeat.test_the_launch_carries_the_real_exclusion_record_and_a_codex_seat_is_refused"
+            },
+            "path": "mcp/tests/test_curation_pipeline_backends.py"
+          },
+          "id": "PRF-R2159D"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-RMQQAE",
+      "items": [
+        "sha256:a23301460c21c029095de9b94dc5f48943e37b16532725e3feb367a32e7801c4"
+      ],
+      "reason": "Annotating timeout_seconds=1.0 with '# load-independent' in TestHostSeat.test_the_launch_carries_the_real_exclusion_record_and_a_codex_seat_is_refused changes no assertion or Claude serverExclusion behavior.",
+      "revision": 1,
+      "subject": "INV-JD22A4"
+    },
+    {
+      "disposition": "changed",
+      "effect": "clarify",
+      "id": "ROW-TY1GES",
+      "items": [],
+      "reason": "Re-confirmed unchanged docs/design/python-pytest-bootstrap.md against L2 candidate tree 1d00ac57 after test-evidence-lanes.toml added test_curation_pipeline_core.py and updated the shifted line_range anchor 909-911 -> 910-912 without altering any documented claim on this page.",
+      "revision": 64,
+      "subject": "DPD-ZT8YY7"
+    },
+    {
+      "disposition": "no_impact",
+      "examined": [
+        {
+          "id": "INV-559QV5",
+          "revision": 1
+        },
+        {
+          "id": "INV-5FFC2H",
+          "revision": 1
+        },
+        {
+          "id": "INV-AVRNNJ",
+          "revision": 1
+        },
+        {
+          "id": "INV-EW1ST5",
+          "revision": 1
+        },
+        {
+          "id": "INV-KJDERT",
+          "revision": 1
+        },
+        {
+          "id": "INV-KQ8BKK",
+          "revision": 1
+        },
+        {
+          "id": "INV-MMN8G0",
+          "revision": 1
+        },
+        {
+          "id": "INV-TFPK5R",
+          "revision": 1
+        },
+        {
+          "id": "INV-ZYP9YD",
+          "revision": 1
+        }
+      ],
+      "id": "ROW-V0MGR5",
+      "items": [
+        "sha256:787fa072651c0d31c720da8340e2ea008b969ee67b4bc2add786efd94ee7e14d"
+      ],
+      "reason": "Examined all 9 members after adding token_gate._encoding to PROCESS_MUTABLE_STATES; LanguageSet resolution, language_catalog, lazy cache, and tags_engine cleanup guarantees hold unchanged.",
+      "revision": 3,
+      "subject": "FAM-CSVQBJ"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-V3KZ2E",
+      "items": [
+        "sha256:92847c8c6815bbef7d8bc8c8b7218a7eebdc4392a5b1736ec4c252c4b9f1f8f2"
+      ],
+      "reason": "Added the Guided curation pipeline core section and citations covering application/curation_pipeline/ and application/curation_pipeline/phases/.",
+      "sources": [
+        {
+          "blob": "a9953c19919757f784f84c4b2e40be98e24abfe1",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/ar_bridge.py"
+        },
+        {
+          "blob": "0f17ef3d3f6031ce2e75632529311d09ef373cd7",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/assembler.py"
+        },
+        {
+          "blob": "516cdf016f22e4f1fa827d1e55d400e07e9efc93",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/assembler_examined.py"
+        },
+        {
+          "blob": "d11c114a90ba699e5902a5e34e9249be55547c3b",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/assembler_families.py"
+        },
+        {
+          "blob": "aa980c7d3fddb626daefe7e63c1ecbb441c03c89",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/assembler_family_util.py"
+        },
+        {
+          "blob": "f022493e04707408c0e6a8560bc21cf531da2e13",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/assembler_repair.py"
+        },
+        {
+          "blob": "16af40beb158aeafeaa1c36d8c775df355ce7bbe",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/card_editor.py"
+        },
+        {
+          "blob": "1d8fd15400e2f785508aef27173aeec92f0ca26a",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/card_slicer.py"
+        },
+        {
+          "blob": "6d8b209ce81d6d2e69552052ee2ad21333684d20",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/config.py"
+        },
+        {
+          "blob": "ccdfcabfad6201d6f0372f139c7495e3869e197e",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/handoff.py"
+        },
+        {
+          "blob": "e5a73fa0fd256996fbf6690dc27a3238593a6c55",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/model_calls.py"
+        },
+        {
+          "blob": "ae3aad26a634501c48bbb300e9ea6c1fb27b3896",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/orchestrator.py"
+        },
+        {
+          "blob": "c9c6e81dea80cee63d3466a654b32e2455eb6a93",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/phases/__init__.py"
+        },
+        {
+          "blob": "0c88b59808e365124ef7683b713a404487af6e69",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/phases/context.py"
+        },
+        {
+          "blob": "0f21502ee570579d09556ed7b20df58748f26bc7",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/phases/phase0_prep.py"
+        },
+        {
+          "blob": "384b42de44c0284d9dc5cc0de7bd1add7b1f2c55",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/phases/phase1_cards.py"
+        },
+        {
+          "blob": "f0d48e0259854ac09823476e9ceb68a71dc2fbf7",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/phases/phase1_repair.py"
+        },
+        {
+          "blob": "d111aa1f7fe93cb4fecb5f1d93c5a3911479c082",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/phases/phase2_families.py"
+        },
+        {
+          "blob": "3587cf23ac8f44a9cbe71fddecb4bbd906f8398a",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/phases/phase2_knowledge.py"
+        },
+        {
+          "blob": "9a0d9bf7d3870cc4471da060158f5805c6b510f7",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/phases/phase2_map_reduce.py"
+        },
+        {
+          "blob": "23e588a2cdcd5617966462b1f461badf1c2ed001",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/phases/phase2_support.py"
+        },
+        {
+          "blob": "c51fecf146d80a67e9bc29b2a6ac14a30517a99c",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/phases/phase3_dependents.py"
+        },
+        {
+          "blob": "51259867109ce6c0bc2f13c7f49ef36e983d1164",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/phases/phase4_alignments.py"
+        },
+        {
+          "blob": "643ec9c28086d4447e67a3bfab2be393dd94574a",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/phases/phase4_commit.py"
+        },
+        {
+          "blob": "875ad766fed0a1ac763e276d1341a8b422734e24",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/phases/phase5_gates.py"
+        },
+        {
+          "blob": "aa380851991a87ff57788de8912a8f66e6cabc83",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/phases/phase5_repair.py"
+        },
+        {
+          "blob": "18be9d1df181b7930d5a32ed7a0879d707d28982",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/prompt_requests.py"
+        },
+        {
+          "blob": "210d28d74396a89af4c69201f5f7778ef1e758da",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/prompts.py"
+        },
+        {
+          "blob": "ea007e7d7ab790403a5db59c20926737fa4443f3",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/provenance.py"
+        },
+        {
+          "blob": "47251cd6b34429111a9257af3dbf8ccad812abd2",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/test_scan.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/overview"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-VSQ5WP",
+      "items": [
+        "sha256:6fcaf9305586a4a3e8d4f2c5151913977cd43565cd40f1f20ce7868f20b58e20",
+        "sha256:a5fcb5b0609f271b0fcd2ae57285bc1caafba03d70fdff08ae1fbab8227a0a4b"
+      ],
+      "reason": "Authored file card and verified sidecar citations for new 261210-GCP-L2 module mcp/src/agents_remember/application/curation_pipeline/phases/phase2_families.py.",
+      "sources": [
+        {
+          "blob": "d111aa1f7fe93cb4fecb5f1d93c5a3911479c082",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/phases/phase2_families.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/phases/phase2_families.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-WBWMQ3",
+      "items": [
+        "sha256:46bd8575e3a8a559e1976264b9074b08d7064ccaf9e95987d7b0e8cf517b34f1",
+        "sha256:5c1e2fec156fe05d441f662a5d5864efed5de89bb663724bddbbce3586f538c6"
+      ],
+      "reason": "Authored file card and verified sidecar citations for new 261210-GCP-L2 module mcp/src/agents_remember/application/curation_pipeline/provenance.py.",
+      "sources": [
+        {
+          "blob": "ea007e7d7ab790403a5db59c20926737fa4443f3",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/provenance.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/provenance.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-WDM9BS",
+      "items": [
+        "sha256:3dbb3f9094e5f8910939ef00e517c2eb0c7cc2da9088d4d53e1004bf4df1d0b6",
+        "sha256:d3e7bd32cb3bf4487b80aa0c7fe4dece80fc1c56f0b5146d288aa555db6904a6"
+      ],
+      "reason": "Authored file card and verified sidecar citations for new 261210-GCP-L2 module mcp/src/agents_remember/application/curation_pipeline/prompts.py.",
+      "sources": [
+        {
+          "blob": "210d28d74396a89af4c69201f5f7778ef1e758da",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/prompts.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/prompts.py"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-XEABYK",
+      "items": [
+        "sha256:24525506b5077231b959f58befd9a6c8e8199a2ce57c7e11076b7388e7149bb1"
+      ],
+      "reason": "Documented mcp/tests/test_curation_pipeline_core.py consumer registrations across four existing support/fixture rows and refreshed shifted catalog citations.",
+      "sources": [
+        {
+          "blob": "c2d1c925585c91e6d9d57d7736dad25397dde895",
+          "path": "mcp/tests/evidence-lifecycle.toml"
+        }
+      ],
+      "subject": "onboarding:mcp/tests/evidence-lifecycle.toml"
+    },
+    {
+      "disposition": "updated",
+      "id": "ROW-YGCHC7",
+      "items": [
+        "sha256:bac3688a3da4a2eba8902661a7373bf23047d41425391ef41cd1b8e9b922fc11"
+      ],
+      "reason": "Authored file card and verified sidecar citations for new 261210-GCP-L2 module mcp/src/agents_remember/application/curation_pipeline/phases/phase2_map_reduce.py.",
+      "sources": [
+        {
+          "blob": "9a0d9bf7d3870cc4471da060158f5805c6b510f7",
+          "path": "mcp/src/agents_remember/application/curation_pipeline/phases/phase2_map_reduce.py"
+        }
+      ],
+      "subject": "onboarding:mcp/src/agents_remember/application/curation_pipeline/phases/phase2_map_reduce.py"
+    },
+    {
+      "covers": [
+        {
+          "after": {
+            "blob": "3fb47d1253c2ad5bb4645d2ca8d7b58f5be4c746",
+            "content": "sha256:61ed2a5005e1bec327578da7620f5182c0305bab9d210e084710e735b5e00ea4",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "before": {
+            "blob": "7667061d04c4c319ffc2efd0274a307adde93165",
+            "content": "sha256:a0b61bbb37cc006f25d09e2b26b4d27229a0d47a00f72bfed0f1b935e00b05e2",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/test-evidence-lanes.toml"
+          },
+          "id": "RLZ-BJ41EY"
+        },
+        {
+          "after": {
+            "blob": "c2d1c925585c91e6d9d57d7736dad25397dde895",
+            "content": "sha256:23297f59039f62a0efd0b61e28e960e155d6a7c824e9b6f02347b1d3b5aa8c47",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "before": {
+            "blob": "e3edcada43f4efc758b197aef806c090a3bd041c",
+            "content": "sha256:7b0a3af1165d1f97ab2c59aa968c9ee056c7a31382ebc68c49a115ba2878201e",
+            "locator": {
+              "kind": "file"
+            },
+            "path": "mcp/tests/evidence-lifecycle.toml"
+          },
+          "id": "RLZ-H44S0N"
+        }
+      ],
+      "disposition": "moved",
+      "id": "ROW-Z8YVKC",
+      "items": [
+        "sha256:04783d4ff50a42bb7dd8a8a6fcbddc337a7586f6f8b95fef304abbb5a025f93f"
+      ],
+      "reason": "Adding mcp/tests/test_curation_pipeline_core.py to test-evidence-lanes.toml and evidence-lifecycle.toml leaves per-enclosure outside-scratch root isolation unchanged.",
+      "revision": 1,
+      "subject": "INV-T8672G"
+    }
+  ],
+  "schema": "ar-history/v1",
+  "written": [
+    {
+      "contentDigest": "sha256:a75afe5b1061d842446eacceb4bb5efbd335e2c9e17ae1edbcdbe4e4f888fb13",
+      "record": "DPD-78737N",
+      "revision": 59,
+      "writer": {
+        "at": "2026-12-11T00:45:24+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "03e51ac9-8a08-40f6-a1a5-a3fb5643e556",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:cea22adbb65609c1203558c57775f9b49b2a6fb789764093605bcc3ef9124a55",
+      "record": "DPD-ZMQ523",
+      "revision": 47,
+      "writer": {
+        "at": "2026-12-11T00:45:24+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "03e51ac9-8a08-40f6-a1a5-a3fb5643e556",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:c20c120f58c4730e92810ab93c81d226d16b49939aa3ddb0a4b7dd706c3b2076",
+      "record": "DPD-ZT8YY7",
+      "revision": 64,
+      "writer": {
+        "at": "2026-12-11T00:45:24+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "03e51ac9-8a08-40f6-a1a5-a3fb5643e556",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:2f547545233a819a6549e53e31bfe191cc892fb13433f1cac9163e0c66eae37e",
+      "record": "FAM-Q20PAQ",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-11T00:45:24+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "03e51ac9-8a08-40f6-a1a5-a3fb5643e556",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:83f90fc8752dd3f5349da0260308ef358fc89603220e50f947bb14e29a53ebe4",
+      "record": "INV-0GBWN7",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-11T01:08:57+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "03e51ac9-8a08-40f6-a1a5-a3fb5643e556",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:a4d1fe829693d1c83323d5ddcbed13d573cc9e23c7c6686ac64fdf91df194ef0",
+      "record": "INV-4C4TPB",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-11T00:45:24+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "03e51ac9-8a08-40f6-a1a5-a3fb5643e556",
+        "task": "261210-GCP"
+      }
+    },
+    {
+      "contentDigest": "sha256:76021e3fe0493650cc44363fadc4159028f2da6b654059defa74bb356d223a9c",
+      "record": "INV-YAWCR1",
+      "revision": 1,
+      "writer": {
+        "at": "2026-12-11T00:45:24+01:00",
+        "by": "agent",
+        "effort": "high",
+        "harness": "antigravity-acp",
+        "leaf": "261210-GCP-L2",
+        "model": "gemini-4-neon-high",
+        "role": "curator",
+        "seat": "03e51ac9-8a08-40f6-a1a5-a3fb5643e556",
+        "task": "261210-GCP"
+      }
+    }
+  ]
+}

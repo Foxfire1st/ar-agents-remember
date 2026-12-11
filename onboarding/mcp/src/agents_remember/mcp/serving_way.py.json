@@ -108,7 +108,7 @@
       "targets": [
         {
           "anchor": {
-            "blob": "e8dfa77e037c5de7a401c56057b70ea7a6c33f1b",
+            "blob": "08aa63efb3844fa25d22f654d288238ae87b97e4",
             "content": "sha256:99b67901b2de2ec7b7cb2ac3e22cde59e244bb06863550b65fa0ea0e210af9d6",
             "locator": {
               "kind": "symbol",
@@ -120,12 +120,12 @@
         },
         {
           "anchor": {
-            "blob": "e8dfa77e037c5de7a401c56057b70ea7a6c33f1b",
+            "blob": "08aa63efb3844fa25d22f654d288238ae87b97e4",
             "content": "sha256:0f1e29d36f73b72013d3bbcd573b60475e7eb6a85d4dc820e187e20d194d1134",
             "locator": {
-              "end": 325,
+              "end": 331,
               "kind": "line_range",
-              "start": 320
+              "start": 326
             },
             "path": "mcp/test_support/agents_remember_test_support/testing/global_state.py"
           },

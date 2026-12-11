@@ -1,0 +1,39 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/model_calls.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`PromptTokenGate.partition_items` enforces `hard_budget` without double-counting overhead and aborts fail-closed with `SLICE_OVERFLOW`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e5a73fa0fd256996fbf6690dc27a3238593a6c55",
+            "content": "sha256:c6d0ea632a8cc79b8f631556984d69bda6a97cc81e92900ac0b882b93f789dd8",
+            "locator": {
+              "kind": "symbol",
+              "name": "PromptTokenGate"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    "2": {
+      "note": "`PipelineModelClient.call_json` enforces prompt token caps, propagates `default_max_tokens`, records every call, and aborts on backend or schema failure.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "e5a73fa0fd256996fbf6690dc27a3238593a6c55",
+            "content": "sha256:fbfee192d3d8dc7cdcf5acbf5da3056bf6a0ed63bbcd621f9aaa606bbcbcc21c",
+            "locator": {
+              "kind": "symbol",
+              "name": "PipelineModelClient"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

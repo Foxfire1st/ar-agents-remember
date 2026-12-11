@@ -1,0 +1,40 @@
+{
+  "admission": {
+    "criteria": [
+      "joint_guarantee"
+    ],
+    "justification": "Together the in-process bridge/orchestrator, AR-parser card/Phase-1 validation, and Phase 2-5 schema/flip-ban invariants guarantee end-to-end AR-native guided curation without duplicated parsers, silent flips, or unlogged artifacts."
+  },
+  "guarantee": "An AR-native guided curation run executes Phases 0-5 exclusively in-process over AR's canonical application routes and parsers, confines all outputs and receipts to caller-supplied absolute paths while always flushing provenance on exits, and enforces cumulative card validation, verbatim quote grounding, canonical AR dependent/alignment schemas, and a multi-round disposition-flip ban across every repair loop.",
+  "id": "FAM-Q20PAQ",
+  "members": [
+    "INV-4C4TPB",
+    "INV-YAWCR1",
+    "INV-0GBWN7"
+  ],
+  "origin": {
+    "handoff": {
+      "path": "curator-handoff-l2.json"
+    },
+    "handoffEntry": "fam-guided-curation-core",
+    "leaf": "261210-GCP-L2",
+    "task": "261210-GCP"
+  },
+  "revision": 1,
+  "routes": [
+    "mcp/src/agents_remember/application/curation_pipeline"
+  ],
+  "schema": "ar-family/v1",
+  "title": "AR-native guided curation core runs in-process with AR parsers and flip bans",
+  "writer": {
+    "at": "2026-12-11T00:45:24+01:00",
+    "by": "agent",
+    "effort": "high",
+    "harness": "antigravity-acp",
+    "leaf": "261210-GCP-L2",
+    "model": "gemini-4-neon-high",
+    "role": "curator",
+    "seat": "03e51ac9-8a08-40f6-a1a5-a3fb5643e556",
+    "task": "261210-GCP"
+  }
+}

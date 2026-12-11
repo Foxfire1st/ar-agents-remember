@@ -1,0 +1,45 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/phases/phase4_commit.py",
+  "realizes": [],
+  "references": {
+    "1": {
+      "note": "`run_phase4`, `run_fresh_rejudgments`, and `find_invariants_missing_revision_records` wire deterministic pre-write syncs, bounded writer-refusal repair, and fresh rejudgments.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "643ec9c28086d4447e67a3bfab2be393dd94574a",
+            "content": "sha256:5312a1ca9ac4cf47aa2887e3cf222932c741e13efb878430ae4da82ca16812ac",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_phase4"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "643ec9c28086d4447e67a3bfab2be393dd94574a",
+            "content": "sha256:c7f6e28e996ce2dfd29871bcb6f2165eee0973624ec23356433bd9e99952d16d",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_fresh_rejudgments"
+            }
+          },
+          "kind": "code"
+        },
+        {
+          "anchor": {
+            "blob": "643ec9c28086d4447e67a3bfab2be393dd94574a",
+            "content": "sha256:01ca4e1ebc47a17916f00f032eaec61ab693382418f17ceb6fa3ace2f0d7336a",
+            "locator": {
+              "kind": "symbol",
+              "name": "find_invariants_missing_revision_records"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}

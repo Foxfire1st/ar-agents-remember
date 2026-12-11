@@ -1,0 +1,42 @@
+{
+  "path": "mcp/src/agents_remember/application/curation_pipeline/phases/phase2_map_reduce.py",
+  "realizes": [
+    {
+      "anchor": {
+        "blob": "9a0d9bf7d3870cc4471da060158f5805c6b510f7",
+        "content": "sha256:e61c9417d1c8a75ac38a3b1cd6c597f07bd5826ef5840557a8b54debfbb74bde",
+        "locator": {
+          "kind": "symbol",
+          "name": "run_phase2b_map_reduce"
+        }
+      },
+      "id": "RLZ-QWVSKT",
+      "invariant": "INV-0GBWN7",
+      "origin": {
+        "handoffEntry": "261210-GCP-L2/phase2-3-4-5-schema-and-flip-guards",
+        "leaf": "261210-GCP-L2"
+      },
+      "rationale": "run_phase2b_map_reduce handles oversized Phase 2b invariant slices via bounded hunk, sidecar, and proof-assertion map-reduce honoring compute_phase2b_verbatim_synth_cap and SLICE_OVERFLOW fail-closed.",
+      "role": "support"
+    }
+  ],
+  "references": {
+    "1": {
+      "note": "`run_phase2b_map_reduce` runs bounded hunk, sidecar, and proof map-reduce within `compute_phase2b_verbatim_synth_cap` and fails closed on `SLICE_OVERFLOW`.",
+      "targets": [
+        {
+          "anchor": {
+            "blob": "9a0d9bf7d3870cc4471da060158f5805c6b510f7",
+            "content": "sha256:e61c9417d1c8a75ac38a3b1cd6c597f07bd5826ef5840557a8b54debfbb74bde",
+            "locator": {
+              "kind": "symbol",
+              "name": "run_phase2b_map_reduce"
+            }
+          },
+          "kind": "code"
+        }
+      ]
+    }
+  },
+  "schema": "ar-onboarding-file/v1"
+}
